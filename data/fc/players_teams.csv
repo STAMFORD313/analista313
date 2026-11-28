@@ -84964,23 +84964,63 @@ id,tournament_id,club1,club2,ht1,ht2
 2403655,263417,River Plate,Boca Juniors,,
 2403656,263417,Racing Club,Boca Juniors,,
 2403657,263417,Racing Club,River Plate,,
-2402946,263429,Morocco,Czechia,3,2
-2404228,263429,Netherlands,Germany,2,1
-2404229,263429,Germany,Morocco,4,0
-2402949,263429,Czechia,Norway,1,1
-2404230,263429,Norway,Germany,3,1
-2402951,263429,Morocco,Netherlands,3,1
-2402952,263429,Netherlands,Norway,0,0
-2404231,263429,Germany,Czechia,2,1
-2402954,263429,Czechia,Netherlands,1,1
-2402955,263429,Norway,Morocco,1,4
-2402956,263429,Czechia,Morocco,2,1
-2404232,263429,Germany,Netherlands,1,3
-2404233,263429,Morocco,Germany,1,1
-2402959,263429,Norway,Czechia,0,1
-2404234,263429,Germany,Norway,0,0
-2402961,263429,Netherlands,Morocco,1,2
+2402946,263429,Morocco,Czechia,3.0,2.0
+2404228,263429,Netherlands,Germany,2.0,1.0
+2404229,263429,Germany,Morocco,4.0,0.0
+2402949,263429,Czechia,Norway,1.0,1.0
+2404230,263429,Norway,Germany,3.0,1.0
+2402951,263429,Morocco,Netherlands,3.0,1.0
+2402952,263429,Netherlands,Norway,0.0,0.0
+2404231,263429,Germany,Czechia,2.0,1.0
+2402954,263429,Czechia,Netherlands,1.0,1.0
+2402955,263429,Norway,Morocco,1.0,4.0
+2402956,263429,Czechia,Morocco,2.0,1.0
+2404232,263429,Germany,Netherlands,1.0,3.0
+2404233,263429,Morocco,Germany,1.0,1.0
+2402959,263429,Norway,Czechia,0.0,1.0
+2404234,263429,Germany,Norway,0.0,0.0
+2402961,263429,Netherlands,Morocco,1.0,2.0
 2402962,263429,Norway,Netherlands,,
 2404235,263429,Czechia,Germany,,
 2402964,263429,Netherlands,Czechia,,
 2402965,263429,Morocco,Norway,,
+2403748,263441,Sassuolo,Juventus,3,2
+2403749,263441,Bologna,Napoli,2,2
+2403750,263441,Napoli,Sassuolo,4,0
+2403751,263441,Juventus,Roma,2,2
+2403752,263441,Roma,Napoli,4,1
+2403753,263441,Sassuolo,Bologna,2,3
+2403754,263441,Bologna,Roma,2,3
+2403755,263441,Napoli,Juventus,1,3
+2403756,263441,Juventus,Bologna,,
+2403757,263441,Roma,Sassuolo,,
+2403758,263441,Juventus,Sassuolo,,
+2403759,263441,Napoli,Bologna,,
+2403760,263441,Sassuolo,Napoli,,
+2403761,263441,Roma,Juventus,,
+2403762,263441,Napoli,Roma,,
+2403763,263441,Bologna,Sassuolo,,
+2403764,263441,Roma,Bologna,,
+2403765,263441,Juventus,Napoli,,
+2403766,263441,Bologna,Juventus,,
+2403767,263441,Sassuolo,Roma,,
+2404128,263477,Chelsea,Arsenal,0,1
+2404129,263477,Man City,Tottenham,1,1
+2404130,263477,Tottenham,Chelsea,0,2
+2404131,263477,Arsenal,Liverpool,1,0
+2404132,263477,Liverpool,Tottenham,2,1
+2404133,263477,Chelsea,Man City,0,3
+2404134,263477,Man City,Liverpool,1,1
+2404135,263477,Tottenham,Arsenal,3,3
+2404136,263477,Arsenal,Man City,2,1
+2404137,263477,Liverpool,Chelsea,3,0
+2404138,263477,Arsenal,Chelsea,,
+2404139,263477,Tottenham,Man City,,
+2404140,263477,Chelsea,Tottenham,,
+2404141,263477,Liverpool,Arsenal,,
+2404142,263477,Tottenham,Liverpool,,
+2404143,263477,Man City,Chelsea,,
+2404144,263477,Liverpool,Man City,,
+2404145,263477,Arsenal,Tottenham,,
+2404146,263477,Man City,Arsenal,,
+2404147,263477,Chelsea,Liverpool,,

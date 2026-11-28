@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 29/11/2026 00:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Washington State Cougars vs San Diego State Aztecs — 29/11 · 00:30
-
-👀 candidata · 🏈 NCAA Football · **Más de 46.5 puntos** @ **1.85** (DraftKings) · prob 52% vs casas 52% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **54.0** puntos · línea 46.5  
-Más 52% · Menos 48%  
-🔎 **Claves**  
-• Forma: Washington State Cougars ❌❌❌✅❌ | San Diego State Aztecs ✅❌✅✅✅  
-• H2H: 3 desde 2024: 2-1  
-• Bajas: Washington State Cougars: sin bajas; San Diego State Aztecs: sin bajas  
-
-## Washington State Cougars vs San Diego State Aztecs — 29/11 · 00:30
-
-👀 candidata · 🏈 NCAA Football · **Washington State Cougars -2.5** @ **1.85** (DraftKings) · prob 52% vs casas 52% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Washington State Cougars cubre -2.5 con prob. 52% (casas 52%)  
-🔎 **Claves**  
-• Forma: Washington State Cougars ❌❌❌✅❌ | San Diego State Aztecs ✅❌✅✅✅  
-• H2H: 3 desde 2024: 2-1  
-• Bajas: Washington State Cougars: sin bajas; San Diego State Aztecs: sin bajas  
-
-## Washington State Cougars vs San Diego State Aztecs — 29/11 · 00:30
-
-👀 candidata · 🏈 NCAA Football · **Gana Washington State Cougars** @ **1.70** (DraftKings) · prob 56% vs casas 56% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.657 partidos y bajas)  
-Gana Washington State Cougars 43% · Gana San Diego State Aztecs 57%  
-Casas: Washington State Cougars 56% · San Diego State Aztecs 44%  
-Hándicap WSU -2.5 · Total puntos 46.5  
-🔎 **Claves**  
-• Forma: Washington State Cougars ❌❌❌✅❌ | San Diego State Aztecs ✅❌✅✅✅  
-• H2H: 3 desde 2024: 2-1  
-• Bajas: Washington State Cougars: sin bajas; San Diego State Aztecs: sin bajas  
-• Favorito de las casas: Washington State Cougars @ 1.70  
+Actualizado 29/11/2026 00:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Vanderbilt Commodores vs Tennessee Volunteers — 29/11 · 01:00
 

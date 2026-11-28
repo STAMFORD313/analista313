@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 00:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## FC Cincinnati vs Nashville SC — 29/11 · 00:30
-
-👀 candidata · 🇺🇸 MLS · **Gana FC Cincinnati** @ **3.25** (Bet365) · prob 30% vs casas 30% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.31 - 1.28)  
-1 35% · X 28% · 2 37%  
-1X 63% · X2 65% · 12 72%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 1-0 9% · 0-1 9% · 2-1 8%  
-🔎 **Claves**  
-• Forma: FC Cincinnati ➖✅❌✅✅ | Nashville SC ✅➖✅✅❌  
-• H2H: 13 desde 2021: 5V-3E-5D · 3.2 goles/partido · +2.5 en 62%  
-• Bajas: FC Cincinnati: sin bajas; Nashville SC: sin bajas  
-• Favorito de las casas: Nashville SC @ 2.00  
+Actualizado 29/11/2026 00:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Botafogo RJ vs Bahia — 29/11 · 01:00
 

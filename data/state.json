@@ -1485,11 +1485,6 @@
   "wta|2026-11-30|Darya Astakhova|Zhang Shuai",
   "wta|2026-11-30|Anna-Lena Friedsam|Lisa Pigato",
   "wta|2026-11-30|Elena Pridankina|Valentina Ryser",
-  "fc|2395864",
-  "fc|2395873",
-  "fc|2394618",
-  "fc|2395876",
-  "fc|2396214",
   "fc|2395355",
   "fc|2396218",
   "fc|2396221",
@@ -2489,7 +2484,12 @@
   "cs2|134590",
   "fc|2403275",
   "fc|2403277",
-  "fc|2403754"
+  "fc|2403754",
+  "cs2|134869",
+  "cs2|134888",
+  "fc|2403757",
+  "fc|2403756",
+  "fc|2404139"
  ],
  "signals": [
   {
@@ -5735,27 +5735,6 @@
    "placed": false
   },
   {
-   "key": "vp|2026-11-25|Independiente Santa Fe|Once Caldas",
-   "market": "O25",
-   "line": 2.5,
-   "odds": 2.23,
-   "book": "Smarkets",
-   "p": 0.5066,
-   "implied": 0.5066,
-   "edge": 0.1322,
-   "match": "Independiente Santa Fe vs Once Caldas",
-   "start": "2026-11-25T23:20:00+00:00",
-   "league": "💎 Valor vs Pinnacle · Colombia - Primera A",
-   "sport": "⚽💎⚽",
-   "sin_stake": true,
-   "context": "Independiente Santa Fe vs Once Caldas: más de 2.5 goles, valor contra Pinnacle.",
-   "captured": "2026-11-25T12:47",
-   "version": "199095a",
-   "bajas": "",
-   "considered": true,
-   "placed": false
-  },
-  {
    "market": "over",
    "line": 157.5,
    "odds": 1.909,
@@ -7825,7 +7804,11 @@
    "version": "a5c5b86",
    "bajas": "Clemson Tigers: sin bajas; South Carolina Gamecocks: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "21-17",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -7846,7 +7829,11 @@
    "version": "a5c5b86",
    "bajas": "Clemson Tigers: sin bajas; South Carolina Gamecocks: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "21-17",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -7866,7 +7853,11 @@
    "version": "a5c5b86",
    "bajas": "Clemson Tigers: sin bajas; South Carolina Gamecocks: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "21-17",
+   "close_p": 0.2911,
+   "logged": true
   },
   {
    "market": "over",
@@ -7888,7 +7879,11 @@
    "version": "a5c5b86",
    "bajas": "Virginia Tech Hokies: sin bajas; Virginia Cavaliers: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "13-37",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -7909,7 +7904,11 @@
    "version": "a5c5b86",
    "bajas": "Virginia Tech Hokies: sin bajas; Virginia Cavaliers: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "13-37",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -7929,7 +7928,11 @@
    "version": "a5c5b86",
    "bajas": "Virginia Tech Hokies: sin bajas; Virginia Cavaliers: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "13-37",
+   "close_p": 0.5262,
+   "logged": true
   },
   {
    "market": "over",
@@ -8966,15 +8969,6 @@
    "pick": "Más de 46.5 puntos",
    "league": "🏈 NCAA Football",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b>: total esperado <b>54.0</b> puntos · línea 46.5",
-    "Más 52% · Menos 48%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Washington State Cougars ❌❌❌✅❌ | San Diego State Aztecs ✅❌✅✅✅",
-    "• H2H: 3 desde 2024: 2-1",
-    "• Bajas: Washington State Cougars: sin bajas; San Diego State Aztecs: sin bajas"
-   ],
    "context": "Washington State Cougars vs San Diego State Aztecs (🏈 NCAA Football). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 54.0 frente a línea 46.5. Forma Washington State Cougars ❌❌❌✅❌, San Diego State Aztecs ✅❌✅✅✅. H2H 3 desde 2024: 2-1. Bajas: Washington State Cougars: sin bajas; San Diego State Aztecs: sin bajas.",
    "captured": "2026-11-26T00:17",
    "version": "a5c5b86",
@@ -8996,14 +8990,6 @@
    "pick": "Washington State Cougars -2.5",
    "league": "🏈 NCAA Football",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b>: Washington State Cougars cubre -2.5 con prob. 52% (casas 52%)",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Washington State Cougars ❌❌❌✅❌ | San Diego State Aztecs ✅❌✅✅✅",
-    "• H2H: 3 desde 2024: 2-1",
-    "• Bajas: Washington State Cougars: sin bajas; San Diego State Aztecs: sin bajas"
-   ],
    "context": "Washington State Cougars vs San Diego State Aztecs (🏈 NCAA Football). Hándicap Washington State Cougars -2.5: margen esperado desde el Elo (gana Washington State Cougars 43%). Forma Washington State Cougars ❌❌❌✅❌, San Diego State Aztecs ✅❌✅✅✅. H2H 3 desde 2024: 2-1. Bajas: Washington State Cougars: sin bajas; San Diego State Aztecs: sin bajas.",
    "captured": "2026-11-26T00:17",
    "version": "a5c5b86",
@@ -9024,18 +9010,6 @@
    "start": "2026-11-28T23:30Z",
    "league": "🏈 NCAA Football",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b> (Elo con 9.657 partidos y bajas)",
-    "Gana Washington State Cougars 43% · Gana San Diego State Aztecs 57%",
-    "Casas: Washington State Cougars 56% · San Diego State Aztecs 44%",
-    "Hándicap WSU -2.5 · Total puntos 46.5",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Washington State Cougars ❌❌❌✅❌ | San Diego State Aztecs ✅❌✅✅✅",
-    "• H2H: 3 desde 2024: 2-1",
-    "• Bajas: Washington State Cougars: sin bajas; San Diego State Aztecs: sin bajas",
-    "• Favorito de las casas: Washington State Cougars @ 1.70"
-   ],
    "context": "Washington State Cougars vs San Diego State Aztecs (🏈 NCAA Football, fútbol americano). Modelo Elo con 10 años de historial ajustado por bajas: Washington State Cougars 43%, San Diego State Aztecs 57%. Cuotas DraftKings 1.704/2.2, hándicap WSU -2.5, total 46.5. Forma Washington State Cougars ❌❌❌✅❌, San Diego State Aztecs ✅❌✅✅✅. H2H 3 desde 2024: 2-1. Bajas Washington State Cougars: ninguna. Bajas San Diego State Aztecs: ninguna.",
    "captured": "2026-11-26T00:17",
    "version": "a5c5b86",
@@ -16443,19 +16417,6 @@
    "start": "2026-11-28T23:30:00+00:00",
    "league": "🇺🇸 MLS",
    "sport": "⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (goles esperados 1.31 - 1.28)",
-    "1 35% · X 28% · 2 37%",
-    "1X 63% · X2 65% · 12 72%",
-    "+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 53%",
-    "Marcadores: 1-1 13% · 1-0 9% · 0-1 9% · 2-1 8%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: FC Cincinnati ➖✅❌✅✅ | Nashville SC ✅➖✅✅❌",
-    "• H2H: 13 desde 2021: 5V-3E-5D · 3.2 goles/partido · +2.5 en 62%",
-    "• Bajas: FC Cincinnati: sin bajas; Nashville SC: sin bajas",
-    "• Favorito de las casas: Nashville SC @ 2.00"
-   ],
    "context": "FC Cincinnati vs Nashville SC (🇺🇸 MLS). Modelo Poisson con historial desde 2005 y bajas: 1 35% X 28% 2 37%, +2.5 48%, ambos marcan 53%. Forma FC Cincinnati ➖✅❌✅✅, Nashville SC ✅➖✅✅❌ (✅ victoria ➖ empate ❌ derrota). H2H 13 desde 2021: 5V-3E-5D · 3.2 goles/partido · +2.5 en 62%. Bajas FC Cincinnati: ninguna. Bajas Nashville SC: ninguna.",
    "captured": "2026-11-27T09:53",
    "version": "f152037",
@@ -34704,10 +34665,6 @@
    "start": "2026-11-28T23:30:00+00:00",
    "league": "💎 Valor vs Pinnacle · USA - Major League Soccer",
    "sport": "⚽💎",
-   "info": [
-    "💎 <b>Valor contra Pinnacle</b>: LeoVegas paga 2.20 y el precio justo de Pinnacle es 2.13 (ventaja +3.1%)",
-    "Backtest 2015-2026 (cuota ≤ 2.5, > 3 %): ROI +11 % ± 3 %, CLV +5 %."
-   ],
    "context": "FC Cincinnati vs Nashville SC (USA - Major League Soccer). Estrategia de valor: LeoVegas 2.20 frente a Pinnacle justo 2.13.",
    "captured": "2026-11-28T05:17",
    "version": "8d5e917",
@@ -50160,10 +50117,6 @@
    "start": "2026-11-28T23:30:00+00:00",
    "league": "💎 Valor vs Pinnacle · Chile - Primera Division",
    "sport": "⚽💎",
-   "info": [
-    "💎 <b>Valor contra Pinnacle</b>: Smarkets paga 1.85 y el precio justo de Pinnacle es 1.78 (ventaja +4.0%)",
-    "Backtest 2015-2026 (cuota ≤ 2.5, > 3 %): ROI +11 % ± 3 %, CLV +5 %."
-   ],
    "context": "Colo Colo vs Deportes La Serena (Chile - Primera Division). Estrategia de valor: Smarkets 1.85 frente a Pinnacle justo 1.78.",
    "captured": "2026-11-28T23:18",
    "version": "da9e783",
@@ -50229,26 +50182,16 @@
    "start": "2026-11-28T23:20:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 84.935 partidos)",
-    "Goles esperados: kirman 3.09 · hrk 2.76",
-    "Ganador: kirman 47% · empate 19% · hrk 34%",
-    "Total: más de 5.5 goles 53% · menos 47%",
-    "Hándicap kirman: −1.5 31% · −2.5 18%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: kirman ❌✅✅✅✅ | hrk ➖❌❌➖✅",
-    "• Partidos: kirman 903 | hrk 1058",
-    "• Liga: World Cup A",
-    "• Unibet: 1 2.43 · X 4.10 · 2 2.02 (sin margen 36%/21%/43%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.43 (+14%) · Paf España 2.43 (+14%)"
-   ],
    "context": "EA FC Esoccer Battle kirman vs hrk (World Cup A): goles esperados 3.09-2.76, 1X2 47%/19%/34%. Sin cuotas de casa.",
    "captured": "2026-11-28T23:18",
    "version": "da9e783",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-1",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -50264,26 +50207,16 @@
    "start": "2026-11-28T23:32:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 84.935 partidos)",
-    "Goles esperados: KravaRK 2.72 · curuza 3.32",
-    "Ganador: KravaRK 28% · empate 18% · curuza 54%",
-    "Total: más de 6.5 goles 40% · menos 60%",
-    "Hándicap curuza: −1.5 35% · −2.5 21%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: KravaRK ✅❌❌❌❌ | curuza ✅✅➖❌➖",
-    "• Partidos: KravaRK 621 | curuza 1058",
-    "• Liga: World Cup A",
-    "• Unibet: 1 2.30 · X 4.30 · 2 2.08 (sin margen 38%/20%/42%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.08 (+12%) · Paf España 2.08 (+12%)"
-   ],
    "context": "EA FC Esoccer Battle KravaRK vs curuza (World Cup A): goles esperados 2.72-3.32, 1X2 28%/18%/54%. Sin cuotas de casa.",
    "captured": "2026-11-28T23:18",
    "version": "da9e783",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "5-4",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -50299,23 +50232,44 @@
    "start": "2026-11-28T23:41:00+00:00",
    "league": "🎮⚽ FC 27 · Serie A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 84.935 partidos)",
-    "Goles esperados: reddevil 2.34 · Nightxx 5.02",
-    "Ganador: reddevil 7% · empate 9% · Nightxx 84%",
-    "Total: más de 7.5 goles 46% · menos 54%",
-    "Hándicap Nightxx: −1.5 66% · −2.5 52%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: reddevil ❌❌❌➖✅ | Nightxx ❌✅✅✅❌",
-    "• Partidos: reddevil 202 | Nightxx 1211",
-    "• Liga: Serie A",
-    "• Unibet: 1 4.10 · X 6.50 · 2 1.33 (sin margen 21%/13%/65%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.33 (+11%) · Paf España 1.33 (+11%)"
-   ],
    "context": "EA FC Esoccer Battle reddevil vs Nightxx (Serie A): goles esperados 2.34-5.02, 1X2 7%/9%/84%. Sin cuotas de casa.",
    "captured": "2026-11-28T23:18",
    "version": "da9e783",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "tizzy",
+   "odds": 2.12,
+   "book": "Unibet",
+   "implied": 0.41,
+   "edge": 0.112,
+   "sin_stake": true,
+   "p": 0.525,
+   "key": "fc|2403757",
+   "match": "Nightxx vs tizzy",
+   "start": "2026-11-28T23:53:00+00:00",
+   "league": "🎮⚽ FC 27 · Serie A",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 84.955 partidos)",
+    "Goles esperados: Nightxx 3.17 · tizzy 3.90",
+    "Ganador: Nightxx 31% · empate 17% · tizzy 52%",
+    "Total: más de 7.5 goles 41% · menos 59%",
+    "Hándicap tizzy: −1.5 38% · −2.5 25%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Nightxx ✅✅❌❌✅ | tizzy ✅✅✅❌✅",
+    "• Partidos: Nightxx 1213 | tizzy 558",
+    "• Liga: Serie A",
+    "• Unibet: 1 2.17 · X 4.60 · 2 2.12 (sin margen 40%/19%/41%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.12 (+11%) · Paf España 2.12 (+11%)"
+   ],
+   "context": "EA FC Esoccer Battle Nightxx vs tizzy (Serie A): goles esperados 3.17-3.90, 1X2 31%/17%/52%. Sin cuotas de casa.",
+   "captured": "2026-11-28T23:48",
+   "version": "248b168",
    "bajas": "",
    "considered": true,
    "placed": false
@@ -68380,7 +68334,9 @@
   "nba|2026-11-29|Milwaukee Bucks|Oklahoma City Thunder",
   "nba|2026-11-29|Houston Rockets|Philadelphia 76ers",
   "nba|2026-11-29|San Antonio Spurs|Boston Celtics",
-  "nba|2026-11-29|Cleveland Cavaliers|Miami Heat"
+  "nba|2026-11-29|Cleveland Cavaliers|Miami Heat",
+  "nba|2026-11-29|Memphis Grizzlies|Los Angeles Lakers",
+  "nba|2026-11-29|New York Knicks|Atlanta Hawks"
  ],
  "radar_date": "2026-11-28",
  "sgp_res_sent": "2026-11-28T00:35:05.658369+00:00"

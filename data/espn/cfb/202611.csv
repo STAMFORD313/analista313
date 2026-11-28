@@ -215,6 +215,7 @@ id,date,event,home,away,hs,as,res
 401864549,2026-11-27T20:30Z,North Dakota State Bison at San José State Spartans,San José State Spartans,North Dakota State Bison,31,38,0.0
 401864546,2026-11-27T21:30Z,Air Force Falcons at New Mexico Lobos,New Mexico Lobos,Air Force Falcons,42,19,1.0
 401858544,2026-11-28T00:30Z,Minnesota Golden Gophers at Wisconsin Badgers,Wisconsin Badgers,Minnesota Golden Gophers,28,5,1.0
+401856764,2026-11-28T20:10Z,South Carolina Gamecocks at Clemson Tigers,Clemson Tigers,South Carolina Gamecocks,21,17,1.0
 401858314,2026-11-28T17:00Z,Notre Dame Fighting Irish at Syracuse Orange,Syracuse Orange,Notre Dame Fighting Irish,17,52,0.0
 401858311,2026-11-28T17:00Z,Boston College Eagles at Miami Hurricanes,Miami Hurricanes,Boston College Eagles,45,11,1.0
 401856761,2026-11-28T17:00Z,Louisville Cardinals at Kentucky Wildcats,Kentucky Wildcats,Louisville Cardinals,24,21,1.0
@@ -238,4 +239,5 @@ id,date,event,home,away,hs,as,res
 401871063,2026-11-28T19:00Z,Liberty Flames at Missouri State Bears,Missouri State Bears,Liberty Flames,29,52,0.0
 401871082,2026-11-28T19:00Z,Sam Houston Bearkats at Florida International Panthers,Florida International Panthers,Sam Houston Bearkats,28,16,1.0
 401871083,2026-11-28T19:00Z,New Mexico State Aggies at Middle Tennessee Blue Raiders,Middle Tennessee Blue Raiders,New Mexico State Aggies,49,35,1.0
+401858317,2026-11-28T20:00Z,Virginia Cavaliers at Virginia Tech Hokies,Virginia Tech Hokies,Virginia Cavaliers,13,37,0.0
 401869939,2026-11-28T20:00Z,Troy Trojans at Arkansas State Red Wolves,Arkansas State Red Wolves,Troy Trojans,21,7,1.0
