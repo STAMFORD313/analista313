@@ -4630,5 +4630,45 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261128221746852229",
+  "creada": "2026-11-28 22:17:46.852268+00:00",
+  "titulo": "Barrido · Combinada cuota 14.6",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-11-29 05:00:00+00:00",
+    "home": "Chungnam Asan",
+    "away": "Busan IPark",
+    "txt": "Gana Chungnam Asan",
+    "odds": 2.33,
+    "p": 0.4378
+   },
+   {
+    "code": null,
+    "start": "2026-11-29 14:00:00+00:00",
+    "home": "Limonest",
+    "away": "Hauts Lyonnais",
+    "txt": "Gana Hauts Lyonnais",
+    "odds": 2.5,
+    "p": 0.4389
+   },
+   {
+    "code": "BRA",
+    "start": "2026-11-29 21:30:00+00:00",
+    "home": "Corinthians",
+    "away": "Grêmio",
+    "txt": "Menos de 5.5 tarjetas",
+    "odds": 2.5,
+    "p": 0.4161728218104019
+   }
+  ],
+  "odds": 14.56,
+  "p": 0.07996778250345389,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
