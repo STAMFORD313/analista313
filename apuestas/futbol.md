@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 28/11/2026 23:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Velez Sarsfield vs Independiente — 29/11 · 00:00
-
-👀 candidata · 🇦🇷 Liga Profesional · **Gana Velez Sarsfield** @ **2.00** (Bet365) · prob 47% vs casas 47% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.09 - 0.83)  
-1 44% · X 29% · 2 27%  
-1X 73% · X2 56% · 12 71%  
-+1.5 58% · +2.5 30% · +3.5 13% · Ambos marcan 38%  
-Marcadores: 1-0 15% · 0-0 15% · 1-1 14% · 0-1 11%  
-🔎 **Claves**  
-• Forma: Velez Sarsfield ✅✅➖❌✅ | Independiente ➖❌➖✅✅  
-• H2H: 21 desde 2012: 5V-8E-8D · 1.9 goles/partido · +2.5 en 29%  
-• Bajas: Velez Sarsfield: sin bajas; Independiente: sin bajas  
-• Favorito de las casas: Velez Sarsfield @ 2.00  
+Actualizado 29/11/2026 00:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## FC Cincinnati vs Nashville SC — 29/11 · 00:30
 

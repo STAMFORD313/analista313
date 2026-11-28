@@ -84952,9 +84952,9 @@ id,tournament_id,club1,club2,ht1,ht2
 2403271,263448,Braga,Porto,,
 2403272,263448,Benfica,Braga,,
 2403273,263448,Sporting CP,Vitoria SC,,
-2403646,263417,Boca Juniors,River Plate,1,3
-2403647,263417,Boca Juniors,Racing Club,4,1
-2403648,263417,River Plate,Racing Club,2,1
+2403646,263417,Boca Juniors,River Plate,1.0,3.0
+2403647,263417,Boca Juniors,Racing Club,4.0,1.0
+2403648,263417,River Plate,Racing Club,2.0,1.0
 2403649,263417,River Plate,Boca Juniors,,
 2403650,263417,Racing Club,Boca Juniors,,
 2403651,263417,Racing Club,River Plate,,
@@ -84964,3 +84964,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2403655,263417,River Plate,Boca Juniors,,
 2403656,263417,Racing Club,Boca Juniors,,
 2403657,263417,Racing Club,River Plate,,
+2402946,263429,Morocco,Czechia,3,2
+2404228,263429,Netherlands,Germany,2,1
+2404229,263429,Germany,Morocco,4,0
+2402949,263429,Czechia,Norway,1,1
+2404230,263429,Norway,Germany,3,1
+2402951,263429,Morocco,Netherlands,3,1
+2402952,263429,Netherlands,Norway,0,0
+2404231,263429,Germany,Czechia,2,1
+2402954,263429,Czechia,Netherlands,1,1
+2402955,263429,Norway,Morocco,1,4
+2402956,263429,Czechia,Morocco,2,1
+2404232,263429,Germany,Netherlands,1,3
+2404233,263429,Morocco,Germany,1,1
+2402959,263429,Norway,Czechia,0,1
+2404234,263429,Germany,Norway,0,0
+2402961,263429,Netherlands,Morocco,1,2
+2402962,263429,Norway,Netherlands,,
+2404235,263429,Czechia,Germany,,
+2402964,263429,Netherlands,Czechia,,
+2402965,263429,Morocco,Norway,,
