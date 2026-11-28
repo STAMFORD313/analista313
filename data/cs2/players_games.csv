@@ -35144,3 +35144,6 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 194051,134413,flyquest-vs-parivision-28-11-2026,2026-11-28T13:30:00.000+00:00,s,1,6268,PGL Major Singapore 2026 Stage 2,10398,8171,FlyQuest,PARIVISION,1,de_inferno,10398,16.0,14.0
 194326,134528,hype-tech-vs-baks-esports-28-11-2026,2026-11-28T15:00:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,25790,2924,Hype Tech,BAKS,3,de_cache,25790,13.0,7.0
 194328,134528,hype-tech-vs-baks-esports-28-11-2026,2026-11-28T15:00:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,25790,2924,Hype Tech,BAKS,1,de_mirage,2924,13.0,7.0
+194329,134529,aimclub-vs-spirit-academy-28-11-2026,2026-11-28T18:00:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,10014,1309,aimclub,Spirit Academy,3,de_ancient,1309,19.0,17.0
+194330,134529,aimclub-vs-spirit-academy-28-11-2026,2026-11-28T18:00:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,10014,1309,aimclub,Spirit Academy,2,de_anubis,10014,13.0,9.0
+194331,134529,aimclub-vs-spirit-academy-28-11-2026,2026-11-28T18:00:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,10014,1309,aimclub,Spirit Academy,1,de_dust2,1309,13.0,3.0
