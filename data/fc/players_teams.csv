@@ -84932,18 +84932,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2403745,263440,Brazil,England,,
 2403746,263440,France,Brazil,,
 2403747,263440,Argentina,Spain,,
-2403254,263448,Sporting CP,Braga,1,1
-2403255,263448,Benfica,Porto,2,2
-2403256,263448,Porto,Sporting CP,1,2
-2403257,263448,Braga,Vitoria SC,2,2
-2403258,263448,Vitoria SC,Porto,1,3
-2403259,263448,Sporting CP,Benfica,4,1
-2403260,263448,Benfica,Vitoria SC,2,2
-2403261,263448,Porto,Braga,1,1
-2403262,263448,Braga,Benfica,2,0
-2403263,263448,Vitoria SC,Sporting CP,2,1
-2403264,263448,Braga,Sporting CP,1,4
-2403265,263448,Porto,Benfica,1,2
+2403254,263448,Sporting CP,Braga,1.0,1.0
+2403255,263448,Benfica,Porto,2.0,2.0
+2403256,263448,Porto,Sporting CP,1.0,2.0
+2403257,263448,Braga,Vitoria SC,2.0,2.0
+2403258,263448,Vitoria SC,Porto,1.0,3.0
+2403259,263448,Sporting CP,Benfica,4.0,1.0
+2403260,263448,Benfica,Vitoria SC,2.0,2.0
+2403261,263448,Porto,Braga,1.0,1.0
+2403262,263448,Braga,Benfica,2.0,0.0
+2403263,263448,Vitoria SC,Sporting CP,2.0,1.0
+2403264,263448,Braga,Sporting CP,1.0,4.0
+2403265,263448,Porto,Benfica,1.0,2.0
 2403266,263448,Sporting CP,Porto,,
 2403267,263448,Vitoria SC,Braga,,
 2403268,263448,Porto,Vitoria SC,,
@@ -84952,3 +84952,15 @@ id,tournament_id,club1,club2,ht1,ht2
 2403271,263448,Braga,Porto,,
 2403272,263448,Benfica,Braga,,
 2403273,263448,Sporting CP,Vitoria SC,,
+2403646,263417,Boca Juniors,River Plate,1,3
+2403647,263417,Boca Juniors,Racing Club,4,1
+2403648,263417,River Plate,Racing Club,2,1
+2403649,263417,River Plate,Boca Juniors,,
+2403650,263417,Racing Club,Boca Juniors,,
+2403651,263417,Racing Club,River Plate,,
+2403652,263417,Boca Juniors,River Plate,,
+2403653,263417,Boca Juniors,Racing Club,,
+2403654,263417,River Plate,Racing Club,,
+2403655,263417,River Plate,Boca Juniors,,
+2403656,263417,Racing Club,Boca Juniors,,
+2403657,263417,Racing Club,River Plate,,

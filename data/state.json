@@ -1485,9 +1485,6 @@
   "wta|2026-11-30|Darya Astakhova|Zhang Shuai",
   "wta|2026-11-30|Anna-Lena Friedsam|Lisa Pigato",
   "wta|2026-11-30|Elena Pridankina|Valentina Ryser",
-  "fc|2395849",
-  "fc|2395325",
-  "fc|2395858",
   "fc|2395047",
   "fc|2394598",
   "fc|2395335",
@@ -2487,7 +2484,14 @@
   "fc|2403736",
   "fc|2403267",
   "fc|2403744",
-  "fc|2403266"
+  "fc|2403266",
+  "cs2|134531",
+  "cs2|134532",
+  "cs2|134533",
+  "cs2|134534",
+  "fc|2404130",
+  "fc|2404129",
+  "fc|2403749"
  ],
  "signals": [
   {
@@ -6029,109 +6033,6 @@
   },
   {
    "market": "H",
-   "pick": "tizzy",
-   "odds": 2.1,
-   "book": "Unibet",
-   "implied": 0.415,
-   "edge": 0.112,
-   "sin_stake": true,
-   "p": 0.53,
-   "key": "fc|2399079",
-   "match": "tizzy vs Nightxx",
-   "start": "2026-11-25T22:43:00+00:00",
-   "league": "🎮⚽ FC 27 · World Cup A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle tizzy vs Nightxx (World Cup A): goles esperados 3.96-3.16, 1X2 53%/17%/30%. Sin cuotas de casa.",
-   "captured": "2026-11-25T22:13",
-   "version": "b5dc66d",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "3-4",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "believer",
-   "odds": 1.5,
-   "book": "Unibet",
-   "implied": 0.586,
-   "edge": 0.107,
-   "sin_stake": true,
-   "p": 0.738,
-   "key": "fc|2399080",
-   "match": "believer vs Simaponika",
-   "start": "2026-11-25T22:43:00+00:00",
-   "league": "🎮⚽ FC 27 · World Cup A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle believer vs Simaponika (World Cup A): goles esperados 3.64-1.89, 1X2 74%/14%/12%. Sin cuotas de casa.",
-   "captured": "2026-11-25T22:13",
-   "version": "b5dc66d",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "5-4",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "D",
-   "pick": "Empate",
-   "odds": 6.0,
-   "book": "Unibet",
-   "implied": 0.145,
-   "edge": 0.085,
-   "sin_stake": true,
-   "p": 0.181,
-   "key": "fc|2399076",
-   "match": "tizzy vs believer",
-   "start": "2026-11-25T22:19:00+00:00",
-   "league": "🎮⚽ FC 27 · World Cup A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle tizzy vs believer (World Cup A): goles esperados 2.77-3.29, 1X2 28%/18%/54%. Sin cuotas de casa.",
-   "captured": "2026-11-25T22:13",
-   "version": "b5dc66d",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "1-2",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "hotShot",
-   "odds": 2.35,
-   "book": "Unibet",
-   "implied": 0.368,
-   "edge": 0.167,
-   "sin_stake": true,
-   "p": 0.497,
-   "key": "fc|2398051",
-   "match": "hotShot vs OG",
-   "start": "2026-11-25T22:46:00+00:00",
-   "league": "🎮⚽ FC 27 · Portugal Primera",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle hotShot vs OG (Portugal Primera): goles esperados 2.49-2.06, 1X2 50%/22%/29%. Sin cuotas de casa.",
-   "captured": "2026-11-25T22:42",
-   "version": "f2e5c44",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "3-1",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
    "pick": "believer",
    "odds": 1.62,
    "book": "Unibet",
@@ -7376,7 +7277,11 @@
    "version": "a5c5b86",
    "bajas": "Colorado Buffaloes: sin bajas; UCF Knights: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "47-28",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -7397,7 +7302,11 @@
    "version": "a5c5b86",
    "bajas": "Colorado Buffaloes: sin bajas; UCF Knights: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "47-28",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -7417,7 +7326,11 @@
    "version": "a5c5b86",
    "bajas": "Colorado Buffaloes: sin bajas; UCF Knights: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "47-28",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "over",
@@ -7589,7 +7502,11 @@
    "version": "a5c5b86",
    "bajas": "James Madison Dukes: sin bajas; Coastal Carolina Chanticleers: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "66-10",
+   "close_p": 0.5022,
+   "logged": true
   },
   {
    "market": "sph",
@@ -7610,7 +7527,11 @@
    "version": "a5c5b86",
    "bajas": "James Madison Dukes: sin bajas; Coastal Carolina Chanticleers: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "66-10",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -7630,7 +7551,11 @@
    "version": "a5c5b86",
    "bajas": "James Madison Dukes: sin bajas; Coastal Carolina Chanticleers: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "66-10",
+   "close_p": 0.8645,
+   "logged": true
   },
   {
    "market": "over",
@@ -7652,7 +7577,11 @@
    "version": "a5c5b86",
    "bajas": "Georgia State Panthers: sin bajas; Louisiana Ragin' Cajuns: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "38-40",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -7673,7 +7602,11 @@
    "version": "a5c5b86",
    "bajas": "Georgia State Panthers: sin bajas; Louisiana Ragin' Cajuns: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "38-40",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -7693,7 +7626,11 @@
    "version": "a5c5b86",
    "bajas": "Georgia State Panthers: sin bajas; Louisiana Ragin' Cajuns: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "38-40",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "over",
@@ -7715,7 +7652,11 @@
    "version": "a5c5b86",
    "bajas": "Missouri State Bears: sin bajas; Liberty Flames: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "29-52",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -7736,7 +7677,11 @@
    "version": "a5c5b86",
    "bajas": "Missouri State Bears: sin bajas; Liberty Flames: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "29-52",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "away",
@@ -7756,7 +7701,11 @@
    "version": "a5c5b86",
    "bajas": "Missouri State Bears: sin bajas; Liberty Flames: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "29-52",
+   "close_p": 0.8807,
+   "logged": true
   },
   {
    "market": "over",
@@ -7778,7 +7727,11 @@
    "version": "a5c5b86",
    "bajas": "Florida International Panthers: sin bajas; Sam Houston Bearkats: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "28-16",
+   "close_p": 0.4911,
+   "logged": true
   },
   {
    "market": "sph",
@@ -7799,7 +7752,11 @@
    "version": "a5c5b86",
    "bajas": "Florida International Panthers: sin bajas; Sam Houston Bearkats: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "28-16",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -7819,7 +7776,11 @@
    "version": "a5c5b86",
    "bajas": "Florida International Panthers: sin bajas; Sam Houston Bearkats: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "28-16",
+   "close_p": 0.7959,
+   "logged": true
   },
   {
    "market": "over",
@@ -7841,7 +7802,11 @@
    "version": "a5c5b86",
    "bajas": "Middle Tennessee Blue Raiders: sin bajas; New Mexico State Aggies: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "49-35",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -7862,7 +7827,11 @@
    "version": "a5c5b86",
    "bajas": "Middle Tennessee Blue Raiders: sin bajas; New Mexico State Aggies: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "49-35",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -7882,7 +7851,11 @@
    "version": "a5c5b86",
    "bajas": "Middle Tennessee Blue Raiders: sin bajas; New Mexico State Aggies: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "49-35",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "over",
@@ -35542,7 +35515,11 @@
    "version": "62a934a",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "4-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -42639,7 +42616,11 @@
     "confianza": null,
     "modelo": null
    },
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-0",
+   "close_p": 0.5674,
+   "logged": true
   },
   {
    "market": "D",
@@ -46475,7 +46456,11 @@
    "version": "13bdf99",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "3-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -48192,7 +48177,11 @@
     "confianza": null,
     "modelo": null
    },
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-1",
+   "close_p": 0.4517,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -50155,26 +50144,16 @@
    "start": "2026-11-28T22:22:00+00:00",
    "league": "🎮⚽ FC 27 · Portugal Primera",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 84.888 partidos)",
-    "Goles esperados: curuza 3.22 · KravaRK 2.69",
-    "Ganador: curuza 53% · empate 19% · KravaRK 29%",
-    "Total: más de 5.5 goles 54% · menos 46%",
-    "Hándicap curuza: −1.5 34% · −2.5 20%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: curuza ✅✅❌❌✅ | KravaRK ❌✅❌➖✅",
-    "• Partidos: curuza 1054 | KravaRK 617",
-    "• Liga: Portugal Primera",
-    "• Unibet: 1 2.14 · X 4.40 · 2 2.20 (sin margen 41%/20%/40%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.14 (+13%) · Paf España 2.14 (+13%)"
-   ],
    "context": "EA FC Esoccer Battle curuza vs KravaRK (Portugal Primera): goles esperados 3.22-2.69, 1X2 53%/19%/29%. Sin cuotas de casa.",
    "captured": "2026-11-28T22:18",
    "version": "17fef5c",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "4-2",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -50190,26 +50169,124 @@
    "start": "2026-11-28T22:31:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 84.888 partidos)",
-    "Goles esperados: Nightxx 4.95 · reddevil 2.27",
-    "Ganador: Nightxx 83% · empate 9% · reddevil 8%",
-    "Total: más de 7.5 goles 43% · menos 57%",
-    "Hándicap Nightxx: −1.5 67% · −2.5 52%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Nightxx ✅✅➖❌❌ | reddevil ✅❌✅✅❌",
-    "• Partidos: Nightxx 1207 | reddevil 198",
-    "• Liga: World Cup A",
-    "• Unibet: 1 1.29 · X 6.40 · 2 4.50 (sin margen 67%/14%/19%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.29 (+7%) · Paf España 1.29 (+7%)"
-   ],
    "context": "EA FC Esoccer Battle Nightxx vs reddevil (World Cup A): goles esperados 4.95-2.27, 1X2 83%/9%/8%. Sin cuotas de casa.",
    "captured": "2026-11-28T22:18",
    "version": "17fef5c",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "5-2",
+   "result": true,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "A",
+   "pick": "Noltzer",
+   "odds": 3.25,
+   "book": "Unibet",
+   "implied": 0.27,
+   "edge": 0.185,
+   "sin_stake": true,
+   "p": 0.365,
+   "key": "fc|2404130",
+   "match": "Dov1n vs Noltzer",
+   "start": "2026-11-28T23:02:00+00:00",
+   "league": "🎮⚽ FC 27 · Premier League",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 84.915 partidos)",
+    "Goles esperados: Dov1n 3.46 · Noltzer 3.08",
+    "Ganador: Dov1n 45% · empate 18% · Noltzer 36%",
+    "Total: más de 6.5 goles 48% · menos 52%",
+    "Hándicap Dov1n: −1.5 33% · −2.5 20%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Dov1n ✅✅✅✅✅ | Noltzer ❌✅❌✅✅",
+    "• Partidos: Dov1n 1239 | Noltzer 263",
+    "• Liga: Premier League",
+    "• Unibet: 1 1.67 · X 4.30 · 2 3.25 (sin margen 53%/20%/27%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 3.25 (+19%) · Paf España 3.25 (+19%)"
+   ],
+   "context": "EA FC Esoccer Battle Dov1n vs Noltzer (Premier League): goles esperados 3.46-3.08, 1X2 45%/18%/36%. Sin cuotas de casa.",
+   "captured": "2026-11-28T22:48",
+   "version": "eaf8f8c",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "anunciada": true
+  },
+  {
+   "market": "A",
+   "pick": "Dov1n",
+   "odds": 2.5,
+   "book": "Unibet",
+   "implied": 0.349,
+   "edge": 0.076,
+   "sin_stake": true,
+   "p": 0.431,
+   "key": "fc|2404129",
+   "match": "SpeciAL vs Dov1n",
+   "start": "2026-11-28T22:50:00+00:00",
+   "league": "🎮⚽ FC 27 · Premier League",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 84.915 partidos)",
+    "Goles esperados: SpeciAL 3.35 · Dov1n 3.53",
+    "Ganador: SpeciAL 39% · empate 18% · Dov1n 43%",
+    "Total: más de 6.5 goles 53% · menos 47%",
+    "Hándicap Dov1n: −1.5 30% · −2.5 18%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: SpeciAL ✅❌❌❌➖ | Dov1n ✅✅✅✅✅",
+    "• Partidos: SpeciAL 1175 | Dov1n 1239",
+    "• Liga: Premier League",
+    "• Unibet: 1 1.87 · X 4.70 · 2 2.50 (sin margen 47%/19%/35%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.50 (+8%) · Paf España 2.50 (+8%)"
+   ],
+   "context": "EA FC Esoccer Battle SpeciAL vs Dov1n (Premier League): goles esperados 3.35-3.53, 1X2 39%/18%/43%. Sin cuotas de casa.",
+   "captured": "2026-11-28T22:48",
+   "version": "eaf8f8c",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "anunciada": true
+  },
+  {
+   "market": "A",
+   "pick": "Simaponika",
+   "odds": 1.58,
+   "book": "Unibet",
+   "implied": 0.555,
+   "edge": 0.071,
+   "sin_stake": true,
+   "p": 0.678,
+   "key": "fc|2403749",
+   "match": "reddevil vs Simaponika",
+   "start": "2026-11-28T23:05:00+00:00",
+   "league": "🎮⚽ FC 27 · Serie A",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 84.915 partidos)",
+    "Goles esperados: reddevil 2.16 · Simaponika 3.54",
+    "Ganador: reddevil 16% · empate 16% · Simaponika 68%",
+    "Total: más de 5.5 goles 50% · menos 50%",
+    "Hándicap Simaponika: −1.5 47% · −2.5 31%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: reddevil ✅✅❌❌❌ | Simaponika ✅✅❌❌✅",
+    "• Partidos: reddevil 200 | Simaponika 1537",
+    "• Liga: Serie A",
+    "• Unibet: 1 3.15 · X 5.25 · 2 1.58 (sin margen 28%/17%/55%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 1.58 (+7%) · Paf España 1.58 (+7%)"
+   ],
+   "context": "EA FC Esoccer Battle reddevil vs Simaponika (Serie A): goles esperados 2.16-3.54, 1X2 16%/16%/68%. Sin cuotas de casa.",
+   "captured": "2026-11-28T22:48",
+   "version": "eaf8f8c",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "anunciada": true
   }
  ],
  "bank": {
@@ -50672,7 +50749,7 @@
  },
  "scoreboard_id": 156,
  "scoreboard_text": "📊 <b>MARCADOR DEL BOT</b>\n━━━━━━━━━━━━━━━\n🟩 Ganadas: <b>11</b> (37 %)\n🟥 Perdidas: <b>19</b> (63 %)\n⏳ En juego: 0\n\nÚltimas 30:\n🟥🟥🟥🟩🟥🟩🟥🟥🟥🟥🟥🟥🟥🟥🟩🟥🟥🟩🟩🟩🟩🟩🟥🟥🟥🟥🟩🟩🟥🟩\n━━━━━━━━━━━━━━━\n💵 Beneficio -17.17 $ · ROI -30.9 %\n📐 CLV medio +2.5 % (cuota cogida vs cierre)\n💰 Banca: <b>82.83 €</b> (-17.17 € desde 100 €) · libre 82.83 €{\"inline_keyboard\": [[{\"text\": \"\\ud83d\\udcc8 Ver historial completo y fallos\", \"url\": \"https://github.com/STAMFORD313/analista313/blob/main/ESTADISTICAS.md\"}], [{\"text\": \"\\u26bd F\\u00fatbol\", \"callback_data\": \"dep:futbol\"}, {\"text\": \"\\ud83c\\udfc0 NBA\\u00b7NCAA\", \"callback_data\": \"dep:nba\"}, {\"text\": \"\\ud83c\\udfc8 NFL\\u00b7NCAA\", \"callback_data\": \"dep:nfl\"}], [{\"text\": \"\\ud83c\\udfc6 Champions\\u00b7Europa\", \"callback_data\": \"dep:europa\"}, {\"text\": \"\\ud83c\\udfd2 NHL\", \"callback_data\": \"dep:nhl\"}, {\"text\": \"\\u26be MLB\", \"callback_data\": \"dep:mlb\"}], [{\"text\": \"\\ud83e\\udd4a UFC\", \"callback_data\": \"dep:ufc\"}, {\"text\": \"\\ud83c\\udfbe Tenis\", \"callback_data\": \"dep:tenis\"}, {\"text\": \"\\ud83c\\udfae CS2\", \"callback_data\": \"dep:cs2\"}], [{\"text\": \"\\ud83d\\udc09 Dota 2\", \"callback_data\": \"dep:dota2\"}, {\"text\": \"\\ud83e\\uddd9 LoL\", \"callback_data\": \"dep:lol\"}, {\"text\": \"\\ud83d\\udd2b R6 Siege\", \"callback_data\": \"dep:r6\"}], [{\"text\": \"\\ud83d\\udcf1 MLBB\", \"callback_data\": \"dep:mlbb\"}, {\"text\": \"\\ud83c\\udfae\\u26bd FC 27\", \"callback_data\": \"dep:fc\"}]]}",
- "fc_sent": "2026-11-28T18:32:03.351215+00:00",
+ "fc_sent": "2026-11-28T22:48:25.506709+00:00",
  "sgp": {
   "nfl|2026-11-29|Indianapolis Colts|New York Giants": {
    "match": "Indianapolis Colts vs New York Giants",
@@ -68270,7 +68347,8 @@
   "nba|2026-11-29|Chicago Bulls|Indiana Pacers",
   "nba|2026-11-29|Milwaukee Bucks|Oklahoma City Thunder",
   "nba|2026-11-29|Houston Rockets|Philadelphia 76ers",
-  "nba|2026-11-29|San Antonio Spurs|Boston Celtics"
+  "nba|2026-11-29|San Antonio Spurs|Boston Celtics",
+  "nba|2026-11-29|Cleveland Cavaliers|Miami Heat"
  ],
  "radar_date": "2026-11-28",
  "sgp_res_sent": "2026-11-28T00:35:05.658369+00:00"

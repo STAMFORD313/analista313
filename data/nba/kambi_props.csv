@@ -4244,3 +4244,7 @@ Point Spread - Including Overtime,San Antonio Spurs,OT_ONE,-5.5,1.95,2026-11-28T
 Point Spread - Including Overtime,Boston Celtics,OT_TWO,5.5,1.86,2026-11-28T22:14:01.816248+00:00,2026-11-29T21:00Z,San Antonio Spurs,Boston Celtics
 Moneyline - Including Overtime,San Antonio Spurs,OT_ONE,,1.48,2026-11-28T22:14:01.816248+00:00,2026-11-29T21:00Z,San Antonio Spurs,Boston Celtics
 Moneyline - Including Overtime,Boston Celtics,OT_TWO,,2.65,2026-11-28T22:14:01.816248+00:00,2026-11-29T21:00Z,San Antonio Spurs,Boston Celtics
+Moneyline - Including Overtime,Cleveland Cavaliers,OT_ONE,,1.77,2026-11-28T22:44:49.429189+00:00,2026-11-29T20:30Z,Cleveland Cavaliers,Miami Heat
+Moneyline - Including Overtime,Miami Heat,OT_TWO,,2.05,2026-11-28T22:44:49.429189+00:00,2026-11-29T20:30Z,Cleveland Cavaliers,Miami Heat
+Point Spread - Including Overtime,Cleveland Cavaliers,OT_ONE,-1.5,1.88,2026-11-28T22:44:49.429189+00:00,2026-11-29T20:30Z,Cleveland Cavaliers,Miami Heat
+Point Spread - Including Overtime,Miami Heat,OT_TWO,1.5,1.93,2026-11-28T22:44:49.429189+00:00,2026-11-29T20:30Z,Cleveland Cavaliers,Miami Heat
