@@ -1,82 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/11/2026 02:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## reddevil vs Nightxx — 29/11 · 02:51
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Nightxx** @ **1.30** (Unibet) · prob 81% vs casas 66% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 85.020 partidos)  
-Goles esperados: reddevil 2.47 · Nightxx 5.07  
-Ganador: reddevil 9% · empate 10% · Nightxx 81%  
-Total: más de 7.5 goles 48% · menos 52%  
-Hándicap Nightxx: −1.5 65% · −2.5 51%  
-🔎 **Claves**  
-• Forma: reddevil ➖❌❌❌✅ | Nightxx ✅✅✅✅❌  
-• Partidos: reddevil 209 | Nightxx 1219  
-• Liga: Champions League B  
-• Unibet: 1 4.40 · X 6.25 · 2 1.30 (sin margen 20%/14%/67%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.30 (+6%) · Paf España 1.30 (+6%)  
-
-## KravaRK vs curuza — 29/11 · 02:52
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana curuza** @ **2.00** (Unibet) · prob 56% vs casas 44% · ventaja +13%
-
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 85.037 partidos)  
-Goles esperados: KravaRK 2.75 · curuza 3.35  
-Ganador: KravaRK 26% · empate 18% · curuza 57%  
-Total: más de 6.5 goles 41% · menos 59%  
-Hándicap curuza: −1.5 35% · −2.5 21%  
-🔎 **Claves**  
-• Forma: KravaRK ✅✅❌❌✅ | curuza ✅✅✅❌➖  
-• Partidos: KravaRK 629 | curuza 1066  
-• Liga: Champions League A  
-• Unibet: 1 2.35 · X 4.50 · 2 2.00 (sin margen 37%/19%/44%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.00 (+13%) · Paf España 2.00 (+13%)  
-
-## Nightxx vs tizzy — 29/11 · 03:03
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **2.14** (Unibet) · prob 56% vs casas 41% · ventaja +19%
-
-- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 85.037 partidos)  
-Goles esperados: Nightxx 3.17 · tizzy 3.94  
-Ganador: Nightxx 28% · empate 16% · tizzy 56%  
-Total: más de 7.5 goles 42% · menos 58%  
-Hándicap tizzy: −1.5 39% · −2.5 25%  
-🔎 **Claves**  
-• Forma: Nightxx ✅✅✅❌✅ | tizzy ✅✅✅✅✅  
-• Partidos: Nightxx 1220 | tizzy 565  
-• Liga: Champions League B  
-• Unibet: 1 2.18 · X 4.50 · 2 2.14 (sin margen 40%/19%/41%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.14 (+19%) · Paf España 2.14 (+19%)  
-
-## curuza vs hrk — 29/11 · 03:04
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana curuza** @ **3.50** (Unibet) · prob 43% vs casas 25% · ventaja +50%
-
-- ❌ Valor: ventaja +50% (mín. 21% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 85.037 partidos)  
-Goles esperados: curuza 3.30 · hrk 3.24  
-Ganador: curuza 43% · empate 18% · hrk 39%  
-Total: más de 6.5 goles 48% · menos 52%  
-Hándicap curuza: −1.5 28% · −2.5 17%  
-🔎 **Claves**  
-• Forma: curuza ✅✅✅❌➖ | hrk ✅✅❌❌✅  
-• Partidos: curuza 1066 | hrk 1066  
-• Liga: Champions League A  
-• Unibet: 1 3.50 · X 3.80 · 2 1.68 (sin margen 25%/23%/52%) · ventaja +50%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.50 (+50%) · Paf España 3.50 (+50%)  
+Actualizado 29/11/2026 03:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## ssstasonn vs tizzy — 29/11 · 03:15
 
@@ -114,6 +38,25 @@ Hándicap zaha: −1.5 78% · −2.5 68%
 • Liga: LaLiga 2x6  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
+## tizzy vs Simaponika — 29/11 · 03:27
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.54** (Unibet) · prob 71% vs casas 57% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 85.052 partidos)  
+Goles esperados: tizzy 3.84 · Simaponika 2.25  
+Ganador: tizzy 71% · empate 14% · Simaponika 14%  
+Total: más de 6.5 goles 41% · menos 59%  
+Hándicap tizzy: −1.5 51% · −2.5 35%  
+🔎 **Claves**  
+• Forma: tizzy ✅✅✅✅✅ | Simaponika ❌✅❌➖❌  
+• Partidos: tizzy 566 | Simaponika 1549  
+• Liga: Champions League B  
+• Unibet: 1 1.54 · X 4.75 · 2 3.60 (sin margen 57%/19%/24%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.54 (+10%) · Paf España 1.54 (+10%)  
+
 ## reddevil vs tizzy — 29/11 · 03:39
 
 👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.14** (cuota justa (sin casa)) · prob 88% vs casas 88% · ventaja +0%
@@ -131,4 +74,42 @@ Hándicap tizzy: −1.5 72% · −2.5 58%
 • Partidos: reddevil 207 | tizzy 562  
 • Liga: Champions League B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## hrk vs kirman — 29/11 · 03:40
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana hrk** @ **3.60** (Unibet) · prob 34% vs casas 24% · ventaja +23%
+
+- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 85.052 partidos)  
+Goles esperados: hrk 2.83 · kirman 3.12  
+Ganador: hrk 34% · empate 19% · kirman 47%  
+Total: más de 5.5 goles 55% · menos 45%  
+Hándicap kirman: −1.5 30% · −2.5 18%  
+🔎 **Claves**  
+• Forma: hrk ❌❌✅✅➖ | kirman ❌➖✅❌❌  
+• Partidos: hrk 1068 | kirman 912  
+• Liga: Champions League A  
+• Unibet: 1 3.60 · X 4.90 · 2 1.53 (sin margen 24%/18%/58%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.60 (+23%) · Paf España 3.60 (+23%)  
+
+## KravaRK vs Skif — 29/11 · 03:40
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana Skif** @ **2.75** (Unibet) · prob 40% vs casas 32% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 85.052 partidos)  
+Goles esperados: KravaRK 3.09 · Skif 2.89  
+Ganador: KravaRK 41% · empate 19% · Skif 40%  
+Total: más de 5.5 goles 55% · menos 45%  
+Hándicap KravaRK: −1.5 29% · −2.5 17%  
+🔎 **Claves**  
+• Forma: KravaRK ❌❌✅❌➖ | Skif ✅➖➖✅➖  
+• Partidos: KravaRK 631 | Skif 877  
+• Liga: Champions League A  
+• Unibet: 1 1.88 · X 4.00 · 2 2.75 (sin margen 46%/22%/32%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.75 (+10%) · Paf España 2.75 (+10%)  
 
