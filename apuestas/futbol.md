@@ -1,42 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 01:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Instituto vs River Plate — 29/11 · 02:00
-
-👀 candidata · 🇦🇷 Liga Profesional · **Empate** @ **3.20** (Bet365) · prob 31% vs casas 31% · ventaja -1%
-
-- ❌ Valor: ventaja -1% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.94 - 1.27)  
-1 35% · X 28% · 2 37%  
-1X 63% · X2 65% · 12 72%  
-+1.5 65% · +2.5 38% · +3.5 18% · Ambos marcan 45%  
-Marcadores: 1-1 14% · 0-1 13% · 0-0 12% · 1-0 10%  
-🔎 **Claves**  
-• Forma: Instituto ✅✅➖➖✅ | River Plate ✅✅❌✅✅  
-• H2H: 6 desde 2023: 0V-1E-5D · 3.0 goles/partido · +2.5 en 67%  
-• Bajas: Instituto: sin bajas; River Plate: sin bajas  
-• Favorito de las casas: River Plate @ 2.15  
-
-## Atlas vs Toluca — 29/11 · 02:00
-
-👀 candidata · 🇲🇽 Liga MX · **Gana Atlas** @ **3.00** (Bet365) · prob 32% vs casas 32% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.16 - 1.69)  
-1 28% · X 26% · 2 46%  
-1X 54% · X2 72% · 12 74%  
-+1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 56%  
-Marcadores: 1-1 12% · 1-2 10% · 0-1 9% · 0-2 8%  
-🔎 **Claves**  
-• Forma: Atlas ✅✅❌➖❌ | Toluca ➖➖✅❌✅  
-• H2H: 30 desde 2012: 5V-10E-15D · 2.7 goles/partido · +2.5 en 43%  
-• Bajas: Atlas: 0 fuera, 1 duda; Toluca: sin bajas  
-• Favorito de las casas: Toluca @ 2.15  
+Actualizado 29/11/2026 02:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Los Angeles FC vs St. Louis City — 29/11 · 02:30
 

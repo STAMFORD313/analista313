@@ -1,24 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/11/2026 01:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 02:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## tizzy vs ssstasonn — 29/11 · 02:15
+## Simaponika vs tizzy — 29/11 · 02:27
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.12** (cuota justa (sin casa)) · prob 90% vs casas 90% · ventaja +0%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.63** (Unibet) · prob 70% vs casas 54% · ventaja +14%
 
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 84.980 partidos)  
-Goles esperados: tizzy 5.21 · ssstasonn 1.87  
-Ganador: tizzy 90% · empate 6% · ssstasonn 4%  
-Total: más de 7.5 goles 41% · menos 59%  
-Hándicap tizzy: −1.5 75% · −2.5 61%  
+📊 **Escenarios** (Poisson por jugador, 85.020 partidos)  
+Goles esperados: Simaponika 2.23 · tizzy 3.72  
+Ganador: Simaponika 15% · empate 15% · tizzy 70%  
+Total: más de 5.5 goles 55% · menos 45%  
+Hándicap tizzy: −1.5 49% · −2.5 33%  
 🔎 **Claves**  
-• Forma: tizzy ✅❌✅❌✅ | ssstasonn ❌✅✅➖❌  
-• Partidos: tizzy 560 | ssstasonn 1404  
+• Forma: Simaponika ❌✅❌❌❌ | tizzy ❌✅✅✅✅  
+• Partidos: Simaponika 1545 | tizzy 563  
 • Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+• Unibet: 1 3.40 · X 4.30 · 2 1.63 (sin margen 26%/20%/54%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.63 (+14%) · Paf España 1.63 (+14%)  
 
 ## tizzy vs reddevil — 29/11 · 02:39
 
@@ -37,6 +38,25 @@ Hándicap tizzy: −1.5 73% · −2.5 58%
 • Partidos: tizzy 560 | reddevil 206  
 • Liga: Champions League B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## reddevil vs Nightxx — 29/11 · 02:51
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Nightxx** @ **1.30** (Unibet) · prob 81% vs casas 66% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 85.020 partidos)  
+Goles esperados: reddevil 2.47 · Nightxx 5.07  
+Ganador: reddevil 9% · empate 10% · Nightxx 81%  
+Total: más de 7.5 goles 48% · menos 52%  
+Hándicap Nightxx: −1.5 65% · −2.5 51%  
+🔎 **Claves**  
+• Forma: reddevil ➖❌❌❌✅ | Nightxx ✅✅✅✅❌  
+• Partidos: reddevil 209 | Nightxx 1219  
+• Liga: Champions League B  
+• Unibet: 1 4.40 · X 6.25 · 2 1.30 (sin margen 20%/14%/67%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.30 (+6%) · Paf España 1.30 (+6%)  
 
 ## ssstasonn vs tizzy — 29/11 · 03:15
 

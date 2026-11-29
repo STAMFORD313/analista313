@@ -85044,20 +85044,20 @@ id,tournament_id,club1,club2,ht1,ht2
 2403291,263451,England,Brazil,,
 2403292,263451,Argentina,England,,
 2403293,263451,France,Spain,,
-2402966,263430,Paris,Man City,1,0
-2404236,263430,Real Madrid,Boca Juniors,1,2
-2404237,263430,Boca Juniors,Paris,0,2
-2402969,263430,Man City,River Plate,2,1
-2404238,263430,River Plate,Boca Juniors,0,3
-2402971,263430,Paris,Real Madrid,1,1
-2402972,263430,Real Madrid,River Plate,1,0
-2404239,263430,Boca Juniors,Man City,1,0
-2402974,263430,Man City,Real Madrid,2,1
-2402975,263430,River Plate,Paris,0,2
-2402976,263430,Man City,Paris,0,1
-2404240,263430,Boca Juniors,Real Madrid,0,3
-2404241,263430,Paris,Boca Juniors,1,0
-2402979,263430,River Plate,Man City,0,0
+2402966,263430,Paris,Man City,1.0,0.0
+2404236,263430,Real Madrid,Boca Juniors,1.0,2.0
+2404237,263430,Boca Juniors,Paris,0.0,2.0
+2402969,263430,Man City,River Plate,2.0,1.0
+2404238,263430,River Plate,Boca Juniors,0.0,3.0
+2402971,263430,Paris,Real Madrid,1.0,1.0
+2402972,263430,Real Madrid,River Plate,1.0,0.0
+2404239,263430,Boca Juniors,Man City,1.0,0.0
+2402974,263430,Man City,Real Madrid,2.0,1.0
+2402975,263430,River Plate,Paris,0.0,2.0
+2402976,263430,Man City,Paris,0.0,1.0
+2404240,263430,Boca Juniors,Real Madrid,0.0,3.0
+2404241,263430,Paris,Boca Juniors,1.0,0.0
+2402979,263430,River Plate,Man City,0.0,0.0
 2404242,263430,Boca Juniors,River Plate,,
 2402981,263430,Real Madrid,Paris,,
 2402982,263430,River Plate,Real Madrid,,

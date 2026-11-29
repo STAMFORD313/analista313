@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 29/11/2026 01:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 02:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Arizona Wildcats vs Arizona State Sun Devils — 29/11 · 03:00
 
