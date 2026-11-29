@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/11/2026 11:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## cl1vlind vs dor1an — 29/11 · 11:30
-
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana cl1vlind** @ **2.15** (Unibet) · prob 57% vs casas 40% · ventaja +22%
-
-- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 85.441 partidos)  
-Goles esperados: cl1vlind 3.12 · dor1an 2.52  
-Ganador: cl1vlind 57% · empate 18% · dor1an 25%  
-Total: más de 5.5 goles 49% · menos 51%  
-Hándicap cl1vlind: −1.5 34% · −2.5 20%  
-🔎 **Claves**  
-• Forma: cl1vlind ❌❌✅❌✅ | dor1an ✅➖❌❌❌  
-• Partidos: cl1vlind 975 | dor1an 527  
-• Liga: Bundesliga  
-• Unibet: 1 2.15 · X 3.20 · 2 2.65 (sin margen 40%/27%/33%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.15 (+22%) · Paf España 2.15 (+22%)  
-
-## Ganger_29 vs Totti — 29/11 · 11:36
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Totti** @ **2.70** (Unibet) · prob 45% vs casas 32% · ventaja +21%
-
-- ✅ Valor: ventaja +21% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 85.441 partidos)  
-Goles esperados: Ganger_29 2.89 · Totti 3.33  
-Ganador: Ganger_29 37% · empate 19% · Totti 45%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap Totti: −1.5 33% · −2.5 20%  
-🔎 **Claves**  
-• Forma: Ganger_29 ❌❌❌❌❌ | Totti ➖❌❌✅➖  
-• Partidos: Ganger_29 1189 | Totti 1279  
-• Liga: World Cup A  
-• Unibet: 1 1.83 · X 4.35 · 2 2.70 (sin margen 48%/20%/32%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.70 (+21%) · Paf España 2.70 (+21%)  
+Actualizado 29/11/2026 11:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## dor1an vs RuBIX — 29/11 · 11:42
 
@@ -78,6 +40,25 @@ Hándicap v1nn: −1.5 34% · −2.5 21%
 • Unibet: 1 2.17 · X 4.50 · 2 2.16 (sin margen 40%/19%/40%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.17 (+12%) · Paf España 2.17 (+12%)  
 
+## berg vs saportj — 29/11 · 11:44
+
+👀 candidata · 🎮⚽ FC 27 · CSL · **Empate** @ **6.10** (Unibet) · prob 19% vs casas 14% · ventaja +15%
+
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 85.459 partidos)  
+Goles esperados: berg 3.15 · saportj 2.93  
+Ganador: berg 35% · empate 19% · saportj 47%  
+Total: más de 6.5 goles 41% · menos 59%  
+Hándicap berg: −1.5 30% · −2.5 17%  
+🔎 **Claves**  
+• Forma: berg ✅❌✅✅❌ | saportj ❌❌➖➖➖  
+• Partidos: berg 1280 | saportj 1265  
+• Liga: CSL  
+• Unibet: 1 1.81 · X 6.10 · 2 2.38 (sin margen 49%/14%/37%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.10 (+15%) · Paf España 6.10 (+15%)  
+
 ## Wboy vs mko1919 — 29/11 · 11:51
 
 👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana mko1919** @ **4.10** (Unibet) · prob 32% vs casas 21% · ventaja +31%
@@ -115,4 +96,23 @@ Hándicap cl1vlind: −1.5 30% · −2.5 18%
 • Liga: Bundesliga  
 • Unibet: 1 3.20 · X 3.05 · 2 1.97 (sin margen 27%/29%/44%) · ventaja +38%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 3.20 (+38%) · Paf España 3.20 (+38%)  
+
+## Ganger_29 vs w1nkos — 29/11 · 12:00
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana w1nkos** @ **1.97** (Unibet) · prob 54% vs casas 44% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 85.459 partidos)  
+Goles esperados: Ganger_29 3.05 · w1nkos 3.92  
+Ganador: Ganger_29 29% · empate 17% · w1nkos 54%  
+Total: más de 6.5 goles 55% · menos 45%  
+Hándicap w1nkos: −1.5 40% · −2.5 26%  
+🔎 **Claves**  
+• Forma: Ganger_29 ❌❌❌❌✅ | w1nkos ✅✅❌➖✅  
+• Partidos: Ganger_29 1191 | w1nkos 1481  
+• Liga: World Cup A  
+• Unibet: 1 2.38 · X 4.60 · 2 1.97 (sin margen 37%/19%/44%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.97 (+7%) · Paf España 1.97 (+7%)  
 
