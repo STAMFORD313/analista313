@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 07:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Machida vs Verdy — 29/11 · 08:00
-
-👀 candidata · 🇯🇵 J1 League · **Gana Machida** @ **1.51** (Bet365) · prob 62% vs casas 62% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.22 - 0.67)  
-1 56% · X 26% · 2 18%  
-1X 82% · X2 44% · 12 74%  
-+1.5 57% · +2.5 29% · +3.5 12% · Ambos marcan 35%  
-Marcadores: 1-0 18% · 0-0 16% · 1-1 13% · 2-0 11%  
-🔎 **Claves**  
-• Forma: Machida ✅➖➖➖➖ | Verdy ✅✅✅➖❌  
-• H2H: 4 desde 2024: 3V-0E-1D · 2.0 goles/partido · +2.5 en 25%  
-• Bajas: Machida: sin bajas; Verdy: sin bajas  
-• Favorito de las casas: Machida @ 1.51  
+Actualizado 29/11/2026 08:07 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Corum vs Kocaelispor — 29/11 · 11:30
 
