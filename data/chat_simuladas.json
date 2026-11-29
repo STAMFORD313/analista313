@@ -4569,7 +4569,9 @@
     "away": "Liverpool",
     "txt": "Menos de 3.5 tarjetas",
     "odds": 2.5,
-    "p": 0.42517165629813447
+    "p": 0.42517165629813447,
+    "ok": true,
+    "por": "hubo 3 tarjetas"
    },
    {
     "code": "N1",
@@ -4578,7 +4580,9 @@
     "away": "Ajax Amsterdam",
     "txt": "Menos de 3.5 tarjetas",
     "odds": 2.48,
-    "p": 0.4267271315148039
+    "p": 0.4267271315148039,
+    "ok": true,
+    "por": "hubo 1 tarjetas"
    }
   ],
   "odds": 17.05,
@@ -4748,7 +4752,9 @@
     "away": "BAKS",
     "txt": "Gana BAKS",
     "odds": 2.4,
-    "p": 0.4550777777777777
+    "p": 0.4550777777777777,
+    "ok": false,
+    "por": "ganó Butterfly 2-1"
    },
    {
     "code": "E1",
@@ -4757,7 +4763,9 @@
     "away": "Cardiff City",
     "txt": "Menos de 4.5 tarjetas",
     "odds": 2.05,
-    "p": 0.5108398552205613
+    "p": 0.5108398552205613,
+    "ok": true,
+    "por": "hubo 3 tarjetas"
    },
    {
     "code": null,
@@ -4766,15 +4774,18 @@
     "away": "AD Ceuta",
     "txt": "Gana Granada",
     "odds": 1.7,
-    "p": 0.6087
+    "p": 0.6087,
+    "ok": true,
+    "por": "ganó Granada, acabó 3-1",
+    "clv": -0.021
    }
   ],
   "odds": 16.31,
   "p": 0.07481402388655946,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261129101137960879",
