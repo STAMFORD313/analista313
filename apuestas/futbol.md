@@ -1,610 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 16:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Salzburg vs LASK — 29/11 · 17:00
-
-👀 candidata · 🇦🇹 Bundesliga · **Gana LASK** @ **2.65** (Bet365) · prob 36% vs casas 36% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.96 - 1.33)  
-1 48% · X 25% · 2 27%  
-1X 73% · X2 52% · 12 75%  
-+1.5 85% · +2.5 64% · +3.5 42% · Ambos marcan 64%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 7% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Salzburg ✅✅✅✅❌ | LASK ✅❌✅✅✅  
-• H2H: 33 desde 2017: 19V-7E-7D · 3.0 goles/partido · +2.5 en 58%  
-• Bajas: Salzburg: sin bajas; LASK: sin bajas  
-• Favorito de las casas: Salzburg @ 2.40  
-
-## Brann vs Kristiansund — 29/11 · 17:00
-
-👀 candidata · 🇳🇴 Eliteserien · **Gana Brann** @ **1.57** (Bet365) · prob 62% vs casas 62% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.16 - 1.03)  
-1 60% · X 22% · 2 18%  
-1X 82% · X2 40% · 12 78%  
-+1.5 83% · +2.5 62% · +3.5 40% · Ambos marcan 57%  
-Marcadores: 2-1 10% · 2-0 10% · 1-1 10% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Brann ❌❌✅➖✅ | Kristiansund ❌➖✅✅➖  
-• H2H: 15 desde 2017: 5V-4E-6D · 3.3 goles/partido · +2.5 en 67%  
-• Bajas: Brann: sin bajas; Kristiansund: sin bajas  
-• Favorito de las casas: Brann @ 1.57  
-
-## Sandefjord vs Tromso — 29/11 · 17:00
-
-👀 candidata · 🇳🇴 Eliteserien · **Empate** @ **3.70** (Bet365) · prob 26% vs casas 26% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.56 - 1.30)  
-1 39% · X 28% · 2 33%  
-1X 67% · X2 61% · 12 72%  
-+1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 58%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Sandefjord ❌❌✅➖➖ | Tromso ➖❌❌❌✅  
-• H2H: 17 desde 2015: 5V-6E-6D · 2.4 goles/partido · +2.5 en 47%  
-• Bajas: Sandefjord: sin bajas; Tromso: sin bajas  
-• Favorito de las casas: Sandefjord @ 2.40  
-
-## Start vs Sarpsborg 08 — 29/11 · 17:00
-
-👀 candidata · 🇳🇴 Eliteserien · **Gana Start** @ **2.50** (Bet365) · prob 38% vs casas 38% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.33 - 1.52)  
-1 35% · X 27% · 2 38%  
-1X 62% · X2 65% · 12 73%  
-+1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 58%  
-Marcadores: 1-1 12% · 1-2 9% · 0-1 8% · 2-1 8%  
-🔎 **Claves**  
-• Forma: Start ❌✅❌❌✅ | Sarpsborg 08 ❌✅❌❌❌  
-• H2H: 13 desde 2013: 3V-3E-7D · 2.8 goles/partido · +2.5 en 54%  
-• Bajas: Start: sin bajas; Sarpsborg 08: sin bajas  
-• Favorito de las casas: Start @ 2.50  
-
-## Fenerbahce vs Erzurumspor — 29/11 · 17:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Gana Fenerbahce** @ **1.27** (Bwin) · prob 77% vs casas 77% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.48 - 0.98)  
-1 76% · X 16% · 2 8%  
-1X 92% · X2 24% · 12 84%  
-+1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 58%  
-Marcadores: 2-0 10% · 2-1 9% · 3-0 8% · 1-1 8%  
-🔎 **Claves**  
-• Forma: Fenerbahce ✅❌❌✅➖ | Erzurumspor ✅✅❌❌❌  
-• H2H: sin precedentes  
-• Bajas: Fenerbahce: 2 fuera, 0 duda (Archie Brown, Nathan Ake); Erzurumspor: sin bajas  
-• Favorito de las casas: Fenerbahce @ 1.27  
-📐 **Estadísticas esperadas**  
-Córners 7.1 - 3.1: total +9.5 55% · Fenerbahce +5.5 64% · Erzurumspor +4.5 21%  
-Tarjetas 1.8 - 2.7: total +4.5 47% · Fenerbahce +2.5 28% · Erzurumspor +2.5 51%  
-Faltas 11.1 - 12.4: total +26.5 28% · Fenerbahce +13.5 24% · Erzurumspor +13.5 36%  
-Tiros a puerta 7.5 - 3.0: total +9.5 59% · Fenerbahce +5.5 72% · Erzurumspor +4.5 20%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Erzurumspor + Menos de 4.5 córners de Erzurumspor + Menos de 13.5 faltas de Fenerbahce → prob. 49%, cuota justa 2.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Erzurumspor + Menos de 4.5 córners de Erzurumspor + Menos de 13.5 faltas de Fenerbahce + Menos de 2.5 tarjetas de Fenerbahce + Más de 2.5 goles → prob. 24%, cuota justa 4.20  
-
-## Fenerbahce vs Erzurumspor — 29/11 · 17:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Más de 2.5 córners de Erzurumspor** @ **1.84** (Unibet) · prob 53% vs casas 50% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.48 - 0.98)  
-1 76% · X 16% · 2 8%  
-1X 92% · X2 24% · 12 84%  
-+1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 58%  
-Marcadores: 2-0 10% · 2-1 9% · 3-0 8% · 1-1 8%  
-🔎 **Claves**  
-• Forma: Fenerbahce ✅❌❌✅➖ | Erzurumspor ✅✅❌❌❌  
-• H2H: sin precedentes  
-• Bajas: Fenerbahce: 2 fuera, 0 duda (Archie Brown, Nathan Ake); Erzurumspor: sin bajas  
-• Favorito de las casas: Fenerbahce @ 1.27  
-📐 **Estadísticas esperadas**  
-Córners 7.1 - 3.1: total +9.5 55% · Fenerbahce +5.5 64% · Erzurumspor +4.5 21%  
-Tarjetas 1.8 - 2.7: total +4.5 47% · Fenerbahce +2.5 28% · Erzurumspor +2.5 51%  
-Faltas 11.1 - 12.4: total +26.5 28% · Fenerbahce +13.5 24% · Erzurumspor +13.5 36%  
-Tiros a puerta 7.5 - 3.0: total +9.5 59% · Fenerbahce +5.5 72% · Erzurumspor +4.5 20%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Erzurumspor + Menos de 4.5 córners de Erzurumspor + Menos de 13.5 faltas de Fenerbahce → prob. 49%, cuota justa 2.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Erzurumspor + Menos de 4.5 córners de Erzurumspor + Menos de 13.5 faltas de Fenerbahce + Menos de 2.5 tarjetas de Fenerbahce + Más de 2.5 goles → prob. 24%, cuota justa 4.20  
-
-## Fenerbahce vs Erzurumspor — 29/11 · 17:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Menos de 3.5 córners de Erzurumspor** @ **1.36** (Unibet) · prob 66% vs casas 67% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.48 - 0.98)  
-1 76% · X 16% · 2 8%  
-1X 92% · X2 24% · 12 84%  
-+1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 58%  
-Marcadores: 2-0 10% · 2-1 9% · 3-0 8% · 1-1 8%  
-🔎 **Claves**  
-• Forma: Fenerbahce ✅❌❌✅➖ | Erzurumspor ✅✅❌❌❌  
-• H2H: sin precedentes  
-• Bajas: Fenerbahce: 2 fuera, 0 duda (Archie Brown, Nathan Ake); Erzurumspor: sin bajas  
-• Favorito de las casas: Fenerbahce @ 1.27  
-📐 **Estadísticas esperadas**  
-Córners 7.1 - 3.1: total +9.5 55% · Fenerbahce +5.5 64% · Erzurumspor +4.5 21%  
-Tarjetas 1.8 - 2.7: total +4.5 47% · Fenerbahce +2.5 28% · Erzurumspor +2.5 51%  
-Faltas 11.1 - 12.4: total +26.5 28% · Fenerbahce +13.5 24% · Erzurumspor +13.5 36%  
-Tiros a puerta 7.5 - 3.0: total +9.5 59% · Fenerbahce +5.5 72% · Erzurumspor +4.5 20%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Erzurumspor + Menos de 4.5 córners de Erzurumspor + Menos de 13.5 faltas de Fenerbahce → prob. 49%, cuota justa 2.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Erzurumspor + Menos de 4.5 córners de Erzurumspor + Menos de 13.5 faltas de Fenerbahce + Menos de 2.5 tarjetas de Fenerbahce + Más de 2.5 goles → prob. 24%, cuota justa 4.20  
-
-## Fenerbahce vs Erzurumspor — 29/11 · 17:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Más de 8.5 córners** @ **1.49** (Unibet) · prob 64% vs casas 62% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.48 - 0.98)  
-1 76% · X 16% · 2 8%  
-1X 92% · X2 24% · 12 84%  
-+1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 58%  
-Marcadores: 2-0 10% · 2-1 9% · 3-0 8% · 1-1 8%  
-🔎 **Claves**  
-• Forma: Fenerbahce ✅❌❌✅➖ | Erzurumspor ✅✅❌❌❌  
-• H2H: sin precedentes  
-• Bajas: Fenerbahce: 2 fuera, 0 duda (Archie Brown, Nathan Ake); Erzurumspor: sin bajas  
-• Favorito de las casas: Fenerbahce @ 1.27  
-📐 **Estadísticas esperadas**  
-Córners 7.1 - 3.1: total +9.5 55% · Fenerbahce +5.5 64% · Erzurumspor +4.5 21%  
-Tarjetas 1.8 - 2.7: total +4.5 47% · Fenerbahce +2.5 28% · Erzurumspor +2.5 51%  
-Faltas 11.1 - 12.4: total +26.5 28% · Fenerbahce +13.5 24% · Erzurumspor +13.5 36%  
-Tiros a puerta 7.5 - 3.0: total +9.5 59% · Fenerbahce +5.5 72% · Erzurumspor +4.5 20%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Erzurumspor + Menos de 4.5 córners de Erzurumspor + Menos de 13.5 faltas de Fenerbahce → prob. 49%, cuota justa 2.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Erzurumspor + Menos de 4.5 córners de Erzurumspor + Menos de 13.5 faltas de Fenerbahce + Menos de 2.5 tarjetas de Fenerbahce + Más de 2.5 goles → prob. 24%, cuota justa 4.20  
-
-## Fenerbahce vs Erzurumspor — 29/11 · 17:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Menos de 11.5 córners** @ **1.37** (Unibet) · prob 68% vs casas 67% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.48 - 0.98)  
-1 76% · X 16% · 2 8%  
-1X 92% · X2 24% · 12 84%  
-+1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 58%  
-Marcadores: 2-0 10% · 2-1 9% · 3-0 8% · 1-1 8%  
-🔎 **Claves**  
-• Forma: Fenerbahce ✅❌❌✅➖ | Erzurumspor ✅✅❌❌❌  
-• H2H: sin precedentes  
-• Bajas: Fenerbahce: 2 fuera, 0 duda (Archie Brown, Nathan Ake); Erzurumspor: sin bajas  
-• Favorito de las casas: Fenerbahce @ 1.27  
-📐 **Estadísticas esperadas**  
-Córners 7.1 - 3.1: total +9.5 55% · Fenerbahce +5.5 64% · Erzurumspor +4.5 21%  
-Tarjetas 1.8 - 2.7: total +4.5 47% · Fenerbahce +2.5 28% · Erzurumspor +2.5 51%  
-Faltas 11.1 - 12.4: total +26.5 28% · Fenerbahce +13.5 24% · Erzurumspor +13.5 36%  
-Tiros a puerta 7.5 - 3.0: total +9.5 59% · Fenerbahce +5.5 72% · Erzurumspor +4.5 20%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Erzurumspor + Menos de 4.5 córners de Erzurumspor + Menos de 13.5 faltas de Fenerbahce → prob. 49%, cuota justa 2.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Erzurumspor + Menos de 4.5 córners de Erzurumspor + Menos de 13.5 faltas de Fenerbahce + Menos de 2.5 tarjetas de Fenerbahce + Más de 2.5 goles → prob. 24%, cuota justa 4.20  
-
-## Fenerbahce vs Erzurumspor — 29/11 · 17:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Más de 5.5 córners de Fenerbahce** @ **1.44** (Unibet) · prob 64% vs casas 64% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.48 - 0.98)  
-1 76% · X 16% · 2 8%  
-1X 92% · X2 24% · 12 84%  
-+1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 58%  
-Marcadores: 2-0 10% · 2-1 9% · 3-0 8% · 1-1 8%  
-🔎 **Claves**  
-• Forma: Fenerbahce ✅❌❌✅➖ | Erzurumspor ✅✅❌❌❌  
-• H2H: sin precedentes  
-• Bajas: Fenerbahce: 2 fuera, 0 duda (Archie Brown, Nathan Ake); Erzurumspor: sin bajas  
-• Favorito de las casas: Fenerbahce @ 1.27  
-📐 **Estadísticas esperadas**  
-Córners 7.1 - 3.1: total +9.5 55% · Fenerbahce +5.5 64% · Erzurumspor +4.5 21%  
-Tarjetas 1.8 - 2.7: total +4.5 47% · Fenerbahce +2.5 28% · Erzurumspor +2.5 51%  
-Faltas 11.1 - 12.4: total +26.5 28% · Fenerbahce +13.5 24% · Erzurumspor +13.5 36%  
-Tiros a puerta 7.5 - 3.0: total +9.5 59% · Fenerbahce +5.5 72% · Erzurumspor +4.5 20%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Erzurumspor + Menos de 4.5 córners de Erzurumspor + Menos de 13.5 faltas de Fenerbahce → prob. 49%, cuota justa 2.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Erzurumspor + Menos de 4.5 córners de Erzurumspor + Menos de 13.5 faltas de Fenerbahce + Menos de 2.5 tarjetas de Fenerbahce + Más de 2.5 goles → prob. 24%, cuota justa 4.20  
-
-## Fenerbahce vs Erzurumspor — 29/11 · 17:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Menos de 7.5 córners de Fenerbahce** @ **1.58** (Unibet) · prob 59% vs casas 58% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.48 - 0.98)  
-1 76% · X 16% · 2 8%  
-1X 92% · X2 24% · 12 84%  
-+1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 58%  
-Marcadores: 2-0 10% · 2-1 9% · 3-0 8% · 1-1 8%  
-🔎 **Claves**  
-• Forma: Fenerbahce ✅❌❌✅➖ | Erzurumspor ✅✅❌❌❌  
-• H2H: sin precedentes  
-• Bajas: Fenerbahce: 2 fuera, 0 duda (Archie Brown, Nathan Ake); Erzurumspor: sin bajas  
-• Favorito de las casas: Fenerbahce @ 1.27  
-📐 **Estadísticas esperadas**  
-Córners 7.1 - 3.1: total +9.5 55% · Fenerbahce +5.5 64% · Erzurumspor +4.5 21%  
-Tarjetas 1.8 - 2.7: total +4.5 47% · Fenerbahce +2.5 28% · Erzurumspor +2.5 51%  
-Faltas 11.1 - 12.4: total +26.5 28% · Fenerbahce +13.5 24% · Erzurumspor +13.5 36%  
-Tiros a puerta 7.5 - 3.0: total +9.5 59% · Fenerbahce +5.5 72% · Erzurumspor +4.5 20%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Erzurumspor + Menos de 4.5 córners de Erzurumspor + Menos de 13.5 faltas de Fenerbahce → prob. 49%, cuota justa 2.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Erzurumspor + Menos de 4.5 córners de Erzurumspor + Menos de 13.5 faltas de Fenerbahce + Menos de 2.5 tarjetas de Fenerbahce + Más de 2.5 goles → prob. 24%, cuota justa 4.20  
-
-## Toulouse vs Rennes — 29/11 · 17:15
-
-👀 candidata · 🇫🇷 Ligue 1 · **Más de 2.5 goles** @ **1.73** (Bet365) · prob 57% vs casas 57% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ goles» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.58 - 1.57)  
-1 38% · X 28% · 2 34%  
-1X 66% · X2 62% · 12 72%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 8% · 1-2 8% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Toulouse ✅➖❌✅➖ | Rennes ❌✅❌❌➖  
-• H2H: 38 desde 2005: 12V-9E-17D · 2.8 goles/partido · +2.5 en 61%  
-• Bajas: Toulouse: 1 fuera, 1 duda (Aron Doennum); Rennes: 2 fuera, 1 duda (Adrien Thomasson, Brice Samba)  
-• Favorito de las casas: Toulouse @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.5: total +10.5 37% · Toulouse +5.5 39% · Rennes +4.5 46%  
-Tarjetas 2.2 - 2.1: total +4.5 43% · Toulouse +2.5 37% · Rennes +2.5 36%  
-Faltas 13.4 - 13.2: total +24.5 64% · Toulouse +11.5 68% · Rennes +12.5 56%  
-Tiros a puerta 5.1 - 4.5: total +9.5 49% · Toulouse +5.5 40% · Rennes +4.5 46%  
-🧩 Crear apuesta: Más de 11.5 faltas de Toulouse + Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners → prob. 28%, cuota justa 3.62 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 11.5 faltas de Toulouse + Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Toulouse → prob. 10%, cuota justa 10.41  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Toulouse): cuota Unibet aprox. 4.22 (producto de piernas) · prob. 26% · ventaja +10% → 1 u en la banca de simulación  
-
-## Sampdoria vs Cremonese — 29/11 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Cremonese -0 (hándicap asiático)** @ **1.90** (mejor del mercado) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.97 - 1.16)  
-1 35% · X 31% · 2 34%  
-1X 66% · X2 65% · 12 69%  
-+1.5 63% · +2.5 36% · +3.5 17% · Ambos marcan 43%  
-Marcadores: 1-1 14% · 0-1 13% · 0-0 13% · 1-0 11%  
-🔎 **Claves**  
-• Forma: Sampdoria ❌✅✅✅✅ | Cremonese ✅✅✅❌❌  
-• H2H: 6 desde 2022: 1V-3E-2D · 2.2 goles/partido · +2.5 en 33%  
-• Bajas: Sampdoria: 0 fuera, 3 duda; Cremonese: 3 fuera, 0 duda (Marco Nasti, Federico Bonazzoli, Matteo Bianchetti)  
-• Favorito de las casas: Sampdoria @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 4.9 - 4.2: total +9.5 43% · Sampdoria +5.5 36% · Cremonese +4.5 41%  
-Tarjetas 2.5 - 2.7: total +4.5 58% · Sampdoria +2.5 45% · Cremonese +2.5 51%  
-Faltas 13.2 - 14.0: total +27.5 46% · Sampdoria +13.5 45% · Cremonese +13.5 53%  
-Tiros a puerta 4.1 - 3.8: total +8.5 40% · Sampdoria +5.5 24% · Cremonese +4.5 34%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Sampdoria + Menos de 2.5 goles + Menos de 5.5 córners de Sampdoria → prob. 35%, cuota justa 2.83 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Sampdoria + Menos de 2.5 goles + Menos de 5.5 córners de Sampdoria + Más de 4.5 tarjetas + Menos de 13.5 faltas de Sampdoria → prob. 9%, cuota justa 10.86  
-
-## Toulouse vs Rennes — 29/11 · 17:15
-
-👀 candidata · 🇫🇷 Ligue 1 · **Más de 7.5 córners** @ **1.26** (Unibet) · prob 73% vs casas 73% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.58 - 1.57)  
-1 38% · X 28% · 2 34%  
-1X 66% · X2 62% · 12 72%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 8% · 1-2 8% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Toulouse ✅➖❌✅➖ | Rennes ❌✅❌❌➖  
-• H2H: 38 desde 2005: 12V-9E-17D · 2.8 goles/partido · +2.5 en 61%  
-• Bajas: Toulouse: 1 fuera, 1 duda (Aron Doennum); Rennes: 2 fuera, 1 duda (Adrien Thomasson, Brice Samba)  
-• Favorito de las casas: Toulouse @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.5: total +10.5 37% · Toulouse +5.5 39% · Rennes +4.5 46%  
-Tarjetas 2.2 - 2.1: total +4.5 43% · Toulouse +2.5 37% · Rennes +2.5 36%  
-Faltas 13.4 - 13.2: total +24.5 64% · Toulouse +11.5 68% · Rennes +12.5 56%  
-Tiros a puerta 5.1 - 4.5: total +9.5 49% · Toulouse +5.5 40% · Rennes +4.5 46%  
-🧩 Crear apuesta: Más de 11.5 faltas de Toulouse + Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners → prob. 28%, cuota justa 3.62 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 11.5 faltas de Toulouse + Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Toulouse → prob. 10%, cuota justa 10.41  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Toulouse): cuota Unibet aprox. 4.22 (producto de piernas) · prob. 26% · ventaja +10% → 1 u en la banca de simulación  
-
-## Toulouse vs Rennes — 29/11 · 17:15
-
-👀 candidata · 🇫🇷 Ligue 1 · **Menos de 11.5 córners** @ **1.34** (Unibet) · prob 71% vs casas 68% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.58 - 1.57)  
-1 38% · X 28% · 2 34%  
-1X 66% · X2 62% · 12 72%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 8% · 1-2 8% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Toulouse ✅➖❌✅➖ | Rennes ❌✅❌❌➖  
-• H2H: 38 desde 2005: 12V-9E-17D · 2.8 goles/partido · +2.5 en 61%  
-• Bajas: Toulouse: 1 fuera, 1 duda (Aron Doennum); Rennes: 2 fuera, 1 duda (Adrien Thomasson, Brice Samba)  
-• Favorito de las casas: Toulouse @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.5: total +10.5 37% · Toulouse +5.5 39% · Rennes +4.5 46%  
-Tarjetas 2.2 - 2.1: total +4.5 43% · Toulouse +2.5 37% · Rennes +2.5 36%  
-Faltas 13.4 - 13.2: total +24.5 64% · Toulouse +11.5 68% · Rennes +12.5 56%  
-Tiros a puerta 5.1 - 4.5: total +9.5 49% · Toulouse +5.5 40% · Rennes +4.5 46%  
-🧩 Crear apuesta: Más de 11.5 faltas de Toulouse + Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners → prob. 28%, cuota justa 3.62 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 11.5 faltas de Toulouse + Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Toulouse → prob. 10%, cuota justa 10.41  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Toulouse): cuota Unibet aprox. 4.22 (producto de piernas) · prob. 26% · ventaja +10% → 1 u en la banca de simulación  
-
-## Toulouse vs Rennes — 29/11 · 17:15
-
-👀 candidata · 🇫🇷 Ligue 1 · **Más de 2.5 córners de Rennes** @ **1.19** (Unibet) · prob 77% vs casas 77% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.58 - 1.57)  
-1 38% · X 28% · 2 34%  
-1X 66% · X2 62% · 12 72%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 8% · 1-2 8% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Toulouse ✅➖❌✅➖ | Rennes ❌✅❌❌➖  
-• H2H: 38 desde 2005: 12V-9E-17D · 2.8 goles/partido · +2.5 en 61%  
-• Bajas: Toulouse: 1 fuera, 1 duda (Aron Doennum); Rennes: 2 fuera, 1 duda (Adrien Thomasson, Brice Samba)  
-• Favorito de las casas: Toulouse @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.5: total +10.5 37% · Toulouse +5.5 39% · Rennes +4.5 46%  
-Tarjetas 2.2 - 2.1: total +4.5 43% · Toulouse +2.5 37% · Rennes +2.5 36%  
-Faltas 13.4 - 13.2: total +24.5 64% · Toulouse +11.5 68% · Rennes +12.5 56%  
-Tiros a puerta 5.1 - 4.5: total +9.5 49% · Toulouse +5.5 40% · Rennes +4.5 46%  
-🧩 Crear apuesta: Más de 11.5 faltas de Toulouse + Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners → prob. 28%, cuota justa 3.62 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 11.5 faltas de Toulouse + Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Toulouse → prob. 10%, cuota justa 10.41  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Toulouse): cuota Unibet aprox. 4.22 (producto de piernas) · prob. 26% · ventaja +10% → 1 u en la banca de simulación  
-
-## Toulouse vs Rennes — 29/11 · 17:15
-
-👀 candidata · 🇫🇷 Ligue 1 · **Menos de 5.5 córners de Rennes** @ **1.42** (Unibet) · prob 67% vs casas 65% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.58 - 1.57)  
-1 38% · X 28% · 2 34%  
-1X 66% · X2 62% · 12 72%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 8% · 1-2 8% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Toulouse ✅➖❌✅➖ | Rennes ❌✅❌❌➖  
-• H2H: 38 desde 2005: 12V-9E-17D · 2.8 goles/partido · +2.5 en 61%  
-• Bajas: Toulouse: 1 fuera, 1 duda (Aron Doennum); Rennes: 2 fuera, 1 duda (Adrien Thomasson, Brice Samba)  
-• Favorito de las casas: Toulouse @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.5: total +10.5 37% · Toulouse +5.5 39% · Rennes +4.5 46%  
-Tarjetas 2.2 - 2.1: total +4.5 43% · Toulouse +2.5 37% · Rennes +2.5 36%  
-Faltas 13.4 - 13.2: total +24.5 64% · Toulouse +11.5 68% · Rennes +12.5 56%  
-Tiros a puerta 5.1 - 4.5: total +9.5 49% · Toulouse +5.5 40% · Rennes +4.5 46%  
-🧩 Crear apuesta: Más de 11.5 faltas de Toulouse + Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners → prob. 28%, cuota justa 3.62 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 11.5 faltas de Toulouse + Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Toulouse → prob. 10%, cuota justa 10.41  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Toulouse): cuota Unibet aprox. 4.22 (producto de piernas) · prob. 26% · ventaja +10% → 1 u en la banca de simulación  
-
-## Toulouse vs Rennes — 29/11 · 17:15
-
-👀 candidata · 🇫🇷 Ligue 1 · **Más de 2.5 córners de Toulouse** @ **1.16** (Unibet) · prob 81% vs casas 80% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.58 - 1.57)  
-1 38% · X 28% · 2 34%  
-1X 66% · X2 62% · 12 72%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 8% · 1-2 8% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Toulouse ✅➖❌✅➖ | Rennes ❌✅❌❌➖  
-• H2H: 38 desde 2005: 12V-9E-17D · 2.8 goles/partido · +2.5 en 61%  
-• Bajas: Toulouse: 1 fuera, 1 duda (Aron Doennum); Rennes: 2 fuera, 1 duda (Adrien Thomasson, Brice Samba)  
-• Favorito de las casas: Toulouse @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.5: total +10.5 37% · Toulouse +5.5 39% · Rennes +4.5 46%  
-Tarjetas 2.2 - 2.1: total +4.5 43% · Toulouse +2.5 37% · Rennes +2.5 36%  
-Faltas 13.4 - 13.2: total +24.5 64% · Toulouse +11.5 68% · Rennes +12.5 56%  
-Tiros a puerta 5.1 - 4.5: total +9.5 49% · Toulouse +5.5 40% · Rennes +4.5 46%  
-🧩 Crear apuesta: Más de 11.5 faltas de Toulouse + Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners → prob. 28%, cuota justa 3.62 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 11.5 faltas de Toulouse + Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Toulouse → prob. 10%, cuota justa 10.41  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Toulouse): cuota Unibet aprox. 4.22 (producto de piernas) · prob. 26% · ventaja +10% → 1 u en la banca de simulación  
-
-## Toulouse vs Rennes — 29/11 · 17:15
-
-👀 candidata · 🇫🇷 Ligue 1 · **Menos de 7.5 córners de Toulouse** @ **1.16** (Unibet) · prob 80% vs casas 79% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.58 - 1.57)  
-1 38% · X 28% · 2 34%  
-1X 66% · X2 62% · 12 72%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 8% · 1-2 8% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Toulouse ✅➖❌✅➖ | Rennes ❌✅❌❌➖  
-• H2H: 38 desde 2005: 12V-9E-17D · 2.8 goles/partido · +2.5 en 61%  
-• Bajas: Toulouse: 1 fuera, 1 duda (Aron Doennum); Rennes: 2 fuera, 1 duda (Adrien Thomasson, Brice Samba)  
-• Favorito de las casas: Toulouse @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.5: total +10.5 37% · Toulouse +5.5 39% · Rennes +4.5 46%  
-Tarjetas 2.2 - 2.1: total +4.5 43% · Toulouse +2.5 37% · Rennes +2.5 36%  
-Faltas 13.4 - 13.2: total +24.5 64% · Toulouse +11.5 68% · Rennes +12.5 56%  
-Tiros a puerta 5.1 - 4.5: total +9.5 49% · Toulouse +5.5 40% · Rennes +4.5 46%  
-🧩 Crear apuesta: Más de 11.5 faltas de Toulouse + Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners → prob. 28%, cuota justa 3.62 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 11.5 faltas de Toulouse + Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Toulouse → prob. 10%, cuota justa 10.41  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Toulouse): cuota Unibet aprox. 4.22 (producto de piernas) · prob. 26% · ventaja +10% → 1 u en la banca de simulación  
-
-## Sampdoria vs Cremonese — 29/11 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Más de 8.5 córners** @ **1.67** (Unibet) · prob 54% vs casas 54% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.97 - 1.16)  
-1 35% · X 31% · 2 34%  
-1X 66% · X2 65% · 12 69%  
-+1.5 63% · +2.5 36% · +3.5 17% · Ambos marcan 43%  
-Marcadores: 1-1 14% · 0-1 13% · 0-0 13% · 1-0 11%  
-🔎 **Claves**  
-• Forma: Sampdoria ❌✅✅✅✅ | Cremonese ✅✅✅❌❌  
-• H2H: 6 desde 2022: 1V-3E-2D · 2.2 goles/partido · +2.5 en 33%  
-• Bajas: Sampdoria: 0 fuera, 3 duda; Cremonese: 3 fuera, 0 duda (Marco Nasti, Federico Bonazzoli, Matteo Bianchetti)  
-• Favorito de las casas: Sampdoria @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 4.9 - 4.2: total +9.5 43% · Sampdoria +5.5 36% · Cremonese +4.5 41%  
-Tarjetas 2.5 - 2.7: total +4.5 58% · Sampdoria +2.5 45% · Cremonese +2.5 51%  
-Faltas 13.2 - 14.0: total +27.5 46% · Sampdoria +13.5 45% · Cremonese +13.5 53%  
-Tiros a puerta 4.1 - 3.8: total +8.5 40% · Sampdoria +5.5 24% · Cremonese +4.5 34%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Sampdoria + Menos de 2.5 goles + Menos de 5.5 córners de Sampdoria → prob. 35%, cuota justa 2.83 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Sampdoria + Menos de 2.5 goles + Menos de 5.5 córners de Sampdoria + Más de 4.5 tarjetas + Menos de 13.5 faltas de Sampdoria → prob. 9%, cuota justa 10.86  
-
-## Sampdoria vs Cremonese — 29/11 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 10.5 córners** @ **1.35** (Unibet) · prob 68% vs casas 67% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.97 - 1.16)  
-1 35% · X 31% · 2 34%  
-1X 66% · X2 65% · 12 69%  
-+1.5 63% · +2.5 36% · +3.5 17% · Ambos marcan 43%  
-Marcadores: 1-1 14% · 0-1 13% · 0-0 13% · 1-0 11%  
-🔎 **Claves**  
-• Forma: Sampdoria ❌✅✅✅✅ | Cremonese ✅✅✅❌❌  
-• H2H: 6 desde 2022: 1V-3E-2D · 2.2 goles/partido · +2.5 en 33%  
-• Bajas: Sampdoria: 0 fuera, 3 duda; Cremonese: 3 fuera, 0 duda (Marco Nasti, Federico Bonazzoli, Matteo Bianchetti)  
-• Favorito de las casas: Sampdoria @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 4.9 - 4.2: total +9.5 43% · Sampdoria +5.5 36% · Cremonese +4.5 41%  
-Tarjetas 2.5 - 2.7: total +4.5 58% · Sampdoria +2.5 45% · Cremonese +2.5 51%  
-Faltas 13.2 - 14.0: total +27.5 46% · Sampdoria +13.5 45% · Cremonese +13.5 53%  
-Tiros a puerta 4.1 - 3.8: total +8.5 40% · Sampdoria +5.5 24% · Cremonese +4.5 34%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Sampdoria + Menos de 2.5 goles + Menos de 5.5 córners de Sampdoria → prob. 35%, cuota justa 2.83 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Sampdoria + Menos de 2.5 goles + Menos de 5.5 córners de Sampdoria + Más de 4.5 tarjetas + Menos de 13.5 faltas de Sampdoria → prob. 9%, cuota justa 10.86  
-
-## Sampdoria vs Cremonese — 29/11 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Sampdoria** @ **1.86** (Unibet) · prob 50% vs casas 48% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.97 - 1.16)  
-1 35% · X 31% · 2 34%  
-1X 66% · X2 65% · 12 69%  
-+1.5 63% · +2.5 36% · +3.5 17% · Ambos marcan 43%  
-Marcadores: 1-1 14% · 0-1 13% · 0-0 13% · 1-0 11%  
-🔎 **Claves**  
-• Forma: Sampdoria ❌✅✅✅✅ | Cremonese ✅✅✅❌❌  
-• H2H: 6 desde 2022: 1V-3E-2D · 2.2 goles/partido · +2.5 en 33%  
-• Bajas: Sampdoria: 0 fuera, 3 duda; Cremonese: 3 fuera, 0 duda (Marco Nasti, Federico Bonazzoli, Matteo Bianchetti)  
-• Favorito de las casas: Sampdoria @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 4.9 - 4.2: total +9.5 43% · Sampdoria +5.5 36% · Cremonese +4.5 41%  
-Tarjetas 2.5 - 2.7: total +4.5 58% · Sampdoria +2.5 45% · Cremonese +2.5 51%  
-Faltas 13.2 - 14.0: total +27.5 46% · Sampdoria +13.5 45% · Cremonese +13.5 53%  
-Tiros a puerta 4.1 - 3.8: total +8.5 40% · Sampdoria +5.5 24% · Cremonese +4.5 34%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Sampdoria + Menos de 2.5 goles + Menos de 5.5 córners de Sampdoria → prob. 35%, cuota justa 2.83 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Sampdoria + Menos de 2.5 goles + Menos de 5.5 córners de Sampdoria + Más de 4.5 tarjetas + Menos de 13.5 faltas de Sampdoria → prob. 9%, cuota justa 10.86  
-
-## Sampdoria vs Cremonese — 29/11 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Sampdoria** @ **1.74** (Unibet) · prob 50% vs casas 52% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.97 - 1.16)  
-1 35% · X 31% · 2 34%  
-1X 66% · X2 65% · 12 69%  
-+1.5 63% · +2.5 36% · +3.5 17% · Ambos marcan 43%  
-Marcadores: 1-1 14% · 0-1 13% · 0-0 13% · 1-0 11%  
-🔎 **Claves**  
-• Forma: Sampdoria ❌✅✅✅✅ | Cremonese ✅✅✅❌❌  
-• H2H: 6 desde 2022: 1V-3E-2D · 2.2 goles/partido · +2.5 en 33%  
-• Bajas: Sampdoria: 0 fuera, 3 duda; Cremonese: 3 fuera, 0 duda (Marco Nasti, Federico Bonazzoli, Matteo Bianchetti)  
-• Favorito de las casas: Sampdoria @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 4.9 - 4.2: total +9.5 43% · Sampdoria +5.5 36% · Cremonese +4.5 41%  
-Tarjetas 2.5 - 2.7: total +4.5 58% · Sampdoria +2.5 45% · Cremonese +2.5 51%  
-Faltas 13.2 - 14.0: total +27.5 46% · Sampdoria +13.5 45% · Cremonese +13.5 53%  
-Tiros a puerta 4.1 - 3.8: total +8.5 40% · Sampdoria +5.5 24% · Cremonese +4.5 34%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Sampdoria + Menos de 2.5 goles + Menos de 5.5 córners de Sampdoria → prob. 35%, cuota justa 2.83 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Sampdoria + Menos de 2.5 goles + Menos de 5.5 córners de Sampdoria + Más de 4.5 tarjetas + Menos de 13.5 faltas de Sampdoria → prob. 9%, cuota justa 10.86  
-
-## Sampdoria vs Cremonese — 29/11 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Más de 3.5 córners de Cremonese** @ **1.56** (Unibet) · prob 57% vs casas 58% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.97 - 1.16)  
-1 35% · X 31% · 2 34%  
-1X 66% · X2 65% · 12 69%  
-+1.5 63% · +2.5 36% · +3.5 17% · Ambos marcan 43%  
-Marcadores: 1-1 14% · 0-1 13% · 0-0 13% · 1-0 11%  
-🔎 **Claves**  
-• Forma: Sampdoria ❌✅✅✅✅ | Cremonese ✅✅✅❌❌  
-• H2H: 6 desde 2022: 1V-3E-2D · 2.2 goles/partido · +2.5 en 33%  
-• Bajas: Sampdoria: 0 fuera, 3 duda; Cremonese: 3 fuera, 0 duda (Marco Nasti, Federico Bonazzoli, Matteo Bianchetti)  
-• Favorito de las casas: Sampdoria @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 4.9 - 4.2: total +9.5 43% · Sampdoria +5.5 36% · Cremonese +4.5 41%  
-Tarjetas 2.5 - 2.7: total +4.5 58% · Sampdoria +2.5 45% · Cremonese +2.5 51%  
-Faltas 13.2 - 14.0: total +27.5 46% · Sampdoria +13.5 45% · Cremonese +13.5 53%  
-Tiros a puerta 4.1 - 3.8: total +8.5 40% · Sampdoria +5.5 24% · Cremonese +4.5 34%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Sampdoria + Menos de 2.5 goles + Menos de 5.5 córners de Sampdoria → prob. 35%, cuota justa 2.83 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Sampdoria + Menos de 2.5 goles + Menos de 5.5 córners de Sampdoria + Más de 4.5 tarjetas + Menos de 13.5 faltas de Sampdoria → prob. 9%, cuota justa 10.86  
-
-## Sampdoria vs Cremonese — 29/11 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Cremonese** @ **1.58** (Unibet) · prob 58% vs casas 57% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.97 - 1.16)  
-1 35% · X 31% · 2 34%  
-1X 66% · X2 65% · 12 69%  
-+1.5 63% · +2.5 36% · +3.5 17% · Ambos marcan 43%  
-Marcadores: 1-1 14% · 0-1 13% · 0-0 13% · 1-0 11%  
-🔎 **Claves**  
-• Forma: Sampdoria ❌✅✅✅✅ | Cremonese ✅✅✅❌❌  
-• H2H: 6 desde 2022: 1V-3E-2D · 2.2 goles/partido · +2.5 en 33%  
-• Bajas: Sampdoria: 0 fuera, 3 duda; Cremonese: 3 fuera, 0 duda (Marco Nasti, Federico Bonazzoli, Matteo Bianchetti)  
-• Favorito de las casas: Sampdoria @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 4.9 - 4.2: total +9.5 43% · Sampdoria +5.5 36% · Cremonese +4.5 41%  
-Tarjetas 2.5 - 2.7: total +4.5 58% · Sampdoria +2.5 45% · Cremonese +2.5 51%  
-Faltas 13.2 - 14.0: total +27.5 46% · Sampdoria +13.5 45% · Cremonese +13.5 53%  
-Tiros a puerta 4.1 - 3.8: total +8.5 40% · Sampdoria +5.5 24% · Cremonese +4.5 34%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Sampdoria + Menos de 2.5 goles + Menos de 5.5 córners de Sampdoria → prob. 35%, cuota justa 2.83 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Sampdoria + Menos de 2.5 goles + Menos de 5.5 córners de Sampdoria + Más de 4.5 tarjetas + Menos de 13.5 faltas de Sampdoria → prob. 9%, cuota justa 10.86  
+Actualizado 29/11/2026 17:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Legia vs Wieczysta Krakow — 29/11 · 17:30
 
@@ -3654,6 +3050,156 @@ Marcadores: 1-1 11% · 2-0 10% · 1-0 10% · 2-1 10%
 
 - ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.38)  
+1 27% · X 29% · 2 43%  
+1X 57% · X2 73% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Goztep ✅✅✅❌✅ | Trabzonspor ✅✅✅✅✅  
+• H2H: 14 desde 2017: 4V-4E-6D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Goztep: 0 fuera, 2 duda; Trabzonspor: 3 fuera, 5 duda (Chibuike Nwaiwu, Muhammed Cham, Batista Mendy)  
+• Favorito de las casas: Trabzonspor @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.7: total +9.5 49% · Goztep +5.5 36% · Trabzonspor +4.5 48%  
+Tarjetas 2.4 - 1.9: total +4.5 43% · Goztep +2.5 43% · Trabzonspor +2.5 31%  
+Faltas 16.6 - 9.1: total +26.5 43% · Goztep +13.5 75% · Trabzonspor +13.5 9%  
+Tiros a puerta 5.0 - 4.6: total +9.5 48% · Goztep +5.5 38% · Trabzonspor +4.5 47%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Menos de 5.5 córners de Goztep → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Menos de 5.5 córners de Goztep + Menos de 5.5 tiros a puerta de Goztep → prob. 29%, cuota justa 3.47  
+
+## Goztep vs Trabzonspor — 30/11 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 3.5 córners de Trabzonspor** @ **1.47** (Unibet) · prob 63% vs casas 62% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.38)  
+1 27% · X 29% · 2 43%  
+1X 57% · X2 73% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Goztep ✅✅✅❌✅ | Trabzonspor ✅✅✅✅✅  
+• H2H: 14 desde 2017: 4V-4E-6D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Goztep: 0 fuera, 2 duda; Trabzonspor: 3 fuera, 5 duda (Chibuike Nwaiwu, Muhammed Cham, Batista Mendy)  
+• Favorito de las casas: Trabzonspor @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.7: total +9.5 49% · Goztep +5.5 36% · Trabzonspor +4.5 48%  
+Tarjetas 2.4 - 1.9: total +4.5 43% · Goztep +2.5 43% · Trabzonspor +2.5 31%  
+Faltas 16.6 - 9.1: total +26.5 43% · Goztep +13.5 75% · Trabzonspor +13.5 9%  
+Tiros a puerta 5.0 - 4.6: total +9.5 48% · Goztep +5.5 38% · Trabzonspor +4.5 47%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Menos de 5.5 córners de Goztep → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Menos de 5.5 córners de Goztep + Menos de 5.5 tiros a puerta de Goztep → prob. 29%, cuota justa 3.47  
+
+## Goztep vs Trabzonspor — 30/11 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 5.5 córners de Trabzonspor** @ **1.41** (Unibet) · prob 65% vs casas 65% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.38)  
+1 27% · X 29% · 2 43%  
+1X 57% · X2 73% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Goztep ✅✅✅❌✅ | Trabzonspor ✅✅✅✅✅  
+• H2H: 14 desde 2017: 4V-4E-6D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Goztep: 0 fuera, 2 duda; Trabzonspor: 3 fuera, 5 duda (Chibuike Nwaiwu, Muhammed Cham, Batista Mendy)  
+• Favorito de las casas: Trabzonspor @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.7: total +9.5 49% · Goztep +5.5 36% · Trabzonspor +4.5 48%  
+Tarjetas 2.4 - 1.9: total +4.5 43% · Goztep +2.5 43% · Trabzonspor +2.5 31%  
+Faltas 16.6 - 9.1: total +26.5 43% · Goztep +13.5 75% · Trabzonspor +13.5 9%  
+Tiros a puerta 5.0 - 4.6: total +9.5 48% · Goztep +5.5 38% · Trabzonspor +4.5 47%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Menos de 5.5 córners de Goztep → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Menos de 5.5 córners de Goztep + Menos de 5.5 tiros a puerta de Goztep → prob. 29%, cuota justa 3.47  
+
+## Goztep vs Trabzonspor — 30/11 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 8.5 córners** @ **1.64** (Unibet) · prob 58% vs casas 56% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.38)  
+1 27% · X 29% · 2 43%  
+1X 57% · X2 73% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Goztep ✅✅✅❌✅ | Trabzonspor ✅✅✅✅✅  
+• H2H: 14 desde 2017: 4V-4E-6D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Goztep: 0 fuera, 2 duda; Trabzonspor: 3 fuera, 5 duda (Chibuike Nwaiwu, Muhammed Cham, Batista Mendy)  
+• Favorito de las casas: Trabzonspor @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.7: total +9.5 49% · Goztep +5.5 36% · Trabzonspor +4.5 48%  
+Tarjetas 2.4 - 1.9: total +4.5 43% · Goztep +2.5 43% · Trabzonspor +2.5 31%  
+Faltas 16.6 - 9.1: total +26.5 43% · Goztep +13.5 75% · Trabzonspor +13.5 9%  
+Tiros a puerta 5.0 - 4.6: total +9.5 48% · Goztep +5.5 38% · Trabzonspor +4.5 47%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Menos de 5.5 córners de Goztep → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Menos de 5.5 córners de Goztep + Menos de 5.5 tiros a puerta de Goztep → prob. 29%, cuota justa 3.47  
+
+## Goztep vs Trabzonspor — 30/11 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 10.5 córners** @ **1.42** (Unibet) · prob 64% vs casas 65% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.38)  
+1 27% · X 29% · 2 43%  
+1X 57% · X2 73% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Goztep ✅✅✅❌✅ | Trabzonspor ✅✅✅✅✅  
+• H2H: 14 desde 2017: 4V-4E-6D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Goztep: 0 fuera, 2 duda; Trabzonspor: 3 fuera, 5 duda (Chibuike Nwaiwu, Muhammed Cham, Batista Mendy)  
+• Favorito de las casas: Trabzonspor @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.7: total +9.5 49% · Goztep +5.5 36% · Trabzonspor +4.5 48%  
+Tarjetas 2.4 - 1.9: total +4.5 43% · Goztep +2.5 43% · Trabzonspor +2.5 31%  
+Faltas 16.6 - 9.1: total +26.5 43% · Goztep +13.5 75% · Trabzonspor +13.5 9%  
+Tiros a puerta 5.0 - 4.6: total +9.5 48% · Goztep +5.5 38% · Trabzonspor +4.5 47%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Menos de 5.5 córners de Goztep → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Menos de 5.5 córners de Goztep + Menos de 5.5 tiros a puerta de Goztep → prob. 29%, cuota justa 3.47  
+
+## Goztep vs Trabzonspor — 30/11 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 4.5 córners de Goztep** @ **1.97** (Unibet) · prob 49% vs casas 46% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.38)  
+1 27% · X 29% · 2 43%  
+1X 57% · X2 73% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Goztep ✅✅✅❌✅ | Trabzonspor ✅✅✅✅✅  
+• H2H: 14 desde 2017: 4V-4E-6D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Goztep: 0 fuera, 2 duda; Trabzonspor: 3 fuera, 5 duda (Chibuike Nwaiwu, Muhammed Cham, Batista Mendy)  
+• Favorito de las casas: Trabzonspor @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.7: total +9.5 49% · Goztep +5.5 36% · Trabzonspor +4.5 48%  
+Tarjetas 2.4 - 1.9: total +4.5 43% · Goztep +2.5 43% · Trabzonspor +2.5 31%  
+Faltas 16.6 - 9.1: total +26.5 43% · Goztep +13.5 75% · Trabzonspor +13.5 9%  
+Tiros a puerta 5.0 - 4.6: total +9.5 48% · Goztep +5.5 38% · Trabzonspor +4.5 47%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Menos de 5.5 córners de Goztep → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Menos de 5.5 córners de Goztep + Menos de 5.5 tiros a puerta de Goztep → prob. 29%, cuota justa 3.47  
+
+## Goztep vs Trabzonspor — 30/11 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 5.5 córners de Goztep** @ **1.38** (Unibet) · prob 65% vs casas 66% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.28 - 1.38)  
 1 27% · X 29% · 2 43%  

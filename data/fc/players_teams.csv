@@ -85814,3 +85814,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2405324,263534,Arsenal,B Dortmund,,
 2406183,263534,Man City,Arsenal,,
 2405326,263534,Juventus,Sporting CP,,
+2405535,263512,Chelsea,Tottenham,3,2
+2405536,263512,Arsenal,Liverpool,2,2
+2405537,263512,Liverpool,Chelsea,0,0
+2405538,263512,Tottenham,Man City,1,2
+2405539,263512,Man City,Liverpool,0,1
+2405540,263512,Chelsea,Arsenal,2,2
+2405541,263512,Arsenal,Man City,1,2
+2405542,263512,Liverpool,Tottenham,0,2
+2405543,263512,Tottenham,Arsenal,1,0
+2405544,263512,Man City,Chelsea,1,1
+2405545,263512,Tottenham,Chelsea,1,2
+2405546,263512,Liverpool,Arsenal,1,1
+2405547,263512,Chelsea,Liverpool,1,0
+2405548,263512,Man City,Tottenham,1,1
+2405549,263512,Liverpool,Man City,,
+2405550,263512,Arsenal,Chelsea,,
+2405551,263512,Man City,Arsenal,,
+2405552,263512,Tottenham,Liverpool,,
+2405553,263512,Arsenal,Tottenham,,
+2405554,263512,Chelsea,Man City,,
