@@ -85754,3 +85754,43 @@ id,tournament_id,club1,club2,ht1,ht2
 2405804,263581,Ajax,Twente,,
 2405805,263581,Feyenoord,Ajax,,
 2405806,263581,PSV,AZ Alkmaar,,
+2405067,263527,Fenerbahce,Porto,0,1
+2405068,263527,Roma,Salzburg,2,1
+2405069,263527,Salzburg,Fenerbahce,1,0
+2405070,263527,Porto,Aston Villa,0,2
+2405071,263527,Aston Villa,Salzburg,3,0
+2405072,263527,Fenerbahce,Roma,2,0
+2405073,263527,Roma,Aston Villa,1,1
+2405074,263527,Salzburg,Porto,2,0
+2405075,263527,Porto,Roma,0,0
+2405076,263527,Aston Villa,Fenerbahce,1,0
+2405077,263527,Porto,Fenerbahce,,
+2405078,263527,Salzburg,Roma,,
+2405079,263527,Fenerbahce,Salzburg,,
+2405080,263527,Aston Villa,Porto,,
+2405081,263527,Salzburg,Aston Villa,,
+2405082,263527,Roma,Fenerbahce,,
+2405083,263527,Aston Villa,Roma,,
+2405084,263527,Porto,Salzburg,,
+2405085,263527,Roma,Porto,,
+2405086,263527,Fenerbahce,Aston Villa,,
+2404927,263545,Roma,Juventus,3,3
+2404928,263545,Sassuolo,Bologna,0,2
+2404929,263545,Bologna,Roma,1,0
+2404930,263545,Juventus,Napoli,1,5
+2404931,263545,Napoli,Bologna,3,0
+2404932,263545,Roma,Sassuolo,3,1
+2404933,263545,Sassuolo,Napoli,2,1
+2404934,263545,Bologna,Juventus,3,1
+2404935,263545,Juventus,Sassuolo,2,1
+2404936,263545,Napoli,Roma,3,1
+2404937,263545,Juventus,Roma,1,1
+2404938,263545,Bologna,Sassuolo,1,1
+2404939,263545,Roma,Bologna,,
+2404940,263545,Napoli,Juventus,,
+2404941,263545,Bologna,Napoli,,
+2404942,263545,Sassuolo,Roma,,
+2404943,263545,Napoli,Sassuolo,,
+2404944,263545,Juventus,Bologna,,
+2404945,263545,Sassuolo,Juventus,,
+2404946,263545,Roma,Napoli,,
