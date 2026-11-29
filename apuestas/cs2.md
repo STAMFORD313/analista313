@@ -1,6 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 29/11/2026 13:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 14:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Betclic vs Alliance — 30/11 · 12:00
 
@@ -187,4 +187,44 @@ Casas: TTG Esports 44% · OldBoys FR 56%
 🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
 • TTG Esports gana 2-1: 25% → cuota justa 4.06 · casa 19% ✔ el bot lo ve más probable que la casa  
 • OldBoys FR gana 2-1: 18% → cuota justa 5.70 · casa 21%  
+
+## Without a Roof vs Marsborne — 01/12 · 02:00
+
+👀 candidata · 🎮 CS2 · CROSSFIRE Season 7 · **Gana Marsborne** @ **1.46** (Thunderpick) · prob 64% vs casas 63% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo por mapa, 77.402 partidos)  
+Mapa: Without a Roof 39% · Serie BO3: Without a Roof 34% - 66% Marsborne  
+Casas: Without a Roof 37% · Marsborne 63%  
+🔎 **Claves**  
+• Elo: Without a Roof 1629 (33 series) | Marsborne 1747 (223 series)  
+• Forma: Without a Roof ✅✅❌✅✅ | Marsborne ✅✅✅✅✅  
+• H2H: 4: 2-2  
+• Torneo: CROSSFIRE Season 7 (nivel C)  
+• Cambios de plantilla: ninguno  
+🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
+• Without a Roof gana 2-1: 16% → cuota justa 6.25  
+• Marsborne gana 2-1: 25% → cuota justa 4.01  
+
+## LAG vs EMPIRE — 01/12 · 02:00
+
+👀 candidata · 🎮 CS2 · CROSSFIRE Season 7 · **Gana LAG** @ **1.26** (Thunderpick) · prob 76% vs casas 73% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo por mapa, 77.402 partidos)  
+Mapa: LAG 70% · Serie BO3: LAG 79% - 21% EMPIRE  
+Casas: LAG 73% · EMPIRE 27%  
+🔎 **Claves**  
+• Elo: LAG 1669 (254 series) | EMPIRE 1438 (24 series)  
+• Forma: LAG ✅✅❌✅❌ | EMPIRE ✅❌❌✅✅  
+• H2H: 3: 2-1  
+• Torneo: CROSSFIRE Season 7 (nivel C)  
+• Cambios de plantilla: LAG  
+🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
+• LAG gana 2-1: 23% → cuota justa 4.27  
+• EMPIRE gana 2-1: 10% → cuota justa 10.10  
 
