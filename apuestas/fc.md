@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/11/2026 18:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 18:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Djape vs mixes — 29/11 · 18:26
+## Dicca vs Firminho — 29/11 · 19:11
 
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana mixes** @ **3.15** (Unibet) · prob 36% vs casas 28% · ventaja +14%
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana Dicca** @ **2.30** (Unibet) · prob 46% vs casas 38% · ventaja +7%
 
-- ✅ Valor: ventaja +14% (mín. 11% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 85.832 partidos)  
-Goles esperados: Djape 3.42 · mixes 3.02  
-Ganador: Djape 45% · empate 18% · mixes 36%  
-Total: más de 6.5 goles 46% · menos 54%  
-Hándicap Djape: −1.5 33% · −2.5 20%  
+📊 **Escenarios** (Poisson por jugador, 85.863 partidos)  
+Goles esperados: Dicca 3.48 · Firminho 3.54  
+Ganador: Dicca 46% · empate 17% · Firminho 36%  
+Total: más de 7.5 goles 40% · menos 60%  
+Hándicap Firminho: −1.5 29% · −2.5 17%  
 🔎 **Claves**  
-• Forma: Djape ✅❌❌❌✅ | mixes ❌✅❌✅❌  
-• Partidos: Djape 434 | mixes 409  
-• Liga: Super Lig  
-• Unibet: 1 1.58 · X 5.40 · 2 3.15 (sin margen 56%/16%/28%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.15 (+14%) · Paf España 3.15 (+14%)  
-
-## kobak.jk vs SDI — 29/11 · 18:26
-
-👀 candidata · 🎮⚽ FC 27 · A-League · **Gana SDI** @ **2.08** (Unibet) · prob 55% vs casas 42% · ventaja +13%
-
-- ✅ Valor: ventaja +13% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 85.832 partidos)  
-Goles esperados: kobak.jk 3.28 · SDI 3.41  
-Ganador: kobak.jk 28% · empate 17% · SDI 54%  
-Total: más de 6.5 goles 50% · menos 50%  
-Hándicap SDI: −1.5 29% · −2.5 18%  
-🔎 **Claves**  
-• Forma: kobak.jk ❌❌❌❌❌ | SDI ✅❌✅❌❌  
-• Partidos: kobak.jk 432 | SDI 853  
-• Liga: A-League  
-• Unibet: 1 2.20 · X 4.75 · 2 2.08 (sin margen 40%/18%/42%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.08 (+13%) · Paf España 2.08 (+13%)  
-
-## Dicca vs pikalicaaa — 29/11 · 18:35
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana Dicca** @ **2.12** (Unibet) · prob 54% vs casas 41% · ventaja +14%
-
-- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 85.832 partidos)  
-Goles esperados: Dicca 3.38 · pikalicaaa 2.65  
-Ganador: Dicca 54% · empate 18% · pikalicaaa 28%  
-Total: más de 6.5 goles 40% · menos 60%  
-Hándicap Dicca: −1.5 37% · −2.5 23%  
-🔎 **Claves**  
-• Forma: Dicca ❌✅➖➖✅ | pikalicaaa ❌❌➖❌✅  
-• Partidos: Dicca 1044 | pikalicaaa 914  
+• Forma: Dicca ➖➖✅✅➖ | Firminho ❌✅✅❌✅  
+• Partidos: Dicca 1046 | Firminho 1100  
 • Liga: Champions League A  
-• Unibet: 1 2.12 · X 4.10 · 2 2.30 (sin margen 41%/21%/38%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.12 (+15%) · Paf España 2.12 (+15%)  
+• Unibet: 1 2.30 · X 4.60 · 2 2.02 (sin margen 38%/19%/43%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.30 (+7%) · Paf España 2.30 (+7%)  
+
+## Mbaba vs Lunjo — 29/11 · 19:14
+
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Mbaba** @ **1.83** (Unibet) · prob 60% vs casas 48% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 85.863 partidos)  
+Goles esperados: Mbaba 3.54 · Lunjo 2.70  
+Ganador: Mbaba 60% · empate 17% · Lunjo 23%  
+Total: más de 6.5 goles 43% · menos 57%  
+Hándicap Mbaba: −1.5 39% · −2.5 25%  
+🔎 **Claves**  
+• Forma: Mbaba ✅✅❌✅➖ | Lunjo ➖❌❌✅➖  
+• Partidos: Mbaba 204 | Lunjo 412  
+• Liga: Super Lig  
+• Unibet: 1 1.83 · X 4.50 · 2 2.65 (sin margen 48%/19%/33%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.83 (+10%) · Paf España 1.83 (+10%)  
+
+## mixes vs Djape — 29/11 · 19:26
+
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana mixes** @ **3.35** (Unibet) · prob 36% vs casas 26% · ventaja +20%
+
+- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 85.863 partidos)  
+Goles esperados: mixes 3.04 · Djape 3.39  
+Ganador: mixes 36% · empate 18% · Djape 46%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap Djape: −1.5 32% · −2.5 19%  
+🔎 **Claves**  
+• Forma: mixes ❌✅❌➖➖ | Djape ❌❌✅❌➖  
+• Partidos: mixes 411 | Djape 436  
+• Liga: Super Lig  
+• Unibet: 1 3.35 · X 5.20 · 2 1.50 (sin margen 26%/17%/58%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.35 (+20%) · Paf España 3.35 (+20%)  
 

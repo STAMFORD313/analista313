@@ -1,559 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 18:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Standard vs Club Brugge — 29/11 · 18:30
-
-👀 candidata · 🇧🇪 Pro League · **Gana Club Brugge** @ **1.58** (Bwin) · prob 62% vs casas 62% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.81 - 1.57)  
-1 14% · X 24% · 2 62%  
-1X 38% · X2 86% · 12 76%  
-+1.5 69% · +2.5 43% · +3.5 22% · Ambos marcan 45%  
-Marcadores: 0-1 14% · 1-1 12% · 0-2 11% · 0-0 10%  
-🔎 **Claves**  
-• Forma: Standard ❌❌➖✅✅ | Club Brugge ✅✅✅➖✅  
-• H2H: 42 desde 2005: 14V-12E-16D · 3.1 goles/partido · +2.5 en 64%  
-• Bajas: Standard: sin bajas; Club Brugge: sin bajas  
-• Favorito de las casas: Club Brugge @ 1.58  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 6.5: total +10.5 56% · Standard +5.5 34% · Club Brugge +4.5 71%  
-Tarjetas 2.0 - 1.9: total +4.5 37% · Standard +2.5 34% · Club Brugge +2.5 31%  
-Faltas 9.5 - 11.3: total +22.5 35% · Standard +10.5 36% · Club Brugge +11.5 46%  
-Tiros a puerta 3.8 - 5.7: total +9.5 47% · Standard +5.5 20% · Club Brugge +4.5 65%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Standard + Más de 4.5 córners de Club Brugge + Menos de 2.5 tarjetas de Club Brugge → prob. 42%, cuota justa 2.41 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Standard + Más de 4.5 córners de Club Brugge + Menos de 2.5 tarjetas de Club Brugge + Menos de 22.5 faltas + Menos de 2.5 goles → prob. 18%, cuota justa 5.57  
-🎯 Simulada (con cuota: Más de 4.5 córners de Club Brugge + Menos de 2.5 goles): cuota Unibet aprox. 3.71 (producto de piernas) · prob. 41% · ventaja +52% → 1 u en la banca de simulación  
-
-## Celta vs Villarreal — 29/11 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga · **Gana Celta** @ **2.80** (Bet365) · prob 35% vs casas 35% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.35 - 1.39)  
-1 31% · X 29% · 2 40%  
-1X 60% · X2 69% · 12 71%  
-+1.5 76% · +2.5 52% · +3.5 29% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 1-2 8% · 0-1 8% · 2-1 8%  
-🔎 **Claves**  
-• Forma: Celta ✅➖❌➖❌ | Villarreal ➖✅❌✅❌  
-• H2H: 30 desde 2005: 10V-6E-14D · 3.1 goles/partido · +2.5 en 57%  
-• Bajas: Celta: 1 fuera, 3 duda (Yoel Lago); Villarreal: 1 fuera, 5 duda (Pau Navarro)  
-• Favorito de las casas: Villarreal @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.2: total +10.5 30% · Celta +5.5 35% · Villarreal +4.5 41%  
-Tarjetas 2.1 - 2.4: total +4.5 47% · Celta +2.5 36% · Villarreal +2.5 44%  
-Faltas 11.4 - 12.5: total +25.5 37% · Celta +12.5 36% · Villarreal +12.5 48%  
-Tiros a puerta 4.5 - 3.9: total +9.5 34% · Celta +5.5 30% · Villarreal +3.5 54%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Celta + Menos de 10.5 córners + Menos de 2.5 tarjetas de Celta → prob. 31%, cuota justa 3.18 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Celta + Menos de 10.5 córners + Menos de 2.5 tarjetas de Celta + Menos de 12.5 faltas de Celta → prob. 21%, cuota justa 4.77  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.74 (producto de piernas) · prob. 31% · ventaja -14%  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Menos de 2.5 tarjetas de Celta): cuota Unibet aprox. 2.21 (producto de piernas) · prob. 45% · ventaja -1%  
-
-## Cadiz vs Cordoba — 29/11 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Gana Cadiz** @ **3.10** (Bet365) · prob 31% vs casas 31% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.48 - 1.40)  
-1 31% · X 29% · 2 40%  
-1X 60% · X2 69% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Cadiz ✅❌❌➖✅ | Cordoba ✅➖✅➖✅  
-• H2H: 14 desde 2007: 6V-4E-4D · 2.7 goles/partido · +2.5 en 50%  
-• Bajas: Cadiz: 0 fuera, 1 duda; Cordoba: sin bajas  
-• Favorito de las casas: Cordoba @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 5.4: total +9.5 55% · Cadiz +5.5 35% · Cordoba +4.5 58%  
-Tarjetas 2.9 - 2.9: total +6.5 35% · Cadiz +2.5 54% · Cordoba +3.5 32%  
-Faltas 13.5 - 14.7: total +26.5 60% · Cadiz +13.5 48% · Cordoba +13.5 60%  
-Tiros a puerta 4.5 - 5.0: total +8.5 59% · Cadiz +5.5 30% · Cordoba +4.5 54%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Cadiz + Menos de 3.5 tarjetas de Cordoba + Menos de 5.5 córners de Cadiz → prob. 34%, cuota justa 2.92 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Cadiz + Menos de 3.5 tarjetas de Cordoba + Menos de 5.5 córners de Cadiz + Más de 26.5 faltas + Más de 2.5 goles → prob. 9%, cuota justa 10.58  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Cadiz + Más de 2.5 goles): cuota Unibet aprox. 2.03 (producto de piernas) · prob. 36% · ventaja -27%  
-
-## Standard vs Club Brugge — 29/11 · 18:30
-
-👀 candidata · 🇧🇪 Pro League · **Más de 5.5 córners de Club Brugge** @ **1.58** (Unibet) · prob 58% vs casas 58% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.81 - 1.57)  
-1 14% · X 24% · 2 62%  
-1X 38% · X2 86% · 12 76%  
-+1.5 69% · +2.5 43% · +3.5 22% · Ambos marcan 45%  
-Marcadores: 0-1 14% · 1-1 12% · 0-2 11% · 0-0 10%  
-🔎 **Claves**  
-• Forma: Standard ❌❌➖✅✅ | Club Brugge ✅✅✅➖✅  
-• H2H: 42 desde 2005: 14V-12E-16D · 3.1 goles/partido · +2.5 en 64%  
-• Bajas: Standard: sin bajas; Club Brugge: sin bajas  
-• Favorito de las casas: Club Brugge @ 1.58  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 6.5: total +10.5 56% · Standard +5.5 34% · Club Brugge +4.5 71%  
-Tarjetas 2.0 - 1.9: total +4.5 37% · Standard +2.5 34% · Club Brugge +2.5 31%  
-Faltas 9.5 - 11.3: total +22.5 35% · Standard +10.5 36% · Club Brugge +11.5 46%  
-Tiros a puerta 3.8 - 5.7: total +9.5 47% · Standard +5.5 20% · Club Brugge +4.5 65%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Standard + Más de 4.5 córners de Club Brugge + Menos de 2.5 tarjetas de Club Brugge → prob. 42%, cuota justa 2.41 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Standard + Más de 4.5 córners de Club Brugge + Menos de 2.5 tarjetas de Club Brugge + Menos de 22.5 faltas + Menos de 2.5 goles → prob. 18%, cuota justa 5.57  
-🎯 Simulada (con cuota: Más de 4.5 córners de Club Brugge + Menos de 2.5 goles): cuota Unibet aprox. 3.71 (producto de piernas) · prob. 41% · ventaja +52% → 1 u en la banca de simulación  
-
-## Standard vs Club Brugge — 29/11 · 18:30
-
-👀 candidata · 🇧🇪 Pro League · **Menos de 8.5 córners de Club Brugge** @ **1.26** (Unibet) · prob 74% vs casas 73% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.81 - 1.57)  
-1 14% · X 24% · 2 62%  
-1X 38% · X2 86% · 12 76%  
-+1.5 69% · +2.5 43% · +3.5 22% · Ambos marcan 45%  
-Marcadores: 0-1 14% · 1-1 12% · 0-2 11% · 0-0 10%  
-🔎 **Claves**  
-• Forma: Standard ❌❌➖✅✅ | Club Brugge ✅✅✅➖✅  
-• H2H: 42 desde 2005: 14V-12E-16D · 3.1 goles/partido · +2.5 en 64%  
-• Bajas: Standard: sin bajas; Club Brugge: sin bajas  
-• Favorito de las casas: Club Brugge @ 1.58  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 6.5: total +10.5 56% · Standard +5.5 34% · Club Brugge +4.5 71%  
-Tarjetas 2.0 - 1.9: total +4.5 37% · Standard +2.5 34% · Club Brugge +2.5 31%  
-Faltas 9.5 - 11.3: total +22.5 35% · Standard +10.5 36% · Club Brugge +11.5 46%  
-Tiros a puerta 3.8 - 5.7: total +9.5 47% · Standard +5.5 20% · Club Brugge +4.5 65%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Standard + Más de 4.5 córners de Club Brugge + Menos de 2.5 tarjetas de Club Brugge → prob. 42%, cuota justa 2.41 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Standard + Más de 4.5 córners de Club Brugge + Menos de 2.5 tarjetas de Club Brugge + Menos de 22.5 faltas + Menos de 2.5 goles → prob. 18%, cuota justa 5.57  
-🎯 Simulada (con cuota: Más de 4.5 córners de Club Brugge + Menos de 2.5 goles): cuota Unibet aprox. 3.71 (producto de piernas) · prob. 41% · ventaja +52% → 1 u en la banca de simulación  
-
-## Standard vs Club Brugge — 29/11 · 18:30
-
-👀 candidata · 🇧🇪 Pro League · **Más de 11.5 córners** @ **2.45** (Unibet) · prob 41% vs casas 38% · ventaja +1%
-
-- ❌ Valor: ventaja +1% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.81 - 1.57)  
-1 14% · X 24% · 2 62%  
-1X 38% · X2 86% · 12 76%  
-+1.5 69% · +2.5 43% · +3.5 22% · Ambos marcan 45%  
-Marcadores: 0-1 14% · 1-1 12% · 0-2 11% · 0-0 10%  
-🔎 **Claves**  
-• Forma: Standard ❌❌➖✅✅ | Club Brugge ✅✅✅➖✅  
-• H2H: 42 desde 2005: 14V-12E-16D · 3.1 goles/partido · +2.5 en 64%  
-• Bajas: Standard: sin bajas; Club Brugge: sin bajas  
-• Favorito de las casas: Club Brugge @ 1.58  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 6.5: total +10.5 56% · Standard +5.5 34% · Club Brugge +4.5 71%  
-Tarjetas 2.0 - 1.9: total +4.5 37% · Standard +2.5 34% · Club Brugge +2.5 31%  
-Faltas 9.5 - 11.3: total +22.5 35% · Standard +10.5 36% · Club Brugge +11.5 46%  
-Tiros a puerta 3.8 - 5.7: total +9.5 47% · Standard +5.5 20% · Club Brugge +4.5 65%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Standard + Más de 4.5 córners de Club Brugge + Menos de 2.5 tarjetas de Club Brugge → prob. 42%, cuota justa 2.41 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Standard + Más de 4.5 córners de Club Brugge + Menos de 2.5 tarjetas de Club Brugge + Menos de 22.5 faltas + Menos de 2.5 goles → prob. 18%, cuota justa 5.57  
-🎯 Simulada (con cuota: Más de 4.5 córners de Club Brugge + Menos de 2.5 goles): cuota Unibet aprox. 3.71 (producto de piernas) · prob. 41% · ventaja +52% → 1 u en la banca de simulación  
-
-## Standard vs Club Brugge — 29/11 · 18:30
-
-👀 candidata · 🇧🇪 Pro League · **Menos de 12.5 córners** @ **1.30** (Unibet) · prob 68% vs casas 70% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.81 - 1.57)  
-1 14% · X 24% · 2 62%  
-1X 38% · X2 86% · 12 76%  
-+1.5 69% · +2.5 43% · +3.5 22% · Ambos marcan 45%  
-Marcadores: 0-1 14% · 1-1 12% · 0-2 11% · 0-0 10%  
-🔎 **Claves**  
-• Forma: Standard ❌❌➖✅✅ | Club Brugge ✅✅✅➖✅  
-• H2H: 42 desde 2005: 14V-12E-16D · 3.1 goles/partido · +2.5 en 64%  
-• Bajas: Standard: sin bajas; Club Brugge: sin bajas  
-• Favorito de las casas: Club Brugge @ 1.58  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 6.5: total +10.5 56% · Standard +5.5 34% · Club Brugge +4.5 71%  
-Tarjetas 2.0 - 1.9: total +4.5 37% · Standard +2.5 34% · Club Brugge +2.5 31%  
-Faltas 9.5 - 11.3: total +22.5 35% · Standard +10.5 36% · Club Brugge +11.5 46%  
-Tiros a puerta 3.8 - 5.7: total +9.5 47% · Standard +5.5 20% · Club Brugge +4.5 65%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Standard + Más de 4.5 córners de Club Brugge + Menos de 2.5 tarjetas de Club Brugge → prob. 42%, cuota justa 2.41 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Standard + Más de 4.5 córners de Club Brugge + Menos de 2.5 tarjetas de Club Brugge + Menos de 22.5 faltas + Menos de 2.5 goles → prob. 18%, cuota justa 5.57  
-🎯 Simulada (con cuota: Más de 4.5 córners de Club Brugge + Menos de 2.5 goles): cuota Unibet aprox. 3.71 (producto de piernas) · prob. 41% · ventaja +52% → 1 u en la banca de simulación  
-
-## Standard vs Club Brugge — 29/11 · 18:30
-
-👀 candidata · 🇧🇪 Pro League · **Más de 5.5 córners de Standard** @ **3.55** (Unibet) · prob 30% vs casas 26% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.81 - 1.57)  
-1 14% · X 24% · 2 62%  
-1X 38% · X2 86% · 12 76%  
-+1.5 69% · +2.5 43% · +3.5 22% · Ambos marcan 45%  
-Marcadores: 0-1 14% · 1-1 12% · 0-2 11% · 0-0 10%  
-🔎 **Claves**  
-• Forma: Standard ❌❌➖✅✅ | Club Brugge ✅✅✅➖✅  
-• H2H: 42 desde 2005: 14V-12E-16D · 3.1 goles/partido · +2.5 en 64%  
-• Bajas: Standard: sin bajas; Club Brugge: sin bajas  
-• Favorito de las casas: Club Brugge @ 1.58  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 6.5: total +10.5 56% · Standard +5.5 34% · Club Brugge +4.5 71%  
-Tarjetas 2.0 - 1.9: total +4.5 37% · Standard +2.5 34% · Club Brugge +2.5 31%  
-Faltas 9.5 - 11.3: total +22.5 35% · Standard +10.5 36% · Club Brugge +11.5 46%  
-Tiros a puerta 3.8 - 5.7: total +9.5 47% · Standard +5.5 20% · Club Brugge +4.5 65%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Standard + Más de 4.5 córners de Club Brugge + Menos de 2.5 tarjetas de Club Brugge → prob. 42%, cuota justa 2.41 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Standard + Más de 4.5 córners de Club Brugge + Menos de 2.5 tarjetas de Club Brugge + Menos de 22.5 faltas + Menos de 2.5 goles → prob. 18%, cuota justa 5.57  
-🎯 Simulada (con cuota: Más de 4.5 córners de Club Brugge + Menos de 2.5 goles): cuota Unibet aprox. 3.71 (producto de piernas) · prob. 41% · ventaja +52% → 1 u en la banca de simulación  
-
-## Standard vs Club Brugge — 29/11 · 18:30
-
-👀 candidata · 🇧🇪 Pro League · **Menos de 5.5 córners de Standard** @ **1.24** (Unibet) · prob 70% vs casas 74% · ventaja -13%
-
-- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.81 - 1.57)  
-1 14% · X 24% · 2 62%  
-1X 38% · X2 86% · 12 76%  
-+1.5 69% · +2.5 43% · +3.5 22% · Ambos marcan 45%  
-Marcadores: 0-1 14% · 1-1 12% · 0-2 11% · 0-0 10%  
-🔎 **Claves**  
-• Forma: Standard ❌❌➖✅✅ | Club Brugge ✅✅✅➖✅  
-• H2H: 42 desde 2005: 14V-12E-16D · 3.1 goles/partido · +2.5 en 64%  
-• Bajas: Standard: sin bajas; Club Brugge: sin bajas  
-• Favorito de las casas: Club Brugge @ 1.58  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 6.5: total +10.5 56% · Standard +5.5 34% · Club Brugge +4.5 71%  
-Tarjetas 2.0 - 1.9: total +4.5 37% · Standard +2.5 34% · Club Brugge +2.5 31%  
-Faltas 9.5 - 11.3: total +22.5 35% · Standard +10.5 36% · Club Brugge +11.5 46%  
-Tiros a puerta 3.8 - 5.7: total +9.5 47% · Standard +5.5 20% · Club Brugge +4.5 65%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Standard + Más de 4.5 córners de Club Brugge + Menos de 2.5 tarjetas de Club Brugge → prob. 42%, cuota justa 2.41 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Standard + Más de 4.5 córners de Club Brugge + Menos de 2.5 tarjetas de Club Brugge + Menos de 22.5 faltas + Menos de 2.5 goles → prob. 18%, cuota justa 5.57  
-🎯 Simulada (con cuota: Más de 4.5 córners de Club Brugge + Menos de 2.5 goles): cuota Unibet aprox. 3.71 (producto de piernas) · prob. 41% · ventaja +52% → 1 u en la banca de simulación  
-
-## Celta vs Villarreal — 29/11 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 1.5 córners de Celta** @ **1.06** (Unibet) · prob 89% vs casas 87% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.35 - 1.39)  
-1 31% · X 29% · 2 40%  
-1X 60% · X2 69% · 12 71%  
-+1.5 76% · +2.5 52% · +3.5 29% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 1-2 8% · 0-1 8% · 2-1 8%  
-🔎 **Claves**  
-• Forma: Celta ✅➖❌➖❌ | Villarreal ➖✅❌✅❌  
-• H2H: 30 desde 2005: 10V-6E-14D · 3.1 goles/partido · +2.5 en 57%  
-• Bajas: Celta: 1 fuera, 3 duda (Yoel Lago); Villarreal: 1 fuera, 5 duda (Pau Navarro)  
-• Favorito de las casas: Villarreal @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.2: total +10.5 30% · Celta +5.5 35% · Villarreal +4.5 41%  
-Tarjetas 2.1 - 2.4: total +4.5 47% · Celta +2.5 36% · Villarreal +2.5 44%  
-Faltas 11.4 - 12.5: total +25.5 37% · Celta +12.5 36% · Villarreal +12.5 48%  
-Tiros a puerta 4.5 - 3.9: total +9.5 34% · Celta +5.5 30% · Villarreal +3.5 54%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Celta + Menos de 10.5 córners + Menos de 2.5 tarjetas de Celta → prob. 31%, cuota justa 3.18 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Celta + Menos de 10.5 córners + Menos de 2.5 tarjetas de Celta + Menos de 12.5 faltas de Celta → prob. 21%, cuota justa 4.77  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.74 (producto de piernas) · prob. 31% · ventaja -14%  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Menos de 2.5 tarjetas de Celta): cuota Unibet aprox. 2.21 (producto de piernas) · prob. 45% · ventaja -1%  
-
-## Celta vs Villarreal — 29/11 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 7.5 córners de Celta** @ **1.11** (Unibet) · prob 84% vs casas 82% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.35 - 1.39)  
-1 31% · X 29% · 2 40%  
-1X 60% · X2 69% · 12 71%  
-+1.5 76% · +2.5 52% · +3.5 29% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 1-2 8% · 0-1 8% · 2-1 8%  
-🔎 **Claves**  
-• Forma: Celta ✅➖❌➖❌ | Villarreal ➖✅❌✅❌  
-• H2H: 30 desde 2005: 10V-6E-14D · 3.1 goles/partido · +2.5 en 57%  
-• Bajas: Celta: 1 fuera, 3 duda (Yoel Lago); Villarreal: 1 fuera, 5 duda (Pau Navarro)  
-• Favorito de las casas: Villarreal @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.2: total +10.5 30% · Celta +5.5 35% · Villarreal +4.5 41%  
-Tarjetas 2.1 - 2.4: total +4.5 47% · Celta +2.5 36% · Villarreal +2.5 44%  
-Faltas 11.4 - 12.5: total +25.5 37% · Celta +12.5 36% · Villarreal +12.5 48%  
-Tiros a puerta 4.5 - 3.9: total +9.5 34% · Celta +5.5 30% · Villarreal +3.5 54%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Celta + Menos de 10.5 córners + Menos de 2.5 tarjetas de Celta → prob. 31%, cuota justa 3.18 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Celta + Menos de 10.5 córners + Menos de 2.5 tarjetas de Celta + Menos de 12.5 faltas de Celta → prob. 21%, cuota justa 4.77  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.74 (producto de piernas) · prob. 31% · ventaja -14%  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Menos de 2.5 tarjetas de Celta): cuota Unibet aprox. 2.21 (producto de piernas) · prob. 45% · ventaja -1%  
-
-## Celta vs Villarreal — 29/11 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 7.5 córners** @ **1.40** (Unibet) · prob 66% vs casas 66% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.35 - 1.39)  
-1 31% · X 29% · 2 40%  
-1X 60% · X2 69% · 12 71%  
-+1.5 76% · +2.5 52% · +3.5 29% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 1-2 8% · 0-1 8% · 2-1 8%  
-🔎 **Claves**  
-• Forma: Celta ✅➖❌➖❌ | Villarreal ➖✅❌✅❌  
-• H2H: 30 desde 2005: 10V-6E-14D · 3.1 goles/partido · +2.5 en 57%  
-• Bajas: Celta: 1 fuera, 3 duda (Yoel Lago); Villarreal: 1 fuera, 5 duda (Pau Navarro)  
-• Favorito de las casas: Villarreal @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.2: total +10.5 30% · Celta +5.5 35% · Villarreal +4.5 41%  
-Tarjetas 2.1 - 2.4: total +4.5 47% · Celta +2.5 36% · Villarreal +2.5 44%  
-Faltas 11.4 - 12.5: total +25.5 37% · Celta +12.5 36% · Villarreal +12.5 48%  
-Tiros a puerta 4.5 - 3.9: total +9.5 34% · Celta +5.5 30% · Villarreal +3.5 54%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Celta + Menos de 10.5 córners + Menos de 2.5 tarjetas de Celta → prob. 31%, cuota justa 3.18 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Celta + Menos de 10.5 córners + Menos de 2.5 tarjetas de Celta + Menos de 12.5 faltas de Celta → prob. 21%, cuota justa 4.77  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.74 (producto de piernas) · prob. 31% · ventaja -14%  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Menos de 2.5 tarjetas de Celta): cuota Unibet aprox. 2.21 (producto de piernas) · prob. 45% · ventaja -1%  
-
-## Celta vs Villarreal — 29/11 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 10.5 córners** @ **1.38** (Unibet) · prob 68% vs casas 67% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.35 - 1.39)  
-1 31% · X 29% · 2 40%  
-1X 60% · X2 69% · 12 71%  
-+1.5 76% · +2.5 52% · +3.5 29% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 1-2 8% · 0-1 8% · 2-1 8%  
-🔎 **Claves**  
-• Forma: Celta ✅➖❌➖❌ | Villarreal ➖✅❌✅❌  
-• H2H: 30 desde 2005: 10V-6E-14D · 3.1 goles/partido · +2.5 en 57%  
-• Bajas: Celta: 1 fuera, 3 duda (Yoel Lago); Villarreal: 1 fuera, 5 duda (Pau Navarro)  
-• Favorito de las casas: Villarreal @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.2: total +10.5 30% · Celta +5.5 35% · Villarreal +4.5 41%  
-Tarjetas 2.1 - 2.4: total +4.5 47% · Celta +2.5 36% · Villarreal +2.5 44%  
-Faltas 11.4 - 12.5: total +25.5 37% · Celta +12.5 36% · Villarreal +12.5 48%  
-Tiros a puerta 4.5 - 3.9: total +9.5 34% · Celta +5.5 30% · Villarreal +3.5 54%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Celta + Menos de 10.5 córners + Menos de 2.5 tarjetas de Celta → prob. 31%, cuota justa 3.18 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Celta + Menos de 10.5 córners + Menos de 2.5 tarjetas de Celta + Menos de 12.5 faltas de Celta → prob. 21%, cuota justa 4.77  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.74 (producto de piernas) · prob. 31% · ventaja -14%  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Menos de 2.5 tarjetas de Celta): cuota Unibet aprox. 2.21 (producto de piernas) · prob. 45% · ventaja -1%  
-
-## Celta vs Villarreal — 29/11 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 1.5 córners de Villarreal** @ **1.06** (Unibet) · prob 87% vs casas 86% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.35 - 1.39)  
-1 31% · X 29% · 2 40%  
-1X 60% · X2 69% · 12 71%  
-+1.5 76% · +2.5 52% · +3.5 29% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 1-2 8% · 0-1 8% · 2-1 8%  
-🔎 **Claves**  
-• Forma: Celta ✅➖❌➖❌ | Villarreal ➖✅❌✅❌  
-• H2H: 30 desde 2005: 10V-6E-14D · 3.1 goles/partido · +2.5 en 57%  
-• Bajas: Celta: 1 fuera, 3 duda (Yoel Lago); Villarreal: 1 fuera, 5 duda (Pau Navarro)  
-• Favorito de las casas: Villarreal @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.2: total +10.5 30% · Celta +5.5 35% · Villarreal +4.5 41%  
-Tarjetas 2.1 - 2.4: total +4.5 47% · Celta +2.5 36% · Villarreal +2.5 44%  
-Faltas 11.4 - 12.5: total +25.5 37% · Celta +12.5 36% · Villarreal +12.5 48%  
-Tiros a puerta 4.5 - 3.9: total +9.5 34% · Celta +5.5 30% · Villarreal +3.5 54%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Celta + Menos de 10.5 córners + Menos de 2.5 tarjetas de Celta → prob. 31%, cuota justa 3.18 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Celta + Menos de 10.5 córners + Menos de 2.5 tarjetas de Celta + Menos de 12.5 faltas de Celta → prob. 21%, cuota justa 4.77  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.74 (producto de piernas) · prob. 31% · ventaja -14%  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Menos de 2.5 tarjetas de Celta): cuota Unibet aprox. 2.21 (producto de piernas) · prob. 45% · ventaja -1%  
-
-## Celta vs Villarreal — 29/11 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 7.5 córners de Villarreal** @ **1.09** (Unibet) · prob 87% vs casas 85% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.35 - 1.39)  
-1 31% · X 29% · 2 40%  
-1X 60% · X2 69% · 12 71%  
-+1.5 76% · +2.5 52% · +3.5 29% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 1-2 8% · 0-1 8% · 2-1 8%  
-🔎 **Claves**  
-• Forma: Celta ✅➖❌➖❌ | Villarreal ➖✅❌✅❌  
-• H2H: 30 desde 2005: 10V-6E-14D · 3.1 goles/partido · +2.5 en 57%  
-• Bajas: Celta: 1 fuera, 3 duda (Yoel Lago); Villarreal: 1 fuera, 5 duda (Pau Navarro)  
-• Favorito de las casas: Villarreal @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.2: total +10.5 30% · Celta +5.5 35% · Villarreal +4.5 41%  
-Tarjetas 2.1 - 2.4: total +4.5 47% · Celta +2.5 36% · Villarreal +2.5 44%  
-Faltas 11.4 - 12.5: total +25.5 37% · Celta +12.5 36% · Villarreal +12.5 48%  
-Tiros a puerta 4.5 - 3.9: total +9.5 34% · Celta +5.5 30% · Villarreal +3.5 54%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Celta + Menos de 10.5 córners + Menos de 2.5 tarjetas de Celta → prob. 31%, cuota justa 3.18 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Celta + Menos de 10.5 córners + Menos de 2.5 tarjetas de Celta + Menos de 12.5 faltas de Celta → prob. 21%, cuota justa 4.77  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.74 (producto de piernas) · prob. 31% · ventaja -14%  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Menos de 2.5 tarjetas de Celta): cuota Unibet aprox. 2.21 (producto de piernas) · prob. 45% · ventaja -1%  
-
-## Cadiz vs Cordoba — 29/11 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 8.5 córners** @ **1.38** (Unibet) · prob 66% vs casas 66% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.48 - 1.40)  
-1 31% · X 29% · 2 40%  
-1X 60% · X2 69% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Cadiz ✅❌❌➖✅ | Cordoba ✅➖✅➖✅  
-• H2H: 14 desde 2007: 6V-4E-4D · 2.7 goles/partido · +2.5 en 50%  
-• Bajas: Cadiz: 0 fuera, 1 duda; Cordoba: sin bajas  
-• Favorito de las casas: Cordoba @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 5.4: total +9.5 55% · Cadiz +5.5 35% · Cordoba +4.5 58%  
-Tarjetas 2.9 - 2.9: total +6.5 35% · Cadiz +2.5 54% · Cordoba +3.5 32%  
-Faltas 13.5 - 14.7: total +26.5 60% · Cadiz +13.5 48% · Cordoba +13.5 60%  
-Tiros a puerta 4.5 - 5.0: total +8.5 59% · Cadiz +5.5 30% · Cordoba +4.5 54%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Cadiz + Menos de 3.5 tarjetas de Cordoba + Menos de 5.5 córners de Cadiz → prob. 34%, cuota justa 2.92 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Cadiz + Menos de 3.5 tarjetas de Cordoba + Menos de 5.5 córners de Cadiz + Más de 26.5 faltas + Más de 2.5 goles → prob. 9%, cuota justa 10.58  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Cadiz + Más de 2.5 goles): cuota Unibet aprox. 2.03 (producto de piernas) · prob. 36% · ventaja -27%  
-
-## Cadiz vs Cordoba — 29/11 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 11.5 córners** @ **1.43** (Unibet) · prob 66% vs casas 64% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.48 - 1.40)  
-1 31% · X 29% · 2 40%  
-1X 60% · X2 69% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Cadiz ✅❌❌➖✅ | Cordoba ✅➖✅➖✅  
-• H2H: 14 desde 2007: 6V-4E-4D · 2.7 goles/partido · +2.5 en 50%  
-• Bajas: Cadiz: 0 fuera, 1 duda; Cordoba: sin bajas  
-• Favorito de las casas: Cordoba @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 5.4: total +9.5 55% · Cadiz +5.5 35% · Cordoba +4.5 58%  
-Tarjetas 2.9 - 2.9: total +6.5 35% · Cadiz +2.5 54% · Cordoba +3.5 32%  
-Faltas 13.5 - 14.7: total +26.5 60% · Cadiz +13.5 48% · Cordoba +13.5 60%  
-Tiros a puerta 4.5 - 5.0: total +8.5 59% · Cadiz +5.5 30% · Cordoba +4.5 54%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Cadiz + Menos de 3.5 tarjetas de Cordoba + Menos de 5.5 córners de Cadiz → prob. 34%, cuota justa 2.92 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Cadiz + Menos de 3.5 tarjetas de Cordoba + Menos de 5.5 córners de Cadiz + Más de 26.5 faltas + Más de 2.5 goles → prob. 9%, cuota justa 10.58  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Cadiz + Más de 2.5 goles): cuota Unibet aprox. 2.03 (producto de piernas) · prob. 36% · ventaja -27%  
-
-## Cadiz vs Cordoba — 29/11 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 3.5 córners de Cadiz** @ **1.50** (Unibet) · prob 63% vs casas 61% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.48 - 1.40)  
-1 31% · X 29% · 2 40%  
-1X 60% · X2 69% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Cadiz ✅❌❌➖✅ | Cordoba ✅➖✅➖✅  
-• H2H: 14 desde 2007: 6V-4E-4D · 2.7 goles/partido · +2.5 en 50%  
-• Bajas: Cadiz: 0 fuera, 1 duda; Cordoba: sin bajas  
-• Favorito de las casas: Cordoba @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 5.4: total +9.5 55% · Cadiz +5.5 35% · Cordoba +4.5 58%  
-Tarjetas 2.9 - 2.9: total +6.5 35% · Cadiz +2.5 54% · Cordoba +3.5 32%  
-Faltas 13.5 - 14.7: total +26.5 60% · Cadiz +13.5 48% · Cordoba +13.5 60%  
-Tiros a puerta 4.5 - 5.0: total +8.5 59% · Cadiz +5.5 30% · Cordoba +4.5 54%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Cadiz + Menos de 3.5 tarjetas de Cordoba + Menos de 5.5 córners de Cadiz → prob. 34%, cuota justa 2.92 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Cadiz + Menos de 3.5 tarjetas de Cordoba + Menos de 5.5 córners de Cadiz + Más de 26.5 faltas + Más de 2.5 goles → prob. 9%, cuota justa 10.58  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Cadiz + Más de 2.5 goles): cuota Unibet aprox. 2.03 (producto de piernas) · prob. 36% · ventaja -27%  
-
-## Cadiz vs Cordoba — 29/11 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 5.5 córners de Cadiz** @ **1.36** (Unibet) · prob 66% vs casas 66% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.48 - 1.40)  
-1 31% · X 29% · 2 40%  
-1X 60% · X2 69% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Cadiz ✅❌❌➖✅ | Cordoba ✅➖✅➖✅  
-• H2H: 14 desde 2007: 6V-4E-4D · 2.7 goles/partido · +2.5 en 50%  
-• Bajas: Cadiz: 0 fuera, 1 duda; Cordoba: sin bajas  
-• Favorito de las casas: Cordoba @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 5.4: total +9.5 55% · Cadiz +5.5 35% · Cordoba +4.5 58%  
-Tarjetas 2.9 - 2.9: total +6.5 35% · Cadiz +2.5 54% · Cordoba +3.5 32%  
-Faltas 13.5 - 14.7: total +26.5 60% · Cadiz +13.5 48% · Cordoba +13.5 60%  
-Tiros a puerta 4.5 - 5.0: total +8.5 59% · Cadiz +5.5 30% · Cordoba +4.5 54%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Cadiz + Menos de 3.5 tarjetas de Cordoba + Menos de 5.5 córners de Cadiz → prob. 34%, cuota justa 2.92 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Cadiz + Menos de 3.5 tarjetas de Cordoba + Menos de 5.5 córners de Cadiz + Más de 26.5 faltas + Más de 2.5 goles → prob. 9%, cuota justa 10.58  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Cadiz + Más de 2.5 goles): cuota Unibet aprox. 2.03 (producto de piernas) · prob. 36% · ventaja -27%  
-
-## Cadiz vs Cordoba — 29/11 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 4.5 córners de Cordoba** @ **1.50** (Unibet) · prob 59% vs casas 61% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.48 - 1.40)  
-1 31% · X 29% · 2 40%  
-1X 60% · X2 69% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Cadiz ✅❌❌➖✅ | Cordoba ✅➖✅➖✅  
-• H2H: 14 desde 2007: 6V-4E-4D · 2.7 goles/partido · +2.5 en 50%  
-• Bajas: Cadiz: 0 fuera, 1 duda; Cordoba: sin bajas  
-• Favorito de las casas: Cordoba @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 5.4: total +9.5 55% · Cadiz +5.5 35% · Cordoba +4.5 58%  
-Tarjetas 2.9 - 2.9: total +6.5 35% · Cadiz +2.5 54% · Cordoba +3.5 32%  
-Faltas 13.5 - 14.7: total +26.5 60% · Cadiz +13.5 48% · Cordoba +13.5 60%  
-Tiros a puerta 4.5 - 5.0: total +8.5 59% · Cadiz +5.5 30% · Cordoba +4.5 54%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Cadiz + Menos de 3.5 tarjetas de Cordoba + Menos de 5.5 córners de Cadiz → prob. 34%, cuota justa 2.92 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Cadiz + Menos de 3.5 tarjetas de Cordoba + Menos de 5.5 córners de Cadiz + Más de 26.5 faltas + Más de 2.5 goles → prob. 9%, cuota justa 10.58  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Cadiz + Más de 2.5 goles): cuota Unibet aprox. 2.03 (producto de piernas) · prob. 36% · ventaja -27%  
-
-## Cadiz vs Cordoba — 29/11 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 5.5 córners de Cordoba** @ **1.75** (Unibet) · prob 54% vs casas 52% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.48 - 1.40)  
-1 31% · X 29% · 2 40%  
-1X 60% · X2 69% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Cadiz ✅❌❌➖✅ | Cordoba ✅➖✅➖✅  
-• H2H: 14 desde 2007: 6V-4E-4D · 2.7 goles/partido · +2.5 en 50%  
-• Bajas: Cadiz: 0 fuera, 1 duda; Cordoba: sin bajas  
-• Favorito de las casas: Cordoba @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 5.4: total +9.5 55% · Cadiz +5.5 35% · Cordoba +4.5 58%  
-Tarjetas 2.9 - 2.9: total +6.5 35% · Cadiz +2.5 54% · Cordoba +3.5 32%  
-Faltas 13.5 - 14.7: total +26.5 60% · Cadiz +13.5 48% · Cordoba +13.5 60%  
-Tiros a puerta 4.5 - 5.0: total +8.5 59% · Cadiz +5.5 30% · Cordoba +4.5 54%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Cadiz + Menos de 3.5 tarjetas de Cordoba + Menos de 5.5 córners de Cadiz → prob. 34%, cuota justa 2.92 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Cadiz + Menos de 3.5 tarjetas de Cordoba + Menos de 5.5 córners de Cadiz + Más de 26.5 faltas + Más de 2.5 goles → prob. 9%, cuota justa 10.58  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Cadiz + Más de 2.5 goles): cuota Unibet aprox. 2.03 (producto de piernas) · prob. 36% · ventaja -27%  
+Actualizado 29/11/2026 18:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Gil Vicente vs Estoril — 29/11 · 19:00
 
@@ -2637,6 +2084,170 @@ Faltas 10.6 - 11.9: total +22.5 48% · Lecce +11.5 37% · Atalanta +11.5 52%
 Tiros a puerta 4.2 - 5.1: total +9.5 45% · Lecce +5.5 26% · Atalanta +4.5 55%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Atalanta + Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Atalanta + Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce + Menos de 11.5 faltas de Lecce → prob. 25%, cuota justa 3.96  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.13 (producto de piernas) · prob. 41% · ventaja -13%  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce): cuota Unibet aprox. 1.80 (producto de piernas) · prob. 54% · ventaja -3%  
+
+## Lecce vs Atalanta — 30/11 · 18:30
+
+👀 candidata · 🇮🇹 Serie A · **Más de 2.5 córners de Atalanta** @ **1.11** (Unibet) · prob 80% vs casas 82% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.72 - 1.93)  
+1 20% · X 23% · 2 56%  
+1X 44% · X2 80% · 12 77%  
++1.5 75% · +2.5 49% · +3.5 28% · Ambos marcan 44%  
+Marcadores: 0-2 13% · 0-1 13% · 1-1 10% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Lecce ❌❌❌➖❌ | Atalanta ➖➖❌✅➖  
+• H2H: 14 desde 2008: 2V-4E-8D · 3.1 goles/partido · +2.5 en 64%  
+• Bajas: Lecce: 2 fuera, 1 duda (Santiago Pierotti, Filip Marchwinski); Atalanta: 1 fuera, 2 duda (Isak Hien)  
+• Favorito de las casas: Atalanta @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 4.5: total +9.5 42% · Lecce +5.5 31% · Atalanta +4.5 46%  
+Tarjetas 1.8 - 1.8: total +3.5 46% · Lecce +1.5 53% · Atalanta +2.5 26%  
+Faltas 10.6 - 11.9: total +22.5 48% · Lecce +11.5 37% · Atalanta +11.5 52%  
+Tiros a puerta 4.2 - 5.1: total +9.5 45% · Lecce +5.5 26% · Atalanta +4.5 55%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Atalanta + Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Atalanta + Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce + Menos de 11.5 faltas de Lecce → prob. 25%, cuota justa 3.96  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.13 (producto de piernas) · prob. 41% · ventaja -13%  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce): cuota Unibet aprox. 1.80 (producto de piernas) · prob. 54% · ventaja -3%  
+
+## Lecce vs Atalanta — 30/11 · 18:30
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 3.5 córners de Atalanta** @ **3.10** (Unibet) · prob 34% vs casas 30% · ventaja +5%
+
+- ❌ Valor: ventaja +5% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.72 - 1.93)  
+1 20% · X 23% · 2 56%  
+1X 44% · X2 80% · 12 77%  
++1.5 75% · +2.5 49% · +3.5 28% · Ambos marcan 44%  
+Marcadores: 0-2 13% · 0-1 13% · 1-1 10% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Lecce ❌❌❌➖❌ | Atalanta ➖➖❌✅➖  
+• H2H: 14 desde 2008: 2V-4E-8D · 3.1 goles/partido · +2.5 en 64%  
+• Bajas: Lecce: 2 fuera, 1 duda (Santiago Pierotti, Filip Marchwinski); Atalanta: 1 fuera, 2 duda (Isak Hien)  
+• Favorito de las casas: Atalanta @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 4.5: total +9.5 42% · Lecce +5.5 31% · Atalanta +4.5 46%  
+Tarjetas 1.8 - 1.8: total +3.5 46% · Lecce +1.5 53% · Atalanta +2.5 26%  
+Faltas 10.6 - 11.9: total +22.5 48% · Lecce +11.5 37% · Atalanta +11.5 52%  
+Tiros a puerta 4.2 - 5.1: total +9.5 45% · Lecce +5.5 26% · Atalanta +4.5 55%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Atalanta + Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Atalanta + Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce + Menos de 11.5 faltas de Lecce → prob. 25%, cuota justa 3.96  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.13 (producto de piernas) · prob. 41% · ventaja -13%  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce): cuota Unibet aprox. 1.80 (producto de piernas) · prob. 54% · ventaja -3%  
+
+## Lecce vs Atalanta — 30/11 · 18:30
+
+👀 candidata · 🇮🇹 Serie A · **Más de 2.5 córners de Lecce** @ **1.18** (Unibet) · prob 77% vs casas 77% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.72 - 1.93)  
+1 20% · X 23% · 2 56%  
+1X 44% · X2 80% · 12 77%  
++1.5 75% · +2.5 49% · +3.5 28% · Ambos marcan 44%  
+Marcadores: 0-2 13% · 0-1 13% · 1-1 10% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Lecce ❌❌❌➖❌ | Atalanta ➖➖❌✅➖  
+• H2H: 14 desde 2008: 2V-4E-8D · 3.1 goles/partido · +2.5 en 64%  
+• Bajas: Lecce: 2 fuera, 1 duda (Santiago Pierotti, Filip Marchwinski); Atalanta: 1 fuera, 2 duda (Isak Hien)  
+• Favorito de las casas: Atalanta @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 4.5: total +9.5 42% · Lecce +5.5 31% · Atalanta +4.5 46%  
+Tarjetas 1.8 - 1.8: total +3.5 46% · Lecce +1.5 53% · Atalanta +2.5 26%  
+Faltas 10.6 - 11.9: total +22.5 48% · Lecce +11.5 37% · Atalanta +11.5 52%  
+Tiros a puerta 4.2 - 5.1: total +9.5 45% · Lecce +5.5 26% · Atalanta +4.5 55%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Atalanta + Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Atalanta + Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce + Menos de 11.5 faltas de Lecce → prob. 25%, cuota justa 3.96  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.13 (producto de piernas) · prob. 41% · ventaja -13%  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce): cuota Unibet aprox. 1.80 (producto de piernas) · prob. 54% · ventaja -3%  
+
+## Lecce vs Atalanta — 30/11 · 18:30
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 5.5 córners de Lecce** @ **1.43** (Unibet) · prob 66% vs casas 64% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.72 - 1.93)  
+1 20% · X 23% · 2 56%  
+1X 44% · X2 80% · 12 77%  
++1.5 75% · +2.5 49% · +3.5 28% · Ambos marcan 44%  
+Marcadores: 0-2 13% · 0-1 13% · 1-1 10% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Lecce ❌❌❌➖❌ | Atalanta ➖➖❌✅➖  
+• H2H: 14 desde 2008: 2V-4E-8D · 3.1 goles/partido · +2.5 en 64%  
+• Bajas: Lecce: 2 fuera, 1 duda (Santiago Pierotti, Filip Marchwinski); Atalanta: 1 fuera, 2 duda (Isak Hien)  
+• Favorito de las casas: Atalanta @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 4.5: total +9.5 42% · Lecce +5.5 31% · Atalanta +4.5 46%  
+Tarjetas 1.8 - 1.8: total +3.5 46% · Lecce +1.5 53% · Atalanta +2.5 26%  
+Faltas 10.6 - 11.9: total +22.5 48% · Lecce +11.5 37% · Atalanta +11.5 52%  
+Tiros a puerta 4.2 - 5.1: total +9.5 45% · Lecce +5.5 26% · Atalanta +4.5 55%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Atalanta + Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Atalanta + Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce + Menos de 11.5 faltas de Lecce → prob. 25%, cuota justa 3.96  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.13 (producto de piernas) · prob. 41% · ventaja -13%  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce): cuota Unibet aprox. 1.80 (producto de piernas) · prob. 54% · ventaja -3%  
+
+## Lecce vs Atalanta — 30/11 · 18:30
+
+👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners** @ **1.11** (Unibet) · prob 80% vs casas 82% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.72 - 1.93)  
+1 20% · X 23% · 2 56%  
+1X 44% · X2 80% · 12 77%  
++1.5 75% · +2.5 49% · +3.5 28% · Ambos marcan 44%  
+Marcadores: 0-2 13% · 0-1 13% · 1-1 10% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Lecce ❌❌❌➖❌ | Atalanta ➖➖❌✅➖  
+• H2H: 14 desde 2008: 2V-4E-8D · 3.1 goles/partido · +2.5 en 64%  
+• Bajas: Lecce: 2 fuera, 1 duda (Santiago Pierotti, Filip Marchwinski); Atalanta: 1 fuera, 2 duda (Isak Hien)  
+• Favorito de las casas: Atalanta @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 4.5: total +9.5 42% · Lecce +5.5 31% · Atalanta +4.5 46%  
+Tarjetas 1.8 - 1.8: total +3.5 46% · Lecce +1.5 53% · Atalanta +2.5 26%  
+Faltas 10.6 - 11.9: total +22.5 48% · Lecce +11.5 37% · Atalanta +11.5 52%  
+Tiros a puerta 4.2 - 5.1: total +9.5 45% · Lecce +5.5 26% · Atalanta +4.5 55%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Atalanta + Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Atalanta + Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce + Menos de 11.5 faltas de Lecce → prob. 25%, cuota justa 3.96  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.13 (producto de piernas) · prob. 41% · ventaja -13%  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce): cuota Unibet aprox. 1.80 (producto de piernas) · prob. 54% · ventaja -3%  
+
+## Lecce vs Atalanta — 30/11 · 18:30
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 8.5 córners** @ **2.63** (Unibet) · prob 40% vs casas 35% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.72 - 1.93)  
+1 20% · X 23% · 2 56%  
+1X 44% · X2 80% · 12 77%  
++1.5 75% · +2.5 49% · +3.5 28% · Ambos marcan 44%  
+Marcadores: 0-2 13% · 0-1 13% · 1-1 10% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Lecce ❌❌❌➖❌ | Atalanta ➖➖❌✅➖  
+• H2H: 14 desde 2008: 2V-4E-8D · 3.1 goles/partido · +2.5 en 64%  
+• Bajas: Lecce: 2 fuera, 1 duda (Santiago Pierotti, Filip Marchwinski); Atalanta: 1 fuera, 2 duda (Isak Hien)  
+• Favorito de las casas: Atalanta @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 4.5: total +9.5 42% · Lecce +5.5 31% · Atalanta +4.5 46%  
+Tarjetas 1.8 - 1.8: total +3.5 46% · Lecce +1.5 53% · Atalanta +2.5 26%  
+Faltas 10.6 - 11.9: total +22.5 48% · Lecce +11.5 37% · Atalanta +11.5 52%  
+Tiros a puerta 4.2 - 5.1: total +9.5 45% · Lecce +5.5 26% · Atalanta +4.5 55%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Atalanta + Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Atalanta + Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce + Menos de 11.5 faltas de Lecce → prob. 25%, cuota justa 3.96  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.13 (producto de piernas) · prob. 41% · ventaja -13%  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce): cuota Unibet aprox. 1.80 (producto de piernas) · prob. 54% · ventaja -3%  
 
 ## Besiktas vs Galatasaray — 30/11 · 19:00
 
