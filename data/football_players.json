@@ -5,7 +5,7 @@
  "n_test": 178435,
  "stats": {
   "goles": {
-   "ll": 0.2711,
+   "ll": 0.2712,
    "ll_media": 0.3096,
    "ll_propia": 0.2833,
    "se_propia": 0.0004
@@ -19,7 +19,7 @@
   "cards": {
    "ll": 0.4143,
    "ll_media": 0.4241,
-   "ll_propia": 0.4357,
+   "ll_propia": 0.4358,
    "se_propia": 0.0006
   },
   "asist": {
