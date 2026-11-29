@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 29/11/2026 08:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 09:07 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Cincinnati Bengals vs New Orleans Saints — 29/11 · 19:00
 
