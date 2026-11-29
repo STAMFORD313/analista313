@@ -1,21 +1,37 @@
 name: reloj
 # El cron de GitHub casi no salta en este repo (5 runs programados de ~140 en 3 días): el bot solo corría al subir código.
 # Reloj que se mantiene solo: espera 30 min, lanza `analista` y se vuelve a lanzar (workflow_dispatch con GITHUB_TOKEN sí
-# crea runs nuevos). Solo hay un reloj a la vez (cancel-in-progress: el nuevo cancela al viejo). Si la cadena se rompe,
-# la rearranca el cron de abajo cuando GitHub lo dispare, o un push que toque este archivo.
+# crea runs nuevos). Solo hay un reloj de la cadena a la vez (cancel-in-progress: el nuevo cancela al viejo). Si la cadena
+# se rompe, la rearranca el cron de abajo cuando GitHub lo dispare, o un push que toque este archivo.
+# El cron va en su propio grupo y solo actúa si no hay un reloj de la cadena vivo: antes cancelaba al que esperaba y
+# retrasaba la cadena ~15 min cada vez que saltaba.
 on:
   workflow_dispatch:
   schedule: [{cron: "7 */2 * * *"}]
   push: {branches: [main], paths: [".github/workflows/reloj.yml"]}
 permissions: {actions: write, contents: read}
-concurrency: {group: reloj, cancel-in-progress: true}
+concurrency:
+  group: reloj-${{ github.event_name == 'schedule' && 'cron' || 'cadena' }}
+  cancel-in-progress: true
 jobs:
   tick:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - run: sleep 1800
+      - name: ¿hay ya un reloj de la cadena vivo? (solo cron)
+        id: viva
+        if: github.event_name == 'schedule'
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          n=$(gh run list -R "${{ github.repository }}" -w reloj.yml -L 20 --json status,event,databaseId \
+              -q "[.[] | select(.event != \"schedule\" and .databaseId != ${{ github.run_id }} and (.status == \"in_progress\" or .status == \"queued\" or .status == \"waiting\" or .status == \"pending\" or .status == \"requested\"))] | length" \
+              || echo 0)
+          echo "relojes vivos: $n"
+          if [ "${n:-0}" -gt 0 ]; then echo "viva=1" >> "$GITHUB_OUTPUT"; else echo "viva=0" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.viva.outputs.viva != '1'
+        run: sleep 1800
       - name: lanzar analista y el siguiente reloj
+        if: steps.viva.outputs.viva != '1'
         env: {GH_TOKEN: "${{ github.token }}"}
         run: |
           # reintentos: un 5xx de GitHub no debe romper la cadena; si falla analista, igual se relanza el reloj
