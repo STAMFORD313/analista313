@@ -85374,3 +85374,43 @@ id,tournament_id,club1,club2,ht1,ht2
 2404544,263511,Brighton,Aston Villa,,
 2404545,263511,Nottm Forest,Brighton,,
 2404546,263511,Man Utd,Newcastle,,
+2404627,263524,Bologna,Napoli,2,2
+2404628,263524,Sassuolo,Juventus,1,1
+2404629,263524,Juventus,Bologna,2,1
+2404630,263524,Napoli,Roma,3,1
+2404631,263524,Roma,Juventus,2,3
+2404632,263524,Bologna,Sassuolo,1,1
+2404633,263524,Sassuolo,Roma,0,2
+2404634,263524,Juventus,Napoli,3,2
+2404635,263524,Napoli,Sassuolo,,
+2404636,263524,Roma,Bologna,,
+2404637,263524,Napoli,Bologna,,
+2404638,263524,Juventus,Sassuolo,,
+2404639,263524,Bologna,Juventus,,
+2404640,263524,Roma,Napoli,,
+2404641,263524,Juventus,Roma,,
+2404642,263524,Sassuolo,Bologna,,
+2404643,263524,Roma,Sassuolo,,
+2404644,263524,Napoli,Juventus,,
+2404645,263524,Sassuolo,Napoli,,
+2404646,263524,Bologna,Roma,,
+2404867,263551,Lyon,Marseille,6,0
+2404868,263551,Monaco,Nice,2,3
+2404869,263551,Nice,Lyon,2,3
+2404870,263551,Marseille,Paris,1,1
+2404871,263551,Paris,Nice,2,0
+2404872,263551,Lyon,Monaco,1,1
+2404873,263551,Monaco,Paris,1,2
+2404874,263551,Nice,Marseille,1,1
+2404875,263551,Marseille,Monaco,3,2
+2404876,263551,Paris,Lyon,1,2
+2404877,263551,Marseille,Lyon,,
+2404878,263551,Nice,Monaco,,
+2404879,263551,Lyon,Nice,,
+2404880,263551,Paris,Marseille,,
+2404881,263551,Nice,Paris,,
+2404882,263551,Monaco,Lyon,,
+2404883,263551,Paris,Monaco,,
+2404884,263551,Marseille,Nice,,
+2404885,263551,Monaco,Marseille,,
+2404886,263551,Lyon,Paris,,
