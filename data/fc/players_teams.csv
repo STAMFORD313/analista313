@@ -85414,16 +85414,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2404884,263551,Marseille,Nice,,
 2404885,263551,Monaco,Marseille,,
 2404886,263551,Lyon,Paris,,
-2404707,263537,Al Ahli,Al Ittihad,1,2
-2404708,263537,Al Hilal,FC Seoul,2,3
-2404709,263537,FC Seoul,Al Ahli,1,2
-2404710,263537,Al Ittihad,Gangwon FC,2,3
-2404711,263537,Gangwon FC,FC Seoul,1,2
-2404712,263537,Al Ahli,Al Hilal,1,2
-2404713,263537,Al Hilal,Gangwon FC,4,2
-2404714,263537,FC Seoul,Al Ittihad,1,2
-2404715,263537,Al Ittihad,Al Hilal,2,3
-2404716,263537,Gangwon FC,Al Ahli,1,1
+2404707,263537,Al Ahli,Al Ittihad,1.0,2.0
+2404708,263537,Al Hilal,FC Seoul,2.0,3.0
+2404709,263537,FC Seoul,Al Ahli,1.0,2.0
+2404710,263537,Al Ittihad,Gangwon FC,2.0,3.0
+2404711,263537,Gangwon FC,FC Seoul,1.0,2.0
+2404712,263537,Al Ahli,Al Hilal,1.0,2.0
+2404713,263537,Al Hilal,Gangwon FC,4.0,2.0
+2404714,263537,FC Seoul,Al Ittihad,1.0,2.0
+2404715,263537,Al Ittihad,Al Hilal,2.0,3.0
+2404716,263537,Gangwon FC,Al Ahli,1.0,1.0
 2404717,263537,Al Ittihad,Al Ahli,,
 2404718,263537,FC Seoul,Al Hilal,,
 2404719,263537,Al Ahli,FC Seoul,,
@@ -85434,12 +85434,12 @@ id,tournament_id,club1,club2,ht1,ht2
 2404724,263537,Al Ittihad,FC Seoul,,
 2404725,263537,Al Hilal,Al Ittihad,,
 2404726,263537,Al Ahli,Gangwon FC,,
-2405227,263558,Real Madrid,Bayern Munchen,2,6
-2405228,263558,Atleti,Paris,4,5
-2405229,263558,Paris,Real Madrid,4,1
-2405230,263558,Bayern Munchen,Liverpool,2,0
-2405231,263558,Liverpool,Paris,1,1
-2405232,263558,Real Madrid,Atleti,3,3
+2405227,263558,Real Madrid,Bayern Munchen,2.0,6.0
+2405228,263558,Atleti,Paris,4.0,5.0
+2405229,263558,Paris,Real Madrid,4.0,1.0
+2405230,263558,Bayern Munchen,Liverpool,2.0,0.0
+2405231,263558,Liverpool,Paris,1.0,1.0
+2405232,263558,Real Madrid,Atleti,3.0,3.0
 2405233,263558,Atleti,Liverpool,,
 2405234,263558,Paris,Bayern Munchen,,
 2405235,263558,Bayern Munchen,Atleti,,
@@ -85454,18 +85454,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2405244,263558,Bayern Munchen,Paris,,
 2405245,263558,Atleti,Bayern Munchen,,
 2405246,263558,Real Madrid,Liverpool,,
-2405737,263579,Middlesbrough,Wolves,2,0
-2405951,263579,West Ham,Burnley,1,0
-2405952,263579,Burnley,Middlesbrough,3,0
-2405740,263579,Wolves,Southampton,3,2
-2405953,263579,Southampton,Burnley,1,0
-2405742,263579,Middlesbrough,West Ham,1,1
-2405743,263579,West Ham,Southampton,1,2
-2405954,263579,Burnley,Wolves,2,0
-2405745,263579,Wolves,West Ham,0,2
-2405746,263579,Southampton,Middlesbrough,3,3
-2405747,263579,Wolves,Middlesbrough,1,2
-2405955,263579,Burnley,West Ham,2,0
+2405737,263579,Middlesbrough,Wolves,2.0,0.0
+2405951,263579,West Ham,Burnley,1.0,0.0
+2405952,263579,Burnley,Middlesbrough,3.0,0.0
+2405740,263579,Wolves,Southampton,3.0,2.0
+2405953,263579,Southampton,Burnley,1.0,0.0
+2405742,263579,Middlesbrough,West Ham,1.0,1.0
+2405743,263579,West Ham,Southampton,1.0,2.0
+2405954,263579,Burnley,Wolves,2.0,0.0
+2405745,263579,Wolves,West Ham,0.0,2.0
+2405746,263579,Southampton,Middlesbrough,3.0,3.0
+2405747,263579,Wolves,Middlesbrough,1.0,2.0
+2405955,263579,Burnley,West Ham,2.0,0.0
 2405956,263579,Middlesbrough,Burnley,,
 2405750,263579,Southampton,Wolves,,
 2405957,263579,Burnley,Southampton,,
@@ -85474,3 +85474,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2405958,263579,Wolves,Burnley,,
 2405755,263579,West Ham,Wolves,,
 2405756,263579,Middlesbrough,Southampton,,
+2404547,263514,Norway,Morocco,1,0
+2404548,263514,Czechia,Netherlands,1,3
+2404549,263514,Netherlands,Norway,0,1
+2404550,263514,Morocco,Germany,0,1
+2404551,263514,Germany,Netherlands,0,4
+2404552,263514,Norway,Czechia,1,4
+2404553,263514,Czechia,Germany,0,0
+2404554,263514,Netherlands,Morocco,2,0
+2404555,263514,Morocco,Czechia,2,2
+2404556,263514,Germany,Norway,3,3
+2404557,263514,Morocco,Norway,2,3
+2404558,263514,Netherlands,Czechia,1,1
+2404559,263514,Norway,Netherlands,1,4
+2404560,263514,Germany,Morocco,0,2
+2404561,263514,Netherlands,Germany,2,4
+2404562,263514,Czechia,Norway,0,2
+2404563,263514,Germany,Czechia,,
+2404564,263514,Morocco,Netherlands,,
+2404565,263514,Czechia,Morocco,,
+2404566,263514,Norway,Germany,,
