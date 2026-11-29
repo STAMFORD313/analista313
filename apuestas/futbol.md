@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 11:08 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 11:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Corum vs Kocaelispor — 29/11 · 11:30
 
