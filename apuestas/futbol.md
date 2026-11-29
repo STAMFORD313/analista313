@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 03:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 03:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Club America vs Monterrey — 29/11 · 04:10
 

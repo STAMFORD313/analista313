@@ -1297,9 +1297,6 @@
   "cbb|2026-12-02|Saint Mary's Gaels|Hofstra Pride",
   "cbb|2026-12-02|UCLA Bruins|Oregon Ducks",
   "cbb|2026-12-02|Seattle U Redhawks|Norfolk State Spartans",
-  "fc|2396234",
-  "cs2|134638",
-  "cs2|134639",
   "cs2|134966",
   "cs2|134967",
   "cs2|134968",
@@ -2299,7 +2296,10 @@
   "fc|2403297",
   "fc|2403305",
   "fc|2403780",
-  "fc|2403304"
+  "fc|2403304",
+  "fc|2403661",
+  "fc|2403782",
+  "fc|2403302"
  ],
  "signals": [
   {
@@ -9593,30 +9593,6 @@
    "bajas": "Hawai'i Rainbow Warriors: sin bajas; Sacramento State Hornets: sin bajas",
    "considered": true,
    "placed": false
-  },
-  {
-   "market": "H",
-   "pick": "Sheva",
-   "odds": 1.28,
-   "book": "cuota justa (sin casa)",
-   "implied": 0.779,
-   "edge": 0.0,
-   "p": 0.779,
-   "key": "fc|2398632",
-   "match": "Sheva vs Uruchi",
-   "start": "2026-11-26T02:16:00+00:00",
-   "league": "🎮⚽ FC 27 · Volta International A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Sheva vs Uruchi (Volta International A): goles esperados 3.23-1.37, 1X2 78%/14%/8%. Sin cuotas de casa.",
-   "captured": "2026-11-26T00:17",
-   "version": "a5c5b86",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "2-0",
-   "result": true,
-   "close_p": null,
-   "logged": true
   },
   {
    "market": "H",
@@ -51384,19 +51360,6 @@
    "start": "2026-11-29T02:15:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 84.980 partidos)",
-    "Goles esperados: ssstasonn 1.87 · tizzy 5.21",
-    "Ganador: ssstasonn 4% · empate 6% · tizzy 90%",
-    "Total: más de 7.5 goles 41% · menos 59%",
-    "Hándicap tizzy: −1.5 75% · −2.5 61%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: ssstasonn ❌✅✅➖❌ | tizzy ✅❌✅❌✅",
-    "• Partidos: ssstasonn 1404 | tizzy 560",
-    "• Liga: Champions League B",
-    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
-   ],
    "context": "EA FC Esoccer Battle ssstasonn vs tizzy (Champions League B): goles esperados 1.87-5.21, 1X2 4%/6%/90%. Sin cuotas de casa.",
    "captured": "2026-11-29T00:20",
    "version": "63aa34e",
@@ -51607,7 +51570,11 @@
    "version": "0fd8cc5",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "4-5",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -51628,7 +51595,11 @@
    "version": "0fd8cc5",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-4",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
