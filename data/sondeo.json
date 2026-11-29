@@ -1,5 +1,5 @@
 {
- "fecha": "2026-11-28 18:59",
+ "fecha": "2026-11-29 07:05",
  "bo3": {
   "1": {
    "próximos": 20,
@@ -26,7 +26,7 @@
      "Spike Series 2026: Convergence EMEA - DACH"
     ],
     [
-     "dortmund-esports-vs-sge-vision-29-11-2026",
+     "gesichtenhausen-vs-sge-vision-29-11-2026",
      "Spike Series 2026: Convergence EMEA - DACH"
     ],
     [
@@ -115,19 +115,18 @@
   }
  },
  "kambi_esports": {
-  "Esports / CS2 / PGL Major": 8,
   "Esports / Call of Duty / CDL Stage 1": 8,
-  "Esports / CS2 / ROG Journey": 7,
+  "Esports / CS2 / PGL Major": 6,
+  "Esports / CS2 / ROG Journey": 6,
   "Esports / Valorant / VCT: Americas Kick-Off NA Qual.": 4,
+  "Esports / CS2 / CCT European Series 16": 3,
+  "Esports / CS2 / CCT European Series 15": 3,
   "Esports / Valorant / VCT: EMEA Kick-Off EU Qual.": 3,
-  "Esports / Valorant / VCT: Americas Kick-Off LAN Qual.": 2,
   "Esports / CS2 / European Pro League": 2,
   "Esports / Valorant / VCT: EMEA Kick-Off Turkey Qual.": 2,
-  "Esports / CS2 / CCT European Series 15": 1,
-  "Esports / CS2 / CCT European Series 16": 1,
-  "Esports / Valorant / VCT: Americas Kick-Off Brazil Qual.": 1,
-  "Esports / CS2 / United21": 1,
+  "Esports / Valorant / VCT: Americas Kick-Off Brazil Qual.": 2,
   "Esports / Dota 2 / BLAST Slam": 1,
+  "Esports / CS2 / United21": 1,
   "Esports / CS2 / CROSSFIRE": 1
  }
 }
