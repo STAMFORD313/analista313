@@ -85694,16 +85694,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2405970,263580,Shanghai Port,Shanghai Shenhua,5.0,3.0
 2405785,263580,Shanghai Shenhua,Shandong Taishan,1.0,1.0
 2405786,263580,Beijing Guoan,Chengdu Rongcheng,1.0,1.0
-2405515,263510,Paris,Real Madrid,2,3
-2405516,263510,Bayern Munchen,Atleti,2,0
-2405517,263510,Atleti,Paris,0,2
-2405518,263510,Real Madrid,Liverpool,2,1
-2405519,263510,Liverpool,Atleti,0,1
-2405520,263510,Paris,Bayern Munchen,1,2
-2405521,263510,Bayern Munchen,Liverpool,2,1
-2405522,263510,Atleti,Real Madrid,0,2
-2405523,263510,Real Madrid,Bayern Munchen,1,0
-2405524,263510,Liverpool,Paris,0,1
+2405515,263510,Paris,Real Madrid,2.0,3.0
+2405516,263510,Bayern Munchen,Atleti,2.0,0.0
+2405517,263510,Atleti,Paris,0.0,2.0
+2405518,263510,Real Madrid,Liverpool,2.0,1.0
+2405519,263510,Liverpool,Atleti,0.0,1.0
+2405520,263510,Paris,Bayern Munchen,1.0,2.0
+2405521,263510,Bayern Munchen,Liverpool,2.0,1.0
+2405522,263510,Atleti,Real Madrid,0.0,2.0
+2405523,263510,Real Madrid,Bayern Munchen,1.0,0.0
+2405524,263510,Liverpool,Paris,0.0,1.0
 2405525,263510,Real Madrid,Paris,,
 2405526,263510,Atleti,Bayern Munchen,,
 2405527,263510,Paris,Atleti,,
@@ -85714,12 +85714,12 @@ id,tournament_id,club1,club2,ht1,ht2
 2405532,263510,Real Madrid,Atleti,,
 2405533,263510,Bayern Munchen,Real Madrid,,
 2405534,263510,Paris,Liverpool,,
-2405257,263557,Germany,England,3,3
-2405258,263557,Spain,Argentina,1,0
-2405259,263557,Argentina,Germany,3,3
-2405260,263557,England,France,3,4
-2405261,263557,France,Argentina,1,5
-2405262,263557,Germany,Spain,3,1
+2405257,263557,Germany,England,3.0,3.0
+2405258,263557,Spain,Argentina,1.0,0.0
+2405259,263557,Argentina,Germany,3.0,3.0
+2405260,263557,England,France,3.0,4.0
+2405261,263557,France,Argentina,1.0,5.0
+2405262,263557,Germany,Spain,3.0,1.0
 2405263,263557,Spain,France,,
 2405264,263557,Argentina,England,,
 2405265,263557,England,Spain,,
@@ -85734,14 +85734,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2405274,263557,England,Argentina,,
 2405275,263557,Spain,England,,
 2405276,263557,Germany,France,,
-2405787,263581,PSV,Ajax,2,3
-2405788,263581,Feyenoord,Twente,2,1
-2405789,263581,Twente,PSV,2,1
-2405790,263581,Ajax,AZ Alkmaar,2,2
-2405791,263581,AZ Alkmaar,Twente,0,0
-2405792,263581,PSV,Feyenoord,2,0
-2405793,263581,Feyenoord,AZ Alkmaar,1,1
-2405794,263581,Twente,Ajax,2,0
+2405787,263581,PSV,Ajax,2.0,3.0
+2405788,263581,Feyenoord,Twente,2.0,1.0
+2405789,263581,Twente,PSV,2.0,1.0
+2405790,263581,Ajax,AZ Alkmaar,2.0,2.0
+2405791,263581,AZ Alkmaar,Twente,0.0,0.0
+2405792,263581,PSV,Feyenoord,2.0,0.0
+2405793,263581,Feyenoord,AZ Alkmaar,1.0,1.0
+2405794,263581,Twente,Ajax,2.0,0.0
 2405795,263581,Ajax,Feyenoord,,
 2405796,263581,AZ Alkmaar,PSV,,
 2405797,263581,Ajax,PSV,,
