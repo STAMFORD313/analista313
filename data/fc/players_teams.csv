@@ -85234,3 +85234,43 @@ id,tournament_id,club1,club2,ht1,ht2
 2403331,263453,Napoli,Juventus,,
 2403332,263453,Sassuolo,Napoli,,
 2403333,263453,Bologna,Roma,,
+2404507,263509,Denmark,USA,1,1
+2404508,263509,Sweden,Mexico,3,2
+2404509,263509,Mexico,Denmark,0,1
+2404510,263509,USA,Ghana,0,1
+2404511,263509,Ghana,Mexico,0,2
+2404512,263509,Denmark,Sweden,1,1
+2404513,263509,Sweden,Ghana,1,2
+2404514,263509,Mexico,USA,5,1
+2404515,263509,USA,Sweden,3,1
+2404516,263509,Ghana,Denmark,1,1
+2404517,263509,USA,Denmark,3,0
+2404518,263509,Mexico,Sweden,2,3
+2404519,263509,Denmark,Mexico,0,2
+2404520,263509,Ghana,USA,2,3
+2404521,263509,Mexico,Ghana,0,1
+2404522,263509,Sweden,Denmark,1,0
+2404523,263509,Ghana,Sweden,,
+2404524,263509,USA,Mexico,,
+2404525,263509,Sweden,USA,,
+2404526,263509,Denmark,Ghana,,
+2405207,263556,Tottenham,Arsenal,3,4
+2405208,263556,Liverpool,Chelsea,2,3
+2405209,263556,Chelsea,Tottenham,4,1
+2405210,263556,Arsenal,Man City,4,1
+2405211,263556,Man City,Chelsea,1,1
+2405212,263556,Tottenham,Liverpool,0,2
+2405213,263556,Liverpool,Man City,2,3
+2405214,263556,Chelsea,Arsenal,6,2
+2405215,263556,Arsenal,Liverpool,,
+2405216,263556,Man City,Tottenham,,
+2405217,263556,Arsenal,Tottenham,,
+2405218,263556,Chelsea,Liverpool,,
+2405219,263556,Tottenham,Chelsea,,
+2405220,263556,Man City,Arsenal,,
+2405221,263556,Chelsea,Man City,,
+2405222,263556,Liverpool,Tottenham,,
+2405223,263556,Man City,Liverpool,,
+2405224,263556,Arsenal,Chelsea,,
+2405225,263556,Liverpool,Arsenal,,
+2405226,263556,Tottenham,Man City,,

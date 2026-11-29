@@ -1,42 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 06:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Kawasaki Frontale vs Gamba Osaka — 29/11 · 07:00
-
-👀 candidata · 🇯🇵 J1 League · **Gana Gamba Osaka** @ **3.40** (Bet365) · prob 28% vs casas 28% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.08 - 1.22)  
-1 57% · X 23% · 2 20%  
-1X 80% · X2 43% · 12 77%  
-+1.5 85% · +2.5 64% · +3.5 42% · Ambos marcan 62%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Kawasaki Frontale ✅❌❌✅✅ | Gamba Osaka ✅➖➖❌❌  
-• H2H: 26 desde 2012: 10V-6E-10D · 3.3 goles/partido · +2.5 en 54%  
-• Bajas: Kawasaki Frontale: sin bajas; Gamba Osaka: sin bajas  
-• Favorito de las casas: Kawasaki Frontale @ 1.90  
-
-## Nagoya Grampus vs Avispa Fukuoka — 29/11 · 07:00
-
-👀 candidata · 🇯🇵 J1 League · **Gana Nagoya Grampus** @ **1.79** (Bet365) · prob 52% vs casas 52% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.20 - 0.83)  
-1 48% · X 28% · 2 24%  
-1X 76% · X2 52% · 12 72%  
-+1.5 61% · +2.5 33% · +3.5 15% · Ambos marcan 40%  
-Marcadores: 1-0 15% · 0-0 14% · 1-1 14% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Nagoya Grampus ➖❌❌➖✅ | Avispa Fukuoka ❌❌➖❌❌  
-• H2H: 12 desde 2016: 7V-3E-2D · 1.9 goles/partido · +2.5 en 33%  
-• Bajas: Nagoya Grampus: sin bajas; Avispa Fukuoka: sin bajas  
-• Favorito de las casas: Nagoya Grampus @ 1.79  
+Actualizado 29/11/2026 07:07 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Machida vs Verdy — 29/11 · 08:00
 
