@@ -28794,6 +28794,225 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-11-29,Udinese vs Fiorentina,Cher Ndour,Player's shots on target,0.5,2.05,0.4878,0.2731,1,0.0,0
 2026-11-29,Udinese vs Fiorentina,Jurgen Ekkelenkamp,Player's shots on target,0.5,1.87,0.5348,0.4244,1,1.0,1
 2026-11-29,Udinese vs Fiorentina,Jurgen Ekkelenkamp,To score at least 2 goals,1.5,23.0,0.0435,0.0147,1,0.0,0
+2026-11-29,Everton vs Liverpool,Tyrique George,Player's shots on target,1.5,5.75,0.1739,0.0066,0,0.0,0
+2026-11-29,Everton vs Liverpool,Florian Wirtz,Player's shots on target,1.5,4.1,0.2439,0.125,1,2.0,1
+2026-11-29,Everton vs Liverpool,Ronald Araujo,To give an assist,0.5,8.5,0.1176,0.0133,0,0.0,0
+2026-11-29,Everton vs Liverpool,Vitaliy Mykolenko,To give an assist,0.5,18.0,0.0556,0.0581,1,0.0,0
+2026-11-29,Everton vs Liverpool,Milos Kerkez,To give an assist,0.5,9.5,0.1053,0.0259,1,0.0,0
+2026-11-29,Everton vs Liverpool,Brennan Johnson,Player's shots on target,1.5,5.2,0.1923,0.0023,0,1.0,0
+2026-11-29,Everton vs Liverpool,Bradley Barcola,Player's shots on target,2.5,7.5,0.1333,0.022,1,0.0,0
+2026-11-29,Everton vs Liverpool,Alexander Isak,Player's shots on target,1.5,2.08,0.4808,0.2293,1,0.0,0
+2026-11-29,Everton vs Liverpool,Harrison Armstrong,To score at least 2 goals,1.5,111.0,0.009,0.0002,0,0.0,0
+2026-11-29,Everton vs Liverpool,Kiernan Dewsbury-Hall,To score at least 3 goals,2.5,141.0,0.0071,0.0011,1,0.0,0
+2026-11-29,Everton vs Liverpool,Alexis Mac Allister,Player's shots on target,1.5,7.0,0.1429,0.0931,1,0.0,0
+2026-11-29,Everton vs Liverpool,Dominik Szoboszlai,Player's shots on target,1.5,4.1,0.2439,0.1286,1,1.0,0
+2026-11-29,Everton vs Liverpool,Ronald Araujo,Player's shots on target,0.5,4.2,0.2381,0.0832,0,0.0,0
+2026-11-29,Everton vs Liverpool,Alexander Isak,To Score,0.5,1.89,0.5291,0.3559,1,0.0,0
+2026-11-29,Everton vs Liverpool,Jake O'Brien,To score at least 2 goals,1.5,161.0,0.0062,0.0007,1,0.0,0
+2026-11-29,Everton vs Liverpool,Kiernan Dewsbury-Hall,Player's shots on target,1.5,4.7,0.2128,0.0897,1,1.0,0
+2026-11-29,Everton vs Liverpool,Alexis Mac Allister,Player's shots on target,0.5,2.23,0.4484,0.3992,1,0.0,0
+2026-11-29,Everton vs Liverpool,Brennan Johnson,To Score,0.5,4.3,0.2326,0.0252,0,0.0,0
+2026-11-29,Everton vs Liverpool,Alexis Mac Allister,To Get a Card,0.5,2.9,0.3448,0.2567,1,0.0,0
+2026-11-29,Everton vs Liverpool,Kiernan Dewsbury-Hall,To score at least 2 goals,1.5,26.0,0.0385,0.0168,1,0.0,0
+2026-11-29,Everton vs Liverpool,Jarrad Branthwaite,To Score,0.5,10.5,0.0952,0.0341,1,0.0,0
+2026-11-29,Everton vs Liverpool,Rio Ngumoha,Player's shots on target,0.5,1.76,0.5682,0.303,1,0.0,0
+2026-11-29,Everton vs Liverpool,Kiernan Dewsbury-Hall,To give an assist,0.5,5.5,0.1818,0.0979,1,0.0,0
+2026-11-29,Everton vs Liverpool,Thierno Barry,To Score,0.5,3.15,0.3175,0.2916,1,0.0,0
+2026-11-29,Everton vs Liverpool,Tyrique George,To Score,0.5,4.7,0.2128,0.0314,0,0.0,0
+2026-11-29,Everton vs Liverpool,Virgil van Dijk,To Get a Card,0.5,4.2,0.2381,0.1455,1,0.0,0
+2026-11-29,Everton vs Liverpool,James Garner,To score at least 2 goals,1.5,91.0,0.011,0.0011,1,0.0,0
+2026-11-29,Everton vs Liverpool,Brennan Johnson,Player's shots on target,0.5,1.92,0.5208,0.0671,0,1.0,1
+2026-11-29,Everton vs Liverpool,Merlin Röhl,To Get a Card,0.5,3.1,0.3226,0.0248,0,0.0,0
+2026-11-29,Everton vs Liverpool,Dominik Szoboszlai,To score at least 2 goals,1.5,17.0,0.0588,0.0155,1,1.0,0
+2026-11-29,Everton vs Liverpool,Thierno Barry,Player's shots on target,0.5,1.4,0.7143,0.5637,1,0.0,0
+2026-11-29,Everton vs Liverpool,Jarrad Branthwaite,To give an assist,0.5,17.0,0.0588,0.0212,1,0.0,0
+2026-11-29,Everton vs Liverpool,Kiernan Dewsbury-Hall,To Get a Card,0.5,3.1,0.3226,0.1113,1,0.0,0
+2026-11-29,Everton vs Liverpool,Jake O'Brien,To give an assist,0.5,17.0,0.0588,0.0245,1,0.0,0
+2026-11-29,Everton vs Liverpool,Alexander Isak,Player's shots on target,3.5,9.0,0.1111,0.0137,1,0.0,0
+2026-11-29,Everton vs Liverpool,Rio Ngumoha,To score at least 3 goals,2.5,91.0,0.011,0.0002,1,0.0,0
+2026-11-29,Everton vs Liverpool,Jack Grealish,Player's shots on target,1.5,6.75,0.1481,0.0557,1,0.0,0
+2026-11-29,Everton vs Liverpool,Michael Keane,To score at least 2 goals,1.5,111.0,0.009,0.0012,1,0.0,0
+2026-11-29,Everton vs Liverpool,Milos Kerkez,To score at least 2 goals,1.5,101.0,0.0099,0.0004,1,0.0,0
+2026-11-29,Everton vs Liverpool,Ronald Araujo,To score at least 2 goals,1.5,111.0,0.009,0.0006,0,0.0,0
+2026-11-29,Everton vs Liverpool,Michael Keane,To Score,0.5,10.5,0.0952,0.0482,1,0.0,0
+2026-11-29,Everton vs Liverpool,Michael Keane,To give an assist,0.5,16.0,0.0625,0.0426,1,0.0,0
+2026-11-29,Everton vs Liverpool,Jack Grealish,To Get a Card,0.5,3.1,0.3226,0.1365,1,1.0,1
+2026-11-29,Everton vs Liverpool,Michael Keane,Player's shots on target,0.5,4.0,0.25,0.1403,1,0.0,0
+2026-11-29,Everton vs Liverpool,Dominik Szoboszlai,To score at least 3 goals,2.5,91.0,0.011,0.0009,1,1.0,0
+2026-11-29,Everton vs Liverpool,Jérémy Jacquet,To score at least 2 goals,1.5,121.0,0.0083,0.0002,1,0.0,0
+2026-11-29,Everton vs Liverpool,Florian Wirtz,To score at least 3 goals,2.5,101.0,0.0099,0.0013,1,0.0,0
+2026-11-29,Everton vs Liverpool,Jack Grealish,To give an assist,0.5,4.6,0.2174,0.1286,1,0.0,0
+2026-11-29,Everton vs Liverpool,Michael Keane,To Get a Card,0.5,3.0,0.3333,0.1197,1,0.0,0
+2026-11-29,Everton vs Liverpool,Jack Grealish,Player's shots on target,0.5,2.2,0.4545,0.3147,1,0.0,0
+2026-11-29,Everton vs Liverpool,Jack Grealish,To Score,0.5,5.2,0.1923,0.0878,1,0.0,0
+2026-11-29,Everton vs Liverpool,Virgil van Dijk,To score at least 2 goals,1.5,91.0,0.011,0.0028,1,0.0,0
+2026-11-29,Everton vs Liverpool,Thierno Barry,Player's shots on target,2.5,7.0,0.1429,0.0517,1,0.0,0
+2026-11-29,Everton vs Liverpool,Jérémy Jacquet,Player's shots on target,0.5,4.4,0.2273,0.1024,1,0.0,0
+2026-11-29,Everton vs Liverpool,Milos Kerkez,Player's shots on target,0.5,4.5,0.2222,0.0952,1,0.0,0
+2026-11-29,Everton vs Liverpool,Harrison Armstrong,To give an assist,0.5,10.0,0.1,0.0146,0,0.0,0
+2026-11-29,Everton vs Liverpool,Jérémy Jacquet,To give an assist,0.5,11.0,0.0909,0.0214,1,0.0,0
+2026-11-29,Everton vs Liverpool,Rio Ngumoha,Player's shots on target,1.5,4.5,0.2222,0.0514,1,0.0,0
+2026-11-29,Everton vs Liverpool,Virgil van Dijk,To give an assist,0.5,11.0,0.0909,0.0154,1,0.0,0
+2026-11-29,Everton vs Liverpool,Alexander Isak,To score at least 3 goals,2.5,18.0,0.0556,0.0102,1,0.0,0
+2026-11-29,Everton vs Liverpool,Alexander Isak,Player's shots on target,2.5,4.0,0.25,0.0637,1,0.0,0
+2026-11-29,Everton vs Liverpool,Alexander Isak,To score at least 2 goals,1.5,5.2,0.1923,0.0726,1,0.0,0
+2026-11-29,Everton vs Liverpool,Alexander Isak,To give an assist,0.5,4.6,0.2174,0.0691,1,0.0,0
+2026-11-29,Everton vs Liverpool,Alexander Isak,Player's shots on target,0.5,1.17,0.8547,0.5954,1,0.0,0
+2026-11-29,Everton vs Liverpool,Jack Grealish,To score at least 2 goals,1.5,41.0,0.0244,0.004,1,0.0,0
+2026-11-29,Everton vs Liverpool,Alexander Isak,To Get a Card,0.5,4.5,0.2222,0.0779,1,0.0,0
+2026-11-29,Everton vs Liverpool,Brennan Johnson,To Get a Card,0.5,3.5,0.2857,0.0487,0,0.0,0
+2026-11-29,Everton vs Liverpool,Ronald Araujo,To Get a Card,0.5,3.3,0.303,0.0375,0,0.0,0
+2026-11-29,Everton vs Liverpool,Alexis Mac Allister,To give an assist,0.5,5.5,0.1818,0.0759,1,0.0,0
+2026-11-29,Everton vs Liverpool,Kiernan Dewsbury-Hall,To Score,0.5,4.2,0.2381,0.1777,1,0.0,0
+2026-11-29,Everton vs Liverpool,Thierno Barry,To score at least 2 goals,1.5,14.0,0.0714,0.0474,1,0.0,0
+2026-11-29,Everton vs Liverpool,Florian Wirtz,Player's shots on target,0.5,1.67,0.5988,0.4562,1,2.0,1
+2026-11-29,Everton vs Liverpool,Jarrad Branthwaite,To Get a Card,0.5,2.9,0.3448,0.1305,1,0.0,0
+2026-11-29,Everton vs Liverpool,Vitaliy Mykolenko,To Get a Card,0.5,4.0,0.25,0.1864,1,1.0,1
+2026-11-29,Everton vs Liverpool,Jarrad Branthwaite,Player's shots on target,0.5,4.0,0.25,0.1863,1,0.0,0
+2026-11-29,Everton vs Liverpool,Rio Ngumoha,To score at least 2 goals,1.5,20.0,0.05,0.0064,1,0.0,0
+2026-11-29,Everton vs Liverpool,Alexis Mac Allister,To score at least 2 goals,1.5,36.0,0.0278,0.0122,1,0.0,0
+2026-11-29,Everton vs Liverpool,Jake O'Brien,To Get a Card,0.5,3.4,0.2941,0.1758,1,0.0,0
+2026-11-29,Everton vs Liverpool,James Garner,Player's shots on target,0.5,3.45,0.2899,0.2638,1,1.0,1
+2026-11-29,Everton vs Liverpool,Harrison Armstrong,Player's shots on target,0.5,4.0,0.25,0.089,0,0.0,0
+2026-11-29,Everton vs Liverpool,Bradley Barcola,To Get a Card,0.5,3.6,0.2778,0.1717,1,0.0,0
+2026-11-29,Everton vs Liverpool,Jake O'Brien,Player's shots on target,0.5,5.5,0.1818,0.1609,1,1.0,1
+2026-11-29,Everton vs Liverpool,Bradley Barcola,To score at least 2 goals,1.5,11.5,0.087,0.0168,1,0.0,0
+2026-11-29,Everton vs Liverpool,Milos Kerkez,To Score,0.5,10.0,0.1,0.0285,1,0.0,0
+2026-11-29,Everton vs Liverpool,Bradley Barcola,Player's shots on target,1.5,3.1,0.3226,0.1183,1,0.0,0
+2026-11-29,Everton vs Liverpool,Kiernan Dewsbury-Hall,Player's shots on target,0.5,1.81,0.5525,0.3925,1,1.0,1
+2026-11-29,Everton vs Liverpool,Brennan Johnson,To score at least 2 goals,1.5,26.0,0.0385,0.0003,0,0.0,0
+2026-11-29,Everton vs Liverpool,Tyrique George,Player's shots on target,0.5,2.02,0.495,0.1127,0,0.0,0
+2026-11-29,Everton vs Liverpool,Merlin Röhl,To give an assist,0.5,7.0,0.1429,0.0094,0,0.0,0
+2026-11-29,Everton vs Liverpool,Virgil van Dijk,To Score,0.5,8.0,0.125,0.0739,1,0.0,0
+2026-11-29,Everton vs Liverpool,Tyrique George,To score at least 2 goals,1.5,34.0,0.0294,0.0005,0,0.0,0
+2026-11-29,Everton vs Liverpool,Bradley Barcola,To Score,0.5,2.85,0.3509,0.1775,1,0.0,0
+2026-11-29,Everton vs Liverpool,Dominik Szoboszlai,Player's shots on target,0.5,1.68,0.5952,0.4622,1,1.0,1
+2026-11-29,Everton vs Liverpool,Ronald Araujo,To Score,0.5,9.5,0.1053,0.0347,0,0.0,0
+2026-11-29,Everton vs Liverpool,Tyrique George,To Get a Card,0.5,3.6,0.2778,0.0314,0,0.0,0
+2026-11-29,Everton vs Liverpool,Jarrad Branthwaite,To score at least 2 goals,1.5,111.0,0.009,0.0006,1,0.0,0
+2026-11-29,Everton vs Liverpool,Brennan Johnson,To give an assist,0.5,5.8,0.1724,0.0129,0,0.0,0
+2026-11-29,Everton vs Liverpool,Harrison Armstrong,To Score,0.5,10.0,0.1,0.0191,0,0.0,0
+2026-11-29,Everton vs Liverpool,Merlin Röhl,To Score,0.5,7.5,0.1333,0.0248,0,0.0,0
+2026-11-29,Everton vs Liverpool,Dominik Szoboszlai,To Score,0.5,3.7,0.2703,0.1706,1,1.0,1
+2026-11-29,Everton vs Liverpool,Bradley Barcola,To give an assist,0.5,3.5,0.2857,0.1759,1,0.0,0
+2026-11-29,Everton vs Liverpool,Dominik Szoboszlai,To give an assist,0.5,4.0,0.25,0.1724,1,0.0,0
+2026-11-29,Everton vs Liverpool,Florian Wirtz,To score at least 2 goals,1.5,21.0,0.0476,0.0189,1,0.0,0
+2026-11-29,Everton vs Liverpool,Bradley Barcola,Player's shots on target,0.5,1.41,0.7092,0.4451,1,0.0,0
+2026-11-29,Everton vs Liverpool,Vitaliy Mykolenko,To Score,0.5,13.0,0.0769,0.0168,1,0.0,0
+2026-11-29,Everton vs Liverpool,Florian Wirtz,To give an assist,0.5,3.1,0.3226,0.1901,1,1.0,1
+2026-11-29,Everton vs Liverpool,Jérémy Jacquet,To Score,0.5,9.5,0.1053,0.019,1,0.0,0
+2026-11-29,Everton vs Liverpool,Florian Wirtz,To Score,0.5,3.8,0.2632,0.1879,1,0.0,0
+2026-11-29,Everton vs Liverpool,Thierno Barry,To score at least 3 goals,2.5,67.0,0.0149,0.0053,1,0.0,0
+2026-11-29,Everton vs Liverpool,Dominik Szoboszlai,To Get a Card,0.5,3.3,0.303,0.1393,1,0.0,0
+2026-11-29,Everton vs Liverpool,Vitaliy Mykolenko,Player's shots on target,0.5,5.5,0.1818,0.0923,1,0.0,0
+2026-11-29,Everton vs Liverpool,Harrison Armstrong,To Get a Card,0.5,3.1,0.3226,0.0396,0,0.0,0
+2026-11-29,Everton vs Liverpool,Rio Ngumoha,To give an assist,0.5,4.0,0.25,0.2051,1,0.0,0
+2026-11-29,Everton vs Liverpool,Jérémy Jacquet,To Get a Card,0.5,3.6,0.2778,0.1474,1,0.0,0
+2026-11-29,Everton vs Liverpool,Alexis Mac Allister,To Score,0.5,5.2,0.1923,0.1519,1,0.0,0
+2026-11-29,Everton vs Liverpool,Thierno Barry,To Get a Card,0.5,4.0,0.25,0.0798,1,0.0,0
+2026-11-29,Everton vs Liverpool,Milos Kerkez,To Get a Card,0.5,3.3,0.303,0.1488,1,0.0,0
+2026-11-29,Everton vs Liverpool,James Garner,To give an assist,0.5,5.75,0.1739,0.098,1,0.0,0
+2026-11-29,Everton vs Liverpool,Florian Wirtz,To Get a Card,0.5,4.3,0.2326,0.0809,1,0.0,0
+2026-11-29,Everton vs Liverpool,Merlin Röhl,Player's shots on target,0.5,3.0,0.3333,0.0698,0,0.0,0
+2026-11-29,Everton vs Liverpool,Tyrique George,To give an assist,0.5,6.25,0.16,0.0101,0,0.0,0
+2026-11-29,Everton vs Liverpool,Jake O'Brien,To Score,0.5,14.0,0.0714,0.0381,1,0.0,0
+2026-11-29,Everton vs Liverpool,Bradley Barcola,To score at least 3 goals,2.5,56.0,0.0179,0.0011,1,0.0,0
+2026-11-29,Everton vs Liverpool,Virgil van Dijk,Player's shots on target,0.5,3.6,0.2778,0.2317,1,0.0,0
+2026-11-29,Everton vs Liverpool,James Garner,To Score,0.5,8.5,0.1176,0.0474,1,0.0,0
+2026-11-29,Everton vs Liverpool,Rio Ngumoha,To Score,0.5,3.7,0.2703,0.1112,1,0.0,0
+2026-11-29,Everton vs Liverpool,Merlin Röhl,To score at least 2 goals,1.5,76.0,0.0132,0.0003,0,0.0,0
+2026-11-29,Everton vs Liverpool,Rio Ngumoha,To Get a Card,0.5,3.8,0.2632,0.0813,1,0.0,0
+2026-11-29,Everton vs Liverpool,Thierno Barry,To give an assist,0.5,6.0,0.1667,0.0664,1,0.0,0
+2026-11-29,Everton vs Liverpool,James Garner,To Get a Card,0.5,2.8,0.3571,0.2275,1,0.0,0
+2026-11-29,Everton vs Liverpool,Thierno Barry,Player's shots on target,1.5,3.05,0.3279,0.2018,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Krystian Bielik,To Get a Card,0.5,2.9,0.3448,0.2375,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Adam Idah,To Get a Card,0.5,3.9,0.2564,0.1164,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Josh Tymon,To give an assist,0.5,7.5,0.1333,0.1275,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Yousef Salech,To give an assist,0.5,4.4,0.2273,0.0739,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Jenson Seelt,To Get a Card,0.5,3.2,0.3125,0.0206,0,0.0,0
+2026-11-29,Swansea vs Cardiff,Chris Willock,To score at least 2 goals,1.5,25.0,0.04,0.0002,0,0.0,0
+2026-11-29,Swansea vs Cardiff,Alex Robertson,To Get a Card,0.5,2.6,0.3846,0.1672,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Josh Tymon,Player's shots on target,0.5,3.4,0.2941,0.1144,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Joseph Opoku,To score at least 2 goals,1.5,15.0,0.0667,0.0264,1,1.0,0
+2026-11-29,Swansea vs Cardiff,Elijah Just,Player's shots on target,0.5,1.6,0.625,0.1217,0,0.0,0
+2026-11-29,Swansea vs Cardiff,Filip Lissah,Player's shots on target,0.5,3.0,0.3333,0.1695,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Cian Ashford,To Get a Card,0.5,3.2,0.3125,0.0213,0,0.0,0
+2026-11-29,Swansea vs Cardiff,Jenson Seelt,Player's shots on target,0.5,3.0,0.3333,0.0666,0,0.0,0
+2026-11-29,Swansea vs Cardiff,Joel Bagan,To Score,0.5,9.5,0.1053,0.0156,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Rubin Colwill,To give an assist,0.5,5.75,0.1739,0.1499,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Melker Widell,To Score,0.5,4.2,0.2381,0.0495,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Elijah Just,To Score,0.5,3.1,0.3226,0.0373,0,0.0,0
+2026-11-29,Swansea vs Cardiff,Rubin Colwill,To score at least 2 goals,1.5,26.0,0.0385,0.0028,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Calum Scanlon,To Get a Card,0.5,2.5,0.4,0.1119,1,1.0,1
+2026-11-29,Swansea vs Cardiff,Elijah Just,To score at least 2 goals,1.5,14.0,0.0714,0.0007,0,0.0,0
+2026-11-29,Swansea vs Cardiff,Chris Willock,To give an assist,0.5,6.0,0.1667,0.0278,0,0.0,0
+2026-11-29,Swansea vs Cardiff,Jack Moylan,To Score,0.5,2.75,0.3636,0.3041,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Filip Lissah,To score at least 2 goals,1.5,51.0,0.0196,0.0017,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Yousef Salech,To Get a Card,0.5,3.1,0.3226,0.1219,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Filip Lissah,To Get a Card,0.5,3.2,0.3125,0.2136,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Josh Tymon,To Get a Card,0.5,2.9,0.3448,0.1497,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Ollie Tanner,To Get a Card,0.5,3.3,0.303,0.1241,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Melker Widell,To Get a Card,0.5,3.5,0.2857,0.131,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Stephen Welsh,To Get a Card,0.5,3.5,0.2857,0.096,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Jack Moylan,To Get a Card,0.5,3.1,0.3226,0.1204,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Elijah Just,To Get a Card,0.5,5.0,0.2,0.037,0,0.0,0
+2026-11-29,Swansea vs Cardiff,Chris Willock,To Get a Card,0.5,3.3,0.303,0.0158,0,0.0,0
+2026-11-29,Swansea vs Cardiff,Elijah Just,To give an assist,0.5,4.0,0.25,0.0233,0,0.0,0
+2026-11-29,Swansea vs Cardiff,Adam Idah,To score at least 2 goals,1.5,8.0,0.125,0.0208,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Rubin Colwill,Player's shots on target,0.5,2.05,0.4878,0.3827,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Joel Bagan,To give an assist,0.5,7.5,0.1333,0.0574,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Joseph Opoku,To Score,0.5,3.2,0.3125,0.2208,1,1.0,1
+2026-11-29,Swansea vs Cardiff,Stephen Welsh,Player's shots on target,0.5,2.7,0.3704,0.0624,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Elijah Just,Player's shots on target,1.5,3.5,0.2857,0.0077,0,0.0,0
+2026-11-29,Swansea vs Cardiff,Yousef Salech,To score at least 2 goals,1.5,10.0,0.1,0.0482,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Jack Moylan,Player's shots on target,0.5,1.46,0.6849,0.5635,1,1.0,1
+2026-11-29,Swansea vs Cardiff,Joel Bagan,Player's shots on target,0.5,4.3,0.2326,0.1365,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Joseph Opoku,Player's shots on target,0.5,1.62,0.6173,0.4673,1,1.0,1
+2026-11-29,Swansea vs Cardiff,Krystian Bielik,Player's shots on target,0.5,4.5,0.2222,0.1722,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Stephen Welsh,To score at least 2 goals,1.5,46.0,0.0217,0.0003,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Joseph Opoku,To give an assist,0.5,3.5,0.2857,0.1307,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Adam Idah,To Score,0.5,2.4,0.4167,0.197,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Yousef Salech,To Score,0.5,2.6,0.3846,0.294,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Yousef Salech,Player's shots on target,1.5,2.65,0.3774,0.2788,1,1.0,0
+2026-11-29,Swansea vs Cardiff,Adam Idah,Player's shots on target,0.5,1.33,0.7519,0.4625,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Rubin Colwill,To Score,0.5,4.2,0.2381,0.0745,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Cian Ashford,To Score,0.5,3.8,0.2632,0.0307,0,0.0,0
+2026-11-29,Swansea vs Cardiff,Adam Idah,Player's shots on target,1.5,2.45,0.4082,0.1288,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Cian Ashford,To give an assist,0.5,4.5,0.2222,0.0337,0,0.0,0
+2026-11-29,Swansea vs Cardiff,Jack Moylan,To give an assist,0.5,4.5,0.2222,0.1232,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Jay Fulton,Player's shots on target,0.5,3.4,0.2941,0.1903,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Josh Tymon,To Score,0.5,7.0,0.1429,0.0181,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Ollie Tanner,To score at least 2 goals,1.5,29.0,0.0345,0.0092,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Alex Robertson,To Score,0.5,5.5,0.1818,0.0817,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Chris Willock,To Score,0.5,4.1,0.2439,0.0214,0,0.0,0
+2026-11-29,Swansea vs Cardiff,Cian Ashford,Player's shots on target,0.5,1.85,0.5405,0.1158,0,0.0,0
+2026-11-29,Swansea vs Cardiff,Stephen Welsh,To Score,0.5,5.8,0.1724,0.0253,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Krystian Bielik,To Score,0.5,10.0,0.1,0.0161,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Jenson Seelt,To Score,0.5,6.5,0.1538,0.0208,0,0.0,0
+2026-11-29,Swansea vs Cardiff,Yousef Salech,Player's shots on target,0.5,1.38,0.7246,0.6464,1,1.0,1
+2026-11-29,Swansea vs Cardiff,Jack Moylan,Player's shots on target,1.5,2.9,0.3448,0.2016,1,1.0,0
+2026-11-29,Swansea vs Cardiff,Melker Widell,To give an assist,0.5,5.2,0.1923,0.0937,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Chris Willock,Player's shots on target,0.5,1.95,0.5128,0.087,0,0.0,0
+2026-11-29,Swansea vs Cardiff,Melker Widell,Player's shots on target,0.5,2.05,0.4878,0.3684,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Alex Robertson,Player's shots on target,0.5,2.6,0.3846,0.3001,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Adam Idah,To give an assist,0.5,3.6,0.2778,0.078,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Jack Moylan,To score at least 2 goals,1.5,11.5,0.087,0.0518,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Melker Widell,To score at least 2 goals,1.5,25.0,0.04,0.0012,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Ollie Tanner,To give an assist,0.5,5.5,0.1818,0.1397,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Cian Ashford,To score at least 2 goals,1.5,23.0,0.0435,0.0005,0,0.0,0
+2026-11-29,Swansea vs Cardiff,Alex Robertson,To score at least 2 goals,1.5,41.0,0.0244,0.0034,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Ollie Tanner,To Score,0.5,4.5,0.2222,0.1326,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Filip Lissah,To Score,0.5,6.25,0.16,0.0579,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Elijah Just,To score at least 3 goals,2.5,71.0,0.0141,0.0,0,0.0,0
+2026-11-29,Swansea vs Cardiff,Calum Scanlon,To Score,0.5,7.5,0.1333,0.0403,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Jay Fulton,To Score,0.5,7.0,0.1429,0.0526,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Jay Fulton,To Get a Card,0.5,3.4,0.2941,0.1936,1,1.0,1
+2026-11-29,Swansea vs Cardiff,Ollie Tanner,Player's shots on target,0.5,2.15,0.4651,0.4138,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Joseph Opoku,To Get a Card,0.5,3.0,0.3333,0.1229,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Joel Bagan,To Get a Card,0.5,2.55,0.3922,0.2551,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Rubin Colwill,To Get a Card,0.5,3.1,0.3226,0.1549,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Stephen Welsh,To give an assist,0.5,6.0,0.1667,0.0509,1,0.0,0
+2026-11-29,Swansea vs Cardiff,Alex Robertson,To give an assist,0.5,5.5,0.1818,0.1132,1,0.0,0
 2026-11-29,Celta vs Villarreal,Hugo González,Player's shots on target,0.5,1.63,0.6135,0.0513,0,0.0,0
 2026-11-29,Celta vs Villarreal,Hugo González,To Get a Card,0.5,3.5,0.2857,0.0298,0,0.0,0
 2026-11-29,Celta vs Villarreal,Hugo González,To score at least 2 goals,1.5,18.0,0.0556,0.0002,0,0.0,0
