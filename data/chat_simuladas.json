@@ -4594,7 +4594,10 @@
     "away": "Indiana Pacers",
     "txt": "Gana Chicago Bulls",
     "odds": 1.769,
-    "p": 0.59765
+    "p": 0.59765,
+    "ok": true,
+    "por": "ganó Chicago Bulls 108-107",
+    "clv": -0.223
    },
    {
     "code": null,
