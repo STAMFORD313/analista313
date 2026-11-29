@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 19:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 19:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Coritiba vs Flamengo RJ — 29/11 · 20:00
 

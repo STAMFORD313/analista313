@@ -1,6 +1,6 @@
 # Estadísticas del bot
 
-Actualizado: 29/11/2026 19:52
+Actualizado: 29/11/2026 19:58
 
 **Ganadas 11 / perdidas 19** (37 % acierto) · beneficio -17.17 $ · ROI -30.9 % · banca 82.83 $
 
