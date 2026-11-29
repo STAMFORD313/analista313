@@ -4828,5 +4828,54 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261129185016581910",
+  "creada": "2026-11-29 18:50:16.581960+00:00",
+  "titulo": "Barrido · Combinada cuota 19.3",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-11-29 19:15:00+00:00",
+    "home": "Jagiellonia Bialystok",
+    "away": "Radomiak Radom",
+    "txt": "Gana Jagiellonia Bialystok",
+    "odds": 1.75,
+    "p": 0.5906
+   },
+   {
+    "code": null,
+    "start": "2026-11-29 20:00:00+00:00",
+    "home": "Club ADA Jaen",
+    "away": "Universidad de San Martin",
+    "txt": "Gana Club ADA Jaen",
+    "odds": 2.43,
+    "p": 0.4711
+   },
+   {
+    "code": null,
+    "start": "2026-11-29 22:00:00+00:00",
+    "home": "Deportes Rengo",
+    "away": "Provincial Ovalle",
+    "txt": "Gana Provincial Ovalle",
+    "odds": 2.27,
+    "p": 0.4976
+   },
+   {
+    "code": "T1",
+    "start": "2026-11-30 18:00:00+00:00",
+    "home": "Besiktas",
+    "away": "Galatasaray",
+    "txt": "Menos de 6.5 tarjetas",
+    "odds": 2.0,
+    "p": 0.5578998056846275
+   }
+  ],
+  "odds": 19.31,
+  "p": 0.07724015359093733,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
