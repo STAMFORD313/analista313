@@ -4265,7 +4265,9 @@
     "away": "FC Seoul",
     "txt": "Gana FC Seoul",
     "odds": 1.89,
-    "p": 0.5552
+    "p": 0.5552,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "src": "esports:cs2",
@@ -4297,9 +4299,9 @@
   "odds": 7.33,
   "p": 0.15845557687970438,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "ganada",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261126025545429939",
