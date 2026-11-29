@@ -1,224 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 18:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Gil Vicente vs Estoril — 29/11 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Gana Gil Vicente** @ **1.85** (Bwin) · prob 53% vs casas 53% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.62 - 0.96)  
-1 57% · X 26% · 2 17%  
-1X 83% · X2 43% · 12 74%  
-+1.5 73% · +2.5 48% · +3.5 26% · Ambos marcan 50%  
-Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Gil Vicente ✅✅❌➖✅ | Estoril ❌❌❌❌❌  
-• H2H: 16 desde 2013: 4V-6E-6D · 2.5 goles/partido · +2.5 en 44%  
-• Bajas: Gil Vicente: 1 fuera, 2 duda (Ricardo Esgaio); Estoril: 4 fuera, 4 duda (Pedro Carvalho, Antef Tsoungui, Fabricio Garcia)  
-• Favorito de las casas: Gil Vicente @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 3.6: total +9.5 40% · Gil Vicente +5.5 42% · Estoril +4.5 30%  
-Tarjetas 2.0 - 2.4: total +5.5 29% · Gil Vicente +2.5 33% · Estoril +2.5 43%  
-Faltas 13.8 - 13.6: total +26.5 55% · Gil Vicente +13.5 51% · Estoril +13.5 49%  
-Tiros a puerta 4.9 - 3.2: total +8.5 42% · Gil Vicente +4.5 53% · Estoril +3.5 40%  
-🧩 Crear apuesta: Menos de 5.5 tarjetas + Menos de 4.5 córners de Estoril → prob. 49%, cuota justa 2.03 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tarjetas + Menos de 4.5 córners de Estoril + Menos de 3.5 tiros a puerta de Estoril → prob. 32%, cuota justa 3.17  
-
-## Gil Vicente vs Estoril — 29/11 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 3.5 córners de Estoril** @ **1.84** (Unibet) · prob 48% vs casas 50% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.62 - 0.96)  
-1 57% · X 26% · 2 17%  
-1X 83% · X2 43% · 12 74%  
-+1.5 73% · +2.5 48% · +3.5 26% · Ambos marcan 50%  
-Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Gil Vicente ✅✅❌➖✅ | Estoril ❌❌❌❌❌  
-• H2H: 16 desde 2013: 4V-6E-6D · 2.5 goles/partido · +2.5 en 44%  
-• Bajas: Gil Vicente: 1 fuera, 2 duda (Ricardo Esgaio); Estoril: 4 fuera, 4 duda (Pedro Carvalho, Antef Tsoungui, Fabricio Garcia)  
-• Favorito de las casas: Gil Vicente @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 3.6: total +9.5 40% · Gil Vicente +5.5 42% · Estoril +4.5 30%  
-Tarjetas 2.0 - 2.4: total +5.5 29% · Gil Vicente +2.5 33% · Estoril +2.5 43%  
-Faltas 13.8 - 13.6: total +26.5 55% · Gil Vicente +13.5 51% · Estoril +13.5 49%  
-Tiros a puerta 4.9 - 3.2: total +8.5 42% · Gil Vicente +4.5 53% · Estoril +3.5 40%  
-🧩 Crear apuesta: Menos de 5.5 tarjetas + Menos de 4.5 córners de Estoril → prob. 49%, cuota justa 2.03 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tarjetas + Menos de 4.5 córners de Estoril + Menos de 3.5 tiros a puerta de Estoril → prob. 32%, cuota justa 3.17  
-
-## Gil Vicente vs Estoril — 29/11 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 4.5 córners de Estoril** @ **1.41** (Unibet) · prob 67% vs casas 65% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.62 - 0.96)  
-1 57% · X 26% · 2 17%  
-1X 83% · X2 43% · 12 74%  
-+1.5 73% · +2.5 48% · +3.5 26% · Ambos marcan 50%  
-Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Gil Vicente ✅✅❌➖✅ | Estoril ❌❌❌❌❌  
-• H2H: 16 desde 2013: 4V-6E-6D · 2.5 goles/partido · +2.5 en 44%  
-• Bajas: Gil Vicente: 1 fuera, 2 duda (Ricardo Esgaio); Estoril: 4 fuera, 4 duda (Pedro Carvalho, Antef Tsoungui, Fabricio Garcia)  
-• Favorito de las casas: Gil Vicente @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 3.6: total +9.5 40% · Gil Vicente +5.5 42% · Estoril +4.5 30%  
-Tarjetas 2.0 - 2.4: total +5.5 29% · Gil Vicente +2.5 33% · Estoril +2.5 43%  
-Faltas 13.8 - 13.6: total +26.5 55% · Gil Vicente +13.5 51% · Estoril +13.5 49%  
-Tiros a puerta 4.9 - 3.2: total +8.5 42% · Gil Vicente +4.5 53% · Estoril +3.5 40%  
-🧩 Crear apuesta: Menos de 5.5 tarjetas + Menos de 4.5 córners de Estoril → prob. 49%, cuota justa 2.03 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tarjetas + Menos de 4.5 córners de Estoril + Menos de 3.5 tiros a puerta de Estoril → prob. 32%, cuota justa 3.17  
-
-## Gil Vicente vs Estoril — 29/11 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 4.5 córners de Gil Vicente** @ **1.46** (Unibet) · prob 60% vs casas 63% · ventaja -13%
-
-- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.62 - 0.96)  
-1 57% · X 26% · 2 17%  
-1X 83% · X2 43% · 12 74%  
-+1.5 73% · +2.5 48% · +3.5 26% · Ambos marcan 50%  
-Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Gil Vicente ✅✅❌➖✅ | Estoril ❌❌❌❌❌  
-• H2H: 16 desde 2013: 4V-6E-6D · 2.5 goles/partido · +2.5 en 44%  
-• Bajas: Gil Vicente: 1 fuera, 2 duda (Ricardo Esgaio); Estoril: 4 fuera, 4 duda (Pedro Carvalho, Antef Tsoungui, Fabricio Garcia)  
-• Favorito de las casas: Gil Vicente @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 3.6: total +9.5 40% · Gil Vicente +5.5 42% · Estoril +4.5 30%  
-Tarjetas 2.0 - 2.4: total +5.5 29% · Gil Vicente +2.5 33% · Estoril +2.5 43%  
-Faltas 13.8 - 13.6: total +26.5 55% · Gil Vicente +13.5 51% · Estoril +13.5 49%  
-Tiros a puerta 4.9 - 3.2: total +8.5 42% · Gil Vicente +4.5 53% · Estoril +3.5 40%  
-🧩 Crear apuesta: Menos de 5.5 tarjetas + Menos de 4.5 córners de Estoril → prob. 49%, cuota justa 2.03 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tarjetas + Menos de 4.5 córners de Estoril + Menos de 3.5 tiros a puerta de Estoril → prob. 32%, cuota justa 3.17  
-
-## Gil Vicente vs Estoril — 29/11 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 5.5 córners de Gil Vicente** @ **1.86** (Unibet) · prob 53% vs casas 49% · ventaja -1%
-
-- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.62 - 0.96)  
-1 57% · X 26% · 2 17%  
-1X 83% · X2 43% · 12 74%  
-+1.5 73% · +2.5 48% · +3.5 26% · Ambos marcan 50%  
-Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Gil Vicente ✅✅❌➖✅ | Estoril ❌❌❌❌❌  
-• H2H: 16 desde 2013: 4V-6E-6D · 2.5 goles/partido · +2.5 en 44%  
-• Bajas: Gil Vicente: 1 fuera, 2 duda (Ricardo Esgaio); Estoril: 4 fuera, 4 duda (Pedro Carvalho, Antef Tsoungui, Fabricio Garcia)  
-• Favorito de las casas: Gil Vicente @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 3.6: total +9.5 40% · Gil Vicente +5.5 42% · Estoril +4.5 30%  
-Tarjetas 2.0 - 2.4: total +5.5 29% · Gil Vicente +2.5 33% · Estoril +2.5 43%  
-Faltas 13.8 - 13.6: total +26.5 55% · Gil Vicente +13.5 51% · Estoril +13.5 49%  
-Tiros a puerta 4.9 - 3.2: total +8.5 42% · Gil Vicente +4.5 53% · Estoril +3.5 40%  
-🧩 Crear apuesta: Menos de 5.5 tarjetas + Menos de 4.5 córners de Estoril → prob. 49%, cuota justa 2.03 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tarjetas + Menos de 4.5 córners de Estoril + Menos de 3.5 tiros a puerta de Estoril → prob. 32%, cuota justa 3.17  
-
-## Gil Vicente vs Estoril — 29/11 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 7.5 córners** @ **1.30** (Unibet) · prob 68% vs casas 70% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.62 - 0.96)  
-1 57% · X 26% · 2 17%  
-1X 83% · X2 43% · 12 74%  
-+1.5 73% · +2.5 48% · +3.5 26% · Ambos marcan 50%  
-Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Gil Vicente ✅✅❌➖✅ | Estoril ❌❌❌❌❌  
-• H2H: 16 desde 2013: 4V-6E-6D · 2.5 goles/partido · +2.5 en 44%  
-• Bajas: Gil Vicente: 1 fuera, 2 duda (Ricardo Esgaio); Estoril: 4 fuera, 4 duda (Pedro Carvalho, Antef Tsoungui, Fabricio Garcia)  
-• Favorito de las casas: Gil Vicente @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 3.6: total +9.5 40% · Gil Vicente +5.5 42% · Estoril +4.5 30%  
-Tarjetas 2.0 - 2.4: total +5.5 29% · Gil Vicente +2.5 33% · Estoril +2.5 43%  
-Faltas 13.8 - 13.6: total +26.5 55% · Gil Vicente +13.5 51% · Estoril +13.5 49%  
-Tiros a puerta 4.9 - 3.2: total +8.5 42% · Gil Vicente +4.5 53% · Estoril +3.5 40%  
-🧩 Crear apuesta: Menos de 5.5 tarjetas + Menos de 4.5 córners de Estoril → prob. 49%, cuota justa 2.03 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tarjetas + Menos de 4.5 córners de Estoril + Menos de 3.5 tiros a puerta de Estoril → prob. 32%, cuota justa 3.17  
-
-## Gil Vicente vs Estoril — 29/11 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 9.5 córners** @ **1.83** (Unibet) · prob 55% vs casas 50% · ventaja +1%
-
-- ❌ Valor: ventaja +1% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.62 - 0.96)  
-1 57% · X 26% · 2 17%  
-1X 83% · X2 43% · 12 74%  
-+1.5 73% · +2.5 48% · +3.5 26% · Ambos marcan 50%  
-Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Gil Vicente ✅✅❌➖✅ | Estoril ❌❌❌❌❌  
-• H2H: 16 desde 2013: 4V-6E-6D · 2.5 goles/partido · +2.5 en 44%  
-• Bajas: Gil Vicente: 1 fuera, 2 duda (Ricardo Esgaio); Estoril: 4 fuera, 4 duda (Pedro Carvalho, Antef Tsoungui, Fabricio Garcia)  
-• Favorito de las casas: Gil Vicente @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 3.6: total +9.5 40% · Gil Vicente +5.5 42% · Estoril +4.5 30%  
-Tarjetas 2.0 - 2.4: total +5.5 29% · Gil Vicente +2.5 33% · Estoril +2.5 43%  
-Faltas 13.8 - 13.6: total +26.5 55% · Gil Vicente +13.5 51% · Estoril +13.5 49%  
-Tiros a puerta 4.9 - 3.2: total +8.5 42% · Gil Vicente +4.5 53% · Estoril +3.5 40%  
-🧩 Crear apuesta: Menos de 5.5 tarjetas + Menos de 4.5 córners de Estoril → prob. 49%, cuota justa 2.03 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tarjetas + Menos de 4.5 córners de Estoril + Menos de 3.5 tiros a puerta de Estoril → prob. 32%, cuota justa 3.17  
-
-## Viking vs Valerenga — 29/11 · 19:15
-
-👀 candidata · 🇳🇴 Eliteserien · **Gana Viking** @ **1.30** (Bet365) · prob 73% vs casas 73% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.95 - 1.12)  
-1 73% · X 16% · 2 11%  
-1X 89% · X2 27% · 12 84%  
-+1.5 92% · +2.5 77% · +3.5 58% · Ambos marcan 64%  
-Marcadores: 2-1 8% · 3-1 8% · 2-0 7% · 3-0 7%  
-🔎 **Claves**  
-• Forma: Viking ✅✅❌✅❌ | Valerenga ✅✅✅❌❌  
-• H2H: 25 desde 2012: 9V-7E-9D · 3.7 goles/partido · +2.5 en 60%  
-• Bajas: Viking: sin bajas; Valerenga: sin bajas  
-• Favorito de las casas: Viking @ 1.30  
-
-## St. Gilloise vs Gent — 29/11 · 19:15
-
-👀 candidata · 🇧🇪 Pro League · **Gana St. Gilloise** @ **1.49** (Bwin) · prob 66% vs casas 66% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.93 - 0.70)  
-1 74% · X 18% · 2 8%  
-1X 92% · X2 26% · 12 82%  
-+1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 44%  
-Marcadores: 1-0 13% · 2-0 13% · 1-1 10% · 2-1 9%  
-🔎 **Claves**  
-• Forma: St. Gilloise ➖✅✅✅✅ | Gent ✅✅❌✅❌  
-• H2H: 14 desde 2021: 6V-8E-0D · 2.0 goles/partido · +2.5 en 29%  
-• Bajas: St. Gilloise: sin bajas; Gent: sin bajas  
-• Favorito de las casas: St. Gilloise @ 1.49  
-📐 **Estadísticas esperadas**  
-Córners 7.3 - 3.5: total +10.5 51% · St. Gilloise +5.5 66% · Gent +4.5 28%  
-Tarjetas 1.5 - 2.2: total +4.5 33% · St. Gilloise +2.5 20% · Gent +2.5 39%  
-Faltas 10.7 - 9.8: total +22.5 32% · St. Gilloise +10.5 50% · Gent +11.5 28%  
-Tiros a puerta 7.1 - 2.9: total +9.5 53% · St. Gilloise +5.5 68% · Gent +4.5 18%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Gent + Menos de 2.5 tarjetas de St. Gilloise + Menos de 11.5 faltas de Gent → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Gent + Menos de 2.5 tarjetas de St. Gilloise + Menos de 11.5 faltas de Gent + Menos de 4.5 córners de Gent → prob. 35%, cuota justa 2.84  
+Actualizado 29/11/2026 19:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Dortmund vs Leverkusen — 29/11 · 19:30
 
@@ -2272,6 +2054,7 @@ Tarjetas 2.0 - 2.5: total +4.5 47% · Besiktas +2.5 32% · Galatasaray +2.5 46%
 Faltas 11.8 - 13.0: total +26.5 37% · Besiktas +13.5 31% · Galatasaray +13.5 43%  
 Tiros a puerta 5.7 - 4.1: total +9.5 50% · Besiktas +5.5 49% · Galatasaray +4.5 38%  
 🧩 Crear apuesta: Menos de 13.5 faltas de Besiktas + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 tiros a puerta de Galatasaray → prob. 31%, cuota justa 3.24 (solo vale si la casa paga más)  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 tiros a puerta de Galatasaray): cuota Unibet aprox. 4.39 (producto de piernas) · prob. 42% · ventaja +86% → 1 u en la banca de simulación  
 
 ## Odense vs Nordsjaelland — 30/11 · 19:00
 
@@ -2326,6 +2109,156 @@ Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%
 • H2H: 24 desde 2013: 6V-8E-10D · 2.5 goles/partido · +2.5 en 46%  
 • Bajas: Korona Kielce: sin bajas; Cracovia: sin bajas  
 • Favorito de las casas: Korona Kielce @ 2.10  
+
+## Besiktas vs Galatasaray — 30/11 · 19:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 3.5 córners de Galatasaray** @ **1.47** (Unibet) · prob 62% vs casas 62% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.54)  
+1 28% · X 29% · 2 43%  
+1X 57% · X2 72% · 12 71%  
++1.5 78% · +2.5 54% · +3.5 31% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 1-2 9% · 0-1 9% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Besiktas ❌✅➖✅✅ | Galatasaray ✅✅✅✅✅  
+• H2H: 42 desde 2005: 15V-6E-21D · 2.5 goles/partido · +2.5 en 55%  
+• Bajas: Besiktas: 1 fuera, 1 duda (Orkun Kokcu); Galatasaray: 1 fuera, 5 duda (Metehan Baltaci)  
+• Favorito de las casas: Besiktas @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.5: total +9.5 54% · Besiktas +5.5 46% · Galatasaray +4.5 45%  
+Tarjetas 2.0 - 2.5: total +4.5 47% · Besiktas +2.5 32% · Galatasaray +2.5 46%  
+Faltas 11.8 - 13.0: total +26.5 37% · Besiktas +13.5 31% · Galatasaray +13.5 43%  
+Tiros a puerta 5.7 - 4.1: total +9.5 50% · Besiktas +5.5 49% · Galatasaray +4.5 38%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Besiktas + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 tiros a puerta de Galatasaray → prob. 31%, cuota justa 3.24 (solo vale si la casa paga más)  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 tiros a puerta de Galatasaray): cuota Unibet aprox. 4.39 (producto de piernas) · prob. 42% · ventaja +86% → 1 u en la banca de simulación  
+
+## Besiktas vs Galatasaray — 30/11 · 19:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 6.5 córners de Galatasaray** @ **1.23** (Unibet) · prob 77% vs casas 74% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.54)  
+1 28% · X 29% · 2 43%  
+1X 57% · X2 72% · 12 71%  
++1.5 78% · +2.5 54% · +3.5 31% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 1-2 9% · 0-1 9% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Besiktas ❌✅➖✅✅ | Galatasaray ✅✅✅✅✅  
+• H2H: 42 desde 2005: 15V-6E-21D · 2.5 goles/partido · +2.5 en 55%  
+• Bajas: Besiktas: 1 fuera, 1 duda (Orkun Kokcu); Galatasaray: 1 fuera, 5 duda (Metehan Baltaci)  
+• Favorito de las casas: Besiktas @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.5: total +9.5 54% · Besiktas +5.5 46% · Galatasaray +4.5 45%  
+Tarjetas 2.0 - 2.5: total +4.5 47% · Besiktas +2.5 32% · Galatasaray +2.5 46%  
+Faltas 11.8 - 13.0: total +26.5 37% · Besiktas +13.5 31% · Galatasaray +13.5 43%  
+Tiros a puerta 5.7 - 4.1: total +9.5 50% · Besiktas +5.5 49% · Galatasaray +4.5 38%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Besiktas + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 tiros a puerta de Galatasaray → prob. 31%, cuota justa 3.24 (solo vale si la casa paga más)  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 tiros a puerta de Galatasaray): cuota Unibet aprox. 4.39 (producto de piernas) · prob. 42% · ventaja +86% → 1 u en la banca de simulación  
+
+## Besiktas vs Galatasaray — 30/11 · 19:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 7.5 córners** @ **1.26** (Unibet) · prob 75% vs casas 73% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.54)  
+1 28% · X 29% · 2 43%  
+1X 57% · X2 72% · 12 71%  
++1.5 78% · +2.5 54% · +3.5 31% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 1-2 9% · 0-1 9% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Besiktas ❌✅➖✅✅ | Galatasaray ✅✅✅✅✅  
+• H2H: 42 desde 2005: 15V-6E-21D · 2.5 goles/partido · +2.5 en 55%  
+• Bajas: Besiktas: 1 fuera, 1 duda (Orkun Kokcu); Galatasaray: 1 fuera, 5 duda (Metehan Baltaci)  
+• Favorito de las casas: Besiktas @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.5: total +9.5 54% · Besiktas +5.5 46% · Galatasaray +4.5 45%  
+Tarjetas 2.0 - 2.5: total +4.5 47% · Besiktas +2.5 32% · Galatasaray +2.5 46%  
+Faltas 11.8 - 13.0: total +26.5 37% · Besiktas +13.5 31% · Galatasaray +13.5 43%  
+Tiros a puerta 5.7 - 4.1: total +9.5 50% · Besiktas +5.5 49% · Galatasaray +4.5 38%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Besiktas + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 tiros a puerta de Galatasaray → prob. 31%, cuota justa 3.24 (solo vale si la casa paga más)  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 tiros a puerta de Galatasaray): cuota Unibet aprox. 4.39 (producto de piernas) · prob. 42% · ventaja +86% → 1 u en la banca de simulación  
+
+## Besiktas vs Galatasaray — 30/11 · 19:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 12.5 córners** @ **1.23** (Unibet) · prob 76% vs casas 74% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.54)  
+1 28% · X 29% · 2 43%  
+1X 57% · X2 72% · 12 71%  
++1.5 78% · +2.5 54% · +3.5 31% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 1-2 9% · 0-1 9% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Besiktas ❌✅➖✅✅ | Galatasaray ✅✅✅✅✅  
+• H2H: 42 desde 2005: 15V-6E-21D · 2.5 goles/partido · +2.5 en 55%  
+• Bajas: Besiktas: 1 fuera, 1 duda (Orkun Kokcu); Galatasaray: 1 fuera, 5 duda (Metehan Baltaci)  
+• Favorito de las casas: Besiktas @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.5: total +9.5 54% · Besiktas +5.5 46% · Galatasaray +4.5 45%  
+Tarjetas 2.0 - 2.5: total +4.5 47% · Besiktas +2.5 32% · Galatasaray +2.5 46%  
+Faltas 11.8 - 13.0: total +26.5 37% · Besiktas +13.5 31% · Galatasaray +13.5 43%  
+Tiros a puerta 5.7 - 4.1: total +9.5 50% · Besiktas +5.5 49% · Galatasaray +4.5 38%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Besiktas + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 tiros a puerta de Galatasaray → prob. 31%, cuota justa 3.24 (solo vale si la casa paga más)  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 tiros a puerta de Galatasaray): cuota Unibet aprox. 4.39 (producto de piernas) · prob. 42% · ventaja +86% → 1 u en la banca de simulación  
+
+## Besiktas vs Galatasaray — 30/11 · 19:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 4.5 córners de Besiktas** @ **1.65** (Unibet) · prob 58% vs casas 56% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.54)  
+1 28% · X 29% · 2 43%  
+1X 57% · X2 72% · 12 71%  
++1.5 78% · +2.5 54% · +3.5 31% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 1-2 9% · 0-1 9% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Besiktas ❌✅➖✅✅ | Galatasaray ✅✅✅✅✅  
+• H2H: 42 desde 2005: 15V-6E-21D · 2.5 goles/partido · +2.5 en 55%  
+• Bajas: Besiktas: 1 fuera, 1 duda (Orkun Kokcu); Galatasaray: 1 fuera, 5 duda (Metehan Baltaci)  
+• Favorito de las casas: Besiktas @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.5: total +9.5 54% · Besiktas +5.5 46% · Galatasaray +4.5 45%  
+Tarjetas 2.0 - 2.5: total +4.5 47% · Besiktas +2.5 32% · Galatasaray +2.5 46%  
+Faltas 11.8 - 13.0: total +26.5 37% · Besiktas +13.5 31% · Galatasaray +13.5 43%  
+Tiros a puerta 5.7 - 4.1: total +9.5 50% · Besiktas +5.5 49% · Galatasaray +4.5 38%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Besiktas + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 tiros a puerta de Galatasaray → prob. 31%, cuota justa 3.24 (solo vale si la casa paga más)  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 tiros a puerta de Galatasaray): cuota Unibet aprox. 4.39 (producto de piernas) · prob. 42% · ventaja +86% → 1 u en la banca de simulación  
+
+## Besiktas vs Galatasaray — 30/11 · 19:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 6.5 córners de Besiktas** @ **1.35** (Unibet) · prob 67% vs casas 68% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.54)  
+1 28% · X 29% · 2 43%  
+1X 57% · X2 72% · 12 71%  
++1.5 78% · +2.5 54% · +3.5 31% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 1-2 9% · 0-1 9% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Besiktas ❌✅➖✅✅ | Galatasaray ✅✅✅✅✅  
+• H2H: 42 desde 2005: 15V-6E-21D · 2.5 goles/partido · +2.5 en 55%  
+• Bajas: Besiktas: 1 fuera, 1 duda (Orkun Kokcu); Galatasaray: 1 fuera, 5 duda (Metehan Baltaci)  
+• Favorito de las casas: Besiktas @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.5: total +9.5 54% · Besiktas +5.5 46% · Galatasaray +4.5 45%  
+Tarjetas 2.0 - 2.5: total +4.5 47% · Besiktas +2.5 32% · Galatasaray +2.5 46%  
+Faltas 11.8 - 13.0: total +26.5 37% · Besiktas +13.5 31% · Galatasaray +13.5 43%  
+Tiros a puerta 5.7 - 4.1: total +9.5 50% · Besiktas +5.5 49% · Galatasaray +4.5 38%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Besiktas + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 tiros a puerta de Galatasaray → prob. 31%, cuota justa 3.24 (solo vale si la casa paga más)  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 tiros a puerta de Galatasaray): cuota Unibet aprox. 4.39 (producto de piernas) · prob. 42% · ventaja +86% → 1 u en la banca de simulación  
 
 ## Catanzaro vs Avellino — 30/11 · 20:30
 
