@@ -85954,3 +85954,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2405294,263559,Juventus,Man City,,
 2405295,263559,B Dortmund,Juventus,,
 2405296,263559,Arsenal,Sporting CP,,
+2405827,263577,Ecuador,Argentina,1,0
+2405828,263577,Colombia,Brazil,2,2
+2405829,263577,Brazil,Ecuador,0,1
+2405830,263577,Argentina,Uruguay,1,1
+2405831,263577,Uruguay,Brazil,0,2
+2405832,263577,Ecuador,Colombia,0,5
+2405833,263577,Colombia,Uruguay,2,1
+2405834,263577,Brazil,Argentina,1,2
+2405835,263577,Argentina,Colombia,,
+2405836,263577,Uruguay,Ecuador,,
+2405837,263577,Argentina,Ecuador,,
+2405838,263577,Brazil,Colombia,,
+2405839,263577,Ecuador,Brazil,,
+2405840,263577,Uruguay,Argentina,,
+2405841,263577,Brazil,Uruguay,,
+2405842,263577,Colombia,Ecuador,,
+2405843,263577,Uruguay,Colombia,,
+2405844,263577,Argentina,Brazil,,
+2405845,263577,Colombia,Argentina,,
+2405846,263577,Ecuador,Uruguay,,
