@@ -1,61 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/11/2026 23:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/11/2026 00:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## kkikus vs ssstasonn — 30/11 · 00:05
+## ssstasonn vs reddevil — 30/11 · 00:29
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana kkikus** @ **1.72** (Unibet) · prob 63% vs casas 51% · ventaja +8%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **6.40** (Unibet) · prob 18% vs casas 14% · ventaja +18%
 
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 86.110 partidos)  
-Goles esperados: kkikus 3.63 · ssstasonn 2.50  
-Ganador: kkikus 63% · empate 16% · ssstasonn 21%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap kkikus: −1.5 43% · −2.5 28%  
-🔎 **Claves**  
-• Forma: kkikus ✅✅❌❌✅ | ssstasonn ❌❌✅❌❌  
-• Partidos: kkikus 1330 | ssstasonn 1432  
-• Liga: Serie A  
-• Unibet: 1 1.72 · X 5.50 · 2 2.65 (sin margen 51%/16%/33%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.72 (+8%) · Paf España 1.72 (+8%)  
-
-## k0mych vs nicky — 30/11 · 00:12
-
-👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Empate** @ **7.50** (Unibet) · prob 14% vs casas 12% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 86.110 partidos)  
-Goles esperados: k0mych 4.20 · nicky 5.12  
-Ganador: k0mych 29% · empate 14% · nicky 57%  
-Total: más de 9.5 goles 45% · menos 55%  
-Hándicap nicky: −1.5 42% · −2.5 30%  
+📊 **Escenarios** (Poisson por jugador, 86.129 partidos)  
+Goles esperados: ssstasonn 3.19 · reddevil 3.23  
+Ganador: ssstasonn 39% · empate 18% · reddevil 42%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap reddevil: −1.5 28% · −2.5 16%  
 🔎 **Claves**  
-• Forma: k0mych ❌❌❌❌❌ | nicky ❌❌✅❌✅  
-• Partidos: k0mych 478 | nicky 464  
-• Liga: Argentina Super League 2x6  
-• Unibet: 1 2.70 · X 7.50 · 2 1.55 (sin margen 32%/12%/56%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.50 (+6%) · Paf España 7.50 (+6%)  
-
-## reddevil vs kkikus — 30/11 · 00:17
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana kkikus** @ **1.97** (Unibet) · prob 62% vs casas 44% · ventaja +23%
-
-- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 86.110 partidos)  
-Goles esperados: reddevil 2.51 · kkikus 3.57  
-Ganador: reddevil 21% · empate 17% · kkikus 62%  
-Total: más de 6.5 goles 41% · menos 59%  
-Hándicap kkikus: −1.5 42% · −2.5 27%  
-🔎 **Claves**  
-• Forma: reddevil ❌✅❌❌✅ | kkikus ✅✅❌❌✅  
-• Partidos: reddevil 234 | kkikus 1330  
+• Forma: ssstasonn ❌✅❌❌❌ | reddevil ✅❌❌✅❌  
+• Partidos: ssstasonn 1433 | reddevil 235  
 • Liga: Serie A  
-• Unibet: 1 2.30 · X 4.90 · 2 1.97 (sin margen 38%/18%/44%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.88 (+17%) · Paf España 1.88 (+17%)  
+• Unibet: 1 2.80 · X 6.40 · 2 1.57 (sin margen 31%/14%/55%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.40 (+18%) · Paf España 6.40 (+18%)  
+
+## malverz vs Han — 30/11 · 00:50
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana malverz** @ **2.20** (Unibet) · prob 52% vs casas 40% · ventaja +14%
+
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 86.129 partidos)  
+Goles esperados: malverz 3.75 · Han 3.35  
+Ganador: malverz 52% · empate 17% · Han 31%  
+Total: más de 7.5 goles 42% · menos 58%  
+Hándicap malverz: −1.5 34% · −2.5 21%  
+🔎 **Claves**  
+• Forma: malverz ❌✅✅✅❌ | Han ➖❌❌❌❌  
+• Partidos: malverz 263 | Han 200  
+• Liga: Premier League  
+• Unibet: 1 2.20 · X 5.30 · 2 2.00 (sin margen 40%/17%/44%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.20 (+14%) · Paf España 2.20 (+14%)  
 

@@ -86146,16 +86146,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2404784,263538,Porto,Benfica,,
 2407794,263538,Benfica,Braga,,
 2407795,263538,Porto,Sporting CP,,
-2405615,263519,Norway,Germany,2,1
-2405616,263519,Morocco,Netherlands,1,0
-2405617,263519,Netherlands,Norway,3,3
-2405618,263519,Germany,Czechia,1,2
-2405619,263519,Czechia,Netherlands,1,2
-2405620,263519,Norway,Morocco,0,0
-2405621,263519,Morocco,Czechia,2,3
-2405622,263519,Netherlands,Germany,1,3
-2405623,263519,Germany,Morocco,0,1
-2405624,263519,Czechia,Norway,0,1
+2405615,263519,Norway,Germany,2.0,1.0
+2405616,263519,Morocco,Netherlands,1.0,0.0
+2405617,263519,Netherlands,Norway,3.0,3.0
+2405618,263519,Germany,Czechia,1.0,2.0
+2405619,263519,Czechia,Netherlands,1.0,2.0
+2405620,263519,Norway,Morocco,0.0,0.0
+2405621,263519,Morocco,Czechia,2.0,3.0
+2405622,263519,Netherlands,Germany,1.0,3.0
+2405623,263519,Germany,Morocco,0.0,1.0
+2405624,263519,Czechia,Norway,0.0,1.0
 2405625,263519,Germany,Norway,,
 2405626,263519,Netherlands,Morocco,,
 2405627,263519,Norway,Netherlands,,
@@ -86166,9 +86166,9 @@ id,tournament_id,club1,club2,ht1,ht2
 2405632,263519,Germany,Netherlands,,
 2405633,263519,Morocco,Germany,,
 2405634,263519,Norway,Czechia,,
-2405695,263575,Boca Juniors,River Plate,0,2
-2405696,263575,Boca Juniors,Racing Club,1,0
-2405697,263575,River Plate,Racing Club,3,2
+2405695,263575,Boca Juniors,River Plate,0.0,2.0
+2405696,263575,Boca Juniors,Racing Club,1.0,0.0
+2405697,263575,River Plate,Racing Club,3.0,2.0
 2405698,263575,River Plate,Boca Juniors,,
 2405699,263575,Racing Club,Boca Juniors,,
 2405700,263575,Racing Club,River Plate,,

@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 23:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/11/2026 00:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Boca Juniors vs Gimnasia L.P. — 30/11 · 00:30
 
