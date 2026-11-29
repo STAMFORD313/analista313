@@ -1,377 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 20:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Lyon vs Monaco — 29/11 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Menos de 2.5 goles** @ **1.91** (Bet365) · prob 51% vs casas 51% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ goles» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.81 - 1.34)  
-1 46% · X 27% · 2 26%  
-1X 74% · X2 54% · 12 73%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 2-1 9% · 1-0 7% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Lyon ✅❌✅❌✅ | Monaco ❌➖❌➖➖  
-• H2H: 37 desde 2005: 19V-6E-12D · 2.9 goles/partido · +2.5 en 62%  
-• Bajas: Lyon: 1 fuera, 4 duda (Keito Nakamura); Monaco: 0 fuera, 3 duda  
-• Favorito de las casas: Lyon @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.4: total +10.5 36% · Lyon +5.5 39% · Monaco +4.5 43%  
-Tarjetas 1.6 - 2.1: total +4.5 32% · Lyon +2.5 22% · Monaco +2.5 36%  
-Faltas 11.4 - 12.4: total +24.5 43% · Lyon +11.5 47% · Monaco +12.5 46%  
-Tiros a puerta 5.2 - 4.0: total +9.5 43% · Lyon +5.5 41% · Monaco +4.5 37%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Monaco → prob. 33%, cuota justa 3.07 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Monaco + Más de 2.5 goles + Menos de 24.5 faltas → prob. 10%, cuota justa 9.93  
-🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.46 (producto de piernas) · prob. 33% · ventaja +13% → 1 u en la banca de simulación  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Lyon + Más de 2.5 goles): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 47% · ventaja +32% → 1 u en la banca de simulación  
-
-## Como vs Juventus — 29/11 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Gana Juventus** @ **4.00** (Bet365) · prob 25% vs casas 25% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.26 - 0.99)  
-1 43% · X 30% · 2 27%  
-1X 73% · X2 57% · 12 70%  
-+1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 13% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Como ✅✅✅❌✅ | Juventus ✅❌✅➖✅  
-• H2H: 4 desde 2024: 2V-0E-2D · 2.5 goles/partido · +2.5 en 50%  
-• Bajas: Como: 2 fuera, 3 duda (Jesus Rodriguez, Edoardo Goldaniga); Juventus: 5 fuera, 2 duda (Gleison Bremer, Nico Gonzalez, Manuel Locatelli)  
-• Favorito de las casas: Como @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 3.9: total +9.5 48% · Como +5.5 47% · Juventus +4.5 36%  
-Tarjetas 1.6 - 2.0: total +3.5 47% · Como +1.5 48% · Juventus +2.5 31%  
-Faltas 9.5 - 11.9: total +22.5 40% · Como +11.5 26% · Juventus +11.5 52%  
-Tiros a puerta 5.0 - 3.5: total +9.5 35% · Como +5.5 38% · Juventus +4.5 29%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Como + Menos de 4.5 tiros a puerta de Juventus + Menos de 2.5 tarjetas de Juventus → prob. 36%, cuota justa 2.77 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Como + Menos de 4.5 tiros a puerta de Juventus + Menos de 2.5 tarjetas de Juventus + Menos de 4.5 córners de Juventus + Menos de 2.5 goles → prob. 16%, cuota justa 6.19  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Juventus + Menos de 4.5 córners de Juventus + Menos de 2.5 goles): cuota Unibet aprox. 4.54 (producto de piernas) · prob. 32% · ventaja +47% → 1 u en la banca de simulación  
-
-## Lyon vs Monaco — 29/11 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Menos de 9.5 córners** @ **1.83** (Unibet) · prob 52% vs casas 50% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.81 - 1.34)  
-1 46% · X 27% · 2 26%  
-1X 74% · X2 54% · 12 73%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 2-1 9% · 1-0 7% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Lyon ✅❌✅❌✅ | Monaco ❌➖❌➖➖  
-• H2H: 37 desde 2005: 19V-6E-12D · 2.9 goles/partido · +2.5 en 62%  
-• Bajas: Lyon: 1 fuera, 4 duda (Keito Nakamura); Monaco: 0 fuera, 3 duda  
-• Favorito de las casas: Lyon @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.4: total +10.5 36% · Lyon +5.5 39% · Monaco +4.5 43%  
-Tarjetas 1.6 - 2.1: total +4.5 32% · Lyon +2.5 22% · Monaco +2.5 36%  
-Faltas 11.4 - 12.4: total +24.5 43% · Lyon +11.5 47% · Monaco +12.5 46%  
-Tiros a puerta 5.2 - 4.0: total +9.5 43% · Lyon +5.5 41% · Monaco +4.5 37%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Monaco → prob. 33%, cuota justa 3.07 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Monaco + Más de 2.5 goles + Menos de 24.5 faltas → prob. 10%, cuota justa 9.93  
-🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.46 (producto de piernas) · prob. 33% · ventaja +13% → 1 u en la banca de simulación  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Lyon + Más de 2.5 goles): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 47% · ventaja +32% → 1 u en la banca de simulación  
-
-## Lyon vs Monaco — 29/11 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Más de 6.5 córners** @ **1.16** (Unibet) · prob 81% vs casas 80% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.81 - 1.34)  
-1 46% · X 27% · 2 26%  
-1X 74% · X2 54% · 12 73%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 2-1 9% · 1-0 7% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Lyon ✅❌✅❌✅ | Monaco ❌➖❌➖➖  
-• H2H: 37 desde 2005: 19V-6E-12D · 2.9 goles/partido · +2.5 en 62%  
-• Bajas: Lyon: 1 fuera, 4 duda (Keito Nakamura); Monaco: 0 fuera, 3 duda  
-• Favorito de las casas: Lyon @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.4: total +10.5 36% · Lyon +5.5 39% · Monaco +4.5 43%  
-Tarjetas 1.6 - 2.1: total +4.5 32% · Lyon +2.5 22% · Monaco +2.5 36%  
-Faltas 11.4 - 12.4: total +24.5 43% · Lyon +11.5 47% · Monaco +12.5 46%  
-Tiros a puerta 5.2 - 4.0: total +9.5 43% · Lyon +5.5 41% · Monaco +4.5 37%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Monaco → prob. 33%, cuota justa 3.07 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Monaco + Más de 2.5 goles + Menos de 24.5 faltas → prob. 10%, cuota justa 9.93  
-🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.46 (producto de piernas) · prob. 33% · ventaja +13% → 1 u en la banca de simulación  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Lyon + Más de 2.5 goles): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 47% · ventaja +32% → 1 u en la banca de simulación  
-
-## Lyon vs Monaco — 29/11 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Más de 2.5 córners de Monaco** @ **1.24** (Unibet) · prob 75% vs casas 74% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.81 - 1.34)  
-1 46% · X 27% · 2 26%  
-1X 74% · X2 54% · 12 73%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 2-1 9% · 1-0 7% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Lyon ✅❌✅❌✅ | Monaco ❌➖❌➖➖  
-• H2H: 37 desde 2005: 19V-6E-12D · 2.9 goles/partido · +2.5 en 62%  
-• Bajas: Lyon: 1 fuera, 4 duda (Keito Nakamura); Monaco: 0 fuera, 3 duda  
-• Favorito de las casas: Lyon @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.4: total +10.5 36% · Lyon +5.5 39% · Monaco +4.5 43%  
-Tarjetas 1.6 - 2.1: total +4.5 32% · Lyon +2.5 22% · Monaco +2.5 36%  
-Faltas 11.4 - 12.4: total +24.5 43% · Lyon +11.5 47% · Monaco +12.5 46%  
-Tiros a puerta 5.2 - 4.0: total +9.5 43% · Lyon +5.5 41% · Monaco +4.5 37%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Monaco → prob. 33%, cuota justa 3.07 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Monaco + Más de 2.5 goles + Menos de 24.5 faltas → prob. 10%, cuota justa 9.93  
-🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.46 (producto de piernas) · prob. 33% · ventaja +13% → 1 u en la banca de simulación  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Lyon + Más de 2.5 goles): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 47% · ventaja +32% → 1 u en la banca de simulación  
-
-## Lyon vs Monaco — 29/11 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Menos de 5.5 córners de Monaco** @ **1.34** (Unibet) · prob 70% vs casas 69% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.81 - 1.34)  
-1 46% · X 27% · 2 26%  
-1X 74% · X2 54% · 12 73%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 2-1 9% · 1-0 7% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Lyon ✅❌✅❌✅ | Monaco ❌➖❌➖➖  
-• H2H: 37 desde 2005: 19V-6E-12D · 2.9 goles/partido · +2.5 en 62%  
-• Bajas: Lyon: 1 fuera, 4 duda (Keito Nakamura); Monaco: 0 fuera, 3 duda  
-• Favorito de las casas: Lyon @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.4: total +10.5 36% · Lyon +5.5 39% · Monaco +4.5 43%  
-Tarjetas 1.6 - 2.1: total +4.5 32% · Lyon +2.5 22% · Monaco +2.5 36%  
-Faltas 11.4 - 12.4: total +24.5 43% · Lyon +11.5 47% · Monaco +12.5 46%  
-Tiros a puerta 5.2 - 4.0: total +9.5 43% · Lyon +5.5 41% · Monaco +4.5 37%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Monaco → prob. 33%, cuota justa 3.07 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Monaco + Más de 2.5 goles + Menos de 24.5 faltas → prob. 10%, cuota justa 9.93  
-🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.46 (producto de piernas) · prob. 33% · ventaja +13% → 1 u en la banca de simulación  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Lyon + Más de 2.5 goles): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 47% · ventaja +32% → 1 u en la banca de simulación  
-
-## Lyon vs Monaco — 29/11 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Más de 2.5 córners de Lyon** @ **1.13** (Unibet) · prob 82% vs casas 81% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.81 - 1.34)  
-1 46% · X 27% · 2 26%  
-1X 74% · X2 54% · 12 73%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 2-1 9% · 1-0 7% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Lyon ✅❌✅❌✅ | Monaco ❌➖❌➖➖  
-• H2H: 37 desde 2005: 19V-6E-12D · 2.9 goles/partido · +2.5 en 62%  
-• Bajas: Lyon: 1 fuera, 4 duda (Keito Nakamura); Monaco: 0 fuera, 3 duda  
-• Favorito de las casas: Lyon @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.4: total +10.5 36% · Lyon +5.5 39% · Monaco +4.5 43%  
-Tarjetas 1.6 - 2.1: total +4.5 32% · Lyon +2.5 22% · Monaco +2.5 36%  
-Faltas 11.4 - 12.4: total +24.5 43% · Lyon +11.5 47% · Monaco +12.5 46%  
-Tiros a puerta 5.2 - 4.0: total +9.5 43% · Lyon +5.5 41% · Monaco +4.5 37%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Monaco → prob. 33%, cuota justa 3.07 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Monaco + Más de 2.5 goles + Menos de 24.5 faltas → prob. 10%, cuota justa 9.93  
-🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.46 (producto de piernas) · prob. 33% · ventaja +13% → 1 u en la banca de simulación  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Lyon + Más de 2.5 goles): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 47% · ventaja +32% → 1 u en la banca de simulación  
-
-## Lyon vs Monaco — 29/11 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Menos de 6.5 córners de Lyon** @ **1.33** (Unibet) · prob 71% vs casas 69% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.81 - 1.34)  
-1 46% · X 27% · 2 26%  
-1X 74% · X2 54% · 12 73%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 2-1 9% · 1-0 7% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Lyon ✅❌✅❌✅ | Monaco ❌➖❌➖➖  
-• H2H: 37 desde 2005: 19V-6E-12D · 2.9 goles/partido · +2.5 en 62%  
-• Bajas: Lyon: 1 fuera, 4 duda (Keito Nakamura); Monaco: 0 fuera, 3 duda  
-• Favorito de las casas: Lyon @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.4: total +10.5 36% · Lyon +5.5 39% · Monaco +4.5 43%  
-Tarjetas 1.6 - 2.1: total +4.5 32% · Lyon +2.5 22% · Monaco +2.5 36%  
-Faltas 11.4 - 12.4: total +24.5 43% · Lyon +11.5 47% · Monaco +12.5 46%  
-Tiros a puerta 5.2 - 4.0: total +9.5 43% · Lyon +5.5 41% · Monaco +4.5 37%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Monaco → prob. 33%, cuota justa 3.07 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Monaco + Más de 2.5 goles + Menos de 24.5 faltas → prob. 10%, cuota justa 9.93  
-🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.46 (producto de piernas) · prob. 33% · ventaja +13% → 1 u en la banca de simulación  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Lyon + Más de 2.5 goles): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 47% · ventaja +32% → 1 u en la banca de simulación  
-
-## Como vs Juventus — 29/11 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners** @ **1.14** (Unibet) · prob 81% vs casas 80% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.26 - 0.99)  
-1 43% · X 30% · 2 27%  
-1X 73% · X2 57% · 12 70%  
-+1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 13% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Como ✅✅✅❌✅ | Juventus ✅❌✅➖✅  
-• H2H: 4 desde 2024: 2V-0E-2D · 2.5 goles/partido · +2.5 en 50%  
-• Bajas: Como: 2 fuera, 3 duda (Jesus Rodriguez, Edoardo Goldaniga); Juventus: 5 fuera, 2 duda (Gleison Bremer, Nico Gonzalez, Manuel Locatelli)  
-• Favorito de las casas: Como @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 3.9: total +9.5 48% · Como +5.5 47% · Juventus +4.5 36%  
-Tarjetas 1.6 - 2.0: total +3.5 47% · Como +1.5 48% · Juventus +2.5 31%  
-Faltas 9.5 - 11.9: total +22.5 40% · Como +11.5 26% · Juventus +11.5 52%  
-Tiros a puerta 5.0 - 3.5: total +9.5 35% · Como +5.5 38% · Juventus +4.5 29%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Como + Menos de 4.5 tiros a puerta de Juventus + Menos de 2.5 tarjetas de Juventus → prob. 36%, cuota justa 2.77 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Como + Menos de 4.5 tiros a puerta de Juventus + Menos de 2.5 tarjetas de Juventus + Menos de 4.5 córners de Juventus + Menos de 2.5 goles → prob. 16%, cuota justa 6.19  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Juventus + Menos de 4.5 córners de Juventus + Menos de 2.5 goles): cuota Unibet aprox. 4.54 (producto de piernas) · prob. 32% · ventaja +47% → 1 u en la banca de simulación  
-
-## Como vs Juventus — 29/11 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 10.5 córners** @ **1.52** (Unibet) · prob 62% vs casas 61% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.26 - 0.99)  
-1 43% · X 30% · 2 27%  
-1X 73% · X2 57% · 12 70%  
-+1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 13% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Como ✅✅✅❌✅ | Juventus ✅❌✅➖✅  
-• H2H: 4 desde 2024: 2V-0E-2D · 2.5 goles/partido · +2.5 en 50%  
-• Bajas: Como: 2 fuera, 3 duda (Jesus Rodriguez, Edoardo Goldaniga); Juventus: 5 fuera, 2 duda (Gleison Bremer, Nico Gonzalez, Manuel Locatelli)  
-• Favorito de las casas: Como @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 3.9: total +9.5 48% · Como +5.5 47% · Juventus +4.5 36%  
-Tarjetas 1.6 - 2.0: total +3.5 47% · Como +1.5 48% · Juventus +2.5 31%  
-Faltas 9.5 - 11.9: total +22.5 40% · Como +11.5 26% · Juventus +11.5 52%  
-Tiros a puerta 5.0 - 3.5: total +9.5 35% · Como +5.5 38% · Juventus +4.5 29%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Como + Menos de 4.5 tiros a puerta de Juventus + Menos de 2.5 tarjetas de Juventus → prob. 36%, cuota justa 2.77 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Como + Menos de 4.5 tiros a puerta de Juventus + Menos de 2.5 tarjetas de Juventus + Menos de 4.5 córners de Juventus + Menos de 2.5 goles → prob. 16%, cuota justa 6.19  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Juventus + Menos de 4.5 córners de Juventus + Menos de 2.5 goles): cuota Unibet aprox. 4.54 (producto de piernas) · prob. 32% · ventaja +47% → 1 u en la banca de simulación  
-
-## Como vs Juventus — 29/11 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Más de 5.5 córners de Como** @ **2.20** (Unibet) · prob 44% vs casas 42% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.26 - 0.99)  
-1 43% · X 30% · 2 27%  
-1X 73% · X2 57% · 12 70%  
-+1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 13% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Como ✅✅✅❌✅ | Juventus ✅❌✅➖✅  
-• H2H: 4 desde 2024: 2V-0E-2D · 2.5 goles/partido · +2.5 en 50%  
-• Bajas: Como: 2 fuera, 3 duda (Jesus Rodriguez, Edoardo Goldaniga); Juventus: 5 fuera, 2 duda (Gleison Bremer, Nico Gonzalez, Manuel Locatelli)  
-• Favorito de las casas: Como @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 3.9: total +9.5 48% · Como +5.5 47% · Juventus +4.5 36%  
-Tarjetas 1.6 - 2.0: total +3.5 47% · Como +1.5 48% · Juventus +2.5 31%  
-Faltas 9.5 - 11.9: total +22.5 40% · Como +11.5 26% · Juventus +11.5 52%  
-Tiros a puerta 5.0 - 3.5: total +9.5 35% · Como +5.5 38% · Juventus +4.5 29%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Como + Menos de 4.5 tiros a puerta de Juventus + Menos de 2.5 tarjetas de Juventus → prob. 36%, cuota justa 2.77 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Como + Menos de 4.5 tiros a puerta de Juventus + Menos de 2.5 tarjetas de Juventus + Menos de 4.5 córners de Juventus + Menos de 2.5 goles → prob. 16%, cuota justa 6.19  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Juventus + Menos de 4.5 córners de Juventus + Menos de 2.5 goles): cuota Unibet aprox. 4.54 (producto de piernas) · prob. 32% · ventaja +47% → 1 u en la banca de simulación  
-
-## Como vs Juventus — 29/11 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 8.5 córners de Como** @ **1.08** (Unibet) · prob 84% vs casas 84% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.26 - 0.99)  
-1 43% · X 30% · 2 27%  
-1X 73% · X2 57% · 12 70%  
-+1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 13% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Como ✅✅✅❌✅ | Juventus ✅❌✅➖✅  
-• H2H: 4 desde 2024: 2V-0E-2D · 2.5 goles/partido · +2.5 en 50%  
-• Bajas: Como: 2 fuera, 3 duda (Jesus Rodriguez, Edoardo Goldaniga); Juventus: 5 fuera, 2 duda (Gleison Bremer, Nico Gonzalez, Manuel Locatelli)  
-• Favorito de las casas: Como @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 3.9: total +9.5 48% · Como +5.5 47% · Juventus +4.5 36%  
-Tarjetas 1.6 - 2.0: total +3.5 47% · Como +1.5 48% · Juventus +2.5 31%  
-Faltas 9.5 - 11.9: total +22.5 40% · Como +11.5 26% · Juventus +11.5 52%  
-Tiros a puerta 5.0 - 3.5: total +9.5 35% · Como +5.5 38% · Juventus +4.5 29%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Como + Menos de 4.5 tiros a puerta de Juventus + Menos de 2.5 tarjetas de Juventus → prob. 36%, cuota justa 2.77 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Como + Menos de 4.5 tiros a puerta de Juventus + Menos de 2.5 tarjetas de Juventus + Menos de 4.5 córners de Juventus + Menos de 2.5 goles → prob. 16%, cuota justa 6.19  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Juventus + Menos de 4.5 córners de Juventus + Menos de 2.5 goles): cuota Unibet aprox. 4.54 (producto de piernas) · prob. 32% · ventaja +47% → 1 u en la banca de simulación  
-
-## Como vs Juventus — 29/11 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Más de 1.5 córners de Juventus** @ **1.05** (Unibet) · prob 86% vs casas 86% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.26 - 0.99)  
-1 43% · X 30% · 2 27%  
-1X 73% · X2 57% · 12 70%  
-+1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 13% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Como ✅✅✅❌✅ | Juventus ✅❌✅➖✅  
-• H2H: 4 desde 2024: 2V-0E-2D · 2.5 goles/partido · +2.5 en 50%  
-• Bajas: Como: 2 fuera, 3 duda (Jesus Rodriguez, Edoardo Goldaniga); Juventus: 5 fuera, 2 duda (Gleison Bremer, Nico Gonzalez, Manuel Locatelli)  
-• Favorito de las casas: Como @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 3.9: total +9.5 48% · Como +5.5 47% · Juventus +4.5 36%  
-Tarjetas 1.6 - 2.0: total +3.5 47% · Como +1.5 48% · Juventus +2.5 31%  
-Faltas 9.5 - 11.9: total +22.5 40% · Como +11.5 26% · Juventus +11.5 52%  
-Tiros a puerta 5.0 - 3.5: total +9.5 35% · Como +5.5 38% · Juventus +4.5 29%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Como + Menos de 4.5 tiros a puerta de Juventus + Menos de 2.5 tarjetas de Juventus → prob. 36%, cuota justa 2.77 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Como + Menos de 4.5 tiros a puerta de Juventus + Menos de 2.5 tarjetas de Juventus + Menos de 4.5 córners de Juventus + Menos de 2.5 goles → prob. 16%, cuota justa 6.19  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Juventus + Menos de 4.5 córners de Juventus + Menos de 2.5 goles): cuota Unibet aprox. 4.54 (producto de piernas) · prob. 32% · ventaja +47% → 1 u en la banca de simulación  
-
-## Como vs Juventus — 29/11 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 3.5 córners de Juventus** @ **2.30** (Unibet) · prob 44% vs casas 40% · ventaja +1%
-
-- ❌ Valor: ventaja +1% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.26 - 0.99)  
-1 43% · X 30% · 2 27%  
-1X 73% · X2 57% · 12 70%  
-+1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 13% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Como ✅✅✅❌✅ | Juventus ✅❌✅➖✅  
-• H2H: 4 desde 2024: 2V-0E-2D · 2.5 goles/partido · +2.5 en 50%  
-• Bajas: Como: 2 fuera, 3 duda (Jesus Rodriguez, Edoardo Goldaniga); Juventus: 5 fuera, 2 duda (Gleison Bremer, Nico Gonzalez, Manuel Locatelli)  
-• Favorito de las casas: Como @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 3.9: total +9.5 48% · Como +5.5 47% · Juventus +4.5 36%  
-Tarjetas 1.6 - 2.0: total +3.5 47% · Como +1.5 48% · Juventus +2.5 31%  
-Faltas 9.5 - 11.9: total +22.5 40% · Como +11.5 26% · Juventus +11.5 52%  
-Tiros a puerta 5.0 - 3.5: total +9.5 35% · Como +5.5 38% · Juventus +4.5 29%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Como + Menos de 4.5 tiros a puerta de Juventus + Menos de 2.5 tarjetas de Juventus → prob. 36%, cuota justa 2.77 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Como + Menos de 4.5 tiros a puerta de Juventus + Menos de 2.5 tarjetas de Juventus + Menos de 4.5 córners de Juventus + Menos de 2.5 goles → prob. 16%, cuota justa 6.19  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Juventus + Menos de 4.5 córners de Juventus + Menos de 2.5 goles): cuota Unibet aprox. 4.54 (producto de piernas) · prob. 32% · ventaja +47% → 1 u en la banca de simulación  
+Actualizado 29/11/2026 20:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Rosario Central vs Barracas Central — 29/11 · 21:00
 
@@ -1542,6 +1171,156 @@ Tiros a puerta 6.2 - 3.1: total +8.5 57% · Oviedo +5.5 56% · Celta B +4.5 21%
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Celta B + Menos de 4.5 córners de Celta B + Menos de 6.5 tarjetas → prob. 38%, cuota justa 2.61 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Celta B + Menos de 4.5 córners de Celta B + Menos de 6.5 tarjetas + Menos de 13.5 faltas de Celta B → prob. 23%, cuota justa 4.30  
 
+## Catanzaro vs Avellino — 30/11 · 20:30
+
+👀 candidata · 🇮🇹 Serie B · **Más de 8.5 córners** @ **1.56** (Unibet) · prob 59% vs casas 57% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.66 - 1.11)  
+1 39% · X 29% · 2 31%  
+1X 69% · X2 61% · 12 71%  
++1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 55%  
+Marcadores: 1-1 12% · 1-0 10% · 2-1 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Catanzaro ➖➖❌✅✅ | Avellino ➖✅➖✅✅  
+• H2H: 4 desde 2005: 1V-1E-2D · 2.0 goles/partido · +2.5 en 25%  
+• Bajas: Catanzaro: sin bajas; Avellino: 4 fuera, 0 duda (Luca Di Maggio, Andrea Favilli, Lorenco Simic)  
+• Favorito de las casas: Catanzaro @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 4.2: total +9.5 48% · Catanzaro +5.5 43% · Avellino +4.5 40%  
+Tarjetas 2.0 - 2.4: total +4.5 44% · Catanzaro +2.5 32% · Avellino +2.5 43%  
+Faltas 12.7 - 13.6: total +27.5 40% · Catanzaro +13.5 40% · Avellino +13.5 49%  
+Tiros a puerta 4.8 - 3.5: total +8.5 44% · Catanzaro +5.5 34% · Avellino +4.5 28%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Avellino + Menos de 2.5 tarjetas de Catanzaro + Menos de 4.5 córners de Avellino → prob. 32%, cuota justa 3.14 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Avellino + Menos de 2.5 tarjetas de Catanzaro + Menos de 4.5 córners de Avellino + Menos de 13.5 faltas de Catanzaro → prob. 20%, cuota justa 4.94  
+
+## Catanzaro vs Avellino — 30/11 · 20:30
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 10.5 córners** @ **1.43** (Unibet) · prob 63% vs casas 63% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.66 - 1.11)  
+1 39% · X 29% · 2 31%  
+1X 69% · X2 61% · 12 71%  
++1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 55%  
+Marcadores: 1-1 12% · 1-0 10% · 2-1 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Catanzaro ➖➖❌✅✅ | Avellino ➖✅➖✅✅  
+• H2H: 4 desde 2005: 1V-1E-2D · 2.0 goles/partido · +2.5 en 25%  
+• Bajas: Catanzaro: sin bajas; Avellino: 4 fuera, 0 duda (Luca Di Maggio, Andrea Favilli, Lorenco Simic)  
+• Favorito de las casas: Catanzaro @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 4.2: total +9.5 48% · Catanzaro +5.5 43% · Avellino +4.5 40%  
+Tarjetas 2.0 - 2.4: total +4.5 44% · Catanzaro +2.5 32% · Avellino +2.5 43%  
+Faltas 12.7 - 13.6: total +27.5 40% · Catanzaro +13.5 40% · Avellino +13.5 49%  
+Tiros a puerta 4.8 - 3.5: total +8.5 44% · Catanzaro +5.5 34% · Avellino +4.5 28%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Avellino + Menos de 2.5 tarjetas de Catanzaro + Menos de 4.5 córners de Avellino → prob. 32%, cuota justa 3.14 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Avellino + Menos de 2.5 tarjetas de Catanzaro + Menos de 4.5 córners de Avellino + Menos de 13.5 faltas de Catanzaro → prob. 20%, cuota justa 4.94  
+
+## Catanzaro vs Avellino — 30/11 · 20:30
+
+👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Catanzaro** @ **1.80** (Unibet) · prob 54% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.66 - 1.11)  
+1 39% · X 29% · 2 31%  
+1X 69% · X2 61% · 12 71%  
++1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 55%  
+Marcadores: 1-1 12% · 1-0 10% · 2-1 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Catanzaro ➖➖❌✅✅ | Avellino ➖✅➖✅✅  
+• H2H: 4 desde 2005: 1V-1E-2D · 2.0 goles/partido · +2.5 en 25%  
+• Bajas: Catanzaro: sin bajas; Avellino: 4 fuera, 0 duda (Luca Di Maggio, Andrea Favilli, Lorenco Simic)  
+• Favorito de las casas: Catanzaro @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 4.2: total +9.5 48% · Catanzaro +5.5 43% · Avellino +4.5 40%  
+Tarjetas 2.0 - 2.4: total +4.5 44% · Catanzaro +2.5 32% · Avellino +2.5 43%  
+Faltas 12.7 - 13.6: total +27.5 40% · Catanzaro +13.5 40% · Avellino +13.5 49%  
+Tiros a puerta 4.8 - 3.5: total +8.5 44% · Catanzaro +5.5 34% · Avellino +4.5 28%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Avellino + Menos de 2.5 tarjetas de Catanzaro + Menos de 4.5 córners de Avellino → prob. 32%, cuota justa 3.14 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Avellino + Menos de 2.5 tarjetas de Catanzaro + Menos de 4.5 córners de Avellino + Menos de 13.5 faltas de Catanzaro → prob. 20%, cuota justa 4.94  
+
+## Catanzaro vs Avellino — 30/11 · 20:30
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 5.5 córners de Catanzaro** @ **1.44** (Unibet) · prob 60% vs casas 62% · ventaja -14%
+
+- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.66 - 1.11)  
+1 39% · X 29% · 2 31%  
+1X 69% · X2 61% · 12 71%  
++1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 55%  
+Marcadores: 1-1 12% · 1-0 10% · 2-1 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Catanzaro ➖➖❌✅✅ | Avellino ➖✅➖✅✅  
+• H2H: 4 desde 2005: 1V-1E-2D · 2.0 goles/partido · +2.5 en 25%  
+• Bajas: Catanzaro: sin bajas; Avellino: 4 fuera, 0 duda (Luca Di Maggio, Andrea Favilli, Lorenco Simic)  
+• Favorito de las casas: Catanzaro @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 4.2: total +9.5 48% · Catanzaro +5.5 43% · Avellino +4.5 40%  
+Tarjetas 2.0 - 2.4: total +4.5 44% · Catanzaro +2.5 32% · Avellino +2.5 43%  
+Faltas 12.7 - 13.6: total +27.5 40% · Catanzaro +13.5 40% · Avellino +13.5 49%  
+Tiros a puerta 4.8 - 3.5: total +8.5 44% · Catanzaro +5.5 34% · Avellino +4.5 28%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Avellino + Menos de 2.5 tarjetas de Catanzaro + Menos de 4.5 córners de Avellino → prob. 32%, cuota justa 3.14 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Avellino + Menos de 2.5 tarjetas de Catanzaro + Menos de 4.5 córners de Avellino + Menos de 13.5 faltas de Catanzaro → prob. 20%, cuota justa 4.94  
+
+## Catanzaro vs Avellino — 30/11 · 20:30
+
+👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Avellino** @ **1.91** (Unibet) · prob 43% vs casas 47% · ventaja -18%
+
+- ❌ Valor: ventaja -18% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.66 - 1.11)  
+1 39% · X 29% · 2 31%  
+1X 69% · X2 61% · 12 71%  
++1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 55%  
+Marcadores: 1-1 12% · 1-0 10% · 2-1 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Catanzaro ➖➖❌✅✅ | Avellino ➖✅➖✅✅  
+• H2H: 4 desde 2005: 1V-1E-2D · 2.0 goles/partido · +2.5 en 25%  
+• Bajas: Catanzaro: sin bajas; Avellino: 4 fuera, 0 duda (Luca Di Maggio, Andrea Favilli, Lorenco Simic)  
+• Favorito de las casas: Catanzaro @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 4.2: total +9.5 48% · Catanzaro +5.5 43% · Avellino +4.5 40%  
+Tarjetas 2.0 - 2.4: total +4.5 44% · Catanzaro +2.5 32% · Avellino +2.5 43%  
+Faltas 12.7 - 13.6: total +27.5 40% · Catanzaro +13.5 40% · Avellino +13.5 49%  
+Tiros a puerta 4.8 - 3.5: total +8.5 44% · Catanzaro +5.5 34% · Avellino +4.5 28%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Avellino + Menos de 2.5 tarjetas de Catanzaro + Menos de 4.5 córners de Avellino → prob. 32%, cuota justa 3.14 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Avellino + Menos de 2.5 tarjetas de Catanzaro + Menos de 4.5 córners de Avellino + Menos de 13.5 faltas de Catanzaro → prob. 20%, cuota justa 4.94  
+
+## Catanzaro vs Avellino — 30/11 · 20:30
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Avellino** @ **1.68** (Unibet) · prob 57% vs casas 53% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.66 - 1.11)  
+1 39% · X 29% · 2 31%  
+1X 69% · X2 61% · 12 71%  
++1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 55%  
+Marcadores: 1-1 12% · 1-0 10% · 2-1 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Catanzaro ➖➖❌✅✅ | Avellino ➖✅➖✅✅  
+• H2H: 4 desde 2005: 1V-1E-2D · 2.0 goles/partido · +2.5 en 25%  
+• Bajas: Catanzaro: sin bajas; Avellino: 4 fuera, 0 duda (Luca Di Maggio, Andrea Favilli, Lorenco Simic)  
+• Favorito de las casas: Catanzaro @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 4.2: total +9.5 48% · Catanzaro +5.5 43% · Avellino +4.5 40%  
+Tarjetas 2.0 - 2.4: total +4.5 44% · Catanzaro +2.5 32% · Avellino +2.5 43%  
+Faltas 12.7 - 13.6: total +27.5 40% · Catanzaro +13.5 40% · Avellino +13.5 49%  
+Tiros a puerta 4.8 - 3.5: total +8.5 44% · Catanzaro +5.5 34% · Avellino +4.5 28%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Avellino + Menos de 2.5 tarjetas de Catanzaro + Menos de 4.5 córners de Avellino → prob. 32%, cuota justa 3.14 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Avellino + Menos de 2.5 tarjetas de Catanzaro + Menos de 4.5 córners de Avellino + Menos de 13.5 faltas de Catanzaro → prob. 20%, cuota justa 4.94  
+
 ## Cagliari vs Milan — 30/11 · 20:45
 
 👀 candidata · 🇮🇹 Serie A · **Más de 2.5 goles** @ **1.91** (Bet365) · prob 51% vs casas 51% · ventaja -2%
@@ -1566,6 +1345,170 @@ Faltas 12.8 - 11.8: total +22.5 64% · Cagliari +11.5 61% · Milan +11.5 52%
 Tiros a puerta 3.5 - 5.1: total +9.5 36% · Cagliari +5.5 15% · Milan +4.5 56%  
 🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 tarjetas de Milan → prob. 49%, cuota justa 2.02 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 tarjetas de Milan + Más de 22.5 faltas → prob. 30%, cuota justa 3.32  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 49% · ventaja -27%  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari): cuota Unibet aprox. 1.28 (producto de piernas) · prob. 66% · ventaja -16%  
+
+## Cagliari vs Milan — 30/11 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Más de 4.5 córners de Cagliari** @ **2.85** (Unibet) · prob 35% vs casas 32% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.96 - 1.58)  
+1 19% · X 27% · 2 54%  
+1X 46% · X2 81% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 50%  
+Marcadores: 1-1 13% · 0-1 12% · 0-2 10% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Cagliari ❌❌❌✅❌ | Milan ✅❌✅✅✅  
+• H2H: 38 desde 2005: 2V-8E-28D · 2.9 goles/partido · +2.5 en 55%  
+• Bajas: Cagliari: 3 fuera, 3 duda (Roberto Gagliardini, Mattia Felici, Kingstone Mutandwa); Milan: 5 fuera, 4 duda (Ruben Loftus-Cheek, Samuel Chukwueze, Alexis Saelemaekers)  
+• Favorito de las casas: Milan @ 1.73  
+📐 **Estadísticas esperadas**  
+Córners 4.1 - 4.9: total +9.5 40% · Cagliari +5.5 25% · Milan +4.5 50%  
+Tarjetas 1.8 - 1.8: total +3.5 47% · Cagliari +1.5 53% · Milan +2.5 26%  
+Faltas 12.8 - 11.8: total +22.5 64% · Cagliari +11.5 61% · Milan +11.5 52%  
+Tiros a puerta 3.5 - 5.1: total +9.5 36% · Cagliari +5.5 15% · Milan +4.5 56%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 tarjetas de Milan → prob. 49%, cuota justa 2.02 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 tarjetas de Milan + Más de 22.5 faltas → prob. 30%, cuota justa 3.32  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 49% · ventaja -27%  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari): cuota Unibet aprox. 1.28 (producto de piernas) · prob. 66% · ventaja -16%  
+
+## Cagliari vs Milan — 30/11 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 6.5 córners de Cagliari** @ **1.06** (Unibet) · prob 85% vs casas 86% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.96 - 1.58)  
+1 19% · X 27% · 2 54%  
+1X 46% · X2 81% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 50%  
+Marcadores: 1-1 13% · 0-1 12% · 0-2 10% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Cagliari ❌❌❌✅❌ | Milan ✅❌✅✅✅  
+• H2H: 38 desde 2005: 2V-8E-28D · 2.9 goles/partido · +2.5 en 55%  
+• Bajas: Cagliari: 3 fuera, 3 duda (Roberto Gagliardini, Mattia Felici, Kingstone Mutandwa); Milan: 5 fuera, 4 duda (Ruben Loftus-Cheek, Samuel Chukwueze, Alexis Saelemaekers)  
+• Favorito de las casas: Milan @ 1.73  
+📐 **Estadísticas esperadas**  
+Córners 4.1 - 4.9: total +9.5 40% · Cagliari +5.5 25% · Milan +4.5 50%  
+Tarjetas 1.8 - 1.8: total +3.5 47% · Cagliari +1.5 53% · Milan +2.5 26%  
+Faltas 12.8 - 11.8: total +22.5 64% · Cagliari +11.5 61% · Milan +11.5 52%  
+Tiros a puerta 3.5 - 5.1: total +9.5 36% · Cagliari +5.5 15% · Milan +4.5 56%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 tarjetas de Milan → prob. 49%, cuota justa 2.02 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 tarjetas de Milan + Más de 22.5 faltas → prob. 30%, cuota justa 3.32  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 49% · ventaja -27%  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari): cuota Unibet aprox. 1.28 (producto de piernas) · prob. 66% · ventaja -16%  
+
+## Cagliari vs Milan — 30/11 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Más de 2.5 córners de Milan** @ **1.09** (Unibet) · prob 82% vs casas 84% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.96 - 1.58)  
+1 19% · X 27% · 2 54%  
+1X 46% · X2 81% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 50%  
+Marcadores: 1-1 13% · 0-1 12% · 0-2 10% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Cagliari ❌❌❌✅❌ | Milan ✅❌✅✅✅  
+• H2H: 38 desde 2005: 2V-8E-28D · 2.9 goles/partido · +2.5 en 55%  
+• Bajas: Cagliari: 3 fuera, 3 duda (Roberto Gagliardini, Mattia Felici, Kingstone Mutandwa); Milan: 5 fuera, 4 duda (Ruben Loftus-Cheek, Samuel Chukwueze, Alexis Saelemaekers)  
+• Favorito de las casas: Milan @ 1.73  
+📐 **Estadísticas esperadas**  
+Córners 4.1 - 4.9: total +9.5 40% · Cagliari +5.5 25% · Milan +4.5 50%  
+Tarjetas 1.8 - 1.8: total +3.5 47% · Cagliari +1.5 53% · Milan +2.5 26%  
+Faltas 12.8 - 11.8: total +22.5 64% · Cagliari +11.5 61% · Milan +11.5 52%  
+Tiros a puerta 3.5 - 5.1: total +9.5 36% · Cagliari +5.5 15% · Milan +4.5 56%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 tarjetas de Milan → prob. 49%, cuota justa 2.02 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 tarjetas de Milan + Más de 22.5 faltas → prob. 30%, cuota justa 3.32  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 49% · ventaja -27%  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari): cuota Unibet aprox. 1.28 (producto de piernas) · prob. 66% · ventaja -16%  
+
+## Cagliari vs Milan — 30/11 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 3.5 córners de Milan** @ **3.45** (Unibet) · prob 30% vs casas 27% · ventaja +5%
+
+- ❌ Valor: ventaja +5% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.96 - 1.58)  
+1 19% · X 27% · 2 54%  
+1X 46% · X2 81% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 50%  
+Marcadores: 1-1 13% · 0-1 12% · 0-2 10% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Cagliari ❌❌❌✅❌ | Milan ✅❌✅✅✅  
+• H2H: 38 desde 2005: 2V-8E-28D · 2.9 goles/partido · +2.5 en 55%  
+• Bajas: Cagliari: 3 fuera, 3 duda (Roberto Gagliardini, Mattia Felici, Kingstone Mutandwa); Milan: 5 fuera, 4 duda (Ruben Loftus-Cheek, Samuel Chukwueze, Alexis Saelemaekers)  
+• Favorito de las casas: Milan @ 1.73  
+📐 **Estadísticas esperadas**  
+Córners 4.1 - 4.9: total +9.5 40% · Cagliari +5.5 25% · Milan +4.5 50%  
+Tarjetas 1.8 - 1.8: total +3.5 47% · Cagliari +1.5 53% · Milan +2.5 26%  
+Faltas 12.8 - 11.8: total +22.5 64% · Cagliari +11.5 61% · Milan +11.5 52%  
+Tiros a puerta 3.5 - 5.1: total +9.5 36% · Cagliari +5.5 15% · Milan +4.5 56%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 tarjetas de Milan → prob. 49%, cuota justa 2.02 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 tarjetas de Milan + Más de 22.5 faltas → prob. 30%, cuota justa 3.32  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 49% · ventaja -27%  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari): cuota Unibet aprox. 1.28 (producto de piernas) · prob. 66% · ventaja -16%  
+
+## Cagliari vs Milan — 30/11 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Más de 5.5 córners** @ **1.08** (Unibet) · prob 85% vs casas 84% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.96 - 1.58)  
+1 19% · X 27% · 2 54%  
+1X 46% · X2 81% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 50%  
+Marcadores: 1-1 13% · 0-1 12% · 0-2 10% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Cagliari ❌❌❌✅❌ | Milan ✅❌✅✅✅  
+• H2H: 38 desde 2005: 2V-8E-28D · 2.9 goles/partido · +2.5 en 55%  
+• Bajas: Cagliari: 3 fuera, 3 duda (Roberto Gagliardini, Mattia Felici, Kingstone Mutandwa); Milan: 5 fuera, 4 duda (Ruben Loftus-Cheek, Samuel Chukwueze, Alexis Saelemaekers)  
+• Favorito de las casas: Milan @ 1.73  
+📐 **Estadísticas esperadas**  
+Córners 4.1 - 4.9: total +9.5 40% · Cagliari +5.5 25% · Milan +4.5 50%  
+Tarjetas 1.8 - 1.8: total +3.5 47% · Cagliari +1.5 53% · Milan +2.5 26%  
+Faltas 12.8 - 11.8: total +22.5 64% · Cagliari +11.5 61% · Milan +11.5 52%  
+Tiros a puerta 3.5 - 5.1: total +9.5 36% · Cagliari +5.5 15% · Milan +4.5 56%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 tarjetas de Milan → prob. 49%, cuota justa 2.02 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 tarjetas de Milan + Más de 22.5 faltas → prob. 30%, cuota justa 3.32  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 49% · ventaja -27%  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari): cuota Unibet aprox. 1.28 (producto de piernas) · prob. 66% · ventaja -16%  
+
+## Cagliari vs Milan — 30/11 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 9.5 córners** @ **1.66** (Unibet) · prob 58% vs casas 56% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.96 - 1.58)  
+1 19% · X 27% · 2 54%  
+1X 46% · X2 81% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 50%  
+Marcadores: 1-1 13% · 0-1 12% · 0-2 10% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Cagliari ❌❌❌✅❌ | Milan ✅❌✅✅✅  
+• H2H: 38 desde 2005: 2V-8E-28D · 2.9 goles/partido · +2.5 en 55%  
+• Bajas: Cagliari: 3 fuera, 3 duda (Roberto Gagliardini, Mattia Felici, Kingstone Mutandwa); Milan: 5 fuera, 4 duda (Ruben Loftus-Cheek, Samuel Chukwueze, Alexis Saelemaekers)  
+• Favorito de las casas: Milan @ 1.73  
+📐 **Estadísticas esperadas**  
+Córners 4.1 - 4.9: total +9.5 40% · Cagliari +5.5 25% · Milan +4.5 50%  
+Tarjetas 1.8 - 1.8: total +3.5 47% · Cagliari +1.5 53% · Milan +2.5 26%  
+Faltas 12.8 - 11.8: total +22.5 64% · Cagliari +11.5 61% · Milan +11.5 52%  
+Tiros a puerta 3.5 - 5.1: total +9.5 36% · Cagliari +5.5 15% · Milan +4.5 56%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 tarjetas de Milan → prob. 49%, cuota justa 2.02 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 tarjetas de Milan + Más de 22.5 faltas → prob. 30%, cuota justa 3.32  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 49% · ventaja -27%  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari): cuota Unibet aprox. 1.28 (producto de piernas) · prob. 66% · ventaja -16%  
 
 ## Espanol vs Getafe — 30/11 · 21:00
 
