@@ -35151,3 +35151,5 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 194054,134416,100-thieves-vs-nemiga-29-11-2026,2026-11-29T06:00:00.000+00:00,s,1,6268,PGL Major Singapore 2026 Stage 2,464,655,100 Thieves,Nemiga,1,de_nuke,655,13.0,11.0
 194055,134417,the-mongolz-vs-flyquest-29-11-2026,2026-11-29T07:10:00.000+00:00,s,1,6268,PGL Major Singapore 2026 Stage 2,736,10398,The MongolZ,FlyQuest,1,de_inferno,736,13.0,8.0
 194056,134418,natus-vincere-vs-liquid-29-11-2026,2026-11-29T07:15:00.000+00:00,s,1,6268,PGL Major Singapore 2026 Stage 2,787,790,Natus Vincere,Liquid,1,de_mirage,787,13.0,2.0
+194058,134419,eternal-fire-vs-lynn-vision-29-11-2026,2026-11-29T08:20:00.000+00:00,s,3,6268,PGL Major Singapore 2026 Stage 2,1527,476,Eternal Fire,Lynn Vision,2,de_dust2,1527,13.0,2.0
+194059,134419,eternal-fire-vs-lynn-vision-29-11-2026,2026-11-29T08:20:00.000+00:00,s,3,6268,PGL Major Singapore 2026 Stage 2,1527,476,Eternal Fire,Lynn Vision,1,de_ancient,1527,13.0,3.0
