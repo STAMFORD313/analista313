@@ -85974,10 +85974,10 @@ id,tournament_id,club1,club2,ht1,ht2
 2405844,263577,Argentina,Brazil,,
 2405845,263577,Colombia,Argentina,,
 2405846,263577,Ecuador,Uruguay,,
-2404967,263547,Porto,Fenerbahce,3,2
-2404968,263547,Roma,Aston Villa,1,0
-2404969,263547,Aston Villa,Porto,3,1
-2404970,263547,Fenerbahce,Salzburg,2,0
+2404967,263547,Porto,Fenerbahce,3.0,2.0
+2404968,263547,Roma,Aston Villa,1.0,0.0
+2404969,263547,Aston Villa,Porto,3.0,1.0
+2404970,263547,Fenerbahce,Salzburg,2.0,0.0
 2404971,263547,Salzburg,Aston Villa,,
 2404972,263547,Porto,Roma,,
 2404973,263547,Roma,Salzburg,,

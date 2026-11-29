@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 29/11/2026 19:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 20:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Los Angeles Chargers vs New England Patriots — 29/11 · 22:05
 

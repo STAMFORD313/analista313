@@ -1,80 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/11/2026 19:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 20:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Jokadinho vs maggett0 — 29/11 · 20:04
+## Djape vs mixes — 29/11 · 20:46
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Jokadinho** @ **2.43** (Unibet) · prob 48% vs casas 36% · ventaja +16%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana mixes** @ **3.45** (Unibet) · prob 37% vs casas 26% · ventaja +27%
 
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +27% (mín. 15% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 85.913 partidos)  
-Goles esperados: Jokadinho 3.36 · maggett0 3.07  
-Ganador: Jokadinho 48% · empate 18% · maggett0 34%  
-Total: más de 6.5 goles 46% · menos 54%  
-Hándicap Jokadinho: −1.5 31% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 85.939 partidos)  
+Goles esperados: Djape 3.32 · mixes 3.06  
+Ganador: Djape 45% · empate 18% · mixes 37%  
+Total: más de 6.5 goles 45% · menos 55%  
+Hándicap Djape: −1.5 31% · −2.5 18%  
 🔎 **Claves**  
-• Forma: Jokadinho ❌✅❌❌❌ | maggett0 ❌❌✅❌❌  
-• Partidos: Jokadinho 1163 | maggett0 1230  
-• Liga: Europa League  
-• Unibet: 1 2.43 · X 4.25 · 2 2.00 (sin margen 36%/21%/44%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.43 (+16%) · Paf España 2.43 (+16%)  
-
-## Mbaba vs Djape — 29/11 · 20:10
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Mbaba** @ **1.83** (Unibet) · prob 59% vs casas 48% · ventaja +8%
-
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 85.915 partidos)  
-Goles esperados: Mbaba 3.83 · Djape 3.14  
-Ganador: Mbaba 59% · empate 16% · Djape 25%  
-Total: más de 6.5 goles 55% · menos 45%  
-Hándicap Mbaba: −1.5 37% · −2.5 24%  
-🔎 **Claves**  
-• Forma: Mbaba ➖✅✅❌✅ | Djape ➖❌❌❌❌  
-• Partidos: Mbaba 208 | Djape 440  
+• Forma: Djape ❌❌❌❌❌ | mixes ❌❌✅❌❌  
+• Partidos: Djape 441 | mixes 416  
 • Liga: Premier League  
-• Unibet: 1 1.83 · X 4.20 · 2 2.75 (sin margen 48%/21%/32%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.83 (+8%) · Paf España 1.83 (+8%)  
+• Unibet: 1 1.56 · X 4.90 · 2 3.45 (sin margen 56%/18%/26%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.45 (+27%) · Paf España 3.45 (+27%)  
 
-## Maslja vs Jokadinho — 29/11 · 20:16
+## Dicca vs pikalicaaa — 29/11 · 20:55
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Jokadinho** @ **2.55** (Unibet) · prob 44% vs casas 34% · ventaja +13%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Dicca** @ **2.08** (Unibet) · prob 54% vs casas 42% · ventaja +13%
 
 - ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 85.915 partidos)  
-Goles esperados: Maslja 3.20 · Jokadinho 3.28  
-Ganador: Maslja 37% · empate 18% · Jokadinho 44%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap Jokadinho: −1.5 28% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 85.939 partidos)  
+Goles esperados: Dicca 3.50 · pikalicaaa 2.68  
+Ganador: Dicca 54% · empate 18% · pikalicaaa 28%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap Dicca: −1.5 39% · −2.5 24%  
 🔎 **Claves**  
-• Forma: Maslja ✅❌✅❌✅ | Jokadinho ❌✅❌❌❌  
-• Partidos: Maslja 1180 | Jokadinho 1163  
-• Liga: Europa League  
-• Unibet: 1 1.83 · X 4.90 · 2 2.55 (sin margen 48%/18%/34%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+13%) · Paf España 2.55 (+13%)  
+• Forma: Dicca ✅✅✅✅❌ | pikalicaaa ✅❌➖❌❌  
+• Partidos: Dicca 1051 | pikalicaaa 921  
+• Liga: Serie A  
+• Unibet: 1 2.08 · X 4.25 · 2 2.32 (sin margen 42%/21%/38%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.08 (+13%) · Paf España 2.08 (+13%)  
 
-## Djape vs Lunjo — 29/11 · 20:22
+## maggett0 vs Jokadinho — 29/11 · 21:04
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Lunjo** @ **2.55** (Unibet) · prob 42% vs casas 34% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Jokadinho** @ **2.25** (Unibet) · prob 48% vs casas 39% · ventaja +9%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 85.915 partidos)  
-Goles esperados: Djape 3.19 · Lunjo 3.00  
-Ganador: Djape 40% · empate 19% · Lunjo 42%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap Djape: −1.5 29% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 85.939 partidos)  
+Goles esperados: maggett0 3.11 · Jokadinho 3.44  
+Ganador: maggett0 34% · empate 18% · Jokadinho 48%  
+Total: más de 6.5 goles 48% · menos 52%  
+Hándicap Jokadinho: −1.5 32% · −2.5 19%  
 🔎 **Claves**  
-• Forma: Djape ➖❌❌❌❌ | Lunjo ➖✅✅❌✅  
-• Partidos: Djape 440 | Lunjo 416  
-• Liga: Premier League  
-• Unibet: 1 1.86 · X 4.60 · 2 2.55 (sin margen 47%/19%/34%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+6%) · Paf España 2.55 (+6%)  
+• Forma: maggett0 ✅❌❌✅❌ | Jokadinho ❌❌❌❌✅  
+• Partidos: maggett0 1232 | Jokadinho 1165  
+• Liga: Europa League  
+• Unibet: 1 2.16 · X 4.20 · 2 2.25 (sin margen 40%/21%/39%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.15 (+4%) · Paf España 2.15 (+4%)  
 
