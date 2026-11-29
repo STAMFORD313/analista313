@@ -1,42 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 05:36 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Mito vs V-Varen Nagasaki — 29/11 · 06:00
-
-👀 candidata · 🇯🇵 J1 League · **Empate** @ **3.30** (Bet365) · prob 28% vs casas 28% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.25 - 0.93)  
-1 46% · X 28% · 2 26%  
-1X 74% · X2 54% · 12 72%  
-+1.5 65% · +2.5 37% · +3.5 18% · Ambos marcan 44%  
-Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Mito ❌❌❌✅✅ | V-Varen Nagasaki ❌❌➖➖❌  
-• H2H: sin precedentes  
-• Bajas: Mito: sin bajas; V-Varen Nagasaki: sin bajas  
-• Favorito de las casas: V-Varen Nagasaki @ 2.50  
-
-## Yokohama F. Marinos vs FC Tokyo — 29/11 · 06:00
-
-👀 candidata · 🇯🇵 J1 League · **Gana FC Tokyo** @ **1.62** (Bet365) · prob 57% vs casas 57% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.40 - 1.31)  
-1 39% · X 28% · 2 34%  
-1X 66% · X2 61% · 12 72%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Yokohama F. Marinos ➖✅➖➖✅ | FC Tokyo ✅✅✅✅➖  
-• H2H: 28 desde 2012: 14V-4E-10D · 3.0 goles/partido · +2.5 en 57%  
-• Bajas: Yokohama F. Marinos: sin bajas; FC Tokyo: sin bajas  
-• Favorito de las casas: FC Tokyo @ 1.62  
+Actualizado 29/11/2026 06:08 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kawasaki Frontale vs Gamba Osaka — 29/11 · 07:00
 

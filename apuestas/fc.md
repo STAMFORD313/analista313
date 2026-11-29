@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/11/2026 05:36 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## hrk vs kirman — 29/11 · 05:50
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana kirman** @ **3.45** (Unibet) · prob 46% vs casas 26% · ventaja +60%
-
-- ❌ Valor: ventaja +60% (mín. 23% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 85.156 partidos)  
-Goles esperados: hrk 2.82 · kirman 3.15  
-Ganador: hrk 35% · empate 19% · kirman 46%  
-Total: más de 5.5 goles 55% · menos 45%  
-Hándicap kirman: −1.5 31% · −2.5 18%  
-🔎 **Claves**  
-• Forma: hrk ➖✅❌✅➖ | kirman ✅✅❌✅➖  
-• Partidos: hrk 1077 | kirman 921  
-• Liga: Serie A  
-• Unibet: 1 1.60 · X 4.50 · 2 3.45 (sin margen 55%/20%/25%) · ventaja +60%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.45 (+60%) · Paf España 3.45 (+60%)  
-
-## flamez vs zoyir — 29/11 · 06:00
-
-👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana zoyir** @ **2.12** (Unibet) · prob 57% vs casas 41% · ventaja +22%
-
-- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 85.156 partidos)  
-Goles esperados: flamez 3.28 · zoyir 4.24  
-Ganador: flamez 27% · empate 16% · zoyir 57%  
-Total: más de 7.5 goles 48% · menos 52%  
-Hándicap zoyir: −1.5 42% · −2.5 28%  
-🔎 **Claves**  
-• Forma: flamez ❌✅➖✅❌ | zoyir ✅✅✅➖❌  
-• Partidos: flamez 1018 | zoyir 776  
-• Liga: Premier League 2x6  
-• Unibet: 1 2.17 · X 4.70 · 2 2.12 (sin margen 40%/19%/41%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.12 (+22%) · Paf España 2.12 (+22%)  
+Actualizado 29/11/2026 06:08 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Nightxx vs reddevil — 29/11 · 06:11
 
@@ -58,4 +20,61 @@ Hándicap Nightxx: −1.5 67% · −2.5 52%
 • Liga: Club World Cup  
 • Unibet: 1 1.32 · X 5.75 · 2 4.50 (sin margen 66%/15%/19%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 1.32 (+8%) · Paf España 1.32 (+8%)  
+
+## hrk vs curuza — 29/11 · 06:14
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana curuza** @ **2.88** (Unibet) · prob 39% vs casas 30% · ventaja +13%
+
+- ✅ Valor: ventaja +13% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 85.177 partidos)  
+Goles esperados: hrk 3.25 · curuza 3.26  
+Ganador: hrk 42% · empate 18% · curuza 39%  
+Total: más de 6.5 goles 47% · menos 53%  
+Hándicap curuza: −1.5 27% · −2.5 16%  
+🔎 **Claves**  
+• Forma: hrk ❌✅➖✅✅ | curuza ❌❌➖✅✅  
+• Partidos: hrk 1079 | curuza 1078  
+• Liga: Serie A  
+• Unibet: 1 1.85 · X 3.90 · 2 2.88 (sin margen 47%/22%/30%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.88 (+13%) · Paf España 2.88 (+13%)  
+
+## Hyper vs Totti — 29/11 · 06:30
+
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Totti** @ **2.55** (Unibet) · prob 48% vs casas 34% · ventaja +23%
+
+- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 85.177 partidos)  
+Goles esperados: Hyper 3.58 · Totti 3.69  
+Ganador: Hyper 35% · empate 17% · Totti 48%  
+Total: más de 7.5 goles 44% · menos 56%  
+Hándicap Totti: −1.5 30% · −2.5 18%  
+🔎 **Claves**  
+• Forma: Hyper ❌✅❌❌✅ | Totti ✅✅✅✅✅  
+• Partidos: Hyper 799 | Totti 1263  
+• Liga: Bundesliga  
+• Unibet: 1 1.93 · X 4.10 · 2 2.55 (sin margen 45%/21%/34%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.55 (+23%) · Paf España 2.55 (+23%)  
+
+## w1nkos vs Ganger_29 — 29/11 · 06:30
+
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana w1nkos** @ **2.08** (Unibet) · prob 51% vs casas 42% · ventaja +5%
+
+- ❌ Valor: ventaja +5% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 85.177 partidos)  
+Goles esperados: w1nkos 3.85 · Ganger_29 3.16  
+Ganador: w1nkos 51% · empate 17% · Ganger_29 32%  
+Total: más de 7.5 goles 40% · menos 60%  
+Hándicap w1nkos: −1.5 37% · −2.5 24%  
+🔎 **Claves**  
+• Forma: w1nkos ✅✅✅❌✅ | Ganger_29 ➖❌❌❌✅  
+• Partidos: w1nkos 1464 | Ganger_29 1173  
+• Liga: Bundesliga  
+• Unibet: 1 2.08 · X 4.10 · 2 2.38 (sin margen 42%/21%/37%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.08 (+5%) · Paf España 2.08 (+5%)  
 
