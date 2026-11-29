@@ -1130,5 +1130,7 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-11-28,Real Madrid vs Alaves,valor,2,0.608,0,1,0.7798,1.49,-0.095,0,,Menos de 4.5 córners de Alaves + Menos de 2.5 tarjetas de Real Madrid,10
 2026-11-28,Guimaraes vs Estrela,corta,3,0.3071,0,2,0.6687,,,0,,Menos de 4.5 córners de Estrela + Menos de 13.5 faltas de Estrela + Menos de 3.5 tiros a puerta de Estrela,101
 2026-11-28,Guimaraes vs Estrela,larga,4,0.2035,0,2,0.6528,,,0,,Menos de 4.5 córners de Estrela + Menos de 13.5 faltas de Estrela + Menos de 3.5 tiros a puerta de Estrela + Menos de 5.5 tarjetas,1010
-2026-11-29,Indianapolis Colts vs New York Giants,nfl,2,0.1505,0,1,0.3945,6.39,-0.039,0,,Gana Indianapolis Colts + Más de 41.5 puntos,01
-2026-11-29,Minnesota Vikings vs Atlanta Falcons,nfl,2,0.1427,0,0,0.3865,6.74,-0.038,0,,Gana Atlanta Falcons + Menos de 41.5 puntos,00
+2026-11-29,Indianapolis Colts vs New York Giants,nfl,2,0.1505,0,1,0.3945,6.39,-0.039,0,,Gana Indianapolis Colts + Más de 41.5 puntos,1
+2026-11-29,Minnesota Vikings vs Atlanta Falcons,nfl,2,0.1427,0,0,0.3865,6.74,-0.038,0,,Gana Atlanta Falcons + Menos de 41.5 puntos,0
+2026-11-29,Miami Dolphins vs New York Jets,nfl,2,0.1712,0,0,0.417,5.58,-0.044,0,,Gana Miami Dolphins + Más de 39.5 puntos,00
+2026-11-29,Houston Texans vs Baltimore Ravens,nfl,2,0.1394,0,0,0.385,6.92,-0.035,0,,Gana Baltimore Ravens + Menos de 47.5 puntos,00

@@ -1306,12 +1306,6 @@
   "wta|2026-12-01|Elsa Jacquemot|Liv Boulard",
   "wta|2026-12-01|Aliona Falei|Alice Soulie",
   "wta|2026-12-01|Rositsa Dencheva|Weronika Falkowska",
-  "cs2|134386",
-  "cs2|134387",
-  "cs2|134388",
-  "cs2|134389",
-  "fc|2397388",
-  "fc|2396380",
   "fc|2396457",
   "cs2|134742",
   "fc|2396463",
@@ -2311,7 +2305,14 @@
   "dota2|135122",
   "fc|2405000",
   "fc|2407784",
-  "fc|2404997"
+  "fc|2404997",
+  "cs2|135050",
+  "cs2|135051",
+  "cs2|135052",
+  "cs2|135053",
+  "fc|2407717",
+  "fc|2407719",
+  "fc|2407790"
  ],
  "signals": [
   {
@@ -3066,81 +3067,6 @@
    "result": true,
    "score": "1-3",
    "close_p": 0.5866,
-   "logged": true
-  },
-  {
-   "market": "over",
-   "line": 48.5,
-   "odds": 1.909,
-   "book": "DraftKings",
-   "p": 0.5,
-   "implied": 0.5,
-   "edge": -0.045,
-   "expected": 51.1,
-   "key": "nfl|2026-11-26|Dallas Cowboys|Philadelphia Eagles",
-   "match": "Dallas Cowboys vs Philadelphia Eagles",
-   "start": "2026-11-26T21:30Z",
-   "pick": "Más de 48.5 puntos",
-   "league": "🏈 NFL",
-   "sport": "🏈",
-   "context": "Dallas Cowboys vs Philadelphia Eagles (🏈 NFL). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 51.1 frente a línea 48.5. Forma Dallas Cowboys ✅❌✅❌✅, Philadelphia Eagles ❌❌❌❌✅. H2H 20 desde 2017: 11-9. Bajas: Dallas Cowboys: 7 fuera, 18 duda (Jake Ferguson, DaRon Bland, P.J. Locke); Philadelphia Eagles: 3 fuera, 22 duda (Smael Mondon Jr., Zack Baun, Dontayvion Wicks).",
-   "captured": "2026-11-24T00:09",
-   "version": "8256301",
-   "bajas": "Dallas Cowboys: 7 fuera, 18 duda (Jake Ferguson, DaRon Bland, P.J. Locke); Philadelphia Eagles: 3 fuera, 22 duda (Smael Mondon Jr., Zack Baun, Dontayvion Wicks)",
-   "considered": true,
-   "placed": false,
-   "result": true,
-   "score": "38-39",
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "sph",
-   "odds": 1.901,
-   "book": "DraftKings",
-   "p": 0.503,
-   "implied": 0.503,
-   "edge": -0.043,
-   "line": -8.5,
-   "key": "nfl|2026-11-26|Dallas Cowboys|Philadelphia Eagles",
-   "match": "Dallas Cowboys vs Philadelphia Eagles",
-   "start": "2026-11-26T21:30Z",
-   "pick": "Dallas Cowboys -8.5",
-   "league": "🏈 NFL",
-   "sport": "🏈",
-   "context": "Dallas Cowboys vs Philadelphia Eagles (🏈 NFL). Hándicap Dallas Cowboys -8.5: margen esperado desde el Elo (gana Dallas Cowboys 71%). Forma Dallas Cowboys ✅❌✅❌✅, Philadelphia Eagles ❌❌❌❌✅. H2H 20 desde 2017: 11-9. Bajas: Dallas Cowboys: 7 fuera, 18 duda (Jake Ferguson, DaRon Bland, P.J. Locke); Philadelphia Eagles: 3 fuera, 22 duda (Smael Mondon Jr., Zack Baun, Dontayvion Wicks).",
-   "captured": "2026-11-24T00:09",
-   "version": "8256301",
-   "bajas": "Dallas Cowboys: 7 fuera, 18 duda (Jake Ferguson, DaRon Bland, P.J. Locke); Philadelphia Eagles: 3 fuera, 22 duda (Smael Mondon Jr., Zack Baun, Dontayvion Wicks)",
-   "considered": true,
-   "placed": false,
-   "result": false,
-   "score": "38-39",
-   "close_p": 0.4954,
-   "logged": true
-  },
-  {
-   "market": "home",
-   "odds": 1.204,
-   "book": "DraftKings",
-   "p": 0.798,
-   "implied": 0.798,
-   "edge": -0.039,
-   "key": "nfl|2026-11-26|Dallas Cowboys|Philadelphia Eagles",
-   "match": "Dallas Cowboys vs Philadelphia Eagles",
-   "pick": "Dallas Cowboys",
-   "start": "2026-11-26T21:30Z",
-   "league": "🏈 NFL",
-   "sport": "🏈",
-   "context": "Dallas Cowboys vs Philadelphia Eagles (🏈 NFL, fútbol americano). Modelo Elo con 10 años de historial ajustado por bajas: Dallas Cowboys 71%, Philadelphia Eagles 29%. Cuotas DraftKings 1.204/4.76, hándicap DAL -8.5, total 48.5. Forma Dallas Cowboys ✅❌✅❌✅, Philadelphia Eagles ❌❌❌❌✅. H2H 20 desde 2017: 11-9. Bajas Dallas Cowboys: Jake Ferguson lesionado; DaRon Bland lesionado; James Mitchell duda; P.J. Locke lesionado; Jonathan Mingo lesionado; Jonathan Bullard duda; Tyler Booker lesionado; Brandon Aubrey duda; Ryan Flournoy duda; KaVontae Turpin duda; Javonte Williams duda; George Pickens duda; CeeDee Lamb duda; Dak Prescott duda; Dee Winters duda; Jaishawn Barham lesionado; Luke Schoonmaker duda; Jashaun Corbin duda; Jalen Thompson lesionado; Donovan Ezeiruaku duda; Shavon Revel Jr. duda; Juanyeh Thomas duda; Brevyn Spann-Ford duda; Israel Abanikanda duda; Derion Kendrick duda. Bajas Philadelphia Eagles: Will Shipley duda; Tanner McKee duda; Arnold Ebiketie duda; Dallas Goedert duda; Saquon Barkley duda; Ajani Cornelius duda; Jake Majors duda; Mac McWilliams duda; Smael Mondon Jr. lesionado; Jake Elliott duda; Makai Lemon duda; Joe Milton duda; DeVonta Smith duda; Jonathan Jones duda; Quinyon Mitchell duda; Cole Payton duda; Jalen Carter duda; Zack Baun lesionado; Dontayvion Wicks lesionado; Michael Carter II duda; Nolan Smith Jr. duda; Britain Covey duda; Jihaad Campbell duda; Jaydon Blue duda; Zach Ertz duda.",
-   "captured": "2026-11-24T00:09",
-   "version": "8256301",
-   "bajas": "Dallas Cowboys: 7 fuera, 18 duda (Jake Ferguson, DaRon Bland, P.J. Locke); Philadelphia Eagles: 3 fuera, 22 duda (Smael Mondon Jr., Zack Baun, Dontayvion Wicks)",
-   "considered": true,
-   "placed": false,
-   "result": false,
-   "score": "38-39",
-   "close_p": 0.7839,
    "logged": true
   },
   {
@@ -8969,78 +8895,6 @@
    "placed": false
   },
   {
-   "market": "over",
-   "line": 156.5,
-   "odds": 1.909,
-   "book": "DraftKings",
-   "p": 0.5,
-   "implied": 0.5,
-   "edge": -0.045,
-   "expected": 159.2,
-   "key": "cbb|2026-11-26|Utah State Aggies|USC Trojans",
-   "match": "Utah State Aggies vs USC Trojans",
-   "start": "2026-11-26T21:30Z",
-   "pick": "Más de 156.5 puntos",
-   "league": "🏀 NCAA Basketball",
-   "sport": "🏀",
-   "context": "Utah State Aggies vs USC Trojans (🏀 NCAA Basketball). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 159.2 frente a línea 156.5. Forma Utah State Aggies ✅✅✅✅✅, USC Trojans ✅✅✅✅✅. H2H sin precedentes. Bajas: Utah State Aggies: sin bajas; USC Trojans: sin bajas.",
-   "captured": "2026-11-26T21:30",
-   "version": "4eb7ba1",
-   "bajas": "Utah State Aggies: sin bajas; USC Trojans: sin bajas",
-   "considered": true,
-   "result": false,
-   "score": "78-74",
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "sph",
-   "odds": 1.909,
-   "book": "DraftKings",
-   "p": 0.5,
-   "implied": 0.5,
-   "edge": -0.045,
-   "line": 1.5,
-   "key": "cbb|2026-11-26|Utah State Aggies|USC Trojans",
-   "match": "Utah State Aggies vs USC Trojans",
-   "start": "2026-11-26T21:30Z",
-   "pick": "Utah State Aggies +1.5",
-   "league": "🏀 NCAA Basketball",
-   "sport": "🏀",
-   "context": "Utah State Aggies vs USC Trojans (🏀 NCAA Basketball). Hándicap Utah State Aggies +1.5: margen esperado desde el Elo (gana Utah State Aggies 81%). Forma Utah State Aggies ✅✅✅✅✅, USC Trojans ✅✅✅✅✅. H2H sin precedentes. Bajas: Utah State Aggies: sin bajas; USC Trojans: sin bajas.",
-   "captured": "2026-11-26T21:30",
-   "version": "4eb7ba1",
-   "bajas": "Utah State Aggies: sin bajas; USC Trojans: sin bajas",
-   "considered": true,
-   "result": true,
-   "score": "78-74",
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "home",
-   "odds": 2.02,
-   "book": "DraftKings",
-   "p": 0.474,
-   "implied": 0.474,
-   "edge": -0.043,
-   "key": "cbb|2026-11-26|Utah State Aggies|USC Trojans",
-   "match": "Utah State Aggies vs USC Trojans",
-   "pick": "Utah State Aggies",
-   "start": "2026-11-26T21:30Z",
-   "league": "🏀 NCAA Basketball",
-   "sport": "🏀",
-   "context": "Utah State Aggies vs USC Trojans (🏀 NCAA Basketball, baloncesto). Modelo Elo con 10 años de historial ajustado por bajas: Utah State Aggies 81%, USC Trojans 19%. Cuotas DraftKings 2.02/1.82, hándicap USC -1.5, total 156.5. Forma Utah State Aggies ✅✅✅✅✅, USC Trojans ✅✅✅✅✅. H2H sin precedentes. Bajas Utah State Aggies: ninguna. Bajas USC Trojans: ninguna.",
-   "captured": "2026-11-26T21:30",
-   "version": "4eb7ba1",
-   "bajas": "Utah State Aggies: sin bajas; USC Trojans: sin bajas",
-   "considered": true,
-   "result": true,
-   "score": "78-74",
-   "close_p": null,
-   "logged": true
-  },
-  {
    "market": "t1",
    "team_id": 24634,
    "pick": "ex-Sashi Academy",
@@ -9061,81 +8915,6 @@
    "considered": true,
    "placed": false,
    "score": "0-2",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "Piljar",
-   "odds": 1.71,
-   "book": "Unibet",
-   "implied": 0.514,
-   "edge": 0.13,
-   "sin_stake": true,
-   "p": 0.661,
-   "key": "fc|2400539",
-   "match": "Lufy vs Piljar",
-   "start": "2026-11-26T21:32:00+00:00",
-   "league": "🎮⚽ FC 27 · Champions League B 2x6",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Lufy vs Piljar (Champions League B 2x6): goles esperados 3.81-5.21, 1X2 21%/13%/66%. Sin cuotas de casa.",
-   "captured": "2026-11-26T21:30",
-   "version": "4eb7ba1",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "4-6",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "OG",
-   "odds": 4.35,
-   "book": "Unibet",
-   "implied": 0.202,
-   "edge": 0.117,
-   "sin_stake": true,
-   "p": 0.257,
-   "key": "fc|2399668",
-   "match": "Inquisitor vs OG",
-   "start": "2026-11-26T21:34:00+00:00",
-   "league": "🎮⚽ FC 27 · Portugal Primera",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Inquisitor vs OG (Portugal Primera): goles esperados 2.63-2.01, 1X2 53%/21%/26%. Sin cuotas de casa.",
-   "captured": "2026-11-26T21:30",
-   "version": "4eb7ba1",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "4-3",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "D",
-   "pick": "Empate",
-   "odds": 7.5,
-   "book": "Unibet",
-   "implied": 0.116,
-   "edge": 0.105,
-   "sin_stake": true,
-   "p": 0.147,
-   "key": "fc|2400369",
-   "match": "Nightxx vs kkikus",
-   "start": "2026-11-26T21:43:00+00:00",
-   "league": "🎮⚽ FC 27 · World Cup A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Nightxx vs kkikus (World Cup A): goles esperados 3.80-2.28, 1X2 70%/15%/16%. Sin cuotas de casa.",
-   "captured": "2026-11-26T21:30",
-   "version": "4eb7ba1",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "5-2",
    "result": false,
    "close_p": null,
    "logged": true
@@ -9703,7 +9482,11 @@
    "version": "10a67ac",
    "bajas": "Miami Dolphins: 2 fuera, 23 duda (Ronnie Harrison Jr., Malik Willis); New York Jets: 2 fuera, 23 duda (David Onyemata, T'Vondre Sweat)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "12-23",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -9724,7 +9507,11 @@
    "version": "10a67ac",
    "bajas": "Miami Dolphins: 2 fuera, 23 duda (Ronnie Harrison Jr., Malik Willis); New York Jets: 2 fuera, 23 duda (David Onyemata, T'Vondre Sweat)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "12-23",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -9744,7 +9531,11 @@
    "version": "10a67ac",
    "bajas": "Miami Dolphins: 2 fuera, 23 duda (Ronnie Harrison Jr., Malik Willis); New York Jets: 2 fuera, 23 duda (David Onyemata, T'Vondre Sweat)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "12-23",
+   "close_p": 0.28,
+   "logged": true
   },
   {
    "market": "over",
@@ -9916,7 +9707,11 @@
    "version": "10a67ac",
    "bajas": "Houston Texans: 0 fuera, 25 duda; Baltimore Ravens: 0 fuera, 25 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "26-23",
+   "close_p": 0.5046,
+   "logged": true
   },
   {
    "market": "sph",
@@ -9937,7 +9732,11 @@
    "version": "10a67ac",
    "bajas": "Houston Texans: 0 fuera, 25 duda; Baltimore Ravens: 0 fuera, 25 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "26-23",
+   "close_p": 0.485,
+   "logged": true
   },
   {
    "market": "home",
@@ -9957,7 +9756,11 @@
    "version": "10a67ac",
    "bajas": "Houston Texans: 0 fuera, 25 duda; Baltimore Ravens: 0 fuera, 25 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "26-23",
+   "close_p": 0.7149,
+   "logged": true
   },
   {
    "market": "over",
@@ -13054,19 +12857,6 @@
    "start": "2026-11-29T21:30:00+00:00",
    "league": "🇧🇷 Brasileirão",
    "sport": "⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (goles esperados 1.48 - 0.92)",
-    "1 47% · X 28% · 2 26%",
-    "1X 74% · X2 53% · 12 72%",
-    "+1.5 70% · +2.5 43% · +3.5 22% · Ambos marcan 47%",
-    "Marcadores: 1-1 13% · 1-0 13% · 2-0 10% · 0-0 10%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Corinthians ❌✅➖✅➖ | Gremio ✅✅❌➖✅",
-    "• H2H: 27 desde 2012: 9V-11E-7D · 1.9 goles/partido · +2.5 en 30%",
-    "• Bajas: Corinthians: 0 fuera, 1 duda; Gremio: 0 fuera, 1 duda",
-    "• Favorito de las casas: Corinthians @ 1.61"
-   ],
    "context": "Corinthians vs Gremio (🇧🇷 Brasileirão). Modelo Poisson con historial desde 2005 y bajas: 1 47% X 28% 2 26%, +2.5 43%, ambos marcan 47%. Forma Corinthians ❌✅➖✅➖, Gremio ✅✅❌➖✅ (✅ victoria ➖ empate ❌ derrota). H2H 27 desde 2012: 9V-11E-7D · 1.9 goles/partido · +2.5 en 30%. Bajas Corinthians: Zakaria Labyad M duda 11 PJ. Bajas Gremio: Juan Ignacio Nardoni M duda 18 PJ.",
    "captured": "2026-11-27T09:53",
    "version": "f152037",
@@ -13087,19 +12877,6 @@
    "start": "2026-11-29T21:30:00+00:00",
    "league": "🇧🇷 Brasileirão",
    "sport": "⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (goles esperados 1.52 - 0.98)",
-    "1 42% · X 28% · 2 30%",
-    "1X 70% · X2 58% · 12 72%",
-    "+1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 50%",
-    "Marcadores: 1-1 13% · 1-0 12% · 2-0 9% · 2-1 9%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Internacional ✅❌✅❌❌ | Bragantino ❌✅✅❌✅",
-    "• H2H: 13 desde 2020: 7V-4E-2D · 2.5 goles/partido · +2.5 en 46%",
-    "• Bajas: Internacional: 0 fuera, 2 duda; Bragantino: 0 fuera, 2 duda",
-    "• Favorito de las casas: Internacional @ 1.90"
-   ],
    "context": "Internacional vs Bragantino (🇧🇷 Brasileirão). Modelo Poisson con historial desde 2005 y bajas: 1 42% X 28% 2 30%, +2.5 46%, ambos marcan 50%. Forma Internacional ✅❌✅❌❌, Bragantino ❌✅✅❌✅ (✅ victoria ➖ empate ❌ derrota). H2H 13 desde 2020: 7V-4E-2D · 2.5 goles/partido · +2.5 en 46%. Bajas Internacional: Alexandro Bernabei D duda 30 PJ; Sergio Rochet G duda 12 PJ. Bajas Bragantino: Rodriguinho M duda 16 PJ; Nathan Mendes D duda 13 PJ.",
    "captured": "2026-11-27T09:53",
    "version": "f152037",
@@ -13120,19 +12897,6 @@
    "start": "2026-11-29T21:30:00+00:00",
    "league": "🇧🇷 Brasileirão",
    "sport": "⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (goles esperados 1.60 - 1.12)",
-    "1 44% · X 27% · 2 28%",
-    "1X 72% · X2 56% · 12 73%",
-    "+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 54%",
-    "Marcadores: 1-1 12% · 1-0 10% · 2-1 9% · 2-0 8%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Mirassol ➖❌✅➖❌ | Athletico-PR ➖❌❌❌✅",
-    "• H2H: 1 desde 2026: 0V-0E-1D · 1.0 goles/partido · +2.5 en 0%",
-    "• Bajas: Mirassol: sin bajas; Athletico-PR: sin bajas",
-    "• Favorito de las casas: Mirassol @ 2.00"
-   ],
    "context": "Mirassol vs Athletico-PR (🇧🇷 Brasileirão). Modelo Poisson con historial desde 2005 y bajas: 1 44% X 27% 2 28%, +2.5 51%, ambos marcan 54%. Forma Mirassol ➖❌✅➖❌, Athletico-PR ➖❌❌❌✅ (✅ victoria ➖ empate ❌ derrota). H2H 1 desde 2026: 0V-0E-1D · 1.0 goles/partido · +2.5 en 0%. Bajas Mirassol: ninguna. Bajas Athletico-PR: ninguna.",
    "captured": "2026-11-27T09:53",
    "version": "f152037",
@@ -41145,7 +40909,11 @@
    "version": "9cfd1a4",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "close_p": 0.5858,
+   "logged": true
   },
   {
    "key": "vp|2026-11-29|Al Hidd|Al-Khaldiya",
@@ -41875,7 +41643,11 @@
    "version": "f54a2ba",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "0-1",
+   "close_p": 0.5203,
+   "logged": true
   },
   {
    "key": "vp|2026-11-29|FC Copenhagen|Midtjylland",
@@ -42596,7 +42368,11 @@
    "version": "dbc858a",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "3-2",
+   "close_p": 0.4743,
+   "logged": true
   },
   {
    "market": "H",
@@ -43277,10 +43053,6 @@
    "league": "💎 Valor vs Pinnacle · Brazil - Serie A",
    "sport": "⚽💎⚽",
    "sin_stake": true,
-   "info": [
-    "💎 <b>Valor contra Pinnacle (goles)</b>: Smarkets paga 2.06 y el justo de Pinnacle es 1.96 (+5.2%)",
-    "Candidata sin dinero hasta demostrar su CLV."
-   ],
    "context": "Corinthians vs Gremio: más de 2.5 goles, valor contra Pinnacle.",
    "captured": "2026-11-29T15:25",
    "version": "1fd6751",
@@ -43355,7 +43127,11 @@
    "version": "052ac6d",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-1",
+   "close_p": 0.5498,
+   "logged": true
   },
   {
    "market": "A",
@@ -46211,7 +45987,11 @@
    "version": "62308c4",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-5",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -46227,23 +46007,79 @@
    "start": "2026-11-29T21:52:00+00:00",
    "league": "🎮⚽ FC 27 · LaLiga",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 86.047 partidos)",
-    "Goles esperados: marto1505 2.67 · Noltzer 3.49",
-    "Ganador: marto1505 28% · empate 18% · Noltzer 54%",
-    "Total: más de 6.5 goles 42% · menos 58%",
-    "Hándicap Noltzer: −1.5 39% · −2.5 24%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: marto1505 ❌✅➖❌❌ | Noltzer ➖✅➖❌✅",
-    "• Partidos: marto1505 191 | Noltzer 289",
-    "• Liga: LaLiga",
-    "• Unibet: 1 2.25 · X 5.40 · 2 1.96 (sin margen 39%/16%/45%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.96 (+6%) · Paf España 1.96 (+6%)"
-   ],
    "context": "EA FC Esoccer Battle marto1505 vs Noltzer (LaLiga): goles esperados 2.67-3.49, 1X2 28%/18%/54%. Sin cuotas de casa.",
    "captured": "2026-11-29T21:25",
    "version": "833d5f7",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "kkikus",
+   "odds": 2.05,
+   "book": "Unibet",
+   "implied": 0.425,
+   "edge": 0.158,
+   "sin_stake": true,
+   "p": 0.565,
+   "key": "fc|2407717",
+   "match": "reddevil vs kkikus",
+   "start": "2026-11-29T21:55:00+00:00",
+   "league": "🎮⚽ FC 27 · World Cup A",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 86.071 partidos)",
+    "Goles esperados: reddevil 2.50 · kkikus 3.42",
+    "Ganador: reddevil 26% · empate 18% · kkikus 56%",
+    "Total: más de 5.5 goles 54% · menos 46%",
+    "Hándicap kkikus: −1.5 40% · −2.5 25%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: reddevil ➖❌➖✅❌ | kkikus ❌➖➖❌✅",
+    "• Partidos: reddevil 229 | kkikus 1326",
+    "• Liga: World Cup A",
+    "• Unibet: 1 2.32 · X 4.35 · 2 2.05 (sin margen 38%/20%/42%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.05 (+16%) · Paf España 2.05 (+16%)"
+   ],
+   "context": "EA FC Esoccer Battle reddevil vs kkikus (World Cup A): goles esperados 2.50-3.42, 1X2 26%/18%/56%. Sin cuotas de casa.",
+   "captured": "2026-11-29T21:53",
+   "version": "c802626",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "ssstasonn",
+   "odds": 2.85,
+   "book": "Unibet",
+   "implied": 0.307,
+   "edge": 0.116,
+   "sin_stake": true,
+   "p": 0.392,
+   "key": "fc|2407719",
+   "match": "ssstasonn vs reddevil",
+   "start": "2026-11-29T22:07:00+00:00",
+   "league": "🎮⚽ FC 27 · World Cup A",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 86.071 partidos)",
+    "Goles esperados: ssstasonn 3.09 · reddevil 3.20",
+    "Ganador: ssstasonn 39% · empate 19% · reddevil 42%",
+    "Total: más de 6.5 goles 44% · menos 56%",
+    "Hándicap reddevil: −1.5 28% · −2.5 17%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: ssstasonn ➖➖❌❌❌ | reddevil ➖❌➖✅❌",
+    "• Partidos: ssstasonn 1427 | reddevil 229",
+    "• Liga: World Cup A",
+    "• Unibet: 1 2.85 · X 5.10 · 2 1.68 (sin margen 31%/17%/52%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.85 (+12%) · Paf España 2.85 (+12%)"
+   ],
+   "context": "EA FC Esoccer Battle ssstasonn vs reddevil (World Cup A): goles esperados 3.09-3.20, 1X2 39%/19%/42%. Sin cuotas de casa.",
+   "captured": "2026-11-29T21:53",
+   "version": "c802626",
    "bajas": "",
    "considered": true,
    "placed": false
@@ -46711,78 +46547,6 @@
  "scoreboard_text": "📊 <b>MARCADOR DEL BOT</b>\n━━━━━━━━━━━━━━━\n🟩 Ganadas: <b>11</b> (37 %)\n🟥 Perdidas: <b>19</b> (63 %)\n⏳ En juego: 0\n\nÚltimas 30:\n🟥🟥🟥🟩🟥🟩🟥🟥🟥🟥🟥🟥🟥🟥🟩🟥🟥🟩🟩🟩🟩🟩🟥🟥🟥🟥🟩🟩🟥🟩\n━━━━━━━━━━━━━━━\n💵 Beneficio -17.17 $ · ROI -30.9 %\n📐 CLV medio +2.5 % (cuota cogida vs cierre)\n💰 Banca: <b>82.83 €</b> (-17.17 € desde 100 €) · libre 82.83 €{\"inline_keyboard\": [[{\"text\": \"\\ud83d\\udcc8 Ver historial completo y fallos\", \"url\": \"https://github.com/STAMFORD313/analista313/blob/main/ESTADISTICAS.md\"}], [{\"text\": \"\\u26bd F\\u00fatbol\", \"callback_data\": \"dep:futbol\"}, {\"text\": \"\\ud83c\\udfc0 NBA\\u00b7NCAA\", \"callback_data\": \"dep:nba\"}, {\"text\": \"\\ud83c\\udfc8 NFL\\u00b7NCAA\", \"callback_data\": \"dep:nfl\"}], [{\"text\": \"\\ud83c\\udfc6 Champions\\u00b7Europa\", \"callback_data\": \"dep:europa\"}, {\"text\": \"\\ud83c\\udfd2 NHL\", \"callback_data\": \"dep:nhl\"}, {\"text\": \"\\u26be MLB\", \"callback_data\": \"dep:mlb\"}], [{\"text\": \"\\ud83e\\udd4a UFC\", \"callback_data\": \"dep:ufc\"}, {\"text\": \"\\ud83c\\udfbe Tenis\", \"callback_data\": \"dep:tenis\"}, {\"text\": \"\\ud83c\\udfae CS2\", \"callback_data\": \"dep:cs2\"}], [{\"text\": \"\\ud83d\\udc09 Dota 2\", \"callback_data\": \"dep:dota2\"}, {\"text\": \"\\ud83e\\uddd9 LoL\", \"callback_data\": \"dep:lol\"}, {\"text\": \"\\ud83d\\udd2b R6 Siege\", \"callback_data\": \"dep:r6\"}], [{\"text\": \"\\ud83d\\udcf1 MLBB\", \"callback_data\": \"dep:mlbb\"}, {\"text\": \"\\ud83c\\udfae\\u26bd FC 27\", \"callback_data\": \"dep:fc\"}]]}",
  "fc_sent": "2026-11-29T19:23:50.036713+00:00",
  "sgp": {
-  "nfl|2026-11-29|Miami Dolphins|New York Jets": {
-   "match": "Miami Dolphins vs New York Jets",
-   "start": "2026-11-29T18:00Z",
-   "combos": [
-    {
-     "kind": "nfl",
-     "p": 0.1712,
-     "odds": 5.58,
-     "edge": -0.044,
-     "legs": [
-      {
-       "var": "win_home",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.319,
-       "odds": 3.01,
-       "text": "Gana Miami Dolphins"
-      },
-      {
-       "var": "total_t",
-       "sign": 1,
-       "line": 39.5,
-       "p": 0.515,
-       "odds": 1.855,
-       "text": "Más de 39.5 puntos"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana Miami Dolphins + Más de 39.5 puntos → prob. 17%, cuota justa 5.84",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 5.58 (producto de piernas) · prob. 17% · ventaja -4%"
-   ]
-  },
-  "nfl|2026-11-29|Houston Texans|Baltimore Ravens": {
-   "match": "Houston Texans vs Baltimore Ravens",
-   "start": "2026-11-29T18:00Z",
-   "combos": [
-    {
-     "kind": "nfl",
-     "p": 0.1394,
-     "odds": 6.92,
-     "edge": -0.035,
-     "legs": [
-      {
-       "var": "win_away",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.262,
-       "odds": 3.67,
-       "text": "Gana Baltimore Ravens"
-      },
-      {
-       "var": "total_t",
-       "sign": -1,
-       "line": 47.5,
-       "p": 0.508,
-       "odds": 1.885,
-       "text": "Menos de 47.5 puntos"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana Baltimore Ravens + Menos de 47.5 puntos → prob. 14%, cuota justa 7.17",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 6.92 (producto de piernas) · prob. 14% · ventaja -4%"
-   ]
-  },
   "nfl|2026-11-29|Los Angeles Chargers|New England Patriots": {
    "match": "Los Angeles Chargers vs New England Patriots",
    "start": "2026-11-29T21:05Z",
@@ -56276,7 +56040,7 @@
   "P1|2026-11-30|Casa Pia|Sp Braga"
  ],
  "paper_sent": "2026-11-29T21:25:06.458556+00:00",
- "sgp_res_n": 1133,
+ "sgp_res_n": 1135,
  "nba_props_ok": [
   "nba|2026-11-05|Detroit Pistons|Philadelphia 76ers",
   "nba|2026-11-05|Washington Wizards|Atlanta Hawks",

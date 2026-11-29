@@ -1,60 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 22:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Corinthians vs Gremio — 29/11 · 22:30
-
-👀 candidata · 🇧🇷 Brasileirão · **Gana Corinthians** @ **1.61** (Bet365) · prob 59% vs casas 59% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.48 - 0.92)  
-1 47% · X 28% · 2 26%  
-1X 74% · X2 53% · 12 72%  
-+1.5 70% · +2.5 43% · +3.5 22% · Ambos marcan 47%  
-Marcadores: 1-1 13% · 1-0 13% · 2-0 10% · 0-0 10%  
-🔎 **Claves**  
-• Forma: Corinthians ❌✅➖✅➖ | Gremio ✅✅❌➖✅  
-• H2H: 27 desde 2012: 9V-11E-7D · 1.9 goles/partido · +2.5 en 30%  
-• Bajas: Corinthians: 0 fuera, 1 duda; Gremio: 0 fuera, 1 duda  
-• Favorito de las casas: Corinthians @ 1.61  
-
-## Internacional vs Bragantino — 29/11 · 22:30
-
-👀 candidata · 🇧🇷 Brasileirão · **Gana Bragantino** @ **3.90** (Bet365) · prob 26% vs casas 26% · ventaja +1%
-
-- ❌ Valor: ventaja +1% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.52 - 0.98)  
-1 42% · X 28% · 2 30%  
-1X 70% · X2 58% · 12 72%  
-+1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 50%  
-Marcadores: 1-1 13% · 1-0 12% · 2-0 9% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Internacional ✅❌✅❌❌ | Bragantino ❌✅✅❌✅  
-• H2H: 13 desde 2020: 7V-4E-2D · 2.5 goles/partido · +2.5 en 46%  
-• Bajas: Internacional: 0 fuera, 2 duda; Bragantino: 0 fuera, 2 duda  
-• Favorito de las casas: Internacional @ 1.90  
-
-## Mirassol vs Athletico-PR — 29/11 · 22:30
-
-👀 candidata · 🇧🇷 Brasileirão · **Gana Athletico-PR** @ **3.75** (Bet365) · prob 27% vs casas 27% · ventaja +1%
-
-- ❌ Valor: ventaja +1% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.60 - 1.12)  
-1 44% · X 27% · 2 28%  
-1X 72% · X2 56% · 12 73%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 54%  
-Marcadores: 1-1 12% · 1-0 10% · 2-1 9% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Mirassol ➖❌✅➖❌ | Athletico-PR ➖❌❌❌✅  
-• H2H: 1 desde 2026: 0V-0E-1D · 1.0 goles/partido · +2.5 en 0%  
-• Bajas: Mirassol: sin bajas; Athletico-PR: sin bajas  
-• Favorito de las casas: Mirassol @ 2.00  
+Actualizado 29/11/2026 22:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Atletico-MG vs Vasco — 29/11 · 23:30
 
