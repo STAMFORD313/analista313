@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 29/11/2026 03:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Fresno State Bulldogs vs Oregon State Beavers — 29/11 · 04:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 58.5 puntos** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **56.3** puntos · línea 58.5  
-Más 49% · Menos 51%  
-🔎 **Claves**  
-• Forma: Fresno State Bulldogs ❌✅❌❌✅ | Oregon State Beavers ✅❌❌❌✅  
-• H2H: 3 desde 2022: 2-1  
-• Bajas: Fresno State Bulldogs: sin bajas; Oregon State Beavers: sin bajas  
-
-## Fresno State Bulldogs vs Oregon State Beavers — 29/11 · 04:00
-
-👀 candidata · 🏈 NCAA Football · **Fresno State Bulldogs -3** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Fresno State Bulldogs cubre -3 con prob. 51% (casas 51%)  
-🔎 **Claves**  
-• Forma: Fresno State Bulldogs ❌✅❌❌✅ | Oregon State Beavers ✅❌❌❌✅  
-• H2H: 3 desde 2022: 2-1  
-• Bajas: Fresno State Bulldogs: sin bajas; Oregon State Beavers: sin bajas  
-
-## Fresno State Bulldogs vs Oregon State Beavers — 29/11 · 04:00
-
-👀 candidata · 🏈 NCAA Football · **Gana Fresno State Bulldogs** @ **1.65** (DraftKings) · prob 58% vs casas 58% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.657 partidos y bajas)  
-Gana Fresno State Bulldogs 68% · Gana Oregon State Beavers 32%  
-Casas: Fresno State Bulldogs 58% · Oregon State Beavers 42%  
-Hándicap FRES -3 · Total puntos 58.5  
-🔎 **Claves**  
-• Forma: Fresno State Bulldogs ❌✅❌❌✅ | Oregon State Beavers ✅❌❌❌✅  
-• H2H: 3 desde 2022: 2-1  
-• Bajas: Fresno State Bulldogs: sin bajas; Oregon State Beavers: sin bajas  
-• Favorito de las casas: Fresno State Bulldogs @ 1.65  
+Actualizado 29/11/2026 04:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Hawai'i Rainbow Warriors vs Sacramento State Hornets — 29/11 · 05:00
 

@@ -1,42 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 03:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Club America vs Monterrey — 29/11 · 04:10
-
-👀 candidata · 🇲🇽 Liga MX · **Gana Club America** @ **2.25** (Bet365) · prob 42% vs casas 42% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.68 - 1.07)  
-1 52% · X 25% · 2 23%  
-1X 77% · X2 48% · 12 75%  
-+1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 54%  
-Marcadores: 1-1 12% · 1-0 10% · 2-1 10% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Club America ➖➖➖❌➖ | Monterrey ➖❌✅✅➖  
-• H2H: 42 desde 2012: 18V-13E-11D · 2.5 goles/partido · +2.5 en 52%  
-• Bajas: Club America: 0 fuera, 1 duda; Monterrey: sin bajas  
-• Favorito de las casas: Club America @ 2.25  
-
-## Portland Timbers vs FC Dallas — 29/11 · 04:30
-
-👀 candidata · 🇺🇸 MLS · **Gana FC Dallas** @ **3.10** (Bet365) · prob 32% vs casas 32% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.86 - 1.56)  
-1 39% · X 27% · 2 35%  
-1X 65% · X2 61% · 12 73%  
-+1.5 86% · +2.5 66% · +3.5 45% · Ambos marcan 67%  
-Marcadores: 1-1 10% · 2-1 9% · 1-2 7% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Portland Timbers ✅✅✅✅❌ | FC Dallas ✅❌➖✅✅  
-• H2H: 37 desde 2012: 10V-14E-13D · 2.9 goles/partido · +2.5 en 57%  
-• Bajas: Portland Timbers: 0 fuera, 4 duda; FC Dallas: 2 fuera, 1 duda (Ramiro, Petar Musa)  
-• Favorito de las casas: Portland Timbers @ 2.05  
+Actualizado 29/11/2026 04:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Mito vs V-Varen Nagasaki — 29/11 · 06:00
 
