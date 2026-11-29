@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 23:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Atletico-MG vs Vasco — 29/11 · 23:30
-
-👀 candidata · 🇧🇷 Brasileirão · **Gana Atletico-MG** @ **2.65** (Bet365) · prob 36% vs casas 36% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.54 - 0.98)  
-1 49% · X 26% · 2 24%  
-1X 76% · X2 51% · 12 74%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 50%  
-Marcadores: 1-1 13% · 1-0 12% · 2-0 10% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Atletico-MG ❌❌❌➖➖ | Vasco ❌✅✅✅❌  
-• H2H: 21 desde 2012: 9V-4E-8D · 2.6 goles/partido · +2.5 en 52%  
-• Bajas: Atletico-MG: 0 fuera, 3 duda; Vasco: 0 fuera, 1 duda  
-• Favorito de las casas: Vasco @ 2.55  
+Actualizado 29/11/2026 23:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Boca Juniors vs Gimnasia L.P. — 30/11 · 00:30
 

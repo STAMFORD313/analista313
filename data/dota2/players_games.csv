@@ -21960,4 +21960,9 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 34268,134350,team-yandex-vs-1win-dota2-29-11-2026,2026-11-29T10:00:00.000+00:00,s,3,5081,BLAST Slam IX,20951,15038,Team Yandex,1w Team,2,,20951,46,48
 34334,135117,legends-gaming-vs-red-john-29-11-2026,2026-11-29T15:10:00.000+00:00,b,3,6306,Esports Pro Circuit Season 4,25890,25766,Legends Gaming,Red John,1,,25890,33,5
 34333,135117,legends-gaming-vs-red-john-29-11-2026,2026-11-29T15:10:00.000+00:00,b,3,6306,Esports Pro Circuit Season 4,25890,25766,Legends Gaming,Red John,2,,25890,30,14
+34274,134351,team-liquid-dota2-vs-team-yandex-29-11-2026,2026-11-29T15:20:00.000+00:00,s,5,5081,BLAST Slam IX,16721,20951,Team Liquid,Team Yandex,1,,16721,31,28
+34273,134351,team-liquid-dota2-vs-team-yandex-29-11-2026,2026-11-29T15:20:00.000+00:00,s,5,5081,BLAST Slam IX,16721,20951,Team Liquid,Team Yandex,2,,16721,28,20
+34272,134351,team-liquid-dota2-vs-team-yandex-29-11-2026,2026-11-29T15:20:00.000+00:00,s,5,5081,BLAST Slam IX,16721,20951,Team Liquid,Team Yandex,3,,20951,22,24
+34271,134351,team-liquid-dota2-vs-team-yandex-29-11-2026,2026-11-29T15:20:00.000+00:00,s,5,5081,BLAST Slam IX,16721,20951,Team Liquid,Team Yandex,4,,20951,25,35
+34270,134351,team-liquid-dota2-vs-team-yandex-29-11-2026,2026-11-29T15:20:00.000+00:00,s,5,5081,BLAST Slam IX,16721,20951,Team Liquid,Team Yandex,5,,16721,37,19
 34337,135118,hokori-vs-troll-division-29-11-2026,2026-11-29T18:15:00.000+00:00,b,3,6306,Esports Pro Circuit Season 4,15828,25891,Hokori,Troll Division,1,,15828,49,49

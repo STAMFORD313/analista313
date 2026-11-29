@@ -1,6 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 29/11/2026 23:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 23:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Drake Bulldogs vs North Texas Mean Green — 30/11 · 00:30
 
