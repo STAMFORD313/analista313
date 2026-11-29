@@ -4230,7 +4230,9 @@
     "away": "Jubilo Iwata",
     "txt": "Gana Jubilo Iwata",
     "odds": 2.02,
-    "p": 0.5405
+    "p": 0.5405,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "code": null,
@@ -4239,15 +4241,17 @@
     "away": "Oita Trinita",
     "txt": "Gana Sagan Tosu",
     "odds": 1.68,
-    "p": 0.6207
+    "p": 0.6207,
+    "ok": "nula",
+    "por": "sin datos del partido"
    }
   ],
   "odds": 6.21,
   "p": 0.199917507765,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "nula",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261125111926573690",
