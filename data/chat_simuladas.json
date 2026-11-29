@@ -4606,7 +4606,10 @@
     "away": "Monterrey",
     "txt": "Gana Club America",
     "odds": 2.23,
-    "p": 0.4752
+    "p": 0.4752,
+    "ok": false,
+    "por": "ganó Monterrey, acabó 0-2",
+    "clv": 0.002
    },
    {
     "code": null,
@@ -4630,9 +4633,9 @@
   "odds": 20.67,
   "p": 0.060033542351972446,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261128221746852229",
