@@ -1,238 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 20:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Rosario Central vs Barracas Central — 29/11 · 21:00
-
-👀 candidata · 🇦🇷 Liga Profesional · **Gana Rosario Central** @ **1.45** (Bet365) · prob 64% vs casas 64% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.27 - 0.73)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 60% · +2.5 32% · +3.5 14% · Ambos marcan 38%  
-Marcadores: 1-0 17% · 0-0 14% · 1-1 13% · 2-0 11%  
-🔎 **Claves**  
-• Forma: Rosario Central ✅✅✅✅✅ | Barracas Central ➖✅➖✅✅  
-• H2H: 8 desde 2022: 3V-2E-3D · 2.1 goles/partido · +2.5 en 38%  
-• Bajas: Rosario Central: sin bajas; Barracas Central: sin bajas  
-• Favorito de las casas: Rosario Central @ 1.45  
-
-## Sociedad vs Sevilla — 29/11 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Sevilla +0.25 (hándicap asiático)** @ **2.00** (mejor del mercado) · prob 48% vs casas 48% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.59 - 1.24)  
-1 45% · X 28% · 2 27%  
-1X 73% · X2 55% · 12 72%  
-+1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 57%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 9% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Sociedad ✅✅❌✅❌ | Sevilla ❌✅❌➖➖  
-• H2H: 36 desde 2005: 12V-7E-17D · 2.7 goles/partido · +2.5 en 56%  
-• Bajas: Sociedad: 1 fuera, 3 duda (Alvaro Odriozola); Sevilla: 1 fuera, 4 duda (Isaac Romero)  
-• Favorito de las casas: Sociedad @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 6.0 - 3.9: total +10.5 41% · Sociedad +5.5 52% · Sevilla +4.5 36%  
-Tarjetas 2.1 - 2.8: total +4.5 54% · Sociedad +2.5 36% · Sevilla +2.5 54%  
-Faltas 12.9 - 13.7: total +25.5 57% · Sociedad +12.5 52% · Sevilla +12.5 60%  
-Tiros a puerta 5.2 - 3.6: total +9.5 39% · Sociedad +5.5 41% · Sevilla +3.5 49%  
-🧩 Crear apuesta: Menos de 4.5 córners de Sevilla + Menos de 2.5 tarjetas de Sociedad + Menos de 9.5 tiros a puerta → prob. 25%, cuota justa 3.93 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Sevilla + Menos de 2.5 tarjetas de Sociedad + Menos de 9.5 tiros a puerta + Más de 12.5 faltas de Sevilla → prob. 16%, cuota justa 6.31  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 3.05 (producto de piernas) · prob. 25% · ventaja -22%  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Sevilla + Menos de 9.5 tiros a puerta): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 40% · ventaja -8%  
-
-## Almeria vs Sp Gijon — 29/11 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Sp Gijon +0.75 (hándicap asiático)** @ **1.95** (mejor del mercado) · prob 49% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.01 - 1.11)  
-1 57% · X 24% · 2 19%  
-1X 81% · X2 43% · 12 76%  
-+1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 58%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Almeria ➖➖✅✅✅ | Sp Gijon ❌✅❌➖❌  
-• H2H: 26 desde 2005: 11V-3E-12D · 2.3 goles/partido · +2.5 en 38%  
-• Bajas: Almeria: sin bajas; Sp Gijon: sin bajas  
-• Favorito de las casas: Almeria @ 1.68  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 3.7: total +9.5 47% · Almeria +5.5 50% · Sp Gijon +4.5 31%  
-Tarjetas 2.1 - 3.3: total +6.5 30% · Almeria +2.5 35% · Sp Gijon +3.5 42%  
-Faltas 12.0 - 12.1: total +26.5 31% · Almeria +13.5 32% · Sp Gijon +13.5 33%  
-Tiros a puerta 6.0 - 3.4: total +8.5 58% · Almeria +5.5 53% · Sp Gijon +4.5 27%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sp Gijon + Menos de 6.5 tarjetas + Menos de 26.5 faltas → prob. 38%, cuota justa 2.65 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sp Gijon + Menos de 6.5 tarjetas + Menos de 26.5 faltas + Menos de 4.5 córners de Sp Gijon + Más de 2.5 goles → prob. 15%, cuota justa 6.65  
-
-## Sociedad vs Sevilla — 29/11 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 1.5 córners de Sevilla** @ **1.10** (Unibet) · prob 85% vs casas 83% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.59 - 1.24)  
-1 45% · X 28% · 2 27%  
-1X 73% · X2 55% · 12 72%  
-+1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 57%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 9% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Sociedad ✅✅❌✅❌ | Sevilla ❌✅❌➖➖  
-• H2H: 36 desde 2005: 12V-7E-17D · 2.7 goles/partido · +2.5 en 56%  
-• Bajas: Sociedad: 1 fuera, 3 duda (Alvaro Odriozola); Sevilla: 1 fuera, 4 duda (Isaac Romero)  
-• Favorito de las casas: Sociedad @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 6.0 - 3.9: total +10.5 41% · Sociedad +5.5 52% · Sevilla +4.5 36%  
-Tarjetas 2.1 - 2.8: total +4.5 54% · Sociedad +2.5 36% · Sevilla +2.5 54%  
-Faltas 12.9 - 13.7: total +25.5 57% · Sociedad +12.5 52% · Sevilla +12.5 60%  
-Tiros a puerta 5.2 - 3.6: total +9.5 39% · Sociedad +5.5 41% · Sevilla +3.5 49%  
-🧩 Crear apuesta: Menos de 4.5 córners de Sevilla + Menos de 2.5 tarjetas de Sociedad + Menos de 9.5 tiros a puerta → prob. 25%, cuota justa 3.93 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Sevilla + Menos de 2.5 tarjetas de Sociedad + Menos de 9.5 tiros a puerta + Más de 12.5 faltas de Sevilla → prob. 16%, cuota justa 6.31  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 3.05 (producto de piernas) · prob. 25% · ventaja -22%  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Sevilla + Menos de 9.5 tiros a puerta): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 40% · ventaja -8%  
-
-## Sociedad vs Sevilla — 29/11 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 6.5 córners de Sevilla** @ **1.10** (Unibet) · prob 85% vs casas 83% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.59 - 1.24)  
-1 45% · X 28% · 2 27%  
-1X 73% · X2 55% · 12 72%  
-+1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 57%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 9% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Sociedad ✅✅❌✅❌ | Sevilla ❌✅❌➖➖  
-• H2H: 36 desde 2005: 12V-7E-17D · 2.7 goles/partido · +2.5 en 56%  
-• Bajas: Sociedad: 1 fuera, 3 duda (Alvaro Odriozola); Sevilla: 1 fuera, 4 duda (Isaac Romero)  
-• Favorito de las casas: Sociedad @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 6.0 - 3.9: total +10.5 41% · Sociedad +5.5 52% · Sevilla +4.5 36%  
-Tarjetas 2.1 - 2.8: total +4.5 54% · Sociedad +2.5 36% · Sevilla +2.5 54%  
-Faltas 12.9 - 13.7: total +25.5 57% · Sociedad +12.5 52% · Sevilla +12.5 60%  
-Tiros a puerta 5.2 - 3.6: total +9.5 39% · Sociedad +5.5 41% · Sevilla +3.5 49%  
-🧩 Crear apuesta: Menos de 4.5 córners de Sevilla + Menos de 2.5 tarjetas de Sociedad + Menos de 9.5 tiros a puerta → prob. 25%, cuota justa 3.93 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Sevilla + Menos de 2.5 tarjetas de Sociedad + Menos de 9.5 tiros a puerta + Más de 12.5 faltas de Sevilla → prob. 16%, cuota justa 6.31  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 3.05 (producto de piernas) · prob. 25% · ventaja -22%  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Sevilla + Menos de 9.5 tiros a puerta): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 40% · ventaja -8%  
-
-## Sociedad vs Sevilla — 29/11 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 4.5 córners de Sociedad** @ **1.50** (Unibet) · prob 64% vs casas 62% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.59 - 1.24)  
-1 45% · X 28% · 2 27%  
-1X 73% · X2 55% · 12 72%  
-+1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 57%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 9% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Sociedad ✅✅❌✅❌ | Sevilla ❌✅❌➖➖  
-• H2H: 36 desde 2005: 12V-7E-17D · 2.7 goles/partido · +2.5 en 56%  
-• Bajas: Sociedad: 1 fuera, 3 duda (Alvaro Odriozola); Sevilla: 1 fuera, 4 duda (Isaac Romero)  
-• Favorito de las casas: Sociedad @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 6.0 - 3.9: total +10.5 41% · Sociedad +5.5 52% · Sevilla +4.5 36%  
-Tarjetas 2.1 - 2.8: total +4.5 54% · Sociedad +2.5 36% · Sevilla +2.5 54%  
-Faltas 12.9 - 13.7: total +25.5 57% · Sociedad +12.5 52% · Sevilla +12.5 60%  
-Tiros a puerta 5.2 - 3.6: total +9.5 39% · Sociedad +5.5 41% · Sevilla +3.5 49%  
-🧩 Crear apuesta: Menos de 4.5 córners de Sevilla + Menos de 2.5 tarjetas de Sociedad + Menos de 9.5 tiros a puerta → prob. 25%, cuota justa 3.93 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Sevilla + Menos de 2.5 tarjetas de Sociedad + Menos de 9.5 tiros a puerta + Más de 12.5 faltas de Sevilla → prob. 16%, cuota justa 6.31  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 3.05 (producto de piernas) · prob. 25% · ventaja -22%  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Sevilla + Menos de 9.5 tiros a puerta): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 40% · ventaja -8%  
-
-## Sociedad vs Sevilla — 29/11 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 8.5 córners de Sociedad** @ **1.14** (Unibet) · prob 80% vs casas 80% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.59 - 1.24)  
-1 45% · X 28% · 2 27%  
-1X 73% · X2 55% · 12 72%  
-+1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 57%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 9% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Sociedad ✅✅❌✅❌ | Sevilla ❌✅❌➖➖  
-• H2H: 36 desde 2005: 12V-7E-17D · 2.7 goles/partido · +2.5 en 56%  
-• Bajas: Sociedad: 1 fuera, 3 duda (Alvaro Odriozola); Sevilla: 1 fuera, 4 duda (Isaac Romero)  
-• Favorito de las casas: Sociedad @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 6.0 - 3.9: total +10.5 41% · Sociedad +5.5 52% · Sevilla +4.5 36%  
-Tarjetas 2.1 - 2.8: total +4.5 54% · Sociedad +2.5 36% · Sevilla +2.5 54%  
-Faltas 12.9 - 13.7: total +25.5 57% · Sociedad +12.5 52% · Sevilla +12.5 60%  
-Tiros a puerta 5.2 - 3.6: total +9.5 39% · Sociedad +5.5 41% · Sevilla +3.5 49%  
-🧩 Crear apuesta: Menos de 4.5 córners de Sevilla + Menos de 2.5 tarjetas de Sociedad + Menos de 9.5 tiros a puerta → prob. 25%, cuota justa 3.93 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Sevilla + Menos de 2.5 tarjetas de Sociedad + Menos de 9.5 tiros a puerta + Más de 12.5 faltas de Sevilla → prob. 16%, cuota justa 6.31  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 3.05 (producto de piernas) · prob. 25% · ventaja -22%  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Sevilla + Menos de 9.5 tiros a puerta): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 40% · ventaja -8%  
-
-## Sociedad vs Sevilla — 29/11 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 6.5 córners** @ **1.16** (Unibet) · prob 82% vs casas 80% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.59 - 1.24)  
-1 45% · X 28% · 2 27%  
-1X 73% · X2 55% · 12 72%  
-+1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 57%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 9% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Sociedad ✅✅❌✅❌ | Sevilla ❌✅❌➖➖  
-• H2H: 36 desde 2005: 12V-7E-17D · 2.7 goles/partido · +2.5 en 56%  
-• Bajas: Sociedad: 1 fuera, 3 duda (Alvaro Odriozola); Sevilla: 1 fuera, 4 duda (Isaac Romero)  
-• Favorito de las casas: Sociedad @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 6.0 - 3.9: total +10.5 41% · Sociedad +5.5 52% · Sevilla +4.5 36%  
-Tarjetas 2.1 - 2.8: total +4.5 54% · Sociedad +2.5 36% · Sevilla +2.5 54%  
-Faltas 12.9 - 13.7: total +25.5 57% · Sociedad +12.5 52% · Sevilla +12.5 60%  
-Tiros a puerta 5.2 - 3.6: total +9.5 39% · Sociedad +5.5 41% · Sevilla +3.5 49%  
-🧩 Crear apuesta: Menos de 4.5 córners de Sevilla + Menos de 2.5 tarjetas de Sociedad + Menos de 9.5 tiros a puerta → prob. 25%, cuota justa 3.93 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Sevilla + Menos de 2.5 tarjetas de Sociedad + Menos de 9.5 tiros a puerta + Más de 12.5 faltas de Sevilla → prob. 16%, cuota justa 6.31  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 3.05 (producto de piernas) · prob. 25% · ventaja -22%  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Sevilla + Menos de 9.5 tiros a puerta): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 40% · ventaja -8%  
-
-## Sociedad vs Sevilla — 29/11 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 12.5 córners** @ **1.18** (Unibet) · prob 78% vs casas 78% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.59 - 1.24)  
-1 45% · X 28% · 2 27%  
-1X 73% · X2 55% · 12 72%  
-+1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 57%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 9% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Sociedad ✅✅❌✅❌ | Sevilla ❌✅❌➖➖  
-• H2H: 36 desde 2005: 12V-7E-17D · 2.7 goles/partido · +2.5 en 56%  
-• Bajas: Sociedad: 1 fuera, 3 duda (Alvaro Odriozola); Sevilla: 1 fuera, 4 duda (Isaac Romero)  
-• Favorito de las casas: Sociedad @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 6.0 - 3.9: total +10.5 41% · Sociedad +5.5 52% · Sevilla +4.5 36%  
-Tarjetas 2.1 - 2.8: total +4.5 54% · Sociedad +2.5 36% · Sevilla +2.5 54%  
-Faltas 12.9 - 13.7: total +25.5 57% · Sociedad +12.5 52% · Sevilla +12.5 60%  
-Tiros a puerta 5.2 - 3.6: total +9.5 39% · Sociedad +5.5 41% · Sevilla +3.5 49%  
-🧩 Crear apuesta: Menos de 4.5 córners de Sevilla + Menos de 2.5 tarjetas de Sociedad + Menos de 9.5 tiros a puerta → prob. 25%, cuota justa 3.93 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Sevilla + Menos de 2.5 tarjetas de Sociedad + Menos de 9.5 tiros a puerta + Más de 12.5 faltas de Sevilla → prob. 16%, cuota justa 6.31  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 3.05 (producto de piernas) · prob. 25% · ventaja -22%  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Sevilla + Menos de 9.5 tiros a puerta): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 40% · ventaja -8%  
+Actualizado 29/11/2026 21:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Porto vs Sp Lisbon — 29/11 · 21:30
 
@@ -1534,6 +1302,163 @@ Faltas 14.5 - 14.8: total +25.5 73% · Espanol +12.5 67% · Getafe +12.5 70%
 Tiros a puerta 4.5 - 3.0: total +9.5 24% · Espanol +5.5 31% · Getafe +3.5 36%  
 🧩 Crear apuesta: Menos de 9.5 tiros a puerta + Más de 25.5 faltas + Menos de 2.5 goles → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 9.5 tiros a puerta + Más de 25.5 faltas + Menos de 2.5 goles + Menos de 10.5 córners + Más de 4.5 tarjetas → prob. 22%, cuota justa 4.56  
+🎯 Simulada (con cuota: Menos de 9.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 2.04 (producto de piernas) · prob. 60% · ventaja +21% → 1 u en la banca de simulación  
+
+## Espanol vs Getafe — 30/11 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 7.5 córners de Getafe** @ **1.04** (Unibet) · prob 90% vs casas 88% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.09 - 0.79)  
+1 45% · X 31% · 2 24%  
+1X 76% · X2 55% · 12 69%  
++1.5 57% · +2.5 29% · +3.5 12% · Ambos marcan 37%  
+Marcadores: 1-0 16% · 0-0 16% · 1-1 14% · 0-1 11%  
+🔎 **Claves**  
+• Forma: Espanol ❌❌✅➖✅ | Getafe ➖❌✅❌❌  
+• H2H: 36 desde 2005: 15V-8E-13D · 2.1 goles/partido · +2.5 en 28%  
+• Bajas: Espanol: 3 fuera, 3 duda (Clemens Riedel, Pol Lozano, Kike Garcia); Getafe: 6 fuera, 2 duda (Martin Satriano, Djene, Djene)  
+• Favorito de las casas: Espanol @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.0: total +10.5 32% · Espanol +5.5 41% · Getafe +4.5 37%  
+Tarjetas 2.5 - 3.2: total +4.5 65% · Espanol +2.5 45% · Getafe +2.5 62%  
+Faltas 14.5 - 14.8: total +25.5 73% · Espanol +12.5 67% · Getafe +12.5 70%  
+Tiros a puerta 4.5 - 3.0: total +9.5 24% · Espanol +5.5 31% · Getafe +3.5 36%  
+🧩 Crear apuesta: Menos de 9.5 tiros a puerta + Más de 25.5 faltas + Menos de 2.5 goles → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 9.5 tiros a puerta + Más de 25.5 faltas + Menos de 2.5 goles + Menos de 10.5 córners + Más de 4.5 tarjetas → prob. 22%, cuota justa 4.56  
+🎯 Simulada (con cuota: Menos de 9.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 2.04 (producto de piernas) · prob. 60% · ventaja +21% → 1 u en la banca de simulación  
+
+## Espanol vs Getafe — 30/11 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 2.5 córners de Getafe** @ **1.33** (Unibet) · prob 70% vs casas 69% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.09 - 0.79)  
+1 45% · X 31% · 2 24%  
+1X 76% · X2 55% · 12 69%  
++1.5 57% · +2.5 29% · +3.5 12% · Ambos marcan 37%  
+Marcadores: 1-0 16% · 0-0 16% · 1-1 14% · 0-1 11%  
+🔎 **Claves**  
+• Forma: Espanol ❌❌✅➖✅ | Getafe ➖❌✅❌❌  
+• H2H: 36 desde 2005: 15V-8E-13D · 2.1 goles/partido · +2.5 en 28%  
+• Bajas: Espanol: 3 fuera, 3 duda (Clemens Riedel, Pol Lozano, Kike Garcia); Getafe: 6 fuera, 2 duda (Martin Satriano, Djene, Djene)  
+• Favorito de las casas: Espanol @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.0: total +10.5 32% · Espanol +5.5 41% · Getafe +4.5 37%  
+Tarjetas 2.5 - 3.2: total +4.5 65% · Espanol +2.5 45% · Getafe +2.5 62%  
+Faltas 14.5 - 14.8: total +25.5 73% · Espanol +12.5 67% · Getafe +12.5 70%  
+Tiros a puerta 4.5 - 3.0: total +9.5 24% · Espanol +5.5 31% · Getafe +3.5 36%  
+🧩 Crear apuesta: Menos de 9.5 tiros a puerta + Más de 25.5 faltas + Menos de 2.5 goles → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 9.5 tiros a puerta + Más de 25.5 faltas + Menos de 2.5 goles + Menos de 10.5 córners + Más de 4.5 tarjetas → prob. 22%, cuota justa 4.56  
+🎯 Simulada (con cuota: Menos de 9.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 2.04 (producto de piernas) · prob. 60% · ventaja +21% → 1 u en la banca de simulación  
+
+## Espanol vs Getafe — 30/11 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 7.5 córners** @ **1.40** (Unibet) · prob 67% vs casas 66% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.09 - 0.79)  
+1 45% · X 31% · 2 24%  
+1X 76% · X2 55% · 12 69%  
++1.5 57% · +2.5 29% · +3.5 12% · Ambos marcan 37%  
+Marcadores: 1-0 16% · 0-0 16% · 1-1 14% · 0-1 11%  
+🔎 **Claves**  
+• Forma: Espanol ❌❌✅➖✅ | Getafe ➖❌✅❌❌  
+• H2H: 36 desde 2005: 15V-8E-13D · 2.1 goles/partido · +2.5 en 28%  
+• Bajas: Espanol: 3 fuera, 3 duda (Clemens Riedel, Pol Lozano, Kike Garcia); Getafe: 6 fuera, 2 duda (Martin Satriano, Djene, Djene)  
+• Favorito de las casas: Espanol @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.0: total +10.5 32% · Espanol +5.5 41% · Getafe +4.5 37%  
+Tarjetas 2.5 - 3.2: total +4.5 65% · Espanol +2.5 45% · Getafe +2.5 62%  
+Faltas 14.5 - 14.8: total +25.5 73% · Espanol +12.5 67% · Getafe +12.5 70%  
+Tiros a puerta 4.5 - 3.0: total +9.5 24% · Espanol +5.5 31% · Getafe +3.5 36%  
+🧩 Crear apuesta: Menos de 9.5 tiros a puerta + Más de 25.5 faltas + Menos de 2.5 goles → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 9.5 tiros a puerta + Más de 25.5 faltas + Menos de 2.5 goles + Menos de 10.5 córners + Más de 4.5 tarjetas → prob. 22%, cuota justa 4.56  
+🎯 Simulada (con cuota: Menos de 9.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 2.04 (producto de piernas) · prob. 60% · ventaja +21% → 1 u en la banca de simulación  
+
+## Espanol vs Getafe — 30/11 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 11.5 córners** @ **1.23** (Unibet) · prob 76% vs casas 74% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.09 - 0.79)  
+1 45% · X 31% · 2 24%  
+1X 76% · X2 55% · 12 69%  
++1.5 57% · +2.5 29% · +3.5 12% · Ambos marcan 37%  
+Marcadores: 1-0 16% · 0-0 16% · 1-1 14% · 0-1 11%  
+🔎 **Claves**  
+• Forma: Espanol ❌❌✅➖✅ | Getafe ➖❌✅❌❌  
+• H2H: 36 desde 2005: 15V-8E-13D · 2.1 goles/partido · +2.5 en 28%  
+• Bajas: Espanol: 3 fuera, 3 duda (Clemens Riedel, Pol Lozano, Kike Garcia); Getafe: 6 fuera, 2 duda (Martin Satriano, Djene, Djene)  
+• Favorito de las casas: Espanol @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.0: total +10.5 32% · Espanol +5.5 41% · Getafe +4.5 37%  
+Tarjetas 2.5 - 3.2: total +4.5 65% · Espanol +2.5 45% · Getafe +2.5 62%  
+Faltas 14.5 - 14.8: total +25.5 73% · Espanol +12.5 67% · Getafe +12.5 70%  
+Tiros a puerta 4.5 - 3.0: total +9.5 24% · Espanol +5.5 31% · Getafe +3.5 36%  
+🧩 Crear apuesta: Menos de 9.5 tiros a puerta + Más de 25.5 faltas + Menos de 2.5 goles → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 9.5 tiros a puerta + Más de 25.5 faltas + Menos de 2.5 goles + Menos de 10.5 córners + Más de 4.5 tarjetas → prob. 22%, cuota justa 4.56  
+🎯 Simulada (con cuota: Menos de 9.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 2.04 (producto de piernas) · prob. 60% · ventaja +21% → 1 u en la banca de simulación  
+
+## Espanol vs Getafe — 30/11 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 4.5 córners de Espanol** @ **1.70** (Unibet) · prob 55% vs casas 54% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.09 - 0.79)  
+1 45% · X 31% · 2 24%  
+1X 76% · X2 55% · 12 69%  
++1.5 57% · +2.5 29% · +3.5 12% · Ambos marcan 37%  
+Marcadores: 1-0 16% · 0-0 16% · 1-1 14% · 0-1 11%  
+🔎 **Claves**  
+• Forma: Espanol ❌❌✅➖✅ | Getafe ➖❌✅❌❌  
+• H2H: 36 desde 2005: 15V-8E-13D · 2.1 goles/partido · +2.5 en 28%  
+• Bajas: Espanol: 3 fuera, 3 duda (Clemens Riedel, Pol Lozano, Kike Garcia); Getafe: 6 fuera, 2 duda (Martin Satriano, Djene, Djene)  
+• Favorito de las casas: Espanol @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.0: total +10.5 32% · Espanol +5.5 41% · Getafe +4.5 37%  
+Tarjetas 2.5 - 3.2: total +4.5 65% · Espanol +2.5 45% · Getafe +2.5 62%  
+Faltas 14.5 - 14.8: total +25.5 73% · Espanol +12.5 67% · Getafe +12.5 70%  
+Tiros a puerta 4.5 - 3.0: total +9.5 24% · Espanol +5.5 31% · Getafe +3.5 36%  
+🧩 Crear apuesta: Menos de 9.5 tiros a puerta + Más de 25.5 faltas + Menos de 2.5 goles → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 9.5 tiros a puerta + Más de 25.5 faltas + Menos de 2.5 goles + Menos de 10.5 córners + Más de 4.5 tarjetas → prob. 22%, cuota justa 4.56  
+🎯 Simulada (con cuota: Menos de 9.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 2.04 (producto de piernas) · prob. 60% · ventaja +21% → 1 u en la banca de simulación  
+
+## Espanol vs Getafe — 30/11 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 6.5 córners de Espanol** @ **1.32** (Unibet) · prob 71% vs casas 70% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.09 - 0.79)  
+1 45% · X 31% · 2 24%  
+1X 76% · X2 55% · 12 69%  
++1.5 57% · +2.5 29% · +3.5 12% · Ambos marcan 37%  
+Marcadores: 1-0 16% · 0-0 16% · 1-1 14% · 0-1 11%  
+🔎 **Claves**  
+• Forma: Espanol ❌❌✅➖✅ | Getafe ➖❌✅❌❌  
+• H2H: 36 desde 2005: 15V-8E-13D · 2.1 goles/partido · +2.5 en 28%  
+• Bajas: Espanol: 3 fuera, 3 duda (Clemens Riedel, Pol Lozano, Kike Garcia); Getafe: 6 fuera, 2 duda (Martin Satriano, Djene, Djene)  
+• Favorito de las casas: Espanol @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.0: total +10.5 32% · Espanol +5.5 41% · Getafe +4.5 37%  
+Tarjetas 2.5 - 3.2: total +4.5 65% · Espanol +2.5 45% · Getafe +2.5 62%  
+Faltas 14.5 - 14.8: total +25.5 73% · Espanol +12.5 67% · Getafe +12.5 70%  
+Tiros a puerta 4.5 - 3.0: total +9.5 24% · Espanol +5.5 31% · Getafe +3.5 36%  
+🧩 Crear apuesta: Menos de 9.5 tiros a puerta + Más de 25.5 faltas + Menos de 2.5 goles → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 9.5 tiros a puerta + Más de 25.5 faltas + Menos de 2.5 goles + Menos de 10.5 córners + Más de 4.5 tarjetas → prob. 22%, cuota justa 4.56  
+🎯 Simulada (con cuota: Menos de 9.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 2.04 (producto de piernas) · prob. 60% · ventaja +21% → 1 u en la banca de simulación  
 
 ## Benfica vs Famalicao — 30/11 · 21:15
 
@@ -1566,6 +1491,306 @@ Tiros a puerta 6.9 - 2.6: total +8.5 60% · Benfica +4.5 78% · Famalicao +3.5 2
 
 - ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.77 - 1.85)  
+1 16% · X 23% · 2 62%  
+1X 38% · X2 84% · 12 77%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 46%  
+Marcadores: 0-1 13% · 0-2 12% · 1-1 11% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Casa Pia ✅❌✅❌➖ | Sp Braga ❌❌❌✅✅  
+• H2H: 8 desde 2022: 3V-0E-5D · 3.0 goles/partido · +2.5 en 62%  
+• Bajas: Casa Pia: 0 fuera, 2 duda; Sp Braga: 1 fuera, 1 duda (Carvalho)  
+• Favorito de las casas: Sp Braga @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 3.5 - 5.9: total +9.5 46% · Casa Pia +5.5 17% · Sp Braga +4.5 64%  
+Tarjetas 2.8 - 2.2: total +5.5 39% · Casa Pia +2.5 54% · Sp Braga +2.5 39%  
+Faltas 14.0 - 13.7: total +26.5 57% · Casa Pia +13.5 53% · Sp Braga +13.5 50%  
+Tiros a puerta 2.8 - 5.2: total +8.5 40% · Casa Pia +4.5 16% · Sp Braga +3.5 73%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Casa Pia + Menos de 5.5 córners de Casa Pia + Menos de 2.5 tarjetas de Sp Braga → prob. 45%, cuota justa 2.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Casa Pia + Menos de 5.5 córners de Casa Pia + Menos de 2.5 tarjetas de Sp Braga + Más de 26.5 faltas → prob. 23%, cuota justa 4.37  
+
+## Benfica vs Famalicao — 30/11 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 8.5 córners de Benfica** @ **2.75** (Unibet) · prob 37% vs casas 33% · ventaja +3%
+
+- ❌ Valor: ventaja +3% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.17 - 0.78)  
+1 74% · X 18% · 2 9%  
+1X 91% · X2 26% · 12 82%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 48%  
+Marcadores: 2-0 12% · 1-0 11% · 2-1 10% · 1-1 9%  
+🔎 **Claves**  
+• Forma: Benfica ❌✅✅✅✅ | Famalicao ✅❌✅❌✅  
+• H2H: 14 desde 2019: 9V-3E-2D · 2.7 goles/partido · +2.5 en 43%  
+• Bajas: Benfica: 1 fuera, 0 duda (Leandro Barreiro); Famalicao: 1 fuera, 1 duda (Rodrigo Pinheiro)  
+• Favorito de las casas: Benfica @ 1.19  
+📐 **Estadísticas esperadas**  
+Córners 8.1 - 3.1: total +9.5 66% · Benfica +5.5 74% · Famalicao +4.5 22%  
+Tarjetas 1.9 - 2.9: total +5.5 35% · Benfica +2.5 29% · Famalicao +2.5 55%  
+Faltas 13.5 - 14.4: total +26.5 58% · Benfica +13.5 48% · Famalicao +13.5 57%  
+Tiros a puerta 6.9 - 2.6: total +8.5 60% · Benfica +4.5 78% · Famalicao +3.5 28%  
+🧩 Crear apuesta: Menos de 4.5 córners de Famalicao + Más de 4.5 tiros a puerta de Benfica + Menos de 2.5 tarjetas de Benfica → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Famalicao + Más de 4.5 tiros a puerta de Benfica + Menos de 2.5 tarjetas de Benfica + Más de 26.5 faltas + Más de 2.5 goles → prob. 14%, cuota justa 6.98  
+
+## Benfica vs Famalicao — 30/11 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 8.5 córners de Benfica** @ **1.37** (Unibet) · prob 63% vs casas 67% · ventaja -14%
+
+- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.17 - 0.78)  
+1 74% · X 18% · 2 9%  
+1X 91% · X2 26% · 12 82%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 48%  
+Marcadores: 2-0 12% · 1-0 11% · 2-1 10% · 1-1 9%  
+🔎 **Claves**  
+• Forma: Benfica ❌✅✅✅✅ | Famalicao ✅❌✅❌✅  
+• H2H: 14 desde 2019: 9V-3E-2D · 2.7 goles/partido · +2.5 en 43%  
+• Bajas: Benfica: 1 fuera, 0 duda (Leandro Barreiro); Famalicao: 1 fuera, 1 duda (Rodrigo Pinheiro)  
+• Favorito de las casas: Benfica @ 1.19  
+📐 **Estadísticas esperadas**  
+Córners 8.1 - 3.1: total +9.5 66% · Benfica +5.5 74% · Famalicao +4.5 22%  
+Tarjetas 1.9 - 2.9: total +5.5 35% · Benfica +2.5 29% · Famalicao +2.5 55%  
+Faltas 13.5 - 14.4: total +26.5 58% · Benfica +13.5 48% · Famalicao +13.5 57%  
+Tiros a puerta 6.9 - 2.6: total +8.5 60% · Benfica +4.5 78% · Famalicao +3.5 28%  
+🧩 Crear apuesta: Menos de 4.5 córners de Famalicao + Más de 4.5 tiros a puerta de Benfica + Menos de 2.5 tarjetas de Benfica → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Famalicao + Más de 4.5 tiros a puerta de Benfica + Menos de 2.5 tarjetas de Benfica + Más de 26.5 faltas + Más de 2.5 goles → prob. 14%, cuota justa 6.98  
+
+## Benfica vs Famalicao — 30/11 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 2.5 córners de Famalicao** @ **1.64** (Unibet) · prob 56% vs casas 56% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.17 - 0.78)  
+1 74% · X 18% · 2 9%  
+1X 91% · X2 26% · 12 82%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 48%  
+Marcadores: 2-0 12% · 1-0 11% · 2-1 10% · 1-1 9%  
+🔎 **Claves**  
+• Forma: Benfica ❌✅✅✅✅ | Famalicao ✅❌✅❌✅  
+• H2H: 14 desde 2019: 9V-3E-2D · 2.7 goles/partido · +2.5 en 43%  
+• Bajas: Benfica: 1 fuera, 0 duda (Leandro Barreiro); Famalicao: 1 fuera, 1 duda (Rodrigo Pinheiro)  
+• Favorito de las casas: Benfica @ 1.19  
+📐 **Estadísticas esperadas**  
+Córners 8.1 - 3.1: total +9.5 66% · Benfica +5.5 74% · Famalicao +4.5 22%  
+Tarjetas 1.9 - 2.9: total +5.5 35% · Benfica +2.5 29% · Famalicao +2.5 55%  
+Faltas 13.5 - 14.4: total +26.5 58% · Benfica +13.5 48% · Famalicao +13.5 57%  
+Tiros a puerta 6.9 - 2.6: total +8.5 60% · Benfica +4.5 78% · Famalicao +3.5 28%  
+🧩 Crear apuesta: Menos de 4.5 córners de Famalicao + Más de 4.5 tiros a puerta de Benfica + Menos de 2.5 tarjetas de Benfica → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Famalicao + Más de 4.5 tiros a puerta de Benfica + Menos de 2.5 tarjetas de Benfica + Más de 26.5 faltas + Más de 2.5 goles → prob. 14%, cuota justa 6.98  
+
+## Benfica vs Famalicao — 30/11 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 3.5 córners de Famalicao** @ **1.50** (Unibet) · prob 62% vs casas 61% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.17 - 0.78)  
+1 74% · X 18% · 2 9%  
+1X 91% · X2 26% · 12 82%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 48%  
+Marcadores: 2-0 12% · 1-0 11% · 2-1 10% · 1-1 9%  
+🔎 **Claves**  
+• Forma: Benfica ❌✅✅✅✅ | Famalicao ✅❌✅❌✅  
+• H2H: 14 desde 2019: 9V-3E-2D · 2.7 goles/partido · +2.5 en 43%  
+• Bajas: Benfica: 1 fuera, 0 duda (Leandro Barreiro); Famalicao: 1 fuera, 1 duda (Rodrigo Pinheiro)  
+• Favorito de las casas: Benfica @ 1.19  
+📐 **Estadísticas esperadas**  
+Córners 8.1 - 3.1: total +9.5 66% · Benfica +5.5 74% · Famalicao +4.5 22%  
+Tarjetas 1.9 - 2.9: total +5.5 35% · Benfica +2.5 29% · Famalicao +2.5 55%  
+Faltas 13.5 - 14.4: total +26.5 58% · Benfica +13.5 48% · Famalicao +13.5 57%  
+Tiros a puerta 6.9 - 2.6: total +8.5 60% · Benfica +4.5 78% · Famalicao +3.5 28%  
+🧩 Crear apuesta: Menos de 4.5 córners de Famalicao + Más de 4.5 tiros a puerta de Benfica + Menos de 2.5 tarjetas de Benfica → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Famalicao + Más de 4.5 tiros a puerta de Benfica + Menos de 2.5 tarjetas de Benfica + Más de 26.5 faltas + Más de 2.5 goles → prob. 14%, cuota justa 6.98  
+
+## Benfica vs Famalicao — 30/11 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 11.5 córners** @ **2.55** (Unibet) · prob 40% vs casas 36% · ventaja +2%
+
+- ❌ Valor: ventaja +2% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.17 - 0.78)  
+1 74% · X 18% · 2 9%  
+1X 91% · X2 26% · 12 82%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 48%  
+Marcadores: 2-0 12% · 1-0 11% · 2-1 10% · 1-1 9%  
+🔎 **Claves**  
+• Forma: Benfica ❌✅✅✅✅ | Famalicao ✅❌✅❌✅  
+• H2H: 14 desde 2019: 9V-3E-2D · 2.7 goles/partido · +2.5 en 43%  
+• Bajas: Benfica: 1 fuera, 0 duda (Leandro Barreiro); Famalicao: 1 fuera, 1 duda (Rodrigo Pinheiro)  
+• Favorito de las casas: Benfica @ 1.19  
+📐 **Estadísticas esperadas**  
+Córners 8.1 - 3.1: total +9.5 66% · Benfica +5.5 74% · Famalicao +4.5 22%  
+Tarjetas 1.9 - 2.9: total +5.5 35% · Benfica +2.5 29% · Famalicao +2.5 55%  
+Faltas 13.5 - 14.4: total +26.5 58% · Benfica +13.5 48% · Famalicao +13.5 57%  
+Tiros a puerta 6.9 - 2.6: total +8.5 60% · Benfica +4.5 78% · Famalicao +3.5 28%  
+🧩 Crear apuesta: Menos de 4.5 córners de Famalicao + Más de 4.5 tiros a puerta de Benfica + Menos de 2.5 tarjetas de Benfica → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Famalicao + Más de 4.5 tiros a puerta de Benfica + Menos de 2.5 tarjetas de Benfica + Más de 26.5 faltas + Más de 2.5 goles → prob. 14%, cuota justa 6.98  
+
+## Benfica vs Famalicao — 30/11 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 11.5 córners** @ **1.43** (Unibet) · prob 60% vs casas 64% · ventaja -14%
+
+- ❌ Valor: ventaja -14% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.17 - 0.78)  
+1 74% · X 18% · 2 9%  
+1X 91% · X2 26% · 12 82%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 48%  
+Marcadores: 2-0 12% · 1-0 11% · 2-1 10% · 1-1 9%  
+🔎 **Claves**  
+• Forma: Benfica ❌✅✅✅✅ | Famalicao ✅❌✅❌✅  
+• H2H: 14 desde 2019: 9V-3E-2D · 2.7 goles/partido · +2.5 en 43%  
+• Bajas: Benfica: 1 fuera, 0 duda (Leandro Barreiro); Famalicao: 1 fuera, 1 duda (Rodrigo Pinheiro)  
+• Favorito de las casas: Benfica @ 1.19  
+📐 **Estadísticas esperadas**  
+Córners 8.1 - 3.1: total +9.5 66% · Benfica +5.5 74% · Famalicao +4.5 22%  
+Tarjetas 1.9 - 2.9: total +5.5 35% · Benfica +2.5 29% · Famalicao +2.5 55%  
+Faltas 13.5 - 14.4: total +26.5 58% · Benfica +13.5 48% · Famalicao +13.5 57%  
+Tiros a puerta 6.9 - 2.6: total +8.5 60% · Benfica +4.5 78% · Famalicao +3.5 28%  
+🧩 Crear apuesta: Menos de 4.5 córners de Famalicao + Más de 4.5 tiros a puerta de Benfica + Menos de 2.5 tarjetas de Benfica → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Famalicao + Más de 4.5 tiros a puerta de Benfica + Menos de 2.5 tarjetas de Benfica + Más de 26.5 faltas + Más de 2.5 goles → prob. 14%, cuota justa 6.98  
+
+## Casa Pia vs Sp Braga — 30/11 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 7.5 córners** @ **1.30** (Unibet) · prob 70% vs casas 70% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.77 - 1.85)  
+1 16% · X 23% · 2 62%  
+1X 38% · X2 84% · 12 77%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 46%  
+Marcadores: 0-1 13% · 0-2 12% · 1-1 11% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Casa Pia ✅❌✅❌➖ | Sp Braga ❌❌❌✅✅  
+• H2H: 8 desde 2022: 3V-0E-5D · 3.0 goles/partido · +2.5 en 62%  
+• Bajas: Casa Pia: 0 fuera, 2 duda; Sp Braga: 1 fuera, 1 duda (Carvalho)  
+• Favorito de las casas: Sp Braga @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 3.5 - 5.9: total +9.5 46% · Casa Pia +5.5 17% · Sp Braga +4.5 64%  
+Tarjetas 2.8 - 2.2: total +5.5 39% · Casa Pia +2.5 54% · Sp Braga +2.5 39%  
+Faltas 14.0 - 13.7: total +26.5 57% · Casa Pia +13.5 53% · Sp Braga +13.5 50%  
+Tiros a puerta 2.8 - 5.2: total +8.5 40% · Casa Pia +4.5 16% · Sp Braga +3.5 73%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Casa Pia + Menos de 5.5 córners de Casa Pia + Menos de 2.5 tarjetas de Sp Braga → prob. 45%, cuota justa 2.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Casa Pia + Menos de 5.5 córners de Casa Pia + Menos de 2.5 tarjetas de Sp Braga + Más de 26.5 faltas → prob. 23%, cuota justa 4.37  
+
+## Casa Pia vs Sp Braga — 30/11 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 10.5 córners** @ **1.50** (Unibet) · prob 63% vs casas 61% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.77 - 1.85)  
+1 16% · X 23% · 2 62%  
+1X 38% · X2 84% · 12 77%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 46%  
+Marcadores: 0-1 13% · 0-2 12% · 1-1 11% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Casa Pia ✅❌✅❌➖ | Sp Braga ❌❌❌✅✅  
+• H2H: 8 desde 2022: 3V-0E-5D · 3.0 goles/partido · +2.5 en 62%  
+• Bajas: Casa Pia: 0 fuera, 2 duda; Sp Braga: 1 fuera, 1 duda (Carvalho)  
+• Favorito de las casas: Sp Braga @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 3.5 - 5.9: total +9.5 46% · Casa Pia +5.5 17% · Sp Braga +4.5 64%  
+Tarjetas 2.8 - 2.2: total +5.5 39% · Casa Pia +2.5 54% · Sp Braga +2.5 39%  
+Faltas 14.0 - 13.7: total +26.5 57% · Casa Pia +13.5 53% · Sp Braga +13.5 50%  
+Tiros a puerta 2.8 - 5.2: total +8.5 40% · Casa Pia +4.5 16% · Sp Braga +3.5 73%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Casa Pia + Menos de 5.5 córners de Casa Pia + Menos de 2.5 tarjetas de Sp Braga → prob. 45%, cuota justa 2.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Casa Pia + Menos de 5.5 córners de Casa Pia + Menos de 2.5 tarjetas de Sp Braga + Más de 26.5 faltas → prob. 23%, cuota justa 4.37  
+
+## Casa Pia vs Sp Braga — 30/11 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 4.5 córners de Sp Braga** @ **1.43** (Unibet) · prob 64% vs casas 64% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.77 - 1.85)  
+1 16% · X 23% · 2 62%  
+1X 38% · X2 84% · 12 77%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 46%  
+Marcadores: 0-1 13% · 0-2 12% · 1-1 11% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Casa Pia ✅❌✅❌➖ | Sp Braga ❌❌❌✅✅  
+• H2H: 8 desde 2022: 3V-0E-5D · 3.0 goles/partido · +2.5 en 62%  
+• Bajas: Casa Pia: 0 fuera, 2 duda; Sp Braga: 1 fuera, 1 duda (Carvalho)  
+• Favorito de las casas: Sp Braga @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 3.5 - 5.9: total +9.5 46% · Casa Pia +5.5 17% · Sp Braga +4.5 64%  
+Tarjetas 2.8 - 2.2: total +5.5 39% · Casa Pia +2.5 54% · Sp Braga +2.5 39%  
+Faltas 14.0 - 13.7: total +26.5 57% · Casa Pia +13.5 53% · Sp Braga +13.5 50%  
+Tiros a puerta 2.8 - 5.2: total +8.5 40% · Casa Pia +4.5 16% · Sp Braga +3.5 73%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Casa Pia + Menos de 5.5 córners de Casa Pia + Menos de 2.5 tarjetas de Sp Braga → prob. 45%, cuota justa 2.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Casa Pia + Menos de 5.5 córners de Casa Pia + Menos de 2.5 tarjetas de Sp Braga + Más de 26.5 faltas → prob. 23%, cuota justa 4.37  
+
+## Casa Pia vs Sp Braga — 30/11 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 6.5 córners de Sp Braga** @ **1.53** (Unibet) · prob 61% vs casas 60% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.77 - 1.85)  
+1 16% · X 23% · 2 62%  
+1X 38% · X2 84% · 12 77%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 46%  
+Marcadores: 0-1 13% · 0-2 12% · 1-1 11% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Casa Pia ✅❌✅❌➖ | Sp Braga ❌❌❌✅✅  
+• H2H: 8 desde 2022: 3V-0E-5D · 3.0 goles/partido · +2.5 en 62%  
+• Bajas: Casa Pia: 0 fuera, 2 duda; Sp Braga: 1 fuera, 1 duda (Carvalho)  
+• Favorito de las casas: Sp Braga @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 3.5 - 5.9: total +9.5 46% · Casa Pia +5.5 17% · Sp Braga +4.5 64%  
+Tarjetas 2.8 - 2.2: total +5.5 39% · Casa Pia +2.5 54% · Sp Braga +2.5 39%  
+Faltas 14.0 - 13.7: total +26.5 57% · Casa Pia +13.5 53% · Sp Braga +13.5 50%  
+Tiros a puerta 2.8 - 5.2: total +8.5 40% · Casa Pia +4.5 16% · Sp Braga +3.5 73%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Casa Pia + Menos de 5.5 córners de Casa Pia + Menos de 2.5 tarjetas de Sp Braga → prob. 45%, cuota justa 2.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Casa Pia + Menos de 5.5 córners de Casa Pia + Menos de 2.5 tarjetas de Sp Braga + Más de 26.5 faltas → prob. 23%, cuota justa 4.37  
+
+## Casa Pia vs Sp Braga — 30/11 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 2.5 córners de Casa Pia** @ **1.44** (Unibet) · prob 64% vs casas 64% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.77 - 1.85)  
+1 16% · X 23% · 2 62%  
+1X 38% · X2 84% · 12 77%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 46%  
+Marcadores: 0-1 13% · 0-2 12% · 1-1 11% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Casa Pia ✅❌✅❌➖ | Sp Braga ❌❌❌✅✅  
+• H2H: 8 desde 2022: 3V-0E-5D · 3.0 goles/partido · +2.5 en 62%  
+• Bajas: Casa Pia: 0 fuera, 2 duda; Sp Braga: 1 fuera, 1 duda (Carvalho)  
+• Favorito de las casas: Sp Braga @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 3.5 - 5.9: total +9.5 46% · Casa Pia +5.5 17% · Sp Braga +4.5 64%  
+Tarjetas 2.8 - 2.2: total +5.5 39% · Casa Pia +2.5 54% · Sp Braga +2.5 39%  
+Faltas 14.0 - 13.7: total +26.5 57% · Casa Pia +13.5 53% · Sp Braga +13.5 50%  
+Tiros a puerta 2.8 - 5.2: total +8.5 40% · Casa Pia +4.5 16% · Sp Braga +3.5 73%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Casa Pia + Menos de 5.5 córners de Casa Pia + Menos de 2.5 tarjetas de Sp Braga → prob. 45%, cuota justa 2.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Casa Pia + Menos de 5.5 córners de Casa Pia + Menos de 2.5 tarjetas de Sp Braga + Más de 26.5 faltas → prob. 23%, cuota justa 4.37  
+
+## Casa Pia vs Sp Braga — 30/11 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 4.5 córners de Casa Pia** @ **1.37** (Unibet) · prob 69% vs casas 67% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 0.77 - 1.85)  
 1 16% · X 23% · 2 62%  
