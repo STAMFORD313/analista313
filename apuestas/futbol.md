@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 30/11/2026 00:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Boca Juniors vs Gimnasia L.P. — 30/11 · 00:30
-
-👀 candidata · 🇦🇷 Liga Profesional · **Gana Boca Juniors** @ **1.42** (Bet365) · prob 67% vs casas 67% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.44 - 0.58)  
-1 59% · X 25% · 2 16%  
-1X 84% · X2 41% · 12 75%  
-+1.5 60% · +2.5 33% · +3.5 15% · Ambos marcan 34%  
-Marcadores: 1-0 19% · 0-0 14% · 2-0 14% · 1-1 12%  
-🔎 **Claves**  
-• Forma: Boca Juniors ✅✅✅✅✅ | Gimnasia L.P. ✅✅✅✅➖  
-• H2H: 13 desde 2013: 7V-3E-3D · 2.5 goles/partido · +2.5 en 54%  
-• Bajas: Boca Juniors: sin bajas; Gimnasia L.P.: sin bajas  
-• Favorito de las casas: Boca Juniors @ 1.42  
+Actualizado 30/11/2026 00:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Guadalajara Chivas vs Pachuca — 30/11 · 02:07
 

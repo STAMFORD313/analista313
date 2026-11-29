@@ -86178,3 +86178,41 @@ id,tournament_id,club1,club2,ht1,ht2
 2405704,263575,River Plate,Boca Juniors,,
 2405705,263575,Racing Club,Boca Juniors,,
 2405706,263575,Racing Club,River Plate,,
+2407727,263531,Napoli,Roma,1,0
+2407728,263531,Juventus,Bologna,0,5
+2407729,263531,Juventus,Napoli,2,1
+2407730,263531,Bologna,Roma,2,0
+2407731,263531,Roma,Juventus,3,1
+2407732,263531,Bologna,Napoli,2,0
+2407733,263531,Napoli,Roma,1,2
+2407734,263531,Juventus,Bologna,2,4
+2407735,263531,Juventus,Napoli,,
+2407736,263531,Bologna,Roma,,
+2407737,263531,Roma,Juventus,,
+2407738,263531,Bologna,Napoli,,
+2407739,263531,Napoli,Roma,,
+2407740,263531,Juventus,Bologna,,
+2407741,263531,Juventus,Napoli,,
+2407742,263531,Bologna,Roma,,
+2407743,263531,Roma,Juventus,,
+2407744,263531,Bologna,Napoli,,
+2405007,263550,Liverpool,Tottenham,0,1
+2405008,263550,Man City,Chelsea,1,2
+2405009,263550,Chelsea,Liverpool,1,2
+2405010,263550,Tottenham,Arsenal,1,2
+2405011,263550,Arsenal,Chelsea,2,2
+2405012,263550,Liverpool,Man City,1,3
+2405013,263550,Man City,Arsenal,2,5
+2405014,263550,Chelsea,Tottenham,1,1
+2405015,263550,Tottenham,Man City,,
+2405016,263550,Arsenal,Liverpool,,
+2405017,263550,Tottenham,Liverpool,,
+2405018,263550,Chelsea,Man City,,
+2405019,263550,Liverpool,Chelsea,,
+2405020,263550,Arsenal,Tottenham,,
+2405021,263550,Chelsea,Arsenal,,
+2405022,263550,Man City,Liverpool,,
+2405023,263550,Arsenal,Man City,,
+2405024,263550,Tottenham,Chelsea,,
+2405025,263550,Man City,Tottenham,,
+2405026,263550,Liverpool,Arsenal,,
