@@ -4670,5 +4670,45 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261129011824276624",
+  "creada": "2026-11-29 01:18:24.276664+00:00",
+  "titulo": "Barrido · Combinada cuota 10.8",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-11-29 05:00:00+00:00",
+    "home": "Zweigen Kanazawa",
+    "away": "Gifu",
+    "txt": "Gana Gifu",
+    "odds": 2.33,
+    "p": 0.4466
+   },
+   {
+    "code": null,
+    "start": "2026-11-29 11:00:00+00:00",
+    "home": "Widzew Lodz II",
+    "away": "Zabkovia Zabki",
+    "txt": "Gana Zabkovia Zabki",
+    "odds": 2.55,
+    "p": 0.4388
+   },
+   {
+    "code": null,
+    "start": "2026-11-29 11:00:00+00:00",
+    "home": "JKS 1909 Jaroslaw",
+    "away": "Wisloka Debica",
+    "txt": "Gana JKS 1909 Jaroslaw",
+    "odds": 1.81,
+    "p": 0.5645
+   }
+  ],
+  "odds": 10.75,
+  "p": 0.11062398116000001,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
