@@ -1,99 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/11/2026 09:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 10:07 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## mko1919 vs d1pseN — 29/11 · 09:43
+## Totti vs Ganger_29 — 29/11 · 10:16
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana mko1919** @ **3.65** (Unibet) · prob 31% vs casas 24% · ventaja +14%
-
-- ✅ Valor: ventaja +14% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 85.337 partidos)  
-Goles esperados: mko1919 2.43 · d1pseN 2.96  
-Ganador: mko1919 31% · empate 20% · d1pseN 49%  
-Total: más de 5.5 goles 45% · menos 55%  
-Hándicap d1pseN: −1.5 33% · −2.5 19%  
-🔎 **Claves**  
-• Forma: mko1919 ❌❌➖✅➖ | d1pseN ❌➖➖❌➖  
-• Partidos: mko1919 1482 | d1pseN 398  
-• Liga: Serie A  
-• Unibet: 1 3.65 · X 4.80 · 2 1.53 (sin margen 24%/18%/58%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.65 (+14%) · Paf España 3.65 (+14%)  
-
-## A1ose vs RuBIX — 29/11 · 09:46
-
-👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana RuBIX** @ **2.55** (Unibet) · prob 47% vs casas 34% · ventaja +21%
-
-- ✅ Valor: ventaja +21% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 85.337 partidos)  
-Goles esperados: A1ose 2.96 · RuBIX 3.29  
-Ganador: A1ose 34% · empate 18% · RuBIX 47%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap RuBIX: −1.5 31% · −2.5 19%  
-🔎 **Claves**  
-• Forma: A1ose ✅❌✅➖❌ | RuBIX ➖❌❌➖✅  
-• Partidos: A1ose 1310 | RuBIX 520  
-• Liga: Champions League AFC  
-• Unibet: 1 2.02 · X 3.85 · 2 2.55 (sin margen 43%/23%/34%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+21%) · Paf España 2.55 (+21%)  
-
-## Hyper vs Ganger_29 — 29/11 · 09:52
-
-👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Hyper** @ **2.48** (Unibet) · prob 48% vs casas 35% · ventaja +20%
+👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Totti** @ **2.60** (Unibet) · prob 46% vs casas 34% · ventaja +20%
 
 - ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 85.359 partidos)  
-Goles esperados: Hyper 3.84 · Ganger_29 3.49  
-Ganador: Hyper 48% · empate 17% · Ganger_29 35%  
-Total: más de 7.5 goles 45% · menos 55%  
-Hándicap Hyper: −1.5 33% · −2.5 21%  
+📊 **Escenarios** (Poisson por jugador, 85.389 partidos)  
+Goles esperados: Totti 3.45 · Ganger_29 3.04  
+Ganador: Totti 46% · empate 18% · Ganger_29 36%  
+Total: más de 6.5 goles 47% · menos 53%  
+Hándicap Totti: −1.5 33% · −2.5 20%  
 🔎 **Claves**  
-• Forma: Hyper ✅✅✅✅❌ | Ganger_29 ❌✅❌❌❌  
-• Partidos: Hyper 810 | Ganger_29 1185  
+• Forma: Totti ✅✅➖❌❌ | Ganger_29 ❌❌❌❌❌  
+• Partidos: Totti 1277 | Ganger_29 1187  
 • Liga: Ligue 1  
-• Unibet: 1 2.48 · X 4.25 · 2 1.96 (sin margen 35%/20%/44%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.48 (+20%) · Paf España 2.48 (+20%)  
+• Unibet: 1 2.60 · X 4.20 · 2 1.91 (sin margen 34%/21%/46%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.60 (+20%) · Paf España 2.60 (+20%)  
 
-## Wboy vs d1pseN — 29/11 · 09:55
+## RuBIX vs dor1an — 29/11 · 10:22
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Wboy** @ **3.20** (Unibet) · prob 39% vs casas 28% · ventaja +26%
+👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Empate** @ **6.75** (Unibet) · prob 19% vs casas 13% · ventaja +30%
 
-- ✅ Valor: ventaja +26% (mín. 14% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +30% (mín. 16% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 85.389 partidos)  
+Goles esperados: RuBIX 2.96 · dor1an 2.36  
+Ganador: RuBIX 55% · empate 19% · dor1an 26%  
+Total: más de 5.5 goles 44% · menos 56%  
+Hándicap RuBIX: −1.5 34% · −2.5 20%  
+🔎 **Claves**  
+• Forma: RuBIX ➖✅✅❌❌ | dor1an ❌✅✅❌✅  
+• Partidos: RuBIX 523 | dor1an 523  
+• Liga: Champions League AFC  
+• Unibet: 1 1.28 · X 6.75 · 2 4.40 (sin margen 68%/13%/20%) · ventaja +30%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.75 (+30%) · Paf España 6.75 (+30%)  
+
+## mko1919 vs Wboy — 29/11 · 10:31
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana mko1919** @ **4.25** (Unibet) · prob 34% vs casas 21% · ventaja +44%
+
+- ❌ Valor: ventaja +44% (mín. 19% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 85.359 partidos)  
-Goles esperados: Wboy 3.02 · d1pseN 3.04  
-Ganador: Wboy 39% · empate 19% · d1pseN 42%  
-Total: más de 6.5 goles 40% · menos 60%  
-Hándicap d1pseN: −1.5 27% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 85.389 partidos)  
+Goles esperados: mko1919 3.12 · Wboy 3.67  
+Ganador: mko1919 34% · empate 17% · Wboy 49%  
+Total: más de 6.5 goles 52% · menos 48%  
+Hándicap Wboy: −1.5 35% · −2.5 22%  
 🔎 **Claves**  
-• Forma: Wboy ❌➖➖✅➖ | d1pseN ➖➖❌➖✅  
-• Partidos: Wboy 1362 | d1pseN 399  
+• Forma: mko1919 ➖➖✅➖➖ | Wboy ➖✅➖❌❌  
+• Partidos: mko1919 1486 | Wboy 1364  
 • Liga: Serie A  
-• Unibet: 1 3.20 · X 5.40 · 2 1.57 (sin margen 28%/16%/56%) · ventaja +26%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.20 (+26%) · Paf España 3.20 (+26%)  
-
-## Uncle vs Wboy — 29/11 · 10:07
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Wboy** @ **4.00** (Unibet) · prob 33% vs casas 22% · ventaja +33%
-
-- ❌ Valor: ventaja +33% (mín. 16% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 85.359 partidos)  
-Goles esperados: Uncle 3.18 · Wboy 2.96  
-Ganador: Uncle 48% · empate 19% · Wboy 33%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap Uncle: −1.5 30% · −2.5 17%  
-🔎 **Claves**  
-• Forma: Uncle ➖✅➖❌❌ | Wboy ❌➖➖✅➖  
-• Partidos: Uncle 940 | Wboy 1362  
-• Liga: Serie A  
-• Unibet: 1 1.64 · X 3.55 · 2 4.00 (sin margen 53%/25%/22%) · ventaja +33%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 4.00 (+33%) · Paf España 4.00 (+33%)  
+• Unibet: 1 4.25 · X 4.60 · 2 1.47 (sin margen 21%/19%/60%) · ventaja +44%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.25 (+44%) · Paf España 4.25 (+44%)  
 
