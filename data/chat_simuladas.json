@@ -4773,5 +4773,47 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261129101137960879",
+  "creada": "2026-11-29 10:11:37.960919+00:00",
+  "titulo": "Barrido · Combinada cuota 10.8",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-11-29 14:00:00+00:00",
+    "home": "Zbrojovka Brno",
+    "away": "Viktoria Plzen",
+    "txt": "Gana Viktoria Plzen",
+    "odds": 1.98,
+    "p": 0.5398
+   },
+   {
+    "code": null,
+    "start": "2026-11-29 20:00:00+00:00",
+    "home": "Cavalier",
+    "away": "Tru-Juice",
+    "txt": "Gana Tru-Juice",
+    "odds": 2.55,
+    "p": 0.4523
+   },
+   {
+    "src": "esports:cs2",
+    "side": "H",
+    "code": null,
+    "start": "2026-11-30 19:00:00+00:00",
+    "home": "TTG Esports",
+    "away": "OldBoys FR",
+    "txt": "Gana TTG Esports",
+    "odds": 2.13,
+    "p": 0.5004890453834115
+   }
+  ],
+  "odds": 10.75,
+  "p": 0.12219517118348981,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
