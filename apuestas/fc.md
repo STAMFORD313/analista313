@@ -1,23 +1,58 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/11/2026 00:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 01:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Nightxx vs tizzy — 29/11 · 00:53
+## tizzy vs ssstasonn — 29/11 · 02:15
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana tizzy** @ **2.12** (Unibet) · prob 52% vs casas 41% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.12** (cuota justa (sin casa)) · prob 90% vs casas 90% · ventaja +0%
 
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 84.955 partidos)  
-Goles esperados: Nightxx 3.17 · tizzy 3.90  
-Ganador: Nightxx 31% · empate 17% · tizzy 52%  
+📊 **Escenarios** (Poisson por jugador, 84.980 partidos)  
+Goles esperados: tizzy 5.21 · ssstasonn 1.87  
+Ganador: tizzy 90% · empate 6% · ssstasonn 4%  
 Total: más de 7.5 goles 41% · menos 59%  
-Hándicap tizzy: −1.5 38% · −2.5 25%  
+Hándicap tizzy: −1.5 75% · −2.5 61%  
 🔎 **Claves**  
-• Forma: Nightxx ✅✅❌❌✅ | tizzy ✅✅✅❌✅  
-• Partidos: Nightxx 1213 | tizzy 558  
-• Liga: Serie A  
-• Unibet: 1 2.17 · X 4.60 · 2 2.12 (sin margen 40%/19%/41%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.12 (+11%) · Paf España 2.12 (+11%)  
+• Forma: tizzy ✅❌✅❌✅ | ssstasonn ❌✅✅➖❌  
+• Partidos: tizzy 560 | ssstasonn 1404  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## tizzy vs reddevil — 29/11 · 02:39
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.13** (cuota justa (sin casa)) · prob 88% vs casas 88% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 84.980 partidos)  
+Goles esperados: tizzy 5.05 · reddevil 1.95  
+Ganador: tizzy 88% · empate 7% · reddevil 5%  
+Total: más de 6.5 goles 55% · menos 45%  
+Hándicap tizzy: −1.5 73% · −2.5 58%  
+🔎 **Claves**  
+• Forma: tizzy ✅❌✅❌✅ | reddevil ✅❌✅➖❌  
+• Partidos: tizzy 560 | reddevil 206  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## ssstasonn vs tizzy — 29/11 · 03:15
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.12** (cuota justa (sin casa)) · prob 90% vs casas 90% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 84.980 partidos)  
+Goles esperados: ssstasonn 1.87 · tizzy 5.21  
+Ganador: ssstasonn 4% · empate 6% · tizzy 90%  
+Total: más de 7.5 goles 41% · menos 59%  
+Hándicap tizzy: −1.5 75% · −2.5 61%  
+🔎 **Claves**  
+• Forma: ssstasonn ❌✅✅➖❌ | tizzy ✅❌✅❌✅  
+• Partidos: ssstasonn 1404 | tizzy 560  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 

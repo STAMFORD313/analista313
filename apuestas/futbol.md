@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 00:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Botafogo RJ vs Bahia — 29/11 · 01:00
-
-👀 candidata · 🇧🇷 Brasileirão · **Gana Bahia** @ **3.40** (Bet365) · prob 28% vs casas 28% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.73 - 1.19)  
-1 44% · X 27% · 2 29%  
-1X 71% · X2 56% · 12 73%  
-+1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 58%  
-Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Botafogo RJ ❌❌✅❌➖ | Bahia ➖✅❌➖❌  
-• H2H: 21 desde 2012: 7V-2E-12D · 2.6 goles/partido · +2.5 en 62%  
-• Bajas: Botafogo RJ: 0 fuera, 1 duda; Bahia: 0 fuera, 1 duda  
-• Favorito de las casas: Botafogo RJ @ 2.00  
+Actualizado 29/11/2026 01:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Instituto vs River Plate — 29/11 · 02:00
 

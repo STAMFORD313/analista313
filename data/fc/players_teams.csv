@@ -84984,14 +84984,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2404235,263429,Czechia,Germany,,
 2402964,263429,Netherlands,Czechia,,
 2402965,263429,Morocco,Norway,,
-2403748,263441,Sassuolo,Juventus,3,2
-2403749,263441,Bologna,Napoli,2,2
-2403750,263441,Napoli,Sassuolo,4,0
-2403751,263441,Juventus,Roma,2,2
-2403752,263441,Roma,Napoli,4,1
-2403753,263441,Sassuolo,Bologna,2,3
-2403754,263441,Bologna,Roma,2,3
-2403755,263441,Napoli,Juventus,1,3
+2403748,263441,Sassuolo,Juventus,3.0,2.0
+2403749,263441,Bologna,Napoli,2.0,2.0
+2403750,263441,Napoli,Sassuolo,4.0,0.0
+2403751,263441,Juventus,Roma,2.0,2.0
+2403752,263441,Roma,Napoli,4.0,1.0
+2403753,263441,Sassuolo,Bologna,2.0,3.0
+2403754,263441,Bologna,Roma,2.0,3.0
+2403755,263441,Napoli,Juventus,1.0,3.0
 2403756,263441,Juventus,Bologna,,
 2403757,263441,Roma,Sassuolo,,
 2403758,263441,Juventus,Sassuolo,,
@@ -85004,16 +85004,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2403765,263441,Juventus,Napoli,,
 2403766,263441,Bologna,Juventus,,
 2403767,263441,Sassuolo,Roma,,
-2404128,263477,Chelsea,Arsenal,0,1
-2404129,263477,Man City,Tottenham,1,1
-2404130,263477,Tottenham,Chelsea,0,2
-2404131,263477,Arsenal,Liverpool,1,0
-2404132,263477,Liverpool,Tottenham,2,1
-2404133,263477,Chelsea,Man City,0,3
-2404134,263477,Man City,Liverpool,1,1
-2404135,263477,Tottenham,Arsenal,3,3
-2404136,263477,Arsenal,Man City,2,1
-2404137,263477,Liverpool,Chelsea,3,0
+2404128,263477,Chelsea,Arsenal,0.0,1.0
+2404129,263477,Man City,Tottenham,1.0,1.0
+2404130,263477,Tottenham,Chelsea,0.0,2.0
+2404131,263477,Arsenal,Liverpool,1.0,0.0
+2404132,263477,Liverpool,Tottenham,2.0,1.0
+2404133,263477,Chelsea,Man City,0.0,3.0
+2404134,263477,Man City,Liverpool,1.0,1.0
+2404135,263477,Tottenham,Arsenal,3.0,3.0
+2404136,263477,Arsenal,Man City,2.0,1.0
+2404137,263477,Liverpool,Chelsea,3.0,0.0
 2404138,263477,Arsenal,Chelsea,,
 2404139,263477,Tottenham,Man City,,
 2404140,263477,Chelsea,Tottenham,,
@@ -85024,3 +85024,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2404145,263477,Arsenal,Tottenham,,
 2404146,263477,Man City,Arsenal,,
 2404147,263477,Chelsea,Liverpool,,
+2403274,263451,France,England,2,1
+2403275,263451,Argentina,Brazil,2,0
+2403276,263451,Brazil,France,2,0
+2403277,263451,England,Spain,3,1
+2403278,263451,Spain,Brazil,2,1
+2403279,263451,France,Argentina,1,2
+2403280,263451,Argentina,Spain,3,2
+2403281,263451,Brazil,England,2,1
+2403282,263451,England,Argentina,1,0
+2403283,263451,Spain,France,1,0
+2403284,263451,England,France,,
+2403285,263451,Brazil,Argentina,,
+2403286,263451,France,Brazil,,
+2403287,263451,Spain,England,,
+2403288,263451,Brazil,Spain,,
+2403289,263451,Argentina,France,,
+2403290,263451,Spain,Argentina,,
+2403291,263451,England,Brazil,,
+2403292,263451,Argentina,England,,
+2403293,263451,France,Spain,,
