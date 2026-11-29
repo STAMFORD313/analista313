@@ -1,6 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 29/11/2026 04:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 05:06 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Betclic vs Alliance — 30/11 · 12:00
 

@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 29/11/2026 04:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Hawai'i Rainbow Warriors vs Sacramento State Hornets — 29/11 · 05:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 39.5 puntos** @ **1.89** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **45.5** puntos · línea 39.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Hawai'i Rainbow Warriors ❌✅✅❌❌ | Sacramento State Hornets ❌❌✅❌❌  
-• H2H: sin precedentes  
-• Bajas: Hawai'i Rainbow Warriors: sin bajas; Sacramento State Hornets: sin bajas  
-
-## Hawai'i Rainbow Warriors vs Sacramento State Hornets — 29/11 · 05:00
-
-👀 candidata · 🏈 NCAA Football · **Hawai'i Rainbow Warriors -13.5** @ **1.89** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Hawai'i Rainbow Warriors cubre -13.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Hawai'i Rainbow Warriors ❌✅✅❌❌ | Sacramento State Hornets ❌❌✅❌❌  
-• H2H: sin precedentes  
-• Bajas: Hawai'i Rainbow Warriors: sin bajas; Sacramento State Hornets: sin bajas  
-
-## Hawai'i Rainbow Warriors vs Sacramento State Hornets — 29/11 · 05:00
-
-👀 candidata · 🏈 NCAA Football · **Gana Hawai'i Rainbow Warriors** @ **1.17** (DraftKings) · prob 82% vs casas 82% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.657 partidos y bajas)  
-Gana Hawai'i Rainbow Warriors 74% · Gana Sacramento State Hornets 26%  
-Casas: Hawai'i Rainbow Warriors 82% · Sacramento State Hornets 18%  
-Hándicap HAW -13.5 · Total puntos 39.5  
-🔎 **Claves**  
-• Forma: Hawai'i Rainbow Warriors ❌✅✅❌❌ | Sacramento State Hornets ❌❌✅❌❌  
-• H2H: sin precedentes  
-• Bajas: Hawai'i Rainbow Warriors: sin bajas; Sacramento State Hornets: sin bajas  
-• Favorito de las casas: Hawai'i Rainbow Warriors @ 1.17  
+Actualizado 29/11/2026 05:06 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Cincinnati Bengals vs New Orleans Saints — 29/11 · 19:00
 

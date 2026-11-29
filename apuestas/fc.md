@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/11/2026 04:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 05:06 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## kirman vs hrk — 29/11 · 04:50
+## reddevil vs Nightxx — 29/11 · 05:11
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana kirman** @ **2.55** (Unibet) · prob 47% vs casas 34% · ventaja +19%
+👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Gana Nightxx** @ **1.33** (Unibet) · prob 83% vs casas 65% · ventaja +11%
 
-- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 85.111 partidos)  
-Goles esperados: kirman 3.15 · hrk 2.81  
-Ganador: kirman 47% · empate 19% · hrk 34%  
-Total: más de 5.5 goles 55% · menos 45%  
-Hándicap kirman: −1.5 31% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 85.132 partidos)  
+Goles esperados: reddevil 2.44 · Nightxx 5.16  
+Ganador: reddevil 8% · empate 9% · Nightxx 83%  
+Total: más de 7.5 goles 49% · menos 51%  
+Hándicap Nightxx: −1.5 67% · −2.5 52%  
 🔎 **Claves**  
-• Forma: kirman ✅✅✅✅✅ | hrk ❌❌✅➖✅  
-• Partidos: kirman 918 | hrk 1074  
-• Liga: Serie A  
-• Unibet: 1 2.55 · X 4.10 · 2 1.96 (sin margen 34%/21%/45%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+19%) · Paf España 2.55 (+19%)  
+• Forma: reddevil ❌❌❌❌❌ | Nightxx ✅➖✅❌✅  
+• Partidos: reddevil 218 | Nightxx 1228  
+• Liga: Club World Cup  
+• Unibet: 1 4.20 · X 6.00 · 2 1.33 (sin margen 21%/14%/65%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.33 (+11%) · Paf España 1.33 (+11%)  
 
-## hrk vs Skif — 29/11 · 05:02
+## curuza vs hrk — 29/11 · 05:14
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Skif** @ **4.10** (Unibet) · prob 27% vs casas 21% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana curuza** @ **2.65** (Unibet) · prob 40% vs casas 33% · ventaja +6%
 
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 85.111 partidos)  
-Goles esperados: hrk 3.67 · Skif 2.87  
-Ganador: hrk 56% · empate 17% · Skif 27%  
+📊 **Escenarios** (Poisson por jugador, 85.132 partidos)  
+Goles esperados: curuza 3.30 · hrk 3.27  
+Ganador: curuza 40% · empate 18% · hrk 42%  
 Total: más de 6.5 goles 48% · menos 52%  
-Hándicap hrk: −1.5 39% · −2.5 25%  
+Hándicap curuza: −1.5 28% · −2.5 16%  
 🔎 **Claves**  
-• Forma: hrk ❌❌✅➖✅ | Skif ➖❌➖❌❌  
-• Partidos: hrk 1074 | Skif 882  
+• Forma: curuza ✅➖➖❌❌ | hrk ❌✅➖✅❌  
+• Partidos: curuza 1074 | hrk 1075  
 • Liga: Serie A  
-• Unibet: 1 1.61 · X 3.65 · 2 4.10 (sin margen 55%/24%/21%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 4.10 (+11%) · Paf España 4.10 (+11%)  
+• Unibet: 1 2.65 · X 3.90 · 2 1.93 (sin margen 33%/22%/45%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.65 (+5%) · Paf España 2.65 (+5%)  
 
-## KravaRK vs curuza — 29/11 · 05:02
+## Dov1n vs SpeciAL — 29/11 · 05:20
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana curuza** @ **2.25** (Unibet) · prob 49% vs casas 39% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Dov1n** @ **2.60** (Unibet) · prob 42% vs casas 34% · ventaja +9%
 
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 85.111 partidos)  
-Goles esperados: KravaRK 2.78 · curuza 3.35  
-Ganador: KravaRK 32% · empate 19% · curuza 49%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap curuza: −1.5 35% · −2.5 21%  
+📊 **Escenarios** (Poisson por jugador, 85.132 partidos)  
+Goles esperados: Dov1n 3.36 · SpeciAL 3.48  
+Ganador: Dov1n 42% · empate 18% · SpeciAL 40%  
+Total: más de 6.5 goles 53% · menos 47%  
+Hándicap SpeciAL: −1.5 29% · −2.5 18%  
 🔎 **Claves**  
-• Forma: KravaRK ✅❌➖➖❌ | curuza ❌✅➖➖❌  
-• Partidos: KravaRK 636 | curuza 1073  
-• Liga: Serie A  
-• Unibet: 1 2.14 · X 4.20 · 2 2.25 (sin margen 41%/21%/39%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.25 (+10%) · Paf España 2.25 (+10%)  
+• Forma: Dov1n ✅✅✅❌➖ | SpeciAL ✅✅➖❌➖  
+• Partidos: Dov1n 1258 | SpeciAL 1193  
+• Liga: Champions League B  
+• Unibet: 1 2.60 · X 4.60 · 2 1.85 (sin margen 34%/19%/47%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.60 (+9%) · Paf España 2.60 (+9%)  
 

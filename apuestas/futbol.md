@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 04:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 05:06 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Mito vs V-Varen Nagasaki — 29/11 · 06:00
 
