@@ -7512,29 +7512,53 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1641379524,2026-11-29 17:00:00+00:00,ATP Challenger Bogota - Qualifiers,Michael Beltran Rubio,Gray Voelzke,moneyline,,7.45,1.0767,,,,2026-11-29 16:49:28.821808+00:00
 1641379524,2026-11-29 17:00:00+00:00,ATP Challenger Bogota - Qualifiers,Michael Beltran Rubio,Gray Voelzke,spread,1.5,3.65,1.277,,,,2026-11-29 16:49:28.821808+00:00
 1641379524,2026-11-29 17:00:00+00:00,ATP Challenger Bogota - Qualifiers,Michael Beltran Rubio,Gray Voelzke,total,2.5,,,,4.67,1.1869,2026-11-29 16:49:28.821808+00:00
-1641379521,2026-11-29 21:00:00+00:00,ATP Challenger Temuco - Qualifiers,Lawrence Bataljin,Ignacio Antonio Becerra Otarola,moneyline,,5.97,1.1168,,,,2026-11-29 17:50:00.271086+00:00
-1641379521,2026-11-29 21:00:00+00:00,ATP Challenger Temuco - Qualifiers,Lawrence Bataljin,Ignacio Antonio Becerra Otarola,spread,1.5,2.97,1.3876,,,,2026-11-29 17:50:00.271086+00:00
-1641379521,2026-11-29 21:00:00+00:00,ATP Challenger Temuco - Qualifiers,Lawrence Bataljin,Ignacio Antonio Becerra Otarola,total,2.5,,,,3.9,1.2488,2026-11-29 17:50:00.271086+00:00
-1641388110,2026-11-29 19:00:00+00:00,ATP Challenger Temuco - Qualifiers,Ignacio Carou,Diego Fernandez Flores,moneyline,,3.3,1.3257,,,,2026-11-29 17:50:00.271086+00:00
-1641388110,2026-11-29 19:00:00+00:00,ATP Challenger Temuco - Qualifiers,Ignacio Carou,Diego Fernandez Flores,spread,1.5,2.09,1.7299,,,,2026-11-29 17:50:00.271086+00:00
-1641388110,2026-11-29 19:00:00+00:00,ATP Challenger Temuco - Qualifiers,Ignacio Carou,Diego Fernandez Flores,total,2.5,,,,3.29,1.3268,2026-11-29 17:50:00.271086+00:00
-1641392671,2026-11-29 19:03:00+00:00,Davis Cup - Doubles,Matteo Berrettini / Andrea Vavassori,Marcel Granollers / Pedro Martinez Portero,moneyline,,1.9091,1.9091,,,,2026-11-29 17:50:00.271086+00:00
-1641388118,2026-11-29 19:00:00+00:00,ATP Challenger Temuco - Qualifiers,Nicolas Villalon,Benjamin Perez Mora,moneyline,,1.1151,6.02,,,,2026-11-29 17:50:00.271086+00:00
-1641388118,2026-11-29 19:00:00+00:00,ATP Challenger Temuco - Qualifiers,Nicolas Villalon,Benjamin Perez Mora,spread,-1.5,1.3831,2.99,,,,2026-11-29 17:50:00.271086+00:00
-1641388118,2026-11-29 19:00:00+00:00,ATP Challenger Temuco - Qualifiers,Nicolas Villalon,Benjamin Perez Mora,total,2.5,,,,3.94,1.2445,2026-11-29 17:50:00.271086+00:00
-1641385435,2026-11-29 19:00:00+00:00,ATP Challenger Temuco - Qualifiers,Axel Nefve,Jayson Blando,moneyline,,1.0524,9.26,,,,2026-11-29 17:50:00.271086+00:00
-1641385435,2026-11-29 19:00:00+00:00,ATP Challenger Temuco - Qualifiers,Axel Nefve,Jayson Blando,spread,-1.5,1.2494,3.89,,,,2026-11-29 17:50:00.271086+00:00
-1641385435,2026-11-29 19:00:00+00:00,ATP Challenger Temuco - Qualifiers,Axel Nefve,Jayson Blando,total,2.5,,,,4.65,1.188,2026-11-29 17:50:00.271086+00:00
-1641388208,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Jannik Maute,Wojciech Marek,moneyline,,1.8929,1.8929,,,,2026-11-29 17:50:00.271086+00:00
-1641388208,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Jannik Maute,Wojciech Marek,spread,-1.5,2.85,1.4167,,,,2026-11-29 17:50:00.271086+00:00
-1641388208,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Jannik Maute,Wojciech Marek,total,2.5,,,,2.56,1.5025,2026-11-29 17:50:00.271086+00:00
-1641388116,2026-11-29 21:00:00+00:00,ATP Challenger Temuco - Qualifiers,Federico Aguilar Cardozo,Vitor Costa Goncalves,moneyline,,1.0324,12.07,,,,2026-11-29 17:50:00.271086+00:00
-1641374554,2026-11-29 21:00:00+00:00,ITF Men Santa Cruz - Final,Murkel Dellien,Ignacio Monzon,moneyline,,1.2513,4.02,,,,2026-11-29 17:50:00.271086+00:00
-1641374554,2026-11-29 21:00:00+00:00,ITF Men Santa Cruz - Final,Murkel Dellien,Ignacio Monzon,spread,-1.5,1.7246,2.14,,,,2026-11-29 17:50:00.271086+00:00
-1641374554,2026-11-29 21:00:00+00:00,ITF Men Santa Cruz - Final,Murkel Dellien,Ignacio Monzon,total,2.5,,,,2.91,1.4202,2026-11-29 17:50:00.271086+00:00
-1641385414,2026-11-29 18:00:00+00:00,ATP Challenger San Salvador - Final,Timo Legout,Luis Carlos Alvarez,moneyline,,1.5618,2.54,,,,2026-11-29 17:50:00.271086+00:00
-1641385414,2026-11-29 18:00:00+00:00,ATP Challenger San Salvador - Final,Timo Legout,Luis Carlos Alvarez,spread,-1.5,2.33,1.6536,,,,2026-11-29 17:50:00.271086+00:00
-1641385414,2026-11-29 18:00:00+00:00,ATP Challenger San Salvador - Final,Timo Legout,Luis Carlos Alvarez,total,2.5,,,,2.62,1.5319,2026-11-29 17:50:00.271086+00:00
-1641388393,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Rares Teodor Pieleanu,Joshua Charlton,moneyline,,1.8929,1.8929,,,,2026-11-29 17:50:00.271086+00:00
-1641388393,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Rares Teodor Pieleanu,Joshua Charlton,spread,-1.5,2.82,1.4237,,,,2026-11-29 17:50:00.271086+00:00
-1641388393,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Rares Teodor Pieleanu,Joshua Charlton,total,2.5,,,,2.64,1.4762,2026-11-29 17:50:00.271086+00:00
+1641388110,2026-11-29 19:00:00+00:00,ATP Challenger Temuco - Qualifiers,Ignacio Carou,Diego Fernandez Flores,moneyline,,3.3,1.3257,,,,2026-11-29 17:20:16.828564+00:00
+1641388110,2026-11-29 19:00:00+00:00,ATP Challenger Temuco - Qualifiers,Ignacio Carou,Diego Fernandez Flores,spread,1.5,2.09,1.7299,,,,2026-11-29 17:20:16.828564+00:00
+1641388110,2026-11-29 19:00:00+00:00,ATP Challenger Temuco - Qualifiers,Ignacio Carou,Diego Fernandez Flores,total,2.5,,,,3.29,1.3268,2026-11-29 17:20:16.828564+00:00
+1641385414,2026-11-29 18:00:00+00:00,ATP Challenger San Salvador - Final,Timo Legout,Luis Carlos Alvarez,moneyline,,1.5682,2.53,,,,2026-11-29 17:20:16.828564+00:00
+1641385414,2026-11-29 18:00:00+00:00,ATP Challenger San Salvador - Final,Timo Legout,Luis Carlos Alvarez,spread,-1.5,2.34,1.6494,,,,2026-11-29 17:20:16.828564+00:00
+1641385414,2026-11-29 18:00:00+00:00,ATP Challenger San Salvador - Final,Timo Legout,Luis Carlos Alvarez,total,2.5,,,,2.62,1.5319,2026-11-29 17:20:16.828564+00:00
+1641385435,2026-11-29 19:00:00+00:00,ATP Challenger Temuco - Qualifiers,Axel Nefve,Jayson Blando,moneyline,,1.0524,9.26,,,,2026-11-29 17:20:16.828564+00:00
+1641385435,2026-11-29 19:00:00+00:00,ATP Challenger Temuco - Qualifiers,Axel Nefve,Jayson Blando,spread,-1.5,1.2494,3.89,,,,2026-11-29 17:20:16.828564+00:00
+1641385435,2026-11-29 19:00:00+00:00,ATP Challenger Temuco - Qualifiers,Axel Nefve,Jayson Blando,total,2.5,,,,4.65,1.188,2026-11-29 17:20:16.828564+00:00
+1641396040,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Matteo Sciahbasi,Vardan Manukyan,moneyline,,1.2857,3.58,,,,2026-11-29 18:18:39.751929+00:00
+1641396040,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Matteo Sciahbasi,Vardan Manukyan,spread,-1.5,1.7407,2.08,,,,2026-11-29 18:18:39.751929+00:00
+1641396040,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Matteo Sciahbasi,Vardan Manukyan,total,2.5,,,,3.0,1.3831,2026-11-29 18:18:39.751929+00:00
+1641396066,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Niklas Guttau,Oliver Okonkwo,moneyline,,2.21,1.6579,,,,2026-11-29 18:18:39.751929+00:00
+1641396066,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Niklas Guttau,Oliver Okonkwo,spread,1.5,1.565,2.39,,,,2026-11-29 18:18:39.751929+00:00
+1641396066,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Niklas Guttau,Oliver Okonkwo,total,2.5,,,,2.72,1.4505,2026-11-29 18:18:39.751929+00:00
+1641388603,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Luca Castagnola,Ioannis Kountourakis,moneyline,,1.5025,2.55,,,,2026-11-29 18:18:39.751929+00:00
+1641388603,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Luca Castagnola,Ioannis Kountourakis,spread,-1.5,2.17,1.6803,,,,2026-11-29 18:18:39.751929+00:00
+1641388603,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Luca Castagnola,Ioannis Kountourakis,total,2.5,,,,2.66,1.4673,2026-11-29 18:18:39.751929+00:00
+1641388116,2026-11-29 21:00:00+00:00,ATP Challenger Temuco - Qualifiers,Federico Aguilar Cardozo,Vitor Costa Goncalves,moneyline,,1.0324,12.07,,,,2026-11-29 18:18:39.751929+00:00
+1641388118,2026-11-29 19:00:00+00:00,ATP Challenger Temuco - Qualifiers,Nicolas Villalon,Benjamin Perez Mora,moneyline,,1.1151,6.02,,,,2026-11-29 18:18:39.751929+00:00
+1641388118,2026-11-29 19:00:00+00:00,ATP Challenger Temuco - Qualifiers,Nicolas Villalon,Benjamin Perez Mora,spread,-1.5,1.3831,2.99,,,,2026-11-29 18:18:39.751929+00:00
+1641388118,2026-11-29 19:00:00+00:00,ATP Challenger Temuco - Qualifiers,Nicolas Villalon,Benjamin Perez Mora,total,2.5,,,,3.94,1.2445,2026-11-29 18:18:39.751929+00:00
+1641379521,2026-11-29 21:00:00+00:00,ATP Challenger Temuco - Qualifiers,Lawrence Bataljin,Ignacio Antonio Becerra Otarola,moneyline,,5.97,1.1168,,,,2026-11-29 18:18:39.751929+00:00
+1641379521,2026-11-29 21:00:00+00:00,ATP Challenger Temuco - Qualifiers,Lawrence Bataljin,Ignacio Antonio Becerra Otarola,spread,1.5,2.97,1.3876,,,,2026-11-29 18:18:39.751929+00:00
+1641379521,2026-11-29 21:00:00+00:00,ATP Challenger Temuco - Qualifiers,Lawrence Bataljin,Ignacio Antonio Becerra Otarola,total,2.5,,,,3.9,1.2488,2026-11-29 18:18:39.751929+00:00
+1641388616,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Lorenzo Rottoli,Vladislav Melnic,moneyline,,1.4082,2.89,,,,2026-11-29 18:18:39.751929+00:00
+1641388616,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Lorenzo Rottoli,Vladislav Melnic,spread,-1.5,1.9346,1.8547,,,,2026-11-29 18:18:39.751929+00:00
+1641388616,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Lorenzo Rottoli,Vladislav Melnic,total,2.5,,,,2.84,1.4184,2026-11-29 18:18:39.751929+00:00
+1641395966,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Leo Raquillet,Bruno Pujol Navarro,moneyline,,1.188,4.65,,,,2026-11-29 18:18:39.751929+00:00
+1641395966,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Leo Raquillet,Bruno Pujol Navarro,spread,-1.5,1.5525,2.43,,,,2026-11-29 18:18:39.751929+00:00
+1641395966,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Leo Raquillet,Bruno Pujol Navarro,total,2.5,,,,3.25,1.3333,2026-11-29 18:18:39.751929+00:00
+1641388393,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Rares Teodor Pieleanu,Joshua Charlton,moneyline,,1.8929,1.8929,,,,2026-11-29 18:18:39.751929+00:00
+1641388393,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Rares Teodor Pieleanu,Joshua Charlton,spread,-1.5,2.82,1.4237,,,,2026-11-29 18:18:39.751929+00:00
+1641388393,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Rares Teodor Pieleanu,Joshua Charlton,total,2.5,,,,2.64,1.4762,2026-11-29 18:18:39.751929+00:00
+1641392671,2026-11-29 19:08:00+00:00,Davis Cup - Doubles,Matteo Berrettini / Andrea Vavassori,Marcel Granollers / Pedro Martinez Portero,moneyline,,1.9009,1.9174,,,,2026-11-29 18:18:39.751929+00:00
+1641392666,2026-11-30 09:00:00+00:00,ATP Challenger Trnava - Qualifiers,Gavin Young,Brian Bozemoj,moneyline,,1.155,5.14,,,,2026-11-29 18:18:39.751929+00:00
+1641392666,2026-11-30 09:00:00+00:00,ATP Challenger Trnava - Qualifiers,Gavin Young,Brian Bozemoj,spread,-1.5,1.495,2.58,,,,2026-11-29 18:18:39.751929+00:00
+1641392666,2026-11-30 09:00:00+00:00,ATP Challenger Trnava - Qualifiers,Gavin Young,Brian Bozemoj,total,2.5,,,,3.38,1.3135,2026-11-29 18:18:39.751929+00:00
+1641396041,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Imanol Lopez Morillo,Jacopo Bilardo,moneyline,,1.4386,2.77,,,,2026-11-29 18:18:39.751929+00:00
+1641396041,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Imanol Lopez Morillo,Jacopo Bilardo,spread,-1.5,2.09,1.7353,,,,2026-11-29 18:18:39.751929+00:00
+1641396041,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Imanol Lopez Morillo,Jacopo Bilardo,total,2.5,,,,2.64,1.4762,2026-11-29 18:18:39.751929+00:00
+1641374554,2026-11-29 21:00:00+00:00,ITF Men Santa Cruz - Final,Murkel Dellien,Ignacio Monzon,moneyline,,1.2513,4.02,,,,2026-11-29 18:18:39.751929+00:00
+1641374554,2026-11-29 21:00:00+00:00,ITF Men Santa Cruz - Final,Murkel Dellien,Ignacio Monzon,spread,-1.5,1.7246,2.14,,,,2026-11-29 18:18:39.751929+00:00
+1641374554,2026-11-29 21:00:00+00:00,ITF Men Santa Cruz - Final,Murkel Dellien,Ignacio Monzon,total,2.5,,,,2.91,1.4202,2026-11-29 18:18:39.751929+00:00
+1641395956,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Maxim Zhukov,Filippo Francesco Garbero,moneyline,,1.2611,3.78,,,,2026-11-29 18:18:39.751929+00:00
+1641395956,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Maxim Zhukov,Filippo Francesco Garbero,spread,-1.5,1.6993,2.14,,,,2026-11-29 18:18:39.751929+00:00
+1641395956,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Maxim Zhukov,Filippo Francesco Garbero,total,2.5,,,,3.03,1.3759,2026-11-29 18:18:39.751929+00:00
+1641388208,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Jannik Maute,Wojciech Marek,moneyline,,1.8929,1.8929,,,,2026-11-29 18:18:39.751929+00:00
+1641388208,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Jannik Maute,Wojciech Marek,spread,-1.5,2.85,1.4167,,,,2026-11-29 18:18:39.751929+00:00
+1641388208,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Jannik Maute,Wojciech Marek,total,2.5,,,,2.56,1.5025,2026-11-29 18:18:39.751929+00:00
