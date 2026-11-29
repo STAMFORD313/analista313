@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 07:07 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 07:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Machida vs Verdy — 29/11 · 08:00
 

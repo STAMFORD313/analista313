@@ -85234,34 +85234,34 @@ id,tournament_id,club1,club2,ht1,ht2
 2403331,263453,Napoli,Juventus,,
 2403332,263453,Sassuolo,Napoli,,
 2403333,263453,Bologna,Roma,,
-2404507,263509,Denmark,USA,1,1
-2404508,263509,Sweden,Mexico,3,2
-2404509,263509,Mexico,Denmark,0,1
-2404510,263509,USA,Ghana,0,1
-2404511,263509,Ghana,Mexico,0,2
-2404512,263509,Denmark,Sweden,1,1
-2404513,263509,Sweden,Ghana,1,2
-2404514,263509,Mexico,USA,5,1
-2404515,263509,USA,Sweden,3,1
-2404516,263509,Ghana,Denmark,1,1
-2404517,263509,USA,Denmark,3,0
-2404518,263509,Mexico,Sweden,2,3
-2404519,263509,Denmark,Mexico,0,2
-2404520,263509,Ghana,USA,2,3
-2404521,263509,Mexico,Ghana,0,1
-2404522,263509,Sweden,Denmark,1,0
+2404507,263509,Denmark,USA,1.0,1.0
+2404508,263509,Sweden,Mexico,3.0,2.0
+2404509,263509,Mexico,Denmark,0.0,1.0
+2404510,263509,USA,Ghana,0.0,1.0
+2404511,263509,Ghana,Mexico,0.0,2.0
+2404512,263509,Denmark,Sweden,1.0,1.0
+2404513,263509,Sweden,Ghana,1.0,2.0
+2404514,263509,Mexico,USA,5.0,1.0
+2404515,263509,USA,Sweden,3.0,1.0
+2404516,263509,Ghana,Denmark,1.0,1.0
+2404517,263509,USA,Denmark,3.0,0.0
+2404518,263509,Mexico,Sweden,2.0,3.0
+2404519,263509,Denmark,Mexico,0.0,2.0
+2404520,263509,Ghana,USA,2.0,3.0
+2404521,263509,Mexico,Ghana,0.0,1.0
+2404522,263509,Sweden,Denmark,1.0,0.0
 2404523,263509,Ghana,Sweden,,
 2404524,263509,USA,Mexico,,
 2404525,263509,Sweden,USA,,
 2404526,263509,Denmark,Ghana,,
-2405207,263556,Tottenham,Arsenal,3,4
-2405208,263556,Liverpool,Chelsea,2,3
-2405209,263556,Chelsea,Tottenham,4,1
-2405210,263556,Arsenal,Man City,4,1
-2405211,263556,Man City,Chelsea,1,1
-2405212,263556,Tottenham,Liverpool,0,2
-2405213,263556,Liverpool,Man City,2,3
-2405214,263556,Chelsea,Arsenal,6,2
+2405207,263556,Tottenham,Arsenal,3.0,4.0
+2405208,263556,Liverpool,Chelsea,2.0,3.0
+2405209,263556,Chelsea,Tottenham,4.0,1.0
+2405210,263556,Arsenal,Man City,4.0,1.0
+2405211,263556,Man City,Chelsea,1.0,1.0
+2405212,263556,Tottenham,Liverpool,0.0,2.0
+2405213,263556,Liverpool,Man City,2.0,3.0
+2405214,263556,Chelsea,Arsenal,6.0,2.0
 2405215,263556,Arsenal,Liverpool,,
 2405216,263556,Man City,Tottenham,,
 2405217,263556,Arsenal,Tottenham,,
@@ -85274,3 +85274,63 @@ id,tournament_id,club1,club2,ht1,ht2
 2405224,263556,Arsenal,Chelsea,,
 2405225,263556,Liverpool,Arsenal,,
 2405226,263556,Tottenham,Man City,,
+2404607,263523,France,England,1,0
+2404608,263523,Argentina,Brazil,1,3
+2404609,263523,Brazil,France,1,3
+2404610,263523,England,Spain,0,3
+2404611,263523,Spain,Brazil,2,2
+2404612,263523,France,Argentina,2,1
+2404613,263523,Argentina,Spain,1,1
+2404614,263523,Brazil,England,3,0
+2404615,263523,England,Argentina,0,0
+2404616,263523,Spain,France,0,0
+2404617,263523,England,France,,
+2404618,263523,Brazil,Argentina,,
+2404619,263523,France,Brazil,,
+2404620,263523,Spain,England,,
+2404621,263523,Brazil,Spain,,
+2404622,263523,Argentina,France,,
+2404623,263523,Spain,Argentina,,
+2404624,263523,England,Brazil,,
+2404625,263523,Argentina,England,,
+2404626,263523,France,Spain,,
+2404847,263549,Leipzig,Bayern Munchen,1,3
+2404848,263549,Frankfurt,B Dortmund,3,1
+2404849,263549,B Dortmund,Leipzig,3,1
+2404850,263549,Bayern Munchen,Stuttgart,2,1
+2404851,263549,Stuttgart,B Dortmund,0,1
+2404852,263549,Leipzig,Frankfurt,0,3
+2404853,263549,Frankfurt,Stuttgart,2,0
+2404854,263549,B Dortmund,Bayern Munchen,4,1
+2404855,263549,Bayern Munchen,Frankfurt,1,1
+2404856,263549,Stuttgart,Leipzig,3,0
+2404857,263549,Bayern Munchen,Leipzig,1,1
+2404858,263549,B Dortmund,Frankfurt,0,2
+2404859,263549,Leipzig,B Dortmund,,
+2404860,263549,Stuttgart,Bayern Munchen,,
+2404861,263549,B Dortmund,Stuttgart,,
+2404862,263549,Frankfurt,Leipzig,,
+2404863,263549,Stuttgart,Frankfurt,,
+2404864,263549,Bayern Munchen,B Dortmund,,
+2404865,263549,Frankfurt,Bayern Munchen,,
+2404866,263549,Leipzig,Stuttgart,,
+2405717,263584,Inter Miami CF,Atlanta United,1,2
+2405943,263584,LA Galaxy,Los Angeles FC,1,1
+2405944,263584,Los Angeles FC,Inter Miami CF,3,3
+2405720,263584,Atlanta United,Seattle Sounders FC,1,1
+2405945,263584,Seattle Sounders FC,Los Angeles FC,2,1
+2405722,263584,Inter Miami CF,LA Galaxy,0,0
+2405723,263584,LA Galaxy,Seattle Sounders FC,1,2
+2405946,263584,Los Angeles FC,Atlanta United,1,0
+2405725,263584,Atlanta United,LA Galaxy,,
+2405726,263584,Seattle Sounders FC,Inter Miami CF,,
+2405727,263584,Atlanta United,Inter Miami CF,,
+2405947,263584,Los Angeles FC,LA Galaxy,,
+2405948,263584,Inter Miami CF,Los Angeles FC,,
+2405730,263584,Seattle Sounders FC,Atlanta United,,
+2405949,263584,Los Angeles FC,Seattle Sounders FC,,
+2405732,263584,LA Galaxy,Inter Miami CF,,
+2405733,263584,Seattle Sounders FC,LA Galaxy,,
+2405950,263584,Atlanta United,Los Angeles FC,,
+2405735,263584,LA Galaxy,Atlanta United,,
+2405736,263584,Inter Miami CF,Seattle Sounders FC,,

@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/11/2026 07:07 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 07:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Uncle vs d1pseN — 29/11 · 07:09
+## kanufriev vs saportj — 29/11 · 07:38
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Uncle** @ **3.25** (Unibet) · prob 43% vs casas 27% · ventaja +40%
+👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **5.75** (Unibet) · prob 21% vs casas 15% · ventaja +22%
 
-- ❌ Valor: ventaja +40% (mín. 18% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +22% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 85.252 partidos)  
+Goles esperados: kanufriev 2.49 · saportj 2.57  
+Ganador: kanufriev 37% · empate 21% · saportj 42%  
+Total: más de 5.5 goles 39% · menos 61%  
+Hándicap saportj: −1.5 26% · −2.5 14%  
+🔎 **Claves**  
+• Forma: kanufriev ❌❌❌➖➖ | saportj ❌❌✅❌✅  
+• Partidos: kanufriev 226 | saportj 1251  
+• Liga: MLS  
+• Unibet: 1 1.77 · X 5.75 · 2 2.50 (sin margen 50%/15%/35%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.75 (+22%) · Paf España 5.75 (+22%)  
+
+## mko1919 vs Uncle — 29/11 · 07:45
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana mko1919** @ **5.30** (Unibet) · prob 23% vs casas 16% · ventaja +23%
+
+- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 85.223 partidos)  
-Goles esperados: Uncle 2.46 · d1pseN 2.33  
-Ganador: Uncle 43% · empate 22% · d1pseN 35%  
-Total: más de 4.5 goles 52% · menos 48%  
-Hándicap Uncle: −1.5 26% · −2.5 13%  
+📊 **Escenarios** (Poisson por jugador, 85.252 partidos)  
+Goles esperados: mko1919 2.33 · Uncle 3.06  
+Ganador: mko1919 23% · empate 19% · Uncle 58%  
+Total: más de 5.5 goles 45% · menos 55%  
+Hándicap Uncle: −1.5 36% · −2.5 22%  
 🔎 **Claves**  
-• Forma: Uncle ✅✅✅➖➖ | d1pseN ❌➖❌✅❌  
-• Partidos: Uncle 930 | d1pseN 390  
+• Forma: mko1919 ✅➖➖❌❌ | Uncle ✅➖➖✅✅  
+• Partidos: mko1919 1476 | Uncle 932  
 • Liga: World Cup A  
-• Unibet: 1 3.25 · X 2.15 · 2 2.63 (sin margen 27%/40%/33%) · ventaja +40%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.25 (+40%) · Paf España 3.25 (+40%)  
+• Unibet: 1 5.30 · X 3.75 · 2 1.43 (sin margen 16%/23%/61%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.30 (+23%) · Paf España 5.30 (+23%)  
 
-## cl1vlind vs A1ose — 29/11 · 07:24
+## Totti vs Ganger_29 — 29/11 · 08:06
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana cl1vlind** @ **2.90** (Unibet) · prob 45% vs casas 30% · ventaja +32%
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Totti** @ **2.75** (Unibet) · prob 42% vs casas 31% · ventaja +16%
 
-- ❌ Valor: ventaja +32% (mín. 16% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 85.223 partidos)  
-Goles esperados: cl1vlind 3.48 · A1ose 3.25  
-Ganador: cl1vlind 45% · empate 18% · A1ose 37%  
-Total: más de 6.5 goles 51% · menos 49%  
-Hándicap cl1vlind: −1.5 31% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 85.252 partidos)  
+Goles esperados: Totti 3.25 · Ganger_29 3.05  
+Ganador: Totti 42% · empate 19% · Ganger_29 39%  
+Total: más de 6.5 goles 44% · menos 56%  
+Hándicap Totti: −1.5 30% · −2.5 17%  
 🔎 **Claves**  
-• Forma: cl1vlind ❌✅✅✅✅ | A1ose ➖❌❌❌❌  
-• Partidos: cl1vlind 960 | A1ose 1302  
-• Liga: Europa League  
-• Unibet: 1 2.90 · X 2.63 · 2 2.32 (sin margen 30%/33%/37%) · ventaja +32%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.90 (+32%) · Paf España 2.90 (+32%)  
-
-## Totti vs Hyper — 29/11 · 07:30
-
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Totti** @ **2.70** (Unibet) · prob 50% vs casas 32% · ventaja +36%
-
-- ❌ Valor: ventaja +36% (mín. 17% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 85.223 partidos)  
-Goles esperados: Totti 3.71 · Hyper 3.48  
-Ganador: Totti 50% · empate 17% · Hyper 33%  
-Total: más de 7.5 goles 43% · menos 57%  
-Hándicap Totti: −1.5 31% · −2.5 19%  
-🔎 **Claves**  
-• Forma: Totti ✅✅✅✅➖ | Hyper ❌✅❌❌❌  
-• Partidos: Totti 1265 | Hyper 802  
+• Forma: Totti ✅✅➖❌➖ | Ganger_29 ✅❌✅➖✅  
+• Partidos: Totti 1267 | Ganger_29 1177  
 • Liga: Bundesliga  
-• Unibet: 1 2.70 · X 4.25 · 2 1.86 (sin margen 32%/21%/47%) · ventaja +36%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.70 (+36%) · Paf España 2.70 (+36%)  
+• Unibet: 1 2.75 · X 3.40 · 2 2.00 (sin margen 31%/25%/43%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.75 (+16%) · Paf España 2.75 (+16%)  
 

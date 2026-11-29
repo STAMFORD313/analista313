@@ -227,6 +227,7 @@ id,date,event,home,away,hs,as,res
 401858538,2026-11-29T00:00Z,Purdue Boilermakers at Indiana Hoosiers,Indiana Hoosiers,Purdue Boilermakers,41,14,1.0
 401856873,2026-11-29T02:00Z,Arizona State Sun Devils at Arizona Wildcats,Arizona Wildcats,Arizona State Sun Devils,42,21,1.0
 401856763,2026-11-28T21:15Z,Oklahoma Sooners at Missouri Tigers,Missouri Tigers,Oklahoma Sooners,31,34,0.0
+401856874,2026-11-29T02:30Z,Baylor Bears at Houston Cougars,Houston Cougars,Baylor Bears,30,27,1.0
 401856761,2026-11-28T17:00Z,Louisville Cardinals at Kentucky Wildcats,Kentucky Wildcats,Louisville Cardinals,24,21,1.0
 401858540,2026-11-28T17:00Z,Michigan Wolverines at Ohio State Buckeyes,Ohio State Buckeyes,Michigan Wolverines,45,0,1.0
 401858313,2026-11-28T17:00Z,NC State Wolfpack at North Carolina Tar Heels,North Carolina Tar Heels,NC State Wolfpack,35,6,1.0
@@ -264,3 +265,5 @@ id,date,event,home,away,hs,as,res
 401860929,2026-11-28T23:30Z,San Diego State Aztecs at Washington State Cougars,Washington State Cougars,San Diego State Aztecs,20,14,1.0
 401858315,2026-11-29T00:30Z,Pittsburgh Panthers at California Golden Bears,California Golden Bears,Pittsburgh Panthers,41,17,1.0
 401864548,2026-11-29T02:00Z,Nevada Wolf Pack at UNLV Rebels,UNLV Rebels,Nevada Wolf Pack,34,14,1.0
+401860928,2026-11-29T02:30Z,Texas State Bobcats at Utah State Aggies,Utah State Aggies,Texas State Bobcats,37,31,1.0
+401860927,2026-11-29T03:00Z,Oregon State Beavers at Fresno State Bulldogs,Fresno State Bulldogs,Oregon State Beavers,10,38,0.0
