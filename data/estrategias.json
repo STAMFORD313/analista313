@@ -1,6 +1,6 @@
 {
- "fecha": "2026-11-29 19:24",
- "n": 7291,
+ "fecha": "2026-11-29 19:55",
+ "n": 7295,
  "rentables": [
   {
    "segmento": "mercado=1X2 · cuota=≤1.5 · ventaja=<0",
@@ -328,11 +328,11 @@
   },
   {
    "segmento": "ventaja=5-15%",
-   "n": 1820,
-   "roi": -0.0917,
+   "n": 1821,
+   "roi": -0.0912,
    "se": 0.0339,
-   "roi_antigua": -0.0743,
-   "roi_nueva": -0.1127,
+   "roi_antigua": -0.0761,
+   "roi_nueva": -0.1094,
    "clv": -0.0138,
    "clv_se": 0.011,
    "clv_n": 70
@@ -394,11 +394,11 @@
   },
   {
    "segmento": "mercado=1X2 · ventaja=5-15%",
-   "n": 1694,
-   "roi": -0.0865,
+   "n": 1695,
+   "roi": -0.0859,
    "se": 0.0356,
-   "roi_antigua": -0.0682,
-   "roi_nueva": -0.1086,
+   "roi_antigua": -0.0702,
+   "roi_nueva": -0.1051,
    "clv": -0.0131,
    "clv_se": 0.0094,
    "clv_n": 51
@@ -438,19 +438,19 @@
   },
   {
    "segmento": "deporte=🎮⚽ · mercado=1X2 · ventaja=5-15%",
-   "n": 1643,
-   "roi": -0.0833,
-   "se": 0.0365,
-   "roi_antigua": -0.0607,
-   "roi_nueva": -0.111
+   "n": 1644,
+   "roi": -0.0828,
+   "se": 0.0364,
+   "roi_antigua": -0.0628,
+   "roi_nueva": -0.1074
   },
   {
    "segmento": "deporte=🎮⚽ · ventaja=5-15%",
-   "n": 1643,
-   "roi": -0.0833,
-   "se": 0.0365,
-   "roi_antigua": -0.0607,
-   "roi_nueva": -0.111
+   "n": 1644,
+   "roi": -0.0828,
+   "se": 0.0364,
+   "roi_antigua": -0.0628,
+   "roi_nueva": -0.1074
   },
   {
    "segmento": "deporte=🎮",
@@ -498,11 +498,11 @@
   },
   {
    "segmento": "cuota=1.5-2",
-   "n": 2273,
-   "roi": -0.0405,
+   "n": 2274,
+   "roi": -0.0402,
    "se": 0.0187,
    "roi_antigua": -0.0693,
-   "roi_nueva": -0.0117,
+   "roi_nueva": -0.0109,
    "clv": -0.0263,
    "clv_se": 0.0035,
    "clv_n": 386
@@ -531,11 +531,11 @@
   },
   {
    "segmento": "mercado=1X2",
-   "n": 3297,
-   "roi": -0.0545,
+   "n": 3301,
+   "roi": -0.0537,
    "se": 0.0262,
-   "roi_antigua": -0.0847,
-   "roi_nueva": -0.0192,
+   "roi_antigua": -0.0857,
+   "roi_nueva": -0.0163,
    "clv": 0.0155,
    "clv_se": 0.0039,
    "clv_n": 427
