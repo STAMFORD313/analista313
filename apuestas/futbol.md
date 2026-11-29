@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 16:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 16:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Sion vs Young Boys — 29/11 · 16:30
 

@@ -35160,3 +35160,6 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 194065,134421,imperial-vs-parivision-29-11-2026,2026-11-29T10:05:00.000+00:00,s,3,6268,PGL Major Singapore 2026 Stage 2,1430,8171,Imperial,PARIVISION,1,de_dust2,1430,13.0,7.0
 194067,134422,fut-cs2-vs-astralis-29-11-2026,2026-11-29T10:25:00.000+00:00,s,3,6268,PGL Major Singapore 2026 Stage 2,20832,794,FUT,Astralis,2,de_mirage,20832,13.0,9.0
 194068,134422,fut-cs2-vs-astralis-29-11-2026,2026-11-29T10:25:00.000+00:00,s,3,6268,PGL Major Singapore 2026 Stage 2,20832,794,FUT,Astralis,1,de_dust2,20832,13.0,11.0
+194335,134531,butterfly-vs-baks-esports-29-11-2026,2026-11-29T12:00:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,24855,2924,Butterfly,BAKS,3,de_nuke,24855,13.0,10.0
+194336,134531,butterfly-vs-baks-esports-29-11-2026,2026-11-29T12:00:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,24855,2924,Butterfly,BAKS,2,de_cache,2924,13.0,9.0
+194337,134531,butterfly-vs-baks-esports-29-11-2026,2026-11-29T12:00:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,24855,2924,Butterfly,BAKS,1,de_inferno,24855,13.0,9.0

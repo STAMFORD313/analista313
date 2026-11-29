@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/11/2026 16:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Jokadinho vs Lx7ss — 29/11 · 16:22
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Jokadinho** @ **2.16** (Unibet) · prob 50% vs casas 40% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 85.695 partidos)  
-Goles esperados: Jokadinho 3.78 · Lx7ss 3.39  
-Ganador: Jokadinho 50% · empate 17% · Lx7ss 33%  
-Total: más de 7.5 goles 43% · menos 57%  
-Hándicap Jokadinho: −1.5 33% · −2.5 21%  
-🔎 **Claves**  
-• Forma: Jokadinho ❌❌✅✅✅ | Lx7ss ❌✅✅➖❌  
-• Partidos: Jokadinho 1149 | Lx7ss 1298  
-• Liga: Serie A  
-• Unibet: 1 2.16 · X 4.80 · 2 2.10 (sin margen 40%/18%/41%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.16 (+7%) · Paf España 2.16 (+7%)  
+Actualizado 29/11/2026 16:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## mixes vs Mbaba — 29/11 · 16:28
 
@@ -77,4 +58,23 @@ Hándicap Jokadinho: −1.5 31% · −2.5 19%
 • Liga: Serie A  
 • Unibet: 1 2.63 · X 4.90 · 2 1.79 (sin margen 33%/18%/49%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.63 (+22%) · Paf España 2.63 (+22%)  
+
+## Shinobu vs kobak.jk — 29/11 · 17:02
+
+👀 candidata · 🎮⚽ FC 27 · A-League · **Gana Shinobu** @ **1.88** (Unibet) · prob 62% vs casas 46% · ventaja +18%
+
+- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 85.729 partidos)  
+Goles esperados: Shinobu 3.07 · kobak.jk 2.31  
+Ganador: Shinobu 63% · empate 18% · kobak.jk 20%  
+Total: más de 5.5 goles 45% · menos 55%  
+Hándicap Shinobu: −1.5 37% · −2.5 22%  
+🔎 **Claves**  
+• Forma: Shinobu ✅❌❌❌❌ | kobak.jk ❌❌➖✅❌  
+• Partidos: Shinobu 1842 | kobak.jk 425  
+• Liga: A-League  
+• Unibet: 1 1.88 · X 4.50 · 2 2.55 (sin margen 46%/19%/34%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.88 (+18%) · Paf España 1.88 (+18%)  
 
