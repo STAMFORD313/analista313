@@ -1,6 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 29/11/2026 03:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 03:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Louisville Cardinals vs Creighton Bluejays — 29/11 · 04:30
 
