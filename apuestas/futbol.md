@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 06:08 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 06:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kawasaki Frontale vs Gamba Osaka — 29/11 · 07:00
 
