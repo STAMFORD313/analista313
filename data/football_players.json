@@ -2,7 +2,7 @@
  "alpha": 0.05,
  "k": 12.0,
  "sub_w": 0.25,
- "n_test": 177908,
+ "n_test": 177952,
  "stats": {
   "goles": {
    "ll": 0.2709,
@@ -24,7 +24,7 @@
   },
   "asist": {
    "ll": 0.236,
-   "ll_media": 0.2499,
+   "ll_media": 0.2498,
    "ll_propia": 0.2443,
    "se_propia": 0.0004
   }
