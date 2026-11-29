@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 22:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 23:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Atletico-MG vs Vasco — 29/11 · 23:30
 

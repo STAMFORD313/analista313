@@ -86110,14 +86110,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2405854,263582,Brazil,Argentina,1.0,0.0
 2405855,263582,Argentina,Colombia,0.0,0.0
 2405856,263582,Uruguay,Ecuador,1.0,2.0
-2407709,263530,England,Spain,1,3
-2407710,263530,Brazil,France,0,3
-2407711,263530,Brazil,England,3,0
-2407712,263530,France,Spain,1,0
-2407713,263530,Spain,Brazil,0,2
-2407714,263530,France,England,2,1
-2407715,263530,England,Spain,2,1
-2407716,263530,Brazil,France,3,4
+2407709,263530,England,Spain,1.0,3.0
+2407710,263530,Brazil,France,0.0,3.0
+2407711,263530,Brazil,England,3.0,0.0
+2407712,263530,France,Spain,1.0,0.0
+2407713,263530,Spain,Brazil,0.0,2.0
+2407714,263530,France,England,2.0,1.0
+2407715,263530,England,Spain,2.0,1.0
+2407716,263530,Brazil,France,3.0,4.0
 2407717,263530,Brazil,England,,
 2407718,263530,France,Spain,,
 2407719,263530,Spain,Brazil,,
@@ -86128,14 +86128,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2407724,263530,France,Spain,,
 2407725,263530,Spain,Brazil,,
 2407726,263530,France,England,,
-2404768,263538,Sporting CP,Benfica,2,1
-2407781,263538,Braga,Porto,4,1
-2407782,263538,Braga,Sporting CP,2,2
-2407783,263538,Porto,Benfica,4,1
-2407784,263538,Benfica,Braga,0,2
-2407785,263538,Porto,Sporting CP,2,2
-2407786,263538,Sporting CP,Benfica,1,2
-2407787,263538,Braga,Porto,2,0
+2404768,263538,Sporting CP,Benfica,2.0,1.0
+2407781,263538,Braga,Porto,4.0,1.0
+2407782,263538,Braga,Sporting CP,2.0,2.0
+2407783,263538,Porto,Benfica,4.0,1.0
+2407784,263538,Benfica,Braga,0.0,2.0
+2407785,263538,Porto,Sporting CP,2.0,2.0
+2407786,263538,Sporting CP,Benfica,1.0,2.0
+2407787,263538,Braga,Porto,2.0,0.0
 2407788,263538,Braga,Sporting CP,,
 2407789,263538,Porto,Benfica,,
 2407790,263538,Benfica,Braga,,
