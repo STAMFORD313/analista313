@@ -4679,15 +4679,17 @@
     "away": "Grêmio",
     "txt": "Menos de 5.5 tarjetas",
     "odds": 2.5,
-    "p": 0.4161728218104019
+    "p": 0.4161728218104019,
+    "ok": false,
+    "por": "hubo 6 tarjetas"
    }
   ],
   "odds": 14.56,
   "p": 0.07996778250345389,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261129011824276624",
