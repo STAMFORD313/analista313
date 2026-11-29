@@ -85664,18 +85664,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2404924,263555,Aston Villa,Nottm Forest,,
 2404925,263555,Newcastle,Aston Villa,,
 2404926,263555,Man Utd,Brighton,,
-2404747,263544,Real Madrid,Atleti,2,2
-2404748,263544,Barcelona,Villarreal,1,0
-2404749,263544,Villarreal,Real Madrid,1,1
-2404750,263544,Atleti,Athletic Club,0,1
-2404751,263544,Athletic Club,Villarreal,2,4
-2404752,263544,Real Madrid,Barcelona,2,0
-2404753,263544,Barcelona,Athletic Club,1,2
-2404754,263544,Villarreal,Atleti,2,1
-2404755,263544,Atleti,Barcelona,1,4
-2404756,263544,Athletic Club,Real Madrid,1,2
-2404757,263544,Atleti,Real Madrid,0,1
-2404758,263544,Villarreal,Barcelona,1,2
+2404747,263544,Real Madrid,Atleti,2.0,2.0
+2404748,263544,Barcelona,Villarreal,1.0,0.0
+2404749,263544,Villarreal,Real Madrid,1.0,1.0
+2404750,263544,Atleti,Athletic Club,0.0,1.0
+2404751,263544,Athletic Club,Villarreal,2.0,4.0
+2404752,263544,Real Madrid,Barcelona,2.0,0.0
+2404753,263544,Barcelona,Athletic Club,1.0,2.0
+2404754,263544,Villarreal,Atleti,2.0,1.0
+2404755,263544,Atleti,Barcelona,1.0,4.0
+2404756,263544,Athletic Club,Real Madrid,1.0,2.0
+2404757,263544,Atleti,Real Madrid,0.0,1.0
+2404758,263544,Villarreal,Barcelona,1.0,2.0
 2404759,263544,Real Madrid,Villarreal,,
 2404760,263544,Athletic Club,Atleti,,
 2404761,263544,Villarreal,Athletic Club,,
@@ -85684,13 +85684,73 @@ id,tournament_id,club1,club2,ht1,ht2
 2404764,263544,Atleti,Villarreal,,
 2404765,263544,Barcelona,Atleti,,
 2404766,263544,Real Madrid,Athletic Club,,
-2405777,263580,Chengdu Rongcheng,Shanghai Shenhua,3,1
-2405967,263580,Shandong Taishan,Shanghai Port,1,2
-2405968,263580,Shanghai Port,Chengdu Rongcheng,1,4
-2405780,263580,Shanghai Shenhua,Beijing Guoan,0,1
-2405969,263580,Beijing Guoan,Shanghai Port,1,0
-2405782,263580,Chengdu Rongcheng,Shandong Taishan,1,2
-2405783,263580,Shandong Taishan,Beijing Guoan,2,1
-2405970,263580,Shanghai Port,Shanghai Shenhua,5,3
-2405785,263580,Shanghai Shenhua,Shandong Taishan,1,1
-2405786,263580,Beijing Guoan,Chengdu Rongcheng,1,1
+2405777,263580,Chengdu Rongcheng,Shanghai Shenhua,3.0,1.0
+2405967,263580,Shandong Taishan,Shanghai Port,1.0,2.0
+2405968,263580,Shanghai Port,Chengdu Rongcheng,1.0,4.0
+2405780,263580,Shanghai Shenhua,Beijing Guoan,0.0,1.0
+2405969,263580,Beijing Guoan,Shanghai Port,1.0,0.0
+2405782,263580,Chengdu Rongcheng,Shandong Taishan,1.0,2.0
+2405783,263580,Shandong Taishan,Beijing Guoan,2.0,1.0
+2405970,263580,Shanghai Port,Shanghai Shenhua,5.0,3.0
+2405785,263580,Shanghai Shenhua,Shandong Taishan,1.0,1.0
+2405786,263580,Beijing Guoan,Chengdu Rongcheng,1.0,1.0
+2405515,263510,Paris,Real Madrid,2,3
+2405516,263510,Bayern Munchen,Atleti,2,0
+2405517,263510,Atleti,Paris,0,2
+2405518,263510,Real Madrid,Liverpool,2,1
+2405519,263510,Liverpool,Atleti,0,1
+2405520,263510,Paris,Bayern Munchen,1,2
+2405521,263510,Bayern Munchen,Liverpool,2,1
+2405522,263510,Atleti,Real Madrid,0,2
+2405523,263510,Real Madrid,Bayern Munchen,1,0
+2405524,263510,Liverpool,Paris,0,1
+2405525,263510,Real Madrid,Paris,,
+2405526,263510,Atleti,Bayern Munchen,,
+2405527,263510,Paris,Atleti,,
+2405528,263510,Liverpool,Real Madrid,,
+2405529,263510,Atleti,Liverpool,,
+2405530,263510,Bayern Munchen,Paris,,
+2405531,263510,Liverpool,Bayern Munchen,,
+2405532,263510,Real Madrid,Atleti,,
+2405533,263510,Bayern Munchen,Real Madrid,,
+2405534,263510,Paris,Liverpool,,
+2405257,263557,Germany,England,3,3
+2405258,263557,Spain,Argentina,1,0
+2405259,263557,Argentina,Germany,3,3
+2405260,263557,England,France,3,4
+2405261,263557,France,Argentina,1,5
+2405262,263557,Germany,Spain,3,1
+2405263,263557,Spain,France,,
+2405264,263557,Argentina,England,,
+2405265,263557,England,Spain,,
+2405266,263557,France,Germany,,
+2405267,263557,England,Germany,,
+2405268,263557,Argentina,Spain,,
+2405269,263557,Germany,Argentina,,
+2405270,263557,France,England,,
+2405271,263557,Argentina,France,,
+2405272,263557,Spain,Germany,,
+2405273,263557,France,Spain,,
+2405274,263557,England,Argentina,,
+2405275,263557,Spain,England,,
+2405276,263557,Germany,France,,
+2405787,263581,PSV,Ajax,2,3
+2405788,263581,Feyenoord,Twente,2,1
+2405789,263581,Twente,PSV,2,1
+2405790,263581,Ajax,AZ Alkmaar,2,2
+2405791,263581,AZ Alkmaar,Twente,0,0
+2405792,263581,PSV,Feyenoord,2,0
+2405793,263581,Feyenoord,AZ Alkmaar,1,1
+2405794,263581,Twente,Ajax,2,0
+2405795,263581,Ajax,Feyenoord,,
+2405796,263581,AZ Alkmaar,PSV,,
+2405797,263581,Ajax,PSV,,
+2405798,263581,Twente,Feyenoord,,
+2405799,263581,PSV,Twente,,
+2405800,263581,AZ Alkmaar,Ajax,,
+2405801,263581,Twente,AZ Alkmaar,,
+2405802,263581,Feyenoord,PSV,,
+2405803,263581,AZ Alkmaar,Feyenoord,,
+2405804,263581,Ajax,Twente,,
+2405805,263581,Feyenoord,Ajax,,
+2405806,263581,PSV,AZ Alkmaar,,
