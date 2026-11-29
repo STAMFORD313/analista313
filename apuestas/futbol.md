@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 01:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 01:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Instituto vs River Plate — 29/11 · 02:00
 
