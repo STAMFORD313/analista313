@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 21:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 22:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Corinthians vs Gremio — 29/11 · 22:30
 

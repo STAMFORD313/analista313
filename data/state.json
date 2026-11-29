@@ -1306,9 +1306,6 @@
   "wta|2026-12-01|Elsa Jacquemot|Liv Boulard",
   "wta|2026-12-01|Aliona Falei|Alice Soulie",
   "wta|2026-12-01|Rositsa Dencheva|Weronika Falkowska",
-  "cs2|134382",
-  "cs2|134385",
-  "cs2|134384",
   "cs2|134386",
   "cs2|134387",
   "cs2|134388",
@@ -2308,7 +2305,13 @@
   "fc|2405361",
   "fc|2405854",
   "fc|2407711",
-  "fc|2407713"
+  "fc|2407713",
+  "cs2|134865",
+  "cs2|134904",
+  "dota2|135122",
+  "fc|2405000",
+  "fc|2407784",
+  "fc|2404997"
  ],
  "signals": [
   {
@@ -8946,32 +8949,6 @@
    "logged": true
   },
   {
-   "key": "vp|2026-11-26|Deportes Colina|General Velasquez",
-   "market": "H",
-   "pick": "Deportes Colina",
-   "odds": 1.97,
-   "book": "Smarkets",
-   "p": 0.5812,
-   "implied": 0.5812,
-   "edge": 0.1451,
-   "match": "Deportes Colina vs General Velasquez",
-   "start": "2026-11-26T21:00:00+00:00",
-   "league": "💎 Valor vs Pinnacle · Chile - Segunda Division",
-   "sport": "⚽💎",
-   "context": "Deportes Colina vs General Velasquez (Chile - Segunda Division). Estrategia de valor: Smarkets 1.97 frente a Pinnacle justo 1.72.",
-   "captured": "2026-11-26T17:29",
-   "version": "27b36f6",
-   "bajas": "",
-   "considered": true,
-   "ai": {
-    "apostar": true,
-    "motivo": null,
-    "confianza": null,
-    "modelo": null
-   },
-   "placed": false
-  },
-  {
    "key": "vp|2026-11-26|Cerro Porteno|Libertad Asuncion",
    "market": "H",
    "pick": "Cerro Porteno",
@@ -9578,7 +9555,11 @@
    "version": "10a67ac",
    "bajas": "Cincinnati Bengals: 3 fuera, 22 duda (Jalen Davis, Andrei Iosivas, Oren Burks); New Orleans Saints: 0 fuera, 25 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "19-9",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -9599,7 +9580,9 @@
    "version": "10a67ac",
    "bajas": "Cincinnati Bengals: 3 fuera, 22 duda (Jalen Davis, Andrei Iosivas, Oren Burks); New Orleans Saints: 0 fuera, 25 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": "nula",
+   "score": "19-9"
   },
   {
    "market": "home",
@@ -9619,7 +9602,11 @@
    "version": "10a67ac",
    "bajas": "Cincinnati Bengals: 3 fuera, 22 duda (Jalen Davis, Andrei Iosivas, Oren Burks); New Orleans Saints: 0 fuera, 25 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "19-9",
+   "close_p": 0.7836,
+   "logged": true
   },
   {
    "market": "over",
@@ -9641,7 +9628,11 @@
    "version": "10a67ac",
    "bajas": "Indianapolis Colts: 4 fuera, 21 duda (Caden Curry, Cam Taylor-Britt, Alec Pierce); New York Giants: 1 fuera, 24 duda (Greg Newsome II)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "30-34",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -9662,7 +9653,11 @@
    "version": "10a67ac",
    "bajas": "Indianapolis Colts: 4 fuera, 21 duda (Caden Curry, Cam Taylor-Britt, Alec Pierce); New York Giants: 1 fuera, 24 duda (Greg Newsome II)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "30-34",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -9682,7 +9677,11 @@
    "version": "10a67ac",
    "bajas": "Indianapolis Colts: 4 fuera, 21 duda (Caden Curry, Cam Taylor-Britt, Alec Pierce); New York Giants: 1 fuera, 24 duda (Greg Newsome II)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "30-34",
+   "close_p": 0.3505,
+   "logged": true
   },
   {
    "market": "over",
@@ -9767,7 +9766,11 @@
    "version": "10a67ac",
    "bajas": "Minnesota Vikings: 0 fuera, 25 duda; Atlanta Falcons: 0 fuera, 25 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "28-14",
+   "close_p": 0.4862,
+   "logged": true
   },
   {
    "market": "sph",
@@ -9788,7 +9791,11 @@
    "version": "10a67ac",
    "bajas": "Minnesota Vikings: 0 fuera, 25 duda; Atlanta Falcons: 0 fuera, 25 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "28-14",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -9808,7 +9815,11 @@
    "version": "10a67ac",
    "bajas": "Minnesota Vikings: 0 fuera, 25 duda; Atlanta Falcons: 0 fuera, 25 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "28-14",
+   "close_p": 0.7239,
+   "logged": true
   },
   {
    "market": "over",
@@ -9830,7 +9841,11 @@
    "version": "10a67ac",
    "bajas": "Jacksonville Jaguars: 1 fuera, 24 duda (Patrick Mekari); Tennessee Titans: 0 fuera, 25 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "37-20",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -9851,7 +9866,11 @@
    "version": "10a67ac",
    "bajas": "Jacksonville Jaguars: 1 fuera, 24 duda (Patrick Mekari); Tennessee Titans: 0 fuera, 25 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "37-20",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -9871,7 +9890,11 @@
    "version": "10a67ac",
    "bajas": "Jacksonville Jaguars: 1 fuera, 24 duda (Patrick Mekari); Tennessee Titans: 0 fuera, 25 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "37-20",
+   "close_p": 0.8613,
+   "logged": true
   },
   {
    "market": "over",
@@ -9951,18 +9974,6 @@
    "pick": "Más de 35.5 puntos",
    "league": "🏈 NFL",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b>: total esperado <b>43.6</b> puntos · línea 35.5",
-    "Más 50% · Menos 50%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Los Angeles Chargers ❌❌❌✅❌ | New England Patriots ✅❌✅❌❌",
-    "• H2H: 7 desde 2017: 2-5",
-    "• Bajas: Los Angeles Chargers: 1 fuera, 24 duda (Deane Leonard); New England Patriots: 3 fuera, 22 duda (Romeo Doubs, Alijah Vera-Tucker, Drake Maye)",
-    "",
-    "🧩 Combinada: Gana Los Angeles Chargers + Más de 35.5 puntos → prob. 23%, cuota justa 4.35",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.14 (producto de piernas) · prob. 23% · ventaja -5%"
-   ],
    "context": "Los Angeles Chargers vs New England Patriots (🏈 NFL). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 43.6 frente a línea 35.5. Forma Los Angeles Chargers ❌❌❌✅❌, New England Patriots ✅❌✅❌❌. H2H 7 desde 2017: 2-5. Bajas: Los Angeles Chargers: 1 fuera, 24 duda (Deane Leonard); New England Patriots: 3 fuera, 22 duda (Romeo Doubs, Alijah Vera-Tucker, Drake Maye).",
    "captured": "2026-11-27T00:32",
    "version": "10a67ac",
@@ -9984,17 +9995,6 @@
    "pick": "Los Angeles Chargers +2.5",
    "league": "🏈 NFL",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b>: Los Angeles Chargers cubre +2.5 con prob. 50% (casas 50%)",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Los Angeles Chargers ❌❌❌✅❌ | New England Patriots ✅❌✅❌❌",
-    "• H2H: 7 desde 2017: 2-5",
-    "• Bajas: Los Angeles Chargers: 1 fuera, 24 duda (Deane Leonard); New England Patriots: 3 fuera, 22 duda (Romeo Doubs, Alijah Vera-Tucker, Drake Maye)",
-    "",
-    "🧩 Combinada: Gana Los Angeles Chargers + Más de 35.5 puntos → prob. 23%, cuota justa 4.35",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.14 (producto de piernas) · prob. 23% · ventaja -5%"
-   ],
    "context": "Los Angeles Chargers vs New England Patriots (🏈 NFL). Hándicap Los Angeles Chargers +2.5: margen esperado desde el Elo (gana Los Angeles Chargers 35%). Forma Los Angeles Chargers ❌❌❌✅❌, New England Patriots ✅❌✅❌❌. H2H 7 desde 2017: 2-5. Bajas: Los Angeles Chargers: 1 fuera, 24 duda (Deane Leonard); New England Patriots: 3 fuera, 22 duda (Romeo Doubs, Alijah Vera-Tucker, Drake Maye).",
    "captured": "2026-11-27T00:32",
    "version": "10a67ac",
@@ -10015,21 +10015,6 @@
    "start": "2026-11-29T21:05Z",
    "league": "🏈 NFL",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b> (Elo con 3.303 partidos y bajas)",
-    "Gana Los Angeles Chargers 35% · Gana New England Patriots 65%",
-    "Casas: Los Angeles Chargers 44% · New England Patriots 56%",
-    "Hándicap NE -2.5 · Total puntos 35.5",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Los Angeles Chargers ❌❌❌✅❌ | New England Patriots ✅❌✅❌❌",
-    "• H2H: 7 desde 2017: 2-5",
-    "• Bajas: Los Angeles Chargers: 1 fuera, 24 duda (Deane Leonard); New England Patriots: 3 fuera, 22 duda (Romeo Doubs, Alijah Vera-Tucker, Drake Maye)",
-    "• Favorito de las casas: New England Patriots @ 1.73",
-    "",
-    "🧩 Combinada: Gana Los Angeles Chargers + Más de 35.5 puntos → prob. 23%, cuota justa 4.35",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.14 (producto de piernas) · prob. 23% · ventaja -5%"
-   ],
    "context": "Los Angeles Chargers vs New England Patriots (🏈 NFL, fútbol americano). Modelo Elo con 10 años de historial ajustado por bajas: Los Angeles Chargers 35%, New England Patriots 65%. Cuotas DraftKings 2.16/1.73, hándicap NE -2.5, total 35.5. Forma Los Angeles Chargers ❌❌❌✅❌, New England Patriots ✅❌✅❌❌. H2H 7 desde 2017: 2-5. Bajas Los Angeles Chargers: David Njoku duda; Justin Herbert duda; Deane Leonard lesionado; Jake Browning duda; Akheem Mesidor duda; Tuli Tuipulotu duda; Brenen Thompson duda; Dalvin Tomlinson duda; Tarheeb Still duda; Daiyan Henley duda; Keaton Mitchell duda; Oronde Gadsden duda; Kendall Williamson duda; Elijah Molden duda; Del'Shawn Phillips duda; Charlie Kolar duda; Cameron Dicker duda; Alex Harkey duda; Quentin Johnston duda; Kimani Vidal duda; Tre' Harris duda; Ladd McConkey duda; Omarion Hampton duda; Trey Pipkins III duda; Isas Waxter duda. Bajas New England Patriots: Romeo Doubs lesionado; A.J. Brown duda; Rhamondre Stevenson duda; Walter Rouse duda; Brenden Schooler duda; Ben Brown duda; Carlton Davis III duda; Reggie Gilliam duda; Tommy DeVito duda; Alijah Vera-Tucker lesionado; Drake Maye lesionado; Christian Elliss duda; Kevin Byard duda; Kyle Williams duda; Lan Larison duda; Efton Chism III duda; Eli Raridon duda; Behren Morton duda; Dametrious Crownover duda; Andy Borregales duda; DeMario Douglas duda; Hunter Henry duda; Mack Hollins duda; Corey Kiner duda; Dre'Mont Jones duda.",
    "captured": "2026-11-27T00:32",
    "version": "10a67ac",
@@ -10052,18 +10037,6 @@
    "pick": "Más de 41.5 puntos",
    "league": "🏈 NFL",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b>: total esperado <b>47.7</b> puntos · línea 41.5",
-    "Más 50% · Menos 50%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Arizona Cardinals ❌✅❌❌❌ | Washington Commanders ❌✅❌✅✅",
-    "• H2H: 3 desde 2020: 1-2",
-    "• Bajas: Arizona Cardinals: 1 fuera, 24 duda (Jeremiyah Love); Washington Commanders: 1 fuera, 24 duda (Laremy Tunsil)",
-    "",
-    "🧩 Combinada: Gana Arizona Cardinals + Más de 41.5 puntos → prob. 13%, cuota justa 7.52",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 7.26 (producto de piernas) · prob. 13% · ventaja -3%"
-   ],
    "context": "Arizona Cardinals vs Washington Commanders (🏈 NFL). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 47.7 frente a línea 41.5. Forma Arizona Cardinals ❌✅❌❌❌, Washington Commanders ❌✅❌✅✅. H2H 3 desde 2020: 1-2. Bajas: Arizona Cardinals: 1 fuera, 24 duda (Jeremiyah Love); Washington Commanders: 1 fuera, 24 duda (Laremy Tunsil).",
    "captured": "2026-11-27T00:32",
    "version": "10a67ac",
@@ -10085,17 +10058,6 @@
    "pick": "Arizona Cardinals +6.5",
    "league": "🏈 NFL",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b>: Arizona Cardinals cubre +6.5 con prob. 48% (casas 48%)",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Arizona Cardinals ❌✅❌❌❌ | Washington Commanders ❌✅❌✅✅",
-    "• H2H: 3 desde 2020: 1-2",
-    "• Bajas: Arizona Cardinals: 1 fuera, 24 duda (Jeremiyah Love); Washington Commanders: 1 fuera, 24 duda (Laremy Tunsil)",
-    "",
-    "🧩 Combinada: Gana Arizona Cardinals + Más de 41.5 puntos → prob. 13%, cuota justa 7.52",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 7.26 (producto de piernas) · prob. 13% · ventaja -3%"
-   ],
    "context": "Arizona Cardinals vs Washington Commanders (🏈 NFL). Hándicap Arizona Cardinals +6.5: margen esperado desde el Elo (gana Arizona Cardinals 43%). Forma Arizona Cardinals ❌✅❌❌❌, Washington Commanders ❌✅❌✅✅. H2H 3 desde 2020: 1-2. Bajas: Arizona Cardinals: 1 fuera, 24 duda (Jeremiyah Love); Washington Commanders: 1 fuera, 24 duda (Laremy Tunsil).",
    "captured": "2026-11-27T00:32",
    "version": "10a67ac",
@@ -10116,21 +10078,6 @@
    "start": "2026-11-29T21:25Z",
    "league": "🏈 NFL",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b> (Elo con 3.303 partidos y bajas)",
-    "Gana Arizona Cardinals 43% · Gana Washington Commanders 57%",
-    "Casas: Arizona Cardinals 25% · Washington Commanders 75%",
-    "Hándicap WSH -6.5 · Total puntos 41.5",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Arizona Cardinals ❌✅❌❌❌ | Washington Commanders ❌✅❌✅✅",
-    "• H2H: 3 desde 2020: 1-2",
-    "• Bajas: Arizona Cardinals: 1 fuera, 24 duda (Jeremiyah Love); Washington Commanders: 1 fuera, 24 duda (Laremy Tunsil)",
-    "• Favorito de las casas: Washington Commanders @ 1.28",
-    "",
-    "🧩 Combinada: Gana Arizona Cardinals + Más de 41.5 puntos → prob. 13%, cuota justa 7.52",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 7.26 (producto de piernas) · prob. 13% · ventaja -3%"
-   ],
    "context": "Arizona Cardinals vs Washington Commanders (🏈 NFL, fútbol americano). Modelo Elo con 10 años de historial ajustado por bajas: Arizona Cardinals 43%, Washington Commanders 57%. Cuotas DraftKings 3.82/1.285, hándicap WSH -6.5, total 41.5. Forma Arizona Cardinals ❌✅❌❌❌, Washington Commanders ❌✅❌✅✅. H2H 3 desde 2020: 1-2. Bajas Arizona Cardinals: Karson Sharar duda; Hunter Long duda; Carson Beck duda; Kedon Slovis duda; Jeremiyah Love lesionado; Josh Johnson duda; Jack Gibbens duda; Budda Baker duda; Mack Wilson Sr. duda; Jon Gaines II duda; Devin Duvernay duda; Reggie Virgil duda; Elijah Higgins duda; Simi Fehoko duda; Zay Jones duda; Harrison Wallace III duda; Chad Ryland duda; Teagan Quitoriano duda; Kingsley Eguakun duda; Andrew Billings duda; Starling Thomas V duda; Bam Knight duda; Tyler Allgeier duda; Trey McBride duda; Cody Simon duda. Bajas Washington Commanders: Stefon Diggs duda; Treylon Burks duda; Amik Robertson duda; Charles Omenihu duda; John Bates duda; Ben Sinnott duda; Van Jefferson duda; Drew Stevens duda; Austin Ekeler duda; Rachaad White duda; Tanoa Togiai duda; Ricky Barber duda; Athan Kaliakmanis duda; Robert Henry Jr. duda; Chig Okonkwo duda; Antonio Williams duda; Jacory Croskey-Merritt duda; Jayden Daniels duda; Lucas Patrick duda; Quan Martin duda; Laremy Tunsil lesionado; Colson Yankoff duda; Luke McCaffrey duda; Jeremy Reaves duda; Nick Cross duda.",
    "captured": "2026-11-27T00:32",
    "version": "10a67ac",
@@ -10153,18 +10100,6 @@
    "pick": "Más de 43.5 puntos",
    "league": "🏈 NFL",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b>: total esperado <b>41.5</b> puntos · línea 43.5",
-    "Más 50% · Menos 50%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: San Francisco 49ers ✅❌✅✅✅ | Seattle Seahawks ❌✅❌✅✅",
-    "• H2H: 22 desde 2017: 10-12",
-    "• Bajas: San Francisco 49ers: 4 fuera, 21 duda (Austen Pleasants, Colton McKivitz, Sam Okuayinonu); Seattle Seahawks: 3 fuera, 22 duda (Quenton Nelson, Abraham Lucas, George Holani)",
-    "",
-    "🧩 Combinada: Gana Seattle Seahawks + Menos de 43.5 puntos → prob. 22%, cuota justa 4.64",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.43 (producto de piernas) · prob. 22% · ventaja -4%"
-   ],
    "context": "San Francisco 49ers vs Seattle Seahawks (🏈 NFL). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 41.5 frente a línea 43.5. Forma San Francisco 49ers ✅❌✅✅✅, Seattle Seahawks ❌✅❌✅✅. H2H 22 desde 2017: 10-12. Bajas: San Francisco 49ers: 4 fuera, 21 duda (Austen Pleasants, Colton McKivitz, Sam Okuayinonu); Seattle Seahawks: 3 fuera, 22 duda (Quenton Nelson, Abraham Lucas, George Holani).",
    "captured": "2026-11-27T00:32",
    "version": "10a67ac",
@@ -10186,17 +10121,6 @@
    "pick": "San Francisco 49ers -3",
    "league": "🏈 NFL",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b>: San Francisco 49ers cubre -3 con prob. 48% (casas 48%)",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: San Francisco 49ers ✅❌✅✅✅ | Seattle Seahawks ❌✅❌✅✅",
-    "• H2H: 22 desde 2017: 10-12",
-    "• Bajas: San Francisco 49ers: 4 fuera, 21 duda (Austen Pleasants, Colton McKivitz, Sam Okuayinonu); Seattle Seahawks: 3 fuera, 22 duda (Quenton Nelson, Abraham Lucas, George Holani)",
-    "",
-    "🧩 Combinada: Gana Seattle Seahawks + Menos de 43.5 puntos → prob. 22%, cuota justa 4.64",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.43 (producto de piernas) · prob. 22% · ventaja -4%"
-   ],
    "context": "San Francisco 49ers vs Seattle Seahawks (🏈 NFL). Hándicap San Francisco 49ers -3: margen esperado desde el Elo (gana San Francisco 49ers 68%). Forma San Francisco 49ers ✅❌✅✅✅, Seattle Seahawks ❌✅❌✅✅. H2H 22 desde 2017: 10-12. Bajas: San Francisco 49ers: 4 fuera, 21 duda (Austen Pleasants, Colton McKivitz, Sam Okuayinonu); Seattle Seahawks: 3 fuera, 22 duda (Quenton Nelson, Abraham Lucas, George Holani).",
    "captured": "2026-11-27T00:32",
    "version": "10a67ac",
@@ -10217,21 +10141,6 @@
    "start": "2026-11-29T21:25Z",
    "league": "🏈 NFL",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b> (Elo con 3.303 partidos y bajas)",
-    "Gana San Francisco 49ers 68% · Gana Seattle Seahawks 32%",
-    "Casas: San Francisco 49ers 58% · Seattle Seahawks 42%",
-    "Hándicap SF -3 · Total puntos 43.5",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: San Francisco 49ers ✅❌✅✅✅ | Seattle Seahawks ❌✅❌✅✅",
-    "• H2H: 22 desde 2017: 10-12",
-    "• Bajas: San Francisco 49ers: 4 fuera, 21 duda (Austen Pleasants, Colton McKivitz, Sam Okuayinonu); Seattle Seahawks: 3 fuera, 22 duda (Quenton Nelson, Abraham Lucas, George Holani)",
-    "• Favorito de las casas: San Francisco 49ers @ 1.66",
-    "",
-    "🧩 Combinada: Gana Seattle Seahawks + Menos de 43.5 puntos → prob. 22%, cuota justa 4.64",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.43 (producto de piernas) · prob. 22% · ventaja -4%"
-   ],
    "context": "San Francisco 49ers vs Seattle Seahawks (🏈 NFL, fútbol americano). Modelo Elo con 10 años de historial ajustado por bajas: San Francisco 49ers 68%, Seattle Seahawks 32%. Cuotas DraftKings 1.658/2.29, hándicap SF -3, total 43.5. Forma San Francisco 49ers ✅❌✅✅✅, Seattle Seahawks ❌✅❌✅✅. H2H 22 desde 2017: 10-12. Bajas San Francisco 49ers: Jordan Watkins duda; Mike Evans duda; Brock Purdy duda; Austen Pleasants lesionado; Colton McKivitz lesionado; Deommodore Lenoir duda; Dre Greenlaw duda; Carver Willis duda; Upton Stout duda; Siran Neal duda; Khalid Kareem duda; Sam Okuayinonu lesionado; Nate Hobbs duda; De'Zhaun Stribling lesionado; Brayden Willis duda; Luke Farrell duda; Ji'Ayir Brown duda; Fred Warner duda; Jacob Cowing duda; Jordan James duda; Kyle Juszczyk duda; Eddy Pineiro duda; Enrique Cruz Jr. duda; Kurtis Rourke duda; Keenan Allen duda. Bajas Seattle Seahawks: Drew Lock duda; Uchenna Nwosu duda; Patrick O'Connell duda; Nick Kallerup duda; Charles Cross duda; Jaxon Smith-Njigba duda; Ernest Jones IV duda; Quenton Nelson lesionado; Abraham Lucas lesionado; Anthony Bradford duda; DeMarcus Lawrence duda; Jalen Milroe duda; Sam Darnold duda; Leonard Williams duda; George Holani lesionado; Devon Witherspoon duda; Jason Myers duda; Cooper Kupp duda; Tory Horton duda; Deven Eastern duda; AJ Barner duda; Rashid Shaheed duda; Jadarian Price duda; Zach Charbonnet duda; Jarran Reed duda.",
    "captured": "2026-11-27T00:32",
    "version": "10a67ac",
@@ -42344,10 +42253,6 @@
    "league": "💎 Valor vs Pinnacle · Argentina - Liga Pro",
    "sport": "⚽💎⚽",
    "sin_stake": true,
-   "info": [
-    "💎 <b>Valor contra Pinnacle (goles)</b>: Smarkets paga 2.21 y el justo de Pinnacle es 2.11 (+5.0%)",
-    "Candidata sin dinero hasta demostrar su CLV."
-   ],
    "context": "Rosario Central vs Barracas Central: más de 2.5 goles, valor contra Pinnacle.",
    "captured": "2026-11-29T10:28",
    "version": "9637c4c",
@@ -46206,7 +46111,11 @@
    "version": "ae4842e",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "4-6",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -46247,26 +46156,16 @@
    "start": "2026-11-29T20:56:00+00:00",
    "league": "🎮⚽ FC 27 · Copa America",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 86.016 partidos)",
-    "Goles esperados: spirtes 2.81 · Shinobu 3.12",
-    "Ganador: spirtes 35% · empate 19% · Shinobu 46%",
-    "Total: más de 5.5 goles 54% · menos 46%",
-    "Hándicap Shinobu: −1.5 31% · −2.5 18%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: spirtes ✅✅❌✅❌ | Shinobu ➖✅✅➖✅",
-    "• Partidos: spirtes 1554 | Shinobu 1862",
-    "• Liga: Copa America",
-    "• Unibet: 1 1.91 · X 4.10 · 2 2.63 (sin margen 46%/21%/33%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.63 (+21%) · Paf España 2.63 (+21%)"
-   ],
    "context": "EA FC Esoccer Battle spirtes vs Shinobu (Copa America): goles esperados 2.81-3.12, 1X2 35%/19%/46%. Sin cuotas de casa.",
    "captured": "2026-11-29T20:52",
    "version": "62308c4",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "5-1",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -46282,26 +46181,16 @@
    "start": "2026-11-29T21:07:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 86.016 partidos)",
-    "Goles esperados: reddevil 2.43 · kkikus 3.35",
-    "Ganador: reddevil 25% · empate 18% · kkikus 57%",
-    "Total: más de 5.5 goles 52% · menos 48%",
-    "Hándicap kkikus: −1.5 40% · −2.5 25%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: reddevil ✅❌❌❌➖ | kkikus ✅❌❌✅❌",
-    "• Partidos: reddevil 225 | kkikus 1322",
-    "• Liga: World Cup A",
-    "• Unibet: 1 2.28 · X 4.60 · 2 2.04 (sin margen 38%/19%/43%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.04 (+15%) · Paf España 2.04 (+15%)"
-   ],
    "context": "EA FC Esoccer Battle reddevil vs kkikus (World Cup A): goles esperados 2.43-3.35, 1X2 25%/18%/57%. Sin cuotas de casa.",
    "captured": "2026-11-29T20:52",
    "version": "62308c4",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "4-4",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -46317,23 +46206,44 @@
    "start": "2026-11-29T21:19:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 86.016 partidos)",
-    "Goles esperados: ssstasonn 3.06 · reddevil 3.14",
-    "Ganador: ssstasonn 40% · empate 19% · reddevil 41%",
-    "Total: más de 6.5 goles 43% · menos 57%",
-    "Hándicap reddevil: −1.5 28% · −2.5 16%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: ssstasonn ❌❌❌✅➖ | reddevil ✅❌❌❌➖",
-    "• Partidos: ssstasonn 1423 | reddevil 225",
-    "• Liga: World Cup A",
-    "• Unibet: 1 2.85 · X 5.20 · 2 1.68 (sin margen 31%/17%/52%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.85 (+13%) · Paf España 2.85 (+13%)"
-   ],
    "context": "EA FC Esoccer Battle ssstasonn vs reddevil (World Cup A): goles esperados 3.06-3.14, 1X2 40%/19%/41%. Sin cuotas de casa.",
    "captured": "2026-11-29T20:52",
    "version": "62308c4",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Noltzer",
+   "odds": 1.96,
+   "book": "Unibet",
+   "implied": 0.448,
+   "edge": 0.058,
+   "sin_stake": true,
+   "p": 0.54,
+   "key": "fc|2405000",
+   "match": "marto1505 vs Noltzer",
+   "start": "2026-11-29T21:52:00+00:00",
+   "league": "🎮⚽ FC 27 · LaLiga",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 86.047 partidos)",
+    "Goles esperados: marto1505 2.67 · Noltzer 3.49",
+    "Ganador: marto1505 28% · empate 18% · Noltzer 54%",
+    "Total: más de 6.5 goles 42% · menos 58%",
+    "Hándicap Noltzer: −1.5 39% · −2.5 24%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: marto1505 ❌✅➖❌❌ | Noltzer ➖✅➖❌✅",
+    "• Partidos: marto1505 191 | Noltzer 289",
+    "• Liga: LaLiga",
+    "• Unibet: 1 2.25 · X 5.40 · 2 1.96 (sin margen 39%/16%/45%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 1.96 (+6%) · Paf España 1.96 (+6%)"
+   ],
+   "context": "EA FC Esoccer Battle marto1505 vs Noltzer (LaLiga): goles esperados 2.67-3.49, 1X2 28%/18%/54%. Sin cuotas de casa.",
+   "captured": "2026-11-29T21:25",
+   "version": "833d5f7",
    "bajas": "",
    "considered": true,
    "placed": false
@@ -46801,42 +46711,6 @@
  "scoreboard_text": "📊 <b>MARCADOR DEL BOT</b>\n━━━━━━━━━━━━━━━\n🟩 Ganadas: <b>11</b> (37 %)\n🟥 Perdidas: <b>19</b> (63 %)\n⏳ En juego: 0\n\nÚltimas 30:\n🟥🟥🟥🟩🟥🟩🟥🟥🟥🟥🟥🟥🟥🟥🟩🟥🟥🟩🟩🟩🟩🟩🟥🟥🟥🟥🟩🟩🟥🟩\n━━━━━━━━━━━━━━━\n💵 Beneficio -17.17 $ · ROI -30.9 %\n📐 CLV medio +2.5 % (cuota cogida vs cierre)\n💰 Banca: <b>82.83 €</b> (-17.17 € desde 100 €) · libre 82.83 €{\"inline_keyboard\": [[{\"text\": \"\\ud83d\\udcc8 Ver historial completo y fallos\", \"url\": \"https://github.com/STAMFORD313/analista313/blob/main/ESTADISTICAS.md\"}], [{\"text\": \"\\u26bd F\\u00fatbol\", \"callback_data\": \"dep:futbol\"}, {\"text\": \"\\ud83c\\udfc0 NBA\\u00b7NCAA\", \"callback_data\": \"dep:nba\"}, {\"text\": \"\\ud83c\\udfc8 NFL\\u00b7NCAA\", \"callback_data\": \"dep:nfl\"}], [{\"text\": \"\\ud83c\\udfc6 Champions\\u00b7Europa\", \"callback_data\": \"dep:europa\"}, {\"text\": \"\\ud83c\\udfd2 NHL\", \"callback_data\": \"dep:nhl\"}, {\"text\": \"\\u26be MLB\", \"callback_data\": \"dep:mlb\"}], [{\"text\": \"\\ud83e\\udd4a UFC\", \"callback_data\": \"dep:ufc\"}, {\"text\": \"\\ud83c\\udfbe Tenis\", \"callback_data\": \"dep:tenis\"}, {\"text\": \"\\ud83c\\udfae CS2\", \"callback_data\": \"dep:cs2\"}], [{\"text\": \"\\ud83d\\udc09 Dota 2\", \"callback_data\": \"dep:dota2\"}, {\"text\": \"\\ud83e\\uddd9 LoL\", \"callback_data\": \"dep:lol\"}, {\"text\": \"\\ud83d\\udd2b R6 Siege\", \"callback_data\": \"dep:r6\"}], [{\"text\": \"\\ud83d\\udcf1 MLBB\", \"callback_data\": \"dep:mlbb\"}, {\"text\": \"\\ud83c\\udfae\\u26bd FC 27\", \"callback_data\": \"dep:fc\"}]]}",
  "fc_sent": "2026-11-29T19:23:50.036713+00:00",
  "sgp": {
-  "nfl|2026-11-29|Indianapolis Colts|New York Giants": {
-   "match": "Indianapolis Colts vs New York Giants",
-   "start": "2026-11-29T18:00Z",
-   "combos": [
-    {
-     "kind": "nfl",
-     "p": 0.1505,
-     "odds": 6.39,
-     "edge": -0.039,
-     "legs": [
-      {
-       "var": "win_home",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.286,
-       "odds": 3.36,
-       "text": "Gana Indianapolis Colts"
-      },
-      {
-       "var": "total_t",
-       "sign": 1,
-       "line": 41.5,
-       "p": 0.503,
-       "odds": 1.901,
-       "text": "Más de 41.5 puntos"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana Indianapolis Colts + Más de 41.5 puntos → prob. 15%, cuota justa 6.64",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 6.39 (producto de piernas) · prob. 15% · ventaja -4%"
-   ]
-  },
   "nfl|2026-11-29|Miami Dolphins|New York Jets": {
    "match": "Miami Dolphins vs New York Jets",
    "start": "2026-11-29T18:00Z",
@@ -46871,42 +46745,6 @@
    "lines": [
     "🧩 Combinada: Gana Miami Dolphins + Más de 39.5 puntos → prob. 17%, cuota justa 5.84",
     "🎯 No simulada (NFL): cuota DraftKings aprox. 5.58 (producto de piernas) · prob. 17% · ventaja -4%"
-   ]
-  },
-  "nfl|2026-11-29|Minnesota Vikings|Atlanta Falcons": {
-   "match": "Minnesota Vikings vs Atlanta Falcons",
-   "start": "2026-11-29T18:00Z",
-   "combos": [
-    {
-     "kind": "nfl",
-     "p": 0.1427,
-     "odds": 6.74,
-     "edge": -0.038,
-     "legs": [
-      {
-       "var": "win_away",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.272,
-       "odds": 3.53,
-       "text": "Gana Atlanta Falcons"
-      },
-      {
-       "var": "total_t",
-       "sign": -1,
-       "line": 41.5,
-       "p": 0.501,
-       "odds": 1.909,
-       "text": "Menos de 41.5 puntos"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana Atlanta Falcons + Menos de 41.5 puntos → prob. 14%, cuota justa 7.01",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 6.74 (producto de piernas) · prob. 14% · ventaja -4%"
    ]
   },
   "nfl|2026-11-29|Houston Texans|Baltimore Ravens": {
@@ -56032,7 +55870,8 @@
      "line": 4.5,
      "text": "Más de 4.5 tarjetas"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "P1|2026-11-30|Benfica|Famalicao": {
    "match": "Benfica vs Famalicao",
@@ -56305,7 +56144,7 @@
    ]
   }
  },
- "combo_sent": "2026-11-29T18:23:58.840092+00:00",
+ "combo_sent": "2026-11-29T21:25:07.897333+00:00",
  "fc_sim_sent": "2026-11-29T20:52:58.891855+00:00",
  "fc_sim_n": 4068,
  "kambi_ok": [
@@ -56436,8 +56275,8 @@
   "P1|2026-11-30|Benfica|Famalicao",
   "P1|2026-11-30|Casa Pia|Sp Braga"
  ],
- "paper_sent": "2026-11-28T21:08:16.059728+00:00",
- "sgp_res_n": 1131,
+ "paper_sent": "2026-11-29T21:25:06.458556+00:00",
+ "sgp_res_n": 1133,
  "nba_props_ok": [
   "nba|2026-11-05|Detroit Pistons|Philadelphia 76ers",
   "nba|2026-11-05|Washington Wizards|Atlanta Hawks",
