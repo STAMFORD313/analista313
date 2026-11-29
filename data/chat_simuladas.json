@@ -4219,7 +4219,9 @@
     "away": "Tegevajaro Miyazaki",
     "txt": "Gana Tegevajaro Miyazaki",
     "odds": 1.83,
-    "p": 0.5959
+    "p": 0.5959,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "code": null,
