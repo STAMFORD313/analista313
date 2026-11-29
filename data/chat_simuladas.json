@@ -4716,5 +4716,56 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261129071115816468",
+  "creada": "2026-11-29 07:11:15.816510+00:00",
+  "titulo": "Barrido · Combinada cuota 16.3",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-11-29 11:00:00+00:00",
+    "home": "Nasaf Qarshi",
+    "away": "AGMK",
+    "txt": "Gana Nasaf Qarshi",
+    "odds": 1.95,
+    "p": 0.5287
+   },
+   {
+    "src": "esports:cs2",
+    "side": "A",
+    "code": null,
+    "start": "2026-11-29 12:00:00+00:00",
+    "home": "Butterfly",
+    "away": "BAKS",
+    "txt": "Gana BAKS",
+    "odds": 2.4,
+    "p": 0.4550777777777777
+   },
+   {
+    "code": "E1",
+    "start": "2026-11-29 12:00:00+00:00",
+    "home": "Swansea City",
+    "away": "Cardiff City",
+    "txt": "Menos de 4.5 tarjetas",
+    "odds": 2.05,
+    "p": 0.5108398552205613
+   },
+   {
+    "code": null,
+    "start": "2026-11-29 13:00:00+00:00",
+    "home": "Granada",
+    "away": "AD Ceuta",
+    "txt": "Gana Granada",
+    "odds": 1.7,
+    "p": 0.6087
+   }
+  ],
+  "odds": 16.31,
+  "p": 0.07481402388655946,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
