@@ -7349,59 +7349,83 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1641284236,2026-11-28 23:25:00+00:00,ATP Challenger San Salvador - SF,Timo Legout,Luis Guto Miguel,moneyline,,1.5,2.72,,,,2026-11-28 23:15:15.805756+00:00
 1641284236,2026-11-28 23:25:00+00:00,ATP Challenger San Salvador - SF,Timo Legout,Luis Guto Miguel,spread,-1.5,2.27,1.6849,,,,2026-11-28 23:15:15.805756+00:00
 1641284236,2026-11-28 23:25:00+00:00,ATP Challenger San Salvador - SF,Timo Legout,Luis Guto Miguel,total,2.5,,,,2.61,1.5376,2026-11-28 23:15:15.805756+00:00
-1641374577,2026-11-29 16:00:00+00:00,ATP Challenger Trnava - Qualifiers,Patrik Homola,Stepan Baum,moneyline,,3.52,1.2933,,,,2026-11-29 00:15:39.251623+00:00
-1641374577,2026-11-29 16:00:00+00:00,ATP Challenger Trnava - Qualifiers,Patrik Homola,Stepan Baum,spread,1.5,2.04,1.7692,,,,2026-11-29 00:15:39.251623+00:00
-1641374577,2026-11-29 16:00:00+00:00,ATP Challenger Trnava - Qualifiers,Patrik Homola,Stepan Baum,total,2.5,,,,2.92,1.3984,2026-11-29 00:15:39.251623+00:00
-1641374554,2026-11-29 21:00:00+00:00,ITF Men Santa Cruz - Final,Murkel Dellien,Ignacio Monzon,moneyline,,1.2469,3.78,,,,2026-11-29 00:15:39.251623+00:00
-1641374554,2026-11-29 21:00:00+00:00,ITF Men Santa Cruz - Final,Murkel Dellien,Ignacio Monzon,spread,-1.5,1.7692,2.0,,,,2026-11-29 00:15:39.251623+00:00
-1641374554,2026-11-29 21:00:00+00:00,ITF Men Santa Cruz - Final,Murkel Dellien,Ignacio Monzon,total,2.5,,,,2.64,1.4545,2026-11-29 00:15:39.251623+00:00
-1641374518,2026-11-29 14:00:00+00:00,Davis Cup - Tie Winner,Italy,Spain,moneyline,,4.38,1.2141,,,,2026-11-29 00:15:39.251623+00:00
-1641323700,2026-11-29 05:00:00+00:00,ITF Men Bhopal - Final,Karan Singh,Willian Rejchtman Vinciguerra,moneyline,,1.4464,2.74,,,,2026-11-29 00:15:39.251623+00:00
-1641323700,2026-11-29 05:00:00+00:00,ITF Men Bhopal - Final,Karan Singh,Willian Rejchtman Vinciguerra,spread,-1.5,2.08,1.7407,,,,2026-11-29 00:15:39.251623+00:00
-1641323700,2026-11-29 05:00:00+00:00,ITF Men Bhopal - Final,Karan Singh,Willian Rejchtman Vinciguerra,total,2.5,,,,2.6,1.4878,2026-11-29 00:15:39.251623+00:00
-1641366530,2026-11-29 15:30:00+00:00,ATP Challenger Florianopolis - Final,Juan Manuel La Serna,Felipe Meligeni Rodrigues Alves,moneyline,,2.28,1.6667,,,,2026-11-29 00:15:39.251623+00:00
-1641366530,2026-11-29 15:30:00+00:00,ATP Challenger Florianopolis - Final,Juan Manuel La Serna,Felipe Meligeni Rodrigues Alves,spread,1.5,1.5556,2.53,,,,2026-11-29 00:15:39.251623+00:00
-1641366530,2026-11-29 15:30:00+00:00,ATP Challenger Florianopolis - Final,Juan Manuel La Serna,Felipe Meligeni Rodrigues Alves,total,2.5,,,,2.53,1.5556,2026-11-29 00:15:39.251623+00:00
-1641300519,2026-11-29 02:30:00+00:00,ATP Challenger Yokohama - Final,Hayato Matsuoka,Masamichi Imamura,moneyline,,1.7299,2.18,,,,2026-11-29 00:15:39.251623+00:00
-1641300519,2026-11-29 02:30:00+00:00,ATP Challenger Yokohama - Final,Hayato Matsuoka,Masamichi Imamura,spread,-1.5,2.77,1.4762,,,,2026-11-29 00:15:39.251623+00:00
-1641300519,2026-11-29 02:30:00+00:00,ATP Challenger Yokohama - Final,Hayato Matsuoka,Masamichi Imamura,total,2.5,,,,2.51,1.565,2026-11-29 00:15:39.251623+00:00
-1641374575,2026-11-29 13:00:00+00:00,ATP Challenger Trnava - Qualifiers,Botond Kisantal,Dominik Recek,moneyline,,5.03,1.1546,,,,2026-11-29 00:15:39.251623+00:00
-1641374575,2026-11-29 13:00:00+00:00,ATP Challenger Trnava - Qualifiers,Botond Kisantal,Dominik Recek,spread,1.5,2.59,1.4926,,,,2026-11-29 00:15:39.251623+00:00
-1641374575,2026-11-29 13:00:00+00:00,ATP Challenger Trnava - Qualifiers,Botond Kisantal,Dominik Recek,total,2.5,,,,3.4,1.3106,2026-11-29 00:15:39.251623+00:00
-1641342424,2026-11-29 09:00:00+00:00,ITF Men Monastir 2 - Final,Rihards Neimanis,Sebastiano Cocola,moneyline,,1.5464,2.39,,,,2026-11-29 00:15:39.251623+00:00
-1641342424,2026-11-29 09:00:00+00:00,ITF Men Monastir 2 - Final,Rihards Neimanis,Sebastiano Cocola,spread,-1.5,2.17,1.6536,,,,2026-11-29 00:15:39.251623+00:00
-1641342424,2026-11-29 09:00:00+00:00,ITF Men Monastir 2 - Final,Rihards Neimanis,Sebastiano Cocola,total,2.5,,,,2.68,1.4425,2026-11-29 00:15:39.251623+00:00
-1641369542,2026-11-29 16:00:00+00:00,WTA 125k Buenos Aires - Final,Veronika Erjavec,Guiomar Maristany Zuleta De Reales,moneyline,,2.63,1.5208,,,,2026-11-29 00:15:39.251623+00:00
-1641369542,2026-11-29 16:00:00+00:00,WTA 125k Buenos Aires - Final,Veronika Erjavec,Guiomar Maristany Zuleta De Reales,spread,1.5,1.6536,2.31,,,,2026-11-29 00:15:39.251623+00:00
-1641369542,2026-11-29 16:00:00+00:00,WTA 125k Buenos Aires - Final,Veronika Erjavec,Guiomar Maristany Zuleta De Reales,total,2.5,,,,2.53,1.5556,2026-11-29 00:15:39.251623+00:00
-1641376897,2026-11-29 11:00:00+00:00,ATP Challenger Trnava - Qualifiers,Stijn Pel,Michael Vrbensky,moneyline,,12.26,1.0315,,,,2026-11-29 00:15:39.251623+00:00
-1641376897,2026-11-29 11:00:00+00:00,ATP Challenger Trnava - Qualifiers,Stijn Pel,Michael Vrbensky,spread,1.5,4.43,1.2033,,,,2026-11-29 00:15:39.251623+00:00
-1641376897,2026-11-29 11:00:00+00:00,ATP Challenger Trnava - Qualifiers,Stijn Pel,Michael Vrbensky,total,2.5,,,,5.05,1.1656,2026-11-29 00:15:39.251623+00:00
 1641284255,2026-11-29 00:30:00+00:00,ATP Challenger Playford - Final,Dane Sweeny,Tristan Schoolkate,moneyline,,2.09,1.8,,,,2026-11-29 00:15:39.251623+00:00
 1641284255,2026-11-29 00:30:00+00:00,ATP Challenger Playford - Final,Dane Sweeny,Tristan Schoolkate,spread,1.5,1.4444,2.93,,,,2026-11-29 00:15:39.251623+00:00
 1641284255,2026-11-29 00:30:00+00:00,ATP Challenger Playford - Final,Dane Sweeny,Tristan Schoolkate,total,2.5,,,,2.32,1.6579,2026-11-29 00:15:39.251623+00:00
-1641344035,2026-11-29 10:00:00+00:00,ATP Challenger Monastir - Final,Gabriel Debru,Giorgio Tabacco,moneyline,,1.4115,3.03,,,,2026-11-29 00:15:39.251623+00:00
-1641344035,2026-11-29 10:00:00+00:00,ATP Challenger Monastir - Final,Gabriel Debru,Giorgio Tabacco,spread,-1.5,2.09,1.7874,,,,2026-11-29 00:15:39.251623+00:00
-1641344035,2026-11-29 10:00:00+00:00,ATP Challenger Monastir - Final,Gabriel Debru,Giorgio Tabacco,total,2.5,,,,2.55,1.5464,2026-11-29 00:15:39.251623+00:00
-1641379453,2026-11-29 15:00:00+00:00,ATP Challenger Trnava - Qualifiers,Oskari Paldanius,Andriy Poritskyy,moneyline,,1.0074,25.09,,,,2026-11-29 00:15:39.251623+00:00
-1641342431,2026-11-29 10:30:00+00:00,ITF Men Hradec Kralove - Final,Tadeas Paroulek,Daniel Siniakov,moneyline,,2.94,1.3759,,,,2026-11-29 00:15:39.251623+00:00
-1641342431,2026-11-29 10:30:00+00:00,ITF Men Hradec Kralove - Final,Tadeas Paroulek,Daniel Siniakov,spread,1.5,1.8065,1.9524,,,,2026-11-29 00:15:39.251623+00:00
-1641342431,2026-11-29 10:30:00+00:00,ITF Men Hradec Kralove - Final,Tadeas Paroulek,Daniel Siniakov,total,2.5,,,,2.63,1.4587,2026-11-29 00:15:39.251623+00:00
-1641358146,2026-11-29 11:00:00+00:00,ITF Men Madrid - Final,Sergi Perez Contri,Carles Hernandez,moneyline,,1.431,2.72,,,,2026-11-29 00:15:39.251623+00:00
-1641358146,2026-11-29 11:00:00+00:00,ITF Men Madrid - Final,Sergi Perez Contri,Carles Hernandez,spread,-1.5,2.12,1.6849,,,,2026-11-29 00:15:39.251623+00:00
-1641358146,2026-11-29 11:00:00+00:00,ITF Men Madrid - Final,Sergi Perez Contri,Carles Hernandez,total,2.5,,,,2.48,1.5128,2026-11-29 00:15:39.251623+00:00
-1641374578,2026-11-29 17:00:00+00:00,ATP Challenger Trnava - Qualifiers,John Sperle,Edison Ambarzumjan,moneyline,,1.0812,7.2,,,,2026-11-29 00:15:39.251623+00:00
-1641374578,2026-11-29 17:00:00+00:00,ATP Challenger Trnava - Qualifiers,John Sperle,Edison Ambarzumjan,spread,-1.5,1.3205,3.34,,,,2026-11-29 00:15:39.251623+00:00
-1641374578,2026-11-29 17:00:00+00:00,ATP Challenger Trnava - Qualifiers,John Sperle,Edison Ambarzumjan,total,2.5,,,,4.17,1.2232,2026-11-29 00:15:39.251623+00:00
-1641305428,2026-11-29 09:00:00+00:00,ATP Challenger Ankara - Final,Thomas Faurel,Tuncay Duran,moneyline,,1.5236,2.62,,,,2026-11-29 00:15:39.251623+00:00
-1641305428,2026-11-29 09:00:00+00:00,ATP Challenger Ankara - Final,Thomas Faurel,Tuncay Duran,spread,-1.5,2.19,1.7246,,,,2026-11-29 00:15:39.251623+00:00
-1641305428,2026-11-29 09:00:00+00:00,ATP Challenger Ankara - Final,Thomas Faurel,Tuncay Duran,total,2.5,,,,2.79,1.4695,2026-11-29 00:15:39.251623+00:00
-1641305416,2026-11-29 07:30:00+00:00,ITF Men Heraklion - Final,Pierluigi Basile,Conor Gannon,moneyline,,1.4,2.84,,,,2026-11-29 00:15:39.251623+00:00
-1641305416,2026-11-29 07:30:00+00:00,ITF Men Heraklion - Final,Pierluigi Basile,Conor Gannon,spread,-1.5,2.02,1.7576,,,,2026-11-29 00:15:39.251623+00:00
-1641305416,2026-11-29 07:30:00+00:00,ITF Men Heraklion - Final,Pierluigi Basile,Conor Gannon,total,2.5,,,,2.61,1.4651,2026-11-29 00:15:39.251623+00:00
-1641376898,2026-11-29 09:05:00+00:00,ATP Challenger Trnava - Qualifiers,Josip Simundza,Gregor Hausberger,moneyline,,1.1443,5.37,,,,2026-11-29 00:15:39.251623+00:00
-1641376898,2026-11-29 09:05:00+00:00,ATP Challenger Trnava - Qualifiers,Josip Simundza,Gregor Hausberger,spread,-1.5,1.4367,2.78,,,,2026-11-29 00:15:39.251623+00:00
-1641376898,2026-11-29 09:05:00+00:00,ATP Challenger Trnava - Qualifiers,Josip Simundza,Gregor Hausberger,total,2.5,,,,3.69,1.2717,2026-11-29 00:15:39.251623+00:00
-1641374579,2026-11-29 09:05:00+00:00,ATP Challenger Trnava - Qualifiers,Janos Fekete,Brian Bozemoj,moneyline,,2.83,1.4202,,,,2026-11-29 00:15:39.251623+00:00
-1641374579,2026-11-29 09:05:00+00:00,ATP Challenger Trnava - Qualifiers,Janos Fekete,Brian Bozemoj,spread,1.5,1.7692,2.04,,,,2026-11-29 00:15:39.251623+00:00
-1641374579,2026-11-29 09:05:00+00:00,ATP Challenger Trnava - Qualifiers,Janos Fekete,Brian Bozemoj,total,2.5,,,,2.71,1.4525,2026-11-29 00:15:39.251623+00:00
+1641305428,2026-11-29 09:00:00+00:00,ATP Challenger Ankara - Final,Thomas Faurel,Tuncay Duran,moneyline,,1.5236,2.62,,,,2026-11-29 00:45:50.242943+00:00
+1641305428,2026-11-29 09:00:00+00:00,ATP Challenger Ankara - Final,Thomas Faurel,Tuncay Duran,spread,-1.5,2.19,1.7246,,,,2026-11-29 00:45:50.242943+00:00
+1641305428,2026-11-29 09:00:00+00:00,ATP Challenger Ankara - Final,Thomas Faurel,Tuncay Duran,total,2.5,,,,2.79,1.4695,2026-11-29 00:45:50.242943+00:00
+1641379461,2026-11-29 12:30:00+00:00,ATP Challenger Chisinau - Qualifiers,James Mackinlay,Ben Jones,moneyline,,3.04,1.3745,,,,2026-11-29 00:45:50.242943+00:00
+1641379461,2026-11-29 12:30:00+00:00,ATP Challenger Chisinau - Qualifiers,James Mackinlay,Ben Jones,spread,1.5,2.01,1.7937,,,,2026-11-29 00:45:50.242943+00:00
+1641379461,2026-11-29 12:30:00+00:00,ATP Challenger Chisinau - Qualifiers,James Mackinlay,Ben Jones,total,2.5,,,,3.28,1.3289,2026-11-29 00:45:50.242943+00:00
+1641376898,2026-11-29 09:05:00+00:00,ATP Challenger Trnava - Qualifiers,Josip Simundza,Gregor Hausberger,moneyline,,1.1443,5.37,,,,2026-11-29 00:45:50.242943+00:00
+1641376898,2026-11-29 09:05:00+00:00,ATP Challenger Trnava - Qualifiers,Josip Simundza,Gregor Hausberger,spread,-1.5,1.4367,2.78,,,,2026-11-29 00:45:50.242943+00:00
+1641376898,2026-11-29 09:05:00+00:00,ATP Challenger Trnava - Qualifiers,Josip Simundza,Gregor Hausberger,total,2.5,,,,3.69,1.2717,2026-11-29 00:45:50.242943+00:00
+1641379464,2026-11-29 14:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Mario Gonzalez Fernandez,Karol Malirz,moneyline,,1.0883,6.86,,,,2026-11-29 00:45:50.242943+00:00
+1641379464,2026-11-29 14:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Mario Gonzalez Fernandez,Karol Malirz,spread,-1.5,1.3413,3.21,,,,2026-11-29 00:45:50.242943+00:00
+1641379464,2026-11-29 14:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Mario Gonzalez Fernandez,Karol Malirz,total,2.5,,,,3.99,1.2398,2026-11-29 00:45:50.242943+00:00
+1641369542,2026-11-29 16:00:00+00:00,WTA 125k Buenos Aires - Final,Veronika Erjavec,Guiomar Maristany Zuleta De Reales,moneyline,,2.63,1.5208,,,,2026-11-29 00:45:50.242943+00:00
+1641369542,2026-11-29 16:00:00+00:00,WTA 125k Buenos Aires - Final,Veronika Erjavec,Guiomar Maristany Zuleta De Reales,spread,1.5,1.6536,2.31,,,,2026-11-29 00:45:50.242943+00:00
+1641369542,2026-11-29 16:00:00+00:00,WTA 125k Buenos Aires - Final,Veronika Erjavec,Guiomar Maristany Zuleta De Reales,total,2.5,,,,2.53,1.5556,2026-11-29 00:45:50.242943+00:00
+1641300519,2026-11-29 02:30:00+00:00,ATP Challenger Yokohama - Final,Hayato Matsuoka,Masamichi Imamura,moneyline,,1.8547,2.0,,,,2026-11-29 00:45:50.242943+00:00
+1641300519,2026-11-29 02:30:00+00:00,ATP Challenger Yokohama - Final,Hayato Matsuoka,Masamichi Imamura,spread,-1.5,2.99,1.4202,,,,2026-11-29 00:45:50.242943+00:00
+1641300519,2026-11-29 02:30:00+00:00,ATP Challenger Yokohama - Final,Hayato Matsuoka,Masamichi Imamura,total,2.5,,,,2.56,1.5435,2026-11-29 00:45:50.242943+00:00
+1641374577,2026-11-29 16:00:00+00:00,ATP Challenger Trnava - Qualifiers,Patrik Homola,Stepan Baum,moneyline,,3.67,1.274,,,,2026-11-29 00:45:50.242943+00:00
+1641374577,2026-11-29 16:00:00+00:00,ATP Challenger Trnava - Qualifiers,Patrik Homola,Stepan Baum,spread,1.5,2.21,1.6536,,,,2026-11-29 00:45:50.242943+00:00
+1641374577,2026-11-29 16:00:00+00:00,ATP Challenger Trnava - Qualifiers,Patrik Homola,Stepan Baum,total,2.5,,,,3.31,1.3236,2026-11-29 00:45:50.242943+00:00
+1641323700,2026-11-29 05:00:00+00:00,ITF Men Bhopal - Final,Karan Singh,Willian Rejchtman Vinciguerra,moneyline,,1.4464,2.74,,,,2026-11-29 00:45:50.242943+00:00
+1641323700,2026-11-29 05:00:00+00:00,ITF Men Bhopal - Final,Karan Singh,Willian Rejchtman Vinciguerra,spread,-1.5,2.08,1.7407,,,,2026-11-29 00:45:50.242943+00:00
+1641323700,2026-11-29 05:00:00+00:00,ITF Men Bhopal - Final,Karan Singh,Willian Rejchtman Vinciguerra,total,2.5,,,,2.6,1.4878,2026-11-29 00:45:50.242943+00:00
+1641374587,2026-11-29 12:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Viktor Frydrych,Andrea Colombo,moneyline,,2.74,1.4444,,,,2026-11-29 00:45:50.242943+00:00
+1641374587,2026-11-29 12:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Viktor Frydrych,Andrea Colombo,spread,1.5,1.7752,2.03,,,,2026-11-29 00:45:50.242943+00:00
+1641374587,2026-11-29 12:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Viktor Frydrych,Andrea Colombo,total,2.5,,,,2.85,1.4167,2026-11-29 00:45:50.242943+00:00
+1641342424,2026-11-29 09:00:00+00:00,ITF Men Monastir 2 - Final,Rihards Neimanis,Sebastiano Cocola,moneyline,,1.5464,2.39,,,,2026-11-29 00:45:50.242943+00:00
+1641342424,2026-11-29 09:00:00+00:00,ITF Men Monastir 2 - Final,Rihards Neimanis,Sebastiano Cocola,spread,-1.5,2.17,1.6536,,,,2026-11-29 00:45:50.242943+00:00
+1641342424,2026-11-29 09:00:00+00:00,ITF Men Monastir 2 - Final,Rihards Neimanis,Sebastiano Cocola,total,2.5,,,,2.68,1.4425,2026-11-29 00:45:50.242943+00:00
+1641374554,2026-11-29 21:00:00+00:00,ITF Men Santa Cruz - Final,Murkel Dellien,Ignacio Monzon,moneyline,,1.2469,3.78,,,,2026-11-29 00:45:50.242943+00:00
+1641374554,2026-11-29 21:00:00+00:00,ITF Men Santa Cruz - Final,Murkel Dellien,Ignacio Monzon,spread,-1.5,1.7692,2.0,,,,2026-11-29 00:45:50.242943+00:00
+1641374554,2026-11-29 21:00:00+00:00,ITF Men Santa Cruz - Final,Murkel Dellien,Ignacio Monzon,total,2.5,,,,2.64,1.4545,2026-11-29 00:45:50.242943+00:00
+1641374588,2026-11-29 10:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Tanguy Genier,Oliver Okonkwo,moneyline,,3.8,1.2591,,,,2026-11-29 00:45:50.242943+00:00
+1641374588,2026-11-29 10:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Tanguy Genier,Oliver Okonkwo,spread,1.5,2.14,1.6944,,,,2026-11-29 00:45:50.242943+00:00
+1641374588,2026-11-29 10:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Tanguy Genier,Oliver Okonkwo,total,2.5,,,,3.1,1.361,2026-11-29 00:45:50.242943+00:00
+1641374579,2026-11-29 09:05:00+00:00,ATP Challenger Trnava - Qualifiers,Janos Fekete,Brian Bozemoj,moneyline,,3.12,1.3571,,,,2026-11-29 00:45:50.242943+00:00
+1641374579,2026-11-29 09:05:00+00:00,ATP Challenger Trnava - Qualifiers,Janos Fekete,Brian Bozemoj,spread,1.5,1.9091,1.8772,,,,2026-11-29 00:45:50.242943+00:00
+1641374579,2026-11-29 09:05:00+00:00,ATP Challenger Trnava - Qualifiers,Janos Fekete,Brian Bozemoj,total,2.5,,,,2.88,1.4098,2026-11-29 00:45:50.242943+00:00
+1641342431,2026-11-29 10:30:00+00:00,ITF Men Hradec Kralove - Final,Tadeas Paroulek,Daniel Siniakov,moneyline,,2.94,1.3759,,,,2026-11-29 00:45:50.242943+00:00
+1641342431,2026-11-29 10:30:00+00:00,ITF Men Hradec Kralove - Final,Tadeas Paroulek,Daniel Siniakov,spread,1.5,1.8065,1.9524,,,,2026-11-29 00:45:50.242943+00:00
+1641342431,2026-11-29 10:30:00+00:00,ITF Men Hradec Kralove - Final,Tadeas Paroulek,Daniel Siniakov,total,2.5,,,,2.63,1.4587,2026-11-29 00:45:50.242943+00:00
+1641366530,2026-11-29 15:30:00+00:00,ATP Challenger Florianopolis - Final,Juan Manuel La Serna,Felipe Meligeni Rodrigues Alves,moneyline,,2.28,1.6667,,,,2026-11-29 00:45:50.242943+00:00
+1641366530,2026-11-29 15:30:00+00:00,ATP Challenger Florianopolis - Final,Juan Manuel La Serna,Felipe Meligeni Rodrigues Alves,spread,1.5,1.5556,2.53,,,,2026-11-29 00:45:50.242943+00:00
+1641366530,2026-11-29 15:30:00+00:00,ATP Challenger Florianopolis - Final,Juan Manuel La Serna,Felipe Meligeni Rodrigues Alves,total,2.5,,,,2.53,1.5556,2026-11-29 00:45:50.242943+00:00
+1641376902,2026-11-29 14:30:00+00:00,ATP Challenger Chisinau - Qualifiers,S Mert Ozdemir,Luka Talan Lopatic,moneyline,,5.2,1.152,,,,2026-11-29 00:45:50.242943+00:00
+1641376902,2026-11-29 14:30:00+00:00,ATP Challenger Chisinau - Qualifiers,S Mert Ozdemir,Luka Talan Lopatic,spread,1.5,2.57,1.5,,,,2026-11-29 00:45:50.242943+00:00
+1641376902,2026-11-29 14:30:00+00:00,ATP Challenger Chisinau - Qualifiers,S Mert Ozdemir,Luka Talan Lopatic,total,2.5,,,,3.35,1.3185,2026-11-29 00:45:50.242943+00:00
+1641374586,2026-11-29 08:00:00+00:00,ATP Challenger Hersonissos - Final,Oleksandr Ovcharenko,Philip Henning,moneyline,,3.71,1.2994,,,,2026-11-29 00:45:50.242943+00:00
+1641374586,2026-11-29 08:00:00+00:00,ATP Challenger Hersonissos - Final,Oleksandr Ovcharenko,Philip Henning,spread,1.5,2.06,1.813,,,,2026-11-29 00:45:50.242943+00:00
+1641374586,2026-11-29 08:00:00+00:00,ATP Challenger Hersonissos - Final,Oleksandr Ovcharenko,Philip Henning,total,2.5,,,,2.88,1.4484,2026-11-29 00:45:50.242943+00:00
+1641344035,2026-11-29 10:00:00+00:00,ATP Challenger Monastir - Final,Gabriel Debru,Giorgio Tabacco,moneyline,,1.4115,3.03,,,,2026-11-29 00:45:50.242943+00:00
+1641344035,2026-11-29 10:00:00+00:00,ATP Challenger Monastir - Final,Gabriel Debru,Giorgio Tabacco,spread,-1.5,2.09,1.7874,,,,2026-11-29 00:45:50.242943+00:00
+1641344035,2026-11-29 10:00:00+00:00,ATP Challenger Monastir - Final,Gabriel Debru,Giorgio Tabacco,total,2.5,,,,2.55,1.5464,2026-11-29 00:45:50.242943+00:00
+1641374591,2026-11-29 10:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Rares Teodor Pieleanu,Mihai Alexandru Coman,moneyline,,1.1818,4.75,,,,2026-11-29 00:45:50.242943+00:00
+1641374591,2026-11-29 10:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Rares Teodor Pieleanu,Mihai Alexandru Coman,spread,-1.5,1.5405,2.46,,,,2026-11-29 00:45:50.242943+00:00
+1641374591,2026-11-29 10:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Rares Teodor Pieleanu,Mihai Alexandru Coman,total,2.5,,,,3.29,1.3279,2026-11-29 00:45:50.242943+00:00
+1641379460,2026-11-29 14:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Joshua Sheehy,Petar Jovanovic,moneyline,,1.8,1.9901,,,,2026-11-29 00:45:50.242943+00:00
+1641379460,2026-11-29 14:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Joshua Sheehy,Petar Jovanovic,spread,-1.5,2.57,1.4975,,,,2026-11-29 00:45:50.242943+00:00
+1641379460,2026-11-29 14:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Joshua Sheehy,Petar Jovanovic,total,2.5,,,,2.85,1.4167,2026-11-29 00:45:50.242943+00:00
+1641374575,2026-11-29 13:00:00+00:00,ATP Challenger Trnava - Qualifiers,Botond Kisantal,Dominik Recek,moneyline,,4.58,1.1923,,,,2026-11-29 00:45:50.242943+00:00
+1641374575,2026-11-29 13:00:00+00:00,ATP Challenger Trnava - Qualifiers,Botond Kisantal,Dominik Recek,spread,1.5,2.56,1.5,,,,2026-11-29 00:45:50.242943+00:00
+1641374575,2026-11-29 13:00:00+00:00,ATP Challenger Trnava - Qualifiers,Botond Kisantal,Dominik Recek,total,2.5,,,,3.72,1.2688,2026-11-29 00:45:50.242943+00:00
+1641305416,2026-11-29 07:30:00+00:00,ITF Men Heraklion - Final,Pierluigi Basile,Conor Gannon,moneyline,,1.4,2.84,,,,2026-11-29 00:45:50.242943+00:00
+1641305416,2026-11-29 07:30:00+00:00,ITF Men Heraklion - Final,Pierluigi Basile,Conor Gannon,spread,-1.5,2.02,1.7576,,,,2026-11-29 00:45:50.242943+00:00
+1641305416,2026-11-29 07:30:00+00:00,ITF Men Heraklion - Final,Pierluigi Basile,Conor Gannon,total,2.5,,,,2.61,1.4651,2026-11-29 00:45:50.242943+00:00
+1641379453,2026-11-29 15:00:00+00:00,ATP Challenger Trnava - Qualifiers,Oskari Paldanius,Andriy Poritskyy,moneyline,,1.0085,23.54,,,,2026-11-29 00:45:50.242943+00:00
+1641374578,2026-11-29 17:00:00+00:00,ATP Challenger Trnava - Qualifiers,John Sperle,Edison Ambarzumjan,moneyline,,1.076,7.49,,,,2026-11-29 00:45:50.242943+00:00
+1641374578,2026-11-29 17:00:00+00:00,ATP Challenger Trnava - Qualifiers,John Sperle,Edison Ambarzumjan,spread,-1.5,1.3021,3.45,,,,2026-11-29 00:45:50.242943+00:00
+1641374578,2026-11-29 17:00:00+00:00,ATP Challenger Trnava - Qualifiers,John Sperle,Edison Ambarzumjan,total,2.5,,,,4.31,1.2119,2026-11-29 00:45:50.242943+00:00
+1641376897,2026-11-29 11:00:00+00:00,ATP Challenger Trnava - Qualifiers,Stijn Pel,Michael Vrbensky,moneyline,,11.45,1.0357,,,,2026-11-29 00:45:50.242943+00:00
+1641376897,2026-11-29 11:00:00+00:00,ATP Challenger Trnava - Qualifiers,Stijn Pel,Michael Vrbensky,spread,1.5,3.99,1.2398,,,,2026-11-29 00:45:50.242943+00:00
+1641376897,2026-11-29 11:00:00+00:00,ATP Challenger Trnava - Qualifiers,Stijn Pel,Michael Vrbensky,total,2.5,,,,4.52,1.1969,2026-11-29 00:45:50.242943+00:00
+1641358146,2026-11-29 11:00:00+00:00,ITF Men Madrid - Final,Sergi Perez Contri,Carles Hernandez,moneyline,,1.431,2.72,,,,2026-11-29 00:45:50.242943+00:00
+1641358146,2026-11-29 11:00:00+00:00,ITF Men Madrid - Final,Sergi Perez Contri,Carles Hernandez,spread,-1.5,2.12,1.6849,,,,2026-11-29 00:45:50.242943+00:00
+1641358146,2026-11-29 11:00:00+00:00,ITF Men Madrid - Final,Sergi Perez Contri,Carles Hernandez,total,2.5,,,,2.48,1.5128,2026-11-29 00:45:50.242943+00:00
+1641374518,2026-11-29 14:00:00+00:00,Davis Cup - Tie Winner,Italy,Spain,moneyline,,4.38,1.2141,,,,2026-11-29 00:45:50.242943+00:00
