@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 02:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Los Angeles FC vs St. Louis City — 29/11 · 02:30
-
-👀 candidata · 🇺🇸 MLS · **Gana Los Angeles FC** @ **1.57** (Bet365) · prob 58% vs casas 58% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.96 - 1.08)  
-1 48% · X 26% · 2 26%  
-1X 74% · X2 52% · 12 74%  
-+1.5 81% · +2.5 58% · +3.5 36% · Ambos marcan 57%  
-Marcadores: 1-1 11% · 2-1 10% · 2-0 9% · 1-0 9%  
-🔎 **Claves**  
-• Forma: Los Angeles FC ➖➖❌❌❌ | St. Louis City ❌❌❌✅✅  
-• H2H: 9 desde 2023: 5V-2E-2D · 2.6 goles/partido · +2.5 en 56%  
-• Bajas: Los Angeles FC: 0 fuera, 2 duda; St. Louis City: 0 fuera, 2 duda  
-• Favorito de las casas: Los Angeles FC @ 1.57  
+Actualizado 29/11/2026 02:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Club America vs Monterrey — 29/11 · 04:10
 
