@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/11/2026 11:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/11/2026 12:08 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Den Haag vs Utrecht — 29/11 · 12:15
 
