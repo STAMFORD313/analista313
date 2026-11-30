@@ -1,6 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 01/12/2026 00:04 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/12/2026 00:34 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Without a Roof vs Marsborne — 01/12 · 02:00
 
@@ -191,4 +191,24 @@ Casas: Inner Circle 63% · Nexus 37%
 🔫 **Kills esperados en la serie** (rango 80 %; mejor que la media de sus 10 últimas en 52.617 casos: log-loss 0.6818→0.656; sin cuotas de props, solo referencia)  
 Inner Circle: Dawy 38 (22-56) · headtr1ck 35 (20-52) · cptkurtka023 35 (20-51) · zeRRoFIX 33 (19-49) · onic 29 (17-44)  
 Nexus: shield 34 (19-50) · s0und 33 (19-49) · HOLY 32 (18-47) · Nexius 32 (18-47) · fNk 31 (17-46)  
+
+## Fortress vs MASONIC — 02/12 · 12:30
+
+👀 candidata · 🎮 CS2 · European Pro League Series 11 Play-In · **Gana Fortress** @ **3.80** (Thunderpick) · prob 27% vs casas 24% · ventaja +2%
+
+- ❌ Valor: ventaja +2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮 no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo por mapa, 77.448 partidos)  
+Mapa: Fortress 36% · Serie BO3: Fortress 29% - 71% MASONIC  
+Casas: Fortress 24% · MASONIC 76%  
+🔎 **Claves**  
+• Elo: Fortress 1390 (83 series) | MASONIC 1544 (484 series)  
+• Forma: Fortress ❌✅✅❌✅ | MASONIC ❌❌❌✅❌  
+• H2H: 1: 0-1  
+• Torneo: European Pro League Series 11 Play-In (nivel C)  
+• Cambios de plantilla: Fortress  
+🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
+• Fortress gana 2-1: 14% → cuota justa 7.16  
+• MASONIC gana 2-1: 25% → cuota justa 4.02  
 

@@ -87328,18 +87328,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2407646,263658,Porto,Benfica,,
 2407647,263658,Sporting CP,Porto,,
 2407648,263658,Vitoria SC,Braga,,
-2406468,263638,Czechia,Netherlands,3,3
-2406469,263638,Norway,Morocco,2,0
-2406470,263638,Morocco,Czechia,0,3
-2406471,263638,Netherlands,Germany,1,0
-2406472,263638,Germany,Morocco,0,2
-2406473,263638,Czechia,Norway,1,0
-2406474,263638,Norway,Germany,1,0
-2406475,263638,Morocco,Netherlands,2,0
-2406476,263638,Netherlands,Norway,2,3
-2406477,263638,Germany,Czechia,0,2
-2406478,263638,Netherlands,Czechia,0,2
-2406479,263638,Morocco,Norway,1,3
+2406468,263638,Czechia,Netherlands,3.0,3.0
+2406469,263638,Norway,Morocco,2.0,0.0
+2406470,263638,Morocco,Czechia,0.0,3.0
+2406471,263638,Netherlands,Germany,1.0,0.0
+2406472,263638,Germany,Morocco,0.0,2.0
+2406473,263638,Czechia,Norway,1.0,0.0
+2406474,263638,Norway,Germany,1.0,0.0
+2406475,263638,Morocco,Netherlands,2.0,0.0
+2406476,263638,Netherlands,Norway,2.0,3.0
+2406477,263638,Germany,Czechia,0.0,2.0
+2406478,263638,Netherlands,Czechia,0.0,2.0
+2406479,263638,Morocco,Norway,1.0,3.0
 2406480,263638,Czechia,Morocco,,
 2406481,263638,Germany,Netherlands,,
 2406482,263638,Morocco,Germany,,
@@ -87348,10 +87348,10 @@ id,tournament_id,club1,club2,ht1,ht2
 2406485,263638,Netherlands,Morocco,,
 2406486,263638,Norway,Netherlands,,
 2406487,263638,Czechia,Germany,,
-2407547,263690,Boca Juniors,River Plate,1,3
-2407548,263690,Boca Juniors,Racing Club,0,2
-2407549,263690,River Plate,Racing Club,5,1
-2407550,263690,River Plate,Boca Juniors,4,0
+2407547,263690,Boca Juniors,River Plate,1.0,3.0
+2407548,263690,Boca Juniors,Racing Club,0.0,2.0
+2407549,263690,River Plate,Racing Club,5.0,1.0
+2407550,263690,River Plate,Boca Juniors,4.0,0.0
 2407551,263690,Racing Club,Boca Juniors,,
 2407552,263690,Racing Club,River Plate,,
 2407553,263690,Boca Juniors,River Plate,,
@@ -87360,3 +87360,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2407556,263690,River Plate,Boca Juniors,,
 2407557,263690,Racing Club,Boca Juniors,,
 2407558,263690,Racing Club,River Plate,,
+2407339,263676,Arsenal,Chelsea,2,2
+2408960,263676,Man City,Tottenham,2,2
+2408961,263676,Tottenham,Arsenal,2,1
+2407342,263676,Chelsea,Liverpool,1,0
+2408962,263676,Liverpool,Tottenham,1,4
+2407344,263676,Arsenal,Man City,2,2
+2407345,263676,Man City,Liverpool,3,0
+2408963,263676,Tottenham,Chelsea,1,2
+2407347,263676,Chelsea,Man City,,
+2407348,263676,Liverpool,Arsenal,,
+2407349,263676,Chelsea,Arsenal,,
+2408964,263676,Tottenham,Man City,,
+2408965,263676,Arsenal,Tottenham,,
+2407352,263676,Liverpool,Chelsea,,
+2408966,263676,Tottenham,Liverpool,,
+2407354,263676,Man City,Arsenal,,
+2407355,263676,Liverpool,Man City,,
+2408967,263676,Chelsea,Tottenham,,
+2407357,263676,Man City,Chelsea,,
+2407358,263676,Arsenal,Liverpool,,
