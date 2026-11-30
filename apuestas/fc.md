@@ -1,80 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 30/11/2026 13:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/11/2026 13:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Tesla vs Taz — 30/11 · 13:34
+## Tesla vs Maxa — 30/11 · 14:22
 
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Taz** @ **2.90** (Unibet) · prob 50% vs casas 30% · ventaja +46%
-
-- ❌ Valor: ventaja +46% (mín. 20% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 86.702 partidos)  
-Goles esperados: Tesla 3.71 · Taz 4.07  
-Ganador: Tesla 34% · empate 16% · Taz 50%  
-Total: más de 7.5 goles 52% · menos 48%  
-Hándicap Taz: −1.5 34% · −2.5 22%  
-🔎 **Claves**  
-• Forma: Tesla ❌❌❌❌✅ | Taz ✅➖➖❌❌  
-• Partidos: Tesla 1344 | Taz 1354  
-• Liga: FA Cup  
-• Unibet: 1 1.72 · X 4.70 · 2 2.90 (sin margen 51%/19%/30%) · ventaja +46%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.90 (+46%) · Paf España 2.90 (+46%)  
-
-## Loka vs saportj — 30/11 · 13:42
-
-👀 candidata · 🎮⚽ FC 27 · CSL · **Gana Loka** @ **1.43** (Unibet) · prob 82% vs casas 60% · ventaja +18%
+👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Maxa** @ **2.35** (Unibet) · prob 50% vs casas 37% · ventaja +18%
 
 - ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 86.730 partidos)  
-Goles esperados: Loka 4.42 · saportj 2.47  
-Ganador: Loka 82% · empate 10% · saportj 8%  
-Total: más de 6.5 goles 53% · menos 47%  
-Hándicap Loka: −1.5 56% · −2.5 41%  
-🔎 **Claves**  
-• Forma: Loka ✅➖✅✅✅ | saportj ❌❌✅➖➖  
-• Partidos: Loka 1600 | saportj 1300  
-• Liga: CSL  
-• Unibet: 1 1.43 · X 5.50 · 2 3.65 (sin margen 61%/16%/24%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.43 (+18%) · Paf España 1.43 (+18%)  
-
-## berg vs dirowe — 30/11 · 13:42
-
-👀 candidata · 🎮⚽ FC 27 · CSL · **Gana berg** @ **2.28** (Unibet) · prob 51% vs casas 38% · ventaja +16%
-
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 86.730 partidos)  
-Goles esperados: berg 3.63 · dirowe 3.60  
-Ganador: berg 51% · empate 17% · dirowe 32%  
+📊 **Escenarios** (Poisson por jugador, 86.754 partidos)  
+Goles esperados: Tesla 3.56 · Maxa 3.67  
+Ganador: Tesla 33% · empate 17% · Maxa 50%  
 Total: más de 7.5 goles 44% · menos 56%  
-Hándicap berg: −1.5 29% · −2.5 17%  
+Hándicap Maxa: −1.5 30% · −2.5 18%  
 🔎 **Claves**  
-• Forma: berg ❌✅➖❌❌ | dirowe ✅➖➖❌➖  
-• Partidos: berg 1315 | dirowe 1216  
-• Liga: CSL  
-• Unibet: 1 2.28 · X 5.25 · 2 1.94 (sin margen 38%/17%/45%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.28 (+16%) · Paf España 2.28 (+16%)  
+• Forma: Tesla ✅❌✅❌➖ | Maxa ✅✅✅✅✅  
+• Partidos: Tesla 1348 | Maxa 1299  
+• Liga: FA Cup  
+• Unibet: 1 2.12 · X 3.95 · 2 2.35 (sin margen 41%/22%/37%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.35 (+18%) · Paf España 2.35 (+18%)  
 
-## Totti vs Tesla — 30/11 · 13:58
+## Bomb1to vs mko1919 — 30/11 · 14:25
 
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Totti** @ **3.20** (Unibet) · prob 37% vs casas 27% · ventaja +18%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Bomb1to** @ **2.04** (Unibet) · prob 63% vs casas 42% · ventaja +28%
 
-- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 86.730 partidos)  
-Goles esperados: Totti 3.49 · Tesla 3.87  
-Ganador: Totti 37% · empate 17% · Tesla 46%  
-Total: más de 7.5 goles 46% · menos 54%  
-Hándicap Tesla: −1.5 34% · −2.5 21%  
+📊 **Escenarios** (Poisson por jugador, 86.754 partidos)  
+Goles esperados: Bomb1to 3.98 · mko1919 2.85  
+Ganador: Bomb1to 63% · empate 16% · mko1919 22%  
+Total: más de 6.5 goles 52% · menos 48%  
+Hándicap Bomb1to: −1.5 44% · −2.5 29%  
 🔎 **Claves**  
-• Forma: Totti ✅✅✅✅✅ | Tesla ❌❌✅❌✅  
-• Partidos: Totti 1319 | Tesla 1346  
+• Forma: Bomb1to ❌✅➖✅❌ | mko1919 ❌❌✅❌❌  
+• Partidos: Bomb1to 1600 | mko1919 1530  
+• Liga: Champions League B  
+• Unibet: 1 2.04 · X 3.35 · 2 2.75 (sin margen 43%/26%/32%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.04 (+28%) · Paf España 2.04 (+28%)  
+
+## Taz vs Tesla — 30/11 · 14:34
+
+👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Taz** @ **2.90** (Unibet) · prob 52% vs casas 30% · ventaja +50%
+
+- ❌ Valor: ventaja +50% (mín. 21% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 86.754 partidos)  
+Goles esperados: Taz 4.13 · Tesla 3.69  
+Ganador: Taz 52% · empate 16% · Tesla 32%  
+Total: más de 7.5 goles 52% · menos 48%  
+Hándicap Taz: −1.5 35% · −2.5 23%  
+🔎 **Claves**  
+• Forma: Taz ❌✅❌➖✅ | Tesla ✅❌✅❌➖  
+• Partidos: Taz 1358 | Tesla 1348  
 • Liga: FA Cup  
-• Unibet: 1 3.20 · X 4.30 · 2 1.67 (sin margen 27%/20%/52%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.20 (+18%) · Paf España 3.20 (+18%)  
+• Unibet: 1 2.90 · X 4.70 · 2 1.71 (sin margen 30%/19%/51%) · ventaja +50%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.90 (+50%) · Paf España 2.90 (+50%)  
 
