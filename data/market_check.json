@@ -1,20 +1,20 @@
 {
  "nba": {
   "ganador": {
-   "n": 1347,
-   "ll_modelo": 0.609,
-   "ll_mercado": 0.5789,
+   "n": 1352,
+   "ll_modelo": 0.6097,
+   "ll_mercado": 0.5795,
    "w_opt": 0.0,
-   "ll_2a_mitad_w_opt": 0.5416,
-   "ll_2a_mitad_mercado": 0.5416,
+   "ll_2a_mitad_w_opt": 0.5434,
+   "ll_2a_mitad_mercado": 0.5434,
    "modelo_menos_mercado_2a": [
-    0.039,
-    0.0084
+    0.0392,
+    0.0083
    ],
    "roi_bot_w05": [
-    -0.035,
-    0.0698,
-    384
+    -0.0375,
+    0.0697,
+    385
    ],
    "roi_2a_mitad_w_opt": [
     0.0,
@@ -23,20 +23,20 @@
    ]
   },
   "hándicap": {
-   "n": 1347,
+   "n": 1352,
    "ll_modelo": 0.7227,
    "ll_mercado": 0.6928,
    "w_opt": 0.0,
-   "ll_2a_mitad_w_opt": 0.6932,
-   "ll_2a_mitad_mercado": 0.6932,
+   "ll_2a_mitad_w_opt": 0.693,
+   "ll_2a_mitad_mercado": 0.693,
    "modelo_menos_mercado_2a": [
-    0.0323,
+    0.0329,
     0.0098
    ],
    "roi_bot_w05": [
-    -0.0504,
+    -0.0524,
     0.0441,
-    469
+    470
    ],
    "roi_2a_mitad_w_opt": [
     0.0,
@@ -45,20 +45,20 @@
    ]
   },
   "totales": {
-   "n": 1346,
-   "ll_modelo": 0.7212,
+   "n": 1351,
+   "ll_modelo": 0.7214,
    "ll_mercado": 0.6927,
    "w_opt": 0.0,
    "ll_2a_mitad_w_opt": 0.6925,
    "ll_2a_mitad_mercado": 0.6925,
    "modelo_menos_mercado_2a": [
-    0.0238,
+    0.0246,
     0.0095
    ],
    "roi_bot_w05": [
-    -0.065,
-    0.0418,
-    523
+    -0.0667,
+    0.0416,
+    526
    ],
    "roi_2a_mitad_w_opt": [
     0.0,
@@ -69,20 +69,20 @@
  },
  "nhl": {
   "ganador": {
-   "n": 1379,
-   "ll_modelo": 0.681,
+   "n": 1381,
+   "ll_modelo": 0.6817,
    "ll_mercado": 0.6749,
    "w_opt": 0.0,
-   "ll_2a_mitad_w_opt": 0.6645,
-   "ll_2a_mitad_mercado": 0.6645,
+   "ll_2a_mitad_w_opt": 0.6646,
+   "ll_2a_mitad_mercado": 0.6646,
    "modelo_menos_mercado_2a": [
-    0.0079,
+    0.0086,
     0.004
    ],
    "roi_bot_w05": [
-    -0.162,
-    0.1096,
-    124
+    -0.1029,
+    0.101,
+    149
    ],
    "roi_2a_mitad_w_opt": [
     0.0,
@@ -91,12 +91,12 @@
    ]
   },
   "totales": {
-   "n": 1376,
-   "ll_modelo": 0.7028,
-   "ll_mercado": 0.6895,
+   "n": 1378,
+   "ll_modelo": 0.703,
+   "ll_mercado": 0.6896,
    "w_opt": 0.0,
-   "ll_2a_mitad_w_opt": 0.6897,
-   "ll_2a_mitad_mercado": 0.6897,
+   "ll_2a_mitad_w_opt": 0.69,
+   "ll_2a_mitad_mercado": 0.69,
    "modelo_menos_mercado_2a": [
     0.0194,
     0.0047
@@ -320,19 +320,19 @@
   },
   "hándicap": {
    "n": 948,
-   "ll_modelo": 0.7489,
+   "ll_modelo": 0.7488,
    "ll_mercado": 0.6933,
    "w_opt": 0.1,
    "ll_2a_mitad_w_opt": 0.6955,
    "ll_2a_mitad_mercado": 0.6924,
    "modelo_menos_mercado_2a": [
-    0.0709,
+    0.0708,
     0.0141
    ],
    "roi_bot_w05": [
-    -0.0638,
-    0.0426,
-    504
+    -0.0679,
+    0.0428,
+    498
    ],
    "roi_2a_mitad_w_opt": [
     0.0,
@@ -342,19 +342,19 @@
   },
   "totales": {
    "n": 964,
-   "ll_modelo": 0.7238,
+   "ll_modelo": 0.7237,
    "ll_mercado": 0.6929,
    "w_opt": 0.0,
    "ll_2a_mitad_w_opt": 0.6931,
    "ll_2a_mitad_mercado": 0.6931,
    "modelo_menos_mercado_2a": [
-    0.0234,
+    0.0233,
     0.0114
    ],
    "roi_bot_w05": [
-    -0.0939,
-    0.047,
-    411
+    -0.0872,
+    0.0472,
+    408
    ],
    "roi_2a_mitad_w_opt": [
     0.0,
