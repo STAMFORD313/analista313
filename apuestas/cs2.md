@@ -1,6 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 30/11/2026 22:03 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/11/2026 22:33 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Without a Roof vs Marsborne — 01/12 · 02:00
 
