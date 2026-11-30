@@ -86468,18 +86468,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2407036,263675,Leipzig,Bayern Munchen,,
 2407037,263675,B Dortmund,Leipzig,,
 2407038,263675,Stuttgart,Frankfurt,,
-2406726,263643,Spain,Brazil,3,1
-2406727,263643,France,Argentina,2,3
-2406728,263643,Argentina,Spain,3,2
-2406729,263643,Brazil,England,2,1
-2406730,263643,England,Argentina,1,3
-2406731,263643,Spain,France,1,1
-2406732,263643,France,England,1,1
-2406733,263643,Argentina,Brazil,5,2
-2406734,263643,Brazil,France,1,1
-2406735,263643,England,Spain,3,1
-2406736,263643,Brazil,Spain,3,0
-2406737,263643,Argentina,France,2,2
+2406726,263643,Spain,Brazil,3.0,1.0
+2406727,263643,France,Argentina,2.0,3.0
+2406728,263643,Argentina,Spain,3.0,2.0
+2406729,263643,Brazil,England,2.0,1.0
+2406730,263643,England,Argentina,1.0,3.0
+2406731,263643,Spain,France,1.0,1.0
+2406732,263643,France,England,1.0,1.0
+2406733,263643,Argentina,Brazil,5.0,2.0
+2406734,263643,Brazil,France,1.0,1.0
+2406735,263643,England,Spain,3.0,1.0
+2406736,263643,Brazil,Spain,3.0,0.0
+2406737,263643,Argentina,France,2.0,2.0
 2406738,263643,Spain,Argentina,,
 2406739,263643,England,Brazil,,
 2406740,263643,Argentina,England,,
@@ -86488,16 +86488,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2406743,263643,Brazil,Argentina,,
 2406744,263643,France,Brazil,,
 2406745,263643,Spain,England,,
-2406806,263655,Porto,Fenerbahce,2,0
-2406807,263655,Aston Villa,Roma,0,1
-2406808,263655,Roma,Porto,3,4
-2406809,263655,Fenerbahce,Salzburg,0,1
-2406810,263655,Salzburg,Roma,2,0
-2406811,263655,Porto,Aston Villa,1,2
-2406812,263655,Aston Villa,Salzburg,2,1
-2406813,263655,Roma,Fenerbahce,5,2
-2406814,263655,Fenerbahce,Aston Villa,3,3
-2406815,263655,Salzburg,Porto,1,3
+2406806,263655,Porto,Fenerbahce,2.0,0.0
+2406807,263655,Aston Villa,Roma,0.0,1.0
+2406808,263655,Roma,Porto,3.0,4.0
+2406809,263655,Fenerbahce,Salzburg,0.0,1.0
+2406810,263655,Salzburg,Roma,2.0,0.0
+2406811,263655,Porto,Aston Villa,1.0,2.0
+2406812,263655,Aston Villa,Salzburg,2.0,1.0
+2406813,263655,Roma,Fenerbahce,5.0,2.0
+2406814,263655,Fenerbahce,Aston Villa,3.0,3.0
+2406815,263655,Salzburg,Porto,1.0,3.0
 2406816,263655,Fenerbahce,Porto,,
 2406817,263655,Roma,Aston Villa,,
 2406818,263655,Porto,Roma,,
@@ -86508,18 +86508,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2406823,263655,Fenerbahce,Roma,,
 2406824,263655,Aston Villa,Fenerbahce,,
 2406825,263655,Porto,Salzburg,,
-2407099,263689,Inter Miami CF,Atlanta United,1,1
-2407100,263689,LA Galaxy,Los Angeles FC,0,1
-2407101,263689,Los Angeles FC,Inter Miami CF,1,2
-2407102,263689,Atlanta United,Seattle Sounders FC,2,0
-2407103,263689,Seattle Sounders FC,Los Angeles FC,2,0
-2407104,263689,Inter Miami CF,LA Galaxy,1,1
-2407105,263689,LA Galaxy,Seattle Sounders FC,4,1
-2407106,263689,Los Angeles FC,Atlanta United,1,2
-2407107,263689,Atlanta United,LA Galaxy,1,3
-2407108,263689,Seattle Sounders FC,Inter Miami CF,2,0
-2407109,263689,Atlanta United,Inter Miami CF,3,2
-2407110,263689,Los Angeles FC,LA Galaxy,2,1
+2407099,263689,Inter Miami CF,Atlanta United,1.0,1.0
+2407100,263689,LA Galaxy,Los Angeles FC,0.0,1.0
+2407101,263689,Los Angeles FC,Inter Miami CF,1.0,2.0
+2407102,263689,Atlanta United,Seattle Sounders FC,2.0,0.0
+2407103,263689,Seattle Sounders FC,Los Angeles FC,2.0,0.0
+2407104,263689,Inter Miami CF,LA Galaxy,1.0,1.0
+2407105,263689,LA Galaxy,Seattle Sounders FC,4.0,1.0
+2407106,263689,Los Angeles FC,Atlanta United,1.0,2.0
+2407107,263689,Atlanta United,LA Galaxy,1.0,3.0
+2407108,263689,Seattle Sounders FC,Inter Miami CF,2.0,0.0
+2407109,263689,Atlanta United,Inter Miami CF,3.0,2.0
+2407110,263689,Los Angeles FC,LA Galaxy,2.0,1.0
 2407111,263689,Inter Miami CF,Los Angeles FC,,
 2407112,263689,Seattle Sounders FC,Atlanta United,,
 2407113,263689,Los Angeles FC,Seattle Sounders FC,,
@@ -86528,3 +86528,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2407116,263689,Atlanta United,Los Angeles FC,,
 2407117,263689,LA Galaxy,Atlanta United,,
 2407118,263689,Inter Miami CF,Seattle Sounders FC,,
+2406288,263630,Newcastle,Aston Villa,3,1
+2406289,263630,Man Utd,Nottm Forest,4,4
+2406290,263630,Nottm Forest,Newcastle,3,4
+2406291,263630,Aston Villa,Brighton,2,2
+2406292,263630,Brighton,Nottm Forest,0,4
+2406293,263630,Newcastle,Man Utd,1,2
+2406294,263630,Man Utd,Brighton,1,4
+2406295,263630,Nottm Forest,Aston Villa,3,1
+2406296,263630,Aston Villa,Man Utd,3,1
+2406297,263630,Brighton,Newcastle,2,2
+2406298,263630,Aston Villa,Newcastle,,
+2406299,263630,Nottm Forest,Man Utd,,
+2406300,263630,Newcastle,Nottm Forest,,
+2406301,263630,Brighton,Aston Villa,,
+2406302,263630,Nottm Forest,Brighton,,
+2406303,263630,Man Utd,Newcastle,,
+2406304,263630,Brighton,Man Utd,,
+2406305,263630,Aston Villa,Nottm Forest,,
+2406306,263630,Man Utd,Aston Villa,,
+2406307,263630,Newcastle,Brighton,,
