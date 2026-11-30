@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 30/11/2026 04:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/11/2026 05:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## ssstasonn vs reddevil — 30/11 · 04:59
+## reddevil vs kkikus — 30/11 · 05:35
 
-👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Empate** @ **6.50** (Unibet) · prob 18% vs casas 13% · ventaja +17%
-
-- ✅ Valor: ventaja +17% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 86.301 partidos)  
-Goles esperados: ssstasonn 3.16 · reddevil 3.38  
-Ganador: ssstasonn 34% · empate 18% · reddevil 48%  
-Total: más de 6.5 goles 48% · menos 52%  
-Hándicap reddevil: −1.5 30% · −2.5 18%  
-🔎 **Claves**  
-• Forma: ssstasonn ✅➖❌❌❌ | reddevil ❌❌➖✅❌  
-• Partidos: ssstasonn 1451 | reddevil 253  
-• Liga: Club World Cup  
-• Unibet: 1 2.80 · X 6.50 · 2 1.57 (sin margen 31%/13%/55%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.50 (+17%) · Paf España 6.50 (+17%)  
-
-## rostyk vs k0mych — 30/11 · 05:14
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana rostyk** @ **1.65** (Unibet) · prob 70% vs casas 53% · ventaja +15%
-
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 86.301 partidos)  
-Goles esperados: rostyk 5.86 · k0mych 4.11  
-Ganador: rostyk 70% · empate 12% · k0mych 19%  
-Total: más de 9.5 goles 54% · menos 46%  
-Hándicap rostyk: −1.5 53% · −2.5 40%  
-🔎 **Claves**  
-• Forma: rostyk ✅✅✅❌❌ | k0mych ❌✅❌❌✅  
-• Partidos: rostyk 461 | k0mych 488  
-• Liga: LaLiga 2x6  
-• Unibet: 1 1.65 · X 7.00 · 2 2.55 (sin margen 53%/13%/34%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.65 (+15%) · Paf España 1.65 (+15%)  
-
-## hrk vs curuza — 30/11 · 05:14
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana curuza** @ **2.55** (Unibet) · prob 43% vs casas 34% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Gana kkikus** @ **2.07** (Unibet) · prob 53% vs casas 42% · ventaja +10%
 
 - ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 86.301 partidos)  
-Goles esperados: hrk 3.23 · curuza 3.30  
-Ganador: hrk 38% · empate 18% · curuza 43%  
-Total: más de 6.5 goles 48% · menos 52%  
-Hándicap curuza: −1.5 28% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 86.324 partidos)  
+Goles esperados: reddevil 2.72 · kkikus 3.39  
+Ganador: reddevil 29% · empate 18% · kkikus 53%  
+Total: más de 6.5 goles 41% · menos 59%  
+Hándicap kkikus: −1.5 36% · −2.5 22%  
 🔎 **Claves**  
-• Forma: hrk ❌❌❌✅✅ | curuza ✅✅➖❌❌  
-• Partidos: hrk 1109 | curuza 1109  
-• Liga: Serie A  
-• Unibet: 1 2.05 · X 3.70 · 2 2.55 (sin margen 42%/23%/34%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+10%) · Paf España 2.55 (+10%)  
+• Forma: reddevil ✅❌➖✅❌ | kkikus ❌✅➖❌❌  
+• Partidos: reddevil 256 | kkikus 1353  
+• Liga: Club World Cup  
+• Unibet: 1 2.12 · X 5.40 · 2 2.07 (sin margen 41%/16%/42%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.07 (+10%) · Paf España 2.07 (+10%)  
+
+## flamez vs TikitakaMaster — 30/11 · 06:00
+
+👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana TikitakaMaster** @ **1.94** (Unibet) · prob 63% vs casas 45% · ventaja +22%
+
+- ✅ Valor: ventaja +22% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 86.324 partidos)  
+Goles esperados: flamez 3.37 · TikitakaMaster 4.69  
+Ganador: flamez 23% · empate 14% · TikitakaMaster 63%  
+Total: más de 8.5 goles 42% · menos 58%  
+Hándicap TikitakaMaster: −1.5 47% · −2.5 33%  
+🔎 **Claves**  
+• Forma: flamez ❌❌✅❌❌ | TikitakaMaster ✅❌❌➖❌  
+• Partidos: flamez 1038 | TikitakaMaster 939  
+• Liga: Premier League 2x6  
+• Unibet: 1 2.33 · X 5.10 · 2 1.94 (sin margen 38%/17%/45%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.94 (+22%) · Paf España 1.94 (+22%)  
+
+## zoyir vs Frantsuz — 30/11 · 06:00
+
+👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana zoyir** @ **2.05** (Unibet) · prob 55% vs casas 43% · ventaja +13%
+
+- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 86.324 partidos)  
+Goles esperados: zoyir 4.27 · Frantsuz 3.66  
+Ganador: zoyir 55% · empate 16% · Frantsuz 29%  
+Total: más de 7.5 goles 54% · menos 46%  
+Hándicap zoyir: −1.5 37% · −2.5 25%  
+🔎 **Claves**  
+• Forma: zoyir ➖✅➖✅❌ | Frantsuz ➖➖✅✅❌  
+• Partidos: zoyir 796 | Frantsuz 885  
+• Liga: Premier League 2x6  
+• Unibet: 1 2.05 · X 5.10 · 2 2.18 (sin margen 43%/17%/40%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.05 (+13%) · Paf España 2.05 (+13%)  
 
