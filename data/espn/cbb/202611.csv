@@ -1507,6 +1507,7 @@ id,date,event,home,away,hs,as,res
 401911524,2026-11-28T01:00Z,Pacific Tigers at UC Davis Aggies,UC Davis Aggies,Pacific Tigers,61,78,0.0
 401919033,2026-11-28T02:00Z,Wichita State Shockers at Kentucky Wildcats,Kentucky Wildcats,Wichita State Shockers,71,73,0.0
 401926783,2026-11-28T03:30Z,Omaha Mavericks at Jacksonville State Gamecocks,Jacksonville State Gamecocks,Omaha Mavericks,69,78,0.0
+401920536,2026-11-29T03:30Z,Louisville Cardinals at Creighton Bluejays,Creighton Bluejays,Louisville Cardinals,69,96,0.0
 401920890,2026-11-28T17:00Z,Siena Saints at Seton Hall Pirates,Seton Hall Pirates,Siena Saints,92,89,1.0
 401920849,2026-11-28T17:00Z,St. Thomas Tommies at Princeton Tigers,Princeton Tigers,St. Thomas Tommies,77,76,1.0
 401918961,2026-11-28T17:00Z,Elon Phoenix at NC State Wolfpack,NC State Wolfpack,Elon Phoenix,96,72,1.0
@@ -1582,3 +1583,53 @@ id,date,event,home,away,hs,as,res
 401917968,2026-11-29T01:00Z,Dallas Crusaders at Abilene Christian Wildcats,Abilene Christian Wildcats,Dallas Crusaders,106,62,1.0
 401916308,2026-11-29T01:00Z,California Golden Bears at Minnesota Golden Gophers,Minnesota Golden Gophers,California Golden Bears,54,66,0.0
 401917551,2026-11-29T03:00Z,Loyola Marymount Lions at UC San Diego Tritons,UC San Diego Tritons,Loyola Marymount Lions,84,77,1.0
+401922232,2026-11-29T21:00Z,Queens University Royals at Houston Cougars,Houston Cougars,Queens University Royals,95,60,1.0
+401911189,2026-11-29T18:00Z,Memphis Tigers at Dayton Flyers,Dayton Flyers,Memphis Tigers,78,70,1.0
+401923306,2026-11-29T17:00Z,Niagara Purple Eagles at Maine Black Bears,Maine Black Bears,Niagara Purple Eagles,80,89,0.0
+401920776,2026-11-29T17:00Z,Merrimack Warriors at Colgate Raiders,Colgate Raiders,Merrimack Warriors,61,54,1.0
+401929036,2026-11-29T18:00Z,Mitchell Mariners at New Haven Chargers,New Haven Chargers,Mitchell Mariners,84,49,1.0
+401927392,2026-11-29T18:00Z,Loyola Chicago Ramblers at Massachusetts Minutemen,Massachusetts Minutemen,Loyola Chicago Ramblers,66,62,1.0
+401921415,2026-11-29T18:00Z,Radford Highlanders at UMass Lowell River Hawks,UMass Lowell River Hawks,Radford Highlanders,69,76,0.0
+401920238,2026-11-29T18:00Z,Dartmouth Big Green at App State Mountaineers,App State Mountaineers,Dartmouth Big Green,85,84,1.0
+401920280,2026-11-29T18:30Z,Canisius Golden Griffins at UIC Flames,UIC Flames,Canisius Golden Griffins,83,66,1.0
+401929389,2026-11-29T19:00Z,Georgia Southern-East Georgia Golden Eagles at Mercer Bears,Mercer Bears,Georgia Southern-East Georgia Golden Eagles,95,56,1.0
+401928808,2026-11-29T19:00Z,North Dakota Fighting Hawks at Green Bay Phoenix,Green Bay Phoenix,North Dakota Fighting Hawks,67,75,0.0
+401926815,2026-11-29T19:00Z,Howard Bison at Charleston Cougars,Charleston Cougars,Howard Bison,86,78,1.0
+401925866,2026-11-29T19:00Z,IU Indianapolis Jaguars at Tulsa Golden Hurricane,Tulsa Golden Hurricane,IU Indianapolis Jaguars,93,62,1.0
+401924898,2026-11-29T19:00Z,Utah State Aggies at New Mexico Lobos,New Mexico Lobos,Utah State Aggies,77,71,1.0
+401924764,2026-11-29T19:00Z,Central Connecticut Blue Devils at Fairfield Stags,Fairfield Stags,Central Connecticut Blue Devils,71,46,1.0
+401924745,2026-11-29T19:00Z,Quinnipiac Bobcats at Yale Bulldogs,Yale Bulldogs,Quinnipiac Bobcats,63,56,1.0
+401923263,2026-11-29T19:00Z,Davidson Wildcats at Florida Atlantic Owls,Florida Atlantic Owls,Davidson Wildcats,72,78,0.0
+401921288,2026-11-29T19:00Z,New Hampshire Wildcats at Holy Cross Crusaders,Holy Cross Crusaders,New Hampshire Wildcats,64,70,0.0
+401921098,2026-11-29T19:00Z,Rice Owls at Arkansas State Red Wolves,Arkansas State Red Wolves,Rice Owls,118,115,1.0
+401920869,2026-11-29T19:00Z,NJIT Highlanders at Sacred Heart Pioneers,Sacred Heart Pioneers,NJIT Highlanders,108,103,1.0
+401917984,2026-11-29T19:00Z,UL Monroe Warhawks at Tulane Green Wave,Tulane Green Wave,UL Monroe Warhawks,88,68,1.0
+401917905,2026-11-29T19:00Z,West Georgia Wolves at South Carolina Upstate Spartans,South Carolina Upstate Spartans,West Georgia Wolves,82,72,1.0
+401926869,2026-11-29T19:30Z,Milwaukee Panthers at Oregon State Beavers,Oregon State Beavers,Milwaukee Panthers,85,76,1.0
+401924823,2026-11-29T19:30Z,Vermont Catamounts at Hofstra Pride,Hofstra Pride,Vermont Catamounts,82,64,1.0
+401919788,2026-11-29T19:30Z,Le Moyne Dolphins at Lafayette Leopards,Lafayette Leopards,Le Moyne Dolphins,75,64,1.0
+401925821,2026-11-29T20:00Z,Western Carolina Catamounts at Charlotte 49ers,Charlotte 49ers,Western Carolina Catamounts,84,77,1.0
+401922254,2026-11-29T20:00Z,West Florida Argonauts at Florida State Seminoles,Florida State Seminoles,West Florida Argonauts,93,72,1.0
+401922049,2026-11-29T20:00Z,Maryland Eastern Shore Hawks at Longwood Lancers,Longwood Lancers,Maryland Eastern Shore Hawks,86,68,1.0
+401920722,2026-11-29T20:00Z,Eastern Washington Eagles at Wyoming Cowboys,Wyoming Cowboys,Eastern Washington Eagles,88,45,1.0
+401919043,2026-11-29T20:00Z,Tennessee State Tigers at Oklahoma State Cowboys,Oklahoma State Cowboys,Tennessee State Tigers,85,71,1.0
+401928842,2026-11-29T20:45Z,Malone Pioneers at Kent State Golden Flashes,Kent State Golden Flashes,Malone Pioneers,93,51,1.0
+401929368,2026-11-29T21:00Z,Tarleton State Texans at Texas Southern Tigers,Texas Southern Tigers,Tarleton State Texans,55,76,0.0
+401928390,2026-11-29T21:00Z,Grambling Tigers at Southern Miss Golden Eagles,Southern Miss Golden Eagles,Grambling Tigers,59,70,0.0
+401926145,2026-11-29T21:00Z,UTSA Roadrunners at SIU Edwardsville Cougars,SIU Edwardsville Cougars,UTSA Roadrunners,81,65,1.0
+401925831,2026-11-29T21:00Z,North Dakota State Bison at Boise State Broncos,Boise State Broncos,North Dakota State Bison,97,73,1.0
+401921192,2026-11-29T21:00Z,Iona Gaels at Bryant Bulldogs,Bryant Bulldogs,Iona Gaels,83,72,1.0
+401920965,2026-11-29T21:00Z,Morehead State Eagles at East Tennessee State Buccaneers,East Tennessee State Buccaneers,Morehead State Eagles,81,77,1.0
+401918456,2026-11-29T21:00Z,William & Mary Tribe at James Madison Dukes,James Madison Dukes,William & Mary Tribe,90,86,1.0
+401917552,2026-11-29T21:00Z,Portland Pilots at Stanford Cardinal,Stanford Cardinal,Portland Pilots,81,60,1.0
+401912215,2026-11-29T21:00Z,Hampton Pirates at American University Eagles,American University Eagles,Hampton Pirates,78,61,1.0
+401911255,2026-11-29T21:00Z,South Florida Bulls at Saint Louis Billikens,Saint Louis Billikens,South Florida Bulls,84,87,0.0
+401926754,2026-11-29T22:00Z,Point Skyhawks at Samford Bulldogs,Samford Bulldogs,Point Skyhawks,108,63,1.0
+401925665,2026-11-29T22:00Z,Arkansas Monticello Boll Weevils at Alabama State Hornets,Alabama State Hornets,Arkansas Monticello Boll Weevils,72,60,1.0
+401925067,2026-11-29T22:00Z,Nicholls Colonels at Texas State Bobcats,Texas State Bobcats,Nicholls Colonels,82,61,1.0
+401922213,2026-11-29T22:00Z,Florida Gulf Coast Eagles at LSU New Orleans Privateers,LSU New Orleans Privateers,Florida Gulf Coast Eagles,86,95,0.0
+401916320,2026-11-29T22:30Z,Lipscomb Bisons at Ohio State Buckeyes,Ohio State Buckeyes,Lipscomb Bisons,93,71,1.0
+401929182,2026-11-29T23:00Z,South Dakota State Jackrabbits at Fresno State Bulldogs,Fresno State Bulldogs,South Dakota State Jackrabbits,81,79,1.0
+401925830,2026-11-29T23:30Z,North Texas Mean Green at Drake Bulldogs,Drake Bulldogs,North Texas Mean Green,47,62,0.0
+401925898,2026-11-30T00:30Z,Norfolk State Spartans at Washington Huskies,Washington Huskies,Norfolk State Spartans,68,59,1.0
+401911348,2026-11-30T01:00Z,Incarnate Word Cardinals at Grand Canyon Lopes,Grand Canyon Lopes,Incarnate Word Cardinals,91,71,1.0

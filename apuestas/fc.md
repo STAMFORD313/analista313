@@ -1,82 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 30/11/2026 05:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## flamez vs TikitakaMaster — 30/11 · 06:00
-
-👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana TikitakaMaster** @ **1.94** (Unibet) · prob 63% vs casas 45% · ventaja +22%
-
-- ✅ Valor: ventaja +22% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 86.324 partidos)  
-Goles esperados: flamez 3.37 · TikitakaMaster 4.69  
-Ganador: flamez 23% · empate 14% · TikitakaMaster 63%  
-Total: más de 8.5 goles 42% · menos 58%  
-Hándicap TikitakaMaster: −1.5 47% · −2.5 33%  
-🔎 **Claves**  
-• Forma: flamez ❌❌✅❌❌ | TikitakaMaster ✅❌❌➖❌  
-• Partidos: flamez 1038 | TikitakaMaster 939  
-• Liga: Premier League 2x6  
-• Unibet: 1 2.33 · X 5.10 · 2 1.94 (sin margen 38%/17%/45%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.94 (+22%) · Paf España 1.94 (+22%)  
-
-## zoyir vs Frantsuz — 30/11 · 06:00
-
-👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana zoyir** @ **2.05** (Unibet) · prob 55% vs casas 43% · ventaja +13%
-
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 86.324 partidos)  
-Goles esperados: zoyir 4.27 · Frantsuz 3.66  
-Ganador: zoyir 55% · empate 16% · Frantsuz 29%  
-Total: más de 7.5 goles 54% · menos 46%  
-Hándicap zoyir: −1.5 37% · −2.5 25%  
-🔎 **Claves**  
-• Forma: zoyir ➖✅➖✅❌ | Frantsuz ➖➖✅✅❌  
-• Partidos: zoyir 796 | Frantsuz 885  
-• Liga: Premier League 2x6  
-• Unibet: 1 2.05 · X 5.10 · 2 2.18 (sin margen 43%/17%/40%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.05 (+13%) · Paf España 2.05 (+13%)  
-
-## hrk vs curuza — 30/11 · 06:02
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana curuza** @ **2.95** (Unibet) · prob 44% vs casas 30% · ventaja +28%
-
-- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 86.339 partidos)  
-Goles esperados: hrk 3.26 · curuza 3.33  
-Ganador: hrk 38% · empate 18% · curuza 44%  
-Total: más de 6.5 goles 49% · menos 51%  
-Hándicap curuza: −1.5 28% · −2.5 17%  
-🔎 **Claves**  
-• Forma: hrk ✅✅✅❌✅ | curuza ❌✅❌✅✅  
-• Partidos: hrk 1113 | curuza 1113  
-• Liga: Serie A  
-• Unibet: 1 1.70 · X 4.60 · 2 2.95 (sin margen 51%/19%/30%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.95 (+28%) · Paf España 2.95 (+28%)  
-
-## curuza vs KravaRK — 30/11 · 06:14
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana curuza** @ **2.18** (Unibet) · prob 57% vs casas 40% · ventaja +25%
-
-- ✅ Valor: ventaja +25% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 86.339 partidos)  
-Goles esperados: curuza 3.47 · KravaRK 2.67  
-Ganador: curuza 57% · empate 18% · KravaRK 25%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap curuza: −1.5 38% · −2.5 24%  
-🔎 **Claves**  
-• Forma: curuza ❌✅❌✅✅ | KravaRK ❌❌❌❌❌  
-• Partidos: curuza 1113 | KravaRK 676  
-• Liga: Serie A  
-• Unibet: 1 2.18 · X 4.40 · 2 2.16 (sin margen 40%/20%/40%) · ventaja +25%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.18 (+25%) · Paf España 2.18 (+25%)  
+Actualizado 30/11/2026 06:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## zoyir vs flamez — 30/11 · 06:36
 
@@ -96,4 +20,61 @@ Hándicap zoyir: −1.5 42% · −2.5 28%
 • Liga: Premier League 2x6  
 • Unibet: 1 2.14 · X 4.75 · 2 2.14 (sin margen 41%/18%/41%) · ventaja +32%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.14 (+32%) · Paf España 2.14 (+32%)  
+
+## hrk vs curuza — 30/11 · 06:38
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana curuza** @ **2.80** (Unibet) · prob 43% vs casas 31% · ventaja +21%
+
+- ✅ Valor: ventaja +21% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 86.360 partidos)  
+Goles esperados: hrk 3.22 · curuza 3.28  
+Ganador: hrk 38% · empate 18% · curuza 43%  
+Total: más de 6.5 goles 47% · menos 53%  
+Hándicap curuza: −1.5 28% · −2.5 16%  
+🔎 **Claves**  
+• Forma: hrk ❌✅✅❌❌ | curuza ✅✅❌✅➖  
+• Partidos: hrk 1116 | curuza 1116  
+• Liga: Serie A  
+• Unibet: 1 1.74 · X 4.70 · 2 2.80 (sin margen 50%/19%/31%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.80 (+21%) · Paf España 2.80 (+21%)  
+
+## dirowe vs Loka — 30/11 · 06:50
+
+👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **7.00** (Unibet) · prob 16% vs casas 12% · ventaja +8%
+
+- ❌ Valor: ventaja +8% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 86.360 partidos)  
+Goles esperados: dirowe 2.71 · Loka 4.11  
+Ganador: dirowe 22% · empate 15% · Loka 63%  
+Total: más de 6.5 goles 52% · menos 48%  
+Hándicap Loka: −1.5 48% · −2.5 33%  
+🔎 **Claves**  
+• Forma: dirowe ➖➖✅✅✅ | Loka ✅✅❌✅✅  
+• Partidos: dirowe 1192 | Loka 1576  
+• Liga: MLS  
+• Unibet: 1 4.40 · X 7.00 · 2 1.27 (sin margen 20%/12%/68%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.00 (+8%) · Paf España 7.00 (+8%)  
+
+## Tesla vs Taz — 30/11 · 06:54
+
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Taz** @ **3.30** (Unibet) · prob 42% vs casas 26% · ventaja +40%
+
+- ❌ Valor: ventaja +40% (mín. 18% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 86.360 partidos)  
+Goles esperados: Tesla 3.79 · Taz 3.88  
+Ganador: Tesla 41% · empate 17% · Taz 42%  
+Total: más de 7.5 goles 50% · menos 50%  
+Hándicap Taz: −1.5 30% · −2.5 19%  
+🔎 **Claves**  
+• Forma: Tesla ❌✅❌❌❌ | Taz ➖❌✅➖✅  
+• Partidos: Tesla 1321 | Taz 1331  
+• Liga: Bundesliga  
+• Unibet: 1 1.68 · X 4.10 · 2 3.30 (sin margen 52%/21%/27%) · ventaja +40%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.30 (+40%) · Paf España 3.30 (+40%)  
 

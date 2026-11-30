@@ -86390,16 +86390,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2407852,263554,B Dortmund,Juventus,,
 2407854,263554,Juventus,Arsenal,,
 2405065,263554,Arsenal,B Dortmund,,
-2404828,263543,Bologna,Sassuolo,1,4
-2407826,263543,Napoli,Juventus,1,1
-2407827,263543,Napoli,Bologna,3,2
-2407828,263543,Juventus,Sassuolo,1,0
-2407829,263543,Sassuolo,Napoli,2,2
-2407830,263543,Juventus,Bologna,1,2
-2407831,263543,Bologna,Sassuolo,2,2
-2407832,263543,Napoli,Juventus,3,0
-2407833,263543,Napoli,Bologna,0,2
-2407834,263543,Juventus,Sassuolo,0,1
+2404828,263543,Bologna,Sassuolo,1.0,4.0
+2407826,263543,Napoli,Juventus,1.0,1.0
+2407827,263543,Napoli,Bologna,3.0,2.0
+2407828,263543,Juventus,Sassuolo,1.0,0.0
+2407829,263543,Sassuolo,Napoli,2.0,2.0
+2407830,263543,Juventus,Bologna,1.0,2.0
+2407831,263543,Bologna,Sassuolo,2.0,2.0
+2407832,263543,Napoli,Juventus,3.0,0.0
+2407833,263543,Napoli,Bologna,0.0,2.0
+2407834,263543,Juventus,Sassuolo,0.0,1.0
 2407835,263543,Sassuolo,Napoli,,
 2407836,263543,Juventus,Bologna,,
 2407837,263543,Bologna,Sassuolo,,
