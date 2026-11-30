@@ -87288,18 +87288,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2408959,263674,Atleti,Villarreal,,
 2407337,263674,Athletic Club,Atleti,,
 2407338,263674,Barcelona,Real Madrid,,
-2407467,263650,Argentina,France,0,0
-2407468,263650,England,Brazil,0,3
-2407469,263650,Brazil,Argentina,1,1
-2407470,263650,France,Spain,2,0
-2407471,263650,Spain,Brazil,0,3
-2407472,263650,Argentina,England,2,1
-2407473,263650,England,Spain,1,0
-2407474,263650,Brazil,France,0,2
-2407475,263650,France,England,3,0
-2407476,263650,Spain,Argentina,2,2
-2407477,263650,France,Argentina,1,1
-2407478,263650,Brazil,England,0,0
+2407467,263650,Argentina,France,0.0,0.0
+2407468,263650,England,Brazil,0.0,3.0
+2407469,263650,Brazil,Argentina,1.0,1.0
+2407470,263650,France,Spain,2.0,0.0
+2407471,263650,Spain,Brazil,0.0,3.0
+2407472,263650,Argentina,England,2.0,1.0
+2407473,263650,England,Spain,1.0,0.0
+2407474,263650,Brazil,France,0.0,2.0
+2407475,263650,France,England,3.0,0.0
+2407476,263650,Spain,Argentina,2.0,2.0
+2407477,263650,France,Argentina,1.0,1.0
+2407478,263650,Brazil,England,0.0,0.0
 2407479,263650,Argentina,Brazil,,
 2407480,263650,Spain,France,,
 2407481,263650,Brazil,Spain,,
@@ -87308,16 +87308,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2407484,263650,France,Brazil,,
 2407485,263650,England,France,,
 2407486,263650,Argentina,Spain,,
-2407629,263658,Vitoria SC,Porto,0,0
-2407630,263658,Sporting CP,Benfica,2,0
-2407631,263658,Benfica,Vitoria SC,1,1
-2407632,263658,Porto,Braga,2,0
-2407633,263658,Braga,Benfica,2,0
-2407634,263658,Vitoria SC,Sporting CP,0,0
-2407635,263658,Sporting CP,Braga,1,1
-2407636,263658,Benfica,Porto,3,2
-2407637,263658,Porto,Sporting CP,0,2
-2407638,263658,Braga,Vitoria SC,0,0
+2407629,263658,Vitoria SC,Porto,0.0,0.0
+2407630,263658,Sporting CP,Benfica,2.0,0.0
+2407631,263658,Benfica,Vitoria SC,1.0,1.0
+2407632,263658,Porto,Braga,2.0,0.0
+2407633,263658,Braga,Benfica,2.0,0.0
+2407634,263658,Vitoria SC,Sporting CP,0.0,0.0
+2407635,263658,Sporting CP,Braga,1.0,1.0
+2407636,263658,Benfica,Porto,3.0,2.0
+2407637,263658,Porto,Sporting CP,0.0,2.0
+2407638,263658,Braga,Vitoria SC,0.0,0.0
 2407639,263658,Porto,Vitoria SC,,
 2407640,263658,Benfica,Sporting CP,,
 2407641,263658,Vitoria SC,Benfica,,
