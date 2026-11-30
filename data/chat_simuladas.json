@@ -4970,5 +4970,49 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261130195749209075",
+  "creada": "2026-11-30 19:57:49.209129+00:00",
+  "titulo": "Barrido · Combinada cuota 6.0",
+  "legs": [
+   {
+    "src": "espn:nba",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-01 01:00:00+00:00",
+    "home": "Dallas Mavericks",
+    "away": "Boston Celtics",
+    "txt": "Gana Boston Celtics",
+    "odds": 1.833,
+    "p": 0.59317
+   },
+   {
+    "src": "espn:nba",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-01 01:00:00+00:00",
+    "home": "Milwaukee Bucks",
+    "away": "San Antonio Spurs",
+    "txt": "Gana San Antonio Spurs",
+    "odds": 1.287,
+    "p": 0.8286699999999999
+   },
+   {
+    "code": null,
+    "start": "2026-12-01 10:00:00+00:00",
+    "home": "Pohang Steelers",
+    "away": "Shanghai Port",
+    "txt": "Gana Pohang Steelers",
+    "odds": 2.55,
+    "p": 0.4049
+   }
+  ],
+  "odds": 6.02,
+  "p": 0.19902543026110997,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
