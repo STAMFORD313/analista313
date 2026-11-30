@@ -1232,9 +1232,6 @@
   "cbb|2026-12-03|Santa Clara Broncos|Fresno State Bulldogs",
   "cbb|2026-12-03|Nevada Wolf Pack|Pacific Tigers",
   "cbb|2026-12-03|USC Trojans|Washington Huskies",
-  "fc|2396115",
-  "fc|2397279",
-  "fc|2397284",
   "fc|2397418",
   "fc|2397149",
   "fc|2396123",
@@ -2234,7 +2231,10 @@
   "fc|2405027",
   "fc|2407749",
   "fc|2407813",
-  "fc|2407747"
+  "fc|2407747",
+  "fc|2407811",
+  "fc|2404808",
+  "fc|2405037"
  ],
  "signals": [
   {
@@ -47097,19 +47097,6 @@
    "start": "2026-11-30T01:27:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 86.167 partidos)",
-    "Goles esperados: tizzy 5.75 · ssstasonn 1.86",
-    "Ganador: tizzy 93% · empate 5% · ssstasonn 3%",
-    "Total: más de 7.5 goles 49% · menos 51%",
-    "Hándicap tizzy: −1.5 81% · −2.5 69%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: tizzy ✅✅✅✅✅ | ssstasonn ❌❌❌➖❌",
-    "• Partidos: tizzy 593 | ssstasonn 1437",
-    "• Liga: Champions League B",
-    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
-   ],
    "context": "EA FC Esoccer Battle tizzy vs ssstasonn (Champions League B): goles esperados 5.75-1.86, 1X2 93%/5%/3%. Sin cuotas de casa.",
    "captured": "2026-11-30T00:27",
    "version": "59a0825",
@@ -47168,7 +47155,11 @@
    "version": "59a0825",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-5",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "D",
@@ -47189,7 +47180,11 @@
    "version": "413a607",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "7-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "D",
@@ -47210,7 +47205,11 @@
    "version": "413a607",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-5",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "D",
@@ -47296,20 +47295,6 @@
    "start": "2026-11-30T01:27:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 86.212 partidos)",
-    "Goles esperados: reddevil 2.56 · kkikus 3.50",
-    "Ganador: reddevil 26% · empate 18% · kkikus 56%",
-    "Total: más de 6.5 goles 40% · menos 60%",
-    "Hándicap kkikus: −1.5 40% · −2.5 26%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: reddevil ❌❌❌✅✅ | kkikus ✅❌✅❌❌",
-    "• Partidos: reddevil 243 | kkikus 1340",
-    "• Liga: Champions League B",
-    "• Unibet: 1 2.65 · X 4.20 · 2 1.88 (sin margen 33%/21%/46%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.88 (+5%) · Paf España 1.88 (+5%)"
-   ],
    "context": "EA FC Esoccer Battle reddevil vs kkikus (Champions League B): goles esperados 2.56-3.50, 1X2 26%/18%/56%. Sin cuotas de casa.",
    "captured": "2026-11-30T01:26",
    "version": "7415ff1",
