@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 30/11/2026 15:32 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/11/2026 16:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Goztep vs Trabzonspor — 30/11 · 17:00
 
