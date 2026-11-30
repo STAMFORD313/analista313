@@ -35172,4 +35172,7 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 194072,134424,1win-vs-nemiga-30-11-2026,2026-11-30T06:00:00.000+00:00,s,3,6268,PGL Major Singapore 2026 Stage 2,238,655,1win,Nemiga,3,de_dust2,238,13.0,6.0
 194073,134424,1win-vs-nemiga-30-11-2026,2026-11-30T06:00:00.000+00:00,s,3,6268,PGL Major Singapore 2026 Stage 2,238,655,1win,Nemiga,2,de_cache,238,13.0,8.0
 194074,134424,1win-vs-nemiga-30-11-2026,2026-11-30T06:00:00.000+00:00,s,3,6268,PGL Major Singapore 2026 Stage 2,238,655,1win,Nemiga,1,de_ancient,655,13.0,9.0
+194075,134425,flyquest-vs-eternal-fire-30-11-2026,2026-11-30T08:20:00.000+00:00,s,3,6268,PGL Major Singapore 2026 Stage 2,10398,1527,FlyQuest,Eternal Fire,3,de_anubis,10398,13.0,11.0
+194076,134425,flyquest-vs-eternal-fire-30-11-2026,2026-11-30T08:20:00.000+00:00,s,3,6268,PGL Major Singapore 2026 Stage 2,10398,1527,FlyQuest,Eternal Fire,2,de_inferno,1527,13.0,9.0
+194077,134425,flyquest-vs-eternal-fire-30-11-2026,2026-11-30T08:20:00.000+00:00,s,3,6268,PGL Major Singapore 2026 Stage 2,10398,1527,FlyQuest,Eternal Fire,1,de_ancient,10398,13.0,8.0
 194346,134534,aimclub-vs-xmeta-30-11-2026,2026-11-30T09:00:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,10014,25571,aimclub,XMETA,1,de_cache,25571,13.0,9.0
