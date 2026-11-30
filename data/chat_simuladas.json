@@ -4826,7 +4826,9 @@
     "away": "OldBoys FR",
     "txt": "Gana TTG Esports",
     "odds": 2.13,
-    "p": 0.5004890453834115
+    "p": 0.5004890453834115,
+    "ok": true,
+    "por": "ganó TTG Esports 2-0"
    }
   ],
   "odds": 10.75,
