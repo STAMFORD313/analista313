@@ -81700,3 +81700,6 @@ match_id,n,map,winner_id,ws,ls
 134658,1,de_mirage,25129,13,8
 134423,2,de_anubis,755,13,10
 134423,1,de_cache,755,13,6
+134424,3,de_dust2,238,13,6
+134424,2,de_cache,238,13,8
+134424,1,de_ancient,655,13,9

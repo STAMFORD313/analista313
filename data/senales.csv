@@ -7927,3 +7927,181 @@ fecha,deporte,mercado,p,implied,odds,edge,gano,retorno,clv,apostada,ia,ia_aposta
 2026-11-30,🎮⚽,A,0.505,0.405,2.14,0.081,0,0.0,,0,,,2026-11-30T07:58,e5459a7,,Unibet
 2026-11-30,🎮⚽,A,0.647,0.458,1.91,0.235,0,0.0,,0,,,2026-11-30T07:58,e5459a7,,Unibet
 2026-11-30,🎮⚽,H,0.706,0.573,1.54,0.087,1,1.54,,0,,,2026-11-30T08:29,1962698,,Unibet
+2026-11-27,⚽,AHH,0.5,0.495,1.93,-0.035,0,0.0,,0,,,2026-11-27T10:53,5de5f80,"Alanyaspor: 2 fuera, 0 duda (Nuno Lima, Fatih Aksoy); Konyaspor: 1 fuera, 1 duda (Adil Demirbag)",mejor del mercado
+2026-11-27,⚽,AHA,0.512,0.507,1.88,-0.038,0,0.0,,0,,,2026-11-27T10:53,5de5f80,"Rizespor: 0 fuera, 4 duda; Kasimpasa: 2 fuera, 1 duda (Ayberk Karapo, Claudio Winck)",mejor del mercado
+2026-11-27,⚽,H,0.565,0.565,1.73,-0.023,1,1.73,0.088,0,,,2026-11-27T10:53,5de5f80,"Bochum: 1 fuera, 4 duda (Tom Meyer); Darmstadt: 0 fuera, 1 duda",Bwin
+2026-11-27,⚽,O25,0.667,0.667,1.44,-0.04,1,1.44,0.014,0,,,2026-11-27T10:53,5de5f80,"Heidenheim: 0 fuera, 2 duda; Nurnberg: 2 fuera, 3 duda (Rafael Lubach, Mohamed Ali Zoma)",Bet365
+2026-11-27,⚽,H,0.749,0.749,1.32,-0.011,0,0.0,0.039,0,,,2026-11-27T10:53,5de5f80,"Groningen: 2 fuera, 0 duda (Etienne Vaessen, Rijk Janse); Willem II: 2 fuera, 3 duda (Nathan Tjoe-A-On, Amine Lachkar)",Bwin
+2026-11-27,⚽,AHA,0.481,0.475,2.05,-0.013,1,2.05,,0,,,2026-11-27T10:53,5de5f80,"Werder Bremen: 2 fuera, 6 duda (Keke Topp, Jens Stage); M'gladbach: 1 fuera, 4 duda (Enzo Leopold)",mejor del mercado
+2026-11-27,⚽,A,0.298,0.298,3.25,-0.031,0,0.0,0.076,0,,,2026-11-27T10:53,5de5f80,Leganes: sin bajas; Sabadell: sin bajas,Bet365
+2026-11-27,⚽,H,0.482,0.482,2.0,-0.035,0,0.0,0.02,0,,,2026-11-27T10:53,5de5f80,Oud-Heverlee Leuven: sin bajas; Kortrijk: sin bajas,Bwin
+2026-11-27,⚽,AHH,0.491,0.484,2.03,-0.002,1,2.03,,0,,,2026-11-27T10:53,5de5f80,"Brest: 0 fuera, 3 duda; Paris FC: 1 fuera, 0 duda (Mamadou Mbow)",mejor del mercado
+2026-11-27,⚽,AHA,0.477,0.472,2.05,-0.023,0,0.5,,0,,,2026-11-27T10:53,5de5f80,"Venezia: 3 fuera, 4 duda (Bartol Franjic, Marin Sverko, Daniel Fila); Bologna: 4 fuera, 3 duda (Antonio Raimondo, Emil Holm, Riccardo Stivanello)",mejor del mercado
+2026-11-27,⚽,H,0.393,0.393,2.5,-0.016,1,2.5,0.042,0,,,2026-11-27T10:53,5de5f80,"Nott'm Forest: 1 fuera, 0 duda (Nicolas Dominguez); Chelsea: 6 fuera, 1 duda (Maxence Lacroix, Jorrel Hato, Joao Pedro)",Betfred
+2026-11-27,⚽,AHH,0.516,0.505,1.9,-0.02,1,1.9,,0,,,2026-11-27T10:53,5de5f80,"Southampton: 0 fuera, 1 duda; Middlesbrough: 0 fuera, 1 duda",mejor del mercado
+2026-11-27,⚽,U25,0.327,0.327,3.0,-0.019,0,0.0,0.205,0,,,2026-11-27T10:53,5de5f80,"Levante: 0 fuera, 1 duda; Santander: 0 fuera, 3 duda",Bet365
+2026-11-27,⚽,AHA,0.483,0.481,2.03,-0.02,1,2.03,,0,,,2026-11-27T10:53,5de5f80,"Maritimo: sin bajas; Nacional: 2 fuera, 0 duda (Filipe Soares, Ulisses Rocha)",mejor del mercado
+2026-11-28,⚽,AHH,0.479,0.473,2.0,-0.042,1,2.0,,0,,,2026-11-27T10:53,5de5f80,"Dresden: 0 fuera, 3 duda; St Pauli: 1 fuera, 0 duda (Louis Oppie)",mejor del mercado
+2026-11-28,⚽,H,0.676,0.676,1.44,-0.026,1,1.44,0.029,0,,,2026-11-27T10:53,5de5f80,"Hertha: 1 fuera, 0 duda (Linus Gechter); Karlsruhe: 0 fuera, 1 duda",Bwin
+2026-11-28,⚽,AHH,0.472,0.469,2.03,-0.041,1,2.03,,0,,,2026-11-27T10:53,5de5f80,"Holstein Kiel: 1 fuera, 1 duda (Patrick Erras); Kaiserslautern: 2 fuera, 2 duda (Kenny-Prince Redondo, Hendrick Zuck)",mejor del mercado
+2026-11-28,⚽,AHH,0.472,0.472,2.05,-0.032,1,2.05,,0,,,2026-11-27T10:53,5de5f80,"Blackburn: 0 fuera, 1 duda; Charlton: 1 fuera, 0 duda (Zach Mitchell)",mejor del mercado
+2026-11-28,⚽,A,0.62,0.62,1.57,-0.026,0,0.0,0.047,0,,,2026-11-27T10:53,5de5f80,"Lincoln: 1 fuera, 1 duda (Tendayi Darikwa); Wolves: sin bajas",Bwin
+2026-11-28,⚽,O25,0.6,0.6,1.62,-0.028,0,0.0,0.025,0,,,2026-11-27T10:53,5de5f80,"Preston: 0 fuera, 2 duda; Norwich: 1 fuera, 1 duda (Gabriel Forsyth)",Bet365
+2026-11-28,⚽,AHA,0.519,0.516,1.88,-0.025,1,1.88,,0,,,2026-11-27T10:53,5de5f80,"Betis: 1 fuera, 2 duda (Facundo Bernal); Vallecano: 2 fuera, 2 duda (Unai Lopez, Augusto Batalla)",mejor del mercado
+2026-11-28,⚽,O25,0.532,0.532,1.8,-0.042,1,1.8,0.071,0,,,2026-11-27T10:53,5de5f80,"Las Palmas: sin bajas; Andorra: 1 fuera, 0 duda (Jesus Owono)",Bet365
+2026-11-28,⚽,O25,0.516,0.516,1.85,-0.045,1,1.85,0.069,0,,,2026-11-27T10:53,5de5f80,"Samsunspor: 0 fuera, 2 duda; Genclerbirligi: 2 fuera, 4 duda (Dimitrios Goutas, Kevin Rodrigues)",Bet365
+2026-11-28,⚽,H,0.654,0.654,1.5,-0.019,1,1.5,0.087,0,,,2026-11-27T10:53,5de5f80,"Frosinone: 0 fuera, 1 duda; Parma: 2 fuera, 1 duda (David Romero, Abdoulaye N'Diaye)",Bwin
+2026-11-28,⚽,H,0.503,0.503,1.9,-0.044,1,1.9,0.098,0,,,2026-11-27T10:53,5de5f80,"Ascoli: sin bajas; Virtus Entella: 1 fuera, 0 duda (Leonardo Benedetti)",Bwin
+2026-11-28,⚽,A,0.263,0.263,3.7,-0.027,0,0.0,-0.155,0,,,2026-11-27T10:53,5de5f80,"Carrarese: sin bajas; Juve Stabia: 0 fuera, 2 duda",Paddy Power
+2026-11-28,⚽,AHH,0.484,0.473,2.0,-0.032,1,2.0,,0,,,2026-11-27T10:53,5de5f80,"Empoli: sin bajas; Verona: 0 fuera, 1 duda",mejor del mercado
+2026-11-28,⚽,AHA,0.522,0.52,1.85,-0.035,0,0.0,,0,,,2026-11-27T10:53,5de5f80,"FC Koln: 2 fuera, 3 duda (Jusuf Gazibegovic, Timo Huebers); Elversberg: 1 fuera, 1 duda (Nicholas Mickelson)",mejor del mercado
+2026-11-28,⚽,A,0.772,0.772,1.27,-0.019,0,0.0,-0.073,0,,,2026-11-27T10:53,5de5f80,"Hamburg: 1 fuera, 6 duda (Nicolai Remberg); Bayern Munich: 3 fuera, 4 duda (Harry Kane, Manuel Neuer, Serge Gnabry)",Bwin
+2026-11-28,⚽,AHA,0.545,0.538,1.8,-0.019,1,1.4,,0,,,2026-11-27T10:53,5de5f80,"Mainz: 1 fuera, 2 duda (Silas Katompa Mvumpa); Union Berlin: 4 fuera, 4 duda (Zeno Van Den Bosch, Derrick Koehn, Stanley N'Soki)",mejor del mercado
+2026-11-28,⚽,H,0.375,0.375,2.6,-0.024,1,2.6,-0.037,0,,,2026-11-27T10:53,5de5f80,"Paderborn: 0 fuera, 7 duda; Schalke 04: 0 fuera, 5 duda",Bet365
+2026-11-28,⚽,H,0.488,0.488,1.98,-0.033,0,0.0,0.088,0,,,2026-11-27T10:53,5de5f80,Westerlo: sin bajas; RAAL La Louviere: sin bajas,Bwin
+2026-11-28,⚽,H,0.657,0.657,1.5,-0.014,1,1.5,0.042,0,,,2026-11-27T10:53,5de5f80,"Leeds: 1 fuera, 0 duda (Mateo Joseph); Coventry: 5 fuera, 2 duda (Ephron Mason-Clark, Aurele Amenda, Luke Woolfenden)",Betfred
+2026-11-28,⚽,AHA,0.48,0.48,2.03,-0.025,1,2.03,,0,,,2026-11-27T10:53,5de5f80,"Man United: 4 fuera, 1 duda (Marcus Rashford, Carlos Baleba, Benjamin Sesko); Brentford: 4 fuera, 2 duda (Igor Thiago, Rico Henry, Antoni Milambo)",mejor del mercado
+2026-11-28,⚽,H,0.63,0.63,1.57,-0.011,0,0.0,0.033,0,,,2026-11-27T10:53,5de5f80,"Birmingham: 0 fuera, 1 duda; Bolton: sin bajas",Bwin
+2026-11-28,⚽,AHH,0.499,0.497,1.95,-0.027,0,0.5,,0,,,2026-11-27T10:53,5de5f80,"Derby: 0 fuera, 3 duda; Watford: sin bajas",mejor del mercado
+2026-11-28,⚽,AHA,0.491,0.485,2.0,-0.018,1,2.0,,0,,,2026-11-27T10:53,5de5f80,"Millwall: 0 fuera, 1 duda; Burnley: 0 fuera, 2 duda",mejor del mercado
+2026-11-28,⚽,AHA,0.532,0.524,1.83,-0.027,1,1.83,,0,,,2026-11-27T10:53,5de5f80,QPR: sin bajas; Sheffield United: sin bajas,mejor del mercado
+2026-11-28,⚽,H,0.579,0.579,1.71,-0.011,1,1.71,-0.017,0,,,2026-11-27T10:53,5de5f80,West Brom: sin bajas; Bristol City: sin bajas,Bwin
+2026-11-28,⚽,H,0.583,0.583,1.68,-0.02,1,1.68,0.031,0,,,2026-11-27T10:53,5de5f80,West Ham: sin bajas; Stoke: sin bajas,Bwin
+2026-11-28,⚽,O25,0.419,0.419,2.3,-0.036,0,0.0,0.018,0,,,2026-11-27T10:53,5de5f80,"Wrexham: sin bajas; Portsmouth: 1 fuera, 0 duda (Mark Kosznovszky)",Bet365
+2026-11-28,⚽,AHA,0.484,0.481,2.0,-0.032,0,0.0,,0,,,2026-11-27T10:53,5de5f80,Iraklis: sin bajas; Panetolikos: sin bajas,mejor del mercado
+2026-11-28,⚽,O25,0.579,0.579,1.67,-0.034,0,0.0,-0.04,0,,,2026-11-27T10:53,5de5f80,Aberdeen: sin bajas; Dundee: sin bajas,Bet365
+2026-11-28,⚽,AHA,0.488,0.481,2.0,-0.025,1,2.0,,0,,,2026-11-27T10:53,5de5f80,Dundee United: sin bajas; St Johnstone: sin bajas,mejor del mercado
+2026-11-28,⚽,AHA,0.482,0.472,2.03,-0.022,1,2.03,,0,,,2026-11-27T10:53,5de5f80,"Rangers: 1 fuera, 4 duda (Lawrence Shankland); Falkirk: sin bajas",mejor del mercado
+2026-11-28,⚽,O25,0.582,0.582,1.67,-0.028,1,1.67,0.064,0,,,2026-11-27T10:53,5de5f80,"St Mirren: 0 fuera, 3 duda; Kilmarnock: 0 fuera, 1 duda",Bet365
+2026-11-28,⚽,A,0.556,0.556,1.75,-0.027,1,1.75,0.036,0,,,2026-11-27T10:53,5de5f80,"Malaga: 1 fuera, 3 duda (Julen Lobete); Ath Bilbao: 4 fuera, 1 duda (Yuri Berchiche, Maroan Sannadi, Gorka Guruzeta)",Bwin
+2026-11-28,⚽,AHA,0.467,0.468,2.08,-0.028,0,0.0,,0,,,2026-11-27T10:53,5de5f80,"Albacete: 0 fuera, 1 duda; Tenerife: sin bajas",mejor del mercado
+2026-11-28,⚽,O25,0.469,0.469,2.05,-0.038,1,2.05,-0.042,0,,,2026-11-27T10:53,5de5f80,Eldense: sin bajas; Girona: sin bajas,Bet365
+2026-11-28,⚽,A,0.263,0.263,3.9,0.025,0,0.0,0.211,0,,,2026-11-27T10:53,5de5f80,Excelsior: sin bajas; Telstar: sin bajas,Bet365
+2026-11-28,⚽,AHA,0.491,0.488,1.98,-0.028,1,1.98,,0,,,2026-11-27T10:53,5de5f80,"Arouca: 1 fuera, 1 duda (Jose Fontan); Rio Ave: 3 fuera, 5 duda (Francisco Petrasso, A. Ntoi, Ryan Guilherme)",mejor del mercado
+2026-11-28,⚽,AHA,0.464,0.467,2.1,-0.026,1,2.1,,0,,,2026-11-27T10:53,5de5f80,"Moreirense: 0 fuera, 5 duda; Santa Clara: 5 fuera, 2 duda (Pedro Pacheco, Emanuel Moreira, Lucas Franca)",mejor del mercado
+2026-11-28,⚽,O25,0.574,0.574,1.67,-0.042,1,1.67,-0.112,0,,,2026-11-27T10:53,5de5f80,"Gaziantep: 0 fuera, 1 duda; Amedspor: 1 fuera, 2 duda (Samuel Ballet)",Bet365
+2026-11-28,⚽,AHH,0.49,0.489,1.98,-0.031,0,0.0,,0,,,2026-11-27T10:53,5de5f80,"Angers: 2 fuera, 1 duda (Yassin Belkhdim, Jordan Lefort); Lens: 1 fuera, 2 duda (Maik Nawrocki)",mejor del mercado
+2026-11-28,⚽,O25,0.508,0.508,1.91,-0.03,1,1.91,0.079,0,,,2026-11-27T10:53,5de5f80,"Torino: 1 fuera, 2 duda (Franco Israel); Lazio: 5 fuera, 2 duda (Kenneth Taylor, Nuno Tavares, Nuno Tavares)",Bet365
+2026-11-28,⚽,H,0.485,0.485,2.0,-0.029,1,2.0,-0.029,0,,,2026-11-27T10:53,5de5f80,Cercle Brugge: sin bajas; Mechelen: sin bajas,Bwin
+2026-11-28,⚽,AHH,0.531,0.531,1.83,-0.028,0,0.0,,0,,,2026-11-27T10:53,5de5f80,"Stuttgart: 1 fuera, 1 duda (Jeremy Arevalo); Ein Frankfurt: 2 fuera, 2 duda (Elias Baum, Fousseny Doumbia)",mejor del mercado
+2026-11-28,⚽,AHA,0.49,0.488,1.98,-0.029,0,0.0,,0,,,2026-11-27T10:53,5de5f80,"Ipswich: 1 fuera, 2 duda (Jack Taylor); Aston Villa: 2 fuera, 1 duda (Matteo Ruggeri, Amadou Onana)",mejor del mercado
+2026-11-28,⚽,A,0.663,0.663,1.49,-0.012,1,1.49,0.035,0,,,2026-11-27T10:53,5de5f80,"Elche: 1 fuera, 4 duda (Adam Boayar); Ath Madrid: 1 fuera, 3 duda (Robin Le Normand)",Bwin
+2026-11-28,⚽,AHA,0.483,0.482,1.98,-0.044,0,0.0,,0,,,2026-11-27T10:53,5de5f80,"Eibar: 0 fuera, 3 duda; Burgos: 0 fuera, 1 duda",mejor del mercado
+2026-11-28,⚽,H,0.788,0.788,1.24,-0.023,1,1.24,0.051,0,,,2026-11-27T10:53,5de5f80,"PSV Eindhoven: 1 fuera, 4 duda (Jerdy Schouten); Go Ahead Eagles: 1 fuera, 3 duda (Pim Saathof)",Bwin
+2026-11-28,⚽,AHA,0.503,0.503,1.93,-0.029,0,0.0,,0,,,2026-11-27T10:53,5de5f80,"Motherwell: sin bajas; Hibernian: 0 fuera, 1 duda",mejor del mercado
+2026-11-28,⚽,AHA,0.482,0.476,2.05,-0.012,1,2.05,,0,,,2026-11-27T10:53,5de5f80,Kifisia: sin bajas; Kalamata: sin bajas,mejor del mercado
+2026-11-28,⚽,AHA,0.476,0.477,2.03,-0.035,1,2.03,,0,,,2026-11-27T10:53,5de5f80,"Academico Viseu: 0 fuera, 1 duda; Alverca: 2 fuera, 0 duda (Noah Raveyre, Sabit Abdulai)",mejor del mercado
+2026-11-28,⚽,O25,0.575,0.575,1.67,-0.039,1,1.67,-0.023,0,,,2026-11-27T10:53,5de5f80,"Palermo: 1 fuera, 4 duda (D. Toerset Johnsen); Benevento: sin bajas",Bet365
+2026-11-28,⚽,AHA,0.488,0.485,1.98,-0.035,1,1.98,,0,,,2026-11-27T10:53,5de5f80,"Osnabruck: sin bajas; Hannover: 0 fuera, 1 duda",mejor del mercado
+2026-11-28,⚽,H,0.634,0.634,1.53,-0.029,0,0.0,-0.105,0,,,2026-11-27T10:53,5de5f80,Charleroi: sin bajas; Beveren: sin bajas,Bwin
+2026-11-28,⚽,AHH,0.487,0.479,1.98,-0.036,0,0.0,,0,,,2026-11-27T10:53,5de5f80,Lommel SK: sin bajas; Waregem: sin bajas,mejor del mercado
+2026-11-28,⚽,H,0.302,0.302,3.25,-0.018,0,0.0,-0.027,0,,,2026-11-27T10:53,5de5f80,"Le Havre: 3 fuera, 5 duda (Junior Mwanga, Ayumu Seko, Felix Mambimbi); Strasbourg: 1 fuera, 5 duda (Joaquin Panichelli)",Bet365
+2026-11-28,⚽,AHA,0.473,0.472,2.05,-0.03,0,0.0,,0,,,2026-11-27T10:53,5de5f80,"Le Mans: 0 fuera, 1 duda; Lille: 1 fuera, 2 duda (Hamza Igamane)",mejor del mercado
+2026-11-28,⚽,H,0.573,0.573,1.7,-0.025,1,1.7,-0.006,0,,,2026-11-27T10:53,5de5f80,"Nice: 2 fuera, 3 duda (Antoine Mendy, Laurent Abergel); Troyes: 1 fuera, 1 duda (Michel Diaz)",Bwin
+2026-11-28,⚽,H,0.803,0.803,1.23,-0.012,1,1.23,0.017,0,,,2026-11-27T10:53,5de5f80,"Paris SG: 2 fuera, 0 duda (Desire Doue, K. Kvaratskhelia); Lorient: 1 fuera, 3 duda (Bandiougou Fadiga)",Bwin
+2026-11-28,⚽,H,0.742,0.742,1.32,-0.02,1,1.32,0.073,0,,,2026-11-27T10:53,5de5f80,"Inter: 0 fuera, 3 duda; Genoa: 2 fuera, 1 duda (Vitinha, Joi Xheto Nuredini)",Bwin
+2026-11-28,⚽,A,0.318,0.318,3.1,-0.016,0,0.0,-0.153,0,,,2026-11-27T10:53,5de5f80,"Cambuur: 0 fuera, 1 duda; Sparta Rotterdam: 2 fuera, 4 duda (Bruno Martins Indi, Bruno Martins Indi)",Bet365
+2026-11-28,⚽,H,0.865,0.865,1.13,-0.023,0,0.0,-0.009,0,,,2026-11-27T10:53,5de5f80,"Real Madrid: 1 fuera, 3 duda (Rodrygo); Alaves: 2 fuera, 1 duda (Mikel Rodriguez, Facundo Garces)",Bwin
+2026-11-28,⚽,AHA,0.521,0.519,1.83,-0.046,0,0.0,,0,,,2026-11-27T10:53,5de5f80,"Valladolid: 0 fuera, 1 duda; Sociedad B: sin bajas",mejor del mercado
+2026-11-28,⚽,O25,0.527,0.527,1.85,-0.026,0,0.0,0.069,0,,,2026-11-27T10:53,5de5f80,"Guimaraes: sin bajas; Estrela: 0 fuera, 2 duda",Bet365
+2026-11-29,⚽,AHA,0.51,0.503,1.9,-0.032,1,1.9,,0,,,2026-11-27T10:53,5de5f80,"Corum: 1 fuera, 2 duda (Berat Ozdemir); Kocaelispor: 0 fuera, 2 duda",mejor del mercado
+2026-11-29,⚽,H,0.353,0.353,2.7,-0.047,0,0.0,0.0,0,,,2026-11-27T10:53,5de5f80,"Den Haag: sin bajas; Utrecht: 3 fuera, 2 duda (Victor Jensen, Noah Ohio, Miliano Jonathans)",Bwin
+2026-11-29,⚽,AHH,0.504,0.504,1.93,-0.028,1,1.93,,0,,,2026-11-27T10:53,5de5f80,"Udinese: 4 fuera, 2 duda (Hassane Kamara, Thomas Kristensen, Idrissa Gueye); Fiorentina: 2 fuera, 4 duda (Luca Ranieri, Fabiano Parisi)",mejor del mercado
+2026-11-29,⚽,A,0.544,0.544,1.8,-0.021,0,0.0,0.053,0,,,2026-11-27T10:53,5de5f80,"Everton: 1 fuera, 0 duda (James Tarkowski); Liverpool: 4 fuera, 2 duda (Conor Bradley, Giovanni Leoni, Hugo Ekitike)",Bwin
+2026-11-29,⚽,A,0.293,0.293,3.4,-0.003,0,0.0,0.104,0,,,2026-11-27T10:53,5de5f80,"Swansea: 0 fuera, 1 duda; Cardiff: sin bajas",Bet365
+2026-11-29,⚽,A,0.519,0.519,1.87,-0.03,0,0.0,0.127,0,,,2026-11-27T10:53,5de5f80,"Braunschweig: 0 fuera, 4 duda; Wolfsburg: 2 fuera, 0 duda (Cleiton Santos, Kamil Grabara)",Bwin
+2026-11-29,⚽,AHH,0.499,0.492,1.95,-0.027,1,1.475,,0,,,2026-11-27T10:53,5de5f80,"Greuther Furth: 0 fuera, 6 duda; Bielefeld: 0 fuera, 1 duda",mejor del mercado
+2026-11-29,⚽,H,0.597,0.597,1.65,-0.015,1,1.65,0.196,0,,,2026-11-27T10:53,5de5f80,"Magdeburg: 1 fuera, 3 duda (A. Garcia MacNulty); Cottbus: 1 fuera, 0 duda (King Manu)",Bwin
+2026-11-29,⚽,A,0.265,0.265,3.7,-0.018,0,0.0,0.003,0,,,2026-11-27T10:53,5de5f80,"Valencia: 2 fuera, 3 duda (Jose Gaya, Sergi Canos); Osasuna: 2 fuera, 2 duda (Alejandro Catena, Iker Munoz)",Bet365
+2026-11-29,⚽,AHH,0.498,0.495,1.95,-0.029,1,1.95,,0,,,2026-11-27T10:53,5de5f80,Granada: sin bajas; Ceuta: sin bajas,mejor del mercado
+2026-11-29,⚽,A,0.663,0.663,1.49,-0.012,1,1.49,0.164,0,,,2026-11-27T10:53,5de5f80,"Eyupspor: 0 fuera, 3 duda; Buyuksehyr: sin bajas",Bwin
+2026-11-29,⚽,AHH,0.501,0.501,1.93,-0.034,0,0.5,,0,,,2026-11-27T10:53,5de5f80,"Feyenoord: 4 fuera, 2 duda (Luciano Valente, Jordan Bos, Bart Nieuwkoop); Ajax: 1 fuera, 4 duda (Anton Gaaei)",mejor del mercado
+2026-11-29,⚽,AHH,0.511,0.505,1.9,-0.03,0,0.0,,0,,,2026-11-27T10:53,5de5f80,"For Sittard: 0 fuera, 2 duda; Heerenveen: sin bajas",mejor del mercado
+2026-11-29,⚽,AHA,0.488,0.492,1.98,-0.034,1,1.98,,0,,,2026-11-27T10:53,5de5f80,"Auxerre: 2 fuera, 2 duda (Assane Diousse, Bryan Okoh); Marseille: 0 fuera, 2 duda",mejor del mercado
+2026-11-29,⚽,A,0.581,0.581,1.68,-0.024,0,0.0,-0.006,0,,,2026-11-27T10:53,5de5f80,"Sassuolo: 3 fuera, 4 duda (Jay Idzes, Yeferson Paz, Ismael Kone); Napoli: 1 fuera, 6 duda (Stanislav Lobotka)",Bwin
+2026-11-29,⚽,H,0.666,0.666,1.46,-0.028,1,1.46,-0.027,0,,,2026-11-27T10:53,5de5f80,"Modena: 0 fuera, 4 duda; Padova: 0 fuera, 2 duda",Bwin
+2026-11-29,⚽,O25,0.519,0.519,1.85,-0.04,0,0.0,0.034,0,,,2026-11-27T10:53,5de5f80,"Sudtirol: 0 fuera, 1 duda; Mantova: sin bajas",Bet365
+2026-11-29,⚽,AHA,0.505,0.499,1.93,-0.025,1,1.93,,0,,,2026-11-27T10:53,5de5f80,"Brighton: 5 fuera, 2 duda (Costinha, Zadok Yohanna, Kaoru Mitoma); Newcastle: 2 fuera, 1 duda (Joelinton, Ewen Jaouen)",mejor del mercado
+2026-11-29,⚽,AHA,0.499,0.491,1.95,-0.028,1,1.95,,0,,,2026-11-27T10:53,5de5f80,"Crystal Palace: 5 fuera, 0 duda (Yeremy Pino, Jean-Philippe Mateta, Takehiro Tomiyasu); Hull: 4 fuera, 4 duda (Hidemasa Morita, Matt Targett, Ilyas Ansah)",mejor del mercado
+2026-11-29,⚽,AHH,0.477,0.475,2.05,-0.022,0,0.0,,0,,,2026-11-27T10:53,5de5f80,"Fulham: 1 fuera, 1 duda (Benjamin Lecomte); Bournemouth: 1 fuera, 3 duda (Alex Toth)",mejor del mercado
+2026-11-29,⚽,AHH,0.537,0.532,1.83,-0.018,0,0.0,,0,,,2026-11-27T10:53,5de5f80,"Sunderland: 5 fuera, 2 duda (Granit Xhaka, Brian Brobbey, Daniel Ballard); Tottenham: 3 fuera, 3 duda (Mathys Tel, Wilson Odobert, Xavi Simons)",mejor del mercado
+2026-11-29,⚽,AHH,0.516,0.507,1.88,-0.031,0,0.0,,0,,,2026-11-27T10:53,5de5f80,Antwerp: sin bajas; Anderlecht: sin bajas,mejor del mercado
+2026-11-29,⚽,A,0.677,0.677,1.44,-0.025,1,1.44,0.014,0,,,2026-11-27T10:53,5de5f80,Atromitos: sin bajas; Panathinaikos: sin bajas,Bwin
+2026-11-29,⚽,AHH,0.496,0.493,1.95,-0.033,1,1.95,,0,,,2026-11-27T10:53,5de5f80,"Hearts: 5 fuera, 2 duda (James Wilson, Stephen Kingsley, M. Fagan-Walcott); Celtic: 0 fuera, 3 duda",mejor del mercado
+2026-11-29,⚽,A,0.796,0.796,1.25,-0.005,1,1.25,0.016,0,,,2026-11-27T10:53,5de5f80,"La Coruna: 0 fuera, 2 duda; Barcelona: 3 fuera, 2 duda (Fermin Lopez, Rodri, Roony Bardghji)",Bwin
+2026-11-29,⚽,O25,0.523,0.523,1.85,-0.033,0,0.0,-0.031,0,,,2026-11-27T10:53,5de5f80,"Mallorca: 0 fuera, 1 duda; Castellon: sin bajas",Bet365
+2026-11-29,⚽,A,0.258,0.258,3.8,-0.019,0,0.0,0.199,0,,,2026-11-27T10:53,5de5f80,OFI Crete: sin bajas; Levadeiakos: sin bajas,Bet365
+2026-11-29,⚽,A,0.623,0.623,1.57,-0.023,0,0.0,0.026,0,,,2026-11-27T10:53,5de5f80,"Zwolle: sin bajas; AZ Alkmaar: 1 fuera, 6 duda (Stije Resink)",Bwin
+2026-11-29,⚽,H,0.773,0.773,1.27,-0.018,1,1.27,0.041,0,,,2026-11-27T10:53,5de5f80,"Fenerbahce: 2 fuera, 0 duda (Archie Brown, Nathan Ake); Erzurumspor: sin bajas",Bwin
+2026-11-29,⚽,O25,0.567,0.567,1.73,-0.019,1,1.73,0.131,0,,,2026-11-27T10:53,5de5f80,"Toulouse: 1 fuera, 1 duda (Aron Doennum); Rennes: 2 fuera, 1 duda (Adrien Thomasson, Brice Samba)",Bet365
+2026-11-29,⚽,AHA,0.504,0.501,1.9,-0.042,1,1.9,,0,,,2026-11-27T10:53,5de5f80,"Sampdoria: 0 fuera, 3 duda; Cremonese: 3 fuera, 0 duda (Marco Nasti, Federico Bonazzoli, Matteo Bianchetti)",mejor del mercado
+2026-11-29,⚽,AHA,0.491,0.489,1.98,-0.027,1,1.98,,0,,,2026-11-27T10:53,5de5f80,"Hoffenheim: 2 fuera, 3 duda (Ozan Kabak, Valentin Gendrey); Augsburg: 3 fuera, 6 duda (Manuel Baum, Kristijan Jakic, Kristijan Jakic)",mejor del mercado
+2026-11-29,⚽,H,0.484,0.484,2.0,-0.032,0,0.0,-0.015,0,,,2026-11-27T10:53,5de5f80,"Arsenal: 3 fuera, 1 duda (Martin Zubimendi, Bukayo Saka, Max Dowman); Man City: 2 fuera, 0 duda (Antoine Semenyo, Mateo Kovacic)",Bet365
+2026-11-29,⚽,AHH,0.483,0.48,2.0,-0.034,0,0.0,,0,,,2026-11-27T10:53,5de5f80,Aris: sin bajas; Olympiakos: sin bajas,mejor del mercado
+2026-11-29,⚽,U25,0.294,0.294,3.4,-0.002,0,0.0,0.012,0,,,2026-11-27T10:53,5de5f80,"Roma: 2 fuera, 2 duda (Wesley, Lorenzo Pellegrini); Monza: 1 fuera, 1 duda (Ivan Juric)",Bet365
+2026-11-29,⚽,A,0.621,0.621,1.58,-0.019,0,0.0,0.046,0,,,2026-11-27T10:53,5de5f80,Standard: sin bajas; Club Brugge: sin bajas,Bwin
+2026-11-29,⚽,H,0.348,0.348,2.8,-0.026,0,0.0,0.148,0,,,2026-11-27T10:53,5de5f80,"Celta: 1 fuera, 3 duda (Yoel Lago); Villarreal: 1 fuera, 5 duda (Pau Navarro)",Bet365
+2026-11-29,⚽,H,0.314,0.314,3.1,-0.028,0,0.0,-0.025,0,,,2026-11-27T10:53,5de5f80,"Cadiz: 0 fuera, 1 duda; Cordoba: sin bajas",Bet365
+2026-11-29,⚽,H,0.526,0.526,1.85,-0.028,1,1.85,0.057,0,,,2026-11-27T10:53,5de5f80,"Gil Vicente: 1 fuera, 2 duda (Ricardo Esgaio); Estoril: 4 fuera, 4 duda (Pedro Carvalho, Antef Tsoungui, Fabricio Garcia)",Bwin
+2026-11-29,⚽,H,0.656,0.656,1.49,-0.023,1,1.49,0.057,0,,,2026-11-27T10:53,5de5f80,St. Gilloise: sin bajas; Gent: sin bajas,Bwin
+2026-11-29,⚽,U25,0.355,0.355,2.75,-0.025,0,0.0,-0.052,0,,,2026-11-27T10:53,5de5f80,"Dortmund: 2 fuera, 2 duda (G. Konstantelias, Emre Can); Leverkusen: 0 fuera, 2 duda",Bet365
+2026-11-29,⚽,O25,0.497,0.497,1.95,-0.03,0,0.0,-0.089,0,,,2026-11-27T10:53,5de5f80,"Arezzo: sin bajas; Pisa: 1 fuera, 1 duda (Henrik Meister)",Bet365
+2026-11-29,⚽,H,0.547,0.547,1.77,-0.031,1,1.77,0.099,0,,,2026-11-27T10:53,5de5f80,AEK: sin bajas; PAOK: sin bajas,Bwin
+2026-11-29,⚽,A,0.523,0.523,1.91,-0.002,1,1.91,0.011,0,,,2026-11-27T10:53,5de5f80,"Nijmegen: 1 fuera, 3 duda (Emre Mor); Twente: 0 fuera, 5 duda",Bet365
+2026-11-29,⚽,U25,0.509,0.509,1.91,-0.027,0,0.0,0.0,0,,,2026-11-27T10:53,5de5f80,"Lyon: 1 fuera, 4 duda (Keito Nakamura); Monaco: 0 fuera, 3 duda",Bet365
+2026-11-29,⚽,A,0.25,0.25,4.0,0.0,0,0.0,-0.041,0,,,2026-11-27T10:53,5de5f80,"Como: 2 fuera, 3 duda (Jesus Rodriguez, Edoardo Goldaniga); Juventus: 5 fuera, 2 duda (Gleison Bremer, Nico Gonzalez, Manuel Locatelli)",Bet365
+2026-11-29,⚽,AHA,0.484,0.484,2.0,-0.032,1,2.0,,0,,,2026-11-27T10:53,5de5f80,"Sociedad: 1 fuera, 3 duda (Alvaro Odriozola); Sevilla: 1 fuera, 4 duda (Isaac Romero)",mejor del mercado
+2026-11-29,⚽,AHA,0.494,0.495,1.95,-0.037,0,0.5,,0,,,2026-11-27T10:53,5de5f80,Almeria: sin bajas; Sp Gijon: sin bajas,mejor del mercado
+2026-11-29,⚽,D,0.276,0.276,3.5,-0.035,0,0.0,0.012,0,,,2026-11-27T10:53,5de5f80,"Porto: 2 fuera, 2 duda (Nehuen Perez, Dominik Prpic); Sp Lisbon: sin bajas",BetVictor
+2026-11-28,⚽,corners_t_o,0.569,0.535,1.71,-0.027,1,1.71,,0,,,2026-11-27T12:52,0318ba9,"Lincoln: 1 fuera, 1 duda (Tendayi Darikwa); Wolves: sin bajas",Unibet
+2026-11-28,⚽,corners_t_u,0.73,0.738,1.24,-0.095,1,1.24,,0,,,2026-11-27T12:52,0318ba9,"Lincoln: 1 fuera, 1 duda (Tendayi Darikwa); Wolves: sin bajas",Unibet
+2026-11-28,⚽,corners_h_o,0.411,0.373,2.45,0.006,0,0.0,,0,,,2026-11-27T12:52,0318ba9,"Lincoln: 1 fuera, 1 duda (Tendayi Darikwa); Wolves: sin bajas",Unibet
+2026-11-28,⚽,corners_h_u,0.715,0.738,1.24,-0.113,1,1.24,,0,,,2026-11-27T12:52,0318ba9,"Lincoln: 1 fuera, 1 duda (Tendayi Darikwa); Wolves: sin bajas",Unibet
+2026-11-28,⚽,corners_a_o,0.66,0.653,1.41,-0.07,1,1.41,,0,,,2026-11-27T12:52,0318ba9,"Lincoln: 1 fuera, 1 duda (Tendayi Darikwa); Wolves: sin bajas",Unibet
+2026-11-28,⚽,corners_a_u,0.694,0.684,1.34,-0.07,0,0.0,,0,,,2026-11-27T12:52,0318ba9,"Lincoln: 1 fuera, 1 duda (Tendayi Darikwa); Wolves: sin bajas",Unibet
+2026-11-28,⚽,corners_t_o,0.771,0.772,1.18,-0.09,1,1.18,,0,,,2026-11-27T14:54,191e2fb,"FC Koln: 2 fuera, 3 duda (Jusuf Gazibegovic, Timo Huebers); Elversberg: 1 fuera, 1 duda (Nicholas Mickelson)",Unibet
+2026-11-28,⚽,corners_t_u,0.652,0.623,1.48,-0.035,0,0.0,,0,,,2026-11-27T14:54,191e2fb,"FC Koln: 2 fuera, 3 duda (Jusuf Gazibegovic, Timo Huebers); Elversberg: 1 fuera, 1 duda (Nicholas Mickelson)",Unibet
+2026-11-28,⚽,corners_h_o,0.641,0.633,1.45,-0.071,1,1.45,,0,,,2026-11-27T14:54,191e2fb,"FC Koln: 2 fuera, 3 duda (Jusuf Gazibegovic, Timo Huebers); Elversberg: 1 fuera, 1 duda (Nicholas Mickelson)",Unibet
+2026-11-28,⚽,corners_h_u,0.715,0.708,1.3,-0.07,1,1.3,,0,,,2026-11-27T14:54,191e2fb,"FC Koln: 2 fuera, 3 duda (Jusuf Gazibegovic, Timo Huebers); Elversberg: 1 fuera, 1 duda (Nicholas Mickelson)",Unibet
+2026-11-28,⚽,corners_a_o,0.743,0.758,1.2,-0.108,1,1.2,,0,,,2026-11-27T14:54,191e2fb,"FC Koln: 2 fuera, 3 duda (Jusuf Gazibegovic, Timo Huebers); Elversberg: 1 fuera, 1 duda (Nicholas Mickelson)",Unibet
+2026-11-28,⚽,corners_a_u,0.417,0.39,2.35,-0.02,0,0.0,,0,,,2026-11-27T14:54,191e2fb,"FC Koln: 2 fuera, 3 duda (Jusuf Gazibegovic, Timo Huebers); Elversberg: 1 fuera, 1 duda (Nicholas Mickelson)",Unibet
+2026-11-28,⚽,corners_t_u,0.833,0.824,1.11,-0.076,0,0.0,,0,,,2026-11-27T20:04,0c700d0,"Paris SG: 2 fuera, 0 duda (Desire Doue, K. Kvaratskhelia); Lorient: 1 fuera, 3 duda (Bandiougou Fadiga)",Unibet
+2026-11-28,⚽,corners_t_o,0.521,0.495,1.86,-0.03,1,1.86,,0,,,2026-11-27T20:04,0c700d0,"Paris SG: 2 fuera, 0 duda (Desire Doue, K. Kvaratskhelia); Lorient: 1 fuera, 3 duda (Bandiougou Fadiga)",Unibet
+2026-11-28,⚽,corners_h_o,0.431,0.423,2.18,-0.06,1,2.18,,0,,,2026-11-27T20:04,0c700d0,"Paris SG: 2 fuera, 0 duda (Desire Doue, K. Kvaratskhelia); Lorient: 1 fuera, 3 duda (Bandiougou Fadiga)",Unibet
+2026-11-28,⚽,corners_h_u,0.867,0.86,1.06,-0.081,1,1.06,,0,,,2026-11-27T20:04,0c700d0,"Paris SG: 2 fuera, 0 duda (Desire Doue, K. Kvaratskhelia); Lorient: 1 fuera, 3 duda (Bandiougou Fadiga)",Unibet
+2026-11-28,⚽,corners_a_o,0.477,0.457,2.02,-0.036,1,2.02,,0,,,2026-11-27T20:04,0c700d0,"Paris SG: 2 fuera, 0 duda (Desire Doue, K. Kvaratskhelia); Lorient: 1 fuera, 3 duda (Bandiougou Fadiga)",Unibet
+2026-11-28,⚽,corners_a_u,0.831,0.828,1.1,-0.086,1,1.1,,0,,,2026-11-27T20:04,0c700d0,"Paris SG: 2 fuera, 0 duda (Desire Doue, K. Kvaratskhelia); Lorient: 1 fuera, 3 duda (Bandiougou Fadiga)",Unibet
+2026-11-28,⚽,corners_a_o,0.666,0.669,1.36,-0.094,1,1.36,,0,,,2026-11-27T20:35,40f13f1,"Valladolid: 0 fuera, 1 duda; Sociedad B: sin bajas",Unibet
+2026-11-28,⚽,corners_a_u,0.666,0.644,1.41,-0.061,1,1.41,,0,,,2026-11-27T20:35,40f13f1,"Valladolid: 0 fuera, 1 duda; Sociedad B: sin bajas",Unibet
+2026-11-28,⚽,corners_t_o,0.52,0.496,1.85,-0.039,1,1.85,,0,,,2026-11-27T20:35,40f13f1,"Valladolid: 0 fuera, 1 duda; Sociedad B: sin bajas",Unibet
+2026-11-28,⚽,corners_t_u,0.688,0.694,1.32,-0.092,1,1.32,,0,,,2026-11-27T20:35,40f13f1,"Valladolid: 0 fuera, 1 duda; Sociedad B: sin bajas",Unibet
+2026-11-28,⚽,corners_h_o,0.412,0.38,2.38,-0.019,1,2.38,,0,,,2026-11-27T20:35,40f13f1,"Valladolid: 0 fuera, 1 duda; Sociedad B: sin bajas",Unibet
+2026-11-28,⚽,corners_h_u,0.691,0.713,1.27,-0.123,1,1.27,,0,,,2026-11-27T20:35,40f13f1,"Valladolid: 0 fuera, 1 duda; Sociedad B: sin bajas",Unibet
+2026-11-29,⚽,corners_a_o,0.396,0.37,2.5,-0.01,0,0.0,,0,,,2026-11-28T15:32,6cb1453,"Hearts: 5 fuera, 2 duda (James Wilson, Stephen Kingsley, M. Fagan-Walcott); Celtic: 0 fuera, 3 duda",Unibet
+2026-11-29,⚽,corners_a_u,0.791,0.802,1.16,-0.082,1,1.16,,0,,,2026-11-28T15:32,6cb1453,"Hearts: 5 fuera, 2 duda (James Wilson, Stephen Kingsley, M. Fagan-Walcott); Celtic: 0 fuera, 3 duda",Unibet
+2026-11-29,⚽,corners_h_o,0.779,0.762,1.22,-0.049,1,1.22,,0,,,2026-11-28T15:32,6cb1453,"Hearts: 5 fuera, 2 duda (James Wilson, Stephen Kingsley, M. Fagan-Walcott); Celtic: 0 fuera, 3 duda",Unibet
+2026-11-29,⚽,corners_h_u,0.838,0.823,1.12,-0.061,1,1.12,,0,,,2026-11-28T15:32,6cb1453,"Hearts: 5 fuera, 2 duda (James Wilson, Stephen Kingsley, M. Fagan-Walcott); Celtic: 0 fuera, 3 duda",Unibet
+2026-11-29,⚽,corners_t_o,0.5,0.47,1.96,-0.019,0,0.0,,0,,,2026-11-28T15:32,6cb1453,"Hearts: 5 fuera, 2 duda (James Wilson, Stephen Kingsley, M. Fagan-Walcott); Celtic: 0 fuera, 3 duda",Unibet
+2026-11-29,⚽,corners_t_u,0.778,0.788,1.16,-0.097,1,1.16,,0,,,2026-11-28T15:32,6cb1453,"Hearts: 5 fuera, 2 duda (James Wilson, Stephen Kingsley, M. Fagan-Walcott); Celtic: 0 fuera, 3 duda",Unibet
+2026-11-29,⚽,corners_a_o,0.529,0.499,1.84,-0.027,0,0.0,,0,,,2026-11-28T16:32,0835af5,"Fenerbahce: 2 fuera, 0 duda (Archie Brown, Nathan Ake); Erzurumspor: sin bajas",Unibet
+2026-11-29,⚽,corners_a_u,0.656,0.673,1.36,-0.108,1,1.36,,0,,,2026-11-28T16:32,0835af5,"Fenerbahce: 2 fuera, 0 duda (Archie Brown, Nathan Ake); Erzurumspor: sin bajas",Unibet
+2026-11-29,⚽,corners_t_o,0.64,0.617,1.49,-0.046,1,1.49,,0,,,2026-11-28T16:32,0835af5,"Fenerbahce: 2 fuera, 0 duda (Archie Brown, Nathan Ake); Erzurumspor: sin bajas",Unibet
+2026-11-29,⚽,corners_t_u,0.675,0.671,1.37,-0.076,1,1.37,,0,,,2026-11-28T16:32,0835af5,"Fenerbahce: 2 fuera, 0 duda (Archie Brown, Nathan Ake); Erzurumspor: sin bajas",Unibet
+2026-11-29,⚽,corners_h_o,0.639,0.639,1.44,-0.079,1,1.44,,0,,,2026-11-28T16:32,0835af5,"Fenerbahce: 2 fuera, 0 duda (Archie Brown, Nathan Ake); Erzurumspor: sin bajas",Unibet
+2026-11-29,⚽,corners_h_u,0.587,0.579,1.58,-0.072,0,0.0,,0,,,2026-11-28T16:32,0835af5,"Fenerbahce: 2 fuera, 0 duda (Archie Brown, Nathan Ake); Erzurumspor: sin bajas",Unibet
+2026-11-29,⚽,corners_t_o,0.726,0.727,1.26,-0.085,1,1.26,,0,,,2026-11-28T16:32,0835af5,"Toulouse: 1 fuera, 1 duda (Aron Doennum); Rennes: 2 fuera, 1 duda (Adrien Thomasson, Brice Samba)",Unibet
+2026-11-29,⚽,corners_t_u,0.707,0.684,1.34,-0.052,0,0.0,,0,,,2026-11-28T16:32,0835af5,"Toulouse: 1 fuera, 1 duda (Aron Doennum); Rennes: 2 fuera, 1 duda (Adrien Thomasson, Brice Samba)",Unibet
+2026-11-29,⚽,corners_a_o,0.772,0.766,1.19,-0.082,1,1.19,,0,,,2026-11-28T16:32,0835af5,"Toulouse: 1 fuera, 1 duda (Aron Doennum); Rennes: 2 fuera, 1 duda (Adrien Thomasson, Brice Samba)",Unibet
+2026-11-29,⚽,corners_a_u,0.667,0.649,1.42,-0.053,0,0.0,,0,,,2026-11-28T16:32,0835af5,"Toulouse: 1 fuera, 1 duda (Aron Doennum); Rennes: 2 fuera, 1 duda (Adrien Thomasson, Brice Samba)",Unibet
+2026-11-29,⚽,corners_h_o,0.81,0.795,1.16,-0.06,0,0.0,,0,,,2026-11-28T16:32,0835af5,"Toulouse: 1 fuera, 1 duda (Aron Doennum); Rennes: 2 fuera, 1 duda (Adrien Thomasson, Brice Samba)",Unibet
+2026-11-29,⚽,corners_h_u,0.804,0.786,1.16,-0.067,1,1.16,,0,,,2026-11-28T16:32,0835af5,"Toulouse: 1 fuera, 1 duda (Aron Doennum); Rennes: 2 fuera, 1 duda (Adrien Thomasson, Brice Samba)",Unibet
+2026-11-29,⚽,corners_h_o,0.416,0.379,2.43,0.011,0,0.0,,0,,,2026-11-28T21:00,e95edaa,"Porto: 2 fuera, 2 duda (Nehuen Perez, Dominik Prpic); Sp Lisbon: sin bajas",Unibet
+2026-11-29,⚽,corners_h_u,0.697,0.722,1.27,-0.115,1,1.27,,0,,,2026-11-28T21:00,e95edaa,"Porto: 2 fuera, 2 duda (Nehuen Perez, Dominik Prpic); Sp Lisbon: sin bajas",Unibet
+2026-11-29,⚽,corners_a_o,0.694,0.684,1.34,-0.07,1,1.34,,0,,,2026-11-28T21:00,e95edaa,"Porto: 2 fuera, 2 duda (Nehuen Perez, Dominik Prpic); Sp Lisbon: sin bajas",Unibet
+2026-11-29,⚽,corners_a_u,0.755,0.738,1.24,-0.064,1,1.24,,0,,,2026-11-28T21:00,e95edaa,"Porto: 2 fuera, 2 duda (Nehuen Perez, Dominik Prpic); Sp Lisbon: sin bajas",Unibet
+2026-11-29,⚽,corners_t_o,0.438,0.408,2.25,-0.015,0,0.0,,0,,,2026-11-28T21:00,e95edaa,"Porto: 2 fuera, 2 duda (Nehuen Perez, Dominik Prpic); Sp Lisbon: sin bajas",Unibet
+2026-11-29,⚽,corners_t_u,0.668,0.689,1.33,-0.111,1,1.33,,0,,,2026-11-28T21:00,e95edaa,"Porto: 2 fuera, 2 duda (Nehuen Perez, Dominik Prpic); Sp Lisbon: sin bajas",Unibet
+2026-11-30,🎮⚽,H,0.572,0.44,1.98,0.132,0,0.0,,0,,,2026-11-30T08:29,1962698,,Unibet
+2026-11-30,🎮⚽,A,0.812,0.65,1.33,0.08,1,1.33,,0,,,2026-11-30T08:29,1962698,,Unibet
+2026-11-30,🎮⚽,H,0.415,0.282,3.1,0.288,1,3.1,,0,,,2026-11-30T08:57,7b39f2d,,Unibet
+2026-11-30,🎮⚽,A,0.602,0.484,1.8,0.083,1,1.8,,0,,,2026-11-30T08:57,7b39f2d,,Unibet
