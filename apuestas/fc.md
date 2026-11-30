@@ -1,23 +1,23 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 30/11/2026 23:33 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/12/2026 00:04 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Inquisitor vs R0ge — 30/11 · 23:58
+## URIST vs k0mych — 01/12 · 00:12
 
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana Inquisitor** @ **2.06** (Unibet) · prob 52% vs casas 42% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Gana k0mych** @ **2.90** (Unibet) · prob 40% vs casas 30% · ventaja +14%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 87.270 partidos)  
-Goles esperados: Inquisitor 2.20 · R0ge 1.72  
-Ganador: Inquisitor 52% · empate 23% · R0ge 25%  
-Total: más de 3.5 goles 55% · menos 45%  
-Hándicap Inquisitor: −1.5 29% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 87.291 partidos)  
+Goles esperados: URIST 4.31 · k0mych 4.20  
+Ganador: URIST 45% · empate 16% · k0mych 39%  
+Total: más de 8.5 goles 48% · menos 52%  
+Hándicap URIST: −1.5 31% · −2.5 20%  
 🔎 **Claves**  
-• Forma: Inquisitor ➖✅✅➖✅ | R0ge ❌✅➖➖❌  
-• Partidos: Inquisitor 875 | R0ge 739  
-• Liga: Portugal Primera  
-• Unibet: 1 2.06 · X 3.65 · 2 2.55 (sin margen 42%/24%/34%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.06 (+6%) · Paf España 2.06 (+6%)  
+• Forma: URIST ❌✅❌✅❌ | k0mych ✅❌❌❌❌  
+• Partidos: URIST 204 | k0mych 492  
+• Liga: Argentina Super League 2x6  
+• Unibet: 1 1.62 · X 5.75 · 2 2.90 (sin margen 54%/15%/30%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.90 (+14%) · Paf España 2.90 (+14%)  
 
