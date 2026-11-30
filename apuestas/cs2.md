@@ -1,6 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 30/11/2026 16:31 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/11/2026 17:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Vitality Academy vs Banger Gang — 30/11 · 20:00
 

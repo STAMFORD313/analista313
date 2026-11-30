@@ -35186,3 +35186,6 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 194347,134535,team-aces-vs-noir-verse-30-11-2026,2026-11-30T12:15:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,25564,24506,Aces,Noir Verse,3,de_cache,24506,13.0,9.0
 194348,134535,team-aces-vs-noir-verse-30-11-2026,2026-11-30T12:15:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,25564,24506,Aces,Noir Verse,2,de_dust2,25564,13.0,5.0
 194349,134535,team-aces-vs-noir-verse-30-11-2026,2026-11-30T12:15:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,25564,24506,Aces,Noir Verse,1,de_anubis,24506,13.0,6.0
+194081,134427,nip-vs-natus-vincere-30-11-2026,2026-11-30T12:35:00.000+00:00,s,3,6268,PGL Major Singapore 2026 Stage 2,785,787,Ninjas in Pyjamas,Natus Vincere,3,de_ancient,785,13.0,9.0
+194082,134427,nip-vs-natus-vincere-30-11-2026,2026-11-30T12:35:00.000+00:00,s,3,6268,PGL Major Singapore 2026 Stage 2,785,787,Ninjas in Pyjamas,Natus Vincere,2,de_mirage,785,13.0,11.0
+194083,134427,nip-vs-natus-vincere-30-11-2026,2026-11-30T12:35:00.000+00:00,s,3,6268,PGL Major Singapore 2026 Stage 2,785,787,Ninjas in Pyjamas,Natus Vincere,1,de_inferno,787,13.0,2.0
