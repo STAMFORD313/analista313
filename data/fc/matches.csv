@@ -86246,3 +86246,23 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2407815,2026-11-30T02:04:00Z,263542,Champions League A,KravaRK,kirman,1.0,4.0
 2405707,2026-11-30T01:50:00Z,263576,LaLiga 2x6,nicky,rostyk,3.0,5.0
 2405708,2026-11-30T02:08:00Z,263576,LaLiga 2x6,nicky,k0mych,2.0,3.0
+2405039,2026-11-30T02:12:00Z,263552,World Cup B,Dov1n,malverz,4.0,4.0
+2405042,2026-11-30T02:24:00Z,263552,World Cup B,Han,Dov1n,2.0,1.0
+2405044,2026-11-30T02:36:00Z,263552,World Cup B,Noltzer,malverz,6.0,2.0
+2407753,2026-11-30T02:15:00Z,263532,Champions League B,reddevil,kkikus,2.0,3.0
+2407754,2026-11-30T02:15:00Z,263532,Champions League B,tizzy,ssstasonn,5.0,3.0
+2407755,2026-11-30T02:27:00Z,263532,Champions League B,ssstasonn,reddevil,5.0,4.0
+2407756,2026-11-30T02:27:00Z,263532,Champions League B,tizzy,kkikus,6.0,0.0
+2407757,2026-11-30T02:39:00Z,263532,Champions League B,kkikus,ssstasonn,4.0,4.0
+2407758,2026-11-30T02:39:00Z,263532,Champions League B,reddevil,tizzy,2.0,5.0
+2405665,2026-11-30T02:25:00Z,263521,Volta International A,Groma,fantazer,2.0,1.0
+2405666,2026-11-30T02:25:00Z,263521,Volta International A,Kostolom89,Sheva,3.0,4.0
+2405667,2026-11-30T02:34:00Z,263521,Volta International A,fantazer,Kostolom89,3.0,1.0
+2405668,2026-11-30T02:34:00Z,263521,Volta International A,Dreamer,Groma,1.0,2.0
+2405669,2026-11-30T02:43:00Z,263521,Volta International A,Kostolom89,Dreamer,2.0,3.0
+2405670,2026-11-30T02:43:00Z,263521,Volta International A,Sheva,fantazer,2.0,1.0
+2407816,2026-11-30T02:16:00Z,263542,Champions League A,kirman,hrk,2.0,4.0
+2407817,2026-11-30T02:16:00Z,263542,Champions League A,curuza,KravaRK,3.0,2.0
+2407818,2026-11-30T02:40:00Z,263542,Champions League A,curuza,kirman,6.0,1.0
+2407819,2026-11-30T02:40:00Z,263542,Champions League A,KravaRK,hrk,3.0,0.0
+2405709,2026-11-30T02:26:00Z,263576,LaLiga 2x6,rostyk,k0mych,5.0,4.0
