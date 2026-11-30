@@ -35189,3 +35189,6 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 194081,134427,nip-vs-natus-vincere-30-11-2026,2026-11-30T12:35:00.000+00:00,s,3,6268,PGL Major Singapore 2026 Stage 2,785,787,Ninjas in Pyjamas,Natus Vincere,3,de_ancient,785,13.0,9.0
 194082,134427,nip-vs-natus-vincere-30-11-2026,2026-11-30T12:35:00.000+00:00,s,3,6268,PGL Major Singapore 2026 Stage 2,785,787,Ninjas in Pyjamas,Natus Vincere,2,de_mirage,785,13.0,11.0
 194083,134427,nip-vs-natus-vincere-30-11-2026,2026-11-30T12:35:00.000+00:00,s,3,6268,PGL Major Singapore 2026 Stage 2,785,787,Ninjas in Pyjamas,Natus Vincere,1,de_inferno,787,13.0,2.0
+194521,134593,fnatic-vs-alliance-cs-30-11-2026,2026-11-30T14:40:00.000+00:00,b,3,6287,Journey Winter 2026,786,8221,fnatic,Alliance,3,de_ancient,786,13.0,8.0
+194522,134593,fnatic-vs-alliance-cs-30-11-2026,2026-11-30T14:40:00.000+00:00,b,3,6287,Journey Winter 2026,786,8221,fnatic,Alliance,2,de_anubis,786,13.0,10.0
+194523,134593,fnatic-vs-alliance-cs-30-11-2026,2026-11-30T14:40:00.000+00:00,b,3,6287,Journey Winter 2026,786,8221,fnatic,Alliance,1,de_inferno,8221,13.0,11.0
