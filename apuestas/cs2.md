@@ -1,6 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 30/11/2026 21:33 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/11/2026 22:03 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Without a Roof vs Marsborne — 01/12 · 02:00
 
@@ -93,4 +93,24 @@ Casas: B8 77% · PURE 23%
 🔫 **Kills esperados en la serie** (rango 80 %; mejor que la media de sus 10 últimas en 52.705 casos: log-loss 0.6819→0.6558; sin cuotas de props, solo referencia)  
 B8: npl 36 (21-53) · kensizor 34 (19-50) · s1zzi 33 (19-49) · esenthial 32 (18-48) · alex666 30 (17-45)  
 PURE: keen 33 (19-49) · aNdu 32 (18-47) · fr3nd 32 (18-47) · Polbandana 32 (18-47) · tein 28 (16-42)  
+
+## Spirit Academy Green vs Revise — 02/12 · 10:00
+
+👀 candidata · 🎮 CS2 · European Pro League Series 11 Play-In · **Gana Spirit Academy Green** @ **2.30** (Thunderpick) · prob 43% vs casas 40% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮 no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo por mapa, 77.446 partidos)  
+Mapa: Spirit Academy Green 47% · Serie BO3: Spirit Academy Green 46% - 54% Revise  
+Casas: Spirit Academy Green 40% · Revise 60%  
+🔎 **Claves**  
+• Elo: Spirit Academy Green 1567 (45 series) | Revise 1596 (53 series)  
+• Forma: Spirit Academy Green ✅✅❌❌✅ | Revise ❌✅✅✅❌  
+• H2H: 1: 1-0  
+• Torneo: European Pro League Series 11 Play-In (nivel C)  
+• Cambios de plantilla: Spirit Academy Green  
+🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
+• Spirit Academy Green gana 2-1: 21% → cuota justa 4.83  
+• Revise gana 2-1: 23% → cuota justa 4.32  
 

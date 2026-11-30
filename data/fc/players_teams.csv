@@ -87228,3 +87228,13 @@ id,tournament_id,club1,club2,ht1,ht2
 2407626,263659,Liverpool,Chelsea,,
 2407627,263659,Tottenham,Liverpool,,
 2407628,263659,Arsenal,Man City,,
+2407229,263687,Ecuador,Argentina,1,0
+2407230,263687,Colombia,Brazil,1,3
+2407231,263687,Brazil,Ecuador,1,1
+2407232,263687,Argentina,Uruguay,0,2
+2407233,263687,Uruguay,Brazil,2,1
+2407234,263687,Ecuador,Colombia,3,3
+2407235,263687,Colombia,Uruguay,1,2
+2407236,263687,Brazil,Argentina,0,1
+2407237,263687,Argentina,Colombia,,
+2407238,263687,Uruguay,Ecuador,,

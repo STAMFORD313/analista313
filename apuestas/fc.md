@@ -1,61 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 30/11/2026 21:33 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/11/2026 22:03 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Buu vs steeffant — 30/11 · 21:38
+## Piljar vs Lufy — 30/11 · 22:14
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Buu** @ **3.80** (Unibet) · prob 31% vs casas 23% · ventaja +17%
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Piljar** @ **1.60** (Unibet) · prob 71% vs casas 55% · ventaja +13%
 
-- ✅ Valor: ventaja +17% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 87.166 partidos)  
-Goles esperados: Buu 4.48 · steeffant 5.11  
-Ganador: Buu 31% · empate 14% · steeffant 55%  
-Total: más de 9.5 goles 49% · menos 51%  
-Hándicap steeffant: −1.5 39% · −2.5 27%  
+📊 **Escenarios** (Poisson por jugador, 87.194 partidos)  
+Goles esperados: Piljar 5.84 · Lufy 3.83  
+Ganador: Piljar 71% · empate 11% · Lufy 18%  
+Total: más de 9.5 goles 50% · menos 50%  
+Hándicap Piljar: −1.5 56% · −2.5 43%  
 🔎 **Claves**  
-• Forma: Buu ✅✅❌✅✅ | steeffant ✅✅✅❌✅  
-• Partidos: Buu 949 | steeffant 1100  
+• Forma: Piljar ❌✅➖✅❌ | Lufy ❌❌➖❌❌  
+• Partidos: Piljar 713 | Lufy 1034  
 • Liga: Champions League B 2x6  
-• Unibet: 1 3.80 · X 6.00 · 2 1.38 (sin margen 23%/14%/63%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.80 (+17%) · Paf España 3.80 (+17%)  
+• Unibet: 1 1.60 · X 5.75 · 2 2.95 (sin margen 55%/15%/30%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.60 (+13%) · Paf España 1.60 (+13%)  
 
-## Mani vs ZORO — 30/11 · 21:43
+## DangerDim77 vs R0ge — 30/11 · 22:22
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **5.75** (Unibet) · prob 19% vs casas 15% · ventaja +8%
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Empate** @ **5.60** (Unibet) · prob 21% vs casas 16% · ventaja +17%
 
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 87.166 partidos)  
-Goles esperados: Mani 2.96 · ZORO 3.22  
-Ganador: Mani 36% · empate 19% · ZORO 45%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap ZORO: −1.5 30% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 87.194 partidos)  
+Goles esperados: DangerDim77 2.66 · R0ge 2.37  
+Ganador: DangerDim77 47% · empate 21% · R0ge 32%  
+Total: más de 5.5 goles 39% · menos 61%  
+Hándicap DangerDim77: −1.5 29% · −2.5 16%  
 🔎 **Claves**  
-• Forma: Mani ✅❌✅✅❌ | ZORO ✅✅✅✅✅  
-• Partidos: Mani 1245 | ZORO 1094  
-• Liga: Serie A  
-• Unibet: 1 2.06 · X 5.75 · 2 2.10 (sin margen 43%/15%/42%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.75 (+8%) · Paf España 5.75 (+8%)  
-
-## Lufy vs Buu — 30/11 · 21:56
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Buu** @ **2.07** (Unibet) · prob 54% vs casas 43% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 87.166 partidos)  
-Goles esperados: Lufy 4.70 · Buu 5.63  
-Ganador: Lufy 33% · empate 14% · Buu 54%  
-Total: más de 10.5 goles 46% · menos 54%  
-Hándicap Buu: −1.5 43% · −2.5 31%  
-🔎 **Claves**  
-• Forma: Lufy ❌❌❌➖❌ | Buu ✅✅❌✅✅  
-• Partidos: Lufy 1033 | Buu 949  
-• Liga: Champions League B 2x6  
-• Unibet: 1 1.93 · X 7.50 · 2 2.07 (sin margen 46%/12%/43%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.07 (+11%) · Paf España 2.07 (+11%)  
+• Forma: DangerDim77 ➖➖❌❌✅ | R0ge ➖➖✅✅✅  
+• Partidos: DangerDim77 728 | R0ge 734  
+• Liga: Portugal Primera  
+• Unibet: 1 1.95 · X 5.60 · 2 2.23 (sin margen 45%/16%/39%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.60 (+17%) · Paf España 5.60 (+17%)  
 
