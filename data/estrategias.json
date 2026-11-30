@@ -1,5 +1,5 @@
 {
- "fecha": "2026-11-30 19:10",
+ "fecha": "2026-11-30 19:41",
  "n": 7880,
  "rentables": [
   {
@@ -474,17 +474,6 @@
    "clv": -0.0427,
    "clv_se": 0.0041,
    "clv_n": 174
-  },
-  {
-   "segmento": "mercado=1X2 · ventaja=5-15%",
-   "n": 1751,
-   "roi": -0.0816,
-   "se": 0.0351,
-   "roi_antigua": -0.0647,
-   "roi_nueva": -0.1064,
-   "clv": -0.0131,
-   "clv_se": 0.0094,
-   "clv_n": 51
   },
   {
    "segmento": "cuota=1.5-2 · ventaja=<0",
