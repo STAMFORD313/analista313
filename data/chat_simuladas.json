@@ -4498,15 +4498,18 @@
     "away": "Seattle Seahawks",
     "txt": "Gana San Francisco 49ers",
     "odds": 2.0,
-    "p": 0.5443199999999999
+    "p": 0.5443199999999999,
+    "ok": true,
+    "por": "ganó San Francisco 49ers 20-17",
+    "clv": -0.005
    }
   ],
   "odds": 5.14,
   "p": 0.23182772357976653,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "ganada",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261128054658150755",
