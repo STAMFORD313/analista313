@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 30/11/2026 17:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/11/2026 17:32 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Lecce vs Atalanta — 30/11 · 18:30
 

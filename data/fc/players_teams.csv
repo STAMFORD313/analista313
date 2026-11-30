@@ -86988,16 +86988,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2407586,263654,Man City,Juventus,,
 2407587,263654,B Dortmund,Man City,,
 2407588,263654,Sporting CP,Arsenal,,
-2406388,263631,Man City,Liverpool,0,2
-2406389,263631,Chelsea,Arsenal,2,1
-2406390,263631,Arsenal,Man City,1,0
-2406391,263631,Liverpool,Tottenham,0,0
-2406392,263631,Tottenham,Arsenal,0,1
-2406393,263631,Man City,Chelsea,2,3
-2406394,263631,Chelsea,Tottenham,0,0
-2406395,263631,Arsenal,Liverpool,2,0
-2406396,263631,Liverpool,Chelsea,0,0
-2406397,263631,Tottenham,Man City,1,0
+2406388,263631,Man City,Liverpool,0.0,2.0
+2406389,263631,Chelsea,Arsenal,2.0,1.0
+2406390,263631,Arsenal,Man City,1.0,0.0
+2406391,263631,Liverpool,Tottenham,0.0,0.0
+2406392,263631,Tottenham,Arsenal,0.0,1.0
+2406393,263631,Man City,Chelsea,2.0,3.0
+2406394,263631,Chelsea,Tottenham,0.0,0.0
+2406395,263631,Arsenal,Liverpool,2.0,0.0
+2406396,263631,Liverpool,Chelsea,0.0,0.0
+2406397,263631,Tottenham,Man City,1.0,0.0
 2406398,263631,Liverpool,Man City,,
 2406399,263631,Arsenal,Chelsea,,
 2406400,263631,Man City,Arsenal,,
