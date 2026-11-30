@@ -86330,10 +86330,10 @@ id,tournament_id,club1,club2,ht1,ht2
 2404824,263542,Real Madrid,Bayern Munchen,,
 2407824,263542,Bayern Munchen,Paris,,
 2407825,263542,Real Madrid,Atleti,,
-2405707,263576,Atleti,Real Madrid,1,1
-2405708,263576,Atleti,Barcelona,1,1
-2405709,263576,Real Madrid,Barcelona,2,2
-2405710,263576,Real Madrid,Atleti,4,1
+2405707,263576,Atleti,Real Madrid,1.0,1.0
+2405708,263576,Atleti,Barcelona,1.0,1.0
+2405709,263576,Real Madrid,Barcelona,2.0,2.0
+2405710,263576,Real Madrid,Atleti,4.0,1.0
 2405711,263576,Barcelona,Atleti,,
 2405712,263576,Barcelona,Real Madrid,,
 2405713,263576,Atleti,Real Madrid,,

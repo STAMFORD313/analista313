@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 30/11/2026 03:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Cruz Azul vs Club Leon — 30/11 · 04:00
-
-👀 candidata · 🇲🇽 Liga MX · **Gana Club Leon** @ **3.80** (mejor del mercado) · prob 25% vs casas 25% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.90 - 0.99)  
-1 63% · X 22% · 2 16%  
-1X 84% · X2 37% · 12 78%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 54%  
-Marcadores: 1-1 11% · 2-0 10% · 1-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Cruz Azul ✅✅✅❌✅ | Club Leon ➖❌➖✅❌  
-• H2H: 36 desde 2012: 21V-9E-6D · 2.6 goles/partido · +2.5 en 56%  
-• Bajas: Cruz Azul: 1 fuera, 0 duda (Cristian Jimenez); Club Leon: 0 fuera, 1 duda  
-• Favorito de las casas: Cruz Azul @ 1.84  
+Actualizado 30/11/2026 04:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Goztep vs Trabzonspor — 30/11 · 17:00
 
