@@ -86528,16 +86528,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2407116,263689,Atlanta United,Los Angeles FC,,
 2407117,263689,LA Galaxy,Atlanta United,,
 2407118,263689,Inter Miami CF,Seattle Sounders FC,,
-2406288,263630,Newcastle,Aston Villa,3,1
-2406289,263630,Man Utd,Nottm Forest,4,4
-2406290,263630,Nottm Forest,Newcastle,3,4
-2406291,263630,Aston Villa,Brighton,2,2
-2406292,263630,Brighton,Nottm Forest,0,4
-2406293,263630,Newcastle,Man Utd,1,2
-2406294,263630,Man Utd,Brighton,1,4
-2406295,263630,Nottm Forest,Aston Villa,3,1
-2406296,263630,Aston Villa,Man Utd,3,1
-2406297,263630,Brighton,Newcastle,2,2
+2406288,263630,Newcastle,Aston Villa,3.0,1.0
+2406289,263630,Man Utd,Nottm Forest,4.0,4.0
+2406290,263630,Nottm Forest,Newcastle,3.0,4.0
+2406291,263630,Aston Villa,Brighton,2.0,2.0
+2406292,263630,Brighton,Nottm Forest,0.0,4.0
+2406293,263630,Newcastle,Man Utd,1.0,2.0
+2406294,263630,Man Utd,Brighton,1.0,4.0
+2406295,263630,Nottm Forest,Aston Villa,3.0,1.0
+2406296,263630,Aston Villa,Man Utd,3.0,1.0
+2406297,263630,Brighton,Newcastle,2.0,2.0
 2406298,263630,Aston Villa,Newcastle,,
 2406299,263630,Nottm Forest,Man Utd,,
 2406300,263630,Newcastle,Nottm Forest,,
