@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 30/11/2026 11:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/11/2026 12:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Tampa Bay Buccaneers vs Carolina Panthers — 01/12 · 02:15
 

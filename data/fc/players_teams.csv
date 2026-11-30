@@ -86708,14 +86708,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2407076,263679,Brazil,Spain,,
 2407077,263679,Argentina,Brazil,,
 2407078,263679,England,France,,
-2406328,263634,Fenerbahce,Porto,2,2
-2406329,263634,Salzburg,Aston Villa,0,1
-2406330,263634,Aston Villa,Fenerbahce,2,5
-2406331,263634,Porto,Roma,3,2
-2406332,263634,Roma,Aston Villa,1,5
-2406333,263634,Fenerbahce,Salzburg,3,4
-2406334,263634,Salzburg,Roma,1,1
-2406335,263634,Aston Villa,Porto,0,0
+2406328,263634,Fenerbahce,Porto,2.0,2.0
+2406329,263634,Salzburg,Aston Villa,0.0,1.0
+2406330,263634,Aston Villa,Fenerbahce,2.0,5.0
+2406331,263634,Porto,Roma,3.0,2.0
+2406332,263634,Roma,Aston Villa,1.0,5.0
+2406333,263634,Fenerbahce,Salzburg,3.0,4.0
+2406334,263634,Salzburg,Roma,1.0,1.0
+2406335,263634,Aston Villa,Porto,0.0,0.0
 2406336,263634,Porto,Salzburg,,
 2406337,263634,Roma,Fenerbahce,,
 2406338,263634,Porto,Fenerbahce,,
@@ -86728,12 +86728,12 @@ id,tournament_id,club1,club2,ht1,ht2
 2406345,263634,Porto,Aston Villa,,
 2406346,263634,Salzburg,Porto,,
 2406347,263634,Fenerbahce,Roma,,
-2406846,263660,B Dortmund,Bayern Munchen,3,1
-2406847,263660,Stuttgart,Frankfurt,0,2
-2406848,263660,Frankfurt,B Dortmund,2,3
-2406849,263660,Bayern Munchen,Leipzig,0,0
-2406850,263660,Leipzig,Frankfurt,1,0
-2406851,263660,B Dortmund,Stuttgart,0,1
+2406846,263660,B Dortmund,Bayern Munchen,3.0,1.0
+2406847,263660,Stuttgart,Frankfurt,0.0,2.0
+2406848,263660,Frankfurt,B Dortmund,2.0,3.0
+2406849,263660,Bayern Munchen,Leipzig,0.0,0.0
+2406850,263660,Leipzig,Frankfurt,1.0,0.0
+2406851,263660,B Dortmund,Stuttgart,0.0,1.0
 2406852,263660,Stuttgart,Leipzig,,
 2406853,263660,Frankfurt,Bayern Munchen,,
 2406854,263660,Bayern Munchen,Stuttgart,,
@@ -86748,12 +86748,12 @@ id,tournament_id,club1,club2,ht1,ht2
 2406863,263660,Bayern Munchen,Frankfurt,,
 2406864,263660,Stuttgart,Bayern Munchen,,
 2406865,263660,B Dortmund,Leipzig,,
-2407139,263683,Chengdu Rongcheng,Shanghai Shenhua,0,5
-2407140,263683,Shandong Taishan,Shanghai Port,1,1
-2407141,263683,Shanghai Port,Chengdu Rongcheng,2,2
-2407142,263683,Shanghai Shenhua,Beijing Guoan,3,2
-2407143,263683,Beijing Guoan,Shanghai Port,2,1
-2407144,263683,Chengdu Rongcheng,Shandong Taishan,2,1
+2407139,263683,Chengdu Rongcheng,Shanghai Shenhua,0.0,5.0
+2407140,263683,Shandong Taishan,Shanghai Port,1.0,1.0
+2407141,263683,Shanghai Port,Chengdu Rongcheng,2.0,2.0
+2407142,263683,Shanghai Shenhua,Beijing Guoan,3.0,2.0
+2407143,263683,Beijing Guoan,Shanghai Port,2.0,1.0
+2407144,263683,Chengdu Rongcheng,Shandong Taishan,2.0,1.0
 2407145,263683,Shandong Taishan,Beijing Guoan,,
 2407146,263683,Shanghai Port,Shanghai Shenhua,,
 2407147,263683,Shanghai Shenhua,Shandong Taishan,,
