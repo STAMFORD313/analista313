@@ -7532,93 +7532,97 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1641374554,2026-11-29 21:00:00+00:00,ITF Men Santa Cruz - Final,Murkel Dellien,Ignacio Monzon,moneyline,,1.2532,4.0,,,,2026-11-29 20:51:03.659129+00:00
 1641374554,2026-11-29 21:00:00+00:00,ITF Men Santa Cruz - Final,Murkel Dellien,Ignacio Monzon,spread,-1.5,1.7353,2.12,,,,2026-11-29 20:51:03.659129+00:00
 1641374554,2026-11-29 21:00:00+00:00,ITF Men Santa Cruz - Final,Murkel Dellien,Ignacio Monzon,total,2.5,,,,2.88,1.4274,2026-11-29 20:51:03.659129+00:00
-1641396040,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Matteo Sciahbasi,Vardan Manukyan,moneyline,,1.2857,3.58,,,,2026-11-30 03:52:40.332891+00:00
-1641396040,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Matteo Sciahbasi,Vardan Manukyan,spread,-1.5,1.7407,2.08,,,,2026-11-30 03:52:40.332891+00:00
-1641396040,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Matteo Sciahbasi,Vardan Manukyan,total,2.5,,,,3.0,1.3831,2026-11-30 03:52:40.332891+00:00
-1641396066,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Niklas Guttau,Oliver Okonkwo,moneyline,,2.14,1.6944,,,,2026-11-30 03:52:40.332891+00:00
-1641396066,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Niklas Guttau,Oliver Okonkwo,spread,1.5,1.5435,2.45,,,,2026-11-30 03:52:40.332891+00:00
-1641396066,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Niklas Guttau,Oliver Okonkwo,total,2.5,,,,2.72,1.4525,2026-11-30 03:52:40.332891+00:00
-1641379452,2026-11-30 11:00:00+00:00,WTA 125k Angers - R1,Sarah Iliev,Jenny Lim,moneyline,,2.42,1.578,,,,2026-11-30 03:52:40.332891+00:00
-1641379452,2026-11-30 11:00:00+00:00,WTA 125k Angers - R1,Sarah Iliev,Jenny Lim,spread,1.5,1.6135,2.34,,,,2026-11-30 03:52:40.332891+00:00
-1641379452,2026-11-30 11:00:00+00:00,WTA 125k Angers - R1,Sarah Iliev,Jenny Lim,total,2.5,,,,2.55,1.5263,2026-11-30 03:52:40.332891+00:00
-1641388603,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Luca Castagnola,Ioannis Kountourakis,moneyline,,1.3891,2.97,,,,2026-11-30 03:52:40.332891+00:00
-1641388603,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Luca Castagnola,Ioannis Kountourakis,spread,-1.5,1.9615,1.8264,,,,2026-11-30 03:52:40.332891+00:00
-1641388603,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Luca Castagnola,Ioannis Kountourakis,total,2.5,,,,2.78,1.4348,2026-11-30 03:52:40.332891+00:00
-1641376914,2026-11-30 11:00:00+00:00,ATP Challenger Hersonissos - R1,Georgii Kravchenko,Ryan Peniston,moneyline,,1.7143,2.15,,,,2026-11-30 03:52:40.332891+00:00
-1641376914,2026-11-30 11:00:00+00:00,ATP Challenger Hersonissos - R1,Georgii Kravchenko,Ryan Peniston,spread,-1.5,2.69,1.4785,,,,2026-11-30 03:52:40.332891+00:00
-1641376914,2026-11-30 11:00:00+00:00,ATP Challenger Hersonissos - R1,Georgii Kravchenko,Ryan Peniston,total,2.5,,,,2.42,1.5747,2026-11-30 03:52:40.332891+00:00
-1641374598,2026-11-30 13:00:00+00:00,ATP Challenger Hersonissos - R1,Sergey Fomin,Radu Mihai Papoe,moneyline,,2.86,1.4329,,,,2026-11-30 03:52:40.332891+00:00
-1641374598,2026-11-30 13:00:00+00:00,ATP Challenger Hersonissos - R1,Sergey Fomin,Radu Mihai Papoe,spread,1.5,1.7812,2.06,,,,2026-11-30 03:52:40.332891+00:00
-1641374598,2026-11-30 13:00:00+00:00,ATP Challenger Hersonissos - R1,Sergey Fomin,Radu Mihai Papoe,total,2.5,,,,2.69,1.4785,2026-11-30 03:52:40.332891+00:00
-1641388616,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Lorenzo Rottoli,Vladislav Melnic,moneyline,,1.4016,2.91,,,,2026-11-30 03:52:40.332891+00:00
-1641388616,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Lorenzo Rottoli,Vladislav Melnic,spread,-1.5,1.9346,1.8547,,,,2026-11-30 03:52:40.332891+00:00
-1641388616,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Lorenzo Rottoli,Vladislav Melnic,total,2.5,,,,2.83,1.4219,2026-11-30 03:52:40.332891+00:00
-1641404092,2026-11-30 12:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Mario Gonzalez Fernandez,Luka Talan Lopatic,moneyline,,1.7752,2.03,,,,2026-11-30 03:52:40.332891+00:00
-1641404092,2026-11-30 12:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Mario Gonzalez Fernandez,Luka Talan Lopatic,spread,-1.5,2.65,1.4717,,,,2026-11-30 03:52:40.332891+00:00
-1641404092,2026-11-30 12:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Mario Gonzalez Fernandez,Luka Talan Lopatic,total,2.5,,,,2.52,1.5181,2026-11-30 03:52:40.332891+00:00
-1641404028,2026-11-30 10:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Cem Ilkel,Viktor Frydrych,moneyline,,1.2653,3.75,,,,2026-11-30 03:52:40.332891+00:00
-1641404028,2026-11-30 10:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Cem Ilkel,Viktor Frydrych,spread,-1.5,1.6803,2.17,,,,2026-11-30 03:52:40.332891+00:00
-1641404028,2026-11-30 10:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Cem Ilkel,Viktor Frydrych,total,2.5,,,,3.12,1.3571,2026-11-30 03:52:40.332891+00:00
-1641396116,2026-11-30 09:00:00+00:00,ATP Challenger Trnava - Qualifiers,Martin Borisiouk,Michael Vrbensky,moneyline,,1.9009,1.8772,,,,2026-11-30 03:52:40.332891+00:00
-1641396116,2026-11-30 09:00:00+00:00,ATP Challenger Trnava - Qualifiers,Martin Borisiouk,Michael Vrbensky,spread,-1.5,3.02,1.3774,,,,2026-11-30 03:52:40.332891+00:00
-1641396116,2026-11-30 09:00:00+00:00,ATP Challenger Trnava - Qualifiers,Martin Borisiouk,Michael Vrbensky,total,2.5,,,,2.35,1.5848,2026-11-30 03:52:40.332891+00:00
-1641395966,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Leo Raquillet,Bruno Pujol Navarro,moneyline,,1.1789,4.8,,,,2026-11-30 03:52:40.332891+00:00
-1641395966,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Leo Raquillet,Bruno Pujol Navarro,spread,-1.5,1.5181,2.51,,,,2026-11-30 03:52:40.332891+00:00
-1641395966,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Leo Raquillet,Bruno Pujol Navarro,total,2.5,,,,3.37,1.3155,2026-11-30 03:52:40.332891+00:00
-1641379470,2026-11-30 11:00:00+00:00,ATP Challenger Hersonissos - R1,Oleksii Krutykh,Federico Arnaboldi,moneyline,,1.198,4.7,,,,2026-11-30 03:52:40.332891+00:00
-1641379470,2026-11-30 11:00:00+00:00,ATP Challenger Hersonissos - R1,Oleksii Krutykh,Federico Arnaboldi,spread,-1.5,1.6135,2.34,,,,2026-11-30 03:52:40.332891+00:00
-1641379470,2026-11-30 11:00:00+00:00,ATP Challenger Hersonissos - R1,Oleksii Krutykh,Federico Arnaboldi,total,2.5,,,,3.06,1.3861,2026-11-30 03:52:40.332891+00:00
-1641395938,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Miles Jones,Matteo Fondriest,moneyline,,1.0704,7.83,,,,2026-11-30 03:52:40.332891+00:00
-1641395938,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Miles Jones,Matteo Fondriest,spread,-1.5,1.2915,3.53,,,,2026-11-30 03:52:40.332891+00:00
-1641395938,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Miles Jones,Matteo Fondriest,total,2.5,,,,4.33,1.2105,2026-11-30 03:52:40.332891+00:00
-1641388393,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Rares Teodor Pieleanu,Joshua Charlton,moneyline,,1.8929,1.8929,,,,2026-11-30 03:52:40.332891+00:00
-1641388393,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Rares Teodor Pieleanu,Joshua Charlton,spread,-1.5,2.82,1.4237,,,,2026-11-30 03:52:40.332891+00:00
-1641388393,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Rares Teodor Pieleanu,Joshua Charlton,total,2.5,,,,2.64,1.4762,2026-11-30 03:52:40.332891+00:00
-1641392666,2026-11-30 09:00:00+00:00,ATP Challenger Trnava - Qualifiers,Gavin Young,Brian Bozemoj,moneyline,,1.1495,5.26,,,,2026-11-30 03:52:40.332891+00:00
-1641392666,2026-11-30 09:00:00+00:00,ATP Challenger Trnava - Qualifiers,Gavin Young,Brian Bozemoj,spread,-1.5,1.4785,2.63,,,,2026-11-30 03:52:40.332891+00:00
-1641392666,2026-11-30 09:00:00+00:00,ATP Challenger Trnava - Qualifiers,Gavin Young,Brian Bozemoj,total,2.5,,,,3.44,1.3049,2026-11-30 03:52:40.332891+00:00
-1641408468,2026-11-30 12:00:00+00:00,ATP Challenger Trnava - Qualifiers,John Sperle,Stepan Baum,moneyline,,2.12,1.7092,,,,2026-11-30 03:52:40.332891+00:00
-1641408468,2026-11-30 12:00:00+00:00,ATP Challenger Trnava - Qualifiers,John Sperle,Stepan Baum,spread,1.5,1.4902,2.59,,,,2026-11-30 03:52:40.332891+00:00
-1641408468,2026-11-30 12:00:00+00:00,ATP Challenger Trnava - Qualifiers,John Sperle,Stepan Baum,total,2.5,,,,2.51,1.5208,2026-11-30 03:52:40.332891+00:00
-1641396041,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Imanol Lopez Morillo,Jacopo Bilardo,moneyline,,1.4098,2.88,,,,2026-11-30 03:52:40.332891+00:00
-1641396041,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Imanol Lopez Morillo,Jacopo Bilardo,spread,-1.5,2.05,1.7576,,,,2026-11-30 03:52:40.332891+00:00
-1641396041,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Imanol Lopez Morillo,Jacopo Bilardo,total,2.5,,,,2.63,1.4785,2026-11-30 03:52:40.332891+00:00
-1641374573,2026-11-30 09:00:00+00:00,WTA 125k Angers - R1,Elena Pridankina,Valentina Ryser,moneyline,,1.4032,2.99,,,,2026-11-30 03:52:40.332891+00:00
-1641374573,2026-11-30 09:00:00+00:00,WTA 125k Angers - R1,Elena Pridankina,Valentina Ryser,spread,-1.5,2.0,1.8264,,,,2026-11-30 03:52:40.332891+00:00
-1641374573,2026-11-30 09:00:00+00:00,WTA 125k Angers - R1,Elena Pridankina,Valentina Ryser,total,2.5,,,,2.65,1.4926,2026-11-30 03:52:40.332891+00:00
-1641374572,2026-11-30 14:00:00+00:00,WTA 125k Angers - R1,Anna-Lena Friedsam,Lisa Pigato,moneyline,,1.6757,2.22,,,,2026-11-30 03:52:40.332891+00:00
-1641374572,2026-11-30 14:00:00+00:00,WTA 125k Angers - R1,Anna-Lena Friedsam,Lisa Pigato,spread,-1.5,2.65,1.4902,,,,2026-11-30 03:52:40.332891+00:00
-1641374572,2026-11-30 14:00:00+00:00,WTA 125k Angers - R1,Anna-Lena Friedsam,Lisa Pigato,total,2.5,,,,2.32,1.6211,2026-11-30 03:52:40.332891+00:00
-1641403915,2026-11-30 11:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Samir Hamza Reguig,Egor Agafonov,moneyline,,2.15,1.6944,,,,2026-11-30 03:52:40.332891+00:00
-1641403915,2026-11-30 11:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Samir Hamza Reguig,Egor Agafonov,spread,1.5,1.5155,2.52,,,,2026-11-30 03:52:40.332891+00:00
-1641403915,2026-11-30 11:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Samir Hamza Reguig,Egor Agafonov,total,2.5,,,,2.55,1.5076,2026-11-30 03:52:40.332891+00:00
-1641404027,2026-11-30 09:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Joshua Sheehy,Ben Jones,moneyline,,1.6494,2.22,,,,2026-11-30 03:52:40.332891+00:00
-1641404027,2026-11-30 09:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Joshua Sheehy,Ben Jones,spread,-1.5,2.56,1.5025,,,,2026-11-30 03:52:40.332891+00:00
-1641404027,2026-11-30 09:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Joshua Sheehy,Ben Jones,total,2.5,,,,2.38,1.5682,2026-11-30 03:52:40.332891+00:00
-1641374574,2026-11-30 12:00:00+00:00,WTA 125k Angers - R1,Darya Astakhova,Shuai Zhang,moneyline,,4.04,1.2494,,,,2026-11-30 03:52:40.332891+00:00
-1641374574,2026-11-30 12:00:00+00:00,WTA 125k Angers - R1,Darya Astakhova,Shuai Zhang,spread,1.5,2.19,1.6944,,,,2026-11-30 03:52:40.332891+00:00
-1641374574,2026-11-30 12:00:00+00:00,WTA 125k Angers - R1,Darya Astakhova,Shuai Zhang,total,2.5,,,,3.05,1.3891,2026-11-30 03:52:40.332891+00:00
-1641376915,2026-11-30 13:00:00+00:00,ATP Challenger Hersonissos - R1,Juan Cruz Martin Manzano,Mees Rottgering,moneyline,,3.71,1.2849,,,,2026-11-30 03:52:40.332891+00:00
-1641376915,2026-11-30 13:00:00+00:00,ATP Challenger Hersonissos - R1,Juan Cruz Martin Manzano,Mees Rottgering,spread,1.5,2.07,1.7692,,,,2026-11-30 03:52:40.332891+00:00
-1641376915,2026-11-30 13:00:00+00:00,ATP Challenger Hersonissos - R1,Juan Cruz Martin Manzano,Mees Rottgering,total,2.5,,,,2.93,1.4149,2026-11-30 03:52:40.332891+00:00
-1641392710,2026-11-30 09:00:00+00:00,ATP Challenger Trnava - Qualifiers,Josip Simundza,Dominik Recek,moneyline,,1.5525,2.42,,,,2026-11-30 03:52:40.332891+00:00
-1641392710,2026-11-30 09:00:00+00:00,ATP Challenger Trnava - Qualifiers,Josip Simundza,Dominik Recek,spread,-1.5,2.28,1.6211,,,,2026-11-30 03:52:40.332891+00:00
-1641392710,2026-11-30 09:00:00+00:00,ATP Challenger Trnava - Qualifiers,Josip Simundza,Dominik Recek,total,2.5,,,,2.61,1.4854,2026-11-30 03:52:40.332891+00:00
-1641395956,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Maxim Zhukov,Filippo Francesco Garbero,moneyline,,1.2695,3.71,,,,2026-11-30 03:52:40.332891+00:00
-1641395956,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Maxim Zhukov,Filippo Francesco Garbero,spread,-1.5,1.7092,2.12,,,,2026-11-30 03:52:40.332891+00:00
-1641395956,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Maxim Zhukov,Filippo Francesco Garbero,total,2.5,,,,3.02,1.3774,2026-11-30 03:52:40.332891+00:00
-1641388208,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Jannik Maute,Wojciech Marek,moneyline,,1.8929,1.8929,,,,2026-11-30 03:52:40.332891+00:00
-1641388208,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Jannik Maute,Wojciech Marek,spread,-1.5,2.85,1.4149,,,,2026-11-30 03:52:40.332891+00:00
-1641388208,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Jannik Maute,Wojciech Marek,total,2.5,,,,2.54,1.5102,2026-11-30 03:52:40.332891+00:00
-1641403882,2026-11-30 11:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Kacper Szymkowiak,Christopher Papa,moneyline,,1.2033,4.43,,,,2026-11-30 03:52:40.332891+00:00
-1641403882,2026-11-30 11:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Kacper Szymkowiak,Christopher Papa,spread,-1.5,1.565,2.4,,,,2026-11-30 03:52:40.332891+00:00
-1641403882,2026-11-30 11:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Kacper Szymkowiak,Christopher Papa,total,2.5,,,,3.28,1.33,2026-11-30 03:52:40.332891+00:00
-1641403951,2026-11-30 12:00:00+00:00,ATP Challenger Trnava - Qualifiers,Alexandr Tiutchenko,Michael Savano,moneyline,,3.41,1.3086,,,,2026-11-30 03:52:40.332891+00:00
-1641403951,2026-11-30 12:00:00+00:00,ATP Challenger Trnava - Qualifiers,Alexandr Tiutchenko,Michael Savano,spread,1.5,2.14,1.6993,,,,2026-11-30 03:52:40.332891+00:00
-1641403951,2026-11-30 12:00:00+00:00,ATP Challenger Trnava - Qualifiers,Alexandr Tiutchenko,Michael Savano,total,2.5,,,,3.29,1.3279,2026-11-30 03:52:40.332891+00:00
-1641395992,2026-11-30 10:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Benjamin Pietri,Tomas Curras Abasolo,moneyline,,1.3021,3.46,,,,2026-11-30 03:52:40.332891+00:00
-1641395992,2026-11-30 10:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Benjamin Pietri,Tomas Curras Abasolo,spread,-1.5,1.7042,2.13,,,,2026-11-30 03:52:40.332891+00:00
-1641395992,2026-11-30 10:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Benjamin Pietri,Tomas Curras Abasolo,total,2.5,,,,3.22,1.339,2026-11-30 03:52:40.332891+00:00
-1641404060,2026-11-30 11:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Anton Chekhov,Marwan Ehab,moneyline,,1.5076,2.54,,,,2026-11-30 03:52:40.332891+00:00
-1641404060,2026-11-30 11:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Anton Chekhov,Marwan Ehab,spread,-1.5,2.16,1.6897,,,,2026-11-30 03:52:40.332891+00:00
-1641404060,2026-11-30 11:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Anton Chekhov,Marwan Ehab,total,2.5,,,,2.78,1.4348,2026-11-30 03:52:40.332891+00:00
+1641396040,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Matteo Sciahbasi,Vardan Manukyan,moneyline,,1.2857,3.58,,,,2026-11-30 04:23:22.947192+00:00
+1641396040,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Matteo Sciahbasi,Vardan Manukyan,spread,-1.5,1.7407,2.08,,,,2026-11-30 04:23:22.947192+00:00
+1641396040,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Matteo Sciahbasi,Vardan Manukyan,total,2.5,,,,3.0,1.3831,2026-11-30 04:23:22.947192+00:00
+1641396066,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Niklas Guttau,Oliver Okonkwo,moneyline,,2.14,1.6944,,,,2026-11-30 04:23:22.947192+00:00
+1641396066,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Niklas Guttau,Oliver Okonkwo,spread,1.5,1.5435,2.45,,,,2026-11-30 04:23:22.947192+00:00
+1641396066,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Niklas Guttau,Oliver Okonkwo,total,2.5,,,,2.72,1.4525,2026-11-30 04:23:22.947192+00:00
+1641379452,2026-11-30 11:00:00+00:00,WTA 125k Angers - R1,Sarah Iliev,Jenny Lim,moneyline,,2.42,1.578,,,,2026-11-30 04:23:22.947192+00:00
+1641379452,2026-11-30 11:00:00+00:00,WTA 125k Angers - R1,Sarah Iliev,Jenny Lim,spread,1.5,1.6135,2.34,,,,2026-11-30 04:23:22.947192+00:00
+1641379452,2026-11-30 11:00:00+00:00,WTA 125k Angers - R1,Sarah Iliev,Jenny Lim,total,2.5,,,,2.55,1.5263,2026-11-30 04:23:22.947192+00:00
+1641388603,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Luca Castagnola,Ioannis Kountourakis,moneyline,,1.3891,2.97,,,,2026-11-30 04:23:22.947192+00:00
+1641388603,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Luca Castagnola,Ioannis Kountourakis,spread,-1.5,1.9615,1.8264,,,,2026-11-30 04:23:22.947192+00:00
+1641388603,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Luca Castagnola,Ioannis Kountourakis,total,2.5,,,,2.78,1.4348,2026-11-30 04:23:22.947192+00:00
+1641376914,2026-11-30 11:00:00+00:00,ATP Challenger Hersonissos - R1,Georgii Kravchenko,Ryan Peniston,moneyline,,1.7143,2.15,,,,2026-11-30 04:23:22.947192+00:00
+1641376914,2026-11-30 11:00:00+00:00,ATP Challenger Hersonissos - R1,Georgii Kravchenko,Ryan Peniston,spread,-1.5,2.69,1.4785,,,,2026-11-30 04:23:22.947192+00:00
+1641376914,2026-11-30 11:00:00+00:00,ATP Challenger Hersonissos - R1,Georgii Kravchenko,Ryan Peniston,total,2.5,,,,2.42,1.5747,2026-11-30 04:23:22.947192+00:00
+1641374598,2026-11-30 13:00:00+00:00,ATP Challenger Hersonissos - R1,Sergey Fomin,Radu Mihai Papoe,moneyline,,2.86,1.4329,,,,2026-11-30 04:23:22.947192+00:00
+1641374598,2026-11-30 13:00:00+00:00,ATP Challenger Hersonissos - R1,Sergey Fomin,Radu Mihai Papoe,spread,1.5,1.7812,2.06,,,,2026-11-30 04:23:22.947192+00:00
+1641374598,2026-11-30 13:00:00+00:00,ATP Challenger Hersonissos - R1,Sergey Fomin,Radu Mihai Papoe,total,2.5,,,,2.69,1.4785,2026-11-30 04:23:22.947192+00:00
+1641388616,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Lorenzo Rottoli,Vladislav Melnic,moneyline,,1.4016,2.91,,,,2026-11-30 04:23:22.947192+00:00
+1641388616,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Lorenzo Rottoli,Vladislav Melnic,spread,-1.5,1.9346,1.8547,,,,2026-11-30 04:23:22.947192+00:00
+1641388616,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Lorenzo Rottoli,Vladislav Melnic,total,2.5,,,,2.83,1.4219,2026-11-30 04:23:22.947192+00:00
+1641404092,2026-11-30 12:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Mario Gonzalez Fernandez,Luka Talan Lopatic,moneyline,,1.7752,2.03,,,,2026-11-30 04:23:22.947192+00:00
+1641404092,2026-11-30 12:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Mario Gonzalez Fernandez,Luka Talan Lopatic,spread,-1.5,2.65,1.4717,,,,2026-11-30 04:23:22.947192+00:00
+1641404092,2026-11-30 12:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Mario Gonzalez Fernandez,Luka Talan Lopatic,total,2.5,,,,2.52,1.5181,2026-11-30 04:23:22.947192+00:00
+1641404028,2026-11-30 10:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Cem Ilkel,Viktor Frydrych,moneyline,,1.2653,3.75,,,,2026-11-30 04:23:22.947192+00:00
+1641404028,2026-11-30 10:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Cem Ilkel,Viktor Frydrych,spread,-1.5,1.6803,2.17,,,,2026-11-30 04:23:22.947192+00:00
+1641404028,2026-11-30 10:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Cem Ilkel,Viktor Frydrych,total,2.5,,,,3.12,1.3571,2026-11-30 04:23:22.947192+00:00
+1641396116,2026-11-30 09:00:00+00:00,ATP Challenger Trnava - Qualifiers,Martin Borisiouk,Michael Vrbensky,moneyline,,1.9009,1.8772,,,,2026-11-30 04:23:22.947192+00:00
+1641396116,2026-11-30 09:00:00+00:00,ATP Challenger Trnava - Qualifiers,Martin Borisiouk,Michael Vrbensky,spread,-1.5,3.02,1.3774,,,,2026-11-30 04:23:22.947192+00:00
+1641396116,2026-11-30 09:00:00+00:00,ATP Challenger Trnava - Qualifiers,Martin Borisiouk,Michael Vrbensky,total,2.5,,,,2.35,1.5848,2026-11-30 04:23:22.947192+00:00
+1641409759,2026-11-30 15:00:00+00:00,ATP Challenger Temuco - Qualifiers,Axel Nefve,Matias Olivero Vidal,moneyline,,1.0083,23.82,,,,2026-11-30 04:23:22.947192+00:00
+1641395966,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Leo Raquillet,Bruno Pujol Navarro,moneyline,,1.1789,4.8,,,,2026-11-30 04:23:22.947192+00:00
+1641395966,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Leo Raquillet,Bruno Pujol Navarro,spread,-1.5,1.5181,2.51,,,,2026-11-30 04:23:22.947192+00:00
+1641395966,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Leo Raquillet,Bruno Pujol Navarro,total,2.5,,,,3.37,1.3155,2026-11-30 04:23:22.947192+00:00
+1641379470,2026-11-30 11:00:00+00:00,ATP Challenger Hersonissos - R1,Oleksii Krutykh,Federico Arnaboldi,moneyline,,1.198,4.7,,,,2026-11-30 04:23:22.947192+00:00
+1641379470,2026-11-30 11:00:00+00:00,ATP Challenger Hersonissos - R1,Oleksii Krutykh,Federico Arnaboldi,spread,-1.5,1.6135,2.34,,,,2026-11-30 04:23:22.947192+00:00
+1641379470,2026-11-30 11:00:00+00:00,ATP Challenger Hersonissos - R1,Oleksii Krutykh,Federico Arnaboldi,total,2.5,,,,3.06,1.3861,2026-11-30 04:23:22.947192+00:00
+1641395938,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Miles Jones,Matteo Fondriest,moneyline,,1.0704,7.83,,,,2026-11-30 04:23:22.947192+00:00
+1641395938,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Miles Jones,Matteo Fondriest,spread,-1.5,1.2915,3.53,,,,2026-11-30 04:23:22.947192+00:00
+1641395938,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Miles Jones,Matteo Fondriest,total,2.5,,,,4.33,1.2105,2026-11-30 04:23:22.947192+00:00
+1641408468,2026-11-30 12:00:00+00:00,ATP Challenger Trnava - Qualifiers,John Sperle,Stepan Baum,moneyline,,2.12,1.7092,,,,2026-11-30 04:23:22.947192+00:00
+1641408468,2026-11-30 12:00:00+00:00,ATP Challenger Trnava - Qualifiers,John Sperle,Stepan Baum,spread,1.5,1.4902,2.59,,,,2026-11-30 04:23:22.947192+00:00
+1641408468,2026-11-30 12:00:00+00:00,ATP Challenger Trnava - Qualifiers,John Sperle,Stepan Baum,total,2.5,,,,2.51,1.5208,2026-11-30 04:23:22.947192+00:00
+1641392666,2026-11-30 09:00:00+00:00,ATP Challenger Trnava - Qualifiers,Gavin Young,Brian Bozemoj,moneyline,,1.1495,5.26,,,,2026-11-30 04:23:22.947192+00:00
+1641392666,2026-11-30 09:00:00+00:00,ATP Challenger Trnava - Qualifiers,Gavin Young,Brian Bozemoj,spread,-1.5,1.4785,2.63,,,,2026-11-30 04:23:22.947192+00:00
+1641392666,2026-11-30 09:00:00+00:00,ATP Challenger Trnava - Qualifiers,Gavin Young,Brian Bozemoj,total,2.5,,,,3.44,1.3049,2026-11-30 04:23:22.947192+00:00
+1641388393,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Rares Teodor Pieleanu,Joshua Charlton,moneyline,,1.8929,1.8929,,,,2026-11-30 04:23:22.947192+00:00
+1641388393,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Rares Teodor Pieleanu,Joshua Charlton,spread,-1.5,2.82,1.4237,,,,2026-11-30 04:23:22.947192+00:00
+1641388393,2026-11-30 08:00:00+00:00,ATP Challenger Chisinau - Qualifiers,Rares Teodor Pieleanu,Joshua Charlton,total,2.5,,,,2.64,1.4762,2026-11-30 04:23:22.947192+00:00
+1641396041,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Imanol Lopez Morillo,Jacopo Bilardo,moneyline,,1.4098,2.88,,,,2026-11-30 04:23:22.947192+00:00
+1641396041,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Imanol Lopez Morillo,Jacopo Bilardo,spread,-1.5,2.05,1.7576,,,,2026-11-30 04:23:22.947192+00:00
+1641396041,2026-11-30 08:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Imanol Lopez Morillo,Jacopo Bilardo,total,2.5,,,,2.63,1.4785,2026-11-30 04:23:22.947192+00:00
+1641374573,2026-11-30 09:00:00+00:00,WTA 125k Angers - R1,Elena Pridankina,Valentina Ryser,moneyline,,1.4032,2.99,,,,2026-11-30 04:23:22.947192+00:00
+1641374573,2026-11-30 09:00:00+00:00,WTA 125k Angers - R1,Elena Pridankina,Valentina Ryser,spread,-1.5,2.0,1.8264,,,,2026-11-30 04:23:22.947192+00:00
+1641374573,2026-11-30 09:00:00+00:00,WTA 125k Angers - R1,Elena Pridankina,Valentina Ryser,total,2.5,,,,2.65,1.4926,2026-11-30 04:23:22.947192+00:00
+1641374574,2026-11-30 12:00:00+00:00,WTA 125k Angers - R1,Darya Astakhova,Shuai Zhang,moneyline,,4.04,1.2494,,,,2026-11-30 04:23:22.947192+00:00
+1641374574,2026-11-30 12:00:00+00:00,WTA 125k Angers - R1,Darya Astakhova,Shuai Zhang,spread,1.5,2.19,1.6944,,,,2026-11-30 04:23:22.947192+00:00
+1641374574,2026-11-30 12:00:00+00:00,WTA 125k Angers - R1,Darya Astakhova,Shuai Zhang,total,2.5,,,,3.05,1.3891,2026-11-30 04:23:22.947192+00:00
+1641374572,2026-11-30 14:00:00+00:00,WTA 125k Angers - R1,Anna-Lena Friedsam,Lisa Pigato,moneyline,,1.6757,2.22,,,,2026-11-30 04:23:22.947192+00:00
+1641374572,2026-11-30 14:00:00+00:00,WTA 125k Angers - R1,Anna-Lena Friedsam,Lisa Pigato,spread,-1.5,2.65,1.4902,,,,2026-11-30 04:23:22.947192+00:00
+1641374572,2026-11-30 14:00:00+00:00,WTA 125k Angers - R1,Anna-Lena Friedsam,Lisa Pigato,total,2.5,,,,2.32,1.6211,2026-11-30 04:23:22.947192+00:00
+1641403915,2026-11-30 11:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Samir Hamza Reguig,Egor Agafonov,moneyline,,2.15,1.6944,,,,2026-11-30 04:23:22.947192+00:00
+1641403915,2026-11-30 11:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Samir Hamza Reguig,Egor Agafonov,spread,1.5,1.5155,2.52,,,,2026-11-30 04:23:22.947192+00:00
+1641403915,2026-11-30 11:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Samir Hamza Reguig,Egor Agafonov,total,2.5,,,,2.55,1.5076,2026-11-30 04:23:22.947192+00:00
+1641404027,2026-11-30 09:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Joshua Sheehy,Ben Jones,moneyline,,1.6494,2.22,,,,2026-11-30 04:23:22.947192+00:00
+1641404027,2026-11-30 09:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Joshua Sheehy,Ben Jones,spread,-1.5,2.56,1.5025,,,,2026-11-30 04:23:22.947192+00:00
+1641404027,2026-11-30 09:30:00+00:00,ATP Challenger Chisinau - Qualifiers,Joshua Sheehy,Ben Jones,total,2.5,,,,2.38,1.5682,2026-11-30 04:23:22.947192+00:00
+1641376915,2026-11-30 13:00:00+00:00,ATP Challenger Hersonissos - R1,Juan Cruz Martin Manzano,Mees Rottgering,moneyline,,3.71,1.2849,,,,2026-11-30 04:23:22.947192+00:00
+1641376915,2026-11-30 13:00:00+00:00,ATP Challenger Hersonissos - R1,Juan Cruz Martin Manzano,Mees Rottgering,spread,1.5,2.07,1.7692,,,,2026-11-30 04:23:22.947192+00:00
+1641376915,2026-11-30 13:00:00+00:00,ATP Challenger Hersonissos - R1,Juan Cruz Martin Manzano,Mees Rottgering,total,2.5,,,,2.93,1.4149,2026-11-30 04:23:22.947192+00:00
+1641395956,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Maxim Zhukov,Filippo Francesco Garbero,moneyline,,1.2695,3.71,,,,2026-11-30 04:23:22.947192+00:00
+1641395956,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Maxim Zhukov,Filippo Francesco Garbero,spread,-1.5,1.7092,2.12,,,,2026-11-30 04:23:22.947192+00:00
+1641395956,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Maxim Zhukov,Filippo Francesco Garbero,total,2.5,,,,3.02,1.3774,2026-11-30 04:23:22.947192+00:00
+1641392710,2026-11-30 09:00:00+00:00,ATP Challenger Trnava - Qualifiers,Josip Simundza,Dominik Recek,moneyline,,1.5525,2.42,,,,2026-11-30 04:23:22.947192+00:00
+1641392710,2026-11-30 09:00:00+00:00,ATP Challenger Trnava - Qualifiers,Josip Simundza,Dominik Recek,spread,-1.5,2.28,1.6211,,,,2026-11-30 04:23:22.947192+00:00
+1641392710,2026-11-30 09:00:00+00:00,ATP Challenger Trnava - Qualifiers,Josip Simundza,Dominik Recek,total,2.5,,,,2.61,1.4854,2026-11-30 04:23:22.947192+00:00
+1641388208,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Jannik Maute,Wojciech Marek,moneyline,,1.8929,1.8929,,,,2026-11-30 04:23:22.947192+00:00
+1641388208,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Jannik Maute,Wojciech Marek,spread,-1.5,2.85,1.4149,,,,2026-11-30 04:23:22.947192+00:00
+1641388208,2026-11-30 08:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Jannik Maute,Wojciech Marek,total,2.5,,,,2.54,1.5102,2026-11-30 04:23:22.947192+00:00
+1641403952,2026-11-30 15:00:00+00:00,ATP Challenger Temuco - Qualifiers,Alessio Vasquez Gehrke,Boris Arias,moneyline,,1.2283,4.12,,,,2026-11-30 04:23:22.947192+00:00
+1641403952,2026-11-30 15:00:00+00:00,ATP Challenger Temuco - Qualifiers,Alessio Vasquez Gehrke,Boris Arias,spread,-1.5,1.5952,2.33,,,,2026-11-30 04:23:22.947192+00:00
+1641403952,2026-11-30 15:00:00+00:00,ATP Challenger Temuco - Qualifiers,Alessio Vasquez Gehrke,Boris Arias,total,2.5,,,,3.34,1.3195,2026-11-30 04:23:22.947192+00:00
+1641403882,2026-11-30 11:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Kacper Szymkowiak,Christopher Papa,moneyline,,1.2033,4.43,,,,2026-11-30 04:23:22.947192+00:00
+1641403882,2026-11-30 11:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Kacper Szymkowiak,Christopher Papa,spread,-1.5,1.565,2.4,,,,2026-11-30 04:23:22.947192+00:00
+1641403882,2026-11-30 11:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Kacper Szymkowiak,Christopher Papa,total,2.5,,,,3.28,1.33,2026-11-30 04:23:22.947192+00:00
+1641403951,2026-11-30 12:00:00+00:00,ATP Challenger Trnava - Qualifiers,Alexandr Tiutchenko,Michael Savano,moneyline,,3.41,1.3086,,,,2026-11-30 04:23:22.947192+00:00
+1641403951,2026-11-30 12:00:00+00:00,ATP Challenger Trnava - Qualifiers,Alexandr Tiutchenko,Michael Savano,spread,1.5,2.14,1.6993,,,,2026-11-30 04:23:22.947192+00:00
+1641403951,2026-11-30 12:00:00+00:00,ATP Challenger Trnava - Qualifiers,Alexandr Tiutchenko,Michael Savano,total,2.5,,,,3.29,1.3279,2026-11-30 04:23:22.947192+00:00
+1641395992,2026-11-30 10:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Benjamin Pietri,Tomas Curras Abasolo,moneyline,,1.3021,3.46,,,,2026-11-30 04:23:22.947192+00:00
+1641395992,2026-11-30 10:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Benjamin Pietri,Tomas Curras Abasolo,spread,-1.5,1.7042,2.13,,,,2026-11-30 04:23:22.947192+00:00
+1641395992,2026-11-30 10:00:00+00:00,ATP Challenger Hersonissos - Qualifiers,Benjamin Pietri,Tomas Curras Abasolo,total,2.5,,,,3.22,1.339,2026-11-30 04:23:22.947192+00:00
+1641404060,2026-11-30 11:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Anton Chekhov,Marwan Ehab,moneyline,,1.5076,2.54,,,,2026-11-30 04:23:22.947192+00:00
+1641404060,2026-11-30 11:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Anton Chekhov,Marwan Ehab,spread,-1.5,2.16,1.6897,,,,2026-11-30 04:23:22.947192+00:00
+1641404060,2026-11-30 11:00:00+00:00,ATP Challenger Soma Bay - Qualifiers,Anton Chekhov,Marwan Ehab,total,2.5,,,,2.78,1.4348,2026-11-30 04:23:22.947192+00:00
