@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 30/11/2026 06:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## cl1vlind vs dor1an — 30/11 · 07:00
-
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana cl1vlind** @ **2.32** (Unibet) · prob 57% vs casas 38% · ventaja +32%
-
-- ❌ Valor: ventaja +32% (mín. 16% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 86.381 partidos)  
-Goles esperados: cl1vlind 3.15 · dor1an 2.36  
-Ganador: cl1vlind 57% · empate 19% · dor1an 25%  
-Total: más de 5.5 goles 47% · menos 53%  
-Hándicap cl1vlind: −1.5 37% · −2.5 23%  
-🔎 **Claves**  
-• Forma: cl1vlind ✅✅➖➖❌ | dor1an ❌❌❌➖❌  
-• Partidos: cl1vlind 992 | dor1an 544  
-• Liga: Europa League  
-• Unibet: 1 2.32 · X 2.95 · 2 2.63 (sin margen 37%/29%/33%) · ventaja +32%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.32 (+31%) · Paf España 2.32 (+31%)  
-
-## berg vs Loka — 30/11 · 07:26
-
-👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **9.00** (Unibet) · prob 16% vs casas 10% · ventaja +43%
-
-- ❌ Valor: ventaja +43% (mín. 19% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 86.381 partidos)  
-Goles esperados: berg 2.57 · Loka 3.99  
-Ganador: berg 22% · empate 16% · Loka 62%  
-Total: más de 6.5 goles 48% · menos 52%  
-Hándicap Loka: −1.5 48% · −2.5 33%  
-🔎 **Claves**  
-• Forma: berg ❌✅✅✅✅ | Loka ✅✅❌✅✅  
-• Partidos: berg 1291 | Loka 1576  
-• Liga: MLS  
-• Unibet: 1 3.50 · X 9.00 · 2 1.33 (sin margen 25%/10%/65%) · ventaja +43%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 9.00 (+43%) · Paf España 9.00 (+43%)  
+Actualizado 30/11/2026 07:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## TikitakaMaster vs flamez — 30/11 · 07:30
 
@@ -58,4 +20,61 @@ Hándicap TikitakaMaster: −1.5 47% · −2.5 33%
 • Liga: Premier League 2x6  
 • Unibet: 1 1.93 · X 4.90 · 2 2.38 (sin margen 45%/18%/37%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 1.93 (+21%) · Paf España 1.93 (+21%)  
+
+## Frantsuz vs zoyir — 30/11 · 07:30
+
+👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana zoyir** @ **2.04** (Unibet) · prob 57% vs casas 43% · ventaja +16%
+
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 86.409 partidos)  
+Goles esperados: Frantsuz 3.61 · zoyir 4.34  
+Ganador: Frantsuz 28% · empate 15% · zoyir 57%  
+Total: más de 7.5 goles 54% · menos 46%  
+Hándicap zoyir: −1.5 39% · −2.5 26%  
+🔎 **Claves**  
+• Forma: Frantsuz ✅❌❌✅❌ | zoyir ✅❌✅✅✅  
+• Partidos: Frantsuz 888 | zoyir 799  
+• Liga: Premier League 2x6  
+• Unibet: 1 2.20 · X 5.10 · 2 2.04 (sin margen 40%/17%/43%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.04 (+16%) · Paf España 2.04 (+16%)  
+
+## Bomb1to vs mko1919 — 30/11 · 07:45
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Bomb1to** @ **1.81** (Unibet) · prob 62% vs casas 48% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 86.409 partidos)  
+Goles esperados: Bomb1to 3.86 · mko1919 2.75  
+Ganador: Bomb1to 62% · empate 16% · mko1919 22%  
+Total: más de 6.5 goles 49% · menos 51%  
+Hándicap Bomb1to: −1.5 43% · −2.5 29%  
+🔎 **Claves**  
+• Forma: Bomb1to ❌➖✅✅✅ | mko1919 ❌❌❌❌❌  
+• Partidos: Bomb1to 1577 | mko1919 1507  
+• Liga: World Cup A  
+• Unibet: 1 1.81 · X 3.45 · 2 3.25 (sin margen 48%/25%/27%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.81 (+12%) · Paf España 1.81 (+12%)  
+
+## Taz vs Tesla — 30/11 · 07:54
+
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Taz** @ **3.10** (Unibet) · prob 42% vs casas 28% · ventaja +32%
+
+- ❌ Valor: ventaja +32% (mín. 16% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 86.409 partidos)  
+Goles esperados: Taz 3.77 · Tesla 3.67  
+Ganador: Taz 43% · empate 17% · Tesla 41%  
+Total: más de 7.5 goles 47% · menos 53%  
+Hándicap Taz: −1.5 30% · −2.5 19%  
+🔎 **Claves**  
+• Forma: Taz ➖✅➖➖❌ | Tesla ❌❌❌➖➖  
+• Partidos: Taz 1334 | Tesla 1324  
+• Liga: Bundesliga  
+• Unibet: 1 3.10 · X 4.50 · 2 1.68 (sin margen 28%/19%/52%) · ventaja +32%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.10 (+32%) · Paf España 3.10 (+32%)  
 

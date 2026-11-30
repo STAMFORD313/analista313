@@ -86408,18 +86408,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2404844,263543,Juventus,Sassuolo,,
 2407839,263543,Sassuolo,Napoli,,
 2407840,263543,Juventus,Bologna,,
-2406268,263628,Ghana,Mexico,0,4
-2406269,263628,Denmark,Sweden,2,1
-2406270,263628,Sweden,Ghana,1,4
-2406271,263628,Mexico,USA,4,1
-2406272,263628,USA,Sweden,2,1
-2406273,263628,Ghana,Denmark,4,2
-2406274,263628,Denmark,USA,3,2
-2406275,263628,Sweden,Mexico,0,1
-2406276,263628,Mexico,Denmark,1,3
-2406277,263628,USA,Ghana,0,2
-2406278,263628,Mexico,Ghana,3,1
-2406279,263628,Sweden,Denmark,2,2
+2406268,263628,Ghana,Mexico,0.0,4.0
+2406269,263628,Denmark,Sweden,2.0,1.0
+2406270,263628,Sweden,Ghana,1.0,4.0
+2406271,263628,Mexico,USA,4.0,1.0
+2406272,263628,USA,Sweden,2.0,1.0
+2406273,263628,Ghana,Denmark,4.0,2.0
+2406274,263628,Denmark,USA,3.0,2.0
+2406275,263628,Sweden,Mexico,0.0,1.0
+2406276,263628,Mexico,Denmark,1.0,3.0
+2406277,263628,USA,Ghana,0.0,2.0
+2406278,263628,Mexico,Ghana,3.0,1.0
+2406279,263628,Sweden,Denmark,2.0,2.0
 2406280,263628,Ghana,Sweden,,
 2406281,263628,USA,Mexico,,
 2406282,263628,Sweden,USA,,
@@ -86428,12 +86428,12 @@ id,tournament_id,club1,club2,ht1,ht2
 2406285,263628,Mexico,Sweden,,
 2406286,263628,Denmark,Mexico,,
 2406287,263628,Ghana,USA,,
-2406919,263665,Liverpool,Man City,5,1
-2406920,263665,Tottenham,Arsenal,3,2
-2406921,263665,Arsenal,Liverpool,1,2
-2406922,263665,Man City,Chelsea,2,1
-2406923,263665,Chelsea,Arsenal,1,3
-2406924,263665,Liverpool,Tottenham,3,1
+2406919,263665,Liverpool,Man City,5.0,1.0
+2406920,263665,Tottenham,Arsenal,3.0,2.0
+2406921,263665,Arsenal,Liverpool,1.0,2.0
+2406922,263665,Man City,Chelsea,2.0,1.0
+2406923,263665,Chelsea,Arsenal,1.0,3.0
+2406924,263665,Liverpool,Tottenham,3.0,1.0
 2406925,263665,Tottenham,Chelsea,,
 2406926,263665,Arsenal,Man City,,
 2406927,263665,Man City,Tottenham,,
@@ -86448,3 +86448,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2406936,263665,Man City,Arsenal,,
 2406937,263665,Tottenham,Man City,,
 2406938,263665,Liverpool,Chelsea,,
+2407019,263675,Stuttgart,Leipzig,0,2
+2407020,263675,B Dortmund,Bayern Munchen,0,0
+2407021,263675,Bayern Munchen,Stuttgart,2,0
+2407022,263675,Leipzig,Frankfurt,1,3
+2407023,263675,Frankfurt,Bayern Munchen,2,2
+2407024,263675,Stuttgart,B Dortmund,2,1
+2407025,263675,B Dortmund,Frankfurt,0,1
+2407026,263675,Bayern Munchen,Leipzig,0,3
+2407027,263675,Leipzig,B Dortmund,1,0
+2407028,263675,Frankfurt,Stuttgart,3,2
+2407029,263675,Leipzig,Stuttgart,,
+2407030,263675,Bayern Munchen,B Dortmund,,
+2407031,263675,Stuttgart,Bayern Munchen,,
+2407032,263675,Frankfurt,Leipzig,,
+2407033,263675,Bayern Munchen,Frankfurt,,
+2407034,263675,B Dortmund,Stuttgart,,
+2407035,263675,Frankfurt,B Dortmund,,
+2407036,263675,Leipzig,Bayern Munchen,,
+2407037,263675,B Dortmund,Leipzig,,
+2407038,263675,Stuttgart,Frankfurt,,
