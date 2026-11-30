@@ -4939,7 +4939,9 @@
     "away": "flamez",
     "txt": "Gana zoyir",
     "odds": 2.14,
-    "p": 0.4780864797507788
+    "p": 0.4780864797507788,
+    "ok": true,
+    "por": "ganó zoyir 6-3"
    },
    {
     "code": null,
