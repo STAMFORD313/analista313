@@ -4873,7 +4873,9 @@
     "away": "Galatasaray",
     "txt": "Menos de 6.5 tarjetas",
     "odds": 2.0,
-    "p": 0.5578998056846275
+    "p": 0.5578998056846275,
+    "ok": true,
+    "por": "hubo 5 tarjetas"
    }
   ],
   "odds": 19.31,
