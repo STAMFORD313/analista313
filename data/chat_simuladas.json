@@ -4361,7 +4361,9 @@
     "away": "General Velasquez",
     "txt": "Gana Deportes Colina",
     "odds": 2.1,
-    "p": 0.5812
+    "p": 0.5812,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "src": "espn:nfl",
@@ -4394,9 +4396,9 @@
   "odds": 5.69,
   "p": 0.22850507766598377,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "ganada",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261127110938871983",
