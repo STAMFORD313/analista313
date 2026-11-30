@@ -1249,4 +1249,6 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-11-29,Sociedad vs Sevilla,corta,3,0.2547,0,2,0.6317,3.05,-0.223,0,,Menos de 4.5 córners de Sevilla + Menos de 2.5 tarjetas de Sociedad + Menos de 9.5 tiros a puerta,110
 2026-11-29,Sociedad vs Sevilla,larga,4,0.1584,0,3,0.6248,,,0,,Menos de 4.5 córners de Sevilla + Menos de 2.5 tarjetas de Sociedad + Menos de 9.5 tiros a puerta + Más de 12.5 faltas de Sevilla,1101
 2026-11-29,Sociedad vs Sevilla,valor,2,0.3994,0,1,0.6274,2.29,-0.085,0,,Menos de 4.5 córners de Sevilla + Menos de 9.5 tiros a puerta,10
-2026-11-29,Los Angeles Chargers vs New England Patriots,nfl,2,0.2297,0,1,0.472,4.14,-0.049,0,,Gana Los Angeles Chargers + Más de 35.5 puntos,01
+2026-11-29,Los Angeles Chargers vs New England Patriots,nfl,2,0.2297,0,1,0.472,4.14,-0.049,0,,Gana Los Angeles Chargers + Más de 35.5 puntos,1
+2026-11-29,Arizona Cardinals vs Washington Commanders,nfl,2,0.133,0,1,0.3775,7.26,-0.034,0,,Gana Arizona Cardinals + Más de 41.5 puntos,01
+2026-11-29,San Francisco 49ers vs Seattle Seahawks,nfl,2,0.2155,0,1,0.4575,4.43,-0.045,0,,Gana Seattle Seahawks + Menos de 43.5 puntos,01

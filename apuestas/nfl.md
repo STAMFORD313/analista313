@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 30/11/2026 01:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/11/2026 01:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Cleveland Browns vs Las Vegas Raiders — 30/11 · 02:20
 
