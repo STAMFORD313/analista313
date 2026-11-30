@@ -87238,46 +87238,46 @@ id,tournament_id,club1,club2,ht1,ht2
 2407236,263687,Brazil,Argentina,0.0,1.0
 2407237,263687,Argentina,Colombia,,
 2407238,263687,Uruguay,Ecuador,,
-2406448,263636,Liverpool,Atleti,2,0
-2406449,263636,Paris,Bayern Munchen,1,0
-2406450,263636,Bayern Munchen,Liverpool,0,2
-2406451,263636,Atleti,Real Madrid,0,0
-2406452,263636,Real Madrid,Bayern Munchen,0,3
-2406453,263636,Liverpool,Paris,1,2
-2406454,263636,Paris,Real Madrid,1,1
-2406455,263636,Bayern Munchen,Atleti,1,1
-2406456,263636,Atleti,Paris,0,2
-2406457,263636,Real Madrid,Liverpool,0,3
-2406458,263636,Atleti,Liverpool,0,1
-2406459,263636,Bayern Munchen,Paris,0,0
-2406460,263636,Liverpool,Bayern Munchen,2,2
-2406461,263636,Real Madrid,Atleti,2,1
+2406448,263636,Liverpool,Atleti,2.0,0.0
+2406449,263636,Paris,Bayern Munchen,1.0,0.0
+2406450,263636,Bayern Munchen,Liverpool,0.0,2.0
+2406451,263636,Atleti,Real Madrid,0.0,0.0
+2406452,263636,Real Madrid,Bayern Munchen,0.0,3.0
+2406453,263636,Liverpool,Paris,1.0,2.0
+2406454,263636,Paris,Real Madrid,1.0,1.0
+2406455,263636,Bayern Munchen,Atleti,1.0,1.0
+2406456,263636,Atleti,Paris,0.0,2.0
+2406457,263636,Real Madrid,Liverpool,0.0,3.0
+2406458,263636,Atleti,Liverpool,0.0,1.0
+2406459,263636,Bayern Munchen,Paris,0.0,0.0
+2406460,263636,Liverpool,Bayern Munchen,2.0,2.0
+2406461,263636,Real Madrid,Atleti,2.0,1.0
 2406462,263636,Bayern Munchen,Real Madrid,,
 2406463,263636,Paris,Liverpool,,
 2406464,263636,Real Madrid,Paris,,
 2406465,263636,Atleti,Bayern Munchen,,
 2406466,263636,Paris,Atleti,,
 2406467,263636,Liverpool,Real Madrid,,
-2407009,263670,Juventus,B Dortmund,4,2
-2407010,263670,Man City,Arsenal,2,4
-2407011,263670,Arsenal,Juventus,4,4
-2407012,263670,B Dortmund,Sporting CP,4,4
-2407013,263670,Sporting CP,Arsenal,2,3
-2407014,263670,Juventus,Man City,6,3
-2407015,263670,Man City,Sporting CP,3,2
-2407016,263670,Arsenal,B Dortmund,5,2
+2407009,263670,Juventus,B Dortmund,4.0,2.0
+2407010,263670,Man City,Arsenal,2.0,4.0
+2407011,263670,Arsenal,Juventus,4.0,4.0
+2407012,263670,B Dortmund,Sporting CP,4.0,4.0
+2407013,263670,Sporting CP,Arsenal,2.0,3.0
+2407014,263670,Juventus,Man City,6.0,3.0
+2407015,263670,Man City,Sporting CP,3.0,2.0
+2407016,263670,Arsenal,B Dortmund,5.0,2.0
 2407017,263670,B Dortmund,Man City,,
 2407018,263670,Sporting CP,Juventus,,
-2407319,263674,Barcelona,Atleti,4,1
-2408952,263674,Athletic Club,Villarreal,2,2
-2408953,263674,Villarreal,Barcelona,2,4
-2407322,263674,Atleti,Real Madrid,1,1
-2408954,263674,Real Madrid,Villarreal,1,2
-2407324,263674,Barcelona,Athletic Club,3,1
-2407325,263674,Athletic Club,Real Madrid,3,0
-2408955,263674,Villarreal,Atleti,1,2
-2407327,263674,Atleti,Athletic Club,1,1
-2407328,263674,Real Madrid,Barcelona,2,1
+2407319,263674,Barcelona,Atleti,4.0,1.0
+2408952,263674,Athletic Club,Villarreal,2.0,2.0
+2408953,263674,Villarreal,Barcelona,2.0,4.0
+2407322,263674,Atleti,Real Madrid,1.0,1.0
+2408954,263674,Real Madrid,Villarreal,1.0,2.0
+2407324,263674,Barcelona,Athletic Club,3.0,1.0
+2407325,263674,Athletic Club,Real Madrid,3.0,0.0
+2408955,263674,Villarreal,Atleti,1.0,2.0
+2407327,263674,Atleti,Athletic Club,1.0,1.0
+2407328,263674,Real Madrid,Barcelona,2.0,1.0
 2407329,263674,Atleti,Barcelona,,
 2408956,263674,Villarreal,Athletic Club,,
 2408957,263674,Barcelona,Villarreal,,
@@ -87288,3 +87288,43 @@ id,tournament_id,club1,club2,ht1,ht2
 2408959,263674,Atleti,Villarreal,,
 2407337,263674,Athletic Club,Atleti,,
 2407338,263674,Barcelona,Real Madrid,,
+2407467,263650,Argentina,France,0,0
+2407468,263650,England,Brazil,0,3
+2407469,263650,Brazil,Argentina,1,1
+2407470,263650,France,Spain,2,0
+2407471,263650,Spain,Brazil,0,3
+2407472,263650,Argentina,England,2,1
+2407473,263650,England,Spain,1,0
+2407474,263650,Brazil,France,0,2
+2407475,263650,France,England,3,0
+2407476,263650,Spain,Argentina,2,2
+2407477,263650,France,Argentina,1,1
+2407478,263650,Brazil,England,0,0
+2407479,263650,Argentina,Brazil,,
+2407480,263650,Spain,France,,
+2407481,263650,Brazil,Spain,,
+2407482,263650,England,Argentina,,
+2407483,263650,Spain,England,,
+2407484,263650,France,Brazil,,
+2407485,263650,England,France,,
+2407486,263650,Argentina,Spain,,
+2407629,263658,Vitoria SC,Porto,0,0
+2407630,263658,Sporting CP,Benfica,2,0
+2407631,263658,Benfica,Vitoria SC,1,1
+2407632,263658,Porto,Braga,2,0
+2407633,263658,Braga,Benfica,2,0
+2407634,263658,Vitoria SC,Sporting CP,0,0
+2407635,263658,Sporting CP,Braga,1,1
+2407636,263658,Benfica,Porto,3,2
+2407637,263658,Porto,Sporting CP,0,2
+2407638,263658,Braga,Vitoria SC,0,0
+2407639,263658,Porto,Vitoria SC,,
+2407640,263658,Benfica,Sporting CP,,
+2407641,263658,Vitoria SC,Benfica,,
+2407642,263658,Braga,Porto,,
+2407643,263658,Benfica,Braga,,
+2407644,263658,Sporting CP,Vitoria SC,,
+2407645,263658,Braga,Sporting CP,,
+2407646,263658,Porto,Benfica,,
+2407647,263658,Sporting CP,Porto,,
+2407648,263658,Vitoria SC,Braga,,
