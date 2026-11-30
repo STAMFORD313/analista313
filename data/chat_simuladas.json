@@ -4921,7 +4921,9 @@
     "away": "FC Famalicao",
     "txt": "Más de 11.5 córners",
     "odds": 2.55,
-    "p": 0.4008254523175274
+    "p": 0.4008254523175274,
+    "ok": true,
+    "por": "hubo 12 córners"
    }
   ],
   "odds": 12.8,
