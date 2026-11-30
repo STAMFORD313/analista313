@@ -1,5 +1,4 @@
 id,date,event,home,away,hs,as,res
-401873086,2026-11-30T01:20Z,Las Vegas Raiders at Cleveland Browns,Cleveland Browns,Las Vegas Raiders,13,16,0.0
 401873087,2026-11-29T18:00Z,New Orleans Saints at Cincinnati Bengals,Cincinnati Bengals,New Orleans Saints,19,9,1.0
 401873088,2026-11-29T18:00Z,New York Giants at Indianapolis Colts,Indianapolis Colts,New York Giants,30,34,0.0
 401873089,2026-11-29T18:00Z,New York Jets at Miami Dolphins,Miami Dolphins,New York Jets,12,23,0.0
@@ -9,6 +8,7 @@ id,date,event,home,away,hs,as,res
 401873093,2026-11-29T21:05Z,New England Patriots at Los Angeles Chargers,Los Angeles Chargers,New England Patriots,10,35,0.0
 401873092,2026-11-29T21:25Z,Washington Commanders at Arizona Cardinals,Arizona Cardinals,Washington Commanders,17,27,0.0
 401873091,2026-11-29T21:25Z,Seattle Seahawks at San Francisco 49ers,San Francisco 49ers,Seattle Seahawks,20,17,1.0
+401873086,2026-11-30T01:20Z,Las Vegas Raiders at Cleveland Browns,Cleveland Browns,Las Vegas Raiders,13,16,0.0
 401873026,2026-11-01T18:00Z,Baltimore Ravens at Buffalo Bills,Buffalo Bills,Baltimore Ravens,36,10,1.0
 401873031,2026-11-01T18:00Z,Tennessee Titans at Cincinnati Bengals,Cincinnati Bengals,Tennessee Titans,43,36,1.0
 401873024,2026-11-01T18:00Z,Arizona Cardinals at Dallas Cowboys,Dallas Cowboys,Arizona Cardinals,30,33,0.0

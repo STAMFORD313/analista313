@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 30/11/2026 05:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## reddevil vs kkikus — 30/11 · 05:35
-
-👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Gana kkikus** @ **2.07** (Unibet) · prob 53% vs casas 42% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 86.324 partidos)  
-Goles esperados: reddevil 2.72 · kkikus 3.39  
-Ganador: reddevil 29% · empate 18% · kkikus 53%  
-Total: más de 6.5 goles 41% · menos 59%  
-Hándicap kkikus: −1.5 36% · −2.5 22%  
-🔎 **Claves**  
-• Forma: reddevil ✅❌➖✅❌ | kkikus ❌✅➖❌❌  
-• Partidos: reddevil 256 | kkikus 1353  
-• Liga: Club World Cup  
-• Unibet: 1 2.12 · X 5.40 · 2 2.07 (sin margen 41%/16%/42%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.07 (+10%) · Paf España 2.07 (+10%)  
+Actualizado 30/11/2026 05:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## flamez vs TikitakaMaster — 30/11 · 06:00
 
@@ -58,4 +39,61 @@ Hándicap zoyir: −1.5 37% · −2.5 25%
 • Liga: Premier League 2x6  
 • Unibet: 1 2.05 · X 5.10 · 2 2.18 (sin margen 43%/17%/40%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.05 (+13%) · Paf España 2.05 (+13%)  
+
+## hrk vs curuza — 30/11 · 06:02
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana curuza** @ **2.95** (Unibet) · prob 44% vs casas 30% · ventaja +28%
+
+- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 86.339 partidos)  
+Goles esperados: hrk 3.26 · curuza 3.33  
+Ganador: hrk 38% · empate 18% · curuza 44%  
+Total: más de 6.5 goles 49% · menos 51%  
+Hándicap curuza: −1.5 28% · −2.5 17%  
+🔎 **Claves**  
+• Forma: hrk ✅✅✅❌✅ | curuza ❌✅❌✅✅  
+• Partidos: hrk 1113 | curuza 1113  
+• Liga: Serie A  
+• Unibet: 1 1.70 · X 4.60 · 2 2.95 (sin margen 51%/19%/30%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.95 (+28%) · Paf España 2.95 (+28%)  
+
+## curuza vs KravaRK — 30/11 · 06:14
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana curuza** @ **2.18** (Unibet) · prob 57% vs casas 40% · ventaja +25%
+
+- ✅ Valor: ventaja +25% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 86.339 partidos)  
+Goles esperados: curuza 3.47 · KravaRK 2.67  
+Ganador: curuza 57% · empate 18% · KravaRK 25%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap curuza: −1.5 38% · −2.5 24%  
+🔎 **Claves**  
+• Forma: curuza ❌✅❌✅✅ | KravaRK ❌❌❌❌❌  
+• Partidos: curuza 1113 | KravaRK 676  
+• Liga: Serie A  
+• Unibet: 1 2.18 · X 4.40 · 2 2.16 (sin margen 40%/20%/40%) · ventaja +25%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.18 (+25%) · Paf España 2.18 (+25%)  
+
+## zoyir vs flamez — 30/11 · 06:36
+
+👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana zoyir** @ **2.14** (Unibet) · prob 62% vs casas 41% · ventaja +32%
+
+- ❌ Valor: ventaja +32% (mín. 16% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 86.339 partidos)  
+Goles esperados: zoyir 4.40 · flamez 3.47  
+Ganador: zoyir 62% · empate 15% · flamez 24%  
+Total: más de 7.5 goles 53% · menos 47%  
+Hándicap zoyir: −1.5 42% · −2.5 28%  
+🔎 **Claves**  
+• Forma: zoyir ➖✅➖✅❌ | flamez ❌❌✅❌❌  
+• Partidos: zoyir 796 | flamez 1038  
+• Liga: Premier League 2x6  
+• Unibet: 1 2.14 · X 4.75 · 2 2.14 (sin margen 41%/18%/41%) · ventaja +32%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.14 (+32%) · Paf España 2.14 (+32%)  
 
