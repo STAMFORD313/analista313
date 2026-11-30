@@ -87360,14 +87360,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2407556,263690,River Plate,Boca Juniors,,
 2407557,263690,Racing Club,Boca Juniors,,
 2407558,263690,Racing Club,River Plate,,
-2407339,263676,Arsenal,Chelsea,2,2
-2408960,263676,Man City,Tottenham,2,2
-2408961,263676,Tottenham,Arsenal,2,1
-2407342,263676,Chelsea,Liverpool,1,0
-2408962,263676,Liverpool,Tottenham,1,4
-2407344,263676,Arsenal,Man City,2,2
-2407345,263676,Man City,Liverpool,3,0
-2408963,263676,Tottenham,Chelsea,1,2
+2407339,263676,Arsenal,Chelsea,2.0,2.0
+2408960,263676,Man City,Tottenham,2.0,2.0
+2408961,263676,Tottenham,Arsenal,2.0,1.0
+2407342,263676,Chelsea,Liverpool,1.0,0.0
+2408962,263676,Liverpool,Tottenham,1.0,4.0
+2407344,263676,Arsenal,Man City,2.0,2.0
+2407345,263676,Man City,Liverpool,3.0,0.0
+2408963,263676,Tottenham,Chelsea,1.0,2.0
 2407347,263676,Chelsea,Man City,,
 2407348,263676,Liverpool,Arsenal,,
 2407349,263676,Chelsea,Arsenal,,
@@ -87380,3 +87380,43 @@ id,tournament_id,club1,club2,ht1,ht2
 2408967,263676,Chelsea,Tottenham,,
 2407357,263676,Man City,Chelsea,,
 2407358,263676,Arsenal,Liverpool,,
+2407487,263651,Sassuolo,Bologna,1,0
+2407488,263651,Napoli,Juventus,0,2
+2407489,263651,Juventus,Sassuolo,1,1
+2407490,263651,Bologna,Roma,2,1
+2407491,263651,Roma,Juventus,0,2
+2407492,263651,Sassuolo,Napoli,2,2
+2407493,263651,Napoli,Roma,0,2
+2407494,263651,Juventus,Bologna,2,1
+2407495,263651,Bologna,Napoli,,
+2407496,263651,Roma,Sassuolo,,
+2407497,263651,Bologna,Sassuolo,,
+2407498,263651,Juventus,Napoli,,
+2407499,263651,Sassuolo,Juventus,,
+2407500,263651,Roma,Bologna,,
+2407501,263651,Juventus,Roma,,
+2407502,263651,Napoli,Sassuolo,,
+2407503,263651,Roma,Napoli,,
+2407504,263651,Bologna,Juventus,,
+2407505,263651,Napoli,Bologna,,
+2407506,263651,Sassuolo,Roma,,
+2407649,263661,Spain,Brazil,1,4
+2407650,263661,France,Argentina,1,1
+2407651,263661,Argentina,Spain,1,1
+2407652,263661,Brazil,England,2,3
+2407653,263661,England,Argentina,0,1
+2407654,263661,Spain,France,1,0
+2407655,263661,France,England,,
+2407656,263661,Argentina,Brazil,,
+2407657,263661,Brazil,France,,
+2407658,263661,England,Spain,,
+2407659,263661,Brazil,Spain,,
+2407660,263661,Argentina,France,,
+2407661,263661,Spain,Argentina,,
+2407662,263661,England,Brazil,,
+2407663,263661,Argentina,England,,
+2407664,263661,France,Spain,,
+2407665,263661,England,France,,
+2407666,263661,Brazil,Argentina,,
+2407667,263661,France,Brazil,,
+2407668,263661,Spain,England,,
