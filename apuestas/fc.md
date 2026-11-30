@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 30/11/2026 04:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/11/2026 04:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## kkikus vs ssstasonn — 30/11 · 04:35
+## ssstasonn vs reddevil — 30/11 · 04:59
 
-👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Gana kkikus** @ **1.86** (Unibet) · prob 61% vs casas 47% · ventaja +13%
+👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Empate** @ **6.50** (Unibet) · prob 18% vs casas 13% · ventaja +17%
 
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +17% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 86.301 partidos)  
+Goles esperados: ssstasonn 3.16 · reddevil 3.38  
+Ganador: ssstasonn 34% · empate 18% · reddevil 48%  
+Total: más de 6.5 goles 48% · menos 52%  
+Hándicap reddevil: −1.5 30% · −2.5 18%  
+🔎 **Claves**  
+• Forma: ssstasonn ✅➖❌❌❌ | reddevil ❌❌➖✅❌  
+• Partidos: ssstasonn 1451 | reddevil 253  
+• Liga: Club World Cup  
+• Unibet: 1 2.80 · X 6.50 · 2 1.57 (sin margen 31%/13%/55%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.50 (+17%) · Paf España 6.50 (+17%)  
+
+## rostyk vs k0mych — 30/11 · 05:14
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana rostyk** @ **1.65** (Unibet) · prob 70% vs casas 53% · ventaja +15%
+
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 86.282 partidos)  
-Goles esperados: kkikus 3.57 · ssstasonn 2.61  
-Ganador: kkikus 61% · empate 17% · ssstasonn 22%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap kkikus: −1.5 41% · −2.5 26%  
+📊 **Escenarios** (Poisson por jugador, 86.301 partidos)  
+Goles esperados: rostyk 5.86 · k0mych 4.11  
+Ganador: rostyk 70% · empate 12% · k0mych 19%  
+Total: más de 9.5 goles 54% · menos 46%  
+Hándicap rostyk: −1.5 53% · −2.5 40%  
 🔎 **Claves**  
-• Forma: kkikus ✅❌➖➖❌ | ssstasonn ❌✅➖❌❌  
-• Partidos: kkikus 1349 | ssstasonn 1450  
-• Liga: Club World Cup  
-• Unibet: 1 1.86 · X 4.60 · 2 2.55 (sin margen 47%/19%/34%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.86 (+13%) · Paf España 1.86 (+13%)  
+• Forma: rostyk ✅✅✅❌❌ | k0mych ❌✅❌❌✅  
+• Partidos: rostyk 461 | k0mych 488  
+• Liga: LaLiga 2x6  
+• Unibet: 1 1.65 · X 7.00 · 2 2.55 (sin margen 53%/13%/34%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.65 (+15%) · Paf España 1.65 (+15%)  
 
-## kirman vs hrk — 30/11 · 04:50
+## hrk vs curuza — 30/11 · 05:14
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana kirman** @ **2.90** (Unibet) · prob 47% vs casas 30% · ventaja +36%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana curuza** @ **2.55** (Unibet) · prob 43% vs casas 34% · ventaja +10%
 
-- ❌ Valor: ventaja +36% (mín. 17% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 86.282 partidos)  
-Goles esperados: kirman 3.22 · hrk 2.95  
-Ganador: kirman 47% · empate 19% · hrk 34%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap kirman: −1.5 31% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 86.301 partidos)  
+Goles esperados: hrk 3.23 · curuza 3.30  
+Ganador: hrk 38% · empate 18% · curuza 43%  
+Total: más de 6.5 goles 48% · menos 52%  
+Hándicap curuza: −1.5 28% · −2.5 17%  
 🔎 **Claves**  
-• Forma: kirman ✅❌❌❌✅ | hrk ➖✅❌❌❌  
-• Partidos: kirman 952 | hrk 1107  
+• Forma: hrk ❌❌❌✅✅ | curuza ✅✅➖❌❌  
+• Partidos: hrk 1109 | curuza 1109  
 • Liga: Serie A  
-• Unibet: 1 2.90 · X 4.80 · 2 1.70 (sin margen 30%/18%/52%) · ventaja +36%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.90 (+36%) · Paf España 2.90 (+36%)  
-
-## curuza vs KravaRK — 30/11 · 04:50
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana curuza** @ **2.05** (Unibet) · prob 55% vs casas 42% · ventaja +13%
-
-- ✅ Valor: ventaja +13% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 86.282 partidos)  
-Goles esperados: curuza 3.42 · KravaRK 2.74  
-Ganador: curuza 55% · empate 18% · KravaRK 27%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap curuza: −1.5 36% · −2.5 23%  
-🔎 **Claves**  
-• Forma: curuza ➖✅✅✅➖ | KravaRK ❌❌✅✅➖  
-• Partidos: curuza 1107 | KravaRK 670  
-• Liga: Serie A  
-• Unibet: 1 2.05 · X 4.40 · 2 2.30 (sin margen 42%/20%/38%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.05 (+13%) · Paf España 2.05 (+13%)  
+• Unibet: 1 2.05 · X 3.70 · 2 2.55 (sin margen 42%/23%/34%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.55 (+10%) · Paf España 2.55 (+10%)  
 
