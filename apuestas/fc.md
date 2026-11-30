@@ -1,63 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 30/11/2026 14:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Taz vs Tesla — 30/11 · 14:34
-
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Taz** @ **2.90** (Unibet) · prob 52% vs casas 30% · ventaja +50%
-
-- ❌ Valor: ventaja +50% (mín. 21% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 86.754 partidos)  
-Goles esperados: Taz 4.13 · Tesla 3.69  
-Ganador: Taz 52% · empate 16% · Tesla 32%  
-Total: más de 7.5 goles 52% · menos 48%  
-Hándicap Taz: −1.5 35% · −2.5 23%  
-🔎 **Claves**  
-• Forma: Taz ❌✅❌➖✅ | Tesla ✅❌✅❌➖  
-• Partidos: Taz 1358 | Tesla 1348  
-• Liga: FA Cup  
-• Unibet: 1 2.90 · X 4.70 · 2 1.71 (sin margen 30%/19%/51%) · ventaja +50%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.90 (+50%) · Paf España 2.90 (+50%)  
-
-## Buu vs steeffant — 30/11 · 14:48
-
-👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Buu** @ **3.45** (Unibet) · prob 32% vs casas 25% · ventaja +11%
-
-- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 86.784 partidos)  
-Goles esperados: Buu 4.56 · steeffant 5.31  
-Ganador: Buu 32% · empate 14% · steeffant 54%  
-Total: más de 9.5 goles 52% · menos 48%  
-Hándicap steeffant: −1.5 40% · −2.5 28%  
-🔎 **Claves**  
-• Forma: Buu ✅❌✅❌❌ | steeffant ✅➖✅❌✅  
-• Partidos: Buu 933 | steeffant 1084  
-• Liga: International A 2x6  
-• Unibet: 1 3.45 · X 5.80 · 2 1.45 (sin margen 25%/15%/60%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.45 (+11%) · Paf España 3.45 (+11%)  
-
-## Tesla vs Totti — 30/11 · 14:58
-
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Totti** @ **3.15** (Unibet) · prob 37% vs casas 28% · ventaja +16%
-
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 86.784 partidos)  
-Goles esperados: Tesla 3.85 · Totti 3.47  
-Ganador: Tesla 46% · empate 17% · Totti 37%  
-Total: más de 7.5 goles 45% · menos 55%  
-Hándicap Tesla: −1.5 33% · −2.5 21%  
-🔎 **Claves**  
-• Forma: Tesla ✅❌➖❌➖ | Totti ✅❌❌❌✅  
-• Partidos: Tesla 1350 | Totti 1323  
-• Liga: FA Cup  
-• Unibet: 1 1.68 · X 4.35 · 2 3.15 (sin margen 52%/20%/28%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.15 (+16%) · Paf España 3.15 (+16%)  
+Actualizado 30/11/2026 15:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## A1ose vs cl1vlind — 30/11 · 15:04
 
@@ -77,4 +20,61 @@ Hándicap cl1vlind: −1.5 28% · −2.5 17%
 • Liga: LaLiga  
 • Unibet: 1 2.06 · X 3.10 · 2 2.88 (sin margen 42%/28%/30%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.88 (+14%) · Paf España 2.88 (+14%)  
+
+## Lufy vs Buu — 30/11 · 15:06
+
+👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Buu** @ **2.05** (Unibet) · prob 54% vs casas 43% · ventaja +11%
+
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 86.810 partidos)  
+Goles esperados: Lufy 4.86 · Buu 5.68  
+Ganador: Lufy 32% · empate 13% · Buu 54%  
+Total: más de 10.5 goles 48% · menos 52%  
+Hándicap Buu: −1.5 41% · −2.5 30%  
+🔎 **Claves**  
+• Forma: Lufy ❌❌❌❌❌ | Buu ❌✅❌❌✅  
+• Partidos: Lufy 1017 | Buu 934  
+• Liga: International A 2x6  
+• Unibet: 1 1.98 · X 7.00 · 2 2.05 (sin margen 44%/13%/43%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.05 (+11%) · Paf España 2.05 (+11%)  
+
+## steeffant vs Piljar — 30/11 · 15:06
+
+👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Piljar** @ **2.10** (Unibet) · prob 51% vs casas 42% · ventaja +8%
+
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 86.810 partidos)  
+Goles esperados: steeffant 4.12 · Piljar 4.58  
+Ganador: steeffant 33% · empate 15% · Piljar 51%  
+Total: más de 8.5 goles 50% · menos 50%  
+Hándicap Piljar: −1.5 36% · −2.5 24%  
+🔎 **Claves**  
+• Forma: steeffant ➖✅❌✅❌ | Piljar ✅❌✅❌❌  
+• Partidos: steeffant 1085 | Piljar 697  
+• Liga: International A 2x6  
+• Unibet: 1 2.06 · X 5.60 · 2 2.10 (sin margen 43%/16%/42%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.10 (+8%) · Paf España 2.10 (+8%)  
+
+## dor1an vs v1nn — 30/11 · 15:16
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana v1nn** @ **1.55** (Unibet) · prob 71% vs casas 57% · ventaja +11%
+
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 86.810 partidos)  
+Goles esperados: dor1an 2.46 · v1nn 4.05  
+Ganador: dor1an 15% · empate 14% · v1nn 71%  
+Total: más de 6.5 goles 47% · menos 53%  
+Hándicap v1nn: −1.5 51% · −2.5 35%  
+🔎 **Claves**  
+• Forma: dor1an ❌❌❌❌➖ | v1nn ✅✅✅✅✅  
+• Partidos: dor1an 573 | v1nn 1016  
+• Liga: LaLiga  
+• Unibet: 1 3.25 · X 5.50 · 2 1.55 (sin margen 27%/16%/57%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.55 (+11%) · Paf España 1.55 (+11%)  
 

@@ -86818,18 +86818,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2407096,263681,Aston Villa,Nottm Forest,,
 2407097,263681,Newcastle,Aston Villa,,
 2407098,263681,Man Utd,Brighton,,
-2406786,263646,Arsenal,B Dortmund,4,3
-2406787,263646,Man City,Sporting CP,1,2
-2406788,263646,Sporting CP,Arsenal,2,3
-2406789,263646,B Dortmund,Juventus,2,2
-2406790,263646,Juventus,Sporting CP,4,1
-2406791,263646,Arsenal,Man City,1,4
-2406792,263646,Man City,Juventus,0,3
-2406793,263646,Sporting CP,B Dortmund,1,0
-2406794,263646,B Dortmund,Man City,1,1
-2406795,263646,Juventus,Arsenal,0,1
-2406796,263646,B Dortmund,Arsenal,1,1
-2406797,263646,Sporting CP,Man City,0,0
+2406786,263646,Arsenal,B Dortmund,4.0,3.0
+2406787,263646,Man City,Sporting CP,1.0,2.0
+2406788,263646,Sporting CP,Arsenal,2.0,3.0
+2406789,263646,B Dortmund,Juventus,2.0,2.0
+2406790,263646,Juventus,Sporting CP,4.0,1.0
+2406791,263646,Arsenal,Man City,1.0,4.0
+2406792,263646,Man City,Juventus,0.0,3.0
+2406793,263646,Sporting CP,B Dortmund,1.0,0.0
+2406794,263646,B Dortmund,Man City,1.0,1.0
+2406795,263646,Juventus,Arsenal,0.0,1.0
+2406796,263646,B Dortmund,Arsenal,1.0,1.0
+2406797,263646,Sporting CP,Man City,0.0,0.0
 2406798,263646,Arsenal,Sporting CP,,
 2406799,263646,Juventus,B Dortmund,,
 2406800,263646,Sporting CP,Juventus,,
@@ -86838,14 +86838,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2406803,263646,B Dortmund,Sporting CP,,
 2406804,263646,Man City,B Dortmund,,
 2406805,263646,Arsenal,Juventus,,
-2406866,263664,Athletic Club,Villarreal,3,1
-2406867,263664,Real Madrid,Barcelona,2,4
-2406868,263664,Barcelona,Athletic Club,2,2
-2406869,263664,Villarreal,Atleti,1,4
-2406870,263664,Atleti,Barcelona,1,4
-2406871,263664,Athletic Club,Real Madrid,2,3
-2406872,263664,Real Madrid,Atleti,0,1
-2406873,263664,Barcelona,Villarreal,4,0
+2406866,263664,Athletic Club,Villarreal,3.0,1.0
+2406867,263664,Real Madrid,Barcelona,2.0,4.0
+2406868,263664,Barcelona,Athletic Club,2.0,2.0
+2406869,263664,Villarreal,Atleti,1.0,4.0
+2406870,263664,Atleti,Barcelona,1.0,4.0
+2406871,263664,Athletic Club,Real Madrid,2.0,3.0
+2406872,263664,Real Madrid,Atleti,0.0,1.0
+2406873,263664,Barcelona,Villarreal,4.0,0.0
 2406874,263664,Villarreal,Real Madrid,,
 2406875,263664,Atleti,Athletic Club,,
 2406876,263664,Villarreal,Athletic Club,,
@@ -86858,13 +86858,13 @@ id,tournament_id,club1,club2,ht1,ht2
 2406883,263664,Villarreal,Barcelona,,
 2406884,263664,Real Madrid,Villarreal,,
 2406885,263664,Athletic Club,Atleti,,
-2407159,263685,Chengdu Rongcheng,Shanghai Shenhua,0,4
-2407160,263685,Shandong Taishan,Shanghai Port,0,6
-2407161,263685,Shanghai Port,Chengdu Rongcheng,0,0
-2407162,263685,Shanghai Shenhua,Beijing Guoan,3,0
-2407163,263685,Beijing Guoan,Shanghai Port,0,6
-2407164,263685,Chengdu Rongcheng,Shandong Taishan,1,2
-2407165,263685,Shandong Taishan,Beijing Guoan,3,0
-2407166,263685,Shanghai Port,Shanghai Shenhua,0,2
-2407167,263685,Shanghai Shenhua,Shandong Taishan,2,1
-2407168,263685,Beijing Guoan,Chengdu Rongcheng,1,2
+2407159,263685,Chengdu Rongcheng,Shanghai Shenhua,0.0,4.0
+2407160,263685,Shandong Taishan,Shanghai Port,0.0,6.0
+2407161,263685,Shanghai Port,Chengdu Rongcheng,0.0,0.0
+2407162,263685,Shanghai Shenhua,Beijing Guoan,3.0,0.0
+2407163,263685,Beijing Guoan,Shanghai Port,0.0,6.0
+2407164,263685,Chengdu Rongcheng,Shandong Taishan,1.0,2.0
+2407165,263685,Shandong Taishan,Beijing Guoan,3.0,0.0
+2407166,263685,Shanghai Port,Shanghai Shenhua,0.0,2.0
+2407167,263685,Shanghai Shenhua,Shandong Taishan,2.0,1.0
+2407168,263685,Beijing Guoan,Chengdu Rongcheng,1.0,2.0
