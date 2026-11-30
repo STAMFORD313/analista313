@@ -1,56 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 30/11/2026 01:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Cleveland Browns vs Las Vegas Raiders — 30/11 · 02:20
-
-👀 candidata · 🏈 NFL · **Más de 40.5 puntos** @ **1.97** (DraftKings) · prob 48% vs casas 48% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **42.1** puntos · línea 40.5  
-Más 48% · Menos 52%  
-🔎 **Claves**  
-• Forma: Cleveland Browns ✅✅❌❌✅ | Las Vegas Raiders ❌✅❌❌❌  
-• H2H: 4 desde 2020: 1-3  
-• Bajas: Cleveland Browns: 1 fuera, 24 duda (Raheim Sanders); Las Vegas Raiders: 1 fuera, 24 duda (Patrick Johnson)  
-🧩 Combinada: Gana Las Vegas Raiders + Menos de 40.5 puntos → prob. 17%, cuota justa 5.84  
-🎯 No simulada (NFL): cuota DraftKings aprox. 5.58 (producto de piernas) · prob. 17% · ventaja -4%  
-
-## Cleveland Browns vs Las Vegas Raiders — 30/11 · 02:20
-
-👀 candidata · 🏈 NFL · **Cleveland Browns -4.5** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Cleveland Browns cubre -4.5 con prob. 49% (casas 49%)  
-🔎 **Claves**  
-• Forma: Cleveland Browns ✅✅❌❌✅ | Las Vegas Raiders ❌✅❌❌❌  
-• H2H: 4 desde 2020: 1-3  
-• Bajas: Cleveland Browns: 1 fuera, 24 duda (Raheim Sanders); Las Vegas Raiders: 1 fuera, 24 duda (Patrick Johnson)  
-🧩 Combinada: Gana Las Vegas Raiders + Menos de 40.5 puntos → prob. 17%, cuota justa 5.84  
-🎯 No simulada (NFL): cuota DraftKings aprox. 5.58 (producto de piernas) · prob. 17% · ventaja -4%  
-
-## Cleveland Browns vs Las Vegas Raiders — 30/11 · 02:20
-
-👀 candidata · 🏈 NFL · **Gana Cleveland Browns** @ **1.41** (DraftKings) · prob 68% vs casas 68% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 3.303 partidos y bajas)  
-Gana Cleveland Browns 67% · Gana Las Vegas Raiders 33%  
-Casas: Cleveland Browns 68% · Las Vegas Raiders 32%  
-Hándicap CLE -4.5 · Total puntos 40.5  
-🔎 **Claves**  
-• Forma: Cleveland Browns ✅✅❌❌✅ | Las Vegas Raiders ❌✅❌❌❌  
-• H2H: 4 desde 2020: 1-3  
-• Bajas: Cleveland Browns: 1 fuera, 24 duda (Raheim Sanders); Las Vegas Raiders: 1 fuera, 24 duda (Patrick Johnson)  
-• Favorito de las casas: Cleveland Browns @ 1.41  
-🧩 Combinada: Gana Las Vegas Raiders + Menos de 40.5 puntos → prob. 17%, cuota justa 5.84  
-🎯 No simulada (NFL): cuota DraftKings aprox. 5.58 (producto de piernas) · prob. 17% · ventaja -4%  
+Actualizado 30/11/2026 02:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Tampa Bay Buccaneers vs Carolina Panthers — 01/12 · 02:15
 

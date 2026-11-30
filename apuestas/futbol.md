@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 30/11/2026 01:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Guadalajara Chivas vs Pachuca — 30/11 · 02:07
-
-👀 candidata · 🇲🇽 Liga MX · **Gana Guadalajara Chivas** @ **1.66** (mejor del mercado) · prob 57% vs casas 57% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.40 - 1.12)  
-1 44% · X 27% · 2 28%  
-1X 72% · X2 56% · 12 73%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 52%  
-Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Guadalajara Chivas ✅✅➖✅❌ | Pachuca ✅✅✅✅✅  
-• H2H: 31 desde 2012: 10V-11E-10D · 2.4 goles/partido · +2.5 en 42%  
-• Bajas: Guadalajara Chivas: sin bajas; Pachuca: sin bajas  
-• Favorito de las casas: Guadalajara Chivas @ 1.66  
+Actualizado 30/11/2026 02:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Cruz Azul vs Club Leon — 30/11 · 04:00
 
