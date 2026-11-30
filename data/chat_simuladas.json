@@ -4924,5 +4924,49 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261130050543572299",
+  "creada": "2026-11-30 05:05:43.572343+00:00",
+  "titulo": "Barrido · Combinada cuota 9.3",
+  "legs": [
+   {
+    "src": "fc",
+    "side": "H",
+    "code": null,
+    "start": "2026-11-30 05:36:00+00:00",
+    "home": "zoyir",
+    "away": "flamez",
+    "txt": "Gana zoyir",
+    "odds": 2.14,
+    "p": 0.4780864797507788
+   },
+   {
+    "code": null,
+    "start": "2026-11-30 10:30:00+00:00",
+    "home": "Debre Berhan Ketema",
+    "away": "Arba Minch City",
+    "txt": "Gana Arba Minch City",
+    "odds": 2.6,
+    "p": 0.4136
+   },
+   {
+    "src": "espn:nba",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-01 00:00:00+00:00",
+    "home": "Charlotte Hornets",
+    "away": "Washington Wizards",
+    "txt": "Gana Charlotte Hornets",
+    "odds": 1.68,
+    "p": 0.61564
+   }
+  ],
+  "odds": 9.35,
+  "p": 0.12173454073886304,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
