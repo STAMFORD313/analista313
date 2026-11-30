@@ -1,41 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 30/11/2026 02:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/11/2026 03:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## tizzy vs ssstasonn — 30/11 · 03:15
+## ssstasonn vs reddevil — 30/11 · 03:27
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.08** (cuota justa (sin casa)) · prob 93% vs casas 93% · ventaja +0%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Empate** @ **6.25** (Unibet) · prob 18% vs casas 14% · ventaja +14%
 
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +14% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 86.167 partidos)  
-Goles esperados: tizzy 5.75 · ssstasonn 1.86  
-Ganador: tizzy 93% · empate 5% · ssstasonn 3%  
-Total: más de 7.5 goles 49% · menos 51%  
-Hándicap tizzy: −1.5 81% · −2.5 69%  
+📊 **Escenarios** (Poisson por jugador, 86.247 partidos)  
+Goles esperados: ssstasonn 3.14 · reddevil 3.33  
+Ganador: ssstasonn 34% · empate 18% · reddevil 48%  
+Total: más de 6.5 goles 47% · menos 53%  
+Hándicap reddevil: −1.5 30% · −2.5 18%  
 🔎 **Claves**  
-• Forma: tizzy ✅✅✅✅✅ | ssstasonn ❌❌❌➖❌  
-• Partidos: tizzy 593 | ssstasonn 1437  
+• Forma: ssstasonn ❌✅❌✅➖ | reddevil ✅❌✅❌❌  
+• Partidos: ssstasonn 1445 | reddevil 247  
 • Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+• Unibet: 1 2.60 · X 6.25 · 2 1.70 (sin margen 34%/14%/52%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.25 (+14%) · Paf España 6.25 (+14%)  
 
-## rostyk vs k0mych — 30/11 · 03:26
+## kkikus vs ssstasonn — 30/11 · 03:39
 
-👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana rostyk** @ **1.57** (Unibet) · prob 73% vs casas 56% · ventaja +15%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana kkikus** @ **1.80** (Unibet) · prob 60% vs casas 49% · ventaja +8%
 
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 86.227 partidos)  
-Goles esperados: rostyk 6.25 · k0mych 4.17  
-Ganador: rostyk 73% · empate 10% · k0mych 16%  
-Total: más de 10.5 goles 47% · menos 53%  
-Hándicap rostyk: −1.5 57% · −2.5 44%  
+📊 **Escenarios** (Poisson por jugador, 86.247 partidos)  
+Goles esperados: kkikus 3.56 · ssstasonn 2.52  
+Ganador: kkikus 60% · empate 17% · ssstasonn 23%  
+Total: más de 6.5 goles 41% · menos 59%  
+Hándicap kkikus: −1.5 42% · −2.5 27%  
 🔎 **Claves**  
-• Forma: rostyk ➖✅✅✅✅ | k0mych ➖❌❌❌❌  
-• Partidos: rostyk 456 | k0mych 484  
-• Liga: LaLiga 2x6  
-• Unibet: 1 1.57 · X 7.50 · 2 2.65 (sin margen 56%/12%/33%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.57 (+15%) · Paf España 1.57 (+15%)  
+• Forma: kkikus ❌❌❌❌➖ | ssstasonn ❌✅❌✅➖  
+• Partidos: kkikus 1344 | ssstasonn 1445  
+• Liga: Champions League B  
+• Unibet: 1 1.80 · X 4.70 · 2 2.70 (sin margen 49%/19%/33%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.80 (+8%) · Paf España 1.80 (+8%)  
 

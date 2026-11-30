@@ -86274,14 +86274,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2405044,263552,Morocco,Belgium,,
 2405045,263552,Germany,Morocco,,
 2405046,263552,Portugal,Netherlands,,
-2407745,263532,Juventus,Arsenal,2,3
-2407746,263532,B Dortmund,Man City,1,3
-2407747,263532,B Dortmund,Juventus,1,1
-2407748,263532,Man City,Arsenal,5,0
-2407749,263532,Arsenal,B Dortmund,4,2
-2407750,263532,Man City,Juventus,3,0
-2407751,263532,Juventus,Arsenal,0,0
-2407752,263532,B Dortmund,Man City,0,0
+2407745,263532,Juventus,Arsenal,2.0,3.0
+2407746,263532,B Dortmund,Man City,1.0,3.0
+2407747,263532,B Dortmund,Juventus,1.0,1.0
+2407748,263532,Man City,Arsenal,5.0,0.0
+2407749,263532,Arsenal,B Dortmund,4.0,2.0
+2407750,263532,Man City,Juventus,3.0,0.0
+2407751,263532,Juventus,Arsenal,0.0,0.0
+2407752,263532,B Dortmund,Man City,0.0,0.0
 2407753,263532,B Dortmund,Juventus,,
 2407754,263532,Man City,Arsenal,,
 2407755,263532,Arsenal,B Dortmund,,
@@ -86292,3 +86292,41 @@ id,tournament_id,club1,club2,ht1,ht2
 2407760,263532,Man City,Arsenal,,
 2407761,263532,Arsenal,B Dortmund,,
 2407762,263532,Man City,Juventus,,
+2405655,263521,England,Spain,0,0
+2405656,263521,France,Argentina,1,1
+2405657,263521,Argentina,England,0,3
+2405658,263521,Spain,Germany,2,2
+2405659,263521,Germany,Argentina,1,2
+2405660,263521,England,France,1,3
+2405661,263521,France,Germany,1,1
+2405662,263521,Argentina,Spain,1,2
+2405663,263521,Spain,France,1,0
+2405664,263521,Germany,England,5,1
+2405665,263521,Spain,England,,
+2405666,263521,Argentina,France,,
+2405667,263521,England,Argentina,,
+2405668,263521,Germany,Spain,,
+2405669,263521,Argentina,Germany,,
+2405670,263521,France,England,,
+2405671,263521,Germany,France,,
+2405672,263521,Spain,Argentina,,
+2405673,263521,France,Spain,,
+2405674,263521,England,Germany,,
+2404808,263542,Atleti,Bayern Munchen,2,3
+2407811,263542,Paris,Real Madrid,2,2
+2407812,263542,Paris,Atleti,3,1
+2407813,263542,Real Madrid,Bayern Munchen,0,1
+2407814,263542,Bayern Munchen,Paris,0,1
+2407815,263542,Real Madrid,Atleti,0,3
+2407816,263542,Atleti,Bayern Munchen,0,2
+2407817,263542,Paris,Real Madrid,1,1
+2407818,263542,Paris,Atleti,,
+2407819,263542,Real Madrid,Bayern Munchen,,
+2407820,263542,Bayern Munchen,Paris,,
+2407821,263542,Real Madrid,Atleti,,
+2407822,263542,Atleti,Bayern Munchen,,
+2407823,263542,Paris,Real Madrid,,
+2404823,263542,Paris,Atleti,,
+2404824,263542,Real Madrid,Bayern Munchen,,
+2407824,263542,Bayern Munchen,Paris,,
+2407825,263542,Real Madrid,Atleti,,
