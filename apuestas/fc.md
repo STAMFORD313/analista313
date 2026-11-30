@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 30/11/2026 21:03 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/11/2026 21:33 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## steeffant vs aguuero — 30/11 · 21:20
+## Buu vs steeffant — 30/11 · 21:38
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana steeffant** @ **1.95** (Unibet) · prob 55% vs casas 45% · ventaja +7%
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Buu** @ **3.80** (Unibet) · prob 31% vs casas 23% · ventaja +17%
 
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +17% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 87.142 partidos)  
-Goles esperados: steeffant 4.66 · aguuero 3.70  
-Ganador: steeffant 55% · empate 15% · aguuero 30%  
-Total: más de 8.5 goles 46% · menos 54%  
-Hándicap steeffant: −1.5 42% · −2.5 29%  
+📊 **Escenarios** (Poisson por jugador, 87.166 partidos)  
+Goles esperados: Buu 4.48 · steeffant 5.11  
+Ganador: Buu 31% · empate 14% · steeffant 55%  
+Total: más de 9.5 goles 49% · menos 51%  
+Hándicap steeffant: −1.5 39% · −2.5 27%  
 🔎 **Claves**  
-• Forma: steeffant ✅✅✅❌✅ | aguuero ❌❌✅❌❌  
-• Partidos: steeffant 1100 | aguuero 151  
+• Forma: Buu ✅✅❌✅✅ | steeffant ✅✅✅❌✅  
+• Partidos: Buu 949 | steeffant 1100  
 • Liga: Champions League B 2x6  
-• Unibet: 1 1.95 · X 5.75 · 2 2.20 (sin margen 45%/15%/40%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.95 (+7%) · Paf España 1.95 (+7%)  
+• Unibet: 1 3.80 · X 6.00 · 2 1.38 (sin margen 23%/14%/63%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.80 (+17%) · Paf España 3.80 (+17%)  
 
-## mixes vs Djape — 30/11 · 21:22
+## Mani vs ZORO — 30/11 · 21:43
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Empate** @ **6.25** (Unibet) · prob 17% vs casas 14% · ventaja +9%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **5.75** (Unibet) · prob 19% vs casas 15% · ventaja +8%
 
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 87.142 partidos)  
-Goles esperados: mixes 2.82 · Djape 3.45  
-Ganador: mixes 25% · empate 17% · Djape 57%  
-Total: más de 6.5 goles 44% · menos 56%  
-Hándicap Djape: −1.5 36% · −2.5 22%  
+📊 **Escenarios** (Poisson por jugador, 87.166 partidos)  
+Goles esperados: Mani 2.96 · ZORO 3.22  
+Ganador: Mani 36% · empate 19% · ZORO 45%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap ZORO: −1.5 30% · −2.5 18%  
 🔎 **Claves**  
-• Forma: mixes ❌✅➖❌✅ | Djape ➖✅✅➖✅  
-• Partidos: mixes 442 | Djape 468  
-• Liga: Premier League  
-• Unibet: 1 2.90 · X 6.25 · 2 1.58 (sin margen 30%/14%/56%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.25 (+9%) · Paf España 6.25 (+9%)  
+• Forma: Mani ✅❌✅✅❌ | ZORO ✅✅✅✅✅  
+• Partidos: Mani 1245 | ZORO 1094  
+• Liga: Serie A  
+• Unibet: 1 2.06 · X 5.75 · 2 2.10 (sin margen 43%/15%/42%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.75 (+8%) · Paf España 5.75 (+8%)  
 
-## Joop vs cosske — 30/11 · 21:22
+## Lufy vs Buu — 30/11 · 21:56
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana cosske** @ **1.52** (Unibet) · prob 70% vs casas 58% · ventaja +7%
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Buu** @ **2.07** (Unibet) · prob 54% vs casas 43% · ventaja +12%
 
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 87.142 partidos)  
-Goles esperados: Joop 2.06 · cosske 3.47  
-Ganador: Joop 14% · empate 15% · cosske 70%  
-Total: más de 5.5 goles 48% · menos 52%  
-Hándicap cosske: −1.5 48% · −2.5 31%  
+📊 **Escenarios** (Poisson por jugador, 87.166 partidos)  
+Goles esperados: Lufy 4.70 · Buu 5.63  
+Ganador: Lufy 33% · empate 14% · Buu 54%  
+Total: más de 10.5 goles 46% · menos 54%  
+Hándicap Buu: −1.5 43% · −2.5 31%  
 🔎 **Claves**  
-• Forma: Joop ❌❌❌➖❌ | cosske ➖❌➖✅❌  
-• Partidos: Joop 443 | cosske 386  
-• Liga: Premier League  
-• Unibet: 1 3.85 · X 4.60 · 2 1.52 (sin margen 23%/19%/58%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.52 (+7%) · Paf España 1.52 (+7%)  
+• Forma: Lufy ❌❌❌➖❌ | Buu ✅✅❌✅✅  
+• Partidos: Lufy 1033 | Buu 949  
+• Liga: Champions League B 2x6  
+• Unibet: 1 1.93 · X 7.50 · 2 2.07 (sin margen 46%/12%/43%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.07 (+11%) · Paf España 2.07 (+11%)  
 
