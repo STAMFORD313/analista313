@@ -35192,3 +35192,6 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 194521,134593,fnatic-vs-alliance-cs-30-11-2026,2026-11-30T14:40:00.000+00:00,b,3,6287,Journey Winter 2026,786,8221,fnatic,Alliance,3,de_ancient,786,13.0,8.0
 194522,134593,fnatic-vs-alliance-cs-30-11-2026,2026-11-30T14:40:00.000+00:00,b,3,6287,Journey Winter 2026,786,8221,fnatic,Alliance,2,de_anubis,786,13.0,10.0
 194523,134593,fnatic-vs-alliance-cs-30-11-2026,2026-11-30T14:40:00.000+00:00,b,3,6287,Journey Winter 2026,786,8221,fnatic,Alliance,1,de_inferno,8221,13.0,11.0
+194350,134536,l-g-vs-spirit-academy-30-11-2026,2026-11-30T16:00:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,5933,1309,Leo,Spirit Academy,3,de_ancient,1309,13.0,7.0
+194351,134536,l-g-vs-spirit-academy-30-11-2026,2026-11-30T16:00:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,5933,1309,Leo,Spirit Academy,2,de_nuke,5933,13.0,7.0
+194352,134536,l-g-vs-spirit-academy-30-11-2026,2026-11-30T16:00:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,5933,1309,Leo,Spirit Academy,1,de_dust2,1309,13.0,10.0
