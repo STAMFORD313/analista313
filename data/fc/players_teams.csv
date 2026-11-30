@@ -86548,3 +86548,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2406305,263630,Aston Villa,Nottm Forest,,
 2406306,263630,Man Utd,Aston Villa,,
 2406307,263630,Newcastle,Brighton,,
+2407039,263677,Lyon,Marseille,1,2
+2407040,263677,Monaco,Nice,3,1
+2407041,263677,Nice,Lyon,3,1
+2407042,263677,Marseille,Paris,4,0
+2407043,263677,Paris,Nice,4,1
+2407044,263677,Lyon,Monaco,3,0
+2407045,263677,Monaco,Paris,6,2
+2407046,263677,Nice,Marseille,1,1
+2407047,263677,Marseille,Monaco,,
+2407048,263677,Paris,Lyon,,
+2407049,263677,Marseille,Lyon,,
+2407050,263677,Nice,Monaco,,
+2407051,263677,Lyon,Nice,,
+2407052,263677,Paris,Marseille,,
+2407053,263677,Nice,Paris,,
+2407054,263677,Monaco,Lyon,,
+2407055,263677,Paris,Monaco,,
+2407056,263677,Marseille,Nice,,
+2407057,263677,Monaco,Marseille,,
+2407058,263677,Lyon,Paris,,
