@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 30/11/2026 17:32 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Shinobu vs kanufriev — 30/11 · 17:38
-
-👀 candidata · 🎮⚽ FC 27 · A-League · **Empate** @ **5.75** (Unibet) · prob 18% vs casas 15% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 86.956 partidos)  
-Goles esperados: Shinobu 2.46 · kanufriev 2.89  
-Ganador: Shinobu 22% · empate 19% · kanufriev 60%  
-Total: más de 5.5 goles 45% · menos 55%  
-Hándicap kanufriev: −1.5 32% · −2.5 18%  
-🔎 **Claves**  
-• Forma: Shinobu ✅✅✅❌❌ | kanufriev ✅❌✅➖✅  
-• Partidos: Shinobu 1874 | kanufriev 263  
-• Liga: A-League  
-• Unibet: 1 2.70 · X 5.75 · 2 1.68 (sin margen 33%/15%/52%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.75 (+7%) · Paf España 5.75 (+7%)  
-
-## cosske vs Joop — 30/11 · 18:02
-
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana cosske** @ **1.60** (Unibet) · prob 67% vs casas 55% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 86.956 partidos)  
-Goles esperados: cosske 3.56 · Joop 2.15  
-Ganador: cosske 67% · empate 16% · Joop 17%  
-Total: más de 5.5 goles 51% · menos 49%  
-Hándicap cosske: −1.5 48% · −2.5 31%  
-🔎 **Claves**  
-• Forma: cosske ✅❌✅✅❌ | Joop ❌❌❌➖❌  
-• Partidos: cosske 374 | Joop 431  
-• Liga: Super Lig  
-• Unibet: 1 1.60 · X 3.95 · 2 3.85 (sin margen 55%/22%/23%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.60 (+7%) · Paf España 1.60 (+7%)  
+Actualizado 30/11/2026 18:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Buu vs steeffant — 30/11 · 18:08
 
@@ -58,4 +20,42 @@ Hándicap steeffant: −1.5 41% · −2.5 29%
 • Liga: Champions League B 2x6  
 • Unibet: 1 3.85 · X 6.25 · 2 1.36 (sin margen 22%/14%/64%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 3.85 (+10%) · Paf España 3.85 (+10%)  
+
+## Rodja vs Gaga — 30/11 · 18:20
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Gaga** @ **3.10** (Unibet) · prob 36% vs casas 28% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 86.979 partidos)  
+Goles esperados: Rodja 2.61 · Gaga 2.37  
+Ganador: Rodja 43% · empate 21% · Gaga 36%  
+Total: más de 4.5 goles 56% · menos 44%  
+Hándicap Rodja: −1.5 28% · −2.5 15%  
+🔎 **Claves**  
+• Forma: Rodja ✅❌❌❌➖ | Gaga ✅❌✅✅✅  
+• Partidos: Rodja 1247 | Gaga 1337  
+• Liga: World Cup B  
+• Unibet: 1 1.92 · X 3.30 · 2 3.10 (sin margen 45%/26%/28%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.10 (+12%) · Paf España 3.10 (+12%)  
+
+## Lufy vs Buu — 30/11 · 18:26
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Buu** @ **2.63** (Unibet) · prob 49% vs casas 34% · ventaja +28%
+
+- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 86.979 partidos)  
+Goles esperados: Lufy 5.10 · Buu 5.67  
+Ganador: Lufy 38% · empate 14% · Buu 49%  
+Total: más de 10.5 goles 51% · menos 49%  
+Hándicap Buu: −1.5 39% · −2.5 27%  
+🔎 **Claves**  
+• Forma: Lufy ❌✅✅❌➖ | Buu ➖❌❌❌❌  
+• Partidos: Lufy 1025 | Buu 941  
+• Liga: Champions League B 2x6  
+• Unibet: 1 1.72 · X 5.75 · 2 2.63 (sin margen 51%/15%/33%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.63 (+28%) · Paf España 2.63 (+28%)  
 
