@@ -1,42 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 01/12/2026 07:35 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/12/2026 08:06 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## A1ose vs RuBIX — 01/12 · 07:36
+## Wboy vs LaikingDast — 01/12 · 08:09
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana RuBIX** @ **2.48** (Unibet) · prob 43% vs casas 35% · ventaja +7%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Wboy** @ **2.48** (Unibet) · prob 47% vs casas 35% · ventaja +17%
 
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 87.618 partidos)  
-Goles esperados: A1ose 3.01 · RuBIX 3.26  
-Ganador: A1ose 38% · empate 19% · RuBIX 43%  
-Total: más de 6.5 goles 44% · menos 56%  
-Hándicap RuBIX: −1.5 30% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 87.644 partidos)  
+Goles esperados: Wboy 3.36 · LaikingDast 3.08  
+Ganador: Wboy 47% · empate 18% · LaikingDast 35%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap Wboy: −1.5 31% · −2.5 19%  
 🔎 **Claves**  
-• Forma: A1ose ❌✅❌❌❌ | RuBIX ✅❌✅❌➖  
-• Partidos: A1ose 1367 | RuBIX 577  
+• Forma: Wboy ✅✅✅➖❌ | LaikingDast ❌✅❌✅➖  
+• Partidos: Wboy 1420 | LaikingDast 582  
+• Liga: World Cup A  
+• Unibet: 1 2.48 · X 4.50 · 2 1.92 (sin margen 35%/19%/45%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.48 (+17%) · Paf España 2.48 (+17%)  
+
+## cl1vlind vs v1nn — 01/12 · 08:12
+
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana v1nn** @ **1.88** (Unibet) · prob 56% vs casas 46% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 87.644 partidos)  
+Goles esperados: cl1vlind 3.17 · v1nn 3.94  
+Ganador: cl1vlind 27% · empate 16% · v1nn 56%  
+Total: más de 7.5 goles 42% · menos 58%  
+Hándicap v1nn: −1.5 39% · −2.5 25%  
+🔎 **Claves**  
+• Forma: cl1vlind ✅✅✅➖✅ | v1nn ✅✅❌❌❌  
+• Partidos: cl1vlind 1028 | v1nn 1023  
 • Liga: Europa League  
-• Unibet: 1 2.00 · X 4.00 · 2 2.48 (sin margen 43%/22%/35%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.48 (+7%) · Paf España 2.48 (+7%)  
-
-## crinner vs kamito — 01/12 · 07:38
-
-👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **7.50** (Unibet) · prob 17% vs casas 12% · ventaja +25%
-
-- ✅ Valor: ventaja +25% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 87.618 partidos)  
-Goles esperados: crinner 3.62 · kamito 2.42  
-Ganador: crinner 62% · empate 17% · kamito 21%  
-Total: más de 6.5 goles 40% · menos 60%  
-Hándicap crinner: −1.5 44% · −2.5 29%  
-🔎 **Claves**  
-• Forma: crinner ➖✅✅✅➖ | kamito ❌➖❌❌✅  
-• Partidos: crinner 1308 | kamito 778  
-• Liga: MLS  
-• Unibet: 1 1.19 · X 7.50 · 2 5.75 (sin margen 73%/12%/15%) · ventaja +25%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.50 (+25%) · Paf España 7.50 (+25%)  
+• Unibet: 1 2.80 · X 3.85 · 2 1.88 (sin margen 31%/23%/46%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.88 (+6%) · Paf España 1.88 (+6%)  
 

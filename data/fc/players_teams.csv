@@ -87650,14 +87650,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2409141,263779,Man City,Liverpool,,
 2409142,263779,Arsenal,Man City,,
 2409143,263779,Tottenham,Chelsea,,
-2408154,263732,England,Argentina,0,1
-2408155,263732,Spain,France,0,0
-2408156,263732,France,England,1,2
-2408157,263732,Argentina,Brazil,4,0
-2408158,263732,Brazil,France,1,2
-2408159,263732,England,Spain,0,3
-2408160,263732,Spain,Brazil,2,2
-2408161,263732,France,Argentina,1,3
+2408154,263732,England,Argentina,0.0,1.0
+2408155,263732,Spain,France,0.0,0.0
+2408156,263732,France,England,1.0,2.0
+2408157,263732,Argentina,Brazil,4.0,0.0
+2408158,263732,Brazil,France,1.0,2.0
+2408159,263732,England,Spain,0.0,3.0
+2408160,263732,Spain,Brazil,2.0,2.0
+2408161,263732,France,Argentina,1.0,3.0
 2408162,263732,Argentina,Spain,,
 2408163,263732,Brazil,England,,
 2408164,263732,Argentina,England,,
@@ -87670,14 +87670,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2408171,263732,Argentina,France,,
 2408172,263732,Spain,Argentina,,
 2408173,263732,England,Brazil,,
-2408394,263761,Inter Miami CF,Atlanta United,0,1
-2408395,263761,LA Galaxy,Los Angeles FC,0,2
-2408396,263761,Los Angeles FC,Inter Miami CF,1,4
-2408397,263761,Atlanta United,Seattle Sounders FC,2,1
-2408398,263761,Seattle Sounders FC,Los Angeles FC,1,3
-2408399,263761,Inter Miami CF,LA Galaxy,0,2
-2408400,263761,LA Galaxy,Seattle Sounders FC,0,2
-2408401,263761,Los Angeles FC,Atlanta United,2,0
+2408394,263761,Inter Miami CF,Atlanta United,0.0,1.0
+2408395,263761,LA Galaxy,Los Angeles FC,0.0,2.0
+2408396,263761,Los Angeles FC,Inter Miami CF,1.0,4.0
+2408397,263761,Atlanta United,Seattle Sounders FC,2.0,1.0
+2408398,263761,Seattle Sounders FC,Los Angeles FC,1.0,3.0
+2408399,263761,Inter Miami CF,LA Galaxy,0.0,2.0
+2408400,263761,LA Galaxy,Seattle Sounders FC,0.0,2.0
+2408401,263761,Los Angeles FC,Atlanta United,2.0,0.0
 2408402,263761,Atlanta United,LA Galaxy,,
 2408403,263761,Seattle Sounders FC,Inter Miami CF,,
 2408404,263761,Atlanta United,Inter Miami CF,,
@@ -87690,18 +87690,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2408411,263761,Atlanta United,Los Angeles FC,,
 2408412,263761,LA Galaxy,Atlanta United,,
 2408413,263761,Inter Miami CF,Seattle Sounders FC,,
-2409284,263789,Bayern Munchen,Frankfurt,2,1
-2409285,263789,Stuttgart,Leipzig,2,3
-2409286,263789,Leipzig,Bayern Munchen,2,0
-2409287,263789,Frankfurt,B Dortmund,2,1
-2409288,263789,B Dortmund,Leipzig,3,1
-2409289,263789,Bayern Munchen,Stuttgart,2,0
-2409290,263789,Stuttgart,B Dortmund,2,2
-2409291,263789,Leipzig,Frankfurt,1,1
-2409292,263789,Frankfurt,Stuttgart,1,1
-2409293,263789,B Dortmund,Bayern Munchen,2,2
-2409294,263789,Frankfurt,Bayern Munchen,0,0
-2409295,263789,Leipzig,Stuttgart,0,1
+2409284,263789,Bayern Munchen,Frankfurt,2.0,1.0
+2409285,263789,Stuttgart,Leipzig,2.0,3.0
+2409286,263789,Leipzig,Bayern Munchen,2.0,0.0
+2409287,263789,Frankfurt,B Dortmund,2.0,1.0
+2409288,263789,B Dortmund,Leipzig,3.0,1.0
+2409289,263789,Bayern Munchen,Stuttgart,2.0,0.0
+2409290,263789,Stuttgart,B Dortmund,2.0,2.0
+2409291,263789,Leipzig,Frankfurt,1.0,1.0
+2409292,263789,Frankfurt,Stuttgart,1.0,1.0
+2409293,263789,B Dortmund,Bayern Munchen,2.0,2.0
+2409294,263789,Frankfurt,Bayern Munchen,0.0,0.0
+2409295,263789,Leipzig,Stuttgart,0.0,1.0
 2409296,263789,Bayern Munchen,Leipzig,,
 2409297,263789,B Dortmund,Frankfurt,,
 2409298,263789,Leipzig,B Dortmund,,
@@ -87710,3 +87710,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2409301,263789,Frankfurt,Leipzig,,
 2409302,263789,Stuttgart,Frankfurt,,
 2409303,263789,Bayern Munchen,B Dortmund,,
+2408234,263744,Salzburg,Roma,2,1
+2408235,263744,Porto,Aston Villa,1,3
+2408236,263744,Aston Villa,Salzburg,0,3
+2408237,263744,Roma,Fenerbahce,1,1
+2408238,263744,Fenerbahce,Aston Villa,2,1
+2408239,263744,Salzburg,Porto,0,1
+2408240,263744,Porto,Fenerbahce,1,1
+2408241,263744,Aston Villa,Roma,2,2
+2408242,263744,Roma,Porto,4,1
+2408243,263744,Fenerbahce,Salzburg,0,0
+2408244,263744,Roma,Salzburg,2,1
+2408245,263744,Aston Villa,Porto,1,0
+2408246,263744,Salzburg,Aston Villa,,
+2408247,263744,Fenerbahce,Roma,,
+2408248,263744,Aston Villa,Fenerbahce,,
+2408249,263744,Porto,Salzburg,,
+2408250,263744,Fenerbahce,Porto,,
+2408251,263744,Roma,Aston Villa,,
+2408252,263744,Porto,Roma,,
+2408253,263744,Salzburg,Fenerbahce,,
