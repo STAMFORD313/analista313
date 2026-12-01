@@ -35201,3 +35201,8 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 194355,134537,hype-tech-vs-lunacy-team-30-11-2026,2026-11-30T19:30:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,25790,25636,Hype Tech,Lunacy,1,de_inferno,25790,13.0,10.0
 194088,134429,nemiga-vs-mibr-01-12-2026,2026-12-01T06:00:00.000+00:00,s,3,6268,PGL Major Singapore 2026 Stage 2,655,755,Nemiga,MIBR,2,de_ancient,655,16.0,14.0
 194089,134429,nemiga-vs-mibr-01-12-2026,2026-12-01T06:00:00.000+00:00,s,3,6268,PGL Major Singapore 2026 Stage 2,655,755,Nemiga,MIBR,1,de_anubis,655,13.0,7.0
+194093,134431,100-thieves-vs-flyquest-01-12-2026,2026-12-01T08:25:00.000+00:00,s,3,6268,PGL Major Singapore 2026 Stage 2,464,10398,100 Thieves,FlyQuest,3,de_ancient,464,13.0,1.0
+194094,134431,100-thieves-vs-flyquest-01-12-2026,2026-12-01T08:25:00.000+00:00,s,3,6268,PGL Major Singapore 2026 Stage 2,464,10398,100 Thieves,FlyQuest,2,de_dust2,10398,13.0,10.0
+194095,134431,100-thieves-vs-flyquest-01-12-2026,2026-12-01T08:25:00.000+00:00,s,3,6268,PGL Major Singapore 2026 Stage 2,464,10398,100 Thieves,FlyQuest,1,de_cache,464,13.0,5.0
+195200,134982,hype-tech-vs-basement-boys-01-12-2026,2026-12-01T09:00:00.000+00:00,b,3,5631,CCT Europe 2026 Series 16,25790,19881,Hype Tech,BASEMENT BOYS,2,de_mirage,25790,13.0,11.0
+195201,134982,hype-tech-vs-basement-boys-01-12-2026,2026-12-01T09:00:00.000+00:00,b,3,5631,CCT Europe 2026 Series 16,25790,19881,Hype Tech,BASEMENT BOYS,1,de_cache,25790,13.0,4.0
