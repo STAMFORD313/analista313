@@ -1,24 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 01/12/2026 02:05 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Grellz vs reddevil — 01/12 · 02:27
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Grellz** @ **1.27** (cuota justa (sin casa)) · prob 78% vs casas 78% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 87.332 partidos)  
-Goles esperados: Grellz 4.38 · reddevil 2.12  
-Ganador: Grellz 78% · empate 11% · reddevil 10%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap Grellz: −1.5 61% · −2.5 45%  
-🔎 **Claves**  
-• Forma: Grellz ➖➖➖✅❌ | reddevil ✅✅❌❌❌  
-• Partidos: Grellz 1251 | reddevil 272  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+Actualizado 01/12/2026 02:34 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## k0mych vs Solya — 01/12 · 02:50
 
@@ -55,6 +37,25 @@ Hándicap tizzy: −1.5 76% · −2.5 62%
 • Partidos: tizzy 626 | reddevil 272  
 • Liga: Champions League B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## DangerDim77 vs R0ge — 01/12 · 02:52
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana DangerDim77** @ **2.07** (Unibet) · prob 51% vs casas 42% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 87.395 partidos)  
+Goles esperados: DangerDim77 2.86 · R0ge 2.46  
+Ganador: DangerDim77 51% · empate 20% · R0ge 29%  
+Total: más de 5.5 goles 44% · menos 56%  
+Hándicap DangerDim77: −1.5 31% · −2.5 18%  
+🔎 **Claves**  
+• Forma: DangerDim77 ✅❌✅✅❌ | R0ge ➖❌➖❌➖  
+• Partidos: DangerDim77 744 | R0ge 750  
+• Liga: Champions League A  
+• Unibet: 1 2.07 · X 4.60 · 2 2.25 (sin margen 42%/19%/39%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.07 (+6%) · Paf España 2.07 (+6%)  
 
 ## reddevil vs Kavviro — 01/12 · 03:03
 
