@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 01/12/2026 21:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/12/2026 21:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Sociedad vs Real Madrid — 02/12 · 19:00
 
@@ -1864,6 +1864,8 @@ Faltas 11.2 - 12.2: total +22.5 55% · Aston Villa +11.5 44% · Everton +12.5 44
 Tiros a puerta 5.2 - 3.7: total +9.5 40% · Aston Villa +5.5 41% · Everton +4.5 32%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Aston Villa + Menos de 4.5 tiros a puerta de Everton + Menos de 4.5 córners de Everton → prob. 35%, cuota justa 2.83 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Aston Villa + Menos de 4.5 tiros a puerta de Everton + Menos de 4.5 córners de Everton + Menos de 11.5 faltas de Aston Villa + Menos de 2.5 goles → prob. 12%, cuota justa 8.04  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 35% · ventaja -2%  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Everton + Menos de 4.5 córners de Everton + Menos de 2.5 goles): cuota Unibet aprox. 4.65 (producto de piernas) · prob. 28% · ventaja +30% → 1 u en la banca de simulación  
 
 ## Bournemouth vs Brighton — 02/12 · 21:15
 
@@ -1889,6 +1891,7 @@ Faltas 10.5 - 12.1: total +22.5 49% · Bournemouth +11.5 36% · Brighton +12.5 4
 Tiros a puerta 5.0 - 3.9: total +9.5 40% · Bournemouth +5.5 38% · Brighton +4.5 36%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Bournemouth + Menos de 11.5 faltas de Bournemouth + Menos de 4.5 tiros a puerta de Brighton → prob. 32%, cuota justa 3.17 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Bournemouth + Menos de 11.5 faltas de Bournemouth + Menos de 4.5 tiros a puerta de Brighton + Menos de 10.5 córners → prob. 19%, cuota justa 5.38  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Bournemouth + Menos de 10.5 córners): cuota Unibet aprox. 2.72 (producto de piernas) · prob. 44% · ventaja +19% → 1 u en la banca de simulación  
 
 ## Brentford vs Arsenal — 02/12 · 21:15
 
@@ -1914,6 +1917,7 @@ Faltas 11.6 - 9.7: total +22.5 39% · Brentford +11.5 49% · Arsenal +12.5 19%
 Tiros a puerta 3.3 - 4.6: total +9.5 27% · Brentford +5.5 12% · Arsenal +4.5 47%  
 🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Brentford + Menos de 12.5 faltas de Arsenal + Menos de 5.5 córners de Brentford → prob. 54%, cuota justa 1.86 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 5.5 tiros a puerta de Brentford + Menos de 12.5 faltas de Arsenal + Menos de 5.5 córners de Brentford + Menos de 2.5 tarjetas de Arsenal → prob. 40%, cuota justa 2.50  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Brentford + Menos de 5.5 córners de Brentford): cuota Unibet aprox. 1.65 (producto de piernas) · prob. 67% · ventaja +10% → 1 u en la banca de simulación  
 
 ## Newcastle vs Man United — 02/12 · 21:15
 
@@ -1940,6 +1944,480 @@ Tiros a puerta 4.9 - 4.4: total +9.5 45% · Newcastle +5.5 36% · Man United +4.
 🧩 Crear apuesta: Menos de 12.5 faltas de Man United + Menos de 2.5 tarjetas de Newcastle + Menos de 5.5 tiros a puerta de Newcastle → prob. 31%, cuota justa 3.28 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 12.5 faltas de Man United + Menos de 2.5 tarjetas de Newcastle + Menos de 5.5 tiros a puerta de Newcastle + Más de 2.5 goles → prob. 15%, cuota justa 6.56  
 
+## Aston Villa vs Everton — 02/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Más de 1.5 córners de Everton** @ **1.07** (Unibet) · prob 86% vs casas 85% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.54 - 0.94)  
+1 49% · X 28% · 2 23%  
+1X 77% · X2 51% · 12 72%  
++1.5 71% · +2.5 45% · +3.5 24% · Ambos marcan 48%  
+Marcadores: 1-1 13% · 1-0 12% · 2-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Aston Villa ✅➖➖➖➖ | Everton ❌✅✅❌➖  
+• H2H: 36 desde 2005: 15V-13E-8D · 2.9 goles/partido · +2.5 en 56%  
+• Bajas: Aston Villa: 2 fuera, 0 duda (Matteo Ruggeri, Amadou Onana); Everton: 1 fuera, 0 duda (James Tarkowski)  
+• Favorito de las casas: Aston Villa @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 4.0: total +10.5 45% · Aston Villa +5.5 55% · Everton +4.5 38%  
+Tarjetas 1.7 - 2.5: total +4.5 40% · Aston Villa +2.5 23% · Everton +2.5 45%  
+Faltas 11.2 - 12.2: total +22.5 55% · Aston Villa +11.5 44% · Everton +12.5 44%  
+Tiros a puerta 5.2 - 3.7: total +9.5 40% · Aston Villa +5.5 41% · Everton +4.5 32%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Aston Villa + Menos de 4.5 tiros a puerta de Everton + Menos de 4.5 córners de Everton → prob. 35%, cuota justa 2.83 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Aston Villa + Menos de 4.5 tiros a puerta de Everton + Menos de 4.5 córners de Everton + Menos de 11.5 faltas de Aston Villa + Menos de 2.5 goles → prob. 12%, cuota justa 8.04  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 35% · ventaja -2%  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Everton + Menos de 4.5 córners de Everton + Menos de 2.5 goles): cuota Unibet aprox. 4.65 (producto de piernas) · prob. 28% · ventaja +30% → 1 u en la banca de simulación  
+
+## Aston Villa vs Everton — 02/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Menos de 4.5 córners de Everton** @ **1.58** (Unibet) · prob 60% vs casas 58% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.54 - 0.94)  
+1 49% · X 28% · 2 23%  
+1X 77% · X2 51% · 12 72%  
++1.5 71% · +2.5 45% · +3.5 24% · Ambos marcan 48%  
+Marcadores: 1-1 13% · 1-0 12% · 2-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Aston Villa ✅➖➖➖➖ | Everton ❌✅✅❌➖  
+• H2H: 36 desde 2005: 15V-13E-8D · 2.9 goles/partido · +2.5 en 56%  
+• Bajas: Aston Villa: 2 fuera, 0 duda (Matteo Ruggeri, Amadou Onana); Everton: 1 fuera, 0 duda (James Tarkowski)  
+• Favorito de las casas: Aston Villa @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 4.0: total +10.5 45% · Aston Villa +5.5 55% · Everton +4.5 38%  
+Tarjetas 1.7 - 2.5: total +4.5 40% · Aston Villa +2.5 23% · Everton +2.5 45%  
+Faltas 11.2 - 12.2: total +22.5 55% · Aston Villa +11.5 44% · Everton +12.5 44%  
+Tiros a puerta 5.2 - 3.7: total +9.5 40% · Aston Villa +5.5 41% · Everton +4.5 32%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Aston Villa + Menos de 4.5 tiros a puerta de Everton + Menos de 4.5 córners de Everton → prob. 35%, cuota justa 2.83 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Aston Villa + Menos de 4.5 tiros a puerta de Everton + Menos de 4.5 córners de Everton + Menos de 11.5 faltas de Aston Villa + Menos de 2.5 goles → prob. 12%, cuota justa 8.04  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 35% · ventaja -2%  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Everton + Menos de 4.5 córners de Everton + Menos de 2.5 goles): cuota Unibet aprox. 4.65 (producto de piernas) · prob. 28% · ventaja +30% → 1 u en la banca de simulación  
+
+## Aston Villa vs Everton — 02/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Más de 8.5 córners** @ **1.42** (Unibet) · prob 66% vs casas 65% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.54 - 0.94)  
+1 49% · X 28% · 2 23%  
+1X 77% · X2 51% · 12 72%  
++1.5 71% · +2.5 45% · +3.5 24% · Ambos marcan 48%  
+Marcadores: 1-1 13% · 1-0 12% · 2-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Aston Villa ✅➖➖➖➖ | Everton ❌✅✅❌➖  
+• H2H: 36 desde 2005: 15V-13E-8D · 2.9 goles/partido · +2.5 en 56%  
+• Bajas: Aston Villa: 2 fuera, 0 duda (Matteo Ruggeri, Amadou Onana); Everton: 1 fuera, 0 duda (James Tarkowski)  
+• Favorito de las casas: Aston Villa @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 4.0: total +10.5 45% · Aston Villa +5.5 55% · Everton +4.5 38%  
+Tarjetas 1.7 - 2.5: total +4.5 40% · Aston Villa +2.5 23% · Everton +2.5 45%  
+Faltas 11.2 - 12.2: total +22.5 55% · Aston Villa +11.5 44% · Everton +12.5 44%  
+Tiros a puerta 5.2 - 3.7: total +9.5 40% · Aston Villa +5.5 41% · Everton +4.5 32%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Aston Villa + Menos de 4.5 tiros a puerta de Everton + Menos de 4.5 córners de Everton → prob. 35%, cuota justa 2.83 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Aston Villa + Menos de 4.5 tiros a puerta de Everton + Menos de 4.5 córners de Everton + Menos de 11.5 faltas de Aston Villa + Menos de 2.5 goles → prob. 12%, cuota justa 8.04  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 35% · ventaja -2%  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Everton + Menos de 4.5 córners de Everton + Menos de 2.5 goles): cuota Unibet aprox. 4.65 (producto de piernas) · prob. 28% · ventaja +30% → 1 u en la banca de simulación  
+
+## Aston Villa vs Everton — 02/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Menos de 13.5 córners** @ **1.13** (Unibet) · prob 82% vs casas 81% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.54 - 0.94)  
+1 49% · X 28% · 2 23%  
+1X 77% · X2 51% · 12 72%  
++1.5 71% · +2.5 45% · +3.5 24% · Ambos marcan 48%  
+Marcadores: 1-1 13% · 1-0 12% · 2-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Aston Villa ✅➖➖➖➖ | Everton ❌✅✅❌➖  
+• H2H: 36 desde 2005: 15V-13E-8D · 2.9 goles/partido · +2.5 en 56%  
+• Bajas: Aston Villa: 2 fuera, 0 duda (Matteo Ruggeri, Amadou Onana); Everton: 1 fuera, 0 duda (James Tarkowski)  
+• Favorito de las casas: Aston Villa @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 4.0: total +10.5 45% · Aston Villa +5.5 55% · Everton +4.5 38%  
+Tarjetas 1.7 - 2.5: total +4.5 40% · Aston Villa +2.5 23% · Everton +2.5 45%  
+Faltas 11.2 - 12.2: total +22.5 55% · Aston Villa +11.5 44% · Everton +12.5 44%  
+Tiros a puerta 5.2 - 3.7: total +9.5 40% · Aston Villa +5.5 41% · Everton +4.5 32%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Aston Villa + Menos de 4.5 tiros a puerta de Everton + Menos de 4.5 córners de Everton → prob. 35%, cuota justa 2.83 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Aston Villa + Menos de 4.5 tiros a puerta de Everton + Menos de 4.5 córners de Everton + Menos de 11.5 faltas de Aston Villa + Menos de 2.5 goles → prob. 12%, cuota justa 8.04  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 35% · ventaja -2%  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Everton + Menos de 4.5 córners de Everton + Menos de 2.5 goles): cuota Unibet aprox. 4.65 (producto de piernas) · prob. 28% · ventaja +30% → 1 u en la banca de simulación  
+
+## Aston Villa vs Everton — 02/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Más de 6.5 córners de Aston Villa** @ **2.45** (Unibet) · prob 40% vs casas 38% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.54 - 0.94)  
+1 49% · X 28% · 2 23%  
+1X 77% · X2 51% · 12 72%  
++1.5 71% · +2.5 45% · +3.5 24% · Ambos marcan 48%  
+Marcadores: 1-1 13% · 1-0 12% · 2-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Aston Villa ✅➖➖➖➖ | Everton ❌✅✅❌➖  
+• H2H: 36 desde 2005: 15V-13E-8D · 2.9 goles/partido · +2.5 en 56%  
+• Bajas: Aston Villa: 2 fuera, 0 duda (Matteo Ruggeri, Amadou Onana); Everton: 1 fuera, 0 duda (James Tarkowski)  
+• Favorito de las casas: Aston Villa @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 4.0: total +10.5 45% · Aston Villa +5.5 55% · Everton +4.5 38%  
+Tarjetas 1.7 - 2.5: total +4.5 40% · Aston Villa +2.5 23% · Everton +2.5 45%  
+Faltas 11.2 - 12.2: total +22.5 55% · Aston Villa +11.5 44% · Everton +12.5 44%  
+Tiros a puerta 5.2 - 3.7: total +9.5 40% · Aston Villa +5.5 41% · Everton +4.5 32%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Aston Villa + Menos de 4.5 tiros a puerta de Everton + Menos de 4.5 córners de Everton → prob. 35%, cuota justa 2.83 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Aston Villa + Menos de 4.5 tiros a puerta de Everton + Menos de 4.5 córners de Everton + Menos de 11.5 faltas de Aston Villa + Menos de 2.5 goles → prob. 12%, cuota justa 8.04  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 35% · ventaja -2%  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Everton + Menos de 4.5 córners de Everton + Menos de 2.5 goles): cuota Unibet aprox. 4.65 (producto de piernas) · prob. 28% · ventaja +30% → 1 u en la banca de simulación  
+
+## Aston Villa vs Everton — 02/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Menos de 9.5 córners de Aston Villa** @ **1.07** (Unibet) · prob 85% vs casas 85% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.54 - 0.94)  
+1 49% · X 28% · 2 23%  
+1X 77% · X2 51% · 12 72%  
++1.5 71% · +2.5 45% · +3.5 24% · Ambos marcan 48%  
+Marcadores: 1-1 13% · 1-0 12% · 2-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Aston Villa ✅➖➖➖➖ | Everton ❌✅✅❌➖  
+• H2H: 36 desde 2005: 15V-13E-8D · 2.9 goles/partido · +2.5 en 56%  
+• Bajas: Aston Villa: 2 fuera, 0 duda (Matteo Ruggeri, Amadou Onana); Everton: 1 fuera, 0 duda (James Tarkowski)  
+• Favorito de las casas: Aston Villa @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 4.0: total +10.5 45% · Aston Villa +5.5 55% · Everton +4.5 38%  
+Tarjetas 1.7 - 2.5: total +4.5 40% · Aston Villa +2.5 23% · Everton +2.5 45%  
+Faltas 11.2 - 12.2: total +22.5 55% · Aston Villa +11.5 44% · Everton +12.5 44%  
+Tiros a puerta 5.2 - 3.7: total +9.5 40% · Aston Villa +5.5 41% · Everton +4.5 32%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Aston Villa + Menos de 4.5 tiros a puerta de Everton + Menos de 4.5 córners de Everton → prob. 35%, cuota justa 2.83 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Aston Villa + Menos de 4.5 tiros a puerta de Everton + Menos de 4.5 córners de Everton + Menos de 11.5 faltas de Aston Villa + Menos de 2.5 goles → prob. 12%, cuota justa 8.04  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 35% · ventaja -2%  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Everton + Menos de 4.5 córners de Everton + Menos de 2.5 goles): cuota Unibet aprox. 4.65 (producto de piernas) · prob. 28% · ventaja +30% → 1 u en la banca de simulación  
+
+## Bournemouth vs Brighton — 02/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Más de 3.5 córners de Bournemouth** @ **1.29** (Unibet) · prob 73% vs casas 71% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 1.17)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Bournemouth ✅✅✅✅✅ | Brighton ❌✅✅❌❌  
+• H2H: 18 desde 2013: 8V-4E-6D · 2.9 goles/partido · +2.5 en 56%  
+• Bajas: Bournemouth: 2 fuera, 1 duda (Justin Kluivert, Alex Toth); Brighton: 6 fuera, 2 duda (Costinha, M. Junior Yalcouye, Zadok Yohanna)  
+• Favorito de las casas: Bournemouth @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.3: total +10.5 40% · Bournemouth +5.5 47% · Brighton +4.5 41%  
+Tarjetas 1.8 - 2.3: total +4.5 39% · Bournemouth +2.5 27% · Brighton +2.5 41%  
+Faltas 10.5 - 12.1: total +22.5 49% · Bournemouth +11.5 36% · Brighton +12.5 44%  
+Tiros a puerta 5.0 - 3.9: total +9.5 40% · Bournemouth +5.5 38% · Brighton +4.5 36%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Bournemouth + Menos de 11.5 faltas de Bournemouth + Menos de 4.5 tiros a puerta de Brighton → prob. 32%, cuota justa 3.17 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Bournemouth + Menos de 11.5 faltas de Bournemouth + Menos de 4.5 tiros a puerta de Brighton + Menos de 10.5 córners → prob. 19%, cuota justa 5.38  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Bournemouth + Menos de 10.5 córners): cuota Unibet aprox. 2.72 (producto de piernas) · prob. 44% · ventaja +19% → 1 u en la banca de simulación  
+
+## Bournemouth vs Brighton — 02/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Menos de 9.5 córners de Bournemouth** @ **1.05** (Unibet) · prob 88% vs casas 87% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 1.17)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Bournemouth ✅✅✅✅✅ | Brighton ❌✅✅❌❌  
+• H2H: 18 desde 2013: 8V-4E-6D · 2.9 goles/partido · +2.5 en 56%  
+• Bajas: Bournemouth: 2 fuera, 1 duda (Justin Kluivert, Alex Toth); Brighton: 6 fuera, 2 duda (Costinha, M. Junior Yalcouye, Zadok Yohanna)  
+• Favorito de las casas: Bournemouth @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.3: total +10.5 40% · Bournemouth +5.5 47% · Brighton +4.5 41%  
+Tarjetas 1.8 - 2.3: total +4.5 39% · Bournemouth +2.5 27% · Brighton +2.5 41%  
+Faltas 10.5 - 12.1: total +22.5 49% · Bournemouth +11.5 36% · Brighton +12.5 44%  
+Tiros a puerta 5.0 - 3.9: total +9.5 40% · Bournemouth +5.5 38% · Brighton +4.5 36%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Bournemouth + Menos de 11.5 faltas de Bournemouth + Menos de 4.5 tiros a puerta de Brighton → prob. 32%, cuota justa 3.17 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Bournemouth + Menos de 11.5 faltas de Bournemouth + Menos de 4.5 tiros a puerta de Brighton + Menos de 10.5 córners → prob. 19%, cuota justa 5.38  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Bournemouth + Menos de 10.5 córners): cuota Unibet aprox. 2.72 (producto de piernas) · prob. 44% · ventaja +19% → 1 u en la banca de simulación  
+
+## Bournemouth vs Brighton — 02/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Más de 6.5 córners** @ **1.11** (Unibet) · prob 84% vs casas 82% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 1.17)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Bournemouth ✅✅✅✅✅ | Brighton ❌✅✅❌❌  
+• H2H: 18 desde 2013: 8V-4E-6D · 2.9 goles/partido · +2.5 en 56%  
+• Bajas: Bournemouth: 2 fuera, 1 duda (Justin Kluivert, Alex Toth); Brighton: 6 fuera, 2 duda (Costinha, M. Junior Yalcouye, Zadok Yohanna)  
+• Favorito de las casas: Bournemouth @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.3: total +10.5 40% · Bournemouth +5.5 47% · Brighton +4.5 41%  
+Tarjetas 1.8 - 2.3: total +4.5 39% · Bournemouth +2.5 27% · Brighton +2.5 41%  
+Faltas 10.5 - 12.1: total +22.5 49% · Bournemouth +11.5 36% · Brighton +12.5 44%  
+Tiros a puerta 5.0 - 3.9: total +9.5 40% · Bournemouth +5.5 38% · Brighton +4.5 36%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Bournemouth + Menos de 11.5 faltas de Bournemouth + Menos de 4.5 tiros a puerta de Brighton → prob. 32%, cuota justa 3.17 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Bournemouth + Menos de 11.5 faltas de Bournemouth + Menos de 4.5 tiros a puerta de Brighton + Menos de 10.5 córners → prob. 19%, cuota justa 5.38  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Bournemouth + Menos de 10.5 córners): cuota Unibet aprox. 2.72 (producto de piernas) · prob. 44% · ventaja +19% → 1 u en la banca de simulación  
+
+## Bournemouth vs Brighton — 02/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Menos de 12.5 córners** @ **1.24** (Unibet) · prob 76% vs casas 74% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 1.17)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Bournemouth ✅✅✅✅✅ | Brighton ❌✅✅❌❌  
+• H2H: 18 desde 2013: 8V-4E-6D · 2.9 goles/partido · +2.5 en 56%  
+• Bajas: Bournemouth: 2 fuera, 1 duda (Justin Kluivert, Alex Toth); Brighton: 6 fuera, 2 duda (Costinha, M. Junior Yalcouye, Zadok Yohanna)  
+• Favorito de las casas: Bournemouth @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.3: total +10.5 40% · Bournemouth +5.5 47% · Brighton +4.5 41%  
+Tarjetas 1.8 - 2.3: total +4.5 39% · Bournemouth +2.5 27% · Brighton +2.5 41%  
+Faltas 10.5 - 12.1: total +22.5 49% · Bournemouth +11.5 36% · Brighton +12.5 44%  
+Tiros a puerta 5.0 - 3.9: total +9.5 40% · Bournemouth +5.5 38% · Brighton +4.5 36%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Bournemouth + Menos de 11.5 faltas de Bournemouth + Menos de 4.5 tiros a puerta de Brighton → prob. 32%, cuota justa 3.17 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Bournemouth + Menos de 11.5 faltas de Bournemouth + Menos de 4.5 tiros a puerta de Brighton + Menos de 10.5 córners → prob. 19%, cuota justa 5.38  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Bournemouth + Menos de 10.5 córners): cuota Unibet aprox. 2.72 (producto de piernas) · prob. 44% · ventaja +19% → 1 u en la banca de simulación  
+
+## Bournemouth vs Brighton — 02/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Menos de 4.5 córners de Brighton** @ **1.74** (Unibet) · prob 56% vs casas 53% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 1.17)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Bournemouth ✅✅✅✅✅ | Brighton ❌✅✅❌❌  
+• H2H: 18 desde 2013: 8V-4E-6D · 2.9 goles/partido · +2.5 en 56%  
+• Bajas: Bournemouth: 2 fuera, 1 duda (Justin Kluivert, Alex Toth); Brighton: 6 fuera, 2 duda (Costinha, M. Junior Yalcouye, Zadok Yohanna)  
+• Favorito de las casas: Bournemouth @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.3: total +10.5 40% · Bournemouth +5.5 47% · Brighton +4.5 41%  
+Tarjetas 1.8 - 2.3: total +4.5 39% · Bournemouth +2.5 27% · Brighton +2.5 41%  
+Faltas 10.5 - 12.1: total +22.5 49% · Bournemouth +11.5 36% · Brighton +12.5 44%  
+Tiros a puerta 5.0 - 3.9: total +9.5 40% · Bournemouth +5.5 38% · Brighton +4.5 36%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Bournemouth + Menos de 11.5 faltas de Bournemouth + Menos de 4.5 tiros a puerta de Brighton → prob. 32%, cuota justa 3.17 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Bournemouth + Menos de 11.5 faltas de Bournemouth + Menos de 4.5 tiros a puerta de Brighton + Menos de 10.5 córners → prob. 19%, cuota justa 5.38  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Bournemouth + Menos de 10.5 córners): cuota Unibet aprox. 2.72 (producto de piernas) · prob. 44% · ventaja +19% → 1 u en la banca de simulación  
+
+## Bournemouth vs Brighton — 02/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Más de 1.5 córners de Brighton** @ **1.04** (Unibet) · prob 88% vs casas 87% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 1.17)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Bournemouth ✅✅✅✅✅ | Brighton ❌✅✅❌❌  
+• H2H: 18 desde 2013: 8V-4E-6D · 2.9 goles/partido · +2.5 en 56%  
+• Bajas: Bournemouth: 2 fuera, 1 duda (Justin Kluivert, Alex Toth); Brighton: 6 fuera, 2 duda (Costinha, M. Junior Yalcouye, Zadok Yohanna)  
+• Favorito de las casas: Bournemouth @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.3: total +10.5 40% · Bournemouth +5.5 47% · Brighton +4.5 41%  
+Tarjetas 1.8 - 2.3: total +4.5 39% · Bournemouth +2.5 27% · Brighton +2.5 41%  
+Faltas 10.5 - 12.1: total +22.5 49% · Bournemouth +11.5 36% · Brighton +12.5 44%  
+Tiros a puerta 5.0 - 3.9: total +9.5 40% · Bournemouth +5.5 38% · Brighton +4.5 36%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Bournemouth + Menos de 11.5 faltas de Bournemouth + Menos de 4.5 tiros a puerta de Brighton → prob. 32%, cuota justa 3.17 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Bournemouth + Menos de 11.5 faltas de Bournemouth + Menos de 4.5 tiros a puerta de Brighton + Menos de 10.5 córners → prob. 19%, cuota justa 5.38  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Bournemouth + Menos de 10.5 córners): cuota Unibet aprox. 2.72 (producto de piernas) · prob. 44% · ventaja +19% → 1 u en la banca de simulación  
+
+## Brentford vs Arsenal — 02/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Más de 6.5 córners** @ **1.14** (Unibet) · prob 81% vs casas 80% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.08 - 1.55)  
+1 21% · X 27% · 2 52%  
+1X 48% · X2 79% · 12 73%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 11% · 1-2 9% · 0-2 9%  
+🔎 **Claves**  
+• Forma: Brentford ➖✅❌✅✅ | Arsenal ✅✅✅➖➖  
+• H2H: 10 desde 2021: 1V-3E-6D · 2.4 goles/partido · +2.5 en 40%  
+• Bajas: Brentford: 4 fuera, 1 duda (Igor Thiago, Aaron Hickey, Nathan Collins); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)  
+• Favorito de las casas: Arsenal @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 4.1 - 5.4: total +10.5 36% · Brentford +5.5 26% · Arsenal +4.5 58%  
+Tarjetas 2.1 - 2.0: total +4.5 39% · Brentford +2.5 36% · Arsenal +2.5 31%  
+Faltas 11.6 - 9.7: total +22.5 39% · Brentford +11.5 49% · Arsenal +12.5 19%  
+Tiros a puerta 3.3 - 4.6: total +9.5 27% · Brentford +5.5 12% · Arsenal +4.5 47%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Brentford + Menos de 12.5 faltas de Arsenal + Menos de 5.5 córners de Brentford → prob. 54%, cuota justa 1.86 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Brentford + Menos de 12.5 faltas de Arsenal + Menos de 5.5 córners de Brentford + Menos de 2.5 tarjetas de Arsenal → prob. 40%, cuota justa 2.50  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Brentford + Menos de 5.5 córners de Brentford): cuota Unibet aprox. 1.65 (producto de piernas) · prob. 67% · ventaja +10% → 1 u en la banca de simulación  
+
+## Brentford vs Arsenal — 02/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Menos de 11.5 córners** @ **1.32** (Unibet) · prob 72% vs casas 70% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.08 - 1.55)  
+1 21% · X 27% · 2 52%  
+1X 48% · X2 79% · 12 73%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 11% · 1-2 9% · 0-2 9%  
+🔎 **Claves**  
+• Forma: Brentford ➖✅❌✅✅ | Arsenal ✅✅✅➖➖  
+• H2H: 10 desde 2021: 1V-3E-6D · 2.4 goles/partido · +2.5 en 40%  
+• Bajas: Brentford: 4 fuera, 1 duda (Igor Thiago, Aaron Hickey, Nathan Collins); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)  
+• Favorito de las casas: Arsenal @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 4.1 - 5.4: total +10.5 36% · Brentford +5.5 26% · Arsenal +4.5 58%  
+Tarjetas 2.1 - 2.0: total +4.5 39% · Brentford +2.5 36% · Arsenal +2.5 31%  
+Faltas 11.6 - 9.7: total +22.5 39% · Brentford +11.5 49% · Arsenal +12.5 19%  
+Tiros a puerta 3.3 - 4.6: total +9.5 27% · Brentford +5.5 12% · Arsenal +4.5 47%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Brentford + Menos de 12.5 faltas de Arsenal + Menos de 5.5 córners de Brentford → prob. 54%, cuota justa 1.86 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Brentford + Menos de 12.5 faltas de Arsenal + Menos de 5.5 córners de Brentford + Menos de 2.5 tarjetas de Arsenal → prob. 40%, cuota justa 2.50  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Brentford + Menos de 5.5 córners de Brentford): cuota Unibet aprox. 1.65 (producto de piernas) · prob. 67% · ventaja +10% → 1 u en la banca de simulación  
+
+## Brentford vs Arsenal — 02/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Más de 1.5 córners de Brentford** @ **1.06** (Unibet) · prob 87% vs casas 86% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.08 - 1.55)  
+1 21% · X 27% · 2 52%  
+1X 48% · X2 79% · 12 73%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 11% · 1-2 9% · 0-2 9%  
+🔎 **Claves**  
+• Forma: Brentford ➖✅❌✅✅ | Arsenal ✅✅✅➖➖  
+• H2H: 10 desde 2021: 1V-3E-6D · 2.4 goles/partido · +2.5 en 40%  
+• Bajas: Brentford: 4 fuera, 1 duda (Igor Thiago, Aaron Hickey, Nathan Collins); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)  
+• Favorito de las casas: Arsenal @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 4.1 - 5.4: total +10.5 36% · Brentford +5.5 26% · Arsenal +4.5 58%  
+Tarjetas 2.1 - 2.0: total +4.5 39% · Brentford +2.5 36% · Arsenal +2.5 31%  
+Faltas 11.6 - 9.7: total +22.5 39% · Brentford +11.5 49% · Arsenal +12.5 19%  
+Tiros a puerta 3.3 - 4.6: total +9.5 27% · Brentford +5.5 12% · Arsenal +4.5 47%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Brentford + Menos de 12.5 faltas de Arsenal + Menos de 5.5 córners de Brentford → prob. 54%, cuota justa 1.86 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Brentford + Menos de 12.5 faltas de Arsenal + Menos de 5.5 córners de Brentford + Menos de 2.5 tarjetas de Arsenal → prob. 40%, cuota justa 2.50  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Brentford + Menos de 5.5 córners de Brentford): cuota Unibet aprox. 1.65 (producto de piernas) · prob. 67% · ventaja +10% → 1 u en la banca de simulación  
+
+## Brentford vs Arsenal — 02/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Menos de 3.5 córners de Brentford** @ **2.32** (Unibet) · prob 42% vs casas 40% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.08 - 1.55)  
+1 21% · X 27% · 2 52%  
+1X 48% · X2 79% · 12 73%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 11% · 1-2 9% · 0-2 9%  
+🔎 **Claves**  
+• Forma: Brentford ➖✅❌✅✅ | Arsenal ✅✅✅➖➖  
+• H2H: 10 desde 2021: 1V-3E-6D · 2.4 goles/partido · +2.5 en 40%  
+• Bajas: Brentford: 4 fuera, 1 duda (Igor Thiago, Aaron Hickey, Nathan Collins); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)  
+• Favorito de las casas: Arsenal @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 4.1 - 5.4: total +10.5 36% · Brentford +5.5 26% · Arsenal +4.5 58%  
+Tarjetas 2.1 - 2.0: total +4.5 39% · Brentford +2.5 36% · Arsenal +2.5 31%  
+Faltas 11.6 - 9.7: total +22.5 39% · Brentford +11.5 49% · Arsenal +12.5 19%  
+Tiros a puerta 3.3 - 4.6: total +9.5 27% · Brentford +5.5 12% · Arsenal +4.5 47%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Brentford + Menos de 12.5 faltas de Arsenal + Menos de 5.5 córners de Brentford → prob. 54%, cuota justa 1.86 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Brentford + Menos de 12.5 faltas de Arsenal + Menos de 5.5 córners de Brentford + Menos de 2.5 tarjetas de Arsenal → prob. 40%, cuota justa 2.50  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Brentford + Menos de 5.5 córners de Brentford): cuota Unibet aprox. 1.65 (producto de piernas) · prob. 67% · ventaja +10% → 1 u en la banca de simulación  
+
+## Brentford vs Arsenal — 02/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Más de 5.5 córners de Arsenal** @ **2.23** (Unibet) · prob 43% vs casas 41% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.08 - 1.55)  
+1 21% · X 27% · 2 52%  
+1X 48% · X2 79% · 12 73%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 11% · 1-2 9% · 0-2 9%  
+🔎 **Claves**  
+• Forma: Brentford ➖✅❌✅✅ | Arsenal ✅✅✅➖➖  
+• H2H: 10 desde 2021: 1V-3E-6D · 2.4 goles/partido · +2.5 en 40%  
+• Bajas: Brentford: 4 fuera, 1 duda (Igor Thiago, Aaron Hickey, Nathan Collins); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)  
+• Favorito de las casas: Arsenal @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 4.1 - 5.4: total +10.5 36% · Brentford +5.5 26% · Arsenal +4.5 58%  
+Tarjetas 2.1 - 2.0: total +4.5 39% · Brentford +2.5 36% · Arsenal +2.5 31%  
+Faltas 11.6 - 9.7: total +22.5 39% · Brentford +11.5 49% · Arsenal +12.5 19%  
+Tiros a puerta 3.3 - 4.6: total +9.5 27% · Brentford +5.5 12% · Arsenal +4.5 47%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Brentford + Menos de 12.5 faltas de Arsenal + Menos de 5.5 córners de Brentford → prob. 54%, cuota justa 1.86 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Brentford + Menos de 12.5 faltas de Arsenal + Menos de 5.5 córners de Brentford + Menos de 2.5 tarjetas de Arsenal → prob. 40%, cuota justa 2.50  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Brentford + Menos de 5.5 córners de Brentford): cuota Unibet aprox. 1.65 (producto de piernas) · prob. 67% · ventaja +10% → 1 u en la banca de simulación  
+
+## Brentford vs Arsenal — 02/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Menos de 7.5 córners de Arsenal** @ **1.18** (Unibet) · prob 78% vs casas 78% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.08 - 1.55)  
+1 21% · X 27% · 2 52%  
+1X 48% · X2 79% · 12 73%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 11% · 1-2 9% · 0-2 9%  
+🔎 **Claves**  
+• Forma: Brentford ➖✅❌✅✅ | Arsenal ✅✅✅➖➖  
+• H2H: 10 desde 2021: 1V-3E-6D · 2.4 goles/partido · +2.5 en 40%  
+• Bajas: Brentford: 4 fuera, 1 duda (Igor Thiago, Aaron Hickey, Nathan Collins); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)  
+• Favorito de las casas: Arsenal @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 4.1 - 5.4: total +10.5 36% · Brentford +5.5 26% · Arsenal +4.5 58%  
+Tarjetas 2.1 - 2.0: total +4.5 39% · Brentford +2.5 36% · Arsenal +2.5 31%  
+Faltas 11.6 - 9.7: total +22.5 39% · Brentford +11.5 49% · Arsenal +12.5 19%  
+Tiros a puerta 3.3 - 4.6: total +9.5 27% · Brentford +5.5 12% · Arsenal +4.5 47%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Brentford + Menos de 12.5 faltas de Arsenal + Menos de 5.5 córners de Brentford → prob. 54%, cuota justa 1.86 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Brentford + Menos de 12.5 faltas de Arsenal + Menos de 5.5 córners de Brentford + Menos de 2.5 tarjetas de Arsenal → prob. 40%, cuota justa 2.50  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Brentford + Menos de 5.5 córners de Brentford): cuota Unibet aprox. 1.65 (producto de piernas) · prob. 67% · ventaja +10% → 1 u en la banca de simulación  
+
 ## Barcelona vs Ath Madrid — 02/12 · 21:30
 
 👀 candidata · 🇪🇸 LaLiga · **Gana Barcelona** @ **1.41** (Bwin) · prob 70% vs casas 70% · ventaja -2%
@@ -1964,6 +2442,163 @@ Faltas 9.6 - 10.7: total +25.5 14% · Barcelona +12.5 18% · Ath Madrid +12.5 29
 Tiros a puerta 7.0 - 3.3: total +9.5 57% · Barcelona +5.5 67% · Ath Madrid +4.5 24%  
 🧩 Crear apuesta: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Ath Madrid → prob. 51%, cuota justa 1.95 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Ath Madrid + Menos de 4.5 córners de Ath Madrid + Más de 2.5 goles → prob. 21%, cuota justa 4.72  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Ath Madrid + Menos de 4.5 córners de Ath Madrid): cuota Unibet aprox. 2.57 (producto de piernas) · prob. 44% · ventaja +13% → 1 u en la banca de simulación  
+
+## Barcelona vs Ath Madrid — 02/12 · 21:30
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 10.5 córners** @ **2.12** (Unibet) · prob 47% vs casas 43% · ventaja -0%
+
+- ❌ Valor: ventaja -0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.02 - 1.07)  
+1 64% · X 22% · 2 14%  
+1X 86% · X2 36% · 12 78%  
++1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 58%  
+Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Barcelona ❌✅✅✅✅ | Ath Madrid ✅✅❌✅✅  
+• H2H: 43 desde 2005: 27V-8E-8D · 3.1 goles/partido · +2.5 en 63%  
+• Bajas: Barcelona: 2 fuera, 0 duda (Fermin Lopez, Roony Bardghji); Ath Madrid: 2 fuera, 3 duda (Robin Le Normand, Alexander Soerloth)  
+• Favorito de las casas: Barcelona @ 1.41  
+📐 **Estadísticas esperadas**  
+Córners 7.3 - 3.5: total +10.5 51% · Barcelona +5.5 67% · Ath Madrid +4.5 28%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Barcelona +2.5 23% · Ath Madrid +2.5 46%  
+Faltas 9.6 - 10.7: total +25.5 14% · Barcelona +12.5 18% · Ath Madrid +12.5 29%  
+Tiros a puerta 7.0 - 3.3: total +9.5 57% · Barcelona +5.5 67% · Ath Madrid +4.5 24%  
+🧩 Crear apuesta: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Ath Madrid → prob. 51%, cuota justa 1.95 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Ath Madrid + Menos de 4.5 córners de Ath Madrid + Más de 2.5 goles → prob. 21%, cuota justa 4.72  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Ath Madrid + Menos de 4.5 córners de Ath Madrid): cuota Unibet aprox. 2.57 (producto de piernas) · prob. 44% · ventaja +13% → 1 u en la banca de simulación  
+
+## Barcelona vs Ath Madrid — 02/12 · 21:30
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 13.5 córners** @ **1.14** (Unibet) · prob 79% vs casas 80% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.02 - 1.07)  
+1 64% · X 22% · 2 14%  
+1X 86% · X2 36% · 12 78%  
++1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 58%  
+Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Barcelona ❌✅✅✅✅ | Ath Madrid ✅✅❌✅✅  
+• H2H: 43 desde 2005: 27V-8E-8D · 3.1 goles/partido · +2.5 en 63%  
+• Bajas: Barcelona: 2 fuera, 0 duda (Fermin Lopez, Roony Bardghji); Ath Madrid: 2 fuera, 3 duda (Robin Le Normand, Alexander Soerloth)  
+• Favorito de las casas: Barcelona @ 1.41  
+📐 **Estadísticas esperadas**  
+Córners 7.3 - 3.5: total +10.5 51% · Barcelona +5.5 67% · Ath Madrid +4.5 28%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Barcelona +2.5 23% · Ath Madrid +2.5 46%  
+Faltas 9.6 - 10.7: total +25.5 14% · Barcelona +12.5 18% · Ath Madrid +12.5 29%  
+Tiros a puerta 7.0 - 3.3: total +9.5 57% · Barcelona +5.5 67% · Ath Madrid +4.5 24%  
+🧩 Crear apuesta: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Ath Madrid → prob. 51%, cuota justa 1.95 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Ath Madrid + Menos de 4.5 córners de Ath Madrid + Más de 2.5 goles → prob. 21%, cuota justa 4.72  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Ath Madrid + Menos de 4.5 córners de Ath Madrid): cuota Unibet aprox. 2.57 (producto de piernas) · prob. 44% · ventaja +13% → 1 u en la banca de simulación  
+
+## Barcelona vs Ath Madrid — 02/12 · 21:30
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 8.5 córners de Barcelona** @ **3.70** (Unibet) · prob 29% vs casas 25% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.02 - 1.07)  
+1 64% · X 22% · 2 14%  
+1X 86% · X2 36% · 12 78%  
++1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 58%  
+Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Barcelona ❌✅✅✅✅ | Ath Madrid ✅✅❌✅✅  
+• H2H: 43 desde 2005: 27V-8E-8D · 3.1 goles/partido · +2.5 en 63%  
+• Bajas: Barcelona: 2 fuera, 0 duda (Fermin Lopez, Roony Bardghji); Ath Madrid: 2 fuera, 3 duda (Robin Le Normand, Alexander Soerloth)  
+• Favorito de las casas: Barcelona @ 1.41  
+📐 **Estadísticas esperadas**  
+Córners 7.3 - 3.5: total +10.5 51% · Barcelona +5.5 67% · Ath Madrid +4.5 28%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Barcelona +2.5 23% · Ath Madrid +2.5 46%  
+Faltas 9.6 - 10.7: total +25.5 14% · Barcelona +12.5 18% · Ath Madrid +12.5 29%  
+Tiros a puerta 7.0 - 3.3: total +9.5 57% · Barcelona +5.5 67% · Ath Madrid +4.5 24%  
+🧩 Crear apuesta: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Ath Madrid → prob. 51%, cuota justa 1.95 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Ath Madrid + Menos de 4.5 córners de Ath Madrid + Más de 2.5 goles → prob. 21%, cuota justa 4.72  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Ath Madrid + Menos de 4.5 córners de Ath Madrid): cuota Unibet aprox. 2.57 (producto de piernas) · prob. 44% · ventaja +13% → 1 u en la banca de simulación  
+
+## Barcelona vs Ath Madrid — 02/12 · 21:30
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 10.5 córners de Barcelona** @ **1.06** (Unibet) · prob 84% vs casas 86% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.02 - 1.07)  
+1 64% · X 22% · 2 14%  
+1X 86% · X2 36% · 12 78%  
++1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 58%  
+Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Barcelona ❌✅✅✅✅ | Ath Madrid ✅✅❌✅✅  
+• H2H: 43 desde 2005: 27V-8E-8D · 3.1 goles/partido · +2.5 en 63%  
+• Bajas: Barcelona: 2 fuera, 0 duda (Fermin Lopez, Roony Bardghji); Ath Madrid: 2 fuera, 3 duda (Robin Le Normand, Alexander Soerloth)  
+• Favorito de las casas: Barcelona @ 1.41  
+📐 **Estadísticas esperadas**  
+Córners 7.3 - 3.5: total +10.5 51% · Barcelona +5.5 67% · Ath Madrid +4.5 28%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Barcelona +2.5 23% · Ath Madrid +2.5 46%  
+Faltas 9.6 - 10.7: total +25.5 14% · Barcelona +12.5 18% · Ath Madrid +12.5 29%  
+Tiros a puerta 7.0 - 3.3: total +9.5 57% · Barcelona +5.5 67% · Ath Madrid +4.5 24%  
+🧩 Crear apuesta: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Ath Madrid → prob. 51%, cuota justa 1.95 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Ath Madrid + Menos de 4.5 córners de Ath Madrid + Más de 2.5 goles → prob. 21%, cuota justa 4.72  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Ath Madrid + Menos de 4.5 córners de Ath Madrid): cuota Unibet aprox. 2.57 (producto de piernas) · prob. 44% · ventaja +13% → 1 u en la banca de simulación  
+
+## Barcelona vs Ath Madrid — 02/12 · 21:30
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 1.5 córners de Ath Madrid** @ **1.12** (Unibet) · prob 82% vs casas 82% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.02 - 1.07)  
+1 64% · X 22% · 2 14%  
+1X 86% · X2 36% · 12 78%  
++1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 58%  
+Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Barcelona ❌✅✅✅✅ | Ath Madrid ✅✅❌✅✅  
+• H2H: 43 desde 2005: 27V-8E-8D · 3.1 goles/partido · +2.5 en 63%  
+• Bajas: Barcelona: 2 fuera, 0 duda (Fermin Lopez, Roony Bardghji); Ath Madrid: 2 fuera, 3 duda (Robin Le Normand, Alexander Soerloth)  
+• Favorito de las casas: Barcelona @ 1.41  
+📐 **Estadísticas esperadas**  
+Córners 7.3 - 3.5: total +10.5 51% · Barcelona +5.5 67% · Ath Madrid +4.5 28%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Barcelona +2.5 23% · Ath Madrid +2.5 46%  
+Faltas 9.6 - 10.7: total +25.5 14% · Barcelona +12.5 18% · Ath Madrid +12.5 29%  
+Tiros a puerta 7.0 - 3.3: total +9.5 57% · Barcelona +5.5 67% · Ath Madrid +4.5 24%  
+🧩 Crear apuesta: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Ath Madrid → prob. 51%, cuota justa 1.95 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Ath Madrid + Menos de 4.5 córners de Ath Madrid + Más de 2.5 goles → prob. 21%, cuota justa 4.72  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Ath Madrid + Menos de 4.5 córners de Ath Madrid): cuota Unibet aprox. 2.57 (producto de piernas) · prob. 44% · ventaja +13% → 1 u en la banca de simulación  
+
+## Barcelona vs Ath Madrid — 02/12 · 21:30
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 3.5 córners de Ath Madrid** @ **1.81** (Unibet) · prob 53% vs casas 51% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.02 - 1.07)  
+1 64% · X 22% · 2 14%  
+1X 86% · X2 36% · 12 78%  
++1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 58%  
+Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Barcelona ❌✅✅✅✅ | Ath Madrid ✅✅❌✅✅  
+• H2H: 43 desde 2005: 27V-8E-8D · 3.1 goles/partido · +2.5 en 63%  
+• Bajas: Barcelona: 2 fuera, 0 duda (Fermin Lopez, Roony Bardghji); Ath Madrid: 2 fuera, 3 duda (Robin Le Normand, Alexander Soerloth)  
+• Favorito de las casas: Barcelona @ 1.41  
+📐 **Estadísticas esperadas**  
+Córners 7.3 - 3.5: total +10.5 51% · Barcelona +5.5 67% · Ath Madrid +4.5 28%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Barcelona +2.5 23% · Ath Madrid +2.5 46%  
+Faltas 9.6 - 10.7: total +25.5 14% · Barcelona +12.5 18% · Ath Madrid +12.5 29%  
+Tiros a puerta 7.0 - 3.3: total +9.5 57% · Barcelona +5.5 67% · Ath Madrid +4.5 24%  
+🧩 Crear apuesta: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Ath Madrid → prob. 51%, cuota justa 1.95 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Ath Madrid + Menos de 4.5 córners de Ath Madrid + Más de 2.5 goles → prob. 21%, cuota justa 4.72  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Ath Madrid + Menos de 4.5 córners de Ath Madrid): cuota Unibet aprox. 2.57 (producto de piernas) · prob. 44% · ventaja +13% → 1 u en la banca de simulación  
 
 ## New England Revolution vs Philadelphia Union — 03/12 · 01:00
 

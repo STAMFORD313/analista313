@@ -88410,16 +88410,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2409421,263787,Salzburg,Roma,,
 2409422,263787,Fenerbahce,Salzburg,,
 2410285,263787,Porto,Aston Villa,,
-2409264,263748,Liverpool,Man City,0,2
-2409265,263748,Chelsea,Arsenal,2,0
-2409266,263748,Arsenal,Liverpool,2,2
-2409267,263748,Man City,Tottenham,1,1
-2409268,263748,Tottenham,Arsenal,1,2
-2409269,263748,Liverpool,Chelsea,7,0
-2409270,263748,Chelsea,Tottenham,2,3
-2409271,263748,Arsenal,Man City,0,0
-2409272,263748,Man City,Chelsea,1,2
-2409273,263748,Tottenham,Liverpool,3,2
+2409264,263748,Liverpool,Man City,0.0,2.0
+2409265,263748,Chelsea,Arsenal,2.0,0.0
+2409266,263748,Arsenal,Liverpool,2.0,2.0
+2409267,263748,Man City,Tottenham,1.0,1.0
+2409268,263748,Tottenham,Arsenal,1.0,2.0
+2409269,263748,Liverpool,Chelsea,7.0,0.0
+2409270,263748,Chelsea,Tottenham,2.0,3.0
+2409271,263748,Arsenal,Man City,0.0,0.0
+2409272,263748,Man City,Chelsea,1.0,2.0
+2409273,263748,Tottenham,Liverpool,3.0,2.0
 2409274,263748,Man City,Liverpool,,
 2409275,263748,Arsenal,Chelsea,,
 2409276,263748,Liverpool,Arsenal,,
