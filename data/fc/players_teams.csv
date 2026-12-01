@@ -87530,16 +87530,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2407566,263691,Atleti,Barcelona,,
 2407567,263691,Real Madrid,Barcelona,,
 2407568,263691,Real Madrid,Atleti,,
-2406528,263641,B Dortmund,Stuttgart,3,1
-2406529,263641,Leipzig,Frankfurt,1,0
-2406530,263641,Frankfurt,B Dortmund,0,3
-2406531,263641,Stuttgart,Bayern Munchen,0,0
-2406532,263641,Bayern Munchen,Frankfurt,1,0
-2406533,263641,B Dortmund,Leipzig,3,0
-2406534,263641,Leipzig,Bayern Munchen,0,0
-2406535,263641,Frankfurt,Stuttgart,0,1
-2406536,263641,Stuttgart,Leipzig,2,3
-2406537,263641,Bayern Munchen,B Dortmund,1,1
+2406528,263641,B Dortmund,Stuttgart,3.0,1.0
+2406529,263641,Leipzig,Frankfurt,1.0,0.0
+2406530,263641,Frankfurt,B Dortmund,0.0,3.0
+2406531,263641,Stuttgart,Bayern Munchen,0.0,0.0
+2406532,263641,Bayern Munchen,Frankfurt,1.0,0.0
+2406533,263641,B Dortmund,Leipzig,3.0,0.0
+2406534,263641,Leipzig,Bayern Munchen,0.0,0.0
+2406535,263641,Frankfurt,Stuttgart,0.0,1.0
+2406536,263641,Stuttgart,Leipzig,2.0,3.0
+2406537,263641,Bayern Munchen,B Dortmund,1.0,1.0
 2406538,263641,Stuttgart,B Dortmund,,
 2406539,263641,Frankfurt,Leipzig,,
 2406540,263641,B Dortmund,Frankfurt,,
@@ -87550,14 +87550,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2406545,263641,Stuttgart,Frankfurt,,
 2406546,263641,Leipzig,Stuttgart,,
 2406547,263641,B Dortmund,Bayern Munchen,,
-2407387,263680,Sporting CP,Juventus,2,2
-2408976,263680,Arsenal,B Dortmund,1,1
-2408977,263680,B Dortmund,Sporting CP,1,1
-2409564,263680,Juventus,Man City,1,1
-2409565,263680,Man City,B Dortmund,3,3
-2407392,263680,Sporting CP,Arsenal,3,1
-2409566,263680,Arsenal,Man City,0,0
-2408979,263680,B Dortmund,Juventus,1,4
+2407387,263680,Sporting CP,Juventus,2.0,2.0
+2408976,263680,Arsenal,B Dortmund,1.0,1.0
+2408977,263680,B Dortmund,Sporting CP,1.0,1.0
+2409564,263680,Juventus,Man City,1.0,1.0
+2409565,263680,Man City,B Dortmund,3.0,3.0
+2407392,263680,Sporting CP,Arsenal,3.0,1.0
+2409566,263680,Arsenal,Man City,0.0,0.0
+2408979,263680,B Dortmund,Juventus,1.0,4.0
 2407395,263680,Juventus,Arsenal,,
 2409567,263680,Man City,Sporting CP,,
 2407397,263680,Juventus,Sporting CP,,
@@ -87570,3 +87570,43 @@ id,tournament_id,club1,club2,ht1,ht2
 2408983,263680,Juventus,B Dortmund,,
 2407405,263680,Arsenal,Juventus,,
 2409571,263680,Sporting CP,Man City,,
+2407527,263653,Paris,Real Madrid,1,2
+2407528,263653,River Plate,Boca Juniors,0,3
+2407529,263653,Boca Juniors,Paris,0,0
+2407530,263653,Real Madrid,Man City,1,1
+2407531,263653,Man City,Boca Juniors,1,1
+2407532,263653,Paris,River Plate,0,1
+2407533,263653,River Plate,Man City,2,0
+2407534,263653,Boca Juniors,Real Madrid,2,0
+2407535,263653,Real Madrid,River Plate,0,1
+2407536,263653,Man City,Paris,0,4
+2407537,263653,Real Madrid,Paris,,
+2407538,263653,Boca Juniors,River Plate,,
+2407539,263653,Paris,Boca Juniors,,
+2407540,263653,Man City,Real Madrid,,
+2407541,263653,Boca Juniors,Man City,,
+2407542,263653,River Plate,Paris,,
+2407543,263653,Man City,River Plate,,
+2407544,263653,Real Madrid,Boca Juniors,,
+2407545,263653,River Plate,Real Madrid,,
+2407546,263653,Paris,Man City,,
+2407689,263663,Roma,Juventus,0,1
+2407690,263663,Bologna,Sassuolo,1,2
+2407691,263663,Sassuolo,Roma,0,2
+2407692,263663,Juventus,Napoli,2,0
+2407693,263663,Napoli,Sassuolo,1,1
+2407694,263663,Roma,Bologna,1,1
+2407695,263663,Bologna,Napoli,0,2
+2407696,263663,Sassuolo,Juventus,2,4
+2407697,263663,Juventus,Bologna,,
+2407698,263663,Napoli,Roma,,
+2407699,263663,Juventus,Roma,,
+2407700,263663,Sassuolo,Bologna,,
+2407701,263663,Roma,Sassuolo,,
+2407702,263663,Napoli,Juventus,,
+2407703,263663,Sassuolo,Napoli,,
+2407704,263663,Bologna,Roma,,
+2407705,263663,Napoli,Bologna,,
+2407706,263663,Juventus,Sassuolo,,
+2407707,263663,Bologna,Juventus,,
+2407708,263663,Roma,Napoli,,

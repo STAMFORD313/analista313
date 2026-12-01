@@ -1295,11 +1295,11 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-11-30,Goztep vs Trabzonspor,larga,4,0.2882,0,2,0.7149,,,0,,Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Menos de 5.5 córners de Goztep + Menos de 5.5 tiros a puerta de Goztep,1100
 2026-11-30,Lecce vs Atalanta,corta,3,0.4075,0,1,0.7222,2.13,-0.132,0,,Menos de 2.5 tarjetas de Atalanta + Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce,100
 2026-11-30,Lecce vs Atalanta,larga,4,0.2524,0,1,0.6992,,,0,,Menos de 2.5 tarjetas de Atalanta + Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce + Menos de 11.5 faltas de Lecce,1000
-2026-11-30,Lecce vs Atalanta,valor,2,0.539,0,0,0.7136,1.8,-0.029,0,,Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce,00
-2026-11-30,Besiktas vs Galatasaray,corta,3,0.3085,0,2,0.6629,,,0,,Menos de 13.5 faltas de Besiktas + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 tiros a puerta de Galatasaray,011
+2026-11-30,Lecce vs Atalanta,valor,2,0.539,0,0,0.7136,1.8,-0.029,0,,Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce,0
+2026-11-30,Besiktas vs Galatasaray,corta,3,0.3085,0,2,0.6629,,,0,,Menos de 13.5 faltas de Besiktas + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 tiros a puerta de Galatasaray,11
 2026-11-30,Besiktas vs Galatasaray,valor,2,0.4237,1,2,0.6473,4.39,0.861,1,3.3899999999999997,Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 tiros a puerta de Galatasaray,11
-2026-11-30,Catanzaro vs Avellino,corta,3,0.3181,0,2,0.6665,,,0,,Menos de 4.5 tiros a puerta de Avellino + Menos de 2.5 tarjetas de Catanzaro + Menos de 4.5 córners de Avellino,011
-2026-11-30,Catanzaro vs Avellino,larga,4,0.2022,0,2,0.6506,,,0,,Menos de 4.5 tiros a puerta de Avellino + Menos de 2.5 tarjetas de Catanzaro + Menos de 4.5 córners de Avellino + Menos de 13.5 faltas de Catanzaro,0110
+2026-11-30,Catanzaro vs Avellino,corta,3,0.3181,0,2,0.6665,,,0,,Menos de 4.5 tiros a puerta de Avellino + Menos de 2.5 tarjetas de Catanzaro + Menos de 4.5 córners de Avellino,11
+2026-11-30,Catanzaro vs Avellino,larga,4,0.2022,0,2,0.6506,,,0,,Menos de 4.5 tiros a puerta de Avellino + Menos de 2.5 tarjetas de Catanzaro + Menos de 4.5 córners de Avellino + Menos de 13.5 faltas de Catanzaro,110
 2026-11-30,Cagliari vs Milan,corta,3,0.4944,1,3,0.7795,1.48,-0.268,0,,Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 tarjetas de Milan,111
 2026-11-30,Cagliari vs Milan,larga,4,0.3012,0,3,0.7441,,,0,,Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 tarjetas de Milan + Más de 22.5 faltas,1110
 2026-11-30,Cagliari vs Milan,valor,2,0.6591,1,2,0.8005,1.28,-0.159,0,,Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari,11
@@ -1310,3 +1310,4 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-11-30,Benfica vs Famalicao,larga,5,0.1433,0,4,0.6828,,,0,,Menos de 4.5 córners de Famalicao + Más de 4.5 tiros a puerta de Benfica + Menos de 2.5 tarjetas de Benfica + Más de 26.5 faltas + Más de 2.5 goles,11101
 2026-11-30,Casa Pia vs Sp Braga,corta,3,0.4471,1,3,0.7607,,,0,,Menos de 4.5 tiros a puerta de Casa Pia + Menos de 5.5 córners de Casa Pia + Menos de 2.5 tarjetas de Sp Braga,111
 2026-11-30,Casa Pia vs Sp Braga,larga,4,0.2289,0,3,0.712,,,0,,Menos de 4.5 tiros a puerta de Casa Pia + Menos de 5.5 córners de Casa Pia + Menos de 2.5 tarjetas de Sp Braga + Más de 26.5 faltas,1110
+2026-12-01,Tampa Bay Buccaneers vs Carolina Panthers,nfl,2,0.2123,0,1,0.4545,4.49,-0.047,0,,Gana Carolina Panthers + Menos de 43.5 puntos,10
