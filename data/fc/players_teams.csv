@@ -88430,3 +88430,43 @@ id,tournament_id,club1,club2,ht1,ht2
 2409281,263748,Man City,Arsenal,,
 2409282,263748,Chelsea,Man City,,
 2409283,263748,Liverpool,Tottenham,,
+2408614,263726,Real Madrid,Bayern Munchen,2,1
+2408615,263726,Liverpool,Paris,0,1
+2408616,263726,Paris,Real Madrid,0,0
+2408617,263726,Bayern Munchen,Atleti,2,0
+2408618,263726,Atleti,Paris,0,1
+2408619,263726,Real Madrid,Liverpool,1,0
+2408620,263726,Liverpool,Atleti,0,1
+2408621,263726,Paris,Bayern Munchen,1,0
+2408622,263726,Bayern Munchen,Liverpool,2,1
+2408623,263726,Atleti,Real Madrid,1,1
+2408624,263726,Bayern Munchen,Real Madrid,,
+2408625,263726,Paris,Liverpool,,
+2408626,263726,Real Madrid,Paris,,
+2408627,263726,Atleti,Bayern Munchen,,
+2408628,263726,Paris,Atleti,,
+2408629,263726,Liverpool,Real Madrid,,
+2408630,263726,Atleti,Liverpool,,
+2408631,263726,Bayern Munchen,Paris,,
+2408632,263726,Liverpool,Bayern Munchen,,
+2408633,263726,Real Madrid,Atleti,,
+2408524,263759,Ecuador,Argentina,0,4
+2408525,263759,Colombia,Brazil,0,1
+2408526,263759,Brazil,Ecuador,3,1
+2408527,263759,Argentina,Uruguay,2,2
+2408528,263759,Uruguay,Brazil,4,2
+2408529,263759,Ecuador,Colombia,1,2
+2408530,263759,Colombia,Uruguay,0,0
+2408531,263759,Brazil,Argentina,1,1
+2408532,263759,Argentina,Colombia,0,0
+2408533,263759,Uruguay,Ecuador,0,0
+2409214,263784,Sporting CP,Juventus,1,5
+2409215,263784,Man City,Arsenal,0,4
+2409216,263784,Arsenal,Sporting CP,4,2
+2409217,263784,Juventus,B Dortmund,3,1
+2409218,263784,B Dortmund,Arsenal,2,3
+2409219,263784,Sporting CP,Man City,3,3
+2409220,263784,Man City,B Dortmund,,
+2409221,263784,Arsenal,Juventus,,
+2409222,263784,Juventus,Man City,,
+2409223,263784,B Dortmund,Sporting CP,,
