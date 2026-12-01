@@ -1,42 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 01/12/2026 07:07 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/12/2026 07:35 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## mko1919 vs Uncle — 01/12 · 07:09
+## A1ose vs RuBIX — 01/12 · 07:36
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana mko1919** @ **5.30** (Unibet) · prob 22% vs casas 16% · ventaja +19%
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana RuBIX** @ **2.48** (Unibet) · prob 43% vs casas 35% · ventaja +7%
 
-- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 87.589 partidos)  
-Goles esperados: mko1919 2.22 · Uncle 3.04  
-Ganador: mko1919 22% · empate 19% · Uncle 59%  
-Total: más de 5.5 goles 43% · menos 57%  
-Hándicap Uncle: −1.5 37% · −2.5 22%  
+📊 **Escenarios** (Poisson por jugador, 87.618 partidos)  
+Goles esperados: A1ose 3.01 · RuBIX 3.26  
+Ganador: A1ose 38% · empate 19% · RuBIX 43%  
+Total: más de 6.5 goles 44% · menos 56%  
+Hándicap RuBIX: −1.5 30% · −2.5 18%  
 🔎 **Claves**  
-• Forma: mko1919 ✅✅❌❌❌ | Uncle ✅❌➖✅❌  
-• Partidos: mko1919 1537 | Uncle 962  
-• Liga: World Cup A  
-• Unibet: 1 5.30 · X 3.55 · 2 1.46 (sin margen 16%/24%/59%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.30 (+19%) · Paf España 5.30 (+19%)  
+• Forma: A1ose ❌✅❌❌❌ | RuBIX ✅❌✅❌➖  
+• Partidos: A1ose 1367 | RuBIX 577  
+• Liga: Europa League  
+• Unibet: 1 2.00 · X 4.00 · 2 2.48 (sin margen 43%/22%/35%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.48 (+7%) · Paf España 2.48 (+7%)  
 
-## LaikingDast vs Wboy — 01/12 · 07:09
+## crinner vs kamito — 01/12 · 07:38
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Wboy** @ **2.32** (Unibet) · prob 47% vs casas 38% · ventaja +9%
+👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **7.50** (Unibet) · prob 17% vs casas 12% · ventaja +25%
 
-- ❌ Valor: ventaja +9% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +25% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 87.589 partidos)  
-Goles esperados: LaikingDast 3.10 · Wboy 3.39  
-Ganador: LaikingDast 35% · empate 18% · Wboy 47%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap Wboy: −1.5 31% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 87.618 partidos)  
+Goles esperados: crinner 3.62 · kamito 2.42  
+Ganador: crinner 62% · empate 17% · kamito 21%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap crinner: −1.5 44% · −2.5 29%  
 🔎 **Claves**  
-• Forma: LaikingDast ❌✅✅❌❌ | Wboy ✅✅✅❌✅  
-• Partidos: LaikingDast 578 | Wboy 1416  
-• Liga: World Cup A  
-• Unibet: 1 2.02 · X 4.50 · 2 2.32 (sin margen 43%/19%/38%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.32 (+9%) · Paf España 2.32 (+9%)  
+• Forma: crinner ➖✅✅✅➖ | kamito ❌➖❌❌✅  
+• Partidos: crinner 1308 | kamito 778  
+• Liga: MLS  
+• Unibet: 1 1.19 · X 7.50 · 2 5.75 (sin margen 73%/12%/15%) · ventaja +25%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.50 (+25%) · Paf España 7.50 (+25%)  
 
