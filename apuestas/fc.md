@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 01/12/2026 04:07 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/12/2026 04:35 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Grellz vs reddevil — 01/12 · 04:47
 
@@ -19,6 +19,25 @@ Hándicap Grellz: −1.5 66% · −2.5 50%
 • Partidos: Grellz 1263 | reddevil 284  
 • Liga: Club World Cup  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## k0mych vs URIST — 01/12 · 04:56
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana k0mych** @ **2.63** (Unibet) · prob 42% vs casas 33% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 87.477 partidos)  
+Goles esperados: k0mych 4.33 · URIST 4.39  
+Ganador: k0mych 42% · empate 15% · URIST 43%  
+Total: más de 8.5 goles 51% · menos 49%  
+Hándicap URIST: −1.5 31% · −2.5 20%  
+🔎 **Claves**  
+• Forma: k0mych ✅❌➖❌✅ | URIST ❌❌➖❌❌  
+• Partidos: k0mych 502 | URIST 213  
+• Liga: LaLiga 2x6  
+• Unibet: 1 2.63 · X 5.10 · 2 1.77 (sin margen 33%/17%/50%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.63 (+10%) · Paf España 2.63 (+10%)  
 
 ## tizzy vs reddevil — 01/12 · 05:11
 
