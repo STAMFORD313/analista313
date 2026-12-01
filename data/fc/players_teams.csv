@@ -87750,3 +87750,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2409530,263720,Nottm Forest,Man Utd,,
 2409531,263720,Newcastle,Nottm Forest,,
 2408093,263720,Brighton,Aston Villa,,
+2409304,263791,Marseille,Monaco,1,3
+2409305,263791,Paris,Lyon,3,1
+2409306,263791,Lyon,Marseille,1,1
+2409307,263791,Monaco,Nice,2,3
+2409308,263791,Nice,Lyon,2,3
+2409309,263791,Marseille,Paris,1,1
+2409310,263791,Paris,Nice,0,3
+2409311,263791,Lyon,Monaco,2,1
+2409312,263791,Monaco,Paris,0,2
+2409313,263791,Nice,Marseille,2,1
+2409314,263791,Monaco,Marseille,,
+2409315,263791,Lyon,Paris,,
+2409316,263791,Marseille,Lyon,,
+2409317,263791,Nice,Monaco,,
+2409318,263791,Lyon,Nice,,
+2409319,263791,Paris,Marseille,,
+2409320,263791,Nice,Paris,,
+2409321,263791,Monaco,Lyon,,
+2409322,263791,Paris,Monaco,,
+2409323,263791,Marseille,Nice,,
