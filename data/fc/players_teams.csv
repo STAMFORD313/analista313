@@ -88210,14 +88210,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2408571,263721,Arsenal,Chelsea,,
 2408572,263721,Man City,Arsenal,,
 2408573,263721,Tottenham,Liverpool,,
-2408484,263760,Adelaide United,Melbourne City,0,0
-2408485,263760,Sydney FC,Melbourne Victory,1,1
-2408486,263760,Melbourne Victory,Adelaide United,2,1
-2408487,263760,Melbourne City,Western Sydney Wanderers,2,1
-2408488,263760,Western Sydney Wanderers,Melbourne Victory,1,2
-2408489,263760,Adelaide United,Sydney FC,1,0
-2408490,263760,Sydney FC,Western Sydney Wanderers,0,3
-2408491,263760,Melbourne Victory,Melbourne City,0,2
+2408484,263760,Adelaide United,Melbourne City,0.0,0.0
+2408485,263760,Sydney FC,Melbourne Victory,1.0,1.0
+2408486,263760,Melbourne Victory,Adelaide United,2.0,1.0
+2408487,263760,Melbourne City,Western Sydney Wanderers,2.0,1.0
+2408488,263760,Western Sydney Wanderers,Melbourne Victory,1.0,2.0
+2408489,263760,Adelaide United,Sydney FC,1.0,0.0
+2408490,263760,Sydney FC,Western Sydney Wanderers,0.0,3.0
+2408491,263760,Melbourne Victory,Melbourne City,0.0,2.0
 2408492,263760,Melbourne City,Sydney FC,,
 2408493,263760,Western Sydney Wanderers,Adelaide United,,
 2408494,263760,Melbourne City,Adelaide United,,
@@ -88230,3 +88230,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2408501,263760,Melbourne City,Melbourne Victory,,
 2408502,263760,Sydney FC,Melbourne City,,
 2408503,263760,Adelaide United,Western Sydney Wanderers,,
+2409384,263786,Germany,Belgium,2,2
+2409385,263786,Morocco,Netherlands,1,2
+2409386,263786,Netherlands,Germany,1,1
+2410270,263786,Belgium,Portugal,4,0
+2410271,263786,Portugal,Netherlands,2,0
+2409389,263786,Germany,Morocco,1,0
+2410272,263786,Morocco,Portugal,2,0
+2409391,263786,Netherlands,Belgium,2,0
+2409392,263786,Belgium,Morocco,,
+2410273,263786,Portugal,Germany,,
+2409394,263786,Belgium,Germany,,
+2409395,263786,Netherlands,Morocco,,
+2409396,263786,Germany,Netherlands,,
+2410274,263786,Portugal,Belgium,,
+2410275,263786,Netherlands,Portugal,,
+2409399,263786,Morocco,Germany,,
+2410276,263786,Portugal,Morocco,,
+2409401,263786,Belgium,Netherlands,,
+2409402,263786,Morocco,Belgium,,
+2410277,263786,Germany,Portugal,,

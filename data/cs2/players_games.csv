@@ -35219,4 +35219,10 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 195204,134983,ex-astral-vs-l-g-01-12-2026,2026-12-01T12:00:00.000+00:00,b,3,5631,CCT Europe 2026 Series 16,25939,5933,ex-ASTRAL,Leo,1,de_mirage,25939,13.0,6.0
 194357,134538,team-aces-vs-drama-esports-01-12-2026,2026-12-01T12:10:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,25564,22812,Aces,Drama,2,de_dust2,22812,13.0,1.0
 194358,134538,team-aces-vs-drama-esports-01-12-2026,2026-12-01T12:10:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,25564,22812,Aces,Drama,1,de_cache,22812,13.0,6.0
+194533,134597,sangal-vs-pure-01-12-2026,2026-12-01T14:15:00.000+00:00,b,3,6287,Journey Winter 2026,36,23113,Sangal,PURE,3,de_ancient,36,13.0,10.0
+194534,134597,sangal-vs-pure-01-12-2026,2026-12-01T14:15:00.000+00:00,b,3,6287,Journey Winter 2026,36,23113,Sangal,PURE,2,de_nuke,23113,13.0,2.0
+194535,134597,sangal-vs-pure-01-12-2026,2026-12-01T14:15:00.000+00:00,b,3,6287,Journey Winter 2026,36,23113,Sangal,PURE,1,de_anubis,36,13.0,7.0
+194536,134598,iberian-soul-vs-b8-01-12-2026,2026-12-01T14:15:00.000+00:00,b,3,6287,Journey Winter 2026,19100,1539,Iberian Soul,B8,3,de_cache,1539,13.0,6.0
+194537,134598,iberian-soul-vs-b8-01-12-2026,2026-12-01T14:15:00.000+00:00,b,3,6287,Journey Winter 2026,19100,1539,Iberian Soul,B8,2,de_mirage,1539,13.0,6.0
+194538,134598,iberian-soul-vs-b8-01-12-2026,2026-12-01T14:15:00.000+00:00,b,3,6287,Journey Winter 2026,19100,1539,Iberian Soul,B8,1,de_inferno,19100,13.0,10.0
 195207,134984,ex-rustec-vs-spectre-esports-01-12-2026,2026-12-01T15:00:00.000+00:00,b,3,5631,CCT Europe 2026 Series 16,24857,25932,ex-RUSTEC,Spectre Esports,1,de_anubis,24857,13.0,10.0
