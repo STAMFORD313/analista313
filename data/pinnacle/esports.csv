@@ -1399,48 +1399,51 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1641410193,2026-11-30 19:00:00+00:00,CS2 - ESEA Advanced Division Europe,ZOTIX,JUMBO,moneyline,,1.8475,1.9259,,,,2026-11-30 18:28:30.350930+00:00
 1641410193,2026-11-30 19:00:00+00:00,CS2 - ESEA Advanced Division Europe,ZOTIX,JUMBO,spread,-1.5,3.16,1.3205,,,,2026-11-30 18:28:30.350930+00:00
 1641410193,2026-11-30 19:00:00+00:00,CS2 - ESEA Advanced Division Europe,ZOTIX,JUMBO,total,2.5,,,,2.01,1.7752,2026-11-30 18:28:30.350930+00:00
-1641415866,2026-12-01 11:30:00+00:00,CS2 - United21,TheChampionGG,Passion Academy,moneyline,,2.0,1.7812,,,,2026-11-30 23:30:34.378466+00:00
-1641415866,2026-12-01 11:30:00+00:00,CS2 - United21,TheChampionGG,Passion Academy,spread,1.5,1.346,3.04,,,,2026-11-30 23:30:34.378466+00:00
-1641415866,2026-12-01 11:30:00+00:00,CS2 - United21,TheChampionGG,Passion Academy,total,2.5,,,,2.01,1.7752,2026-11-30 23:30:34.378466+00:00
-1641321954,2026-12-02 09:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,ENVY,Wildcard,moneyline,,1.4695,2.59,,,,2026-11-30 23:30:34.378466+00:00
-1641321954,2026-12-02 09:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,ENVY,Wildcard,spread,-1.5,2.43,1.5291,,,,2026-11-30 23:30:34.378466+00:00
-1641321954,2026-12-02 09:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,ENVY,Wildcard,total,2.5,,,,2.04,1.7519,2026-11-30 23:30:34.378466+00:00
-1641376886,2026-12-02 00:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,ENVY,Wildcard,moneyline,,1.4717,2.58,,,,2026-11-30 23:30:34.378466+00:00
-1641376886,2026-12-02 00:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,ENVY,Wildcard,spread,-1.5,2.46,1.5208,,,,2026-11-30 23:30:34.378466+00:00
-1641376886,2026-12-02 00:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,ENVY,Wildcard,total,2.5,,,,2.02,1.7634,2026-11-30 23:30:34.378466+00:00
-1641331721,2026-12-02 09:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Shopify Rebellion Black,counterfeit,moneyline,,1.3367,3.08,,,,2026-11-30 23:30:34.378466+00:00
-1641331721,2026-12-02 09:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Shopify Rebellion Black,counterfeit,spread,-1.5,2.14,1.6849,,,,2026-11-30 23:30:34.378466+00:00
-1641331721,2026-12-02 09:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Shopify Rebellion Black,counterfeit,total,2.5,,,,2.13,1.6897,2026-11-30 23:30:34.378466+00:00
-1641429341,2026-12-01 11:00:00+00:00,CS2 - PGL Major Singapore,The MongolZ,Natus Vincere,moneyline,,2.93,1.4348,,,,2026-11-30 23:30:34.378466+00:00
-1641429341,2026-12-01 11:00:00+00:00,CS2 - PGL Major Singapore,The MongolZ,Natus Vincere,spread,1.5,1.5814,2.46,,,,2026-11-30 23:30:34.378466+00:00
-1641429341,2026-12-01 11:00:00+00:00,CS2 - PGL Major Singapore,The MongolZ,Natus Vincere,total,2.5,,,,2.1,1.7812,2026-11-30 23:30:34.378466+00:00
-1641323736,2026-12-01 22:00:00+00:00,Valorant - Americas Kickoff: NA Qualifier,YFP,Oafs,moneyline,,1.5025,2.5,,,,2026-11-30 23:30:34.378466+00:00
-1641323736,2026-12-01 22:00:00+00:00,Valorant - Americas Kickoff: NA Qualifier,YFP,Oafs,spread,-1.5,2.49,1.5076,,,,2026-11-30 23:30:34.378466+00:00
-1641323736,2026-12-01 22:00:00+00:00,Valorant - Americas Kickoff: NA Qualifier,YFP,Oafs,total,2.5,,,,2.02,1.7634,2026-11-30 23:30:34.378466+00:00
-1641408548,2026-12-01 06:00:00+00:00,Valorant - Pacific Kickoff: Korea Qualifier,VARREL,Dplus,moneyline,,1.3953,2.83,,,,2026-11-30 23:30:34.378466+00:00
-1641408548,2026-12-01 06:00:00+00:00,Valorant - Pacific Kickoff: Korea Qualifier,VARREL,Dplus,spread,-1.5,2.3,1.5917,,,,2026-11-30 23:30:34.378466+00:00
-1641408548,2026-12-01 06:00:00+00:00,Valorant - Pacific Kickoff: Korea Qualifier,VARREL,Dplus,total,2.5,,,,2.06,1.7353,2026-11-30 23:30:34.378466+00:00
-1641438215,2026-12-01 08:30:00+00:00,CS2 - PGL Major Singapore,100 Thieves,FlyQuest,moneyline,,1.4386,2.91,,,,2026-11-30 23:30:34.378466+00:00
-1641438215,2026-12-01 08:30:00+00:00,CS2 - PGL Major Singapore,100 Thieves,FlyQuest,spread,-1.5,2.38,1.6173,,,,2026-11-30 23:30:34.378466+00:00
-1641438215,2026-12-01 08:30:00+00:00,CS2 - PGL Major Singapore,100 Thieves,FlyQuest,total,2.5,,,,2.17,1.7299,2026-11-30 23:30:34.378466+00:00
-1641374556,2026-12-01 09:00:00+00:00,CS2 - United21,spray'n'pray,ex-Copenhagen Wolves,moneyline,,1.8547,1.9174,,,,2026-11-30 23:30:34.378466+00:00
-1641374556,2026-12-01 09:00:00+00:00,CS2 - United21,spray'n'pray,ex-Copenhagen Wolves,spread,-1.5,3.17,1.3185,,,,2026-11-30 23:30:34.378466+00:00
-1641374556,2026-12-01 09:00:00+00:00,CS2 - United21,spray'n'pray,ex-Copenhagen Wolves,total,2.5,,,,2.01,1.7752,2026-11-30 23:30:34.378466+00:00
-1641369585,2026-12-02 00:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Shopify Rebellion Black,counterfeit,moneyline,,1.289,3.34,,,,2026-11-30 23:30:34.378466+00:00
-1641369585,2026-12-02 00:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Shopify Rebellion Black,counterfeit,spread,-1.5,2.03,1.7576,,,,2026-11-30 23:30:34.378466+00:00
-1641369585,2026-12-02 00:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Shopify Rebellion Black,counterfeit,total,2.5,,,,2.18,1.6536,2026-11-30 23:30:34.378466+00:00
-1641408549,2026-12-01 08:00:00+00:00,Valorant - Pacific Kickoff: Korea Qualifier,DRX,30 Attack,moneyline,,1.2247,3.81,,,,2026-11-30 23:30:34.378466+00:00
-1641408549,2026-12-01 08:00:00+00:00,Valorant - Pacific Kickoff: Korea Qualifier,DRX,30 Attack,spread,-1.5,1.8772,1.8929,,,,2026-11-30 23:30:34.378466+00:00
-1641408549,2026-12-01 08:00:00+00:00,Valorant - Pacific Kickoff: Korea Qualifier,DRX,30 Attack,total,2.5,,,,2.29,1.5952,2026-11-30 23:30:34.378466+00:00
-1641323735,2026-12-01 22:00:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Cloud9,QoR,moneyline,,1.1198,5.24,,,,2026-11-30 23:30:34.378466+00:00
-1641323735,2026-12-01 22:00:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Cloud9,QoR,spread,-1.5,1.5814,2.32,,,,2026-11-30 23:30:34.378466+00:00
-1641323735,2026-12-01 22:00:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Cloud9,QoR,total,2.5,,,,2.65,1.4484,2026-11-30 23:30:34.378466+00:00
-1641429348,2026-12-01 06:15:00+00:00,CS2 - PGL Major Singapore,Nemiga,MIBR,moneyline,,1.7519,2.14,,,,2026-11-30 23:30:34.378466+00:00
-1641429348,2026-12-01 06:15:00+00:00,CS2 - PGL Major Singapore,Nemiga,MIBR,spread,-1.5,3.12,1.3922,,,,2026-11-30 23:30:34.378466+00:00
-1641429348,2026-12-01 06:15:00+00:00,CS2 - PGL Major Singapore,Nemiga,MIBR,total,2.5,,,,2.06,1.813,2026-11-30 23:30:34.378466+00:00
-1641429330,2026-12-01 10:00:00+00:00,Valorant - Pacific Kickoff: Korea Qualifier,Nongshim RedForce,Not Outdone Anywhere,moneyline,,1.0749,6.53,,,,2026-11-30 23:30:34.378466+00:00
-1641429330,2026-12-01 10:00:00+00:00,Valorant - Pacific Kickoff: Korea Qualifier,Nongshim RedForce,Not Outdone Anywhere,spread,-1.5,1.4115,2.77,,,,2026-11-30 23:30:34.378466+00:00
-1641429330,2026-12-01 10:00:00+00:00,Valorant - Pacific Kickoff: Korea Qualifier,Nongshim RedForce,Not Outdone Anywhere,total,2.5,,,,3.06,1.3401,2026-11-30 23:30:34.378466+00:00
-1641020908,2026-12-01 11:00:00+00:00,CS2 - ROG JOURNEY,Sangal,Iberian Soul,moneyline,,1.565,2.43,,,,2026-11-30 23:30:34.378466+00:00
-1641020908,2026-12-01 11:00:00+00:00,CS2 - ROG JOURNEY,Sangal,Iberian Soul,spread,-1.5,2.63,1.4902,,,,2026-11-30 23:30:34.378466+00:00
-1641020908,2026-12-01 11:00:00+00:00,CS2 - ROG JOURNEY,Sangal,Iberian Soul,total,2.5,,,,2.07,1.7692,2026-11-30 23:30:34.378466+00:00
+1641331721,2026-12-02 09:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Shopify Rebellion Black,counterfeit,moneyline,,1.3367,3.08,,,,2026-12-01 00:00:45.413499+00:00
+1641331721,2026-12-02 09:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Shopify Rebellion Black,counterfeit,spread,-1.5,2.14,1.6849,,,,2026-12-01 00:00:45.413499+00:00
+1641331721,2026-12-02 09:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Shopify Rebellion Black,counterfeit,total,2.5,,,,2.13,1.6897,2026-12-01 00:00:45.413499+00:00
+1641079434,2026-12-02 11:00:00+00:00,CS2 - ROG JOURNEY,Envy,Metizport,moneyline,,1.5682,2.42,,,,2026-12-01 00:00:45.413499+00:00
+1641079434,2026-12-02 11:00:00+00:00,CS2 - ROG JOURNEY,Envy,Metizport,spread,-1.5,2.64,1.4854,,,,2026-12-01 00:00:45.413499+00:00
+1641079434,2026-12-02 11:00:00+00:00,CS2 - ROG JOURNEY,Envy,Metizport,total,2.5,,,,2.08,1.7634,2026-12-01 00:00:45.413499+00:00
+1641376886,2026-12-02 00:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,ENVY,Wildcard,moneyline,,1.4717,2.58,,,,2026-12-01 00:00:45.413499+00:00
+1641376886,2026-12-02 00:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,ENVY,Wildcard,spread,-1.5,2.46,1.5208,,,,2026-12-01 00:00:45.413499+00:00
+1641376886,2026-12-02 00:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,ENVY,Wildcard,total,2.5,,,,2.02,1.7634,2026-12-01 00:00:45.413499+00:00
+1641429341,2026-12-01 11:00:00+00:00,CS2 - PGL Major Singapore,The MongolZ,Natus Vincere,moneyline,,2.93,1.4348,,,,2026-12-01 00:00:45.413499+00:00
+1641429341,2026-12-01 11:00:00+00:00,CS2 - PGL Major Singapore,The MongolZ,Natus Vincere,spread,1.5,1.5814,2.46,,,,2026-12-01 00:00:45.413499+00:00
+1641429341,2026-12-01 11:00:00+00:00,CS2 - PGL Major Singapore,The MongolZ,Natus Vincere,total,2.5,,,,2.1,1.7812,2026-12-01 00:00:45.413499+00:00
+1641438215,2026-12-01 08:30:00+00:00,CS2 - PGL Major Singapore,100 Thieves,FlyQuest,moneyline,,1.4386,2.91,,,,2026-12-01 00:00:45.413499+00:00
+1641438215,2026-12-01 08:30:00+00:00,CS2 - PGL Major Singapore,100 Thieves,FlyQuest,spread,-1.5,2.38,1.6173,,,,2026-12-01 00:00:45.413499+00:00
+1641438215,2026-12-01 08:30:00+00:00,CS2 - PGL Major Singapore,100 Thieves,FlyQuest,total,2.5,,,,2.17,1.7299,2026-12-01 00:00:45.413499+00:00
+1641415866,2026-12-01 11:30:00+00:00,CS2 - United21,TheChampionGG,Passion Academy,moneyline,,2.0,1.7812,,,,2026-12-01 00:00:45.413499+00:00
+1641415866,2026-12-01 11:30:00+00:00,CS2 - United21,TheChampionGG,Passion Academy,spread,1.5,1.346,3.04,,,,2026-12-01 00:00:45.413499+00:00
+1641415866,2026-12-01 11:30:00+00:00,CS2 - United21,TheChampionGG,Passion Academy,total,2.5,,,,2.01,1.7752,2026-12-01 00:00:45.413499+00:00
+1641408548,2026-12-01 06:00:00+00:00,Valorant - Pacific Kickoff: Korea Qualifier,VARREL,Dplus,moneyline,,1.3953,2.83,,,,2026-12-01 00:00:45.413499+00:00
+1641408548,2026-12-01 06:00:00+00:00,Valorant - Pacific Kickoff: Korea Qualifier,VARREL,Dplus,spread,-1.5,2.3,1.5917,,,,2026-12-01 00:00:45.413499+00:00
+1641408548,2026-12-01 06:00:00+00:00,Valorant - Pacific Kickoff: Korea Qualifier,VARREL,Dplus,total,2.5,,,,2.06,1.7353,2026-12-01 00:00:45.413499+00:00
+1641408549,2026-12-01 08:00:00+00:00,Valorant - Pacific Kickoff: Korea Qualifier,DRX,30 Attack,moneyline,,1.2247,3.81,,,,2026-12-01 00:00:45.413499+00:00
+1641408549,2026-12-01 08:00:00+00:00,Valorant - Pacific Kickoff: Korea Qualifier,DRX,30 Attack,spread,-1.5,1.8772,1.8929,,,,2026-12-01 00:00:45.413499+00:00
+1641408549,2026-12-01 08:00:00+00:00,Valorant - Pacific Kickoff: Korea Qualifier,DRX,30 Attack,total,2.5,,,,2.29,1.5952,2026-12-01 00:00:45.413499+00:00
+1641429348,2026-12-01 06:15:00+00:00,CS2 - PGL Major Singapore,Nemiga,MIBR,moneyline,,1.7519,2.14,,,,2026-12-01 00:00:45.413499+00:00
+1641429348,2026-12-01 06:15:00+00:00,CS2 - PGL Major Singapore,Nemiga,MIBR,spread,-1.5,3.12,1.3922,,,,2026-12-01 00:00:45.413499+00:00
+1641429348,2026-12-01 06:15:00+00:00,CS2 - PGL Major Singapore,Nemiga,MIBR,total,2.5,,,,2.06,1.813,2026-12-01 00:00:45.413499+00:00
+1641369585,2026-12-02 00:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Shopify Rebellion Black,counterfeit,moneyline,,1.289,3.34,,,,2026-12-01 00:00:45.413499+00:00
+1641369585,2026-12-02 00:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Shopify Rebellion Black,counterfeit,spread,-1.5,2.03,1.7576,,,,2026-12-01 00:00:45.413499+00:00
+1641369585,2026-12-02 00:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Shopify Rebellion Black,counterfeit,total,2.5,,,,2.18,1.6536,2026-12-01 00:00:45.413499+00:00
+1641321954,2026-12-02 09:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,ENVY,Wildcard,moneyline,,1.4695,2.59,,,,2026-12-01 00:00:45.413499+00:00
+1641321954,2026-12-02 09:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,ENVY,Wildcard,spread,-1.5,2.43,1.5291,,,,2026-12-01 00:00:45.413499+00:00
+1641321954,2026-12-02 09:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,ENVY,Wildcard,total,2.5,,,,2.04,1.7519,2026-12-01 00:00:45.413499+00:00
+1641323736,2026-12-01 22:00:00+00:00,Valorant - Americas Kickoff: NA Qualifier,YFP,Oafs,moneyline,,1.5025,2.5,,,,2026-12-01 00:00:45.413499+00:00
+1641323736,2026-12-01 22:00:00+00:00,Valorant - Americas Kickoff: NA Qualifier,YFP,Oafs,spread,-1.5,2.49,1.5076,,,,2026-12-01 00:00:45.413499+00:00
+1641323736,2026-12-01 22:00:00+00:00,Valorant - Americas Kickoff: NA Qualifier,YFP,Oafs,total,2.5,,,,2.02,1.7634,2026-12-01 00:00:45.413499+00:00
+1641020908,2026-12-01 11:00:00+00:00,CS2 - ROG JOURNEY,Sangal,Iberian Soul,moneyline,,1.565,2.43,,,,2026-12-01 00:00:45.413499+00:00
+1641020908,2026-12-01 11:00:00+00:00,CS2 - ROG JOURNEY,Sangal,Iberian Soul,spread,-1.5,2.63,1.4902,,,,2026-12-01 00:00:45.413499+00:00
+1641020908,2026-12-01 11:00:00+00:00,CS2 - ROG JOURNEY,Sangal,Iberian Soul,total,2.5,,,,2.07,1.7692,2026-12-01 00:00:45.413499+00:00
+1641374556,2026-12-01 09:00:00+00:00,CS2 - United21,spray'n'pray,ex-Copenhagen Wolves,moneyline,,1.8547,1.9174,,,,2026-12-01 00:00:45.413499+00:00
+1641374556,2026-12-01 09:00:00+00:00,CS2 - United21,spray'n'pray,ex-Copenhagen Wolves,spread,-1.5,3.17,1.3185,,,,2026-12-01 00:00:45.413499+00:00
+1641374556,2026-12-01 09:00:00+00:00,CS2 - United21,spray'n'pray,ex-Copenhagen Wolves,total,2.5,,,,2.01,1.7752,2026-12-01 00:00:45.413499+00:00
+1641429330,2026-12-01 10:00:00+00:00,Valorant - Pacific Kickoff: Korea Qualifier,Nongshim RedForce,Not Outdone Anywhere,moneyline,,1.1153,5.33,,,,2026-12-01 00:00:45.413499+00:00
+1641429330,2026-12-01 10:00:00+00:00,Valorant - Pacific Kickoff: Korea Qualifier,Nongshim RedForce,Not Outdone Anywhere,spread,-1.5,1.5405,2.4,,,,2026-12-01 00:00:45.413499+00:00
+1641429330,2026-12-01 10:00:00+00:00,Valorant - Pacific Kickoff: Korea Qualifier,Nongshim RedForce,Not Outdone Anywhere,total,2.5,,,,2.73,1.4255,2026-12-01 00:00:45.413499+00:00
+1641323735,2026-12-01 22:00:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Cloud9,QoR,moneyline,,1.1198,5.24,,,,2026-12-01 00:00:45.413499+00:00
+1641323735,2026-12-01 22:00:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Cloud9,QoR,spread,-1.5,1.5814,2.32,,,,2026-12-01 00:00:45.413499+00:00
+1641323735,2026-12-01 22:00:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Cloud9,QoR,total,2.5,,,,2.65,1.4484,2026-12-01 00:00:45.413499+00:00
