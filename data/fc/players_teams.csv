@@ -88430,16 +88430,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2409281,263748,Man City,Arsenal,,
 2409282,263748,Chelsea,Man City,,
 2409283,263748,Liverpool,Tottenham,,
-2408614,263726,Real Madrid,Bayern Munchen,2,1
-2408615,263726,Liverpool,Paris,0,1
-2408616,263726,Paris,Real Madrid,0,0
-2408617,263726,Bayern Munchen,Atleti,2,0
-2408618,263726,Atleti,Paris,0,1
-2408619,263726,Real Madrid,Liverpool,1,0
-2408620,263726,Liverpool,Atleti,0,1
-2408621,263726,Paris,Bayern Munchen,1,0
-2408622,263726,Bayern Munchen,Liverpool,2,1
-2408623,263726,Atleti,Real Madrid,1,1
+2408614,263726,Real Madrid,Bayern Munchen,2.0,1.0
+2408615,263726,Liverpool,Paris,0.0,1.0
+2408616,263726,Paris,Real Madrid,0.0,0.0
+2408617,263726,Bayern Munchen,Atleti,2.0,0.0
+2408618,263726,Atleti,Paris,0.0,1.0
+2408619,263726,Real Madrid,Liverpool,1.0,0.0
+2408620,263726,Liverpool,Atleti,0.0,1.0
+2408621,263726,Paris,Bayern Munchen,1.0,0.0
+2408622,263726,Bayern Munchen,Liverpool,2.0,1.0
+2408623,263726,Atleti,Real Madrid,1.0,1.0
 2408624,263726,Bayern Munchen,Real Madrid,,
 2408625,263726,Paris,Liverpool,,
 2408626,263726,Real Madrid,Paris,,
@@ -88450,23 +88450,63 @@ id,tournament_id,club1,club2,ht1,ht2
 2408631,263726,Bayern Munchen,Paris,,
 2408632,263726,Liverpool,Bayern Munchen,,
 2408633,263726,Real Madrid,Atleti,,
-2408524,263759,Ecuador,Argentina,0,4
-2408525,263759,Colombia,Brazil,0,1
-2408526,263759,Brazil,Ecuador,3,1
-2408527,263759,Argentina,Uruguay,2,2
-2408528,263759,Uruguay,Brazil,4,2
-2408529,263759,Ecuador,Colombia,1,2
-2408530,263759,Colombia,Uruguay,0,0
-2408531,263759,Brazil,Argentina,1,1
-2408532,263759,Argentina,Colombia,0,0
-2408533,263759,Uruguay,Ecuador,0,0
-2409214,263784,Sporting CP,Juventus,1,5
-2409215,263784,Man City,Arsenal,0,4
-2409216,263784,Arsenal,Sporting CP,4,2
-2409217,263784,Juventus,B Dortmund,3,1
-2409218,263784,B Dortmund,Arsenal,2,3
-2409219,263784,Sporting CP,Man City,3,3
+2408524,263759,Ecuador,Argentina,0.0,4.0
+2408525,263759,Colombia,Brazil,0.0,1.0
+2408526,263759,Brazil,Ecuador,3.0,1.0
+2408527,263759,Argentina,Uruguay,2.0,2.0
+2408528,263759,Uruguay,Brazil,4.0,2.0
+2408529,263759,Ecuador,Colombia,1.0,2.0
+2408530,263759,Colombia,Uruguay,0.0,0.0
+2408531,263759,Brazil,Argentina,1.0,1.0
+2408532,263759,Argentina,Colombia,0.0,0.0
+2408533,263759,Uruguay,Ecuador,0.0,0.0
+2409214,263784,Sporting CP,Juventus,1.0,5.0
+2409215,263784,Man City,Arsenal,0.0,4.0
+2409216,263784,Arsenal,Sporting CP,4.0,2.0
+2409217,263784,Juventus,B Dortmund,3.0,1.0
+2409218,263784,B Dortmund,Arsenal,2.0,3.0
+2409219,263784,Sporting CP,Man City,3.0,3.0
 2409220,263784,Man City,B Dortmund,,
 2409221,263784,Arsenal,Juventus,,
 2409222,263784,Juventus,Man City,,
 2409223,263784,B Dortmund,Sporting CP,,
+2409044,263739,Spain,France,4,3
+2409045,263739,Brazil,England,0,1
+2409046,263739,England,Spain,1,4
+2409047,263739,France,Argentina,0,1
+2409048,263739,Argentina,England,1,2
+2409049,263739,Spain,Brazil,1,4
+2409050,263739,Brazil,Argentina,3,1
+2409051,263739,England,France,3,0
+2409052,263739,France,Brazil,,
+2409053,263739,Argentina,Spain,,
+2409054,263739,France,Spain,,
+2409055,263739,England,Brazil,,
+2409056,263739,Spain,England,,
+2409057,263739,Argentina,France,,
+2409058,263739,England,Argentina,,
+2409059,263739,Brazil,Spain,,
+2409060,263739,Argentina,Brazil,,
+2409061,263739,France,England,,
+2409062,263739,Brazil,France,,
+2409063,263739,Spain,Argentina,,
+2409424,263788,Barcelona,Athletic Club,0,2
+2409425,263788,Atleti,Real Madrid,0,3
+2409426,263788,Real Madrid,Barcelona,0,1
+2409427,263788,Athletic Club,Villarreal,0,1
+2409428,263788,Villarreal,Real Madrid,0,0
+2409429,263788,Barcelona,Atleti,2,3
+2409430,263788,Atleti,Villarreal,2,1
+2409431,263788,Real Madrid,Athletic Club,0,0
+2409432,263788,Athletic Club,Atleti,1,2
+2409433,263788,Villarreal,Barcelona,3,0
+2409434,263788,Athletic Club,Barcelona,,
+2409435,263788,Real Madrid,Atleti,,
+2409436,263788,Barcelona,Real Madrid,,
+2409437,263788,Villarreal,Athletic Club,,
+2409438,263788,Real Madrid,Villarreal,,
+2409439,263788,Atleti,Barcelona,,
+2409440,263788,Villarreal,Atleti,,
+2409441,263788,Athletic Club,Real Madrid,,
+2409442,263788,Atleti,Athletic Club,,
+2409443,263788,Barcelona,Villarreal,,
