@@ -1311,3 +1311,5 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-11-30,Casa Pia vs Sp Braga,corta,3,0.4471,1,3,0.7607,,,0,,Menos de 4.5 tiros a puerta de Casa Pia + Menos de 5.5 córners de Casa Pia + Menos de 2.5 tarjetas de Sp Braga,111
 2026-11-30,Casa Pia vs Sp Braga,larga,4,0.2289,0,3,0.712,,,0,,Menos de 4.5 tiros a puerta de Casa Pia + Menos de 5.5 córners de Casa Pia + Menos de 2.5 tarjetas de Sp Braga + Más de 26.5 faltas,1110
 2026-12-01,Tampa Bay Buccaneers vs Carolina Panthers,nfl,2,0.2123,0,1,0.4545,4.49,-0.047,0,,Gana Carolina Panthers + Menos de 43.5 puntos,10
+2026-11-30,Oviedo vs Celta B,corta,3,0.3837,0,1,0.7217,,,0,,Menos de 4.5 tiros a puerta de Celta B + Menos de 4.5 córners de Celta B + Menos de 6.5 tarjetas,001
+2026-11-30,Oviedo vs Celta B,larga,4,0.2324,0,2,0.6805,,,0,,Menos de 4.5 tiros a puerta de Celta B + Menos de 4.5 córners de Celta B + Menos de 6.5 tarjetas + Menos de 13.5 faltas de Celta B,0011

@@ -2214,7 +2214,10 @@
   "fc|2408416",
   "fc|2409314",
   "fc|2408182",
-  "fc|2409146"
+  "fc|2409146",
+  "fc|2408432",
+  "fc|2408192",
+  "fc|2408433"
  ],
  "signals": [
   {
@@ -21304,7 +21307,12 @@
    "version": "b30f999",
    "bajas": "Goztep: 0 fuera, 2 duda; Trabzonspor: 3 fuera, 5 duda (Chibuike Nwaiwu, Muhammed Cham, Batista Mendy)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 0.0,
+   "result": false,
+   "score": "0-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHA",
@@ -21325,7 +21333,12 @@
    "version": "b30f999",
    "bajas": "Lecce: 2 fuera, 1 duda (Santiago Pierotti, Filip Marchwinski); Atalanta: 1 fuera, 2 duda (Isak Hien)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 1.91,
+   "result": true,
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHA",
@@ -21346,7 +21359,12 @@
    "version": "b30f999",
    "bajas": "Besiktas: 1 fuera, 1 duda (Orkun Kokcu); Galatasaray: 1 fuera, 5 duda (Metehan Baltaci)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 1.8,
+   "result": true,
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -21426,7 +21444,11 @@
    "version": "b30f999",
    "bajas": "Catanzaro: sin bajas; Avellino: 4 fuera, 0 duda (Luca Di Maggio, Andrea Favilli, Lorenco Simic)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-1",
+   "clv": 0.086,
+   "logged": true
   },
   {
    "market": "H",
@@ -21446,7 +21468,11 @@
    "version": "b30f999",
    "bajas": "Oviedo: sin bajas; Celta B: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "clv": -0.02,
+   "logged": true
   },
   {
    "market": "O25",
@@ -21466,7 +21492,11 @@
    "version": "b30f999",
    "bajas": "Cagliari: 3 fuera, 3 duda (Roberto Gagliardini, Mattia Felici, Kingstone Mutandwa); Milan: 5 fuera, 4 duda (Ruben Loftus-Cheek, Samuel Chukwueze, Alexis Saelemaekers)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-1",
+   "clv": 0.079,
+   "logged": true
   },
   {
    "market": "O25",
@@ -21486,7 +21516,11 @@
    "version": "b30f999",
    "bajas": "Espanol: 3 fuera, 3 duda (Clemens Riedel, Pol Lozano, Kike Garcia); Getafe: 6 fuera, 2 duda (Martin Satriano, Djene, Djene)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-0",
+   "clv": 0.068,
+   "logged": true
   },
   {
    "market": "H",
@@ -21506,7 +21540,11 @@
    "version": "b30f999",
    "bajas": "Benfica: 1 fuera, 0 duda (Leandro Barreiro); Famalicao: 1 fuera, 1 duda (Rodrigo Pinheiro)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "4-0",
+   "clv": 0.026,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -21527,7 +21565,12 @@
    "version": "b30f999",
    "bajas": "Casa Pia: 0 fuera, 2 duda; Sp Braga: 1 fuera, 1 duda (Carvalho)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 2.03,
+   "result": true,
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "over",
@@ -21843,56 +21886,6 @@
    "placed": false
   },
   {
-   "market": "t2",
-   "team_id": 476,
-   "pick": "Lynn Vision",
-   "odds": 3.2,
-   "book": "Thunderpick",
-   "p": 0.345,
-   "implied": 0.289,
-   "edge": 0.103,
-   "key": "cs2|134407",
-   "match": "Nemiga vs Lynn Vision",
-   "start": "2026-11-28T09:30:00+00:00",
-   "league": "🎮 CS2 · PGL Major Singapore 2026 Stage 2",
-   "sport": "🎮",
-   "context": "CS2 Nemiga vs Lynn Vision, BO1, torneo PGL Major Singapore 2026 Stage 2 nivel s. Elo por mapa 2023 vs 1875 (prob. mapa 70%, serie 60%). Forma ✅✅✅❌❌ / ❌✅❌✅❌ (✅ victoria ❌ derrota). H2H 1: 1-0. Cambios de plantilla: ninguno. Cuotas Thunderpick 1.3/3.2.",
-   "captured": "2026-11-28T08:47",
-   "version": "59f99a9",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "1-0",
-   "result": false,
-   "close_p": 0.3,
-   "logged": true
-  },
-  {
-   "market": "t2",
-   "team_id": 785,
-   "pick": "Ninjas in Pyjamas",
-   "odds": 2.1,
-   "book": "Thunderpick",
-   "p": 0.465,
-   "implied": 0.44,
-   "edge": -0.023,
-   "key": "cs2|134408",
-   "match": "G2 vs Ninjas in Pyjamas",
-   "start": "2026-11-28T09:30:00+00:00",
-   "league": "🎮 CS2 · PGL Major Singapore 2026 Stage 2",
-   "sport": "🎮",
-   "context": "CS2 G2 vs Ninjas in Pyjamas, BO1, torneo PGL Major Singapore 2026 Stage 2 nivel s. Elo por mapa 1980 vs 2016 (prob. mapa 45%, serie 51%). Forma ❌✅❌❌✅ / ❌✅✅✅✅ (✅ victoria ❌ derrota). H2H 21: 15-6. Cambios de plantilla: ninguno. Cuotas Thunderpick 1.65/2.1.",
-   "captured": "2026-11-28T08:47",
-   "version": "59f99a9",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "1-0",
-   "result": false,
-   "close_p": 0.4541,
-   "logged": true
-  },
-  {
    "key": "vp|2026-11-28|Teplice|Slovan Liberec",
    "market": "A",
    "pick": "Slovan Liberec",
@@ -21917,81 +21910,6 @@
     "modelo": null
    },
    "placed": false
-  },
-  {
-   "market": "A",
-   "pick": "cl1vlind",
-   "odds": 3.4,
-   "book": "Unibet",
-   "implied": 0.257,
-   "edge": 0.265,
-   "sin_stake": true,
-   "p": 0.372,
-   "key": "fc|2403129",
-   "match": "A1ose vs cl1vlind",
-   "start": "2026-11-28T09:19:00+00:00",
-   "league": "🎮⚽ FC 27 · Serie A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle A1ose vs cl1vlind (Serie A): goles esperados 3.45-3.29, 1X2 45%/18%/37%. Sin cuotas de casa.",
-   "captured": "2026-11-28T09:16",
-   "version": "1f6dd20",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "4-3",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "RuBIX",
-   "odds": 2.63,
-   "book": "Unibet",
-   "implied": 0.331,
-   "edge": 0.208,
-   "sin_stake": true,
-   "p": 0.459,
-   "key": "fc|2403130",
-   "match": "RuBIX vs A1ose",
-   "start": "2026-11-28T09:31:00+00:00",
-   "league": "🎮⚽ FC 27 · Serie A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle RuBIX vs A1ose (Serie A): goles esperados 3.38-3.09, 1X2 46%/18%/36%. Sin cuotas de casa.",
-   "captured": "2026-11-28T09:16",
-   "version": "1f6dd20",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "2-3",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "D",
-   "pick": "Empate",
-   "odds": 4.5,
-   "book": "Unibet",
-   "implied": 0.195,
-   "edge": 0.176,
-   "sin_stake": true,
-   "p": 0.261,
-   "key": "fc|2403206",
-   "match": "Edwardson vs Artrom",
-   "start": "2026-11-28T09:22:00+00:00",
-   "league": "🎮⚽ FC 27 · Champions League AFC",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Edwardson vs Artrom (Champions League AFC): goles esperados 1.88-1.46, 1X2 49%/26%/25%. Sin cuotas de casa.",
-   "captured": "2026-11-28T09:16",
-   "version": "1f6dd20",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "4-1",
-   "result": false,
-   "close_p": null,
-   "logged": true
   },
   {
    "key": "vp|2026-11-28|Teplice|Slovan Liberec",
@@ -41622,6 +41540,137 @@
    "result": false,
    "close_p": null,
    "logged": true
+  },
+  {
+   "key": "vp|2026-12-01|Bihor Oradea|Arges Pitesti",
+   "market": "H",
+   "pick": "Bihor Oradea",
+   "odds": 1.66,
+   "book": "Smarkets",
+   "p": 0.6225,
+   "implied": 0.6225,
+   "edge": 0.0314,
+   "match": "Bihor Oradea vs Arges Pitesti",
+   "start": "2026-12-01T18:00:00+00:00",
+   "league": "💎 Valor vs Pinnacle · Romania - Cup",
+   "sport": "⚽💎",
+   "info": [
+    "💎 <b>Valor contra Pinnacle</b>: Smarkets paga 1.66 y el precio justo de Pinnacle es 1.61 (ventaja +3.1%)",
+    "Backtest 2015-2026 (cuota ≤ 2.5, > 3 %): ROI +11 % ± 3 %, CLV +5 %."
+   ],
+   "context": "Bihor Oradea vs Arges Pitesti (Romania - Cup). Estrategia de valor: Smarkets 1.66 frente a Pinnacle justo 1.61.",
+   "captured": "2026-12-01T09:37",
+   "version": "1013293",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "D",
+   "pick": "Empate",
+   "odds": 8.0,
+   "book": "Unibet",
+   "implied": 0.108,
+   "edge": 0.309,
+   "sin_stake": true,
+   "p": 0.164,
+   "key": "fc|2408432",
+   "match": "kamito vs crinner",
+   "start": "2026-12-01T09:48:00+00:00",
+   "league": "🎮⚽ FC 27 · EFL Championship",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 87.784 partidos)",
+    "Goles esperados: kamito 2.65 · crinner 3.99",
+    "Ganador: kamito 25% · empate 16% · crinner 59%",
+    "Total: más de 6.5 goles 49% · menos 51%",
+    "Hándicap crinner: −1.5 47% · −2.5 32%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: kamito ❌❌❌❌❌ | crinner ❌❌✅✅❌",
+    "• Partidos: kamito 790 | crinner 1320",
+    "• Liga: EFL Championship",
+    "• Unibet: 1 4.35 · X 8.00 · 2 1.25 (sin margen 20%/11%/69%) · ventaja +31%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 8.00 (+31%) · Paf España 8.00 (+31%)"
+   ],
+   "context": "EA FC Esoccer Battle kamito vs crinner (EFL Championship): goles esperados 2.65-3.99, 1X2 25%/16%/59%. Sin cuotas de casa.",
+   "captured": "2026-12-01T09:37",
+   "version": "1013293",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "Wboy",
+   "odds": 3.5,
+   "book": "Unibet",
+   "implied": 0.25,
+   "edge": 0.253,
+   "sin_stake": true,
+   "p": 0.358,
+   "key": "fc|2408192",
+   "match": "Wboy vs Bomb1to",
+   "start": "2026-12-01T09:43:00+00:00",
+   "league": "🎮⚽ FC 27 · Serie A",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 87.784 partidos)",
+    "Goles esperados: Wboy 3.71 · Bomb1to 3.96",
+    "Ganador: Wboy 36% · empate 17% · Bomb1to 48%",
+    "Total: más de 7.5 goles 50% · menos 50%",
+    "Hándicap Bomb1to: −1.5 32% · −2.5 20%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Wboy ❌✅➖❌✅ | Bomb1to ➖❌➖✅➖",
+    "• Partidos: Wboy 1429 | Bomb1to 1620",
+    "• Liga: Serie A",
+    "• Unibet: 1 3.50 · X 4.00 · 2 1.65 (sin margen 25%/22%/53%) · ventaja +25%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 3.50 (+25%) · Paf España 3.50 (+25%)"
+   ],
+   "context": "EA FC Esoccer Battle Wboy vs Bomb1to (Serie A): goles esperados 3.71-3.96, 1X2 36%/17%/48%. Sin cuotas de casa.",
+   "captured": "2026-12-01T09:37",
+   "version": "1013293",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "anunciada": true
+  },
+  {
+   "market": "D",
+   "pick": "Empate",
+   "odds": 8.0,
+   "book": "Unibet",
+   "implied": 0.108,
+   "edge": 0.091,
+   "sin_stake": true,
+   "p": 0.136,
+   "key": "fc|2408433",
+   "match": "saportj vs Loka",
+   "start": "2026-12-01T09:48:00+00:00",
+   "league": "🎮⚽ FC 27 · EFL Championship",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 87.784 partidos)",
+    "Goles esperados: saportj 2.32 · Loka 4.09",
+    "Ganador: saportj 14% · empate 14% · Loka 72%",
+    "Total: más de 6.5 goles 46% · menos 54%",
+    "Hándicap Loka: −1.5 54% · −2.5 38%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: saportj ✅➖❌➖✅ | Loka ❌✅➖✅✅",
+    "• Partidos: saportj 1319 | Loka 1618",
+    "• Liga: EFL Championship",
+    "• Unibet: 1 4.25 · X 8.00 · 2 1.26 (sin margen 20%/11%/69%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 8.00 (+9%) · Paf España 8.00 (+9%)"
+   ],
+   "context": "EA FC Esoccer Battle saportj vs Loka (EFL Championship): goles esperados 2.32-4.09, 1X2 14%/14%/72%. Sin cuotas de casa.",
+   "captured": "2026-12-01T09:37",
+   "version": "1013293",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "anunciada": true
   }
  ],
  "bank": {
@@ -42084,117 +42133,8 @@
  },
  "scoreboard_id": 156,
  "scoreboard_text": "📊 <b>MARCADOR DEL BOT</b>\n━━━━━━━━━━━━━━━\n🟩 Ganadas: <b>11</b> (37 %)\n🟥 Perdidas: <b>19</b> (63 %)\n⏳ En juego: 0\n\nÚltimas 30:\n🟥🟥🟥🟩🟥🟩🟥🟥🟥🟥🟥🟥🟥🟥🟩🟥🟥🟩🟩🟩🟩🟩🟥🟥🟥🟥🟩🟩🟥🟩\n━━━━━━━━━━━━━━━\n💵 Beneficio -17.17 $ · ROI -30.9 %\n📐 CLV medio +2.5 % (cuota cogida vs cierre)\n💰 Banca: <b>82.83 €</b> (-17.17 € desde 100 €) · libre 82.83 €{\"inline_keyboard\": [[{\"text\": \"\\ud83d\\udcc8 Ver historial completo y fallos\", \"url\": \"https://github.com/STAMFORD313/analista313/blob/main/ESTADISTICAS.md\"}], [{\"text\": \"\\u26bd F\\u00fatbol\", \"callback_data\": \"dep:futbol\"}, {\"text\": \"\\ud83c\\udfc0 NBA\\u00b7NCAA\", \"callback_data\": \"dep:nba\"}, {\"text\": \"\\ud83c\\udfc8 NFL\\u00b7NCAA\", \"callback_data\": \"dep:nfl\"}], [{\"text\": \"\\ud83c\\udfc6 Champions\\u00b7Europa\", \"callback_data\": \"dep:europa\"}, {\"text\": \"\\ud83c\\udfd2 NHL\", \"callback_data\": \"dep:nhl\"}, {\"text\": \"\\u26be MLB\", \"callback_data\": \"dep:mlb\"}], [{\"text\": \"\\ud83e\\udd4a UFC\", \"callback_data\": \"dep:ufc\"}, {\"text\": \"\\ud83c\\udfbe Tenis\", \"callback_data\": \"dep:tenis\"}, {\"text\": \"\\ud83c\\udfae CS2\", \"callback_data\": \"dep:cs2\"}], [{\"text\": \"\\ud83d\\udc09 Dota 2\", \"callback_data\": \"dep:dota2\"}, {\"text\": \"\\ud83e\\uddd9 LoL\", \"callback_data\": \"dep:lol\"}, {\"text\": \"\\ud83d\\udd2b R6 Siege\", \"callback_data\": \"dep:r6\"}], [{\"text\": \"\\ud83d\\udcf1 MLBB\", \"callback_data\": \"dep:mlbb\"}, {\"text\": \"\\ud83c\\udfae\\u26bd FC 27\", \"callback_data\": \"dep:fc\"}]]}",
- "fc_sent": "2026-12-01T05:35:50.424432+00:00",
+ "fc_sent": "2026-12-01T09:37:30.247975+00:00",
  "sgp": {
-  "SP2|2026-11-30|Oviedo|Celta B": {
-   "match": "Oviedo vs Celta B",
-   "start": "2026-11-30T19:30:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.3837,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7935,
-       "text": "Menos de 4.5 tiros a puerta de Celta B",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7149,
-       "text": "Menos de 4.5 córners de Celta B",
-       "odds": null
-      },
-      {
-       "var": "cards_t",
-       "sign": -1,
-       "line": 6.5,
-       "p": 0.6568,
-       "text": "Menos de 6.5 tarjetas",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.2324,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7935,
-       "text": "Menos de 4.5 tiros a puerta de Celta B",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7149,
-       "text": "Menos de 4.5 córners de Celta B",
-       "odds": null
-      },
-      {
-       "var": "cards_t",
-       "sign": -1,
-       "line": 6.5,
-       "p": 0.6568,
-       "text": "Menos de 6.5 tarjetas",
-       "odds": null
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 13.5,
-       "p": 0.5569,
-       "text": "Menos de 13.5 faltas de Celta B",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": false,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.7934537279868586,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Celta B"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.7149186395921097,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Celta B"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_t",
-     "sign": -1,
-     "p": 0.6568065774334496,
-     "line": 6.5,
-     "text": "Menos de 6.5 tarjetas"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_a",
-     "sign": -1,
-     "p": 0.5569026391701202,
-     "line": 13.5,
-     "text": "Menos de 13.5 faltas de Celta B"
-    }
-   ]
-  },
   "nfl|2026-12-04|Los Angeles Rams|Kansas City Chiefs": {
    "match": "Los Angeles Rams vs Kansas City Chiefs",
    "start": "2026-12-04T01:15Z",
@@ -42353,7 +42293,7 @@
   "P1|2026-11-30|Casa Pia|Sp Braga"
  ],
  "paper_sent": "2026-11-30T21:33:55.238150+00:00",
- "sgp_res_n": 1312,
+ "sgp_res_n": 1314,
  "nba_props_ok": [
   "nba|2026-11-05|Detroit Pistons|Philadelphia 76ers",
   "nba|2026-11-05|Washington Wizards|Atlanta Hawks",
