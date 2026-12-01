@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 01/12/2026 19:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/12/2026 19:40 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## spirtes vs kanufriev — 01/12 · 19:22
+## Gazi vs spirtes — 01/12 · 19:46
 
-👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana kanufriev** @ **1.93** (Unibet) · prob 59% vs casas 45% · ventaja +14%
+👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana Gazi** @ **2.70** (Unibet) · prob 41% vs casas 32% · ventaja +12%
 
-- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 88.243 partidos)  
-Goles esperados: spirtes 2.80 · kanufriev 3.60  
-Ganador: spirtes 24% · empate 17% · kanufriev 59%  
-Total: más de 6.5 goles 46% · menos 54%  
-Hándicap kanufriev: −1.5 38% · −2.5 24%  
+📊 **Escenarios** (Poisson por jugador, 88.269 partidos)  
+Goles esperados: Gazi 2.90 · spirtes 2.73  
+Ganador: Gazi 41% · empate 20% · spirtes 39%  
+Total: más de 5.5 goles 49% · menos 51%  
+Hándicap Gazi: −1.5 28% · −2.5 16%  
 🔎 **Claves**  
-• Forma: spirtes ✅✅❌✅❌ | kanufriev ➖✅➖✅✅  
-• Partidos: spirtes 1572 | kanufriev 296  
+• Forma: Gazi ✅➖➖❌✅ | spirtes ❌✅❌✅✅  
+• Partidos: Gazi 773 | spirtes 1574  
 • Liga: Copa America  
-• Unibet: 1 2.55 · X 4.30 · 2 1.93 (sin margen 34%/20%/45%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.93 (+14%) · Paf España 1.93 (+14%)  
+• Unibet: 1 2.70 · X 4.50 · 2 1.81 (sin margen 32%/19%/48%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.70 (+11%) · Paf España 2.70 (+11%)  
 
-## chevare vs hit — 01/12 · 19:26
+## steeffant vs Piljar — 01/12 · 20:06
 
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana chevare** @ **2.85** (Unibet) · prob 41% vs casas 30% · ventaja +16%
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Piljar** @ **2.18** (Unibet) · prob 54% vs casas 40% · ventaja +17%
 
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 88.243 partidos)  
-Goles esperados: chevare 2.73 · hit 2.72  
-Ganador: chevare 41% · empate 20% · hit 39%  
-Total: más de 5.5 goles 46% · menos 54%  
-Hándicap chevare: −1.5 26% · −2.5 14%  
+📊 **Escenarios** (Poisson por jugador, 88.269 partidos)  
+Goles esperados: steeffant 4.14 · Piljar 4.71  
+Ganador: steeffant 32% · empate 15% · Piljar 54%  
+Total: más de 8.5 goles 52% · menos 48%  
+Hándicap Piljar: −1.5 37% · −2.5 25%  
 🔎 **Claves**  
-• Forma: chevare ❌✅✅✅❌ | hit ✅✅❌❌✅  
-• Partidos: chevare 756 | hit 899  
-• Liga: Super Lig  
-• Unibet: 1 2.85 · X 3.10 · 2 2.07 (sin margen 30%/28%/42%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.85 (+16%) · Paf España 2.85 (+16%)  
-
-## steeffant vs Buu — 01/12 · 19:30
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Buu** @ **3.60** (Unibet) · prob 35% vs casas 24% · ventaja +25%
-
-- ✅ Valor: ventaja +25% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 88.243 partidos)  
-Goles esperados: steeffant 5.12 · Buu 4.73  
-Ganador: steeffant 51% · empate 14% · Buu 35%  
-Total: más de 9.5 goles 52% · menos 48%  
-Hándicap steeffant: −1.5 36% · −2.5 25%  
-🔎 **Claves**  
-• Forma: steeffant ❌✅❌✅❌ | Buu ✅✅❌❌✅  
-• Partidos: steeffant 1116 | Buu 964  
+• Forma: steeffant ❌✅❌✅❌ | Piljar ✅❌❌❌✅  
+• Partidos: steeffant 1116 | Piljar 728  
 • Liga: Champions League B 2x6  
-• Unibet: 1 1.42 · X 5.75 · 2 3.60 (sin margen 61%/15%/24%) · ventaja +25%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.60 (+25%) · Paf España 3.60 (+25%)  
+• Unibet: 1 2.02 · X 5.20 · 2 2.18 (sin margen 43%/17%/40%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.18 (+17%) · Paf España 2.18 (+17%)  
+
+## lzrn vs hit — 01/12 · 20:10
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana hit** @ **2.25** (Unibet) · prob 49% vs casas 38% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 88.269 partidos)  
+Goles esperados: lzrn 2.37 · hit 2.99  
+Ganador: lzrn 31% · empate 20% · hit 49%  
+Total: más de 5.5 goles 45% · menos 55%  
+Hándicap hit: −1.5 34% · −2.5 20%  
+🔎 **Claves**  
+• Forma: lzrn ✅❌❌❌❌ | hit ❌✅✅❌❌  
+• Partidos: lzrn 974 | hit 902  
+• Liga: Premier League  
+• Unibet: 1 2.65 · X 3.00 · 2 2.25 (sin margen 33%/29%/38%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.25 (+9%) · Paf España 2.25 (+9%)  
 

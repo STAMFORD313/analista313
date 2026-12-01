@@ -88310,20 +88310,20 @@ id,tournament_id,club1,club2,ht1,ht2
 2409211,263782,Juventus,Arsenal,,
 2409212,263782,Man City,Juventus,,
 2409213,263782,Sporting CP,B Dortmund,,
-2408574,263722,Spain,France,0,4
-2408575,263722,Germany,England,2,0
-2408576,263722,England,Spain,2,1
-2408577,263722,France,Argentina,1,0
-2408578,263722,Argentina,England,4,3
-2408579,263722,Spain,Germany,0,0
-2408580,263722,Germany,Argentina,2,0
-2408581,263722,England,France,2,0
-2408582,263722,France,Germany,1,2
-2408583,263722,Argentina,Spain,0,1
-2408584,263722,France,Spain,0,2
-2408585,263722,England,Germany,0,2
-2408586,263722,Spain,England,0,0
-2408587,263722,Argentina,France,0,1
+2408574,263722,Spain,France,0.0,4.0
+2408575,263722,Germany,England,2.0,0.0
+2408576,263722,England,Spain,2.0,1.0
+2408577,263722,France,Argentina,1.0,0.0
+2408578,263722,Argentina,England,4.0,3.0
+2408579,263722,Spain,Germany,0.0,0.0
+2408580,263722,Germany,Argentina,2.0,0.0
+2408581,263722,England,France,2.0,0.0
+2408582,263722,France,Germany,1.0,2.0
+2408583,263722,Argentina,Spain,0.0,1.0
+2408584,263722,France,Spain,0.0,2.0
+2408585,263722,England,Germany,0.0,2.0
+2408586,263722,Spain,England,0.0,0.0
+2408587,263722,Argentina,France,0.0,1.0
 2408588,263722,England,Argentina,,
 2408589,263722,Germany,Spain,,
 2408590,263722,Argentina,Germany,,
