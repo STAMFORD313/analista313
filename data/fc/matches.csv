@@ -88076,3 +88076,33 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2409225,2026-12-01T14:40:00Z,263743,Champions League B,lzrn,hit,4.0,3.0
 2409226,2026-12-01T14:52:00Z,263743,Champions League B,hit,Krkula,3.0,2.0
 2409227,2026-12-01T14:52:00Z,263743,Champions League B,chevare,Animal,7.0,4.0
+2409184,2026-12-01T15:00:00Z,263780,International A 2x6,trisedmice,aguuero,5.0,2.0
+2409185,2026-12-01T15:00:00Z,263780,International A 2x6,steeffant,Buu,4.0,4.0
+2409186,2026-12-01T15:18:00Z,263780,International A 2x6,aguuero,steeffant,5.0,4.0
+2409187,2026-12-01T15:18:00Z,263780,International A 2x6,Piljar,trisedmice,3.0,3.0
+2408552,2026-12-01T15:01:00Z,263719,Volta Champions League A,Sheva,Mapiston,3.0,1.0
+2408553,2026-12-01T15:01:00Z,263719,Volta Champions League A,Stasyan,Nemo,2.0,0.0
+2408478,2026-12-01T15:04:00Z,263758,Eredivisie,Gazi,kanufriev,5.0,2.0
+2408479,2026-12-01T15:04:00Z,263758,Eredivisie,CIDCUDI,Shinobu,4.0,3.0
+2408480,2026-12-01T15:16:00Z,263758,Eredivisie,kanufriev,CIDCUDI,2.0,3.0
+2408481,2026-12-01T15:16:00Z,263758,Eredivisie,spirtes,Gazi,0.0,5.0
+2409372,2026-12-01T14:58:00Z,263785,Serie A,dani,pecata1505,2.0,6.0
+2410265,2026-12-01T14:58:00Z,263785,Serie A,SpeciAL,riko,1.0,3.0
+2409374,2026-12-01T15:10:00Z,263785,Serie A,dani,riko,3.0,1.0
+2409375,2026-12-01T15:10:00Z,263785,Serie A,vivienne,pecata1505,3.0,2.0
+2409376,2026-12-01T15:22:00Z,263785,Serie A,riko,vivienne,3.0,2.0
+2410266,2026-12-01T15:22:00Z,263785,Serie A,SpeciAL,dani,4.0,2.0
+2408990,2026-12-01T15:01:00Z,263736,Europa League,Firminho,Sena,2.0,2.0
+2408991,2026-12-01T15:01:00Z,263736,Europa League,Linox,DEKSON,2.0,3.0
+2408992,2026-12-01T15:13:00Z,263736,Europa League,DEKSON,Firminho,3.0,7.0
+2408993,2026-12-01T15:13:00Z,263736,Europa League,Sena,Lukapaja,0.0,2.0
+2408994,2026-12-01T15:25:00Z,263736,Europa League,DEKSON,Lukapaja,1.0,3.0
+2408995,2026-12-01T15:25:00Z,263736,Europa League,Linox,Firminho,4.0,2.0
+2409228,2026-12-01T15:04:00Z,263743,Champions League B,Animal,hit,2.0,2.0
+2409229,2026-12-01T15:04:00Z,263743,Champions League B,Krkula,lzrn,2.0,1.0
+2409230,2026-12-01T15:16:00Z,263743,Champions League B,lzrn,Animal,3.0,5.0
+2409231,2026-12-01T15:16:00Z,263743,Champions League B,hit,chevare,4.0,5.0
+2408554,2026-12-01T15:20:00Z,263721,Volta Premier League,Stasyan,Mapiston,2.0,3.0
+2408555,2026-12-01T15:20:00Z,263721,Volta Premier League,Sheva,Senya,4.0,1.0
+2408556,2026-12-01T15:29:00Z,263721,Volta Premier League,Senya,Stasyan,3.0,3.0
+2408557,2026-12-01T15:29:00Z,263721,Volta Premier League,Mapiston,Nemo,4.0,4.0
