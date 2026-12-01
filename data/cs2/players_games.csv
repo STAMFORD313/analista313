@@ -35226,3 +35226,5 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 194537,134598,iberian-soul-vs-b8-01-12-2026,2026-12-01T14:15:00.000+00:00,b,3,6287,Journey Winter 2026,19100,1539,Iberian Soul,B8,2,de_mirage,1539,13.0,6.0
 194538,134598,iberian-soul-vs-b8-01-12-2026,2026-12-01T14:15:00.000+00:00,b,3,6287,Journey Winter 2026,19100,1539,Iberian Soul,B8,1,de_inferno,19100,13.0,10.0
 195207,134984,ex-rustec-vs-spectre-esports-01-12-2026,2026-12-01T15:00:00.000+00:00,b,3,5631,CCT Europe 2026 Series 16,24857,25932,ex-RUSTEC,Spectre Esports,1,de_anubis,24857,13.0,10.0
+194360,134539,aimclub-vs-maybe-ukr-01-12-2026,2026-12-01T15:10:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,10014,24681,aimclub,MAYBE,2,de_mirage,24681,13.0,8.0
+194361,134539,aimclub-vs-maybe-ukr-01-12-2026,2026-12-01T15:10:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,10014,24681,aimclub,MAYBE,1,de_cache,10014,13.0,4.0

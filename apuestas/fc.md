@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 01/12/2026 18:40 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/12/2026 19:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## vivienne vs SpeciAL — 01/12 · 18:44
+## spirtes vs kanufriev — 01/12 · 19:22
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana vivienne** @ **2.25** (Unibet) · prob 47% vs casas 39% · ventaja +5%
+👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana kanufriev** @ **1.93** (Unibet) · prob 59% vs casas 45% · ventaja +14%
 
-- ❌ Valor: ventaja +5% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 88.243 partidos)  
+Goles esperados: spirtes 2.80 · kanufriev 3.60  
+Ganador: spirtes 24% · empate 17% · kanufriev 59%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap kanufriev: −1.5 38% · −2.5 24%  
+🔎 **Claves**  
+• Forma: spirtes ✅✅❌✅❌ | kanufriev ➖✅➖✅✅  
+• Partidos: spirtes 1572 | kanufriev 296  
+• Liga: Copa America  
+• Unibet: 1 2.55 · X 4.30 · 2 1.93 (sin margen 34%/20%/45%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.93 (+14%) · Paf España 1.93 (+14%)  
+
+## chevare vs hit — 01/12 · 19:26
+
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana chevare** @ **2.85** (Unibet) · prob 41% vs casas 30% · ventaja +16%
+
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 88.216 partidos)  
-Goles esperados: vivienne 3.39 · SpeciAL 3.19  
-Ganador: vivienne 47% · empate 18% · SpeciAL 35%  
-Total: más de 6.5 goles 49% · menos 51%  
-Hándicap vivienne: −1.5 30% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 88.243 partidos)  
+Goles esperados: chevare 2.73 · hit 2.72  
+Ganador: chevare 41% · empate 20% · hit 39%  
+Total: más de 5.5 goles 46% · menos 54%  
+Hándicap chevare: −1.5 26% · −2.5 14%  
 🔎 **Claves**  
-• Forma: vivienne ➖❌❌✅✅ | SpeciAL ❌❌✅➖➖  
-• Partidos: vivienne 1112 | SpeciAL 1211  
-• Liga: World Cup B  
-• Unibet: 1 2.25 · X 4.60 · 2 2.06 (sin margen 39%/19%/42%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.25 (+5%) · Paf España 2.25 (+5%)  
-
-## hit vs lzrn — 01/12 · 18:50
-
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana hit** @ **2.05** (Unibet) · prob 54% vs casas 42% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 88.216 partidos)  
-Goles esperados: hit 3.05 · lzrn 2.45  
-Ganador: hit 53% · empate 19% · lzrn 27%  
-Total: más de 5.5 goles 47% · menos 53%  
-Hándicap hit: −1.5 34% · −2.5 20%  
-🔎 **Claves**  
-• Forma: hit ➖✅✅❌❌ | lzrn ➖❌❌➖✅  
-• Partidos: hit 898 | lzrn 970  
+• Forma: chevare ❌✅✅✅❌ | hit ✅✅❌❌✅  
+• Partidos: chevare 756 | hit 899  
 • Liga: Super Lig  
-• Unibet: 1 2.05 · X 3.05 · 2 2.95 (sin margen 42%/28%/29%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.05 (+10%) · Paf España 2.05 (+10%)  
+• Unibet: 1 2.85 · X 3.10 · 2 2.07 (sin margen 30%/28%/42%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.85 (+16%) · Paf España 2.85 (+16%)  
 
-## Linox vs Sena — 01/12 · 18:59
+## steeffant vs Buu — 01/12 · 19:30
 
-👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana Sena** @ **2.38** (Unibet) · prob 46% vs casas 36% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Buu** @ **3.60** (Unibet) · prob 35% vs casas 24% · ventaja +25%
 
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +25% (mín. 15% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 88.216 partidos)  
-Goles esperados: Linox 2.09 · Sena 2.16  
-Ganador: Linox 31% · empate 23% · Sena 46%  
-Total: más de 4.5 goles 42% · menos 58%  
-Hándicap Sena: −1.5 24% · −2.5 11%  
+📊 **Escenarios** (Poisson por jugador, 88.243 partidos)  
+Goles esperados: steeffant 5.12 · Buu 4.73  
+Ganador: steeffant 51% · empate 14% · Buu 35%  
+Total: más de 9.5 goles 52% · menos 48%  
+Hándicap steeffant: −1.5 36% · −2.5 25%  
 🔎 **Claves**  
-• Forma: Linox ❌✅➖❌❌ | Sena ➖➖✅❌✅  
-• Partidos: Linox 1041 | Sena 1020  
-• Liga: Champions League A  
-• Unibet: 1 2.28 · X 3.40 · 2 2.38 (sin margen 38%/26%/36%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.38 (+10%) · Paf España 2.38 (+10%)  
+• Forma: steeffant ❌✅❌✅❌ | Buu ✅✅❌❌✅  
+• Partidos: steeffant 1116 | Buu 964  
+• Liga: Champions League B 2x6  
+• Unibet: 1 1.42 · X 5.75 · 2 3.60 (sin margen 61%/15%/24%) · ventaja +25%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.60 (+25%) · Paf España 3.60 (+25%)  
 
