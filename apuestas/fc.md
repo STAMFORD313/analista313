@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 01/12/2026 10:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/12/2026 11:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Wboy vs Bomb1to — 01/12 · 10:43
+## LaikingDast vs Bomb1to — 01/12 · 11:15
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Wboy** @ **3.50** (Unibet) · prob 36% vs casas 25% · ventaja +25%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Bomb1to** @ **2.32** (Unibet) · prob 49% vs casas 37% · ventaja +14%
 
-- ✅ Valor: ventaja +25% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 87.784 partidos)  
-Goles esperados: Wboy 3.71 · Bomb1to 3.96  
-Ganador: Wboy 36% · empate 17% · Bomb1to 48%  
-Total: más de 7.5 goles 50% · menos 50%  
-Hándicap Bomb1to: −1.5 32% · −2.5 20%  
+📊 **Escenarios** (Poisson por jugador, 87.806 partidos)  
+Goles esperados: LaikingDast 2.88 · Bomb1to 3.24  
+Ganador: LaikingDast 32% · empate 19% · Bomb1to 49%  
+Total: más de 6.5 goles 41% · menos 59%  
+Hándicap Bomb1to: −1.5 32% · −2.5 19%  
 🔎 **Claves**  
-• Forma: Wboy ❌✅➖❌✅ | Bomb1to ➖❌➖✅➖  
-• Partidos: Wboy 1429 | Bomb1to 1620  
-• Liga: Serie A  
-• Unibet: 1 3.50 · X 4.00 · 2 1.65 (sin margen 25%/22%/53%) · ventaja +25%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.50 (+25%) · Paf España 3.50 (+25%)  
+• Forma: LaikingDast ➖❌❌❌➖ | Bomb1to ➖✅➖✅❌  
+• Partidos: LaikingDast 593 | Bomb1to 1622  
+• Liga: World Cup B  
+• Unibet: 1 2.85 · X 2.65 · 2 2.32 (sin margen 30%/33%/37%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.32 (+15%) · Paf España 2.32 (+15%)  
 
-## kamito vs crinner — 01/12 · 10:48
+## Paka vs Jokadinho — 01/12 · 11:24
 
-👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Empate** @ **8.00** (Unibet) · prob 16% vs casas 11% · ventaja +31%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Empate** @ **5.75** (Unibet) · prob 19% vs casas 15% · ventaja +8%
 
-- ❌ Valor: ventaja +31% (mín. 16% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 87.784 partidos)  
-Goles esperados: kamito 2.65 · crinner 3.99  
-Ganador: kamito 25% · empate 16% · crinner 59%  
-Total: más de 6.5 goles 49% · menos 51%  
-Hándicap crinner: −1.5 47% · −2.5 32%  
+📊 **Escenarios** (Poisson por jugador, 87.806 partidos)  
+Goles esperados: Paka 3.09 · Jokadinho 3.14  
+Ganador: Paka 42% · empate 19% · Jokadinho 39%  
+Total: más de 6.5 goles 43% · menos 57%  
+Hándicap Jokadinho: −1.5 27% · −2.5 16%  
 🔎 **Claves**  
-• Forma: kamito ❌❌❌❌❌ | crinner ❌❌✅✅❌  
-• Partidos: kamito 790 | crinner 1320  
-• Liga: EFL Championship  
-• Unibet: 1 4.35 · X 8.00 · 2 1.25 (sin margen 20%/11%/69%) · ventaja +31%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 8.00 (+31%) · Paf España 8.00 (+31%)  
+• Forma: Paka ➖❌❌❌✅ | Jokadinho ✅✅❌✅✅  
+• Partidos: Paka 1218 | Jokadinho 1186  
+• Liga: World Cup A  
+• Unibet: 1 2.30 · X 5.75 · 2 1.89 (sin margen 38%/15%/47%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.75 (+8%) · Paf España 5.75 (+8%)  
 
-## saportj vs Loka — 01/12 · 10:48
+## Bomb1to vs mko1919 — 01/12 · 11:27
 
-👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Empate** @ **8.00** (Unibet) · prob 14% vs casas 11% · ventaja +9%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Bomb1to** @ **1.79** (Unibet) · prob 61% vs casas 49% · ventaja +9%
 
-- ❌ Valor: ventaja +9% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 87.784 partidos)  
-Goles esperados: saportj 2.32 · Loka 4.09  
-Ganador: saportj 14% · empate 14% · Loka 72%  
-Total: más de 6.5 goles 46% · menos 54%  
-Hándicap Loka: −1.5 54% · −2.5 38%  
+📊 **Escenarios** (Poisson por jugador, 87.806 partidos)  
+Goles esperados: Bomb1to 3.59 · mko1919 2.69  
+Ganador: Bomb1to 61% · empate 17% · mko1919 23%  
+Total: más de 6.5 goles 44% · menos 56%  
+Hándicap Bomb1to: −1.5 40% · −2.5 25%  
 🔎 **Claves**  
-• Forma: saportj ✅➖❌➖✅ | Loka ❌✅➖✅✅  
-• Partidos: saportj 1319 | Loka 1618  
-• Liga: EFL Championship  
-• Unibet: 1 4.25 · X 8.00 · 2 1.26 (sin margen 20%/11%/69%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 8.00 (+9%) · Paf España 8.00 (+9%)  
+• Forma: Bomb1to ➖✅➖✅❌ | mko1919 ➖➖✅✅➖  
+• Partidos: Bomb1to 1622 | mko1919 1553  
+• Liga: World Cup B  
+• Unibet: 1 1.79 · X 3.15 · 2 3.70 (sin margen 49%/28%/24%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.79 (+9%) · Paf España 1.79 (+9%)  
 

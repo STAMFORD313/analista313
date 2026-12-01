@@ -1,6 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 01/12/2026 10:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/12/2026 11:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Sangal vs Iberian Soul — 01/12 · 12:00
 

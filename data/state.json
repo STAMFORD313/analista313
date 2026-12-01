@@ -1215,9 +1215,6 @@
   "cbb|2026-12-04|Cal State Fullerton Titans|Sacramento State Hornets",
   "cbb|2026-12-04|Portland State Vikings|Eastern Washington Eagles",
   "cbb|2026-12-04|UC San Diego Tritons|California Baptist Lancers",
-  "cs2|134953",
-  "fc|2398051",
-  "fc|2399081",
   "fc|2399204",
   "fc|2399088",
   "fc|2399086",
@@ -2217,7 +2214,13 @@
   "fc|2409146",
   "fc|2408432",
   "fc|2408192",
-  "fc|2408433"
+  "fc|2408433",
+  "cs2|134433",
+  "cs2|134432",
+  "cs2|134436",
+  "fc|2408194",
+  "fc|2408197",
+  "fc|2409328"
  ],
  "signals": [
   {
@@ -7732,7 +7735,11 @@
    "version": "f152037",
    "bajas": "Widzew Lodz: sin bajas; Zaglebie: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-0",
+   "clv": -0.011,
+   "logged": true
   },
   {
    "market": "H",
@@ -7752,7 +7759,11 @@
    "version": "f152037",
    "bajas": "Bodo/Glimt: sin bajas; KFUM Oslo: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "6-0",
+   "clv": 0.009,
+   "logged": true
   },
   {
    "market": "H",
@@ -7772,7 +7783,11 @@
    "version": "f152037",
    "bajas": "Austria Vienna: sin bajas; Wolfsberger AC: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "4-1",
+   "clv": 0.024,
+   "logged": true
   },
   {
    "market": "H",
@@ -7792,7 +7807,11 @@
    "version": "f152037",
    "bajas": "Slask Wroclaw: sin bajas; GKS Katowice: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-3",
+   "clv": -0.033,
+   "logged": true
   },
   {
    "market": "A",
@@ -7812,7 +7831,11 @@
    "version": "f152037",
    "bajas": "Rosenborg: sin bajas; Molde: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-1",
+   "clv": -0.222,
+   "logged": true
   },
   {
    "market": "A",
@@ -7832,7 +7855,11 @@
    "version": "f152037",
    "bajas": "Grasshoppers: sin bajas; Basel: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-1",
+   "clv": 0.064,
+   "logged": true
   },
   {
    "market": "H",
@@ -7852,7 +7879,11 @@
    "version": "f152037",
    "bajas": "Vaduz: sin bajas; Zurich: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "clv": 0.032,
+   "logged": true
   },
   {
    "market": "H",
@@ -7872,7 +7903,11 @@
    "version": "f152037",
    "bajas": "Charlotte: sin bajas; Chicago Fire: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-1",
+   "clv": -0.048,
+   "logged": true
   },
   {
    "market": "A",
@@ -7892,7 +7927,11 @@
    "version": "f152037",
    "bajas": "A. Lustenau: sin bajas; SK Rapid: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-3",
+   "clv": 0.008,
+   "logged": true
   },
   {
    "market": "H",
@@ -7912,7 +7951,11 @@
    "version": "f152037",
    "bajas": "Wisla: sin bajas; Motor Lublin: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-1",
+   "clv": -0.043,
+   "logged": true
   },
   {
    "market": "D",
@@ -7932,7 +7975,11 @@
    "version": "f152037",
    "bajas": "Servette: sin bajas; Lausanne: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "0-0",
+   "clv": 0.034,
+   "logged": true
   },
   {
    "market": "A",
@@ -7952,7 +7999,11 @@
    "version": "f152037",
    "bajas": "Houston Dynamo: 0 fuera, 2 duda; San Jose Earthquakes: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "3-2",
+   "clv": 0.143,
+   "logged": true
   },
   {
    "market": "H",
@@ -7972,7 +8023,11 @@
    "version": "f152037",
    "bajas": "Philadelphia Union: sin bajas; New England Revolution: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-0",
+   "clv": -0.068,
+   "logged": true
   },
   {
    "market": "H",
@@ -7992,7 +8047,11 @@
    "version": "f152037",
    "bajas": "Velez Sarsfield: sin bajas; Independiente: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-0",
+   "clv": -0.043,
+   "logged": true
   },
   {
    "market": "H",
@@ -8012,7 +8071,11 @@
    "version": "f152037",
    "bajas": "FC Cincinnati: sin bajas; Nashville SC: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-0",
+   "clv": -0.071,
+   "logged": true
   },
   {
    "market": "A",
@@ -8032,7 +8095,11 @@
    "version": "f152037",
    "bajas": "Botafogo RJ: 0 fuera, 1 duda; Bahia: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-2",
+   "clv": 0.024,
+   "logged": true
   },
   {
    "market": "D",
@@ -8052,7 +8119,11 @@
    "version": "f152037",
    "bajas": "Instituto: sin bajas; River Plate: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-1",
+   "clv": 0.042,
+   "logged": true
   },
   {
    "market": "H",
@@ -8072,7 +8143,11 @@
    "version": "f152037",
    "bajas": "Atlas: 0 fuera, 1 duda; Toluca: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "clv": 0.049,
+   "logged": true
   },
   {
    "market": "H",
@@ -8092,7 +8167,11 @@
    "version": "f152037",
    "bajas": "Los Angeles FC: 0 fuera, 2 duda; St. Louis City: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "4-1",
+   "clv": 0.019,
+   "logged": true
   },
   {
    "market": "H",
@@ -8112,7 +8191,11 @@
    "version": "f152037",
    "bajas": "Club America: 0 fuera, 1 duda; Monterrey: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-2",
+   "clv": 0.178,
+   "logged": true
   },
   {
    "market": "A",
@@ -8132,7 +8215,11 @@
    "version": "f152037",
    "bajas": "Portland Timbers: 0 fuera, 4 duda; FC Dallas: 2 fuera, 1 duda (Ramiro, Petar Musa)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "clv": 0.17,
+   "logged": true
   },
   {
    "market": "D",
@@ -8152,7 +8239,11 @@
    "version": "f152037",
    "bajas": "Mito: sin bajas; V-Varen Nagasaki: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-0",
+   "clv": 0.038,
+   "logged": true
   },
   {
    "market": "A",
@@ -8172,7 +8263,11 @@
    "version": "f152037",
    "bajas": "Yokohama F. Marinos: sin bajas; FC Tokyo: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-1",
+   "clv": 0.025,
+   "logged": true
   },
   {
    "market": "A",
@@ -8192,7 +8287,11 @@
    "version": "f152037",
    "bajas": "Kawasaki Frontale: sin bajas; Gamba Osaka: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-2",
+   "clv": 0.056,
+   "logged": true
   },
   {
    "market": "H",
@@ -8212,7 +8311,11 @@
    "version": "f152037",
    "bajas": "Nagoya Grampus: sin bajas; Avispa Fukuoka: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-0",
+   "clv": -0.048,
+   "logged": true
   },
   {
    "market": "H",
@@ -8232,7 +8335,11 @@
    "version": "f152037",
    "bajas": "Machida: sin bajas; Verdy: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "4-1",
+   "clv": -0.09,
+   "logged": true
   },
   {
    "market": "H",
@@ -8252,7 +8359,11 @@
    "version": "f152037",
    "bajas": "Lyngby: sin bajas; Viborg: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-4",
+   "clv": 0.081,
+   "logged": true
   },
   {
    "market": "A",
@@ -8272,7 +8383,11 @@
    "version": "f152037",
    "bajas": "Randers FC: sin bajas; Horsens: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-0",
+   "clv": -0.045,
+   "logged": true
   },
   {
    "market": "H",
@@ -8292,7 +8407,11 @@
    "version": "f152037",
    "bajas": "Luzern: sin bajas; Lugano: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "clv": 0.165,
+   "logged": true
   },
   {
    "market": "A",
@@ -8312,7 +8431,11 @@
    "version": "f152037",
    "bajas": "Ried: sin bajas; Hartberg: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-0",
+   "clv": 0.036,
+   "logged": true
   },
   {
    "market": "H",
@@ -8332,7 +8455,11 @@
    "version": "f152037",
    "bajas": "Sturm Graz: sin bajas; Tirol: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-2",
+   "clv": -0.019,
+   "logged": true
   },
   {
    "market": "A",
@@ -8352,7 +8479,11 @@
    "version": "f152037",
    "bajas": "Fredrikstad: sin bajas; Aalesund: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "4-3",
+   "clv": 0.073,
+   "logged": true
   },
   {
    "market": "H",
@@ -8372,7 +8503,11 @@
    "version": "f152037",
    "bajas": "Lech Poznan: sin bajas; Pogon Szczecin: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-3",
+   "clv": -0.019,
+   "logged": true
   },
   {
    "market": "A",
@@ -8392,7 +8527,11 @@
    "version": "f152037",
    "bajas": "Degerfors: sin bajas; Orgryte: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "0-2",
+   "clv": 0.125,
+   "logged": true
   },
   {
    "market": "A",
@@ -8412,7 +8551,11 @@
    "version": "f152037",
    "bajas": "Djurgarden: sin bajas; Hacken: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-0",
+   "clv": 0.25,
+   "logged": true
   },
   {
    "market": "A",
@@ -8432,7 +8575,11 @@
    "version": "f152037",
    "bajas": "Elfsborg: sin bajas; GAIS: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-1",
+   "clv": 0.019,
+   "logged": true
   },
   {
    "market": "A",
@@ -8452,7 +8599,11 @@
    "version": "f152037",
    "bajas": "Goteborg: sin bajas; Sirius: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "0-1",
+   "clv": -0.093,
+   "logged": true
   },
   {
    "market": "H",
@@ -8472,7 +8623,11 @@
    "version": "f152037",
    "bajas": "Halmstad: sin bajas; Mjallby: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-1",
+   "clv": -0.02,
+   "logged": true
   },
   {
    "market": "H",
@@ -8492,7 +8647,11 @@
    "version": "f152037",
    "bajas": "Kalmar: sin bajas; AIK: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "5-0",
+   "clv": -0.064,
+   "logged": true
   },
   {
    "market": "H",
@@ -8512,7 +8671,11 @@
    "version": "f152037",
    "bajas": "Malmo FF: sin bajas; Brommapojkarna: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-1",
+   "clv": 0.077,
+   "logged": true
   },
   {
    "market": "A",
@@ -8532,7 +8695,11 @@
    "version": "f152037",
    "bajas": "Vasteras SK: sin bajas; Hammarby: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-0",
+   "clv": 0.0,
+   "logged": true
   },
   {
    "market": "D",
@@ -8552,7 +8719,11 @@
    "version": "f152037",
    "bajas": "FC Copenhagen: sin bajas; Midtjylland: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "0-0",
+   "clv": 0.113,
+   "logged": true
   },
   {
    "market": "A",
@@ -8572,7 +8743,11 @@
    "version": "f152037",
    "bajas": "Sion: sin bajas; Young Boys: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "0-1",
+   "clv": -0.075,
+   "logged": true
   },
   {
    "market": "H",
@@ -8592,7 +8767,11 @@
    "version": "f152037",
    "bajas": "Thun: sin bajas; St. Gallen: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-0",
+   "clv": 0.047,
+   "logged": true
   },
   {
    "market": "A",
@@ -8612,7 +8791,11 @@
    "version": "f152037",
    "bajas": "Salzburg: sin bajas; LASK: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-1",
+   "clv": -0.036,
+   "logged": true
   },
   {
    "market": "H",
@@ -8632,7 +8815,11 @@
    "version": "f152037",
    "bajas": "Brann: sin bajas; Kristiansund: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-0",
+   "clv": -0.06,
+   "logged": true
   },
   {
    "market": "D",
@@ -8652,7 +8839,11 @@
    "version": "f152037",
    "bajas": "Sandefjord: sin bajas; Tromso: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-2",
+   "clv": 0.051,
+   "logged": true
   },
   {
    "market": "H",
@@ -8672,7 +8863,11 @@
    "version": "f152037",
    "bajas": "Start: sin bajas; Sarpsborg 08: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-1",
+   "clv": -0.129,
+   "logged": true
   },
   {
    "market": "H",
@@ -8692,7 +8887,11 @@
    "version": "f152037",
    "bajas": "Legia: sin bajas; Wieczysta Krakow: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-0",
+   "clv": 0.067,
+   "logged": true
   },
   {
    "market": "H",
@@ -8712,7 +8911,11 @@
    "version": "f152037",
    "bajas": "Silkeborg: sin bajas; Aarhus: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-3",
+   "clv": -0.157,
+   "logged": true
   },
   {
    "market": "H",
@@ -8732,7 +8935,11 @@
    "version": "f152037",
    "bajas": "Viking: sin bajas; Valerenga: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "7-2",
+   "clv": 0.04,
+   "logged": true
   },
   {
    "market": "A",
@@ -8752,7 +8959,11 @@
    "version": "f152037",
    "bajas": "Coritiba: 0 fuera, 2 duda; Flamengo RJ: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "clv": -0.045,
+   "logged": true
   },
   {
    "market": "H",
@@ -8772,7 +8983,11 @@
    "version": "f152037",
    "bajas": "Vitoria: sin bajas; Santos: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-3",
+   "clv": 0.06,
+   "logged": true
   },
   {
    "market": "H",
@@ -8792,7 +9007,11 @@
    "version": "f152037",
    "bajas": "Jagiellonia: sin bajas; Radomiak Radom: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-1",
+   "clv": -0.059,
+   "logged": true
   },
   {
    "market": "H",
@@ -8812,7 +9031,11 @@
    "version": "f152037",
    "bajas": "Rosario Central: sin bajas; Barracas Central: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "clv": -0.014,
+   "logged": true
   },
   {
    "market": "H",
@@ -8832,7 +9055,11 @@
    "version": "f152037",
    "bajas": "Corinthians: 0 fuera, 1 duda; Gremio: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "3-1",
+   "clv": 0.006,
+   "logged": true
   },
   {
    "market": "A",
@@ -8852,7 +9079,11 @@
    "version": "f152037",
    "bajas": "Internacional: 0 fuera, 2 duda; Bragantino: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-0",
+   "clv": 0.144,
+   "logged": true
   },
   {
    "market": "A",
@@ -8872,7 +9103,11 @@
    "version": "f152037",
    "bajas": "Mirassol: sin bajas; Athletico-PR: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "3-0",
+   "clv": -0.016,
+   "logged": true
   },
   {
    "market": "H",
@@ -8892,7 +9127,11 @@
    "version": "f152037",
    "bajas": "Atletico-MG: 0 fuera, 3 duda; Vasco: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-2",
+   "clv": 0.152,
+   "logged": true
   },
   {
    "market": "H",
@@ -8912,7 +9151,11 @@
    "version": "f152037",
    "bajas": "Boca Juniors: sin bajas; Gimnasia L.P.: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-0",
+   "clv": 0.036,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -21266,7 +21509,11 @@
    "version": "b30f999",
    "bajas": "Guadalajara Chivas: sin bajas; Pachuca: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "4-1",
+   "clv": 0.078,
+   "logged": true
   },
   {
    "market": "A",
@@ -21286,7 +21533,11 @@
    "version": "b30f999",
    "bajas": "Cruz Azul: 1 fuera, 0 duda (Cristian Jimenez); Club Leon: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "clv": -0.048,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -21384,7 +21635,11 @@
    "version": "b30f999",
    "bajas": "Odense: sin bajas; Nordsjaelland: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-1",
+   "clv": -0.032,
+   "logged": true
   },
   {
    "market": "H",
@@ -21404,7 +21659,11 @@
    "version": "b30f999",
    "bajas": "Lillestrom: sin bajas; HamKam: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-0",
+   "clv": -0.053,
+   "logged": true
   },
   {
    "market": "H",
@@ -21424,7 +21683,11 @@
    "version": "b30f999",
    "bajas": "Korona Kielce: sin bajas; Cracovia: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-1",
+   "clv": -0.014,
+   "logged": true
   },
   {
    "market": "D",
@@ -21931,58 +22194,6 @@
    "bajas": "",
    "considered": true,
    "placed": false
-  },
-  {
-   "market": "H",
-   "pick": "Taz",
-   "odds": 3.35,
-   "book": "Unibet",
-   "implied": 0.261,
-   "edge": 0.268,
-   "sin_stake": true,
-   "p": 0.378,
-   "key": "fc|2404008",
-   "match": "Taz vs Tesla",
-   "start": "2026-11-28T10:00:00+00:00",
-   "league": "🎮⚽ FC 27 · World Cup A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Taz vs Tesla (World Cup A): goles esperados 3.81-4.00, 1X2 38%/16%/46%. Sin cuotas de casa.",
-   "captured": "2026-11-28T09:47",
-   "version": "6925a27",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "7-6",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "Gazi",
-   "odds": 2.7,
-   "book": "Unibet",
-   "implied": 0.324,
-   "edge": 0.262,
-   "sin_stake": true,
-   "p": 0.467,
-   "key": "fc|2403544",
-   "match": "Gazi vs ramzes",
-   "start": "2026-11-28T09:48:00+00:00",
-   "league": "🎮⚽ FC 27 · EFL Championship",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Gazi vs ramzes (EFL Championship): goles esperados 2.82-2.75, 1X2 47%/20%/33%. Sin cuotas de casa.",
-   "captured": "2026-11-28T09:47",
-   "version": "6925a27",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "3-2",
-   "result": true,
-   "close_p": null,
-   "logged": true
   },
   {
    "market": "A",
@@ -41174,10 +41385,6 @@
    "start": "2026-12-01T10:00:00+00:00",
    "league": "💎 Valor vs Pinnacle · AFC - Champions League Elite",
    "sport": "⚽💎",
-   "info": [
-    "💎 <b>Valor contra Pinnacle</b>: Unibet paga 2.45 y el precio justo de Pinnacle es 2.36 (ventaja +3.8%)",
-    "Backtest 2015-2026 (cuota ≤ 2.5, > 3 %): ROI +11 % ± 3 %, CLV +5 %."
-   ],
    "context": "Pohang Steelers vs Shanghai Port (AFC - Champions League Elite). Estrategia de valor: Unibet 2.45 frente a Pinnacle justo 2.36.",
    "captured": "2026-12-01T05:07",
    "version": "529cf8f",
@@ -41579,26 +41786,16 @@
    "start": "2026-12-01T09:48:00+00:00",
    "league": "🎮⚽ FC 27 · EFL Championship",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 87.784 partidos)",
-    "Goles esperados: kamito 2.65 · crinner 3.99",
-    "Ganador: kamito 25% · empate 16% · crinner 59%",
-    "Total: más de 6.5 goles 49% · menos 51%",
-    "Hándicap crinner: −1.5 47% · −2.5 32%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: kamito ❌❌❌❌❌ | crinner ❌❌✅✅❌",
-    "• Partidos: kamito 790 | crinner 1320",
-    "• Liga: EFL Championship",
-    "• Unibet: 1 4.35 · X 8.00 · 2 1.25 (sin margen 20%/11%/69%) · ventaja +31%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 8.00 (+31%) · Paf España 8.00 (+31%)"
-   ],
    "context": "EA FC Esoccer Battle kamito vs crinner (EFL Championship): goles esperados 2.65-3.99, 1X2 25%/16%/59%. Sin cuotas de casa.",
    "captured": "2026-12-01T09:37",
    "version": "1013293",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "4-3",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -41614,27 +41811,17 @@
    "start": "2026-12-01T09:43:00+00:00",
    "league": "🎮⚽ FC 27 · Serie A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 87.784 partidos)",
-    "Goles esperados: Wboy 3.71 · Bomb1to 3.96",
-    "Ganador: Wboy 36% · empate 17% · Bomb1to 48%",
-    "Total: más de 7.5 goles 50% · menos 50%",
-    "Hándicap Bomb1to: −1.5 32% · −2.5 20%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Wboy ❌✅➖❌✅ | Bomb1to ➖❌➖✅➖",
-    "• Partidos: Wboy 1429 | Bomb1to 1620",
-    "• Liga: Serie A",
-    "• Unibet: 1 3.50 · X 4.00 · 2 1.65 (sin margen 25%/22%/53%) · ventaja +25%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 3.50 (+25%) · Paf España 3.50 (+25%)"
-   ],
    "context": "EA FC Esoccer Battle Wboy vs Bomb1to (Serie A): goles esperados 3.71-3.96, 1X2 36%/17%/48%. Sin cuotas de casa.",
    "captured": "2026-12-01T09:37",
    "version": "1013293",
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "4-2",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "D",
@@ -41650,27 +41837,152 @@
    "start": "2026-12-01T09:48:00+00:00",
    "league": "🎮⚽ FC 27 · EFL Championship",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 87.784 partidos)",
-    "Goles esperados: saportj 2.32 · Loka 4.09",
-    "Ganador: saportj 14% · empate 14% · Loka 72%",
-    "Total: más de 6.5 goles 46% · menos 54%",
-    "Hándicap Loka: −1.5 54% · −2.5 38%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: saportj ✅➖❌➖✅ | Loka ❌✅➖✅✅",
-    "• Partidos: saportj 1319 | Loka 1618",
-    "• Liga: EFL Championship",
-    "• Unibet: 1 4.25 · X 8.00 · 2 1.26 (sin margen 20%/11%/69%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 8.00 (+9%) · Paf España 8.00 (+9%)"
-   ],
    "context": "EA FC Esoccer Battle saportj vs Loka (EFL Championship): goles esperados 2.32-4.09, 1X2 14%/14%/72%. Sin cuotas de casa.",
    "captured": "2026-12-01T09:37",
    "version": "1013293",
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "2-3",
+   "result": false,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "key": "vp|2026-12-01|Northampton Town|Fleetwood Town",
+   "market": "A",
+   "pick": "Fleetwood Town",
+   "odds": 2.33,
+   "book": "Smarkets",
+   "p": 0.4594,
+   "implied": 0.4594,
+   "edge": 0.0717,
+   "match": "Northampton Town vs Fleetwood Town",
+   "start": "2026-12-01T19:45:00+00:00",
+   "league": "💎 Valor vs Pinnacle · England - League 2",
+   "sport": "⚽💎",
+   "info": [
+    "💎 <b>Valor contra Pinnacle</b>: Smarkets paga 2.33 y el precio justo de Pinnacle es 2.18 (ventaja +7.2%)",
+    "Backtest 2015-2026 (cuota ≤ 2.5, > 3 %): ROI +11 % ± 3 %, CLV +5 %."
+   ],
+   "context": "Northampton Town vs Fleetwood Town (England - League 2). Estrategia de valor: Smarkets 2.33 frente a Pinnacle justo 2.18.",
+   "captured": "2026-12-01T10:10",
+   "version": "289d29c",
+   "bajas": "",
+   "considered": true,
+   "ai": {
+    "apostar": true,
+    "motivo": null,
+    "confianza": null,
+    "modelo": null
+   },
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Bomb1to",
+   "odds": 2.32,
+   "book": "Unibet",
+   "implied": 0.372,
+   "edge": 0.145,
+   "sin_stake": true,
+   "p": 0.494,
+   "key": "fc|2408194",
+   "match": "LaikingDast vs Bomb1to",
+   "start": "2026-12-01T10:15:00+00:00",
+   "league": "🎮⚽ FC 27 · World Cup B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 87.806 partidos)",
+    "Goles esperados: LaikingDast 2.88 · Bomb1to 3.24",
+    "Ganador: LaikingDast 32% · empate 19% · Bomb1to 49%",
+    "Total: más de 6.5 goles 41% · menos 59%",
+    "Hándicap Bomb1to: −1.5 32% · −2.5 19%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: LaikingDast ➖❌❌❌➖ | Bomb1to ➖✅➖✅❌",
+    "• Partidos: LaikingDast 593 | Bomb1to 1622",
+    "• Liga: World Cup B",
+    "• Unibet: 1 2.85 · X 2.65 · 2 2.32 (sin margen 30%/33%/37%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.32 (+15%) · Paf España 2.32 (+15%)"
+   ],
+   "context": "EA FC Esoccer Battle LaikingDast vs Bomb1to (World Cup B): goles esperados 2.88-3.24, 1X2 32%/19%/49%. Sin cuotas de casa.",
+   "captured": "2026-12-01T10:10",
+   "version": "289d29c",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "Bomb1to",
+   "odds": 1.79,
+   "book": "Unibet",
+   "implied": 0.487,
+   "edge": 0.086,
+   "sin_stake": true,
+   "p": 0.607,
+   "key": "fc|2408197",
+   "match": "Bomb1to vs mko1919",
+   "start": "2026-12-01T10:27:00+00:00",
+   "league": "🎮⚽ FC 27 · World Cup B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 87.806 partidos)",
+    "Goles esperados: Bomb1to 3.59 · mko1919 2.69",
+    "Ganador: Bomb1to 61% · empate 17% · mko1919 23%",
+    "Total: más de 6.5 goles 44% · menos 56%",
+    "Hándicap Bomb1to: −1.5 40% · −2.5 25%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Bomb1to ➖✅➖✅❌ | mko1919 ➖➖✅✅➖",
+    "• Partidos: Bomb1to 1622 | mko1919 1553",
+    "• Liga: World Cup B",
+    "• Unibet: 1 1.79 · X 3.15 · 2 3.70 (sin margen 49%/28%/24%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 1.79 (+9%) · Paf España 1.79 (+9%)"
+   ],
+   "context": "EA FC Esoccer Battle Bomb1to vs mko1919 (World Cup B): goles esperados 3.59-2.69, 1X2 61%/17%/23%. Sin cuotas de casa.",
+   "captured": "2026-12-01T10:10",
+   "version": "289d29c",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "D",
+   "pick": "Empate",
+   "odds": 5.75,
+   "book": "Unibet",
+   "implied": 0.153,
+   "edge": 0.083,
+   "sin_stake": true,
+   "p": 0.188,
+   "key": "fc|2409328",
+   "match": "Paka vs Jokadinho",
+   "start": "2026-12-01T10:24:00+00:00",
+   "league": "🎮⚽ FC 27 · World Cup A",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 87.806 partidos)",
+    "Goles esperados: Paka 3.09 · Jokadinho 3.14",
+    "Ganador: Paka 42% · empate 19% · Jokadinho 39%",
+    "Total: más de 6.5 goles 43% · menos 57%",
+    "Hándicap Jokadinho: −1.5 27% · −2.5 16%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Paka ➖❌❌❌✅ | Jokadinho ✅✅❌✅✅",
+    "• Partidos: Paka 1218 | Jokadinho 1186",
+    "• Liga: World Cup A",
+    "• Unibet: 1 2.30 · X 5.75 · 2 1.89 (sin margen 38%/15%/47%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 5.75 (+8%) · Paf España 5.75 (+8%)"
+   ],
+   "context": "EA FC Esoccer Battle Paka vs Jokadinho (World Cup A): goles esperados 3.09-3.14, 1X2 42%/19%/39%. Sin cuotas de casa.",
+   "captured": "2026-12-01T10:10",
+   "version": "289d29c",
+   "bajas": "",
+   "considered": true,
+   "placed": false
   }
  ],
  "bank": {
