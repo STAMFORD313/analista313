@@ -21980,3 +21980,6 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 34347,135122,red-john-vs-troll-division-01-12-2026,2026-12-01T09:20:00.000+00:00,b,3,6306,Esports Pro Circuit Season 4,25766,25891,Red John,Troll Division,3,,25766,48,11
 34355,135124,troll-division-vs-old-blood-01-12-2026,2026-12-01T15:10:00.000+00:00,b,3,6306,Esports Pro Circuit Season 4,25891,25455,Troll Division,old blood,1,,25455,50,56
 34354,135124,troll-division-vs-old-blood-01-12-2026,2026-12-01T15:10:00.000+00:00,b,3,6306,Esports Pro Circuit Season 4,25891,25455,Troll Division,old blood,2,,25891,22,33
+34358,135125,hokori-vs-red-john-01-12-2026,2026-12-01T18:45:00.000+00:00,b,3,6306,Esports Pro Circuit Season 4,15828,25766,Hokori,Red John,1,,25766,40,15
+34357,135125,hokori-vs-red-john-01-12-2026,2026-12-01T18:45:00.000+00:00,b,3,6306,Esports Pro Circuit Season 4,15828,25766,Hokori,Red John,2,,15828,51,36
+34356,135125,hokori-vs-red-john-01-12-2026,2026-12-01T18:45:00.000+00:00,b,3,6306,Esports Pro Circuit Season 4,15828,25766,Hokori,Red John,3,,25766,34,24
