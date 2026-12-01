@@ -87440,3 +87440,43 @@ id,tournament_id,club1,club2,ht1,ht2
 2406505,263639,Real Madrid,Paris,,
 2406506,263639,River Plate,Real Madrid,,
 2406507,263639,Man City,Boca Juniors,,
+2407507,263652,Sporting CP,Man City,3,1
+2407508,263652,Juventus,B Dortmund,0,2
+2407509,263652,B Dortmund,Sporting CP,1,2
+2407510,263652,Man City,Arsenal,2,1
+2407511,263652,Arsenal,B Dortmund,1,4
+2407512,263652,Sporting CP,Juventus,2,0
+2407513,263652,Juventus,Arsenal,2,0
+2407514,263652,B Dortmund,Man City,2,1
+2407515,263652,Man City,Juventus,,
+2407516,263652,Arsenal,Sporting CP,,
+2407517,263652,Man City,Sporting CP,,
+2407518,263652,B Dortmund,Juventus,,
+2407519,263652,Sporting CP,B Dortmund,,
+2407520,263652,Arsenal,Man City,,
+2407521,263652,B Dortmund,Arsenal,,
+2407522,263652,Juventus,Sporting CP,,
+2407523,263652,Arsenal,Juventus,,
+2407524,263652,Man City,B Dortmund,,
+2407525,263652,Juventus,Man City,,
+2407526,263652,Sporting CP,Arsenal,,
+2407359,263678,Netherlands,Belgium,2,2
+2408968,263678,Germany,Morocco,0,2
+2408969,263678,Morocco,Netherlands,2,3
+2409556,263678,Belgium,Portugal,2,2
+2409557,263678,Portugal,Morocco,2,1
+2407364,263678,Netherlands,Germany,3,3
+2409558,263678,Germany,Portugal,3,1
+2408971,263678,Morocco,Belgium,2,0
+2407367,263678,Belgium,Germany,1,1
+2409559,263678,Portugal,Netherlands,2,2
+2407369,263678,Belgium,Netherlands,0,1
+2408972,263678,Morocco,Germany,0,1
+2408973,263678,Netherlands,Morocco,,
+2409560,263678,Portugal,Belgium,,
+2409561,263678,Morocco,Portugal,,
+2407374,263678,Germany,Netherlands,,
+2409562,263678,Portugal,Germany,,
+2408975,263678,Belgium,Morocco,,
+2407377,263678,Germany,Belgium,,
+2409563,263678,Netherlands,Portugal,,
