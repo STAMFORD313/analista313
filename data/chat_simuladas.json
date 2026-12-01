@@ -4969,7 +4969,10 @@
     "away": "Washington Wizards",
     "txt": "Gana Charlotte Hornets",
     "odds": 1.68,
-    "p": 0.61564
+    "p": 0.61564,
+    "ok": true,
+    "por": "ganó Charlotte Hornets 115-103",
+    "clv": -0.029
    }
   ],
   "odds": 9.35,
@@ -4993,7 +4996,10 @@
     "away": "Boston Celtics",
     "txt": "Gana Boston Celtics",
     "odds": 1.833,
-    "p": 0.59317
+    "p": 0.59317,
+    "ok": true,
+    "por": "ganó Boston Celtics 125-101",
+    "clv": 0.061
    },
    {
     "src": "espn:nba",
@@ -5004,7 +5010,10 @@
     "away": "San Antonio Spurs",
     "txt": "Gana San Antonio Spurs",
     "odds": 1.287,
-    "p": 0.8286699999999999
+    "p": 0.8286699999999999,
+    "ok": false,
+    "por": "ganó Milwaukee Bucks 132-125",
+    "clv": -0.038
    },
    {
     "code": null,
@@ -5019,8 +5028,8 @@
   "odds": 6.02,
   "p": 0.19902543026110997,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  }
 ]
