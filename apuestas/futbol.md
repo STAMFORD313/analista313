@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 01/12/2026 20:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/12/2026 20:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Coventry vs Ipswich — 01/12 · 21:00
 
@@ -390,6 +390,7 @@ Faltas 8.6 - 12.1: total +22.5 34% · Chelsea +11.5 17% · Crystal Palace +12.5 
 Tiros a puerta 5.9 - 3.6: total +9.5 48% · Chelsea +5.5 53% · Crystal Palace +4.5 30%  
 🧩 Crear apuesta: Menos de 11.5 faltas de Chelsea + Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 tiros a puerta de Crystal Palace → prob. 47%, cuota justa 2.11 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 11.5 faltas de Chelsea + Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 tiros a puerta de Crystal Palace + Menos de 4.5 córners de Crystal Palace → prob. 35%, cuota justa 2.90  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 córners de Crystal Palace): cuota Unibet aprox. 1.92 (producto de piernas) · prob. 55% · ventaja +6% → 1 u en la banca de simulación  
 
 ## Hull vs Nott'm Forest — 02/12 · 20:30
 
@@ -415,6 +416,7 @@ Faltas 11.1 - 11.2: total +22.5 47% · Hull +11.5 44% · Nott'm Forest +12.5 34%
 Tiros a puerta 4.2 - 4.5: total +9.5 38% · Hull +5.5 26% · Nott'm Forest +4.5 46%  
 🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hull + Menos de 2.5 tarjetas de Hull + Menos de 12.5 faltas de Nott'm Forest → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hull + Menos de 2.5 tarjetas de Hull + Menos de 12.5 faltas de Nott'm Forest + Menos de 5.5 córners de Hull → prob. 22%, cuota justa 4.46  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Hull + Menos de 5.5 córners de Hull): cuota Unibet aprox. 2.17 (producto de piernas) · prob. 43% · ventaja -8%  
 
 ## Liverpool vs Sunderland — 02/12 · 20:30
 
@@ -440,6 +442,8 @@ Faltas 13.4 - 10.9: total +22.5 61% · Liverpool +11.5 67% · Sunderland +12.5 3
 Tiros a puerta 6.5 - 2.8: total +9.5 46% · Liverpool +5.5 61% · Sunderland +4.5 16%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Liverpool + Menos de 4.5 córners de Sunderland → prob. 52%, cuota justa 1.94 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Liverpool + Menos de 4.5 córners de Sunderland + Menos de 12.5 faltas de Sunderland → prob. 36%, cuota justa 2.77  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.83 (producto de piernas) · prob. 52% · ventaja -6%  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Liverpool): cuota Unibet aprox. 1.44 (producto de piernas) · prob. 67% · ventaja -4%  
 
 ## Man City vs Leeds — 02/12 · 20:30
 
@@ -465,6 +469,480 @@ Faltas 9.6 - 13.3: total +22.5 51% · Man City +11.5 26% · Leeds +12.5 56%
 Tiros a puerta 6.1 - 3.2: total +9.5 44% · Man City +5.5 55% · Leeds +4.5 22%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Man City + Menos de 4.5 tiros a puerta de Leeds + Menos de 4.5 córners de Leeds → prob. 50%, cuota justa 1.99 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Man City + Menos de 4.5 tiros a puerta de Leeds + Menos de 4.5 córners de Leeds + Menos de 11.5 faltas de Man City + Más de 2.5 goles → prob. 23%, cuota justa 4.41  
+
+## Chelsea vs Crystal Palace — 02/12 · 20:30
+
+👀 candidata · 🏴 Premier League · **Más de 9.5 córners** @ **1.64** (Unibet) · prob 58% vs casas 56% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.77 - 1.11)  
+1 54% · X 26% · 2 20%  
+1X 80% · X2 46% · 12 74%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 56%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Chelsea ❌✅❌❌❌ | Crystal Palace ❌❌❌❌❌  
+• H2H: 26 desde 2013: 19V-3E-4D · 2.6 goles/partido · +2.5 en 62%  
+• Bajas: Chelsea: 6 fuera, 1 duda (Maxence Lacroix, Jorrel Hato, Joao Pedro); Crystal Palace: 5 fuera, 0 duda (Yeremy Pino, Jean-Philippe Mateta, Takehiro Tomiyasu)  
+• Favorito de las casas: Chelsea @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.7: total +10.5 49% · Chelsea +5.5 63% · Crystal Palace +4.5 31%  
+Tarjetas 1.5 - 2.5: total +4.5 38% · Chelsea +2.5 20% · Crystal Palace +2.5 46%  
+Faltas 8.6 - 12.1: total +22.5 34% · Chelsea +11.5 17% · Crystal Palace +12.5 43%  
+Tiros a puerta 5.9 - 3.6: total +9.5 48% · Chelsea +5.5 53% · Crystal Palace +4.5 30%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Chelsea + Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 tiros a puerta de Crystal Palace → prob. 47%, cuota justa 2.11 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Chelsea + Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 tiros a puerta de Crystal Palace + Menos de 4.5 córners de Crystal Palace → prob. 35%, cuota justa 2.90  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 córners de Crystal Palace): cuota Unibet aprox. 1.92 (producto de piernas) · prob. 55% · ventaja +6% → 1 u en la banca de simulación  
+
+## Chelsea vs Crystal Palace — 02/12 · 20:30
+
+👀 candidata · 🏴 Premier League · **Menos de 13.5 córners** @ **1.16** (Unibet) · prob 80% vs casas 79% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.77 - 1.11)  
+1 54% · X 26% · 2 20%  
+1X 80% · X2 46% · 12 74%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 56%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Chelsea ❌✅❌❌❌ | Crystal Palace ❌❌❌❌❌  
+• H2H: 26 desde 2013: 19V-3E-4D · 2.6 goles/partido · +2.5 en 62%  
+• Bajas: Chelsea: 6 fuera, 1 duda (Maxence Lacroix, Jorrel Hato, Joao Pedro); Crystal Palace: 5 fuera, 0 duda (Yeremy Pino, Jean-Philippe Mateta, Takehiro Tomiyasu)  
+• Favorito de las casas: Chelsea @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.7: total +10.5 49% · Chelsea +5.5 63% · Crystal Palace +4.5 31%  
+Tarjetas 1.5 - 2.5: total +4.5 38% · Chelsea +2.5 20% · Crystal Palace +2.5 46%  
+Faltas 8.6 - 12.1: total +22.5 34% · Chelsea +11.5 17% · Crystal Palace +12.5 43%  
+Tiros a puerta 5.9 - 3.6: total +9.5 48% · Chelsea +5.5 53% · Crystal Palace +4.5 30%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Chelsea + Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 tiros a puerta de Crystal Palace → prob. 47%, cuota justa 2.11 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Chelsea + Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 tiros a puerta de Crystal Palace + Menos de 4.5 córners de Crystal Palace → prob. 35%, cuota justa 2.90  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 córners de Crystal Palace): cuota Unibet aprox. 1.92 (producto de piernas) · prob. 55% · ventaja +6% → 1 u en la banca de simulación  
+
+## Chelsea vs Crystal Palace — 02/12 · 20:30
+
+👀 candidata · 🏴 Premier League · **Más de 2.5 córners de Crystal Palace** @ **1.44** (Unibet) · prob 65% vs casas 64% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.77 - 1.11)  
+1 54% · X 26% · 2 20%  
+1X 80% · X2 46% · 12 74%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 56%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Chelsea ❌✅❌❌❌ | Crystal Palace ❌❌❌❌❌  
+• H2H: 26 desde 2013: 19V-3E-4D · 2.6 goles/partido · +2.5 en 62%  
+• Bajas: Chelsea: 6 fuera, 1 duda (Maxence Lacroix, Jorrel Hato, Joao Pedro); Crystal Palace: 5 fuera, 0 duda (Yeremy Pino, Jean-Philippe Mateta, Takehiro Tomiyasu)  
+• Favorito de las casas: Chelsea @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.7: total +10.5 49% · Chelsea +5.5 63% · Crystal Palace +4.5 31%  
+Tarjetas 1.5 - 2.5: total +4.5 38% · Chelsea +2.5 20% · Crystal Palace +2.5 46%  
+Faltas 8.6 - 12.1: total +22.5 34% · Chelsea +11.5 17% · Crystal Palace +12.5 43%  
+Tiros a puerta 5.9 - 3.6: total +9.5 48% · Chelsea +5.5 53% · Crystal Palace +4.5 30%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Chelsea + Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 tiros a puerta de Crystal Palace → prob. 47%, cuota justa 2.11 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Chelsea + Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 tiros a puerta de Crystal Palace + Menos de 4.5 córners de Crystal Palace → prob. 35%, cuota justa 2.90  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 córners de Crystal Palace): cuota Unibet aprox. 1.92 (producto de piernas) · prob. 55% · ventaja +6% → 1 u en la banca de simulación  
+
+## Chelsea vs Crystal Palace — 02/12 · 20:30
+
+👀 candidata · 🏴 Premier League · **Menos de 5.5 córners de Crystal Palace** @ **1.18** (Unibet) · prob 80% vs casas 78% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.77 - 1.11)  
+1 54% · X 26% · 2 20%  
+1X 80% · X2 46% · 12 74%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 56%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Chelsea ❌✅❌❌❌ | Crystal Palace ❌❌❌❌❌  
+• H2H: 26 desde 2013: 19V-3E-4D · 2.6 goles/partido · +2.5 en 62%  
+• Bajas: Chelsea: 6 fuera, 1 duda (Maxence Lacroix, Jorrel Hato, Joao Pedro); Crystal Palace: 5 fuera, 0 duda (Yeremy Pino, Jean-Philippe Mateta, Takehiro Tomiyasu)  
+• Favorito de las casas: Chelsea @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.7: total +10.5 49% · Chelsea +5.5 63% · Crystal Palace +4.5 31%  
+Tarjetas 1.5 - 2.5: total +4.5 38% · Chelsea +2.5 20% · Crystal Palace +2.5 46%  
+Faltas 8.6 - 12.1: total +22.5 34% · Chelsea +11.5 17% · Crystal Palace +12.5 43%  
+Tiros a puerta 5.9 - 3.6: total +9.5 48% · Chelsea +5.5 53% · Crystal Palace +4.5 30%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Chelsea + Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 tiros a puerta de Crystal Palace → prob. 47%, cuota justa 2.11 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Chelsea + Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 tiros a puerta de Crystal Palace + Menos de 4.5 córners de Crystal Palace → prob. 35%, cuota justa 2.90  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 córners de Crystal Palace): cuota Unibet aprox. 1.92 (producto de piernas) · prob. 55% · ventaja +6% → 1 u en la banca de simulación  
+
+## Chelsea vs Crystal Palace — 02/12 · 20:30
+
+👀 candidata · 🏴 Premier League · **Más de 6.5 córners de Chelsea** @ **1.93** (Unibet) · prob 49% vs casas 48% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.77 - 1.11)  
+1 54% · X 26% · 2 20%  
+1X 80% · X2 46% · 12 74%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 56%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Chelsea ❌✅❌❌❌ | Crystal Palace ❌❌❌❌❌  
+• H2H: 26 desde 2013: 19V-3E-4D · 2.6 goles/partido · +2.5 en 62%  
+• Bajas: Chelsea: 6 fuera, 1 duda (Maxence Lacroix, Jorrel Hato, Joao Pedro); Crystal Palace: 5 fuera, 0 duda (Yeremy Pino, Jean-Philippe Mateta, Takehiro Tomiyasu)  
+• Favorito de las casas: Chelsea @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.7: total +10.5 49% · Chelsea +5.5 63% · Crystal Palace +4.5 31%  
+Tarjetas 1.5 - 2.5: total +4.5 38% · Chelsea +2.5 20% · Crystal Palace +2.5 46%  
+Faltas 8.6 - 12.1: total +22.5 34% · Chelsea +11.5 17% · Crystal Palace +12.5 43%  
+Tiros a puerta 5.9 - 3.6: total +9.5 48% · Chelsea +5.5 53% · Crystal Palace +4.5 30%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Chelsea + Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 tiros a puerta de Crystal Palace → prob. 47%, cuota justa 2.11 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Chelsea + Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 tiros a puerta de Crystal Palace + Menos de 4.5 córners de Crystal Palace → prob. 35%, cuota justa 2.90  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 córners de Crystal Palace): cuota Unibet aprox. 1.92 (producto de piernas) · prob. 55% · ventaja +6% → 1 u en la banca de simulación  
+
+## Chelsea vs Crystal Palace — 02/12 · 20:30
+
+👀 candidata · 🏴 Premier League · **Menos de 10.5 córners de Chelsea** @ **1.09** (Unibet) · prob 85% vs casas 84% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.77 - 1.11)  
+1 54% · X 26% · 2 20%  
+1X 80% · X2 46% · 12 74%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 56%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Chelsea ❌✅❌❌❌ | Crystal Palace ❌❌❌❌❌  
+• H2H: 26 desde 2013: 19V-3E-4D · 2.6 goles/partido · +2.5 en 62%  
+• Bajas: Chelsea: 6 fuera, 1 duda (Maxence Lacroix, Jorrel Hato, Joao Pedro); Crystal Palace: 5 fuera, 0 duda (Yeremy Pino, Jean-Philippe Mateta, Takehiro Tomiyasu)  
+• Favorito de las casas: Chelsea @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.7: total +10.5 49% · Chelsea +5.5 63% · Crystal Palace +4.5 31%  
+Tarjetas 1.5 - 2.5: total +4.5 38% · Chelsea +2.5 20% · Crystal Palace +2.5 46%  
+Faltas 8.6 - 12.1: total +22.5 34% · Chelsea +11.5 17% · Crystal Palace +12.5 43%  
+Tiros a puerta 5.9 - 3.6: total +9.5 48% · Chelsea +5.5 53% · Crystal Palace +4.5 30%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Chelsea + Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 tiros a puerta de Crystal Palace → prob. 47%, cuota justa 2.11 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Chelsea + Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 tiros a puerta de Crystal Palace + Menos de 4.5 córners de Crystal Palace → prob. 35%, cuota justa 2.90  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 córners de Crystal Palace): cuota Unibet aprox. 1.92 (producto de piernas) · prob. 55% · ventaja +6% → 1 u en la banca de simulación  
+
+## Hull vs Nott'm Forest — 02/12 · 20:30
+
+👀 candidata · 🏴 Premier League · **Más de 2.5 córners de Nott'm Forest** @ **1.13** (Unibet) · prob 81% vs casas 81% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.56 - 1.11)  
+1 29% · X 30% · 2 41%  
+1X 59% · X2 71% · 12 70%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Hull ➖➖❌✅✅ | Nott'm Forest ➖❌✅❌✅  
+• H2H: 16 desde 2010: 7V-3E-6D · 2.2 goles/partido · +2.5 en 44%  
+• Bajas: Hull: 5 fuera, 0 duda (Tim Iroegbunam, Joe Gelhardt, Hidemasa Morita); Nott'm Forest: 2 fuera, 0 duda (Nicolas Dominguez, Nicolo Savona)  
+• Favorito de las casas: Nott'm Forest @ 1.98  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.8: total +10.5 40% · Hull +5.5 38% · Nott'm Forest +4.5 50%  
+Tarjetas 2.0 - 2.2: total +4.5 39% · Hull +2.5 31% · Nott'm Forest +2.5 37%  
+Faltas 11.1 - 11.2: total +22.5 47% · Hull +11.5 44% · Nott'm Forest +12.5 34%  
+Tiros a puerta 4.2 - 4.5: total +9.5 38% · Hull +5.5 26% · Nott'm Forest +4.5 46%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hull + Menos de 2.5 tarjetas de Hull + Menos de 12.5 faltas de Nott'm Forest → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hull + Menos de 2.5 tarjetas de Hull + Menos de 12.5 faltas de Nott'm Forest + Menos de 5.5 córners de Hull → prob. 22%, cuota justa 4.46  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Hull + Menos de 5.5 córners de Hull): cuota Unibet aprox. 2.17 (producto de piernas) · prob. 43% · ventaja -8%  
+
+## Hull vs Nott'm Forest — 02/12 · 20:30
+
+👀 candidata · 🏴 Premier League · **Menos de 4.5 córners de Nott'm Forest** @ **2.04** (Unibet) · prob 47% vs casas 45% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.56 - 1.11)  
+1 29% · X 30% · 2 41%  
+1X 59% · X2 71% · 12 70%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Hull ➖➖❌✅✅ | Nott'm Forest ➖❌✅❌✅  
+• H2H: 16 desde 2010: 7V-3E-6D · 2.2 goles/partido · +2.5 en 44%  
+• Bajas: Hull: 5 fuera, 0 duda (Tim Iroegbunam, Joe Gelhardt, Hidemasa Morita); Nott'm Forest: 2 fuera, 0 duda (Nicolas Dominguez, Nicolo Savona)  
+• Favorito de las casas: Nott'm Forest @ 1.98  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.8: total +10.5 40% · Hull +5.5 38% · Nott'm Forest +4.5 50%  
+Tarjetas 2.0 - 2.2: total +4.5 39% · Hull +2.5 31% · Nott'm Forest +2.5 37%  
+Faltas 11.1 - 11.2: total +22.5 47% · Hull +11.5 44% · Nott'm Forest +12.5 34%  
+Tiros a puerta 4.2 - 4.5: total +9.5 38% · Hull +5.5 26% · Nott'm Forest +4.5 46%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hull + Menos de 2.5 tarjetas de Hull + Menos de 12.5 faltas de Nott'm Forest → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hull + Menos de 2.5 tarjetas de Hull + Menos de 12.5 faltas de Nott'm Forest + Menos de 5.5 córners de Hull → prob. 22%, cuota justa 4.46  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Hull + Menos de 5.5 córners de Hull): cuota Unibet aprox. 2.17 (producto de piernas) · prob. 43% · ventaja -8%  
+
+## Hull vs Nott'm Forest — 02/12 · 20:30
+
+👀 candidata · 🏴 Premier League · **Más de 6.5 córners** @ **1.14** (Unibet) · prob 82% vs casas 80% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.56 - 1.11)  
+1 29% · X 30% · 2 41%  
+1X 59% · X2 71% · 12 70%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Hull ➖➖❌✅✅ | Nott'm Forest ➖❌✅❌✅  
+• H2H: 16 desde 2010: 7V-3E-6D · 2.2 goles/partido · +2.5 en 44%  
+• Bajas: Hull: 5 fuera, 0 duda (Tim Iroegbunam, Joe Gelhardt, Hidemasa Morita); Nott'm Forest: 2 fuera, 0 duda (Nicolas Dominguez, Nicolo Savona)  
+• Favorito de las casas: Nott'm Forest @ 1.98  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.8: total +10.5 40% · Hull +5.5 38% · Nott'm Forest +4.5 50%  
+Tarjetas 2.0 - 2.2: total +4.5 39% · Hull +2.5 31% · Nott'm Forest +2.5 37%  
+Faltas 11.1 - 11.2: total +22.5 47% · Hull +11.5 44% · Nott'm Forest +12.5 34%  
+Tiros a puerta 4.2 - 4.5: total +9.5 38% · Hull +5.5 26% · Nott'm Forest +4.5 46%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hull + Menos de 2.5 tarjetas de Hull + Menos de 12.5 faltas de Nott'm Forest → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hull + Menos de 2.5 tarjetas de Hull + Menos de 12.5 faltas de Nott'm Forest + Menos de 5.5 córners de Hull → prob. 22%, cuota justa 4.46  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Hull + Menos de 5.5 córners de Hull): cuota Unibet aprox. 2.17 (producto de piernas) · prob. 43% · ventaja -8%  
+
+## Hull vs Nott'm Forest — 02/12 · 20:30
+
+👀 candidata · 🏴 Premier League · **Menos de 13.5 córners** @ **1.10** (Unibet) · prob 85% vs casas 83% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.56 - 1.11)  
+1 29% · X 30% · 2 41%  
+1X 59% · X2 71% · 12 70%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Hull ➖➖❌✅✅ | Nott'm Forest ➖❌✅❌✅  
+• H2H: 16 desde 2010: 7V-3E-6D · 2.2 goles/partido · +2.5 en 44%  
+• Bajas: Hull: 5 fuera, 0 duda (Tim Iroegbunam, Joe Gelhardt, Hidemasa Morita); Nott'm Forest: 2 fuera, 0 duda (Nicolas Dominguez, Nicolo Savona)  
+• Favorito de las casas: Nott'm Forest @ 1.98  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.8: total +10.5 40% · Hull +5.5 38% · Nott'm Forest +4.5 50%  
+Tarjetas 2.0 - 2.2: total +4.5 39% · Hull +2.5 31% · Nott'm Forest +2.5 37%  
+Faltas 11.1 - 11.2: total +22.5 47% · Hull +11.5 44% · Nott'm Forest +12.5 34%  
+Tiros a puerta 4.2 - 4.5: total +9.5 38% · Hull +5.5 26% · Nott'm Forest +4.5 46%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hull + Menos de 2.5 tarjetas de Hull + Menos de 12.5 faltas de Nott'm Forest → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hull + Menos de 2.5 tarjetas de Hull + Menos de 12.5 faltas de Nott'm Forest + Menos de 5.5 córners de Hull → prob. 22%, cuota justa 4.46  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Hull + Menos de 5.5 córners de Hull): cuota Unibet aprox. 2.17 (producto de piernas) · prob. 43% · ventaja -8%  
+
+## Hull vs Nott'm Forest — 02/12 · 20:30
+
+👀 candidata · 🏴 Premier League · **Más de 5.5 córners de Hull** @ **2.75** (Unibet) · prob 36% vs casas 33% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.56 - 1.11)  
+1 29% · X 30% · 2 41%  
+1X 59% · X2 71% · 12 70%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Hull ➖➖❌✅✅ | Nott'm Forest ➖❌✅❌✅  
+• H2H: 16 desde 2010: 7V-3E-6D · 2.2 goles/partido · +2.5 en 44%  
+• Bajas: Hull: 5 fuera, 0 duda (Tim Iroegbunam, Joe Gelhardt, Hidemasa Morita); Nott'm Forest: 2 fuera, 0 duda (Nicolas Dominguez, Nicolo Savona)  
+• Favorito de las casas: Nott'm Forest @ 1.98  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.8: total +10.5 40% · Hull +5.5 38% · Nott'm Forest +4.5 50%  
+Tarjetas 2.0 - 2.2: total +4.5 39% · Hull +2.5 31% · Nott'm Forest +2.5 37%  
+Faltas 11.1 - 11.2: total +22.5 47% · Hull +11.5 44% · Nott'm Forest +12.5 34%  
+Tiros a puerta 4.2 - 4.5: total +9.5 38% · Hull +5.5 26% · Nott'm Forest +4.5 46%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hull + Menos de 2.5 tarjetas de Hull + Menos de 12.5 faltas de Nott'm Forest → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hull + Menos de 2.5 tarjetas de Hull + Menos de 12.5 faltas de Nott'm Forest + Menos de 5.5 córners de Hull → prob. 22%, cuota justa 4.46  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Hull + Menos de 5.5 córners de Hull): cuota Unibet aprox. 2.17 (producto de piernas) · prob. 43% · ventaja -8%  
+
+## Hull vs Nott'm Forest — 02/12 · 20:30
+
+👀 candidata · 🏴 Premier League · **Menos de 7.5 córners de Hull** @ **1.09** (Unibet) · prob 83% vs casas 84% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.56 - 1.11)  
+1 29% · X 30% · 2 41%  
+1X 59% · X2 71% · 12 70%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Hull ➖➖❌✅✅ | Nott'm Forest ➖❌✅❌✅  
+• H2H: 16 desde 2010: 7V-3E-6D · 2.2 goles/partido · +2.5 en 44%  
+• Bajas: Hull: 5 fuera, 0 duda (Tim Iroegbunam, Joe Gelhardt, Hidemasa Morita); Nott'm Forest: 2 fuera, 0 duda (Nicolas Dominguez, Nicolo Savona)  
+• Favorito de las casas: Nott'm Forest @ 1.98  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.8: total +10.5 40% · Hull +5.5 38% · Nott'm Forest +4.5 50%  
+Tarjetas 2.0 - 2.2: total +4.5 39% · Hull +2.5 31% · Nott'm Forest +2.5 37%  
+Faltas 11.1 - 11.2: total +22.5 47% · Hull +11.5 44% · Nott'm Forest +12.5 34%  
+Tiros a puerta 4.2 - 4.5: total +9.5 38% · Hull +5.5 26% · Nott'm Forest +4.5 46%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hull + Menos de 2.5 tarjetas de Hull + Menos de 12.5 faltas de Nott'm Forest → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hull + Menos de 2.5 tarjetas de Hull + Menos de 12.5 faltas de Nott'm Forest + Menos de 5.5 córners de Hull → prob. 22%, cuota justa 4.46  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Hull + Menos de 5.5 córners de Hull): cuota Unibet aprox. 2.17 (producto de piernas) · prob. 43% · ventaja -8%  
+
+## Liverpool vs Sunderland — 02/12 · 20:30
+
+👀 candidata · 🏴 Premier League · **Más de 1.5 córners de Sunderland** @ **1.18** (Unibet) · prob 79% vs casas 78% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.10 - 0.69)  
+1 75% · X 17% · 2 8%  
+1X 92% · X2 25% · 12 83%  
++1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 44%  
+Marcadores: 2-0 14% · 1-0 12% · 3-0 9% · 1-1 9%  
+🔎 **Claves**  
+• Forma: Liverpool ✅❌✅✅➖ | Sunderland ➖❌✅➖❌  
+• H2H: 24 desde 2005: 15V-7E-2D · 2.1 goles/partido · +2.5 en 33%  
+• Bajas: Liverpool: 4 fuera, 1 duda (Conor Bradley, Giovanni Leoni, Hugo Ekitike); Sunderland: 6 fuera, 2 duda (Thomas Meunier, Granit Xhaka, Brian Brobbey)  
+• Favorito de las casas: Liverpool @ 1.32  
+📐 **Estadísticas esperadas**  
+Córners 7.5 - 3.3: total +10.5 51% · Liverpool +5.5 68% · Sunderland +4.5 25%  
+Tarjetas 1.6 - 2.4: total +4.5 37% · Liverpool +2.5 21% · Sunderland +2.5 44%  
+Faltas 13.4 - 10.9: total +22.5 61% · Liverpool +11.5 67% · Sunderland +12.5 30%  
+Tiros a puerta 6.5 - 2.8: total +9.5 46% · Liverpool +5.5 61% · Sunderland +4.5 16%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Liverpool + Menos de 4.5 córners de Sunderland → prob. 52%, cuota justa 1.94 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Liverpool + Menos de 4.5 córners de Sunderland + Menos de 12.5 faltas de Sunderland → prob. 36%, cuota justa 2.77  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.83 (producto de piernas) · prob. 52% · ventaja -6%  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Liverpool): cuota Unibet aprox. 1.44 (producto de piernas) · prob. 67% · ventaja -4%  
+
+## Liverpool vs Sunderland — 02/12 · 20:30
+
+👀 candidata · 🏴 Premier League · **Menos de 5.5 córners de Sunderland** @ **1.13** (Unibet) · prob 84% vs casas 82% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.10 - 0.69)  
+1 75% · X 17% · 2 8%  
+1X 92% · X2 25% · 12 83%  
++1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 44%  
+Marcadores: 2-0 14% · 1-0 12% · 3-0 9% · 1-1 9%  
+🔎 **Claves**  
+• Forma: Liverpool ✅❌✅✅➖ | Sunderland ➖❌✅➖❌  
+• H2H: 24 desde 2005: 15V-7E-2D · 2.1 goles/partido · +2.5 en 33%  
+• Bajas: Liverpool: 4 fuera, 1 duda (Conor Bradley, Giovanni Leoni, Hugo Ekitike); Sunderland: 6 fuera, 2 duda (Thomas Meunier, Granit Xhaka, Brian Brobbey)  
+• Favorito de las casas: Liverpool @ 1.32  
+📐 **Estadísticas esperadas**  
+Córners 7.5 - 3.3: total +10.5 51% · Liverpool +5.5 68% · Sunderland +4.5 25%  
+Tarjetas 1.6 - 2.4: total +4.5 37% · Liverpool +2.5 21% · Sunderland +2.5 44%  
+Faltas 13.4 - 10.9: total +22.5 61% · Liverpool +11.5 67% · Sunderland +12.5 30%  
+Tiros a puerta 6.5 - 2.8: total +9.5 46% · Liverpool +5.5 61% · Sunderland +4.5 16%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Liverpool + Menos de 4.5 córners de Sunderland → prob. 52%, cuota justa 1.94 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Liverpool + Menos de 4.5 córners de Sunderland + Menos de 12.5 faltas de Sunderland → prob. 36%, cuota justa 2.77  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.83 (producto de piernas) · prob. 52% · ventaja -6%  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Liverpool): cuota Unibet aprox. 1.44 (producto de piernas) · prob. 67% · ventaja -4%  
+
+## Liverpool vs Sunderland — 02/12 · 20:30
+
+👀 candidata · 🏴 Premier League · **Más de 11.5 córners** @ **2.65** (Unibet) · prob 37% vs casas 35% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.10 - 0.69)  
+1 75% · X 17% · 2 8%  
+1X 92% · X2 25% · 12 83%  
++1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 44%  
+Marcadores: 2-0 14% · 1-0 12% · 3-0 9% · 1-1 9%  
+🔎 **Claves**  
+• Forma: Liverpool ✅❌✅✅➖ | Sunderland ➖❌✅➖❌  
+• H2H: 24 desde 2005: 15V-7E-2D · 2.1 goles/partido · +2.5 en 33%  
+• Bajas: Liverpool: 4 fuera, 1 duda (Conor Bradley, Giovanni Leoni, Hugo Ekitike); Sunderland: 6 fuera, 2 duda (Thomas Meunier, Granit Xhaka, Brian Brobbey)  
+• Favorito de las casas: Liverpool @ 1.32  
+📐 **Estadísticas esperadas**  
+Córners 7.5 - 3.3: total +10.5 51% · Liverpool +5.5 68% · Sunderland +4.5 25%  
+Tarjetas 1.6 - 2.4: total +4.5 37% · Liverpool +2.5 21% · Sunderland +2.5 44%  
+Faltas 13.4 - 10.9: total +22.5 61% · Liverpool +11.5 67% · Sunderland +12.5 30%  
+Tiros a puerta 6.5 - 2.8: total +9.5 46% · Liverpool +5.5 61% · Sunderland +4.5 16%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Liverpool + Menos de 4.5 córners de Sunderland → prob. 52%, cuota justa 1.94 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Liverpool + Menos de 4.5 córners de Sunderland + Menos de 12.5 faltas de Sunderland → prob. 36%, cuota justa 2.77  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.83 (producto de piernas) · prob. 52% · ventaja -6%  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Liverpool): cuota Unibet aprox. 1.44 (producto de piernas) · prob. 67% · ventaja -4%  
+
+## Liverpool vs Sunderland — 02/12 · 20:30
+
+👀 candidata · 🏴 Premier League · **Menos de 13.5 córners** @ **1.16** (Unibet) · prob 79% vs casas 80% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.10 - 0.69)  
+1 75% · X 17% · 2 8%  
+1X 92% · X2 25% · 12 83%  
++1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 44%  
+Marcadores: 2-0 14% · 1-0 12% · 3-0 9% · 1-1 9%  
+🔎 **Claves**  
+• Forma: Liverpool ✅❌✅✅➖ | Sunderland ➖❌✅➖❌  
+• H2H: 24 desde 2005: 15V-7E-2D · 2.1 goles/partido · +2.5 en 33%  
+• Bajas: Liverpool: 4 fuera, 1 duda (Conor Bradley, Giovanni Leoni, Hugo Ekitike); Sunderland: 6 fuera, 2 duda (Thomas Meunier, Granit Xhaka, Brian Brobbey)  
+• Favorito de las casas: Liverpool @ 1.32  
+📐 **Estadísticas esperadas**  
+Córners 7.5 - 3.3: total +10.5 51% · Liverpool +5.5 68% · Sunderland +4.5 25%  
+Tarjetas 1.6 - 2.4: total +4.5 37% · Liverpool +2.5 21% · Sunderland +2.5 44%  
+Faltas 13.4 - 10.9: total +22.5 61% · Liverpool +11.5 67% · Sunderland +12.5 30%  
+Tiros a puerta 6.5 - 2.8: total +9.5 46% · Liverpool +5.5 61% · Sunderland +4.5 16%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Liverpool + Menos de 4.5 córners de Sunderland → prob. 52%, cuota justa 1.94 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Liverpool + Menos de 4.5 córners de Sunderland + Menos de 12.5 faltas de Sunderland → prob. 36%, cuota justa 2.77  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.83 (producto de piernas) · prob. 52% · ventaja -6%  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Liverpool): cuota Unibet aprox. 1.44 (producto de piernas) · prob. 67% · ventaja -4%  
+
+## Liverpool vs Sunderland — 02/12 · 20:30
+
+👀 candidata · 🏴 Premier League · **Más de 8.5 córners de Liverpool** @ **3.10** (Unibet) · prob 32% vs casas 30% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.10 - 0.69)  
+1 75% · X 17% · 2 8%  
+1X 92% · X2 25% · 12 83%  
++1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 44%  
+Marcadores: 2-0 14% · 1-0 12% · 3-0 9% · 1-1 9%  
+🔎 **Claves**  
+• Forma: Liverpool ✅❌✅✅➖ | Sunderland ➖❌✅➖❌  
+• H2H: 24 desde 2005: 15V-7E-2D · 2.1 goles/partido · +2.5 en 33%  
+• Bajas: Liverpool: 4 fuera, 1 duda (Conor Bradley, Giovanni Leoni, Hugo Ekitike); Sunderland: 6 fuera, 2 duda (Thomas Meunier, Granit Xhaka, Brian Brobbey)  
+• Favorito de las casas: Liverpool @ 1.32  
+📐 **Estadísticas esperadas**  
+Córners 7.5 - 3.3: total +10.5 51% · Liverpool +5.5 68% · Sunderland +4.5 25%  
+Tarjetas 1.6 - 2.4: total +4.5 37% · Liverpool +2.5 21% · Sunderland +2.5 44%  
+Faltas 13.4 - 10.9: total +22.5 61% · Liverpool +11.5 67% · Sunderland +12.5 30%  
+Tiros a puerta 6.5 - 2.8: total +9.5 46% · Liverpool +5.5 61% · Sunderland +4.5 16%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Liverpool + Menos de 4.5 córners de Sunderland → prob. 52%, cuota justa 1.94 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Liverpool + Menos de 4.5 córners de Sunderland + Menos de 12.5 faltas de Sunderland → prob. 36%, cuota justa 2.77  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.83 (producto de piernas) · prob. 52% · ventaja -6%  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Liverpool): cuota Unibet aprox. 1.44 (producto de piernas) · prob. 67% · ventaja -4%  
+
+## Liverpool vs Sunderland — 02/12 · 20:30
+
+👀 candidata · 🏴 Premier League · **Menos de 10.5 córners de Liverpool** @ **1.10** (Unibet) · prob 82% vs casas 83% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.10 - 0.69)  
+1 75% · X 17% · 2 8%  
+1X 92% · X2 25% · 12 83%  
++1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 44%  
+Marcadores: 2-0 14% · 1-0 12% · 3-0 9% · 1-1 9%  
+🔎 **Claves**  
+• Forma: Liverpool ✅❌✅✅➖ | Sunderland ➖❌✅➖❌  
+• H2H: 24 desde 2005: 15V-7E-2D · 2.1 goles/partido · +2.5 en 33%  
+• Bajas: Liverpool: 4 fuera, 1 duda (Conor Bradley, Giovanni Leoni, Hugo Ekitike); Sunderland: 6 fuera, 2 duda (Thomas Meunier, Granit Xhaka, Brian Brobbey)  
+• Favorito de las casas: Liverpool @ 1.32  
+📐 **Estadísticas esperadas**  
+Córners 7.5 - 3.3: total +10.5 51% · Liverpool +5.5 68% · Sunderland +4.5 25%  
+Tarjetas 1.6 - 2.4: total +4.5 37% · Liverpool +2.5 21% · Sunderland +2.5 44%  
+Faltas 13.4 - 10.9: total +22.5 61% · Liverpool +11.5 67% · Sunderland +12.5 30%  
+Tiros a puerta 6.5 - 2.8: total +9.5 46% · Liverpool +5.5 61% · Sunderland +4.5 16%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Liverpool + Menos de 4.5 córners de Sunderland → prob. 52%, cuota justa 1.94 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Liverpool + Menos de 4.5 córners de Sunderland + Menos de 12.5 faltas de Sunderland → prob. 36%, cuota justa 2.77  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.83 (producto de piernas) · prob. 52% · ventaja -6%  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Liverpool): cuota Unibet aprox. 1.44 (producto de piernas) · prob. 67% · ventaja -4%  
 
 ## Dundee vs Celtic — 02/12 · 20:45
 
