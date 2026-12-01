@@ -88040,16 +88040,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2409361,263795,Newcastle,Man Utd,,
 2409362,263795,Brighton,Newcastle,,
 2409363,263795,Aston Villa,Nottm Forest,,
-2408294,263753,Atleti,Barcelona,1,2
-2408295,263753,Athletic Club,Real Madrid,2,3
-2408296,263753,Real Madrid,Atleti,0,1
-2408297,263753,Barcelona,Villarreal,1,4
-2408298,263753,Villarreal,Real Madrid,3,1
-2408299,263753,Atleti,Athletic Club,0,1
-2408300,263753,Athletic Club,Villarreal,2,3
-2408301,263753,Real Madrid,Barcelona,1,0
-2408302,263753,Barcelona,Athletic Club,0,1
-2408303,263753,Villarreal,Atleti,2,2
+2408294,263753,Atleti,Barcelona,1.0,2.0
+2408295,263753,Athletic Club,Real Madrid,2.0,3.0
+2408296,263753,Real Madrid,Atleti,0.0,1.0
+2408297,263753,Barcelona,Villarreal,1.0,4.0
+2408298,263753,Villarreal,Real Madrid,3.0,1.0
+2408299,263753,Atleti,Athletic Club,0.0,1.0
+2408300,263753,Athletic Club,Villarreal,2.0,3.0
+2408301,263753,Real Madrid,Barcelona,1.0,0.0
+2408302,263753,Barcelona,Athletic Club,0.0,1.0
+2408303,263753,Villarreal,Atleti,2.0,2.0
 2408304,263753,Barcelona,Atleti,,
 2408305,263753,Real Madrid,Athletic Club,,
 2408306,263753,Atleti,Real Madrid,,
@@ -88060,13 +88060,13 @@ id,tournament_id,club1,club2,ht1,ht2
 2408311,263753,Barcelona,Real Madrid,,
 2408312,263753,Athletic Club,Barcelona,,
 2408313,263753,Atleti,Villarreal,,
-2408454,263757,Chengdu Rongcheng,Shanghai Shenhua,2,4
-2408455,263757,Shandong Taishan,Shanghai Port,1,2
-2408456,263757,Shanghai Port,Chengdu Rongcheng,3,3
-2408457,263757,Shanghai Shenhua,Beijing Guoan,0,3
-2408458,263757,Beijing Guoan,Shanghai Port,3,3
-2408459,263757,Chengdu Rongcheng,Shandong Taishan,1,2
-2408460,263757,Shandong Taishan,Beijing Guoan,3,2
-2408461,263757,Shanghai Port,Shanghai Shenhua,1,2
-2408462,263757,Shanghai Shenhua,Shandong Taishan,1,1
-2408463,263757,Beijing Guoan,Chengdu Rongcheng,5,1
+2408454,263757,Chengdu Rongcheng,Shanghai Shenhua,2.0,4.0
+2408455,263757,Shandong Taishan,Shanghai Port,1.0,2.0
+2408456,263757,Shanghai Port,Chengdu Rongcheng,3.0,3.0
+2408457,263757,Shanghai Shenhua,Beijing Guoan,0.0,3.0
+2408458,263757,Beijing Guoan,Shanghai Port,3.0,3.0
+2408459,263757,Chengdu Rongcheng,Shandong Taishan,1.0,2.0
+2408460,263757,Shandong Taishan,Beijing Guoan,3.0,2.0
+2408461,263757,Shanghai Port,Shanghai Shenhua,1.0,2.0
+2408462,263757,Shanghai Shenhua,Shandong Taishan,1.0,1.0
+2408463,263757,Beijing Guoan,Chengdu Rongcheng,5.0,1.0
