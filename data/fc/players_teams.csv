@@ -87950,18 +87950,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2409341,263793,Argentina,England,,
 2409342,263793,France,Argentina,,
 2409343,263793,Brazil,Spain,,
-2408274,263749,Leipzig,Frankfurt,2,2
-2408275,263749,B Dortmund,Stuttgart,1,1
-2408276,263749,Stuttgart,Leipzig,2,2
-2408277,263749,Frankfurt,Bayern Munchen,2,4
-2408278,263749,Bayern Munchen,Stuttgart,0,1
-2408279,263749,Leipzig,B Dortmund,1,2
-2408280,263749,B Dortmund,Bayern Munchen,4,0
-2408281,263749,Stuttgart,Frankfurt,2,1
-2408282,263749,Frankfurt,B Dortmund,2,1
-2408283,263749,Bayern Munchen,Leipzig,1,1
-2408284,263749,Frankfurt,Leipzig,0,2
-2408285,263749,Stuttgart,B Dortmund,5,2
+2408274,263749,Leipzig,Frankfurt,2.0,2.0
+2408275,263749,B Dortmund,Stuttgart,1.0,1.0
+2408276,263749,Stuttgart,Leipzig,2.0,2.0
+2408277,263749,Frankfurt,Bayern Munchen,2.0,4.0
+2408278,263749,Bayern Munchen,Stuttgart,0.0,1.0
+2408279,263749,Leipzig,B Dortmund,1.0,2.0
+2408280,263749,B Dortmund,Bayern Munchen,4.0,0.0
+2408281,263749,Stuttgart,Frankfurt,2.0,1.0
+2408282,263749,Frankfurt,B Dortmund,2.0,1.0
+2408283,263749,Bayern Munchen,Leipzig,1.0,1.0
+2408284,263749,Frankfurt,Leipzig,0.0,2.0
+2408285,263749,Stuttgart,B Dortmund,5.0,2.0
 2408286,263749,Leipzig,Stuttgart,,
 2408287,263749,Bayern Munchen,Frankfurt,,
 2408288,263749,Stuttgart,Bayern Munchen,,
