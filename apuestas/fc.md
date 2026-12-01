@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 01/12/2026 13:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/12/2026 13:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## LaikingDast vs Bomb1to — 01/12 · 13:25
+## crinner vs Loka — 01/12 · 13:42
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Bomb1to** @ **2.50** (Unibet) · prob 48% vs casas 35% · ventaja +21%
+👀 candidata · 🎮⚽ FC 27 · CSL · **Gana crinner** @ **2.43** (Unibet) · prob 47% vs casas 36% · ventaja +14%
 
-- ✅ Valor: ventaja +21% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 87.911 partidos)  
-Goles esperados: LaikingDast 2.93 · Bomb1to 3.32  
-Ganador: LaikingDast 33% · empate 18% · Bomb1to 49%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap Bomb1to: −1.5 32% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 87.932 partidos)  
+Goles esperados: crinner 3.25 · Loka 3.78  
+Ganador: crinner 47% · empate 17% · Loka 36%  
+Total: más de 7.5 goles 40% · menos 60%  
+Hándicap Loka: −1.5 35% · −2.5 22%  
 🔎 **Claves**  
-• Forma: LaikingDast ❌✅➖✅❌ | Bomb1to ✅✅➖➖➖  
-• Partidos: LaikingDast 600 | Bomb1to 1629  
-• Liga: Champions League B  
-• Unibet: 1 2.65 · X 2.63 · 2 2.50 (sin margen 33%/33%/35%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.50 (+21%) · Paf España 2.50 (+21%)  
+• Forma: crinner ✅❌➖✅✅ | Loka ➖➖✅✅✅  
+• Partidos: crinner 1330 | Loka 1628  
+• Liga: CSL  
+• Unibet: 1 2.43 · X 5.80 · 2 1.80 (sin margen 36%/15%/49%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.43 (+14%) · Paf España 2.43 (+14%)  
 
-## Gaga vs Rodja — 01/12 · 13:34
+## v1nniePuh vs imagin — 01/12 · 13:44
 
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Gaga** @ **2.88** (Unibet) · prob 37% vs casas 30% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana imagin** @ **3.05** (Unibet) · prob 43% vs casas 29% · ventaja +30%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +30% (mín. 16% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 87.917 partidos)  
-Goles esperados: Gaga 2.39 · Rodja 2.53  
-Ganador: Gaga 37% · empate 22% · Rodja 42%  
-Total: más de 4.5 goles 55% · menos 45%  
-Hándicap Rodja: −1.5 26% · −2.5 14%  
+📊 **Escenarios** (Poisson por jugador, 87.932 partidos)  
+Goles esperados: v1nniePuh 5.03 · imagin 4.97  
+Ganador: v1nniePuh 43% · empate 14% · imagin 43%  
+Total: más de 10.5 goles 42% · menos 58%  
+Hándicap v1nniePuh: −1.5 32% · −2.5 22%  
 🔎 **Claves**  
-• Forma: Gaga ➖❌❌✅❌ | Rodja ✅❌❌❌✅  
-• Partidos: Gaga 1374 | Rodja 1285  
-• Liga: FA Cup  
-• Unibet: 1 2.88 · X 3.10 · 2 2.06 (sin margen 30%/28%/42%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.88 (+6%) · Paf España 2.88 (+6%)  
+• Forma: v1nniePuh ➖✅❌❌✅ | imagin ❌✅✅✅❌  
+• Partidos: v1nniePuh 934 | imagin 520  
+• Liga: Champions League A 2x6  
+• Unibet: 1 1.58 · X 5.60 · 2 3.05 (sin margen 56%/16%/29%) · ventaja +30%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.05 (+30%) · Paf España 3.05 (+30%)  
+
+## saportj vs kamito — 01/12 · 13:54
+
+👀 candidata · 🎮⚽ FC 27 · CSL · **Gana kamito** @ **2.90** (Unibet) · prob 46% vs casas 30% · ventaja +34%
+
+- ❌ Valor: ventaja +34% (mín. 17% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 87.932 partidos)  
+Goles esperados: saportj 3.41 · kamito 3.18  
+Ganador: saportj 36% · empate 18% · kamito 46%  
+Total: más de 6.5 goles 49% · menos 51%  
+Hándicap saportj: −1.5 30% · −2.5 18%  
+🔎 **Claves**  
+• Forma: saportj ➖✅❌➖❌ | kamito ❌✅➖❌❌  
+• Partidos: saportj 1328 | kamito 800  
+• Liga: CSL  
+• Unibet: 1 1.78 · X 4.20 · 2 2.90 (sin margen 49%/21%/30%) · ventaja +34%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.90 (+34%) · Paf España 2.90 (+34%)  
 

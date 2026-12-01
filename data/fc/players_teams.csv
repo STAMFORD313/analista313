@@ -87970,13 +87970,33 @@ id,tournament_id,club1,club2,ht1,ht2
 2408291,263749,Frankfurt,Stuttgart,,
 2408292,263749,B Dortmund,Frankfurt,,
 2408293,263749,Leipzig,Bayern Munchen,,
-2409164,263783,Real Madrid,Liverpool,1,3
-2409165,263783,Bayern Munchen,Atleti,4,1
-2409166,263783,Atleti,Real Madrid,1,2
-2409167,263783,Liverpool,Paris,2,2
+2409164,263783,Real Madrid,Liverpool,1.0,3.0
+2409165,263783,Bayern Munchen,Atleti,4.0,1.0
+2409166,263783,Atleti,Real Madrid,1.0,2.0
+2409167,263783,Liverpool,Paris,2.0,2.0
 2409168,263783,Paris,Atleti,,
 2409169,263783,Real Madrid,Bayern Munchen,,
 2409170,263783,Bayern Munchen,Paris,,
 2409171,263783,Atleti,Liverpool,,
 2409172,263783,Liverpool,Bayern Munchen,,
 2409173,263783,Paris,Real Madrid,,
+2409548,263727,Sassuolo,Roma,2,0
+2408135,263727,Juventus,Napoli,1,1
+2408136,263727,Napoli,Sassuolo,0,1
+2409549,263727,Roma,Bologna,,
+2408138,263727,Bologna,Napoli,,
+2408139,263727,Sassuolo,Juventus,1,3
+2408140,263727,Juventus,Bologna,1,1
+2409550,263727,Napoli,Roma,2,1
+2409551,263727,Roma,Juventus,,
+2408143,263727,Bologna,Sassuolo,,
+2409552,263727,Roma,Sassuolo,,
+2408145,263727,Napoli,Juventus,,
+2408146,263727,Sassuolo,Napoli,,
+2409553,263727,Bologna,Roma,,
+2408148,263727,Napoli,Bologna,,
+2408149,263727,Juventus,Sassuolo,,
+2408150,263727,Bologna,Juventus,,
+2409554,263727,Roma,Napoli,,
+2409555,263727,Juventus,Roma,,
+2408153,263727,Sassuolo,Bologna,,

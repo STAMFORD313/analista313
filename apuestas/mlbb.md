@@ -1,5 +1,5 @@
 # 📱 MLBB · apuestas de valor
 
-Actualizado 01/12/2026 13:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/12/2026 13:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 _No hay apuestas de valor próximas en este deporte ahora mismo._
