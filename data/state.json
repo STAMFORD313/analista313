@@ -1,39 +1,5 @@
 {
  "analyzed": [
-  "nba|2026-11-23|Washington Wizards|Orlando Magic",
-  "nba|2026-11-23|Chicago Bulls|Denver Nuggets",
-  "nba|2026-11-23|Utah Jazz|Dallas Mavericks",
-  "nba|2026-11-23|New York Knicks|Indiana Pacers",
-  "nba|2026-11-23|Golden State Warriors|Boston Celtics",
-  "nfl|2026-11-23|San Francisco 49ers|Minnesota Vikings",
-  "nhl|2026-11-23|St. Louis Blues|Edmonton Oilers",
-  "nhl|2026-11-23|Dallas Stars|Pittsburgh Penguins",
-  "nhl|2026-11-23|Vancouver Canucks|Chicago Blackhawks",
-  "cbb|2026-11-23|UCLA Bruins|Delaware Blue Hens",
-  "cbb|2026-11-23|UAB Blazers|Rhode Island Rams",
-  "cbb|2026-11-23|Portland Pilots|California Baptist Lancers",
-  "cbb|2026-11-23|USC Trojans|Louisiana Ragin' Cajuns",
-  "cbb|2026-11-23|Saint Mary's Gaels|Menlo Oaks",
-  "cbb|2026-11-23|UC San Diego Tritons|Seattle U Redhawks",
-  "cbb|2026-11-23|Loyola Chicago Ramblers|San José State Spartans",
-  "ARG|2026-11-23|Instituto|Huracan",
-  "MEX|2026-11-23|Queretaro|Necaxa",
-  "USA|2026-11-23|Vancouver Whitecaps|Real Salt Lake",
-  "G1|2026-11-23|Asteras Tripolis|Aris",
-  "T1|2026-11-23|Buyuksehyr|Corum",
-  "DNK|2026-11-23|Brondby|Midtjylland",
-  "POL|2026-11-23|Wieczysta Krakow|Motor Lublin",
-  "SWE|2026-11-23|Hammarby|Goteborg",
-  "SWE|2026-11-23|Orgryte|Kalmar",
-  "SP2|2026-11-23|Ceuta|Almeria",
-  "F2|2026-11-23|Nantes|Grenoble",
-  "F2|2026-11-23|Sochaux|Dunkerque",
-  "I1|2026-11-23|Monza|Fiorentina",
-  "E0|2026-11-23|Brentford|Everton",
-  "SP1|2026-11-23|Levante|Elche",
-  "ARG|2026-11-23|Gimnasia L.P.|Newells Old Boys",
-  "BRA|2026-11-23|Internacional|Vitoria",
-  "BRA|2026-11-23|Botafogo RJ|Sao Paulo",
   "nba|2026-11-24|Charlotte Hornets|Memphis Grizzlies",
   "nba|2026-11-24|Philadelphia 76ers|Portland Trail Blazers",
   "nba|2026-11-24|Indiana Pacers|Oklahoma City Thunder",
@@ -52,23 +18,6 @@
   "nhl|2026-11-24|Winnipeg Jets|Utah Mammoth",
   "nhl|2026-11-24|Seattle Kraken|Anaheim Ducks",
   "nhl|2026-11-24|San Jose Sharks|Minnesota Wild",
-  "cbb|2026-11-23|Grambling Tigers|Ecclesia Royals",
-  "cbb|2026-11-23|App State Mountaineers|St. Bonaventure Bonnies",
-  "cbb|2026-11-23|Davidson Wildcats|Northern Iowa Panthers",
-  "cbb|2026-11-23|Eastern Illinois Panthers|IU South Bend Titans",
-  "cbb|2026-11-23|Florida International Panthers|Long Beach State Beach",
-  "cbb|2026-11-23|Wright State Raiders|Akron Zips",
-  "cbb|2026-11-23|Florida Gulf Coast Eagles|Charlotte 49ers",
-  "cbb|2026-11-23|Oregon State Beavers|Tulsa Golden Hurricane",
-  "cbb|2026-11-23|Clemson Tigers|Ole Miss Rebels",
-  "cbb|2026-11-23|Southern Utah Thunderbirds|Arkansas State Red Wolves",
-  "cbb|2026-11-23|IU Indianapolis Jaguars|William & Mary Tribe",
-  "cbb|2026-11-23|Belmont Bruins|Yale Bulldogs",
-  "cbb|2026-11-23|Georgia State Panthers|Tulane Green Wave",
-  "cbb|2026-11-23|San Francisco Dons|Nevada Wolf Pack",
-  "cbb|2026-11-23|BYU Cougars|Washington Huskies",
-  "cbb|2026-11-23|Youngstown State Penguins|Maryland Eastern Shore Hawks",
-  "cbb|2026-11-23|Buffalo Bulls|RIT Tigers",
   "cbb|2026-11-24|Howard Bison|Notre Dame (MD) Gators",
   "cbb|2026-11-24|Ball State Cardinals|Spalding Pelicans",
   "cbb|2026-11-24|East Tennessee State Buccaneers|Kentucky State Thorobreds",
@@ -92,7 +41,6 @@
   "cbb|2026-11-24|UNLV Rebels|Eastern Washington Eagles",
   "cbb|2026-11-24|California Golden Bears|Alabama State Hornets",
   "cbb|2026-11-24|Arizona Wildcats|Colorado State Rams",
-  "cbb|2026-11-23|Utah Valley Wolverines|UT Martin Skyhawks",
   "BRA|2026-11-24|Santos|Gremio",
   "USA|2026-11-24|St. Louis City|Los Angeles FC",
   "nba|2026-11-25|Orlando Magic|Detroit Pistons",
@@ -193,22 +141,6 @@
   "ucl|2026-11-24|RB Leipzig|Lens",
   "ucl|2026-11-24|Real Madrid|PSV Eindhoven",
   "ucl|2026-11-24|Slovan Bratislava|Real Betis",
-  "cbb|2026-11-23|East Carolina Pirates|Indiana State Sycamores",
-  "cbb|2026-11-23|Southern Illinois Salukis|Middle Tennessee Blue Raiders",
-  "wta|2026-11-23|Guiomar Maristany Zuleta De Reales|Luna Maria Cinalli",
-  "wta|2026-11-23|Sol Ailin Larraya Guidi|Maria Lourdes Carle",
-  "wta|2026-11-23|Nadia Podoroska|Leyre Romero Gormaz",
-  "wta|2026-11-23|Solana Sierra|Victoria Jimenez Kasintseva",
-  "wta|2026-11-23|Rebeka Masarova|Sofia Costoulas",
-  "wta|2026-11-23|Berta Bonardi|Carole Monnet",
-  "wta|2026-11-23|Martina Trevisan|Ayana Akli",
-  "wta|2026-11-23|Nuria Brancaccio|Anastasia Zolotareva",
-  "wta|2026-11-23|Despina Papamichail|Julia Riera",
-  "wta|2026-11-23|Polona Hercog|Ipek Oz",
-  "wta|2026-11-23|Lucia Bronzetti|Alicia Herrero Linana",
-  "wta|2026-11-23|Victoria Bosio|Laura Samson",
-  "wta|2026-11-23|Josefina Estevez|Ariana Geerlings",
-  "wta|2026-11-23|Varvara Lepchenko|Abigail Rencheli",
   "wta|2026-11-24|Guiomar Maristany Zuleta De Reales|Luna Maria Cinalli",
   "wta|2026-11-24|Sol Ailin Larraya Guidi|Maria Lourdes Carle",
   "wta|2026-11-24|Nadia Podoroska|Leyre Romero Gormaz",
@@ -310,15 +242,12 @@
   "ucl|2026-11-25|Paris Saint-Germain|AS Roma",
   "ucl|2026-11-25|Shakhtar Donetsk|Fenerbahce",
   "ucl|2026-11-25|Sporting CP|Manchester United",
-  "cbb|2026-11-23|UT Martin Skyhawks|Temple Owls",
   "cbb|2026-11-24|Utah Valley Wolverines|Stephen F. Austin Lumberjacks",
   "cbb|2026-11-24|Seattle U Redhawks|Loyola Chicago Ramblers",
   "cbb|2026-11-24|UC San Diego Tritons|San José State Spartans",
   "wta|2026-11-24|Polona Hercog|Sofia Costoulas",
-  "wta|2026-11-23|Alexandra Osborne|Ipek Oz",
   "cbb|2026-11-25|Georgia Southern Eagles|Bellarmine Knights",
   "wta|2026-11-25|Sol Ailin Larraya Guidi|Maria Lourdes Carle",
-  "cbb|2026-11-23|Arkansas State Red Wolves|Southern Utah Thunderbirds",
   "wta|2026-11-25|Ipek Oz|Julia Riera",
   "nfl|2026-11-26|Detroit Lions|Chicago Bears",
   "nfl|2026-11-26|Dallas Cowboys|Philadelphia Eagles",
@@ -1241,12 +1170,6 @@
   "wta|2026-12-01|Fernanda Labrana|Lourdes Ayala",
   "wta|2026-12-01|Varvara Lepchenko|Abigail Rencheli",
   "wta|2026-12-02|Jessika Ponchet|Teodora Kostovic",
-  "cs2|134395",
-  "dota2|134252",
-  "dota2|134253",
-  "fc|2398189",
-  "fc|2398191",
-  "fc|2397951",
   "fc|2398722",
   "fc|2399004",
   "fc|2398867",
@@ -2246,7 +2169,55 @@
   "dota2|135126",
   "fc|2407513",
   "fc|2407559",
-  "fc|2407510"
+  "fc|2407510",
+  "nba|2026-12-04|Miami Heat|Washington Wizards",
+  "nba|2026-12-04|Chicago Bulls|Cleveland Cavaliers",
+  "nba|2026-12-04|Portland Trail Blazers|Utah Jazz",
+  "nfl|2026-12-04|Los Angeles Rams|Kansas City Chiefs",
+  "nhl|2026-12-04|Toronto Maple Leafs|Florida Panthers",
+  "nhl|2026-12-04|Ottawa Senators|New Jersey Devils",
+  "nhl|2026-12-04|Detroit Red Wings|Colorado Avalanche",
+  "nhl|2026-12-04|New York Rangers|San Jose Sharks",
+  "nhl|2026-12-04|Carolina Hurricanes|Columbus Blue Jackets",
+  "nhl|2026-12-04|Philadelphia Flyers|New York Islanders",
+  "nhl|2026-12-04|Nashville Predators|Chicago Blackhawks",
+  "nhl|2026-12-04|Calgary Flames|Buffalo Sabres",
+  "nhl|2026-12-04|Edmonton Oilers|Washington Capitals",
+  "nhl|2026-12-04|Seattle Kraken|Dallas Stars",
+  "nhl|2026-12-04|Vegas Golden Knights|Utah Mammoth",
+  "nhl|2026-12-04|Los Angeles Kings|Minnesota Wild",
+  "cbb|2026-12-03|Indiana Hoosiers|Western Illinois Leathernecks",
+  "cbb|2026-12-03|Vermont Catamounts|Princeton Tigers",
+  "cbb|2026-12-04|Central Connecticut Blue Devils|Mitchell Mariners",
+  "cbb|2026-12-04|North Florida Ospreys|South Dakota Coyotes",
+  "cbb|2026-12-04|Radford Highlanders|Virginia Lynchburg Dragons",
+  "cbb|2026-12-04|Elon Phoenix|James Madison Dukes",
+  "cbb|2026-12-04|VCU Rams|Coppin State Eagles",
+  "cbb|2026-12-04|Le Moyne Dolphins|Binghamton Bearcats",
+  "cbb|2026-12-04|Fordham Rams|St. Francis (IL) Fighting Saints",
+  "cbb|2026-12-04|Southeast Missouri State Redhawks|Mission Patriots",
+  "cbb|2026-12-04|Green Bay Phoenix|Northern Illinois Huskies",
+  "cbb|2026-12-04|Arkansas State Red Wolves|Missouri State Bears",
+  "cbb|2026-12-04|Howard Bison|Grambling Tigers",
+  "cbb|2026-12-04|Nicholls Colonels|UT Rio Grande Valley Vaqueros",
+  "cbb|2026-12-04|Southern Illinois Salukis|Washington State Cougars",
+  "cbb|2026-12-04|St. Thomas Tommies|North Central (MN) Rams",
+  "cbb|2026-12-04|Milwaukee Panthers|Wright State Raiders",
+  "cbb|2026-12-04|Northern Arizona Lumberjacks|Montana Grizzlies",
+  "cbb|2026-12-04|Northern Colorado Bears|Idaho Vandals",
+  "cbb|2026-12-04|North Dakota State Bison|UC Davis Aggies",
+  "cbb|2026-12-04|Southern Utah Thunderbirds|Idaho State Bengals",
+  "cbb|2026-12-04|Utah Tech Trailblazers|Weber State Wildcats",
+  "cbb|2026-12-04|Cal State Bakersfield Roadrunners|UC Santa Barbara Gauchos",
+  "cbb|2026-12-04|Cal State Northridge Matadors|Cal Poly Mustangs",
+  "cbb|2026-12-04|UC Irvine Anteaters|UC Riverside Highlanders",
+  "cbb|2026-12-04|Long Beach State Beach|Utah Valley Wolverines",
+  "cbb|2026-12-04|Cal State Fullerton Titans|Sacramento State Hornets",
+  "cbb|2026-12-04|Portland State Vikings|Eastern Washington Eagles",
+  "cbb|2026-12-04|UC San Diego Tritons|California Baptist Lancers",
+  "fc|2407359",
+  "fc|2407516",
+  "fc|2407520"
  ],
  "signals": [
   {
@@ -3001,156 +2972,6 @@
    "result": true,
    "score": "1-3",
    "close_p": 0.5866,
-   "logged": true
-  },
-  {
-   "market": "over",
-   "line": 40.5,
-   "odds": 1.87,
-   "book": "DraftKings",
-   "p": 0.511,
-   "implied": 0.511,
-   "edge": -0.045,
-   "expected": 44.1,
-   "key": "cfb|2026-11-28|Texas A&M Aggies|Texas Longhorns",
-   "match": "Texas A&M Aggies vs Texas Longhorns",
-   "start": "2026-11-28T00:30Z",
-   "pick": "Más de 40.5 puntos",
-   "league": "🏈 NCAA Football",
-   "sport": "🏈",
-   "context": "Texas A&M Aggies vs Texas Longhorns (🏈 NCAA Football). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 44.1 frente a línea 40.5. Forma Texas A&M Aggies ✅❌❌❌❌, Texas Longhorns ✅✅✅✅✅. H2H 2 desde 2024: 0-2. Bajas: Texas A&amp;M Aggies: sin bajas; Texas Longhorns: sin bajas.",
-   "captured": "2026-11-25T00:26",
-   "version": "de7eb2c",
-   "bajas": "Texas A&amp;M Aggies: sin bajas; Texas Longhorns: sin bajas",
-   "considered": true,
-   "placed": false,
-   "result": false,
-   "score": "6-16",
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "sph",
-   "odds": 1.87,
-   "book": "DraftKings",
-   "p": 0.511,
-   "implied": 0.511,
-   "edge": -0.045,
-   "line": 11.5,
-   "key": "cfb|2026-11-28|Texas A&M Aggies|Texas Longhorns",
-   "match": "Texas A&M Aggies vs Texas Longhorns",
-   "start": "2026-11-28T00:30Z",
-   "pick": "Texas A&M Aggies +11.5",
-   "league": "🏈 NCAA Football",
-   "sport": "🏈",
-   "context": "Texas A&M Aggies vs Texas Longhorns (🏈 NCAA Football). Hándicap Texas A&M Aggies +11.5: margen esperado desde el Elo (gana Texas A&M Aggies 13%). Forma Texas A&M Aggies ✅❌❌❌❌, Texas Longhorns ✅✅✅✅✅. H2H 2 desde 2024: 0-2. Bajas: Texas A&amp;M Aggies: sin bajas; Texas Longhorns: sin bajas.",
-   "captured": "2026-11-25T00:26",
-   "version": "de7eb2c",
-   "bajas": "Texas A&amp;M Aggies: sin bajas; Texas Longhorns: sin bajas",
-   "considered": true,
-   "placed": false,
-   "result": true,
-   "score": "6-16",
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "away",
-   "odds": 1.22,
-   "book": "DraftKings",
-   "p": 0.787,
-   "implied": 0.787,
-   "edge": -0.04,
-   "key": "cfb|2026-11-28|Texas A&M Aggies|Texas Longhorns",
-   "match": "Texas A&M Aggies vs Texas Longhorns",
-   "pick": "Texas Longhorns",
-   "start": "2026-11-28T00:30Z",
-   "league": "🏈 NCAA Football",
-   "sport": "🏈",
-   "context": "Texas A&M Aggies vs Texas Longhorns (🏈 NCAA Football, fútbol americano). Modelo Elo con 10 años de historial ajustado por bajas: Texas A&M Aggies 13%, Texas Longhorns 87%. Cuotas DraftKings 4.5/1.22, hándicap TEX -11.5, total 40.5. Forma Texas A&M Aggies ✅❌❌❌❌, Texas Longhorns ✅✅✅✅✅. H2H 2 desde 2024: 0-2. Bajas Texas A&M Aggies: ninguna. Bajas Texas Longhorns: ninguna.",
-   "captured": "2026-11-25T00:26",
-   "version": "de7eb2c",
-   "bajas": "Texas A&amp;M Aggies: sin bajas; Texas Longhorns: sin bajas",
-   "considered": true,
-   "placed": false,
-   "result": true,
-   "score": "6-16",
-   "close_p": 0.7877,
-   "logged": true
-  },
-  {
-   "market": "over",
-   "line": 37.5,
-   "odds": 1.952,
-   "book": "DraftKings",
-   "p": 0.489,
-   "implied": 0.489,
-   "edge": -0.045,
-   "expected": 41.8,
-   "key": "cfb|2026-11-28|Wisconsin Badgers|Minnesota Golden Gophers",
-   "match": "Wisconsin Badgers vs Minnesota Golden Gophers",
-   "start": "2026-11-28T00:30Z",
-   "pick": "Más de 37.5 puntos",
-   "league": "🏈 NCAA Football",
-   "sport": "🏈",
-   "context": "Wisconsin Badgers vs Minnesota Golden Gophers (🏈 NCAA Football). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 41.8 frente a línea 37.5. Forma Wisconsin Badgers ✅❌✅❌✅, Minnesota Golden Gophers ✅❌❌❌✅. H2H 10 desde 2016: 5-5. Bajas: Wisconsin Badgers: sin bajas; Minnesota Golden Gophers: sin bajas.",
-   "captured": "2026-11-25T00:26",
-   "version": "de7eb2c",
-   "bajas": "Wisconsin Badgers: sin bajas; Minnesota Golden Gophers: sin bajas",
-   "considered": true,
-   "placed": false,
-   "result": false,
-   "score": "28-5",
-   "close_p": 0.5,
-   "logged": true
-  },
-  {
-   "market": "sph",
-   "odds": 1.926,
-   "book": "DraftKings",
-   "p": 0.496,
-   "implied": 0.496,
-   "edge": -0.045,
-   "line": -7.5,
-   "key": "cfb|2026-11-28|Wisconsin Badgers|Minnesota Golden Gophers",
-   "match": "Wisconsin Badgers vs Minnesota Golden Gophers",
-   "start": "2026-11-28T00:30Z",
-   "pick": "Wisconsin Badgers -7.5",
-   "league": "🏈 NCAA Football",
-   "sport": "🏈",
-   "context": "Wisconsin Badgers vs Minnesota Golden Gophers (🏈 NCAA Football). Hándicap Wisconsin Badgers -7.5: margen esperado desde el Elo (gana Wisconsin Badgers 67%). Forma Wisconsin Badgers ✅❌✅❌✅, Minnesota Golden Gophers ✅❌❌❌✅. H2H 10 desde 2016: 5-5. Bajas: Wisconsin Badgers: sin bajas; Minnesota Golden Gophers: sin bajas.",
-   "captured": "2026-11-25T00:26",
-   "version": "de7eb2c",
-   "bajas": "Wisconsin Badgers: sin bajas; Minnesota Golden Gophers: sin bajas",
-   "considered": true,
-   "placed": false,
-   "result": true,
-   "score": "28-5",
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "home",
-   "odds": 1.328,
-   "book": "DraftKings",
-   "p": 0.722,
-   "implied": 0.722,
-   "edge": -0.041,
-   "key": "cfb|2026-11-28|Wisconsin Badgers|Minnesota Golden Gophers",
-   "match": "Wisconsin Badgers vs Minnesota Golden Gophers",
-   "pick": "Wisconsin Badgers",
-   "start": "2026-11-28T00:30Z",
-   "league": "🏈 NCAA Football",
-   "sport": "🏈",
-   "context": "Wisconsin Badgers vs Minnesota Golden Gophers (🏈 NCAA Football, fútbol americano). Modelo Elo con 10 años de historial ajustado por bajas: Wisconsin Badgers 67%, Minnesota Golden Gophers 33%. Cuotas DraftKings 1.328/3.45, hándicap WIS -7.5, total 37.5. Forma Wisconsin Badgers ✅❌✅❌✅, Minnesota Golden Gophers ✅❌❌❌✅. H2H 10 desde 2016: 5-5. Bajas Wisconsin Badgers: ninguna. Bajas Minnesota Golden Gophers: ninguna.",
-   "captured": "2026-11-25T00:26",
-   "version": "de7eb2c",
-   "bajas": "Wisconsin Badgers: sin bajas; Minnesota Golden Gophers: sin bajas",
-   "considered": true,
-   "placed": false,
-   "result": true,
-   "score": "28-5",
-   "close_p": 0.745,
    "logged": true
   },
   {
@@ -37136,7 +36957,12 @@
    "version": "900731e",
    "bajas": "Goztep: 0 fuera, 2 duda; Trabzonspor: 3 fuera, 5 duda (Chibuike Nwaiwu, Muhammed Cham, Batista Mendy)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -37157,7 +36983,12 @@
    "version": "900731e",
    "bajas": "Goztep: 0 fuera, 2 duda; Trabzonspor: 3 fuera, 5 duda (Chibuike Nwaiwu, Muhammed Cham, Batista Mendy)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -37178,7 +37009,12 @@
    "version": "900731e",
    "bajas": "Goztep: 0 fuera, 2 duda; Trabzonspor: 3 fuera, 5 duda (Chibuike Nwaiwu, Muhammed Cham, Batista Mendy)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -37199,7 +37035,12 @@
    "version": "900731e",
    "bajas": "Goztep: 0 fuera, 2 duda; Trabzonspor: 3 fuera, 5 duda (Chibuike Nwaiwu, Muhammed Cham, Batista Mendy)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "0-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -37220,7 +37061,12 @@
    "version": "900731e",
    "bajas": "Goztep: 0 fuera, 2 duda; Trabzonspor: 3 fuera, 5 duda (Chibuike Nwaiwu, Muhammed Cham, Batista Mendy)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -37241,7 +37087,12 @@
    "version": "900731e",
    "bajas": "Goztep: 0 fuera, 2 duda; Trabzonspor: 3 fuera, 5 duda (Chibuike Nwaiwu, Muhammed Cham, Batista Mendy)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "0-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "key": "vp|2026-11-29|CD Barco|Estradense",
@@ -37457,7 +37308,12 @@
    "version": "6a6aac9",
    "bajas": "Lecce: 2 fuera, 1 duda (Santiago Pierotti, Filip Marchwinski); Atalanta: 1 fuera, 2 duda (Isak Hien)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -37478,7 +37334,12 @@
    "version": "6a6aac9",
    "bajas": "Lecce: 2 fuera, 1 duda (Santiago Pierotti, Filip Marchwinski); Atalanta: 1 fuera, 2 duda (Isak Hien)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -37499,7 +37360,12 @@
    "version": "6a6aac9",
    "bajas": "Lecce: 2 fuera, 1 duda (Santiago Pierotti, Filip Marchwinski); Atalanta: 1 fuera, 2 duda (Isak Hien)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -37520,7 +37386,12 @@
    "version": "6a6aac9",
    "bajas": "Lecce: 2 fuera, 1 duda (Santiago Pierotti, Filip Marchwinski); Atalanta: 1 fuera, 2 duda (Isak Hien)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -37541,7 +37412,12 @@
    "version": "6a6aac9",
    "bajas": "Lecce: 2 fuera, 1 duda (Santiago Pierotti, Filip Marchwinski); Atalanta: 1 fuera, 2 duda (Isak Hien)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -37562,7 +37438,12 @@
    "version": "6a6aac9",
    "bajas": "Lecce: 2 fuera, 1 duda (Santiago Pierotti, Filip Marchwinski); Atalanta: 1 fuera, 2 duda (Isak Hien)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "key": "vp|2026-11-29|Deportes Rengo|Provincial Ovalle",
@@ -37678,7 +37559,12 @@
    "version": "e0eab43",
    "bajas": "Besiktas: 1 fuera, 1 duda (Orkun Kokcu); Galatasaray: 1 fuera, 5 duda (Metehan Baltaci)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -37699,7 +37585,12 @@
    "version": "e0eab43",
    "bajas": "Besiktas: 1 fuera, 1 duda (Orkun Kokcu); Galatasaray: 1 fuera, 5 duda (Metehan Baltaci)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -37720,7 +37611,12 @@
    "version": "e0eab43",
    "bajas": "Besiktas: 1 fuera, 1 duda (Orkun Kokcu); Galatasaray: 1 fuera, 5 duda (Metehan Baltaci)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -37741,7 +37637,12 @@
    "version": "e0eab43",
    "bajas": "Besiktas: 1 fuera, 1 duda (Orkun Kokcu); Galatasaray: 1 fuera, 5 duda (Metehan Baltaci)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -37762,7 +37663,12 @@
    "version": "e0eab43",
    "bajas": "Besiktas: 1 fuera, 1 duda (Orkun Kokcu); Galatasaray: 1 fuera, 5 duda (Metehan Baltaci)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -37783,7 +37689,12 @@
    "version": "e0eab43",
    "bajas": "Besiktas: 1 fuera, 1 duda (Orkun Kokcu); Galatasaray: 1 fuera, 5 duda (Metehan Baltaci)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "key": "vp|2026-11-29|Club ADA Jaen|Universidad de San Martin",
@@ -38107,7 +38018,12 @@
    "version": "e017a98",
    "bajas": "Catanzaro: sin bajas; Avellino: 4 fuera, 0 duda (Luca Di Maggio, Andrea Favilli, Lorenco Simic)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -38128,7 +38044,12 @@
    "version": "e017a98",
    "bajas": "Catanzaro: sin bajas; Avellino: 4 fuera, 0 duda (Luca Di Maggio, Andrea Favilli, Lorenco Simic)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -38149,7 +38070,12 @@
    "version": "e017a98",
    "bajas": "Catanzaro: sin bajas; Avellino: 4 fuera, 0 duda (Luca Di Maggio, Andrea Favilli, Lorenco Simic)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -38170,7 +38096,12 @@
    "version": "e017a98",
    "bajas": "Catanzaro: sin bajas; Avellino: 4 fuera, 0 duda (Luca Di Maggio, Andrea Favilli, Lorenco Simic)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -38191,7 +38122,12 @@
    "version": "e017a98",
    "bajas": "Catanzaro: sin bajas; Avellino: 4 fuera, 0 duda (Luca Di Maggio, Andrea Favilli, Lorenco Simic)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -38212,7 +38148,12 @@
    "version": "e017a98",
    "bajas": "Catanzaro: sin bajas; Avellino: 4 fuera, 0 duda (Luca Di Maggio, Andrea Favilli, Lorenco Simic)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -38233,7 +38174,12 @@
    "version": "e017a98",
    "bajas": "Cagliari: 3 fuera, 3 duda (Roberto Gagliardini, Mattia Felici, Kingstone Mutandwa); Milan: 5 fuera, 4 duda (Ruben Loftus-Cheek, Samuel Chukwueze, Alexis Saelemaekers)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "0-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -38254,7 +38200,12 @@
    "version": "e017a98",
    "bajas": "Cagliari: 3 fuera, 3 duda (Roberto Gagliardini, Mattia Felici, Kingstone Mutandwa); Milan: 5 fuera, 4 duda (Ruben Loftus-Cheek, Samuel Chukwueze, Alexis Saelemaekers)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -38275,7 +38226,12 @@
    "version": "e017a98",
    "bajas": "Cagliari: 3 fuera, 3 duda (Roberto Gagliardini, Mattia Felici, Kingstone Mutandwa); Milan: 5 fuera, 4 duda (Ruben Loftus-Cheek, Samuel Chukwueze, Alexis Saelemaekers)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -38296,7 +38252,12 @@
    "version": "e017a98",
    "bajas": "Cagliari: 3 fuera, 3 duda (Roberto Gagliardini, Mattia Felici, Kingstone Mutandwa); Milan: 5 fuera, 4 duda (Ruben Loftus-Cheek, Samuel Chukwueze, Alexis Saelemaekers)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "0-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -38317,7 +38278,12 @@
    "version": "e017a98",
    "bajas": "Cagliari: 3 fuera, 3 duda (Roberto Gagliardini, Mattia Felici, Kingstone Mutandwa); Milan: 5 fuera, 4 duda (Ruben Loftus-Cheek, Samuel Chukwueze, Alexis Saelemaekers)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -38338,7 +38304,12 @@
    "version": "e017a98",
    "bajas": "Cagliari: 3 fuera, 3 duda (Roberto Gagliardini, Mattia Felici, Kingstone Mutandwa); Milan: 5 fuera, 4 duda (Ruben Loftus-Cheek, Samuel Chukwueze, Alexis Saelemaekers)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -38430,7 +38401,12 @@
    "version": "ae4842e",
    "bajas": "Espanol: 3 fuera, 3 duda (Clemens Riedel, Pol Lozano, Kike Garcia); Getafe: 6 fuera, 2 duda (Martin Satriano, Djene, Djene)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -38451,7 +38427,12 @@
    "version": "ae4842e",
    "bajas": "Espanol: 3 fuera, 3 duda (Clemens Riedel, Pol Lozano, Kike Garcia); Getafe: 6 fuera, 2 duda (Martin Satriano, Djene, Djene)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -38472,7 +38453,12 @@
    "version": "ae4842e",
    "bajas": "Espanol: 3 fuera, 3 duda (Clemens Riedel, Pol Lozano, Kike Garcia); Getafe: 6 fuera, 2 duda (Martin Satriano, Djene, Djene)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -38493,7 +38479,12 @@
    "version": "ae4842e",
    "bajas": "Espanol: 3 fuera, 3 duda (Clemens Riedel, Pol Lozano, Kike Garcia); Getafe: 6 fuera, 2 duda (Martin Satriano, Djene, Djene)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -38514,7 +38505,12 @@
    "version": "ae4842e",
    "bajas": "Espanol: 3 fuera, 3 duda (Clemens Riedel, Pol Lozano, Kike Garcia); Getafe: 6 fuera, 2 duda (Martin Satriano, Djene, Djene)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -38535,7 +38531,12 @@
    "version": "ae4842e",
    "bajas": "Espanol: 3 fuera, 3 duda (Clemens Riedel, Pol Lozano, Kike Garcia); Getafe: 6 fuera, 2 duda (Martin Satriano, Djene, Djene)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -38556,7 +38557,12 @@
    "version": "ae4842e",
    "bajas": "Benfica: 1 fuera, 0 duda (Leandro Barreiro); Famalicao: 1 fuera, 1 duda (Rodrigo Pinheiro)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "4-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -38577,7 +38583,12 @@
    "version": "ae4842e",
    "bajas": "Benfica: 1 fuera, 0 duda (Leandro Barreiro); Famalicao: 1 fuera, 1 duda (Rodrigo Pinheiro)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "4-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -38598,7 +38609,12 @@
    "version": "ae4842e",
    "bajas": "Benfica: 1 fuera, 0 duda (Leandro Barreiro); Famalicao: 1 fuera, 1 duda (Rodrigo Pinheiro)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "4-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -38619,7 +38635,12 @@
    "version": "ae4842e",
    "bajas": "Benfica: 1 fuera, 0 duda (Leandro Barreiro); Famalicao: 1 fuera, 1 duda (Rodrigo Pinheiro)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "4-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -38640,7 +38661,12 @@
    "version": "ae4842e",
    "bajas": "Benfica: 1 fuera, 0 duda (Leandro Barreiro); Famalicao: 1 fuera, 1 duda (Rodrigo Pinheiro)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "4-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -38661,7 +38687,12 @@
    "version": "ae4842e",
    "bajas": "Benfica: 1 fuera, 0 duda (Leandro Barreiro); Famalicao: 1 fuera, 1 duda (Rodrigo Pinheiro)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "4-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -38682,7 +38713,12 @@
    "version": "ae4842e",
    "bajas": "Casa Pia: 0 fuera, 2 duda; Sp Braga: 1 fuera, 1 duda (Carvalho)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -38703,7 +38739,12 @@
    "version": "ae4842e",
    "bajas": "Casa Pia: 0 fuera, 2 duda; Sp Braga: 1 fuera, 1 duda (Carvalho)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -38724,7 +38765,12 @@
    "version": "ae4842e",
    "bajas": "Casa Pia: 0 fuera, 2 duda; Sp Braga: 1 fuera, 1 duda (Carvalho)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -38745,7 +38791,12 @@
    "version": "ae4842e",
    "bajas": "Casa Pia: 0 fuera, 2 duda; Sp Braga: 1 fuera, 1 duda (Carvalho)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -38766,7 +38817,12 @@
    "version": "ae4842e",
    "bajas": "Casa Pia: 0 fuera, 2 duda; Sp Braga: 1 fuera, 1 duda (Carvalho)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -38787,7 +38843,12 @@
    "version": "ae4842e",
    "bajas": "Casa Pia: 0 fuera, 2 duda; Sp Braga: 1 fuera, 1 duda (Carvalho)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -42384,7 +42445,11 @@
    "version": "f6445ac",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "0-6",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -42405,7 +42470,11 @@
    "version": "f6445ac",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-3",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -42568,6 +42637,173 @@
    "context": "EA FC Esoccer Battle Grellz vs reddevil (Champions League B): goles esperados 4.38-2.12, 1X2 78%/11%/10%. Sin cuotas de casa.",
    "captured": "2026-12-01T00:03",
    "version": "4e74724",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "over",
+   "line": 43.5,
+   "odds": 1.943,
+   "book": "DraftKings",
+   "p": 0.492,
+   "implied": 0.492,
+   "edge": -0.043,
+   "expected": 41.8,
+   "key": "nfl|2026-12-04|Los Angeles Rams|Kansas City Chiefs",
+   "match": "Los Angeles Rams vs Kansas City Chiefs",
+   "start": "2026-12-04T01:15Z",
+   "pick": "Más de 43.5 puntos",
+   "league": "🏈 NFL",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b>: total esperado <b>41.8</b> puntos · línea 43.5",
+    "Más 49% · Menos 51%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Los Angeles Rams ✅✅✅✅✅ | Kansas City Chiefs ❌✅✅✅❌",
+    "• H2H: 3 desde 2018: 2-1",
+    "• Bajas: Los Angeles Rams: 5 fuera, 20 duda (Coleman Shelton, Steve Avila, Bill Murray); Kansas City Chiefs: 2 fuera, 23 duda (Jaylon Moore, Omarr Norman-Lott)",
+    "",
+    "🧩 Combinada: Gana Los Angeles Rams + Más de 43.5 puntos → prob. 24%, cuota justa 4.25",
+    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.04 (producto de piernas) · prob. 24% · ventaja -5%"
+   ],
+   "context": "Los Angeles Rams vs Kansas City Chiefs (🏈 NFL). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 41.8 frente a línea 43.5. Forma Los Angeles Rams ✅✅✅✅✅, Kansas City Chiefs ❌✅✅✅❌. H2H 3 desde 2018: 2-1. Bajas: Los Angeles Rams: 5 fuera, 20 duda (Coleman Shelton, Steve Avila, Bill Murray); Kansas City Chiefs: 2 fuera, 23 duda (Jaylon Moore, Omarr Norman-Lott).",
+   "captured": "2026-12-01T00:33",
+   "version": "0b1ec2a",
+   "bajas": "Los Angeles Rams: 5 fuera, 20 duda (Coleman Shelton, Steve Avila, Bill Murray); Kansas City Chiefs: 2 fuera, 23 duda (Jaylon Moore, Omarr Norman-Lott)",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "sph",
+   "odds": 1.885,
+   "book": "DraftKings",
+   "p": 0.508,
+   "implied": 0.508,
+   "edge": -0.043,
+   "line": 2.5,
+   "key": "nfl|2026-12-04|Los Angeles Rams|Kansas City Chiefs",
+   "match": "Los Angeles Rams vs Kansas City Chiefs",
+   "start": "2026-12-04T01:15Z",
+   "pick": "Los Angeles Rams +2.5",
+   "league": "🏈 NFL",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b>: Los Angeles Rams cubre +2.5 con prob. 51% (casas 51%)",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Los Angeles Rams ✅✅✅✅✅ | Kansas City Chiefs ❌✅✅✅❌",
+    "• H2H: 3 desde 2018: 2-1",
+    "• Bajas: Los Angeles Rams: 5 fuera, 20 duda (Coleman Shelton, Steve Avila, Bill Murray); Kansas City Chiefs: 2 fuera, 23 duda (Jaylon Moore, Omarr Norman-Lott)",
+    "",
+    "🧩 Combinada: Gana Los Angeles Rams + Más de 43.5 puntos → prob. 24%, cuota justa 4.25",
+    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.04 (producto de piernas) · prob. 24% · ventaja -5%"
+   ],
+   "context": "Los Angeles Rams vs Kansas City Chiefs (🏈 NFL). Hándicap Los Angeles Rams +2.5: margen esperado desde el Elo (gana Los Angeles Rams 65%). Forma Los Angeles Rams ✅✅✅✅✅, Kansas City Chiefs ❌✅✅✅❌. H2H 3 desde 2018: 2-1. Bajas: Los Angeles Rams: 5 fuera, 20 duda (Coleman Shelton, Steve Avila, Bill Murray); Kansas City Chiefs: 2 fuera, 23 duda (Jaylon Moore, Omarr Norman-Lott).",
+   "captured": "2026-12-01T00:33",
+   "version": "0b1ec2a",
+   "bajas": "Los Angeles Rams: 5 fuera, 20 duda (Coleman Shelton, Steve Avila, Bill Murray); Kansas City Chiefs: 2 fuera, 23 duda (Jaylon Moore, Omarr Norman-Lott)",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 2.08,
+   "book": "DraftKings",
+   "p": 0.462,
+   "implied": 0.462,
+   "edge": -0.039,
+   "key": "nfl|2026-12-04|Los Angeles Rams|Kansas City Chiefs",
+   "match": "Los Angeles Rams vs Kansas City Chiefs",
+   "pick": "Los Angeles Rams",
+   "start": "2026-12-04T01:15Z",
+   "league": "🏈 NFL",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 3.316 partidos y bajas)",
+    "Gana Los Angeles Rams 65% · Gana Kansas City Chiefs 35%",
+    "Casas: Los Angeles Rams 46% · Kansas City Chiefs 54%",
+    "Hándicap KC -2.5 · Total puntos 43.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Los Angeles Rams ✅✅✅✅✅ | Kansas City Chiefs ❌✅✅✅❌",
+    "• H2H: 3 desde 2018: 2-1",
+    "• Bajas: Los Angeles Rams: 5 fuera, 20 duda (Coleman Shelton, Steve Avila, Bill Murray); Kansas City Chiefs: 2 fuera, 23 duda (Jaylon Moore, Omarr Norman-Lott)",
+    "• Favorito de las casas: Kansas City Chiefs @ 1.79",
+    "",
+    "🧩 Combinada: Gana Los Angeles Rams + Más de 43.5 puntos → prob. 24%, cuota justa 4.25",
+    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.04 (producto de piernas) · prob. 24% · ventaja -5%"
+   ],
+   "context": "Los Angeles Rams vs Kansas City Chiefs (🏈 NFL, fútbol americano). Modelo Elo con 10 años de historial ajustado por bajas: Los Angeles Rams 65%, Kansas City Chiefs 35%. Cuotas DraftKings 2.08/1.787, hándicap KC -2.5, total 43.5. Forma Los Angeles Rams ✅✅✅✅✅, Kansas City Chiefs ❌✅✅✅❌. H2H 3 desde 2018: 2-1. Bajas Los Angeles Rams: Tyler Higbee duda; Kyren Williams duda; Myles Garrett duda; Kam Curl duda; Coleman Shelton lesionado; Darryl Peterson III duda; Larrell Murchison duda; Ty Simpson duda; Desjuan Johnson duda; Steve Avila lesionado; Kobie Turner duda; Bill Murray lesionado; Jack Stoll duda; Brennan Presley duda; Davis Allen lesionado; Davante Adams lesionado; Max Klare duda; Brandon McManus duda; CJ Daniels duda; Tutu Atwell duda; Xavier Smith duda; Ronnie Rivers duda; Colby Parkinson duda; Konata Mumpfield duda; Matthew Stafford duda. Bajas Kansas City Chiefs: Emmett Johnson duda; Kenneth Walker III duda; Joshua Ezeudu duda; Jaylon Moore lesionado; Omarr Norman-Lott lesionado; Marcus Harris duda; Melvin Smith Jr. duda; Garrett Nussmeier duda; Diego Pounds duda; Justin Tucker duda; Harrison Butker duda; Jalen Royals duda; Drue Tranquill duda; Alohi Gilman duda; Nick Bolton duda; John FitzPatrick duda; Noah Gray duda; Cyrus Allen duda; Josh Downs duda; Xavier Worthy duda; Rashee Rice duda; Trey Smith duda; Patrick Mahomes duda; Travis Kelce duda; Peter Woods duda.",
+   "captured": "2026-12-01T00:33",
+   "version": "0b1ec2a",
+   "bajas": "Los Angeles Rams: 5 fuera, 20 duda (Coleman Shelton, Steve Avila, Bill Murray); Kansas City Chiefs: 2 fuera, 23 duda (Jaylon Moore, Omarr Norman-Lott)",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Kavviro",
+   "odds": 1.19,
+   "book": "cuota justa (sin casa)",
+   "implied": 0.841,
+   "edge": 0.0,
+   "p": 0.841,
+   "key": "fc|2407516",
+   "match": "reddevil vs Kavviro",
+   "start": "2026-12-01T02:03:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 87.356 partidos)",
+    "Goles esperados: reddevil 1.40 · Kavviro 3.74",
+    "Ganador: reddevil 6% · empate 10% · Kavviro 84%",
+    "Total: más de 5.5 goles 41% · menos 59%",
+    "Hándicap Kavviro: −1.5 64% · −2.5 46%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: reddevil ❌❌❌❌❌ | Kavviro ➖✅✅✅❌",
+    "• Partidos: reddevil 274 | Kavviro 1225",
+    "• Liga: Champions League B",
+    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
+   ],
+   "context": "EA FC Esoccer Battle reddevil vs Kavviro (Champions League B): goles esperados 1.40-3.74, 1X2 6%/10%/84%. Sin cuotas de casa.",
+   "captured": "2026-12-01T00:33",
+   "version": "0b1ec2a",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Grellz",
+   "odds": 1.23,
+   "book": "cuota justa (sin casa)",
+   "implied": 0.81,
+   "edge": 0.0,
+   "p": 0.81,
+   "key": "fc|2407520",
+   "match": "reddevil vs Grellz",
+   "start": "2026-12-01T02:27:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 87.356 partidos)",
+    "Goles esperados: reddevil 2.08 · Grellz 4.49",
+    "Ganador: reddevil 9% · empate 10% · Grellz 81%",
+    "Total: más de 6.5 goles 48% · menos 52%",
+    "Hándicap Grellz: −1.5 63% · −2.5 47%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: reddevil ❌❌❌❌❌ | Grellz ✅❌✅❌✅",
+    "• Partidos: reddevil 274 | Grellz 1254",
+    "• Liga: Champions League B",
+    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
+   ],
+   "context": "EA FC Esoccer Battle reddevil vs Grellz (Champions League B): goles esperados 2.08-4.49, 1X2 9%/10%/81%. Sin cuotas de casa.",
+   "captured": "2026-12-01T00:33",
+   "version": "0b1ec2a",
    "bajas": "",
    "considered": true,
    "placed": false
@@ -43035,454 +43271,6 @@
  "scoreboard_text": "📊 <b>MARCADOR DEL BOT</b>\n━━━━━━━━━━━━━━━\n🟩 Ganadas: <b>11</b> (37 %)\n🟥 Perdidas: <b>19</b> (63 %)\n⏳ En juego: 0\n\nÚltimas 30:\n🟥🟥🟥🟩🟥🟩🟥🟥🟥🟥🟥🟥🟥🟥🟩🟥🟥🟩🟩🟩🟩🟩🟥🟥🟥🟥🟩🟩🟥🟩\n━━━━━━━━━━━━━━━\n💵 Beneficio -17.17 $ · ROI -30.9 %\n📐 CLV medio +2.5 % (cuota cogida vs cierre)\n💰 Banca: <b>82.83 €</b> (-17.17 € desde 100 €) · libre 82.83 €{\"inline_keyboard\": [[{\"text\": \"\\ud83d\\udcc8 Ver historial completo y fallos\", \"url\": \"https://github.com/STAMFORD313/analista313/blob/main/ESTADISTICAS.md\"}], [{\"text\": \"\\u26bd F\\u00fatbol\", \"callback_data\": \"dep:futbol\"}, {\"text\": \"\\ud83c\\udfc0 NBA\\u00b7NCAA\", \"callback_data\": \"dep:nba\"}, {\"text\": \"\\ud83c\\udfc8 NFL\\u00b7NCAA\", \"callback_data\": \"dep:nfl\"}], [{\"text\": \"\\ud83c\\udfc6 Champions\\u00b7Europa\", \"callback_data\": \"dep:europa\"}, {\"text\": \"\\ud83c\\udfd2 NHL\", \"callback_data\": \"dep:nhl\"}, {\"text\": \"\\u26be MLB\", \"callback_data\": \"dep:mlb\"}], [{\"text\": \"\\ud83e\\udd4a UFC\", \"callback_data\": \"dep:ufc\"}, {\"text\": \"\\ud83c\\udfbe Tenis\", \"callback_data\": \"dep:tenis\"}, {\"text\": \"\\ud83c\\udfae CS2\", \"callback_data\": \"dep:cs2\"}], [{\"text\": \"\\ud83d\\udc09 Dota 2\", \"callback_data\": \"dep:dota2\"}, {\"text\": \"\\ud83e\\uddd9 LoL\", \"callback_data\": \"dep:lol\"}, {\"text\": \"\\ud83d\\udd2b R6 Siege\", \"callback_data\": \"dep:r6\"}], [{\"text\": \"\\ud83d\\udcf1 MLBB\", \"callback_data\": \"dep:mlbb\"}, {\"text\": \"\\ud83c\\udfae\\u26bd FC 27\", \"callback_data\": \"dep:fc\"}]]}",
  "fc_sent": "2026-11-30T20:03:30.190479+00:00",
  "sgp": {
-  "T1|2026-11-30|Goztep|Trabzonspor": {
-   "match": "Goztep vs Trabzonspor",
-   "start": "2026-11-30T16:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4214,
-     "legs": [
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 13.5,
-       "p": 0.9118,
-       "text": "Menos de 13.5 faltas de Trabzonspor",
-       "odds": null
-      },
-      {
-       "var": "cards_a",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6924,
-       "text": "Menos de 2.5 tarjetas de Trabzonspor",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6354,
-       "text": "Menos de 5.5 córners de Goztep",
-       "odds": 1.38
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.2882,
-     "legs": [
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 13.5,
-       "p": 0.9118,
-       "text": "Menos de 13.5 faltas de Trabzonspor",
-       "odds": null
-      },
-      {
-       "var": "cards_a",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6924,
-       "text": "Menos de 2.5 tarjetas de Trabzonspor",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6354,
-       "text": "Menos de 5.5 córners de Goztep",
-       "odds": 1.38
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.62,
-       "text": "Menos de 5.5 tiros a puerta de Goztep",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "fouls",
-     "var": "fouls_a",
-     "sign": -1,
-     "p": 0.9117975521714747,
-     "line": 13.5,
-     "text": "Menos de 13.5 faltas de Trabzonspor"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_a",
-     "sign": -1,
-     "p": 0.6924350858117643,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Trabzonspor"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_h",
-     "sign": -1,
-     "p": 0.6353524225797863,
-     "line": 5.5,
-     "text": "Menos de 5.5 córners de Goztep"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": -1,
-     "p": 0.6199898333206957,
-     "line": 5.5,
-     "text": "Menos de 5.5 tiros a puerta de Goztep"
-    }
-   ]
-  },
-  "I1|2026-11-30|Lecce|Atalanta": {
-   "match": "Lecce vs Atalanta",
-   "start": "2026-11-30T17:30:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4075,
-     "legs": [
-      {
-       "var": "cards_a",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7394,
-       "text": "Menos de 2.5 tarjetas de Atalanta",
-       "odds": 1.18
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7389,
-       "text": "Menos de 5.5 tiros a puerta de Lecce",
-       "odds": 1.26
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6882,
-       "text": "Menos de 5.5 córners de Lecce",
-       "odds": 1.43
-      }
-     ],
-     "odds": 2.13,
-     "edge": -0.132,
-     "sim": false
-    },
-    {
-     "kind": "larga",
-     "p": 0.2524,
-     "legs": [
-      {
-       "var": "cards_a",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7394,
-       "text": "Menos de 2.5 tarjetas de Atalanta",
-       "odds": 1.18
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7389,
-       "text": "Menos de 5.5 tiros a puerta de Lecce",
-       "odds": 1.26
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6882,
-       "text": "Menos de 5.5 córners de Lecce",
-       "odds": 1.43
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.6303,
-       "text": "Menos de 11.5 faltas de Lecce",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.539,
-     "legs": [
-      {
-       "stat": "sot",
-       "var": "sot_h",
-       "sign": -1,
-       "p": 0.7389323121619435,
-       "line": 5.5,
-       "text": "Menos de 5.5 tiros a puerta de Lecce",
-       "odds": 1.26
-      },
-      {
-       "stat": "corners",
-       "var": "corners_h",
-       "sign": -1,
-       "p": 0.6881851953235448,
-       "line": 5.5,
-       "text": "Menos de 5.5 córners de Lecce",
-       "odds": 1.43
-      }
-     ],
-     "odds": 1.8,
-     "edge": -0.029,
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "cards",
-     "var": "cards_a",
-     "sign": -1,
-     "p": 0.7393784429118646,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Atalanta"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": -1,
-     "p": 0.7389323121619435,
-     "line": 5.5,
-     "text": "Menos de 5.5 tiros a puerta de Lecce"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_h",
-     "sign": -1,
-     "p": 0.6881851953235448,
-     "line": 5.5,
-     "text": "Menos de 5.5 córners de Lecce"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.6303130309454378,
-     "line": 11.5,
-     "text": "Menos de 11.5 faltas de Lecce"
-    }
-   ]
-  },
-  "T1|2026-11-30|Besiktas|Galatasaray": {
-   "match": "Besiktas vs Galatasaray",
-   "start": "2026-11-30T18:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.3085,
-     "legs": [
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 13.5,
-       "p": 0.694,
-       "text": "Menos de 13.5 faltas de Besiktas",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6773,
-       "text": "Menos de 2.5 tarjetas de Besiktas",
-       "odds": 2.4
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6173,
-       "text": "Menos de 4.5 tiros a puerta de Galatasaray",
-       "odds": 1.83
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.4237,
-     "legs": [
-      {
-       "stat": "cards",
-       "var": "cards_h",
-       "sign": -1,
-       "p": 0.6772753659446047,
-       "line": 2.5,
-       "text": "Menos de 2.5 tarjetas de Besiktas",
-       "odds": 2.4
-      },
-      {
-       "stat": "sot",
-       "var": "sot_a",
-       "sign": -1,
-       "p": 0.6172639259173146,
-       "line": 4.5,
-       "text": "Menos de 4.5 tiros a puerta de Galatasaray",
-       "odds": 1.83
-      }
-     ],
-     "odds": 4.39,
-     "edge": 0.861,
-     "sim": true
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.6939543073461103,
-     "line": 13.5,
-     "text": "Menos de 13.5 faltas de Besiktas"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.6772753659446047,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Besiktas"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.6172639259173146,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Galatasaray"
-    }
-   ],
-   "anunciada": true
-  },
-  "I2|2026-11-30|Catanzaro|Avellino": {
-   "match": "Catanzaro vs Avellino",
-   "start": "2026-11-30T19:30:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.3181,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7205,
-       "text": "Menos de 4.5 tiros a puerta de Avellino",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6751,
-       "text": "Menos de 2.5 tarjetas de Catanzaro",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.604,
-       "text": "Menos de 4.5 córners de Avellino",
-       "odds": 1.68
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.2022,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7205,
-       "text": "Menos de 4.5 tiros a puerta de Avellino",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6751,
-       "text": "Menos de 2.5 tarjetas de Catanzaro",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.604,
-       "text": "Menos de 4.5 córners de Avellino",
-       "odds": 1.68
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 13.5,
-       "p": 0.603,
-       "text": "Menos de 13.5 faltas de Catanzaro",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.7204910600636674,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Avellino"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.6750887010512603,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Catanzaro"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.6039693333276158,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Avellino"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.6029881110246689,
-     "line": 13.5,
-     "text": "Menos de 13.5 faltas de Catanzaro"
-    }
-   ]
-  },
   "SP2|2026-11-30|Oviedo|Celta B": {
    "match": "Oviedo vs Celta B",
    "start": "2026-11-30T19:30:00+00:00",
@@ -43592,532 +43380,6 @@
     }
    ]
   },
-  "I1|2026-11-30|Cagliari|Milan": {
-   "match": "Cagliari vs Milan",
-   "start": "2026-11-30T19:45:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4944,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.8481,
-       "text": "Menos de 5.5 tiros a puerta de Cagliari",
-       "odds": 1.1
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7529,
-       "text": "Menos de 5.5 córners de Cagliari",
-       "odds": 1.16
-      },
-      {
-       "var": "cards_a",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7376,
-       "text": "Menos de 2.5 tarjetas de Milan",
-       "odds": 1.16
-      }
-     ],
-     "odds": 1.48,
-     "edge": -0.268,
-     "sim": false
-    },
-    {
-     "kind": "larga",
-     "p": 0.3012,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.8481,
-       "text": "Menos de 5.5 tiros a puerta de Cagliari",
-       "odds": 1.1
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7529,
-       "text": "Menos de 5.5 córners de Cagliari",
-       "odds": 1.16
-      },
-      {
-       "var": "cards_a",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7376,
-       "text": "Menos de 2.5 tarjetas de Milan",
-       "odds": 1.16
-      },
-      {
-       "var": "fouls_t",
-       "sign": 1,
-       "line": 22.5,
-       "p": 0.6378,
-       "text": "Más de 22.5 faltas",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.6591,
-     "legs": [
-      {
-       "stat": "sot",
-       "var": "sot_h",
-       "sign": -1,
-       "p": 0.8481339339401223,
-       "line": 5.5,
-       "text": "Menos de 5.5 tiros a puerta de Cagliari",
-       "odds": 1.1
-      },
-      {
-       "stat": "corners",
-       "var": "corners_h",
-       "sign": -1,
-       "p": 0.7529359414662188,
-       "line": 5.5,
-       "text": "Menos de 5.5 córners de Cagliari",
-       "odds": 1.16
-      }
-     ],
-     "odds": 1.28,
-     "edge": -0.159,
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": -1,
-     "p": 0.8481339339401223,
-     "line": 5.5,
-     "text": "Menos de 5.5 tiros a puerta de Cagliari"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_h",
-     "sign": -1,
-     "p": 0.7529359414662188,
-     "line": 5.5,
-     "text": "Menos de 5.5 córners de Cagliari"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_a",
-     "sign": -1,
-     "p": 0.7375889081106821,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Milan"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_t",
-     "sign": 1,
-     "p": 0.6377862689949702,
-     "line": 22.5,
-     "text": "Más de 22.5 faltas"
-    }
-   ]
-  },
-  "SP1|2026-11-30|Espanol|Getafe": {
-   "match": "Espanol vs Getafe",
-   "start": "2026-11-30T20:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.443,
-     "legs": [
-      {
-       "var": "sot_t",
-       "sign": -1,
-       "line": 9.5,
-       "p": 0.76,
-       "text": "Menos de 9.5 tiros a puerta",
-       "odds": 1.34
-      },
-      {
-       "var": "fouls_t",
-       "sign": 1,
-       "line": 25.5,
-       "p": 0.7253,
-       "text": "Más de 25.5 faltas",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7097,
-       "text": "Menos de 2.5 goles",
-       "odds": 1.52
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.2193,
-     "legs": [
-      {
-       "var": "sot_t",
-       "sign": -1,
-       "line": 9.5,
-       "p": 0.76,
-       "text": "Menos de 9.5 tiros a puerta",
-       "odds": 1.34
-      },
-      {
-       "var": "fouls_t",
-       "sign": 1,
-       "line": 25.5,
-       "p": 0.7253,
-       "text": "Más de 25.5 faltas",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7097,
-       "text": "Menos de 2.5 goles",
-       "odds": 1.52
-      },
-      {
-       "var": "corners_t",
-       "sign": -1,
-       "line": 10.5,
-       "p": 0.6803,
-       "text": "Menos de 10.5 córners",
-       "odds": 1.38
-      },
-      {
-       "var": "cards_t",
-       "sign": 1,
-       "line": 4.5,
-       "p": 0.6492,
-       "text": "Más de 4.5 tarjetas",
-       "odds": 1.35
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.5956,
-     "legs": [
-      {
-       "stat": "sot",
-       "var": "sot_t",
-       "sign": -1,
-       "p": 0.75996308046219,
-       "line": 9.5,
-       "text": "Menos de 9.5 tiros a puerta",
-       "odds": 1.34
-      },
-      {
-       "stat": "goals",
-       "var": "goals_t",
-       "sign": -1,
-       "p": 0.7096772559013391,
-       "line": 2.5,
-       "text": "Menos de 2.5 goles",
-       "odds": 1.52
-      }
-     ],
-     "odds": 2.04,
-     "edge": 0.213,
-     "sim": true
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_t",
-     "sign": -1,
-     "p": 0.75996308046219,
-     "line": 9.5,
-     "text": "Menos de 9.5 tiros a puerta"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_t",
-     "sign": 1,
-     "p": 0.7252773119134575,
-     "line": 25.5,
-     "text": "Más de 25.5 faltas"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": -1,
-     "p": 0.7096772559013391,
-     "line": 2.5,
-     "text": "Menos de 2.5 goles"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_t",
-     "sign": -1,
-     "p": 0.6802939340128675,
-     "line": 10.5,
-     "text": "Menos de 10.5 córners"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_t",
-     "sign": 1,
-     "p": 0.6492229664787554,
-     "line": 4.5,
-     "text": "Más de 4.5 tarjetas"
-    }
-   ],
-   "anunciada": true
-  },
-  "P1|2026-11-30|Benfica|Famalicao": {
-   "match": "Benfica vs Famalicao",
-   "start": "2026-11-30T20:15:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4503,
-     "legs": [
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7822,
-       "text": "Menos de 4.5 córners de Famalicao",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": 1,
-       "line": 4.5,
-       "p": 0.7799,
-       "text": "Más de 4.5 tiros a puerta de Benfica",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7075,
-       "text": "Menos de 2.5 tarjetas de Benfica",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1433,
-     "legs": [
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7822,
-       "text": "Menos de 4.5 córners de Famalicao",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": 1,
-       "line": 4.5,
-       "p": 0.7799,
-       "text": "Más de 4.5 tiros a puerta de Benfica",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7075,
-       "text": "Menos de 2.5 tarjetas de Benfica",
-       "odds": null
-      },
-      {
-       "var": "fouls_t",
-       "sign": 1,
-       "line": 26.5,
-       "p": 0.5801,
-       "text": "Más de 26.5 faltas",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.5644,
-       "text": "Más de 2.5 goles",
-       "odds": 1.41
-      }
-     ]
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.7822236796687485,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Famalicao"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": 1,
-     "p": 0.7799020860411623,
-     "line": 4.5,
-     "text": "Más de 4.5 tiros a puerta de Benfica"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7075120799947985,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Benfica"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_t",
-     "sign": 1,
-     "p": 0.5801375351723952,
-     "line": 26.5,
-     "text": "Más de 26.5 faltas"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": 1,
-     "p": 0.564366284852778,
-     "line": 2.5,
-     "text": "Más de 2.5 goles"
-    }
-   ]
-  },
-  "P1|2026-11-30|Casa Pia|Sp Braga": {
-   "match": "Casa Pia vs Sp Braga",
-   "start": "2026-11-30T20:15:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4471,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.8412,
-       "text": "Menos de 4.5 tiros a puerta de Casa Pia",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.8264,
-       "text": "Menos de 5.5 córners de Casa Pia",
-       "odds": null
-      },
-      {
-       "var": "cards_a",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6146,
-       "text": "Menos de 2.5 tarjetas de Sp Braga",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.2289,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.8412,
-       "text": "Menos de 4.5 tiros a puerta de Casa Pia",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.8264,
-       "text": "Menos de 5.5 córners de Casa Pia",
-       "odds": null
-      },
-      {
-       "var": "cards_a",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6146,
-       "text": "Menos de 2.5 tarjetas de Sp Braga",
-       "odds": null
-      },
-      {
-       "var": "fouls_t",
-       "sign": 1,
-       "line": 26.5,
-       "p": 0.566,
-       "text": "Más de 26.5 faltas",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": -1,
-     "p": 0.8411976454222287,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Casa Pia"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_h",
-     "sign": -1,
-     "p": 0.8263747956249288,
-     "line": 5.5,
-     "text": "Menos de 5.5 córners de Casa Pia"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_a",
-     "sign": -1,
-     "p": 0.6145508121271637,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Sp Braga"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_t",
-     "sign": 1,
-     "p": 0.5660056974461283,
-     "line": 26.5,
-     "text": "Más de 26.5 faltas"
-    }
-   ]
-  },
   "nfl|2026-12-01|Tampa Bay Buccaneers|Carolina Panthers": {
    "match": "Tampa Bay Buccaneers vs Carolina Panthers",
    "start": "2026-12-01T01:15Z",
@@ -44153,23 +43415,48 @@
     "🧩 Combinada: Gana Carolina Panthers + Menos de 43.5 puntos → prob. 21%, cuota justa 4.71",
     "🎯 No simulada (NFL): cuota DraftKings aprox. 4.49 (producto de piernas) · prob. 21% · ventaja -5%"
    ]
+  },
+  "nfl|2026-12-04|Los Angeles Rams|Kansas City Chiefs": {
+   "match": "Los Angeles Rams vs Kansas City Chiefs",
+   "start": "2026-12-04T01:15Z",
+   "combos": [
+    {
+     "kind": "nfl",
+     "p": 0.2355,
+     "odds": 4.04,
+     "edge": -0.048,
+     "legs": [
+      {
+       "var": "win_home",
+       "sign": 1,
+       "line": 0.0,
+       "p": 0.462,
+       "odds": 2.08,
+       "text": "Gana Los Angeles Rams"
+      },
+      {
+       "var": "total_t",
+       "sign": 1,
+       "line": 43.5,
+       "p": 0.492,
+       "odds": 1.943,
+       "text": "Más de 43.5 puntos"
+      }
+     ],
+     "sim": false
+    }
+   ],
+   "priced": true,
+   "lines": [
+    "🧩 Combinada: Gana Los Angeles Rams + Más de 43.5 puntos → prob. 24%, cuota justa 4.25",
+    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.04 (producto de piernas) · prob. 24% · ventaja -5%"
+   ]
   }
  },
  "combo_sent": "2026-11-29T21:25:07.897333+00:00",
  "fc_sim_sent": "2026-11-30T21:03:33.345775+00:00",
  "fc_sim_n": 4218,
  "kambi_ok": [
-  "T1|2026-11-27|Alanyaspor|Konyaspor",
-  "T1|2026-11-27|Rizespor|Kasimpasa",
-  "D2|2026-11-27|Bochum|Darmstadt",
-  "D2|2026-11-27|Heidenheim|Nurnberg",
-  "N1|2026-11-27|Groningen|Willem II",
-  "SP2|2026-11-27|Leganes|Sabadell",
-  "F1|2026-11-27|Brest|Paris FC",
-  "I1|2026-11-27|Venezia|Bologna",
-  "E0|2026-11-27|Nott'm Forest|Chelsea",
-  "E1|2026-11-27|Southampton|Middlesbrough",
-  "P1|2026-11-27|Maritimo|Nacional",
   "D2|2026-11-28|Dresden|St Pauli",
   "D2|2026-11-28|Hertha|Karlsruhe",
   "D2|2026-11-28|Holstein Kiel|Kaiserslautern",
@@ -44287,7 +43574,7 @@
   "P1|2026-11-30|Casa Pia|Sp Braga"
  ],
  "paper_sent": "2026-11-30T21:33:55.238150+00:00",
- "sgp_res_n": 1292,
+ "sgp_res_n": 1311,
  "nba_props_ok": [
   "nba|2026-11-05|Detroit Pistons|Philadelphia 76ers",
   "nba|2026-11-05|Washington Wizards|Atlanta Hawks",
@@ -44487,5 +43774,5 @@
   "nba|2026-12-01|Sacramento Kings|New Orleans Pelicans"
  ],
  "radar_date": "2026-11-30",
- "sgp_res_sent": "2026-11-30T09:28:03.742798+00:00"
+ "sgp_res_sent": "2026-12-01T00:33:40.433226+00:00"
 }

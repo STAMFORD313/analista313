@@ -1,6 +1,6 @@
 # Estadísticas del bot
 
-Actualizado: 01/12/2026 01:03
+Actualizado: 01/12/2026 01:33
 
 **Ganadas 11 / perdidas 19** (37 % acierto) · beneficio -17.17 $ · ROI -30.9 % · banca 82.83 $
 
@@ -29,11 +29,11 @@ Si el bot está bien calibrado, el acierto real se parece a la prob. media. Brie
 
 | Prob. bot | Señales | Prob. media | Acierto real | Brier bot | Brier casas | ROI a 1 u. |
 |---|---|---|---|---|---|---|
-| 0%-40% | 1793 | 28% | 21% | 0.170 | 0.166 | -13.9 % |
-| 40%-55% | 2878 | 49% | 45% | 0.246 | 0.244 | -5.4 % |
-| 55%-70% | 1979 | 62% | 61% | 0.237 | 0.239 | -2.8 % |
-| 70%-100% | 1253 | 78% | 79% | 0.161 | 0.164 | -2.3 % |
-| Total | 7903 | 52% | 49% | 0.213 | 0.212 | -6.2 % |
+| 0%-40% | 1797 | 28% | 21% | 0.170 | 0.166 | -13.8 % |
+| 40%-55% | 2885 | 49% | 45% | 0.246 | 0.244 | -5.5 % |
+| 55%-70% | 2004 | 62% | 60% | 0.237 | 0.239 | -3.1 % |
+| 70%-100% | 1267 | 78% | 79% | 0.160 | 0.163 | -2.3 % |
+| Total | 7953 | 52% | 49% | 0.213 | 0.212 | -6.2 % |
 
 ### Por deporte y mercado (cada modelo se evalúa por separado)
 
@@ -42,7 +42,7 @@ Si el bot está bien calibrado, el acierto real se parece a la prob. media. Brie
 | ? | ganador | 2 | 42% | 50% | 0.237 | 0.227 | +27.0 % |
 | nba | ganador | 1 | 63% | 100% | 0.138 | 0.162 | +67.6 % |
 | nfl | ganador | 3 | 44% | 33% | 0.147 | 0.133 | -35.8 % |
-| ⚽ | corners | 2502 | 62% | 63% | 0.216 | 0.216 | -6.4 % |
+| ⚽ | corners | 2550 | 62% | 63% | 0.216 | 0.216 | -6.5 % |
 | ⚽ | ganador | 376 | 48% | 47% | 0.193 | 0.193 | -10.9 % |
 | ⚽ | goles/totales | 71 | 49% | 41% | 0.229 | 0.227 | -23.3 % |
 | ⚽ | hándicap | 190 | 50% | 52% | 0.248 | 0.249 | +1.3 % |
@@ -50,7 +50,7 @@ Si el bot está bien calibrado, el acierto real se parece a la prob. media. Brie
 | ⚽💎⚽ | goles/totales | 46 | 50% | 57% | 0.251 | 0.251 | +21.2 % |
 | 🎮 | ganador | 241 | 55% | 49% | 0.224 | 0.218 | -14.9 % |
 | 🎮 | hándicap | 18 | 43% | 44% | 0.230 | 0.241 | +19.5 % |
-| 🎮⚽ | ganador | 3003 | 42% | 35% | 0.205 | 0.203 | -4.7 % |
+| 🎮⚽ | ganador | 3005 | 42% | 35% | 0.205 | 0.203 | -4.7 % |
 | 🏀 | ganador | 150 | 70% | 67% | 0.171 | 0.172 | -4.3 % |
 | 🏀 | goles/totales | 58 | 50% | 64% | 0.249 | 0.250 | +22.0 % |
 | 🏀 | hándicap | 55 | 50% | 44% | 0.249 | 0.249 | -16.5 % |

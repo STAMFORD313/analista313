@@ -1261,33 +1261,52 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-11-27,Levante vs Santander,larga,4,0.2129,0,2,0.6664,,,0,,Más de 2.5 goles + Menos de 25.5 faltas + Menos de 4.5 córners de Santander + Menos de 2.5 tarjetas de Levante,1001
 2026-11-28,Lincoln vs Wolves,corta,3,0.4091,0,2,0.7322,,,0,,Menos de 2.5 tarjetas de Wolves + Más de 3.5 tiros a puerta de Wolves + Menos de 5.5 córners de Lincoln,101
 2026-11-28,Lincoln vs Wolves,larga,5,0.1945,0,2,0.6892,,,0,,Menos de 2.5 tarjetas de Wolves + Más de 3.5 tiros a puerta de Wolves + Menos de 5.5 córners de Lincoln + Más de 2.5 goles + Menos de 11.5 faltas de Wolves,10100
-2026-11-28,Lincoln vs Wolves,valor,2,0.5185,0,0,0.6905,2.21,0.143,1,-1.0,Más de 3.5 tiros a puerta de Wolves + Más de 2.5 goles,00
+2026-11-28,Lincoln vs Wolves,valor,2,0.5185,0,0,0.6905,2.21,0.143,1,-1.0,Más de 3.5 tiros a puerta de Wolves + Más de 2.5 goles,0
 2026-11-28,FC Koln vs Elversberg,corta,3,0.2802,0,2,0.6621,,,0,,Menos de 2.5 tarjetas de FC Koln + Menos de 6.5 tiros a puerta de FC Koln + Más de 10.5 faltas de Elversberg,110
 2026-11-28,FC Koln vs Elversberg,larga,5,0.0756,0,3,0.6314,,,0,,Menos de 2.5 tarjetas de FC Koln + Menos de 6.5 tiros a puerta de FC Koln + Más de 10.5 faltas de Elversberg + Menos de 4.5 córners de Elversberg + Más de 2.5 goles,11001
 2026-11-28,FC Koln vs Elversberg,valor,2,0.4419,0,1,0.6655,2.43,0.074,1,-1.0,Menos de 2.5 tarjetas de FC Koln + Menos de 4.5 córners de Elversberg,10
 2026-11-28,Man United vs Brentford,corta,3,0.3715,0,2,0.7055,,,0,,Menos de 11.5 faltas de Man United + Menos de 4.5 tiros a puerta de Brentford + Menos de 2.5 tarjetas de Man United,110
 2026-11-28,Man United vs Brentford,larga,5,0.1207,0,3,0.6554,,,0,,Menos de 11.5 faltas de Man United + Menos de 4.5 tiros a puerta de Brentford + Menos de 2.5 tarjetas de Man United + Menos de 4.5 córners de Brentford + Más de 2.5 goles,11001
-2026-11-28,QPR vs Sheffield United,corta,3,0.3172,0,2,0.6697,,,0,,Menos de 11.5 faltas de QPR + Menos de 2.5 tarjetas de QPR + Menos de 4.5 córners de Sheffield United,011
+2026-11-28,QPR vs Sheffield United,corta,3,0.3172,0,2,0.6697,,,0,,Menos de 11.5 faltas de QPR + Menos de 2.5 tarjetas de QPR + Menos de 4.5 córners de Sheffield United,11
 2026-11-28,Gaziantep vs Amedspor,corta,3,0.3371,1,3,0.6891,,,0,,Menos de 13.5 faltas de Gaziantep + Menos de 5.5 tiros a puerta de Gaziantep + Menos de 5.5 córners de Gaziantep,111
 2026-11-28,Gaziantep vs Amedspor,larga,5,0.1109,1,5,0.6481,,,0,,Menos de 13.5 faltas de Gaziantep + Menos de 5.5 tiros a puerta de Gaziantep + Menos de 5.5 córners de Gaziantep + Más de 2.5 goles + Menos de 2.5 tarjetas de Gaziantep,11111
 2026-11-28,Paris SG vs Lorient,corta,3,0.6215,1,3,0.8513,,,0,,Menos de 4.5 tiros a puerta de Lorient + Menos de 24.5 faltas + Menos de 4.5 córners de Lorient,111
 2026-11-28,Paris SG vs Lorient,larga,5,0.2833,0,4,0.7859,,,0,,Menos de 4.5 tiros a puerta de Lorient + Menos de 24.5 faltas + Menos de 4.5 córners de Lorient + Menos de 2.5 tarjetas de Paris SG + Más de 2.5 goles,11110
 2026-11-28,Paris SG vs Lorient,valor,2,0.675,1,2,0.821,1.26,-0.146,0,,Menos de 4.5 córners de Lorient + Menos de 2.5 tarjetas de Paris SG,11
-2026-11-28,Valladolid vs Sociedad B,corta,3,0.3834,0,2,0.7079,,,0,,Menos de 4.5 tiros a puerta de Sociedad B + Más de 13.5 faltas de Sociedad B + Menos de 4.5 córners de Sociedad B,011
-2026-11-28,Valladolid vs Sociedad B,larga,4,0.2287,0,3,0.6939,,,0,,Menos de 4.5 tiros a puerta de Sociedad B + Más de 13.5 faltas de Sociedad B + Menos de 4.5 córners de Sociedad B + Menos de 6.5 tarjetas,0111
+2026-11-28,Valladolid vs Sociedad B,corta,3,0.3834,0,2,0.7079,,,0,,Menos de 4.5 tiros a puerta de Sociedad B + Más de 13.5 faltas de Sociedad B + Menos de 4.5 córners de Sociedad B,11
+2026-11-28,Valladolid vs Sociedad B,larga,4,0.2287,0,3,0.6939,,,0,,Menos de 4.5 tiros a puerta de Sociedad B + Más de 13.5 faltas de Sociedad B + Menos de 4.5 córners de Sociedad B + Menos de 6.5 tarjetas,111
 2026-11-29,Eyupspor vs Buyuksehyr,corta,3,0.4351,1,3,0.7538,,,0,,Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor,111
 2026-11-29,Eyupspor vs Buyuksehyr,larga,4,0.309,1,4,0.7351,,,0,,Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Buyuksehyr,1111
-2026-11-29,Hearts vs Celtic,corta,3,0.4776,0,1,0.7755,,,0,,Menos de 12.5 faltas de Hearts + Menos de 6.5 córners de Hearts + Menos de 2.5 tarjetas de Hearts,010
-2026-11-29,Hearts vs Celtic,larga,5,0.1702,0,3,0.7172,,,0,,Menos de 12.5 faltas de Hearts + Menos de 6.5 córners de Hearts + Menos de 2.5 tarjetas de Hearts + Menos de 5.5 tiros a puerta de Hearts + Más de 2.5 goles,01011
+2026-11-29,Hearts vs Celtic,corta,3,0.4776,0,1,0.7755,,,0,,Menos de 12.5 faltas de Hearts + Menos de 6.5 córners de Hearts + Menos de 2.5 tarjetas de Hearts,10
+2026-11-29,Hearts vs Celtic,larga,5,0.1702,0,3,0.7172,,,0,,Menos de 12.5 faltas de Hearts + Menos de 6.5 córners de Hearts + Menos de 2.5 tarjetas de Hearts + Menos de 5.5 tiros a puerta de Hearts + Más de 2.5 goles,1011
 2026-11-29,Hearts vs Celtic,valor,2,0.5808,0,1,0.7629,1.81,0.05,1,-1.0,Menos de 6.5 córners de Hearts + Menos de 2.5 tarjetas de Hearts,10
 2026-11-29,Fenerbahce vs Erzurumspor,corta,3,0.4893,1,3,0.784,,,0,,Menos de 4.5 tiros a puerta de Erzurumspor + Menos de 4.5 córners de Erzurumspor + Menos de 13.5 faltas de Fenerbahce,111
 2026-11-29,Fenerbahce vs Erzurumspor,larga,5,0.2383,1,5,0.7486,,,0,,Menos de 4.5 tiros a puerta de Erzurumspor + Menos de 4.5 córners de Erzurumspor + Menos de 13.5 faltas de Fenerbahce + Menos de 2.5 tarjetas de Fenerbahce + Más de 2.5 goles,11111
 2026-11-29,Toulouse vs Rennes,corta,3,0.2759,0,1,0.6481,,,0,,Más de 11.5 faltas de Toulouse + Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners,100
 2026-11-29,Toulouse vs Rennes,larga,5,0.0961,0,3,0.6307,,,0,,Más de 11.5 faltas de Toulouse + Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Toulouse,10011
-2026-11-29,Toulouse vs Rennes,valor,3,0.2594,0,1,0.6226,4.22,0.095,1,-1.0,Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Toulouse,001
-2026-11-29,Arsenal vs Man City,corta,3,0.3473,0,1,0.6996,,,0,,Menos de 2.5 tarjetas de Arsenal + Menos de 4.5 tiros a puerta de Man City + Menos de 10.5 córners,001
+2026-11-29,Toulouse vs Rennes,valor,3,0.2594,0,1,0.6226,4.22,0.095,1,-1.0,Menos de 2.5 tarjetas de Rennes + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Toulouse,1
+2026-11-29,Arsenal vs Man City,corta,3,0.3473,0,1,0.6996,,,0,,Menos de 2.5 tarjetas de Arsenal + Menos de 4.5 tiros a puerta de Man City + Menos de 10.5 córners,1
 2026-11-29,St. Gilloise vs Gent,corta,3,0.4781,1,3,0.7799,,,0,,Menos de 4.5 tiros a puerta de Gent + Menos de 2.5 tarjetas de St. Gilloise + Menos de 11.5 faltas de Gent,111
 2026-11-29,St. Gilloise vs Gent,larga,4,0.3521,0,3,0.764,,,0,,Menos de 4.5 tiros a puerta de Gent + Menos de 2.5 tarjetas de St. Gilloise + Menos de 11.5 faltas de Gent + Menos de 4.5 córners de Gent,1110
 2026-11-29,Almeria vs Sp Gijon,corta,3,0.3772,0,2,0.7063,,,0,,Menos de 4.5 tiros a puerta de Sp Gijon + Menos de 6.5 tarjetas + Menos de 26.5 faltas,110
 2026-11-29,Almeria vs Sp Gijon,larga,5,0.1503,0,3,0.6817,,,0,,Menos de 4.5 tiros a puerta de Sp Gijon + Menos de 6.5 tarjetas + Menos de 26.5 faltas + Menos de 4.5 córners de Sp Gijon + Más de 2.5 goles,11010
 2026-11-29,Porto vs Sp Lisbon,corta,3,0.3029,1,3,0.6583,,,0,,Menos de 13.5 faltas de Sp Lisbon + Menos de 4.5 córners de Sp Lisbon + Menos de 5.5 tarjetas,111
+2026-11-30,Goztep vs Trabzonspor,corta,3,0.4214,0,2,0.7465,,,0,,Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Menos de 5.5 córners de Goztep,110
+2026-11-30,Goztep vs Trabzonspor,larga,4,0.2882,0,2,0.7149,,,0,,Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Menos de 5.5 córners de Goztep + Menos de 5.5 tiros a puerta de Goztep,1100
+2026-11-30,Lecce vs Atalanta,corta,3,0.4075,0,1,0.7222,2.13,-0.132,0,,Menos de 2.5 tarjetas de Atalanta + Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce,100
+2026-11-30,Lecce vs Atalanta,larga,4,0.2524,0,1,0.6992,,,0,,Menos de 2.5 tarjetas de Atalanta + Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce + Menos de 11.5 faltas de Lecce,1000
+2026-11-30,Lecce vs Atalanta,valor,2,0.539,0,0,0.7136,1.8,-0.029,0,,Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce,00
+2026-11-30,Besiktas vs Galatasaray,corta,3,0.3085,0,2,0.6629,,,0,,Menos de 13.5 faltas de Besiktas + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 tiros a puerta de Galatasaray,011
+2026-11-30,Besiktas vs Galatasaray,valor,2,0.4237,1,2,0.6473,4.39,0.861,1,3.3899999999999997,Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 tiros a puerta de Galatasaray,11
+2026-11-30,Catanzaro vs Avellino,corta,3,0.3181,0,2,0.6665,,,0,,Menos de 4.5 tiros a puerta de Avellino + Menos de 2.5 tarjetas de Catanzaro + Menos de 4.5 córners de Avellino,011
+2026-11-30,Catanzaro vs Avellino,larga,4,0.2022,0,2,0.6506,,,0,,Menos de 4.5 tiros a puerta de Avellino + Menos de 2.5 tarjetas de Catanzaro + Menos de 4.5 córners de Avellino + Menos de 13.5 faltas de Catanzaro,0110
+2026-11-30,Cagliari vs Milan,corta,3,0.4944,1,3,0.7795,1.48,-0.268,0,,Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 tarjetas de Milan,111
+2026-11-30,Cagliari vs Milan,larga,4,0.3012,0,3,0.7441,,,0,,Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 tarjetas de Milan + Más de 22.5 faltas,1110
+2026-11-30,Cagliari vs Milan,valor,2,0.6591,1,2,0.8005,1.28,-0.159,0,,Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari,11
+2026-11-30,Espanol vs Getafe,corta,3,0.443,1,3,0.7317,,,0,,Menos de 9.5 tiros a puerta + Más de 25.5 faltas + Menos de 2.5 goles,111
+2026-11-30,Espanol vs Getafe,larga,5,0.2193,1,5,0.7049,,,0,,Menos de 9.5 tiros a puerta + Más de 25.5 faltas + Menos de 2.5 goles + Menos de 10.5 córners + Más de 4.5 tarjetas,11111
+2026-11-30,Espanol vs Getafe,valor,2,0.5956,1,2,0.7348,2.04,0.213,1,1.04,Menos de 9.5 tiros a puerta + Menos de 2.5 goles,11
+2026-11-30,Benfica vs Famalicao,corta,3,0.4503,1,3,0.7565,,,0,,Menos de 4.5 córners de Famalicao + Más de 4.5 tiros a puerta de Benfica + Menos de 2.5 tarjetas de Benfica,111
+2026-11-30,Benfica vs Famalicao,larga,5,0.1433,0,4,0.6828,,,0,,Menos de 4.5 córners de Famalicao + Más de 4.5 tiros a puerta de Benfica + Menos de 2.5 tarjetas de Benfica + Más de 26.5 faltas + Más de 2.5 goles,11101
+2026-11-30,Casa Pia vs Sp Braga,corta,3,0.4471,1,3,0.7607,,,0,,Menos de 4.5 tiros a puerta de Casa Pia + Menos de 5.5 córners de Casa Pia + Menos de 2.5 tarjetas de Sp Braga,111
+2026-11-30,Casa Pia vs Sp Braga,larga,4,0.2289,0,3,0.712,,,0,,Menos de 4.5 tiros a puerta de Casa Pia + Menos de 5.5 córners de Casa Pia + Menos de 2.5 tarjetas de Sp Braga + Más de 26.5 faltas,1110

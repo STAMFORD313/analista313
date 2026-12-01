@@ -87420,3 +87420,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2407666,263661,Brazil,Argentina,,
 2407667,263661,France,Brazil,,
 2407668,263661,Spain,England,,
+2406488,263639,Man City,Real Madrid,3,1
+2406489,263639,River Plate,Paris,2,2
+2406490,263639,Paris,Man City,2,3
+2406491,263639,Real Madrid,Boca Juniors,1,2
+2406492,263639,Boca Juniors,Paris,0,2
+2406493,263639,Man City,River Plate,0,1
+2406494,263639,River Plate,Boca Juniors,3,1
+2406495,263639,Paris,Real Madrid,0,2
+2406496,263639,Real Madrid,River Plate,1,1
+2406497,263639,Boca Juniors,Man City,1,1
+2406498,263639,Real Madrid,Man City,,
+2406499,263639,Paris,River Plate,,
+2406500,263639,Man City,Paris,,
+2406501,263639,Boca Juniors,Real Madrid,,
+2406502,263639,Paris,Boca Juniors,,
+2406503,263639,River Plate,Man City,,
+2406504,263639,Boca Juniors,River Plate,,
+2406505,263639,Real Madrid,Paris,,
+2406506,263639,River Plate,Real Madrid,,
+2406507,263639,Man City,Boca Juniors,,

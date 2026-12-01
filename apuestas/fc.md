@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 01/12/2026 01:03 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/12/2026 01:33 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## reddevil vs tizzy — 01/12 · 01:41
 
@@ -89,6 +89,42 @@ Hándicap tizzy: −1.5 76% · −2.5 62%
 🔎 **Claves**  
 • Forma: tizzy ❌➖➖❌✅ | reddevil ✅✅❌❌❌  
 • Partidos: tizzy 626 | reddevil 272  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## reddevil vs Kavviro — 01/12 · 03:03
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Kavviro** @ **1.19** (cuota justa (sin casa)) · prob 84% vs casas 84% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 87.356 partidos)  
+Goles esperados: reddevil 1.40 · Kavviro 3.74  
+Ganador: reddevil 6% · empate 10% · Kavviro 84%  
+Total: más de 5.5 goles 41% · menos 59%  
+Hándicap Kavviro: −1.5 64% · −2.5 46%  
+🔎 **Claves**  
+• Forma: reddevil ❌❌❌❌❌ | Kavviro ➖✅✅✅❌  
+• Partidos: reddevil 274 | Kavviro 1225  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## reddevil vs Grellz — 01/12 · 03:27
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Grellz** @ **1.23** (cuota justa (sin casa)) · prob 81% vs casas 81% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 87.356 partidos)  
+Goles esperados: reddevil 2.08 · Grellz 4.49  
+Ganador: reddevil 9% · empate 10% · Grellz 81%  
+Total: más de 6.5 goles 48% · menos 52%  
+Hándicap Grellz: −1.5 63% · −2.5 47%  
+🔎 **Claves**  
+• Forma: reddevil ❌❌❌❌❌ | Grellz ✅❌✅❌✅  
+• Partidos: reddevil 274 | Grellz 1254  
 • Liga: Champions League B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
