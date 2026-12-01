@@ -87730,18 +87730,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2408251,263744,Roma,Aston Villa,,
 2408252,263744,Porto,Roma,,
 2408253,263744,Salzburg,Fenerbahce,,
-2409524,263720,Brighton,Nottm Forest,1,1
-2408075,263720,Newcastle,Man Utd,0,4
-2408076,263720,Man Utd,Brighton,2,2
-2409525,263720,Nottm Forest,Aston Villa,4,1
-2408078,263720,Aston Villa,Man Utd,2,4
-2408079,263720,Brighton,Newcastle,2,0
-2408080,263720,Newcastle,Aston Villa,1,2
-2409526,263720,Man Utd,Nottm Forest,2,2
-2409527,263720,Nottm Forest,Newcastle,1,1
-2408083,263720,Aston Villa,Brighton,0,1
-2409528,263720,Nottm Forest,Brighton,1,4
-2408085,263720,Man Utd,Newcastle,3,3
+2409524,263720,Brighton,Nottm Forest,1.0,1.0
+2408075,263720,Newcastle,Man Utd,0.0,4.0
+2408076,263720,Man Utd,Brighton,2.0,2.0
+2409525,263720,Nottm Forest,Aston Villa,4.0,1.0
+2408078,263720,Aston Villa,Man Utd,2.0,4.0
+2408079,263720,Brighton,Newcastle,2.0,0.0
+2408080,263720,Newcastle,Aston Villa,1.0,2.0
+2409526,263720,Man Utd,Nottm Forest,2.0,2.0
+2409527,263720,Nottm Forest,Newcastle,1.0,1.0
+2408083,263720,Aston Villa,Brighton,0.0,1.0
+2409528,263720,Nottm Forest,Brighton,1.0,4.0
+2408085,263720,Man Utd,Newcastle,3.0,3.0
 2408086,263720,Brighton,Man Utd,,
 2409529,263720,Aston Villa,Nottm Forest,,
 2408088,263720,Man Utd,Aston Villa,,
