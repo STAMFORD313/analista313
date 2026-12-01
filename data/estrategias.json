@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-01 18:12",
- "n": 8095,
+ "fecha": "2026-12-01 18:42",
+ "n": 8099,
  "rentables": [
   {
    "segmento": "mercado=1X2 · cuota=≤1.5 · ventaja=<0",
@@ -377,6 +377,17 @@
    "clv_n": 287
   },
   {
+   "segmento": "ventaja=5-15%",
+   "n": 1941,
+   "roi": -0.0858,
+   "se": 0.0329,
+   "roi_antigua": -0.076,
+   "roi_nueva": -0.1006,
+   "clv": -0.0138,
+   "clv_se": 0.0106,
+   "clv_n": 73
+  },
+  {
    "segmento": "deporte=🎮 · mercado=ganador",
    "n": 245,
    "roi": -0.1411,
@@ -386,17 +397,6 @@
    "clv": -0.073,
    "clv_se": 0.0153,
    "clv_n": 54
-  },
-  {
-   "segmento": "ventaja=5-15%",
-   "n": 1938,
-   "roi": -0.0855,
-   "se": 0.0329,
-   "roi_antigua": -0.0772,
-   "roi_nueva": -0.0978,
-   "clv": -0.0138,
-   "clv_se": 0.0106,
-   "clv_n": 73
   },
   {
    "segmento": "deporte=🏈 · mercado=ganador · cuota=2-2.5",
@@ -433,11 +433,11 @@
   },
   {
    "segmento": "mercado=1X2 · ventaja=5-15%",
-   "n": 1803,
-   "roi": -0.0822,
+   "n": 1806,
+   "roi": -0.0826,
    "se": 0.0346,
-   "roi_antigua": -0.0714,
-   "roi_nueva": -0.0986,
+   "roi_antigua": -0.0701,
+   "roi_nueva": -0.1016,
    "clv": -0.0131,
    "clv_se": 0.0094,
    "clv_n": 51
@@ -488,19 +488,19 @@
   },
   {
    "segmento": "deporte=🎮⚽ · mercado=1X2 · ventaja=5-15%",
-   "n": 1752,
-   "roi": -0.0791,
+   "n": 1755,
+   "roi": -0.0796,
    "se": 0.0354,
-   "roi_antigua": -0.0652,
-   "roi_nueva": -0.1008
+   "roi_antigua": -0.0638,
+   "roi_nueva": -0.1039
   },
   {
    "segmento": "deporte=🎮⚽ · ventaja=5-15%",
-   "n": 1752,
-   "roi": -0.0791,
+   "n": 1755,
+   "roi": -0.0796,
    "se": 0.0354,
-   "roi_antigua": -0.0652,
-   "roi_nueva": -0.1008
+   "roi_antigua": -0.0638,
+   "roi_nueva": -0.1039
   },
   {
    "segmento": "cuota=1.5-2",
@@ -537,11 +537,11 @@
   },
   {
    "segmento": "mercado=1X2",
-   "n": 3618,
+   "n": 3622,
    "roi": -0.0502,
    "se": 0.0247,
-   "roi_antigua": -0.073,
-   "roi_nueva": -0.019,
+   "roi_antigua": -0.0728,
+   "roi_nueva": -0.0191,
    "clv": 0.0167,
    "clv_se": 0.0034,
    "clv_n": 552
