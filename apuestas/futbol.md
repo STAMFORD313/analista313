@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 01/12/2026 18:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/12/2026 18:40 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Coventry vs Ipswich — 01/12 · 21:00
 
