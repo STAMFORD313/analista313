@@ -88070,3 +88070,63 @@ id,tournament_id,club1,club2,ht1,ht2
 2408461,263757,Shanghai Port,Shanghai Shenhua,1.0,2.0
 2408462,263757,Shanghai Shenhua,Shandong Taishan,1.0,1.0
 2408463,263757,Beijing Guoan,Chengdu Rongcheng,5.0,1.0
+2408534,263719,Real Madrid,Bayern Munchen,3,1
+2408535,263719,Liverpool,Paris,2,1
+2408536,263719,Paris,Real Madrid,2,2
+2408537,263719,Bayern Munchen,Atleti,1,2
+2408538,263719,Atleti,Paris,1,1
+2408539,263719,Real Madrid,Liverpool,0,2
+2408540,263719,Liverpool,Atleti,1,0
+2408541,263719,Paris,Bayern Munchen,1,1
+2408542,263719,Bayern Munchen,Liverpool,2,0
+2408543,263719,Atleti,Real Madrid,2,1
+2408544,263719,Bayern Munchen,Real Madrid,0,1
+2408545,263719,Paris,Liverpool,2,2
+2408546,263719,Real Madrid,Paris,1,0
+2408547,263719,Atleti,Bayern Munchen,0,0
+2408548,263719,Paris,Atleti,,
+2408549,263719,Liverpool,Real Madrid,,
+2408550,263719,Atleti,Liverpool,,
+2408551,263719,Bayern Munchen,Paris,,
+2408552,263719,Liverpool,Bayern Munchen,,
+2408553,263719,Real Madrid,Atleti,,
+2408464,263758,PSV,Ajax,2,1
+2408465,263758,Feyenoord,Twente,1,2
+2408466,263758,Twente,PSV,1,0
+2408467,263758,Ajax,AZ Alkmaar,1,2
+2408468,263758,AZ Alkmaar,Twente,2,0
+2408469,263758,PSV,Feyenoord,1,2
+2408470,263758,Feyenoord,AZ Alkmaar,1,1
+2408471,263758,Twente,Ajax,0,1
+2408472,263758,Ajax,Feyenoord,1,0
+2408473,263758,AZ Alkmaar,PSV,0,2
+2408474,263758,Ajax,PSV,,
+2408475,263758,Twente,Feyenoord,,
+2408476,263758,PSV,Twente,,
+2408477,263758,AZ Alkmaar,Ajax,,
+2408478,263758,Twente,AZ Alkmaar,,
+2408479,263758,Feyenoord,PSV,,
+2408480,263758,AZ Alkmaar,Feyenoord,,
+2408481,263758,Ajax,Twente,,
+2408482,263758,Feyenoord,Ajax,,
+2408483,263758,PSV,AZ Alkmaar,,
+2409174,263780,France,England,2,2
+2409176,263780,Germany,France,3,1
+2409177,263780,England,Spain,3,0
+2409178,263780,Spain,Germany,3,2
+2409179,263780,France,Argentina,1,2
+2409180,263780,Argentina,Spain,0,1
+2409181,263780,Germany,England,2,2
+2409182,263780,England,Argentina,,
+2409183,263780,Spain,France,,
+2409184,263780,England,France,,
+2409185,263780,Germany,Argentina,,
+2409186,263780,France,Germany,,
+2409187,263780,Spain,England,,
+2409188,263780,Germany,Spain,,
+2409189,263780,Argentina,France,,
+2409190,263780,Spain,Argentina,,
+2409191,263780,England,Germany,,
+2409192,263780,Argentina,England,,
+2409193,263780,France,Spain,,
+2409175,263780,Argentina,Germany,,
