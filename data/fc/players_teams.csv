@@ -87530,3 +87530,43 @@ id,tournament_id,club1,club2,ht1,ht2
 2407566,263691,Atleti,Barcelona,,
 2407567,263691,Real Madrid,Barcelona,,
 2407568,263691,Real Madrid,Atleti,,
+2406528,263641,B Dortmund,Stuttgart,3,1
+2406529,263641,Leipzig,Frankfurt,1,0
+2406530,263641,Frankfurt,B Dortmund,0,3
+2406531,263641,Stuttgart,Bayern Munchen,0,0
+2406532,263641,Bayern Munchen,Frankfurt,1,0
+2406533,263641,B Dortmund,Leipzig,3,0
+2406534,263641,Leipzig,Bayern Munchen,0,0
+2406535,263641,Frankfurt,Stuttgart,0,1
+2406536,263641,Stuttgart,Leipzig,2,3
+2406537,263641,Bayern Munchen,B Dortmund,1,1
+2406538,263641,Stuttgart,B Dortmund,,
+2406539,263641,Frankfurt,Leipzig,,
+2406540,263641,B Dortmund,Frankfurt,,
+2406541,263641,Bayern Munchen,Stuttgart,,
+2406542,263641,Frankfurt,Bayern Munchen,,
+2406543,263641,Leipzig,B Dortmund,,
+2406544,263641,Bayern Munchen,Leipzig,,
+2406545,263641,Stuttgart,Frankfurt,,
+2406546,263641,Leipzig,Stuttgart,,
+2406547,263641,B Dortmund,Bayern Munchen,,
+2407387,263680,Sporting CP,Juventus,2,2
+2408976,263680,Arsenal,B Dortmund,1,1
+2408977,263680,B Dortmund,Sporting CP,1,1
+2409564,263680,Juventus,Man City,1,1
+2409565,263680,Man City,B Dortmund,3,3
+2407392,263680,Sporting CP,Arsenal,3,1
+2409566,263680,Arsenal,Man City,0,0
+2408979,263680,B Dortmund,Juventus,1,4
+2407395,263680,Juventus,Arsenal,,
+2409567,263680,Man City,Sporting CP,,
+2407397,263680,Juventus,Sporting CP,,
+2408980,263680,B Dortmund,Arsenal,,
+2408981,263680,Sporting CP,B Dortmund,,
+2409568,263680,Man City,Juventus,,
+2409569,263680,B Dortmund,Man City,,
+2407402,263680,Arsenal,Sporting CP,,
+2409570,263680,Man City,Arsenal,,
+2408983,263680,Juventus,B Dortmund,,
+2407405,263680,Arsenal,Juventus,,
+2409571,263680,Sporting CP,Man City,,

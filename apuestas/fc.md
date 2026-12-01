@@ -1,43 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 01/12/2026 04:35 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Grellz vs reddevil — 01/12 · 04:47
-
-👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Gana Grellz** @ **1.19** (cuota justa (sin casa)) · prob 84% vs casas 84% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 87.464 partidos)  
-Goles esperados: Grellz 4.65 · reddevil 2.05  
-Ganador: Grellz 84% · empate 9% · reddevil 7%  
-Total: más de 6.5 goles 50% · menos 50%  
-Hándicap Grellz: −1.5 66% · −2.5 50%  
-🔎 **Claves**  
-• Forma: Grellz ❌❌❌✅✅ | reddevil ❌❌❌❌❌  
-• Partidos: Grellz 1263 | reddevil 284  
-• Liga: Club World Cup  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## k0mych vs URIST — 01/12 · 04:56
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana k0mych** @ **2.63** (Unibet) · prob 42% vs casas 33% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 87.477 partidos)  
-Goles esperados: k0mych 4.33 · URIST 4.39  
-Ganador: k0mych 42% · empate 15% · URIST 43%  
-Total: más de 8.5 goles 51% · menos 49%  
-Hándicap URIST: −1.5 31% · −2.5 20%  
-🔎 **Claves**  
-• Forma: k0mych ✅❌➖❌✅ | URIST ❌❌➖❌❌  
-• Partidos: k0mych 502 | URIST 213  
-• Liga: LaLiga 2x6  
-• Unibet: 1 2.63 · X 5.10 · 2 1.77 (sin margen 33%/17%/50%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.63 (+10%) · Paf España 2.63 (+10%)  
+Actualizado 01/12/2026 05:07 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## tizzy vs reddevil — 01/12 · 05:11
 
@@ -56,6 +19,44 @@ Hándicap tizzy: −1.5 75% · −2.5 62%
 • Partidos: tizzy 636 | reddevil 281  
 • Liga: Club World Cup  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Inquisitor vs RossFCDK — 01/12 · 05:14
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **4.90** (Unibet) · prob 22% vs casas 18% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 87.498 partidos)  
+Goles esperados: Inquisitor 2.46 · RossFCDK 1.94  
+Ganador: Inquisitor 52% · empate 22% · RossFCDK 26%  
+Total: más de 4.5 goles 45% · menos 55%  
+Hándicap Inquisitor: −1.5 31% · −2.5 17%  
+🔎 **Claves**  
+• Forma: Inquisitor ➖✅✅✅➖ | RossFCDK ❌❌➖✅❌  
+• Partidos: Inquisitor 895 | RossFCDK 700  
+• Liga: Serie A  
+• Unibet: 1 1.56 · X 4.90 · 2 3.40 (sin margen 56%/18%/26%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.90 (+7%) · Paf España 4.90 (+7%)  
+
+## marto1505 vs Dov1n — 01/12 · 05:20
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Dov1n** @ **1.70** (Unibet) · prob 72% vs casas 52% · ventaja +23%
+
+- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 87.498 partidos)  
+Goles esperados: marto1505 2.69 · Dov1n 4.43  
+Ganador: marto1505 15% · empate 13% · Dov1n 73%  
+Total: más de 7.5 goles 42% · menos 58%  
+Hándicap Dov1n: −1.5 53% · −2.5 38%  
+🔎 **Claves**  
+• Forma: marto1505 ❌✅❌❌➖ | Dov1n ➖✅✅✅➖  
+• Partidos: marto1505 233 | Dov1n 1315  
+• Liga: Champions League B  
+• Unibet: 1 2.70 · X 5.60 · 2 1.70 (sin margen 33%/16%/52%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.70 (+23%) · Paf España 1.70 (+23%)  
 
 ## reddevil vs Kavviro — 01/12 · 05:23
 
