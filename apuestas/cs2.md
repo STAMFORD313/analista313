@@ -1,6 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 01/12/2026 19:40 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/12/2026 20:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Spirit Academy Green vs Revise — 02/12 · 10:00
 
