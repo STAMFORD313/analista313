@@ -87710,18 +87710,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2409301,263789,Frankfurt,Leipzig,,
 2409302,263789,Stuttgart,Frankfurt,,
 2409303,263789,Bayern Munchen,B Dortmund,,
-2408234,263744,Salzburg,Roma,2,1
-2408235,263744,Porto,Aston Villa,1,3
-2408236,263744,Aston Villa,Salzburg,0,3
-2408237,263744,Roma,Fenerbahce,1,1
-2408238,263744,Fenerbahce,Aston Villa,2,1
-2408239,263744,Salzburg,Porto,0,1
-2408240,263744,Porto,Fenerbahce,1,1
-2408241,263744,Aston Villa,Roma,2,2
-2408242,263744,Roma,Porto,4,1
-2408243,263744,Fenerbahce,Salzburg,0,0
-2408244,263744,Roma,Salzburg,2,1
-2408245,263744,Aston Villa,Porto,1,0
+2408234,263744,Salzburg,Roma,2.0,1.0
+2408235,263744,Porto,Aston Villa,1.0,3.0
+2408236,263744,Aston Villa,Salzburg,0.0,3.0
+2408237,263744,Roma,Fenerbahce,1.0,1.0
+2408238,263744,Fenerbahce,Aston Villa,2.0,1.0
+2408239,263744,Salzburg,Porto,0.0,1.0
+2408240,263744,Porto,Fenerbahce,1.0,1.0
+2408241,263744,Aston Villa,Roma,2.0,2.0
+2408242,263744,Roma,Porto,4.0,1.0
+2408243,263744,Fenerbahce,Salzburg,0.0,0.0
+2408244,263744,Roma,Salzburg,2.0,1.0
+2408245,263744,Aston Villa,Porto,1.0,0.0
 2408246,263744,Salzburg,Aston Villa,,
 2408247,263744,Fenerbahce,Roma,,
 2408248,263744,Aston Villa,Fenerbahce,,
@@ -87730,3 +87730,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2408251,263744,Roma,Aston Villa,,
 2408252,263744,Porto,Roma,,
 2408253,263744,Salzburg,Fenerbahce,,
+2409524,263720,Brighton,Nottm Forest,1,1
+2408075,263720,Newcastle,Man Utd,0,4
+2408076,263720,Man Utd,Brighton,2,2
+2409525,263720,Nottm Forest,Aston Villa,4,1
+2408078,263720,Aston Villa,Man Utd,2,4
+2408079,263720,Brighton,Newcastle,2,0
+2408080,263720,Newcastle,Aston Villa,1,2
+2409526,263720,Man Utd,Nottm Forest,2,2
+2409527,263720,Nottm Forest,Newcastle,1,1
+2408083,263720,Aston Villa,Brighton,0,1
+2409528,263720,Nottm Forest,Brighton,1,4
+2408085,263720,Man Utd,Newcastle,3,3
+2408086,263720,Brighton,Man Utd,,
+2409529,263720,Aston Villa,Nottm Forest,,
+2408088,263720,Man Utd,Aston Villa,,
+2408089,263720,Newcastle,Brighton,,
+2408090,263720,Aston Villa,Newcastle,,
+2409530,263720,Nottm Forest,Man Utd,,
+2409531,263720,Newcastle,Nottm Forest,,
+2408093,263720,Brighton,Aston Villa,,
