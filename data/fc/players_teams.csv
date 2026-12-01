@@ -87870,3 +87870,83 @@ id,tournament_id,club1,club2,ht1,ht2
 2409538,263723,Czechia,Norway,,
 2409539,263723,Germany,Czechia,,
 2408113,263723,Morocco,Netherlands,,
+2409540,263724,Roma,Aston Villa,2,1
+2408115,263724,Fenerbahce,Salzburg,4,5
+2408116,263724,Salzburg,Roma,3,1
+2409541,263724,Aston Villa,Porto,2,3
+2408118,263724,Porto,Salzburg,3,3
+2408119,263724,Roma,Fenerbahce,1,1
+2408120,263724,Fenerbahce,Porto,1,1
+2409542,263724,Salzburg,Aston Villa,2,0
+2409543,263724,Aston Villa,Fenerbahce,1,3
+2408123,263724,Porto,Roma,3,3
+2409544,263724,Aston Villa,Roma,,
+2408125,263724,Salzburg,Fenerbahce,,
+2408126,263724,Roma,Salzburg,,
+2409545,263724,Porto,Aston Villa,,
+2408128,263724,Salzburg,Porto,,
+2408129,263724,Fenerbahce,Roma,,
+2408130,263724,Porto,Fenerbahce,,
+2409546,263724,Aston Villa,Salzburg,,
+2409547,263724,Fenerbahce,Aston Villa,,
+2408133,263724,Roma,Porto,,
+2408194,263734,Belgium,Netherlands,3,2
+2408195,263734,Germany,Portugal,1,2
+2408196,263734,Portugal,Belgium,1,0
+2408197,263734,Netherlands,Morocco,2,0
+2408198,263734,Morocco,Portugal,0,2
+2408199,263734,Belgium,Germany,2,4
+2408200,263734,Germany,Morocco,1,1
+2408201,263734,Portugal,Netherlands,0,0
+2408202,263734,Netherlands,Germany,0,0
+2408203,263734,Morocco,Belgium,0,0
+2408204,263734,Netherlands,Belgium,,
+2408205,263734,Portugal,Germany,,
+2408206,263734,Belgium,Portugal,,
+2408207,263734,Morocco,Netherlands,,
+2408208,263734,Portugal,Morocco,,
+2408209,263734,Germany,Belgium,,
+2408210,263734,Morocco,Germany,,
+2408211,263734,Netherlands,Portugal,,
+2408212,263734,Germany,Netherlands,,
+2408213,263734,Belgium,Morocco,,
+2408434,263755,Chengdu Rongcheng,Shanghai Shenhua,1,1
+2408435,263755,Shandong Taishan,Shanghai Port,1,1
+2408436,263755,Shanghai Port,Chengdu Rongcheng,0,1
+2408437,263755,Shanghai Shenhua,Beijing Guoan,2,0
+2408438,263755,Beijing Guoan,Shanghai Port,2,3
+2408439,263755,Chengdu Rongcheng,Shandong Taishan,2,1
+2408440,263755,Shandong Taishan,Beijing Guoan,3,3
+2408441,263755,Shanghai Port,Shanghai Shenhua,2,2
+2408442,263755,Shanghai Shenhua,Shandong Taishan,,
+2408443,263755,Beijing Guoan,Chengdu Rongcheng,,
+2408444,263755,Shanghai Shenhua,Chengdu Rongcheng,,
+2408445,263755,Shanghai Port,Shandong Taishan,,
+2408446,263755,Chengdu Rongcheng,Shanghai Port,,
+2408447,263755,Beijing Guoan,Shanghai Shenhua,,
+2408448,263755,Shanghai Port,Beijing Guoan,,
+2408449,263755,Shandong Taishan,Chengdu Rongcheng,,
+2408450,263755,Beijing Guoan,Shandong Taishan,,
+2408451,263755,Shanghai Shenhua,Shanghai Port,,
+2408452,263755,Shandong Taishan,Shanghai Shenhua,,
+2408453,263755,Chengdu Rongcheng,Beijing Guoan,,
+2409324,263793,Brazil,Argentina,2,2
+2409325,263793,France,England,1,0
+2409326,263793,England,Brazil,0,1
+2409327,263793,Argentina,Spain,3,2
+2409328,263793,Spain,England,2,3
+2409329,263793,Brazil,France,1,2
+2409330,263793,France,Spain,4,1
+2409331,263793,England,Argentina,0,2
+2409332,263793,Argentina,France,1,2
+2409333,263793,Spain,Brazil,0,1
+2409334,263793,Argentina,Brazil,0,0
+2409335,263793,England,France,4,1
+2409336,263793,Brazil,England,,
+2409337,263793,Spain,Argentina,,
+2409338,263793,England,Spain,,
+2409339,263793,France,Brazil,,
+2409340,263793,Spain,France,,
+2409341,263793,Argentina,England,,
+2409342,263793,France,Argentina,,
+2409343,263793,Brazil,Spain,,
