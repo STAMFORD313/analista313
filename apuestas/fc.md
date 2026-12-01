@@ -1,80 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 01/12/2026 20:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/12/2026 21:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## DEKSON vs Firminho — 01/12 · 20:43
+## Buu vs steeffant — 01/12 · 21:20
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Firminho** @ **2.00** (Unibet) · prob 54% vs casas 44% · ventaja +7%
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Buu** @ **3.95** (Unibet) · prob 37% vs casas 22% · ventaja +48%
 
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +48% (mín. 20% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 88.319 partidos)  
-Goles esperados: DEKSON 2.71 · Firminho 3.53  
-Ganador: DEKSON 29% · empate 18% · Firminho 54%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap Firminho: −1.5 39% · −2.5 24%  
+📊 **Escenarios** (Poisson por jugador, 88.352 partidos)  
+Goles esperados: Buu 4.95 · steeffant 5.15  
+Ganador: Buu 37% · empate 14% · steeffant 48%  
+Total: más de 10.5 goles 43% · menos 57%  
+Hándicap steeffant: −1.5 34% · −2.5 23%  
 🔎 **Claves**  
-• Forma: DEKSON ❌➖✅❌❌ | Firminho ✅✅❌✅❌  
-• Partidos: DEKSON 619 | Firminho 1153  
-• Liga: Serie A  
-• Unibet: 1 2.40 · X 4.30 · 2 2.00 (sin margen 36%/20%/44%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.00 (+7%) · Paf España 2.00 (+7%)  
+• Forma: Buu ✅✅✅❌❌ | steeffant ❌❌❌➖✅  
+• Partidos: Buu 969 | steeffant 1120  
+• Liga: Champions League B 2x6  
+• Unibet: 1 3.95 · X 5.80 · 2 1.37 (sin margen 22%/15%/63%) · ventaja +48%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.95 (+48%) · Paf España 3.95 (+48%)  
 
-## hit vs chevare — 01/12 · 20:46
+## aguuero vs trisedmice — 01/12 · 21:20
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana chevare** @ **3.00** (Unibet) · prob 40% vs casas 29% · ventaja +20%
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana trisedmice** @ **1.66** (Unibet) · prob 68% vs casas 53% · ventaja +14%
 
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 88.292 partidos)  
-Goles esperados: hit 2.66 · chevare 2.75  
-Ganador: hit 40% · empate 20% · chevare 40%  
-Total: más de 5.5 goles 46% · menos 54%  
-Hándicap chevare: −1.5 27% · −2.5 14%  
-🔎 **Claves**  
-• Forma: hit ❌✅✅❌❌ | chevare ✅❌✅✅➖  
-• Partidos: hit 902 | chevare 759  
-• Liga: Premier League  
-• Unibet: 1 2.00 · X 3.15 · 2 3.00 (sin margen 43%/28%/29%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.00 (+20%) · Paf España 3.00 (+20%)  
-
-## Animal vs Krkula — 01/12 · 20:58
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Krkula** @ **2.60** (Unibet) · prob 46% vs casas 34% · ventaja +19%
-
-- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 88.319 partidos)  
-Goles esperados: Animal 3.55 · Krkula 3.57  
-Ganador: Animal 37% · empate 17% · Krkula 46%  
-Total: más de 7.5 goles 42% · menos 58%  
-Hándicap Krkula: −1.5 28% · −2.5 17%  
-🔎 **Claves**  
-• Forma: Animal ❌✅✅➖➖ | Krkula ❌✅➖➖➖  
-• Partidos: Animal 1001 | Krkula 834  
-• Liga: Premier League  
-• Unibet: 1 1.91 · X 4.25 · 2 2.60 (sin margen 46%/21%/34%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.60 (+19%) · Paf España 2.60 (+19%)  
-
-## Shinobu vs kanufriev — 01/12 · 20:58
-
-👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana kanufriev** @ **1.61** (Unibet) · prob 67% vs casas 55% · ventaja +8%
-
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +14% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 88.319 partidos)  
-Goles esperados: Shinobu 2.36 · kanufriev 3.20  
-Ganador: Shinobu 16% · empate 16% · kanufriev 67%  
-Total: más de 5.5 goles 48% · menos 52%  
-Hándicap kanufriev: −1.5 38% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 88.352 partidos)  
+Goles esperados: aguuero 3.11 · trisedmice 4.67  
+Ganador: aguuero 18% · empate 13% · trisedmice 68%  
+Total: más de 7.5 goles 52% · menos 48%  
+Hándicap trisedmice: −1.5 50% · −2.5 36%  
 🔎 **Claves**  
-• Forma: Shinobu ❌✅❌❌➖ | kanufriev ❌✅✅✅❌  
-• Partidos: Shinobu 1914 | kanufriev 301  
-• Liga: Copa America  
-• Unibet: 1 3.05 · X 5.30 · 2 1.61 (sin margen 29%/17%/55%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.61 (+8%) · Paf España 1.61 (+8%)  
+• Forma: aguuero ❌❌✅❌❌ | trisedmice ❌✅✅❌✅  
+• Partidos: aguuero 171 | trisedmice 134  
+• Liga: Champions League B 2x6  
+• Unibet: 1 2.90 · X 5.20 · 2 1.66 (sin margen 30%/17%/53%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.66 (+14%) · Paf España 1.66 (+14%)  
+
+## Animal vs chevare — 01/12 · 21:22
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana chevare** @ **2.85** (Unibet) · prob 42% vs casas 31% · ventaja +21%
+
+- ✅ Valor: ventaja +21% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 88.352 partidos)  
+Goles esperados: Animal 3.56 · chevare 3.66  
+Ganador: Animal 40% · empate 17% · chevare 42%  
+Total: más de 7.5 goles 43% · menos 57%  
+Hándicap chevare: −1.5 30% · −2.5 18%  
+🔎 **Claves**  
+• Forma: Animal ➖➖❌❌✅ | chevare ➖➖➖➖❌  
+• Partidos: Animal 1004 | chevare 763  
+• Liga: Premier League  
+• Unibet: 1 1.91 · X 3.65 · 2 2.85 (sin margen 46%/24%/31%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.85 (+21%) · Paf España 2.85 (+21%)  
 

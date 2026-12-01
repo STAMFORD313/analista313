@@ -88350,18 +88350,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2408521,263754,Argentina,Brazil,,
 2408522,263754,Colombia,Argentina,,
 2408523,263754,Ecuador,Uruguay,,
-2408594,263725,Bayern Munchen,Frankfurt,2,2
-2408595,263725,B Dortmund,Leipzig,1,1
-2408596,263725,Leipzig,Bayern Munchen,0,1
-2408597,263725,Frankfurt,Stuttgart,2,2
-2408598,263725,Stuttgart,Leipzig,3,1
-2408599,263725,Bayern Munchen,B Dortmund,1,2
-2408600,263725,B Dortmund,Stuttgart,2,1
-2408601,263725,Leipzig,Frankfurt,1,1
-2408602,263725,Frankfurt,B Dortmund,1,2
-2408603,263725,Stuttgart,Bayern Munchen,2,2
-2408604,263725,Frankfurt,Bayern Munchen,1,2
-2408605,263725,Leipzig,B Dortmund,0,1
+2408594,263725,Bayern Munchen,Frankfurt,2.0,2.0
+2408595,263725,B Dortmund,Leipzig,1.0,1.0
+2408596,263725,Leipzig,Bayern Munchen,0.0,1.0
+2408597,263725,Frankfurt,Stuttgart,2.0,2.0
+2408598,263725,Stuttgart,Leipzig,3.0,1.0
+2408599,263725,Bayern Munchen,B Dortmund,1.0,2.0
+2408600,263725,B Dortmund,Stuttgart,2.0,1.0
+2408601,263725,Leipzig,Frankfurt,1.0,1.0
+2408602,263725,Frankfurt,B Dortmund,1.0,2.0
+2408603,263725,Stuttgart,Bayern Munchen,2.0,2.0
+2408604,263725,Frankfurt,Bayern Munchen,1.0,2.0
+2408605,263725,Leipzig,B Dortmund,0.0,1.0
 2408606,263725,Bayern Munchen,Leipzig,,
 2408607,263725,Stuttgart,Frankfurt,,
 2408608,263725,Leipzig,Stuttgart,,
@@ -88370,14 +88370,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2408611,263725,Frankfurt,Leipzig,,
 2408612,263725,B Dortmund,Frankfurt,,
 2408613,263725,Bayern Munchen,Stuttgart,,
-2409024,263738,Juventus,Bologna,1,0
-2409025,263738,Sassuolo,Napoli,2,1
-2409026,263738,Napoli,Juventus,2,0
-2409027,263738,Bologna,Roma,0,1
-2409028,263738,Roma,Napoli,0,0
-2409029,263738,Juventus,Sassuolo,1,1
-2409030,263738,Sassuolo,Roma,3,1
-2409031,263738,Napoli,Bologna,5,0
+2409024,263738,Juventus,Bologna,1.0,0.0
+2409025,263738,Sassuolo,Napoli,2.0,1.0
+2409026,263738,Napoli,Juventus,2.0,0.0
+2409027,263738,Bologna,Roma,0.0,1.0
+2409028,263738,Roma,Napoli,0.0,0.0
+2409029,263738,Juventus,Sassuolo,1.0,1.0
+2409030,263738,Sassuolo,Roma,3.0,1.0
+2409031,263738,Napoli,Bologna,5.0,0.0
 2409032,263738,Bologna,Sassuolo,,
 2409033,263738,Roma,Juventus,,
 2409034,263738,Bologna,Juventus,,
@@ -88390,16 +88390,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2409041,263738,Bologna,Napoli,,
 2409042,263738,Sassuolo,Bologna,,
 2409043,263738,Juventus,Roma,,
-2409404,263787,Porto,Salzburg,3,1
-2409405,263787,Fenerbahce,Roma,2,1
-2409406,263787,Roma,Porto,2,2
-2410278,263787,Salzburg,Aston Villa,1,1
-2410279,263787,Aston Villa,Roma,1,3
-2409409,263787,Porto,Fenerbahce,2,0
-2410280,263787,Fenerbahce,Aston Villa,0,5
-2409411,263787,Roma,Salzburg,2,1
-2409412,263787,Salzburg,Fenerbahce,2,0
-2410281,263787,Aston Villa,Porto,2,1
+2409404,263787,Porto,Salzburg,3.0,1.0
+2409405,263787,Fenerbahce,Roma,2.0,1.0
+2409406,263787,Roma,Porto,2.0,2.0
+2410278,263787,Salzburg,Aston Villa,1.0,1.0
+2410279,263787,Aston Villa,Roma,1.0,3.0
+2409409,263787,Porto,Fenerbahce,2.0,0.0
+2410280,263787,Fenerbahce,Aston Villa,0.0,5.0
+2409411,263787,Roma,Salzburg,2.0,1.0
+2409412,263787,Salzburg,Fenerbahce,2.0,0.0
+2410281,263787,Aston Villa,Porto,2.0,1.0
 2409414,263787,Salzburg,Porto,,
 2409415,263787,Roma,Fenerbahce,,
 2409416,263787,Porto,Roma,,
@@ -88410,3 +88410,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2409421,263787,Salzburg,Roma,,
 2409422,263787,Fenerbahce,Salzburg,,
 2410285,263787,Porto,Aston Villa,,
+2409264,263748,Liverpool,Man City,0,2
+2409265,263748,Chelsea,Arsenal,2,0
+2409266,263748,Arsenal,Liverpool,2,2
+2409267,263748,Man City,Tottenham,1,1
+2409268,263748,Tottenham,Arsenal,1,2
+2409269,263748,Liverpool,Chelsea,7,0
+2409270,263748,Chelsea,Tottenham,2,3
+2409271,263748,Arsenal,Man City,0,0
+2409272,263748,Man City,Chelsea,1,2
+2409273,263748,Tottenham,Liverpool,3,2
+2409274,263748,Man City,Liverpool,,
+2409275,263748,Arsenal,Chelsea,,
+2409276,263748,Liverpool,Arsenal,,
+2409277,263748,Tottenham,Man City,,
+2409278,263748,Arsenal,Tottenham,,
+2409279,263748,Chelsea,Liverpool,,
+2409280,263748,Tottenham,Chelsea,,
+2409281,263748,Man City,Arsenal,,
+2409282,263748,Chelsea,Man City,,
+2409283,263748,Liverpool,Tottenham,,
