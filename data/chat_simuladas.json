@@ -4412,7 +4412,9 @@
     "away": "Palm City",
     "txt": "Gana Palm City",
     "odds": 2.25,
-    "p": 0.4818
+    "p": 0.4818,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "code": null,
