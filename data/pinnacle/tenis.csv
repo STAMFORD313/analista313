@@ -8376,17 +8376,11 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1641491573,2026-12-02 14:30:00+00:00,ITF Men Punta Cana - R1,Peter Bertran,Tyler Mercier,moneyline,,1.2907,3.66,,,,2026-12-02 14:14:46.866808+00:00
 1641491573,2026-12-02 14:30:00+00:00,ITF Men Punta Cana - R1,Peter Bertran,Tyler Mercier,spread,-1.5,1.6757,2.22,,,,2026-12-02 14:14:46.866808+00:00
 1641491573,2026-12-02 14:30:00+00:00,ITF Men Punta Cana - R1,Peter Bertran,Tyler Mercier,total,2.5,,,,3.31,1.3413,2026-12-02 14:14:46.866808+00:00
-1641438258,2026-12-02 14:30:00+00:00,ITF Men Heraklion - R1,Thando Longwe-Smit,Orel Kimhi,moneyline,,3.7,1.2857,,,,2026-12-02 14:14:46.866808+00:00
-1641438258,2026-12-02 14:30:00+00:00,ITF Men Heraklion - R1,Thando Longwe-Smit,Orel Kimhi,spread,1.5,2.09,1.7576,,,,2026-12-02 14:14:46.866808+00:00
-1641438258,2026-12-02 14:30:00+00:00,ITF Men Heraklion - R1,Thando Longwe-Smit,Orel Kimhi,total,2.5,,,,3.01,1.3984,2026-12-02 14:14:46.866808+00:00
 1641508922,2026-12-02 17:00:00+00:00,ITF Men Lima - R1,Manuel Plunger,Niels Peter Van Noord,moneyline,,1.1351,6.07,,,,2026-12-02 14:14:46.866808+00:00
 1641491572,2026-12-02 14:30:00+00:00,ITF Men Punta Cana - R1,Daniele Augenti,Maximillian Figl,moneyline,,18.79,1.0245,,,,2026-12-02 14:14:46.866808+00:00
 1641438257,2026-12-02 14:30:00+00:00,ITF Men Heraklion - R1,Andrea Bacaloni,Liam Delicata,moneyline,,2.14,1.7246,,,,2026-12-02 14:14:46.866808+00:00
 1641438257,2026-12-02 14:30:00+00:00,ITF Men Heraklion - R1,Andrea Bacaloni,Liam Delicata,spread,1.5,1.5435,2.5,,,,2026-12-02 14:14:46.866808+00:00
 1641438257,2026-12-02 14:30:00+00:00,ITF Men Heraklion - R1,Andrea Bacaloni,Liam Delicata,total,2.5,,,,2.8,1.4464,2026-12-02 14:14:46.866808+00:00
-1641442233,2026-12-02 14:30:00+00:00,ITF Men Heraklion - R1,Panagiotis-Gerasimos Grammatikakis,James Pikkaart,moneyline,,1.9091,1.9091,,,,2026-12-02 14:14:46.866808+00:00
-1641442233,2026-12-02 14:30:00+00:00,ITF Men Heraklion - R1,Panagiotis-Gerasimos Grammatikakis,James Pikkaart,spread,1.5,1.4484,2.8,,,,2026-12-02 14:14:46.866808+00:00
-1641442233,2026-12-02 14:30:00+00:00,ITF Men Heraklion - R1,Panagiotis-Gerasimos Grammatikakis,James Pikkaart,total,2.5,,,,2.8,1.4484,2026-12-02 14:14:46.866808+00:00
 1641507580,2026-12-02 15:00:00+00:00,ITF Men Tallahassee - R1,Jake Fellows,Elias Sumann,moneyline,,1.099,7.48,,,,2026-12-02 14:44:58.734253+00:00
 1641438286,2026-12-02 15:00:00+00:00,ATP Challenger Temuco - R16,Carlos Maria Zarate,Matt Kuhar,moneyline,,1.4762,2.7,,,,2026-12-02 14:44:58.734253+00:00
 1641438286,2026-12-02 15:00:00+00:00,ATP Challenger Temuco - R16,Carlos Maria Zarate,Matt Kuhar,spread,-1.5,2.33,1.6173,,,,2026-12-02 14:44:58.734253+00:00
@@ -8400,121 +8394,22 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1641449411,2026-12-02 15:00:00+00:00,ITF Men Port St. Lucie - R1,Max Sheldon,Charles Bertimon,spread,-1.5,2.33,1.6173,,,,2026-12-02 14:44:58.734253+00:00
 1641449411,2026-12-02 15:00:00+00:00,ITF Men Port St. Lucie - R1,Max Sheldon,Charles Bertimon,total,2.5,,,,2.73,1.4673,2026-12-02 14:44:58.734253+00:00
 1641507526,2026-12-02 14:46:56+00:00,ITF Men Lima - R1,Volodymyr Gurenko,James Connel,moneyline,,9.98,1.0645,,,,2026-12-02 14:44:58.734253+00:00
-1641502035,2026-12-02 18:00:00+00:00,ATP Challenger Bogota - R16,Samuel Heredia,Stefan Horia Haita,moneyline,,1.6757,2.22,,,,2026-12-02 15:15:17.011047+00:00
-1641502035,2026-12-02 18:00:00+00:00,ATP Challenger Bogota - R16,Samuel Heredia,Stefan Horia Haita,spread,-1.5,2.72,1.4717,,,,2026-12-02 15:15:17.011047+00:00
-1641502035,2026-12-02 18:00:00+00:00,ATP Challenger Bogota - R16,Samuel Heredia,Stefan Horia Haita,total,2.5,,,,2.36,1.6061,2026-12-02 15:15:17.011047+00:00
-1641507665,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Santiago Lora,Bastian Malla,moneyline,,7.73,1.0943,,,,2026-12-02 15:15:17.011047+00:00
-1641507666,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Fantino Alberca De Las Casas,Lautaro Correa Beguerie,moneyline,,1.4566,2.77,,,,2026-12-02 15:15:17.011047+00:00
-1641507666,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Fantino Alberca De Las Casas,Lautaro Correa Beguerie,spread,-1.5,1.9174,1.9009,,,,2026-12-02 15:15:17.011047+00:00
-1641507666,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Fantino Alberca De Las Casas,Lautaro Correa Beguerie,total,2.5,,,,3.31,1.3401,2026-12-02 15:15:17.011047+00:00
-1641508856,2026-12-02 16:00:00+00:00,ITF Men Port St. Lucie - R1,Mark Ceban,Garrett Johns,moneyline,,2.89,1.4255,,,,2026-12-02 15:15:17.011047+00:00
-1641508856,2026-12-02 16:00:00+00:00,ITF Men Port St. Lucie - R1,Mark Ceban,Garrett Johns,spread,1.5,1.8333,1.9901,,,,2026-12-02 15:15:17.011047+00:00
-1641508856,2026-12-02 16:00:00+00:00,ITF Men Port St. Lucie - R1,Mark Ceban,Garrett Johns,total,2.5,,,,2.81,1.4464,2026-12-02 15:15:17.011047+00:00
-1641508940,2026-12-02 16:30:00+00:00,ITF Men Lima - R1,Mateo Carballo,Marcel Hornung,moneyline,,1.5848,2.4,,,,2026-12-02 15:15:17.011047+00:00
-1641508940,2026-12-02 16:30:00+00:00,ITF Men Lima - R1,Mateo Carballo,Marcel Hornung,spread,-1.5,2.35,1.6098,,,,2026-12-02 15:15:17.011047+00:00
-1641508940,2026-12-02 16:30:00+00:00,ITF Men Lima - R1,Mateo Carballo,Marcel Hornung,total,2.5,,,,2.77,1.4566,2026-12-02 15:15:17.011047+00:00
-1641502005,2026-12-02 16:00:00+00:00,ITF Men Punta Cana - R1,Aleksander Chayka,Leonardo Angeloni,moneyline,,1.9434,1.8772,,,,2026-12-02 15:15:17.011047+00:00
-1641502005,2026-12-02 16:00:00+00:00,ITF Men Punta Cana - R1,Aleksander Chayka,Leonardo Angeloni,spread,1.5,1.4348,2.85,,,,2026-12-02 15:15:17.011047+00:00
-1641502005,2026-12-02 16:00:00+00:00,ITF Men Punta Cana - R1,Aleksander Chayka,Leonardo Angeloni,total,2.5,,,,2.64,1.4975,2026-12-02 15:15:17.011047+00:00
-1641497549,2026-12-02 17:30:00+00:00,ITF Men Punta Cana - R1,Damian Rossi,Daniel Tazabekov,moneyline,,19.33,1.0234,,,,2026-12-02 15:15:17.011047+00:00
-1641518276,2026-12-02 16:30:00+00:00,ITF Men Punta Cana - R1,Teo Pillani,Alberto Puello,moneyline,,14.89,1.0352,,,,2026-12-02 15:15:17.011047+00:00
-1641502142,2026-12-02 20:00:00+00:00,ATP Challenger Bogota - R16,Nicolas Jarry,Ignacio Monzon,moneyline,,1.0508,10.23,,,,2026-12-02 15:15:17.011047+00:00
-1641502142,2026-12-02 20:00:00+00:00,ATP Challenger Bogota - R16,Nicolas Jarry,Ignacio Monzon,spread,-1.5,1.3195,3.44,,,,2026-12-02 15:15:17.011047+00:00
-1641502142,2026-12-02 20:00:00+00:00,ATP Challenger Bogota - R16,Nicolas Jarry,Ignacio Monzon,total,2.5,,,,3.85,1.2688,2026-12-02 15:15:17.011047+00:00
-1641502101,2026-12-02 19:30:00+00:00,ITF Men Tallahassee - R1,Carel Aubriel Ngounoue,Aniss Rafiq,moneyline,,2.29,1.6098,,,,2026-12-02 15:15:17.011047+00:00
-1641502101,2026-12-02 19:30:00+00:00,ITF Men Tallahassee - R1,Carel Aubriel Ngounoue,Aniss Rafiq,spread,1.5,1.6098,2.3,,,,2026-12-02 15:15:17.011047+00:00
-1641502101,2026-12-02 19:30:00+00:00,ITF Men Tallahassee - R1,Carel Aubriel Ngounoue,Aniss Rafiq,total,2.5,,,,2.68,1.463,2026-12-02 15:15:17.011047+00:00
-1641494427,2026-12-02 17:00:00+00:00,ATP Challenger Temuco - R16,Gonzalo Villanueva,Maxime Janvier,moneyline,,1.7143,2.16,,,,2026-12-02 15:15:17.011047+00:00
-1641494427,2026-12-02 17:00:00+00:00,ATP Challenger Temuco - R16,Gonzalo Villanueva,Maxime Janvier,spread,-1.5,2.72,1.4695,,,,2026-12-02 15:15:17.011047+00:00
-1641494427,2026-12-02 17:00:00+00:00,ATP Challenger Temuco - R16,Gonzalo Villanueva,Maxime Janvier,total,2.5,,,,2.43,1.5747,2026-12-02 15:15:17.011047+00:00
 1641507530,2026-12-02 15:30:00+00:00,ITF Men Lima - R1,Mattia Nannelli,Diego Giraldo,moneyline,,1.1241,6.42,,,,2026-12-02 15:15:17.011047+00:00
 1641507530,2026-12-02 15:30:00+00:00,ITF Men Lima - R1,Mattia Nannelli,Diego Giraldo,spread,-1.5,1.3623,3.19,,,,2026-12-02 15:15:17.011047+00:00
 1641507530,2026-12-02 15:30:00+00:00,ITF Men Lima - R1,Mattia Nannelli,Diego Giraldo,total,2.5,,,,4.23,1.2326,2026-12-02 15:15:17.011047+00:00
-1641462872,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Melios Efstathiou,Miles Jones,moneyline,,2.35,1.6173,,,,2026-12-02 15:15:17.011047+00:00
-1641462872,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Melios Efstathiou,Miles Jones,spread,1.5,1.578,2.44,,,,2026-12-02 15:15:17.011047+00:00
-1641462872,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Melios Efstathiou,Miles Jones,total,2.5,,,,2.59,1.5208,2026-12-02 15:15:17.011047+00:00
 1641502169,2026-12-02 15:30:00+00:00,WTA 125k Quito - R16,Ipek Oz,Polona Hercog,moneyline,,2.32,1.6329,,,,2026-12-02 15:15:17.011047+00:00
 1641502169,2026-12-02 15:30:00+00:00,WTA 125k Quito - R16,Ipek Oz,Polona Hercog,spread,1.5,1.5618,2.49,,,,2026-12-02 15:15:17.011047+00:00
 1641502169,2026-12-02 15:30:00+00:00,WTA 125k Quito - R16,Ipek Oz,Polona Hercog,total,2.5,,,,2.61,1.5155,2026-12-02 15:15:17.011047+00:00
-1641518274,2026-12-02 16:00:00+00:00,ITF Men Tallahassee - R1,Andreas Timini,Tyler Bowers,moneyline,,1.6757,2.22,,,,2026-12-02 15:15:17.011047+00:00
-1641518274,2026-12-02 16:00:00+00:00,ITF Men Tallahassee - R1,Andreas Timini,Tyler Bowers,spread,-1.5,2.52,1.5376,,,,2026-12-02 15:15:17.011047+00:00
-1641518274,2026-12-02 16:00:00+00:00,ITF Men Tallahassee - R1,Andreas Timini,Tyler Bowers,total,2.5,,,,2.72,1.4717,2026-12-02 15:15:17.011047+00:00
 1641508936,2026-12-02 17:16:00+00:00,ITF Men Heraklion - R1,Stylianos Christodoulou,Maxence Bertimon,moneyline,,3.01,1.3968,,,,2026-12-02 15:15:17.011047+00:00
 1641508936,2026-12-02 17:16:00+00:00,ITF Men Heraklion - R1,Stylianos Christodoulou,Maxence Bertimon,spread,1.5,1.8547,1.9615,,,,2026-12-02 15:15:17.011047+00:00
 1641508936,2026-12-02 17:16:00+00:00,ITF Men Heraklion - R1,Stylianos Christodoulou,Maxence Bertimon,total,2.5,,,,2.82,1.4425,2026-12-02 15:15:17.011047+00:00
-1641497548,2026-12-02 16:00:00+00:00,ITF Men Punta Cana - R1,Jack Mcgary,Anders Matta,moneyline,,1.1374,6.0,,,,2026-12-02 15:15:17.011047+00:00
-1641497548,2026-12-02 16:00:00+00:00,ITF Men Punta Cana - R1,Jack Mcgary,Anders Matta,spread,-1.5,1.3534,3.23,,,,2026-12-02 15:15:17.011047+00:00
-1641497548,2026-12-02 16:00:00+00:00,ITF Men Punta Cana - R1,Jack Mcgary,Anders Matta,total,2.5,,,,4.45,1.2146,2026-12-02 15:15:17.011047+00:00
-1641497567,2026-12-02 19:30:00+00:00,ITF Men San Diego - R1,Noah Zamora,Nicolas Baena,moneyline,,1.13,5.89,,,,2026-12-02 15:15:17.011047+00:00
-1641502170,2026-12-02 17:30:00+00:00,WTA 125k Quito - R16,Tatjana Maria,Laura Pigossi,moneyline,,1.2857,3.76,,,,2026-12-02 15:15:17.011047+00:00
-1641502170,2026-12-02 17:30:00+00:00,WTA 125k Quito - R16,Tatjana Maria,Laura Pigossi,spread,-1.5,1.7692,2.1,,,,2026-12-02 15:15:17.011047+00:00
-1641502170,2026-12-02 17:30:00+00:00,WTA 125k Quito - R16,Tatjana Maria,Laura Pigossi,total,2.5,,,,2.89,1.4348,2026-12-02 15:15:17.011047+00:00
-1641507475,2026-12-02 16:00:00+00:00,ITF Men Port St. Lucie - R1,James Weber,Felipe Jose Rivadeneira Gallegos,moneyline,,2.18,1.6944,,,,2026-12-02 15:15:17.011047+00:00
-1641507475,2026-12-02 16:00:00+00:00,ITF Men Port St. Lucie - R1,James Weber,Felipe Jose Rivadeneira Gallegos,spread,1.5,1.565,2.45,,,,2026-12-02 15:15:17.011047+00:00
-1641507475,2026-12-02 16:00:00+00:00,ITF Men Port St. Lucie - R1,James Weber,Felipe Jose Rivadeneira Gallegos,total,2.5,,,,2.72,1.4695,2026-12-02 15:15:17.011047+00:00
 1641429372,2026-12-02 15:16:00+00:00,ITF Men Heraklion - R1,Leonardo Borrelli,Jordan Hasson,moneyline,,2.79,1.4505,,,,2026-12-02 15:15:17.011047+00:00
 1641429372,2026-12-02 15:16:00+00:00,ITF Men Heraklion - R1,Leonardo Borrelli,Jordan Hasson,spread,1.5,1.7353,2.12,,,,2026-12-02 15:15:17.011047+00:00
 1641429372,2026-12-02 15:16:00+00:00,ITF Men Heraklion - R1,Leonardo Borrelli,Jordan Hasson,total,2.5,,,,2.77,1.4545,2026-12-02 15:15:17.011047+00:00
-1641502059,2026-12-02 19:00:00+00:00,ATP Challenger Temuco - R16,Diego Fernandez Flores,Igor Marcondes,moneyline,,6.76,1.1048,,,,2026-12-02 15:15:17.011047+00:00
-1641502059,2026-12-02 19:00:00+00:00,ATP Challenger Temuco - R16,Diego Fernandez Flores,Igor Marcondes,spread,1.5,2.95,1.4115,,,,2026-12-02 15:15:17.011047+00:00
-1641502059,2026-12-02 19:00:00+00:00,ATP Challenger Temuco - R16,Diego Fernandez Flores,Igor Marcondes,total,2.5,,,,3.67,1.289,2026-12-02 15:15:17.011047+00:00
-1641507541,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Julian Cundom,Manuel Mouilleron Salvo,moneyline,,1.2959,3.62,,,,2026-12-02 15:15:17.011047+00:00
-1641507541,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Julian Cundom,Manuel Mouilleron Salvo,spread,-1.5,1.7463,2.11,,,,2026-12-02 15:15:17.011047+00:00
-1641507541,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Julian Cundom,Manuel Mouilleron Salvo,total,2.5,,,,3.07,1.3846,2026-12-02 15:15:17.011047+00:00
 1641429373,2026-12-02 17:12:00+00:00,ITF Men Heraklion - R1,Jack Dermenjyan,Alejandro Garcia,moneyline,,16.12,1.0311,,,,2026-12-02 15:15:17.011047+00:00
-1641504484,2026-12-02 16:00:00+00:00,ATP Challenger Bogota - R16,Alan Magadan,Felipe Meligeni Rodrigues Alves,moneyline,,6.3,1.117,,,,2026-12-02 15:15:17.011047+00:00
-1641504484,2026-12-02 16:00:00+00:00,ATP Challenger Bogota - R16,Alan Magadan,Felipe Meligeni Rodrigues Alves,spread,1.5,2.58,1.5155,,,,2026-12-02 15:15:17.011047+00:00
-1641504484,2026-12-02 16:00:00+00:00,ATP Challenger Bogota - R16,Alan Magadan,Felipe Meligeni Rodrigues Alves,total,2.5,,,,3.06,1.3861,2026-12-02 15:15:17.011047+00:00
-1641502124,2026-12-02 19:30:00+00:00,ITF Men San Diego - R1,Olaf Pieczkowski,Jan Kobierski,moneyline,,1.0982,7.05,,,,2026-12-02 15:15:17.011047+00:00
-1641502124,2026-12-02 19:30:00+00:00,ITF Men San Diego - R1,Olaf Pieczkowski,Jan Kobierski,spread,-1.5,1.3356,3.24,,,,2026-12-02 15:15:17.011047+00:00
-1641502124,2026-12-02 19:30:00+00:00,ITF Men San Diego - R1,Olaf Pieczkowski,Jan Kobierski,total,2.5,,,,4.11,1.2288,2026-12-02 15:15:17.011047+00:00
 1641504461,2026-12-02 15:30:00+00:00,WTA 125k Quito - R16,Zhibek Kulambayeva,Anastasia Zolotareva,moneyline,,1.5988,2.39,,,,2026-12-02 15:15:17.011047+00:00
 1641504461,2026-12-02 15:30:00+00:00,WTA 125k Quito - R16,Zhibek Kulambayeva,Anastasia Zolotareva,spread,-1.5,2.41,1.5917,,,,2026-12-02 15:15:17.011047+00:00
 1641504461,2026-12-02 15:30:00+00:00,WTA 125k Quito - R16,Zhibek Kulambayeva,Anastasia Zolotareva,total,2.5,,,,2.46,1.5714,2026-12-02 15:15:17.011047+00:00
-1641429356,2026-12-02 20:00:00+00:00,WTA 125k Angers - R16,Elena Pridankina,Lisa Pigato,moneyline,,1.5291,2.54,,,,2026-12-02 15:15:17.011047+00:00
-1641429356,2026-12-02 20:00:00+00:00,WTA 125k Angers - R16,Elena Pridankina,Lisa Pigato,spread,-1.5,2.21,1.6803,,,,2026-12-02 15:15:17.011047+00:00
-1641429356,2026-12-02 20:00:00+00:00,WTA 125k Angers - R16,Elena Pridankina,Lisa Pigato,total,2.5,,,,2.63,1.4975,2026-12-02 15:15:17.011047+00:00
-1641504537,2026-12-02 20:00:00+00:00,ITF Men Tallahassee - R1,Erik Schiessl,Marcus Walters,moneyline,,1.565,2.39,,,,2026-12-02 15:15:17.011047+00:00
-1641504537,2026-12-02 20:00:00+00:00,ITF Men Tallahassee - R1,Erik Schiessl,Marcus Walters,spread,-1.5,2.22,1.6494,,,,2026-12-02 15:15:17.011047+00:00
-1641504537,2026-12-02 20:00:00+00:00,ITF Men Tallahassee - R1,Erik Schiessl,Marcus Walters,total,2.5,,,,2.84,1.4202,2026-12-02 15:15:17.011047+00:00
-1641482810,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Lorenzo Angelini,Jiri Cizek,moneyline,,1.3521,3.29,,,,2026-12-02 15:15:17.011047+00:00
-1641482810,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Lorenzo Angelini,Jiri Cizek,spread,-1.5,1.8696,1.9709,,,,2026-12-02 15:15:17.011047+00:00
-1641482810,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Lorenzo Angelini,Jiri Cizek,total,2.5,,,,2.92,1.4255,2026-12-02 15:15:17.011047+00:00
-1641448439,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Dinko Dinev,Lucca Liu,moneyline,,3.6,1.2985,,,,2026-12-02 15:15:17.011047+00:00
-1641448439,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Dinko Dinev,Lucca Liu,spread,1.5,2.14,1.7246,,,,2026-12-02 15:15:17.011047+00:00
-1641448439,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Dinko Dinev,Lucca Liu,total,2.5,,,,3.11,1.3774,2026-12-02 15:15:17.011047+00:00
-1641507667,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Alex Blanchar,Henry Best,moneyline,,3.27,1.3472,,,,2026-12-02 15:15:17.011047+00:00
-1641507667,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Alex Blanchar,Henry Best,spread,1.5,1.9901,1.8333,,,,2026-12-02 15:15:17.011047+00:00
-1641507667,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Alex Blanchar,Henry Best,total,2.5,,,,3.02,1.3953,2026-12-02 15:15:17.011047+00:00
-1641427451,2026-12-02 18:00:00+00:00,WTA 125k Angers - R16,Sarah Iliev,Shuai Zhang,moneyline,,9.91,1.0573,,,,2026-12-02 15:15:17.011047+00:00
-1641427451,2026-12-02 18:00:00+00:00,WTA 125k Angers - R16,Sarah Iliev,Shuai Zhang,spread,1.5,4.03,1.2577,,,,2026-12-02 15:15:17.011047+00:00
-1641427451,2026-12-02 18:00:00+00:00,WTA 125k Angers - R16,Sarah Iliev,Shuai Zhang,total,2.5,,,,4.8,1.1984,2026-12-02 15:15:17.011047+00:00
-1641442293,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Elijah Strode,Benjamin O'connell,moneyline,,1.8403,1.9901,,,,2026-12-02 15:15:17.011047+00:00
-1641442293,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Elijah Strode,Benjamin O'connell,spread,-1.5,2.76,1.4587,,,,2026-12-02 15:15:17.011047+00:00
-1641442293,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Elijah Strode,Benjamin O'connell,total,2.5,,,,2.59,1.5102,2026-12-02 15:15:17.011047+00:00
-1641448438,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Joshua Peck,Micah Braswell,moneyline,,4.54,1.2083,,,,2026-12-02 15:15:17.011047+00:00
-1641448438,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Joshua Peck,Micah Braswell,spread,1.5,2.36,1.6024,,,,2026-12-02 15:15:17.011047+00:00
-1641448438,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Joshua Peck,Micah Braswell,total,2.5,,,,3.19,1.3623,2026-12-02 15:15:17.011047+00:00
-1641507466,2026-12-02 16:30:00+00:00,ITF Men Tallahassee - R1,Jack Anthrop,Youcef Rihane,moneyline,,1.2653,3.88,,,,2026-12-02 15:15:17.011047+00:00
-1641507466,2026-12-02 16:30:00+00:00,ITF Men Tallahassee - R1,Jack Anthrop,Youcef Rihane,spread,-1.5,1.6897,2.2,,,,2026-12-02 15:15:17.011047+00:00
-1641507466,2026-12-02 16:30:00+00:00,ITF Men Tallahassee - R1,Jack Anthrop,Youcef Rihane,total,2.5,,,,3.1,1.3774,2026-12-02 15:15:17.011047+00:00
-1641494372,2026-12-02 17:00:00+00:00,ATP Challenger Temuco - R16,Ryan Dickerson,Paulo Andre Saraiva Dos Santos,moneyline,,2.76,1.4587,,,,2026-12-02 15:15:17.011047+00:00
-1641494372,2026-12-02 17:00:00+00:00,ATP Challenger Temuco - R16,Ryan Dickerson,Paulo Andre Saraiva Dos Santos,spread,1.5,1.6993,2.18,,,,2026-12-02 15:15:17.011047+00:00
-1641494372,2026-12-02 17:00:00+00:00,ATP Challenger Temuco - R16,Ryan Dickerson,Paulo Andre Saraiva Dos Santos,total,2.5,,,,2.55,1.5263,2026-12-02 15:15:17.011047+00:00
-1641507540,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Nicolas Ciancaglini,Agustin Eduardo Cuellar Lorberg,moneyline,,5.39,1.1613,,,,2026-12-02 15:15:17.011047+00:00
-1641507540,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Nicolas Ciancaglini,Agustin Eduardo Cuellar Lorberg,spread,1.5,2.88,1.4274,,,,2026-12-02 15:15:17.011047+00:00
-1641507540,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Nicolas Ciancaglini,Agustin Eduardo Cuellar Lorberg,total,2.5,,,,4.03,1.25,2026-12-02 15:15:17.011047+00:00
-1641491542,2026-12-02 15:16:00+00:00,ITF Men Madrid - R1,Borys Zgola,Alejandro Manzanera Pertusa,moneyline,,5.5,1.1565,,,,2026-12-02 15:15:17.011047+00:00
-1641491542,2026-12-02 15:16:00+00:00,ITF Men Madrid - R1,Borys Zgola,Alejandro Manzanera Pertusa,spread,1.5,2.53,1.5348,,,,2026-12-02 15:15:17.011047+00:00
-1641491542,2026-12-02 15:16:00+00:00,ITF Men Madrid - R1,Borys Zgola,Alejandro Manzanera Pertusa,total,2.5,,,,3.27,1.3472,2026-12-02 15:15:17.011047+00:00
-1641482875,2026-12-02 16:00:00+00:00,ATP Challenger Bogota - R16,Murkel Dellien,Stefan Kozlov,moneyline,,3.41,1.3257,,,,2026-12-02 15:15:17.011047+00:00
-1641482875,2026-12-02 16:00:00+00:00,ATP Challenger Bogota - R16,Murkel Dellien,Stefan Kozlov,spread,1.5,1.8475,1.9709,,,,2026-12-02 15:15:17.011047+00:00
-1641482875,2026-12-02 16:00:00+00:00,ATP Challenger Bogota - R16,Murkel Dellien,Stefan Kozlov,total,2.5,,,,2.52,1.5348,2026-12-02 15:15:17.011047+00:00
-1641518271,2026-12-02 16:12:00+00:00,ITF Men Heraklion - R1,Amaury Raynel,Thomas Linley,moneyline,,1.0292,16.79,,,,2026-12-02 15:15:17.011047+00:00
-1641508855,2026-12-02 16:00:00+00:00,ITF Men Port St. Lucie - R1,Raphael Perot,Noah Schlagenhauf,moneyline,,1.1704,5.19,,,,2026-12-02 15:15:17.011047+00:00
-1641508855,2026-12-02 16:00:00+00:00,ITF Men Port St. Lucie - R1,Raphael Perot,Noah Schlagenhauf,spread,-1.5,1.5181,2.57,,,,2026-12-02 15:15:17.011047+00:00
-1641508855,2026-12-02 16:00:00+00:00,ITF Men Port St. Lucie - R1,Raphael Perot,Noah Schlagenhauf,total,2.5,,,,3.39,1.3268,2026-12-02 15:15:17.011047+00:00
-1641508942,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Blake Anderson,Hugo Hashimoto,moneyline,,9.42,1.0702,,,,2026-12-02 15:15:17.011047+00:00
 1641438255,2026-12-02 17:14:00+00:00,ITF Men Heraklion - R1,Sebastian Gima,Felipe Virgili Berini,moneyline,,1.0861,8.22,,,,2026-12-02 15:15:17.011047+00:00
 1641504516,2026-12-02 18:12:00+00:00,ITF Men Heraklion - R1,Patrick Foley,Kacper Knitter,moneyline,,4.03,1.25,,,,2026-12-02 15:15:17.011047+00:00
 1641504516,2026-12-02 18:12:00+00:00,ITF Men Heraklion - R1,Patrick Foley,Kacper Knitter,spread,1.5,2.18,1.6993,,,,2026-12-02 15:15:17.011047+00:00
@@ -8522,56 +8417,161 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1641507469,2026-12-02 16:14:00+00:00,ITF Men Heraklion - R1,Matteo Sabbatini,Theofanis Kontopoulos,moneyline,,2.11,1.7463,,,,2026-12-02 15:15:17.011047+00:00
 1641507469,2026-12-02 16:14:00+00:00,ITF Men Heraklion - R1,Matteo Sabbatini,Theofanis Kontopoulos,spread,1.5,1.5587,2.47,,,,2026-12-02 15:15:17.011047+00:00
 1641507469,2026-12-02 16:14:00+00:00,ITF Men Heraklion - R1,Matteo Sabbatini,Theofanis Kontopoulos,total,2.5,,,,2.94,1.4132,2026-12-02 15:15:17.011047+00:00
-1641471128,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Dimitris Azoidis,Jacopo Bilardo,moneyline,,1.9615,1.8772,,,,2026-12-02 15:15:17.011047+00:00
-1641471128,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Dimitris Azoidis,Jacopo Bilardo,spread,1.5,1.4425,2.86,,,,2026-12-02 15:15:17.011047+00:00
-1641471128,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Dimitris Azoidis,Jacopo Bilardo,total,2.5,,,,2.62,1.5128,2026-12-02 15:15:17.011047+00:00
-1641502125,2026-12-02 19:30:00+00:00,ITF Men San Diego - R1,Ronit Karki,Jacob Brumm,moneyline,,1.8772,1.9091,,,,2026-12-02 15:15:17.011047+00:00
-1641502125,2026-12-02 19:30:00+00:00,ITF Men San Diego - R1,Ronit Karki,Jacob Brumm,spread,1.5,1.4274,2.81,,,,2026-12-02 15:15:17.011047+00:00
-1641502125,2026-12-02 19:30:00+00:00,ITF Men San Diego - R1,Ronit Karki,Jacob Brumm,total,2.5,,,,2.58,1.495,2026-12-02 15:15:17.011047+00:00
-1641502100,2026-12-02 18:00:00+00:00,ITF Men Tallahassee - R1,Roberto Ferrer Guimaraes,Luis Felipe Miguel,moneyline,,5.62,1.1513,,,,2026-12-02 15:15:17.011047+00:00
-1641502100,2026-12-02 18:00:00+00:00,ITF Men Tallahassee - R1,Roberto Ferrer Guimaraes,Luis Felipe Miguel,spread,1.5,3.23,1.3546,,,,2026-12-02 15:15:17.011047+00:00
-1641502100,2026-12-02 18:00:00+00:00,ITF Men Tallahassee - R1,Roberto Ferrer Guimaraes,Luis Felipe Miguel,total,2.5,,,,4.69,1.1988,2026-12-02 15:15:17.011047+00:00
-1641502006,2026-12-02 17:30:00+00:00,ITF Men Punta Cana - R1,Joaquin Bianchi,Adam Lynch,moneyline,,11.23,1.0541,,,,2026-12-02 15:15:17.011047+00:00
-1641518268,2026-12-02 18:30:00+00:00,WTA 125k Quito - Doubles,Zhibek Kulambayeva / Valeriya Strakhova,Mell Reasco Gonzalez / Camila Romero,moneyline,,1.1852,4.34,,,,2026-12-02 15:15:17.011047+00:00
-1641508854,2026-12-02 16:00:00+00:00,ITF Men Port St. Lucie - R1,Bruno Kuzuhara,Ryan Cozad,moneyline,,1.1167,6.7,,,,2026-12-02 15:15:17.011047+00:00
-1641508854,2026-12-02 16:00:00+00:00,ITF Men Port St. Lucie - R1,Bruno Kuzuhara,Ryan Cozad,spread,-1.5,1.4219,2.9,,,,2026-12-02 15:15:17.011047+00:00
-1641508854,2026-12-02 16:00:00+00:00,ITF Men Port St. Lucie - R1,Bruno Kuzuhara,Ryan Cozad,total,2.5,,,,3.6,1.2976,2026-12-02 15:15:17.011047+00:00
-1641471129,2026-12-02 17:30:00+00:00,ATP Challenger Hersonissos - R1,Leo Raquillet,Yshai Oliel,moneyline,,1.4587,2.8,,,,2026-12-02 15:15:17.011047+00:00
-1641471129,2026-12-02 17:30:00+00:00,ATP Challenger Hersonissos - R1,Leo Raquillet,Yshai Oliel,spread,-1.5,2.06,1.8,,,,2026-12-02 15:15:17.011047+00:00
-1641471129,2026-12-02 17:30:00+00:00,ATP Challenger Hersonissos - R1,Leo Raquillet,Yshai Oliel,total,2.5,,,,2.8,1.4566,2026-12-02 15:15:17.011047+00:00
-1641497564,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Imanol Lopez Morillo,Alejo Sanchez Quilez,moneyline,,5.28,1.1661,,,,2026-12-02 15:15:17.011047+00:00
-1641497564,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Imanol Lopez Morillo,Alejo Sanchez Quilez,spread,1.5,2.57,1.5291,,,,2026-12-02 15:15:17.011047+00:00
-1641497564,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Imanol Lopez Morillo,Alejo Sanchez Quilez,total,2.5,,,,3.37,1.339,2026-12-02 15:15:17.011047+00:00
-1641507531,2026-12-02 18:30:00+00:00,ITF Men Lima - R1,Luis Jose Nakamine,Dakotah Bobo,moneyline,,2.32,1.625,,,,2026-12-02 15:15:17.011047+00:00
-1641507531,2026-12-02 18:30:00+00:00,ITF Men Lima - R1,Luis Jose Nakamine,Dakotah Bobo,spread,1.5,1.6289,2.31,,,,2026-12-02 15:15:17.011047+00:00
-1641507531,2026-12-02 18:30:00+00:00,ITF Men Lima - R1,Luis Jose Nakamine,Dakotah Bobo,total,2.5,,,,2.74,1.4651,2026-12-02 15:15:17.011047+00:00
-1641462851,2026-12-02 16:00:00+00:00,WTA 125k Angers - R16,Sonay Kartal,Greet Minnen,moneyline,,1.3759,3.16,,,,2026-12-02 15:15:17.011047+00:00
-1641462851,2026-12-02 16:00:00+00:00,WTA 125k Angers - R16,Sonay Kartal,Greet Minnen,spread,-1.5,1.9615,1.8772,,,,2026-12-02 15:15:17.011047+00:00
-1641462851,2026-12-02 16:00:00+00:00,WTA 125k Angers - R16,Sonay Kartal,Greet Minnen,total,2.5,,,,2.87,1.4405,2026-12-02 15:15:17.011047+00:00
 1641502037,2026-12-02 15:30:00+00:00,ITF Men Barueri - R1,Vladyslav Orlov,Laelson Rodrigues,moneyline,,1.0453,12.62,,,,2026-12-02 15:15:17.011047+00:00
-1641507556,2026-12-02 19:30:00+00:00,ITF Men San Diego - R1,Theo Papamalamis,William Kleege,moneyline,,1.0075,32.04,,,,2026-12-02 15:15:17.011047+00:00
-1641497566,2026-12-02 19:30:00+00:00,ITF Men San Diego - R1,Aleksi Lofman,Maxwell Exsted,moneyline,,3.95,1.2433,,,,2026-12-02 15:15:17.011047+00:00
-1641497566,2026-12-02 19:30:00+00:00,ITF Men San Diego - R1,Aleksi Lofman,Maxwell Exsted,spread,1.5,2.18,1.6711,,,,2026-12-02 15:15:17.011047+00:00
-1641497566,2026-12-02 19:30:00+00:00,ITF Men San Diego - R1,Aleksi Lofman,Maxwell Exsted,total,2.5,,,,3.04,1.3745,2026-12-02 15:15:17.011047+00:00
-1641482809,2026-12-02 16:30:00+00:00,ATP Challenger Hersonissos - R1,Benjamin Pietri,Luca Castagnola,moneyline,,1.3663,3.21,,,,2026-12-02 15:15:17.011047+00:00
-1641482809,2026-12-02 16:30:00+00:00,ATP Challenger Hersonissos - R1,Benjamin Pietri,Luca Castagnola,spread,-1.5,1.9709,1.8696,,,,2026-12-02 15:15:17.011047+00:00
-1641482809,2026-12-02 16:30:00+00:00,ATP Challenger Hersonissos - R1,Benjamin Pietri,Luca Castagnola,total,2.5,,,,2.76,1.4695,2026-12-02 15:15:17.011047+00:00
-1641448437,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Vincent Marysko,Gianluca Brunkow,moneyline,,1.9524,1.8696,,,,2026-12-02 15:15:17.011047+00:00
-1641448437,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Vincent Marysko,Gianluca Brunkow,spread,1.5,1.4149,2.93,,,,2026-12-02 15:15:17.011047+00:00
-1641448437,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Vincent Marysko,Gianluca Brunkow,total,2.5,,,,2.56,1.5236,2026-12-02 15:15:17.011047+00:00
-1641507463,2026-12-02 20:30:00+00:00,ITF Men Tallahassee - R1,Joao Vitor Goncalves Ceolin,Ilija Palavestra,moneyline,,2.36,1.578,,,,2026-12-02 15:15:17.011047+00:00
-1641507463,2026-12-02 20:30:00+00:00,ITF Men Tallahassee - R1,Joao Vitor Goncalves Ceolin,Ilija Palavestra,spread,1.5,1.6098,2.3,,,,2026-12-02 15:15:17.011047+00:00
-1641507463,2026-12-02 20:30:00+00:00,ITF Men Tallahassee - R1,Joao Vitor Goncalves Ceolin,Ilija Palavestra,total,2.5,,,,2.63,1.4785,2026-12-02 15:15:17.011047+00:00
-1641491501,2026-12-02 17:30:00+00:00,WTA 125k Quito - R16,Julia Riera,Carolina Alves,moneyline,,1.1866,5.0,,,,2026-12-02 15:15:17.011047+00:00
-1641491501,2026-12-02 17:30:00+00:00,WTA 125k Quito - R16,Julia Riera,Carolina Alves,spread,-1.5,1.5747,2.45,,,,2026-12-02 15:15:17.011047+00:00
-1641491501,2026-12-02 17:30:00+00:00,WTA 125k Quito - R16,Julia Riera,Carolina Alves,total,2.5,,,,3.22,1.3636,2026-12-02 15:15:17.011047+00:00
-1641507550,2026-12-02 18:30:00+00:00,WTA 125k Quito - Doubles,Tenika McGiffin / Alexandra Osborne,Laura Pigossi / Darja Semenistaja,moneyline,,3.09,1.3322,,,,2026-12-02 15:15:17.011047+00:00
-1641504538,2026-12-02 18:00:00+00:00,ITF Men Tallahassee - R1,Maximus Dussault,Danial Rakhmatullayev,moneyline,,1.2288,4.27,,,,2026-12-02 15:15:17.011047+00:00
-1641504538,2026-12-02 18:00:00+00:00,ITF Men Tallahassee - R1,Maximus Dussault,Danial Rakhmatullayev,spread,-1.5,1.5405,2.51,,,,2026-12-02 15:15:17.011047+00:00
-1641504538,2026-12-02 18:00:00+00:00,ITF Men Tallahassee - R1,Maximus Dussault,Danial Rakhmatullayev,total,2.5,,,,3.55,1.3058,2026-12-02 15:15:17.011047+00:00
 1641429371,2026-12-02 19:12:00+00:00,ITF Men Heraklion - R1,Massimo Pizzigoni,Michalis Sakellaridis,moneyline,,1.1805,4.78,,,,2026-12-02 15:15:17.011047+00:00
 1641429371,2026-12-02 19:12:00+00:00,ITF Men Heraklion - R1,Massimo Pizzigoni,Michalis Sakellaridis,spread,-1.5,1.4525,2.72,,,,2026-12-02 15:15:17.011047+00:00
 1641429371,2026-12-02 19:12:00+00:00,ITF Men Heraklion - R1,Massimo Pizzigoni,Michalis Sakellaridis,total,2.5,,,,3.79,1.2604,2026-12-02 15:15:17.011047+00:00
-1641507464,2026-12-02 18:00:00+00:00,ITF Men Tallahassee - R1,William Manning,Matisse Farzam,moneyline,,1.2817,3.74,,,,2026-12-02 15:15:17.011047+00:00
-1641507464,2026-12-02 18:00:00+00:00,ITF Men Tallahassee - R1,William Manning,Matisse Farzam,spread,-1.5,1.7407,2.12,,,,2026-12-02 15:15:17.011047+00:00
-1641507464,2026-12-02 18:00:00+00:00,ITF Men Tallahassee - R1,William Manning,Matisse Farzam,total,2.5,,,,3.02,1.3953,2026-12-02 15:15:17.011047+00:00
+1641502005,2026-12-02 16:00:00+00:00,ITF Men Punta Cana - R1,Aleksander Chayka,Leonardo Angeloni,moneyline,,1.9434,1.8772,,,,2026-12-02 15:45:56.147600+00:00
+1641502005,2026-12-02 16:00:00+00:00,ITF Men Punta Cana - R1,Aleksander Chayka,Leonardo Angeloni,spread,1.5,1.4348,2.85,,,,2026-12-02 15:45:56.147600+00:00
+1641502005,2026-12-02 16:00:00+00:00,ITF Men Punta Cana - R1,Aleksander Chayka,Leonardo Angeloni,total,2.5,,,,2.64,1.4975,2026-12-02 15:45:56.147600+00:00
+1641427451,2026-12-02 18:00:00+00:00,WTA 125k Angers - R16,Sarah Iliev,Shuai Zhang,moneyline,,9.91,1.0573,,,,2026-12-02 15:45:56.147600+00:00
+1641427451,2026-12-02 18:00:00+00:00,WTA 125k Angers - R16,Sarah Iliev,Shuai Zhang,spread,1.5,4.03,1.2577,,,,2026-12-02 15:45:56.147600+00:00
+1641427451,2026-12-02 18:00:00+00:00,WTA 125k Angers - R16,Sarah Iliev,Shuai Zhang,total,2.5,,,,4.8,1.1984,2026-12-02 15:45:56.147600+00:00
+1641507466,2026-12-02 16:30:00+00:00,ITF Men Tallahassee - R1,Jack Anthrop,Youcef Rihane,moneyline,,1.2778,3.77,,,,2026-12-02 15:45:56.147600+00:00
+1641507466,2026-12-02 16:30:00+00:00,ITF Men Tallahassee - R1,Jack Anthrop,Youcef Rihane,spread,-1.5,1.7143,2.15,,,,2026-12-02 15:45:56.147600+00:00
+1641507466,2026-12-02 16:30:00+00:00,ITF Men Tallahassee - R1,Jack Anthrop,Youcef Rihane,total,2.5,,,,3.06,1.3876,2026-12-02 15:45:56.147600+00:00
+1641448439,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Dinko Dinev,Lucca Liu,moneyline,,3.6,1.2985,,,,2026-12-02 15:45:56.147600+00:00
+1641448439,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Dinko Dinev,Lucca Liu,spread,1.5,2.14,1.7246,,,,2026-12-02 15:45:56.147600+00:00
+1641448439,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Dinko Dinev,Lucca Liu,total,2.5,,,,3.11,1.3774,2026-12-02 15:45:56.147600+00:00
+1641502125,2026-12-02 19:30:00+00:00,ITF Men San Diego - R1,Ronit Karki,Jacob Brumm,moneyline,,2.02,1.813,,,,2026-12-02 15:45:56.147600+00:00
+1641502125,2026-12-02 19:30:00+00:00,ITF Men San Diego - R1,Ronit Karki,Jacob Brumm,spread,1.5,1.4808,2.69,,,,2026-12-02 15:45:56.147600+00:00
+1641502125,2026-12-02 19:30:00+00:00,ITF Men San Diego - R1,Ronit Karki,Jacob Brumm,total,2.5,,,,2.62,1.5025,2026-12-02 15:45:56.147600+00:00
+1641502170,2026-12-02 17:30:00+00:00,WTA 125k Quito - R16,Tatjana Maria,Laura Pigossi,moneyline,,1.2857,3.76,,,,2026-12-02 15:45:56.147600+00:00
+1641502170,2026-12-02 17:30:00+00:00,WTA 125k Quito - R16,Tatjana Maria,Laura Pigossi,spread,-1.5,1.7692,2.1,,,,2026-12-02 15:45:56.147600+00:00
+1641502170,2026-12-02 17:30:00+00:00,WTA 125k Quito - R16,Tatjana Maria,Laura Pigossi,total,2.5,,,,2.89,1.4348,2026-12-02 15:45:56.147600+00:00
+1641508855,2026-12-02 16:08:00+00:00,ITF Men Port St. Lucie - R1,Raphael Perot,Noah Schlagenhauf,moneyline,,1.1704,5.19,,,,2026-12-02 15:45:56.147600+00:00
+1641508855,2026-12-02 16:08:00+00:00,ITF Men Port St. Lucie - R1,Raphael Perot,Noah Schlagenhauf,spread,-1.5,1.5181,2.57,,,,2026-12-02 15:45:56.147600+00:00
+1641508855,2026-12-02 16:08:00+00:00,ITF Men Port St. Lucie - R1,Raphael Perot,Noah Schlagenhauf,total,2.5,,,,3.39,1.3268,2026-12-02 15:45:56.147600+00:00
+1641507665,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Santiago Lora,Bastian Malla,moneyline,,7.73,1.0943,,,,2026-12-02 15:45:56.147600+00:00
+1641518274,2026-12-02 16:00:00+00:00,ITF Men Tallahassee - R1,Andreas Timini,Tyler Bowers,moneyline,,1.6757,2.22,,,,2026-12-02 15:45:56.147600+00:00
+1641518274,2026-12-02 16:00:00+00:00,ITF Men Tallahassee - R1,Andreas Timini,Tyler Bowers,spread,-1.5,2.52,1.5376,,,,2026-12-02 15:45:56.147600+00:00
+1641518274,2026-12-02 16:00:00+00:00,ITF Men Tallahassee - R1,Andreas Timini,Tyler Bowers,total,2.5,,,,2.72,1.4717,2026-12-02 15:45:56.147600+00:00
+1641502101,2026-12-02 19:30:00+00:00,ITF Men Tallahassee - R1,Carel Aubriel Ngounoue,Aniss Rafiq,moneyline,,2.32,1.625,,,,2026-12-02 15:45:56.147600+00:00
+1641502101,2026-12-02 19:30:00+00:00,ITF Men Tallahassee - R1,Carel Aubriel Ngounoue,Aniss Rafiq,spread,1.5,1.6211,2.32,,,,2026-12-02 15:45:56.147600+00:00
+1641502101,2026-12-02 19:30:00+00:00,ITF Men Tallahassee - R1,Carel Aubriel Ngounoue,Aniss Rafiq,total,2.5,,,,2.71,1.4739,2026-12-02 15:45:56.147600+00:00
+1641508942,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Blake Anderson,Hugo Hashimoto,moneyline,,9.42,1.0702,,,,2026-12-02 15:45:56.147600+00:00
+1641507464,2026-12-02 18:00:00+00:00,ITF Men Tallahassee - R1,William Manning,Matisse Farzam,moneyline,,1.2817,3.74,,,,2026-12-02 15:45:56.147600+00:00
+1641507464,2026-12-02 18:00:00+00:00,ITF Men Tallahassee - R1,William Manning,Matisse Farzam,spread,-1.5,1.7407,2.12,,,,2026-12-02 15:45:56.147600+00:00
+1641507464,2026-12-02 18:00:00+00:00,ITF Men Tallahassee - R1,William Manning,Matisse Farzam,total,2.5,,,,3.02,1.3953,2026-12-02 15:45:56.147600+00:00
+1641462872,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Melios Efstathiou,Miles Jones,moneyline,,2.35,1.6173,,,,2026-12-02 15:45:56.147600+00:00
+1641462872,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Melios Efstathiou,Miles Jones,spread,1.5,1.578,2.44,,,,2026-12-02 15:45:56.147600+00:00
+1641462872,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Melios Efstathiou,Miles Jones,total,2.5,,,,2.59,1.5208,2026-12-02 15:45:56.147600+00:00
+1641497549,2026-12-02 17:30:00+00:00,ITF Men Punta Cana - R1,Damian Rossi,Daniel Tazabekov,moneyline,,19.33,1.0234,,,,2026-12-02 15:45:56.147600+00:00
+1641504537,2026-12-02 20:00:00+00:00,ITF Men Tallahassee - R1,Erik Schiessl,Marcus Walters,moneyline,,1.565,2.39,,,,2026-12-02 15:45:56.147600+00:00
+1641504537,2026-12-02 20:00:00+00:00,ITF Men Tallahassee - R1,Erik Schiessl,Marcus Walters,spread,-1.5,2.22,1.6494,,,,2026-12-02 15:45:56.147600+00:00
+1641504537,2026-12-02 20:00:00+00:00,ITF Men Tallahassee - R1,Erik Schiessl,Marcus Walters,total,2.5,,,,2.84,1.4202,2026-12-02 15:45:56.147600+00:00
+1641508856,2026-12-02 16:00:00+00:00,ITF Men Port St. Lucie - R1,Mark Ceban,Garrett Johns,moneyline,,2.89,1.4255,,,,2026-12-02 15:45:56.147600+00:00
+1641508856,2026-12-02 16:00:00+00:00,ITF Men Port St. Lucie - R1,Mark Ceban,Garrett Johns,spread,1.5,1.8333,1.9901,,,,2026-12-02 15:45:56.147600+00:00
+1641508856,2026-12-02 16:00:00+00:00,ITF Men Port St. Lucie - R1,Mark Ceban,Garrett Johns,total,2.5,,,,2.81,1.4464,2026-12-02 15:45:56.147600+00:00
+1641502035,2026-12-02 18:00:00+00:00,ATP Challenger Bogota - R16,Samuel Heredia,Stefan Horia Haita,moneyline,,1.6849,2.23,,,,2026-12-02 15:45:56.147600+00:00
+1641502035,2026-12-02 18:00:00+00:00,ATP Challenger Bogota - R16,Samuel Heredia,Stefan Horia Haita,spread,-1.5,2.74,1.4762,,,,2026-12-02 15:45:56.147600+00:00
+1641502035,2026-12-02 18:00:00+00:00,ATP Challenger Bogota - R16,Samuel Heredia,Stefan Horia Haita,total,2.5,,,,2.37,1.6098,2026-12-02 15:45:56.147600+00:00
+1641502124,2026-12-02 19:30:00+00:00,ITF Men San Diego - R1,Olaf Pieczkowski,Jan Kobierski,moneyline,,1.1029,7.29,,,,2026-12-02 15:45:56.147600+00:00
+1641502124,2026-12-02 19:30:00+00:00,ITF Men San Diego - R1,Olaf Pieczkowski,Jan Kobierski,spread,-1.5,1.3448,3.29,,,,2026-12-02 15:45:56.147600+00:00
+1641502124,2026-12-02 19:30:00+00:00,ITF Men San Diego - R1,Olaf Pieczkowski,Jan Kobierski,total,2.5,,,,4.19,1.2358,2026-12-02 15:45:56.147600+00:00
+1641508854,2026-12-02 16:00:00+00:00,ITF Men Port St. Lucie - R1,Bruno Kuzuhara,Ryan Cozad,moneyline,,1.1167,6.7,,,,2026-12-02 15:45:56.147600+00:00
+1641508854,2026-12-02 16:00:00+00:00,ITF Men Port St. Lucie - R1,Bruno Kuzuhara,Ryan Cozad,spread,-1.5,1.4219,2.9,,,,2026-12-02 15:45:56.147600+00:00
+1641508854,2026-12-02 16:00:00+00:00,ITF Men Port St. Lucie - R1,Bruno Kuzuhara,Ryan Cozad,total,2.5,,,,3.6,1.2976,2026-12-02 15:45:56.147600+00:00
+1641491501,2026-12-02 17:30:00+00:00,WTA 125k Quito - R16,Julia Riera,Carolina Alves,moneyline,,1.1866,5.0,,,,2026-12-02 15:45:56.147600+00:00
+1641491501,2026-12-02 17:30:00+00:00,WTA 125k Quito - R16,Julia Riera,Carolina Alves,spread,-1.5,1.5747,2.45,,,,2026-12-02 15:45:56.147600+00:00
+1641491501,2026-12-02 17:30:00+00:00,WTA 125k Quito - R16,Julia Riera,Carolina Alves,total,2.5,,,,3.22,1.3636,2026-12-02 15:45:56.147600+00:00
+1641482875,2026-12-02 16:00:00+00:00,ATP Challenger Bogota - R16,Murkel Dellien,Stefan Kozlov,moneyline,,3.43,1.33,,,,2026-12-02 15:45:56.147600+00:00
+1641482875,2026-12-02 16:00:00+00:00,ATP Challenger Bogota - R16,Murkel Dellien,Stefan Kozlov,spread,1.5,1.8547,1.9804,,,,2026-12-02 15:45:56.147600+00:00
+1641482875,2026-12-02 16:00:00+00:00,ATP Challenger Bogota - R16,Murkel Dellien,Stefan Kozlov,total,2.5,,,,2.54,1.5405,2026-12-02 15:45:56.147600+00:00
+1641504538,2026-12-02 18:00:00+00:00,ITF Men Tallahassee - R1,Maximus Dussault,Danial Rakhmatullayev,moneyline,,1.2288,4.27,,,,2026-12-02 15:45:56.147600+00:00
+1641504538,2026-12-02 18:00:00+00:00,ITF Men Tallahassee - R1,Maximus Dussault,Danial Rakhmatullayev,spread,-1.5,1.5405,2.51,,,,2026-12-02 15:45:56.147600+00:00
+1641504538,2026-12-02 18:00:00+00:00,ITF Men Tallahassee - R1,Maximus Dussault,Danial Rakhmatullayev,total,2.5,,,,3.55,1.3058,2026-12-02 15:45:56.147600+00:00
+1641504484,2026-12-02 16:00:00+00:00,ATP Challenger Bogota - R16,Alan Magadan,Felipe Meligeni Rodrigues Alves,moneyline,,6.41,1.119,,,,2026-12-02 15:45:56.147600+00:00
+1641504484,2026-12-02 16:00:00+00:00,ATP Challenger Bogota - R16,Alan Magadan,Felipe Meligeni Rodrigues Alves,spread,1.5,2.6,1.5181,,,,2026-12-02 15:45:56.147600+00:00
+1641504484,2026-12-02 16:00:00+00:00,ATP Challenger Bogota - R16,Alan Magadan,Felipe Meligeni Rodrigues Alves,total,2.5,,,,3.09,1.3891,2026-12-02 15:45:56.147600+00:00
+1641507475,2026-12-02 16:11:00+00:00,ITF Men Port St. Lucie - R1,James Weber,Felipe Jose Rivadeneira Gallegos,moneyline,,2.18,1.6944,,,,2026-12-02 15:45:56.147600+00:00
+1641507475,2026-12-02 16:11:00+00:00,ITF Men Port St. Lucie - R1,James Weber,Felipe Jose Rivadeneira Gallegos,spread,1.5,1.565,2.45,,,,2026-12-02 15:45:56.147600+00:00
+1641507475,2026-12-02 16:11:00+00:00,ITF Men Port St. Lucie - R1,James Weber,Felipe Jose Rivadeneira Gallegos,total,2.5,,,,2.72,1.4695,2026-12-02 15:45:56.147600+00:00
+1641507666,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Fantino Alberca De Las Casas,Lautaro Correa Beguerie,moneyline,,1.4566,2.77,,,,2026-12-02 15:45:56.147600+00:00
+1641507666,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Fantino Alberca De Las Casas,Lautaro Correa Beguerie,spread,-1.5,1.9174,1.9009,,,,2026-12-02 15:45:56.147600+00:00
+1641507666,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Fantino Alberca De Las Casas,Lautaro Correa Beguerie,total,2.5,,,,3.31,1.3401,2026-12-02 15:45:56.147600+00:00
+1641491542,2026-12-02 16:34:00+00:00,ITF Men Madrid - R1,Borys Zgola,Alejandro Manzanera Pertusa,moneyline,,5.5,1.1565,,,,2026-12-02 15:45:56.147600+00:00
+1641491542,2026-12-02 16:34:00+00:00,ITF Men Madrid - R1,Borys Zgola,Alejandro Manzanera Pertusa,spread,1.5,2.53,1.5348,,,,2026-12-02 15:45:56.147600+00:00
+1641491542,2026-12-02 16:34:00+00:00,ITF Men Madrid - R1,Borys Zgola,Alejandro Manzanera Pertusa,total,2.5,,,,3.27,1.3472,2026-12-02 15:45:56.147600+00:00
+1641502006,2026-12-02 17:30:00+00:00,ITF Men Punta Cana - R1,Joaquin Bianchi,Adam Lynch,moneyline,,11.23,1.0541,,,,2026-12-02 15:45:56.147600+00:00
+1641429356,2026-12-02 20:00:00+00:00,WTA 125k Angers - R16,Elena Pridankina,Lisa Pigato,moneyline,,1.5291,2.54,,,,2026-12-02 15:45:56.147600+00:00
+1641429356,2026-12-02 20:00:00+00:00,WTA 125k Angers - R16,Elena Pridankina,Lisa Pigato,spread,-1.5,2.21,1.6803,,,,2026-12-02 15:45:56.147600+00:00
+1641429356,2026-12-02 20:00:00+00:00,WTA 125k Angers - R16,Elena Pridankina,Lisa Pigato,total,2.5,,,,2.63,1.4975,2026-12-02 15:45:56.147600+00:00
+1641482809,2026-12-02 16:30:00+00:00,ATP Challenger Hersonissos - R1,Benjamin Pietri,Luca Castagnola,moneyline,,1.3663,3.21,,,,2026-12-02 15:45:56.147600+00:00
+1641482809,2026-12-02 16:30:00+00:00,ATP Challenger Hersonissos - R1,Benjamin Pietri,Luca Castagnola,spread,-1.5,1.9709,1.8696,,,,2026-12-02 15:45:56.147600+00:00
+1641482809,2026-12-02 16:30:00+00:00,ATP Challenger Hersonissos - R1,Benjamin Pietri,Luca Castagnola,total,2.5,,,,2.76,1.4695,2026-12-02 15:45:56.147600+00:00
+1641438258,2026-12-02 16:30:00+00:00,ITF Men Heraklion - R1,Thando Longwe-Smit,Orel Kimhi,moneyline,,3.7,1.2857,,,,2026-12-02 15:45:56.147600+00:00
+1641438258,2026-12-02 16:30:00+00:00,ITF Men Heraklion - R1,Thando Longwe-Smit,Orel Kimhi,spread,1.5,2.09,1.7576,,,,2026-12-02 15:45:56.147600+00:00
+1641438258,2026-12-02 16:30:00+00:00,ITF Men Heraklion - R1,Thando Longwe-Smit,Orel Kimhi,total,2.5,,,,3.01,1.3984,2026-12-02 15:45:56.147600+00:00
+1641508940,2026-12-02 16:30:00+00:00,ITF Men Lima - R1,Mateo Carballo,Marcel Hornung,moneyline,,1.5848,2.4,,,,2026-12-02 15:45:56.147600+00:00
+1641508940,2026-12-02 16:30:00+00:00,ITF Men Lima - R1,Mateo Carballo,Marcel Hornung,spread,-1.5,2.35,1.6098,,,,2026-12-02 15:45:56.147600+00:00
+1641508940,2026-12-02 16:30:00+00:00,ITF Men Lima - R1,Mateo Carballo,Marcel Hornung,total,2.5,,,,2.77,1.4566,2026-12-02 15:45:56.147600+00:00
+1641482810,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Lorenzo Angelini,Jiri Cizek,moneyline,,1.3521,3.29,,,,2026-12-02 15:45:56.147600+00:00
+1641482810,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Lorenzo Angelini,Jiri Cizek,spread,-1.5,1.8696,1.9709,,,,2026-12-02 15:45:56.147600+00:00
+1641482810,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Lorenzo Angelini,Jiri Cizek,total,2.5,,,,2.92,1.4255,2026-12-02 15:45:56.147600+00:00
+1641507541,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Julian Cundom,Manuel Mouilleron Salvo,moneyline,,1.2959,3.62,,,,2026-12-02 15:45:56.147600+00:00
+1641507541,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Julian Cundom,Manuel Mouilleron Salvo,spread,-1.5,1.7463,2.11,,,,2026-12-02 15:45:56.147600+00:00
+1641507541,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Julian Cundom,Manuel Mouilleron Salvo,total,2.5,,,,3.07,1.3846,2026-12-02 15:45:56.147600+00:00
+1641507463,2026-12-02 20:30:00+00:00,ITF Men Tallahassee - R1,Joao Vitor Goncalves Ceolin,Ilija Palavestra,moneyline,,2.36,1.578,,,,2026-12-02 15:45:56.147600+00:00
+1641507463,2026-12-02 20:30:00+00:00,ITF Men Tallahassee - R1,Joao Vitor Goncalves Ceolin,Ilija Palavestra,spread,1.5,1.6098,2.3,,,,2026-12-02 15:45:56.147600+00:00
+1641507463,2026-12-02 20:30:00+00:00,ITF Men Tallahassee - R1,Joao Vitor Goncalves Ceolin,Ilija Palavestra,total,2.5,,,,2.63,1.4785,2026-12-02 15:45:56.147600+00:00
+1641497566,2026-12-02 19:30:00+00:00,ITF Men San Diego - R1,Aleksi Lofman,Maxwell Exsted,moneyline,,4.03,1.2506,,,,2026-12-02 15:45:56.147600+00:00
+1641497566,2026-12-02 19:30:00+00:00,ITF Men San Diego - R1,Aleksi Lofman,Maxwell Exsted,spread,1.5,2.2,1.6849,,,,2026-12-02 15:45:56.147600+00:00
+1641497566,2026-12-02 19:30:00+00:00,ITF Men San Diego - R1,Aleksi Lofman,Maxwell Exsted,total,2.5,,,,3.08,1.3831,2026-12-02 15:45:56.147600+00:00
+1641442233,2026-12-02 16:30:00+00:00,ITF Men Heraklion - R1,Panagiotis-Gerasimos Grammatikakis,James Pikkaart,moneyline,,1.9091,1.9091,,,,2026-12-02 15:45:56.147600+00:00
+1641442233,2026-12-02 16:30:00+00:00,ITF Men Heraklion - R1,Panagiotis-Gerasimos Grammatikakis,James Pikkaart,spread,1.5,1.4484,2.8,,,,2026-12-02 15:45:56.147600+00:00
+1641442233,2026-12-02 16:30:00+00:00,ITF Men Heraklion - R1,Panagiotis-Gerasimos Grammatikakis,James Pikkaart,total,2.5,,,,2.8,1.4484,2026-12-02 15:45:56.147600+00:00
+1641448438,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Joshua Peck,Micah Braswell,moneyline,,4.54,1.2083,,,,2026-12-02 15:45:56.147600+00:00
+1641448438,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Joshua Peck,Micah Braswell,spread,1.5,2.36,1.6024,,,,2026-12-02 15:45:56.147600+00:00
+1641448438,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Joshua Peck,Micah Braswell,total,2.5,,,,3.19,1.3623,2026-12-02 15:45:56.147600+00:00
+1641471128,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Dimitris Azoidis,Jacopo Bilardo,moneyline,,1.9615,1.8772,,,,2026-12-02 15:45:56.147600+00:00
+1641471128,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Dimitris Azoidis,Jacopo Bilardo,spread,1.5,1.4425,2.86,,,,2026-12-02 15:45:56.147600+00:00
+1641471128,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Dimitris Azoidis,Jacopo Bilardo,total,2.5,,,,2.62,1.5128,2026-12-02 15:45:56.147600+00:00
+1641494372,2026-12-02 17:00:00+00:00,ATP Challenger Temuco - R16,Ryan Dickerson,Paulo Andre Saraiva Dos Santos,moneyline,,2.77,1.4651,,,,2026-12-02 15:45:56.147600+00:00
+1641494372,2026-12-02 17:00:00+00:00,ATP Challenger Temuco - R16,Ryan Dickerson,Paulo Andre Saraiva Dos Santos,spread,1.5,1.7042,2.19,,,,2026-12-02 15:45:56.147600+00:00
+1641494372,2026-12-02 17:00:00+00:00,ATP Challenger Temuco - R16,Ryan Dickerson,Paulo Andre Saraiva Dos Santos,total,2.5,,,,2.56,1.5319,2026-12-02 15:45:56.147600+00:00
+1641507667,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Alex Blanchar,Henry Best,moneyline,,3.27,1.3472,,,,2026-12-02 15:45:56.147600+00:00
+1641507667,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Alex Blanchar,Henry Best,spread,1.5,1.9901,1.8333,,,,2026-12-02 15:45:56.147600+00:00
+1641507667,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Alex Blanchar,Henry Best,total,2.5,,,,3.02,1.3953,2026-12-02 15:45:56.147600+00:00
+1641507550,2026-12-02 18:30:00+00:00,WTA 125k Quito - Doubles,Tenika McGiffin / Alexandra Osborne,Laura Pigossi / Darja Semenistaja,moneyline,,3.09,1.3322,,,,2026-12-02 15:45:56.147600+00:00
+1641518271,2026-12-02 17:30:00+00:00,ITF Men Heraklion - R1,Amaury Raynel,Thomas Linley,moneyline,,1.0292,16.79,,,,2026-12-02 15:45:56.147600+00:00
+1641462851,2026-12-02 16:00:00+00:00,WTA 125k Angers - R16,Sonay Kartal,Greet Minnen,moneyline,,1.3759,3.16,,,,2026-12-02 15:45:56.147600+00:00
+1641462851,2026-12-02 16:00:00+00:00,WTA 125k Angers - R16,Sonay Kartal,Greet Minnen,spread,-1.5,1.9615,1.8772,,,,2026-12-02 15:45:56.147600+00:00
+1641462851,2026-12-02 16:00:00+00:00,WTA 125k Angers - R16,Sonay Kartal,Greet Minnen,total,2.5,,,,2.87,1.4405,2026-12-02 15:45:56.147600+00:00
+1641518268,2026-12-02 18:30:00+00:00,WTA 125k Quito - Doubles,Zhibek Kulambayeva / Valeriya Strakhova,Mell Reasco Gonzalez / Camila Romero,moneyline,,1.1852,4.34,,,,2026-12-02 15:45:56.147600+00:00
+1641471129,2026-12-02 17:30:00+00:00,ATP Challenger Hersonissos - R1,Leo Raquillet,Yshai Oliel,moneyline,,1.4587,2.8,,,,2026-12-02 15:45:56.147600+00:00
+1641471129,2026-12-02 17:30:00+00:00,ATP Challenger Hersonissos - R1,Leo Raquillet,Yshai Oliel,spread,-1.5,2.06,1.8,,,,2026-12-02 15:45:56.147600+00:00
+1641471129,2026-12-02 17:30:00+00:00,ATP Challenger Hersonissos - R1,Leo Raquillet,Yshai Oliel,total,2.5,,,,2.8,1.4566,2026-12-02 15:45:56.147600+00:00
+1641448437,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Vincent Marysko,Gianluca Brunkow,moneyline,,1.9524,1.8696,,,,2026-12-02 15:45:56.147600+00:00
+1641448437,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Vincent Marysko,Gianluca Brunkow,spread,1.5,1.4149,2.93,,,,2026-12-02 15:45:56.147600+00:00
+1641448437,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Vincent Marysko,Gianluca Brunkow,total,2.5,,,,2.56,1.5236,2026-12-02 15:45:56.147600+00:00
+1641502059,2026-12-02 19:00:00+00:00,ATP Challenger Temuco - R16,Diego Fernandez Flores,Igor Marcondes,moneyline,,6.87,1.1072,,,,2026-12-02 15:45:56.147600+00:00
+1641502059,2026-12-02 19:00:00+00:00,ATP Challenger Temuco - R16,Diego Fernandez Flores,Igor Marcondes,spread,1.5,2.97,1.4149,,,,2026-12-02 15:45:56.147600+00:00
+1641502059,2026-12-02 19:00:00+00:00,ATP Challenger Temuco - R16,Diego Fernandez Flores,Igor Marcondes,total,2.5,,,,3.7,1.2933,2026-12-02 15:45:56.147600+00:00
+1641497564,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Imanol Lopez Morillo,Alejo Sanchez Quilez,moneyline,,5.28,1.1661,,,,2026-12-02 15:45:56.147600+00:00
+1641497564,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Imanol Lopez Morillo,Alejo Sanchez Quilez,spread,1.5,2.57,1.5291,,,,2026-12-02 15:45:56.147600+00:00
+1641497564,2026-12-02 18:30:00+00:00,ATP Challenger Hersonissos - R1,Imanol Lopez Morillo,Alejo Sanchez Quilez,total,2.5,,,,3.37,1.339,2026-12-02 15:45:56.147600+00:00
+1641507540,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Nicolas Ciancaglini,Agustin Eduardo Cuellar Lorberg,moneyline,,5.39,1.1613,,,,2026-12-02 15:45:56.147600+00:00
+1641507540,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Nicolas Ciancaglini,Agustin Eduardo Cuellar Lorberg,spread,1.5,2.88,1.4274,,,,2026-12-02 15:45:56.147600+00:00
+1641507540,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Nicolas Ciancaglini,Agustin Eduardo Cuellar Lorberg,total,2.5,,,,4.03,1.25,2026-12-02 15:45:56.147600+00:00
+1641502100,2026-12-02 18:00:00+00:00,ITF Men Tallahassee - R1,Roberto Ferrer Guimaraes,Luis Felipe Miguel,moneyline,,5.62,1.1513,,,,2026-12-02 15:45:56.147600+00:00
+1641502100,2026-12-02 18:00:00+00:00,ITF Men Tallahassee - R1,Roberto Ferrer Guimaraes,Luis Felipe Miguel,spread,1.5,3.23,1.3546,,,,2026-12-02 15:45:56.147600+00:00
+1641502100,2026-12-02 18:00:00+00:00,ITF Men Tallahassee - R1,Roberto Ferrer Guimaraes,Luis Felipe Miguel,total,2.5,,,,4.69,1.1988,2026-12-02 15:45:56.147600+00:00
+1641497548,2026-12-02 16:00:00+00:00,ITF Men Punta Cana - R1,Jack Mcgary,Anders Matta,moneyline,,1.1374,6.0,,,,2026-12-02 15:45:56.147600+00:00
+1641497548,2026-12-02 16:00:00+00:00,ITF Men Punta Cana - R1,Jack Mcgary,Anders Matta,spread,-1.5,1.3534,3.23,,,,2026-12-02 15:45:56.147600+00:00
+1641497548,2026-12-02 16:00:00+00:00,ITF Men Punta Cana - R1,Jack Mcgary,Anders Matta,total,2.5,,,,4.45,1.2146,2026-12-02 15:45:56.147600+00:00
+1641518276,2026-12-02 16:30:00+00:00,ITF Men Punta Cana - R1,Teo Pillani,Alberto Puello,moneyline,,14.89,1.0352,,,,2026-12-02 15:45:56.147600+00:00
+1641442293,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Elijah Strode,Benjamin O'connell,moneyline,,1.8403,1.9901,,,,2026-12-02 15:45:56.147600+00:00
+1641442293,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Elijah Strode,Benjamin O'connell,spread,-1.5,2.76,1.4587,,,,2026-12-02 15:45:56.147600+00:00
+1641442293,2026-12-02 18:30:00+00:00,ITF Men San Diego - R1,Elijah Strode,Benjamin O'connell,total,2.5,,,,2.59,1.5102,2026-12-02 15:45:56.147600+00:00
+1641494427,2026-12-02 17:00:00+00:00,ATP Challenger Temuco - R16,Gonzalo Villanueva,Maxime Janvier,moneyline,,1.7407,2.13,,,,2026-12-02 15:45:56.147600+00:00
+1641494427,2026-12-02 17:00:00+00:00,ATP Challenger Temuco - R16,Gonzalo Villanueva,Maxime Janvier,spread,-1.5,2.79,1.4608,,,,2026-12-02 15:45:56.147600+00:00
+1641494427,2026-12-02 17:00:00+00:00,ATP Challenger Temuco - R16,Gonzalo Villanueva,Maxime Janvier,total,2.5,,,,2.43,1.5848,2026-12-02 15:45:56.147600+00:00
+1641507531,2026-12-02 18:30:00+00:00,ITF Men Lima - R1,Luis Jose Nakamine,Dakotah Bobo,moneyline,,2.32,1.625,,,,2026-12-02 15:45:56.147600+00:00
+1641507531,2026-12-02 18:30:00+00:00,ITF Men Lima - R1,Luis Jose Nakamine,Dakotah Bobo,spread,1.5,1.6289,2.31,,,,2026-12-02 15:45:56.147600+00:00
+1641507531,2026-12-02 18:30:00+00:00,ITF Men Lima - R1,Luis Jose Nakamine,Dakotah Bobo,total,2.5,,,,2.74,1.4651,2026-12-02 15:45:56.147600+00:00
+1641497567,2026-12-02 19:30:00+00:00,ITF Men San Diego - R1,Noah Zamora,Nicolas Baena,moneyline,,1.1353,6.06,,,,2026-12-02 15:45:56.147600+00:00
+1641507556,2026-12-02 19:30:00+00:00,ITF Men San Diego - R1,Theo Papamalamis,William Kleege,moneyline,,1.0085,35.7,,,,2026-12-02 15:45:56.147600+00:00
+1641502142,2026-12-02 20:00:00+00:00,ATP Challenger Bogota - R16,Nicolas Jarry,Ignacio Monzon,moneyline,,1.0523,10.06,,,,2026-12-02 15:45:56.147600+00:00
+1641502142,2026-12-02 20:00:00+00:00,ATP Challenger Bogota - R16,Nicolas Jarry,Ignacio Monzon,spread,-1.5,1.33,3.38,,,,2026-12-02 15:45:56.147600+00:00
+1641502142,2026-12-02 20:00:00+00:00,ATP Challenger Bogota - R16,Nicolas Jarry,Ignacio Monzon,total,2.5,,,,3.77,1.277,2026-12-02 15:45:56.147600+00:00
