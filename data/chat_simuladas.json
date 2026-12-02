@@ -4458,7 +4458,9 @@
     "away": "Spakenburg",
     "txt": "Gana Spakenburg",
     "odds": 2.43,
-    "p": 0.4292
+    "p": 0.4292,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "code": "D1",
@@ -4475,9 +4477,9 @@
   "odds": 5.47,
   "p": 0.19798017665157813,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "ganada",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261128024641966601",
