@@ -1,80 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 02/12/2026 20:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/12/2026 21:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## hit vs Maki — 02/12 · 20:58
+## hit vs Animal — 02/12 · 21:22
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana hit** @ **3.00** (Unibet) · prob 46% vs casas 29% · ventaja +36%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana hit** @ **3.60** (Unibet) · prob 36% vs casas 24% · ventaja +30%
 
-- ❌ Valor: ventaja +36% (mín. 17% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +30% (mín. 16% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 89.491 partidos)  
-Goles esperados: hit 3.42 · Maki 3.21  
-Ganador: hit 45% · empate 18% · Maki 37%  
-Total: más de 6.5 goles 49% · menos 51%  
-Hándicap hit: −1.5 30% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 89.547 partidos)  
+Goles esperados: hit 2.90 · Animal 2.97  
+Ganador: hit 36% · empate 19% · Animal 45%  
+Total: más de 5.5 goles 53% · menos 47%  
+Hándicap Animal: −1.5 27% · −2.5 15%  
 🔎 **Claves**  
-• Forma: hit ✅➖✅❌✅ | Maki ❌❌❌➖❌  
-• Partidos: hit 926 | Maki 995  
+• Forma: hit ✅✅❌❌➖ | Animal ❌✅❌✅❌  
+• Partidos: hit 930 | Animal 1028  
 • Liga: Premier League  
-• Unibet: 1 3.00 · X 4.25 · 2 1.74 (sin margen 29%/21%/50%) · ventaja +36%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.00 (+36%) · Paf España 3.00 (+36%)  
+• Unibet: 1 3.60 · X 2.88 · 2 1.91 (sin margen 24%/30%/46%) · ventaja +30%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.60 (+30%) · Paf España 3.60 (+30%)  
 
-## pikalicaaa vs Dicca — 02/12 · 21:07
+## Bosko vs Buu — 02/12 · 21:38
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Dicca** @ **2.16** (Unibet) · prob 53% vs casas 40% · ventaja +15%
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Buu** @ **1.98** (Unibet) · prob 65% vs casas 44% · ventaja +28%
 
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 89.547 partidos)  
+Goles esperados: Bosko 3.67 · Buu 5.31  
+Ganador: Bosko 22% · empate 13% · Buu 65%  
+Total: más de 8.5 goles 54% · menos 46%  
+Hándicap Buu: −1.5 51% · −2.5 38%  
+🔎 **Claves**  
+• Forma: Bosko ❌❌❌✅❌ | Buu ✅✅✅✅❌  
+• Partidos: Bosko 837 | Buu 989  
+• Liga: Champions League B 2x6  
+• Unibet: 1 2.20 · X 5.30 · 2 1.98 (sin margen 40%/16%/44%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.98 (+29%) · Paf España 1.98 (+29%)  
+
+## hit vs chevare — 02/12 · 21:46
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana chevare** @ **4.50** (Unibet) · prob 45% vs casas 20% · ventaja +101%
+
+- ❌ Valor: ventaja +101% (mín. 33% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 89.522 partidos)  
-Goles esperados: pikalicaaa 2.81 · Dicca 3.45  
-Ganador: pikalicaaa 29% · empate 18% · Dicca 53%  
-Total: más de 6.5 goles 44% · menos 56%  
-Hándicap Dicca: −1.5 36% · −2.5 22%  
+📊 **Escenarios** (Poisson por jugador, 89.547 partidos)  
+Goles esperados: hit 2.53 · chevare 2.67  
+Ganador: hit 35% · empate 21% · chevare 45%  
+Total: más de 5.5 goles 42% · menos 58%  
+Hándicap chevare: −1.5 27% · −2.5 14%  
 🔎 **Claves**  
-• Forma: pikalicaaa ➖❌❌❌✅ | Dicca ➖✅✅✅➖  
-• Partidos: pikalicaaa 946 | Dicca 1076  
-• Liga: Serie A  
-• Unibet: 1 2.30 · X 3.95 · 2 2.16 (sin margen 38%/22%/40%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.16 (+15%) · Paf España 2.16 (+15%)  
-
-## lzrn vs chevare — 02/12 · 21:10
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana chevare** @ **2.14** (Unibet) · prob 60% vs casas 41% · ventaja +29%
-
-- ✅ Valor: ventaja +29% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 89.522 partidos)  
-Goles esperados: lzrn 2.81 · chevare 3.64  
-Ganador: lzrn 23% · empate 17% · chevare 60%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap chevare: −1.5 39% · −2.5 25%  
-🔎 **Claves**  
-• Forma: lzrn ❌✅❌❌✅ | chevare ➖✅✅✅✅  
-• Partidos: lzrn 1002 | chevare 785  
+• Forma: hit ✅✅❌❌➖ | chevare ✅✅✅✅✅  
+• Partidos: hit 930 | chevare 787  
 • Liga: Premier League  
-• Unibet: 1 2.40 · X 3.75 · 2 2.14 (sin margen 36%/23%/41%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.14 (+29%) · Paf España 2.14 (+29%)  
-
-## Animal vs Maki — 02/12 · 21:10
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Animal** @ **2.12** (Unibet) · prob 53% vs casas 41% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 89.522 partidos)  
-Goles esperados: Animal 4.81 · Maki 4.41  
-Ganador: Animal 53% · empate 15% · Maki 33%  
-Total: más de 9.5 goles 44% · menos 56%  
-Hándicap Animal: −1.5 35% · −2.5 24%  
-🔎 **Claves**  
-• Forma: Animal ➖❌❌✅❌ | Maki ➖❌❌✅❌  
-• Partidos: Animal 1026 | Maki 998  
-• Liga: Premier League  
-• Unibet: 1 2.12 · X 4.90 · 2 2.14 (sin margen 41%/18%/41%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.12 (+12%) · Paf España 2.12 (+12%)  
+• Unibet: 1 1.70 · X 3.05 · 2 4.50 (sin margen 52%/29%/20%) · ventaja +101%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.50 (+102%) · Paf España 4.50 (+102%)  
 
