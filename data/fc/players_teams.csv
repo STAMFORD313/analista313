@@ -88872,16 +88872,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2410703,263865,Chelsea,Liverpool,,
 2410704,263865,Tottenham,Chelsea,,
 2410705,263865,Man City,Arsenal,,
-2410446,263866,England,Argentina,1,0
-2410447,263866,Spain,France,1,1
-2410448,263866,France,England,1,1
-2410449,263866,Argentina,Brazil,1,0
-2410450,263866,Brazil,France,2,5
-2410451,263866,England,Spain,1,3
-2410452,263866,Spain,Brazil,2,0
-2410453,263866,France,Argentina,3,0
-2410454,263866,Argentina,Spain,2,3
-2410455,263866,Brazil,England,3,0
+2410446,263866,England,Argentina,1.0,0.0
+2410447,263866,Spain,France,1.0,1.0
+2410448,263866,France,England,1.0,1.0
+2410449,263866,Argentina,Brazil,1.0,0.0
+2410450,263866,Brazil,France,2.0,5.0
+2410451,263866,England,Spain,1.0,3.0
+2410452,263866,Spain,Brazil,2.0,0.0
+2410453,263866,France,Argentina,3.0,0.0
+2410454,263866,Argentina,Spain,2.0,3.0
+2410455,263866,Brazil,England,3.0,0.0
 2410456,263866,Argentina,England,,
 2410457,263866,France,Spain,,
 2410458,263866,England,France,,
@@ -88892,14 +88892,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2410463,263866,Argentina,France,,
 2410464,263866,Spain,Argentina,,
 2410465,263866,England,Brazil,,
-2410526,263876,Salzburg,Roma,2,0
-2410527,263876,Porto,Aston Villa,1,0
-2410528,263876,Aston Villa,Salzburg,2,1
-2410529,263876,Roma,Fenerbahce,2,0
-2410530,263876,Fenerbahce,Aston Villa,2,0
-2410531,263876,Salzburg,Porto,1,2
-2410532,263876,Porto,Fenerbahce,1,0
-2410533,263876,Aston Villa,Roma,1,0
+2410526,263876,Salzburg,Roma,2.0,0.0
+2410527,263876,Porto,Aston Villa,1.0,0.0
+2410528,263876,Aston Villa,Salzburg,2.0,1.0
+2410529,263876,Roma,Fenerbahce,2.0,0.0
+2410530,263876,Fenerbahce,Aston Villa,2.0,0.0
+2410531,263876,Salzburg,Porto,1.0,2.0
+2410532,263876,Porto,Fenerbahce,1.0,0.0
+2410533,263876,Aston Villa,Roma,1.0,0.0
 2410534,263876,Roma,Porto,,
 2410535,263876,Fenerbahce,Salzburg,,
 2410536,263876,Roma,Salzburg,,
@@ -88912,16 +88912,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2410543,263876,Roma,Aston Villa,,
 2410544,263876,Porto,Roma,,
 2410545,263876,Salzburg,Fenerbahce,,
-2410122,263901,Inter Miami CF,Atlanta United,2,0
-2410123,263901,LA Galaxy,Los Angeles FC,0,1
-2410124,263901,Los Angeles FC,Inter Miami CF,1,3
-2410125,263901,Atlanta United,Seattle Sounders FC,0,2
-2410126,263901,Seattle Sounders FC,Los Angeles FC,4,2
-2410127,263901,Inter Miami CF,LA Galaxy,0,1
-2410128,263901,LA Galaxy,Seattle Sounders FC,0,1
-2410129,263901,Los Angeles FC,Atlanta United,2,3
-2410130,263901,Atlanta United,LA Galaxy,2,0
-2410131,263901,Seattle Sounders FC,Inter Miami CF,0,1
+2410122,263901,Inter Miami CF,Atlanta United,2.0,0.0
+2410123,263901,LA Galaxy,Los Angeles FC,0.0,1.0
+2410124,263901,Los Angeles FC,Inter Miami CF,1.0,3.0
+2410125,263901,Atlanta United,Seattle Sounders FC,0.0,2.0
+2410126,263901,Seattle Sounders FC,Los Angeles FC,4.0,2.0
+2410127,263901,Inter Miami CF,LA Galaxy,0.0,1.0
+2410128,263901,LA Galaxy,Seattle Sounders FC,0.0,1.0
+2410129,263901,Los Angeles FC,Atlanta United,2.0,3.0
+2410130,263901,Atlanta United,LA Galaxy,2.0,0.0
+2410131,263901,Seattle Sounders FC,Inter Miami CF,0.0,1.0
 2410132,263901,Atlanta United,Inter Miami CF,,
 2410133,263901,Los Angeles FC,LA Galaxy,,
 2410134,263901,Inter Miami CF,Los Angeles FC,,

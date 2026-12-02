@@ -35235,3 +35235,9 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 194364,134540,baks-esports-vs-spectre-esports-01-12-2026,2026-12-01T18:00:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,2924,25932,BAKS,Spectre Esports,1,de_ancient,25932,13.0,6.0
 195209,134985,nice-try-cs2-vs-donstu-esports-01-12-2026,2026-12-01T18:00:00.000+00:00,b,3,5631,CCT Europe 2026 Series 16,25265,18843,NT,DONSTU,2,de_ancient,18843,13.0,11.0
 195210,134985,nice-try-cs2-vs-donstu-esports-01-12-2026,2026-12-01T18:00:00.000+00:00,b,3,5631,CCT Europe 2026 Series 16,25265,18843,NT,DONSTU,1,de_anubis,18843,13.0,10.0
+194111,134437,betboom-team-vs-nemiga-02-12-2026,2026-12-02T04:00:00.000+00:00,s,3,4226,PGL Major Singapore 2026,7498,655,BetBoom,Nemiga,3,de_dust2,655,13.0,8.0
+194112,134437,betboom-team-vs-nemiga-02-12-2026,2026-12-02T04:00:00.000+00:00,s,3,4226,PGL Major Singapore 2026,7498,655,BetBoom,Nemiga,2,de_nuke,655,13.0,5.0
+194113,134437,betboom-team-vs-nemiga-02-12-2026,2026-12-02T04:00:00.000+00:00,s,3,4226,PGL Major Singapore 2026,7498,655,BetBoom,Nemiga,1,de_inferno,7498,13.0,6.0
+194114,134438,falcons-esports-vs-100-thieves-02-12-2026,2026-12-02T04:00:00.000+00:00,s,3,4226,PGL Major Singapore 2026,2713,464,Falcons,100 Thieves,3,de_nuke,2713,13.0,6.0
+194115,134438,falcons-esports-vs-100-thieves-02-12-2026,2026-12-02T04:00:00.000+00:00,s,3,4226,PGL Major Singapore 2026,2713,464,Falcons,100 Thieves,2,de_mirage,464,13.0,11.0
+194116,134438,falcons-esports-vs-100-thieves-02-12-2026,2026-12-02T04:00:00.000+00:00,s,3,4226,PGL Major Singapore 2026,2713,464,Falcons,100 Thieves,1,de_cache,2713,13.0,4.0
