@@ -1,25 +1,44 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 02/12/2026 06:45 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/12/2026 07:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## v1nn vs cl1vlind — 02/12 · 06:57
+## A1ose vs RuBIX — 02/12 · 07:21
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana v1nn** @ **1.98** (Unibet) · prob 55% vs casas 44% · ventaja +8%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana RuBIX** @ **2.38** (Unibet) · prob 45% vs casas 37% · ventaja +7%
 
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 88.772 partidos)  
-Goles esperados: v1nn 3.73 · cl1vlind 3.08  
-Ganador: v1nn 55% · empate 17% · cl1vlind 28%  
-Total: más de 6.5 goles 52% · menos 48%  
-Hándicap v1nn: −1.5 37% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 88.800 partidos)  
+Goles esperados: A1ose 2.84 · RuBIX 3.21  
+Ganador: A1ose 36% · empate 19% · RuBIX 45%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap RuBIX: −1.5 32% · −2.5 19%  
 🔎 **Claves**  
-• Forma: v1nn ✅✅❌✅❌ | cl1vlind ✅✅✅✅❌  
-• Partidos: v1nn 1051 | cl1vlind 1056  
+• Forma: A1ose ❌❌❌✅✅ | RuBIX ✅❌✅✅❌  
+• Partidos: A1ose 1399 | RuBIX 609  
 • Liga: World Cup A  
-• Unibet: 1 1.98 · X 3.25 · 2 2.95 (sin margen 44%/27%/29%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.98 (+8%) · Paf España 1.98 (+8%)  
+• Unibet: 1 2.07 · X 4.10 · 2 2.38 (sin margen 42%/21%/37%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.38 (+7%) · Paf España 2.38 (+7%)  
+
+## why vs zoyir — 02/12 · 07:30
+
+👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana why** @ **4.50** (Unibet) · prob 25% vs casas 19% · ventaja +14%
+
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 88.800 partidos)  
+Goles esperados: why 3.07 · zoyir 4.20  
+Ganador: why 25% · empate 16% · zoyir 59%  
+Total: más de 7.5 goles 44% · menos 56%  
+Hándicap zoyir: −1.5 44% · −2.5 30%  
+🔎 **Claves**  
+• Forma: why ✅✅✅❌➖ | zoyir ✅✅❌✅➖  
+• Partidos: why 877 | zoyir 837  
+• Liga: Premier League 2x6  
+• Unibet: 1 4.50 · X 5.10 · 2 1.36 (sin margen 19%/17%/64%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.50 (+14%) · Paf España 4.50 (+14%)  
 
 ## Radahn vs Legion — 02/12 · 07:40
 
