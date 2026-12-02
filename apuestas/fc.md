@@ -1,61 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 02/12/2026 17:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/12/2026 18:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Han vs dani — 02/12 · 18:08
+## Buu vs Lufy — 02/12 · 18:26
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana dani** @ **3.00** (Unibet) · prob 53% vs casas 29% · ventaja +58%
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Buu** @ **1.83** (Unibet) · prob 64% vs casas 48% · ventaja +18%
 
-- ❌ Valor: ventaja +58% (mín. 23% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 89.364 partidos)  
-Goles esperados: Han 2.88 · dani 3.57  
-Ganador: Han 30% · empate 18% · dani 53%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap dani: −1.5 37% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 89.390 partidos)  
+Goles esperados: Buu 5.95 · Lufy 4.45  
+Ganador: Buu 64% · empate 12% · Lufy 23%  
+Total: más de 10.5 goles 47% · menos 53%  
+Hándicap Buu: −1.5 50% · −2.5 37%  
 🔎 **Claves**  
-• Forma: Han ❌✅✅❌❌ | dani ➖❌✅❌✅  
-• Partidos: Han 262 | dani 129  
-• Liga: World Cup B  
-• Unibet: 1 1.68 · X 4.70 · 2 3.00 (sin margen 52%/19%/29%) · ventaja +58%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.00 (+58%) · Paf España 3.00 (+58%)  
+• Forma: Buu ✅✅✅✅❌ | Lufy ❌❌✅❌❌  
+• Partidos: Buu 982 | Lufy 1046  
+• Liga: Champions League B 2x6  
+• Unibet: 1 1.83 · X 7.00 · 2 2.23 (sin margen 48%/13%/39%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.83 (+18%) · Paf España 1.83 (+18%)  
 
-## malverz vs vivienne — 02/12 · 18:08
+## lzrn vs Animal — 02/12 · 18:26
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana vivienne** @ **2.45** (Unibet) · prob 52% vs casas 36% · ventaja +27%
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Animal** @ **1.92** (Unibet) · prob 58% vs casas 45% · ventaja +12%
 
-- ✅ Valor: ventaja +27% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 89.364 partidos)  
-Goles esperados: malverz 3.11 · vivienne 3.68  
-Ganador: malverz 31% · empate 17% · vivienne 52%  
-Total: más de 6.5 goles 52% · menos 48%  
-Hándicap vivienne: −1.5 36% · −2.5 22%  
+📊 **Escenarios** (Poisson por jugador, 89.390 partidos)  
+Goles esperados: lzrn 3.29 · Animal 4.11  
+Ganador: lzrn 26% · empate 16% · Animal 58%  
+Total: más de 7.5 goles 46% · menos 54%  
+Hándicap Animal: −1.5 40% · −2.5 26%  
 🔎 **Claves**  
-• Forma: malverz ✅➖❌✅✅ | vivienne ➖✅❌✅➖  
-• Partidos: malverz 308 | vivienne 1133  
-• Liga: World Cup B  
-• Unibet: 1 1.90 · X 4.80 · 2 2.45 (sin margen 46%/18%/36%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.45 (+27%) · Paf España 2.45 (+27%)  
-
-## hit vs lzrn — 02/12 · 18:14
-
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana hit** @ **2.10** (Unibet) · prob 56% vs casas 41% · ventaja +17%
-
-- ✅ Valor: ventaja +17% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 89.364 partidos)  
-Goles esperados: hit 3.01 · lzrn 2.36  
-Ganador: hit 56% · empate 19% · lzrn 25%  
-Total: más de 5.5 goles 45% · menos 55%  
-Hándicap hit: −1.5 35% · −2.5 21%  
-🔎 **Claves**  
-• Forma: hit ❌➖✅➖✅ | lzrn ✅❌❌❌✅  
-• Partidos: hit 918 | lzrn 991  
+• Forma: lzrn ❌❌✅❌✅ | Animal ➖❌✅❌➖  
+• Partidos: lzrn 993 | Animal 1018  
 • Liga: Super Lig  
-• Unibet: 1 2.10 · X 3.05 · 2 2.85 (sin margen 41%/28%/30%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.10 (+17%) · Paf España 2.10 (+17%)  
+• Unibet: 1 2.65 · X 4.00 · 2 1.92 (sin margen 33%/22%/45%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.92 (+12%) · Paf España 1.92 (+12%)  
 

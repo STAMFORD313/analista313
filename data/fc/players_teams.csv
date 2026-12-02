@@ -89409,16 +89409,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2409849,263833,Chelsea,Man City,,
 2409850,263833,Tottenham,Chelsea,,
 2409851,263833,Liverpool,Arsenal,,
-2411222,263900,Adelaide United,Melbourne City,1,2
-2410213,263900,Sydney FC,Melbourne Victory,0,1
-2410214,263900,Melbourne Victory,Adelaide United,0,0
-2411223,263900,Melbourne City,Western Sydney Wanderers,2,2
-2410216,263900,Western Sydney Wanderers,Melbourne Victory,2,1
-2410217,263900,Adelaide United,Sydney FC,2,2
-2410218,263900,Sydney FC,Western Sydney Wanderers,0,2
-2411224,263900,Melbourne Victory,Melbourne City,0,2
-2411225,263900,Melbourne City,Sydney FC,1,1
-2410221,263900,Western Sydney Wanderers,Adelaide United,0,1
+2411222,263900,Adelaide United,Melbourne City,1.0,2.0
+2410213,263900,Sydney FC,Melbourne Victory,0.0,1.0
+2410214,263900,Melbourne Victory,Adelaide United,0.0,0.0
+2411223,263900,Melbourne City,Western Sydney Wanderers,2.0,2.0
+2410216,263900,Western Sydney Wanderers,Melbourne Victory,2.0,1.0
+2410217,263900,Adelaide United,Sydney FC,2.0,2.0
+2410218,263900,Sydney FC,Western Sydney Wanderers,0.0,2.0
+2411224,263900,Melbourne Victory,Melbourne City,0.0,2.0
+2411225,263900,Melbourne City,Sydney FC,1.0,1.0
+2410221,263900,Western Sydney Wanderers,Adelaide United,0.0,1.0
 2411226,263900,Melbourne City,Adelaide United,,
 2410223,263900,Melbourne Victory,Sydney FC,,
 2410224,263900,Adelaide United,Melbourne Victory,,
@@ -89429,3 +89429,43 @@ id,tournament_id,club1,club2,ht1,ht2
 2411228,263900,Melbourne City,Melbourne Victory,,
 2411229,263900,Sydney FC,Melbourne City,,
 2410231,263900,Adelaide United,Western Sydney Wanderers,,
+2411102,263820,Germany,Morocco,3,1
+2412196,263820,Netherlands,Belgium,3,0
+2412197,263820,Belgium,Germany,1,0
+2411105,263820,Morocco,Portugal,2,3
+2412198,263820,Portugal,Belgium,3,1
+2411107,263820,Germany,Netherlands,4,2
+2411108,263820,Netherlands,Portugal,1,2
+2412199,263820,Belgium,Morocco,0,1
+2411110,263820,Morocco,Netherlands,4,1
+2411111,263820,Portugal,Germany,1,2
+2411112,263820,Morocco,Germany,,
+2412200,263820,Belgium,Netherlands,,
+2412201,263820,Germany,Belgium,,
+2411115,263820,Portugal,Morocco,,
+2412202,263820,Belgium,Portugal,,
+2411117,263820,Netherlands,Germany,,
+2411118,263820,Portugal,Netherlands,,
+2412203,263820,Morocco,Belgium,,
+2411120,263820,Netherlands,Morocco,,
+2411121,263820,Germany,Portugal,,
+2410902,263890,Real Madrid,Paris,1,1
+2410903,263890,Liverpool,Atleti,2,2
+2410904,263890,Atleti,Real Madrid,1,1
+2410905,263890,Paris,Bayern Munchen,0,4
+2410906,263890,Bayern Munchen,Atleti,2,1
+2410907,263890,Real Madrid,Liverpool,1,1
+2410908,263890,Liverpool,Bayern Munchen,1,0
+2410909,263890,Atleti,Paris,2,1
+2410910,263890,Paris,Liverpool,,
+2410911,263890,Bayern Munchen,Real Madrid,,
+2410912,263890,Paris,Real Madrid,,
+2410913,263890,Atleti,Liverpool,,
+2410914,263890,Real Madrid,Atleti,,
+2410915,263890,Bayern Munchen,Paris,,
+2410916,263890,Atleti,Bayern Munchen,,
+2410917,263890,Liverpool,Real Madrid,,
+2410918,263890,Bayern Munchen,Liverpool,,
+2410919,263890,Paris,Atleti,,
+2410920,263890,Liverpool,Paris,,
+2410921,263890,Real Madrid,Bayern Munchen,,
