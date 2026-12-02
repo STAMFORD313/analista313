@@ -89605,18 +89605,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2410939,263892,Napoli,Bologna,,
 2410940,263892,Roma,Napoli,,
 2410941,263892,Juventus,Sassuolo,,
-2411062,263882,Arsenal,Liverpool,1,5
-2411063,263882,Chelsea,Tottenham,3,0
-2411064,263882,Tottenham,Arsenal,1,6
-2411065,263882,Liverpool,Man City,1,1
-2411066,263882,Man City,Tottenham,1,2
-2411067,263882,Arsenal,Chelsea,1,2
-2411068,263882,Chelsea,Man City,3,0
-2411069,263882,Tottenham,Liverpool,1,2
-2411070,263882,Liverpool,Chelsea,0,2
-2411071,263882,Man City,Arsenal,3,3
-2411072,263882,Liverpool,Arsenal,4,1
-2411073,263882,Tottenham,Chelsea,2,4
+2411062,263882,Arsenal,Liverpool,1.0,5.0
+2411063,263882,Chelsea,Tottenham,3.0,0.0
+2411064,263882,Tottenham,Arsenal,1.0,6.0
+2411065,263882,Liverpool,Man City,1.0,1.0
+2411066,263882,Man City,Tottenham,1.0,2.0
+2411067,263882,Arsenal,Chelsea,1.0,2.0
+2411068,263882,Chelsea,Man City,3.0,0.0
+2411069,263882,Tottenham,Liverpool,1.0,2.0
+2411070,263882,Liverpool,Chelsea,0.0,2.0
+2411071,263882,Man City,Arsenal,3.0,3.0
+2411072,263882,Liverpool,Arsenal,4.0,1.0
+2411073,263882,Tottenham,Chelsea,2.0,4.0
 2411074,263882,Arsenal,Tottenham,,
 2411075,263882,Man City,Liverpool,,
 2411076,263882,Tottenham,Man City,,
