@@ -89269,12 +89269,12 @@ id,tournament_id,club1,club2,ht1,ht2
 2410603,263887,Barcelona,Real Madrid,,
 2410604,263887,Athletic Club,Barcelona,,
 2410605,263887,Atleti,Villarreal,,
-2410736,263867,France,England,3,5
-2410737,263867,Argentina,Spain,1,2
-2410738,263867,Spain,France,1,1
-2410739,263867,England,Germany,1,0
-2410740,263867,Germany,Spain,0,0
-2410741,263867,France,Argentina,3,4
+2410736,263867,France,England,3.0,5.0
+2410737,263867,Argentina,Spain,1.0,2.0
+2410738,263867,Spain,France,1.0,1.0
+2410739,263867,England,Germany,1.0,0.0
+2410740,263867,Germany,Spain,0.0,0.0
+2410741,263867,France,Argentina,3.0,4.0
 2410742,263867,Argentina,Germany,,
 2410743,263867,Spain,England,,
 2410744,263867,England,Argentina,,
@@ -89289,3 +89289,43 @@ id,tournament_id,club1,club2,ht1,ht2
 2410753,263867,England,Spain,,
 2410754,263867,Argentina,England,,
 2410755,263867,France,Germany,,
+2409812,263831,Atleti,Paris,2,0
+2409813,263831,Real Madrid,Liverpool,3,1
+2409814,263831,Liverpool,Atleti,0,0
+2409815,263831,Paris,Bayern Munchen,3,1
+2409816,263831,Bayern Munchen,Liverpool,1,1
+2409817,263831,Atleti,Real Madrid,0,1
+2409818,263831,Real Madrid,Bayern Munchen,2,3
+2409819,263831,Liverpool,Paris,1,3
+2409820,263831,Paris,Real Madrid,2,0
+2409821,263831,Bayern Munchen,Atleti,2,0
+2409822,263831,Paris,Atleti,0,3
+2409823,263831,Liverpool,Real Madrid,0,3
+2409824,263831,Atleti,Liverpool,1,0
+2409825,263831,Bayern Munchen,Paris,1,2
+2409826,263831,Liverpool,Bayern Munchen,1,1
+2409827,263831,Real Madrid,Atleti,0,1
+2409828,263831,Bayern Munchen,Real Madrid,,
+2409829,263831,Paris,Liverpool,,
+2409830,263831,Real Madrid,Paris,,
+2409831,263831,Atleti,Bayern Munchen,,
+2410192,263895,PSV,Ajax,1,3
+2410193,263895,Feyenoord,Twente,1,2
+2410194,263895,Twente,PSV,0,0
+2410195,263895,Ajax,AZ Alkmaar,1,1
+2410196,263895,AZ Alkmaar,Twente,1,0
+2410197,263895,PSV,Feyenoord,1,0
+2410198,263895,Feyenoord,AZ Alkmaar,1,1
+2410199,263895,Twente,Ajax,1,3
+2410200,263895,Ajax,Feyenoord,1,2
+2410201,263895,AZ Alkmaar,PSV,2,1
+2410202,263895,Ajax,PSV,2,0
+2410203,263895,Twente,Feyenoord,1,2
+2410204,263895,PSV,Twente,,
+2410205,263895,AZ Alkmaar,Ajax,,
+2410206,263895,Twente,AZ Alkmaar,,
+2410207,263895,Feyenoord,PSV,,
+2410208,263895,AZ Alkmaar,Feyenoord,,
+2410209,263895,Ajax,Twente,,
+2410210,263895,Feyenoord,Ajax,,
+2410211,263895,PSV,AZ Alkmaar,,
