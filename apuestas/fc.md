@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 02/12/2026 09:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/12/2026 09:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## cl1vlind vs A1ose — 02/12 · 09:19
+## crinner vs Loka — 02/12 · 09:48
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana cl1vlind** @ **2.75** (Unibet) · prob 41% vs casas 32% · ventaja +13%
+👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Gana crinner** @ **3.70** (Unibet) · prob 36% vs casas 24% · ventaja +31%
 
-- ✅ Valor: ventaja +13% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +31% (mín. 16% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 88.907 partidos)  
-Goles esperados: cl1vlind 3.17 · A1ose 3.19  
-Ganador: cl1vlind 41% · empate 19% · A1ose 40%  
-Total: más de 6.5 goles 45% · menos 55%  
-Hándicap A1ose: −1.5 27% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 88.933 partidos)  
+Goles esperados: crinner 3.11 · Loka 3.40  
+Ganador: crinner 36% · empate 18% · Loka 46%  
+Total: más de 6.5 goles 48% · menos 52%  
+Hándicap Loka: −1.5 31% · −2.5 19%  
 🔎 **Claves**  
-• Forma: cl1vlind ❌❌✅❌❌ | A1ose ✅❌❌✅✅  
-• Partidos: cl1vlind 1065 | A1ose 1406  
-• Liga: Serie A  
-• Unibet: 1 2.75 · X 2.80 · 2 2.30 (sin margen 31%/31%/38%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.75 (+13%) · Paf España 2.75 (+13%)  
+• Forma: crinner ✅✅❌✅✅ | Loka ✅✅❌❌✅  
+• Partidos: crinner 1344 | Loka 1643  
+• Liga: EFL Championship  
+• Unibet: 1 3.70 · X 4.25 · 2 1.58 (sin margen 24%/21%/56%) · ventaja +31%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.70 (+31%) · Paf España 3.70 (+31%)  
 
-## Rodja vs Lx7ss — 02/12 · 09:40
+## Lx7ss vs Bjela — 02/12 · 09:52
 
-👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Lx7ss** @ **2.50** (Unibet) · prob 44% vs casas 35% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Lx7ss** @ **3.00** (Unibet) · prob 43% vs casas 29% · ventaja +29%
 
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +29% (mín. 15% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 88.907 partidos)  
-Goles esperados: Rodja 3.11 · Lx7ss 3.20  
-Ganador: Rodja 37% · empate 19% · Lx7ss 44%  
+📊 **Escenarios** (Poisson por jugador, 88.933 partidos)  
+Goles esperados: Lx7ss 3.11 · Bjela 3.16  
+Ganador: Lx7ss 43% · empate 19% · Bjela 38%  
 Total: más de 6.5 goles 44% · menos 56%  
-Hándicap Lx7ss: −1.5 28% · −2.5 16%  
+Hándicap Bjela: −1.5 28% · −2.5 16%  
 🔎 **Claves**  
-• Forma: Rodja ❌❌✅❌✅ | Lx7ss ✅✅❌✅➖  
-• Partidos: Rodja 1303 | Lx7ss 1361  
+• Forma: Lx7ss ❌✅➖✅❌ | Bjela ✅✅➖➖❌  
+• Partidos: Lx7ss 1363 | Bjela 1075  
 • Liga: Ligue 1  
-• Unibet: 1 2.02 · X 3.95 · 2 2.50 (sin margen 43%/22%/35%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.50 (+11%) · Paf España 2.50 (+11%)  
+• Unibet: 1 3.00 · X 3.65 · 2 1.85 (sin margen 29%/24%/47%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.00 (+29%) · Paf España 3.00 (+29%)  
+
+## Jekunam vs dm1trena — 02/12 · 09:58
+
+👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana dm1trena** @ **3.95** (Unibet) · prob 32% vs casas 22% · ventaja +28%
+
+- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 88.933 partidos)  
+Goles esperados: Jekunam 2.56 · dm1trena 2.24  
+Ganador: Jekunam 46% · empate 21% · dm1trena 32%  
+Total: más de 4.5 goles 52% · menos 48%  
+Hándicap Jekunam: −1.5 29% · −2.5 15%  
+🔎 **Claves**  
+• Forma: Jekunam ➖➖➖❌✅ | dm1trena ❌➖➖❌➖  
+• Partidos: Jekunam 1443 | dm1trena 1270  
+• Liga: Champions League AFC  
+• Unibet: 1 2.45 · X 2.04 · 2 3.95 (sin margen 35%/43%/22%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.95 (+28%) · Paf España 3.95 (+28%)  
 

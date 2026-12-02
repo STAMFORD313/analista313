@@ -88952,3 +88952,63 @@ id,tournament_id,club1,club2,ht1,ht2
 2409749,263832,Man Utd,Newcastle,,
 2409750,263832,Brighton,Man Utd,,
 2409751,263832,Aston Villa,Nottm Forest,,
+2410806,263825,Marseille,Nice,3,1
+2410807,263825,Monaco,Paris,1,1
+2410808,263825,Paris,Marseille,3,1
+2410809,263825,Nice,Lyon,3,2
+2410810,263825,Lyon,Paris,1,2
+2410811,263825,Marseille,Monaco,1,1
+2410812,263825,Monaco,Lyon,2,0
+2410813,263825,Paris,Nice,1,3
+2410814,263825,Nice,Monaco,2,2
+2410815,263825,Lyon,Marseille,3,2
+2410816,263825,Nice,Marseille,0,0
+2410817,263825,Paris,Monaco,0,1
+2410818,263825,Marseille,Paris,,
+2410819,263825,Lyon,Nice,,
+2410820,263825,Paris,Lyon,,
+2410821,263825,Monaco,Marseille,,
+2410822,263825,Lyon,Monaco,,
+2410823,263825,Nice,Paris,,
+2410824,263825,Monaco,Nice,,
+2410825,263825,Marseille,Lyon,,
+2410466,263869,Napoli,Sassuolo,2,1
+2410467,263869,Roma,Bologna,3,1
+2410468,263869,Bologna,Napoli,2,1
+2410469,263869,Sassuolo,Juventus,0,2
+2410470,263869,Juventus,Bologna,2,0
+2410471,263869,Napoli,Roma,1,3
+2410472,263869,Roma,Juventus,0,4
+2410473,263869,Bologna,Sassuolo,1,0
+2410474,263869,Sassuolo,Roma,,
+2410475,263869,Juventus,Napoli,,
+2410476,263869,Sassuolo,Napoli,,
+2410477,263869,Bologna,Roma,,
+2410478,263869,Napoli,Bologna,,
+2410479,263869,Juventus,Sassuolo,,
+2410480,263869,Bologna,Juventus,,
+2410481,263869,Roma,Napoli,,
+2410482,263869,Juventus,Roma,,
+2410483,263869,Sassuolo,Bologna,,
+2410484,263869,Roma,Sassuolo,,
+2410485,263869,Napoli,Juventus,,
+2410142,263891,Middlesbrough,Wolves,2,3
+2410143,263891,West Ham,Burnley,4,2
+2410144,263891,Burnley,Middlesbrough,2,2
+2410145,263891,Wolves,Southampton,1,1
+2410146,263891,Southampton,Burnley,2,1
+2410147,263891,Middlesbrough,West Ham,1,0
+2410148,263891,West Ham,Southampton,2,0
+2410149,263891,Burnley,Wolves,1,1
+2410150,263891,Wolves,West Ham,,
+2410151,263891,Southampton,Middlesbrough,,
+2410152,263891,Wolves,Middlesbrough,,
+2410153,263891,Burnley,West Ham,,
+2410154,263891,Middlesbrough,Burnley,,
+2410155,263891,Southampton,Wolves,,
+2410156,263891,Burnley,Southampton,,
+2410157,263891,West Ham,Middlesbrough,,
+2410158,263891,Southampton,West Ham,,
+2410159,263891,Wolves,Burnley,,
+2410160,263891,West Ham,Wolves,,
+2410161,263891,Middlesbrough,Southampton,,
