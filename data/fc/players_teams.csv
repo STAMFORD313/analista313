@@ -88952,18 +88952,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2409749,263832,Man Utd,Newcastle,,
 2409750,263832,Brighton,Man Utd,,
 2409751,263832,Aston Villa,Nottm Forest,,
-2410806,263825,Marseille,Nice,3,1
-2410807,263825,Monaco,Paris,1,1
-2410808,263825,Paris,Marseille,3,1
-2410809,263825,Nice,Lyon,3,2
-2410810,263825,Lyon,Paris,1,2
-2410811,263825,Marseille,Monaco,1,1
-2410812,263825,Monaco,Lyon,2,0
-2410813,263825,Paris,Nice,1,3
-2410814,263825,Nice,Monaco,2,2
-2410815,263825,Lyon,Marseille,3,2
-2410816,263825,Nice,Marseille,0,0
-2410817,263825,Paris,Monaco,0,1
+2410806,263825,Marseille,Nice,3.0,1.0
+2410807,263825,Monaco,Paris,1.0,1.0
+2410808,263825,Paris,Marseille,3.0,1.0
+2410809,263825,Nice,Lyon,3.0,2.0
+2410810,263825,Lyon,Paris,1.0,2.0
+2410811,263825,Marseille,Monaco,1.0,1.0
+2410812,263825,Monaco,Lyon,2.0,0.0
+2410813,263825,Paris,Nice,1.0,3.0
+2410814,263825,Nice,Monaco,2.0,2.0
+2410815,263825,Lyon,Marseille,3.0,2.0
+2410816,263825,Nice,Marseille,0.0,0.0
+2410817,263825,Paris,Monaco,0.0,1.0
 2410818,263825,Marseille,Paris,,
 2410819,263825,Lyon,Nice,,
 2410820,263825,Paris,Lyon,,
@@ -88972,14 +88972,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2410823,263825,Nice,Paris,,
 2410824,263825,Monaco,Nice,,
 2410825,263825,Marseille,Lyon,,
-2410466,263869,Napoli,Sassuolo,2,1
-2410467,263869,Roma,Bologna,3,1
-2410468,263869,Bologna,Napoli,2,1
-2410469,263869,Sassuolo,Juventus,0,2
-2410470,263869,Juventus,Bologna,2,0
-2410471,263869,Napoli,Roma,1,3
-2410472,263869,Roma,Juventus,0,4
-2410473,263869,Bologna,Sassuolo,1,0
+2410466,263869,Napoli,Sassuolo,2.0,1.0
+2410467,263869,Roma,Bologna,3.0,1.0
+2410468,263869,Bologna,Napoli,2.0,1.0
+2410469,263869,Sassuolo,Juventus,0.0,2.0
+2410470,263869,Juventus,Bologna,2.0,0.0
+2410471,263869,Napoli,Roma,1.0,3.0
+2410472,263869,Roma,Juventus,0.0,4.0
+2410473,263869,Bologna,Sassuolo,1.0,0.0
 2410474,263869,Sassuolo,Roma,,
 2410475,263869,Juventus,Napoli,,
 2410476,263869,Sassuolo,Napoli,,
@@ -88992,14 +88992,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2410483,263869,Sassuolo,Bologna,,
 2410484,263869,Roma,Sassuolo,,
 2410485,263869,Napoli,Juventus,,
-2410142,263891,Middlesbrough,Wolves,2,3
-2410143,263891,West Ham,Burnley,4,2
-2410144,263891,Burnley,Middlesbrough,2,2
-2410145,263891,Wolves,Southampton,1,1
-2410146,263891,Southampton,Burnley,2,1
-2410147,263891,Middlesbrough,West Ham,1,0
-2410148,263891,West Ham,Southampton,2,0
-2410149,263891,Burnley,Wolves,1,1
+2410142,263891,Middlesbrough,Wolves,2.0,3.0
+2410143,263891,West Ham,Burnley,4.0,2.0
+2410144,263891,Burnley,Middlesbrough,2.0,2.0
+2410145,263891,Wolves,Southampton,1.0,1.0
+2410146,263891,Southampton,Burnley,2.0,1.0
+2410147,263891,Middlesbrough,West Ham,1.0,0.0
+2410148,263891,West Ham,Southampton,2.0,0.0
+2410149,263891,Burnley,Wolves,1.0,1.0
 2410150,263891,Wolves,West Ham,,
 2410151,263891,Southampton,Middlesbrough,,
 2410152,263891,Wolves,Middlesbrough,,
@@ -89012,3 +89012,63 @@ id,tournament_id,club1,club2,ht1,ht2
 2410159,263891,Wolves,Burnley,,
 2410160,263891,West Ham,Wolves,,
 2410161,263891,Middlesbrough,Southampton,,
+2409752,263835,Netherlands,Norway,4,1
+2409753,263835,Morocco,Germany,2,2
+2409754,263835,Germany,Netherlands,2,0
+2409755,263835,Norway,Czechia,2,1
+2409756,263835,Czechia,Germany,0,1
+2409757,263835,Netherlands,Morocco,3,2
+2409758,263835,Morocco,Czechia,3,5
+2409759,263835,Germany,Norway,3,0
+2409760,263835,Norway,Morocco,1,0
+2409761,263835,Czechia,Netherlands,1,2
+2409762,263835,Norway,Netherlands,,
+2409763,263835,Germany,Morocco,,
+2409764,263835,Netherlands,Germany,,
+2409765,263835,Czechia,Norway,,
+2409766,263835,Germany,Czechia,,
+2409767,263835,Morocco,Netherlands,,
+2409768,263835,Czechia,Morocco,,
+2409769,263835,Norway,Germany,,
+2409770,263835,Morocco,Norway,,
+2409771,263835,Netherlands,Czechia,,
+2410706,263870,Liverpool,Paris,3,1
+2410707,263870,Real Madrid,Atleti,0,0
+2410708,263870,Atleti,Liverpool,1,3
+2410709,263870,Paris,Bayern Munchen,2,5
+2410710,263870,Bayern Munchen,Atleti,1,3
+2410711,263870,Liverpool,Real Madrid,3,1
+2410712,263870,Real Madrid,Bayern Munchen,,
+2410713,263870,Atleti,Paris,,
+2410714,263870,Paris,Real Madrid,,
+2410715,263870,Bayern Munchen,Liverpool,,
+2410716,263870,Paris,Liverpool,,
+2410717,263870,Atleti,Real Madrid,,
+2410718,263870,Liverpool,Atleti,,
+2410719,263870,Bayern Munchen,Paris,,
+2410720,263870,Atleti,Bayern Munchen,,
+2410721,263870,Real Madrid,Liverpool,,
+2410722,263870,Bayern Munchen,Real Madrid,,
+2410723,263870,Paris,Atleti,,
+2410724,263870,Real Madrid,Paris,,
+2410725,263870,Liverpool,Bayern Munchen,,
+2410546,263880,Al Ittihad,Al Hilal,0,0
+2410547,263880,Gangwon FC,Al Ahli,1,0
+2410548,263880,Al Ahli,Al Ittihad,1,1
+2410549,263880,Al Hilal,FC Seoul,2,0
+2410550,263880,FC Seoul,Al Ahli,1,1
+2410551,263880,Al Ittihad,Gangwon FC,1,0
+2410552,263880,Gangwon FC,FC Seoul,1,0
+2410553,263880,Al Ahli,Al Hilal,1,0
+2410554,263880,Al Hilal,Gangwon FC,3,1
+2410555,263880,FC Seoul,Al Ittihad,3,1
+2410556,263880,Al Hilal,Al Ittihad,1,0
+2410557,263880,Al Ahli,Gangwon FC,,
+2410558,263880,Al Ittihad,Al Ahli,,
+2410559,263880,FC Seoul,Al Hilal,,
+2410560,263880,Al Ahli,FC Seoul,,
+2410561,263880,Gangwon FC,Al Ittihad,,
+2410562,263880,FC Seoul,Gangwon FC,,
+2410563,263880,Al Hilal,Al Ahli,,
+2410564,263880,Gangwon FC,Al Hilal,,
+2410565,263880,Al Ittihad,FC Seoul,,

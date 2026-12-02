@@ -1,61 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 02/12/2026 09:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/12/2026 10:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## crinner vs Loka — 02/12 · 09:48
+## A1ose vs cl1vlind — 02/12 · 10:19
 
-👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Gana crinner** @ **3.70** (Unibet) · prob 36% vs casas 24% · ventaja +31%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana cl1vlind** @ **2.75** (Unibet) · prob 42% vs casas 32% · ventaja +16%
 
-- ❌ Valor: ventaja +31% (mín. 16% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 88.933 partidos)  
-Goles esperados: crinner 3.11 · Loka 3.40  
-Ganador: crinner 36% · empate 18% · Loka 46%  
-Total: más de 6.5 goles 48% · menos 52%  
-Hándicap Loka: −1.5 31% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 88.964 partidos)  
+Goles esperados: A1ose 3.20 · cl1vlind 3.24  
+Ganador: A1ose 39% · empate 18% · cl1vlind 42%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap cl1vlind: −1.5 28% · −2.5 16%  
 🔎 **Claves**  
-• Forma: crinner ✅✅❌✅✅ | Loka ✅✅❌❌✅  
-• Partidos: crinner 1344 | Loka 1643  
-• Liga: EFL Championship  
-• Unibet: 1 3.70 · X 4.25 · 2 1.58 (sin margen 24%/21%/56%) · ventaja +31%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.70 (+31%) · Paf España 3.70 (+31%)  
+• Forma: A1ose ✅✅❌➖❌ | cl1vlind ❌❌❌✅✅  
+• Partidos: A1ose 1410 | cl1vlind 1069  
+• Liga: Serie A  
+• Unibet: 1 2.43 · X 2.63 · 2 2.75 (sin margen 36%/33%/31%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.75 (+16%) · Paf España 2.75 (+16%)  
 
-## Lx7ss vs Bjela — 02/12 · 09:52
+## dm1trena vs MeLToSik — 02/12 · 10:22
 
-👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Lx7ss** @ **3.00** (Unibet) · prob 43% vs casas 29% · ventaja +29%
+👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana MeLToSik** @ **2.80** (Unibet) · prob 43% vs casas 31% · ventaja +20%
 
-- ✅ Valor: ventaja +29% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 88.933 partidos)  
-Goles esperados: Lx7ss 3.11 · Bjela 3.16  
-Ganador: Lx7ss 43% · empate 19% · Bjela 38%  
-Total: más de 6.5 goles 44% · menos 56%  
-Hándicap Bjela: −1.5 28% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 88.964 partidos)  
+Goles esperados: dm1trena 2.20 · MeLToSik 2.37  
+Ganador: dm1trena 35% · empate 22% · MeLToSik 43%  
+Total: más de 4.5 goles 48% · menos 52%  
+Hándicap MeLToSik: −1.5 26% · −2.5 13%  
 🔎 **Claves**  
-• Forma: Lx7ss ❌✅➖✅❌ | Bjela ✅✅➖➖❌  
-• Partidos: Lx7ss 1363 | Bjela 1075  
-• Liga: Ligue 1  
-• Unibet: 1 3.00 · X 3.65 · 2 1.85 (sin margen 29%/24%/47%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.00 (+29%) · Paf España 3.00 (+29%)  
-
-## Jekunam vs dm1trena — 02/12 · 09:58
-
-👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana dm1trena** @ **3.95** (Unibet) · prob 32% vs casas 22% · ventaja +28%
-
-- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 88.933 partidos)  
-Goles esperados: Jekunam 2.56 · dm1trena 2.24  
-Ganador: Jekunam 46% · empate 21% · dm1trena 32%  
-Total: más de 4.5 goles 52% · menos 48%  
-Hándicap Jekunam: −1.5 29% · −2.5 15%  
-🔎 **Claves**  
-• Forma: Jekunam ➖➖➖❌✅ | dm1trena ❌➖➖❌➖  
-• Partidos: Jekunam 1443 | dm1trena 1270  
+• Forma: dm1trena ➖➖❌➖➖ | MeLToSik ❌➖✅❌➖  
+• Partidos: dm1trena 1271 | MeLToSik 1554  
 • Liga: Champions League AFC  
-• Unibet: 1 2.45 · X 2.04 · 2 3.95 (sin margen 35%/43%/22%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.95 (+28%) · Paf España 3.95 (+28%)  
+• Unibet: 1 2.32 · X 2.75 · 2 2.80 (sin margen 37%/32%/31%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.80 (+20%) · Paf España 2.80 (+20%)  
 
