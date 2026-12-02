@@ -89172,3 +89172,33 @@ id,tournament_id,club1,club2,ht1,ht2
 2410179,263889,Shanghai Shenhua,Shanghai Port,,
 2410180,263889,Shandong Taishan,Shanghai Shenhua,,
 2410181,263889,Chengdu Rongcheng,Beijing Guoan,,
+2409792,263839,Bologna,Napoli,0,1
+2409793,263839,Sassuolo,Juventus,2,1
+2409794,263839,Juventus,Bologna,1,1
+2409795,263839,Napoli,Roma,3,1
+2409796,263839,Roma,Juventus,0,2
+2409797,263839,Bologna,Sassuolo,2,1
+2409798,263839,Sassuolo,Roma,1,1
+2409799,263839,Juventus,Napoli,2,2
+2409800,263839,Napoli,Sassuolo,1,6
+2409801,263839,Roma,Bologna,3,1
+2409802,263839,Napoli,Bologna,,
+2409803,263839,Juventus,Sassuolo,,
+2409804,263839,Bologna,Juventus,,
+2409805,263839,Roma,Napoli,,
+2409806,263839,Juventus,Roma,,
+2409807,263839,Sassuolo,Bologna,,
+2409808,263839,Roma,Sassuolo,,
+2409809,263839,Napoli,Juventus,,
+2409810,263839,Sassuolo,Napoli,,
+2409811,263839,Bologna,Roma,,
+2410726,263872,Liverpool,Paris,3,4
+2410727,263872,Real Madrid,Atleti,5,0
+2410728,263872,Atleti,Liverpool,0,5
+2410729,263872,Paris,Bayern Munchen,1,5
+2410730,263872,Bayern Munchen,Atleti,0,0
+2410731,263872,Liverpool,Real Madrid,0,2
+2410732,263872,Real Madrid,Bayern Munchen,,
+2410733,263872,Atleti,Paris,,
+2410734,263872,Paris,Real Madrid,,
+2410735,263872,Bayern Munchen,Liverpool,,
