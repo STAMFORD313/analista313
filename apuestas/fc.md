@@ -1,61 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 02/12/2026 08:45 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/12/2026 09:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Bjela vs Lx7ss — 02/12 · 08:52
+## cl1vlind vs A1ose — 02/12 · 09:19
 
-👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Lx7ss** @ **2.90** (Unibet) · prob 43% vs casas 30% · ventaja +24%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana cl1vlind** @ **2.75** (Unibet) · prob 41% vs casas 32% · ventaja +13%
 
-- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +13% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 88.885 partidos)  
-Goles esperados: Bjela 3.12 · Lx7ss 3.08  
-Ganador: Bjela 38% · empate 19% · Lx7ss 43%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap Bjela: −1.5 27% · −2.5 16%  
-🔎 **Claves**  
-• Forma: Bjela ✅➖❌✅✅ | Lx7ss ➖✅✅✅❌  
-• Partidos: Bjela 1071 | Lx7ss 1359  
-• Liga: Ligue 1  
-• Unibet: 1 1.85 · X 3.80 · 2 2.90 (sin margen 47%/23%/30%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.90 (+24%) · Paf España 2.90 (+24%)  
-
-## saportj vs kamito — 02/12 · 09:00
-
-👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Gana kamito** @ **2.90** (Unibet) · prob 41% vs casas 30% · ventaja +19%
-
-- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 88.885 partidos)  
-Goles esperados: saportj 3.22 · kamito 3.10  
-Ganador: saportj 40% · empate 19% · kamito 41%  
+📊 **Escenarios** (Poisson por jugador, 88.907 partidos)  
+Goles esperados: cl1vlind 3.17 · A1ose 3.19  
+Ganador: cl1vlind 41% · empate 19% · A1ose 40%  
 Total: más de 6.5 goles 45% · menos 55%  
-Hándicap saportj: −1.5 29% · −2.5 17%  
+Hándicap A1ose: −1.5 27% · −2.5 16%  
 🔎 **Claves**  
-• Forma: saportj ➖❌❌❌❌ | kamito ✅✅❌❌✅  
-• Partidos: saportj 1339 | kamito 812  
-• Liga: EFL Championship  
-• Unibet: 1 1.80 · X 4.00 · 2 2.90 (sin margen 48%/22%/30%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.90 (+19%) · Paf España 2.90 (+19%)  
+• Forma: cl1vlind ❌❌✅❌❌ | A1ose ✅❌❌✅✅  
+• Partidos: cl1vlind 1065 | A1ose 1406  
+• Liga: Serie A  
+• Unibet: 1 2.75 · X 2.80 · 2 2.30 (sin margen 31%/31%/38%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.75 (+13%) · Paf España 2.75 (+13%)  
 
-## Int1liGenT vs Bjela — 02/12 · 09:04
+## Rodja vs Lx7ss — 02/12 · 09:40
 
-👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Int1liGenT** @ **2.40** (Unibet) · prob 48% vs casas 36% · ventaja +16%
+👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Lx7ss** @ **2.50** (Unibet) · prob 44% vs casas 35% · ventaja +11%
 
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 88.885 partidos)  
-Goles esperados: Int1liGenT 2.84 · Bjela 2.76  
-Ganador: Int1liGenT 48% · empate 20% · Bjela 32%  
-Total: más de 5.5 goles 49% · menos 51%  
-Hándicap Int1liGenT: −1.5 27% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 88.907 partidos)  
+Goles esperados: Rodja 3.11 · Lx7ss 3.20  
+Ganador: Rodja 37% · empate 19% · Lx7ss 44%  
+Total: más de 6.5 goles 44% · menos 56%  
+Hándicap Lx7ss: −1.5 28% · −2.5 16%  
 🔎 **Claves**  
-• Forma: Int1liGenT ➖✅❌✅✅ | Bjela ✅➖❌✅✅  
-• Partidos: Int1liGenT 383 | Bjela 1071  
+• Forma: Rodja ❌❌✅❌✅ | Lx7ss ✅✅❌✅➖  
+• Partidos: Rodja 1303 | Lx7ss 1361  
 • Liga: Ligue 1  
-• Unibet: 1 2.40 · X 3.55 · 2 2.20 (sin margen 36%/24%/39%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.40 (+16%) · Paf España 2.40 (+16%)  
+• Unibet: 1 2.02 · X 3.95 · 2 2.50 (sin margen 43%/22%/35%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.50 (+11%) · Paf España 2.50 (+11%)  
 
