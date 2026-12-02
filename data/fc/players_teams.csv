@@ -89705,18 +89705,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2410959,263894,Spain,Argentina,,
 2410960,263894,England,Spain,,
 2410961,263894,France,Brazil,,
-2410606,263881,Porto,Sporting CP,1,2
-2410607,263881,Braga,Vitoria SC,1,1
-2410608,263881,Vitoria SC,Porto,1,1
-2410609,263881,Sporting CP,Benfica,1,1
-2410610,263881,Benfica,Vitoria SC,2,2
-2410611,263881,Porto,Braga,1,1
-2410612,263881,Braga,Benfica,2,0
-2410613,263881,Vitoria SC,Sporting CP,4,2
-2410614,263881,Sporting CP,Braga,2,3
-2410615,263881,Benfica,Porto,2,1
-2410616,263881,Sporting CP,Porto,0,1
-2410617,263881,Vitoria SC,Braga,1,1
+2410606,263881,Porto,Sporting CP,1.0,2.0
+2410607,263881,Braga,Vitoria SC,1.0,1.0
+2410608,263881,Vitoria SC,Porto,1.0,1.0
+2410609,263881,Sporting CP,Benfica,1.0,1.0
+2410610,263881,Benfica,Vitoria SC,2.0,2.0
+2410611,263881,Porto,Braga,1.0,1.0
+2410612,263881,Braga,Benfica,2.0,0.0
+2410613,263881,Vitoria SC,Sporting CP,4.0,2.0
+2410614,263881,Sporting CP,Braga,2.0,3.0
+2410615,263881,Benfica,Porto,2.0,1.0
+2410616,263881,Sporting CP,Porto,0.0,1.0
+2410617,263881,Vitoria SC,Braga,1.0,1.0
 2410618,263881,Porto,Vitoria SC,,
 2410619,263881,Benfica,Sporting CP,,
 2410620,263881,Vitoria SC,Benfica,,
@@ -89725,3 +89725,35 @@ id,tournament_id,club1,club2,ht1,ht2
 2410623,263881,Sporting CP,Vitoria SC,,
 2410624,263881,Braga,Sporting CP,,
 2410625,263881,Porto,Benfica,,
+2409912,263840,Netherlands,Norway,2,1
+2409913,263840,Germany,Czechia,1,3
+2409914,263840,Czechia,Netherlands,0,1
+2409915,263840,Norway,Morocco,0,2
+2409916,263840,Morocco,Czechia,0,2
+2409917,263840,Netherlands,Germany,1,1
+2409918,263840,Germany,Morocco,2,2
+2409919,263840,Czechia,Norway,1,1
+2409920,263840,Norway,Germany,1,1
+2409921,263840,Morocco,Netherlands,1,1
+2409922,263840,Norway,Netherlands,,
+2409923,263840,Czechia,Germany,,
+2409924,263840,Netherlands,Czechia,,
+2409925,263840,Morocco,Norway,,
+2409926,263840,Czechia,Morocco,,
+2409927,263840,Germany,Netherlands,,
+2409928,263840,Morocco,Germany,,
+2409929,263840,Norway,Czechia,,
+2409930,263840,Germany,Norway,,
+2409931,263840,Netherlands,Morocco,,
+2410100,263864,Boca Juniors,River Plate,6,0
+2410101,263864,Boca Juniors,Racing Club,0,2
+2410102,263864,River Plate,Racing Club,1,5
+2410103,263864,River Plate,Boca Juniors,,
+2410104,263864,Racing Club,Boca Juniors,,
+2410105,263864,Racing Club,River Plate,,
+2410106,263864,Boca Juniors,River Plate,,
+2410107,263864,Boca Juniors,Racing Club,,
+2410108,263864,River Plate,Racing Club,,
+2410109,263864,River Plate,Boca Juniors,,
+2410110,263864,Racing Club,Boca Juniors,,
+2410111,263864,Racing Club,River Plate,,
