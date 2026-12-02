@@ -4372,3 +4372,11 @@ Point Spread - Including Overtime,Phoenix Suns,OT_ONE,-10.5,1.93,2026-12-02T04:4
 Point Spread - Including Overtime,Sacramento Kings,OT_TWO,10.5,1.88,2026-12-02T04:40:54.825848+00:00,2026-12-03T02:00Z,Phoenix Suns,Sacramento Kings
 Moneyline - Including Overtime,Phoenix Suns,OT_ONE,,1.22,2026-12-02T04:40:54.825848+00:00,2026-12-03T02:00Z,Phoenix Suns,Sacramento Kings
 Moneyline - Including Overtime,Sacramento Kings,OT_TWO,,4.35,2026-12-02T04:40:54.825848+00:00,2026-12-03T02:00Z,Phoenix Suns,Sacramento Kings
+Point Spread - Including Overtime,Philadelphia 76ers,OT_ONE,5.5,1.95,2026-12-02T05:40:53.331012+00:00,2026-12-03T00:00Z,Philadelphia 76ers,Denver Nuggets
+Point Spread - Including Overtime,Denver Nuggets,OT_TWO,-5.5,1.86,2026-12-02T05:40:53.331012+00:00,2026-12-03T00:00Z,Philadelphia 76ers,Denver Nuggets
+Moneyline - Including Overtime,Philadelphia 76ers,OT_ONE,,2.9,2026-12-02T05:40:53.331012+00:00,2026-12-03T00:00Z,Philadelphia 76ers,Denver Nuggets
+Moneyline - Including Overtime,Denver Nuggets,OT_TWO,,1.41,2026-12-02T05:40:53.331012+00:00,2026-12-03T00:00Z,Philadelphia 76ers,Denver Nuggets
+Point Spread - Including Overtime,Atlanta Hawks,OT_ONE,-6.5,1.93,2026-12-02T05:40:53.331012+00:00,2026-12-03T01:00Z,Atlanta Hawks,Indiana Pacers
+Point Spread - Including Overtime,Indiana Pacers,OT_TWO,6.5,1.88,2026-12-02T05:40:53.331012+00:00,2026-12-03T01:00Z,Atlanta Hawks,Indiana Pacers
+Moneyline - Including Overtime,Atlanta Hawks,OT_ONE,,1.42,2026-12-02T05:40:53.331012+00:00,2026-12-03T01:00Z,Atlanta Hawks,Indiana Pacers
+Moneyline - Including Overtime,Indiana Pacers,OT_TWO,,2.88,2026-12-02T05:40:53.331012+00:00,2026-12-03T01:00Z,Atlanta Hawks,Indiana Pacers
