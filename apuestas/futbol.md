@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 02/12/2026 00:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/12/2026 01:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Sociedad vs Real Madrid — 02/12 · 19:00
 
@@ -2876,4 +2876,22 @@ Faltas 10.7 - 11.2: total +22.5 43% · Tottenham +11.5 38% · Fulham +12.5 33%
 Tiros a puerta 5.4 - 3.7: total +9.5 42% · Tottenham +5.5 44% · Fulham +4.5 31%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Tottenham + Menos de 4.5 tiros a puerta de Fulham + Menos de 12.5 faltas de Fulham → prob. 37%, cuota justa 2.72 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Tottenham + Menos de 4.5 tiros a puerta de Fulham + Menos de 12.5 faltas de Fulham + Más de 5.5 córners de Tottenham → prob. 24%, cuota justa 4.14  
+
+## Monterrey vs Guadalajara Chivas — 04/12 · 04:00
+
+👀 candidata · 🇲🇽 Liga MX · **Gana Guadalajara Chivas** @ **3.10** (Bet365) · prob 31% vs casas 31% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.43 - 1.13)  
+1 39% · X 29% · 2 33%  
+1X 67% · X2 61% · 12 71%  
++1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Monterrey ❌✅✅➖✅ | Guadalajara Chivas ✅➖✅❌✅  
+• H2H: 29 desde 2012: 10V-5E-14D · 2.8 goles/partido · +2.5 en 55%  
+• Bajas: Monterrey: sin bajas; Guadalajara Chivas: sin bajas  
+• Favorito de las casas: Monterrey @ 2.30  
 

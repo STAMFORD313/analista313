@@ -88562,16 +88562,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2408723,263762,River Plate,Boca Juniors,,
 2408724,263762,Racing Club,Boca Juniors,,
 2408725,263762,Racing Club,River Plate,,
-2409444,263790,Arsenal,Man City,1,2
-2409445,263790,Chelsea,Liverpool,2,0
-2409446,263790,Liverpool,Arsenal,2,2
-2409447,263790,Man City,Tottenham,1,2
-2409448,263790,Tottenham,Liverpool,4,0
-2409449,263790,Arsenal,Chelsea,1,1
-2409450,263790,Chelsea,Tottenham,2,1
-2409451,263790,Liverpool,Man City,1,1
-2409452,263790,Man City,Chelsea,0,0
-2409453,263790,Tottenham,Arsenal,0,0
+2409444,263790,Arsenal,Man City,1.0,2.0
+2409445,263790,Chelsea,Liverpool,2.0,0.0
+2409446,263790,Liverpool,Arsenal,2.0,2.0
+2409447,263790,Man City,Tottenham,1.0,2.0
+2409448,263790,Tottenham,Liverpool,4.0,0.0
+2409449,263790,Arsenal,Chelsea,1.0,1.0
+2409450,263790,Chelsea,Tottenham,2.0,1.0
+2409451,263790,Liverpool,Man City,1.0,1.0
+2409452,263790,Man City,Chelsea,0.0,0.0
+2409453,263790,Tottenham,Arsenal,0.0,0.0
 2409454,263790,Man City,Arsenal,,
 2409455,263790,Liverpool,Chelsea,,
 2409456,263790,Arsenal,Liverpool,,
@@ -88582,3 +88582,43 @@ id,tournament_id,club1,club2,ht1,ht2
 2409461,263790,Man City,Liverpool,,
 2409462,263790,Chelsea,Man City,,
 2409463,263790,Arsenal,Tottenham,,
+2409064,263740,Roma,Bologna,2,1
+2409065,263740,Juventus,Napoli,1,3
+2409066,263740,Napoli,Roma,1,0
+2409067,263740,Bologna,Sassuolo,1,1
+2409068,263740,Sassuolo,Napoli,0,3
+2409069,263740,Roma,Juventus,0,0
+2409070,263740,Juventus,Sassuolo,2,0
+2409071,263740,Napoli,Bologna,1,2
+2409072,263740,Bologna,Juventus,0,5
+2409073,263740,Sassuolo,Roma,3,2
+2409074,263740,Bologna,Roma,1,3
+2409075,263740,Napoli,Juventus,3,3
+2409076,263740,Roma,Napoli,,
+2409077,263740,Sassuolo,Bologna,,
+2409078,263740,Napoli,Sassuolo,,
+2409079,263740,Juventus,Roma,,
+2409080,263740,Sassuolo,Juventus,,
+2409081,263740,Bologna,Napoli,,
+2409082,263740,Juventus,Bologna,,
+2409083,263740,Roma,Sassuolo,,
+2408334,263750,England,Argentina,1,0
+2408335,263750,Spain,France,2,0
+2408336,263750,France,England,1,3
+2408337,263750,Argentina,Brazil,2,1
+2408338,263750,Brazil,France,1,0
+2408339,263750,England,Spain,2,1
+2408340,263750,Spain,Brazil,1,1
+2408341,263750,France,Argentina,1,2
+2408342,263750,Argentina,Spain,1,0
+2408343,263750,Brazil,England,0,1
+2408344,263750,Argentina,England,,
+2408345,263750,France,Spain,,
+2408346,263750,England,France,,
+2408347,263750,Brazil,Argentina,,
+2408348,263750,France,Brazil,,
+2408349,263750,Spain,England,,
+2408350,263750,Brazil,Spain,,
+2408351,263750,Argentina,France,,
+2408352,263750,Spain,Argentina,,
+2408353,263750,England,Brazil,,
