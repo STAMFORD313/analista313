@@ -1,6 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 02/12/2026 02:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/12/2026 02:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Atlanta Hawks vs Philadelphia 76ers — 05/12 · 01:00
 

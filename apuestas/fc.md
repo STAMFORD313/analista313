@@ -1,6 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 02/12/2026 02:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/12/2026 02:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+
+## w1nkos vs Tesla — 02/12 · 02:48
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana w1nkos** @ **2.80** (Unibet) · prob 38% vs casas 31% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 88.600 partidos)  
+Goles esperados: w1nkos 3.84 · Tesla 4.06  
+Ganador: w1nkos 38% · empate 16% · Tesla 45%  
+Total: más de 7.5 goles 53% · menos 47%  
+Hándicap Tesla: −1.5 32% · −2.5 20%  
+🔎 **Claves**  
+• Forma: w1nkos ✅✅❌❌❌ | Tesla ❌✅✅✅✅  
+• Partidos: w1nkos 1514 | Tesla 1371  
+• Liga: World Cup B  
+• Unibet: 1 2.80 · X 4.25 · 2 1.81 (sin margen 31%/21%/48%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.80 (+7%) · Paf España 2.80 (+7%)  
 
 ## zaha vs Kosta — 02/12 · 02:50
 
