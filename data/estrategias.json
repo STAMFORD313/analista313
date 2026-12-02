@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-01 23:44",
- "n": 8120,
+ "fecha": "2026-12-02 00:13",
+ "n": 8121,
  "rentables": [
   {
    "segmento": "mercado=1X2 · cuota=≤1.5 · ventaja=<0",
@@ -400,11 +400,11 @@
   },
   {
    "segmento": "ventaja=5-15%",
-   "n": 1950,
-   "roi": -0.0843,
+   "n": 1951,
+   "roi": -0.0837,
    "se": 0.0328,
    "roi_antigua": -0.0791,
-   "roi_nueva": -0.0919,
+   "roi_nueva": -0.0906,
    "clv": -0.0138,
    "clv_se": 0.0106,
    "clv_n": 73
@@ -466,11 +466,11 @@
   },
   {
    "segmento": "mercado=1X2 · ventaja=5-15%",
-   "n": 1815,
-   "roi": -0.0809,
+   "n": 1816,
+   "roi": -0.0804,
    "se": 0.0345,
    "roi_antigua": -0.0735,
-   "roi_nueva": -0.0922,
+   "roi_nueva": -0.0908,
    "clv": -0.0131,
    "clv_se": 0.0094,
    "clv_n": 51
@@ -488,27 +488,27 @@
   },
   {
    "segmento": "deporte=🎮⚽ · mercado=1X2 · ventaja=5-15%",
-   "n": 1764,
-   "roi": -0.0779,
+   "n": 1765,
+   "roi": -0.0773,
    "se": 0.0352,
    "roi_antigua": -0.0673,
-   "roi_nueva": -0.0941
+   "roi_nueva": -0.0926
   },
   {
    "segmento": "deporte=🎮⚽ · ventaja=5-15%",
-   "n": 1764,
-   "roi": -0.0779,
+   "n": 1765,
+   "roi": -0.0773,
    "se": 0.0352,
    "roi_antigua": -0.0673,
-   "roi_nueva": -0.0941
+   "roi_nueva": -0.0926
   },
   {
    "segmento": "cuota=1.5-2",
-   "n": 2536,
-   "roi": -0.0396,
+   "n": 2537,
+   "roi": -0.0392,
    "se": 0.0177,
    "roi_antigua": -0.0698,
-   "roi_nueva": -0.0109,
+   "roi_nueva": -0.0102,
    "clv": -0.0215,
    "clv_se": 0.0032,
    "clv_n": 457
