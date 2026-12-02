@@ -35244,3 +35244,5 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 194098,134432,mouz-cs2-vs-fut-cs2-02-12-2026,2026-12-02T07:15:00.000+00:00,s,3,4226,PGL Major Singapore 2026,765,20832,MOUZ,FUT,1,de_ancient,20832,13.0,5.0
 194109,134436,spirit-vs-astralis-02-12-2026,2026-12-02T07:20:00.000+00:00,s,3,4226,PGL Major Singapore 2026,654,794,Spirit,Astralis,2,de_mirage,654,13.0,11.0
 194110,134436,spirit-vs-astralis-02-12-2026,2026-12-02T07:20:00.000+00:00,s,3,4226,PGL Major Singapore 2026,654,794,Spirit,Astralis,1,de_ancient,654,13.0,4.0
+194118,134439,legacy-br-vs-natus-vincere-02-12-2026,2026-12-02T09:30:00.000+00:00,s,3,4226,PGL Major Singapore 2026,8118,787,Legacy,Natus Vincere,2,de_mirage,787,13.0,2.0
+194119,134439,legacy-br-vs-natus-vincere-02-12-2026,2026-12-02T09:30:00.000+00:00,s,3,4226,PGL Major Singapore 2026,8118,787,Legacy,Natus Vincere,1,de_ancient,787,16.0,13.0

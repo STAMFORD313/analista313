@@ -1,26 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 02/12/2026 12:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Fortress vs MASONIC — 02/12 · 12:30
-
-👀 candidata · 🎮 CS2 · European Pro League Series 11 Play-In · **Gana Fortress** @ **3.80** (Thunderpick) · prob 27% vs casas 24% · ventaja +2%
-
-- ❌ Valor: ventaja +2% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo por mapa, 77.448 partidos)  
-Mapa: Fortress 36% · Serie BO3: Fortress 29% - 71% MASONIC  
-Casas: Fortress 24% · MASONIC 76%  
-🔎 **Claves**  
-• Elo: Fortress 1390 (83 series) | MASONIC 1544 (484 series)  
-• Forma: Fortress ❌✅✅❌✅ | MASONIC ❌❌❌✅❌  
-• H2H: 1: 0-1  
-• Torneo: European Pro League Series 11 Play-In (nivel C)  
-• Cambios de plantilla: Fortress  
-🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
-• Fortress gana 2-1: 14% → cuota justa 7.16  
-• MASONIC gana 2-1: 25% → cuota justa 4.02  
+Actualizado 02/12/2026 12:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## GamerLegion vs SAW — 03/12 · 12:00
 
