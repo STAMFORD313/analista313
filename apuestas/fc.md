@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 02/12/2026 19:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/12/2026 19:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Piljar vs Buu — 02/12 · 19:30
+## Lufy vs Buu — 02/12 · 20:06
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Buu** @ **3.35** (Unibet) · prob 37% vs casas 26% · ventaja +25%
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Buu** @ **1.85** (Unibet) · prob 67% vs casas 47% · ventaja +24%
 
-- ✅ Valor: ventaja +25% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 89.445 partidos)  
-Goles esperados: Piljar 4.89 · Buu 4.59  
-Ganador: Piljar 48% · empate 15% · Buu 37%  
-Total: más de 9.5 goles 48% · menos 52%  
-Hándicap Piljar: −1.5 35% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 89.469 partidos)  
+Goles esperados: Lufy 4.43 · Buu 6.13  
+Ganador: Lufy 21% · empate 12% · Buu 67%  
+Total: más de 10.5 goles 48% · menos 52%  
+Hándicap Buu: −1.5 52% · −2.5 40%  
 🔎 **Claves**  
-• Forma: Piljar ✅✅❌✅✅ | Buu ✅❌✅✅✅  
-• Partidos: Piljar 748 | Buu 985  
+• Forma: Lufy ❌❌❌❌✅ | Buu ❌✅✅✅✅  
+• Partidos: Lufy 1050 | Buu 986  
 • Liga: Champions League B 2x6  
-• Unibet: 1 1.44 · X 6.40 · 2 3.35 (sin margen 60%/14%/26%) · ventaja +25%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.35 (+25%) · Paf España 3.35 (+25%)  
+• Unibet: 1 2.18 · X 7.00 · 2 1.85 (sin margen 40%/13%/47%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.85 (+24%) · Paf España 1.85 (+24%)  
 
-## vivienne vs Han — 02/12 · 19:40
+## chevare vs lzrn — 02/12 · 20:10
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana vivienne** @ **2.16** (Unibet) · prob 57% vs casas 40% · ventaja +22%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana chevare** @ **2.16** (Unibet) · prob 58% vs casas 40% · ventaja +24%
 
-- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 89.445 partidos)  
-Goles esperados: vivienne 3.59 · Han 2.80  
-Ganador: vivienne 57% · empate 17% · Han 26%  
+📊 **Escenarios** (Poisson por jugador, 89.469 partidos)  
+Goles esperados: chevare 3.55 · lzrn 2.89  
+Ganador: chevare 58% · empate 17% · lzrn 25%  
 Total: más de 6.5 goles 46% · menos 54%  
-Hándicap vivienne: −1.5 38% · −2.5 24%  
+Hándicap chevare: −1.5 36% · −2.5 23%  
 🔎 **Claves**  
-• Forma: vivienne ✅✅➖❌✅ | Han ✅✅❌➖✅  
-• Partidos: vivienne 1139 | Han 267  
-• Liga: Europa League  
-• Unibet: 1 2.16 · X 4.25 · 2 2.23 (sin margen 40%/21%/39%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.16 (+22%) · Paf España 2.16 (+22%)  
+• Forma: chevare ❌❌➖✅✅ | lzrn ❌✅✅❌✅  
+• Partidos: chevare 783 | lzrn 999  
+• Liga: Premier League  
+• Unibet: 1 2.16 · X 3.80 · 2 2.35 (sin margen 40%/23%/37%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.16 (+24%) · Paf España 2.16 (+24%)  
 
-## Shinobu vs SDI — 02/12 · 19:46
+## malverz vs vivienne — 02/12 · 20:28
 
-👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana SDI** @ **2.88** (Unibet) · prob 43% vs casas 30% · ventaja +23%
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana vivienne** @ **2.28** (Unibet) · prob 51% vs casas 38% · ventaja +17%
 
-- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 89.445 partidos)  
-Goles esperados: Shinobu 3.08 · SDI 3.17  
-Ganador: Shinobu 38% · empate 19% · SDI 43%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap SDI: −1.5 28% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 89.469 partidos)  
+Goles esperados: malverz 3.06 · vivienne 3.71  
+Ganador: malverz 31% · empate 17% · vivienne 51%  
+Total: más de 6.5 goles 52% · menos 48%  
+Hándicap vivienne: −1.5 37% · −2.5 23%  
 🔎 **Claves**  
-• Forma: Shinobu ❌❌❌✅❌ | SDI ❌❌➖❌❌  
-• Partidos: Shinobu 1936 | SDI 884  
-• Liga: Copa America  
-• Unibet: 1 1.72 · X 4.70 · 2 2.88 (sin margen 51%/19%/30%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.88 (+23%) · Paf España 2.88 (+23%)  
+• Forma: malverz ❌➖✅❌❌ | vivienne ✅✅➖❌✅  
+• Partidos: malverz 315 | vivienne 1139  
+• Liga: Europa League  
+• Unibet: 1 2.02 · X 4.75 · 2 2.28 (sin margen 43%/18%/38%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.28 (+17%) · Paf España 2.28 (+17%)  
 

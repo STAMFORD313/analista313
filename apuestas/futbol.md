@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 02/12/2026 19:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/12/2026 19:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Chelsea vs Crystal Palace — 02/12 · 20:30
 
