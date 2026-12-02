@@ -35254,3 +35254,6 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 194119,134439,legacy-br-vs-natus-vincere-02-12-2026,2026-12-02T09:30:00.000+00:00,s,3,4226,PGL Major Singapore 2026,8118,787,Legacy,Natus Vincere,1,de_ancient,787,16.0,13.0
 194543,134600,envyus-vs-metizport-02-12-2026,2026-12-02T11:00:00.000+00:00,b,3,6287,Journey Winter 2026,781,1578,Envy,Metizport,2,de_ancient,781,13.0,6.0
 194544,134600,envyus-vs-metizport-02-12-2026,2026-12-02T11:00:00.000+00:00,b,3,6287,Journey Winter 2026,781,1578,Envy,Metizport,1,de_inferno,781,13.0,5.0
+194545,134601,inner-circle-esports-vs-nexus-02-12-2026,2026-12-02T11:00:00.000+00:00,b,3,6287,Journey Winter 2026,19186,326,Inner Circle,Nexus,3,de_ancient,326,13.0,10.0
+194546,134601,inner-circle-esports-vs-nexus-02-12-2026,2026-12-02T11:00:00.000+00:00,b,3,6287,Journey Winter 2026,19186,326,Inner Circle,Nexus,2,de_mirage,326,13.0,3.0
+194547,134601,inner-circle-esports-vs-nexus-02-12-2026,2026-12-02T11:00:00.000+00:00,b,3,6287,Journey Winter 2026,19186,326,Inner Circle,Nexus,1,de_anubis,19186,13.0,10.0

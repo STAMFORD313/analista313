@@ -89249,18 +89249,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2410189,263893,Shanghai Port,Shanghai Shenhua,3.0,1.0
 2410190,263893,Shanghai Shenhua,Shandong Taishan,,
 2410191,263893,Beijing Guoan,Chengdu Rongcheng,,
-2410586,263887,Atleti,Barcelona,2,0
-2410587,263887,Athletic Club,Real Madrid,0,2
-2410588,263887,Real Madrid,Atleti,0,0
-2410589,263887,Barcelona,Villarreal,1,1
-2410590,263887,Villarreal,Real Madrid,2,0
-2410591,263887,Atleti,Athletic Club,0,1
-2410592,263887,Athletic Club,Villarreal,2,1
-2410593,263887,Real Madrid,Barcelona,0,1
-2410594,263887,Barcelona,Athletic Club,3,1
-2410595,263887,Villarreal,Atleti,3,1
-2410596,263887,Barcelona,Atleti,2,1
-2410597,263887,Real Madrid,Athletic Club,1,0
+2410586,263887,Atleti,Barcelona,2.0,0.0
+2410587,263887,Athletic Club,Real Madrid,0.0,2.0
+2410588,263887,Real Madrid,Atleti,0.0,0.0
+2410589,263887,Barcelona,Villarreal,1.0,1.0
+2410590,263887,Villarreal,Real Madrid,2.0,0.0
+2410591,263887,Atleti,Athletic Club,0.0,1.0
+2410592,263887,Athletic Club,Villarreal,2.0,1.0
+2410593,263887,Real Madrid,Barcelona,0.0,1.0
+2410594,263887,Barcelona,Athletic Club,3.0,1.0
+2410595,263887,Villarreal,Atleti,3.0,1.0
+2410596,263887,Barcelona,Atleti,2.0,1.0
+2410597,263887,Real Madrid,Athletic Club,1.0,0.0
 2410598,263887,Atleti,Real Madrid,,
 2410599,263887,Villarreal,Barcelona,,
 2410600,263887,Real Madrid,Villarreal,,
@@ -89269,3 +89269,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2410603,263887,Barcelona,Real Madrid,,
 2410604,263887,Athletic Club,Barcelona,,
 2410605,263887,Atleti,Villarreal,,
+2410736,263867,France,England,3,5
+2410737,263867,Argentina,Spain,1,2
+2410738,263867,Spain,France,1,1
+2410739,263867,England,Germany,1,0
+2410740,263867,Germany,Spain,0,0
+2410741,263867,France,Argentina,3,4
+2410742,263867,Argentina,Germany,,
+2410743,263867,Spain,England,,
+2410744,263867,England,Argentina,,
+2410745,263867,Germany,France,,
+2410746,263867,England,France,,
+2410747,263867,Spain,Argentina,,
+2410748,263867,France,Spain,,
+2410749,263867,Germany,England,,
+2410750,263867,Spain,Germany,,
+2410751,263867,Argentina,France,,
+2410752,263867,Germany,Argentina,,
+2410753,263867,England,Spain,,
+2410754,263867,Argentina,England,,
+2410755,263867,France,Germany,,

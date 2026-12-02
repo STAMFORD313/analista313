@@ -1,6 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 02/12/2026 14:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/12/2026 15:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## GamerLegion vs SAW — 03/12 · 12:00
 
@@ -365,4 +365,134 @@ Casas: Isurus 22% · Galorys 78%
 🔫 **Kills esperados en la serie** (rango 80 %; mejor que la media de sus 10 últimas en 52.646 casos: log-loss 0.6819→0.6561; sin cuotas de props, solo referencia)  
 Isurus: atarax1a 33 (19-49) · rzk 32 (18-48) · dott1 32 (18-47) · RivoCS 31 (18-46) · deco 31 (17-46)  
 Galorys: gbb 38 (22-55) · tomate 37 (21-54) · detr0ittJ 36 (21-53) · destiny 35 (20-52) · PKL 30 (17-45)  
+
+## Overtake Sector vs Villainous — 04/12 · 03:00
+
+👀 candidata · 🎮 CS2 · ESL Challenger League Season 52: North America - Cup 4 · **Gana Villainous** @ **2.56** (Thunderpick) · prob 37% vs casas 36% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮 no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo por mapa, 77.485 partidos)  
+Mapa: Overtake Sector 59% · Serie BO3: Overtake Sector 62% - 38% Villainous  
+Casas: Overtake Sector 64% · Villainous 36%  
+🔎 **Claves**  
+• Elo: Overtake Sector 1520 (30 series) | Villainous 1428 (100 series)  
+• Forma: Overtake Sector ✅✅✅❌✅ | Villainous ❌❌❌✅❌  
+• H2H: 3: 3-0  
+• Torneo: ESL Challenger League Season 52: North America - Cup 4 (nivel B)  
+• Cambios de plantilla: ninguno  
+• Jugadores en forma (rating últimos 10 mapas): Overtake Sector: Umar 7.1, intra 6.3 | Villainous: Burglar 6.8, DYLAN 6.5  
+• Mapas (último año): Overtake Sector: fuerte mirage 75%, débil inferno 50% | Villainous: fuerte anubis 75%, débil inferno 22%  
+• Química de la plantilla: Overtake Sector: 36 mapas juntos de media | Villainous: 28 mapas juntos de media  
+🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
+• Overtake Sector gana 2-1: 25% → cuota justa 4.06 · casa 23%  
+• Villainous gana 2-1: 17% → cuota justa 5.72 · casa 16%  
+🔫 **Kills esperados en la serie** (rango 80 %; mejor que la media de sus 10 últimas en 52.646 casos: log-loss 0.6819→0.6561; sin cuotas de props, solo referencia)  
+Overtake Sector: Umar 36 (21-53) · jason 36 (21-53) · intra 35 (20-52) · 1corim 35 (20-51) · LEARSI 32 (19-48)  
+Villainous: sunko 36 (21-53) · Burglar 35 (20-51) · DYLAN 34 (19-50) · Jolts 32 (18-47) · bright 31 (18-46)  
+
+## Desi Boyz vs EMPIRE — 04/12 · 03:00
+
+👀 candidata · 🎮 CS2 · ESL Challenger League Season 52: North America - Cup 4 · **Gana EMPIRE** @ **1.68** (Thunderpick) · prob 61% vs casas 55% · ventaja +2%
+
+- ❌ Valor: ventaja +2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo por mapa, 77.485 partidos)  
+Mapa: Desi Boyz 38% · Serie BO3: Desi Boyz 33% - 67% EMPIRE  
+Casas: Desi Boyz 45% · EMPIRE 55%  
+🔎 **Claves**  
+• Elo: Desi Boyz 1297 (3 series) | EMPIRE 1428 (25 series)  
+• Forma: Desi Boyz ✅❌❌ | EMPIRE ❌❌✅✅❌  
+• H2H: 1: 0-1  
+• Torneo: ESL Challenger League Season 52: North America - Cup 4 (nivel B)  
+• Cambios de plantilla: ninguno  
+• Jugadores en forma (rating últimos 10 mapas): Desi Boyz: shooterxdd 6.6, mason 6.1 | EMPIRE: Walco 6.4, BAGEL 6.1  
+• Mapas (último año): Desi Boyz: pocos mapas | EMPIRE: fuerte inferno 43%, débil mirage 33%  
+• Química de la plantilla: Desi Boyz: 10 mapas juntos de media | EMPIRE: 17 mapas juntos de media  
+🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
+• Desi Boyz gana 2-1: 15% → cuota justa 6.57 · casa 18%  
+• EMPIRE gana 2-1: 25% → cuota justa 4.01 · casa 22%  
+🔫 **Kills esperados en la serie** (rango 80 %; mejor que la media de sus 10 últimas en 52.646 casos: log-loss 0.6819→0.6561; sin cuotas de props, solo referencia)  
+Desi Boyz: shooterxdd 35 (20-51) · mason 34 (19-50) · jsfeltner 31 (17-45) · taqi 30 (17-45) · MoMo 29 (17-44)  
+EMPIRE: c0c0 37 (21-55) · kmrn 35 (20-51) · Walco 34 (20-51) · Ahmoar 34 (20-51) · BAGEL 33 (19-49)  
+
+## Desi Boyz vs EMPIRE — 04/12 · 03:00
+
+👀 candidata · 🎮 CS2 · ESL Challenger League Season 52: North America - Cup 4 · **EMPIRE -1.5 mapas** @ **2.84** (Thunderpick) · prob 38% vs casas 32% · ventaja +8%
+
+- ❌ Valor: ventaja +8% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo por mapa, 77.485 partidos)  
+Mapa: Desi Boyz 38% · Serie BO3: Desi Boyz 33% - 67% EMPIRE  
+Casas: Desi Boyz 45% · EMPIRE 55%  
+🔎 **Claves**  
+• Elo: Desi Boyz 1297 (3 series) | EMPIRE 1428 (25 series)  
+• Forma: Desi Boyz ✅❌❌ | EMPIRE ❌❌✅✅❌  
+• H2H: 1: 0-1  
+• Torneo: ESL Challenger League Season 52: North America - Cup 4 (nivel B)  
+• Cambios de plantilla: ninguno  
+• Jugadores en forma (rating últimos 10 mapas): Desi Boyz: shooterxdd 6.6, mason 6.1 | EMPIRE: Walco 6.4, BAGEL 6.1  
+• Mapas (último año): Desi Boyz: pocos mapas | EMPIRE: fuerte inferno 43%, débil mirage 33%  
+• Química de la plantilla: Desi Boyz: 10 mapas juntos de media | EMPIRE: 17 mapas juntos de media  
+🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
+• Desi Boyz gana 2-1: 15% → cuota justa 6.57 · casa 18%  
+• EMPIRE gana 2-1: 25% → cuota justa 4.01 · casa 22%  
+🔫 **Kills esperados en la serie** (rango 80 %; mejor que la media de sus 10 últimas en 52.646 casos: log-loss 0.6819→0.6561; sin cuotas de props, solo referencia)  
+Desi Boyz: shooterxdd 35 (20-51) · mason 34 (19-50) · jsfeltner 31 (17-45) · taqi 30 (17-45) · MoMo 29 (17-44)  
+EMPIRE: c0c0 37 (21-55) · kmrn 35 (20-51) · Walco 34 (20-51) · Ahmoar 34 (20-51) · BAGEL 33 (19-49)  
+
+## LAG vs NuTorious — 04/12 · 03:00
+
+👀 candidata · 🎮 CS2 · ESL Challenger League Season 52: North America - Cup 4 · **Gana LAG** @ **1.10** (Thunderpick) · prob 84% vs casas 84% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo por mapa, 77.485 partidos)  
+Mapa: LAG 75% · Serie BO3: LAG 83% - 17% NuTorious  
+Casas: LAG 84% · NuTorious 16%  
+🔎 **Claves**  
+• Elo: LAG 1673 (255 series) | NuTorious 1384 (105 series)  
+• Forma: LAG ✅❌✅❌✅ | NuTorious ❌✅❌❌✅  
+• H2H: 2: 2-0  
+• Torneo: ESL Challenger League Season 52: North America - Cup 4 (nivel B)  
+• Cambios de plantilla: ninguno  
+• Jugadores en forma (rating últimos 10 mapas): LAG: SLIGHT 7.1, Cryptic 6.8 | NuTorious: cmrn 6.2, Fruitcupx 5.9  
+• Mapas (último año): LAG: fuerte nuke 80%, débil ancient 58% | NuTorious: fuerte mirage 43%, débil ancient 0%  
+• Química de la plantilla: LAG: 42 mapas juntos de media | NuTorious: 32 mapas juntos de media  
+🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
+• LAG gana 2-1: 21% → cuota justa 4.69 · casa 19%  
+• NuTorious gana 2-1: 7% → cuota justa 13.85 · casa 6%  
+🔫 **Kills esperados en la serie** (rango 80 %; mejor que la media de sus 10 últimas en 52.646 casos: log-loss 0.6819→0.6561; sin cuotas de props, solo referencia)  
+LAG: SLIGHT 36 (21-53) · Cryptic 35 (20-52) · Bwills 35 (20-51) · Sandman 34 (19-50) · djay 33 (19-49)  
+NuTorious: cmrn 32 (18-47) · Fruitcupx 32 (18-47) · bones 30 (17-45) · neight 29 (17-44) · Kermi 29 (16-43)  
+
+## Voca vs Wanted Goons — 04/12 · 03:00
+
+👀 candidata · 🎮 CS2 · ESL Challenger League Season 52: North America - Cup 4 · **Gana Voca** @ **1.02** (Thunderpick) · prob 92% vs casas 91% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo por mapa, 77.485 partidos)  
+Mapa: Voca 83% · Serie BO3: Voca 92% - 8% Wanted Goons  
+Casas: Voca 91% · Wanted Goons 9%  
+🔎 **Claves**  
+• Elo: Voca 1795 (112 series) | Wanted Goons 1369 (124 series)  
+• Forma: Voca ✅✅✅✅✅ | Wanted Goons ❌✅✅❌❌  
+• H2H: sin precedentes  
+• Torneo: ESL Challenger League Season 52: North America - Cup 4 (nivel B)  
+• Cambios de plantilla: ninguno  
+• Jugadores en forma (rating últimos 10 mapas): Voca: junior 6.7, dare 6.5 | Wanted Goons: killerPandas 6.7, Johan 6.4  
+• Mapas (último año): Voca: fuerte nuke 77%, débil cache 20% | Wanted Goons: fuerte mirage 57%, débil ancient 33%  
+• Química de la plantilla: Voca: 83 mapas juntos de media | Wanted Goons: 28 mapas juntos de media  
+🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
+• Voca gana 2-1: 15% → cuota justa 6.73 · casa 14%  
+• Wanted Goons gana 2-1: 3% → cuota justa 33.19  
+🔫 **Kills esperados en la serie** (rango 80 %; mejor que la media de sus 10 últimas en 52.646 casos: log-loss 0.6819→0.6561; sin cuotas de props, solo referencia)  
+Voca: junior 37 (21-55) · MarKE 36 (21-54) · dare 35 (20-52) · snav 34 (19-50) · nosraC 32 (18-48)  
+Wanted Goons: killerPandas 31 (18-46) · Johan 29 (16-43) · hibui 28 (16-42) · LUKE4k 26 (14-39) · febreeze 25 (14-38)  
 
