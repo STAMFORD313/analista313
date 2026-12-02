@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 02/12/2026 11:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/12/2026 11:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Sociedad vs Real Madrid — 02/12 · 19:00
 

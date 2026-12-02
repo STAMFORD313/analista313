@@ -1,6 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 02/12/2026 11:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/12/2026 11:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Envy vs Metizport — 02/12 · 12:00
 

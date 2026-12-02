@@ -89072,3 +89072,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2410563,263880,Al Hilal,Al Ahli,,
 2410564,263880,Gangwon FC,Al Hilal,,
 2410565,263880,Al Ittihad,FC Seoul,,
+2410826,263827,Brazil,Spain,2,2
+2410827,263827,Argentina,France,0,0
+2410828,263827,France,Brazil,0,3
+2410829,263827,Spain,England,1,0
+2410830,263827,England,France,0,1
+2410831,263827,Brazil,Argentina,3,0
+2410832,263827,Argentina,England,4,2
+2410833,263827,France,Spain,2,0
+2410834,263827,Spain,Argentina,,
+2410835,263827,England,Brazil,,
+2410836,263827,Spain,Brazil,,
+2410837,263827,France,Argentina,,
+2410838,263827,Brazil,France,,
+2410839,263827,England,Spain,,
+2410840,263827,France,England,,
+2410841,263827,Argentina,Brazil,,
+2410842,263827,England,Argentina,,
+2410843,263827,Spain,France,,
+2410844,263827,Argentina,Spain,,
+2410845,263827,Brazil,England,,
