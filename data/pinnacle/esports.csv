@@ -1504,61 +1504,64 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1641482839,2026-12-02 11:30:00+00:00,Dota 2 - DreamLeague,Xtreme,Nemesis,moneyline,,1.4878,2.7,,,,2026-12-02 11:13:55.524456+00:00
 1641482839,2026-12-02 11:30:00+00:00,Dota 2 - DreamLeague,Xtreme,Nemesis,spread,-1.5,2.68,1.495,,,,2026-12-02 11:13:55.524456+00:00
 1641482839,2026-12-02 11:30:00+00:00,Dota 2 - DreamLeague,Xtreme,Nemesis,total,2.5,,,,1.9434,1.8264,2026-12-02 11:13:55.524456+00:00
-1641482844,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,PVISION,Lynx,moneyline,,1.0104,11.04,,,,2026-12-02 13:44:44.590932+00:00
-1641482844,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,PVISION,Lynx,spread,-1.5,1.1439,4.51,,,,2026-12-02 13:44:44.590932+00:00
-1641482844,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,PVISION,Lynx,total,2.5,,,,4.22,1.1214,2026-12-02 13:44:44.590932+00:00
-1641518303,2026-12-03 07:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,QT DIG,LFT,moneyline,,1.5495,2.39,,,,2026-12-02 13:44:44.590932+00:00
-1641518303,2026-12-03 07:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,QT DIG,LFT,spread,-1.5,2.61,1.463,,,,2026-12-02 13:44:44.590932+00:00
-1641518303,2026-12-03 07:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,QT DIG,LFT,total,2.5,,,,1.9901,1.7874,2026-12-02 13:44:44.590932+00:00
-1641374558,2026-12-04 23:30:00+00:00,Call of Duty - Kick Off Classic,FaZe Vegas,Gentle Green,moneyline,,1.04,7.56,,,,2026-12-02 13:44:44.590932+00:00
-1641369589,2026-12-04 20:30:00+00:00,Call of Duty - Kick Off Classic,Cloud9 New York,M80 Boston,moneyline,,1.5263,2.39,,,,2026-12-02 13:44:44.590932+00:00
-1641408533,2026-12-03 18:30:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,MIR,CGN,moneyline,,3.02,1.3497,,,,2026-12-02 13:44:44.590932+00:00
-1641408533,2026-12-03 18:30:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,MIR,CGN,spread,1.5,1.6667,2.17,,,,2026-12-02 13:44:44.590932+00:00
-1641408533,2026-12-03 18:30:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,MIR,CGN,total,2.5,,,,2.12,1.6944,2026-12-02 13:44:44.590932+00:00
-1641408532,2026-12-03 16:00:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,Eintracht Frankfurt,Mandatory,moneyline,,1.7143,2.09,,,,2026-12-02 13:44:44.590932+00:00
-1641408532,2026-12-03 16:00:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,Eintracht Frankfurt,Mandatory,spread,-1.5,2.95,1.365,,,,2026-12-02 13:44:44.590932+00:00
-1641408532,2026-12-03 16:00:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,Eintracht Frankfurt,Mandatory,total,2.5,,,,1.9524,1.8197,2026-12-02 13:44:44.590932+00:00
-1641491489,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,Liquid,CyberHero,moneyline,,1.0634,8.23,,,,2026-12-02 13:44:44.590932+00:00
-1641491489,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,Liquid,CyberHero,spread,-1.5,1.3571,3.13,,,,2026-12-02 13:44:44.590932+00:00
-1641491489,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,Liquid,CyberHero,total,2.5,,,,3.22,1.2907,2026-12-02 13:44:44.590932+00:00
-1641369588,2026-12-04 19:00:00+00:00,Call of Duty - Kick Off Classic,Paris Gentle Mates,Huntsmen,moneyline,,1.05,6.99,,,,2026-12-02 13:44:44.590932+00:00
-1641376888,2026-12-04 22:00:00+00:00,Call of Duty - Kick Off Classic,OpTic Texas,OMiT Brooklyn,moneyline,,1.1,5.31,,,,2026-12-02 13:44:44.590932+00:00
-1641494335,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,OG,Tidebound,moneyline,,1.4,3.03,,,,2026-12-02 13:44:44.590932+00:00
-1641494335,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,OG,Tidebound,spread,-1.5,2.34,1.6329,,,,2026-12-02 13:44:44.590932+00:00
-1641494335,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,OG,Tidebound,total,2.5,,,,2.03,1.7576,2026-12-02 13:44:44.590932+00:00
-1641502098,2026-12-02 19:00:00+00:00,CS2 - ESEA Advanced Division Europe,eSuba,B8 Academy,moneyline,,2.49,1.5051,,,,2026-12-02 13:44:44.590932+00:00
-1641502098,2026-12-02 19:00:00+00:00,CS2 - ESEA Advanced Division Europe,eSuba,B8 Academy,spread,1.5,1.5208,2.45,,,,2026-12-02 13:44:44.590932+00:00
-1641502098,2026-12-02 19:00:00+00:00,CS2 - ESEA Advanced Division Europe,eSuba,B8 Academy,total,2.5,,,,2.08,1.7194,2026-12-02 13:44:44.590932+00:00
-1641410202,2026-12-03 18:30:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,UCAM,Barca,moneyline,,2.58,1.4717,,,,2026-12-02 13:44:44.590932+00:00
-1641410202,2026-12-03 18:30:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,UCAM,Barca,spread,1.5,1.5208,2.45,,,,2026-12-02 13:44:44.590932+00:00
-1641410202,2026-12-03 18:30:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,UCAM,Barca,total,2.5,,,,2.02,1.7634,2026-12-02 13:44:44.590932+00:00
-1641438284,2026-12-02 14:30:00+00:00,Valorant - EMEA Kickoff: Turkey Qualifier,Eternal Fire,PCIFIC,moneyline,,1.1706,4.39,,,,2026-12-02 13:44:44.590932+00:00
-1641438284,2026-12-02 14:30:00+00:00,Valorant - EMEA Kickoff: Turkey Qualifier,Eternal Fire,PCIFIC,spread,-1.5,1.7299,2.07,,,,2026-12-02 13:44:44.590932+00:00
-1641438284,2026-12-02 14:30:00+00:00,Valorant - EMEA Kickoff: Turkey Qualifier,Eternal Fire,PCIFIC,total,2.5,,,,2.43,1.5291,2026-12-02 13:44:44.590932+00:00
-1641482842,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,Spirit,IC x Insanity,moneyline,,1.0257,8.72,,,,2026-12-02 13:44:44.590932+00:00
-1641482842,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,Spirit,IC x Insanity,spread,-1.5,1.2451,3.5,,,,2026-12-02 13:44:44.590932+00:00
-1641482842,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,Spirit,IC x Insanity,total,2.5,,,,3.46,1.2041,2026-12-02 13:44:44.590932+00:00
-1641482843,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,Natus Vincere,Yellow Submarine,moneyline,,1.2874,3.69,,,,2026-12-02 13:44:44.590932+00:00
-1641482843,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,Natus Vincere,Yellow Submarine,spread,-1.5,2.03,1.8264,,,,2026-12-02 13:44:44.590932+00:00
-1641482843,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,Natus Vincere,Yellow Submarine,total,2.5,,,,2.18,1.6579,2026-12-02 13:44:44.590932+00:00
-1641369587,2026-12-04 19:00:00+00:00,Call of Duty - Kick Off Classic,Miami Heretics,G2 Minnesota,moneyline,,1.2381,3.55,,,,2026-12-02 13:44:44.590932+00:00
-1641494337,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,1W,Froglings,moneyline,,1.1348,5.88,,,,2026-12-02 13:44:44.590932+00:00
-1641494337,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,1W,Froglings,spread,-1.5,1.5618,2.5,,,,2026-12-02 13:44:44.590932+00:00
-1641494337,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,1W,Froglings,total,2.5,,,,2.72,1.4274,2026-12-02 13:44:44.590932+00:00
-1641482845,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,Aurora,PlayTime,moneyline,,1.1028,6.35,,,,2026-12-02 13:44:44.590932+00:00
-1641482845,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,Aurora,PlayTime,spread,-1.5,1.5236,2.54,,,,2026-12-02 13:44:44.590932+00:00
-1641482845,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,Aurora,PlayTime,total,2.5,,,,2.73,1.4032,2026-12-02 13:44:44.590932+00:00
-1641438285,2026-12-02 17:30:00+00:00,Valorant - EMEA Kickoff: Turkey Qualifier,Galatasaray,Fire Flux,moneyline,,2.48,1.5076,,,,2026-12-02 13:44:44.590932+00:00
-1641438285,2026-12-02 17:30:00+00:00,Valorant - EMEA Kickoff: Turkey Qualifier,Galatasaray,Fire Flux,spread,1.5,1.4854,2.54,,,,2026-12-02 13:44:44.590932+00:00
-1641438285,2026-12-02 17:30:00+00:00,Valorant - EMEA Kickoff: Turkey Qualifier,Galatasaray,Fire Flux,total,2.5,,,,2.0,1.7812,2026-12-02 13:44:44.590932+00:00
-1641369590,2026-12-04 23:30:00+00:00,Call of Duty - Kick Off Classic,Los Angeles Thieves,Carolina Royal Ravens,moneyline,,1.0667,6.27,,,,2026-12-02 13:44:44.590932+00:00
-1641410201,2026-12-03 16:00:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,NAVI Junior,F9 EICAR,moneyline,,1.4525,2.64,,,,2026-12-02 13:44:44.590932+00:00
-1641410201,2026-12-03 16:00:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,NAVI Junior,F9 EICAR,spread,-1.5,2.41,1.5376,,,,2026-12-02 13:44:44.590932+00:00
-1641410201,2026-12-03 16:00:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,NAVI Junior,F9 EICAR,total,2.5,,,,2.03,1.7576,2026-12-02 13:44:44.590932+00:00
-1641518304,2026-12-03 07:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,FENNEL,SCARZ,moneyline,,1.3937,2.84,,,,2026-12-02 13:44:44.590932+00:00
-1641518304,2026-12-03 07:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,FENNEL,SCARZ,spread,-1.5,2.26,1.6135,,,,2026-12-02 13:44:44.590932+00:00
-1641518304,2026-12-03 07:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,FENNEL,SCARZ,total,2.5,,,,2.08,1.7194,2026-12-02 13:44:44.590932+00:00
-1641376889,2026-12-04 22:00:00+00:00,Call of Duty - Kick Off Classic,Riyadh Falcons,Vancouver Surge,moneyline,,1.25,3.47,,,,2026-12-02 13:44:44.590932+00:00
-1641491488,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,GamerLegion,Rise,moneyline,,1.1799,4.92,,,,2026-12-02 13:44:44.590932+00:00
-1641491488,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,GamerLegion,Rise,spread,-1.5,1.7407,2.15,,,,2026-12-02 13:44:44.590932+00:00
-1641491488,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,GamerLegion,Rise,total,2.5,,,,2.44,1.5263,2026-12-02 13:44:44.590932+00:00
+1641482844,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,PVISION,Lynx,moneyline,,1.0104,11.04,,,,2026-12-02 14:14:46.442968+00:00
+1641482844,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,PVISION,Lynx,spread,-1.5,1.1439,4.51,,,,2026-12-02 14:14:46.442968+00:00
+1641482844,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,PVISION,Lynx,total,2.5,,,,4.22,1.1214,2026-12-02 14:14:46.442968+00:00
+1641518303,2026-12-03 07:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,QT DIG,LFT,moneyline,,1.5495,2.39,,,,2026-12-02 14:14:46.442968+00:00
+1641518303,2026-12-03 07:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,QT DIG,LFT,spread,-1.5,2.61,1.463,,,,2026-12-02 14:14:46.442968+00:00
+1641518303,2026-12-03 07:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,QT DIG,LFT,total,2.5,,,,1.9901,1.7874,2026-12-02 14:14:46.442968+00:00
+1641374558,2026-12-04 23:30:00+00:00,Call of Duty - Kick Off Classic,FaZe Vegas,Gentle Green,moneyline,,1.04,7.56,,,,2026-12-02 14:14:46.442968+00:00
+1641369589,2026-12-04 20:30:00+00:00,Call of Duty - Kick Off Classic,Cloud9 New York,M80 Boston,moneyline,,1.5263,2.39,,,,2026-12-02 14:14:46.442968+00:00
+1641408533,2026-12-03 18:30:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,MIR,CGN,moneyline,,3.02,1.3497,,,,2026-12-02 14:14:46.442968+00:00
+1641408533,2026-12-03 18:30:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,MIR,CGN,spread,1.5,1.6667,2.17,,,,2026-12-02 14:14:46.442968+00:00
+1641408533,2026-12-03 18:30:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,MIR,CGN,total,2.5,,,,2.12,1.6944,2026-12-02 14:14:46.442968+00:00
+1641408532,2026-12-03 16:00:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,Eintracht Frankfurt,Mandatory,moneyline,,1.7143,2.09,,,,2026-12-02 14:14:46.442968+00:00
+1641408532,2026-12-03 16:00:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,Eintracht Frankfurt,Mandatory,spread,-1.5,2.95,1.365,,,,2026-12-02 14:14:46.442968+00:00
+1641408532,2026-12-03 16:00:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,Eintracht Frankfurt,Mandatory,total,2.5,,,,1.9524,1.8197,2026-12-02 14:14:46.442968+00:00
+1641369588,2026-12-04 19:00:00+00:00,Call of Duty - Kick Off Classic,Paris Gentle Mates,Huntsmen,moneyline,,1.05,6.99,,,,2026-12-02 14:14:46.442968+00:00
+1641491489,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,Liquid,CyberHero,moneyline,,1.0634,8.23,,,,2026-12-02 14:14:46.442968+00:00
+1641491489,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,Liquid,CyberHero,spread,-1.5,1.3571,3.13,,,,2026-12-02 14:14:46.442968+00:00
+1641491489,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,Liquid,CyberHero,total,2.5,,,,3.22,1.2907,2026-12-02 14:14:46.442968+00:00
+1641376888,2026-12-04 22:00:00+00:00,Call of Duty - Kick Off Classic,OpTic Texas,OMiT Brooklyn,moneyline,,1.1,5.31,,,,2026-12-02 14:14:46.442968+00:00
+1641550138,2026-12-02 14:15:00+00:00,CS2 - ROG JOURNEY,Envy,Nexus,moneyline,,1.6061,2.35,,,,2026-12-02 14:14:46.442968+00:00
+1641550138,2026-12-02 14:15:00+00:00,CS2 - ROG JOURNEY,Envy,Nexus,spread,-1.5,2.77,1.4444,,,,2026-12-02 14:14:46.442968+00:00
+1641550138,2026-12-02 14:15:00+00:00,CS2 - ROG JOURNEY,Envy,Nexus,total,2.5,,,,2.05,1.7874,2026-12-02 14:14:46.442968+00:00
+1641494335,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,OG,Tidebound,moneyline,,1.4,3.03,,,,2026-12-02 14:14:46.442968+00:00
+1641494335,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,OG,Tidebound,spread,-1.5,2.34,1.6329,,,,2026-12-02 14:14:46.442968+00:00
+1641494335,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,OG,Tidebound,total,2.5,,,,2.03,1.7576,2026-12-02 14:14:46.442968+00:00
+1641502098,2026-12-02 19:00:00+00:00,CS2 - ESEA Advanced Division Europe,eSuba,B8 Academy,moneyline,,2.49,1.5051,,,,2026-12-02 14:14:46.442968+00:00
+1641502098,2026-12-02 19:00:00+00:00,CS2 - ESEA Advanced Division Europe,eSuba,B8 Academy,spread,1.5,1.5208,2.45,,,,2026-12-02 14:14:46.442968+00:00
+1641502098,2026-12-02 19:00:00+00:00,CS2 - ESEA Advanced Division Europe,eSuba,B8 Academy,total,2.5,,,,2.08,1.7194,2026-12-02 14:14:46.442968+00:00
+1641410202,2026-12-03 18:30:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,UCAM,Barca,moneyline,,2.58,1.4717,,,,2026-12-02 14:14:46.442968+00:00
+1641410202,2026-12-03 18:30:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,UCAM,Barca,spread,1.5,1.5208,2.45,,,,2026-12-02 14:14:46.442968+00:00
+1641410202,2026-12-03 18:30:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,UCAM,Barca,total,2.5,,,,2.02,1.7634,2026-12-02 14:14:46.442968+00:00
+1641438284,2026-12-02 14:30:00+00:00,Valorant - EMEA Kickoff: Turkey Qualifier,Eternal Fire,PCIFIC,moneyline,,1.1543,4.62,,,,2026-12-02 14:14:46.442968+00:00
+1641438284,2026-12-02 14:30:00+00:00,Valorant - EMEA Kickoff: Turkey Qualifier,Eternal Fire,PCIFIC,spread,-1.5,1.6849,2.13,,,,2026-12-02 14:14:46.442968+00:00
+1641438284,2026-12-02 14:30:00+00:00,Valorant - EMEA Kickoff: Turkey Qualifier,Eternal Fire,PCIFIC,total,2.5,,,,2.49,1.5051,2026-12-02 14:14:46.442968+00:00
+1641482842,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,Spirit,IC x Insanity,moneyline,,1.0257,8.72,,,,2026-12-02 14:14:46.442968+00:00
+1641482842,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,Spirit,IC x Insanity,spread,-1.5,1.2451,3.5,,,,2026-12-02 14:14:46.442968+00:00
+1641482842,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,Spirit,IC x Insanity,total,2.5,,,,3.46,1.2041,2026-12-02 14:14:46.442968+00:00
+1641482843,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,Natus Vincere,Yellow Submarine,moneyline,,1.2874,3.69,,,,2026-12-02 14:14:46.442968+00:00
+1641482843,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,Natus Vincere,Yellow Submarine,spread,-1.5,2.03,1.8264,,,,2026-12-02 14:14:46.442968+00:00
+1641482843,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,Natus Vincere,Yellow Submarine,total,2.5,,,,2.18,1.6579,2026-12-02 14:14:46.442968+00:00
+1641369587,2026-12-04 19:00:00+00:00,Call of Duty - Kick Off Classic,Miami Heretics,G2 Minnesota,moneyline,,1.2381,3.55,,,,2026-12-02 14:14:46.442968+00:00
+1641494337,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,1W,Froglings,moneyline,,1.1294,6.03,,,,2026-12-02 14:14:46.442968+00:00
+1641494337,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,1W,Froglings,spread,-1.5,1.5464,2.53,,,,2026-12-02 14:14:46.442968+00:00
+1641494337,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,1W,Froglings,total,2.5,,,,2.75,1.4202,2026-12-02 14:14:46.442968+00:00
+1641482845,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,Aurora,PlayTime,moneyline,,1.1028,6.35,,,,2026-12-02 14:14:46.442968+00:00
+1641482845,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,Aurora,PlayTime,spread,-1.5,1.5236,2.54,,,,2026-12-02 14:14:46.442968+00:00
+1641482845,2026-12-02 18:00:00+00:00,Dota 2 - DreamLeague,Aurora,PlayTime,total,2.5,,,,2.73,1.4032,2026-12-02 14:14:46.442968+00:00
+1641438285,2026-12-02 17:30:00+00:00,Valorant - EMEA Kickoff: Turkey Qualifier,Galatasaray,Fire Flux,moneyline,,2.48,1.5076,,,,2026-12-02 14:14:46.442968+00:00
+1641438285,2026-12-02 17:30:00+00:00,Valorant - EMEA Kickoff: Turkey Qualifier,Galatasaray,Fire Flux,spread,1.5,1.4854,2.54,,,,2026-12-02 14:14:46.442968+00:00
+1641438285,2026-12-02 17:30:00+00:00,Valorant - EMEA Kickoff: Turkey Qualifier,Galatasaray,Fire Flux,total,2.5,,,,2.0,1.7812,2026-12-02 14:14:46.442968+00:00
+1641369590,2026-12-04 23:30:00+00:00,Call of Duty - Kick Off Classic,Los Angeles Thieves,Carolina Royal Ravens,moneyline,,1.0667,6.27,,,,2026-12-02 14:14:46.442968+00:00
+1641410201,2026-12-03 16:00:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,NAVI Junior,F9 EICAR,moneyline,,1.4525,2.64,,,,2026-12-02 14:14:46.442968+00:00
+1641410201,2026-12-03 16:00:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,NAVI Junior,F9 EICAR,spread,-1.5,2.41,1.5376,,,,2026-12-02 14:14:46.442968+00:00
+1641410201,2026-12-03 16:00:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,NAVI Junior,F9 EICAR,total,2.5,,,,2.03,1.7576,2026-12-02 14:14:46.442968+00:00
+1641518304,2026-12-03 07:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,FENNEL,SCARZ,moneyline,,1.3937,2.84,,,,2026-12-02 14:14:46.442968+00:00
+1641518304,2026-12-03 07:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,FENNEL,SCARZ,spread,-1.5,2.26,1.6135,,,,2026-12-02 14:14:46.442968+00:00
+1641518304,2026-12-03 07:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,FENNEL,SCARZ,total,2.5,,,,2.08,1.7194,2026-12-02 14:14:46.442968+00:00
+1641376889,2026-12-04 22:00:00+00:00,Call of Duty - Kick Off Classic,Riyadh Falcons,Vancouver Surge,moneyline,,1.25,3.47,,,,2026-12-02 14:14:46.442968+00:00
+1641491488,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,GamerLegion,Rise,moneyline,,1.2128,4.44,,,,2026-12-02 14:14:46.442968+00:00
+1641491488,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,GamerLegion,Rise,spread,-1.5,1.7634,2.12,,,,2026-12-02 14:14:46.442968+00:00
+1641491488,2026-12-02 14:30:00+00:00,Dota 2 - DreamLeague,GamerLegion,Rise,total,2.5,,,,2.42,1.5348,2026-12-02 14:14:46.442968+00:00
