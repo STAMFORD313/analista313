@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-01 20:52",
+ "fecha": "2026-12-02 09:13",
  "bo3": {
   "1": {
    "próximos": 20,
@@ -26,11 +26,11 @@
      "VCT EMEA Kickoff MENA Qualifier Playoffs"
     ],
     [
-     "yfp-gaming-vs-oafs-01-12-2026",
+     "qor-vs-oafs-02-12-2026",
      "VCT 2027: Americas Kickoff: North America - Qualifier Playoffs"
     ],
     [
-     "cloud9-1-vs-qor-01-12-2026",
+     "cloud9-1-vs-yfp-gaming-02-12-2026",
      "VCT 2027: Americas Kickoff: North America - Qualifier Playoffs"
     ]
    ]
@@ -64,7 +64,7 @@
      "Esports Pro Circuit Season 4"
     ],
     [
-     "team-allied-vs-4ikibamboni-02-12-2026",
+     "zero-tenacity-dota-vs-team-synapse-02-12-2026",
      "Esports Pro Circuit Season 4"
     ]
    ]
@@ -115,19 +115,20 @@
   }
  },
  "kambi_esports": {
-  "Esports / Dota 2 / DreamLeague": 10,
-  "Esports / CS2 / PGL Major": 8,
+  "Esports / Dota 2 / DreamLeague": 12,
   "Esports / Call of Duty / CDL Stage 1": 8,
-  "Esports / Valorant / VCT: Americas Kick-Off NA Qual.": 4,
-  "Esports / Overwatch 2 / OWCS Finals": 4,
+  "Esports / CS2 / CCT European Series 16": 4,
+  "Esports / CS2 / PGL Major": 4,
+  "Esports / CS2 / ROG Journey": 4,
   "Esports / Valorant / VCT: EMEA Kick-Off EU Qual.": 4,
   "Esports / CS2 / Svenska Elitserien": 4,
-  "Esports / CS2 / ROG Journey": 3,
-  "Esports / CS2 / CROSSFIRE": 2,
-  "Esports / CS2 / European Pro League": 2,
+  "Esports / Valorant / VCT: Pacific Kick-Off Japan Qual.": 3,
+  "Esports / CS2 / CCT European Series 15": 3,
+  "Esports / Valorant / VCT: EMEA Kick-Off Turkey Qual.": 2,
+  "Esports / Valorant / VCT: Americas Kick-Off NA Qual.": 2,
   "Esports / Valorant / VCT: Americas Kick-Off Brazil Qual.": 2,
-  "Esports / CS2 / CCT European Series 15": 1,
-  "Esports / Valorant / VCT: Pacific Kick-Off Japan Qual.": 1,
+  "Esports / CS2 / United21": 1,
+  "Esports / CS2 / European Pro League": 1,
   "Esports / CS2 / DACH CS Masters": 1
  }
 }
