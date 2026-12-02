@@ -89685,16 +89685,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2410259,263897,Brazil,Argentina,0.0,3.0
 2410260,263897,Argentina,Colombia,2.0,3.0
 2410261,263897,Uruguay,Ecuador,0.0,1.0
-2410942,263894,France,Spain,2,1
-2410943,263894,England,Argentina,0,1
-2410944,263894,Argentina,France,0,2
-2410945,263894,Spain,Brazil,2,2
-2410946,263894,Brazil,Argentina,1,1
-2410947,263894,France,England,1,0
-2410948,263894,England,Brazil,3,1
-2410949,263894,Argentina,Spain,2,0
-2410950,263894,Spain,England,3,0
-2410951,263894,Brazil,France,1,1
+2410942,263894,France,Spain,2.0,1.0
+2410943,263894,England,Argentina,0.0,1.0
+2410944,263894,Argentina,France,0.0,2.0
+2410945,263894,Spain,Brazil,2.0,2.0
+2410946,263894,Brazil,Argentina,1.0,1.0
+2410947,263894,France,England,1.0,0.0
+2410948,263894,England,Brazil,3.0,1.0
+2410949,263894,Argentina,Spain,2.0,0.0
+2410950,263894,Spain,England,3.0,0.0
+2410951,263894,Brazil,France,1.0,1.0
 2410952,263894,Spain,France,,
 2410953,263894,Argentina,England,,
 2410954,263894,France,Argentina,,
@@ -89705,3 +89705,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2410959,263894,Spain,Argentina,,
 2410960,263894,England,Spain,,
 2410961,263894,France,Brazil,,
+2410606,263881,Porto,Sporting CP,1,2
+2410607,263881,Braga,Vitoria SC,1,1
+2410608,263881,Vitoria SC,Porto,1,1
+2410609,263881,Sporting CP,Benfica,1,1
+2410610,263881,Benfica,Vitoria SC,2,2
+2410611,263881,Porto,Braga,1,1
+2410612,263881,Braga,Benfica,2,0
+2410613,263881,Vitoria SC,Sporting CP,4,2
+2410614,263881,Sporting CP,Braga,2,3
+2410615,263881,Benfica,Porto,2,1
+2410616,263881,Sporting CP,Porto,0,1
+2410617,263881,Vitoria SC,Braga,1,1
+2410618,263881,Porto,Vitoria SC,,
+2410619,263881,Benfica,Sporting CP,,
+2410620,263881,Vitoria SC,Benfica,,
+2410621,263881,Braga,Porto,,
+2410622,263881,Benfica,Braga,,
+2410623,263881,Sporting CP,Vitoria SC,,
+2410624,263881,Braga,Sporting CP,,
+2410625,263881,Porto,Benfica,,
