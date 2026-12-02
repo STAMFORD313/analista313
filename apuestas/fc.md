@@ -1,97 +1,44 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 02/12/2026 02:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/12/2026 03:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## w1nkos vs Tesla — 02/12 · 02:48
+## Kosta vs nicky — 02/12 · 03:26
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana w1nkos** @ **2.80** (Unibet) · prob 38% vs casas 31% · ventaja +7%
+👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana Kosta** @ **3.10** (Unibet) · prob 35% vs casas 28% · ventaja +9%
 
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 88.600 partidos)  
-Goles esperados: w1nkos 3.84 · Tesla 4.06  
-Ganador: w1nkos 38% · empate 16% · Tesla 45%  
-Total: más de 7.5 goles 53% · menos 47%  
-Hándicap Tesla: −1.5 32% · −2.5 20%  
+📊 **Escenarios** (Poisson por jugador, 88.621 partidos)  
+Goles esperados: Kosta 4.41 · nicky 4.92  
+Ganador: Kosta 35% · empate 15% · nicky 50%  
+Total: más de 9.5 goles 46% · menos 54%  
+Hándicap nicky: −1.5 37% · −2.5 25%  
 🔎 **Claves**  
-• Forma: w1nkos ✅✅❌❌❌ | Tesla ❌✅✅✅✅  
-• Partidos: w1nkos 1514 | Tesla 1371  
-• Liga: World Cup B  
-• Unibet: 1 2.80 · X 4.25 · 2 1.81 (sin margen 31%/21%/48%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.80 (+7%) · Paf España 2.80 (+7%)  
-
-## zaha vs Kosta — 02/12 · 02:50
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana zaha** @ **1.15** (cuota justa (sin casa)) · prob 87% vs casas 87% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 88.539 partidos)  
-Goles esperados: zaha 7.41 · Kosta 3.81  
-Ganador: zaha 87% · empate 6% · Kosta 7%  
-Total: más de 11.5 goles 44% · menos 56%  
-Hándicap zaha: −1.5 73% · −2.5 62%  
-🔎 **Claves**  
-• Forma: zaha ✅✅❌✅✅ | Kosta ❌✅✅✅❌  
-• Partidos: zaha 489 | Kosta 401  
+• Forma: Kosta ❌➖❌❌✅ | nicky ❌✅➖❌✅  
+• Partidos: Kosta 405 | nicky 485  
 • Liga: LaLiga 2x6  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+• Unibet: 1 3.10 · X 5.80 · 2 1.56 (sin margen 28%/15%/56%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.10 (+9%) · Paf España 3.10 (+9%)  
 
-## tizzy vs ssstasonn — 02/12 · 02:51
+## DangerDim77 vs RossFCDK — 02/12 · 03:28
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.07** (cuota justa (sin casa)) · prob 94% vs casas 94% · ventaja +0%
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana DangerDim77** @ **2.70** (Unibet) · prob 44% vs casas 32% · ventaja +18%
 
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 88.539 partidos)  
-Goles esperados: tizzy 5.98 · ssstasonn 1.90  
-Ganador: tizzy 94% · empate 4% · ssstasonn 2%  
-Total: más de 7.5 goles 53% · menos 47%  
-Hándicap tizzy: −1.5 82% · −2.5 71%  
+📊 **Escenarios** (Poisson por jugador, 88.621 partidos)  
+Goles esperados: DangerDim77 3.22 · RossFCDK 2.98  
+Ganador: DangerDim77 44% · empate 19% · RossFCDK 38%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap DangerDim77: −1.5 30% · −2.5 18%  
 🔎 **Claves**  
-• Forma: tizzy ✅❌✅❌✅ | ssstasonn ❌❌❌✅✅  
-• Partidos: tizzy 659 | ssstasonn 1471  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## kkikus vs tizzy — 02/12 · 03:03
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.13** (cuota justa (sin casa)) · prob 88% vs casas 88% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 88.539 partidos)  
-Goles esperados: kkikus 2.00 · tizzy 5.03  
-Ganador: kkikus 5% · empate 7% · tizzy 88%  
-Total: más de 7.5 goles 41% · menos 59%  
-Hándicap tizzy: −1.5 71% · −2.5 57%  
-🔎 **Claves**  
-• Forma: kkikus ❌❌✅❌❌ | tizzy ✅❌✅❌✅  
-• Partidos: kkikus 1370 | tizzy 659  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## ssstasonn vs Grellz — 02/12 · 03:03
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Grellz** @ **1.19** (cuota justa (sin casa)) · prob 84% vs casas 84% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 88.563 partidos)  
-Goles esperados: ssstasonn 2.00 · Grellz 4.67  
-Ganador: ssstasonn 7% · empate 9% · Grellz 84%  
-Total: más de 6.5 goles 50% · menos 50%  
-Hándicap Grellz: −1.5 67% · −2.5 51%  
-🔎 **Claves**  
-• Forma: ssstasonn ❌✅✅➖❌ | Grellz ❌❌✅❌❌  
-• Partidos: ssstasonn 1473 | Grellz 1287  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+• Forma: DangerDim77 ❌➖❌❌✅ | RossFCDK ✅❌✅✅➖  
+• Partidos: DangerDim77 778 | RossFCDK 724  
+• Liga: Champions League A  
+• Unibet: 1 2.70 · X 3.40 · 2 2.05 (sin margen 32%/26%/42%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.70 (+18%) · Paf España 2.70 (+18%)  
 
 ## Kosta vs zaha — 02/12 · 03:44
 
