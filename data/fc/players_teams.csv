@@ -88772,18 +88772,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2409501,263794,Arsenal,Man City,,
 2409502,263794,Juventus,Arsenal,,
 2409503,263794,Sporting CP,B Dortmund,,
-2409104,263742,Man City,Real Madrid,0,0
-2409105,263742,Boca Juniors,River Plate,3,1
-2409106,263742,River Plate,Man City,1,0
-2409107,263742,Real Madrid,Paris,1,0
-2409108,263742,Paris,River Plate,0,1
-2409109,263742,Man City,Boca Juniors,2,2
-2409110,263742,Boca Juniors,Paris,4,0
-2409111,263742,River Plate,Real Madrid,2,0
-2409112,263742,Real Madrid,Boca Juniors,1,1
-2409113,263742,Paris,Man City,1,4
-2409114,263742,Real Madrid,Man City,0,0
-2409115,263742,River Plate,Boca Juniors,2,2
+2409104,263742,Man City,Real Madrid,0.0,0.0
+2409105,263742,Boca Juniors,River Plate,3.0,1.0
+2409106,263742,River Plate,Man City,1.0,0.0
+2409107,263742,Real Madrid,Paris,1.0,0.0
+2409108,263742,Paris,River Plate,0.0,1.0
+2409109,263742,Man City,Boca Juniors,2.0,2.0
+2409110,263742,Boca Juniors,Paris,4.0,0.0
+2409111,263742,River Plate,Real Madrid,2.0,0.0
+2409112,263742,Real Madrid,Boca Juniors,1.0,1.0
+2409113,263742,Paris,Man City,1.0,4.0
+2409114,263742,Real Madrid,Man City,0.0,0.0
+2409115,263742,River Plate,Boca Juniors,2.0,2.0
 2409116,263742,Man City,River Plate,,
 2409117,263742,Paris,Real Madrid,,
 2409118,263742,River Plate,Paris,,
@@ -88792,16 +88792,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2409121,263742,Real Madrid,River Plate,,
 2409122,263742,Boca Juniors,Real Madrid,,
 2409123,263742,Man City,Paris,,
-2408374,263752,Napoli,Sassuolo,0,2
-2408375,263752,Roma,Bologna,1,0
-2408376,263752,Bologna,Napoli,0,2
-2408377,263752,Sassuolo,Juventus,1,2
-2408378,263752,Juventus,Bologna,3,0
-2408379,263752,Napoli,Roma,2,0
-2408380,263752,Roma,Juventus,2,2
-2408381,263752,Bologna,Sassuolo,3,0
-2408382,263752,Sassuolo,Roma,0,1
-2408383,263752,Juventus,Napoli,2,1
+2408374,263752,Napoli,Sassuolo,0.0,2.0
+2408375,263752,Roma,Bologna,1.0,0.0
+2408376,263752,Bologna,Napoli,0.0,2.0
+2408377,263752,Sassuolo,Juventus,1.0,2.0
+2408378,263752,Juventus,Bologna,3.0,0.0
+2408379,263752,Napoli,Roma,2.0,0.0
+2408380,263752,Roma,Juventus,2.0,2.0
+2408381,263752,Bologna,Sassuolo,3.0,0.0
+2408382,263752,Sassuolo,Roma,0.0,1.0
+2408383,263752,Juventus,Napoli,2.0,1.0
 2408384,263752,Sassuolo,Napoli,,
 2408385,263752,Bologna,Roma,,
 2408386,263752,Napoli,Bologna,,
