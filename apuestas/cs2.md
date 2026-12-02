@@ -1,6 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 02/12/2026 21:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/12/2026 22:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## MOUZ vs 100 Thieves — 03/12 · 05:00
 
@@ -573,4 +573,24 @@ Casas: Voca 91% · Wanted Goons 9%
 🔫 **Kills esperados en la serie** (rango 80 %; mejor que la media de sus 10 últimas en 52.646 casos: log-loss 0.6819→0.6561; sin cuotas de props, solo referencia)  
 Voca: junior 37 (21-55) · MarKE 36 (21-54) · dare 35 (20-52) · snav 34 (19-50) · nosraC 32 (18-48)  
 Wanted Goons: killerPandas 31 (18-46) · Johan 29 (16-43) · hibui 28 (16-42) · LUKE4k 26 (14-39) · febreeze 25 (14-38)  
+
+## Glitch vs MASONIC — 04/12 · 10:00
+
+👀 candidata · 🎮 CS2 · European Pro League Series 11 Play-In · **Gana MASONIC** @ **1.95** (Thunderpick) · prob 48% vs casas 47% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo por mapa, 77.503 partidos)  
+Mapa: Glitch 52% · Serie BO3: Glitch 52% - 48% MASONIC  
+Casas: Glitch 53% · MASONIC 47%  
+🔎 **Claves**  
+• Elo: Glitch 1574 (7 series) | MASONIC 1557 (482 series)  
+• Forma: Glitch ✅✅❌✅✅ | MASONIC ❌❌✅❌✅  
+• H2H: sin precedentes  
+• Torneo: European Pro League Series 11 Play-In (nivel C)  
+• Cambios de plantilla: ninguno  
+🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
+• Glitch gana 2-1: 23% → cuota justa 4.41  
+• MASONIC gana 2-1: 21% → cuota justa 4.69  
 
