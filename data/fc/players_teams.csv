@@ -89329,18 +89329,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2410209,263895,Ajax,Twente,,
 2410210,263895,Feyenoord,Ajax,,
 2410211,263895,PSV,AZ Alkmaar,,
-2411082,263819,Roma,Juventus,1,1
-2412188,263819,Sassuolo,Napoli,1,1
-2412189,263819,Napoli,Roma,1,2
-2411085,263819,Juventus,Bologna,1,2
-2412190,263819,Bologna,Napoli,3,0
-2411087,263819,Roma,Sassuolo,0,0
-2411088,263819,Sassuolo,Bologna,4,1
-2412191,263819,Napoli,Juventus,2,0
-2411090,263819,Juventus,Sassuolo,1,1
-2411091,263819,Bologna,Roma,1,1
-2411092,263819,Juventus,Roma,1,1
-2412192,263819,Napoli,Sassuolo,1,1
+2411082,263819,Roma,Juventus,1.0,1.0
+2412188,263819,Sassuolo,Napoli,1.0,1.0
+2412189,263819,Napoli,Roma,1.0,2.0
+2411085,263819,Juventus,Bologna,1.0,2.0
+2412190,263819,Bologna,Napoli,3.0,0.0
+2411087,263819,Roma,Sassuolo,0.0,0.0
+2411088,263819,Sassuolo,Bologna,4.0,1.0
+2412191,263819,Napoli,Juventus,2.0,0.0
+2411090,263819,Juventus,Sassuolo,1.0,1.0
+2411091,263819,Bologna,Roma,1.0,1.0
+2411092,263819,Juventus,Roma,1.0,1.0
+2412192,263819,Napoli,Sassuolo,1.0,1.0
 2412193,263819,Roma,Napoli,,
 2411095,263819,Bologna,Juventus,,
 2412194,263819,Napoli,Bologna,,
@@ -89349,16 +89349,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2412195,263819,Juventus,Napoli,,
 2411100,263819,Sassuolo,Juventus,,
 2411101,263819,Roma,Bologna,,
-2410882,263888,Fenerbahce,Salzburg,4,0
-2410883,263888,Porto,Aston Villa,0,0
-2410884,263888,Aston Villa,Fenerbahce,0,2
-2410885,263888,Salzburg,Roma,1,1
-2410886,263888,Roma,Aston Villa,3,2
-2410887,263888,Fenerbahce,Porto,0,0
-2410888,263888,Porto,Roma,1,2
-2410889,263888,Aston Villa,Salzburg,1,0
-2410890,263888,Salzburg,Porto,0,2
-2410891,263888,Roma,Fenerbahce,0,2
+2410882,263888,Fenerbahce,Salzburg,4.0,0.0
+2410883,263888,Porto,Aston Villa,0.0,0.0
+2410884,263888,Aston Villa,Fenerbahce,0.0,2.0
+2410885,263888,Salzburg,Roma,1.0,1.0
+2410886,263888,Roma,Aston Villa,3.0,2.0
+2410887,263888,Fenerbahce,Porto,0.0,0.0
+2410888,263888,Porto,Roma,1.0,2.0
+2410889,263888,Aston Villa,Salzburg,1.0,0.0
+2410890,263888,Salzburg,Porto,0.0,2.0
+2410891,263888,Roma,Fenerbahce,0.0,2.0
 2410892,263888,Salzburg,Fenerbahce,,
 2410893,263888,Aston Villa,Porto,,
 2410894,263888,Fenerbahce,Aston Villa,,
@@ -89369,3 +89369,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2410899,263888,Salzburg,Aston Villa,,
 2410900,263888,Porto,Salzburg,,
 2410901,263888,Fenerbahce,Roma,,
+2411022,263877,Sporting CP,Man City,2,3
+2411023,263877,Juventus,B Dortmund,2,0
+2411024,263877,B Dortmund,Sporting CP,1,1
+2411025,263877,Man City,Arsenal,2,3
+2411026,263877,Arsenal,B Dortmund,1,5
+2411027,263877,Sporting CP,Juventus,3,0
+2411028,263877,Juventus,Arsenal,1,2
+2411029,263877,B Dortmund,Man City,2,1
+2411030,263877,Man City,Juventus,3,1
+2411031,263877,Arsenal,Sporting CP,2,1
+2411032,263877,Man City,Sporting CP,5,0
+2411033,263877,B Dortmund,Juventus,0,5
+2411034,263877,Sporting CP,B Dortmund,,
+2411035,263877,Arsenal,Man City,,
+2411036,263877,B Dortmund,Arsenal,,
+2411037,263877,Juventus,Sporting CP,,
+2411038,263877,Arsenal,Juventus,,
+2411039,263877,Man City,B Dortmund,,
+2411040,263877,Juventus,Man City,,
+2411041,263877,Sporting CP,Arsenal,,

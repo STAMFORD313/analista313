@@ -35258,4 +35258,10 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 194546,134601,inner-circle-esports-vs-nexus-02-12-2026,2026-12-02T11:00:00.000+00:00,b,3,6287,Journey Winter 2026,19186,326,Inner Circle,Nexus,2,de_mirage,326,13.0,3.0
 194547,134601,inner-circle-esports-vs-nexus-02-12-2026,2026-12-02T11:00:00.000+00:00,b,3,6287,Journey Winter 2026,19186,326,Inner Circle,Nexus,1,de_anubis,19186,13.0,10.0
 194104,134434,aurora-gaming-vs-1win-02-12-2026,2026-12-02T11:40:00.000+00:00,s,3,4226,PGL Major Singapore 2026,3598,238,Aurora,1win,1,de_cache,238,19.0,17.0
+194365,134541,butterfly-vs-xmeta-02-12-2026,2026-12-02T12:00:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,24855,25571,Butterfly,XMETA,3,de_cache,25571,16.0,12.0
+194366,134541,butterfly-vs-xmeta-02-12-2026,2026-12-02T12:00:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,24855,25571,Butterfly,XMETA,2,de_nuke,25571,13.0,11.0
+194367,134541,butterfly-vs-xmeta-02-12-2026,2026-12-02T12:00:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,24855,25571,Butterfly,XMETA,1,de_mirage,24855,13.0,4.0
+195214,134987,johnny-speeds-vs-baks-esports-02-12-2026,2026-12-02T12:25:00.000+00:00,b,3,5631,CCT Europe 2026 Series 16,9847,2924,Johnny Speeds,BAKS,3,de_nuke,9847,13.0,11.0
+195215,134987,johnny-speeds-vs-baks-esports-02-12-2026,2026-12-02T12:25:00.000+00:00,b,3,5631,CCT Europe 2026 Series 16,9847,2924,Johnny Speeds,BAKS,2,de_cache,2924,13.0,11.0
+195216,134987,johnny-speeds-vs-baks-esports-02-12-2026,2026-12-02T12:25:00.000+00:00,b,3,5631,CCT Europe 2026 Series 16,9847,2924,Johnny Speeds,BAKS,1,de_inferno,9847,13.0,3.0
 194107,134435,furia-vs-nip-02-12-2026,2026-12-02T13:00:00.000+00:00,s,3,4226,PGL Major Singapore 2026,648,785,FURIA,Ninjas in Pyjamas,1,de_ancient,648,13.0,11.0
