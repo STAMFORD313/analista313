@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 02/12/2026 03:45 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/12/2026 04:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Los Angeles Rams vs Kansas City Chiefs — 04/12 · 02:15
 
