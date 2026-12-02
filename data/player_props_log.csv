@@ -34518,3 +34518,119 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-02,Brentford vs Arsenal,Ezri Konsa,To Get a Card,0.5,4.4,0.2273,0.0258,0,0.0,0
 2026-12-02,Brentford vs Arsenal,Bruno Guimarães,To Score,0.5,5.5,0.1818,0.1441,1,0.0,0
 2026-12-02,Brentford vs Arsenal,Jurriën Timber,Player's shots on target,0.5,3.9,0.2564,0.0895,0,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Giuliano Simeone,To Get a Card,0.5,3.0,0.3333,0.1399,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Julián Álvarez,To give an assist,0.5,5.5,0.1818,0.1983,1,1.0,1
+2026-12-02,Barcelona vs Ath Madrid,Gerard Martín,To Get a Card,0.5,3.7,0.2703,0.1134,1,1.0,1
+2026-12-02,Barcelona vs Ath Madrid,Anthony Gordon,To score at least 3 goals,2.5,41.0,0.0244,0.003,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Marcos Llorente,To Get a Card,0.5,3.1,0.3226,0.1682,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Giuliano Simeone,To score at least 2 goals,1.5,51.0,0.0196,0.0108,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Julián Álvarez,To Get a Card,0.5,3.6,0.2778,0.0615,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Pablo Barrios,To Get a Card,0.5,3.6,0.2778,0.0854,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Karim Adeyemi,To give an assist,0.5,2.95,0.339,0.0319,0,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Karim Adeyemi,To Score,0.5,2.85,0.3509,0.0711,0,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Raphinha,Player's shots on target,2.5,2.95,0.339,0.1117,1,2.0,0
+2026-12-02,Barcelona vs Ath Madrid,Julián Álvarez,To score at least 2 goals,1.5,11.0,0.0909,0.0397,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,David Hancko,To Score,0.5,12.0,0.0833,0.0268,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Anthony Gordon,Player's shots on target,1.5,2.75,0.3636,0.2548,1,1.0,0
+2026-12-02,Barcelona vs Ath Madrid,Giuliano Simeone,Player's shots on target,0.5,2.7,0.3704,0.3105,1,1.0,1
+2026-12-02,Barcelona vs Ath Madrid,Karim Adeyemi,To Get a Card,0.5,3.5,0.2857,0.0452,0,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Karim Adeyemi,Player's shots on target,0.5,1.36,0.7353,0.167,0,1.0,1
+2026-12-02,Barcelona vs Ath Madrid,Pedri,To score at least 2 goals,1.5,46.0,0.0217,0.0018,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Johnny Cardoso,To Get a Card,0.5,3.3,0.303,0.0494,0,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Lamine Yamal,Player's shots on target,0.5,1.06,0.9434,0.6686,1,2.0,1
+2026-12-02,Barcelona vs Ath Madrid,David Hancko,To Get a Card,0.5,3.5,0.2857,0.1028,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,João Cancelo,To give an assist,0.5,5.0,0.2,0.0322,0,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Pablo Barrios,Player's shots on target,0.5,4.1,0.2439,0.267,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Lamine Yamal,To score at least 2 goals,1.5,4.8,0.2083,0.08,1,1.0,0
+2026-12-02,Barcelona vs Ath Madrid,Lamine Yamal,To score at least 3 goals,2.5,16.0,0.0625,0.0119,1,1.0,0
+2026-12-02,Barcelona vs Ath Madrid,Julián Álvarez,Player's shots on target,0.5,1.34,0.7463,0.6301,1,1.0,1
+2026-12-02,Barcelona vs Ath Madrid,Lamine Yamal,To Get a Card,0.5,4.1,0.2439,0.1399,1,1.0,1
+2026-12-02,Barcelona vs Ath Madrid,Koke,To Score,0.5,11.0,0.0909,0.0532,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Raphinha,Player's shots on target,3.5,5.5,0.1818,0.0303,1,2.0,0
+2026-12-02,Barcelona vs Ath Madrid,Brian Farinas,To score at least 2 goals,1.5,61.0,0.0164,0.0004,0,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Marcos Llorente,Player's shots on target,0.5,4.7,0.2128,0.2383,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Gerard Martín,To give an assist,0.5,9.0,0.1111,0.0268,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Rodri,To score at least 2 goals,1.5,67.0,0.0149,0.004,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Robin Le Normand,To give an assist,0.5,16.0,0.0625,0.0309,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,David Hancko,Player's shots on target,0.5,5.3,0.1887,0.1719,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Koke,To give an assist,0.5,9.5,0.1053,0.0453,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Anthony Gordon,Player's shots on target,2.5,6.0,0.1667,0.0756,1,1.0,0
+2026-12-02,Barcelona vs Ath Madrid,Karim Adeyemi,Player's shots on target,2.5,6.5,0.1538,0.0009,0,1.0,0
+2026-12-02,Barcelona vs Ath Madrid,Johnny Cardoso,To give an assist,0.5,10.5,0.0952,0.0157,0,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Eric García,Player's shots on target,0.5,3.7,0.2703,0.1732,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Eric García,To give an assist,0.5,9.0,0.1111,0.03,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Eric García,To score at least 2 goals,1.5,91.0,0.011,0.0012,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Pau Cubarsí,To score at least 2 goals,1.5,76.0,0.0132,0.0002,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,João Cancelo,To Get a Card,0.5,3.7,0.2703,0.0516,0,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Koke,Player's shots on target,0.5,5.0,0.2,0.1885,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Gerard Martín,To score at least 2 goals,1.5,81.0,0.0123,0.001,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Pablo Barrios,To score at least 2 goals,1.5,91.0,0.011,0.0022,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Julián Álvarez,Player's shots on target,2.5,6.25,0.16,0.0793,1,1.0,0
+2026-12-02,Barcelona vs Ath Madrid,Marcos Llorente,To score at least 2 goals,1.5,121.0,0.0083,0.001,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,João Cancelo,To score at least 2 goals,1.5,81.0,0.0123,0.0006,0,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Marcos Llorente,To give an assist,0.5,8.5,0.1176,0.0541,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Lamine Yamal,Player's shots on target,3.5,5.75,0.1739,0.0261,1,2.0,0
+2026-12-02,Barcelona vs Ath Madrid,Robin Le Normand,Player's shots on target,0.5,5.5,0.1818,0.1437,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,David Hancko,To give an assist,0.5,16.0,0.0625,0.0487,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Johnny Cardoso,Player's shots on target,0.5,5.2,0.1923,0.0862,0,1.0,1
+2026-12-02,Barcelona vs Ath Madrid,Pau Cubarsí,Player's shots on target,0.5,3.7,0.2703,0.0965,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Giuliano Simeone,Player's shots on target,1.5,10.0,0.1,0.0542,1,1.0,0
+2026-12-02,Barcelona vs Ath Madrid,Pau Cubarsí,To give an assist,0.5,9.0,0.1111,0.0628,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Pablo Barrios,To give an assist,0.5,9.0,0.1111,0.0766,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Álex Baena,To score at least 3 goals,2.5,111.0,0.009,0.0008,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Álex Baena,To give an assist,0.5,5.3,0.1887,0.1694,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Raphinha,Player's shots on target,1.5,1.62,0.6173,0.3224,1,2.0,1
+2026-12-02,Barcelona vs Ath Madrid,Brian Farinas,To give an assist,0.5,7.5,0.1333,0.0124,0,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Álex Baena,To Get a Card,0.5,3.1,0.3226,0.1889,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Gerard Martín,Player's shots on target,0.5,3.8,0.2632,0.1406,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Robin Le Normand,To Score,0.5,12.0,0.0833,0.0541,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Anthony Gordon,To Get a Card,0.5,3.7,0.2703,0.1104,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Anthony Gordon,To Score,0.5,2.65,0.3774,0.2443,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Anthony Gordon,To score at least 2 goals,1.5,10.0,0.1,0.0326,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Anthony Gordon,To give an assist,0.5,3.3,0.303,0.1476,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Giuliano Simeone,To Score,0.5,5.75,0.1739,0.1435,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Karim Adeyemi,To score at least 3 goals,2.5,51.0,0.0196,0.0001,0,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Brian Farinas,To Score,0.5,6.75,0.1481,0.0276,0,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Julián Álvarez,To Score,0.5,2.75,0.3636,0.2683,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Raphinha,To Score,0.5,1.65,0.6061,0.5123,1,1.0,1
+2026-12-02,Barcelona vs Ath Madrid,Raphinha,To score at least 2 goals,1.5,4.2,0.2381,0.1621,1,1.0,0
+2026-12-02,Barcelona vs Ath Madrid,Eric García,To Get a Card,0.5,3.6,0.2778,0.1368,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Raphinha,To Get a Card,0.5,3.7,0.2703,0.1462,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Álex Baena,Player's shots on target,1.5,4.7,0.2128,0.1034,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Raphinha,To give an assist,0.5,3.2,0.3125,0.1268,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Álex Baena,To score at least 2 goals,1.5,21.0,0.0476,0.0135,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Giuliano Simeone,To give an assist,0.5,5.2,0.1923,0.092,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,João Cancelo,Player's shots on target,0.5,3.3,0.303,0.1005,0,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Gerard Martín,To Score,0.5,8.0,0.125,0.0454,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Johnny Cardoso,To Score,0.5,11.5,0.087,0.0321,0,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Karim Adeyemi,Player's shots on target,1.5,2.9,0.3448,0.0148,0,1.0,0
+2026-12-02,Barcelona vs Ath Madrid,Álex Baena,To Score,0.5,3.8,0.2632,0.16,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Raphinha,To score at least 3 goals,2.5,13.0,0.0769,0.0364,1,1.0,0
+2026-12-02,Barcelona vs Ath Madrid,Lamine Yamal,To Score,0.5,1.8,0.5556,0.3723,1,1.0,1
+2026-12-02,Barcelona vs Ath Madrid,Julián Álvarez,Player's shots on target,1.5,2.85,0.3509,0.2623,1,1.0,0
+2026-12-02,Barcelona vs Ath Madrid,Rodri,To Get a Card,0.5,3.3,0.303,0.1298,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Lamine Yamal,To give an assist,0.5,2.4,0.4167,0.3638,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Koke,To Get a Card,0.5,3.0,0.3333,0.1246,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Rodri,Player's shots on target,0.5,3.4,0.2941,0.2333,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Marcos Llorente,To Score,0.5,11.0,0.0909,0.0445,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Karim Adeyemi,To score at least 2 goals,1.5,11.0,0.0909,0.0026,0,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Pedri,To Get a Card,0.5,4.0,0.25,0.0872,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Pedri,To give an assist,0.5,4.3,0.2326,0.1955,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,João Cancelo,To Score,0.5,7.5,0.1333,0.0336,0,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Raphinha,Player's shots on target,0.5,1.05,0.9524,0.6861,1,2.0,1
+2026-12-02,Barcelona vs Ath Madrid,Pau Cubarsí,To Score,0.5,7.5,0.1333,0.0206,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Julián Álvarez,To score at least 3 goals,2.5,51.0,0.0196,0.004,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Robin Le Normand,To Get a Card,0.5,2.9,0.3448,0.2217,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Brian Farinas,To Get a Card,0.5,3.7,0.2703,0.0229,0,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Álex Baena,Player's shots on target,0.5,1.8,0.5556,0.4189,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Eric García,To Score,0.5,8.0,0.125,0.0489,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Anthony Gordon,Player's shots on target,0.5,1.32,0.7576,0.6226,1,1.0,1
+2026-12-02,Barcelona vs Ath Madrid,Rodri,To give an assist,0.5,4.6,0.2174,0.082,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Pau Cubarsí,To Get a Card,0.5,3.5,0.2857,0.1174,1,1.0,1
+2026-12-02,Barcelona vs Ath Madrid,Pablo Barrios,To Score,0.5,9.5,0.1053,0.0655,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Brian Farinas,Player's shots on target,0.5,3.15,0.3175,0.0773,0,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Pedri,To Score,0.5,5.6,0.1786,0.06,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Lamine Yamal,Player's shots on target,2.5,3.0,0.3333,0.1005,1,2.0,0
+2026-12-02,Barcelona vs Ath Madrid,Rodri,To Score,0.5,7.0,0.1429,0.0877,1,0.0,0
+2026-12-02,Barcelona vs Ath Madrid,Lamine Yamal,Player's shots on target,1.5,1.65,0.6061,0.3026,1,2.0,1
+2026-12-02,Barcelona vs Ath Madrid,Pedri,Player's shots on target,0.5,2.85,0.3509,0.2093,1,0.0,0
