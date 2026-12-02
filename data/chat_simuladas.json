@@ -5173,5 +5173,47 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261202105953324326",
+  "creada": "2026-12-02 10:59:53.324368+00:00",
+  "titulo": "Barrido · Combinada cuota 8.5",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-12-02 17:00:00+00:00",
+    "home": "Kalamata",
+    "away": "PAOK",
+    "txt": "Gana PAOK",
+    "odds": 1.54,
+    "p": 0.6679
+   },
+   {
+    "code": null,
+    "start": "2026-12-02 19:45:00+00:00",
+    "home": "Grays Athletic",
+    "away": "Witham Town",
+    "txt": "Gana Witham Town",
+    "odds": 2.1,
+    "p": 0.4883
+   },
+   {
+    "src": "esports:cs2",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-03 22:00:00+00:00",
+    "home": "Turma do Pagode",
+    "away": "Low Cortisol BR",
+    "txt": "Gana Low Cortisol BR",
+    "odds": 2.64,
+    "p": 0.40312525252525244
+   }
+  ],
+  "odds": 8.54,
+  "p": 0.13147348401371714,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
