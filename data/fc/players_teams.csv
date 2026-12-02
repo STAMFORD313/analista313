@@ -89757,3 +89757,43 @@ id,tournament_id,club1,club2,ht1,ht2
 2410109,263864,River Plate,Boca Juniors,,
 2410110,263864,Racing Club,Boca Juniors,,
 2410111,263864,Racing Club,River Plate,,
+2411162,263824,Chelsea,Liverpool,2,1
+2411163,263824,Arsenal,Man City,1,2
+2411164,263824,Man City,Chelsea,1,0
+2411165,263824,Liverpool,Tottenham,2,2
+2411166,263824,Tottenham,Man City,2,0
+2411167,263824,Chelsea,Arsenal,0,0
+2411168,263824,Arsenal,Tottenham,3,2
+2411169,263824,Man City,Liverpool,0,0
+2411170,263824,Liverpool,Arsenal,1,2
+2411171,263824,Tottenham,Chelsea,1,2
+2411172,263824,Liverpool,Chelsea,,
+2411173,263824,Man City,Arsenal,,
+2411174,263824,Chelsea,Man City,,
+2411175,263824,Tottenham,Liverpool,,
+2411176,263824,Man City,Tottenham,,
+2411177,263824,Arsenal,Chelsea,,
+2411178,263824,Tottenham,Arsenal,,
+2411179,263824,Liverpool,Man City,,
+2411180,263824,Arsenal,Liverpool,,
+2411181,263824,Chelsea,Tottenham,,
+2410962,263896,Bologna,Roma,1,2
+2410963,263896,Napoli,Sassuolo,1,0
+2410964,263896,Sassuolo,Bologna,2,1
+2410965,263896,Roma,Juventus,2,1
+2410966,263896,Juventus,Sassuolo,2,0
+2410967,263896,Bologna,Napoli,1,1
+2410968,263896,Napoli,Juventus,1,1
+2410969,263896,Sassuolo,Roma,0,3
+2410970,263896,Roma,Napoli,,
+2410971,263896,Juventus,Bologna,,
+2410972,263896,Roma,Bologna,,
+2410973,263896,Sassuolo,Napoli,,
+2410974,263896,Bologna,Sassuolo,,
+2410975,263896,Juventus,Roma,,
+2410976,263896,Sassuolo,Juventus,,
+2410977,263896,Napoli,Bologna,,
+2410978,263896,Juventus,Napoli,,
+2410979,263896,Roma,Sassuolo,,
+2410980,263896,Napoli,Roma,,
+2410981,263896,Bologna,Juventus,,

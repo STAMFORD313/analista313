@@ -1,80 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 03/12/2026 00:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 03/12/2026 00:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Totti vs Lumix — 03/12 · 00:26
+## RossFCDK vs R0ge — 03/12 · 00:56
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Lumix** @ **1.94** (Unibet) · prob 59% vs casas 45% · ventaja +14%
-
-- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 89.672 partidos)  
-Goles esperados: Totti 2.50 · Lumix 3.23  
-Ganador: Totti 23% · empate 18% · Lumix 59%  
-Total: más de 5.5 goles 51% · menos 49%  
-Hándicap Lumix: −1.5 37% · −2.5 22%  
-🔎 **Claves**  
-• Forma: Totti ➖✅❌➖❌ | Lumix ❌❌✅✅✅  
-• Partidos: Totti 1367 | Lumix 1375  
-• Liga: Premier League  
-• Unibet: 1 2.95 · X 3.40 · 2 1.94 (sin margen 30%/26%/45%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.94 (+14%) · Paf España 1.94 (+14%)  
-
-## Taz vs Ganger_29 — 03/12 · 00:38
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Taz** @ **2.25** (Unibet) · prob 51% vs casas 39% · ventaja +14%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana R0ge** @ **2.63** (Unibet) · prob 43% vs casas 33% · ventaja +14%
 
 - ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 89.692 partidos)  
-Goles esperados: Taz 3.87 · Ganger_29 2.99  
-Ganador: Taz 51% · empate 17% · Ganger_29 32%  
-Total: más de 6.5 goles 53% · menos 47%  
-Hándicap Taz: −1.5 40% · −2.5 26%  
+📊 **Escenarios** (Poisson por jugador, 89.714 partidos)  
+Goles esperados: RossFCDK 2.13 · R0ge 2.26  
+Ganador: RossFCDK 34% · empate 23% · R0ge 43%  
+Total: más de 4.5 goles 45% · menos 55%  
+Hándicap R0ge: −1.5 25% · −2.5 12%  
 🔎 **Claves**  
-• Forma: Taz ❌➖✅❌❌ | Ganger_29 ✅❌✅✅➖  
-• Partidos: Taz 1372 | Ganger_29 1215  
-• Liga: Premier League  
-• Unibet: 1 2.25 · X 3.95 · 2 2.20 (sin margen 39%/22%/39%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.25 (+14%) · Paf España 2.25 (+14%)  
+• Forma: RossFCDK ✅❌❌✅❌ | R0ge ✅❌✅❌✅  
+• Partidos: RossFCDK 748 | R0ge 807  
+• Liga: World Cup A  
+• Unibet: 1 2.14 · X 3.30 · 2 2.63 (sin margen 41%/26%/33%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.63 (+14%) · Paf España 2.63 (+14%)  
 
-## Lumix vs Hyper — 03/12 · 00:38
+## R0ge vs Inquisitor — 03/12 · 01:08
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Lumix** @ **1.98** (Unibet) · prob 57% vs casas 44% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Inquisitor** @ **2.40** (Unibet) · prob 45% vs casas 36% · ventaja +9%
 
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 89.692 partidos)  
-Goles esperados: Lumix 3.67 · Hyper 3.02  
-Ganador: Lumix 57% · empate 17% · Hyper 26%  
-Total: más de 6.5 goles 50% · menos 50%  
-Hándicap Lumix: −1.5 37% · −2.5 23%  
-🔎 **Claves**  
-• Forma: Lumix ✅✅✅❌✅ | Hyper ❌✅❌❌❌  
-• Partidos: Lumix 1377 | Hyper 872  
-• Liga: Premier League  
-• Unibet: 1 1.98 · X 3.70 · 2 2.70 (sin margen 44%/24%/32%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.98 (+12%) · Paf España 1.98 (+12%)  
-
-## Lumix vs Ganger_29 — 03/12 · 00:50
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Lumix** @ **2.17** (Unibet) · prob 53% vs casas 40% · ventaja +15%
-
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +9% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 89.692 partidos)  
-Goles esperados: Lumix 3.17 · Ganger_29 2.48  
-Ganador: Lumix 53% · empate 19% · Ganger_29 28%  
-Total: más de 5.5 goles 50% · menos 50%  
-Hándicap Lumix: −1.5 36% · −2.5 22%  
+📊 **Escenarios** (Poisson por jugador, 89.714 partidos)  
+Goles esperados: R0ge 1.87 · Inquisitor 2.24  
+Ganador: R0ge 31% · empate 23% · Inquisitor 45%  
+Total: más de 4.5 goles 39% · menos 61%  
+Hándicap Inquisitor: −1.5 28% · −2.5 14%  
 🔎 **Claves**  
-• Forma: Lumix ✅✅✅❌✅ | Ganger_29 ✅❌✅✅➖  
-• Partidos: Lumix 1377 | Ganger_29 1215  
-• Liga: Premier League  
-• Unibet: 1 2.17 · X 2.85 · 2 2.95 (sin margen 40%/30%/29%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.17 (+15%) · Paf España 2.17 (+15%)  
+• Forma: R0ge ✅❌✅❌✅ | Inquisitor ✅✅✅➖➖  
+• Partidos: R0ge 807 | Inquisitor 944  
+• Liga: World Cup A  
+• Unibet: 1 2.50 · X 2.95 · 2 2.40 (sin margen 35%/29%/36%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.40 (+9%) · Paf España 2.40 (+9%)  
 

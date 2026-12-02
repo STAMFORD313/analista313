@@ -4384,3 +4384,7 @@ Point Spread - Including Overtime,LA Clippers,OT_ONE,4.5,1.96,2026-12-02T06:41:3
 Point Spread - Including Overtime,Minnesota Timberwolves,OT_TWO,-4.5,1.85,2026-12-02T06:41:30.246041+00:00,2026-12-03T03:30Z,LA Clippers,Minnesota Timberwolves
 Moneyline - Including Overtime,LA Clippers,OT_ONE,,2.63,2026-12-02T06:41:30.246041+00:00,2026-12-03T03:30Z,LA Clippers,Minnesota Timberwolves
 Moneyline - Including Overtime,Minnesota Timberwolves,OT_TWO,,1.49,2026-12-02T06:41:30.246041+00:00,2026-12-03T03:30Z,LA Clippers,Minnesota Timberwolves
+Moneyline - Including Overtime,Miami Heat,OT_ONE,,1.21,2026-12-02T23:47:48.427372+00:00,2026-12-04T00:30Z,Miami Heat,Washington Wizards
+Moneyline - Including Overtime,Washington Wizards,OT_TWO,,4.4,2026-12-02T23:47:48.427372+00:00,2026-12-04T00:30Z,Miami Heat,Washington Wizards
+Point Spread - Including Overtime,Miami Heat,OT_ONE,-10.5,1.93,2026-12-02T23:47:48.427372+00:00,2026-12-04T00:30Z,Miami Heat,Washington Wizards
+Point Spread - Including Overtime,Washington Wizards,OT_TWO,10.5,1.88,2026-12-02T23:47:48.427372+00:00,2026-12-04T00:30Z,Miami Heat,Washington Wizards

@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 03/12/2026 00:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 03/12/2026 00:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## New England Revolution vs Philadelphia Union — 03/12 · 01:00
 
