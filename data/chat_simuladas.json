@@ -5129,5 +5129,49 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261202075923873543",
+  "creada": "2026-12-02 07:59:23.873583+00:00",
+  "titulo": "Barrido · Combinada cuota 13.1",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-12-02 22:00:00+00:00",
+    "home": "Deportivo Recoleta",
+    "away": "Sportivo Luqueno",
+    "txt": "Gana Sportivo Luqueno",
+    "odds": 2.18,
+    "p": 0.4708
+   },
+   {
+    "src": "espn:nba",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-03 00:00:00+00:00",
+    "home": "Philadelphia 76ers",
+    "away": "Denver Nuggets",
+    "txt": "Gana Philadelphia 76ers",
+    "odds": 2.86,
+    "p": 0.40356023310023315
+   },
+   {
+    "src": "espn:nfl",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-04 01:15:00+00:00",
+    "home": "Los Angeles Rams",
+    "away": "Kansas City Chiefs",
+    "txt": "Gana Los Angeles Rams",
+    "odds": 2.1,
+    "p": 0.50379
+   }
+  ],
+  "odds": 13.09,
+  "p": 0.09571816430964308,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
