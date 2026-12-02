@@ -89469,14 +89469,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2410919,263890,Paris,Atleti,,
 2410920,263890,Liverpool,Paris,,
 2410921,263890,Real Madrid,Bayern Munchen,,
-2409852,263834,Argentina,England,1,2
-2409853,263834,Spain,Germany,0,4
-2409854,263834,Germany,Argentina,1,4
-2409855,263834,England,France,1,1
-2409856,263834,France,Germany,5,0
-2409857,263834,Argentina,Spain,2,1
-2409858,263834,Spain,France,4,2
-2409859,263834,Germany,England,2,1
+2409852,263834,Argentina,England,1.0,2.0
+2409853,263834,Spain,Germany,0.0,4.0
+2409854,263834,Germany,Argentina,1.0,4.0
+2409855,263834,England,France,1.0,1.0
+2409856,263834,France,Germany,5.0,0.0
+2409857,263834,Argentina,Spain,2.0,1.0
+2409858,263834,Spain,France,4.0,2.0
+2409859,263834,Germany,England,2.0,1.0
 2409860,263834,England,Spain,,
 2409861,263834,France,Argentina,,
 2409862,263834,England,Argentina,,
@@ -89489,14 +89489,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2409869,263834,England,Germany,,
 2409870,263834,Spain,England,,
 2409871,263834,Argentina,France,,
-2410756,263871,Sporting CP,Juventus,0,2
-2410757,263871,Man City,B Dortmund,0,3
-2410758,263871,B Dortmund,Sporting CP,1,2
-2410759,263871,Juventus,Arsenal,2,2
-2410760,263871,Arsenal,B Dortmund,2,4
-2410761,263871,Sporting CP,Man City,4,3
-2410762,263871,Man City,Arsenal,0,1
-2410763,263871,B Dortmund,Juventus,1,1
+2410756,263871,Sporting CP,Juventus,0.0,2.0
+2410757,263871,Man City,B Dortmund,0.0,3.0
+2410758,263871,B Dortmund,Sporting CP,1.0,2.0
+2410759,263871,Juventus,Arsenal,2.0,2.0
+2410760,263871,Arsenal,B Dortmund,2.0,4.0
+2410761,263871,Sporting CP,Man City,4.0,3.0
+2410762,263871,Man City,Arsenal,0.0,1.0
+2410763,263871,B Dortmund,Juventus,1.0,1.0
 2410764,263871,Juventus,Man City,,
 2410765,263871,Arsenal,Sporting CP,,
 2410766,263871,Juventus,Sporting CP,,
@@ -89509,16 +89509,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2410773,263871,Juventus,B Dortmund,,
 2410774,263871,Man City,Juventus,,
 2410775,263871,Sporting CP,Arsenal,,
-2411042,263879,Fenerbahce,Galatasaray,4,3
-2411043,263879,Trabzonspor,Besiktas,2,2
-2411044,263879,Besiktas,Fenerbahce,4,3
-2411045,263879,Galatasaray,Basaksehir,2,1
-2411046,263879,Basaksehir,Besiktas,1,2
-2411047,263879,Fenerbahce,Trabzonspor,1,1
-2411048,263879,Trabzonspor,Basaksehir,2,1
-2411049,263879,Besiktas,Galatasaray,2,3
-2411050,263879,Galatasaray,Trabzonspor,3,1
-2411051,263879,Basaksehir,Fenerbahce,2,1
+2411042,263879,Fenerbahce,Galatasaray,4.0,3.0
+2411043,263879,Trabzonspor,Besiktas,2.0,2.0
+2411044,263879,Besiktas,Fenerbahce,4.0,3.0
+2411045,263879,Galatasaray,Basaksehir,2.0,1.0
+2411046,263879,Basaksehir,Besiktas,1.0,2.0
+2411047,263879,Fenerbahce,Trabzonspor,1.0,1.0
+2411048,263879,Trabzonspor,Basaksehir,2.0,1.0
+2411049,263879,Besiktas,Galatasaray,2.0,3.0
+2411050,263879,Galatasaray,Trabzonspor,3.0,1.0
+2411051,263879,Basaksehir,Fenerbahce,2.0,1.0
 2411052,263879,Galatasaray,Fenerbahce,,
 2411053,263879,Besiktas,Trabzonspor,,
 2411054,263879,Fenerbahce,Besiktas,,
