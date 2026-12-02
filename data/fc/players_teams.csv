@@ -89369,18 +89369,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2410899,263888,Salzburg,Aston Villa,,
 2410900,263888,Porto,Salzburg,,
 2410901,263888,Fenerbahce,Roma,,
-2411022,263877,Sporting CP,Man City,2,3
-2411023,263877,Juventus,B Dortmund,2,0
-2411024,263877,B Dortmund,Sporting CP,1,1
-2411025,263877,Man City,Arsenal,2,3
-2411026,263877,Arsenal,B Dortmund,1,5
-2411027,263877,Sporting CP,Juventus,3,0
-2411028,263877,Juventus,Arsenal,1,2
-2411029,263877,B Dortmund,Man City,2,1
-2411030,263877,Man City,Juventus,3,1
-2411031,263877,Arsenal,Sporting CP,2,1
-2411032,263877,Man City,Sporting CP,5,0
-2411033,263877,B Dortmund,Juventus,0,5
+2411022,263877,Sporting CP,Man City,2.0,3.0
+2411023,263877,Juventus,B Dortmund,2.0,0.0
+2411024,263877,B Dortmund,Sporting CP,1.0,1.0
+2411025,263877,Man City,Arsenal,2.0,3.0
+2411026,263877,Arsenal,B Dortmund,1.0,5.0
+2411027,263877,Sporting CP,Juventus,3.0,0.0
+2411028,263877,Juventus,Arsenal,1.0,2.0
+2411029,263877,B Dortmund,Man City,2.0,1.0
+2411030,263877,Man City,Juventus,3.0,1.0
+2411031,263877,Arsenal,Sporting CP,2.0,1.0
+2411032,263877,Man City,Sporting CP,5.0,0.0
+2411033,263877,B Dortmund,Juventus,0.0,5.0
 2411034,263877,Sporting CP,B Dortmund,,
 2411035,263877,Arsenal,Man City,,
 2411036,263877,B Dortmund,Arsenal,,
@@ -89389,3 +89389,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2411039,263877,Man City,B Dortmund,,
 2411040,263877,Juventus,Man City,,
 2411041,263877,Sporting CP,Arsenal,,
+2409832,263833,Liverpool,Chelsea,1,4
+2409833,263833,Tottenham,Man City,1,3
+2409834,263833,Man City,Liverpool,2,1
+2409835,263833,Chelsea,Arsenal,1,0
+2409836,263833,Arsenal,Man City,3,2
+2409837,263833,Liverpool,Tottenham,1,0
+2409838,263833,Tottenham,Arsenal,3,2
+2409839,263833,Man City,Chelsea,6,1
+2409840,263833,Chelsea,Tottenham,2,1
+2409841,263833,Arsenal,Liverpool,2,0
+2409842,263833,Chelsea,Liverpool,2,0
+2409843,263833,Man City,Tottenham,0,1
+2409844,263833,Liverpool,Man City,2,3
+2409845,263833,Arsenal,Chelsea,2,0
+2409846,263833,Man City,Arsenal,,
+2409847,263833,Tottenham,Liverpool,,
+2409848,263833,Arsenal,Tottenham,,
+2409849,263833,Chelsea,Man City,,
+2409850,263833,Tottenham,Chelsea,,
+2409851,263833,Liverpool,Arsenal,,
