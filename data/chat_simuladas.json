@@ -4423,7 +4423,9 @@
     "away": "Apollon Limassol",
     "txt": "Gana AEK Larnaca",
     "odds": 2.53,
-    "p": 0.4098
+    "p": 0.4098,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "code": null,
@@ -4432,15 +4434,17 @@
     "away": "RKC Waalwijk",
     "txt": "Gana RKC Waalwijk",
     "odds": 2.55,
-    "p": 0.4094
+    "p": 0.4094,
+    "ok": "nula",
+    "por": "sin datos del partido"
    }
   ],
   "odds": 14.52,
   "p": 0.080832607416,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "nula",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261127193722950196",
@@ -5048,7 +5052,10 @@
     "away": "Indiana Pacers",
     "txt": "Gana Cleveland Cavaliers",
     "odds": 1.645,
-    "p": 0.63479
+    "p": 0.63479,
+    "ok": false,
+    "por": "ganó Indiana Pacers 124-107",
+    "clv": -0.127
    },
    {
     "src": "espn:nba",
@@ -5059,7 +5066,10 @@
     "away": "Utah Jazz",
     "txt": "Gana Golden State Warriors",
     "odds": 1.617,
-    "p": 0.6400999999999999
+    "p": 0.6400999999999999,
+    "ok": false,
+    "por": "ganó Utah Jazz 114-110",
+    "clv": 0.02
    },
    {
     "src": "esports:cs2",
@@ -5076,9 +5086,9 @@
   "odds": 5.8,
   "p": 0.1954485118273443,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261201123258502309",
