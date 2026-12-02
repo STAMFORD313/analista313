@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-02 19:51",
- "n": 8215,
+ "fecha": "2026-12-02 20:21",
+ "n": 8218,
  "rentables": [
   {
    "segmento": "mercado=1X2 · cuota=≤1.5 · ventaja=<0",
@@ -359,8 +359,8 @@
    "n": 2283,
    "roi": -0.0978,
    "se": 0.0369,
-   "roi_antigua": -0.1149,
-   "roi_nueva": -0.0725,
+   "roi_antigua": -0.1162,
+   "roi_nueva": -0.0705,
    "clv": 0.023,
    "clv_se": 0.0084,
    "clv_n": 287
@@ -414,8 +414,8 @@
    "n": 1991,
    "roi": -0.0813,
    "se": 0.0323,
-   "roi_antigua": -0.08,
-   "roi_nueva": -0.0833,
+   "roi_antigua": -0.0808,
+   "roi_nueva": -0.0822,
    "clv": -0.0138,
    "clv_se": 0.0106,
    "clv_n": 73
@@ -469,8 +469,8 @@
    "n": 1855,
    "roi": -0.0774,
    "se": 0.034,
-   "roi_antigua": -0.0738,
-   "roi_nueva": -0.0829,
+   "roi_antigua": -0.0746,
+   "roi_nueva": -0.0816,
    "clv": -0.0131,
    "clv_se": 0.0094,
    "clv_n": 51
@@ -491,35 +491,35 @@
    "n": 1804,
    "roi": -0.0743,
    "se": 0.0347,
-   "roi_antigua": -0.0677,
-   "roi_nueva": -0.0843
+   "roi_antigua": -0.0686,
+   "roi_nueva": -0.0831
   },
   {
    "segmento": "deporte=🎮⚽ · ventaja=5-15%",
    "n": 1804,
    "roi": -0.0743,
    "se": 0.0347,
-   "roi_antigua": -0.0677,
-   "roi_nueva": -0.0843
+   "roi_antigua": -0.0686,
+   "roi_nueva": -0.0831
   },
   {
    "segmento": "cuota=>2.5 · ventaja=5-15%",
    "n": 934,
    "roi": -0.1229,
    "se": 0.0596,
-   "roi_antigua": -0.0663,
-   "roi_nueva": -0.2186,
+   "roi_antigua": -0.0679,
+   "roi_nueva": -0.2163,
    "clv": 0.0435,
    "clv_se": 0.0522,
    "clv_n": 10
   },
   {
    "segmento": "cuota=1.5-2",
-   "n": 2553,
-   "roi": -0.0386,
+   "n": 2554,
+   "roi": -0.0383,
    "se": 0.0177,
    "roi_antigua": -0.0699,
-   "roi_nueva": -0.009,
+   "roi_nueva": -0.0084,
    "clv": -0.0215,
    "clv_se": 0.0032,
    "clv_n": 457
@@ -529,8 +529,8 @@
    "n": 1963,
    "roi": -0.0838,
    "se": 0.0411,
-   "roi_antigua": -0.0993,
-   "roi_nueva": -0.0602,
+   "roi_antigua": -0.1008,
+   "roi_nueva": -0.0577,
    "clv": 0.0381,
    "clv_se": 0.0075,
    "clv_n": 183
