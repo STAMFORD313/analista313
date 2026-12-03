@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-03 09:52",
+ "fecha": "2026-12-03 21:50",
  "bo3": {
   "1": {
    "próximos": 20,
@@ -47,7 +47,7 @@
      "Red Bull League of Its Own 2026"
     ],
     [
-     "64923ef6eb-vs-09418f4f82-05-12-2026",
+     "france-lol-vs-spain-lol-05-12-2026",
      "Red Bull League of Its Own 2026"
     ]
    ]
@@ -56,15 +56,15 @@
    "próximos": 20,
    "ejemplo": [
     [
-     "team-synapse-vs-v_team-03-12-2026",
+     "e8da6fa2a3-vs-890b3d32ff-07-12-2026",
      "Esports Pro Circuit Season 4"
     ],
     [
-     "4ikibamboni-vs-team-synapse-03-12-2026",
+     "d05d324877-vs-d53f41526d-07-12-2026",
      "Esports Pro Circuit Season 4"
     ],
     [
-     "hokori-vs-old-blood-03-12-2026",
+     "b33089c88f-vs-9508827c75-07-12-2026",
      "Esports Pro Circuit Season 4"
     ]
    ]
@@ -115,24 +115,21 @@
   }
  },
  "kambi_esports": {
-  "Esports / Dota 2 / DreamLeague": 12,
+  "Esports / CS2 / PGL Major": 8,
   "Esports / Call of Duty / CDL Stage 1": 8,
-  "Esports / CS2 / ESL Challenger League EU Cup": 7,
   "Esports / CS2 / ESL Challenger League SA Cup": 7,
-  "Esports / CS2 / PGL Major": 5,
-  "Esports / Valorant / VCT: EMEA Kick-Off EU Qual.": 4,
   "Esports / CS2 / ESL Challenger League NA Cup": 4,
   "Esports / CS2 / Svenska Elitserien": 4,
-  "Esports / CS2 / ROG Journey": 2,
-  "Esports / CS2 / CCT European Series 16": 2,
-  "Esports / Valorant / VCT: Americas Kick-Off NA Qual.": 2,
+  "Esports / Dota 2 / DreamLeague": 2,
   "Esports / Valorant / VCT: Americas Kick-Off Brazil Qual.": 2,
+  "Esports / Valorant / VCT: Americas Kick-Off NA Qual.": 2,
+  "Esports / CS2 / European Pro League": 2,
+  "Esports / CS2 / CCT European Series 16": 2,
   "Esports / CS2 / ESL Challenger League OCE Cup": 2,
+  "Esports / Overwatch 2 / OWCS Finals": 2,
   "Esports / Valorant / VCT: Pacific Kick-Off Japan Qual.": 1,
-  "Esports / Overwatch 2 / OWCS Finals": 1,
-  "Esports / CS2 / European Pro League": 1,
-  "Esports / CS2 / CCT European Series 15": 1,
-  "Esports / Valorant / VCT: EMEA Kick-Off Turkey Qual.": 1,
+  "Esports / Valorant / VCT: Pacific Kick-Off Korea Qual.": 1,
+  "Esports / Valorant / VCT: Americas Kick-Off LAN Qual.": 1,
   "Esports / CS2 / DACH CS Masters": 1
  }
 }
