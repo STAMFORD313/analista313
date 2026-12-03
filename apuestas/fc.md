@@ -1,25 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 03/12/2026 19:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 03/12/2026 19:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## pikalicaaa vs Dicca — 03/12 · 19:55
+## aguuero vs Bosko — 03/12 · 20:06
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Dicca** @ **2.16** (Unibet) · prob 51% vs casas 40% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Bosko** @ **2.70** (Unibet) · prob 39% vs casas 32% · ventaja +5%
 
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 90.647 partidos)  
-Goles esperados: pikalicaaa 2.67 · Dicca 3.37  
-Ganador: pikalicaaa 31% · empate 19% · Dicca 51%  
-Total: más de 6.5 goles 40% · menos 60%  
-Hándicap Dicca: −1.5 37% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 90.667 partidos)  
+Goles esperados: aguuero 4.25 · Bosko 3.98  
+Ganador: aguuero 45% · empate 16% · Bosko 39%  
+Total: más de 8.5 goles 44% · menos 56%  
+Hándicap aguuero: −1.5 33% · −2.5 21%  
 🔎 **Claves**  
-• Forma: pikalicaaa ✅❌➖❌❌ | Dicca ❌➖❌➖✅  
-• Partidos: pikalicaaa 966 | Dicca 1097  
-• Liga: Serie A  
-• Unibet: 1 2.23 · X 4.25 · 2 2.16 (sin margen 39%/21%/40%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.16 (+10%) · Paf España 2.16 (+10%)  
+• Forma: aguuero ❌❌✅✅❌ | Bosko ➖❌✅➖✅  
+• Partidos: aguuero 188 | Bosko 854  
+• Liga: Champions League B 2x6  
+• Unibet: 1 1.74 · X 5.10 · 2 2.70 (sin margen 50%/17%/32%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.70 (+5%) · Paf España 2.70 (+5%)  
 
 ## ramzes vs kanufriev — 03/12 · 20:10
 
@@ -58,4 +58,23 @@ Hándicap Dov1n: −1.5 55% · −2.5 40%
 • Liga: Europa League  
 • Unibet: 1 1.49 · X 5.40 · 2 3.60 (sin margen 59%/16%/24%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 1.49 (+10%) · Paf España 1.49 (+10%)  
+
+## hit vs chevare — 03/12 · 20:34
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana hit** @ **2.75** (Unibet) · prob 46% vs casas 31% · ventaja +27%
+
+- ✅ Valor: ventaja +27% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 90.667 partidos)  
+Goles esperados: hit 2.66 · chevare 2.58  
+Ganador: hit 46% · empate 21% · chevare 33%  
+Total: más de 5.5 goles 43% · menos 57%  
+Hándicap hit: −1.5 26% · −2.5 14%  
+🔎 **Claves**  
+• Forma: hit ❌➖✅✅✅ | chevare ❌✅✅❌➖  
+• Partidos: hit 950 | chevare 807  
+• Liga: Premier League  
+• Unibet: 1 2.75 · X 3.00 · 2 2.17 (sin margen 31%/29%/40%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.75 (+27%) · Paf España 2.75 (+27%)  
 

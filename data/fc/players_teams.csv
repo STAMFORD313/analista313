@@ -90723,3 +90723,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2412487,263992,B Dortmund,Sporting CP,,
 2412488,263992,Man City,B Dortmund,,
 2412489,263992,Juventus,Arsenal,,
+2411888,263960,Ecuador,Argentina,0,1
+2411889,263960,Colombia,Brazil,0,1
+2411890,263960,Brazil,Ecuador,1,1
+2411891,263960,Argentina,Uruguay,2,1
+2411892,263960,Uruguay,Brazil,4,1
+2411893,263960,Ecuador,Colombia,1,3
+2411894,263960,Colombia,Uruguay,2,1
+2411895,263960,Brazil,Argentina,2,1
+2411896,263960,Argentina,Colombia,,
+2411897,263960,Uruguay,Ecuador,,
+2411898,263960,Argentina,Ecuador,,
+2411899,263960,Brazil,Colombia,,
+2411900,263960,Ecuador,Brazil,,
+2411901,263960,Uruguay,Argentina,,
+2411902,263960,Brazil,Uruguay,,
+2411903,263960,Colombia,Ecuador,,
+2411904,263960,Uruguay,Colombia,,
+2411905,263960,Argentina,Brazil,,
+2411906,263960,Colombia,Argentina,,
+2411907,263960,Ecuador,Uruguay,,
