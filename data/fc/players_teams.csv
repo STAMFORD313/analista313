@@ -90543,16 +90543,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2412597,263995,Juventus,Bologna,,
 2412598,263995,Roma,Juventus,,
 2412599,263995,Napoli,Sassuolo,,
-2412720,263942,Salzburg,Porto,2,3
-2412721,263942,Aston Villa,Roma,1,0
-2412722,263942,Roma,Salzburg,1,1
-2412723,263942,Porto,Fenerbahce,2,2
-2412724,263942,Fenerbahce,Roma,0,1
-2412725,263942,Salzburg,Aston Villa,2,1
-2412726,263942,Aston Villa,Fenerbahce,0,1
-2412727,263942,Roma,Porto,1,0
-2412728,263942,Porto,Aston Villa,1,0
-2412729,263942,Fenerbahce,Salzburg,0,3
+2412720,263942,Salzburg,Porto,2.0,3.0
+2412721,263942,Aston Villa,Roma,1.0,0.0
+2412722,263942,Roma,Salzburg,1.0,1.0
+2412723,263942,Porto,Fenerbahce,2.0,2.0
+2412724,263942,Fenerbahce,Roma,0.0,1.0
+2412725,263942,Salzburg,Aston Villa,2.0,1.0
+2412726,263942,Aston Villa,Fenerbahce,0.0,1.0
+2412727,263942,Roma,Porto,1.0,0.0
+2412728,263942,Porto,Aston Villa,1.0,0.0
+2412729,263942,Fenerbahce,Salzburg,0.0,3.0
 2412730,263942,Porto,Salzburg,,
 2412731,263942,Roma,Aston Villa,,
 2412732,263942,Salzburg,Roma,,
@@ -90563,14 +90563,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2412737,263942,Porto,Roma,,
 2412738,263942,Aston Villa,Porto,,
 2412739,263942,Salzburg,Fenerbahce,,
-2413639,263950,Arsenal,Juventus,1,1
-2412861,263950,B Dortmund,Sporting CP,1,3
-2413640,263950,Sporting CP,Arsenal,2,1
-2412863,263950,Juventus,Man City,1,1
-2412864,263950,Man City,Sporting CP,1,1
-2413641,263950,Arsenal,B Dortmund,3,2
-2412866,263950,B Dortmund,Man City,2,3
-2412867,263950,Sporting CP,Juventus,1,2
+2413639,263950,Arsenal,Juventus,1.0,1.0
+2412861,263950,B Dortmund,Sporting CP,1.0,3.0
+2413640,263950,Sporting CP,Arsenal,2.0,1.0
+2412863,263950,Juventus,Man City,1.0,1.0
+2412864,263950,Man City,Sporting CP,1.0,1.0
+2413641,263950,Arsenal,B Dortmund,3.0,2.0
+2412866,263950,B Dortmund,Man City,2.0,3.0
+2412867,263950,Sporting CP,Juventus,1.0,2.0
 2412868,263950,Juventus,B Dortmund,,
 2413642,263950,Man City,Arsenal,,
 2413643,263950,Juventus,Arsenal,,
