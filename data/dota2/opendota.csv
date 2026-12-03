@@ -253480,3 +253480,5 @@ match_id,start_time,duration,league,series_id,series_type,radiant_id,radiant,dir
 9116823610,2026-12-03T17:55:03+00:00,4035,DreamLeague Season 30,1175649.0,1.0,9640842.0,Team Tidebound,10291652.0,LEGION,23.0,32.0,False
 9116847403,2026-12-03T18:07:51+00:00,3070,DreamLeague Season 30,1175653.0,1.0,5017210.0,Team Resilience,10282069.0,CyberHero,33.0,39.0,False
 9116908874,2026-12-03T18:33:56+00:00,2162,DreamLeague Season 30,1175663.0,1.0,9823272.0,Team Yandex,10020555.0,PlayTime,37.0,26.0,True
+9116948542,2026-12-03T18:48:19+00:00,2642,DreamLeague Season 30,1175675.0,1.0,10331884.0,Froglings,2576071.0,Yellow Submarine,21.0,41.0,False
+9117047141,2026-12-03T19:39:00+00:00,1882,DreamLeague Season 30,1175649.0,1.0,9640842.0,Team Tidebound,10291652.0,LEGION,43.0,16.0,True
