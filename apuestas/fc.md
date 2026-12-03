@@ -1,61 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 03/12/2026 21:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 03/12/2026 21:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## hit vs Maki — 03/12 · 21:46
+## Lumix vs w1nkos — 03/12 · 22:04
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana hit** @ **2.70** (Unibet) · prob 52% vs casas 32% · ventaja +39%
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Lumix** @ **2.23** (Unibet) · prob 50% vs casas 39% · ventaja +12%
 
-- ❌ Valor: ventaja +39% (mín. 18% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 90.749 partidos)  
-Goles esperados: hit 3.50 · Maki 3.18  
-Ganador: hit 52% · empate 18% · Maki 31%  
-Total: más de 6.5 goles 50% · menos 50%  
-Hándicap hit: −1.5 32% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 90.781 partidos)  
+Goles esperados: Lumix 3.33 · w1nkos 2.98  
+Ganador: Lumix 50% · empate 18% · w1nkos 31%  
+Total: más de 6.5 goles 44% · menos 56%  
+Hándicap Lumix: −1.5 32% · −2.5 19%  
 🔎 **Claves**  
-• Forma: hit ✅➖❌✅❌ | Maki ❌❌❌✅✅  
-• Partidos: hit 954 | Maki 1024  
-• Liga: Premier League  
-• Unibet: 1 2.70 · X 4.00 · 2 1.89 (sin margen 32%/22%/46%) · ventaja +39%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.70 (+39%) · Paf España 2.70 (+39%)  
+• Forma: Lumix ❌❌✅✅❌ | w1nkos ➖❌❌❌❌  
+• Partidos: Lumix 1400 | w1nkos 1529  
+• Liga: LaLiga  
+• Unibet: 1 2.23 · X 4.20 · 2 2.17 (sin margen 39%/21%/40%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.23 (+12%) · Paf España 2.23 (+12%)  
 
-## Krkula vs chevare — 03/12 · 21:46
+## Nightxx vs Grellz — 03/12 · 22:07
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Krkula** @ **2.45** (Unibet) · prob 46% vs casas 36% · ventaja +13%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Nightxx** @ **2.65** (Unibet) · prob 42% vs casas 33% · ventaja +10%
 
-- ✅ Valor: ventaja +13% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 90.749 partidos)  
-Goles esperados: Krkula 3.25 · chevare 3.15  
-Ganador: Krkula 46% · empate 18% · chevare 35%  
-Total: más de 6.5 goles 46% · menos 54%  
-Hándicap Krkula: −1.5 28% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 90.781 partidos)  
+Goles esperados: Nightxx 3.36 · Grellz 3.17  
+Ganador: Nightxx 41% · empate 18% · Grellz 40%  
+Total: más de 6.5 goles 48% · menos 52%  
+Hándicap Nightxx: −1.5 30% · −2.5 18%  
 🔎 **Claves**  
-• Forma: Krkula ✅➖✅❌✅ | chevare ✅✅✅❌❌  
-• Partidos: Krkula 861 | chevare 812  
-• Liga: Premier League  
-• Unibet: 1 2.45 · X 4.20 · 2 2.00 (sin margen 36%/21%/44%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.45 (+13%) · Paf España 2.45 (+13%)  
-
-## Animal vs hit — 03/12 · 21:58
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana hit** @ **3.00** (Unibet) · prob 47% vs casas 29% · ventaja +40%
-
-- ❌ Valor: ventaja +40% (mín. 18% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 90.749 partidos)  
-Goles esperados: Animal 2.96 · hit 3.07  
-Ganador: Animal 34% · empate 19% · hit 47%  
-Total: más de 6.5 goles 40% · menos 60%  
-Hándicap hit: −1.5 28% · −2.5 16%  
-🔎 **Claves**  
-• Forma: Animal ❌❌✅✅❌ | hit ✅➖❌✅❌  
-• Partidos: Animal 1053 | hit 954  
-• Liga: Premier League  
-• Unibet: 1 2.08 · X 2.90 · 2 3.00 (sin margen 41%/30%/29%) · ventaja +40%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.00 (+40%) · Paf España 3.00 (+40%)  
+• Forma: Nightxx ❌✅✅✅❌ | Grellz ✅❌❌✅❌  
+• Partidos: Nightxx 1235 | Grellz 1337  
+• Liga: World Cup A  
+• Unibet: 1 2.65 · X 4.20 · 2 1.88 (sin margen 33%/21%/46%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.65 (+10%) · Paf España 2.65 (+10%)  
 
