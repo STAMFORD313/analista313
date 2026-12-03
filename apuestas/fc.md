@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 03/12/2026 11:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## DaVa vs Edwardson — 03/12 · 11:30
-
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana DaVa** @ **1.72** (Unibet) · prob 68% vs casas 51% · ventaja +17%
-
-- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 90.187 partidos)  
-Goles esperados: DaVa 2.84 · Edwardson 1.75  
-Ganador: DaVa 68% · empate 18% · Edwardson 14%  
-Total: más de 4.5 goles 48% · menos 52%  
-Hándicap DaVa: −1.5 41% · −2.5 25%  
-🔎 **Claves**  
-• Forma: DaVa ❌❌✅✅✅ | Edwardson ❌❌❌✅✅  
-• Partidos: DaVa 1651 | Edwardson 1587  
-• Liga: Bundesliga  
-• Unibet: 1 1.72 · X 3.50 · 2 3.60 (sin margen 51%/25%/24%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.72 (+17%) · Paf España 1.72 (+17%)  
-
-## berg vs Smetana — 03/12 · 11:32
-
-👀 candidata · 🎮⚽ FC 27 · CSL · **Gana berg** @ **3.40** (Unibet) · prob 38% vs casas 26% · ventaja +28%
-
-- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 90.199 partidos)  
-Goles esperados: berg 3.20 · Smetana 3.94  
-Ganador: berg 38% · empate 17% · Smetana 45%  
-Total: más de 7.5 goles 42% · menos 58%  
-Hándicap Smetana: −1.5 38% · −2.5 25%  
-🔎 **Claves**  
-• Forma: berg ✅❌❌➖❌ | Smetana ❌➖✅✅✅  
-• Partidos: berg 1335 | Smetana 1632  
-• Liga: CSL  
-• Unibet: 1 3.40 · X 6.10 · 2 1.44 (sin margen 26%/14%/60%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.40 (+28%) · Paf España 3.40 (+28%)  
+Actualizado 03/12/2026 11:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Paka vs Bjela — 03/12 · 12:00
 
@@ -77,4 +39,42 @@ Hándicap Bomb1to: −1.5 41% · −2.5 26%
 • Liga: World Cup B  
 • Unibet: 1 2.80 · X 3.25 · 2 2.05 (sin margen 31%/27%/42%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.05 (+18%) · Paf España 2.05 (+18%)  
+
+## Bomb1to vs Uncle — 03/12 · 12:27
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Uncle** @ **2.95** (Unibet) · prob 43% vs casas 29% · ventaja +27%
+
+- ✅ Valor: ventaja +27% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 90.229 partidos)  
+Goles esperados: Bomb1to 2.77 · Uncle 2.92  
+Ganador: Bomb1to 37% · empate 20% · Uncle 43%  
+Total: más de 5.5 goles 50% · menos 50%  
+Hándicap Uncle: −1.5 28% · −2.5 16%  
+🔎 **Claves**  
+• Forma: Bomb1to ✅✅❌➖❌ | Uncle ➖✅✅➖❌  
+• Partidos: Bomb1to 1657 | Uncle 1012  
+• Liga: World Cup B  
+• Unibet: 1 2.32 · X 2.60 · 2 2.95 (sin margen 37%/33%/29%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.95 (+27%) · Paf España 2.95 (+27%)  
+
+## Edwardson vs DaVa — 03/12 · 12:30
+
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana DaVa** @ **1.68** (Unibet) · prob 69% vs casas 52% · ventaja +15%
+
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 90.229 partidos)  
+Goles esperados: Edwardson 1.70 · DaVa 2.83  
+Ganador: Edwardson 14% · empate 18% · DaVa 69%  
+Total: más de 4.5 goles 47% · menos 53%  
+Hándicap DaVa: −1.5 42% · −2.5 25%  
+🔎 **Claves**  
+• Forma: Edwardson ✅✅✅❌➖ | DaVa ✅✅✅✅✅  
+• Partidos: Edwardson 1590 | DaVa 1654  
+• Liga: Bundesliga  
+• Unibet: 1 3.70 · X 3.60 · 2 1.68 (sin margen 24%/24%/52%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.68 (+15%) · Paf España 1.68 (+15%)  
 

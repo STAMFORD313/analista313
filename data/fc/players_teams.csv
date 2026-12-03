@@ -90263,3 +90263,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2412437,263991,Real Madrid,Liverpool,,
 2412438,263991,Bayern Munchen,Real Madrid,,
 2412439,263991,Atleti,Paris,,
+2412540,264003,Spain,Brazil,2,2
+2412541,264003,Argentina,England,1,1
+2412542,264003,England,Spain,4,3
+2412543,264003,Brazil,France,2,2
+2412544,264003,France,England,3,3
+2412545,264003,Spain,Argentina,3,1
+2412546,264003,Argentina,France,1,1
+2412547,264003,England,Brazil,1,4
+2412548,264003,Brazil,Argentina,0,2
+2412549,264003,France,Spain,4,2
+2412550,264003,Brazil,Spain,,
+2412551,264003,England,Argentina,,
+2412552,264003,Spain,England,,
+2412553,264003,France,Brazil,,
+2412554,264003,England,France,,
+2412555,264003,Argentina,Spain,,
+2412556,264003,France,Argentina,,
+2412557,264003,Brazil,England,,
+2412558,264003,Argentina,Brazil,,
+2412559,264003,Spain,France,,
