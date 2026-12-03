@@ -90143,14 +90143,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2411415,263926,Newcastle,Brighton,,
 2412375,263926,Aston Villa,Newcastle,,
 2411417,263926,Nottm Forest,Man Utd,,
-2412520,264001,Nice,Marseille,2,2
-2412521,264001,Monaco,Lyon,1,2
-2412522,264001,Lyon,Nice,3,1
-2412523,264001,Marseille,Paris,4,1
-2412524,264001,Paris,Lyon,0,2
-2412525,264001,Nice,Monaco,0,3
-2412526,264001,Monaco,Paris,2,0
-2412527,264001,Lyon,Marseille,1,0
+2412520,264001,Nice,Marseille,2.0,2.0
+2412521,264001,Monaco,Lyon,1.0,2.0
+2412522,264001,Lyon,Nice,3.0,1.0
+2412523,264001,Marseille,Paris,4.0,1.0
+2412524,264001,Paris,Lyon,0.0,2.0
+2412525,264001,Nice,Monaco,0.0,3.0
+2412526,264001,Monaco,Paris,2.0,0.0
+2412527,264001,Lyon,Marseille,1.0,0.0
 2412528,264001,Marseille,Monaco,,
 2412529,264001,Paris,Nice,,
 2412530,264001,Marseille,Nice,,
@@ -90163,3 +90163,63 @@ id,tournament_id,club1,club2,ht1,ht2
 2412537,264001,Marseille,Lyon,,
 2412538,264001,Monaco,Marseille,,
 2412539,264001,Nice,Paris,,
+2411498,263939,Juventus,Bologna,1,2
+2411499,263939,Napoli,Roma,3,0
+2411500,263939,Roma,Juventus,2,1
+2411501,263939,Bologna,Sassuolo,3,2
+2411502,263939,Sassuolo,Roma,0,2
+2411503,263939,Juventus,Napoli,2,5
+2411504,263939,Napoli,Sassuolo,0,0
+2411505,263939,Roma,Bologna,1,2
+2411506,263939,Bologna,Napoli,0,1
+2411507,263939,Sassuolo,Juventus,1,2
+2411508,263939,Bologna,Juventus,,
+2411509,263939,Roma,Napoli,,
+2411510,263939,Juventus,Roma,,
+2411511,263939,Sassuolo,Bologna,,
+2411512,263939,Roma,Sassuolo,,
+2411513,263939,Napoli,Juventus,,
+2411514,263939,Sassuolo,Napoli,,
+2411515,263939,Bologna,Roma,,
+2411516,263939,Napoli,Bologna,,
+2411517,263939,Juventus,Sassuolo,,
+2411578,263952,Al Hilal,Gangwon FC,2,2
+2411579,263952,FC Seoul,Al Ittihad,1,1
+2411581,263952,Al Ittihad,Al Hilal,0,1
+2411583,263952,Gangwon FC,Al Ahli,1,0
+2411585,263952,Al Ahli,Al Ittihad,3,0
+2411587,263952,Al Hilal,FC Seoul,3,2
+2411589,263952,FC Seoul,Al Ahli,0,2
+2411591,263952,Al Ittihad,Gangwon FC,0,3
+2411593,263952,Gangwon FC,FC Seoul,,
+2411595,263952,Al Ahli,Al Hilal,,
+2411597,263952,Gangwon FC,Al Hilal,,
+2411599,263952,Al Ittihad,FC Seoul,,
+2411601,263952,Al Hilal,Al Ittihad,,
+2411603,263952,Al Ahli,Gangwon FC,,
+2411605,263952,Al Ittihad,Al Ahli,,
+2411607,263952,FC Seoul,Al Hilal,,
+2411609,263952,Al Ahli,FC Seoul,,
+2411611,263952,Gangwon FC,Al Ittihad,,
+2411614,263952,FC Seoul,Gangwon FC,,
+2411616,263952,Al Hilal,Al Ahli,,
+2411798,263962,Middlesbrough,Wolves,1,1
+2411799,263962,West Ham,Burnley,1,0
+2411800,263962,Burnley,Middlesbrough,2,1
+2411801,263962,Wolves,Southampton,1,3
+2411802,263962,Southampton,Burnley,4,2
+2411803,263962,Middlesbrough,West Ham,1,2
+2411804,263962,West Ham,Southampton,2,2
+2411805,263962,Burnley,Wolves,3,2
+2411806,263962,Wolves,West Ham,0,1
+2411807,263962,Southampton,Middlesbrough,1,1
+2411808,263962,Wolves,Middlesbrough,,
+2411809,263962,Burnley,West Ham,,
+2411810,263962,Middlesbrough,Burnley,,
+2411811,263962,Southampton,Wolves,,
+2411812,263962,Burnley,Southampton,,
+2411813,263962,West Ham,Middlesbrough,,
+2411814,263962,Southampton,West Ham,,
+2411815,263962,Wolves,Burnley,,
+2411816,263962,West Ham,Wolves,,
+2411817,263962,Middlesbrough,Southampton,,
