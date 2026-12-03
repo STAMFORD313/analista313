@@ -89985,18 +89985,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2412945,263899,Paris,River Plate,,
 2411020,263899,River Plate,Man City,,
 2412946,263899,Paris,Real Madrid,,
-2410666,263886,Juventus,Bologna,1,0
-2410667,263886,Napoli,Roma,0,1
-2410668,263886,Roma,Juventus,0,0
-2410669,263886,Bologna,Sassuolo,3,1
-2410670,263886,Sassuolo,Roma,0,2
-2410671,263886,Juventus,Napoli,3,2
-2410672,263886,Napoli,Sassuolo,0,1
-2410673,263886,Roma,Bologna,2,0
-2410674,263886,Bologna,Napoli,2,1
-2410675,263886,Sassuolo,Juventus,3,3
-2410676,263886,Bologna,Juventus,0,0
-2410677,263886,Roma,Napoli,0,0
+2410666,263886,Juventus,Bologna,1.0,0.0
+2410667,263886,Napoli,Roma,0.0,1.0
+2410668,263886,Roma,Juventus,0.0,0.0
+2410669,263886,Bologna,Sassuolo,3.0,1.0
+2410670,263886,Sassuolo,Roma,0.0,2.0
+2410671,263886,Juventus,Napoli,3.0,2.0
+2410672,263886,Napoli,Sassuolo,0.0,1.0
+2410673,263886,Roma,Bologna,2.0,0.0
+2410674,263886,Bologna,Napoli,2.0,1.0
+2410675,263886,Sassuolo,Juventus,3.0,3.0
+2410676,263886,Bologna,Juventus,0.0,0.0
+2410677,263886,Roma,Napoli,0.0,0.0
 2410678,263886,Juventus,Roma,,
 2410679,263886,Sassuolo,Bologna,,
 2410680,263886,Roma,Sassuolo,,
