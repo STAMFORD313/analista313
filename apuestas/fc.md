@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 03/12/2026 14:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Maslja vs Bjela — 03/12 · 14:46
-
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Bjela** @ **2.48** (Unibet) · prob 48% vs casas 35% · ventaja +18%
-
-- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 90.367 partidos)  
-Goles esperados: Maslja 2.70 · Bjela 3.02  
-Ganador: Maslja 33% · empate 20% · Bjela 48%  
-Total: más de 5.5 goles 51% · menos 49%  
-Hándicap Bjela: −1.5 30% · −2.5 17%  
-🔎 **Claves**  
-• Forma: Maslja ➖➖❌❌✅ | Bjela ✅❌✅❌➖  
-• Partidos: Maslja 1245 | Bjela 1122  
-• Liga: FA Cup  
-• Unibet: 1 2.04 · X 3.95 · 2 2.48 (sin margen 43%/22%/35%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.48 (+18%) · Paf España 2.48 (+18%)  
+Actualizado 03/12/2026 14:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## KraftVK vs Uncle — 03/12 · 15:01
 
@@ -97,6 +78,25 @@ Hándicap trisedmice: −1.5 45% · −2.5 32%
 • Unibet: 1 1.22 · X 8.00 · 2 4.90 (sin margen 71%/11%/18%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 8.00 (+15%) · Paf España 8.00 (+15%)  
 
+## aguuero vs Piljar — 03/12 · 15:24
+
+👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Piljar** @ **1.73** (Unibet) · prob 66% vs casas 51% · ventaja +13%
+
+- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 90.393 partidos)  
+Goles esperados: aguuero 3.51 · Piljar 4.97  
+Ganador: aguuero 21% · empate 14% · Piljar 65%  
+Total: más de 8.5 goles 47% · menos 53%  
+Hándicap Piljar: −1.5 49% · −2.5 35%  
+🔎 **Claves**  
+• Forma: aguuero ❌❌❌❌❌ | Piljar ✅❌✅✅✅  
+• Partidos: aguuero 176 | Piljar 756  
+• Liga: International A 2x6  
+• Unibet: 1 2.55 · X 6.00 · 2 1.73 (sin margen 34%/15%/51%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.73 (+13%) · Paf España 1.73 (+13%)  
+
 ## pikalicaaa vs Dicca — 03/12 · 15:25
 
 👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Dicca** @ **2.20** (Unibet) · prob 52% vs casas 40% · ventaja +15%
@@ -115,4 +115,42 @@ Hándicap Dicca: −1.5 38% · −2.5 24%
 • Liga: Europa League  
 • Unibet: 1 2.28 · X 3.90 · 2 2.20 (sin margen 38%/22%/40%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.20 (+15%) · Paf España 2.20 (+15%)  
+
+## dm1trena vs Jekunam — 03/12 · 15:28
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Jekunam** @ **2.08** (Unibet) · prob 54% vs casas 42% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 90.393 partidos)  
+Goles esperados: dm1trena 2.21 · Jekunam 2.78  
+Ganador: dm1trena 26% · empate 20% · Jekunam 54%  
+Total: más de 4.5 goles 56% · menos 44%  
+Hándicap Jekunam: −1.5 33% · −2.5 19%  
+🔎 **Claves**  
+• Forma: dm1trena ❌❌❌❌✅ | Jekunam ✅✅✅➖✅  
+• Partidos: dm1trena 1320 | Jekunam 1493  
+• Liga: LaLiga  
+• Unibet: 1 3.70 · X 2.50 · 2 2.08 (sin margen 23%/35%/42%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.08 (+12%) · Paf España 2.08 (+12%)  
+
+## Lufy vs aguuero — 03/12 · 15:42
+
+👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Lufy** @ **2.70** (Unibet) · prob 41% vs casas 33% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 90.393 partidos)  
+Goles esperados: Lufy 4.58 · aguuero 4.63  
+Ganador: Lufy 41% · empate 15% · aguuero 44%  
+Total: más de 9.5 goles 44% · menos 56%  
+Hándicap aguuero: −1.5 31% · −2.5 21%  
+🔎 **Claves**  
+• Forma: Lufy ❌✅✅❌❌ | aguuero ❌❌❌❌❌  
+• Partidos: Lufy 1058 | aguuero 176  
+• Liga: International A 2x6  
+• Unibet: 1 2.70 · X 6.00 · 2 1.67 (sin margen 33%/15%/53%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.70 (+10%) · Paf España 2.70 (+10%)  
 
