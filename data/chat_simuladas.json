@@ -4533,7 +4533,9 @@
     "away": "Mumbai City",
     "txt": "Gana Chennaiyin",
     "odds": 2.45,
-    "p": 0.4533
+    "p": 0.4533,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "code": null,
@@ -4542,7 +4544,9 @@
     "away": "Deportes Limache",
     "txt": "Gana Coquimbo Unido",
     "odds": 1.82,
-    "p": 0.5797
+    "p": 0.5797,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "code": null,
@@ -4551,15 +4555,17 @@
     "away": "Deportivo Recoleta",
     "txt": "Gana Sportivo Trinidense",
     "odds": 1.58,
-    "p": 0.6639
+    "p": 0.6639,
+    "ok": "nula",
+    "por": "sin datos del partido"
    }
   ],
   "odds": 7.05,
   "p": 0.174458320839,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "nula",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261128141230872042",
@@ -4573,7 +4579,9 @@
     "away": "Mutilvera",
     "txt": "Gana Mutilvera",
     "odds": 2.75,
-    "p": 0.411
+    "p": 0.411,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "code": "E0",
@@ -4601,9 +4609,9 @@
   "odds": 17.05,
   "p": 0.07456866761162892,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "ganada",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261128171252586398",
@@ -4716,7 +4724,9 @@
     "away": "Gifu",
     "txt": "Gana Gifu",
     "odds": 2.33,
-    "p": 0.4466
+    "p": 0.4466,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "code": null,
@@ -4725,7 +4735,9 @@
     "away": "Zabkovia Zabki",
     "txt": "Gana Zabkovia Zabki",
     "odds": 2.55,
-    "p": 0.4388
+    "p": 0.4388,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "code": null,
@@ -4734,15 +4746,17 @@
     "away": "Wisloka Debica",
     "txt": "Gana JKS 1909 Jaroslaw",
     "odds": 1.81,
-    "p": 0.5645
+    "p": 0.5645,
+    "ok": "nula",
+    "por": "sin datos del partido"
    }
   ],
   "odds": 10.75,
   "p": 0.11062398116000001,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "nula",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261129071115816468",
@@ -5155,7 +5169,10 @@
     "away": "Denver Nuggets",
     "txt": "Gana Philadelphia 76ers",
     "odds": 2.86,
-    "p": 0.40356023310023315
+    "p": 0.40356023310023315,
+    "ok": true,
+    "por": "ganó Philadelphia 76ers 119-103",
+    "clv": -0.171
    },
    {
     "src": "espn:nfl",
