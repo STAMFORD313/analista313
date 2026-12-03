@@ -35296,5 +35296,8 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 194559,134605,gamerlegion-vs-saw-03-12-2026,2026-12-03T11:00:00.000+00:00,b,3,6287,Journey Winter 2026,594,312,GamerLegion,SAW,1,de_inferno,594,13.0,8.0
 194561,134606,big-vs-eyeballers-03-12-2026,2026-12-03T11:00:00.000+00:00,b,3,6287,Journey Winter 2026,756,3254,BIG,EYEBALLERS,2,de_inferno,756,16.0,12.0
 194562,134606,big-vs-eyeballers-03-12-2026,2026-12-03T11:00:00.000+00:00,b,3,6287,Journey Winter 2026,756,3254,BIG,EYEBALLERS,1,de_dust2,756,13.0,9.0
+194135,134445,furia-vs-natus-vincere-03-12-2026,2026-12-03T11:30:00.000+00:00,s,3,4226,PGL Major Singapore 2026,648,787,FURIA,Natus Vincere,3,de_mirage,648,13.0,2.0
+194136,134445,furia-vs-natus-vincere-03-12-2026,2026-12-03T11:30:00.000+00:00,s,3,4226,PGL Major Singapore 2026,648,787,FURIA,Natus Vincere,2,de_inferno,648,13.0,10.0
+194137,134445,furia-vs-natus-vincere-03-12-2026,2026-12-03T11:30:00.000+00:00,s,3,4226,PGL Major Singapore 2026,648,787,FURIA,Natus Vincere,1,de_ancient,787,13.0,11.0
 195227,134991,baks-esports-vs-basement-boys-03-12-2026,2026-12-03T12:00:00.000+00:00,b,3,5631,CCT Europe 2026 Series 16,2924,19881,BAKS,BASEMENT BOYS,2,de_dust2,19881,13.0,11.0
 195228,134991,baks-esports-vs-basement-boys-03-12-2026,2026-12-03T12:00:00.000+00:00,b,3,5631,CCT Europe 2026 Series 16,2924,19881,BAKS,BASEMENT BOYS,1,de_cache,19881,13.0,10.0

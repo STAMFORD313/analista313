@@ -90463,16 +90463,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2411845,263963,Shanghai Port,Shanghai Shenhua,1.0,3.0
 2411846,263963,Shanghai Shenhua,Shandong Taishan,0.0,2.0
 2411847,263963,Beijing Guoan,Chengdu Rongcheng,2.0,2.0
-2411918,263925,Bayern Munchen,Liverpool,2,0
-2411919,263925,Atleti,Real Madrid,0,2
-2411920,263925,Real Madrid,Bayern Munchen,2,0
-2411921,263925,Liverpool,Paris,0,1
-2411922,263925,Paris,Real Madrid,0,1
-2411923,263925,Bayern Munchen,Atleti,1,1
-2411924,263925,Atleti,Paris,0,1
-2411925,263925,Real Madrid,Liverpool,0,0
-2411926,263925,Liverpool,Atleti,1,0
-2411927,263925,Paris,Bayern Munchen,1,1
+2411918,263925,Bayern Munchen,Liverpool,2.0,0.0
+2411919,263925,Atleti,Real Madrid,0.0,2.0
+2411920,263925,Real Madrid,Bayern Munchen,2.0,0.0
+2411921,263925,Liverpool,Paris,0.0,1.0
+2411922,263925,Paris,Real Madrid,0.0,1.0
+2411923,263925,Bayern Munchen,Atleti,1.0,1.0
+2411924,263925,Atleti,Paris,0.0,1.0
+2411925,263925,Real Madrid,Liverpool,0.0,0.0
+2411926,263925,Liverpool,Atleti,1.0,0.0
+2411927,263925,Paris,Bayern Munchen,1.0,1.0
 2411928,263925,Liverpool,Bayern Munchen,,
 2411929,263925,Real Madrid,Atleti,,
 2411930,263925,Bayern Munchen,Real Madrid,,
@@ -90483,14 +90483,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2411935,263925,Liverpool,Real Madrid,,
 2411936,263925,Atleti,Liverpool,,
 2411937,263925,Bayern Munchen,Paris,,
-2411848,263964,PSV,Ajax,2,0
-2411849,263964,Feyenoord,Twente,3,4
-2411850,263964,Twente,PSV,4,3
-2411851,263964,Ajax,AZ Alkmaar,3,0
-2411852,263964,AZ Alkmaar,Twente,2,3
-2411853,263964,PSV,Feyenoord,0,1
-2411854,263964,Feyenoord,AZ Alkmaar,1,1
-2411855,263964,Twente,Ajax,2,2
+2411848,263964,PSV,Ajax,2.0,0.0
+2411849,263964,Feyenoord,Twente,3.0,4.0
+2411850,263964,Twente,PSV,4.0,3.0
+2411851,263964,Ajax,AZ Alkmaar,3.0,0.0
+2411852,263964,AZ Alkmaar,Twente,2.0,3.0
+2411853,263964,PSV,Feyenoord,0.0,1.0
+2411854,263964,Feyenoord,AZ Alkmaar,1.0,1.0
+2411855,263964,Twente,Ajax,2.0,2.0
 2411856,263964,Ajax,Feyenoord,,
 2411857,263964,AZ Alkmaar,PSV,,
 2411858,263964,Ajax,PSV,,
@@ -90503,14 +90503,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2411865,263964,Ajax,Twente,,
 2411866,263964,Feyenoord,Ajax,,
 2411867,263964,PSV,AZ Alkmaar,,
-2412450,263990,England,Spain,2,3
-2412451,263990,Argentina,France,0,4
-2412452,263990,France,England,3,1
-2412453,263990,Spain,Germany,2,0
-2412454,263990,Germany,France,3,1
-2412455,263990,England,Argentina,2,1
-2412456,263990,Argentina,Germany,0,0
-2412457,263990,France,Spain,0,0
+2412450,263990,England,Spain,2.0,3.0
+2412451,263990,Argentina,France,0.0,4.0
+2412452,263990,France,England,3.0,1.0
+2412453,263990,Spain,Germany,2.0,0.0
+2412454,263990,Germany,France,3.0,1.0
+2412455,263990,England,Argentina,2.0,1.0
+2412456,263990,Argentina,Germany,0.0,0.0
+2412457,263990,France,Spain,0.0,0.0
 2412458,263990,Spain,Argentina,,
 2412459,263990,Germany,England,,
 2412460,263990,Spain,England,,
@@ -90523,3 +90523,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2412467,263990,Spain,France,,
 2412468,263990,Argentina,Spain,,
 2412469,263990,England,Germany,,
+2412580,263995,Napoli,Juventus,0,2
+2412581,263995,Roma,Bologna,1,2
+2412582,263995,Bologna,Napoli,2,1
+2412583,263995,Juventus,Sassuolo,0,0
+2412584,263995,Sassuolo,Bologna,0,2
+2412585,263995,Napoli,Roma,0,0
+2412586,263995,Roma,Sassuolo,2,0
+2412587,263995,Bologna,Juventus,1,0
+2412588,263995,Juventus,Roma,,
+2412589,263995,Sassuolo,Napoli,,
+2412590,263995,Juventus,Napoli,,
+2412591,263995,Bologna,Roma,,
+2412592,263995,Napoli,Bologna,,
+2412593,263995,Sassuolo,Juventus,,
+2412594,263995,Bologna,Sassuolo,,
+2412595,263995,Roma,Napoli,,
+2412596,263995,Sassuolo,Roma,,
+2412597,263995,Juventus,Bologna,,
+2412598,263995,Roma,Juventus,,
+2412599,263995,Napoli,Sassuolo,,
