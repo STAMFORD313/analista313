@@ -1,6 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 03/12/2026 07:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 03/12/2026 08:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## GamerLegion vs SAW — 03/12 · 12:00
 
