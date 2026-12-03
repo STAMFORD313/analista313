@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 03/12/2026 14:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Bomb1to vs Uncle — 03/12 · 14:37
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Uncle** @ **3.10** (Unibet) · prob 40% vs casas 28% · ventaja +23%
-
-- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 90.367 partidos)  
-Goles esperados: Bomb1to 2.91 · Uncle 3.08  
-Ganador: Bomb1to 41% · empate 19% · Uncle 40%  
-Total: más de 5.5 goles 55% · menos 45%  
-Hándicap Uncle: −1.5 29% · −2.5 16%  
-🔎 **Claves**  
-• Forma: Bomb1to ✅✅➖✅➖ | Uncle ➖➖❌✅✅  
-• Partidos: Bomb1to 1665 | Uncle 1021  
-• Liga: Champions League B  
-• Unibet: 1 2.23 · X 2.63 · 2 3.10 (sin margen 39%/33%/28%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.10 (+23%) · Paf España 3.10 (+23%)  
+Actualizado 03/12/2026 14:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Maslja vs Bjela — 03/12 · 14:46
 
@@ -77,4 +58,61 @@ Hándicap Piljar: −1.5 32% · −2.5 20%
 • Liga: International A 2x6  
 • Unibet: 1 2.65 · X 5.80 · 2 1.70 (sin margen 33%/15%/52%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.65 (+16%) · Paf España 2.65 (+16%)  
+
+## Bomb1to vs mko1919 — 03/12 · 15:13
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Bomb1to** @ **2.04** (Unibet) · prob 61% vs casas 43% · ventaja +24%
+
+- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 90.377 partidos)  
+Goles esperados: Bomb1to 3.71 · mko1919 2.73  
+Ganador: Bomb1to 61% · empate 17% · mko1919 22%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap Bomb1to: −1.5 41% · −2.5 27%  
+🔎 **Claves**  
+• Forma: Bomb1to ✅➖✅➖✅ | mko1919 ❌❌❌➖❌  
+• Partidos: Bomb1to 1666 | mko1919 1597  
+• Liga: Champions League B  
+• Unibet: 1 2.04 · X 3.40 · 2 2.75 (sin margen 43%/26%/32%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.04 (+24%) · Paf España 2.04 (+24%)  
+
+## trisedmice vs Lufy — 03/12 · 15:24
+
+👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Empate** @ **8.00** (Unibet) · prob 14% vs casas 11% · ventaja +15%
+
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 90.377 partidos)  
+Goles esperados: trisedmice 4.75 · Lufy 3.54  
+Ganador: trisedmice 62% · empate 14% · Lufy 23%  
+Total: más de 8.5 goles 45% · menos 55%  
+Hándicap trisedmice: −1.5 45% · −2.5 32%  
+🔎 **Claves**  
+• Forma: trisedmice ✅❌➖❌➖ | Lufy ❌❌✅✅❌  
+• Partidos: trisedmice 158 | Lufy 1057  
+• Liga: International A 2x6  
+• Unibet: 1 1.22 · X 8.00 · 2 4.90 (sin margen 71%/11%/18%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 8.00 (+15%) · Paf España 8.00 (+15%)  
+
+## pikalicaaa vs Dicca — 03/12 · 15:25
+
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Dicca** @ **2.20** (Unibet) · prob 52% vs casas 40% · ventaja +15%
+
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 90.377 partidos)  
+Goles esperados: pikalicaaa 2.77 · Dicca 3.53  
+Ganador: pikalicaaa 30% · empate 18% · Dicca 52%  
+Total: más de 6.5 goles 44% · menos 56%  
+Hándicap Dicca: −1.5 38% · −2.5 24%  
+🔎 **Claves**  
+• Forma: pikalicaaa ❌❌✅❌❌ | Dicca ❌✅✅✅❌  
+• Partidos: pikalicaaa 951 | Dicca 1081  
+• Liga: Europa League  
+• Unibet: 1 2.28 · X 3.90 · 2 2.20 (sin margen 38%/22%/40%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.20 (+15%) · Paf España 2.20 (+15%)  
 

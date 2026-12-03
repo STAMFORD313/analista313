@@ -1,6 +1,6 @@
 # 🐉 Dota 2 · apuestas de valor
 
-Actualizado 03/12/2026 14:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 03/12/2026 14:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## 4ikibamboni vs Team Synapse — 03/12 · 16:00
 
