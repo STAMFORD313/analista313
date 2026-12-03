@@ -90623,16 +90623,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2411885,263966,Melbourne City,Melbourne Victory,,
 2411886,263966,Sydney FC,Melbourne City,,
 2411887,263966,Adelaide United,Western Sydney Wanderers,,
-2412740,263943,Paris,Liverpool,1,2
-2412741,263943,Atleti,Bayern Munchen,1,2
-2412742,263943,Bayern Munchen,Paris,0,3
-2412743,263943,Liverpool,Real Madrid,1,0
-2412744,263943,Real Madrid,Bayern Munchen,2,1
-2412745,263943,Paris,Atleti,3,0
-2412746,263943,Atleti,Real Madrid,0,1
-2412747,263943,Bayern Munchen,Liverpool,0,3
-2412748,263943,Liverpool,Atleti,1,0
-2412749,263943,Real Madrid,Paris,0,1
+2412740,263943,Paris,Liverpool,1.0,2.0
+2412741,263943,Atleti,Bayern Munchen,1.0,2.0
+2412742,263943,Bayern Munchen,Paris,0.0,3.0
+2412743,263943,Liverpool,Real Madrid,1.0,0.0
+2412744,263943,Real Madrid,Bayern Munchen,2.0,1.0
+2412745,263943,Paris,Atleti,3.0,0.0
+2412746,263943,Atleti,Real Madrid,0.0,1.0
+2412747,263943,Bayern Munchen,Liverpool,0.0,3.0
+2412748,263943,Liverpool,Atleti,1.0,0.0
+2412749,263943,Real Madrid,Paris,0.0,1.0
 2412750,263943,Liverpool,Paris,,
 2412751,263943,Bayern Munchen,Atleti,,
 2412752,263943,Paris,Bayern Munchen,,
@@ -90643,18 +90643,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2412757,263943,Liverpool,Bayern Munchen,,
 2412758,263943,Atleti,Liverpool,,
 2412759,263943,Paris,Real Madrid,,
-2412600,263996,Belgium,Morocco,0,5
-2412601,263996,Germany,Portugal,0,2
-2412602,263996,Portugal,Belgium,3,0
-2412603,263996,Morocco,Netherlands,3,2
-2412604,263996,Netherlands,Portugal,0,3
-2412605,263996,Belgium,Germany,1,0
-2412606,263996,Germany,Netherlands,4,1
-2412607,263996,Portugal,Morocco,2,2
-2412608,263996,Morocco,Germany,2,1
-2412609,263996,Netherlands,Belgium,2,3
-2412610,263996,Morocco,Belgium,0,2
-2412611,263996,Portugal,Germany,3,0
+2412600,263996,Belgium,Morocco,0.0,5.0
+2412601,263996,Germany,Portugal,0.0,2.0
+2412602,263996,Portugal,Belgium,3.0,0.0
+2412603,263996,Morocco,Netherlands,3.0,2.0
+2412604,263996,Netherlands,Portugal,0.0,3.0
+2412605,263996,Belgium,Germany,1.0,0.0
+2412606,263996,Germany,Netherlands,4.0,1.0
+2412607,263996,Portugal,Morocco,2.0,2.0
+2412608,263996,Morocco,Germany,2.0,1.0
+2412609,263996,Netherlands,Belgium,2.0,3.0
+2412610,263996,Morocco,Belgium,0.0,2.0
+2412611,263996,Portugal,Germany,3.0,0.0
 2412612,263996,Belgium,Portugal,,
 2412613,263996,Netherlands,Morocco,,
 2412614,263996,Portugal,Netherlands,,
@@ -90663,3 +90663,63 @@ id,tournament_id,club1,club2,ht1,ht2
 2412617,263996,Morocco,Portugal,,
 2412618,263996,Germany,Morocco,,
 2412619,263996,Belgium,Netherlands,,
+2411958,263928,France,Germany,0,1
+2411959,263928,Argentina,Spain,1,1
+2411960,263928,Spain,France,2,1
+2411961,263928,Germany,England,1,1
+2411962,263928,England,Spain,0,0
+2411963,263928,France,Argentina,0,2
+2411964,263928,Argentina,England,2,2
+2411965,263928,Spain,Germany,0,1
+2411966,263928,Germany,Argentina,1,1
+2411967,263928,England,France,1,1
+2411968,263928,Germany,France,0,0
+2411969,263928,Spain,Argentina,1,0
+2411970,263928,France,Spain,,
+2411971,263928,England,Germany,,
+2411972,263928,Spain,England,,
+2411973,263928,Argentina,France,,
+2411974,263928,England,Argentina,,
+2411975,263928,Germany,Spain,,
+2411976,263928,Argentina,Germany,,
+2411977,263928,France,England,,
+2413647,263951,Basaksehir,Trabzonspor,1,2
+2412881,263951,Besiktas,Fenerbahce,2,1
+2413648,263951,Fenerbahce,Basaksehir,0,1
+2412883,263951,Trabzonspor,Galatasaray,1,1
+2412884,263951,Galatasaray,Fenerbahce,2,0
+2413649,263951,Basaksehir,Besiktas,3,4
+2412886,263951,Besiktas,Galatasaray,0,2
+2412887,263951,Fenerbahce,Trabzonspor,1,2
+2412888,263951,Trabzonspor,Besiktas,1,3
+2413650,263951,Galatasaray,Basaksehir,2,2
+2413651,263951,Trabzonspor,Basaksehir,2,2
+2412891,263951,Fenerbahce,Besiktas,4,1
+2413652,263951,Basaksehir,Fenerbahce,,
+2412893,263951,Galatasaray,Trabzonspor,,
+2412894,263951,Fenerbahce,Galatasaray,,
+2413653,263951,Besiktas,Basaksehir,,
+2412896,263951,Galatasaray,Besiktas,,
+2412897,263951,Trabzonspor,Fenerbahce,,
+2412898,263951,Besiktas,Trabzonspor,,
+2413654,263951,Basaksehir,Galatasaray,,
+2412470,263992,Juventus,B Dortmund,1,1
+2412471,263992,Man City,Sporting CP,1,1
+2412472,263992,Sporting CP,Juventus,4,2
+2412473,263992,B Dortmund,Arsenal,3,2
+2412474,263992,Arsenal,Sporting CP,2,0
+2412475,263992,Juventus,Man City,2,2
+2412476,263992,Man City,Arsenal,2,2
+2412477,263992,Sporting CP,B Dortmund,3,2
+2412478,263992,B Dortmund,Man City,,
+2412479,263992,Arsenal,Juventus,,
+2412480,263992,B Dortmund,Juventus,,
+2412481,263992,Sporting CP,Man City,,
+2412482,263992,Juventus,Sporting CP,,
+2412483,263992,Arsenal,B Dortmund,,
+2412484,263992,Sporting CP,Arsenal,,
+2412485,263992,Man City,Juventus,,
+2412486,263992,Arsenal,Man City,,
+2412487,263992,B Dortmund,Sporting CP,,
+2412488,263992,Man City,B Dortmund,,
+2412489,263992,Juventus,Arsenal,,

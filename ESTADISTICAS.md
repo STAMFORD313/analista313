@@ -1,6 +1,6 @@
 # Estadísticas del bot
 
-Actualizado: 03/12/2026 18:29
+Actualizado: 03/12/2026 18:59
 
 **Ganadas 11 / perdidas 19** (37 % acierto) · beneficio -17.17 $ · ROI -30.9 % · banca 82.83 $
 
@@ -29,11 +29,11 @@ Si el bot está bien calibrado, el acierto real se parece a la prob. media. Brie
 
 | Prob. bot | Señales | Prob. media | Acierto real | Brier bot | Brier casas | ROI a 1 u. |
 |---|---|---|---|---|---|---|
-| 0%-40% | 1929 | 28% | 22% | 0.171 | 0.168 | -13.0 % |
-| 40%-55% | 3062 | 48% | 45% | 0.246 | 0.244 | -5.2 % |
-| 55%-70% | 2125 | 62% | 60% | 0.237 | 0.240 | -2.6 % |
-| 70%-100% | 1326 | 78% | 80% | 0.160 | 0.163 | -2.3 % |
-| Total | 8442 | 52% | 49% | 0.213 | 0.213 | -5.9 % |
+| 0%-40% | 1930 | 28% | 22% | 0.171 | 0.168 | -12.9 % |
+| 40%-55% | 3063 | 48% | 45% | 0.246 | 0.244 | -5.2 % |
+| 55%-70% | 2126 | 62% | 60% | 0.237 | 0.240 | -2.6 % |
+| 70%-100% | 1327 | 78% | 80% | 0.160 | 0.163 | -2.4 % |
+| Total | 8446 | 52% | 49% | 0.213 | 0.213 | -5.8 % |
 
 ### Por deporte y mercado (cada modelo se evalúa por separado)
 
@@ -50,7 +50,7 @@ Si el bot está bien calibrado, el acierto real se parece a la prob. media. Brie
 | ⚽💎⚽ | goles/totales | 48 | 50% | 58% | 0.251 | 0.251 | +25.0 % |
 | 🎮 | ganador | 255 | 55% | 49% | 0.220 | 0.215 | -14.5 % |
 | 🎮 | hándicap | 20 | 42% | 40% | 0.223 | 0.229 | +7.5 % |
-| 🎮⚽ | ganador | 3291 | 42% | 36% | 0.206 | 0.205 | -4.2 % |
+| 🎮⚽ | ganador | 3294 | 42% | 36% | 0.206 | 0.205 | -4.1 % |
 | 🏀 | ganador | 150 | 70% | 67% | 0.171 | 0.172 | -4.3 % |
 | 🏀 | goles/totales | 58 | 50% | 64% | 0.249 | 0.250 | +22.0 % |
 | 🏀 | hándicap | 55 | 50% | 44% | 0.249 | 0.249 | -16.5 % |
@@ -60,7 +60,7 @@ Si el bot está bien calibrado, el acierto real se parece a la prob. media. Brie
 | 🏈 | hándicap | 307 | 50% | 48% | 0.249 | 0.249 | -9.2 % |
 | 🏒 | ganador | 6 | 51% | 50% | 0.258 | 0.267 | +0.1 % |
 | 🏒 | goles/totales | 6 | 54% | 83% | 0.200 | 0.217 | +50.6 % |
-| 🐉 | ganador | 53 | 57% | 55% | 0.187 | 0.195 | -6.0 % |
+| 🐉 | ganador | 54 | 58% | 54% | 0.196 | 0.203 | -7.7 % |
 | 🐉 | goles/totales | 5 | 57% | 40% | 0.343 | 0.316 | +2.2 % |
 | 🐉 | hándicap | 15 | 52% | 33% | 0.196 | 0.190 | -35.1 % |
 | 📱 | ganador | 3 | 52% | 33% | 0.180 | 0.171 | -51.3 % |
