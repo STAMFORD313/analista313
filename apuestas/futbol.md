@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 03/12/2026 12:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 03/12/2026 13:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Tottenham vs Fulham — 03/12 · 21:00
 
