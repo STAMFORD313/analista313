@@ -35277,3 +35277,5 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 195222,134989,butterfly-vs-mouz-nxt-02-12-2026,2026-12-02T18:00:00.000+00:00,b,3,5631,CCT Europe 2026 Series 16,24855,1455,Butterfly,MOUZ NXT,1,de_inferno,1455,16.0,13.0
 194373,134543,l-g-vs-lunacy-team-02-12-2026,2026-12-02T18:15:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,5933,25636,Leo,Lunacy,1,de_nuke,5933,13.0,11.0
 194556,134604,metizport-vs-nexus-02-12-2026,2026-12-02T18:45:00.000+00:00,b,3,6287,Journey Winter 2026,1578,326,Metizport,Nexus,1,de_mirage,326,13.0,10.0
+194132,134444,spirit-vs-nemiga-03-12-2026,2026-12-03T04:00:00.000+00:00,s,3,4226,PGL Major Singapore 2026,654,655,Spirit,Nemiga,2,de_nuke,654,16.0,12.0
+194133,134444,spirit-vs-nemiga-03-12-2026,2026-12-03T04:00:00.000+00:00,s,3,4226,PGL Major Singapore 2026,654,655,Spirit,Nemiga,1,de_cache,654,13.0,8.0
