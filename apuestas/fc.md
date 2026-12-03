@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 03/12/2026 17:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 03/12/2026 17:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## spirtes vs kanufriev — 03/12 · 17:38
+## marto1505 vs pecata1505 — 03/12 · 18:08
 
-👀 candidata · 🎮⚽ FC 27 · A-League · **Gana kanufriev** @ **1.92** (Unibet) · prob 63% vs casas 46% · ventaja +20%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Empate** @ **5.60** (Unibet) · prob 20% vs casas 16% · ventaja +13%
 
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 90.539 partidos)  
-Goles esperados: spirtes 2.62 · kanufriev 3.25  
-Ganador: spirtes 20% · empate 17% · kanufriev 63%  
-Total: más de 5.5 goles 53% · menos 47%  
-Hándicap kanufriev: −1.5 35% · −2.5 21%  
-🔎 **Claves**  
-• Forma: spirtes ❌❌❌➖❌ | kanufriev ✅✅❌❌❌  
-• Partidos: spirtes 1594 | kanufriev 319  
-• Liga: A-League  
-• Unibet: 1 2.40 · X 4.80 · 2 1.92 (sin margen 36%/18%/45%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.92 (+20%) · Paf España 1.92 (+20%)  
-
-## ramzes vs kanufriev — 03/12 · 17:50
-
-👀 candidata · 🎮⚽ FC 27 · A-League · **Empate** @ **7.00** (Unibet) · prob 18% vs casas 12% · ventaja +29%
-
-- ✅ Valor: ventaja +29% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 90.539 partidos)  
-Goles esperados: ramzes 2.54 · kanufriev 3.27  
-Ganador: ramzes 26% · empate 18% · kanufriev 55%  
-Total: más de 5.5 goles 52% · menos 48%  
-Hándicap kanufriev: −1.5 37% · −2.5 22%  
+📊 **Escenarios** (Poisson por jugador, 90.565 partidos)  
+Goles esperados: marto1505 2.53 · pecata1505 2.92  
+Ganador: marto1505 34% · empate 20% · pecata1505 46%  
+Total: más de 5.5 goles 46% · menos 54%  
+Hándicap pecata1505: −1.5 31% · −2.5 18%  
 🔎 **Claves**  
-• Forma: ramzes ❌❌❌✅➖ | kanufriev ✅✅❌❌❌  
-• Partidos: ramzes 1374 | kanufriev 319  
+• Forma: marto1505 ❌❌❌❌❌ | pecata1505 ➖✅❌❌✅  
+• Partidos: marto1505 249 | pecata1505 250  
+• Liga: World Cup B  
+• Unibet: 1 2.75 · X 5.60 · 2 1.68 (sin margen 32%/16%/52%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.60 (+13%) · Paf España 5.60 (+13%)  
+
+## dirowe vs spirtes — 03/12 · 18:14
+
+👀 candidata · 🎮⚽ FC 27 · A-League · **Gana dirowe** @ **1.71** (Unibet) · prob 70% vs casas 51% · ventaja +19%
+
+- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 90.565 partidos)  
+Goles esperados: dirowe 3.68 · spirtes 2.77  
+Ganador: dirowe 70% · empate 15% · spirtes 16%  
+Total: más de 6.5 goles 47% · menos 53%  
+Hándicap dirowe: −1.5 40% · −2.5 26%  
+🔎 **Claves**  
+• Forma: dirowe ✅❌✅✅❌ | spirtes ❌➖❌➖✅  
+• Partidos: dirowe 1260 | spirtes 1596  
 • Liga: A-League  
-• Unibet: 1 2.63 · X 7.00 · 2 1.61 (sin margen 33%/12%/54%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.00 (+29%) · Paf España 7.00 (+29%)  
+• Unibet: 1 1.71 · X 5.50 · 2 2.70 (sin margen 51%/16%/33%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.71 (+19%) · Paf España 1.71 (+19%)  
 
-## DEKSON vs pikalicaaa — 03/12 · 17:59
+## Piljar vs trisedmice — 03/12 · 18:26
 
-👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana pikalicaaa** @ **2.55** (Unibet) · prob 42% vs casas 34% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Piljar** @ **2.75** (Unibet) · prob 39% vs casas 32% · ventaja +7%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 90.539 partidos)  
-Goles esperados: DEKSON 2.73 · pikalicaaa 2.75  
-Ganador: DEKSON 38% · empate 20% · pikalicaaa 42%  
-Total: más de 5.5 goles 47% · menos 53%  
-Hándicap pikalicaaa: −1.5 26% · −2.5 14%  
+📊 **Escenarios** (Poisson por jugador, 90.565 partidos)  
+Goles esperados: Piljar 3.76 · trisedmice 3.71  
+Ganador: Piljar 39% · empate 17% · trisedmice 44%  
+Total: más de 7.5 goles 47% · menos 53%  
+Hándicap Piljar: −1.5 29% · −2.5 18%  
 🔎 **Claves**  
-• Forma: DEKSON ✅❌❌➖✅ | pikalicaaa ❌✅➖✅➖  
-• Partidos: DEKSON 633 | pikalicaaa 959  
-• Liga: Champions League A  
-• Unibet: 1 1.80 · X 5.10 · 2 2.55 (sin margen 49%/17%/34%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+6%) · Paf España 2.55 (+6%)  
+• Forma: Piljar ✅➖❌✅❌ | trisedmice ✅✅✅✅❌  
+• Partidos: Piljar 764 | trisedmice 166  
+• Liga: Champions League B 2x6  
+• Unibet: 1 2.75 · X 5.20 · 2 1.72 (sin margen 32%/17%/51%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.75 (+7%) · Paf España 2.75 (+7%)  
 

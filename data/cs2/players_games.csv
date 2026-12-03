@@ -35303,3 +35303,14 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 195228,134991,baks-esports-vs-basement-boys-03-12-2026,2026-12-03T12:00:00.000+00:00,b,3,5631,CCT Europe 2026 Series 16,2924,19881,BAKS,BASEMENT BOYS,1,de_cache,19881,13.0,10.0
 194375,134544,lunacy-team-vs-drama-esports-03-12-2026,2026-12-03T12:20:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,25636,22812,Lunacy,Drama,2,de_dust2,25636,13.0,9.0
 194376,134544,lunacy-team-vs-drama-esports-03-12-2026,2026-12-03T12:20:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,25636,22812,Lunacy,Drama,1,de_ancient,22812,13.0,2.0
+194126,134442,aurora-gaming-vs-nip-03-12-2026,2026-12-03T13:40:00.000+00:00,s,3,4226,PGL Major Singapore 2026,3598,785,Aurora,Ninjas in Pyjamas,3,de_nuke,785,13.0,6.0
+194127,134442,aurora-gaming-vs-nip-03-12-2026,2026-12-03T13:40:00.000+00:00,s,3,4226,PGL Major Singapore 2026,3598,785,Aurora,Ninjas in Pyjamas,2,de_dust2,3598,13.0,7.0
+194128,134442,aurora-gaming-vs-nip-03-12-2026,2026-12-03T13:40:00.000+00:00,s,3,4226,PGL Major Singapore 2026,3598,785,Aurora,Ninjas in Pyjamas,1,de_mirage,785,13.0,9.0
+194563,134607,eyeballers-vs-saw-03-12-2026,2026-12-03T14:00:00.000+00:00,b,3,6287,Journey Winter 2026,3254,312,EYEBALLERS,SAW,3,de_ancient,312,13.0,9.0
+194564,134607,eyeballers-vs-saw-03-12-2026,2026-12-03T14:00:00.000+00:00,b,3,6287,Journey Winter 2026,3254,312,EYEBALLERS,SAW,2,de_nuke,312,13.0,3.0
+194565,134607,eyeballers-vs-saw-03-12-2026,2026-12-03T14:00:00.000+00:00,b,3,6287,Journey Winter 2026,3254,312,EYEBALLERS,SAW,1,de_dust2,3254,16.0,14.0
+194566,134608,big-vs-gamerlegion-03-12-2026,2026-12-03T14:00:00.000+00:00,b,3,6287,Journey Winter 2026,756,594,BIG,GamerLegion,3,de_mirage,756,13.0,4.0
+194567,134608,big-vs-gamerlegion-03-12-2026,2026-12-03T14:00:00.000+00:00,b,3,6287,Journey Winter 2026,756,594,BIG,GamerLegion,2,de_anubis,594,13.0,9.0
+194568,134608,big-vs-gamerlegion-03-12-2026,2026-12-03T14:00:00.000+00:00,b,3,6287,Journey Winter 2026,756,594,BIG,GamerLegion,1,de_dust2,756,13.0,8.0
+195230,134992,ex-rustec-vs-l-g-03-12-2026,2026-12-03T15:10:00.000+00:00,b,3,5631,CCT Europe 2026 Series 16,24857,5933,ex-RUSTEC,Leo,2,de_anubis,24857,13.0,9.0
+195231,134992,ex-rustec-vs-l-g-03-12-2026,2026-12-03T15:10:00.000+00:00,b,3,5631,CCT Europe 2026 Series 16,24857,5933,ex-RUSTEC,Leo,1,de_nuke,24857,13.0,7.0

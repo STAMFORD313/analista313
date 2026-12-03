@@ -90583,23 +90583,43 @@ id,tournament_id,club1,club2,ht1,ht2
 2412877,263950,Juventus,Sporting CP,,
 2412878,263950,B Dortmund,Juventus,,
 2413646,263950,Arsenal,Man City,,
-2411938,263927,Arsenal,Man City,3,1
-2411939,263927,Liverpool,Tottenham,3,4
-2411940,263927,Tottenham,Arsenal,3,1
-2411941,263927,Man City,Chelsea,0,2
-2411942,263927,Chelsea,Tottenham,1,1
-2411943,263927,Arsenal,Liverpool,4,1
-2411944,263927,Liverpool,Chelsea,3,1
-2411945,263927,Tottenham,Man City,4,3
-2411946,263927,Man City,Liverpool,1,1
-2411947,263927,Chelsea,Arsenal,3,4
-2411948,263927,Man City,Arsenal,0,1
-2411949,263927,Tottenham,Liverpool,2,0
-2411950,263927,Arsenal,Tottenham,0,1
-2411951,263927,Chelsea,Man City,3,4
-2411952,263927,Tottenham,Chelsea,0,0
-2411953,263927,Liverpool,Arsenal,0,0
+2411938,263927,Arsenal,Man City,3.0,1.0
+2411939,263927,Liverpool,Tottenham,3.0,4.0
+2411940,263927,Tottenham,Arsenal,3.0,1.0
+2411941,263927,Man City,Chelsea,0.0,2.0
+2411942,263927,Chelsea,Tottenham,1.0,1.0
+2411943,263927,Arsenal,Liverpool,4.0,1.0
+2411944,263927,Liverpool,Chelsea,3.0,1.0
+2411945,263927,Tottenham,Man City,4.0,3.0
+2411946,263927,Man City,Liverpool,1.0,1.0
+2411947,263927,Chelsea,Arsenal,3.0,4.0
+2411948,263927,Man City,Arsenal,0.0,1.0
+2411949,263927,Tottenham,Liverpool,2.0,0.0
+2411950,263927,Arsenal,Tottenham,0.0,1.0
+2411951,263927,Chelsea,Man City,3.0,4.0
+2411952,263927,Tottenham,Chelsea,0.0,0.0
+2411953,263927,Liverpool,Arsenal,0.0,0.0
 2411954,263927,Chelsea,Liverpool,,
 2411955,263927,Man City,Tottenham,,
 2411956,263927,Liverpool,Man City,,
 2411957,263927,Arsenal,Chelsea,,
+2411868,263966,Adelaide United,Melbourne City,1,2
+2411869,263966,Sydney FC,Melbourne Victory,2,1
+2411870,263966,Melbourne Victory,Adelaide United,1,1
+2411871,263966,Melbourne City,Western Sydney Wanderers,2,1
+2411872,263966,Western Sydney Wanderers,Melbourne Victory,1,1
+2411873,263966,Adelaide United,Sydney FC,0,5
+2411874,263966,Sydney FC,Western Sydney Wanderers,1,1
+2411875,263966,Melbourne Victory,Melbourne City,2,3
+2411876,263966,Melbourne City,Sydney FC,1,1
+2411877,263966,Western Sydney Wanderers,Adelaide United,2,1
+2411878,263966,Melbourne City,Adelaide United,3,0
+2411879,263966,Melbourne Victory,Sydney FC,1,0
+2411880,263966,Adelaide United,Melbourne Victory,,
+2411881,263966,Western Sydney Wanderers,Melbourne City,,
+2411882,263966,Melbourne Victory,Western Sydney Wanderers,,
+2411883,263966,Sydney FC,Adelaide United,,
+2411884,263966,Western Sydney Wanderers,Sydney FC,,
+2411885,263966,Melbourne City,Melbourne Victory,,
+2411886,263966,Sydney FC,Melbourne City,,
+2411887,263966,Adelaide United,Western Sydney Wanderers,,
