@@ -13251,538 +13251,550 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1641144211,2026-12-03 10:00:00+00:00,Korean - KBL,Goyang Skygunners,Seoul SK Knights,moneyline,,2.02,1.813,,,,2026-12-03 09:52:39.125181+00:00
 1641144211,2026-12-03 10:00:00+00:00,Korean - KBL,Goyang Skygunners,Seoul SK Knights,spread,1.5,1.9346,1.885,,,,2026-12-03 09:52:39.125181+00:00
 1641144211,2026-12-03 10:00:00+00:00,Korean - KBL,Goyang Skygunners,Seoul SK Knights,total,166.5,,,,1.9174,1.9009,2026-12-03 09:52:39.125181+00:00
-1641136053,2026-12-03 17:45:00+00:00,Europe - Euroleague,Fenerbahce,Crvena Zvezda,moneyline,,1.3344,3.46,,,,2026-12-03 12:23:07.114984+00:00
-1641136053,2026-12-03 17:45:00+00:00,Europe - Euroleague,Fenerbahce,Crvena Zvezda,spread,-7.5,2.02,1.8403,,,,2026-12-03 12:23:07.114984+00:00
-1641136053,2026-12-03 17:45:00+00:00,Europe - Euroleague,Fenerbahce,Crvena Zvezda,total,162.5,,,,1.9009,1.9524,2026-12-03 12:23:07.114984+00:00
-1641358096,2026-12-05 15:30:00+00:00,Greek Basket League,Aris Thessaloniki BC,Vikos,moneyline,,1.0307,11.91,,,,2026-12-03 12:23:07.114984+00:00
-1641358096,2026-12-05 15:30:00+00:00,Greek Basket League,Aris Thessaloniki BC,Vikos,spread,-19.5,1.8772,1.9434,,,,2026-12-03 12:23:07.114984+00:00
-1641358096,2026-12-05 15:30:00+00:00,Greek Basket League,Aris Thessaloniki BC,Vikos,total,165.5,,,,1.9174,1.9009,2026-12-03 12:23:07.114984+00:00
-1641408544,2026-12-04 01:00:00+00:00,NCAA,Northern Arizona,Montana,moneyline,,1.7634,2.12,,,,2026-12-03 12:23:07.114984+00:00
-1641408544,2026-12-04 01:00:00+00:00,NCAA,Northern Arizona,Montana,spread,-2.0,1.9174,1.9346,,,,2026-12-03 12:23:07.114984+00:00
-1641408544,2026-12-04 01:00:00+00:00,NCAA,Northern Arizona,Montana,total,138.5,,,,1.9091,1.9091,2026-12-03 12:23:07.114984+00:00
-1641277184,2026-12-04 19:15:00+00:00,Poland - Basket Liga,Legia Warszawa,Enea Astoria Bydgoszcz,moneyline,,1.2653,3.71,,,,2026-12-03 12:23:07.114984+00:00
-1641277184,2026-12-04 19:15:00+00:00,Poland - Basket Liga,Legia Warszawa,Enea Astoria Bydgoszcz,spread,-8.0,1.885,1.9009,,,,2026-12-03 12:23:07.114984+00:00
-1641277184,2026-12-04 19:15:00+00:00,Poland - Basket Liga,Legia Warszawa,Enea Astoria Bydgoszcz,total,168.5,,,,1.9009,1.8772,2026-12-03 12:23:07.114984+00:00
-1641413575,2026-12-04 03:00:00+00:00,NCAA,CS Fullerton,Sacramento State,moneyline,,1.3534,3.34,,,,2026-12-03 12:23:07.114984+00:00
-1641413575,2026-12-04 03:00:00+00:00,NCAA,CS Fullerton,Sacramento State,spread,-6.5,1.9009,1.9524,,,,2026-12-03 12:23:07.114984+00:00
-1641413575,2026-12-04 03:00:00+00:00,NCAA,CS Fullerton,Sacramento State,total,165.5,,,,1.8547,1.9615,2026-12-03 12:23:07.114984+00:00
-1641219226,2026-12-04 14:30:00+00:00,Europe - VTB United League,Uralmash,CSKA Moscow,moneyline,,3.78,1.1701,,,,2026-12-03 12:23:07.114984+00:00
-1641219226,2026-12-04 14:30:00+00:00,Europe - VTB United League,Uralmash,CSKA Moscow,spread,8.5,1.8197,1.8475,,,,2026-12-03 12:23:07.114984+00:00
-1641219226,2026-12-04 14:30:00+00:00,Europe - VTB United League,Uralmash,CSKA Moscow,total,168.0,,,,1.8772,1.7937,2026-12-03 12:23:07.114984+00:00
-1641415851,2026-12-05 11:30:00+00:00,China - NBL,Shanghai Blackbird,Changsha Wantian Yongsheng,moneyline,,1.9259,1.6849,,,,2026-12-03 12:23:07.114984+00:00
-1641415851,2026-12-05 11:30:00+00:00,China - NBL,Shanghai Blackbird,Changsha Wantian Yongsheng,spread,1.0,1.885,1.7194,,,,2026-12-03 12:23:07.114984+00:00
-1641415851,2026-12-05 11:30:00+00:00,China - NBL,Shanghai Blackbird,Changsha Wantian Yongsheng,total,170.0,,,,1.7937,1.8065,2026-12-03 12:23:07.114984+00:00
-1641290931,2026-12-04 22:30:00+00:00,Brazil - Novo Basquete Brasil,Caxias Do Sul,Fortaleza Basquete Cearense,moneyline,,1.4237,2.66,,,,2026-12-03 12:23:07.114984+00:00
-1641290931,2026-12-04 22:30:00+00:00,Brazil - Novo Basquete Brasil,Caxias Do Sul,Fortaleza Basquete Cearense,spread,-4.5,1.7874,1.9615,,,,2026-12-03 12:23:07.114984+00:00
-1641290931,2026-12-04 22:30:00+00:00,Brazil - Novo Basquete Brasil,Caxias Do Sul,Fortaleza Basquete Cearense,total,147.0,,,,1.8772,1.8621,2026-12-03 12:23:07.114984+00:00
-1641284168,2026-12-04 19:30:00+00:00,Europe - BNXT League,Liege Basket,Zorg En Zekerheid Leiden,moneyline,,1.6494,2.06,,,,2026-12-03 12:23:07.114984+00:00
-1641284168,2026-12-04 19:30:00+00:00,Europe - BNXT League,Liege Basket,Zorg En Zekerheid Leiden,spread,-2.5,1.8621,1.8065,,,,2026-12-03 12:23:07.114984+00:00
-1641284168,2026-12-04 19:30:00+00:00,Europe - BNXT League,Liege Basket,Zorg En Zekerheid Leiden,total,165.0,,,,1.8197,1.8475,2026-12-03 12:23:07.114984+00:00
-1641392644,2026-12-06 12:00:00+00:00,Greek Basket League,AO Mykonos,Panathinaikos BC,moneyline,,9.17,1.0517,,,,2026-12-03 12:23:07.114984+00:00
-1641392644,2026-12-06 12:00:00+00:00,Greek Basket League,AO Mykonos,Panathinaikos BC,spread,16.0,1.9524,1.8696,,,,2026-12-03 12:23:07.114984+00:00
-1641392644,2026-12-06 12:00:00+00:00,Greek Basket League,AO Mykonos,Panathinaikos BC,total,162.0,,,,1.9174,1.9009,2026-12-03 12:23:07.114984+00:00
-1641169605,2026-12-03 16:00:00+00:00,Lithuania - National Basketball League,Suduva-Mantinga,Neptunas-Akvaservis Klaipeda,moneyline,,1.1267,4.83,,,,2026-12-03 12:23:07.114984+00:00
-1641169605,2026-12-03 16:00:00+00:00,Lithuania - National Basketball League,Suduva-Mantinga,Neptunas-Akvaservis Klaipeda,spread,-11.0,1.8696,1.8696,,,,2026-12-03 12:23:07.114984+00:00
-1641169605,2026-12-03 16:00:00+00:00,Lithuania - National Basketball League,Suduva-Mantinga,Neptunas-Akvaservis Klaipeda,total,160.5,,,,1.8696,1.8696,2026-12-03 12:23:07.114984+00:00
-1641268492,2026-12-04 19:15:00+00:00,Iceland - Division 1,Breidablik,Thor Thorlakshofn,moneyline,,3.26,1.2004,,,,2026-12-03 12:23:07.114984+00:00
-1641268492,2026-12-04 19:15:00+00:00,Iceland - Division 1,Breidablik,Thor Thorlakshofn,spread,7.5,1.8065,1.7937,,,,2026-12-03 12:23:07.114984+00:00
-1641268492,2026-12-04 19:15:00+00:00,Iceland - Division 1,Breidablik,Thor Thorlakshofn,total,190.5,,,,1.8,1.8,2026-12-03 12:23:07.114984+00:00
-1641268434,2026-12-04 17:30:00+00:00,Estonia - I Liiga,Eesti Maaulikool/Evocon,Tere Kadrina Karud,moneyline,,2.32,1.5025,,,,2026-12-03 12:23:07.114984+00:00
-1641268434,2026-12-04 17:30:00+00:00,Estonia - I Liiga,Eesti Maaulikool/Evocon,Tere Kadrina Karud,spread,3.5,1.8621,1.8065,,,,2026-12-03 12:23:07.114984+00:00
-1641268434,2026-12-04 17:30:00+00:00,Estonia - I Liiga,Eesti Maaulikool/Evocon,Tere Kadrina Karud,total,171.0,,,,1.8772,1.7874,2026-12-03 12:23:07.114984+00:00
-1641410204,2026-12-04 01:00:00+00:00,NCAA,Southern Illinois,Washington State,moneyline,,1.9901,1.8621,,,,2026-12-03 12:23:07.114984+00:00
-1641410204,2026-12-04 01:00:00+00:00,NCAA,Southern Illinois,Washington State,spread,1.0,1.9434,1.9091,,,,2026-12-03 12:23:07.114984+00:00
-1641410204,2026-12-04 01:00:00+00:00,NCAA,Southern Illinois,Washington State,total,150.5,,,,1.9091,1.9091,2026-12-03 12:23:07.114984+00:00
-1641189779,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,Ukmerges Stekas,Vilkaviskis,moneyline,,2.72,1.4065,,,,2026-12-03 12:23:07.114984+00:00
-1641189779,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,Ukmerges Stekas,Vilkaviskis,spread,5.0,1.9174,1.8197,,,,2026-12-03 12:23:07.114984+00:00
-1641189779,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,Ukmerges Stekas,Vilkaviskis,total,162.5,,,,1.8333,1.9091,2026-12-03 12:23:07.114984+00:00
-1641358164,2026-12-05 17:00:00+00:00,ABA - Adriatic League,KK Siroki,KK FMP Beograd,moneyline,,1.6098,2.33,,,,2026-12-03 12:23:07.114984+00:00
-1641358164,2026-12-05 17:00:00+00:00,ABA - Adriatic League,KK Siroki,KK FMP Beograd,spread,-3.5,1.9009,1.9174,,,,2026-12-03 12:23:07.114984+00:00
-1641358164,2026-12-05 17:00:00+00:00,ABA - Adriatic League,KK Siroki,KK FMP Beograd,total,164.5,,,,1.8772,1.9346,2026-12-03 12:23:07.114984+00:00
-1641196359,2026-12-04 03:00:00+00:00,NBA,Portland Trail Blazers,Utah Jazz,moneyline,,1.2404,4.32,,,,2026-12-03 12:23:07.114984+00:00
-1641196359,2026-12-04 03:00:00+00:00,NBA,Portland Trail Blazers,Utah Jazz,spread,-10.5,1.9615,1.9259,,,,2026-12-03 12:23:07.114984+00:00
-1641196359,2026-12-04 03:00:00+00:00,NBA,Portland Trail Blazers,Utah Jazz,total,225.5,,,,1.9709,1.9009,2026-12-03 12:23:07.114984+00:00
-1641408545,2026-12-04 00:30:00+00:00,NCAA,Wisc Green Bay,Northern Illinois,moneyline,,1.8065,2.06,,,,2026-12-03 12:23:07.114984+00:00
-1641408545,2026-12-04 00:30:00+00:00,NCAA,Wisc Green Bay,Northern Illinois,spread,-2.0,1.9804,1.8696,,,,2026-12-03 12:23:07.114984+00:00
-1641408545,2026-12-04 00:30:00+00:00,NCAA,Wisc Green Bay,Northern Illinois,total,141.0,,,,1.8696,1.9524,2026-12-03 12:23:07.114984+00:00
-1640973228,2026-12-03 18:45:00+00:00,Europe - Euroleague,Hapoel Tel-Aviv,Olimpia Milano,moneyline,,1.4202,2.99,,,,2026-12-03 12:23:07.114984+00:00
-1640973228,2026-12-03 18:45:00+00:00,Europe - Euroleague,Hapoel Tel-Aviv,Olimpia Milano,spread,-5.5,1.9434,1.9091,,,,2026-12-03 12:23:07.114984+00:00
-1640973228,2026-12-03 18:45:00+00:00,Europe - Euroleague,Hapoel Tel-Aviv,Olimpia Milano,total,172.0,,,,1.9434,1.9091,2026-12-03 12:23:07.114984+00:00
-1641120666,2026-12-03 20:00:00+00:00,Europe - Euroleague,Baskonia Vitoria Gasteiz,Maccabi Tel-Aviv,moneyline,,1.9434,1.9091,,,,2026-12-03 12:23:07.114984+00:00
-1641120666,2026-12-03 20:00:00+00:00,Europe - Euroleague,Baskonia Vitoria Gasteiz,Maccabi Tel-Aviv,spread,1.0,1.9009,1.9524,,,,2026-12-03 12:23:07.114984+00:00
-1641120666,2026-12-03 20:00:00+00:00,Europe - Euroleague,Baskonia Vitoria Gasteiz,Maccabi Tel-Aviv,total,175.5,,,,1.9615,1.8929,2026-12-03 12:23:07.114984+00:00
-1641331811,2026-12-05 14:00:00+00:00,Greek Basket League,PAOK BC,Promitheas Patras,moneyline,,1.0233,13.57,,,,2026-12-03 12:23:07.114984+00:00
-1641331811,2026-12-05 14:00:00+00:00,Greek Basket League,PAOK BC,Promitheas Patras,spread,-22.5,1.9091,1.9091,,,,2026-12-03 12:23:07.114984+00:00
-1641331811,2026-12-05 14:00:00+00:00,Greek Basket League,PAOK BC,Promitheas Patras,total,163.5,,,,1.8696,1.9524,2026-12-03 12:23:07.114984+00:00
-1641298542,2026-12-05 06:05:00+00:00,Japan - B.League One,Yamagata Wyverns,Veltex Shizuoka,moneyline,,5.59,1.0601,,,,2026-12-03 12:23:07.114984+00:00
-1641298542,2026-12-05 06:05:00+00:00,Japan - B.League One,Yamagata Wyverns,Veltex Shizuoka,spread,12.5,1.8547,1.813,,,,2026-12-03 12:23:07.114984+00:00
-1641298542,2026-12-05 06:05:00+00:00,Japan - B.League One,Yamagata Wyverns,Veltex Shizuoka,total,161.5,,,,1.8,1.8696,2026-12-03 12:23:07.114984+00:00
-1641196356,2026-12-04 01:00:00+00:00,NBA,Chicago Bulls,Cleveland Cavaliers,moneyline,,2.39,1.6329,,,,2026-12-03 12:23:07.114984+00:00
-1641196356,2026-12-04 01:00:00+00:00,NBA,Chicago Bulls,Cleveland Cavaliers,spread,3.5,1.9804,1.9091,,,,2026-12-03 12:23:07.114984+00:00
-1641196356,2026-12-04 01:00:00+00:00,NBA,Chicago Bulls,Cleveland Cavaliers,total,238.0,,,,2.02,1.8621,2026-12-03 12:23:07.114984+00:00
-1641196285,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,BC Olimpas Palanga,Kretingos Kretinga,moneyline,,1.0428,7.67,,,,2026-12-03 12:23:07.114984+00:00
-1641196285,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,BC Olimpas Palanga,Kretingos Kretinga,spread,-17.0,1.9259,1.813,,,,2026-12-03 12:23:07.114984+00:00
-1641196285,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,BC Olimpas Palanga,Kretingos Kretinga,total,176.0,,,,1.8475,1.8929,2026-12-03 12:23:07.114984+00:00
-1641228491,2026-12-04 17:00:00+00:00,Croatia - A1 Liga,KK Dubrovnik,KK Skrljevo,moneyline,,1.9524,1.7874,,,,2026-12-03 12:23:07.114984+00:00
-1641228491,2026-12-04 17:00:00+00:00,Croatia - A1 Liga,KK Dubrovnik,KK Skrljevo,spread,1.5,1.885,1.8547,,,,2026-12-03 12:23:07.114984+00:00
-1641228491,2026-12-04 17:00:00+00:00,Croatia - A1 Liga,KK Dubrovnik,KK Skrljevo,total,167.5,,,,1.9259,1.8197,2026-12-03 12:23:07.114984+00:00
-1641244425,2026-12-04 16:30:00+00:00,Finland - Division 1,Kobrat Lapua,Oulun Basketball,moneyline,,2.82,1.3311,,,,2026-12-03 12:23:07.114984+00:00
-1641244425,2026-12-04 16:30:00+00:00,Finland - Division 1,Kobrat Lapua,Oulun Basketball,spread,5.5,1.8696,1.8,,,,2026-12-03 12:23:07.114984+00:00
-1641244425,2026-12-04 16:30:00+00:00,Finland - Division 1,Kobrat Lapua,Oulun Basketball,total,167.5,,,,1.8403,1.8264,2026-12-03 12:23:07.114984+00:00
-1641207319,2026-12-03 23:30:00+00:00,Chile - LNB,CD Valdivia,CEB Puerto Montt,moneyline,,1.031,5.68,,,,2026-12-03 12:23:07.114984+00:00
-1641207319,2026-12-03 23:30:00+00:00,Chile - LNB,CD Valdivia,CEB Puerto Montt,spread,-15.0,1.8621,1.7407,,,,2026-12-03 12:23:07.114984+00:00
-1641207319,2026-12-03 23:30:00+00:00,Chile - LNB,CD Valdivia,CEB Puerto Montt,total,157.0,,,,1.8264,1.7692,2026-12-03 12:23:07.114984+00:00
-1641298540,2026-12-05 06:05:00+00:00,Japan - B.League One,Kanazawa Samurai Orchestra,Niigata Albirex BB,moneyline,,1.9524,1.7246,,,,2026-12-03 12:23:07.114984+00:00
-1641298540,2026-12-05 06:05:00+00:00,Japan - B.League One,Kanazawa Samurai Orchestra,Niigata Albirex BB,spread,1.5,1.8696,1.8,,,,2026-12-03 12:23:07.114984+00:00
-1641298540,2026-12-05 06:05:00+00:00,Japan - B.League One,Kanazawa Samurai Orchestra,Niigata Albirex BB,total,148.5,,,,1.8547,1.813,2026-12-03 12:23:07.114984+00:00
-1641136052,2026-12-03 20:00:00+00:00,Europe - Euroleague,Virtus Bologna,KK Partizan Belgrade,moneyline,,1.7519,2.14,,,,2026-12-03 12:23:07.114984+00:00
-1641136052,2026-12-03 20:00:00+00:00,Europe - Euroleague,Virtus Bologna,KK Partizan Belgrade,spread,-2.0,1.9091,1.9434,,,,2026-12-03 12:23:07.114984+00:00
-1641136052,2026-12-03 20:00:00+00:00,Europe - Euroleague,Virtus Bologna,KK Partizan Belgrade,total,167.0,,,,1.9434,1.9091,2026-12-03 12:23:07.114984+00:00
-1641196351,2026-12-04 00:00:00+00:00,Argentina - La Liga,Hindu Club Cordoba,El Ceibo,moneyline,,1.2874,3.24,,,,2026-12-03 12:23:07.114984+00:00
-1641196351,2026-12-04 00:00:00+00:00,Argentina - La Liga,Hindu Club Cordoba,El Ceibo,spread,-7.5,1.9174,1.7576,,,,2026-12-03 12:23:07.114984+00:00
-1641196351,2026-12-04 00:00:00+00:00,Argentina - La Liga,Hindu Club Cordoba,El Ceibo,total,166.5,,,,1.8621,1.8772,2026-12-03 12:23:07.114984+00:00
-1641305422,2026-12-05 11:00:00+00:00,Portugal - Liga Portuguesa de Basquetebol,Portimonense SC,CAB Madeira,moneyline,,2.71,1.3155,,,,2026-12-03 12:23:07.114984+00:00
-1641305422,2026-12-05 11:00:00+00:00,Portugal - Liga Portuguesa de Basquetebol,Portimonense SC,CAB Madeira,spread,5.0,1.8403,1.7576,,,,2026-12-03 12:23:07.114984+00:00
-1641305422,2026-12-05 11:00:00+00:00,Portugal - Liga Portuguesa de Basquetebol,Portimonense SC,CAB Madeira,total,166.0,,,,1.8065,1.7937,2026-12-03 12:23:07.114984+00:00
-1641277187,2026-12-04 19:30:00+00:00,France - Championnat Pro B,Vichy-Clermont,AS Alsace Gries-Souffel,moneyline,,1.3534,3.15,,,,2026-12-03 12:23:07.114984+00:00
-1641277187,2026-12-04 19:30:00+00:00,France - Championnat Pro B,Vichy-Clermont,AS Alsace Gries-Souffel,spread,-6.0,1.9524,1.8696,,,,2026-12-03 12:23:07.114984+00:00
-1641277187,2026-12-04 19:30:00+00:00,France - Championnat Pro B,Vichy-Clermont,AS Alsace Gries-Souffel,total,167.0,,,,1.9804,1.8475,2026-12-03 12:23:07.114984+00:00
-1641228497,2026-12-04 16:30:00+00:00,Finland - Korisliiga,Kipina Basket,Honka Espoo,moneyline,,1.4878,2.63,,,,2026-12-03 12:23:07.114984+00:00
-1641228497,2026-12-04 16:30:00+00:00,Finland - Korisliiga,Kipina Basket,Honka Espoo,spread,-4.5,1.8475,1.9709,,,,2026-12-03 12:23:07.114984+00:00
-1641228497,2026-12-04 16:30:00+00:00,Finland - Korisliiga,Kipina Basket,Honka Espoo,total,194.5,,,,1.9709,1.8547,2026-12-03 12:23:07.114984+00:00
-1641277170,2026-12-04 19:00:00+00:00,Czech Republic - 1. Liga,BK Pardubice II,BK Napos Vysoka Nad Labem,moneyline,,1.5435,2.14,,,,2026-12-03 12:23:07.114984+00:00
-1641277170,2026-12-04 19:00:00+00:00,Czech Republic - 1. Liga,BK Pardubice II,BK Napos Vysoka Nad Labem,spread,-3.5,1.8696,1.7353,,,,2026-12-03 12:23:07.114984+00:00
-1641277170,2026-12-04 19:00:00+00:00,Czech Republic - 1. Liga,BK Pardubice II,BK Napos Vysoka Nad Labem,total,151.5,,,,1.8065,1.7937,2026-12-03 12:23:07.114984+00:00
-1641244396,2026-12-04 17:00:00+00:00,Hungary - Nemzeti Bajnoksag I.A,KTE-Duna Aszfalt,NKA Universitas Pecs,moneyline,,2.07,1.641,,,,2026-12-03 12:23:07.114984+00:00
-1641244396,2026-12-04 17:00:00+00:00,Hungary - Nemzeti Bajnoksag I.A,KTE-Duna Aszfalt,NKA Universitas Pecs,spread,2.5,1.8264,1.8403,,,,2026-12-03 12:23:07.114984+00:00
-1641244396,2026-12-04 17:00:00+00:00,Hungary - Nemzeti Bajnoksag I.A,KTE-Duna Aszfalt,NKA Universitas Pecs,total,166.0,,,,1.8547,1.813,2026-12-03 12:23:07.114984+00:00
-1641197379,2026-12-03 22:30:00+00:00,Brazil - Novo Basquete Brasil,Paulistano,Basket Osasco,moneyline,,1.1908,3.97,,,,2026-12-03 12:23:07.114984+00:00
-1641197379,2026-12-03 22:30:00+00:00,Brazil - Novo Basquete Brasil,Paulistano,Basket Osasco,spread,-10.0,1.8696,1.8696,,,,2026-12-03 12:23:07.114984+00:00
-1641197379,2026-12-03 22:30:00+00:00,Brazil - Novo Basquete Brasil,Paulistano,Basket Osasco,total,154.0,,,,1.813,1.9346,2026-12-03 12:23:07.114984+00:00
-1641254801,2026-12-04 17:00:00+00:00,Slovakia - Extraliga,BC Slovan Bratislava,PK Patrioti Levice,moneyline,,1.3891,2.62,,,,2026-12-03 12:23:07.114984+00:00
-1641254801,2026-12-04 17:00:00+00:00,Slovakia - Extraliga,BC Slovan Bratislava,PK Patrioti Levice,spread,-5.5,1.813,1.8547,,,,2026-12-03 12:23:07.114984+00:00
-1641254801,2026-12-04 17:00:00+00:00,Slovakia - Extraliga,BC Slovan Bratislava,PK Patrioti Levice,total,165.0,,,,1.8772,1.7937,2026-12-03 12:23:07.114984+00:00
-1641298531,2026-12-05 05:05:00+00:00,Japan - B.League One,Gifu Swoops,Kumamoto Volters,moneyline,,6.1,1.0456,,,,2026-12-03 12:23:07.114984+00:00
-1641298531,2026-12-05 05:05:00+00:00,Japan - B.League One,Gifu Swoops,Kumamoto Volters,spread,13.5,1.9009,1.7692,,,,2026-12-03 12:23:07.114984+00:00
-1641298531,2026-12-05 05:05:00+00:00,Japan - B.League One,Gifu Swoops,Kumamoto Volters,total,166.0,,,,1.8696,1.8,2026-12-03 12:23:07.114984+00:00
-1641197442,2026-12-04 06:30:00+00:00,Australia - NBL,New Zealand Breakers,Melbourne United,moneyline,,2.94,1.4219,,,,2026-12-03 12:23:07.114984+00:00
-1641197442,2026-12-04 06:30:00+00:00,Australia - NBL,New Zealand Breakers,Melbourne United,spread,5.5,1.8547,1.9346,,,,2026-12-03 12:23:07.114984+00:00
-1641197442,2026-12-04 06:30:00+00:00,Australia - NBL,New Zealand Breakers,Melbourne United,total,187.0,,,,1.9259,1.9091,2026-12-03 12:23:07.114984+00:00
-1641277178,2026-12-04 19:00:00+00:00,France - Nationale 1,Tours,Angers,moneyline,,1.2469,3.22,,,,2026-12-03 12:23:07.114984+00:00
-1641277178,2026-12-04 19:00:00+00:00,France - Nationale 1,Tours,Angers,spread,-7.0,1.8547,1.813,,,,2026-12-03 12:23:07.114984+00:00
-1641277178,2026-12-04 19:00:00+00:00,France - Nationale 1,Tours,Angers,total,153.5,,,,1.8197,1.8475,2026-12-03 12:23:07.114984+00:00
-1641290982,2026-12-05 04:55:00+00:00,Japan - B.League One,Iwate Big Bulls,Fukushima Fire Bonds,moneyline,,2.34,1.4926,,,,2026-12-03 12:23:07.114984+00:00
-1641290982,2026-12-05 04:55:00+00:00,Japan - B.League One,Iwate Big Bulls,Fukushima Fire Bonds,spread,4.0,1.8197,1.8475,,,,2026-12-03 12:23:07.114984+00:00
-1641290982,2026-12-05 04:55:00+00:00,Japan - B.League One,Iwate Big Bulls,Fukushima Fire Bonds,total,166.0,,,,1.9009,1.7752,2026-12-03 12:23:07.114984+00:00
-1641284193,2026-12-05 01:00:00+00:00,Argentina - Liga Nacional,Ciclista Olimpico de La Banda,CA San Lorenzo de Almagro,moneyline,,1.2427,3.9,,,,2026-12-03 12:23:07.114984+00:00
-1641284193,2026-12-05 01:00:00+00:00,Argentina - Liga Nacional,Ciclista Olimpico de La Banda,CA San Lorenzo de Almagro,spread,-8.0,1.8929,1.9259,,,,2026-12-03 12:23:07.114984+00:00
-1641284193,2026-12-05 01:00:00+00:00,Argentina - Liga Nacional,Ciclista Olimpico de La Banda,CA San Lorenzo de Almagro,total,161.5,,,,1.8621,1.9615,2026-12-03 12:23:07.114984+00:00
-1641277240,2026-12-05 01:00:00+00:00,Mexico - Liga ABE,TEC MTY Monterrey,UANL,moneyline,,1.0452,5.22,,,,2026-12-03 12:23:07.114984+00:00
-1641277240,2026-12-05 01:00:00+00:00,Mexico - Liga ABE,TEC MTY Monterrey,UANL,spread,-12.5,1.7299,1.8772,,,,2026-12-03 12:23:07.114984+00:00
-1641277240,2026-12-05 01:00:00+00:00,Mexico - Liga ABE,TEC MTY Monterrey,UANL,total,145.0,,,,1.7752,1.8264,2026-12-03 12:23:07.114984+00:00
-1641254862,2026-12-04 19:00:00+00:00,Iceland - Premier League,Valur Reykjavik,IR Reykjavik,moneyline,,1.1721,3.76,,,,2026-12-03 12:23:07.114984+00:00
-1641254862,2026-12-04 19:00:00+00:00,Iceland - Premier League,Valur Reykjavik,IR Reykjavik,spread,-8.0,1.8547,1.813,,,,2026-12-03 12:23:07.114984+00:00
-1641254862,2026-12-04 19:00:00+00:00,Iceland - Premier League,Valur Reykjavik,IR Reykjavik,total,175.5,,,,1.8547,1.813,2026-12-03 12:23:07.114984+00:00
-1641207328,2026-12-04 08:00:00+00:00,Australia - WNBL,Canberra Capitals,Bendigo Spirit,moneyline,,2.87,1.3663,,,,2026-12-03 12:23:07.114984+00:00
-1641207328,2026-12-04 08:00:00+00:00,Australia - WNBL,Canberra Capitals,Bendigo Spirit,spread,5.0,1.9009,1.8403,,,,2026-12-03 12:23:07.114984+00:00
-1641207328,2026-12-04 08:00:00+00:00,Australia - WNBL,Canberra Capitals,Bendigo Spirit,total,167.5,,,,1.8772,1.8621,2026-12-03 12:23:07.114984+00:00
-1641254850,2026-12-04 18:20:00+00:00,Estonia - I Liiga,Keila Basket II,Tamsalu Los Toros/Taltech,moneyline,,2.89,1.3135,,,,2026-12-03 12:23:07.114984+00:00
-1641254850,2026-12-04 18:20:00+00:00,Estonia - I Liiga,Keila Basket II,Tamsalu Los Toros/Taltech,spread,5.5,1.8475,1.8197,,,,2026-12-03 12:23:07.114984+00:00
-1641254850,2026-12-04 18:20:00+00:00,Estonia - I Liiga,Keila Basket II,Tamsalu Los Toros/Taltech,total,171.5,,,,1.7519,1.9174,2026-12-03 12:23:07.114984+00:00
-1641189781,2026-12-03 17:00:00+00:00,Denmark - Kvindebasketligaen,Falcon,Horsholm 79ers,moneyline,,1.0173,7.9,,,,2026-12-03 12:23:07.114984+00:00
-1641189781,2026-12-03 17:00:00+00:00,Denmark - Kvindebasketligaen,Falcon,Horsholm 79ers,spread,-19.0,1.8197,1.8475,,,,2026-12-03 12:23:07.114984+00:00
-1641189781,2026-12-03 17:00:00+00:00,Denmark - Kvindebasketligaen,Falcon,Horsholm 79ers,total,135.0,,,,1.7812,1.8197,2026-12-03 12:23:07.114984+00:00
-1641346607,2026-12-05 15:00:00+00:00,Greek Basket League,Peristeri BC,AS Karditsas,moneyline,,1.4082,2.9,,,,2026-12-03 12:23:07.114984+00:00
-1641346607,2026-12-05 15:00:00+00:00,Greek Basket League,Peristeri BC,AS Karditsas,spread,-5.5,1.8929,1.9259,,,,2026-12-03 12:23:07.114984+00:00
-1641346607,2026-12-05 15:00:00+00:00,Greek Basket League,Peristeri BC,AS Karditsas,total,156.5,,,,1.8929,1.9259,2026-12-03 12:23:07.114984+00:00
-1641254784,2026-12-04 16:00:00+00:00,Bulgaria - NBL,Balkan Botevgrad,Rilski Sportist,moneyline,,1.5376,2.25,,,,2026-12-03 12:23:07.114984+00:00
-1641254784,2026-12-04 16:00:00+00:00,Bulgaria - NBL,Balkan Botevgrad,Rilski Sportist,spread,-3.5,1.7692,1.9009,,,,2026-12-03 12:23:07.114984+00:00
-1641254784,2026-12-04 16:00:00+00:00,Bulgaria - NBL,Balkan Botevgrad,Rilski Sportist,total,163.5,,,,1.8264,1.8403,2026-12-03 12:23:07.114984+00:00
-1641136050,2026-12-03 19:45:00+00:00,Europe - Euroleague,Real Madrid,Barcelona,moneyline,,1.2268,4.48,,,,2026-12-03 12:23:07.114984+00:00
-1641136050,2026-12-03 19:45:00+00:00,Europe - Euroleague,Real Madrid,Barcelona,spread,-9.0,1.9174,1.9346,,,,2026-12-03 12:23:07.114984+00:00
-1641136050,2026-12-03 19:45:00+00:00,Europe - Euroleague,Real Madrid,Barcelona,total,183.5,,,,2.03,1.8264,2026-12-03 12:23:07.114984+00:00
-1641290928,2026-12-04 22:15:00+00:00,Uruguay - Liga,CA Goes,Hebraica Macabi,moneyline,,1.641,2.17,,,,2026-12-03 12:23:07.114984+00:00
-1641290928,2026-12-04 22:15:00+00:00,Uruguay - Liga,CA Goes,Hebraica Macabi,spread,-3.0,1.8696,1.8696,,,,2026-12-03 12:23:07.114984+00:00
-1641290928,2026-12-04 22:15:00+00:00,Uruguay - Liga,CA Goes,Hebraica Macabi,total,170.5,,,,1.8475,1.8929,2026-12-03 12:23:07.114984+00:00
-1641277179,2026-12-04 19:00:00+00:00,France - Nationale 1,Besancon,Lyon,moneyline,,1.8197,1.8403,,,,2026-12-03 12:23:07.114984+00:00
-1641277179,2026-12-04 19:00:00+00:00,France - Nationale 1,Besancon,Lyon,spread,-1.0,1.8547,1.813,,,,2026-12-03 12:23:07.114984+00:00
-1641277179,2026-12-04 19:00:00+00:00,France - Nationale 1,Besancon,Lyon,total,154.0,,,,1.7752,1.8929,2026-12-03 12:23:07.114984+00:00
-1641268505,2026-12-04 19:45:00+00:00,Spain - Liga FEB,Tizona Burgos,CD Estela,moneyline,,2.11,1.7407,,,,2026-12-03 12:23:07.114984+00:00
-1641268505,2026-12-04 19:45:00+00:00,Spain - Liga FEB,Tizona Burgos,CD Estela,spread,2.5,1.885,1.9346,,,,2026-12-03 12:23:07.114984+00:00
-1641268505,2026-12-04 19:45:00+00:00,Spain - Liga FEB,Tizona Burgos,CD Estela,total,171.5,,,,1.8547,1.9709,2026-12-03 12:23:07.114984+00:00
-1641300497,2026-12-05 06:05:00+00:00,Japan - B.League One,Fukui Blowwinds,Yokohama Excellence,moneyline,,2.95,1.3012,,,,2026-12-03 12:23:07.114984+00:00
-1641300497,2026-12-05 06:05:00+00:00,Japan - B.League One,Fukui Blowwinds,Yokohama Excellence,spread,6.5,1.813,1.8547,,,,2026-12-03 12:23:07.114984+00:00
-1641300497,2026-12-05 06:05:00+00:00,Japan - B.League One,Fukui Blowwinds,Yokohama Excellence,total,168.0,,,,1.885,1.7874,2026-12-03 12:23:07.114984+00:00
-1641277185,2026-12-04 19:15:00+00:00,Iceland - Division 1,Fjolnir,Snaefell,moneyline,,2.86,1.2778,,,,2026-12-03 12:23:07.114984+00:00
-1641277185,2026-12-04 19:15:00+00:00,Iceland - Division 1,Fjolnir,Snaefell,spread,6.5,1.8333,1.7692,,,,2026-12-03 12:23:07.114984+00:00
-1641277185,2026-12-04 19:15:00+00:00,Iceland - Division 1,Fjolnir,Snaefell,total,182.5,,,,1.7752,1.8197,2026-12-03 12:23:07.114984+00:00
-1641197362,2026-12-03 19:15:00+00:00,Iceland - Premier League,UMF Grindavik,Hottur,moneyline,,1.2481,3.21,,,,2026-12-03 12:23:07.114984+00:00
-1641197362,2026-12-03 19:15:00+00:00,Iceland - Premier League,UMF Grindavik,Hottur,spread,-7.5,1.8065,1.8547,,,,2026-12-03 12:23:07.114984+00:00
-1641197362,2026-12-03 19:15:00+00:00,Iceland - Premier League,UMF Grindavik,Hottur,total,185.5,,,,1.7752,1.8929,2026-12-03 12:23:07.114984+00:00
-1641197368,2026-12-03 19:45:00+00:00,Europe - ENBL,Bristol Flyers,Kapfenberg Bulls,moneyline,,1.5155,2.29,,,,2026-12-03 12:23:07.114984+00:00
-1641197368,2026-12-03 19:45:00+00:00,Europe - ENBL,Bristol Flyers,Kapfenberg Bulls,spread,-4.0,1.8772,1.7874,,,,2026-12-03 12:23:07.114984+00:00
-1641197368,2026-12-03 19:45:00+00:00,Europe - ENBL,Bristol Flyers,Kapfenberg Bulls,total,169.0,,,,1.8621,1.8065,2026-12-03 12:23:07.114984+00:00
-1641290932,2026-12-04 22:30:00+00:00,Brazil - Novo Basquete Brasil,EC Uniao Corinthians,Unifacisa,moneyline,,2.19,1.625,,,,2026-12-03 12:23:07.114984+00:00
-1641290932,2026-12-04 22:30:00+00:00,Brazil - Novo Basquete Brasil,EC Uniao Corinthians,Unifacisa,spread,2.5,1.9434,1.8,,,,2026-12-03 12:23:07.114984+00:00
-1641290932,2026-12-04 22:30:00+00:00,Brazil - Novo Basquete Brasil,EC Uniao Corinthians,Unifacisa,total,155.0,,,,1.8475,1.8929,2026-12-03 12:23:07.114984+00:00
-1641268489,2026-12-04 19:00:00+00:00,France - Nationale 1,Boulogne Sur Mer,Pays Salonais Basket 13,moneyline,,1.0868,4.92,,,,2026-12-03 12:23:07.114984+00:00
-1641268489,2026-12-04 19:00:00+00:00,France - Nationale 1,Boulogne Sur Mer,Pays Salonais Basket 13,spread,-10.5,1.813,1.8547,,,,2026-12-03 12:23:07.114984+00:00
-1641268489,2026-12-04 19:00:00+00:00,France - Nationale 1,Boulogne Sur Mer,Pays Salonais Basket 13,total,155.5,,,,1.8197,1.8403,2026-12-03 12:23:07.114984+00:00
-1641561973,2026-12-03 22:30:00+00:00,Brazil - Novo Basquete Brasil,Minas Tenis Clube MG,Cruzeiro,moneyline,,1.0613,6.64,,,,2026-12-03 12:23:07.114984+00:00
-1641561973,2026-12-03 22:30:00+00:00,Brazil - Novo Basquete Brasil,Minas Tenis Clube MG,Cruzeiro,spread,-13.5,1.8333,1.9091,,,,2026-12-03 12:23:07.114984+00:00
-1641561973,2026-12-03 22:30:00+00:00,Brazil - Novo Basquete Brasil,Minas Tenis Clube MG,Cruzeiro,total,160.0,,,,1.9174,1.8264,2026-12-03 12:23:07.114984+00:00
-1641277193,2026-12-04 19:30:00+00:00,Iceland - Premier League,KR Reykjavik,Keflavik,moneyline,,1.1927,3.59,,,,2026-12-03 12:23:07.114984+00:00
-1641277193,2026-12-04 19:30:00+00:00,Iceland - Premier League,KR Reykjavik,Keflavik,spread,-8.0,1.8929,1.7752,,,,2026-12-03 12:23:07.114984+00:00
-1641277193,2026-12-04 19:30:00+00:00,Iceland - Premier League,KR Reykjavik,Keflavik,total,195.0,,,,1.8929,1.7752,2026-12-03 12:23:07.114984+00:00
-1641413609,2026-12-03 17:00:00+00:00,Czech Republic - NBL,Basketbal Olomouc,SK Slavia Prague ERA NBK,spread,27.5,1.9009,1.8403,,,,2026-12-03 12:23:07.114984+00:00
-1641413609,2026-12-03 17:00:00+00:00,Czech Republic - NBL,Basketbal Olomouc,SK Slavia Prague ERA NBK,total,170.0,,,,1.8696,1.8696,2026-12-03 12:23:07.114984+00:00
-1641268496,2026-12-04 19:30:00+00:00,Europe - BNXT League,Brussels Basketball,Donar Groningen,moneyline,,1.1669,3.81,,,,2026-12-03 12:23:07.114984+00:00
-1641268496,2026-12-04 19:30:00+00:00,Europe - BNXT League,Brussels Basketball,Donar Groningen,spread,-7.5,1.885,1.7812,,,,2026-12-03 12:23:07.114984+00:00
-1641268496,2026-12-04 19:30:00+00:00,Europe - BNXT League,Brussels Basketball,Donar Groningen,total,162.5,,,,1.9091,1.7576,2026-12-03 12:23:07.114984+00:00
-1641502200,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Nantes Atlantique,Le Havre,moneyline,,1.2959,3.48,,,,2026-12-03 12:23:07.114984+00:00
-1641502200,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Nantes Atlantique,Le Havre,spread,-7.5,1.9804,1.8475,,,,2026-12-03 12:23:07.114984+00:00
-1641502200,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Nantes Atlantique,Le Havre,total,172.5,,,,1.9174,1.9009,2026-12-03 12:23:07.114984+00:00
-1641550127,2026-12-03 23:00:00+00:00,NCAA,Indiana,Western Illinois,spread,-37.0,1.9434,1.9091,,,,2026-12-03 12:23:07.114984+00:00
-1641550127,2026-12-03 23:00:00+00:00,NCAA,Indiana,Western Illinois,total,143.5,,,,1.9615,1.8621,2026-12-03 12:23:07.114984+00:00
-1641454411,2026-12-04 18:00:00+00:00,Serbia - Nasa Liga,Kk Hercegovac,Kolubara,moneyline,,1.2703,3.09,,,,2026-12-03 12:23:07.114984+00:00
-1641454411,2026-12-04 18:00:00+00:00,Serbia - Nasa Liga,Kk Hercegovac,Kolubara,spread,-6.5,1.8929,1.7812,,,,2026-12-03 12:23:07.114984+00:00
-1641454411,2026-12-04 18:00:00+00:00,Serbia - Nasa Liga,Kk Hercegovac,Kolubara,total,163.5,,,,1.8475,1.8197,2026-12-03 12:23:07.114984+00:00
-1641518342,2026-12-04 15:00:00+00:00,Greece - Elite League,Psychikou,Glafkos Esperos,moneyline,,1.1764,3.73,,,,2026-12-03 12:23:07.114984+00:00
-1641518342,2026-12-04 15:00:00+00:00,Greece - Elite League,Psychikou,Glafkos Esperos,spread,-8.5,1.8772,1.7874,,,,2026-12-03 12:23:07.114984+00:00
-1641518342,2026-12-04 15:00:00+00:00,Greece - Elite League,Psychikou,Glafkos Esperos,total,149.0,,,,1.8621,1.8065,2026-12-03 12:23:07.114984+00:00
-1641189792,2026-12-03 18:00:00+00:00,France - Championnat Pro B,Evreux,Caen Basket Calvados,moneyline,,1.4219,2.85,,,,2026-12-03 12:23:07.114984+00:00
-1641189792,2026-12-03 18:00:00+00:00,France - Championnat Pro B,Evreux,Caen Basket Calvados,spread,-5.0,1.8772,1.9434,,,,2026-12-03 12:23:07.114984+00:00
-1641189792,2026-12-03 18:00:00+00:00,France - Championnat Pro B,Evreux,Caen Basket Calvados,total,167.5,,,,1.885,1.9346,2026-12-03 12:23:07.114984+00:00
-1641550134,2026-12-03 20:30:00+00:00,Argentina - La Liga Proximo,Ferro Carril Oeste,Racing Chivilcoy,moneyline,,1.0544,4.98,,,,2026-12-03 12:23:07.114984+00:00
-1641550134,2026-12-03 20:30:00+00:00,Argentina - La Liga Proximo,Ferro Carril Oeste,Racing Chivilcoy,spread,-12.0,1.7752,1.8264,,,,2026-12-03 12:23:07.114984+00:00
-1641550134,2026-12-03 20:30:00+00:00,Argentina - La Liga Proximo,Ferro Carril Oeste,Racing Chivilcoy,total,155.5,,,,1.7874,1.813,2026-12-03 12:23:07.114984+00:00
-1641219155,2026-12-04 10:05:00+00:00,Japan - B.League Next,Shonan United BC,Veertien Mie,moneyline,,1.0253,7.21,,,,2026-12-03 12:23:07.114984+00:00
-1641219155,2026-12-04 10:05:00+00:00,Japan - B.League Next,Shonan United BC,Veertien Mie,spread,-17.0,1.8547,1.813,,,,2026-12-03 12:23:07.114984+00:00
-1641219155,2026-12-04 10:05:00+00:00,Japan - B.League Next,Shonan United BC,Veertien Mie,total,156.5,,,,1.9009,1.7692,2026-12-03 12:23:07.114984+00:00
-1641244392,2026-12-04 17:00:00+00:00,Estonian - Latvian Basketball League,BK Ogre,Valmiera Glass VIA,moneyline,,3.44,1.2551,,,,2026-12-03 12:23:07.114984+00:00
-1641244392,2026-12-04 17:00:00+00:00,Estonian - Latvian Basketball League,BK Ogre,Valmiera Glass VIA,spread,7.0,1.9615,1.7874,,,,2026-12-03 12:23:07.114984+00:00
-1641244392,2026-12-04 17:00:00+00:00,Estonian - Latvian Basketball League,BK Ogre,Valmiera Glass VIA,total,170.0,,,,1.9346,1.8065,2026-12-03 12:23:07.114984+00:00
-1641504507,2026-12-05 19:00:00+00:00,Italy - Serie A2,Del.Fes Avellino,Fortitudo Bologna,moneyline,,1.3745,3.04,,,,2026-12-03 12:23:07.114984+00:00
-1641504507,2026-12-05 19:00:00+00:00,Italy - Serie A2,Del.Fes Avellino,Fortitudo Bologna,spread,-5.5,1.9259,1.8929,,,,2026-12-03 12:23:07.114984+00:00
-1641504507,2026-12-05 19:00:00+00:00,Italy - Serie A2,Del.Fes Avellino,Fortitudo Bologna,total,155.0,,,,1.9009,1.9174,2026-12-03 12:23:07.114984+00:00
-1641139833,2026-12-03 19:00:00+00:00,Europe - Euroleague,Bayern Munich,Paris,moneyline,,2.02,1.8403,,,,2026-12-03 12:23:07.114984+00:00
-1641139833,2026-12-03 19:00:00+00:00,Europe - Euroleague,Bayern Munich,Paris,spread,1.0,1.9804,1.8696,,,,2026-12-03 12:23:07.114984+00:00
-1641139833,2026-12-03 19:00:00+00:00,Europe - Euroleague,Bayern Munich,Paris,total,186.5,,,,1.9434,1.9091,2026-12-03 12:23:07.114984+00:00
-1641189778,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,Vilnius Rytas-2,BC Zalgiris Kaunas II,moneyline,,1.7937,1.9524,,,,2026-12-03 12:23:07.114984+00:00
-1641189778,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,Vilnius Rytas-2,BC Zalgiris Kaunas II,spread,-2.0,1.9524,1.7937,,,,2026-12-03 12:23:07.114984+00:00
-1641189778,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,Vilnius Rytas-2,BC Zalgiris Kaunas II,total,182.0,,,,1.9174,1.8197,2026-12-03 12:23:07.114984+00:00
-1641284192,2026-12-04 21:00:00+00:00,Mexico - Liga ABE,ANAHUAC Queretaro,Universidad Montrer,moneyline,,1.0694,4.66,,,,2026-12-03 12:23:07.114984+00:00
-1641284192,2026-12-04 21:00:00+00:00,Mexico - Liga ABE,ANAHUAC Queretaro,Universidad Montrer,spread,-11.5,1.8621,1.7407,,,,2026-12-03 12:23:07.114984+00:00
-1641284192,2026-12-04 21:00:00+00:00,Mexico - Liga ABE,ANAHUAC Queretaro,Universidad Montrer,total,157.0,,,,1.7937,1.8065,2026-12-03 12:23:07.114984+00:00
-1641197378,2026-12-03 22:15:00+00:00,Uruguay - Liga,Club Bigua de Villa Biarritz,Club Atletico Atenas,moneyline,,1.0346,8.31,,,,2026-12-03 12:23:07.114984+00:00
-1641197378,2026-12-03 22:15:00+00:00,Uruguay - Liga,Club Bigua de Villa Biarritz,Club Atletico Atenas,spread,-17.0,1.8929,1.8475,,,,2026-12-03 12:23:07.114984+00:00
-1641197378,2026-12-03 22:15:00+00:00,Uruguay - Liga,Club Bigua de Villa Biarritz,Club Atletico Atenas,total,171.0,,,,1.8403,1.8929,2026-12-03 12:23:07.114984+00:00
-1641409828,2026-12-04 03:00:00+00:00,NCAA,Cal Irvine,Cal Riverside,moneyline,,1.1658,5.53,,,,2026-12-03 12:23:07.114984+00:00
-1641409828,2026-12-04 03:00:00+00:00,NCAA,Cal Irvine,Cal Riverside,spread,-10.0,1.885,1.9615,,,,2026-12-03 12:23:07.114984+00:00
-1641409828,2026-12-04 03:00:00+00:00,NCAA,Cal Irvine,Cal Riverside,total,144.0,,,,1.9091,1.9091,2026-12-03 12:23:07.114984+00:00
-1641189801,2026-12-03 19:00:00+00:00,Poland - Basket Liga,Anwil Wloclawek,Slask Wroclaw,moneyline,,1.9709,1.8197,,,,2026-12-03 12:23:07.114984+00:00
-1641189801,2026-12-03 19:00:00+00:00,Poland - Basket Liga,Anwil Wloclawek,Slask Wroclaw,spread,2.0,1.8621,1.9259,,,,2026-12-03 12:23:07.114984+00:00
-1641189801,2026-12-03 19:00:00+00:00,Poland - Basket Liga,Anwil Wloclawek,Slask Wroclaw,total,169.0,,,,1.9615,1.8264,2026-12-03 12:23:07.114984+00:00
-1641220344,2026-12-04 10:00:00+00:00,Georgia - Super League,Kavkasia BC,Burji Telavi,moneyline,,1.1372,4.13,,,,2026-12-03 12:23:07.114984+00:00
-1641220344,2026-12-04 10:00:00+00:00,Georgia - Super League,Kavkasia BC,Burji Telavi,spread,-9.5,1.8197,1.8475,,,,2026-12-03 12:23:07.114984+00:00
-1641220344,2026-12-04 10:00:00+00:00,Georgia - Super League,Kavkasia BC,Burji Telavi,total,169.5,,,,1.8403,1.8264,2026-12-03 12:23:07.114984+00:00
-1641427459,2026-12-03 18:00:00+00:00,Slovenia - 1. SKL,KK Nova Gorica Mladi,KD Ilirija,moneyline,,3.05,1.2778,,,,2026-12-03 12:23:07.114984+00:00
-1641427459,2026-12-03 18:00:00+00:00,Slovenia - 1. SKL,KK Nova Gorica Mladi,KD Ilirija,spread,7.5,1.9091,1.7634,,,,2026-12-03 12:23:07.114984+00:00
-1641427459,2026-12-03 18:00:00+00:00,Slovenia - 1. SKL,KK Nova Gorica Mladi,KD Ilirija,total,156.0,,,,1.8696,1.8,2026-12-03 12:23:07.114984+00:00
-1641284172,2026-12-04 19:30:00+00:00,British - SLB,Leicester Riders,Sheffield Sharks,moneyline,,2.11,1.6711,,,,2026-12-03 12:23:07.114984+00:00
-1641284172,2026-12-04 19:30:00+00:00,British - SLB,Leicester Riders,Sheffield Sharks,spread,2.5,1.8621,1.8772,,,,2026-12-03 12:23:07.114984+00:00
-1641284172,2026-12-04 19:30:00+00:00,British - SLB,Leicester Riders,Sheffield Sharks,total,165.5,,,,1.8696,1.8696,2026-12-03 12:23:07.114984+00:00
-1641410218,2026-12-04 03:30:00+00:00,NCAA,UC San Diego,California Baptist,moneyline,,1.1135,7.12,,,,2026-12-03 12:23:07.114984+00:00
-1641410218,2026-12-04 03:30:00+00:00,NCAA,UC San Diego,California Baptist,spread,-12.5,1.9434,1.9091,,,,2026-12-03 12:23:07.114984+00:00
-1641410218,2026-12-04 03:30:00+00:00,NCAA,UC San Diego,California Baptist,total,147.5,,,,1.8475,1.9709,2026-12-03 12:23:07.114984+00:00
-1641277168,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Stade Rochelais,Orleans Loiret Basket,moneyline,,3.12,1.3597,,,,2026-12-03 12:23:07.114984+00:00
-1641277168,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Stade Rochelais,Orleans Loiret Basket,spread,6.0,1.8621,1.9615,,,,2026-12-03 12:23:07.114984+00:00
-1641277168,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Stade Rochelais,Orleans Loiret Basket,total,170.5,,,,1.9091,1.9091,2026-12-03 12:23:07.114984+00:00
-1641497596,2026-12-05 19:30:00+00:00,Italy - Serie A2,Urania Milano,Basket Torino,moneyline,,1.9259,1.8929,,,,2026-12-03 12:23:07.114984+00:00
-1641497596,2026-12-05 19:30:00+00:00,Italy - Serie A2,Urania Milano,Basket Torino,spread,1.0,1.885,1.9346,,,,2026-12-03 12:23:07.114984+00:00
-1641497596,2026-12-05 19:30:00+00:00,Italy - Serie A2,Urania Milano,Basket Torino,total,146.5,,,,1.9259,1.8929,2026-12-03 12:23:07.114984+00:00
-1641408535,2026-12-04 00:00:00+00:00,NCAA,Elon,James Madison,moneyline,,2.25,1.6849,,,,2026-12-03 12:23:07.114984+00:00
-1641408535,2026-12-04 00:00:00+00:00,NCAA,Elon,James Madison,spread,2.5,1.9524,1.9009,,,,2026-12-03 12:23:07.114984+00:00
-1641408535,2026-12-04 00:00:00+00:00,NCAA,Elon,James Madison,total,148.0,,,,1.8772,1.9434,2026-12-03 12:23:07.114984+00:00
-1641254813,2026-12-04 17:30:00+00:00,Estonia - I Liiga,Rapla KK,Tartu Ulikool/Estiko,moneyline,,1.0342,6.64,,,,2026-12-03 12:23:07.114984+00:00
-1641254813,2026-12-04 17:30:00+00:00,Estonia - I Liiga,Rapla KK,Tartu Ulikool/Estiko,spread,-15.5,1.8696,1.8,,,,2026-12-03 12:23:07.114984+00:00
-1641254813,2026-12-04 17:30:00+00:00,Estonia - I Liiga,Rapla KK,Tartu Ulikool/Estiko,total,171.5,,,,1.8547,1.813,2026-12-03 12:23:07.114984+00:00
-1641300564,2026-12-05 10:00:00+00:00,Turkey - Super League,Esenler Erokspor,Pinar Karsiyaka,moneyline,,1.3413,2.78,,,,2026-12-03 12:23:07.114984+00:00
-1641300564,2026-12-05 10:00:00+00:00,Turkey - Super League,Esenler Erokspor,Pinar Karsiyaka,spread,-6.5,1.885,1.7812,,,,2026-12-03 12:23:07.114984+00:00
-1641300564,2026-12-05 10:00:00+00:00,Turkey - Super League,Esenler Erokspor,Pinar Karsiyaka,total,166.5,,,,1.8621,1.8065,2026-12-03 12:23:07.114984+00:00
-1641410233,2026-12-05 12:00:00+00:00,China - NBL,Hong Kong Golden Bulls,Hubei Culture and Tourism,moneyline,,1.0117,6.72,,,,2026-12-03 12:23:07.114984+00:00
-1641410233,2026-12-05 12:00:00+00:00,China - NBL,Hong Kong Golden Bulls,Hubei Culture and Tourism,spread,-19.5,1.8696,1.7353,,,,2026-12-03 12:23:07.114984+00:00
-1641410233,2026-12-05 12:00:00+00:00,China - NBL,Hong Kong Golden Bulls,Hubei Culture and Tourism,total,186.0,,,,1.8772,1.7299,2026-12-03 12:23:07.114984+00:00
-1641583786,2026-12-04 21:30:00+00:00,Portugal - Nacional 2.Division,ASSSCC,NDA Pombal,moneyline,,2.13,1.5495,,,,2026-12-03 12:23:07.114984+00:00
-1641583786,2026-12-04 21:30:00+00:00,Portugal - Nacional 2.Division,ASSSCC,NDA Pombal,spread,2.5,1.8621,1.7407,,,,2026-12-03 12:23:07.114984+00:00
-1641583786,2026-12-04 21:30:00+00:00,Portugal - Nacional 2.Division,ASSSCC,NDA Pombal,total,132.0,,,,1.7692,1.8333,2026-12-03 12:23:07.114984+00:00
-1641415850,2026-12-05 11:30:00+00:00,China - NBL,Hefei Kuangfeng,Zhangjiakou,spread,-22.0,1.8264,1.7752,,,,2026-12-03 12:23:07.114984+00:00
-1641415850,2026-12-05 11:30:00+00:00,China - NBL,Hefei Kuangfeng,Zhangjiakou,total,170.0,,,,1.7874,1.813,2026-12-03 12:23:07.114984+00:00
-1641207320,2026-12-03 23:00:00+00:00,Chile - LNB,CD Colegio Los Leones,CD Universidad De Concepcion,moneyline,,1.5587,2.11,,,,2026-12-03 12:23:07.114984+00:00
-1641207320,2026-12-03 23:00:00+00:00,Chile - LNB,CD Colegio Los Leones,CD Universidad De Concepcion,spread,-3.5,1.8547,1.7519,,,,2026-12-03 12:23:07.114984+00:00
-1641207320,2026-12-03 23:00:00+00:00,Chile - LNB,CD Colegio Los Leones,CD Universidad De Concepcion,total,162.0,,,,1.7752,1.8197,2026-12-03 12:23:07.114984+00:00
-1641144364,2026-12-03 17:30:00+00:00,Europe - Euroleague,Anadolu Efes SK,Valencia BC,moneyline,,2.08,1.7937,,,,2026-12-03 12:23:07.114984+00:00
-1641144364,2026-12-03 17:30:00+00:00,Europe - Euroleague,Anadolu Efes SK,Valencia BC,spread,1.5,1.9901,1.8696,,,,2026-12-03 12:23:07.114984+00:00
-1641144364,2026-12-03 17:30:00+00:00,Europe - Euroleague,Anadolu Efes SK,Valencia BC,total,179.5,,,,1.9346,1.9174,2026-12-03 12:23:07.114984+00:00
-1641228490,2026-12-04 18:00:00+00:00,Croatia - A1 Liga,KK Zadar,Kk Alkar Sinj,moneyline,,1.0183,10.35,,,,2026-12-03 12:23:07.114984+00:00
-1641228490,2026-12-04 18:00:00+00:00,Croatia - A1 Liga,KK Zadar,Kk Alkar Sinj,spread,-22.5,1.9346,1.813,,,,2026-12-03 12:23:07.114984+00:00
-1641228490,2026-12-04 18:00:00+00:00,Croatia - A1 Liga,KK Zadar,Kk Alkar Sinj,total,159.0,,,,1.8929,1.8403,2026-12-03 12:23:07.114984+00:00
-1641196318,2026-12-03 19:15:00+00:00,Iceland - Premier League,UMF Njardvik,Alftanes,moneyline,,3.62,1.189,,,,2026-12-03 12:23:07.114984+00:00
-1641196318,2026-12-03 19:15:00+00:00,Iceland - Premier League,UMF Njardvik,Alftanes,spread,8.5,1.8403,1.8264,,,,2026-12-03 12:23:07.114984+00:00
-1641196318,2026-12-03 19:15:00+00:00,Iceland - Premier League,UMF Njardvik,Alftanes,total,191.5,,,,1.8065,1.8621,2026-12-03 12:23:07.114984+00:00
-1641284231,2026-12-05 00:30:00+00:00,Uruguay - Liga,CS Larranaga,CA Penarol,moneyline,,7.84,1.0404,,,,2026-12-03 12:23:07.114984+00:00
-1641284231,2026-12-05 00:30:00+00:00,Uruguay - Liga,CS Larranaga,CA Penarol,spread,15.5,1.9346,1.8065,,,,2026-12-03 12:23:07.114984+00:00
-1641284231,2026-12-05 00:30:00+00:00,Uruguay - Liga,CS Larranaga,CA Penarol,total,169.0,,,,1.9091,1.8333,2026-12-03 12:23:07.114984+00:00
-1641189756,2026-12-03 16:05:00+00:00,Lithuania - National Basketball League,Vytis-VDU Sakiai,Mazeikiai M Basket,moneyline,,1.3559,2.91,,,,2026-12-03 12:23:07.114984+00:00
-1641189756,2026-12-03 16:05:00+00:00,Lithuania - National Basketball League,Vytis-VDU Sakiai,Mazeikiai M Basket,spread,-5.5,1.8197,1.9259,,,,2026-12-03 12:23:07.114984+00:00
-1641189756,2026-12-03 16:05:00+00:00,Lithuania - National Basketball League,Vytis-VDU Sakiai,Mazeikiai M Basket,total,180.0,,,,1.8475,1.8929,2026-12-03 12:23:07.114984+00:00
-1641344094,2026-12-05 15:00:00+00:00,Greek Basket League,Maroussi Athens,Iraklis 2022,moneyline,,1.6494,2.26,,,,2026-12-03 12:23:07.114984+00:00
-1641344094,2026-12-05 15:00:00+00:00,Greek Basket League,Maroussi Athens,Iraklis 2022,spread,-2.5,1.8403,1.9804,,,,2026-12-03 12:23:07.114984+00:00
-1641344094,2026-12-05 15:00:00+00:00,Greek Basket League,Maroussi Athens,Iraklis 2022,total,162.0,,,,1.8547,1.9709,2026-12-03 12:23:07.114984+00:00
-1641177763,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,Plunge Olimpas,Alytaus Patriotai,moneyline,,1.6623,2.13,,,,2026-12-03 12:23:07.114984+00:00
-1641177763,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,Plunge Olimpas,Alytaus Patriotai,spread,-2.5,1.8772,1.8621,,,,2026-12-03 12:23:07.114984+00:00
-1641177763,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,Plunge Olimpas,Alytaus Patriotai,total,167.5,,,,1.9091,1.8264,2026-12-03 12:23:07.114984+00:00
-1641291002,2026-12-05 06:05:00+00:00,Japan - B.League One,Bambitious Nara,Fighting Eagles Nagoya,moneyline,,3.75,1.1739,,,,2026-12-03 12:23:07.114984+00:00
-1641291002,2026-12-05 06:05:00+00:00,Japan - B.League One,Bambitious Nara,Fighting Eagles Nagoya,spread,8.5,1.8929,1.7752,,,,2026-12-03 12:23:07.114984+00:00
-1641291002,2026-12-05 06:05:00+00:00,Japan - B.League One,Bambitious Nara,Fighting Eagles Nagoya,total,168.0,,,,1.8696,1.8,2026-12-03 12:23:07.114984+00:00
-1641298588,2026-12-05 09:00:00+00:00,Chinese Taipei - TPBL,Hsinchu Jko Lioneers,Taipei Taishin Mars,moneyline,,1.6667,2.23,,,,2026-12-03 12:23:07.114984+00:00
-1641298588,2026-12-05 09:00:00+00:00,Chinese Taipei - TPBL,Hsinchu Jko Lioneers,Taipei Taishin Mars,spread,-2.5,1.885,1.8475,,,,2026-12-03 12:23:07.114984+00:00
-1641298588,2026-12-05 09:00:00+00:00,Chinese Taipei - TPBL,Hsinchu Jko Lioneers,Taipei Taishin Mars,total,191.5,,,,1.8475,1.885,2026-12-03 12:23:07.114984+00:00
-1641196284,2026-12-03 17:00:00+00:00,Bulgaria - NBL,Academic Plovdiv,BC Lokomotiv Plovdiv,moneyline,,3.92,1.1953,,,,2026-12-03 12:23:07.114984+00:00
-1641196284,2026-12-03 17:00:00+00:00,Bulgaria - NBL,Academic Plovdiv,BC Lokomotiv Plovdiv,spread,9.0,1.8403,1.9009,,,,2026-12-03 12:23:07.114984+00:00
-1641196284,2026-12-03 17:00:00+00:00,Bulgaria - NBL,Academic Plovdiv,BC Lokomotiv Plovdiv,total,168.0,,,,1.8772,1.8621,2026-12-03 12:23:07.114984+00:00
-1641344029,2026-12-05 14:05:00+00:00,Lithuania - National Basketball League,BC Telsiai,BC Jurbarkas-Karys,moneyline,,1.5025,2.32,,,,2026-12-03 12:23:07.114984+00:00
-1641344029,2026-12-05 14:05:00+00:00,Lithuania - National Basketball League,BC Telsiai,BC Jurbarkas-Karys,spread,-4.0,1.8621,1.8065,,,,2026-12-03 12:23:07.114984+00:00
-1641344029,2026-12-05 14:05:00+00:00,Lithuania - National Basketball League,BC Telsiai,BC Jurbarkas-Karys,total,167.5,,,,1.8696,1.8,2026-12-03 12:23:07.114984+00:00
-1641290925,2026-12-04 21:30:00+00:00,Portugal - Nacional 1.Division,AC Moscavide,OS Belenenses,spread,24.0,1.8696,1.7299,,,,2026-12-03 12:23:07.114984+00:00
-1641290925,2026-12-04 21:30:00+00:00,Portugal - Nacional 1.Division,AC Moscavide,OS Belenenses,total,151.0,,,,1.8547,1.7463,2026-12-03 12:23:07.114984+00:00
-1641413617,2026-12-03 18:30:00+00:00,Lebanon - Lebanese Basketball League,Atlas,Hoops,moneyline,,1.8547,1.813,,,,2026-12-03 12:23:07.114984+00:00
-1641413617,2026-12-03 18:30:00+00:00,Lebanon - Lebanese Basketball League,Atlas,Hoops,spread,1.0,1.813,1.8547,,,,2026-12-03 12:23:07.114984+00:00
-1641413617,2026-12-03 18:30:00+00:00,Lebanon - Lebanese Basketball League,Atlas,Hoops,total,167.5,,,,1.7634,1.9091,2026-12-03 12:23:07.114984+00:00
-1641300543,2026-12-05 08:00:00+00:00,Australia - WNBL,Townsville Fire,Adelaide Lightning,moneyline,,1.0776,6.02,,,,2026-12-03 12:23:07.114984+00:00
-1641300543,2026-12-05 08:00:00+00:00,Australia - WNBL,Townsville Fire,Adelaide Lightning,spread,-12.5,1.8333,1.9009,,,,2026-12-03 12:23:07.114984+00:00
-1641300543,2026-12-05 08:00:00+00:00,Australia - WNBL,Townsville Fire,Adelaide Lightning,total,163.5,,,,1.9346,1.8065,2026-12-03 12:23:07.114984+00:00
-1641408546,2026-12-04 01:00:00+00:00,NCAA,Wisc Milwaukee,Wright State,moneyline,,2.6,1.5291,,,,2026-12-03 12:23:07.114984+00:00
-1641408546,2026-12-04 01:00:00+00:00,NCAA,Wisc Milwaukee,Wright State,spread,4.0,1.9434,1.9091,,,,2026-12-03 12:23:07.114984+00:00
-1641408546,2026-12-04 01:00:00+00:00,NCAA,Wisc Milwaukee,Wright State,total,148.0,,,,1.885,1.9346,2026-12-03 12:23:07.114984+00:00
-1641268500,2026-12-04 19:30:00+00:00,France - Nationale 1,Vitre,Rennes,moneyline,,1.8,1.8696,,,,2026-12-03 12:23:07.114984+00:00
-1641268500,2026-12-04 19:30:00+00:00,France - Nationale 1,Vitre,Rennes,spread,-1.0,1.8403,1.8264,,,,2026-12-03 12:23:07.114984+00:00
-1641268500,2026-12-04 19:30:00+00:00,France - Nationale 1,Vitre,Rennes,total,158.0,,,,1.8929,1.7812,2026-12-03 12:23:07.114984+00:00
-1641189758,2026-12-03 16:30:00+00:00,Bulgaria - NBL,Shumen,Politechnika Sofia,moneyline,,1.0224,9.67,,,,2026-12-03 12:23:07.114984+00:00
-1641189758,2026-12-03 16:30:00+00:00,Bulgaria - NBL,Shumen,Politechnika Sofia,spread,-20.0,1.9174,1.8264,,,,2026-12-03 12:23:07.114984+00:00
-1641189758,2026-12-03 16:30:00+00:00,Bulgaria - NBL,Shumen,Politechnika Sofia,total,173.0,,,,1.8772,1.8621,2026-12-03 12:23:07.114984+00:00
-1641196317,2026-12-03 19:15:00+00:00,Iceland - Premier League,Armann,Sindri,moneyline,,3.2,1.2506,,,,2026-12-03 12:23:07.114984+00:00
-1641196317,2026-12-03 19:15:00+00:00,Iceland - Premier League,Armann,Sindri,spread,7.5,1.7874,1.885,,,,2026-12-03 12:23:07.114984+00:00
-1641196317,2026-12-03 19:15:00+00:00,Iceland - Premier League,Armann,Sindri,total,188.5,,,,1.9174,1.7519,2026-12-03 12:23:07.114984+00:00
-1641284171,2026-12-04 19:30:00+00:00,British - SLB,Caledonia Gladiators,Manchester Basketball,moneyline,,2.43,1.5102,,,,2026-12-03 12:23:07.114984+00:00
-1641284171,2026-12-04 19:30:00+00:00,British - SLB,Caledonia Gladiators,Manchester Basketball,spread,4.0,1.8333,1.9091,,,,2026-12-03 12:23:07.114984+00:00
-1641284171,2026-12-04 19:30:00+00:00,British - SLB,Caledonia Gladiators,Manchester Basketball,total,175.5,,,,1.9259,1.813,2026-12-03 12:23:07.114984+00:00
-1641409821,2026-12-04 01:00:00+00:00,NCAA,Arkansas State,Missouri State,moneyline,,1.1845,5.15,,,,2026-12-03 12:23:07.114984+00:00
-1641409821,2026-12-04 01:00:00+00:00,NCAA,Arkansas State,Missouri State,spread,-10.0,1.8621,1.9901,,,,2026-12-03 12:23:07.114984+00:00
-1641409821,2026-12-04 01:00:00+00:00,NCAA,Arkansas State,Missouri State,total,159.5,,,,1.9009,1.9174,2026-12-03 12:23:07.114984+00:00
-1641544458,2026-12-03 19:00:00+00:00,Poland - 2. Liga,AZS AWF Warszawa,Ksiezak Lowicz,moneyline,,2.09,1.5714,,,,2026-12-03 12:23:07.114984+00:00
-1641544458,2026-12-03 19:00:00+00:00,Poland - 2. Liga,AZS AWF Warszawa,Ksiezak Lowicz,spread,3.0,1.7752,1.8264,,,,2026-12-03 12:23:07.114984+00:00
-1641544458,2026-12-03 19:00:00+00:00,Poland - 2. Liga,AZS AWF Warszawa,Ksiezak Lowicz,total,162.5,,,,1.8475,1.7576,2026-12-03 12:23:07.114984+00:00
-1641244404,2026-12-04 17:30:00+00:00,Estonia - I Liiga,Reinar Halliku KK,KK Viimsi II,moneyline,,1.4255,2.51,,,,2026-12-03 12:23:07.114984+00:00
-1641244404,2026-12-04 17:30:00+00:00,Estonia - I Liiga,Reinar Halliku KK,KK Viimsi II,spread,-4.0,1.7692,1.9009,,,,2026-12-03 12:23:07.114984+00:00
-1641244404,2026-12-04 17:30:00+00:00,Estonia - I Liiga,Reinar Halliku KK,KK Viimsi II,total,163.5,,,,1.7812,1.8929,2026-12-03 12:23:07.114984+00:00
-1641219151,2026-12-04 10:00:00+00:00,Australia - WNBL,Perth Lynx,Sydney Uni Flames,moneyline,,1.365,2.87,,,,2026-12-03 12:23:07.114984+00:00
-1641219151,2026-12-04 10:00:00+00:00,Australia - WNBL,Perth Lynx,Sydney Uni Flames,spread,-5.5,1.8929,1.8475,,,,2026-12-03 12:23:07.114984+00:00
-1641219151,2026-12-04 10:00:00+00:00,Australia - WNBL,Perth Lynx,Sydney Uni Flames,total,171.5,,,,1.8772,1.8621,2026-12-03 12:23:07.114984+00:00
-1641189805,2026-12-03 19:15:00+00:00,Iceland - Division 1,Thor Akureyri,UMF Skallagrimur Borganes,moneyline,,2.51,1.3788,,,,2026-12-03 12:23:07.114984+00:00
-1641189805,2026-12-03 19:15:00+00:00,Iceland - Division 1,Thor Akureyri,UMF Skallagrimur Borganes,spread,4.5,1.7752,1.8264,,,,2026-12-03 12:23:07.114984+00:00
-1641189805,2026-12-03 19:15:00+00:00,Iceland - Division 1,Thor Akureyri,UMF Skallagrimur Borganes,total,185.5,,,,1.8065,1.7937,2026-12-03 12:23:07.114984+00:00
-1641211133,2026-12-04 09:15:00+00:00,Philippines - PBA Governors Cup,Barangay Ginebra,Tropang Giga,moneyline,,2.26,1.4785,,,,2026-12-03 12:23:07.114984+00:00
-1641211133,2026-12-04 09:15:00+00:00,Philippines - PBA Governors Cup,Barangay Ginebra,Tropang Giga,spread,3.0,1.9009,1.7092,,,,2026-12-03 12:23:07.114984+00:00
-1641211133,2026-12-04 09:15:00+00:00,Philippines - PBA Governors Cup,Barangay Ginebra,Tropang Giga,total,192.5,,,,1.7752,1.8264,2026-12-03 12:23:07.114984+00:00
-1641350119,2026-12-05 16:00:00+00:00,ABA - Adriatic League,KK Buducnost Voli,KK Krka Novo Mesto,moneyline,,1.0566,8.75,,,,2026-12-03 12:23:07.114984+00:00
-1641350119,2026-12-05 16:00:00+00:00,ABA - Adriatic League,KK Buducnost Voli,KK Krka Novo Mesto,spread,-16.0,1.9804,1.8475,,,,2026-12-03 12:23:07.114984+00:00
-1641350119,2026-12-05 16:00:00+00:00,ABA - Adriatic League,KK Buducnost Voli,KK Krka Novo Mesto,total,168.0,,,,1.9346,1.885,2026-12-03 12:23:07.114984+00:00
-1641298539,2026-12-05 06:05:00+00:00,Japan - B.League One,Aomori Wats,Rizing Fukuoka,moneyline,,2.6,1.3953,,,,2026-12-03 12:23:07.114984+00:00
-1641298539,2026-12-05 06:05:00+00:00,Japan - B.League One,Aomori Wats,Rizing Fukuoka,spread,4.5,1.8929,1.7752,,,,2026-12-03 12:23:07.114984+00:00
-1641298539,2026-12-05 06:05:00+00:00,Japan - B.League One,Aomori Wats,Rizing Fukuoka,total,169.0,,,,1.8333,1.8333,2026-12-03 12:23:07.114984+00:00
-1641228499,2026-12-04 16:30:00+00:00,Finland - Korisliiga,Kouvot Kouvola,Helsinki Seagulls,moneyline,,2.15,1.7092,,,,2026-12-03 12:23:07.114984+00:00
-1641228499,2026-12-04 16:30:00+00:00,Finland - Korisliiga,Kouvot Kouvola,Helsinki Seagulls,spread,2.5,1.9434,1.8772,,,,2026-12-03 12:23:07.114984+00:00
-1641228499,2026-12-04 16:30:00+00:00,Finland - Korisliiga,Kouvot Kouvola,Helsinki Seagulls,total,175.5,,,,1.9009,1.9174,2026-12-03 12:23:07.114984+00:00
-1641211159,2026-12-04 11:30:00+00:00,Philippines - PBA Governors Cup,Converge FiberXers,NLEX Road Warriors,moneyline,,1.5952,2.05,,,,2026-12-03 12:23:07.114984+00:00
-1641211159,2026-12-04 11:30:00+00:00,Philippines - PBA Governors Cup,Converge FiberXers,NLEX Road Warriors,spread,-2.5,1.8264,1.7752,,,,2026-12-03 12:23:07.114984+00:00
-1641211159,2026-12-04 11:30:00+00:00,Philippines - PBA Governors Cup,Converge FiberXers,NLEX Road Warriors,total,226.5,,,,1.7692,1.8333,2026-12-03 12:23:07.114984+00:00
-1641298580,2026-12-05 08:05:00+00:00,Japan - B.League Next,Shinagawa City BC,Yamaguchi Patriots,moneyline,,1.8403,1.8264,,,,2026-12-03 12:23:07.114984+00:00
-1641298580,2026-12-05 08:05:00+00:00,Japan - B.League Next,Shinagawa City BC,Yamaguchi Patriots,spread,-1.0,1.8772,1.7874,,,,2026-12-03 12:23:07.114984+00:00
-1641298580,2026-12-05 08:05:00+00:00,Japan - B.League Next,Shinagawa City BC,Yamaguchi Patriots,total,156.0,,,,1.8929,1.7752,2026-12-03 12:23:07.114984+00:00
-1641300556,2026-12-05 09:30:00+00:00,Europe - VTB United League,Dynamo Vladivostok,Samara,moneyline,,1.0268,7.1,,,,2026-12-03 12:23:07.114984+00:00
-1641300556,2026-12-05 09:30:00+00:00,Europe - VTB United League,Dynamo Vladivostok,Samara,spread,-16.5,1.8264,1.8403,,,,2026-12-03 12:23:07.114984+00:00
-1641300556,2026-12-05 09:30:00+00:00,Europe - VTB United League,Dynamo Vladivostok,Samara,total,178.0,,,,1.8333,1.8333,2026-12-03 12:23:07.114984+00:00
-1641254854,2026-12-04 19:00:00+00:00,France - Championnat Pro B,ASC Denain,Hyeres-Toulon,moneyline,,1.2825,3.57,,,,2026-12-03 12:23:07.114984+00:00
-1641254854,2026-12-04 19:00:00+00:00,France - Championnat Pro B,ASC Denain,Hyeres-Toulon,spread,-7.5,1.9346,1.885,,,,2026-12-03 12:23:07.114984+00:00
-1641254854,2026-12-04 19:00:00+00:00,France - Championnat Pro B,ASC Denain,Hyeres-Toulon,total,174.0,,,,1.9901,1.8333,2026-12-03 12:23:07.114984+00:00
-1641254794,2026-12-04 16:30:00+00:00,Finland - Korisliiga,KTP Basket Kotka,Bisons Loimaa,moneyline,,1.1377,5.39,,,,2026-12-03 12:23:07.114984+00:00
-1641254794,2026-12-04 16:30:00+00:00,Finland - Korisliiga,KTP Basket Kotka,Bisons Loimaa,spread,-11.0,1.9091,1.9091,,,,2026-12-03 12:23:07.114984+00:00
-1641254794,2026-12-04 16:30:00+00:00,Finland - Korisliiga,KTP Basket Kotka,Bisons Loimaa,total,171.5,,,,1.9259,1.8929,2026-12-03 12:23:07.114984+00:00
-1641189785,2026-12-03 17:30:00+00:00,Denmark - Basketligaen,Bears Academy,Svendborg Rabbits,moneyline,,9.99,1.0204,,,,2026-12-03 12:23:07.114984+00:00
-1641189785,2026-12-03 17:30:00+00:00,Denmark - Basketligaen,Bears Academy,Svendborg Rabbits,spread,20.0,1.8772,1.8621,,,,2026-12-03 12:23:07.114984+00:00
-1641189785,2026-12-03 17:30:00+00:00,Denmark - Basketligaen,Bears Academy,Svendborg Rabbits,total,169.0,,,,1.885,1.8547,2026-12-03 12:23:07.114984+00:00
-1641300498,2026-12-05 06:05:00+00:00,Japan - B.League One,Kagoshima Rebnise,Earth Friends Tokyo Z,moneyline,,1.4016,2.58,,,,2026-12-03 12:23:07.114984+00:00
-1641300498,2026-12-05 06:05:00+00:00,Japan - B.League One,Kagoshima Rebnise,Earth Friends Tokyo Z,spread,-4.5,1.8475,1.8197,,,,2026-12-03 12:23:07.114984+00:00
-1641300498,2026-12-05 06:05:00+00:00,Japan - B.League One,Kagoshima Rebnise,Earth Friends Tokyo Z,total,157.5,,,,1.8696,1.8,2026-12-03 12:23:07.114984+00:00
-1641211121,2026-12-04 08:30:00+00:00,Australia - NBL,Illawarra Hawks,Sydney Kings,moneyline,,2.31,1.641,,,,2026-12-03 12:23:07.114984+00:00
-1641211121,2026-12-04 08:30:00+00:00,Australia - NBL,Illawarra Hawks,Sydney Kings,spread,3.0,1.8696,1.9174,,,,2026-12-03 12:23:07.114984+00:00
-1641211121,2026-12-04 08:30:00+00:00,Australia - NBL,Illawarra Hawks,Sydney Kings,total,196.5,,,,1.9259,1.9091,2026-12-03 12:23:07.114984+00:00
-1641410209,2026-12-04 01:30:00+00:00,NCAA,Southern Utah,Idaho State,moneyline,,1.6993,2.22,,,,2026-12-03 12:23:07.114984+00:00
-1641410209,2026-12-04 01:30:00+00:00,NCAA,Southern Utah,Idaho State,spread,-2.5,1.9174,1.9346,,,,2026-12-03 12:23:07.114984+00:00
-1641410209,2026-12-04 01:30:00+00:00,NCAA,Southern Utah,Idaho State,total,153.5,,,,1.8929,1.9259,2026-12-03 12:23:07.114984+00:00
-1641207269,2026-12-04 00:30:00+00:00,Uruguay - Liga,Union Atletica,Defensor Sporting,moneyline,,2.56,1.4566,,,,2026-12-03 12:23:07.114984+00:00
-1641207269,2026-12-04 00:30:00+00:00,Uruguay - Liga,Union Atletica,Defensor Sporting,spread,5.0,1.8929,1.8475,,,,2026-12-03 12:23:07.114984+00:00
-1641207269,2026-12-04 00:30:00+00:00,Uruguay - Liga,Union Atletica,Defensor Sporting,total,164.5,,,,1.8547,1.885,2026-12-03 12:23:07.114984+00:00
-1641196340,2026-12-04 01:05:00+00:00,Argentina - Liga Nacional,Ferro,Racing de Chivilcoy,moneyline,,1.4695,2.69,,,,2026-12-03 12:23:07.114984+00:00
-1641196340,2026-12-04 01:05:00+00:00,Argentina - Liga Nacional,Ferro,Racing de Chivilcoy,spread,-4.0,1.8264,2.0,,,,2026-12-03 12:23:07.114984+00:00
-1641196340,2026-12-04 01:05:00+00:00,Argentina - Liga Nacional,Ferro,Racing de Chivilcoy,total,160.0,,,,1.9615,1.8621,2026-12-03 12:23:07.114984+00:00
-1641413574,2026-12-04 03:00:00+00:00,NCAA,Long Beach State,Utah Valley,moneyline,,3.24,1.369,,,,2026-12-03 12:23:07.114984+00:00
-1641413574,2026-12-04 03:00:00+00:00,NCAA,Long Beach State,Utah Valley,spread,6.0,1.9901,1.8621,,,,2026-12-03 12:23:07.114984+00:00
-1641413574,2026-12-04 03:00:00+00:00,NCAA,Long Beach State,Utah Valley,total,145.0,,,,1.9346,1.8772,2026-12-03 12:23:07.114984+00:00
-1641454395,2026-12-04 19:00:00+00:00,Serbia - Nasa Liga,SPD Radnicki Kragujevac,Kk Cacak 94,moneyline,,1.4975,2.33,,,,2026-12-03 12:23:07.114984+00:00
-1641454395,2026-12-04 19:00:00+00:00,Serbia - Nasa Liga,SPD Radnicki Kragujevac,Kk Cacak 94,spread,-3.5,1.7634,1.9091,,,,2026-12-03 12:23:07.114984+00:00
-1641454395,2026-12-04 19:00:00+00:00,Serbia - Nasa Liga,SPD Radnicki Kragujevac,Kk Cacak 94,total,177.0,,,,1.8403,1.8264,2026-12-03 12:23:07.114984+00:00
-1641254818,2026-12-04 17:30:00+00:00,Hungary - Nemzeti Bajnoksag I.A,Debreceni EAC,OSE Lions,moneyline,,1.271,3.09,,,,2026-12-03 12:23:07.114984+00:00
-1641254818,2026-12-04 17:30:00+00:00,Hungary - Nemzeti Bajnoksag I.A,Debreceni EAC,OSE Lions,spread,-6.5,1.9009,1.7752,,,,2026-12-03 12:23:07.114984+00:00
-1641254818,2026-12-04 17:30:00+00:00,Hungary - Nemzeti Bajnoksag I.A,Debreceni EAC,OSE Lions,total,175.0,,,,1.8621,1.8065,2026-12-03 12:23:07.114984+00:00
-1641244400,2026-12-04 17:00:00+00:00,Estonia - I Liiga,Haljala Ngu,Rae Koss/Hansaviimistlus,moneyline,,3.11,1.2667,,,,2026-12-03 12:23:07.114984+00:00
-1641244400,2026-12-04 17:00:00+00:00,Estonia - I Liiga,Haljala Ngu,Rae Koss/Hansaviimistlus,spread,6.5,1.8929,1.7752,,,,2026-12-03 12:23:07.114984+00:00
-1641244400,2026-12-04 17:00:00+00:00,Estonia - I Liiga,Haljala Ngu,Rae Koss/Hansaviimistlus,total,177.5,,,,1.8197,1.8475,2026-12-03 12:23:07.114984+00:00
-1641504514,2026-12-05 19:30:00+00:00,Italy - Serie A2,Gema Montecatini,Pallacanestro 2.015 Forli,moneyline,,2.18,1.6944,,,,2026-12-03 12:23:07.114984+00:00
-1641504514,2026-12-05 19:30:00+00:00,Italy - Serie A2,Gema Montecatini,Pallacanestro 2.015 Forli,spread,2.5,1.9524,1.8621,,,,2026-12-03 12:23:07.114984+00:00
-1641504514,2026-12-05 19:30:00+00:00,Italy - Serie A2,Gema Montecatini,Pallacanestro 2.015 Forli,total,158.0,,,,1.9346,1.885,2026-12-03 12:23:07.114984+00:00
-1641254833,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Boras Basket,Umea Basket,moneyline,,1.0249,9.34,,,,2026-12-03 12:23:07.114984+00:00
-1641254833,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Boras Basket,Umea Basket,spread,-19.0,1.9009,1.8333,,,,2026-12-03 12:23:07.114984+00:00
-1641254833,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Boras Basket,Umea Basket,total,169.5,,,,1.8929,1.8475,2026-12-03 12:23:07.114984+00:00
-1641189783,2026-12-03 17:30:00+00:00,Germany - Bundesliga,Skyliners Frankfurt,Baskets Wurzburg,moneyline,,1.7194,2.16,,,,2026-12-03 12:23:07.114984+00:00
-1641189783,2026-12-03 17:30:00+00:00,Germany - Bundesliga,Skyliners Frankfurt,Baskets Wurzburg,spread,-3.0,1.9615,1.8772,,,,2026-12-03 12:23:07.114984+00:00
-1641189783,2026-12-03 17:30:00+00:00,Germany - Bundesliga,Skyliners Frankfurt,Baskets Wurzburg,total,166.0,,,,1.8547,1.9804,2026-12-03 12:23:07.114984+00:00
-1641228498,2026-12-04 16:30:00+00:00,Finland - Korisliiga,Salon Vilpas Vikings,Tampereen Pyrinto,moneyline,,1.1111,6.08,,,,2026-12-03 12:23:07.114984+00:00
-1641228498,2026-12-04 16:30:00+00:00,Finland - Korisliiga,Salon Vilpas Vikings,Tampereen Pyrinto,spread,-11.5,1.9009,1.9174,,,,2026-12-03 12:23:07.114984+00:00
-1641228498,2026-12-04 16:30:00+00:00,Finland - Korisliiga,Salon Vilpas Vikings,Tampereen Pyrinto,total,166.0,,,,1.8547,1.9615,2026-12-03 12:23:07.114984+00:00
-1641228510,2026-12-04 17:00:00+00:00,Poland - Basket Liga,Gornik Walbrzych,Twarde Pierniki Torun,moneyline,,1.6452,2.22,,,,2026-12-03 12:23:07.114984+00:00
-1641228510,2026-12-04 17:00:00+00:00,Poland - Basket Liga,Gornik Walbrzych,Twarde Pierniki Torun,spread,-3.0,1.8929,1.8929,,,,2026-12-03 12:23:07.114984+00:00
-1641228510,2026-12-04 17:00:00+00:00,Poland - Basket Liga,Gornik Walbrzych,Twarde Pierniki Torun,total,172.5,,,,1.885,1.9009,2026-12-03 12:23:07.114984+00:00
-1641244405,2026-12-04 17:30:00+00:00,Czech Republic - 1. Liga,SKB Zlin,BC Novy Jicin,moneyline,,1.2688,2.9,,,,2026-12-03 12:23:07.114984+00:00
-1641244405,2026-12-04 17:30:00+00:00,Czech Republic - 1. Liga,SKB Zlin,BC Novy Jicin,spread,-8.5,1.8696,1.7299,,,,2026-12-03 12:23:07.114984+00:00
-1641244405,2026-12-04 17:30:00+00:00,Czech Republic - 1. Liga,SKB Zlin,BC Novy Jicin,total,162.0,,,,1.8,1.8,2026-12-03 12:23:07.114984+00:00
-1641290957,2026-12-05 00:00:00+00:00,Mexico - Liga ABE,TEC MTY Toluca,TEC MTY Santa Fe,moneyline,,3.3,1.1934,,,,2026-12-03 12:23:07.114984+00:00
-1641290957,2026-12-05 00:00:00+00:00,Mexico - Liga ABE,TEC MTY Toluca,TEC MTY Santa Fe,spread,7.5,1.8772,1.7299,,,,2026-12-03 12:23:07.114984+00:00
-1641290957,2026-12-05 00:00:00+00:00,Mexico - Liga ABE,TEC MTY Toluca,TEC MTY Santa Fe,total,163.5,,,,1.8403,1.7634,2026-12-03 12:23:07.114984+00:00
-1641268480,2026-12-04 19:00:00+00:00,Europe - BNXT League,Kortrijk Spurs,Spirou Charleroi,moneyline,,1.6289,2.09,,,,2026-12-03 12:23:07.114984+00:00
-1641268480,2026-12-04 19:00:00+00:00,Europe - BNXT League,Kortrijk Spurs,Spirou Charleroi,spread,-2.5,1.8547,1.813,,,,2026-12-03 12:23:07.114984+00:00
-1641268480,2026-12-04 19:00:00+00:00,Europe - BNXT League,Kortrijk Spurs,Spirou Charleroi,total,157.0,,,,1.8696,1.7937,2026-12-03 12:23:07.114984+00:00
-1641277180,2026-12-04 19:00:00+00:00,France - Nationale 1,Charleville Mez,Loon Plage,moneyline,,1.7519,1.9174,,,,2026-12-03 12:23:07.114984+00:00
-1641277180,2026-12-04 19:00:00+00:00,France - Nationale 1,Charleville Mez,Loon Plage,spread,-1.5,1.8264,1.8403,,,,2026-12-03 12:23:07.114984+00:00
-1641277180,2026-12-04 19:00:00+00:00,France - Nationale 1,Charleville Mez,Loon Plage,total,167.0,,,,1.813,1.8547,2026-12-03 12:23:07.114984+00:00
-1641219164,2026-12-04 10:30:00+00:00,Israel - National League,Maccabi Kiryat Gat,Otef Darom BC,moneyline,,1.4367,2.48,,,,2026-12-03 12:23:07.114984+00:00
-1641219164,2026-12-04 10:30:00+00:00,Israel - National League,Maccabi Kiryat Gat,Otef Darom BC,spread,-4.5,1.8772,1.7937,,,,2026-12-03 12:23:07.114984+00:00
-1641219164,2026-12-04 10:30:00+00:00,Israel - National League,Maccabi Kiryat Gat,Otef Darom BC,total,160.0,,,,1.7937,1.8772,2026-12-03 12:23:07.114984+00:00
-1641408550,2026-12-04 02:00:00+00:00,NCAA,Utah Tech,Weber State,moneyline,,1.4425,2.89,,,,2026-12-03 12:23:07.114984+00:00
-1641408550,2026-12-04 02:00:00+00:00,NCAA,Utah Tech,Weber State,spread,-5.0,1.8621,1.9901,,,,2026-12-03 12:23:07.114984+00:00
-1641408550,2026-12-04 02:00:00+00:00,NCAA,Utah Tech,Weber State,total,159.0,,,,1.9009,1.9174,2026-12-03 12:23:07.114984+00:00
-1641290992,2026-12-05 05:05:00+00:00,Japan - B.League One,Ehime Orange Vikings,Tokushima Gambarous,moneyline,,3.19,1.2513,,,,2026-12-03 12:23:07.114984+00:00
-1641290992,2026-12-05 05:05:00+00:00,Japan - B.League One,Ehime Orange Vikings,Tokushima Gambarous,spread,7.5,1.7937,1.8696,,,,2026-12-03 12:23:07.114984+00:00
-1641290992,2026-12-05 05:05:00+00:00,Japan - B.League One,Ehime Orange Vikings,Tokushima Gambarous,total,168.0,,,,1.885,1.7812,2026-12-03 12:23:07.114984+00:00
-1641244397,2026-12-04 17:00:00+00:00,Romania - Division A,CSM CSU Oradea,CS Valcea 1924,moneyline,,1.4348,2.48,,,,2026-12-03 12:23:07.114984+00:00
-1641244397,2026-12-04 17:00:00+00:00,Romania - Division A,CSM CSU Oradea,CS Valcea 1924,spread,-4.5,1.885,1.7874,,,,2026-12-03 12:23:07.114984+00:00
-1641244397,2026-12-04 17:00:00+00:00,Romania - Division A,CSM CSU Oradea,CS Valcea 1924,total,169.0,,,,1.885,1.7874,2026-12-03 12:23:07.114984+00:00
-1641211154,2026-12-04 11:00:00+00:00,Chinese Taipei - TPBL,New Taipei Kings,New Taipei CTBC DEA,moneyline,,1.4115,2.89,,,,2026-12-03 12:23:07.114984+00:00
-1641211154,2026-12-04 11:00:00+00:00,Chinese Taipei - TPBL,New Taipei Kings,New Taipei CTBC DEA,spread,-5.0,1.8696,1.8696,,,,2026-12-03 12:23:07.114984+00:00
-1641211154,2026-12-04 11:00:00+00:00,Chinese Taipei - TPBL,New Taipei Kings,New Taipei CTBC DEA,total,190.0,,,,1.8333,1.9009,2026-12-03 12:23:07.114984+00:00
-1641189752,2026-12-03 16:00:00+00:00,Lithuania - National Basketball League,Atletas,Kedainiai BC,moneyline,,4.64,1.1381,,,,2026-12-03 12:23:07.114984+00:00
-1641189752,2026-12-03 16:00:00+00:00,Lithuania - National Basketball League,Atletas,Kedainiai BC,spread,10.5,1.8929,1.8475,,,,2026-12-03 12:23:07.114984+00:00
-1641189752,2026-12-03 16:00:00+00:00,Lithuania - National Basketball League,Atletas,Kedainiai BC,total,167.5,,,,1.8621,1.8772,2026-12-03 12:23:07.114984+00:00
-1641277239,2026-12-05 01:00:00+00:00,Mexico - Liga ABE,CEU Monterrey,Americana Del Noreste,moneyline,,1.0333,5.6,,,,2026-12-03 12:23:07.114984+00:00
-1641277239,2026-12-05 01:00:00+00:00,Mexico - Liga ABE,CEU Monterrey,Americana Del Noreste,spread,-14.5,1.8475,1.7576,,,,2026-12-03 12:23:07.114984+00:00
-1641277239,2026-12-05 01:00:00+00:00,Mexico - Liga ABE,CEU Monterrey,Americana Del Noreste,total,151.5,,,,1.7937,1.8065,2026-12-03 12:23:07.114984+00:00
-1641268488,2026-12-04 19:00:00+00:00,France - Nationale 1,Orchies,Saint Vallier,moneyline,,2.36,1.4854,,,,2026-12-03 12:23:07.114984+00:00
-1641268488,2026-12-04 19:00:00+00:00,France - Nationale 1,Orchies,Saint Vallier,spread,3.5,1.8621,1.8,,,,2026-12-03 12:23:07.114984+00:00
-1641268488,2026-12-04 19:00:00+00:00,France - Nationale 1,Orchies,Saint Vallier,total,158.0,,,,1.8696,1.7937,2026-12-03 12:23:07.114984+00:00
-1641413576,2026-12-04 03:00:00+00:00,NCAA,Portland State,Eastern Washington,moneyline,,1.4065,3.05,,,,2026-12-03 12:23:07.114984+00:00
-1641413576,2026-12-04 03:00:00+00:00,NCAA,Portland State,Eastern Washington,spread,-6.0,1.9709,1.885,,,,2026-12-03 12:23:07.114984+00:00
-1641413576,2026-12-04 03:00:00+00:00,NCAA,Portland State,Eastern Washington,total,154.5,,,,1.9091,1.9091,2026-12-03 12:23:07.114984+00:00
-1641228513,2026-12-04 15:00:00+00:00,Albania - Superleague,Elbasani,Flamurtari,moneyline,,2.24,1.4902,,,,2026-12-03 12:23:07.114984+00:00
-1641228513,2026-12-04 15:00:00+00:00,Albania - Superleague,Elbasani,Flamurtari,spread,3.5,1.8475,1.7576,,,,2026-12-03 12:23:07.114984+00:00
-1641228513,2026-12-04 15:00:00+00:00,Albania - Superleague,Elbasani,Flamurtari,total,179.0,,,,1.7874,1.813,2026-12-03 12:23:07.114984+00:00
-1641277177,2026-12-04 19:00:00+00:00,France - Nationale 1,JSA Bordeaux Basket,Tarbes Lourdes,moneyline,,1.9434,1.7353,,,,2026-12-03 12:23:07.114984+00:00
-1641277177,2026-12-04 19:00:00+00:00,France - Nationale 1,JSA Bordeaux Basket,Tarbes Lourdes,spread,1.5,1.8621,1.8065,,,,2026-12-03 12:23:07.114984+00:00
-1641277177,2026-12-04 19:00:00+00:00,France - Nationale 1,JSA Bordeaux Basket,Tarbes Lourdes,total,158.5,,,,1.8197,1.8475,2026-12-03 12:23:07.114984+00:00
-1641268459,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Nassjo Basket,Hogsbo Basket,moneyline,,1.3717,2.85,,,,2026-12-03 12:23:07.114984+00:00
-1641268459,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Nassjo Basket,Hogsbo Basket,spread,-5.5,1.8547,1.885,,,,2026-12-03 12:23:07.114984+00:00
-1641268459,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Nassjo Basket,Hogsbo Basket,total,171.0,,,,1.8,1.9434,2026-12-03 12:23:07.114984+00:00
-1641189780,2026-12-03 17:00:00+00:00,Qatar - Basketball League,Al Ahli Qatar,Al Wakrah,moneyline,,2.04,1.7246,,,,2026-12-03 12:23:07.114984+00:00
-1641189780,2026-12-03 17:00:00+00:00,Qatar - Basketball League,Al Ahli Qatar,Al Wakrah,spread,2.0,1.8197,1.9259,,,,2026-12-03 12:23:07.114984+00:00
-1641189780,2026-12-03 17:00:00+00:00,Qatar - Basketball League,Al Ahli Qatar,Al Wakrah,total,167.5,,,,1.8475,1.8929,2026-12-03 12:23:07.114984+00:00
-1641268458,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Sloga Uppsala,Jamtland Basket,moneyline,,8.37,1.0339,,,,2026-12-03 12:23:07.114984+00:00
-1641268458,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Sloga Uppsala,Jamtland Basket,spread,16.5,1.9434,1.8,,,,2026-12-03 12:23:07.114984+00:00
-1641268458,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Sloga Uppsala,Jamtland Basket,total,175.5,,,,1.9174,1.8264,2026-12-03 12:23:07.114984+00:00
-1641369546,2026-12-05 19:00:00+00:00,ABA - Adriatic League,KD Ilirija,KK Partizan Belgrade,moneyline,,5.2,1.1466,,,,2026-12-03 12:23:07.114984+00:00
-1641369546,2026-12-05 19:00:00+00:00,ABA - Adriatic League,KD Ilirija,KK Partizan Belgrade,spread,11.0,1.885,1.9346,,,,2026-12-03 12:23:07.114984+00:00
-1641369546,2026-12-05 19:00:00+00:00,ABA - Adriatic League,KD Ilirija,KK Partizan Belgrade,total,159.5,,,,1.9174,1.9009,2026-12-03 12:23:07.114984+00:00
-1641284187,2026-12-04 20:00:00+00:00,Belgium - Top Division 1,United Woluwe,Bavi Vilvoorde,moneyline,,1.4386,2.35,,,,2026-12-03 12:23:07.114984+00:00
-1641284187,2026-12-04 20:00:00+00:00,Belgium - Top Division 1,United Woluwe,Bavi Vilvoorde,spread,-3.5,1.7576,1.8403,,,,2026-12-03 12:23:07.114984+00:00
-1641284187,2026-12-04 20:00:00+00:00,Belgium - Top Division 1,United Woluwe,Bavi Vilvoorde,total,159.5,,,,1.8,1.8,2026-12-03 12:23:07.114984+00:00
-1641502201,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Champagne Chalons-Reims,Quimper,moneyline,,1.3676,3.08,,,,2026-12-03 12:23:07.114984+00:00
-1641502201,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Champagne Chalons-Reims,Quimper,spread,-6.0,1.9259,1.8929,,,,2026-12-03 12:23:07.114984+00:00
-1641502201,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Champagne Chalons-Reims,Quimper,total,163.0,,,,1.9346,1.885,2026-12-03 12:23:07.114984+00:00
-1641277181,2026-12-04 19:00:00+00:00,Iceland - Division 1,KFG Gardabaer,Selfoss,moneyline,,2.04,1.6024,,,,2026-12-03 12:23:07.114984+00:00
-1641277181,2026-12-04 19:00:00+00:00,Iceland - Division 1,KFG Gardabaer,Selfoss,spread,2.5,1.8,1.8,,,,2026-12-03 12:23:07.114984+00:00
-1641277181,2026-12-04 19:00:00+00:00,Iceland - Division 1,KFG Gardabaer,Selfoss,total,185.5,,,,1.8,1.8,2026-12-03 12:23:07.114984+00:00
-1641291004,2026-12-05 06:05:00+00:00,Japan - B.League One,Koshigaya Alphas,Kagawa Five Arrows,moneyline,,1.022,7.46,,,,2026-12-03 12:23:07.114984+00:00
-1641291004,2026-12-05 06:05:00+00:00,Japan - B.League One,Koshigaya Alphas,Kagawa Five Arrows,spread,-17.5,1.8264,1.8403,,,,2026-12-03 12:23:07.114984+00:00
-1641291004,2026-12-05 06:05:00+00:00,Japan - B.League One,Koshigaya Alphas,Kagawa Five Arrows,total,167.0,,,,1.7874,1.8772,2026-12-03 12:23:07.114984+00:00
-1641219160,2026-12-04 10:30:00+00:00,Israel - National League,Elitzur Yavne,Elitzur Shomron Hlp,moneyline,,2.22,1.5525,,,,2026-12-03 12:23:07.114984+00:00
-1641219160,2026-12-04 10:30:00+00:00,Israel - National League,Elitzur Yavne,Elitzur Shomron Hlp,spread,2.0,1.8547,1.813,,,,2026-12-03 12:23:07.114984+00:00
-1641219160,2026-12-04 10:30:00+00:00,Israel - National League,Elitzur Yavne,Elitzur Shomron Hlp,total,161.0,,,,1.8772,1.7874,2026-12-03 12:23:07.114984+00:00
-1641254832,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Koping Stars,BC Lulea,moneyline,,2.85,1.3704,,,,2026-12-03 12:23:07.114984+00:00
-1641254832,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Koping Stars,BC Lulea,spread,7.0,1.8403,1.9009,,,,2026-12-03 12:23:07.114984+00:00
-1641254832,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Koping Stars,BC Lulea,total,178.0,,,,1.8403,1.8929,2026-12-03 12:23:07.114984+00:00
-1641298532,2026-12-05 05:05:00+00:00,Japan - B.League One,Tryhoop Okayama,Tachikawa Dice,moneyline,,1.2,3.53,,,,2026-12-03 12:23:07.114984+00:00
-1641298532,2026-12-05 05:05:00+00:00,Japan - B.League One,Tryhoop Okayama,Tachikawa Dice,spread,-8.0,1.8,1.8696,,,,2026-12-03 12:23:07.114984+00:00
-1641298532,2026-12-05 05:05:00+00:00,Japan - B.League One,Tryhoop Okayama,Tachikawa Dice,total,159.5,,,,1.8696,1.8,2026-12-03 12:23:07.114984+00:00
-1641385443,2026-12-06 04:00:00+00:00,Australia - WNBL,Geelong United,Tasmania Jewels,moneyline,,1.8929,1.8403,,,,2026-12-03 12:23:07.114984+00:00
-1641385443,2026-12-06 04:00:00+00:00,Australia - WNBL,Geelong United,Tasmania Jewels,spread,-1.0,1.9434,1.8065,,,,2026-12-03 12:23:07.114984+00:00
-1641385443,2026-12-06 04:00:00+00:00,Australia - WNBL,Geelong United,Tasmania Jewels,total,163.0,,,,1.8333,1.9009,2026-12-03 12:23:07.114984+00:00
-1641220434,2026-12-04 15:00:00+00:00,Qatar - Basketball League,Al Rayyan,Al Khor,spread,-23.0,1.8065,1.8621,,,,2026-12-03 12:23:07.114984+00:00
-1641220434,2026-12-04 15:00:00+00:00,Qatar - Basketball League,Al Rayyan,Al Khor,total,166.5,,,,1.8475,1.8197,2026-12-03 12:23:07.114984+00:00
-1641410206,2026-12-04 01:00:00+00:00,NCAA,North Dakota State,UC Davis,moneyline,,1.5376,2.58,,,,2026-12-03 12:23:07.114984+00:00
-1641410206,2026-12-04 01:00:00+00:00,NCAA,North Dakota State,UC Davis,spread,-4.0,1.885,1.9709,,,,2026-12-03 12:23:07.114984+00:00
-1641410206,2026-12-04 01:00:00+00:00,NCAA,North Dakota State,UC Davis,total,141.5,,,,1.9091,1.9091,2026-12-03 12:23:07.114984+00:00
-1641196319,2026-12-03 19:15:00+00:00,Iceland - Premier League,Stjarnan,UMF Tindastoll,moneyline,,1.2967,2.96,,,,2026-12-03 12:23:07.114984+00:00
-1641196319,2026-12-03 19:15:00+00:00,Iceland - Premier League,Stjarnan,UMF Tindastoll,spread,-5.5,1.7634,1.9091,,,,2026-12-03 12:23:07.114984+00:00
-1641196319,2026-12-03 19:15:00+00:00,Iceland - Premier League,Stjarnan,UMF Tindastoll,total,186.0,,,,1.8403,1.8264,2026-12-03 12:23:07.114984+00:00
-1641346606,2026-12-05 15:00:00+00:00,Greek Basket League,AEK Athens,Kolossos Rhodes,moneyline,,1.4785,2.66,,,,2026-12-03 12:23:07.114984+00:00
-1641346606,2026-12-05 15:00:00+00:00,Greek Basket League,AEK Athens,Kolossos Rhodes,spread,-4.0,1.8264,2.0,,,,2026-12-03 12:23:07.114984+00:00
-1641346606,2026-12-05 15:00:00+00:00,Greek Basket League,AEK Athens,Kolossos Rhodes,total,159.5,,,,1.8929,1.9259,2026-12-03 12:23:07.114984+00:00
-1641254847,2026-12-04 18:30:00+00:00,Czech Republic - 1. Liga,CZ Academy,Slavoj BK Litomerice,moneyline,,1.7634,1.8403,,,,2026-12-03 12:23:07.114984+00:00
-1641254847,2026-12-04 18:30:00+00:00,Czech Republic - 1. Liga,CZ Academy,Slavoj BK Litomerice,spread,-1.0,1.8,1.8,,,,2026-12-03 12:23:07.114984+00:00
-1641254847,2026-12-04 18:30:00+00:00,Czech Republic - 1. Liga,CZ Academy,Slavoj BK Litomerice,total,163.0,,,,1.7874,1.813,2026-12-03 12:23:07.114984+00:00
-1641196358,2026-12-04 00:40:00+00:00,NBA,Miami Heat,Washington Wizards,moneyline,,1.2237,4.54,,,,2026-12-03 12:23:07.114984+00:00
-1641196358,2026-12-04 00:40:00+00:00,NBA,Miami Heat,Washington Wizards,spread,-10.5,1.9434,1.9434,,,,2026-12-03 12:23:07.114984+00:00
-1641196358,2026-12-04 00:40:00+00:00,NBA,Miami Heat,Washington Wizards,total,230.5,,,,1.9434,1.9259,2026-12-03 12:23:07.114984+00:00
-1641189774,2026-12-03 17:00:00+00:00,Europe - ENBL,AEL Limassol BC,HKK Zrinjski Mostar,moneyline,,1.1497,4.46,,,,2026-12-03 12:23:07.114984+00:00
-1641189774,2026-12-03 17:00:00+00:00,Europe - ENBL,AEL Limassol BC,HKK Zrinjski Mostar,spread,-9.5,1.9174,1.8264,,,,2026-12-03 12:23:07.114984+00:00
-1641189774,2026-12-03 17:00:00+00:00,Europe - ENBL,AEL Limassol BC,HKK Zrinjski Mostar,total,153.5,,,,1.8065,1.9434,2026-12-03 12:23:07.114984+00:00
-1641254846,2026-12-04 18:30:00+00:00,Czech Republic - 1. Liga,Basketbal Olomouc,BK Opava B,moneyline,,2.83,1.2849,,,,2026-12-03 12:23:07.114984+00:00
-1641254846,2026-12-04 18:30:00+00:00,Czech Republic - 1. Liga,Basketbal Olomouc,BK Opava B,spread,5.5,1.7874,1.813,,,,2026-12-03 12:23:07.114984+00:00
-1641254846,2026-12-04 18:30:00+00:00,Czech Republic - 1. Liga,Basketbal Olomouc,BK Opava B,total,149.0,,,,1.8065,1.7937,2026-12-03 12:23:07.114984+00:00
-1641244335,2026-12-04 14:30:00+00:00,Georgia - Super League,BC Batumi,BC Orbi,moneyline,,1.578,2.17,,,,2026-12-03 12:23:07.114984+00:00
-1641244335,2026-12-04 14:30:00+00:00,Georgia - Super League,BC Batumi,BC Orbi,spread,-3.0,1.8475,1.8197,,,,2026-12-03 12:23:07.114984+00:00
-1641244335,2026-12-04 14:30:00+00:00,Georgia - Super League,BC Batumi,BC Orbi,total,166.5,,,,1.8772,1.7874,2026-12-03 12:23:07.114984+00:00
-1641268432,2026-12-04 17:30:00+00:00,ABA - Adriatic League,Igokea,KK Cibona,moneyline,,1.4525,2.74,,,,2026-12-03 12:23:07.114984+00:00
-1641268432,2026-12-04 17:30:00+00:00,ABA - Adriatic League,Igokea,KK Cibona,spread,-4.5,1.8547,1.9709,,,,2026-12-03 12:23:07.114984+00:00
-1641268432,2026-12-04 17:30:00+00:00,ABA - Adriatic League,Igokea,KK Cibona,total,171.0,,,,1.9009,1.9174,2026-12-03 12:23:07.114984+00:00
-1641254868,2026-12-04 19:30:00+00:00,France - Championnat Pro B,SCABB,Aix Maurienne Savoie,moneyline,,1.4032,2.92,,,,2026-12-03 12:23:07.114984+00:00
-1641254868,2026-12-04 19:30:00+00:00,France - Championnat Pro B,SCABB,Aix Maurienne Savoie,spread,-5.0,1.9091,1.9091,,,,2026-12-03 12:23:07.114984+00:00
-1641254868,2026-12-04 19:30:00+00:00,France - Championnat Pro B,SCABB,Aix Maurienne Savoie,total,166.5,,,,1.9615,1.8621,2026-12-03 12:23:07.114984+00:00
-1641268479,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Rouen,Antibes,moneyline,,1.6061,2.34,,,,2026-12-03 12:23:07.114984+00:00
-1641268479,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Rouen,Antibes,spread,-3.5,1.9434,1.8772,,,,2026-12-03 12:23:07.114984+00:00
-1641268479,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Rouen,Antibes,total,173.0,,,,1.9009,1.9174,2026-12-03 12:23:07.114984+00:00
-1641284179,2026-12-04 19:30:00+00:00,France - Nationale 1,Chartres,Les Sables d'Olonne,moneyline,,2.67,1.3717,,,,2026-12-03 12:23:07.114984+00:00
-1641284179,2026-12-04 19:30:00+00:00,France - Nationale 1,Chartres,Les Sables d'Olonne,spread,5.0,1.8264,1.8403,,,,2026-12-03 12:23:07.114984+00:00
-1641284179,2026-12-04 19:30:00+00:00,France - Nationale 1,Chartres,Les Sables d'Olonne,total,163.0,,,,1.9009,1.7692,2026-12-03 12:23:07.114984+00:00
-1641189733,2026-12-03 15:00:00+00:00,Qatar - Basketball League,Al Arabi,Qatar,moneyline,,1.0278,8.99,,,,2026-12-03 12:23:07.114984+00:00
-1641189733,2026-12-03 15:00:00+00:00,Qatar - Basketball League,Al Arabi,Qatar,spread,-18.0,1.9009,1.8403,,,,2026-12-03 12:23:07.114984+00:00
-1641189733,2026-12-03 15:00:00+00:00,Qatar - Basketball League,Al Arabi,Qatar,total,181.5,,,,1.8621,1.8772,2026-12-03 12:23:07.114984+00:00
+1641219160,2026-12-04 10:30:00+00:00,Israel - National League,Elitzur Yavne,Elitzur Shomron Hlp,moneyline,,2.22,1.5525,,,,2026-12-03 12:54:04.696155+00:00
+1641219160,2026-12-04 10:30:00+00:00,Israel - National League,Elitzur Yavne,Elitzur Shomron Hlp,spread,2.0,1.8547,1.813,,,,2026-12-03 12:54:04.696155+00:00
+1641219160,2026-12-04 10:30:00+00:00,Israel - National League,Elitzur Yavne,Elitzur Shomron Hlp,total,161.0,,,,1.8772,1.7874,2026-12-03 12:54:04.696155+00:00
+1641408535,2026-12-04 00:00:00+00:00,NCAA,Elon,James Madison,moneyline,,2.25,1.6849,,,,2026-12-03 12:54:04.696155+00:00
+1641408535,2026-12-04 00:00:00+00:00,NCAA,Elon,James Madison,spread,2.5,1.9524,1.9009,,,,2026-12-03 12:54:04.696155+00:00
+1641408535,2026-12-04 00:00:00+00:00,NCAA,Elon,James Madison,total,148.0,,,,1.8772,1.9434,2026-12-03 12:54:04.696155+00:00
+1641219164,2026-12-04 10:30:00+00:00,Israel - National League,Maccabi Kiryat Gat,Otef Darom BC,moneyline,,1.4367,2.48,,,,2026-12-03 12:54:04.696155+00:00
+1641219164,2026-12-04 10:30:00+00:00,Israel - National League,Maccabi Kiryat Gat,Otef Darom BC,spread,-4.5,1.8772,1.7937,,,,2026-12-03 12:54:04.696155+00:00
+1641219164,2026-12-04 10:30:00+00:00,Israel - National League,Maccabi Kiryat Gat,Otef Darom BC,total,160.0,,,,1.7937,1.8772,2026-12-03 12:54:04.696155+00:00
+1641550134,2026-12-03 20:30:00+00:00,Argentina - La Liga Proximo,Ferro Carril Oeste,Racing Chivilcoy,moneyline,,1.0544,4.98,,,,2026-12-03 12:54:04.696155+00:00
+1641550134,2026-12-03 20:30:00+00:00,Argentina - La Liga Proximo,Ferro Carril Oeste,Racing Chivilcoy,spread,-12.0,1.7752,1.8264,,,,2026-12-03 12:54:04.696155+00:00
+1641550134,2026-12-03 20:30:00+00:00,Argentina - La Liga Proximo,Ferro Carril Oeste,Racing Chivilcoy,total,155.5,,,,1.7874,1.813,2026-12-03 12:54:04.696155+00:00
+1641284168,2026-12-04 19:30:00+00:00,Europe - BNXT League,Liege Basket,Zorg En Zekerheid Leiden,moneyline,,1.578,2.17,,,,2026-12-03 12:54:04.696155+00:00
+1641284168,2026-12-04 19:30:00+00:00,Europe - BNXT League,Liege Basket,Zorg En Zekerheid Leiden,spread,-2.5,1.7812,1.885,,,,2026-12-03 12:54:04.696155+00:00
+1641284168,2026-12-04 19:30:00+00:00,Europe - BNXT League,Liege Basket,Zorg En Zekerheid Leiden,total,165.0,,,,1.8197,1.8475,2026-12-03 12:54:04.696155+00:00
+1641369546,2026-12-05 19:00:00+00:00,ABA - Adriatic League,KD Ilirija,KK Partizan Belgrade,moneyline,,5.2,1.1466,,,,2026-12-03 12:54:04.696155+00:00
+1641369546,2026-12-05 19:00:00+00:00,ABA - Adriatic League,KD Ilirija,KK Partizan Belgrade,spread,11.0,1.885,1.9346,,,,2026-12-03 12:54:04.696155+00:00
+1641369546,2026-12-05 19:00:00+00:00,ABA - Adriatic League,KD Ilirija,KK Partizan Belgrade,total,159.5,,,,1.9174,1.9009,2026-12-03 12:54:04.696155+00:00
+1641268434,2026-12-04 17:30:00+00:00,Estonia - I Liiga,Eesti Maaulikool/Evocon,Tere Kadrina Karud,moneyline,,2.32,1.5025,,,,2026-12-03 12:54:04.696155+00:00
+1641268434,2026-12-04 17:30:00+00:00,Estonia - I Liiga,Eesti Maaulikool/Evocon,Tere Kadrina Karud,spread,3.5,1.8621,1.8065,,,,2026-12-03 12:54:04.696155+00:00
+1641268434,2026-12-04 17:30:00+00:00,Estonia - I Liiga,Eesti Maaulikool/Evocon,Tere Kadrina Karud,total,171.0,,,,1.8772,1.7874,2026-12-03 12:54:04.696155+00:00
+1641268459,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Nassjo Basket,Hogsbo Basket,moneyline,,1.3717,2.85,,,,2026-12-03 12:54:04.696155+00:00
+1641268459,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Nassjo Basket,Hogsbo Basket,spread,-5.5,1.8547,1.885,,,,2026-12-03 12:54:04.696155+00:00
+1641268459,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Nassjo Basket,Hogsbo Basket,total,171.0,,,,1.8,1.9434,2026-12-03 12:54:04.696155+00:00
+1641277184,2026-12-04 19:15:00+00:00,Poland - Basket Liga,Legia Warszawa,Enea Astoria Bydgoszcz,moneyline,,1.2653,3.71,,,,2026-12-03 12:54:04.696155+00:00
+1641277184,2026-12-04 19:15:00+00:00,Poland - Basket Liga,Legia Warszawa,Enea Astoria Bydgoszcz,spread,-8.0,1.885,1.9009,,,,2026-12-03 12:54:04.696155+00:00
+1641277184,2026-12-04 19:15:00+00:00,Poland - Basket Liga,Legia Warszawa,Enea Astoria Bydgoszcz,total,168.5,,,,1.9009,1.8772,2026-12-03 12:54:04.696155+00:00
+1641254813,2026-12-04 17:30:00+00:00,Estonia - I Liiga,Rapla KK,Tartu Ulikool/Estiko,moneyline,,1.0342,6.64,,,,2026-12-03 12:54:04.696155+00:00
+1641254813,2026-12-04 17:30:00+00:00,Estonia - I Liiga,Rapla KK,Tartu Ulikool/Estiko,spread,-15.5,1.8696,1.8,,,,2026-12-03 12:54:04.696155+00:00
+1641254813,2026-12-04 17:30:00+00:00,Estonia - I Liiga,Rapla KK,Tartu Ulikool/Estiko,total,171.5,,,,1.8547,1.813,2026-12-03 12:54:04.696155+00:00
+1641197442,2026-12-04 06:30:00+00:00,Australia - NBL,New Zealand Breakers,Melbourne United,moneyline,,2.94,1.4219,,,,2026-12-03 12:54:04.696155+00:00
+1641197442,2026-12-04 06:30:00+00:00,Australia - NBL,New Zealand Breakers,Melbourne United,spread,5.5,1.8547,1.9346,,,,2026-12-03 12:54:04.696155+00:00
+1641197442,2026-12-04 06:30:00+00:00,Australia - NBL,New Zealand Breakers,Melbourne United,total,187.0,,,,1.9259,1.9091,2026-12-03 12:54:04.696155+00:00
+1641220344,2026-12-04 10:00:00+00:00,Georgia - Super League,Kavkasia BC,Burji Telavi,moneyline,,1.1372,4.13,,,,2026-12-03 12:54:04.696155+00:00
+1641220344,2026-12-04 10:00:00+00:00,Georgia - Super League,Kavkasia BC,Burji Telavi,spread,-9.5,1.8197,1.8475,,,,2026-12-03 12:54:04.696155+00:00
+1641220344,2026-12-04 10:00:00+00:00,Georgia - Super League,Kavkasia BC,Burji Telavi,total,169.5,,,,1.8403,1.8264,2026-12-03 12:54:04.696155+00:00
+1641284171,2026-12-04 19:30:00+00:00,British - SLB,Caledonia Gladiators,Manchester Basketball,moneyline,,2.43,1.5102,,,,2026-12-03 12:54:04.696155+00:00
+1641284171,2026-12-04 19:30:00+00:00,British - SLB,Caledonia Gladiators,Manchester Basketball,spread,4.0,1.8333,1.9091,,,,2026-12-03 12:54:04.696155+00:00
+1641284171,2026-12-04 19:30:00+00:00,British - SLB,Caledonia Gladiators,Manchester Basketball,total,175.5,,,,1.9259,1.813,2026-12-03 12:54:04.696155+00:00
+1641583786,2026-12-04 21:30:00+00:00,Portugal - Nacional 2.Division,ASSSCC,NDA Pombal,moneyline,,2.13,1.5495,,,,2026-12-03 12:54:04.696155+00:00
+1641583786,2026-12-04 21:30:00+00:00,Portugal - Nacional 2.Division,ASSSCC,NDA Pombal,spread,2.5,1.8621,1.7407,,,,2026-12-03 12:54:04.696155+00:00
+1641583786,2026-12-04 21:30:00+00:00,Portugal - Nacional 2.Division,ASSSCC,NDA Pombal,total,132.0,,,,1.7692,1.8333,2026-12-03 12:54:04.696155+00:00
+1641331811,2026-12-05 14:00:00+00:00,Greek Basket League,PAOK BC,Promitheas Patras,moneyline,,1.0233,13.57,,,,2026-12-03 12:54:04.696155+00:00
+1641331811,2026-12-05 14:00:00+00:00,Greek Basket League,PAOK BC,Promitheas Patras,spread,-22.5,1.9091,1.9091,,,,2026-12-03 12:54:04.696155+00:00
+1641331811,2026-12-05 14:00:00+00:00,Greek Basket League,PAOK BC,Promitheas Patras,total,163.5,,,,1.8696,1.9524,2026-12-03 12:54:04.696155+00:00
+1641268492,2026-12-04 19:15:00+00:00,Iceland - Division 1,Breidablik,Thor Thorlakshofn,moneyline,,3.26,1.2004,,,,2026-12-03 12:54:04.696155+00:00
+1641268492,2026-12-04 19:15:00+00:00,Iceland - Division 1,Breidablik,Thor Thorlakshofn,spread,7.5,1.8065,1.7937,,,,2026-12-03 12:54:04.696155+00:00
+1641268492,2026-12-04 19:15:00+00:00,Iceland - Division 1,Breidablik,Thor Thorlakshofn,total,190.5,,,,1.8,1.8,2026-12-03 12:54:04.696155+00:00
+1641144364,2026-12-03 17:30:00+00:00,Europe - Euroleague,Anadolu Efes SK,Valencia BC,moneyline,,2.08,1.7937,,,,2026-12-03 12:54:04.696155+00:00
+1641144364,2026-12-03 17:30:00+00:00,Europe - Euroleague,Anadolu Efes SK,Valencia BC,spread,1.5,1.9901,1.8696,,,,2026-12-03 12:54:04.696155+00:00
+1641144364,2026-12-03 17:30:00+00:00,Europe - Euroleague,Anadolu Efes SK,Valencia BC,total,179.5,,,,1.9346,1.9174,2026-12-03 12:54:04.696155+00:00
+1641284231,2026-12-05 00:30:00+00:00,Uruguay - Liga,CS Larranaga,CA Penarol,moneyline,,7.84,1.0404,,,,2026-12-03 12:54:04.696155+00:00
+1641284231,2026-12-05 00:30:00+00:00,Uruguay - Liga,CS Larranaga,CA Penarol,spread,15.5,1.9346,1.8065,,,,2026-12-03 12:54:04.696155+00:00
+1641284231,2026-12-05 00:30:00+00:00,Uruguay - Liga,CS Larranaga,CA Penarol,total,169.0,,,,1.9091,1.8333,2026-12-03 12:54:04.696155+00:00
+1641413574,2026-12-04 03:00:00+00:00,NCAA,Long Beach State,Utah Valley,moneyline,,3.24,1.369,,,,2026-12-03 12:54:04.696155+00:00
+1641413574,2026-12-04 03:00:00+00:00,NCAA,Long Beach State,Utah Valley,spread,6.0,1.9901,1.8621,,,,2026-12-03 12:54:04.696155+00:00
+1641413574,2026-12-04 03:00:00+00:00,NCAA,Long Beach State,Utah Valley,total,145.0,,,,1.9346,1.8772,2026-12-03 12:54:04.696155+00:00
+1641169605,2026-12-03 16:00:00+00:00,Lithuania - National Basketball League,Suduva-Mantinga,Neptunas-Akvaservis Klaipeda,moneyline,,1.1267,4.83,,,,2026-12-03 12:54:04.696155+00:00
+1641169605,2026-12-03 16:00:00+00:00,Lithuania - National Basketball League,Suduva-Mantinga,Neptunas-Akvaservis Klaipeda,spread,-11.0,1.8696,1.8696,,,,2026-12-03 12:54:04.696155+00:00
+1641169605,2026-12-03 16:00:00+00:00,Lithuania - National Basketball League,Suduva-Mantinga,Neptunas-Akvaservis Klaipeda,total,160.5,,,,1.8696,1.8696,2026-12-03 12:54:04.696155+00:00
+1641413617,2026-12-03 18:30:00+00:00,Lebanon - Lebanese Basketball League,Atlas,Hoops,moneyline,,1.8547,1.813,,,,2026-12-03 12:54:04.696155+00:00
+1641413617,2026-12-03 18:30:00+00:00,Lebanon - Lebanese Basketball League,Atlas,Hoops,spread,1.0,1.813,1.8547,,,,2026-12-03 12:54:04.696155+00:00
+1641413617,2026-12-03 18:30:00+00:00,Lebanon - Lebanese Basketball League,Atlas,Hoops,total,167.5,,,,1.7634,1.9091,2026-12-03 12:54:04.696155+00:00
+1641454395,2026-12-04 19:00:00+00:00,Serbia - Nasa Liga,SPD Radnicki Kragujevac,Kk Cacak 94,moneyline,,1.4975,2.33,,,,2026-12-03 12:54:04.696155+00:00
+1641454395,2026-12-04 19:00:00+00:00,Serbia - Nasa Liga,SPD Radnicki Kragujevac,Kk Cacak 94,spread,-3.5,1.7634,1.9091,,,,2026-12-03 12:54:04.696155+00:00
+1641454395,2026-12-04 19:00:00+00:00,Serbia - Nasa Liga,SPD Radnicki Kragujevac,Kk Cacak 94,total,177.0,,,,1.8403,1.8264,2026-12-03 12:54:04.696155+00:00
+1641211133,2026-12-04 09:15:00+00:00,Philippines - PBA Governors Cup,Barangay Ginebra,Tropang Giga,moneyline,,2.26,1.4785,,,,2026-12-03 12:54:04.696155+00:00
+1641211133,2026-12-04 09:15:00+00:00,Philippines - PBA Governors Cup,Barangay Ginebra,Tropang Giga,spread,3.0,1.9009,1.7092,,,,2026-12-03 12:54:04.696155+00:00
+1641211133,2026-12-04 09:15:00+00:00,Philippines - PBA Governors Cup,Barangay Ginebra,Tropang Giga,total,192.5,,,,1.7752,1.8264,2026-12-03 12:54:04.696155+00:00
+1641228513,2026-12-04 15:00:00+00:00,Albania - Superleague,Elbasani,Flamurtari,moneyline,,2.24,1.4902,,,,2026-12-03 12:54:04.696155+00:00
+1641228513,2026-12-04 15:00:00+00:00,Albania - Superleague,Elbasani,Flamurtari,spread,3.5,1.8475,1.7576,,,,2026-12-03 12:54:04.696155+00:00
+1641228513,2026-12-04 15:00:00+00:00,Albania - Superleague,Elbasani,Flamurtari,total,179.0,,,,1.7874,1.813,2026-12-03 12:54:04.696155+00:00
+1641410206,2026-12-04 01:00:00+00:00,NCAA,North Dakota State,UC Davis,moneyline,,1.5376,2.58,,,,2026-12-03 12:54:04.696155+00:00
+1641410206,2026-12-04 01:00:00+00:00,NCAA,North Dakota State,UC Davis,spread,-4.0,1.885,1.9709,,,,2026-12-03 12:54:04.696155+00:00
+1641410206,2026-12-04 01:00:00+00:00,NCAA,North Dakota State,UC Davis,total,141.5,,,,1.9091,1.9091,2026-12-03 12:54:04.696155+00:00
+1641120666,2026-12-03 20:00:00+00:00,Europe - Euroleague,Baskonia Vitoria Gasteiz,Maccabi Tel-Aviv,moneyline,,1.9434,1.9091,,,,2026-12-03 12:54:04.696155+00:00
+1641120666,2026-12-03 20:00:00+00:00,Europe - Euroleague,Baskonia Vitoria Gasteiz,Maccabi Tel-Aviv,spread,1.0,1.9009,1.9524,,,,2026-12-03 12:54:04.696155+00:00
+1641120666,2026-12-03 20:00:00+00:00,Europe - Euroleague,Baskonia Vitoria Gasteiz,Maccabi Tel-Aviv,total,175.5,,,,2.0,1.8547,2026-12-03 12:54:04.696155+00:00
+1641298588,2026-12-05 09:00:00+00:00,Chinese Taipei - TPBL,Hsinchu Jko Lioneers,Taipei Taishin Mars,moneyline,,1.6667,2.23,,,,2026-12-03 12:54:04.696155+00:00
+1641298588,2026-12-05 09:00:00+00:00,Chinese Taipei - TPBL,Hsinchu Jko Lioneers,Taipei Taishin Mars,spread,-2.5,1.885,1.8475,,,,2026-12-03 12:54:04.696155+00:00
+1641298588,2026-12-05 09:00:00+00:00,Chinese Taipei - TPBL,Hsinchu Jko Lioneers,Taipei Taishin Mars,total,191.5,,,,1.8475,1.885,2026-12-03 12:54:04.696155+00:00
+1641410233,2026-12-05 12:00:00+00:00,China - NBL,Hong Kong Golden Bulls,Hubei Culture and Tourism,moneyline,,1.0117,6.72,,,,2026-12-03 12:54:04.696155+00:00
+1641410233,2026-12-05 12:00:00+00:00,China - NBL,Hong Kong Golden Bulls,Hubei Culture and Tourism,spread,-19.5,1.8696,1.7353,,,,2026-12-03 12:54:04.696155+00:00
+1641410233,2026-12-05 12:00:00+00:00,China - NBL,Hong Kong Golden Bulls,Hubei Culture and Tourism,total,186.0,,,,1.8772,1.7299,2026-12-03 12:54:04.696155+00:00
+1641254850,2026-12-04 18:20:00+00:00,Estonia - I Liiga,Keila Basket II,Tamsalu Los Toros/Taltech,moneyline,,2.89,1.3135,,,,2026-12-03 12:54:04.696155+00:00
+1641254850,2026-12-04 18:20:00+00:00,Estonia - I Liiga,Keila Basket II,Tamsalu Los Toros/Taltech,spread,5.5,1.8475,1.8197,,,,2026-12-03 12:54:04.696155+00:00
+1641254850,2026-12-04 18:20:00+00:00,Estonia - I Liiga,Keila Basket II,Tamsalu Los Toros/Taltech,total,171.5,,,,1.7519,1.9174,2026-12-03 12:54:04.696155+00:00
+1641189785,2026-12-03 17:30:00+00:00,Denmark - Basketligaen,Bears Academy,Svendborg Rabbits,moneyline,,10.11,1.0196,,,,2026-12-03 12:54:04.696155+00:00
+1641189785,2026-12-03 17:30:00+00:00,Denmark - Basketligaen,Bears Academy,Svendborg Rabbits,spread,20.0,1.9091,1.8333,,,,2026-12-03 12:54:04.696155+00:00
+1641189785,2026-12-03 17:30:00+00:00,Denmark - Basketligaen,Bears Academy,Svendborg Rabbits,total,171.0,,,,1.885,1.8547,2026-12-03 12:54:04.696155+00:00
+1641284193,2026-12-05 01:00:00+00:00,Argentina - Liga Nacional,Ciclista Olimpico de La Banda,CA San Lorenzo de Almagro,moneyline,,1.2427,3.9,,,,2026-12-03 12:54:04.696155+00:00
+1641284193,2026-12-05 01:00:00+00:00,Argentina - Liga Nacional,Ciclista Olimpico de La Banda,CA San Lorenzo de Almagro,spread,-8.0,1.8929,1.9259,,,,2026-12-03 12:54:04.696155+00:00
+1641284193,2026-12-05 01:00:00+00:00,Argentina - Liga Nacional,Ciclista Olimpico de La Banda,CA San Lorenzo de Almagro,total,161.5,,,,1.8621,1.9615,2026-12-03 12:54:04.696155+00:00
+1641244396,2026-12-04 17:00:00+00:00,Hungary - Nemzeti Bajnoksag I.A,KTE-Duna Aszfalt,NKA Universitas Pecs,moneyline,,1.5525,2.22,,,,2026-12-03 12:54:04.696155+00:00
+1641244396,2026-12-04 17:00:00+00:00,Hungary - Nemzeti Bajnoksag I.A,KTE-Duna Aszfalt,NKA Universitas Pecs,spread,-3.5,1.8547,1.813,,,,2026-12-03 12:54:04.696155+00:00
+1641244396,2026-12-04 17:00:00+00:00,Hungary - Nemzeti Bajnoksag I.A,KTE-Duna Aszfalt,NKA Universitas Pecs,total,166.0,,,,1.8547,1.813,2026-12-03 12:54:04.696155+00:00
+1641136053,2026-12-03 17:45:00+00:00,Europe - Euroleague,Fenerbahce,Crvena Zvezda,moneyline,,1.3367,3.44,,,,2026-12-03 12:54:04.696155+00:00
+1641136053,2026-12-03 17:45:00+00:00,Europe - Euroleague,Fenerbahce,Crvena Zvezda,spread,-7.5,2.04,1.8264,,,,2026-12-03 12:54:04.696155+00:00
+1641136053,2026-12-03 17:45:00+00:00,Europe - Euroleague,Fenerbahce,Crvena Zvezda,total,162.5,,,,2.02,1.8403,2026-12-03 12:54:04.696155+00:00
+1641561973,2026-12-03 22:30:00+00:00,Brazil - Novo Basquete Brasil,Minas Tenis Clube MG,Cruzeiro,moneyline,,1.0613,6.64,,,,2026-12-03 12:54:04.696155+00:00
+1641561973,2026-12-03 22:30:00+00:00,Brazil - Novo Basquete Brasil,Minas Tenis Clube MG,Cruzeiro,spread,-13.5,1.8333,1.9091,,,,2026-12-03 12:54:04.696155+00:00
+1641561973,2026-12-03 22:30:00+00:00,Brazil - Novo Basquete Brasil,Minas Tenis Clube MG,Cruzeiro,total,160.0,,,,1.9174,1.8264,2026-12-03 12:54:04.696155+00:00
+1641385443,2026-12-06 04:00:00+00:00,Australia - WNBL,Geelong United,Tasmania Jewels,moneyline,,1.8929,1.8403,,,,2026-12-03 12:54:04.696155+00:00
+1641385443,2026-12-06 04:00:00+00:00,Australia - WNBL,Geelong United,Tasmania Jewels,spread,-1.0,1.9434,1.8065,,,,2026-12-03 12:54:04.696155+00:00
+1641385443,2026-12-06 04:00:00+00:00,Australia - WNBL,Geelong United,Tasmania Jewels,total,163.0,,,,1.8333,1.9009,2026-12-03 12:54:04.696155+00:00
+1641268458,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Sloga Uppsala,Jamtland Basket,moneyline,,8.37,1.0339,,,,2026-12-03 12:54:04.696155+00:00
+1641268458,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Sloga Uppsala,Jamtland Basket,spread,16.5,1.9434,1.8,,,,2026-12-03 12:54:04.696155+00:00
+1641268458,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Sloga Uppsala,Jamtland Basket,total,175.5,,,,1.9174,1.8264,2026-12-03 12:54:04.696155+00:00
+1641189774,2026-12-03 17:00:00+00:00,Europe - ENBL,AEL Limassol BC,HKK Zrinjski Mostar,moneyline,,1.1497,4.46,,,,2026-12-03 12:54:04.696155+00:00
+1641189774,2026-12-03 17:00:00+00:00,Europe - ENBL,AEL Limassol BC,HKK Zrinjski Mostar,spread,-9.5,1.9174,1.8264,,,,2026-12-03 12:54:04.696155+00:00
+1641189774,2026-12-03 17:00:00+00:00,Europe - ENBL,AEL Limassol BC,HKK Zrinjski Mostar,total,153.5,,,,1.8065,1.9434,2026-12-03 12:54:04.696155+00:00
+1641219155,2026-12-04 10:05:00+00:00,Japan - B.League Next,Shonan United BC,Veertien Mie,moneyline,,1.0253,7.21,,,,2026-12-03 12:54:04.696155+00:00
+1641219155,2026-12-04 10:05:00+00:00,Japan - B.League Next,Shonan United BC,Veertien Mie,spread,-17.0,1.8547,1.813,,,,2026-12-03 12:54:04.696155+00:00
+1641219155,2026-12-04 10:05:00+00:00,Japan - B.League Next,Shonan United BC,Veertien Mie,total,156.5,,,,1.9009,1.7692,2026-12-03 12:54:04.696155+00:00
+1641277185,2026-12-04 19:15:00+00:00,Iceland - Division 1,Fjolnir,Snaefell,moneyline,,2.86,1.2778,,,,2026-12-03 12:54:04.696155+00:00
+1641277185,2026-12-04 19:15:00+00:00,Iceland - Division 1,Fjolnir,Snaefell,spread,6.5,1.8333,1.7692,,,,2026-12-03 12:54:04.696155+00:00
+1641277185,2026-12-04 19:15:00+00:00,Iceland - Division 1,Fjolnir,Snaefell,total,182.5,,,,1.7752,1.8197,2026-12-03 12:54:04.696155+00:00
+1641254868,2026-12-04 19:30:00+00:00,France - Championnat Pro B,SCABB,Aix Maurienne Savoie,moneyline,,1.4032,2.92,,,,2026-12-03 12:54:04.696155+00:00
+1641254868,2026-12-04 19:30:00+00:00,France - Championnat Pro B,SCABB,Aix Maurienne Savoie,spread,-5.0,1.9091,1.9091,,,,2026-12-03 12:54:04.696155+00:00
+1641254868,2026-12-04 19:30:00+00:00,France - Championnat Pro B,SCABB,Aix Maurienne Savoie,total,166.5,,,,1.9615,1.8621,2026-12-03 12:54:04.696155+00:00
+1641277240,2026-12-05 01:00:00+00:00,Mexico - Liga ABE,TEC MTY Monterrey,UANL,moneyline,,1.0452,5.22,,,,2026-12-03 12:54:04.696155+00:00
+1641277240,2026-12-05 01:00:00+00:00,Mexico - Liga ABE,TEC MTY Monterrey,UANL,spread,-12.5,1.7299,1.8772,,,,2026-12-03 12:54:04.696155+00:00
+1641277240,2026-12-05 01:00:00+00:00,Mexico - Liga ABE,TEC MTY Monterrey,UANL,total,145.0,,,,1.7752,1.8264,2026-12-03 12:54:04.696155+00:00
+1641219151,2026-12-04 10:00:00+00:00,Australia - WNBL,Perth Lynx,Sydney Uni Flames,moneyline,,1.4292,2.64,,,,2026-12-03 12:54:04.696155+00:00
+1641219151,2026-12-04 10:00:00+00:00,Australia - WNBL,Perth Lynx,Sydney Uni Flames,spread,-5.5,1.8403,1.9009,,,,2026-12-03 12:54:04.696155+00:00
+1641219151,2026-12-04 10:00:00+00:00,Australia - WNBL,Perth Lynx,Sydney Uni Flames,total,171.5,,,,1.8696,1.8696,2026-12-03 12:54:04.696155+00:00
+1641196359,2026-12-04 03:00:00+00:00,NBA,Portland Trail Blazers,Utah Jazz,moneyline,,1.2392,4.34,,,,2026-12-03 12:54:04.696155+00:00
+1641196359,2026-12-04 03:00:00+00:00,NBA,Portland Trail Blazers,Utah Jazz,spread,-10.5,1.9524,1.9346,,,,2026-12-03 12:54:04.696155+00:00
+1641196359,2026-12-04 03:00:00+00:00,NBA,Portland Trail Blazers,Utah Jazz,total,225.5,,,,2.01,1.8696,2026-12-03 12:54:04.696155+00:00
+1641196284,2026-12-03 17:00:00+00:00,Bulgaria - NBL,Academic Plovdiv,BC Lokomotiv Plovdiv,moneyline,,3.92,1.1953,,,,2026-12-03 12:54:04.696155+00:00
+1641196284,2026-12-03 17:00:00+00:00,Bulgaria - NBL,Academic Plovdiv,BC Lokomotiv Plovdiv,spread,9.0,1.8403,1.9009,,,,2026-12-03 12:54:04.696155+00:00
+1641196284,2026-12-03 17:00:00+00:00,Bulgaria - NBL,Academic Plovdiv,BC Lokomotiv Plovdiv,total,168.0,,,,1.8772,1.8621,2026-12-03 12:54:04.696155+00:00
+1640973228,2026-12-03 18:45:00+00:00,Europe - Euroleague,Hapoel Tel-Aviv,Olimpia Milano,moneyline,,1.4587,2.83,,,,2026-12-03 12:54:04.696155+00:00
+1640973228,2026-12-03 18:45:00+00:00,Europe - Euroleague,Hapoel Tel-Aviv,Olimpia Milano,spread,-4.5,1.885,1.9615,,,,2026-12-03 12:54:04.696155+00:00
+1640973228,2026-12-03 18:45:00+00:00,Europe - Euroleague,Hapoel Tel-Aviv,Olimpia Milano,total,172.0,,,,1.9434,1.9091,2026-12-03 12:54:04.696155+00:00
+1641268489,2026-12-04 19:00:00+00:00,France - Nationale 1,Boulogne Sur Mer,Pays Salonais Basket 13,moneyline,,1.0868,4.92,,,,2026-12-03 12:54:04.696155+00:00
+1641268489,2026-12-04 19:00:00+00:00,France - Nationale 1,Boulogne Sur Mer,Pays Salonais Basket 13,spread,-10.5,1.813,1.8547,,,,2026-12-03 12:54:04.696155+00:00
+1641268489,2026-12-04 19:00:00+00:00,France - Nationale 1,Boulogne Sur Mer,Pays Salonais Basket 13,total,155.5,,,,1.8197,1.8403,2026-12-03 12:54:04.696155+00:00
+1641298532,2026-12-05 05:05:00+00:00,Japan - B.League One,Tryhoop Okayama,Tachikawa Dice,moneyline,,1.2481,3.21,,,,2026-12-03 12:54:04.696155+00:00
+1641298532,2026-12-05 05:05:00+00:00,Japan - B.League One,Tryhoop Okayama,Tachikawa Dice,spread,-7.0,1.8547,1.813,,,,2026-12-03 12:54:04.696155+00:00
+1641298532,2026-12-05 05:05:00+00:00,Japan - B.League One,Tryhoop Okayama,Tachikawa Dice,total,159.5,,,,1.885,1.7874,2026-12-03 12:54:04.696155+00:00
+1641211159,2026-12-04 11:30:00+00:00,Philippines - PBA Governors Cup,Converge FiberXers,NLEX Road Warriors,moneyline,,1.5952,2.05,,,,2026-12-03 12:54:04.696155+00:00
+1641211159,2026-12-04 11:30:00+00:00,Philippines - PBA Governors Cup,Converge FiberXers,NLEX Road Warriors,spread,-2.5,1.8264,1.7752,,,,2026-12-03 12:54:04.696155+00:00
+1641211159,2026-12-04 11:30:00+00:00,Philippines - PBA Governors Cup,Converge FiberXers,NLEX Road Warriors,total,226.5,,,,1.7692,1.8333,2026-12-03 12:54:04.696155+00:00
+1641300556,2026-12-05 09:30:00+00:00,Europe - VTB United League,Dynamo Vladivostok,Samara,moneyline,,1.0268,7.1,,,,2026-12-03 12:54:04.696155+00:00
+1641300556,2026-12-05 09:30:00+00:00,Europe - VTB United League,Dynamo Vladivostok,Samara,spread,-16.5,1.8264,1.8403,,,,2026-12-03 12:54:04.696155+00:00
+1641300556,2026-12-05 09:30:00+00:00,Europe - VTB United League,Dynamo Vladivostok,Samara,total,178.0,,,,1.8333,1.8333,2026-12-03 12:54:04.696155+00:00
+1641207319,2026-12-03 23:30:00+00:00,Chile - LNB,CD Valdivia,CEB Puerto Montt,moneyline,,1.031,5.68,,,,2026-12-03 12:54:04.696155+00:00
+1641207319,2026-12-03 23:30:00+00:00,Chile - LNB,CD Valdivia,CEB Puerto Montt,spread,-15.0,1.8621,1.7407,,,,2026-12-03 12:54:04.696155+00:00
+1641207319,2026-12-03 23:30:00+00:00,Chile - LNB,CD Valdivia,CEB Puerto Montt,total,157.0,,,,1.8264,1.7692,2026-12-03 12:54:04.696155+00:00
+1641197378,2026-12-03 22:15:00+00:00,Uruguay - Liga,Club Bigua de Villa Biarritz,Club Atletico Atenas,moneyline,,1.0346,8.31,,,,2026-12-03 12:54:04.696155+00:00
+1641197378,2026-12-03 22:15:00+00:00,Uruguay - Liga,Club Bigua de Villa Biarritz,Club Atletico Atenas,spread,-17.0,1.8929,1.8475,,,,2026-12-03 12:54:04.696155+00:00
+1641197378,2026-12-03 22:15:00+00:00,Uruguay - Liga,Club Bigua de Villa Biarritz,Club Atletico Atenas,total,171.0,,,,1.8403,1.8929,2026-12-03 12:54:04.696155+00:00
+1641518342,2026-12-04 15:00:00+00:00,Greece - Elite League,Psychikou,Glafkos Esperos,moneyline,,1.1764,3.73,,,,2026-12-03 12:54:04.696155+00:00
+1641518342,2026-12-04 15:00:00+00:00,Greece - Elite League,Psychikou,Glafkos Esperos,spread,-8.5,1.8772,1.7874,,,,2026-12-03 12:54:04.696155+00:00
+1641518342,2026-12-04 15:00:00+00:00,Greece - Elite League,Psychikou,Glafkos Esperos,total,149.0,,,,1.8621,1.8065,2026-12-03 12:54:04.696155+00:00
+1641284179,2026-12-04 19:30:00+00:00,France - Nationale 1,Chartres,Les Sables d'Olonne,moneyline,,2.67,1.3717,,,,2026-12-03 12:54:04.696155+00:00
+1641284179,2026-12-04 19:30:00+00:00,France - Nationale 1,Chartres,Les Sables d'Olonne,spread,5.0,1.8264,1.8403,,,,2026-12-03 12:54:04.696155+00:00
+1641284179,2026-12-04 19:30:00+00:00,France - Nationale 1,Chartres,Les Sables d'Olonne,total,163.0,,,,1.9009,1.7692,2026-12-03 12:54:04.696155+00:00
+1641413576,2026-12-04 03:00:00+00:00,NCAA,Portland State,Eastern Washington,moneyline,,1.4065,3.05,,,,2026-12-03 12:54:04.696155+00:00
+1641413576,2026-12-04 03:00:00+00:00,NCAA,Portland State,Eastern Washington,spread,-6.0,1.9709,1.885,,,,2026-12-03 12:54:04.696155+00:00
+1641413576,2026-12-04 03:00:00+00:00,NCAA,Portland State,Eastern Washington,total,154.5,,,,1.9091,1.9091,2026-12-03 12:54:04.696155+00:00
+1641277239,2026-12-05 01:00:00+00:00,Mexico - Liga ABE,CEU Monterrey,Americana Del Noreste,moneyline,,1.0333,5.6,,,,2026-12-03 12:54:04.696155+00:00
+1641277239,2026-12-05 01:00:00+00:00,Mexico - Liga ABE,CEU Monterrey,Americana Del Noreste,spread,-14.5,1.8475,1.7576,,,,2026-12-03 12:54:04.696155+00:00
+1641277239,2026-12-05 01:00:00+00:00,Mexico - Liga ABE,CEU Monterrey,Americana Del Noreste,total,151.5,,,,1.7937,1.8065,2026-12-03 12:54:04.696155+00:00
+1641189756,2026-12-03 16:05:00+00:00,Lithuania - National Basketball League,Vytis-VDU Sakiai,Mazeikiai M Basket,moneyline,,1.3559,2.91,,,,2026-12-03 12:54:04.696155+00:00
+1641189756,2026-12-03 16:05:00+00:00,Lithuania - National Basketball League,Vytis-VDU Sakiai,Mazeikiai M Basket,spread,-5.5,1.8197,1.9259,,,,2026-12-03 12:54:04.696155+00:00
+1641189756,2026-12-03 16:05:00+00:00,Lithuania - National Basketball League,Vytis-VDU Sakiai,Mazeikiai M Basket,total,180.0,,,,1.8475,1.8929,2026-12-03 12:54:04.696155+00:00
+1641228510,2026-12-04 17:00:00+00:00,Poland - Basket Liga,Gornik Walbrzych,Twarde Pierniki Torun,moneyline,,1.6452,2.22,,,,2026-12-03 12:54:04.696155+00:00
+1641228510,2026-12-04 17:00:00+00:00,Poland - Basket Liga,Gornik Walbrzych,Twarde Pierniki Torun,spread,-3.0,1.8929,1.8929,,,,2026-12-03 12:54:04.696155+00:00
+1641228510,2026-12-04 17:00:00+00:00,Poland - Basket Liga,Gornik Walbrzych,Twarde Pierniki Torun,total,172.5,,,,1.885,1.9009,2026-12-03 12:54:04.696155+00:00
+1641298539,2026-12-05 06:05:00+00:00,Japan - B.League One,Aomori Wats,Rizing Fukuoka,moneyline,,2.6,1.3953,,,,2026-12-03 12:54:04.696155+00:00
+1641298539,2026-12-05 06:05:00+00:00,Japan - B.League One,Aomori Wats,Rizing Fukuoka,spread,4.5,1.8929,1.7752,,,,2026-12-03 12:54:04.696155+00:00
+1641298539,2026-12-05 06:05:00+00:00,Japan - B.League One,Aomori Wats,Rizing Fukuoka,total,169.0,,,,1.8333,1.8333,2026-12-03 12:54:04.696155+00:00
+1641413575,2026-12-04 03:00:00+00:00,NCAA,CS Fullerton,Sacramento State,moneyline,,1.3534,3.34,,,,2026-12-03 12:54:04.696155+00:00
+1641413575,2026-12-04 03:00:00+00:00,NCAA,CS Fullerton,Sacramento State,spread,-6.5,1.9009,1.9524,,,,2026-12-03 12:54:04.696155+00:00
+1641413575,2026-12-04 03:00:00+00:00,NCAA,CS Fullerton,Sacramento State,total,165.5,,,,1.8547,1.9615,2026-12-03 12:54:04.696155+00:00
+1641228498,2026-12-04 16:30:00+00:00,Finland - Korisliiga,Salon Vilpas Vikings,Tampereen Pyrinto,moneyline,,1.1111,6.08,,,,2026-12-03 12:54:04.696155+00:00
+1641228498,2026-12-04 16:30:00+00:00,Finland - Korisliiga,Salon Vilpas Vikings,Tampereen Pyrinto,spread,-11.5,1.9009,1.9174,,,,2026-12-03 12:54:04.696155+00:00
+1641228498,2026-12-04 16:30:00+00:00,Finland - Korisliiga,Salon Vilpas Vikings,Tampereen Pyrinto,total,166.0,,,,1.8547,1.9615,2026-12-03 12:54:04.696155+00:00
+1641254818,2026-12-04 17:30:00+00:00,Hungary - Nemzeti Bajnoksag I.A,Debreceni EAC,OSE Lions,moneyline,,1.271,3.09,,,,2026-12-03 12:54:04.696155+00:00
+1641254818,2026-12-04 17:30:00+00:00,Hungary - Nemzeti Bajnoksag I.A,Debreceni EAC,OSE Lions,spread,-6.5,1.9009,1.7752,,,,2026-12-03 12:54:04.696155+00:00
+1641254818,2026-12-04 17:30:00+00:00,Hungary - Nemzeti Bajnoksag I.A,Debreceni EAC,OSE Lions,total,175.0,,,,1.8621,1.8065,2026-12-03 12:54:04.696155+00:00
+1641189783,2026-12-03 17:30:00+00:00,Germany - Bundesliga,Skyliners Frankfurt,Baskets Wurzburg,moneyline,,1.7194,2.16,,,,2026-12-03 12:54:04.696155+00:00
+1641189783,2026-12-03 17:30:00+00:00,Germany - Bundesliga,Skyliners Frankfurt,Baskets Wurzburg,spread,-3.0,1.9615,1.8772,,,,2026-12-03 12:54:04.696155+00:00
+1641189783,2026-12-03 17:30:00+00:00,Germany - Bundesliga,Skyliners Frankfurt,Baskets Wurzburg,total,166.0,,,,1.8547,1.9804,2026-12-03 12:54:04.696155+00:00
+1641219226,2026-12-04 14:30:00+00:00,Europe - VTB United League,Uralmash,CSKA Moscow,moneyline,,3.66,1.1842,,,,2026-12-03 12:54:04.696155+00:00
+1641219226,2026-12-04 14:30:00+00:00,Europe - VTB United League,Uralmash,CSKA Moscow,spread,7.5,1.8772,1.7874,,,,2026-12-03 12:54:04.696155+00:00
+1641219226,2026-12-04 14:30:00+00:00,Europe - VTB United League,Uralmash,CSKA Moscow,total,168.0,,,,1.8772,1.7874,2026-12-03 12:54:04.696155+00:00
+1641408550,2026-12-04 02:00:00+00:00,NCAA,Utah Tech,Weber State,moneyline,,1.4425,2.89,,,,2026-12-03 12:54:04.696155+00:00
+1641408550,2026-12-04 02:00:00+00:00,NCAA,Utah Tech,Weber State,spread,-5.0,1.8621,1.9901,,,,2026-12-03 12:54:04.696155+00:00
+1641408550,2026-12-04 02:00:00+00:00,NCAA,Utah Tech,Weber State,total,159.0,,,,1.9009,1.9174,2026-12-03 12:54:04.696155+00:00
+1641277170,2026-12-04 19:00:00+00:00,Czech Republic - 1. Liga,BK Pardubice II,BK Napos Vysoka Nad Labem,moneyline,,1.5435,2.14,,,,2026-12-03 12:54:04.696155+00:00
+1641277170,2026-12-04 19:00:00+00:00,Czech Republic - 1. Liga,BK Pardubice II,BK Napos Vysoka Nad Labem,spread,-3.5,1.8696,1.7353,,,,2026-12-03 12:54:04.696155+00:00
+1641277170,2026-12-04 19:00:00+00:00,Czech Republic - 1. Liga,BK Pardubice II,BK Napos Vysoka Nad Labem,total,151.5,,,,1.8065,1.7937,2026-12-03 12:54:04.696155+00:00
+1641502200,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Nantes Atlantique,Le Havre,moneyline,,1.2959,3.48,,,,2026-12-03 12:54:04.696155+00:00
+1641502200,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Nantes Atlantique,Le Havre,spread,-7.5,1.9804,1.8475,,,,2026-12-03 12:54:04.696155+00:00
+1641502200,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Nantes Atlantique,Le Havre,total,172.5,,,,1.9174,1.9009,2026-12-03 12:54:04.696155+00:00
+1641392644,2026-12-06 12:00:00+00:00,Greek Basket League,AO Mykonos,Panathinaikos BC,moneyline,,9.17,1.0517,,,,2026-12-03 12:54:04.696155+00:00
+1641392644,2026-12-06 12:00:00+00:00,Greek Basket League,AO Mykonos,Panathinaikos BC,spread,16.0,1.9524,1.8696,,,,2026-12-03 12:54:04.696155+00:00
+1641392644,2026-12-06 12:00:00+00:00,Greek Basket League,AO Mykonos,Panathinaikos BC,total,162.0,,,,1.9174,1.9009,2026-12-03 12:54:04.696155+00:00
+1641497596,2026-12-05 19:30:00+00:00,Italy - Serie A2,Urania Milano,Basket Torino,moneyline,,1.9259,1.8929,,,,2026-12-03 12:54:04.696155+00:00
+1641497596,2026-12-05 19:30:00+00:00,Italy - Serie A2,Urania Milano,Basket Torino,spread,1.0,1.885,1.9346,,,,2026-12-03 12:54:04.696155+00:00
+1641497596,2026-12-05 19:30:00+00:00,Italy - Serie A2,Urania Milano,Basket Torino,total,146.5,,,,1.9259,1.8929,2026-12-03 12:54:04.696155+00:00
+1641244425,2026-12-04 16:30:00+00:00,Finland - Division 1,Kobrat Lapua,Oulun Basketball,moneyline,,2.56,1.4082,,,,2026-12-03 12:54:04.696155+00:00
+1641244425,2026-12-04 16:30:00+00:00,Finland - Division 1,Kobrat Lapua,Oulun Basketball,spread,4.0,1.8696,1.8,,,,2026-12-03 12:54:04.696155+00:00
+1641244425,2026-12-04 16:30:00+00:00,Finland - Division 1,Kobrat Lapua,Oulun Basketball,total,167.5,,,,1.8475,1.8197,2026-12-03 12:54:04.696155+00:00
+1641254846,2026-12-04 18:30:00+00:00,Czech Republic - 1. Liga,Basketbal Olomouc,BK Opava B,moneyline,,2.83,1.2849,,,,2026-12-03 12:54:04.696155+00:00
+1641254846,2026-12-04 18:30:00+00:00,Czech Republic - 1. Liga,Basketbal Olomouc,BK Opava B,spread,5.5,1.7874,1.813,,,,2026-12-03 12:54:04.696155+00:00
+1641254846,2026-12-04 18:30:00+00:00,Czech Republic - 1. Liga,Basketbal Olomouc,BK Opava B,total,149.0,,,,1.8065,1.7937,2026-12-03 12:54:04.696155+00:00
+1641583671,2026-12-04 21:45:00+00:00,Portugal - Nacional 2.Division,CD Campinho,Naval Remo,moneyline,,2.04,1.6024,,,,2026-12-03 12:54:04.696155+00:00
+1641583671,2026-12-04 21:45:00+00:00,Portugal - Nacional 2.Division,CD Campinho,Naval Remo,spread,2.5,1.8,1.8,,,,2026-12-03 12:54:04.696155+00:00
+1641583671,2026-12-04 21:45:00+00:00,Portugal - Nacional 2.Division,CD Campinho,Naval Remo,total,134.0,,,,1.8264,1.7752,2026-12-03 12:54:04.696155+00:00
+1641268496,2026-12-04 19:30:00+00:00,Europe - BNXT League,Brussels Basketball,Donar Groningen,moneyline,,1.1669,3.81,,,,2026-12-03 12:54:04.696155+00:00
+1641268496,2026-12-04 19:30:00+00:00,Europe - BNXT League,Brussels Basketball,Donar Groningen,spread,-7.5,1.885,1.7812,,,,2026-12-03 12:54:04.696155+00:00
+1641268496,2026-12-04 19:30:00+00:00,Europe - BNXT League,Brussels Basketball,Donar Groningen,total,162.5,,,,1.9091,1.7576,2026-12-03 12:54:04.696155+00:00
+1641136052,2026-12-03 20:00:00+00:00,Europe - Euroleague,Virtus Bologna,KK Partizan Belgrade,moneyline,,1.7519,2.14,,,,2026-12-03 12:54:04.696155+00:00
+1641136052,2026-12-03 20:00:00+00:00,Europe - Euroleague,Virtus Bologna,KK Partizan Belgrade,spread,-2.0,1.9091,1.9434,,,,2026-12-03 12:54:04.696155+00:00
+1641136052,2026-12-03 20:00:00+00:00,Europe - Euroleague,Virtus Bologna,KK Partizan Belgrade,total,167.0,,,,1.9434,1.9091,2026-12-03 12:54:04.696155+00:00
+1641504507,2026-12-05 19:00:00+00:00,Italy - Serie A2,Del.Fes Avellino,Fortitudo Bologna,moneyline,,1.3745,3.04,,,,2026-12-03 12:54:04.696155+00:00
+1641504507,2026-12-05 19:00:00+00:00,Italy - Serie A2,Del.Fes Avellino,Fortitudo Bologna,spread,-5.5,1.9259,1.8929,,,,2026-12-03 12:54:04.696155+00:00
+1641504507,2026-12-05 19:00:00+00:00,Italy - Serie A2,Del.Fes Avellino,Fortitudo Bologna,total,155.0,,,,1.9009,1.9174,2026-12-03 12:54:04.696155+00:00
+1641409828,2026-12-04 03:00:00+00:00,NCAA,Cal Irvine,Cal Riverside,moneyline,,1.1658,5.53,,,,2026-12-03 12:54:04.696155+00:00
+1641409828,2026-12-04 03:00:00+00:00,NCAA,Cal Irvine,Cal Riverside,spread,-10.0,1.885,1.9615,,,,2026-12-03 12:54:04.696155+00:00
+1641409828,2026-12-04 03:00:00+00:00,NCAA,Cal Irvine,Cal Riverside,total,144.0,,,,1.9091,1.9091,2026-12-03 12:54:04.696155+00:00
+1641284187,2026-12-04 20:00:00+00:00,Belgium - Top Division 1,United Woluwe,Bavi Vilvoorde,moneyline,,1.4386,2.35,,,,2026-12-03 12:54:04.696155+00:00
+1641284187,2026-12-04 20:00:00+00:00,Belgium - Top Division 1,United Woluwe,Bavi Vilvoorde,spread,-3.5,1.7576,1.8403,,,,2026-12-03 12:54:04.696155+00:00
+1641284187,2026-12-04 20:00:00+00:00,Belgium - Top Division 1,United Woluwe,Bavi Vilvoorde,total,159.5,,,,1.8,1.8,2026-12-03 12:54:04.696155+00:00
+1641268432,2026-12-04 17:30:00+00:00,ABA - Adriatic League,Igokea,KK Cibona,moneyline,,1.4525,2.74,,,,2026-12-03 12:54:04.696155+00:00
+1641268432,2026-12-04 17:30:00+00:00,ABA - Adriatic League,Igokea,KK Cibona,spread,-4.5,1.8547,1.9709,,,,2026-12-03 12:54:04.696155+00:00
+1641268432,2026-12-04 17:30:00+00:00,ABA - Adriatic League,Igokea,KK Cibona,total,171.0,,,,1.9009,1.9174,2026-12-03 12:54:04.696155+00:00
+1641409821,2026-12-04 01:00:00+00:00,NCAA,Arkansas State,Missouri State,moneyline,,1.1845,5.15,,,,2026-12-03 12:54:04.696155+00:00
+1641409821,2026-12-04 01:00:00+00:00,NCAA,Arkansas State,Missouri State,spread,-10.0,1.8621,1.9901,,,,2026-12-03 12:54:04.696155+00:00
+1641409821,2026-12-04 01:00:00+00:00,NCAA,Arkansas State,Missouri State,total,159.5,,,,1.9009,1.9174,2026-12-03 12:54:04.696155+00:00
+1641290931,2026-12-04 22:30:00+00:00,Brazil - Novo Basquete Brasil,Caxias Do Sul,Fortaleza Basquete Cearense,moneyline,,1.4237,2.66,,,,2026-12-03 12:54:04.696155+00:00
+1641290931,2026-12-04 22:30:00+00:00,Brazil - Novo Basquete Brasil,Caxias Do Sul,Fortaleza Basquete Cearense,spread,-4.5,1.7874,1.9615,,,,2026-12-03 12:54:04.696155+00:00
+1641290931,2026-12-04 22:30:00+00:00,Brazil - Novo Basquete Brasil,Caxias Do Sul,Fortaleza Basquete Cearense,total,147.0,,,,1.8772,1.8621,2026-12-03 12:54:04.696155+00:00
+1641244400,2026-12-04 17:00:00+00:00,Estonia - I Liiga,Haljala Ngu,Rae Koss/Hansaviimistlus,moneyline,,3.11,1.2667,,,,2026-12-03 12:54:04.696155+00:00
+1641244400,2026-12-04 17:00:00+00:00,Estonia - I Liiga,Haljala Ngu,Rae Koss/Hansaviimistlus,spread,6.5,1.8929,1.7752,,,,2026-12-03 12:54:04.696155+00:00
+1641244400,2026-12-04 17:00:00+00:00,Estonia - I Liiga,Haljala Ngu,Rae Koss/Hansaviimistlus,total,177.5,,,,1.8197,1.8475,2026-12-03 12:54:04.696155+00:00
+1641410218,2026-12-04 03:30:00+00:00,NCAA,UC San Diego,California Baptist,moneyline,,1.1135,7.12,,,,2026-12-03 12:54:04.696155+00:00
+1641410218,2026-12-04 03:30:00+00:00,NCAA,UC San Diego,California Baptist,spread,-12.5,1.9434,1.9091,,,,2026-12-03 12:54:04.696155+00:00
+1641410218,2026-12-04 03:30:00+00:00,NCAA,UC San Diego,California Baptist,total,147.5,,,,1.8475,1.9709,2026-12-03 12:54:04.696155+00:00
+1641189805,2026-12-03 19:15:00+00:00,Iceland - Division 1,Thor Akureyri,UMF Skallagrimur Borganes,moneyline,,2.51,1.3788,,,,2026-12-03 12:54:04.696155+00:00
+1641189805,2026-12-03 19:15:00+00:00,Iceland - Division 1,Thor Akureyri,UMF Skallagrimur Borganes,spread,4.5,1.7752,1.8264,,,,2026-12-03 12:54:04.696155+00:00
+1641189805,2026-12-03 19:15:00+00:00,Iceland - Division 1,Thor Akureyri,UMF Skallagrimur Borganes,total,185.5,,,,1.8065,1.7937,2026-12-03 12:54:04.696155+00:00
+1641211121,2026-12-04 08:30:00+00:00,Australia - NBL,Illawarra Hawks,Sydney Kings,moneyline,,2.31,1.641,,,,2026-12-03 12:54:04.696155+00:00
+1641211121,2026-12-04 08:30:00+00:00,Australia - NBL,Illawarra Hawks,Sydney Kings,spread,3.0,1.8696,1.9174,,,,2026-12-03 12:54:04.696155+00:00
+1641211121,2026-12-04 08:30:00+00:00,Australia - NBL,Illawarra Hawks,Sydney Kings,total,196.5,,,,1.9259,1.9091,2026-12-03 12:54:04.696155+00:00
+1641408544,2026-12-04 01:00:00+00:00,NCAA,Northern Arizona,Montana,moneyline,,1.7634,2.12,,,,2026-12-03 12:54:04.696155+00:00
+1641408544,2026-12-04 01:00:00+00:00,NCAA,Northern Arizona,Montana,spread,-2.0,1.9174,1.9346,,,,2026-12-03 12:54:04.696155+00:00
+1641408544,2026-12-04 01:00:00+00:00,NCAA,Northern Arizona,Montana,total,138.5,,,,1.9091,1.9091,2026-12-03 12:54:04.696155+00:00
+1641277179,2026-12-04 19:00:00+00:00,France - Nationale 1,Besancon,Lyon,moneyline,,1.8197,1.8403,,,,2026-12-03 12:54:04.696155+00:00
+1641277179,2026-12-04 19:00:00+00:00,France - Nationale 1,Besancon,Lyon,spread,-1.0,1.8547,1.813,,,,2026-12-03 12:54:04.696155+00:00
+1641277179,2026-12-04 19:00:00+00:00,France - Nationale 1,Besancon,Lyon,total,154.0,,,,1.7752,1.8929,2026-12-03 12:54:04.696155+00:00
+1641211154,2026-12-04 11:00:00+00:00,Chinese Taipei - TPBL,New Taipei Kings,New Taipei CTBC DEA,moneyline,,1.4115,2.89,,,,2026-12-03 12:54:04.696155+00:00
+1641211154,2026-12-04 11:00:00+00:00,Chinese Taipei - TPBL,New Taipei Kings,New Taipei CTBC DEA,spread,-5.0,1.8696,1.8696,,,,2026-12-03 12:54:04.696155+00:00
+1641211154,2026-12-04 11:00:00+00:00,Chinese Taipei - TPBL,New Taipei Kings,New Taipei CTBC DEA,total,190.0,,,,1.8333,1.9009,2026-12-03 12:54:04.696155+00:00
+1641410209,2026-12-04 01:30:00+00:00,NCAA,Southern Utah,Idaho State,moneyline,,1.6993,2.22,,,,2026-12-03 12:54:04.696155+00:00
+1641410209,2026-12-04 01:30:00+00:00,NCAA,Southern Utah,Idaho State,spread,-2.5,1.9174,1.9346,,,,2026-12-03 12:54:04.696155+00:00
+1641410209,2026-12-04 01:30:00+00:00,NCAA,Southern Utah,Idaho State,total,153.5,,,,1.8929,1.9259,2026-12-03 12:54:04.696155+00:00
+1641196358,2026-12-04 00:40:00+00:00,NBA,Miami Heat,Washington Wizards,moneyline,,1.2304,4.45,,,,2026-12-03 12:54:04.696155+00:00
+1641196358,2026-12-04 00:40:00+00:00,NBA,Miami Heat,Washington Wizards,spread,-10.5,1.9434,1.9434,,,,2026-12-03 12:54:04.696155+00:00
+1641196358,2026-12-04 00:40:00+00:00,NBA,Miami Heat,Washington Wizards,total,231.5,,,,1.9346,1.9346,2026-12-03 12:54:04.696155+00:00
+1641321939,2026-12-05 12:00:00+00:00,Georgia - Super League,BC Kutaisi,BC Margveti,moneyline,,1.463,2.41,,,,2026-12-03 12:54:04.696155+00:00
+1641321939,2026-12-05 12:00:00+00:00,Georgia - Super League,BC Kutaisi,BC Margveti,spread,-4.0,1.8475,1.8197,,,,2026-12-03 12:54:04.696155+00:00
+1641321939,2026-12-05 12:00:00+00:00,Georgia - Super League,BC Kutaisi,BC Margveti,total,166.5,,,,1.8772,1.7937,2026-12-03 12:54:04.696155+00:00
+1641277193,2026-12-04 19:30:00+00:00,Iceland - Premier League,KR Reykjavik,Keflavik,moneyline,,1.1927,3.59,,,,2026-12-03 12:54:04.696155+00:00
+1641277193,2026-12-04 19:30:00+00:00,Iceland - Premier League,KR Reykjavik,Keflavik,spread,-8.0,1.8929,1.7752,,,,2026-12-03 12:54:04.696155+00:00
+1641277193,2026-12-04 19:30:00+00:00,Iceland - Premier League,KR Reykjavik,Keflavik,total,195.0,,,,1.8929,1.7752,2026-12-03 12:54:04.696155+00:00
+1641244405,2026-12-04 17:30:00+00:00,Czech Republic - 1. Liga,SKB Zlin,BC Novy Jicin,moneyline,,1.2688,2.9,,,,2026-12-03 12:54:04.696155+00:00
+1641244405,2026-12-04 17:30:00+00:00,Czech Republic - 1. Liga,SKB Zlin,BC Novy Jicin,spread,-8.5,1.8696,1.7299,,,,2026-12-03 12:54:04.696155+00:00
+1641244405,2026-12-04 17:30:00+00:00,Czech Republic - 1. Liga,SKB Zlin,BC Novy Jicin,total,162.0,,,,1.8,1.8,2026-12-03 12:54:04.696155+00:00
+1641290925,2026-12-04 21:30:00+00:00,Portugal - Nacional 1.Division,AC Moscavide,OS Belenenses,spread,24.0,1.8696,1.7299,,,,2026-12-03 12:54:04.696155+00:00
+1641290925,2026-12-04 21:30:00+00:00,Portugal - Nacional 1.Division,AC Moscavide,OS Belenenses,total,151.0,,,,1.8547,1.7463,2026-12-03 12:54:04.696155+00:00
+1641298531,2026-12-05 05:05:00+00:00,Japan - B.League One,Gifu Swoops,Kumamoto Volters,moneyline,,6.1,1.0456,,,,2026-12-03 12:54:04.696155+00:00
+1641298531,2026-12-05 05:05:00+00:00,Japan - B.League One,Gifu Swoops,Kumamoto Volters,spread,13.5,1.9009,1.7692,,,,2026-12-03 12:54:04.696155+00:00
+1641298531,2026-12-05 05:05:00+00:00,Japan - B.League One,Gifu Swoops,Kumamoto Volters,total,166.0,,,,1.8696,1.8,2026-12-03 12:54:04.696155+00:00
+1641358164,2026-12-05 17:00:00+00:00,ABA - Adriatic League,KK Siroki,KK FMP Beograd,moneyline,,1.6098,2.33,,,,2026-12-03 12:54:04.696155+00:00
+1641358164,2026-12-05 17:00:00+00:00,ABA - Adriatic League,KK Siroki,KK FMP Beograd,spread,-3.5,1.9009,1.9174,,,,2026-12-03 12:54:04.696155+00:00
+1641358164,2026-12-05 17:00:00+00:00,ABA - Adriatic League,KK Siroki,KK FMP Beograd,total,164.5,,,,1.8772,1.9346,2026-12-03 12:54:04.696155+00:00
+1641189778,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,Vilnius Rytas-2,BC Zalgiris Kaunas II,moneyline,,1.7937,1.9524,,,,2026-12-03 12:54:04.696155+00:00
+1641189778,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,Vilnius Rytas-2,BC Zalgiris Kaunas II,spread,-2.0,1.9524,1.7937,,,,2026-12-03 12:54:04.696155+00:00
+1641189778,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,Vilnius Rytas-2,BC Zalgiris Kaunas II,total,182.0,,,,1.9174,1.8197,2026-12-03 12:54:04.696155+00:00
+1641290928,2026-12-04 22:15:00+00:00,Uruguay - Liga,CA Goes,Hebraica Macabi,moneyline,,1.641,2.17,,,,2026-12-03 12:54:04.696155+00:00
+1641290928,2026-12-04 22:15:00+00:00,Uruguay - Liga,CA Goes,Hebraica Macabi,spread,-3.0,1.8696,1.8696,,,,2026-12-03 12:54:04.696155+00:00
+1641290928,2026-12-04 22:15:00+00:00,Uruguay - Liga,CA Goes,Hebraica Macabi,total,170.5,,,,1.8475,1.8929,2026-12-03 12:54:04.696155+00:00
+1641196317,2026-12-03 19:15:00+00:00,Iceland - Premier League,Armann,Sindri,moneyline,,3.2,1.2506,,,,2026-12-03 12:54:04.696155+00:00
+1641196317,2026-12-03 19:15:00+00:00,Iceland - Premier League,Armann,Sindri,spread,7.5,1.7874,1.885,,,,2026-12-03 12:54:04.696155+00:00
+1641196317,2026-12-03 19:15:00+00:00,Iceland - Premier League,Armann,Sindri,total,188.5,,,,1.9174,1.7519,2026-12-03 12:54:04.696155+00:00
+1641277168,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Stade Rochelais,Orleans Loiret Basket,moneyline,,3.12,1.3597,,,,2026-12-03 12:54:04.696155+00:00
+1641277168,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Stade Rochelais,Orleans Loiret Basket,spread,6.0,1.8621,1.9615,,,,2026-12-03 12:54:04.696155+00:00
+1641277168,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Stade Rochelais,Orleans Loiret Basket,total,170.5,,,,1.9091,1.9091,2026-12-03 12:54:04.696155+00:00
+1641189792,2026-12-03 18:00:00+00:00,France - Championnat Pro B,Evreux,Caen Basket Calvados,moneyline,,1.4219,2.85,,,,2026-12-03 12:54:04.696155+00:00
+1641189792,2026-12-03 18:00:00+00:00,France - Championnat Pro B,Evreux,Caen Basket Calvados,spread,-5.0,1.8772,1.9434,,,,2026-12-03 12:54:04.696155+00:00
+1641189792,2026-12-03 18:00:00+00:00,France - Championnat Pro B,Evreux,Caen Basket Calvados,total,167.5,,,,1.885,1.9346,2026-12-03 12:54:04.696155+00:00
+1641290957,2026-12-05 00:00:00+00:00,Mexico - Liga ABE,TEC MTY Toluca,TEC MTY Santa Fe,moneyline,,3.3,1.1934,,,,2026-12-03 12:54:04.696155+00:00
+1641290957,2026-12-05 00:00:00+00:00,Mexico - Liga ABE,TEC MTY Toluca,TEC MTY Santa Fe,spread,7.5,1.8772,1.7299,,,,2026-12-03 12:54:04.696155+00:00
+1641290957,2026-12-05 00:00:00+00:00,Mexico - Liga ABE,TEC MTY Toluca,TEC MTY Santa Fe,total,163.5,,,,1.8403,1.7634,2026-12-03 12:54:04.696155+00:00
+1641504514,2026-12-05 19:30:00+00:00,Italy - Serie A2,Gema Montecatini,Pallacanestro 2.015 Forli,moneyline,,2.18,1.6944,,,,2026-12-03 12:54:04.696155+00:00
+1641504514,2026-12-05 19:30:00+00:00,Italy - Serie A2,Gema Montecatini,Pallacanestro 2.015 Forli,spread,2.5,1.9524,1.8621,,,,2026-12-03 12:54:04.696155+00:00
+1641504514,2026-12-05 19:30:00+00:00,Italy - Serie A2,Gema Montecatini,Pallacanestro 2.015 Forli,total,158.0,,,,1.9346,1.885,2026-12-03 12:54:04.696155+00:00
+1641344029,2026-12-05 14:05:00+00:00,Lithuania - National Basketball League,BC Telsiai,BC Jurbarkas-Karys,moneyline,,1.5025,2.32,,,,2026-12-03 12:54:04.696155+00:00
+1641344029,2026-12-05 14:05:00+00:00,Lithuania - National Basketball League,BC Telsiai,BC Jurbarkas-Karys,spread,-4.0,1.8621,1.8065,,,,2026-12-03 12:54:04.696155+00:00
+1641344029,2026-12-05 14:05:00+00:00,Lithuania - National Basketball League,BC Telsiai,BC Jurbarkas-Karys,total,167.5,,,,1.8696,1.8,2026-12-03 12:54:04.696155+00:00
+1641228497,2026-12-04 16:30:00+00:00,Finland - Korisliiga,Kipina Basket,Honka Espoo,moneyline,,1.4878,2.63,,,,2026-12-03 12:54:04.696155+00:00
+1641228497,2026-12-04 16:30:00+00:00,Finland - Korisliiga,Kipina Basket,Honka Espoo,spread,-4.5,1.8475,1.9709,,,,2026-12-03 12:54:04.696155+00:00
+1641228497,2026-12-04 16:30:00+00:00,Finland - Korisliiga,Kipina Basket,Honka Espoo,total,194.5,,,,1.9709,1.8547,2026-12-03 12:54:04.696155+00:00
+1641502201,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Champagne Chalons-Reims,Quimper,moneyline,,1.3676,3.08,,,,2026-12-03 12:54:04.696155+00:00
+1641502201,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Champagne Chalons-Reims,Quimper,spread,-6.0,1.9259,1.8929,,,,2026-12-03 12:54:04.696155+00:00
+1641502201,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Champagne Chalons-Reims,Quimper,total,163.0,,,,1.9346,1.885,2026-12-03 12:54:04.696155+00:00
+1641189758,2026-12-03 16:30:00+00:00,Bulgaria - NBL,Shumen,Politechnika Sofia,moneyline,,1.0224,9.67,,,,2026-12-03 12:54:04.696155+00:00
+1641189758,2026-12-03 16:30:00+00:00,Bulgaria - NBL,Shumen,Politechnika Sofia,spread,-20.0,1.9174,1.8264,,,,2026-12-03 12:54:04.696155+00:00
+1641189758,2026-12-03 16:30:00+00:00,Bulgaria - NBL,Shumen,Politechnika Sofia,total,173.0,,,,1.8772,1.8621,2026-12-03 12:54:04.696155+00:00
+1641462827,2026-12-05 12:00:00+00:00,Turkey - TBL First League,TED Ankara Kolejliler,Konya BBSK,moneyline,,1.9091,1.6993,,,,2026-12-03 12:54:04.696155+00:00
+1641462827,2026-12-05 12:00:00+00:00,Turkey - TBL First League,TED Ankara Kolejliler,Konya BBSK,spread,1.5,1.8264,1.7752,,,,2026-12-03 12:54:04.696155+00:00
+1641462827,2026-12-05 12:00:00+00:00,Turkey - TBL First League,TED Ankara Kolejliler,Konya BBSK,total,162.5,,,,1.8696,1.7353,2026-12-03 12:54:04.696155+00:00
+1641268479,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Rouen,Antibes,moneyline,,1.6061,2.34,,,,2026-12-03 12:54:04.696155+00:00
+1641268479,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Rouen,Antibes,spread,-3.5,1.9434,1.8772,,,,2026-12-03 12:54:04.696155+00:00
+1641268479,2026-12-04 19:00:00+00:00,France - Championnat Pro B,Rouen,Antibes,total,173.0,,,,1.9009,1.9174,2026-12-03 12:54:04.696155+00:00
+1641454411,2026-12-04 18:00:00+00:00,Serbia - Nasa Liga,Kk Hercegovac,Kolubara,moneyline,,1.2703,3.09,,,,2026-12-03 12:54:04.696155+00:00
+1641454411,2026-12-04 18:00:00+00:00,Serbia - Nasa Liga,Kk Hercegovac,Kolubara,spread,-6.5,1.8929,1.7812,,,,2026-12-03 12:54:04.696155+00:00
+1641454411,2026-12-04 18:00:00+00:00,Serbia - Nasa Liga,Kk Hercegovac,Kolubara,total,163.5,,,,1.8475,1.8197,2026-12-03 12:54:04.696155+00:00
+1641228490,2026-12-04 18:00:00+00:00,Croatia - A1 Liga,KK Zadar,Kk Alkar Sinj,moneyline,,1.0183,10.35,,,,2026-12-03 12:54:04.696155+00:00
+1641228490,2026-12-04 18:00:00+00:00,Croatia - A1 Liga,KK Zadar,Kk Alkar Sinj,spread,-22.5,1.9346,1.813,,,,2026-12-03 12:54:04.696155+00:00
+1641228490,2026-12-04 18:00:00+00:00,Croatia - A1 Liga,KK Zadar,Kk Alkar Sinj,total,159.0,,,,1.8929,1.8403,2026-12-03 12:54:04.696155+00:00
+1641290982,2026-12-05 04:55:00+00:00,Japan - B.League One,Iwate Big Bulls,Fukushima Fire Bonds,moneyline,,2.49,1.431,,,,2026-12-03 12:54:04.696155+00:00
+1641290982,2026-12-05 04:55:00+00:00,Japan - B.League One,Iwate Big Bulls,Fukushima Fire Bonds,spread,4.5,1.8621,1.8065,,,,2026-12-03 12:54:04.696155+00:00
+1641290982,2026-12-05 04:55:00+00:00,Japan - B.League One,Iwate Big Bulls,Fukushima Fire Bonds,total,166.0,,,,1.8929,1.7812,2026-12-03 12:54:04.696155+00:00
+1641196318,2026-12-03 19:15:00+00:00,Iceland - Premier League,UMF Njardvik,Alftanes,moneyline,,3.66,1.1845,,,,2026-12-03 12:54:04.696155+00:00
+1641196318,2026-12-03 19:15:00+00:00,Iceland - Premier League,UMF Njardvik,Alftanes,spread,8.5,1.8696,1.8,,,,2026-12-03 12:54:04.696155+00:00
+1641196318,2026-12-03 19:15:00+00:00,Iceland - Premier League,UMF Njardvik,Alftanes,total,191.5,,,,1.8065,1.8621,2026-12-03 12:54:04.696155+00:00
+1641415851,2026-12-05 11:30:00+00:00,China - NBL,Shanghai Blackbird,Changsha Wantian Yongsheng,moneyline,,1.9259,1.6849,,,,2026-12-03 12:54:04.696155+00:00
+1641415851,2026-12-05 11:30:00+00:00,China - NBL,Shanghai Blackbird,Changsha Wantian Yongsheng,spread,1.0,1.885,1.7194,,,,2026-12-03 12:54:04.696155+00:00
+1641415851,2026-12-05 11:30:00+00:00,China - NBL,Shanghai Blackbird,Changsha Wantian Yongsheng,total,170.0,,,,1.7937,1.8065,2026-12-03 12:54:04.696155+00:00
+1641254794,2026-12-04 16:30:00+00:00,Finland - Korisliiga,KTP Basket Kotka,Bisons Loimaa,moneyline,,1.1377,5.39,,,,2026-12-03 12:54:04.696155+00:00
+1641254794,2026-12-04 16:30:00+00:00,Finland - Korisliiga,KTP Basket Kotka,Bisons Loimaa,spread,-11.0,1.9091,1.9091,,,,2026-12-03 12:54:04.696155+00:00
+1641254794,2026-12-04 16:30:00+00:00,Finland - Korisliiga,KTP Basket Kotka,Bisons Loimaa,total,171.5,,,,1.9259,1.8929,2026-12-03 12:54:04.696155+00:00
+1641268488,2026-12-04 19:00:00+00:00,France - Nationale 1,Orchies,Saint Vallier,moneyline,,2.36,1.4854,,,,2026-12-03 12:54:04.696155+00:00
+1641268488,2026-12-04 19:00:00+00:00,France - Nationale 1,Orchies,Saint Vallier,spread,3.5,1.8621,1.8,,,,2026-12-03 12:54:04.696155+00:00
+1641268488,2026-12-04 19:00:00+00:00,France - Nationale 1,Orchies,Saint Vallier,total,158.0,,,,1.8696,1.7937,2026-12-03 12:54:04.696155+00:00
+1641189733,2026-12-03 15:00:00+00:00,Qatar - Basketball League,Al Arabi,Qatar,moneyline,,1.0278,8.99,,,,2026-12-03 12:54:04.696155+00:00
+1641189733,2026-12-03 15:00:00+00:00,Qatar - Basketball League,Al Arabi,Qatar,spread,-18.0,1.9009,1.8403,,,,2026-12-03 12:54:04.696155+00:00
+1641189733,2026-12-03 15:00:00+00:00,Qatar - Basketball League,Al Arabi,Qatar,total,181.5,,,,1.8621,1.8772,2026-12-03 12:54:04.696155+00:00
+1641305422,2026-12-05 11:00:00+00:00,Portugal - Liga Portuguesa de Basquetebol,Portimonense SC,CAB Madeira,moneyline,,2.71,1.3165,,,,2026-12-03 12:54:04.696155+00:00
+1641305422,2026-12-05 11:00:00+00:00,Portugal - Liga Portuguesa de Basquetebol,Portimonense SC,CAB Madeira,spread,5.0,1.8333,1.7634,,,,2026-12-03 12:54:04.696155+00:00
+1641305422,2026-12-05 11:00:00+00:00,Portugal - Liga Portuguesa de Basquetebol,Portimonense SC,CAB Madeira,total,164.0,,,,1.7874,1.813,2026-12-03 12:54:04.696155+00:00
+1641196351,2026-12-04 00:00:00+00:00,Argentina - La Liga,Hindu Club Cordoba,El Ceibo,moneyline,,1.2874,3.24,,,,2026-12-03 12:54:04.696155+00:00
+1641196351,2026-12-04 00:00:00+00:00,Argentina - La Liga,Hindu Club Cordoba,El Ceibo,spread,-7.5,1.9174,1.7576,,,,2026-12-03 12:54:04.696155+00:00
+1641196351,2026-12-04 00:00:00+00:00,Argentina - La Liga,Hindu Club Cordoba,El Ceibo,total,166.5,,,,1.8621,1.8772,2026-12-03 12:54:04.696155+00:00
+1641196356,2026-12-04 01:00:00+00:00,NBA,Chicago Bulls,Cleveland Cavaliers,moneyline,,2.41,1.625,,,,2026-12-03 12:54:04.696155+00:00
+1641196356,2026-12-04 01:00:00+00:00,NBA,Chicago Bulls,Cleveland Cavaliers,spread,3.5,1.9901,1.9009,,,,2026-12-03 12:54:04.696155+00:00
+1641196356,2026-12-04 01:00:00+00:00,NBA,Chicago Bulls,Cleveland Cavaliers,total,238.0,,,,2.02,1.8621,2026-12-03 12:54:04.696155+00:00
+1641244392,2026-12-04 17:00:00+00:00,Estonian - Latvian Basketball League,BK Ogre,Valmiera Glass VIA,moneyline,,3.44,1.2551,,,,2026-12-03 12:54:04.696155+00:00
+1641244392,2026-12-04 17:00:00+00:00,Estonian - Latvian Basketball League,BK Ogre,Valmiera Glass VIA,spread,7.0,1.9615,1.7874,,,,2026-12-03 12:54:04.696155+00:00
+1641244392,2026-12-04 17:00:00+00:00,Estonian - Latvian Basketball League,BK Ogre,Valmiera Glass VIA,total,170.0,,,,1.9346,1.8065,2026-12-03 12:54:04.696155+00:00
+1641366490,2026-12-04 18:00:00+00:00,Slovenia - 1. SKL,Polzela,Helios Domzale,moneyline,,1.0695,5.32,,,,2026-12-03 12:54:04.696155+00:00
+1641366490,2026-12-04 18:00:00+00:00,Slovenia - 1. SKL,Polzela,Helios Domzale,spread,-12.0,1.8333,1.8333,,,,2026-12-03 12:54:04.696155+00:00
+1641366490,2026-12-04 18:00:00+00:00,Slovenia - 1. SKL,Polzela,Helios Domzale,total,158.0,,,,1.8475,1.8197,2026-12-03 12:54:04.696155+00:00
+1641298542,2026-12-05 06:05:00+00:00,Japan - B.League One,Yamagata Wyverns,Veltex Shizuoka,moneyline,,5.59,1.0601,,,,2026-12-03 12:54:04.696155+00:00
+1641298542,2026-12-05 06:05:00+00:00,Japan - B.League One,Yamagata Wyverns,Veltex Shizuoka,spread,12.5,1.8547,1.813,,,,2026-12-03 12:54:04.696155+00:00
+1641298542,2026-12-05 06:05:00+00:00,Japan - B.League One,Yamagata Wyverns,Veltex Shizuoka,total,161.5,,,,1.8,1.8696,2026-12-03 12:54:04.696155+00:00
+1641197379,2026-12-03 22:30:00+00:00,Brazil - Novo Basquete Brasil,Paulistano,Basket Osasco,moneyline,,1.1908,3.97,,,,2026-12-03 12:54:04.696155+00:00
+1641197379,2026-12-03 22:30:00+00:00,Brazil - Novo Basquete Brasil,Paulistano,Basket Osasco,spread,-10.0,1.8696,1.8696,,,,2026-12-03 12:54:04.696155+00:00
+1641197379,2026-12-03 22:30:00+00:00,Brazil - Novo Basquete Brasil,Paulistano,Basket Osasco,total,154.0,,,,1.813,1.9346,2026-12-03 12:54:04.696155+00:00
+1641277181,2026-12-04 19:00:00+00:00,Iceland - Division 1,KFG Gardabaer,Selfoss,moneyline,,2.04,1.6024,,,,2026-12-03 12:54:04.696155+00:00
+1641277181,2026-12-04 19:00:00+00:00,Iceland - Division 1,KFG Gardabaer,Selfoss,spread,2.5,1.8,1.8,,,,2026-12-03 12:54:04.696155+00:00
+1641277181,2026-12-04 19:00:00+00:00,Iceland - Division 1,KFG Gardabaer,Selfoss,total,185.5,,,,1.8,1.8,2026-12-03 12:54:04.696155+00:00
+1641254801,2026-12-04 17:00:00+00:00,Slovakia - Extraliga,BC Slovan Bratislava,PK Patrioti Levice,moneyline,,1.3891,2.62,,,,2026-12-03 12:54:04.696155+00:00
+1641254801,2026-12-04 17:00:00+00:00,Slovakia - Extraliga,BC Slovan Bratislava,PK Patrioti Levice,spread,-5.5,1.813,1.8547,,,,2026-12-03 12:54:04.696155+00:00
+1641254801,2026-12-04 17:00:00+00:00,Slovakia - Extraliga,BC Slovan Bratislava,PK Patrioti Levice,total,165.0,,,,1.8772,1.7937,2026-12-03 12:54:04.696155+00:00
+1641277187,2026-12-04 19:30:00+00:00,France - Championnat Pro B,Vichy-Clermont,AS Alsace Gries-Souffel,moneyline,,1.3534,3.15,,,,2026-12-03 12:54:04.696155+00:00
+1641277187,2026-12-04 19:30:00+00:00,France - Championnat Pro B,Vichy-Clermont,AS Alsace Gries-Souffel,spread,-6.0,1.9524,1.8696,,,,2026-12-03 12:54:04.696155+00:00
+1641277187,2026-12-04 19:30:00+00:00,France - Championnat Pro B,Vichy-Clermont,AS Alsace Gries-Souffel,total,167.0,,,,1.9804,1.8475,2026-12-03 12:54:04.696155+00:00
+1641544458,2026-12-03 19:00:00+00:00,Poland - 2. Liga,AZS AWF Warszawa,Ksiezak Lowicz,moneyline,,1.8772,1.7299,,,,2026-12-03 12:54:04.696155+00:00
+1641544458,2026-12-03 19:00:00+00:00,Poland - 2. Liga,AZS AWF Warszawa,Ksiezak Lowicz,spread,1.5,1.8,1.8,,,,2026-12-03 12:54:04.696155+00:00
+1641544458,2026-12-03 19:00:00+00:00,Poland - 2. Liga,AZS AWF Warszawa,Ksiezak Lowicz,total,162.5,,,,1.8475,1.7519,2026-12-03 12:54:04.696155+00:00
+1641268480,2026-12-04 19:00:00+00:00,Europe - BNXT League,Kortrijk Spurs,Spirou Charleroi,moneyline,,1.6289,2.09,,,,2026-12-03 12:54:04.696155+00:00
+1641268480,2026-12-04 19:00:00+00:00,Europe - BNXT League,Kortrijk Spurs,Spirou Charleroi,spread,-2.5,1.8547,1.813,,,,2026-12-03 12:54:04.696155+00:00
+1641268480,2026-12-04 19:00:00+00:00,Europe - BNXT League,Kortrijk Spurs,Spirou Charleroi,total,157.0,,,,1.8696,1.7937,2026-12-03 12:54:04.696155+00:00
+1641207269,2026-12-04 00:30:00+00:00,Uruguay - Liga,Union Atletica,Defensor Sporting,moneyline,,2.56,1.4566,,,,2026-12-03 12:54:04.696155+00:00
+1641207269,2026-12-04 00:30:00+00:00,Uruguay - Liga,Union Atletica,Defensor Sporting,spread,5.0,1.8929,1.8475,,,,2026-12-03 12:54:04.696155+00:00
+1641207269,2026-12-04 00:30:00+00:00,Uruguay - Liga,Union Atletica,Defensor Sporting,total,164.5,,,,1.8547,1.885,2026-12-03 12:54:04.696155+00:00
+1641290932,2026-12-04 22:30:00+00:00,Brazil - Novo Basquete Brasil,EC Uniao Corinthians,Unifacisa,moneyline,,2.19,1.625,,,,2026-12-03 12:54:04.696155+00:00
+1641290932,2026-12-04 22:30:00+00:00,Brazil - Novo Basquete Brasil,EC Uniao Corinthians,Unifacisa,spread,2.5,1.9434,1.8,,,,2026-12-03 12:54:04.696155+00:00
+1641290932,2026-12-04 22:30:00+00:00,Brazil - Novo Basquete Brasil,EC Uniao Corinthians,Unifacisa,total,155.0,,,,1.8475,1.8929,2026-12-03 12:54:04.696155+00:00
+1641350119,2026-12-05 16:00:00+00:00,ABA - Adriatic League,KK Buducnost Voli,KK Krka Novo Mesto,moneyline,,1.0566,8.75,,,,2026-12-03 12:54:04.696155+00:00
+1641350119,2026-12-05 16:00:00+00:00,ABA - Adriatic League,KK Buducnost Voli,KK Krka Novo Mesto,spread,-16.0,1.9804,1.8475,,,,2026-12-03 12:54:04.696155+00:00
+1641350119,2026-12-05 16:00:00+00:00,ABA - Adriatic League,KK Buducnost Voli,KK Krka Novo Mesto,total,168.0,,,,1.9346,1.885,2026-12-03 12:54:04.696155+00:00
+1641189752,2026-12-03 16:00:00+00:00,Lithuania - National Basketball League,Atletas,Kedainiai BC,moneyline,,4.64,1.1381,,,,2026-12-03 12:54:04.696155+00:00
+1641189752,2026-12-03 16:00:00+00:00,Lithuania - National Basketball League,Atletas,Kedainiai BC,spread,10.5,1.8929,1.8475,,,,2026-12-03 12:54:04.696155+00:00
+1641189752,2026-12-03 16:00:00+00:00,Lithuania - National Basketball League,Atletas,Kedainiai BC,total,167.5,,,,1.8621,1.8772,2026-12-03 12:54:04.696155+00:00
+1641189781,2026-12-03 17:00:00+00:00,Denmark - Kvindebasketligaen,Falcon,Horsholm 79ers,moneyline,,1.0173,7.9,,,,2026-12-03 12:54:04.696155+00:00
+1641189781,2026-12-03 17:00:00+00:00,Denmark - Kvindebasketligaen,Falcon,Horsholm 79ers,spread,-19.0,1.8197,1.8475,,,,2026-12-03 12:54:04.696155+00:00
+1641189781,2026-12-03 17:00:00+00:00,Denmark - Kvindebasketligaen,Falcon,Horsholm 79ers,total,135.0,,,,1.7812,1.8197,2026-12-03 12:54:04.696155+00:00
+1641196319,2026-12-03 19:15:00+00:00,Iceland - Premier League,Stjarnan,UMF Tindastoll,moneyline,,1.2967,2.96,,,,2026-12-03 12:54:04.696155+00:00
+1641196319,2026-12-03 19:15:00+00:00,Iceland - Premier League,Stjarnan,UMF Tindastoll,spread,-5.5,1.7634,1.9091,,,,2026-12-03 12:54:04.696155+00:00
+1641196319,2026-12-03 19:15:00+00:00,Iceland - Premier League,Stjarnan,UMF Tindastoll,total,186.0,,,,1.8403,1.8264,2026-12-03 12:54:04.696155+00:00
+1641197368,2026-12-03 19:45:00+00:00,Europe - ENBL,Bristol Flyers,Kapfenberg Bulls,moneyline,,1.5155,2.29,,,,2026-12-03 12:54:04.696155+00:00
+1641197368,2026-12-03 19:45:00+00:00,Europe - ENBL,Bristol Flyers,Kapfenberg Bulls,spread,-4.0,1.8772,1.7874,,,,2026-12-03 12:54:04.696155+00:00
+1641197368,2026-12-03 19:45:00+00:00,Europe - ENBL,Bristol Flyers,Kapfenberg Bulls,total,169.0,,,,1.8621,1.8065,2026-12-03 12:54:04.696155+00:00
+1641277180,2026-12-04 19:00:00+00:00,France - Nationale 1,Charleville Mez,Loon Plage,moneyline,,1.6536,2.05,,,,2026-12-03 12:54:04.696155+00:00
+1641277180,2026-12-04 19:00:00+00:00,France - Nationale 1,Charleville Mez,Loon Plage,spread,-2.5,1.8621,1.8065,,,,2026-12-03 12:54:04.696155+00:00
+1641277180,2026-12-04 19:00:00+00:00,France - Nationale 1,Charleville Mez,Loon Plage,total,167.0,,,,1.813,1.8547,2026-12-03 12:54:04.696155+00:00
+1641244404,2026-12-04 17:30:00+00:00,Estonia - I Liiga,Reinar Halliku KK,KK Viimsi II,moneyline,,1.4255,2.51,,,,2026-12-03 12:54:04.696155+00:00
+1641244404,2026-12-04 17:30:00+00:00,Estonia - I Liiga,Reinar Halliku KK,KK Viimsi II,spread,-4.0,1.7692,1.9009,,,,2026-12-03 12:54:04.696155+00:00
+1641244404,2026-12-04 17:30:00+00:00,Estonia - I Liiga,Reinar Halliku KK,KK Viimsi II,total,163.5,,,,1.7812,1.8929,2026-12-03 12:54:04.696155+00:00
+1641207320,2026-12-04 23:30:00+00:00,Chile - LNB,CD Colegio Los Leones,CD Universidad De Concepcion,moneyline,,1.4854,2.25,,,,2026-12-03 12:54:04.696155+00:00
+1641207320,2026-12-04 23:30:00+00:00,Chile - LNB,CD Colegio Los Leones,CD Universidad De Concepcion,spread,-3.5,1.7692,1.8333,,,,2026-12-03 12:54:04.696155+00:00
+1641207320,2026-12-04 23:30:00+00:00,Chile - LNB,CD Colegio Los Leones,CD Universidad De Concepcion,total,162.0,,,,1.7752,1.8264,2026-12-03 12:54:04.696155+00:00
+1641220434,2026-12-04 15:00:00+00:00,Qatar - Basketball League,Al Rayyan,Al Khor,spread,-23.0,1.8065,1.8621,,,,2026-12-03 12:54:04.696155+00:00
+1641220434,2026-12-04 15:00:00+00:00,Qatar - Basketball League,Al Rayyan,Al Khor,total,166.5,,,,1.8475,1.8197,2026-12-03 12:54:04.696155+00:00
+1641300498,2026-12-05 06:05:00+00:00,Japan - B.League One,Kagoshima Rebnise,Earth Friends Tokyo Z,moneyline,,1.4016,2.58,,,,2026-12-03 12:54:04.696155+00:00
+1641300498,2026-12-05 06:05:00+00:00,Japan - B.League One,Kagoshima Rebnise,Earth Friends Tokyo Z,spread,-4.5,1.8475,1.8197,,,,2026-12-03 12:54:04.696155+00:00
+1641300498,2026-12-05 06:05:00+00:00,Japan - B.League One,Kagoshima Rebnise,Earth Friends Tokyo Z,total,157.5,,,,1.8696,1.8,2026-12-03 12:54:04.696155+00:00
+1641415850,2026-12-05 11:30:00+00:00,China - NBL,Hefei Kuangfeng,Zhangjiakou,spread,-22.0,1.8264,1.7752,,,,2026-12-03 12:54:04.696155+00:00
+1641415850,2026-12-05 11:30:00+00:00,China - NBL,Hefei Kuangfeng,Zhangjiakou,total,170.0,,,,1.7874,1.813,2026-12-03 12:54:04.696155+00:00
+1641291002,2026-12-05 06:05:00+00:00,Japan - B.League One,Bambitious Nara,Fighting Eagles Nagoya,moneyline,,3.75,1.1739,,,,2026-12-03 12:54:04.696155+00:00
+1641291002,2026-12-05 06:05:00+00:00,Japan - B.League One,Bambitious Nara,Fighting Eagles Nagoya,spread,8.5,1.8929,1.7752,,,,2026-12-03 12:54:04.696155+00:00
+1641291002,2026-12-05 06:05:00+00:00,Japan - B.League One,Bambitious Nara,Fighting Eagles Nagoya,total,168.0,,,,1.8696,1.8,2026-12-03 12:54:04.696155+00:00
+1641358096,2026-12-05 15:30:00+00:00,Greek Basket League,Aris Thessaloniki BC,Vikos,moneyline,,1.0307,11.91,,,,2026-12-03 12:54:04.696155+00:00
+1641358096,2026-12-05 15:30:00+00:00,Greek Basket League,Aris Thessaloniki BC,Vikos,spread,-19.5,1.8772,1.9434,,,,2026-12-03 12:54:04.696155+00:00
+1641358096,2026-12-05 15:30:00+00:00,Greek Basket League,Aris Thessaloniki BC,Vikos,total,165.5,,,,1.9174,1.9009,2026-12-03 12:54:04.696155+00:00
+1641277177,2026-12-04 19:00:00+00:00,France - Nationale 1,JSA Bordeaux Basket,Tarbes Lourdes,moneyline,,1.9434,1.7353,,,,2026-12-03 12:54:04.696155+00:00
+1641277177,2026-12-04 19:00:00+00:00,France - Nationale 1,JSA Bordeaux Basket,Tarbes Lourdes,spread,1.5,1.8621,1.8065,,,,2026-12-03 12:54:04.696155+00:00
+1641277177,2026-12-04 19:00:00+00:00,France - Nationale 1,JSA Bordeaux Basket,Tarbes Lourdes,total,158.5,,,,1.8197,1.8475,2026-12-03 12:54:04.696155+00:00
+1641410204,2026-12-04 01:00:00+00:00,NCAA,Southern Illinois,Washington State,moneyline,,1.9901,1.8621,,,,2026-12-03 12:54:04.696155+00:00
+1641410204,2026-12-04 01:00:00+00:00,NCAA,Southern Illinois,Washington State,spread,1.0,1.9434,1.9091,,,,2026-12-03 12:54:04.696155+00:00
+1641410204,2026-12-04 01:00:00+00:00,NCAA,Southern Illinois,Washington State,total,150.5,,,,1.9091,1.9091,2026-12-03 12:54:04.696155+00:00
+1641268500,2026-12-04 19:30:00+00:00,France - Nationale 1,Vitre,Rennes,moneyline,,1.8,1.8696,,,,2026-12-03 12:54:04.696155+00:00
+1641268500,2026-12-04 19:30:00+00:00,France - Nationale 1,Vitre,Rennes,spread,-1.0,1.8403,1.8264,,,,2026-12-03 12:54:04.696155+00:00
+1641268500,2026-12-04 19:30:00+00:00,France - Nationale 1,Vitre,Rennes,total,158.0,,,,1.8929,1.7812,2026-12-03 12:54:04.696155+00:00
+1641196285,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,BC Olimpas Palanga,Kretingos Kretinga,moneyline,,1.0428,7.67,,,,2026-12-03 12:54:04.696155+00:00
+1641196285,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,BC Olimpas Palanga,Kretingos Kretinga,spread,-17.0,1.9259,1.813,,,,2026-12-03 12:54:04.696155+00:00
+1641196285,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,BC Olimpas Palanga,Kretingos Kretinga,total,176.0,,,,1.8475,1.8929,2026-12-03 12:54:04.696155+00:00
+1641298580,2026-12-05 08:05:00+00:00,Japan - B.League Next,Shinagawa City BC,Yamaguchi Patriots,moneyline,,1.8403,1.8264,,,,2026-12-03 12:54:04.696155+00:00
+1641298580,2026-12-05 08:05:00+00:00,Japan - B.League Next,Shinagawa City BC,Yamaguchi Patriots,spread,-1.0,1.8772,1.7874,,,,2026-12-03 12:54:04.696155+00:00
+1641298580,2026-12-05 08:05:00+00:00,Japan - B.League Next,Shinagawa City BC,Yamaguchi Patriots,total,156.0,,,,1.8929,1.7752,2026-12-03 12:54:04.696155+00:00
+1641189779,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,Ukmerges Stekas,Vilkaviskis,moneyline,,2.72,1.4065,,,,2026-12-03 12:54:04.696155+00:00
+1641189779,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,Ukmerges Stekas,Vilkaviskis,spread,5.0,1.9174,1.8197,,,,2026-12-03 12:54:04.696155+00:00
+1641189779,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,Ukmerges Stekas,Vilkaviskis,total,162.5,,,,1.8333,1.9091,2026-12-03 12:54:04.696155+00:00
+1641277178,2026-12-04 19:00:00+00:00,France - Nationale 1,Tours,Angers,moneyline,,1.2469,3.22,,,,2026-12-03 12:54:04.696155+00:00
+1641277178,2026-12-04 19:00:00+00:00,France - Nationale 1,Tours,Angers,spread,-7.0,1.8547,1.813,,,,2026-12-03 12:54:04.696155+00:00
+1641277178,2026-12-04 19:00:00+00:00,France - Nationale 1,Tours,Angers,total,153.5,,,,1.8197,1.8475,2026-12-03 12:54:04.696155+00:00
+1641244335,2026-12-04 14:30:00+00:00,Georgia - Super League,BC Batumi,BC Orbi,moneyline,,1.578,2.17,,,,2026-12-03 12:54:04.696155+00:00
+1641244335,2026-12-04 14:30:00+00:00,Georgia - Super League,BC Batumi,BC Orbi,spread,-3.0,1.8475,1.8197,,,,2026-12-03 12:54:04.696155+00:00
+1641244335,2026-12-04 14:30:00+00:00,Georgia - Super League,BC Batumi,BC Orbi,total,166.5,,,,1.8772,1.7874,2026-12-03 12:54:04.696155+00:00
+1641254832,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Koping Stars,BC Lulea,moneyline,,2.85,1.3704,,,,2026-12-03 12:54:04.696155+00:00
+1641254832,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Koping Stars,BC Lulea,spread,7.0,1.8403,1.9009,,,,2026-12-03 12:54:04.696155+00:00
+1641254832,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Koping Stars,BC Lulea,total,178.0,,,,1.8403,1.8929,2026-12-03 12:54:04.696155+00:00
+1641254847,2026-12-04 18:30:00+00:00,Czech Republic - 1. Liga,CZ Academy,Slavoj BK Litomerice,moneyline,,1.7634,1.8403,,,,2026-12-03 12:54:04.696155+00:00
+1641254847,2026-12-04 18:30:00+00:00,Czech Republic - 1. Liga,CZ Academy,Slavoj BK Litomerice,spread,-1.0,1.8,1.8,,,,2026-12-03 12:54:04.696155+00:00
+1641254847,2026-12-04 18:30:00+00:00,Czech Republic - 1. Liga,CZ Academy,Slavoj BK Litomerice,total,163.0,,,,1.7874,1.813,2026-12-03 12:54:04.696155+00:00
+1641291004,2026-12-05 06:05:00+00:00,Japan - B.League One,Koshigaya Alphas,Kagawa Five Arrows,moneyline,,1.022,7.46,,,,2026-12-03 12:54:04.696155+00:00
+1641291004,2026-12-05 06:05:00+00:00,Japan - B.League One,Koshigaya Alphas,Kagawa Five Arrows,spread,-17.5,1.8264,1.8403,,,,2026-12-03 12:54:04.696155+00:00
+1641291004,2026-12-05 06:05:00+00:00,Japan - B.League One,Koshigaya Alphas,Kagawa Five Arrows,total,167.0,,,,1.7874,1.8772,2026-12-03 12:54:04.696155+00:00
+1641300497,2026-12-05 06:05:00+00:00,Japan - B.League One,Fukui Blowwinds,Yokohama Excellence,moneyline,,2.95,1.3012,,,,2026-12-03 12:54:04.696155+00:00
+1641300497,2026-12-05 06:05:00+00:00,Japan - B.League One,Fukui Blowwinds,Yokohama Excellence,spread,6.5,1.813,1.8547,,,,2026-12-03 12:54:04.696155+00:00
+1641300497,2026-12-05 06:05:00+00:00,Japan - B.League One,Fukui Blowwinds,Yokohama Excellence,total,168.0,,,,1.885,1.7874,2026-12-03 12:54:04.696155+00:00
+1641254833,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Boras Basket,Umea Basket,moneyline,,1.0249,9.34,,,,2026-12-03 12:54:04.696155+00:00
+1641254833,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Boras Basket,Umea Basket,spread,-19.0,1.9009,1.8333,,,,2026-12-03 12:54:04.696155+00:00
+1641254833,2026-12-04 18:04:00+00:00,Sweden - Basketligan,Boras Basket,Umea Basket,total,169.5,,,,1.8929,1.8475,2026-12-03 12:54:04.696155+00:00
+1641136050,2026-12-03 19:45:00+00:00,Europe - Euroleague,Real Madrid,Barcelona,moneyline,,1.2273,4.47,,,,2026-12-03 12:54:04.696155+00:00
+1641136050,2026-12-03 19:45:00+00:00,Europe - Euroleague,Real Madrid,Barcelona,spread,-9.0,1.9174,1.9346,,,,2026-12-03 12:54:04.696155+00:00
+1641136050,2026-12-03 19:45:00+00:00,Europe - Euroleague,Real Madrid,Barcelona,total,182.5,,,,2.04,1.8264,2026-12-03 12:54:04.696155+00:00
+1641284172,2026-12-04 19:30:00+00:00,British - SLB,Leicester Riders,Sheffield Sharks,moneyline,,2.11,1.6711,,,,2026-12-03 12:54:04.696155+00:00
+1641284172,2026-12-04 19:30:00+00:00,British - SLB,Leicester Riders,Sheffield Sharks,spread,2.5,1.8621,1.8772,,,,2026-12-03 12:54:04.696155+00:00
+1641284172,2026-12-04 19:30:00+00:00,British - SLB,Leicester Riders,Sheffield Sharks,total,165.5,,,,1.8696,1.8696,2026-12-03 12:54:04.696155+00:00
+1641196340,2026-12-04 01:05:00+00:00,Argentina - Liga Nacional,Ferro,Racing de Chivilcoy,moneyline,,1.4695,2.69,,,,2026-12-03 12:54:04.696155+00:00
+1641196340,2026-12-04 01:05:00+00:00,Argentina - Liga Nacional,Ferro,Racing de Chivilcoy,spread,-4.0,1.8264,2.0,,,,2026-12-03 12:54:04.696155+00:00
+1641196340,2026-12-04 01:05:00+00:00,Argentina - Liga Nacional,Ferro,Racing de Chivilcoy,total,160.0,,,,1.9615,1.8621,2026-12-03 12:54:04.696155+00:00
+1641197362,2026-12-03 19:15:00+00:00,Iceland - Premier League,UMF Grindavik,Hottur,moneyline,,1.2283,3.33,,,,2026-12-03 12:54:04.696155+00:00
+1641197362,2026-12-03 19:15:00+00:00,Iceland - Premier League,UMF Grindavik,Hottur,spread,-8.0,1.8,1.8696,,,,2026-12-03 12:54:04.696155+00:00
+1641197362,2026-12-03 19:15:00+00:00,Iceland - Premier League,UMF Grindavik,Hottur,total,185.5,,,,1.7752,1.9009,2026-12-03 12:54:04.696155+00:00
+1641189780,2026-12-03 17:00:00+00:00,Qatar - Basketball League,Al Ahli Qatar,Al Wakrah,moneyline,,2.04,1.7246,,,,2026-12-03 12:54:04.696155+00:00
+1641189780,2026-12-03 17:00:00+00:00,Qatar - Basketball League,Al Ahli Qatar,Al Wakrah,spread,2.0,1.8197,1.9259,,,,2026-12-03 12:54:04.696155+00:00
+1641189780,2026-12-03 17:00:00+00:00,Qatar - Basketball League,Al Ahli Qatar,Al Wakrah,total,167.5,,,,1.8475,1.8929,2026-12-03 12:54:04.696155+00:00
+1641408546,2026-12-04 01:00:00+00:00,NCAA,Wisc Milwaukee,Wright State,moneyline,,2.6,1.5291,,,,2026-12-03 12:54:04.696155+00:00
+1641408546,2026-12-04 01:00:00+00:00,NCAA,Wisc Milwaukee,Wright State,spread,4.0,1.9434,1.9091,,,,2026-12-03 12:54:04.696155+00:00
+1641408546,2026-12-04 01:00:00+00:00,NCAA,Wisc Milwaukee,Wright State,total,148.0,,,,1.885,1.9346,2026-12-03 12:54:04.696155+00:00
+1641207328,2026-12-04 08:00:00+00:00,Australia - WNBL,Canberra Capitals,Bendigo Spirit,moneyline,,2.87,1.3663,,,,2026-12-03 12:54:04.696155+00:00
+1641207328,2026-12-04 08:00:00+00:00,Australia - WNBL,Canberra Capitals,Bendigo Spirit,spread,5.0,1.9009,1.8403,,,,2026-12-03 12:54:04.696155+00:00
+1641207328,2026-12-04 08:00:00+00:00,Australia - WNBL,Canberra Capitals,Bendigo Spirit,total,167.5,,,,1.8772,1.8621,2026-12-03 12:54:04.696155+00:00
+1641268505,2026-12-04 19:45:00+00:00,Spain - Liga FEB,Tizona Burgos,CD Estela,moneyline,,2.11,1.7407,,,,2026-12-03 12:54:04.696155+00:00
+1641268505,2026-12-04 19:45:00+00:00,Spain - Liga FEB,Tizona Burgos,CD Estela,spread,2.5,1.885,1.9346,,,,2026-12-03 12:54:04.696155+00:00
+1641268505,2026-12-04 19:45:00+00:00,Spain - Liga FEB,Tizona Burgos,CD Estela,total,171.5,,,,1.8547,1.9709,2026-12-03 12:54:04.696155+00:00
+1641139833,2026-12-03 19:00:00+00:00,Europe - Euroleague,Bayern Munich,Paris,moneyline,,2.05,1.813,,,,2026-12-03 12:54:04.696155+00:00
+1641139833,2026-12-03 19:00:00+00:00,Europe - Euroleague,Bayern Munich,Paris,spread,1.0,2.01,1.8475,,,,2026-12-03 12:54:04.696155+00:00
+1641139833,2026-12-03 19:00:00+00:00,Europe - Euroleague,Bayern Munich,Paris,total,186.5,,,,1.9434,1.9091,2026-12-03 12:54:04.696155+00:00
+1641413609,2026-12-03 17:00:00+00:00,Czech Republic - NBL,Basketbal Olomouc,SK Slavia Prague ERA NBK,spread,27.5,1.9009,1.8403,,,,2026-12-03 12:54:04.696155+00:00
+1641413609,2026-12-03 17:00:00+00:00,Czech Republic - NBL,Basketbal Olomouc,SK Slavia Prague ERA NBK,total,170.0,,,,1.8696,1.8696,2026-12-03 12:54:04.696155+00:00
+1641550127,2026-12-03 23:00:00+00:00,NCAA,Indiana,Western Illinois,spread,-37.0,1.9434,1.9091,,,,2026-12-03 12:54:04.696155+00:00
+1641550127,2026-12-03 23:00:00+00:00,NCAA,Indiana,Western Illinois,total,143.5,,,,1.9615,1.8621,2026-12-03 12:54:04.696155+00:00
+1641254784,2026-12-04 16:00:00+00:00,Bulgaria - NBL,Balkan Botevgrad,Rilski Sportist,moneyline,,1.5376,2.25,,,,2026-12-03 12:54:04.696155+00:00
+1641254784,2026-12-04 16:00:00+00:00,Bulgaria - NBL,Balkan Botevgrad,Rilski Sportist,spread,-3.5,1.7692,1.9009,,,,2026-12-03 12:54:04.696155+00:00
+1641254784,2026-12-04 16:00:00+00:00,Bulgaria - NBL,Balkan Botevgrad,Rilski Sportist,total,163.5,,,,1.8264,1.8403,2026-12-03 12:54:04.696155+00:00
+1641189801,2026-12-03 19:00:00+00:00,Poland - Basket Liga,Anwil Wloclawek,Slask Wroclaw,moneyline,,1.9709,1.8197,,,,2026-12-03 12:54:04.696155+00:00
+1641189801,2026-12-03 19:00:00+00:00,Poland - Basket Liga,Anwil Wloclawek,Slask Wroclaw,spread,2.0,1.8621,1.9259,,,,2026-12-03 12:54:04.696155+00:00
+1641189801,2026-12-03 19:00:00+00:00,Poland - Basket Liga,Anwil Wloclawek,Slask Wroclaw,total,169.0,,,,1.9615,1.8264,2026-12-03 12:54:04.696155+00:00
+1641300543,2026-12-05 08:00:00+00:00,Australia - WNBL,Townsville Fire,Adelaide Lightning,moneyline,,1.0776,6.02,,,,2026-12-03 12:54:04.696155+00:00
+1641300543,2026-12-05 08:00:00+00:00,Australia - WNBL,Townsville Fire,Adelaide Lightning,spread,-12.5,1.8333,1.9009,,,,2026-12-03 12:54:04.696155+00:00
+1641300543,2026-12-05 08:00:00+00:00,Australia - WNBL,Townsville Fire,Adelaide Lightning,total,163.5,,,,1.9346,1.8065,2026-12-03 12:54:04.696155+00:00
+1641254862,2026-12-04 19:00:00+00:00,Iceland - Premier League,Valur Reykjavik,IR Reykjavik,moneyline,,1.1721,3.76,,,,2026-12-03 12:54:04.696155+00:00
+1641254862,2026-12-04 19:00:00+00:00,Iceland - Premier League,Valur Reykjavik,IR Reykjavik,spread,-8.0,1.8547,1.813,,,,2026-12-03 12:54:04.696155+00:00
+1641254862,2026-12-04 19:00:00+00:00,Iceland - Premier League,Valur Reykjavik,IR Reykjavik,total,175.5,,,,1.8547,1.813,2026-12-03 12:54:04.696155+00:00
+1641346606,2026-12-05 15:00:00+00:00,Greek Basket League,AEK Athens,Kolossos Rhodes,moneyline,,1.4785,2.66,,,,2026-12-03 12:54:04.696155+00:00
+1641346606,2026-12-05 15:00:00+00:00,Greek Basket League,AEK Athens,Kolossos Rhodes,spread,-4.0,1.8264,2.0,,,,2026-12-03 12:54:04.696155+00:00
+1641346606,2026-12-05 15:00:00+00:00,Greek Basket League,AEK Athens,Kolossos Rhodes,total,159.5,,,,1.8929,1.9259,2026-12-03 12:54:04.696155+00:00
+1641177763,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,Plunge Olimpas,Alytaus Patriotai,moneyline,,1.6623,2.13,,,,2026-12-03 12:54:04.696155+00:00
+1641177763,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,Plunge Olimpas,Alytaus Patriotai,spread,-2.5,1.8772,1.8621,,,,2026-12-03 12:54:04.696155+00:00
+1641177763,2026-12-03 17:00:00+00:00,Lithuania - National Basketball League,Plunge Olimpas,Alytaus Patriotai,total,167.5,,,,1.9091,1.8264,2026-12-03 12:54:04.696155+00:00
+1641346607,2026-12-05 15:00:00+00:00,Greek Basket League,Peristeri BC,AS Karditsas,moneyline,,1.4082,2.9,,,,2026-12-03 12:54:04.696155+00:00
+1641346607,2026-12-05 15:00:00+00:00,Greek Basket League,Peristeri BC,AS Karditsas,spread,-5.5,1.8929,1.9259,,,,2026-12-03 12:54:04.696155+00:00
+1641346607,2026-12-05 15:00:00+00:00,Greek Basket League,Peristeri BC,AS Karditsas,total,156.5,,,,1.9434,1.8772,2026-12-03 12:54:04.696155+00:00
+1641344094,2026-12-05 15:00:00+00:00,Greek Basket League,Maroussi Athens,Iraklis 2022,moneyline,,1.6494,2.26,,,,2026-12-03 12:54:04.696155+00:00
+1641344094,2026-12-05 15:00:00+00:00,Greek Basket League,Maroussi Athens,Iraklis 2022,spread,-2.5,1.8403,1.9804,,,,2026-12-03 12:54:04.696155+00:00
+1641344094,2026-12-05 15:00:00+00:00,Greek Basket League,Maroussi Athens,Iraklis 2022,total,162.0,,,,1.8547,1.9709,2026-12-03 12:54:04.696155+00:00
+1641244397,2026-12-04 17:00:00+00:00,Romania - Division A,CSM CSU Oradea,CS Valcea 1924,moneyline,,1.4348,2.48,,,,2026-12-03 12:54:04.696155+00:00
+1641244397,2026-12-04 17:00:00+00:00,Romania - Division A,CSM CSU Oradea,CS Valcea 1924,spread,-4.5,1.885,1.7874,,,,2026-12-03 12:54:04.696155+00:00
+1641244397,2026-12-04 17:00:00+00:00,Romania - Division A,CSM CSU Oradea,CS Valcea 1924,total,169.0,,,,1.885,1.7874,2026-12-03 12:54:04.696155+00:00
+1641228499,2026-12-04 16:30:00+00:00,Finland - Korisliiga,Kouvot Kouvola,Helsinki Seagulls,moneyline,,2.15,1.7092,,,,2026-12-03 12:54:04.696155+00:00
+1641228499,2026-12-04 16:30:00+00:00,Finland - Korisliiga,Kouvot Kouvola,Helsinki Seagulls,spread,2.5,1.9434,1.8772,,,,2026-12-03 12:54:04.696155+00:00
+1641228499,2026-12-04 16:30:00+00:00,Finland - Korisliiga,Kouvot Kouvola,Helsinki Seagulls,total,175.5,,,,1.9009,1.9174,2026-12-03 12:54:04.696155+00:00
+1641408545,2026-12-04 00:30:00+00:00,NCAA,Wisc Green Bay,Northern Illinois,moneyline,,1.8264,2.04,,,,2026-12-03 12:54:04.696155+00:00
+1641408545,2026-12-04 00:30:00+00:00,NCAA,Wisc Green Bay,Northern Illinois,spread,-2.0,2.0,1.8547,,,,2026-12-03 12:54:04.696155+00:00
+1641408545,2026-12-04 00:30:00+00:00,NCAA,Wisc Green Bay,Northern Illinois,total,141.0,,,,1.8696,1.9524,2026-12-03 12:54:04.696155+00:00
+1641298540,2026-12-05 06:05:00+00:00,Japan - B.League One,Kanazawa Samurai Orchestra,Niigata Albirex BB,moneyline,,1.9524,1.7246,,,,2026-12-03 12:54:04.696155+00:00
+1641298540,2026-12-05 06:05:00+00:00,Japan - B.League One,Kanazawa Samurai Orchestra,Niigata Albirex BB,spread,1.5,1.8696,1.8,,,,2026-12-03 12:54:04.696155+00:00
+1641298540,2026-12-05 06:05:00+00:00,Japan - B.League One,Kanazawa Samurai Orchestra,Niigata Albirex BB,total,148.5,,,,1.8547,1.813,2026-12-03 12:54:04.696155+00:00
+1641290992,2026-12-05 05:05:00+00:00,Japan - B.League One,Ehime Orange Vikings,Tokushima Gambarous,moneyline,,3.19,1.2513,,,,2026-12-03 12:54:04.696155+00:00
+1641290992,2026-12-05 05:05:00+00:00,Japan - B.League One,Ehime Orange Vikings,Tokushima Gambarous,spread,7.5,1.7937,1.8696,,,,2026-12-03 12:54:04.696155+00:00
+1641290992,2026-12-05 05:05:00+00:00,Japan - B.League One,Ehime Orange Vikings,Tokushima Gambarous,total,168.0,,,,1.885,1.7812,2026-12-03 12:54:04.696155+00:00
+1641427459,2026-12-03 18:00:00+00:00,Slovenia - 1. SKL,KK Nova Gorica Mladi,KD Ilirija,moneyline,,3.05,1.2778,,,,2026-12-03 12:54:04.696155+00:00
+1641427459,2026-12-03 18:00:00+00:00,Slovenia - 1. SKL,KK Nova Gorica Mladi,KD Ilirija,spread,7.5,1.9091,1.7634,,,,2026-12-03 12:54:04.696155+00:00
+1641427459,2026-12-03 18:00:00+00:00,Slovenia - 1. SKL,KK Nova Gorica Mladi,KD Ilirija,total,156.0,,,,1.8696,1.8,2026-12-03 12:54:04.696155+00:00
+1641300564,2026-12-05 10:00:00+00:00,Turkey - Super League,Esenler Erokspor,Pinar Karsiyaka,moneyline,,1.3413,2.78,,,,2026-12-03 12:54:04.696155+00:00
+1641300564,2026-12-05 10:00:00+00:00,Turkey - Super League,Esenler Erokspor,Pinar Karsiyaka,spread,-6.5,1.885,1.7812,,,,2026-12-03 12:54:04.696155+00:00
+1641300564,2026-12-05 10:00:00+00:00,Turkey - Super League,Esenler Erokspor,Pinar Karsiyaka,total,166.5,,,,1.8621,1.8065,2026-12-03 12:54:04.696155+00:00
+1641284192,2026-12-04 21:00:00+00:00,Mexico - Liga ABE,ANAHUAC Queretaro,Universidad Montrer,moneyline,,1.0694,4.66,,,,2026-12-03 12:54:04.696155+00:00
+1641284192,2026-12-04 21:00:00+00:00,Mexico - Liga ABE,ANAHUAC Queretaro,Universidad Montrer,spread,-11.5,1.8621,1.7407,,,,2026-12-03 12:54:04.696155+00:00
+1641284192,2026-12-04 21:00:00+00:00,Mexico - Liga ABE,ANAHUAC Queretaro,Universidad Montrer,total,157.0,,,,1.7937,1.8065,2026-12-03 12:54:04.696155+00:00
+1641228491,2026-12-04 17:00:00+00:00,Croatia - A1 Liga,KK Dubrovnik,KK Skrljevo,moneyline,,1.9524,1.7874,,,,2026-12-03 12:54:04.696155+00:00
+1641228491,2026-12-04 17:00:00+00:00,Croatia - A1 Liga,KK Dubrovnik,KK Skrljevo,spread,1.5,1.885,1.8547,,,,2026-12-03 12:54:04.696155+00:00
+1641228491,2026-12-04 17:00:00+00:00,Croatia - A1 Liga,KK Dubrovnik,KK Skrljevo,total,167.5,,,,1.9259,1.8197,2026-12-03 12:54:04.696155+00:00
+1641254854,2026-12-04 19:00:00+00:00,France - Championnat Pro B,ASC Denain,Hyeres-Toulon,moneyline,,1.2825,3.57,,,,2026-12-03 12:54:04.696155+00:00
+1641254854,2026-12-04 19:00:00+00:00,France - Championnat Pro B,ASC Denain,Hyeres-Toulon,spread,-7.5,1.9346,1.885,,,,2026-12-03 12:54:04.696155+00:00
+1641254854,2026-12-04 19:00:00+00:00,France - Championnat Pro B,ASC Denain,Hyeres-Toulon,total,174.0,,,,1.9901,1.8333,2026-12-03 12:54:04.696155+00:00
