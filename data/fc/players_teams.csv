@@ -90923,3 +90923,35 @@ id,tournament_id,club1,club2,ht1,ht2
 2411675,263953,Vitoria SC,Braga,,
 2411676,263953,Porto,Vitoria SC,,
 2411677,263953,Benfica,Sporting CP,,
+2412018,263934,Morocco,Czechia,1,0
+2412019,263934,Netherlands,Germany,0,3
+2412020,263934,Germany,Morocco,1,1
+2412021,263934,Czechia,Norway,0,0
+2412022,263934,Norway,Germany,1,1
+2412023,263934,Morocco,Netherlands,1,1
+2412024,263934,Netherlands,Norway,1,0
+2412025,263934,Germany,Czechia,3,0
+2412026,263934,Czechia,Netherlands,0,3
+2412027,263934,Norway,Morocco,2,1
+2412028,263934,Czechia,Morocco,1,2
+2412029,263934,Germany,Netherlands,1,4
+2412030,263934,Morocco,Germany,,
+2412031,263934,Norway,Czechia,,
+2412032,263934,Germany,Norway,,
+2412033,263934,Netherlands,Morocco,,
+2412034,263934,Norway,Netherlands,,
+2412035,263934,Czechia,Germany,,
+2412036,263934,Netherlands,Czechia,,
+2412037,263934,Morocco,Norway,,
+2412098,263976,Boca Juniors,River Plate,3,0
+2412099,263976,Boca Juniors,Racing Club,1,0
+2412100,263976,River Plate,Racing Club,4,2
+2412101,263976,River Plate,Boca Juniors,1,2
+2412102,263976,Racing Club,Boca Juniors,,
+2412103,263976,Racing Club,River Plate,,
+2412104,263976,Boca Juniors,River Plate,,
+2412105,263976,Boca Juniors,Racing Club,,
+2412106,263976,River Plate,Racing Club,,
+2412107,263976,River Plate,Boca Juniors,,
+2412108,263976,Racing Club,Boca Juniors,,
+2412109,263976,Racing Club,River Plate,,
