@@ -90743,14 +90743,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2411905,263960,Argentina,Brazil,,
 2411906,263960,Colombia,Argentina,,
 2411907,263960,Ecuador,Uruguay,,
-2412620,263997,Salzburg,Fenerbahce,0,0
-2412621,263997,Porto,Aston Villa,0,1
-2412622,263997,Aston Villa,Salzburg,2,1
-2412623,263997,Fenerbahce,Roma,1,1
-2412624,263997,Roma,Aston Villa,0,0
-2412625,263997,Salzburg,Porto,0,1
-2412626,263997,Porto,Roma,3,1
-2412627,263997,Aston Villa,Fenerbahce,1,0
+2412620,263997,Salzburg,Fenerbahce,0.0,0.0
+2412621,263997,Porto,Aston Villa,0.0,1.0
+2412622,263997,Aston Villa,Salzburg,2.0,1.0
+2412623,263997,Fenerbahce,Roma,1.0,1.0
+2412624,263997,Roma,Aston Villa,0.0,0.0
+2412625,263997,Salzburg,Porto,0.0,1.0
+2412626,263997,Porto,Roma,3.0,1.0
+2412627,263997,Aston Villa,Fenerbahce,1.0,0.0
 2412628,263997,Fenerbahce,Porto,,
 2412629,263997,Roma,Salzburg,,
 2412630,263997,Fenerbahce,Salzburg,,
@@ -90763,3 +90763,63 @@ id,tournament_id,club1,club2,ht1,ht2
 2412637,263997,Fenerbahce,Aston Villa,,
 2412638,263997,Porto,Fenerbahce,,
 2412639,263997,Salzburg,Roma,,
+2411978,263931,Frankfurt,B Dortmund,2,1
+2411979,263931,Stuttgart,Bayern Munchen,0,4
+2411980,263931,Bayern Munchen,Frankfurt,2,2
+2411981,263931,B Dortmund,Leipzig,3,3
+2411982,263931,Leipzig,Bayern Munchen,1,2
+2411983,263931,Frankfurt,Stuttgart,4,0
+2411984,263931,Stuttgart,Leipzig,1,0
+2411985,263931,Bayern Munchen,B Dortmund,2,1
+2411986,263931,B Dortmund,Stuttgart,0,2
+2411987,263931,Leipzig,Frankfurt,2,0
+2411988,263931,B Dortmund,Frankfurt,4,1
+2411989,263931,Bayern Munchen,Stuttgart,1,2
+2411990,263931,Frankfurt,Bayern Munchen,1,2
+2411991,263931,Leipzig,B Dortmund,3,1
+2411992,263931,Bayern Munchen,Leipzig,0,0
+2411993,263931,Stuttgart,Frankfurt,0,2
+2411994,263931,Leipzig,Stuttgart,,
+2411995,263931,B Dortmund,Bayern Munchen,,
+2411996,263931,Stuttgart,B Dortmund,,
+2411997,263931,Frankfurt,Leipzig,,
+2412760,263944,Napoli,Roma,0,2
+2412761,263944,Bologna,Sassuolo,2,3
+2412762,263944,Sassuolo,Napoli,2,2
+2412763,263944,Roma,Juventus,2,1
+2412764,263944,Juventus,Sassuolo,0,2
+2412765,263944,Napoli,Bologna,1,2
+2412766,263944,Bologna,Juventus,1,2
+2412767,263944,Sassuolo,Roma,0,0
+2412768,263944,Roma,Bologna,1,2
+2412769,263944,Juventus,Napoli,1,1
+2412770,263944,Roma,Napoli,1,1
+2412771,263944,Sassuolo,Bologna,0,0
+2412772,263944,Napoli,Sassuolo,,
+2412773,263944,Juventus,Roma,,
+2412774,263944,Sassuolo,Juventus,,
+2412775,263944,Bologna,Napoli,,
+2412776,263944,Juventus,Bologna,,
+2412777,263944,Roma,Sassuolo,,
+2412778,263944,Bologna,Roma,,
+2412779,263944,Napoli,Juventus,,
+2413655,263954,Man City,Chelsea,2,2
+2412901,263954,Tottenham,Arsenal,0,3
+2413656,263954,Arsenal,Man City,5,1
+2412903,263954,Chelsea,Liverpool,2,0
+2412904,263954,Liverpool,Arsenal,2,3
+2413657,263954,Man City,Tottenham,3,2
+2412906,263954,Tottenham,Liverpool,0,2
+2412907,263954,Arsenal,Chelsea,1,2
+2412908,263954,Chelsea,Tottenham,,
+2413658,263954,Liverpool,Man City,,
+2413659,263954,Chelsea,Man City,,
+2412911,263954,Arsenal,Tottenham,,
+2413660,263954,Man City,Arsenal,,
+2412913,263954,Liverpool,Chelsea,,
+2412914,263954,Arsenal,Liverpool,,
+2413661,263954,Tottenham,Man City,,
+2412916,263954,Liverpool,Tottenham,,
+2412917,263954,Chelsea,Arsenal,,
+2412918,263954,Tottenham,Chelsea,,
+2413662,263954,Man City,Liverpool,,
