@@ -90823,3 +90823,63 @@ id,tournament_id,club1,club2,ht1,ht2
 2412917,263954,Chelsea,Arsenal,,
 2412918,263954,Tottenham,Chelsea,,
 2413662,263954,Man City,Liverpool,,
+2411998,263932,Bayern Munchen,Liverpool,2,4
+2411999,263932,Atleti,Real Madrid,2,0
+2412000,263932,Real Madrid,Bayern Munchen,1,2
+2412001,263932,Liverpool,Paris,3,3
+2412002,263932,Paris,Real Madrid,1,3
+2412003,263932,Bayern Munchen,Atleti,1,2
+2412004,263932,Atleti,Paris,0,0
+2412005,263932,Real Madrid,Liverpool,3,1
+2412006,263932,Liverpool,Atleti,0,2
+2412007,263932,Paris,Bayern Munchen,0,0
+2412008,263932,Liverpool,Bayern Munchen,1,1
+2412009,263932,Real Madrid,Atleti,2,1
+2412010,263932,Bayern Munchen,Real Madrid,2,1
+2412011,263932,Paris,Liverpool,0,3
+2412012,263932,Real Madrid,Paris,,
+2412013,263932,Atleti,Bayern Munchen,,
+2412014,263932,Paris,Atleti,,
+2412015,263932,Liverpool,Real Madrid,,
+2412016,263932,Atleti,Liverpool,,
+2412017,263932,Bayern Munchen,Paris,,
+2411908,263965,Ecuador,Argentina,3,3
+2411909,263965,Colombia,Brazil,0,1
+2411910,263965,Brazil,Ecuador,1,2
+2411911,263965,Argentina,Uruguay,3,1
+2411912,263965,Uruguay,Brazil,2,2
+2411913,263965,Ecuador,Colombia,2,2
+2411914,263965,Colombia,Uruguay,1,2
+2411915,263965,Brazil,Argentina,3,1
+2411916,263965,Argentina,Colombia,2,2
+2411917,263965,Uruguay,Ecuador,0,2
+2412490,263994,Juventus,B Dortmund,3,2
+2412491,263994,Man City,Sporting CP,3,4
+2412492,263994,Sporting CP,Juventus,6,2
+2412493,263994,B Dortmund,Arsenal,2,1
+2412494,263994,Arsenal,Sporting CP,2,5
+2412495,263994,Juventus,Man City,1,3
+2412496,263994,Man City,Arsenal,3,4
+2412497,263994,Sporting CP,B Dortmund,3,1
+2412498,263994,B Dortmund,Man City,,
+2412499,263994,Arsenal,Juventus,,
+2412640,263998,Real Madrid,Barcelona,0,0
+2412641,263998,Villarreal,Atleti,1,1
+2412642,263998,Atleti,Real Madrid,4,0
+2412643,263998,Barcelona,Athletic Club,3,1
+2412644,263998,Athletic Club,Atleti,2,0
+2412645,263998,Real Madrid,Villarreal,2,1
+2412646,263998,Villarreal,Athletic Club,0,2
+2412647,263998,Atleti,Barcelona,1,3
+2412648,263998,Barcelona,Villarreal,,
+2412649,263998,Athletic Club,Real Madrid,,
+2412650,263998,Barcelona,Real Madrid,,
+2412651,263998,Atleti,Villarreal,,
+2412652,263998,Real Madrid,Atleti,,
+2412653,263998,Athletic Club,Barcelona,,
+2412654,263998,Atleti,Athletic Club,,
+2412655,263998,Villarreal,Real Madrid,,
+2412656,263998,Athletic Club,Villarreal,,
+2412657,263998,Barcelona,Atleti,,
+2412658,263998,Villarreal,Barcelona,,
+2412659,263998,Real Madrid,Athletic Club,,
