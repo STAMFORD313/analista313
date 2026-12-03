@@ -8147,15 +8147,11 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1641454420,2026-12-02 03:30:00+00:00,ITF Men Gwalior - R1,Vraj Gohil,Bushan Haobam,moneyline,,1.578,2.42,,,,2026-12-02 03:20:33.222345+00:00
 1641454420,2026-12-02 03:30:00+00:00,ITF Men Gwalior - R1,Vraj Gohil,Bushan Haobam,spread,-1.5,2.21,1.6803,,,,2026-12-02 03:20:33.222345+00:00
 1641454420,2026-12-02 03:30:00+00:00,ITF Men Gwalior - R1,Vraj Gohil,Bushan Haobam,total,2.5,,,,2.94,1.4132,2026-12-02 03:20:33.222345+00:00
-1641507539,2026-12-02 04:00:00+00:00,ITF Men Santa Cruz - R1,Felipe De Dios,Leon Achurra Correa,moneyline,,1.1094,6.99,,,,2026-12-02 03:40:46.157065+00:00
 1641507539,2026-12-02 04:00:00+00:00,ITF Men Santa Cruz - R1,Felipe De Dios,Leon Achurra Correa,spread,-1.5,1.289,3.67,,,,2026-12-02 03:40:46.157065+00:00
 1641507539,2026-12-02 04:00:00+00:00,ITF Men Santa Cruz - R1,Felipe De Dios,Leon Achurra Correa,total,2.5,,,,5.11,1.1745,2026-12-02 03:40:46.157065+00:00
 1641507664,2026-12-02 04:00:00+00:00,ITF Men Santa Cruz - R1,Robin Eldin,Valentin Basel,moneyline,,5.35,1.1631,,,,2026-12-02 03:40:46.157065+00:00
 1641507664,2026-12-02 04:00:00+00:00,ITF Men Santa Cruz - R1,Robin Eldin,Valentin Basel,spread,1.5,2.52,1.5376,,,,2026-12-02 03:40:46.157065+00:00
 1641507664,2026-12-02 04:00:00+00:00,ITF Men Santa Cruz - R1,Robin Eldin,Valentin Basel,total,2.5,,,,3.32,1.3401,2026-12-02 03:40:46.157065+00:00
-1641507663,2026-12-02 04:00:00+00:00,ITF Men Santa Cruz - R1,Pedro Liborio,Valentin Guadagno,moneyline,,1.3333,3.36,,,,2026-12-02 03:40:46.157065+00:00
-1641507663,2026-12-02 04:00:00+00:00,ITF Men Santa Cruz - R1,Pedro Liborio,Valentin Guadagno,spread,-1.5,1.7143,2.16,,,,2026-12-02 03:40:46.157065+00:00
-1641507663,2026-12-02 04:00:00+00:00,ITF Men Santa Cruz - R1,Pedro Liborio,Valentin Guadagno,total,2.5,,,,3.4,1.3268,2026-12-02 03:40:46.157065+00:00
 1641448480,2026-12-02 04:30:00+00:00,ITF Men Gwalior - R1,Aashravya Mehra,Rohan Mehra,moneyline,,2.98,1.4032,,,,2026-12-02 04:11:46.267695+00:00
 1641448480,2026-12-02 04:30:00+00:00,ITF Men Gwalior - R1,Aashravya Mehra,Rohan Mehra,spread,1.5,1.8696,1.9524,,,,2026-12-02 04:11:46.267695+00:00
 1641448480,2026-12-02 04:30:00+00:00,ITF Men Gwalior - R1,Aashravya Mehra,Rohan Mehra,total,2.5,,,,2.85,1.4367,2026-12-02 04:11:46.267695+00:00
@@ -8427,7 +8423,6 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1641508855,2026-12-02 16:08:00+00:00,ITF Men Port St. Lucie - R1,Raphael Perot,Noah Schlagenhauf,moneyline,,1.1704,5.19,,,,2026-12-02 15:45:56.147600+00:00
 1641508855,2026-12-02 16:08:00+00:00,ITF Men Port St. Lucie - R1,Raphael Perot,Noah Schlagenhauf,spread,-1.5,1.5181,2.57,,,,2026-12-02 15:45:56.147600+00:00
 1641508855,2026-12-02 16:08:00+00:00,ITF Men Port St. Lucie - R1,Raphael Perot,Noah Schlagenhauf,total,2.5,,,,3.39,1.3268,2026-12-02 15:45:56.147600+00:00
-1641507665,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Santiago Lora,Bastian Malla,moneyline,,7.73,1.0943,,,,2026-12-02 15:45:56.147600+00:00
 1641518274,2026-12-02 16:00:00+00:00,ITF Men Tallahassee - R1,Andreas Timini,Tyler Bowers,moneyline,,1.6757,2.22,,,,2026-12-02 15:45:56.147600+00:00
 1641518274,2026-12-02 16:00:00+00:00,ITF Men Tallahassee - R1,Andreas Timini,Tyler Bowers,spread,-1.5,2.52,1.5376,,,,2026-12-02 15:45:56.147600+00:00
 1641518274,2026-12-02 16:00:00+00:00,ITF Men Tallahassee - R1,Andreas Timini,Tyler Bowers,total,2.5,,,,2.72,1.4717,2026-12-02 15:45:56.147600+00:00
@@ -8449,18 +8444,12 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1641491542,2026-12-02 16:34:00+00:00,ITF Men Madrid - R1,Borys Zgola,Alejandro Manzanera Pertusa,moneyline,,5.5,1.1565,,,,2026-12-02 15:45:56.147600+00:00
 1641491542,2026-12-02 16:34:00+00:00,ITF Men Madrid - R1,Borys Zgola,Alejandro Manzanera Pertusa,spread,1.5,2.53,1.5348,,,,2026-12-02 15:45:56.147600+00:00
 1641491542,2026-12-02 16:34:00+00:00,ITF Men Madrid - R1,Borys Zgola,Alejandro Manzanera Pertusa,total,2.5,,,,3.27,1.3472,2026-12-02 15:45:56.147600+00:00
-1641507541,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Julian Cundom,Manuel Mouilleron Salvo,moneyline,,1.2959,3.62,,,,2026-12-02 15:45:56.147600+00:00
-1641507541,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Julian Cundom,Manuel Mouilleron Salvo,spread,-1.5,1.7463,2.11,,,,2026-12-02 15:45:56.147600+00:00
-1641507541,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Julian Cundom,Manuel Mouilleron Salvo,total,2.5,,,,3.07,1.3846,2026-12-02 15:45:56.147600+00:00
 1641507667,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Alex Blanchar,Henry Best,moneyline,,3.27,1.3472,,,,2026-12-02 15:45:56.147600+00:00
 1641507667,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Alex Blanchar,Henry Best,spread,1.5,1.9901,1.8333,,,,2026-12-02 15:45:56.147600+00:00
 1641507667,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Alex Blanchar,Henry Best,total,2.5,,,,3.02,1.3953,2026-12-02 15:45:56.147600+00:00
 1641462851,2026-12-02 16:00:00+00:00,WTA 125k Angers - R16,Sonay Kartal,Greet Minnen,moneyline,,1.3759,3.16,,,,2026-12-02 15:45:56.147600+00:00
 1641462851,2026-12-02 16:00:00+00:00,WTA 125k Angers - R16,Sonay Kartal,Greet Minnen,spread,-1.5,1.9615,1.8772,,,,2026-12-02 15:45:56.147600+00:00
 1641462851,2026-12-02 16:00:00+00:00,WTA 125k Angers - R16,Sonay Kartal,Greet Minnen,total,2.5,,,,2.87,1.4405,2026-12-02 15:45:56.147600+00:00
-1641507540,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Nicolas Ciancaglini,Agustin Eduardo Cuellar Lorberg,moneyline,,5.39,1.1613,,,,2026-12-02 15:45:56.147600+00:00
-1641507540,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Nicolas Ciancaglini,Agustin Eduardo Cuellar Lorberg,spread,1.5,2.88,1.4274,,,,2026-12-02 15:45:56.147600+00:00
-1641507540,2026-12-02 16:00:00+00:00,ITF Men Santa Cruz - R1,Nicolas Ciancaglini,Agustin Eduardo Cuellar Lorberg,total,2.5,,,,4.03,1.25,2026-12-02 15:45:56.147600+00:00
 1641497548,2026-12-02 16:00:00+00:00,ITF Men Punta Cana - R1,Jack Mcgary,Anders Matta,moneyline,,1.1374,6.0,,,,2026-12-02 15:45:56.147600+00:00
 1641497548,2026-12-02 16:00:00+00:00,ITF Men Punta Cana - R1,Jack Mcgary,Anders Matta,spread,-1.5,1.3534,3.23,,,,2026-12-02 15:45:56.147600+00:00
 1641497548,2026-12-02 16:00:00+00:00,ITF Men Punta Cana - R1,Jack Mcgary,Anders Matta,total,2.5,,,,4.45,1.2146,2026-12-02 15:45:56.147600+00:00
@@ -8563,102 +8552,124 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1641561865,2026-12-02 22:30:00+00:00,ITF Men Port St. Lucie - R1,Matthew Segura,Aleksandar Mitric,spread,-1.5,2.52,1.5376,,,,2026-12-02 21:32:35.107349+00:00
 1641561865,2026-12-02 22:30:00+00:00,ITF Men Port St. Lucie - R1,Matthew Segura,Aleksandar Mitric,total,2.5,,,,2.65,1.4902,2026-12-02 21:32:35.107349+00:00
 1641518268,2026-12-02 22:30:00+00:00,WTA 125k Quito - Doubles,Zhibek Kulambayeva / Valeriya Strakhova,Mell Reasco Gonzalez / Camila Romero,moneyline,,1.1901,4.36,,,,2026-12-02 21:48:12.697226+00:00
-1641550117,2026-12-03 07:00:00+00:00,ITF Men Islamabad - R16,Essa Qabazard,Dominik Palan,moneyline,,12.22,1.0346,,,,2026-12-02 23:18:34.351035+00:00
-1641550117,2026-12-03 07:00:00+00:00,ITF Men Islamabad - R16,Essa Qabazard,Dominik Palan,spread,1.5,4.54,1.1828,,,,2026-12-02 23:18:34.351035+00:00
-1641550117,2026-12-03 07:00:00+00:00,ITF Men Islamabad - R16,Essa Qabazard,Dominik Palan,total,2.5,,,,5.24,1.1447,2026-12-02 23:18:34.351035+00:00
-1641529956,2026-12-03 05:00:00+00:00,ITF Men Islamabad - R16,Sena Okabe,Muhammad Shoaib,moneyline,,3.84,1.2551,,,,2026-12-02 23:18:34.351035+00:00
-1641529956,2026-12-03 05:00:00+00:00,ITF Men Islamabad - R16,Sena Okabe,Muhammad Shoaib,spread,1.5,2.22,1.6494,,,,2026-12-02 23:18:34.351035+00:00
-1641529956,2026-12-03 05:00:00+00:00,ITF Men Islamabad - R16,Sena Okabe,Muhammad Shoaib,total,2.5,,,,3.28,1.3279,2026-12-02 23:18:34.351035+00:00
-1641561769,2026-12-03 09:00:00+00:00,ITF Men Monastir 2 - QF,Matic Dimic,Diogo Morais,moneyline,,4.91,1.1608,,,,2026-12-02 23:18:34.351035+00:00
-1641561769,2026-12-03 09:00:00+00:00,ITF Men Monastir 2 - QF,Matic Dimic,Diogo Morais,spread,1.5,2.49,1.5076,,,,2026-12-02 23:18:34.351035+00:00
-1641561769,2026-12-03 09:00:00+00:00,ITF Men Monastir 2 - QF,Matic Dimic,Diogo Morais,total,2.5,,,,3.27,1.3145,2026-12-02 23:18:34.351035+00:00
-1641550114,2026-12-03 06:00:00+00:00,ITF Men Gwalior - R16,Saheb Sodhi,Grigoriy Lomakin,moneyline,,3.18,1.3289,,,,2026-12-02 23:18:34.351035+00:00
-1641550114,2026-12-03 06:00:00+00:00,ITF Men Gwalior - R16,Saheb Sodhi,Grigoriy Lomakin,spread,1.5,1.9901,1.7752,,,,2026-12-02 23:18:34.351035+00:00
-1641550114,2026-12-03 06:00:00+00:00,ITF Men Gwalior - R16,Saheb Sodhi,Grigoriy Lomakin,total,2.5,,,,3.01,1.3636,2026-12-02 23:18:34.351035+00:00
-1641561745,2026-12-03 11:30:00+00:00,ITF Men Madrid - R16,Ignacio Parisca,Enrique Carrascosa Diaz,moneyline,,1.2519,3.73,,,,2026-12-02 23:18:34.351035+00:00
-1641561745,2026-12-03 11:30:00+00:00,ITF Men Madrid - R16,Ignacio Parisca,Enrique Carrascosa Diaz,spread,-1.5,1.6711,2.15,,,,2026-12-02 23:18:34.351035+00:00
-1641561745,2026-12-03 11:30:00+00:00,ITF Men Madrid - R16,Ignacio Parisca,Enrique Carrascosa Diaz,total,2.5,,,,3.01,1.3636,2026-12-02 23:18:34.351035+00:00
-1641471128,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Dimitris Azoidis,Jacopo Bilardo,moneyline,,2.03,1.8197,,,,2026-12-02 23:18:34.351035+00:00
-1641471128,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Dimitris Azoidis,Jacopo Bilardo,spread,1.5,1.4673,2.76,,,,2026-12-02 23:18:34.351035+00:00
-1641471128,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Dimitris Azoidis,Jacopo Bilardo,total,2.5,,,,2.63,1.5076,2026-12-02 23:18:34.351035+00:00
-1641462872,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Melios Efstathiou,Miles Jones,moneyline,,2.34,1.625,,,,2026-12-02 23:18:34.351035+00:00
-1641462872,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Melios Efstathiou,Miles Jones,spread,1.5,1.5747,2.45,,,,2026-12-02 23:18:34.351035+00:00
-1641462872,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Melios Efstathiou,Miles Jones,total,2.5,,,,2.59,1.5208,2026-12-02 23:18:34.351035+00:00
-1641561746,2026-12-03 11:30:00+00:00,ITF Men Madrid - R16,Oscar Pinto Sansano,Kenny De Schepper,moneyline,,2.69,1.4405,,,,2026-12-02 23:18:34.351035+00:00
-1641561746,2026-12-03 11:30:00+00:00,ITF Men Madrid - R16,Oscar Pinto Sansano,Kenny De Schepper,spread,1.5,1.6944,2.11,,,,2026-12-02 23:18:34.351035+00:00
-1641561746,2026-12-03 11:30:00+00:00,ITF Men Madrid - R16,Oscar Pinto Sansano,Kenny De Schepper,total,2.5,,,,2.52,1.4975,2026-12-02 23:18:34.351035+00:00
-1641561744,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Duje Ajdukovic,John Echeverria,moneyline,,1.4386,2.7,,,,2026-12-02 23:18:34.351035+00:00
-1641561744,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Duje Ajdukovic,John Echeverria,spread,-1.5,2.1,1.6993,,,,2026-12-02 23:18:34.351035+00:00
-1641561744,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Duje Ajdukovic,John Echeverria,total,2.5,,,,2.56,1.4831,2026-12-02 23:18:34.351035+00:00
-1641550113,2026-12-03 03:30:00+00:00,ITF Men Gwalior - R16,Madhwin Kamath,Hitesh Chauhan,moneyline,,2.01,1.7299,,,,2026-12-02 23:18:34.351035+00:00
-1641550113,2026-12-03 03:30:00+00:00,ITF Men Gwalior - R16,Madhwin Kamath,Hitesh Chauhan,spread,1.5,1.4405,2.63,,,,2026-12-02 23:18:34.351035+00:00
-1641550113,2026-12-03 03:30:00+00:00,ITF Men Gwalior - R16,Madhwin Kamath,Hitesh Chauhan,total,2.5,,,,2.48,1.4902,2026-12-02 23:18:34.351035+00:00
-1641562017,2026-12-03 10:00:00+00:00,ITF Men Madrid - R16,Roberto Perez Socas,Leonid Sheyngezikht,moneyline,,2.23,1.6211,,,,2026-12-02 23:18:34.351035+00:00
-1641562017,2026-12-03 10:00:00+00:00,ITF Men Madrid - R16,Roberto Perez Socas,Leonid Sheyngezikht,spread,1.5,1.5714,2.33,,,,2026-12-02 23:18:34.351035+00:00
-1641562017,2026-12-03 10:00:00+00:00,ITF Men Madrid - R16,Roberto Perez Socas,Leonid Sheyngezikht,total,2.5,,,,2.59,1.4717,2026-12-02 23:18:34.351035+00:00
-1641550119,2026-12-03 07:00:00+00:00,ITF Men Islamabad - R16,Boris Butulija,Mohammad Alkotop,moneyline,,2.54,1.4878,,,,2026-12-02 23:18:34.351035+00:00
-1641550119,2026-12-03 07:00:00+00:00,ITF Men Islamabad - R16,Boris Butulija,Mohammad Alkotop,spread,1.5,1.7246,2.06,,,,2026-12-02 23:18:34.351035+00:00
-1641550119,2026-12-03 07:00:00+00:00,ITF Men Islamabad - R16,Boris Butulija,Mohammad Alkotop,total,2.5,,,,2.85,1.3984,2026-12-02 23:18:34.351035+00:00
-1641561766,2026-12-03 09:00:00+00:00,ITF Men Monastir 2 - QF,Pietro Marino,Daniel Jade,moneyline,,4.61,1.1786,,,,2026-12-02 23:18:34.351035+00:00
-1641561766,2026-12-03 09:00:00+00:00,ITF Men Monastir 2 - QF,Pietro Marino,Daniel Jade,spread,1.5,2.36,1.5556,,,,2026-12-02 23:18:34.351035+00:00
-1641561766,2026-12-03 09:00:00+00:00,ITF Men Monastir 2 - QF,Pietro Marino,Daniel Jade,total,2.5,,,,3.14,1.3378,2026-12-02 23:18:34.351035+00:00
-1641561743,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Yannik Kelm,Billy Blaydes,moneyline,,1.3906,2.88,,,,2026-12-02 23:18:34.351035+00:00
-1641561743,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Yannik Kelm,Billy Blaydes,spread,-1.5,1.9434,1.813,,,,2026-12-02 23:18:34.351035+00:00
-1641561743,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Yannik Kelm,Billy Blaydes,total,2.5,,,,2.75,1.4237,2026-12-02 23:18:34.351035+00:00
-1641562010,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Luca Potenza,Pavel Lagutin,moneyline,,3.06,1.3534,,,,2026-12-02 23:18:34.351035+00:00
-1641562010,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Luca Potenza,Pavel Lagutin,spread,1.5,1.8403,1.9174,,,,2026-12-02 23:18:34.351035+00:00
-1641562010,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Luca Potenza,Pavel Lagutin,total,2.5,,,,2.68,1.4444,2026-12-02 23:18:34.351035+00:00
-1641562014,2026-12-03 10:00:00+00:00,ITF Men Madrid - R16,Vasco Leote Prata,Bernardo Munk Mesa,moneyline,,2.23,1.6211,,,,2026-12-02 23:18:34.351035+00:00
-1641562014,2026-12-03 10:00:00+00:00,ITF Men Madrid - R16,Vasco Leote Prata,Bernardo Munk Mesa,spread,1.5,1.5525,2.37,,,,2026-12-02 23:18:34.351035+00:00
-1641562014,2026-12-03 10:00:00+00:00,ITF Men Madrid - R16,Vasco Leote Prata,Bernardo Munk Mesa,total,2.5,,,,2.58,1.4762,2026-12-02 23:18:34.351035+00:00
-1641529951,2026-12-03 06:00:00+00:00,ITF Men Gwalior - R16,Willian Rejchtman Vinciguerra,Parth Aggarwal,moneyline,,1.0165,18.25,,,,2026-12-02 23:18:34.351035+00:00
 1641529951,2026-12-03 06:00:00+00:00,ITF Men Gwalior - R16,Willian Rejchtman Vinciguerra,Parth Aggarwal,spread,-1.5,1.1295,5.6,,,,2026-12-02 23:18:34.351035+00:00
 1641529951,2026-12-03 06:00:00+00:00,ITF Men Gwalior - R16,Willian Rejchtman Vinciguerra,Parth Aggarwal,total,2.5,,,,6.23,1.1089,2026-12-02 23:18:34.351035+00:00
-1641471129,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Leo Raquillet,Yshai Oliel,moneyline,,1.4587,2.8,,,,2026-12-02 23:18:34.351035+00:00
-1641471129,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Leo Raquillet,Yshai Oliel,spread,-1.5,2.06,1.8,,,,2026-12-02 23:18:34.351035+00:00
-1641471129,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Leo Raquillet,Yshai Oliel,total,2.5,,,,2.8,1.4566,2026-12-02 23:18:34.351035+00:00
-1641561740,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Amine Jamji,Semen Pankin,moneyline,,5.32,1.1412,,,,2026-12-02 23:18:34.351035+00:00
-1641561740,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Amine Jamji,Semen Pankin,spread,1.5,2.68,1.4444,,,,2026-12-02 23:18:34.351035+00:00
-1641561740,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Amine Jamji,Semen Pankin,total,2.5,,,,3.5,1.2809,2026-12-02 23:18:34.351035+00:00
-1641544515,2026-12-03 04:30:00+00:00,ITF Men Gwalior - R16,Om Verma,Rohan Mehra,moneyline,,4.44,1.1898,,,,2026-12-02 23:18:34.351035+00:00
-1641544515,2026-12-03 04:30:00+00:00,ITF Men Gwalior - R16,Om Verma,Rohan Mehra,spread,1.5,2.31,1.5814,,,,2026-12-02 23:18:34.351035+00:00
-1641544515,2026-12-03 04:30:00+00:00,ITF Men Gwalior - R16,Om Verma,Rohan Mehra,total,2.5,,,,3.2,1.3268,2026-12-02 23:18:34.351035+00:00
-1641529950,2026-12-03 03:30:00+00:00,ITF Men Gwalior - R16,Digvijay Pratap Singh,Udit Kamboj,moneyline,,1.0342,13.61,,,,2026-12-02 23:18:34.351035+00:00
-1641529950,2026-12-03 03:30:00+00:00,ITF Men Gwalior - R16,Digvijay Pratap Singh,Udit Kamboj,spread,-1.5,1.2247,4.16,,,,2026-12-02 23:18:34.351035+00:00
-1641529950,2026-12-03 03:30:00+00:00,ITF Men Gwalior - R16,Digvijay Pratap Singh,Udit Kamboj,total,2.5,,,,4.64,1.189,2026-12-02 23:18:34.351035+00:00
-1641482809,2026-12-03 16:30:00+00:00,ATP Challenger Hersonissos - R1,Benjamin Pietri,Luca Castagnola,moneyline,,1.3663,3.21,,,,2026-12-02 23:18:34.351035+00:00
-1641482809,2026-12-03 16:30:00+00:00,ATP Challenger Hersonissos - R1,Benjamin Pietri,Luca Castagnola,spread,-1.5,1.9709,1.8696,,,,2026-12-02 23:18:34.351035+00:00
-1641482809,2026-12-03 16:30:00+00:00,ATP Challenger Hersonissos - R1,Benjamin Pietri,Luca Castagnola,total,2.5,,,,2.76,1.4695,2026-12-02 23:18:34.351035+00:00
-1641550112,2026-12-03 04:30:00+00:00,ITF Men Gwalior - R16,Vraj Gohil,Arjun Rathi,moneyline,,8.1,1.0789,,,,2026-12-02 23:18:34.351035+00:00
-1641550112,2026-12-03 04:30:00+00:00,ITF Men Gwalior - R16,Vraj Gohil,Arjun Rathi,spread,1.5,3.75,1.2646,,,,2026-12-02 23:18:34.351035+00:00
-1641550112,2026-12-03 04:30:00+00:00,ITF Men Gwalior - R16,Vraj Gohil,Arjun Rathi,total,2.5,,,,4.73,1.1835,2026-12-02 23:18:34.351035+00:00
-1641544516,2026-12-03 03:30:00+00:00,ITF Men Gwalior - R16,Samarth Sahita,Pranav Karthik,moneyline,,2.78,1.4348,,,,2026-12-02 23:18:34.351035+00:00
-1641544516,2026-12-03 03:30:00+00:00,ITF Men Gwalior - R16,Samarth Sahita,Pranav Karthik,spread,1.5,1.8333,1.9524,,,,2026-12-02 23:18:34.351035+00:00
-1641544516,2026-12-03 03:30:00+00:00,ITF Men Gwalior - R16,Samarth Sahita,Pranav Karthik,total,2.5,,,,2.98,1.3861,2026-12-02 23:18:34.351035+00:00
-1641562013,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Adrien Burdet,Kasra Rahmani,moneyline,,8.15,1.0697,,,,2026-12-02 23:18:34.351035+00:00
-1641562013,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Adrien Burdet,Kasra Rahmani,spread,1.5,3.52,1.2786,,,,2026-12-02 23:18:34.351035+00:00
-1641562013,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Adrien Burdet,Kasra Rahmani,total,2.5,,,,4.28,1.2012,2026-12-02 23:18:34.351035+00:00
-1641561739,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Lorenzo Carboni,Federico Iannaccone,moneyline,,1.9091,1.8475,,,,2026-12-02 23:18:34.351035+00:00
-1641561739,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Lorenzo Carboni,Federico Iannaccone,spread,1.5,1.4132,2.79,,,,2026-12-02 23:18:34.351035+00:00
-1641561739,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Lorenzo Carboni,Federico Iannaccone,total,2.5,,,,2.52,1.495,2026-12-02 23:18:34.351035+00:00
-1641497564,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Imanol Lopez Morillo,Alejo Sanchez Quilez,moneyline,,5.3,1.1715,,,,2026-12-02 23:18:34.351035+00:00
-1641497564,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Imanol Lopez Morillo,Alejo Sanchez Quilez,spread,1.5,2.56,1.5319,,,,2026-12-02 23:18:34.351035+00:00
-1641497564,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Imanol Lopez Morillo,Alejo Sanchez Quilez,total,2.5,,,,3.37,1.3401,2026-12-02 23:18:34.351035+00:00
-1641561867,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Tiago Pereira,Leonardo Primucci,moneyline,,1.0816,7.42,,,,2026-12-02 23:18:34.351035+00:00
-1641561867,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Tiago Pereira,Leonardo Primucci,spread,-1.5,1.3226,3.22,,,,2026-12-02 23:18:34.351035+00:00
-1641561867,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Tiago Pereira,Leonardo Primucci,total,2.5,,,,3.99,1.2262,2026-12-02 23:18:34.351035+00:00
-1641561868,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Sergi Perez Contri,Toufik Sahtali,moneyline,,1.2342,3.91,,,,2026-12-02 23:18:34.351035+00:00
-1641561868,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Sergi Perez Contri,Toufik Sahtali,spread,-1.5,1.6369,2.2,,,,2026-12-02 23:18:34.351035+00:00
-1641561868,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Sergi Perez Contri,Toufik Sahtali,total,2.5,,,,3.03,1.3584,2026-12-02 23:18:34.351035+00:00
-1641562015,2026-12-03 10:00:00+00:00,ITF Men Madrid - R16,Pablo Perez Ramos,Aren Baybars,moneyline,,1.4,2.84,,,,2026-12-02 23:18:34.351035+00:00
-1641562015,2026-12-03 10:00:00+00:00,ITF Men Madrid - R16,Pablo Perez Ramos,Aren Baybars,spread,-1.5,1.9901,1.7752,,,,2026-12-02 23:18:34.351035+00:00
-1641562015,2026-12-03 10:00:00+00:00,ITF Men Madrid - R16,Pablo Perez Ramos,Aren Baybars,total,2.5,,,,2.67,1.4464,2026-12-02 23:18:34.351035+00:00
-1641529952,2026-12-03 04:30:00+00:00,ITF Men Gwalior - R16,Nikola Djosic,Makar Krivoshchekov,moneyline,,1.202,4.44,,,,2026-12-02 23:18:34.351035+00:00
-1641529952,2026-12-03 04:30:00+00:00,ITF Men Gwalior - R16,Nikola Djosic,Makar Krivoshchekov,spread,-1.5,1.5348,2.47,,,,2026-12-02 23:18:34.351035+00:00
-1641529952,2026-12-03 04:30:00+00:00,ITF Men Gwalior - R16,Nikola Djosic,Makar Krivoshchekov,total,2.5,,,,3.4,1.3106,2026-12-02 23:18:34.351035+00:00
-1641561770,2026-12-03 09:00:00+00:00,ITF Men Monastir 2 - QF,Tudor Batin,Daniele Rapagnetta,moneyline,,3.25,1.3185,,,,2026-12-02 23:18:34.351035+00:00
-1641561770,2026-12-03 09:00:00+00:00,ITF Men Monastir 2 - QF,Tudor Batin,Daniele Rapagnetta,spread,1.5,1.9174,1.8403,,,,2026-12-02 23:18:34.351035+00:00
-1641561770,2026-12-03 09:00:00+00:00,ITF Men Monastir 2 - QF,Tudor Batin,Daniele Rapagnetta,total,2.5,,,,2.76,1.4219,2026-12-02 23:18:34.351035+00:00
-1641482810,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Lorenzo Angelini,Jiri Cizek,moneyline,,1.3521,3.29,,,,2026-12-02 23:18:34.351035+00:00
-1641482810,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Lorenzo Angelini,Jiri Cizek,spread,-1.5,1.8696,1.9709,,,,2026-12-02 23:18:34.351035+00:00
-1641482810,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Lorenzo Angelini,Jiri Cizek,total,2.5,,,,2.92,1.4255,2026-12-02 23:18:34.351035+00:00
+1641529954,2026-12-03 05:00:00+00:00,ITF Men Islamabad - R16,Dmitrii Shirokii,Saveliy Ivanov,moneyline,,4.67,1.1745,,,,2026-12-02 23:49:27.087440+00:00
+1641529954,2026-12-03 05:00:00+00:00,ITF Men Islamabad - R16,Dmitrii Shirokii,Saveliy Ivanov,spread,1.5,2.59,1.4717,,,,2026-12-02 23:49:27.087440+00:00
+1641529954,2026-12-03 05:00:00+00:00,ITF Men Islamabad - R16,Dmitrii Shirokii,Saveliy Ivanov,total,2.5,,,,3.61,1.2667,2026-12-02 23:49:27.087440+00:00
+1641561769,2026-12-03 09:00:00+00:00,ITF Men Monastir 2 - QF,Matic Dimic,Diogo Morais,moneyline,,4.91,1.1608,,,,2026-12-02 23:49:27.087440+00:00
+1641561769,2026-12-03 09:00:00+00:00,ITF Men Monastir 2 - QF,Matic Dimic,Diogo Morais,spread,1.5,2.49,1.5076,,,,2026-12-02 23:49:27.087440+00:00
+1641561769,2026-12-03 09:00:00+00:00,ITF Men Monastir 2 - QF,Matic Dimic,Diogo Morais,total,2.5,,,,3.27,1.3145,2026-12-02 23:49:27.087440+00:00
+1641562010,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Luca Potenza,Pavel Lagutin,moneyline,,3.06,1.3534,,,,2026-12-02 23:49:27.087440+00:00
+1641562010,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Luca Potenza,Pavel Lagutin,spread,1.5,1.8403,1.9174,,,,2026-12-02 23:49:27.087440+00:00
+1641562010,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Luca Potenza,Pavel Lagutin,total,2.5,,,,2.68,1.4444,2026-12-02 23:49:27.087440+00:00
+1641507540,2026-12-03 00:30:00+00:00,ITF Men Santa Cruz - R1,Nicolas Ciancaglini,Agustin Eduardo Cuellar Lorberg,moneyline,,5.43,1.1595,,,,2026-12-02 23:49:27.087440+00:00
+1641507540,2026-12-03 00:30:00+00:00,ITF Men Santa Cruz - R1,Nicolas Ciancaglini,Agustin Eduardo Cuellar Lorberg,spread,1.5,2.9,1.4219,,,,2026-12-02 23:49:27.087440+00:00
+1641507540,2026-12-03 00:30:00+00:00,ITF Men Santa Cruz - R1,Nicolas Ciancaglini,Agustin Eduardo Cuellar Lorberg,total,2.5,,,,4.05,1.2481,2026-12-02 23:49:27.087440+00:00
+1641550112,2026-12-03 04:30:00+00:00,ITF Men Gwalior - R16,Vraj Gohil,Arjun Rathi,moneyline,,8.1,1.0789,,,,2026-12-02 23:49:27.087440+00:00
+1641550112,2026-12-03 04:30:00+00:00,ITF Men Gwalior - R16,Vraj Gohil,Arjun Rathi,spread,1.5,3.75,1.2646,,,,2026-12-02 23:49:27.087440+00:00
+1641550112,2026-12-03 04:30:00+00:00,ITF Men Gwalior - R16,Vraj Gohil,Arjun Rathi,total,2.5,,,,4.73,1.1835,2026-12-02 23:49:27.087440+00:00
+1641561743,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Yannik Kelm,Billy Blaydes,moneyline,,1.3906,2.88,,,,2026-12-02 23:49:27.087440+00:00
+1641561743,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Yannik Kelm,Billy Blaydes,spread,-1.5,1.9434,1.813,,,,2026-12-02 23:49:27.087440+00:00
+1641561743,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Yannik Kelm,Billy Blaydes,total,2.5,,,,2.75,1.4237,2026-12-02 23:49:27.087440+00:00
+1641550113,2026-12-03 03:30:00+00:00,ITF Men Gwalior - R16,Madhwin Kamath,Hitesh Chauhan,moneyline,,2.07,1.7752,,,,2026-12-02 23:49:27.087440+00:00
+1641550113,2026-12-03 03:30:00+00:00,ITF Men Gwalior - R16,Madhwin Kamath,Hitesh Chauhan,spread,1.5,1.4673,2.73,,,,2026-12-02 23:49:27.087440+00:00
+1641550113,2026-12-03 03:30:00+00:00,ITF Men Gwalior - R16,Madhwin Kamath,Hitesh Chauhan,total,2.5,,,,2.57,1.5208,2026-12-02 23:49:27.087440+00:00
+1641562017,2026-12-03 10:00:00+00:00,ITF Men Madrid - R16,Roberto Perez Socas,Leonid Sheyngezikht,moneyline,,2.23,1.6211,,,,2026-12-02 23:49:27.087440+00:00
+1641562017,2026-12-03 10:00:00+00:00,ITF Men Madrid - R16,Roberto Perez Socas,Leonid Sheyngezikht,spread,1.5,1.5714,2.33,,,,2026-12-02 23:49:27.087440+00:00
+1641562017,2026-12-03 10:00:00+00:00,ITF Men Madrid - R16,Roberto Perez Socas,Leonid Sheyngezikht,total,2.5,,,,2.59,1.4717,2026-12-02 23:49:27.087440+00:00
+1641544515,2026-12-03 04:30:00+00:00,ITF Men Gwalior - R16,Om Verma,Rohan Mehra,moneyline,,4.53,1.1957,,,,2026-12-02 23:49:27.087440+00:00
+1641544515,2026-12-03 04:30:00+00:00,ITF Men Gwalior - R16,Om Verma,Rohan Mehra,spread,1.5,2.34,1.5917,,,,2026-12-02 23:49:27.087440+00:00
+1641544515,2026-12-03 04:30:00+00:00,ITF Men Gwalior - R16,Om Verma,Rohan Mehra,total,2.5,,,,3.25,1.3344,2026-12-02 23:49:27.087440+00:00
+1641550118,2026-12-03 06:30:00+00:00,ITF Men Islamabad - R16,Kristjan Tamm,Andrei Kunitsyn,moneyline,,1.3509,3.07,,,,2026-12-02 23:49:27.087440+00:00
+1641550118,2026-12-03 06:30:00+00:00,ITF Men Islamabad - R16,Kristjan Tamm,Andrei Kunitsyn,spread,-1.5,1.9091,1.8475,,,,2026-12-02 23:49:27.087440+00:00
+1641550118,2026-12-03 06:30:00+00:00,ITF Men Islamabad - R16,Kristjan Tamm,Andrei Kunitsyn,total,2.5,,,,2.7,1.4386,2026-12-02 23:49:27.087440+00:00
+1641471129,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Leo Raquillet,Yshai Oliel,moneyline,,1.4587,2.8,,,,2026-12-02 23:49:27.087440+00:00
+1641471129,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Leo Raquillet,Yshai Oliel,spread,-1.5,2.06,1.8,,,,2026-12-02 23:49:27.087440+00:00
+1641471129,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Leo Raquillet,Yshai Oliel,total,2.5,,,,2.8,1.4566,2026-12-02 23:49:27.087440+00:00
+1641507539,2026-12-03 00:30:00+00:00,ITF Men Santa Cruz - R1,Felipe De Dios,Leon Achurra Correa,moneyline,,1.0952,7.68,,,,2026-12-02 23:49:27.087440+00:00
+1641507663,2026-12-03 00:30:00+00:00,ITF Men Santa Cruz - R1,Pedro Liborio,Valentin Guadagno,moneyline,,1.3891,3.05,,,,2026-12-02 23:49:27.087440+00:00
+1641507663,2026-12-03 00:30:00+00:00,ITF Men Santa Cruz - R1,Pedro Liborio,Valentin Guadagno,spread,-1.5,1.7812,2.05,,,,2026-12-02 23:49:27.087440+00:00
+1641507663,2026-12-03 00:30:00+00:00,ITF Men Santa Cruz - R1,Pedro Liborio,Valentin Guadagno,total,2.5,,,,3.39,1.3289,2026-12-02 23:49:27.087440+00:00
+1641471128,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Dimitris Azoidis,Jacopo Bilardo,moneyline,,2.03,1.8197,,,,2026-12-02 23:49:27.087440+00:00
+1641471128,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Dimitris Azoidis,Jacopo Bilardo,spread,1.5,1.4673,2.76,,,,2026-12-02 23:49:27.087440+00:00
+1641471128,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Dimitris Azoidis,Jacopo Bilardo,total,2.5,,,,2.63,1.5076,2026-12-02 23:49:27.087440+00:00
+1641482810,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Lorenzo Angelini,Jiri Cizek,moneyline,,1.3521,3.29,,,,2026-12-02 23:49:27.087440+00:00
+1641482810,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Lorenzo Angelini,Jiri Cizek,spread,-1.5,1.8696,1.9709,,,,2026-12-02 23:49:27.087440+00:00
+1641482810,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Lorenzo Angelini,Jiri Cizek,total,2.5,,,,2.92,1.4255,2026-12-02 23:49:27.087440+00:00
+1641561739,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Lorenzo Carboni,Federico Iannaccone,moneyline,,1.9091,1.8475,,,,2026-12-02 23:49:27.087440+00:00
+1641561739,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Lorenzo Carboni,Federico Iannaccone,spread,1.5,1.4132,2.79,,,,2026-12-02 23:49:27.087440+00:00
+1641561739,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Lorenzo Carboni,Federico Iannaccone,total,2.5,,,,2.52,1.495,2026-12-02 23:49:27.087440+00:00
+1641561868,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Sergi Perez Contri,Toufik Sahtali,moneyline,,1.2342,3.91,,,,2026-12-02 23:49:27.087440+00:00
+1641561868,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Sergi Perez Contri,Toufik Sahtali,spread,-1.5,1.6369,2.2,,,,2026-12-02 23:49:27.087440+00:00
+1641561868,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Sergi Perez Contri,Toufik Sahtali,total,2.5,,,,3.03,1.3584,2026-12-02 23:49:27.087440+00:00
+1641507665,2026-12-03 02:00:00+00:00,ITF Men Santa Cruz - R1,Santiago Lora,Bastian Malla,moneyline,,7.73,1.0943,,,,2026-12-02 23:49:27.087440+00:00
+1641544516,2026-12-03 03:30:00+00:00,ITF Men Gwalior - R16,Samarth Sahita,Pranav Karthik,moneyline,,2.81,1.4444,,,,2026-12-02 23:49:27.087440+00:00
+1641544516,2026-12-03 03:30:00+00:00,ITF Men Gwalior - R16,Samarth Sahita,Pranav Karthik,spread,1.5,1.8475,1.9709,,,,2026-12-02 23:49:27.087440+00:00
+1641544516,2026-12-03 03:30:00+00:00,ITF Men Gwalior - R16,Samarth Sahita,Pranav Karthik,total,2.5,,,,3.02,1.3953,2026-12-02 23:49:27.087440+00:00
+1641550120,2026-12-03 05:00:00+00:00,ITF Men Islamabad - R16,Edoardo Cherie Ligniere,Dmitry Dolzhenkov,moneyline,,1.0631,9.33,,,,2026-12-02 23:49:27.087440+00:00
+1641529952,2026-12-03 04:30:00+00:00,ITF Men Gwalior - R16,Nikola Djosic,Makar Krivoshchekov,moneyline,,1.202,4.44,,,,2026-12-02 23:49:27.087440+00:00
+1641529952,2026-12-03 04:30:00+00:00,ITF Men Gwalior - R16,Nikola Djosic,Makar Krivoshchekov,spread,-1.5,1.5348,2.47,,,,2026-12-02 23:49:27.087440+00:00
+1641529952,2026-12-03 04:30:00+00:00,ITF Men Gwalior - R16,Nikola Djosic,Makar Krivoshchekov,total,2.5,,,,3.4,1.3106,2026-12-02 23:49:27.087440+00:00
+1641529956,2026-12-03 05:00:00+00:00,ITF Men Islamabad - R16,Sena Okabe,Muhammad Shoaib,moneyline,,3.87,1.2519,,,,2026-12-02 23:49:27.087440+00:00
+1641529956,2026-12-03 05:00:00+00:00,ITF Men Islamabad - R16,Sena Okabe,Muhammad Shoaib,spread,1.5,2.25,1.6369,,,,2026-12-02 23:49:27.087440+00:00
+1641529956,2026-12-03 05:00:00+00:00,ITF Men Islamabad - R16,Sena Okabe,Muhammad Shoaib,total,2.5,,,,3.32,1.3226,2026-12-02 23:49:27.087440+00:00
+1641561766,2026-12-03 09:00:00+00:00,ITF Men Monastir 2 - QF,Pietro Marino,Daniel Jade,moneyline,,4.61,1.1786,,,,2026-12-02 23:49:27.087440+00:00
+1641561766,2026-12-03 09:00:00+00:00,ITF Men Monastir 2 - QF,Pietro Marino,Daniel Jade,spread,1.5,2.36,1.5556,,,,2026-12-02 23:49:27.087440+00:00
+1641561766,2026-12-03 09:00:00+00:00,ITF Men Monastir 2 - QF,Pietro Marino,Daniel Jade,total,2.5,,,,3.14,1.3378,2026-12-02 23:49:27.087440+00:00
+1641562013,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Adrien Burdet,Kasra Rahmani,moneyline,,8.15,1.0697,,,,2026-12-02 23:49:27.087440+00:00
+1641562013,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Adrien Burdet,Kasra Rahmani,spread,1.5,3.52,1.2786,,,,2026-12-02 23:49:27.087440+00:00
+1641562013,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Adrien Burdet,Kasra Rahmani,total,2.5,,,,4.28,1.2012,2026-12-02 23:49:27.087440+00:00
+1641561740,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Amine Jamji,Semen Pankin,moneyline,,5.32,1.1412,,,,2026-12-02 23:49:27.087440+00:00
+1641561740,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Amine Jamji,Semen Pankin,spread,1.5,2.68,1.4444,,,,2026-12-02 23:49:27.087440+00:00
+1641561740,2026-12-03 08:30:00+00:00,ITF Men Monastir - R16,Amine Jamji,Semen Pankin,total,2.5,,,,3.5,1.2809,2026-12-02 23:49:27.087440+00:00
+1641529951,2026-12-03 06:00:00+00:00,ITF Men Gwalior - R16,Willian Rejchtman Vinciguerra,Parth Aggarwal,moneyline,,1.0165,18.25,,,,2026-12-02 23:49:27.087440+00:00
+1641562014,2026-12-03 10:00:00+00:00,ITF Men Madrid - R16,Vasco Leote Prata,Bernardo Munk Mesa,moneyline,,2.23,1.6211,,,,2026-12-02 23:49:27.087440+00:00
+1641562014,2026-12-03 10:00:00+00:00,ITF Men Madrid - R16,Vasco Leote Prata,Bernardo Munk Mesa,spread,1.5,1.5525,2.37,,,,2026-12-02 23:49:27.087440+00:00
+1641562014,2026-12-03 10:00:00+00:00,ITF Men Madrid - R16,Vasco Leote Prata,Bernardo Munk Mesa,total,2.5,,,,2.58,1.4762,2026-12-02 23:49:27.087440+00:00
+1641561746,2026-12-03 11:30:00+00:00,ITF Men Madrid - R16,Oscar Pinto Sansano,Kenny De Schepper,moneyline,,2.69,1.4405,,,,2026-12-02 23:49:27.087440+00:00
+1641561746,2026-12-03 11:30:00+00:00,ITF Men Madrid - R16,Oscar Pinto Sansano,Kenny De Schepper,spread,1.5,1.6944,2.11,,,,2026-12-02 23:49:27.087440+00:00
+1641561746,2026-12-03 11:30:00+00:00,ITF Men Madrid - R16,Oscar Pinto Sansano,Kenny De Schepper,total,2.5,,,,2.52,1.4975,2026-12-02 23:49:27.087440+00:00
+1641550114,2026-12-03 06:00:00+00:00,ITF Men Gwalior - R16,Saheb Sodhi,Grigoriy Lomakin,moneyline,,3.2,1.3268,,,,2026-12-02 23:49:27.087440+00:00
+1641550114,2026-12-03 06:00:00+00:00,ITF Men Gwalior - R16,Saheb Sodhi,Grigoriy Lomakin,spread,1.5,2.0,1.7692,,,,2026-12-02 23:49:27.087440+00:00
+1641550114,2026-12-03 06:00:00+00:00,ITF Men Gwalior - R16,Saheb Sodhi,Grigoriy Lomakin,total,2.5,,,,3.02,1.361,2026-12-02 23:49:27.087440+00:00
+1641561745,2026-12-03 11:30:00+00:00,ITF Men Madrid - R16,Ignacio Parisca,Enrique Carrascosa Diaz,moneyline,,1.2519,3.73,,,,2026-12-02 23:49:27.087440+00:00
+1641561745,2026-12-03 11:30:00+00:00,ITF Men Madrid - R16,Ignacio Parisca,Enrique Carrascosa Diaz,spread,-1.5,1.6711,2.15,,,,2026-12-02 23:49:27.087440+00:00
+1641561745,2026-12-03 11:30:00+00:00,ITF Men Madrid - R16,Ignacio Parisca,Enrique Carrascosa Diaz,total,2.5,,,,3.01,1.3636,2026-12-02 23:49:27.087440+00:00
+1641529950,2026-12-03 03:30:00+00:00,ITF Men Gwalior - R16,Digvijay Pratap Singh,Udit Kamboj,moneyline,,1.0367,14.49,,,,2026-12-02 23:49:27.087440+00:00
+1641529950,2026-12-03 03:30:00+00:00,ITF Men Gwalior - R16,Digvijay Pratap Singh,Udit Kamboj,spread,-1.5,1.2252,4.32,,,,2026-12-02 23:49:27.087440+00:00
+1641529950,2026-12-03 03:30:00+00:00,ITF Men Gwalior - R16,Digvijay Pratap Singh,Udit Kamboj,total,2.5,,,,4.84,1.189,2026-12-02 23:49:27.087440+00:00
+1641462872,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Melios Efstathiou,Miles Jones,moneyline,,2.34,1.625,,,,2026-12-02 23:49:27.087440+00:00
+1641462872,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Melios Efstathiou,Miles Jones,spread,1.5,1.5747,2.45,,,,2026-12-02 23:49:27.087440+00:00
+1641462872,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Melios Efstathiou,Miles Jones,total,2.5,,,,2.59,1.5208,2026-12-02 23:49:27.087440+00:00
+1641507541,2026-12-03 02:00:00+00:00,ITF Men Santa Cruz - R1,Julian Cundom,Manuel Mouilleron Salvo,moneyline,,1.2959,3.62,,,,2026-12-02 23:49:27.087440+00:00
+1641507541,2026-12-03 02:00:00+00:00,ITF Men Santa Cruz - R1,Julian Cundom,Manuel Mouilleron Salvo,spread,-1.5,1.7463,2.11,,,,2026-12-02 23:49:27.087440+00:00
+1641507541,2026-12-03 02:00:00+00:00,ITF Men Santa Cruz - R1,Julian Cundom,Manuel Mouilleron Salvo,total,2.5,,,,3.07,1.3846,2026-12-02 23:49:27.087440+00:00
+1641529955,2026-12-03 05:00:00+00:00,ITF Men Islamabad - R16,Radimir Lutkovskii,Nikita Ianin,moneyline,,2.99,1.3846,,,,2026-12-02 23:49:27.087440+00:00
+1641529955,2026-12-03 05:00:00+00:00,ITF Men Islamabad - R16,Radimir Lutkovskii,Nikita Ianin,spread,1.5,1.813,1.9804,,,,2026-12-02 23:49:27.087440+00:00
+1641529955,2026-12-03 05:00:00+00:00,ITF Men Islamabad - R16,Radimir Lutkovskii,Nikita Ianin,total,2.5,,,,2.72,1.4505,2026-12-02 23:49:27.087440+00:00
+1641561770,2026-12-03 09:00:00+00:00,ITF Men Monastir 2 - QF,Tudor Batin,Daniele Rapagnetta,moneyline,,3.25,1.3185,,,,2026-12-02 23:49:27.087440+00:00
+1641561770,2026-12-03 09:00:00+00:00,ITF Men Monastir 2 - QF,Tudor Batin,Daniele Rapagnetta,spread,1.5,1.9174,1.8403,,,,2026-12-02 23:49:27.087440+00:00
+1641561770,2026-12-03 09:00:00+00:00,ITF Men Monastir 2 - QF,Tudor Batin,Daniele Rapagnetta,total,2.5,,,,2.76,1.4219,2026-12-02 23:49:27.087440+00:00
+1641544518,2026-12-03 06:30:00+00:00,ITF Men Islamabad - R16,Ergi Kirkin,Muzammil Murtaza,moneyline,,1.0344,12.26,,,,2026-12-02 23:49:27.087440+00:00
+1641497564,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Imanol Lopez Morillo,Alejo Sanchez Quilez,moneyline,,5.3,1.1715,,,,2026-12-02 23:49:27.087440+00:00
+1641497564,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Imanol Lopez Morillo,Alejo Sanchez Quilez,spread,1.5,2.56,1.5319,,,,2026-12-02 23:49:27.087440+00:00
+1641497564,2026-12-03 18:30:00+00:00,ATP Challenger Hersonissos - R1,Imanol Lopez Morillo,Alejo Sanchez Quilez,total,2.5,,,,3.37,1.3401,2026-12-02 23:49:27.087440+00:00
+1641550119,2026-12-03 06:30:00+00:00,ITF Men Islamabad - R16,Boris Butulija,Mohammad Alkotop,moneyline,,2.54,1.4878,,,,2026-12-02 23:49:27.087440+00:00
+1641550119,2026-12-03 06:30:00+00:00,ITF Men Islamabad - R16,Boris Butulija,Mohammad Alkotop,spread,1.5,1.7246,2.06,,,,2026-12-02 23:49:27.087440+00:00
+1641550119,2026-12-03 06:30:00+00:00,ITF Men Islamabad - R16,Boris Butulija,Mohammad Alkotop,total,2.5,,,,2.85,1.3984,2026-12-02 23:49:27.087440+00:00
+1641561744,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Duje Ajdukovic,John Echeverria,moneyline,,1.4386,2.7,,,,2026-12-02 23:49:27.087440+00:00
+1641561744,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Duje Ajdukovic,John Echeverria,spread,-1.5,2.1,1.6993,,,,2026-12-02 23:49:27.087440+00:00
+1641561744,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Duje Ajdukovic,John Echeverria,total,2.5,,,,2.56,1.4831,2026-12-02 23:49:27.087440+00:00
+1641550117,2026-12-03 05:00:00+00:00,ITF Men Islamabad - R16,Essa Qabazard,Dominik Palan,moneyline,,13.01,1.0368,,,,2026-12-02 23:49:27.087440+00:00
+1641550117,2026-12-03 05:00:00+00:00,ITF Men Islamabad - R16,Essa Qabazard,Dominik Palan,spread,1.5,4.67,1.1869,,,,2026-12-02 23:49:27.087440+00:00
+1641550117,2026-12-03 05:00:00+00:00,ITF Men Islamabad - R16,Essa Qabazard,Dominik Palan,total,2.5,,,,5.41,1.1486,2026-12-02 23:49:27.087440+00:00
+1641561867,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Tiago Pereira,Leonardo Primucci,moneyline,,1.0816,7.42,,,,2026-12-02 23:49:27.087440+00:00
+1641561867,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Tiago Pereira,Leonardo Primucci,spread,-1.5,1.3226,3.22,,,,2026-12-02 23:49:27.087440+00:00
+1641561867,2026-12-03 09:30:00+00:00,ITF Men Monastir - R16,Tiago Pereira,Leonardo Primucci,total,2.5,,,,3.99,1.2262,2026-12-02 23:49:27.087440+00:00
+1641562015,2026-12-03 10:00:00+00:00,ITF Men Madrid - R16,Pablo Perez Ramos,Aren Baybars,moneyline,,1.4,2.84,,,,2026-12-02 23:49:27.087440+00:00
+1641562015,2026-12-03 10:00:00+00:00,ITF Men Madrid - R16,Pablo Perez Ramos,Aren Baybars,spread,-1.5,1.9901,1.7752,,,,2026-12-02 23:49:27.087440+00:00
+1641562015,2026-12-03 10:00:00+00:00,ITF Men Madrid - R16,Pablo Perez Ramos,Aren Baybars,total,2.5,,,,2.67,1.4464,2026-12-02 23:49:27.087440+00:00
+1641482809,2026-12-03 16:30:00+00:00,ATP Challenger Hersonissos - R1,Benjamin Pietri,Luca Castagnola,moneyline,,1.3663,3.21,,,,2026-12-02 23:49:27.087440+00:00
+1641482809,2026-12-03 16:30:00+00:00,ATP Challenger Hersonissos - R1,Benjamin Pietri,Luca Castagnola,spread,-1.5,1.9709,1.8696,,,,2026-12-02 23:49:27.087440+00:00
+1641482809,2026-12-03 16:30:00+00:00,ATP Challenger Hersonissos - R1,Benjamin Pietri,Luca Castagnola,total,2.5,,,,2.76,1.4695,2026-12-02 23:49:27.087440+00:00
