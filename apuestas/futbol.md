@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 03/12/2026 00:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## New England Revolution vs Philadelphia Union — 03/12 · 01:00
-
-👀 candidata · 🇺🇸 MLS · **Empate** @ **3.60** (Bet365) · prob 26% vs casas 26% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.45 - 1.55)  
-1 36% · X 27% · 2 37%  
-1X 63% · X2 64% · 12 73%  
-+1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 61%  
-Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%  
-🔎 **Claves**  
-• Forma: New England Revolution ✅❌❌✅❌ | Philadelphia Union ➖❌✅❌✅  
-• H2H: 44 desde 2012: 13V-6E-25D · 2.6 goles/partido · +2.5 en 50%  
-• Bajas: New England Revolution: sin bajas; Philadelphia Union: sin bajas  
-• Favorito de las casas: Philadelphia Union @ 2.33  
+Actualizado 03/12/2026 01:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Athletico-PR vs Sao Paulo — 03/12 · 01:30
 

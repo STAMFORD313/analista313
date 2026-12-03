@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 03/12/2026 00:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 03/12/2026 01:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Los Angeles Rams vs Kansas City Chiefs — 04/12 · 02:15
 
@@ -271,4 +271,224 @@ Hándicap UNM -7 · Total puntos 39.5
 • H2H: 1 desde 2026: 1-0  
 • Bajas: New Mexico Lobos: sin bajas; North Dakota State Bison: sin bajas  
 • Favorito de las casas: New Mexico Lobos @ 1.35  
+
+## Miami Hurricanes vs Wake Forest Demon Deacons — 05/12 · 18:00
+
+👀 candidata · 🏈 NCAA Football · **Más de 56.5 puntos** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **59.1** puntos · línea 56.5  
+Más 51% · Menos 49%  
+🔎 **Claves**  
+• Forma: Miami Hurricanes ✅❌✅✅✅ | Wake Forest Demon Deacons ✅✅✅✅✅  
+• H2H: 2 desde 2024: 2-0  
+• Bajas: Miami Hurricanes: sin bajas; Wake Forest Demon Deacons: sin bajas  
+
+## Miami Hurricanes vs Wake Forest Demon Deacons — 05/12 · 18:00
+
+👀 candidata · 🏈 NCAA Football · **Miami Hurricanes -3** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Miami Hurricanes cubre -3 con prob. 50% (casas 50%)  
+🔎 **Claves**  
+• Forma: Miami Hurricanes ✅❌✅✅✅ | Wake Forest Demon Deacons ✅✅✅✅✅  
+• H2H: 2 desde 2024: 2-0  
+• Bajas: Miami Hurricanes: sin bajas; Wake Forest Demon Deacons: sin bajas  
+
+## Miami Hurricanes vs Wake Forest Demon Deacons — 05/12 · 18:00
+
+👀 candidata · 🏈 NCAA Football · **Gana Miami Hurricanes** @ **1.62** (DraftKings) · prob 59% vs casas 59% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 9.724 partidos y bajas)  
+Gana Miami Hurricanes 76% · Gana Wake Forest Demon Deacons 24%  
+Casas: Miami Hurricanes 59% · Wake Forest Demon Deacons 41%  
+Hándicap MIA -3 · Total puntos 56.5  
+🔎 **Claves**  
+• Forma: Miami Hurricanes ✅❌✅✅✅ | Wake Forest Demon Deacons ✅✅✅✅✅  
+• H2H: 2 desde 2024: 2-0  
+• Bajas: Miami Hurricanes: sin bajas; Wake Forest Demon Deacons: sin bajas  
+• Favorito de las casas: Miami Hurricanes @ 1.62  
+
+## Buffalo Bulls vs Toledo Rockets — 05/12 · 18:00
+
+👀 candidata · 🏈 NCAA Football · **Más de 49.5 puntos** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **47.3** puntos · línea 49.5  
+Más 49% · Menos 51%  
+🔎 **Claves**  
+• Forma: Buffalo Bulls ✅✅✅✅✅ | Toledo Rockets ✅✅✅✅✅  
+• H2H: 6 desde 2018: 5-1  
+• Bajas: Buffalo Bulls: sin bajas; Toledo Rockets: sin bajas  
+
+## Buffalo Bulls vs Toledo Rockets — 05/12 · 18:00
+
+👀 candidata · 🏈 NCAA Football · **Buffalo Bulls +7.5** @ **1.85** (DraftKings) · prob 52% vs casas 52% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Buffalo Bulls cubre +7.5 con prob. 52% (casas 52%)  
+🔎 **Claves**  
+• Forma: Buffalo Bulls ✅✅✅✅✅ | Toledo Rockets ✅✅✅✅✅  
+• H2H: 6 desde 2018: 5-1  
+• Bajas: Buffalo Bulls: sin bajas; Toledo Rockets: sin bajas  
+
+## Buffalo Bulls vs Toledo Rockets — 05/12 · 18:00
+
+👀 candidata · 🏈 NCAA Football · **Gana Buffalo Bulls** @ **3.35** (DraftKings) · prob 29% vs casas 29% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 9.724 partidos y bajas)  
+Gana Buffalo Bulls 45% · Gana Toledo Rockets 55%  
+Casas: Buffalo Bulls 29% · Toledo Rockets 71%  
+Hándicap TOL -7.5 · Total puntos 49.5  
+🔎 **Claves**  
+• Forma: Buffalo Bulls ✅✅✅✅✅ | Toledo Rockets ✅✅✅✅✅  
+• H2H: 6 desde 2018: 5-1  
+• Bajas: Buffalo Bulls: sin bajas; Toledo Rockets: sin bajas  
+• Favorito de las casas: Toledo Rockets @ 1.34  
+
+## Georgia Bulldogs vs Texas Longhorns — 05/12 · 22:00
+
+👀 candidata · 🏈 NCAA Football · **Más de 44.5 puntos** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **48.4** puntos · línea 44.5  
+Más 49% · Menos 51%  
+🔎 **Claves**  
+• Forma: Georgia Bulldogs ✅✅✅✅✅ | Texas Longhorns ✅✅✅✅✅  
+• H2H: 4 desde 2019: 3-1  
+• Bajas: Georgia Bulldogs: sin bajas; Texas Longhorns: sin bajas  
+
+## Georgia Bulldogs vs Texas Longhorns — 05/12 · 22:00
+
+👀 candidata · 🏈 NCAA Football · **Georgia Bulldogs -8.5** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Georgia Bulldogs cubre -8.5 con prob. 50% (casas 50%)  
+🔎 **Claves**  
+• Forma: Georgia Bulldogs ✅✅✅✅✅ | Texas Longhorns ✅✅✅✅✅  
+• H2H: 4 desde 2019: 3-1  
+• Bajas: Georgia Bulldogs: sin bajas; Texas Longhorns: sin bajas  
+
+## Georgia Bulldogs vs Texas Longhorns — 05/12 · 22:00
+
+👀 candidata · 🏈 NCAA Football · **Gana Georgia Bulldogs** @ **1.29** (DraftKings) · prob 74% vs casas 74% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 9.724 partidos y bajas)  
+Gana Georgia Bulldogs 73% · Gana Texas Longhorns 27%  
+Casas: Georgia Bulldogs 74% · Texas Longhorns 26%  
+Hándicap UGA -8.5 · Total puntos 44.5  
+🔎 **Claves**  
+• Forma: Georgia Bulldogs ✅✅✅✅✅ | Texas Longhorns ✅✅✅✅✅  
+• H2H: 4 desde 2019: 3-1  
+• Bajas: Georgia Bulldogs: sin bajas; Texas Longhorns: sin bajas  
+• Favorito de las casas: Georgia Bulldogs @ 1.29  
+
+## Indiana Hoosiers vs UCLA Bruins — 06/12 · 02:00
+
+👀 candidata · 🏈 NCAA Football · **Más de 38.5 puntos** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **47.7** puntos · línea 38.5  
+Más 49% · Menos 51%  
+🔎 **Claves**  
+• Forma: Indiana Hoosiers ✅✅✅❌✅ | UCLA Bruins ✅✅✅❌❌  
+• H2H: 2 desde 2024: 2-0  
+• Bajas: Indiana Hoosiers: sin bajas; UCLA Bruins: sin bajas  
+
+## Indiana Hoosiers vs UCLA Bruins — 06/12 · 02:00
+
+👀 candidata · 🏈 NCAA Football · **Indiana Hoosiers -14** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Indiana Hoosiers cubre -14 con prob. 51% (casas 51%)  
+🔎 **Claves**  
+• Forma: Indiana Hoosiers ✅✅✅❌✅ | UCLA Bruins ✅✅✅❌❌  
+• H2H: 2 desde 2024: 2-0  
+• Bajas: Indiana Hoosiers: sin bajas; UCLA Bruins: sin bajas  
+
+## Indiana Hoosiers vs UCLA Bruins — 06/12 · 02:00
+
+👀 candidata · 🏈 NCAA Football · **Gana Indiana Hoosiers** @ **1.15** (DraftKings) · prob 83% vs casas 83% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 9.724 partidos y bajas)  
+Gana Indiana Hoosiers 92% · Gana UCLA Bruins 8%  
+Casas: Indiana Hoosiers 83% · UCLA Bruins 17%  
+Hándicap IU -14 · Total puntos 38.5  
+🔎 **Claves**  
+• Forma: Indiana Hoosiers ✅✅✅❌✅ | UCLA Bruins ✅✅✅❌❌  
+• H2H: 2 desde 2024: 2-0  
+• Bajas: Indiana Hoosiers: sin bajas; UCLA Bruins: sin bajas  
+• Favorito de las casas: Indiana Hoosiers @ 1.15  
+
+## UTSA Roadrunners vs North Texas Mean Green — 06/12 · 02:00
+
+👀 candidata · 🏈 NCAA Football · **Más de 54.5 puntos** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **77.5** puntos · línea 54.5  
+Más 51% · Menos 49%  
+🔎 **Claves**  
+• Forma: UTSA Roadrunners ✅❌✅✅✅ | North Texas Mean Green ✅✅❌❌✅  
+• H2H: 10 desde 2018: 6-4  
+• Bajas: UTSA Roadrunners: sin bajas; North Texas Mean Green: sin bajas  
+
+## UTSA Roadrunners vs North Texas Mean Green — 06/12 · 02:00
+
+👀 candidata · 🏈 NCAA Football · **UTSA Roadrunners -6.5** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: UTSA Roadrunners cubre -6.5 con prob. 51% (casas 51%)  
+🔎 **Claves**  
+• Forma: UTSA Roadrunners ✅❌✅✅✅ | North Texas Mean Green ✅✅❌❌✅  
+• H2H: 10 desde 2018: 6-4  
+• Bajas: UTSA Roadrunners: sin bajas; North Texas Mean Green: sin bajas  
+
+## UTSA Roadrunners vs North Texas Mean Green — 06/12 · 02:00
+
+👀 candidata · 🏈 NCAA Football · **Gana UTSA Roadrunners** @ **1.38** (DraftKings) · prob 70% vs casas 70% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 9.724 partidos y bajas)  
+Gana UTSA Roadrunners 68% · Gana North Texas Mean Green 32%  
+Casas: UTSA Roadrunners 70% · North Texas Mean Green 30%  
+Hándicap UTSA -6.5 · Total puntos 54.5  
+🔎 **Claves**  
+• Forma: UTSA Roadrunners ✅❌✅✅✅ | North Texas Mean Green ✅✅❌❌✅  
+• H2H: 10 desde 2018: 6-4  
+• Bajas: UTSA Roadrunners: sin bajas; North Texas Mean Green: sin bajas  
+• Favorito de las casas: UTSA Roadrunners @ 1.38  
 

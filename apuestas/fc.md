@@ -1,42 +1,58 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 03/12/2026 00:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 03/12/2026 01:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## RossFCDK vs R0ge — 03/12 · 00:56
+## tizzy vs kkikus — 03/12 · 02:27
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana R0ge** @ **2.63** (Unibet) · prob 43% vs casas 33% · ventaja +14%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.18** (cuota justa (sin casa)) · prob 85% vs casas 85% · ventaja +0%
 
-- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 89.714 partidos)  
-Goles esperados: RossFCDK 2.13 · R0ge 2.26  
-Ganador: RossFCDK 34% · empate 23% · R0ge 43%  
-Total: más de 4.5 goles 45% · menos 55%  
-Hándicap R0ge: −1.5 25% · −2.5 12%  
+📊 **Escenarios** (Poisson por jugador, 89.737 partidos)  
+Goles esperados: tizzy 4.87 · kkikus 1.99  
+Ganador: tizzy 85% · empate 9% · kkikus 7%  
+Total: más de 6.5 goles 53% · menos 47%  
+Hándicap tizzy: −1.5 70% · −2.5 55%  
 🔎 **Claves**  
-• Forma: RossFCDK ✅❌❌✅❌ | R0ge ✅❌✅❌✅  
-• Partidos: RossFCDK 748 | R0ge 807  
-• Liga: World Cup A  
-• Unibet: 1 2.14 · X 3.30 · 2 2.63 (sin margen 41%/26%/33%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.63 (+14%) · Paf España 2.63 (+14%)  
+• Forma: tizzy ➖✅✅✅❌ | kkikus ❌❌✅❌❌  
+• Partidos: tizzy 692 | kkikus 1402  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
-## R0ge vs Inquisitor — 03/12 · 01:08
+## Kavviro vs ssstasonn — 03/12 · 02:39
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Inquisitor** @ **2.40** (Unibet) · prob 45% vs casas 36% · ventaja +9%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Kavviro** @ **1.15** (cuota justa (sin casa)) · prob 87% vs casas 87% · ventaja +0%
 
-- ❌ Valor: ventaja +9% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 89.714 partidos)  
-Goles esperados: R0ge 1.87 · Inquisitor 2.24  
-Ganador: R0ge 31% · empate 23% · Inquisitor 45%  
-Total: más de 4.5 goles 39% · menos 61%  
-Hándicap Inquisitor: −1.5 28% · −2.5 14%  
+📊 **Escenarios** (Poisson por jugador, 89.737 partidos)  
+Goles esperados: Kavviro 4.01 · ssstasonn 1.32  
+Ganador: Kavviro 87% · empate 9% · ssstasonn 4%  
+Total: más de 5.5 goles 44% · menos 56%  
+Hándicap Kavviro: −1.5 69% · −2.5 52%  
 🔎 **Claves**  
-• Forma: R0ge ✅❌✅❌✅ | Inquisitor ✅✅✅➖➖  
-• Partidos: R0ge 807 | Inquisitor 944  
-• Liga: World Cup A  
-• Unibet: 1 2.50 · X 2.95 · 2 2.40 (sin margen 35%/29%/36%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.40 (+9%) · Paf España 2.40 (+9%)  
+• Forma: Kavviro ➖❌✅✅✅ | ssstasonn ➖❌✅❌❌  
+• Partidos: Kavviro 1256 | ssstasonn 1504  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## tizzy vs ssstasonn — 03/12 · 03:03
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.09** (cuota justa (sin casa)) · prob 92% vs casas 92% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 89.737 partidos)  
+Goles esperados: tizzy 5.67 · ssstasonn 1.83  
+Ganador: tizzy 92% · empate 5% · ssstasonn 3%  
+Total: más de 7.5 goles 48% · menos 52%  
+Hándicap tizzy: −1.5 80% · −2.5 68%  
+🔎 **Claves**  
+• Forma: tizzy ➖✅✅✅❌ | ssstasonn ➖❌✅❌❌  
+• Partidos: tizzy 692 | ssstasonn 1504  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 

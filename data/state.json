@@ -1,64 +1,5 @@
 {
  "analyzed": [
-  "nba|2026-11-25|Orlando Magic|Detroit Pistons",
-  "nba|2026-11-25|Washington Wizards|Boston Celtics",
-  "nba|2026-11-25|Denver Nuggets|Dallas Mavericks",
-  "nhl|2026-11-25|Edmonton Oilers|Vegas Golden Knights",
-  "cfb|2026-11-25|Eastern Michigan Eagles|Kent State Golden Flashes",
-  "cfb|2026-11-25|Western Michigan Broncos|Miami (OH) RedHawks",
-  "cbb|2026-11-25|Florida Gators|Milwaukee Panthers",
-  "cbb|2026-11-25|Ohio State Buckeyes|Vanderbilt Commodores",
-  "cbb|2026-11-25|Presbyterian Blue Hose|Carolina Christian Centurions",
-  "cbb|2026-11-25|Old Dominion Monarchs|Hampton Pirates",
-  "cbb|2026-11-25|Weber State Wildcats|Tarleton State Texans",
-  "cbb|2026-11-25|Marist Red Foxes|Bryant Bulldogs",
-  "cbb|2026-11-25|Villanova Wildcats|Coppin State Eagles",
-  "cbb|2026-11-25|Loyola Maryland Greyhounds|Rider Broncs",
-  "cbb|2026-11-25|Chattanooga Mocs|Delaware State Hornets",
-  "cbb|2026-11-25|Morgan State Bears|Mount St. Mary's Mountaineers",
-  "cbb|2026-11-25|Seton Hall Pirates|New Hampshire Wildcats",
-  "cbb|2026-11-25|Coastal Carolina Chanticleers|Campbell Fighting Camels",
-  "cbb|2026-11-25|Iowa Hawkeyes|UMBC Retrievers",
-  "cbb|2026-11-25|Siena Saints|Vermont Catamounts",
-  "cbb|2026-11-25|Harvard Crimson|Boston University Terriers",
-  "cbb|2026-11-25|Georgia Tech Yellow Jackets|Samford Bulldogs",
-  "cbb|2026-11-25|Mercyhurst Lakers|SUNY Fredonia Blue Devils",
-  "cbb|2026-11-25|South Florida Bulls|Stetson Hatters",
-  "cbb|2026-11-25|Indiana Hoosiers|Jacksonville Dolphins",
-  "cbb|2026-11-25|Santa Clara Broncos|Nevada Wolf Pack",
-  "cbb|2026-11-25|James Madison Dukes|Charleston Southern Buccaneers",
-  "cbb|2026-11-25|Lehigh Mountain Hawks|Binghamton Bearcats",
-  "cbb|2026-11-25|Bowling Green Falcons|Gardner-Webb Runnin' Bulldogs",
-  "cbb|2026-11-25|East Texas A&M Lions|Arlington Baptist Patriots",
-  "cbb|2026-11-25|Southeast Missouri State Redhawks|Purdue Fort Wayne Mastodons",
-  "cbb|2026-11-25|Louisiana Tech Bulldogs|Alcorn State Braves",
-  "cbb|2026-11-25|Duquesne Dukes|High Point Panthers",
-  "cbb|2026-11-25|UL Monroe Warhawks|Houston Christian Huskies",
-  "cbb|2026-11-25|Tennessee Tech Golden Eagles|West Georgia Wolves",
-  "cbb|2026-11-25|Louisville Cardinals|Texas Tech Red Raiders",
-  "cbb|2026-11-25|South Alabama Jaguars|Florida A&M Rattlers",
-  "cbb|2026-11-25|Little Rock Trojans|Arkansas Baptist Buffaloes",
-  "cbb|2026-11-25|UT Arlington Mavericks|Oral Roberts Golden Eagles",
-  "cbb|2026-11-25|North Alabama Lions|Alabama A&M Bulldogs",
-  "cbb|2026-11-25|Cornell Big Red|Bucknell Bison",
-  "cbb|2026-11-25|Pennsylvania Quakers|Drexel Dragons",
-  "cbb|2026-11-25|Kansas City Roos|Green Bay Phoenix",
-  "cbb|2026-11-25|Auburn Tigers|Lipscomb Bisons",
-  "cbb|2026-11-25|Air Force Falcons|Army Black Knights",
-  "cbb|2026-11-25|Notre Dame Fighting Irish|Central Michigan Chippewas",
-  "cbb|2026-11-25|Louisiana Ragin' Cajuns|Louisiana Christian Wildcats",
-  "cbb|2026-11-25|UTEP Miners|Charleston Cougars",
-  "cbb|2026-11-25|Washington State Cougars|Sam Houston Bearkats",
-  "cbb|2026-11-25|UC Santa Barbara Gauchos|UNC Greensboro Spartans",
-  "cbb|2026-11-25|Boise State Broncos|Idaho State Bengals",
-  "cbb|2026-11-25|Missouri Tigers|Evansville Purple Aces",
-  "cbb|2026-11-25|Florida State Seminoles|UNC Asheville Bulldogs",
-  "cbb|2026-11-25|Saint Louis Billikens|Grand Canyon Lopes",
-  "cbb|2026-11-25|Alabama Crimson Tide|Baylor Bears",
-  "cbb|2026-11-25|St. John's Red Storm|Oregon Ducks",
-  "cbb|2026-11-25|Colorado Buffaloes|Stanford Cardinal",
-  "cbb|2026-11-25|Kansas State Wildcats|Gonzaga Bulldogs",
-  "nba|2026-11-25|Philadelphia 76ers|Miami Heat",
   "nba|2026-11-26|Charlotte Hornets|Chicago Bulls",
   "nba|2026-11-26|New York Knicks|Cleveland Cavaliers",
   "nba|2026-11-26|Oklahoma City Thunder|Minnesota Timberwolves",
@@ -82,47 +23,6 @@
   "nhl|2026-11-26|Colorado Avalanche|Montreal Canadiens",
   "nhl|2026-11-26|Seattle Kraken|Chicago Blackhawks",
   "nhl|2026-11-26|Anaheim Ducks|San Jose Sharks",
-  "cbb|2026-11-25|Belmont Bruins|St. Bonaventure Bonnies",
-  "cbb|2026-11-25|Ohio Bobcats|Rice Owls",
-  "cbb|2026-11-25|Charlotte 49ers|Northern Iowa Panthers",
-  "cbb|2026-11-25|Fordham Rams|Mercy Mavericks",
-  "cbb|2026-11-25|Marquette Golden Eagles|Virginia Cavaliers",
-  "cbb|2026-11-25|Saint Joseph's Hawks|Penn State Abington Nittany Lions",
-  "cbb|2026-11-25|Fairleigh Dickinson Knights|Vermont State Randolph Knights",
-  "cbb|2026-11-25|Wright State Raiders|Yale Bulldogs",
-  "cbb|2026-11-25|Stony Brook Seawolves|Lindenwood Lions",
-  "cbb|2026-11-25|Long Beach State Beach|Southern Utah Thunderbirds",
-  "cbb|2026-11-25|Rhode Island Rams|American International Yellow Jackets",
-  "cbb|2026-11-25|Miami (OH) RedHawks|Eastern Kentucky Colonels",
-  "cbb|2026-11-25|Davidson Wildcats|Tulane Green Wave",
-  "cbb|2026-11-25|LSU Tigers|Arizona State Sun Devils",
-  "cbb|2026-11-25|South Dakota Coyotes|Arkansas-Pine Bluff Golden Lions",
-  "cbb|2026-11-25|Western Michigan Broncos|Grace Christian Tigers",
-  "cbb|2026-11-25|Western Carolina Catamounts|Montreat Cavaliers",
-  "cbb|2026-11-25|Columbia Lions|Saint Peter's Peacocks",
-  "cbb|2026-11-25|North Florida Ospreys|Warner Royals",
-  "cbb|2026-11-25|NJIT Highlanders|Manhattan Jaspers",
-  "cbb|2026-11-25|South Dakota State Jackrabbits|Abilene Christian Wildcats",
-  "cbb|2026-11-25|Brown Bears|Johnson & Wales Griffins",
-  "cbb|2026-11-25|Xavier Musketeers|Texas A&M Aggies",
-  "cbb|2026-11-25|App State Mountaineers|Akron Zips",
-  "cbb|2026-11-25|Oklahoma State Cowboys|Jackson State Tigers",
-  "cbb|2026-11-25|Florida International Panthers|Arkansas State Red Wolves",
-  "cbb|2026-11-25|Utah Tech Trailblazers|Bethesda Flames",
-  "cbb|2026-11-25|LSU New Orleans Privateers|Grambling Tigers",
-  "cbb|2026-11-25|Princeton Tigers|Liberty Flames",
-  "cbb|2026-11-25|Florida Gulf Coast Eagles|Georgia State Panthers",
-  "cbb|2026-11-25|Marshall Thundering Herd|Prairie View A&M Panthers",
-  "cbb|2026-11-25|USC Trojans|South Carolina Gamecocks",
-  "cbb|2026-11-25|Nebraska Cornhuskers|Southern Jaguars",
-  "cbb|2026-11-25|UC Riverside Highlanders|Portland State Vikings",
-  "cbb|2026-11-25|Texas State Bobcats|Alcorn State Braves",
-  "cbb|2026-11-25|Dartmouth Big Green|Holy Cross Crusaders",
-  "cbb|2026-11-25|Penn State Nittany Lions|Memphis Tigers",
-  "cbb|2026-11-25|Northwestern State Demons|West Florida Argonauts",
-  "cbb|2026-11-25|Weber State Wildcats|Cal State Northridge Matadors",
-  "cbb|2026-11-25|Richmond Spiders|Bethune-Cookman Wildcats",
-  "cbb|2026-11-25|Syracuse Orange|UAlbany Great Danes",
   "cbb|2026-11-26|Duke Blue Devils|UConn Huskies",
   "cbb|2026-11-26|The Citadel Bulldogs|South Carolina Upstate Spartans",
   "cbb|2026-11-26|Cleveland State Vikings|Case Western Reserve Spartans",
@@ -141,18 +41,6 @@
   "cbb|2026-11-26|Loyola Marymount Lions|Eastern Washington Eagles",
   "cbb|2026-11-26|Jacksonville State Gamecocks|Pacific Tigers",
   "cbb|2026-11-26|Hawai'i Rainbow Warriors|Incarnate Word Cardinals",
-  "ucl|2026-11-25|Sabah FK|Barcelona",
-  "ucl|2026-11-25|Slavia Prague|Villarreal",
-  "ucl|2026-11-25|Atlético Madrid|Viking FK",
-  "ucl|2026-11-25|Club Brugge|Liverpool",
-  "ucl|2026-11-25|Internazionale|VfB Stuttgart",
-  "ucl|2026-11-25|Lille|Bayern Munich",
-  "ucl|2026-11-25|Paris Saint-Germain|AS Roma",
-  "ucl|2026-11-25|Shakhtar Donetsk|Fenerbahce",
-  "ucl|2026-11-25|Sporting CP|Manchester United",
-  "cbb|2026-11-25|Georgia Southern Eagles|Bellarmine Knights",
-  "wta|2026-11-25|Sol Ailin Larraya Guidi|Maria Lourdes Carle",
-  "wta|2026-11-25|Ipek Oz|Julia Riera",
   "nfl|2026-11-26|Detroit Lions|Chicago Bears",
   "nfl|2026-11-26|Dallas Cowboys|Philadelphia Eagles",
   "nfl|2026-11-27|Buffalo Bills|Kansas City Chiefs",
@@ -188,43 +76,13 @@
   "uel|2026-11-26|Sunderland|Jagiellonia Bialystok",
   "uel|2026-11-26|Torreense|Celtic",
   "uel|2026-11-26|TSG Hoffenheim|SK Sturm Graz",
-  "cbb|2026-11-25|Washington Huskies|Clemson Tigers",
-  "cbb|2026-11-25|Colorado State Rams|VCU Rams",
-  "USA|2026-11-25|San Jose Earthquakes|Houston Dynamo",
-  "JPN|2026-11-25|Avispa Fukuoka|Yokohama F. Marinos",
-  "JPN|2026-11-25|Chiba|Nagoya Grampus",
-  "JPN|2026-11-25|FC Tokyo|Sanfrecce Hiroshima",
-  "JPN|2026-11-25|Mito|Verdy",
-  "JPN|2026-11-25|Okayama|Shimizu S-Pulse",
-  "JPN|2026-11-25|V-Varen Nagasaki|Kawasaki Frontale",
-  "JPN|2026-11-25|Urawa Reds|Cerezo Osaka",
-  "BRA|2026-11-25|Atletico-MG|Corinthians",
   "ARG|2026-11-26|Boca Juniors|Ind. Rivadavia",
   "MEX|2026-11-26|Toluca|Atlas",
   "MEX|2026-11-26|Monterrey|Club America",
   "BRA|2026-11-26|Sao Paulo|Remo",
-  "I2|2026-11-25|Cremonese|Avellino",
-  "I2|2026-11-25|Mantova|Arezzo",
-  "I2|2026-11-25|Padova|Sampdoria",
-  "I2|2026-11-25|Pisa|Modena",
-  "E1|2026-11-25|Bolton|West Brom",
-  "E1|2026-11-25|Burnley|Birmingham",
-  "E1|2026-11-25|Watford|Blackburn",
-  "E1|2026-11-25|Stoke|Millwall",
-  "wta|2026-11-25|Martina Trevisan|Veronika Erjavec",
-  "wta|2026-11-25|Alicia Herrero Linana|Ariana Geerlings",
-  "wta|2026-11-25|Guiomar Maristany Zuleta De Reales|Nuria Brancaccio",
   "wta|2026-11-26|Guiomar Maristany Zuleta De Reales|Nuria Brancaccio",
-  "cbb|2026-11-25|Bellarmine Knights|Georgia Southern Eagles",
-  "cbb|2026-11-25|Liberty Flames|Princeton Tigers",
   "wta|2026-11-26|Irene Burillo|Laura Samson",
-  "wta|2026-11-25|Solana Sierra|Carole Monnet",
   "wta|2026-11-26|Sofia Costoulas|Varvara Lepchenko",
-  "cbb|2026-11-25|Nevada Wolf Pack|Santa Clara Broncos",
-  "cbb|2026-11-25|High Point Panthers|Duquesne Dukes",
-  "cbb|2026-11-25|Charleston Cougars|UTEP Miners",
-  "cbb|2026-11-25|Grand Canyon Lopes|Saint Louis Billikens",
-  "cbb|2026-11-25|Stanford Cardinal|Colorado Buffaloes",
   "MEX|2026-11-27|Pachuca|Guadalajara Chivas",
   "MEX|2026-11-27|Club Leon|Cruz Azul",
   "nba|2026-11-28|New York Knicks|Miami Heat",
@@ -310,15 +168,10 @@
   "cbb|2026-11-28|UC Davis Aggies|Pacific Tigers",
   "cbb|2026-11-28|Kentucky Wildcats|Wichita State Shockers",
   "cbb|2026-11-28|Omaha Mavericks|Jacksonville State Gamecocks",
-  "cbb|2026-11-25|Detroit Mercy Titans|Northern Colorado Bears",
-  "cbb|2026-11-25|North Dakota Fighting Hawks|SE Louisiana Lions",
-  "cbb|2026-11-25|Providence Friars|BYU Cougars",
-  "cbb|2026-11-25|Arizona Wildcats|Ole Miss Rebels",
   "cbb|2026-11-26|Iowa State Cyclones|Tennessee Volunteers",
   "cbb|2026-11-26|Michigan Wolverines|Miami Hurricanes",
   "cbb|2026-11-26|Creighton Bluejays|TCU Horned Frogs",
   "cbb|2026-11-26|Maryland Terrapins|San Diego State Aztecs",
-  "cbb|2026-11-25|Charleston Cougars|Kennesaw State Owls",
   "cbb|2026-11-26|UTEP Miners|Eastern Michigan Eagles",
   "cbb|2026-11-26|VCU Rams|Washington Huskies",
   "cbb|2026-11-26|Colorado State Rams|Clemson Tigers",
@@ -329,7 +182,6 @@
   "cbb|2026-11-27|Alabama Crimson Tide|Kansas State Wildcats",
   "cbb|2026-11-27|Baylor Bears|Gonzaga Bulldogs",
   "cbb|2026-11-26|Colorado Buffaloes|Grand Canyon Lopes",
-  "cbb|2026-11-25|Arizona State Sun Devils|LSU Tigers",
   "cbb|2026-11-27|St. John's Red Storm|Louisville Cardinals",
   "cbb|2026-11-27|Kansas State Wildcats|Alabama Crimson Tide",
   "cbb|2026-11-27|Gonzaga Bulldogs|Baylor Bears",
@@ -1177,23 +1029,6 @@
   "wta|2026-12-03|Katarina Zavatska|Clara Burel",
   "wta|2026-12-04|Julia Riera|Ipek Oz",
   "wta|2026-12-03|Tatjana Maria|Laura Pigossi",
-  "fc|2402249",
-  "fc|2402188",
-  "cs2|134653",
-  "cs2|134527",
-  "fc|2402399",
-  "fc|2401781",
-  "fc|2402395",
-  "fc|2402145",
-  "fc|2402259",
-  "fc|2402147",
-  "fc|2402405",
-  "fc|2402201",
-  "fc|2402265",
-  "fc|2402409",
-  "fc|2402269",
-  "fc|2402155",
-  "dota2|134164",
   "fc|2402412",
   "fc|2401798",
   "fc|2402152",
@@ -2193,7 +2028,167 @@
   "dota2|135335",
   "fc|2410632",
   "fc|2410635",
-  "fc|2411175"
+  "fc|2411175",
+  "nba|2026-12-06|Detroit Pistons|Boston Celtics",
+  "nba|2026-12-06|Portland Trail Blazers|Memphis Grizzlies",
+  "nhl|2026-12-05|Boston Bruins|Detroit Red Wings",
+  "nhl|2026-12-05|Montreal Canadiens|Florida Panthers",
+  "nhl|2026-12-05|Nashville Predators|Columbus Blue Jackets",
+  "nhl|2026-12-05|Pittsburgh Penguins|New Jersey Devils",
+  "nhl|2026-12-05|Calgary Flames|Washington Capitals",
+  "nhl|2026-12-06|Ottawa Senators|Tampa Bay Lightning",
+  "nhl|2026-12-06|New York Rangers|Colorado Avalanche",
+  "nhl|2026-12-06|Carolina Hurricanes|Toronto Maple Leafs",
+  "nhl|2026-12-06|Vegas Golden Knights|Winnipeg Jets",
+  "nhl|2026-12-06|Minnesota Wild|Philadelphia Flyers",
+  "nhl|2026-12-06|Los Angeles Kings|Utah Mammoth",
+  "nhl|2026-12-06|Vancouver Canucks|Dallas Stars",
+  "ufc|2026-12-05|Robert Bryczek|Anvarbek Daniyalbekov",
+  "ufc|2026-12-05|JunYong Park|Marco Tulio",
+  "ufc|2026-12-05|Mehemmedeli Osmanli|Pavel Andrusca",
+  "ufc|2026-12-05|Bruno Silva|Jafel Filho",
+  "ufc|2026-12-05|Matthieu Letho Duclos|Modestino Rodrigues",
+  "ufc|2026-12-05|Mateusz Rębecki|Elves Brener",
+  "ufc|2026-12-05|Abdul Hussein|Hecher Sosa",
+  "ufc|2026-12-05|Uran Satybaldiev|Ivan Gnizditskiy",
+  "ufc|2026-12-05|Ion Cutelaba|Magomed Tuchalov",
+  "ufc|2026-12-05|Mairon Santos|Akbar Abdullaev",
+  "ufc|2026-12-05|Levan Chokheli|Islam Dulatov",
+  "ufc|2026-12-05|Gabriel Santos|Luke Riley",
+  "ufc|2026-12-05|Yaroslav Amosov|Ian Machado Garry",
+  "ufc|2026-12-05|Israel Adesanya|Shara Magomedov",
+  "cfb|2026-12-05|Miami Hurricanes|Wake Forest Demon Deacons",
+  "cfb|2026-12-05|Buffalo Bulls|Toledo Rockets",
+  "cfb|2026-12-05|Georgia Bulldogs|Texas Longhorns",
+  "cfb|2026-12-06|Indiana Hoosiers|UCLA Bruins",
+  "cfb|2026-12-06|UTSA Roadrunners|North Texas Mean Green",
+  "cbb|2026-12-05|St. John's Red Storm|Arizona Wildcats",
+  "cbb|2026-12-05|Michigan Wolverines|Louisville Cardinals",
+  "cbb|2026-12-05|Baylor Bears|Memphis Tigers",
+  "cbb|2026-12-05|Florida State Seminoles|Dayton Flyers",
+  "cbb|2026-12-05|Rhode Island Rams|Providence Friars",
+  "cbb|2026-12-05|Oklahoma Sooners|Arizona State Sun Devils",
+  "cbb|2026-12-05|St. Bonaventure Bonnies|Florida Atlantic Owls",
+  "cbb|2026-12-05|Creighton Bluejays|Nebraska Cornhuskers",
+  "cbb|2026-12-05|Liberty Flames|Christendom Crusaders",
+  "cbb|2026-12-05|Maine Black Bears|Stony Brook Seawolves",
+  "cbb|2026-12-05|Kentucky Wildcats|App State Mountaineers",
+  "cbb|2026-12-05|Georgia Southern Eagles|Johnson C. Smith Golden Bulls",
+  "cbb|2026-12-05|Stonehill Skyhawks|Holy Cross Crusaders",
+  "cbb|2026-12-05|Robert Morris Colonials|Youngstown State Penguins",
+  "cbb|2026-12-05|Detroit Mercy Titans|Northern Kentucky Norse",
+  "cbb|2026-12-05|VMI Keydets|East Tennessee State Buccaneers",
+  "cbb|2026-12-05|Western Carolina Catamounts|The Citadel Bulldogs",
+  "cbb|2026-12-05|Gardner-Webb Runnin' Bulldogs|Queens University Royals",
+  "cbb|2026-12-05|Ball State Cardinals|Eastern Michigan Eagles",
+  "cbb|2026-12-05|LSU Tigers|Hofstra Pride",
+  "cbb|2026-12-05|Drexel Dragons|La Salle Explorers",
+  "cbb|2026-12-05|Lindenwood Lions|Omaha Mavericks",
+  "cbb|2026-12-05|Evansville Purple Aces|Western Kentucky Hilltoppers",
+  "cbb|2026-12-05|Lehigh Mountain Hawks|Monmouth Hawks",
+  "cbb|2026-12-05|North Carolina Central Eagles|South Carolina Upstate Spartans",
+  "cbb|2026-12-05|West Florida Argonauts|Pensacola Christian PENSACOLA CHRISTIAN",
+  "cbb|2026-12-05|North Florida Ospreys|Florida Polytechnic Phoenix",
+  "cbb|2026-12-05|Maryland Eastern Shore Hawks|North Carolina A&T Aggies",
+  "cbb|2026-12-05|Bellarmine Knights|Eastern Illinois Panthers",
+  "cbb|2026-12-05|Delaware State Hornets|UMBC Retrievers",
+  "cbb|2026-12-05|Chattanooga Mocs|Brescia Bearcats",
+  "cbb|2026-12-05|Morehead State Eagles|Presbyterian Blue Hose",
+  "cbb|2026-12-05|Delaware Blue Hens|Yale Bulldogs",
+  "cbb|2026-12-05|Bucknell Bison|St. Thomas Tommies",
+  "cbb|2026-12-05|SE Louisiana Lions|Incarnate Word Cardinals",
+  "cbb|2026-12-05|Colgate Raiders|Cornell Big Red",
+  "cbb|2026-12-05|Campbell Fighting Camels|Norfolk State Spartans",
+  "cbb|2026-12-05|Morgan State Bears|Mercyhurst Lakers",
+  "cbb|2026-12-05|George Washington Revolutionaries|Long Island University Sharks",
+  "cbb|2026-12-05|Chicago State Cougars|Illinois State Redbirds",
+  "cbb|2026-12-05|Purdue Fort Wayne Mastodons|Cleveland State Vikings",
+  "cbb|2026-12-05|IU Indianapolis Jaguars|Oakland Golden Grizzlies",
+  "cbb|2026-12-05|Green Bay Phoenix|Wright State Raiders",
+  "cbb|2026-12-05|Notre Dame Fighting Irish|TCU Horned Frogs",
+  "cbb|2026-12-05|East Carolina Pirates|Radford Highlanders",
+  "cbb|2026-12-05|Central Arkansas Bears|Kansas Christian Falcons",
+  "cbb|2026-12-05|UL Monroe Warhawks|Georgia State Panthers",
+  "cbb|2026-12-05|UNC Greensboro Spartans|Furman Paladins",
+  "cbb|2026-12-05|Old Dominion Monarchs|Richmond Spiders",
+  "cbb|2026-12-05|Bowling Green Falcons|Western Michigan Broncos",
+  "cbb|2026-12-05|Marquette Golden Eagles|Wisconsin Badgers",
+  "cbb|2026-12-05|New Mexico Lobos|New Mexico State Aggies",
+  "cbb|2026-12-05|Michigan State Spartans|Drake Bulldogs",
+  "cbb|2026-12-05|Fresno State Bulldogs|Southern Jaguars",
+  "cbb|2026-12-05|Pittsburgh Panthers|Tarleton State Texans",
+  "cbb|2026-12-05|South Alabama Jaguars|UTSA Roadrunners",
+  "cbb|2026-12-05|Coastal Carolina Chanticleers|Winthrop Eagles",
+  "cbb|2026-12-05|Utah Utes|Washington Huskies",
+  "cbb|2026-12-05|Jacksonville Dolphins|Florida International Panthers",
+  "cbb|2026-12-05|Northern Illinois Huskies|Milwaukee Panthers",
+  "cbb|2026-12-05|Central Michigan Chippewas|Ohio Bobcats",
+  "cbb|2026-12-05|Oklahoma State Cowboys|Saint Mary's Gaels",
+  "cbb|2026-12-05|Binghamton Bearcats|Alfred State Pioneers",
+  "cbb|2026-12-05|BYU Cougars|Northwestern Wildcats",
+  "cbb|2026-12-05|Oregon Ducks|USC Trojans",
+  "cbb|2026-12-05|Arkansas Razorbacks|Oral Roberts Golden Eagles",
+  "cbb|2026-12-05|SIU Edwardsville Cougars|Denver Pioneers",
+  "cbb|2026-12-05|Nicholls Colonels|Texas A&M-Corpus Christi Islanders",
+  "cbb|2026-12-05|Wyoming Cowboys|San Diego Toreros",
+  "cbb|2026-12-05|Utah Valley Wolverines|Sacramento State Hornets",
+  "cbb|2026-12-05|Northern Colorado Bears|Eastern Washington Eagles",
+  "cbb|2026-12-05|Mercer Bears|Wofford Terriers",
+  "cbb|2026-12-05|UTEP Miners|North Dakota Fighting Hawks",
+  "cbb|2026-12-05|Pennsylvania Quakers|Temple Owls",
+  "cbb|2026-12-05|San Diego State Aztecs|UNLV Rebels",
+  "cbb|2026-12-05|Boston University Terriers|New Hampshire Wildcats",
+  "cbb|2026-12-05|West Virginia Mountaineers|Virginia Tech Hokies",
+  "cbb|2026-12-05|Miami Hurricanes|Stetson Hatters",
+  "cbb|2026-12-05|McNeese Cowboys|Houston Christian Huskies",
+  "cbb|2026-12-05|Lipscomb Bisons|Rhodes Lynx",
+  "cbb|2026-12-05|Cal State Bakersfield Roadrunners|Cal State Northridge Matadors",
+  "cbb|2026-12-05|Portland State Vikings|Idaho Vandals",
+  "cbb|2026-12-05|Tennessee Tech Golden Eagles|Samford Bulldogs",
+  "cbb|2026-12-05|Buffalo Bulls|Miami (OH) RedHawks",
+  "cbb|2026-12-05|Troy Trojans|UAB Blazers",
+  "cbb|2026-12-05|Houston Cougars|Texas State Bobcats",
+  "cbb|2026-12-05|Austin Peay Governors|Kennesaw State Owls",
+  "cbb|2026-12-05|DePaul Blue Demons|SMU Mustangs",
+  "cbb|2026-12-05|LSU New Orleans Privateers|UT Rio Grande Valley Vaqueros",
+  "cbb|2026-12-05|Florida A&M Rattlers|Tennessee State Tigers",
+  "cbb|2026-12-05|Toledo Rockets|Kent State Golden Flashes",
+  "cbb|2026-12-05|Utah State Aggies|Montana Grizzlies",
+  "cbb|2026-12-06|Villanova Wildcats|Saint Joseph's Hawks",
+  "cbb|2026-12-06|UNC Wilmington Seahawks|Valparaiso Beacons",
+  "cbb|2026-12-06|Lamar Cardinals|Northwestern State Demons",
+  "cbb|2026-12-06|San Francisco Dons|South Dakota Coyotes",
+  "cbb|2026-12-06|Duquesne Dukes|Kansas City Roos",
+  "cbb|2026-12-06|Marshall Thundering Herd|Bethune-Cookman Wildcats",
+  "cbb|2026-12-06|Wichita State Shockers|Boise State Broncos",
+  "cbb|2026-12-06|Abilene Christian Wildcats|South Dakota State Jackrabbits",
+  "cbb|2026-12-06|Cal State Fullerton Titans|Long Beach State Beach",
+  "cbb|2026-12-06|UAlbany Great Danes|Army Black Knights",
+  "cbb|2026-12-06|South Carolina State Bulldogs|Charleston Southern Buccaneers",
+  "cbb|2026-12-06|Boston College Eagles|UMass Lowell River Hawks",
+  "cbb|2026-12-06|Stephen F. Austin Lumberjacks|East Texas A&M Lions",
+  "cbb|2026-12-06|Belmont Bruins|Middle Tennessee Blue Raiders",
+  "cbb|2026-12-06|Pepperdine Waves|Florida Gulf Coast Eagles",
+  "cbb|2026-12-06|Northern Arizona Lumberjacks|Montana State Bobcats",
+  "cbb|2026-12-06|Grand Canyon Lopes|Santa Clara Broncos",
+  "cbb|2026-12-06|Iowa State Cyclones|Purdue Boilermakers",
+  "cbb|2026-12-06|Cincinnati Bearcats|Xavier Musketeers",
+  "cbb|2026-12-06|Howard Bison|Hampton Pirates",
+  "cbb|2026-12-06|Oregon State Beavers|Southern Miss Golden Eagles",
+  "cbb|2026-12-06|Southern Utah Thunderbirds|Weber State Wildcats",
+  "cbb|2026-12-06|UC Riverside Highlanders|California Baptist Lancers",
+  "cbb|2026-12-06|UC Santa Barbara Gauchos|Cal Poly Mustangs",
+  "cbb|2026-12-06|Utah Tech Trailblazers|Idaho State Bengals",
+  "cbb|2026-12-06|San José State Spartans|Seattle U Redhawks",
+  "cbb|2026-12-06|UC Irvine Anteaters|UC San Diego Tritons",
+  "cbb|2026-12-06|Colorado Buffaloes|Colorado State Rams",
+  "cbb|2026-12-06|UCLA Bruins|Gonzaga Bulldogs",
+  "cs2|134995",
+  "cs2|135302",
+  "cs2|135303",
+  "fc|2410990",
+  "fc|2410987",
+  "fc|2410985"
  ],
  "signals": [
   {
@@ -5011,81 +5006,6 @@
    "considered": true,
    "placed": false,
    "score": "2-1",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "kkikus",
-   "odds": 1.97,
-   "book": "Unibet",
-   "implied": 0.441,
-   "edge": 0.217,
-   "sin_stake": true,
-   "p": 0.618,
-   "key": "fc|2407735",
-   "match": "reddevil vs kkikus",
-   "start": "2026-11-30T00:05:00+00:00",
-   "league": "🎮⚽ FC 27 · Serie A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle reddevil vs kkikus (Serie A): goles esperados 2.52-3.55, 1X2 21%/17%/62%. Sin cuotas de casa.",
-   "captured": "2026-11-29T23:57",
-   "version": "9b16ad7",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "0-3",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "D",
-   "pick": "Empate",
-   "odds": 6.4,
-   "book": "Unibet",
-   "implied": 0.138,
-   "edge": 0.184,
-   "sin_stake": true,
-   "p": 0.185,
-   "key": "fc|2407737",
-   "match": "ssstasonn vs reddevil",
-   "start": "2026-11-30T00:17:00+00:00",
-   "league": "🎮⚽ FC 27 · Serie A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle ssstasonn vs reddevil (Serie A): goles esperados 3.17-3.24, 1X2 39%/19%/43%. Sin cuotas de casa.",
-   "captured": "2026-11-29T23:57",
-   "version": "9b16ad7",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "4-2",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "Noltzer",
-   "odds": 1.89,
-   "book": "Unibet",
-   "implied": 0.465,
-   "edge": 0.062,
-   "sin_stake": true,
-   "p": 0.562,
-   "key": "fc|2405020",
-   "match": "marto1505 vs Noltzer",
-   "start": "2026-11-30T00:02:00+00:00",
-   "league": "🎮⚽ FC 27 · Premier League",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle marto1505 vs Noltzer (Premier League): goles esperados 2.70-3.56, 1X2 26%/18%/56%. Sin cuotas de casa.",
-   "captured": "2026-11-29T23:57",
-   "version": "9b16ad7",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "1-3",
    "result": true,
    "close_p": null,
    "logged": true
@@ -9254,19 +9174,6 @@
    "start": "2026-12-03T00:00:00+00:00",
    "league": "🇺🇸 MLS",
    "sport": "⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (goles esperados 1.45 - 1.55)",
-    "1 36% · X 27% · 2 37%",
-    "1X 63% · X2 64% · 12 73%",
-    "+1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 61%",
-    "Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: New England Revolution ✅❌❌✅❌ | Philadelphia Union ➖❌✅❌✅",
-    "• H2H: 44 desde 2012: 13V-6E-25D · 2.6 goles/partido · +2.5 en 50%",
-    "• Bajas: New England Revolution: sin bajas; Philadelphia Union: sin bajas",
-    "• Favorito de las casas: Philadelphia Union @ 2.33"
-   ],
    "context": "New England Revolution vs Philadelphia Union (🇺🇸 MLS). Modelo Poisson con historial desde 2005 y bajas: 1 36% X 27% 2 37%, +2.5 58%, ambos marcan 61%. Forma New England Revolution ✅❌❌✅❌, Philadelphia Union ➖❌✅❌✅ (✅ victoria ➖ empate ❌ derrota). H2H 44 desde 2012: 13V-6E-25D · 2.6 goles/partido · +2.5 en 50%. Bajas New England Revolution: ninguna. Bajas Philadelphia Union: ninguna.",
    "captured": "2026-12-01T10:39",
    "version": "4db2bd9",
@@ -11624,7 +11531,12 @@
    "version": "a6fc5d1",
    "bajas": "Sociedad: 0 fuera, 2 duda; Real Madrid: 3 fuera, 0 duda (Jude Bellingham, Endrick, Raul Asencio)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-4",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -11645,7 +11557,12 @@
    "version": "a6fc5d1",
    "bajas": "Sociedad: 0 fuera, 2 duda; Real Madrid: 3 fuera, 0 duda (Jude Bellingham, Endrick, Raul Asencio)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "0-4",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -11666,7 +11583,12 @@
    "version": "a6fc5d1",
    "bajas": "Sociedad: 0 fuera, 2 duda; Real Madrid: 3 fuera, 0 duda (Jude Bellingham, Endrick, Raul Asencio)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-4",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -11687,7 +11609,12 @@
    "version": "a6fc5d1",
    "bajas": "Sociedad: 0 fuera, 2 duda; Real Madrid: 3 fuera, 0 duda (Jude Bellingham, Endrick, Raul Asencio)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "0-4",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -11708,7 +11635,12 @@
    "version": "a6fc5d1",
    "bajas": "Sociedad: 0 fuera, 2 duda; Real Madrid: 3 fuera, 0 duda (Jude Bellingham, Endrick, Raul Asencio)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "0-4",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -11729,7 +11661,12 @@
    "version": "a6fc5d1",
    "bajas": "Sociedad: 0 fuera, 2 duda; Real Madrid: 3 fuera, 0 duda (Jude Bellingham, Endrick, Raul Asencio)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-4",
+   "close_p": null,
+   "logged": true
   },
   {
    "key": "vp|2026-12-01|Willem II|Excelsior",
@@ -12085,7 +12022,12 @@
    "version": "020e275",
    "bajas": "Chelsea: 6 fuera, 1 duda (Maxence Lacroix, Jorrel Hato, Joao Pedro); Crystal Palace: 5 fuera, 0 duda (Yeremy Pino, Jean-Philippe Mateta, Takehiro Tomiyasu)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -12106,7 +12048,12 @@
    "version": "020e275",
    "bajas": "Chelsea: 6 fuera, 1 duda (Maxence Lacroix, Jorrel Hato, Joao Pedro); Crystal Palace: 5 fuera, 0 duda (Yeremy Pino, Jean-Philippe Mateta, Takehiro Tomiyasu)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -12127,7 +12074,12 @@
    "version": "020e275",
    "bajas": "Chelsea: 6 fuera, 1 duda (Maxence Lacroix, Jorrel Hato, Joao Pedro); Crystal Palace: 5 fuera, 0 duda (Yeremy Pino, Jean-Philippe Mateta, Takehiro Tomiyasu)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -12148,7 +12100,12 @@
    "version": "020e275",
    "bajas": "Chelsea: 6 fuera, 1 duda (Maxence Lacroix, Jorrel Hato, Joao Pedro); Crystal Palace: 5 fuera, 0 duda (Yeremy Pino, Jean-Philippe Mateta, Takehiro Tomiyasu)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -12169,7 +12126,12 @@
    "version": "020e275",
    "bajas": "Chelsea: 6 fuera, 1 duda (Maxence Lacroix, Jorrel Hato, Joao Pedro); Crystal Palace: 5 fuera, 0 duda (Yeremy Pino, Jean-Philippe Mateta, Takehiro Tomiyasu)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -12190,7 +12152,12 @@
    "version": "020e275",
    "bajas": "Chelsea: 6 fuera, 1 duda (Maxence Lacroix, Jorrel Hato, Joao Pedro); Crystal Palace: 5 fuera, 0 duda (Yeremy Pino, Jean-Philippe Mateta, Takehiro Tomiyasu)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -12211,7 +12178,12 @@
    "version": "020e275",
    "bajas": "Hull: 5 fuera, 0 duda (Tim Iroegbunam, Joe Gelhardt, Hidemasa Morita); Nott'm Forest: 2 fuera, 0 duda (Nicolas Dominguez, Nicolo Savona)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -12232,7 +12204,12 @@
    "version": "020e275",
    "bajas": "Hull: 5 fuera, 0 duda (Tim Iroegbunam, Joe Gelhardt, Hidemasa Morita); Nott'm Forest: 2 fuera, 0 duda (Nicolas Dominguez, Nicolo Savona)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -12253,7 +12230,12 @@
    "version": "020e275",
    "bajas": "Hull: 5 fuera, 0 duda (Tim Iroegbunam, Joe Gelhardt, Hidemasa Morita); Nott'm Forest: 2 fuera, 0 duda (Nicolas Dominguez, Nicolo Savona)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -12274,7 +12256,12 @@
    "version": "020e275",
    "bajas": "Hull: 5 fuera, 0 duda (Tim Iroegbunam, Joe Gelhardt, Hidemasa Morita); Nott'm Forest: 2 fuera, 0 duda (Nicolas Dominguez, Nicolo Savona)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -12295,7 +12282,12 @@
    "version": "020e275",
    "bajas": "Hull: 5 fuera, 0 duda (Tim Iroegbunam, Joe Gelhardt, Hidemasa Morita); Nott'm Forest: 2 fuera, 0 duda (Nicolas Dominguez, Nicolo Savona)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -12316,7 +12308,12 @@
    "version": "020e275",
    "bajas": "Hull: 5 fuera, 0 duda (Tim Iroegbunam, Joe Gelhardt, Hidemasa Morita); Nott'm Forest: 2 fuera, 0 duda (Nicolas Dominguez, Nicolo Savona)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -12337,7 +12334,12 @@
    "version": "020e275",
    "bajas": "Liverpool: 4 fuera, 1 duda (Conor Bradley, Giovanni Leoni, Hugo Ekitike); Sunderland: 6 fuera, 2 duda (Thomas Meunier, Granit Xhaka, Brian Brobbey)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -12358,7 +12360,12 @@
    "version": "020e275",
    "bajas": "Liverpool: 4 fuera, 1 duda (Conor Bradley, Giovanni Leoni, Hugo Ekitike); Sunderland: 6 fuera, 2 duda (Thomas Meunier, Granit Xhaka, Brian Brobbey)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -12379,7 +12386,12 @@
    "version": "020e275",
    "bajas": "Liverpool: 4 fuera, 1 duda (Conor Bradley, Giovanni Leoni, Hugo Ekitike); Sunderland: 6 fuera, 2 duda (Thomas Meunier, Granit Xhaka, Brian Brobbey)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -12400,7 +12412,12 @@
    "version": "020e275",
    "bajas": "Liverpool: 4 fuera, 1 duda (Conor Bradley, Giovanni Leoni, Hugo Ekitike); Sunderland: 6 fuera, 2 duda (Thomas Meunier, Granit Xhaka, Brian Brobbey)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -12421,7 +12438,12 @@
    "version": "020e275",
    "bajas": "Liverpool: 4 fuera, 1 duda (Conor Bradley, Giovanni Leoni, Hugo Ekitike); Sunderland: 6 fuera, 2 duda (Thomas Meunier, Granit Xhaka, Brian Brobbey)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -12442,7 +12464,12 @@
    "version": "020e275",
    "bajas": "Liverpool: 4 fuera, 1 duda (Conor Bradley, Giovanni Leoni, Hugo Ekitike); Sunderland: 6 fuera, 2 duda (Thomas Meunier, Granit Xhaka, Brian Brobbey)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -12538,7 +12565,12 @@
    "version": "72805c1",
    "bajas": "Dundee: sin bajas; Celtic: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -12559,7 +12591,12 @@
    "version": "72805c1",
    "bajas": "Dundee: sin bajas; Celtic: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -12580,7 +12617,12 @@
    "version": "72805c1",
    "bajas": "Dundee: sin bajas; Celtic: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -12601,7 +12643,12 @@
    "version": "72805c1",
    "bajas": "Dundee: sin bajas; Celtic: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -12622,7 +12669,12 @@
    "version": "72805c1",
    "bajas": "Dundee: sin bajas; Celtic: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -12643,7 +12695,12 @@
    "version": "72805c1",
    "bajas": "Dundee: sin bajas; Celtic: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -12664,7 +12721,12 @@
    "version": "72805c1",
    "bajas": "Falkirk: sin bajas; Motherwell: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -12685,7 +12747,12 @@
    "version": "72805c1",
    "bajas": "Falkirk: sin bajas; Motherwell: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -12706,7 +12773,12 @@
    "version": "72805c1",
    "bajas": "Falkirk: sin bajas; Motherwell: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -12727,7 +12799,12 @@
    "version": "72805c1",
    "bajas": "Falkirk: sin bajas; Motherwell: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -12748,7 +12825,12 @@
    "version": "72805c1",
    "bajas": "Falkirk: sin bajas; Motherwell: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -12769,7 +12851,12 @@
    "version": "72805c1",
    "bajas": "Falkirk: sin bajas; Motherwell: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -12916,7 +13003,12 @@
    "version": "72805c1",
    "bajas": "Kilmarnock: 0 fuera, 1 duda; Hibernian: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -12937,7 +13029,12 @@
    "version": "72805c1",
    "bajas": "Kilmarnock: 0 fuera, 1 duda; Hibernian: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -12958,7 +13055,12 @@
    "version": "72805c1",
    "bajas": "Kilmarnock: 0 fuera, 1 duda; Hibernian: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -12979,7 +13081,12 @@
    "version": "72805c1",
    "bajas": "Kilmarnock: 0 fuera, 1 duda; Hibernian: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -13000,7 +13107,12 @@
    "version": "72805c1",
    "bajas": "Kilmarnock: 0 fuera, 1 duda; Hibernian: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -13021,7 +13133,12 @@
    "version": "72805c1",
    "bajas": "Kilmarnock: 0 fuera, 1 duda; Hibernian: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -13042,7 +13159,12 @@
    "version": "72805c1",
    "bajas": "Rangers: 1 fuera, 4 duda (Lawrence Shankland); Dundee United: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "3-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -13063,7 +13185,12 @@
    "version": "72805c1",
    "bajas": "Rangers: 1 fuera, 4 duda (Lawrence Shankland); Dundee United: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "3-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -13084,7 +13211,12 @@
    "version": "72805c1",
    "bajas": "Rangers: 1 fuera, 4 duda (Lawrence Shankland); Dundee United: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "3-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -13105,7 +13237,12 @@
    "version": "72805c1",
    "bajas": "Rangers: 1 fuera, 4 duda (Lawrence Shankland); Dundee United: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "3-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -13126,7 +13263,12 @@
    "version": "72805c1",
    "bajas": "Rangers: 1 fuera, 4 duda (Lawrence Shankland); Dundee United: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "3-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -13147,7 +13289,12 @@
    "version": "72805c1",
    "bajas": "Rangers: 1 fuera, 4 duda (Lawrence Shankland); Dundee United: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "3-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -13168,7 +13315,12 @@
    "version": "72805c1",
    "bajas": "St Johnstone: sin bajas; St Mirren: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-4",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -13189,7 +13341,12 @@
    "version": "72805c1",
    "bajas": "St Johnstone: sin bajas; St Mirren: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-4",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -13210,7 +13367,12 @@
    "version": "72805c1",
    "bajas": "St Johnstone: sin bajas; St Mirren: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-4",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -13231,7 +13393,12 @@
    "version": "72805c1",
    "bajas": "St Johnstone: sin bajas; St Mirren: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-4",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -13252,7 +13419,12 @@
    "version": "72805c1",
    "bajas": "St Johnstone: sin bajas; St Mirren: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-4",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -13273,7 +13445,12 @@
    "version": "72805c1",
    "bajas": "St Johnstone: sin bajas; St Mirren: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-4",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -13369,7 +13546,12 @@
    "version": "3213cf5",
    "bajas": "Aston Villa: 2 fuera, 0 duda (Matteo Ruggeri, Amadou Onana); Everton: 1 fuera, 0 duda (James Tarkowski)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -13390,7 +13572,12 @@
    "version": "3213cf5",
    "bajas": "Aston Villa: 2 fuera, 0 duda (Matteo Ruggeri, Amadou Onana); Everton: 1 fuera, 0 duda (James Tarkowski)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -13411,7 +13598,12 @@
    "version": "3213cf5",
    "bajas": "Aston Villa: 2 fuera, 0 duda (Matteo Ruggeri, Amadou Onana); Everton: 1 fuera, 0 duda (James Tarkowski)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -13432,7 +13624,12 @@
    "version": "3213cf5",
    "bajas": "Aston Villa: 2 fuera, 0 duda (Matteo Ruggeri, Amadou Onana); Everton: 1 fuera, 0 duda (James Tarkowski)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -13453,7 +13650,12 @@
    "version": "3213cf5",
    "bajas": "Aston Villa: 2 fuera, 0 duda (Matteo Ruggeri, Amadou Onana); Everton: 1 fuera, 0 duda (James Tarkowski)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -13474,7 +13676,12 @@
    "version": "3213cf5",
    "bajas": "Aston Villa: 2 fuera, 0 duda (Matteo Ruggeri, Amadou Onana); Everton: 1 fuera, 0 duda (James Tarkowski)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -13495,7 +13702,12 @@
    "version": "3213cf5",
    "bajas": "Bournemouth: 2 fuera, 1 duda (Justin Kluivert, Alex Toth); Brighton: 6 fuera, 2 duda (Costinha, M. Junior Yalcouye, Zadok Yohanna)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -13516,7 +13728,12 @@
    "version": "3213cf5",
    "bajas": "Bournemouth: 2 fuera, 1 duda (Justin Kluivert, Alex Toth); Brighton: 6 fuera, 2 duda (Costinha, M. Junior Yalcouye, Zadok Yohanna)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -13537,7 +13754,12 @@
    "version": "3213cf5",
    "bajas": "Bournemouth: 2 fuera, 1 duda (Justin Kluivert, Alex Toth); Brighton: 6 fuera, 2 duda (Costinha, M. Junior Yalcouye, Zadok Yohanna)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -13558,7 +13780,12 @@
    "version": "3213cf5",
    "bajas": "Bournemouth: 2 fuera, 1 duda (Justin Kluivert, Alex Toth); Brighton: 6 fuera, 2 duda (Costinha, M. Junior Yalcouye, Zadok Yohanna)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -13579,7 +13806,12 @@
    "version": "3213cf5",
    "bajas": "Bournemouth: 2 fuera, 1 duda (Justin Kluivert, Alex Toth); Brighton: 6 fuera, 2 duda (Costinha, M. Junior Yalcouye, Zadok Yohanna)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -13600,7 +13832,12 @@
    "version": "3213cf5",
    "bajas": "Bournemouth: 2 fuera, 1 duda (Justin Kluivert, Alex Toth); Brighton: 6 fuera, 2 duda (Costinha, M. Junior Yalcouye, Zadok Yohanna)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -13621,7 +13858,12 @@
    "version": "3213cf5",
    "bajas": "Brentford: 4 fuera, 1 duda (Igor Thiago, Aaron Hickey, Nathan Collins); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -13642,7 +13884,12 @@
    "version": "3213cf5",
    "bajas": "Brentford: 4 fuera, 1 duda (Igor Thiago, Aaron Hickey, Nathan Collins); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -13663,7 +13910,12 @@
    "version": "3213cf5",
    "bajas": "Brentford: 4 fuera, 1 duda (Igor Thiago, Aaron Hickey, Nathan Collins); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -13684,7 +13936,12 @@
    "version": "3213cf5",
    "bajas": "Brentford: 4 fuera, 1 duda (Igor Thiago, Aaron Hickey, Nathan Collins); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -13705,7 +13962,12 @@
    "version": "3213cf5",
    "bajas": "Brentford: 4 fuera, 1 duda (Igor Thiago, Aaron Hickey, Nathan Collins); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -13726,7 +13988,12 @@
    "version": "3213cf5",
    "bajas": "Brentford: 4 fuera, 1 duda (Igor Thiago, Aaron Hickey, Nathan Collins); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -13747,7 +14014,12 @@
    "version": "3213cf5",
    "bajas": "Barcelona: 2 fuera, 0 duda (Fermin Lopez, Roony Bardghji); Ath Madrid: 2 fuera, 3 duda (Robin Le Normand, Alexander Soerloth)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -13768,7 +14040,12 @@
    "version": "3213cf5",
    "bajas": "Barcelona: 2 fuera, 0 duda (Fermin Lopez, Roony Bardghji); Ath Madrid: 2 fuera, 3 duda (Robin Le Normand, Alexander Soerloth)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -13789,7 +14066,12 @@
    "version": "3213cf5",
    "bajas": "Barcelona: 2 fuera, 0 duda (Fermin Lopez, Roony Bardghji); Ath Madrid: 2 fuera, 3 duda (Robin Le Normand, Alexander Soerloth)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -13810,7 +14092,12 @@
    "version": "3213cf5",
    "bajas": "Barcelona: 2 fuera, 0 duda (Fermin Lopez, Roony Bardghji); Ath Madrid: 2 fuera, 3 duda (Robin Le Normand, Alexander Soerloth)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -13831,7 +14118,12 @@
    "version": "3213cf5",
    "bajas": "Barcelona: 2 fuera, 0 duda (Fermin Lopez, Roony Bardghji); Ath Madrid: 2 fuera, 3 duda (Robin Le Normand, Alexander Soerloth)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -13852,7 +14144,12 @@
    "version": "3213cf5",
    "bajas": "Barcelona: 2 fuera, 0 duda (Fermin Lopez, Roony Bardghji); Ath Madrid: 2 fuera, 3 duda (Robin Le Normand, Alexander Soerloth)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -19605,7 +19902,11 @@
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "2-0",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -19710,26 +20011,16 @@
    "start": "2026-12-02T23:56:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 89.714 partidos)",
-    "Goles esperados: RossFCDK 2.13 · R0ge 2.26",
-    "Ganador: RossFCDK 34% · empate 23% · R0ge 43%",
-    "Total: más de 4.5 goles 45% · menos 55%",
-    "Hándicap R0ge: −1.5 25% · −2.5 12%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: RossFCDK ✅❌❌✅❌ | R0ge ✅❌✅❌✅",
-    "• Partidos: RossFCDK 748 | R0ge 807",
-    "• Liga: World Cup A",
-    "• Unibet: 1 2.14 · X 3.30 · 2 2.63 (sin margen 41%/26%/33%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.63 (+14%) · Paf España 2.63 (+14%)"
-   ],
    "context": "EA FC Esoccer Battle RossFCDK vs R0ge (World Cup A): goles esperados 2.13-2.26, 1X2 34%/23%/43%. Sin cuotas de casa.",
    "captured": "2026-12-02T23:52",
    "version": "d63fd42",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -19745,23 +20036,916 @@
    "start": "2026-12-03T00:08:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 89.714 partidos)",
-    "Goles esperados: R0ge 1.87 · Inquisitor 2.24",
-    "Ganador: R0ge 31% · empate 23% · Inquisitor 45%",
-    "Total: más de 4.5 goles 39% · menos 61%",
-    "Hándicap Inquisitor: −1.5 28% · −2.5 14%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: R0ge ✅❌✅❌✅ | Inquisitor ✅✅✅➖➖",
-    "• Partidos: R0ge 807 | Inquisitor 944",
-    "• Liga: World Cup A",
-    "• Unibet: 1 2.50 · X 2.95 · 2 2.40 (sin margen 35%/29%/36%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.40 (+9%) · Paf España 2.40 (+9%)"
-   ],
    "context": "EA FC Esoccer Battle R0ge vs Inquisitor (World Cup A): goles esperados 1.87-2.24, 1X2 31%/23%/45%. Sin cuotas de casa.",
    "captured": "2026-12-02T23:52",
    "version": "d63fd42",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "score": "1-3",
+   "result": true,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "over",
+   "line": 208.5,
+   "odds": 1.909,
+   "book": "DraftKings",
+   "p": 0.5,
+   "implied": 0.5,
+   "edge": -0.045,
+   "expected": 216.5,
+   "key": "nba|2026-12-06|Detroit Pistons|Boston Celtics",
+   "match": "Detroit Pistons vs Boston Celtics",
+   "start": "2026-12-06T00:30Z",
+   "pick": "Más de 208.5 puntos",
+   "league": "🏀 NBA",
+   "sport": "🏀",
+   "info": [
+    "📊 <b>Escenarios</b>: total esperado <b>216.5</b> puntos · línea 208.5",
+    "Más 50% · Menos 50%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Detroit Pistons ❌✅✅❌✅ | Boston Celtics ❌✅❌❌✅",
+    "• H2H: 36 desde 2016: 12-24",
+    "• Bajas: Detroit Pistons: 4 fuera, 0 duda (Jalen Duren, Cade Cunningham, Ebuka Okorie); Boston Celtics: sin bajas",
+    "",
+    "🧩 Combinada: Gana Detroit Pistons + Más de 208.5 puntos → prob. 23%, cuota justa 4.40",
+    "🎯 No simulada (NBA): cuota DraftKings aprox. 4.09 (producto de piernas) · prob. 23% · ventaja -7%"
+   ],
+   "context": "Detroit Pistons vs Boston Celtics (🏀 NBA). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 216.5 frente a línea 208.5. Forma Detroit Pistons ❌✅✅❌✅, Boston Celtics ❌✅❌❌✅. H2H 36 desde 2016: 12-24. Bajas: Detroit Pistons: 4 fuera, 0 duda (Jalen Duren, Cade Cunningham, Ebuka Okorie); Boston Celtics: sin bajas.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "Detroit Pistons: 4 fuera, 0 duda (Jalen Duren, Cade Cunningham, Ebuka Okorie); Boston Celtics: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "sph",
+   "odds": 1.909,
+   "book": "DraftKings",
+   "p": 0.5,
+   "implied": 0.5,
+   "edge": -0.045,
+   "line": 2.5,
+   "key": "nba|2026-12-06|Detroit Pistons|Boston Celtics",
+   "match": "Detroit Pistons vs Boston Celtics",
+   "start": "2026-12-06T00:30Z",
+   "pick": "Detroit Pistons +2.5",
+   "league": "🏀 NBA",
+   "sport": "🏀",
+   "info": [
+    "📊 <b>Escenarios</b>: Detroit Pistons cubre +2.5 con prob. 50% (casas 50%)",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Detroit Pistons ❌✅✅❌✅ | Boston Celtics ❌✅❌❌✅",
+    "• H2H: 36 desde 2016: 12-24",
+    "• Bajas: Detroit Pistons: 4 fuera, 0 duda (Jalen Duren, Cade Cunningham, Ebuka Okorie); Boston Celtics: sin bajas",
+    "",
+    "🧩 Combinada: Gana Detroit Pistons + Más de 208.5 puntos → prob. 23%, cuota justa 4.40",
+    "🎯 No simulada (NBA): cuota DraftKings aprox. 4.09 (producto de piernas) · prob. 23% · ventaja -7%"
+   ],
+   "context": "Detroit Pistons vs Boston Celtics (🏀 NBA). Hándicap Detroit Pistons +2.5: margen esperado desde el Elo (gana Detroit Pistons 46%). Forma Detroit Pistons ❌✅✅❌✅, Boston Celtics ❌✅❌❌✅. H2H 36 desde 2016: 12-24. Bajas: Detroit Pistons: 4 fuera, 0 duda (Jalen Duren, Cade Cunningham, Ebuka Okorie); Boston Celtics: sin bajas.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "Detroit Pistons: 4 fuera, 0 duda (Jalen Duren, Cade Cunningham, Ebuka Okorie); Boston Celtics: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 2.14,
+   "book": "DraftKings",
+   "p": 0.449,
+   "implied": 0.449,
+   "edge": -0.04,
+   "key": "nba|2026-12-06|Detroit Pistons|Boston Celtics",
+   "match": "Detroit Pistons vs Boston Celtics",
+   "pick": "Detroit Pistons",
+   "start": "2026-12-06T00:30Z",
+   "league": "🏀 NBA",
+   "sport": "🏀",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 13.913 partidos y bajas)",
+    "Gana Detroit Pistons 46% · Gana Boston Celtics 54%",
+    "Casas: Detroit Pistons 45% · Boston Celtics 55%",
+    "Hándicap BOS -2.5 · Total puntos 208.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Detroit Pistons ❌✅✅❌✅ | Boston Celtics ❌✅❌❌✅",
+    "• H2H: 36 desde 2016: 12-24",
+    "• Bajas: Detroit Pistons: 4 fuera, 0 duda (Jalen Duren, Cade Cunningham, Ebuka Okorie); Boston Celtics: sin bajas",
+    "• Favorito de las casas: Boston Celtics @ 1.74",
+    "",
+    "🏀 <b>Props esperados</b> (pts · reb · ast · triples; rango 80 %; mejor que la media de sus 10 últimos: log-loss puntos 0.6869→0.661; solo referencia)",
+    "Daniss Jenkins (Pistons, 34 min): 14.7 (6-25) pts · 4.1 (1-7) reb · 5.1 (2-9) ast · 2.0 (0-4) 3p",
+    "Ausar Thompson (Pistons, 31 min): 11.1 (4-19) pts · 7.8 (3-13) reb · 4.9 (2-8) ast · 0.2 (0-1) 3p",
+    "Kevin Huerter (Pistons, 29 min): 11.2 (4-20) pts · 3.5 (1-6) reb · 3.4 (1-6) ast · 1.6 (0-3) 3p",
+    "Duncan Robinson (Pistons, 28 min): 14.2 (5-25) pts · 2.4 (0-5) reb · 2.2 (0-4) ast · 3.2 (1-6) 3p",
+    "Jayson Tatum (Celtics, 35 min): 24.7 (10-42) pts · 8.0 (4-13) reb · 6.1 (3-10) ast · 2.9 (1-5) 3p",
+    "Paul George (Celtics, 30 min): 16.7 (7-29) pts · 4.8 (2-8) reb · 3.5 (1-6) ast · 2.8 (1-5) 3p",
+    "Derrick White (Celtics, 30 min): 12.4 (5-22) pts · 3.6 (1-6) reb · 4.1 (1-7) ast · 1.8 (0-4) 3p",
+    "Payton Pritchard (Celtics, 29 min): 13.5 (5-23) pts · 3.3 (1-6) reb · 4.5 (2-8) ast · 2.4 (0-5) 3p",
+    "",
+    "🧩 Combinada: Gana Detroit Pistons + Más de 208.5 puntos → prob. 23%, cuota justa 4.40",
+    "🎯 No simulada (NBA): cuota DraftKings aprox. 4.09 (producto de piernas) · prob. 23% · ventaja -7%"
+   ],
+   "context": "Detroit Pistons vs Boston Celtics (🏀 NBA, baloncesto). Modelo Elo con 10 años de historial ajustado por bajas: Detroit Pistons 46%, Boston Celtics 54%. Cuotas DraftKings 2.14/1.741, hándicap BOS -2.5, total 208.5. Forma Detroit Pistons ❌✅✅❌✅, Boston Celtics ❌✅❌❌✅. H2H 36 desde 2016: 12-24. Bajas Detroit Pistons: Jalen Duren lesionado; Cade Cunningham lesionado; Ebuka Okorie lesionado; Taurean Prince lesionado. Bajas Boston Celtics: ninguna.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "Detroit Pistons: 4 fuera, 0 duda (Jalen Duren, Cade Cunningham, Ebuka Okorie); Boston Celtics: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "over",
+   "line": 224.5,
+   "odds": 1.893,
+   "book": "DraftKings",
+   "p": 0.504,
+   "implied": 0.504,
+   "edge": -0.045,
+   "expected": 228.0,
+   "key": "nba|2026-12-06|Portland Trail Blazers|Memphis Grizzlies",
+   "match": "Portland Trail Blazers vs Memphis Grizzlies",
+   "start": "2026-12-06T03:00Z",
+   "pick": "Más de 224.5 puntos",
+   "league": "🏀 NBA",
+   "sport": "🏀",
+   "info": [
+    "📊 <b>Escenarios</b>: total esperado <b>228.0</b> puntos · línea 224.5",
+    "Más 50% · Menos 50%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Portland Trail Blazers ✅✅✅✅❌ | Memphis Grizzlies ✅✅✅❌❌",
+    "• H2H: 38 desde 2016: 20-16",
+    "• Bajas: Portland Trail Blazers: 4 fuera, 2 duda (Chris Youngblood, Damian Lillard, Vit Krejci); Memphis Grizzlies: 5 fuera, 0 duda (Scotty Pippen Jr., Cameron Boozer, Jerami Grant)",
+    "",
+    "🧩 Combinada: Gana Memphis Grizzlies + Menos de 224.5 puntos → prob. 18%, cuota justa 5.62",
+    "🎯 No simulada (NBA): cuota DraftKings aprox. 5.22 (producto de piernas) · prob. 18% · ventaja -7%"
+   ],
+   "context": "Portland Trail Blazers vs Memphis Grizzlies (🏀 NBA). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 228.0 frente a línea 224.5. Forma Portland Trail Blazers ✅✅✅✅❌, Memphis Grizzlies ✅✅✅❌❌. H2H 38 desde 2016: 20-16. Bajas: Portland Trail Blazers: 4 fuera, 2 duda (Chris Youngblood, Damian Lillard, Vit Krejci); Memphis Grizzlies: 5 fuera, 0 duda (Scotty Pippen Jr., Cameron Boozer, Jerami Grant).",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "Portland Trail Blazers: 4 fuera, 2 duda (Chris Youngblood, Damian Lillard, Vit Krejci); Memphis Grizzlies: 5 fuera, 0 duda (Scotty Pippen Jr., Cameron Boozer, Jerami Grant)",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "sph",
+   "odds": 1.87,
+   "book": "DraftKings",
+   "p": 0.511,
+   "implied": 0.511,
+   "edge": -0.045,
+   "line": -4.5,
+   "key": "nba|2026-12-06|Portland Trail Blazers|Memphis Grizzlies",
+   "match": "Portland Trail Blazers vs Memphis Grizzlies",
+   "start": "2026-12-06T03:00Z",
+   "pick": "Portland Trail Blazers -4.5",
+   "league": "🏀 NBA",
+   "sport": "🏀",
+   "info": [
+    "📊 <b>Escenarios</b>: Portland Trail Blazers cubre -4.5 con prob. 51% (casas 51%)",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Portland Trail Blazers ✅✅✅✅❌ | Memphis Grizzlies ✅✅✅❌❌",
+    "• H2H: 38 desde 2016: 20-16",
+    "• Bajas: Portland Trail Blazers: 4 fuera, 2 duda (Chris Youngblood, Damian Lillard, Vit Krejci); Memphis Grizzlies: 5 fuera, 0 duda (Scotty Pippen Jr., Cameron Boozer, Jerami Grant)",
+    "",
+    "🧩 Combinada: Gana Memphis Grizzlies + Menos de 224.5 puntos → prob. 18%, cuota justa 5.62",
+    "🎯 No simulada (NBA): cuota DraftKings aprox. 5.22 (producto de piernas) · prob. 18% · ventaja -7%"
+   ],
+   "context": "Portland Trail Blazers vs Memphis Grizzlies (🏀 NBA). Hándicap Portland Trail Blazers -4.5: margen esperado desde el Elo (gana Portland Trail Blazers 67%). Forma Portland Trail Blazers ✅✅✅✅❌, Memphis Grizzlies ✅✅✅❌❌. H2H 38 desde 2016: 20-16. Bajas: Portland Trail Blazers: 4 fuera, 2 duda (Chris Youngblood, Damian Lillard, Vit Krejci); Memphis Grizzlies: 5 fuera, 0 duda (Scotty Pippen Jr., Cameron Boozer, Jerami Grant).",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "Portland Trail Blazers: 4 fuera, 2 duda (Chris Youngblood, Damian Lillard, Vit Krejci); Memphis Grizzlies: 5 fuera, 0 duda (Scotty Pippen Jr., Cameron Boozer, Jerami Grant)",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 1.488,
+   "book": "DraftKings",
+   "p": 0.646,
+   "implied": 0.646,
+   "edge": -0.039,
+   "key": "nba|2026-12-06|Portland Trail Blazers|Memphis Grizzlies",
+   "match": "Portland Trail Blazers vs Memphis Grizzlies",
+   "pick": "Portland Trail Blazers",
+   "start": "2026-12-06T03:00Z",
+   "league": "🏀 NBA",
+   "sport": "🏀",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 13.913 partidos y bajas)",
+    "Gana Portland Trail Blazers 67% · Gana Memphis Grizzlies 33%",
+    "Casas: Portland Trail Blazers 65% · Memphis Grizzlies 35%",
+    "Hándicap POR -4.5 · Total puntos 224.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Portland Trail Blazers ✅✅✅✅❌ | Memphis Grizzlies ✅✅✅❌❌",
+    "• H2H: 38 desde 2016: 20-16",
+    "• Bajas: Portland Trail Blazers: 4 fuera, 2 duda (Chris Youngblood, Damian Lillard, Vit Krejci); Memphis Grizzlies: 5 fuera, 0 duda (Scotty Pippen Jr., Cameron Boozer, Jerami Grant)",
+    "• Favorito de las casas: Portland Trail Blazers @ 1.49",
+    "",
+    "🏀 <b>Props esperados</b> (pts · reb · ast · triples; rango 80 %; mejor que la media de sus 10 últimos: log-loss puntos 0.6869→0.661; solo referencia)",
+    "Toumani Camara (Blazers, 33 min): 12.6 (5-22) pts · 4.9 (2-8) reb · 1.9 (0-4) ast · 2.4 (0-5) 3p",
+    "Deni Avdija (Blazers, 31 min): 22.5 (9-38) pts · 6.4 (3-11) reb · 5.5 (2-9) ast · 1.9 (0-4) 3p",
+    "Jrue Holiday (Blazers, 31 min): 15.4 (6-26) pts · 4.6 (2-8) reb · 5.0 (2-8) ast · 2.5 (0-5) 3p",
+    "Donovan Clingan (Blazers, 30 min): 12.6 (5-22) pts · 12.1 (6-19) reb · 2.6 (1-5) ast · 1.2 (0-3) 3p",
+    "Cedric Coward (Grizzlies, 29 min): 15.8 (6-27) pts · 7.3 (3-12) reb · 3.3 (1-6) ast · 2.0 (0-4) 3p",
+    "Ty Jerome (Grizzlies, 28 min): 20.4 (8-35) pts · 3.3 (1-6) reb · 5.0 (2-8) ast · 2.6 (0-5) 3p",
+    "Cam Spencer (Grizzlies, 26 min): 12.8 (5-22) pts · 3.2 (1-6) reb · 5.9 (2-10) ast · 2.0 (0-4) 3p",
+    "Jaylen Wells (Grizzlies, 26 min): 11.8 (4-21) pts · 3.2 (1-6) reb · 1.4 (0-3) ast · 2.0 (0-4) 3p",
+    "",
+    "🧩 Combinada: Gana Memphis Grizzlies + Menos de 224.5 puntos → prob. 18%, cuota justa 5.62",
+    "🎯 No simulada (NBA): cuota DraftKings aprox. 5.22 (producto de piernas) · prob. 18% · ventaja -7%"
+   ],
+   "context": "Portland Trail Blazers vs Memphis Grizzlies (🏀 NBA, baloncesto). Modelo Elo con 10 años de historial ajustado por bajas: Portland Trail Blazers 67%, Memphis Grizzlies 33%. Cuotas DraftKings 1.488/2.71, hándicap POR -4.5, total 224.5. Forma Portland Trail Blazers ✅✅✅✅❌, Memphis Grizzlies ✅✅✅❌❌. H2H 38 desde 2016: 20-16. Bajas Portland Trail Blazers: Robert Williams III duda; Yang Hansen duda; Chris Youngblood lesionado; Damian Lillard lesionado; Vit Krejci lesionado; Shaedon Sharpe lesionado. Bajas Memphis Grizzlies: Scotty Pippen Jr. lesionado; Cameron Boozer lesionado; Jerami Grant lesionado; GG Jackson lesionado; Richie Saunders lesionado.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "Portland Trail Blazers: 4 fuera, 2 duda (Chris Youngblood, Damian Lillard, Vit Krejci); Memphis Grizzlies: 5 fuera, 0 duda (Scotty Pippen Jr., Cameron Boozer, Jerami Grant)",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "over",
+   "line": 56.5,
+   "odds": 1.87,
+   "book": "DraftKings",
+   "p": 0.511,
+   "implied": 0.511,
+   "edge": -0.045,
+   "expected": 59.1,
+   "key": "cfb|2026-12-05|Miami Hurricanes|Wake Forest Demon Deacons",
+   "match": "Miami Hurricanes vs Wake Forest Demon Deacons",
+   "start": "2026-12-05T17:00Z",
+   "pick": "Más de 56.5 puntos",
+   "league": "🏈 NCAA Football",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b>: total esperado <b>59.1</b> puntos · línea 56.5",
+    "Más 51% · Menos 49%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Miami Hurricanes ✅❌✅✅✅ | Wake Forest Demon Deacons ✅✅✅✅✅",
+    "• H2H: 2 desde 2024: 2-0",
+    "• Bajas: Miami Hurricanes: sin bajas; Wake Forest Demon Deacons: sin bajas"
+   ],
+   "context": "Miami Hurricanes vs Wake Forest Demon Deacons (🏈 NCAA Football). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 59.1 frente a línea 56.5. Forma Miami Hurricanes ✅❌✅✅✅, Wake Forest Demon Deacons ✅✅✅✅✅. H2H 2 desde 2024: 2-0. Bajas: Miami Hurricanes: sin bajas; Wake Forest Demon Deacons: sin bajas.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "Miami Hurricanes: sin bajas; Wake Forest Demon Deacons: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "sph",
+   "odds": 1.909,
+   "book": "DraftKings",
+   "p": 0.5,
+   "implied": 0.5,
+   "edge": -0.045,
+   "line": -3.0,
+   "key": "cfb|2026-12-05|Miami Hurricanes|Wake Forest Demon Deacons",
+   "match": "Miami Hurricanes vs Wake Forest Demon Deacons",
+   "start": "2026-12-05T17:00Z",
+   "pick": "Miami Hurricanes -3",
+   "league": "🏈 NCAA Football",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b>: Miami Hurricanes cubre -3 con prob. 50% (casas 50%)",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Miami Hurricanes ✅❌✅✅✅ | Wake Forest Demon Deacons ✅✅✅✅✅",
+    "• H2H: 2 desde 2024: 2-0",
+    "• Bajas: Miami Hurricanes: sin bajas; Wake Forest Demon Deacons: sin bajas"
+   ],
+   "context": "Miami Hurricanes vs Wake Forest Demon Deacons (🏈 NCAA Football). Hándicap Miami Hurricanes -3: margen esperado desde el Elo (gana Miami Hurricanes 76%). Forma Miami Hurricanes ✅❌✅✅✅, Wake Forest Demon Deacons ✅✅✅✅✅. H2H 2 desde 2024: 2-0. Bajas: Miami Hurricanes: sin bajas; Wake Forest Demon Deacons: sin bajas.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "Miami Hurricanes: sin bajas; Wake Forest Demon Deacons: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 1.617,
+   "book": "DraftKings",
+   "p": 0.593,
+   "implied": 0.593,
+   "edge": -0.04,
+   "key": "cfb|2026-12-05|Miami Hurricanes|Wake Forest Demon Deacons",
+   "match": "Miami Hurricanes vs Wake Forest Demon Deacons",
+   "pick": "Miami Hurricanes",
+   "start": "2026-12-05T17:00Z",
+   "league": "🏈 NCAA Football",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 9.724 partidos y bajas)",
+    "Gana Miami Hurricanes 76% · Gana Wake Forest Demon Deacons 24%",
+    "Casas: Miami Hurricanes 59% · Wake Forest Demon Deacons 41%",
+    "Hándicap MIA -3 · Total puntos 56.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Miami Hurricanes ✅❌✅✅✅ | Wake Forest Demon Deacons ✅✅✅✅✅",
+    "• H2H: 2 desde 2024: 2-0",
+    "• Bajas: Miami Hurricanes: sin bajas; Wake Forest Demon Deacons: sin bajas",
+    "• Favorito de las casas: Miami Hurricanes @ 1.62"
+   ],
+   "context": "Miami Hurricanes vs Wake Forest Demon Deacons (🏈 NCAA Football, fútbol americano). Modelo Elo con 10 años de historial ajustado por bajas: Miami Hurricanes 76%, Wake Forest Demon Deacons 24%. Cuotas DraftKings 1.617/2.36, hándicap MIA -3, total 56.5. Forma Miami Hurricanes ✅❌✅✅✅, Wake Forest Demon Deacons ✅✅✅✅✅. H2H 2 desde 2024: 2-0. Bajas Miami Hurricanes: ninguna. Bajas Wake Forest Demon Deacons: ninguna.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "Miami Hurricanes: sin bajas; Wake Forest Demon Deacons: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "over",
+   "line": 49.5,
+   "odds": 1.952,
+   "book": "DraftKings",
+   "p": 0.489,
+   "implied": 0.489,
+   "edge": -0.045,
+   "expected": 47.3,
+   "key": "cfb|2026-12-05|Buffalo Bulls|Toledo Rockets",
+   "match": "Buffalo Bulls vs Toledo Rockets",
+   "start": "2026-12-05T17:00Z",
+   "pick": "Más de 49.5 puntos",
+   "league": "🏈 NCAA Football",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b>: total esperado <b>47.3</b> puntos · línea 49.5",
+    "Más 49% · Menos 51%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Buffalo Bulls ✅✅✅✅✅ | Toledo Rockets ✅✅✅✅✅",
+    "• H2H: 6 desde 2018: 5-1",
+    "• Bajas: Buffalo Bulls: sin bajas; Toledo Rockets: sin bajas"
+   ],
+   "context": "Buffalo Bulls vs Toledo Rockets (🏈 NCAA Football). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 47.3 frente a línea 49.5. Forma Buffalo Bulls ✅✅✅✅✅, Toledo Rockets ✅✅✅✅✅. H2H 6 desde 2018: 5-1. Bajas: Buffalo Bulls: sin bajas; Toledo Rockets: sin bajas.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "Buffalo Bulls: sin bajas; Toledo Rockets: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "sph",
+   "odds": 1.847,
+   "book": "DraftKings",
+   "p": 0.517,
+   "implied": 0.517,
+   "edge": -0.044,
+   "line": 7.5,
+   "key": "cfb|2026-12-05|Buffalo Bulls|Toledo Rockets",
+   "match": "Buffalo Bulls vs Toledo Rockets",
+   "start": "2026-12-05T17:00Z",
+   "pick": "Buffalo Bulls +7.5",
+   "league": "🏈 NCAA Football",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b>: Buffalo Bulls cubre +7.5 con prob. 52% (casas 52%)",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Buffalo Bulls ✅✅✅✅✅ | Toledo Rockets ✅✅✅✅✅",
+    "• H2H: 6 desde 2018: 5-1",
+    "• Bajas: Buffalo Bulls: sin bajas; Toledo Rockets: sin bajas"
+   ],
+   "context": "Buffalo Bulls vs Toledo Rockets (🏈 NCAA Football). Hándicap Buffalo Bulls +7.5: margen esperado desde el Elo (gana Buffalo Bulls 45%). Forma Buffalo Bulls ✅✅✅✅✅, Toledo Rockets ✅✅✅✅✅. H2H 6 desde 2018: 5-1. Bajas: Buffalo Bulls: sin bajas; Toledo Rockets: sin bajas.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "Buffalo Bulls: sin bajas; Toledo Rockets: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 3.35,
+   "book": "DraftKings",
+   "p": 0.286,
+   "implied": 0.286,
+   "edge": -0.04,
+   "key": "cfb|2026-12-05|Buffalo Bulls|Toledo Rockets",
+   "match": "Buffalo Bulls vs Toledo Rockets",
+   "pick": "Buffalo Bulls",
+   "start": "2026-12-05T17:00Z",
+   "league": "🏈 NCAA Football",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 9.724 partidos y bajas)",
+    "Gana Buffalo Bulls 45% · Gana Toledo Rockets 55%",
+    "Casas: Buffalo Bulls 29% · Toledo Rockets 71%",
+    "Hándicap TOL -7.5 · Total puntos 49.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Buffalo Bulls ✅✅✅✅✅ | Toledo Rockets ✅✅✅✅✅",
+    "• H2H: 6 desde 2018: 5-1",
+    "• Bajas: Buffalo Bulls: sin bajas; Toledo Rockets: sin bajas",
+    "• Favorito de las casas: Toledo Rockets @ 1.34"
+   ],
+   "context": "Buffalo Bulls vs Toledo Rockets (🏈 NCAA Football, fútbol americano). Modelo Elo con 10 años de historial ajustado por bajas: Buffalo Bulls 45%, Toledo Rockets 55%. Cuotas DraftKings 3.35/1.345, hándicap TOL -7.5, total 49.5. Forma Buffalo Bulls ✅✅✅✅✅, Toledo Rockets ✅✅✅✅✅. H2H 6 desde 2018: 5-1. Bajas Buffalo Bulls: ninguna. Bajas Toledo Rockets: ninguna.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "Buffalo Bulls: sin bajas; Toledo Rockets: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "over",
+   "line": 44.5,
+   "odds": 1.952,
+   "book": "DraftKings",
+   "p": 0.489,
+   "implied": 0.489,
+   "edge": -0.045,
+   "expected": 48.4,
+   "key": "cfb|2026-12-05|Georgia Bulldogs|Texas Longhorns",
+   "match": "Georgia Bulldogs vs Texas Longhorns",
+   "start": "2026-12-05T21:00Z",
+   "pick": "Más de 44.5 puntos",
+   "league": "🏈 NCAA Football",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b>: total esperado <b>48.4</b> puntos · línea 44.5",
+    "Más 49% · Menos 51%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Georgia Bulldogs ✅✅✅✅✅ | Texas Longhorns ✅✅✅✅✅",
+    "• H2H: 4 desde 2019: 3-1",
+    "• Bajas: Georgia Bulldogs: sin bajas; Texas Longhorns: sin bajas"
+   ],
+   "context": "Georgia Bulldogs vs Texas Longhorns (🏈 NCAA Football). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 48.4 frente a línea 44.5. Forma Georgia Bulldogs ✅✅✅✅✅, Texas Longhorns ✅✅✅✅✅. H2H 4 desde 2019: 3-1. Bajas: Georgia Bulldogs: sin bajas; Texas Longhorns: sin bajas.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "Georgia Bulldogs: sin bajas; Texas Longhorns: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "sph",
+   "odds": 1.909,
+   "book": "DraftKings",
+   "p": 0.5,
+   "implied": 0.5,
+   "edge": -0.045,
+   "line": -8.5,
+   "key": "cfb|2026-12-05|Georgia Bulldogs|Texas Longhorns",
+   "match": "Georgia Bulldogs vs Texas Longhorns",
+   "start": "2026-12-05T21:00Z",
+   "pick": "Georgia Bulldogs -8.5",
+   "league": "🏈 NCAA Football",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b>: Georgia Bulldogs cubre -8.5 con prob. 50% (casas 50%)",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Georgia Bulldogs ✅✅✅✅✅ | Texas Longhorns ✅✅✅✅✅",
+    "• H2H: 4 desde 2019: 3-1",
+    "• Bajas: Georgia Bulldogs: sin bajas; Texas Longhorns: sin bajas"
+   ],
+   "context": "Georgia Bulldogs vs Texas Longhorns (🏈 NCAA Football). Hándicap Georgia Bulldogs -8.5: margen esperado desde el Elo (gana Georgia Bulldogs 73%). Forma Georgia Bulldogs ✅✅✅✅✅, Texas Longhorns ✅✅✅✅✅. H2H 4 desde 2019: 3-1. Bajas: Georgia Bulldogs: sin bajas; Texas Longhorns: sin bajas.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "Georgia Bulldogs: sin bajas; Texas Longhorns: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 1.29,
+   "book": "DraftKings",
+   "p": 0.744,
+   "implied": 0.744,
+   "edge": -0.04,
+   "key": "cfb|2026-12-05|Georgia Bulldogs|Texas Longhorns",
+   "match": "Georgia Bulldogs vs Texas Longhorns",
+   "pick": "Georgia Bulldogs",
+   "start": "2026-12-05T21:00Z",
+   "league": "🏈 NCAA Football",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 9.724 partidos y bajas)",
+    "Gana Georgia Bulldogs 73% · Gana Texas Longhorns 27%",
+    "Casas: Georgia Bulldogs 74% · Texas Longhorns 26%",
+    "Hándicap UGA -8.5 · Total puntos 44.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Georgia Bulldogs ✅✅✅✅✅ | Texas Longhorns ✅✅✅✅✅",
+    "• H2H: 4 desde 2019: 3-1",
+    "• Bajas: Georgia Bulldogs: sin bajas; Texas Longhorns: sin bajas",
+    "• Favorito de las casas: Georgia Bulldogs @ 1.29"
+   ],
+   "context": "Georgia Bulldogs vs Texas Longhorns (🏈 NCAA Football, fútbol americano). Modelo Elo con 10 años de historial ajustado por bajas: Georgia Bulldogs 73%, Texas Longhorns 27%. Cuotas DraftKings 1.29/3.75, hándicap UGA -8.5, total 44.5. Forma Georgia Bulldogs ✅✅✅✅✅, Texas Longhorns ✅✅✅✅✅. H2H 4 desde 2019: 3-1. Bajas Georgia Bulldogs: ninguna. Bajas Texas Longhorns: ninguna.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "Georgia Bulldogs: sin bajas; Texas Longhorns: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "over",
+   "line": 38.5,
+   "odds": 1.952,
+   "book": "DraftKings",
+   "p": 0.489,
+   "implied": 0.489,
+   "edge": -0.045,
+   "expected": 47.7,
+   "key": "cfb|2026-12-06|Indiana Hoosiers|UCLA Bruins",
+   "match": "Indiana Hoosiers vs UCLA Bruins",
+   "start": "2026-12-06T01:00Z",
+   "pick": "Más de 38.5 puntos",
+   "league": "🏈 NCAA Football",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b>: total esperado <b>47.7</b> puntos · línea 38.5",
+    "Más 49% · Menos 51%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Indiana Hoosiers ✅✅✅❌✅ | UCLA Bruins ✅✅✅❌❌",
+    "• H2H: 2 desde 2024: 2-0",
+    "• Bajas: Indiana Hoosiers: sin bajas; UCLA Bruins: sin bajas"
+   ],
+   "context": "Indiana Hoosiers vs UCLA Bruins (🏈 NCAA Football). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 47.7 frente a línea 38.5. Forma Indiana Hoosiers ✅✅✅❌✅, UCLA Bruins ✅✅✅❌❌. H2H 2 desde 2024: 2-0. Bajas: Indiana Hoosiers: sin bajas; UCLA Bruins: sin bajas.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "Indiana Hoosiers: sin bajas; UCLA Bruins: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "sph",
+   "odds": 1.87,
+   "book": "DraftKings",
+   "p": 0.511,
+   "implied": 0.511,
+   "edge": -0.045,
+   "line": -14.0,
+   "key": "cfb|2026-12-06|Indiana Hoosiers|UCLA Bruins",
+   "match": "Indiana Hoosiers vs UCLA Bruins",
+   "start": "2026-12-06T01:00Z",
+   "pick": "Indiana Hoosiers -14",
+   "league": "🏈 NCAA Football",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b>: Indiana Hoosiers cubre -14 con prob. 51% (casas 51%)",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Indiana Hoosiers ✅✅✅❌✅ | UCLA Bruins ✅✅✅❌❌",
+    "• H2H: 2 desde 2024: 2-0",
+    "• Bajas: Indiana Hoosiers: sin bajas; UCLA Bruins: sin bajas"
+   ],
+   "context": "Indiana Hoosiers vs UCLA Bruins (🏈 NCAA Football). Hándicap Indiana Hoosiers -14: margen esperado desde el Elo (gana Indiana Hoosiers 92%). Forma Indiana Hoosiers ✅✅✅❌✅, UCLA Bruins ✅✅✅❌❌. H2H 2 desde 2024: 2-0. Bajas: Indiana Hoosiers: sin bajas; UCLA Bruins: sin bajas.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "Indiana Hoosiers: sin bajas; UCLA Bruins: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 1.154,
+   "book": "DraftKings",
+   "p": 0.832,
+   "implied": 0.832,
+   "edge": -0.04,
+   "key": "cfb|2026-12-06|Indiana Hoosiers|UCLA Bruins",
+   "match": "Indiana Hoosiers vs UCLA Bruins",
+   "pick": "Indiana Hoosiers",
+   "start": "2026-12-06T01:00Z",
+   "league": "🏈 NCAA Football",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 9.724 partidos y bajas)",
+    "Gana Indiana Hoosiers 92% · Gana UCLA Bruins 8%",
+    "Casas: Indiana Hoosiers 83% · UCLA Bruins 17%",
+    "Hándicap IU -14 · Total puntos 38.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Indiana Hoosiers ✅✅✅❌✅ | UCLA Bruins ✅✅✅❌❌",
+    "• H2H: 2 desde 2024: 2-0",
+    "• Bajas: Indiana Hoosiers: sin bajas; UCLA Bruins: sin bajas",
+    "• Favorito de las casas: Indiana Hoosiers @ 1.15"
+   ],
+   "context": "Indiana Hoosiers vs UCLA Bruins (🏈 NCAA Football, fútbol americano). Modelo Elo con 10 años de historial ajustado por bajas: Indiana Hoosiers 92%, UCLA Bruins 8%. Cuotas DraftKings 1.154/5.7, hándicap IU -14, total 38.5. Forma Indiana Hoosiers ✅✅✅❌✅, UCLA Bruins ✅✅✅❌❌. H2H 2 desde 2024: 2-0. Bajas Indiana Hoosiers: ninguna. Bajas UCLA Bruins: ninguna.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "Indiana Hoosiers: sin bajas; UCLA Bruins: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "over",
+   "line": 54.5,
+   "odds": 1.87,
+   "book": "DraftKings",
+   "p": 0.511,
+   "implied": 0.511,
+   "edge": -0.045,
+   "expected": 77.5,
+   "key": "cfb|2026-12-06|UTSA Roadrunners|North Texas Mean Green",
+   "match": "UTSA Roadrunners vs North Texas Mean Green",
+   "start": "2026-12-06T01:00Z",
+   "pick": "Más de 54.5 puntos",
+   "league": "🏈 NCAA Football",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b>: total esperado <b>77.5</b> puntos · línea 54.5",
+    "Más 51% · Menos 49%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: UTSA Roadrunners ✅❌✅✅✅ | North Texas Mean Green ✅✅❌❌✅",
+    "• H2H: 10 desde 2018: 6-4",
+    "• Bajas: UTSA Roadrunners: sin bajas; North Texas Mean Green: sin bajas"
+   ],
+   "context": "UTSA Roadrunners vs North Texas Mean Green (🏈 NCAA Football). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 77.5 frente a línea 54.5. Forma UTSA Roadrunners ✅❌✅✅✅, North Texas Mean Green ✅✅❌❌✅. H2H 10 desde 2018: 6-4. Bajas: UTSA Roadrunners: sin bajas; North Texas Mean Green: sin bajas.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "UTSA Roadrunners: sin bajas; North Texas Mean Green: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "sph",
+   "odds": 1.87,
+   "book": "DraftKings",
+   "p": 0.511,
+   "implied": 0.511,
+   "edge": -0.045,
+   "line": -6.5,
+   "key": "cfb|2026-12-06|UTSA Roadrunners|North Texas Mean Green",
+   "match": "UTSA Roadrunners vs North Texas Mean Green",
+   "start": "2026-12-06T01:00Z",
+   "pick": "UTSA Roadrunners -6.5",
+   "league": "🏈 NCAA Football",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b>: UTSA Roadrunners cubre -6.5 con prob. 51% (casas 51%)",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: UTSA Roadrunners ✅❌✅✅✅ | North Texas Mean Green ✅✅❌❌✅",
+    "• H2H: 10 desde 2018: 6-4",
+    "• Bajas: UTSA Roadrunners: sin bajas; North Texas Mean Green: sin bajas"
+   ],
+   "context": "UTSA Roadrunners vs North Texas Mean Green (🏈 NCAA Football). Hándicap UTSA Roadrunners -6.5: margen esperado desde el Elo (gana UTSA Roadrunners 68%). Forma UTSA Roadrunners ✅❌✅✅✅, North Texas Mean Green ✅✅❌❌✅. H2H 10 desde 2018: 6-4. Bajas: UTSA Roadrunners: sin bajas; North Texas Mean Green: sin bajas.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "UTSA Roadrunners: sin bajas; North Texas Mean Green: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 1.377,
+   "book": "DraftKings",
+   "p": 0.696,
+   "implied": 0.696,
+   "edge": -0.042,
+   "key": "cfb|2026-12-06|UTSA Roadrunners|North Texas Mean Green",
+   "match": "UTSA Roadrunners vs North Texas Mean Green",
+   "pick": "UTSA Roadrunners",
+   "start": "2026-12-06T01:00Z",
+   "league": "🏈 NCAA Football",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 9.724 partidos y bajas)",
+    "Gana UTSA Roadrunners 68% · Gana North Texas Mean Green 32%",
+    "Casas: UTSA Roadrunners 70% · North Texas Mean Green 30%",
+    "Hándicap UTSA -6.5 · Total puntos 54.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: UTSA Roadrunners ✅❌✅✅✅ | North Texas Mean Green ✅✅❌❌✅",
+    "• H2H: 10 desde 2018: 6-4",
+    "• Bajas: UTSA Roadrunners: sin bajas; North Texas Mean Green: sin bajas",
+    "• Favorito de las casas: UTSA Roadrunners @ 1.38"
+   ],
+   "context": "UTSA Roadrunners vs North Texas Mean Green (🏈 NCAA Football, fútbol americano). Modelo Elo con 10 años de historial ajustado por bajas: UTSA Roadrunners 68%, North Texas Mean Green 32%. Cuotas DraftKings 1.377/3.15, hándicap UTSA -6.5, total 54.5. Forma UTSA Roadrunners ✅❌✅✅✅, North Texas Mean Green ✅✅❌❌✅. H2H 10 desde 2018: 6-4. Bajas UTSA Roadrunners: ninguna. Bajas North Texas Mean Green: ninguna.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "UTSA Roadrunners: sin bajas; North Texas Mean Green: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "key": "vp|2026-12-03|Bahia|Atletico Mineiro",
+   "market": "H",
+   "pick": "Bahia",
+   "odds": 2.16,
+   "book": "Smarkets",
+   "p": 0.4778,
+   "implied": 0.4778,
+   "edge": 0.0301,
+   "match": "Bahia vs Atletico Mineiro",
+   "start": "2026-12-03T00:30:00+00:00",
+   "league": "💎 Valor vs Pinnacle · Brazil - Serie A",
+   "sport": "⚽💎",
+   "info": [
+    "💎 <b>Valor contra Pinnacle</b>: Smarkets paga 2.16 y el precio justo de Pinnacle es 2.09 (ventaja +3.0%)",
+    "Backtest 2015-2026 (cuota ≤ 2.5, > 3 %): ROI +11 % ± 3 %, CLV +5 %."
+   ],
+   "context": "Bahia vs Atletico Mineiro (Brazil - Serie A). Estrategia de valor: Smarkets 2.16 frente a Pinnacle justo 2.09.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "key": "vp|2026-12-03|Oriente Petrolero|Club Bolivar",
+   "market": "A",
+   "pick": "Club Bolivar",
+   "odds": 1.74,
+   "book": "Smarkets",
+   "p": 0.5974,
+   "implied": 0.5974,
+   "edge": 0.0365,
+   "match": "Oriente Petrolero vs Club Bolivar",
+   "start": "2026-12-03T00:30:00+00:00",
+   "league": "💎 Valor vs Pinnacle · Bolivia - Primera Division",
+   "sport": "⚽💎",
+   "info": [
+    "💎 <b>Valor contra Pinnacle</b>: Smarkets paga 1.74 y el precio justo de Pinnacle es 1.67 (ventaja +3.7%)",
+    "Backtest 2015-2026 (cuota ≤ 2.5, > 3 %): ROI +11 % ± 3 %, CLV +5 %."
+   ],
+   "context": "Oriente Petrolero vs Club Bolivar (Bolivia - Primera Division). Estrategia de valor: Smarkets 1.74 frente a Pinnacle justo 1.67.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "t2",
+   "team_id": 25400,
+   "pick": "Sökerorg",
+   "odds": 1.15,
+   "book": "Thunderpick",
+   "p": 0.775,
+   "implied": 0.798,
+   "edge": -0.109,
+   "key": "cs2|135302",
+   "match": "XEPT vs Sökerorg",
+   "start": "2026-12-04T12:00:00+00:00",
+   "league": "🎮 CS2 · Svenska Elitserien Fall 2026",
+   "sport": "🎮",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo por mapa, 77.508 partidos)",
+    "Mapa: XEPT 32% · Serie BO3: XEPT 25% - 75% Sökerorg",
+    "Casas: XEPT 20% · Sökerorg 80%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Elo: XEPT 1414 (13 series) | Sökerorg 1610 (33 series)",
+    "• Forma: XEPT ❌❌❌❌❌ | Sökerorg ❌✅❌✅❌",
+    "• H2H: sin precedentes",
+    "• Torneo: Svenska Elitserien Fall 2026 (nivel C)",
+    "• Cambios de plantilla: ninguno",
+    "",
+    "🧩 <b>Marcador exacto «gana + más de 2.5 mapas»</b> (son opciones alternativas: como mucho UNA; solo información, sin stake)",
+    "• XEPT gana 2-1: 12% → cuota justa 8.57",
+    "• Sökerorg gana 2-1: 24% → cuota justa 4.11"
+   ],
+   "context": "CS2 XEPT vs Sökerorg, BO3, torneo Svenska Elitserien Fall 2026 nivel c. Elo por mapa 1414 vs 1610 (prob. mapa 32%, serie 25%). Forma ❌❌❌❌❌ / ❌✅❌✅❌ (✅ victoria ❌ derrota). H2H sin precedentes. Cambios de plantilla: ninguno. Cuotas Thunderpick 4.53/1.15.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "t2",
+   "team_id": 25941,
+   "pick": "Crown City",
+   "odds": 3.7,
+   "book": "Thunderpick",
+   "p": 0.369,
+   "implied": 0.246,
+   "edge": 0.364,
+   "key": "cs2|135303",
+   "match": "Kappa Bar vs Crown City",
+   "start": "2026-12-04T12:00:00+00:00",
+   "league": "🎮 CS2 · Svenska Elitserien Fall 2026",
+   "sport": "🎮",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo por mapa, 77.508 partidos)",
+    "Mapa: Kappa Bar 51% · Serie BO3: Kappa Bar 51% - 49% Crown City",
+    "Casas: Kappa Bar 75% · Crown City 25%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Elo: Kappa Bar 1457 (80 series) | Crown City 1450 (0 series)",
+    "• Forma: Kappa Bar ✅❌❌✅❌ | Crown City —",
+    "• H2H: sin precedentes",
+    "• Torneo: Svenska Elitserien Fall 2026 (nivel C)",
+    "• Cambios de plantilla: ninguno",
+    "",
+    "🧩 <b>Marcador exacto «gana + más de 2.5 mapas»</b> (son opciones alternativas: como mucho UNA; solo información, sin stake)",
+    "• Kappa Bar gana 2-1: 22% → cuota justa 4.48",
+    "• Crown City gana 2-1: 22% → cuota justa 4.60"
+   ],
+   "context": "CS2 Kappa Bar vs Crown City, BO3, torneo Svenska Elitserien Fall 2026 nivel c. Elo por mapa 1457 vs 1450 (prob. mapa 51%, serie 51%). Forma ✅❌❌✅❌ / — (✅ victoria ❌ derrota). H2H sin precedentes. Cambios de plantilla: ninguno. Cuotas Thunderpick 1.21/3.7.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "tizzy",
+   "odds": 1.09,
+   "book": "cuota justa (sin casa)",
+   "implied": 0.921,
+   "edge": 0.0,
+   "p": 0.921,
+   "key": "fc|2410990",
+   "match": "tizzy vs ssstasonn",
+   "start": "2026-12-03T02:03:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 89.737 partidos)",
+    "Goles esperados: tizzy 5.67 · ssstasonn 1.83",
+    "Ganador: tizzy 92% · empate 5% · ssstasonn 3%",
+    "Total: más de 7.5 goles 48% · menos 52%",
+    "Hándicap tizzy: −1.5 80% · −2.5 68%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: tizzy ➖✅✅✅❌ | ssstasonn ➖❌✅❌❌",
+    "• Partidos: tizzy 692 | ssstasonn 1504",
+    "• Liga: Champions League B",
+    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
+   ],
+   "context": "EA FC Esoccer Battle tizzy vs ssstasonn (Champions League B): goles esperados 5.67-1.83, 1X2 92%/5%/3%. Sin cuotas de casa.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "Kavviro",
+   "odds": 1.15,
+   "book": "cuota justa (sin casa)",
+   "implied": 0.87,
+   "edge": 0.0,
+   "p": 0.87,
+   "key": "fc|2410987",
+   "match": "Kavviro vs ssstasonn",
+   "start": "2026-12-03T01:39:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 89.737 partidos)",
+    "Goles esperados: Kavviro 4.01 · ssstasonn 1.32",
+    "Ganador: Kavviro 87% · empate 9% · ssstasonn 4%",
+    "Total: más de 5.5 goles 44% · menos 56%",
+    "Hándicap Kavviro: −1.5 69% · −2.5 52%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Kavviro ➖❌✅✅✅ | ssstasonn ➖❌✅❌❌",
+    "• Partidos: Kavviro 1256 | ssstasonn 1504",
+    "• Liga: Champions League B",
+    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
+   ],
+   "context": "EA FC Esoccer Battle Kavviro vs ssstasonn (Champions League B): goles esperados 4.01-1.32, 1X2 87%/9%/4%. Sin cuotas de casa.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "tizzy",
+   "odds": 1.18,
+   "book": "cuota justa (sin casa)",
+   "implied": 0.847,
+   "edge": 0.0,
+   "p": 0.847,
+   "key": "fc|2410985",
+   "match": "tizzy vs kkikus",
+   "start": "2026-12-03T01:27:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 89.737 partidos)",
+    "Goles esperados: tizzy 4.87 · kkikus 1.99",
+    "Ganador: tizzy 85% · empate 9% · kkikus 7%",
+    "Total: más de 6.5 goles 53% · menos 47%",
+    "Hándicap tizzy: −1.5 70% · −2.5 55%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: tizzy ➖✅✅✅❌ | kkikus ❌❌✅❌❌",
+    "• Partidos: tizzy 692 | kkikus 1402",
+    "• Liga: Champions League B",
+    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
+   ],
+   "context": "EA FC Esoccer Battle tizzy vs kkikus (Champions League B): goles esperados 4.87-1.99, 1X2 85%/9%/7%. Sin cuotas de casa.",
+   "captured": "2026-12-03T00:21",
+   "version": "864bc3c",
    "bajas": "",
    "considered": true,
    "placed": false
@@ -20265,554 +21449,6 @@
     "🎯 No simulada (NFL): cuota DraftKings aprox. 4.04 (producto de piernas) · prob. 24% · ventaja -5%"
    ]
   },
-  "SP1|2026-12-02|Sociedad|Real Madrid": {
-   "match": "Sociedad vs Real Madrid",
-   "start": "2026-12-02T18:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4569,
-     "legs": [
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 12.5,
-       "p": 0.8285,
-       "text": "Menos de 12.5 faltas de Real Madrid",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7688,
-       "text": "Menos de 5.5 tiros a puerta de Sociedad",
-       "odds": 1.28
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6863,
-       "text": "Menos de 5.5 córners de Sociedad",
-       "odds": 1.3
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.318,
-     "legs": [
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 12.5,
-       "p": 0.8285,
-       "text": "Menos de 12.5 faltas de Real Madrid",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7688,
-       "text": "Menos de 5.5 tiros a puerta de Sociedad",
-       "odds": 1.28
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6863,
-       "text": "Menos de 5.5 córners de Sociedad",
-       "odds": 1.3
-      },
-      {
-       "var": "cards_a",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.635,
-       "text": "Menos de 2.5 tarjetas de Real Madrid",
-       "odds": 1.44
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.5572,
-     "legs": [
-      {
-       "stat": "sot",
-       "var": "sot_h",
-       "sign": -1,
-       "p": 0.768826473107123,
-       "line": 5.5,
-       "text": "Menos de 5.5 tiros a puerta de Sociedad",
-       "odds": 1.28
-      },
-      {
-       "stat": "corners",
-       "var": "corners_h",
-       "sign": -1,
-       "p": 0.6863027321733275,
-       "line": 5.5,
-       "text": "Menos de 5.5 córners de Sociedad",
-       "odds": 1.3
-      }
-     ],
-     "odds": 1.66,
-     "edge": -0.073,
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "fouls",
-     "var": "fouls_a",
-     "sign": -1,
-     "p": 0.8284676075304918,
-     "line": 12.5,
-     "text": "Menos de 12.5 faltas de Real Madrid"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": -1,
-     "p": 0.768826473107123,
-     "line": 5.5,
-     "text": "Menos de 5.5 tiros a puerta de Sociedad"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_h",
-     "sign": -1,
-     "p": 0.6863027321733275,
-     "line": 5.5,
-     "text": "Menos de 5.5 córners de Sociedad"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_a",
-     "sign": -1,
-     "p": 0.6350020612538723,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Real Madrid"
-    }
-   ]
-  },
-  "E0|2026-12-02|Chelsea|Crystal Palace": {
-   "match": "Chelsea vs Crystal Palace",
-   "start": "2026-12-02T19:30:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4733,
-     "legs": [
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.8302,
-       "text": "Menos de 11.5 faltas de Chelsea",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7987,
-       "text": "Menos de 2.5 tarjetas de Chelsea",
-       "odds": 1.42
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6971,
-       "text": "Menos de 4.5 tiros a puerta de Crystal Palace",
-       "odds": 1.3
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.3451,
-     "legs": [
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.8302,
-       "text": "Menos de 11.5 faltas de Chelsea",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7987,
-       "text": "Menos de 2.5 tarjetas de Chelsea",
-       "odds": 1.42
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6971,
-       "text": "Menos de 4.5 tiros a puerta de Crystal Palace",
-       "odds": 1.3
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6881,
-       "text": "Menos de 4.5 córners de Crystal Palace",
-       "odds": 1.35
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.5509,
-     "legs": [
-      {
-       "stat": "cards",
-       "var": "cards_h",
-       "sign": -1,
-       "p": 0.7987414700227256,
-       "line": 2.5,
-       "text": "Menos de 2.5 tarjetas de Chelsea",
-       "odds": 1.42
-      },
-      {
-       "stat": "corners",
-       "var": "corners_a",
-       "sign": -1,
-       "p": 0.6880578412607063,
-       "line": 4.5,
-       "text": "Menos de 4.5 córners de Crystal Palace",
-       "odds": 1.35
-      }
-     ],
-     "odds": 1.92,
-     "edge": 0.056,
-     "sim": true
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.8301611157483647,
-     "line": 11.5,
-     "text": "Menos de 11.5 faltas de Chelsea"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7987414700227256,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Chelsea"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.6970579330310768,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Crystal Palace"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.6880578412607063,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Crystal Palace"
-    }
-   ],
-   "anunciada": true
-  },
-  "E0|2026-12-02|Hull|Nott'm Forest": {
-   "match": "Hull vs Nott'm Forest",
-   "start": "2026-12-02T19:30:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.3371,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.744,
-       "text": "Menos de 5.5 tiros a puerta de Hull",
-       "odds": 1.13
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6873,
-       "text": "Menos de 2.5 tarjetas de Hull",
-       "odds": 1.57
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 12.5,
-       "p": 0.6606,
-       "text": "Menos de 12.5 faltas de Nott'm Forest",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.2244,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.744,
-       "text": "Menos de 5.5 tiros a puerta de Hull",
-       "odds": 1.13
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6873,
-       "text": "Menos de 2.5 tarjetas de Hull",
-       "odds": 1.57
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 12.5,
-       "p": 0.6606,
-       "text": "Menos de 12.5 faltas de Nott'm Forest",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6224,
-       "text": "Menos de 5.5 córners de Hull",
-       "odds": 1.38
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.4269,
-     "legs": [
-      {
-       "stat": "cards",
-       "var": "cards_h",
-       "sign": -1,
-       "p": 0.6873364704944429,
-       "line": 2.5,
-       "text": "Menos de 2.5 tarjetas de Hull",
-       "odds": 1.57
-      },
-      {
-       "stat": "corners",
-       "var": "corners_h",
-       "sign": -1,
-       "p": 0.6223871709287858,
-       "line": 5.5,
-       "text": "Menos de 5.5 córners de Hull",
-       "odds": 1.38
-      }
-     ],
-     "odds": 2.17,
-     "edge": -0.075,
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": -1,
-     "p": 0.7440202627627075,
-     "line": 5.5,
-     "text": "Menos de 5.5 tiros a puerta de Hull"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.6873364704944429,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Hull"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_a",
-     "sign": -1,
-     "p": 0.6606417394223602,
-     "line": 12.5,
-     "text": "Menos de 12.5 faltas de Nott'm Forest"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_h",
-     "sign": -1,
-     "p": 0.6223871709287858,
-     "line": 5.5,
-     "text": "Menos de 5.5 córners de Hull"
-    }
-   ]
-  },
-  "E0|2026-12-02|Liverpool|Sunderland": {
-   "match": "Liverpool vs Sunderland",
-   "start": "2026-12-02T19:30:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.5155,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.8364,
-       "text": "Menos de 4.5 tiros a puerta de Sunderland",
-       "odds": 1.16
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7933,
-       "text": "Menos de 2.5 tarjetas de Liverpool",
-       "odds": 1.24
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7499,
-       "text": "Menos de 4.5 córners de Sunderland",
-       "odds": 1.27
-      }
-     ],
-     "odds": 1.83,
-     "edge": -0.057,
-     "sim": false
-    },
-    {
-     "kind": "larga",
-     "p": 0.3607,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.8364,
-       "text": "Menos de 4.5 tiros a puerta de Sunderland",
-       "odds": 1.16
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7933,
-       "text": "Menos de 2.5 tarjetas de Liverpool",
-       "odds": 1.24
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7499,
-       "text": "Menos de 4.5 córners de Sunderland",
-       "odds": 1.27
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 12.5,
-       "p": 0.698,
-       "text": "Menos de 12.5 faltas de Sunderland",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.6656,
-     "legs": [
-      {
-       "stat": "sot",
-       "var": "sot_a",
-       "sign": -1,
-       "p": 0.8363556993284437,
-       "line": 4.5,
-       "text": "Menos de 4.5 tiros a puerta de Sunderland",
-       "odds": 1.16
-      },
-      {
-       "stat": "cards",
-       "var": "cards_h",
-       "sign": -1,
-       "p": 0.7933331367969606,
-       "line": 2.5,
-       "text": "Menos de 2.5 tarjetas de Liverpool",
-       "odds": 1.24
-      }
-     ],
-     "odds": 1.44,
-     "edge": -0.043,
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.8363556993284437,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Sunderland"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7933331367969606,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Liverpool"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.7498505769918935,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Sunderland"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_a",
-     "sign": -1,
-     "p": 0.6980286786493106,
-     "line": 12.5,
-     "text": "Menos de 12.5 faltas de Sunderland"
-    }
-   ]
-  },
   "E0|2026-12-02|Man City|Leeds": {
    "match": "Man City vs Leeds",
    "start": "2026-12-02T19:30:00+00:00",
@@ -20938,283 +21574,6 @@
     }
    ]
   },
-  "SC0|2026-12-02|Dundee|Celtic": {
-   "match": "Dundee vs Celtic",
-   "start": "2026-12-02T19:45:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.6336,
-     "legs": [
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 6.5,
-       "p": 0.8728,
-       "text": "Menos de 6.5 córners de Dundee",
-       "odds": null
-      },
-      {
-       "var": "sot_a",
-       "sign": 1,
-       "line": 4.5,
-       "p": 0.861,
-       "text": "Más de 4.5 tiros a puerta de Celtic",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 12.5,
-       "p": 0.839,
-       "text": "Menos de 12.5 faltas de Dundee",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.3652,
-     "legs": [
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 6.5,
-       "p": 0.8728,
-       "text": "Menos de 6.5 córners de Dundee",
-       "odds": null
-      },
-      {
-       "var": "sot_a",
-       "sign": 1,
-       "line": 4.5,
-       "p": 0.861,
-       "text": "Más de 4.5 tiros a puerta de Celtic",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 12.5,
-       "p": 0.839,
-       "text": "Menos de 12.5 faltas de Dundee",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.744,
-       "text": "Menos de 2.5 tarjetas de Dundee",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.7189,
-       "text": "Más de 2.5 goles",
-       "odds": 1.41
-      }
-     ]
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "corners",
-     "var": "corners_h",
-     "sign": -1,
-     "p": 0.872839186852692,
-     "line": 6.5,
-     "text": "Menos de 6.5 córners de Dundee"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": 1,
-     "p": 0.8610451510466777,
-     "line": 4.5,
-     "text": "Más de 4.5 tiros a puerta de Celtic"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.8389637672018697,
-     "line": 12.5,
-     "text": "Menos de 12.5 faltas de Dundee"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7439672033499198,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Dundee"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": 1,
-     "p": 0.7188608015196816,
-     "line": 2.5,
-     "text": "Más de 2.5 goles"
-    }
-   ]
-  },
-  "SC0|2026-12-02|Falkirk|Motherwell": {
-   "match": "Falkirk vs Motherwell",
-   "start": "2026-12-02T19:45:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.3453,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7649,
-       "text": "Menos de 2.5 tarjetas de Falkirk",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 6.5,
-       "p": 0.6729,
-       "text": "Menos de 6.5 córners de Falkirk",
-       "odds": 1.4
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6305,
-       "text": "Menos de 5.5 tiros a puerta de Falkirk",
-       "odds": 1.38
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.0938,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7649,
-       "text": "Menos de 2.5 tarjetas de Falkirk",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 6.5,
-       "p": 0.6729,
-       "text": "Menos de 6.5 córners de Falkirk",
-       "odds": 1.4
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6305,
-       "text": "Menos de 5.5 tiros a puerta de Falkirk",
-       "odds": 1.38
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.5891,
-       "text": "Más de 2.5 goles",
-       "odds": 1.61
-      },
-      {
-       "var": "fouls_t",
-       "sign": 1,
-       "line": 24.5,
-       "p": 0.5547,
-       "text": "Más de 24.5 faltas",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.3979,
-     "legs": [
-      {
-       "stat": "corners",
-       "var": "corners_h",
-       "sign": -1,
-       "p": 0.6729486437030948,
-       "line": 6.5,
-       "text": "Menos de 6.5 córners de Falkirk",
-       "odds": 1.4
-      },
-      {
-       "stat": "goals",
-       "var": "goals_t",
-       "sign": 1,
-       "p": 0.5890508017494094,
-       "line": 2.5,
-       "text": "Más de 2.5 goles",
-       "odds": 1.61
-      }
-     ],
-     "odds": 2.25,
-     "edge": -0.103,
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7648926577061127,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Falkirk"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_h",
-     "sign": -1,
-     "p": 0.6729486437030948,
-     "line": 6.5,
-     "text": "Menos de 6.5 córners de Falkirk"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": -1,
-     "p": 0.6305026193119809,
-     "line": 5.5,
-     "text": "Menos de 5.5 tiros a puerta de Falkirk"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": 1,
-     "p": 0.5890508017494094,
-     "line": 2.5,
-     "text": "Más de 2.5 goles"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_t",
-     "sign": 1,
-     "p": 0.5547075533921965,
-     "line": 24.5,
-     "text": "Más de 24.5 faltas"
-    }
-   ]
-  },
   "SC0|2026-12-02|Hearts|Aberdeen": {
    "match": "Hearts vs Aberdeen",
    "start": "2026-12-02T19:45:00+00:00",
@@ -21324,862 +21683,6 @@
     }
    ]
   },
-  "SC0|2026-12-02|Kilmarnock|Hibernian": {
-   "match": "Kilmarnock vs Hibernian",
-   "start": "2026-12-02T19:45:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.3638,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.723,
-       "text": "Menos de 5.5 tiros a puerta de Kilmarnock",
-       "odds": 1.28
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6986,
-       "text": "Menos de 2.5 tarjetas de Kilmarnock",
-       "odds": 1.46
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 6.5,
-       "p": 0.6901,
-       "text": "Menos de 6.5 córners de Kilmarnock",
-       "odds": 1.3
-      }
-     ],
-     "odds": 2.43,
-     "edge": -0.116,
-     "sim": false
-    },
-    {
-     "kind": "larga",
-     "p": 0.234,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.723,
-       "text": "Menos de 5.5 tiros a puerta de Kilmarnock",
-       "odds": 1.28
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6986,
-       "text": "Menos de 2.5 tarjetas de Kilmarnock",
-       "odds": 1.46
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 6.5,
-       "p": 0.6901,
-       "text": "Menos de 6.5 córners de Kilmarnock",
-       "odds": 1.3
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 12.5,
-       "p": 0.634,
-       "text": "Menos de 12.5 faltas de Hibernian",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.4947,
-     "legs": [
-      {
-       "stat": "sot",
-       "var": "sot_h",
-       "sign": -1,
-       "p": 0.7230029933235913,
-       "line": 5.5,
-       "text": "Menos de 5.5 tiros a puerta de Kilmarnock",
-       "odds": 1.28
-      },
-      {
-       "stat": "cards",
-       "var": "cards_h",
-       "sign": -1,
-       "p": 0.698585577726105,
-       "line": 2.5,
-       "text": "Menos de 2.5 tarjetas de Kilmarnock",
-       "odds": 1.46
-      }
-     ],
-     "odds": 1.87,
-     "edge": -0.075,
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": -1,
-     "p": 0.7230029933235913,
-     "line": 5.5,
-     "text": "Menos de 5.5 tiros a puerta de Kilmarnock"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.698585577726105,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Kilmarnock"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_h",
-     "sign": -1,
-     "p": 0.6900891345880938,
-     "line": 6.5,
-     "text": "Menos de 6.5 córners de Kilmarnock"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_a",
-     "sign": -1,
-     "p": 0.6339680257355995,
-     "line": 12.5,
-     "text": "Menos de 12.5 faltas de Hibernian"
-    }
-   ]
-  },
-  "SC0|2026-12-02|Rangers|Dundee United": {
-   "match": "Rangers vs Dundee United",
-   "start": "2026-12-02T19:45:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.6002,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.8607,
-       "text": "Menos de 2.5 tarjetas de Rangers",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.8442,
-       "text": "Menos de 5.5 córners de Dundee United",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": 1,
-       "line": 5.5,
-       "p": 0.8058,
-       "text": "Más de 5.5 tiros a puerta de Rangers",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.3071,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.8607,
-       "text": "Menos de 2.5 tarjetas de Rangers",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.8442,
-       "text": "Menos de 5.5 córners de Dundee United",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": 1,
-       "line": 5.5,
-       "p": 0.8058,
-       "text": "Más de 5.5 tiros a puerta de Rangers",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 12.5,
-       "p": 0.7423,
-       "text": "Menos de 12.5 faltas de Rangers",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.6212,
-       "text": "Más de 2.5 goles",
-       "odds": 1.25
-      }
-     ]
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.8607140967148721,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Rangers"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.8442014252693363,
-     "line": 5.5,
-     "text": "Menos de 5.5 córners de Dundee United"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": 1,
-     "p": 0.8057509031691882,
-     "line": 5.5,
-     "text": "Más de 5.5 tiros a puerta de Rangers"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.7422501305111128,
-     "line": 12.5,
-     "text": "Menos de 12.5 faltas de Rangers"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": 1,
-     "p": 0.6211674520636103,
-     "line": 2.5,
-     "text": "Más de 2.5 goles"
-    }
-   ]
-  },
-  "SC0|2026-12-02|St Johnstone|St Mirren": {
-   "match": "St Johnstone vs St Mirren",
-   "start": "2026-12-02T19:45:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.3916,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.8007,
-       "text": "Menos de 2.5 tarjetas de St Johnstone",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 12.5,
-       "p": 0.6889,
-       "text": "Menos de 12.5 faltas de St Johnstone",
-       "odds": null
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6871,
-       "text": "Menos de 4.5 tiros a puerta de St Mirren",
-       "odds": 1.45
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1731,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.8007,
-       "text": "Menos de 2.5 tarjetas de St Johnstone",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 12.5,
-       "p": 0.6889,
-       "text": "Menos de 12.5 faltas de St Johnstone",
-       "odds": null
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6871,
-       "text": "Menos de 4.5 tiros a puerta de St Mirren",
-       "odds": 1.45
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.673,
-       "text": "Menos de 5.5 córners de St Mirren",
-       "odds": 1.38
-      },
-      {
-       "var": "goals_t",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.5559,
-       "text": "Menos de 2.5 goles",
-       "odds": 2.19
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.4324,
-     "legs": [
-      {
-       "stat": "sot",
-       "var": "sot_a",
-       "sign": -1,
-       "p": 0.6871215866348024,
-       "line": 4.5,
-       "text": "Menos de 4.5 tiros a puerta de St Mirren",
-       "odds": 1.45
-      },
-      {
-       "stat": "goals",
-       "var": "goals_t",
-       "sign": -1,
-       "p": 0.5559474473935884,
-       "line": 2.5,
-       "text": "Menos de 2.5 goles",
-       "odds": 2.19
-      }
-     ],
-     "odds": 3.18,
-     "edge": 0.373,
-     "sim": true
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.800711650215918,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de St Johnstone"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.6889224240262112,
-     "line": 12.5,
-     "text": "Menos de 12.5 faltas de St Johnstone"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.6871215866348024,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de St Mirren"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.6730175822065856,
-     "line": 5.5,
-     "text": "Menos de 5.5 córners de St Mirren"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": -1,
-     "p": 0.5559474473935884,
-     "line": 2.5,
-     "text": "Menos de 2.5 goles"
-    }
-   ],
-   "anunciada": true
-  },
-  "E0|2026-12-02|Aston Villa|Everton": {
-   "match": "Aston Villa vs Everton",
-   "start": "2026-12-02T20:15:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.3528,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7671,
-       "text": "Menos de 2.5 tarjetas de Aston Villa",
-       "odds": 1.25
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6784,
-       "text": "Menos de 4.5 tiros a puerta de Everton",
-       "odds": 1.4
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.625,
-       "text": "Menos de 4.5 córners de Everton",
-       "odds": 1.58
-      }
-     ],
-     "odds": 2.77,
-     "edge": -0.023,
-     "sim": false
-    },
-    {
-     "kind": "larga",
-     "p": 0.1244,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7671,
-       "text": "Menos de 2.5 tarjetas de Aston Villa",
-       "odds": 1.25
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6784,
-       "text": "Menos de 4.5 tiros a puerta de Everton",
-       "odds": 1.4
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.625,
-       "text": "Menos de 4.5 córners de Everton",
-       "odds": 1.58
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.5569,
-       "text": "Menos de 11.5 faltas de Aston Villa",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.55,
-       "text": "Menos de 2.5 goles",
-       "odds": 2.1
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.2788,
-     "legs": [
-      {
-       "stat": "sot",
-       "var": "sot_a",
-       "sign": -1,
-       "p": 0.6783593771332999,
-       "line": 4.5,
-       "text": "Menos de 4.5 tiros a puerta de Everton",
-       "odds": 1.4
-      },
-      {
-       "stat": "corners",
-       "var": "corners_a",
-       "sign": -1,
-       "p": 0.6249810826389998,
-       "line": 4.5,
-       "text": "Menos de 4.5 córners de Everton",
-       "odds": 1.58
-      },
-      {
-       "stat": "goals",
-       "var": "goals_t",
-       "sign": -1,
-       "p": 0.5500141881811877,
-       "line": 2.5,
-       "text": "Menos de 2.5 goles",
-       "odds": 2.1
-      }
-     ],
-     "odds": 4.65,
-     "edge": 0.295,
-     "sim": true
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7671028705760231,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Aston Villa"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.6783593771332999,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Everton"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.6249810826389998,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Everton"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.5569206529593068,
-     "line": 11.5,
-     "text": "Menos de 11.5 faltas de Aston Villa"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": -1,
-     "p": 0.5500141881811877,
-     "line": 2.5,
-     "text": "Menos de 2.5 goles"
-    }
-   ],
-   "anunciada": true
-  },
-  "E0|2026-12-02|Bournemouth|Brighton": {
-   "match": "Bournemouth vs Brighton",
-   "start": "2026-12-02T20:15:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.3151,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.731,
-       "text": "Menos de 2.5 tarjetas de Bournemouth",
-       "odds": 1.67
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.6412,
-       "text": "Menos de 11.5 faltas de Bournemouth",
-       "odds": null
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.64,
-       "text": "Menos de 4.5 tiros a puerta de Brighton",
-       "odds": 1.5
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1858,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.731,
-       "text": "Menos de 2.5 tarjetas de Bournemouth",
-       "odds": 1.67
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.6412,
-       "text": "Menos de 11.5 faltas de Bournemouth",
-       "odds": null
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.64,
-       "text": "Menos de 4.5 tiros a puerta de Brighton",
-       "odds": 1.5
-      },
-      {
-       "var": "corners_t",
-       "sign": -1,
-       "line": 10.5,
-       "p": 0.5965,
-       "text": "Menos de 10.5 córners",
-       "odds": 1.63
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.4364,
-     "legs": [
-      {
-       "stat": "cards",
-       "var": "cards_h",
-       "sign": -1,
-       "p": 0.7309635818630831,
-       "line": 2.5,
-       "text": "Menos de 2.5 tarjetas de Bournemouth",
-       "odds": 1.67
-      },
-      {
-       "stat": "corners",
-       "var": "corners_t",
-       "sign": -1,
-       "p": 0.5965267620307604,
-       "line": 10.5,
-       "text": "Menos de 10.5 córners",
-       "odds": 1.63
-      }
-     ],
-     "odds": 2.72,
-     "edge": 0.188,
-     "sim": true
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7309635818630831,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Bournemouth"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.641160137689528,
-     "line": 11.5,
-     "text": "Menos de 11.5 faltas de Bournemouth"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.6400042466992566,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Brighton"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_t",
-     "sign": -1,
-     "p": 0.5965267620307604,
-     "line": 10.5,
-     "text": "Menos de 10.5 córners"
-    }
-   ],
-   "anunciada": true
-  },
-  "E0|2026-12-02|Brentford|Arsenal": {
-   "match": "Brentford vs Arsenal",
-   "start": "2026-12-02T20:15:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.5367,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.8764,
-       "text": "Menos de 5.5 tiros a puerta de Brentford",
-       "odds": 1.21
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 12.5,
-       "p": 0.8065,
-       "text": "Menos de 12.5 faltas de Arsenal",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7435,
-       "text": "Menos de 5.5 córners de Brentford",
-       "odds": 1.36
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.4003,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.8764,
-       "text": "Menos de 5.5 tiros a puerta de Brentford",
-       "odds": 1.21
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 12.5,
-       "p": 0.8065,
-       "text": "Menos de 12.5 faltas de Arsenal",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7435,
-       "text": "Menos de 5.5 córners de Brentford",
-       "odds": 1.36
-      },
-      {
-       "var": "cards_a",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6882,
-       "text": "Menos de 2.5 tarjetas de Arsenal",
-       "odds": 1.28
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.6706,
-     "legs": [
-      {
-       "stat": "sot",
-       "var": "sot_h",
-       "sign": -1,
-       "p": 0.8763730225412532,
-       "line": 5.5,
-       "text": "Menos de 5.5 tiros a puerta de Brentford",
-       "odds": 1.21
-      },
-      {
-       "stat": "corners",
-       "var": "corners_h",
-       "sign": -1,
-       "p": 0.7434577571621057,
-       "line": 5.5,
-       "text": "Menos de 5.5 córners de Brentford",
-       "odds": 1.36
-      }
-     ],
-     "odds": 1.65,
-     "edge": 0.104,
-     "sim": true
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": -1,
-     "p": 0.8763730225412532,
-     "line": 5.5,
-     "text": "Menos de 5.5 tiros a puerta de Brentford"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_a",
-     "sign": -1,
-     "p": 0.8064880854674562,
-     "line": 12.5,
-     "text": "Menos de 12.5 faltas de Arsenal"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_h",
-     "sign": -1,
-     "p": 0.7434577571621057,
-     "line": 5.5,
-     "text": "Menos de 5.5 córners de Brentford"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_a",
-     "sign": -1,
-     "p": 0.6882241456799626,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Arsenal"
-    }
-   ],
-   "anunciada": true
-  },
   "E0|2026-12-02|Newcastle|Man United": {
    "match": "Newcastle vs Man United",
    "start": "2026-12-02T20:15:00+00:00",
@@ -22288,168 +21791,6 @@
      "text": "Más de 2.5 goles"
     }
    ]
-  },
-  "SP1|2026-12-02|Barcelona|Ath Madrid": {
-   "match": "Barcelona vs Ath Madrid",
-   "start": "2026-12-02T20:30:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.5117,
-     "legs": [
-      {
-       "var": "fouls_t",
-       "sign": -1,
-       "line": 25.5,
-       "p": 0.8577,
-       "text": "Menos de 25.5 faltas",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.765,
-       "text": "Menos de 2.5 tarjetas de Barcelona",
-       "odds": 1.37
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7584,
-       "text": "Menos de 4.5 tiros a puerta de Ath Madrid",
-       "odds": 1.34
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.212,
-     "legs": [
-      {
-       "var": "fouls_t",
-       "sign": -1,
-       "line": 25.5,
-       "p": 0.8577,
-       "text": "Menos de 25.5 faltas",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.765,
-       "text": "Menos de 2.5 tarjetas de Barcelona",
-       "odds": 1.37
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7584,
-       "text": "Menos de 4.5 tiros a puerta de Ath Madrid",
-       "odds": 1.34
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7189,
-       "text": "Menos de 4.5 córners de Ath Madrid",
-       "odds": 1.4
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.5966,
-       "text": "Más de 2.5 goles",
-       "odds": 1.26
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.4392,
-     "legs": [
-      {
-       "stat": "cards",
-       "var": "cards_h",
-       "sign": -1,
-       "p": 0.7650437566061916,
-       "line": 2.5,
-       "text": "Menos de 2.5 tarjetas de Barcelona",
-       "odds": 1.37
-      },
-      {
-       "stat": "sot",
-       "var": "sot_a",
-       "sign": -1,
-       "p": 0.758443425499711,
-       "line": 4.5,
-       "text": "Menos de 4.5 tiros a puerta de Ath Madrid",
-       "odds": 1.34
-      },
-      {
-       "stat": "corners",
-       "var": "corners_a",
-       "sign": -1,
-       "p": 0.7188734106731326,
-       "line": 4.5,
-       "text": "Menos de 4.5 córners de Ath Madrid",
-       "odds": 1.4
-      }
-     ],
-     "odds": 2.57,
-     "edge": 0.129,
-     "sim": true
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "fouls",
-     "var": "fouls_t",
-     "sign": -1,
-     "p": 0.857733664410296,
-     "line": 25.5,
-     "text": "Menos de 25.5 faltas"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7650437566061916,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Barcelona"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.758443425499711,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Ath Madrid"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.7188734106731326,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Ath Madrid"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": 1,
-     "p": 0.5966084055159829,
-     "line": 2.5,
-     "text": "Más de 2.5 goles"
-    }
-   ],
-   "anunciada": true
   },
   "E0|2026-12-03|Tottenham|Fulham": {
    "match": "Tottenham vs Fulham",
@@ -22659,59 +22000,84 @@
     "🧩 Combinada: Gana Dallas Mavericks + Más de 222.5 puntos → prob. 14%, cuota justa 7.25",
     "🎯 No simulada (NBA): cuota DraftKings aprox. 6.76 (producto de piernas) · prob. 14% · ventaja -7%"
    ]
+  },
+  "nba|2026-12-06|Detroit Pistons|Boston Celtics": {
+   "match": "Detroit Pistons vs Boston Celtics",
+   "start": "2026-12-06T00:30Z",
+   "combos": [
+    {
+     "kind": "nba",
+     "p": 0.2271,
+     "odds": 4.09,
+     "edge": -0.072,
+     "legs": [
+      {
+       "var": "win_home",
+       "sign": 1,
+       "line": 0.0,
+       "p": 0.449,
+       "odds": 2.14,
+       "text": "Gana Detroit Pistons"
+      },
+      {
+       "var": "total_t",
+       "sign": 1,
+       "line": 208.5,
+       "p": 0.5,
+       "odds": 1.909,
+       "text": "Más de 208.5 puntos"
+      }
+     ],
+     "sim": false
+    }
+   ],
+   "priced": true,
+   "lines": [
+    "🧩 Combinada: Gana Detroit Pistons + Más de 208.5 puntos → prob. 23%, cuota justa 4.40",
+    "🎯 No simulada (NBA): cuota DraftKings aprox. 4.09 (producto de piernas) · prob. 23% · ventaja -7%"
+   ]
+  },
+  "nba|2026-12-06|Portland Trail Blazers|Memphis Grizzlies": {
+   "match": "Portland Trail Blazers vs Memphis Grizzlies",
+   "start": "2026-12-06T03:00Z",
+   "combos": [
+    {
+     "kind": "nba",
+     "p": 0.178,
+     "odds": 5.22,
+     "edge": -0.071,
+     "legs": [
+      {
+       "var": "win_away",
+       "sign": 1,
+       "line": 0.0,
+       "p": 0.354,
+       "odds": 2.71,
+       "text": "Gana Memphis Grizzlies"
+      },
+      {
+       "var": "total_t",
+       "sign": -1,
+       "line": 224.5,
+       "p": 0.496,
+       "odds": 1.926,
+       "text": "Menos de 224.5 puntos"
+      }
+     ],
+     "sim": false
+    }
+   ],
+   "priced": true,
+   "lines": [
+    "🧩 Combinada: Gana Memphis Grizzlies + Menos de 224.5 puntos → prob. 18%, cuota justa 5.62",
+    "🎯 No simulada (NBA): cuota DraftKings aprox. 5.22 (producto de piernas) · prob. 18% · ventaja -7%"
+   ]
   }
  },
  "combo_sent": "2026-12-02T20:20:56.550541+00:00",
  "fc_sim_sent": "2026-12-02T21:21:04.103881+00:00",
  "fc_sim_n": 4507,
  "kambi_ok": [
-  "T1|2026-11-29|Corum|Kocaelispor",
-  "N1|2026-11-29|Den Haag|Utrecht",
-  "I1|2026-11-29|Udinese|Fiorentina",
-  "E0|2026-11-29|Everton|Liverpool",
-  "E1|2026-11-29|Swansea|Cardiff",
-  "B1|2026-11-29|St Truiden|Genk",
-  "D2|2026-11-29|Braunschweig|Wolfsburg",
-  "D2|2026-11-29|Greuther Furth|Bielefeld",
-  "D2|2026-11-29|Magdeburg|Cottbus",
-  "SP1|2026-11-29|Valencia|Osasuna",
-  "SP2|2026-11-29|Granada|Ceuta",
-  "N1|2026-11-29|Feyenoord|Ajax",
-  "N1|2026-11-29|For Sittard|Heerenveen",
-  "F1|2026-11-29|Auxerre|Marseille",
-  "I1|2026-11-29|Sassuolo|Napoli",
-  "I2|2026-11-29|Modena|Padova",
-  "I2|2026-11-29|Sudtirol|Mantova",
-  "E0|2026-11-29|Brighton|Newcastle",
-  "E0|2026-11-29|Crystal Palace|Hull",
-  "E0|2026-11-29|Fulham|Bournemouth",
-  "E0|2026-11-29|Sunderland|Tottenham",
-  "D1|2026-11-29|Freiburg|RB Leipzig",
-  "B1|2026-11-29|Antwerp|Anderlecht",
-  "G1|2026-11-29|Atromitos|Panathinaikos",
-  "SC0|2026-11-29|Hearts|Celtic",
-  "SP1|2026-11-29|La Coruna|Barcelona",
-  "SP2|2026-11-29|Mallorca|Castellon",
-  "G1|2026-11-29|OFI Crete|Levadeiakos",
-  "N1|2026-11-29|Zwolle|AZ Alkmaar",
-  "T1|2026-11-29|Fenerbahce|Erzurumspor",
-  "F1|2026-11-29|Toulouse|Rennes",
-  "I2|2026-11-29|Sampdoria|Cremonese",
-  "D1|2026-11-29|Hoffenheim|Augsburg",
-  "G1|2026-11-29|Aris|Olympiakos",
-  "I1|2026-11-29|Roma|Monza",
-  "B1|2026-11-29|Standard|Club Brugge",
-  "SP1|2026-11-29|Celta|Villarreal",
-  "SP2|2026-11-29|Cadiz|Cordoba",
-  "P1|2026-11-29|Gil Vicente|Estoril",
-  "D1|2026-11-29|Dortmund|Leverkusen",
-  "I2|2026-11-29|Arezzo|Pisa",
-  "G1|2026-11-29|AEK|PAOK",
-  "N1|2026-11-29|Nijmegen|Twente",
-  "F1|2026-11-29|Lyon|Monaco",
-  "I1|2026-11-29|Como|Juventus",
-  "SP1|2026-11-29|Sociedad|Sevilla",
-  "P1|2026-11-29|Porto|Sp Lisbon",
   "T1|2026-11-30|Goztep|Trabzonspor",
   "I1|2026-11-30|Lecce|Atalanta",
   "T1|2026-11-30|Besiktas|Galatasaray",
@@ -22738,7 +22104,7 @@
   "E0|2026-12-03|Tottenham|Fulham"
  ],
  "paper_sent": "2026-12-02T21:51:17.139340+00:00",
- "sgp_res_n": 1317,
+ "sgp_res_n": 1354,
  "nba_props_ok": [
   "nba|2026-11-05|Detroit Pistons|Philadelphia 76ers",
   "nba|2026-11-05|Washington Wizards|Atlanta Hawks",
@@ -22958,5 +22324,5 @@
   "nba|2026-12-04|Miami Heat|Washington Wizards"
  ],
  "radar_date": "2026-12-02",
- "sgp_res_sent": "2026-12-02T00:14:13.330746+00:00"
+ "sgp_res_sent": "2026-12-03T00:21:58.221435+00:00"
 }
