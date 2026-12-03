@@ -1,6 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 03/12/2026 16:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 03/12/2026 17:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Turma do Pagode vs Low Cortisol BR — 03/12 · 23:00
 
