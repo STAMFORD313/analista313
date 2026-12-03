@@ -1,63 +1,44 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 03/12/2026 12:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 03/12/2026 12:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Edwardson vs DaVa — 03/12 · 12:30
+## Bomb1to vs mko1919 — 03/12 · 13:03
 
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana DaVa** @ **1.68** (Unibet) · prob 69% vs casas 52% · ventaja +15%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Bomb1to** @ **2.06** (Unibet) · prob 56% vs casas 42% · ventaja +16%
 
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 90.288 partidos)  
+Goles esperados: Bomb1to 3.64 · mko1919 2.78  
+Ganador: Bomb1to 56% · empate 17% · mko1919 26%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap Bomb1to: −1.5 40% · −2.5 25%  
+🔎 **Claves**  
+• Forma: Bomb1to ❌➖✅❌✅ | mko1919 ✅❌➖✅❌  
+• Partidos: Bomb1to 1661 | mko1919 1591  
+• Liga: World Cup B  
+• Unibet: 1 2.06 · X 3.15 · 2 2.85 (sin margen 42%/28%/30%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.06 (+16%) · Paf España 2.06 (+16%)  
+
+## Jekunam vs DaVa — 03/12 · 13:06
+
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana DaVa** @ **1.97** (Unibet) · prob 60% vs casas 44% · ventaja +19%
+
+- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 90.229 partidos)  
-Goles esperados: Edwardson 1.70 · DaVa 2.83  
-Ganador: Edwardson 14% · empate 18% · DaVa 69%  
-Total: más de 4.5 goles 47% · menos 53%  
-Hándicap DaVa: −1.5 42% · −2.5 25%  
+📊 **Escenarios** (Poisson por jugador, 90.288 partidos)  
+Goles esperados: Jekunam 2.05 · DaVa 2.94  
+Ganador: Jekunam 21% · empate 19% · DaVa 60%  
+Total: más de 4.5 goles 56% · menos 44%  
+Hándicap DaVa: −1.5 38% · −2.5 23%  
 🔎 **Claves**  
-• Forma: Edwardson ✅✅✅❌➖ | DaVa ✅✅✅✅✅  
-• Partidos: Edwardson 1590 | DaVa 1654  
+• Forma: Jekunam ❌✅❌❌✅ | DaVa ✅✅✅✅✅  
+• Partidos: Jekunam 1486 | DaVa 1658  
 • Liga: Bundesliga  
-• Unibet: 1 3.70 · X 3.60 · 2 1.68 (sin margen 24%/24%/52%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.68 (+15%) · Paf España 1.68 (+15%)  
-
-## Smetana vs berg — 03/12 · 12:32
-
-👀 candidata · 🎮⚽ FC 27 · CSL · **Gana berg** @ **3.55** (Unibet) · prob 37% vs casas 24% · ventaja +33%
-
-- ❌ Valor: ventaja +33% (mín. 17% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 90.260 partidos)  
-Goles esperados: Smetana 3.93 · berg 3.17  
-Ganador: Smetana 45% · empate 17% · berg 37%  
-Total: más de 7.5 goles 42% · menos 58%  
-Hándicap Smetana: −1.5 38% · −2.5 25%  
-🔎 **Claves**  
-• Forma: Smetana ✅✅✅❌❌ | berg ❌➖❌❌❌  
-• Partidos: Smetana 1636 | berg 1339  
-• Liga: CSL  
-• Unibet: 1 1.43 · X 5.80 · 2 3.55 (sin margen 61%/15%/24%) · ventaja +33%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.55 (+33%) · Paf España 3.55 (+33%)  
-
-## KraftVK vs Uncle — 03/12 · 12:51
-
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Uncle** @ **2.90** (Unibet) · prob 41% vs casas 30% · ventaja +18%
-
-- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 90.260 partidos)  
-Goles esperados: KraftVK 2.85 · Uncle 2.78  
-Ganador: KraftVK 39% · empate 20% · Uncle 41%  
-Total: más de 5.5 goles 49% · menos 51%  
-Hándicap KraftVK: −1.5 27% · −2.5 15%  
-🔎 **Claves**  
-• Forma: KraftVK ❌✅✅✅➖ | Uncle ✅➖❌❌✅  
-• Partidos: KraftVK 1151 | Uncle 1014  
-• Liga: World Cup B  
-• Unibet: 1 2.32 · X 2.63 · 2 2.90 (sin margen 37%/33%/30%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.90 (+18%) · Paf España 2.90 (+18%)  
+• Unibet: 1 3.15 · X 3.05 · 2 1.97 (sin margen 28%/28%/44%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.97 (+19%) · Paf España 1.97 (+19%)  
 
 ## TikitakaMaster vs flamez — 03/12 · 13:08
 

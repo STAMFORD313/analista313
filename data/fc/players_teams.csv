@@ -90283,38 +90283,38 @@ id,tournament_id,club1,club2,ht1,ht2
 2412557,264003,Brazil,England,,
 2412558,264003,Argentina,Brazil,,
 2412559,264003,Spain,France,,
-2411438,263930,Aston Villa,Fenerbahce,1,2
-2412384,263930,Porto,Roma,2,1
-2411440,263930,Roma,Aston Villa,3,2
-2411441,263930,Fenerbahce,Salzburg,2,2
-2411442,263930,Salzburg,Roma,3,2
-2412385,263930,Aston Villa,Porto,1,1
-2412386,263930,Porto,Salzburg,3,1
-2411445,263930,Roma,Fenerbahce,3,1
-2412387,263930,Fenerbahce,Porto,2,2
-2411447,263930,Salzburg,Aston Villa,1,1
-2411448,263930,Fenerbahce,Aston Villa,3,1
-2412388,263930,Roma,Porto,0,1
-2411450,263930,Aston Villa,Roma,0,4
-2411451,263930,Salzburg,Fenerbahce,2,2
+2411438,263930,Aston Villa,Fenerbahce,1.0,2.0
+2412384,263930,Porto,Roma,2.0,1.0
+2411440,263930,Roma,Aston Villa,3.0,2.0
+2411441,263930,Fenerbahce,Salzburg,2.0,2.0
+2411442,263930,Salzburg,Roma,3.0,2.0
+2412385,263930,Aston Villa,Porto,1.0,1.0
+2412386,263930,Porto,Salzburg,3.0,1.0
+2411445,263930,Roma,Fenerbahce,3.0,1.0
+2412387,263930,Fenerbahce,Porto,2.0,2.0
+2411447,263930,Salzburg,Aston Villa,1.0,1.0
+2411448,263930,Fenerbahce,Aston Villa,3.0,1.0
+2412388,263930,Roma,Porto,0.0,1.0
+2411450,263930,Aston Villa,Roma,0.0,4.0
+2411451,263930,Salzburg,Fenerbahce,2.0,2.0
 2411452,263930,Roma,Salzburg,,
 2412389,263930,Porto,Aston Villa,,
 2412390,263930,Salzburg,Porto,,
 2411455,263930,Fenerbahce,Roma,,
 2412391,263930,Porto,Fenerbahce,,
 2411457,263930,Aston Villa,Salzburg,,
-2411518,263940,Morocco,Portugal,0,4
-2411519,263940,Belgium,Germany,1,3
-2411520,263940,Germany,Morocco,2,2
-2411521,263940,Portugal,Netherlands,2,1
-2411522,263940,Netherlands,Germany,2,1
-2411523,263940,Morocco,Belgium,2,1
-2411524,263940,Belgium,Netherlands,1,0
-2411525,263940,Germany,Portugal,2,1
-2411526,263940,Portugal,Belgium,2,1
-2411527,263940,Netherlands,Morocco,2,2
-2411528,263940,Portugal,Morocco,2,2
-2411529,263940,Germany,Belgium,2,0
+2411518,263940,Morocco,Portugal,0.0,4.0
+2411519,263940,Belgium,Germany,1.0,3.0
+2411520,263940,Germany,Morocco,2.0,2.0
+2411521,263940,Portugal,Netherlands,2.0,1.0
+2411522,263940,Netherlands,Germany,2.0,1.0
+2411523,263940,Morocco,Belgium,2.0,1.0
+2411524,263940,Belgium,Netherlands,1.0,0.0
+2411525,263940,Germany,Portugal,2.0,1.0
+2411526,263940,Portugal,Belgium,2.0,1.0
+2411527,263940,Netherlands,Morocco,2.0,2.0
+2411528,263940,Portugal,Morocco,2.0,2.0
+2411529,263940,Germany,Belgium,2.0,0.0
 2411530,263940,Morocco,Germany,,
 2411531,263940,Netherlands,Portugal,,
 2411532,263940,Germany,Netherlands,,
@@ -90323,16 +90323,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2411535,263940,Portugal,Germany,,
 2411536,263940,Belgium,Portugal,,
 2411537,263940,Morocco,Netherlands,,
-2411618,263955,Frankfurt,B Dortmund,2,0
-2411619,263955,Bayern Munchen,Leipzig,3,0
-2411620,263955,Leipzig,Frankfurt,1,1
-2411621,263955,B Dortmund,Stuttgart,3,0
-2411622,263955,Stuttgart,Leipzig,1,0
-2411623,263955,Frankfurt,Bayern Munchen,1,0
-2411624,263955,Bayern Munchen,Stuttgart,1,1
-2411625,263955,Leipzig,B Dortmund,1,2
-2411626,263955,B Dortmund,Bayern Munchen,0,2
-2411627,263955,Stuttgart,Frankfurt,0,2
+2411618,263955,Frankfurt,B Dortmund,2.0,0.0
+2411619,263955,Bayern Munchen,Leipzig,3.0,0.0
+2411620,263955,Leipzig,Frankfurt,1.0,1.0
+2411621,263955,B Dortmund,Stuttgart,3.0,0.0
+2411622,263955,Stuttgart,Leipzig,1.0,0.0
+2411623,263955,Frankfurt,Bayern Munchen,1.0,0.0
+2411624,263955,Bayern Munchen,Stuttgart,1.0,1.0
+2411625,263955,Leipzig,B Dortmund,1.0,2.0
+2411626,263955,B Dortmund,Bayern Munchen,0.0,2.0
+2411627,263955,Stuttgart,Frankfurt,0.0,2.0
 2411628,263955,B Dortmund,Frankfurt,,
 2411629,263955,Leipzig,Bayern Munchen,,
 2411630,263955,Frankfurt,Leipzig,,
@@ -90343,18 +90343,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2411635,263955,B Dortmund,Leipzig,,
 2411636,263955,Bayern Munchen,B Dortmund,,
 2411637,263955,Frankfurt,Stuttgart,,
-2411818,263961,Chengdu Rongcheng,Shanghai Shenhua,2,2
-2411819,263961,Shandong Taishan,Shanghai Port,1,1
-2411820,263961,Shanghai Port,Chengdu Rongcheng,2,1
-2411821,263961,Shanghai Shenhua,Beijing Guoan,3,1
-2411822,263961,Beijing Guoan,Shanghai Port,4,3
-2411823,263961,Chengdu Rongcheng,Shandong Taishan,1,3
-2411824,263961,Shandong Taishan,Beijing Guoan,5,1
-2411825,263961,Shanghai Port,Shanghai Shenhua,0,1
-2411826,263961,Shanghai Shenhua,Shandong Taishan,3,1
-2411827,263961,Beijing Guoan,Chengdu Rongcheng,2,2
-2411828,263961,Shanghai Shenhua,Chengdu Rongcheng,2,2
-2411829,263961,Shanghai Port,Shandong Taishan,1,3
+2411818,263961,Chengdu Rongcheng,Shanghai Shenhua,2.0,2.0
+2411819,263961,Shandong Taishan,Shanghai Port,1.0,1.0
+2411820,263961,Shanghai Port,Chengdu Rongcheng,2.0,1.0
+2411821,263961,Shanghai Shenhua,Beijing Guoan,3.0,1.0
+2411822,263961,Beijing Guoan,Shanghai Port,4.0,3.0
+2411823,263961,Chengdu Rongcheng,Shandong Taishan,1.0,3.0
+2411824,263961,Shandong Taishan,Beijing Guoan,5.0,1.0
+2411825,263961,Shanghai Port,Shanghai Shenhua,0.0,1.0
+2411826,263961,Shanghai Shenhua,Shandong Taishan,3.0,1.0
+2411827,263961,Beijing Guoan,Chengdu Rongcheng,2.0,2.0
+2411828,263961,Shanghai Shenhua,Chengdu Rongcheng,2.0,2.0
+2411829,263961,Shanghai Port,Shandong Taishan,1.0,3.0
 2411830,263961,Chengdu Rongcheng,Shanghai Port,,
 2411831,263961,Beijing Guoan,Shanghai Shenhua,,
 2411832,263961,Shanghai Port,Beijing Guoan,,
