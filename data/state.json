@@ -1183,9 +1183,6 @@
   "cbb|2026-12-06|UC Irvine Anteaters|UC San Diego Tritons",
   "cbb|2026-12-06|Colorado Buffaloes|Colorado State Rams",
   "cbb|2026-12-06|UCLA Bruins|Gonzaga Bulldogs",
-  "fc|2401397",
-  "fc|2401398",
-  "fc|2402358",
   "fc|2401400",
   "fc|2401683",
   "fc|2402363",
@@ -2185,7 +2182,10 @@
   "fc|2412551",
   "fc|2411530",
   "fc|2411825",
-  "fc|2411629"
+  "fc|2411629",
+  "fc|2411830",
+  "fc|2412443",
+  "fc|2411535"
  ],
  "signals": [
   {
@@ -3311,31 +3311,6 @@
    "result": false,
    "score": "20-38",
    "close_p": 0.635,
-   "logged": true
-  },
-  {
-   "market": "t1",
-   "team_id": 11101,
-   "pick": "Betclic",
-   "odds": 2.3,
-   "book": "Thunderpick",
-   "p": 0.413,
-   "implied": 0.403,
-   "edge": -0.05,
-   "key": "cs2|134590",
-   "match": "Betclic vs Alliance",
-   "start": "2026-11-30T11:00:00+00:00",
-   "league": "🎮 CS2 · Journey Winter 2026",
-   "sport": "🎮",
-   "context": "CS2 Betclic vs Alliance, BO3, torneo Journey Winter 2026 nivel b. Elo por mapa 1812 vs 1818 (prob. mapa 49%, serie 42%). Forma ❌✅✅✅❌ / ✅❌✅✅❌ (✅ victoria ❌ derrota). H2H 1: 1-0. Cambios de plantilla: ninguno. Cuotas Thunderpick 2.3/1.55.",
-   "captured": "2026-11-28T23:18",
-   "version": "da9e783",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "1-2",
-   "result": false,
-   "close_p": null,
    "logged": true
   },
   {
@@ -4928,81 +4903,6 @@
    "bajas": "",
    "considered": true,
    "placed": false
-  },
-  {
-   "market": "H",
-   "pick": "Taz",
-   "odds": 2.8,
-   "book": "Unibet",
-   "implied": 0.312,
-   "edge": 0.296,
-   "sin_stake": true,
-   "p": 0.463,
-   "key": "fc|2407074",
-   "match": "Taz vs Tesla",
-   "start": "2026-11-30T11:24:00+00:00",
-   "league": "🎮⚽ FC 27 · World Cup A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Taz vs Tesla (World Cup A): goles esperados 3.86-3.59, 1X2 46%/17%/37%. Sin cuotas de casa.",
-   "captured": "2026-11-30T10:59",
-   "version": "f92dad9",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "4-5",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "Bomb1to",
-   "odds": 1.89,
-   "book": "Unibet",
-   "implied": 0.46,
-   "edge": 0.178,
-   "sin_stake": true,
-   "p": 0.623,
-   "key": "fc|2406777",
-   "match": "Bomb1to vs mko1919",
-   "start": "2026-11-30T11:15:00+00:00",
-   "league": "🎮⚽ FC 27 · World Cup B",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Bomb1to vs mko1919 (World Cup B): goles esperados 3.80-2.78, 1X2 62%/16%/22%. Sin cuotas de casa.",
-   "captured": "2026-11-30T10:59",
-   "version": "f92dad9",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "5-3",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "cl1vlind",
-   "odds": 2.45,
-   "book": "Unibet",
-   "implied": 0.357,
-   "edge": 0.084,
-   "sin_stake": true,
-   "p": 0.442,
-   "key": "fc|2406855",
-   "match": "RuBIX vs cl1vlind",
-   "start": "2026-11-30T11:18:00+00:00",
-   "league": "🎮⚽ FC 27 · Bundesliga",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle RuBIX vs cl1vlind (Bundesliga): goles esperados 3.07-3.07, 1X2 37%/19%/44%. Sin cuotas de casa.",
-   "captured": "2026-11-30T10:59",
-   "version": "f92dad9",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "4-1",
-   "result": false,
-   "close_p": null,
-   "logged": true
   },
   {
    "market": "A",
@@ -7880,7 +7780,11 @@
    "version": "1072bb4",
    "bajas": "Coventry: 5 fuera, 0 duda (Taiwo Awoniyi, Aurele Amenda, Haji Wright); Ipswich: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-0",
+   "clv": 0.082,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -8056,7 +7960,11 @@
    "version": "1072bb4",
    "bajas": "Sociedad: 0 fuera, 2 duda; Real Madrid: 3 fuera, 0 duda (Jude Bellingham, Endrick, Raul Asencio)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "0-4",
+   "clv": 0.058,
+   "logged": true
   },
   {
    "market": "H",
@@ -8076,7 +7984,11 @@
    "version": "1072bb4",
    "bajas": "Chelsea: 6 fuera, 1 duda (Maxence Lacroix, Jorrel Hato, Joao Pedro); Crystal Palace: 5 fuera, 0 duda (Yeremy Pino, Jean-Philippe Mateta, Takehiro Tomiyasu)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-1",
+   "clv": -0.018,
+   "logged": true
   },
   {
    "market": "A",
@@ -8096,7 +8008,11 @@
    "version": "1072bb4",
    "bajas": "Hull: 5 fuera, 0 duda (Tim Iroegbunam, Joe Gelhardt, Hidemasa Morita); Nott'm Forest: 2 fuera, 0 duda (Nicolas Dominguez, Nicolo Savona)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-1",
+   "clv": 0.088,
+   "logged": true
   },
   {
    "market": "H",
@@ -8116,7 +8032,11 @@
    "version": "1072bb4",
    "bajas": "Liverpool: 4 fuera, 1 duda (Conor Bradley, Giovanni Leoni, Hugo Ekitike); Sunderland: 6 fuera, 2 duda (Thomas Meunier, Granit Xhaka, Brian Brobbey)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-1",
+   "clv": 0.008,
+   "logged": true
   },
   {
    "market": "H",
@@ -8136,7 +8056,11 @@
    "version": "1072bb4",
    "bajas": "Man City: 2 fuera, 0 duda (Antoine Semenyo, Mateo Kovacic); Leeds: 1 fuera, 0 duda (Mateo Joseph)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-0",
+   "clv": 0.098,
+   "logged": true
   },
   {
    "market": "AHA",
@@ -8157,7 +8081,12 @@
    "version": "1072bb4",
    "bajas": "Dundee: sin bajas; Celtic: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 1.93,
+   "result": true,
+   "score": "1-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "O25",
@@ -8177,7 +8106,11 @@
    "version": "1072bb4",
    "bajas": "Falkirk: sin bajas; Motherwell: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-1",
+   "clv": -0.087,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -8198,7 +8131,12 @@
    "version": "1072bb4",
    "bajas": "Hearts: 5 fuera, 2 duda (James Wilson, Stephen Kingsley, M. Fagan-Walcott); Aberdeen: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 2.0,
+   "result": true,
+   "score": "4-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHA",
@@ -8219,7 +8157,12 @@
    "version": "1072bb4",
    "bajas": "Kilmarnock: 0 fuera, 1 duda; Hibernian: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 1.85,
+   "result": true,
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -8239,7 +8182,11 @@
    "version": "1072bb4",
    "bajas": "Rangers: 1 fuera, 4 duda (Lawrence Shankland); Dundee United: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "3-0",
+   "clv": 0.024,
+   "logged": true
   },
   {
    "market": "AHA",
@@ -8260,7 +8207,12 @@
    "version": "1072bb4",
    "bajas": "St Johnstone: sin bajas; St Mirren: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 1.88,
+   "result": true,
+   "score": "1-4",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -8281,7 +8233,12 @@
    "version": "1072bb4",
    "bajas": "Aston Villa: 2 fuera, 0 duda (Matteo Ruggeri, Amadou Onana); Everton: 1 fuera, 0 duda (James Tarkowski)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 1.98,
+   "result": true,
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -8301,7 +8258,11 @@
    "version": "1072bb4",
    "bajas": "Bournemouth: 2 fuera, 1 duda (Justin Kluivert, Alex Toth); Brighton: 6 fuera, 2 duda (Costinha, M. Junior Yalcouye, Zadok Yohanna)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-0",
+   "clv": 0.154,
+   "logged": true
   },
   {
    "market": "A",
@@ -8321,7 +8282,11 @@
    "version": "1072bb4",
    "bajas": "Brentford: 4 fuera, 1 duda (Igor Thiago, Aaron Hickey, Nathan Collins); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-1",
+   "clv": -0.03,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -8342,7 +8307,12 @@
    "version": "1072bb4",
    "bajas": "Newcastle: 2 fuera, 0 duda (Joelinton, Ewen Jaouen); Man United: 4 fuera, 1 duda (Marcus Rashford, Carlos Baleba, Benjamin Sesko)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 2.05,
+   "result": true,
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -8362,7 +8332,11 @@
    "version": "1072bb4",
    "bajas": "Barcelona: 2 fuera, 0 duda (Fermin Lopez, Roony Bardghji); Ath Madrid: 2 fuera, 3 duda (Robin Le Normand, Alexander Soerloth)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-1",
+   "clv": -0.007,
+   "logged": true
   },
   {
    "market": "AHA",
@@ -11081,7 +11055,11 @@
    "version": "72805c1",
    "bajas": "Hearts: 5 fuera, 2 duda (James Wilson, Stephen Kingsley, M. Fagan-Walcott); Aberdeen: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "4-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -11102,7 +11080,11 @@
    "version": "72805c1",
    "bajas": "Hearts: 5 fuera, 2 duda (James Wilson, Stephen Kingsley, M. Fagan-Walcott); Aberdeen: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "4-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -11123,7 +11105,11 @@
    "version": "72805c1",
    "bajas": "Hearts: 5 fuera, 2 duda (James Wilson, Stephen Kingsley, M. Fagan-Walcott); Aberdeen: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "4-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -11144,7 +11130,11 @@
    "version": "72805c1",
    "bajas": "Hearts: 5 fuera, 2 duda (James Wilson, Stephen Kingsley, M. Fagan-Walcott); Aberdeen: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "4-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -11165,7 +11155,11 @@
    "version": "72805c1",
    "bajas": "Hearts: 5 fuera, 2 duda (James Wilson, Stephen Kingsley, M. Fagan-Walcott); Aberdeen: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "4-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -11186,7 +11180,11 @@
    "version": "72805c1",
    "bajas": "Hearts: 5 fuera, 2 duda (James Wilson, Stephen Kingsley, M. Fagan-Walcott); Aberdeen: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "4-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -12519,29 +12517,6 @@
    "start": "2026-12-03T11:00:00+00:00",
    "league": "🎮 CS2 · Journey Winter 2026",
    "sport": "🎮",
-   "info": [
-    "📊 <b>Escenarios</b> (Elo por mapa, 77.468 partidos)",
-    "Mapa: GamerLegion 64% · Serie BO3: GamerLegion 71% - 29% SAW",
-    "Casas: GamerLegion 74% · SAW 26%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Elo: GamerLegion 1878 (337 series) | SAW 1720 (372 series)",
-    "• Forma: GamerLegion ❌❌✅✅❌ | SAW ❌✅❌❌❌",
-    "• H2H: 13: 6-7",
-    "• Torneo: Journey Winter 2026 (nivel B)",
-    "• Cambios de plantilla: ninguno",
-    "• Jugadores en forma (rating últimos 10 mapas): GamerLegion: REZ 6.6, hypex 6.2 | SAW: story 6.9, ewjerkz 6.8",
-    "• Mapas (último año): GamerLegion: fuerte cache 73%, débil dust2 35% | SAW: fuerte inferno 64%, débil anubis 40%",
-    "• Química de la plantilla: GamerLegion: 105 mapas juntos de media | SAW: 91 mapas juntos de media",
-    "",
-    "🧩 <b>Marcador exacto «gana + más de 2.5 mapas»</b> (son opciones alternativas: como mucho UNA; solo información, sin stake)",
-    "• GamerLegion gana 2-1: 25% → cuota justa 4.02 · casa 26%",
-    "• SAW gana 2-1: 14% → cuota justa 7.27 · casa 13%",
-    "",
-    "🔫 <b>Kills esperados en la serie</b> (rango 80 %; mejor que la media de sus 10 últimas en 52.646 casos: log-loss 0.6819→0.6561; sin cuotas de props, solo referencia)",
-    "GamerLegion: FL4MUS 36 (21-54) · REZ 36 (21-53) · shalfey 35 (20-52) · hypex 34 (19-50) · Tauson 34 (19-50)",
-    "SAW: story 34 (19-50) · krazy 33 (19-48) · ewjerkz 32 (18-47) · NOPEEJ 31 (17-45) · MUTiRiS 28 (16-42)"
-   ],
    "context": "CS2 GamerLegion vs SAW, BO3, torneo Journey Winter 2026 nivel b. Elo por mapa 1878 vs 1720 (prob. mapa 64%, serie 71%). Forma ❌❌✅✅❌ / ❌✅❌❌❌ (✅ victoria ❌ derrota). H2H 13: 6-7. Cambios de plantilla: ninguno. Cuotas Thunderpick 1.25/3.5.",
    "captured": "2026-12-01T23:13",
    "version": "05b7033",
@@ -12563,29 +12538,6 @@
    "start": "2026-12-03T11:00:00+00:00",
    "league": "🎮 CS2 · Journey Winter 2026",
    "sport": "🎮",
-   "info": [
-    "📊 <b>Escenarios</b> (Elo por mapa, 77.468 partidos)",
-    "Mapa: BIG 54% · Serie BO3: BIG 66% - 34% EYEBALLERS",
-    "Casas: BIG 68% · EYEBALLERS 32%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Elo: BIG 1891 (408 series) | EYEBALLERS 1844 (496 series)",
-    "• Forma: BIG ❌✅✅✅❌ | EYEBALLERS ✅✅✅✅✅",
-    "• H2H: 3: 2-1",
-    "• Torneo: Journey Winter 2026 (nivel B)",
-    "• Cambios de plantilla: ninguno",
-    "• Jugadores en forma (rating últimos 10 mapas): BIG: blameF 6.5, gr1ks 6.2 | EYEBALLERS: dex 6.6, maxster 6.3",
-    "• Mapas (último año): BIG: fuerte anubis 71%, débil dust2 50% | EYEBALLERS: fuerte overpass 50%, débil cache 0%",
-    "• Química de la plantilla: BIG: 192 mapas juntos de media | EYEBALLERS: 159 mapas juntos de media",
-    "",
-    "🧩 <b>Marcador exacto «gana + más de 2.5 mapas»</b> (son opciones alternativas: como mucho UNA; solo información, sin stake)",
-    "• BIG gana 2-1: 24% → cuota justa 4.22 · casa 28%",
-    "• EYEBALLERS gana 2-1: 20% → cuota justa 5.03 · casa 16% ✔ el bot lo ve más probable que la casa",
-    "",
-    "🔫 <b>Kills esperados en la serie</b> (rango 80 %; mejor que la media de sus 10 últimas en 52.646 casos: log-loss 0.6819→0.6561; sin cuotas de props, solo referencia)",
-    "BIG: blameF 38 (22-56) · gr1ks 37 (22-55) · JDC 35 (20-51) · faveN 34 (20-50) · tabseN 31 (18-46)",
-    "EYEBALLERS: maxster 35 (20-52) · KRIMZ 33 (19-48) · JW 33 (19-48) · dex 32 (18-47) · Ro1f 31 (18-47)"
-   ],
    "context": "CS2 BIG vs EYEBALLERS, BO3, torneo Journey Winter 2026 nivel b. Elo por mapa 1891 vs 1844 (prob. mapa 54%, serie 66%). Forma ❌✅✅✅❌ / ✅✅✅✅✅ (✅ victoria ❌ derrota). H2H 3: 2-1. Cambios de plantilla: ninguno. Cuotas Thunderpick 1.35/2.9.",
    "captured": "2026-12-01T23:13",
    "version": "05b7033",
@@ -20317,26 +20269,16 @@
    "start": "2026-12-03T11:03:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 90.199 partidos)",
-    "Goles esperados: mko1919 2.72 · Bomb1to 3.66",
-    "Ganador: mko1919 25% · empate 17% · Bomb1to 58%",
-    "Total: más de 6.5 goles 45% · menos 55%",
-    "Hándicap Bomb1to: −1.5 41% · −2.5 26%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: mko1919 ❌➖➖❌❌ | Bomb1to ✅❌✅✅✅",
-    "• Partidos: mko1919 1585 | Bomb1to 1654",
-    "• Liga: World Cup B",
-    "• Unibet: 1 2.80 · X 3.25 · 2 2.05 (sin margen 31%/27%/42%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.05 (+18%) · Paf España 2.05 (+18%)"
-   ],
    "context": "EA FC Esoccer Battle mko1919 vs Bomb1to (World Cup B): goles esperados 2.72-3.66, 1X2 25%/17%/58%. Sin cuotas de casa.",
    "captured": "2026-12-03T10:27",
    "version": "1aa98e0",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-3",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -20352,26 +20294,16 @@
    "start": "2026-12-03T11:00:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 90.199 partidos)",
-    "Goles esperados: Paka 2.64 · Bjela 2.77",
-    "Ganador: Paka 36% · empate 20% · Bjela 43%",
-    "Total: más de 5.5 goles 46% · menos 54%",
-    "Hándicap Bjela: −1.5 27% · −2.5 15%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Paka ➖❌❌❌➖ | Bjela ➖✅❌➖➖",
-    "• Partidos: Paka 1250 | Bjela 1110",
-    "• Liga: World Cup A",
-    "• Unibet: 1 1.93 · X 4.10 · 2 2.60 (sin margen 45%/21%/34%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.60 (+13%) · Paf España 2.60 (+13%)"
-   ],
    "context": "EA FC Esoccer Battle Paka vs Bjela (World Cup A): goles esperados 2.64-2.77, 1X2 36%/20%/43%. Sin cuotas de casa.",
    "captured": "2026-12-03T10:27",
    "version": "1aa98e0",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-6",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -20387,20 +20319,6 @@
    "start": "2026-12-03T11:27:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 90.229 partidos)",
-    "Goles esperados: Bomb1to 2.77 · Uncle 2.92",
-    "Ganador: Bomb1to 37% · empate 20% · Uncle 43%",
-    "Total: más de 5.5 goles 50% · menos 50%",
-    "Hándicap Uncle: −1.5 28% · −2.5 16%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Bomb1to ✅✅❌➖❌ | Uncle ➖✅✅➖❌",
-    "• Partidos: Bomb1to 1657 | Uncle 1012",
-    "• Liga: World Cup B",
-    "• Unibet: 1 2.32 · X 2.60 · 2 2.95 (sin margen 37%/33%/29%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.95 (+27%) · Paf España 2.95 (+27%)"
-   ],
    "context": "EA FC Esoccer Battle Bomb1to vs Uncle (World Cup B): goles esperados 2.77-2.92, 1X2 37%/20%/43%. Sin cuotas de casa.",
    "captured": "2026-12-03T10:56",
    "version": "724ce24",
@@ -20426,7 +20344,11 @@
    "captured": "2026-12-03T10:56",
    "version": "724ce24",
    "bajas": "",
-   "considered": true
+   "considered": true,
+   "score": "3-4",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -20461,7 +20383,115 @@
    "version": "724ce24",
    "bajas": "",
    "considered": true,
+   "placed": false,
+   "anunciada": true
+  },
+  {
+   "market": "A",
+   "pick": "berg",
+   "odds": 3.55,
+   "book": "Unibet",
+   "implied": 0.244,
+   "edge": 0.329,
+   "sin_stake": true,
+   "p": 0.374,
+   "key": "fc|2411830",
+   "match": "Smetana vs berg",
+   "start": "2026-12-03T11:32:00+00:00",
+   "league": "🎮⚽ FC 27 · CSL",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 90.260 partidos)",
+    "Goles esperados: Smetana 3.93 · berg 3.17",
+    "Ganador: Smetana 45% · empate 17% · berg 37%",
+    "Total: más de 7.5 goles 42% · menos 58%",
+    "Hándicap Smetana: −1.5 38% · −2.5 25%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Smetana ✅✅✅❌❌ | berg ❌➖❌❌❌",
+    "• Partidos: Smetana 1636 | berg 1339",
+    "• Liga: CSL",
+    "• Unibet: 1 1.43 · X 5.80 · 2 3.55 (sin margen 61%/15%/24%) · ventaja +33%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 3.55 (+33%) · Paf España 3.55 (+33%)"
+   ],
+   "context": "EA FC Esoccer Battle Smetana vs berg (CSL): goles esperados 3.93-3.17, 1X2 45%/17%/37%. Sin cuotas de casa.",
+   "captured": "2026-12-03T11:27",
+   "version": "bf7403d",
+   "bajas": "",
+   "considered": true,
    "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "TikitakaMaster",
+   "odds": 1.96,
+   "book": "Unibet",
+   "implied": 0.446,
+   "edge": 0.201,
+   "sin_stake": true,
+   "p": 0.613,
+   "key": "fc|2412443",
+   "match": "TikitakaMaster vs flamez",
+   "start": "2026-12-03T12:08:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League A 2x6",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 90.260 partidos)",
+    "Goles esperados: TikitakaMaster 4.54 · flamez 3.51",
+    "Ganador: TikitakaMaster 61% · empate 15% · flamez 24%",
+    "Total: más de 8.5 goles 42% · menos 58%",
+    "Hándicap TikitakaMaster: −1.5 43% · −2.5 30%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: TikitakaMaster ❌✅✅✅✅ | flamez ✅➖❌❌✅",
+    "• Partidos: TikitakaMaster 993 | flamez 1092",
+    "• Liga: Champions League A 2x6",
+    "• Unibet: 1 1.96 · X 5.30 · 2 2.25 (sin margen 45%/17%/39%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 1.96 (+20%) · Paf España 1.96 (+20%)"
+   ],
+   "context": "EA FC Esoccer Battle TikitakaMaster vs flamez (Champions League A 2x6): goles esperados 4.54-3.51, 1X2 61%/15%/24%. Sin cuotas de casa.",
+   "captured": "2026-12-03T11:27",
+   "version": "bf7403d",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "anunciada": true
+  },
+  {
+   "market": "A",
+   "pick": "Uncle",
+   "odds": 2.9,
+   "book": "Unibet",
+   "implied": 0.298,
+   "edge": 0.179,
+   "sin_stake": true,
+   "p": 0.407,
+   "key": "fc|2411535",
+   "match": "KraftVK vs Uncle",
+   "start": "2026-12-03T11:51:00+00:00",
+   "league": "🎮⚽ FC 27 · World Cup B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 90.260 partidos)",
+    "Goles esperados: KraftVK 2.85 · Uncle 2.78",
+    "Ganador: KraftVK 39% · empate 20% · Uncle 41%",
+    "Total: más de 5.5 goles 49% · menos 51%",
+    "Hándicap KraftVK: −1.5 27% · −2.5 15%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: KraftVK ❌✅✅✅➖ | Uncle ✅➖❌❌✅",
+    "• Partidos: KraftVK 1151 | Uncle 1014",
+    "• Liga: World Cup B",
+    "• Unibet: 1 2.32 · X 2.63 · 2 2.90 (sin margen 37%/33%/30%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.90 (+18%) · Paf España 2.90 (+18%)"
+   ],
+   "context": "EA FC Esoccer Battle KraftVK vs Uncle (World Cup B): goles esperados 2.85-2.78, 1X2 39%/20%/41%. Sin cuotas de casa.",
+   "captured": "2026-12-03T11:27",
+   "version": "bf7403d",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "anunciada": true
   }
  ],
  "bank": {
@@ -20924,7 +20954,7 @@
  },
  "scoreboard_id": 156,
  "scoreboard_text": "📊 <b>MARCADOR DEL BOT</b>\n━━━━━━━━━━━━━━━\n🟩 Ganadas: <b>11</b> (37 %)\n🟥 Perdidas: <b>19</b> (63 %)\n⏳ En juego: 0\n\nÚltimas 30:\n🟥🟥🟥🟩🟥🟩🟥🟥🟥🟥🟥🟥🟥🟥🟩🟥🟥🟩🟩🟩🟩🟩🟥🟥🟥🟥🟩🟩🟥🟩\n━━━━━━━━━━━━━━━\n💵 Beneficio -17.17 $ · ROI -30.9 %\n📐 CLV medio +2.5 % (cuota cogida vs cierre)\n💰 Banca: <b>82.83 €</b> (-17.17 € desde 100 €) · libre 82.83 €{\"inline_keyboard\": [[{\"text\": \"\\ud83d\\udcc8 Ver historial completo y fallos\", \"url\": \"https://github.com/STAMFORD313/analista313/blob/main/ESTADISTICAS.md\"}], [{\"text\": \"\\u26bd F\\u00fatbol\", \"callback_data\": \"dep:futbol\"}, {\"text\": \"\\ud83c\\udfc0 NBA\\u00b7NCAA\", \"callback_data\": \"dep:nba\"}, {\"text\": \"\\ud83c\\udfc8 NFL\\u00b7NCAA\", \"callback_data\": \"dep:nfl\"}], [{\"text\": \"\\ud83c\\udfc6 Champions\\u00b7Europa\", \"callback_data\": \"dep:europa\"}, {\"text\": \"\\ud83c\\udfd2 NHL\", \"callback_data\": \"dep:nhl\"}, {\"text\": \"\\u26be MLB\", \"callback_data\": \"dep:mlb\"}], [{\"text\": \"\\ud83e\\udd4a UFC\", \"callback_data\": \"dep:ufc\"}, {\"text\": \"\\ud83c\\udfbe Tenis\", \"callback_data\": \"dep:tenis\"}, {\"text\": \"\\ud83c\\udfae CS2\", \"callback_data\": \"dep:cs2\"}], [{\"text\": \"\\ud83d\\udc09 Dota 2\", \"callback_data\": \"dep:dota2\"}, {\"text\": \"\\ud83e\\uddd9 LoL\", \"callback_data\": \"dep:lol\"}, {\"text\": \"\\ud83d\\udd2b R6 Siege\", \"callback_data\": \"dep:r6\"}], [{\"text\": \"\\ud83d\\udcf1 MLBB\", \"callback_data\": \"dep:mlbb\"}, {\"text\": \"\\ud83c\\udfae\\u26bd FC 27\", \"callback_data\": \"dep:fc\"}]]}",
- "fc_sent": "2026-12-03T07:23:58.376013+00:00",
+ "fc_sent": "2026-12-03T11:27:12.817417+00:00",
  "sgp": {
   "nfl|2026-12-04|Los Angeles Rams|Kansas City Chiefs": {
    "match": "Los Angeles Rams vs Kansas City Chiefs",
@@ -20960,349 +20990,6 @@
    "lines": [
     "🧩 Combinada: Gana Los Angeles Rams + Más de 43.5 puntos → prob. 24%, cuota justa 4.25",
     "🎯 No simulada (NFL): cuota DraftKings aprox. 4.04 (producto de piernas) · prob. 24% · ventaja -5%"
-   ]
-  },
-  "E0|2026-12-02|Man City|Leeds": {
-   "match": "Man City vs Leeds",
-   "start": "2026-12-02T19:30:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.5028,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.8216,
-       "text": "Menos de 2.5 tarjetas de Man City",
-       "odds": null
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7782,
-       "text": "Menos de 4.5 tiros a puerta de Leeds",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7529,
-       "text": "Menos de 4.5 córners de Leeds",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.2268,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.8216,
-       "text": "Menos de 2.5 tarjetas de Man City",
-       "odds": null
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7782,
-       "text": "Menos de 4.5 tiros a puerta de Leeds",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7529,
-       "text": "Menos de 4.5 córners de Leeds",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.7374,
-       "text": "Menos de 11.5 faltas de Man City",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.6395,
-       "text": "Más de 2.5 goles",
-       "odds": 1.56
-      }
-     ]
-    }
-   ],
-   "priced": false,
-   "pool": [
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.8216291822571021,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Man City"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.7782115392843316,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Leeds"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.7528574390934871,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Leeds"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.7374321102500463,
-     "line": 11.5,
-     "text": "Menos de 11.5 faltas de Man City"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": 1,
-     "p": 0.6395498647067615,
-     "line": 2.5,
-     "text": "Más de 2.5 goles"
-    }
-   ]
-  },
-  "SC0|2026-12-02|Hearts|Aberdeen": {
-   "match": "Hearts vs Aberdeen",
-   "start": "2026-12-02T19:45:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.5348,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.8198,
-       "text": "Menos de 4.5 tiros a puerta de Aberdeen",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.819,
-       "text": "Menos de 2.5 tarjetas de Hearts",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7689,
-       "text": "Menos de 5.5 córners de Aberdeen",
-       "odds": 1.24
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.4112,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.8198,
-       "text": "Menos de 4.5 tiros a puerta de Aberdeen",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.819,
-       "text": "Menos de 2.5 tarjetas de Hearts",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7689,
-       "text": "Menos de 5.5 córners de Aberdeen",
-       "odds": 1.24
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 12.5,
-       "p": 0.752,
-       "text": "Menos de 12.5 faltas de Hearts",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.8197531324762554,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Aberdeen"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.818952708234812,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Hearts"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.7688504544742765,
-     "line": 5.5,
-     "text": "Menos de 5.5 córners de Aberdeen"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.7519819791640687,
-     "line": 12.5,
-     "text": "Menos de 12.5 faltas de Hearts"
-    }
-   ]
-  },
-  "E0|2026-12-02|Newcastle|Man United": {
-   "match": "Newcastle vs Man United",
-   "start": "2026-12-02T20:15:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.305,
-     "legs": [
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 12.5,
-       "p": 0.7119,
-       "text": "Menos de 12.5 faltas de Man United",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6864,
-       "text": "Menos de 2.5 tarjetas de Newcastle",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.635,
-       "text": "Menos de 5.5 tiros a puerta de Newcastle",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1525,
-     "legs": [
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 12.5,
-       "p": 0.7119,
-       "text": "Menos de 12.5 faltas de Man United",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6864,
-       "text": "Menos de 2.5 tarjetas de Newcastle",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.635,
-       "text": "Menos de 5.5 tiros a puerta de Newcastle",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.5789,
-       "text": "Más de 2.5 goles",
-       "odds": 1.45
-      }
-     ]
-    }
-   ],
-   "priced": false,
-   "pool": [
-    {
-     "stat": "fouls",
-     "var": "fouls_a",
-     "sign": -1,
-     "p": 0.7119215941608432,
-     "line": 12.5,
-     "text": "Menos de 12.5 faltas de Man United"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.6864117612385825,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Newcastle"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": -1,
-     "p": 0.6350443764075759,
-     "line": 5.5,
-     "text": "Menos de 5.5 tiros a puerta de Newcastle"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": 1,
-     "p": 0.5789067343285519,
-     "line": 2.5,
-     "text": "Más de 2.5 goles"
-    }
    ]
   },
   "E0|2026-12-03|Tottenham|Fulham": {
@@ -21617,7 +21304,7 @@
   "E0|2026-12-03|Tottenham|Fulham"
  ],
  "paper_sent": "2026-12-02T21:51:17.139340+00:00",
- "sgp_res_n": 1354,
+ "sgp_res_n": 1360,
  "nba_props_ok": [
   "nba|2026-11-05|Detroit Pistons|Philadelphia 76ers",
   "nba|2026-11-05|Washington Wizards|Atlanta Hawks",

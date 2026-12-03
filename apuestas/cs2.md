@@ -1,58 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 03/12/2026 11:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## GamerLegion vs SAW — 03/12 · 12:00
-
-👀 candidata · 🎮 CS2 · Journey Winter 2026 · **Gana SAW** @ **3.50** (Thunderpick) · prob 28% vs casas 26% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo por mapa, 77.468 partidos)  
-Mapa: GamerLegion 64% · Serie BO3: GamerLegion 71% - 29% SAW  
-Casas: GamerLegion 74% · SAW 26%  
-🔎 **Claves**  
-• Elo: GamerLegion 1878 (337 series) | SAW 1720 (372 series)  
-• Forma: GamerLegion ❌❌✅✅❌ | SAW ❌✅❌❌❌  
-• H2H: 13: 6-7  
-• Torneo: Journey Winter 2026 (nivel B)  
-• Cambios de plantilla: ninguno  
-• Jugadores en forma (rating últimos 10 mapas): GamerLegion: REZ 6.6, hypex 6.2 | SAW: story 6.9, ewjerkz 6.8  
-• Mapas (último año): GamerLegion: fuerte cache 73%, débil dust2 35% | SAW: fuerte inferno 64%, débil anubis 40%  
-• Química de la plantilla: GamerLegion: 105 mapas juntos de media | SAW: 91 mapas juntos de media  
-🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
-• GamerLegion gana 2-1: 25% → cuota justa 4.02 · casa 26%  
-• SAW gana 2-1: 14% → cuota justa 7.27 · casa 13%  
-🔫 **Kills esperados en la serie** (rango 80 %; mejor que la media de sus 10 últimas en 52.646 casos: log-loss 0.6819→0.6561; sin cuotas de props, solo referencia)  
-GamerLegion: FL4MUS 36 (21-54) · REZ 36 (21-53) · shalfey 35 (20-52) · hypex 34 (19-50) · Tauson 34 (19-50)  
-SAW: story 34 (19-50) · krazy 33 (19-48) · ewjerkz 32 (18-47) · NOPEEJ 31 (17-45) · MUTiRiS 28 (16-42)  
-
-## BIG vs EYEBALLERS — 03/12 · 12:00
-
-👀 candidata · 🎮 CS2 · Journey Winter 2026 · **Gana EYEBALLERS** @ **2.90** (Thunderpick) · prob 33% vs casas 32% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo por mapa, 77.468 partidos)  
-Mapa: BIG 54% · Serie BO3: BIG 66% - 34% EYEBALLERS  
-Casas: BIG 68% · EYEBALLERS 32%  
-🔎 **Claves**  
-• Elo: BIG 1891 (408 series) | EYEBALLERS 1844 (496 series)  
-• Forma: BIG ❌✅✅✅❌ | EYEBALLERS ✅✅✅✅✅  
-• H2H: 3: 2-1  
-• Torneo: Journey Winter 2026 (nivel B)  
-• Cambios de plantilla: ninguno  
-• Jugadores en forma (rating últimos 10 mapas): BIG: blameF 6.5, gr1ks 6.2 | EYEBALLERS: dex 6.6, maxster 6.3  
-• Mapas (último año): BIG: fuerte anubis 71%, débil dust2 50% | EYEBALLERS: fuerte overpass 50%, débil cache 0%  
-• Química de la plantilla: BIG: 192 mapas juntos de media | EYEBALLERS: 159 mapas juntos de media  
-🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
-• BIG gana 2-1: 24% → cuota justa 4.22 · casa 28%  
-• EYEBALLERS gana 2-1: 20% → cuota justa 5.03 · casa 16% ✔ el bot lo ve más probable que la casa  
-🔫 **Kills esperados en la serie** (rango 80 %; mejor que la media de sus 10 últimas en 52.646 casos: log-loss 0.6819→0.6561; sin cuotas de props, solo referencia)  
-BIG: blameF 38 (22-56) · gr1ks 37 (22-55) · JDC 35 (20-51) · faveN 34 (20-50) · tabseN 31 (18-46)  
-EYEBALLERS: maxster 35 (20-52) · KRIMZ 33 (19-48) · JW 33 (19-48) · dex 32 (18-47) · Ro1f 31 (18-47)  
+Actualizado 03/12/2026 12:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Turma do Pagode vs Low Cortisol BR — 03/12 · 23:00
 

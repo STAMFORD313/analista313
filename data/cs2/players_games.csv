@@ -35287,3 +35287,5 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 194129,134443,betboom-team-vs-legacy-br-03-12-2026,2026-12-03T07:15:00.000+00:00,s,3,4226,PGL Major Singapore 2026,7498,8118,BetBoom,Legacy,3,de_ancient,8118,13.0,10.0
 194130,134443,betboom-team-vs-legacy-br-03-12-2026,2026-12-03T07:15:00.000+00:00,s,3,4226,PGL Major Singapore 2026,7498,8118,BetBoom,Legacy,2,de_nuke,7498,13.0,9.0
 194131,134443,betboom-team-vs-legacy-br-03-12-2026,2026-12-03T07:15:00.000+00:00,s,3,4226,PGL Major Singapore 2026,7498,8118,BetBoom,Legacy,1,de_cache,8118,13.0,11.0
+194139,134446,falcons-esports-vs-1win-03-12-2026,2026-12-03T08:30:00.000+00:00,s,3,4226,PGL Major Singapore 2026,2713,238,Falcons,1win,2,de_anubis,238,16.0,14.0
+194140,134446,falcons-esports-vs-1win-03-12-2026,2026-12-03T08:30:00.000+00:00,s,3,4226,PGL Major Singapore 2026,2713,238,Falcons,1win,1,de_mirage,238,13.0,11.0
