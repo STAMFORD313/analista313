@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 03/12/2026 03:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 03/12/2026 03:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## San Jose Earthquakes vs Houston Dynamo — 03/12 · 04:00
 

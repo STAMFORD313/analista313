@@ -89857,16 +89857,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2411199,263826,Portugal,Germany,,
 2411200,263826,Netherlands,Portugal,,
 2411201,263826,Belgium,Morocco,,
-2409952,263842,Argentina,England,2,2
-2409953,263842,Spain,Germany,1,2
-2409954,263842,Germany,Argentina,2,2
-2409955,263842,England,France,1,0
-2409956,263842,France,Germany,3,3
-2409957,263842,Argentina,Spain,2,0
-2409958,263842,Spain,France,0,3
-2409959,263842,Germany,England,2,0
-2409960,263842,England,Spain,0,3
-2409961,263842,France,Argentina,1,1
+2409952,263842,Argentina,England,2.0,2.0
+2409953,263842,Spain,Germany,1.0,2.0
+2409954,263842,Germany,Argentina,2.0,2.0
+2409955,263842,England,France,1.0,0.0
+2409956,263842,France,Germany,3.0,3.0
+2409957,263842,Argentina,Spain,2.0,0.0
+2409958,263842,Spain,France,0.0,3.0
+2409959,263842,Germany,England,2.0,0.0
+2409960,263842,England,Spain,0.0,3.0
+2409961,263842,France,Argentina,1.0,1.0
 2409962,263842,England,Argentina,,
 2409963,263842,Germany,Spain,,
 2409964,263842,Argentina,Germany,,
@@ -89877,14 +89877,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2409969,263842,England,Germany,,
 2409970,263842,Spain,England,,
 2409971,263842,Argentina,France,,
-2410646,263885,Real Madrid,Atleti,2,1
-2410647,263885,Paris,Liverpool,0,1
-2410648,263885,Liverpool,Real Madrid,0,3
-2410649,263885,Atleti,Bayern Munchen,1,0
-2410650,263885,Bayern Munchen,Liverpool,1,1
-2410651,263885,Real Madrid,Paris,1,1
-2410652,263885,Paris,Bayern Munchen,0,0
-2410653,263885,Liverpool,Atleti,1,3
+2410646,263885,Real Madrid,Atleti,2.0,1.0
+2410647,263885,Paris,Liverpool,0.0,1.0
+2410648,263885,Liverpool,Real Madrid,0.0,3.0
+2410649,263885,Atleti,Bayern Munchen,1.0,0.0
+2410650,263885,Bayern Munchen,Liverpool,1.0,1.0
+2410651,263885,Real Madrid,Paris,1.0,1.0
+2410652,263885,Paris,Bayern Munchen,0.0,0.0
+2410653,263885,Liverpool,Atleti,1.0,3.0
 2410654,263885,Atleti,Paris,,
 2410655,263885,Bayern Munchen,Real Madrid,,
 2410656,263885,Atleti,Real Madrid,,
@@ -89897,18 +89897,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2410663,263885,Atleti,Liverpool,,
 2410664,263885,Paris,Atleti,,
 2410665,263885,Real Madrid,Bayern Munchen,,
-2410982,263898,Man City,Arsenal,0,1
-2410983,263898,Juventus,Sporting CP,1,1
-2410984,263898,Sporting CP,Man City,0,3
-2410985,263898,Arsenal,B Dortmund,5,1
-2410986,263898,B Dortmund,Sporting CP,3,3
-2410987,263898,Man City,Juventus,2,1
-2410988,263898,Juventus,B Dortmund,0,1
-2410989,263898,Sporting CP,Arsenal,0,4
-2410990,263898,Arsenal,Juventus,3,1
-2410991,263898,B Dortmund,Man City,0,1
-2410992,263898,Arsenal,Man City,0,0
-2410993,263898,Sporting CP,Juventus,0,1
+2410982,263898,Man City,Arsenal,0.0,1.0
+2410983,263898,Juventus,Sporting CP,1.0,1.0
+2410984,263898,Sporting CP,Man City,0.0,3.0
+2410985,263898,Arsenal,B Dortmund,5.0,1.0
+2410986,263898,B Dortmund,Sporting CP,3.0,3.0
+2410987,263898,Man City,Juventus,2.0,1.0
+2410988,263898,Juventus,B Dortmund,0.0,1.0
+2410989,263898,Sporting CP,Arsenal,0.0,4.0
+2410990,263898,Arsenal,Juventus,3.0,1.0
+2410991,263898,B Dortmund,Man City,0.0,1.0
+2410992,263898,Arsenal,Man City,0.0,0.0
+2410993,263898,Sporting CP,Juventus,0.0,1.0
 2410994,263898,Man City,Sporting CP,,
 2410995,263898,B Dortmund,Arsenal,,
 2410996,263898,Sporting CP,B Dortmund,,
@@ -89917,3 +89917,13 @@ id,tournament_id,club1,club2,ht1,ht2
 2410999,263898,Arsenal,Sporting CP,,
 2411000,263898,Juventus,Arsenal,,
 2411001,263898,Man City,B Dortmund,,
+2410112,263868,Atleti,Real Madrid,3,2
+2410113,263868,Atleti,Barcelona,1,3
+2410114,263868,Real Madrid,Barcelona,0,0
+2410115,263868,Real Madrid,Atleti,2,1
+2410116,263868,Barcelona,Atleti,,
+2410117,263868,Barcelona,Real Madrid,,
+2410118,263868,Atleti,Real Madrid,,
+2410119,263868,Atleti,Barcelona,,
+2410120,263868,Real Madrid,Barcelona,,
+2410121,263868,Real Madrid,Atleti,,
