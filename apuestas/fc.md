@@ -1,80 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 03/12/2026 02:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 03/12/2026 02:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## tizzy vs kkikus — 03/12 · 02:27
+## Lumix vs Ganger_29 — 03/12 · 03:00
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.18** (cuota justa (sin casa)) · prob 85% vs casas 85% · ventaja +0%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Lumix** @ **2.02** (Unibet) · prob 52% vs casas 43% · ventaja +6%
 
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 89.737 partidos)  
-Goles esperados: tizzy 4.87 · kkikus 1.99  
-Ganador: tizzy 85% · empate 9% · kkikus 7%  
-Total: más de 6.5 goles 53% · menos 47%  
-Hándicap tizzy: −1.5 70% · −2.5 55%  
-🔎 **Claves**  
-• Forma: tizzy ➖✅✅✅❌ | kkikus ❌❌✅❌❌  
-• Partidos: tizzy 692 | kkikus 1402  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## Kavviro vs ssstasonn — 03/12 · 02:39
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Kavviro** @ **1.15** (cuota justa (sin casa)) · prob 87% vs casas 87% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 89.737 partidos)  
-Goles esperados: Kavviro 4.01 · ssstasonn 1.32  
-Ganador: Kavviro 87% · empate 9% · ssstasonn 4%  
-Total: más de 5.5 goles 44% · menos 56%  
-Hándicap Kavviro: −1.5 69% · −2.5 52%  
-🔎 **Claves**  
-• Forma: Kavviro ➖❌✅✅✅ | ssstasonn ➖❌✅❌❌  
-• Partidos: Kavviro 1256 | ssstasonn 1504  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## kkikus vs Grellz — 03/12 · 02:39
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Empate** @ **7.50** (Unibet) · prob 15% vs casas 12% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 89.781 partidos)  
-Goles esperados: kkikus 2.09 · Grellz 3.68  
-Ganador: kkikus 14% · empate 15% · Grellz 71%  
-Total: más de 5.5 goles 52% · menos 48%  
-Hándicap Grellz: −1.5 51% · −2.5 34%  
-🔎 **Claves**  
-• Forma: kkikus ❌❌❌✅❌ | Grellz ❌✅➖✅✅  
-• Partidos: kkikus 1406 | Grellz 1320  
-• Liga: Champions League B  
-• Unibet: 1 5.50 · X 7.50 · 2 1.20 (sin margen 16%/12%/73%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.50 (+10%) · Paf España 7.50 (+10%)  
-
-## Taz vs Ganger_29 — 03/12 · 02:48
-
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Taz** @ **2.05** (Unibet) · prob 54% vs casas 42% · ventaja +11%
-
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 89.781 partidos)  
-Goles esperados: Taz 3.79 · Ganger_29 3.00  
-Ganador: Taz 54% · empate 17% · Ganger_29 29%  
-Total: más de 6.5 goles 52% · menos 48%  
-Hándicap Taz: −1.5 39% · −2.5 25%  
+📊 **Escenarios** (Poisson por jugador, 89.798 partidos)  
+Goles esperados: Lumix 3.10 · Ganger_29 2.43  
+Ganador: Lumix 52% · empate 19% · Ganger_29 28%  
+Total: más de 5.5 goles 48% · menos 52%  
+Hándicap Lumix: −1.5 36% · −2.5 21%  
 🔎 **Claves**  
-• Forma: Taz ❌❌❌✅✅ | Ganger_29 ❌❌✅❌✅  
-• Partidos: Taz 1379 | Ganger_29 1222  
+• Forma: Lumix ✅❌❌❌✅ | Ganger_29 ✅❌✅❌❌  
+• Partidos: Lumix 1386 | Ganger_29 1224  
 • Liga: World Cup B  
-• Unibet: 1 2.05 · X 4.35 · 2 2.32 (sin margen 42%/20%/38%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.05 (+11%) · Paf España 2.05 (+11%)  
+• Unibet: 1 2.02 · X 3.20 · 2 2.90 (sin margen 43%/27%/30%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.02 (+6%) · Paf España 2.02 (+6%)  
 
 ## tizzy vs ssstasonn — 03/12 · 03:03
 
@@ -93,4 +38,23 @@ Hándicap tizzy: −1.5 80% · −2.5 68%
 • Partidos: tizzy 692 | ssstasonn 1504  
 • Liga: Champions League B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Inquisitor vs RossFCDK — 03/12 · 03:04
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Empate** @ **5.30** (Unibet) · prob 21% vs casas 16% · ventaja +9%
+
+- ❌ Valor: ventaja +9% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 89.798 partidos)  
+Goles esperados: Inquisitor 2.58 · RossFCDK 2.05  
+Ganador: Inquisitor 57% · empate 21% · RossFCDK 23%  
+Total: más de 4.5 goles 49% · menos 51%  
+Hándicap Inquisitor: −1.5 32% · −2.5 17%  
+🔎 **Claves**  
+• Forma: Inquisitor ❌✅❌❌✅ | RossFCDK ✅✅➖❌❌  
+• Partidos: Inquisitor 951 | RossFCDK 756  
+• Liga: Champions League A  
+• Unibet: 1 1.44 · X 5.30 · 2 3.70 (sin margen 60%/16%/23%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.30 (+9%) · Paf España 5.30 (+9%)  
 

@@ -89837,3 +89837,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2409949,263841,River Plate,Man City,,
 2409950,263841,Boca Juniors,River Plate,,
 2409951,263841,Real Madrid,Paris,,
+2411182,263826,Belgium,Portugal,1,0
+2411183,263826,Netherlands,Germany,1,4
+2411184,263826,Germany,Belgium,2,1
+2411185,263826,Portugal,Morocco,1,3
+2411186,263826,Morocco,Germany,3,0
+2411187,263826,Belgium,Netherlands,1,2
+2411188,263826,Netherlands,Morocco,3,1
+2411189,263826,Germany,Portugal,1,3
+2411190,263826,Portugal,Netherlands,0,0
+2411191,263826,Morocco,Belgium,0,1
+2411192,263826,Portugal,Belgium,,
+2411193,263826,Germany,Netherlands,,
+2411194,263826,Belgium,Germany,,
+2411195,263826,Morocco,Portugal,,
+2411196,263826,Germany,Morocco,,
+2411197,263826,Netherlands,Belgium,,
+2411198,263826,Morocco,Netherlands,,
+2411199,263826,Portugal,Germany,,
+2411200,263826,Netherlands,Portugal,,
+2411201,263826,Belgium,Morocco,,
