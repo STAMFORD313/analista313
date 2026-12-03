@@ -1,6 +1,44 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 03/12/2026 01:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 03/12/2026 01:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+
+## Ganger_29 vs Lumix — 03/12 · 02:00
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Lumix** @ **2.04** (Unibet) · prob 52% vs casas 43% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 89.759 partidos)  
+Goles esperados: Ganger_29 2.43 · Lumix 3.10  
+Ganador: Ganger_29 28% · empate 19% · Lumix 52%  
+Total: más de 5.5 goles 48% · menos 52%  
+Hándicap Lumix: −1.5 36% · −2.5 21%  
+🔎 **Claves**  
+• Forma: Ganger_29 ✅❌❌✅❌ | Lumix ❌✅✅✅❌  
+• Partidos: Ganger_29 1221 | Lumix 1383  
+• Liga: World Cup B  
+• Unibet: 1 2.95 · X 3.10 · 2 2.04 (sin margen 29%/28%/43%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.04 (+7%) · Paf España 2.04 (+7%)  
+
+## Totti vs Ganger_29 — 03/12 · 02:12
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Totti** @ **2.65** (Unibet) · prob 41% vs casas 33% · ventaja +9%
+
+- ❌ Valor: ventaja +9% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 89.759 partidos)  
+Goles esperados: Totti 2.92 · Ganger_29 2.89  
+Ganador: Totti 41% · empate 20% · Ganger_29 39%  
+Total: más de 5.5 goles 52% · menos 48%  
+Hándicap Totti: −1.5 27% · −2.5 15%  
+🔎 **Claves**  
+• Forma: Totti ❌✅✅✅❌ | Ganger_29 ✅❌❌✅❌  
+• Partidos: Totti 1375 | Ganger_29 1221  
+• Liga: World Cup B  
+• Unibet: 1 2.65 · X 3.40 · 2 2.08 (sin margen 33%/26%/42%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.65 (+9%) · Paf España 2.65 (+9%)  
 
 ## tizzy vs kkikus — 03/12 · 02:27
 

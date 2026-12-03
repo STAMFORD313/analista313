@@ -1,6 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 03/12/2026 01:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 03/12/2026 01:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## MOUZ vs 100 Thieves — 03/12 · 05:00
 
