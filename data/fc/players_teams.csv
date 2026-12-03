@@ -90463,3 +90463,63 @@ id,tournament_id,club1,club2,ht1,ht2
 2411845,263963,Shanghai Port,Shanghai Shenhua,1.0,3.0
 2411846,263963,Shanghai Shenhua,Shandong Taishan,0.0,2.0
 2411847,263963,Beijing Guoan,Chengdu Rongcheng,2.0,2.0
+2411918,263925,Bayern Munchen,Liverpool,2,0
+2411919,263925,Atleti,Real Madrid,0,2
+2411920,263925,Real Madrid,Bayern Munchen,2,0
+2411921,263925,Liverpool,Paris,0,1
+2411922,263925,Paris,Real Madrid,0,1
+2411923,263925,Bayern Munchen,Atleti,1,1
+2411924,263925,Atleti,Paris,0,1
+2411925,263925,Real Madrid,Liverpool,0,0
+2411926,263925,Liverpool,Atleti,1,0
+2411927,263925,Paris,Bayern Munchen,1,1
+2411928,263925,Liverpool,Bayern Munchen,,
+2411929,263925,Real Madrid,Atleti,,
+2411930,263925,Bayern Munchen,Real Madrid,,
+2411931,263925,Paris,Liverpool,,
+2411932,263925,Real Madrid,Paris,,
+2411933,263925,Atleti,Bayern Munchen,,
+2411934,263925,Paris,Atleti,,
+2411935,263925,Liverpool,Real Madrid,,
+2411936,263925,Atleti,Liverpool,,
+2411937,263925,Bayern Munchen,Paris,,
+2411848,263964,PSV,Ajax,2,0
+2411849,263964,Feyenoord,Twente,3,4
+2411850,263964,Twente,PSV,4,3
+2411851,263964,Ajax,AZ Alkmaar,3,0
+2411852,263964,AZ Alkmaar,Twente,2,3
+2411853,263964,PSV,Feyenoord,0,1
+2411854,263964,Feyenoord,AZ Alkmaar,1,1
+2411855,263964,Twente,Ajax,2,2
+2411856,263964,Ajax,Feyenoord,,
+2411857,263964,AZ Alkmaar,PSV,,
+2411858,263964,Ajax,PSV,,
+2411859,263964,Twente,Feyenoord,,
+2411860,263964,PSV,Twente,,
+2411861,263964,AZ Alkmaar,Ajax,,
+2411862,263964,Twente,AZ Alkmaar,,
+2411863,263964,Feyenoord,PSV,,
+2411864,263964,AZ Alkmaar,Feyenoord,,
+2411865,263964,Ajax,Twente,,
+2411866,263964,Feyenoord,Ajax,,
+2411867,263964,PSV,AZ Alkmaar,,
+2412450,263990,England,Spain,2,3
+2412451,263990,Argentina,France,0,4
+2412452,263990,France,England,3,1
+2412453,263990,Spain,Germany,2,0
+2412454,263990,Germany,France,3,1
+2412455,263990,England,Argentina,2,1
+2412456,263990,Argentina,Germany,0,0
+2412457,263990,France,Spain,0,0
+2412458,263990,Spain,Argentina,,
+2412459,263990,Germany,England,,
+2412460,263990,Spain,England,,
+2412461,263990,France,Argentina,,
+2412462,263990,England,France,,
+2412463,263990,Germany,Spain,,
+2412464,263990,France,Germany,,
+2412465,263990,Argentina,England,,
+2412466,263990,Germany,Argentina,,
+2412467,263990,Spain,France,,
+2412468,263990,Argentina,Spain,,
+2412469,263990,England,Germany,,

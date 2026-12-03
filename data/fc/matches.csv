@@ -90392,3 +90392,37 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2411919,2026-12-03T13:40:00Z,263925,Volta Champions League A,Senya,Sheva,2.0,4.0
 2411848,2026-12-03T13:40:00Z,263964,Eredivisie,kanufriev,ramzes,2.0,1.0
 2411849,2026-12-03T13:40:00Z,263964,Eredivisie,astroboy,dirowe,5.0,5.0
+2412576,2026-12-03T13:46:00Z,264005,FA Cup,Maslja,Bjela,2.0,3.0
+2412577,2026-12-03T13:46:00Z,264005,FA Cup,maggett0,Paka,4.0,3.0
+2412578,2026-12-03T13:58:00Z,264005,FA Cup,Bjela,maggett0,2.0,4.0
+2412579,2026-12-03T13:58:00Z,264005,FA Cup,Jokadinho,Maslja,4.0,3.0
+2411552,2026-12-03T13:49:00Z,263941,Champions League B,Uncle,mko1919,5.0,3.0
+2411553,2026-12-03T13:49:00Z,263941,Champions League B,Upcake22,Bomb1to,5.0,4.0
+2411554,2026-12-03T14:01:00Z,263941,Champions League B,mko1919,Upcake22,6.0,5.0
+2411555,2026-12-03T14:01:00Z,263941,Champions League B,KraftVK,Uncle,4.0,2.0
+2411556,2026-12-03T14:13:00Z,263941,Champions League B,Upcake22,KraftVK,3.0,3.0
+2411557,2026-12-03T14:13:00Z,263941,Champions League B,Bomb1to,mko1919,3.0,1.0
+2411650,2026-12-03T13:52:00Z,263959,LaLiga,dm1trena,Edwardson,2.0,0.0
+2411651,2026-12-03T13:52:00Z,263959,LaLiga,Jekunam,MeLToSik,1.0,1.0
+2411652,2026-12-03T14:04:00Z,263959,LaLiga,Edwardson,Jekunam,2.0,1.0
+2411653,2026-12-03T14:04:00Z,263959,LaLiga,DaVa,dm1trena,0.0,1.0
+2411654,2026-12-03T14:16:00Z,263959,LaLiga,Jekunam,DaVa,0.0,2.0
+2412452,2026-12-03T13:48:00Z,263990,International A 2x6,trisedmice,Bosko,4.0,3.0
+2412453,2026-12-03T13:48:00Z,263990,International A 2x6,Lufy,Piljar,4.0,1.0
+2412454,2026-12-03T14:06:00Z,263990,International A 2x6,Piljar,trisedmice,3.0,3.0
+2412455,2026-12-03T14:06:00Z,263990,International A 2x6,Bosko,aguuero,4.0,4.0
+2411920,2026-12-03T13:49:00Z,263925,Volta Champions League A,Sheva,Stasyan,3.0,2.0
+2411921,2026-12-03T13:49:00Z,263925,Volta Champions League A,Nemo,Kostolom89,0.0,3.0
+2411922,2026-12-03T13:58:00Z,263925,Volta Champions League A,Kostolom89,Sheva,2.0,4.0
+2411923,2026-12-03T13:58:00Z,263925,Volta Champions League A,Stasyan,Senya,1.0,3.0
+2411924,2026-12-03T14:07:00Z,263925,Volta Champions League A,Senya,Kostolom89,0.0,1.0
+2411925,2026-12-03T14:07:00Z,263925,Volta Champions League A,Sheva,Nemo,1.0,1.0
+2411926,2026-12-03T14:16:00Z,263925,Volta Champions League A,Nemo,Senya,3.0,0.0
+2411927,2026-12-03T14:16:00Z,263925,Volta Champions League A,Kostolom89,Stasyan,4.0,4.0
+2411850,2026-12-03T13:52:00Z,263964,Eredivisie,dirowe,kanufriev,5.0,4.0
+2411851,2026-12-03T13:52:00Z,263964,Eredivisie,ramzes,spirtes,4.0,2.0
+2411852,2026-12-03T14:04:00Z,263964,Eredivisie,spirtes,dirowe,3.0,4.0
+2411853,2026-12-03T14:04:00Z,263964,Eredivisie,kanufriev,astroboy,2.0,3.0
+2411854,2026-12-03T14:16:00Z,263964,Eredivisie,astroboy,spirtes,3.0,1.0
+2411855,2026-12-03T14:16:00Z,263964,Eredivisie,dirowe,ramzes,6.0,4.0
+2412580,2026-12-03T14:10:00Z,263995,Serie A,pecata1505,vivienne,1.0,3.0
