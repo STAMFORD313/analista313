@@ -90045,13 +90045,13 @@ id,tournament_id,club1,club2,ht1,ht2
 2412417,263989,Tottenham,Man City,,
 2412418,263989,Arsenal,Tottenham,,
 2412419,263989,Liverpool,Chelsea,,
-2412501,263999,Frankfurt,Leipzig,2,2
-2412503,263999,Bayern Munchen,Stuttgart,2,0
-2412504,263999,Stuttgart,Leipzig,1,3
-2412506,263999,Frankfurt,Stuttgart,4,0
-2412507,263999,Leipzig,Bayern Munchen,0,3
-2412508,263999,Bayern Munchen,Frankfurt,1,2
-2412509,263999,Stuttgart,B Dortmund,0,1
+2412501,263999,Frankfurt,Leipzig,2.0,2.0
+2412503,263999,Bayern Munchen,Stuttgart,2.0,0.0
+2412504,263999,Stuttgart,Leipzig,1.0,3.0
+2412506,263999,Frankfurt,Stuttgart,4.0,0.0
+2412507,263999,Leipzig,Bayern Munchen,0.0,3.0
+2412508,263999,Bayern Munchen,Frankfurt,1.0,2.0
+2412509,263999,Stuttgart,B Dortmund,0.0,1.0
 2412510,263999,Bayern Munchen,B Dortmund,,
 2412511,263999,Leipzig,Frankfurt,,
 2412512,263999,B Dortmund,Leipzig,,
@@ -90063,3 +90063,63 @@ id,tournament_id,club1,club2,ht1,ht2
 2412518,263999,Frankfurt,Bayern Munchen,,
 2412519,263999,B Dortmund,Stuttgart,,
 2412500,263999,B Dortmund,Bayern Munchen,,
+2411478,263938,Brazil,France,3,2
+2411479,263938,England,Spain,1,2
+2411480,263938,Spain,Brazil,2,2
+2411481,263938,France,Argentina,3,0
+2411482,263938,Argentina,Spain,0,2
+2411483,263938,Brazil,England,2,0
+2411484,263938,England,Argentina,3,2
+2411485,263938,Spain,France,2,2
+2411486,263938,France,England,3,2
+2411487,263938,Argentina,Brazil,5,2
+2411488,263938,France,Brazil,2,2
+2411489,263938,Spain,England,4,0
+2411490,263938,Brazil,Spain,,
+2411491,263938,Argentina,France,,
+2411492,263938,Spain,Argentina,,
+2411493,263938,England,Brazil,,
+2411494,263938,Argentina,England,,
+2411495,263938,France,Spain,,
+2411496,263938,England,France,,
+2411497,263938,Brazil,Argentina,,
+2411558,263949,Roma,Porto,1,1
+2411559,263949,Fenerbahce,Salzburg,0,0
+2411560,263949,Salzburg,Roma,1,1
+2411561,263949,Porto,Aston Villa,1,0
+2411562,263949,Aston Villa,Salzburg,1,4
+2411563,263949,Roma,Fenerbahce,0,2
+2411564,263949,Fenerbahce,Aston Villa,2,2
+2411565,263949,Salzburg,Porto,1,0
+2411566,263949,Porto,Fenerbahce,0,0
+2411567,263949,Aston Villa,Roma,1,1
+2411568,263949,Porto,Roma,,
+2411569,263949,Salzburg,Fenerbahce,,
+2411570,263949,Roma,Salzburg,,
+2411571,263949,Aston Villa,Porto,,
+2411572,263949,Salzburg,Aston Villa,,
+2411573,263949,Fenerbahce,Roma,,
+2411574,263949,Aston Villa,Fenerbahce,,
+2411575,263949,Porto,Salzburg,,
+2411576,263949,Fenerbahce,Porto,,
+2411577,263949,Roma,Aston Villa,,
+2411778,263967,Inter Miami CF,Atlanta United,2,1
+2411779,263967,LA Galaxy,Los Angeles FC,3,3
+2411780,263967,Los Angeles FC,Inter Miami CF,1,5
+2411782,263967,Seattle Sounders FC,Los Angeles FC,1,3
+2411783,263967,Inter Miami CF,LA Galaxy,1,1
+2411784,263967,LA Galaxy,Seattle Sounders FC,1,2
+2411785,263967,Los Angeles FC,Atlanta United,0,1
+2411786,263967,Atlanta United,LA Galaxy,3,1
+2411787,263967,Seattle Sounders FC,Inter Miami CF,2,1
+2411788,263967,Atlanta United,Inter Miami CF,1,0
+2411789,263967,Los Angeles FC,LA Galaxy,0,1
+2411790,263967,Inter Miami CF,Los Angeles FC,,
+2411791,263967,Seattle Sounders FC,Atlanta United,,
+2411792,263967,Los Angeles FC,Seattle Sounders FC,,
+2411793,263967,LA Galaxy,Inter Miami CF,,
+2411794,263967,Seattle Sounders FC,LA Galaxy,,
+2411795,263967,Atlanta United,Los Angeles FC,,
+2411796,263967,LA Galaxy,Atlanta United,,
+2411797,263967,Inter Miami CF,Seattle Sounders FC,,
+2411781,263967,Atlanta United,Seattle Sounders FC,,
