@@ -90363,3 +90363,53 @@ id,tournament_id,club1,club2,ht1,ht2
 2411835,263961,Shanghai Shenhua,Shanghai Port,,
 2411836,263961,Shandong Taishan,Shanghai Shenhua,,
 2411837,263961,Chengdu Rongcheng,Beijing Guoan,,
+2411458,263933,Roma,Juventus,2,3
+2412392,263933,Bologna,Sassuolo,2,1
+2411460,263933,Sassuolo,Roma,0,0
+2411461,263933,Juventus,Napoli,3,1
+2411462,263933,Napoli,Sassuolo,0,4
+2412393,263933,Roma,Bologna,4,1
+2412394,263933,Bologna,Napoli,2,0
+2411465,263933,Sassuolo,Juventus,3,0
+2412395,263933,Juventus,Bologna,2,1
+2411467,263933,Napoli,Roma,3,2
+2411468,263933,Juventus,Roma,3,1
+2412396,263933,Sassuolo,Bologna,1,2
+2411470,263933,Roma,Sassuolo,,
+2411471,263933,Napoli,Juventus,,
+2411472,263933,Sassuolo,Napoli,,
+2412397,263933,Bologna,Roma,,
+2412398,263933,Napoli,Bologna,,
+2411475,263933,Juventus,Sassuolo,,
+2412399,263933,Bologna,Juventus,,
+2411477,263933,Roma,Napoli,,
+2412440,263993,Atleti,Real Madrid,0,3
+2412441,263993,Bayern Munchen,Liverpool,2,0
+2412442,263993,Liverpool,Atleti,0,2
+2412443,263993,Real Madrid,Paris,4,3
+2412444,263993,Paris,Liverpool,3,1
+2412445,263993,Atleti,Bayern Munchen,3,0
+2412446,263993,Bayern Munchen,Paris,3,1
+2412447,263993,Liverpool,Real Madrid,2,2
+2412448,263993,Real Madrid,Bayern Munchen,,
+2412449,263993,Paris,Atleti,,
+2412560,264005,Nottm Forest,Aston Villa,1,1
+2412561,264005,Newcastle,Man Utd,1,2
+2412562,264005,Man Utd,Nottm Forest,0,5
+2412563,264005,Aston Villa,Brighton,3,0
+2412564,264005,Brighton,Man Utd,1,2
+2412565,264005,Nottm Forest,Newcastle,3,2
+2412566,264005,Newcastle,Brighton,1,1
+2412567,264005,Man Utd,Aston Villa,1,2
+2412568,264005,Aston Villa,Newcastle,,
+2412569,264005,Brighton,Nottm Forest,,
+2412570,264005,Aston Villa,Nottm Forest,,
+2412571,264005,Man Utd,Newcastle,,
+2412572,264005,Nottm Forest,Man Utd,,
+2412573,264005,Brighton,Aston Villa,,
+2412574,264005,Man Utd,Brighton,,
+2412575,264005,Newcastle,Nottm Forest,,
+2412576,264005,Brighton,Newcastle,,
+2412577,264005,Aston Villa,Man Utd,,
+2412578,264005,Newcastle,Aston Villa,,
+2412579,264005,Nottm Forest,Brighton,,
