@@ -5282,5 +5282,45 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261203153936035944",
+  "creada": "2026-12-03 15:39:36.035989+00:00",
+  "titulo": "Barrido · Combinada cuota 8.2",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-12-03 17:00:00+00:00",
+    "home": "HNK Rijeka",
+    "away": "Dinamo Zagreb",
+    "txt": "Gana Dinamo Zagreb",
+    "odds": 2.08,
+    "p": 0.4985
+   },
+   {
+    "code": null,
+    "start": "2026-12-03 19:00:00+00:00",
+    "home": "Lyngby",
+    "away": "FC Nordsjaelland",
+    "txt": "Gana FC Nordsjaelland",
+    "odds": 1.68,
+    "p": 0.6289
+   },
+   {
+    "code": null,
+    "start": "2026-12-04 11:00:00+00:00",
+    "home": "Marbelli",
+    "away": "Motril",
+    "txt": "Gana Motril",
+    "odds": 2.35,
+    "p": 0.4394
+   }
+  ],
+  "odds": 8.21,
+  "p": 0.13775482201,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
