@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 03/12/2026 22:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 03/12/2026 22:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Lufy vs aguuero — 03/12 · 22:32
+## w1nkos vs Lumix — 03/12 · 23:04
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Lufy** @ **2.48** (Unibet) · prob 46% vs casas 35% · ventaja +13%
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Lumix** @ **2.14** (Unibet) · prob 53% vs casas 41% · ventaja +14%
 
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 90.809 partidos)  
-Goles esperados: Lufy 4.53 · aguuero 4.41  
-Ganador: Lufy 46% · empate 15% · aguuero 39%  
-Total: más de 8.5 goles 54% · menos 46%  
-Hándicap Lufy: −1.5 32% · −2.5 21%  
+📊 **Escenarios** (Poisson por jugador, 90.833 partidos)  
+Goles esperados: w1nkos 2.88 · Lumix 3.40  
+Ganador: w1nkos 29% · empate 18% · Lumix 53%  
+Total: más de 6.5 goles 44% · menos 56%  
+Hándicap Lumix: −1.5 34% · −2.5 21%  
 🔎 **Claves**  
-• Forma: Lufy ❌➖❌✅✅ | aguuero ➖➖❌❌❌  
-• Partidos: Lufy 1076 | aguuero 194  
-• Liga: Champions League B 2x6  
-• Unibet: 1 2.48 · X 5.60 · 2 1.79 (sin margen 35%/16%/49%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.48 (+13%) · Paf España 2.48 (+13%)  
+• Forma: w1nkos ❌❌❌❌❌ | Lumix ❌❌✅✅✅  
+• Partidos: w1nkos 1533 | Lumix 1404  
+• Liga: LaLiga  
+• Unibet: 1 2.20 · X 4.40 · 2 2.14 (sin margen 40%/20%/41%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.14 (+14%) · Paf España 2.14 (+14%)  
 
-## Taz vs Lumix — 03/12 · 22:40
+## Grellz vs Nightxx — 03/12 · 23:07
 
-👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Lumix** @ **2.38** (Unibet) · prob 47% vs casas 36% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Nightxx** @ **2.70** (Unibet) · prob 43% vs casas 32% · ventaja +15%
+
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 90.833 partidos)  
+Goles esperados: Grellz 3.17 · Nightxx 3.43  
+Ganador: Grellz 39% · empate 18% · Nightxx 43%  
+Total: más de 6.5 goles 49% · menos 51%  
+Hándicap Nightxx: −1.5 31% · −2.5 19%  
+🔎 **Claves**  
+• Forma: Grellz ❌❌➖❌✅ | Nightxx ❌✅➖✅✅  
+• Partidos: Grellz 1341 | Nightxx 1239  
+• Liga: World Cup A  
+• Unibet: 1 1.83 · X 4.35 · 2 2.70 (sin margen 48%/20%/32%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.70 (+15%) · Paf España 2.70 (+15%)  
+
+## Kavviro vs Grellz — 03/12 · 23:19
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Kavviro** @ **1.93** (Unibet) · prob 58% vs casas 45% · ventaja +12%
 
 - ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 90.809 partidos)  
-Goles esperados: Taz 3.19 · Lumix 3.42  
-Ganador: Taz 35% · empate 18% · Lumix 47%  
-Total: más de 6.5 goles 49% · menos 51%  
-Hándicap Lumix: −1.5 31% · −2.5 18%  
-🔎 **Claves**  
-• Forma: Taz ❌❌✅❌✅ | Lumix ✅✅❌❌✅  
-• Partidos: Taz 1398 | Lumix 1402  
-• Liga: LaLiga  
-• Unibet: 1 2.12 · X 3.85 · 2 2.38 (sin margen 41%/23%/36%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.38 (+12%) · Paf España 2.38 (+12%)  
-
-## reddevil vs Kavviro — 03/12 · 22:43
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Kavviro** @ **1.29** (Unibet) · prob 86% vs casas 67% · ventaja +11%
-
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 90.809 partidos)  
-Goles esperados: reddevil 1.40 · Kavviro 4.05  
-Ganador: reddevil 5% · empate 9% · Kavviro 86%  
-Total: más de 5.5 goles 46% · menos 54%  
-Hándicap Kavviro: −1.5 68% · −2.5 51%  
+📊 **Escenarios** (Poisson por jugador, 90.833 partidos)  
+Goles esperados: Kavviro 2.69 · Grellz 1.83  
+Ganador: Kavviro 58% · empate 20% · Grellz 21%  
+Total: más de 4.5 goles 47% · menos 53%  
+Hándicap Kavviro: −1.5 37% · −2.5 21%  
 🔎 **Claves**  
-• Forma: reddevil ❌❌❌✅✅ | Kavviro ✅✅➖✅❌  
-• Partidos: reddevil 295 | Kavviro 1277  
+• Forma: Kavviro ✅❌✅✅✅ | Grellz ❌❌➖❌✅  
+• Partidos: Kavviro 1280 | Grellz 1341  
 • Liga: World Cup A  
-• Unibet: 1 5.40 · X 5.20 · 2 1.29 (sin margen 16%/17%/67%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.29 (+11%) · Paf España 1.29 (+11%)  
+• Unibet: 1 1.93 · X 4.10 · 2 2.60 (sin margen 45%/21%/34%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.93 (+12%) · Paf España 1.93 (+12%)  
 
