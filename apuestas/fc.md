@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 03/12/2026 17:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 03/12/2026 18:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## marto1505 vs pecata1505 — 03/12 · 18:08
+## kanufriev vs spirtes — 03/12 · 18:38
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Empate** @ **5.60** (Unibet) · prob 20% vs casas 16% · ventaja +13%
+👀 candidata · 🎮⚽ FC 27 · A-League · **Gana kanufriev** @ **2.20** (Unibet) · prob 61% vs casas 40% · ventaja +34%
 
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 90.565 partidos)  
-Goles esperados: marto1505 2.53 · pecata1505 2.92  
-Ganador: marto1505 34% · empate 20% · pecata1505 46%  
-Total: más de 5.5 goles 46% · menos 54%  
-Hándicap pecata1505: −1.5 31% · −2.5 18%  
-🔎 **Claves**  
-• Forma: marto1505 ❌❌❌❌❌ | pecata1505 ➖✅❌❌✅  
-• Partidos: marto1505 249 | pecata1505 250  
-• Liga: World Cup B  
-• Unibet: 1 2.75 · X 5.60 · 2 1.68 (sin margen 32%/16%/52%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.60 (+13%) · Paf España 5.60 (+13%)  
-
-## dirowe vs spirtes — 03/12 · 18:14
-
-👀 candidata · 🎮⚽ FC 27 · A-League · **Gana dirowe** @ **1.71** (Unibet) · prob 70% vs casas 51% · ventaja +19%
-
-- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 90.565 partidos)  
-Goles esperados: dirowe 3.68 · spirtes 2.77  
-Ganador: dirowe 70% · empate 15% · spirtes 16%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap dirowe: −1.5 40% · −2.5 26%  
-🔎 **Claves**  
-• Forma: dirowe ✅❌✅✅❌ | spirtes ❌➖❌➖✅  
-• Partidos: dirowe 1260 | spirtes 1596  
-• Liga: A-League  
-• Unibet: 1 1.71 · X 5.50 · 2 2.70 (sin margen 51%/16%/33%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.71 (+19%) · Paf España 1.71 (+19%)  
-
-## Piljar vs trisedmice — 03/12 · 18:26
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Piljar** @ **2.75** (Unibet) · prob 39% vs casas 32% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +34% (mín. 17% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 90.565 partidos)  
-Goles esperados: Piljar 3.76 · trisedmice 3.71  
-Ganador: Piljar 39% · empate 17% · trisedmice 44%  
-Total: más de 7.5 goles 47% · menos 53%  
-Hándicap Piljar: −1.5 29% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 90.593 partidos)  
+Goles esperados: kanufriev 3.20 · spirtes 2.66  
+Ganador: kanufriev 61% · empate 17% · spirtes 22%  
+Total: más de 5.5 goles 53% · menos 47%  
+Hándicap kanufriev: −1.5 34% · −2.5 20%  
 🔎 **Claves**  
-• Forma: Piljar ✅➖❌✅❌ | trisedmice ✅✅✅✅❌  
-• Partidos: Piljar 764 | trisedmice 166  
+• Forma: kanufriev ❌❌❌❌❌ | spirtes ❌➖✅❌❌  
+• Partidos: kanufriev 323 | spirtes 1598  
+• Liga: A-League  
+• Unibet: 1 2.20 · X 4.60 · 2 2.12 (sin margen 40%/19%/41%) · ventaja +34%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.20 (+34%) · Paf España 2.20 (+34%)  
+
+## hit vs Animal — 03/12 · 18:38
+
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana hit** @ **2.65** (Unibet) · prob 42% vs casas 33% · ventaja +11%
+
+- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 90.593 partidos)  
+Goles esperados: hit 3.00 · Animal 2.94  
+Ganador: hit 42% · empate 19% · Animal 39%  
+Total: más de 5.5 goles 55% · menos 45%  
+Hándicap hit: −1.5 27% · −2.5 15%  
+🔎 **Claves**  
+• Forma: hit ➖➖✅✅✅ | Animal ➖❌❌❌➖  
+• Partidos: hit 944 | Animal 1043  
+• Liga: Super Lig  
+• Unibet: 1 2.65 · X 2.75 · 2 2.40 (sin margen 33%/31%/36%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.65 (+11%) · Paf España 2.65 (+11%)  
+
+## trisedmice vs Lufy — 03/12 · 18:44
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Lufy** @ **4.90** (Unibet) · prob 24% vs casas 18% · ventaja +17%
+
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 90.593 partidos)  
+Goles esperados: trisedmice 4.65 · Lufy 3.48  
+Ganador: trisedmice 62% · empate 15% · Lufy 24%  
+Total: más de 8.5 goles 42% · menos 58%  
+Hándicap trisedmice: −1.5 45% · −2.5 31%  
+🔎 **Claves**  
+• Forma: trisedmice ✅✅❌✅✅ | Lufy ➖✅✅➖➖  
+• Partidos: trisedmice 168 | Lufy 1067  
 • Liga: Champions League B 2x6  
-• Unibet: 1 2.75 · X 5.20 · 2 1.72 (sin margen 32%/17%/51%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.75 (+7%) · Paf España 2.75 (+7%)  
+• Unibet: 1 1.22 · X 8.00 · 2 4.90 (sin margen 71%/11%/18%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.90 (+17%) · Paf España 4.90 (+17%)  
 
