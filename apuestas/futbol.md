@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 03/12/2026 02:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Toluca vs Cruz Azul — 03/12 · 03:00
-
-👀 candidata · 🇲🇽 Liga MX · **Gana Toluca** @ **2.15** (Bet365) · prob 45% vs casas 45% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.80 - 1.39)  
-1 41% · X 27% · 2 32%  
-1X 68% · X2 59% · 12 73%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 7% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Toluca ➖✅❌✅➖ | Cruz Azul ✅✅❌✅➖  
-• H2H: 33 desde 2012: 10V-10E-13D · 2.7 goles/partido · +2.5 en 45%  
-• Bajas: Toluca: sin bajas; Cruz Azul: 1 fuera, 0 duda (Cristian Jimenez)  
-• Favorito de las casas: Toluca @ 2.15  
+Actualizado 03/12/2026 03:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## San Jose Earthquakes vs Houston Dynamo — 03/12 · 04:00
 
