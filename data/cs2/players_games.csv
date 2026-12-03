@@ -35319,3 +35319,5 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 194571,134609,gamerlegion-vs-saw-03-12-2026-1,2026-12-03T17:20:00.000+00:00,b,3,6287,Journey Winter 2026,594,312,GamerLegion,SAW,1,de_nuke,312,13.0,11.0
 195233,134993,ex-astral-vs-spectre-esports-03-12-2026,2026-12-03T18:00:00.000+00:00,b,3,5631,CCT Europe 2026 Series 16,25939,25932,ex-ASTRAL,Spectre Esports,2,de_mirage,25932,13.0,4.0
 195234,134993,ex-astral-vs-spectre-esports-03-12-2026,2026-12-03T18:00:00.000+00:00,b,3,5631,CCT Europe 2026 Series 16,25939,25932,ex-ASTRAL,Spectre Esports,1,de_ancient,25932,13.0,2.0
+194381,134546,butterfly-vs-noir-verse-03-12-2026,2026-12-03T18:15:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,24855,24506,Butterfly,Noir Verse,2,de_dust2,24506,16.0,12.0
+194382,134546,butterfly-vs-noir-verse-03-12-2026,2026-12-03T18:15:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,24855,24506,Butterfly,Noir Verse,1,de_ancient,24506,13.0,6.0
