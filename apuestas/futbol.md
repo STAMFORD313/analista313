@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 03/12/2026 22:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 03/12/2026 23:31 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Monterrey vs Guadalajara Chivas — 04/12 · 04:00
 

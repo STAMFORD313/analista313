@@ -90883,18 +90883,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2412657,263998,Barcelona,Atleti,,
 2412658,263998,Villarreal,Barcelona,,
 2412659,263998,Real Madrid,Athletic Club,,
-2412780,263945,Brazil,Argentina,0,2
-2412781,263945,Spain,England,1,3
-2412782,263945,England,Brazil,1,2
-2412783,263945,Argentina,France,3,1
-2412784,263945,France,England,4,4
-2412785,263945,Brazil,Spain,2,4
-2412786,263945,Spain,France,3,1
-2412787,263945,England,Argentina,3,2
-2412788,263945,Argentina,Spain,0,1
-2412789,263945,France,Brazil,2,0
-2412790,263945,Argentina,Brazil,0,0
-2412791,263945,England,Spain,0,0
+2412780,263945,Brazil,Argentina,0.0,2.0
+2412781,263945,Spain,England,1.0,3.0
+2412782,263945,England,Brazil,1.0,2.0
+2412783,263945,Argentina,France,3.0,1.0
+2412784,263945,France,England,4.0,4.0
+2412785,263945,Brazil,Spain,2.0,4.0
+2412786,263945,Spain,France,3.0,1.0
+2412787,263945,England,Argentina,3.0,2.0
+2412788,263945,Argentina,Spain,0.0,1.0
+2412789,263945,France,Brazil,2.0,0.0
+2412790,263945,Argentina,Brazil,0.0,0.0
+2412791,263945,England,Spain,0.0,0.0
 2412792,263945,Brazil,England,,
 2412793,263945,France,Argentina,,
 2412794,263945,England,France,,
@@ -90903,14 +90903,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2412797,263945,Argentina,England,,
 2412798,263945,Spain,Argentina,,
 2412799,263945,Brazil,France,,
-2411658,263953,Benfica,Vitoria SC,0,0
-2411659,263953,Porto,Braga,0,0
-2411660,263953,Braga,Benfica,0,4
-2411661,263953,Vitoria SC,Sporting CP,3,4
-2411662,263953,Sporting CP,Braga,2,1
-2411663,263953,Benfica,Porto,1,0
-2411664,263953,Porto,Sporting CP,0,1
-2411665,263953,Braga,Vitoria SC,1,1
+2411658,263953,Benfica,Vitoria SC,0.0,0.0
+2411659,263953,Porto,Braga,0.0,0.0
+2411660,263953,Braga,Benfica,0.0,4.0
+2411661,263953,Vitoria SC,Sporting CP,3.0,4.0
+2411662,263953,Sporting CP,Braga,2.0,1.0
+2411663,263953,Benfica,Porto,1.0,0.0
+2411664,263953,Porto,Sporting CP,0.0,1.0
+2411665,263953,Braga,Vitoria SC,1.0,1.0
 2411666,263953,Vitoria SC,Porto,,
 2411667,263953,Sporting CP,Benfica,,
 2411668,263953,Vitoria SC,Benfica,,

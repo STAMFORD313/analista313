@@ -22027,4 +22027,8 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 34499,135334,legion_dota2-vs-team-tidebound-03-12-2026,2026-12-03T18:00:00.000+00:00,s,3,6125,DreamLeague Season 30,25401,19053,LEGION,Team Tidebound,1,,25401,32,23
 34498,135334,legion_dota2-vs-team-tidebound-03-12-2026,2026-12-03T18:00:00.000+00:00,s,3,6125,DreamLeague Season 30,25401,19053,LEGION,Team Tidebound,2,,19053,43,16
 34508,135337,froglings-vs-yellow-submarine-03-12-2026,2026-12-03T18:00:00.000+00:00,s,3,6125,DreamLeague Season 30,25665,16486,Froglings,Yellow Submarine,1,,16486,41,21
+34505,135336,team-resilience-vs-cyberhero-03-12-2026,2026-12-03T18:10:00.000+00:00,s,3,6125,DreamLeague Season 30,23196,25398,Team Resilience,CyberHero,1,,25398,39,33
+34504,135336,team-resilience-vs-cyberhero-03-12-2026,2026-12-03T18:10:00.000+00:00,s,3,6125,DreamLeague Season 30,23196,25398,Team Resilience,CyberHero,2,,23196,30,23
+34364,135127,hokori-vs-old-blood-03-12-2026,2026-12-03T18:15:00.000+00:00,b,3,6306,Esports Pro Circuit Season 4,15828,25455,Hokori,old blood,1,,25455,42,33
+34363,135127,hokori-vs-old-blood-03-12-2026,2026-12-03T18:15:00.000+00:00,b,3,6306,Esports Pro Circuit Season 4,15828,25455,Hokori,old blood,2,,15828,56,38
 34502,135335,team-yandex-vs-playtime-03-12-2026,2026-12-03T18:30:00.000+00:00,s,3,6125,DreamLeague Season 30,20951,22354,Team Yandex,PlayTime,1,,20951,37,26
