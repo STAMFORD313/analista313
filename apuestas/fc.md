@@ -1,61 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 03/12/2026 04:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 03/12/2026 05:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Totti vs Lumix — 03/12 · 04:56
+## rostyk vs k0mych — 03/12 · 05:32
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Lumix** @ **1.98** (Unibet) · prob 57% vs casas 44% · ventaja +13%
+👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana rostyk** @ **1.68** (Unibet) · prob 63% vs casas 52% · ventaja +5%
 
-- ✅ Valor: ventaja +13% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 89.878 partidos)  
-Goles esperados: Totti 2.50 · Lumix 3.31  
-Ganador: Totti 25% · empate 18% · Lumix 57%  
-Total: más de 5.5 goles 52% · menos 48%  
-Hándicap Lumix: −1.5 38% · −2.5 24%  
+📊 **Escenarios** (Poisson por jugador, 89.904 partidos)  
+Goles esperados: rostyk 5.42 · k0mych 4.19  
+Ganador: rostyk 63% · empate 13% · k0mych 24%  
+Total: más de 9.5 goles 49% · menos 51%  
+Hándicap rostyk: −1.5 46% · −2.5 34%  
 🔎 **Claves**  
-• Forma: Totti ✅✅❌✅➖ | Lumix ✅✅✅➖➖  
-• Partidos: Totti 1385 | Lumix 1393  
-• Liga: Champions League B  
-• Unibet: 1 2.80 · X 3.45 · 2 1.98 (sin margen 31%/25%/44%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.98 (+13%) · Paf España 1.98 (+13%)  
+• Forma: rostyk ❌❌✅✅✅ | k0mych ❌❌✅❌❌  
+• Partidos: rostyk 476 | k0mych 519  
+• Liga: LaLiga 2x6  
+• Unibet: 1 1.68 · X 6.00 · 2 2.65 (sin margen 52%/15%/33%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.68 (+5%) · Paf España 1.68 (+5%)  
 
-## Grellz vs Kavviro — 03/12 · 04:59
+## R0ge vs Inquisitor — 03/12 · 05:38
 
-👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Gana Kavviro** @ **2.05** (Unibet) · prob 59% vs casas 42% · ventaja +20%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Inquisitor** @ **2.32** (Unibet) · prob 46% vs casas 37% · ventaja +7%
 
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 89.878 partidos)  
-Goles esperados: Grellz 1.86 · Kavviro 2.63  
-Ganador: Grellz 21% · empate 20% · Kavviro 59%  
-Total: más de 4.5 goles 47% · menos 53%  
-Hándicap Kavviro: −1.5 35% · −2.5 20%  
+📊 **Escenarios** (Poisson por jugador, 89.904 partidos)  
+Goles esperados: R0ge 1.88 · Inquisitor 2.25  
+Ganador: R0ge 30% · empate 23% · Inquisitor 46%  
+Total: más de 4.5 goles 40% · menos 60%  
+Hándicap Inquisitor: −1.5 28% · −2.5 14%  
 🔎 **Claves**  
-• Forma: Grellz ➖❌✅✅❌ | Kavviro ➖✅✅✅➖  
-• Partidos: Grellz 1329 | Kavviro 1268  
-• Liga: Club World Cup  
-• Unibet: 1 2.48 · X 3.85 · 2 2.05 (sin margen 35%/23%/42%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.05 (+20%) · Paf España 2.05 (+20%)  
-
-## Lumix vs Hyper — 03/12 · 05:08
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Lumix** @ **1.91** (Unibet) · prob 56% vs casas 46% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 89.878 partidos)  
-Goles esperados: Lumix 3.95 · Hyper 3.03  
-Ganador: Lumix 56% · empate 17% · Hyper 28%  
-Total: más de 6.5 goles 55% · menos 45%  
-Hándicap Lumix: −1.5 41% · −2.5 27%  
-🔎 **Claves**  
-• Forma: Lumix ✅✅✅➖➖ | Hyper ➖❌❌❌❌  
-• Partidos: Lumix 1393 | Hyper 888  
-• Liga: Champions League B  
-• Unibet: 1 1.91 · X 3.65 · 2 2.85 (sin margen 46%/24%/31%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.91 (+6%) · Paf España 1.91 (+6%)  
+• Forma: R0ge ❌❌➖➖❌ | Inquisitor ➖❌➖❌✅  
+• Partidos: R0ge 823 | Inquisitor 960  
+• Liga: Serie A  
+• Unibet: 1 2.60 · X 2.95 · 2 2.32 (sin margen 33%/29%/37%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.32 (+7%) · Paf España 2.32 (+7%)  
 
