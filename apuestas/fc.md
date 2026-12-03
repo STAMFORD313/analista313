@@ -1,63 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 03/12/2026 19:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## aguuero vs Bosko — 03/12 · 20:06
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Bosko** @ **2.70** (Unibet) · prob 39% vs casas 32% · ventaja +5%
-
-- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 90.667 partidos)  
-Goles esperados: aguuero 4.25 · Bosko 3.98  
-Ganador: aguuero 45% · empate 16% · Bosko 39%  
-Total: más de 8.5 goles 44% · menos 56%  
-Hándicap aguuero: −1.5 33% · −2.5 21%  
-🔎 **Claves**  
-• Forma: aguuero ❌❌✅✅❌ | Bosko ➖❌✅➖✅  
-• Partidos: aguuero 188 | Bosko 854  
-• Liga: Champions League B 2x6  
-• Unibet: 1 1.74 · X 5.10 · 2 2.70 (sin margen 50%/17%/32%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.70 (+5%) · Paf España 2.70 (+5%)  
-
-## ramzes vs kanufriev — 03/12 · 20:10
-
-👀 candidata · 🎮⚽ FC 27 · Copa America · **Empate** @ **6.25** (Unibet) · prob 19% vs casas 14% · ventaja +17%
-
-- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 90.647 partidos)  
-Goles esperados: ramzes 2.84 · kanufriev 3.36  
-Ganador: ramzes 36% · empate 19% · kanufriev 45%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap kanufriev: −1.5 34% · −2.5 21%  
-🔎 **Claves**  
-• Forma: ramzes ✅✅✅❌✅ | kanufriev ❌❌❌✅❌  
-• Partidos: ramzes 1381 | kanufriev 325  
-• Liga: Copa America  
-• Unibet: 1 2.30 · X 6.25 · 2 1.84 (sin margen 38%/14%/48%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.25 (+17%) · Paf España 6.25 (+17%)  
-
-## Dov1n vs marto1505 — 03/12 · 20:16
-
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Dov1n** @ **1.49** (Unibet) · prob 74% vs casas 59% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 90.647 partidos)  
-Goles esperados: Dov1n 4.44 · marto1505 2.56  
-Ganador: Dov1n 74% · empate 13% · marto1505 13%  
-Total: más de 6.5 goles 55% · menos 45%  
-Hándicap Dov1n: −1.5 55% · −2.5 40%  
-🔎 **Claves**  
-• Forma: Dov1n ❌❌✅✅➖ | marto1505 ❌❌❌❌❌  
-• Partidos: Dov1n 1336 | marto1505 255  
-• Liga: Europa League  
-• Unibet: 1 1.49 · X 5.40 · 2 3.60 (sin margen 59%/16%/24%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.49 (+10%) · Paf España 1.49 (+10%)  
+Actualizado 03/12/2026 20:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## hit vs chevare — 03/12 · 20:34
 
@@ -77,4 +20,61 @@ Hándicap hit: −1.5 26% · −2.5 14%
 • Liga: Premier League  
 • Unibet: 1 2.75 · X 3.00 · 2 2.17 (sin margen 31%/29%/40%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.75 (+27%) · Paf España 2.75 (+27%)  
+
+## Maki vs hit — 03/12 · 20:46
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana hit** @ **2.60** (Unibet) · prob 53% vs casas 34% · ventaja +38%
+
+- ❌ Valor: ventaja +38% (mín. 18% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 90.693 partidos)  
+Goles esperados: Maki 3.14 · hit 3.55  
+Ganador: Maki 30% · empate 17% · hit 53%  
+Total: más de 6.5 goles 50% · menos 50%  
+Hándicap hit: −1.5 33% · −2.5 20%  
+🔎 **Claves**  
+• Forma: Maki ❌✅❌❌❌ | hit ❌➖✅✅✅  
+• Partidos: Maki 1020 | hit 950  
+• Liga: Premier League  
+• Unibet: 1 1.95 · X 4.00 · 2 2.60 (sin margen 45%/22%/34%) · ventaja +38%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.60 (+38%) · Paf España 2.60 (+38%)  
+
+## marto1505 vs vivienne — 03/12 · 20:52
+
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana vivienne** @ **1.57** (Unibet) · prob 74% vs casas 56% · ventaja +16%
+
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 90.693 partidos)  
+Goles esperados: marto1505 2.29 · vivienne 4.14  
+Ganador: marto1505 13% · empate 13% · vivienne 74%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap vivienne: −1.5 55% · −2.5 39%  
+🔎 **Claves**  
+• Forma: marto1505 ❌❌❌❌❌ | vivienne ✅➖➖✅✅  
+• Partidos: marto1505 257 | vivienne 1164  
+• Liga: Europa League  
+• Unibet: 1 3.25 · X 5.20 · 2 1.57 (sin margen 27%/17%/56%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.57 (+16%) · Paf España 1.57 (+16%)  
+
+## hit vs Animal — 03/12 · 20:58
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana hit** @ **3.05** (Unibet) · prob 48% vs casas 28% · ventaja +45%
+
+- ❌ Valor: ventaja +45% (mín. 20% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 90.693 partidos)  
+Goles esperados: hit 3.09 · Animal 2.93  
+Ganador: hit 48% · empate 19% · Animal 33%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap hit: −1.5 29% · −2.5 16%  
+🔎 **Claves**  
+• Forma: hit ❌➖✅✅✅ | Animal ✅❌❌❌❌  
+• Partidos: hit 950 | Animal 1049  
+• Liga: Premier League  
+• Unibet: 1 3.05 · X 2.85 · 2 2.12 (sin margen 28%/30%/41%) · ventaja +45%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.05 (+45%) · Paf España 3.05 (+45%)  
 

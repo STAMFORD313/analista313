@@ -90723,14 +90723,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2412487,263992,B Dortmund,Sporting CP,,
 2412488,263992,Man City,B Dortmund,,
 2412489,263992,Juventus,Arsenal,,
-2411888,263960,Ecuador,Argentina,0,1
-2411889,263960,Colombia,Brazil,0,1
-2411890,263960,Brazil,Ecuador,1,1
-2411891,263960,Argentina,Uruguay,2,1
-2411892,263960,Uruguay,Brazil,4,1
-2411893,263960,Ecuador,Colombia,1,3
-2411894,263960,Colombia,Uruguay,2,1
-2411895,263960,Brazil,Argentina,2,1
+2411888,263960,Ecuador,Argentina,0.0,1.0
+2411889,263960,Colombia,Brazil,0.0,1.0
+2411890,263960,Brazil,Ecuador,1.0,1.0
+2411891,263960,Argentina,Uruguay,2.0,1.0
+2411892,263960,Uruguay,Brazil,4.0,1.0
+2411893,263960,Ecuador,Colombia,1.0,3.0
+2411894,263960,Colombia,Uruguay,2.0,1.0
+2411895,263960,Brazil,Argentina,2.0,1.0
 2411896,263960,Argentina,Colombia,,
 2411897,263960,Uruguay,Ecuador,,
 2411898,263960,Argentina,Ecuador,,
@@ -90743,3 +90743,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2411905,263960,Argentina,Brazil,,
 2411906,263960,Colombia,Argentina,,
 2411907,263960,Ecuador,Uruguay,,
+2412620,263997,Salzburg,Fenerbahce,0,0
+2412621,263997,Porto,Aston Villa,0,1
+2412622,263997,Aston Villa,Salzburg,2,1
+2412623,263997,Fenerbahce,Roma,1,1
+2412624,263997,Roma,Aston Villa,0,0
+2412625,263997,Salzburg,Porto,0,1
+2412626,263997,Porto,Roma,3,1
+2412627,263997,Aston Villa,Fenerbahce,1,0
+2412628,263997,Fenerbahce,Porto,,
+2412629,263997,Roma,Salzburg,,
+2412630,263997,Fenerbahce,Salzburg,,
+2412631,263997,Aston Villa,Porto,,
+2412632,263997,Salzburg,Aston Villa,,
+2412633,263997,Roma,Fenerbahce,,
+2412634,263997,Aston Villa,Roma,,
+2412635,263997,Porto,Salzburg,,
+2412636,263997,Roma,Porto,,
+2412637,263997,Fenerbahce,Aston Villa,,
+2412638,263997,Porto,Fenerbahce,,
+2412639,263997,Salzburg,Roma,,
