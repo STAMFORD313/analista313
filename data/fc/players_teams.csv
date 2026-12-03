@@ -90363,18 +90363,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2411835,263961,Shanghai Shenhua,Shanghai Port,,
 2411836,263961,Shandong Taishan,Shanghai Shenhua,,
 2411837,263961,Chengdu Rongcheng,Beijing Guoan,,
-2411458,263933,Roma,Juventus,2,3
-2412392,263933,Bologna,Sassuolo,2,1
-2411460,263933,Sassuolo,Roma,0,0
-2411461,263933,Juventus,Napoli,3,1
-2411462,263933,Napoli,Sassuolo,0,4
-2412393,263933,Roma,Bologna,4,1
-2412394,263933,Bologna,Napoli,2,0
-2411465,263933,Sassuolo,Juventus,3,0
-2412395,263933,Juventus,Bologna,2,1
-2411467,263933,Napoli,Roma,3,2
-2411468,263933,Juventus,Roma,3,1
-2412396,263933,Sassuolo,Bologna,1,2
+2411458,263933,Roma,Juventus,2.0,3.0
+2412392,263933,Bologna,Sassuolo,2.0,1.0
+2411460,263933,Sassuolo,Roma,0.0,0.0
+2411461,263933,Juventus,Napoli,3.0,1.0
+2411462,263933,Napoli,Sassuolo,0.0,4.0
+2412393,263933,Roma,Bologna,4.0,1.0
+2412394,263933,Bologna,Napoli,2.0,0.0
+2411465,263933,Sassuolo,Juventus,3.0,0.0
+2412395,263933,Juventus,Bologna,2.0,1.0
+2411467,263933,Napoli,Roma,3.0,2.0
+2411468,263933,Juventus,Roma,3.0,1.0
+2412396,263933,Sassuolo,Bologna,1.0,2.0
 2411470,263933,Roma,Sassuolo,,
 2411471,263933,Napoli,Juventus,,
 2411472,263933,Sassuolo,Napoli,,
@@ -90383,24 +90383,24 @@ id,tournament_id,club1,club2,ht1,ht2
 2411475,263933,Juventus,Sassuolo,,
 2412399,263933,Bologna,Juventus,,
 2411477,263933,Roma,Napoli,,
-2412440,263993,Atleti,Real Madrid,0,3
-2412441,263993,Bayern Munchen,Liverpool,2,0
-2412442,263993,Liverpool,Atleti,0,2
-2412443,263993,Real Madrid,Paris,4,3
-2412444,263993,Paris,Liverpool,3,1
-2412445,263993,Atleti,Bayern Munchen,3,0
-2412446,263993,Bayern Munchen,Paris,3,1
-2412447,263993,Liverpool,Real Madrid,2,2
+2412440,263993,Atleti,Real Madrid,0.0,3.0
+2412441,263993,Bayern Munchen,Liverpool,2.0,0.0
+2412442,263993,Liverpool,Atleti,0.0,2.0
+2412443,263993,Real Madrid,Paris,4.0,3.0
+2412444,263993,Paris,Liverpool,3.0,1.0
+2412445,263993,Atleti,Bayern Munchen,3.0,0.0
+2412446,263993,Bayern Munchen,Paris,3.0,1.0
+2412447,263993,Liverpool,Real Madrid,2.0,2.0
 2412448,263993,Real Madrid,Bayern Munchen,,
 2412449,263993,Paris,Atleti,,
-2412560,264005,Nottm Forest,Aston Villa,1,1
-2412561,264005,Newcastle,Man Utd,1,2
-2412562,264005,Man Utd,Nottm Forest,0,5
-2412563,264005,Aston Villa,Brighton,3,0
-2412564,264005,Brighton,Man Utd,1,2
-2412565,264005,Nottm Forest,Newcastle,3,2
-2412566,264005,Newcastle,Brighton,1,1
-2412567,264005,Man Utd,Aston Villa,1,2
+2412560,264005,Nottm Forest,Aston Villa,1.0,1.0
+2412561,264005,Newcastle,Man Utd,1.0,2.0
+2412562,264005,Man Utd,Nottm Forest,0.0,5.0
+2412563,264005,Aston Villa,Brighton,3.0,0.0
+2412564,264005,Brighton,Man Utd,1.0,2.0
+2412565,264005,Nottm Forest,Newcastle,3.0,2.0
+2412566,264005,Newcastle,Brighton,1.0,1.0
+2412567,264005,Man Utd,Aston Villa,1.0,2.0
 2412568,264005,Aston Villa,Newcastle,,
 2412569,264005,Brighton,Nottm Forest,,
 2412570,264005,Aston Villa,Nottm Forest,,
@@ -90413,3 +90413,53 @@ id,tournament_id,club1,club2,ht1,ht2
 2412577,264005,Aston Villa,Man Utd,,
 2412578,264005,Newcastle,Aston Villa,,
 2412579,264005,Nottm Forest,Brighton,,
+2411538,263941,B Dortmund,Man City,1,2
+2411539,263941,Juventus,Arsenal,1,2
+2411540,263941,Arsenal,B Dortmund,1,3
+2411541,263941,Man City,Sporting CP,2,0
+2411542,263941,Sporting CP,Arsenal,1,2
+2411543,263941,B Dortmund,Juventus,2,1
+2411544,263941,Juventus,Sporting CP,3,1
+2411545,263941,Arsenal,Man City,2,0
+2411546,263941,Man City,Juventus,0,1
+2411547,263941,Sporting CP,B Dortmund,0,1
+2411548,263941,Man City,B Dortmund,,
+2411549,263941,Arsenal,Juventus,,
+2411550,263941,B Dortmund,Arsenal,,
+2411551,263941,Sporting CP,Man City,,
+2411552,263941,Arsenal,Sporting CP,,
+2411553,263941,Juventus,B Dortmund,,
+2411554,263941,Sporting CP,Juventus,,
+2411555,263941,Man City,Arsenal,,
+2411556,263941,Juventus,Man City,,
+2411557,263941,B Dortmund,Sporting CP,,
+2411638,263959,Barcelona,Athletic Club,1,1
+2411639,263959,Villarreal,Atleti,1,1
+2411640,263959,Atleti,Barcelona,2,1
+2411641,263959,Athletic Club,Real Madrid,0,1
+2411642,263959,Real Madrid,Atleti,1,0
+2411643,263959,Barcelona,Villarreal,1,0
+2411644,263959,Villarreal,Real Madrid,1,1
+2411645,263959,Atleti,Athletic Club,1,1
+2411646,263959,Athletic Club,Villarreal,,
+2411647,263959,Real Madrid,Barcelona,,
+2411648,263959,Athletic Club,Barcelona,,
+2411649,263959,Atleti,Villarreal,,
+2411650,263959,Barcelona,Atleti,,
+2411651,263959,Real Madrid,Athletic Club,,
+2411652,263959,Atleti,Real Madrid,,
+2411653,263959,Villarreal,Barcelona,,
+2411654,263959,Real Madrid,Villarreal,,
+2411655,263959,Athletic Club,Atleti,,
+2411656,263959,Villarreal,Athletic Club,,
+2411657,263959,Barcelona,Real Madrid,,
+2411838,263963,Chengdu Rongcheng,Shanghai Shenhua,2,2
+2411839,263963,Shandong Taishan,Shanghai Port,1,0
+2411840,263963,Shanghai Port,Chengdu Rongcheng,0,2
+2411841,263963,Shanghai Shenhua,Beijing Guoan,0,0
+2411842,263963,Beijing Guoan,Shanghai Port,2,4
+2411843,263963,Chengdu Rongcheng,Shandong Taishan,0,3
+2411844,263963,Shandong Taishan,Beijing Guoan,4,2
+2411845,263963,Shanghai Port,Shanghai Shenhua,1,3
+2411846,263963,Shanghai Shenhua,Shandong Taishan,0,2
+2411847,263963,Beijing Guoan,Chengdu Rongcheng,2,2
