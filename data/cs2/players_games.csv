@@ -35282,3 +35282,5 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 194125,134441,mouz-cs2-vs-100-thieves-03-12-2026,2026-12-03T04:00:00.000+00:00,s,3,4226,PGL Major Singapore 2026,765,464,MOUZ,100 Thieves,1,de_dust2,765,13.0,9.0
 194132,134444,spirit-vs-nemiga-03-12-2026,2026-12-03T04:00:00.000+00:00,s,3,4226,PGL Major Singapore 2026,654,655,Spirit,Nemiga,2,de_nuke,654,16.0,12.0
 194133,134444,spirit-vs-nemiga-03-12-2026,2026-12-03T04:00:00.000+00:00,s,3,4226,PGL Major Singapore 2026,654,655,Spirit,Nemiga,1,de_cache,654,13.0,8.0
+194142,134447,fut-cs2-vs-g2-03-12-2026,2026-12-03T06:30:00.000+00:00,s,3,4226,PGL Major Singapore 2026,20832,793,FUT,G2,2,de_mirage,20832,13.0,6.0
+194143,134447,fut-cs2-vs-g2-03-12-2026,2026-12-03T06:30:00.000+00:00,s,3,4226,PGL Major Singapore 2026,20832,793,FUT,G2,1,de_dust2,20832,13.0,4.0
