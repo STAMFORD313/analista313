@@ -4828,7 +4828,9 @@
     "away": "Viktoria Plzen",
     "txt": "Gana Viktoria Plzen",
     "odds": 1.98,
-    "p": 0.5398
+    "p": 0.5398,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "code": null,
