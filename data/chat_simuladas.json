@@ -5234,5 +5234,51 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261203123919575050",
+  "creada": "2026-12-03 12:39:19.575082+00:00",
+  "titulo": "Barrido · Combinada cuota 11.1",
+  "legs": [
+   {
+    "src": "esports:dota2",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-03 18:00:00+00:00",
+    "home": "Froglings",
+    "away": "Yellow Submarine",
+    "txt": "Gana Yellow Submarine",
+    "odds": 2.49,
+    "p": 0.48436
+   },
+   {
+    "src": "esports:dota2",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-03 18:00:00+00:00",
+    "home": "Team Resilience",
+    "away": "CyberHero",
+    "txt": "Gana CyberHero",
+    "odds": 1.89,
+    "p": 0.56638
+   },
+   {
+    "src": "espn:nba",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-04 01:00:00+00:00",
+    "home": "Chicago Bulls",
+    "away": "Cleveland Cavaliers",
+    "txt": "Gana Chicago Bulls",
+    "odds": 2.36,
+    "p": 0.44621999999999995
+   }
+  ],
+  "odds": 11.11,
+  "p": 0.12241234329249599,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
