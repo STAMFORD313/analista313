@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 03/12/2026 01:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 03/12/2026 02:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## St. Louis City vs Los Angeles FC — 03/12 · 02:30
 
