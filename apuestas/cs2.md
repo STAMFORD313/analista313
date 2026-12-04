@@ -1,6 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 04/12/2026 05:05 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 04/12/2026 05:36 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Glitch vs MASONIC — 04/12 · 10:00
 
