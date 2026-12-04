@@ -1166,9 +1166,6 @@
   "cbb|2026-12-07|Tennessee Volunteers|NC State Wolfpack",
   "cbb|2026-12-07|Missouri State Bears|Tulsa Golden Hurricane",
   "cbb|2026-12-07|California Golden Bears|Vanderbilt Commodores",
-  "fc|2404644",
-  "fc|2404720",
-  "fc|2404884",
   "fc|2404889",
   "fc|2404723",
   "fc|2404649",
@@ -2168,7 +2165,10 @@
   "fc|2413700",
   "fc|2413176",
   "fc|2413704",
-  "fc|2413781"
+  "fc|2413781",
+  "fc|2413708",
+  "fc|2413705",
+  "fc|2413180"
  ],
  "signals": [
   {
@@ -3218,26 +3218,6 @@
    "logged": true
   },
   {
-   "key": "vp|2026-12-01|Pohang Steelers|Shanghai Port",
-   "market": "A",
-   "pick": "Shanghai Port",
-   "odds": 2.45,
-   "book": "Unibet",
-   "p": 0.4238,
-   "implied": 0.4238,
-   "edge": 0.0383,
-   "match": "Pohang Steelers vs Shanghai Port",
-   "start": "2026-12-01T10:00:00+00:00",
-   "league": "💎 Valor vs Pinnacle · AFC - Champions League Elite",
-   "sport": "⚽💎",
-   "context": "Pohang Steelers vs Shanghai Port (AFC - Champions League Elite). Estrategia de valor: Unibet 2.45 frente a Pinnacle justo 2.36.",
-   "captured": "2026-12-01T05:07",
-   "version": "529cf8f",
-   "bajas": "",
-   "considered": true,
-   "placed": false
-  },
-  {
    "key": "vp|2026-12-01|Huddersfield Town|Stevenage",
    "market": "O25",
    "line": 2.5,
@@ -3303,83 +3283,6 @@
    "bajas": "",
    "considered": true,
    "placed": false
-  },
-  {
-   "market": "D",
-   "pick": "Empate",
-   "odds": 8.0,
-   "book": "Unibet",
-   "implied": 0.108,
-   "edge": 0.309,
-   "sin_stake": true,
-   "p": 0.164,
-   "key": "fc|2408432",
-   "match": "kamito vs crinner",
-   "start": "2026-12-01T09:48:00+00:00",
-   "league": "🎮⚽ FC 27 · EFL Championship",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle kamito vs crinner (EFL Championship): goles esperados 2.65-3.99, 1X2 25%/16%/59%. Sin cuotas de casa.",
-   "captured": "2026-12-01T09:37",
-   "version": "1013293",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "4-3",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "Wboy",
-   "odds": 3.5,
-   "book": "Unibet",
-   "implied": 0.25,
-   "edge": 0.253,
-   "sin_stake": true,
-   "p": 0.358,
-   "key": "fc|2408192",
-   "match": "Wboy vs Bomb1to",
-   "start": "2026-12-01T09:43:00+00:00",
-   "league": "🎮⚽ FC 27 · Serie A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Wboy vs Bomb1to (Serie A): goles esperados 3.71-3.96, 1X2 36%/17%/48%. Sin cuotas de casa.",
-   "captured": "2026-12-01T09:37",
-   "version": "1013293",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "4-2",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "D",
-   "pick": "Empate",
-   "odds": 8.0,
-   "book": "Unibet",
-   "implied": 0.108,
-   "edge": 0.091,
-   "sin_stake": true,
-   "p": 0.136,
-   "key": "fc|2408433",
-   "match": "saportj vs Loka",
-   "start": "2026-12-01T09:48:00+00:00",
-   "league": "🎮⚽ FC 27 · EFL Championship",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle saportj vs Loka (EFL Championship): goles esperados 2.32-4.09, 1X2 14%/14%/72%. Sin cuotas de casa.",
-   "captured": "2026-12-01T09:37",
-   "version": "1013293",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "2-3",
-   "result": false,
-   "close_p": null,
-   "logged": true
   },
   {
    "key": "vp|2026-12-01|Northampton Town|Fleetwood Town",
@@ -3500,7 +3403,11 @@
    "version": "4db2bd9",
    "bajas": "New England Revolution: sin bajas; Philadelphia Union: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-1",
+   "clv": 0.075,
+   "logged": true
   },
   {
    "market": "H",
@@ -3520,7 +3427,11 @@
    "version": "4db2bd9",
    "bajas": "Athletico-PR: sin bajas; Sao Paulo: 0 fuera, 6 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-1",
+   "clv": 0.014,
+   "logged": true
   },
   {
    "market": "A",
@@ -3540,7 +3451,11 @@
    "version": "4db2bd9",
    "bajas": "Bahia: sin bajas; Atletico-MG: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-1",
+   "clv": 0.199,
+   "logged": true
   },
   {
    "market": "H",
@@ -3560,7 +3475,11 @@
    "version": "4db2bd9",
    "bajas": "Bragantino: 0 fuera, 1 duda; Fluminense: 1 fuera, 1 duda (John Kennedy)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-1",
+   "clv": 0.128,
+   "logged": true
   },
   {
    "market": "H",
@@ -3580,7 +3499,11 @@
    "version": "4db2bd9",
    "bajas": "Cruzeiro: 0 fuera, 3 duda; Internacional: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "3-2",
+   "clv": 0.385,
+   "logged": true
   },
   {
    "market": "H",
@@ -3600,7 +3523,11 @@
    "version": "4db2bd9",
    "bajas": "Flamengo RJ: sin bajas; Chapecoense-SC: 0 fuera, 4 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-0",
+   "clv": 0.009,
+   "logged": true
   },
   {
    "market": "H",
@@ -3620,7 +3547,11 @@
    "version": "4db2bd9",
    "bajas": "Gremio: 0 fuera, 1 duda; Mirassol: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-0",
+   "clv": -0.006,
+   "logged": true
   },
   {
    "market": "D",
@@ -3640,7 +3571,11 @@
    "version": "4db2bd9",
    "bajas": "Palmeiras: 1 fuera, 1 duda (Jefte); Coritiba: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-1",
+   "clv": -0.083,
+   "logged": true
   },
   {
    "market": "A",
@@ -3660,7 +3595,11 @@
    "version": "4db2bd9",
    "bajas": "Remo: 0 fuera, 1 duda; Corinthians: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "0-3",
+   "clv": -0.157,
+   "logged": true
   },
   {
    "market": "H",
@@ -3680,7 +3619,11 @@
    "version": "4db2bd9",
    "bajas": "Santos: 0 fuera, 2 duda; Botafogo RJ: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "4-0",
+   "clv": 0.091,
+   "logged": true
   },
   {
    "market": "H",
@@ -3700,7 +3643,11 @@
    "version": "4db2bd9",
    "bajas": "Vasco: sin bajas; Vitoria: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "3-0",
+   "clv": -0.007,
+   "logged": true
   },
   {
    "market": "H",
@@ -3720,7 +3667,11 @@
    "version": "4db2bd9",
    "bajas": "St. Louis City: 0 fuera, 3 duda; Los Angeles FC: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-0",
+   "clv": -0.015,
+   "logged": true
   },
   {
    "market": "H",
@@ -3740,7 +3691,11 @@
    "version": "4db2bd9",
    "bajas": "Toluca: sin bajas; Cruz Azul: 1 fuera, 0 duda (Cristian Jimenez)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-1",
+   "clv": 0.024,
+   "logged": true
   },
   {
    "market": "D",
@@ -3760,7 +3715,11 @@
    "version": "4db2bd9",
    "bajas": "San Jose Earthquakes: 0 fuera, 2 duda; Houston Dynamo: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "3-1",
+   "clv": 0.126,
+   "logged": true
   },
   {
    "market": "H",
@@ -8647,7 +8606,11 @@
    "version": "79065ea",
    "bajas": "Monterrey: sin bajas; Guadalajara Chivas: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-0",
+   "clv": 0.342,
+   "logged": true
   },
   {
    "market": "over",
@@ -13362,22 +13325,6 @@
    "start": "2026-12-04T10:00:00+00:00",
    "league": "🎮 CS2 · ESL Challenger League Season 52: Oceania - Cup 4",
    "sport": "🎮",
-   "info": [
-    "📊 <b>Escenarios</b> (Elo por mapa, 77.506 partidos)",
-    "Mapa: KZG 38% · Serie BO3: KZG 33% - 67% Ground Zero",
-    "Casas: KZG 29% · Ground Zero 71%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Elo: KZG 1407 (105 series) | Ground Zero 1533 (119 series)",
-    "• Forma: KZG ❌❌✅❌❌ | Ground Zero ❌❌❌❌❌",
-    "• H2H: 3: 0-3",
-    "• Torneo: ESL Challenger League Season 52: Oceania - Cup 4 (nivel C)",
-    "• Cambios de plantilla: ninguno",
-    "",
-    "🧩 <b>Marcador exacto «gana + más de 2.5 mapas»</b> (son opciones alternativas: como mucho UNA; solo información, sin stake)",
-    "• KZG gana 2-1: 16% → cuota justa 6.43",
-    "• Ground Zero gana 2-1: 25% → cuota justa 4.01"
-   ],
    "context": "CS2 KZG vs Ground Zero, BO3, torneo ESL Challenger League Season 52: Oceania - Cup 4 nivel c. Elo por mapa 1407 vs 1533 (prob. mapa 38%, serie 33%). Forma ❌❌✅❌❌ / ❌❌❌❌❌ (✅ victoria ❌ derrota). H2H 3: 0-3. Cambios de plantilla: ninguno. Cuotas Thunderpick 3.13/1.29.",
    "captured": "2026-12-02T22:20",
    "version": "9bd6d85",
@@ -13399,22 +13346,6 @@
    "start": "2026-12-04T10:00:00+00:00",
    "league": "🎮 CS2 · ESL Challenger League Season 52: Oceania - Cup 4",
    "sport": "🎮",
-   "info": [
-    "📊 <b>Escenarios</b> (Elo por mapa, 77.506 partidos)",
-    "Mapa: Rooster 72% · Serie BO3: Rooster 80% - 20% Staqued",
-    "Casas: Rooster 84% · Staqued 16%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Elo: Rooster 1486 (272 series) | Staqued 1239 (4 series)",
-    "• Forma: Rooster ❌❌✅❌❌ | Staqued ❌❌❌❌",
-    "• H2H: sin precedentes",
-    "• Torneo: ESL Challenger League Season 52: Oceania - Cup 4 (nivel C)",
-    "• Cambios de plantilla: ninguno",
-    "",
-    "🧩 <b>Marcador exacto «gana + más de 2.5 mapas»</b> (son opciones alternativas: como mucho UNA; solo información, sin stake)",
-    "• Rooster gana 2-1: 23% → cuota justa 4.37",
-    "• Staqued gana 2-1: 9% → cuota justa 11.04"
-   ],
    "context": "CS2 Rooster vs Staqued, BO3, torneo ESL Challenger League Season 52: Oceania - Cup 4 nivel c. Elo por mapa 1486 vs 1239 (prob. mapa 72%, serie 80%). Forma ❌❌✅❌❌ / ❌❌❌❌ (✅ victoria ❌ derrota). H2H sin precedentes. Cambios de plantilla: ninguno. Cuotas Thunderpick 1.08/5.8.",
    "captured": "2026-12-02T22:20",
    "version": "9bd6d85",
@@ -13436,22 +13367,6 @@
    "start": "2026-12-04T10:00:00+00:00",
    "league": "🎮 CS2 · ESL Challenger League Season 52: Oceania - Cup 4",
    "sport": "🎮",
-   "info": [
-    "📊 <b>Escenarios</b> (Elo por mapa, 77.506 partidos)",
-    "Mapa: MARKandLARRY 38% · Serie BO3: MARKandLARRY 32% - 68% 5dads",
-    "Casas: MARKandLARRY 36% · 5dads 64%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Elo: MARKandLARRY 1315 (19 series) | 5dads 1450 (0 series)",
-    "• Forma: MARKandLARRY ❌❌✅✅❌ | 5dads —",
-    "• H2H: sin precedentes",
-    "• Torneo: ESL Challenger League Season 52: Oceania - Cup 4 (nivel C)",
-    "• Cambios de plantilla: ninguno",
-    "",
-    "🧩 <b>Marcador exacto «gana + más de 2.5 mapas»</b> (son opciones alternativas: como mucho UNA; solo información, sin stake)",
-    "• MARKandLARRY gana 2-1: 15% → cuota justa 6.63",
-    "• 5dads gana 2-1: 25% → cuota justa 4.01"
-   ],
    "context": "CS2 MARKandLARRY vs 5dads, BO3, torneo ESL Challenger League Season 52: Oceania - Cup 4 nivel c. Elo por mapa 1315 vs 1450 (prob. mapa 38%, serie 32%). Forma ❌❌✅✅❌ / — (✅ victoria ❌ derrota). H2H sin precedentes. Cambios de plantilla: ninguno. Cuotas Thunderpick 2.56/1.42.",
    "captured": "2026-12-02T22:20",
    "version": "9bd6d85",
@@ -20586,7 +20501,11 @@
    "version": "913f1b1",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-1",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "key": "vp|2026-12-04|East Bengal|Punjab",
@@ -20636,7 +20555,11 @@
    "captured": "2026-12-04T09:36",
    "version": "4e03315",
    "bajas": "",
-   "considered": true
+   "considered": true,
+   "score": "3-4",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -20687,23 +20610,114 @@
    "start": "2026-12-04T09:58:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League AFC",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 91.365 partidos)",
-    "Goles esperados: DaVa 2.65 · MeLToSik 1.72",
-    "Ganador: DaVa 61% · empate 20% · MeLToSik 19%",
-    "Total: más de 4.5 goles 44% · menos 56%",
-    "Hándicap DaVa: −1.5 38% · −2.5 22%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: DaVa ✅✅✅➖❌ | MeLToSik ❌✅➖❌✅",
-    "• Partidos: DaVa 1682 | MeLToSik 1620",
-    "• Liga: Champions League AFC",
-    "• Unibet: 1 1.45 · X 3.30 · 2 6.40 (sin margen 60%/26%/14%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 6.40 (+23%) · Paf España 6.40 (+23%)"
-   ],
    "context": "EA FC Esoccer Battle DaVa vs MeLToSik (Champions League AFC): goles esperados 2.65-1.72, 1X2 61%/20%/19%. Sin cuotas de casa.",
    "captured": "2026-12-04T09:36",
    "version": "4e03315",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Wboy",
+   "odds": 3.4,
+   "book": "Unibet",
+   "implied": 0.257,
+   "edge": 0.272,
+   "sin_stake": true,
+   "p": 0.374,
+   "key": "fc|2413708",
+   "match": "Bomb1to vs Wboy",
+   "start": "2026-12-04T10:39:00+00:00",
+   "league": "🎮⚽ FC 27 · World Cup B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 91.387 partidos)",
+    "Goles esperados: Bomb1to 3.96 · Wboy 3.98",
+    "Ganador: Bomb1to 46% · empate 16% · Wboy 37%",
+    "Total: más de 7.5 goles 54% · menos 46%",
+    "Hándicap Wboy: −1.5 30% · −2.5 19%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Bomb1to ✅✅✅✅❌ | Wboy ❌❌❌✅❌",
+    "• Partidos: Bomb1to 1686 | Wboy 1463",
+    "• Liga: World Cup B",
+    "• Unibet: 1 1.72 · X 3.70 · 2 3.40 (sin margen 51%/24%/26%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 3.40 (+27%) · Paf España 3.40 (+27%)"
+   ],
+   "context": "EA FC Esoccer Battle Bomb1to vs Wboy (World Cup B): goles esperados 3.96-3.98, 1X2 46%/16%/37%. Sin cuotas de casa.",
+   "captured": "2026-12-04T10:07",
+   "version": "406ce72",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "Uncle",
+   "odds": 3.05,
+   "book": "Unibet",
+   "implied": 0.283,
+   "edge": 0.219,
+   "sin_stake": true,
+   "p": 0.4,
+   "key": "fc|2413705",
+   "match": "Uncle vs Bomb1to",
+   "start": "2026-12-04T10:27:00+00:00",
+   "league": "🎮⚽ FC 27 · World Cup B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 91.387 partidos)",
+    "Goles esperados: Uncle 3.04 · Bomb1to 2.88",
+    "Ganador: Uncle 40% · empate 19% · Bomb1to 41%",
+    "Total: más de 5.5 goles 54% · menos 46%",
+    "Hándicap Uncle: −1.5 28% · −2.5 16%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Uncle ✅✅❌✅❌ | Bomb1to ✅✅✅✅❌",
+    "• Partidos: Uncle 1041 | Bomb1to 1686",
+    "• Liga: World Cup B",
+    "• Unibet: 1 3.05 · X 2.48 · 2 2.35 (sin margen 28%/35%/37%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 3.05 (+22%) · Paf España 3.05 (+22%)"
+   ],
+   "context": "EA FC Esoccer Battle Uncle vs Bomb1to (World Cup B): goles esperados 3.04-2.88, 1X2 40%/19%/41%. Sin cuotas de casa.",
+   "captured": "2026-12-04T10:07",
+   "version": "406ce72",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "D",
+   "pick": "Empate",
+   "odds": 7.5,
+   "book": "Unibet",
+   "implied": 0.116,
+   "edge": 0.219,
+   "sin_stake": true,
+   "p": 0.163,
+   "key": "fc|2413180",
+   "match": "kamito vs berg",
+   "start": "2026-12-04T10:20:00+00:00",
+   "league": "🎮⚽ FC 27 · CSL",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 91.387 partidos)",
+    "Goles esperados: kamito 3.99 · berg 4.17",
+    "Ganador: kamito 39% · empate 16% · berg 45%",
+    "Total: más de 8.5 goles 43% · menos 57%",
+    "Hándicap berg: −1.5 32% · −2.5 20%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: kamito ❌❌❌❌➖ | berg ➖✅✅❌✅",
+    "• Partidos: kamito 876 | berg 1363",
+    "• Liga: CSL",
+    "• Unibet: 1 2.65 · X 7.50 · 2 1.57 (sin margen 33%/12%/56%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 7.50 (+22%) · Paf España 7.50 (+22%)"
+   ],
+   "context": "EA FC Esoccer Battle kamito vs berg (CSL): goles esperados 3.99-4.17, 1X2 39%/16%/45%. Sin cuotas de casa.",
+   "captured": "2026-12-04T10:07",
+   "version": "406ce72",
    "bajas": "",
    "considered": true,
    "placed": false

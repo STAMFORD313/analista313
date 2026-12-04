@@ -1,66 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 04/12/2026 10:36 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## KZG vs Ground Zero — 04/12 · 11:00
-
-👀 candidata · 🎮 CS2 · ESL Challenger League Season 52: Oceania - Cup 4 · **Gana KZG** @ **3.13** (Thunderpick) · prob 31% vs casas 29% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo por mapa, 77.506 partidos)  
-Mapa: KZG 38% · Serie BO3: KZG 33% - 67% Ground Zero  
-Casas: KZG 29% · Ground Zero 71%  
-🔎 **Claves**  
-• Elo: KZG 1407 (105 series) | Ground Zero 1533 (119 series)  
-• Forma: KZG ❌❌✅❌❌ | Ground Zero ❌❌❌❌❌  
-• H2H: 3: 0-3  
-• Torneo: ESL Challenger League Season 52: Oceania - Cup 4 (nivel C)  
-• Cambios de plantilla: ninguno  
-🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
-• KZG gana 2-1: 16% → cuota justa 6.43  
-• Ground Zero gana 2-1: 25% → cuota justa 4.01  
-
-## Rooster vs Staqued — 04/12 · 11:00
-
-👀 candidata · 🎮 CS2 · ESL Challenger League Season 52: Oceania - Cup 4 · **Gana Rooster** @ **1.08** (Thunderpick) · prob 82% vs casas 84% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo por mapa, 77.506 partidos)  
-Mapa: Rooster 72% · Serie BO3: Rooster 80% - 20% Staqued  
-Casas: Rooster 84% · Staqued 16%  
-🔎 **Claves**  
-• Elo: Rooster 1486 (272 series) | Staqued 1239 (4 series)  
-• Forma: Rooster ❌❌✅❌❌ | Staqued ❌❌❌❌  
-• H2H: sin precedentes  
-• Torneo: ESL Challenger League Season 52: Oceania - Cup 4 (nivel C)  
-• Cambios de plantilla: ninguno  
-🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
-• Rooster gana 2-1: 23% → cuota justa 4.37  
-• Staqued gana 2-1: 9% → cuota justa 11.04  
-
-## MARKandLARRY vs 5dads — 04/12 · 11:00
-
-👀 candidata · 🎮 CS2 · ESL Challenger League Season 52: Oceania - Cup 4 · **Gana 5dads** @ **1.42** (Thunderpick) · prob 66% vs casas 64% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo por mapa, 77.506 partidos)  
-Mapa: MARKandLARRY 38% · Serie BO3: MARKandLARRY 32% - 68% 5dads  
-Casas: MARKandLARRY 36% · 5dads 64%  
-🔎 **Claves**  
-• Elo: MARKandLARRY 1315 (19 series) | 5dads 1450 (0 series)  
-• Forma: MARKandLARRY ❌❌✅✅❌ | 5dads —  
-• H2H: sin precedentes  
-• Torneo: ESL Challenger League Season 52: Oceania - Cup 4 (nivel C)  
-• Cambios de plantilla: ninguno  
-🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
-• MARKandLARRY gana 2-1: 15% → cuota justa 6.63  
-• 5dads gana 2-1: 25% → cuota justa 4.01  
+Actualizado 04/12/2026 11:07 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## ABT vs Spirit Academy Green — 04/12 · 12:30
 
