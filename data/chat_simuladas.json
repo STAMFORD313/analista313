@@ -5398,5 +5398,60 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261204190603759885",
+  "creada": "2026-12-04 19:06:03.759929+00:00",
+  "titulo": "Barrido · Combinada cuota 19.8",
+  "legs": [
+   {
+    "src": "esports:lol",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-05 16:30:00+00:00",
+    "home": "T1",
+    "away": "Karmine Corp",
+    "txt": "Gana T1",
+    "odds": 2.03,
+    "p": 0.5693072249589491
+   },
+   {
+    "src": "esports:lol",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-05 17:30:00+00:00",
+    "home": "T1",
+    "away": "G2 Esports",
+    "txt": "Gana T1",
+    "odds": 1.97,
+    "p": 0.571209475465313
+   },
+   {
+    "src": "esports:lol",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-05 18:30:00+00:00",
+    "home": "T1",
+    "away": "Movistar KOI",
+    "txt": "Gana T1",
+    "odds": 1.9,
+    "p": 0.6091771929824561
+   },
+   {
+    "code": "N1",
+    "start": "2026-12-05 19:00:00+00:00",
+    "home": "AZ Alkmaar",
+    "away": "PSV Eindhoven",
+    "txt": "Menos de 3.5 tarjetas",
+    "odds": 2.6,
+    "p": 0.40421980316076567
+   }
+  ],
+  "odds": 19.76,
+  "p": 0.08007617501976509,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
