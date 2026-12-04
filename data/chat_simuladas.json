@@ -5389,7 +5389,10 @@
     "away": "Team Resilience",
     "txt": "Gana Inner Circle x Insanity",
     "odds": 2.58,
-    "p": 0.45874
+    "p": 0.45874,
+    "ok": true,
+    "por": "ganó Inner Circle x Insanity 2-1",
+    "clv": -0.058
    }
   ],
   "odds": 13.57,
