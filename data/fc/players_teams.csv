@@ -91557,13 +91557,71 @@ id,tournament_id,club1,club2,ht1,ht2
 2413800,264079,Leipzig,Bayern Munchen,,
 2413801,264079,Frankfurt,Leipzig,,
 2413802,264079,Stuttgart,B Dortmund,,
-2414449,264110,Liverpool,Paris,1,1
-2414450,264110,Real Madrid,Atleti,5,3
-2414451,264110,Atleti,Liverpool,1,5
-2414452,264110,Paris,Bayern Munchen,2,4
-2414453,264110,Bayern Munchen,Atleti,1,1
-2414454,264110,Liverpool,Real Madrid,2,3
+2414449,264110,Liverpool,Paris,1.0,1.0
+2414450,264110,Real Madrid,Atleti,5.0,3.0
+2414451,264110,Atleti,Liverpool,1.0,5.0
+2414452,264110,Paris,Bayern Munchen,2.0,4.0
+2414453,264110,Bayern Munchen,Atleti,1.0,1.0
+2414454,264110,Liverpool,Real Madrid,2.0,3.0
 2414455,264110,Real Madrid,Bayern Munchen,,
 2414456,264110,Atleti,Paris,,
 2414457,264110,Paris,Real Madrid,,
 2414458,264110,Bayern Munchen,Liverpool,,
+2413621,264051,Napoli,Roma,4,0
+2413622,264051,Juventus,Bologna,3,4
+2413623,264051,Juventus,Napoli,3,1
+2413624,264051,Bologna,Roma,2,0
+2413625,264051,Roma,Juventus,3,3
+2413626,264051,Bologna,Napoli,2,4
+2413627,264051,Napoli,Roma,3,2
+2413628,264051,Juventus,Bologna,1,4
+2413629,264051,Juventus,Napoli,0,3
+2413630,264051,Bologna,Roma,1,1
+2413631,264051,Roma,Juventus,1,3
+2413632,264051,Bologna,Napoli,1,1
+2413633,264051,Napoli,Roma,0,3
+2413634,264051,Juventus,Bologna,0,0
+2413635,264051,Juventus,Napoli,,
+2413636,264051,Bologna,Roma,,
+2413637,264051,Roma,Juventus,,
+2413638,264051,Bologna,Napoli,,
+2413723,264065,Sporting CP,Arsenal,3,2
+2413724,264065,B Dortmund,Juventus,4,1
+2413725,264065,Juventus,Sporting CP,3,1
+2413726,264065,Arsenal,Man City,1,1
+2413727,264065,Man City,Juventus,1,2
+2413728,264065,Sporting CP,B Dortmund,2,3
+2413729,264065,B Dortmund,Man City,3,1
+2413730,264065,Juventus,Arsenal,0,0
+2413731,264065,Arsenal,B Dortmund,,
+2413732,264065,Man City,Sporting CP,,
+2413733,264065,Arsenal,Sporting CP,,
+2413734,264065,Juventus,B Dortmund,,
+2413735,264065,Sporting CP,Juventus,,
+2413736,264065,Man City,Arsenal,,
+2413737,264065,Juventus,Man City,,
+2413738,264065,B Dortmund,Sporting CP,,
+2413739,264065,Man City,B Dortmund,,
+2413740,264065,Arsenal,Juventus,,
+2413741,264065,B Dortmund,Arsenal,,
+2413742,264065,Sporting CP,Man City,,
+2414109,264105,Man Utd,Nottm Forest,2,2
+2414110,264105,Newcastle,Brighton,0,0
+2414111,264105,Brighton,Man Utd,0,3
+2414112,264105,Nottm Forest,Aston Villa,3,3
+2414113,264105,Aston Villa,Brighton,0,2
+2414114,264105,Man Utd,Newcastle,1,2
+2414115,264105,Newcastle,Aston Villa,3,1
+2414116,264105,Brighton,Nottm Forest,2,2
+2414117,264105,Nottm Forest,Newcastle,1,3
+2414118,264105,Aston Villa,Man Utd,1,0
+2414119,264105,Nottm Forest,Man Utd,,
+2414120,264105,Brighton,Newcastle,,
+2414121,264105,Man Utd,Brighton,,
+2414122,264105,Aston Villa,Nottm Forest,,
+2414123,264105,Brighton,Aston Villa,,
+2414124,264105,Newcastle,Man Utd,,
+2414125,264105,Aston Villa,Newcastle,,
+2414126,264105,Nottm Forest,Brighton,,
+2414127,264105,Newcastle,Nottm Forest,,
+2414128,264105,Man Utd,Aston Villa,,

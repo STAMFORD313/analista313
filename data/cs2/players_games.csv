@@ -35373,3 +35373,6 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 195237,134994,phantom-esports-vs-donstu-esports-04-12-2026,2026-12-04T09:00:00.000+00:00,b,3,5631,CCT Europe 2026 Series 16,19204,18843,Phantom,DONSTU,1,de_nuke,19204,13.0,10.0
 194384,134547,acend-cs2-vs-xmeta-04-12-2026,2026-12-04T09:10:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,21980,25571,Acend,XMETA,2,de_anubis,25571,13.0,6.0
 194385,134547,acend-cs2-vs-xmeta-04-12-2026,2026-12-04T09:10:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,21980,25571,Acend,XMETA,1,de_cache,25571,13.0,11.0
+194165,134455,astralis-vs-betboom-team-04-12-2026,2026-12-04T10:05:00.000+00:00,s,3,4226,PGL Major Singapore 2026,794,7498,Astralis,BetBoom,3,de_dust2,7498,13.0,11.0
+194166,134455,astralis-vs-betboom-team-04-12-2026,2026-12-04T10:05:00.000+00:00,s,3,4226,PGL Major Singapore 2026,794,7498,Astralis,BetBoom,2,de_cache,7498,13.0,3.0
+194167,134455,astralis-vs-betboom-team-04-12-2026,2026-12-04T10:05:00.000+00:00,s,3,4226,PGL Major Singapore 2026,794,7498,Astralis,BetBoom,1,de_mirage,794,13.0,2.0
