@@ -91755,16 +91755,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2414726,264095,Napoli,Roma,,
 2414709,264095,Napoli,Sassuolo,,
 2414710,264095,Juventus,Bologna,,
-2414509,264074,Juventus,B Dortmund,3,2
-2414510,264074,Arsenal,Man City,2,5
-2414511,264074,Man City,Juventus,3,1
-2414803,264074,B Dortmund,Sporting CP,3,0
-2414804,264074,Sporting CP,Man City,1,2
-2414514,264074,Juventus,Arsenal,4,0
-2414805,264074,Arsenal,Sporting CP,1,1
-2414516,264074,Man City,B Dortmund,2,2
-2414517,264074,B Dortmund,Arsenal,5,0
-2414806,264074,Sporting CP,Juventus,1,1
+2414509,264074,Juventus,B Dortmund,3.0,2.0
+2414510,264074,Arsenal,Man City,2.0,5.0
+2414511,264074,Man City,Juventus,3.0,1.0
+2414803,264074,B Dortmund,Sporting CP,3.0,0.0
+2414804,264074,Sporting CP,Man City,1.0,2.0
+2414514,264074,Juventus,Arsenal,4.0,0.0
+2414805,264074,Arsenal,Sporting CP,1.0,1.0
+2414516,264074,Man City,B Dortmund,2.0,2.0
+2414517,264074,B Dortmund,Arsenal,5.0,0.0
+2414806,264074,Sporting CP,Juventus,1.0,1.0
 2414519,264074,B Dortmund,Juventus,,
 2414520,264074,Man City,Arsenal,,
 2414521,264074,Juventus,Man City,,
@@ -91775,3 +91775,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2414526,264074,B Dortmund,Man City,,
 2414527,264074,Arsenal,B Dortmund,,
 2414810,264074,Juventus,Sporting CP,,
+2413299,264045,Chelsea,Tottenham,1,1
+2413300,264045,Arsenal,Liverpool,3,0
+2413301,264045,Liverpool,Chelsea,1,2
+2413302,264045,Tottenham,Man City,1,3
+2413303,264045,Man City,Liverpool,0,1
+2413304,264045,Chelsea,Arsenal,2,1
+2413305,264045,Arsenal,Man City,4,1
+2413306,264045,Liverpool,Tottenham,1,1
+2413307,264045,Tottenham,Arsenal,4,2
+2413308,264045,Man City,Chelsea,2,2
+2413309,264045,Tottenham,Chelsea,0,0
+2413310,264045,Liverpool,Arsenal,1,0
+2413311,264045,Chelsea,Liverpool,,
+2413312,264045,Man City,Tottenham,,
+2413313,264045,Liverpool,Man City,,
+2413314,264045,Arsenal,Chelsea,,
+2413315,264045,Man City,Arsenal,,
+2413316,264045,Tottenham,Liverpool,,
+2413317,264045,Arsenal,Tottenham,,
+2413318,264045,Chelsea,Man City,,

@@ -1,6 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 04/12/2026 16:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 04/12/2026 17:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Hype Tech vs Johnny Speeds — 04/12 · 19:00
 

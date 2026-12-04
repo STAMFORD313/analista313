@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 04/12/2026 16:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 04/12/2026 17:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Wieczysta Krakow vs Korona Kielce — 04/12 · 18:00
 
