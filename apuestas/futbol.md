@@ -1,734 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 04/12/2026 20:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Toulouse vs Paris SG — 04/12 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Gana Paris SG** @ **1.43** (Bwin) · prob 69% vs casas 69% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.95 - 2.24)  
-1 13% · X 20% · 2 66%  
-1X 34% · X2 87% · 12 80%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 55%  
-Marcadores: 0-2 10% · 1-2 10% · 1-1 9% · 0-1 9%  
-🔎 **Claves**  
-• Forma: Toulouse ➖❌✅➖✅ | Paris SG ✅✅✅✅✅  
-• H2H: 37 desde 2005: 7V-5E-25D · 2.8 goles/partido · +2.5 en 49%  
-• Bajas: Toulouse: 1 fuera, 1 duda (Aron Doennum); Paris SG: 2 fuera, 2 duda (Desire Doue, K. Kvaratskhelia)  
-• Favorito de las casas: Paris SG @ 1.43  
-📐 **Estadísticas esperadas**  
-Córners 3.8 - 5.5: total +10.5 33% · Toulouse +5.5 21% · Paris SG +4.5 59%  
-Tarjetas 2.0 - 1.5: total +4.5 27% · Toulouse +2.5 31% · Paris SG +2.5 18%  
-Faltas 12.3 - 8.9: total +24.5 25% · Toulouse +12.5 46% · Paris SG +12.5 13%  
-Tiros a puerta 4.0 - 6.6: total +9.5 60% · Toulouse +5.5 22% · Paris SG +4.5 75%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 5.5 córners de Toulouse → prob. 59%, cuota justa 1.71 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 5.5 córners de Toulouse + Menos de 5.5 tiros a puerta de Toulouse + Más de 2.5 goles → prob. 27%, cuota justa 3.66  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Paris SG + Menos de 5.5 córners de Toulouse): cuota Unibet aprox. 1.30 (producto de piernas) · prob. 65% · ventaja -15%  
-
-## Toulouse vs Paris SG — 04/12 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Más de 3.5 córners de Toulouse** @ **2.05** (Unibet) · prob 47% vs casas 45% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.95 - 2.24)  
-1 13% · X 20% · 2 66%  
-1X 34% · X2 87% · 12 80%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 55%  
-Marcadores: 0-2 10% · 1-2 10% · 1-1 9% · 0-1 9%  
-🔎 **Claves**  
-• Forma: Toulouse ➖❌✅➖✅ | Paris SG ✅✅✅✅✅  
-• H2H: 37 desde 2005: 7V-5E-25D · 2.8 goles/partido · +2.5 en 49%  
-• Bajas: Toulouse: 1 fuera, 1 duda (Aron Doennum); Paris SG: 2 fuera, 2 duda (Desire Doue, K. Kvaratskhelia)  
-• Favorito de las casas: Paris SG @ 1.43  
-📐 **Estadísticas esperadas**  
-Córners 3.8 - 5.5: total +10.5 33% · Toulouse +5.5 21% · Paris SG +4.5 59%  
-Tarjetas 2.0 - 1.5: total +4.5 27% · Toulouse +2.5 31% · Paris SG +2.5 18%  
-Faltas 12.3 - 8.9: total +24.5 25% · Toulouse +12.5 46% · Paris SG +12.5 13%  
-Tiros a puerta 4.0 - 6.6: total +9.5 60% · Toulouse +5.5 22% · Paris SG +4.5 75%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 5.5 córners de Toulouse → prob. 59%, cuota justa 1.71 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 5.5 córners de Toulouse + Menos de 5.5 tiros a puerta de Toulouse + Más de 2.5 goles → prob. 27%, cuota justa 3.66  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Paris SG + Menos de 5.5 córners de Toulouse): cuota Unibet aprox. 1.30 (producto de piernas) · prob. 65% · ventaja -15%  
-
-## Toulouse vs Paris SG — 04/12 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Menos de 5.5 córners de Toulouse** @ **1.16** (Unibet) · prob 79% vs casas 80% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.95 - 2.24)  
-1 13% · X 20% · 2 66%  
-1X 34% · X2 87% · 12 80%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 55%  
-Marcadores: 0-2 10% · 1-2 10% · 1-1 9% · 0-1 9%  
-🔎 **Claves**  
-• Forma: Toulouse ➖❌✅➖✅ | Paris SG ✅✅✅✅✅  
-• H2H: 37 desde 2005: 7V-5E-25D · 2.8 goles/partido · +2.5 en 49%  
-• Bajas: Toulouse: 1 fuera, 1 duda (Aron Doennum); Paris SG: 2 fuera, 2 duda (Desire Doue, K. Kvaratskhelia)  
-• Favorito de las casas: Paris SG @ 1.43  
-📐 **Estadísticas esperadas**  
-Córners 3.8 - 5.5: total +10.5 33% · Toulouse +5.5 21% · Paris SG +4.5 59%  
-Tarjetas 2.0 - 1.5: total +4.5 27% · Toulouse +2.5 31% · Paris SG +2.5 18%  
-Faltas 12.3 - 8.9: total +24.5 25% · Toulouse +12.5 46% · Paris SG +12.5 13%  
-Tiros a puerta 4.0 - 6.6: total +9.5 60% · Toulouse +5.5 22% · Paris SG +4.5 75%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 5.5 córners de Toulouse → prob. 59%, cuota justa 1.71 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 5.5 córners de Toulouse + Menos de 5.5 tiros a puerta de Toulouse + Más de 2.5 goles → prob. 27%, cuota justa 3.66  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Paris SG + Menos de 5.5 córners de Toulouse): cuota Unibet aprox. 1.30 (producto de piernas) · prob. 65% · ventaja -15%  
-
-## Toulouse vs Paris SG — 04/12 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Más de 2.5 córners de Paris SG** @ **1.09** (Unibet) · prob 85% vs casas 84% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.95 - 2.24)  
-1 13% · X 20% · 2 66%  
-1X 34% · X2 87% · 12 80%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 55%  
-Marcadores: 0-2 10% · 1-2 10% · 1-1 9% · 0-1 9%  
-🔎 **Claves**  
-• Forma: Toulouse ➖❌✅➖✅ | Paris SG ✅✅✅✅✅  
-• H2H: 37 desde 2005: 7V-5E-25D · 2.8 goles/partido · +2.5 en 49%  
-• Bajas: Toulouse: 1 fuera, 1 duda (Aron Doennum); Paris SG: 2 fuera, 2 duda (Desire Doue, K. Kvaratskhelia)  
-• Favorito de las casas: Paris SG @ 1.43  
-📐 **Estadísticas esperadas**  
-Córners 3.8 - 5.5: total +10.5 33% · Toulouse +5.5 21% · Paris SG +4.5 59%  
-Tarjetas 2.0 - 1.5: total +4.5 27% · Toulouse +2.5 31% · Paris SG +2.5 18%  
-Faltas 12.3 - 8.9: total +24.5 25% · Toulouse +12.5 46% · Paris SG +12.5 13%  
-Tiros a puerta 4.0 - 6.6: total +9.5 60% · Toulouse +5.5 22% · Paris SG +4.5 75%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 5.5 córners de Toulouse → prob. 59%, cuota justa 1.71 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 5.5 córners de Toulouse + Menos de 5.5 tiros a puerta de Toulouse + Más de 2.5 goles → prob. 27%, cuota justa 3.66  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Paris SG + Menos de 5.5 córners de Toulouse): cuota Unibet aprox. 1.30 (producto de piernas) · prob. 65% · ventaja -15%  
-
-## Toulouse vs Paris SG — 04/12 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Menos de 8.5 córners de Paris SG** @ **1.13** (Unibet) · prob 83% vs casas 82% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.95 - 2.24)  
-1 13% · X 20% · 2 66%  
-1X 34% · X2 87% · 12 80%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 55%  
-Marcadores: 0-2 10% · 1-2 10% · 1-1 9% · 0-1 9%  
-🔎 **Claves**  
-• Forma: Toulouse ➖❌✅➖✅ | Paris SG ✅✅✅✅✅  
-• H2H: 37 desde 2005: 7V-5E-25D · 2.8 goles/partido · +2.5 en 49%  
-• Bajas: Toulouse: 1 fuera, 1 duda (Aron Doennum); Paris SG: 2 fuera, 2 duda (Desire Doue, K. Kvaratskhelia)  
-• Favorito de las casas: Paris SG @ 1.43  
-📐 **Estadísticas esperadas**  
-Córners 3.8 - 5.5: total +10.5 33% · Toulouse +5.5 21% · Paris SG +4.5 59%  
-Tarjetas 2.0 - 1.5: total +4.5 27% · Toulouse +2.5 31% · Paris SG +2.5 18%  
-Faltas 12.3 - 8.9: total +24.5 25% · Toulouse +12.5 46% · Paris SG +12.5 13%  
-Tiros a puerta 4.0 - 6.6: total +9.5 60% · Toulouse +5.5 22% · Paris SG +4.5 75%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 5.5 córners de Toulouse → prob. 59%, cuota justa 1.71 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 5.5 córners de Toulouse + Menos de 5.5 tiros a puerta de Toulouse + Más de 2.5 goles → prob. 27%, cuota justa 3.66  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Paris SG + Menos de 5.5 córners de Toulouse): cuota Unibet aprox. 1.30 (producto de piernas) · prob. 65% · ventaja -15%  
-
-## Toulouse vs Paris SG — 04/12 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Más de 7.5 córners** @ **1.41** (Unibet) · prob 67% vs casas 65% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.95 - 2.24)  
-1 13% · X 20% · 2 66%  
-1X 34% · X2 87% · 12 80%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 55%  
-Marcadores: 0-2 10% · 1-2 10% · 1-1 9% · 0-1 9%  
-🔎 **Claves**  
-• Forma: Toulouse ➖❌✅➖✅ | Paris SG ✅✅✅✅✅  
-• H2H: 37 desde 2005: 7V-5E-25D · 2.8 goles/partido · +2.5 en 49%  
-• Bajas: Toulouse: 1 fuera, 1 duda (Aron Doennum); Paris SG: 2 fuera, 2 duda (Desire Doue, K. Kvaratskhelia)  
-• Favorito de las casas: Paris SG @ 1.43  
-📐 **Estadísticas esperadas**  
-Córners 3.8 - 5.5: total +10.5 33% · Toulouse +5.5 21% · Paris SG +4.5 59%  
-Tarjetas 2.0 - 1.5: total +4.5 27% · Toulouse +2.5 31% · Paris SG +2.5 18%  
-Faltas 12.3 - 8.9: total +24.5 25% · Toulouse +12.5 46% · Paris SG +12.5 13%  
-Tiros a puerta 4.0 - 6.6: total +9.5 60% · Toulouse +5.5 22% · Paris SG +4.5 75%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 5.5 córners de Toulouse → prob. 59%, cuota justa 1.71 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 5.5 córners de Toulouse + Menos de 5.5 tiros a puerta de Toulouse + Más de 2.5 goles → prob. 27%, cuota justa 3.66  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Paris SG + Menos de 5.5 córners de Toulouse): cuota Unibet aprox. 1.30 (producto de piernas) · prob. 65% · ventaja -15%  
-
-## Toulouse vs Paris SG — 04/12 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Menos de 12.5 córners** @ **1.11** (Unibet) · prob 83% vs casas 82% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.95 - 2.24)  
-1 13% · X 20% · 2 66%  
-1X 34% · X2 87% · 12 80%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 55%  
-Marcadores: 0-2 10% · 1-2 10% · 1-1 9% · 0-1 9%  
-🔎 **Claves**  
-• Forma: Toulouse ➖❌✅➖✅ | Paris SG ✅✅✅✅✅  
-• H2H: 37 desde 2005: 7V-5E-25D · 2.8 goles/partido · +2.5 en 49%  
-• Bajas: Toulouse: 1 fuera, 1 duda (Aron Doennum); Paris SG: 2 fuera, 2 duda (Desire Doue, K. Kvaratskhelia)  
-• Favorito de las casas: Paris SG @ 1.43  
-📐 **Estadísticas esperadas**  
-Córners 3.8 - 5.5: total +10.5 33% · Toulouse +5.5 21% · Paris SG +4.5 59%  
-Tarjetas 2.0 - 1.5: total +4.5 27% · Toulouse +2.5 31% · Paris SG +2.5 18%  
-Faltas 12.3 - 8.9: total +24.5 25% · Toulouse +12.5 46% · Paris SG +12.5 13%  
-Tiros a puerta 4.0 - 6.6: total +9.5 60% · Toulouse +5.5 22% · Paris SG +4.5 75%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 5.5 córners de Toulouse → prob. 59%, cuota justa 1.71 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 5.5 córners de Toulouse + Menos de 5.5 tiros a puerta de Toulouse + Más de 2.5 goles → prob. 27%, cuota justa 3.66  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Paris SG + Menos de 5.5 córners de Toulouse): cuota Unibet aprox. 1.30 (producto de piernas) · prob. 65% · ventaja -15%  
-
-## Bologna vs Roma — 04/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Bologna +0.75 (hándicap asiático)** @ **1.93** (mejor del mercado) · prob 52% vs casas 51% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.20 - 1.43)  
-1 25% · X 29% · 2 46%  
-1X 54% · X2 75% · 12 71%  
-+1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Bologna ✅✅✅➖➖ | Roma ✅✅✅✅✅  
-• H2H: 34 desde 2008: 7V-10E-17D · 2.7 goles/partido · +2.5 en 47%  
-• Bajas: Bologna: 2 fuera, 2 duda (Emil Holm, Thijs Dallinga); Roma: 3 fuera, 3 duda (Wesley, Devyne Rensch, Lorenzo Pellegrini)  
-• Favorito de las casas: Roma @ 1.78  
-📐 **Estadísticas esperadas**  
-Córners 4.4 - 5.0: total +9.5 46% · Bologna +5.5 29% · Roma +4.5 52%  
-Tarjetas 1.9 - 2.0: total +3.5 53% · Bologna +1.5 56% · Roma +2.5 32%  
-Faltas 12.4 - 13.8: total +22.5 73% · Bologna +10.5 68% · Roma +11.5 70%  
-Tiros a puerta 4.1 - 4.6: total +9.5 37% · Bologna +5.5 24% · Roma +4.5 47%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Bologna + Más de 22.5 faltas + Menos de 5.5 córners de Bologna → prob. 43%, cuota justa 2.33 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Bologna + Más de 22.5 faltas + Menos de 5.5 córners de Bologna + Menos de 2.5 tarjetas de Roma → prob. 28%, cuota justa 3.58  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Bologna + Menos de 2.5 tarjetas de Roma): cuota Unibet aprox. 1.96 (producto de piernas) · prob. 49% · ventaja -5%  
-
-## Bologna vs Roma — 04/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners** @ **1.19** (Unibet) · prob 79% vs casas 78% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.20 - 1.43)  
-1 25% · X 29% · 2 46%  
-1X 54% · X2 75% · 12 71%  
-+1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Bologna ✅✅✅➖➖ | Roma ✅✅✅✅✅  
-• H2H: 34 desde 2008: 7V-10E-17D · 2.7 goles/partido · +2.5 en 47%  
-• Bajas: Bologna: 2 fuera, 2 duda (Emil Holm, Thijs Dallinga); Roma: 3 fuera, 3 duda (Wesley, Devyne Rensch, Lorenzo Pellegrini)  
-• Favorito de las casas: Roma @ 1.78  
-📐 **Estadísticas esperadas**  
-Córners 4.4 - 5.0: total +9.5 46% · Bologna +5.5 29% · Roma +4.5 52%  
-Tarjetas 1.9 - 2.0: total +3.5 53% · Bologna +1.5 56% · Roma +2.5 32%  
-Faltas 12.4 - 13.8: total +22.5 73% · Bologna +10.5 68% · Roma +11.5 70%  
-Tiros a puerta 4.1 - 4.6: total +9.5 37% · Bologna +5.5 24% · Roma +4.5 47%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Bologna + Más de 22.5 faltas + Menos de 5.5 córners de Bologna → prob. 43%, cuota justa 2.33 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Bologna + Más de 22.5 faltas + Menos de 5.5 córners de Bologna + Menos de 2.5 tarjetas de Roma → prob. 28%, cuota justa 3.58  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Bologna + Menos de 2.5 tarjetas de Roma): cuota Unibet aprox. 1.96 (producto de piernas) · prob. 49% · ventaja -5%  
-
-## Bologna vs Roma — 04/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 12.5 córners** @ **1.14** (Unibet) · prob 82% vs casas 80% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.20 - 1.43)  
-1 25% · X 29% · 2 46%  
-1X 54% · X2 75% · 12 71%  
-+1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Bologna ✅✅✅➖➖ | Roma ✅✅✅✅✅  
-• H2H: 34 desde 2008: 7V-10E-17D · 2.7 goles/partido · +2.5 en 47%  
-• Bajas: Bologna: 2 fuera, 2 duda (Emil Holm, Thijs Dallinga); Roma: 3 fuera, 3 duda (Wesley, Devyne Rensch, Lorenzo Pellegrini)  
-• Favorito de las casas: Roma @ 1.78  
-📐 **Estadísticas esperadas**  
-Córners 4.4 - 5.0: total +9.5 46% · Bologna +5.5 29% · Roma +4.5 52%  
-Tarjetas 1.9 - 2.0: total +3.5 53% · Bologna +1.5 56% · Roma +2.5 32%  
-Faltas 12.4 - 13.8: total +22.5 73% · Bologna +10.5 68% · Roma +11.5 70%  
-Tiros a puerta 4.1 - 4.6: total +9.5 37% · Bologna +5.5 24% · Roma +4.5 47%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Bologna + Más de 22.5 faltas + Menos de 5.5 córners de Bologna → prob. 43%, cuota justa 2.33 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Bologna + Más de 22.5 faltas + Menos de 5.5 córners de Bologna + Menos de 2.5 tarjetas de Roma → prob. 28%, cuota justa 3.58  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Bologna + Menos de 2.5 tarjetas de Roma): cuota Unibet aprox. 1.96 (producto de piernas) · prob. 49% · ventaja -5%  
-
-## Bologna vs Roma — 04/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Más de 1.5 córners de Bologna** @ **1.07** (Unibet) · prob 87% vs casas 85% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.20 - 1.43)  
-1 25% · X 29% · 2 46%  
-1X 54% · X2 75% · 12 71%  
-+1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Bologna ✅✅✅➖➖ | Roma ✅✅✅✅✅  
-• H2H: 34 desde 2008: 7V-10E-17D · 2.7 goles/partido · +2.5 en 47%  
-• Bajas: Bologna: 2 fuera, 2 duda (Emil Holm, Thijs Dallinga); Roma: 3 fuera, 3 duda (Wesley, Devyne Rensch, Lorenzo Pellegrini)  
-• Favorito de las casas: Roma @ 1.78  
-📐 **Estadísticas esperadas**  
-Córners 4.4 - 5.0: total +9.5 46% · Bologna +5.5 29% · Roma +4.5 52%  
-Tarjetas 1.9 - 2.0: total +3.5 53% · Bologna +1.5 56% · Roma +2.5 32%  
-Faltas 12.4 - 13.8: total +22.5 73% · Bologna +10.5 68% · Roma +11.5 70%  
-Tiros a puerta 4.1 - 4.6: total +9.5 37% · Bologna +5.5 24% · Roma +4.5 47%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Bologna + Más de 22.5 faltas + Menos de 5.5 córners de Bologna → prob. 43%, cuota justa 2.33 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Bologna + Más de 22.5 faltas + Menos de 5.5 córners de Bologna + Menos de 2.5 tarjetas de Roma → prob. 28%, cuota justa 3.58  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Bologna + Menos de 2.5 tarjetas de Roma): cuota Unibet aprox. 1.96 (producto de piernas) · prob. 49% · ventaja -5%  
-
-## Bologna vs Roma — 04/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 7.5 córners de Bologna** @ **1.09** (Unibet) · prob 87% vs casas 85% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.20 - 1.43)  
-1 25% · X 29% · 2 46%  
-1X 54% · X2 75% · 12 71%  
-+1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Bologna ✅✅✅➖➖ | Roma ✅✅✅✅✅  
-• H2H: 34 desde 2008: 7V-10E-17D · 2.7 goles/partido · +2.5 en 47%  
-• Bajas: Bologna: 2 fuera, 2 duda (Emil Holm, Thijs Dallinga); Roma: 3 fuera, 3 duda (Wesley, Devyne Rensch, Lorenzo Pellegrini)  
-• Favorito de las casas: Roma @ 1.78  
-📐 **Estadísticas esperadas**  
-Córners 4.4 - 5.0: total +9.5 46% · Bologna +5.5 29% · Roma +4.5 52%  
-Tarjetas 1.9 - 2.0: total +3.5 53% · Bologna +1.5 56% · Roma +2.5 32%  
-Faltas 12.4 - 13.8: total +22.5 73% · Bologna +10.5 68% · Roma +11.5 70%  
-Tiros a puerta 4.1 - 4.6: total +9.5 37% · Bologna +5.5 24% · Roma +4.5 47%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Bologna + Más de 22.5 faltas + Menos de 5.5 córners de Bologna → prob. 43%, cuota justa 2.33 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Bologna + Más de 22.5 faltas + Menos de 5.5 córners de Bologna + Menos de 2.5 tarjetas de Roma → prob. 28%, cuota justa 3.58  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Bologna + Menos de 2.5 tarjetas de Roma): cuota Unibet aprox. 1.96 (producto de piernas) · prob. 49% · ventaja -5%  
-
-## Bologna vs Roma — 04/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Más de 2.5 córners de Roma** @ **1.15** (Unibet) · prob 81% vs casas 80% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.20 - 1.43)  
-1 25% · X 29% · 2 46%  
-1X 54% · X2 75% · 12 71%  
-+1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Bologna ✅✅✅➖➖ | Roma ✅✅✅✅✅  
-• H2H: 34 desde 2008: 7V-10E-17D · 2.7 goles/partido · +2.5 en 47%  
-• Bajas: Bologna: 2 fuera, 2 duda (Emil Holm, Thijs Dallinga); Roma: 3 fuera, 3 duda (Wesley, Devyne Rensch, Lorenzo Pellegrini)  
-• Favorito de las casas: Roma @ 1.78  
-📐 **Estadísticas esperadas**  
-Córners 4.4 - 5.0: total +9.5 46% · Bologna +5.5 29% · Roma +4.5 52%  
-Tarjetas 1.9 - 2.0: total +3.5 53% · Bologna +1.5 56% · Roma +2.5 32%  
-Faltas 12.4 - 13.8: total +22.5 73% · Bologna +10.5 68% · Roma +11.5 70%  
-Tiros a puerta 4.1 - 4.6: total +9.5 37% · Bologna +5.5 24% · Roma +4.5 47%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Bologna + Más de 22.5 faltas + Menos de 5.5 córners de Bologna → prob. 43%, cuota justa 2.33 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Bologna + Más de 22.5 faltas + Menos de 5.5 córners de Bologna + Menos de 2.5 tarjetas de Roma → prob. 28%, cuota justa 3.58  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Bologna + Menos de 2.5 tarjetas de Roma): cuota Unibet aprox. 1.96 (producto de piernas) · prob. 49% · ventaja -5%  
-
-## Bologna vs Roma — 04/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 6.5 córners de Roma** @ **1.28** (Unibet) · prob 73% vs casas 72% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.20 - 1.43)  
-1 25% · X 29% · 2 46%  
-1X 54% · X2 75% · 12 71%  
-+1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Bologna ✅✅✅➖➖ | Roma ✅✅✅✅✅  
-• H2H: 34 desde 2008: 7V-10E-17D · 2.7 goles/partido · +2.5 en 47%  
-• Bajas: Bologna: 2 fuera, 2 duda (Emil Holm, Thijs Dallinga); Roma: 3 fuera, 3 duda (Wesley, Devyne Rensch, Lorenzo Pellegrini)  
-• Favorito de las casas: Roma @ 1.78  
-📐 **Estadísticas esperadas**  
-Córners 4.4 - 5.0: total +9.5 46% · Bologna +5.5 29% · Roma +4.5 52%  
-Tarjetas 1.9 - 2.0: total +3.5 53% · Bologna +1.5 56% · Roma +2.5 32%  
-Faltas 12.4 - 13.8: total +22.5 73% · Bologna +10.5 68% · Roma +11.5 70%  
-Tiros a puerta 4.1 - 4.6: total +9.5 37% · Bologna +5.5 24% · Roma +4.5 47%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Bologna + Más de 22.5 faltas + Menos de 5.5 córners de Bologna → prob. 43%, cuota justa 2.33 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Bologna + Más de 22.5 faltas + Menos de 5.5 córners de Bologna + Menos de 2.5 tarjetas de Roma → prob. 28%, cuota justa 3.58  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Bologna + Menos de 2.5 tarjetas de Roma): cuota Unibet aprox. 1.96 (producto de piernas) · prob. 49% · ventaja -5%  
-
-## Sheffield United vs West Ham — 04/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Sheffield United +0.25 (hándicap asiático)** @ **1.85** (mejor del mercado) · prob 53% vs casas 52% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.61 - 1.60)  
-1 30% · X 28% · 2 42%  
-1X 58% · X2 70% · 12 72%  
-+1.5 84% · +2.5 62% · +3.5 40% · Ambos marcan 64%  
-Marcadores: 1-1 11% · 2-1 8% · 1-2 8% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Sheffield United ✅❌✅➖➖ | West Ham ➖❌➖❌✅  
-• H2H: 8 desde 2006: 2V-2E-4D · 2.1 goles/partido · +2.5 en 38%  
-• Bajas: Sheffield United: sin bajas; West Ham: sin bajas  
-• Favorito de las casas: West Ham @ 2.40  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 5.4: total +10.5 52% · Sheffield United +5.5 44% · West Ham +4.5 58%  
-Tarjetas 1.8 - 2.5: total +4.5 42% · Sheffield United +2.5 27% · West Ham +2.5 46%  
-Faltas 10.4 - 13.0: total +22.5 56% · Sheffield United +11.5 36% · West Ham +11.5 64%  
-Tiros a puerta 4.6 - 4.8: total +8.5 58% · Sheffield United +4.5 47% · West Ham +3.5 69%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Sheffield United + Más de 3.5 tiros a puerta de West Ham + Menos de 11.5 faltas de Sheffield United → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Sheffield United + Más de 3.5 tiros a puerta de West Ham + Menos de 11.5 faltas de Sheffield United + Más de 2.5 goles + Más de 4.5 córners de West Ham → prob. 15%, cuota justa 6.63  
-🎯 Simulada (con cuota: Más de 3.5 tiros a puerta de West Ham + Más de 2.5 goles): cuota Unibet aprox. 2.73 (producto de piernas) · prob. 48% · ventaja +30% → 1 u en la banca de simulación  
-
-## Sheffield United vs West Ham — 04/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Más de 10.5 córners** @ **1.97** (Unibet) · prob 49% vs casas 47% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.61 - 1.60)  
-1 30% · X 28% · 2 42%  
-1X 58% · X2 70% · 12 72%  
-+1.5 84% · +2.5 62% · +3.5 40% · Ambos marcan 64%  
-Marcadores: 1-1 11% · 2-1 8% · 1-2 8% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Sheffield United ✅❌✅➖➖ | West Ham ➖❌➖❌✅  
-• H2H: 8 desde 2006: 2V-2E-4D · 2.1 goles/partido · +2.5 en 38%  
-• Bajas: Sheffield United: sin bajas; West Ham: sin bajas  
-• Favorito de las casas: West Ham @ 2.40  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 5.4: total +10.5 52% · Sheffield United +5.5 44% · West Ham +4.5 58%  
-Tarjetas 1.8 - 2.5: total +4.5 42% · Sheffield United +2.5 27% · West Ham +2.5 46%  
-Faltas 10.4 - 13.0: total +22.5 56% · Sheffield United +11.5 36% · West Ham +11.5 64%  
-Tiros a puerta 4.6 - 4.8: total +8.5 58% · Sheffield United +4.5 47% · West Ham +3.5 69%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Sheffield United + Más de 3.5 tiros a puerta de West Ham + Menos de 11.5 faltas de Sheffield United → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Sheffield United + Más de 3.5 tiros a puerta de West Ham + Menos de 11.5 faltas de Sheffield United + Más de 2.5 goles + Más de 4.5 córners de West Ham → prob. 15%, cuota justa 6.63  
-🎯 Simulada (con cuota: Más de 3.5 tiros a puerta de West Ham + Más de 2.5 goles): cuota Unibet aprox. 2.73 (producto de piernas) · prob. 48% · ventaja +30% → 1 u en la banca de simulación  
-
-## Sheffield United vs West Ham — 04/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Menos de 13.5 córners** @ **1.16** (Unibet) · prob 78% vs casas 79% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.61 - 1.60)  
-1 30% · X 28% · 2 42%  
-1X 58% · X2 70% · 12 72%  
-+1.5 84% · +2.5 62% · +3.5 40% · Ambos marcan 64%  
-Marcadores: 1-1 11% · 2-1 8% · 1-2 8% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Sheffield United ✅❌✅➖➖ | West Ham ➖❌➖❌✅  
-• H2H: 8 desde 2006: 2V-2E-4D · 2.1 goles/partido · +2.5 en 38%  
-• Bajas: Sheffield United: sin bajas; West Ham: sin bajas  
-• Favorito de las casas: West Ham @ 2.40  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 5.4: total +10.5 52% · Sheffield United +5.5 44% · West Ham +4.5 58%  
-Tarjetas 1.8 - 2.5: total +4.5 42% · Sheffield United +2.5 27% · West Ham +2.5 46%  
-Faltas 10.4 - 13.0: total +22.5 56% · Sheffield United +11.5 36% · West Ham +11.5 64%  
-Tiros a puerta 4.6 - 4.8: total +8.5 58% · Sheffield United +4.5 47% · West Ham +3.5 69%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Sheffield United + Más de 3.5 tiros a puerta de West Ham + Menos de 11.5 faltas de Sheffield United → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Sheffield United + Más de 3.5 tiros a puerta de West Ham + Menos de 11.5 faltas de Sheffield United + Más de 2.5 goles + Más de 4.5 córners de West Ham → prob. 15%, cuota justa 6.63  
-🎯 Simulada (con cuota: Más de 3.5 tiros a puerta de West Ham + Más de 2.5 goles): cuota Unibet aprox. 2.73 (producto de piernas) · prob. 48% · ventaja +30% → 1 u en la banca de simulación  
-
-## Sheffield United vs West Ham — 04/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Más de 5.5 córners de Sheffield United** @ **2.63** (Unibet) · prob 40% vs casas 35% · ventaja +4%
-
-- ❌ Valor: ventaja +4% (mín. 8% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.61 - 1.60)  
-1 30% · X 28% · 2 42%  
-1X 58% · X2 70% · 12 72%  
-+1.5 84% · +2.5 62% · +3.5 40% · Ambos marcan 64%  
-Marcadores: 1-1 11% · 2-1 8% · 1-2 8% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Sheffield United ✅❌✅➖➖ | West Ham ➖❌➖❌✅  
-• H2H: 8 desde 2006: 2V-2E-4D · 2.1 goles/partido · +2.5 en 38%  
-• Bajas: Sheffield United: sin bajas; West Ham: sin bajas  
-• Favorito de las casas: West Ham @ 2.40  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 5.4: total +10.5 52% · Sheffield United +5.5 44% · West Ham +4.5 58%  
-Tarjetas 1.8 - 2.5: total +4.5 42% · Sheffield United +2.5 27% · West Ham +2.5 46%  
-Faltas 10.4 - 13.0: total +22.5 56% · Sheffield United +11.5 36% · West Ham +11.5 64%  
-Tiros a puerta 4.6 - 4.8: total +8.5 58% · Sheffield United +4.5 47% · West Ham +3.5 69%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Sheffield United + Más de 3.5 tiros a puerta de West Ham + Menos de 11.5 faltas de Sheffield United → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Sheffield United + Más de 3.5 tiros a puerta de West Ham + Menos de 11.5 faltas de Sheffield United + Más de 2.5 goles + Más de 4.5 córners de West Ham → prob. 15%, cuota justa 6.63  
-🎯 Simulada (con cuota: Más de 3.5 tiros a puerta de West Ham + Más de 2.5 goles): cuota Unibet aprox. 2.73 (producto de piernas) · prob. 48% · ventaja +30% → 1 u en la banca de simulación  
-
-## Sheffield United vs West Ham — 04/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Menos de 7.5 córners de Sheffield United** @ **1.11** (Unibet) · prob 80% vs casas 82% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.61 - 1.60)  
-1 30% · X 28% · 2 42%  
-1X 58% · X2 70% · 12 72%  
-+1.5 84% · +2.5 62% · +3.5 40% · Ambos marcan 64%  
-Marcadores: 1-1 11% · 2-1 8% · 1-2 8% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Sheffield United ✅❌✅➖➖ | West Ham ➖❌➖❌✅  
-• H2H: 8 desde 2006: 2V-2E-4D · 2.1 goles/partido · +2.5 en 38%  
-• Bajas: Sheffield United: sin bajas; West Ham: sin bajas  
-• Favorito de las casas: West Ham @ 2.40  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 5.4: total +10.5 52% · Sheffield United +5.5 44% · West Ham +4.5 58%  
-Tarjetas 1.8 - 2.5: total +4.5 42% · Sheffield United +2.5 27% · West Ham +2.5 46%  
-Faltas 10.4 - 13.0: total +22.5 56% · Sheffield United +11.5 36% · West Ham +11.5 64%  
-Tiros a puerta 4.6 - 4.8: total +8.5 58% · Sheffield United +4.5 47% · West Ham +3.5 69%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Sheffield United + Más de 3.5 tiros a puerta de West Ham + Menos de 11.5 faltas de Sheffield United → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Sheffield United + Más de 3.5 tiros a puerta de West Ham + Menos de 11.5 faltas de Sheffield United + Más de 2.5 goles + Más de 4.5 córners de West Ham → prob. 15%, cuota justa 6.63  
-🎯 Simulada (con cuota: Más de 3.5 tiros a puerta de West Ham + Más de 2.5 goles): cuota Unibet aprox. 2.73 (producto de piernas) · prob. 48% · ventaja +30% → 1 u en la banca de simulación  
-
-## Sheffield United vs West Ham — 04/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Menos de 5.5 córners de West Ham** @ **1.77** (Unibet) · prob 54% vs casas 52% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.61 - 1.60)  
-1 30% · X 28% · 2 42%  
-1X 58% · X2 70% · 12 72%  
-+1.5 84% · +2.5 62% · +3.5 40% · Ambos marcan 64%  
-Marcadores: 1-1 11% · 2-1 8% · 1-2 8% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Sheffield United ✅❌✅➖➖ | West Ham ➖❌➖❌✅  
-• H2H: 8 desde 2006: 2V-2E-4D · 2.1 goles/partido · +2.5 en 38%  
-• Bajas: Sheffield United: sin bajas; West Ham: sin bajas  
-• Favorito de las casas: West Ham @ 2.40  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 5.4: total +10.5 52% · Sheffield United +5.5 44% · West Ham +4.5 58%  
-Tarjetas 1.8 - 2.5: total +4.5 42% · Sheffield United +2.5 27% · West Ham +2.5 46%  
-Faltas 10.4 - 13.0: total +22.5 56% · Sheffield United +11.5 36% · West Ham +11.5 64%  
-Tiros a puerta 4.6 - 4.8: total +8.5 58% · Sheffield United +4.5 47% · West Ham +3.5 69%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Sheffield United + Más de 3.5 tiros a puerta de West Ham + Menos de 11.5 faltas de Sheffield United → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Sheffield United + Más de 3.5 tiros a puerta de West Ham + Menos de 11.5 faltas de Sheffield United + Más de 2.5 goles + Más de 4.5 córners de West Ham → prob. 15%, cuota justa 6.63  
-🎯 Simulada (con cuota: Más de 3.5 tiros a puerta de West Ham + Más de 2.5 goles): cuota Unibet aprox. 2.73 (producto de piernas) · prob. 48% · ventaja +30% → 1 u en la banca de simulación  
-
-## Sheffield United vs West Ham — 04/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Más de 3.5 córners de West Ham** @ **1.26** (Unibet) · prob 73% vs casas 73% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.61 - 1.60)  
-1 30% · X 28% · 2 42%  
-1X 58% · X2 70% · 12 72%  
-+1.5 84% · +2.5 62% · +3.5 40% · Ambos marcan 64%  
-Marcadores: 1-1 11% · 2-1 8% · 1-2 8% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Sheffield United ✅❌✅➖➖ | West Ham ➖❌➖❌✅  
-• H2H: 8 desde 2006: 2V-2E-4D · 2.1 goles/partido · +2.5 en 38%  
-• Bajas: Sheffield United: sin bajas; West Ham: sin bajas  
-• Favorito de las casas: West Ham @ 2.40  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 5.4: total +10.5 52% · Sheffield United +5.5 44% · West Ham +4.5 58%  
-Tarjetas 1.8 - 2.5: total +4.5 42% · Sheffield United +2.5 27% · West Ham +2.5 46%  
-Faltas 10.4 - 13.0: total +22.5 56% · Sheffield United +11.5 36% · West Ham +11.5 64%  
-Tiros a puerta 4.6 - 4.8: total +8.5 58% · Sheffield United +4.5 47% · West Ham +3.5 69%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Sheffield United + Más de 3.5 tiros a puerta de West Ham + Menos de 11.5 faltas de Sheffield United → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Sheffield United + Más de 3.5 tiros a puerta de West Ham + Menos de 11.5 faltas de Sheffield United + Más de 2.5 goles + Más de 4.5 córners de West Ham → prob. 15%, cuota justa 6.63  
-🎯 Simulada (con cuota: Más de 3.5 tiros a puerta de West Ham + Más de 2.5 goles): cuota Unibet aprox. 2.73 (producto de piernas) · prob. 48% · ventaja +30% → 1 u en la banca de simulación  
-
-## Alaves vs Espanol — 04/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Alaves -0.5 (hándicap asiático)** @ **1.98** (mejor del mercado) · prob 49% vs casas 49% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.00)  
-1 47% · X 29% · 2 24%  
-1X 76% · X2 53% · 12 71%  
-+1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Alaves ➖❌➖✅✅ | Espanol ❌✅➖✅➖  
-• H2H: 16 desde 2005: 5V-4E-7D · 1.8 goles/partido · +2.5 en 38%  
-• Bajas: Alaves: 3 fuera, 1 duda (Hugo Novoa, Mikel Rodriguez, Facundo Garces); Espanol: 2 fuera, 2 duda (Pol Lozano, Kike Garcia)  
-• Favorito de las casas: Alaves @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 3.8: total +10.5 38% · Alaves +5.5 50% · Espanol +4.5 33%  
-Tarjetas 2.4 - 2.9: total +4.5 60% · Alaves +2.5 44% · Espanol +2.5 57%  
-Faltas 13.8 - 15.2: total +25.5 71% · Alaves +12.5 61% · Espanol +12.5 73%  
-Tiros a puerta 5.5 - 3.0: total +9.5 35% · Alaves +5.5 46% · Espanol +4.5 20%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Menos de 4.5 córners de Espanol → prob. 42%, cuota justa 2.40 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Menos de 4.5 córners de Espanol + Más de 4.5 tarjetas + Menos de 2.5 goles → prob. 18%, cuota justa 5.62  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Espanol + Menos de 2.5 goles): cuota Unibet aprox. 2.08 (producto de piernas) · prob. 52% · ventaja +8% → 1 u en la banca de simulación  
-
-## Alaves vs Espanol — 04/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 6.5 córners** @ **1.16** (Unibet) · prob 81% vs casas 80% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.00)  
-1 47% · X 29% · 2 24%  
-1X 76% · X2 53% · 12 71%  
-+1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Alaves ➖❌➖✅✅ | Espanol ❌✅➖✅➖  
-• H2H: 16 desde 2005: 5V-4E-7D · 1.8 goles/partido · +2.5 en 38%  
-• Bajas: Alaves: 3 fuera, 1 duda (Hugo Novoa, Mikel Rodriguez, Facundo Garces); Espanol: 2 fuera, 2 duda (Pol Lozano, Kike Garcia)  
-• Favorito de las casas: Alaves @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 3.8: total +10.5 38% · Alaves +5.5 50% · Espanol +4.5 33%  
-Tarjetas 2.4 - 2.9: total +4.5 60% · Alaves +2.5 44% · Espanol +2.5 57%  
-Faltas 13.8 - 15.2: total +25.5 71% · Alaves +12.5 61% · Espanol +12.5 73%  
-Tiros a puerta 5.5 - 3.0: total +9.5 35% · Alaves +5.5 46% · Espanol +4.5 20%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Menos de 4.5 córners de Espanol → prob. 42%, cuota justa 2.40 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Menos de 4.5 córners de Espanol + Más de 4.5 tarjetas + Menos de 2.5 goles → prob. 18%, cuota justa 5.62  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Espanol + Menos de 2.5 goles): cuota Unibet aprox. 2.08 (producto de piernas) · prob. 52% · ventaja +8% → 1 u en la banca de simulación  
-
-## Alaves vs Espanol — 04/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 13.5 córners** @ **1.10** (Unibet) · prob 85% vs casas 83% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.00)  
-1 47% · X 29% · 2 24%  
-1X 76% · X2 53% · 12 71%  
-+1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Alaves ➖❌➖✅✅ | Espanol ❌✅➖✅➖  
-• H2H: 16 desde 2005: 5V-4E-7D · 1.8 goles/partido · +2.5 en 38%  
-• Bajas: Alaves: 3 fuera, 1 duda (Hugo Novoa, Mikel Rodriguez, Facundo Garces); Espanol: 2 fuera, 2 duda (Pol Lozano, Kike Garcia)  
-• Favorito de las casas: Alaves @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 3.8: total +10.5 38% · Alaves +5.5 50% · Espanol +4.5 33%  
-Tarjetas 2.4 - 2.9: total +4.5 60% · Alaves +2.5 44% · Espanol +2.5 57%  
-Faltas 13.8 - 15.2: total +25.5 71% · Alaves +12.5 61% · Espanol +12.5 73%  
-Tiros a puerta 5.5 - 3.0: total +9.5 35% · Alaves +5.5 46% · Espanol +4.5 20%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Menos de 4.5 córners de Espanol → prob. 42%, cuota justa 2.40 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Menos de 4.5 córners de Espanol + Más de 4.5 tarjetas + Menos de 2.5 goles → prob. 18%, cuota justa 5.62  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Espanol + Menos de 2.5 goles): cuota Unibet aprox. 2.08 (producto de piernas) · prob. 52% · ventaja +8% → 1 u en la banca de simulación  
-
-## Alaves vs Espanol — 04/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 4.5 córners de Alaves** @ **1.48** (Unibet) · prob 63% vs casas 62% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.00)  
-1 47% · X 29% · 2 24%  
-1X 76% · X2 53% · 12 71%  
-+1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Alaves ➖❌➖✅✅ | Espanol ❌✅➖✅➖  
-• H2H: 16 desde 2005: 5V-4E-7D · 1.8 goles/partido · +2.5 en 38%  
-• Bajas: Alaves: 3 fuera, 1 duda (Hugo Novoa, Mikel Rodriguez, Facundo Garces); Espanol: 2 fuera, 2 duda (Pol Lozano, Kike Garcia)  
-• Favorito de las casas: Alaves @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 3.8: total +10.5 38% · Alaves +5.5 50% · Espanol +4.5 33%  
-Tarjetas 2.4 - 2.9: total +4.5 60% · Alaves +2.5 44% · Espanol +2.5 57%  
-Faltas 13.8 - 15.2: total +25.5 71% · Alaves +12.5 61% · Espanol +12.5 73%  
-Tiros a puerta 5.5 - 3.0: total +9.5 35% · Alaves +5.5 46% · Espanol +4.5 20%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Menos de 4.5 córners de Espanol → prob. 42%, cuota justa 2.40 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Menos de 4.5 córners de Espanol + Más de 4.5 tarjetas + Menos de 2.5 goles → prob. 18%, cuota justa 5.62  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Espanol + Menos de 2.5 goles): cuota Unibet aprox. 2.08 (producto de piernas) · prob. 52% · ventaja +8% → 1 u en la banca de simulación  
-
-## Alaves vs Espanol — 04/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 9.5 córners de Alaves** @ **1.09** (Unibet) · prob 86% vs casas 85% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.00)  
-1 47% · X 29% · 2 24%  
-1X 76% · X2 53% · 12 71%  
-+1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Alaves ➖❌➖✅✅ | Espanol ❌✅➖✅➖  
-• H2H: 16 desde 2005: 5V-4E-7D · 1.8 goles/partido · +2.5 en 38%  
-• Bajas: Alaves: 3 fuera, 1 duda (Hugo Novoa, Mikel Rodriguez, Facundo Garces); Espanol: 2 fuera, 2 duda (Pol Lozano, Kike Garcia)  
-• Favorito de las casas: Alaves @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 3.8: total +10.5 38% · Alaves +5.5 50% · Espanol +4.5 33%  
-Tarjetas 2.4 - 2.9: total +4.5 60% · Alaves +2.5 44% · Espanol +2.5 57%  
-Faltas 13.8 - 15.2: total +25.5 71% · Alaves +12.5 61% · Espanol +12.5 73%  
-Tiros a puerta 5.5 - 3.0: total +9.5 35% · Alaves +5.5 46% · Espanol +4.5 20%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Menos de 4.5 córners de Espanol → prob. 42%, cuota justa 2.40 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Menos de 4.5 córners de Espanol + Más de 4.5 tarjetas + Menos de 2.5 goles → prob. 18%, cuota justa 5.62  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Espanol + Menos de 2.5 goles): cuota Unibet aprox. 2.08 (producto de piernas) · prob. 52% · ventaja +8% → 1 u en la banca de simulación  
-
-## Alaves vs Espanol — 04/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 4.5 córners de Espanol** @ **1.44** (Unibet) · prob 65% vs casas 64% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.00)  
-1 47% · X 29% · 2 24%  
-1X 76% · X2 53% · 12 71%  
-+1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Alaves ➖❌➖✅✅ | Espanol ❌✅➖✅➖  
-• H2H: 16 desde 2005: 5V-4E-7D · 1.8 goles/partido · +2.5 en 38%  
-• Bajas: Alaves: 3 fuera, 1 duda (Hugo Novoa, Mikel Rodriguez, Facundo Garces); Espanol: 2 fuera, 2 duda (Pol Lozano, Kike Garcia)  
-• Favorito de las casas: Alaves @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 3.8: total +10.5 38% · Alaves +5.5 50% · Espanol +4.5 33%  
-Tarjetas 2.4 - 2.9: total +4.5 60% · Alaves +2.5 44% · Espanol +2.5 57%  
-Faltas 13.8 - 15.2: total +25.5 71% · Alaves +12.5 61% · Espanol +12.5 73%  
-Tiros a puerta 5.5 - 3.0: total +9.5 35% · Alaves +5.5 46% · Espanol +4.5 20%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Menos de 4.5 córners de Espanol → prob. 42%, cuota justa 2.40 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Menos de 4.5 córners de Espanol + Más de 4.5 tarjetas + Menos de 2.5 goles → prob. 18%, cuota justa 5.62  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Espanol + Menos de 2.5 goles): cuota Unibet aprox. 2.08 (producto de piernas) · prob. 52% · ventaja +8% → 1 u en la banca de simulación  
-
-## Alaves vs Espanol — 04/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 1.5 córners de Espanol** @ **1.11** (Unibet) · prob 84% vs casas 82% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.00)  
-1 47% · X 29% · 2 24%  
-1X 76% · X2 53% · 12 71%  
-+1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Alaves ➖❌➖✅✅ | Espanol ❌✅➖✅➖  
-• H2H: 16 desde 2005: 5V-4E-7D · 1.8 goles/partido · +2.5 en 38%  
-• Bajas: Alaves: 3 fuera, 1 duda (Hugo Novoa, Mikel Rodriguez, Facundo Garces); Espanol: 2 fuera, 2 duda (Pol Lozano, Kike Garcia)  
-• Favorito de las casas: Alaves @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 3.8: total +10.5 38% · Alaves +5.5 50% · Espanol +4.5 33%  
-Tarjetas 2.4 - 2.9: total +4.5 60% · Alaves +2.5 44% · Espanol +2.5 57%  
-Faltas 13.8 - 15.2: total +25.5 71% · Alaves +12.5 61% · Espanol +12.5 73%  
-Tiros a puerta 5.5 - 3.0: total +9.5 35% · Alaves +5.5 46% · Espanol +4.5 20%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Menos de 4.5 córners de Espanol → prob. 42%, cuota justa 2.40 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Menos de 4.5 córners de Espanol + Más de 4.5 tarjetas + Menos de 2.5 goles → prob. 18%, cuota justa 5.62  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Espanol + Menos de 2.5 goles): cuota Unibet aprox. 2.08 (producto de piernas) · prob. 52% · ventaja +8% → 1 u en la banca de simulación  
+Actualizado 04/12/2026 21:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Sp Lisbon vs Maritimo — 04/12 · 21:15
 
@@ -9903,6 +9175,7 @@ Faltas 13.7 - 13.7: total +24.5 68% · Lens +12.5 60% · Le Havre +12.5 60%
 Tiros a puerta 6.8 - 3.1: total +9.5 52% · Lens +5.5 64% · Le Havre +4.5 21%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Le Havre + Menos de 2.5 tarjetas de Lens + Menos de 4.5 córners de Le Havre → prob. 48%, cuota justa 2.07 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Le Havre + Menos de 2.5 tarjetas de Lens + Menos de 4.5 córners de Le Havre + Más de 24.5 faltas → prob. 32%, cuota justa 3.12  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Lens + Menos de 4.5 córners de Le Havre): cuota Unibet aprox. 1.64 (producto de piernas) · prob. 59% · ventaja -3%  
 
 ## Monaco vs Angers — 05/12 · 20:45
 
@@ -9953,6 +9226,7 @@ Faltas 11.8 - 12.3: total +24.5 45% · Paris FC +12.5 40% · Le Mans +12.5 45%
 Tiros a puerta 6.7 - 3.2: total +9.5 52% · Paris FC +5.5 63% · Le Mans +4.5 23%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Le Mans + Menos de 4.5 córners de Le Mans + Menos de 2.5 tarjetas de Paris FC → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Le Mans + Menos de 4.5 córners de Le Mans + Menos de 2.5 tarjetas de Paris FC + Más de 2.5 goles + Menos de 12.5 faltas de Paris FC → prob. 18%, cuota justa 5.56  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Le Mans + Menos de 2.5 tarjetas de Paris FC + Más de 2.5 goles): cuota Unibet aprox. 3.01 (producto de piernas) · prob. 38% · ventaja +14% → 1 u en la banca de simulación  
 
 ## Strasbourg vs Lorient — 05/12 · 20:45
 
@@ -9978,6 +9252,8 @@ Faltas 12.3 - 10.9: total +24.5 39% · Strasbourg +12.5 45% · Lorient +12.5 31%
 Tiros a puerta 5.4 - 3.1: total +9.5 35% · Strasbourg +5.5 45% · Lorient +4.5 21%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Lorient + Menos de 2.5 tarjetas de Strasbourg + Menos de 10.5 córners → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Lorient + Menos de 2.5 tarjetas de Strasbourg + Menos de 10.5 córners + Menos de 12.5 faltas de Lorient → prob. 29%, cuota justa 3.47  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.61 (producto de piernas) · prob. 42% · ventaja +10% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Lorient + Menos de 2.5 tarjetas de Strasbourg): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 59% · ventaja +12% → 1 u en la banca de simulación  
 
 ## St Etienne vs Nancy — 05/12 · 20:45
 
@@ -10028,6 +9304,944 @@ Faltas 9.9 - 12.4: total +22.5 47% · Napoli +10.5 41% · Lecce +11.5 58%
 Tiros a puerta 7.1 - 2.9: total +9.5 52% · Napoli +5.5 67% · Lecce +4.5 17%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Lecce + Menos de 4.5 córners de Lecce + Menos de 2.5 tarjetas de Lecce → prob. 43%, cuota justa 2.32 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Lecce + Menos de 4.5 córners de Lecce + Menos de 2.5 tarjetas de Lecce + Menos de 10.5 faltas de Napoli + Menos de 2.5 goles → prob. 16%, cuota justa 6.34  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.95 (producto de piernas) · prob. 43% · ventaja -16%  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Lecce + Menos de 2.5 goles): cuota Unibet aprox. 2.78 (producto de piernas) · prob. 52% · ventaja +44% → 1 u en la banca de simulación  
+
+## Lens vs Le Havre — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 8.5 córners de Lens** @ **3.45** (Unibet) · prob 30% vs casas 27% · ventaja +2%
+
+- ❌ Valor: ventaja +2% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.86 - 0.85)  
+1 73% · X 19% · 2 9%  
+1X 91% · X2 27% · 12 81%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 2-0 12% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Lens ✅❌❌➖✅ | Le Havre ❌❌❌❌❌  
+• H2H: 22 desde 2012: 6V-8E-8D · 2.5 goles/partido · +2.5 en 41%  
+• Bajas: Lens: 1 fuera, 3 duda (Maik Nawrocki); Le Havre: 4 fuera, 3 duda (Mbwana Samatta, Junior Mwanga, Ayumu Seko)  
+• Favorito de las casas: Lens @ 1.34  
+📐 **Estadísticas esperadas**  
+Córners 7.3 - 3.2: total +10.5 47% · Lens +5.5 66% · Le Havre +4.5 24%  
+Tarjetas 1.6 - 2.2: total +4.5 34% · Lens +2.5 22% · Le Havre +2.5 38%  
+Faltas 13.7 - 13.7: total +24.5 68% · Lens +12.5 60% · Le Havre +12.5 60%  
+Tiros a puerta 6.8 - 3.1: total +9.5 52% · Lens +5.5 64% · Le Havre +4.5 21%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Le Havre + Menos de 2.5 tarjetas de Lens + Menos de 4.5 córners de Le Havre → prob. 48%, cuota justa 2.07 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Le Havre + Menos de 2.5 tarjetas de Lens + Menos de 4.5 córners de Le Havre + Más de 24.5 faltas → prob. 32%, cuota justa 3.12  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Lens + Menos de 4.5 córners de Le Havre): cuota Unibet aprox. 1.64 (producto de piernas) · prob. 59% · ventaja -3%  
+
+## Lens vs Le Havre — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 9.5 córners de Lens** @ **1.14** (Unibet) · prob 78% vs casas 80% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.86 - 0.85)  
+1 73% · X 19% · 2 9%  
+1X 91% · X2 27% · 12 81%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 2-0 12% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Lens ✅❌❌➖✅ | Le Havre ❌❌❌❌❌  
+• H2H: 22 desde 2012: 6V-8E-8D · 2.5 goles/partido · +2.5 en 41%  
+• Bajas: Lens: 1 fuera, 3 duda (Maik Nawrocki); Le Havre: 4 fuera, 3 duda (Mbwana Samatta, Junior Mwanga, Ayumu Seko)  
+• Favorito de las casas: Lens @ 1.34  
+📐 **Estadísticas esperadas**  
+Córners 7.3 - 3.2: total +10.5 47% · Lens +5.5 66% · Le Havre +4.5 24%  
+Tarjetas 1.6 - 2.2: total +4.5 34% · Lens +2.5 22% · Le Havre +2.5 38%  
+Faltas 13.7 - 13.7: total +24.5 68% · Lens +12.5 60% · Le Havre +12.5 60%  
+Tiros a puerta 6.8 - 3.1: total +9.5 52% · Lens +5.5 64% · Le Havre +4.5 21%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Le Havre + Menos de 2.5 tarjetas de Lens + Menos de 4.5 córners de Le Havre → prob. 48%, cuota justa 2.07 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Le Havre + Menos de 2.5 tarjetas de Lens + Menos de 4.5 córners de Le Havre + Más de 24.5 faltas → prob. 32%, cuota justa 3.12  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Lens + Menos de 4.5 córners de Le Havre): cuota Unibet aprox. 1.64 (producto de piernas) · prob. 59% · ventaja -3%  
+
+## Lens vs Le Havre — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 10.5 córners** @ **2.23** (Unibet) · prob 44% vs casas 41% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.86 - 0.85)  
+1 73% · X 19% · 2 9%  
+1X 91% · X2 27% · 12 81%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 2-0 12% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Lens ✅❌❌➖✅ | Le Havre ❌❌❌❌❌  
+• H2H: 22 desde 2012: 6V-8E-8D · 2.5 goles/partido · +2.5 en 41%  
+• Bajas: Lens: 1 fuera, 3 duda (Maik Nawrocki); Le Havre: 4 fuera, 3 duda (Mbwana Samatta, Junior Mwanga, Ayumu Seko)  
+• Favorito de las casas: Lens @ 1.34  
+📐 **Estadísticas esperadas**  
+Córners 7.3 - 3.2: total +10.5 47% · Lens +5.5 66% · Le Havre +4.5 24%  
+Tarjetas 1.6 - 2.2: total +4.5 34% · Lens +2.5 22% · Le Havre +2.5 38%  
+Faltas 13.7 - 13.7: total +24.5 68% · Lens +12.5 60% · Le Havre +12.5 60%  
+Tiros a puerta 6.8 - 3.1: total +9.5 52% · Lens +5.5 64% · Le Havre +4.5 21%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Le Havre + Menos de 2.5 tarjetas de Lens + Menos de 4.5 córners de Le Havre → prob. 48%, cuota justa 2.07 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Le Havre + Menos de 2.5 tarjetas de Lens + Menos de 4.5 córners de Le Havre + Más de 24.5 faltas → prob. 32%, cuota justa 3.12  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Lens + Menos de 4.5 córners de Le Havre): cuota Unibet aprox. 1.64 (producto de piernas) · prob. 59% · ventaja -3%  
+
+## Lens vs Le Havre — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 13.5 córners** @ **1.13** (Unibet) · prob 81% vs casas 82% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.86 - 0.85)  
+1 73% · X 19% · 2 9%  
+1X 91% · X2 27% · 12 81%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 2-0 12% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Lens ✅❌❌➖✅ | Le Havre ❌❌❌❌❌  
+• H2H: 22 desde 2012: 6V-8E-8D · 2.5 goles/partido · +2.5 en 41%  
+• Bajas: Lens: 1 fuera, 3 duda (Maik Nawrocki); Le Havre: 4 fuera, 3 duda (Mbwana Samatta, Junior Mwanga, Ayumu Seko)  
+• Favorito de las casas: Lens @ 1.34  
+📐 **Estadísticas esperadas**  
+Córners 7.3 - 3.2: total +10.5 47% · Lens +5.5 66% · Le Havre +4.5 24%  
+Tarjetas 1.6 - 2.2: total +4.5 34% · Lens +2.5 22% · Le Havre +2.5 38%  
+Faltas 13.7 - 13.7: total +24.5 68% · Lens +12.5 60% · Le Havre +12.5 60%  
+Tiros a puerta 6.8 - 3.1: total +9.5 52% · Lens +5.5 64% · Le Havre +4.5 21%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Le Havre + Menos de 2.5 tarjetas de Lens + Menos de 4.5 córners de Le Havre → prob. 48%, cuota justa 2.07 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Le Havre + Menos de 2.5 tarjetas de Lens + Menos de 4.5 córners de Le Havre + Más de 24.5 faltas → prob. 32%, cuota justa 3.12  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Lens + Menos de 4.5 córners de Le Havre): cuota Unibet aprox. 1.64 (producto de piernas) · prob. 59% · ventaja -3%  
+
+## Lens vs Le Havre — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 1.5 córners de Le Havre** @ **1.19** (Unibet) · prob 78% vs casas 78% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.86 - 0.85)  
+1 73% · X 19% · 2 9%  
+1X 91% · X2 27% · 12 81%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 2-0 12% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Lens ✅❌❌➖✅ | Le Havre ❌❌❌❌❌  
+• H2H: 22 desde 2012: 6V-8E-8D · 2.5 goles/partido · +2.5 en 41%  
+• Bajas: Lens: 1 fuera, 3 duda (Maik Nawrocki); Le Havre: 4 fuera, 3 duda (Mbwana Samatta, Junior Mwanga, Ayumu Seko)  
+• Favorito de las casas: Lens @ 1.34  
+📐 **Estadísticas esperadas**  
+Córners 7.3 - 3.2: total +10.5 47% · Lens +5.5 66% · Le Havre +4.5 24%  
+Tarjetas 1.6 - 2.2: total +4.5 34% · Lens +2.5 22% · Le Havre +2.5 38%  
+Faltas 13.7 - 13.7: total +24.5 68% · Lens +12.5 60% · Le Havre +12.5 60%  
+Tiros a puerta 6.8 - 3.1: total +9.5 52% · Lens +5.5 64% · Le Havre +4.5 21%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Le Havre + Menos de 2.5 tarjetas de Lens + Menos de 4.5 córners de Le Havre → prob. 48%, cuota justa 2.07 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Le Havre + Menos de 2.5 tarjetas de Lens + Menos de 4.5 córners de Le Havre + Más de 24.5 faltas → prob. 32%, cuota justa 3.12  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Lens + Menos de 4.5 córners de Le Havre): cuota Unibet aprox. 1.64 (producto de piernas) · prob. 59% · ventaja -3%  
+
+## Lens vs Le Havre — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 4.5 córners de Le Havre** @ **1.30** (Unibet) · prob 74% vs casas 71% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.86 - 0.85)  
+1 73% · X 19% · 2 9%  
+1X 91% · X2 27% · 12 81%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 2-0 12% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Lens ✅❌❌➖✅ | Le Havre ❌❌❌❌❌  
+• H2H: 22 desde 2012: 6V-8E-8D · 2.5 goles/partido · +2.5 en 41%  
+• Bajas: Lens: 1 fuera, 3 duda (Maik Nawrocki); Le Havre: 4 fuera, 3 duda (Mbwana Samatta, Junior Mwanga, Ayumu Seko)  
+• Favorito de las casas: Lens @ 1.34  
+📐 **Estadísticas esperadas**  
+Córners 7.3 - 3.2: total +10.5 47% · Lens +5.5 66% · Le Havre +4.5 24%  
+Tarjetas 1.6 - 2.2: total +4.5 34% · Lens +2.5 22% · Le Havre +2.5 38%  
+Faltas 13.7 - 13.7: total +24.5 68% · Lens +12.5 60% · Le Havre +12.5 60%  
+Tiros a puerta 6.8 - 3.1: total +9.5 52% · Lens +5.5 64% · Le Havre +4.5 21%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Le Havre + Menos de 2.5 tarjetas de Lens + Menos de 4.5 córners de Le Havre → prob. 48%, cuota justa 2.07 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Le Havre + Menos de 2.5 tarjetas de Lens + Menos de 4.5 córners de Le Havre + Más de 24.5 faltas → prob. 32%, cuota justa 3.12  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Lens + Menos de 4.5 córners de Le Havre): cuota Unibet aprox. 1.64 (producto de piernas) · prob. 59% · ventaja -3%  
+
+## Monaco vs Angers — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 2.5 córners de Angers** @ **1.60** (Unibet) · prob 59% vs casas 57% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.98 - 0.73)  
+1 74% · X 18% · 2 8%  
+1X 92% · X2 26% · 12 82%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 45%  
+Marcadores: 2-0 13% · 1-0 13% · 1-1 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Monaco ➖❌➖➖✅ | Angers ➖❌❌❌❌  
+• H2H: 24 desde 2011: 16V-4E-4D · 2.3 goles/partido · +2.5 en 46%  
+• Bajas: Monaco: 0 fuera, 7 duda; Angers: 1 fuera, 1 duda (Yassin Belkhdim)  
+• Favorito de las casas: Monaco @ 1.27  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.3: total +10.5 36% · Monaco +5.5 55% · Angers +4.5 25%  
+Tarjetas 1.4 - 2.0: total +4.5 26% · Monaco +2.5 17% · Angers +2.5 32%  
+Faltas 12.0 - 10.3: total +24.5 32% · Monaco +12.5 42% · Angers +12.5 24%  
+Tiros a puerta 6.5 - 2.8: total +9.5 45% · Monaco +5.5 60% · Angers +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Angers + Menos de 2.5 tarjetas de Monaco + Menos de 12.5 faltas de Angers → prob. 53%, cuota justa 1.90 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Angers + Menos de 2.5 tarjetas de Monaco + Menos de 12.5 faltas de Angers + Menos de 4.5 córners de Angers → prob. 40%, cuota justa 2.48  
+
+## Monaco vs Angers — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 5.5 córners de Angers** @ **1.09** (Unibet) · prob 84% vs casas 84% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.98 - 0.73)  
+1 74% · X 18% · 2 8%  
+1X 92% · X2 26% · 12 82%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 45%  
+Marcadores: 2-0 13% · 1-0 13% · 1-1 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Monaco ➖❌➖➖✅ | Angers ➖❌❌❌❌  
+• H2H: 24 desde 2011: 16V-4E-4D · 2.3 goles/partido · +2.5 en 46%  
+• Bajas: Monaco: 0 fuera, 7 duda; Angers: 1 fuera, 1 duda (Yassin Belkhdim)  
+• Favorito de las casas: Monaco @ 1.27  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.3: total +10.5 36% · Monaco +5.5 55% · Angers +4.5 25%  
+Tarjetas 1.4 - 2.0: total +4.5 26% · Monaco +2.5 17% · Angers +2.5 32%  
+Faltas 12.0 - 10.3: total +24.5 32% · Monaco +12.5 42% · Angers +12.5 24%  
+Tiros a puerta 6.5 - 2.8: total +9.5 45% · Monaco +5.5 60% · Angers +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Angers + Menos de 2.5 tarjetas de Monaco + Menos de 12.5 faltas de Angers → prob. 53%, cuota justa 1.90 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Angers + Menos de 2.5 tarjetas de Monaco + Menos de 12.5 faltas de Angers + Menos de 4.5 córners de Angers → prob. 40%, cuota justa 2.48  
+
+## Monaco vs Angers — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 4.5 córners de Monaco** @ **1.26** (Unibet) · prob 70% vs casas 73% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.98 - 0.73)  
+1 74% · X 18% · 2 8%  
+1X 92% · X2 26% · 12 82%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 45%  
+Marcadores: 2-0 13% · 1-0 13% · 1-1 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Monaco ➖❌➖➖✅ | Angers ➖❌❌❌❌  
+• H2H: 24 desde 2011: 16V-4E-4D · 2.3 goles/partido · +2.5 en 46%  
+• Bajas: Monaco: 0 fuera, 7 duda; Angers: 1 fuera, 1 duda (Yassin Belkhdim)  
+• Favorito de las casas: Monaco @ 1.27  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.3: total +10.5 36% · Monaco +5.5 55% · Angers +4.5 25%  
+Tarjetas 1.4 - 2.0: total +4.5 26% · Monaco +2.5 17% · Angers +2.5 32%  
+Faltas 12.0 - 10.3: total +24.5 32% · Monaco +12.5 42% · Angers +12.5 24%  
+Tiros a puerta 6.5 - 2.8: total +9.5 45% · Monaco +5.5 60% · Angers +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Angers + Menos de 2.5 tarjetas de Monaco + Menos de 12.5 faltas de Angers → prob. 53%, cuota justa 1.90 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Angers + Menos de 2.5 tarjetas de Monaco + Menos de 12.5 faltas de Angers + Menos de 4.5 córners de Angers → prob. 40%, cuota justa 2.48  
+
+## Monaco vs Angers — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 4.5 córners de Monaco** @ **3.40** (Unibet) · prob 30% vs casas 27% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.98 - 0.73)  
+1 74% · X 18% · 2 8%  
+1X 92% · X2 26% · 12 82%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 45%  
+Marcadores: 2-0 13% · 1-0 13% · 1-1 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Monaco ➖❌➖➖✅ | Angers ➖❌❌❌❌  
+• H2H: 24 desde 2011: 16V-4E-4D · 2.3 goles/partido · +2.5 en 46%  
+• Bajas: Monaco: 0 fuera, 7 duda; Angers: 1 fuera, 1 duda (Yassin Belkhdim)  
+• Favorito de las casas: Monaco @ 1.27  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.3: total +10.5 36% · Monaco +5.5 55% · Angers +4.5 25%  
+Tarjetas 1.4 - 2.0: total +4.5 26% · Monaco +2.5 17% · Angers +2.5 32%  
+Faltas 12.0 - 10.3: total +24.5 32% · Monaco +12.5 42% · Angers +12.5 24%  
+Tiros a puerta 6.5 - 2.8: total +9.5 45% · Monaco +5.5 60% · Angers +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Angers + Menos de 2.5 tarjetas de Monaco + Menos de 12.5 faltas de Angers → prob. 53%, cuota justa 1.90 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Angers + Menos de 2.5 tarjetas de Monaco + Menos de 12.5 faltas de Angers + Menos de 4.5 córners de Angers → prob. 40%, cuota justa 2.48  
+
+## Monaco vs Angers — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 9.5 córners** @ **2.00** (Unibet) · prob 49% vs casas 46% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.98 - 0.73)  
+1 74% · X 18% · 2 8%  
+1X 92% · X2 26% · 12 82%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 45%  
+Marcadores: 2-0 13% · 1-0 13% · 1-1 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Monaco ➖❌➖➖✅ | Angers ➖❌❌❌❌  
+• H2H: 24 desde 2011: 16V-4E-4D · 2.3 goles/partido · +2.5 en 46%  
+• Bajas: Monaco: 0 fuera, 7 duda; Angers: 1 fuera, 1 duda (Yassin Belkhdim)  
+• Favorito de las casas: Monaco @ 1.27  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.3: total +10.5 36% · Monaco +5.5 55% · Angers +4.5 25%  
+Tarjetas 1.4 - 2.0: total +4.5 26% · Monaco +2.5 17% · Angers +2.5 32%  
+Faltas 12.0 - 10.3: total +24.5 32% · Monaco +12.5 42% · Angers +12.5 24%  
+Tiros a puerta 6.5 - 2.8: total +9.5 45% · Monaco +5.5 60% · Angers +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Angers + Menos de 2.5 tarjetas de Monaco + Menos de 12.5 faltas de Angers → prob. 53%, cuota justa 1.90 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Angers + Menos de 2.5 tarjetas de Monaco + Menos de 12.5 faltas de Angers + Menos de 4.5 córners de Angers → prob. 40%, cuota justa 2.48  
+
+## Monaco vs Angers — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 7.5 córners** @ **1.24** (Unibet) · prob 73% vs casas 74% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.98 - 0.73)  
+1 74% · X 18% · 2 8%  
+1X 92% · X2 26% · 12 82%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 45%  
+Marcadores: 2-0 13% · 1-0 13% · 1-1 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Monaco ➖❌➖➖✅ | Angers ➖❌❌❌❌  
+• H2H: 24 desde 2011: 16V-4E-4D · 2.3 goles/partido · +2.5 en 46%  
+• Bajas: Monaco: 0 fuera, 7 duda; Angers: 1 fuera, 1 duda (Yassin Belkhdim)  
+• Favorito de las casas: Monaco @ 1.27  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.3: total +10.5 36% · Monaco +5.5 55% · Angers +4.5 25%  
+Tarjetas 1.4 - 2.0: total +4.5 26% · Monaco +2.5 17% · Angers +2.5 32%  
+Faltas 12.0 - 10.3: total +24.5 32% · Monaco +12.5 42% · Angers +12.5 24%  
+Tiros a puerta 6.5 - 2.8: total +9.5 45% · Monaco +5.5 60% · Angers +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Angers + Menos de 2.5 tarjetas de Monaco + Menos de 12.5 faltas de Angers → prob. 53%, cuota justa 1.90 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Angers + Menos de 2.5 tarjetas de Monaco + Menos de 12.5 faltas de Angers + Menos de 4.5 córners de Angers → prob. 40%, cuota justa 2.48  
+
+## Paris FC vs Le Mans — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 6.5 córners** @ **1.21** (Unibet) · prob 78% vs casas 76% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.20 - 1.36)  
+1 65% · X 21% · 2 14%  
+1X 86% · X2 35% · 12 79%  
++1.5 87% · +2.5 69% · +3.5 48% · Ambos marcan 67%  
+Marcadores: 2-1 9% · 1-1 9% · 2-0 7% · 3-1 7%  
+🔎 **Claves**  
+• Forma: Paris FC ❌✅✅✅❌ | Le Mans ➖❌➖✅✅  
+• H2H: 1 desde 2019: 0V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
+• Bajas: Paris FC: 2 fuera, 0 duda (Mamadou Mbow, Nhoa Sangui); Le Mans: 0 fuera, 1 duda  
+• Favorito de las casas: Paris FC @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.3: total +10.5 34% · Paris FC +5.5 53% · Le Mans +4.5 25%  
+Tarjetas 1.8 - 2.3: total +4.5 40% · Paris FC +2.5 28% · Le Mans +2.5 41%  
+Faltas 11.8 - 12.3: total +24.5 45% · Paris FC +12.5 40% · Le Mans +12.5 45%  
+Tiros a puerta 6.7 - 3.2: total +9.5 52% · Paris FC +5.5 63% · Le Mans +4.5 23%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Le Mans + Menos de 4.5 córners de Le Mans + Menos de 2.5 tarjetas de Paris FC → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Le Mans + Menos de 4.5 córners de Le Mans + Menos de 2.5 tarjetas de Paris FC + Más de 2.5 goles + Menos de 12.5 faltas de Paris FC → prob. 18%, cuota justa 5.56  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Le Mans + Menos de 2.5 tarjetas de Paris FC + Más de 2.5 goles): cuota Unibet aprox. 3.01 (producto de piernas) · prob. 38% · ventaja +14% → 1 u en la banca de simulación  
+
+## Paris FC vs Le Mans — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 11.5 córners** @ **1.23** (Unibet) · prob 75% vs casas 74% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.20 - 1.36)  
+1 65% · X 21% · 2 14%  
+1X 86% · X2 35% · 12 79%  
++1.5 87% · +2.5 69% · +3.5 48% · Ambos marcan 67%  
+Marcadores: 2-1 9% · 1-1 9% · 2-0 7% · 3-1 7%  
+🔎 **Claves**  
+• Forma: Paris FC ❌✅✅✅❌ | Le Mans ➖❌➖✅✅  
+• H2H: 1 desde 2019: 0V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
+• Bajas: Paris FC: 2 fuera, 0 duda (Mamadou Mbow, Nhoa Sangui); Le Mans: 0 fuera, 1 duda  
+• Favorito de las casas: Paris FC @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.3: total +10.5 34% · Paris FC +5.5 53% · Le Mans +4.5 25%  
+Tarjetas 1.8 - 2.3: total +4.5 40% · Paris FC +2.5 28% · Le Mans +2.5 41%  
+Faltas 11.8 - 12.3: total +24.5 45% · Paris FC +12.5 40% · Le Mans +12.5 45%  
+Tiros a puerta 6.7 - 3.2: total +9.5 52% · Paris FC +5.5 63% · Le Mans +4.5 23%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Le Mans + Menos de 4.5 córners de Le Mans + Menos de 2.5 tarjetas de Paris FC → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Le Mans + Menos de 4.5 córners de Le Mans + Menos de 2.5 tarjetas de Paris FC + Más de 2.5 goles + Menos de 12.5 faltas de Paris FC → prob. 18%, cuota justa 5.56  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Le Mans + Menos de 2.5 tarjetas de Paris FC + Más de 2.5 goles): cuota Unibet aprox. 3.01 (producto de piernas) · prob. 38% · ventaja +14% → 1 u en la banca de simulación  
+
+## Paris FC vs Le Mans — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 3.5 córners de Le Mans** @ **1.72** (Unibet) · prob 57% vs casas 54% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.20 - 1.36)  
+1 65% · X 21% · 2 14%  
+1X 86% · X2 35% · 12 79%  
++1.5 87% · +2.5 69% · +3.5 48% · Ambos marcan 67%  
+Marcadores: 2-1 9% · 1-1 9% · 2-0 7% · 3-1 7%  
+🔎 **Claves**  
+• Forma: Paris FC ❌✅✅✅❌ | Le Mans ➖❌➖✅✅  
+• H2H: 1 desde 2019: 0V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
+• Bajas: Paris FC: 2 fuera, 0 duda (Mamadou Mbow, Nhoa Sangui); Le Mans: 0 fuera, 1 duda  
+• Favorito de las casas: Paris FC @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.3: total +10.5 34% · Paris FC +5.5 53% · Le Mans +4.5 25%  
+Tarjetas 1.8 - 2.3: total +4.5 40% · Paris FC +2.5 28% · Le Mans +2.5 41%  
+Faltas 11.8 - 12.3: total +24.5 45% · Paris FC +12.5 40% · Le Mans +12.5 45%  
+Tiros a puerta 6.7 - 3.2: total +9.5 52% · Paris FC +5.5 63% · Le Mans +4.5 23%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Le Mans + Menos de 4.5 córners de Le Mans + Menos de 2.5 tarjetas de Paris FC → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Le Mans + Menos de 4.5 córners de Le Mans + Menos de 2.5 tarjetas de Paris FC + Más de 2.5 goles + Menos de 12.5 faltas de Paris FC → prob. 18%, cuota justa 5.56  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Le Mans + Menos de 2.5 tarjetas de Paris FC + Más de 2.5 goles): cuota Unibet aprox. 3.01 (producto de piernas) · prob. 38% · ventaja +14% → 1 u en la banca de simulación  
+
+## Paris FC vs Le Mans — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 1.5 córners de Le Mans** @ **1.14** (Unibet) · prob 80% vs casas 80% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.20 - 1.36)  
+1 65% · X 21% · 2 14%  
+1X 86% · X2 35% · 12 79%  
++1.5 87% · +2.5 69% · +3.5 48% · Ambos marcan 67%  
+Marcadores: 2-1 9% · 1-1 9% · 2-0 7% · 3-1 7%  
+🔎 **Claves**  
+• Forma: Paris FC ❌✅✅✅❌ | Le Mans ➖❌➖✅✅  
+• H2H: 1 desde 2019: 0V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
+• Bajas: Paris FC: 2 fuera, 0 duda (Mamadou Mbow, Nhoa Sangui); Le Mans: 0 fuera, 1 duda  
+• Favorito de las casas: Paris FC @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.3: total +10.5 34% · Paris FC +5.5 53% · Le Mans +4.5 25%  
+Tarjetas 1.8 - 2.3: total +4.5 40% · Paris FC +2.5 28% · Le Mans +2.5 41%  
+Faltas 11.8 - 12.3: total +24.5 45% · Paris FC +12.5 40% · Le Mans +12.5 45%  
+Tiros a puerta 6.7 - 3.2: total +9.5 52% · Paris FC +5.5 63% · Le Mans +4.5 23%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Le Mans + Menos de 4.5 córners de Le Mans + Menos de 2.5 tarjetas de Paris FC → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Le Mans + Menos de 4.5 córners de Le Mans + Menos de 2.5 tarjetas de Paris FC + Más de 2.5 goles + Menos de 12.5 faltas de Paris FC → prob. 18%, cuota justa 5.56  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Le Mans + Menos de 2.5 tarjetas de Paris FC + Más de 2.5 goles): cuota Unibet aprox. 3.01 (producto de piernas) · prob. 38% · ventaja +14% → 1 u en la banca de simulación  
+
+## Paris FC vs Le Mans — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 6.5 córners de Paris FC** @ **2.65** (Unibet) · prob 38% vs casas 35% · ventaja -0%
+
+- ❌ Valor: ventaja -0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.20 - 1.36)  
+1 65% · X 21% · 2 14%  
+1X 86% · X2 35% · 12 79%  
++1.5 87% · +2.5 69% · +3.5 48% · Ambos marcan 67%  
+Marcadores: 2-1 9% · 1-1 9% · 2-0 7% · 3-1 7%  
+🔎 **Claves**  
+• Forma: Paris FC ❌✅✅✅❌ | Le Mans ➖❌➖✅✅  
+• H2H: 1 desde 2019: 0V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
+• Bajas: Paris FC: 2 fuera, 0 duda (Mamadou Mbow, Nhoa Sangui); Le Mans: 0 fuera, 1 duda  
+• Favorito de las casas: Paris FC @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.3: total +10.5 34% · Paris FC +5.5 53% · Le Mans +4.5 25%  
+Tarjetas 1.8 - 2.3: total +4.5 40% · Paris FC +2.5 28% · Le Mans +2.5 41%  
+Faltas 11.8 - 12.3: total +24.5 45% · Paris FC +12.5 40% · Le Mans +12.5 45%  
+Tiros a puerta 6.7 - 3.2: total +9.5 52% · Paris FC +5.5 63% · Le Mans +4.5 23%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Le Mans + Menos de 4.5 córners de Le Mans + Menos de 2.5 tarjetas de Paris FC → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Le Mans + Menos de 4.5 córners de Le Mans + Menos de 2.5 tarjetas de Paris FC + Más de 2.5 goles + Menos de 12.5 faltas de Paris FC → prob. 18%, cuota justa 5.56  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Le Mans + Menos de 2.5 tarjetas de Paris FC + Más de 2.5 goles): cuota Unibet aprox. 3.01 (producto de piernas) · prob. 38% · ventaja +14% → 1 u en la banca de simulación  
+
+## Paris FC vs Le Mans — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 8.5 córners de Paris FC** @ **1.12** (Unibet) · prob 80% vs casas 81% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.20 - 1.36)  
+1 65% · X 21% · 2 14%  
+1X 86% · X2 35% · 12 79%  
++1.5 87% · +2.5 69% · +3.5 48% · Ambos marcan 67%  
+Marcadores: 2-1 9% · 1-1 9% · 2-0 7% · 3-1 7%  
+🔎 **Claves**  
+• Forma: Paris FC ❌✅✅✅❌ | Le Mans ➖❌➖✅✅  
+• H2H: 1 desde 2019: 0V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
+• Bajas: Paris FC: 2 fuera, 0 duda (Mamadou Mbow, Nhoa Sangui); Le Mans: 0 fuera, 1 duda  
+• Favorito de las casas: Paris FC @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.3: total +10.5 34% · Paris FC +5.5 53% · Le Mans +4.5 25%  
+Tarjetas 1.8 - 2.3: total +4.5 40% · Paris FC +2.5 28% · Le Mans +2.5 41%  
+Faltas 11.8 - 12.3: total +24.5 45% · Paris FC +12.5 40% · Le Mans +12.5 45%  
+Tiros a puerta 6.7 - 3.2: total +9.5 52% · Paris FC +5.5 63% · Le Mans +4.5 23%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Le Mans + Menos de 4.5 córners de Le Mans + Menos de 2.5 tarjetas de Paris FC → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Le Mans + Menos de 4.5 córners de Le Mans + Menos de 2.5 tarjetas de Paris FC + Más de 2.5 goles + Menos de 12.5 faltas de Paris FC → prob. 18%, cuota justa 5.56  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Le Mans + Menos de 2.5 tarjetas de Paris FC + Más de 2.5 goles): cuota Unibet aprox. 3.01 (producto de piernas) · prob. 38% · ventaja +14% → 1 u en la banca de simulación  
+
+## Strasbourg vs Lorient — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 2.5 córners de Lorient** @ **1.37** (Unibet) · prob 68% vs casas 67% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.63 - 1.02)  
+1 58% · X 25% · 2 16%  
+1X 84% · X2 42% · 12 75%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 52%  
+Marcadores: 1-1 12% · 1-0 11% · 2-1 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Strasbourg ❌✅❌❌✅ | Lorient ➖❌✅➖❌  
+• H2H: 12 desde 2007: 3V-5E-4D · 2.3 goles/partido · +2.5 en 50%  
+• Bajas: Strasbourg: 1 fuera, 7 duda (Joaquin Panichelli); Lorient: 1 fuera, 3 duda (Bandiougou Fadiga)  
+• Favorito de las casas: Strasbourg @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.8: total +10.5 30% · Strasbourg +5.5 41% · Lorient +4.5 33%  
+Tarjetas 1.7 - 1.9: total +4.5 29% · Strasbourg +2.5 25% · Lorient +2.5 28%  
+Faltas 12.3 - 10.9: total +24.5 39% · Strasbourg +12.5 45% · Lorient +12.5 31%  
+Tiros a puerta 5.4 - 3.1: total +9.5 35% · Strasbourg +5.5 45% · Lorient +4.5 21%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Lorient + Menos de 2.5 tarjetas de Strasbourg + Menos de 10.5 córners → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Lorient + Menos de 2.5 tarjetas de Strasbourg + Menos de 10.5 córners + Menos de 12.5 faltas de Lorient → prob. 29%, cuota justa 3.47  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.61 (producto de piernas) · prob. 42% · ventaja +10% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Lorient + Menos de 2.5 tarjetas de Strasbourg): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 59% · ventaja +12% → 1 u en la banca de simulación  
+
+## Strasbourg vs Lorient — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 5.5 córners de Lorient** @ **1.21** (Unibet) · prob 78% vs casas 76% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.63 - 1.02)  
+1 58% · X 25% · 2 16%  
+1X 84% · X2 42% · 12 75%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 52%  
+Marcadores: 1-1 12% · 1-0 11% · 2-1 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Strasbourg ❌✅❌❌✅ | Lorient ➖❌✅➖❌  
+• H2H: 12 desde 2007: 3V-5E-4D · 2.3 goles/partido · +2.5 en 50%  
+• Bajas: Strasbourg: 1 fuera, 7 duda (Joaquin Panichelli); Lorient: 1 fuera, 3 duda (Bandiougou Fadiga)  
+• Favorito de las casas: Strasbourg @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.8: total +10.5 30% · Strasbourg +5.5 41% · Lorient +4.5 33%  
+Tarjetas 1.7 - 1.9: total +4.5 29% · Strasbourg +2.5 25% · Lorient +2.5 28%  
+Faltas 12.3 - 10.9: total +24.5 39% · Strasbourg +12.5 45% · Lorient +12.5 31%  
+Tiros a puerta 5.4 - 3.1: total +9.5 35% · Strasbourg +5.5 45% · Lorient +4.5 21%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Lorient + Menos de 2.5 tarjetas de Strasbourg + Menos de 10.5 córners → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Lorient + Menos de 2.5 tarjetas de Strasbourg + Menos de 10.5 córners + Menos de 12.5 faltas de Lorient → prob. 29%, cuota justa 3.47  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.61 (producto de piernas) · prob. 42% · ventaja +10% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Lorient + Menos de 2.5 tarjetas de Strasbourg): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 59% · ventaja +12% → 1 u en la banca de simulación  
+
+## Strasbourg vs Lorient — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 6.5 córners** @ **1.21** (Unibet) · prob 77% vs casas 76% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.63 - 1.02)  
+1 58% · X 25% · 2 16%  
+1X 84% · X2 42% · 12 75%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 52%  
+Marcadores: 1-1 12% · 1-0 11% · 2-1 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Strasbourg ❌✅❌❌✅ | Lorient ➖❌✅➖❌  
+• H2H: 12 desde 2007: 3V-5E-4D · 2.3 goles/partido · +2.5 en 50%  
+• Bajas: Strasbourg: 1 fuera, 7 duda (Joaquin Panichelli); Lorient: 1 fuera, 3 duda (Bandiougou Fadiga)  
+• Favorito de las casas: Strasbourg @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.8: total +10.5 30% · Strasbourg +5.5 41% · Lorient +4.5 33%  
+Tarjetas 1.7 - 1.9: total +4.5 29% · Strasbourg +2.5 25% · Lorient +2.5 28%  
+Faltas 12.3 - 10.9: total +24.5 39% · Strasbourg +12.5 45% · Lorient +12.5 31%  
+Tiros a puerta 5.4 - 3.1: total +9.5 35% · Strasbourg +5.5 45% · Lorient +4.5 21%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Lorient + Menos de 2.5 tarjetas de Strasbourg + Menos de 10.5 córners → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Lorient + Menos de 2.5 tarjetas de Strasbourg + Menos de 10.5 córners + Menos de 12.5 faltas de Lorient → prob. 29%, cuota justa 3.47  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.61 (producto de piernas) · prob. 42% · ventaja +10% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Lorient + Menos de 2.5 tarjetas de Strasbourg): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 59% · ventaja +12% → 1 u en la banca de simulación  
+
+## Strasbourg vs Lorient — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 10.5 córners** @ **1.38** (Unibet) · prob 68% vs casas 67% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.63 - 1.02)  
+1 58% · X 25% · 2 16%  
+1X 84% · X2 42% · 12 75%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 52%  
+Marcadores: 1-1 12% · 1-0 11% · 2-1 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Strasbourg ❌✅❌❌✅ | Lorient ➖❌✅➖❌  
+• H2H: 12 desde 2007: 3V-5E-4D · 2.3 goles/partido · +2.5 en 50%  
+• Bajas: Strasbourg: 1 fuera, 7 duda (Joaquin Panichelli); Lorient: 1 fuera, 3 duda (Bandiougou Fadiga)  
+• Favorito de las casas: Strasbourg @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.8: total +10.5 30% · Strasbourg +5.5 41% · Lorient +4.5 33%  
+Tarjetas 1.7 - 1.9: total +4.5 29% · Strasbourg +2.5 25% · Lorient +2.5 28%  
+Faltas 12.3 - 10.9: total +24.5 39% · Strasbourg +12.5 45% · Lorient +12.5 31%  
+Tiros a puerta 5.4 - 3.1: total +9.5 35% · Strasbourg +5.5 45% · Lorient +4.5 21%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Lorient + Menos de 2.5 tarjetas de Strasbourg + Menos de 10.5 córners → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Lorient + Menos de 2.5 tarjetas de Strasbourg + Menos de 10.5 córners + Menos de 12.5 faltas de Lorient → prob. 29%, cuota justa 3.47  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.61 (producto de piernas) · prob. 42% · ventaja +10% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Lorient + Menos de 2.5 tarjetas de Strasbourg): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 59% · ventaja +12% → 1 u en la banca de simulación  
+
+## Strasbourg vs Lorient — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 3.5 córners de Strasbourg** @ **1.32** (Unibet) · prob 70% vs casas 70% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.63 - 1.02)  
+1 58% · X 25% · 2 16%  
+1X 84% · X2 42% · 12 75%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 52%  
+Marcadores: 1-1 12% · 1-0 11% · 2-1 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Strasbourg ❌✅❌❌✅ | Lorient ➖❌✅➖❌  
+• H2H: 12 desde 2007: 3V-5E-4D · 2.3 goles/partido · +2.5 en 50%  
+• Bajas: Strasbourg: 1 fuera, 7 duda (Joaquin Panichelli); Lorient: 1 fuera, 3 duda (Bandiougou Fadiga)  
+• Favorito de las casas: Strasbourg @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.8: total +10.5 30% · Strasbourg +5.5 41% · Lorient +4.5 33%  
+Tarjetas 1.7 - 1.9: total +4.5 29% · Strasbourg +2.5 25% · Lorient +2.5 28%  
+Faltas 12.3 - 10.9: total +24.5 39% · Strasbourg +12.5 45% · Lorient +12.5 31%  
+Tiros a puerta 5.4 - 3.1: total +9.5 35% · Strasbourg +5.5 45% · Lorient +4.5 21%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Lorient + Menos de 2.5 tarjetas de Strasbourg + Menos de 10.5 córners → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Lorient + Menos de 2.5 tarjetas de Strasbourg + Menos de 10.5 córners + Menos de 12.5 faltas de Lorient → prob. 29%, cuota justa 3.47  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.61 (producto de piernas) · prob. 42% · ventaja +10% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Lorient + Menos de 2.5 tarjetas de Strasbourg): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 59% · ventaja +12% → 1 u en la banca de simulación  
+
+## Strasbourg vs Lorient — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 5.5 córners de Strasbourg** @ **1.62** (Unibet) · prob 58% vs casas 57% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.63 - 1.02)  
+1 58% · X 25% · 2 16%  
+1X 84% · X2 42% · 12 75%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 52%  
+Marcadores: 1-1 12% · 1-0 11% · 2-1 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Strasbourg ❌✅❌❌✅ | Lorient ➖❌✅➖❌  
+• H2H: 12 desde 2007: 3V-5E-4D · 2.3 goles/partido · +2.5 en 50%  
+• Bajas: Strasbourg: 1 fuera, 7 duda (Joaquin Panichelli); Lorient: 1 fuera, 3 duda (Bandiougou Fadiga)  
+• Favorito de las casas: Strasbourg @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.8: total +10.5 30% · Strasbourg +5.5 41% · Lorient +4.5 33%  
+Tarjetas 1.7 - 1.9: total +4.5 29% · Strasbourg +2.5 25% · Lorient +2.5 28%  
+Faltas 12.3 - 10.9: total +24.5 39% · Strasbourg +12.5 45% · Lorient +12.5 31%  
+Tiros a puerta 5.4 - 3.1: total +9.5 35% · Strasbourg +5.5 45% · Lorient +4.5 21%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Lorient + Menos de 2.5 tarjetas de Strasbourg + Menos de 10.5 córners → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Lorient + Menos de 2.5 tarjetas de Strasbourg + Menos de 10.5 córners + Menos de 12.5 faltas de Lorient → prob. 29%, cuota justa 3.47  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.61 (producto de piernas) · prob. 42% · ventaja +10% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Lorient + Menos de 2.5 tarjetas de Strasbourg): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 59% · ventaja +12% → 1 u en la banca de simulación  
+
+## St Etienne vs Nancy — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 2 · **Más de 8.5 córners** @ **1.58** (Unibet) · prob 59% vs casas 57% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.87 - 1.00)  
+1 58% · X 24% · 2 17%  
+1X 83% · X2 42% · 12 76%  
++1.5 79% · +2.5 55% · +3.5 32% · Ambos marcan 54%  
+Marcadores: 1-1 11% · 1-0 10% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: St Etienne ✅✅❌✅✅ | Nancy ✅✅✅✅✅  
+• H2H: 20 desde 2005: 10V-5E-5D · 2.2 goles/partido · +2.5 en 40%  
+• Bajas: St Etienne: sin bajas; Nancy: sin bajas  
+• Favorito de las casas: St Etienne @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 3.6: total +9.5 49% · St Etienne +5.5 51% · Nancy +4.5 31%  
+Tarjetas 2.0 - 2.4: total +4.5 44% · St Etienne +2.5 31% · Nancy +2.5 44%  
+Faltas 14.8 - 15.8: total +29.5 55% · St Etienne +14.5 50% · Nancy +15.5 51%  
+Tiros a puerta 4.9 - 3.0: total +8.5 40% · St Etienne +5.5 37% · Nancy +3.5 36%  
+🧩 Crear apuesta: Menos de 4.5 córners de Nancy + Menos de 2.5 tarjetas de St Etienne + Menos de 3.5 tiros a puerta de Nancy → prob. 33%, cuota justa 3.04 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Nancy + Menos de 2.5 tarjetas de St Etienne + Menos de 3.5 tiros a puerta de Nancy + Más de 29.5 faltas → prob. 17%, cuota justa 5.79  
+
+## St Etienne vs Nancy — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 2 · **Menos de 10.5 córners** @ **1.42** (Unibet) · prob 63% vs casas 63% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.87 - 1.00)  
+1 58% · X 24% · 2 17%  
+1X 83% · X2 42% · 12 76%  
++1.5 79% · +2.5 55% · +3.5 32% · Ambos marcan 54%  
+Marcadores: 1-1 11% · 1-0 10% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: St Etienne ✅✅❌✅✅ | Nancy ✅✅✅✅✅  
+• H2H: 20 desde 2005: 10V-5E-5D · 2.2 goles/partido · +2.5 en 40%  
+• Bajas: St Etienne: sin bajas; Nancy: sin bajas  
+• Favorito de las casas: St Etienne @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 3.6: total +9.5 49% · St Etienne +5.5 51% · Nancy +4.5 31%  
+Tarjetas 2.0 - 2.4: total +4.5 44% · St Etienne +2.5 31% · Nancy +2.5 44%  
+Faltas 14.8 - 15.8: total +29.5 55% · St Etienne +14.5 50% · Nancy +15.5 51%  
+Tiros a puerta 4.9 - 3.0: total +8.5 40% · St Etienne +5.5 37% · Nancy +3.5 36%  
+🧩 Crear apuesta: Menos de 4.5 córners de Nancy + Menos de 2.5 tarjetas de St Etienne + Menos de 3.5 tiros a puerta de Nancy → prob. 33%, cuota justa 3.04 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Nancy + Menos de 2.5 tarjetas de St Etienne + Menos de 3.5 tiros a puerta de Nancy + Más de 29.5 faltas → prob. 17%, cuota justa 5.79  
+
+## St Etienne vs Nancy — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 2 · **Más de 5.5 córners de St Etienne** @ **1.81** (Unibet) · prob 50% vs casas 50% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.87 - 1.00)  
+1 58% · X 24% · 2 17%  
+1X 83% · X2 42% · 12 76%  
++1.5 79% · +2.5 55% · +3.5 32% · Ambos marcan 54%  
+Marcadores: 1-1 11% · 1-0 10% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: St Etienne ✅✅❌✅✅ | Nancy ✅✅✅✅✅  
+• H2H: 20 desde 2005: 10V-5E-5D · 2.2 goles/partido · +2.5 en 40%  
+• Bajas: St Etienne: sin bajas; Nancy: sin bajas  
+• Favorito de las casas: St Etienne @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 3.6: total +9.5 49% · St Etienne +5.5 51% · Nancy +4.5 31%  
+Tarjetas 2.0 - 2.4: total +4.5 44% · St Etienne +2.5 31% · Nancy +2.5 44%  
+Faltas 14.8 - 15.8: total +29.5 55% · St Etienne +14.5 50% · Nancy +15.5 51%  
+Tiros a puerta 4.9 - 3.0: total +8.5 40% · St Etienne +5.5 37% · Nancy +3.5 36%  
+🧩 Crear apuesta: Menos de 4.5 córners de Nancy + Menos de 2.5 tarjetas de St Etienne + Menos de 3.5 tiros a puerta de Nancy → prob. 33%, cuota justa 3.04 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Nancy + Menos de 2.5 tarjetas de St Etienne + Menos de 3.5 tiros a puerta de Nancy + Más de 29.5 faltas → prob. 17%, cuota justa 5.79  
+
+## St Etienne vs Nancy — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 2 · **Menos de 6.5 córners de St Etienne** @ **1.46** (Unibet) · prob 61% vs casas 62% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.87 - 1.00)  
+1 58% · X 24% · 2 17%  
+1X 83% · X2 42% · 12 76%  
++1.5 79% · +2.5 55% · +3.5 32% · Ambos marcan 54%  
+Marcadores: 1-1 11% · 1-0 10% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: St Etienne ✅✅❌✅✅ | Nancy ✅✅✅✅✅  
+• H2H: 20 desde 2005: 10V-5E-5D · 2.2 goles/partido · +2.5 en 40%  
+• Bajas: St Etienne: sin bajas; Nancy: sin bajas  
+• Favorito de las casas: St Etienne @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 3.6: total +9.5 49% · St Etienne +5.5 51% · Nancy +4.5 31%  
+Tarjetas 2.0 - 2.4: total +4.5 44% · St Etienne +2.5 31% · Nancy +2.5 44%  
+Faltas 14.8 - 15.8: total +29.5 55% · St Etienne +14.5 50% · Nancy +15.5 51%  
+Tiros a puerta 4.9 - 3.0: total +8.5 40% · St Etienne +5.5 37% · Nancy +3.5 36%  
+🧩 Crear apuesta: Menos de 4.5 córners de Nancy + Menos de 2.5 tarjetas de St Etienne + Menos de 3.5 tiros a puerta de Nancy → prob. 33%, cuota justa 3.04 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Nancy + Menos de 2.5 tarjetas de St Etienne + Menos de 3.5 tiros a puerta de Nancy + Más de 29.5 faltas → prob. 17%, cuota justa 5.79  
+
+## St Etienne vs Nancy — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 2 · **Más de 3.5 córners de Nancy** @ **1.96** (Unibet) · prob 46% vs casas 46% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.87 - 1.00)  
+1 58% · X 24% · 2 17%  
+1X 83% · X2 42% · 12 76%  
++1.5 79% · +2.5 55% · +3.5 32% · Ambos marcan 54%  
+Marcadores: 1-1 11% · 1-0 10% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: St Etienne ✅✅❌✅✅ | Nancy ✅✅✅✅✅  
+• H2H: 20 desde 2005: 10V-5E-5D · 2.2 goles/partido · +2.5 en 40%  
+• Bajas: St Etienne: sin bajas; Nancy: sin bajas  
+• Favorito de las casas: St Etienne @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 3.6: total +9.5 49% · St Etienne +5.5 51% · Nancy +4.5 31%  
+Tarjetas 2.0 - 2.4: total +4.5 44% · St Etienne +2.5 31% · Nancy +2.5 44%  
+Faltas 14.8 - 15.8: total +29.5 55% · St Etienne +14.5 50% · Nancy +15.5 51%  
+Tiros a puerta 4.9 - 3.0: total +8.5 40% · St Etienne +5.5 37% · Nancy +3.5 36%  
+🧩 Crear apuesta: Menos de 4.5 córners de Nancy + Menos de 2.5 tarjetas de St Etienne + Menos de 3.5 tiros a puerta de Nancy → prob. 33%, cuota justa 3.04 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Nancy + Menos de 2.5 tarjetas de St Etienne + Menos de 3.5 tiros a puerta de Nancy + Más de 29.5 faltas → prob. 17%, cuota justa 5.79  
+
+## St Etienne vs Nancy — 05/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 2 · **Menos de 3.5 córners de Nancy** @ **1.66** (Unibet) · prob 54% vs casas 54% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.87 - 1.00)  
+1 58% · X 24% · 2 17%  
+1X 83% · X2 42% · 12 76%  
++1.5 79% · +2.5 55% · +3.5 32% · Ambos marcan 54%  
+Marcadores: 1-1 11% · 1-0 10% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: St Etienne ✅✅❌✅✅ | Nancy ✅✅✅✅✅  
+• H2H: 20 desde 2005: 10V-5E-5D · 2.2 goles/partido · +2.5 en 40%  
+• Bajas: St Etienne: sin bajas; Nancy: sin bajas  
+• Favorito de las casas: St Etienne @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 3.6: total +9.5 49% · St Etienne +5.5 51% · Nancy +4.5 31%  
+Tarjetas 2.0 - 2.4: total +4.5 44% · St Etienne +2.5 31% · Nancy +2.5 44%  
+Faltas 14.8 - 15.8: total +29.5 55% · St Etienne +14.5 50% · Nancy +15.5 51%  
+Tiros a puerta 4.9 - 3.0: total +8.5 40% · St Etienne +5.5 37% · Nancy +3.5 36%  
+🧩 Crear apuesta: Menos de 4.5 córners de Nancy + Menos de 2.5 tarjetas de St Etienne + Menos de 3.5 tiros a puerta de Nancy → prob. 33%, cuota justa 3.04 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Nancy + Menos de 2.5 tarjetas de St Etienne + Menos de 3.5 tiros a puerta de Nancy + Más de 29.5 faltas → prob. 17%, cuota justa 5.79  
+
+## Napoli vs Lecce — 05/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Más de 1.5 córners de Lecce** @ **1.18** (Unibet) · prob 78% vs casas 78% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.69 - 0.68)  
+1 71% · X 20% · 2 9%  
+1X 91% · X2 29% · 12 80%  
++1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 41%  
+Marcadores: 1-0 15% · 2-0 13% · 1-1 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Napoli ✅❌➖✅➖ | Lecce ❌❌➖❌❌  
+• H2H: 18 desde 2007: 12V-4E-2D · 2.5 goles/partido · +2.5 en 44%  
+• Bajas: Napoli: 2 fuera, 8 duda (Stanislav Lobotka, Antonio Vergara); Lecce: 3 fuera, 3 duda (Danilo Veiga, Santiago Pierotti, Filip Marchwinski)  
+• Favorito de las casas: Napoli @ 1.37  
+📐 **Estadísticas esperadas**  
+Córners 7.6 - 3.2: total +9.5 63% · Napoli +5.5 70% · Lecce +4.5 24%  
+Tarjetas 1.2 - 2.0: total +3.5 40% · Napoli +1.5 35% · Lecce +2.5 33%  
+Faltas 9.9 - 12.4: total +22.5 47% · Napoli +10.5 41% · Lecce +11.5 58%  
+Tiros a puerta 7.1 - 2.9: total +9.5 52% · Napoli +5.5 67% · Lecce +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Lecce + Menos de 4.5 córners de Lecce + Menos de 2.5 tarjetas de Lecce → prob. 43%, cuota justa 2.32 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Lecce + Menos de 4.5 córners de Lecce + Menos de 2.5 tarjetas de Lecce + Menos de 10.5 faltas de Napoli + Menos de 2.5 goles → prob. 16%, cuota justa 6.34  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.95 (producto de piernas) · prob. 43% · ventaja -16%  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Lecce + Menos de 2.5 goles): cuota Unibet aprox. 2.78 (producto de piernas) · prob. 52% · ventaja +44% → 1 u en la banca de simulación  
+
+## Napoli vs Lecce — 05/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 4.5 córners de Lecce** @ **1.27** (Unibet) · prob 74% vs casas 72% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.69 - 0.68)  
+1 71% · X 20% · 2 9%  
+1X 91% · X2 29% · 12 80%  
++1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 41%  
+Marcadores: 1-0 15% · 2-0 13% · 1-1 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Napoli ✅❌➖✅➖ | Lecce ❌❌➖❌❌  
+• H2H: 18 desde 2007: 12V-4E-2D · 2.5 goles/partido · +2.5 en 44%  
+• Bajas: Napoli: 2 fuera, 8 duda (Stanislav Lobotka, Antonio Vergara); Lecce: 3 fuera, 3 duda (Danilo Veiga, Santiago Pierotti, Filip Marchwinski)  
+• Favorito de las casas: Napoli @ 1.37  
+📐 **Estadísticas esperadas**  
+Córners 7.6 - 3.2: total +9.5 63% · Napoli +5.5 70% · Lecce +4.5 24%  
+Tarjetas 1.2 - 2.0: total +3.5 40% · Napoli +1.5 35% · Lecce +2.5 33%  
+Faltas 9.9 - 12.4: total +22.5 47% · Napoli +10.5 41% · Lecce +11.5 58%  
+Tiros a puerta 7.1 - 2.9: total +9.5 52% · Napoli +5.5 67% · Lecce +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Lecce + Menos de 4.5 córners de Lecce + Menos de 2.5 tarjetas de Lecce → prob. 43%, cuota justa 2.32 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Lecce + Menos de 4.5 córners de Lecce + Menos de 2.5 tarjetas de Lecce + Menos de 10.5 faltas de Napoli + Menos de 2.5 goles → prob. 16%, cuota justa 6.34  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.95 (producto de piernas) · prob. 43% · ventaja -16%  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Lecce + Menos de 2.5 goles): cuota Unibet aprox. 2.78 (producto de piernas) · prob. 52% · ventaja +44% → 1 u en la banca de simulación  
+
+## Napoli vs Lecce — 05/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Más de 8.5 córners de Napoli** @ **3.35** (Unibet) · prob 32% vs casas 27% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.69 - 0.68)  
+1 71% · X 20% · 2 9%  
+1X 91% · X2 29% · 12 80%  
++1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 41%  
+Marcadores: 1-0 15% · 2-0 13% · 1-1 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Napoli ✅❌➖✅➖ | Lecce ❌❌➖❌❌  
+• H2H: 18 desde 2007: 12V-4E-2D · 2.5 goles/partido · +2.5 en 44%  
+• Bajas: Napoli: 2 fuera, 8 duda (Stanislav Lobotka, Antonio Vergara); Lecce: 3 fuera, 3 duda (Danilo Veiga, Santiago Pierotti, Filip Marchwinski)  
+• Favorito de las casas: Napoli @ 1.37  
+📐 **Estadísticas esperadas**  
+Córners 7.6 - 3.2: total +9.5 63% · Napoli +5.5 70% · Lecce +4.5 24%  
+Tarjetas 1.2 - 2.0: total +3.5 40% · Napoli +1.5 35% · Lecce +2.5 33%  
+Faltas 9.9 - 12.4: total +22.5 47% · Napoli +10.5 41% · Lecce +11.5 58%  
+Tiros a puerta 7.1 - 2.9: total +9.5 52% · Napoli +5.5 67% · Lecce +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Lecce + Menos de 4.5 córners de Lecce + Menos de 2.5 tarjetas de Lecce → prob. 43%, cuota justa 2.32 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Lecce + Menos de 4.5 córners de Lecce + Menos de 2.5 tarjetas de Lecce + Menos de 10.5 faltas de Napoli + Menos de 2.5 goles → prob. 16%, cuota justa 6.34  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.95 (producto de piernas) · prob. 43% · ventaja -16%  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Lecce + Menos de 2.5 goles): cuota Unibet aprox. 2.78 (producto de piernas) · prob. 52% · ventaja +44% → 1 u en la banca de simulación  
+
+## Napoli vs Lecce — 05/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 10.5 córners de Napoli** @ **1.09** (Unibet) · prob 82% vs casas 85% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.69 - 0.68)  
+1 71% · X 20% · 2 9%  
+1X 91% · X2 29% · 12 80%  
++1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 41%  
+Marcadores: 1-0 15% · 2-0 13% · 1-1 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Napoli ✅❌➖✅➖ | Lecce ❌❌➖❌❌  
+• H2H: 18 desde 2007: 12V-4E-2D · 2.5 goles/partido · +2.5 en 44%  
+• Bajas: Napoli: 2 fuera, 8 duda (Stanislav Lobotka, Antonio Vergara); Lecce: 3 fuera, 3 duda (Danilo Veiga, Santiago Pierotti, Filip Marchwinski)  
+• Favorito de las casas: Napoli @ 1.37  
+📐 **Estadísticas esperadas**  
+Córners 7.6 - 3.2: total +9.5 63% · Napoli +5.5 70% · Lecce +4.5 24%  
+Tarjetas 1.2 - 2.0: total +3.5 40% · Napoli +1.5 35% · Lecce +2.5 33%  
+Faltas 9.9 - 12.4: total +22.5 47% · Napoli +10.5 41% · Lecce +11.5 58%  
+Tiros a puerta 7.1 - 2.9: total +9.5 52% · Napoli +5.5 67% · Lecce +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Lecce + Menos de 4.5 córners de Lecce + Menos de 2.5 tarjetas de Lecce → prob. 43%, cuota justa 2.32 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Lecce + Menos de 4.5 córners de Lecce + Menos de 2.5 tarjetas de Lecce + Menos de 10.5 faltas de Napoli + Menos de 2.5 goles → prob. 16%, cuota justa 6.34  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.95 (producto de piernas) · prob. 43% · ventaja -16%  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Lecce + Menos de 2.5 goles): cuota Unibet aprox. 2.78 (producto de piernas) · prob. 52% · ventaja +44% → 1 u en la banca de simulación  
+
+## Napoli vs Lecce — 05/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Más de 11.5 córners** @ **2.85** (Unibet) · prob 36% vs casas 32% · ventaja +3%
+
+- ❌ Valor: ventaja +3% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.69 - 0.68)  
+1 71% · X 20% · 2 9%  
+1X 91% · X2 29% · 12 80%  
++1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 41%  
+Marcadores: 1-0 15% · 2-0 13% · 1-1 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Napoli ✅❌➖✅➖ | Lecce ❌❌➖❌❌  
+• H2H: 18 desde 2007: 12V-4E-2D · 2.5 goles/partido · +2.5 en 44%  
+• Bajas: Napoli: 2 fuera, 8 duda (Stanislav Lobotka, Antonio Vergara); Lecce: 3 fuera, 3 duda (Danilo Veiga, Santiago Pierotti, Filip Marchwinski)  
+• Favorito de las casas: Napoli @ 1.37  
+📐 **Estadísticas esperadas**  
+Córners 7.6 - 3.2: total +9.5 63% · Napoli +5.5 70% · Lecce +4.5 24%  
+Tarjetas 1.2 - 2.0: total +3.5 40% · Napoli +1.5 35% · Lecce +2.5 33%  
+Faltas 9.9 - 12.4: total +22.5 47% · Napoli +10.5 41% · Lecce +11.5 58%  
+Tiros a puerta 7.1 - 2.9: total +9.5 52% · Napoli +5.5 67% · Lecce +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Lecce + Menos de 4.5 córners de Lecce + Menos de 2.5 tarjetas de Lecce → prob. 43%, cuota justa 2.32 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Lecce + Menos de 4.5 córners de Lecce + Menos de 2.5 tarjetas de Lecce + Menos de 10.5 faltas de Napoli + Menos de 2.5 goles → prob. 16%, cuota justa 6.34  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.95 (producto de piernas) · prob. 43% · ventaja -16%  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Lecce + Menos de 2.5 goles): cuota Unibet aprox. 2.78 (producto de piernas) · prob. 52% · ventaja +44% → 1 u en la banca de simulación  
+
+## Napoli vs Lecce — 05/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 13.5 córners** @ **1.12** (Unibet) · prob 80% vs casas 82% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.69 - 0.68)  
+1 71% · X 20% · 2 9%  
+1X 91% · X2 29% · 12 80%  
++1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 41%  
+Marcadores: 1-0 15% · 2-0 13% · 1-1 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Napoli ✅❌➖✅➖ | Lecce ❌❌➖❌❌  
+• H2H: 18 desde 2007: 12V-4E-2D · 2.5 goles/partido · +2.5 en 44%  
+• Bajas: Napoli: 2 fuera, 8 duda (Stanislav Lobotka, Antonio Vergara); Lecce: 3 fuera, 3 duda (Danilo Veiga, Santiago Pierotti, Filip Marchwinski)  
+• Favorito de las casas: Napoli @ 1.37  
+📐 **Estadísticas esperadas**  
+Córners 7.6 - 3.2: total +9.5 63% · Napoli +5.5 70% · Lecce +4.5 24%  
+Tarjetas 1.2 - 2.0: total +3.5 40% · Napoli +1.5 35% · Lecce +2.5 33%  
+Faltas 9.9 - 12.4: total +22.5 47% · Napoli +10.5 41% · Lecce +11.5 58%  
+Tiros a puerta 7.1 - 2.9: total +9.5 52% · Napoli +5.5 67% · Lecce +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Lecce + Menos de 4.5 córners de Lecce + Menos de 2.5 tarjetas de Lecce → prob. 43%, cuota justa 2.32 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Lecce + Menos de 4.5 córners de Lecce + Menos de 2.5 tarjetas de Lecce + Menos de 10.5 faltas de Napoli + Menos de 2.5 goles → prob. 16%, cuota justa 6.34  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.95 (producto de piernas) · prob. 43% · ventaja -16%  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Lecce + Menos de 2.5 goles): cuota Unibet aprox. 2.78 (producto de piernas) · prob. 52% · ventaja +44% → 1 u en la banca de simulación  
 
 ## Brentford vs Man City — 05/12 · 21:00
 
@@ -10077,6 +10291,8 @@ Tarjetas 1.2 - 1.6: total +3.5 32% · For Sittard +1.5 35% · Zwolle +2.5 22%
 Faltas 10.5 - 11.6: total +21.5 53% · For Sittard +10.5 48% · Zwolle +11.5 48%  
 Tiros a puerta 5.5 - 4.6: total +10.5 43% · For Sittard +5.5 46% · Zwolle +5.5 33%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Zwolle + Menos de 5.5 tiros a puerta de Zwolle + Más de 2.5 goles → prob. 28%, cuota justa 3.55 (solo vale si la casa paga más)  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 3.12 (producto de piernas) · prob. 28% · ventaja -12%  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Zwolle + Más de 2.5 goles): cuota Unibet aprox. 2.20 (producto de piernas) · prob. 48% · ventaja +5% → 1 u en la banca de simulación  
 
 ## Barcelona vs Celta — 05/12 · 21:00
 
@@ -10102,6 +10318,7 @@ Faltas 10.0 - 12.2: total +25.5 25% · Barcelona +12.5 22% · Celta +12.5 44%
 Tiros a puerta 8.1 - 2.5: total +9.5 61% · Barcelona +5.5 78% · Celta +4.5 12%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Celta + Menos de 4.5 córners de Celta + Menos de 12.5 faltas de Barcelona → prob. 58%, cuota justa 1.71 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Celta + Menos de 4.5 córners de Celta + Menos de 12.5 faltas de Barcelona + Menos de 2.5 tarjetas de Barcelona + Más de 2.5 goles → prob. 28%, cuota justa 3.54  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Celta + Menos de 2.5 tarjetas de Barcelona): cuota Unibet aprox. 1.22 (producto de piernas) · prob. 64% · ventaja -22%  
 
 ## Tenerife vs Eldense — 05/12 · 21:00
 
@@ -10127,6 +10344,475 @@ Faltas 13.7 - 13.8: total +26.5 55% · Tenerife +13.5 50% · Eldense +13.5 51%
 Tiros a puerta 4.3 - 2.8: total +8.5 30% · Tenerife +5.5 27% · Eldense +4.5 17%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eldense + Menos de 2.5 goles + Menos de 4.5 córners de Eldense → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eldense + Menos de 2.5 goles + Menos de 4.5 córners de Eldense + Menos de 6.5 tarjetas + Más de 26.5 faltas → prob. 13%, cuota justa 7.59  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Eldense): cuota Unibet aprox. 2.36 (producto de piernas) · prob. 49% · ventaja +15% → 1 u en la banca de simulación  
+
+## For Sittard vs Zwolle — 05/12 · 21:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 8.5 córners** @ **1.37** (Unibet) · prob 69% vs casas 67% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.71 - 1.45)  
+1 42% · X 28% · 2 31%  
+1X 69% · X2 58% · 12 72%  
++1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: For Sittard ✅➖➖✅❌ | Zwolle ➖✅➖✅➖  
+• H2H: 14 desde 2018: 5V-2E-7D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: For Sittard: 0 fuera, 3 duda; Zwolle: sin bajas  
+• Favorito de las casas: For Sittard @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.8: total +10.5 47% · For Sittard +5.5 48% · Zwolle +4.5 49%  
+Tarjetas 1.2 - 1.6: total +3.5 32% · For Sittard +1.5 35% · Zwolle +2.5 22%  
+Faltas 10.5 - 11.6: total +21.5 53% · For Sittard +10.5 48% · Zwolle +11.5 48%  
+Tiros a puerta 5.5 - 4.6: total +10.5 43% · For Sittard +5.5 46% · Zwolle +5.5 33%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Zwolle + Menos de 5.5 tiros a puerta de Zwolle + Más de 2.5 goles → prob. 28%, cuota justa 3.55 (solo vale si la casa paga más)  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 3.12 (producto de piernas) · prob. 28% · ventaja -12%  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Zwolle + Más de 2.5 goles): cuota Unibet aprox. 2.20 (producto de piernas) · prob. 48% · ventaja +5% → 1 u en la banca de simulación  
+
+## For Sittard vs Zwolle — 05/12 · 21:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 13.5 córners** @ **1.16** (Unibet) · prob 80% vs casas 79% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.71 - 1.45)  
+1 42% · X 28% · 2 31%  
+1X 69% · X2 58% · 12 72%  
++1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: For Sittard ✅➖➖✅❌ | Zwolle ➖✅➖✅➖  
+• H2H: 14 desde 2018: 5V-2E-7D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: For Sittard: 0 fuera, 3 duda; Zwolle: sin bajas  
+• Favorito de las casas: For Sittard @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.8: total +10.5 47% · For Sittard +5.5 48% · Zwolle +4.5 49%  
+Tarjetas 1.2 - 1.6: total +3.5 32% · For Sittard +1.5 35% · Zwolle +2.5 22%  
+Faltas 10.5 - 11.6: total +21.5 53% · For Sittard +10.5 48% · Zwolle +11.5 48%  
+Tiros a puerta 5.5 - 4.6: total +10.5 43% · For Sittard +5.5 46% · Zwolle +5.5 33%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Zwolle + Menos de 5.5 tiros a puerta de Zwolle + Más de 2.5 goles → prob. 28%, cuota justa 3.55 (solo vale si la casa paga más)  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 3.12 (producto de piernas) · prob. 28% · ventaja -12%  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Zwolle + Más de 2.5 goles): cuota Unibet aprox. 2.20 (producto de piernas) · prob. 48% · ventaja +5% → 1 u en la banca de simulación  
+
+## For Sittard vs Zwolle — 05/12 · 21:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 2.5 córners de Zwolle** @ **1.16** (Unibet) · prob 80% vs casas 80% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.71 - 1.45)  
+1 42% · X 28% · 2 31%  
+1X 69% · X2 58% · 12 72%  
++1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: For Sittard ✅➖➖✅❌ | Zwolle ➖✅➖✅➖  
+• H2H: 14 desde 2018: 5V-2E-7D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: For Sittard: 0 fuera, 3 duda; Zwolle: sin bajas  
+• Favorito de las casas: For Sittard @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.8: total +10.5 47% · For Sittard +5.5 48% · Zwolle +4.5 49%  
+Tarjetas 1.2 - 1.6: total +3.5 32% · For Sittard +1.5 35% · Zwolle +2.5 22%  
+Faltas 10.5 - 11.6: total +21.5 53% · For Sittard +10.5 48% · Zwolle +11.5 48%  
+Tiros a puerta 5.5 - 4.6: total +10.5 43% · For Sittard +5.5 46% · Zwolle +5.5 33%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Zwolle + Menos de 5.5 tiros a puerta de Zwolle + Más de 2.5 goles → prob. 28%, cuota justa 3.55 (solo vale si la casa paga más)  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 3.12 (producto de piernas) · prob. 28% · ventaja -12%  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Zwolle + Más de 2.5 goles): cuota Unibet aprox. 2.20 (producto de piernas) · prob. 48% · ventaja +5% → 1 u en la banca de simulación  
+
+## For Sittard vs Zwolle — 05/12 · 21:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 6.5 córners de Zwolle** @ **1.30** (Unibet) · prob 74% vs casas 71% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.71 - 1.45)  
+1 42% · X 28% · 2 31%  
+1X 69% · X2 58% · 12 72%  
++1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: For Sittard ✅➖➖✅❌ | Zwolle ➖✅➖✅➖  
+• H2H: 14 desde 2018: 5V-2E-7D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: For Sittard: 0 fuera, 3 duda; Zwolle: sin bajas  
+• Favorito de las casas: For Sittard @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.8: total +10.5 47% · For Sittard +5.5 48% · Zwolle +4.5 49%  
+Tarjetas 1.2 - 1.6: total +3.5 32% · For Sittard +1.5 35% · Zwolle +2.5 22%  
+Faltas 10.5 - 11.6: total +21.5 53% · For Sittard +10.5 48% · Zwolle +11.5 48%  
+Tiros a puerta 5.5 - 4.6: total +10.5 43% · For Sittard +5.5 46% · Zwolle +5.5 33%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Zwolle + Menos de 5.5 tiros a puerta de Zwolle + Más de 2.5 goles → prob. 28%, cuota justa 3.55 (solo vale si la casa paga más)  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 3.12 (producto de piernas) · prob. 28% · ventaja -12%  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Zwolle + Más de 2.5 goles): cuota Unibet aprox. 2.20 (producto de piernas) · prob. 48% · ventaja +5% → 1 u en la banca de simulación  
+
+## For Sittard vs Zwolle — 05/12 · 21:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 7.5 córners de For Sittard** @ **1.18** (Unibet) · prob 76% vs casas 77% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.71 - 1.45)  
+1 42% · X 28% · 2 31%  
+1X 69% · X2 58% · 12 72%  
++1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: For Sittard ✅➖➖✅❌ | Zwolle ➖✅➖✅➖  
+• H2H: 14 desde 2018: 5V-2E-7D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: For Sittard: 0 fuera, 3 duda; Zwolle: sin bajas  
+• Favorito de las casas: For Sittard @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.8: total +10.5 47% · For Sittard +5.5 48% · Zwolle +4.5 49%  
+Tarjetas 1.2 - 1.6: total +3.5 32% · For Sittard +1.5 35% · Zwolle +2.5 22%  
+Faltas 10.5 - 11.6: total +21.5 53% · For Sittard +10.5 48% · Zwolle +11.5 48%  
+Tiros a puerta 5.5 - 4.6: total +10.5 43% · For Sittard +5.5 46% · Zwolle +5.5 33%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Zwolle + Menos de 5.5 tiros a puerta de Zwolle + Más de 2.5 goles → prob. 28%, cuota justa 3.55 (solo vale si la casa paga más)  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 3.12 (producto de piernas) · prob. 28% · ventaja -12%  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Zwolle + Más de 2.5 goles): cuota Unibet aprox. 2.20 (producto de piernas) · prob. 48% · ventaja +5% → 1 u en la banca de simulación  
+
+## For Sittard vs Zwolle — 05/12 · 21:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 5.5 córners de For Sittard** @ **2.16** (Unibet) · prob 45% vs casas 43% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.71 - 1.45)  
+1 42% · X 28% · 2 31%  
+1X 69% · X2 58% · 12 72%  
++1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: For Sittard ✅➖➖✅❌ | Zwolle ➖✅➖✅➖  
+• H2H: 14 desde 2018: 5V-2E-7D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: For Sittard: 0 fuera, 3 duda; Zwolle: sin bajas  
+• Favorito de las casas: For Sittard @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.8: total +10.5 47% · For Sittard +5.5 48% · Zwolle +4.5 49%  
+Tarjetas 1.2 - 1.6: total +3.5 32% · For Sittard +1.5 35% · Zwolle +2.5 22%  
+Faltas 10.5 - 11.6: total +21.5 53% · For Sittard +10.5 48% · Zwolle +11.5 48%  
+Tiros a puerta 5.5 - 4.6: total +10.5 43% · For Sittard +5.5 46% · Zwolle +5.5 33%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Zwolle + Menos de 5.5 tiros a puerta de Zwolle + Más de 2.5 goles → prob. 28%, cuota justa 3.55 (solo vale si la casa paga más)  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 3.12 (producto de piernas) · prob. 28% · ventaja -12%  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Zwolle + Más de 2.5 goles): cuota Unibet aprox. 2.20 (producto de piernas) · prob. 48% · ventaja +5% → 1 u en la banca de simulación  
+
+## Barcelona vs Celta — 05/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 9.5 córners de Barcelona** @ **3.30** (Unibet) · prob 31% vs casas 28% · ventaja +3%
+
+- ❌ Valor: ventaja +3% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.44 - 0.82)  
+1 83% · X 12% · 2 5%  
+1X 95% · X2 17% · 12 88%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 51%  
+Marcadores: 2-0 11% · 2-1 9% · 3-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Barcelona ✅✅✅✅✅ | Celta ➖❌➖❌❌  
+• H2H: 32 desde 2005: 20V-6E-6D · 3.7 goles/partido · +2.5 en 75%  
+• Bajas: Barcelona: 2 fuera, 2 duda (Fermin Lopez, Roony Bardghji); Celta: 2 fuera, 2 duda (Yoel Lago, Manuel Sanchez)  
+• Favorito de las casas: Barcelona @ 1.18  
+📐 **Estadísticas esperadas**  
+Córners 8.4 - 2.7: total +10.5 54% · Barcelona +5.5 76% · Celta +4.5 15%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Barcelona +2.5 24% · Celta +2.5 46%  
+Faltas 10.0 - 12.2: total +25.5 25% · Barcelona +12.5 22% · Celta +12.5 44%  
+Tiros a puerta 8.1 - 2.5: total +9.5 61% · Barcelona +5.5 78% · Celta +4.5 12%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Celta + Menos de 4.5 córners de Celta + Menos de 12.5 faltas de Barcelona → prob. 58%, cuota justa 1.71 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Celta + Menos de 4.5 córners de Celta + Menos de 12.5 faltas de Barcelona + Menos de 2.5 tarjetas de Barcelona + Más de 2.5 goles → prob. 28%, cuota justa 3.54  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Celta + Menos de 2.5 tarjetas de Barcelona): cuota Unibet aprox. 1.22 (producto de piernas) · prob. 64% · ventaja -22%  
+
+## Barcelona vs Celta — 05/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 11.5 córners de Barcelona** @ **1.08** (Unibet) · prob 82% vs casas 84% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.44 - 0.82)  
+1 83% · X 12% · 2 5%  
+1X 95% · X2 17% · 12 88%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 51%  
+Marcadores: 2-0 11% · 2-1 9% · 3-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Barcelona ✅✅✅✅✅ | Celta ➖❌➖❌❌  
+• H2H: 32 desde 2005: 20V-6E-6D · 3.7 goles/partido · +2.5 en 75%  
+• Bajas: Barcelona: 2 fuera, 2 duda (Fermin Lopez, Roony Bardghji); Celta: 2 fuera, 2 duda (Yoel Lago, Manuel Sanchez)  
+• Favorito de las casas: Barcelona @ 1.18  
+📐 **Estadísticas esperadas**  
+Córners 8.4 - 2.7: total +10.5 54% · Barcelona +5.5 76% · Celta +4.5 15%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Barcelona +2.5 24% · Celta +2.5 46%  
+Faltas 10.0 - 12.2: total +25.5 25% · Barcelona +12.5 22% · Celta +12.5 44%  
+Tiros a puerta 8.1 - 2.5: total +9.5 61% · Barcelona +5.5 78% · Celta +4.5 12%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Celta + Menos de 4.5 córners de Celta + Menos de 12.5 faltas de Barcelona → prob. 58%, cuota justa 1.71 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Celta + Menos de 4.5 córners de Celta + Menos de 12.5 faltas de Barcelona + Menos de 2.5 tarjetas de Barcelona + Más de 2.5 goles → prob. 28%, cuota justa 3.54  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Celta + Menos de 2.5 tarjetas de Barcelona): cuota Unibet aprox. 1.22 (producto de piernas) · prob. 64% · ventaja -22%  
+
+## Barcelona vs Celta — 05/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 2.5 córners de Celta** @ **2.25** (Unibet) · prob 44% vs casas 41% · ventaja -0%
+
+- ❌ Valor: ventaja -0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.44 - 0.82)  
+1 83% · X 12% · 2 5%  
+1X 95% · X2 17% · 12 88%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 51%  
+Marcadores: 2-0 11% · 2-1 9% · 3-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Barcelona ✅✅✅✅✅ | Celta ➖❌➖❌❌  
+• H2H: 32 desde 2005: 20V-6E-6D · 3.7 goles/partido · +2.5 en 75%  
+• Bajas: Barcelona: 2 fuera, 2 duda (Fermin Lopez, Roony Bardghji); Celta: 2 fuera, 2 duda (Yoel Lago, Manuel Sanchez)  
+• Favorito de las casas: Barcelona @ 1.18  
+📐 **Estadísticas esperadas**  
+Córners 8.4 - 2.7: total +10.5 54% · Barcelona +5.5 76% · Celta +4.5 15%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Barcelona +2.5 24% · Celta +2.5 46%  
+Faltas 10.0 - 12.2: total +25.5 25% · Barcelona +12.5 22% · Celta +12.5 44%  
+Tiros a puerta 8.1 - 2.5: total +9.5 61% · Barcelona +5.5 78% · Celta +4.5 12%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Celta + Menos de 4.5 córners de Celta + Menos de 12.5 faltas de Barcelona → prob. 58%, cuota justa 1.71 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Celta + Menos de 4.5 córners de Celta + Menos de 12.5 faltas de Barcelona + Menos de 2.5 tarjetas de Barcelona + Más de 2.5 goles → prob. 28%, cuota justa 3.54  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Celta + Menos de 2.5 tarjetas de Barcelona): cuota Unibet aprox. 1.22 (producto de piernas) · prob. 64% · ventaja -22%  
+
+## Barcelona vs Celta — 05/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 4.5 córners de Celta** @ **1.07** (Unibet) · prob 85% vs casas 85% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.44 - 0.82)  
+1 83% · X 12% · 2 5%  
+1X 95% · X2 17% · 12 88%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 51%  
+Marcadores: 2-0 11% · 2-1 9% · 3-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Barcelona ✅✅✅✅✅ | Celta ➖❌➖❌❌  
+• H2H: 32 desde 2005: 20V-6E-6D · 3.7 goles/partido · +2.5 en 75%  
+• Bajas: Barcelona: 2 fuera, 2 duda (Fermin Lopez, Roony Bardghji); Celta: 2 fuera, 2 duda (Yoel Lago, Manuel Sanchez)  
+• Favorito de las casas: Barcelona @ 1.18  
+📐 **Estadísticas esperadas**  
+Córners 8.4 - 2.7: total +10.5 54% · Barcelona +5.5 76% · Celta +4.5 15%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Barcelona +2.5 24% · Celta +2.5 46%  
+Faltas 10.0 - 12.2: total +25.5 25% · Barcelona +12.5 22% · Celta +12.5 44%  
+Tiros a puerta 8.1 - 2.5: total +9.5 61% · Barcelona +5.5 78% · Celta +4.5 12%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Celta + Menos de 4.5 córners de Celta + Menos de 12.5 faltas de Barcelona → prob. 58%, cuota justa 1.71 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Celta + Menos de 4.5 córners de Celta + Menos de 12.5 faltas de Barcelona + Menos de 2.5 tarjetas de Barcelona + Más de 2.5 goles → prob. 28%, cuota justa 3.54  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Celta + Menos de 2.5 tarjetas de Barcelona): cuota Unibet aprox. 1.22 (producto de piernas) · prob. 64% · ventaja -22%  
+
+## Barcelona vs Celta — 05/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 11.5 córners** @ **2.90** (Unibet) · prob 37% vs casas 32% · ventaja +8%
+
+- ❌ Valor: ventaja +8% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.44 - 0.82)  
+1 83% · X 12% · 2 5%  
+1X 95% · X2 17% · 12 88%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 51%  
+Marcadores: 2-0 11% · 2-1 9% · 3-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Barcelona ✅✅✅✅✅ | Celta ➖❌➖❌❌  
+• H2H: 32 desde 2005: 20V-6E-6D · 3.7 goles/partido · +2.5 en 75%  
+• Bajas: Barcelona: 2 fuera, 2 duda (Fermin Lopez, Roony Bardghji); Celta: 2 fuera, 2 duda (Yoel Lago, Manuel Sanchez)  
+• Favorito de las casas: Barcelona @ 1.18  
+📐 **Estadísticas esperadas**  
+Córners 8.4 - 2.7: total +10.5 54% · Barcelona +5.5 76% · Celta +4.5 15%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Barcelona +2.5 24% · Celta +2.5 46%  
+Faltas 10.0 - 12.2: total +25.5 25% · Barcelona +12.5 22% · Celta +12.5 44%  
+Tiros a puerta 8.1 - 2.5: total +9.5 61% · Barcelona +5.5 78% · Celta +4.5 12%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Celta + Menos de 4.5 córners de Celta + Menos de 12.5 faltas de Barcelona → prob. 58%, cuota justa 1.71 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Celta + Menos de 4.5 córners de Celta + Menos de 12.5 faltas de Barcelona + Menos de 2.5 tarjetas de Barcelona + Más de 2.5 goles → prob. 28%, cuota justa 3.54  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Celta + Menos de 2.5 tarjetas de Barcelona): cuota Unibet aprox. 1.22 (producto de piernas) · prob. 64% · ventaja -22%  
+
+## Barcelona vs Celta — 05/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 13.5 córners** @ **1.12** (Unibet) · prob 79% vs casas 82% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.44 - 0.82)  
+1 83% · X 12% · 2 5%  
+1X 95% · X2 17% · 12 88%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 51%  
+Marcadores: 2-0 11% · 2-1 9% · 3-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Barcelona ✅✅✅✅✅ | Celta ➖❌➖❌❌  
+• H2H: 32 desde 2005: 20V-6E-6D · 3.7 goles/partido · +2.5 en 75%  
+• Bajas: Barcelona: 2 fuera, 2 duda (Fermin Lopez, Roony Bardghji); Celta: 2 fuera, 2 duda (Yoel Lago, Manuel Sanchez)  
+• Favorito de las casas: Barcelona @ 1.18  
+📐 **Estadísticas esperadas**  
+Córners 8.4 - 2.7: total +10.5 54% · Barcelona +5.5 76% · Celta +4.5 15%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Barcelona +2.5 24% · Celta +2.5 46%  
+Faltas 10.0 - 12.2: total +25.5 25% · Barcelona +12.5 22% · Celta +12.5 44%  
+Tiros a puerta 8.1 - 2.5: total +9.5 61% · Barcelona +5.5 78% · Celta +4.5 12%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Celta + Menos de 4.5 córners de Celta + Menos de 12.5 faltas de Barcelona → prob. 58%, cuota justa 1.71 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Celta + Menos de 4.5 córners de Celta + Menos de 12.5 faltas de Barcelona + Menos de 2.5 tarjetas de Barcelona + Más de 2.5 goles → prob. 28%, cuota justa 3.54  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Celta + Menos de 2.5 tarjetas de Barcelona): cuota Unibet aprox. 1.22 (producto de piernas) · prob. 64% · ventaja -22%  
+
+## Tenerife vs Eldense — 05/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 3.5 córners de Eldense** @ **2.05** (Unibet) · prob 48% vs casas 44% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 0.60)  
+1 41% · X 32% · 2 27%  
+1X 73% · X2 59% · 12 68%  
++1.5 56% · +2.5 28% · +3.5 12% · Ambos marcan 33%  
+Marcadores: 1-0 19% · 0-0 16% · 1-1 12% · 2-0 12%  
+🔎 **Claves**  
+• Forma: Tenerife ➖➖✅➖❌ | Eldense ❌❌✅❌✅  
+• H2H: 4 desde 2023: 2V-0E-2D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: Tenerife: sin bajas; Eldense: sin bajas  
+• Favorito de las casas: Tenerife @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 3.7: total +9.5 46% · Tenerife +5.5 48% · Eldense +4.5 32%  
+Tarjetas 2.6 - 3.4: total +6.5 39% · Tenerife +2.5 47% · Eldense +3.5 44%  
+Faltas 13.7 - 13.8: total +26.5 55% · Tenerife +13.5 50% · Eldense +13.5 51%  
+Tiros a puerta 4.3 - 2.8: total +8.5 30% · Tenerife +5.5 27% · Eldense +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eldense + Menos de 2.5 goles + Menos de 4.5 córners de Eldense → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eldense + Menos de 2.5 goles + Menos de 4.5 córners de Eldense + Menos de 6.5 tarjetas + Más de 26.5 faltas → prob. 13%, cuota justa 7.59  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Eldense): cuota Unibet aprox. 2.36 (producto de piernas) · prob. 49% · ventaja +15% → 1 u en la banca de simulación  
+
+## Tenerife vs Eldense — 05/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 3.5 córners de Eldense** @ **1.64** (Unibet) · prob 52% vs casas 56% · ventaja -15%
+
+- ❌ Valor: ventaja -15% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 0.60)  
+1 41% · X 32% · 2 27%  
+1X 73% · X2 59% · 12 68%  
++1.5 56% · +2.5 28% · +3.5 12% · Ambos marcan 33%  
+Marcadores: 1-0 19% · 0-0 16% · 1-1 12% · 2-0 12%  
+🔎 **Claves**  
+• Forma: Tenerife ➖➖✅➖❌ | Eldense ❌❌✅❌✅  
+• H2H: 4 desde 2023: 2V-0E-2D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: Tenerife: sin bajas; Eldense: sin bajas  
+• Favorito de las casas: Tenerife @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 3.7: total +9.5 46% · Tenerife +5.5 48% · Eldense +4.5 32%  
+Tarjetas 2.6 - 3.4: total +6.5 39% · Tenerife +2.5 47% · Eldense +3.5 44%  
+Faltas 13.7 - 13.8: total +26.5 55% · Tenerife +13.5 50% · Eldense +13.5 51%  
+Tiros a puerta 4.3 - 2.8: total +8.5 30% · Tenerife +5.5 27% · Eldense +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eldense + Menos de 2.5 goles + Menos de 4.5 córners de Eldense → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eldense + Menos de 2.5 goles + Menos de 4.5 córners de Eldense + Menos de 6.5 tarjetas + Más de 26.5 faltas → prob. 13%, cuota justa 7.59  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Eldense): cuota Unibet aprox. 2.36 (producto de piernas) · prob. 49% · ventaja +15% → 1 u en la banca de simulación  
+
+## Tenerife vs Eldense — 05/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 8.5 córners** @ **1.50** (Unibet) · prob 60% vs casas 61% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 0.60)  
+1 41% · X 32% · 2 27%  
+1X 73% · X2 59% · 12 68%  
++1.5 56% · +2.5 28% · +3.5 12% · Ambos marcan 33%  
+Marcadores: 1-0 19% · 0-0 16% · 1-1 12% · 2-0 12%  
+🔎 **Claves**  
+• Forma: Tenerife ➖➖✅➖❌ | Eldense ❌❌✅❌✅  
+• H2H: 4 desde 2023: 2V-0E-2D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: Tenerife: sin bajas; Eldense: sin bajas  
+• Favorito de las casas: Tenerife @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 3.7: total +9.5 46% · Tenerife +5.5 48% · Eldense +4.5 32%  
+Tarjetas 2.6 - 3.4: total +6.5 39% · Tenerife +2.5 47% · Eldense +3.5 44%  
+Faltas 13.7 - 13.8: total +26.5 55% · Tenerife +13.5 50% · Eldense +13.5 51%  
+Tiros a puerta 4.3 - 2.8: total +8.5 30% · Tenerife +5.5 27% · Eldense +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eldense + Menos de 2.5 goles + Menos de 4.5 córners de Eldense → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eldense + Menos de 2.5 goles + Menos de 4.5 córners de Eldense + Menos de 6.5 tarjetas + Más de 26.5 faltas → prob. 13%, cuota justa 7.59  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Eldense): cuota Unibet aprox. 2.36 (producto de piernas) · prob. 49% · ventaja +15% → 1 u en la banca de simulación  
+
+## Tenerife vs Eldense — 05/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 10.5 córners** @ **1.53** (Unibet) · prob 63% vs casas 60% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 0.60)  
+1 41% · X 32% · 2 27%  
+1X 73% · X2 59% · 12 68%  
++1.5 56% · +2.5 28% · +3.5 12% · Ambos marcan 33%  
+Marcadores: 1-0 19% · 0-0 16% · 1-1 12% · 2-0 12%  
+🔎 **Claves**  
+• Forma: Tenerife ➖➖✅➖❌ | Eldense ❌❌✅❌✅  
+• H2H: 4 desde 2023: 2V-0E-2D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: Tenerife: sin bajas; Eldense: sin bajas  
+• Favorito de las casas: Tenerife @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 3.7: total +9.5 46% · Tenerife +5.5 48% · Eldense +4.5 32%  
+Tarjetas 2.6 - 3.4: total +6.5 39% · Tenerife +2.5 47% · Eldense +3.5 44%  
+Faltas 13.7 - 13.8: total +26.5 55% · Tenerife +13.5 50% · Eldense +13.5 51%  
+Tiros a puerta 4.3 - 2.8: total +8.5 30% · Tenerife +5.5 27% · Eldense +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eldense + Menos de 2.5 goles + Menos de 4.5 córners de Eldense → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eldense + Menos de 2.5 goles + Menos de 4.5 córners de Eldense + Menos de 6.5 tarjetas + Más de 26.5 faltas → prob. 13%, cuota justa 7.59  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Eldense): cuota Unibet aprox. 2.36 (producto de piernas) · prob. 49% · ventaja +15% → 1 u en la banca de simulación  
+
+## Tenerife vs Eldense — 05/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 4.5 córners de Tenerife** @ **1.54** (Unibet) · prob 60% vs casas 59% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 0.60)  
+1 41% · X 32% · 2 27%  
+1X 73% · X2 59% · 12 68%  
++1.5 56% · +2.5 28% · +3.5 12% · Ambos marcan 33%  
+Marcadores: 1-0 19% · 0-0 16% · 1-1 12% · 2-0 12%  
+🔎 **Claves**  
+• Forma: Tenerife ➖➖✅➖❌ | Eldense ❌❌✅❌✅  
+• H2H: 4 desde 2023: 2V-0E-2D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: Tenerife: sin bajas; Eldense: sin bajas  
+• Favorito de las casas: Tenerife @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 3.7: total +9.5 46% · Tenerife +5.5 48% · Eldense +4.5 32%  
+Tarjetas 2.6 - 3.4: total +6.5 39% · Tenerife +2.5 47% · Eldense +3.5 44%  
+Faltas 13.7 - 13.8: total +26.5 55% · Tenerife +13.5 50% · Eldense +13.5 51%  
+Tiros a puerta 4.3 - 2.8: total +8.5 30% · Tenerife +5.5 27% · Eldense +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eldense + Menos de 2.5 goles + Menos de 4.5 córners de Eldense → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eldense + Menos de 2.5 goles + Menos de 4.5 córners de Eldense + Menos de 6.5 tarjetas + Más de 26.5 faltas → prob. 13%, cuota justa 7.59  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Eldense): cuota Unibet aprox. 2.36 (producto de piernas) · prob. 49% · ventaja +15% → 1 u en la banca de simulación  
+
+## Tenerife vs Eldense — 05/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 6.5 córners de Tenerife** @ **1.38** (Unibet) · prob 65% vs casas 66% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 0.60)  
+1 41% · X 32% · 2 27%  
+1X 73% · X2 59% · 12 68%  
++1.5 56% · +2.5 28% · +3.5 12% · Ambos marcan 33%  
+Marcadores: 1-0 19% · 0-0 16% · 1-1 12% · 2-0 12%  
+🔎 **Claves**  
+• Forma: Tenerife ➖➖✅➖❌ | Eldense ❌❌✅❌✅  
+• H2H: 4 desde 2023: 2V-0E-2D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: Tenerife: sin bajas; Eldense: sin bajas  
+• Favorito de las casas: Tenerife @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 3.7: total +9.5 46% · Tenerife +5.5 48% · Eldense +4.5 32%  
+Tarjetas 2.6 - 3.4: total +6.5 39% · Tenerife +2.5 47% · Eldense +3.5 44%  
+Faltas 13.7 - 13.8: total +26.5 55% · Tenerife +13.5 50% · Eldense +13.5 51%  
+Tiros a puerta 4.3 - 2.8: total +8.5 30% · Tenerife +5.5 27% · Eldense +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eldense + Menos de 2.5 goles + Menos de 4.5 córners de Eldense → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eldense + Menos de 2.5 goles + Menos de 4.5 córners de Eldense + Menos de 6.5 tarjetas + Más de 26.5 faltas → prob. 13%, cuota justa 7.59  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Eldense): cuota Unibet aprox. 2.36 (producto de piernas) · prob. 49% · ventaja +15% → 1 u en la banca de simulación  
 
 ## Sp Braga vs Arouca — 05/12 · 21:30
 
