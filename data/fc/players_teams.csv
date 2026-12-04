@@ -91115,10 +91115,10 @@ id,tournament_id,club1,club2,ht1,ht2
 2411715,263957,Liverpool,Paris,,
 2411716,263957,Real Madrid,Liverpool,,
 2411717,263957,Bayern Munchen,Atleti,,
-2412110,263977,Atleti,Real Madrid,3,3
-2412111,263977,Atleti,Barcelona,4,3
-2412112,263977,Real Madrid,Barcelona,2,4
-2412113,263977,Real Madrid,Atleti,0,5
+2412110,263977,Atleti,Real Madrid,3.0,3.0
+2412111,263977,Atleti,Barcelona,4.0,3.0
+2412112,263977,Real Madrid,Barcelona,2.0,4.0
+2412113,263977,Real Madrid,Atleti,0.0,5.0
 2412114,263977,Barcelona,Atleti,,
 2412115,263977,Barcelona,Real Madrid,,
 2412116,263977,Atleti,Real Madrid,,
