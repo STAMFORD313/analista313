@@ -5345,5 +5345,49 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261204085540922660",
+  "creada": "2026-12-04 08:55:40.922702+00:00",
+  "titulo": "Barrido · Combinada cuota 13.6",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-12-04 12:30:00+00:00",
+    "home": "Ethio Electric",
+    "away": "Wolaita Dicha",
+    "txt": "Empate",
+    "odds": 2.63,
+    "p": 0.4025
+   },
+   {
+    "src": "esports:dota2",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-04 14:30:00+00:00",
+    "home": "Team Nemesis",
+    "away": "LEGION",
+    "txt": "Gana LEGION",
+    "odds": 2.0,
+    "p": 0.53821
+   },
+   {
+    "src": "esports:dota2",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-04 18:00:00+00:00",
+    "home": "Inner Circle x Insanity",
+    "away": "Team Resilience",
+    "txt": "Gana Inner Circle x Insanity",
+    "odds": 2.58,
+    "p": 0.45874
+   }
+  ],
+  "odds": 13.57,
+  "p": 0.0993766282985,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
