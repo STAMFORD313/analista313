@@ -1,63 +1,63 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 04/12/2026 14:08 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 04/12/2026 14:38 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Uncle vs Wboy — 04/12 · 14:25
+## Bomb1to vs mko1919 — 04/12 · 15:13
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Wboy** @ **3.25** (Unibet) · prob 40% vs casas 27% · ventaja +30%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Bomb1to** @ **1.76** (Unibet) · prob 64% vs casas 50% · ventaja +13%
 
-- ✅ Valor: ventaja +30% (mín. 16% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 91.541 partidos)  
-Goles esperados: Uncle 3.22 · Wboy 3.18  
-Ganador: Uncle 41% · empate 19% · Wboy 40%  
-Total: más de 6.5 goles 46% · menos 54%  
-Hándicap Uncle: −1.5 28% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 91.569 partidos)  
+Goles esperados: Bomb1to 3.88 · mko1919 2.73  
+Ganador: Bomb1to 64% · empate 16% · mko1919 20%  
+Total: más de 6.5 goles 49% · menos 51%  
+Hándicap Bomb1to: −1.5 44% · −2.5 29%  
 🔎 **Claves**  
-• Forma: Uncle ➖❌❌✅➖ | Wboy ➖✅❌✅✅  
-• Partidos: Uncle 1052 | Wboy 1473  
+• Forma: Bomb1to ✅❌❌✅✅ | mko1919 ✅➖➖❌❌  
+• Partidos: Bomb1to 1699 | mko1919 1629  
 • Liga: Champions League B  
-• Unibet: 1 1.75 · X 3.80 · 2 3.25 (sin margen 50%/23%/27%) · ventaja +30%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.25 (+30%) · Paf España 3.25 (+30%)  
+• Unibet: 1 1.76 · X 3.75 · 2 3.20 (sin margen 50%/23%/27%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.76 (+13%) · Paf España 1.76 (+13%)  
 
-## steeffant vs Buu — 04/12 · 14:30
+## Shinobu vs Gazi — 04/12 · 15:28
 
-👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Buu** @ **3.00** (Unibet) · prob 43% vs casas 29% · ventaja +29%
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana Gazi** @ **2.30** (Unibet) · prob 49% vs casas 38% · ventaja +12%
 
-- ✅ Valor: ventaja +29% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 91.515 partidos)  
-Goles esperados: steeffant 5.02 · Buu 5.20  
-Ganador: steeffant 43% · empate 14% · Buu 43%  
-Total: más de 10.5 goles 44% · menos 56%  
-Hándicap Buu: −1.5 34% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 91.569 partidos)  
+Goles esperados: Shinobu 2.09 · Gazi 2.56  
+Ganador: Shinobu 29% · empate 22% · Gazi 49%  
+Total: más de 4.5 goles 50% · menos 50%  
+Hándicap Gazi: −1.5 31% · −2.5 17%  
 🔎 **Claves**  
-• Forma: steeffant ✅✅✅✅✅ | Buu ❌✅✅❌➖  
-• Partidos: steeffant 1124 | Buu 993  
-• Liga: International A 2x6  
-• Unibet: 1 1.65 · X 5.00 · 2 3.00 (sin margen 53%/18%/29%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.00 (+29%) · Paf España 3.00 (+29%)  
+• Forma: Shinobu ✅✅❌❌✅ | Gazi ❌✅❌✅❌  
+• Partidos: Shinobu 1948 | Gazi 812  
+• Liga: Eredivisie  
+• Unibet: 1 2.20 · X 3.75 · 2 2.30 (sin margen 39%/23%/38%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.30 (+12%) · Paf España 2.30 (+12%)  
 
-## Bomb1to vs Uncle — 04/12 · 14:37
+## pikalicaaa vs Dicca — 04/12 · 15:37
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Uncle** @ **3.55** (Unibet) · prob 41% vs casas 24% · ventaja +46%
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Dicca** @ **2.18** (Unibet) · prob 54% vs casas 40% · ventaja +17%
 
-- ❌ Valor: ventaja +46% (mín. 20% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 91.541 partidos)  
-Goles esperados: Bomb1to 2.97 · Uncle 3.12  
-Ganador: Bomb1to 40% · empate 19% · Uncle 41%  
+📊 **Escenarios** (Poisson por jugador, 91.569 partidos)  
+Goles esperados: pikalicaaa 2.70 · Dicca 3.42  
+Ganador: pikalicaaa 28% · empate 18% · Dicca 54%  
 Total: más de 6.5 goles 41% · menos 59%  
-Hándicap Uncle: −1.5 29% · −2.5 17%  
+Hándicap Dicca: −1.5 37% · −2.5 23%  
 🔎 **Claves**  
-• Forma: Bomb1to ➖❌✅❌❌ | Uncle ➖❌❌✅➖  
-• Partidos: Bomb1to 1697 | Uncle 1052  
-• Liga: Champions League B  
-• Unibet: 1 2.05 · X 2.60 · 2 3.55 (sin margen 42%/33%/24%) · ventaja +46%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.55 (+46%) · Paf España 3.55 (+46%)  
+• Forma: pikalicaaa ❌❌❌❌➖ | Dicca ✅✅✅❌✅  
+• Partidos: pikalicaaa 975 | Dicca 1105  
+• Liga: Europa League  
+• Unibet: 1 2.18 · X 4.35 · 2 2.18 (sin margen 40%/20%/40%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.18 (+17%) · Paf España 2.18 (+17%)  
 
 ## Buu vs Lufy — 04/12 · 15:42
 

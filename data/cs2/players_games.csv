@@ -35376,3 +35376,5 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 194165,134455,astralis-vs-betboom-team-04-12-2026,2026-12-04T10:05:00.000+00:00,s,3,4226,PGL Major Singapore 2026,794,7498,Astralis,BetBoom,3,de_dust2,7498,13.0,11.0
 194166,134455,astralis-vs-betboom-team-04-12-2026,2026-12-04T10:05:00.000+00:00,s,3,4226,PGL Major Singapore 2026,794,7498,Astralis,BetBoom,2,de_cache,7498,13.0,3.0
 194167,134455,astralis-vs-betboom-team-04-12-2026,2026-12-04T10:05:00.000+00:00,s,3,4226,PGL Major Singapore 2026,794,7498,Astralis,BetBoom,1,de_mirage,794,13.0,2.0
+194576,134611,big-vs-nexus-04-12-2026,2026-12-04T12:00:00.000+00:00,b,3,6287,Journey Winter 2026,756,326,BIG,Nexus,2,de_cache,756,13.0,1.0
+194577,134611,big-vs-nexus-04-12-2026,2026-12-04T12:00:00.000+00:00,b,3,6287,Journey Winter 2026,756,326,BIG,Nexus,1,de_dust2,756,13.0,1.0
