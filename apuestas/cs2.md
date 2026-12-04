@@ -1,26 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 04/12/2026 09:38 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Glitch vs MASONIC — 04/12 · 10:00
-
-👀 candidata · 🎮 CS2 · European Pro League Series 11 Play-In · **Gana MASONIC** @ **1.95** (Thunderpick) · prob 48% vs casas 47% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo por mapa, 77.503 partidos)  
-Mapa: Glitch 52% · Serie BO3: Glitch 52% - 48% MASONIC  
-Casas: Glitch 53% · MASONIC 47%  
-🔎 **Claves**  
-• Elo: Glitch 1574 (7 series) | MASONIC 1557 (482 series)  
-• Forma: Glitch ✅✅❌✅✅ | MASONIC ❌❌✅❌✅  
-• H2H: sin precedentes  
-• Torneo: European Pro League Series 11 Play-In (nivel C)  
-• Cambios de plantilla: ninguno  
-🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
-• Glitch gana 2-1: 23% → cuota justa 4.41  
-• MASONIC gana 2-1: 21% → cuota justa 4.69  
+Actualizado 04/12/2026 10:07 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## KZG vs Ground Zero — 04/12 · 11:00
 
