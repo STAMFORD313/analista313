@@ -1,26 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 04/12/2026 12:08 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## ABT vs Spirit Academy Green — 04/12 · 12:30
-
-👀 candidata · 🎮 CS2 · European Pro League Series 11 Play-In · **Gana ABT** @ **2.40** (Thunderpick) · prob 45% vs casas 38% · ventaja +8%
-
-- ❌ Valor: ventaja +8% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo por mapa, 77.507 partidos)  
-Mapa: ABT 51% · Serie BO3: ABT 52% - 48% Spirit Academy Green  
-Casas: ABT 38% · Spirit Academy Green 62%  
-🔎 **Claves**  
-• Elo: ABT 1603 (29 series) | Spirit Academy Green 1592 (47 series)  
-• Forma: ABT ✅✅❌✅✅ | Spirit Academy Green ❌❌✅✅✅  
-• H2H: sin precedentes  
-• Torneo: European Pro League Series 11 Play-In (nivel C)  
-• Cambios de plantilla: ninguno  
-🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
-• ABT gana 2-1: 22% → cuota justa 4.45  
-• Spirit Academy Green gana 2-1: 22% → cuota justa 4.64  
+Actualizado 04/12/2026 12:38 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## XEPT vs Sökerorg — 04/12 · 13:00
 

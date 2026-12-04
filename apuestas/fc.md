@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 04/12/2026 12:08 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 04/12/2026 12:38 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## TikitakaMaster vs flamez — 04/12 · 12:12
+## kamito vs saportj — 04/12 · 12:44
 
-👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana TikitakaMaster** @ **1.88** (Unibet) · prob 62% vs casas 47% · ventaja +16%
+👀 candidata · 🎮⚽ FC 27 · CSL · **Gana kamito** @ **2.63** (Unibet) · prob 50% vs casas 33% · ventaja +31%
 
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 91.433 partidos)  
-Goles esperados: TikitakaMaster 4.91 · flamez 3.61  
-Ganador: TikitakaMaster 62% · empate 14% · flamez 24%  
-Total: más de 8.5 goles 48% · menos 52%  
-Hándicap TikitakaMaster: −1.5 47% · −2.5 33%  
-🔎 **Claves**  
-• Forma: TikitakaMaster ➖✅✅✅✅ | flamez ✅✅❌✅❌  
-• Partidos: TikitakaMaster 1013 | flamez 1111  
-• Liga: Champions League A 2x6  
-• Unibet: 1 1.88 · X 5.50 · 2 2.35 (sin margen 47%/16%/37%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.88 (+16%) · Paf España 1.88 (+16%)  
-
-## Uncle vs Wboy — 04/12 · 12:15
-
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Wboy** @ **3.30** (Unibet) · prob 36% vs casas 26% · ventaja +20%
-
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +31% (mín. 16% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 91.433 partidos)  
-Goles esperados: Uncle 3.24 · Wboy 3.08  
-Ganador: Uncle 45% · empate 19% · Wboy 36%  
-Total: más de 6.5 goles 45% · menos 55%  
-Hándicap Uncle: −1.5 29% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 91.463 partidos)  
+Goles esperados: kamito 3.56 · saportj 3.54  
+Ganador: kamito 50% · empate 17% · saportj 33%  
+Total: más de 7.5 goles 42% · menos 58%  
+Hándicap kamito: −1.5 28% · −2.5 17%  
 🔎 **Claves**  
-• Forma: Uncle ❌❌✅✅✅ | Wboy ✅❌✅❌✅  
-• Partidos: Uncle 1045 | Wboy 1466  
+• Forma: kamito ✅✅✅❌❌ | saportj ❌❌❌➖❌  
+• Partidos: kamito 881 | saportj 1409  
+• Liga: CSL  
+• Unibet: 1 2.63 · X 4.60 · 2 1.84 (sin margen 33%/19%/48%) · ventaja +31%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.63 (+31%) · Paf España 2.63 (+31%)  
+
+## mko1919 vs Wboy — 04/12 · 12:51
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Wboy** @ **1.80** (Unibet) · prob 64% vs casas 49% · ventaja +15%
+
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 91.463 partidos)  
+Goles esperados: mko1919 2.93 · Wboy 4.15  
+Ganador: mko1919 21% · empate 15% · Wboy 64%  
+Total: más de 7.5 goles 41% · menos 59%  
+Hándicap Wboy: −1.5 45% · −2.5 31%  
+🔎 **Claves**  
+• Forma: mko1919 ✅✅❌❌❌ | Wboy ✅❌✅✅➖  
+• Partidos: mko1919 1621 | Wboy 1468  
 • Liga: World Cup B  
-• Unibet: 1 1.74 · X 3.75 · 2 3.30 (sin margen 50%/23%/26%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.30 (+20%) · Paf España 3.30 (+20%)  
+• Unibet: 1 2.75 · X 4.50 · 2 1.80 (sin margen 32%/19%/49%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.80 (+15%) · Paf España 1.80 (+15%)  
 
-## Bomb1to vs Uncle — 04/12 · 12:27
+## imagin vs Frantsuz — 04/12 · 13:44
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Uncle** @ **3.20** (Unibet) · prob 40% vs casas 27% · ventaja +29%
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana imagin** @ **3.85** (Unibet) · prob 33% vs casas 22% · ventaja +29%
 
 - ✅ Valor: ventaja +29% (mín. 15% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 91.433 partidos)  
-Goles esperados: Bomb1to 2.90 · Uncle 3.07  
-Ganador: Bomb1to 40% · empate 19% · Uncle 40%  
-Total: más de 5.5 goles 55% · menos 45%  
-Hándicap Uncle: −1.5 29% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 91.463 partidos)  
+Goles esperados: imagin 4.22 · Frantsuz 4.88  
+Ganador: imagin 33% · empate 15% · Frantsuz 52%  
+Total: más de 9.5 goles 43% · menos 57%  
+Hándicap Frantsuz: −1.5 39% · −2.5 27%  
 🔎 **Claves**  
-• Forma: Bomb1to ✅❌❌❌✅ | Uncle ❌❌✅✅✅  
-• Partidos: Bomb1to 1689 | Uncle 1045  
-• Liga: World Cup B  
-• Unibet: 1 2.06 · X 2.85 · 2 3.20 (sin margen 42%/31%/27%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.20 (+29%) · Paf España 3.20 (+29%)  
+• Forma: imagin ❌✅❌✅❌ | Frantsuz ❌❌❌✅➖  
+• Partidos: imagin 556 | Frantsuz 959  
+• Liga: Champions League A 2x6  
+• Unibet: 1 3.85 · X 6.75 · 2 1.34 (sin margen 23%/13%/65%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.85 (+29%) · Paf España 3.85 (+29%)  
 
