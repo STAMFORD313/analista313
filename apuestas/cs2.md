@@ -1,46 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 04/12/2026 12:38 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## XEPT vs Sökerorg — 04/12 · 13:00
-
-👀 candidata · 🎮 CS2 · Svenska Elitserien Fall 2026 · **Gana Sökerorg** @ **1.15** (Thunderpick) · prob 78% vs casas 80% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo por mapa, 77.508 partidos)  
-Mapa: XEPT 32% · Serie BO3: XEPT 25% - 75% Sökerorg  
-Casas: XEPT 20% · Sökerorg 80%  
-🔎 **Claves**  
-• Elo: XEPT 1414 (13 series) | Sökerorg 1610 (33 series)  
-• Forma: XEPT ❌❌❌❌❌ | Sökerorg ❌✅❌✅❌  
-• H2H: sin precedentes  
-• Torneo: Svenska Elitserien Fall 2026 (nivel C)  
-• Cambios de plantilla: ninguno  
-🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
-• XEPT gana 2-1: 12% → cuota justa 8.57  
-• Sökerorg gana 2-1: 24% → cuota justa 4.11  
-
-## Kappa Bar vs Crown City — 04/12 · 13:00
-
-👀 candidata · 🎮 CS2 · Svenska Elitserien Fall 2026 · **Gana Crown City** @ **3.70** (Thunderpick) · prob 37% vs casas 25% · ventaja +36%
-
-- ❌ Valor: ventaja +36% (mín. 16% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo por mapa, 77.508 partidos)  
-Mapa: Kappa Bar 51% · Serie BO3: Kappa Bar 51% - 49% Crown City  
-Casas: Kappa Bar 75% · Crown City 25%  
-🔎 **Claves**  
-• Elo: Kappa Bar 1457 (80 series) | Crown City 1450 (0 series)  
-• Forma: Kappa Bar ✅❌❌✅❌ | Crown City —  
-• H2H: sin precedentes  
-• Torneo: Svenska Elitserien Fall 2026 (nivel C)  
-• Cambios de plantilla: ninguno  
-🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
-• Kappa Bar gana 2-1: 22% → cuota justa 4.48  
-• Crown City gana 2-1: 22% → cuota justa 4.60  
+Actualizado 04/12/2026 13:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Hype Tech vs Johnny Speeds — 04/12 · 19:00
 
