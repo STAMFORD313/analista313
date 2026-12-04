@@ -90955,16 +90955,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2412107,263976,River Plate,Boca Juniors,,
 2412108,263976,Racing Club,Boca Juniors,,
 2412109,263976,Racing Club,River Plate,,
-2412800,263946,Juventus,Sassuolo,1,1
-2412801,263946,Roma,Napoli,1,1
-2412802,263946,Napoli,Juventus,1,0
-2412803,263946,Sassuolo,Bologna,4,0
-2412804,263946,Bologna,Napoli,0,3
-2412805,263946,Juventus,Roma,0,3
-2412806,263946,Roma,Bologna,4,1
-2412807,263946,Napoli,Sassuolo,3,3
-2412808,263946,Sassuolo,Roma,1,0
-2412809,263946,Bologna,Juventus,1,3
+2412800,263946,Juventus,Sassuolo,1.0,1.0
+2412801,263946,Roma,Napoli,1.0,1.0
+2412802,263946,Napoli,Juventus,1.0,0.0
+2412803,263946,Sassuolo,Bologna,4.0,0.0
+2412804,263946,Bologna,Napoli,0.0,3.0
+2412805,263946,Juventus,Roma,0.0,3.0
+2412806,263946,Roma,Bologna,4.0,1.0
+2412807,263946,Napoli,Sassuolo,3.0,3.0
+2412808,263946,Sassuolo,Roma,1.0,0.0
+2412809,263946,Bologna,Juventus,1.0,3.0
 2412810,263946,Sassuolo,Juventus,,
 2412811,263946,Napoli,Roma,,
 2412812,263946,Juventus,Napoli,,
@@ -90975,18 +90975,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2412817,263946,Sassuolo,Napoli,,
 2412818,263946,Roma,Sassuolo,,
 2412819,263946,Juventus,Bologna,,
-2412660,264000,Liverpool,Arsenal,4,0
-2412661,264000,Tottenham,Chelsea,2,2
-2412662,264000,Chelsea,Liverpool,0,2
-2412663,264000,Arsenal,Man City,2,3
-2412664,264000,Man City,Chelsea,2,0
-2412665,264000,Liverpool,Tottenham,2,0
-2412666,264000,Tottenham,Man City,0,1
-2412667,264000,Chelsea,Arsenal,0,1
-2412668,264000,Arsenal,Tottenham,2,2
-2412669,264000,Man City,Liverpool,0,1
-2412670,264000,Arsenal,Liverpool,1,0
-2412671,264000,Chelsea,Tottenham,2,3
+2412660,264000,Liverpool,Arsenal,4.0,0.0
+2412661,264000,Tottenham,Chelsea,2.0,2.0
+2412662,264000,Chelsea,Liverpool,0.0,2.0
+2412663,264000,Arsenal,Man City,2.0,3.0
+2412664,264000,Man City,Chelsea,2.0,0.0
+2412665,264000,Liverpool,Tottenham,2.0,0.0
+2412666,264000,Tottenham,Man City,0.0,1.0
+2412667,264000,Chelsea,Arsenal,0.0,1.0
+2412668,264000,Arsenal,Tottenham,2.0,2.0
+2412669,264000,Man City,Liverpool,0.0,1.0
+2412670,264000,Arsenal,Liverpool,1.0,0.0
+2412671,264000,Chelsea,Tottenham,2.0,3.0
 2412672,264000,Liverpool,Chelsea,,
 2412673,264000,Man City,Arsenal,,
 2412674,264000,Chelsea,Man City,,
@@ -90995,3 +90995,43 @@ id,tournament_id,club1,club2,ht1,ht2
 2412677,264000,Arsenal,Chelsea,,
 2412678,264000,Tottenham,Arsenal,,
 2412679,264000,Liverpool,Man City,,
+2412038,263935,Paris,Man City,0,3
+2412039,263935,Real Madrid,Boca Juniors,1,1
+2412040,263935,Boca Juniors,Paris,1,1
+2412041,263935,Man City,River Plate,3,1
+2412042,263935,River Plate,Boca Juniors,1,1
+2412043,263935,Paris,Real Madrid,0,2
+2412044,263935,Real Madrid,River Plate,3,0
+2412045,263935,Boca Juniors,Man City,3,0
+2412046,263935,Man City,Real Madrid,0,0
+2412047,263935,River Plate,Paris,2,1
+2412048,263935,Man City,Paris,,
+2412049,263935,Boca Juniors,Real Madrid,,
+2412050,263935,Paris,Boca Juniors,,
+2412051,263935,River Plate,Man City,,
+2412052,263935,Boca Juniors,River Plate,,
+2412053,263935,Real Madrid,Paris,,
+2412054,263935,River Plate,Real Madrid,,
+2412055,263935,Man City,Boca Juniors,,
+2412056,263935,Real Madrid,Man City,,
+2412057,263935,Paris,River Plate,,
+2411678,263956,Argentina,Spain,1,2
+2411679,263956,Brazil,England,1,1
+2411680,263956,England,Argentina,2,1
+2411681,263956,Spain,France,1,3
+2411682,263956,France,England,1,0
+2411683,263956,Argentina,Brazil,2,1
+2411684,263956,Brazil,France,1,1
+2411685,263956,England,Spain,1,3
+2411686,263956,Spain,Brazil,5,1
+2411687,263956,France,Argentina,1,1
+2411688,263956,Spain,Argentina,0,2
+2411689,263956,England,Brazil,,
+2411690,263956,Argentina,England,,
+2411691,263956,France,Spain,,
+2411692,263956,England,France,,
+2411693,263956,Brazil,Argentina,,
+2411694,263956,France,Brazil,,
+2411695,263956,Spain,England,,
+2411696,263956,Brazil,Spain,,
+2411697,263956,Argentina,France,,

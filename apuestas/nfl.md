@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 04/12/2026 01:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 04/12/2026 01:31 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Los Angeles Rams vs Kansas City Chiefs — 04/12 · 02:15
 
@@ -491,4 +491,592 @@ Hándicap UTSA -6.5 · Total puntos 54.5
 • H2H: 10 desde 2018: 6-4  
 • Bajas: UTSA Roadrunners: sin bajas; North Texas Mean Green: sin bajas  
 • Favorito de las casas: UTSA Roadrunners @ 1.38  
+
+## Atlanta Falcons vs Detroit Lions — 06/12 · 19:00
+
+👀 candidata · 🏈 NFL · **Más de 54.5 puntos** @ **1.88** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **48.3** puntos · línea 54.5  
+Más 51% · Menos 49%  
+🔎 **Claves**  
+• Forma: Atlanta Falcons ✅❌❌❌❌ | Detroit Lions ✅✅✅✅❌  
+• H2H: 6 desde 2017: 3-3  
+• Bajas: Atlanta Falcons: 1 fuera, 24 duda (Delarrin Turner-Yell); Detroit Lions: 3 fuera, 22 duda (Isiah Pacheco, Jack Campbell, Skyler Gill-Howard)  
+🧩 Combinada: Gana Atlanta Falcons + Más de 54.5 puntos → prob. 17%, cuota justa 5.89  
+🎯 No simulada (NFL): cuota DraftKings aprox. 5.71 (producto de piernas) · prob. 17% · ventaja -3%  
+
+## Atlanta Falcons vs Detroit Lions — 06/12 · 19:00
+
+👀 candidata · 🏈 NFL · **Atlanta Falcons +5.5** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Atlanta Falcons cubre +5.5 con prob. 51% (casas 51%)  
+🔎 **Claves**  
+• Forma: Atlanta Falcons ✅❌❌❌❌ | Detroit Lions ✅✅✅✅❌  
+• H2H: 6 desde 2017: 3-3  
+• Bajas: Atlanta Falcons: 1 fuera, 24 duda (Delarrin Turner-Yell); Detroit Lions: 3 fuera, 22 duda (Isiah Pacheco, Jack Campbell, Skyler Gill-Howard)  
+🧩 Combinada: Gana Atlanta Falcons + Más de 54.5 puntos → prob. 17%, cuota justa 5.89  
+🎯 No simulada (NFL): cuota DraftKings aprox. 5.71 (producto de piernas) · prob. 17% · ventaja -3%  
+
+## Atlanta Falcons vs Detroit Lions — 06/12 · 19:00
+
+👀 candidata · 🏈 NFL · **Gana Atlanta Falcons** @ **3.04** (DraftKings) · prob 32% vs casas 32% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 3.317 partidos y bajas)  
+Gana Atlanta Falcons 31% · Gana Detroit Lions 69%  
+Casas: Atlanta Falcons 32% · Detroit Lions 68%  
+Hándicap DET -5.5 · Total puntos 54.5  
+🔎 **Claves**  
+• Forma: Atlanta Falcons ✅❌❌❌❌ | Detroit Lions ✅✅✅✅❌  
+• H2H: 6 desde 2017: 3-3  
+• Bajas: Atlanta Falcons: 1 fuera, 24 duda (Delarrin Turner-Yell); Detroit Lions: 3 fuera, 22 duda (Isiah Pacheco, Jack Campbell, Skyler Gill-Howard)  
+• Favorito de las casas: Detroit Lions @ 1.41  
+🧩 Combinada: Gana Atlanta Falcons + Más de 54.5 puntos → prob. 17%, cuota justa 5.89  
+🎯 No simulada (NFL): cuota DraftKings aprox. 5.71 (producto de piernas) · prob. 17% · ventaja -3%  
+
+## Chicago Bears vs Jacksonville Jaguars — 06/12 · 19:00
+
+👀 candidata · 🏈 NFL · **Más de 44.5 puntos** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **41.3** puntos · línea 44.5  
+Más 50% · Menos 50%  
+🔎 **Claves**  
+• Forma: Chicago Bears ✅✅✅✅✅ | Jacksonville Jaguars ✅✅✅❌✅  
+• H2H: 2 desde 2020: 2-0  
+• Bajas: Chicago Bears: 3 fuera, 22 duda (Hayden Large, Coby Bryant, Colston Loveland); Jacksonville Jaguars: 4 fuera, 21 duda (B.J. Green II, Jarrian Jones, Caleb Ransaw)  
+🧩 Combinada: Gana Jacksonville Jaguars + Menos de 44.5 puntos → prob. 21%, cuota justa 4.68  
+🎯 No simulada (NFL): cuota DraftKings aprox. 4.50 (producto de piernas) · prob. 21% · ventaja -4%  
+
+## Chicago Bears vs Jacksonville Jaguars — 06/12 · 19:00
+
+👀 candidata · 🏈 NFL · **Chicago Bears -3** @ **1.89** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Chicago Bears cubre -3 con prob. 51% (casas 51%)  
+🔎 **Claves**  
+• Forma: Chicago Bears ✅✅✅✅✅ | Jacksonville Jaguars ✅✅✅❌✅  
+• H2H: 2 desde 2020: 2-0  
+• Bajas: Chicago Bears: 3 fuera, 22 duda (Hayden Large, Coby Bryant, Colston Loveland); Jacksonville Jaguars: 4 fuera, 21 duda (B.J. Green II, Jarrian Jones, Caleb Ransaw)  
+🧩 Combinada: Gana Jacksonville Jaguars + Menos de 44.5 puntos → prob. 21%, cuota justa 4.68  
+🎯 No simulada (NFL): cuota DraftKings aprox. 4.50 (producto de piernas) · prob. 21% · ventaja -4%  
+
+## Chicago Bears vs Jacksonville Jaguars — 06/12 · 19:00
+
+👀 candidata · 🏈 NFL · **Gana Chicago Bears** @ **1.62** (DraftKings) · prob 59% vs casas 59% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 3.317 partidos y bajas)  
+Gana Chicago Bears 59% · Gana Jacksonville Jaguars 41%  
+Casas: Chicago Bears 59% · Jacksonville Jaguars 41%  
+Hándicap CHI -3 · Total puntos 44.5  
+🔎 **Claves**  
+• Forma: Chicago Bears ✅✅✅✅✅ | Jacksonville Jaguars ✅✅✅❌✅  
+• H2H: 2 desde 2020: 2-0  
+• Bajas: Chicago Bears: 3 fuera, 22 duda (Hayden Large, Coby Bryant, Colston Loveland); Jacksonville Jaguars: 4 fuera, 21 duda (B.J. Green II, Jarrian Jones, Caleb Ransaw)  
+• Favorito de las casas: Chicago Bears @ 1.62  
+🧩 Combinada: Gana Jacksonville Jaguars + Menos de 44.5 puntos → prob. 21%, cuota justa 4.68  
+🎯 No simulada (NFL): cuota DraftKings aprox. 4.50 (producto de piernas) · prob. 21% · ventaja -4%  
+
+## Cleveland Browns vs Cincinnati Bengals — 06/12 · 19:00
+
+👀 candidata · 🏈 NFL · **Más de 42.5 puntos** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **41.7** puntos · línea 42.5  
+Más 51% · Menos 49%  
+🔎 **Claves**  
+• Forma: Cleveland Browns ✅❌❌✅❌ | Cincinnati Bengals ✅✅✅❌✅  
+• H2H: 19 desde 2016: 10-9  
+• Bajas: Cleveland Browns: 1 fuera, 24 duda (Deshaun Watson); Cincinnati Bengals: 1 fuera, 24 duda (Oren Burks)  
+🧩 Combinada: Gana Cleveland Browns + Más de 42.5 puntos → prob. 14%, cuota justa 7.37  
+🎯 No simulada (NFL): cuota DraftKings aprox. 7.18 (producto de piernas) · prob. 14% · ventaja -3%  
+
+## Cleveland Browns vs Cincinnati Bengals — 06/12 · 19:00
+
+👀 candidata · 🏈 NFL · **Cleveland Browns +7** @ **1.94** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Cleveland Browns cubre +7 con prob. 50% (casas 50%)  
+🔎 **Claves**  
+• Forma: Cleveland Browns ✅❌❌✅❌ | Cincinnati Bengals ✅✅✅❌✅  
+• H2H: 19 desde 2016: 10-9  
+• Bajas: Cleveland Browns: 1 fuera, 24 duda (Deshaun Watson); Cincinnati Bengals: 1 fuera, 24 duda (Oren Burks)  
+🧩 Combinada: Gana Cleveland Browns + Más de 42.5 puntos → prob. 14%, cuota justa 7.37  
+🎯 No simulada (NFL): cuota DraftKings aprox. 7.18 (producto de piernas) · prob. 14% · ventaja -3%  
+
+## Cleveland Browns vs Cincinnati Bengals — 06/12 · 19:00
+
+👀 candidata · 🏈 NFL · **Gana Cleveland Browns** @ **3.84** (DraftKings) · prob 25% vs casas 25% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 3.317 partidos y bajas)  
+Gana Cleveland Browns 31% · Gana Cincinnati Bengals 69%  
+Casas: Cleveland Browns 25% · Cincinnati Bengals 75%  
+Hándicap CIN -7 · Total puntos 42.5  
+🔎 **Claves**  
+• Forma: Cleveland Browns ✅❌❌✅❌ | Cincinnati Bengals ✅✅✅❌✅  
+• H2H: 19 desde 2016: 10-9  
+• Bajas: Cleveland Browns: 1 fuera, 24 duda (Deshaun Watson); Cincinnati Bengals: 1 fuera, 24 duda (Oren Burks)  
+• Favorito de las casas: Cincinnati Bengals @ 1.28  
+🧩 Combinada: Gana Cleveland Browns + Más de 42.5 puntos → prob. 14%, cuota justa 7.37  
+🎯 No simulada (NFL): cuota DraftKings aprox. 7.18 (producto de piernas) · prob. 14% · ventaja -3%  
+
+## Tennessee Titans vs Washington Commanders — 06/12 · 19:00
+
+👀 candidata · 🏈 NFL · **Más de 43.5 puntos** @ **1.94** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **43.2** puntos · línea 43.5  
+Más 49% · Menos 51%  
+🔎 **Claves**  
+• Forma: Tennessee Titans ❌❌❌❌❌ | Washington Commanders ✅❌✅✅✅  
+• H2H: 2 desde 2022: 1-1  
+• Bajas: Tennessee Titans: 2 fuera, 23 duda (Jackson Slater, Fernando Carmona); Washington Commanders: 2 fuera, 23 duda (Dyami Brown, Antonio Williams)  
+🧩 Combinada: Gana Tennessee Titans + Más de 43.5 puntos → prob. 18%, cuota justa 5.56  
+🎯 No simulada (NFL): cuota DraftKings aprox. 5.38 (producto de piernas) · prob. 18% · ventaja -3%  
+
+## Tennessee Titans vs Washington Commanders — 06/12 · 19:00
+
+👀 candidata · 🏈 NFL · **Tennessee Titans +3.5** @ **1.94** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Tennessee Titans cubre +3.5 con prob. 50% (casas 50%)  
+🔎 **Claves**  
+• Forma: Tennessee Titans ❌❌❌❌❌ | Washington Commanders ✅❌✅✅✅  
+• H2H: 2 desde 2022: 1-1  
+• Bajas: Tennessee Titans: 2 fuera, 23 duda (Jackson Slater, Fernando Carmona); Washington Commanders: 2 fuera, 23 duda (Dyami Brown, Antonio Williams)  
+🧩 Combinada: Gana Tennessee Titans + Más de 43.5 puntos → prob. 18%, cuota justa 5.56  
+🎯 No simulada (NFL): cuota DraftKings aprox. 5.38 (producto de piernas) · prob. 18% · ventaja -3%  
+
+## Tennessee Titans vs Washington Commanders — 06/12 · 19:00
+
+👀 candidata · 🏈 NFL · **Gana Tennessee Titans** @ **2.77** (DraftKings) · prob 35% vs casas 35% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 3.317 partidos y bajas)  
+Gana Tennessee Titans 36% · Gana Washington Commanders 64%  
+Casas: Tennessee Titans 35% · Washington Commanders 65%  
+Hándicap WSH -3.5 · Total puntos 43.5  
+🔎 **Claves**  
+• Forma: Tennessee Titans ❌❌❌❌❌ | Washington Commanders ✅❌✅✅✅  
+• H2H: 2 desde 2022: 1-1  
+• Bajas: Tennessee Titans: 2 fuera, 23 duda (Jackson Slater, Fernando Carmona); Washington Commanders: 2 fuera, 23 duda (Dyami Brown, Antonio Williams)  
+• Favorito de las casas: Washington Commanders @ 1.47  
+🧩 Combinada: Gana Tennessee Titans + Más de 43.5 puntos → prob. 18%, cuota justa 5.56  
+🎯 No simulada (NFL): cuota DraftKings aprox. 5.38 (producto de piernas) · prob. 18% · ventaja -3%  
+
+## New Orleans Saints vs Green Bay Packers — 06/12 · 19:00
+
+👀 candidata · 🏈 NFL · **Más de 43.5 puntos** @ **1.92** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **44.7** puntos · línea 43.5  
+Más 50% · Menos 50%  
+🔎 **Claves**  
+• Forma: New Orleans Saints ❌✅❌❌❌ | Green Bay Packers ❌✅✅❌❌  
+• H2H: 6 desde 2017: 2-4  
+• Bajas: New Orleans Saints: 1 fuera, 24 duda (Tyler Shough); Green Bay Packers: 1 fuera, 24 duda (Jonathan Ford)  
+🧩 Combinada: Gana New Orleans Saints + Más de 43.5 puntos → prob. 15%, cuota justa 6.47  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.29 (producto de piernas) · prob. 15% · ventaja -3%  
+
+## New Orleans Saints vs Green Bay Packers — 06/12 · 19:00
+
+👀 candidata · 🏈 NFL · **New Orleans Saints +5.5** @ **2.02** (DraftKings) · prob 47% vs casas 47% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: New Orleans Saints cubre +5.5 con prob. 47% (casas 47%)  
+🔎 **Claves**  
+• Forma: New Orleans Saints ❌✅❌❌❌ | Green Bay Packers ❌✅✅❌❌  
+• H2H: 6 desde 2017: 2-4  
+• Bajas: New Orleans Saints: 1 fuera, 24 duda (Tyler Shough); Green Bay Packers: 1 fuera, 24 duda (Jonathan Ford)  
+🧩 Combinada: Gana New Orleans Saints + Más de 43.5 puntos → prob. 15%, cuota justa 6.47  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.29 (producto de piernas) · prob. 15% · ventaja -3%  
+
+## New Orleans Saints vs Green Bay Packers — 06/12 · 19:00
+
+👀 candidata · 🏈 NFL · **Gana New Orleans Saints** @ **3.28** (DraftKings) · prob 29% vs casas 29% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 3.317 partidos y bajas)  
+Gana New Orleans Saints 37% · Gana Green Bay Packers 63%  
+Casas: New Orleans Saints 29% · Green Bay Packers 71%  
+Hándicap GB -5.5 · Total puntos 43.5  
+🔎 **Claves**  
+• Forma: New Orleans Saints ❌✅❌❌❌ | Green Bay Packers ❌✅✅❌❌  
+• H2H: 6 desde 2017: 2-4  
+• Bajas: New Orleans Saints: 1 fuera, 24 duda (Tyler Shough); Green Bay Packers: 1 fuera, 24 duda (Jonathan Ford)  
+• Favorito de las casas: Green Bay Packers @ 1.36  
+🧩 Combinada: Gana New Orleans Saints + Más de 43.5 puntos → prob. 15%, cuota justa 6.47  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.29 (producto de piernas) · prob. 15% · ventaja -3%  
+
+## New York Giants vs San Francisco 49ers — 06/12 · 19:00
+
+👀 candidata · 🏈 NFL · **Más de 46.5 puntos** @ **1.96** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **46.3** puntos · línea 46.5  
+Más 49% · Menos 51%  
+🔎 **Claves**  
+• Forma: New York Giants ✅✅❌✅✅ | San Francisco 49ers ❌✅✅✅✅  
+• H2H: 5 desde 2017: 1-4  
+• Bajas: New York Giants: 2 fuera, 23 duda (Tyrone Tracy Jr., Korie Black); San Francisco 49ers: 1 fuera, 24 duda (De'Zhaun Stribling)  
+🧩 Combinada: Gana New York Giants + Más de 46.5 puntos → prob. 14%, cuota justa 7.13  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.97 (producto de piernas) · prob. 14% · ventaja -2%  
+
+## New York Giants vs San Francisco 49ers — 06/12 · 19:00
+
+👀 candidata · 🏈 NFL · **New York Giants +6.5** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: New York Giants cubre +6.5 con prob. 49% (casas 49%)  
+🔎 **Claves**  
+• Forma: New York Giants ✅✅❌✅✅ | San Francisco 49ers ❌✅✅✅✅  
+• H2H: 5 desde 2017: 1-4  
+• Bajas: New York Giants: 2 fuera, 23 duda (Tyrone Tracy Jr., Korie Black); San Francisco 49ers: 1 fuera, 24 duda (De'Zhaun Stribling)  
+🧩 Combinada: Gana New York Giants + Más de 46.5 puntos → prob. 14%, cuota justa 7.13  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.97 (producto de piernas) · prob. 14% · ventaja -2%  
+
+## New York Giants vs San Francisco 49ers — 06/12 · 19:00
+
+👀 candidata · 🏈 NFL · **Gana New York Giants** @ **3.55** (DraftKings) · prob 27% vs casas 27% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 3.317 partidos y bajas)  
+Gana New York Giants 37% · Gana San Francisco 49ers 63%  
+Casas: New York Giants 27% · San Francisco 49ers 73%  
+Hándicap SF -6.5 · Total puntos 46.5  
+🔎 **Claves**  
+• Forma: New York Giants ✅✅❌✅✅ | San Francisco 49ers ❌✅✅✅✅  
+• H2H: 5 desde 2017: 1-4  
+• Bajas: New York Giants: 2 fuera, 23 duda (Tyrone Tracy Jr., Korie Black); San Francisco 49ers: 1 fuera, 24 duda (De'Zhaun Stribling)  
+• Favorito de las casas: San Francisco 49ers @ 1.32  
+🧩 Combinada: Gana New York Giants + Más de 46.5 puntos → prob. 14%, cuota justa 7.13  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.97 (producto de piernas) · prob. 14% · ventaja -2%  
+
+## Tampa Bay Buccaneers vs Los Angeles Chargers — 06/12 · 19:00
+
+👀 candidata · 🏈 NFL · **Más de 41.5 puntos** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **39.2** puntos · línea 41.5  
+Más 49% · Menos 51%  
+🔎 **Claves**  
+• Forma: Tampa Bay Buccaneers ✅✅❌❌❌ | Los Angeles Chargers ❌❌✅❌❌  
+• H2H: 2 desde 2020: 2-0  
+• Bajas: Tampa Bay Buccaneers: 4 fuera, 21 duda (Jalen McMillan, Kenny Gainwell, Josh Hayes); Los Angeles Chargers: 3 fuera, 22 duda (Rashawn Slater, Isas Waxter, Derwin James Jr.)  
+🧩 Combinada: Gana Los Angeles Chargers + Menos de 41.5 puntos → prob. 15%, cuota justa 6.54  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.34 (producto de piernas) · prob. 15% · ventaja -3%  
+
+## Tampa Bay Buccaneers vs Los Angeles Chargers — 06/12 · 19:00
+
+👀 candidata · 🏈 NFL · **Tampa Bay Buccaneers -6** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Tampa Bay Buccaneers cubre -6 con prob. 50% (casas 50%)  
+🔎 **Claves**  
+• Forma: Tampa Bay Buccaneers ✅✅❌❌❌ | Los Angeles Chargers ❌❌✅❌❌  
+• H2H: 2 desde 2020: 2-0  
+• Bajas: Tampa Bay Buccaneers: 4 fuera, 21 duda (Jalen McMillan, Kenny Gainwell, Josh Hayes); Los Angeles Chargers: 3 fuera, 22 duda (Rashawn Slater, Isas Waxter, Derwin James Jr.)  
+🧩 Combinada: Gana Los Angeles Chargers + Menos de 41.5 puntos → prob. 15%, cuota justa 6.54  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.34 (producto de piernas) · prob. 15% · ventaja -3%  
+
+## Tampa Bay Buccaneers vs Los Angeles Chargers — 06/12 · 19:00
+
+👀 candidata · 🏈 NFL · **Gana Tampa Bay Buccaneers** @ **1.34** (DraftKings) · prob 72% vs casas 72% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 3.317 partidos y bajas)  
+Gana Tampa Bay Buccaneers 71% · Gana Los Angeles Chargers 29%  
+Casas: Tampa Bay Buccaneers 72% · Los Angeles Chargers 28%  
+Hándicap TB -6 · Total puntos 41.5  
+🔎 **Claves**  
+• Forma: Tampa Bay Buccaneers ✅✅❌❌❌ | Los Angeles Chargers ❌❌✅❌❌  
+• H2H: 2 desde 2020: 2-0  
+• Bajas: Tampa Bay Buccaneers: 4 fuera, 21 duda (Jalen McMillan, Kenny Gainwell, Josh Hayes); Los Angeles Chargers: 3 fuera, 22 duda (Rashawn Slater, Isas Waxter, Derwin James Jr.)  
+• Favorito de las casas: Tampa Bay Buccaneers @ 1.34  
+🧩 Combinada: Gana Los Angeles Chargers + Menos de 41.5 puntos → prob. 15%, cuota justa 6.54  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.34 (producto de piernas) · prob. 15% · ventaja -3%  
+
+## Denver Broncos vs Miami Dolphins — 06/12 · 22:05
+
+👀 candidata · 🏈 NFL · **Más de 36.5 puntos** @ **1.94** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **42.4** puntos · línea 36.5  
+Más 49% · Menos 51%  
+🔎 **Claves**  
+• Forma: Denver Broncos ✅✅✅✅❌ | Miami Dolphins ❌❌❌❌❌  
+• H2H: 3 desde 2017: 1-2  
+• Bajas: Denver Broncos: 3 fuera, 22 duda (RJ Harvey, Sai'vion Jones, Caleb Lohner); Miami Dolphins: 3 fuera, 22 duda (Ronnie Harrison Jr., Malik Washington, Malik Willis)  
+
+## Denver Broncos vs Miami Dolphins — 06/12 · 22:05
+
+👀 candidata · 🏈 NFL · **Denver Broncos -16.5** @ **1.89** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Denver Broncos cubre -16.5 con prob. 50% (casas 50%)  
+🔎 **Claves**  
+• Forma: Denver Broncos ✅✅✅✅❌ | Miami Dolphins ❌❌❌❌❌  
+• H2H: 3 desde 2017: 1-2  
+• Bajas: Denver Broncos: 3 fuera, 22 duda (RJ Harvey, Sai'vion Jones, Caleb Lohner); Miami Dolphins: 3 fuera, 22 duda (Ronnie Harrison Jr., Malik Washington, Malik Willis)  
+
+## Denver Broncos vs Miami Dolphins — 06/12 · 22:05
+
+👀 candidata · 🏈 NFL · **Gana Denver Broncos** @ **1.07** (DraftKings) · prob 90% vs casas 90% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 3.317 partidos y bajas)  
+Gana Denver Broncos 87% · Gana Miami Dolphins 13%  
+Casas: Denver Broncos 90% · Miami Dolphins 10%  
+Hándicap DEN -16.5 · Total puntos 36.5  
+🔎 **Claves**  
+• Forma: Denver Broncos ✅✅✅✅❌ | Miami Dolphins ❌❌❌❌❌  
+• H2H: 3 desde 2017: 1-2  
+• Bajas: Denver Broncos: 3 fuera, 22 duda (RJ Harvey, Sai'vion Jones, Caleb Lohner); Miami Dolphins: 3 fuera, 22 duda (Ronnie Harrison Jr., Malik Washington, Malik Willis)  
+• Favorito de las casas: Denver Broncos @ 1.07  
+
+## Arizona Cardinals vs Philadelphia Eagles — 06/12 · 22:05
+
+👀 candidata · 🏈 NFL · **Más de 38.5 puntos** @ **1.96** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **45.7** puntos · línea 38.5  
+Más 49% · Menos 51%  
+🔎 **Claves**  
+• Forma: Arizona Cardinals ✅❌❌❌❌ | Philadelphia Eagles ❌❌❌✅✅  
+• H2H: 4 desde 2017: 2-2  
+• Bajas: Arizona Cardinals: 2 fuera, 23 duda (Jeremiyah Love, Cody Simon); Philadelphia Eagles: 1 fuera, 24 duda (Tank Bigsby)  
+🧩 Combinada: Gana Arizona Cardinals + Más de 38.5 puntos → prob. 18%, cuota justa 5.67  
+🎯 No simulada (NFL): cuota DraftKings aprox. 5.49 (producto de piernas) · prob. 18% · ventaja -3%  
+
+## Arizona Cardinals vs Philadelphia Eagles — 06/12 · 22:05
+
+👀 candidata · 🏈 NFL · **Arizona Cardinals +4.5** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Arizona Cardinals cubre +4.5 con prob. 50% (casas 50%)  
+🔎 **Claves**  
+• Forma: Arizona Cardinals ✅❌❌❌❌ | Philadelphia Eagles ❌❌❌✅✅  
+• H2H: 4 desde 2017: 2-2  
+• Bajas: Arizona Cardinals: 2 fuera, 23 duda (Jeremiyah Love, Cody Simon); Philadelphia Eagles: 1 fuera, 24 duda (Tank Bigsby)  
+🧩 Combinada: Gana Arizona Cardinals + Más de 38.5 puntos → prob. 18%, cuota justa 5.67  
+🎯 No simulada (NFL): cuota DraftKings aprox. 5.49 (producto de piernas) · prob. 18% · ventaja -3%  
+
+## Arizona Cardinals vs Philadelphia Eagles — 06/12 · 22:05
+
+👀 candidata · 🏈 NFL · **Gana Arizona Cardinals** @ **2.80** (DraftKings) · prob 34% vs casas 34% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 3.317 partidos y bajas)  
+Gana Arizona Cardinals 48% · Gana Philadelphia Eagles 52%  
+Casas: Arizona Cardinals 34% · Philadelphia Eagles 66%  
+Hándicap PHI -4.5 · Total puntos 38.5  
+🔎 **Claves**  
+• Forma: Arizona Cardinals ✅❌❌❌❌ | Philadelphia Eagles ❌❌❌✅✅  
+• H2H: 4 desde 2017: 2-2  
+• Bajas: Arizona Cardinals: 2 fuera, 23 duda (Jeremiyah Love, Cody Simon); Philadelphia Eagles: 1 fuera, 24 duda (Tank Bigsby)  
+• Favorito de las casas: Philadelphia Eagles @ 1.46  
+🧩 Combinada: Gana Arizona Cardinals + Más de 38.5 puntos → prob. 18%, cuota justa 5.67  
+🎯 No simulada (NFL): cuota DraftKings aprox. 5.49 (producto de piernas) · prob. 18% · ventaja -3%  
+
+## Minnesota Vikings vs Carolina Panthers — 06/12 · 22:25
+
+👀 candidata · 🏈 NFL · **Más de 44.5 puntos** @ **1.94** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **39.0** puntos · línea 44.5  
+Más 50% · Menos 50%  
+🔎 **Claves**  
+• Forma: Minnesota Vikings ❌❌✅❌✅ | Carolina Panthers ❌❌✅✅✅  
+• H2H: 4 desde 2017: 3-1  
+• Bajas: Minnesota Vikings: 0 fuera, 25 duda; Carolina Panthers: 2 fuera, 23 duda (Xavier Legette, Jaycee Horn)  
+🧩 Combinada: Gana Carolina Panthers + Menos de 44.5 puntos → prob. 14%, cuota justa 6.93  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.74 (producto de piernas) · prob. 14% · ventaja -3%  
+
+## Minnesota Vikings vs Carolina Panthers — 06/12 · 22:25
+
+👀 candidata · 🏈 NFL · **Minnesota Vikings -7** @ **1.94** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Minnesota Vikings cubre -7 con prob. 50% (casas 50%)  
+🔎 **Claves**  
+• Forma: Minnesota Vikings ❌❌✅❌✅ | Carolina Panthers ❌❌✅✅✅  
+• H2H: 4 desde 2017: 3-1  
+• Bajas: Minnesota Vikings: 0 fuera, 25 duda; Carolina Panthers: 2 fuera, 23 duda (Xavier Legette, Jaycee Horn)  
+🧩 Combinada: Gana Carolina Panthers + Menos de 44.5 puntos → prob. 14%, cuota justa 6.93  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.74 (producto de piernas) · prob. 14% · ventaja -3%  
+
+## Minnesota Vikings vs Carolina Panthers — 06/12 · 22:25
+
+👀 candidata · 🏈 NFL · **Gana Minnesota Vikings** @ **1.32** (DraftKings) · prob 73% vs casas 73% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 3.317 partidos y bajas)  
+Gana Minnesota Vikings 63% · Gana Carolina Panthers 37%  
+Casas: Minnesota Vikings 73% · Carolina Panthers 27%  
+Hándicap MIN -7 · Total puntos 44.5  
+🔎 **Claves**  
+• Forma: Minnesota Vikings ❌❌✅❌✅ | Carolina Panthers ❌❌✅✅✅  
+• H2H: 4 desde 2017: 3-1  
+• Bajas: Minnesota Vikings: 0 fuera, 25 duda; Carolina Panthers: 2 fuera, 23 duda (Xavier Legette, Jaycee Horn)  
+• Favorito de las casas: Minnesota Vikings @ 1.32  
+🧩 Combinada: Gana Carolina Panthers + Menos de 44.5 puntos → prob. 14%, cuota justa 6.93  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.74 (producto de piernas) · prob. 14% · ventaja -3%  
+
+## New England Patriots vs Buffalo Bills — 06/12 · 22:25
+
+👀 candidata · 🏈 NFL · **Más de 44.5 puntos** @ **1.98** (DraftKings) · prob 48% vs casas 48% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **46.6** puntos · línea 44.5  
+Más 48% · Menos 52%  
+🔎 **Claves**  
+• Forma: New England Patriots ❌✅❌❌✅ | Buffalo Bills ✅✅✅✅✅  
+• H2H: 20 desde 2017: 11-9  
+• Bajas: New England Patriots: 4 fuera, 21 duda (A.J. Brown, Romeo Doubs, TreVeyon Henderson); Buffalo Bills: 1 fuera, 24 duda (Joshua Palmer)  
+
+## New England Patriots vs Buffalo Bills — 06/12 · 22:25
+
+👀 candidata · 🏈 NFL · **New England Patriots +8.5** @ **1.94** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: New England Patriots cubre +8.5 con prob. 49% (casas 49%)  
+🔎 **Claves**  
+• Forma: New England Patriots ❌✅❌❌✅ | Buffalo Bills ✅✅✅✅✅  
+• H2H: 20 desde 2017: 11-9  
+• Bajas: New England Patriots: 4 fuera, 21 duda (A.J. Brown, Romeo Doubs, TreVeyon Henderson); Buffalo Bills: 1 fuera, 24 duda (Joshua Palmer)  
+
+## New England Patriots vs Buffalo Bills — 06/12 · 22:25
+
+👀 candidata · 🏈 NFL · **Gana Buffalo Bills** @ **1.21** (DraftKings) · prob 80% vs casas 80% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 3.317 partidos y bajas)  
+Gana New England Patriots 31% · Gana Buffalo Bills 69%  
+Casas: New England Patriots 20% · Buffalo Bills 80%  
+Hándicap BUF -8.5 · Total puntos 44.5  
+🔎 **Claves**  
+• Forma: New England Patriots ❌✅❌❌✅ | Buffalo Bills ✅✅✅✅✅  
+• H2H: 20 desde 2017: 11-9  
+• Bajas: New England Patriots: 4 fuera, 21 duda (A.J. Brown, Romeo Doubs, TreVeyon Henderson); Buffalo Bills: 1 fuera, 24 duda (Joshua Palmer)  
+• Favorito de las casas: Buffalo Bills @ 1.21  
+
+## Pittsburgh Steelers vs Houston Texans — 07/12 · 02:20
+
+👀 candidata · 🏈 NFL · **Más de 37.5 puntos** @ **1.89** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **38.1** puntos · línea 37.5  
+Más 50% · Menos 50%  
+🔎 **Claves**  
+• Forma: Pittsburgh Steelers ✅✅❌❌✅ | Houston Texans ❌✅❌✅✅  
+• H2H: 5 desde 2017: 2-3  
+• Bajas: Pittsburgh Steelers: 2 fuera, 23 duda (DeShon Elliott, Derrick Harmon); Houston Texans: 1 fuera, 24 duda (Azeez Al-Shaair)  
+🧩 Combinada: Gana Pittsburgh Steelers + Más de 37.5 puntos → prob. 24%, cuota justa 4.22  
+🎯 No simulada (NFL): cuota DraftKings aprox. 4.05 (producto de piernas) · prob. 24% · ventaja -4%  
+
+## Pittsburgh Steelers vs Houston Texans — 07/12 · 02:20
+
+👀 candidata · 🏈 NFL · **Pittsburgh Steelers +2.5** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Pittsburgh Steelers cubre +2.5 con prob. 49% (casas 49%)  
+🔎 **Claves**  
+• Forma: Pittsburgh Steelers ✅✅❌❌✅ | Houston Texans ❌✅❌✅✅  
+• H2H: 5 desde 2017: 2-3  
+• Bajas: Pittsburgh Steelers: 2 fuera, 23 duda (DeShon Elliott, Derrick Harmon); Houston Texans: 1 fuera, 24 duda (Azeez Al-Shaair)  
+🧩 Combinada: Gana Pittsburgh Steelers + Más de 37.5 puntos → prob. 24%, cuota justa 4.22  
+🎯 No simulada (NFL): cuota DraftKings aprox. 4.05 (producto de piernas) · prob. 24% · ventaja -4%  
+
+## Pittsburgh Steelers vs Houston Texans — 07/12 · 02:20
+
+👀 candidata · 🏈 NFL · **Gana Pittsburgh Steelers** @ **2.14** (DraftKings) · prob 45% vs casas 45% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 3.317 partidos y bajas)  
+Gana Pittsburgh Steelers 62% · Gana Houston Texans 38%  
+Casas: Pittsburgh Steelers 45% · Houston Texans 55%  
+Hándicap HOU -2.5 · Total puntos 37.5  
+🔎 **Claves**  
+• Forma: Pittsburgh Steelers ✅✅❌❌✅ | Houston Texans ❌✅❌✅✅  
+• H2H: 5 desde 2017: 2-3  
+• Bajas: Pittsburgh Steelers: 2 fuera, 23 duda (DeShon Elliott, Derrick Harmon); Houston Texans: 1 fuera, 24 duda (Azeez Al-Shaair)  
+• Favorito de las casas: Houston Texans @ 1.75  
+🧩 Combinada: Gana Pittsburgh Steelers + Más de 37.5 puntos → prob. 24%, cuota justa 4.22  
+🎯 No simulada (NFL): cuota DraftKings aprox. 4.05 (producto de piernas) · prob. 24% · ventaja -4%  
 

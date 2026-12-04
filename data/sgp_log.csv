@@ -1359,3 +1359,6 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-02,Hearts vs Aberdeen,larga,4,0.4112,1,4,0.7899,,,0,,Menos de 4.5 tiros a puerta de Aberdeen + Menos de 2.5 tarjetas de Hearts + Menos de 5.5 córners de Aberdeen + Menos de 12.5 faltas de Hearts,1111
 2026-12-02,Newcastle vs Man United,corta,3,0.305,0,2,0.6778,,,0,,Menos de 12.5 faltas de Man United + Menos de 2.5 tarjetas de Newcastle + Menos de 5.5 tiros a puerta de Newcastle,101
 2026-12-02,Newcastle vs Man United,larga,4,0.1525,0,3,0.653,,,0,,Menos de 12.5 faltas de Man United + Menos de 2.5 tarjetas de Newcastle + Menos de 5.5 tiros a puerta de Newcastle + Más de 2.5 goles,1011
+2026-12-03,Tottenham vs Fulham,corta,3,0.3681,1,3,0.7163,,,0,,Menos de 2.5 tarjetas de Tottenham + Menos de 4.5 tiros a puerta de Fulham + Menos de 12.5 faltas de Fulham,111
+2026-12-03,Tottenham vs Fulham,larga,4,0.2416,0,3,0.6957,,,0,,Menos de 2.5 tarjetas de Tottenham + Menos de 4.5 tiros a puerta de Fulham + Menos de 12.5 faltas de Fulham + Más de 5.5 córners de Tottenham,1110
+2026-12-03,Tottenham vs Fulham,valor,2,0.5023,0,1,0.7122,2.18,0.096,1,-1.0,Menos de 2.5 tarjetas de Tottenham + Más de 5.5 córners de Tottenham,10
