@@ -91625,26 +91625,26 @@ id,tournament_id,club1,club2,ht1,ht2
 2414126,264105,Nottm Forest,Brighton,,
 2414127,264105,Newcastle,Nottm Forest,,
 2414128,264105,Man Utd,Aston Villa,,
-2413199,264037,Chengdu Rongcheng,Shanghai Shenhua,1,3
-2413200,264037,Shandong Taishan,Shanghai Port,3,1
-2413201,264037,Shanghai Port,Chengdu Rongcheng,0,1
-2413202,264037,Shanghai Shenhua,Beijing Guoan,1,2
-2413203,264037,Beijing Guoan,Shanghai Port,2,2
-2413204,264037,Chengdu Rongcheng,Shandong Taishan,2,4
-2413205,264037,Shandong Taishan,Beijing Guoan,3,2
-2413206,264037,Shanghai Port,Shanghai Shenhua,0,3
-2413207,264037,Shanghai Shenhua,Shandong Taishan,4,1
-2413208,264037,Beijing Guoan,Chengdu Rongcheng,2,1
-2413803,264083,Real Madrid,Atleti,1,1
-2413804,264083,Barcelona,Villarreal,1,0
-2413805,264083,Villarreal,Real Madrid,2,1
-2413806,264083,Atleti,Athletic Club,2,1
-2413807,264083,Athletic Club,Villarreal,3,0
-2413808,264083,Real Madrid,Barcelona,0,2
-2413809,264083,Barcelona,Athletic Club,0,2
-2413810,264083,Villarreal,Atleti,1,0
-2413811,264083,Atleti,Barcelona,0,2
-2413812,264083,Athletic Club,Real Madrid,2,2
+2413199,264037,Chengdu Rongcheng,Shanghai Shenhua,1.0,3.0
+2413200,264037,Shandong Taishan,Shanghai Port,3.0,1.0
+2413201,264037,Shanghai Port,Chengdu Rongcheng,0.0,1.0
+2413202,264037,Shanghai Shenhua,Beijing Guoan,1.0,2.0
+2413203,264037,Beijing Guoan,Shanghai Port,2.0,2.0
+2413204,264037,Chengdu Rongcheng,Shandong Taishan,2.0,4.0
+2413205,264037,Shandong Taishan,Beijing Guoan,3.0,2.0
+2413206,264037,Shanghai Port,Shanghai Shenhua,0.0,3.0
+2413207,264037,Shanghai Shenhua,Shandong Taishan,4.0,1.0
+2413208,264037,Beijing Guoan,Chengdu Rongcheng,2.0,1.0
+2413803,264083,Real Madrid,Atleti,1.0,1.0
+2413804,264083,Barcelona,Villarreal,1.0,0.0
+2413805,264083,Villarreal,Real Madrid,2.0,1.0
+2413806,264083,Atleti,Athletic Club,2.0,1.0
+2413807,264083,Athletic Club,Villarreal,3.0,0.0
+2413808,264083,Real Madrid,Barcelona,0.0,2.0
+2413809,264083,Barcelona,Athletic Club,0.0,2.0
+2413810,264083,Villarreal,Atleti,1.0,0.0
+2413811,264083,Atleti,Barcelona,0.0,2.0
+2413812,264083,Athletic Club,Real Madrid,2.0,2.0
 2413813,264083,Atleti,Real Madrid,,
 2413814,264083,Villarreal,Barcelona,,
 2413815,264083,Real Madrid,Villarreal,,

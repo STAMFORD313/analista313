@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 04/12/2026 14:38 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 04/12/2026 15:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Bomb1to vs mko1919 — 04/12 · 15:13
 
@@ -20,6 +20,25 @@ Hándicap Bomb1to: −1.5 44% · −2.5 29%
 • Liga: Champions League B  
 • Unibet: 1 1.76 · X 3.75 · 2 3.20 (sin margen 50%/23%/27%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 1.76 (+13%) · Paf España 1.76 (+13%)  
+
+## MeLToSik vs Edwardson — 04/12 · 15:16
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Empate** @ **4.40** (Unibet) · prob 24% vs casas 20% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 91.597 partidos)  
+Goles esperados: MeLToSik 2.02 · Edwardson 1.85  
+Ganador: MeLToSik 45% · empate 24% · Edwardson 30%  
+Total: más de 3.5 goles 54% · menos 46%  
+Hándicap MeLToSik: −1.5 24% · −2.5 11%  
+🔎 **Claves**  
+• Forma: MeLToSik ✅❌❌✅❌ | Edwardson ✅❌✅❌➖  
+• Partidos: MeLToSik 1636 | Edwardson 1634  
+• Liga: LaLiga  
+• Unibet: 1 2.02 · X 4.40 · 2 2.35 (sin margen 43%/20%/37%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.40 (+7%) · Paf España 4.40 (+7%)  
 
 ## Shinobu vs Gazi — 04/12 · 15:28
 
