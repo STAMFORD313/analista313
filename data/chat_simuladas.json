@@ -4990,7 +4990,9 @@
     "away": "Arba Minch City",
     "txt": "Gana Arba Minch City",
     "odds": 2.6,
-    "p": 0.4136
+    "p": 0.4136,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "src": "espn:nba",
@@ -5010,9 +5012,9 @@
   "odds": 9.35,
   "p": 0.12173454073886304,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "ganada",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261130195749209075",
