@@ -658,35 +658,6 @@ id,date,event,home,away,hs,as,res
 401919734,2026-11-12T03:00Z,Chicago State Cougars at California Baptist Lancers,California Baptist Lancers,Chicago State Cougars,62,81,0.0
 401917523,2026-11-12T03:00Z,Pacific Tigers at Long Beach State Beach,Long Beach State Beach,Pacific Tigers,62,59,1.0
 401917521,2026-11-12T03:00Z,UTSA Roadrunners at Seattle U Redhawks,Seattle U Redhawks,UTSA Roadrunners,59,86,0.0
-401921741,2026-11-13T02:00Z,Montana State Bobcats at BYU Cougars,BYU Cougars,Montana State Bobcats,86,71,1.0
-401920073,2026-11-12T20:00Z,Kansas City Roos at George Mason Patriots,George Mason Patriots,Kansas City Roos,76,68,1.0
-401925631,2026-11-12T23:00Z,Bradley Braves at Coppin State Eagles,Coppin State Eagles,Bradley Braves,54,56,0.0
-401923400,2026-11-12T23:00Z,Johnson & Wales Griffins at Boston University Terriers,Boston University Terriers,Johnson & Wales Griffins,100,74,1.0
-401921086,2026-11-12T23:00Z,Morgan State Bears at UMBC Retrievers,UMBC Retrievers,Morgan State Bears,85,70,1.0
-401917176,2026-11-12T23:30Z,Mercyhurst Lakers at Penn State Nittany Lions,Penn State Nittany Lions,Mercyhurst Lakers,72,57,1.0
-401916288,2026-11-12T23:30Z,Tennessee Tech Golden Eagles at Indiana Hoosiers,Indiana Hoosiers,Tennessee Tech Golden Eagles,90,66,1.0
-401929447,2026-11-13T00:00Z,Virginia Lynchburg Dragons at Coastal Carolina Chanticleers,Coastal Carolina Chanticleers,Virginia Lynchburg Dragons,103,54,1.0
-401928818,2026-11-13T00:00Z,Western Michigan Broncos at Purdue Fort Wayne Mastodons,Purdue Fort Wayne Mastodons,Western Michigan Broncos,59,81,0.0
-401926788,2026-11-13T00:00Z,LaGrange Panthers at Kennesaw State Owls,Kennesaw State Owls,LaGrange Panthers,107,54,1.0
-401924876,2026-11-13T00:00Z,Central Connecticut Blue Devils at Sacred Heart Pioneers,Sacred Heart Pioneers,Central Connecticut Blue Devils,75,79,0.0
-401924857,2026-11-13T00:00Z,Monmouth Hawks at Quinnipiac Bobcats,Quinnipiac Bobcats,Monmouth Hawks,70,74,0.0
-401922239,2026-11-13T00:00Z,Stetson Hatters at Howard Bison,Howard Bison,Stetson Hatters,75,62,1.0
-401921768,2026-11-13T00:00Z,Mercer Bears at West Virginia Mountaineers,West Virginia Mountaineers,Mercer Bears,75,61,1.0
-401920566,2026-11-13T00:00Z,Loyola Maryland Greyhounds at Towson Tigers,Towson Tigers,Loyola Maryland Greyhounds,90,60,1.0
-401920412,2026-11-13T00:00Z,Southern Utah Thunderbirds at High Point Panthers,High Point Panthers,Southern Utah Thunderbirds,88,59,1.0
-401920135,2026-11-13T00:00Z,Cal State Bakersfield Roadrunners at Western Illinois Leathernecks,Western Illinois Leathernecks,Cal State Bakersfield Roadrunners,83,91,0.0
-401920064,2026-11-13T00:00Z,Maryland Eastern Shore Hawks at Rhode Island Rams,Rhode Island Rams,Maryland Eastern Shore Hawks,67,47,1.0
-401911307,2026-11-13T00:00Z,Canisius Golden Griffins at Brown Bears,Brown Bears,Canisius Golden Griffins,81,86,0.0
-401911013,2026-11-13T00:00Z,Niagara Purple Eagles at Bowling Green Falcons,Bowling Green Falcons,Niagara Purple Eagles,88,76,1.0
-401922250,2026-11-13T01:00Z,West Florida Argonauts at Alabama A&M Bulldogs,Alabama A&M Bulldogs,West Florida Argonauts,85,83,1.0
-401919041,2026-11-13T01:00Z,Oklahoma State Cowboys at Texas A&M Aggies,Texas A&M Aggies,Oklahoma State Cowboys,88,69,1.0
-401917524,2026-11-13T01:00Z,Loyola Marymount Lions at South Alabama Jaguars,South Alabama Jaguars,Loyola Marymount Lions,79,72,1.0
-401916306,2026-11-13T01:00Z,Southern Jaguars at Minnesota Golden Gophers,Minnesota Golden Gophers,Southern Jaguars,91,61,1.0
-401911239,2026-11-13T01:00Z,Richmond Spiders at Southern Illinois Salukis,Southern Illinois Salukis,Richmond Spiders,80,70,1.0
-401920157,2026-11-13T02:00Z,Lincoln (CA) Oaklanders at Cal State Fullerton Titans,Cal State Fullerton Titans,Lincoln (CA) Oaklanders,101,71,1.0
-401911533,2026-11-13T02:00Z,New Mexico State Aggies at UTEP Miners,UTEP Miners,New Mexico State Aggies,60,58,1.0
-401920296,2026-11-13T03:00Z,Grace (CA) Talons at Cal State Northridge Matadors,Cal State Northridge Matadors,Grace (CA) Talons,108,69,1.0
-401911471,2026-11-13T03:00Z,UC Riverside Highlanders at San José State Spartans,San José State Spartans,UC Riverside Highlanders,75,80,0.0
 401906772,2026-11-14T00:00Z,Merrimack Warriors at Florida Gators,Florida Gators,Merrimack Warriors,83,54,1.0
 401909565,2026-11-14T01:00Z,SIU Edwardsville Cougars at Duke Blue Devils,Duke Blue Devils,SIU Edwardsville Cougars,90,47,1.0
 401913528,2026-11-14T00:00Z,Sam Houston Bearkats at Illinois Fighting Illini,Illinois Fighting Illini,Sam Houston Bearkats,108,86,1.0
@@ -1187,48 +1158,6 @@ id,date,event,home,away,hs,as,res
 401917966,2026-11-22T01:00Z,Southwestern Adventist Knights at Abilene Christian Wildcats,Abilene Christian Wildcats,Southwestern Adventist Knights,87,68,1.0
 401925049,2026-11-22T01:30Z,LSU New Orleans Privateers at Texas Southern Tigers,Texas Southern Tigers,LSU New Orleans Privateers,70,75,0.0
 401917537,2026-11-22T03:00Z,Bradley Braves at Pacific Tigers,Pacific Tigers,Bradley Braves,63,62,1.0
-401906868,2026-11-22T20:00Z,Southern Indiana Screaming Eagles at Texas Longhorns,Texas Longhorns,Southern Indiana Screaming Eagles,97,61,1.0
-401920905,2026-11-23T00:00Z,Delaware Blue Hens at UCLA Bruins,UCLA Bruins,Delaware Blue Hens,85,48,1.0
-401926774,2026-11-23T01:00Z,Louisiana Ragin' Cajuns at USC Trojans,USC Trojans,Louisiana Ragin' Cajuns,82,56,1.0
-401902281,2026-11-22T17:00Z,Nebraska Cornhuskers at Butler Bulldogs,Butler Bulldogs,Nebraska Cornhuskers,74,76,0.0
-401911024,2026-11-22T17:00Z,Miami (OH) RedHawks at UIC Flames,UIC Flames,Miami (OH) RedHawks,60,71,0.0
-401929023,2026-11-22T18:00Z,Western Illinois Leathernecks at Canisius Golden Griffins,Canisius Golden Griffins,Western Illinois Leathernecks,46,66,0.0
-401921088,2026-11-22T18:00Z,Lancaster Bible Chargers at UMBC Retrievers,UMBC Retrievers,Lancaster Bible Chargers,89,55,1.0
-401920736,2026-11-22T18:00Z,Dayton Flyers at Northwestern Wildcats,Northwestern Wildcats,Dayton Flyers,79,55,1.0
-401919809,2026-11-22T18:00Z,Fairfield Stags at Long Island University Sharks,Long Island University Sharks,Fairfield Stags,71,74,0.0
-401912212,2026-11-22T18:00Z,Towson Tigers at American University Eagles,American University Eagles,Towson Tigers,86,75,1.0
-401909527,2026-11-22T18:00Z,Chicago State Cougars at Marquette Golden Eagles,Marquette Golden Eagles,Chicago State Cougars,106,62,1.0
-401928802,2026-11-22T19:00Z,George Washington Revolutionaries at Western Kentucky Hilltoppers,Western Kentucky Hilltoppers,George Washington Revolutionaries,86,78,1.0
-401925942,2026-11-22T19:00Z,South Dakota Coyotes at Utah Tech Trailblazers,Utah Tech Trailblazers,South Dakota Coyotes,73,74,0.0
-401921748,2026-11-22T19:00Z,UMass Lowell River Hawks at Cincinnati Bearcats,Cincinnati Bearcats,UMass Lowell River Hawks,78,68,1.0
-401921706,2026-11-22T19:00Z,Wyoming Cowboys at Duquesne Dukes,Duquesne Dukes,Wyoming Cowboys,61,79,0.0
-401918988,2026-11-22T19:00Z,Evansville Purple Aces at Memphis Tigers,Memphis Tigers,Evansville Purple Aces,82,62,1.0
-401918455,2026-11-22T19:00Z,William & Mary Tribe at Youngstown State Penguins,Youngstown State Penguins,William & Mary Tribe,63,75,0.0
-401911200,2026-11-22T19:00Z,Fordham Rams at San Diego Toreros,San Diego Toreros,Fordham Rams,80,58,1.0
-401928790,2026-11-22T19:30Z,Robert Morris Colonials at New Mexico State Aggies,New Mexico State Aggies,Robert Morris Colonials,79,84,0.0
-401925066,2026-11-22T20:00Z,Troy Trojans at Nicholls Colonels,Nicholls Colonels,Troy Trojans,77,78,0.0
-401922252,2026-11-22T20:00Z,West Florida Argonauts at South Alabama Jaguars,South Alabama Jaguars,West Florida Argonauts,79,66,1.0
-401929202,2026-11-22T20:30Z,McNeese Cowboys at Texas State Bobcats,Texas State Bobcats,McNeese Cowboys,95,69,1.0
-401923323,2026-11-22T20:30Z,Mercyhurst Lakers at UAlbany Great Danes,UAlbany Great Danes,Mercyhurst Lakers,75,78,0.0
-401920381,2026-11-22T20:30Z,Virginia Tech Hokies at Oklahoma State Cowboys,Oklahoma State Cowboys,Virginia Tech Hokies,106,80,1.0
-401929387,2026-11-22T21:00Z,Alice Lloyd Eagles at Eastern Kentucky Colonels,Eastern Kentucky Colonels,Alice Lloyd Eagles,114,85,1.0
-401926795,2026-11-22T21:30Z,Richmond Spiders at Liberty Flames,Liberty Flames,Richmond Spiders,88,92,0.0
-401921176,2026-11-22T21:30Z,IU Indianapolis Jaguars at Maryland Eastern Shore Hawks,Maryland Eastern Shore Hawks,IU Indianapolis Jaguars,61,81,0.0
-401917540,2026-11-22T21:30Z,Loyola Marymount Lions at UC Irvine Anteaters,UC Irvine Anteaters,Loyola Marymount Lions,68,72,0.0
-401925013,2026-11-22T22:00Z,Rice Owls at Lamar Cardinals,Lamar Cardinals,Rice Owls,81,85,0.0
-401922293,2026-11-22T22:00Z,UNC Asheville Bulldogs at Samford Bulldogs,Samford Bulldogs,UNC Asheville Bulldogs,80,77,1.0
-401920708,2026-11-22T22:00Z,Milligan Buffaloes at Lipscomb Bisons,Lipscomb Bisons,Milligan Buffaloes,92,67,1.0
-401920159,2026-11-22T22:00Z,Cal State Fullerton Titans at Portland State Vikings,Portland State Vikings,Cal State Fullerton Titans,75,92,0.0
-401909556,2026-11-22T22:00Z,NJIT Highlanders at Boston College Eagles,Boston College Eagles,NJIT Highlanders,79,59,1.0
-401921205,2026-11-22T22:30Z,Temple Owls at Stephen F. Austin Lumberjacks,Stephen F. Austin Lumberjacks,Temple Owls,72,70,1.0
-401928999,2026-11-22T23:00Z,Southern Miss Golden Eagles at Valparaiso Beacons,Valparaiso Beacons,Southern Miss Golden Eagles,89,99,0.0
-401921420,2026-11-22T23:00Z,Utah Utes at Minnesota Golden Gophers,Minnesota Golden Gophers,Utah Utes,77,62,1.0
-401917541,2026-11-23T00:00Z,Portland Pilots at California Baptist Lancers,California Baptist Lancers,Portland Pilots,79,71,1.0
-401919020,2026-11-23T00:40Z,Rhode Island Rams at UAB Blazers,UAB Blazers,Rhode Island Rams,64,79,0.0
-401929595,2026-11-23T01:00Z,Menlo Oaks at Saint Mary's Gaels,Saint Mary's Gaels,Menlo Oaks,94,78,1.0
-401921206,2026-11-23T01:10Z,UT Martin Skyhawks at Utah Valley Wolverines,Utah Valley Wolverines,UT Martin Skyhawks,78,76,1.0
-401917542,2026-11-23T02:45Z,UC San Diego Tritons at Seattle U Redhawks,Seattle U Redhawks,UC San Diego Tritons,90,64,1.0
-401911233,2026-11-23T04:59Z,Loyola Chicago Ramblers at San José State Spartans,San José State Spartans,Loyola Chicago Ramblers,63,72,0.0
 401913530,2026-11-24T01:00Z,Winthrop Eagles at Illinois Fighting Illini,Illinois Fighting Illini,Winthrop Eagles,133,83,1.0
 401909743,2026-11-24T04:55Z,Colorado State Rams at Arizona Wildcats,Arizona Wildcats,Colorado State Rams,96,83,1.0
 401909788,2026-11-24T01:00Z,Denver Pioneers at Kansas Jayhawks,Kansas Jayhawks,Denver Pioneers,84,67,1.0

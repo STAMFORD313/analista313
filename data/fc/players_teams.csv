@@ -91165,16 +91165,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2412718,264004,B Dortmund,Sporting CP,,
 2412719,264004,Man City,Arsenal,,
 2412700,264004,Man City,Sporting CP,,
-2412840,263948,Boca Juniors,Paris,2,0
-2412841,263948,Man City,River Plate,2,1
-2412842,263948,River Plate,Boca Juniors,0,0
-2412843,263948,Paris,Real Madrid,3,1
-2412844,263948,Real Madrid,River Plate,3,1
-2412845,263948,Boca Juniors,Man City,1,1
-2412846,263948,Man City,Real Madrid,1,0
-2412847,263948,River Plate,Paris,1,0
-2412848,263948,Paris,Man City,0,3
-2412849,263948,Real Madrid,Boca Juniors,1,2
+2412840,263948,Boca Juniors,Paris,2.0,0.0
+2412841,263948,Man City,River Plate,2.0,1.0
+2412842,263948,River Plate,Boca Juniors,0.0,0.0
+2412843,263948,Paris,Real Madrid,3.0,1.0
+2412844,263948,Real Madrid,River Plate,3.0,1.0
+2412845,263948,Boca Juniors,Man City,1.0,1.0
+2412846,263948,Man City,Real Madrid,1.0,0.0
+2412847,263948,River Plate,Paris,1.0,0.0
+2412848,263948,Paris,Man City,0.0,3.0
+2412849,263948,Real Madrid,Boca Juniors,1.0,2.0
 2412850,263948,Paris,Boca Juniors,,
 2412851,263948,River Plate,Man City,,
 2412852,263948,Boca Juniors,River Plate,,
@@ -91185,14 +91185,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2412857,263948,Paris,River Plate,,
 2412858,263948,Man City,Paris,,
 2412859,263948,Boca Juniors,Real Madrid,,
-2411718,263958,Sassuolo,Roma,1,2
-2411719,263958,Juventus,Napoli,1,1
-2411720,263958,Napoli,Sassuolo,0,1
-2411721,263958,Roma,Bologna,2,2
-2411722,263958,Bologna,Napoli,1,0
-2411723,263958,Sassuolo,Juventus,3,1
-2411724,263958,Juventus,Bologna,2,0
-2411725,263958,Napoli,Roma,2,3
+2411718,263958,Sassuolo,Roma,1.0,2.0
+2411719,263958,Juventus,Napoli,1.0,1.0
+2411720,263958,Napoli,Sassuolo,0.0,1.0
+2411721,263958,Roma,Bologna,2.0,2.0
+2411722,263958,Bologna,Napoli,1.0,0.0
+2411723,263958,Sassuolo,Juventus,3.0,1.0
+2411724,263958,Juventus,Bologna,2.0,0.0
+2411725,263958,Napoli,Roma,2.0,3.0
 2411726,263958,Roma,Juventus,,
 2411727,263958,Bologna,Sassuolo,,
 2411728,263958,Roma,Sassuolo,,

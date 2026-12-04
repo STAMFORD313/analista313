@@ -71,6 +71,7 @@ id,date,event,home,away,hs,as,res
 401921647,2026-12-03T00:15Z,Vanderbilt Commodores at Notre Dame Fighting Irish,Notre Dame Fighting Irish,Vanderbilt Commodores,67,82,0.0
 401921878,2026-12-03T01:30Z,Ohio State Buckeyes at Nebraska Cornhuskers,Nebraska Cornhuskers,Ohio State Buckeyes,75,85,0.0
 401906763,2026-12-03T02:15Z,Alabama Crimson Tide at Miami Hurricanes,Miami Hurricanes,Alabama Crimson Tide,101,68,1.0
+401921879,2026-12-03T03:30Z,Washington Huskies at USC Trojans,USC Trojans,Washington Huskies,77,72,1.0
 401912233,2026-12-02T16:00Z,UMBC Retrievers at Army Black Knights,Army Black Knights,UMBC Retrievers,58,72,0.0
 401911396,2026-12-02T16:00Z,Bob Jones Bruins at Gardner-Webb Runnin' Bulldogs,Gardner-Webb Runnin' Bulldogs,Bob Jones Bruins,100,68,1.0
 401918989,2026-12-02T17:00Z,Jackson State Tigers at Memphis Tigers,Memphis Tigers,Jackson State Tigers,83,57,1.0
@@ -135,3 +136,26 @@ id,date,event,home,away,hs,as,res
 401921066,2026-12-03T03:00Z,UNLV Rebels at San Francisco Dons,San Francisco Dons,UNLV Rebels,58,75,0.0
 401917556,2026-12-03T03:00Z,Fresno State Bulldogs at Santa Clara Broncos,Santa Clara Broncos,Fresno State Bulldogs,101,76,1.0
 401911460,2026-12-03T03:00Z,Pacific Tigers at Nevada Wolf Pack,Nevada Wolf Pack,Pacific Tigers,79,64,1.0
+401916292,2026-12-03T23:00Z,Western Illinois Leathernecks at Indiana Hoosiers,Indiana Hoosiers,Western Illinois Leathernecks,88,57,1.0
+401920696,2026-12-03T23:00Z,Princeton Tigers at Vermont Catamounts,Vermont Catamounts,Princeton Tigers,73,78,0.0
+401925752,2026-12-04T00:00Z,Mitchell Mariners at Central Connecticut Blue Devils,Central Connecticut Blue Devils,Mitchell Mariners,91,47,1.0
+401922225,2026-12-04T00:00Z,South Dakota Coyotes at North Florida Ospreys,North Florida Ospreys,South Dakota Coyotes,67,78,0.0
+401922056,2026-12-04T00:00Z,Virginia Lynchburg Dragons at Radford Highlanders,Radford Highlanders,Virginia Lynchburg Dragons,147,59,1.0
+401921143,2026-12-04T00:00Z,James Madison Dukes at Elon Phoenix,Elon Phoenix,James Madison Dukes,78,70,1.0
+401920203,2026-12-04T00:00Z,Coppin State Eagles at VCU Rams,VCU Rams,Coppin State Eagles,93,55,1.0
+401911281,2026-12-04T00:00Z,Binghamton Bearcats at Le Moyne Dolphins,Le Moyne Dolphins,Binghamton Bearcats,59,60,0.0
+401911204,2026-12-04T00:00Z,St. Francis (IL) Fighting Saints at Fordham Rams,Fordham Rams,St. Francis (IL) Fighting Saints,92,43,1.0
+401926155,2026-12-04T00:30Z,Mission Patriots at Southeast Missouri State Redhawks,Southeast Missouri State Redhawks,Mission Patriots,97,70,1.0
+401919206,2026-12-04T00:30Z,Northern Illinois Huskies at Green Bay Phoenix,Green Bay Phoenix,Northern Illinois Huskies,71,74,0.0
+401928626,2026-12-04T01:00Z,Missouri State Bears at Arkansas State Red Wolves,Arkansas State Red Wolves,Missouri State Bears,89,69,1.0
+401928391,2026-12-04T01:00Z,Grambling Tigers at Howard Bison,Howard Bison,Grambling Tigers,81,71,1.0
+401925068,2026-12-04T01:00Z,UT Rio Grande Valley Vaqueros at Nicholls Colonels,Nicholls Colonels,UT Rio Grande Valley Vaqueros,72,77,0.0
+401920955,2026-12-04T01:00Z,Washington State Cougars at Southern Illinois Salukis,Southern Illinois Salukis,Washington State Cougars,84,69,1.0
+401920850,2026-12-04T01:00Z,North Central (MN) Rams at St. Thomas Tommies,St. Thomas Tommies,North Central (MN) Rams,106,44,1.0
+401919207,2026-12-04T01:00Z,Wright State Raiders at Milwaukee Panthers,Milwaukee Panthers,Wright State Raiders,67,86,0.0
+401913419,2026-12-04T01:00Z,Montana Grizzlies at Northern Arizona Lumberjacks,Northern Arizona Lumberjacks,Montana Grizzlies,62,80,0.0
+401913417,2026-12-04T01:00Z,Idaho Vandals at Northern Colorado Bears,Northern Colorado Bears,Idaho Vandals,76,74,1.0
+401911526,2026-12-04T01:00Z,UC Davis Aggies at North Dakota State Bison,North Dakota State Bison,UC Davis Aggies,95,98,0.0
+401913418,2026-12-04T01:30Z,Idaho State Bengals at Southern Utah Thunderbirds,Southern Utah Thunderbirds,Idaho State Bengals,70,86,0.0
+401913420,2026-12-04T02:00Z,Weber State Wildcats at Utah Tech Trailblazers,Utah Tech Trailblazers,Weber State Wildcats,82,77,1.0
+401917378,2026-12-04T02:30Z,UC Santa Barbara Gauchos at Cal State Bakersfield Roadrunners,Cal State Bakersfield Roadrunners,UC Santa Barbara Gauchos,72,67,1.0
