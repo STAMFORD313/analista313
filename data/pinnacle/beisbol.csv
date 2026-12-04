@@ -389,15 +389,15 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1641587738,2026-12-04 03:30:00+00:00,Mexican Pacific League,G2 Aguilas de Mexicali (7 Innings),G2 Jaguares de Nayarit (7 Innings),moneyline,,1.7634,1.9901,,,,2026-12-04 03:00:42.390006+00:00
 1641587738,2026-12-04 03:30:00+00:00,Mexican Pacific League,G2 Aguilas de Mexicali (7 Innings),G2 Jaguares de Nayarit (7 Innings),spread,-1.5,2.52,1.4717,,,,2026-12-04 03:00:42.390006+00:00
 1641587738,2026-12-04 03:30:00+00:00,Mexican Pacific League,G2 Aguilas de Mexicali (7 Innings),G2 Jaguares de Nayarit (7 Innings),total,7.5,,,,1.8929,1.8475,2026-12-04 03:00:42.390006+00:00
-1641277261,2026-12-05 03:30:00+00:00,Mexican Pacific League,Aguilas de Mexicali,Mayos de Navojoa,moneyline,,1.5348,2.37,,,,2026-12-04 18:05:58.406809+00:00
-1641277261,2026-12-05 03:30:00+00:00,Mexican Pacific League,Aguilas de Mexicali,Mayos de Navojoa,spread,-1.5,2.07,1.6993,,,,2026-12-04 18:05:58.406809+00:00
-1641277261,2026-12-05 03:30:00+00:00,Mexican Pacific League,Aguilas de Mexicali,Mayos de Navojoa,total,9.5,,,,1.9009,1.8403,2026-12-04 18:05:58.406809+00:00
-1641290975,2026-12-05 02:30:00+00:00,Mexican Pacific League,Jaguares de Nayarit,Venados de Mazatlan,moneyline,,1.7752,1.9804,,,,2026-12-04 18:05:58.406809+00:00
-1641290975,2026-12-05 02:30:00+00:00,Mexican Pacific League,Jaguares de Nayarit,Venados de Mazatlan,spread,-1.5,2.41,1.5155,,,,2026-12-04 18:05:58.406809+00:00
-1641290975,2026-12-05 02:30:00+00:00,Mexican Pacific League,Jaguares de Nayarit,Venados de Mazatlan,total,11.5,,,,1.9174,1.8197,2026-12-04 18:05:58.406809+00:00
-1641277250,2026-12-05 02:10:00+00:00,Mexican Pacific League,Yaquis de Obregon,Algodonerose Guasave,moneyline,,1.8475,1.8929,,,,2026-12-04 18:05:58.406809+00:00
-1641277250,2026-12-05 02:10:00+00:00,Mexican Pacific League,Yaquis de Obregon,Algodonerose Guasave,spread,-1.5,2.47,1.4902,,,,2026-12-04 18:05:58.406809+00:00
-1641277250,2026-12-05 02:10:00+00:00,Mexican Pacific League,Yaquis de Obregon,Algodonerose Guasave,total,9.5,,,,1.9259,1.813,2026-12-04 18:05:58.406809+00:00
-1641277244,2026-12-05 01:30:00+00:00,Mexican Pacific League,Charros de Jalisco,Tomateros de Culiacan,moneyline,,1.7752,1.9804,,,,2026-12-04 18:05:58.406809+00:00
-1641277244,2026-12-05 01:30:00+00:00,Mexican Pacific League,Charros de Jalisco,Tomateros de Culiacan,spread,-1.5,2.35,1.5435,,,,2026-12-04 18:05:58.406809+00:00
-1641277244,2026-12-05 01:30:00+00:00,Mexican Pacific League,Charros de Jalisco,Tomateros de Culiacan,total,13.0,,,,1.9524,1.7937,2026-12-04 18:05:58.406809+00:00
+1641277261,2026-12-05 03:30:00+00:00,Mexican Pacific League,Aguilas de Mexicali,Mayos de Navojoa,moneyline,,1.5348,2.37,,,,2026-12-04 18:36:56.539649+00:00
+1641277261,2026-12-05 03:30:00+00:00,Mexican Pacific League,Aguilas de Mexicali,Mayos de Navojoa,spread,-1.5,2.07,1.6993,,,,2026-12-04 18:36:56.539649+00:00
+1641277261,2026-12-05 03:30:00+00:00,Mexican Pacific League,Aguilas de Mexicali,Mayos de Navojoa,total,9.5,,,,1.9009,1.8403,2026-12-04 18:36:56.539649+00:00
+1641277244,2026-12-05 01:30:00+00:00,Mexican Pacific League,Charros de Jalisco,Tomateros de Culiacan,moneyline,,1.7752,1.9804,,,,2026-12-04 18:36:56.539649+00:00
+1641277244,2026-12-05 01:30:00+00:00,Mexican Pacific League,Charros de Jalisco,Tomateros de Culiacan,spread,-1.5,2.35,1.5435,,,,2026-12-04 18:36:56.539649+00:00
+1641277244,2026-12-05 01:30:00+00:00,Mexican Pacific League,Charros de Jalisco,Tomateros de Culiacan,total,13.0,,,,1.9524,1.7937,2026-12-04 18:36:56.539649+00:00
+1641277250,2026-12-05 02:10:00+00:00,Mexican Pacific League,Yaquis de Obregon,Algodonerose Guasave,moneyline,,1.8475,1.8929,,,,2026-12-04 18:36:56.539649+00:00
+1641277250,2026-12-05 02:10:00+00:00,Mexican Pacific League,Yaquis de Obregon,Algodonerose Guasave,spread,-1.5,2.47,1.4902,,,,2026-12-04 18:36:56.539649+00:00
+1641277250,2026-12-05 02:10:00+00:00,Mexican Pacific League,Yaquis de Obregon,Algodonerose Guasave,total,9.5,,,,1.9259,1.813,2026-12-04 18:36:56.539649+00:00
+1641290975,2026-12-05 02:30:00+00:00,Mexican Pacific League,Jaguares de Nayarit,Venados de Mazatlan,moneyline,,1.7752,1.9804,,,,2026-12-04 18:36:56.539649+00:00
+1641290975,2026-12-05 02:30:00+00:00,Mexican Pacific League,Jaguares de Nayarit,Venados de Mazatlan,spread,-1.5,2.41,1.5155,,,,2026-12-04 18:36:56.539649+00:00
+1641290975,2026-12-05 02:30:00+00:00,Mexican Pacific League,Jaguares de Nayarit,Venados de Mazatlan,total,11.5,,,,1.9174,1.8197,2026-12-04 18:36:56.539649+00:00
