@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-04 10:37",
- "n": 8566,
+ "fecha": "2026-12-04 11:08",
+ "n": 8569,
  "rentables": [
   {
    "segmento": "mercado=total · ventaja=0-5%",
@@ -411,11 +411,11 @@
   },
   {
    "segmento": "cuota=>2.5",
-   "n": 2405,
-   "roi": -0.1,
+   "n": 2408,
+   "roi": -0.0996,
    "se": 0.0357,
    "roi_antigua": -0.1193,
-   "roi_nueva": -0.0726,
+   "roi_nueva": -0.0718,
    "clv": 0.0248,
    "clv_se": 0.0084,
    "clv_n": 299
@@ -543,11 +543,11 @@
   },
   {
    "segmento": "mercado=1X2 · cuota=>2.5",
-   "n": 2070,
-   "roi": -0.0847,
-   "se": 0.0398,
+   "n": 2073,
+   "roi": -0.0843,
+   "se": 0.0397,
    "roi_antigua": -0.1023,
-   "roi_nueva": -0.059,
+   "roi_nueva": -0.0581,
    "clv": 0.0427,
    "clv_se": 0.0077,
    "clv_n": 191
