@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 04/12/2026 19:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Altach vs Salzburg — 04/12 · 19:30
-
-👀 candidata · 🇦🇹 Bundesliga · **Gana Salzburg** @ **1.71** (Bet365) · prob 56% vs casas 56% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.94 - 1.46)  
-1 23% · X 27% · 2 51%  
-1X 49% · X2 77% · 12 73%  
-+1.5 70% · +2.5 43% · +3.5 22% · Ambos marcan 47%  
-Marcadores: 1-1 13% · 0-1 13% · 0-0 10% · 0-2 10%  
-🔎 **Claves**  
-• Forma: Altach ✅➖❌✅✅ | Salzburg ✅✅✅❌➖  
-• H2H: 33 desde 2014: 4V-7E-22D · 3.0 goles/partido · +2.5 en 52%  
-• Bajas: Altach: sin bajas; Salzburg: sin bajas  
-• Favorito de las casas: Salzburg @ 1.71  
+Actualizado 04/12/2026 19:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Annecy vs Laval — 04/12 · 20:00
 
@@ -10949,6 +10931,156 @@ Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%
 
 - ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 0.92)  
+1 39% · X 31% · 2 30%  
+1X 70% · X2 61% · 12 69%  
++1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 43%  
+Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Juve Stabia ➖✅❌❌❌ | Benevento ❌➖❌✅❌  
+• H2H: 2 desde 2019: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Juve Stabia: 0 fuera, 2 duda; Benevento: sin bajas  
+• Favorito de las casas: Benevento @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.7: total +9.5 48% · Juve Stabia +5.5 36% · Benevento +4.5 49%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Juve Stabia +2.5 25% · Benevento +2.5 46%  
+Faltas 11.7 - 15.1: total +27.5 44% · Juve Stabia +13.5 29% · Benevento +13.5 64%  
+Tiros a puerta 4.2 - 3.9: total +8.5 41% · Juve Stabia +5.5 25% · Benevento +4.5 35%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia + Menos de 5.5 córners de Juve Stabia + Menos de 2.5 goles → prob. 19%, cuota justa 5.36  
+
+## Juve Stabia vs Benevento — 05/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Más de 8.5 córners** @ **1.58** (Unibet) · prob 59% vs casas 57% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 0.92)  
+1 39% · X 31% · 2 30%  
+1X 70% · X2 61% · 12 69%  
++1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 43%  
+Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Juve Stabia ➖✅❌❌❌ | Benevento ❌➖❌✅❌  
+• H2H: 2 desde 2019: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Juve Stabia: 0 fuera, 2 duda; Benevento: sin bajas  
+• Favorito de las casas: Benevento @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.7: total +9.5 48% · Juve Stabia +5.5 36% · Benevento +4.5 49%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Juve Stabia +2.5 25% · Benevento +2.5 46%  
+Faltas 11.7 - 15.1: total +27.5 44% · Juve Stabia +13.5 29% · Benevento +13.5 64%  
+Tiros a puerta 4.2 - 3.9: total +8.5 41% · Juve Stabia +5.5 25% · Benevento +4.5 35%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia + Menos de 5.5 córners de Juve Stabia + Menos de 2.5 goles → prob. 19%, cuota justa 5.36  
+
+## Juve Stabia vs Benevento — 05/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 10.5 córners** @ **1.41** (Unibet) · prob 63% vs casas 64% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 0.92)  
+1 39% · X 31% · 2 30%  
+1X 70% · X2 61% · 12 69%  
++1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 43%  
+Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Juve Stabia ➖✅❌❌❌ | Benevento ❌➖❌✅❌  
+• H2H: 2 desde 2019: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Juve Stabia: 0 fuera, 2 duda; Benevento: sin bajas  
+• Favorito de las casas: Benevento @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.7: total +9.5 48% · Juve Stabia +5.5 36% · Benevento +4.5 49%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Juve Stabia +2.5 25% · Benevento +2.5 46%  
+Faltas 11.7 - 15.1: total +27.5 44% · Juve Stabia +13.5 29% · Benevento +13.5 64%  
+Tiros a puerta 4.2 - 3.9: total +8.5 41% · Juve Stabia +5.5 25% · Benevento +4.5 35%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia + Menos de 5.5 córners de Juve Stabia + Menos de 2.5 goles → prob. 19%, cuota justa 5.36  
+
+## Juve Stabia vs Benevento — 05/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Benevento** @ **1.72** (Unibet) · prob 50% vs casas 52% · ventaja -13%
+
+- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 0.92)  
+1 39% · X 31% · 2 30%  
+1X 70% · X2 61% · 12 69%  
++1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 43%  
+Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Juve Stabia ➖✅❌❌❌ | Benevento ❌➖❌✅❌  
+• H2H: 2 desde 2019: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Juve Stabia: 0 fuera, 2 duda; Benevento: sin bajas  
+• Favorito de las casas: Benevento @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.7: total +9.5 48% · Juve Stabia +5.5 36% · Benevento +4.5 49%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Juve Stabia +2.5 25% · Benevento +2.5 46%  
+Faltas 11.7 - 15.1: total +27.5 44% · Juve Stabia +13.5 29% · Benevento +13.5 64%  
+Tiros a puerta 4.2 - 3.9: total +8.5 41% · Juve Stabia +5.5 25% · Benevento +4.5 35%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia + Menos de 5.5 córners de Juve Stabia + Menos de 2.5 goles → prob. 19%, cuota justa 5.36  
+
+## Juve Stabia vs Benevento — 05/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 5.5 córners de Benevento** @ **1.49** (Unibet) · prob 63% vs casas 60% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 0.92)  
+1 39% · X 31% · 2 30%  
+1X 70% · X2 61% · 12 69%  
++1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 43%  
+Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Juve Stabia ➖✅❌❌❌ | Benevento ❌➖❌✅❌  
+• H2H: 2 desde 2019: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Juve Stabia: 0 fuera, 2 duda; Benevento: sin bajas  
+• Favorito de las casas: Benevento @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.7: total +9.5 48% · Juve Stabia +5.5 36% · Benevento +4.5 49%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Juve Stabia +2.5 25% · Benevento +2.5 46%  
+Faltas 11.7 - 15.1: total +27.5 44% · Juve Stabia +13.5 29% · Benevento +13.5 64%  
+Tiros a puerta 4.2 - 3.9: total +8.5 41% · Juve Stabia +5.5 25% · Benevento +4.5 35%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia + Menos de 5.5 córners de Juve Stabia + Menos de 2.5 goles → prob. 19%, cuota justa 5.36  
+
+## Juve Stabia vs Benevento — 05/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Juve Stabia** @ **2.06** (Unibet) · prob 47% vs casas 43% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 0.92)  
+1 39% · X 31% · 2 30%  
+1X 70% · X2 61% · 12 69%  
++1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 43%  
+Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Juve Stabia ➖✅❌❌❌ | Benevento ❌➖❌✅❌  
+• H2H: 2 desde 2019: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Juve Stabia: 0 fuera, 2 duda; Benevento: sin bajas  
+• Favorito de las casas: Benevento @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.7: total +9.5 48% · Juve Stabia +5.5 36% · Benevento +4.5 49%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Juve Stabia +2.5 25% · Benevento +2.5 46%  
+Faltas 11.7 - 15.1: total +27.5 44% · Juve Stabia +13.5 29% · Benevento +13.5 64%  
+Tiros a puerta 4.2 - 3.9: total +8.5 41% · Juve Stabia +5.5 25% · Benevento +4.5 35%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia + Menos de 5.5 córners de Juve Stabia + Menos de 2.5 goles → prob. 19%, cuota justa 5.36  
+
+## Juve Stabia vs Benevento — 05/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Juve Stabia** @ **1.58** (Unibet) · prob 53% vs casas 57% · ventaja -16%
+
+- ❌ Valor: ventaja -16% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.24 - 0.92)  
 1 39% · X 31% · 2 30%  
