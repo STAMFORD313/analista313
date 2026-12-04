@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 04/12/2026 17:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 04/12/2026 17:40 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Liberty Flames vs Jacksonville State Gamecocks — 05/12 · 00:00
 

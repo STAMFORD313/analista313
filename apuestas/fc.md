@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 04/12/2026 17:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 04/12/2026 17:40 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Lufy vs Buu — 04/12 · 17:12
+## malverz vs Han — 04/12 · 17:44
 
-👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Buu** @ **1.78** (Unibet) · prob 65% vs casas 49% · ventaja +16%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana malverz** @ **2.28** (Unibet) · prob 47% vs casas 38% · ventaja +8%
 
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 91.709 partidos)  
-Goles esperados: Lufy 4.34 · Buu 5.82  
-Ganador: Lufy 22% · empate 12% · Buu 65%  
-Total: más de 10.5 goles 44% · menos 56%  
-Hándicap Buu: −1.5 49% · −2.5 37%  
-🔎 **Claves**  
-• Forma: Lufy ❌✅❌❌❌ | Buu ✅✅✅✅❌  
-• Partidos: Lufy 1083 | Buu 999  
-• Liga: International A 2x6  
-• Unibet: 1 2.30 · X 7.00 · 2 1.78 (sin margen 38%/13%/49%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.78 (+16%) · Paf España 1.78 (+16%)  
-
-## kanufriev vs ramzes — 04/12 · 17:14
-
-👀 candidata · 🎮⚽ FC 27 · A-League · **Empate** @ **5.75** (Unibet) · prob 19% vs casas 15% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 91.709 partidos)  
-Goles esperados: kanufriev 3.19 · ramzes 2.71  
-Ganador: kanufriev 38% · empate 19% · ramzes 42%  
-Total: más de 5.5 goles 54% · menos 46%  
-Hándicap kanufriev: −1.5 33% · −2.5 20%  
-🔎 **Claves**  
-• Forma: kanufriev ❌✅✅❌✅ | ramzes ✅❌❌❌❌  
-• Partidos: kanufriev 344 | ramzes 1401  
-• Liga: A-League  
-• Unibet: 1 1.85 · X 5.75 · 2 2.35 (sin margen 47%/15%/37%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.75 (+12%) · Paf España 5.75 (+12%)  
-
-## Gazi vs kanufriev — 04/12 · 17:26
-
-👀 candidata · 🎮⚽ FC 27 · A-League · **Gana Gazi** @ **2.70** (Unibet) · prob 42% vs casas 32% · ventaja +14%
-
-- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 91.709 partidos)  
-Goles esperados: Gazi 2.32 · kanufriev 2.65  
-Ganador: Gazi 42% · empate 21% · kanufriev 36%  
-Total: más de 4.5 goles 55% · menos 45%  
-Hándicap kanufriev: −1.5 29% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 91.741 partidos)  
+Goles esperados: malverz 3.61 · Han 3.36  
+Ganador: malverz 47% · empate 18% · Han 35%  
+Total: más de 6.5 goles 55% · menos 45%  
+Hándicap malverz: −1.5 31% · −2.5 19%  
 🔎 **Claves**  
-• Forma: Gazi ❌✅✅✅✅ | kanufriev ❌✅✅❌✅  
-• Partidos: Gazi 821 | kanufriev 344  
-• Liga: A-League  
-• Unibet: 1 2.70 · X 4.80 · 2 1.77 (sin margen 32%/18%/49%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.70 (+14%) · Paf España 2.70 (+14%)  
+• Forma: malverz ✅✅❌✅✅ | Han ➖✅❌❌❌  
+• Partidos: malverz 330 | Han 284  
+• Liga: World Cup B  
+• Unibet: 1 2.28 · X 4.50 · 2 2.06 (sin margen 38%/19%/42%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.28 (+8%) · Paf España 2.28 (+8%)  
+
+## pikalicaaa vs Dicca — 04/12 · 17:47
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana Dicca** @ **1.93** (Unibet) · prob 57% vs casas 45% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 91.741 partidos)  
+Goles esperados: pikalicaaa 2.70 · Dicca 3.36  
+Ganador: pikalicaaa 25% · empate 18% · Dicca 57%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap Dicca: −1.5 36% · −2.5 22%  
+🔎 **Claves**  
+• Forma: pikalicaaa ✅❌✅➖❌ | Dicca ❌✅❌✅❌  
+• Partidos: pikalicaaa 983 | Dicca 1113  
+• Liga: Champions League A  
+• Unibet: 1 2.55 · X 4.25 · 2 1.93 (sin margen 34%/21%/45%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.93 (+11%) · Paf España 1.93 (+11%)  
+
+## pikalicaaa vs Linox — 04/12 · 18:11
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana Linox** @ **1.95** (Unibet) · prob 56% vs casas 44% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 91.741 partidos)  
+Goles esperados: pikalicaaa 1.97 · Linox 2.64  
+Ganador: pikalicaaa 23% · empate 21% · Linox 56%  
+Total: más de 4.5 goles 49% · menos 51%  
+Hándicap Linox: −1.5 34% · −2.5 19%  
+🔎 **Claves**  
+• Forma: pikalicaaa ✅❌✅➖❌ | Linox ✅❌✅✅✅  
+• Partidos: pikalicaaa 983 | Linox 1085  
+• Liga: Champions League A  
+• Unibet: 1 2.70 · X 3.70 · 2 1.95 (sin margen 32%/23%/44%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.95 (+10%) · Paf España 1.95 (+10%)  
 

@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 04/12/2026 17:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 04/12/2026 17:40 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Wieczysta Krakow vs Korona Kielce — 04/12 · 18:00
 
@@ -9646,6 +9646,7 @@ Faltas 11.3 - 15.4: total +24.5 64% · Lille +12.5 35% · Auxerre +12.5 75%
 Tiros a puerta 6.2 - 2.9: total +9.5 42% · Lille +5.5 56% · Auxerre +4.5 18%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre → prob. 51%, cuota justa 1.94 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre + Más de 12.5 faltas de Auxerre + Más de 2.5 goles → prob. 20%, cuota justa 4.98  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Lille + Más de 2.5 goles): cuota Unibet aprox. 2.38 (producto de piernas) · prob. 45% · ventaja +7% → 1 u en la banca de simulación  
 
 ## Padova vs Vicenza — 05/12 · 17:15
 
@@ -9653,6 +9654,312 @@ Tiros a puerta 6.2 - 2.9: total +9.5 42% · Lille +5.5 56% · Auxerre +4.5 18%
 
 - ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 1.30)  
+1 43% · X 28% · 2 29%  
+1X 71% · X2 57% · 12 72%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Padova ➖➖➖❌❌ | Vicenza ❌❌➖❌➖  
+• H2H: 8 desde 2009: 4V-1E-3D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Padova: 0 fuera, 2 duda; Vicenza: sin bajas  
+• Favorito de las casas: Padova @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.4: total +9.5 44% · Padova +5.5 35% · Vicenza +4.5 44%  
+Tarjetas 2.3 - 2.5: total +4.5 51% · Padova +2.5 40% · Vicenza +2.5 46%  
+Faltas 13.5 - 15.8: total +27.5 60% · Padova +13.5 48% · Vicenza +13.5 69%  
+Tiros a puerta 4.4 - 3.6: total +8.5 41% · Padova +5.5 29% · Vicenza +4.5 30%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova + Menos de 2.5 tarjetas de Padova → prob. 20%, cuota justa 5.05  
+
+## Lille vs Auxerre — 05/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 7.5 córners** @ **1.25** (Unibet) · prob 73% vs casas 73% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.04 - 0.92)  
+1 64% · X 22% · 2 14%  
+1X 86% · X2 36% · 12 78%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 53%  
+Marcadores: 2-0 11% · 1-1 10% · 1-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Lille ➖✅✅❌❌ | Auxerre ➖❌❌➖❌  
+• H2H: 20 desde 2005: 7V-6E-7D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Lille: 1 fuera, 3 duda (Hamza Igamane); Auxerre: 3 fuera, 4 duda (Axel Tuanzebe, Assane Diousse, Bryan Okoh)  
+• Favorito de las casas: Lille @ 1.48  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.2: total +10.5 38% · Lille +5.5 57% · Auxerre +4.5 24%  
+Tarjetas 1.5 - 2.1: total +4.5 30% · Lille +2.5 20% · Auxerre +2.5 34%  
+Faltas 11.3 - 15.4: total +24.5 64% · Lille +12.5 35% · Auxerre +12.5 75%  
+Tiros a puerta 6.2 - 2.9: total +9.5 42% · Lille +5.5 56% · Auxerre +4.5 18%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre → prob. 51%, cuota justa 1.94 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre + Más de 12.5 faltas de Auxerre + Más de 2.5 goles → prob. 20%, cuota justa 4.98  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Lille + Más de 2.5 goles): cuota Unibet aprox. 2.38 (producto de piernas) · prob. 45% · ventaja +7% → 1 u en la banca de simulación  
+
+## Lille vs Auxerre — 05/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 11.5 córners** @ **1.38** (Unibet) · prob 69% vs casas 67% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.04 - 0.92)  
+1 64% · X 22% · 2 14%  
+1X 86% · X2 36% · 12 78%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 53%  
+Marcadores: 2-0 11% · 1-1 10% · 1-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Lille ➖✅✅❌❌ | Auxerre ➖❌❌➖❌  
+• H2H: 20 desde 2005: 7V-6E-7D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Lille: 1 fuera, 3 duda (Hamza Igamane); Auxerre: 3 fuera, 4 duda (Axel Tuanzebe, Assane Diousse, Bryan Okoh)  
+• Favorito de las casas: Lille @ 1.48  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.2: total +10.5 38% · Lille +5.5 57% · Auxerre +4.5 24%  
+Tarjetas 1.5 - 2.1: total +4.5 30% · Lille +2.5 20% · Auxerre +2.5 34%  
+Faltas 11.3 - 15.4: total +24.5 64% · Lille +12.5 35% · Auxerre +12.5 75%  
+Tiros a puerta 6.2 - 2.9: total +9.5 42% · Lille +5.5 56% · Auxerre +4.5 18%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre → prob. 51%, cuota justa 1.94 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre + Más de 12.5 faltas de Auxerre + Más de 2.5 goles → prob. 20%, cuota justa 4.98  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Lille + Más de 2.5 goles): cuota Unibet aprox. 2.38 (producto de piernas) · prob. 45% · ventaja +7% → 1 u en la banca de simulación  
+
+## Lille vs Auxerre — 05/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 1.5 córners de Auxerre** @ **1.17** (Unibet) · prob 79% vs casas 78% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.04 - 0.92)  
+1 64% · X 22% · 2 14%  
+1X 86% · X2 36% · 12 78%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 53%  
+Marcadores: 2-0 11% · 1-1 10% · 1-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Lille ➖✅✅❌❌ | Auxerre ➖❌❌➖❌  
+• H2H: 20 desde 2005: 7V-6E-7D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Lille: 1 fuera, 3 duda (Hamza Igamane); Auxerre: 3 fuera, 4 duda (Axel Tuanzebe, Assane Diousse, Bryan Okoh)  
+• Favorito de las casas: Lille @ 1.48  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.2: total +10.5 38% · Lille +5.5 57% · Auxerre +4.5 24%  
+Tarjetas 1.5 - 2.1: total +4.5 30% · Lille +2.5 20% · Auxerre +2.5 34%  
+Faltas 11.3 - 15.4: total +24.5 64% · Lille +12.5 35% · Auxerre +12.5 75%  
+Tiros a puerta 6.2 - 2.9: total +9.5 42% · Lille +5.5 56% · Auxerre +4.5 18%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre → prob. 51%, cuota justa 1.94 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre + Más de 12.5 faltas de Auxerre + Más de 2.5 goles → prob. 20%, cuota justa 4.98  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Lille + Más de 2.5 goles): cuota Unibet aprox. 2.38 (producto de piernas) · prob. 45% · ventaja +7% → 1 u en la banca de simulación  
+
+## Lille vs Auxerre — 05/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 4.5 córners de Auxerre** @ **1.30** (Unibet) · prob 73% vs casas 71% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.04 - 0.92)  
+1 64% · X 22% · 2 14%  
+1X 86% · X2 36% · 12 78%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 53%  
+Marcadores: 2-0 11% · 1-1 10% · 1-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Lille ➖✅✅❌❌ | Auxerre ➖❌❌➖❌  
+• H2H: 20 desde 2005: 7V-6E-7D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Lille: 1 fuera, 3 duda (Hamza Igamane); Auxerre: 3 fuera, 4 duda (Axel Tuanzebe, Assane Diousse, Bryan Okoh)  
+• Favorito de las casas: Lille @ 1.48  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.2: total +10.5 38% · Lille +5.5 57% · Auxerre +4.5 24%  
+Tarjetas 1.5 - 2.1: total +4.5 30% · Lille +2.5 20% · Auxerre +2.5 34%  
+Faltas 11.3 - 15.4: total +24.5 64% · Lille +12.5 35% · Auxerre +12.5 75%  
+Tiros a puerta 6.2 - 2.9: total +9.5 42% · Lille +5.5 56% · Auxerre +4.5 18%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre → prob. 51%, cuota justa 1.94 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre + Más de 12.5 faltas de Auxerre + Más de 2.5 goles → prob. 20%, cuota justa 4.98  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Lille + Más de 2.5 goles): cuota Unibet aprox. 2.38 (producto de piernas) · prob. 45% · ventaja +7% → 1 u en la banca de simulación  
+
+## Lille vs Auxerre — 05/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 3.5 córners de Lille** @ **1.14** (Unibet) · prob 81% vs casas 80% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.04 - 0.92)  
+1 64% · X 22% · 2 14%  
+1X 86% · X2 36% · 12 78%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 53%  
+Marcadores: 2-0 11% · 1-1 10% · 1-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Lille ➖✅✅❌❌ | Auxerre ➖❌❌➖❌  
+• H2H: 20 desde 2005: 7V-6E-7D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Lille: 1 fuera, 3 duda (Hamza Igamane); Auxerre: 3 fuera, 4 duda (Axel Tuanzebe, Assane Diousse, Bryan Okoh)  
+• Favorito de las casas: Lille @ 1.48  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.2: total +10.5 38% · Lille +5.5 57% · Auxerre +4.5 24%  
+Tarjetas 1.5 - 2.1: total +4.5 30% · Lille +2.5 20% · Auxerre +2.5 34%  
+Faltas 11.3 - 15.4: total +24.5 64% · Lille +12.5 35% · Auxerre +12.5 75%  
+Tiros a puerta 6.2 - 2.9: total +9.5 42% · Lille +5.5 56% · Auxerre +4.5 18%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre → prob. 51%, cuota justa 1.94 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre + Más de 12.5 faltas de Auxerre + Más de 2.5 goles → prob. 20%, cuota justa 4.98  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Lille + Más de 2.5 goles): cuota Unibet aprox. 2.38 (producto de piernas) · prob. 45% · ventaja +7% → 1 u en la banca de simulación  
+
+## Lille vs Auxerre — 05/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 7.5 córners de Lille** @ **1.44** (Unibet) · prob 65% vs casas 64% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.04 - 0.92)  
+1 64% · X 22% · 2 14%  
+1X 86% · X2 36% · 12 78%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 53%  
+Marcadores: 2-0 11% · 1-1 10% · 1-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Lille ➖✅✅❌❌ | Auxerre ➖❌❌➖❌  
+• H2H: 20 desde 2005: 7V-6E-7D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Lille: 1 fuera, 3 duda (Hamza Igamane); Auxerre: 3 fuera, 4 duda (Axel Tuanzebe, Assane Diousse, Bryan Okoh)  
+• Favorito de las casas: Lille @ 1.48  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.2: total +10.5 38% · Lille +5.5 57% · Auxerre +4.5 24%  
+Tarjetas 1.5 - 2.1: total +4.5 30% · Lille +2.5 20% · Auxerre +2.5 34%  
+Faltas 11.3 - 15.4: total +24.5 64% · Lille +12.5 35% · Auxerre +12.5 75%  
+Tiros a puerta 6.2 - 2.9: total +9.5 42% · Lille +5.5 56% · Auxerre +4.5 18%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre → prob. 51%, cuota justa 1.94 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre + Más de 12.5 faltas de Auxerre + Más de 2.5 goles → prob. 20%, cuota justa 4.98  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Lille + Más de 2.5 goles): cuota Unibet aprox. 2.38 (producto de piernas) · prob. 45% · ventaja +7% → 1 u en la banca de simulación  
+
+## Padova vs Vicenza — 05/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Vicenza** @ **1.64** (Unibet) · prob 49% vs casas 55% · ventaja -19%
+
+- ❌ Valor: ventaja -19% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 1.30)  
+1 43% · X 28% · 2 29%  
+1X 71% · X2 57% · 12 72%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Padova ➖➖➖❌❌ | Vicenza ❌❌➖❌➖  
+• H2H: 8 desde 2009: 4V-1E-3D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Padova: 0 fuera, 2 duda; Vicenza: sin bajas  
+• Favorito de las casas: Padova @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.4: total +9.5 44% · Padova +5.5 35% · Vicenza +4.5 44%  
+Tarjetas 2.3 - 2.5: total +4.5 51% · Padova +2.5 40% · Vicenza +2.5 46%  
+Faltas 13.5 - 15.8: total +27.5 60% · Padova +13.5 48% · Vicenza +13.5 69%  
+Tiros a puerta 4.4 - 3.6: total +8.5 41% · Padova +5.5 29% · Vicenza +4.5 30%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova + Menos de 2.5 tarjetas de Padova → prob. 20%, cuota justa 5.05  
+
+## Padova vs Vicenza — 05/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Vicenza** @ **1.98** (Unibet) · prob 51% vs casas 45% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 1.30)  
+1 43% · X 28% · 2 29%  
+1X 71% · X2 57% · 12 72%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Padova ➖➖➖❌❌ | Vicenza ❌❌➖❌➖  
+• H2H: 8 desde 2009: 4V-1E-3D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Padova: 0 fuera, 2 duda; Vicenza: sin bajas  
+• Favorito de las casas: Padova @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.4: total +9.5 44% · Padova +5.5 35% · Vicenza +4.5 44%  
+Tarjetas 2.3 - 2.5: total +4.5 51% · Padova +2.5 40% · Vicenza +2.5 46%  
+Faltas 13.5 - 15.8: total +27.5 60% · Padova +13.5 48% · Vicenza +13.5 69%  
+Tiros a puerta 4.4 - 3.6: total +8.5 41% · Padova +5.5 29% · Vicenza +4.5 30%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova + Menos de 2.5 tarjetas de Padova → prob. 20%, cuota justa 5.05  
+
+## Padova vs Vicenza — 05/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Más de 8.5 córners** @ **1.46** (Unibet) · prob 59% vs casas 61% · ventaja -14%
+
+- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 1.30)  
+1 43% · X 28% · 2 29%  
+1X 71% · X2 57% · 12 72%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Padova ➖➖➖❌❌ | Vicenza ❌❌➖❌➖  
+• H2H: 8 desde 2009: 4V-1E-3D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Padova: 0 fuera, 2 duda; Vicenza: sin bajas  
+• Favorito de las casas: Padova @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.4: total +9.5 44% · Padova +5.5 35% · Vicenza +4.5 44%  
+Tarjetas 2.3 - 2.5: total +4.5 51% · Padova +2.5 40% · Vicenza +2.5 46%  
+Faltas 13.5 - 15.8: total +27.5 60% · Padova +13.5 48% · Vicenza +13.5 69%  
+Tiros a puerta 4.4 - 3.6: total +8.5 41% · Padova +5.5 29% · Vicenza +4.5 30%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova + Menos de 2.5 tarjetas de Padova → prob. 20%, cuota justa 5.05  
+
+## Padova vs Vicenza — 05/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 9.5 córners** @ **1.83** (Unibet) · prob 53% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 1.30)  
+1 43% · X 28% · 2 29%  
+1X 71% · X2 57% · 12 72%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Padova ➖➖➖❌❌ | Vicenza ❌❌➖❌➖  
+• H2H: 8 desde 2009: 4V-1E-3D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Padova: 0 fuera, 2 duda; Vicenza: sin bajas  
+• Favorito de las casas: Padova @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.4: total +9.5 44% · Padova +5.5 35% · Vicenza +4.5 44%  
+Tarjetas 2.3 - 2.5: total +4.5 51% · Padova +2.5 40% · Vicenza +2.5 46%  
+Faltas 13.5 - 15.8: total +27.5 60% · Padova +13.5 48% · Vicenza +13.5 69%  
+Tiros a puerta 4.4 - 3.6: total +8.5 41% · Padova +5.5 29% · Vicenza +4.5 30%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova + Menos de 2.5 tarjetas de Padova → prob. 20%, cuota justa 5.05  
+
+## Padova vs Vicenza — 05/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Padova** @ **1.92** (Unibet) · prob 48% vs casas 47% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 1.30)  
+1 43% · X 28% · 2 29%  
+1X 71% · X2 57% · 12 72%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Padova ➖➖➖❌❌ | Vicenza ❌❌➖❌➖  
+• H2H: 8 desde 2009: 4V-1E-3D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Padova: 0 fuera, 2 duda; Vicenza: sin bajas  
+• Favorito de las casas: Padova @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.4: total +9.5 44% · Padova +5.5 35% · Vicenza +4.5 44%  
+Tarjetas 2.3 - 2.5: total +4.5 51% · Padova +2.5 40% · Vicenza +2.5 46%  
+Faltas 13.5 - 15.8: total +27.5 60% · Padova +13.5 48% · Vicenza +13.5 69%  
+Tiros a puerta 4.4 - 3.6: total +8.5 41% · Padova +5.5 29% · Vicenza +4.5 30%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova + Menos de 2.5 tarjetas de Padova → prob. 20%, cuota justa 5.05  
+
+## Padova vs Vicenza — 05/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 5.5 córners de Padova** @ **1.37** (Unibet) · prob 65% vs casas 66% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.39 - 1.30)  
 1 43% · X 28% · 2 29%  
