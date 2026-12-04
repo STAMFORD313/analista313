@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 04/12/2026 21:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## spirtes vs Gazi — 04/12 · 21:44
-
-👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana Gazi** @ **2.43** (Unibet) · prob 50% vs casas 36% · ventaja +22%
-
-- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 91.950 partidos)  
-Goles esperados: spirtes 2.51 · Gazi 2.78  
-Ganador: spirtes 30% · empate 20% · Gazi 50%  
-Total: más de 5.5 goles 44% · menos 56%  
-Hándicap Gazi: −1.5 29% · −2.5 16%  
-🔎 **Claves**  
-• Forma: spirtes ✅✅❌❌❌ | Gazi ❌✅➖✅✅  
-• Partidos: spirtes 1637 | Gazi 837  
-• Liga: Copa America  
-• Unibet: 1 1.92 · X 4.70 · 2 2.43 (sin margen 45%/19%/36%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.43 (+22%) · Paf España 2.43 (+22%)  
+Actualizado 04/12/2026 22:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## trisedmice vs Buu — 04/12 · 22:14
 
@@ -58,4 +39,61 @@ Hándicap tizzy: −1.5 79% · −2.5 66%
 • Liga: World Cup A  
 • Unibet: 1 5.50 · X 5.10 · 2 1.29 (sin margen 16%/17%/67%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 1.29 (+18%) · Paf España 1.29 (+18%)  
+
+## Kholys vs curuza — 04/12 · 22:22
+
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana curuza** @ **3.20** (Unibet) · prob 38% vs casas 28% · ventaja +20%
+
+- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 91.980 partidos)  
+Goles esperados: Kholys 3.16 · curuza 3.22  
+Ganador: Kholys 44% · empate 19% · curuza 38%  
+Total: más de 6.5 goles 45% · menos 55%  
+Hándicap curuza: −1.5 28% · −2.5 16%  
+🔎 **Claves**  
+• Forma: Kholys ✅❌➖➖✅ | curuza ❌✅➖➖❌  
+• Partidos: Kholys 693 | curuza 1118  
+• Liga: Portugal Primera  
+• Unibet: 1 1.58 · X 5.30 · 2 3.20 (sin margen 56%/17%/28%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.20 (+20%) · Paf España 3.20 (+20%)  
+
+## curuza vs hrk — 04/12 · 22:34
+
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana curuza** @ **2.90** (Unibet) · prob 41% vs casas 30% · ventaja +20%
+
+- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 91.980 partidos)  
+Goles esperados: curuza 3.19 · hrk 3.14  
+Ganador: curuza 41% · empate 19% · hrk 40%  
+Total: más de 6.5 goles 45% · menos 55%  
+Hándicap curuza: −1.5 28% · −2.5 16%  
+🔎 **Claves**  
+• Forma: curuza ❌✅➖➖❌ | hrk ✅❌❌➖✅  
+• Partidos: curuza 1118 | hrk 1118  
+• Liga: Portugal Primera  
+• Unibet: 1 2.90 · X 3.85 · 2 1.83 (sin margen 30%/23%/47%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.90 (+20%) · Paf España 2.90 (+20%)  
+
+## Nightxx vs tizzy — 04/12 · 22:43
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana tizzy** @ **1.98** (Unibet) · prob 61% vs casas 44% · ventaja +21%
+
+- ✅ Valor: ventaja +21% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 91.980 partidos)  
+Goles esperados: Nightxx 2.88 · tizzy 4.13  
+Ganador: Nightxx 23% · empate 16% · tizzy 61%  
+Total: más de 7.5 goles 40% · menos 60%  
+Hándicap tizzy: −1.5 46% · −2.5 31%  
+🔎 **Claves**  
+• Forma: Nightxx ❌✅➖✅❌ | tizzy ✅✅➖❌✅  
+• Partidos: Nightxx 1268 | tizzy 713  
+• Liga: World Cup A  
+• Unibet: 1 2.23 · X 5.30 · 2 1.98 (sin margen 39%/17%/44%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.98 (+21%) · Paf España 1.98 (+21%)  
 
