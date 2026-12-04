@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-04 08:36",
- "n": 8535,
+ "fecha": "2026-12-04 09:05",
+ "n": 8538,
  "rentables": [
   {
    "segmento": "mercado=total · ventaja=0-5%",
@@ -433,11 +433,11 @@
   },
   {
    "segmento": "cuota=>2.5",
-   "n": 2383,
-   "roi": -0.0997,
+   "n": 2386,
+   "roi": -0.0976,
    "se": 0.0359,
-   "roi_antigua": -0.1205,
-   "roi_nueva": -0.07,
+   "roi_antigua": -0.1218,
+   "roi_nueva": -0.0629,
    "clv": 0.0219,
    "clv_se": 0.0084,
    "clv_n": 292
@@ -524,8 +524,8 @@
    "n": 2088,
    "roi": -0.076,
    "se": 0.0315,
-   "roi_antigua": -0.0785,
-   "roi_nueva": -0.0724,
+   "roi_antigua": -0.0792,
+   "roi_nueva": -0.0713,
    "clv": -0.0111,
    "clv_se": 0.011,
    "clv_n": 75
@@ -546,22 +546,11 @@
    "n": 1944,
    "roi": -0.0715,
    "se": 0.0331,
-   "roi_antigua": -0.0714,
-   "roi_nueva": -0.0717,
+   "roi_antigua": -0.0722,
+   "roi_nueva": -0.0705,
    "clv": -0.0144,
    "clv_se": 0.0093,
    "clv_n": 52
-  },
-  {
-   "segmento": "mercado=1X2 · cuota=>2.5",
-   "n": 2048,
-   "roi": -0.0842,
-   "se": 0.04,
-   "roi_antigua": -0.1036,
-   "roi_nueva": -0.0556,
-   "clv": 0.0387,
-   "clv_se": 0.0074,
-   "clv_n": 184
   },
   {
    "segmento": "deporte=⚽ · cuota=>2.5 · ventaja=<0",
@@ -586,6 +575,17 @@
    "clv_n": 464
   },
   {
+   "segmento": "mercado=1X2 · cuota=>2.5",
+   "n": 2051,
+   "roi": -0.0817,
+   "se": 0.04,
+   "roi_antigua": -0.1051,
+   "roi_nueva": -0.0473,
+   "clv": 0.0387,
+   "clv_se": 0.0074,
+   "clv_n": 184
+  },
+  {
    "segmento": "mercado=corners · cuota=1.5-2 · ventaja=<0",
    "n": 719,
    "roi": -0.0634,
@@ -598,16 +598,16 @@
    "n": 1892,
    "roi": -0.0679,
    "se": 0.0338,
-   "roi_antigua": -0.0658,
-   "roi_nueva": -0.0708
+   "roi_antigua": -0.0667,
+   "roi_nueva": -0.0696
   },
   {
    "segmento": "deporte=🎮⚽ · ventaja=5-15%",
    "n": 1892,
    "roi": -0.0679,
    "se": 0.0338,
-   "roi_antigua": -0.0658,
-   "roi_nueva": -0.0708
+   "roi_antigua": -0.0667,
+   "roi_nueva": -0.0696
   },
   {
    "segmento": "deporte=🏈 · mercado=ganador · ventaja=<0",
