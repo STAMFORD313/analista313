@@ -4935,7 +4935,9 @@
     "away": "Honvéd",
     "txt": "Gana Honvéd",
     "odds": 2.0,
-    "p": 0.5112333333333333
+    "p": 0.5112333333333333,
+    "ok": "nula",
+    "por": "sin resultado"
    },
    {
     "code": null,
@@ -4944,7 +4946,9 @@
     "away": "Hapoel Beer Sheva",
     "txt": "Gana Hapoel Beer Sheva",
     "odds": 2.51,
-    "p": 0.409
+    "p": 0.409,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "code": "P1",
@@ -4961,9 +4965,9 @@
   "odds": 12.8,
   "p": 0.0838103708179104,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "ganada",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261130050543572299",
@@ -5371,7 +5375,10 @@
     "away": "LEGION",
     "txt": "Gana LEGION",
     "odds": 2.0,
-    "p": 0.53821
+    "p": 0.53821,
+    "ok": true,
+    "por": "ganó LEGION 2-0",
+    "clv": -0.084
    },
    {
     "src": "esports:dota2",
