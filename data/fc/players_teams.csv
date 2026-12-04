@@ -91035,3 +91035,43 @@ id,tournament_id,club1,club2,ht1,ht2
 2411695,263956,Spain,England,,
 2411696,263956,Brazil,Spain,,
 2411697,263956,Argentina,France,,
+2412820,263947,B Dortmund,Sporting CP,1,2
+2412821,263947,Arsenal,Juventus,0,2
+2412822,263947,Juventus,B Dortmund,2,1
+2412823,263947,Sporting CP,Man City,3,1
+2412824,263947,Man City,Juventus,1,1
+2412825,263947,B Dortmund,Arsenal,0,1
+2412826,263947,Arsenal,Man City,1,0
+2412827,263947,Juventus,Sporting CP,2,1
+2412828,263947,Sporting CP,Arsenal,,
+2412829,263947,Man City,B Dortmund,,
+2412830,263947,Sporting CP,B Dortmund,,
+2412831,263947,Juventus,Arsenal,,
+2412832,263947,B Dortmund,Juventus,,
+2412833,263947,Man City,Sporting CP,,
+2412834,263947,Juventus,Man City,,
+2412835,263947,Arsenal,B Dortmund,,
+2412836,263947,Man City,Arsenal,,
+2412837,263947,Sporting CP,Juventus,,
+2412838,263947,Arsenal,Sporting CP,,
+2412839,263947,B Dortmund,Man City,,
+2412680,264002,Portugal,Netherlands,2,0
+2412681,264002,Morocco,Belgium,2,2
+2412682,264002,Belgium,Portugal,2,3
+2412683,264002,Netherlands,Germany,2,4
+2412684,264002,Germany,Belgium,3,1
+2412685,264002,Portugal,Morocco,1,0
+2412686,264002,Morocco,Germany,1,1
+2412687,264002,Belgium,Netherlands,2,3
+2412688,264002,Netherlands,Morocco,2,3
+2412689,264002,Germany,Portugal,1,2
+2412690,264002,Netherlands,Portugal,,
+2412691,264002,Belgium,Morocco,,
+2412692,264002,Portugal,Belgium,,
+2412693,264002,Germany,Netherlands,,
+2412694,264002,Belgium,Germany,,
+2412695,264002,Morocco,Portugal,,
+2412696,264002,Germany,Morocco,,
+2412697,264002,Netherlands,Belgium,,
+2412698,264002,Morocco,Netherlands,,
+2412699,264002,Portugal,Germany,,

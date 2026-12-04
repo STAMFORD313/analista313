@@ -1,63 +1,44 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 04/12/2026 02:31 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 04/12/2026 03:04 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Ganger_29 vs Taz — 04/12 · 02:36
+## Pavlinho19 vs Taz — 04/12 · 03:12
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Taz** @ **2.10** (Unibet) · prob 50% vs casas 42% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Pavlinho19** @ **2.06** (Unibet) · prob 55% vs casas 42% · ventaja +13%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 90.982 partidos)  
-Goles esperados: Ganger_29 3.32 · Taz 3.78  
-Ganador: Ganger_29 32% · empate 17% · Taz 50%  
-Total: más de 7.5 goles 42% · menos 58%  
-Hándicap Taz: −1.5 34% · −2.5 22%  
+📊 **Escenarios** (Poisson por jugador, 91.000 partidos)  
+Goles esperados: Pavlinho19 3.86 · Taz 3.05  
+Ganador: Pavlinho19 55% · empate 17% · Taz 28%  
+Total: más de 6.5 goles 54% · menos 46%  
+Hándicap Pavlinho19: −1.5 39% · −2.5 25%  
 🔎 **Claves**  
-• Forma: Ganger_29 ➖✅❌❌❌ | Taz ❌✅❌❌✅  
-• Partidos: Ganger_29 1255 | Taz 1413  
+• Forma: Pavlinho19 ❌❌✅✅✅ | Taz ❌❌✅❌❌  
+• Partidos: Pavlinho19 1338 | Taz 1415  
 • Liga: World Cup B  
-• Unibet: 1 2.25 · X 4.40 · 2 2.10 (sin margen 39%/20%/41%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.10 (+6%) · Paf España 2.10 (+6%)  
+• Unibet: 1 2.06 · X 4.25 · 2 2.35 (sin margen 42%/21%/37%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.06 (+13%) · Paf España 2.06 (+13%)  
 
-## Grellz vs Kavviro — 04/12 · 02:39
+## w1nkos vs Lumix — 04/12 · 03:24
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Kavviro** @ **1.97** (Unibet) · prob 57% vs casas 44% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Lumix** @ **2.30** (Unibet) · prob 52% vs casas 38% · ventaja +19%
 
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 90.982 partidos)  
-Goles esperados: Grellz 1.80 · Kavviro 2.79  
-Ganador: Grellz 23% · empate 20% · Kavviro 57%  
-Total: más de 4.5 goles 48% · menos 52%  
-Hándicap Kavviro: −1.5 40% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 91.000 partidos)  
+Goles esperados: w1nkos 2.78 · Lumix 3.46  
+Ganador: w1nkos 30% · empate 18% · Lumix 52%  
+Total: más de 6.5 goles 43% · menos 57%  
+Hándicap Lumix: −1.5 36% · −2.5 23%  
 🔎 **Claves**  
-• Forma: Grellz ✅❌❌✅❌ | Kavviro ✅✅✅✅❌  
-• Partidos: Grellz 1354 | Kavviro 1293  
-• Liga: Champions League B  
-• Unibet: 1 2.70 · X 3.70 · 2 1.97 (sin margen 32%/24%/44%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.97 (+12%) · Paf España 1.97 (+12%)  
-
-## Nightxx vs reddevil — 04/12 · 02:51
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Nightxx** @ **1.28** (Unibet) · prob 82% vs casas 68% · ventaja +5%
-
-- ❌ Valor: ventaja +5% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 90.982 partidos)  
-Goles esperados: Nightxx 5.13 · reddevil 2.46  
-Ganador: Nightxx 82% · empate 9% · reddevil 9%  
-Total: más de 7.5 goles 49% · menos 51%  
-Hándicap Nightxx: −1.5 66% · −2.5 52%  
-🔎 **Claves**  
-• Forma: Nightxx ❌✅✅➖✅ | reddevil ❌✅➖❌✅  
-• Partidos: Nightxx 1252 | reddevil 310  
-• Liga: Champions League B  
-• Unibet: 1 1.28 · X 6.25 · 2 4.75 (sin margen 68%/14%/18%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.28 (+5%) · Paf España 1.28 (+5%)  
+• Forma: w1nkos ✅✅❌❌✅ | Lumix ✅✅✅✅❌  
+• Partidos: w1nkos 1548 | Lumix 1419  
+• Liga: World Cup B  
+• Unibet: 1 2.18 · X 3.85 · 2 2.30 (sin margen 40%/23%/38%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.30 (+19%) · Paf España 2.30 (+19%)  
 
 ## zaha vs Kosta — 04/12 · 03:26
 
@@ -76,4 +57,23 @@ Hándicap zaha: −1.5 72% · −2.5 61%
 • Partidos: zaha 504 | Kosta 416  
 • Liga: LaLiga 2x6  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## R0ge vs Inquisitor — 04/12 · 03:28
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana Inquisitor** @ **2.60** (Unibet) · prob 49% vs casas 33% · ventaja +27%
+
+- ✅ Valor: ventaja +27% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 91.000 partidos)  
+Goles esperados: R0ge 1.87 · Inquisitor 2.31  
+Ganador: R0ge 28% · empate 23% · Inquisitor 49%  
+Total: más de 4.5 goles 41% · menos 59%  
+Hándicap Inquisitor: −1.5 29% · −2.5 15%  
+🔎 **Claves**  
+• Forma: R0ge ➖❌❌❌➖ | Inquisitor ✅✅✅➖➖  
+• Partidos: R0ge 846 | Inquisitor 983  
+• Liga: Champions League A  
+• Unibet: 1 2.17 · X 3.25 · 2 2.60 (sin margen 40%/27%/33%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.60 (+27%) · Paf España 2.60 (+27%)  
 
