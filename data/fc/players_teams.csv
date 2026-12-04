@@ -91323,16 +91323,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2413760,264073,Salzburg,Fenerbahce,,
 2413761,264073,Roma,Salzburg,,
 2413762,264073,Aston Villa,Porto,,
-2413567,264044,Man Utd,Nottm Forest,1,0
-2413568,264044,Newcastle,Aston Villa,1,3
-2413569,264044,Newcastle,Man Utd,3,2
-2413570,264044,Aston Villa,Nottm Forest,3,0
-2413571,264044,Nottm Forest,Newcastle,1,1
-2413572,264044,Aston Villa,Man Utd,4,1
-2413573,264044,Man Utd,Nottm Forest,1,3
-2413574,264044,Newcastle,Aston Villa,2,2
-2413575,264044,Newcastle,Man Utd,3,1
-2413576,264044,Aston Villa,Nottm Forest,2,0
+2413567,264044,Man Utd,Nottm Forest,1.0,0.0
+2413568,264044,Newcastle,Aston Villa,1.0,3.0
+2413569,264044,Newcastle,Man Utd,3.0,2.0
+2413570,264044,Aston Villa,Nottm Forest,3.0,0.0
+2413571,264044,Nottm Forest,Newcastle,1.0,1.0
+2413572,264044,Aston Villa,Man Utd,4.0,1.0
+2413573,264044,Man Utd,Nottm Forest,1.0,3.0
+2413574,264044,Newcastle,Aston Villa,2.0,2.0
+2413575,264044,Newcastle,Man Utd,3.0,1.0
+2413576,264044,Aston Villa,Nottm Forest,2.0,0.0
 2413577,264044,Nottm Forest,Newcastle,,
 2413578,264044,Aston Villa,Man Utd,,
 2413579,264044,Man Utd,Nottm Forest,,
