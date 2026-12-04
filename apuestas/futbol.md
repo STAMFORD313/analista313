@@ -1,206 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 04/12/2026 17:40 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Wieczysta Krakow vs Korona Kielce — 04/12 · 18:00
-
-👀 candidata · 🇵🇱 Ekstraklasa · **Gana Wieczysta Krakow** @ **2.45** (Bet365) · prob 38% vs casas 38% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.51 - 1.09)  
-1 41% · X 28% · 2 31%  
-1X 69% · X2 59% · 12 72%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 52%  
-Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Wieczysta Krakow ❌❌❌✅❌ | Korona Kielce ✅❌❌❌❌  
-• H2H: sin precedentes  
-• Bajas: Wieczysta Krakow: sin bajas; Korona Kielce: sin bajas  
-• Favorito de las casas: Wieczysta Krakow @ 2.45  
-
-## Galatasaray vs Rizespor — 04/12 · 18:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Galatasaray -1.25 (hándicap asiático)** @ **1.95** (mejor del mercado) · prob 50% vs casas 50% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.54 - 0.92)  
-1 77% · X 15% · 2 8%  
-1X 92% · X2 23% · 12 85%  
-+1.5 86% · +2.5 67% · +3.5 46% · Ambos marcan 56%  
-Marcadores: 2-0 10% · 2-1 9% · 3-0 9% · 3-1 8%  
-🔎 **Claves**  
-• Forma: Galatasaray ✅✅✅✅➖ | Rizespor ❌➖✅✅✅  
-• H2H: 28 desde 2005: 18V-6E-4D · 3.8 goles/partido · +2.5 en 64%  
-• Bajas: Galatasaray: 0 fuera, 2 duda; Rizespor: 0 fuera, 4 duda  
-• Favorito de las casas: Galatasaray @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 7.1 - 3.3: total +9.5 58% · Galatasaray +5.5 64% · Rizespor +4.5 26%  
-Tarjetas 1.7 - 2.8: total +4.5 47% · Galatasaray +2.5 25% · Rizespor +2.5 53%  
-Faltas 11.4 - 11.2: total +26.5 22% · Galatasaray +13.5 26% · Rizespor +13.5 24%  
-Tiros a puerta 7.8 - 3.1: total +9.5 63% · Galatasaray +5.5 75% · Rizespor +4.5 21%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Rizespor + Menos de 26.5 faltas + Menos de 2.5 tarjetas de Galatasaray → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Rizespor + Menos de 26.5 faltas + Menos de 2.5 tarjetas de Galatasaray + Menos de 4.5 córners de Rizespor + Más de 2.5 goles → prob. 24%, cuota justa 4.24  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Rizespor + Más de 2.5 goles): cuota Unibet aprox. 1.85 (producto de piernas) · prob. 50% · ventaja -7%  
-
-## Galatasaray vs Rizespor — 04/12 · 18:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Más de 7.5 córners de Galatasaray** @ **2.55** (Unibet) · prob 38% vs casas 36% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.54 - 0.92)  
-1 77% · X 15% · 2 8%  
-1X 92% · X2 23% · 12 85%  
-+1.5 86% · +2.5 67% · +3.5 46% · Ambos marcan 56%  
-Marcadores: 2-0 10% · 2-1 9% · 3-0 9% · 3-1 8%  
-🔎 **Claves**  
-• Forma: Galatasaray ✅✅✅✅➖ | Rizespor ❌➖✅✅✅  
-• H2H: 28 desde 2005: 18V-6E-4D · 3.8 goles/partido · +2.5 en 64%  
-• Bajas: Galatasaray: 0 fuera, 2 duda; Rizespor: 0 fuera, 4 duda  
-• Favorito de las casas: Galatasaray @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 7.1 - 3.3: total +9.5 58% · Galatasaray +5.5 64% · Rizespor +4.5 26%  
-Tarjetas 1.7 - 2.8: total +4.5 47% · Galatasaray +2.5 25% · Rizespor +2.5 53%  
-Faltas 11.4 - 11.2: total +26.5 22% · Galatasaray +13.5 26% · Rizespor +13.5 24%  
-Tiros a puerta 7.8 - 3.1: total +9.5 63% · Galatasaray +5.5 75% · Rizespor +4.5 21%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Rizespor + Menos de 26.5 faltas + Menos de 2.5 tarjetas de Galatasaray → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Rizespor + Menos de 26.5 faltas + Menos de 2.5 tarjetas de Galatasaray + Menos de 4.5 córners de Rizespor + Más de 2.5 goles → prob. 24%, cuota justa 4.24  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Rizespor + Más de 2.5 goles): cuota Unibet aprox. 1.85 (producto de piernas) · prob. 50% · ventaja -7%  
-
-## Galatasaray vs Rizespor — 04/12 · 18:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Menos de 8.5 córners de Galatasaray** @ **1.26** (Unibet) · prob 71% vs casas 73% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.54 - 0.92)  
-1 77% · X 15% · 2 8%  
-1X 92% · X2 23% · 12 85%  
-+1.5 86% · +2.5 67% · +3.5 46% · Ambos marcan 56%  
-Marcadores: 2-0 10% · 2-1 9% · 3-0 9% · 3-1 8%  
-🔎 **Claves**  
-• Forma: Galatasaray ✅✅✅✅➖ | Rizespor ❌➖✅✅✅  
-• H2H: 28 desde 2005: 18V-6E-4D · 3.8 goles/partido · +2.5 en 64%  
-• Bajas: Galatasaray: 0 fuera, 2 duda; Rizespor: 0 fuera, 4 duda  
-• Favorito de las casas: Galatasaray @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 7.1 - 3.3: total +9.5 58% · Galatasaray +5.5 64% · Rizespor +4.5 26%  
-Tarjetas 1.7 - 2.8: total +4.5 47% · Galatasaray +2.5 25% · Rizespor +2.5 53%  
-Faltas 11.4 - 11.2: total +26.5 22% · Galatasaray +13.5 26% · Rizespor +13.5 24%  
-Tiros a puerta 7.8 - 3.1: total +9.5 63% · Galatasaray +5.5 75% · Rizespor +4.5 21%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Rizespor + Menos de 26.5 faltas + Menos de 2.5 tarjetas de Galatasaray → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Rizespor + Menos de 26.5 faltas + Menos de 2.5 tarjetas de Galatasaray + Menos de 4.5 córners de Rizespor + Más de 2.5 goles → prob. 24%, cuota justa 4.24  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Rizespor + Más de 2.5 goles): cuota Unibet aprox. 1.85 (producto de piernas) · prob. 50% · ventaja -7%  
-
-## Galatasaray vs Rizespor — 04/12 · 18:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Más de 8.5 córners** @ **1.44** (Unibet) · prob 66% vs casas 64% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.54 - 0.92)  
-1 77% · X 15% · 2 8%  
-1X 92% · X2 23% · 12 85%  
-+1.5 86% · +2.5 67% · +3.5 46% · Ambos marcan 56%  
-Marcadores: 2-0 10% · 2-1 9% · 3-0 9% · 3-1 8%  
-🔎 **Claves**  
-• Forma: Galatasaray ✅✅✅✅➖ | Rizespor ❌➖✅✅✅  
-• H2H: 28 desde 2005: 18V-6E-4D · 3.8 goles/partido · +2.5 en 64%  
-• Bajas: Galatasaray: 0 fuera, 2 duda; Rizespor: 0 fuera, 4 duda  
-• Favorito de las casas: Galatasaray @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 7.1 - 3.3: total +9.5 58% · Galatasaray +5.5 64% · Rizespor +4.5 26%  
-Tarjetas 1.7 - 2.8: total +4.5 47% · Galatasaray +2.5 25% · Rizespor +2.5 53%  
-Faltas 11.4 - 11.2: total +26.5 22% · Galatasaray +13.5 26% · Rizespor +13.5 24%  
-Tiros a puerta 7.8 - 3.1: total +9.5 63% · Galatasaray +5.5 75% · Rizespor +4.5 21%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Rizespor + Menos de 26.5 faltas + Menos de 2.5 tarjetas de Galatasaray → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Rizespor + Menos de 26.5 faltas + Menos de 2.5 tarjetas de Galatasaray + Menos de 4.5 córners de Rizespor + Más de 2.5 goles → prob. 24%, cuota justa 4.24  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Rizespor + Más de 2.5 goles): cuota Unibet aprox. 1.85 (producto de piernas) · prob. 50% · ventaja -7%  
-
-## Galatasaray vs Rizespor — 04/12 · 18:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Menos de 11.5 córners** @ **1.38** (Unibet) · prob 66% vs casas 66% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.54 - 0.92)  
-1 77% · X 15% · 2 8%  
-1X 92% · X2 23% · 12 85%  
-+1.5 86% · +2.5 67% · +3.5 46% · Ambos marcan 56%  
-Marcadores: 2-0 10% · 2-1 9% · 3-0 9% · 3-1 8%  
-🔎 **Claves**  
-• Forma: Galatasaray ✅✅✅✅➖ | Rizespor ❌➖✅✅✅  
-• H2H: 28 desde 2005: 18V-6E-4D · 3.8 goles/partido · +2.5 en 64%  
-• Bajas: Galatasaray: 0 fuera, 2 duda; Rizespor: 0 fuera, 4 duda  
-• Favorito de las casas: Galatasaray @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 7.1 - 3.3: total +9.5 58% · Galatasaray +5.5 64% · Rizespor +4.5 26%  
-Tarjetas 1.7 - 2.8: total +4.5 47% · Galatasaray +2.5 25% · Rizespor +2.5 53%  
-Faltas 11.4 - 11.2: total +26.5 22% · Galatasaray +13.5 26% · Rizespor +13.5 24%  
-Tiros a puerta 7.8 - 3.1: total +9.5 63% · Galatasaray +5.5 75% · Rizespor +4.5 21%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Rizespor + Menos de 26.5 faltas + Menos de 2.5 tarjetas de Galatasaray → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Rizespor + Menos de 26.5 faltas + Menos de 2.5 tarjetas de Galatasaray + Menos de 4.5 córners de Rizespor + Más de 2.5 goles → prob. 24%, cuota justa 4.24  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Rizespor + Más de 2.5 goles): cuota Unibet aprox. 1.85 (producto de piernas) · prob. 50% · ventaja -7%  
-
-## Galatasaray vs Rizespor — 04/12 · 18:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Más de 2.5 córners de Rizespor** @ **1.46** (Unibet) · prob 62% vs casas 63% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.54 - 0.92)  
-1 77% · X 15% · 2 8%  
-1X 92% · X2 23% · 12 85%  
-+1.5 86% · +2.5 67% · +3.5 46% · Ambos marcan 56%  
-Marcadores: 2-0 10% · 2-1 9% · 3-0 9% · 3-1 8%  
-🔎 **Claves**  
-• Forma: Galatasaray ✅✅✅✅➖ | Rizespor ❌➖✅✅✅  
-• H2H: 28 desde 2005: 18V-6E-4D · 3.8 goles/partido · +2.5 en 64%  
-• Bajas: Galatasaray: 0 fuera, 2 duda; Rizespor: 0 fuera, 4 duda  
-• Favorito de las casas: Galatasaray @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 7.1 - 3.3: total +9.5 58% · Galatasaray +5.5 64% · Rizespor +4.5 26%  
-Tarjetas 1.7 - 2.8: total +4.5 47% · Galatasaray +2.5 25% · Rizespor +2.5 53%  
-Faltas 11.4 - 11.2: total +26.5 22% · Galatasaray +13.5 26% · Rizespor +13.5 24%  
-Tiros a puerta 7.8 - 3.1: total +9.5 63% · Galatasaray +5.5 75% · Rizespor +4.5 21%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Rizespor + Menos de 26.5 faltas + Menos de 2.5 tarjetas de Galatasaray → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Rizespor + Menos de 26.5 faltas + Menos de 2.5 tarjetas de Galatasaray + Menos de 4.5 córners de Rizespor + Más de 2.5 goles → prob. 24%, cuota justa 4.24  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Rizespor + Más de 2.5 goles): cuota Unibet aprox. 1.85 (producto de piernas) · prob. 50% · ventaja -7%  
-
-## Galatasaray vs Rizespor — 04/12 · 18:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Menos de 4.5 córners de Rizespor** @ **1.34** (Unibet) · prob 71% vs casas 68% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.54 - 0.92)  
-1 77% · X 15% · 2 8%  
-1X 92% · X2 23% · 12 85%  
-+1.5 86% · +2.5 67% · +3.5 46% · Ambos marcan 56%  
-Marcadores: 2-0 10% · 2-1 9% · 3-0 9% · 3-1 8%  
-🔎 **Claves**  
-• Forma: Galatasaray ✅✅✅✅➖ | Rizespor ❌➖✅✅✅  
-• H2H: 28 desde 2005: 18V-6E-4D · 3.8 goles/partido · +2.5 en 64%  
-• Bajas: Galatasaray: 0 fuera, 2 duda; Rizespor: 0 fuera, 4 duda  
-• Favorito de las casas: Galatasaray @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 7.1 - 3.3: total +9.5 58% · Galatasaray +5.5 64% · Rizespor +4.5 26%  
-Tarjetas 1.7 - 2.8: total +4.5 47% · Galatasaray +2.5 25% · Rizespor +2.5 53%  
-Faltas 11.4 - 11.2: total +26.5 22% · Galatasaray +13.5 26% · Rizespor +13.5 24%  
-Tiros a puerta 7.8 - 3.1: total +9.5 63% · Galatasaray +5.5 75% · Rizespor +4.5 21%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Rizespor + Menos de 26.5 faltas + Menos de 2.5 tarjetas de Galatasaray → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Rizespor + Menos de 26.5 faltas + Menos de 2.5 tarjetas de Galatasaray + Menos de 4.5 córners de Rizespor + Más de 2.5 goles → prob. 24%, cuota justa 4.24  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Rizespor + Más de 2.5 goles): cuota Unibet aprox. 1.85 (producto de piernas) · prob. 50% · ventaja -7%  
+Actualizado 04/12/2026 18:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Bielefeld vs Dresden — 04/12 · 18:30
 
@@ -10075,6 +9875,170 @@ Faltas 11.9 - 10.7: total +22.5 49% · Frosinone +10.5 63% · Inter +11.5 39%
 Tiros a puerta 4.5 - 6.3: total +9.5 62% · Frosinone +5.5 30% · Inter +4.5 72%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Inter + Más de 4.5 tiros a puerta de Inter + Menos de 5.5 córners de Frosinone → prob. 38%, cuota justa 2.62 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Inter + Más de 4.5 tiros a puerta de Inter + Menos de 5.5 córners de Frosinone + Más de 2.5 goles + Más de 10.5 faltas de Frosinone → prob. 17%, cuota justa 5.89  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.03 (producto de piernas) · prob. 38% · ventaja -22%  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Inter + Menos de 5.5 córners de Frosinone): cuota Unibet aprox. 1.78 (producto de piernas) · prob. 51% · ventaja -8%  
+
+## Frosinone vs Inter — 05/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 5.5 córners de Inter** @ **1.97** (Unibet) · prob 49% vs casas 47% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.90)  
+1 21% · X 27% · 2 52%  
+1X 48% · X2 79% · 12 73%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 1-2 9% · 2-1 7% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Frosinone ✅✅❌❌✅ | Inter ✅❌✅➖✅  
+• H2H: 6 desde 2015: 0V-0E-6D · 3.2 goles/partido · +2.5 en 67%  
+• Bajas: Frosinone: 0 fuera, 1 duda; Inter: 1 fuera, 3 duda (Hakan Calhanoglu)  
+• Favorito de las casas: Inter @ 1.52  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 5.8: total +9.5 56% · Frosinone +5.5 30% · Inter +4.5 63%  
+Tarjetas 1.7 - 1.8: total +3.5 45% · Frosinone +1.5 50% · Inter +2.5 27%  
+Faltas 11.9 - 10.7: total +22.5 49% · Frosinone +10.5 63% · Inter +11.5 39%  
+Tiros a puerta 4.5 - 6.3: total +9.5 62% · Frosinone +5.5 30% · Inter +4.5 72%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Inter + Más de 4.5 tiros a puerta de Inter + Menos de 5.5 córners de Frosinone → prob. 38%, cuota justa 2.62 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Inter + Más de 4.5 tiros a puerta de Inter + Menos de 5.5 córners de Frosinone + Más de 2.5 goles + Más de 10.5 faltas de Frosinone → prob. 17%, cuota justa 5.89  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.03 (producto de piernas) · prob. 38% · ventaja -22%  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Inter + Menos de 5.5 córners de Frosinone): cuota Unibet aprox. 1.78 (producto de piernas) · prob. 51% · ventaja -8%  
+
+## Frosinone vs Inter — 05/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Más de 2.5 córners de Inter** @ **1.05** (Unibet) · prob 87% vs casas 86% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.90)  
+1 21% · X 27% · 2 52%  
+1X 48% · X2 79% · 12 73%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 1-2 9% · 2-1 7% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Frosinone ✅✅❌❌✅ | Inter ✅❌✅➖✅  
+• H2H: 6 desde 2015: 0V-0E-6D · 3.2 goles/partido · +2.5 en 67%  
+• Bajas: Frosinone: 0 fuera, 1 duda; Inter: 1 fuera, 3 duda (Hakan Calhanoglu)  
+• Favorito de las casas: Inter @ 1.52  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 5.8: total +9.5 56% · Frosinone +5.5 30% · Inter +4.5 63%  
+Tarjetas 1.7 - 1.8: total +3.5 45% · Frosinone +1.5 50% · Inter +2.5 27%  
+Faltas 11.9 - 10.7: total +22.5 49% · Frosinone +10.5 63% · Inter +11.5 39%  
+Tiros a puerta 4.5 - 6.3: total +9.5 62% · Frosinone +5.5 30% · Inter +4.5 72%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Inter + Más de 4.5 tiros a puerta de Inter + Menos de 5.5 córners de Frosinone → prob. 38%, cuota justa 2.62 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Inter + Más de 4.5 tiros a puerta de Inter + Menos de 5.5 córners de Frosinone + Más de 2.5 goles + Más de 10.5 faltas de Frosinone → prob. 17%, cuota justa 5.89  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.03 (producto de piernas) · prob. 38% · ventaja -22%  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Inter + Menos de 5.5 córners de Frosinone): cuota Unibet aprox. 1.78 (producto de piernas) · prob. 51% · ventaja -8%  
+
+## Frosinone vs Inter — 05/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Más de 1.5 córners de Frosinone** @ **1.05** (Unibet) · prob 88% vs casas 86% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.90)  
+1 21% · X 27% · 2 52%  
+1X 48% · X2 79% · 12 73%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 1-2 9% · 2-1 7% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Frosinone ✅✅❌❌✅ | Inter ✅❌✅➖✅  
+• H2H: 6 desde 2015: 0V-0E-6D · 3.2 goles/partido · +2.5 en 67%  
+• Bajas: Frosinone: 0 fuera, 1 duda; Inter: 1 fuera, 3 duda (Hakan Calhanoglu)  
+• Favorito de las casas: Inter @ 1.52  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 5.8: total +9.5 56% · Frosinone +5.5 30% · Inter +4.5 63%  
+Tarjetas 1.7 - 1.8: total +3.5 45% · Frosinone +1.5 50% · Inter +2.5 27%  
+Faltas 11.9 - 10.7: total +22.5 49% · Frosinone +10.5 63% · Inter +11.5 39%  
+Tiros a puerta 4.5 - 6.3: total +9.5 62% · Frosinone +5.5 30% · Inter +4.5 72%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Inter + Más de 4.5 tiros a puerta de Inter + Menos de 5.5 córners de Frosinone → prob. 38%, cuota justa 2.62 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Inter + Más de 4.5 tiros a puerta de Inter + Menos de 5.5 córners de Frosinone + Más de 2.5 goles + Más de 10.5 faltas de Frosinone → prob. 17%, cuota justa 5.89  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.03 (producto de piernas) · prob. 38% · ventaja -22%  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Inter + Menos de 5.5 córners de Frosinone): cuota Unibet aprox. 1.78 (producto de piernas) · prob. 51% · ventaja -8%  
+
+## Frosinone vs Inter — 05/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 5.5 córners de Frosinone** @ **1.38** (Unibet) · prob 68% vs casas 67% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.90)  
+1 21% · X 27% · 2 52%  
+1X 48% · X2 79% · 12 73%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 1-2 9% · 2-1 7% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Frosinone ✅✅❌❌✅ | Inter ✅❌✅➖✅  
+• H2H: 6 desde 2015: 0V-0E-6D · 3.2 goles/partido · +2.5 en 67%  
+• Bajas: Frosinone: 0 fuera, 1 duda; Inter: 1 fuera, 3 duda (Hakan Calhanoglu)  
+• Favorito de las casas: Inter @ 1.52  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 5.8: total +9.5 56% · Frosinone +5.5 30% · Inter +4.5 63%  
+Tarjetas 1.7 - 1.8: total +3.5 45% · Frosinone +1.5 50% · Inter +2.5 27%  
+Faltas 11.9 - 10.7: total +22.5 49% · Frosinone +10.5 63% · Inter +11.5 39%  
+Tiros a puerta 4.5 - 6.3: total +9.5 62% · Frosinone +5.5 30% · Inter +4.5 72%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Inter + Más de 4.5 tiros a puerta de Inter + Menos de 5.5 córners de Frosinone → prob. 38%, cuota justa 2.62 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Inter + Más de 4.5 tiros a puerta de Inter + Menos de 5.5 córners de Frosinone + Más de 2.5 goles + Más de 10.5 faltas de Frosinone → prob. 17%, cuota justa 5.89  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.03 (producto de piernas) · prob. 38% · ventaja -22%  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Inter + Menos de 5.5 córners de Frosinone): cuota Unibet aprox. 1.78 (producto de piernas) · prob. 51% · ventaja -8%  
+
+## Frosinone vs Inter — 05/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Más de 7.5 córners** @ **1.16** (Unibet) · prob 78% vs casas 79% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.90)  
+1 21% · X 27% · 2 52%  
+1X 48% · X2 79% · 12 73%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 1-2 9% · 2-1 7% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Frosinone ✅✅❌❌✅ | Inter ✅❌✅➖✅  
+• H2H: 6 desde 2015: 0V-0E-6D · 3.2 goles/partido · +2.5 en 67%  
+• Bajas: Frosinone: 0 fuera, 1 duda; Inter: 1 fuera, 3 duda (Hakan Calhanoglu)  
+• Favorito de las casas: Inter @ 1.52  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 5.8: total +9.5 56% · Frosinone +5.5 30% · Inter +4.5 63%  
+Tarjetas 1.7 - 1.8: total +3.5 45% · Frosinone +1.5 50% · Inter +2.5 27%  
+Faltas 11.9 - 10.7: total +22.5 49% · Frosinone +10.5 63% · Inter +11.5 39%  
+Tiros a puerta 4.5 - 6.3: total +9.5 62% · Frosinone +5.5 30% · Inter +4.5 72%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Inter + Más de 4.5 tiros a puerta de Inter + Menos de 5.5 córners de Frosinone → prob. 38%, cuota justa 2.62 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Inter + Más de 4.5 tiros a puerta de Inter + Menos de 5.5 córners de Frosinone + Más de 2.5 goles + Más de 10.5 faltas de Frosinone → prob. 17%, cuota justa 5.89  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.03 (producto de piernas) · prob. 38% · ventaja -22%  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Inter + Menos de 5.5 córners de Frosinone): cuota Unibet aprox. 1.78 (producto de piernas) · prob. 51% · ventaja -8%  
+
+## Frosinone vs Inter — 05/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 9.5 córners** @ **2.32** (Unibet) · prob 42% vs casas 40% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.90)  
+1 21% · X 27% · 2 52%  
+1X 48% · X2 79% · 12 73%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 1-2 9% · 2-1 7% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Frosinone ✅✅❌❌✅ | Inter ✅❌✅➖✅  
+• H2H: 6 desde 2015: 0V-0E-6D · 3.2 goles/partido · +2.5 en 67%  
+• Bajas: Frosinone: 0 fuera, 1 duda; Inter: 1 fuera, 3 duda (Hakan Calhanoglu)  
+• Favorito de las casas: Inter @ 1.52  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 5.8: total +9.5 56% · Frosinone +5.5 30% · Inter +4.5 63%  
+Tarjetas 1.7 - 1.8: total +3.5 45% · Frosinone +1.5 50% · Inter +2.5 27%  
+Faltas 11.9 - 10.7: total +22.5 49% · Frosinone +10.5 63% · Inter +11.5 39%  
+Tiros a puerta 4.5 - 6.3: total +9.5 62% · Frosinone +5.5 30% · Inter +4.5 72%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Inter + Más de 4.5 tiros a puerta de Inter + Menos de 5.5 córners de Frosinone → prob. 38%, cuota justa 2.62 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Inter + Más de 4.5 tiros a puerta de Inter + Menos de 5.5 córners de Frosinone + Más de 2.5 goles + Más de 10.5 faltas de Frosinone → prob. 17%, cuota justa 5.89  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.03 (producto de piernas) · prob. 38% · ventaja -22%  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Inter + Menos de 5.5 córners de Frosinone): cuota Unibet aprox. 1.78 (producto de piernas) · prob. 51% · ventaja -8%  
 
 ## Ein Frankfurt vs Werder Bremen — 05/12 · 18:30
 

@@ -91795,14 +91795,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2413316,264045,Tottenham,Liverpool,,
 2413317,264045,Arsenal,Tottenham,,
 2413318,264045,Chelsea,Man City,,
-2413229,264040,Adelaide United,Melbourne City,1,1
-2413230,264040,Sydney FC,Melbourne Victory,0,0
-2413231,264040,Melbourne Victory,Adelaide United,2,2
-2413232,264040,Melbourne City,Western Sydney Wanderers,2,2
-2413233,264040,Western Sydney Wanderers,Melbourne Victory,1,3
-2413234,264040,Adelaide United,Sydney FC,2,1
-2413235,264040,Sydney FC,Western Sydney Wanderers,2,1
-2413236,264040,Melbourne Victory,Melbourne City,3,0
+2413229,264040,Adelaide United,Melbourne City,1.0,1.0
+2413230,264040,Sydney FC,Melbourne Victory,0.0,0.0
+2413231,264040,Melbourne Victory,Adelaide United,2.0,2.0
+2413232,264040,Melbourne City,Western Sydney Wanderers,2.0,2.0
+2413233,264040,Western Sydney Wanderers,Melbourne Victory,1.0,3.0
+2413234,264040,Adelaide United,Sydney FC,2.0,1.0
+2413235,264040,Sydney FC,Western Sydney Wanderers,2.0,1.0
+2413236,264040,Melbourne Victory,Melbourne City,3.0,0.0
 2413237,264040,Melbourne City,Sydney FC,,
 2413238,264040,Western Sydney Wanderers,Adelaide United,,
 2413239,264040,Melbourne City,Adelaide United,,
@@ -91815,3 +91815,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2413246,264040,Melbourne City,Melbourne Victory,,
 2413247,264040,Sydney FC,Melbourne City,,
 2413248,264040,Adelaide United,Western Sydney Wanderers,,
+2414727,264096,Belgium,Netherlands,1,4
+2414728,264096,Morocco,Portugal,1,0
+2414729,264096,Portugal,Belgium,1,1
+2414730,264096,Netherlands,Germany,1,0
+2414153,264096,Germany,Portugal,3,1
+2414731,264096,Belgium,Morocco,2,1
+2414732,264096,Morocco,Germany,0,0
+2414733,264096,Portugal,Netherlands,2,3
+2414734,264096,Netherlands,Morocco,,
+2414735,264096,Germany,Belgium,,
+2414736,264096,Netherlands,Belgium,,
+2414737,264096,Portugal,Morocco,,
+2414738,264096,Belgium,Portugal,,
+2414739,264096,Germany,Netherlands,,
+2414163,264096,Portugal,Germany,,
+2414740,264096,Morocco,Belgium,,
+2414741,264096,Germany,Morocco,,
+2414742,264096,Netherlands,Portugal,,
+2414743,264096,Morocco,Netherlands,,
+2414744,264096,Belgium,Germany,,

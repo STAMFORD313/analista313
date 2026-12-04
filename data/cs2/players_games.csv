@@ -35389,3 +35389,5 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 194164,134454,aurora-gaming-vs-100-thieves-04-12-2026,2026-12-04T13:00:00.000+00:00,s,3,4226,PGL Major Singapore 2026,3598,464,Aurora,100 Thieves,1,de_nuke,3598,13.0,11.0
 194145,134448,furia-vs-1win-04-12-2026,2026-12-04T14:20:00.000+00:00,s,3,4226,PGL Major Singapore 2026,648,238,FURIA,1win,2,de_dust2,648,13.0,6.0
 194146,134448,furia-vs-1win-04-12-2026,2026-12-04T14:20:00.000+00:00,s,3,4226,PGL Major Singapore 2026,648,238,FURIA,1win,1,de_cache,648,13.0,1.0
+195242,134996,butterfly-vs-lunacy-team-04-12-2026,2026-12-04T15:00:00.000+00:00,b,3,5631,CCT Europe 2026 Series 16,24855,25636,Butterfly,Lunacy,2,de_nuke,24855,13.0,6.0
+195243,134996,butterfly-vs-lunacy-team-04-12-2026,2026-12-04T15:00:00.000+00:00,b,3,5631,CCT Europe 2026 Series 16,24855,25636,Butterfly,Lunacy,1,de_dust2,24855,13.0,4.0
