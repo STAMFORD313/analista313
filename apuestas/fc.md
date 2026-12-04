@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 04/12/2026 23:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## nicky vs rostyk — 04/12 · 23:36
-
-👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Empate** @ **8.00** (Unibet) · prob 14% vs casas 11% · ventaja +13%
-
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 92.006 partidos)  
-Goles esperados: nicky 4.60 · rostyk 5.23  
-Ganador: nicky 32% · empate 14% · rostyk 54%  
-Total: más de 9.5 goles 52% · menos 48%  
-Hándicap rostyk: −1.5 39% · −2.5 27%  
-🔎 **Claves**  
-• Forma: nicky ❌❌✅➖➖ | rostyk ✅✅✅❌❌  
-• Partidos: nicky 491 | rostyk 478  
-• Liga: Argentina Super League 2x6  
-• Unibet: 1 3.40 · X 8.00 · 2 1.37 (sin margen 26%/11%/64%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 8.00 (+13%) · Paf España 8.00 (+13%)  
+Actualizado 04/12/2026 23:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## tizzy vs Nightxx — 04/12 · 23:43
 
@@ -77,4 +58,61 @@ Hándicap kirman: −1.5 32% · −2.5 20%
 • Liga: Portugal Primera  
 • Unibet: 1 3.70 · X 5.25 · 2 1.44 (sin margen 23%/16%/60%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 3.70 (+20%) · Paf España 3.70 (+20%)  
+
+## Taz vs w1nkos — 04/12 · 23:50
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Taz** @ **2.55** (Unibet) · prob 49% vs casas 34% · ventaja +26%
+
+- ✅ Valor: ventaja +26% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 92.052 partidos)  
+Goles esperados: Taz 4.04 · w1nkos 3.73  
+Ganador: Taz 49% · empate 16% · w1nkos 34%  
+Total: más de 7.5 goles 51% · menos 49%  
+Hándicap Taz: −1.5 33% · −2.5 21%  
+🔎 **Claves**  
+• Forma: Taz ✅✅❌✅✅ | w1nkos ✅❌❌❌➖  
+• Partidos: Taz 1434 | w1nkos 1568  
+• Liga: Premier League  
+• Unibet: 1 2.55 · X 4.25 · 2 1.93 (sin margen 34%/21%/45%) · ventaja +26%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.55 (+26%) · Paf España 2.55 (+26%)  
+
+## Tesla vs Taz — 05/12 · 00:02
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Taz** @ **3.05** (Unibet) · prob 35% vs casas 29% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 92.052 partidos)  
+Goles esperados: Tesla 4.29 · Taz 3.95  
+Ganador: Tesla 49% · empate 16% · Taz 35%  
+Total: más de 8.5 goles 44% · menos 56%  
+Hándicap Tesla: −1.5 34% · −2.5 22%  
+🔎 **Claves**  
+• Forma: Tesla ➖❌✅✅✅ | Taz ✅✅❌✅✅  
+• Partidos: Tesla 1393 | Taz 1434  
+• Liga: Premier League  
+• Unibet: 1 1.75 · X 4.10 · 2 3.05 (sin margen 50%/21%/29%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.05 (+6%) · Paf España 3.05 (+6%)  
+
+## Taz vs Ganger_29 — 05/12 · 00:14
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Taz** @ **2.23** (Unibet) · prob 55% vs casas 39% · ventaja +22%
+
+- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 92.052 partidos)  
+Goles esperados: Taz 3.83 · Ganger_29 3.25  
+Ganador: Taz 55% · empate 17% · Ganger_29 28%  
+Total: más de 7.5 goles 41% · menos 59%  
+Hándicap Taz: −1.5 36% · −2.5 23%  
+🔎 **Claves**  
+• Forma: Taz ✅✅❌✅✅ | Ganger_29 ❌✅❌✅➖  
+• Partidos: Taz 1434 | Ganger_29 1276  
+• Liga: Premier League  
+• Unibet: 1 2.23 · X 4.20 · 2 2.18 (sin margen 39%/21%/40%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.23 (+22%) · Paf España 2.23 (+22%)  
 
