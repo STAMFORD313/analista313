@@ -1,23 +1,23 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 04/12/2026 04:35 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 04/12/2026 05:05 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Pavlinho19 vs Ganger_29 — 04/12 · 04:44
+## Nightxx vs reddevil — 04/12 · 05:11
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Pavlinho19** @ **1.93** (Unibet) · prob 59% vs casas 45% · ventaja +14%
+👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Gana Nightxx** @ **1.28** (Unibet) · prob 84% vs casas 67% · ventaja +7%
 
-- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 91.061 partidos)  
-Goles esperados: Pavlinho19 3.45 · Ganger_29 2.34  
-Ganador: Pavlinho19 59% · empate 18% · Ganger_29 23%  
-Total: más de 5.5 goles 52% · menos 48%  
-Hándicap Pavlinho19: −1.5 43% · −2.5 27%  
+📊 **Escenarios** (Poisson por jugador, 91.081 partidos)  
+Goles esperados: Nightxx 5.00 · reddevil 2.48  
+Ganador: Nightxx 83% · empate 9% · reddevil 7%  
+Total: más de 7.5 goles 47% · menos 53%  
+Hándicap Nightxx: −1.5 64% · −2.5 49%  
 🔎 **Claves**  
-• Forma: Pavlinho19 ✅✅✅➖✅ | Ganger_29 ✅❌❌❌➖  
-• Partidos: Pavlinho19 1341 | Ganger_29 1261  
-• Liga: Champions League B  
-• Unibet: 1 1.93 · X 3.60 · 2 2.85 (sin margen 45%/24%/31%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.93 (+14%) · Paf España 1.93 (+14%)  
+• Forma: Nightxx ❌✅✅❌✅ | reddevil ✅❌❌❌✅  
+• Partidos: Nightxx 1261 | reddevil 319  
+• Liga: Club World Cup  
+• Unibet: 1 1.28 · X 6.25 · 2 4.60 (sin margen 67%/14%/19%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.28 (+7%) · Paf España 1.28 (+7%)  
 
