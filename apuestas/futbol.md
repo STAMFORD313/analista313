@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 04/12/2026 18:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Molde vs Viking — 04/12 · 19:00
-
-👀 candidata · 🇳🇴 Eliteserien · **Gana Viking** @ **1.80** (Bet365) · prob 53% vs casas 53% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.93 - 1.62)  
-1 32% · X 27% · 2 41%  
-1X 59% · X2 68% · 12 73%  
-+1.5 87% · +2.5 69% · +3.5 47% · Ambos marcan 69%  
-Marcadores: 1-1 9% · 2-1 9% · 1-2 7% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Molde ✅❌➖❌❌ | Viking ✅❌✅❌✅  
-• H2H: 27 desde 2012: 11V-3E-13D · 3.5 goles/partido · +2.5 en 67%  
-• Bajas: Molde: sin bajas; Viking: sin bajas  
-• Favorito de las casas: Viking @ 1.80  
+Actualizado 04/12/2026 19:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Altach vs Salzburg — 04/12 · 19:30
 
@@ -10603,6 +10585,170 @@ Faltas 11.2 - 11.0: total +21.5 54% · Sparta Rotterdam +10.5 56% · Nijmegen +1
 Tiros a puerta 4.8 - 5.5: total +10.5 45% · Sparta Rotterdam +5.5 35% · Nijmegen +5.5 46%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Nijmegen + Menos de 5.5 tiros a puerta de Sparta Rotterdam + Más de 4.5 córners de Nijmegen → prob. 30%, cuota justa 3.30 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Nijmegen + Menos de 5.5 tiros a puerta de Sparta Rotterdam + Más de 4.5 córners de Nijmegen + Más de 2.5 goles + Menos de 11.5 faltas de Nijmegen → prob. 10%, cuota justa 9.79  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.37 (producto de piernas) · prob. 30% · ventaja -28%  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Nijmegen + Más de 4.5 córners de Nijmegen): cuota Unibet aprox. 1.82 (producto de piernas) · prob. 44% · ventaja -21%  
+
+## Sparta Rotterdam vs Nijmegen — 05/12 · 18:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 5.5 córners de Sparta Rotterdam** @ **2.70** (Unibet) · prob 38% vs casas 34% · ventaja +1%
+
+- ❌ Valor: ventaja +1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 1.82)  
+1 25% · X 26% · 2 49%  
+1X 51% · X2 75% · 12 74%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 60%  
+Marcadores: 1-1 11% · 1-2 10% · 0-1 8% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Sparta Rotterdam ❌✅❌❌➖ | Nijmegen ➖❌✅❌❌  
+• H2H: 12 desde 2016: 4V-6E-2D · 1.9 goles/partido · +2.5 en 8%  
+• Bajas: Sparta Rotterdam: 2 fuera, 3 duda (Bruno Martins Indi, Bruno Martins Indi); Nijmegen: 2 fuera, 5 duda (Bryan Linssen, Emre Mor)  
+• Favorito de las casas: Nijmegen @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.6: total +10.5 51% · Sparta Rotterdam +5.5 41% · Nijmegen +4.5 61%  
+Tarjetas 1.6 - 1.9: total +3.5 47% · Sparta Rotterdam +1.5 49% · Nijmegen +2.5 30%  
+Faltas 11.2 - 11.0: total +21.5 54% · Sparta Rotterdam +10.5 56% · Nijmegen +11.5 42%  
+Tiros a puerta 4.8 - 5.5: total +10.5 45% · Sparta Rotterdam +5.5 35% · Nijmegen +5.5 46%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Nijmegen + Menos de 5.5 tiros a puerta de Sparta Rotterdam + Más de 4.5 córners de Nijmegen → prob. 30%, cuota justa 3.30 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Nijmegen + Menos de 5.5 tiros a puerta de Sparta Rotterdam + Más de 4.5 córners de Nijmegen + Más de 2.5 goles + Menos de 11.5 faltas de Nijmegen → prob. 10%, cuota justa 9.79  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.37 (producto de piernas) · prob. 30% · ventaja -28%  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Nijmegen + Más de 4.5 córners de Nijmegen): cuota Unibet aprox. 1.82 (producto de piernas) · prob. 44% · ventaja -21%  
+
+## Sparta Rotterdam vs Nijmegen — 05/12 · 18:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 7.5 córners de Sparta Rotterdam** @ **1.10** (Unibet) · prob 82% vs casas 83% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 1.82)  
+1 25% · X 26% · 2 49%  
+1X 51% · X2 75% · 12 74%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 60%  
+Marcadores: 1-1 11% · 1-2 10% · 0-1 8% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Sparta Rotterdam ❌✅❌❌➖ | Nijmegen ➖❌✅❌❌  
+• H2H: 12 desde 2016: 4V-6E-2D · 1.9 goles/partido · +2.5 en 8%  
+• Bajas: Sparta Rotterdam: 2 fuera, 3 duda (Bruno Martins Indi, Bruno Martins Indi); Nijmegen: 2 fuera, 5 duda (Bryan Linssen, Emre Mor)  
+• Favorito de las casas: Nijmegen @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.6: total +10.5 51% · Sparta Rotterdam +5.5 41% · Nijmegen +4.5 61%  
+Tarjetas 1.6 - 1.9: total +3.5 47% · Sparta Rotterdam +1.5 49% · Nijmegen +2.5 30%  
+Faltas 11.2 - 11.0: total +21.5 54% · Sparta Rotterdam +10.5 56% · Nijmegen +11.5 42%  
+Tiros a puerta 4.8 - 5.5: total +10.5 45% · Sparta Rotterdam +5.5 35% · Nijmegen +5.5 46%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Nijmegen + Menos de 5.5 tiros a puerta de Sparta Rotterdam + Más de 4.5 córners de Nijmegen → prob. 30%, cuota justa 3.30 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Nijmegen + Menos de 5.5 tiros a puerta de Sparta Rotterdam + Más de 4.5 córners de Nijmegen + Más de 2.5 goles + Menos de 11.5 faltas de Nijmegen → prob. 10%, cuota justa 9.79  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.37 (producto de piernas) · prob. 30% · ventaja -28%  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Nijmegen + Más de 4.5 córners de Nijmegen): cuota Unibet aprox. 1.82 (producto de piernas) · prob. 44% · ventaja -21%  
+
+## Sparta Rotterdam vs Nijmegen — 05/12 · 18:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 7.5 córners** @ **1.16** (Unibet) · prob 81% vs casas 79% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 1.82)  
+1 25% · X 26% · 2 49%  
+1X 51% · X2 75% · 12 74%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 60%  
+Marcadores: 1-1 11% · 1-2 10% · 0-1 8% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Sparta Rotterdam ❌✅❌❌➖ | Nijmegen ➖❌✅❌❌  
+• H2H: 12 desde 2016: 4V-6E-2D · 1.9 goles/partido · +2.5 en 8%  
+• Bajas: Sparta Rotterdam: 2 fuera, 3 duda (Bruno Martins Indi, Bruno Martins Indi); Nijmegen: 2 fuera, 5 duda (Bryan Linssen, Emre Mor)  
+• Favorito de las casas: Nijmegen @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.6: total +10.5 51% · Sparta Rotterdam +5.5 41% · Nijmegen +4.5 61%  
+Tarjetas 1.6 - 1.9: total +3.5 47% · Sparta Rotterdam +1.5 49% · Nijmegen +2.5 30%  
+Faltas 11.2 - 11.0: total +21.5 54% · Sparta Rotterdam +10.5 56% · Nijmegen +11.5 42%  
+Tiros a puerta 4.8 - 5.5: total +10.5 45% · Sparta Rotterdam +5.5 35% · Nijmegen +5.5 46%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Nijmegen + Menos de 5.5 tiros a puerta de Sparta Rotterdam + Más de 4.5 córners de Nijmegen → prob. 30%, cuota justa 3.30 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Nijmegen + Menos de 5.5 tiros a puerta de Sparta Rotterdam + Más de 4.5 córners de Nijmegen + Más de 2.5 goles + Menos de 11.5 faltas de Nijmegen → prob. 10%, cuota justa 9.79  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.37 (producto de piernas) · prob. 30% · ventaja -28%  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Nijmegen + Más de 4.5 córners de Nijmegen): cuota Unibet aprox. 1.82 (producto de piernas) · prob. 44% · ventaja -21%  
+
+## Sparta Rotterdam vs Nijmegen — 05/12 · 18:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 13.5 córners** @ **1.20** (Unibet) · prob 77% vs casas 76% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 1.82)  
+1 25% · X 26% · 2 49%  
+1X 51% · X2 75% · 12 74%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 60%  
+Marcadores: 1-1 11% · 1-2 10% · 0-1 8% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Sparta Rotterdam ❌✅❌❌➖ | Nijmegen ➖❌✅❌❌  
+• H2H: 12 desde 2016: 4V-6E-2D · 1.9 goles/partido · +2.5 en 8%  
+• Bajas: Sparta Rotterdam: 2 fuera, 3 duda (Bruno Martins Indi, Bruno Martins Indi); Nijmegen: 2 fuera, 5 duda (Bryan Linssen, Emre Mor)  
+• Favorito de las casas: Nijmegen @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.6: total +10.5 51% · Sparta Rotterdam +5.5 41% · Nijmegen +4.5 61%  
+Tarjetas 1.6 - 1.9: total +3.5 47% · Sparta Rotterdam +1.5 49% · Nijmegen +2.5 30%  
+Faltas 11.2 - 11.0: total +21.5 54% · Sparta Rotterdam +10.5 56% · Nijmegen +11.5 42%  
+Tiros a puerta 4.8 - 5.5: total +10.5 45% · Sparta Rotterdam +5.5 35% · Nijmegen +5.5 46%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Nijmegen + Menos de 5.5 tiros a puerta de Sparta Rotterdam + Más de 4.5 córners de Nijmegen → prob. 30%, cuota justa 3.30 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Nijmegen + Menos de 5.5 tiros a puerta de Sparta Rotterdam + Más de 4.5 córners de Nijmegen + Más de 2.5 goles + Menos de 11.5 faltas de Nijmegen → prob. 10%, cuota justa 9.79  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.37 (producto de piernas) · prob. 30% · ventaja -28%  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Nijmegen + Más de 4.5 córners de Nijmegen): cuota Unibet aprox. 1.82 (producto de piernas) · prob. 44% · ventaja -21%  
+
+## Sparta Rotterdam vs Nijmegen — 05/12 · 18:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 3.5 córners de Nijmegen** @ **1.19** (Unibet) · prob 76% vs casas 77% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 1.82)  
+1 25% · X 26% · 2 49%  
+1X 51% · X2 75% · 12 74%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 60%  
+Marcadores: 1-1 11% · 1-2 10% · 0-1 8% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Sparta Rotterdam ❌✅❌❌➖ | Nijmegen ➖❌✅❌❌  
+• H2H: 12 desde 2016: 4V-6E-2D · 1.9 goles/partido · +2.5 en 8%  
+• Bajas: Sparta Rotterdam: 2 fuera, 3 duda (Bruno Martins Indi, Bruno Martins Indi); Nijmegen: 2 fuera, 5 duda (Bryan Linssen, Emre Mor)  
+• Favorito de las casas: Nijmegen @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.6: total +10.5 51% · Sparta Rotterdam +5.5 41% · Nijmegen +4.5 61%  
+Tarjetas 1.6 - 1.9: total +3.5 47% · Sparta Rotterdam +1.5 49% · Nijmegen +2.5 30%  
+Faltas 11.2 - 11.0: total +21.5 54% · Sparta Rotterdam +10.5 56% · Nijmegen +11.5 42%  
+Tiros a puerta 4.8 - 5.5: total +10.5 45% · Sparta Rotterdam +5.5 35% · Nijmegen +5.5 46%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Nijmegen + Menos de 5.5 tiros a puerta de Sparta Rotterdam + Más de 4.5 córners de Nijmegen → prob. 30%, cuota justa 3.30 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Nijmegen + Menos de 5.5 tiros a puerta de Sparta Rotterdam + Más de 4.5 córners de Nijmegen + Más de 2.5 goles + Menos de 11.5 faltas de Nijmegen → prob. 10%, cuota justa 9.79  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.37 (producto de piernas) · prob. 30% · ventaja -28%  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Nijmegen + Más de 4.5 córners de Nijmegen): cuota Unibet aprox. 1.82 (producto de piernas) · prob. 44% · ventaja -21%  
+
+## Sparta Rotterdam vs Nijmegen — 05/12 · 18:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 5.5 córners de Nijmegen** @ **1.96** (Unibet) · prob 50% vs casas 47% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 1.82)  
+1 25% · X 26% · 2 49%  
+1X 51% · X2 75% · 12 74%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 60%  
+Marcadores: 1-1 11% · 1-2 10% · 0-1 8% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Sparta Rotterdam ❌✅❌❌➖ | Nijmegen ➖❌✅❌❌  
+• H2H: 12 desde 2016: 4V-6E-2D · 1.9 goles/partido · +2.5 en 8%  
+• Bajas: Sparta Rotterdam: 2 fuera, 3 duda (Bruno Martins Indi, Bruno Martins Indi); Nijmegen: 2 fuera, 5 duda (Bryan Linssen, Emre Mor)  
+• Favorito de las casas: Nijmegen @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.6: total +10.5 51% · Sparta Rotterdam +5.5 41% · Nijmegen +4.5 61%  
+Tarjetas 1.6 - 1.9: total +3.5 47% · Sparta Rotterdam +1.5 49% · Nijmegen +2.5 30%  
+Faltas 11.2 - 11.0: total +21.5 54% · Sparta Rotterdam +10.5 56% · Nijmegen +11.5 42%  
+Tiros a puerta 4.8 - 5.5: total +10.5 45% · Sparta Rotterdam +5.5 35% · Nijmegen +5.5 46%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Nijmegen + Menos de 5.5 tiros a puerta de Sparta Rotterdam + Más de 4.5 córners de Nijmegen → prob. 30%, cuota justa 3.30 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Nijmegen + Menos de 5.5 tiros a puerta de Sparta Rotterdam + Más de 4.5 córners de Nijmegen + Más de 2.5 goles + Menos de 11.5 faltas de Nijmegen → prob. 10%, cuota justa 9.79  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.37 (producto de piernas) · prob. 30% · ventaja -28%  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Nijmegen + Más de 4.5 córners de Nijmegen): cuota Unibet aprox. 1.82 (producto de piernas) · prob. 44% · ventaja -21%  
 
 ## Santa Clara vs Porto — 05/12 · 19:00
 
@@ -10610,6 +10756,156 @@ Tiros a puerta 4.8 - 5.5: total +10.5 45% · Sparta Rotterdam +5.5 35% · Nijmeg
 
 - ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.74 - 1.72)  
+1 12% · X 22% · 2 66%  
+1X 34% · X2 88% · 12 78%  
++1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 44%  
+Marcadores: 0-1 14% · 0-2 13% · 1-1 11% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Santa Clara ✅❌✅❌✅ | Porto ✅✅✅✅✅  
+• H2H: 14 desde 2018: 0V-2E-12D · 2.1 goles/partido · +2.5 en 36%  
+• Bajas: Santa Clara: 5 fuera, 0 duda (Pedro Pacheco, Emanuel Moreira, Lucas Franca); Porto: 2 fuera, 3 duda (Nehuen Perez, Dominik Prpic)  
+• Favorito de las casas: Porto @ 1.44  
+📐 **Estadísticas esperadas**  
+Córners 3.4 - 6.0: total +9.5 46% · Santa Clara +5.5 16% · Porto +4.5 65%  
+Tarjetas 2.9 - 2.4: total +5.5 44% · Santa Clara +2.5 56% · Porto +2.5 44%  
+Faltas 14.8 - 14.1: total +26.5 64% · Santa Clara +13.5 60% · Porto +13.5 54%  
+Tiros a puerta 2.7 - 4.9: total +8.5 36% · Santa Clara +4.5 15% · Porto +3.5 69%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas + Menos de 2.5 tarjetas de Porto + Menos de 2.5 goles → prob. 15%, cuota justa 6.86  
+
+## Santa Clara vs Porto — 05/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 2.5 córners de Santa Clara** @ **1.53** (Unibet) · prob 61% vs casas 60% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.74 - 1.72)  
+1 12% · X 22% · 2 66%  
+1X 34% · X2 88% · 12 78%  
++1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 44%  
+Marcadores: 0-1 14% · 0-2 13% · 1-1 11% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Santa Clara ✅❌✅❌✅ | Porto ✅✅✅✅✅  
+• H2H: 14 desde 2018: 0V-2E-12D · 2.1 goles/partido · +2.5 en 36%  
+• Bajas: Santa Clara: 5 fuera, 0 duda (Pedro Pacheco, Emanuel Moreira, Lucas Franca); Porto: 2 fuera, 3 duda (Nehuen Perez, Dominik Prpic)  
+• Favorito de las casas: Porto @ 1.44  
+📐 **Estadísticas esperadas**  
+Córners 3.4 - 6.0: total +9.5 46% · Santa Clara +5.5 16% · Porto +4.5 65%  
+Tarjetas 2.9 - 2.4: total +5.5 44% · Santa Clara +2.5 56% · Porto +2.5 44%  
+Faltas 14.8 - 14.1: total +26.5 64% · Santa Clara +13.5 60% · Porto +13.5 54%  
+Tiros a puerta 2.7 - 4.9: total +8.5 36% · Santa Clara +4.5 15% · Porto +3.5 69%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas + Menos de 2.5 tarjetas de Porto + Menos de 2.5 goles → prob. 15%, cuota justa 6.86  
+
+## Santa Clara vs Porto — 05/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 4.5 córners de Santa Clara** @ **1.30** (Unibet) · prob 72% vs casas 70% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.74 - 1.72)  
+1 12% · X 22% · 2 66%  
+1X 34% · X2 88% · 12 78%  
++1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 44%  
+Marcadores: 0-1 14% · 0-2 13% · 1-1 11% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Santa Clara ✅❌✅❌✅ | Porto ✅✅✅✅✅  
+• H2H: 14 desde 2018: 0V-2E-12D · 2.1 goles/partido · +2.5 en 36%  
+• Bajas: Santa Clara: 5 fuera, 0 duda (Pedro Pacheco, Emanuel Moreira, Lucas Franca); Porto: 2 fuera, 3 duda (Nehuen Perez, Dominik Prpic)  
+• Favorito de las casas: Porto @ 1.44  
+📐 **Estadísticas esperadas**  
+Córners 3.4 - 6.0: total +9.5 46% · Santa Clara +5.5 16% · Porto +4.5 65%  
+Tarjetas 2.9 - 2.4: total +5.5 44% · Santa Clara +2.5 56% · Porto +2.5 44%  
+Faltas 14.8 - 14.1: total +26.5 64% · Santa Clara +13.5 60% · Porto +13.5 54%  
+Tiros a puerta 2.7 - 4.9: total +8.5 36% · Santa Clara +4.5 15% · Porto +3.5 69%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas + Menos de 2.5 tarjetas de Porto + Menos de 2.5 goles → prob. 15%, cuota justa 6.86  
+
+## Santa Clara vs Porto — 05/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 4.5 córners de Porto** @ **1.46** (Unibet) · prob 64% vs casas 63% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.74 - 1.72)  
+1 12% · X 22% · 2 66%  
+1X 34% · X2 88% · 12 78%  
++1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 44%  
+Marcadores: 0-1 14% · 0-2 13% · 1-1 11% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Santa Clara ✅❌✅❌✅ | Porto ✅✅✅✅✅  
+• H2H: 14 desde 2018: 0V-2E-12D · 2.1 goles/partido · +2.5 en 36%  
+• Bajas: Santa Clara: 5 fuera, 0 duda (Pedro Pacheco, Emanuel Moreira, Lucas Franca); Porto: 2 fuera, 3 duda (Nehuen Perez, Dominik Prpic)  
+• Favorito de las casas: Porto @ 1.44  
+📐 **Estadísticas esperadas**  
+Córners 3.4 - 6.0: total +9.5 46% · Santa Clara +5.5 16% · Porto +4.5 65%  
+Tarjetas 2.9 - 2.4: total +5.5 44% · Santa Clara +2.5 56% · Porto +2.5 44%  
+Faltas 14.8 - 14.1: total +26.5 64% · Santa Clara +13.5 60% · Porto +13.5 54%  
+Tiros a puerta 2.7 - 4.9: total +8.5 36% · Santa Clara +4.5 15% · Porto +3.5 69%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas + Menos de 2.5 tarjetas de Porto + Menos de 2.5 goles → prob. 15%, cuota justa 6.86  
+
+## Santa Clara vs Porto — 05/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 6.5 córners de Porto** @ **1.50** (Unibet) · prob 61% vs casas 61% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.74 - 1.72)  
+1 12% · X 22% · 2 66%  
+1X 34% · X2 88% · 12 78%  
++1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 44%  
+Marcadores: 0-1 14% · 0-2 13% · 1-1 11% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Santa Clara ✅❌✅❌✅ | Porto ✅✅✅✅✅  
+• H2H: 14 desde 2018: 0V-2E-12D · 2.1 goles/partido · +2.5 en 36%  
+• Bajas: Santa Clara: 5 fuera, 0 duda (Pedro Pacheco, Emanuel Moreira, Lucas Franca); Porto: 2 fuera, 3 duda (Nehuen Perez, Dominik Prpic)  
+• Favorito de las casas: Porto @ 1.44  
+📐 **Estadísticas esperadas**  
+Córners 3.4 - 6.0: total +9.5 46% · Santa Clara +5.5 16% · Porto +4.5 65%  
+Tarjetas 2.9 - 2.4: total +5.5 44% · Santa Clara +2.5 56% · Porto +2.5 44%  
+Faltas 14.8 - 14.1: total +26.5 64% · Santa Clara +13.5 60% · Porto +13.5 54%  
+Tiros a puerta 2.7 - 4.9: total +8.5 36% · Santa Clara +4.5 15% · Porto +3.5 69%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas + Menos de 2.5 tarjetas de Porto + Menos de 2.5 goles → prob. 15%, cuota justa 6.86  
+
+## Santa Clara vs Porto — 05/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 8.5 córners** @ **1.64** (Unibet) · prob 57% vs casas 56% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.74 - 1.72)  
+1 12% · X 22% · 2 66%  
+1X 34% · X2 88% · 12 78%  
++1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 44%  
+Marcadores: 0-1 14% · 0-2 13% · 1-1 11% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Santa Clara ✅❌✅❌✅ | Porto ✅✅✅✅✅  
+• H2H: 14 desde 2018: 0V-2E-12D · 2.1 goles/partido · +2.5 en 36%  
+• Bajas: Santa Clara: 5 fuera, 0 duda (Pedro Pacheco, Emanuel Moreira, Lucas Franca); Porto: 2 fuera, 3 duda (Nehuen Perez, Dominik Prpic)  
+• Favorito de las casas: Porto @ 1.44  
+📐 **Estadísticas esperadas**  
+Córners 3.4 - 6.0: total +9.5 46% · Santa Clara +5.5 16% · Porto +4.5 65%  
+Tarjetas 2.9 - 2.4: total +5.5 44% · Santa Clara +2.5 56% · Porto +2.5 44%  
+Faltas 14.8 - 14.1: total +26.5 64% · Santa Clara +13.5 60% · Porto +13.5 54%  
+Tiros a puerta 2.7 - 4.9: total +8.5 36% · Santa Clara +4.5 15% · Porto +3.5 69%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas + Menos de 2.5 tarjetas de Porto + Menos de 2.5 goles → prob. 15%, cuota justa 6.86  
+
+## Santa Clara vs Porto — 05/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 10.5 córners** @ **1.41** (Unibet) · prob 65% vs casas 65% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 0.74 - 1.72)  
 1 12% · X 22% · 2 66%  

@@ -91895,14 +91895,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2414496,264109,B Dortmund,Man City,,
 2414497,264109,Juventus,B Dortmund,,
 2414498,264109,Sporting CP,Arsenal,,
-2413319,264046,England,Spain,0,3
-2413320,264046,France,Argentina,1,2
-2413321,264046,Argentina,England,1,2
-2413322,264046,Spain,Germany,4,1
-2413323,264046,Germany,Argentina,3,1
-2413324,264046,England,France,1,1
-2413325,264046,France,Germany,0,0
-2413326,264046,Argentina,Spain,0,0
+2413319,264046,England,Spain,0.0,3.0
+2413320,264046,France,Argentina,1.0,2.0
+2413321,264046,Argentina,England,1.0,2.0
+2413322,264046,Spain,Germany,4.0,1.0
+2413323,264046,Germany,Argentina,3.0,1.0
+2413324,264046,England,France,1.0,1.0
+2413325,264046,France,Germany,0.0,0.0
+2413326,264046,Argentina,Spain,0.0,0.0
 2413327,264046,Spain,France,,
 2413328,264046,Germany,England,,
 2413329,264046,Spain,England,,

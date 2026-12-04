@@ -82051,3 +82051,8 @@ match_id,n,map,winner_id,ws,ls
 135526,1,de_nuke,25382,13,9
 135521,2,de_cache,1024,13,10
 135521,1,de_inferno,10994,13,11
+135305,2,de_ancient,486,13,2
+135305,1,de_inferno,486,13,2
+134612,3,de_anubis,312,13,7
+134612,2,de_ancient,312,13,8
+134612,1,de_cache,781,13,10
