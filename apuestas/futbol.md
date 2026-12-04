@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 04/12/2026 18:34 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 04/12/2026 18:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Molde vs Viking — 04/12 · 19:00
 
@@ -9700,6 +9700,7 @@ Faltas 9.5 - 9.7: total +21.5 30% · Ein Frankfurt +10.5 35% · Werder Bremen +1
 Tiros a puerta 6.5 - 4.4: total +10.5 52% · Ein Frankfurt +6.5 46% · Werder Bremen +4.5 45%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Ein Frankfurt + Menos de 21.5 faltas + Menos de 4.5 córners de Werder Bremen → prob. 35%, cuota justa 2.84 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Ein Frankfurt + Menos de 21.5 faltas + Menos de 4.5 córners de Werder Bremen + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Werder Bremen → prob. 11%, cuota justa 9.19  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Ein Frankfurt + Menos de 4.5 córners de Werder Bremen + Menos de 4.5 tiros a puerta de Werder Bremen): cuota Unibet aprox. 4.16 (producto de piernas) · prob. 29% · ventaja +22% → 1 u en la banca de simulación  
 
 ## Nott'm Forest vs Brighton — 05/12 · 18:30
 
@@ -9725,6 +9726,8 @@ Faltas 11.0 - 12.1: total +23.5 46% · Nott'm Forest +11.5 42% · Brighton +12.5
 Tiros a puerta 4.1 - 4.3: total +9.5 33% · Nott'm Forest +5.5 23% · Brighton +4.5 42%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Nott'm Forest + Menos de 5.5 tiros a puerta de Nott'm Forest + Menos de 5.5 córners de Nott'm Forest → prob. 41%, cuota justa 2.44 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Nott'm Forest + Menos de 5.5 tiros a puerta de Nott'm Forest + Menos de 5.5 córners de Nott'm Forest + Menos de 11.5 faltas de Nott'm Forest + Menos de 2.5 goles → prob. 14%, cuota justa 6.92  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.86 (producto de piernas) · prob. 41% · ventaja +17% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Nott'm Forest + Menos de 5.5 tiros a puerta de Nott'm Forest + Menos de 2.5 goles): cuota Unibet aprox. 3.87 (producto de piernas) · prob. 38% · ventaja +46% → 1 u en la banca de simulación  
 
 ## St Mirren vs Hearts — 05/12 · 18:30
 
@@ -9775,6 +9778,7 @@ Faltas 9.8 - 11.1: total +25.5 17% · Villarreal +12.5 20% · Sociedad +12.5 33%
 Tiros a puerta 6.4 - 4.0: total +9.5 57% · Villarreal +5.5 59% · Sociedad +4.5 37%  
 🧩 Crear apuesta: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Villarreal + Más de 2.5 goles → prob. 38%, cuota justa 2.61 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Villarreal + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Sociedad + Menos de 4.5 córners de Sociedad → prob. 14%, cuota justa 7.33  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Villarreal + Menos de 4.5 tiros a puerta de Sociedad + Menos de 4.5 córners de Sociedad): cuota Unibet aprox. 4.77 (producto de piernas) · prob. 27% · ventaja +31% → 1 u en la banca de simulación  
 
 ## Andorra vs Oviedo — 05/12 · 18:30
 
@@ -9782,6 +9786,780 @@ Tiros a puerta 6.4 - 4.0: total +9.5 57% · Villarreal +5.5 59% · Sociedad +4.5
 
 - ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.27 - 1.28)  
+1 38% · X 30% · 2 32%  
+1X 68% · X2 62% · 12 70%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 0-1 9% · 1-0 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Andorra ❌➖❌❌❌ | Oviedo ❌✅❌❌➖  
+• H2H: 4 desde 2022: 3V-0E-1D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Andorra: sin bajas; Oviedo: sin bajas  
+• Favorito de las casas: Andorra @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 3.7: total +9.5 47% · Andorra +5.5 49% · Oviedo +4.5 32%  
+Tarjetas 2.6 - 3.1: total +6.5 35% · Andorra +2.5 49% · Oviedo +3.5 38%  
+Faltas 14.1 - 14.6: total +26.5 63% · Andorra +13.5 54% · Oviedo +13.5 59%  
+Tiros a puerta 5.5 - 3.7: total +8.5 56% · Andorra +5.5 46% · Oviedo +4.5 32%  
+🧩 Crear apuesta: Menos de 4.5 córners de Oviedo + Menos de 4.5 tiros a puerta de Oviedo + Menos de 6.5 tarjetas → prob. 31%, cuota justa 3.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Oviedo + Menos de 4.5 tiros a puerta de Oviedo + Menos de 6.5 tarjetas + Más de 26.5 faltas → prob. 18%, cuota justa 5.51  
+
+## Ein Frankfurt vs Werder Bremen — 05/12 · 18:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 8.5 córners** @ **1.40** (Unibet) · prob 68% vs casas 66% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.82 - 1.29)  
+1 47% · X 27% · 2 26%  
+1X 74% · X2 53% · 12 73%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 61%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 8% · 2-0 7%  
+🔎 **Claves**  
+• Forma: Ein Frankfurt ❌✅➖✅➖ | Werder Bremen ✅✅❌✅➖  
+• H2H: 38 desde 2005: 15V-11E-12D · 3.2 goles/partido · +2.5 en 63%  
+• Bajas: Ein Frankfurt: 1 fuera, 1 duda (Fousseny Doumbia); Werder Bremen: 3 fuera, 5 duda (Felix Agu, Keke Topp, Jens Stage)  
+• Favorito de las casas: Ein Frankfurt @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 4.0: total +10.5 47% · Ein Frankfurt +5.5 58% · Werder Bremen +4.5 36%  
+Tarjetas 1.7 - 2.1: total +3.5 52% · Ein Frankfurt +2.5 25% · Werder Bremen +2.5 34%  
+Faltas 9.5 - 9.7: total +21.5 30% · Ein Frankfurt +10.5 35% · Werder Bremen +10.5 38%  
+Tiros a puerta 6.5 - 4.4: total +10.5 52% · Ein Frankfurt +6.5 46% · Werder Bremen +4.5 45%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Ein Frankfurt + Menos de 21.5 faltas + Menos de 4.5 córners de Werder Bremen → prob. 35%, cuota justa 2.84 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Ein Frankfurt + Menos de 21.5 faltas + Menos de 4.5 córners de Werder Bremen + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Werder Bremen → prob. 11%, cuota justa 9.19  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Ein Frankfurt + Menos de 4.5 córners de Werder Bremen + Menos de 4.5 tiros a puerta de Werder Bremen): cuota Unibet aprox. 4.16 (producto de piernas) · prob. 29% · ventaja +22% → 1 u en la banca de simulación  
+
+## Ein Frankfurt vs Werder Bremen — 05/12 · 18:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 13.5 córners** @ **1.16** (Unibet) · prob 81% vs casas 80% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.82 - 1.29)  
+1 47% · X 27% · 2 26%  
+1X 74% · X2 53% · 12 73%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 61%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 8% · 2-0 7%  
+🔎 **Claves**  
+• Forma: Ein Frankfurt ❌✅➖✅➖ | Werder Bremen ✅✅❌✅➖  
+• H2H: 38 desde 2005: 15V-11E-12D · 3.2 goles/partido · +2.5 en 63%  
+• Bajas: Ein Frankfurt: 1 fuera, 1 duda (Fousseny Doumbia); Werder Bremen: 3 fuera, 5 duda (Felix Agu, Keke Topp, Jens Stage)  
+• Favorito de las casas: Ein Frankfurt @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 4.0: total +10.5 47% · Ein Frankfurt +5.5 58% · Werder Bremen +4.5 36%  
+Tarjetas 1.7 - 2.1: total +3.5 52% · Ein Frankfurt +2.5 25% · Werder Bremen +2.5 34%  
+Faltas 9.5 - 9.7: total +21.5 30% · Ein Frankfurt +10.5 35% · Werder Bremen +10.5 38%  
+Tiros a puerta 6.5 - 4.4: total +10.5 52% · Ein Frankfurt +6.5 46% · Werder Bremen +4.5 45%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Ein Frankfurt + Menos de 21.5 faltas + Menos de 4.5 córners de Werder Bremen → prob. 35%, cuota justa 2.84 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Ein Frankfurt + Menos de 21.5 faltas + Menos de 4.5 córners de Werder Bremen + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Werder Bremen → prob. 11%, cuota justa 9.19  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Ein Frankfurt + Menos de 4.5 córners de Werder Bremen + Menos de 4.5 tiros a puerta de Werder Bremen): cuota Unibet aprox. 4.16 (producto de piernas) · prob. 29% · ventaja +22% → 1 u en la banca de simulación  
+
+## Ein Frankfurt vs Werder Bremen — 05/12 · 18:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 2.5 córners de Werder Bremen** @ **1.22** (Unibet) · prob 73% vs casas 75% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.82 - 1.29)  
+1 47% · X 27% · 2 26%  
+1X 74% · X2 53% · 12 73%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 61%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 8% · 2-0 7%  
+🔎 **Claves**  
+• Forma: Ein Frankfurt ❌✅➖✅➖ | Werder Bremen ✅✅❌✅➖  
+• H2H: 38 desde 2005: 15V-11E-12D · 3.2 goles/partido · +2.5 en 63%  
+• Bajas: Ein Frankfurt: 1 fuera, 1 duda (Fousseny Doumbia); Werder Bremen: 3 fuera, 5 duda (Felix Agu, Keke Topp, Jens Stage)  
+• Favorito de las casas: Ein Frankfurt @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 4.0: total +10.5 47% · Ein Frankfurt +5.5 58% · Werder Bremen +4.5 36%  
+Tarjetas 1.7 - 2.1: total +3.5 52% · Ein Frankfurt +2.5 25% · Werder Bremen +2.5 34%  
+Faltas 9.5 - 9.7: total +21.5 30% · Ein Frankfurt +10.5 35% · Werder Bremen +10.5 38%  
+Tiros a puerta 6.5 - 4.4: total +10.5 52% · Ein Frankfurt +6.5 46% · Werder Bremen +4.5 45%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Ein Frankfurt + Menos de 21.5 faltas + Menos de 4.5 córners de Werder Bremen → prob. 35%, cuota justa 2.84 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Ein Frankfurt + Menos de 21.5 faltas + Menos de 4.5 córners de Werder Bremen + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Werder Bremen → prob. 11%, cuota justa 9.19  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Ein Frankfurt + Menos de 4.5 córners de Werder Bremen + Menos de 4.5 tiros a puerta de Werder Bremen): cuota Unibet aprox. 4.16 (producto de piernas) · prob. 29% · ventaja +22% → 1 u en la banca de simulación  
+
+## Ein Frankfurt vs Werder Bremen — 05/12 · 18:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 3.5 córners de Werder Bremen** @ **2.32** (Unibet) · prob 44% vs casas 40% · ventaja +1%
+
+- ❌ Valor: ventaja +1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.82 - 1.29)  
+1 47% · X 27% · 2 26%  
+1X 74% · X2 53% · 12 73%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 61%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 8% · 2-0 7%  
+🔎 **Claves**  
+• Forma: Ein Frankfurt ❌✅➖✅➖ | Werder Bremen ✅✅❌✅➖  
+• H2H: 38 desde 2005: 15V-11E-12D · 3.2 goles/partido · +2.5 en 63%  
+• Bajas: Ein Frankfurt: 1 fuera, 1 duda (Fousseny Doumbia); Werder Bremen: 3 fuera, 5 duda (Felix Agu, Keke Topp, Jens Stage)  
+• Favorito de las casas: Ein Frankfurt @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 4.0: total +10.5 47% · Ein Frankfurt +5.5 58% · Werder Bremen +4.5 36%  
+Tarjetas 1.7 - 2.1: total +3.5 52% · Ein Frankfurt +2.5 25% · Werder Bremen +2.5 34%  
+Faltas 9.5 - 9.7: total +21.5 30% · Ein Frankfurt +10.5 35% · Werder Bremen +10.5 38%  
+Tiros a puerta 6.5 - 4.4: total +10.5 52% · Ein Frankfurt +6.5 46% · Werder Bremen +4.5 45%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Ein Frankfurt + Menos de 21.5 faltas + Menos de 4.5 córners de Werder Bremen → prob. 35%, cuota justa 2.84 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Ein Frankfurt + Menos de 21.5 faltas + Menos de 4.5 córners de Werder Bremen + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Werder Bremen → prob. 11%, cuota justa 9.19  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Ein Frankfurt + Menos de 4.5 córners de Werder Bremen + Menos de 4.5 tiros a puerta de Werder Bremen): cuota Unibet aprox. 4.16 (producto de piernas) · prob. 29% · ventaja +22% → 1 u en la banca de simulación  
+
+## Ein Frankfurt vs Werder Bremen — 05/12 · 18:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 6.5 córners de Ein Frankfurt** @ **2.55** (Unibet) · prob 41% vs casas 36% · ventaja +3%
+
+- ❌ Valor: ventaja +3% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.82 - 1.29)  
+1 47% · X 27% · 2 26%  
+1X 74% · X2 53% · 12 73%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 61%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 8% · 2-0 7%  
+🔎 **Claves**  
+• Forma: Ein Frankfurt ❌✅➖✅➖ | Werder Bremen ✅✅❌✅➖  
+• H2H: 38 desde 2005: 15V-11E-12D · 3.2 goles/partido · +2.5 en 63%  
+• Bajas: Ein Frankfurt: 1 fuera, 1 duda (Fousseny Doumbia); Werder Bremen: 3 fuera, 5 duda (Felix Agu, Keke Topp, Jens Stage)  
+• Favorito de las casas: Ein Frankfurt @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 4.0: total +10.5 47% · Ein Frankfurt +5.5 58% · Werder Bremen +4.5 36%  
+Tarjetas 1.7 - 2.1: total +3.5 52% · Ein Frankfurt +2.5 25% · Werder Bremen +2.5 34%  
+Faltas 9.5 - 9.7: total +21.5 30% · Ein Frankfurt +10.5 35% · Werder Bremen +10.5 38%  
+Tiros a puerta 6.5 - 4.4: total +10.5 52% · Ein Frankfurt +6.5 46% · Werder Bremen +4.5 45%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Ein Frankfurt + Menos de 21.5 faltas + Menos de 4.5 córners de Werder Bremen → prob. 35%, cuota justa 2.84 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Ein Frankfurt + Menos de 21.5 faltas + Menos de 4.5 córners de Werder Bremen + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Werder Bremen → prob. 11%, cuota justa 9.19  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Ein Frankfurt + Menos de 4.5 córners de Werder Bremen + Menos de 4.5 tiros a puerta de Werder Bremen): cuota Unibet aprox. 4.16 (producto de piernas) · prob. 29% · ventaja +22% → 1 u en la banca de simulación  
+
+## Ein Frankfurt vs Werder Bremen — 05/12 · 18:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 8.5 córners de Ein Frankfurt** @ **1.13** (Unibet) · prob 78% vs casas 81% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.82 - 1.29)  
+1 47% · X 27% · 2 26%  
+1X 74% · X2 53% · 12 73%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 61%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 8% · 2-0 7%  
+🔎 **Claves**  
+• Forma: Ein Frankfurt ❌✅➖✅➖ | Werder Bremen ✅✅❌✅➖  
+• H2H: 38 desde 2005: 15V-11E-12D · 3.2 goles/partido · +2.5 en 63%  
+• Bajas: Ein Frankfurt: 1 fuera, 1 duda (Fousseny Doumbia); Werder Bremen: 3 fuera, 5 duda (Felix Agu, Keke Topp, Jens Stage)  
+• Favorito de las casas: Ein Frankfurt @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 4.0: total +10.5 47% · Ein Frankfurt +5.5 58% · Werder Bremen +4.5 36%  
+Tarjetas 1.7 - 2.1: total +3.5 52% · Ein Frankfurt +2.5 25% · Werder Bremen +2.5 34%  
+Faltas 9.5 - 9.7: total +21.5 30% · Ein Frankfurt +10.5 35% · Werder Bremen +10.5 38%  
+Tiros a puerta 6.5 - 4.4: total +10.5 52% · Ein Frankfurt +6.5 46% · Werder Bremen +4.5 45%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Ein Frankfurt + Menos de 21.5 faltas + Menos de 4.5 córners de Werder Bremen → prob. 35%, cuota justa 2.84 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Ein Frankfurt + Menos de 21.5 faltas + Menos de 4.5 córners de Werder Bremen + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Werder Bremen → prob. 11%, cuota justa 9.19  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Ein Frankfurt + Menos de 4.5 córners de Werder Bremen + Menos de 4.5 tiros a puerta de Werder Bremen): cuota Unibet aprox. 4.16 (producto de piernas) · prob. 29% · ventaja +22% → 1 u en la banca de simulación  
+
+## Nott'm Forest vs Brighton — 05/12 · 18:30
+
+👀 candidata · 🏴 Premier League · **Más de 2.5 córners de Brighton** @ **1.14** (Unibet) · prob 80% vs casas 80% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 1.22)  
+1 30% · X 30% · 2 40%  
+1X 60% · X2 70% · 12 70%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 50%  
+Marcadores: 1-1 14% · 1-0 10% · 0-1 10% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Nott'm Forest ❌✅❌✅➖ | Brighton ✅✅❌❌➖  
+• H2H: 20 desde 2011: 5V-6E-9D · 2.8 goles/partido · +2.5 en 60%  
+• Bajas: Nott'm Forest: 2 fuera, 0 duda (Nicolas Dominguez, Nicolo Savona); Brighton: 6 fuera, 3 duda (Olivier Boscagli, M. Junior Yalcouye, Zadok Yohanna)  
+• Favorito de las casas: Brighton @ 2.45  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.8: total +10.5 38% · Nott'm Forest +5.5 36% · Brighton +4.5 49%  
+Tarjetas 1.5 - 2.1: total +4.5 30% · Nott'm Forest +2.5 20% · Brighton +2.5 35%  
+Faltas 11.0 - 12.1: total +23.5 46% · Nott'm Forest +11.5 42% · Brighton +12.5 44%  
+Tiros a puerta 4.1 - 4.3: total +9.5 33% · Nott'm Forest +5.5 23% · Brighton +4.5 42%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Nott'm Forest + Menos de 5.5 tiros a puerta de Nott'm Forest + Menos de 5.5 córners de Nott'm Forest → prob. 41%, cuota justa 2.44 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Nott'm Forest + Menos de 5.5 tiros a puerta de Nott'm Forest + Menos de 5.5 córners de Nott'm Forest + Menos de 11.5 faltas de Nott'm Forest + Menos de 2.5 goles → prob. 14%, cuota justa 6.92  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.86 (producto de piernas) · prob. 41% · ventaja +17% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Nott'm Forest + Menos de 5.5 tiros a puerta de Nott'm Forest + Menos de 2.5 goles): cuota Unibet aprox. 3.87 (producto de piernas) · prob. 38% · ventaja +46% → 1 u en la banca de simulación  
+
+## Nott'm Forest vs Brighton — 05/12 · 18:30
+
+👀 candidata · 🏴 Premier League · **Menos de 4.5 córners de Brighton** @ **2.00** (Unibet) · prob 48% vs casas 46% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 1.22)  
+1 30% · X 30% · 2 40%  
+1X 60% · X2 70% · 12 70%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 50%  
+Marcadores: 1-1 14% · 1-0 10% · 0-1 10% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Nott'm Forest ❌✅❌✅➖ | Brighton ✅✅❌❌➖  
+• H2H: 20 desde 2011: 5V-6E-9D · 2.8 goles/partido · +2.5 en 60%  
+• Bajas: Nott'm Forest: 2 fuera, 0 duda (Nicolas Dominguez, Nicolo Savona); Brighton: 6 fuera, 3 duda (Olivier Boscagli, M. Junior Yalcouye, Zadok Yohanna)  
+• Favorito de las casas: Brighton @ 2.45  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.8: total +10.5 38% · Nott'm Forest +5.5 36% · Brighton +4.5 49%  
+Tarjetas 1.5 - 2.1: total +4.5 30% · Nott'm Forest +2.5 20% · Brighton +2.5 35%  
+Faltas 11.0 - 12.1: total +23.5 46% · Nott'm Forest +11.5 42% · Brighton +12.5 44%  
+Tiros a puerta 4.1 - 4.3: total +9.5 33% · Nott'm Forest +5.5 23% · Brighton +4.5 42%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Nott'm Forest + Menos de 5.5 tiros a puerta de Nott'm Forest + Menos de 5.5 córners de Nott'm Forest → prob. 41%, cuota justa 2.44 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Nott'm Forest + Menos de 5.5 tiros a puerta de Nott'm Forest + Menos de 5.5 córners de Nott'm Forest + Menos de 11.5 faltas de Nott'm Forest + Menos de 2.5 goles → prob. 14%, cuota justa 6.92  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.86 (producto de piernas) · prob. 41% · ventaja +17% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Nott'm Forest + Menos de 5.5 tiros a puerta de Nott'm Forest + Menos de 2.5 goles): cuota Unibet aprox. 3.87 (producto de piernas) · prob. 38% · ventaja +46% → 1 u en la banca de simulación  
+
+## Nott'm Forest vs Brighton — 05/12 · 18:30
+
+👀 candidata · 🏴 Premier League · **Más de 6.5 córners** @ **1.13** (Unibet) · prob 82% vs casas 81% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 1.22)  
+1 30% · X 30% · 2 40%  
+1X 60% · X2 70% · 12 70%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 50%  
+Marcadores: 1-1 14% · 1-0 10% · 0-1 10% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Nott'm Forest ❌✅❌✅➖ | Brighton ✅✅❌❌➖  
+• H2H: 20 desde 2011: 5V-6E-9D · 2.8 goles/partido · +2.5 en 60%  
+• Bajas: Nott'm Forest: 2 fuera, 0 duda (Nicolas Dominguez, Nicolo Savona); Brighton: 6 fuera, 3 duda (Olivier Boscagli, M. Junior Yalcouye, Zadok Yohanna)  
+• Favorito de las casas: Brighton @ 2.45  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.8: total +10.5 38% · Nott'm Forest +5.5 36% · Brighton +4.5 49%  
+Tarjetas 1.5 - 2.1: total +4.5 30% · Nott'm Forest +2.5 20% · Brighton +2.5 35%  
+Faltas 11.0 - 12.1: total +23.5 46% · Nott'm Forest +11.5 42% · Brighton +12.5 44%  
+Tiros a puerta 4.1 - 4.3: total +9.5 33% · Nott'm Forest +5.5 23% · Brighton +4.5 42%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Nott'm Forest + Menos de 5.5 tiros a puerta de Nott'm Forest + Menos de 5.5 córners de Nott'm Forest → prob. 41%, cuota justa 2.44 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Nott'm Forest + Menos de 5.5 tiros a puerta de Nott'm Forest + Menos de 5.5 córners de Nott'm Forest + Menos de 11.5 faltas de Nott'm Forest + Menos de 2.5 goles → prob. 14%, cuota justa 6.92  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.86 (producto de piernas) · prob. 41% · ventaja +17% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Nott'm Forest + Menos de 5.5 tiros a puerta de Nott'm Forest + Menos de 2.5 goles): cuota Unibet aprox. 3.87 (producto de piernas) · prob. 38% · ventaja +46% → 1 u en la banca de simulación  
+
+## Nott'm Forest vs Brighton — 05/12 · 18:30
+
+👀 candidata · 🏴 Premier League · **Menos de 12.5 córners** @ **1.20** (Unibet) · prob 79% vs casas 76% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 1.22)  
+1 30% · X 30% · 2 40%  
+1X 60% · X2 70% · 12 70%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 50%  
+Marcadores: 1-1 14% · 1-0 10% · 0-1 10% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Nott'm Forest ❌✅❌✅➖ | Brighton ✅✅❌❌➖  
+• H2H: 20 desde 2011: 5V-6E-9D · 2.8 goles/partido · +2.5 en 60%  
+• Bajas: Nott'm Forest: 2 fuera, 0 duda (Nicolas Dominguez, Nicolo Savona); Brighton: 6 fuera, 3 duda (Olivier Boscagli, M. Junior Yalcouye, Zadok Yohanna)  
+• Favorito de las casas: Brighton @ 2.45  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.8: total +10.5 38% · Nott'm Forest +5.5 36% · Brighton +4.5 49%  
+Tarjetas 1.5 - 2.1: total +4.5 30% · Nott'm Forest +2.5 20% · Brighton +2.5 35%  
+Faltas 11.0 - 12.1: total +23.5 46% · Nott'm Forest +11.5 42% · Brighton +12.5 44%  
+Tiros a puerta 4.1 - 4.3: total +9.5 33% · Nott'm Forest +5.5 23% · Brighton +4.5 42%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Nott'm Forest + Menos de 5.5 tiros a puerta de Nott'm Forest + Menos de 5.5 córners de Nott'm Forest → prob. 41%, cuota justa 2.44 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Nott'm Forest + Menos de 5.5 tiros a puerta de Nott'm Forest + Menos de 5.5 córners de Nott'm Forest + Menos de 11.5 faltas de Nott'm Forest + Menos de 2.5 goles → prob. 14%, cuota justa 6.92  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.86 (producto de piernas) · prob. 41% · ventaja +17% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Nott'm Forest + Menos de 5.5 tiros a puerta de Nott'm Forest + Menos de 2.5 goles): cuota Unibet aprox. 3.87 (producto de piernas) · prob. 38% · ventaja +46% → 1 u en la banca de simulación  
+
+## Nott'm Forest vs Brighton — 05/12 · 18:30
+
+👀 candidata · 🏴 Premier League · **Más de 3.5 córners de Nott'm Forest** @ **1.46** (Unibet) · prob 65% vs casas 63% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 1.22)  
+1 30% · X 30% · 2 40%  
+1X 60% · X2 70% · 12 70%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 50%  
+Marcadores: 1-1 14% · 1-0 10% · 0-1 10% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Nott'm Forest ❌✅❌✅➖ | Brighton ✅✅❌❌➖  
+• H2H: 20 desde 2011: 5V-6E-9D · 2.8 goles/partido · +2.5 en 60%  
+• Bajas: Nott'm Forest: 2 fuera, 0 duda (Nicolas Dominguez, Nicolo Savona); Brighton: 6 fuera, 3 duda (Olivier Boscagli, M. Junior Yalcouye, Zadok Yohanna)  
+• Favorito de las casas: Brighton @ 2.45  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.8: total +10.5 38% · Nott'm Forest +5.5 36% · Brighton +4.5 49%  
+Tarjetas 1.5 - 2.1: total +4.5 30% · Nott'm Forest +2.5 20% · Brighton +2.5 35%  
+Faltas 11.0 - 12.1: total +23.5 46% · Nott'm Forest +11.5 42% · Brighton +12.5 44%  
+Tiros a puerta 4.1 - 4.3: total +9.5 33% · Nott'm Forest +5.5 23% · Brighton +4.5 42%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Nott'm Forest + Menos de 5.5 tiros a puerta de Nott'm Forest + Menos de 5.5 córners de Nott'm Forest → prob. 41%, cuota justa 2.44 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Nott'm Forest + Menos de 5.5 tiros a puerta de Nott'm Forest + Menos de 5.5 córners de Nott'm Forest + Menos de 11.5 faltas de Nott'm Forest + Menos de 2.5 goles → prob. 14%, cuota justa 6.92  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.86 (producto de piernas) · prob. 41% · ventaja +17% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Nott'm Forest + Menos de 5.5 tiros a puerta de Nott'm Forest + Menos de 2.5 goles): cuota Unibet aprox. 3.87 (producto de piernas) · prob. 38% · ventaja +46% → 1 u en la banca de simulación  
+
+## Nott'm Forest vs Brighton — 05/12 · 18:30
+
+👀 candidata · 🏴 Premier League · **Menos de 8.5 córners de Nott'm Forest** @ **1.06** (Unibet) · prob 89% vs casas 87% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 1.22)  
+1 30% · X 30% · 2 40%  
+1X 60% · X2 70% · 12 70%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 50%  
+Marcadores: 1-1 14% · 1-0 10% · 0-1 10% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Nott'm Forest ❌✅❌✅➖ | Brighton ✅✅❌❌➖  
+• H2H: 20 desde 2011: 5V-6E-9D · 2.8 goles/partido · +2.5 en 60%  
+• Bajas: Nott'm Forest: 2 fuera, 0 duda (Nicolas Dominguez, Nicolo Savona); Brighton: 6 fuera, 3 duda (Olivier Boscagli, M. Junior Yalcouye, Zadok Yohanna)  
+• Favorito de las casas: Brighton @ 2.45  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.8: total +10.5 38% · Nott'm Forest +5.5 36% · Brighton +4.5 49%  
+Tarjetas 1.5 - 2.1: total +4.5 30% · Nott'm Forest +2.5 20% · Brighton +2.5 35%  
+Faltas 11.0 - 12.1: total +23.5 46% · Nott'm Forest +11.5 42% · Brighton +12.5 44%  
+Tiros a puerta 4.1 - 4.3: total +9.5 33% · Nott'm Forest +5.5 23% · Brighton +4.5 42%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Nott'm Forest + Menos de 5.5 tiros a puerta de Nott'm Forest + Menos de 5.5 córners de Nott'm Forest → prob. 41%, cuota justa 2.44 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Nott'm Forest + Menos de 5.5 tiros a puerta de Nott'm Forest + Menos de 5.5 córners de Nott'm Forest + Menos de 11.5 faltas de Nott'm Forest + Menos de 2.5 goles → prob. 14%, cuota justa 6.92  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.86 (producto de piernas) · prob. 41% · ventaja +17% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Nott'm Forest + Menos de 5.5 tiros a puerta de Nott'm Forest + Menos de 2.5 goles): cuota Unibet aprox. 3.87 (producto de piernas) · prob. 38% · ventaja +46% → 1 u en la banca de simulación  
+
+## St Mirren vs Hearts — 05/12 · 18:30
+
+👀 candidata · 🏴 Premiership escocesa · **Más de 8.5 córners** @ **1.37** (Unibet) · prob 68% vs casas 67% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 1.49)  
+1 14% · X 25% · 2 61%  
+1X 39% · X2 86% · 12 75%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 50%  
+Marcadores: 1-1 13% · 0-1 12% · 1-2 9% · 0-2 9%  
+🔎 **Claves**  
+• Forma: St Mirren ❌❌❌❌✅ | Hearts ➖❌✅✅✅  
+• H2H: 51 desde 2006: 12V-14E-25D · 2.6 goles/partido · +2.5 en 41%  
+• Bajas: St Mirren: 0 fuera, 3 duda; Hearts: 5 fuera, 2 duda (James Wilson, Stephen Kingsley, M. Fagan-Walcott)  
+• Favorito de las casas: Hearts @ 1.70  
+📐 **Estadísticas esperadas**  
+Córners 4.3 - 6.0: total +11.5 35% · St Mirren +6.5 18% · Hearts +5.5 52%  
+Tarjetas 2.4 - 1.8: total +4.5 42% · St Mirren +2.5 44% · Hearts +2.5 28%  
+Faltas 12.5 - 11.5: total +24.5 45% · St Mirren +12.5 48% · Hearts +12.5 37%  
+Tiros a puerta 3.5 - 5.2: total +9.5 37% · St Mirren +5.5 15% · Hearts +4.5 57%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de St Mirren + Menos de 6.5 córners de St Mirren + Menos de 2.5 tarjetas de Hearts → prob. 52%, cuota justa 1.91 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de St Mirren + Menos de 6.5 córners de St Mirren + Menos de 2.5 tarjetas de Hearts + Menos de 12.5 faltas de Hearts → prob. 36%, cuota justa 2.79  
+
+## St Mirren vs Hearts — 05/12 · 18:30
+
+👀 candidata · 🏴 Premiership escocesa · **Menos de 12.5 córners** @ **1.29** (Unibet) · prob 73% vs casas 71% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 1.49)  
+1 14% · X 25% · 2 61%  
+1X 39% · X2 86% · 12 75%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 50%  
+Marcadores: 1-1 13% · 0-1 12% · 1-2 9% · 0-2 9%  
+🔎 **Claves**  
+• Forma: St Mirren ❌❌❌❌✅ | Hearts ➖❌✅✅✅  
+• H2H: 51 desde 2006: 12V-14E-25D · 2.6 goles/partido · +2.5 en 41%  
+• Bajas: St Mirren: 0 fuera, 3 duda; Hearts: 5 fuera, 2 duda (James Wilson, Stephen Kingsley, M. Fagan-Walcott)  
+• Favorito de las casas: Hearts @ 1.70  
+📐 **Estadísticas esperadas**  
+Córners 4.3 - 6.0: total +11.5 35% · St Mirren +6.5 18% · Hearts +5.5 52%  
+Tarjetas 2.4 - 1.8: total +4.5 42% · St Mirren +2.5 44% · Hearts +2.5 28%  
+Faltas 12.5 - 11.5: total +24.5 45% · St Mirren +12.5 48% · Hearts +12.5 37%  
+Tiros a puerta 3.5 - 5.2: total +9.5 37% · St Mirren +5.5 15% · Hearts +4.5 57%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de St Mirren + Menos de 6.5 córners de St Mirren + Menos de 2.5 tarjetas de Hearts → prob. 52%, cuota justa 1.91 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de St Mirren + Menos de 6.5 córners de St Mirren + Menos de 2.5 tarjetas de Hearts + Menos de 12.5 faltas de Hearts → prob. 36%, cuota justa 2.79  
+
+## St Mirren vs Hearts — 05/12 · 18:30
+
+👀 candidata · 🏴 Premiership escocesa · **Más de 2.5 córners de St Mirren** @ **1.29** (Unibet) · prob 73% vs casas 71% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 1.49)  
+1 14% · X 25% · 2 61%  
+1X 39% · X2 86% · 12 75%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 50%  
+Marcadores: 1-1 13% · 0-1 12% · 1-2 9% · 0-2 9%  
+🔎 **Claves**  
+• Forma: St Mirren ❌❌❌❌✅ | Hearts ➖❌✅✅✅  
+• H2H: 51 desde 2006: 12V-14E-25D · 2.6 goles/partido · +2.5 en 41%  
+• Bajas: St Mirren: 0 fuera, 3 duda; Hearts: 5 fuera, 2 duda (James Wilson, Stephen Kingsley, M. Fagan-Walcott)  
+• Favorito de las casas: Hearts @ 1.70  
+📐 **Estadísticas esperadas**  
+Córners 4.3 - 6.0: total +11.5 35% · St Mirren +6.5 18% · Hearts +5.5 52%  
+Tarjetas 2.4 - 1.8: total +4.5 42% · St Mirren +2.5 44% · Hearts +2.5 28%  
+Faltas 12.5 - 11.5: total +24.5 45% · St Mirren +12.5 48% · Hearts +12.5 37%  
+Tiros a puerta 3.5 - 5.2: total +9.5 37% · St Mirren +5.5 15% · Hearts +4.5 57%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de St Mirren + Menos de 6.5 córners de St Mirren + Menos de 2.5 tarjetas de Hearts → prob. 52%, cuota justa 1.91 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de St Mirren + Menos de 6.5 córners de St Mirren + Menos de 2.5 tarjetas de Hearts + Menos de 12.5 faltas de Hearts → prob. 36%, cuota justa 2.79  
+
+## St Mirren vs Hearts — 05/12 · 18:30
+
+👀 candidata · 🏴 Premiership escocesa · **Menos de 5.5 córners de St Mirren** @ **1.30** (Unibet) · prob 71% vs casas 70% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 1.49)  
+1 14% · X 25% · 2 61%  
+1X 39% · X2 86% · 12 75%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 50%  
+Marcadores: 1-1 13% · 0-1 12% · 1-2 9% · 0-2 9%  
+🔎 **Claves**  
+• Forma: St Mirren ❌❌❌❌✅ | Hearts ➖❌✅✅✅  
+• H2H: 51 desde 2006: 12V-14E-25D · 2.6 goles/partido · +2.5 en 41%  
+• Bajas: St Mirren: 0 fuera, 3 duda; Hearts: 5 fuera, 2 duda (James Wilson, Stephen Kingsley, M. Fagan-Walcott)  
+• Favorito de las casas: Hearts @ 1.70  
+📐 **Estadísticas esperadas**  
+Córners 4.3 - 6.0: total +11.5 35% · St Mirren +6.5 18% · Hearts +5.5 52%  
+Tarjetas 2.4 - 1.8: total +4.5 42% · St Mirren +2.5 44% · Hearts +2.5 28%  
+Faltas 12.5 - 11.5: total +24.5 45% · St Mirren +12.5 48% · Hearts +12.5 37%  
+Tiros a puerta 3.5 - 5.2: total +9.5 37% · St Mirren +5.5 15% · Hearts +4.5 57%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de St Mirren + Menos de 6.5 córners de St Mirren + Menos de 2.5 tarjetas de Hearts → prob. 52%, cuota justa 1.91 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de St Mirren + Menos de 6.5 córners de St Mirren + Menos de 2.5 tarjetas de Hearts + Menos de 12.5 faltas de Hearts → prob. 36%, cuota justa 2.79  
+
+## St Mirren vs Hearts — 05/12 · 18:30
+
+👀 candidata · 🏴 Premiership escocesa · **Más de 4.5 córners de Hearts** @ **1.40** (Unibet) · prob 66% vs casas 65% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 1.49)  
+1 14% · X 25% · 2 61%  
+1X 39% · X2 86% · 12 75%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 50%  
+Marcadores: 1-1 13% · 0-1 12% · 1-2 9% · 0-2 9%  
+🔎 **Claves**  
+• Forma: St Mirren ❌❌❌❌✅ | Hearts ➖❌✅✅✅  
+• H2H: 51 desde 2006: 12V-14E-25D · 2.6 goles/partido · +2.5 en 41%  
+• Bajas: St Mirren: 0 fuera, 3 duda; Hearts: 5 fuera, 2 duda (James Wilson, Stephen Kingsley, M. Fagan-Walcott)  
+• Favorito de las casas: Hearts @ 1.70  
+📐 **Estadísticas esperadas**  
+Córners 4.3 - 6.0: total +11.5 35% · St Mirren +6.5 18% · Hearts +5.5 52%  
+Tarjetas 2.4 - 1.8: total +4.5 42% · St Mirren +2.5 44% · Hearts +2.5 28%  
+Faltas 12.5 - 11.5: total +24.5 45% · St Mirren +12.5 48% · Hearts +12.5 37%  
+Tiros a puerta 3.5 - 5.2: total +9.5 37% · St Mirren +5.5 15% · Hearts +4.5 57%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de St Mirren + Menos de 6.5 córners de St Mirren + Menos de 2.5 tarjetas de Hearts → prob. 52%, cuota justa 1.91 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de St Mirren + Menos de 6.5 córners de St Mirren + Menos de 2.5 tarjetas de Hearts + Menos de 12.5 faltas de Hearts → prob. 36%, cuota justa 2.79  
+
+## St Mirren vs Hearts — 05/12 · 18:30
+
+👀 candidata · 🏴 Premiership escocesa · **Menos de 7.5 córners de Hearts** @ **1.35** (Unibet) · prob 70% vs casas 68% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 1.49)  
+1 14% · X 25% · 2 61%  
+1X 39% · X2 86% · 12 75%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 50%  
+Marcadores: 1-1 13% · 0-1 12% · 1-2 9% · 0-2 9%  
+🔎 **Claves**  
+• Forma: St Mirren ❌❌❌❌✅ | Hearts ➖❌✅✅✅  
+• H2H: 51 desde 2006: 12V-14E-25D · 2.6 goles/partido · +2.5 en 41%  
+• Bajas: St Mirren: 0 fuera, 3 duda; Hearts: 5 fuera, 2 duda (James Wilson, Stephen Kingsley, M. Fagan-Walcott)  
+• Favorito de las casas: Hearts @ 1.70  
+📐 **Estadísticas esperadas**  
+Córners 4.3 - 6.0: total +11.5 35% · St Mirren +6.5 18% · Hearts +5.5 52%  
+Tarjetas 2.4 - 1.8: total +4.5 42% · St Mirren +2.5 44% · Hearts +2.5 28%  
+Faltas 12.5 - 11.5: total +24.5 45% · St Mirren +12.5 48% · Hearts +12.5 37%  
+Tiros a puerta 3.5 - 5.2: total +9.5 37% · St Mirren +5.5 15% · Hearts +4.5 57%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de St Mirren + Menos de 6.5 córners de St Mirren + Menos de 2.5 tarjetas de Hearts → prob. 52%, cuota justa 1.91 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de St Mirren + Menos de 6.5 córners de St Mirren + Menos de 2.5 tarjetas de Hearts + Menos de 12.5 faltas de Hearts → prob. 36%, cuota justa 2.79  
+
+## Villarreal vs Sociedad — 05/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 1.5 córners de Sociedad** @ **1.05** (Unibet) · prob 88% vs casas 86% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.03 - 1.30)  
+1 56% · X 25% · 2 19%  
+1X 81% · X2 44% · 12 75%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 64%  
+Marcadores: 1-1 10% · 2-1 10% · 2-0 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Villarreal ✅❌✅❌✅ | Sociedad ❌✅❌❌❌  
+• H2H: 34 desde 2005: 17V-8E-9D · 2.6 goles/partido · +2.5 en 53%  
+• Bajas: Villarreal: 1 fuera, 6 duda (Pau Navarro); Sociedad: 1 fuera, 2 duda (Jon Aramburu)  
+• Favorito de las casas: Villarreal @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.4: total +10.5 49% · Villarreal +5.5 55% · Sociedad +4.5 43%  
+Tarjetas 2.0 - 2.4: total +4.5 43% · Villarreal +2.5 32% · Sociedad +2.5 42%  
+Faltas 9.8 - 11.1: total +25.5 17% · Villarreal +12.5 20% · Sociedad +12.5 33%  
+Tiros a puerta 6.4 - 4.0: total +9.5 57% · Villarreal +5.5 59% · Sociedad +4.5 37%  
+🧩 Crear apuesta: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Villarreal + Más de 2.5 goles → prob. 38%, cuota justa 2.61 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Villarreal + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Sociedad + Menos de 4.5 córners de Sociedad → prob. 14%, cuota justa 7.33  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Villarreal + Menos de 4.5 tiros a puerta de Sociedad + Menos de 4.5 córners de Sociedad): cuota Unibet aprox. 4.77 (producto de piernas) · prob. 27% · ventaja +31% → 1 u en la banca de simulación  
+
+## Villarreal vs Sociedad — 05/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 4.5 córners de Sociedad** @ **1.70** (Unibet) · prob 56% vs casas 54% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.03 - 1.30)  
+1 56% · X 25% · 2 19%  
+1X 81% · X2 44% · 12 75%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 64%  
+Marcadores: 1-1 10% · 2-1 10% · 2-0 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Villarreal ✅❌✅❌✅ | Sociedad ❌✅❌❌❌  
+• H2H: 34 desde 2005: 17V-8E-9D · 2.6 goles/partido · +2.5 en 53%  
+• Bajas: Villarreal: 1 fuera, 6 duda (Pau Navarro); Sociedad: 1 fuera, 2 duda (Jon Aramburu)  
+• Favorito de las casas: Villarreal @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.4: total +10.5 49% · Villarreal +5.5 55% · Sociedad +4.5 43%  
+Tarjetas 2.0 - 2.4: total +4.5 43% · Villarreal +2.5 32% · Sociedad +2.5 42%  
+Faltas 9.8 - 11.1: total +25.5 17% · Villarreal +12.5 20% · Sociedad +12.5 33%  
+Tiros a puerta 6.4 - 4.0: total +9.5 57% · Villarreal +5.5 59% · Sociedad +4.5 37%  
+🧩 Crear apuesta: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Villarreal + Más de 2.5 goles → prob. 38%, cuota justa 2.61 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Villarreal + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Sociedad + Menos de 4.5 córners de Sociedad → prob. 14%, cuota justa 7.33  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Villarreal + Menos de 4.5 tiros a puerta de Sociedad + Menos de 4.5 córners de Sociedad): cuota Unibet aprox. 4.77 (producto de piernas) · prob. 27% · ventaja +31% → 1 u en la banca de simulación  
+
+## Villarreal vs Sociedad — 05/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 7.5 córners** @ **1.17** (Unibet) · prob 80% vs casas 78% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.03 - 1.30)  
+1 56% · X 25% · 2 19%  
+1X 81% · X2 44% · 12 75%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 64%  
+Marcadores: 1-1 10% · 2-1 10% · 2-0 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Villarreal ✅❌✅❌✅ | Sociedad ❌✅❌❌❌  
+• H2H: 34 desde 2005: 17V-8E-9D · 2.6 goles/partido · +2.5 en 53%  
+• Bajas: Villarreal: 1 fuera, 6 duda (Pau Navarro); Sociedad: 1 fuera, 2 duda (Jon Aramburu)  
+• Favorito de las casas: Villarreal @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.4: total +10.5 49% · Villarreal +5.5 55% · Sociedad +4.5 43%  
+Tarjetas 2.0 - 2.4: total +4.5 43% · Villarreal +2.5 32% · Sociedad +2.5 42%  
+Faltas 9.8 - 11.1: total +25.5 17% · Villarreal +12.5 20% · Sociedad +12.5 33%  
+Tiros a puerta 6.4 - 4.0: total +9.5 57% · Villarreal +5.5 59% · Sociedad +4.5 37%  
+🧩 Crear apuesta: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Villarreal + Más de 2.5 goles → prob. 38%, cuota justa 2.61 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Villarreal + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Sociedad + Menos de 4.5 córners de Sociedad → prob. 14%, cuota justa 7.33  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Villarreal + Menos de 4.5 tiros a puerta de Sociedad + Menos de 4.5 córners de Sociedad): cuota Unibet aprox. 4.77 (producto de piernas) · prob. 27% · ventaja +31% → 1 u en la banca de simulación  
+
+## Villarreal vs Sociedad — 05/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 13.5 córners** @ **1.20** (Unibet) · prob 78% vs casas 76% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.03 - 1.30)  
+1 56% · X 25% · 2 19%  
+1X 81% · X2 44% · 12 75%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 64%  
+Marcadores: 1-1 10% · 2-1 10% · 2-0 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Villarreal ✅❌✅❌✅ | Sociedad ❌✅❌❌❌  
+• H2H: 34 desde 2005: 17V-8E-9D · 2.6 goles/partido · +2.5 en 53%  
+• Bajas: Villarreal: 1 fuera, 6 duda (Pau Navarro); Sociedad: 1 fuera, 2 duda (Jon Aramburu)  
+• Favorito de las casas: Villarreal @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.4: total +10.5 49% · Villarreal +5.5 55% · Sociedad +4.5 43%  
+Tarjetas 2.0 - 2.4: total +4.5 43% · Villarreal +2.5 32% · Sociedad +2.5 42%  
+Faltas 9.8 - 11.1: total +25.5 17% · Villarreal +12.5 20% · Sociedad +12.5 33%  
+Tiros a puerta 6.4 - 4.0: total +9.5 57% · Villarreal +5.5 59% · Sociedad +4.5 37%  
+🧩 Crear apuesta: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Villarreal + Más de 2.5 goles → prob. 38%, cuota justa 2.61 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Villarreal + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Sociedad + Menos de 4.5 córners de Sociedad → prob. 14%, cuota justa 7.33  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Villarreal + Menos de 4.5 tiros a puerta de Sociedad + Menos de 4.5 córners de Sociedad): cuota Unibet aprox. 4.77 (producto de piernas) · prob. 27% · ventaja +31% → 1 u en la banca de simulación  
+
+## Villarreal vs Sociedad — 05/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 5.5 córners de Villarreal** @ **1.74** (Unibet) · prob 54% vs casas 53% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.03 - 1.30)  
+1 56% · X 25% · 2 19%  
+1X 81% · X2 44% · 12 75%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 64%  
+Marcadores: 1-1 10% · 2-1 10% · 2-0 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Villarreal ✅❌✅❌✅ | Sociedad ❌✅❌❌❌  
+• H2H: 34 desde 2005: 17V-8E-9D · 2.6 goles/partido · +2.5 en 53%  
+• Bajas: Villarreal: 1 fuera, 6 duda (Pau Navarro); Sociedad: 1 fuera, 2 duda (Jon Aramburu)  
+• Favorito de las casas: Villarreal @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.4: total +10.5 49% · Villarreal +5.5 55% · Sociedad +4.5 43%  
+Tarjetas 2.0 - 2.4: total +4.5 43% · Villarreal +2.5 32% · Sociedad +2.5 42%  
+Faltas 9.8 - 11.1: total +25.5 17% · Villarreal +12.5 20% · Sociedad +12.5 33%  
+Tiros a puerta 6.4 - 4.0: total +9.5 57% · Villarreal +5.5 59% · Sociedad +4.5 37%  
+🧩 Crear apuesta: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Villarreal + Más de 2.5 goles → prob. 38%, cuota justa 2.61 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Villarreal + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Sociedad + Menos de 4.5 córners de Sociedad → prob. 14%, cuota justa 7.33  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Villarreal + Menos de 4.5 tiros a puerta de Sociedad + Menos de 4.5 córners de Sociedad): cuota Unibet aprox. 4.77 (producto de piernas) · prob. 27% · ventaja +31% → 1 u en la banca de simulación  
+
+## Villarreal vs Sociedad — 05/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 9.5 córners de Villarreal** @ **1.10** (Unibet) · prob 84% vs casas 83% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.03 - 1.30)  
+1 56% · X 25% · 2 19%  
+1X 81% · X2 44% · 12 75%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 64%  
+Marcadores: 1-1 10% · 2-1 10% · 2-0 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Villarreal ✅❌✅❌✅ | Sociedad ❌✅❌❌❌  
+• H2H: 34 desde 2005: 17V-8E-9D · 2.6 goles/partido · +2.5 en 53%  
+• Bajas: Villarreal: 1 fuera, 6 duda (Pau Navarro); Sociedad: 1 fuera, 2 duda (Jon Aramburu)  
+• Favorito de las casas: Villarreal @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.4: total +10.5 49% · Villarreal +5.5 55% · Sociedad +4.5 43%  
+Tarjetas 2.0 - 2.4: total +4.5 43% · Villarreal +2.5 32% · Sociedad +2.5 42%  
+Faltas 9.8 - 11.1: total +25.5 17% · Villarreal +12.5 20% · Sociedad +12.5 33%  
+Tiros a puerta 6.4 - 4.0: total +9.5 57% · Villarreal +5.5 59% · Sociedad +4.5 37%  
+🧩 Crear apuesta: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Villarreal + Más de 2.5 goles → prob. 38%, cuota justa 2.61 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 25.5 faltas + Menos de 2.5 tarjetas de Villarreal + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Sociedad + Menos de 4.5 córners de Sociedad → prob. 14%, cuota justa 7.33  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Villarreal + Menos de 4.5 tiros a puerta de Sociedad + Menos de 4.5 córners de Sociedad): cuota Unibet aprox. 4.77 (producto de piernas) · prob. 27% · ventaja +31% → 1 u en la banca de simulación  
+
+## Andorra vs Oviedo — 05/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 8.5 córners** @ **1.43** (Unibet) · prob 62% vs casas 64% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.27 - 1.28)  
+1 38% · X 30% · 2 32%  
+1X 68% · X2 62% · 12 70%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 0-1 9% · 1-0 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Andorra ❌➖❌❌❌ | Oviedo ❌✅❌❌➖  
+• H2H: 4 desde 2022: 3V-0E-1D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Andorra: sin bajas; Oviedo: sin bajas  
+• Favorito de las casas: Andorra @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 3.7: total +9.5 47% · Andorra +5.5 49% · Oviedo +4.5 32%  
+Tarjetas 2.6 - 3.1: total +6.5 35% · Andorra +2.5 49% · Oviedo +3.5 38%  
+Faltas 14.1 - 14.6: total +26.5 63% · Andorra +13.5 54% · Oviedo +13.5 59%  
+Tiros a puerta 5.5 - 3.7: total +8.5 56% · Andorra +5.5 46% · Oviedo +4.5 32%  
+🧩 Crear apuesta: Menos de 4.5 córners de Oviedo + Menos de 4.5 tiros a puerta de Oviedo + Menos de 6.5 tarjetas → prob. 31%, cuota justa 3.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Oviedo + Menos de 4.5 tiros a puerta de Oviedo + Menos de 6.5 tarjetas + Más de 26.5 faltas → prob. 18%, cuota justa 5.51  
+
+## Andorra vs Oviedo — 05/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 10.5 córners** @ **1.64** (Unibet) · prob 60% vs casas 56% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.27 - 1.28)  
+1 38% · X 30% · 2 32%  
+1X 68% · X2 62% · 12 70%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 0-1 9% · 1-0 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Andorra ❌➖❌❌❌ | Oviedo ❌✅❌❌➖  
+• H2H: 4 desde 2022: 3V-0E-1D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Andorra: sin bajas; Oviedo: sin bajas  
+• Favorito de las casas: Andorra @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 3.7: total +9.5 47% · Andorra +5.5 49% · Oviedo +4.5 32%  
+Tarjetas 2.6 - 3.1: total +6.5 35% · Andorra +2.5 49% · Oviedo +3.5 38%  
+Faltas 14.1 - 14.6: total +26.5 63% · Andorra +13.5 54% · Oviedo +13.5 59%  
+Tiros a puerta 5.5 - 3.7: total +8.5 56% · Andorra +5.5 46% · Oviedo +4.5 32%  
+🧩 Crear apuesta: Menos de 4.5 córners de Oviedo + Menos de 4.5 tiros a puerta de Oviedo + Menos de 6.5 tarjetas → prob. 31%, cuota justa 3.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Oviedo + Menos de 4.5 tiros a puerta de Oviedo + Menos de 6.5 tarjetas + Más de 26.5 faltas → prob. 18%, cuota justa 5.51  
+
+## Andorra vs Oviedo — 05/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 3.5 córners de Oviedo** @ **1.55** (Unibet) · prob 54% vs casas 59% · ventaja -17%
+
+- ❌ Valor: ventaja -17% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.27 - 1.28)  
+1 38% · X 30% · 2 32%  
+1X 68% · X2 62% · 12 70%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 0-1 9% · 1-0 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Andorra ❌➖❌❌❌ | Oviedo ❌✅❌❌➖  
+• H2H: 4 desde 2022: 3V-0E-1D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Andorra: sin bajas; Oviedo: sin bajas  
+• Favorito de las casas: Andorra @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 3.7: total +9.5 47% · Andorra +5.5 49% · Oviedo +4.5 32%  
+Tarjetas 2.6 - 3.1: total +6.5 35% · Andorra +2.5 49% · Oviedo +3.5 38%  
+Faltas 14.1 - 14.6: total +26.5 63% · Andorra +13.5 54% · Oviedo +13.5 59%  
+Tiros a puerta 5.5 - 3.7: total +8.5 56% · Andorra +5.5 46% · Oviedo +4.5 32%  
+🧩 Crear apuesta: Menos de 4.5 córners de Oviedo + Menos de 4.5 tiros a puerta de Oviedo + Menos de 6.5 tarjetas → prob. 31%, cuota justa 3.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Oviedo + Menos de 4.5 tiros a puerta de Oviedo + Menos de 6.5 tarjetas + Más de 26.5 faltas → prob. 18%, cuota justa 5.51  
+
+## Andorra vs Oviedo — 05/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 3.5 córners de Oviedo** @ **2.20** (Unibet) · prob 46% vs casas 41% · ventaja +2%
+
+- ❌ Valor: ventaja +2% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.27 - 1.28)  
+1 38% · X 30% · 2 32%  
+1X 68% · X2 62% · 12 70%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 0-1 9% · 1-0 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Andorra ❌➖❌❌❌ | Oviedo ❌✅❌❌➖  
+• H2H: 4 desde 2022: 3V-0E-1D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Andorra: sin bajas; Oviedo: sin bajas  
+• Favorito de las casas: Andorra @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 3.7: total +9.5 47% · Andorra +5.5 49% · Oviedo +4.5 32%  
+Tarjetas 2.6 - 3.1: total +6.5 35% · Andorra +2.5 49% · Oviedo +3.5 38%  
+Faltas 14.1 - 14.6: total +26.5 63% · Andorra +13.5 54% · Oviedo +13.5 59%  
+Tiros a puerta 5.5 - 3.7: total +8.5 56% · Andorra +5.5 46% · Oviedo +4.5 32%  
+🧩 Crear apuesta: Menos de 4.5 córners de Oviedo + Menos de 4.5 tiros a puerta de Oviedo + Menos de 6.5 tarjetas → prob. 31%, cuota justa 3.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Oviedo + Menos de 4.5 tiros a puerta de Oviedo + Menos de 6.5 tarjetas + Más de 26.5 faltas → prob. 18%, cuota justa 5.51  
+
+## Andorra vs Oviedo — 05/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 4.5 córners de Andorra** @ **1.48** (Unibet) · prob 62% vs casas 61% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.27 - 1.28)  
+1 38% · X 30% · 2 32%  
+1X 68% · X2 62% · 12 70%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 0-1 9% · 1-0 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Andorra ❌➖❌❌❌ | Oviedo ❌✅❌❌➖  
+• H2H: 4 desde 2022: 3V-0E-1D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Andorra: sin bajas; Oviedo: sin bajas  
+• Favorito de las casas: Andorra @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 3.7: total +9.5 47% · Andorra +5.5 49% · Oviedo +4.5 32%  
+Tarjetas 2.6 - 3.1: total +6.5 35% · Andorra +2.5 49% · Oviedo +3.5 38%  
+Faltas 14.1 - 14.6: total +26.5 63% · Andorra +13.5 54% · Oviedo +13.5 59%  
+Tiros a puerta 5.5 - 3.7: total +8.5 56% · Andorra +5.5 46% · Oviedo +4.5 32%  
+🧩 Crear apuesta: Menos de 4.5 córners de Oviedo + Menos de 4.5 tiros a puerta de Oviedo + Menos de 6.5 tarjetas → prob. 31%, cuota justa 3.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Oviedo + Menos de 4.5 tiros a puerta de Oviedo + Menos de 6.5 tarjetas + Más de 26.5 faltas → prob. 18%, cuota justa 5.51  
+
+## Andorra vs Oviedo — 05/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 7.5 córners de Andorra** @ **1.25** (Unibet) · prob 73% vs casas 72% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.27 - 1.28)  
 1 38% · X 30% · 2 32%  

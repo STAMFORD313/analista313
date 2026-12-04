@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 04/12/2026 18:34 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 04/12/2026 18:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## trisedmice vs Buu — 04/12 · 18:44
 
@@ -58,6 +58,25 @@ Hándicap chevare: −1.5 37% · −2.5 25%
 • Liga: Super Lig  
 • Unibet: 1 2.28 · X 5.00 · 2 1.98 (sin margen 38%/17%/44%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.28 (+16%) · Paf España 2.28 (+16%)  
+
+## pikalicaaa vs Sena — 04/12 · 18:59
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana Sena** @ **1.90** (Unibet) · prob 57% vs casas 46% · ventaja +8%
+
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 91.793 partidos)  
+Goles esperados: pikalicaaa 2.45 · Sena 3.08  
+Ganador: pikalicaaa 24% · empate 19% · Sena 57%  
+Total: más de 5.5 goles 48% · menos 52%  
+Hándicap Sena: −1.5 35% · −2.5 21%  
+🔎 **Claves**  
+• Forma: pikalicaaa ❌❌❌❌✅ | Sena ✅✅✅✅❌  
+• Partidos: pikalicaaa 987 | Sena 1068  
+• Liga: Champions League A  
+• Unibet: 1 2.40 · X 5.00 · 2 1.90 (sin margen 36%/17%/46%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.90 (+8%) · Paf España 1.90 (+8%)  
 
 ## Buu vs Lufy — 04/12 · 19:02
 
