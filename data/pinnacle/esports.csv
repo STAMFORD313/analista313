@@ -1783,58 +1783,58 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1641624569,2026-12-04 15:00:00+00:00,Dota 2 - DreamLeague,1W,CyberHero,moneyline,,1.1406,5.73,,,,2026-12-04 14:34:17.409659+00:00
 1641624569,2026-12-04 15:00:00+00:00,Dota 2 - DreamLeague,1W,CyberHero,spread,-1.5,1.5848,2.44,,,,2026-12-04 14:34:17.409659+00:00
 1641624569,2026-12-04 15:00:00+00:00,Dota 2 - DreamLeague,1W,CyberHero,total,2.5,,,,2.66,1.4444,2026-12-04 14:34:17.409659+00:00
-1641624626,2026-12-04 22:00:00+00:00,CS2 - ESL Challenger League South America,DENDELE,Procyon,moneyline,,1.0425,8.31,,,,2026-12-04 15:34:57.430594+00:00
-1641624626,2026-12-04 22:00:00+00:00,CS2 - ESL Challenger League South America,DENDELE,Procyon,spread,-1.5,1.2915,3.33,,,,2026-12-04 15:34:57.430594+00:00
-1641624626,2026-12-04 22:00:00+00:00,CS2 - ESL Challenger League South America,DENDELE,Procyon,total,2.5,,,,3.65,1.2439,2026-12-04 15:34:57.430594+00:00
-1641630997,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Yellow Submarine,LGD,moneyline,,3.33,1.3413,,,,2026-12-04 15:34:57.430594+00:00
-1641630997,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Yellow Submarine,LGD,spread,1.5,1.7299,2.17,,,,2026-12-04 15:34:57.430594+00:00
-1641630997,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Yellow Submarine,LGD,total,2.5,,,,2.1,1.7042,2026-12-04 15:34:57.430594+00:00
-1641631026,2026-12-04 23:00:00+00:00,Valorant - Americas Kickoff: Brazil Qualifier,Solid,Mafiosos,moneyline,,1.1767,4.32,,,,2026-12-04 15:34:57.430594+00:00
-1641631026,2026-12-04 23:00:00+00:00,Valorant - Americas Kickoff: Brazil Qualifier,Solid,Mafiosos,spread,-1.5,1.7407,2.05,,,,2026-12-04 15:34:57.430594+00:00
-1641631026,2026-12-04 23:00:00+00:00,Valorant - Americas Kickoff: Brazil Qualifier,Solid,Mafiosos,total,2.5,,,,2.42,1.5348,2026-12-04 15:34:57.430594+00:00
-1641369587,2026-12-04 18:00:00+00:00,Call of Duty - Kick Off Classic,Miami Heretics,G2 Minnesota,moneyline,,1.3584,2.9,,,,2026-12-04 15:34:57.430594+00:00
-1641624624,2026-12-04 22:00:00+00:00,CS2 - ESL Challenger League South America,Turma do Pagode,BESTIA,moneyline,,3.57,1.2545,,,,2026-12-04 15:34:57.430594+00:00
-1641624624,2026-12-04 22:00:00+00:00,CS2 - ESL Challenger League South America,Turma do Pagode,BESTIA,spread,1.5,1.8403,1.9259,,,,2026-12-04 15:34:57.430594+00:00
-1641624624,2026-12-04 22:00:00+00:00,CS2 - ESL Challenger League South America,Turma do Pagode,BESTIA,total,2.5,,,,2.3,1.5882,2026-12-04 15:34:57.430594+00:00
-1641376889,2026-12-04 21:00:00+00:00,Call of Duty - Kick Off Classic,Riyadh Falcons,Vancouver Surge,moneyline,,1.2618,3.39,,,,2026-12-04 15:34:57.430594+00:00
-1641619025,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Tidebound,Froglings,moneyline,,2.23,1.6944,,,,2026-12-04 15:34:57.430594+00:00
-1641619025,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Tidebound,Froglings,spread,1.5,1.3922,3.07,,,,2026-12-04 15:34:57.430594+00:00
-1641619025,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Tidebound,Froglings,total,2.5,,,,1.9174,1.8547,2026-12-04 15:34:57.430594+00:00
-1641631005,2026-12-05 16:00:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,Mandatory,CGN,moneyline,,1.8929,1.8772,,,,2026-12-04 15:34:57.430594+00:00
-1641631005,2026-12-05 16:00:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,Mandatory,CGN,spread,1.5,1.4132,2.77,,,,2026-12-04 15:34:57.430594+00:00
-1641631005,2026-12-05 16:00:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,Mandatory,CGN,total,4.5,,,,2.57,1.4762,2026-12-04 15:34:57.430594+00:00
-1641619064,2026-12-04 22:00:00+00:00,CS2 - ESL Challenger League South America,RED Canids Academy,Isurus,moneyline,,2.91,1.3759,,,,2026-12-04 15:34:57.430594+00:00
-1641619064,2026-12-04 22:00:00+00:00,CS2 - ESL Challenger League South America,RED Canids Academy,Isurus,spread,1.5,1.6452,2.2,,,,2026-12-04 15:34:57.430594+00:00
-1641619064,2026-12-04 22:00:00+00:00,CS2 - ESL Challenger League South America,RED Canids Academy,Isurus,total,2.5,,,,2.16,1.6711,2026-12-04 15:34:57.430594+00:00
-1641631001,2026-12-05 22:00:00+00:00,Valorant - Americas Kickoff: LATAM South Qualifier,University War,EL LEGADO,moneyline,,3.09,1.3344,,,,2026-12-04 15:34:57.430594+00:00
-1641631001,2026-12-05 22:00:00+00:00,Valorant - Americas Kickoff: LATAM South Qualifier,University War,EL LEGADO,spread,1.5,1.6897,2.13,,,,2026-12-04 15:34:57.430594+00:00
-1641631001,2026-12-05 22:00:00+00:00,Valorant - Americas Kickoff: LATAM South Qualifier,University War,EL LEGADO,total,2.5,,,,2.14,1.6849,2026-12-04 15:34:57.430594+00:00
-1641376888,2026-12-04 21:00:00+00:00,Call of Duty - Kick Off Classic,OpTic Texas,OMiT Brooklyn,moneyline,,1.1,5.31,,,,2026-12-04 15:34:57.430594+00:00
-1641369588,2026-12-04 18:00:00+00:00,Call of Duty - Kick Off Classic,Paris Gentle Mates,Huntsmen,moneyline,,1.0481,7.09,,,,2026-12-04 15:34:57.430594+00:00
-1641369590,2026-12-04 22:30:00+00:00,Call of Duty - Kick Off Classic,Los Angeles Thieves,Carolina Royal Ravens,moneyline,,1.0667,6.27,,,,2026-12-04 15:34:57.430594+00:00
-1641374558,2026-12-04 22:30:00+00:00,Call of Duty - Kick Off Classic,FaZe Vegas,Gentle Green,moneyline,,1.04,7.56,,,,2026-12-04 15:34:57.430594+00:00
-1641624630,2026-12-05 00:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Oafs,Shopify Rebellion Black,moneyline,,2.83,1.4505,,,,2026-12-04 15:34:57.430594+00:00
-1641624630,2026-12-05 00:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Oafs,Shopify Rebellion Black,spread,1.5,1.5814,2.45,,,,2026-12-04 15:34:57.430594+00:00
-1641624630,2026-12-05 00:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Oafs,Shopify Rebellion Black,total,2.5,,,,2.09,1.7812,2026-12-04 15:34:57.430594+00:00
 1641631004,2026-12-04 16:00:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,F9 EICAR,Barca,moneyline,,4.22,1.1845,,,,2026-12-04 15:34:57.430594+00:00
 1641631004,2026-12-04 16:00:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,F9 EICAR,Barca,spread,1.5,2.46,1.5155,,,,2026-12-04 15:34:57.430594+00:00
 1641631004,2026-12-04 16:00:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,F9 EICAR,Barca,total,3.5,,,,1.5051,2.49,2026-12-04 15:34:57.430594+00:00
-1641624591,2026-12-04 22:00:00+00:00,Valorant - Americas Kickoff: NA Qualifier,YFP,ENVY,moneyline,,2.28,1.6623,,,,2026-12-04 15:34:57.430594+00:00
-1641624591,2026-12-04 22:00:00+00:00,Valorant - Americas Kickoff: NA Qualifier,YFP,ENVY,spread,1.5,1.3484,3.29,,,,2026-12-04 15:34:57.430594+00:00
-1641624591,2026-12-04 22:00:00+00:00,Valorant - Americas Kickoff: NA Qualifier,YFP,ENVY,total,2.5,,,,1.7812,2.1,2026-12-04 15:34:57.430594+00:00
-1641624571,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Inner Circle,Resilience,moneyline,,2.63,1.5128,,,,2026-12-04 15:34:57.430594+00:00
-1641624571,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Inner Circle,Resilience,spread,1.5,1.5102,2.63,,,,2026-12-04 15:34:57.430594+00:00
-1641624571,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Inner Circle,Resilience,total,2.5,,,,1.9709,1.8065,2026-12-04 15:34:57.430594+00:00
-1641624570,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Yandex,PVISION,moneyline,,1.9901,1.8621,,,,2026-12-04 15:34:57.430594+00:00
-1641624570,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Yandex,PVISION,spread,1.5,1.3185,3.47,,,,2026-12-04 15:34:57.430594+00:00
-1641624570,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Yandex,PVISION,total,2.5,,,,1.9009,1.8696,2026-12-04 15:34:57.430594+00:00
-1641369589,2026-12-04 19:30:00+00:00,Call of Duty - Kick Off Classic,Cloud9 New York,M80 Boston,moneyline,,1.5917,2.25,,,,2026-12-04 15:34:57.430594+00:00
-1641409823,2026-12-04 20:00:00+00:00,Valorant - Americas Kickoff: Brazil Qualifier,Elevate,2GAME,moneyline,,2.86,1.3876,,,,2026-12-04 15:34:57.430594+00:00
-1641409823,2026-12-04 20:00:00+00:00,Valorant - Americas Kickoff: Brazil Qualifier,Elevate,2GAME,spread,1.5,1.6211,2.24,,,,2026-12-04 15:34:57.430594+00:00
-1641409823,2026-12-04 20:00:00+00:00,Valorant - Americas Kickoff: Brazil Qualifier,Elevate,2GAME,total,2.5,,,,2.09,1.7194,2026-12-04 15:34:57.430594+00:00
-1641624582,2026-12-05 10:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,QT DIG,SCARZ,moneyline,,1.5025,2.5,,,,2026-12-04 15:34:57.430594+00:00
-1641624582,2026-12-05 10:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,QT DIG,SCARZ,spread,-1.5,2.43,1.5291,,,,2026-12-04 15:34:57.430594+00:00
-1641624582,2026-12-05 10:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,QT DIG,SCARZ,total,2.5,,,,2.03,1.7634,2026-12-04 15:34:57.430594+00:00
-1641577202,2026-12-05 07:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,REJECT,MURASH,moneyline,,2.06,1.7407,,,,2026-12-04 15:34:57.430594+00:00
-1641577202,2026-12-05 07:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,REJECT,MURASH,spread,1.5,1.3521,3.01,,,,2026-12-04 15:34:57.430594+00:00
-1641577202,2026-12-05 07:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,REJECT,MURASH,total,2.5,,,,1.9524,1.8264,2026-12-04 15:34:57.430594+00:00
+1641631005,2026-12-05 16:00:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,Mandatory,CGN,moneyline,,1.8929,1.8772,,,,2026-12-04 16:05:02.089734+00:00
+1641631005,2026-12-05 16:00:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,Mandatory,CGN,spread,1.5,1.4132,2.77,,,,2026-12-04 16:05:02.089734+00:00
+1641631005,2026-12-05 16:00:00+00:00,Valorant - EMEA Kickoff: Europe Qualifier,Mandatory,CGN,total,4.5,,,,2.57,1.4762,2026-12-04 16:05:02.089734+00:00
+1641619025,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Tidebound,Froglings,moneyline,,2.23,1.6944,,,,2026-12-04 16:05:02.089734+00:00
+1641619025,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Tidebound,Froglings,spread,1.5,1.3922,3.07,,,,2026-12-04 16:05:02.089734+00:00
+1641619025,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Tidebound,Froglings,total,2.5,,,,1.9174,1.8547,2026-12-04 16:05:02.089734+00:00
+1641624570,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Yandex,PVISION,moneyline,,1.9901,1.8696,,,,2026-12-04 16:05:02.089734+00:00
+1641624570,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Yandex,PVISION,spread,1.5,1.3205,3.46,,,,2026-12-04 16:05:02.089734+00:00
+1641624570,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Yandex,PVISION,total,2.5,,,,1.9009,1.8696,2026-12-04 16:05:02.089734+00:00
+1641624624,2026-12-04 22:00:00+00:00,CS2 - ESL Challenger League South America,Turma do Pagode,BESTIA,moneyline,,3.57,1.2545,,,,2026-12-04 16:05:02.089734+00:00
+1641624624,2026-12-04 22:00:00+00:00,CS2 - ESL Challenger League South America,Turma do Pagode,BESTIA,spread,1.5,1.8403,1.9259,,,,2026-12-04 16:05:02.089734+00:00
+1641624624,2026-12-04 22:00:00+00:00,CS2 - ESL Challenger League South America,Turma do Pagode,BESTIA,total,2.5,,,,2.3,1.5882,2026-12-04 16:05:02.089734+00:00
+1641374558,2026-12-04 22:30:00+00:00,Call of Duty - Kick Off Classic,FaZe Vegas,Gentle Green,moneyline,,1.04,7.56,,,,2026-12-04 16:05:02.089734+00:00
+1641624582,2026-12-05 10:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,QT DIG,SCARZ,moneyline,,1.5025,2.5,,,,2026-12-04 16:05:02.089734+00:00
+1641624582,2026-12-05 10:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,QT DIG,SCARZ,spread,-1.5,2.43,1.5291,,,,2026-12-04 16:05:02.089734+00:00
+1641624582,2026-12-05 10:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,QT DIG,SCARZ,total,2.5,,,,2.03,1.7634,2026-12-04 16:05:02.089734+00:00
+1641577202,2026-12-05 07:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,REJECT,MURASH,moneyline,,2.06,1.7407,,,,2026-12-04 16:05:02.089734+00:00
+1641577202,2026-12-05 07:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,REJECT,MURASH,spread,1.5,1.3521,3.01,,,,2026-12-04 16:05:02.089734+00:00
+1641577202,2026-12-05 07:00:00+00:00,Valorant - Pacific Kickoff: Japan Qualifier,REJECT,MURASH,total,2.5,,,,1.9524,1.8264,2026-12-04 16:05:02.089734+00:00
+1641376888,2026-12-04 21:00:00+00:00,Call of Duty - Kick Off Classic,OpTic Texas,OMiT Brooklyn,moneyline,,1.1,5.31,,,,2026-12-04 16:05:02.089734+00:00
+1641376889,2026-12-04 21:00:00+00:00,Call of Duty - Kick Off Classic,Riyadh Falcons,Vancouver Surge,moneyline,,1.2618,3.39,,,,2026-12-04 16:05:02.089734+00:00
+1641624591,2026-12-04 22:00:00+00:00,Valorant - Americas Kickoff: NA Qualifier,YFP,ENVY,moneyline,,2.28,1.6623,,,,2026-12-04 16:05:02.089734+00:00
+1641624591,2026-12-04 22:00:00+00:00,Valorant - Americas Kickoff: NA Qualifier,YFP,ENVY,spread,1.5,1.3448,3.31,,,,2026-12-04 16:05:02.089734+00:00
+1641624591,2026-12-04 22:00:00+00:00,Valorant - Americas Kickoff: NA Qualifier,YFP,ENVY,total,2.5,,,,1.7692,2.11,2026-12-04 16:05:02.089734+00:00
+1641369587,2026-12-04 18:00:00+00:00,Call of Duty - Kick Off Classic,Miami Heretics,G2 Minnesota,moneyline,,1.3584,2.9,,,,2026-12-04 16:05:02.089734+00:00
+1641619064,2026-12-04 22:00:00+00:00,CS2 - ESL Challenger League South America,RED Canids Academy,Isurus,moneyline,,2.91,1.3759,,,,2026-12-04 16:05:02.089734+00:00
+1641619064,2026-12-04 22:00:00+00:00,CS2 - ESL Challenger League South America,RED Canids Academy,Isurus,spread,1.5,1.6452,2.2,,,,2026-12-04 16:05:02.089734+00:00
+1641619064,2026-12-04 22:00:00+00:00,CS2 - ESL Challenger League South America,RED Canids Academy,Isurus,total,2.5,,,,2.16,1.6711,2026-12-04 16:05:02.089734+00:00
+1641369589,2026-12-04 19:30:00+00:00,Call of Duty - Kick Off Classic,Cloud9 New York,M80 Boston,moneyline,,1.7194,2.04,,,,2026-12-04 16:05:02.089734+00:00
+1641624630,2026-12-05 00:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Oafs,Shopify Rebellion Black,moneyline,,2.83,1.4505,,,,2026-12-04 16:05:02.089734+00:00
+1641624630,2026-12-05 00:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Oafs,Shopify Rebellion Black,spread,1.5,1.5814,2.45,,,,2026-12-04 16:05:02.089734+00:00
+1641624630,2026-12-05 00:30:00+00:00,Valorant - Americas Kickoff: NA Qualifier,Oafs,Shopify Rebellion Black,total,2.5,,,,2.09,1.7812,2026-12-04 16:05:02.089734+00:00
+1641369588,2026-12-04 18:00:00+00:00,Call of Duty - Kick Off Classic,Paris Gentle Mates,Huntsmen,moneyline,,1.0481,7.09,,,,2026-12-04 16:05:02.089734+00:00
+1641624626,2026-12-04 22:00:00+00:00,CS2 - ESL Challenger League South America,DENDELE,Procyon,moneyline,,1.0425,8.31,,,,2026-12-04 16:05:02.089734+00:00
+1641624626,2026-12-04 22:00:00+00:00,CS2 - ESL Challenger League South America,DENDELE,Procyon,spread,-1.5,1.2915,3.33,,,,2026-12-04 16:05:02.089734+00:00
+1641624626,2026-12-04 22:00:00+00:00,CS2 - ESL Challenger League South America,DENDELE,Procyon,total,2.5,,,,3.65,1.2439,2026-12-04 16:05:02.089734+00:00
+1641369590,2026-12-04 22:30:00+00:00,Call of Duty - Kick Off Classic,Los Angeles Thieves,Carolina Royal Ravens,moneyline,,1.0938,5.45,,,,2026-12-04 16:05:02.089734+00:00
+1641624571,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Inner Circle,Resilience,moneyline,,2.63,1.5128,,,,2026-12-04 16:05:02.089734+00:00
+1641624571,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Inner Circle,Resilience,spread,1.5,1.5102,2.63,,,,2026-12-04 16:05:02.089734+00:00
+1641624571,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Inner Circle,Resilience,total,2.5,,,,1.9709,1.8065,2026-12-04 16:05:02.089734+00:00
+1641631001,2026-12-05 22:00:00+00:00,Valorant - Americas Kickoff: LATAM South Qualifier,University War,EL LEGADO,moneyline,,3.09,1.3344,,,,2026-12-04 16:05:02.089734+00:00
+1641631001,2026-12-05 22:00:00+00:00,Valorant - Americas Kickoff: LATAM South Qualifier,University War,EL LEGADO,spread,1.5,1.6897,2.13,,,,2026-12-04 16:05:02.089734+00:00
+1641631001,2026-12-05 22:00:00+00:00,Valorant - Americas Kickoff: LATAM South Qualifier,University War,EL LEGADO,total,2.5,,,,2.14,1.6849,2026-12-04 16:05:02.089734+00:00
+1641409823,2026-12-04 20:00:00+00:00,Valorant - Americas Kickoff: Brazil Qualifier,Elevate,2GAME,moneyline,,2.86,1.3876,,,,2026-12-04 16:05:02.089734+00:00
+1641409823,2026-12-04 20:00:00+00:00,Valorant - Americas Kickoff: Brazil Qualifier,Elevate,2GAME,spread,1.5,1.6211,2.24,,,,2026-12-04 16:05:02.089734+00:00
+1641409823,2026-12-04 20:00:00+00:00,Valorant - Americas Kickoff: Brazil Qualifier,Elevate,2GAME,total,2.5,,,,2.09,1.7194,2026-12-04 16:05:02.089734+00:00
+1641630997,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Yellow Submarine,LGD,moneyline,,3.33,1.3413,,,,2026-12-04 16:05:02.089734+00:00
+1641630997,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Yellow Submarine,LGD,spread,1.5,1.7299,2.17,,,,2026-12-04 16:05:02.089734+00:00
+1641630997,2026-12-04 18:00:00+00:00,Dota 2 - DreamLeague,Yellow Submarine,LGD,total,2.5,,,,2.1,1.7042,2026-12-04 16:05:02.089734+00:00
+1641631026,2026-12-04 23:00:00+00:00,Valorant - Americas Kickoff: Brazil Qualifier,Solid,Mafiosos,moneyline,,1.1767,4.32,,,,2026-12-04 16:05:02.089734+00:00
+1641631026,2026-12-04 23:00:00+00:00,Valorant - Americas Kickoff: Brazil Qualifier,Solid,Mafiosos,spread,-1.5,1.7407,2.05,,,,2026-12-04 16:05:02.089734+00:00
+1641631026,2026-12-04 23:00:00+00:00,Valorant - Americas Kickoff: Brazil Qualifier,Solid,Mafiosos,total,2.5,,,,2.42,1.5348,2026-12-04 16:05:02.089734+00:00
