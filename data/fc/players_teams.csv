@@ -91915,16 +91915,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2413336,264046,Spain,Argentina,,
 2413337,264046,France,Spain,,
 2413338,264046,England,Germany,,
-2413249,264034,Ecuador,Argentina,1,2
-2413250,264034,Colombia,Brazil,2,1
-2413251,264034,Brazil,Ecuador,4,1
-2413252,264034,Argentina,Uruguay,0,0
-2413253,264034,Uruguay,Brazil,4,1
-2413254,264034,Ecuador,Colombia,1,0
-2413255,264034,Colombia,Uruguay,0,1
-2413256,264034,Brazil,Argentina,1,2
-2413257,264034,Argentina,Colombia,1,2
-2413258,264034,Uruguay,Ecuador,2,0
+2413249,264034,Ecuador,Argentina,1.0,2.0
+2413250,264034,Colombia,Brazil,2.0,1.0
+2413251,264034,Brazil,Ecuador,4.0,1.0
+2413252,264034,Argentina,Uruguay,0.0,0.0
+2413253,264034,Uruguay,Brazil,4.0,1.0
+2413254,264034,Ecuador,Colombia,1.0,0.0
+2413255,264034,Colombia,Uruguay,0.0,1.0
+2413256,264034,Brazil,Argentina,1.0,2.0
+2413257,264034,Argentina,Colombia,1.0,2.0
+2413258,264034,Uruguay,Ecuador,2.0,0.0
 2413259,264034,Argentina,Ecuador,,
 2413260,264034,Brazil,Colombia,,
 2413261,264034,Ecuador,Brazil,,
@@ -91935,3 +91935,63 @@ id,tournament_id,club1,club2,ht1,ht2
 2413266,264034,Argentina,Brazil,,
 2413267,264034,Colombia,Argentina,,
 2413268,264034,Ecuador,Uruguay,,
+2413339,264049,Leipzig,Bayern Munchen,0,0
+2413340,264049,Frankfurt,Stuttgart,1,0
+2413341,264049,Stuttgart,Leipzig,2,2
+2413342,264049,Bayern Munchen,B Dortmund,0,1
+2413343,264049,B Dortmund,Stuttgart,0,1
+2413344,264049,Leipzig,Frankfurt,0,4
+2413345,264049,Frankfurt,B Dortmund,0,2
+2413346,264049,Stuttgart,Bayern Munchen,2,0
+2413347,264049,Bayern Munchen,Frankfurt,1,1
+2413348,264049,B Dortmund,Leipzig,2,2
+2413349,264049,Bayern Munchen,Leipzig,0,1
+2413350,264049,Stuttgart,Frankfurt,0,1
+2413351,264049,Leipzig,Stuttgart,,
+2413352,264049,B Dortmund,Bayern Munchen,,
+2413353,264049,Stuttgart,B Dortmund,,
+2413354,264049,Frankfurt,Leipzig,,
+2413355,264049,B Dortmund,Frankfurt,,
+2413356,264049,Bayern Munchen,Stuttgart,,
+2413357,264049,Frankfurt,Bayern Munchen,,
+2413358,264049,Leipzig,B Dortmund,,
+2414309,264068,Roma,Bologna,2,1
+2414310,264068,Juventus,Napoli,1,1
+2414311,264068,Napoli,Roma,1,3
+2414312,264068,Bologna,Sassuolo,1,3
+2414313,264068,Sassuolo,Napoli,1,2
+2414314,264068,Roma,Juventus,4,1
+2414315,264068,Juventus,Sassuolo,0,3
+2414316,264068,Napoli,Bologna,2,2
+2414317,264068,Bologna,Juventus,,
+2414318,264068,Sassuolo,Roma,,
+2414319,264068,Bologna,Roma,,
+2414320,264068,Napoli,Juventus,,
+2414321,264068,Roma,Napoli,,
+2414322,264068,Sassuolo,Bologna,,
+2414323,264068,Napoli,Sassuolo,,
+2414324,264068,Juventus,Roma,,
+2414325,264068,Sassuolo,Juventus,,
+2414326,264068,Bologna,Napoli,,
+2414327,264068,Juventus,Bologna,,
+2414328,264068,Roma,Sassuolo,,
+2414745,264097,Salzburg,Roma,1,1
+2414746,264097,Fenerbahce,Aston Villa,1,2
+2414747,264097,Aston Villa,Salzburg,4,2
+2414748,264097,Roma,Porto,3,3
+2414173,264097,Porto,Aston Villa,1,3
+2414749,264097,Salzburg,Fenerbahce,1,3
+2414750,264097,Fenerbahce,Porto,2,0
+2414751,264097,Aston Villa,Roma,2,0
+2414752,264097,Roma,Fenerbahce,1,2
+2414753,264097,Porto,Salzburg,2,1
+2414754,264097,Roma,Salzburg,,
+2414755,264097,Aston Villa,Fenerbahce,,
+2414756,264097,Salzburg,Aston Villa,,
+2414757,264097,Porto,Roma,,
+2414183,264097,Aston Villa,Porto,,
+2414758,264097,Fenerbahce,Salzburg,,
+2414759,264097,Porto,Fenerbahce,,
+2414760,264097,Roma,Aston Villa,,
+2414761,264097,Fenerbahce,Roma,,
+2414762,264097,Salzburg,Porto,,

@@ -1,381 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 04/12/2026 20:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Zaglebie vs Wisla — 04/12 · 20:30
-
-👀 candidata · 🇵🇱 Ekstraklasa · **Empate** @ **3.40** (Bet365) · prob 28% vs casas 28% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.40 - 0.94)  
-1 48% · X 27% · 2 25%  
-1X 75% · X2 52% · 12 73%  
-+1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 47%  
-Marcadores: 1-1 13% · 1-0 13% · 0-0 10% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Zaglebie ➖✅➖✅❌ | Wisla ✅❌✅➖➖  
-• H2H: 20 desde 2012: 10V-2E-8D · 3.2 goles/partido · +2.5 en 75%  
-• Bajas: Zaglebie: sin bajas; Wisla: sin bajas  
-• Favorito de las casas: Wisla @ 2.15  
-
-## Bayern Munich vs Paderborn — 04/12 · 20:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Gana Bayern Munich** @ **1.18** (Bwin) · prob 84% vs casas 84% · ventaja -1%
-
-- ❌ Valor: ventaja -1% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 3.03 - 0.73)  
-1 87% · X 10% · 2 4%  
-1X 96% · X2 13% · 12 90%  
-+1.5 89% · +2.5 72% · +3.5 52% · Ambos marcan 49%  
-Marcadores: 3-0 11% · 2-0 11% · 4-0 8% · 3-1 8%  
-🔎 **Claves**  
-• Forma: Bayern Munich ✅➖✅➖➖ | Paderborn ✅➖➖❌✅  
-• H2H: 4 desde 2014: 4V-0E-0D · 5.0 goles/partido · +2.5 en 100%  
-• Bajas: Bayern Munich: 4 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Paderborn: 0 fuera, 2 duda  
-• Favorito de las casas: Bayern Munich @ 1.18  
-📐 **Estadísticas esperadas**  
-Córners 8.7 - 2.8: total +10.5 59% · Bayern Munich +5.5 78% · Paderborn +4.5 18%  
-Tarjetas 1.3 - 1.8: total +3.5 37% · Bayern Munich +2.5 14% · Paderborn +2.5 27%  
-Faltas 8.5 - 7.7: total +21.5 11% · Bayern Munich +10.5 24% · Paderborn +10.5 17%  
-Tiros a puerta 10.1 - 2.8: total +10.5 71% · Bayern Munich +6.5 83% · Paderborn +4.5 16%  
-🧩 Crear apuesta: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 tiros a puerta de Paderborn → prob. 65%, cuota justa 1.54 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 tiros a puerta de Paderborn + Menos de 4.5 córners de Paderborn + Más de 2.5 goles → prob. 38%, cuota justa 2.62  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Paderborn + Menos de 4.5 córners de Paderborn): cuota Unibet aprox. 1.33 (producto de piernas) · prob. 71% · ventaja -6%  
-
-## Bayern Munich vs Paderborn — 04/12 · 20:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Más de 8.5 córners de Bayern Munich** @ **2.04** (Unibet) · prob 46% vs casas 45% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 3.03 - 0.73)  
-1 87% · X 10% · 2 4%  
-1X 96% · X2 13% · 12 90%  
-+1.5 89% · +2.5 72% · +3.5 52% · Ambos marcan 49%  
-Marcadores: 3-0 11% · 2-0 11% · 4-0 8% · 3-1 8%  
-🔎 **Claves**  
-• Forma: Bayern Munich ✅➖✅➖➖ | Paderborn ✅➖➖❌✅  
-• H2H: 4 desde 2014: 4V-0E-0D · 5.0 goles/partido · +2.5 en 100%  
-• Bajas: Bayern Munich: 4 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Paderborn: 0 fuera, 2 duda  
-• Favorito de las casas: Bayern Munich @ 1.18  
-📐 **Estadísticas esperadas**  
-Córners 8.7 - 2.8: total +10.5 59% · Bayern Munich +5.5 78% · Paderborn +4.5 18%  
-Tarjetas 1.3 - 1.8: total +3.5 37% · Bayern Munich +2.5 14% · Paderborn +2.5 27%  
-Faltas 8.5 - 7.7: total +21.5 11% · Bayern Munich +10.5 24% · Paderborn +10.5 17%  
-Tiros a puerta 10.1 - 2.8: total +10.5 71% · Bayern Munich +6.5 83% · Paderborn +4.5 16%  
-🧩 Crear apuesta: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 tiros a puerta de Paderborn → prob. 65%, cuota justa 1.54 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 tiros a puerta de Paderborn + Menos de 4.5 córners de Paderborn + Más de 2.5 goles → prob. 38%, cuota justa 2.62  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Paderborn + Menos de 4.5 córners de Paderborn): cuota Unibet aprox. 1.33 (producto de piernas) · prob. 71% · ventaja -6%  
-
-## Bayern Munich vs Paderborn — 04/12 · 20:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Menos de 11.5 córners de Bayern Munich** @ **1.17** (Unibet) · prob 78% vs casas 78% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 3.03 - 0.73)  
-1 87% · X 10% · 2 4%  
-1X 96% · X2 13% · 12 90%  
-+1.5 89% · +2.5 72% · +3.5 52% · Ambos marcan 49%  
-Marcadores: 3-0 11% · 2-0 11% · 4-0 8% · 3-1 8%  
-🔎 **Claves**  
-• Forma: Bayern Munich ✅➖✅➖➖ | Paderborn ✅➖➖❌✅  
-• H2H: 4 desde 2014: 4V-0E-0D · 5.0 goles/partido · +2.5 en 100%  
-• Bajas: Bayern Munich: 4 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Paderborn: 0 fuera, 2 duda  
-• Favorito de las casas: Bayern Munich @ 1.18  
-📐 **Estadísticas esperadas**  
-Córners 8.7 - 2.8: total +10.5 59% · Bayern Munich +5.5 78% · Paderborn +4.5 18%  
-Tarjetas 1.3 - 1.8: total +3.5 37% · Bayern Munich +2.5 14% · Paderborn +2.5 27%  
-Faltas 8.5 - 7.7: total +21.5 11% · Bayern Munich +10.5 24% · Paderborn +10.5 17%  
-Tiros a puerta 10.1 - 2.8: total +10.5 71% · Bayern Munich +6.5 83% · Paderborn +4.5 16%  
-🧩 Crear apuesta: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 tiros a puerta de Paderborn → prob. 65%, cuota justa 1.54 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 tiros a puerta de Paderborn + Menos de 4.5 córners de Paderborn + Más de 2.5 goles → prob. 38%, cuota justa 2.62  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Paderborn + Menos de 4.5 córners de Paderborn): cuota Unibet aprox. 1.33 (producto de piernas) · prob. 71% · ventaja -6%  
-
-## Bayern Munich vs Paderborn — 04/12 · 20:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Más de 1.5 córners de Paderborn** @ **1.29** (Unibet) · prob 72% vs casas 71% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 3.03 - 0.73)  
-1 87% · X 10% · 2 4%  
-1X 96% · X2 13% · 12 90%  
-+1.5 89% · +2.5 72% · +3.5 52% · Ambos marcan 49%  
-Marcadores: 3-0 11% · 2-0 11% · 4-0 8% · 3-1 8%  
-🔎 **Claves**  
-• Forma: Bayern Munich ✅➖✅➖➖ | Paderborn ✅➖➖❌✅  
-• H2H: 4 desde 2014: 4V-0E-0D · 5.0 goles/partido · +2.5 en 100%  
-• Bajas: Bayern Munich: 4 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Paderborn: 0 fuera, 2 duda  
-• Favorito de las casas: Bayern Munich @ 1.18  
-📐 **Estadísticas esperadas**  
-Córners 8.7 - 2.8: total +10.5 59% · Bayern Munich +5.5 78% · Paderborn +4.5 18%  
-Tarjetas 1.3 - 1.8: total +3.5 37% · Bayern Munich +2.5 14% · Paderborn +2.5 27%  
-Faltas 8.5 - 7.7: total +21.5 11% · Bayern Munich +10.5 24% · Paderborn +10.5 17%  
-Tiros a puerta 10.1 - 2.8: total +10.5 71% · Bayern Munich +6.5 83% · Paderborn +4.5 16%  
-🧩 Crear apuesta: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 tiros a puerta de Paderborn → prob. 65%, cuota justa 1.54 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 tiros a puerta de Paderborn + Menos de 4.5 córners de Paderborn + Más de 2.5 goles → prob. 38%, cuota justa 2.62  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Paderborn + Menos de 4.5 córners de Paderborn): cuota Unibet aprox. 1.33 (producto de piernas) · prob. 71% · ventaja -6%  
-
-## Bayern Munich vs Paderborn — 04/12 · 20:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Menos de 5.5 córners de Paderborn** @ **1.04** (Unibet) · prob 89% vs casas 87% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 3.03 - 0.73)  
-1 87% · X 10% · 2 4%  
-1X 96% · X2 13% · 12 90%  
-+1.5 89% · +2.5 72% · +3.5 52% · Ambos marcan 49%  
-Marcadores: 3-0 11% · 2-0 11% · 4-0 8% · 3-1 8%  
-🔎 **Claves**  
-• Forma: Bayern Munich ✅➖✅➖➖ | Paderborn ✅➖➖❌✅  
-• H2H: 4 desde 2014: 4V-0E-0D · 5.0 goles/partido · +2.5 en 100%  
-• Bajas: Bayern Munich: 4 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Paderborn: 0 fuera, 2 duda  
-• Favorito de las casas: Bayern Munich @ 1.18  
-📐 **Estadísticas esperadas**  
-Córners 8.7 - 2.8: total +10.5 59% · Bayern Munich +5.5 78% · Paderborn +4.5 18%  
-Tarjetas 1.3 - 1.8: total +3.5 37% · Bayern Munich +2.5 14% · Paderborn +2.5 27%  
-Faltas 8.5 - 7.7: total +21.5 11% · Bayern Munich +10.5 24% · Paderborn +10.5 17%  
-Tiros a puerta 10.1 - 2.8: total +10.5 71% · Bayern Munich +6.5 83% · Paderborn +4.5 16%  
-🧩 Crear apuesta: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 tiros a puerta de Paderborn → prob. 65%, cuota justa 1.54 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 tiros a puerta de Paderborn + Menos de 4.5 córners de Paderborn + Más de 2.5 goles → prob. 38%, cuota justa 2.62  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Paderborn + Menos de 4.5 córners de Paderborn): cuota Unibet aprox. 1.33 (producto de piernas) · prob. 71% · ventaja -6%  
-
-## Bayern Munich vs Paderborn — 04/12 · 20:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Más de 10.5 córners** @ **1.70** (Unibet) · prob 56% vs casas 54% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 3.03 - 0.73)  
-1 87% · X 10% · 2 4%  
-1X 96% · X2 13% · 12 90%  
-+1.5 89% · +2.5 72% · +3.5 52% · Ambos marcan 49%  
-Marcadores: 3-0 11% · 2-0 11% · 4-0 8% · 3-1 8%  
-🔎 **Claves**  
-• Forma: Bayern Munich ✅➖✅➖➖ | Paderborn ✅➖➖❌✅  
-• H2H: 4 desde 2014: 4V-0E-0D · 5.0 goles/partido · +2.5 en 100%  
-• Bajas: Bayern Munich: 4 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Paderborn: 0 fuera, 2 duda  
-• Favorito de las casas: Bayern Munich @ 1.18  
-📐 **Estadísticas esperadas**  
-Córners 8.7 - 2.8: total +10.5 59% · Bayern Munich +5.5 78% · Paderborn +4.5 18%  
-Tarjetas 1.3 - 1.8: total +3.5 37% · Bayern Munich +2.5 14% · Paderborn +2.5 27%  
-Faltas 8.5 - 7.7: total +21.5 11% · Bayern Munich +10.5 24% · Paderborn +10.5 17%  
-Tiros a puerta 10.1 - 2.8: total +10.5 71% · Bayern Munich +6.5 83% · Paderborn +4.5 16%  
-🧩 Crear apuesta: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 tiros a puerta de Paderborn → prob. 65%, cuota justa 1.54 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 tiros a puerta de Paderborn + Menos de 4.5 córners de Paderborn + Más de 2.5 goles → prob. 38%, cuota justa 2.62  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Paderborn + Menos de 4.5 córners de Paderborn): cuota Unibet aprox. 1.33 (producto de piernas) · prob. 71% · ventaja -6%  
-
-## Bayern Munich vs Paderborn — 04/12 · 20:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Menos de 15.5 córners** @ **1.09** (Unibet) · prob 85% vs casas 84% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 3.03 - 0.73)  
-1 87% · X 10% · 2 4%  
-1X 96% · X2 13% · 12 90%  
-+1.5 89% · +2.5 72% · +3.5 52% · Ambos marcan 49%  
-Marcadores: 3-0 11% · 2-0 11% · 4-0 8% · 3-1 8%  
-🔎 **Claves**  
-• Forma: Bayern Munich ✅➖✅➖➖ | Paderborn ✅➖➖❌✅  
-• H2H: 4 desde 2014: 4V-0E-0D · 5.0 goles/partido · +2.5 en 100%  
-• Bajas: Bayern Munich: 4 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Paderborn: 0 fuera, 2 duda  
-• Favorito de las casas: Bayern Munich @ 1.18  
-📐 **Estadísticas esperadas**  
-Córners 8.7 - 2.8: total +10.5 59% · Bayern Munich +5.5 78% · Paderborn +4.5 18%  
-Tarjetas 1.3 - 1.8: total +3.5 37% · Bayern Munich +2.5 14% · Paderborn +2.5 27%  
-Faltas 8.5 - 7.7: total +21.5 11% · Bayern Munich +10.5 24% · Paderborn +10.5 17%  
-Tiros a puerta 10.1 - 2.8: total +10.5 71% · Bayern Munich +6.5 83% · Paderborn +4.5 16%  
-🧩 Crear apuesta: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 tiros a puerta de Paderborn → prob. 65%, cuota justa 1.54 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 tiros a puerta de Paderborn + Menos de 4.5 córners de Paderborn + Más de 2.5 goles → prob. 38%, cuota justa 2.62  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Paderborn + Menos de 4.5 córners de Paderborn): cuota Unibet aprox. 1.33 (producto de piernas) · prob. 71% · ventaja -6%  
-
-## Pisa vs Sampdoria — 04/12 · 20:30
-
-👀 candidata · 🇮🇹 Serie B · **Sampdoria +0.5 (hándicap asiático)** @ **1.91** (mejor del mercado) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 1.10)  
-1 51% · X 27% · 2 22%  
-1X 78% · X2 49% · 12 73%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 56%  
-Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Pisa ❌➖✅➖❌ | Sampdoria ✅✅✅✅❌  
-• H2H: 4 desde 2023: 4V-0E-0D · 2.0 goles/partido · +2.5 en 25%  
-• Bajas: Pisa: 1 fuera, 3 duda (Henrik Meister); Sampdoria: 0 fuera, 6 duda  
-• Favorito de las casas: Pisa @ 1.93  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 3.9: total +9.5 49% · Pisa +5.5 48% · Sampdoria +4.5 36%  
-Tarjetas 2.0 - 2.3: total +4.5 44% · Pisa +2.5 34% · Sampdoria +2.5 41%  
-Faltas 12.7 - 13.6: total +27.5 40% · Pisa +13.5 39% · Sampdoria +13.5 49%  
-Tiros a puerta 5.1 - 3.4: total +8.5 47% · Pisa +5.5 40% · Sampdoria +4.5 26%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sampdoria + Menos de 2.5 tarjetas de Pisa + Menos de 4.5 córners de Sampdoria → prob. 34%, cuota justa 2.95 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sampdoria + Menos de 2.5 tarjetas de Pisa + Menos de 4.5 córners de Sampdoria + Menos de 13.5 faltas de Pisa + Más de 2.5 goles → prob. 11%, cuota justa 9.14  
-
-## Pisa vs Sampdoria — 04/12 · 20:30
-
-👀 candidata · 🇮🇹 Serie B · **Más de 5.5 córners de Pisa** @ **1.84** (Unibet) · prob 48% vs casas 49% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 1.10)  
-1 51% · X 27% · 2 22%  
-1X 78% · X2 49% · 12 73%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 56%  
-Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Pisa ❌➖✅➖❌ | Sampdoria ✅✅✅✅❌  
-• H2H: 4 desde 2023: 4V-0E-0D · 2.0 goles/partido · +2.5 en 25%  
-• Bajas: Pisa: 1 fuera, 3 duda (Henrik Meister); Sampdoria: 0 fuera, 6 duda  
-• Favorito de las casas: Pisa @ 1.93  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 3.9: total +9.5 49% · Pisa +5.5 48% · Sampdoria +4.5 36%  
-Tarjetas 2.0 - 2.3: total +4.5 44% · Pisa +2.5 34% · Sampdoria +2.5 41%  
-Faltas 12.7 - 13.6: total +27.5 40% · Pisa +13.5 39% · Sampdoria +13.5 49%  
-Tiros a puerta 5.1 - 3.4: total +8.5 47% · Pisa +5.5 40% · Sampdoria +4.5 26%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sampdoria + Menos de 2.5 tarjetas de Pisa + Menos de 4.5 córners de Sampdoria → prob. 34%, cuota justa 2.95 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sampdoria + Menos de 2.5 tarjetas de Pisa + Menos de 4.5 córners de Sampdoria + Menos de 13.5 faltas de Pisa + Más de 2.5 goles → prob. 11%, cuota justa 9.14  
-
-## Pisa vs Sampdoria — 04/12 · 20:30
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 6.5 córners de Pisa** @ **1.44** (Unibet) · prob 63% vs casas 62% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 1.10)  
-1 51% · X 27% · 2 22%  
-1X 78% · X2 49% · 12 73%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 56%  
-Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Pisa ❌➖✅➖❌ | Sampdoria ✅✅✅✅❌  
-• H2H: 4 desde 2023: 4V-0E-0D · 2.0 goles/partido · +2.5 en 25%  
-• Bajas: Pisa: 1 fuera, 3 duda (Henrik Meister); Sampdoria: 0 fuera, 6 duda  
-• Favorito de las casas: Pisa @ 1.93  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 3.9: total +9.5 49% · Pisa +5.5 48% · Sampdoria +4.5 36%  
-Tarjetas 2.0 - 2.3: total +4.5 44% · Pisa +2.5 34% · Sampdoria +2.5 41%  
-Faltas 12.7 - 13.6: total +27.5 40% · Pisa +13.5 39% · Sampdoria +13.5 49%  
-Tiros a puerta 5.1 - 3.4: total +8.5 47% · Pisa +5.5 40% · Sampdoria +4.5 26%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sampdoria + Menos de 2.5 tarjetas de Pisa + Menos de 4.5 córners de Sampdoria → prob. 34%, cuota justa 2.95 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sampdoria + Menos de 2.5 tarjetas de Pisa + Menos de 4.5 córners de Sampdoria + Menos de 13.5 faltas de Pisa + Más de 2.5 goles → prob. 11%, cuota justa 9.14  
-
-## Pisa vs Sampdoria — 04/12 · 20:30
-
-👀 candidata · 🇮🇹 Serie B · **Más de 8.5 córners** @ **1.52** (Unibet) · prob 60% vs casas 59% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 1.10)  
-1 51% · X 27% · 2 22%  
-1X 78% · X2 49% · 12 73%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 56%  
-Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Pisa ❌➖✅➖❌ | Sampdoria ✅✅✅✅❌  
-• H2H: 4 desde 2023: 4V-0E-0D · 2.0 goles/partido · +2.5 en 25%  
-• Bajas: Pisa: 1 fuera, 3 duda (Henrik Meister); Sampdoria: 0 fuera, 6 duda  
-• Favorito de las casas: Pisa @ 1.93  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 3.9: total +9.5 49% · Pisa +5.5 48% · Sampdoria +4.5 36%  
-Tarjetas 2.0 - 2.3: total +4.5 44% · Pisa +2.5 34% · Sampdoria +2.5 41%  
-Faltas 12.7 - 13.6: total +27.5 40% · Pisa +13.5 39% · Sampdoria +13.5 49%  
-Tiros a puerta 5.1 - 3.4: total +8.5 47% · Pisa +5.5 40% · Sampdoria +4.5 26%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sampdoria + Menos de 2.5 tarjetas de Pisa + Menos de 4.5 córners de Sampdoria → prob. 34%, cuota justa 2.95 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sampdoria + Menos de 2.5 tarjetas de Pisa + Menos de 4.5 córners de Sampdoria + Menos de 13.5 faltas de Pisa + Más de 2.5 goles → prob. 11%, cuota justa 9.14  
-
-## Pisa vs Sampdoria — 04/12 · 20:30
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 10.5 córners** @ **1.48** (Unibet) · prob 62% vs casas 61% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 1.10)  
-1 51% · X 27% · 2 22%  
-1X 78% · X2 49% · 12 73%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 56%  
-Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Pisa ❌➖✅➖❌ | Sampdoria ✅✅✅✅❌  
-• H2H: 4 desde 2023: 4V-0E-0D · 2.0 goles/partido · +2.5 en 25%  
-• Bajas: Pisa: 1 fuera, 3 duda (Henrik Meister); Sampdoria: 0 fuera, 6 duda  
-• Favorito de las casas: Pisa @ 1.93  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 3.9: total +9.5 49% · Pisa +5.5 48% · Sampdoria +4.5 36%  
-Tarjetas 2.0 - 2.3: total +4.5 44% · Pisa +2.5 34% · Sampdoria +2.5 41%  
-Faltas 12.7 - 13.6: total +27.5 40% · Pisa +13.5 39% · Sampdoria +13.5 49%  
-Tiros a puerta 5.1 - 3.4: total +8.5 47% · Pisa +5.5 40% · Sampdoria +4.5 26%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sampdoria + Menos de 2.5 tarjetas de Pisa + Menos de 4.5 córners de Sampdoria → prob. 34%, cuota justa 2.95 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sampdoria + Menos de 2.5 tarjetas de Pisa + Menos de 4.5 córners de Sampdoria + Menos de 13.5 faltas de Pisa + Más de 2.5 goles → prob. 11%, cuota justa 9.14  
-
-## Pisa vs Sampdoria — 04/12 · 20:30
-
-👀 candidata · 🇮🇹 Serie B · **Más de 3.5 córners de Sampdoria** @ **1.75** (Unibet) · prob 52% vs casas 51% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 1.10)  
-1 51% · X 27% · 2 22%  
-1X 78% · X2 49% · 12 73%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 56%  
-Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Pisa ❌➖✅➖❌ | Sampdoria ✅✅✅✅❌  
-• H2H: 4 desde 2023: 4V-0E-0D · 2.0 goles/partido · +2.5 en 25%  
-• Bajas: Pisa: 1 fuera, 3 duda (Henrik Meister); Sampdoria: 0 fuera, 6 duda  
-• Favorito de las casas: Pisa @ 1.93  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 3.9: total +9.5 49% · Pisa +5.5 48% · Sampdoria +4.5 36%  
-Tarjetas 2.0 - 2.3: total +4.5 44% · Pisa +2.5 34% · Sampdoria +2.5 41%  
-Faltas 12.7 - 13.6: total +27.5 40% · Pisa +13.5 39% · Sampdoria +13.5 49%  
-Tiros a puerta 5.1 - 3.4: total +8.5 47% · Pisa +5.5 40% · Sampdoria +4.5 26%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sampdoria + Menos de 2.5 tarjetas de Pisa + Menos de 4.5 córners de Sampdoria → prob. 34%, cuota justa 2.95 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sampdoria + Menos de 2.5 tarjetas de Pisa + Menos de 4.5 córners de Sampdoria + Menos de 13.5 faltas de Pisa + Más de 2.5 goles → prob. 11%, cuota justa 9.14  
-
-## Pisa vs Sampdoria — 04/12 · 20:30
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 3.5 córners de Sampdoria** @ **1.84** (Unibet) · prob 48% vs casas 49% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 1.10)  
-1 51% · X 27% · 2 22%  
-1X 78% · X2 49% · 12 73%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 56%  
-Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Pisa ❌➖✅➖❌ | Sampdoria ✅✅✅✅❌  
-• H2H: 4 desde 2023: 4V-0E-0D · 2.0 goles/partido · +2.5 en 25%  
-• Bajas: Pisa: 1 fuera, 3 duda (Henrik Meister); Sampdoria: 0 fuera, 6 duda  
-• Favorito de las casas: Pisa @ 1.93  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 3.9: total +9.5 49% · Pisa +5.5 48% · Sampdoria +4.5 36%  
-Tarjetas 2.0 - 2.3: total +4.5 44% · Pisa +2.5 34% · Sampdoria +2.5 41%  
-Faltas 12.7 - 13.6: total +27.5 40% · Pisa +13.5 39% · Sampdoria +13.5 49%  
-Tiros a puerta 5.1 - 3.4: total +8.5 47% · Pisa +5.5 40% · Sampdoria +4.5 26%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sampdoria + Menos de 2.5 tarjetas de Pisa + Menos de 4.5 córners de Sampdoria → prob. 34%, cuota justa 2.95 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sampdoria + Menos de 2.5 tarjetas de Pisa + Menos de 4.5 córners de Sampdoria + Menos de 13.5 faltas de Pisa + Más de 2.5 goles → prob. 11%, cuota justa 9.14  
+Actualizado 04/12/2026 20:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Toulouse vs Paris SG — 04/12 · 20:45
 
@@ -10096,6 +9721,163 @@ Faltas 11.6 - 12.2: total +22.5 58% · Hannover +11.5 49% · Hertha +11.5 55%
 Tiros a puerta 4.9 - 5.5: total +10.5 46% · Hannover +5.5 37% · Hertha +4.5 62%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Hannover + Menos de 5.5 tiros a puerta de Hannover + Menos de 5.5 córners de Hertha → prob. 23%, cuota justa 4.35 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Hannover + Menos de 5.5 tiros a puerta de Hannover + Menos de 5.5 córners de Hertha + Más de 2.5 goles + Más de 22.5 faltas → prob. 6%, cuota justa 15.52  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Hertha + Más de 2.5 goles): cuota Unibet aprox. 2.46 (producto de piernas) · prob. 36% · ventaja -10%  
+
+## Hannover vs Hertha — 05/12 · 20:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Más de 8.5 córners** @ **1.35** (Unibet) · prob 68% vs casas 68% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 1.72)  
+1 27% · X 27% · 2 46%  
+1X 54% · X2 73% · 12 73%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 7% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Hannover ❌✅➖✅✅ | Hertha ✅✅✅✅✅  
+• H2H: 28 desde 2005: 7V-12E-9D · 2.7 goles/partido · +2.5 en 50%  
+• Bajas: Hannover: 1 fuera, 1 duda (Benjamin Kaellman); Hertha: 1 fuera, 0 duda (Linus Gechter)  
+• Favorito de las casas: Hertha @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 5.1: total +10.5 46% · Hannover +5.5 42% · Hertha +5.5 40%  
+Tarjetas 2.1 - 2.6: total +4.5 48% · Hannover +2.5 34% · Hertha +2.5 47%  
+Faltas 11.6 - 12.2: total +22.5 58% · Hannover +11.5 49% · Hertha +11.5 55%  
+Tiros a puerta 4.9 - 5.5: total +10.5 46% · Hannover +5.5 37% · Hertha +4.5 62%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Hannover + Menos de 5.5 tiros a puerta de Hannover + Menos de 5.5 córners de Hertha → prob. 23%, cuota justa 4.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Hannover + Menos de 5.5 tiros a puerta de Hannover + Menos de 5.5 córners de Hertha + Más de 2.5 goles + Más de 22.5 faltas → prob. 6%, cuota justa 15.52  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Hertha + Más de 2.5 goles): cuota Unibet aprox. 2.46 (producto de piernas) · prob. 36% · ventaja -10%  
+
+## Hannover vs Hertha — 05/12 · 20:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 12.5 córners** @ **1.30** (Unibet) · prob 72% vs casas 70% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 1.72)  
+1 27% · X 27% · 2 46%  
+1X 54% · X2 73% · 12 73%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 7% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Hannover ❌✅➖✅✅ | Hertha ✅✅✅✅✅  
+• H2H: 28 desde 2005: 7V-12E-9D · 2.7 goles/partido · +2.5 en 50%  
+• Bajas: Hannover: 1 fuera, 1 duda (Benjamin Kaellman); Hertha: 1 fuera, 0 duda (Linus Gechter)  
+• Favorito de las casas: Hertha @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 5.1: total +10.5 46% · Hannover +5.5 42% · Hertha +5.5 40%  
+Tarjetas 2.1 - 2.6: total +4.5 48% · Hannover +2.5 34% · Hertha +2.5 47%  
+Faltas 11.6 - 12.2: total +22.5 58% · Hannover +11.5 49% · Hertha +11.5 55%  
+Tiros a puerta 4.9 - 5.5: total +10.5 46% · Hannover +5.5 37% · Hertha +4.5 62%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Hannover + Menos de 5.5 tiros a puerta de Hannover + Menos de 5.5 córners de Hertha → prob. 23%, cuota justa 4.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Hannover + Menos de 5.5 tiros a puerta de Hannover + Menos de 5.5 córners de Hertha + Más de 2.5 goles + Más de 22.5 faltas → prob. 6%, cuota justa 15.52  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Hertha + Más de 2.5 goles): cuota Unibet aprox. 2.46 (producto de piernas) · prob. 36% · ventaja -10%  
+
+## Hannover vs Hertha — 05/12 · 20:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Más de 4.5 córners de Hertha** @ **1.68** (Unibet) · prob 54% vs casas 55% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 1.72)  
+1 27% · X 27% · 2 46%  
+1X 54% · X2 73% · 12 73%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 7% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Hannover ❌✅➖✅✅ | Hertha ✅✅✅✅✅  
+• H2H: 28 desde 2005: 7V-12E-9D · 2.7 goles/partido · +2.5 en 50%  
+• Bajas: Hannover: 1 fuera, 1 duda (Benjamin Kaellman); Hertha: 1 fuera, 0 duda (Linus Gechter)  
+• Favorito de las casas: Hertha @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 5.1: total +10.5 46% · Hannover +5.5 42% · Hertha +5.5 40%  
+Tarjetas 2.1 - 2.6: total +4.5 48% · Hannover +2.5 34% · Hertha +2.5 47%  
+Faltas 11.6 - 12.2: total +22.5 58% · Hannover +11.5 49% · Hertha +11.5 55%  
+Tiros a puerta 4.9 - 5.5: total +10.5 46% · Hannover +5.5 37% · Hertha +4.5 62%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Hannover + Menos de 5.5 tiros a puerta de Hannover + Menos de 5.5 córners de Hertha → prob. 23%, cuota justa 4.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Hannover + Menos de 5.5 tiros a puerta de Hannover + Menos de 5.5 córners de Hertha + Más de 2.5 goles + Más de 22.5 faltas → prob. 6%, cuota justa 15.52  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Hertha + Más de 2.5 goles): cuota Unibet aprox. 2.46 (producto de piernas) · prob. 36% · ventaja -10%  
+
+## Hannover vs Hertha — 05/12 · 20:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 6.5 córners de Hertha** @ **1.32** (Unibet) · prob 71% vs casas 69% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 1.72)  
+1 27% · X 27% · 2 46%  
+1X 54% · X2 73% · 12 73%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 7% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Hannover ❌✅➖✅✅ | Hertha ✅✅✅✅✅  
+• H2H: 28 desde 2005: 7V-12E-9D · 2.7 goles/partido · +2.5 en 50%  
+• Bajas: Hannover: 1 fuera, 1 duda (Benjamin Kaellman); Hertha: 1 fuera, 0 duda (Linus Gechter)  
+• Favorito de las casas: Hertha @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 5.1: total +10.5 46% · Hannover +5.5 42% · Hertha +5.5 40%  
+Tarjetas 2.1 - 2.6: total +4.5 48% · Hannover +2.5 34% · Hertha +2.5 47%  
+Faltas 11.6 - 12.2: total +22.5 58% · Hannover +11.5 49% · Hertha +11.5 55%  
+Tiros a puerta 4.9 - 5.5: total +10.5 46% · Hannover +5.5 37% · Hertha +4.5 62%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Hannover + Menos de 5.5 tiros a puerta de Hannover + Menos de 5.5 córners de Hertha → prob. 23%, cuota justa 4.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Hannover + Menos de 5.5 tiros a puerta de Hannover + Menos de 5.5 córners de Hertha + Más de 2.5 goles + Más de 22.5 faltas → prob. 6%, cuota justa 15.52  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Hertha + Más de 2.5 goles): cuota Unibet aprox. 2.46 (producto de piernas) · prob. 36% · ventaja -10%  
+
+## Hannover vs Hertha — 05/12 · 20:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Más de 4.5 córners de Hannover** @ **1.63** (Unibet) · prob 56% vs casas 56% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 1.72)  
+1 27% · X 27% · 2 46%  
+1X 54% · X2 73% · 12 73%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 7% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Hannover ❌✅➖✅✅ | Hertha ✅✅✅✅✅  
+• H2H: 28 desde 2005: 7V-12E-9D · 2.7 goles/partido · +2.5 en 50%  
+• Bajas: Hannover: 1 fuera, 1 duda (Benjamin Kaellman); Hertha: 1 fuera, 0 duda (Linus Gechter)  
+• Favorito de las casas: Hertha @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 5.1: total +10.5 46% · Hannover +5.5 42% · Hertha +5.5 40%  
+Tarjetas 2.1 - 2.6: total +4.5 48% · Hannover +2.5 34% · Hertha +2.5 47%  
+Faltas 11.6 - 12.2: total +22.5 58% · Hannover +11.5 49% · Hertha +11.5 55%  
+Tiros a puerta 4.9 - 5.5: total +10.5 46% · Hannover +5.5 37% · Hertha +4.5 62%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Hannover + Menos de 5.5 tiros a puerta de Hannover + Menos de 5.5 córners de Hertha → prob. 23%, cuota justa 4.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Hannover + Menos de 5.5 tiros a puerta de Hannover + Menos de 5.5 córners de Hertha + Más de 2.5 goles + Más de 22.5 faltas → prob. 6%, cuota justa 15.52  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Hertha + Más de 2.5 goles): cuota Unibet aprox. 2.46 (producto de piernas) · prob. 36% · ventaja -10%  
+
+## Hannover vs Hertha — 05/12 · 20:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 6.5 córners de Hannover** @ **1.36** (Unibet) · prob 69% vs casas 67% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 1.72)  
+1 27% · X 27% · 2 46%  
+1X 54% · X2 73% · 12 73%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 7% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Hannover ❌✅➖✅✅ | Hertha ✅✅✅✅✅  
+• H2H: 28 desde 2005: 7V-12E-9D · 2.7 goles/partido · +2.5 en 50%  
+• Bajas: Hannover: 1 fuera, 1 duda (Benjamin Kaellman); Hertha: 1 fuera, 0 duda (Linus Gechter)  
+• Favorito de las casas: Hertha @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 5.1: total +10.5 46% · Hannover +5.5 42% · Hertha +5.5 40%  
+Tarjetas 2.1 - 2.6: total +4.5 48% · Hannover +2.5 34% · Hertha +2.5 47%  
+Faltas 11.6 - 12.2: total +22.5 58% · Hannover +11.5 49% · Hertha +11.5 55%  
+Tiros a puerta 4.9 - 5.5: total +10.5 46% · Hannover +5.5 37% · Hertha +4.5 62%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Hannover + Menos de 5.5 tiros a puerta de Hannover + Menos de 5.5 córners de Hertha → prob. 23%, cuota justa 4.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Hannover + Menos de 5.5 tiros a puerta de Hannover + Menos de 5.5 córners de Hertha + Más de 2.5 goles + Más de 22.5 faltas → prob. 6%, cuota justa 15.52  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Hertha + Más de 2.5 goles): cuota Unibet aprox. 2.46 (producto de piernas) · prob. 36% · ventaja -10%  
 
 ## Lens vs Le Havre — 05/12 · 20:45
 
