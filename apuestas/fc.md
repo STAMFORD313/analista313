@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 04/12/2026 09:07 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Bomb1to vs Wboy — 04/12 · 09:19
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Wboy** @ **4.00** (Unibet) · prob 40% vs casas 22% · ventaja +58%
-
-- ❌ Valor: ventaja +58% (mín. 23% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 91.255 partidos)  
-Goles esperados: Bomb1to 3.85 · Wboy 3.89  
-Ganador: Bomb1to 44% · empate 17% · Wboy 39%  
-Total: más de 7.5 goles 51% · menos 49%  
-Hándicap Wboy: −1.5 30% · −2.5 18%  
-🔎 **Claves**  
-• Forma: Bomb1to ➖➖❌❌❌ | Wboy ❌➖✅✅✅  
-• Partidos: Bomb1to 1677 | Wboy 1454  
-• Liga: Serie A  
-• Unibet: 1 1.42 · X 4.90 · 2 4.00 (sin margen 61%/18%/22%) · ventaja +58%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 4.00 (+58%) · Paf España 4.00 (+58%)  
-
-## Uncle vs KraftVK — 04/12 · 09:31
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana KraftVK** @ **3.15** (Unibet) · prob 41% vs casas 28% · ventaja +29%
-
-- ✅ Valor: ventaja +29% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 91.282 partidos)  
-Goles esperados: Uncle 2.80 · KraftVK 2.93  
-Ganador: Uncle 39% · empate 20% · KraftVK 41%  
-Total: más de 5.5 goles 51% · menos 49%  
-Hándicap KraftVK: −1.5 28% · −2.5 16%  
-🔎 **Claves**  
-• Forma: Uncle ➖❌✅✅❌ | KraftVK ➖✅❌✅❌  
-• Partidos: Uncle 1033 | KraftVK 1171  
-• Liga: Serie A  
-• Unibet: 1 2.10 · X 2.80 · 2 3.15 (sin margen 41%/31%/28%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.15 (+29%) · Paf España 3.15 (+29%)  
+Actualizado 04/12/2026 09:31 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## mko1919 vs Bomb1to — 04/12 · 09:43
 
@@ -77,4 +39,61 @@ Hándicap MeLToSik: −1.5 23% · −2.5 11%
 • Liga: Champions League AFC  
 • Unibet: 1 1.98 · X 4.50 · 2 2.38 (sin margen 44%/19%/37%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 4.50 (+14%) · Paf España 4.50 (+14%)  
+
+## maggett0 vs Gaga — 04/12 · 09:52
+
+👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana maggett0** @ **2.70** (Unibet) · prob 49% vs casas 32% · ventaja +32%
+
+- ❌ Valor: ventaja +32% (mín. 16% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 91.299 partidos)  
+Goles esperados: maggett0 2.67 · Gaga 2.45  
+Ganador: maggett0 49% · empate 21% · Gaga 30%  
+Total: más de 5.5 goles 41% · menos 59%  
+Hándicap maggett0: −1.5 28% · −2.5 15%  
+🔎 **Claves**  
+• Forma: maggett0 ✅❌❌✅✅ | Gaga ✅✅❌❌➖  
+• Partidos: maggett0 1279 | Gaga 1394  
+• Liga: Ligue 1  
+• Unibet: 1 2.70 · X 4.60 · 2 1.79 (sin margen 32%/19%/49%) · ventaja +32%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.70 (+32%) · Paf España 2.70 (+32%)  
+
+## Uncle vs Wboy — 04/12 · 09:55
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Wboy** @ **3.85** (Unibet) · prob 36% vs casas 23% · ventaja +40%
+
+- ❌ Valor: ventaja +40% (mín. 18% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 91.299 partidos)  
+Goles esperados: Uncle 3.09 · Wboy 3.08  
+Ganador: Uncle 45% · empate 19% · Wboy 36%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap Uncle: −1.5 27% · −2.5 15%  
+🔎 **Claves**  
+• Forma: Uncle ✅✅❌❌✅ | Wboy ✅✅✅✅✅  
+• Partidos: Uncle 1035 | Wboy 1456  
+• Liga: Serie A  
+• Unibet: 1 1.60 · X 3.95 · 2 3.85 (sin margen 55%/22%/23%) · ventaja +40%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.85 (+40%) · Paf España 3.85 (+40%)  
+
+## Bomb1to vs Uncle — 04/12 · 10:07
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Uncle** @ **4.10** (Unibet) · prob 44% vs casas 21% · ventaja +82%
+
+- ❌ Valor: ventaja +82% (mín. 29% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 91.299 partidos)  
+Goles esperados: Bomb1to 2.84 · Uncle 3.00  
+Ganador: Bomb1to 36% · empate 20% · Uncle 44%  
+Total: más de 5.5 goles 53% · menos 47%  
+Hándicap Uncle: −1.5 28% · −2.5 16%  
+🔎 **Claves**  
+• Forma: Bomb1to ❌❌➖❌❌ | Uncle ✅✅❌❌✅  
+• Partidos: Bomb1to 1680 | Uncle 1035  
+• Liga: Serie A  
+• Unibet: 1 1.78 · X 2.95 · 2 4.10 (sin margen 49%/30%/21%) · ventaja +82%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.10 (+82%) · Paf España 4.10 (+82%)  
 
