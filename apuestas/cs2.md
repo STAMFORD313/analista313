@@ -1,6 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 04/12/2026 01:31 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 04/12/2026 02:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Overtake Sector vs Villainous — 04/12 · 03:00
 
