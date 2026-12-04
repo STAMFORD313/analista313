@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 04/12/2026 16:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 04/12/2026 16:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Wieczysta Krakow vs Korona Kielce — 04/12 · 18:00
 
@@ -8864,6 +8864,7 @@ Faltas 12.0 - 11.5: total +25.5 34% · Vallecano +12.5 43% · Levante +12.5 37%
 Tiros a puerta 6.3 - 3.1: total +9.5 47% · Vallecano +5.5 58% · Levante +4.5 22%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Levante + Menos de 4.5 córners de Levante + Menos de 25.5 faltas → prob. 37%, cuota justa 2.74 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Levante + Menos de 4.5 córners de Levante + Menos de 25.5 faltas + Menos de 2.5 tarjetas de Vallecano + Menos de 2.5 goles → prob. 16%, cuota justa 6.31  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Levante + Menos de 4.5 córners de Levante + Menos de 2.5 goles): cuota Unibet aprox. 4.15 (producto de piernas) · prob. 37% · ventaja +52% → 1 u en la banca de simulación  
 
 ## Sabadell vs Eibar — 05/12 · 16:15
 
@@ -8889,6 +8890,319 @@ Faltas 14.4 - 11.5: total +26.5 44% · Sabadell +13.5 57% · Eibar +13.5 27%
 Tiros a puerta 4.7 - 3.3: total +8.5 40% · Sabadell +5.5 33% · Eibar +4.5 24%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eibar + Menos de 13.5 faltas de Eibar + Menos de 4.5 córners de Eibar → prob. 39%, cuota justa 2.53 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eibar + Menos de 13.5 faltas de Eibar + Menos de 4.5 córners de Eibar + Menos de 2.5 goles + Menos de 3.5 tarjetas de Eibar → prob. 21%, cuota justa 4.88  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Eibar + Menos de 2.5 goles): cuota Unibet aprox. 2.37 (producto de piernas) · prob. 48% · ventaja +13% → 1 u en la banca de simulación  
+
+## Vallecano vs Levante — 05/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 6.5 córners** @ **1.09** (Unibet) · prob 85% vs casas 84% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.38 - 0.92)  
+1 53% · X 27% · 2 19%  
+1X 81% · X2 47% · 12 73%  
++1.5 68% · +2.5 40% · +3.5 20% · Ambos marcan 46%  
+Marcadores: 1-1 13% · 1-0 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Vallecano ❌✅❌❌✅ | Levante ❌❌➖➖❌  
+• H2H: 22 desde 2009: 9V-5E-8D · 3.0 goles/partido · +2.5 en 64%  
+• Bajas: Vallecano: 4 fuera, 0 duda (Sergio Camello, Unai Lopez, Augusto Batalla); Levante: 1 fuera, 2 duda (Jeremy Toljan)  
+• Favorito de las casas: Vallecano @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.6: total +10.5 43% · Vallecano +5.5 58% · Levante +4.5 30%  
+Tarjetas 2.2 - 2.3: total +4.5 47% · Vallecano +2.5 38% · Levante +2.5 41%  
+Faltas 12.0 - 11.5: total +25.5 34% · Vallecano +12.5 43% · Levante +12.5 37%  
+Tiros a puerta 6.3 - 3.1: total +9.5 47% · Vallecano +5.5 58% · Levante +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Levante + Menos de 4.5 córners de Levante + Menos de 25.5 faltas → prob. 37%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Levante + Menos de 4.5 córners de Levante + Menos de 25.5 faltas + Menos de 2.5 tarjetas de Vallecano + Menos de 2.5 goles → prob. 16%, cuota justa 6.31  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Levante + Menos de 4.5 córners de Levante + Menos de 2.5 goles): cuota Unibet aprox. 4.15 (producto de piernas) · prob. 37% · ventaja +52% → 1 u en la banca de simulación  
+
+## Vallecano vs Levante — 05/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 11.5 córners** @ **1.46** (Unibet) · prob 65% vs casas 63% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.38 - 0.92)  
+1 53% · X 27% · 2 19%  
+1X 81% · X2 47% · 12 73%  
++1.5 68% · +2.5 40% · +3.5 20% · Ambos marcan 46%  
+Marcadores: 1-1 13% · 1-0 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Vallecano ❌✅❌❌✅ | Levante ❌❌➖➖❌  
+• H2H: 22 desde 2009: 9V-5E-8D · 3.0 goles/partido · +2.5 en 64%  
+• Bajas: Vallecano: 4 fuera, 0 duda (Sergio Camello, Unai Lopez, Augusto Batalla); Levante: 1 fuera, 2 duda (Jeremy Toljan)  
+• Favorito de las casas: Vallecano @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.6: total +10.5 43% · Vallecano +5.5 58% · Levante +4.5 30%  
+Tarjetas 2.2 - 2.3: total +4.5 47% · Vallecano +2.5 38% · Levante +2.5 41%  
+Faltas 12.0 - 11.5: total +25.5 34% · Vallecano +12.5 43% · Levante +12.5 37%  
+Tiros a puerta 6.3 - 3.1: total +9.5 47% · Vallecano +5.5 58% · Levante +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Levante + Menos de 4.5 córners de Levante + Menos de 25.5 faltas → prob. 37%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Levante + Menos de 4.5 córners de Levante + Menos de 25.5 faltas + Menos de 2.5 tarjetas de Vallecano + Menos de 2.5 goles → prob. 16%, cuota justa 6.31  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Levante + Menos de 4.5 córners de Levante + Menos de 2.5 goles): cuota Unibet aprox. 4.15 (producto de piernas) · prob. 37% · ventaja +52% → 1 u en la banca de simulación  
+
+## Vallecano vs Levante — 05/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 5.5 córners de Vallecano** @ **1.67** (Unibet) · prob 57% vs casas 55% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.38 - 0.92)  
+1 53% · X 27% · 2 19%  
+1X 81% · X2 47% · 12 73%  
++1.5 68% · +2.5 40% · +3.5 20% · Ambos marcan 46%  
+Marcadores: 1-1 13% · 1-0 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Vallecano ❌✅❌❌✅ | Levante ❌❌➖➖❌  
+• H2H: 22 desde 2009: 9V-5E-8D · 3.0 goles/partido · +2.5 en 64%  
+• Bajas: Vallecano: 4 fuera, 0 duda (Sergio Camello, Unai Lopez, Augusto Batalla); Levante: 1 fuera, 2 duda (Jeremy Toljan)  
+• Favorito de las casas: Vallecano @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.6: total +10.5 43% · Vallecano +5.5 58% · Levante +4.5 30%  
+Tarjetas 2.2 - 2.3: total +4.5 47% · Vallecano +2.5 38% · Levante +2.5 41%  
+Faltas 12.0 - 11.5: total +25.5 34% · Vallecano +12.5 43% · Levante +12.5 37%  
+Tiros a puerta 6.3 - 3.1: total +9.5 47% · Vallecano +5.5 58% · Levante +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Levante + Menos de 4.5 córners de Levante + Menos de 25.5 faltas → prob. 37%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Levante + Menos de 4.5 córners de Levante + Menos de 25.5 faltas + Menos de 2.5 tarjetas de Vallecano + Menos de 2.5 goles → prob. 16%, cuota justa 6.31  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Levante + Menos de 4.5 córners de Levante + Menos de 2.5 goles): cuota Unibet aprox. 4.15 (producto de piernas) · prob. 37% · ventaja +52% → 1 u en la banca de simulación  
+
+## Vallecano vs Levante — 05/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 10.5 córners de Vallecano** @ **1.06** (Unibet) · prob 87% vs casas 86% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.38 - 0.92)  
+1 53% · X 27% · 2 19%  
+1X 81% · X2 47% · 12 73%  
++1.5 68% · +2.5 40% · +3.5 20% · Ambos marcan 46%  
+Marcadores: 1-1 13% · 1-0 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Vallecano ❌✅❌❌✅ | Levante ❌❌➖➖❌  
+• H2H: 22 desde 2009: 9V-5E-8D · 3.0 goles/partido · +2.5 en 64%  
+• Bajas: Vallecano: 4 fuera, 0 duda (Sergio Camello, Unai Lopez, Augusto Batalla); Levante: 1 fuera, 2 duda (Jeremy Toljan)  
+• Favorito de las casas: Vallecano @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.6: total +10.5 43% · Vallecano +5.5 58% · Levante +4.5 30%  
+Tarjetas 2.2 - 2.3: total +4.5 47% · Vallecano +2.5 38% · Levante +2.5 41%  
+Faltas 12.0 - 11.5: total +25.5 34% · Vallecano +12.5 43% · Levante +12.5 37%  
+Tiros a puerta 6.3 - 3.1: total +9.5 47% · Vallecano +5.5 58% · Levante +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Levante + Menos de 4.5 córners de Levante + Menos de 25.5 faltas → prob. 37%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Levante + Menos de 4.5 córners de Levante + Menos de 25.5 faltas + Menos de 2.5 tarjetas de Vallecano + Menos de 2.5 goles → prob. 16%, cuota justa 6.31  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Levante + Menos de 4.5 córners de Levante + Menos de 2.5 goles): cuota Unibet aprox. 4.15 (producto de piernas) · prob. 37% · ventaja +52% → 1 u en la banca de simulación  
+
+## Vallecano vs Levante — 05/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 1.5 córners de Levante** @ **1.09** (Unibet) · prob 83% vs casas 84% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.38 - 0.92)  
+1 53% · X 27% · 2 19%  
+1X 81% · X2 47% · 12 73%  
++1.5 68% · +2.5 40% · +3.5 20% · Ambos marcan 46%  
+Marcadores: 1-1 13% · 1-0 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Vallecano ❌✅❌❌✅ | Levante ❌❌➖➖❌  
+• H2H: 22 desde 2009: 9V-5E-8D · 3.0 goles/partido · +2.5 en 64%  
+• Bajas: Vallecano: 4 fuera, 0 duda (Sergio Camello, Unai Lopez, Augusto Batalla); Levante: 1 fuera, 2 duda (Jeremy Toljan)  
+• Favorito de las casas: Vallecano @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.6: total +10.5 43% · Vallecano +5.5 58% · Levante +4.5 30%  
+Tarjetas 2.2 - 2.3: total +4.5 47% · Vallecano +2.5 38% · Levante +2.5 41%  
+Faltas 12.0 - 11.5: total +25.5 34% · Vallecano +12.5 43% · Levante +12.5 37%  
+Tiros a puerta 6.3 - 3.1: total +9.5 47% · Vallecano +5.5 58% · Levante +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Levante + Menos de 4.5 córners de Levante + Menos de 25.5 faltas → prob. 37%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Levante + Menos de 4.5 córners de Levante + Menos de 25.5 faltas + Menos de 2.5 tarjetas de Vallecano + Menos de 2.5 goles → prob. 16%, cuota justa 6.31  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Levante + Menos de 4.5 córners de Levante + Menos de 2.5 goles): cuota Unibet aprox. 4.15 (producto de piernas) · prob. 37% · ventaja +52% → 1 u en la banca de simulación  
+
+## Vallecano vs Levante — 05/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 3.5 córners de Levante** @ **2.00** (Unibet) · prob 50% vs casas 46% · ventaja -0%
+
+- ❌ Valor: ventaja -0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.38 - 0.92)  
+1 53% · X 27% · 2 19%  
+1X 81% · X2 47% · 12 73%  
++1.5 68% · +2.5 40% · +3.5 20% · Ambos marcan 46%  
+Marcadores: 1-1 13% · 1-0 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Vallecano ❌✅❌❌✅ | Levante ❌❌➖➖❌  
+• H2H: 22 desde 2009: 9V-5E-8D · 3.0 goles/partido · +2.5 en 64%  
+• Bajas: Vallecano: 4 fuera, 0 duda (Sergio Camello, Unai Lopez, Augusto Batalla); Levante: 1 fuera, 2 duda (Jeremy Toljan)  
+• Favorito de las casas: Vallecano @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.6: total +10.5 43% · Vallecano +5.5 58% · Levante +4.5 30%  
+Tarjetas 2.2 - 2.3: total +4.5 47% · Vallecano +2.5 38% · Levante +2.5 41%  
+Faltas 12.0 - 11.5: total +25.5 34% · Vallecano +12.5 43% · Levante +12.5 37%  
+Tiros a puerta 6.3 - 3.1: total +9.5 47% · Vallecano +5.5 58% · Levante +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Levante + Menos de 4.5 córners de Levante + Menos de 25.5 faltas → prob. 37%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Levante + Menos de 4.5 córners de Levante + Menos de 25.5 faltas + Menos de 2.5 tarjetas de Vallecano + Menos de 2.5 goles → prob. 16%, cuota justa 6.31  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Levante + Menos de 4.5 córners de Levante + Menos de 2.5 goles): cuota Unibet aprox. 4.15 (producto de piernas) · prob. 37% · ventaja +52% → 1 u en la banca de simulación  
+
+## Sabadell vs Eibar — 05/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 4.5 córners de Sabadell** @ **1.38** (Unibet) · prob 65% vs casas 66% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.09 - 0.85)  
+1 34% · X 33% · 2 34%  
+1X 66% · X2 66% · 12 67%  
++1.5 58% · +2.5 31% · +3.5 13% · Ambos marcan 39%  
+Marcadores: 0-0 15% · 1-0 15% · 1-1 14% · 0-1 12%  
+🔎 **Claves**  
+• Forma: Sabadell ❌➖❌➖➖ | Eibar ❌➖➖❌✅  
+• H2H: 2 desde 2013: 1V-0E-1D · 1.0 goles/partido · +2.5 en 0%  
+• Bajas: Sabadell: sin bajas; Eibar: 0 fuera, 2 duda  
+• Favorito de las casas: Sabadell @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.6: total +9.5 48% · Sabadell +5.5 51% · Eibar +4.5 31%  
+Tarjetas 2.8 - 2.9: total +6.5 36% · Sabadell +2.5 54% · Eibar +3.5 34%  
+Faltas 14.4 - 11.5: total +26.5 44% · Sabadell +13.5 57% · Eibar +13.5 27%  
+Tiros a puerta 4.7 - 3.3: total +8.5 40% · Sabadell +5.5 33% · Eibar +4.5 24%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eibar + Menos de 13.5 faltas de Eibar + Menos de 4.5 córners de Eibar → prob. 39%, cuota justa 2.53 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eibar + Menos de 13.5 faltas de Eibar + Menos de 4.5 córners de Eibar + Menos de 2.5 goles + Menos de 3.5 tarjetas de Eibar → prob. 21%, cuota justa 4.88  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Eibar + Menos de 2.5 goles): cuota Unibet aprox. 2.37 (producto de piernas) · prob. 48% · ventaja +13% → 1 u en la banca de simulación  
+
+## Sabadell vs Eibar — 05/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 6.5 córners de Sabadell** @ **1.56** (Unibet) · prob 60% vs casas 58% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.09 - 0.85)  
+1 34% · X 33% · 2 34%  
+1X 66% · X2 66% · 12 67%  
++1.5 58% · +2.5 31% · +3.5 13% · Ambos marcan 39%  
+Marcadores: 0-0 15% · 1-0 15% · 1-1 14% · 0-1 12%  
+🔎 **Claves**  
+• Forma: Sabadell ❌➖❌➖➖ | Eibar ❌➖➖❌✅  
+• H2H: 2 desde 2013: 1V-0E-1D · 1.0 goles/partido · +2.5 en 0%  
+• Bajas: Sabadell: sin bajas; Eibar: 0 fuera, 2 duda  
+• Favorito de las casas: Sabadell @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.6: total +9.5 48% · Sabadell +5.5 51% · Eibar +4.5 31%  
+Tarjetas 2.8 - 2.9: total +6.5 36% · Sabadell +2.5 54% · Eibar +3.5 34%  
+Faltas 14.4 - 11.5: total +26.5 44% · Sabadell +13.5 57% · Eibar +13.5 27%  
+Tiros a puerta 4.7 - 3.3: total +8.5 40% · Sabadell +5.5 33% · Eibar +4.5 24%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eibar + Menos de 13.5 faltas de Eibar + Menos de 4.5 córners de Eibar → prob. 39%, cuota justa 2.53 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eibar + Menos de 13.5 faltas de Eibar + Menos de 4.5 córners de Eibar + Menos de 2.5 goles + Menos de 3.5 tarjetas de Eibar → prob. 21%, cuota justa 4.88  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Eibar + Menos de 2.5 goles): cuota Unibet aprox. 2.37 (producto de piernas) · prob. 48% · ventaja +13% → 1 u en la banca de simulación  
+
+## Sabadell vs Eibar — 05/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 8.5 córners** @ **1.40** (Unibet) · prob 63% vs casas 65% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.09 - 0.85)  
+1 34% · X 33% · 2 34%  
+1X 66% · X2 66% · 12 67%  
++1.5 58% · +2.5 31% · +3.5 13% · Ambos marcan 39%  
+Marcadores: 0-0 15% · 1-0 15% · 1-1 14% · 0-1 12%  
+🔎 **Claves**  
+• Forma: Sabadell ❌➖❌➖➖ | Eibar ❌➖➖❌✅  
+• H2H: 2 desde 2013: 1V-0E-1D · 1.0 goles/partido · +2.5 en 0%  
+• Bajas: Sabadell: sin bajas; Eibar: 0 fuera, 2 duda  
+• Favorito de las casas: Sabadell @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.6: total +9.5 48% · Sabadell +5.5 51% · Eibar +4.5 31%  
+Tarjetas 2.8 - 2.9: total +6.5 36% · Sabadell +2.5 54% · Eibar +3.5 34%  
+Faltas 14.4 - 11.5: total +26.5 44% · Sabadell +13.5 57% · Eibar +13.5 27%  
+Tiros a puerta 4.7 - 3.3: total +8.5 40% · Sabadell +5.5 33% · Eibar +4.5 24%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eibar + Menos de 13.5 faltas de Eibar + Menos de 4.5 córners de Eibar → prob. 39%, cuota justa 2.53 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eibar + Menos de 13.5 faltas de Eibar + Menos de 4.5 córners de Eibar + Menos de 2.5 goles + Menos de 3.5 tarjetas de Eibar → prob. 21%, cuota justa 4.88  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Eibar + Menos de 2.5 goles): cuota Unibet aprox. 2.37 (producto de piernas) · prob. 48% · ventaja +13% → 1 u en la banca de simulación  
+
+## Sabadell vs Eibar — 05/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 10.5 córners** @ **1.65** (Unibet) · prob 59% vs casas 56% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.09 - 0.85)  
+1 34% · X 33% · 2 34%  
+1X 66% · X2 66% · 12 67%  
++1.5 58% · +2.5 31% · +3.5 13% · Ambos marcan 39%  
+Marcadores: 0-0 15% · 1-0 15% · 1-1 14% · 0-1 12%  
+🔎 **Claves**  
+• Forma: Sabadell ❌➖❌➖➖ | Eibar ❌➖➖❌✅  
+• H2H: 2 desde 2013: 1V-0E-1D · 1.0 goles/partido · +2.5 en 0%  
+• Bajas: Sabadell: sin bajas; Eibar: 0 fuera, 2 duda  
+• Favorito de las casas: Sabadell @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.6: total +9.5 48% · Sabadell +5.5 51% · Eibar +4.5 31%  
+Tarjetas 2.8 - 2.9: total +6.5 36% · Sabadell +2.5 54% · Eibar +3.5 34%  
+Faltas 14.4 - 11.5: total +26.5 44% · Sabadell +13.5 57% · Eibar +13.5 27%  
+Tiros a puerta 4.7 - 3.3: total +8.5 40% · Sabadell +5.5 33% · Eibar +4.5 24%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eibar + Menos de 13.5 faltas de Eibar + Menos de 4.5 córners de Eibar → prob. 39%, cuota justa 2.53 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eibar + Menos de 13.5 faltas de Eibar + Menos de 4.5 córners de Eibar + Menos de 2.5 goles + Menos de 3.5 tarjetas de Eibar → prob. 21%, cuota justa 4.88  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Eibar + Menos de 2.5 goles): cuota Unibet aprox. 2.37 (producto de piernas) · prob. 48% · ventaja +13% → 1 u en la banca de simulación  
+
+## Sabadell vs Eibar — 05/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 3.5 córners de Eibar** @ **1.71** (Unibet) · prob 50% vs casas 53% · ventaja -14%
+
+- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.09 - 0.85)  
+1 34% · X 33% · 2 34%  
+1X 66% · X2 66% · 12 67%  
++1.5 58% · +2.5 31% · +3.5 13% · Ambos marcan 39%  
+Marcadores: 0-0 15% · 1-0 15% · 1-1 14% · 0-1 12%  
+🔎 **Claves**  
+• Forma: Sabadell ❌➖❌➖➖ | Eibar ❌➖➖❌✅  
+• H2H: 2 desde 2013: 1V-0E-1D · 1.0 goles/partido · +2.5 en 0%  
+• Bajas: Sabadell: sin bajas; Eibar: 0 fuera, 2 duda  
+• Favorito de las casas: Sabadell @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.6: total +9.5 48% · Sabadell +5.5 51% · Eibar +4.5 31%  
+Tarjetas 2.8 - 2.9: total +6.5 36% · Sabadell +2.5 54% · Eibar +3.5 34%  
+Faltas 14.4 - 11.5: total +26.5 44% · Sabadell +13.5 57% · Eibar +13.5 27%  
+Tiros a puerta 4.7 - 3.3: total +8.5 40% · Sabadell +5.5 33% · Eibar +4.5 24%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eibar + Menos de 13.5 faltas de Eibar + Menos de 4.5 córners de Eibar → prob. 39%, cuota justa 2.53 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eibar + Menos de 13.5 faltas de Eibar + Menos de 4.5 córners de Eibar + Menos de 2.5 goles + Menos de 3.5 tarjetas de Eibar → prob. 21%, cuota justa 4.88  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Eibar + Menos de 2.5 goles): cuota Unibet aprox. 2.37 (producto de piernas) · prob. 48% · ventaja +13% → 1 u en la banca de simulación  
+
+## Sabadell vs Eibar — 05/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 3.5 córners de Eibar** @ **1.95** (Unibet) · prob 50% vs casas 47% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.09 - 0.85)  
+1 34% · X 33% · 2 34%  
+1X 66% · X2 66% · 12 67%  
++1.5 58% · +2.5 31% · +3.5 13% · Ambos marcan 39%  
+Marcadores: 0-0 15% · 1-0 15% · 1-1 14% · 0-1 12%  
+🔎 **Claves**  
+• Forma: Sabadell ❌➖❌➖➖ | Eibar ❌➖➖❌✅  
+• H2H: 2 desde 2013: 1V-0E-1D · 1.0 goles/partido · +2.5 en 0%  
+• Bajas: Sabadell: sin bajas; Eibar: 0 fuera, 2 duda  
+• Favorito de las casas: Sabadell @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.6: total +9.5 48% · Sabadell +5.5 51% · Eibar +4.5 31%  
+Tarjetas 2.8 - 2.9: total +6.5 36% · Sabadell +2.5 54% · Eibar +3.5 34%  
+Faltas 14.4 - 11.5: total +26.5 44% · Sabadell +13.5 57% · Eibar +13.5 27%  
+Tiros a puerta 4.7 - 3.3: total +8.5 40% · Sabadell +5.5 33% · Eibar +4.5 24%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eibar + Menos de 13.5 faltas de Eibar + Menos de 4.5 córners de Eibar → prob. 39%, cuota justa 2.53 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eibar + Menos de 13.5 faltas de Eibar + Menos de 4.5 córners de Eibar + Menos de 2.5 goles + Menos de 3.5 tarjetas de Eibar → prob. 21%, cuota justa 4.88  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Eibar + Menos de 2.5 goles): cuota Unibet aprox. 2.37 (producto de piernas) · prob. 48% · ventaja +13% → 1 u en la banca de simulación  
 
 ## Willem II vs Feyenoord — 05/12 · 16:30
 
@@ -8914,6 +9228,7 @@ Faltas 10.8 - 8.7: total +21.5 33% · Willem II +10.5 51% · Feyenoord +11.5 18%
 Tiros a puerta 3.5 - 7.7: total +10.5 55% · Willem II +5.5 16% · Feyenoord +5.5 74%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Feyenoord + Menos de 5.5 tiros a puerta de Willem II + Menos de 11.5 faltas de Feyenoord → prob. 61%, cuota justa 1.63 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Feyenoord + Menos de 5.5 tiros a puerta de Willem II + Menos de 11.5 faltas de Feyenoord + Menos de 5.5 córners de Willem II + Más de 2.5 goles → prob. 36%, cuota justa 2.81  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Willem II + Más de 2.5 goles): cuota Unibet aprox. 1.44 (producto de piernas) · prob. 58% · ventaja -17%  
 
 ## Nacional vs Benfica — 05/12 · 16:30
 
@@ -8921,6 +9236,312 @@ Tiros a puerta 3.5 - 7.7: total +10.5 55% · Willem II +5.5 16% · Feyenoord +5.
 
 - ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.85 - 2.38)  
+1 7% · X 16% · 2 77%  
+1X 23% · X2 93% · 12 84%  
++1.5 84% · +2.5 63% · +3.5 40% · Ambos marcan 52%  
+Marcadores: 0-2 11% · 1-2 10% · 0-1 9% · 0-3 9%  
+🔎 **Claves**  
+• Forma: Nacional ❌✅❌✅✅ | Benfica ✅✅✅✅✅  
+• H2H: 32 desde 2005: 2V-5E-25D · 3.3 goles/partido · +2.5 en 62%  
+• Bajas: Nacional: 2 fuera, 1 duda (Leonardo Santos, Filipe Soares); Benfica: 1 fuera, 1 duda (Leandro Barreiro)  
+• Favorito de las casas: Benfica @ 1.16  
+📐 **Estadísticas esperadas**  
+Córners 3.2 - 7.5: total +9.5 62% · Nacional +5.5 13% · Benfica +4.5 79%  
+Tarjetas 3.0 - 2.2: total +5.5 42% · Nacional +2.5 58% · Benfica +2.5 38%  
+Faltas 13.8 - 10.6: total +26.5 34% · Nacional +13.5 51% · Benfica +13.5 20%  
+Tiros a puerta 3.1 - 6.4: total +8.5 60% · Nacional +4.5 21% · Benfica +3.5 85%  
+🧩 Crear apuesta: Menos de 5.5 córners de Nacional + Más de 3.5 tiros a puerta de Benfica + Menos de 13.5 faltas de Benfica → prob. 60%, cuota justa 1.66 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Nacional + Más de 3.5 tiros a puerta de Benfica + Menos de 13.5 faltas de Benfica + Más de 2.5 goles + Menos de 2.5 tarjetas de Benfica → prob. 27%, cuota justa 3.70  
+
+## Willem II vs Feyenoord — 05/12 · 16:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 7.5 córners** @ **1.19** (Unibet) · prob 78% vs casas 77% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.94 - 2.82)  
+1 7% · X 14% · 2 80%  
+1X 20% · X2 93% · 12 86%  
++1.5 89% · +2.5 73% · +3.5 52% · Ambos marcan 58%  
+Marcadores: 0-2 9% · 1-2 9% · 0-3 9% · 1-3 8%  
+🔎 **Claves**  
+• Forma: Willem II ❌❌➖❌➖ | Feyenoord ➖➖❌❌➖  
+• H2H: 32 desde 2005: 4V-7E-21D · 3.2 goles/partido · +2.5 en 50%  
+• Bajas: Willem II: 2 fuera, 3 duda (Nathan Tjoe-A-On, Amine Lachkar); Feyenoord: 4 fuera, 2 duda (Luciano Valente, Jordan Bos, Bart Nieuwkoop)  
+• Favorito de las casas: Feyenoord @ 1.21  
+📐 **Estadísticas esperadas**  
+Córners 3.8 - 6.7: total +10.5 47% · Willem II +5.5 21% · Feyenoord +4.5 72%  
+Tarjetas 1.6 - 1.3: total +3.5 33% · Willem II +1.5 48% · Feyenoord +2.5 14%  
+Faltas 10.8 - 8.7: total +21.5 33% · Willem II +10.5 51% · Feyenoord +11.5 18%  
+Tiros a puerta 3.5 - 7.7: total +10.5 55% · Willem II +5.5 16% · Feyenoord +5.5 74%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Feyenoord + Menos de 5.5 tiros a puerta de Willem II + Menos de 11.5 faltas de Feyenoord → prob. 61%, cuota justa 1.63 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Feyenoord + Menos de 5.5 tiros a puerta de Willem II + Menos de 11.5 faltas de Feyenoord + Menos de 5.5 córners de Willem II + Más de 2.5 goles → prob. 36%, cuota justa 2.81  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Willem II + Más de 2.5 goles): cuota Unibet aprox. 1.44 (producto de piernas) · prob. 58% · ventaja -17%  
+
+## Willem II vs Feyenoord — 05/12 · 16:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 13.5 córners** @ **1.19** (Unibet) · prob 80% vs casas 78% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.94 - 2.82)  
+1 7% · X 14% · 2 80%  
+1X 20% · X2 93% · 12 86%  
++1.5 89% · +2.5 73% · +3.5 52% · Ambos marcan 58%  
+Marcadores: 0-2 9% · 1-2 9% · 0-3 9% · 1-3 8%  
+🔎 **Claves**  
+• Forma: Willem II ❌❌➖❌➖ | Feyenoord ➖➖❌❌➖  
+• H2H: 32 desde 2005: 4V-7E-21D · 3.2 goles/partido · +2.5 en 50%  
+• Bajas: Willem II: 2 fuera, 3 duda (Nathan Tjoe-A-On, Amine Lachkar); Feyenoord: 4 fuera, 2 duda (Luciano Valente, Jordan Bos, Bart Nieuwkoop)  
+• Favorito de las casas: Feyenoord @ 1.21  
+📐 **Estadísticas esperadas**  
+Córners 3.8 - 6.7: total +10.5 47% · Willem II +5.5 21% · Feyenoord +4.5 72%  
+Tarjetas 1.6 - 1.3: total +3.5 33% · Willem II +1.5 48% · Feyenoord +2.5 14%  
+Faltas 10.8 - 8.7: total +21.5 33% · Willem II +10.5 51% · Feyenoord +11.5 18%  
+Tiros a puerta 3.5 - 7.7: total +10.5 55% · Willem II +5.5 16% · Feyenoord +5.5 74%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Feyenoord + Menos de 5.5 tiros a puerta de Willem II + Menos de 11.5 faltas de Feyenoord → prob. 61%, cuota justa 1.63 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Feyenoord + Menos de 5.5 tiros a puerta de Willem II + Menos de 11.5 faltas de Feyenoord + Menos de 5.5 córners de Willem II + Más de 2.5 goles → prob. 36%, cuota justa 2.81  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Willem II + Más de 2.5 goles): cuota Unibet aprox. 1.44 (producto de piernas) · prob. 58% · ventaja -17%  
+
+## Willem II vs Feyenoord — 05/12 · 16:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 4.5 córners de Feyenoord** @ **1.20** (Unibet) · prob 74% vs casas 76% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.94 - 2.82)  
+1 7% · X 14% · 2 80%  
+1X 20% · X2 93% · 12 86%  
++1.5 89% · +2.5 73% · +3.5 52% · Ambos marcan 58%  
+Marcadores: 0-2 9% · 1-2 9% · 0-3 9% · 1-3 8%  
+🔎 **Claves**  
+• Forma: Willem II ❌❌➖❌➖ | Feyenoord ➖➖❌❌➖  
+• H2H: 32 desde 2005: 4V-7E-21D · 3.2 goles/partido · +2.5 en 50%  
+• Bajas: Willem II: 2 fuera, 3 duda (Nathan Tjoe-A-On, Amine Lachkar); Feyenoord: 4 fuera, 2 duda (Luciano Valente, Jordan Bos, Bart Nieuwkoop)  
+• Favorito de las casas: Feyenoord @ 1.21  
+📐 **Estadísticas esperadas**  
+Córners 3.8 - 6.7: total +10.5 47% · Willem II +5.5 21% · Feyenoord +4.5 72%  
+Tarjetas 1.6 - 1.3: total +3.5 33% · Willem II +1.5 48% · Feyenoord +2.5 14%  
+Faltas 10.8 - 8.7: total +21.5 33% · Willem II +10.5 51% · Feyenoord +11.5 18%  
+Tiros a puerta 3.5 - 7.7: total +10.5 55% · Willem II +5.5 16% · Feyenoord +5.5 74%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Feyenoord + Menos de 5.5 tiros a puerta de Willem II + Menos de 11.5 faltas de Feyenoord → prob. 61%, cuota justa 1.63 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Feyenoord + Menos de 5.5 tiros a puerta de Willem II + Menos de 11.5 faltas de Feyenoord + Menos de 5.5 córners de Willem II + Más de 2.5 goles → prob. 36%, cuota justa 2.81  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Willem II + Más de 2.5 goles): cuota Unibet aprox. 1.44 (producto de piernas) · prob. 58% · ventaja -17%  
+
+## Willem II vs Feyenoord — 05/12 · 16:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 5.5 córners de Feyenoord** @ **2.70** (Unibet) · prob 37% vs casas 34% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.94 - 2.82)  
+1 7% · X 14% · 2 80%  
+1X 20% · X2 93% · 12 86%  
++1.5 89% · +2.5 73% · +3.5 52% · Ambos marcan 58%  
+Marcadores: 0-2 9% · 1-2 9% · 0-3 9% · 1-3 8%  
+🔎 **Claves**  
+• Forma: Willem II ❌❌➖❌➖ | Feyenoord ➖➖❌❌➖  
+• H2H: 32 desde 2005: 4V-7E-21D · 3.2 goles/partido · +2.5 en 50%  
+• Bajas: Willem II: 2 fuera, 3 duda (Nathan Tjoe-A-On, Amine Lachkar); Feyenoord: 4 fuera, 2 duda (Luciano Valente, Jordan Bos, Bart Nieuwkoop)  
+• Favorito de las casas: Feyenoord @ 1.21  
+📐 **Estadísticas esperadas**  
+Córners 3.8 - 6.7: total +10.5 47% · Willem II +5.5 21% · Feyenoord +4.5 72%  
+Tarjetas 1.6 - 1.3: total +3.5 33% · Willem II +1.5 48% · Feyenoord +2.5 14%  
+Faltas 10.8 - 8.7: total +21.5 33% · Willem II +10.5 51% · Feyenoord +11.5 18%  
+Tiros a puerta 3.5 - 7.7: total +10.5 55% · Willem II +5.5 16% · Feyenoord +5.5 74%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Feyenoord + Menos de 5.5 tiros a puerta de Willem II + Menos de 11.5 faltas de Feyenoord → prob. 61%, cuota justa 1.63 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Feyenoord + Menos de 5.5 tiros a puerta de Willem II + Menos de 11.5 faltas de Feyenoord + Menos de 5.5 córners de Willem II + Más de 2.5 goles → prob. 36%, cuota justa 2.81  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Willem II + Más de 2.5 goles): cuota Unibet aprox. 1.44 (producto de piernas) · prob. 58% · ventaja -17%  
+
+## Willem II vs Feyenoord — 05/12 · 16:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 4.5 córners de Willem II** @ **3.40** (Unibet) · prob 30% vs casas 27% · ventaja +2%
+
+- ❌ Valor: ventaja +2% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.94 - 2.82)  
+1 7% · X 14% · 2 80%  
+1X 20% · X2 93% · 12 86%  
++1.5 89% · +2.5 73% · +3.5 52% · Ambos marcan 58%  
+Marcadores: 0-2 9% · 1-2 9% · 0-3 9% · 1-3 8%  
+🔎 **Claves**  
+• Forma: Willem II ❌❌➖❌➖ | Feyenoord ➖➖❌❌➖  
+• H2H: 32 desde 2005: 4V-7E-21D · 3.2 goles/partido · +2.5 en 50%  
+• Bajas: Willem II: 2 fuera, 3 duda (Nathan Tjoe-A-On, Amine Lachkar); Feyenoord: 4 fuera, 2 duda (Luciano Valente, Jordan Bos, Bart Nieuwkoop)  
+• Favorito de las casas: Feyenoord @ 1.21  
+📐 **Estadísticas esperadas**  
+Córners 3.8 - 6.7: total +10.5 47% · Willem II +5.5 21% · Feyenoord +4.5 72%  
+Tarjetas 1.6 - 1.3: total +3.5 33% · Willem II +1.5 48% · Feyenoord +2.5 14%  
+Faltas 10.8 - 8.7: total +21.5 33% · Willem II +10.5 51% · Feyenoord +11.5 18%  
+Tiros a puerta 3.5 - 7.7: total +10.5 55% · Willem II +5.5 16% · Feyenoord +5.5 74%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Feyenoord + Menos de 5.5 tiros a puerta de Willem II + Menos de 11.5 faltas de Feyenoord → prob. 61%, cuota justa 1.63 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Feyenoord + Menos de 5.5 tiros a puerta de Willem II + Menos de 11.5 faltas de Feyenoord + Menos de 5.5 córners de Willem II + Más de 2.5 goles → prob. 36%, cuota justa 2.81  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Willem II + Más de 2.5 goles): cuota Unibet aprox. 1.44 (producto de piernas) · prob. 58% · ventaja -17%  
+
+## Willem II vs Feyenoord — 05/12 · 16:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 5.5 córners de Willem II** @ **1.11** (Unibet) · prob 81% vs casas 82% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.94 - 2.82)  
+1 7% · X 14% · 2 80%  
+1X 20% · X2 93% · 12 86%  
++1.5 89% · +2.5 73% · +3.5 52% · Ambos marcan 58%  
+Marcadores: 0-2 9% · 1-2 9% · 0-3 9% · 1-3 8%  
+🔎 **Claves**  
+• Forma: Willem II ❌❌➖❌➖ | Feyenoord ➖➖❌❌➖  
+• H2H: 32 desde 2005: 4V-7E-21D · 3.2 goles/partido · +2.5 en 50%  
+• Bajas: Willem II: 2 fuera, 3 duda (Nathan Tjoe-A-On, Amine Lachkar); Feyenoord: 4 fuera, 2 duda (Luciano Valente, Jordan Bos, Bart Nieuwkoop)  
+• Favorito de las casas: Feyenoord @ 1.21  
+📐 **Estadísticas esperadas**  
+Córners 3.8 - 6.7: total +10.5 47% · Willem II +5.5 21% · Feyenoord +4.5 72%  
+Tarjetas 1.6 - 1.3: total +3.5 33% · Willem II +1.5 48% · Feyenoord +2.5 14%  
+Faltas 10.8 - 8.7: total +21.5 33% · Willem II +10.5 51% · Feyenoord +11.5 18%  
+Tiros a puerta 3.5 - 7.7: total +10.5 55% · Willem II +5.5 16% · Feyenoord +5.5 74%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Feyenoord + Menos de 5.5 tiros a puerta de Willem II + Menos de 11.5 faltas de Feyenoord → prob. 61%, cuota justa 1.63 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Feyenoord + Menos de 5.5 tiros a puerta de Willem II + Menos de 11.5 faltas de Feyenoord + Menos de 5.5 córners de Willem II + Más de 2.5 goles → prob. 36%, cuota justa 2.81  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Willem II + Más de 2.5 goles): cuota Unibet aprox. 1.44 (producto de piernas) · prob. 58% · ventaja -17%  
+
+## Nacional vs Benfica — 05/12 · 16:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 6.5 córners de Benfica** @ **1.43** (Unibet) · prob 60% vs casas 64% · ventaja -14%
+
+- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.85 - 2.38)  
+1 7% · X 16% · 2 77%  
+1X 23% · X2 93% · 12 84%  
++1.5 84% · +2.5 63% · +3.5 40% · Ambos marcan 52%  
+Marcadores: 0-2 11% · 1-2 10% · 0-1 9% · 0-3 9%  
+🔎 **Claves**  
+• Forma: Nacional ❌✅❌✅✅ | Benfica ✅✅✅✅✅  
+• H2H: 32 desde 2005: 2V-5E-25D · 3.3 goles/partido · +2.5 en 62%  
+• Bajas: Nacional: 2 fuera, 1 duda (Leonardo Santos, Filipe Soares); Benfica: 1 fuera, 1 duda (Leandro Barreiro)  
+• Favorito de las casas: Benfica @ 1.16  
+📐 **Estadísticas esperadas**  
+Córners 3.2 - 7.5: total +9.5 62% · Nacional +5.5 13% · Benfica +4.5 79%  
+Tarjetas 3.0 - 2.2: total +5.5 42% · Nacional +2.5 58% · Benfica +2.5 38%  
+Faltas 13.8 - 10.6: total +26.5 34% · Nacional +13.5 51% · Benfica +13.5 20%  
+Tiros a puerta 3.1 - 6.4: total +8.5 60% · Nacional +4.5 21% · Benfica +3.5 85%  
+🧩 Crear apuesta: Menos de 5.5 córners de Nacional + Más de 3.5 tiros a puerta de Benfica + Menos de 13.5 faltas de Benfica → prob. 60%, cuota justa 1.66 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Nacional + Más de 3.5 tiros a puerta de Benfica + Menos de 13.5 faltas de Benfica + Más de 2.5 goles + Menos de 2.5 tarjetas de Benfica → prob. 27%, cuota justa 3.70  
+
+## Nacional vs Benfica — 05/12 · 16:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 6.5 córners de Benfica** @ **2.55** (Unibet) · prob 40% vs casas 36% · ventaja +1%
+
+- ❌ Valor: ventaja +1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.85 - 2.38)  
+1 7% · X 16% · 2 77%  
+1X 23% · X2 93% · 12 84%  
++1.5 84% · +2.5 63% · +3.5 40% · Ambos marcan 52%  
+Marcadores: 0-2 11% · 1-2 10% · 0-1 9% · 0-3 9%  
+🔎 **Claves**  
+• Forma: Nacional ❌✅❌✅✅ | Benfica ✅✅✅✅✅  
+• H2H: 32 desde 2005: 2V-5E-25D · 3.3 goles/partido · +2.5 en 62%  
+• Bajas: Nacional: 2 fuera, 1 duda (Leonardo Santos, Filipe Soares); Benfica: 1 fuera, 1 duda (Leandro Barreiro)  
+• Favorito de las casas: Benfica @ 1.16  
+📐 **Estadísticas esperadas**  
+Córners 3.2 - 7.5: total +9.5 62% · Nacional +5.5 13% · Benfica +4.5 79%  
+Tarjetas 3.0 - 2.2: total +5.5 42% · Nacional +2.5 58% · Benfica +2.5 38%  
+Faltas 13.8 - 10.6: total +26.5 34% · Nacional +13.5 51% · Benfica +13.5 20%  
+Tiros a puerta 3.1 - 6.4: total +8.5 60% · Nacional +4.5 21% · Benfica +3.5 85%  
+🧩 Crear apuesta: Menos de 5.5 córners de Nacional + Más de 3.5 tiros a puerta de Benfica + Menos de 13.5 faltas de Benfica → prob. 60%, cuota justa 1.66 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Nacional + Más de 3.5 tiros a puerta de Benfica + Menos de 13.5 faltas de Benfica + Más de 2.5 goles + Menos de 2.5 tarjetas de Benfica → prob. 27%, cuota justa 3.70  
+
+## Nacional vs Benfica — 05/12 · 16:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 9.5 córners** @ **1.43** (Unibet) · prob 63% vs casas 64% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.85 - 2.38)  
+1 7% · X 16% · 2 77%  
+1X 23% · X2 93% · 12 84%  
++1.5 84% · +2.5 63% · +3.5 40% · Ambos marcan 52%  
+Marcadores: 0-2 11% · 1-2 10% · 0-1 9% · 0-3 9%  
+🔎 **Claves**  
+• Forma: Nacional ❌✅❌✅✅ | Benfica ✅✅✅✅✅  
+• H2H: 32 desde 2005: 2V-5E-25D · 3.3 goles/partido · +2.5 en 62%  
+• Bajas: Nacional: 2 fuera, 1 duda (Leonardo Santos, Filipe Soares); Benfica: 1 fuera, 1 duda (Leandro Barreiro)  
+• Favorito de las casas: Benfica @ 1.16  
+📐 **Estadísticas esperadas**  
+Córners 3.2 - 7.5: total +9.5 62% · Nacional +5.5 13% · Benfica +4.5 79%  
+Tarjetas 3.0 - 2.2: total +5.5 42% · Nacional +2.5 58% · Benfica +2.5 38%  
+Faltas 13.8 - 10.6: total +26.5 34% · Nacional +13.5 51% · Benfica +13.5 20%  
+Tiros a puerta 3.1 - 6.4: total +8.5 60% · Nacional +4.5 21% · Benfica +3.5 85%  
+🧩 Crear apuesta: Menos de 5.5 córners de Nacional + Más de 3.5 tiros a puerta de Benfica + Menos de 13.5 faltas de Benfica → prob. 60%, cuota justa 1.66 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Nacional + Más de 3.5 tiros a puerta de Benfica + Menos de 13.5 faltas de Benfica + Más de 2.5 goles + Menos de 2.5 tarjetas de Benfica → prob. 27%, cuota justa 3.70  
+
+## Nacional vs Benfica — 05/12 · 16:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 11.5 córners** @ **1.66** (Unibet) · prob 58% vs casas 55% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.85 - 2.38)  
+1 7% · X 16% · 2 77%  
+1X 23% · X2 93% · 12 84%  
++1.5 84% · +2.5 63% · +3.5 40% · Ambos marcan 52%  
+Marcadores: 0-2 11% · 1-2 10% · 0-1 9% · 0-3 9%  
+🔎 **Claves**  
+• Forma: Nacional ❌✅❌✅✅ | Benfica ✅✅✅✅✅  
+• H2H: 32 desde 2005: 2V-5E-25D · 3.3 goles/partido · +2.5 en 62%  
+• Bajas: Nacional: 2 fuera, 1 duda (Leonardo Santos, Filipe Soares); Benfica: 1 fuera, 1 duda (Leandro Barreiro)  
+• Favorito de las casas: Benfica @ 1.16  
+📐 **Estadísticas esperadas**  
+Córners 3.2 - 7.5: total +9.5 62% · Nacional +5.5 13% · Benfica +4.5 79%  
+Tarjetas 3.0 - 2.2: total +5.5 42% · Nacional +2.5 58% · Benfica +2.5 38%  
+Faltas 13.8 - 10.6: total +26.5 34% · Nacional +13.5 51% · Benfica +13.5 20%  
+Tiros a puerta 3.1 - 6.4: total +8.5 60% · Nacional +4.5 21% · Benfica +3.5 85%  
+🧩 Crear apuesta: Menos de 5.5 córners de Nacional + Más de 3.5 tiros a puerta de Benfica + Menos de 13.5 faltas de Benfica → prob. 60%, cuota justa 1.66 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Nacional + Más de 3.5 tiros a puerta de Benfica + Menos de 13.5 faltas de Benfica + Más de 2.5 goles + Menos de 2.5 tarjetas de Benfica → prob. 27%, cuota justa 3.70  
+
+## Nacional vs Benfica — 05/12 · 16:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 2.5 córners de Nacional** @ **1.72** (Unibet) · prob 56% vs casas 53% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.85 - 2.38)  
+1 7% · X 16% · 2 77%  
+1X 23% · X2 93% · 12 84%  
++1.5 84% · +2.5 63% · +3.5 40% · Ambos marcan 52%  
+Marcadores: 0-2 11% · 1-2 10% · 0-1 9% · 0-3 9%  
+🔎 **Claves**  
+• Forma: Nacional ❌✅❌✅✅ | Benfica ✅✅✅✅✅  
+• H2H: 32 desde 2005: 2V-5E-25D · 3.3 goles/partido · +2.5 en 62%  
+• Bajas: Nacional: 2 fuera, 1 duda (Leonardo Santos, Filipe Soares); Benfica: 1 fuera, 1 duda (Leandro Barreiro)  
+• Favorito de las casas: Benfica @ 1.16  
+📐 **Estadísticas esperadas**  
+Córners 3.2 - 7.5: total +9.5 62% · Nacional +5.5 13% · Benfica +4.5 79%  
+Tarjetas 3.0 - 2.2: total +5.5 42% · Nacional +2.5 58% · Benfica +2.5 38%  
+Faltas 13.8 - 10.6: total +26.5 34% · Nacional +13.5 51% · Benfica +13.5 20%  
+Tiros a puerta 3.1 - 6.4: total +8.5 60% · Nacional +4.5 21% · Benfica +3.5 85%  
+🧩 Crear apuesta: Menos de 5.5 córners de Nacional + Más de 3.5 tiros a puerta de Benfica + Menos de 13.5 faltas de Benfica → prob. 60%, cuota justa 1.66 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Nacional + Más de 3.5 tiros a puerta de Benfica + Menos de 13.5 faltas de Benfica + Más de 2.5 goles + Menos de 2.5 tarjetas de Benfica → prob. 27%, cuota justa 3.70  
+
+## Nacional vs Benfica — 05/12 · 16:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 3.5 córners de Nacional** @ **1.44** (Unibet) · prob 62% vs casas 64% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 0.85 - 2.38)  
 1 7% · X 16% · 2 77%  
