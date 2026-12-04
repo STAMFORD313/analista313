@@ -1345,14 +1345,6 @@
   "wta|2026-12-05|Aliona Falei|Zhang Shuai",
   "wta|2026-12-05|Laura Pigossi|Ipek Oz",
   "wta|2026-12-05|Darja Semenistaja|Anastasia Zolotareva",
-  "fc|2404997",
-  "cs2|135050",
-  "cs2|135051",
-  "cs2|135052",
-  "cs2|135053",
-  "fc|2407717",
-  "fc|2407719",
-  "fc|2407790",
   "fc|2405697",
   "fc|2407793",
   "fc|2407792",
@@ -2352,7 +2344,11 @@
   "cs2|135002",
   "fc|2414337",
   "fc|2413826",
-  "fc|2413827"
+  "fc|2413827",
+  "cs2|135536",
+  "fc|2413830",
+  "fc|2413461",
+  "fc|2414204"
  ],
  "signals": [
   {
@@ -43237,27 +43233,17 @@
    "start": "2026-12-04T21:14:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League B 2x6",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 91.950 partidos)",
-    "Goles esperados: trisedmice 4.35 · Buu 4.57",
-    "Ganador: trisedmice 37% · empate 15% · Buu 48%",
-    "Total: más de 8.5 goles 53% · menos 47%",
-    "Hándicap Buu: −1.5 33% · −2.5 22%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: trisedmice ❌➖➖❌➖ | Buu ✅✅✅❌✅",
-    "• Partidos: trisedmice 195 | Buu 1010",
-    "• Liga: Champions League B 2x6",
-    "• Unibet: 1 1.63 · X 6.50 · 2 2.63 (sin margen 53%/13%/33%) · ventaja +26%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.63 (+26%) · Paf España 2.63 (+26%)"
-   ],
    "context": "EA FC Esoccer Battle trisedmice vs Buu (Champions League B 2x6): goles esperados 4.35-4.57, 1X2 37%/15%/48%. Sin cuotas de casa.",
    "captured": "2026-12-04T20:41",
    "version": "a00d9cd",
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "5-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -43299,27 +43285,17 @@
    "start": "2026-12-04T21:19:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 91.950 partidos)",
-    "Goles esperados: reddevil 1.97 · tizzy 5.66",
-    "Ganador: reddevil 3% · empate 5% · tizzy 92%",
-    "Total: más de 7.5 goles 49% · menos 51%",
-    "Hándicap tizzy: −1.5 79% · −2.5 66%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: reddevil ❌❌❌❌❌ | tizzy ❌✅✅➖❌",
-    "• Partidos: reddevil 325 | tizzy 712",
-    "• Liga: World Cup A",
-    "• Unibet: 1 5.50 · X 5.10 · 2 1.29 (sin margen 16%/17%/67%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.29 (+18%) · Paf España 1.29 (+18%)"
-   ],
    "context": "EA FC Esoccer Battle reddevil vs tizzy (World Cup A): goles esperados 1.97-5.66, 1X2 3%/5%/92%. Sin cuotas de casa.",
    "captured": "2026-12-04T20:41",
    "version": "a00d9cd",
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "0-10",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -43370,26 +43346,16 @@
    "start": "2026-12-04T21:22:00+00:00",
    "league": "🎮⚽ FC 27 · Portugal Primera",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 91.980 partidos)",
-    "Goles esperados: Kholys 3.16 · curuza 3.22",
-    "Ganador: Kholys 44% · empate 19% · curuza 38%",
-    "Total: más de 6.5 goles 45% · menos 55%",
-    "Hándicap curuza: −1.5 28% · −2.5 16%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Kholys ✅❌➖➖✅ | curuza ❌✅➖➖❌",
-    "• Partidos: Kholys 693 | curuza 1118",
-    "• Liga: Portugal Primera",
-    "• Unibet: 1 1.58 · X 5.30 · 2 3.20 (sin margen 56%/17%/28%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 3.20 (+20%) · Paf España 3.20 (+20%)"
-   ],
    "context": "EA FC Esoccer Battle Kholys vs curuza (Portugal Primera): goles esperados 3.16-3.22, 1X2 44%/19%/38%. Sin cuotas de casa.",
    "captured": "2026-12-04T21:10",
    "version": "a9b6d44",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "5-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -43405,23 +43371,114 @@
    "start": "2026-12-04T21:34:00+00:00",
    "league": "🎮⚽ FC 27 · Portugal Primera",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 91.980 partidos)",
-    "Goles esperados: curuza 3.19 · hrk 3.14",
-    "Ganador: curuza 41% · empate 19% · hrk 40%",
-    "Total: más de 6.5 goles 45% · menos 55%",
-    "Hándicap curuza: −1.5 28% · −2.5 16%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: curuza ❌✅➖➖❌ | hrk ✅❌❌➖✅",
-    "• Partidos: curuza 1118 | hrk 1118",
-    "• Liga: Portugal Primera",
-    "• Unibet: 1 2.90 · X 3.85 · 2 1.83 (sin margen 30%/23%/47%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.90 (+20%) · Paf España 2.90 (+20%)"
-   ],
    "context": "EA FC Esoccer Battle curuza vs hrk (Portugal Primera): goles esperados 3.19-3.14, 1X2 41%/19%/40%. Sin cuotas de casa.",
    "captured": "2026-12-04T21:10",
    "version": "a9b6d44",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Kholys",
+   "odds": 2.8,
+   "book": "Unibet",
+   "implied": 0.31,
+   "edge": 0.209,
+   "sin_stake": true,
+   "p": 0.432,
+   "key": "fc|2413830",
+   "match": "hrk vs Kholys",
+   "start": "2026-12-04T21:46:00+00:00",
+   "league": "🎮⚽ FC 27 · Portugal Primera",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 92.006 partidos)",
+    "Goles esperados: hrk 2.95 · Kholys 2.97",
+    "Ganador: hrk 37% · empate 19% · Kholys 43%",
+    "Total: más de 5.5 goles 54% · menos 46%",
+    "Hándicap Kholys: −1.5 27% · −2.5 15%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: hrk ❌➖✅➖✅ | Kholys ➖➖✅✅✅",
+    "• Partidos: hrk 1120 | Kholys 695",
+    "• Liga: Portugal Primera",
+    "• Unibet: 1 2.05 · X 3.25 · 2 2.80 (sin margen 42%/27%/31%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.80 (+21%) · Paf España 2.80 (+21%)"
+   ],
+   "context": "EA FC Esoccer Battle hrk vs Kholys (Portugal Primera): goles esperados 2.95-2.97, 1X2 37%/19%/43%. Sin cuotas de casa.",
+   "captured": "2026-12-04T21:40",
+   "version": "f5c1b96",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "D",
+   "pick": "Empate",
+   "odds": 8.0,
+   "book": "Unibet",
+   "implied": 0.109,
+   "edge": 0.129,
+   "sin_stake": true,
+   "p": 0.141,
+   "key": "fc|2413461",
+   "match": "nicky vs rostyk",
+   "start": "2026-12-04T22:36:00+00:00",
+   "league": "🎮⚽ FC 27 · Argentina Super League 2x6",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 92.006 partidos)",
+    "Goles esperados: nicky 4.60 · rostyk 5.23",
+    "Ganador: nicky 32% · empate 14% · rostyk 54%",
+    "Total: más de 9.5 goles 52% · menos 48%",
+    "Hándicap rostyk: −1.5 39% · −2.5 27%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: nicky ❌❌✅➖➖ | rostyk ✅✅✅❌❌",
+    "• Partidos: nicky 491 | rostyk 478",
+    "• Liga: Argentina Super League 2x6",
+    "• Unibet: 1 3.40 · X 8.00 · 2 1.37 (sin margen 26%/11%/64%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 8.00 (+13%) · Paf España 8.00 (+13%)"
+   ],
+   "context": "EA FC Esoccer Battle nicky vs rostyk (Argentina Super League 2x6): goles esperados 4.60-5.23, 1X2 32%/14%/54%. Sin cuotas de casa.",
+   "captured": "2026-12-04T21:40",
+   "version": "f5c1b96",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Taz",
+   "odds": 2.1,
+   "book": "Unibet",
+   "implied": 0.415,
+   "edge": 0.121,
+   "sin_stake": true,
+   "p": 0.534,
+   "key": "fc|2414204",
+   "match": "Ganger_29 vs Taz",
+   "start": "2026-12-04T22:04:00+00:00",
+   "league": "🎮⚽ FC 27 · LaLiga",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 92.006 partidos)",
+    "Goles esperados: Ganger_29 3.23 · Taz 3.74",
+    "Ganador: Ganger_29 30% · empate 17% · Taz 53%",
+    "Total: más de 6.5 goles 55% · menos 45%",
+    "Hándicap Taz: −1.5 35% · −2.5 22%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Ganger_29 ✅✅❌❌❌ | Taz ✅✅❌✅✅",
+    "• Partidos: Ganger_29 1272 | Taz 1430",
+    "• Liga: LaLiga",
+    "• Unibet: 1 2.20 · X 4.60 · 2 2.10 (sin margen 40%/19%/41%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.10 (+12%) · Paf España 2.10 (+12%)"
+   ],
+   "context": "EA FC Esoccer Battle Ganger_29 vs Taz (LaLiga): goles esperados 3.23-3.74, 1X2 30%/17%/53%. Sin cuotas de casa.",
+   "captured": "2026-12-04T21:40",
+   "version": "f5c1b96",
    "bajas": "",
    "considered": true,
    "placed": false
@@ -49788,7 +49845,8 @@
      "line": 4.5,
      "text": "Menos de 4.5 córners de Crystal Palace"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "E0|2026-12-05|Bournemouth|Hull": {
    "match": "Bournemouth vs Hull",
@@ -49943,7 +50001,8 @@
      "line": 2.5,
      "text": "Menos de 2.5 goles"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "E0|2026-12-05|Leeds|Ipswich": {
    "match": "Leeds vs Ipswich",
@@ -50098,7 +50157,8 @@
      "line": 2.5,
      "text": "Más de 2.5 goles"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "E0|2026-12-05|Man United|Coventry": {
    "match": "Man United vs Coventry",
@@ -50511,7 +50571,8 @@
      "line": 11.5,
      "text": "Menos de 11.5 faltas de Charlton"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "E1|2026-12-05|Norwich|Wrexham": {
    "match": "Norwich vs Wrexham",
@@ -50647,7 +50708,8 @@
      "line": 11.5,
      "text": "Menos de 11.5 faltas de Norwich"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "E1|2026-12-05|Portsmouth|West Brom": {
    "match": "Portsmouth vs West Brom",
@@ -50775,7 +50837,8 @@
      "line": 5.5,
      "text": "Menos de 5.5 córners de Portsmouth"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "E1|2026-12-05|Stoke|QPR": {
    "match": "Stoke vs QPR",
@@ -61004,9 +61067,9 @@
    ]
   }
  },
- "combo_sent": "2026-12-04T18:11:01.470427+00:00",
- "fc_sim_sent": "2026-12-04T15:38:58.125876+00:00",
- "fc_sim_n": 4763,
+ "combo_sent": "2026-12-04T21:40:03.716553+00:00",
+ "fc_sim_sent": "2026-12-04T21:40:01.732935+00:00",
+ "fc_sim_n": 4800,
  "kambi_ok": [
   "E0|2026-12-01|Coventry|Ipswich",
   "SP1|2026-12-02|Sociedad|Real Madrid",
