@@ -91303,18 +91303,18 @@ id,tournament_id,club1,club2,ht1,ht2
 2414067,264099,Frankfurt,B Dortmund,,
 2414068,264099,Leipzig,Bayern Munchen,,
 2414056,264099,Stuttgart,B Dortmund,,
-2413743,264073,Aston Villa,Salzburg,1,0
-2413744,264073,Roma,Fenerbahce,2,2
-2413745,264073,Fenerbahce,Aston Villa,1,1
-2413746,264073,Salzburg,Porto,2,0
-2413747,264073,Porto,Fenerbahce,1,3
-2413748,264073,Aston Villa,Roma,0,2
-2413749,264073,Roma,Porto,2,0
-2413750,264073,Fenerbahce,Salzburg,3,1
-2413751,264073,Salzburg,Roma,0,1
-2413752,264073,Porto,Aston Villa,1,0
-2413753,264073,Salzburg,Aston Villa,0,1
-2413754,264073,Fenerbahce,Roma,0,1
+2413743,264073,Aston Villa,Salzburg,1.0,0.0
+2413744,264073,Roma,Fenerbahce,2.0,2.0
+2413745,264073,Fenerbahce,Aston Villa,1.0,1.0
+2413746,264073,Salzburg,Porto,2.0,0.0
+2413747,264073,Porto,Fenerbahce,1.0,3.0
+2413748,264073,Aston Villa,Roma,0.0,2.0
+2413749,264073,Roma,Porto,2.0,0.0
+2413750,264073,Fenerbahce,Salzburg,3.0,1.0
+2413751,264073,Salzburg,Roma,0.0,1.0
+2413752,264073,Porto,Aston Villa,1.0,0.0
+2413753,264073,Salzburg,Aston Villa,0.0,1.0
+2413754,264073,Fenerbahce,Roma,0.0,1.0
 2413755,264073,Aston Villa,Fenerbahce,,
 2413756,264073,Porto,Salzburg,,
 2413757,264073,Fenerbahce,Porto,,
@@ -91323,3 +91323,21 @@ id,tournament_id,club1,club2,ht1,ht2
 2413760,264073,Salzburg,Fenerbahce,,
 2413761,264073,Roma,Salzburg,,
 2413762,264073,Aston Villa,Porto,,
+2413567,264044,Man Utd,Nottm Forest,1,0
+2413568,264044,Newcastle,Aston Villa,1,3
+2413569,264044,Newcastle,Man Utd,3,2
+2413570,264044,Aston Villa,Nottm Forest,3,0
+2413571,264044,Nottm Forest,Newcastle,1,1
+2413572,264044,Aston Villa,Man Utd,4,1
+2413573,264044,Man Utd,Nottm Forest,1,3
+2413574,264044,Newcastle,Aston Villa,2,2
+2413575,264044,Newcastle,Man Utd,3,1
+2413576,264044,Aston Villa,Nottm Forest,2,0
+2413577,264044,Nottm Forest,Newcastle,,
+2413578,264044,Aston Villa,Man Utd,,
+2413579,264044,Man Utd,Nottm Forest,,
+2413580,264044,Newcastle,Aston Villa,,
+2413581,264044,Newcastle,Man Utd,,
+2413582,264044,Aston Villa,Nottm Forest,,
+2413583,264044,Nottm Forest,Newcastle,,
+2413584,264044,Aston Villa,Man Utd,,
