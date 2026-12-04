@@ -91655,3 +91655,63 @@ id,tournament_id,club1,club2,ht1,ht2
 2413820,264083,Atleti,Villarreal,,
 2413821,264083,Barcelona,Atleti,,
 2413822,264083,Real Madrid,Athletic Club,,
+2413209,264038,PSV,Ajax,0,2
+2413210,264038,Feyenoord,Twente,1,2
+2413211,264038,Twente,PSV,1,2
+2413212,264038,Ajax,AZ Alkmaar,0,0
+2413213,264038,AZ Alkmaar,Twente,2,2
+2413214,264038,PSV,Feyenoord,1,1
+2413215,264038,Feyenoord,AZ Alkmaar,0,1
+2413216,264038,Twente,Ajax,0,1
+2413217,264038,Ajax,Feyenoord,1,4
+2413218,264038,AZ Alkmaar,PSV,0,1
+2413219,264038,Ajax,PSV,,
+2413220,264038,Twente,Feyenoord,,
+2413221,264038,PSV,Twente,,
+2413222,264038,AZ Alkmaar,Ajax,,
+2413223,264038,Twente,AZ Alkmaar,,
+2413224,264038,Feyenoord,PSV,,
+2413225,264038,AZ Alkmaar,Feyenoord,,
+2413226,264038,Ajax,Twente,,
+2413227,264038,Feyenoord,Ajax,,
+2413228,264038,PSV,AZ Alkmaar,,
+2413279,264043,Paris,Real Madrid,1,1
+2413280,264043,Bayern Munchen,Atleti,0,0
+2413281,264043,Atleti,Paris,1,1
+2413282,264043,Real Madrid,Liverpool,0,2
+2413283,264043,Liverpool,Atleti,1,1
+2413284,264043,Paris,Bayern Munchen,0,0
+2413285,264043,Bayern Munchen,Liverpool,0,1
+2413286,264043,Atleti,Real Madrid,1,1
+2413287,264043,Real Madrid,Bayern Munchen,2,0
+2413288,264043,Liverpool,Paris,0,0
+2413289,264043,Real Madrid,Paris,0,0
+2413290,264043,Atleti,Bayern Munchen,0,1
+2413291,264043,Paris,Atleti,0,0
+2413292,264043,Liverpool,Real Madrid,0,0
+2413293,264043,Atleti,Liverpool,,
+2413294,264043,Bayern Munchen,Paris,,
+2413295,264043,Liverpool,Bayern Munchen,,
+2413296,264043,Real Madrid,Atleti,,
+2413297,264043,Bayern Munchen,Real Madrid,,
+2413298,264043,Paris,Liverpool,,
+2414459,264107,France,Spain,4,2
+2414460,264107,England,Argentina,2,2
+2414461,264107,Argentina,France,2,2
+2414462,264107,Spain,Germany,4,1
+2414463,264107,Germany,Argentina,1,1
+2414464,264107,France,England,4,4
+2414465,264107,England,Germany,3,1
+2414466,264107,Argentina,Spain,4,4
+2414467,264107,Spain,England,,
+2414468,264107,Germany,France,,
+2414469,264107,Spain,France,,
+2414470,264107,Argentina,England,,
+2414471,264107,France,Argentina,,
+2414472,264107,Germany,Spain,,
+2414473,264107,Argentina,Germany,,
+2414474,264107,England,France,,
+2414475,264107,Germany,England,,
+2414476,264107,Spain,Argentina,,
+2414477,264107,England,Spain,,
+2414478,264107,France,Germany,,
