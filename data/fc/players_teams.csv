@@ -92115,30 +92115,30 @@ id,tournament_id,club1,club2,ht1,ht2
 2413840,264077,Vitoria SC,Braga,,
 2413841,264077,Porto,Vitoria SC,,
 2413842,264077,Benfica,Sporting CP,,
-2413379,264052,Norway,Germany,0,1
-2413380,264052,Morocco,Netherlands,2,4
-2413381,264052,Netherlands,Norway,0,1
-2413382,264052,Germany,Czechia,0,1
-2413383,264052,Czechia,Netherlands,2,2
-2413384,264052,Norway,Morocco,3,3
-2413385,264052,Morocco,Czechia,1,0
-2413386,264052,Netherlands,Germany,1,0
-2413387,264052,Germany,Morocco,3,2
-2413388,264052,Czechia,Norway,2,2
-2413389,264052,Germany,Norway,1,0
-2413390,264052,Netherlands,Morocco,1,2
-2413391,264052,Norway,Netherlands,1,1
-2413392,264052,Czechia,Germany,1,1
+2413379,264052,Norway,Germany,0.0,1.0
+2413380,264052,Morocco,Netherlands,2.0,4.0
+2413381,264052,Netherlands,Norway,0.0,1.0
+2413382,264052,Germany,Czechia,0.0,1.0
+2413383,264052,Czechia,Netherlands,2.0,2.0
+2413384,264052,Norway,Morocco,3.0,3.0
+2413385,264052,Morocco,Czechia,1.0,0.0
+2413386,264052,Netherlands,Germany,1.0,0.0
+2413387,264052,Germany,Morocco,3.0,2.0
+2413388,264052,Czechia,Norway,2.0,2.0
+2413389,264052,Germany,Norway,1.0,0.0
+2413390,264052,Netherlands,Morocco,1.0,2.0
+2413391,264052,Norway,Netherlands,1.0,1.0
+2413392,264052,Czechia,Germany,1.0,1.0
 2413393,264052,Netherlands,Czechia,,
 2413394,264052,Morocco,Norway,,
 2413395,264052,Czechia,Morocco,,
 2413396,264052,Germany,Netherlands,,
 2413397,264052,Morocco,Germany,,
 2413398,264052,Norway,Czechia,,
-2413459,264056,Boca Juniors,River Plate,4,5
-2413460,264056,Boca Juniors,Racing Club,3,3
-2413461,264056,River Plate,Racing Club,1,0
-2413462,264056,River Plate,Boca Juniors,1,1
+2413459,264056,Boca Juniors,River Plate,4.0,5.0
+2413460,264056,Boca Juniors,Racing Club,3.0,3.0
+2413461,264056,River Plate,Racing Club,1.0,0.0
+2413462,264056,River Plate,Boca Juniors,1.0,1.0
 2413463,264056,Racing Club,Boca Juniors,,
 2413464,264056,Racing Club,River Plate,,
 2413465,264056,Boca Juniors,River Plate,,
@@ -92147,3 +92147,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2413468,264056,River Plate,Boca Juniors,,
 2413469,264056,Racing Club,Boca Juniors,,
 2413470,264056,Racing Club,River Plate,,
+2414841,264100,Chelsea,Arsenal,0,1
+2414842,264100,Tottenham,Liverpool,1,2
+2414843,264100,Liverpool,Chelsea,2,1
+2414844,264100,Arsenal,Man City,1,3
+2414845,264100,Man City,Liverpool,4,2
+2414214,264100,Chelsea,Tottenham,1,3
+2414215,264100,Tottenham,Man City,1,0
+2414846,264100,Liverpool,Arsenal,1,2
+2414847,264100,Arsenal,Tottenham,1,0
+2414218,264100,Man City,Chelsea,1,0
+2414848,264100,Arsenal,Chelsea,,
+2414849,264100,Liverpool,Tottenham,,
+2414850,264100,Chelsea,Liverpool,,
+2414851,264100,Man City,Arsenal,,
+2414852,264100,Liverpool,Man City,,
+2414224,264100,Tottenham,Chelsea,,
+2414225,264100,Man City,Tottenham,,
+2414853,264100,Arsenal,Liverpool,,
+2414854,264100,Tottenham,Arsenal,,
+2414228,264100,Chelsea,Man City,,

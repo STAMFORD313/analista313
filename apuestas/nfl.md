@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 05/12/2026 00:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 00:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Georgia Southern Eagles vs Louisiana Tech Bulldogs — 05/12 · 01:00
 

@@ -35399,3 +35399,6 @@ game_id,match_id,slug,date,tier,bo,tournament_id,tournament,t1_id,t2_id,team1,te
 195243,134996,butterfly-vs-lunacy-team-04-12-2026,2026-12-04T15:00:00.000+00:00,b,3,5631,CCT Europe 2026 Series 16,24855,25636,Butterfly,Lunacy,1,de_dust2,24855,13.0,4.0
 194583,134613,b8-vs-betclic-apogee-esports-04-12-2026,2026-12-04T18:00:00.000+00:00,b,3,6287,Journey Winter 2026,1539,11101,B8,Betclic,1,de_nuke,1539,13.0,6.0
 194394,134550,wbt-vs-lunacy-team-04-12-2026,2026-12-04T18:30:00.000+00:00,b,3,5630, CCT Europe 2026 Series 15,22734,25636,WBT,Lunacy,1,de_ancient,22734,13.0,3.0
+195672,135428,isurus-gaming-cs-go-vs-red-canids-academy-04-12-2026,2026-12-04T22:00:00.000+00:00,b,3,6320,ESL Challenger League Season 52: South America - Cup 4,16743,591,RED Canids Academy,Isurus,1,de_ancient,591,13.0,7.0
+195674,135429,bth-vs-axorfy-gaming-04-12-2026,2026-12-04T22:00:00.000+00:00,b,3,6320,ESL Challenger League Season 52: South America - Cup 4,1570,25666,BTH,AXORFY,2,de_ancient,25666,13.0,5.0
+195675,135429,bth-vs-axorfy-gaming-04-12-2026,2026-12-04T22:00:00.000+00:00,b,3,6320,ESL Challenger League Season 52: South America - Cup 4,1570,25666,BTH,AXORFY,1,de_dust2,25666,13.0,5.0

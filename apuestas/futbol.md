@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 05/12/2026 00:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 00:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Chiba vs Kashima Antlers — 05/12 · 05:00
 
