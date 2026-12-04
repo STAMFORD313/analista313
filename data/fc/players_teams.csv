@@ -91557,3 +91557,13 @@ id,tournament_id,club1,club2,ht1,ht2
 2413800,264079,Leipzig,Bayern Munchen,,
 2413801,264079,Frankfurt,Leipzig,,
 2413802,264079,Stuttgart,B Dortmund,,
+2414449,264110,Liverpool,Paris,1,1
+2414450,264110,Real Madrid,Atleti,5,3
+2414451,264110,Atleti,Liverpool,1,5
+2414452,264110,Paris,Bayern Munchen,2,4
+2414453,264110,Bayern Munchen,Atleti,1,1
+2414454,264110,Liverpool,Real Madrid,2,3
+2414455,264110,Real Madrid,Bayern Munchen,,
+2414456,264110,Atleti,Paris,,
+2414457,264110,Paris,Real Madrid,,
+2414458,264110,Bayern Munchen,Liverpool,,
