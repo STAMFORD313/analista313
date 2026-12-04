@@ -4839,7 +4839,9 @@
     "away": "Tru-Juice",
     "txt": "Gana Tru-Juice",
     "odds": 2.55,
-    "p": 0.4523
+    "p": 0.4523,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "src": "esports:cs2",
@@ -4858,9 +4860,9 @@
   "odds": 10.75,
   "p": 0.12219517118348981,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "ganada",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261129185016581910",
@@ -4874,7 +4876,9 @@
     "away": "Radomiak Radom",
     "txt": "Gana Jagiellonia Bialystok",
     "odds": 1.75,
-    "p": 0.5906
+    "p": 0.5906,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "code": null,
@@ -4883,7 +4887,9 @@
     "away": "Universidad de San Martin",
     "txt": "Gana Club ADA Jaen",
     "odds": 2.43,
-    "p": 0.4711
+    "p": 0.4711,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "code": null,
@@ -4892,7 +4898,9 @@
     "away": "Provincial Ovalle",
     "txt": "Gana Provincial Ovalle",
     "odds": 2.27,
-    "p": 0.4976
+    "p": 0.4976,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "code": "T1",
@@ -4909,9 +4917,9 @@
   "odds": 19.31,
   "p": 0.07724015359093733,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "ganada",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261130020500610787",
@@ -5185,15 +5193,18 @@
     "away": "Kansas City Chiefs",
     "txt": "Gana Los Angeles Rams",
     "odds": 2.1,
-    "p": 0.50379
+    "p": 0.50379,
+    "ok": false,
+    "por": "ganó Kansas City Chiefs 17-10",
+    "clv": 0.091
    }
   ],
   "odds": 13.09,
   "p": 0.09571816430964308,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261202105953324326",
@@ -5227,15 +5238,18 @@
     "away": "Low Cortisol BR",
     "txt": "Gana Low Cortisol BR",
     "odds": 2.64,
-    "p": 0.40312525252525244
+    "p": 0.40312525252525244,
+    "ok": false,
+    "por": "ganó Turma do Pagode 2-1",
+    "clv": 0.262
    }
   ],
   "odds": 8.54,
   "p": 0.13147348401371714,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261203123919575050",
@@ -5251,7 +5265,10 @@
     "away": "Yellow Submarine",
     "txt": "Gana Yellow Submarine",
     "odds": 2.49,
-    "p": 0.48436
+    "p": 0.48436,
+    "ok": true,
+    "por": "ganó Yellow Submarine 2-0",
+    "clv": -0.032
    },
    {
     "src": "esports:dota2",
@@ -5262,7 +5279,10 @@
     "away": "CyberHero",
     "txt": "Gana CyberHero",
     "odds": 1.89,
-    "p": 0.56638
+    "p": 0.56638,
+    "ok": true,
+    "por": "ganó CyberHero 2-1",
+    "clv": -0.156
    },
    {
     "src": "espn:nba",
@@ -5273,15 +5293,18 @@
     "away": "Cleveland Cavaliers",
     "txt": "Gana Chicago Bulls",
     "odds": 2.36,
-    "p": 0.44621999999999995
+    "p": 0.44621999999999995,
+    "ok": false,
+    "por": "ganó Cleveland Cavaliers 116-104",
+    "clv": -0.102
    }
   ],
   "odds": 11.11,
   "p": 0.12241234329249599,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261203153936035944",
