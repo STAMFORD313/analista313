@@ -35040,3 +35040,359 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-04,Bayern Munich vs Paderborn,Michael Olise,Player's shots on target,0.5,1.04,0.9615,0.6934,1,3.0,1
 2026-12-04,Bayern Munich vs Paderborn,Santiago Castañeda,Player's shots on target,0.5,3.8,0.2632,0.2512,1,0.0,0
 2026-12-04,Bayern Munich vs Paderborn,Ruben Müller,Player's shots on target,0.5,3.2,0.3125,0.2374,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Illia Zabarnyi,To Get a Card,0.5,5.3,0.1887,0.157,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Aron Dönnum,To give an assist,0.5,5.5,0.1818,0.027,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Ferran Torres,To Score,0.5,1.84,0.5435,0.3156,1,1.0,1
+2026-12-04,Toulouse vs Paris SG,Aron Dönnum,To Score,0.5,6.5,0.1538,0.0352,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Nuno Mendes,To Get a Card,0.5,5.0,0.2,0.1636,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Senny Mayulu,To Score,0.5,2.6,0.3846,0.2301,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Mika Godts,To Get a Card,0.5,4.9,0.2041,0.0926,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Vitinha,To Get a Card,0.5,7.5,0.1333,0.1112,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Achraf Hakimi,To Get a Card,0.5,5.0,0.2,0.0302,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Jacen Russell-Rowe,Player's shots on target,0.5,1.72,0.5814,0.545,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Ferran Torres,Player's shots on target,1.5,1.76,0.5682,0.3047,1,1.0,0
+2026-12-04,Toulouse vs Paris SG,Mika Godts,To score at least 3 goals,2.5,35.0,0.0286,0.0017,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Jacen Russell-Rowe,Player's shots on target,1.5,4.0,0.25,0.1867,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Quentin Ndjantou,To give an assist,0.5,5.0,0.2,0.0377,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Sion Oppong,Player's shots on target,1.5,6.5,0.1538,0.0736,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Willian Pacho,Player's shots on target,0.5,3.6,0.2778,0.0487,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Maghnes Akliouche,To Get a Card,0.5,6.5,0.1538,0.0253,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Casper Tengstedt,Player's shots on target,2.5,9.0,0.1111,0.048,1,1.0,0
+2026-12-04,Toulouse vs Paris SG,Casper Tengstedt,To score at least 2 goals,1.5,17.0,0.0588,0.0443,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Mika Godts,To Score,0.5,2.5,0.4,0.2052,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Ousmane Dembélé,To give an assist,0.5,3.4,0.2941,0.2812,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Lucas Digne,Player's shots on target,0.5,3.4,0.2941,0.0646,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Ousmane Dembélé,To score at least 3 goals,2.5,13.0,0.0769,0.0114,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Ousmane Dembélé,To Get a Card,0.5,5.75,0.1739,0.0693,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Lucas Digne,To give an assist,0.5,4.3,0.2326,0.0238,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Ousmane Dembélé,Player's shots on target,1.5,1.62,0.6173,0.3043,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Lucas Digne,To Get a Card,0.5,5.0,0.2,0.0237,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Illia Zabarnyi,To Score,0.5,7.5,0.1333,0.1071,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Aron Dönnum,To Get a Card,0.5,2.9,0.3448,0.0622,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Niko Sigur,To Score,0.5,15.0,0.0667,0.0636,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Mark McKenzie,To Score,0.5,15.0,0.0667,0.0436,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Christ Tape,To give an assist,0.5,13.0,0.0769,0.0219,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Willian Pacho,To Score,0.5,7.5,0.1333,0.0173,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Lucas Digne,To Score,0.5,7.5,0.1333,0.0202,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Quentin Ndjantou,Player's shots on target,1.5,3.9,0.2564,0.0065,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Quentin Ndjantou,Player's shots on target,0.5,1.65,0.6061,0.1122,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Seny Koumbassa,Player's shots on target,0.5,5.75,0.1739,0.0992,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Seny Koumbassa,To Get a Card,0.5,3.5,0.2857,0.1331,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Seny Koumbassa,To give an assist,0.5,17.0,0.0588,0.024,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Ousmane Dembélé,Player's shots on target,0.5,1.07,0.9346,0.6701,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Illia Zabarnyi,Player's shots on target,0.5,3.6,0.2778,0.1887,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Willian Pacho,To give an assist,0.5,9.5,0.1053,0.0092,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Jacen Russell-Rowe,To score at least 3 goals,2.5,121.0,0.0083,0.0016,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Maghnes Akliouche,Player's shots on target,2.5,7.0,0.1429,0.0006,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Jacen Russell-Rowe,To give an assist,0.5,10.0,0.1,0.0443,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Seny Koumbassa,To Score,0.5,14.0,0.0714,0.0452,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Mark McKenzie,To give an assist,0.5,14.0,0.0714,0.0349,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Illia Zabarnyi,To give an assist,0.5,9.5,0.1053,0.0193,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Lucas Hernández,To give an assist,0.5,9.5,0.1053,0.0148,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Quentin Ndjantou,To Get a Card,0.5,5.2,0.1923,0.0548,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Ousmane Dembélé,To score at least 2 goals,1.5,4.3,0.2326,0.0778,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Vitinha,Player's shots on target,0.5,2.2,0.4545,0.3315,1,2.0,1
+2026-12-04,Toulouse vs Paris SG,Senny Mayulu,To score at least 3 goals,2.5,41.0,0.0244,0.0025,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Casper Tengstedt,To give an assist,0.5,7.5,0.1333,0.1055,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Christ Tape,To Get a Card,0.5,2.9,0.3448,0.1588,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Santiago Hidalgo,To give an assist,0.5,5.1,0.1961,0.0297,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Joao Neves,To Get a Card,0.5,5.3,0.1887,0.0846,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Maghnes Akliouche,To give an assist,0.5,2.9,0.3448,0.0461,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Warren Zaïre-Emery,Player's shots on target,0.5,3.5,0.2857,0.1923,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Mika Godts,To score at least 2 goals,1.5,8.5,0.1176,0.0227,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Maghnes Akliouche,Player's shots on target,0.5,1.43,0.6993,0.1452,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Senny Mayulu,Player's shots on target,1.5,2.7,0.3704,0.1123,1,1.0,0
+2026-12-04,Toulouse vs Paris SG,Ferran Torres,To score at least 2 goals,1.5,5.0,0.2,0.0561,1,1.0,0
+2026-12-04,Toulouse vs Paris SG,Mika Godts,To give an assist,0.5,3.2,0.3125,0.2227,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Lucas Hernández,Player's shots on target,0.5,3.5,0.2857,0.0719,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Jacen Russell-Rowe,To Score,0.5,3.9,0.2564,0.2015,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Quentin Ndjantou,To score at least 2 goals,1.5,17.0,0.0588,0.0006,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Willian Pacho,To score at least 2 goals,1.5,67.0,0.0149,0.0002,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Santiago Hidalgo,Player's shots on target,0.5,1.85,0.5405,0.144,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Achraf Hakimi,Player's shots on target,1.5,6.25,0.16,0.0103,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Warren Zaïre-Emery,To Get a Card,0.5,5.3,0.1887,0.1157,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Warren Zaïre-Emery,To score at least 2 goals,1.5,76.0,0.0132,0.0008,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Sion Oppong,To Score,0.5,5.4,0.1852,0.1619,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Mark McKenzie,To Get a Card,0.5,4.3,0.2326,0.1638,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Mika Godts,Player's shots on target,0.5,1.3,0.7692,0.4951,1,1.0,1
+2026-12-04,Toulouse vs Paris SG,Achraf Hakimi,To give an assist,0.5,3.7,0.2703,0.0499,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Warren Zaïre-Emery,To Score,0.5,8.0,0.125,0.0396,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Niko Sigur,To Get a Card,0.5,4.2,0.2381,0.244,1,1.0,1
+2026-12-04,Toulouse vs Paris SG,Mika Godts,Player's shots on target,1.5,2.5,0.4,0.1501,1,1.0,0
+2026-12-04,Toulouse vs Paris SG,Ferran Torres,Player's shots on target,0.5,1.1,0.9091,0.6705,1,1.0,1
+2026-12-04,Toulouse vs Paris SG,Casper Tengstedt,Player's shots on target,1.5,3.5,0.2857,0.1927,1,1.0,0
+2026-12-04,Toulouse vs Paris SG,Vitinha,Player's shots on target,1.5,6.5,0.1538,0.0623,1,2.0,1
+2026-12-04,Toulouse vs Paris SG,Maghnes Akliouche,To Score,0.5,2.8,0.3571,0.0389,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Maghnes Akliouche,To score at least 3 goals,2.5,51.0,0.0196,0.0,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Maghnes Akliouche,To score at least 2 goals,1.5,11.0,0.0909,0.0008,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Niko Sigur,Player's shots on target,0.5,5.5,0.1818,0.2317,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Niko Sigur,To give an assist,0.5,8.5,0.1176,0.0567,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Christ Tape,Player's shots on target,0.5,5.8,0.1724,0.1232,1,1.0,1
+2026-12-04,Toulouse vs Paris SG,Senny Mayulu,To give an assist,0.5,3.6,0.2778,0.1647,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Senny Mayulu,To Get a Card,0.5,5.8,0.1724,0.1053,1,1.0,1
+2026-12-04,Toulouse vs Paris SG,Ferran Torres,To Get a Card,0.5,6.0,0.1667,0.0668,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Achraf Hakimi,To Score,0.5,4.4,0.2273,0.0422,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Mika Godts,Player's shots on target,2.5,5.2,0.1923,0.0322,1,1.0,0
+2026-12-04,Toulouse vs Paris SG,Aron Dönnum,To score at least 2 goals,1.5,56.0,0.0179,0.0006,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Lucas Digne,To score at least 2 goals,1.5,71.0,0.0141,0.0002,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Sion Oppong,To give an assist,0.5,8.0,0.125,0.1068,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Nuno Mendes,To score at least 2 goals,1.5,30.0,0.0333,0.0026,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Santiago Hidalgo,To Get a Card,0.5,3.8,0.2632,0.0543,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Jacen Russell-Rowe,To score at least 2 goals,1.5,23.0,0.0435,0.0218,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Ferran Torres,Player's shots on target,2.5,3.15,0.3175,0.1016,1,1.0,0
+2026-12-04,Toulouse vs Paris SG,Jacen Russell-Rowe,To Get a Card,0.5,3.6,0.2778,0.0941,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Santiago Hidalgo,Player's shots on target,1.5,4.8,0.2083,0.0109,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Joao Neves,To score at least 2 goals,1.5,35.0,0.0286,0.0058,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Lucas Hernández,To Get a Card,0.5,5.0,0.2,0.0291,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Casper Tengstedt,To Score,0.5,3.4,0.2941,0.2825,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Achraf Hakimi,Player's shots on target,0.5,2.17,0.4608,0.1401,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Illia Zabarnyi,To score at least 2 goals,1.5,67.0,0.0149,0.006,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Lucas Hernández,To Score,0.5,7.5,0.1333,0.0253,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Aron Dönnum,Player's shots on target,0.5,2.65,0.3774,0.1034,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Aron Dönnum,Player's shots on target,1.5,9.5,0.1053,0.0055,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Nuno Mendes,Player's shots on target,0.5,2.25,0.4444,0.3322,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Vitinha,To give an assist,0.5,3.6,0.2778,0.101,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Casper Tengstedt,To score at least 3 goals,2.5,81.0,0.0123,0.0048,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Lucas Hernández,To score at least 2 goals,1.5,71.0,0.0141,0.0003,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Mark McKenzie,Player's shots on target,0.5,5.6,0.1786,0.0877,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Joao Neves,To Score,0.5,4.8,0.2083,0.1059,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Santiago Hidalgo,To Score,0.5,4.2,0.2381,0.0386,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Warren Zaïre-Emery,To give an assist,0.5,5.8,0.1724,0.0839,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Sion Oppong,Player's shots on target,0.5,2.2,0.4545,0.3583,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Senny Mayulu,Player's shots on target,2.5,5.8,0.1724,0.0203,1,1.0,0
+2026-12-04,Toulouse vs Paris SG,Casper Tengstedt,Player's shots on target,0.5,1.54,0.6494,0.5526,1,1.0,1
+2026-12-04,Toulouse vs Paris SG,Joao Neves,To give an assist,0.5,4.5,0.2222,0.1198,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Sion Oppong,To Get a Card,0.5,5.75,0.1739,0.1141,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Santiago Hidalgo,To score at least 2 goals,1.5,26.0,0.0385,0.0008,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Ferran Torres,To score at least 3 goals,2.5,16.0,0.0625,0.0069,1,1.0,0
+2026-12-04,Toulouse vs Paris SG,Casper Tengstedt,To Get a Card,0.5,5.5,0.1818,0.0659,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Ousmane Dembélé,To Score,0.5,1.7,0.5882,0.3675,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Ousmane Dembélé,Player's shots on target,2.5,2.85,0.3509,0.1014,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Maghnes Akliouche,Player's shots on target,1.5,3.0,0.3333,0.0111,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Christ Tape,To Score,0.5,15.0,0.0667,0.0474,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Nuno Mendes,To Score,0.5,4.5,0.2222,0.0706,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Senny Mayulu,To score at least 2 goals,1.5,9.5,0.1053,0.0288,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Vitinha,To Score,0.5,5.0,0.2,0.1232,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Senny Mayulu,Player's shots on target,0.5,1.34,0.7463,0.4347,1,1.0,1
+2026-12-04,Toulouse vs Paris SG,Willian Pacho,To Get a Card,0.5,5.0,0.2,0.0133,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Nuno Mendes,To give an assist,0.5,4.4,0.2273,0.0873,1,1.0,1
+2026-12-04,Toulouse vs Paris SG,Quentin Ndjantou,To Score,0.5,3.4,0.2941,0.0352,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Joao Neves,Player's shots on target,0.5,2.25,0.4444,0.3418,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Achraf Hakimi,To score at least 2 goals,1.5,29.0,0.0345,0.0009,0,0.0,0
+2026-12-04,Toulouse vs Paris SG,Ferran Torres,To give an assist,0.5,3.8,0.2632,0.094,1,0.0,0
+2026-12-04,Toulouse vs Paris SG,Vitinha,To score at least 2 goals,1.5,35.0,0.0286,0.0079,1,0.0,0
+2026-12-04,Bologna vs Roma,Evan Ndicka,To Score,0.5,10.0,0.1,0.0318,0,0.0,0
+2026-12-04,Bologna vs Roma,Marten de Roon,To Get a Card,0.5,3.4,0.2941,0.1412,1,1.0,1
+2026-12-04,Bologna vs Roma,Tommaso Pobega,Player's shots on target,0.5,2.65,0.3774,0.339,1,2.0,1
+2026-12-04,Bologna vs Roma,Matías Soulé,To score at least 2 goals,1.5,13.0,0.0769,0.002,0,0.0,0
+2026-12-04,Bologna vs Roma,Riccardo Orsolini,To give an assist,0.5,5.0,0.2,0.0432,1,0.0,0
+2026-12-04,Bologna vs Roma,Nahuel Molina,To Score,0.5,10.0,0.1,0.0929,1,0.0,0
+2026-12-04,Bologna vs Roma,Donyell Malen,To Get a Card,0.5,4.3,0.2326,0.031,0,1.0,1
+2026-12-04,Bologna vs Roma,Riccardo Orsolini,Player's shots on target,1.5,3.8,0.2632,0.1651,1,0.0,0
+2026-12-04,Bologna vs Roma,Federico Bernardeschi,To Get a Card,0.5,3.8,0.2632,0.0501,0,0.0,0
+2026-12-04,Bologna vs Roma,Nicolo Cambiaghi,To give an assist,0.5,7.0,0.1429,0.1425,1,0.0,0
+2026-12-04,Bologna vs Roma,Bryan Cristante,To score at least 2 goals,1.5,51.0,0.0196,0.0047,1,0.0,0
+2026-12-04,Bologna vs Roma,Arthur Theate,To Score,0.5,12.0,0.0833,0.0503,1,0.0,0
+2026-12-04,Bologna vs Roma,Riccardo Orsolini,Player's shots on target,0.5,1.7,0.5882,0.5165,1,0.0,0
+2026-12-04,Bologna vs Roma,Matías Soulé,To Get a Card,0.5,4.0,0.25,0.0346,0,1.0,1
+2026-12-04,Bologna vs Roma,Marten de Roon,To give an assist,0.5,7.0,0.1429,0.0689,1,0.0,0
+2026-12-04,Bologna vs Roma,Jens Odgaard,To Get a Card,0.5,4.1,0.2439,0.1532,1,0.0,0
+2026-12-04,Bologna vs Roma,Federico Bernardeschi,Player's shots on target,1.5,3.5,0.2857,0.0159,0,0.0,0
+2026-12-04,Bologna vs Roma,Gianluca Mancini,To Score,0.5,9.5,0.1053,0.0689,1,0.0,0
+2026-12-04,Bologna vs Roma,Matteo Darmian,Player's shots on target,0.5,4.5,0.2222,0.0951,1,0.0,0
+2026-12-04,Bologna vs Roma,Nicolo Cambiaghi,Player's shots on target,0.5,2.25,0.4444,0.2819,1,2.0,1
+2026-12-04,Bologna vs Roma,Jens Odgaard,To score at least 2 goals,1.5,30.0,0.0333,0.006,1,0.0,0
+2026-12-04,Bologna vs Roma,Bryan Cristante,To Score,0.5,6.25,0.16,0.0954,1,0.0,0
+2026-12-04,Bologna vs Roma,Nicolo Cambiaghi,To score at least 2 goals,1.5,41.0,0.0244,0.0047,1,0.0,0
+2026-12-04,Bologna vs Roma,Federico Bernardeschi,To score at least 2 goals,1.5,20.0,0.05,0.0017,0,0.0,0
+2026-12-04,Bologna vs Roma,Nadir Zortea,To score at least 2 goals,1.5,91.0,0.011,0.0035,1,0.0,0
+2026-12-04,Bologna vs Roma,Bryan Cristante,Player's shots on target,0.5,3.0,0.3333,0.2404,1,0.0,0
+2026-12-04,Bologna vs Roma,Matías Soulé,To score at least 3 goals,2.5,61.0,0.0164,0.0,0,0.0,0
+2026-12-04,Bologna vs Roma,Riccardo Orsolini,To Get a Card,0.5,4.6,0.2174,0.0887,1,0.0,0
+2026-12-04,Bologna vs Roma,Gianluca Mancini,To Get a Card,0.5,2.9,0.3448,0.1798,1,1.0,1
+2026-12-04,Bologna vs Roma,Lewis Ferguson,To score at least 2 goals,1.5,71.0,0.0141,0.0012,1,0.0,0
+2026-12-04,Bologna vs Roma,Emanuele Lulli,To give an assist,0.5,7.0,0.1429,0.0227,0,0.0,0
+2026-12-04,Bologna vs Roma,Juan Miranda,Player's shots on target,0.5,4.5,0.2222,0.08,0,0.0,0
+2026-12-04,Bologna vs Roma,Donyell Malen,Player's shots on target,1.5,1.85,0.5405,0.0439,0,2.0,1
+2026-12-04,Bologna vs Roma,Arthur Theate,To give an assist,0.5,17.0,0.0588,0.0155,1,0.0,0
+2026-12-04,Bologna vs Roma,Matteo Darmian,To score at least 2 goals,1.5,111.0,0.009,0.0003,1,0.0,0
+2026-12-04,Bologna vs Roma,Mario Hermoso,To score at least 2 goals,1.5,111.0,0.009,0.0011,0,0.0,0
+2026-12-04,Bologna vs Roma,Nahuel Molina,Player's shots on target,0.5,4.5,0.2222,0.2727,1,1.0,1
+2026-12-04,Bologna vs Roma,Evan Ndicka,Player's shots on target,0.5,4.4,0.2273,0.0702,0,0.0,0
+2026-12-04,Bologna vs Roma,Gianluca Mancini,Player's shots on target,0.5,4.4,0.2273,0.1771,1,0.0,0
+2026-12-04,Bologna vs Roma,Tommaso Pobega,Player's shots on target,1.5,9.5,0.1053,0.0653,1,2.0,1
+2026-12-04,Bologna vs Roma,Riccardo Orsolini,To score at least 3 goals,2.5,131.0,0.0076,0.0031,1,0.0,0
+2026-12-04,Bologna vs Roma,Gianluca Mancini,To give an assist,0.5,10.0,0.1,0.0621,1,0.0,0
+2026-12-04,Bologna vs Roma,Marten de Roon,Player's shots on target,0.5,3.8,0.2632,0.1811,1,0.0,0
+2026-12-04,Bologna vs Roma,Lewis Ferguson,To give an assist,0.5,8.0,0.125,0.0375,1,0.0,0
+2026-12-04,Bologna vs Roma,Paulo Dybala,Player's shots on target,2.5,6.5,0.1538,0.0389,1,0.0,0
+2026-12-04,Bologna vs Roma,Emanuele Lulli,To score at least 2 goals,1.5,91.0,0.011,0.0005,0,0.0,0
+2026-12-04,Bologna vs Roma,Tommaso Pobega,To Score,0.5,7.0,0.1429,0.1261,1,1.0,1
+2026-12-04,Bologna vs Roma,Nadir Zortea,To give an assist,0.5,8.5,0.1176,0.095,1,0.0,0
+2026-12-04,Bologna vs Roma,Marten de Roon,To score at least 2 goals,1.5,101.0,0.0099,0.0027,1,0.0,0
+2026-12-04,Bologna vs Roma,Leonardo Balerdi,To give an assist,0.5,12.0,0.0833,0.023,1,0.0,0
+2026-12-04,Bologna vs Roma,Matteo Darmian,To give an assist,0.5,12.0,0.0833,0.0225,1,0.0,0
+2026-12-04,Bologna vs Roma,Nicolò Casale,To score at least 2 goals,1.5,141.0,0.0071,0.0011,1,0.0,0
+2026-12-04,Bologna vs Roma,Leonardo Balerdi,Player's shots on target,0.5,4.6,0.2174,0.2416,1,0.0,0
+2026-12-04,Bologna vs Roma,Donyell Malen,Player's shots on target,3.5,6.5,0.1538,0.0004,0,2.0,0
+2026-12-04,Bologna vs Roma,Federico Bernardeschi,Player's shots on target,2.5,9.0,0.1111,0.001,0,0.0,0
+2026-12-04,Bologna vs Roma,Matías Soulé,Player's shots on target,2.5,9.0,0.1111,0.0008,0,0.0,0
+2026-12-04,Bologna vs Roma,Jens Odgaard,Player's shots on target,1.5,6.0,0.1667,0.1177,1,1.0,0
+2026-12-04,Bologna vs Roma,Nahuel Molina,To give an assist,0.5,8.0,0.125,0.0828,1,0.0,0
+2026-12-04,Bologna vs Roma,Evan Ndicka,To give an assist,0.5,9.0,0.1111,0.0072,0,0.0,0
+2026-12-04,Bologna vs Roma,Tommaso Pobega,To give an assist,0.5,8.5,0.1176,0.0452,1,0.0,0
+2026-12-04,Bologna vs Roma,Federico Bernardeschi,To score at least 3 goals,2.5,121.0,0.0083,0.0,0,0.0,0
+2026-12-04,Bologna vs Roma,Emanuele Lulli,Player's shots on target,0.5,4.0,0.25,0.0766,0,0.0,0
+2026-12-04,Bologna vs Roma,Arthur Theate,To score at least 2 goals,1.5,131.0,0.0076,0.0013,1,0.0,0
+2026-12-04,Bologna vs Roma,Nicolo Cambiaghi,Player's shots on target,1.5,6.75,0.1481,0.0441,1,2.0,1
+2026-12-04,Bologna vs Roma,Martin Vitik,To give an assist,0.5,11.5,0.087,0.0092,0,0.0,0
+2026-12-04,Bologna vs Roma,Mario Hermoso,Player's shots on target,0.5,4.4,0.2273,0.0969,0,0.0,0
+2026-12-04,Bologna vs Roma,Martin Vitik,To score at least 2 goals,1.5,151.0,0.0066,0.0002,0,0.0,0
+2026-12-04,Bologna vs Roma,Martin Vitik,To Get a Card,0.5,4.2,0.2381,0.0507,0,0.0,0
+2026-12-04,Bologna vs Roma,Nicolò Casale,To give an assist,0.5,13.0,0.0769,0.0218,1,0.0,0
+2026-12-04,Bologna vs Roma,Juan Miranda,To give an assist,0.5,7.0,0.1429,0.0538,0,0.0,0
+2026-12-04,Bologna vs Roma,Paulo Dybala,To score at least 2 goals,1.5,11.5,0.087,0.0059,1,0.0,0
+2026-12-04,Bologna vs Roma,Paulo Dybala,To Score,0.5,2.9,0.3448,0.1066,1,0.0,0
+2026-12-04,Bologna vs Roma,Federico Bernardeschi,To give an assist,0.5,6.25,0.16,0.0138,0,0.0,0
+2026-12-04,Bologna vs Roma,Nadir Zortea,To Score,0.5,9.5,0.1053,0.0824,1,0.0,0
+2026-12-04,Bologna vs Roma,Nadir Zortea,Player's shots on target,0.5,3.6,0.2778,0.2359,1,1.0,1
+2026-12-04,Bologna vs Roma,Evan Ndicka,To Get a Card,0.5,3.4,0.2941,0.0265,0,0.0,0
+2026-12-04,Bologna vs Roma,Donyell Malen,To Score,0.5,1.94,0.5155,0.1482,0,0.0,0
+2026-12-04,Bologna vs Roma,Nicolò Casale,Player's shots on target,0.5,4.6,0.2174,0.1985,1,0.0,0
+2026-12-04,Bologna vs Roma,Bryan Cristante,To give an assist,0.5,6.75,0.1481,0.0719,1,0.0,0
+2026-12-04,Bologna vs Roma,Matías Soulé,To give an assist,0.5,3.6,0.2778,0.0548,0,0.0,0
+2026-12-04,Bologna vs Roma,Matteo Darmian,To Score,0.5,11.5,0.087,0.0253,1,0.0,0
+2026-12-04,Bologna vs Roma,Arthur Theate,To Get a Card,0.5,4.6,0.2174,0.1491,1,0.0,0
+2026-12-04,Bologna vs Roma,Juan Miranda,To Get a Card,0.5,3.8,0.2632,0.0339,0,0.0,0
+2026-12-04,Bologna vs Roma,Lewis Ferguson,To Score,0.5,7.5,0.1333,0.0478,1,0.0,0
+2026-12-04,Bologna vs Roma,Leonardo Balerdi,To Get a Card,0.5,3.2,0.3125,0.1841,1,1.0,1
+2026-12-04,Bologna vs Roma,Donyell Malen,To score at least 2 goals,1.5,5.5,0.1818,0.0116,0,0.0,0
+2026-12-04,Bologna vs Roma,Lewis Ferguson,To Get a Card,0.5,4.2,0.2381,0.1114,1,0.0,0
+2026-12-04,Bologna vs Roma,Riccardo Orsolini,To score at least 2 goals,1.5,21.0,0.0476,0.0334,1,0.0,0
+2026-12-04,Bologna vs Roma,Mario Hermoso,To Get a Card,0.5,2.85,0.3509,0.0394,0,0.0,0
+2026-12-04,Bologna vs Roma,Mario Hermoso,To Score,0.5,10.0,0.1,0.0456,0,0.0,0
+2026-12-04,Bologna vs Roma,Paulo Dybala,To Get a Card,0.5,4.3,0.2326,0.0615,1,0.0,0
+2026-12-04,Bologna vs Roma,Martin Vitik,Player's shots on target,0.5,4.4,0.2273,0.068,0,0.0,0
+2026-12-04,Bologna vs Roma,Federico Bernardeschi,Player's shots on target,0.5,1.6,0.625,0.1729,0,0.0,0
+2026-12-04,Bologna vs Roma,Tommaso Pobega,To Get a Card,0.5,4.0,0.25,0.1768,1,1.0,1
+2026-12-04,Bologna vs Roma,Jens Odgaard,Player's shots on target,0.5,2.1,0.4762,0.4442,1,1.0,1
+2026-12-04,Bologna vs Roma,Paulo Dybala,To score at least 3 goals,2.5,56.0,0.0179,0.0002,1,0.0,0
+2026-12-04,Bologna vs Roma,Nicolo Cambiaghi,To Get a Card,0.5,4.3,0.2326,0.0974,1,0.0,0
+2026-12-04,Bologna vs Roma,Riccardo Orsolini,To Score,0.5,3.8,0.2632,0.247,1,0.0,0
+2026-12-04,Bologna vs Roma,Nadir Zortea,To Get a Card,0.5,3.8,0.2632,0.1564,1,0.0,0
+2026-12-04,Bologna vs Roma,Matías Soulé,To Score,0.5,3.0,0.3333,0.0619,0,0.0,0
+2026-12-04,Bologna vs Roma,Marten de Roon,To Score,0.5,9.0,0.1111,0.0727,1,0.0,0
+2026-12-04,Bologna vs Roma,Nicolò Casale,To Score,0.5,12.0,0.0833,0.0474,1,0.0,0
+2026-12-04,Bologna vs Roma,Paulo Dybala,Player's shots on target,0.5,1.45,0.6897,0.5219,1,0.0,0
+2026-12-04,Bologna vs Roma,Nicolo Cambiaghi,To Score,0.5,5.5,0.1818,0.0956,1,0.0,0
+2026-12-04,Bologna vs Roma,Nahuel Molina,To Get a Card,0.5,4.2,0.2381,0.1035,1,0.0,0
+2026-12-04,Bologna vs Roma,Donyell Malen,Player's shots on target,2.5,3.3,0.303,0.0047,0,2.0,0
+2026-12-04,Bologna vs Roma,Matteo Darmian,To Get a Card,0.5,4.0,0.25,0.0936,1,0.0,0
+2026-12-04,Bologna vs Roma,Juan Miranda,To Score,0.5,12.0,0.0833,0.0165,0,0.0,0
+2026-12-04,Bologna vs Roma,Emanuele Lulli,To Get a Card,0.5,3.9,0.2564,0.0307,0,0.0,0
+2026-12-04,Bologna vs Roma,Matías Soulé,Player's shots on target,0.5,1.58,0.6329,0.1619,0,0.0,0
+2026-12-04,Bologna vs Roma,Leonardo Balerdi,To Score,0.5,10.5,0.0952,0.0684,1,0.0,0
+2026-12-04,Bologna vs Roma,Donyell Malen,Player's shots on target,0.5,1.18,0.8475,0.2812,0,2.0,1
+2026-12-04,Bologna vs Roma,Donyell Malen,To give an assist,0.5,4.7,0.2128,0.0453,0,0.0,0
+2026-12-04,Bologna vs Roma,Paulo Dybala,Player's shots on target,1.5,2.9,0.3448,0.1691,1,0.0,0
+2026-12-04,Bologna vs Roma,Jens Odgaard,To Score,0.5,4.6,0.2174,0.1073,1,0.0,0
+2026-12-04,Bologna vs Roma,Nicolò Casale,To Get a Card,0.5,4.1,0.2439,0.1304,1,0.0,0
+2026-12-04,Bologna vs Roma,Lewis Ferguson,Player's shots on target,0.5,2.95,0.339,0.2359,1,1.0,1
+2026-12-04,Bologna vs Roma,Arthur Theate,Player's shots on target,0.5,4.5,0.2222,0.2345,1,0.0,0
+2026-12-04,Bologna vs Roma,Tommaso Pobega,To score at least 2 goals,1.5,61.0,0.0164,0.0083,1,1.0,0
+2026-12-04,Bologna vs Roma,Federico Bernardeschi,To Score,0.5,3.7,0.2703,0.0577,0,0.0,0
+2026-12-04,Bologna vs Roma,Mario Hermoso,To give an assist,0.5,5.5,0.1818,0.012,0,0.0,0
+2026-12-04,Bologna vs Roma,Matías Soulé,Player's shots on target,1.5,3.4,0.2941,0.0139,0,0.0,0
+2026-12-04,Bologna vs Roma,Donyell Malen,To score at least 3 goals,2.5,20.0,0.05,0.0006,0,0.0,0
+2026-12-04,Bologna vs Roma,Emanuele Lulli,To Score,0.5,9.0,0.1111,0.033,0,0.0,0
+2026-12-04,Bologna vs Roma,Paulo Dybala,To give an assist,0.5,3.2,0.3125,0.2193,1,0.0,0
+2026-12-04,Bologna vs Roma,Martin Vitik,To Score,0.5,11.5,0.087,0.0206,0,0.0,0
+2026-12-04,Bologna vs Roma,Bryan Cristante,To Get a Card,0.5,3.7,0.2703,0.1632,1,0.0,0
+2026-12-04,Bologna vs Roma,Jens Odgaard,To give an assist,0.5,7.0,0.1429,0.1099,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Harrison Burrows,To give an assist,0.5,6.25,0.16,0.1298,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Jordan Ayew,To score at least 3 goals,2.5,81.0,0.0123,0.0013,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Thomas Cannon,To Score,0.5,3.0,0.3333,0.0482,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Oliver Arblaster,To score at least 2 goals,1.5,56.0,0.0179,0.0037,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Divine Mukasa,To Score,0.5,3.8,0.2632,0.0449,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Joël Piroe,Player's shots on target,0.5,1.65,0.6061,0.509,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Mark McGuinness,Player's shots on target,0.5,4.5,0.2222,0.0706,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Morato,To Score,0.5,9.0,0.1111,0.0332,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Jordan Ayew,To Score,0.5,3.2,0.3125,0.1864,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Manor Solomon,Player's shots on target,0.5,1.83,0.5464,0.0948,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Thomas Cannon,To give an assist,0.5,5.8,0.1724,0.0142,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Mohamadou Kante,To Get a Card,0.5,2.75,0.3636,0.1507,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Mark McGuinness,To Get a Card,0.5,4.2,0.2381,0.0277,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Thomas Cannon,To Get a Card,0.5,4.7,0.2128,0.0301,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Joël Veltman,Player's shots on target,0.5,4.2,0.2381,0.0624,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Manor Solomon,To give an assist,0.5,4.9,0.2041,0.0279,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Max Kilman,Player's shots on target,0.5,4.5,0.2222,0.0708,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Thomas Cannon,Player's shots on target,1.5,2.7,0.3704,0.0084,0,1.0,0
+2026-12-04,Sheffield United vs West Ham,Harrison Burrows,To Score,0.5,5.5,0.1818,0.096,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Hamza Choudhury,To Get a Card,0.5,4.9,0.2041,0.2004,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Harrison Burrows,To Get a Card,0.5,4.6,0.2174,0.1126,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Japhet Tanganga,Player's shots on target,0.5,4.5,0.2222,0.1694,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Manor Solomon,Player's shots on target,1.5,4.6,0.2174,0.0046,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Harrison Burrows,Player's shots on target,1.5,8.0,0.125,0.0561,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Arne Engels,Player's shots on target,1.5,6.25,0.16,0.0355,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Jordan Ayew,Player's shots on target,2.5,7.0,0.1429,0.0236,1,1.0,0
+2026-12-04,Sheffield United vs West Ham,Divine Mukasa,Player's shots on target,1.5,5.1,0.1961,0.0082,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Thomas Cannon,Player's shots on target,2.5,6.25,0.16,0.0004,0,1.0,0
+2026-12-04,Sheffield United vs West Ham,Liam Kitching,To Score,0.5,11.5,0.087,0.022,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Joël Piroe,Player's shots on target,1.5,3.6,0.2778,0.1597,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Ezra Mayers,To Get a Card,0.5,3.5,0.2857,0.0337,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Arne Engels,To Score,0.5,4.3,0.2326,0.0827,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Morato,To Get a Card,0.5,3.2,0.3125,0.1647,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Max Kilman,To Get a Card,0.5,3.7,0.2703,0.0516,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Thomas Cannon,Player's shots on target,0.5,1.42,0.7042,0.1269,0,1.0,1
+2026-12-04,Sheffield United vs West Ham,Japhet Tanganga,To Get a Card,0.5,3.5,0.2857,0.2137,1,1.0,1
+2026-12-04,Sheffield United vs West Ham,Joël Piroe,To give an assist,0.5,3.4,0.2941,0.1044,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Joël Veltman,To Get a Card,0.5,3.3,0.303,0.0428,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Oliver Arblaster,To Get a Card,0.5,3.7,0.2703,0.1625,1,1.0,1
+2026-12-04,Sheffield United vs West Ham,Joël Piroe,To score at least 2 goals,1.5,14.0,0.0714,0.0196,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Konstantinos Mavropanos,To Get a Card,0.5,3.5,0.2857,0.1362,1,1.0,1
+2026-12-04,Sheffield United vs West Ham,Divine Mukasa,To Get a Card,0.5,4.0,0.25,0.028,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Liam Kitching,To Get a Card,0.5,3.7,0.2703,0.2554,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Konstantinos Mavropanos,Player's shots on target,0.5,3.0,0.3333,0.3315,1,1.0,1
+2026-12-04,Sheffield United vs West Ham,Joël Piroe,To score at least 3 goals,2.5,76.0,0.0132,0.0014,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Arne Engels,Player's shots on target,0.5,2.1,0.4762,0.2543,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Max Kilman,To Score,0.5,10.0,0.1,0.0281,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Harrison Burrows,Player's shots on target,0.5,2.35,0.4255,0.3157,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Jordan Ayew,Player's shots on target,0.5,1.48,0.6757,0.4541,1,1.0,1
+2026-12-04,Sheffield United vs West Ham,Hamza Choudhury,To Score,0.5,11.5,0.087,0.0152,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Divine Mukasa,To give an assist,0.5,4.5,0.2222,0.021,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Ezra Mayers,Player's shots on target,0.5,4.1,0.2439,0.0722,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Ezra Mayers,To score at least 2 goals,1.5,91.0,0.011,0.0003,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Manor Solomon,To Score,0.5,3.6,0.2778,0.0359,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Mohamadou Kante,Player's shots on target,0.5,2.6,0.3846,0.3634,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Mohamadou Kante,To score at least 2 goals,1.5,41.0,0.0244,0.0086,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Joël Veltman,To score at least 2 goals,1.5,91.0,0.011,0.0002,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Divine Mukasa,Player's shots on target,0.5,1.93,0.5181,0.1251,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Japhet Tanganga,To Score,0.5,11.0,0.0909,0.056,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Divine Mukasa,To score at least 2 goals,1.5,21.0,0.0476,0.001,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Joël Veltman,To Score,0.5,9.5,0.1053,0.021,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Oliver Arblaster,Player's shots on target,0.5,2.6,0.3846,0.206,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Jordan Ayew,Player's shots on target,1.5,2.95,0.339,0.1237,1,1.0,0
+2026-12-04,Sheffield United vs West Ham,Jordan Ayew,To Get a Card,0.5,4.1,0.2439,0.1445,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Mohamadou Kante,To Score,0.5,5.5,0.1818,0.1286,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Joël Piroe,To Score,0.5,3.2,0.3125,0.1916,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Hamza Choudhury,Player's shots on target,0.5,4.5,0.2222,0.0553,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Manor Solomon,To score at least 2 goals,1.5,19.0,0.0526,0.0007,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Ezra Mayers,To Score,0.5,9.0,0.1111,0.0258,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Liam Kitching,Player's shots on target,0.5,4.7,0.2128,0.1694,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Harrison Burrows,To score at least 2 goals,1.5,46.0,0.0217,0.0048,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Jordan Ayew,To score at least 2 goals,1.5,15.0,0.0667,0.0186,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Mark McGuinness,To Score,0.5,11.0,0.0909,0.02,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Thomas Cannon,To score at least 3 goals,2.5,71.0,0.0141,0.0,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Oliver Arblaster,To Score,0.5,6.5,0.1538,0.0849,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Konstantinos Mavropanos,To Score,0.5,7.0,0.1429,0.1853,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Thomas Cannon,To score at least 2 goals,1.5,14.0,0.0714,0.0012,0,0.0,0
+2026-12-04,Sheffield United vs West Ham,Konstantinos Mavropanos,To score at least 2 goals,1.5,61.0,0.0164,0.0183,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Manor Solomon,To Get a Card,0.5,3.7,0.2703,0.026,0,1.0,1
+2026-12-04,Sheffield United vs West Ham,Arne Engels,To Get a Card,0.5,3.2,0.3125,0.1786,1,1.0,1
+2026-12-04,Sheffield United vs West Ham,Morato,Player's shots on target,0.5,4.3,0.2326,0.084,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Mohamadou Kante,To give an assist,0.5,5.8,0.1724,0.111,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Arne Engels,To score at least 2 goals,1.5,29.0,0.0345,0.0035,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Arne Engels,To give an assist,0.5,6.5,0.1538,0.1483,1,1.0,1
+2026-12-04,Sheffield United vs West Ham,Joël Piroe,To Get a Card,0.5,4.1,0.2439,0.1067,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Oliver Arblaster,To give an assist,0.5,7.5,0.1333,0.055,1,0.0,0
+2026-12-04,Sheffield United vs West Ham,Jordan Ayew,To give an assist,0.5,4.6,0.2174,0.0921,1,0.0,0
