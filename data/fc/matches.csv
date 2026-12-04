@@ -92051,3 +92051,23 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2413382,2026-12-04T22:19:00Z,264052,Volta World Cup B,Uruchi,Nemo,1.0,1.0
 2413383,2026-12-04T22:28:00Z,264052,Volta World Cup B,Nemo,Dreamer,3.0,4.0
 2413384,2026-12-04T22:28:00Z,264052,Volta World Cup B,Koss,Yerema,4.0,6.0
+2414345,2026-12-04T22:31:00Z,264069,World Cup A,Kavviro,tizzy,3.0,2.0
+2414346,2026-12-04T22:31:00Z,264069,World Cup A,Nightxx,Simaponika,4.0,3.0
+2414347,2026-12-04T22:43:00Z,264069,World Cup A,tizzy,Nightxx,4.0,2.0
+2414348,2026-12-04T22:43:00Z,264069,World Cup A,reddevil,Kavviro,2.0,6.0
+2413837,2026-12-04T22:34:00Z,264077,Portugal Primera,hrk,curuza,4.0,2.0
+2413838,2026-12-04T22:34:00Z,264077,Portugal Primera,kirman,Skif,6.0,2.0
+2413839,2026-12-04T22:46:00Z,264077,Portugal Primera,curuza,kirman,5.0,3.0
+2413840,2026-12-04T22:46:00Z,264077,Portugal Primera,Kholys,hrk,3.0,2.0
+2413841,2026-12-04T22:58:00Z,264077,Portugal Primera,kirman,Kholys,2.0,3.0
+2413842,2026-12-04T22:58:00Z,264077,Portugal Primera,Skif,curuza,4.0,4.0
+2413461,2026-12-04T22:36:00Z,264056,Argentina Super League 2x6,nicky,rostyk,1.0,4.0
+2413462,2026-12-04T22:54:00Z,264056,Argentina Super League 2x6,nicky,zaha,4.0,8.0
+2413385,2026-12-04T22:37:00Z,264052,Volta World Cup B,Yerema,Nemo,2.0,0.0
+2413386,2026-12-04T22:37:00Z,264052,Volta World Cup B,Dreamer,Uruchi,3.0,1.0
+2413387,2026-12-04T22:46:00Z,264052,Volta World Cup B,Uruchi,Yerema,6.0,4.0
+2413388,2026-12-04T22:46:00Z,264052,Volta World Cup B,Nemo,Koss,4.0,4.0
+2413389,2026-12-04T22:55:00Z,264052,Volta World Cup B,Uruchi,Koss,2.0,1.0
+2413390,2026-12-04T22:55:00Z,264052,Volta World Cup B,Dreamer,Yerema,2.0,2.0
+2414841,2026-12-04T22:50:00Z,264100,Premier League,Taz,w1nkos,5.0,1.0
+2414842,2026-12-04T22:50:00Z,264100,Premier League,Ganger_29,Tesla,2.0,5.0

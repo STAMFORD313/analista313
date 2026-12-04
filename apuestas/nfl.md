@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 04/12/2026 23:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Liberty Flames vs Jacksonville State Gamecocks — 05/12 · 00:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 51.5 puntos** @ **1.93** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **53.0** puntos · línea 51.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Liberty Flames ✅✅✅✅✅ | Jacksonville State Gamecocks ✅✅❌✅✅  
-• H2H: 4 desde 2017: 1-3  
-• Bajas: Liberty Flames: sin bajas; Jacksonville State Gamecocks: sin bajas  
-
-## Liberty Flames vs Jacksonville State Gamecocks — 05/12 · 00:00
-
-👀 candidata · 🏈 NCAA Football · **Liberty Flames -12.5** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Liberty Flames cubre -12.5 con prob. 51% (casas 51%)  
-🔎 **Claves**  
-• Forma: Liberty Flames ✅✅✅✅✅ | Jacksonville State Gamecocks ✅✅❌✅✅  
-• H2H: 4 desde 2017: 1-3  
-• Bajas: Liberty Flames: sin bajas; Jacksonville State Gamecocks: sin bajas  
-
-## Liberty Flames vs Jacksonville State Gamecocks — 05/12 · 00:00
-
-👀 candidata · 🏈 NCAA Football · **Gana Liberty Flames** @ **1.18** (DraftKings) · prob 81% vs casas 81% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.724 partidos y bajas)  
-Gana Liberty Flames 65% · Gana Jacksonville State Gamecocks 35%  
-Casas: Liberty Flames 81% · Jacksonville State Gamecocks 19%  
-Hándicap LIB -12.5 · Total puntos 51.5  
-🔎 **Claves**  
-• Forma: Liberty Flames ✅✅✅✅✅ | Jacksonville State Gamecocks ✅✅❌✅✅  
-• H2H: 4 desde 2017: 1-3  
-• Bajas: Liberty Flames: sin bajas; Jacksonville State Gamecocks: sin bajas  
-• Favorito de las casas: Liberty Flames @ 1.18  
+Actualizado 05/12/2026 00:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Georgia Southern Eagles vs Louisiana Tech Bulldogs — 05/12 · 01:00
 
