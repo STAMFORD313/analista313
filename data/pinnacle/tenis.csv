@@ -8844,137 +8844,149 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1641507540,2026-12-04 01:00:00+00:00,ITF Men Santa Cruz - R1,Nicolas Ciancaglini,Agustin Eduardo Cuellar Lorberg,moneyline,,4.98,1.1812,,,,2026-12-04 00:58:36.985793+00:00
 1641507540,2026-12-04 01:00:00+00:00,ITF Men Santa Cruz - R1,Nicolas Ciancaglini,Agustin Eduardo Cuellar Lorberg,spread,1.5,2.8,1.4484,,,,2026-12-04 00:58:36.985793+00:00
 1641507540,2026-12-04 01:00:00+00:00,ITF Men Santa Cruz - R1,Nicolas Ciancaglini,Agustin Eduardo Cuellar Lorberg,total,2.5,,,,4.02,1.2506,2026-12-04 00:58:36.985793+00:00
-1641583677,2026-12-04 09:00:00+00:00,ATP Challenger Chisinau - QF,Geoffrey Blancaneaux,Daniel Rincon,moneyline,,3.14,1.3891,,,,2026-12-04 01:28:19.065719+00:00
-1641583677,2026-12-04 09:00:00+00:00,ATP Challenger Chisinau - QF,Geoffrey Blancaneaux,Daniel Rincon,spread,1.5,1.8403,2.02,,,,2026-12-04 01:28:19.065719+00:00
-1641583677,2026-12-04 09:00:00+00:00,ATP Challenger Chisinau - QF,Geoffrey Blancaneaux,Daniel Rincon,total,2.5,,,,2.67,1.5076,2026-12-04 01:28:19.065719+00:00
-1641587792,2026-12-04 10:00:00+00:00,ITF Men Madrid - QF,Pablo Perez Ramos,Carles Hernandez,moneyline,,2.04,1.7407,,,,2026-12-04 01:28:19.065719+00:00
-1641587792,2026-12-04 10:00:00+00:00,ITF Men Madrid - QF,Pablo Perez Ramos,Carles Hernandez,spread,1.5,1.4525,2.65,,,,2026-12-04 01:28:19.065719+00:00
-1641587792,2026-12-04 10:00:00+00:00,ITF Men Madrid - QF,Pablo Perez Ramos,Carles Hernandez,total,2.5,,,,2.47,1.5155,2026-12-04 01:28:19.065719+00:00
-1641577020,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Stefan Horia Haita,Stefan Kozlov,moneyline,,5.25,1.1799,,,,2026-12-04 01:28:19.065719+00:00
-1641577020,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Stefan Horia Haita,Stefan Kozlov,spread,1.5,2.3,1.6579,,,,2026-12-04 01:28:19.065719+00:00
-1641577020,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Stefan Horia Haita,Stefan Kozlov,total,2.5,,,,2.85,1.4545,2026-12-04 01:28:19.065719+00:00
-1641598432,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Leo Raquillet,Ioannis Kountourakis,moneyline,,1.2475,4.06,,,,2026-12-04 01:28:19.065719+00:00
-1641598432,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Leo Raquillet,Ioannis Kountourakis,spread,-1.5,1.6757,2.22,,,,2026-12-04 01:28:19.065719+00:00
-1641598432,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Leo Raquillet,Ioannis Kountourakis,total,2.5,,,,3.1,1.3788,2026-12-04 01:28:19.065719+00:00
-1641608576,2026-12-04 17:00:00+00:00,ATP Challenger Temuco - QF,Federico Agustin Gomez,Lucio Ratti,moneyline,,1.3571,3.31,,,,2026-12-04 01:28:19.065719+00:00
-1641608576,2026-12-04 17:00:00+00:00,ATP Challenger Temuco - QF,Federico Agustin Gomez,Lucio Ratti,spread,-1.5,1.9346,1.9174,,,,2026-12-04 01:28:19.065719+00:00
-1641608576,2026-12-04 17:00:00+00:00,ATP Challenger Temuco - QF,Federico Agustin Gomez,Lucio Ratti,total,2.5,,,,2.77,1.4739,2026-12-04 01:28:19.065719+00:00
-1641550143,2026-12-04 09:00:00+00:00,ATP Challenger Chisinau - QF,Luka Talan Lopatic,Jack Loge,moneyline,,2.56,1.5464,,,,2026-12-04 01:28:19.065719+00:00
-1641550143,2026-12-04 09:00:00+00:00,ATP Challenger Chisinau - QF,Luka Talan Lopatic,Jack Loge,spread,1.5,1.7092,2.2,,,,2026-12-04 01:28:19.065719+00:00
-1641550143,2026-12-04 09:00:00+00:00,ATP Challenger Chisinau - QF,Luka Talan Lopatic,Jack Loge,total,2.5,,,,2.75,1.4831,2026-12-04 01:28:19.065719+00:00
-1641562056,2026-12-04 15:00:00+00:00,ATP Challenger Temuco - QF,Gonzalo Villanueva,Paulo Andre Saraiva Dos Santos,moneyline,,1.4202,2.99,,,,2026-12-04 01:28:19.065719+00:00
-1641562056,2026-12-04 15:00:00+00:00,ATP Challenger Temuco - QF,Gonzalo Villanueva,Paulo Andre Saraiva Dos Santos,spread,-1.5,2.1,1.7752,,,,2026-12-04 01:28:19.065719+00:00
-1641562056,2026-12-04 15:00:00+00:00,ATP Challenger Temuco - QF,Gonzalo Villanueva,Paulo Andre Saraiva Dos Santos,total,2.5,,,,2.6,1.5319,2026-12-04 01:28:19.065719+00:00
-1641587743,2026-12-04 05:00:00+00:00,ITF Men Islamabad - QF,Edoardo Cherie Ligniere,Radimir Lutkovskii,moneyline,,1.0281,17.19,,,,2026-12-04 01:28:19.065719+00:00
-1641471128,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R1,Dimitris Azoidis,Jacopo Bilardo,moneyline,,2.11,1.7634,,,,2026-12-04 01:28:19.065719+00:00
-1641471128,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R1,Dimitris Azoidis,Jacopo Bilardo,spread,1.5,1.4926,2.68,,,,2026-12-04 01:28:19.065719+00:00
-1641471128,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R1,Dimitris Azoidis,Jacopo Bilardo,total,2.5,,,,2.61,1.5155,2026-12-04 01:28:19.065719+00:00
-1641482810,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R1,Lorenzo Angelini,Jiri Cizek,moneyline,,1.3509,3.3,,,,2026-12-04 01:28:19.065719+00:00
-1641482810,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R1,Lorenzo Angelini,Jiri Cizek,spread,-1.5,1.8621,1.9709,,,,2026-12-04 01:28:19.065719+00:00
-1641482810,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R1,Lorenzo Angelini,Jiri Cizek,total,2.5,,,,2.93,1.4255,2026-12-04 01:28:19.065719+00:00
-1641587796,2026-12-04 10:00:00+00:00,ITF Men Monastir - QF,John Echeverria,Semen Pankin,moneyline,,1.5556,2.37,,,,2026-12-04 01:28:19.065719+00:00
-1641587796,2026-12-04 10:00:00+00:00,ITF Men Monastir - QF,John Echeverria,Semen Pankin,spread,-1.5,2.28,1.5988,,,,2026-12-04 01:28:19.065719+00:00
-1641587796,2026-12-04 10:00:00+00:00,ITF Men Monastir - QF,John Echeverria,Semen Pankin,total,2.5,,,,2.53,1.4926,2026-12-04 01:28:19.065719+00:00
-1641442233,2026-12-04 07:00:00+00:00,ITF Men Heraklion - R1,Panagiotis-Gerasimos Grammatikakis,James Pikkaart,moneyline,,1.8929,1.8929,,,,2026-12-04 01:28:19.065719+00:00
 1641442233,2026-12-04 07:00:00+00:00,ITF Men Heraklion - R1,Panagiotis-Gerasimos Grammatikakis,James Pikkaart,spread,1.5,1.4386,2.77,,,,2026-12-04 01:28:19.065719+00:00
 1641442233,2026-12-04 07:00:00+00:00,ITF Men Heraklion - R1,Panagiotis-Gerasimos Grammatikakis,James Pikkaart,total,2.5,,,,2.76,1.4386,2026-12-04 01:28:19.065719+00:00
-1641518271,2026-12-04 07:00:00+00:00,ITF Men Heraklion - R1,Amaury Raynel,Thomas Linley,moneyline,,1.0267,15.77,,,,2026-12-04 01:28:19.065719+00:00
-1641550116,2026-12-04 11:00:00+00:00,ATP Challenger Soma Bay - QF,Filip Misolic,Hazem Naw,moneyline,,1.295,3.76,,,,2026-12-04 01:28:19.065719+00:00
-1641550116,2026-12-04 11:00:00+00:00,ATP Challenger Soma Bay - QF,Filip Misolic,Hazem Naw,spread,-1.5,1.8547,2.01,,,,2026-12-04 01:28:19.065719+00:00
-1641550116,2026-12-04 11:00:00+00:00,ATP Challenger Soma Bay - QF,Filip Misolic,Hazem Naw,total,2.5,,,,2.72,1.4902,2026-12-04 01:28:19.065719+00:00
-1641587705,2026-12-04 11:00:00+00:00,ATP Challenger Soma Bay - QF,Peter Makk,Adrian Oetzbach,moneyline,,1.2681,4.0,,,,2026-12-04 01:28:19.065719+00:00
-1641587705,2026-12-04 11:00:00+00:00,ATP Challenger Soma Bay - QF,Peter Makk,Adrian Oetzbach,spread,-1.5,1.7576,2.13,,,,2026-12-04 01:28:19.065719+00:00
-1641587705,2026-12-04 11:00:00+00:00,ATP Challenger Soma Bay - QF,Peter Makk,Adrian Oetzbach,total,2.5,,,,2.92,1.4386,2026-12-04 01:28:19.065719+00:00
-1641598442,2026-12-04 10:00:00+00:00,ITF Men Madrid - QF,Valentin Gonzalez-Galino,Leonid Sheyngezikht,moneyline,,2.31,1.5814,,,,2026-12-04 01:28:19.065719+00:00
-1641598442,2026-12-04 10:00:00+00:00,ITF Men Madrid - QF,Valentin Gonzalez-Galino,Leonid Sheyngezikht,spread,1.5,1.6135,2.25,,,,2026-12-04 01:28:19.065719+00:00
-1641598442,2026-12-04 10:00:00+00:00,ITF Men Madrid - QF,Valentin Gonzalez-Galino,Leonid Sheyngezikht,total,2.5,,,,2.73,1.4292,2026-12-04 01:28:19.065719+00:00
-1641619046,2026-12-04 21:00:00+00:00,ATP Challenger Temuco - QF,Nicolas Kicker,Matias Soto,moneyline,,1.7143,2.2,,,,2026-12-04 01:28:19.065719+00:00
-1641619046,2026-12-04 21:00:00+00:00,ATP Challenger Temuco - QF,Nicolas Kicker,Matias Soto,spread,-1.5,2.57,1.5405,,,,2026-12-04 01:28:19.065719+00:00
-1641619046,2026-12-04 21:00:00+00:00,ATP Challenger Temuco - QF,Nicolas Kicker,Matias Soto,total,2.5,,,,2.65,1.5128,2026-12-04 01:28:19.065719+00:00
-1641583795,2026-12-04 04:00:00+00:00,ITF Men Gwalior - QF,William Rejchtman Vinciguerra,Arjun Rathi,moneyline,,1.3268,3.4,,,,2026-12-04 01:28:19.065719+00:00
-1641583795,2026-12-04 04:00:00+00:00,ITF Men Gwalior - QF,William Rejchtman Vinciguerra,Arjun Rathi,spread,-1.5,1.8547,1.9709,,,,2026-12-04 01:28:19.065719+00:00
-1641583795,2026-12-04 04:00:00+00:00,ITF Men Gwalior - QF,William Rejchtman Vinciguerra,Arjun Rathi,total,2.5,,,,2.85,1.4367,2026-12-04 01:28:19.065719+00:00
-1641438257,2026-12-04 07:00:00+00:00,ITF Men Heraklion - R1,Andrea Bacaloni,Liam Delicata,moneyline,,2.23,1.6452,,,,2026-12-04 01:28:19.065719+00:00
 1641438257,2026-12-04 07:00:00+00:00,ITF Men Heraklion - R1,Andrea Bacaloni,Liam Delicata,spread,1.5,1.5714,2.38,,,,2026-12-04 01:28:19.065719+00:00
 1641438257,2026-12-04 07:00:00+00:00,ITF Men Heraklion - R1,Andrea Bacaloni,Liam Delicata,total,2.5,,,,2.78,1.4348,2026-12-04 01:28:19.065719+00:00
-1641587793,2026-12-04 10:00:00+00:00,ITF Men Monastir - QF,Yannik Kelm,Pavel Lagutin,moneyline,,4.34,1.1969,,,,2026-12-04 01:28:19.065719+00:00
-1641587793,2026-12-04 10:00:00+00:00,ITF Men Monastir - QF,Yannik Kelm,Pavel Lagutin,spread,1.5,2.34,1.5682,,,,2026-12-04 01:28:19.065719+00:00
-1641587793,2026-12-04 10:00:00+00:00,ITF Men Monastir - QF,Yannik Kelm,Pavel Lagutin,total,2.5,,,,3.16,1.3333,2026-12-04 01:28:19.065719+00:00
-1641497564,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Imanol Lopez Morillo,Alejo Sanchez Quilez,moneyline,,5.29,1.1658,,,,2026-12-04 01:28:19.065719+00:00
-1641497564,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Imanol Lopez Morillo,Alejo Sanchez Quilez,spread,1.5,2.56,1.5319,,,,2026-12-04 01:28:19.065719+00:00
-1641497564,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Imanol Lopez Morillo,Alejo Sanchez Quilez,total,2.5,,,,3.36,1.3401,2026-12-04 01:28:19.065719+00:00
 1641587737,2026-12-04 10:00:00+00:00,ATP Challenger Trnava - QF,Lui Maxted,Michael Vrbensky,moneyline,,1.5051,2.67,,,,2026-12-04 01:28:19.065719+00:00
 1641587737,2026-12-04 10:00:00+00:00,ATP Challenger Trnava - QF,Lui Maxted,Michael Vrbensky,spread,-1.5,2.33,1.641,,,,2026-12-04 01:28:19.065719+00:00
 1641587737,2026-12-04 10:00:00+00:00,ATP Challenger Trnava - QF,Lui Maxted,Michael Vrbensky,total,2.5,,,,2.43,1.5952,2026-12-04 01:28:19.065719+00:00
-1641587791,2026-12-04 11:30:00+00:00,ITF Men Madrid - QF,Ignacio Parisca,Bernardo Munk Mesa,moneyline,,1.3268,3.2,,,,2026-12-04 01:28:19.065719+00:00
-1641587791,2026-12-04 11:30:00+00:00,ITF Men Madrid - QF,Ignacio Parisca,Bernardo Munk Mesa,spread,-1.5,1.9091,1.8475,,,,2026-12-04 01:28:19.065719+00:00
-1641587791,2026-12-04 11:30:00+00:00,ITF Men Madrid - QF,Ignacio Parisca,Bernardo Munk Mesa,total,2.5,,,,2.63,1.4587,2026-12-04 01:28:19.065719+00:00
-1641598445,2026-12-04 09:00:00+00:00,ITF Men Monastir - QF,Toufik Sahtali,Kasra Rahmani,moneyline,,2.85,1.4,,,,2026-12-04 01:28:19.065719+00:00
-1641598445,2026-12-04 09:00:00+00:00,ITF Men Monastir - QF,Toufik Sahtali,Kasra Rahmani,spread,1.5,1.8264,1.9259,,,,2026-12-04 01:28:19.065719+00:00
-1641598445,2026-12-04 09:00:00+00:00,ITF Men Monastir - QF,Toufik Sahtali,Kasra Rahmani,total,2.5,,,,2.79,1.4149,2026-12-04 01:28:19.065719+00:00
-1641529971,2026-12-04 11:00:00+00:00,ATP Challenger Chisinau - QF,Johannus Monday,Thomas Faurel,moneyline,,1.9091,1.9434,,,,2026-12-04 01:28:19.065719+00:00
-1641529971,2026-12-04 11:00:00+00:00,ATP Challenger Chisinau - QF,Johannus Monday,Thomas Faurel,spread,-1.5,2.92,1.4386,,,,2026-12-04 01:28:19.065719+00:00
-1641529971,2026-12-04 11:00:00+00:00,ATP Challenger Chisinau - QF,Johannus Monday,Thomas Faurel,total,2.5,,,,2.58,1.5348,2026-12-04 01:28:19.065719+00:00
-1641482819,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R16,Oleksii Krutykh,Alexander Vasilev,moneyline,,1.2336,4.3,,,,2026-12-04 01:28:19.065719+00:00
-1641482819,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R16,Oleksii Krutykh,Alexander Vasilev,spread,-1.5,1.7519,2.12,,,,2026-12-04 01:28:19.065719+00:00
-1641482819,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R16,Oleksii Krutykh,Alexander Vasilev,total,2.5,,,,2.8,1.4587,2026-12-04 01:28:19.065719+00:00
-1641598392,2026-12-04 09:00:00+00:00,ATP Challenger Soma Bay - QF,Leo Borg,Anton Arzhankin,moneyline,,2.41,1.6061,,,,2026-12-04 01:28:19.065719+00:00
-1641598392,2026-12-04 09:00:00+00:00,ATP Challenger Soma Bay - QF,Leo Borg,Anton Arzhankin,spread,1.5,1.5747,2.48,,,,2026-12-04 01:28:19.065719+00:00
-1641598392,2026-12-04 09:00:00+00:00,ATP Challenger Soma Bay - QF,Leo Borg,Anton Arzhankin,total,2.5,,,,2.52,1.5587,2026-12-04 01:28:19.065719+00:00
-1641598399,2026-12-04 05:00:00+00:00,ITF Men Islamabad - QF,Kristjan Tamm,Muhammad Shoaib,moneyline,,1.3704,3.14,,,,2026-12-04 01:28:19.065719+00:00
-1641598399,2026-12-04 05:00:00+00:00,ITF Men Islamabad - QF,Kristjan Tamm,Muhammad Shoaib,spread,-1.5,1.9615,1.8621,,,,2026-12-04 01:28:19.065719+00:00
-1641598399,2026-12-04 05:00:00+00:00,ITF Men Islamabad - QF,Kristjan Tamm,Muhammad Shoaib,total,2.5,,,,2.85,1.4348,2026-12-04 01:28:19.065719+00:00
-1641583792,2026-12-04 05:00:00+00:00,ITF Men Gwalior - QF,Nikola Djosic,Pranav Karthik,moneyline,,1.4184,2.92,,,,2026-12-04 01:28:19.065719+00:00
-1641583792,2026-12-04 05:00:00+00:00,ITF Men Gwalior - QF,Nikola Djosic,Pranav Karthik,spread,-1.5,2.02,1.8065,,,,2026-12-04 01:28:19.065719+00:00
-1641583792,2026-12-04 05:00:00+00:00,ITF Men Gwalior - QF,Nikola Djosic,Pranav Karthik,total,2.5,,,,2.72,1.4695,2026-12-04 01:28:19.065719+00:00
-1641583788,2026-12-04 09:00:00+00:00,ATP Challenger Chisinau - QF,Kilian Feldbausch,Kai Wehnelt,moneyline,,1.0986,7.26,,,,2026-12-04 01:28:19.065719+00:00
-1641583788,2026-12-04 09:00:00+00:00,ATP Challenger Chisinau - QF,Kilian Feldbausch,Kai Wehnelt,spread,-1.5,1.4525,2.86,,,,2026-12-04 01:28:19.065719+00:00
-1641583788,2026-12-04 09:00:00+00:00,ATP Challenger Chisinau - QF,Kilian Feldbausch,Kai Wehnelt,total,2.5,,,,3.44,1.3367,2026-12-04 01:28:19.065719+00:00
-1641598435,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Facundo Mena,Radu David Turcanu,moneyline,,1.4695,2.79,,,,2026-12-04 01:28:19.065719+00:00
-1641598435,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Facundo Mena,Radu David Turcanu,spread,-1.5,2.31,1.6536,,,,2026-12-04 01:28:19.065719+00:00
-1641598435,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Facundo Mena,Radu David Turcanu,total,2.5,,,,2.41,1.6061,2026-12-04 01:28:19.065719+00:00
-1641502019,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R16,Ryan Peniston,Pavlos Tsitsipas,moneyline,,1.1174,6.47,,,,2026-12-04 01:28:19.065719+00:00
-1641502019,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R16,Ryan Peniston,Pavlos Tsitsipas,spread,-1.5,1.4255,2.92,,,,2026-12-04 01:28:19.065719+00:00
-1641502019,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R16,Ryan Peniston,Pavlos Tsitsipas,total,2.5,,,,3.66,1.2985,2026-12-04 01:28:19.065719+00:00
-1641598396,2026-12-04 12:00:00+00:00,ATP Challenger Trnava - QF,Gavin Young,Daniel Siniakov,moneyline,,1.6993,2.23,,,,2026-12-04 01:28:19.065719+00:00
-1641598396,2026-12-04 12:00:00+00:00,ATP Challenger Trnava - QF,Gavin Young,Daniel Siniakov,spread,-1.5,2.67,1.5051,,,,2026-12-04 01:28:19.065719+00:00
-1641598396,2026-12-04 12:00:00+00:00,ATP Challenger Trnava - QF,Gavin Young,Daniel Siniakov,total,2.5,,,,2.43,1.5952,2026-12-04 01:28:19.065719+00:00
-1641462872,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Melios Efstathiou,Miles Jones,moneyline,,2.41,1.5917,,,,2026-12-04 01:28:19.065719+00:00
-1641462872,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Melios Efstathiou,Miles Jones,spread,1.5,1.5952,2.4,,,,2026-12-04 01:28:19.065719+00:00
-1641462872,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Melios Efstathiou,Miles Jones,total,2.5,,,,2.6,1.5181,2026-12-04 01:28:19.065719+00:00
-1641529968,2026-12-04 12:00:00+00:00,ATP Challenger Trnava - QF,Ivan Ivanov,Max Wiskandt,moneyline,,2.04,1.8264,,,,2026-12-04 01:28:19.065719+00:00
-1641529968,2026-12-04 12:00:00+00:00,ATP Challenger Trnava - QF,Ivan Ivanov,Max Wiskandt,spread,1.5,1.4386,2.91,,,,2026-12-04 01:28:19.065719+00:00
-1641529968,2026-12-04 12:00:00+00:00,ATP Challenger Trnava - QF,Ivan Ivanov,Max Wiskandt,total,2.5,,,,2.42,1.5988,2026-12-04 01:28:19.065719+00:00
-1641529905,2026-12-04 09:00:00+00:00,ATP Challenger Soma Bay - QF,Viktor Durasovic,Svyatoslav Gulin,moneyline,,2.4,1.6061,,,,2026-12-04 01:28:19.065719+00:00
-1641529905,2026-12-04 09:00:00+00:00,ATP Challenger Soma Bay - QF,Viktor Durasovic,Svyatoslav Gulin,spread,1.5,1.5882,2.45,,,,2026-12-04 01:28:19.065719+00:00
-1641529905,2026-12-04 09:00:00+00:00,ATP Challenger Soma Bay - QF,Viktor Durasovic,Svyatoslav Gulin,total,2.5,,,,2.5,1.5682,2026-12-04 01:28:19.065719+00:00
-1641482809,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Benjamin Pietri,Luca Castagnola,moneyline,,1.3663,3.21,,,,2026-12-04 01:28:19.065719+00:00
-1641482809,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Benjamin Pietri,Luca Castagnola,spread,-1.5,1.9709,1.8696,,,,2026-12-04 01:28:19.065719+00:00
-1641482809,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Benjamin Pietri,Luca Castagnola,total,2.5,,,,2.76,1.4695,2026-12-04 01:28:19.065719+00:00
-1641598400,2026-12-04 05:00:00+00:00,ITF Men Islamabad - QF,Mohammad Alkotop,Dominik Palan,moneyline,,2.43,1.5747,,,,2026-12-04 01:28:19.065719+00:00
-1641598400,2026-12-04 05:00:00+00:00,ITF Men Islamabad - QF,Mohammad Alkotop,Dominik Palan,spread,1.5,1.6211,2.32,,,,2026-12-04 01:28:19.065719+00:00
-1641598400,2026-12-04 05:00:00+00:00,ITF Men Islamabad - QF,Mohammad Alkotop,Dominik Palan,total,2.5,,,,2.56,1.5236,2026-12-04 01:28:19.065719+00:00
-1641608572,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Valerio Aboian,Franco Agamenone,moneyline,,1.7812,2.1,,,,2026-12-04 01:28:19.065719+00:00
-1641608572,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Valerio Aboian,Franco Agamenone,spread,-1.5,2.99,1.4202,,,,2026-12-04 01:28:19.065719+00:00
-1641608572,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Valerio Aboian,Franco Agamenone,total,2.5,,,,2.23,1.6944,2026-12-04 01:28:19.065719+00:00
-1641598446,2026-12-04 09:00:00+00:00,ITF Men Monastir - QF,Tiago Pereira,Lorenzo Carboni,moneyline,,1.5102,2.48,,,,2026-12-04 01:28:19.065719+00:00
-1641598446,2026-12-04 09:00:00+00:00,ITF Men Monastir - QF,Tiago Pereira,Lorenzo Carboni,spread,-1.5,2.24,1.6173,,,,2026-12-04 01:28:19.065719+00:00
-1641598446,2026-12-04 09:00:00+00:00,ITF Men Monastir - QF,Tiago Pereira,Lorenzo Carboni,total,2.5,,,,2.48,1.5102,2026-12-04 01:28:19.065719+00:00
-1641583665,2026-12-04 05:00:00+00:00,ITF Men Gwalior - QF,Madhwin Kamath,Saheb Sodhi,moneyline,,1.2488,4.05,,,,2026-12-04 01:28:19.065719+00:00
-1641583665,2026-12-04 05:00:00+00:00,ITF Men Gwalior - QF,Madhwin Kamath,Saheb Sodhi,spread,-1.5,1.6667,2.23,,,,2026-12-04 01:28:19.065719+00:00
-1641583665,2026-12-04 05:00:00+00:00,ITF Men Gwalior - QF,Madhwin Kamath,Saheb Sodhi,total,2.5,,,,3.2,1.3597,2026-12-04 01:28:19.065719+00:00
-1641544539,2026-12-04 10:00:00+00:00,ATP Challenger Trnava - QF,Milos Karol,Robin Catry,moneyline,,1.5556,2.53,,,,2026-12-04 01:28:19.065719+00:00
-1641544539,2026-12-04 10:00:00+00:00,ATP Challenger Trnava - QF,Milos Karol,Robin Catry,spread,-1.5,2.44,1.5917,,,,2026-12-04 01:28:19.065719+00:00
-1641544539,2026-12-04 10:00:00+00:00,ATP Challenger Trnava - QF,Milos Karol,Robin Catry,total,2.5,,,,2.38,1.6173,2026-12-04 01:28:19.065719+00:00
-1641576932,2026-12-04 19:00:00+00:00,ATP Challenger Temuco - QF,Carlos Maria Zarate,Igor Marcondes,moneyline,,3.71,1.3003,,,,2026-12-04 01:28:19.065719+00:00
-1641576932,2026-12-04 19:00:00+00:00,ATP Challenger Temuco - QF,Carlos Maria Zarate,Igor Marcondes,spread,1.5,2.1,1.7812,,,,2026-12-04 01:28:19.065719+00:00
-1641576932,2026-12-04 19:00:00+00:00,ATP Challenger Temuco - QF,Carlos Maria Zarate,Igor Marcondes,total,2.5,,,,3.06,1.4065,2026-12-04 01:28:19.065719+00:00
-1641429372,2026-12-04 07:00:00+00:00,ITF Men Heraklion - R1,Leonardo Borrelli,Jordan Hasson,moneyline,,2.84,1.4202,,,,2026-12-04 01:28:19.065719+00:00
 1641429372,2026-12-04 07:00:00+00:00,ITF Men Heraklion - R1,Leonardo Borrelli,Jordan Hasson,spread,1.5,1.7463,2.07,,,,2026-12-04 01:28:19.065719+00:00
 1641429372,2026-12-04 07:00:00+00:00,ITF Men Heraklion - R1,Leonardo Borrelli,Jordan Hasson,total,2.5,,,,2.75,1.4425,2026-12-04 01:28:19.065719+00:00
-1641587744,2026-12-04 05:00:00+00:00,ITF Men Islamabad - QF,Ergi Kirkin,Saveliy Ivanov,moneyline,,1.0904,7.95,,,,2026-12-04 01:28:19.065719+00:00
-1641587744,2026-12-04 05:00:00+00:00,ITF Men Islamabad - QF,Ergi Kirkin,Saveliy Ivanov,spread,-1.5,1.3322,3.36,,,,2026-12-04 01:28:19.065719+00:00
-1641587744,2026-12-04 05:00:00+00:00,ITF Men Islamabad - QF,Ergi Kirkin,Saveliy Ivanov,total,2.5,,,,4.2,1.2347,2026-12-04 01:28:19.065719+00:00
-1641577034,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Nicolas Jarry,Felipe Meligeni Rodrigues Alves,moneyline,,1.7692,2.11,,,,2026-12-04 01:28:19.065719+00:00
-1641577034,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Nicolas Jarry,Felipe Meligeni Rodrigues Alves,spread,-1.5,2.94,1.4329,,,,2026-12-04 01:28:19.065719+00:00
-1641577034,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Nicolas Jarry,Felipe Meligeni Rodrigues Alves,total,2.5,,,,2.28,1.6667,2026-12-04 01:28:19.065719+00:00
+1641598442,2026-12-04 10:00:00+00:00,ITF Men Madrid - QF,Valentin Gonzalez-Galino,Leonid Sheyngezikht,moneyline,,2.31,1.5814,,,,2026-12-04 02:00:34.045363+00:00
+1641598442,2026-12-04 10:00:00+00:00,ITF Men Madrid - QF,Valentin Gonzalez-Galino,Leonid Sheyngezikht,spread,1.5,1.6135,2.25,,,,2026-12-04 02:00:34.045363+00:00
+1641598442,2026-12-04 10:00:00+00:00,ITF Men Madrid - QF,Valentin Gonzalez-Galino,Leonid Sheyngezikht,total,2.5,,,,2.73,1.4292,2026-12-04 02:00:34.045363+00:00
+1641482810,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R1,Lorenzo Angelini,Jiri Cizek,moneyline,,1.3509,3.3,,,,2026-12-04 02:00:34.045363+00:00
+1641482810,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R1,Lorenzo Angelini,Jiri Cizek,spread,-1.5,1.8621,1.9709,,,,2026-12-04 02:00:34.045363+00:00
+1641482810,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R1,Lorenzo Angelini,Jiri Cizek,total,2.5,,,,2.93,1.4255,2026-12-04 02:00:34.045363+00:00
+1641587743,2026-12-04 05:00:00+00:00,ITF Men Islamabad - QF,Edoardo Cherie Ligniere,Radimir Lutkovskii,moneyline,,1.0281,17.19,,,,2026-12-04 02:00:34.045363+00:00
+1641471128,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R1,Dimitris Azoidis,Jacopo Bilardo,moneyline,,2.11,1.7634,,,,2026-12-04 02:00:34.045363+00:00
+1641471128,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R1,Dimitris Azoidis,Jacopo Bilardo,spread,1.5,1.4926,2.68,,,,2026-12-04 02:00:34.045363+00:00
+1641471128,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R1,Dimitris Azoidis,Jacopo Bilardo,total,2.5,,,,2.61,1.5155,2026-12-04 02:00:34.045363+00:00
+1641550116,2026-12-04 11:00:00+00:00,ATP Challenger Soma Bay - QF,Filip Misolic,Hazem Naw,moneyline,,1.2994,3.72,,,,2026-12-04 02:00:34.045363+00:00
+1641550116,2026-12-04 11:00:00+00:00,ATP Challenger Soma Bay - QF,Filip Misolic,Hazem Naw,spread,-1.5,1.8547,2.0,,,,2026-12-04 02:00:34.045363+00:00
+1641550116,2026-12-04 11:00:00+00:00,ATP Challenger Soma Bay - QF,Filip Misolic,Hazem Naw,total,2.5,,,,2.72,1.4926,2026-12-04 02:00:34.045363+00:00
+1641587761,2026-12-04 19:30:00+00:00,WTA 125k Angers - QF,Weronika Falkowska,Teodora Kostovic,moneyline,,3.26,1.3497,,,,2026-12-04 02:00:34.045363+00:00
+1641587761,2026-12-04 19:30:00+00:00,WTA 125k Angers - QF,Weronika Falkowska,Teodora Kostovic,spread,1.5,1.8696,1.9524,,,,2026-12-04 02:00:34.045363+00:00
+1641587761,2026-12-04 19:30:00+00:00,WTA 125k Angers - QF,Weronika Falkowska,Teodora Kostovic,total,2.5,,,,2.64,1.495,2026-12-04 02:00:34.045363+00:00
+1641482819,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R16,Oleksii Krutykh,Alexander Vasilev,moneyline,,1.2336,4.3,,,,2026-12-04 02:00:34.045363+00:00
+1641482819,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R16,Oleksii Krutykh,Alexander Vasilev,spread,-1.5,1.7519,2.12,,,,2026-12-04 02:00:34.045363+00:00
+1641482819,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R16,Oleksii Krutykh,Alexander Vasilev,total,2.5,,,,2.8,1.4587,2026-12-04 02:00:34.045363+00:00
+1641598400,2026-12-04 05:00:00+00:00,ITF Men Islamabad - QF,Mohammad Alkotop,Dominik Palan,moneyline,,2.43,1.5747,,,,2026-12-04 02:00:34.045363+00:00
+1641598400,2026-12-04 05:00:00+00:00,ITF Men Islamabad - QF,Mohammad Alkotop,Dominik Palan,spread,1.5,1.6211,2.32,,,,2026-12-04 02:00:34.045363+00:00
+1641598400,2026-12-04 05:00:00+00:00,ITF Men Islamabad - QF,Mohammad Alkotop,Dominik Palan,total,2.5,,,,2.56,1.5236,2026-12-04 02:00:34.045363+00:00
+1641598399,2026-12-04 05:00:00+00:00,ITF Men Islamabad - QF,Kristjan Tamm,Muhammad Shoaib,moneyline,,1.3704,3.14,,,,2026-12-04 02:00:34.045363+00:00
+1641598399,2026-12-04 05:00:00+00:00,ITF Men Islamabad - QF,Kristjan Tamm,Muhammad Shoaib,spread,-1.5,1.9615,1.8621,,,,2026-12-04 02:00:34.045363+00:00
+1641598399,2026-12-04 05:00:00+00:00,ITF Men Islamabad - QF,Kristjan Tamm,Muhammad Shoaib,total,2.5,,,,2.85,1.4348,2026-12-04 02:00:34.045363+00:00
+1641529905,2026-12-04 09:00:00+00:00,ATP Challenger Soma Bay - QF,Viktor Durasovic,Svyatoslav Gulin,moneyline,,2.4,1.6061,,,,2026-12-04 02:00:34.045363+00:00
+1641529905,2026-12-04 09:00:00+00:00,ATP Challenger Soma Bay - QF,Viktor Durasovic,Svyatoslav Gulin,spread,1.5,1.5882,2.45,,,,2026-12-04 02:00:34.045363+00:00
+1641529905,2026-12-04 09:00:00+00:00,ATP Challenger Soma Bay - QF,Viktor Durasovic,Svyatoslav Gulin,total,2.5,,,,2.5,1.5682,2026-12-04 02:00:34.045363+00:00
+1641598392,2026-12-04 09:00:00+00:00,ATP Challenger Soma Bay - QF,Leo Borg,Anton Arzhankin,moneyline,,2.46,1.5848,,,,2026-12-04 02:00:34.045363+00:00
+1641598392,2026-12-04 09:00:00+00:00,ATP Challenger Soma Bay - QF,Leo Borg,Anton Arzhankin,spread,1.5,1.5882,2.45,,,,2026-12-04 02:00:34.045363+00:00
+1641598392,2026-12-04 09:00:00+00:00,ATP Challenger Soma Bay - QF,Leo Borg,Anton Arzhankin,total,2.5,,,,2.52,1.5556,2026-12-04 02:00:34.045363+00:00
+1641587791,2026-12-04 11:30:00+00:00,ITF Men Madrid - QF,Ignacio Parisca,Bernardo Munk Mesa,moneyline,,1.3268,3.2,,,,2026-12-04 02:00:34.045363+00:00
+1641587791,2026-12-04 11:30:00+00:00,ITF Men Madrid - QF,Ignacio Parisca,Bernardo Munk Mesa,spread,-1.5,1.9091,1.8475,,,,2026-12-04 02:00:34.045363+00:00
+1641587791,2026-12-04 11:30:00+00:00,ITF Men Madrid - QF,Ignacio Parisca,Bernardo Munk Mesa,total,2.5,,,,2.63,1.4587,2026-12-04 02:00:34.045363+00:00
+1641598435,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Facundo Mena,Radu David Turcanu,moneyline,,1.4695,2.79,,,,2026-12-04 02:00:34.045363+00:00
+1641598435,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Facundo Mena,Radu David Turcanu,spread,-1.5,2.31,1.6536,,,,2026-12-04 02:00:34.045363+00:00
+1641598435,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Facundo Mena,Radu David Turcanu,total,2.5,,,,2.41,1.6061,2026-12-04 02:00:34.045363+00:00
+1641608572,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Valerio Aboian,Franco Agamenone,moneyline,,1.7812,2.1,,,,2026-12-04 02:00:34.045363+00:00
+1641608572,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Valerio Aboian,Franco Agamenone,spread,-1.5,2.99,1.4202,,,,2026-12-04 02:00:34.045363+00:00
+1641608572,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Valerio Aboian,Franco Agamenone,total,2.5,,,,2.23,1.6944,2026-12-04 02:00:34.045363+00:00
+1641598445,2026-12-04 09:00:00+00:00,ITF Men Monastir - QF,Toufik Sahtali,Kasra Rahmani,moneyline,,2.85,1.4,,,,2026-12-04 02:00:34.045363+00:00
+1641598445,2026-12-04 09:00:00+00:00,ITF Men Monastir - QF,Toufik Sahtali,Kasra Rahmani,spread,1.5,1.8264,1.9259,,,,2026-12-04 02:00:34.045363+00:00
+1641598445,2026-12-04 09:00:00+00:00,ITF Men Monastir - QF,Toufik Sahtali,Kasra Rahmani,total,2.5,,,,2.79,1.4149,2026-12-04 02:00:34.045363+00:00
+1641583788,2026-12-04 09:00:00+00:00,ATP Challenger Chisinau - QF,Kilian Feldbausch,Kai Wehnelt,moneyline,,1.0964,7.36,,,,2026-12-04 02:00:34.045363+00:00
+1641583788,2026-12-04 09:00:00+00:00,ATP Challenger Chisinau - QF,Kilian Feldbausch,Kai Wehnelt,spread,-1.5,1.4545,2.85,,,,2026-12-04 02:00:34.045363+00:00
+1641583788,2026-12-04 09:00:00+00:00,ATP Challenger Chisinau - QF,Kilian Feldbausch,Kai Wehnelt,total,2.5,,,,3.41,1.3413,2026-12-04 02:00:34.045363+00:00
+1641462872,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Melios Efstathiou,Miles Jones,moneyline,,2.41,1.5917,,,,2026-12-04 02:00:34.045363+00:00
+1641462872,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Melios Efstathiou,Miles Jones,spread,1.5,1.5952,2.4,,,,2026-12-04 02:00:34.045363+00:00
+1641462872,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Melios Efstathiou,Miles Jones,total,2.5,,,,2.6,1.5181,2026-12-04 02:00:34.045363+00:00
+1641587796,2026-12-04 10:00:00+00:00,ITF Men Monastir - QF,John Echeverria,Semen Pankin,moneyline,,1.5556,2.37,,,,2026-12-04 02:00:34.045363+00:00
+1641587796,2026-12-04 10:00:00+00:00,ITF Men Monastir - QF,John Echeverria,Semen Pankin,spread,-1.5,2.28,1.5988,,,,2026-12-04 02:00:34.045363+00:00
+1641587796,2026-12-04 10:00:00+00:00,ITF Men Monastir - QF,John Echeverria,Semen Pankin,total,2.5,,,,2.53,1.4926,2026-12-04 02:00:34.045363+00:00
+1641583792,2026-12-04 05:00:00+00:00,ITF Men Gwalior - QF,Nikola Djosic,Pranav Karthik,moneyline,,1.4184,2.92,,,,2026-12-04 02:00:34.045363+00:00
+1641583792,2026-12-04 05:00:00+00:00,ITF Men Gwalior - QF,Nikola Djosic,Pranav Karthik,spread,-1.5,2.02,1.8065,,,,2026-12-04 02:00:34.045363+00:00
+1641583792,2026-12-04 05:00:00+00:00,ITF Men Gwalior - QF,Nikola Djosic,Pranav Karthik,total,2.5,,,,2.72,1.4695,2026-12-04 02:00:34.045363+00:00
+1641518271,2026-12-04 07:00:00+00:00,ITF Men Heraklion - R1,Amaury Raynel,Thomas Linley,moneyline,,1.0267,15.77,,,,2026-12-04 02:00:34.045363+00:00
+1641502019,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R16,Ryan Peniston,Pavlos Tsitsipas,moneyline,,1.1174,6.47,,,,2026-12-04 02:00:34.045363+00:00
+1641502019,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R16,Ryan Peniston,Pavlos Tsitsipas,spread,-1.5,1.4255,2.92,,,,2026-12-04 02:00:34.045363+00:00
+1641502019,2026-12-04 09:00:00+00:00,ATP Challenger Hersonissos - R16,Ryan Peniston,Pavlos Tsitsipas,total,2.5,,,,3.66,1.2985,2026-12-04 02:00:34.045363+00:00
+1641576932,2026-12-04 19:00:00+00:00,ATP Challenger Temuco - QF,Carlos Maria Zarate,Igor Marcondes,moneyline,,3.71,1.3003,,,,2026-12-04 02:00:34.045363+00:00
+1641576932,2026-12-04 19:00:00+00:00,ATP Challenger Temuco - QF,Carlos Maria Zarate,Igor Marcondes,spread,1.5,2.1,1.7812,,,,2026-12-04 02:00:34.045363+00:00
+1641576932,2026-12-04 19:00:00+00:00,ATP Challenger Temuco - QF,Carlos Maria Zarate,Igor Marcondes,total,2.5,,,,3.06,1.4065,2026-12-04 02:00:34.045363+00:00
+1641598446,2026-12-04 09:00:00+00:00,ITF Men Monastir - QF,Tiago Pereira,Lorenzo Carboni,moneyline,,1.5102,2.48,,,,2026-12-04 02:00:34.045363+00:00
+1641598446,2026-12-04 09:00:00+00:00,ITF Men Monastir - QF,Tiago Pereira,Lorenzo Carboni,spread,-1.5,2.24,1.6173,,,,2026-12-04 02:00:34.045363+00:00
+1641598446,2026-12-04 09:00:00+00:00,ITF Men Monastir - QF,Tiago Pereira,Lorenzo Carboni,total,2.5,,,,2.48,1.5102,2026-12-04 02:00:34.045363+00:00
+1641529971,2026-12-04 11:00:00+00:00,ATP Challenger Chisinau - QF,Johannus Monday,Thomas Faurel,moneyline,,1.9091,1.9434,,,,2026-12-04 02:00:34.045363+00:00
+1641529971,2026-12-04 11:00:00+00:00,ATP Challenger Chisinau - QF,Johannus Monday,Thomas Faurel,spread,-1.5,2.92,1.4386,,,,2026-12-04 02:00:34.045363+00:00
+1641529971,2026-12-04 11:00:00+00:00,ATP Challenger Chisinau - QF,Johannus Monday,Thomas Faurel,total,2.5,,,,2.58,1.5348,2026-12-04 02:00:34.045363+00:00
+1641583795,2026-12-04 04:00:00+00:00,ITF Men Gwalior - QF,William Rejchtman Vinciguerra,Arjun Rathi,moneyline,,1.3268,3.4,,,,2026-12-04 02:00:34.045363+00:00
+1641583795,2026-12-04 04:00:00+00:00,ITF Men Gwalior - QF,William Rejchtman Vinciguerra,Arjun Rathi,spread,-1.5,1.8547,1.9709,,,,2026-12-04 02:00:34.045363+00:00
+1641583795,2026-12-04 04:00:00+00:00,ITF Men Gwalior - QF,William Rejchtman Vinciguerra,Arjun Rathi,total,2.5,,,,2.85,1.4367,2026-12-04 02:00:34.045363+00:00
+1641544539,2026-12-04 10:00:00+00:00,ATP Challenger Trnava - QF,Milos Karol,Robin Catry,moneyline,,1.5435,2.56,,,,2026-12-04 02:00:34.045363+00:00
+1641544539,2026-12-04 10:00:00+00:00,ATP Challenger Trnava - QF,Milos Karol,Robin Catry,spread,-1.5,2.4,1.6098,,,,2026-12-04 02:00:34.045363+00:00
+1641544539,2026-12-04 10:00:00+00:00,ATP Challenger Trnava - QF,Milos Karol,Robin Catry,total,2.5,,,,2.4,1.6061,2026-12-04 02:00:34.045363+00:00
+1641598432,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Leo Raquillet,Ioannis Kountourakis,moneyline,,1.2475,4.06,,,,2026-12-04 02:00:34.045363+00:00
+1641598432,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Leo Raquillet,Ioannis Kountourakis,spread,-1.5,1.6757,2.22,,,,2026-12-04 02:00:34.045363+00:00
+1641598432,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Leo Raquillet,Ioannis Kountourakis,total,2.5,,,,3.1,1.3788,2026-12-04 02:00:34.045363+00:00
+1641429372,2026-12-04 07:00:00+00:00,ITF Men Heraklion - R1,Leonardo Borrelli,Jordan Hasson,moneyline,,2.84,1.4202,,,,2026-12-04 02:00:34.045363+00:00
+1641438257,2026-12-04 07:00:00+00:00,ITF Men Heraklion - R1,Andrea Bacaloni,Liam Delicata,moneyline,,2.23,1.6452,,,,2026-12-04 02:00:34.045363+00:00
+1641619022,2026-12-04 15:00:00+00:00,WTA 125k Angers - QF,Aliona Falei,Elena Pridankina,moneyline,,1.7937,2.04,,,,2026-12-04 02:00:34.045363+00:00
+1641619022,2026-12-04 15:00:00+00:00,WTA 125k Angers - QF,Aliona Falei,Elena Pridankina,spread,-1.5,2.89,1.4237,,,,2026-12-04 02:00:34.045363+00:00
+1641619022,2026-12-04 15:00:00+00:00,WTA 125k Angers - QF,Aliona Falei,Elena Pridankina,total,2.5,,,,2.34,1.6135,2026-12-04 02:00:34.045363+00:00
+1641577034,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Nicolas Jarry,Felipe Meligeni Rodrigues Alves,moneyline,,1.7692,2.11,,,,2026-12-04 02:00:34.045363+00:00
+1641577034,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Nicolas Jarry,Felipe Meligeni Rodrigues Alves,spread,-1.5,2.94,1.4329,,,,2026-12-04 02:00:34.045363+00:00
+1641577034,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Nicolas Jarry,Felipe Meligeni Rodrigues Alves,total,2.5,,,,2.28,1.6667,2026-12-04 02:00:34.045363+00:00
+1641583677,2026-12-04 09:00:00+00:00,ATP Challenger Chisinau - QF,Geoffrey Blancaneaux,Daniel Rincon,moneyline,,3.14,1.3891,,,,2026-12-04 02:00:34.045363+00:00
+1641583677,2026-12-04 09:00:00+00:00,ATP Challenger Chisinau - QF,Geoffrey Blancaneaux,Daniel Rincon,spread,1.5,1.8403,2.02,,,,2026-12-04 02:00:34.045363+00:00
+1641583677,2026-12-04 09:00:00+00:00,ATP Challenger Chisinau - QF,Geoffrey Blancaneaux,Daniel Rincon,total,2.5,,,,2.67,1.5076,2026-12-04 02:00:34.045363+00:00
+1641587793,2026-12-04 10:00:00+00:00,ITF Men Monastir - QF,Yannik Kelm,Pavel Lagutin,moneyline,,4.34,1.1969,,,,2026-12-04 02:00:34.045363+00:00
+1641587793,2026-12-04 10:00:00+00:00,ITF Men Monastir - QF,Yannik Kelm,Pavel Lagutin,spread,1.5,2.34,1.5682,,,,2026-12-04 02:00:34.045363+00:00
+1641587793,2026-12-04 10:00:00+00:00,ITF Men Monastir - QF,Yannik Kelm,Pavel Lagutin,total,2.5,,,,3.16,1.3333,2026-12-04 02:00:34.045363+00:00
+1641529968,2026-12-04 12:00:00+00:00,ATP Challenger Trnava - QF,Ivan Ivanov,Max Wiskandt,moneyline,,1.9901,1.8621,,,,2026-12-04 02:00:34.045363+00:00
+1641529968,2026-12-04 12:00:00+00:00,ATP Challenger Trnava - QF,Ivan Ivanov,Max Wiskandt,spread,1.5,1.4292,2.95,,,,2026-12-04 02:00:34.045363+00:00
+1641529968,2026-12-04 12:00:00+00:00,ATP Challenger Trnava - QF,Ivan Ivanov,Max Wiskandt,total,2.5,,,,2.46,1.5814,2026-12-04 02:00:34.045363+00:00
+1641598396,2026-12-04 12:00:00+00:00,ATP Challenger Trnava - QF,Gavin Young,Daniel Siniakov,moneyline,,1.6993,2.23,,,,2026-12-04 02:00:34.045363+00:00
+1641598396,2026-12-04 12:00:00+00:00,ATP Challenger Trnava - QF,Gavin Young,Daniel Siniakov,spread,-1.5,2.67,1.5051,,,,2026-12-04 02:00:34.045363+00:00
+1641598396,2026-12-04 12:00:00+00:00,ATP Challenger Trnava - QF,Gavin Young,Daniel Siniakov,total,2.5,,,,2.43,1.5952,2026-12-04 02:00:34.045363+00:00
+1641497564,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Imanol Lopez Morillo,Alejo Sanchez Quilez,moneyline,,5.29,1.1658,,,,2026-12-04 02:00:34.045363+00:00
+1641497564,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Imanol Lopez Morillo,Alejo Sanchez Quilez,spread,1.5,2.56,1.5319,,,,2026-12-04 02:00:34.045363+00:00
+1641497564,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Imanol Lopez Morillo,Alejo Sanchez Quilez,total,2.5,,,,3.36,1.3401,2026-12-04 02:00:34.045363+00:00
+1641587705,2026-12-04 11:00:00+00:00,ATP Challenger Soma Bay - QF,Peter Makk,Adrian Oetzbach,moneyline,,1.2681,4.0,,,,2026-12-04 02:00:34.045363+00:00
+1641587705,2026-12-04 11:00:00+00:00,ATP Challenger Soma Bay - QF,Peter Makk,Adrian Oetzbach,spread,-1.5,1.7576,2.13,,,,2026-12-04 02:00:34.045363+00:00
+1641587705,2026-12-04 11:00:00+00:00,ATP Challenger Soma Bay - QF,Peter Makk,Adrian Oetzbach,total,2.5,,,,2.92,1.4386,2026-12-04 02:00:34.045363+00:00
+1641583665,2026-12-04 05:00:00+00:00,ITF Men Gwalior - QF,Madhwin Kamath,Saheb Sodhi,moneyline,,1.2488,4.05,,,,2026-12-04 02:00:34.045363+00:00
+1641583665,2026-12-04 05:00:00+00:00,ITF Men Gwalior - QF,Madhwin Kamath,Saheb Sodhi,spread,-1.5,1.6667,2.23,,,,2026-12-04 02:00:34.045363+00:00
+1641583665,2026-12-04 05:00:00+00:00,ITF Men Gwalior - QF,Madhwin Kamath,Saheb Sodhi,total,2.5,,,,3.2,1.3597,2026-12-04 02:00:34.045363+00:00
+1641619046,2026-12-04 21:00:00+00:00,ATP Challenger Temuco - QF,Nicolas Kicker,Matias Soto,moneyline,,1.7143,2.2,,,,2026-12-04 02:00:34.045363+00:00
+1641619046,2026-12-04 21:00:00+00:00,ATP Challenger Temuco - QF,Nicolas Kicker,Matias Soto,spread,-1.5,2.57,1.5405,,,,2026-12-04 02:00:34.045363+00:00
+1641619046,2026-12-04 21:00:00+00:00,ATP Challenger Temuco - QF,Nicolas Kicker,Matias Soto,total,2.5,,,,2.65,1.5128,2026-12-04 02:00:34.045363+00:00
+1641562056,2026-12-04 15:00:00+00:00,ATP Challenger Temuco - QF,Gonzalo Villanueva,Paulo Andre Saraiva Dos Santos,moneyline,,1.4202,2.99,,,,2026-12-04 02:00:34.045363+00:00
+1641562056,2026-12-04 15:00:00+00:00,ATP Challenger Temuco - QF,Gonzalo Villanueva,Paulo Andre Saraiva Dos Santos,spread,-1.5,2.1,1.7752,,,,2026-12-04 02:00:34.045363+00:00
+1641562056,2026-12-04 15:00:00+00:00,ATP Challenger Temuco - QF,Gonzalo Villanueva,Paulo Andre Saraiva Dos Santos,total,2.5,,,,2.6,1.5319,2026-12-04 02:00:34.045363+00:00
+1641577020,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Stefan Horia Haita,Stefan Kozlov,moneyline,,5.25,1.1799,,,,2026-12-04 02:00:34.045363+00:00
+1641577020,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Stefan Horia Haita,Stefan Kozlov,spread,1.5,2.3,1.6579,,,,2026-12-04 02:00:34.045363+00:00
+1641577020,2026-12-04 15:00:00+00:00,ATP Challenger Bogota - QF,Stefan Horia Haita,Stefan Kozlov,total,2.5,,,,2.85,1.4545,2026-12-04 02:00:34.045363+00:00
+1641482809,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Benjamin Pietri,Luca Castagnola,moneyline,,1.3663,3.21,,,,2026-12-04 02:00:34.045363+00:00
+1641482809,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Benjamin Pietri,Luca Castagnola,spread,-1.5,1.9709,1.8696,,,,2026-12-04 02:00:34.045363+00:00
+1641482809,2026-12-04 07:30:00+00:00,ATP Challenger Hersonissos - R1,Benjamin Pietri,Luca Castagnola,total,2.5,,,,2.76,1.4695,2026-12-04 02:00:34.045363+00:00
+1641608539,2026-12-04 12:30:00+00:00,WTA 125k Angers - QF,Mina Hodzic,Shuai Zhang,moneyline,,6.14,1.1218,,,,2026-12-04 02:00:34.045363+00:00
+1641608539,2026-12-04 12:30:00+00:00,WTA 125k Angers - QF,Mina Hodzic,Shuai Zhang,spread,1.5,2.83,1.4386,,,,2026-12-04 02:00:34.045363+00:00
+1641608539,2026-12-04 12:30:00+00:00,WTA 125k Angers - QF,Mina Hodzic,Shuai Zhang,total,2.5,,,,3.57,1.3021,2026-12-04 02:00:34.045363+00:00
+1641550143,2026-12-04 09:00:00+00:00,ATP Challenger Chisinau - QF,Luka Talan Lopatic,Jack Loge,moneyline,,2.56,1.5464,,,,2026-12-04 02:00:34.045363+00:00
+1641550143,2026-12-04 09:00:00+00:00,ATP Challenger Chisinau - QF,Luka Talan Lopatic,Jack Loge,spread,1.5,1.7092,2.2,,,,2026-12-04 02:00:34.045363+00:00
+1641550143,2026-12-04 09:00:00+00:00,ATP Challenger Chisinau - QF,Luka Talan Lopatic,Jack Loge,total,2.5,,,,2.75,1.4831,2026-12-04 02:00:34.045363+00:00
+1641442233,2026-12-04 07:00:00+00:00,ITF Men Heraklion - R1,Panagiotis-Gerasimos Grammatikakis,James Pikkaart,moneyline,,1.8929,1.8929,,,,2026-12-04 02:00:34.045363+00:00
+1641587792,2026-12-04 10:00:00+00:00,ITF Men Madrid - QF,Pablo Perez Ramos,Carles Hernandez,moneyline,,2.04,1.7407,,,,2026-12-04 02:00:34.045363+00:00
+1641587792,2026-12-04 10:00:00+00:00,ITF Men Madrid - QF,Pablo Perez Ramos,Carles Hernandez,spread,1.5,1.4525,2.65,,,,2026-12-04 02:00:34.045363+00:00
+1641587792,2026-12-04 10:00:00+00:00,ITF Men Madrid - QF,Pablo Perez Ramos,Carles Hernandez,total,2.5,,,,2.47,1.5155,2026-12-04 02:00:34.045363+00:00
+1641587744,2026-12-04 05:00:00+00:00,ITF Men Islamabad - QF,Ergi Kirkin,Saveliy Ivanov,moneyline,,1.0904,7.95,,,,2026-12-04 02:00:34.045363+00:00
+1641587744,2026-12-04 05:00:00+00:00,ITF Men Islamabad - QF,Ergi Kirkin,Saveliy Ivanov,spread,-1.5,1.3322,3.36,,,,2026-12-04 02:00:34.045363+00:00
+1641587744,2026-12-04 05:00:00+00:00,ITF Men Islamabad - QF,Ergi Kirkin,Saveliy Ivanov,total,2.5,,,,4.2,1.2347,2026-12-04 02:00:34.045363+00:00
+1641608576,2026-12-04 17:00:00+00:00,ATP Challenger Temuco - QF,Federico Agustin Gomez,Lucio Ratti,moneyline,,1.3571,3.31,,,,2026-12-04 02:00:34.045363+00:00
+1641608576,2026-12-04 17:00:00+00:00,ATP Challenger Temuco - QF,Federico Agustin Gomez,Lucio Ratti,spread,-1.5,1.9346,1.9174,,,,2026-12-04 02:00:34.045363+00:00
+1641608576,2026-12-04 17:00:00+00:00,ATP Challenger Temuco - QF,Federico Agustin Gomez,Lucio Ratti,total,2.5,,,,2.77,1.4739,2026-12-04 02:00:34.045363+00:00
+1641608594,2026-12-04 17:30:00+00:00,WTA 125k Angers - QF,Sonay Kartal,Clara Burel,moneyline,,1.3663,3.17,,,,2026-12-04 02:00:34.045363+00:00
+1641608594,2026-12-04 17:30:00+00:00,WTA 125k Angers - QF,Sonay Kartal,Clara Burel,spread,-1.5,2.03,1.8,,,,2026-12-04 02:00:34.045363+00:00
+1641608594,2026-12-04 17:30:00+00:00,WTA 125k Angers - QF,Sonay Kartal,Clara Burel,total,2.5,,,,2.52,1.5376,2026-12-04 02:00:34.045363+00:00
