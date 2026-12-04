@@ -91421,12 +91421,12 @@ id,tournament_id,club1,club2,ht1,ht2
 2413780,264076,Al Ittihad,FC Seoul,,
 2413781,264076,Al Hilal,Al Ittihad,,
 2413782,264076,Al Ahli,Gangwon FC,,
-2414429,264108,Liverpool,Paris,1,0
-2414430,264108,Real Madrid,Atleti,1,3
-2414431,264108,Atleti,Liverpool,3,4
-2414432,264108,Paris,Bayern Munchen,1,2
-2414433,264108,Bayern Munchen,Atleti,4,2
-2414434,264108,Liverpool,Real Madrid,5,2
+2414429,264108,Liverpool,Paris,1.0,0.0
+2414430,264108,Real Madrid,Atleti,1.0,3.0
+2414431,264108,Atleti,Liverpool,3.0,4.0
+2414432,264108,Paris,Bayern Munchen,1.0,2.0
+2414433,264108,Bayern Munchen,Atleti,4.0,2.0
+2414434,264108,Liverpool,Real Madrid,5.0,2.0
 2414435,264108,Real Madrid,Bayern Munchen,,
 2414436,264108,Atleti,Paris,,
 2414437,264108,Paris,Real Madrid,,
@@ -91441,3 +91441,21 @@ id,tournament_id,club1,club2,ht1,ht2
 2414446,264108,Paris,Atleti,,
 2414447,264108,Real Madrid,Paris,,
 2414448,264108,Liverpool,Bayern Munchen,,
+2413585,264047,Norway,Czechia,2,2
+2413586,264047,Germany,Netherlands,2,1
+2413587,264047,Germany,Norway,2,3
+2413588,264047,Netherlands,Czechia,0,2
+2413589,264047,Czechia,Germany,1,2
+2413590,264047,Netherlands,Norway,5,3
+2413591,264047,Norway,Czechia,2,0
+2413592,264047,Germany,Netherlands,0,3
+2413593,264047,Germany,Norway,1,1
+2413594,264047,Netherlands,Czechia,2,1
+2413595,264047,Czechia,Germany,2,2
+2413596,264047,Netherlands,Norway,0,1
+2413597,264047,Norway,Czechia,0,1
+2413598,264047,Germany,Netherlands,0,1
+2413599,264047,Germany,Norway,,
+2413600,264047,Netherlands,Czechia,,
+2413601,264047,Czechia,Germany,,
+2413602,264047,Netherlands,Norway,,
