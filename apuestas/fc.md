@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 05/12/2026 03:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## rostyk vs zaha — 05/12 · 04:02
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana zaha** @ **1.63** (Unibet) · prob 67% vs casas 54% · ventaja +9%
-
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 92.221 partidos)  
-Goles esperados: rostyk 4.79 · zaha 6.34  
-Ganador: rostyk 22% · empate 12% · zaha 67%  
-Total: más de 11.5 goles 43% · menos 57%  
-Hándicap zaha: −1.5 50% · −2.5 38%  
-🔎 **Claves**  
-• Forma: rostyk ❌✅✅✅✅ | zaha ✅❌❌❌❌  
-• Partidos: rostyk 488 | zaha 524  
-• Liga: LaLiga 2x6  
-• Unibet: 1 2.48 · X 8.00 · 2 1.63 (sin margen 35%/11%/54%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.63 (+9%) · Paf España 1.63 (+9%)  
+Actualizado 05/12/2026 04:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kholys vs hrk — 05/12 · 04:16
 
@@ -58,4 +39,42 @@ Hándicap kirman: −1.5 29% · −2.5 17%
 • Liga: Champions League A  
 • Unibet: 1 3.20 · X 5.20 · 2 1.58 (sin margen 27%/17%/56%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 3.20 (+22%) · Paf España 3.20 (+22%)  
+
+## rostyk vs nicky — 05/12 · 04:20
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Empate** @ **8.50** (Unibet) · prob 14% vs casas 10% · ventaja +18%
+
+- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 92.242 partidos)  
+Goles esperados: rostyk 5.41 · nicky 4.58  
+Ganador: rostyk 53% · empate 14% · nicky 33%  
+Total: más de 9.5 goles 54% · menos 46%  
+Hándicap rostyk: −1.5 41% · −2.5 29%  
+🔎 **Claves**  
+• Forma: rostyk ❌✅✅✅✅ | nicky ✅❌✅❌❌  
+• Partidos: rostyk 488 | nicky 502  
+• Liga: LaLiga 2x6  
+• Unibet: 1 1.38 · X 8.50 · 2 3.25 (sin margen 63%/10%/27%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 8.50 (+18%) · Paf España 8.50 (+18%)  
+
+## Taz vs w1nkos — 05/12 · 04:20
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Taz** @ **2.40** (Unibet) · prob 46% vs casas 36% · ventaja +9%
+
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 92.242 partidos)  
+Goles esperados: Taz 4.17 · w1nkos 3.80  
+Ganador: Taz 46% · empate 16% · w1nkos 38%  
+Total: más de 7.5 goles 54% · menos 46%  
+Hándicap Taz: −1.5 34% · −2.5 22%  
+🔎 **Claves**  
+• Forma: Taz ❌➖➖✅➖ | w1nkos ✅➖✅➖✅  
+• Partidos: Taz 1450 | w1nkos 1584  
+• Liga: Champions League B  
+• Unibet: 1 2.40 · X 5.30 · 2 1.86 (sin margen 36%/17%/47%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.40 (+9%) · Paf España 2.40 (+9%)  
 
