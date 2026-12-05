@@ -1,424 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 05/12/2026 16:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Hartberg vs Grazer AK — 05/12 · 17:00
-
-👀 candidata · 🇦🇹 Bundesliga · **Gana Hartberg** @ **1.81** (Bet365) · prob 51% vs casas 51% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 1.23)  
-1 56% · X 23% · 2 21%  
-1X 79% · X2 44% · 12 77%  
-+1.5 81% · +2.5 58% · +3.5 36% · Ambos marcan 60%  
-Marcadores: 1-1 11% · 2-1 10% · 1-0 8% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Hartberg ✅✅✅❌➖ | Grazer AK ➖❌❌❌❌  
-• H2H: 7 desde 2024: 4V-3E-0D · 2.1 goles/partido · +2.5 en 43%  
-• Bajas: Hartberg: sin bajas; Grazer AK: sin bajas  
-• Favorito de las casas: Hartberg @ 1.81  
-
-## Aarhus vs Randers FC — 05/12 · 17:00
-
-👀 candidata · 🇩🇰 Superliga · **Gana Aarhus** @ **1.53** (Bet365) · prob 63% vs casas 63% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.66 - 1.01)  
-1 59% · X 23% · 2 18%  
-1X 82% · X2 41% · 12 77%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 52%  
-Marcadores: 1-1 12% · 1-0 11% · 2-1 10% · 2-0 10%  
-🔎 **Claves**  
-• Forma: Aarhus ✅❌✅✅✅ | Randers FC ❌❌❌➖✅  
-• H2H: 38 desde 2012: 8V-13E-17D · 2.6 goles/partido · +2.5 en 47%  
-• Bajas: Aarhus: sin bajas; Randers FC: sin bajas  
-• Favorito de las casas: Aarhus @ 1.53  
-
-## Buyuksehyr vs Fenerbahce — 05/12 · 17:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Gana Fenerbahce** @ **1.90** (Bwin) · prob 51% vs casas 51% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.33 - 1.82)  
-1 28% · X 27% · 2 44%  
-1X 56% · X2 72% · 12 73%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 1-2 9% · 0-1 7% · 0-2 7%  
-🔎 **Claves**  
-• Forma: Buyuksehyr ❌✅✅✅✅ | Fenerbahce ❌❌✅➖✅  
-• H2H: 36 desde 2007: 11V-4E-21D · 2.6 goles/partido · +2.5 en 47%  
-• Bajas: Buyuksehyr: sin bajas; Fenerbahce: 0 fuera, 1 duda  
-• Favorito de las casas: Fenerbahce @ 1.90  
-📐 **Estadísticas esperadas**  
-Córners 4.4 - 5.0: total +9.5 46% · Buyuksehyr +5.5 30% · Fenerbahce +4.5 52%  
-Tarjetas 2.2 - 2.3: total +4.5 47% · Buyuksehyr +2.5 38% · Fenerbahce +2.5 42%  
-Faltas 12.9 - 12.0: total +26.5 37% · Buyuksehyr +13.5 42% · Fenerbahce +13.5 32%  
-Tiros a puerta 4.4 - 5.3: total +9.5 50% · Buyuksehyr +5.5 29% · Fenerbahce +4.5 59%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Buyuksehyr + Menos de 5.5 córners de Buyuksehyr + Menos de 13.5 faltas de Fenerbahce → prob. 35%, cuota justa 2.86 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Buyuksehyr + Menos de 5.5 córners de Buyuksehyr + Menos de 13.5 faltas de Fenerbahce + Menos de 2.5 tarjetas de Buyuksehyr + Más de 2.5 goles → prob. 12%, cuota justa 8.13  
-
-## Lille vs Auxerre — 05/12 · 17:15
-
-👀 candidata · 🇫🇷 Ligue 1 · **Gana Lille** @ **1.48** (Bet365) · prob 66% vs casas 66% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.04 - 0.92)  
-1 64% · X 22% · 2 14%  
-1X 86% · X2 36% · 12 78%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 53%  
-Marcadores: 2-0 11% · 1-1 10% · 1-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Lille ➖✅✅❌❌ | Auxerre ➖❌❌➖❌  
-• H2H: 20 desde 2005: 7V-6E-7D · 3.0 goles/partido · +2.5 en 50%  
-• Bajas: Lille: 1 fuera, 3 duda (Hamza Igamane); Auxerre: 3 fuera, 4 duda (Axel Tuanzebe, Assane Diousse, Bryan Okoh)  
-• Favorito de las casas: Lille @ 1.48  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.2: total +10.5 38% · Lille +5.5 57% · Auxerre +4.5 24%  
-Tarjetas 1.5 - 2.1: total +4.5 30% · Lille +2.5 20% · Auxerre +2.5 34%  
-Faltas 11.3 - 15.4: total +24.5 64% · Lille +12.5 35% · Auxerre +12.5 75%  
-Tiros a puerta 6.2 - 2.9: total +9.5 42% · Lille +5.5 56% · Auxerre +4.5 18%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre → prob. 51%, cuota justa 1.94 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre + Más de 12.5 faltas de Auxerre + Más de 2.5 goles → prob. 20%, cuota justa 4.98  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Lille + Más de 2.5 goles): cuota Unibet aprox. 2.38 (producto de piernas) · prob. 45% · ventaja +7% → 1 u en la banca de simulación  
-
-## Padova vs Vicenza — 05/12 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Padova -0.25 (hándicap asiático)** @ **2.03** (mejor del mercado) · prob 47% vs casas 47% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.39 - 1.30)  
-1 43% · X 28% · 2 29%  
-1X 71% · X2 57% · 12 72%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Padova ➖➖➖❌❌ | Vicenza ❌❌➖❌➖  
-• H2H: 8 desde 2009: 4V-1E-3D · 2.2 goles/partido · +2.5 en 50%  
-• Bajas: Padova: 0 fuera, 2 duda; Vicenza: sin bajas  
-• Favorito de las casas: Padova @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.4: total +9.5 44% · Padova +5.5 35% · Vicenza +4.5 44%  
-Tarjetas 2.3 - 2.5: total +4.5 51% · Padova +2.5 40% · Vicenza +2.5 46%  
-Faltas 13.5 - 15.8: total +27.5 60% · Padova +13.5 48% · Vicenza +13.5 69%  
-Tiros a puerta 4.4 - 3.6: total +8.5 41% · Padova +5.5 29% · Vicenza +4.5 30%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova + Menos de 2.5 tarjetas de Padova → prob. 20%, cuota justa 5.05  
-
-## Lille vs Auxerre — 05/12 · 17:15
-
-👀 candidata · 🇫🇷 Ligue 1 · **Más de 7.5 córners** @ **1.25** (Unibet) · prob 73% vs casas 73% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.04 - 0.92)  
-1 64% · X 22% · 2 14%  
-1X 86% · X2 36% · 12 78%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 53%  
-Marcadores: 2-0 11% · 1-1 10% · 1-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Lille ➖✅✅❌❌ | Auxerre ➖❌❌➖❌  
-• H2H: 20 desde 2005: 7V-6E-7D · 3.0 goles/partido · +2.5 en 50%  
-• Bajas: Lille: 1 fuera, 3 duda (Hamza Igamane); Auxerre: 3 fuera, 4 duda (Axel Tuanzebe, Assane Diousse, Bryan Okoh)  
-• Favorito de las casas: Lille @ 1.48  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.2: total +10.5 38% · Lille +5.5 57% · Auxerre +4.5 24%  
-Tarjetas 1.5 - 2.1: total +4.5 30% · Lille +2.5 20% · Auxerre +2.5 34%  
-Faltas 11.3 - 15.4: total +24.5 64% · Lille +12.5 35% · Auxerre +12.5 75%  
-Tiros a puerta 6.2 - 2.9: total +9.5 42% · Lille +5.5 56% · Auxerre +4.5 18%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre → prob. 51%, cuota justa 1.94 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre + Más de 12.5 faltas de Auxerre + Más de 2.5 goles → prob. 20%, cuota justa 4.98  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Lille + Más de 2.5 goles): cuota Unibet aprox. 2.38 (producto de piernas) · prob. 45% · ventaja +7% → 1 u en la banca de simulación  
-
-## Lille vs Auxerre — 05/12 · 17:15
-
-👀 candidata · 🇫🇷 Ligue 1 · **Menos de 11.5 córners** @ **1.38** (Unibet) · prob 69% vs casas 67% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.04 - 0.92)  
-1 64% · X 22% · 2 14%  
-1X 86% · X2 36% · 12 78%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 53%  
-Marcadores: 2-0 11% · 1-1 10% · 1-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Lille ➖✅✅❌❌ | Auxerre ➖❌❌➖❌  
-• H2H: 20 desde 2005: 7V-6E-7D · 3.0 goles/partido · +2.5 en 50%  
-• Bajas: Lille: 1 fuera, 3 duda (Hamza Igamane); Auxerre: 3 fuera, 4 duda (Axel Tuanzebe, Assane Diousse, Bryan Okoh)  
-• Favorito de las casas: Lille @ 1.48  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.2: total +10.5 38% · Lille +5.5 57% · Auxerre +4.5 24%  
-Tarjetas 1.5 - 2.1: total +4.5 30% · Lille +2.5 20% · Auxerre +2.5 34%  
-Faltas 11.3 - 15.4: total +24.5 64% · Lille +12.5 35% · Auxerre +12.5 75%  
-Tiros a puerta 6.2 - 2.9: total +9.5 42% · Lille +5.5 56% · Auxerre +4.5 18%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre → prob. 51%, cuota justa 1.94 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre + Más de 12.5 faltas de Auxerre + Más de 2.5 goles → prob. 20%, cuota justa 4.98  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Lille + Más de 2.5 goles): cuota Unibet aprox. 2.38 (producto de piernas) · prob. 45% · ventaja +7% → 1 u en la banca de simulación  
-
-## Lille vs Auxerre — 05/12 · 17:15
-
-👀 candidata · 🇫🇷 Ligue 1 · **Más de 1.5 córners de Auxerre** @ **1.17** (Unibet) · prob 79% vs casas 78% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.04 - 0.92)  
-1 64% · X 22% · 2 14%  
-1X 86% · X2 36% · 12 78%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 53%  
-Marcadores: 2-0 11% · 1-1 10% · 1-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Lille ➖✅✅❌❌ | Auxerre ➖❌❌➖❌  
-• H2H: 20 desde 2005: 7V-6E-7D · 3.0 goles/partido · +2.5 en 50%  
-• Bajas: Lille: 1 fuera, 3 duda (Hamza Igamane); Auxerre: 3 fuera, 4 duda (Axel Tuanzebe, Assane Diousse, Bryan Okoh)  
-• Favorito de las casas: Lille @ 1.48  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.2: total +10.5 38% · Lille +5.5 57% · Auxerre +4.5 24%  
-Tarjetas 1.5 - 2.1: total +4.5 30% · Lille +2.5 20% · Auxerre +2.5 34%  
-Faltas 11.3 - 15.4: total +24.5 64% · Lille +12.5 35% · Auxerre +12.5 75%  
-Tiros a puerta 6.2 - 2.9: total +9.5 42% · Lille +5.5 56% · Auxerre +4.5 18%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre → prob. 51%, cuota justa 1.94 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre + Más de 12.5 faltas de Auxerre + Más de 2.5 goles → prob. 20%, cuota justa 4.98  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Lille + Más de 2.5 goles): cuota Unibet aprox. 2.38 (producto de piernas) · prob. 45% · ventaja +7% → 1 u en la banca de simulación  
-
-## Lille vs Auxerre — 05/12 · 17:15
-
-👀 candidata · 🇫🇷 Ligue 1 · **Menos de 4.5 córners de Auxerre** @ **1.30** (Unibet) · prob 73% vs casas 71% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.04 - 0.92)  
-1 64% · X 22% · 2 14%  
-1X 86% · X2 36% · 12 78%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 53%  
-Marcadores: 2-0 11% · 1-1 10% · 1-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Lille ➖✅✅❌❌ | Auxerre ➖❌❌➖❌  
-• H2H: 20 desde 2005: 7V-6E-7D · 3.0 goles/partido · +2.5 en 50%  
-• Bajas: Lille: 1 fuera, 3 duda (Hamza Igamane); Auxerre: 3 fuera, 4 duda (Axel Tuanzebe, Assane Diousse, Bryan Okoh)  
-• Favorito de las casas: Lille @ 1.48  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.2: total +10.5 38% · Lille +5.5 57% · Auxerre +4.5 24%  
-Tarjetas 1.5 - 2.1: total +4.5 30% · Lille +2.5 20% · Auxerre +2.5 34%  
-Faltas 11.3 - 15.4: total +24.5 64% · Lille +12.5 35% · Auxerre +12.5 75%  
-Tiros a puerta 6.2 - 2.9: total +9.5 42% · Lille +5.5 56% · Auxerre +4.5 18%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre → prob. 51%, cuota justa 1.94 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre + Más de 12.5 faltas de Auxerre + Más de 2.5 goles → prob. 20%, cuota justa 4.98  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Lille + Más de 2.5 goles): cuota Unibet aprox. 2.38 (producto de piernas) · prob. 45% · ventaja +7% → 1 u en la banca de simulación  
-
-## Lille vs Auxerre — 05/12 · 17:15
-
-👀 candidata · 🇫🇷 Ligue 1 · **Más de 3.5 córners de Lille** @ **1.14** (Unibet) · prob 81% vs casas 80% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.04 - 0.92)  
-1 64% · X 22% · 2 14%  
-1X 86% · X2 36% · 12 78%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 53%  
-Marcadores: 2-0 11% · 1-1 10% · 1-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Lille ➖✅✅❌❌ | Auxerre ➖❌❌➖❌  
-• H2H: 20 desde 2005: 7V-6E-7D · 3.0 goles/partido · +2.5 en 50%  
-• Bajas: Lille: 1 fuera, 3 duda (Hamza Igamane); Auxerre: 3 fuera, 4 duda (Axel Tuanzebe, Assane Diousse, Bryan Okoh)  
-• Favorito de las casas: Lille @ 1.48  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.2: total +10.5 38% · Lille +5.5 57% · Auxerre +4.5 24%  
-Tarjetas 1.5 - 2.1: total +4.5 30% · Lille +2.5 20% · Auxerre +2.5 34%  
-Faltas 11.3 - 15.4: total +24.5 64% · Lille +12.5 35% · Auxerre +12.5 75%  
-Tiros a puerta 6.2 - 2.9: total +9.5 42% · Lille +5.5 56% · Auxerre +4.5 18%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre → prob. 51%, cuota justa 1.94 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre + Más de 12.5 faltas de Auxerre + Más de 2.5 goles → prob. 20%, cuota justa 4.98  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Lille + Más de 2.5 goles): cuota Unibet aprox. 2.38 (producto de piernas) · prob. 45% · ventaja +7% → 1 u en la banca de simulación  
-
-## Lille vs Auxerre — 05/12 · 17:15
-
-👀 candidata · 🇫🇷 Ligue 1 · **Menos de 7.5 córners de Lille** @ **1.44** (Unibet) · prob 65% vs casas 64% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.04 - 0.92)  
-1 64% · X 22% · 2 14%  
-1X 86% · X2 36% · 12 78%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 53%  
-Marcadores: 2-0 11% · 1-1 10% · 1-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Lille ➖✅✅❌❌ | Auxerre ➖❌❌➖❌  
-• H2H: 20 desde 2005: 7V-6E-7D · 3.0 goles/partido · +2.5 en 50%  
-• Bajas: Lille: 1 fuera, 3 duda (Hamza Igamane); Auxerre: 3 fuera, 4 duda (Axel Tuanzebe, Assane Diousse, Bryan Okoh)  
-• Favorito de las casas: Lille @ 1.48  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.2: total +10.5 38% · Lille +5.5 57% · Auxerre +4.5 24%  
-Tarjetas 1.5 - 2.1: total +4.5 30% · Lille +2.5 20% · Auxerre +2.5 34%  
-Faltas 11.3 - 15.4: total +24.5 64% · Lille +12.5 35% · Auxerre +12.5 75%  
-Tiros a puerta 6.2 - 2.9: total +9.5 42% · Lille +5.5 56% · Auxerre +4.5 18%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre → prob. 51%, cuota justa 1.94 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Lille + Menos de 4.5 córners de Auxerre + Más de 12.5 faltas de Auxerre + Más de 2.5 goles → prob. 20%, cuota justa 4.98  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Lille + Más de 2.5 goles): cuota Unibet aprox. 2.38 (producto de piernas) · prob. 45% · ventaja +7% → 1 u en la banca de simulación  
-
-## Padova vs Vicenza — 05/12 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Vicenza** @ **1.64** (Unibet) · prob 49% vs casas 55% · ventaja -19%
-
-- ❌ Valor: ventaja -19% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.39 - 1.30)  
-1 43% · X 28% · 2 29%  
-1X 71% · X2 57% · 12 72%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Padova ➖➖➖❌❌ | Vicenza ❌❌➖❌➖  
-• H2H: 8 desde 2009: 4V-1E-3D · 2.2 goles/partido · +2.5 en 50%  
-• Bajas: Padova: 0 fuera, 2 duda; Vicenza: sin bajas  
-• Favorito de las casas: Padova @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.4: total +9.5 44% · Padova +5.5 35% · Vicenza +4.5 44%  
-Tarjetas 2.3 - 2.5: total +4.5 51% · Padova +2.5 40% · Vicenza +2.5 46%  
-Faltas 13.5 - 15.8: total +27.5 60% · Padova +13.5 48% · Vicenza +13.5 69%  
-Tiros a puerta 4.4 - 3.6: total +8.5 41% · Padova +5.5 29% · Vicenza +4.5 30%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova + Menos de 2.5 tarjetas de Padova → prob. 20%, cuota justa 5.05  
-
-## Padova vs Vicenza — 05/12 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Vicenza** @ **1.98** (Unibet) · prob 51% vs casas 45% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 8% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.39 - 1.30)  
-1 43% · X 28% · 2 29%  
-1X 71% · X2 57% · 12 72%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Padova ➖➖➖❌❌ | Vicenza ❌❌➖❌➖  
-• H2H: 8 desde 2009: 4V-1E-3D · 2.2 goles/partido · +2.5 en 50%  
-• Bajas: Padova: 0 fuera, 2 duda; Vicenza: sin bajas  
-• Favorito de las casas: Padova @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.4: total +9.5 44% · Padova +5.5 35% · Vicenza +4.5 44%  
-Tarjetas 2.3 - 2.5: total +4.5 51% · Padova +2.5 40% · Vicenza +2.5 46%  
-Faltas 13.5 - 15.8: total +27.5 60% · Padova +13.5 48% · Vicenza +13.5 69%  
-Tiros a puerta 4.4 - 3.6: total +8.5 41% · Padova +5.5 29% · Vicenza +4.5 30%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova + Menos de 2.5 tarjetas de Padova → prob. 20%, cuota justa 5.05  
-
-## Padova vs Vicenza — 05/12 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Más de 8.5 córners** @ **1.46** (Unibet) · prob 59% vs casas 61% · ventaja -14%
-
-- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.39 - 1.30)  
-1 43% · X 28% · 2 29%  
-1X 71% · X2 57% · 12 72%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Padova ➖➖➖❌❌ | Vicenza ❌❌➖❌➖  
-• H2H: 8 desde 2009: 4V-1E-3D · 2.2 goles/partido · +2.5 en 50%  
-• Bajas: Padova: 0 fuera, 2 duda; Vicenza: sin bajas  
-• Favorito de las casas: Padova @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.4: total +9.5 44% · Padova +5.5 35% · Vicenza +4.5 44%  
-Tarjetas 2.3 - 2.5: total +4.5 51% · Padova +2.5 40% · Vicenza +2.5 46%  
-Faltas 13.5 - 15.8: total +27.5 60% · Padova +13.5 48% · Vicenza +13.5 69%  
-Tiros a puerta 4.4 - 3.6: total +8.5 41% · Padova +5.5 29% · Vicenza +4.5 30%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova + Menos de 2.5 tarjetas de Padova → prob. 20%, cuota justa 5.05  
-
-## Padova vs Vicenza — 05/12 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 9.5 córners** @ **1.83** (Unibet) · prob 53% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.39 - 1.30)  
-1 43% · X 28% · 2 29%  
-1X 71% · X2 57% · 12 72%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Padova ➖➖➖❌❌ | Vicenza ❌❌➖❌➖  
-• H2H: 8 desde 2009: 4V-1E-3D · 2.2 goles/partido · +2.5 en 50%  
-• Bajas: Padova: 0 fuera, 2 duda; Vicenza: sin bajas  
-• Favorito de las casas: Padova @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.4: total +9.5 44% · Padova +5.5 35% · Vicenza +4.5 44%  
-Tarjetas 2.3 - 2.5: total +4.5 51% · Padova +2.5 40% · Vicenza +2.5 46%  
-Faltas 13.5 - 15.8: total +27.5 60% · Padova +13.5 48% · Vicenza +13.5 69%  
-Tiros a puerta 4.4 - 3.6: total +8.5 41% · Padova +5.5 29% · Vicenza +4.5 30%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova + Menos de 2.5 tarjetas de Padova → prob. 20%, cuota justa 5.05  
-
-## Padova vs Vicenza — 05/12 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Padova** @ **1.92** (Unibet) · prob 48% vs casas 47% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.39 - 1.30)  
-1 43% · X 28% · 2 29%  
-1X 71% · X2 57% · 12 72%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Padova ➖➖➖❌❌ | Vicenza ❌❌➖❌➖  
-• H2H: 8 desde 2009: 4V-1E-3D · 2.2 goles/partido · +2.5 en 50%  
-• Bajas: Padova: 0 fuera, 2 duda; Vicenza: sin bajas  
-• Favorito de las casas: Padova @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.4: total +9.5 44% · Padova +5.5 35% · Vicenza +4.5 44%  
-Tarjetas 2.3 - 2.5: total +4.5 51% · Padova +2.5 40% · Vicenza +2.5 46%  
-Faltas 13.5 - 15.8: total +27.5 60% · Padova +13.5 48% · Vicenza +13.5 69%  
-Tiros a puerta 4.4 - 3.6: total +8.5 41% · Padova +5.5 29% · Vicenza +4.5 30%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova + Menos de 2.5 tarjetas de Padova → prob. 20%, cuota justa 5.05  
-
-## Padova vs Vicenza — 05/12 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 5.5 córners de Padova** @ **1.37** (Unibet) · prob 65% vs casas 66% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.39 - 1.30)  
-1 43% · X 28% · 2 29%  
-1X 71% · X2 57% · 12 72%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Padova ➖➖➖❌❌ | Vicenza ❌❌➖❌➖  
-• H2H: 8 desde 2009: 4V-1E-3D · 2.2 goles/partido · +2.5 en 50%  
-• Bajas: Padova: 0 fuera, 2 duda; Vicenza: sin bajas  
-• Favorito de las casas: Padova @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.4: total +9.5 44% · Padova +5.5 35% · Vicenza +4.5 44%  
-Tarjetas 2.3 - 2.5: total +4.5 51% · Padova +2.5 40% · Vicenza +2.5 46%  
-Faltas 13.5 - 15.8: total +27.5 60% · Padova +13.5 48% · Vicenza +13.5 69%  
-Tiros a puerta 4.4 - 3.6: total +8.5 41% · Padova +5.5 29% · Vicenza +4.5 30%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Padova + Más de 13.5 faltas de Vicenza + Menos de 5.5 córners de Padova + Menos de 2.5 tarjetas de Padova → prob. 20%, cuota justa 5.05  
+Actualizado 05/12/2026 17:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Motor Lublin vs Lech Poznan — 05/12 · 17:30
 
@@ -9096,6 +8678,170 @@ Faltas 11.3 - 13.0: total +21.5 69% · Den Haag +10.5 57% · Excelsior +11.5 64%
 Tiros a puerta 6.3 - 4.2: total +10.5 48% · Den Haag +5.5 58% · Excelsior +5.5 26%  
 🧩 Crear apuesta: Más de 2.5 goles + Menos de 5.5 tiros a puerta de Excelsior + Menos de 2.5 tarjetas de Excelsior → prob. 38%, cuota justa 2.63 (solo vale si la casa paga más)  
 🚀 Combinada larga: Más de 2.5 goles + Menos de 5.5 tiros a puerta de Excelsior + Menos de 2.5 tarjetas de Excelsior + Más de 21.5 faltas + Menos de 4.5 córners de Excelsior → prob. 17%, cuota justa 6.04  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.82 (producto de piernas) · prob. 38% · ventaja +7% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Más de 2.5 goles + Menos de 5.5 tiros a puerta de Excelsior + Menos de 4.5 córners de Excelsior): cuota Unibet aprox. 3.73 (producto de piernas) · prob. 36% · ventaja +33% → 1 u en la banca de simulación  
+
+## Den Haag vs Excelsior — 06/12 · 16:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 7.5 córners** @ **1.25** (Unibet) · prob 74% vs casas 73% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.09 - 1.94)  
+1 37% · X 27% · 2 36%  
+1X 64% · X2 63% · 12 73%  
++1.5 91% · +2.5 77% · +3.5 57% · Ambos marcan 75%  
+Marcadores: 1-1 8% · 2-1 8% · 2-2 7% · 1-2 7%  
+🔎 **Claves**  
+• Forma: Den Haag ❌❌✅❌❌ | Excelsior ❌❌❌✅✅  
+• H2H: 16 desde 2006: 9V-5E-2D · 4.1 goles/partido · +2.5 en 88%  
+• Bajas: Den Haag: sin bajas; Excelsior: 0 fuera, 2 duda  
+• Favorito de las casas: Den Haag @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.1: total +10.5 41% · Den Haag +5.5 50% · Excelsior +4.5 38%  
+Tarjetas 1.3 - 1.8: total +3.5 39% · Den Haag +1.5 39% · Excelsior +2.5 27%  
+Faltas 11.3 - 13.0: total +21.5 69% · Den Haag +10.5 57% · Excelsior +11.5 64%  
+Tiros a puerta 6.3 - 4.2: total +10.5 48% · Den Haag +5.5 58% · Excelsior +5.5 26%  
+🧩 Crear apuesta: Más de 2.5 goles + Menos de 5.5 tiros a puerta de Excelsior + Menos de 2.5 tarjetas de Excelsior → prob. 38%, cuota justa 2.63 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 2.5 goles + Menos de 5.5 tiros a puerta de Excelsior + Menos de 2.5 tarjetas de Excelsior + Más de 21.5 faltas + Menos de 4.5 córners de Excelsior → prob. 17%, cuota justa 6.04  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.82 (producto de piernas) · prob. 38% · ventaja +7% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Más de 2.5 goles + Menos de 5.5 tiros a puerta de Excelsior + Menos de 4.5 córners de Excelsior): cuota Unibet aprox. 3.73 (producto de piernas) · prob. 36% · ventaja +33% → 1 u en la banca de simulación  
+
+## Den Haag vs Excelsior — 06/12 · 16:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 12.5 córners** @ **1.21** (Unibet) · prob 77% vs casas 76% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.09 - 1.94)  
+1 37% · X 27% · 2 36%  
+1X 64% · X2 63% · 12 73%  
++1.5 91% · +2.5 77% · +3.5 57% · Ambos marcan 75%  
+Marcadores: 1-1 8% · 2-1 8% · 2-2 7% · 1-2 7%  
+🔎 **Claves**  
+• Forma: Den Haag ❌❌✅❌❌ | Excelsior ❌❌❌✅✅  
+• H2H: 16 desde 2006: 9V-5E-2D · 4.1 goles/partido · +2.5 en 88%  
+• Bajas: Den Haag: sin bajas; Excelsior: 0 fuera, 2 duda  
+• Favorito de las casas: Den Haag @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.1: total +10.5 41% · Den Haag +5.5 50% · Excelsior +4.5 38%  
+Tarjetas 1.3 - 1.8: total +3.5 39% · Den Haag +1.5 39% · Excelsior +2.5 27%  
+Faltas 11.3 - 13.0: total +21.5 69% · Den Haag +10.5 57% · Excelsior +11.5 64%  
+Tiros a puerta 6.3 - 4.2: total +10.5 48% · Den Haag +5.5 58% · Excelsior +5.5 26%  
+🧩 Crear apuesta: Más de 2.5 goles + Menos de 5.5 tiros a puerta de Excelsior + Menos de 2.5 tarjetas de Excelsior → prob. 38%, cuota justa 2.63 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 2.5 goles + Menos de 5.5 tiros a puerta de Excelsior + Menos de 2.5 tarjetas de Excelsior + Más de 21.5 faltas + Menos de 4.5 córners de Excelsior → prob. 17%, cuota justa 6.04  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.82 (producto de piernas) · prob. 38% · ventaja +7% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Más de 2.5 goles + Menos de 5.5 tiros a puerta de Excelsior + Menos de 4.5 córners de Excelsior): cuota Unibet aprox. 3.73 (producto de piernas) · prob. 36% · ventaja +33% → 1 u en la banca de simulación  
+
+## Den Haag vs Excelsior — 06/12 · 16:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 6.5 córners de Den Haag** @ **2.75** (Unibet) · prob 35% vs casas 33% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.09 - 1.94)  
+1 37% · X 27% · 2 36%  
+1X 64% · X2 63% · 12 73%  
++1.5 91% · +2.5 77% · +3.5 57% · Ambos marcan 75%  
+Marcadores: 1-1 8% · 2-1 8% · 2-2 7% · 1-2 7%  
+🔎 **Claves**  
+• Forma: Den Haag ❌❌✅❌❌ | Excelsior ❌❌❌✅✅  
+• H2H: 16 desde 2006: 9V-5E-2D · 4.1 goles/partido · +2.5 en 88%  
+• Bajas: Den Haag: sin bajas; Excelsior: 0 fuera, 2 duda  
+• Favorito de las casas: Den Haag @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.1: total +10.5 41% · Den Haag +5.5 50% · Excelsior +4.5 38%  
+Tarjetas 1.3 - 1.8: total +3.5 39% · Den Haag +1.5 39% · Excelsior +2.5 27%  
+Faltas 11.3 - 13.0: total +21.5 69% · Den Haag +10.5 57% · Excelsior +11.5 64%  
+Tiros a puerta 6.3 - 4.2: total +10.5 48% · Den Haag +5.5 58% · Excelsior +5.5 26%  
+🧩 Crear apuesta: Más de 2.5 goles + Menos de 5.5 tiros a puerta de Excelsior + Menos de 2.5 tarjetas de Excelsior → prob. 38%, cuota justa 2.63 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 2.5 goles + Menos de 5.5 tiros a puerta de Excelsior + Menos de 2.5 tarjetas de Excelsior + Más de 21.5 faltas + Menos de 4.5 córners de Excelsior → prob. 17%, cuota justa 6.04  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.82 (producto de piernas) · prob. 38% · ventaja +7% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Más de 2.5 goles + Menos de 5.5 tiros a puerta de Excelsior + Menos de 4.5 córners de Excelsior): cuota Unibet aprox. 3.73 (producto de piernas) · prob. 36% · ventaja +33% → 1 u en la banca de simulación  
+
+## Den Haag vs Excelsior — 06/12 · 16:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 8.5 córners de Den Haag** @ **1.12** (Unibet) · prob 82% vs casas 82% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.09 - 1.94)  
+1 37% · X 27% · 2 36%  
+1X 64% · X2 63% · 12 73%  
++1.5 91% · +2.5 77% · +3.5 57% · Ambos marcan 75%  
+Marcadores: 1-1 8% · 2-1 8% · 2-2 7% · 1-2 7%  
+🔎 **Claves**  
+• Forma: Den Haag ❌❌✅❌❌ | Excelsior ❌❌❌✅✅  
+• H2H: 16 desde 2006: 9V-5E-2D · 4.1 goles/partido · +2.5 en 88%  
+• Bajas: Den Haag: sin bajas; Excelsior: 0 fuera, 2 duda  
+• Favorito de las casas: Den Haag @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.1: total +10.5 41% · Den Haag +5.5 50% · Excelsior +4.5 38%  
+Tarjetas 1.3 - 1.8: total +3.5 39% · Den Haag +1.5 39% · Excelsior +2.5 27%  
+Faltas 11.3 - 13.0: total +21.5 69% · Den Haag +10.5 57% · Excelsior +11.5 64%  
+Tiros a puerta 6.3 - 4.2: total +10.5 48% · Den Haag +5.5 58% · Excelsior +5.5 26%  
+🧩 Crear apuesta: Más de 2.5 goles + Menos de 5.5 tiros a puerta de Excelsior + Menos de 2.5 tarjetas de Excelsior → prob. 38%, cuota justa 2.63 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 2.5 goles + Menos de 5.5 tiros a puerta de Excelsior + Menos de 2.5 tarjetas de Excelsior + Más de 21.5 faltas + Menos de 4.5 córners de Excelsior → prob. 17%, cuota justa 6.04  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.82 (producto de piernas) · prob. 38% · ventaja +7% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Más de 2.5 goles + Menos de 5.5 tiros a puerta de Excelsior + Menos de 4.5 córners de Excelsior): cuota Unibet aprox. 3.73 (producto de piernas) · prob. 36% · ventaja +33% → 1 u en la banca de simulación  
+
+## Den Haag vs Excelsior — 06/12 · 16:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 2.5 córners de Excelsior** @ **1.22** (Unibet) · prob 74% vs casas 75% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.09 - 1.94)  
+1 37% · X 27% · 2 36%  
+1X 64% · X2 63% · 12 73%  
++1.5 91% · +2.5 77% · +3.5 57% · Ambos marcan 75%  
+Marcadores: 1-1 8% · 2-1 8% · 2-2 7% · 1-2 7%  
+🔎 **Claves**  
+• Forma: Den Haag ❌❌✅❌❌ | Excelsior ❌❌❌✅✅  
+• H2H: 16 desde 2006: 9V-5E-2D · 4.1 goles/partido · +2.5 en 88%  
+• Bajas: Den Haag: sin bajas; Excelsior: 0 fuera, 2 duda  
+• Favorito de las casas: Den Haag @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.1: total +10.5 41% · Den Haag +5.5 50% · Excelsior +4.5 38%  
+Tarjetas 1.3 - 1.8: total +3.5 39% · Den Haag +1.5 39% · Excelsior +2.5 27%  
+Faltas 11.3 - 13.0: total +21.5 69% · Den Haag +10.5 57% · Excelsior +11.5 64%  
+Tiros a puerta 6.3 - 4.2: total +10.5 48% · Den Haag +5.5 58% · Excelsior +5.5 26%  
+🧩 Crear apuesta: Más de 2.5 goles + Menos de 5.5 tiros a puerta de Excelsior + Menos de 2.5 tarjetas de Excelsior → prob. 38%, cuota justa 2.63 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 2.5 goles + Menos de 5.5 tiros a puerta de Excelsior + Menos de 2.5 tarjetas de Excelsior + Más de 21.5 faltas + Menos de 4.5 córners de Excelsior → prob. 17%, cuota justa 6.04  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.82 (producto de piernas) · prob. 38% · ventaja +7% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Más de 2.5 goles + Menos de 5.5 tiros a puerta de Excelsior + Menos de 4.5 córners de Excelsior): cuota Unibet aprox. 3.73 (producto de piernas) · prob. 36% · ventaja +33% → 1 u en la banca de simulación  
+
+## Den Haag vs Excelsior — 06/12 · 16:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 3.5 córners de Excelsior** @ **2.33** (Unibet) · prob 42% vs casas 40% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.09 - 1.94)  
+1 37% · X 27% · 2 36%  
+1X 64% · X2 63% · 12 73%  
++1.5 91% · +2.5 77% · +3.5 57% · Ambos marcan 75%  
+Marcadores: 1-1 8% · 2-1 8% · 2-2 7% · 1-2 7%  
+🔎 **Claves**  
+• Forma: Den Haag ❌❌✅❌❌ | Excelsior ❌❌❌✅✅  
+• H2H: 16 desde 2006: 9V-5E-2D · 4.1 goles/partido · +2.5 en 88%  
+• Bajas: Den Haag: sin bajas; Excelsior: 0 fuera, 2 duda  
+• Favorito de las casas: Den Haag @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.1: total +10.5 41% · Den Haag +5.5 50% · Excelsior +4.5 38%  
+Tarjetas 1.3 - 1.8: total +3.5 39% · Den Haag +1.5 39% · Excelsior +2.5 27%  
+Faltas 11.3 - 13.0: total +21.5 69% · Den Haag +10.5 57% · Excelsior +11.5 64%  
+Tiros a puerta 6.3 - 4.2: total +10.5 48% · Den Haag +5.5 58% · Excelsior +5.5 26%  
+🧩 Crear apuesta: Más de 2.5 goles + Menos de 5.5 tiros a puerta de Excelsior + Menos de 2.5 tarjetas de Excelsior → prob. 38%, cuota justa 2.63 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 2.5 goles + Menos de 5.5 tiros a puerta de Excelsior + Menos de 2.5 tarjetas de Excelsior + Más de 21.5 faltas + Menos de 4.5 córners de Excelsior → prob. 17%, cuota justa 6.04  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.82 (producto de piernas) · prob. 38% · ventaja +7% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Más de 2.5 goles + Menos de 5.5 tiros a puerta de Excelsior + Menos de 4.5 córners de Excelsior): cuota Unibet aprox. 3.73 (producto de piernas) · prob. 36% · ventaja +33% → 1 u en la banca de simulación  
 
 ## Sturm Graz vs Austria Vienna — 06/12 · 17:00
 
@@ -9218,6 +8964,313 @@ Faltas 10.9 - 11.9: total +26.5 23% · Trabzonspor +13.5 22% · Corum +13.5 31%
 Tiros a puerta 7.2 - 3.6: total +9.5 63% · Trabzonspor +5.5 69% · Corum +4.5 30%  
 🧩 Crear apuesta: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Más de 2.5 goles → prob. 49%, cuota justa 2.06 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Más de 2.5 goles + Menos de 4.5 córners de Corum + Menos de 4.5 tiros a puerta de Corum → prob. 24%, cuota justa 4.08  
+🎯 Simulada (con cuota: Más de 2.5 goles + Menos de 4.5 córners de Corum): cuota Unibet aprox. 1.86 (producto de piernas) · prob. 57% · ventaja +6% → 1 u en la banca de simulación  
+
+## OFI Crete vs Iraklis — 06/12 · 17:00
+
+👀 candidata · 🇬🇷 Super League · **Más de 3.5 córners de Iraklis** @ **1.81** (Unibet) · prob 49% vs casas 50% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.74 - 1.09)  
+1 50% · X 27% · 2 23%  
+1X 77% · X2 50% · 12 73%  
++1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 55%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: OFI Crete ✅✅➖❌✅ | Iraklis ❌➖❌❌✅  
+• H2H: sin precedentes  
+• Bajas: OFI Crete: sin bajas; Iraklis: sin bajas  
+• Favorito de las casas: OFI Crete @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 3.7: total +9.5 42% · OFI Crete +4.5 57% · Iraklis +4.5 32%  
+Tarjetas 2.3 - 3.0: total +5.5 44% · OFI Crete +2.5 40% · Iraklis +2.5 59%  
+Faltas 13.9 - 17.8: total +30.5 56% · OFI Crete +15.5 33% · Iraklis +15.5 68%  
+Tiros a puerta 4.6 - 3.3: total +7.5 53% · OFI Crete +4.5 47% · Iraklis +3.5 43%  
+🧩 Crear apuesta: Más de 15.5 faltas de Iraklis + Menos de 4.5 córners de Iraklis + Menos de 2.5 tarjetas de OFI Crete → prob. 27%, cuota justa 3.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 15.5 faltas de Iraklis + Menos de 4.5 córners de Iraklis + Menos de 2.5 tarjetas de OFI Crete + Menos de 3.5 tiros a puerta de Iraklis → prob. 18%, cuota justa 5.70  
+
+## OFI Crete vs Iraklis — 06/12 · 17:00
+
+👀 candidata · 🇬🇷 Super League · **Menos de 3.5 córners de Iraklis** @ **1.78** (Unibet) · prob 51% vs casas 50% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.74 - 1.09)  
+1 50% · X 27% · 2 23%  
+1X 77% · X2 50% · 12 73%  
++1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 55%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: OFI Crete ✅✅➖❌✅ | Iraklis ❌➖❌❌✅  
+• H2H: sin precedentes  
+• Bajas: OFI Crete: sin bajas; Iraklis: sin bajas  
+• Favorito de las casas: OFI Crete @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 3.7: total +9.5 42% · OFI Crete +4.5 57% · Iraklis +4.5 32%  
+Tarjetas 2.3 - 3.0: total +5.5 44% · OFI Crete +2.5 40% · Iraklis +2.5 59%  
+Faltas 13.9 - 17.8: total +30.5 56% · OFI Crete +15.5 33% · Iraklis +15.5 68%  
+Tiros a puerta 4.6 - 3.3: total +7.5 53% · OFI Crete +4.5 47% · Iraklis +3.5 43%  
+🧩 Crear apuesta: Más de 15.5 faltas de Iraklis + Menos de 4.5 córners de Iraklis + Menos de 2.5 tarjetas de OFI Crete → prob. 27%, cuota justa 3.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 15.5 faltas de Iraklis + Menos de 4.5 córners de Iraklis + Menos de 2.5 tarjetas de OFI Crete + Menos de 3.5 tiros a puerta de Iraklis → prob. 18%, cuota justa 5.70  
+
+## OFI Crete vs Iraklis — 06/12 · 17:00
+
+👀 candidata · 🇬🇷 Super League · **Más de 9.5 córners** @ **2.60** (Unibet) · prob 38% vs casas 35% · ventaja -0%
+
+- ❌ Valor: ventaja -0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.74 - 1.09)  
+1 50% · X 27% · 2 23%  
+1X 77% · X2 50% · 12 73%  
++1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 55%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: OFI Crete ✅✅➖❌✅ | Iraklis ❌➖❌❌✅  
+• H2H: sin precedentes  
+• Bajas: OFI Crete: sin bajas; Iraklis: sin bajas  
+• Favorito de las casas: OFI Crete @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 3.7: total +9.5 42% · OFI Crete +4.5 57% · Iraklis +4.5 32%  
+Tarjetas 2.3 - 3.0: total +5.5 44% · OFI Crete +2.5 40% · Iraklis +2.5 59%  
+Faltas 13.9 - 17.8: total +30.5 56% · OFI Crete +15.5 33% · Iraklis +15.5 68%  
+Tiros a puerta 4.6 - 3.3: total +7.5 53% · OFI Crete +4.5 47% · Iraklis +3.5 43%  
+🧩 Crear apuesta: Más de 15.5 faltas de Iraklis + Menos de 4.5 córners de Iraklis + Menos de 2.5 tarjetas de OFI Crete → prob. 27%, cuota justa 3.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 15.5 faltas de Iraklis + Menos de 4.5 córners de Iraklis + Menos de 2.5 tarjetas de OFI Crete + Menos de 3.5 tiros a puerta de Iraklis → prob. 18%, cuota justa 5.70  
+
+## OFI Crete vs Iraklis — 06/12 · 17:00
+
+👀 candidata · 🇬🇷 Super League · **Menos de 9.5 córners** @ **1.38** (Unibet) · prob 62% vs casas 65% · ventaja -15%
+
+- ❌ Valor: ventaja -15% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.74 - 1.09)  
+1 50% · X 27% · 2 23%  
+1X 77% · X2 50% · 12 73%  
++1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 55%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: OFI Crete ✅✅➖❌✅ | Iraklis ❌➖❌❌✅  
+• H2H: sin precedentes  
+• Bajas: OFI Crete: sin bajas; Iraklis: sin bajas  
+• Favorito de las casas: OFI Crete @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 3.7: total +9.5 42% · OFI Crete +4.5 57% · Iraklis +4.5 32%  
+Tarjetas 2.3 - 3.0: total +5.5 44% · OFI Crete +2.5 40% · Iraklis +2.5 59%  
+Faltas 13.9 - 17.8: total +30.5 56% · OFI Crete +15.5 33% · Iraklis +15.5 68%  
+Tiros a puerta 4.6 - 3.3: total +7.5 53% · OFI Crete +4.5 47% · Iraklis +3.5 43%  
+🧩 Crear apuesta: Más de 15.5 faltas de Iraklis + Menos de 4.5 córners de Iraklis + Menos de 2.5 tarjetas de OFI Crete → prob. 27%, cuota justa 3.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 15.5 faltas de Iraklis + Menos de 4.5 córners de Iraklis + Menos de 2.5 tarjetas de OFI Crete + Menos de 3.5 tiros a puerta de Iraklis → prob. 18%, cuota justa 5.70  
+
+## OFI Crete vs Iraklis — 06/12 · 17:00
+
+👀 candidata · 🇬🇷 Super League · **Más de 4.5 córners de OFI Crete** @ **1.98** (Unibet) · prob 51% vs casas 45% · ventaja +1%
+
+- ❌ Valor: ventaja +1% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.74 - 1.09)  
+1 50% · X 27% · 2 23%  
+1X 77% · X2 50% · 12 73%  
++1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 55%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: OFI Crete ✅✅➖❌✅ | Iraklis ❌➖❌❌✅  
+• H2H: sin precedentes  
+• Bajas: OFI Crete: sin bajas; Iraklis: sin bajas  
+• Favorito de las casas: OFI Crete @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 3.7: total +9.5 42% · OFI Crete +4.5 57% · Iraklis +4.5 32%  
+Tarjetas 2.3 - 3.0: total +5.5 44% · OFI Crete +2.5 40% · Iraklis +2.5 59%  
+Faltas 13.9 - 17.8: total +30.5 56% · OFI Crete +15.5 33% · Iraklis +15.5 68%  
+Tiros a puerta 4.6 - 3.3: total +7.5 53% · OFI Crete +4.5 47% · Iraklis +3.5 43%  
+🧩 Crear apuesta: Más de 15.5 faltas de Iraklis + Menos de 4.5 córners de Iraklis + Menos de 2.5 tarjetas de OFI Crete → prob. 27%, cuota justa 3.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 15.5 faltas de Iraklis + Menos de 4.5 córners de Iraklis + Menos de 2.5 tarjetas de OFI Crete + Menos de 3.5 tiros a puerta de Iraklis → prob. 18%, cuota justa 5.70  
+
+## OFI Crete vs Iraklis — 06/12 · 17:00
+
+👀 candidata · 🇬🇷 Super League · **Menos de 4.5 córners de OFI Crete** @ **1.63** (Unibet) · prob 49% vs casas 55% · ventaja -20%
+
+- ❌ Valor: ventaja -20% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.74 - 1.09)  
+1 50% · X 27% · 2 23%  
+1X 77% · X2 50% · 12 73%  
++1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 55%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: OFI Crete ✅✅➖❌✅ | Iraklis ❌➖❌❌✅  
+• H2H: sin precedentes  
+• Bajas: OFI Crete: sin bajas; Iraklis: sin bajas  
+• Favorito de las casas: OFI Crete @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 3.7: total +9.5 42% · OFI Crete +4.5 57% · Iraklis +4.5 32%  
+Tarjetas 2.3 - 3.0: total +5.5 44% · OFI Crete +2.5 40% · Iraklis +2.5 59%  
+Faltas 13.9 - 17.8: total +30.5 56% · OFI Crete +15.5 33% · Iraklis +15.5 68%  
+Tiros a puerta 4.6 - 3.3: total +7.5 53% · OFI Crete +4.5 47% · Iraklis +3.5 43%  
+🧩 Crear apuesta: Más de 15.5 faltas de Iraklis + Menos de 4.5 córners de Iraklis + Menos de 2.5 tarjetas de OFI Crete → prob. 27%, cuota justa 3.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 15.5 faltas de Iraklis + Menos de 4.5 córners de Iraklis + Menos de 2.5 tarjetas de OFI Crete + Menos de 3.5 tiros a puerta de Iraklis → prob. 18%, cuota justa 5.70  
+
+## Trabzonspor vs Corum — 06/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 7.5 córners** @ **1.32** (Unibet) · prob 73% vs casas 70% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.60 - 1.46)  
+1 71% · X 18% · 2 11%  
+1X 89% · X2 29% · 12 82%  
++1.5 92% · +2.5 77% · +3.5 58% · Ambos marcan 71%  
+Marcadores: 2-1 9% · 3-1 7% · 1-1 7% · 2-2 6%  
+🔎 **Claves**  
+• Forma: Trabzonspor ✅✅✅✅✅ | Corum ❌✅❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Trabzonspor: 2 fuera, 2 duda (Muhammed Cham, Batista Mendy); Corum: 1 fuera, 3 duda (Berat Ozdemir)  
+• Favorito de las casas: Trabzonspor @ 1.39  
+📐 **Estadísticas esperadas**  
+Córners 6.6 - 3.4: total +9.5 53% · Trabzonspor +5.5 59% · Corum +4.5 27%  
+Tarjetas 1.6 - 2.5: total +4.5 40% · Trabzonspor +2.5 22% · Corum +2.5 46%  
+Faltas 10.9 - 11.9: total +26.5 23% · Trabzonspor +13.5 22% · Corum +13.5 31%  
+Tiros a puerta 7.2 - 3.6: total +9.5 63% · Trabzonspor +5.5 69% · Corum +4.5 30%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Más de 2.5 goles → prob. 49%, cuota justa 2.06 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Más de 2.5 goles + Menos de 4.5 córners de Corum + Menos de 4.5 tiros a puerta de Corum → prob. 24%, cuota justa 4.08  
+🎯 Simulada (con cuota: Más de 2.5 goles + Menos de 4.5 córners de Corum): cuota Unibet aprox. 1.86 (producto de piernas) · prob. 57% · ventaja +6% → 1 u en la banca de simulación  
+
+## Trabzonspor vs Corum — 06/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 11.5 córners** @ **1.30** (Unibet) · prob 70% vs casas 70% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.60 - 1.46)  
+1 71% · X 18% · 2 11%  
+1X 89% · X2 29% · 12 82%  
++1.5 92% · +2.5 77% · +3.5 58% · Ambos marcan 71%  
+Marcadores: 2-1 9% · 3-1 7% · 1-1 7% · 2-2 6%  
+🔎 **Claves**  
+• Forma: Trabzonspor ✅✅✅✅✅ | Corum ❌✅❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Trabzonspor: 2 fuera, 2 duda (Muhammed Cham, Batista Mendy); Corum: 1 fuera, 3 duda (Berat Ozdemir)  
+• Favorito de las casas: Trabzonspor @ 1.39  
+📐 **Estadísticas esperadas**  
+Córners 6.6 - 3.4: total +9.5 53% · Trabzonspor +5.5 59% · Corum +4.5 27%  
+Tarjetas 1.6 - 2.5: total +4.5 40% · Trabzonspor +2.5 22% · Corum +2.5 46%  
+Faltas 10.9 - 11.9: total +26.5 23% · Trabzonspor +13.5 22% · Corum +13.5 31%  
+Tiros a puerta 7.2 - 3.6: total +9.5 63% · Trabzonspor +5.5 69% · Corum +4.5 30%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Más de 2.5 goles → prob. 49%, cuota justa 2.06 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Más de 2.5 goles + Menos de 4.5 córners de Corum + Menos de 4.5 tiros a puerta de Corum → prob. 24%, cuota justa 4.08  
+🎯 Simulada (con cuota: Más de 2.5 goles + Menos de 4.5 córners de Corum): cuota Unibet aprox. 1.86 (producto de piernas) · prob. 57% · ventaja +6% → 1 u en la banca de simulación  
+
+## Trabzonspor vs Corum — 06/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 5.5 córners de Trabzonspor** @ **1.70** (Unibet) · prob 56% vs casas 54% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.60 - 1.46)  
+1 71% · X 18% · 2 11%  
+1X 89% · X2 29% · 12 82%  
++1.5 92% · +2.5 77% · +3.5 58% · Ambos marcan 71%  
+Marcadores: 2-1 9% · 3-1 7% · 1-1 7% · 2-2 6%  
+🔎 **Claves**  
+• Forma: Trabzonspor ✅✅✅✅✅ | Corum ❌✅❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Trabzonspor: 2 fuera, 2 duda (Muhammed Cham, Batista Mendy); Corum: 1 fuera, 3 duda (Berat Ozdemir)  
+• Favorito de las casas: Trabzonspor @ 1.39  
+📐 **Estadísticas esperadas**  
+Córners 6.6 - 3.4: total +9.5 53% · Trabzonspor +5.5 59% · Corum +4.5 27%  
+Tarjetas 1.6 - 2.5: total +4.5 40% · Trabzonspor +2.5 22% · Corum +2.5 46%  
+Faltas 10.9 - 11.9: total +26.5 23% · Trabzonspor +13.5 22% · Corum +13.5 31%  
+Tiros a puerta 7.2 - 3.6: total +9.5 63% · Trabzonspor +5.5 69% · Corum +4.5 30%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Más de 2.5 goles → prob. 49%, cuota justa 2.06 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Más de 2.5 goles + Menos de 4.5 córners de Corum + Menos de 4.5 tiros a puerta de Corum → prob. 24%, cuota justa 4.08  
+🎯 Simulada (con cuota: Más de 2.5 goles + Menos de 4.5 córners de Corum): cuota Unibet aprox. 1.86 (producto de piernas) · prob. 57% · ventaja +6% → 1 u en la banca de simulación  
+
+## Trabzonspor vs Corum — 06/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 6.5 córners de Trabzonspor** @ **1.58** (Unibet) · prob 56% vs casas 58% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.60 - 1.46)  
+1 71% · X 18% · 2 11%  
+1X 89% · X2 29% · 12 82%  
++1.5 92% · +2.5 77% · +3.5 58% · Ambos marcan 71%  
+Marcadores: 2-1 9% · 3-1 7% · 1-1 7% · 2-2 6%  
+🔎 **Claves**  
+• Forma: Trabzonspor ✅✅✅✅✅ | Corum ❌✅❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Trabzonspor: 2 fuera, 2 duda (Muhammed Cham, Batista Mendy); Corum: 1 fuera, 3 duda (Berat Ozdemir)  
+• Favorito de las casas: Trabzonspor @ 1.39  
+📐 **Estadísticas esperadas**  
+Córners 6.6 - 3.4: total +9.5 53% · Trabzonspor +5.5 59% · Corum +4.5 27%  
+Tarjetas 1.6 - 2.5: total +4.5 40% · Trabzonspor +2.5 22% · Corum +2.5 46%  
+Faltas 10.9 - 11.9: total +26.5 23% · Trabzonspor +13.5 22% · Corum +13.5 31%  
+Tiros a puerta 7.2 - 3.6: total +9.5 63% · Trabzonspor +5.5 69% · Corum +4.5 30%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Más de 2.5 goles → prob. 49%, cuota justa 2.06 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Más de 2.5 goles + Menos de 4.5 córners de Corum + Menos de 4.5 tiros a puerta de Corum → prob. 24%, cuota justa 4.08  
+🎯 Simulada (con cuota: Más de 2.5 goles + Menos de 4.5 córners de Corum): cuota Unibet aprox. 1.86 (producto de piernas) · prob. 57% · ventaja +6% → 1 u en la banca de simulación  
+
+## Trabzonspor vs Corum — 06/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 2.5 córners de Corum** @ **1.48** (Unibet) · prob 62% vs casas 62% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.60 - 1.46)  
+1 71% · X 18% · 2 11%  
+1X 89% · X2 29% · 12 82%  
++1.5 92% · +2.5 77% · +3.5 58% · Ambos marcan 71%  
+Marcadores: 2-1 9% · 3-1 7% · 1-1 7% · 2-2 6%  
+🔎 **Claves**  
+• Forma: Trabzonspor ✅✅✅✅✅ | Corum ❌✅❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Trabzonspor: 2 fuera, 2 duda (Muhammed Cham, Batista Mendy); Corum: 1 fuera, 3 duda (Berat Ozdemir)  
+• Favorito de las casas: Trabzonspor @ 1.39  
+📐 **Estadísticas esperadas**  
+Córners 6.6 - 3.4: total +9.5 53% · Trabzonspor +5.5 59% · Corum +4.5 27%  
+Tarjetas 1.6 - 2.5: total +4.5 40% · Trabzonspor +2.5 22% · Corum +2.5 46%  
+Faltas 10.9 - 11.9: total +26.5 23% · Trabzonspor +13.5 22% · Corum +13.5 31%  
+Tiros a puerta 7.2 - 3.6: total +9.5 63% · Trabzonspor +5.5 69% · Corum +4.5 30%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Más de 2.5 goles → prob. 49%, cuota justa 2.06 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Más de 2.5 goles + Menos de 4.5 córners de Corum + Menos de 4.5 tiros a puerta de Corum → prob. 24%, cuota justa 4.08  
+🎯 Simulada (con cuota: Más de 2.5 goles + Menos de 4.5 córners de Corum): cuota Unibet aprox. 1.86 (producto de piernas) · prob. 57% · ventaja +6% → 1 u en la banca de simulación  
+
+## Trabzonspor vs Corum — 06/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 4.5 córners de Corum** @ **1.32** (Unibet) · prob 71% vs casas 69% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.60 - 1.46)  
+1 71% · X 18% · 2 11%  
+1X 89% · X2 29% · 12 82%  
++1.5 92% · +2.5 77% · +3.5 58% · Ambos marcan 71%  
+Marcadores: 2-1 9% · 3-1 7% · 1-1 7% · 2-2 6%  
+🔎 **Claves**  
+• Forma: Trabzonspor ✅✅✅✅✅ | Corum ❌✅❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Trabzonspor: 2 fuera, 2 duda (Muhammed Cham, Batista Mendy); Corum: 1 fuera, 3 duda (Berat Ozdemir)  
+• Favorito de las casas: Trabzonspor @ 1.39  
+📐 **Estadísticas esperadas**  
+Córners 6.6 - 3.4: total +9.5 53% · Trabzonspor +5.5 59% · Corum +4.5 27%  
+Tarjetas 1.6 - 2.5: total +4.5 40% · Trabzonspor +2.5 22% · Corum +2.5 46%  
+Faltas 10.9 - 11.9: total +26.5 23% · Trabzonspor +13.5 22% · Corum +13.5 31%  
+Tiros a puerta 7.2 - 3.6: total +9.5 63% · Trabzonspor +5.5 69% · Corum +4.5 30%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Más de 2.5 goles → prob. 49%, cuota justa 2.06 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 tarjetas de Trabzonspor + Más de 2.5 goles + Menos de 4.5 córners de Corum + Menos de 4.5 tiros a puerta de Corum → prob. 24%, cuota justa 4.08  
+🎯 Simulada (con cuota: Más de 2.5 goles + Menos de 4.5 córners de Corum): cuota Unibet aprox. 1.86 (producto de piernas) · prob. 57% · ventaja +6% → 1 u en la banca de simulación  
 
 ## Rennes vs Brest — 06/12 · 17:15
 
