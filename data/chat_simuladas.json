@@ -5156,15 +5156,17 @@
     "away": "Doncaster Rovers",
     "txt": "Gana Reading",
     "odds": 1.56,
-    "p": 0.6545
+    "p": 0.6545,
+    "ok": "nula",
+    "por": "sin datos del partido"
    }
   ],
   "odds": 7.27,
   "p": 0.150861143895,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "nula",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261202075923873543",
@@ -5451,15 +5453,17 @@
     "away": "PSV Eindhoven",
     "txt": "Menos de 3.5 tarjetas",
     "odds": 2.6,
-    "p": 0.40421980316076567
+    "p": 0.40421980316076567,
+    "ok": false,
+    "por": "hubo 8 tarjetas"
    }
   ],
   "odds": 19.76,
   "p": 0.08007617501976509,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261205023518425332",
