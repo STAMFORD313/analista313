@@ -1405,3 +1405,4 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-04,Alaves vs Espanol,larga,5,0.1778,0,2,0.6807,,,0,,Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Menos de 4.5 córners de Espanol + Más de 4.5 tarjetas + Menos de 2.5 goles,10010
 2026-12-04,Alaves vs Espanol,valor,2,0.5204,0,1,0.7009,2.08,0.084,1,-1.0,Menos de 4.5 tiros a puerta de Espanol + Menos de 2.5 goles,10
 2026-12-05,Atlanta Hawks vs Philadelphia 76ers,nba,2,0.2347,0,1,0.482,3.95,-0.073,0,,Gana Atlanta Hawks + Más de 229.5 puntos,10
+2026-12-05,Dallas Mavericks vs San Antonio Spurs,nba,2,0.138,0,1,0.385,6.76,-0.067,0,,Gana Dallas Mavericks + Más de 222.5 puntos,01
