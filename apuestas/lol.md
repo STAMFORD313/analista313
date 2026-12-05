@@ -1,5 +1,5 @@
 # 🧙 LoL · apuestas de valor
 
-Actualizado 05/12/2026 23:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 06/12/2026 00:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 _No hay apuestas de valor próximas en este deporte ahora mismo._
