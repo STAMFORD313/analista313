@@ -1,130 +1,66 @@
 {
- "fecha": "2026-12-04 23:26",
+ "fecha": "2026-12-05 11:41",
  "bo3": {
   "1": {
-   "próximos": 20,
-   "ejemplo": [
-    [
-     "big-academy-vs-bluejays-de-11-12-2026",
-     "DACH CS Masters Season 6"
-    ],
-    [
-     "entropy-gaming-vs-playing-ducks-11-12-2026",
-     "DACH CS Masters Season 6"
-    ],
-    [
-     "a38e638354-vs-7bc343c46a-11-12-2026",
-     "DACH CS Masters Season 6"
-    ]
-   ]
+   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
   },
   "2": {
-   "próximos": 20,
-   "ejemplo": [
-    [
-     "mix-my-miks-vs-no-org-no-problem-06-12-2026",
-     "VCT EMEA Kickoff MENA Qualifier Playoffs"
-    ],
-    [
-     "shopify-rebellion-vs-oafs-05-12-2026",
-     "VCT 2027: Americas Kickoff: North America - Qualifier Playoffs"
-    ],
-    [
-     "65d6d181ba-vs-7936090659-05-12-2026",
-     "VCT 2027: Americas Kickoff: North America - Qualifier Playoffs"
-    ]
-   ]
+   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
   },
   "3": {
-   "próximos": 20,
-   "ejemplo": [
-    [
-     "koi-lol-vs-karmine-corp-lol-05-12-2026",
-     "Red Bull League of Its Own 2026"
-    ],
-    [
-     "g2-esports-lol-vs-koi-lol-05-12-2026",
-     "Red Bull League of Its Own 2026"
-    ],
-    [
-     "france-lol-vs-spain-lol-05-12-2026",
-     "Red Bull League of Its Own 2026"
-    ]
-   ]
+   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
   },
   "4": {
-   "próximos": 20,
-   "ejemplo": [
-    [
-     "e8da6fa2a3-vs-890b3d32ff-07-12-2026",
-     "Esports Pro Circuit Season 4"
-    ],
-    [
-     "team-synapse-vs-hokori-07-12-2026",
-     "Esports Pro Circuit Season 4"
-    ],
-    [
-     "4ikibamboni-vs-old-blood-07-12-2026",
-     "Esports Pro Circuit Season 4"
-    ]
-   ]
+   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
   },
   "5": {
-   "próximos": 0,
-   "ejemplo": []
+   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
   },
   "6": {
-   "próximos": 0,
-   "ejemplo": []
+   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
   },
   "7": {
-   "próximos": 0,
-   "ejemplo": []
+   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
   },
   "8": {
-   "próximos": 0,
-   "ejemplo": []
+   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
   },
   "9": {
-   "próximos": 0,
-   "ejemplo": []
+   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
   },
   "10": {
-   "próximos": 0,
-   "ejemplo": []
+   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
   },
   "11": {
-   "próximos": 0,
-   "ejemplo": []
+   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
   },
   "12": {
-   "próximos": 0,
-   "ejemplo": []
+   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
   },
   "13": {
-   "próximos": 0,
-   "ejemplo": []
+   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
   },
   "14": {
-   "próximos": 0,
-   "ejemplo": []
+   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
   },
   "15": {
-   "próximos": 0,
-   "ejemplo": []
+   "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
   }
  },
  "kambi_esports": {
-  "Esports / CS2 / PGL Major": 6,
-  "Esports / Call of Duty / CDL Stage 1": 5,
+  "Esports / Dota 2 / DreamLeague": 12,
+  "Esports / Call of Duty / CDL Stage 1": 6,
   "Esports / League of Legends / Red Bull League of Its Own": 5,
-  "Esports / CS2 / ESL Challenger League NA Cup": 3,
-  "Esports / Overwatch 2 / OWCS Finals": 2,
-  "Esports / Valorant / Shanghai Esports Masters": 2,
+  "Esports / CS2 / CCT European Series 15": 3,
+  "Esports / CS2 / Svenska Elitserien": 2,
+  "Esports / CS2 / PGL Major": 2,
   "Esports / CS2 / ROG Journey": 2,
-  "Esports / Valorant / VCT: Americas Kick-Off NA Qual.": 1,
-  "Esports / Valorant / VCT: Americas Kick-Off LAN Qual.": 1,
+  "Esports / CS2 / CCT European Series 16": 2,
+  "Esports / Valorant / Shanghai Esports Masters": 1,
+  "Esports / CS2 / ESL Challenger League EU Cup": 1,
   "Esports / Valorant / VCT: EMEA Kick-Off EU Qual.": 1,
+  "Esports / Valorant / VCT: Americas Kick-Off LAS Qual.": 1,
+  "Esports / CS2 / ESL Challenger League SA Cup": 1,
   "Esports / Valorant / VCT: EMEA Kick-Off Turkey Qual.": 1,
   "Esports / CS2 / DACH CS Masters": 1
  }
