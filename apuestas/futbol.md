@@ -1,199 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 05/12/2026 19:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## SK Rapid vs LASK — 05/12 · 19:30
-
-👀 candidata · 🇦🇹 Bundesliga · **Gana LASK** @ **2.87** (Bet365) · prob 32% vs casas 32% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 1.38)  
-1 41% · X 27% · 2 32%  
-1X 68% · X2 59% · 12 73%  
-+1.5 81% · +2.5 58% · +3.5 36% · Ambos marcan 61%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: SK Rapid ✅✅✅✅✅ | LASK ❌✅✅✅➖  
-• H2H: 31 desde 2017: 14V-7E-10D · 2.8 goles/partido · +2.5 en 55%  
-• Bajas: SK Rapid: sin bajas; LASK: sin bajas  
-• Favorito de las casas: SK Rapid @ 2.15  
-
-## Juve Stabia vs Benevento — 05/12 · 19:30
-
-👀 candidata · 🇮🇹 Serie B · **Juve Stabia +0.25 (hándicap asiático)** @ **1.90** (mejor del mercado) · prob 51% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.24 - 0.92)  
-1 39% · X 31% · 2 30%  
-1X 70% · X2 61% · 12 69%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 43%  
-Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Juve Stabia ➖✅❌❌❌ | Benevento ❌➖❌✅❌  
-• H2H: 2 desde 2019: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
-• Bajas: Juve Stabia: 0 fuera, 2 duda; Benevento: sin bajas  
-• Favorito de las casas: Benevento @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.7: total +9.5 48% · Juve Stabia +5.5 36% · Benevento +4.5 49%  
-Tarjetas 1.7 - 2.5: total +4.5 41% · Juve Stabia +2.5 25% · Benevento +2.5 46%  
-Faltas 11.7 - 15.1: total +27.5 44% · Juve Stabia +13.5 29% · Benevento +13.5 64%  
-Tiros a puerta 4.2 - 3.9: total +8.5 41% · Juve Stabia +5.5 25% · Benevento +4.5 35%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia + Menos de 5.5 córners de Juve Stabia + Menos de 2.5 goles → prob. 19%, cuota justa 5.36  
-
-## Juve Stabia vs Benevento — 05/12 · 19:30
-
-👀 candidata · 🇮🇹 Serie B · **Más de 8.5 córners** @ **1.58** (Unibet) · prob 59% vs casas 57% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.24 - 0.92)  
-1 39% · X 31% · 2 30%  
-1X 70% · X2 61% · 12 69%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 43%  
-Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Juve Stabia ➖✅❌❌❌ | Benevento ❌➖❌✅❌  
-• H2H: 2 desde 2019: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
-• Bajas: Juve Stabia: 0 fuera, 2 duda; Benevento: sin bajas  
-• Favorito de las casas: Benevento @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.7: total +9.5 48% · Juve Stabia +5.5 36% · Benevento +4.5 49%  
-Tarjetas 1.7 - 2.5: total +4.5 41% · Juve Stabia +2.5 25% · Benevento +2.5 46%  
-Faltas 11.7 - 15.1: total +27.5 44% · Juve Stabia +13.5 29% · Benevento +13.5 64%  
-Tiros a puerta 4.2 - 3.9: total +8.5 41% · Juve Stabia +5.5 25% · Benevento +4.5 35%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia + Menos de 5.5 córners de Juve Stabia + Menos de 2.5 goles → prob. 19%, cuota justa 5.36  
-
-## Juve Stabia vs Benevento — 05/12 · 19:30
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 10.5 córners** @ **1.41** (Unibet) · prob 63% vs casas 64% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.24 - 0.92)  
-1 39% · X 31% · 2 30%  
-1X 70% · X2 61% · 12 69%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 43%  
-Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Juve Stabia ➖✅❌❌❌ | Benevento ❌➖❌✅❌  
-• H2H: 2 desde 2019: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
-• Bajas: Juve Stabia: 0 fuera, 2 duda; Benevento: sin bajas  
-• Favorito de las casas: Benevento @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.7: total +9.5 48% · Juve Stabia +5.5 36% · Benevento +4.5 49%  
-Tarjetas 1.7 - 2.5: total +4.5 41% · Juve Stabia +2.5 25% · Benevento +2.5 46%  
-Faltas 11.7 - 15.1: total +27.5 44% · Juve Stabia +13.5 29% · Benevento +13.5 64%  
-Tiros a puerta 4.2 - 3.9: total +8.5 41% · Juve Stabia +5.5 25% · Benevento +4.5 35%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia + Menos de 5.5 córners de Juve Stabia + Menos de 2.5 goles → prob. 19%, cuota justa 5.36  
-
-## Juve Stabia vs Benevento — 05/12 · 19:30
-
-👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Benevento** @ **1.72** (Unibet) · prob 50% vs casas 52% · ventaja -13%
-
-- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.24 - 0.92)  
-1 39% · X 31% · 2 30%  
-1X 70% · X2 61% · 12 69%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 43%  
-Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Juve Stabia ➖✅❌❌❌ | Benevento ❌➖❌✅❌  
-• H2H: 2 desde 2019: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
-• Bajas: Juve Stabia: 0 fuera, 2 duda; Benevento: sin bajas  
-• Favorito de las casas: Benevento @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.7: total +9.5 48% · Juve Stabia +5.5 36% · Benevento +4.5 49%  
-Tarjetas 1.7 - 2.5: total +4.5 41% · Juve Stabia +2.5 25% · Benevento +2.5 46%  
-Faltas 11.7 - 15.1: total +27.5 44% · Juve Stabia +13.5 29% · Benevento +13.5 64%  
-Tiros a puerta 4.2 - 3.9: total +8.5 41% · Juve Stabia +5.5 25% · Benevento +4.5 35%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia + Menos de 5.5 córners de Juve Stabia + Menos de 2.5 goles → prob. 19%, cuota justa 5.36  
-
-## Juve Stabia vs Benevento — 05/12 · 19:30
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 5.5 córners de Benevento** @ **1.49** (Unibet) · prob 63% vs casas 60% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.24 - 0.92)  
-1 39% · X 31% · 2 30%  
-1X 70% · X2 61% · 12 69%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 43%  
-Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Juve Stabia ➖✅❌❌❌ | Benevento ❌➖❌✅❌  
-• H2H: 2 desde 2019: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
-• Bajas: Juve Stabia: 0 fuera, 2 duda; Benevento: sin bajas  
-• Favorito de las casas: Benevento @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.7: total +9.5 48% · Juve Stabia +5.5 36% · Benevento +4.5 49%  
-Tarjetas 1.7 - 2.5: total +4.5 41% · Juve Stabia +2.5 25% · Benevento +2.5 46%  
-Faltas 11.7 - 15.1: total +27.5 44% · Juve Stabia +13.5 29% · Benevento +13.5 64%  
-Tiros a puerta 4.2 - 3.9: total +8.5 41% · Juve Stabia +5.5 25% · Benevento +4.5 35%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia + Menos de 5.5 córners de Juve Stabia + Menos de 2.5 goles → prob. 19%, cuota justa 5.36  
-
-## Juve Stabia vs Benevento — 05/12 · 19:30
-
-👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Juve Stabia** @ **2.06** (Unibet) · prob 47% vs casas 43% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.24 - 0.92)  
-1 39% · X 31% · 2 30%  
-1X 70% · X2 61% · 12 69%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 43%  
-Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Juve Stabia ➖✅❌❌❌ | Benevento ❌➖❌✅❌  
-• H2H: 2 desde 2019: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
-• Bajas: Juve Stabia: 0 fuera, 2 duda; Benevento: sin bajas  
-• Favorito de las casas: Benevento @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.7: total +9.5 48% · Juve Stabia +5.5 36% · Benevento +4.5 49%  
-Tarjetas 1.7 - 2.5: total +4.5 41% · Juve Stabia +2.5 25% · Benevento +2.5 46%  
-Faltas 11.7 - 15.1: total +27.5 44% · Juve Stabia +13.5 29% · Benevento +13.5 64%  
-Tiros a puerta 4.2 - 3.9: total +8.5 41% · Juve Stabia +5.5 25% · Benevento +4.5 35%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia + Menos de 5.5 córners de Juve Stabia + Menos de 2.5 goles → prob. 19%, cuota justa 5.36  
-
-## Juve Stabia vs Benevento — 05/12 · 19:30
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Juve Stabia** @ **1.58** (Unibet) · prob 53% vs casas 57% · ventaja -16%
-
-- ❌ Valor: ventaja -16% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.24 - 0.92)  
-1 39% · X 31% · 2 30%  
-1X 70% · X2 61% · 12 69%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 43%  
-Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Juve Stabia ➖✅❌❌❌ | Benevento ❌➖❌✅❌  
-• H2H: 2 desde 2019: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
-• Bajas: Juve Stabia: 0 fuera, 2 duda; Benevento: sin bajas  
-• Favorito de las casas: Benevento @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.7: total +9.5 48% · Juve Stabia +5.5 36% · Benevento +4.5 49%  
-Tarjetas 1.7 - 2.5: total +4.5 41% · Juve Stabia +2.5 25% · Benevento +2.5 46%  
-Faltas 11.7 - 15.1: total +27.5 44% · Juve Stabia +13.5 29% · Benevento +13.5 64%  
-Tiros a puerta 4.2 - 3.9: total +8.5 41% · Juve Stabia +5.5 25% · Benevento +4.5 35%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Juve Stabia + Menos de 13.5 faltas de Juve Stabia + Menos de 5.5 córners de Juve Stabia + Menos de 2.5 goles → prob. 19%, cuota justa 5.36  
+Actualizado 05/12/2026 19:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## AZ Alkmaar vs PSV Eindhoven — 05/12 · 20:00
 
@@ -9335,6 +9142,156 @@ Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%
 
 - ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.54 - 1.09)  
+1 46% · X 29% · 2 25%  
+1X 75% · X2 54% · 12 71%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Virtus Entella ❌❌❌✅❌ | Empoli ➖➖❌❌➖  
+• H2H: 8 desde 2017: 3V-1E-4D · 3.4 goles/partido · +2.5 en 50%  
+• Bajas: Virtus Entella: 1 fuera, 0 duda (Leonardo Benedetti); Empoli: sin bajas  
+• Favorito de las casas: Virtus Entella @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.1: total +9.5 48% · Virtus Entella +5.5 45% · Empoli +4.5 39%  
+Tarjetas 2.2 - 2.6: total +4.5 51% · Virtus Entella +2.5 37% · Empoli +2.5 48%  
+Faltas 13.1 - 15.5: total +27.5 56% · Virtus Entella +13.5 44% · Empoli +13.5 67%  
+Tiros a puerta 5.2 - 3.3: total +8.5 47% · Virtus Entella +5.5 42% · Empoli +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Empoli + Más de 13.5 faltas de Empoli + Menos de 2.5 tarjetas de Virtus Entella → prob. 31%, cuota justa 3.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Empoli + Más de 13.5 faltas de Empoli + Menos de 2.5 tarjetas de Virtus Entella + Menos de 4.5 córners de Empoli → prob. 21%, cuota justa 4.82  
+
+## Virtus Entella vs Empoli — 06/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Virtus Entella** @ **1.56** (Unibet) · prob 58% vs casas 58% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.54 - 1.09)  
+1 46% · X 29% · 2 25%  
+1X 75% · X2 54% · 12 71%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Virtus Entella ❌❌❌✅❌ | Empoli ➖➖❌❌➖  
+• H2H: 8 desde 2017: 3V-1E-4D · 3.4 goles/partido · +2.5 en 50%  
+• Bajas: Virtus Entella: 1 fuera, 0 duda (Leonardo Benedetti); Empoli: sin bajas  
+• Favorito de las casas: Virtus Entella @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.1: total +9.5 48% · Virtus Entella +5.5 45% · Empoli +4.5 39%  
+Tarjetas 2.2 - 2.6: total +4.5 51% · Virtus Entella +2.5 37% · Empoli +2.5 48%  
+Faltas 13.1 - 15.5: total +27.5 56% · Virtus Entella +13.5 44% · Empoli +13.5 67%  
+Tiros a puerta 5.2 - 3.3: total +8.5 47% · Virtus Entella +5.5 42% · Empoli +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Empoli + Más de 13.5 faltas de Empoli + Menos de 2.5 tarjetas de Virtus Entella → prob. 31%, cuota justa 3.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Empoli + Más de 13.5 faltas de Empoli + Menos de 2.5 tarjetas de Virtus Entella + Menos de 4.5 córners de Empoli → prob. 21%, cuota justa 4.82  
+
+## Virtus Entella vs Empoli — 06/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 5.5 córners de Virtus Entella** @ **1.64** (Unibet) · prob 55% vs casas 55% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.54 - 1.09)  
+1 46% · X 29% · 2 25%  
+1X 75% · X2 54% · 12 71%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Virtus Entella ❌❌❌✅❌ | Empoli ➖➖❌❌➖  
+• H2H: 8 desde 2017: 3V-1E-4D · 3.4 goles/partido · +2.5 en 50%  
+• Bajas: Virtus Entella: 1 fuera, 0 duda (Leonardo Benedetti); Empoli: sin bajas  
+• Favorito de las casas: Virtus Entella @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.1: total +9.5 48% · Virtus Entella +5.5 45% · Empoli +4.5 39%  
+Tarjetas 2.2 - 2.6: total +4.5 51% · Virtus Entella +2.5 37% · Empoli +2.5 48%  
+Faltas 13.1 - 15.5: total +27.5 56% · Virtus Entella +13.5 44% · Empoli +13.5 67%  
+Tiros a puerta 5.2 - 3.3: total +8.5 47% · Virtus Entella +5.5 42% · Empoli +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Empoli + Más de 13.5 faltas de Empoli + Menos de 2.5 tarjetas de Virtus Entella → prob. 31%, cuota justa 3.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Empoli + Más de 13.5 faltas de Empoli + Menos de 2.5 tarjetas de Virtus Entella + Menos de 4.5 córners de Empoli → prob. 21%, cuota justa 4.82  
+
+## Virtus Entella vs Empoli — 06/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Más de 8.5 córners** @ **1.56** (Unibet) · prob 59% vs casas 57% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.54 - 1.09)  
+1 46% · X 29% · 2 25%  
+1X 75% · X2 54% · 12 71%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Virtus Entella ❌❌❌✅❌ | Empoli ➖➖❌❌➖  
+• H2H: 8 desde 2017: 3V-1E-4D · 3.4 goles/partido · +2.5 en 50%  
+• Bajas: Virtus Entella: 1 fuera, 0 duda (Leonardo Benedetti); Empoli: sin bajas  
+• Favorito de las casas: Virtus Entella @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.1: total +9.5 48% · Virtus Entella +5.5 45% · Empoli +4.5 39%  
+Tarjetas 2.2 - 2.6: total +4.5 51% · Virtus Entella +2.5 37% · Empoli +2.5 48%  
+Faltas 13.1 - 15.5: total +27.5 56% · Virtus Entella +13.5 44% · Empoli +13.5 67%  
+Tiros a puerta 5.2 - 3.3: total +8.5 47% · Virtus Entella +5.5 42% · Empoli +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Empoli + Más de 13.5 faltas de Empoli + Menos de 2.5 tarjetas de Virtus Entella → prob. 31%, cuota justa 3.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Empoli + Más de 13.5 faltas de Empoli + Menos de 2.5 tarjetas de Virtus Entella + Menos de 4.5 córners de Empoli → prob. 21%, cuota justa 4.82  
+
+## Virtus Entella vs Empoli — 06/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 10.5 córners** @ **1.43** (Unibet) · prob 63% vs casas 63% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.54 - 1.09)  
+1 46% · X 29% · 2 25%  
+1X 75% · X2 54% · 12 71%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Virtus Entella ❌❌❌✅❌ | Empoli ➖➖❌❌➖  
+• H2H: 8 desde 2017: 3V-1E-4D · 3.4 goles/partido · +2.5 en 50%  
+• Bajas: Virtus Entella: 1 fuera, 0 duda (Leonardo Benedetti); Empoli: sin bajas  
+• Favorito de las casas: Virtus Entella @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.1: total +9.5 48% · Virtus Entella +5.5 45% · Empoli +4.5 39%  
+Tarjetas 2.2 - 2.6: total +4.5 51% · Virtus Entella +2.5 37% · Empoli +2.5 48%  
+Faltas 13.1 - 15.5: total +27.5 56% · Virtus Entella +13.5 44% · Empoli +13.5 67%  
+Tiros a puerta 5.2 - 3.3: total +8.5 47% · Virtus Entella +5.5 42% · Empoli +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Empoli + Más de 13.5 faltas de Empoli + Menos de 2.5 tarjetas de Virtus Entella → prob. 31%, cuota justa 3.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Empoli + Más de 13.5 faltas de Empoli + Menos de 2.5 tarjetas de Virtus Entella + Menos de 4.5 córners de Empoli → prob. 21%, cuota justa 4.82  
+
+## Virtus Entella vs Empoli — 06/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Más de 3.5 córners de Empoli** @ **1.71** (Unibet) · prob 54% vs casas 52% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.54 - 1.09)  
+1 46% · X 29% · 2 25%  
+1X 75% · X2 54% · 12 71%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Virtus Entella ❌❌❌✅❌ | Empoli ➖➖❌❌➖  
+• H2H: 8 desde 2017: 3V-1E-4D · 3.4 goles/partido · +2.5 en 50%  
+• Bajas: Virtus Entella: 1 fuera, 0 duda (Leonardo Benedetti); Empoli: sin bajas  
+• Favorito de las casas: Virtus Entella @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.1: total +9.5 48% · Virtus Entella +5.5 45% · Empoli +4.5 39%  
+Tarjetas 2.2 - 2.6: total +4.5 51% · Virtus Entella +2.5 37% · Empoli +2.5 48%  
+Faltas 13.1 - 15.5: total +27.5 56% · Virtus Entella +13.5 44% · Empoli +13.5 67%  
+Tiros a puerta 5.2 - 3.3: total +8.5 47% · Virtus Entella +5.5 42% · Empoli +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Empoli + Más de 13.5 faltas de Empoli + Menos de 2.5 tarjetas de Virtus Entella → prob. 31%, cuota justa 3.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Empoli + Más de 13.5 faltas de Empoli + Menos de 2.5 tarjetas de Virtus Entella + Menos de 4.5 córners de Empoli → prob. 21%, cuota justa 4.82  
+
+## Virtus Entella vs Empoli — 06/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Empoli** @ **1.45** (Unibet) · prob 62% vs casas 62% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.54 - 1.09)  
 1 46% · X 29% · 2 25%  

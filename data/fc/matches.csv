@@ -92988,3 +92988,29 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2415238,2026-12-05T17:55:00Z,264144,Volta International A,Bob,Yerema,5.0,1.0
 2415239,2026-12-05T18:04:00Z,264144,Volta International A,Andrew,Bob,3.0,3.0
 2415240,2026-12-05T18:04:00Z,264144,Volta International A,Koss,Mapiston,3.0,5.0
+2416043,2026-12-05T18:08:00Z,264200,World Cup B,dani,Dov1n,7.0,2.0
+2416044,2026-12-05T18:08:00Z,264200,World Cup B,riko,malverz,4.0,3.0
+2416181,2026-12-05T18:11:00Z,264159,Champions League A,pikalicaaa,Firminho,0.0,2.0
+2416182,2026-12-05T18:11:00Z,264159,Champions League A,Dicca,Lukapaja,2.0,3.0
+2416183,2026-12-05T18:23:00Z,264159,Champions League A,Firminho,Dicca,3.0,4.0
+2416184,2026-12-05T18:23:00Z,264159,Champions League A,Mani,pikalicaaa,1.0,2.0
+2416319,2026-12-05T18:14:00Z,264167,Super Lig,Animal,chevare,4.0,3.0
+2416320,2026-12-05T18:14:00Z,264167,Super Lig,Krkula,llulle,4.0,2.0
+2416321,2026-12-05T18:26:00Z,264167,Super Lig,chevare,Krkula,4.0,5.0
+2416322,2026-12-05T18:26:00Z,264167,Super Lig,Maki,Animal,5.0,5.0
+2415903,2026-12-05T18:02:00Z,264213,Champions League B 2x6,trisedmice,Bosko,8.0,6.0
+2415904,2026-12-05T18:02:00Z,264213,Champions League B 2x6,Lufy,steeffant,5.0,5.0
+2415905,2026-12-05T18:30:00Z,264213,Champions League B 2x6,trisedmice,steeffant,7.0,6.0
+2415906,2026-12-05T18:30:00Z,264213,Champions League B 2x6,aguuero,Bosko,5.0,5.0
+2415241,2026-12-05T18:13:00Z,264144,Volta International A,Bob,Koss,1.0,1.0
+2415242,2026-12-05T18:13:00Z,264144,Volta International A,Yerema,Andrew,2.0,1.0
+2415243,2026-12-05T18:22:00Z,264144,Volta International A,Koss,Yerema,3.0,3.0
+2415244,2026-12-05T18:22:00Z,264144,Volta International A,Mapiston,Bob,0.0,2.0
+2415245,2026-12-05T18:31:00Z,264144,Volta International A,Yerema,Mapiston,3.0,2.0
+2415246,2026-12-05T18:31:00Z,264144,Volta International A,Andrew,Koss,3.0,2.0
+2415545,2026-12-05T18:10:00Z,264178,Copa America,Shinobu,kanufriev,1.0,2.0
+2415546,2026-12-05T18:10:00Z,264178,Copa America,CIDCUDI,SDI,2.0,6.0
+2415547,2026-12-05T18:22:00Z,264178,Copa America,SDI,Shinobu,3.0,2.0
+2415548,2026-12-05T18:22:00Z,264178,Copa America,kanufriev,ramzes,4.0,4.0
+2415549,2026-12-05T18:34:00Z,264178,Copa America,ramzes,SDI,7.0,0.0
+2415550,2026-12-05T18:34:00Z,264178,Copa America,Shinobu,CIDCUDI,4.0,2.0
