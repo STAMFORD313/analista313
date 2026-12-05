@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 05/12/2026 05:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 05:43 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Urawa Reds vs Nagoya Grampus — 05/12 · 06:00
 

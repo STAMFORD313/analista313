@@ -1287,9 +1287,6 @@
   "cbb|2026-12-08|Ole Miss Rebels|William & Mary Tribe",
   "cbb|2026-12-08|Montana State Bobcats|West Coast Baptist Eagles",
   "cbb|2026-12-08|Oklahoma Sooners|Alabama State Hornets",
-  "fc|2406944",
-  "fc|2406942",
-  "fc|2406943",
   "fc|2407054",
   "fc|2407055",
   "fc|2406945",
@@ -2289,7 +2286,10 @@
   "fc|2414255",
   "fc|2414397",
   "fc|2413479",
-  "fc|2413890"
+  "fc|2413890",
+  "fc|2414402",
+  "fc|2414881",
+  "fc|2414403"
  ],
  "signals": [
   {
@@ -6653,7 +6653,11 @@
    "version": "79065ea",
    "bajas": "Boise State Broncos: sin bajas; San Diego State Aztecs: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "28-17",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -6674,7 +6678,11 @@
    "version": "79065ea",
    "bajas": "Boise State Broncos: sin bajas; San Diego State Aztecs: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "28-17",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -6694,7 +6702,11 @@
    "version": "79065ea",
    "bajas": "Boise State Broncos: sin bajas; San Diego State Aztecs: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "28-17",
+   "close_p": 0.8581,
+   "logged": true
   },
   {
    "market": "over",
@@ -6779,30 +6791,6 @@
    "considered": true,
    "placed": false,
    "score": "1-8",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "tizzy",
-   "odds": 1.15,
-   "book": "cuota justa (sin casa)",
-   "implied": 0.869,
-   "edge": 0.0,
-   "p": 0.869,
-   "key": "fc|2409112",
-   "match": "kkikus vs tizzy",
-   "start": "2026-12-02T04:23:00+00:00",
-   "league": "🎮⚽ FC 27 · Club World Cup",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle kkikus vs tizzy (Club World Cup): goles esperados 2.04-4.99, 1X2 5%/8%/87%. Sin cuotas de casa.",
-   "captured": "2026-12-02T04:13",
-   "version": "835ffee",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "3-4",
    "result": true,
    "close_p": null,
    "logged": true
@@ -44944,26 +44932,16 @@
    "start": "2026-12-05T04:23:00+00:00",
    "league": "🎮⚽ FC 27 · Club World Cup",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 92.280 partidos)",
-    "Goles esperados: Nightxx 2.90 · tizzy 4.50",
-    "Ganador: Nightxx 22% · empate 15% · tizzy 63%",
-    "Total: más de 7.5 goles 46% · menos 54%",
-    "Hándicap tizzy: −1.5 51% · −2.5 36%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Nightxx ❌✅➖✅❌ | tizzy ✅✅➖✅✅",
-    "• Partidos: Nightxx 1293 | tizzy 738",
-    "• Liga: Club World Cup",
-    "• Unibet: 1 2.55 · X 5.60 · 2 1.76 (sin margen 34%/16%/50%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.76 (+11%) · Paf España 1.76 (+11%)"
-   ],
    "context": "EA FC Esoccer Battle Nightxx vs tizzy (Club World Cup): goles esperados 2.90-4.50, 1X2 22%/15%/63%. Sin cuotas de casa.",
    "captured": "2026-12-05T04:14",
    "version": "1d91c3a",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "1-4",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -44983,7 +44961,111 @@
    "captured": "2026-12-05T04:14",
    "version": "1d91c3a",
    "bajas": "",
-   "considered": true
+   "considered": true,
+   "score": "3-8",
+   "result": false,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "key": "vp|2026-12-05|Stuttgart II|Sonnenhof Grossaspach",
+   "market": "H",
+   "pick": "Stuttgart II",
+   "odds": 2.37,
+   "book": "Smarkets",
+   "p": 0.4775,
+   "implied": 0.4775,
+   "edge": 0.1325,
+   "match": "Stuttgart II vs Sonnenhof Grossaspach",
+   "start": "2026-12-05T13:00:00+00:00",
+   "league": "💎 Valor vs Pinnacle · Germany - 3. Liga",
+   "sport": "⚽💎",
+   "info": [
+    "💎 <b>Valor contra Pinnacle</b>: Smarkets paga 2.37 y el precio justo de Pinnacle es 2.09 (ventaja +13.3%)",
+    "Backtest 2015-2026 (cuota ≤ 2.5, > 3 %): ROI +11 % ± 3 %, CLV +5 %."
+   ],
+   "context": "Stuttgart II vs Sonnenhof Grossaspach (Germany - 3. Liga). Estrategia de valor: Smarkets 2.37 frente a Pinnacle justo 2.09.",
+   "captured": "2026-12-05T04:43",
+   "version": "0949484",
+   "bajas": "",
+   "considered": true,
+   "ai": {
+    "apostar": true,
+    "motivo": null,
+    "confianza": null,
+    "modelo": null
+   },
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "Kavviro",
+   "odds": 1.92,
+   "book": "Unibet",
+   "implied": 0.454,
+   "edge": 0.136,
+   "sin_stake": true,
+   "p": 0.592,
+   "key": "fc|2414402",
+   "match": "Kavviro vs Nightxx",
+   "start": "2026-12-05T04:47:00+00:00",
+   "league": "🎮⚽ FC 27 · Club World Cup",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 92.302 partidos)",
+    "Goles esperados: Kavviro 3.18 · Nightxx 2.23",
+    "Ganador: Kavviro 59% · empate 18% · Nightxx 23%",
+    "Total: más de 5.5 goles 46% · menos 54%",
+    "Hándicap Kavviro: −1.5 40% · −2.5 24%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Kavviro ✅✅❌✅✅ | Nightxx ➖✅❌➖❌",
+    "• Partidos: Kavviro 1336 | Nightxx 1295",
+    "• Liga: Club World Cup",
+    "• Unibet: 1 1.92 · X 4.25 · 2 2.55 (sin margen 45%/20%/34%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 1.92 (+14%) · Paf España 1.92 (+14%)"
+   ],
+   "context": "EA FC Esoccer Battle Kavviro vs Nightxx (Club World Cup): goles esperados 3.18-2.23, 1X2 59%/18%/23%. Sin cuotas de casa.",
+   "captured": "2026-12-05T04:43",
+   "version": "0949484",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Tesla",
+   "odds": 1.95,
+   "book": "Unibet",
+   "implied": 0.446,
+   "edge": 0.053,
+   "sin_stake": true,
+   "p": 0.54,
+   "key": "fc|2414881",
+   "match": "w1nkos vs Tesla",
+   "start": "2026-12-05T04:56:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 92.302 partidos)",
+    "Goles esperados: w1nkos 3.33 · Tesla 4.11",
+    "Ganador: w1nkos 30% · empate 16% · Tesla 54%",
+    "Total: más de 7.5 goles 47% · menos 53%",
+    "Hándicap Tesla: −1.5 39% · −2.5 26%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: w1nkos ❌✅❌✅✅ | Tesla ➖✅➖✅✅",
+    "• Partidos: w1nkos 1589 | Tesla 1414",
+    "• Liga: Champions League B",
+    "• Unibet: 1 2.63 · X 3.90 · 2 1.95 (sin margen 33%/22%/45%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 1.95 (+5%) · Paf España 1.95 (+5%)"
+   ],
+   "context": "EA FC Esoccer Battle w1nkos vs Tesla (Champions League B): goles esperados 3.33-4.11, 1X2 30%/16%/54%. Sin cuotas de casa.",
+   "captured": "2026-12-05T04:43",
+   "version": "0949484",
+   "bajas": "",
+   "considered": true,
+   "placed": false
   }
  ],
  "bank": {
