@@ -5502,5 +5502,49 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261205053526490961",
+  "creada": "2026-12-05 05:35:26.491011+00:00",
+  "titulo": "Barrido · Combinada cuota 6.7",
+  "legs": [
+   {
+    "src": "esports:dota2",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-05 11:00:00+00:00",
+    "home": "OG",
+    "away": "Aurora Gaming",
+    "txt": "Gana Aurora Gaming",
+    "odds": 1.62,
+    "p": 0.6426999999999999
+   },
+   {
+    "code": null,
+    "start": "2026-12-05 14:15:00+00:00",
+    "home": "Al Kahrabaa",
+    "away": "Naft Maysan",
+    "txt": "Gana Al Kahrabaa",
+    "odds": 2.55,
+    "p": 0.4132
+   },
+   {
+    "src": "espn:nba",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-06 03:00:00+00:00",
+    "home": "Portland Trail Blazers",
+    "away": "Memphis Grizzlies",
+    "txt": "Gana Portland Trail Blazers",
+    "odds": 1.617,
+    "p": 0.65001
+   }
+  ],
+  "odds": 6.68,
+  "p": 0.17261902163639997,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
