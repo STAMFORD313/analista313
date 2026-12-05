@@ -1,42 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 05/12/2026 05:43 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Urawa Reds vs Nagoya Grampus — 05/12 · 06:00
-
-👀 candidata · 🇯🇵 J1 League · **Gana Nagoya Grampus** @ **3.10** (Bet365) · prob 31% vs casas 31% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.62 - 0.96)  
-1 50% · X 27% · 2 24%  
-1X 76% · X2 50% · 12 73%  
-+1.5 73% · +2.5 48% · +3.5 26% · Ambos marcan 50%  
-Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Urawa Reds ❌➖❌➖❌ | Nagoya Grampus ❌❌➖✅✅  
-• H2H: 26 desde 2012: 13V-4E-9D · 2.6 goles/partido · +2.5 en 58%  
-• Bajas: Urawa Reds: sin bajas; Nagoya Grampus: sin bajas  
-• Favorito de las casas: Urawa Reds @ 2.10  
-
-## Verdy vs Kyoto — 05/12 · 06:00
-
-👀 candidata · 🇯🇵 J1 League · **Empate** @ **3.25** (Bet365) · prob 30% vs casas 30% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.98 - 1.46)  
-1 29% · X 27% · 2 44%  
-1X 56% · X2 71% · 12 73%  
-+1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 49%  
-Marcadores: 1-1 13% · 0-1 12% · 0-0 9% · 0-2 9%  
-🔎 **Claves**  
-• Forma: Verdy ✅✅➖❌❌ | Kyoto ➖✅✅✅✅  
-• H2H: 4 desde 2024: 1V-2E-1D · 1.5 goles/partido · +2.5 en 25%  
-• Bajas: Verdy: sin bajas; Kyoto: sin bajas  
-• Favorito de las casas: Kyoto @ 2.45  
+Actualizado 05/12/2026 06:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Cerezo Osaka vs Mito — 05/12 · 07:00
 
