@@ -21,9 +21,9 @@
   "rho": 0.0421,
   "sd_margin": 2.57,
   "sd_total": 2.3,
-  "n_test": 1490,
-  "ll_indep": 1.36845,
-  "ll_copula": 1.36792,
+  "n_test": 1491,
+  "ll_indep": 1.36833,
+  "ll_copula": 1.36781,
   "se": 0.00069
  }
 }
