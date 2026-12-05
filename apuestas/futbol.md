@@ -1,405 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 05/12/2026 13:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Dunkerque vs Red Star — 05/12 · 14:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 2.5 goles** @ **1.75** (Bet365) · prob 54% vs casas 54% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ goles» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.23 - 1.23)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 51%  
-Marcadores: 1-1 14% · 0-1 10% · 1-0 10% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Dunkerque ✅➖❌✅✅ | Red Star ❌❌❌❌✅  
-• H2H: 4 desde 2024: 2V-1E-1D · 2.0 goles/partido · +2.5 en 25%  
-• Bajas: Dunkerque: sin bajas; Red Star: sin bajas  
-• Favorito de las casas: Red Star @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 4.6 - 4.4: total +9.5 42% · Dunkerque +5.5 33% · Red Star +4.5 44%  
-Tarjetas 2.0 - 2.3: total +4.5 42% · Dunkerque +2.5 33% · Red Star +2.5 39%  
-Faltas 13.3 - 14.9: total +29.5 39% · Dunkerque +14.5 36% · Red Star +15.5 42%  
-Tiros a puerta 3.9 - 4.4: total +8.5 44% · Dunkerque +5.5 21% · Red Star +3.5 61%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Dunkerque + Menos de 2.5 tarjetas de Dunkerque + Menos de 5.5 córners de Dunkerque → prob. 37%, cuota justa 2.71 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Dunkerque + Menos de 2.5 tarjetas de Dunkerque + Menos de 5.5 córners de Dunkerque + Menos de 14.5 faltas de Dunkerque + Menos de 2.5 goles → prob. 15%, cuota justa 6.77  
-
-## Dunkerque vs Red Star — 05/12 · 14:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 8.5 córners** @ **1.68** (Unibet) · prob 54% vs casas 54% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.23 - 1.23)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 51%  
-Marcadores: 1-1 14% · 0-1 10% · 1-0 10% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Dunkerque ✅➖❌✅✅ | Red Star ❌❌❌❌✅  
-• H2H: 4 desde 2024: 2V-1E-1D · 2.0 goles/partido · +2.5 en 25%  
-• Bajas: Dunkerque: sin bajas; Red Star: sin bajas  
-• Favorito de las casas: Red Star @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 4.6 - 4.4: total +9.5 42% · Dunkerque +5.5 33% · Red Star +4.5 44%  
-Tarjetas 2.0 - 2.3: total +4.5 42% · Dunkerque +2.5 33% · Red Star +2.5 39%  
-Faltas 13.3 - 14.9: total +29.5 39% · Dunkerque +14.5 36% · Red Star +15.5 42%  
-Tiros a puerta 3.9 - 4.4: total +8.5 44% · Dunkerque +5.5 21% · Red Star +3.5 61%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Dunkerque + Menos de 2.5 tarjetas de Dunkerque + Menos de 5.5 córners de Dunkerque → prob. 37%, cuota justa 2.71 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Dunkerque + Menos de 2.5 tarjetas de Dunkerque + Menos de 5.5 córners de Dunkerque + Menos de 14.5 faltas de Dunkerque + Menos de 2.5 goles → prob. 15%, cuota justa 6.77  
-
-## Dunkerque vs Red Star — 05/12 · 14:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 10.5 córners** @ **1.35** (Unibet) · prob 68% vs casas 67% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.23 - 1.23)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 51%  
-Marcadores: 1-1 14% · 0-1 10% · 1-0 10% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Dunkerque ✅➖❌✅✅ | Red Star ❌❌❌❌✅  
-• H2H: 4 desde 2024: 2V-1E-1D · 2.0 goles/partido · +2.5 en 25%  
-• Bajas: Dunkerque: sin bajas; Red Star: sin bajas  
-• Favorito de las casas: Red Star @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 4.6 - 4.4: total +9.5 42% · Dunkerque +5.5 33% · Red Star +4.5 44%  
-Tarjetas 2.0 - 2.3: total +4.5 42% · Dunkerque +2.5 33% · Red Star +2.5 39%  
-Faltas 13.3 - 14.9: total +29.5 39% · Dunkerque +14.5 36% · Red Star +15.5 42%  
-Tiros a puerta 3.9 - 4.4: total +8.5 44% · Dunkerque +5.5 21% · Red Star +3.5 61%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Dunkerque + Menos de 2.5 tarjetas de Dunkerque + Menos de 5.5 córners de Dunkerque → prob. 37%, cuota justa 2.71 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Dunkerque + Menos de 2.5 tarjetas de Dunkerque + Menos de 5.5 córners de Dunkerque + Menos de 14.5 faltas de Dunkerque + Menos de 2.5 goles → prob. 15%, cuota justa 6.77  
-
-## Dunkerque vs Red Star — 05/12 · 14:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 3.5 córners de Dunkerque** @ **1.56** (Unibet) · prob 60% vs casas 58% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.23 - 1.23)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 51%  
-Marcadores: 1-1 14% · 0-1 10% · 1-0 10% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Dunkerque ✅➖❌✅✅ | Red Star ❌❌❌❌✅  
-• H2H: 4 desde 2024: 2V-1E-1D · 2.0 goles/partido · +2.5 en 25%  
-• Bajas: Dunkerque: sin bajas; Red Star: sin bajas  
-• Favorito de las casas: Red Star @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 4.6 - 4.4: total +9.5 42% · Dunkerque +5.5 33% · Red Star +4.5 44%  
-Tarjetas 2.0 - 2.3: total +4.5 42% · Dunkerque +2.5 33% · Red Star +2.5 39%  
-Faltas 13.3 - 14.9: total +29.5 39% · Dunkerque +14.5 36% · Red Star +15.5 42%  
-Tiros a puerta 3.9 - 4.4: total +8.5 44% · Dunkerque +5.5 21% · Red Star +3.5 61%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Dunkerque + Menos de 2.5 tarjetas de Dunkerque + Menos de 5.5 córners de Dunkerque → prob. 37%, cuota justa 2.71 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Dunkerque + Menos de 2.5 tarjetas de Dunkerque + Menos de 5.5 córners de Dunkerque + Menos de 14.5 faltas de Dunkerque + Menos de 2.5 goles → prob. 15%, cuota justa 6.77  
-
-## Dunkerque vs Red Star — 05/12 · 14:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 4.5 córners de Dunkerque** @ **1.58** (Unibet) · prob 55% vs casas 57% · ventaja -13%
-
-- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.23 - 1.23)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 51%  
-Marcadores: 1-1 14% · 0-1 10% · 1-0 10% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Dunkerque ✅➖❌✅✅ | Red Star ❌❌❌❌✅  
-• H2H: 4 desde 2024: 2V-1E-1D · 2.0 goles/partido · +2.5 en 25%  
-• Bajas: Dunkerque: sin bajas; Red Star: sin bajas  
-• Favorito de las casas: Red Star @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 4.6 - 4.4: total +9.5 42% · Dunkerque +5.5 33% · Red Star +4.5 44%  
-Tarjetas 2.0 - 2.3: total +4.5 42% · Dunkerque +2.5 33% · Red Star +2.5 39%  
-Faltas 13.3 - 14.9: total +29.5 39% · Dunkerque +14.5 36% · Red Star +15.5 42%  
-Tiros a puerta 3.9 - 4.4: total +8.5 44% · Dunkerque +5.5 21% · Red Star +3.5 61%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Dunkerque + Menos de 2.5 tarjetas de Dunkerque + Menos de 5.5 córners de Dunkerque → prob. 37%, cuota justa 2.71 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Dunkerque + Menos de 2.5 tarjetas de Dunkerque + Menos de 5.5 córners de Dunkerque + Menos de 14.5 faltas de Dunkerque + Menos de 2.5 goles → prob. 15%, cuota justa 6.77  
-
-## Dunkerque vs Red Star — 05/12 · 14:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 4.5 córners de Red Star** @ **1.87** (Unibet) · prob 46% vs casas 48% · ventaja -14%
-
-- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.23 - 1.23)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 51%  
-Marcadores: 1-1 14% · 0-1 10% · 1-0 10% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Dunkerque ✅➖❌✅✅ | Red Star ❌❌❌❌✅  
-• H2H: 4 desde 2024: 2V-1E-1D · 2.0 goles/partido · +2.5 en 25%  
-• Bajas: Dunkerque: sin bajas; Red Star: sin bajas  
-• Favorito de las casas: Red Star @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 4.6 - 4.4: total +9.5 42% · Dunkerque +5.5 33% · Red Star +4.5 44%  
-Tarjetas 2.0 - 2.3: total +4.5 42% · Dunkerque +2.5 33% · Red Star +2.5 39%  
-Faltas 13.3 - 14.9: total +29.5 39% · Dunkerque +14.5 36% · Red Star +15.5 42%  
-Tiros a puerta 3.9 - 4.4: total +8.5 44% · Dunkerque +5.5 21% · Red Star +3.5 61%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Dunkerque + Menos de 2.5 tarjetas de Dunkerque + Menos de 5.5 córners de Dunkerque → prob. 37%, cuota justa 2.71 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Dunkerque + Menos de 2.5 tarjetas de Dunkerque + Menos de 5.5 córners de Dunkerque + Menos de 14.5 faltas de Dunkerque + Menos de 2.5 goles → prob. 15%, cuota justa 6.77  
-
-## Dunkerque vs Red Star — 05/12 · 14:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 4.5 córners de Red Star** @ **1.73** (Unibet) · prob 54% vs casas 52% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.23 - 1.23)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 51%  
-Marcadores: 1-1 14% · 0-1 10% · 1-0 10% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Dunkerque ✅➖❌✅✅ | Red Star ❌❌❌❌✅  
-• H2H: 4 desde 2024: 2V-1E-1D · 2.0 goles/partido · +2.5 en 25%  
-• Bajas: Dunkerque: sin bajas; Red Star: sin bajas  
-• Favorito de las casas: Red Star @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 4.6 - 4.4: total +9.5 42% · Dunkerque +5.5 33% · Red Star +4.5 44%  
-Tarjetas 2.0 - 2.3: total +4.5 42% · Dunkerque +2.5 33% · Red Star +2.5 39%  
-Faltas 13.3 - 14.9: total +29.5 39% · Dunkerque +14.5 36% · Red Star +15.5 42%  
-Tiros a puerta 3.9 - 4.4: total +8.5 44% · Dunkerque +5.5 21% · Red Star +3.5 61%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Dunkerque + Menos de 2.5 tarjetas de Dunkerque + Menos de 5.5 córners de Dunkerque → prob. 37%, cuota justa 2.71 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Dunkerque + Menos de 2.5 tarjetas de Dunkerque + Menos de 5.5 córners de Dunkerque + Menos de 14.5 faltas de Dunkerque + Menos de 2.5 goles → prob. 15%, cuota justa 6.77  
-
-## Santander vs La Coruna — 05/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga · **Gana Santander** @ **2.35** (Bet365) · prob 41% vs casas 41% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.82 - 1.53)  
-1 50% · X 26% · 2 24%  
-1X 76% · X2 50% · 12 74%  
-+1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 66%  
-Marcadores: 1-1 10% · 2-1 9% · 1-2 7% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Santander ✅❌✅✅✅ | La Coruna ❌✅➖❌❌  
-• H2H: 18 desde 2005: 6V-5E-7D · 2.2 goles/partido · +2.5 en 39%  
-• Bajas: Santander: 3 fuera, 0 duda (Alvaro Mantilla, Maguette Gueye, Andres Martin); La Coruna: 0 fuera, 1 duda  
-• Favorito de las casas: Santander @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 4.8: total +10.5 47% · Santander +5.5 48% · La Coruna +4.5 49%  
-Tarjetas 2.4 - 2.5: total +4.5 52% · Santander +2.5 43% · La Coruna +2.5 45%  
-Faltas 13.3 - 11.9: total +25.5 46% · Santander +12.5 56% · La Coruna +12.5 41%  
-Tiros a puerta 5.3 - 4.2: total +9.5 48% · Santander +5.5 43% · La Coruna +4.5 41%  
-🚀 Combinada larga: Más de 2.5 goles + Menos de 4.5 tiros a puerta de La Coruna + Menos de 12.5 faltas de La Coruna + Menos de 2.5 tarjetas de Santander → prob. 12%, cuota justa 8.43  
-
-## Sociedad B vs Leganes — 05/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Sociedad B -0.25 (hándicap asiático)** @ **1.98** (mejor del mercado) · prob 48% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.18 - 1.32)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 0-1 10% · 1-0 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Sociedad B ✅➖➖❌❌ | Leganes ❌❌✅✅➖  
-• H2H: 4 desde 2021: 2V-1E-1D · 2.0 goles/partido · +2.5 en 25%  
-• Bajas: Sociedad B: sin bajas; Leganes: sin bajas  
-• Favorito de las casas: Sociedad B @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 3.8: total +9.5 44% · Sociedad B +5.5 44% · Leganes +4.5 34%  
-Tarjetas 2.9 - 2.9: total +6.5 37% · Sociedad B +2.5 56% · Leganes +3.5 33%  
-Faltas 15.6 - 12.9: total +26.5 62% · Sociedad B +13.5 68% · Leganes +13.5 42%  
-Tiros a puerta 4.7 - 3.6: total +8.5 45% · Sociedad B +5.5 34% · Leganes +4.5 30%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Leganes + Más de 13.5 faltas de Sociedad B + Menos de 3.5 tarjetas de Leganes → prob. 31%, cuota justa 3.20 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Leganes + Más de 13.5 faltas de Sociedad B + Menos de 3.5 tarjetas de Leganes + Menos de 4.5 córners de Leganes → prob. 22%, cuota justa 4.58  
-
-## Sociedad B vs Leganes — 05/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 4.5 córners de Sociedad B** @ **1.60** (Unibet) · prob 57% vs casas 57% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.18 - 1.32)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 0-1 10% · 1-0 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Sociedad B ✅➖➖❌❌ | Leganes ❌❌✅✅➖  
-• H2H: 4 desde 2021: 2V-1E-1D · 2.0 goles/partido · +2.5 en 25%  
-• Bajas: Sociedad B: sin bajas; Leganes: sin bajas  
-• Favorito de las casas: Sociedad B @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 3.8: total +9.5 44% · Sociedad B +5.5 44% · Leganes +4.5 34%  
-Tarjetas 2.9 - 2.9: total +6.5 37% · Sociedad B +2.5 56% · Leganes +3.5 33%  
-Faltas 15.6 - 12.9: total +26.5 62% · Sociedad B +13.5 68% · Leganes +13.5 42%  
-Tiros a puerta 4.7 - 3.6: total +8.5 45% · Sociedad B +5.5 34% · Leganes +4.5 30%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Leganes + Más de 13.5 faltas de Sociedad B + Menos de 3.5 tarjetas de Leganes → prob. 31%, cuota justa 3.20 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Leganes + Más de 13.5 faltas de Sociedad B + Menos de 3.5 tarjetas de Leganes + Menos de 4.5 córners de Leganes → prob. 22%, cuota justa 4.58  
-
-## Sociedad B vs Leganes — 05/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 6.5 córners de Sociedad B** @ **1.34** (Unibet) · prob 68% vs casas 68% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.18 - 1.32)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 0-1 10% · 1-0 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Sociedad B ✅➖➖❌❌ | Leganes ❌❌✅✅➖  
-• H2H: 4 desde 2021: 2V-1E-1D · 2.0 goles/partido · +2.5 en 25%  
-• Bajas: Sociedad B: sin bajas; Leganes: sin bajas  
-• Favorito de las casas: Sociedad B @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 3.8: total +9.5 44% · Sociedad B +5.5 44% · Leganes +4.5 34%  
-Tarjetas 2.9 - 2.9: total +6.5 37% · Sociedad B +2.5 56% · Leganes +3.5 33%  
-Faltas 15.6 - 12.9: total +26.5 62% · Sociedad B +13.5 68% · Leganes +13.5 42%  
-Tiros a puerta 4.7 - 3.6: total +8.5 45% · Sociedad B +5.5 34% · Leganes +4.5 30%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Leganes + Más de 13.5 faltas de Sociedad B + Menos de 3.5 tarjetas de Leganes → prob. 31%, cuota justa 3.20 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Leganes + Más de 13.5 faltas de Sociedad B + Menos de 3.5 tarjetas de Leganes + Menos de 4.5 córners de Leganes → prob. 22%, cuota justa 4.58  
-
-## Sociedad B vs Leganes — 05/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 8.5 córners** @ **1.53** (Unibet) · prob 58% vs casas 60% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.18 - 1.32)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 0-1 10% · 1-0 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Sociedad B ✅➖➖❌❌ | Leganes ❌❌✅✅➖  
-• H2H: 4 desde 2021: 2V-1E-1D · 2.0 goles/partido · +2.5 en 25%  
-• Bajas: Sociedad B: sin bajas; Leganes: sin bajas  
-• Favorito de las casas: Sociedad B @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 3.8: total +9.5 44% · Sociedad B +5.5 44% · Leganes +4.5 34%  
-Tarjetas 2.9 - 2.9: total +6.5 37% · Sociedad B +2.5 56% · Leganes +3.5 33%  
-Faltas 15.6 - 12.9: total +26.5 62% · Sociedad B +13.5 68% · Leganes +13.5 42%  
-Tiros a puerta 4.7 - 3.6: total +8.5 45% · Sociedad B +5.5 34% · Leganes +4.5 30%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Leganes + Más de 13.5 faltas de Sociedad B + Menos de 3.5 tarjetas de Leganes → prob. 31%, cuota justa 3.20 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Leganes + Más de 13.5 faltas de Sociedad B + Menos de 3.5 tarjetas de Leganes + Menos de 4.5 córners de Leganes → prob. 22%, cuota justa 4.58  
-
-## Sociedad B vs Leganes — 05/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 9.5 córners** @ **1.81** (Unibet) · prob 53% vs casas 51% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.18 - 1.32)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 0-1 10% · 1-0 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Sociedad B ✅➖➖❌❌ | Leganes ❌❌✅✅➖  
-• H2H: 4 desde 2021: 2V-1E-1D · 2.0 goles/partido · +2.5 en 25%  
-• Bajas: Sociedad B: sin bajas; Leganes: sin bajas  
-• Favorito de las casas: Sociedad B @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 3.8: total +9.5 44% · Sociedad B +5.5 44% · Leganes +4.5 34%  
-Tarjetas 2.9 - 2.9: total +6.5 37% · Sociedad B +2.5 56% · Leganes +3.5 33%  
-Faltas 15.6 - 12.9: total +26.5 62% · Sociedad B +13.5 68% · Leganes +13.5 42%  
-Tiros a puerta 4.7 - 3.6: total +8.5 45% · Sociedad B +5.5 34% · Leganes +4.5 30%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Leganes + Más de 13.5 faltas de Sociedad B + Menos de 3.5 tarjetas de Leganes → prob. 31%, cuota justa 3.20 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Leganes + Más de 13.5 faltas de Sociedad B + Menos de 3.5 tarjetas de Leganes + Menos de 4.5 córners de Leganes → prob. 22%, cuota justa 4.58  
-
-## Sociedad B vs Leganes — 05/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 3.5 córners de Leganes** @ **1.60** (Unibet) · prob 54% vs casas 57% · ventaja -14%
-
-- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.18 - 1.32)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 0-1 10% · 1-0 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Sociedad B ✅➖➖❌❌ | Leganes ❌❌✅✅➖  
-• H2H: 4 desde 2021: 2V-1E-1D · 2.0 goles/partido · +2.5 en 25%  
-• Bajas: Sociedad B: sin bajas; Leganes: sin bajas  
-• Favorito de las casas: Sociedad B @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 3.8: total +9.5 44% · Sociedad B +5.5 44% · Leganes +4.5 34%  
-Tarjetas 2.9 - 2.9: total +6.5 37% · Sociedad B +2.5 56% · Leganes +3.5 33%  
-Faltas 15.6 - 12.9: total +26.5 62% · Sociedad B +13.5 68% · Leganes +13.5 42%  
-Tiros a puerta 4.7 - 3.6: total +8.5 45% · Sociedad B +5.5 34% · Leganes +4.5 30%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Leganes + Más de 13.5 faltas de Sociedad B + Menos de 3.5 tarjetas de Leganes → prob. 31%, cuota justa 3.20 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Leganes + Más de 13.5 faltas de Sociedad B + Menos de 3.5 tarjetas de Leganes + Menos de 4.5 córners de Leganes → prob. 22%, cuota justa 4.58  
-
-## Sociedad B vs Leganes — 05/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 3.5 córners de Leganes** @ **2.12** (Unibet) · prob 46% vs casas 43% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.18 - 1.32)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 0-1 10% · 1-0 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Sociedad B ✅➖➖❌❌ | Leganes ❌❌✅✅➖  
-• H2H: 4 desde 2021: 2V-1E-1D · 2.0 goles/partido · +2.5 en 25%  
-• Bajas: Sociedad B: sin bajas; Leganes: sin bajas  
-• Favorito de las casas: Sociedad B @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 3.8: total +9.5 44% · Sociedad B +5.5 44% · Leganes +4.5 34%  
-Tarjetas 2.9 - 2.9: total +6.5 37% · Sociedad B +2.5 56% · Leganes +3.5 33%  
-Faltas 15.6 - 12.9: total +26.5 62% · Sociedad B +13.5 68% · Leganes +13.5 42%  
-Tiros a puerta 4.7 - 3.6: total +8.5 45% · Sociedad B +5.5 34% · Leganes +4.5 30%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Leganes + Más de 13.5 faltas de Sociedad B + Menos de 3.5 tarjetas de Leganes → prob. 31%, cuota justa 3.20 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Leganes + Más de 13.5 faltas de Sociedad B + Menos de 3.5 tarjetas de Leganes + Menos de 4.5 córners de Leganes → prob. 22%, cuota justa 4.58  
-
-## Amedspor vs Alanyaspor — 05/12 · 14:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Alanyaspor +1 (hándicap asiático)** @ **1.95** (mejor del mercado) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.33 - 0.96)  
-1 65% · X 22% · 2 14%  
-1X 86% · X2 35% · 12 78%  
-+1.5 84% · +2.5 64% · +3.5 42% · Ambos marcan 56%  
-Marcadores: 2-0 10% · 2-1 10% · 1-1 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Amedspor ✅✅❌❌✅ | Alanyaspor ❌❌❌❌❌  
-• H2H: sin precedentes  
-• Bajas: Amedspor: 0 fuera, 3 duda; Alanyaspor: 2 fuera, 0 duda (Nuno Lima, Fatih Aksoy)  
-• Favorito de las casas: Amedspor @ 1.51  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 3.5: total +9.5 41% · Amedspor +5.5 45% · Alanyaspor +4.5 28%  
-Tarjetas 2.2 - 2.6: total +4.5 52% · Amedspor +2.5 39% · Alanyaspor +2.5 48%  
-Faltas 15.9 - 10.7: total +26.5 49% · Amedspor +13.5 70% · Alanyaspor +13.5 20%  
-Tiros a puerta 5.9 - 3.0: total +9.5 41% · Amedspor +5.5 53% · Alanyaspor +4.5 20%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Alanyaspor + Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor → prob. 47%, cuota justa 2.11 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Alanyaspor + Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Más de 2.5 goles + Menos de 2.5 tarjetas de Amedspor → prob. 18%, cuota justa 5.47  
+Actualizado 05/12/2026 14:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Cracovia vs Widzew Lodz — 05/12 · 14:45
 
@@ -10595,6 +10196,7 @@ Faltas 16.3 - 12.4: total +25.5 70% · Osasuna +12.5 81% · Elche +12.5 47%
 Tiros a puerta 5.0 - 3.1: total +9.5 30% · Osasuna +5.5 38% · Elche +4.5 21%  
 🧩 Crear apuesta: Más de 12.5 faltas de Osasuna + Menos de 4.5 tiros a puerta de Elche + Menos de 4.5 córners de Elche → prob. 49%, cuota justa 2.05 (solo vale si la casa paga más)  
 🚀 Combinada larga: Más de 12.5 faltas de Osasuna + Menos de 4.5 tiros a puerta de Elche + Menos de 4.5 córners de Elche + Más de 4.5 tarjetas → prob. 29%, cuota justa 3.46  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Elche + Menos de 4.5 córners de Elche): cuota Unibet aprox. 1.77 (producto de piernas) · prob. 60% · ventaja +6% → 1 u en la banca de simulación  
 
 ## Celta B vs Mallorca — 06/12 · 14:00
 
@@ -10652,6 +10254,606 @@ Tiros a puerta 7.3 - 2.9: total +9.5 55% · Besiktas +5.5 70% · Samsunspor +4.5
 
 - ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.76 - 0.87)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 1-1 12% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Genclerbirligi ❌✅❌✅❌ | Eyupspor ❌❌❌❌❌  
+• H2H: 2 desde 2025: 1V-0E-1D · 1.0 goles/partido · +2.5 en 0%  
+• Bajas: Genclerbirligi: 2 fuera, 5 duda (Dimitrios Goutas, Kevin Rodrigues); Eyupspor: 0 fuera, 1 duda  
+• Favorito de las casas: Genclerbirligi @ 1.44  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.6: total +9.5 57% · Genclerbirligi +5.5 60% · Eyupspor +4.5 31%  
+Tarjetas 1.8 - 2.7: total +4.5 45% · Genclerbirligi +2.5 26% · Eyupspor +2.5 50%  
+Faltas 14.6 - 10.9: total +26.5 41% · Genclerbirligi +13.5 58% · Eyupspor +13.5 22%  
+Tiros a puerta 6.0 - 3.0: total +9.5 41% · Genclerbirligi +5.5 53% · Eyupspor +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Genclerbirligi → prob. 47%, cuota justa 2.13 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Genclerbirligi + Menos de 4.5 córners de Eyupspor → prob. 34%, cuota justa 2.96  
+
+## Kalamata vs Levadeiakos — 06/12 · 14:00
+
+👀 candidata · 🇬🇷 Super League · **Más de 9.5 córners** @ **2.60** (Unibet) · prob 38% vs casas 34% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.58 - 1.29)  
+1 40% · X 29% · 2 31%  
+1X 69% · X2 60% · 12 71%  
++1.5 79% · +2.5 55% · +3.5 32% · Ambos marcan 58%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 7%  
+🔎 **Claves**  
+• Forma: Kalamata ❌➖➖❌➖ | Levadeiakos ➖✅❌➖❌  
+• H2H: sin precedentes  
+• Bajas: Kalamata: sin bajas; Levadeiakos: sin bajas  
+• Favorito de las casas: Kalamata @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.2: total +9.5 42% · Kalamata +4.5 50% · Levadeiakos +4.5 40%  
+Tarjetas 2.5 - 2.7: total +5.5 41% · Kalamata +2.5 45% · Levadeiakos +2.5 50%  
+Faltas 16.6 - 15.1: total +30.5 56% · Kalamata +15.5 58% · Levadeiakos +15.5 44%  
+Tiros a puerta 4.4 - 3.3: total +7.5 49% · Kalamata +4.5 44% · Levadeiakos +3.5 41%  
+🚀 Combinada larga: Menos de 4.5 córners de Levadeiakos + Menos de 3.5 tiros a puerta de Levadeiakos + Menos de 5.5 tarjetas + Más de 15.5 faltas de Kalamata → prob. 12%, cuota justa 8.21  
+
+## Kalamata vs Levadeiakos — 06/12 · 14:00
+
+👀 candidata · 🇬🇷 Super League · **Menos de 9.5 córners** @ **1.37** (Unibet) · prob 62% vs casas 66% · ventaja -15%
+
+- ❌ Valor: ventaja -15% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.58 - 1.29)  
+1 40% · X 29% · 2 31%  
+1X 69% · X2 60% · 12 71%  
++1.5 79% · +2.5 55% · +3.5 32% · Ambos marcan 58%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 7%  
+🔎 **Claves**  
+• Forma: Kalamata ❌➖➖❌➖ | Levadeiakos ➖✅❌➖❌  
+• H2H: sin precedentes  
+• Bajas: Kalamata: sin bajas; Levadeiakos: sin bajas  
+• Favorito de las casas: Kalamata @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.2: total +9.5 42% · Kalamata +4.5 50% · Levadeiakos +4.5 40%  
+Tarjetas 2.5 - 2.7: total +5.5 41% · Kalamata +2.5 45% · Levadeiakos +2.5 50%  
+Faltas 16.6 - 15.1: total +30.5 56% · Kalamata +15.5 58% · Levadeiakos +15.5 44%  
+Tiros a puerta 4.4 - 3.3: total +7.5 49% · Kalamata +4.5 44% · Levadeiakos +3.5 41%  
+🚀 Combinada larga: Menos de 4.5 córners de Levadeiakos + Menos de 3.5 tiros a puerta de Levadeiakos + Menos de 5.5 tarjetas + Más de 15.5 faltas de Kalamata → prob. 12%, cuota justa 8.21  
+
+## Kalamata vs Levadeiakos — 06/12 · 14:00
+
+👀 candidata · 🇬🇷 Super League · **Más de 4.5 córners de Kalamata** @ **1.92** (Unibet) · prob 48% vs casas 47% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.58 - 1.29)  
+1 40% · X 29% · 2 31%  
+1X 69% · X2 60% · 12 71%  
++1.5 79% · +2.5 55% · +3.5 32% · Ambos marcan 58%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 7%  
+🔎 **Claves**  
+• Forma: Kalamata ❌➖➖❌➖ | Levadeiakos ➖✅❌➖❌  
+• H2H: sin precedentes  
+• Bajas: Kalamata: sin bajas; Levadeiakos: sin bajas  
+• Favorito de las casas: Kalamata @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.2: total +9.5 42% · Kalamata +4.5 50% · Levadeiakos +4.5 40%  
+Tarjetas 2.5 - 2.7: total +5.5 41% · Kalamata +2.5 45% · Levadeiakos +2.5 50%  
+Faltas 16.6 - 15.1: total +30.5 56% · Kalamata +15.5 58% · Levadeiakos +15.5 44%  
+Tiros a puerta 4.4 - 3.3: total +7.5 49% · Kalamata +4.5 44% · Levadeiakos +3.5 41%  
+🚀 Combinada larga: Menos de 4.5 córners de Levadeiakos + Menos de 3.5 tiros a puerta de Levadeiakos + Menos de 5.5 tarjetas + Más de 15.5 faltas de Kalamata → prob. 12%, cuota justa 8.21  
+
+## Kalamata vs Levadeiakos — 06/12 · 14:00
+
+👀 candidata · 🇬🇷 Super League · **Menos de 4.5 córners de Kalamata** @ **1.68** (Unibet) · prob 52% vs casas 53% · ventaja -13%
+
+- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.58 - 1.29)  
+1 40% · X 29% · 2 31%  
+1X 69% · X2 60% · 12 71%  
++1.5 79% · +2.5 55% · +3.5 32% · Ambos marcan 58%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 7%  
+🔎 **Claves**  
+• Forma: Kalamata ❌➖➖❌➖ | Levadeiakos ➖✅❌➖❌  
+• H2H: sin precedentes  
+• Bajas: Kalamata: sin bajas; Levadeiakos: sin bajas  
+• Favorito de las casas: Kalamata @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.2: total +9.5 42% · Kalamata +4.5 50% · Levadeiakos +4.5 40%  
+Tarjetas 2.5 - 2.7: total +5.5 41% · Kalamata +2.5 45% · Levadeiakos +2.5 50%  
+Faltas 16.6 - 15.1: total +30.5 56% · Kalamata +15.5 58% · Levadeiakos +15.5 44%  
+Tiros a puerta 4.4 - 3.3: total +7.5 49% · Kalamata +4.5 44% · Levadeiakos +3.5 41%  
+🚀 Combinada larga: Menos de 4.5 córners de Levadeiakos + Menos de 3.5 tiros a puerta de Levadeiakos + Menos de 5.5 tarjetas + Más de 15.5 faltas de Kalamata → prob. 12%, cuota justa 8.21  
+
+## Kalamata vs Levadeiakos — 06/12 · 14:00
+
+👀 candidata · 🇬🇷 Super League · **Más de 3.5 córners de Levadeiakos** @ **1.90** (Unibet) · prob 52% vs casas 47% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.58 - 1.29)  
+1 40% · X 29% · 2 31%  
+1X 69% · X2 60% · 12 71%  
++1.5 79% · +2.5 55% · +3.5 32% · Ambos marcan 58%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 7%  
+🔎 **Claves**  
+• Forma: Kalamata ❌➖➖❌➖ | Levadeiakos ➖✅❌➖❌  
+• H2H: sin precedentes  
+• Bajas: Kalamata: sin bajas; Levadeiakos: sin bajas  
+• Favorito de las casas: Kalamata @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.2: total +9.5 42% · Kalamata +4.5 50% · Levadeiakos +4.5 40%  
+Tarjetas 2.5 - 2.7: total +5.5 41% · Kalamata +2.5 45% · Levadeiakos +2.5 50%  
+Faltas 16.6 - 15.1: total +30.5 56% · Kalamata +15.5 58% · Levadeiakos +15.5 44%  
+Tiros a puerta 4.4 - 3.3: total +7.5 49% · Kalamata +4.5 44% · Levadeiakos +3.5 41%  
+🚀 Combinada larga: Menos de 4.5 córners de Levadeiakos + Menos de 3.5 tiros a puerta de Levadeiakos + Menos de 5.5 tarjetas + Más de 15.5 faltas de Kalamata → prob. 12%, cuota justa 8.21  
+
+## Kalamata vs Levadeiakos — 06/12 · 14:00
+
+👀 candidata · 🇬🇷 Super League · **Menos de 3.5 córners de Levadeiakos** @ **1.70** (Unibet) · prob 48% vs casas 53% · ventaja -18%
+
+- ❌ Valor: ventaja -18% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.58 - 1.29)  
+1 40% · X 29% · 2 31%  
+1X 69% · X2 60% · 12 71%  
++1.5 79% · +2.5 55% · +3.5 32% · Ambos marcan 58%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 7%  
+🔎 **Claves**  
+• Forma: Kalamata ❌➖➖❌➖ | Levadeiakos ➖✅❌➖❌  
+• H2H: sin precedentes  
+• Bajas: Kalamata: sin bajas; Levadeiakos: sin bajas  
+• Favorito de las casas: Kalamata @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.2: total +9.5 42% · Kalamata +4.5 50% · Levadeiakos +4.5 40%  
+Tarjetas 2.5 - 2.7: total +5.5 41% · Kalamata +2.5 45% · Levadeiakos +2.5 50%  
+Faltas 16.6 - 15.1: total +30.5 56% · Kalamata +15.5 58% · Levadeiakos +15.5 44%  
+Tiros a puerta 4.4 - 3.3: total +7.5 49% · Kalamata +4.5 44% · Levadeiakos +3.5 41%  
+🚀 Combinada larga: Menos de 4.5 córners de Levadeiakos + Menos de 3.5 tiros a puerta de Levadeiakos + Menos de 5.5 tarjetas + Más de 15.5 faltas de Kalamata → prob. 12%, cuota justa 8.21  
+
+## Osasuna vs Elche — 06/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 1.5 córners de Elche** @ **1.11** (Unibet) · prob 82% vs casas 82% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.46 - 1.12)  
+1 45% · X 29% · 2 26%  
+1X 74% · X2 55% · 12 71%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Osasuna ❌❌➖✅➖ | Elche ✅❌❌➖❌  
+• H2H: 14 desde 2013: 4V-9E-1D · 2.0 goles/partido · +2.5 en 36%  
+• Bajas: Osasuna: 2 fuera, 3 duda (Alejandro Catena, Iker Munoz); Elche: 1 fuera, 2 duda (Adam Boayar)  
+• Favorito de las casas: Osasuna @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 3.4: total +10.5 30% · Osasuna +5.5 45% · Elche +4.5 28%  
+Tarjetas 2.5 - 2.6: total +4.5 56% · Osasuna +2.5 45% · Elche +2.5 48%  
+Faltas 16.3 - 12.4: total +25.5 70% · Osasuna +12.5 81% · Elche +12.5 47%  
+Tiros a puerta 5.0 - 3.1: total +9.5 30% · Osasuna +5.5 38% · Elche +4.5 21%  
+🧩 Crear apuesta: Más de 12.5 faltas de Osasuna + Menos de 4.5 tiros a puerta de Elche + Menos de 4.5 córners de Elche → prob. 49%, cuota justa 2.05 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 12.5 faltas de Osasuna + Menos de 4.5 tiros a puerta de Elche + Menos de 4.5 córners de Elche + Más de 4.5 tarjetas → prob. 29%, cuota justa 3.46  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Elche + Menos de 4.5 córners de Elche): cuota Unibet aprox. 1.77 (producto de piernas) · prob. 60% · ventaja +6% → 1 u en la banca de simulación  
+
+## Osasuna vs Elche — 06/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 2.5 córners de Elche** @ **2.85** (Unibet) · prob 35% vs casas 32% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.46 - 1.12)  
+1 45% · X 29% · 2 26%  
+1X 74% · X2 55% · 12 71%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Osasuna ❌❌➖✅➖ | Elche ✅❌❌➖❌  
+• H2H: 14 desde 2013: 4V-9E-1D · 2.0 goles/partido · +2.5 en 36%  
+• Bajas: Osasuna: 2 fuera, 3 duda (Alejandro Catena, Iker Munoz); Elche: 1 fuera, 2 duda (Adam Boayar)  
+• Favorito de las casas: Osasuna @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 3.4: total +10.5 30% · Osasuna +5.5 45% · Elche +4.5 28%  
+Tarjetas 2.5 - 2.6: total +4.5 56% · Osasuna +2.5 45% · Elche +2.5 48%  
+Faltas 16.3 - 12.4: total +25.5 70% · Osasuna +12.5 81% · Elche +12.5 47%  
+Tiros a puerta 5.0 - 3.1: total +9.5 30% · Osasuna +5.5 38% · Elche +4.5 21%  
+🧩 Crear apuesta: Más de 12.5 faltas de Osasuna + Menos de 4.5 tiros a puerta de Elche + Menos de 4.5 córners de Elche → prob. 49%, cuota justa 2.05 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 12.5 faltas de Osasuna + Menos de 4.5 tiros a puerta de Elche + Menos de 4.5 córners de Elche + Más de 4.5 tarjetas → prob. 29%, cuota justa 3.46  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Elche + Menos de 4.5 córners de Elche): cuota Unibet aprox. 1.77 (producto de piernas) · prob. 60% · ventaja +6% → 1 u en la banca de simulación  
+
+## Osasuna vs Elche — 06/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 6.5 córners** @ **1.23** (Unibet) · prob 76% vs casas 74% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.46 - 1.12)  
+1 45% · X 29% · 2 26%  
+1X 74% · X2 55% · 12 71%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Osasuna ❌❌➖✅➖ | Elche ✅❌❌➖❌  
+• H2H: 14 desde 2013: 4V-9E-1D · 2.0 goles/partido · +2.5 en 36%  
+• Bajas: Osasuna: 2 fuera, 3 duda (Alejandro Catena, Iker Munoz); Elche: 1 fuera, 2 duda (Adam Boayar)  
+• Favorito de las casas: Osasuna @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 3.4: total +10.5 30% · Osasuna +5.5 45% · Elche +4.5 28%  
+Tarjetas 2.5 - 2.6: total +4.5 56% · Osasuna +2.5 45% · Elche +2.5 48%  
+Faltas 16.3 - 12.4: total +25.5 70% · Osasuna +12.5 81% · Elche +12.5 47%  
+Tiros a puerta 5.0 - 3.1: total +9.5 30% · Osasuna +5.5 38% · Elche +4.5 21%  
+🧩 Crear apuesta: Más de 12.5 faltas de Osasuna + Menos de 4.5 tiros a puerta de Elche + Menos de 4.5 córners de Elche → prob. 49%, cuota justa 2.05 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 12.5 faltas de Osasuna + Menos de 4.5 tiros a puerta de Elche + Menos de 4.5 córners de Elche + Más de 4.5 tarjetas → prob. 29%, cuota justa 3.46  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Elche + Menos de 4.5 córners de Elche): cuota Unibet aprox. 1.77 (producto de piernas) · prob. 60% · ventaja +6% → 1 u en la banca de simulación  
+
+## Osasuna vs Elche — 06/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 11.5 córners** @ **1.20** (Unibet) · prob 78% vs casas 76% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.46 - 1.12)  
+1 45% · X 29% · 2 26%  
+1X 74% · X2 55% · 12 71%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Osasuna ❌❌➖✅➖ | Elche ✅❌❌➖❌  
+• H2H: 14 desde 2013: 4V-9E-1D · 2.0 goles/partido · +2.5 en 36%  
+• Bajas: Osasuna: 2 fuera, 3 duda (Alejandro Catena, Iker Munoz); Elche: 1 fuera, 2 duda (Adam Boayar)  
+• Favorito de las casas: Osasuna @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 3.4: total +10.5 30% · Osasuna +5.5 45% · Elche +4.5 28%  
+Tarjetas 2.5 - 2.6: total +4.5 56% · Osasuna +2.5 45% · Elche +2.5 48%  
+Faltas 16.3 - 12.4: total +25.5 70% · Osasuna +12.5 81% · Elche +12.5 47%  
+Tiros a puerta 5.0 - 3.1: total +9.5 30% · Osasuna +5.5 38% · Elche +4.5 21%  
+🧩 Crear apuesta: Más de 12.5 faltas de Osasuna + Menos de 4.5 tiros a puerta de Elche + Menos de 4.5 córners de Elche → prob. 49%, cuota justa 2.05 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 12.5 faltas de Osasuna + Menos de 4.5 tiros a puerta de Elche + Menos de 4.5 córners de Elche + Más de 4.5 tarjetas → prob. 29%, cuota justa 3.46  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Elche + Menos de 4.5 córners de Elche): cuota Unibet aprox. 1.77 (producto de piernas) · prob. 60% · ventaja +6% → 1 u en la banca de simulación  
+
+## Osasuna vs Elche — 06/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 5.5 córners de Osasuna** @ **2.30** (Unibet) · prob 43% vs casas 40% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.46 - 1.12)  
+1 45% · X 29% · 2 26%  
+1X 74% · X2 55% · 12 71%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Osasuna ❌❌➖✅➖ | Elche ✅❌❌➖❌  
+• H2H: 14 desde 2013: 4V-9E-1D · 2.0 goles/partido · +2.5 en 36%  
+• Bajas: Osasuna: 2 fuera, 3 duda (Alejandro Catena, Iker Munoz); Elche: 1 fuera, 2 duda (Adam Boayar)  
+• Favorito de las casas: Osasuna @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 3.4: total +10.5 30% · Osasuna +5.5 45% · Elche +4.5 28%  
+Tarjetas 2.5 - 2.6: total +4.5 56% · Osasuna +2.5 45% · Elche +2.5 48%  
+Faltas 16.3 - 12.4: total +25.5 70% · Osasuna +12.5 81% · Elche +12.5 47%  
+Tiros a puerta 5.0 - 3.1: total +9.5 30% · Osasuna +5.5 38% · Elche +4.5 21%  
+🧩 Crear apuesta: Más de 12.5 faltas de Osasuna + Menos de 4.5 tiros a puerta de Elche + Menos de 4.5 córners de Elche → prob. 49%, cuota justa 2.05 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 12.5 faltas de Osasuna + Menos de 4.5 tiros a puerta de Elche + Menos de 4.5 córners de Elche + Más de 4.5 tarjetas → prob. 29%, cuota justa 3.46  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Elche + Menos de 4.5 córners de Elche): cuota Unibet aprox. 1.77 (producto de piernas) · prob. 60% · ventaja +6% → 1 u en la banca de simulación  
+
+## Osasuna vs Elche — 06/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 8.5 córners de Osasuna** @ **1.07** (Unibet) · prob 85% vs casas 85% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.46 - 1.12)  
+1 45% · X 29% · 2 26%  
+1X 74% · X2 55% · 12 71%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Osasuna ❌❌➖✅➖ | Elche ✅❌❌➖❌  
+• H2H: 14 desde 2013: 4V-9E-1D · 2.0 goles/partido · +2.5 en 36%  
+• Bajas: Osasuna: 2 fuera, 3 duda (Alejandro Catena, Iker Munoz); Elche: 1 fuera, 2 duda (Adam Boayar)  
+• Favorito de las casas: Osasuna @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 3.4: total +10.5 30% · Osasuna +5.5 45% · Elche +4.5 28%  
+Tarjetas 2.5 - 2.6: total +4.5 56% · Osasuna +2.5 45% · Elche +2.5 48%  
+Faltas 16.3 - 12.4: total +25.5 70% · Osasuna +12.5 81% · Elche +12.5 47%  
+Tiros a puerta 5.0 - 3.1: total +9.5 30% · Osasuna +5.5 38% · Elche +4.5 21%  
+🧩 Crear apuesta: Más de 12.5 faltas de Osasuna + Menos de 4.5 tiros a puerta de Elche + Menos de 4.5 córners de Elche → prob. 49%, cuota justa 2.05 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 12.5 faltas de Osasuna + Menos de 4.5 tiros a puerta de Elche + Menos de 4.5 córners de Elche + Más de 4.5 tarjetas → prob. 29%, cuota justa 3.46  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Elche + Menos de 4.5 córners de Elche): cuota Unibet aprox. 1.77 (producto de piernas) · prob. 60% · ventaja +6% → 1 u en la banca de simulación  
+
+## Besiktas vs Samsunspor — 06/12 · 14:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 8.5 córners** @ **1.36** (Unibet) · prob 69% vs casas 68% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.03 - 0.96)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 54%  
+Marcadores: 2-0 10% · 1-1 10% · 2-1 10% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Besiktas ✅➖✅✅➖ | Samsunspor ❌❌✅❌✅  
+• H2H: 10 desde 2005: 4V-4E-2D · 2.4 goles/partido · +2.5 en 40%  
+• Bajas: Besiktas: sin bajas; Samsunspor: 0 fuera, 2 duda  
+• Favorito de las casas: Besiktas @ 1.26  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.4: total +9.5 58% · Besiktas +5.5 64% · Samsunspor +4.5 27%  
+Tarjetas 1.7 - 2.7: total +4.5 45% · Besiktas +2.5 25% · Samsunspor +2.5 50%  
+Faltas 12.0 - 14.6: total +26.5 49% · Besiktas +13.5 32% · Samsunspor +13.5 59%  
+Tiros a puerta 7.3 - 2.9: total +9.5 55% · Besiktas +5.5 70% · Samsunspor +4.5 18%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Samsunspor → prob. 47%, cuota justa 2.15 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Samsunspor + Menos de 13.5 faltas de Besiktas + Más de 2.5 goles → prob. 18%, cuota justa 5.61  
+
+## Besiktas vs Samsunspor — 06/12 · 14:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 12.5 córners** @ **1.32** (Unibet) · prob 72% vs casas 70% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.03 - 0.96)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 54%  
+Marcadores: 2-0 10% · 1-1 10% · 2-1 10% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Besiktas ✅➖✅✅➖ | Samsunspor ❌❌✅❌✅  
+• H2H: 10 desde 2005: 4V-4E-2D · 2.4 goles/partido · +2.5 en 40%  
+• Bajas: Besiktas: sin bajas; Samsunspor: 0 fuera, 2 duda  
+• Favorito de las casas: Besiktas @ 1.26  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.4: total +9.5 58% · Besiktas +5.5 64% · Samsunspor +4.5 27%  
+Tarjetas 1.7 - 2.7: total +4.5 45% · Besiktas +2.5 25% · Samsunspor +2.5 50%  
+Faltas 12.0 - 14.6: total +26.5 49% · Besiktas +13.5 32% · Samsunspor +13.5 59%  
+Tiros a puerta 7.3 - 2.9: total +9.5 55% · Besiktas +5.5 70% · Samsunspor +4.5 18%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Samsunspor → prob. 47%, cuota justa 2.15 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Samsunspor + Menos de 13.5 faltas de Besiktas + Más de 2.5 goles → prob. 18%, cuota justa 5.61  
+
+## Besiktas vs Samsunspor — 06/12 · 14:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 2.5 córners de Samsunspor** @ **1.53** (Unibet) · prob 61% vs casas 60% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.03 - 0.96)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 54%  
+Marcadores: 2-0 10% · 1-1 10% · 2-1 10% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Besiktas ✅➖✅✅➖ | Samsunspor ❌❌✅❌✅  
+• H2H: 10 desde 2005: 4V-4E-2D · 2.4 goles/partido · +2.5 en 40%  
+• Bajas: Besiktas: sin bajas; Samsunspor: 0 fuera, 2 duda  
+• Favorito de las casas: Besiktas @ 1.26  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.4: total +9.5 58% · Besiktas +5.5 64% · Samsunspor +4.5 27%  
+Tarjetas 1.7 - 2.7: total +4.5 45% · Besiktas +2.5 25% · Samsunspor +2.5 50%  
+Faltas 12.0 - 14.6: total +26.5 49% · Besiktas +13.5 32% · Samsunspor +13.5 59%  
+Tiros a puerta 7.3 - 2.9: total +9.5 55% · Besiktas +5.5 70% · Samsunspor +4.5 18%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Samsunspor → prob. 47%, cuota justa 2.15 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Samsunspor + Menos de 13.5 faltas de Besiktas + Más de 2.5 goles → prob. 18%, cuota justa 5.61  
+
+## Besiktas vs Samsunspor — 06/12 · 14:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 3.5 córners de Samsunspor** @ **1.60** (Unibet) · prob 57% vs casas 57% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.03 - 0.96)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 54%  
+Marcadores: 2-0 10% · 1-1 10% · 2-1 10% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Besiktas ✅➖✅✅➖ | Samsunspor ❌❌✅❌✅  
+• H2H: 10 desde 2005: 4V-4E-2D · 2.4 goles/partido · +2.5 en 40%  
+• Bajas: Besiktas: sin bajas; Samsunspor: 0 fuera, 2 duda  
+• Favorito de las casas: Besiktas @ 1.26  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.4: total +9.5 58% · Besiktas +5.5 64% · Samsunspor +4.5 27%  
+Tarjetas 1.7 - 2.7: total +4.5 45% · Besiktas +2.5 25% · Samsunspor +2.5 50%  
+Faltas 12.0 - 14.6: total +26.5 49% · Besiktas +13.5 32% · Samsunspor +13.5 59%  
+Tiros a puerta 7.3 - 2.9: total +9.5 55% · Besiktas +5.5 70% · Samsunspor +4.5 18%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Samsunspor → prob. 47%, cuota justa 2.15 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Samsunspor + Menos de 13.5 faltas de Besiktas + Más de 2.5 goles → prob. 18%, cuota justa 5.61  
+
+## Besiktas vs Samsunspor — 06/12 · 14:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 5.5 córners de Besiktas** @ **1.43** (Unibet) · prob 64% vs casas 64% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.03 - 0.96)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 54%  
+Marcadores: 2-0 10% · 1-1 10% · 2-1 10% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Besiktas ✅➖✅✅➖ | Samsunspor ❌❌✅❌✅  
+• H2H: 10 desde 2005: 4V-4E-2D · 2.4 goles/partido · +2.5 en 40%  
+• Bajas: Besiktas: sin bajas; Samsunspor: 0 fuera, 2 duda  
+• Favorito de las casas: Besiktas @ 1.26  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.4: total +9.5 58% · Besiktas +5.5 64% · Samsunspor +4.5 27%  
+Tarjetas 1.7 - 2.7: total +4.5 45% · Besiktas +2.5 25% · Samsunspor +2.5 50%  
+Faltas 12.0 - 14.6: total +26.5 49% · Besiktas +13.5 32% · Samsunspor +13.5 59%  
+Tiros a puerta 7.3 - 2.9: total +9.5 55% · Besiktas +5.5 70% · Samsunspor +4.5 18%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Samsunspor → prob. 47%, cuota justa 2.15 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Samsunspor + Menos de 13.5 faltas de Besiktas + Más de 2.5 goles → prob. 18%, cuota justa 5.61  
+
+## Besiktas vs Samsunspor — 06/12 · 14:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 8.5 córners de Besiktas** @ **1.38** (Unibet) · prob 68% vs casas 67% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.03 - 0.96)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 54%  
+Marcadores: 2-0 10% · 1-1 10% · 2-1 10% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Besiktas ✅➖✅✅➖ | Samsunspor ❌❌✅❌✅  
+• H2H: 10 desde 2005: 4V-4E-2D · 2.4 goles/partido · +2.5 en 40%  
+• Bajas: Besiktas: sin bajas; Samsunspor: 0 fuera, 2 duda  
+• Favorito de las casas: Besiktas @ 1.26  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.4: total +9.5 58% · Besiktas +5.5 64% · Samsunspor +4.5 27%  
+Tarjetas 1.7 - 2.7: total +4.5 45% · Besiktas +2.5 25% · Samsunspor +2.5 50%  
+Faltas 12.0 - 14.6: total +26.5 49% · Besiktas +13.5 32% · Samsunspor +13.5 59%  
+Tiros a puerta 7.3 - 2.9: total +9.5 55% · Besiktas +5.5 70% · Samsunspor +4.5 18%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Samsunspor → prob. 47%, cuota justa 2.15 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Samsunspor + Menos de 13.5 faltas de Besiktas + Más de 2.5 goles → prob. 18%, cuota justa 5.61  
+
+## Genclerbirligi vs Eyupspor — 06/12 · 14:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 2.5 córners de Eyupspor** @ **1.46** (Unibet) · prob 64% vs casas 63% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.76 - 0.87)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 1-1 12% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Genclerbirligi ❌✅❌✅❌ | Eyupspor ❌❌❌❌❌  
+• H2H: 2 desde 2025: 1V-0E-1D · 1.0 goles/partido · +2.5 en 0%  
+• Bajas: Genclerbirligi: 2 fuera, 5 duda (Dimitrios Goutas, Kevin Rodrigues); Eyupspor: 0 fuera, 1 duda  
+• Favorito de las casas: Genclerbirligi @ 1.44  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.6: total +9.5 57% · Genclerbirligi +5.5 60% · Eyupspor +4.5 31%  
+Tarjetas 1.8 - 2.7: total +4.5 45% · Genclerbirligi +2.5 26% · Eyupspor +2.5 50%  
+Faltas 14.6 - 10.9: total +26.5 41% · Genclerbirligi +13.5 58% · Eyupspor +13.5 22%  
+Tiros a puerta 6.0 - 3.0: total +9.5 41% · Genclerbirligi +5.5 53% · Eyupspor +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Genclerbirligi → prob. 47%, cuota justa 2.13 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Genclerbirligi + Menos de 4.5 córners de Eyupspor → prob. 34%, cuota justa 2.96  
+
+## Genclerbirligi vs Eyupspor — 06/12 · 14:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 4.5 córners de Eyupspor** @ **1.34** (Unibet) · prob 69% vs casas 68% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.76 - 0.87)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 1-1 12% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Genclerbirligi ❌✅❌✅❌ | Eyupspor ❌❌❌❌❌  
+• H2H: 2 desde 2025: 1V-0E-1D · 1.0 goles/partido · +2.5 en 0%  
+• Bajas: Genclerbirligi: 2 fuera, 5 duda (Dimitrios Goutas, Kevin Rodrigues); Eyupspor: 0 fuera, 1 duda  
+• Favorito de las casas: Genclerbirligi @ 1.44  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.6: total +9.5 57% · Genclerbirligi +5.5 60% · Eyupspor +4.5 31%  
+Tarjetas 1.8 - 2.7: total +4.5 45% · Genclerbirligi +2.5 26% · Eyupspor +2.5 50%  
+Faltas 14.6 - 10.9: total +26.5 41% · Genclerbirligi +13.5 58% · Eyupspor +13.5 22%  
+Tiros a puerta 6.0 - 3.0: total +9.5 41% · Genclerbirligi +5.5 53% · Eyupspor +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Genclerbirligi → prob. 47%, cuota justa 2.13 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Genclerbirligi + Menos de 4.5 córners de Eyupspor → prob. 34%, cuota justa 2.96  
+
+## Genclerbirligi vs Eyupspor — 06/12 · 14:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 10.5 córners** @ **2.40** (Unibet) · prob 42% vs casas 38% · ventaja -0%
+
+- ❌ Valor: ventaja -0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.76 - 0.87)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 1-1 12% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Genclerbirligi ❌✅❌✅❌ | Eyupspor ❌❌❌❌❌  
+• H2H: 2 desde 2025: 1V-0E-1D · 1.0 goles/partido · +2.5 en 0%  
+• Bajas: Genclerbirligi: 2 fuera, 5 duda (Dimitrios Goutas, Kevin Rodrigues); Eyupspor: 0 fuera, 1 duda  
+• Favorito de las casas: Genclerbirligi @ 1.44  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.6: total +9.5 57% · Genclerbirligi +5.5 60% · Eyupspor +4.5 31%  
+Tarjetas 1.8 - 2.7: total +4.5 45% · Genclerbirligi +2.5 26% · Eyupspor +2.5 50%  
+Faltas 14.6 - 10.9: total +26.5 41% · Genclerbirligi +13.5 58% · Eyupspor +13.5 22%  
+Tiros a puerta 6.0 - 3.0: total +9.5 41% · Genclerbirligi +5.5 53% · Eyupspor +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Genclerbirligi → prob. 47%, cuota justa 2.13 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Genclerbirligi + Menos de 4.5 córners de Eyupspor → prob. 34%, cuota justa 2.96  
+
+## Genclerbirligi vs Eyupspor — 06/12 · 14:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 11.5 córners** @ **1.30** (Unibet) · prob 68% vs casas 70% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.76 - 0.87)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 1-1 12% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Genclerbirligi ❌✅❌✅❌ | Eyupspor ❌❌❌❌❌  
+• H2H: 2 desde 2025: 1V-0E-1D · 1.0 goles/partido · +2.5 en 0%  
+• Bajas: Genclerbirligi: 2 fuera, 5 duda (Dimitrios Goutas, Kevin Rodrigues); Eyupspor: 0 fuera, 1 duda  
+• Favorito de las casas: Genclerbirligi @ 1.44  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.6: total +9.5 57% · Genclerbirligi +5.5 60% · Eyupspor +4.5 31%  
+Tarjetas 1.8 - 2.7: total +4.5 45% · Genclerbirligi +2.5 26% · Eyupspor +2.5 50%  
+Faltas 14.6 - 10.9: total +26.5 41% · Genclerbirligi +13.5 58% · Eyupspor +13.5 22%  
+Tiros a puerta 6.0 - 3.0: total +9.5 41% · Genclerbirligi +5.5 53% · Eyupspor +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Genclerbirligi → prob. 47%, cuota justa 2.13 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Genclerbirligi + Menos de 4.5 córners de Eyupspor → prob. 34%, cuota justa 2.96  
+
+## Genclerbirligi vs Eyupspor — 06/12 · 14:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 6.5 córners de Genclerbirligi** @ **2.28** (Unibet) · prob 44% vs casas 40% · ventaja -0%
+
+- ❌ Valor: ventaja -0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.76 - 0.87)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 1-1 12% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Genclerbirligi ❌✅❌✅❌ | Eyupspor ❌❌❌❌❌  
+• H2H: 2 desde 2025: 1V-0E-1D · 1.0 goles/partido · +2.5 en 0%  
+• Bajas: Genclerbirligi: 2 fuera, 5 duda (Dimitrios Goutas, Kevin Rodrigues); Eyupspor: 0 fuera, 1 duda  
+• Favorito de las casas: Genclerbirligi @ 1.44  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.6: total +9.5 57% · Genclerbirligi +5.5 60% · Eyupspor +4.5 31%  
+Tarjetas 1.8 - 2.7: total +4.5 45% · Genclerbirligi +2.5 26% · Eyupspor +2.5 50%  
+Faltas 14.6 - 10.9: total +26.5 41% · Genclerbirligi +13.5 58% · Eyupspor +13.5 22%  
+Tiros a puerta 6.0 - 3.0: total +9.5 41% · Genclerbirligi +5.5 53% · Eyupspor +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Genclerbirligi → prob. 47%, cuota justa 2.13 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Genclerbirligi + Menos de 4.5 córners de Eyupspor → prob. 34%, cuota justa 2.96  
+
+## Genclerbirligi vs Eyupspor — 06/12 · 14:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 6.5 córners de Genclerbirligi** @ **1.54** (Unibet) · prob 56% vs casas 60% · ventaja -14%
+
+- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.76 - 0.87)  
 1 55% · X 26% · 2 19%  
