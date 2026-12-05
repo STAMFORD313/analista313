@@ -1,24 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 05/12/2026 10:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 10:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Legion vs Radahn — 05/12 · 10:24
+## cl1vlind vs RuBIX — 05/12 · 10:58
 
-👀 candidata · 🎮⚽ FC 27 · Volta World Cup B · **Gana Radahn** @ **1.24** (cuota justa (sin casa)) · prob 80% vs casas 80% · ventaja +0%
+👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana cl1vlind** @ **2.90** (Unibet) · prob 37% vs casas 30% · ventaja +6%
 
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 92.499 partidos)  
-Goles esperados: Legion 2.24 · Radahn 4.59  
-Ganador: Legion 9% · empate 11% · Radahn 80%  
-Total: más de 6.5 goles 52% · menos 48%  
-Hándicap Radahn: −1.5 62% · −2.5 47%  
+📊 **Escenarios** (Poisson por jugador, 92.529 partidos)  
+Goles esperados: cl1vlind 2.82 · RuBIX 2.93  
+Ganador: cl1vlind 37% · empate 20% · RuBIX 44%  
+Total: más de 5.5 goles 51% · menos 49%  
+Hándicap RuBIX: −1.5 28% · −2.5 15%  
 🔎 **Claves**  
-• Forma: Legion ✅➖❌❌❌ | Radahn ❌❌➖✅➖  
-• Partidos: Legion 1756 | Radahn 1335  
-• Liga: Volta World Cup B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+• Forma: cl1vlind ❌✅✅❌✅ | RuBIX ➖❌❌❌❌  
+• Partidos: cl1vlind 1102 | RuBIX 653  
+• Liga: Champions League AFC  
+• Unibet: 1 2.90 · X 5.00 · 2 1.68 (sin margen 30%/18%/52%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.90 (+6%) · Paf España 2.90 (+6%)  
 
 ## Loka vs spirtes — 05/12 · 11:32
 
