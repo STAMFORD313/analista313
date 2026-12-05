@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 05/12/2026 14:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Cracovia vs Widzew Lodz — 05/12 · 14:45
-
-👀 candidata · 🇵🇱 Ekstraklasa · **Gana Widzew Lodz** @ **3.00** (Bet365) · prob 31% vs casas 31% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.50 - 1.20)  
-1 43% · X 27% · 2 30%  
-1X 70% · X2 57% · 12 73%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Cracovia ❌❌❌✅✅ | Widzew Lodz ➖❌✅❌✅  
-• H2H: 11 desde 2013: 2V-5E-4D · 2.3 goles/partido · +2.5 en 27%  
-• Bajas: Cracovia: sin bajas; Widzew Lodz: sin bajas  
-• Favorito de las casas: Cracovia @ 2.20  
+Actualizado 05/12/2026 14:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Monza vs Como — 05/12 · 15:00
 
@@ -10951,6 +10933,7 @@ Faltas 8.4 - 12.9: total +21.5 47% · Ajax +10.5 23% · Utrecht +11.5 63%
 Tiros a puerta 7.8 - 3.8: total +10.5 59% · Ajax +5.5 75% · Utrecht +5.5 20%  
 🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Utrecht + Menos de 10.5 faltas de Ajax + Menos de 4.5 córners de Utrecht → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 5.5 tiros a puerta de Utrecht + Menos de 10.5 faltas de Ajax + Menos de 4.5 córners de Utrecht + Menos de 2.5 tarjetas de Utrecht + Más de 2.5 goles → prob. 19%, cuota justa 5.28  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Utrecht + Menos de 2.5 tarjetas de Utrecht): cuota Unibet aprox. 1.82 (producto de piernas) · prob. 49% · ventaja -10%  
 
 ## Go Ahead Eagles vs Twente — 06/12 · 14:30
 
@@ -10976,6 +10959,319 @@ Faltas 8.6 - 11.1: total +21.5 34% · Go Ahead Eagles +10.5 25% · Twente +11.5 
 Tiros a puerta 4.9 - 6.0: total +10.5 52% · Go Ahead Eagles +5.5 37% · Twente +5.5 54%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Twente + Menos de 10.5 faltas de Go Ahead Eagles + Más de 4.5 córners de Twente → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Twente + Menos de 10.5 faltas de Go Ahead Eagles + Más de 4.5 córners de Twente + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Más de 2.5 goles → prob. 15%, cuota justa 6.86  
+🎯 No simulada (con cuota: Más de 4.5 córners de Twente + Más de 2.5 goles): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 39% · ventaja -26%  
+
+## Ajax vs Utrecht — 06/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 9.5 córners de Ajax** @ **1.19** (Unibet) · prob 78% vs casas 78% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.14 - 1.15)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 85% · +2.5 64% · +3.5 42% · Ambos marcan 61%  
+Marcadores: 2-1 10% · 1-1 10% · 2-0 9% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Ajax ✅✅➖✅➖ | Utrecht ➖❌❌❌✅  
+• H2H: 41 desde 2005: 18V-9E-14D · 3.0 goles/partido · +2.5 en 54%  
+• Bajas: Ajax: 1 fuera, 4 duda (Anton Gaaei); Utrecht: 4 fuera, 3 duda (Dani de Wit, Victor Jensen, Noah Ohio)  
+• Favorito de las casas: Ajax @ 1.34  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.5: total +10.5 47% · Ajax +5.5 63% · Utrecht +4.5 28%  
+Tarjetas 1.1 - 1.9: total +3.5 37% · Ajax +1.5 31% · Utrecht +2.5 31%  
+Faltas 8.4 - 12.9: total +21.5 47% · Ajax +10.5 23% · Utrecht +11.5 63%  
+Tiros a puerta 7.8 - 3.8: total +10.5 59% · Ajax +5.5 75% · Utrecht +5.5 20%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Utrecht + Menos de 10.5 faltas de Ajax + Menos de 4.5 córners de Utrecht → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Utrecht + Menos de 10.5 faltas de Ajax + Menos de 4.5 córners de Utrecht + Menos de 2.5 tarjetas de Utrecht + Más de 2.5 goles → prob. 19%, cuota justa 5.28  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Utrecht + Menos de 2.5 tarjetas de Utrecht): cuota Unibet aprox. 1.82 (producto de piernas) · prob. 49% · ventaja -10%  
+
+## Ajax vs Utrecht — 06/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 5.5 córners de Ajax** @ **1.50** (Unibet) · prob 62% vs casas 61% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.14 - 1.15)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 85% · +2.5 64% · +3.5 42% · Ambos marcan 61%  
+Marcadores: 2-1 10% · 1-1 10% · 2-0 9% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Ajax ✅✅➖✅➖ | Utrecht ➖❌❌❌✅  
+• H2H: 41 desde 2005: 18V-9E-14D · 3.0 goles/partido · +2.5 en 54%  
+• Bajas: Ajax: 1 fuera, 4 duda (Anton Gaaei); Utrecht: 4 fuera, 3 duda (Dani de Wit, Victor Jensen, Noah Ohio)  
+• Favorito de las casas: Ajax @ 1.34  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.5: total +10.5 47% · Ajax +5.5 63% · Utrecht +4.5 28%  
+Tarjetas 1.1 - 1.9: total +3.5 37% · Ajax +1.5 31% · Utrecht +2.5 31%  
+Faltas 8.4 - 12.9: total +21.5 47% · Ajax +10.5 23% · Utrecht +11.5 63%  
+Tiros a puerta 7.8 - 3.8: total +10.5 59% · Ajax +5.5 75% · Utrecht +5.5 20%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Utrecht + Menos de 10.5 faltas de Ajax + Menos de 4.5 córners de Utrecht → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Utrecht + Menos de 10.5 faltas de Ajax + Menos de 4.5 córners de Utrecht + Menos de 2.5 tarjetas de Utrecht + Más de 2.5 goles → prob. 19%, cuota justa 5.28  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Utrecht + Menos de 2.5 tarjetas de Utrecht): cuota Unibet aprox. 1.82 (producto de piernas) · prob. 49% · ventaja -10%  
+
+## Ajax vs Utrecht — 06/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 8.5 córners** @ **1.38** (Unibet) · prob 68% vs casas 67% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.14 - 1.15)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 85% · +2.5 64% · +3.5 42% · Ambos marcan 61%  
+Marcadores: 2-1 10% · 1-1 10% · 2-0 9% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Ajax ✅✅➖✅➖ | Utrecht ➖❌❌❌✅  
+• H2H: 41 desde 2005: 18V-9E-14D · 3.0 goles/partido · +2.5 en 54%  
+• Bajas: Ajax: 1 fuera, 4 duda (Anton Gaaei); Utrecht: 4 fuera, 3 duda (Dani de Wit, Victor Jensen, Noah Ohio)  
+• Favorito de las casas: Ajax @ 1.34  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.5: total +10.5 47% · Ajax +5.5 63% · Utrecht +4.5 28%  
+Tarjetas 1.1 - 1.9: total +3.5 37% · Ajax +1.5 31% · Utrecht +2.5 31%  
+Faltas 8.4 - 12.9: total +21.5 47% · Ajax +10.5 23% · Utrecht +11.5 63%  
+Tiros a puerta 7.8 - 3.8: total +10.5 59% · Ajax +5.5 75% · Utrecht +5.5 20%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Utrecht + Menos de 10.5 faltas de Ajax + Menos de 4.5 córners de Utrecht → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Utrecht + Menos de 10.5 faltas de Ajax + Menos de 4.5 córners de Utrecht + Menos de 2.5 tarjetas de Utrecht + Más de 2.5 goles → prob. 19%, cuota justa 5.28  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Utrecht + Menos de 2.5 tarjetas de Utrecht): cuota Unibet aprox. 1.82 (producto de piernas) · prob. 49% · ventaja -10%  
+
+## Ajax vs Utrecht — 06/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 13.5 córners** @ **1.16** (Unibet) · prob 80% vs casas 79% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.14 - 1.15)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 85% · +2.5 64% · +3.5 42% · Ambos marcan 61%  
+Marcadores: 2-1 10% · 1-1 10% · 2-0 9% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Ajax ✅✅➖✅➖ | Utrecht ➖❌❌❌✅  
+• H2H: 41 desde 2005: 18V-9E-14D · 3.0 goles/partido · +2.5 en 54%  
+• Bajas: Ajax: 1 fuera, 4 duda (Anton Gaaei); Utrecht: 4 fuera, 3 duda (Dani de Wit, Victor Jensen, Noah Ohio)  
+• Favorito de las casas: Ajax @ 1.34  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.5: total +10.5 47% · Ajax +5.5 63% · Utrecht +4.5 28%  
+Tarjetas 1.1 - 1.9: total +3.5 37% · Ajax +1.5 31% · Utrecht +2.5 31%  
+Faltas 8.4 - 12.9: total +21.5 47% · Ajax +10.5 23% · Utrecht +11.5 63%  
+Tiros a puerta 7.8 - 3.8: total +10.5 59% · Ajax +5.5 75% · Utrecht +5.5 20%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Utrecht + Menos de 10.5 faltas de Ajax + Menos de 4.5 córners de Utrecht → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Utrecht + Menos de 10.5 faltas de Ajax + Menos de 4.5 córners de Utrecht + Menos de 2.5 tarjetas de Utrecht + Más de 2.5 goles → prob. 19%, cuota justa 5.28  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Utrecht + Menos de 2.5 tarjetas de Utrecht): cuota Unibet aprox. 1.82 (producto de piernas) · prob. 49% · ventaja -10%  
+
+## Ajax vs Utrecht — 06/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 5.5 córners de Utrecht** @ **1.14** (Unibet) · prob 82% vs casas 80% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.14 - 1.15)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 85% · +2.5 64% · +3.5 42% · Ambos marcan 61%  
+Marcadores: 2-1 10% · 1-1 10% · 2-0 9% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Ajax ✅✅➖✅➖ | Utrecht ➖❌❌❌✅  
+• H2H: 41 desde 2005: 18V-9E-14D · 3.0 goles/partido · +2.5 en 54%  
+• Bajas: Ajax: 1 fuera, 4 duda (Anton Gaaei); Utrecht: 4 fuera, 3 duda (Dani de Wit, Victor Jensen, Noah Ohio)  
+• Favorito de las casas: Ajax @ 1.34  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.5: total +10.5 47% · Ajax +5.5 63% · Utrecht +4.5 28%  
+Tarjetas 1.1 - 1.9: total +3.5 37% · Ajax +1.5 31% · Utrecht +2.5 31%  
+Faltas 8.4 - 12.9: total +21.5 47% · Ajax +10.5 23% · Utrecht +11.5 63%  
+Tiros a puerta 7.8 - 3.8: total +10.5 59% · Ajax +5.5 75% · Utrecht +5.5 20%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Utrecht + Menos de 10.5 faltas de Ajax + Menos de 4.5 córners de Utrecht → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Utrecht + Menos de 10.5 faltas de Ajax + Menos de 4.5 córners de Utrecht + Menos de 2.5 tarjetas de Utrecht + Más de 2.5 goles → prob. 19%, cuota justa 5.28  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Utrecht + Menos de 2.5 tarjetas de Utrecht): cuota Unibet aprox. 1.82 (producto de piernas) · prob. 49% · ventaja -10%  
+
+## Ajax vs Utrecht — 06/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 1.5 córners de Utrecht** @ **1.15** (Unibet) · prob 81% vs casas 79% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.14 - 1.15)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 85% · +2.5 64% · +3.5 42% · Ambos marcan 61%  
+Marcadores: 2-1 10% · 1-1 10% · 2-0 9% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Ajax ✅✅➖✅➖ | Utrecht ➖❌❌❌✅  
+• H2H: 41 desde 2005: 18V-9E-14D · 3.0 goles/partido · +2.5 en 54%  
+• Bajas: Ajax: 1 fuera, 4 duda (Anton Gaaei); Utrecht: 4 fuera, 3 duda (Dani de Wit, Victor Jensen, Noah Ohio)  
+• Favorito de las casas: Ajax @ 1.34  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.5: total +10.5 47% · Ajax +5.5 63% · Utrecht +4.5 28%  
+Tarjetas 1.1 - 1.9: total +3.5 37% · Ajax +1.5 31% · Utrecht +2.5 31%  
+Faltas 8.4 - 12.9: total +21.5 47% · Ajax +10.5 23% · Utrecht +11.5 63%  
+Tiros a puerta 7.8 - 3.8: total +10.5 59% · Ajax +5.5 75% · Utrecht +5.5 20%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Utrecht + Menos de 10.5 faltas de Ajax + Menos de 4.5 córners de Utrecht → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Utrecht + Menos de 10.5 faltas de Ajax + Menos de 4.5 córners de Utrecht + Menos de 2.5 tarjetas de Utrecht + Más de 2.5 goles → prob. 19%, cuota justa 5.28  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Utrecht + Menos de 2.5 tarjetas de Utrecht): cuota Unibet aprox. 1.82 (producto de piernas) · prob. 49% · ventaja -10%  
+
+## Go Ahead Eagles vs Twente — 06/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 3.5 córners de Twente** @ **1.19** (Unibet) · prob 78% vs casas 77% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.46 - 1.64)  
+1 21% · X 27% · 2 52%  
+1X 48% · X2 79% · 12 73%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Go Ahead Eagles ✅❌✅❌❌ | Twente ✅✅➖✅✅  
+• H2H: 16 desde 2013: 3V-3E-10D · 3.2 goles/partido · +2.5 en 69%  
+• Bajas: Go Ahead Eagles: 1 fuera, 2 duda (Pim Saathof); Twente: 0 fuera, 4 duda  
+• Favorito de las casas: Twente @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 6.0: total +10.5 53% · Go Ahead Eagles +5.5 37% · Twente +4.5 66%  
+Tarjetas 1.5 - 1.4: total +3.5 32% · Go Ahead Eagles +1.5 43% · Twente +2.5 17%  
+Faltas 8.6 - 11.1: total +21.5 34% · Go Ahead Eagles +10.5 25% · Twente +11.5 43%  
+Tiros a puerta 4.9 - 6.0: total +10.5 52% · Go Ahead Eagles +5.5 37% · Twente +5.5 54%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Twente + Menos de 10.5 faltas de Go Ahead Eagles + Más de 4.5 córners de Twente → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Twente + Menos de 10.5 faltas de Go Ahead Eagles + Más de 4.5 córners de Twente + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Más de 2.5 goles → prob. 15%, cuota justa 6.86  
+🎯 No simulada (con cuota: Más de 4.5 córners de Twente + Más de 2.5 goles): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 39% · ventaja -26%  
+
+## Go Ahead Eagles vs Twente — 06/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 8.5 córners de Twente** @ **1.18** (Unibet) · prob 79% vs casas 78% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.46 - 1.64)  
+1 21% · X 27% · 2 52%  
+1X 48% · X2 79% · 12 73%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Go Ahead Eagles ✅❌✅❌❌ | Twente ✅✅➖✅✅  
+• H2H: 16 desde 2013: 3V-3E-10D · 3.2 goles/partido · +2.5 en 69%  
+• Bajas: Go Ahead Eagles: 1 fuera, 2 duda (Pim Saathof); Twente: 0 fuera, 4 duda  
+• Favorito de las casas: Twente @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 6.0: total +10.5 53% · Go Ahead Eagles +5.5 37% · Twente +4.5 66%  
+Tarjetas 1.5 - 1.4: total +3.5 32% · Go Ahead Eagles +1.5 43% · Twente +2.5 17%  
+Faltas 8.6 - 11.1: total +21.5 34% · Go Ahead Eagles +10.5 25% · Twente +11.5 43%  
+Tiros a puerta 4.9 - 6.0: total +10.5 52% · Go Ahead Eagles +5.5 37% · Twente +5.5 54%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Twente + Menos de 10.5 faltas de Go Ahead Eagles + Más de 4.5 córners de Twente → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Twente + Menos de 10.5 faltas de Go Ahead Eagles + Más de 4.5 córners de Twente + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Más de 2.5 goles → prob. 15%, cuota justa 6.86  
+🎯 No simulada (con cuota: Más de 4.5 córners de Twente + Más de 2.5 goles): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 39% · ventaja -26%  
+
+## Go Ahead Eagles vs Twente — 06/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 5.5 córners de Go Ahead Eagles** @ **3.15** (Unibet) · prob 33% vs casas 29% · ventaja +4%
+
+- ❌ Valor: ventaja +4% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.46 - 1.64)  
+1 21% · X 27% · 2 52%  
+1X 48% · X2 79% · 12 73%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Go Ahead Eagles ✅❌✅❌❌ | Twente ✅✅➖✅✅  
+• H2H: 16 desde 2013: 3V-3E-10D · 3.2 goles/partido · +2.5 en 69%  
+• Bajas: Go Ahead Eagles: 1 fuera, 2 duda (Pim Saathof); Twente: 0 fuera, 4 duda  
+• Favorito de las casas: Twente @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 6.0: total +10.5 53% · Go Ahead Eagles +5.5 37% · Twente +4.5 66%  
+Tarjetas 1.5 - 1.4: total +3.5 32% · Go Ahead Eagles +1.5 43% · Twente +2.5 17%  
+Faltas 8.6 - 11.1: total +21.5 34% · Go Ahead Eagles +10.5 25% · Twente +11.5 43%  
+Tiros a puerta 4.9 - 6.0: total +10.5 52% · Go Ahead Eagles +5.5 37% · Twente +5.5 54%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Twente + Menos de 10.5 faltas de Go Ahead Eagles + Más de 4.5 córners de Twente → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Twente + Menos de 10.5 faltas de Go Ahead Eagles + Más de 4.5 córners de Twente + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Más de 2.5 goles → prob. 15%, cuota justa 6.86  
+🎯 No simulada (con cuota: Más de 4.5 córners de Twente + Más de 2.5 goles): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 39% · ventaja -26%  
+
+## Go Ahead Eagles vs Twente — 06/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 6.5 córners de Go Ahead Eagles** @ **1.14** (Unibet) · prob 77% vs casas 80% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.46 - 1.64)  
+1 21% · X 27% · 2 52%  
+1X 48% · X2 79% · 12 73%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Go Ahead Eagles ✅❌✅❌❌ | Twente ✅✅➖✅✅  
+• H2H: 16 desde 2013: 3V-3E-10D · 3.2 goles/partido · +2.5 en 69%  
+• Bajas: Go Ahead Eagles: 1 fuera, 2 duda (Pim Saathof); Twente: 0 fuera, 4 duda  
+• Favorito de las casas: Twente @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 6.0: total +10.5 53% · Go Ahead Eagles +5.5 37% · Twente +4.5 66%  
+Tarjetas 1.5 - 1.4: total +3.5 32% · Go Ahead Eagles +1.5 43% · Twente +2.5 17%  
+Faltas 8.6 - 11.1: total +21.5 34% · Go Ahead Eagles +10.5 25% · Twente +11.5 43%  
+Tiros a puerta 4.9 - 6.0: total +10.5 52% · Go Ahead Eagles +5.5 37% · Twente +5.5 54%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Twente + Menos de 10.5 faltas de Go Ahead Eagles + Más de 4.5 córners de Twente → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Twente + Menos de 10.5 faltas de Go Ahead Eagles + Más de 4.5 córners de Twente + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Más de 2.5 goles → prob. 15%, cuota justa 6.86  
+🎯 No simulada (con cuota: Más de 4.5 córners de Twente + Más de 2.5 goles): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 39% · ventaja -26%  
+
+## Go Ahead Eagles vs Twente — 06/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 10.5 córners** @ **2.02** (Unibet) · prob 49% vs casas 45% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.46 - 1.64)  
+1 21% · X 27% · 2 52%  
+1X 48% · X2 79% · 12 73%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Go Ahead Eagles ✅❌✅❌❌ | Twente ✅✅➖✅✅  
+• H2H: 16 desde 2013: 3V-3E-10D · 3.2 goles/partido · +2.5 en 69%  
+• Bajas: Go Ahead Eagles: 1 fuera, 2 duda (Pim Saathof); Twente: 0 fuera, 4 duda  
+• Favorito de las casas: Twente @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 6.0: total +10.5 53% · Go Ahead Eagles +5.5 37% · Twente +4.5 66%  
+Tarjetas 1.5 - 1.4: total +3.5 32% · Go Ahead Eagles +1.5 43% · Twente +2.5 17%  
+Faltas 8.6 - 11.1: total +21.5 34% · Go Ahead Eagles +10.5 25% · Twente +11.5 43%  
+Tiros a puerta 4.9 - 6.0: total +10.5 52% · Go Ahead Eagles +5.5 37% · Twente +5.5 54%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Twente + Menos de 10.5 faltas de Go Ahead Eagles + Más de 4.5 córners de Twente → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Twente + Menos de 10.5 faltas de Go Ahead Eagles + Más de 4.5 córners de Twente + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Más de 2.5 goles → prob. 15%, cuota justa 6.86  
+🎯 No simulada (con cuota: Más de 4.5 córners de Twente + Más de 2.5 goles): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 39% · ventaja -26%  
+
+## Go Ahead Eagles vs Twente — 06/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 13.5 córners** @ **1.15** (Unibet) · prob 78% vs casas 79% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.46 - 1.64)  
+1 21% · X 27% · 2 52%  
+1X 48% · X2 79% · 12 73%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Go Ahead Eagles ✅❌✅❌❌ | Twente ✅✅➖✅✅  
+• H2H: 16 desde 2013: 3V-3E-10D · 3.2 goles/partido · +2.5 en 69%  
+• Bajas: Go Ahead Eagles: 1 fuera, 2 duda (Pim Saathof); Twente: 0 fuera, 4 duda  
+• Favorito de las casas: Twente @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 6.0: total +10.5 53% · Go Ahead Eagles +5.5 37% · Twente +4.5 66%  
+Tarjetas 1.5 - 1.4: total +3.5 32% · Go Ahead Eagles +1.5 43% · Twente +2.5 17%  
+Faltas 8.6 - 11.1: total +21.5 34% · Go Ahead Eagles +10.5 25% · Twente +11.5 43%  
+Tiros a puerta 4.9 - 6.0: total +10.5 52% · Go Ahead Eagles +5.5 37% · Twente +5.5 54%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Twente + Menos de 10.5 faltas de Go Ahead Eagles + Más de 4.5 córners de Twente → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Twente + Menos de 10.5 faltas de Go Ahead Eagles + Más de 4.5 córners de Twente + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Más de 2.5 goles → prob. 15%, cuota justa 6.86  
+🎯 No simulada (con cuota: Más de 4.5 córners de Twente + Más de 2.5 goles): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 39% · ventaja -26%  
 
 ## Pogon Szczecin vs Gornik Zabrze — 06/12 · 14:45
 
