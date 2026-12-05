@@ -1,31 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 05/12/2026 11:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Konyaspor vs Gaziantep — 05/12 · 11:30
-
-👀 candidata · 🇹🇷 Süper Lig · **Menos de 2.5 goles** @ **2.00** (Bet365) · prob 48% vs casas 48% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ goles» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.44 - 1.09)  
-1 47% · X 28% · 2 24%  
-1X 76% · X2 53% · 12 72%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Konyaspor ✅❌❌❌✅ | Gaziantep ❌❌❌❌❌  
-• H2H: 14 desde 2019: 5V-4E-5D · 2.4 goles/partido · +2.5 en 43%  
-• Bajas: Konyaspor: 1 fuera, 0 duda (Adil Demirbag); Gaziantep: 0 fuera, 1 duda  
-• Favorito de las casas: Konyaspor @ 1.90  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 3.7: total +9.5 42% · Konyaspor +5.5 43% · Gaziantep +4.5 33%  
-Tarjetas 2.1 - 2.5: total +4.5 48% · Konyaspor +2.5 34% · Gaziantep +2.5 46%  
-Faltas 14.2 - 12.6: total +26.5 51% · Konyaspor +13.5 55% · Gaziantep +13.5 39%  
-Tiros a puerta 4.7 - 3.5: total +9.5 31% · Konyaspor +5.5 33% · Gaziantep +4.5 28%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Gaziantep + Menos de 4.5 córners de Gaziantep + Menos de 2.5 tarjetas de Konyaspor → prob. 34%, cuota justa 2.92 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Gaziantep + Menos de 4.5 córners de Gaziantep + Menos de 2.5 tarjetas de Konyaspor + Menos de 13.5 faltas de Gaziantep → prob. 21%, cuota justa 4.75  
+Actualizado 05/12/2026 11:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kaiserslautern vs Greuther Furth — 05/12 · 13:00
 
