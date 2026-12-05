@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 05/12/2026 12:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 12:45 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kaiserslautern vs Greuther Furth — 05/12 · 13:00
 
@@ -10881,6 +10881,163 @@ Faltas 11.3 - 10.7: total +21.5 52% · Heerenveen +10.5 57% · Cambuur +11.5 39%
 Tiros a puerta 6.7 - 4.6: total +10.5 56% · Heerenveen +5.5 63% · Cambuur +5.5 31%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Cambuur + Menos de 5.5 tiros a puerta de Cambuur + Menos de 4.5 córners de Cambuur → prob. 36%, cuota justa 2.78 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Cambuur + Menos de 5.5 tiros a puerta de Cambuur + Menos de 4.5 córners de Cambuur + Más de 2.5 goles + Menos de 11.5 faltas de Cambuur → prob. 14%, cuota justa 7.04  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Cambuur + Menos de 4.5 córners de Cambuur): cuota Unibet aprox. 1.99 (producto de piernas) · prob. 50% · ventaja -1%  
+
+## Heerenveen vs Cambuur — 06/12 · 12:15
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 2.5 córners de Cambuur** @ **1.30** (Unibet) · prob 69% vs casas 70% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.81 - 1.53)  
+1 61% · X 22% · 2 17%  
+1X 83% · X2 39% · 12 78%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 2-1 9% · 1-2 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Heerenveen ✅✅✅✅✅ | Cambuur ✅✅❌✅➖  
+• H2H: 10 desde 2013: 6V-2E-2D · 3.2 goles/partido · +2.5 en 80%  
+• Bajas: Heerenveen: sin bajas; Cambuur: 0 fuera, 1 duda  
+• Favorito de las casas: Heerenveen @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 6.8 - 3.7: total +10.5 47% · Heerenveen +5.5 61% · Cambuur +4.5 32%  
+Tarjetas 1.4 - 1.8: total +3.5 39% · Heerenveen +1.5 41% · Cambuur +2.5 26%  
+Faltas 11.3 - 10.7: total +21.5 52% · Heerenveen +10.5 57% · Cambuur +11.5 39%  
+Tiros a puerta 6.7 - 4.6: total +10.5 56% · Heerenveen +5.5 63% · Cambuur +5.5 31%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Cambuur + Menos de 5.5 tiros a puerta de Cambuur + Menos de 4.5 córners de Cambuur → prob. 36%, cuota justa 2.78 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Cambuur + Menos de 5.5 tiros a puerta de Cambuur + Menos de 4.5 córners de Cambuur + Más de 2.5 goles + Menos de 11.5 faltas de Cambuur → prob. 14%, cuota justa 7.04  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Cambuur + Menos de 4.5 córners de Cambuur): cuota Unibet aprox. 1.99 (producto de piernas) · prob. 50% · ventaja -1%  
+
+## Heerenveen vs Cambuur — 06/12 · 12:15
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 3.5 córners de Cambuur** @ **2.04** (Unibet) · prob 48% vs casas 45% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.81 - 1.53)  
+1 61% · X 22% · 2 17%  
+1X 83% · X2 39% · 12 78%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 2-1 9% · 1-2 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Heerenveen ✅✅✅✅✅ | Cambuur ✅✅❌✅➖  
+• H2H: 10 desde 2013: 6V-2E-2D · 3.2 goles/partido · +2.5 en 80%  
+• Bajas: Heerenveen: sin bajas; Cambuur: 0 fuera, 1 duda  
+• Favorito de las casas: Heerenveen @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 6.8 - 3.7: total +10.5 47% · Heerenveen +5.5 61% · Cambuur +4.5 32%  
+Tarjetas 1.4 - 1.8: total +3.5 39% · Heerenveen +1.5 41% · Cambuur +2.5 26%  
+Faltas 11.3 - 10.7: total +21.5 52% · Heerenveen +10.5 57% · Cambuur +11.5 39%  
+Tiros a puerta 6.7 - 4.6: total +10.5 56% · Heerenveen +5.5 63% · Cambuur +5.5 31%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Cambuur + Menos de 5.5 tiros a puerta de Cambuur + Menos de 4.5 córners de Cambuur → prob. 36%, cuota justa 2.78 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Cambuur + Menos de 5.5 tiros a puerta de Cambuur + Menos de 4.5 córners de Cambuur + Más de 2.5 goles + Menos de 11.5 faltas de Cambuur → prob. 14%, cuota justa 7.04  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Cambuur + Menos de 4.5 córners de Cambuur): cuota Unibet aprox. 1.99 (producto de piernas) · prob. 50% · ventaja -1%  
+
+## Heerenveen vs Cambuur — 06/12 · 12:15
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 6.5 córners de Heerenveen** @ **2.17** (Unibet) · prob 45% vs casas 42% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.81 - 1.53)  
+1 61% · X 22% · 2 17%  
+1X 83% · X2 39% · 12 78%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 2-1 9% · 1-2 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Heerenveen ✅✅✅✅✅ | Cambuur ✅✅❌✅➖  
+• H2H: 10 desde 2013: 6V-2E-2D · 3.2 goles/partido · +2.5 en 80%  
+• Bajas: Heerenveen: sin bajas; Cambuur: 0 fuera, 1 duda  
+• Favorito de las casas: Heerenveen @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 6.8 - 3.7: total +10.5 47% · Heerenveen +5.5 61% · Cambuur +4.5 32%  
+Tarjetas 1.4 - 1.8: total +3.5 39% · Heerenveen +1.5 41% · Cambuur +2.5 26%  
+Faltas 11.3 - 10.7: total +21.5 52% · Heerenveen +10.5 57% · Cambuur +11.5 39%  
+Tiros a puerta 6.7 - 4.6: total +10.5 56% · Heerenveen +5.5 63% · Cambuur +5.5 31%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Cambuur + Menos de 5.5 tiros a puerta de Cambuur + Menos de 4.5 córners de Cambuur → prob. 36%, cuota justa 2.78 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Cambuur + Menos de 5.5 tiros a puerta de Cambuur + Menos de 4.5 córners de Cambuur + Más de 2.5 goles + Menos de 11.5 faltas de Cambuur → prob. 14%, cuota justa 7.04  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Cambuur + Menos de 4.5 córners de Cambuur): cuota Unibet aprox. 1.99 (producto de piernas) · prob. 50% · ventaja -1%  
+
+## Heerenveen vs Cambuur — 06/12 · 12:15
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 8.5 córners de Heerenveen** @ **1.20** (Unibet) · prob 74% vs casas 76% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.81 - 1.53)  
+1 61% · X 22% · 2 17%  
+1X 83% · X2 39% · 12 78%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 2-1 9% · 1-2 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Heerenveen ✅✅✅✅✅ | Cambuur ✅✅❌✅➖  
+• H2H: 10 desde 2013: 6V-2E-2D · 3.2 goles/partido · +2.5 en 80%  
+• Bajas: Heerenveen: sin bajas; Cambuur: 0 fuera, 1 duda  
+• Favorito de las casas: Heerenveen @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 6.8 - 3.7: total +10.5 47% · Heerenveen +5.5 61% · Cambuur +4.5 32%  
+Tarjetas 1.4 - 1.8: total +3.5 39% · Heerenveen +1.5 41% · Cambuur +2.5 26%  
+Faltas 11.3 - 10.7: total +21.5 52% · Heerenveen +10.5 57% · Cambuur +11.5 39%  
+Tiros a puerta 6.7 - 4.6: total +10.5 56% · Heerenveen +5.5 63% · Cambuur +5.5 31%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Cambuur + Menos de 5.5 tiros a puerta de Cambuur + Menos de 4.5 córners de Cambuur → prob. 36%, cuota justa 2.78 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Cambuur + Menos de 5.5 tiros a puerta de Cambuur + Menos de 4.5 córners de Cambuur + Más de 2.5 goles + Menos de 11.5 faltas de Cambuur → prob. 14%, cuota justa 7.04  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Cambuur + Menos de 4.5 córners de Cambuur): cuota Unibet aprox. 1.99 (producto de piernas) · prob. 50% · ventaja -1%  
+
+## Heerenveen vs Cambuur — 06/12 · 12:15
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 8.5 córners** @ **1.38** (Unibet) · prob 68% vs casas 67% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.81 - 1.53)  
+1 61% · X 22% · 2 17%  
+1X 83% · X2 39% · 12 78%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 2-1 9% · 1-2 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Heerenveen ✅✅✅✅✅ | Cambuur ✅✅❌✅➖  
+• H2H: 10 desde 2013: 6V-2E-2D · 3.2 goles/partido · +2.5 en 80%  
+• Bajas: Heerenveen: sin bajas; Cambuur: 0 fuera, 1 duda  
+• Favorito de las casas: Heerenveen @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 6.8 - 3.7: total +10.5 47% · Heerenveen +5.5 61% · Cambuur +4.5 32%  
+Tarjetas 1.4 - 1.8: total +3.5 39% · Heerenveen +1.5 41% · Cambuur +2.5 26%  
+Faltas 11.3 - 10.7: total +21.5 52% · Heerenveen +10.5 57% · Cambuur +11.5 39%  
+Tiros a puerta 6.7 - 4.6: total +10.5 56% · Heerenveen +5.5 63% · Cambuur +5.5 31%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Cambuur + Menos de 5.5 tiros a puerta de Cambuur + Menos de 4.5 córners de Cambuur → prob. 36%, cuota justa 2.78 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Cambuur + Menos de 5.5 tiros a puerta de Cambuur + Menos de 4.5 córners de Cambuur + Más de 2.5 goles + Menos de 11.5 faltas de Cambuur → prob. 14%, cuota justa 7.04  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Cambuur + Menos de 4.5 córners de Cambuur): cuota Unibet aprox. 1.99 (producto de piernas) · prob. 50% · ventaja -1%  
+
+## Heerenveen vs Cambuur — 06/12 · 12:15
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 13.5 córners** @ **1.16** (Unibet) · prob 80% vs casas 79% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.81 - 1.53)  
+1 61% · X 22% · 2 17%  
+1X 83% · X2 39% · 12 78%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 2-1 9% · 1-2 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Heerenveen ✅✅✅✅✅ | Cambuur ✅✅❌✅➖  
+• H2H: 10 desde 2013: 6V-2E-2D · 3.2 goles/partido · +2.5 en 80%  
+• Bajas: Heerenveen: sin bajas; Cambuur: 0 fuera, 1 duda  
+• Favorito de las casas: Heerenveen @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 6.8 - 3.7: total +10.5 47% · Heerenveen +5.5 61% · Cambuur +4.5 32%  
+Tarjetas 1.4 - 1.8: total +3.5 39% · Heerenveen +1.5 41% · Cambuur +2.5 26%  
+Faltas 11.3 - 10.7: total +21.5 52% · Heerenveen +10.5 57% · Cambuur +11.5 39%  
+Tiros a puerta 6.7 - 4.6: total +10.5 56% · Heerenveen +5.5 63% · Cambuur +5.5 31%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Cambuur + Menos de 5.5 tiros a puerta de Cambuur + Menos de 4.5 córners de Cambuur → prob. 36%, cuota justa 2.78 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Cambuur + Menos de 5.5 tiros a puerta de Cambuur + Menos de 4.5 córners de Cambuur + Más de 2.5 goles + Menos de 11.5 faltas de Cambuur → prob. 14%, cuota justa 7.04  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Cambuur + Menos de 4.5 córners de Cambuur): cuota Unibet aprox. 1.99 (producto de piernas) · prob. 50% · ventaja -1%  
 
 ## Genoa vs Torino — 06/12 · 12:30
 
@@ -10906,6 +11063,163 @@ Faltas 11.2 - 13.3: total +22.5 63% · Genoa +10.5 56% · Torino +11.5 67%
 Tiros a puerta 4.6 - 3.5: total +9.5 30% · Genoa +5.5 31% · Torino +4.5 28%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Torino + Más de 11.5 faltas de Torino + Menos de 4.5 córners de Torino → prob. 33%, cuota justa 3.01 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Torino + Más de 11.5 faltas de Torino + Menos de 4.5 córners de Torino + Menos de 2.5 tarjetas de Torino + Menos de 2.5 goles → prob. 12%, cuota justa 8.59  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Torino + Menos de 4.5 córners de Torino + Menos de 2.5 goles): cuota Unibet aprox. 3.32 (producto de piernas) · prob. 31% · ventaja +4%  
+
+## Genoa vs Torino — 06/12 · 12:30
+
+👀 candidata · 🇮🇹 Serie A · **Más de 2.5 córners de Genoa** @ **1.19** (Unibet) · prob 80% vs casas 78% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.17 - 1.14)  
+1 42% · X 29% · 2 29%  
+1X 71% · X2 58% · 12 71%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 1-0 11% · 0-1 11% · 0-0 11%  
+🔎 **Claves**  
+• Forma: Genoa ✅✅❌✅❌ | Torino ❌❌➖❌❌  
+• H2H: 30 desde 2007: 8V-10E-12D · 2.4 goles/partido · +2.5 en 53%  
+• Bajas: Genoa: 3 fuera, 2 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Torino: 1 fuera, 3 duda (Franco Israel)  
+• Favorito de las casas: Genoa @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.0: total +9.5 42% · Genoa +5.5 39% · Torino +4.5 37%  
+Tarjetas 1.7 - 2.2: total +3.5 54% · Genoa +1.5 50% · Torino +2.5 39%  
+Faltas 11.2 - 13.3: total +22.5 63% · Genoa +10.5 56% · Torino +11.5 67%  
+Tiros a puerta 4.6 - 3.5: total +9.5 30% · Genoa +5.5 31% · Torino +4.5 28%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Torino + Más de 11.5 faltas de Torino + Menos de 4.5 córners de Torino → prob. 33%, cuota justa 3.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Torino + Más de 11.5 faltas de Torino + Menos de 4.5 córners de Torino + Menos de 2.5 tarjetas de Torino + Menos de 2.5 goles → prob. 12%, cuota justa 8.59  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Torino + Menos de 4.5 córners de Torino + Menos de 2.5 goles): cuota Unibet aprox. 3.32 (producto de piernas) · prob. 31% · ventaja +4%  
+
+## Genoa vs Torino — 06/12 · 12:30
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 6.5 córners de Genoa** @ **1.26** (Unibet) · prob 73% vs casas 73% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.17 - 1.14)  
+1 42% · X 29% · 2 29%  
+1X 71% · X2 58% · 12 71%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 1-0 11% · 0-1 11% · 0-0 11%  
+🔎 **Claves**  
+• Forma: Genoa ✅✅❌✅❌ | Torino ❌❌➖❌❌  
+• H2H: 30 desde 2007: 8V-10E-12D · 2.4 goles/partido · +2.5 en 53%  
+• Bajas: Genoa: 3 fuera, 2 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Torino: 1 fuera, 3 duda (Franco Israel)  
+• Favorito de las casas: Genoa @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.0: total +9.5 42% · Genoa +5.5 39% · Torino +4.5 37%  
+Tarjetas 1.7 - 2.2: total +3.5 54% · Genoa +1.5 50% · Torino +2.5 39%  
+Faltas 11.2 - 13.3: total +22.5 63% · Genoa +10.5 56% · Torino +11.5 67%  
+Tiros a puerta 4.6 - 3.5: total +9.5 30% · Genoa +5.5 31% · Torino +4.5 28%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Torino + Más de 11.5 faltas de Torino + Menos de 4.5 córners de Torino → prob. 33%, cuota justa 3.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Torino + Más de 11.5 faltas de Torino + Menos de 4.5 córners de Torino + Menos de 2.5 tarjetas de Torino + Menos de 2.5 goles → prob. 12%, cuota justa 8.59  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Torino + Menos de 4.5 córners de Torino + Menos de 2.5 goles): cuota Unibet aprox. 3.32 (producto de piernas) · prob. 31% · ventaja +4%  
+
+## Genoa vs Torino — 06/12 · 12:30
+
+👀 candidata · 🇮🇹 Serie A · **Más de 1.5 córners de Torino** @ **1.08** (Unibet) · prob 85% vs casas 84% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.17 - 1.14)  
+1 42% · X 29% · 2 29%  
+1X 71% · X2 58% · 12 71%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 1-0 11% · 0-1 11% · 0-0 11%  
+🔎 **Claves**  
+• Forma: Genoa ✅✅❌✅❌ | Torino ❌❌➖❌❌  
+• H2H: 30 desde 2007: 8V-10E-12D · 2.4 goles/partido · +2.5 en 53%  
+• Bajas: Genoa: 3 fuera, 2 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Torino: 1 fuera, 3 duda (Franco Israel)  
+• Favorito de las casas: Genoa @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.0: total +9.5 42% · Genoa +5.5 39% · Torino +4.5 37%  
+Tarjetas 1.7 - 2.2: total +3.5 54% · Genoa +1.5 50% · Torino +2.5 39%  
+Faltas 11.2 - 13.3: total +22.5 63% · Genoa +10.5 56% · Torino +11.5 67%  
+Tiros a puerta 4.6 - 3.5: total +9.5 30% · Genoa +5.5 31% · Torino +4.5 28%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Torino + Más de 11.5 faltas de Torino + Menos de 4.5 córners de Torino → prob. 33%, cuota justa 3.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Torino + Más de 11.5 faltas de Torino + Menos de 4.5 córners de Torino + Menos de 2.5 tarjetas de Torino + Menos de 2.5 goles → prob. 12%, cuota justa 8.59  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Torino + Menos de 4.5 córners de Torino + Menos de 2.5 goles): cuota Unibet aprox. 3.32 (producto de piernas) · prob. 31% · ventaja +4%  
+
+## Genoa vs Torino — 06/12 · 12:30
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 7.5 córners de Torino** @ **1.06** (Unibet) · prob 89% vs casas 87% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.17 - 1.14)  
+1 42% · X 29% · 2 29%  
+1X 71% · X2 58% · 12 71%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 1-0 11% · 0-1 11% · 0-0 11%  
+🔎 **Claves**  
+• Forma: Genoa ✅✅❌✅❌ | Torino ❌❌➖❌❌  
+• H2H: 30 desde 2007: 8V-10E-12D · 2.4 goles/partido · +2.5 en 53%  
+• Bajas: Genoa: 3 fuera, 2 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Torino: 1 fuera, 3 duda (Franco Israel)  
+• Favorito de las casas: Genoa @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.0: total +9.5 42% · Genoa +5.5 39% · Torino +4.5 37%  
+Tarjetas 1.7 - 2.2: total +3.5 54% · Genoa +1.5 50% · Torino +2.5 39%  
+Faltas 11.2 - 13.3: total +22.5 63% · Genoa +10.5 56% · Torino +11.5 67%  
+Tiros a puerta 4.6 - 3.5: total +9.5 30% · Genoa +5.5 31% · Torino +4.5 28%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Torino + Más de 11.5 faltas de Torino + Menos de 4.5 córners de Torino → prob. 33%, cuota justa 3.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Torino + Más de 11.5 faltas de Torino + Menos de 4.5 córners de Torino + Menos de 2.5 tarjetas de Torino + Menos de 2.5 goles → prob. 12%, cuota justa 8.59  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Torino + Menos de 4.5 córners de Torino + Menos de 2.5 goles): cuota Unibet aprox. 3.32 (producto de piernas) · prob. 31% · ventaja +4%  
+
+## Genoa vs Torino — 06/12 · 12:30
+
+👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners** @ **1.23** (Unibet) · prob 76% vs casas 74% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.17 - 1.14)  
+1 42% · X 29% · 2 29%  
+1X 71% · X2 58% · 12 71%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 1-0 11% · 0-1 11% · 0-0 11%  
+🔎 **Claves**  
+• Forma: Genoa ✅✅❌✅❌ | Torino ❌❌➖❌❌  
+• H2H: 30 desde 2007: 8V-10E-12D · 2.4 goles/partido · +2.5 en 53%  
+• Bajas: Genoa: 3 fuera, 2 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Torino: 1 fuera, 3 duda (Franco Israel)  
+• Favorito de las casas: Genoa @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.0: total +9.5 42% · Genoa +5.5 39% · Torino +4.5 37%  
+Tarjetas 1.7 - 2.2: total +3.5 54% · Genoa +1.5 50% · Torino +2.5 39%  
+Faltas 11.2 - 13.3: total +22.5 63% · Genoa +10.5 56% · Torino +11.5 67%  
+Tiros a puerta 4.6 - 3.5: total +9.5 30% · Genoa +5.5 31% · Torino +4.5 28%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Torino + Más de 11.5 faltas de Torino + Menos de 4.5 córners de Torino → prob. 33%, cuota justa 3.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Torino + Más de 11.5 faltas de Torino + Menos de 4.5 córners de Torino + Menos de 2.5 tarjetas de Torino + Menos de 2.5 goles → prob. 12%, cuota justa 8.59  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Torino + Menos de 4.5 córners de Torino + Menos de 2.5 goles): cuota Unibet aprox. 3.32 (producto de piernas) · prob. 31% · ventaja +4%  
+
+## Genoa vs Torino — 06/12 · 12:30
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 12.5 córners** @ **1.10** (Unibet) · prob 84% vs casas 83% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.17 - 1.14)  
+1 42% · X 29% · 2 29%  
+1X 71% · X2 58% · 12 71%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 1-0 11% · 0-1 11% · 0-0 11%  
+🔎 **Claves**  
+• Forma: Genoa ✅✅❌✅❌ | Torino ❌❌➖❌❌  
+• H2H: 30 desde 2007: 8V-10E-12D · 2.4 goles/partido · +2.5 en 53%  
+• Bajas: Genoa: 3 fuera, 2 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Torino: 1 fuera, 3 duda (Franco Israel)  
+• Favorito de las casas: Genoa @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.0: total +9.5 42% · Genoa +5.5 39% · Torino +4.5 37%  
+Tarjetas 1.7 - 2.2: total +3.5 54% · Genoa +1.5 50% · Torino +2.5 39%  
+Faltas 11.2 - 13.3: total +22.5 63% · Genoa +10.5 56% · Torino +11.5 67%  
+Tiros a puerta 4.6 - 3.5: total +9.5 30% · Genoa +5.5 31% · Torino +4.5 28%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Torino + Más de 11.5 faltas de Torino + Menos de 4.5 córners de Torino → prob. 33%, cuota justa 3.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Torino + Más de 11.5 faltas de Torino + Menos de 4.5 córners de Torino + Menos de 2.5 tarjetas de Torino + Menos de 2.5 goles → prob. 12%, cuota justa 8.59  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Torino + Menos de 4.5 córners de Torino + Menos de 2.5 goles): cuota Unibet aprox. 3.32 (producto de piernas) · prob. 31% · ventaja +4%  
 
 ## Burnley vs Preston — 06/12 · 13:00
 
