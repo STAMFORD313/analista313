@@ -5603,5 +5603,36 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261205222657849088",
+  "creada": "2026-12-05 22:26:57.849127+00:00",
+  "titulo": "Barrido · Combinada cuota 5.4",
+  "legs": [
+   {
+    "code": "D1",
+    "start": "2026-12-06 14:30:00+00:00",
+    "home": "Schalke 04",
+    "away": "Borussia Dortmund",
+    "txt": "Menos de 3.5 tarjetas",
+    "odds": 2.25,
+    "p": 0.46388033165628034
+   },
+   {
+    "code": "SP1",
+    "start": "2026-12-06 17:30:00+00:00",
+    "home": "Getafe",
+    "away": "Valencia",
+    "txt": "Menos de 5.5 tarjetas",
+    "odds": 2.38,
+    "p": 0.43791502232776636
+   }
+  ],
+  "odds": 5.35,
+  "p": 0.20314016579467167,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
