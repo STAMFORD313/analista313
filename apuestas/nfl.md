@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 05/12/2026 01:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 01:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Utah Utes vs Texas Tech Red Raiders — 05/12 · 02:00
 

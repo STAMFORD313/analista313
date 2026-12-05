@@ -1287,10 +1287,6 @@
   "cbb|2026-12-08|Ole Miss Rebels|William & Mary Tribe",
   "cbb|2026-12-08|Montana State Bobcats|West Coast Baptist Eagles",
   "cbb|2026-12-08|Oklahoma Sooners|Alabama State Hornets",
-  "fc|2404828",
-  "fc|2407826",
-  "fc|2407763",
-  "fc|2407767",
   "fc|2405715",
   "fc|2407829",
   "fc|2406920",
@@ -2290,7 +2286,10 @@
   "cs2|135438",
   "fc|2414379",
   "fc|2414380",
-  "fc|2414370"
+  "fc|2414370",
+  "fc|2414384",
+  "fc|2413471",
+  "fc|2413472"
  ],
  "signals": [
   {
@@ -6257,30 +6256,6 @@
    "score": "2-0",
    "result": false,
    "close_p": 0.2601,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "tizzy",
-   "odds": 1.06,
-   "book": "cuota justa (sin casa)",
-   "implied": 0.94,
-   "edge": 0.0,
-   "p": 0.94,
-   "key": "fc|2409080",
-   "match": "ssstasonn vs tizzy",
-   "start": "2026-12-02T00:41:00+00:00",
-   "league": "🎮⚽ FC 27 · Serie A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle ssstasonn vs tizzy (Serie A): goles esperados 1.86-6.06, 1X2 2%/4%/94%. Sin cuotas de casa.",
-   "captured": "2026-12-01T23:42",
-   "version": "d8b9bff",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "2-6",
-   "result": true,
-   "close_p": null,
    "logged": true
   },
   {
@@ -44904,6 +44879,105 @@
    "bajas": "",
    "considered": true,
    "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "tizzy",
+   "odds": 1.08,
+   "book": "cuota justa (sin casa)",
+   "implied": 0.926,
+   "edge": 0.0,
+   "p": 0.926,
+   "key": "fc|2414384",
+   "match": "tizzy vs reddevil",
+   "start": "2026-12-05T02:39:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 92.139 partidos)",
+    "Goles esperados: tizzy 6.03 · reddevil 1.94",
+    "Ganador: tizzy 93% · empate 5% · reddevil 3%",
+    "Total: más de 7.5 goles 54% · menos 46%",
+    "Hándicap tizzy: −1.5 82% · −2.5 71%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: tizzy ✅➖✅✅✅ | reddevil ❌❌❌❌❌",
+    "• Partidos: tizzy 726 | reddevil 340",
+    "• Liga: Champions League B",
+    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
+   ],
+   "context": "EA FC Esoccer Battle tizzy vs reddevil (Champions League B): goles esperados 6.03-1.94, 1X2 93%/5%/3%. Sin cuotas de casa.",
+   "captured": "2026-12-05T00:42",
+   "version": "a80b576",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "zaha",
+   "odds": 1.27,
+   "book": "cuota justa (sin casa)",
+   "implied": 0.785,
+   "edge": 0.0,
+   "p": 0.785,
+   "key": "fc|2413471",
+   "match": "zaha vs nicky",
+   "start": "2026-12-05T01:50:00+00:00",
+   "league": "🎮⚽ FC 27 · LaLiga 2x6",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 92.139 partidos)",
+    "Goles esperados: zaha 6.70 · nicky 3.98",
+    "Ganador: zaha 79% · empate 9% · nicky 12%",
+    "Total: más de 10.5 goles 50% · menos 50%",
+    "Hándicap zaha: −1.5 64% · −2.5 52%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: zaha ❌✅➖✅✅ | nicky ❌❌✅❌✅",
+    "• Partidos: zaha 520 | nicky 497",
+    "• Liga: LaLiga 2x6",
+    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
+   ],
+   "context": "EA FC Esoccer Battle zaha vs nicky (LaLiga 2x6): goles esperados 6.70-3.98, 1X2 79%/9%/12%. Sin cuotas de casa.",
+   "captured": "2026-12-05T00:42",
+   "version": "a80b576",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "zaha",
+   "odds": 1.38,
+   "book": "cuota justa (sin casa)",
+   "implied": 0.723,
+   "edge": 0.0,
+   "p": 0.723,
+   "key": "fc|2413472",
+   "match": "zaha vs rostyk",
+   "start": "2026-12-05T02:08:00+00:00",
+   "league": "🎮⚽ FC 27 · LaLiga 2x6",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 92.139 partidos)",
+    "Goles esperados: zaha 6.61 · rostyk 4.55",
+    "Ganador: zaha 72% · empate 10% · rostyk 17%",
+    "Total: más de 11.5 goles 44% · menos 56%",
+    "Hándicap zaha: −1.5 56% · −2.5 44%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: zaha ❌✅➖✅✅ | rostyk ✅➖❌❌❌",
+    "• Partidos: zaha 520 | rostyk 484",
+    "• Liga: LaLiga 2x6",
+    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
+   ],
+   "context": "EA FC Esoccer Battle zaha vs rostyk (LaLiga 2x6): goles esperados 6.61-4.55, 1X2 72%/10%/17%. Sin cuotas de casa.",
+   "captured": "2026-12-05T00:42",
+   "version": "a80b576",
+   "bajas": "",
+   "considered": true,
+   "placed": false
   }
  ],
  "bank": {
@@ -50423,7 +50497,8 @@
      "line": 4.5,
      "text": "Más de 4.5 tiros a puerta de Wolves"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "SC0|2026-12-05|Aberdeen|Dundee United": {
    "match": "Aberdeen vs Dundee United",
@@ -50559,7 +50634,8 @@
      "line": 5.5,
      "text": "Menos de 5.5 tiros a puerta de Aberdeen"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "SC0|2026-12-05|Celtic|St Johnstone": {
    "match": "Celtic vs St Johnstone",
@@ -50999,7 +51075,8 @@
      "line": 4.5,
      "text": "Menos de 4.5 tiros a puerta de Kilmarnock"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "SP1|2026-12-05|Vallecano|Levante": {
    "match": "Vallecano vs Levante",
@@ -51160,7 +51237,8 @@
      "line": 2.5,
      "text": "Menos de 2.5 goles"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "SP2|2026-12-05|Sabadell|Eibar": {
    "match": "Sabadell vs Eibar",
@@ -51312,7 +51390,8 @@
      "line": 3.5,
      "text": "Menos de 3.5 tarjetas de Eibar"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "N1|2026-12-05|Willem II|Feyenoord": {
    "match": "Willem II vs Feyenoord",
@@ -51866,7 +51945,8 @@
      "line": 2.5,
      "text": "Más de 2.5 goles"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "I2|2026-12-05|Padova|Vicenza": {
    "match": "Padova vs Vicenza",
@@ -61612,7 +61692,7 @@
    ]
   }
  },
- "combo_sent": "2026-12-04T21:40:03.716553+00:00",
+ "combo_sent": "2026-12-05T00:42:13.963022+00:00",
  "fc_sim_sent": "2026-12-04T21:40:01.732935+00:00",
  "fc_sim_n": 4800,
  "kambi_ok": [

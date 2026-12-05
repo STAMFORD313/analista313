@@ -92207,12 +92207,12 @@ id,tournament_id,club1,club2,ht1,ht2
 2413860,264080,Spain,England,,
 2413861,264080,Brazil,Spain,,
 2413862,264080,Argentina,France,,
-2413399,264053,River Plate,Boca Juniors,1,1
-2413400,264053,Paris,Real Madrid,2,4
-2413401,264053,Real Madrid,River Plate,2,2
-2413402,264053,Boca Juniors,Man City,1,1
-2413403,264053,Man City,Real Madrid,0,3
-2413404,264053,River Plate,Paris,3,1
+2413399,264053,River Plate,Boca Juniors,1.0,1.0
+2413400,264053,Paris,Real Madrid,2.0,4.0
+2413401,264053,Real Madrid,River Plate,2.0,2.0
+2413402,264053,Boca Juniors,Man City,1.0,1.0
+2413403,264053,Man City,Real Madrid,0.0,3.0
+2413404,264053,River Plate,Paris,3.0,1.0
 2413405,264053,Paris,Man City,,
 2413406,264053,Real Madrid,Boca Juniors,,
 2413407,264053,Boca Juniors,Paris,,

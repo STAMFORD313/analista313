@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 05/12/2026 01:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 01:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## reddevil vs Nightxx — 05/12 · 02:15
 
@@ -56,6 +56,24 @@ Hándicap tizzy: −1.5 81% · −2.5 69%
 • Liga: Champions League B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
+## zaha vs nicky — 05/12 · 02:50
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana zaha** @ **1.27** (cuota justa (sin casa)) · prob 78% vs casas 78% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 92.139 partidos)  
+Goles esperados: zaha 6.70 · nicky 3.98  
+Ganador: zaha 79% · empate 9% · nicky 12%  
+Total: más de 10.5 goles 50% · menos 50%  
+Hándicap zaha: −1.5 64% · −2.5 52%  
+🔎 **Claves**  
+• Forma: zaha ❌✅➖✅✅ | nicky ❌❌✅❌✅  
+• Partidos: zaha 520 | nicky 497  
+• Liga: LaLiga 2x6  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
 ## Kavviro vs reddevil — 05/12 · 03:03
 
 👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Kavviro** @ **1.18** (cuota justa (sin casa)) · prob 85% vs casas 85% · ventaja +0%
@@ -72,6 +90,24 @@ Hándicap Kavviro: −1.5 69% · −2.5 52%
 • Forma: Kavviro ✅❌✅➖✅ | reddevil ❌❌❌❌❌  
 • Partidos: Kavviro 1320 | reddevil 337  
 • Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## zaha vs rostyk — 05/12 · 03:08
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana zaha** @ **1.38** (cuota justa (sin casa)) · prob 72% vs casas 72% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 92.139 partidos)  
+Goles esperados: zaha 6.61 · rostyk 4.55  
+Ganador: zaha 72% · empate 10% · rostyk 17%  
+Total: más de 11.5 goles 44% · menos 56%  
+Hándicap zaha: −1.5 56% · −2.5 44%  
+🔎 **Claves**  
+• Forma: zaha ❌✅➖✅✅ | rostyk ✅➖❌❌❌  
+• Partidos: zaha 520 | rostyk 484  
+• Liga: LaLiga 2x6  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
 ## Nightxx vs reddevil — 05/12 · 03:15
@@ -107,6 +143,24 @@ Hándicap tizzy: −1.5 60% · −2.5 44%
 🔎 **Claves**  
 • Forma: Simaponika ❌✅❌❌❌ | tizzy ✅✅➖✅✅  
 • Partidos: Simaponika 1574 | tizzy 725  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## tizzy vs reddevil — 05/12 · 03:39
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.08** (cuota justa (sin casa)) · prob 93% vs casas 93% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 92.139 partidos)  
+Goles esperados: tizzy 6.03 · reddevil 1.94  
+Ganador: tizzy 93% · empate 5% · reddevil 3%  
+Total: más de 7.5 goles 54% · menos 46%  
+Hándicap tizzy: −1.5 82% · −2.5 71%  
+🔎 **Claves**  
+• Forma: tizzy ✅➖✅✅✅ | reddevil ❌❌❌❌❌  
+• Partidos: tizzy 726 | reddevil 340  
 • Liga: Champions League B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
