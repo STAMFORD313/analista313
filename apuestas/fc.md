@@ -1,61 +1,58 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 05/12/2026 00:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 01:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## w1nkos vs Taz — 05/12 · 00:50
+## reddevil vs Nightxx — 05/12 · 02:15
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Taz** @ **2.55** (Unibet) · prob 51% vs casas 34% · ventaja +29%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Nightxx** @ **1.23** (cuota justa (sin casa)) · prob 81% vs casas 81% · ventaja +0%
 
-- ✅ Valor: ventaja +29% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 92.095 partidos)  
-Goles esperados: w1nkos 3.66 · Taz 4.03  
-Ganador: w1nkos 33% · empate 16% · Taz 51%  
-Total: más de 7.5 goles 50% · menos 50%  
-Hándicap Taz: −1.5 34% · −2.5 22%  
-🔎 **Claves**  
-• Forma: w1nkos ❌➖❌❌➖ | Taz ✅✅✅❌❌  
-• Partidos: w1nkos 1571 | Taz 1437  
-• Liga: Premier League  
-• Unibet: 1 1.86 · X 4.70 · 2 2.55 (sin margen 47%/19%/34%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+29%) · Paf España 2.55 (+29%)  
-
-## Nightxx vs tizzy — 05/12 · 00:53
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana tizzy** @ **1.97** (Unibet) · prob 60% vs casas 44% · ventaja +18%
-
-- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 92.095 partidos)  
-Goles esperados: Nightxx 2.97 · tizzy 4.18  
-Ganador: Nightxx 24% · empate 16% · tizzy 60%  
-Total: más de 7.5 goles 42% · menos 58%  
-Hándicap tizzy: −1.5 45% · −2.5 31%  
+📊 **Escenarios** (Poisson por jugador, 92.115 partidos)  
+Goles esperados: reddevil 2.43 · Nightxx 5.20  
+Ganador: reddevil 9% · empate 10% · Nightxx 81%  
+Total: más de 7.5 goles 49% · menos 51%  
+Hándicap Nightxx: −1.5 67% · −2.5 53%  
 🔎 **Claves**  
-• Forma: Nightxx ❌✅❌✅✅ | tizzy ✅❌✅✅✅  
-• Partidos: Nightxx 1277 | tizzy 722  
-• Liga: Serie A  
-• Unibet: 1 2.38 · X 4.70 · 2 1.97 (sin margen 37%/19%/45%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.97 (+18%) · Paf España 1.97 (+18%)  
+• Forma: reddevil ❌❌❌❌❌ | Nightxx ❌✅✅✅❌  
+• Partidos: reddevil 337 | Nightxx 1279  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
-## hrk vs Kholys — 05/12 · 00:56
+## reddevil vs tizzy — 05/12 · 02:39
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Kholys** @ **2.65** (Unibet) · prob 42% vs casas 33% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.09** (cuota justa (sin casa)) · prob 92% vs casas 92% · ventaja +0%
 
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 92.095 partidos)  
-Goles esperados: hrk 3.00 · Kholys 3.01  
-Ganador: hrk 39% · empate 19% · Kholys 42%  
-Total: más de 6.5 goles 39% · menos 61%  
-Hándicap Kholys: −1.5 27% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 92.115 partidos)  
+Goles esperados: reddevil 1.98 · tizzy 5.93  
+Ganador: reddevil 3% · empate 5% · tizzy 92%  
+Total: más de 7.5 goles 53% · menos 47%  
+Hándicap tizzy: −1.5 81% · −2.5 69%  
 🔎 **Claves**  
-• Forma: hrk ➖❌✅❌✅ | Kholys ❌❌✅✅✅  
-• Partidos: hrk 1127 | Kholys 702  
-• Liga: World Cup A  
-• Unibet: 1 2.12 · X 3.30 · 2 2.65 (sin margen 41%/26%/33%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.65 (+11%) · Paf España 2.65 (+11%)  
+• Forma: reddevil ❌❌❌❌❌ | tizzy ✅✅✅➖✅  
+• Partidos: reddevil 337 | tizzy 724  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Kavviro vs reddevil — 05/12 · 03:03
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Kavviro** @ **1.18** (cuota justa (sin casa)) · prob 85% vs casas 85% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 92.115 partidos)  
+Goles esperados: Kavviro 4.20 · reddevil 1.49  
+Ganador: Kavviro 85% · empate 9% · reddevil 6%  
+Total: más de 5.5 goles 50% · menos 50%  
+Hándicap Kavviro: −1.5 69% · −2.5 52%  
+🔎 **Claves**  
+• Forma: Kavviro ✅❌✅➖✅ | reddevil ❌❌❌❌❌  
+• Partidos: Kavviro 1320 | reddevil 337  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 

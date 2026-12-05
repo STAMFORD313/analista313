@@ -1,65 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 05/12/2026 00:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Atlanta Hawks vs Philadelphia 76ers — 05/12 · 01:00
-
-👀 candidata · 🏀 NBA · **Más de 229.5 puntos** @ **1.94** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏀 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **230.2** puntos · línea 229.5  
-Más 49% · Menos 51%  
-🔎 **Claves**  
-• Forma: Atlanta Hawks ✅✅✅✅✅ | Philadelphia 76ers ✅❌✅✅❌  
-• H2H: 43 desde 2016: 23-20  
-• Bajas: Atlanta Hawks: 5 fuera, 0 duda (Jock Landale, Asa Newell, CJ McCollum); Philadelphia 76ers: 3 fuera, 0 duda (Dean Wade, Jaylen Brown, Ariel Hukporti)  
-🧩 Combinada: Gana Atlanta Hawks + Más de 229.5 puntos → prob. 23%, cuota justa 4.26  
-🎯 No simulada (NBA): cuota DraftKings aprox. 3.95 (producto de piernas) · prob. 23% · ventaja -7%  
-
-## Atlanta Hawks vs Philadelphia 76ers — 05/12 · 01:00
-
-👀 candidata · 🏀 NBA · **Atlanta Hawks +1.5** @ **1.94** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏀 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Atlanta Hawks cubre +1.5 con prob. 49% (casas 49%)  
-🔎 **Claves**  
-• Forma: Atlanta Hawks ✅✅✅✅✅ | Philadelphia 76ers ✅❌✅✅❌  
-• H2H: 43 desde 2016: 23-20  
-• Bajas: Atlanta Hawks: 5 fuera, 0 duda (Jock Landale, Asa Newell, CJ McCollum); Philadelphia 76ers: 3 fuera, 0 duda (Dean Wade, Jaylen Brown, Ariel Hukporti)  
-🧩 Combinada: Gana Atlanta Hawks + Más de 229.5 puntos → prob. 23%, cuota justa 4.26  
-🎯 No simulada (NBA): cuota DraftKings aprox. 3.95 (producto de piernas) · prob. 23% · ventaja -7%  
-
-## Atlanta Hawks vs Philadelphia 76ers — 05/12 · 01:00
-
-👀 candidata · 🏀 NBA · **Gana Atlanta Hawks** @ **2.04** (DraftKings) · prob 47% vs casas 47% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏀 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 13.905 partidos y bajas)  
-Gana Atlanta Hawks 57% · Gana Philadelphia 76ers 43%  
-Casas: Atlanta Hawks 47% · Philadelphia 76ers 53%  
-Hándicap PHI -1.5 · Total puntos 229.5  
-🔎 **Claves**  
-• Forma: Atlanta Hawks ✅✅✅✅✅ | Philadelphia 76ers ✅❌✅✅❌  
-• H2H: 43 desde 2016: 23-20  
-• Bajas: Atlanta Hawks: 5 fuera, 0 duda (Jock Landale, Asa Newell, CJ McCollum); Philadelphia 76ers: 3 fuera, 0 duda (Dean Wade, Jaylen Brown, Ariel Hukporti)  
-• Favorito de las casas: Philadelphia 76ers @ 1.81  
-🏀 **Props esperados** (pts · reb · ast · triples; rango 80 %; mejor que la media de sus 10 últimos: log-loss puntos 0.6867→0.6607; solo referencia)  
-Dyson Daniels (Hawks, 33 min): 10.5 (4-18) pts · 8.0 (4-13) reb · 5.8 (2-10) ast · 0.5 (0-1) 3p  
-Jalen Johnson (Hawks, 33 min): 19.2 (8-33) pts · 9.0 (4-14) reb · 6.0 (2-10) ast · 1.3 (0-3) 3p  
-Onyeka Okongwu (Hawks, 31 min): 14.1 (5-24) pts · 7.7 (3-13) reb · 2.6 (1-5) ast · 1.8 (0-4) 3p  
-Nickeil Alexander-Walker (Hawks, 31 min): 19.3 (8-33) pts · 3.5 (1-6) reb · 3.0 (1-6) ast · 3.2 (1-6) 3p  
-VJ Edgecombe (76ers, 34 min): 14.5 (6-25) pts · 6.0 (2-10) reb · 4.4 (2-8) ast · 1.6 (0-3) 3p  
-Tyrese Maxey (76ers, 33 min): 21.8 (9-37) pts · 3.2 (1-6) reb · 5.2 (2-9) ast · 2.1 (0-4) 3p  
-LeBron James (76ers, 31 min): 17.8 (7-30) pts · 6.4 (3-11) reb · 6.5 (3-11) ast · 1.3 (0-3) 3p  
-Joel Embiid (76ers, 31 min): 22.2 (9-38) pts · 7.9 (4-13) reb · 4.2 (1-7) ast · 0.9 (0-2) 3p  
-🧩 Combinada: Gana Atlanta Hawks + Más de 229.5 puntos → prob. 23%, cuota justa 4.26  
-🎯 No simulada (NBA): cuota DraftKings aprox. 3.95 (producto de piernas) · prob. 23% · ventaja -7%  
+Actualizado 05/12/2026 01:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Dallas Mavericks vs San Antonio Spurs — 05/12 · 03:30
 

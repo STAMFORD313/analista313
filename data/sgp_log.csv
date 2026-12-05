@@ -1362,4 +1362,45 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-03,Tottenham vs Fulham,corta,3,0.3681,1,3,0.7163,,,0,,Menos de 2.5 tarjetas de Tottenham + Menos de 4.5 tiros a puerta de Fulham + Menos de 12.5 faltas de Fulham,111
 2026-12-03,Tottenham vs Fulham,larga,4,0.2416,0,3,0.6957,,,0,,Menos de 2.5 tarjetas de Tottenham + Menos de 4.5 tiros a puerta de Fulham + Menos de 12.5 faltas de Fulham + Más de 5.5 córners de Tottenham,1110
 2026-12-03,Tottenham vs Fulham,valor,2,0.5023,0,1,0.7122,2.18,0.096,1,-1.0,Menos de 2.5 tarjetas de Tottenham + Más de 5.5 córners de Tottenham,10
-2026-12-04,Los Angeles Rams vs Kansas City Chiefs,nfl,2,0.2355,0,0,0.477,4.04,-0.048,0,,Gana Los Angeles Rams + Más de 43.5 puntos,00
+2026-12-04,Los Angeles Rams vs Kansas City Chiefs,nfl,2,0.2355,0,0,0.477,4.04,-0.048,0,,Gana Los Angeles Rams + Más de 43.5 puntos,0
+2026-12-04,Galatasaray vs Rizespor,corta,3,0.4791,0,1,0.7725,,,0,,Menos de 4.5 tiros a puerta de Rizespor + Menos de 26.5 faltas + Menos de 2.5 tarjetas de Galatasaray,001
+2026-12-04,Galatasaray vs Rizespor,larga,5,0.2361,0,2,0.7468,,,0,,Menos de 4.5 tiros a puerta de Rizespor + Menos de 26.5 faltas + Menos de 2.5 tarjetas de Galatasaray + Menos de 4.5 córners de Rizespor + Más de 2.5 goles,00101
+2026-12-04,Galatasaray vs Rizespor,valor,2,0.5022,0,1,0.7081,1.85,-0.071,0,,Menos de 4.5 córners de Rizespor + Más de 2.5 goles,01
+2026-12-04,Bielefeld vs Dresden,corta,3,0.3652,1,3,0.7133,,,0,,Menos de 10.5 tiros a puerta + Menos de 5.5 córners de Dresden + Menos de 2.5 tarjetas de Bielefeld,111
+2026-12-04,Bielefeld vs Dresden,larga,5,0.1484,0,4,0.6968,,,0,,Menos de 10.5 tiros a puerta + Menos de 5.5 córners de Dresden + Menos de 2.5 tarjetas de Bielefeld + Más de 2.5 goles + Menos de 11.5 faltas de Dresden,11101
+2026-12-04,Bielefeld vs Dresden,valor,2,0.4879,0,1,0.697,2.22,0.084,1,-1.0,Menos de 5.5 córners de Dresden + Más de 2.5 goles,10
+2026-12-04,Cottbus vs Osnabruck,corta,3,0.3967,0,2,0.7272,,,0,,Menos de 11.5 faltas de Cottbus + Menos de 2.5 tarjetas de Cottbus + Menos de 5.5 córners de Osnabruck,110
+2026-12-04,Cottbus vs Osnabruck,larga,5,0.1054,0,3,0.6696,,,0,,Menos de 11.5 faltas de Cottbus + Menos de 2.5 tarjetas de Cottbus + Menos de 5.5 córners de Osnabruck + Menos de 10.5 tiros a puerta + Más de 2.5 goles,11001
+2026-12-04,Cottbus vs Osnabruck,valor,2,0.3792,0,1,0.6161,2.35,-0.107,0,,Menos de 5.5 córners de Osnabruck + Más de 2.5 goles,01
+2026-12-04,Annecy vs Laval,corta,3,0.3085,0,2,0.6824,,,0,,Menos de 15.5 faltas de Laval + Menos de 2.5 tarjetas de Annecy + Menos de 5.5 tiros a puerta de Annecy,101
+2026-12-04,Annecy vs Laval,larga,5,0.1171,0,2,0.6474,,,0,,Menos de 15.5 faltas de Laval + Menos de 2.5 tarjetas de Annecy + Menos de 5.5 tiros a puerta de Annecy + Menos de 4.5 córners de Laval + Menos de 2.5 goles,10100
+2026-12-04,Annecy vs Laval,valor,2,0.3501,0,0,0.5947,3.09,0.083,1,-1.0,Menos de 4.5 córners de Laval + Menos de 2.5 goles,00
+2026-12-04,Boulogne vs Pau FC,corta,3,0.2881,0,1,0.6793,,,0,,Menos de 15.5 faltas de Pau FC + Menos de 5.5 tiros a puerta de Boulogne + Menos de 4.5 córners de Pau FC,001
+2026-12-04,Boulogne vs Pau FC,larga,5,0.104,0,3,0.661,,,0,,Menos de 15.5 faltas de Pau FC + Menos de 5.5 tiros a puerta de Boulogne + Menos de 4.5 córners de Pau FC + Menos de 2.5 tarjetas de Boulogne + Más de 2.5 goles,00111
+2026-12-04,Boulogne vs Pau FC,valor,2,0.4105,1,2,0.6389,3.73,0.531,1,2.73,Menos de 4.5 córners de Pau FC + Más de 2.5 goles,11
+2026-12-04,Clermont vs Metz,corta,3,0.4112,1,3,0.7369,,,0,,Menos de 5.5 tiros a puerta de Clermont + Menos de 2.5 tarjetas de Clermont + Menos de 5.5 córners de Clermont,111
+2026-12-04,Clermont vs Metz,larga,4,0.2701,0,3,0.706,,,0,,Menos de 5.5 tiros a puerta de Clermont + Menos de 2.5 tarjetas de Clermont + Menos de 5.5 córners de Clermont + Menos de 2.5 goles,1110
+2026-12-04,Dijon vs Sochaux,corta,2,0.5086,1,2,0.7126,,,0,,Menos de 2.5 tarjetas de Dijon + Menos de 4.5 córners de Sochaux,11
+2026-12-04,Dijon vs Sochaux,larga,5,0.1129,1,5,0.6353,,,0,,Menos de 2.5 tarjetas de Dijon + Menos de 4.5 córners de Sochaux + Menos de 14.5 faltas de Dijon + Menos de 5.5 tiros a puerta de Dijon + Menos de 2.5 goles,11111
+2026-12-04,Dijon vs Sochaux,valor,2,0.3893,1,2,0.6281,2.85,0.111,1,1.85,Menos de 4.5 córners de Sochaux + Menos de 2.5 goles,11
+2026-12-04,Grenoble vs Guingamp,corta,3,0.4527,1,3,0.7626,,,0,,Menos de 5.5 tiros a puerta de Grenoble + Menos de 5.5 córners de Grenoble + Menos de 15.5 faltas de Guingamp,111
+2026-12-04,Grenoble vs Guingamp,larga,5,0.2095,0,4,0.7222,,,0,,Menos de 5.5 tiros a puerta de Grenoble + Menos de 5.5 córners de Grenoble + Menos de 15.5 faltas de Guingamp + Menos de 2.5 tarjetas de Grenoble + Menos de 2.5 goles,11110
+2026-12-04,Montpellier vs Nantes,corta,3,0.3614,0,1,0.7234,,,0,,Más de 15.5 faltas de Nantes + Menos de 5.5 tiros a puerta de Montpellier + Menos de 2.5 tarjetas de Montpellier,100
+2026-12-04,Montpellier vs Nantes,larga,4,0.2444,0,1,0.6983,,,0,,Más de 15.5 faltas de Nantes + Menos de 5.5 tiros a puerta de Montpellier + Menos de 2.5 tarjetas de Montpellier + Menos de 5.5 córners de Montpellier,1000
+2026-12-04,Telstar vs Groningen,corta,3,0.336,0,1,0.6911,,,0,,Más de 2.5 goles + Menos de 2.5 tarjetas de Groningen + Menos de 10.5 faltas de Telstar,010
+2026-12-04,Telstar vs Groningen,larga,5,0.1063,0,3,0.6473,,,0,,Más de 2.5 goles + Menos de 2.5 tarjetas de Groningen + Menos de 10.5 faltas de Telstar + Menos de 5.5 tiros a puerta de Telstar + Menos de 10.5 córners,01011
+2026-12-04,Telstar vs Groningen,valor,2,0.4234,0,1,0.6544,2.57,0.088,1,-1.0,Más de 2.5 goles + Menos de 10.5 córners,01
+2026-12-04,Bayern Munich vs Paderborn,corta,3,0.6506,0,2,0.8624,,,0,,Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 tiros a puerta de Paderborn,110
+2026-12-04,Bayern Munich vs Paderborn,larga,5,0.3822,0,3,0.8263,,,0,,Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 tiros a puerta de Paderborn + Menos de 4.5 córners de Paderborn + Más de 2.5 goles,11010
+2026-12-04,Bayern Munich vs Paderborn,valor,2,0.7068,0,1,0.8312,1.33,-0.057,0,,Menos de 4.5 tiros a puerta de Paderborn + Menos de 4.5 córners de Paderborn,01
+2026-12-04,Pisa vs Sampdoria,corta,3,0.3385,0,1,0.6822,,,0,,Menos de 4.5 tiros a puerta de Sampdoria + Menos de 2.5 tarjetas de Pisa + Menos de 4.5 córners de Sampdoria,100
+2026-12-04,Pisa vs Sampdoria,larga,5,0.1094,0,2,0.6411,,,0,,Menos de 4.5 tiros a puerta de Sampdoria + Menos de 2.5 tarjetas de Pisa + Menos de 4.5 córners de Sampdoria + Menos de 13.5 faltas de Pisa + Más de 2.5 goles,10010
+2026-12-04,Bologna vs Roma,corta,3,0.4295,0,2,0.7358,,,0,,Menos de 5.5 tiros a puerta de Bologna + Más de 22.5 faltas + Menos de 5.5 córners de Bologna,011
+2026-12-04,Bologna vs Roma,larga,4,0.2792,0,2,0.7208,,,0,,Menos de 5.5 tiros a puerta de Bologna + Más de 22.5 faltas + Menos de 5.5 córners de Bologna + Menos de 2.5 tarjetas de Roma,0110
+2026-12-04,Bologna vs Roma,valor,2,0.4869,0,1,0.6929,1.96,-0.048,0,,Menos de 5.5 córners de Bologna + Menos de 2.5 tarjetas de Roma,10
+2026-12-04,Sheffield United vs West Ham,corta,3,0.3503,0,1,0.6877,,,0,,Menos de 2.5 tarjetas de Sheffield United + Más de 3.5 tiros a puerta de West Ham + Menos de 11.5 faltas de Sheffield United,001
+2026-12-04,Sheffield United vs West Ham,larga,5,0.1508,0,2,0.6534,,,0,,Menos de 2.5 tarjetas de Sheffield United + Más de 3.5 tiros a puerta de West Ham + Menos de 11.5 faltas de Sheffield United + Más de 2.5 goles + Más de 4.5 córners de West Ham,00101
+2026-12-04,Sheffield United vs West Ham,valor,2,0.4757,0,0,0.654,2.73,0.297,1,-1.0,Más de 3.5 tiros a puerta de West Ham + Más de 2.5 goles,00
+2026-12-04,Alaves vs Espanol,corta,3,0.4167,0,1,0.7331,,,0,,Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Menos de 4.5 córners de Espanol,100
+2026-12-04,Alaves vs Espanol,larga,5,0.1778,0,2,0.6807,,,0,,Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Menos de 4.5 córners de Espanol + Más de 4.5 tarjetas + Menos de 2.5 goles,10010
+2026-12-04,Alaves vs Espanol,valor,2,0.5204,0,1,0.7009,2.08,0.084,1,-1.0,Menos de 4.5 tiros a puerta de Espanol + Menos de 2.5 goles,10

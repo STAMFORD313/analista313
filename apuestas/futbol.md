@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 05/12/2026 00:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 01:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Chiba vs Kashima Antlers — 05/12 · 05:00
 
@@ -12316,4 +12316,326 @@ Marcadores: 2-1 10% · 1-1 9% · 2-0 8% · 3-1 7%
 • H2H: 38 desde 2012: 14V-11E-13D · 2.8 goles/partido · +2.5 en 55%  
 • Bajas: Vancouver Whitecaps: 0 fuera, 3 duda; San Jose Earthquakes: 0 fuera, 3 duda  
 • Favorito de las casas: Vancouver Whitecaps @ 1.39  
+
+## Rosario Central vs Boca Juniors — 07/12 · 02:00
+
+👀 candidata · 🇦🇷 Liga Profesional · **Gana Boca Juniors** @ **2.55** (Bet365) · prob 38% vs casas 38% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.25 - 1.10)  
+1 39% · X 29% · 2 32%  
+1X 68% · X2 61% · 12 71%  
++1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Rosario Central ✅✅✅✅➖ | Boca Juniors ✅✅✅✅➖  
+• H2H: 15 desde 2013: 4V-6E-5D · 2.1 goles/partido · +2.5 en 47%  
+• Bajas: Rosario Central: sin bajas; Boca Juniors: sin bajas  
+• Favorito de las casas: Boca Juniors @ 2.55  
+
+## Guadalajara Chivas vs Monterrey — 07/12 · 03:07
+
+👀 candidata · 🇲🇽 Liga MX · **Gana Guadalajara Chivas** @ **2.25** (mejor del mercado) · prob 44% vs casas 44% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.56 - 1.14)  
+1 49% · X 26% · 2 25%  
+1X 75% · X2 51% · 12 74%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Guadalajara Chivas ➖✅❌✅➖ | Monterrey ✅✅➖✅➖  
+• H2H: 30 desde 2012: 14V-6E-10D · 2.7 goles/partido · +2.5 en 53%  
+• Bajas: Guadalajara Chivas: sin bajas; Monterrey: sin bajas  
+• Favorito de las casas: Guadalajara Chivas @ 2.25  
+
+## Burgos vs Cadiz — 07/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Cadiz +0.5 (hándicap asiático)** @ **2.00** (mejor del mercado) · prob 48% vs casas 47% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.42 - 0.86)  
+1 58% · X 26% · 2 16%  
+1X 84% · X2 42% · 12 74%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 44%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Burgos ➖✅❌✅❌ | Cadiz ❌❌➖✅❌  
+• H2H: 4 desde 2024: 1V-3E-0D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Burgos: sin bajas; Cadiz: 0 fuera, 1 duda  
+• Favorito de las casas: Burgos @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 3.4: total +9.5 44% · Burgos +5.5 49% · Cadiz +4.5 27%  
+Tarjetas 2.3 - 2.8: total +6.5 27% · Burgos +2.5 41% · Cadiz +3.5 31%  
+Faltas 12.9 - 13.5: total +26.5 48% · Burgos +13.5 42% · Cadiz +13.5 48%  
+Tiros a puerta 4.9 - 2.8: total +8.5 38% · Burgos +5.5 37% · Cadiz +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Cadiz + Menos de 4.5 córners de Cadiz + Menos de 6.5 tarjetas → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Cadiz + Menos de 4.5 córners de Cadiz + Menos de 6.5 tarjetas + Menos de 2.5 goles + Menos de 13.5 faltas de Burgos → prob. 18%, cuota justa 5.66  
+
+## Panetolikos vs Atromitos — 07/12 · 18:00
+
+👀 candidata · 🇬🇷 Super League · **Gana Panetolikos** @ **3.50** (Bet365) · prob 27% vs casas 27% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.96 - 1.36)  
+1 29% · X 29% · 2 42%  
+1X 58% · X2 71% · 12 71%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 46%  
+Marcadores: 1-1 13% · 0-1 13% · 0-0 10% · 0-2 9%  
+🔎 **Claves**  
+• Forma: Panetolikos ❌❌❌✅❌ | Atromitos ❌✅➖➖❌  
+• H2H: 35 desde 2011: 10V-11E-14D · 2.3 goles/partido · +2.5 en 34%  
+• Bajas: Panetolikos: sin bajas; Atromitos: sin bajas  
+• Favorito de las casas: Atromitos @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 4.4 - 4.1: total +9.5 35% · Panetolikos +4.5 43% · Atromitos +4.5 39%  
+Tarjetas 2.6 - 2.8: total +5.5 45% · Panetolikos +2.5 49% · Atromitos +2.5 52%  
+Faltas 14.6 - 15.9: total +30.5 48% · Panetolikos +15.5 39% · Atromitos +15.5 52%  
+Tiros a puerta 3.4 - 3.8: total +7.5 44% · Panetolikos +4.5 27% · Atromitos +3.5 52%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Panetolikos + Menos de 9.5 córners + Menos de 15.5 faltas de Panetolikos → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Panetolikos + Menos de 9.5 córners + Menos de 15.5 faltas de Panetolikos + Menos de 2.5 goles + Menos de 5.5 tarjetas → prob. 11%, cuota justa 8.93  
+
+## Kasimpasa vs Goztep — 07/12 · 18:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Goztep -0 (hándicap asiático)** @ **1.95** (mejor del mercado) · prob 49% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.43 - 1.56)  
+1 36% · X 28% · 2 35%  
+1X 65% · X2 64% · 12 72%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 61%  
+Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Kasimpasa ✅➖✅✅❌ | Goztep ✅✅❌✅❌  
+• H2H: 14 desde 2017: 6V-3E-5D · 3.0 goles/partido · +2.5 en 57%  
+• Bajas: Kasimpasa: 2 fuera, 1 duda (Claudio Winck, Ayberk Karapo); Goztep: 0 fuera, 3 duda  
+• Favorito de las casas: Kasimpasa @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.4: total +9.5 48% · Kasimpasa +5.5 41% · Goztep +4.5 44%  
+Tarjetas 2.3 - 2.4: total +4.5 50% · Kasimpasa +2.5 41% · Goztep +2.5 43%  
+Faltas 12.2 - 16.9: total +26.5 66% · Kasimpasa +13.5 35% · Goztep +13.5 77%  
+Tiros a puerta 4.9 - 4.1: total +9.5 41% · Kasimpasa +5.5 37% · Goztep +4.5 39%  
+🧩 Crear apuesta: Más de 13.5 faltas de Goztep + Menos de 5.5 tiros a puerta de Kasimpasa → prob. 50%, cuota justa 2.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 13.5 faltas de Goztep + Menos de 5.5 tiros a puerta de Kasimpasa + Menos de 5.5 córners de Kasimpasa + Menos de 2.5 tarjetas de Kasimpasa + Más de 2.5 goles → prob. 9%, cuota justa 11.20  
+
+## Venezia vs Sassuolo — 07/12 · 18:30
+
+👀 candidata · 🇮🇹 Serie A · **Sassuolo +0.25 (hándicap asiático)** @ **1.93** (mejor del mercado) · prob 51% vs casas 50% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.19 - 1.26)  
+1 41% · X 29% · 2 29%  
+1X 71% · X2 59% · 12 71%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 51%  
+Marcadores: 1-1 14% · 0-1 10% · 1-0 10% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Venezia ❌❌✅❌➖ | Sassuolo ❌❌❌❌➖  
+• H2H: 2 desde 2021: 0V-0E-2D · 4.5 goles/partido · +2.5 en 100%  
+• Bajas: Venezia: 1 fuera, 5 duda (Marin Sverko); Sassuolo: 4 fuera, 1 duda (Vasilije Adzic, Jay Idzes, Janis Antiste)  
+• Favorito de las casas: Venezia @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.2: total +9.5 45% · Venezia +5.5 40% · Sassuolo +4.5 41%  
+Tarjetas 1.9 - 1.8: total +3.5 51% · Venezia +1.5 57% · Sassuolo +2.5 28%  
+Faltas 10.5 - 9.7: total +22.5 31% · Venezia +10.5 48% · Sassuolo +11.5 27%  
+Tiros a puerta 5.0 - 4.2: total +9.5 44% · Venezia +5.5 39% · Sassuolo +4.5 41%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Sassuolo + Menos de 2.5 tarjetas de Sassuolo + Menos de 5.5 tiros a puerta de Venezia → prob. 35%, cuota justa 2.89 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Sassuolo + Menos de 2.5 tarjetas de Sassuolo + Menos de 5.5 tiros a puerta de Venezia + Menos de 5.5 córners de Venezia + Menos de 2.5 goles → prob. 14%, cuota justa 6.95  
+
+## Cordoba vs Las Palmas — 07/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Las Palmas +0.75 (hándicap asiático)** @ **1.91** (mejor del mercado) · prob 52% vs casas 51% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 1.41)  
+1 42% · X 28% · 2 30%  
+1X 70% · X2 58% · 12 72%  
++1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Cordoba ➖✅➖✅✅ | Las Palmas ✅✅❌✅✅  
+• H2H: 18 desde 2007: 9V-1E-8D · 2.3 goles/partido · +2.5 en 39%  
+• Bajas: Cordoba: sin bajas; Las Palmas: sin bajas  
+• Favorito de las casas: Cordoba @ 1.73  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 3.5: total +9.5 52% · Cordoba +5.5 56% · Las Palmas +4.5 29%  
+Tarjetas 2.5 - 2.9: total +6.5 30% · Cordoba +2.5 46% · Las Palmas +3.5 32%  
+Faltas 16.3 - 11.4: total +26.5 56% · Cordoba +13.5 73% · Las Palmas +13.5 26%  
+Tiros a puerta 5.9 - 3.7: total +8.5 60% · Cordoba +5.5 52% · Las Palmas +4.5 31%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 córners de Las Palmas + Menos de 6.5 tarjetas → prob. 38%, cuota justa 2.60 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 córners de Las Palmas + Menos de 6.5 tarjetas + Menos de 4.5 tiros a puerta de Las Palmas + Más de 2.5 goles → prob. 14%, cuota justa 7.18  
+
+## Viborg vs Sonderjyske — 07/12 · 19:00
+
+👀 candidata · 🇩🇰 Superliga · **Gana Viborg** @ **1.39** (Bet365) · prob 67% vs casas 67% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.90 - 1.08)  
+1 59% · X 23% · 2 18%  
+1X 82% · X2 41% · 12 77%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 57%  
+Marcadores: 1-1 11% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Viborg ❌✅✅➖✅ | Sonderjyske ❌❌➖❌➖  
+• H2H: 21 desde 2013: 7V-9E-5D · 2.6 goles/partido · +2.5 en 52%  
+• Bajas: Viborg: sin bajas; Sonderjyske: sin bajas  
+• Favorito de las casas: Viborg @ 1.39  
+
+## Wisla Plock vs Slask Wroclaw — 07/12 · 19:00
+
+👀 candidata · 🇵🇱 Ekstraklasa · **Gana Wisla Plock** @ **1.85** (Bet365) · prob 50% vs casas 50% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.19 - 1.02)  
+1 42% · X 29% · 2 30%  
+1X 70% · X2 58% · 12 71%  
++1.5 65% · +2.5 38% · +3.5 18% · Ambos marcan 45%  
+Marcadores: 1-1 14% · 1-0 12% · 0-0 12% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Wisla Plock ❌➖❌❌❌ | Slask Wroclaw ✅❌➖✅❌  
+• H2H: 16 desde 2016: 4V-4E-8D · 2.6 goles/partido · +2.5 en 62%  
+• Bajas: Wisla Plock: sin bajas; Slask Wroclaw: sin bajas  
+• Favorito de las casas: Wisla Plock @ 1.85  
+
+## Rodez vs Reims — 07/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 2 · **Reims -0.25 (hándicap asiático)** @ **1.95** (mejor del mercado) · prob 49% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.17 - 1.50)  
+1 29% · X 29% · 2 42%  
+1X 58% · X2 71% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Rodez ❌✅✅❌✅ | Reims ✅➖✅❌❌  
+• H2H: 2 desde 2025: 1V-1E-0D · 3.5 goles/partido · +2.5 en 100%  
+• Bajas: Rodez: sin bajas; Reims: sin bajas  
+• Favorito de las casas: Reims @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.6: total +9.5 48% · Rodez +5.5 38% · Reims +4.5 46%  
+Tarjetas 1.8 - 2.1: total +4.5 34% · Rodez +2.5 27% · Reims +2.5 34%  
+Faltas 14.2 - 11.9: total +29.5 26% · Rodez +14.5 44% · Reims +15.5 16%  
+Tiros a puerta 4.3 - 4.5: total +8.5 51% · Rodez +5.5 27% · Reims +3.5 63%  
+🧩 Crear apuesta: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Rodez + Menos de 5.5 tiros a puerta de Rodez → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Rodez + Menos de 5.5 tiros a puerta de Rodez + Menos de 5.5 córners de Rodez → prob. 30%, cuota justa 3.39  
+
+## Fiorentina vs Cagliari — 07/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Gana Fiorentina** @ **1.67** (Betfred) · prob 58% vs casas 58% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.65 - 0.96)  
+1 52% · X 27% · 2 20%  
+1X 80% · X2 48% · 12 73%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Fiorentina ➖✅➖❌❌ | Cagliari ❌❌✅❌❌  
+• H2H: 38 desde 2005: 19V-10E-9D · 2.4 goles/partido · +2.5 en 47%  
+• Bajas: Fiorentina: 4 fuera, 3 duda (Viery, Luca Ranieri, Marin Pongracic); Cagliari: 3 fuera, 2 duda (Roberto Gagliardini, Mattia Felici, Kingstone Mutandwa)  
+• Favorito de las casas: Fiorentina @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.3: total +9.5 48% · Fiorentina +5.5 55% · Cagliari +4.5 26%  
+Tarjetas 1.5 - 2.2: total +3.5 49% · Fiorentina +1.5 44% · Cagliari +2.5 36%  
+Faltas 11.2 - 14.7: total +22.5 72% · Fiorentina +10.5 56% · Cagliari +11.5 78%  
+Tiros a puerta 5.7 - 3.4: total +9.5 42% · Fiorentina +5.5 50% · Cagliari +4.5 26%  
+🧩 Crear apuesta: Más de 11.5 faltas de Cagliari + Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 11.5 faltas de Cagliari + Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari + Menos de 2.5 tarjetas de Cagliari → prob. 26%, cuota justa 3.81  
+
+## Hibernian vs Rangers — 07/12 · 21:00
+
+👀 candidata · 🏴 Premiership escocesa · **Gana Rangers** @ **1.67** (Bet365) · prob 58% vs casas 58% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.15 - 1.83)  
+1 15% · X 24% · 2 62%  
+1X 38% · X2 85% · 12 76%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 58%  
+Marcadores: 1-1 11% · 1-2 10% · 0-1 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Hibernian ✅❌✅❌✅ | Rangers ✅✅✅✅✅  
+• H2H: 60 desde 2005: 10V-13E-37D · 2.9 goles/partido · +2.5 en 60%  
+• Bajas: Hibernian: 0 fuera, 1 duda; Rangers: 1 fuera, 4 duda (Lawrence Shankland)  
+• Favorito de las casas: Rangers @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 6.8: total +11.5 48% · Hibernian +6.5 23% · Rangers +5.5 62%  
+Tarjetas 2.1 - 2.2: total +4.5 42% · Hibernian +2.5 35% · Rangers +2.5 37%  
+Faltas 13.0 - 12.9: total +24.5 58% · Hibernian +12.5 53% · Rangers +12.5 52%  
+Tiros a puerta 3.6 - 6.4: total +9.5 53% · Hibernian +5.5 17% · Rangers +4.5 73%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hibernian + Menos de 6.5 córners de Hibernian + Menos de 2.5 tarjetas de Hibernian → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hibernian + Menos de 6.5 córners de Hibernian + Menos de 2.5 tarjetas de Hibernian + Más de 24.5 faltas + Más de 2.5 goles → prob. 12%, cuota justa 8.25  
+
+## Sevilla vs Malaga — 07/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Gana Sevilla** @ **1.46** (Bwin) · prob 68% vs casas 68% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.30 - 0.76)  
+1 57% · X 27% · 2 16%  
+1X 84% · X2 43% · 12 73%  
++1.5 61% · +2.5 34% · +3.5 15% · Ambos marcan 39%  
+Marcadores: 1-0 16% · 0-0 13% · 1-1 13% · 2-0 11%  
+🔎 **Claves**  
+• Forma: Sevilla ✅❌➖➖✅ | Malaga ➖❌❌❌❌  
+• H2H: 22 desde 2006: 11V-6E-5D · 2.8 goles/partido · +2.5 en 59%  
+• Bajas: Sevilla: 1 fuera, 4 duda (Isaac Romero); Malaga: 2 fuera, 2 duda (Rafita, Julen Lobete)  
+• Favorito de las casas: Sevilla @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.3: total +10.5 36% · Sevilla +5.5 54% · Malaga +4.5 26%  
+Tarjetas 2.4 - 2.4: total +4.5 51% · Sevilla +2.5 42% · Malaga +2.5 44%  
+Faltas 13.9 - 13.0: total +25.5 59% · Sevilla +12.5 62% · Malaga +12.5 53%  
+Tiros a puerta 5.6 - 2.8: total +9.5 34% · Sevilla +5.5 48% · Malaga +4.5 16%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles → prob. 45%, cuota justa 2.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles + Más de 12.5 faltas de Sevilla + Menos de 2.5 tarjetas de Sevilla → prob. 15%, cuota justa 6.69  
+
+## Alverca vs Moreirense — 07/12 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Moreirense +0.5 (hándicap asiático)** @ **1.90** (mejor del mercado) · prob 51% vs casas 50% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.20 - 1.06)  
+1 45% · X 29% · 2 26%  
+1X 74% · X2 55% · 12 71%  
++1.5 67% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
+Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Alverca ✅❌❌➖✅ | Moreirense ❌✅✅❌❌  
+• H2H: 2 desde 2025: 1V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
+• Bajas: Alverca: 1 fuera, 1 duda (Sabit Abdulai); Moreirense: 0 fuera, 3 duda  
+• Favorito de las casas: Alverca @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 3.2: total +9.5 39% · Alverca +5.5 47% · Moreirense +4.5 23%  
+Tarjetas 2.1 - 2.5: total +5.5 32% · Alverca +2.5 34% · Moreirense +2.5 46%  
+Faltas 13.8 - 13.0: total +26.5 51% · Alverca +13.5 51% · Moreirense +13.5 43%  
+Tiros a puerta 4.6 - 3.4: total +8.5 40% · Alverca +4.5 47% · Moreirense +3.5 43%  
+🧩 Crear apuesta: Menos de 4.5 córners de Moreirense + Menos de 5.5 tarjetas + Menos de 2.5 goles → prob. 32%, cuota justa 3.17 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Moreirense + Menos de 5.5 tarjetas + Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 13.5 faltas de Moreirense → prob. 13%, cuota justa 7.50  
 

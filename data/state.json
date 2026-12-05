@@ -1,13 +1,5 @@
 {
  "analyzed": [
-  "nfl|2026-11-27|Buffalo Bills|Kansas City Chiefs",
-  "cfb|2026-11-27|Texas Tech Red Raiders|TCU Horned Frogs",
-  "cbb|2026-11-27|LSU Tigers|SMU Mustangs",
-  "cbb|2026-11-27|Pittsburgh Panthers|DePaul Blue Demons",
-  "cbb|2026-11-27|UC Davis Aggies|Jacksonville State Gamecocks",
-  "cbb|2026-11-27|Omaha Mavericks|Pacific Tigers",
-  "MEX|2026-11-27|Pachuca|Guadalajara Chivas",
-  "MEX|2026-11-27|Club Leon|Cruz Azul",
   "nba|2026-11-28|New York Knicks|Miami Heat",
   "nba|2026-11-28|Detroit Pistons|Milwaukee Bucks",
   "nba|2026-11-28|Indiana Pacers|Philadelphia 76ers",
@@ -19,64 +11,12 @@
   "nba|2026-11-28|Utah Jazz|Denver Nuggets",
   "nba|2026-11-28|LA Clippers|New Orleans Pelicans",
   "nba|2026-11-28|Portland Trail Blazers|Golden State Warriors",
-  "nfl|2026-11-27|Pittsburgh Steelers|Denver Broncos",
-  "nhl|2026-11-27|Boston Bruins|Toronto Maple Leafs",
-  "nhl|2026-11-27|New Jersey Devils|Calgary Flames",
-  "nhl|2026-11-27|Nashville Predators|Utah Mammoth",
-  "nhl|2026-11-27|St. Louis Blues|Dallas Stars",
-  "nhl|2026-11-27|Tampa Bay Lightning|Ottawa Senators",
-  "nhl|2026-11-27|Philadelphia Flyers|Vancouver Canucks",
-  "nhl|2026-11-27|Washington Capitals|Florida Panthers",
-  "nhl|2026-11-27|Columbus Blue Jackets|Detroit Red Wings",
-  "nhl|2026-11-27|Minnesota Wild|Colorado Avalanche",
-  "nhl|2026-11-27|Anaheim Ducks|Los Angeles Kings",
-  "nhl|2026-11-27|San Jose Sharks|Vegas Golden Knights",
-  "nhl|2026-11-27|Chicago Blackhawks|New York Rangers",
   "nhl|2026-11-28|New York Islanders|Winnipeg Jets",
   "nhl|2026-11-28|Buffalo Sabres|Pittsburgh Penguins",
   "nhl|2026-11-28|Edmonton Oilers|Seattle Kraken",
-  "cfb|2026-11-27|Iowa Hawkeyes|Nebraska Cornhuskers",
-  "cfb|2026-11-27|Ole Miss Rebels|Mississippi State Bulldogs",
-  "cfb|2026-11-27|UTSA Roadrunners|Tulsa Golden Hurricane",
-  "cfb|2026-11-27|Akron Zips|Buffalo Bulls",
-  "cfb|2026-11-27|Ohio Bobcats|Toledo Rockets",
-  "cfb|2026-11-27|South Alabama Jaguars|App State Mountaineers",
-  "cfb|2026-11-27|Florida State Seminoles|Florida Gators",
-  "cfb|2026-11-27|Memphis Tigers|Temple Owls",
-  "cfb|2026-11-27|San José State Spartans|North Dakota State Bison",
-  "cfb|2026-11-27|New Mexico Lobos|Air Force Falcons",
   "cfb|2026-11-28|Texas A&M Aggies|Texas Longhorns",
   "cfb|2026-11-28|Wisconsin Badgers|Minnesota Golden Gophers",
   "cfb|2026-11-28|Utah Utes|West Virginia Mountaineers",
-  "cbb|2026-11-27|Xavier Musketeers|Virginia Cavaliers",
-  "cbb|2026-11-27|St. Thomas Tommies|Liberty Flames",
-  "cbb|2026-11-27|Merrimack Warriors|Vermont Catamounts",
-  "cbb|2026-11-27|UMass Lowell River Hawks|Hampton Pirates",
-  "cbb|2026-11-27|Youngstown State Penguins|Bryant & Stratton (OH) Bobcats",
-  "cbb|2026-11-27|Vanderbilt Commodores|Southern Jaguars",
-  "cbb|2026-11-27|South Dakota Coyotes|Clarke Pride",
-  "cbb|2026-11-27|Fresno State Bulldogs|South Alabama Jaguars",
-  "cbb|2026-11-27|Fairfield Stags|Navy Midshipmen",
-  "cbb|2026-11-27|Le Moyne Dolphins|Maine Black Bears",
-  "cbb|2026-11-27|Louisiana Tech Bulldogs|Texas State Bobcats",
-  "cbb|2026-11-27|UNC Wilmington Seahawks|Princeton Tigers",
-  "cbb|2026-11-27|UAB Blazers|Auburn Montgomery Senators",
-  "cbb|2026-11-27|Butler Bulldogs|Bellarmine Knights",
-  "cbb|2026-11-27|Bucknell Bison|La Salle Explorers",
-  "cbb|2026-11-27|Hofstra Pride|Colgate Raiders",
-  "cbb|2026-11-27|Missouri Tigers|Arkansas-Pine Bluff Golden Lions",
-  "cbb|2026-11-27|American University Eagles|Radford Highlanders",
-  "cbb|2026-11-27|George Washington Revolutionaries|UMBC Retrievers",
-  "cbb|2026-11-27|Boston College Eagles|Cincinnati Bearcats",
-  "cbb|2026-11-27|Lafayette Leopards|Niagara Purple Eagles",
-  "cbb|2026-11-27|Kansas Jayhawks|Villanova Wildcats",
-  "cbb|2026-11-27|Texas A&M Aggies|Marquette Golden Eagles",
-  "cbb|2026-11-27|Virginia Tech Hokies|Old Dominion Monarchs",
-  "cbb|2026-11-27|Boise State Broncos|Drake Bulldogs",
-  "cbb|2026-11-27|Illinois Fighting Illini|Western Kentucky Hilltoppers",
-  "cbb|2026-11-27|Indiana Hoosiers|Bowling Green Falcons",
-  "cbb|2026-11-27|South Carolina Upstate Spartans|Southern Wesleyan Warriors",
-  "cbb|2026-11-27|Pennsylvania Quakers|Towson Tigers",
   "cbb|2026-11-28|Georgia Bulldogs|UCF Knights",
   "cbb|2026-11-28|UC Santa Barbara Gauchos|Lehigh Mountain Hawks",
   "cbb|2026-11-28|East Carolina Pirates|North Carolina Wesleyan Battling Bishops",
@@ -91,15 +31,6 @@
   "cbb|2026-11-28|UC Davis Aggies|Pacific Tigers",
   "cbb|2026-11-28|Kentucky Wildcats|Wichita State Shockers",
   "cbb|2026-11-28|Omaha Mavericks|Jacksonville State Gamecocks",
-  "cbb|2026-11-27|Louisville Cardinals|St. John's Red Storm",
-  "cbb|2026-11-27|Oregon Ducks|Texas Tech Red Raiders",
-  "cbb|2026-11-27|Alabama Crimson Tide|Kansas State Wildcats",
-  "cbb|2026-11-27|Baylor Bears|Gonzaga Bulldogs",
-  "cbb|2026-11-27|St. John's Red Storm|Louisville Cardinals",
-  "cbb|2026-11-27|Kansas State Wildcats|Alabama Crimson Tide",
-  "cbb|2026-11-27|Gonzaga Bulldogs|Baylor Bears",
-  "wta|2026-11-27|Alicia Herrero Linana|Julia Riera",
-  "wta|2026-11-27|Carole Monnet|Veronika Erjavec",
   "nba|2026-11-28|Washington Wizards|Orlando Magic",
   "nba|2026-11-28|Charlotte Hornets|Brooklyn Nets",
   "nba|2026-11-29|Chicago Bulls|Indiana Pacers",
@@ -246,10 +177,8 @@
   "cbb|2026-11-29|Abilene Christian Wildcats|Dallas Crusaders",
   "cbb|2026-11-29|Minnesota Golden Gophers|California Golden Bears",
   "cbb|2026-11-29|UC San Diego Tritons|Loyola Marymount Lions",
-  "cbb|2026-11-27|Memphis Tigers|Wake Forest Demon Deacons",
   "cbb|2026-11-28|Penn State Nittany Lions|Mississippi State Bulldogs",
   "cbb|2026-11-28|Mississippi State Bulldogs|Penn State Nittany Lions",
-  "wta|2026-11-27|Varvara Lepchenko|Laura Samson",
   "nba|2026-11-29|Cleveland Cavaliers|Miami Heat",
   "nba|2026-11-29|Memphis Grizzlies|Los Angeles Lakers",
   "nba|2026-11-29|San Antonio Spurs|Boston Celtics",
@@ -272,7 +201,6 @@
   "nfl|2026-11-30|Cleveland Browns|Las Vegas Raiders",
   "nhl|2026-11-29|Chicago Blackhawks|Minnesota Wild",
   "nhl|2026-11-29|Boston Bruins|Vancouver Canucks",
-  "wta|2026-11-27|Guiomar Maristany Zuleta De Reales|Maria Lourdes Carle",
   "cbb|2026-11-29|Maine Black Bears|Niagara Purple Eagles",
   "cbb|2026-11-29|Colgate Raiders|Merrimack Warriors",
   "cbb|2026-11-29|Dayton Flyers|Memphis Tigers",
@@ -323,22 +251,10 @@
   "cbb|2026-11-29|Fresno State Bulldogs|South Dakota State Jackrabbits",
   "cbb|2026-11-30|Washington Huskies|Norfolk State Spartans",
   "cbb|2026-11-30|Grand Canyon Lopes|Incarnate Word Cardinals",
-  "cbb|2026-11-27|UCLA Bruins|Georgetown Hoyas",
-  "cbb|2026-11-27|Saint Mary's Gaels|Texas Longhorns",
-  "cbb|2026-11-27|Kansas State Wildcats|Michigan Wolverines",
-  "cbb|2026-11-27|St. John's Red Storm|Iowa State Cyclones",
   "cbb|2026-11-28|Alabama Crimson Tide|Miami Hurricanes",
   "cbb|2026-11-28|Louisville Cardinals|Tennessee Volunteers",
-  "cbb|2026-11-27|Iowa State Cyclones|St. John's Red Storm",
-  "cbb|2026-11-27|Baylor Bears|TCU Horned Frogs",
-  "cbb|2026-11-27|Maryland Terrapins|Oregon Ducks",
   "cbb|2026-11-28|Gonzaga Bulldogs|Creighton Bluejays",
   "cbb|2026-11-28|San Diego State Aztecs|Texas Tech Red Raiders",
-  "POL|2026-11-27|Rakow|Piast Gliwice",
-  "DNK|2026-11-27|Sonderjyske|Brondby",
-  "AUT|2026-11-27|Grazer AK|Altach",
-  "POL|2026-11-27|Gornik Zabrze|Wisla Plock",
-  "BRA|2026-11-27|Fluminense|Cruzeiro",
   "USA|2026-11-28|Columbus Crew|Inter Miami",
   "USA|2026-11-28|Real Salt Lake|Vancouver Whitecaps",
   "JPN|2026-11-28|Kyoto|Cerezo Osaka",
@@ -406,20 +322,6 @@
   "BRA|2026-11-29|Mirassol|Athletico-PR",
   "BRA|2026-11-29|Atletico-MG|Vasco",
   "ARG|2026-11-29|Boca Juniors|Gimnasia L.P.",
-  "T1|2026-11-27|Alanyaspor|Konyaspor",
-  "T1|2026-11-27|Rizespor|Kasimpasa",
-  "D2|2026-11-27|Bochum|Darmstadt",
-  "D2|2026-11-27|Heidenheim|Nurnberg",
-  "N1|2026-11-27|Groningen|Willem II",
-  "D1|2026-11-27|Werder Bremen|M'gladbach",
-  "SP2|2026-11-27|Leganes|Sabadell",
-  "B1|2026-11-27|Oud-Heverlee Leuven|Kortrijk",
-  "F1|2026-11-27|Brest|Paris FC",
-  "I1|2026-11-27|Venezia|Bologna",
-  "E0|2026-11-27|Nott'm Forest|Chelsea",
-  "E1|2026-11-27|Southampton|Middlesbrough",
-  "SP1|2026-11-27|Levante|Santander",
-  "P1|2026-11-27|Maritimo|Nacional",
   "D2|2026-11-28|Dresden|St Pauli",
   "D2|2026-11-28|Hertha|Karlsruhe",
   "D2|2026-11-28|Holstein Kiel|Kaiserslautern",
@@ -537,10 +439,6 @@
   "SP2|2026-11-29|Almeria|Sp Gijon",
   "P1|2026-11-29|Porto|Sp Lisbon",
   "cbb|2026-11-28|Texas Tech Red Raiders|San Diego State Aztecs",
-  "cbb|2026-11-27|Liberty Flames|St. Thomas Tommies",
-  "cbb|2026-11-27|Oregon Ducks|Maryland Terrapins",
-  "cbb|2026-11-27|Vermont Catamounts|Merrimack Warriors",
-  "cbb|2026-11-27|Hampton Pirates|UMass Lowell River Hawks",
   "wta|2026-11-28|Guiomar Maristany Zuleta De Reales|Varvara Lepchenko",
   "wta|2026-11-28|Veronika Erjavec|Julia Riera",
   "MEX|2026-11-30|Guadalajara Chivas|Pachuca",
@@ -1345,11 +1243,7 @@
   "wta|2026-12-05|Aliona Falei|Zhang Shuai",
   "wta|2026-12-05|Laura Pigossi|Ipek Oz",
   "wta|2026-12-05|Darja Semenistaja|Anastasia Zolotareva",
-  "fc|2405039",
-  "fc|2407753",
-  "fc|2407755",
-  "fc|2407757",
-  "fc|2405710",
+  "wta|2026-12-05|Clara Burel|Teodora Kostovic",
   "fc|2405712",
   "fc|2407761",
   "fc|2407823",
@@ -2345,12 +2239,58 @@
   "fc|2414215",
   "fc|2414353",
   "fc|2414846",
-  "wta|2026-12-05|Clara Burel|Teodora Kostovic",
   "cs2|135629",
   "cs2|135558",
   "fc|2414848",
   "fc|2414357",
-  "fc|2413850"
+  "fc|2413850",
+  "ARG|2026-12-07|Rosario Central|Boca Juniors",
+  "MEX|2026-12-07|Guadalajara Chivas|Monterrey",
+  "SP2|2026-12-07|Burgos|Cadiz",
+  "G1|2026-12-07|Panetolikos|Atromitos",
+  "T1|2026-12-07|Kasimpasa|Goztep",
+  "I1|2026-12-07|Venezia|Sassuolo",
+  "SP2|2026-12-07|Cordoba|Las Palmas",
+  "DNK|2026-12-07|Viborg|Sonderjyske",
+  "POL|2026-12-07|Wisla Plock|Slask Wroclaw",
+  "F2|2026-12-07|Rodez|Reims",
+  "I1|2026-12-07|Fiorentina|Cagliari",
+  "SC0|2026-12-07|Hibernian|Rangers",
+  "SP1|2026-12-07|Sevilla|Malaga",
+  "P1|2026-12-07|Alverca|Moreirense",
+  "nba|2026-12-08|Indiana Pacers|Miami Heat",
+  "nba|2026-12-08|Toronto Raptors|Charlotte Hornets",
+  "nba|2026-12-08|Chicago Bulls|Brooklyn Nets",
+  "nba|2026-12-08|New Orleans Pelicans|Golden State Warriors",
+  "nfl|2026-12-08|Seattle Seahawks|Dallas Cowboys",
+  "nhl|2026-12-07|New York Islanders|Colorado Avalanche",
+  "nhl|2026-12-08|Tampa Bay Lightning|Columbus Blue Jackets",
+  "nhl|2026-12-08|New York Rangers|New Jersey Devils",
+  "nhl|2026-12-08|Vancouver Canucks|Washington Capitals",
+  "cbb|2026-12-07|Western Carolina Catamounts|Southern Virginia Knights",
+  "cbb|2026-12-07|VMI Keydets|Christendom Crusaders",
+  "cbb|2026-12-07|Army Black Knights|York (NY) Cardinals",
+  "cbb|2026-12-08|Iowa Hawkeyes|Indiana Hoosiers",
+  "cbb|2026-12-08|Lafayette Leopards|Pennsylvania Quakers",
+  "cbb|2026-12-08|Lamar Cardinals|East Texas A&M Lions",
+  "cbb|2026-12-08|Seton Hall Pirates|NJIT Highlanders",
+  "cbb|2026-12-08|SE Louisiana Lions|Houston Christian Huskies",
+  "cbb|2026-12-08|VCU Rams|North Carolina Central Eagles",
+  "cbb|2026-12-08|Coppin State Eagles|Mercyhurst Lakers",
+  "cbb|2026-12-08|Charleston Southern Buccaneers|Warren Wilson Owls",
+  "cbb|2026-12-08|Fordham Rams|Fairleigh Dickinson Knights",
+  "cbb|2026-12-08|Mississippi State Bulldogs|Alabama A&M Bulldogs",
+  "cbb|2026-12-08|Tennessee Tech Golden Eagles|Welch Flames",
+  "cbb|2026-12-08|LSU New Orleans Privateers|Texas A&M-Corpus Christi Islanders",
+  "cbb|2026-12-08|McNeese Cowboys|Incarnate Word Cardinals",
+  "cbb|2026-12-08|Loyola Marymount Lions|Florida Gulf Coast Eagles",
+  "cbb|2026-12-08|Ole Miss Rebels|William & Mary Tribe",
+  "cbb|2026-12-08|Montana State Bobcats|West Coast Baptist Eagles",
+  "cbb|2026-12-08|Oklahoma Sooners|Alabama State Hornets",
+  "cs2|135003",
+  "fc|2414374",
+  "fc|2414378",
+  "fc|2414369"
  ],
  "signals": [
   {
@@ -6382,18 +6322,6 @@
    "pick": "Más de 229.5 puntos",
    "league": "🏀 NBA",
    "sport": "🏀",
-   "info": [
-    "📊 <b>Escenarios</b>: total esperado <b>230.2</b> puntos · línea 229.5",
-    "Más 49% · Menos 51%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Atlanta Hawks ✅✅✅✅✅ | Philadelphia 76ers ✅❌✅✅❌",
-    "• H2H: 43 desde 2016: 23-20",
-    "• Bajas: Atlanta Hawks: 5 fuera, 0 duda (Jock Landale, Asa Newell, CJ McCollum); Philadelphia 76ers: 3 fuera, 0 duda (Dean Wade, Jaylen Brown, Ariel Hukporti)",
-    "",
-    "🧩 Combinada: Gana Atlanta Hawks + Más de 229.5 puntos → prob. 23%, cuota justa 4.26",
-    "🎯 No simulada (NBA): cuota DraftKings aprox. 3.95 (producto de piernas) · prob. 23% · ventaja -7%"
-   ],
    "context": "Atlanta Hawks vs Philadelphia 76ers (🏀 NBA). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 230.2 frente a línea 229.5. Forma Atlanta Hawks ✅✅✅✅✅, Philadelphia 76ers ✅❌✅✅❌. H2H 43 desde 2016: 23-20. Bajas: Atlanta Hawks: 5 fuera, 0 duda (Jock Landale, Asa Newell, CJ McCollum); Philadelphia 76ers: 3 fuera, 0 duda (Dean Wade, Jaylen Brown, Ariel Hukporti).",
    "captured": "2026-12-02T00:14",
    "version": "79065ea",
@@ -6415,17 +6343,6 @@
    "pick": "Atlanta Hawks +1.5",
    "league": "🏀 NBA",
    "sport": "🏀",
-   "info": [
-    "📊 <b>Escenarios</b>: Atlanta Hawks cubre +1.5 con prob. 49% (casas 49%)",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Atlanta Hawks ✅✅✅✅✅ | Philadelphia 76ers ✅❌✅✅❌",
-    "• H2H: 43 desde 2016: 23-20",
-    "• Bajas: Atlanta Hawks: 5 fuera, 0 duda (Jock Landale, Asa Newell, CJ McCollum); Philadelphia 76ers: 3 fuera, 0 duda (Dean Wade, Jaylen Brown, Ariel Hukporti)",
-    "",
-    "🧩 Combinada: Gana Atlanta Hawks + Más de 229.5 puntos → prob. 23%, cuota justa 4.26",
-    "🎯 No simulada (NBA): cuota DraftKings aprox. 3.95 (producto de piernas) · prob. 23% · ventaja -7%"
-   ],
    "context": "Atlanta Hawks vs Philadelphia 76ers (🏀 NBA). Hándicap Atlanta Hawks +1.5: margen esperado desde el Elo (gana Atlanta Hawks 57%). Forma Atlanta Hawks ✅✅✅✅✅, Philadelphia 76ers ✅❌✅✅❌. H2H 43 desde 2016: 23-20. Bajas: Atlanta Hawks: 5 fuera, 0 duda (Jock Landale, Asa Newell, CJ McCollum); Philadelphia 76ers: 3 fuera, 0 duda (Dean Wade, Jaylen Brown, Ariel Hukporti).",
    "captured": "2026-12-02T00:14",
    "version": "79065ea",
@@ -6446,31 +6363,6 @@
    "start": "2026-12-05T00:00Z",
    "league": "🏀 NBA",
    "sport": "🏀",
-   "info": [
-    "📊 <b>Escenarios</b> (Elo con 13.905 partidos y bajas)",
-    "Gana Atlanta Hawks 57% · Gana Philadelphia 76ers 43%",
-    "Casas: Atlanta Hawks 47% · Philadelphia 76ers 53%",
-    "Hándicap PHI -1.5 · Total puntos 229.5",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Atlanta Hawks ✅✅✅✅✅ | Philadelphia 76ers ✅❌✅✅❌",
-    "• H2H: 43 desde 2016: 23-20",
-    "• Bajas: Atlanta Hawks: 5 fuera, 0 duda (Jock Landale, Asa Newell, CJ McCollum); Philadelphia 76ers: 3 fuera, 0 duda (Dean Wade, Jaylen Brown, Ariel Hukporti)",
-    "• Favorito de las casas: Philadelphia 76ers @ 1.81",
-    "",
-    "🏀 <b>Props esperados</b> (pts · reb · ast · triples; rango 80 %; mejor que la media de sus 10 últimos: log-loss puntos 0.6867→0.6607; solo referencia)",
-    "Dyson Daniels (Hawks, 33 min): 10.5 (4-18) pts · 8.0 (4-13) reb · 5.8 (2-10) ast · 0.5 (0-1) 3p",
-    "Jalen Johnson (Hawks, 33 min): 19.2 (8-33) pts · 9.0 (4-14) reb · 6.0 (2-10) ast · 1.3 (0-3) 3p",
-    "Onyeka Okongwu (Hawks, 31 min): 14.1 (5-24) pts · 7.7 (3-13) reb · 2.6 (1-5) ast · 1.8 (0-4) 3p",
-    "Nickeil Alexander-Walker (Hawks, 31 min): 19.3 (8-33) pts · 3.5 (1-6) reb · 3.0 (1-6) ast · 3.2 (1-6) 3p",
-    "VJ Edgecombe (76ers, 34 min): 14.5 (6-25) pts · 6.0 (2-10) reb · 4.4 (2-8) ast · 1.6 (0-3) 3p",
-    "Tyrese Maxey (76ers, 33 min): 21.8 (9-37) pts · 3.2 (1-6) reb · 5.2 (2-9) ast · 2.1 (0-4) 3p",
-    "LeBron James (76ers, 31 min): 17.8 (7-30) pts · 6.4 (3-11) reb · 6.5 (3-11) ast · 1.3 (0-3) 3p",
-    "Joel Embiid (76ers, 31 min): 22.2 (9-38) pts · 7.9 (4-13) reb · 4.2 (1-7) ast · 0.9 (0-2) 3p",
-    "",
-    "🧩 Combinada: Gana Atlanta Hawks + Más de 229.5 puntos → prob. 23%, cuota justa 4.26",
-    "🎯 No simulada (NBA): cuota DraftKings aprox. 3.95 (producto de piernas) · prob. 23% · ventaja -7%"
-   ],
    "context": "Atlanta Hawks vs Philadelphia 76ers (🏀 NBA, baloncesto). Modelo Elo con 10 años de historial ajustado por bajas: Atlanta Hawks 57%, Philadelphia 76ers 43%. Cuotas DraftKings 2.04/1.813, hándicap PHI -1.5, total 229.5. Forma Atlanta Hawks ✅✅✅✅✅, Philadelphia 76ers ✅❌✅✅❌. H2H 43 desde 2016: 23-20. Bajas Atlanta Hawks: Jock Landale lesionado; Asa Newell lesionado; CJ McCollum lesionado; Mouhamed Gueye lesionado; Henri Veesaar lesionado. Bajas Philadelphia 76ers: Dean Wade lesionado; Jaylen Brown lesionado; Ariel Hukporti lesionado.",
    "captured": "2026-12-02T00:14",
    "version": "79065ea",
@@ -6667,15 +6559,6 @@
    "pick": "Más de 52.5 puntos",
    "league": "🏈 NCAA Football",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b>: total esperado <b>50.1</b> puntos · línea 52.5",
-    "Más 50% · Menos 50%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Georgia Southern Eagles ✅✅✅✅✅ | Louisiana Tech Bulldogs ✅✅✅✅❌",
-    "• H2H: 2 desde 2020: 2-0",
-    "• Bajas: Georgia Southern Eagles: sin bajas; Louisiana Tech Bulldogs: sin bajas"
-   ],
    "context": "Georgia Southern Eagles vs Louisiana Tech Bulldogs (🏈 NCAA Football). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 50.1 frente a línea 52.5. Forma Georgia Southern Eagles ✅✅✅✅✅, Louisiana Tech Bulldogs ✅✅✅✅❌. H2H 2 desde 2020: 2-0. Bajas: Georgia Southern Eagles: sin bajas; Louisiana Tech Bulldogs: sin bajas.",
    "captured": "2026-12-02T00:14",
    "version": "79065ea",
@@ -6697,14 +6580,6 @@
    "pick": "Georgia Southern Eagles -2.5",
    "league": "🏈 NCAA Football",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b>: Georgia Southern Eagles cubre -2.5 con prob. 51% (casas 51%)",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Georgia Southern Eagles ✅✅✅✅✅ | Louisiana Tech Bulldogs ✅✅✅✅❌",
-    "• H2H: 2 desde 2020: 2-0",
-    "• Bajas: Georgia Southern Eagles: sin bajas; Louisiana Tech Bulldogs: sin bajas"
-   ],
    "context": "Georgia Southern Eagles vs Louisiana Tech Bulldogs (🏈 NCAA Football). Hándicap Georgia Southern Eagles -2.5: margen esperado desde el Elo (gana Georgia Southern Eagles 71%). Forma Georgia Southern Eagles ✅✅✅✅✅, Louisiana Tech Bulldogs ✅✅✅✅❌. H2H 2 desde 2020: 2-0. Bajas: Georgia Southern Eagles: sin bajas; Louisiana Tech Bulldogs: sin bajas.",
    "captured": "2026-12-02T00:14",
    "version": "79065ea",
@@ -6725,18 +6600,6 @@
    "start": "2026-12-05T00:00Z",
    "league": "🏈 NCAA Football",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b> (Elo con 9.724 partidos y bajas)",
-    "Gana Georgia Southern Eagles 71% · Gana Louisiana Tech Bulldogs 29%",
-    "Casas: Georgia Southern Eagles 56% · Louisiana Tech Bulldogs 44%",
-    "Hándicap GASO -2.5 · Total puntos 52.5",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Georgia Southern Eagles ✅✅✅✅✅ | Louisiana Tech Bulldogs ✅✅✅✅❌",
-    "• H2H: 2 desde 2020: 2-0",
-    "• Bajas: Georgia Southern Eagles: sin bajas; Louisiana Tech Bulldogs: sin bajas",
-    "• Favorito de las casas: Georgia Southern Eagles @ 1.70"
-   ],
    "context": "Georgia Southern Eagles vs Louisiana Tech Bulldogs (🏈 NCAA Football, fútbol americano). Modelo Elo con 10 años de historial ajustado por bajas: Georgia Southern Eagles 71%, Louisiana Tech Bulldogs 29%. Cuotas DraftKings 1.704/2.2, hándicap GASO -2.5, total 52.5. Forma Georgia Southern Eagles ✅✅✅✅✅, Louisiana Tech Bulldogs ✅✅✅✅❌. H2H 2 desde 2020: 2-0. Bajas Georgia Southern Eagles: ninguna. Bajas Louisiana Tech Bulldogs: ninguna.",
    "captured": "2026-12-02T00:14",
    "version": "79065ea",
@@ -20748,7 +20611,12 @@
    "version": "73e3aa5",
    "bajas": "Galatasaray: 0 fuera, 2 duda; Rizespor: 0 fuera, 4 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "3-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -20769,7 +20637,12 @@
    "version": "73e3aa5",
    "bajas": "Galatasaray: 0 fuera, 2 duda; Rizespor: 0 fuera, 4 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "3-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -20790,7 +20663,12 @@
    "version": "73e3aa5",
    "bajas": "Galatasaray: 0 fuera, 2 duda; Rizespor: 0 fuera, 4 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "3-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -20811,7 +20689,12 @@
    "version": "73e3aa5",
    "bajas": "Galatasaray: 0 fuera, 2 duda; Rizespor: 0 fuera, 4 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "3-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -20832,7 +20715,12 @@
    "version": "73e3aa5",
    "bajas": "Galatasaray: 0 fuera, 2 duda; Rizespor: 0 fuera, 4 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "3-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -20853,7 +20741,12 @@
    "version": "73e3aa5",
    "bajas": "Galatasaray: 0 fuera, 2 duda; Rizespor: 0 fuera, 4 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "3-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -20895,7 +20788,12 @@
    "version": "73e3aa5",
    "bajas": "Bielefeld: sin bajas; Dresden: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -20916,7 +20814,12 @@
    "version": "73e3aa5",
    "bajas": "Bielefeld: sin bajas; Dresden: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -20937,7 +20840,12 @@
    "version": "73e3aa5",
    "bajas": "Bielefeld: sin bajas; Dresden: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -20958,7 +20866,12 @@
    "version": "73e3aa5",
    "bajas": "Bielefeld: sin bajas; Dresden: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -20979,7 +20892,12 @@
    "version": "73e3aa5",
    "bajas": "Bielefeld: sin bajas; Dresden: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -21000,7 +20918,12 @@
    "version": "73e3aa5",
    "bajas": "Bielefeld: sin bajas; Dresden: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHA",
@@ -21042,7 +20965,12 @@
    "version": "73e3aa5",
    "bajas": "Cottbus: 0 fuera, 2 duda; Osnabruck: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -21063,7 +20991,12 @@
    "version": "73e3aa5",
    "bajas": "Cottbus: 0 fuera, 2 duda; Osnabruck: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -21084,7 +21017,12 @@
    "version": "73e3aa5",
    "bajas": "Cottbus: 0 fuera, 2 duda; Osnabruck: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -21105,7 +21043,12 @@
    "version": "73e3aa5",
    "bajas": "Cottbus: 0 fuera, 2 duda; Osnabruck: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -21126,7 +21069,12 @@
    "version": "73e3aa5",
    "bajas": "Cottbus: 0 fuera, 2 duda; Osnabruck: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -21147,7 +21095,12 @@
    "version": "73e3aa5",
    "bajas": "Cottbus: 0 fuera, 2 duda; Osnabruck: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -21189,7 +21142,12 @@
    "version": "73e3aa5",
    "bajas": "Annecy: sin bajas; Laval: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "3-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -21210,7 +21168,12 @@
    "version": "73e3aa5",
    "bajas": "Annecy: sin bajas; Laval: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "3-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -21231,7 +21194,12 @@
    "version": "73e3aa5",
    "bajas": "Annecy: sin bajas; Laval: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "3-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -21252,7 +21220,12 @@
    "version": "73e3aa5",
    "bajas": "Annecy: sin bajas; Laval: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "3-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -21273,7 +21246,12 @@
    "version": "73e3aa5",
    "bajas": "Annecy: sin bajas; Laval: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "3-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -21294,7 +21272,12 @@
    "version": "73e3aa5",
    "bajas": "Annecy: sin bajas; Laval: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "3-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHA",
@@ -21336,7 +21319,12 @@
    "version": "73e3aa5",
    "bajas": "Boulogne: sin bajas; Pau FC: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "4-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -21357,7 +21345,12 @@
    "version": "73e3aa5",
    "bajas": "Boulogne: sin bajas; Pau FC: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "4-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -21378,7 +21371,12 @@
    "version": "73e3aa5",
    "bajas": "Boulogne: sin bajas; Pau FC: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "4-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -21399,7 +21397,12 @@
    "version": "73e3aa5",
    "bajas": "Boulogne: sin bajas; Pau FC: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "4-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -21420,7 +21423,12 @@
    "version": "73e3aa5",
    "bajas": "Boulogne: sin bajas; Pau FC: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "4-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -21441,7 +21449,12 @@
    "version": "73e3aa5",
    "bajas": "Boulogne: sin bajas; Pau FC: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "4-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "O25",
@@ -21482,7 +21495,12 @@
    "version": "73e3aa5",
    "bajas": "Clermont: sin bajas; Metz: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "0-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -21503,7 +21521,12 @@
    "version": "73e3aa5",
    "bajas": "Clermont: sin bajas; Metz: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -21524,7 +21547,12 @@
    "version": "73e3aa5",
    "bajas": "Clermont: sin bajas; Metz: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "0-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -21545,7 +21573,12 @@
    "version": "73e3aa5",
    "bajas": "Clermont: sin bajas; Metz: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -21566,7 +21599,12 @@
    "version": "73e3aa5",
    "bajas": "Clermont: sin bajas; Metz: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "0-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -21587,7 +21625,12 @@
    "version": "73e3aa5",
    "bajas": "Clermont: sin bajas; Metz: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHA",
@@ -21629,7 +21672,12 @@
    "version": "73e3aa5",
    "bajas": "Dijon: sin bajas; Sochaux: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -21650,7 +21698,12 @@
    "version": "73e3aa5",
    "bajas": "Dijon: sin bajas; Sochaux: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -21671,7 +21724,12 @@
    "version": "73e3aa5",
    "bajas": "Dijon: sin bajas; Sochaux: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -21692,7 +21750,12 @@
    "version": "73e3aa5",
    "bajas": "Dijon: sin bajas; Sochaux: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -21713,7 +21776,12 @@
    "version": "73e3aa5",
    "bajas": "Dijon: sin bajas; Sochaux: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -21734,7 +21802,12 @@
    "version": "73e3aa5",
    "bajas": "Dijon: sin bajas; Sochaux: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "U25",
@@ -21775,7 +21848,12 @@
    "version": "73e3aa5",
    "bajas": "Grenoble: sin bajas; Guingamp: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -21796,7 +21874,12 @@
    "version": "73e3aa5",
    "bajas": "Grenoble: sin bajas; Guingamp: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -21817,7 +21900,12 @@
    "version": "73e3aa5",
    "bajas": "Grenoble: sin bajas; Guingamp: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -21838,7 +21926,12 @@
    "version": "73e3aa5",
    "bajas": "Grenoble: sin bajas; Guingamp: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -21859,7 +21952,12 @@
    "version": "73e3aa5",
    "bajas": "Grenoble: sin bajas; Guingamp: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -21880,7 +21978,12 @@
    "version": "73e3aa5",
    "bajas": "Grenoble: sin bajas; Guingamp: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -21922,7 +22025,12 @@
    "version": "73e3aa5",
    "bajas": "Montpellier: sin bajas; Nantes: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -21943,7 +22051,12 @@
    "version": "73e3aa5",
    "bajas": "Montpellier: sin bajas; Nantes: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -21964,7 +22077,12 @@
    "version": "73e3aa5",
    "bajas": "Montpellier: sin bajas; Nantes: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -21985,7 +22103,12 @@
    "version": "73e3aa5",
    "bajas": "Montpellier: sin bajas; Nantes: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -22006,7 +22129,12 @@
    "version": "73e3aa5",
    "bajas": "Montpellier: sin bajas; Nantes: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -22027,7 +22155,12 @@
    "version": "73e3aa5",
    "bajas": "Montpellier: sin bajas; Nantes: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -22068,7 +22201,12 @@
    "version": "73e3aa5",
    "bajas": "Telstar: sin bajas; Groningen: 2 fuera, 0 duda (Etienne Vaessen, Rijk Janse)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -22089,7 +22227,12 @@
    "version": "73e3aa5",
    "bajas": "Telstar: sin bajas; Groningen: 2 fuera, 0 duda (Etienne Vaessen, Rijk Janse)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -22110,7 +22253,12 @@
    "version": "73e3aa5",
    "bajas": "Telstar: sin bajas; Groningen: 2 fuera, 0 duda (Etienne Vaessen, Rijk Janse)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -22131,7 +22279,12 @@
    "version": "73e3aa5",
    "bajas": "Telstar: sin bajas; Groningen: 2 fuera, 0 duda (Etienne Vaessen, Rijk Janse)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -22152,7 +22305,12 @@
    "version": "73e3aa5",
    "bajas": "Telstar: sin bajas; Groningen: 2 fuera, 0 duda (Etienne Vaessen, Rijk Janse)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -22173,7 +22331,12 @@
    "version": "73e3aa5",
    "bajas": "Telstar: sin bajas; Groningen: 2 fuera, 0 duda (Etienne Vaessen, Rijk Janse)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -22214,7 +22377,12 @@
    "version": "73e3aa5",
    "bajas": "Bayern Munich: 4 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Paderborn: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -22235,7 +22403,12 @@
    "version": "73e3aa5",
    "bajas": "Bayern Munich: 4 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Paderborn: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -22256,7 +22429,12 @@
    "version": "73e3aa5",
    "bajas": "Bayern Munich: 4 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Paderborn: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -22277,7 +22455,12 @@
    "version": "73e3aa5",
    "bajas": "Bayern Munich: 4 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Paderborn: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -22298,7 +22481,12 @@
    "version": "73e3aa5",
    "bajas": "Bayern Munich: 4 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Paderborn: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -22319,7 +22507,12 @@
    "version": "73e3aa5",
    "bajas": "Bayern Munich: 4 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Paderborn: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHA",
@@ -22361,7 +22554,12 @@
    "version": "73e3aa5",
    "bajas": "Pisa: 1 fuera, 3 duda (Henrik Meister); Sampdoria: 0 fuera, 6 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -22382,7 +22580,12 @@
    "version": "73e3aa5",
    "bajas": "Pisa: 1 fuera, 3 duda (Henrik Meister); Sampdoria: 0 fuera, 6 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "2-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -22403,7 +22606,12 @@
    "version": "73e3aa5",
    "bajas": "Pisa: 1 fuera, 3 duda (Henrik Meister); Sampdoria: 0 fuera, 6 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -22424,7 +22632,12 @@
    "version": "73e3aa5",
    "bajas": "Pisa: 1 fuera, 3 duda (Henrik Meister); Sampdoria: 0 fuera, 6 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "2-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -22445,7 +22658,12 @@
    "version": "73e3aa5",
    "bajas": "Pisa: 1 fuera, 3 duda (Henrik Meister); Sampdoria: 0 fuera, 6 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -22466,7 +22684,12 @@
    "version": "73e3aa5",
    "bajas": "Pisa: 1 fuera, 3 duda (Henrik Meister); Sampdoria: 0 fuera, 6 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "2-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -22654,7 +22877,12 @@
    "version": "73e3aa5",
    "bajas": "Bologna: 2 fuera, 2 duda (Emil Holm, Thijs Dallinga); Roma: 3 fuera, 3 duda (Wesley, Devyne Rensch, Lorenzo Pellegrini)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -22675,7 +22903,12 @@
    "version": "73e3aa5",
    "bajas": "Bologna: 2 fuera, 2 duda (Emil Holm, Thijs Dallinga); Roma: 3 fuera, 3 duda (Wesley, Devyne Rensch, Lorenzo Pellegrini)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -22696,7 +22929,12 @@
    "version": "73e3aa5",
    "bajas": "Bologna: 2 fuera, 2 duda (Emil Holm, Thijs Dallinga); Roma: 3 fuera, 3 duda (Wesley, Devyne Rensch, Lorenzo Pellegrini)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -22717,7 +22955,12 @@
    "version": "73e3aa5",
    "bajas": "Bologna: 2 fuera, 2 duda (Emil Holm, Thijs Dallinga); Roma: 3 fuera, 3 duda (Wesley, Devyne Rensch, Lorenzo Pellegrini)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -22738,7 +22981,12 @@
    "version": "73e3aa5",
    "bajas": "Bologna: 2 fuera, 2 duda (Emil Holm, Thijs Dallinga); Roma: 3 fuera, 3 duda (Wesley, Devyne Rensch, Lorenzo Pellegrini)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -22759,7 +23007,12 @@
    "version": "73e3aa5",
    "bajas": "Bologna: 2 fuera, 2 duda (Emil Holm, Thijs Dallinga); Roma: 3 fuera, 3 duda (Wesley, Devyne Rensch, Lorenzo Pellegrini)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -22801,7 +23054,12 @@
    "version": "73e3aa5",
    "bajas": "Sheffield United: sin bajas; West Ham: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -22822,7 +23080,12 @@
    "version": "73e3aa5",
    "bajas": "Sheffield United: sin bajas; West Ham: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -22843,7 +23106,12 @@
    "version": "73e3aa5",
    "bajas": "Sheffield United: sin bajas; West Ham: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -22864,7 +23132,12 @@
    "version": "73e3aa5",
    "bajas": "Sheffield United: sin bajas; West Ham: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -22885,7 +23158,12 @@
    "version": "73e3aa5",
    "bajas": "Sheffield United: sin bajas; West Ham: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -22906,7 +23184,12 @@
    "version": "73e3aa5",
    "bajas": "Sheffield United: sin bajas; West Ham: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -22948,7 +23231,12 @@
    "version": "73e3aa5",
    "bajas": "Alaves: 3 fuera, 1 duda (Hugo Novoa, Mikel Rodriguez, Facundo Garces); Espanol: 2 fuera, 2 duda (Pol Lozano, Kike Garcia)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -22969,7 +23257,12 @@
    "version": "73e3aa5",
    "bajas": "Alaves: 3 fuera, 1 duda (Hugo Novoa, Mikel Rodriguez, Facundo Garces); Espanol: 2 fuera, 2 duda (Pol Lozano, Kike Garcia)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "2-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -22990,7 +23283,12 @@
    "version": "73e3aa5",
    "bajas": "Alaves: 3 fuera, 1 duda (Hugo Novoa, Mikel Rodriguez, Facundo Garces); Espanol: 2 fuera, 2 duda (Pol Lozano, Kike Garcia)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -23011,7 +23309,12 @@
    "version": "73e3aa5",
    "bajas": "Alaves: 3 fuera, 1 duda (Hugo Novoa, Mikel Rodriguez, Facundo Garces); Espanol: 2 fuera, 2 duda (Pol Lozano, Kike Garcia)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -23032,7 +23335,12 @@
    "version": "73e3aa5",
    "bajas": "Alaves: 3 fuera, 1 duda (Hugo Novoa, Mikel Rodriguez, Facundo Garces); Espanol: 2 fuera, 2 duda (Pol Lozano, Kike Garcia)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "2-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -23053,7 +23361,12 @@
    "version": "73e3aa5",
    "bajas": "Alaves: 3 fuera, 1 duda (Hugo Novoa, Mikel Rodriguez, Facundo Garces); Espanol: 2 fuera, 2 duda (Pol Lozano, Kike Garcia)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -43640,26 +43953,16 @@
    "start": "2026-12-04T23:50:00+00:00",
    "league": "🎮⚽ FC 27 · Premier League",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 92.095 partidos)",
-    "Goles esperados: w1nkos 3.66 · Taz 4.03",
-    "Ganador: w1nkos 33% · empate 16% · Taz 51%",
-    "Total: más de 7.5 goles 50% · menos 50%",
-    "Hándicap Taz: −1.5 34% · −2.5 22%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: w1nkos ❌➖❌❌➖ | Taz ✅✅✅❌❌",
-    "• Partidos: w1nkos 1571 | Taz 1437",
-    "• Liga: Premier League",
-    "• Unibet: 1 1.86 · X 4.70 · 2 2.55 (sin margen 47%/19%/34%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.55 (+29%) · Paf España 2.55 (+29%)"
-   ],
    "context": "EA FC Esoccer Battle w1nkos vs Taz (Premier League): goles esperados 3.66-4.03, 1X2 33%/16%/51%. Sin cuotas de casa.",
    "captured": "2026-12-04T23:42",
    "version": "d4efc34",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "4-7",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -43675,26 +43978,16 @@
    "start": "2026-12-04T23:53:00+00:00",
    "league": "🎮⚽ FC 27 · Serie A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 92.095 partidos)",
-    "Goles esperados: Nightxx 2.97 · tizzy 4.18",
-    "Ganador: Nightxx 24% · empate 16% · tizzy 60%",
-    "Total: más de 7.5 goles 42% · menos 58%",
-    "Hándicap tizzy: −1.5 45% · −2.5 31%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Nightxx ❌✅❌✅✅ | tizzy ✅❌✅✅✅",
-    "• Partidos: Nightxx 1277 | tizzy 722",
-    "• Liga: Serie A",
-    "• Unibet: 1 2.38 · X 4.70 · 2 1.97 (sin margen 37%/19%/45%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.97 (+18%) · Paf España 1.97 (+18%)"
-   ],
    "context": "EA FC Esoccer Battle Nightxx vs tizzy (Serie A): goles esperados 2.97-4.18, 1X2 24%/16%/60%. Sin cuotas de casa.",
    "captured": "2026-12-04T23:42",
    "version": "d4efc34",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-5",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -43710,23 +44003,805 @@
    "start": "2026-12-04T23:56:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 92.095 partidos)",
-    "Goles esperados: hrk 3.00 · Kholys 3.01",
-    "Ganador: hrk 39% · empate 19% · Kholys 42%",
-    "Total: más de 6.5 goles 39% · menos 61%",
-    "Hándicap Kholys: −1.5 27% · −2.5 15%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: hrk ➖❌✅❌✅ | Kholys ❌❌✅✅✅",
-    "• Partidos: hrk 1127 | Kholys 702",
-    "• Liga: World Cup A",
-    "• Unibet: 1 2.12 · X 3.30 · 2 2.65 (sin margen 41%/26%/33%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.65 (+11%) · Paf España 2.65 (+11%)"
-   ],
    "context": "EA FC Esoccer Battle hrk vs Kholys (World Cup A): goles esperados 3.00-3.01, 1X2 39%/19%/42%. Sin cuotas de casa.",
    "captured": "2026-12-04T23:42",
    "version": "d4efc34",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "score": "3-3",
+   "result": false,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "A",
+   "odds": 2.55,
+   "book": "Bet365",
+   "p": 0.383,
+   "implied": 0.383,
+   "edge": -0.024,
+   "key": "ARG|2026-12-07|Rosario Central|Boca Juniors",
+   "match": "Rosario Central vs Boca Juniors",
+   "pick": "Boca Juniors",
+   "start": "2026-12-07T01:00:00+00:00",
+   "league": "🇦🇷 Liga Profesional",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 1.25 - 1.10)",
+    "1 39% · X 29% · 2 32%",
+    "1X 68% · X2 61% · 12 71%",
+    "+1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 48%",
+    "Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Rosario Central ✅✅✅✅➖ | Boca Juniors ✅✅✅✅➖",
+    "• H2H: 15 desde 2013: 4V-6E-5D · 2.1 goles/partido · +2.5 en 47%",
+    "• Bajas: Rosario Central: sin bajas; Boca Juniors: sin bajas",
+    "• Favorito de las casas: Boca Juniors @ 2.55"
+   ],
+   "context": "Rosario Central vs Boca Juniors (🇦🇷 Liga Profesional). Modelo Poisson con historial desde 2005 y bajas: 1 39% X 29% 2 32%, +2.5 42%, ambos marcan 48%. Forma Rosario Central ✅✅✅✅➖, Boca Juniors ✅✅✅✅➖ (✅ victoria ➖ empate ❌ derrota). H2H 15 desde 2013: 4V-6E-5D · 2.1 goles/partido · +2.5 en 47%. Bajas Rosario Central: ninguna. Bajas Boca Juniors: ninguna.",
+   "captured": "2026-12-05T00:11",
+   "version": "60f44ac",
+   "bajas": "Rosario Central: sin bajas; Boca Juniors: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "odds": 2.25,
+   "book": "mejor del mercado",
+   "p": 0.436,
+   "implied": 0.436,
+   "edge": -0.019,
+   "key": "MEX|2026-12-07|Guadalajara Chivas|Monterrey",
+   "match": "Guadalajara Chivas vs Monterrey",
+   "pick": "Guadalajara Chivas",
+   "start": "2026-12-07T02:07:00+00:00",
+   "league": "🇲🇽 Liga MX",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 1.56 - 1.14)",
+    "1 49% · X 26% · 2 25%",
+    "1X 75% · X2 51% · 12 74%",
+    "+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 54%",
+    "Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Guadalajara Chivas ➖✅❌✅➖ | Monterrey ✅✅➖✅➖",
+    "• H2H: 30 desde 2012: 14V-6E-10D · 2.7 goles/partido · +2.5 en 53%",
+    "• Bajas: Guadalajara Chivas: sin bajas; Monterrey: sin bajas",
+    "• Favorito de las casas: Guadalajara Chivas @ 2.25"
+   ],
+   "context": "Guadalajara Chivas vs Monterrey (🇲🇽 Liga MX). Modelo Poisson con historial desde 2005 y bajas: 1 49% X 26% 2 25%, +2.5 51%, ambos marcan 54%. Forma Guadalajara Chivas ➖✅❌✅➖, Monterrey ✅✅➖✅➖ (✅ victoria ➖ empate ❌ derrota). H2H 30 desde 2012: 14V-6E-10D · 2.7 goles/partido · +2.5 en 53%. Bajas Guadalajara Chivas: ninguna. Bajas Monterrey: ninguna.",
+   "captured": "2026-12-05T00:11",
+   "version": "60f44ac",
+   "bajas": "Guadalajara Chivas: sin bajas; Monterrey: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "AHA",
+   "line": 0.5,
+   "odds": 2.0,
+   "book": "mejor del mercado",
+   "p": 0.476,
+   "implied": 0.474,
+   "edge": -0.048,
+   "key": "SP2|2026-12-07|Burgos|Cadiz",
+   "match": "Burgos vs Cadiz",
+   "pick": "Cadiz +0.5 (hándicap asiático)",
+   "start": "2026-12-07T15:15:00+00:00",
+   "league": "🇪🇸 LaLiga 2",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 1.42 - 0.86)",
+    "1 58% · X 26% · 2 16%",
+    "1X 84% · X2 42% · 12 74%",
+    "+1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 44%",
+    "Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Burgos ➖✅❌✅❌ | Cadiz ❌❌➖✅❌",
+    "• H2H: 4 desde 2024: 1V-3E-0D · 3.0 goles/partido · +2.5 en 50%",
+    "• Bajas: Burgos: sin bajas; Cadiz: 0 fuera, 1 duda",
+    "• Favorito de las casas: Burgos @ 1.80",
+    "",
+    "📐 <b>Estadísticas esperadas</b>",
+    "Córners 5.8 - 3.4: total +9.5 44% · Burgos +5.5 49% · Cadiz +4.5 27%",
+    "Tarjetas 2.3 - 2.8: total +6.5 27% · Burgos +2.5 41% · Cadiz +3.5 31%",
+    "Faltas 12.9 - 13.5: total +26.5 48% · Burgos +13.5 42% · Cadiz +13.5 48%",
+    "Tiros a puerta 4.9 - 2.8: total +8.5 38% · Burgos +5.5 37% · Cadiz +4.5 17%",
+    "🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Cadiz + Menos de 4.5 córners de Cadiz + Menos de 6.5 tarjetas → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)",
+    "🚀 Combinada larga: Menos de 4.5 tiros a puerta de Cadiz + Menos de 4.5 córners de Cadiz + Menos de 6.5 tarjetas + Menos de 2.5 goles + Menos de 13.5 faltas de Burgos → prob. 18%, cuota justa 5.66"
+   ],
+   "context": "Burgos vs Cadiz (🇪🇸 LaLiga 2). Modelo Poisson con historial desde 2005 y bajas: 1 58% X 26% 2 16%, +2.5 40%, ambos marcan 44%. Forma Burgos ➖✅❌✅❌, Cadiz ❌❌➖✅❌ (✅ victoria ➖ empate ❌ derrota). H2H 4 desde 2024: 1V-3E-0D · 3.0 goles/partido · +2.5 en 50%. Bajas Burgos: ninguna. Bajas Cadiz: Francisco Mwepu F duda 0 PJ. Estadísticas del modelo: Córners 5.8 - 3.4: total +9.5 44% · Burgos +5.5 49% · Cadiz +4.5 27% | Tarjetas 2.3 - 2.8: total +6.5 27% · Burgos +2.5 41% · Cadiz +3.5 31% | Faltas 12.9 - 13.5: total +26.5 48% · Burgos +13.5 42% · Cadiz +13.5 48% | Tiros a puerta 4.9 - 2.8: total +8.5 38% · Burgos +5.5 37% · Cadiz +4.5 17% | 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Cadiz + Menos de 4.5 córners de Cadiz + Menos de 6.5 tarjetas → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más) | 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Cadiz + Menos de 4.5 córners de Cadiz + Menos de 6.5 tarjetas + Menos de 2.5 goles + Menos de 13.5 faltas de Burgos → prob. 18%, cuota justa 5.66.",
+   "captured": "2026-12-05T00:11",
+   "version": "60f44ac",
+   "bajas": "Burgos: sin bajas; Cadiz: 0 fuera, 1 duda",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "odds": 3.5,
+   "book": "Bet365",
+   "p": 0.272,
+   "implied": 0.272,
+   "edge": -0.047,
+   "key": "G1|2026-12-07|Panetolikos|Atromitos",
+   "match": "Panetolikos vs Atromitos",
+   "pick": "Panetolikos",
+   "start": "2026-12-07T17:00:00+00:00",
+   "league": "🇬🇷 Super League",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 0.96 - 1.36)",
+    "1 29% · X 29% · 2 42%",
+    "1X 58% · X2 71% · 12 71%",
+    "+1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 46%",
+    "Marcadores: 1-1 13% · 0-1 13% · 0-0 10% · 0-2 9%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Panetolikos ❌❌❌✅❌ | Atromitos ❌✅➖➖❌",
+    "• H2H: 35 desde 2011: 10V-11E-14D · 2.3 goles/partido · +2.5 en 34%",
+    "• Bajas: Panetolikos: sin bajas; Atromitos: sin bajas",
+    "• Favorito de las casas: Atromitos @ 2.10",
+    "",
+    "📐 <b>Estadísticas esperadas</b>",
+    "Córners 4.4 - 4.1: total +9.5 35% · Panetolikos +4.5 43% · Atromitos +4.5 39%",
+    "Tarjetas 2.6 - 2.8: total +5.5 45% · Panetolikos +2.5 49% · Atromitos +2.5 52%",
+    "Faltas 14.6 - 15.9: total +30.5 48% · Panetolikos +15.5 39% · Atromitos +15.5 52%",
+    "Tiros a puerta 3.4 - 3.8: total +7.5 44% · Panetolikos +4.5 27% · Atromitos +3.5 52%",
+    "🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Panetolikos + Menos de 9.5 córners + Menos de 15.5 faltas de Panetolikos → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más)",
+    "🚀 Combinada larga: Menos de 4.5 tiros a puerta de Panetolikos + Menos de 9.5 córners + Menos de 15.5 faltas de Panetolikos + Menos de 2.5 goles + Menos de 5.5 tarjetas → prob. 11%, cuota justa 8.93"
+   ],
+   "context": "Panetolikos vs Atromitos (🇬🇷 Super League). Modelo Poisson con historial desde 2005 y bajas: 1 29% X 29% 2 42%, +2.5 41%, ambos marcan 46%. Forma Panetolikos ❌❌❌✅❌, Atromitos ❌✅➖➖❌ (✅ victoria ➖ empate ❌ derrota). H2H 35 desde 2011: 10V-11E-14D · 2.3 goles/partido · +2.5 en 34%. Bajas Panetolikos: ninguna. Bajas Atromitos: ninguna. Estadísticas del modelo: Córners 4.4 - 4.1: total +9.5 35% · Panetolikos +4.5 43% · Atromitos +4.5 39% | Tarjetas 2.6 - 2.8: total +5.5 45% · Panetolikos +2.5 49% · Atromitos +2.5 52% | Faltas 14.6 - 15.9: total +30.5 48% · Panetolikos +15.5 39% · Atromitos +15.5 52% | Tiros a puerta 3.4 - 3.8: total +7.5 44% · Panetolikos +4.5 27% · Atromitos +3.5 52% | 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Panetolikos + Menos de 9.5 córners + Menos de 15.5 faltas de Panetolikos → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más) | 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Panetolikos + Menos de 9.5 córners + Menos de 15.5 faltas de Panetolikos + Menos de 2.5 goles + Menos de 5.5 tarjetas → prob. 11%, cuota justa 8.93.",
+   "captured": "2026-12-05T00:11",
+   "version": "60f44ac",
+   "bajas": "Panetolikos: sin bajas; Atromitos: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "AHA",
+   "line": -0.0,
+   "odds": 1.95,
+   "book": "mejor del mercado",
+   "p": 0.493,
+   "implied": 0.491,
+   "edge": -0.039,
+   "key": "T1|2026-12-07|Kasimpasa|Goztep",
+   "match": "Kasimpasa vs Goztep",
+   "pick": "Goztep -0 (hándicap asiático)",
+   "start": "2026-12-07T17:00:00+00:00",
+   "league": "🇹🇷 Süper Lig",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 1.43 - 1.56)",
+    "1 36% · X 28% · 2 35%",
+    "1X 65% · X2 64% · 12 72%",
+    "+1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 61%",
+    "Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Kasimpasa ✅➖✅✅❌ | Goztep ✅✅❌✅❌",
+    "• H2H: 14 desde 2017: 6V-3E-5D · 3.0 goles/partido · +2.5 en 57%",
+    "• Bajas: Kasimpasa: 2 fuera, 1 duda (Claudio Winck, Ayberk Karapo); Goztep: 0 fuera, 3 duda",
+    "• Favorito de las casas: Kasimpasa @ 2.50",
+    "",
+    "📐 <b>Estadísticas esperadas</b>",
+    "Córners 5.2 - 4.4: total +9.5 48% · Kasimpasa +5.5 41% · Goztep +4.5 44%",
+    "Tarjetas 2.3 - 2.4: total +4.5 50% · Kasimpasa +2.5 41% · Goztep +2.5 43%",
+    "Faltas 12.2 - 16.9: total +26.5 66% · Kasimpasa +13.5 35% · Goztep +13.5 77%",
+    "Tiros a puerta 4.9 - 4.1: total +9.5 41% · Kasimpasa +5.5 37% · Goztep +4.5 39%",
+    "🧩 Crear apuesta: Más de 13.5 faltas de Goztep + Menos de 5.5 tiros a puerta de Kasimpasa → prob. 50%, cuota justa 2.01 (solo vale si la casa paga más)",
+    "🚀 Combinada larga: Más de 13.5 faltas de Goztep + Menos de 5.5 tiros a puerta de Kasimpasa + Menos de 5.5 córners de Kasimpasa + Menos de 2.5 tarjetas de Kasimpasa + Más de 2.5 goles → prob. 9%, cuota justa 11.20"
+   ],
+   "context": "Kasimpasa vs Goztep (🇹🇷 Süper Lig). Modelo Poisson con historial desde 2005 y bajas: 1 36% X 28% 2 35%, +2.5 57%, ambos marcan 61%. Forma Kasimpasa ✅➖✅✅❌, Goztep ✅✅❌✅❌ (✅ victoria ➖ empate ❌ derrota). H2H 14 desde 2017: 6V-3E-5D · 3.0 goles/partido · +2.5 en 57%. Bajas Kasimpasa: Ayberk Karapo D sancionado 12 PJ; Claudio Winck D sancionado 13 PJ; Kevin Mouanga M duda 4 PJ. Bajas Goztep: Efkan Bekiroglu F duda 10 PJ; Novatus Miroshi M duda 11 PJ; Furkan Bayir D duda 0 PJ. Estadísticas del modelo: Córners 5.2 - 4.4: total +9.5 48% · Kasimpasa +5.5 41% · Goztep +4.5 44% | Tarjetas 2.3 - 2.4: total +4.5 50% · Kasimpasa +2.5 41% · Goztep +2.5 43% | Faltas 12.2 - 16.9: total +26.5 66% · Kasimpasa +13.5 35% · Goztep +13.5 77% | Tiros a puerta 4.9 - 4.1: total +9.5 41% · Kasimpasa +5.5 37% · Goztep +4.5 39% | 🧩 Crear apuesta: Más de 13.5 faltas de Goztep + Menos de 5.5 tiros a puerta de Kasimpasa → prob. 50%, cuota justa 2.01 (solo vale si la casa paga más) | 🚀 Combinada larga: Más de 13.5 faltas de Goztep + Menos de 5.5 tiros a puerta de Kasimpasa + Menos de 5.5 córners de Kasimpasa + Menos de 2.5 tarjetas de Kasimpasa + Más de 2.5 goles → prob. 9%, cuota justa 11.20.",
+   "captured": "2026-12-05T00:11",
+   "version": "60f44ac",
+   "bajas": "Kasimpasa: 2 fuera, 1 duda (Claudio Winck, Ayberk Karapo); Goztep: 0 fuera, 3 duda",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "AHA",
+   "line": 0.25,
+   "odds": 1.93,
+   "book": "mejor del mercado",
+   "p": 0.506,
+   "implied": 0.501,
+   "edge": -0.024,
+   "key": "I1|2026-12-07|Venezia|Sassuolo",
+   "match": "Venezia vs Sassuolo",
+   "pick": "Sassuolo +0.25 (hándicap asiático)",
+   "start": "2026-12-07T17:30:00+00:00",
+   "league": "🇮🇹 Serie A",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 1.19 - 1.26)",
+    "1 41% · X 29% · 2 29%",
+    "1X 71% · X2 59% · 12 71%",
+    "+1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 51%",
+    "Marcadores: 1-1 14% · 0-1 10% · 1-0 10% · 0-0 9%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Venezia ❌❌✅❌➖ | Sassuolo ❌❌❌❌➖",
+    "• H2H: 2 desde 2021: 0V-0E-2D · 4.5 goles/partido · +2.5 en 100%",
+    "• Bajas: Venezia: 1 fuera, 5 duda (Marin Sverko); Sassuolo: 4 fuera, 1 duda (Vasilije Adzic, Jay Idzes, Janis Antiste)",
+    "• Favorito de las casas: Venezia @ 2.20",
+    "",
+    "📐 <b>Estadísticas esperadas</b>",
+    "Córners 5.1 - 4.2: total +9.5 45% · Venezia +5.5 40% · Sassuolo +4.5 41%",
+    "Tarjetas 1.9 - 1.8: total +3.5 51% · Venezia +1.5 57% · Sassuolo +2.5 28%",
+    "Faltas 10.5 - 9.7: total +22.5 31% · Venezia +10.5 48% · Sassuolo +11.5 27%",
+    "Tiros a puerta 5.0 - 4.2: total +9.5 44% · Venezia +5.5 39% · Sassuolo +4.5 41%",
+    "🧩 Crear apuesta: Menos de 11.5 faltas de Sassuolo + Menos de 2.5 tarjetas de Sassuolo + Menos de 5.5 tiros a puerta de Venezia → prob. 35%, cuota justa 2.89 (solo vale si la casa paga más)",
+    "🚀 Combinada larga: Menos de 11.5 faltas de Sassuolo + Menos de 2.5 tarjetas de Sassuolo + Menos de 5.5 tiros a puerta de Venezia + Menos de 5.5 córners de Venezia + Menos de 2.5 goles → prob. 14%, cuota justa 6.95"
+   ],
+   "context": "Venezia vs Sassuolo (🇮🇹 Serie A). Modelo Poisson con historial desde 2005 y bajas: 1 41% X 29% 2 29%, +2.5 44%, ambos marcan 51%. Forma Venezia ❌❌✅❌➖, Sassuolo ❌❌❌❌➖ (✅ victoria ➖ empate ❌ derrota). H2H 2 desde 2021: 0V-0E-2D · 4.5 goles/partido · +2.5 en 100%. Bajas Venezia: Thierry Correia D duda 5 PJ; Marin Sverko D lesionado 0 PJ; Daniel Fila F duda 0 PJ; Seid Korac D duda 0 PJ; Mattia Compagnon M duda 0 PJ; Bartol Franjic D duda 2 PJ. Bajas Sassuolo: Janis Antiste F sancionado 0 PJ; Jay Idzes M sancionado 7 PJ; Vasilije Adzic M lesionado 9 PJ; Daniel Boloca M duda 0 PJ; Ismael Kone M lesionado 0 PJ. Estadísticas del modelo: Córners 5.1 - 4.2: total +9.5 45% · Venezia +5.5 40% · Sassuolo +4.5 41% | Tarjetas 1.9 - 1.8: total +3.5 51% · Venezia +1.5 57% · Sassuolo +2.5 28% | Faltas 10.5 - 9.7: total +22.5 31% · Venezia +10.5 48% · Sassuolo +11.5 27% | Tiros a puerta 5.0 - 4.2: total +9.5 44% · Venezia +5.5 39% · Sassuolo +4.5 41% | 🧩 Crear apuesta: Menos de 11.5 faltas de Sassuolo + Menos de 2.5 tarjetas de Sassuolo + Menos de 5.5 tiros a puerta de Venezia → prob. 35%, cuota justa 2.89 (solo vale si la casa paga más) | 🚀 Combinada larga: Menos de 11.5 faltas de Sassuolo + Menos de 2.5 tarjetas de Sassuolo + Menos de 5.5 tiros a puerta de Venezia + Menos de 5.5 córners de Venezia + Menos de 2.5 goles → prob. 14%, cuota justa 6.95.",
+   "captured": "2026-12-05T00:11",
+   "version": "60f44ac",
+   "bajas": "Venezia: 1 fuera, 5 duda (Marin Sverko); Sassuolo: 4 fuera, 1 duda (Vasilije Adzic, Jay Idzes, Janis Antiste)",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "AHA",
+   "line": 0.75,
+   "odds": 1.91,
+   "book": "mejor del mercado",
+   "p": 0.517,
+   "implied": 0.509,
+   "edge": -0.013,
+   "key": "SP2|2026-12-07|Cordoba|Las Palmas",
+   "match": "Cordoba vs Las Palmas",
+   "pick": "Las Palmas +0.75 (hándicap asiático)",
+   "start": "2026-12-07T17:30:00+00:00",
+   "league": "🇪🇸 LaLiga 2",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 1.51 - 1.41)",
+    "1 42% · X 28% · 2 30%",
+    "1X 70% · X2 58% · 12 72%",
+    "+1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 59%",
+    "Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Cordoba ➖✅➖✅✅ | Las Palmas ✅✅❌✅✅",
+    "• H2H: 18 desde 2007: 9V-1E-8D · 2.3 goles/partido · +2.5 en 39%",
+    "• Bajas: Cordoba: sin bajas; Las Palmas: sin bajas",
+    "• Favorito de las casas: Cordoba @ 1.73",
+    "",
+    "📐 <b>Estadísticas esperadas</b>",
+    "Córners 6.3 - 3.5: total +9.5 52% · Cordoba +5.5 56% · Las Palmas +4.5 29%",
+    "Tarjetas 2.5 - 2.9: total +6.5 30% · Cordoba +2.5 46% · Las Palmas +3.5 32%",
+    "Faltas 16.3 - 11.4: total +26.5 56% · Cordoba +13.5 73% · Las Palmas +13.5 26%",
+    "Tiros a puerta 5.9 - 3.7: total +8.5 60% · Cordoba +5.5 52% · Las Palmas +4.5 31%",
+    "🧩 Crear apuesta: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 córners de Las Palmas + Menos de 6.5 tarjetas → prob. 38%, cuota justa 2.60 (solo vale si la casa paga más)",
+    "🚀 Combinada larga: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 córners de Las Palmas + Menos de 6.5 tarjetas + Menos de 4.5 tiros a puerta de Las Palmas + Más de 2.5 goles → prob. 14%, cuota justa 7.18"
+   ],
+   "context": "Cordoba vs Las Palmas (🇪🇸 LaLiga 2). Modelo Poisson con historial desde 2005 y bajas: 1 42% X 28% 2 30%, +2.5 56%, ambos marcan 59%. Forma Cordoba ➖✅➖✅✅, Las Palmas ✅✅❌✅✅ (✅ victoria ➖ empate ❌ derrota). H2H 18 desde 2007: 9V-1E-8D · 2.3 goles/partido · +2.5 en 39%. Bajas Cordoba: ninguna. Bajas Las Palmas: ninguna. Estadísticas del modelo: Córners 6.3 - 3.5: total +9.5 52% · Cordoba +5.5 56% · Las Palmas +4.5 29% | Tarjetas 2.5 - 2.9: total +6.5 30% · Cordoba +2.5 46% · Las Palmas +3.5 32% | Faltas 16.3 - 11.4: total +26.5 56% · Cordoba +13.5 73% · Las Palmas +13.5 26% | Tiros a puerta 5.9 - 3.7: total +8.5 60% · Cordoba +5.5 52% · Las Palmas +4.5 31% | 🧩 Crear apuesta: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 córners de Las Palmas + Menos de 6.5 tarjetas → prob. 38%, cuota justa 2.60 (solo vale si la casa paga más) | 🚀 Combinada larga: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 córners de Las Palmas + Menos de 6.5 tarjetas + Menos de 4.5 tiros a puerta de Las Palmas + Más de 2.5 goles → prob. 14%, cuota justa 7.18.",
+   "captured": "2026-12-05T00:11",
+   "version": "60f44ac",
+   "bajas": "Cordoba: sin bajas; Las Palmas: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "odds": 1.39,
+   "book": "Bet365",
+   "p": 0.667,
+   "implied": 0.667,
+   "edge": -0.073,
+   "key": "DNK|2026-12-07|Viborg|Sonderjyske",
+   "match": "Viborg vs Sonderjyske",
+   "pick": "Viborg",
+   "start": "2026-12-07T18:00:00+00:00",
+   "league": "🇩🇰 Superliga",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 1.90 - 1.08)",
+    "1 59% · X 23% · 2 18%",
+    "1X 82% · X2 41% · 12 77%",
+    "+1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 57%",
+    "Marcadores: 1-1 11% · 2-1 10% · 2-0 9% · 1-0 9%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Viborg ❌✅✅➖✅ | Sonderjyske ❌❌➖❌➖",
+    "• H2H: 21 desde 2013: 7V-9E-5D · 2.6 goles/partido · +2.5 en 52%",
+    "• Bajas: Viborg: sin bajas; Sonderjyske: sin bajas",
+    "• Favorito de las casas: Viborg @ 1.39"
+   ],
+   "context": "Viborg vs Sonderjyske (🇩🇰 Superliga). Modelo Poisson con historial desde 2005 y bajas: 1 59% X 23% 2 18%, +2.5 57%, ambos marcan 57%. Forma Viborg ❌✅✅➖✅, Sonderjyske ❌❌➖❌➖ (✅ victoria ➖ empate ❌ derrota). H2H 21 desde 2013: 7V-9E-5D · 2.6 goles/partido · +2.5 en 52%. Bajas Viborg: ninguna. Bajas Sonderjyske: ninguna.",
+   "captured": "2026-12-05T00:11",
+   "version": "60f44ac",
+   "bajas": "Viborg: sin bajas; Sonderjyske: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "odds": 1.85,
+   "book": "Bet365",
+   "p": 0.505,
+   "implied": 0.505,
+   "edge": -0.065,
+   "key": "POL|2026-12-07|Wisla Plock|Slask Wroclaw",
+   "match": "Wisla Plock vs Slask Wroclaw",
+   "pick": "Wisla Plock",
+   "start": "2026-12-07T18:00:00+00:00",
+   "league": "🇵🇱 Ekstraklasa",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 1.19 - 1.02)",
+    "1 42% · X 29% · 2 30%",
+    "1X 70% · X2 58% · 12 71%",
+    "+1.5 65% · +2.5 38% · +3.5 18% · Ambos marcan 45%",
+    "Marcadores: 1-1 14% · 1-0 12% · 0-0 12% · 0-1 10%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Wisla Plock ❌➖❌❌❌ | Slask Wroclaw ✅❌➖✅❌",
+    "• H2H: 16 desde 2016: 4V-4E-8D · 2.6 goles/partido · +2.5 en 62%",
+    "• Bajas: Wisla Plock: sin bajas; Slask Wroclaw: sin bajas",
+    "• Favorito de las casas: Wisla Plock @ 1.85"
+   ],
+   "context": "Wisla Plock vs Slask Wroclaw (🇵🇱 Ekstraklasa). Modelo Poisson con historial desde 2005 y bajas: 1 42% X 29% 2 30%, +2.5 38%, ambos marcan 45%. Forma Wisla Plock ❌➖❌❌❌, Slask Wroclaw ✅❌➖✅❌ (✅ victoria ➖ empate ❌ derrota). H2H 16 desde 2016: 4V-4E-8D · 2.6 goles/partido · +2.5 en 62%. Bajas Wisla Plock: ninguna. Bajas Slask Wroclaw: ninguna.",
+   "captured": "2026-12-05T00:11",
+   "version": "60f44ac",
+   "bajas": "Wisla Plock: sin bajas; Slask Wroclaw: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "AHA",
+   "line": -0.25,
+   "odds": 1.95,
+   "book": "mejor del mercado",
+   "p": 0.49,
+   "implied": 0.489,
+   "edge": -0.044,
+   "key": "F2|2026-12-07|Rodez|Reims",
+   "match": "Rodez vs Reims",
+   "pick": "Reims -0.25 (hándicap asiático)",
+   "start": "2026-12-07T19:45:00+00:00",
+   "league": "🇫🇷 Ligue 2",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 1.17 - 1.50)",
+    "1 29% · X 29% · 2 42%",
+    "1X 58% · X2 71% · 12 71%",
+    "+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 54%",
+    "Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Rodez ❌✅✅❌✅ | Reims ✅➖✅❌❌",
+    "• H2H: 2 desde 2025: 1V-1E-0D · 3.5 goles/partido · +2.5 en 100%",
+    "• Bajas: Rodez: sin bajas; Reims: sin bajas",
+    "• Favorito de las casas: Reims @ 2.20",
+    "",
+    "📐 <b>Estadísticas esperadas</b>",
+    "Córners 5.0 - 4.6: total +9.5 48% · Rodez +5.5 38% · Reims +4.5 46%",
+    "Tarjetas 1.8 - 2.1: total +4.5 34% · Rodez +2.5 27% · Reims +2.5 34%",
+    "Faltas 14.2 - 11.9: total +29.5 26% · Rodez +14.5 44% · Reims +15.5 16%",
+    "Tiros a puerta 4.3 - 4.5: total +8.5 51% · Rodez +5.5 27% · Reims +3.5 63%",
+    "🧩 Crear apuesta: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Rodez + Menos de 5.5 tiros a puerta de Rodez → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)",
+    "🚀 Combinada larga: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Rodez + Menos de 5.5 tiros a puerta de Rodez + Menos de 5.5 córners de Rodez → prob. 30%, cuota justa 3.39"
+   ],
+   "context": "Rodez vs Reims (🇫🇷 Ligue 2). Modelo Poisson con historial desde 2005 y bajas: 1 29% X 29% 2 42%, +2.5 50%, ambos marcan 54%. Forma Rodez ❌✅✅❌✅, Reims ✅➖✅❌❌ (✅ victoria ➖ empate ❌ derrota). H2H 2 desde 2025: 1V-1E-0D · 3.5 goles/partido · +2.5 en 100%. Bajas Rodez: ninguna. Bajas Reims: ninguna. Estadísticas del modelo: Córners 5.0 - 4.6: total +9.5 48% · Rodez +5.5 38% · Reims +4.5 46% | Tarjetas 1.8 - 2.1: total +4.5 34% · Rodez +2.5 27% · Reims +2.5 34% | Faltas 14.2 - 11.9: total +29.5 26% · Rodez +14.5 44% · Reims +15.5 16% | Tiros a puerta 4.3 - 4.5: total +8.5 51% · Rodez +5.5 27% · Reims +3.5 63% | 🧩 Crear apuesta: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Rodez + Menos de 5.5 tiros a puerta de Rodez → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más) | 🚀 Combinada larga: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Rodez + Menos de 5.5 tiros a puerta de Rodez + Menos de 5.5 córners de Rodez → prob. 30%, cuota justa 3.39.",
+   "captured": "2026-12-05T00:11",
+   "version": "60f44ac",
+   "bajas": "Rodez: sin bajas; Reims: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "odds": 1.67,
+   "book": "Betfred",
+   "p": 0.581,
+   "implied": 0.581,
+   "edge": -0.031,
+   "key": "I1|2026-12-07|Fiorentina|Cagliari",
+   "match": "Fiorentina vs Cagliari",
+   "pick": "Fiorentina",
+   "start": "2026-12-07T19:45:00+00:00",
+   "league": "🇮🇹 Serie A",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 1.65 - 0.96)",
+    "1 52% · X 27% · 2 20%",
+    "1X 80% · X2 48% · 12 73%",
+    "+1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 51%",
+    "Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Fiorentina ➖✅➖❌❌ | Cagliari ❌❌✅❌❌",
+    "• H2H: 38 desde 2005: 19V-10E-9D · 2.4 goles/partido · +2.5 en 47%",
+    "• Bajas: Fiorentina: 4 fuera, 3 duda (Viery, Luca Ranieri, Marin Pongracic); Cagliari: 3 fuera, 2 duda (Roberto Gagliardini, Mattia Felici, Kingstone Mutandwa)",
+    "• Favorito de las casas: Fiorentina @ 1.67",
+    "",
+    "📐 <b>Estadísticas esperadas</b>",
+    "Córners 6.2 - 3.3: total +9.5 48% · Fiorentina +5.5 55% · Cagliari +4.5 26%",
+    "Tarjetas 1.5 - 2.2: total +3.5 49% · Fiorentina +1.5 44% · Cagliari +2.5 36%",
+    "Faltas 11.2 - 14.7: total +22.5 72% · Fiorentina +10.5 56% · Cagliari +11.5 78%",
+    "Tiros a puerta 5.7 - 3.4: total +9.5 42% · Fiorentina +5.5 50% · Cagliari +4.5 26%",
+    "🧩 Crear apuesta: Más de 11.5 faltas de Cagliari + Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)",
+    "🚀 Combinada larga: Más de 11.5 faltas de Cagliari + Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari + Menos de 2.5 tarjetas de Cagliari → prob. 26%, cuota justa 3.81"
+   ],
+   "context": "Fiorentina vs Cagliari (🇮🇹 Serie A). Modelo Poisson con historial desde 2005 y bajas: 1 52% X 27% 2 20%, +2.5 49%, ambos marcan 51%. Forma Fiorentina ➖✅➖❌❌, Cagliari ❌❌✅❌❌ (✅ victoria ➖ empate ❌ derrota). H2H 38 desde 2005: 19V-10E-9D · 2.4 goles/partido · +2.5 en 47%. Bajas Fiorentina: Luca Ranieri D sancionado 6 PJ; Marin Pongracic D lesionado 5 PJ; Viery D lesionado 11 PJ; David de Gea G duda 13 PJ; Fabiano Parisi D lesionado 0 PJ; Riccardo Sottil F duda 0 PJ; Moise Kean F duda 4 PJ. Bajas Cagliari: Roberto Gagliardini M sancionado 3 PJ; Yerry Mina D duda 4 PJ; Raphael Kofler M duda 7 PJ; Kingstone Mutandwa F lesionado 1 PJ; Mattia Felici M lesionado 2 PJ. Estadísticas del modelo: Córners 6.2 - 3.3: total +9.5 48% · Fiorentina +5.5 55% · Cagliari +4.5 26% | Tarjetas 1.5 - 2.2: total +3.5 49% · Fiorentina +1.5 44% · Cagliari +2.5 36% | Faltas 11.2 - 14.7: total +22.5 72% · Fiorentina +10.5 56% · Cagliari +11.5 78% | Tiros a puerta 5.7 - 3.4: total +9.5 42% · Fiorentina +5.5 50% · Cagliari +4.5 26% | 🧩 Crear apuesta: Más de 11.5 faltas de Cagliari + Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más) | 🚀 Combinada larga: Más de 11.5 faltas de Cagliari + Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari + Menos de 2.5 tarjetas de Cagliari → prob. 26%, cuota justa 3.81.",
+   "captured": "2026-12-05T00:11",
+   "version": "60f44ac",
+   "bajas": "Fiorentina: 4 fuera, 3 duda (Viery, Luca Ranieri, Marin Pongracic); Cagliari: 3 fuera, 2 duda (Roberto Gagliardini, Mattia Felici, Kingstone Mutandwa)",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "odds": 1.67,
+   "book": "Bet365",
+   "p": 0.582,
+   "implied": 0.582,
+   "edge": -0.028,
+   "key": "SC0|2026-12-07|Hibernian|Rangers",
+   "match": "Hibernian vs Rangers",
+   "pick": "Rangers",
+   "start": "2026-12-07T20:00:00+00:00",
+   "league": "🏴 Premiership escocesa",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 1.15 - 1.83)",
+    "1 15% · X 24% · 2 62%",
+    "1X 38% · X2 85% · 12 76%",
+    "+1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 58%",
+    "Marcadores: 1-1 11% · 1-2 10% · 0-1 9% · 0-2 8%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Hibernian ✅❌✅❌✅ | Rangers ✅✅✅✅✅",
+    "• H2H: 60 desde 2005: 10V-13E-37D · 2.9 goles/partido · +2.5 en 60%",
+    "• Bajas: Hibernian: 0 fuera, 1 duda; Rangers: 1 fuera, 4 duda (Lawrence Shankland)",
+    "• Favorito de las casas: Rangers @ 1.67",
+    "",
+    "📐 <b>Estadísticas esperadas</b>",
+    "Córners 4.7 - 6.8: total +11.5 48% · Hibernian +6.5 23% · Rangers +5.5 62%",
+    "Tarjetas 2.1 - 2.2: total +4.5 42% · Hibernian +2.5 35% · Rangers +2.5 37%",
+    "Faltas 13.0 - 12.9: total +24.5 58% · Hibernian +12.5 53% · Rangers +12.5 52%",
+    "Tiros a puerta 3.6 - 6.4: total +9.5 53% · Hibernian +5.5 17% · Rangers +4.5 73%",
+    "🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hibernian + Menos de 6.5 córners de Hibernian + Menos de 2.5 tarjetas de Hibernian → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)",
+    "🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hibernian + Menos de 6.5 córners de Hibernian + Menos de 2.5 tarjetas de Hibernian + Más de 24.5 faltas + Más de 2.5 goles → prob. 12%, cuota justa 8.25"
+   ],
+   "context": "Hibernian vs Rangers (🏴 Premiership escocesa). Modelo Poisson con historial desde 2005 y bajas: 1 15% X 24% 2 62%, +2.5 57%, ambos marcan 58%. Forma Hibernian ✅❌✅❌✅, Rangers ✅✅✅✅✅ (✅ victoria ➖ empate ❌ derrota). H2H 60 desde 2005: 10V-13E-37D · 2.9 goles/partido · +2.5 en 60%. Bajas Hibernian: Rocky Bushiri D duda 0 PJ. Bajas Rangers: John Souttar D duda 0 PJ; Youssef Chermiti F duda 2 PJ; Daisuke Yokota F duda 4 PJ; Lawrence Shankland F lesionado 5 PJ; Jose Cifuentes M duda 0 PJ. Estadísticas del modelo: Córners 4.7 - 6.8: total +11.5 48% · Hibernian +6.5 23% · Rangers +5.5 62% | Tarjetas 2.1 - 2.2: total +4.5 42% · Hibernian +2.5 35% · Rangers +2.5 37% | Faltas 13.0 - 12.9: total +24.5 58% · Hibernian +12.5 53% · Rangers +12.5 52% | Tiros a puerta 3.6 - 6.4: total +9.5 53% · Hibernian +5.5 17% · Rangers +4.5 73% | 🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hibernian + Menos de 6.5 córners de Hibernian + Menos de 2.5 tarjetas de Hibernian → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más) | 🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hibernian + Menos de 6.5 córners de Hibernian + Menos de 2.5 tarjetas de Hibernian + Más de 24.5 faltas + Más de 2.5 goles → prob. 12%, cuota justa 8.25.",
+   "captured": "2026-12-05T00:11",
+   "version": "60f44ac",
+   "bajas": "Hibernian: 0 fuera, 1 duda; Rangers: 1 fuera, 4 duda (Lawrence Shankland)",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "odds": 1.46,
+   "book": "Bwin",
+   "p": 0.675,
+   "implied": 0.675,
+   "edge": -0.014,
+   "key": "SP1|2026-12-07|Sevilla|Malaga",
+   "match": "Sevilla vs Malaga",
+   "pick": "Sevilla",
+   "start": "2026-12-07T20:00:00+00:00",
+   "league": "🇪🇸 LaLiga",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 1.30 - 0.76)",
+    "1 57% · X 27% · 2 16%",
+    "1X 84% · X2 43% · 12 73%",
+    "+1.5 61% · +2.5 34% · +3.5 15% · Ambos marcan 39%",
+    "Marcadores: 1-0 16% · 0-0 13% · 1-1 13% · 2-0 11%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Sevilla ✅❌➖➖✅ | Malaga ➖❌❌❌❌",
+    "• H2H: 22 desde 2006: 11V-6E-5D · 2.8 goles/partido · +2.5 en 59%",
+    "• Bajas: Sevilla: 1 fuera, 4 duda (Isaac Romero); Malaga: 2 fuera, 2 duda (Rafita, Julen Lobete)",
+    "• Favorito de las casas: Sevilla @ 1.46",
+    "",
+    "📐 <b>Estadísticas esperadas</b>",
+    "Córners 6.2 - 3.3: total +10.5 36% · Sevilla +5.5 54% · Malaga +4.5 26%",
+    "Tarjetas 2.4 - 2.4: total +4.5 51% · Sevilla +2.5 42% · Malaga +2.5 44%",
+    "Faltas 13.9 - 13.0: total +25.5 59% · Sevilla +12.5 62% · Malaga +12.5 53%",
+    "Tiros a puerta 5.6 - 2.8: total +9.5 34% · Sevilla +5.5 48% · Malaga +4.5 16%",
+    "🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles → prob. 45%, cuota justa 2.24 (solo vale si la casa paga más)",
+    "🚀 Combinada larga: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles + Más de 12.5 faltas de Sevilla + Menos de 2.5 tarjetas de Sevilla → prob. 15%, cuota justa 6.69"
+   ],
+   "context": "Sevilla vs Malaga (🇪🇸 LaLiga). Modelo Poisson con historial desde 2005 y bajas: 1 57% X 27% 2 16%, +2.5 34%, ambos marcan 39%. Forma Sevilla ✅❌➖➖✅, Malaga ➖❌❌❌❌ (✅ victoria ➖ empate ❌ derrota). H2H 22 desde 2006: 11V-6E-5D · 2.8 goles/partido · +2.5 en 59%. Bajas Sevilla: Isaac Romero F sancionado 12 PJ; Alfon Gonzalez F duda 5 PJ; Jose Angel Carmona D duda 5 PJ; Marcao D duda 0 PJ; Miguel Angel Sierra F duda 8 PJ. Bajas Malaga: Joaquin Munoz F duda 12 PJ; Rafita D lesionado 12 PJ; Julen Lobete F lesionado 1 PJ; Aaron Ochoa M duda 0 PJ. Estadísticas del modelo: Córners 6.2 - 3.3: total +10.5 36% · Sevilla +5.5 54% · Malaga +4.5 26% | Tarjetas 2.4 - 2.4: total +4.5 51% · Sevilla +2.5 42% · Malaga +2.5 44% | Faltas 13.9 - 13.0: total +25.5 59% · Sevilla +12.5 62% · Malaga +12.5 53% | Tiros a puerta 5.6 - 2.8: total +9.5 34% · Sevilla +5.5 48% · Malaga +4.5 16% | 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles → prob. 45%, cuota justa 2.24 (solo vale si la casa paga más) | 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles + Más de 12.5 faltas de Sevilla + Menos de 2.5 tarjetas de Sevilla → prob. 15%, cuota justa 6.69.",
+   "captured": "2026-12-05T00:11",
+   "version": "60f44ac",
+   "bajas": "Sevilla: 1 fuera, 4 duda (Isaac Romero); Malaga: 2 fuera, 2 duda (Rafita, Julen Lobete)",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "AHA",
+   "line": 0.5,
+   "odds": 1.9,
+   "book": "mejor del mercado",
+   "p": 0.51,
+   "implied": 0.504,
+   "edge": -0.032,
+   "key": "P1|2026-12-07|Alverca|Moreirense",
+   "match": "Alverca vs Moreirense",
+   "pick": "Moreirense +0.5 (hándicap asiático)",
+   "start": "2026-12-07T20:15:00+00:00",
+   "league": "🇵🇹 Primeira Liga",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 1.20 - 1.06)",
+    "1 45% · X 29% · 2 26%",
+    "1X 74% · X2 55% · 12 71%",
+    "+1.5 67% · +2.5 39% · +3.5 19% · Ambos marcan 46%",
+    "Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Alverca ✅❌❌➖✅ | Moreirense ❌✅✅❌❌",
+    "• H2H: 2 desde 2025: 1V-0E-1D · 3.0 goles/partido · +2.5 en 100%",
+    "• Bajas: Alverca: 1 fuera, 1 duda (Sabit Abdulai); Moreirense: 0 fuera, 3 duda",
+    "• Favorito de las casas: Alverca @ 1.95",
+    "",
+    "📐 <b>Estadísticas esperadas</b>",
+    "Córners 5.7 - 3.2: total +9.5 39% · Alverca +5.5 47% · Moreirense +4.5 23%",
+    "Tarjetas 2.1 - 2.5: total +5.5 32% · Alverca +2.5 34% · Moreirense +2.5 46%",
+    "Faltas 13.8 - 13.0: total +26.5 51% · Alverca +13.5 51% · Moreirense +13.5 43%",
+    "Tiros a puerta 4.6 - 3.4: total +8.5 40% · Alverca +4.5 47% · Moreirense +3.5 43%",
+    "🧩 Crear apuesta: Menos de 4.5 córners de Moreirense + Menos de 5.5 tarjetas + Menos de 2.5 goles → prob. 32%, cuota justa 3.17 (solo vale si la casa paga más)",
+    "🚀 Combinada larga: Menos de 4.5 córners de Moreirense + Menos de 5.5 tarjetas + Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 13.5 faltas de Moreirense → prob. 13%, cuota justa 7.50"
+   ],
+   "context": "Alverca vs Moreirense (🇵🇹 Primeira Liga). Modelo Poisson con historial desde 2005 y bajas: 1 45% X 29% 2 26%, +2.5 39%, ambos marcan 46%. Forma Alverca ✅❌❌➖✅, Moreirense ❌✅✅❌❌ (✅ victoria ➖ empate ❌ derrota). H2H 2 desde 2025: 1V-0E-1D · 3.0 goles/partido · +2.5 en 100%. Bajas Alverca: Nabili Touaizi F duda 6 PJ; Sabit Abdulai M lesionado 0 PJ. Bajas Moreirense: Kiko Bondoso F duda 8 PJ; Kiko D duda 10 PJ; Fabiano Silva D duda 0 PJ. Estadísticas del modelo: Córners 5.7 - 3.2: total +9.5 39% · Alverca +5.5 47% · Moreirense +4.5 23% | Tarjetas 2.1 - 2.5: total +5.5 32% · Alverca +2.5 34% · Moreirense +2.5 46% | Faltas 13.8 - 13.0: total +26.5 51% · Alverca +13.5 51% · Moreirense +13.5 43% | Tiros a puerta 4.6 - 3.4: total +8.5 40% · Alverca +4.5 47% · Moreirense +3.5 43% | 🧩 Crear apuesta: Menos de 4.5 córners de Moreirense + Menos de 5.5 tarjetas + Menos de 2.5 goles → prob. 32%, cuota justa 3.17 (solo vale si la casa paga más) | 🚀 Combinada larga: Menos de 4.5 córners de Moreirense + Menos de 5.5 tarjetas + Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 13.5 faltas de Moreirense → prob. 13%, cuota justa 7.50.",
+   "captured": "2026-12-05T00:11",
+   "version": "60f44ac",
+   "bajas": "Alverca: 1 fuera, 1 duda (Sabit Abdulai); Moreirense: 0 fuera, 3 duda",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "over",
+   "line": 51.5,
+   "odds": 1.855,
+   "book": "DraftKings",
+   "p": 0.515,
+   "implied": 0.515,
+   "edge": -0.044,
+   "expected": 46.7,
+   "key": "nfl|2026-12-08|Seattle Seahawks|Dallas Cowboys",
+   "match": "Seattle Seahawks vs Dallas Cowboys",
+   "start": "2026-12-08T01:15Z",
+   "pick": "Más de 51.5 puntos",
+   "league": "🏈 NFL",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b>: total esperado <b>46.7</b> puntos · línea 51.5",
+    "Más 52% · Menos 48%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Seattle Seahawks ✅❌✅✅❌ | Dallas Cowboys ❌✅❌✅❌",
+    "• H2H: 8 desde 2017: 4-4",
+    "• Bajas: Seattle Seahawks: 2 fuera, 23 duda (Drew Lock, Chris Stoll); Dallas Cowboys: 3 fuera, 22 duda (KaVontae Turpin, Malachi Lawrence, T.J. Bass)",
+    "",
+    "🧩 Combinada: Gana Dallas Cowboys + Menos de 51.5 puntos → prob. 15%, cuota justa 6.88",
+    "🎯 No simulada (NFL): cuota DraftKings aprox. 6.68 (producto de piernas) · prob. 15% · ventaja -3%"
+   ],
+   "context": "Seattle Seahawks vs Dallas Cowboys (🏈 NFL). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 46.7 frente a línea 51.5. Forma Seattle Seahawks ✅❌✅✅❌, Dallas Cowboys ❌✅❌✅❌. H2H 8 desde 2017: 4-4. Bajas: Seattle Seahawks: 2 fuera, 23 duda (Drew Lock, Chris Stoll); Dallas Cowboys: 3 fuera, 22 duda (KaVontae Turpin, Malachi Lawrence, T.J. Bass).",
+   "captured": "2026-12-05T00:11",
+   "version": "60f44ac",
+   "bajas": "Seattle Seahawks: 2 fuera, 23 duda (Drew Lock, Chris Stoll); Dallas Cowboys: 3 fuera, 22 duda (KaVontae Turpin, Malachi Lawrence, T.J. Bass)",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "sph",
+   "odds": 1.87,
+   "book": "DraftKings",
+   "p": 0.511,
+   "implied": 0.511,
+   "edge": -0.045,
+   "line": -6.5,
+   "key": "nfl|2026-12-08|Seattle Seahawks|Dallas Cowboys",
+   "match": "Seattle Seahawks vs Dallas Cowboys",
+   "start": "2026-12-08T01:15Z",
+   "pick": "Seattle Seahawks -6.5",
+   "league": "🏈 NFL",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b>: Seattle Seahawks cubre -6.5 con prob. 51% (casas 51%)",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Seattle Seahawks ✅❌✅✅❌ | Dallas Cowboys ❌✅❌✅❌",
+    "• H2H: 8 desde 2017: 4-4",
+    "• Bajas: Seattle Seahawks: 2 fuera, 23 duda (Drew Lock, Chris Stoll); Dallas Cowboys: 3 fuera, 22 duda (KaVontae Turpin, Malachi Lawrence, T.J. Bass)",
+    "",
+    "🧩 Combinada: Gana Dallas Cowboys + Menos de 51.5 puntos → prob. 15%, cuota justa 6.88",
+    "🎯 No simulada (NFL): cuota DraftKings aprox. 6.68 (producto de piernas) · prob. 15% · ventaja -3%"
+   ],
+   "context": "Seattle Seahawks vs Dallas Cowboys (🏈 NFL). Hándicap Seattle Seahawks -6.5: margen esperado desde el Elo (gana Seattle Seahawks 67%). Forma Seattle Seahawks ✅❌✅✅❌, Dallas Cowboys ❌✅❌✅❌. H2H 8 desde 2017: 4-4. Bajas: Seattle Seahawks: 2 fuera, 23 duda (Drew Lock, Chris Stoll); Dallas Cowboys: 3 fuera, 22 duda (KaVontae Turpin, Malachi Lawrence, T.J. Bass).",
+   "captured": "2026-12-05T00:11",
+   "version": "60f44ac",
+   "bajas": "Seattle Seahawks: 2 fuera, 23 duda (Drew Lock, Chris Stoll); Dallas Cowboys: 3 fuera, 22 duda (KaVontae Turpin, Malachi Lawrence, T.J. Bass)",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 1.341,
+   "book": "DraftKings",
+   "p": 0.717,
+   "implied": 0.717,
+   "edge": -0.039,
+   "key": "nfl|2026-12-08|Seattle Seahawks|Dallas Cowboys",
+   "match": "Seattle Seahawks vs Dallas Cowboys",
+   "pick": "Seattle Seahawks",
+   "start": "2026-12-08T01:15Z",
+   "league": "🏈 NFL",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 3.318 partidos y bajas)",
+    "Gana Seattle Seahawks 67% · Gana Dallas Cowboys 33%",
+    "Casas: Seattle Seahawks 72% · Dallas Cowboys 28%",
+    "Hándicap SEA -6.5 · Total puntos 51.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Seattle Seahawks ✅❌✅✅❌ | Dallas Cowboys ❌✅❌✅❌",
+    "• H2H: 8 desde 2017: 4-4",
+    "• Bajas: Seattle Seahawks: 2 fuera, 23 duda (Drew Lock, Chris Stoll); Dallas Cowboys: 3 fuera, 22 duda (KaVontae Turpin, Malachi Lawrence, T.J. Bass)",
+    "• Favorito de las casas: Seattle Seahawks @ 1.34",
+    "",
+    "🧩 Combinada: Gana Dallas Cowboys + Menos de 51.5 puntos → prob. 15%, cuota justa 6.88",
+    "🎯 No simulada (NFL): cuota DraftKings aprox. 6.68 (producto de piernas) · prob. 15% · ventaja -3%"
+   ],
+   "context": "Seattle Seahawks vs Dallas Cowboys (🏈 NFL, fútbol americano). Modelo Elo con 10 años de historial ajustado por bajas: Seattle Seahawks 67%, Dallas Cowboys 33%. Cuotas DraftKings 1.341/3.39, hándicap SEA -6.5, total 51.5. Forma Seattle Seahawks ✅❌✅✅❌, Dallas Cowboys ❌✅❌✅❌. H2H 8 desde 2017: 4-4. Bajas Seattle Seahawks: Drew Lock lesionado; Uchenna Nwosu duda; DeMarcus Lawrence duda; Jarran Reed duda; Ernest Jones IV duda; Cooper Kupp duda; Jadarian Price duda; Leonard Williams duda; Rylie Mills duda; Anthony Bradford duda; Chris Stoll lesionado; Velus Jones Jr. duda; Nick Mullens duda; Brady Russell duda; Josh Jobe duda; Tory Horton duda; Jalen Milroe duda; Abraham Lucas duda; Jason Myers duda; Quenton Nelson duda; Sam Darnold duda; Chase Lundt duda; Rashid Shaheed duda; AJ Barner duda; Zach Charbonnet duda. Bajas Dallas Cowboys: KaVontae Turpin lesionado; Camden Brown duda; Jake Ferguson duda; Tyler Booker duda; P.J. Locke duda; Quinnen Williams duda; Jonathan Mingo duda; Malachi Lawrence lesionado; LT Overton duda; T.J. Bass lesionado; Devin Moore duda; Hunter Luepke duda; Jonathan Bullard duda; Jaishawn Barham duda; Caleb Downs duda; Cobie Durant duda; Luke Schoonmaker duda; Ryan Flournoy duda; Jashaun Corbin duda; Brevyn Spann-Ford duda; Brandon Aubrey duda; George Pickens duda; CeeDee Lamb duda; Javonte Williams duda; Dak Prescott duda.",
+   "captured": "2026-12-05T00:11",
+   "version": "60f44ac",
+   "bajas": "Seattle Seahawks: 2 fuera, 23 duda (Drew Lock, Chris Stoll); Dallas Cowboys: 3 fuera, 22 duda (KaVontae Turpin, Malachi Lawrence, T.J. Bass)",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "t2",
+   "team_id": 5933,
+   "pick": "Leo",
+   "odds": 2.15,
+   "book": "Thunderpick",
+   "p": 0.438,
+   "implied": 0.43,
+   "edge": -0.058,
+   "key": "cs2|135003",
+   "match": "Johnny Speeds vs Leo",
+   "start": "2026-12-06T12:00:00+00:00",
+   "league": "🎮 CS2 · CCT Europe 2026 Series 16",
+   "sport": "🎮",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo por mapa, 77.629 partidos)",
+    "Mapa: Johnny Speeds 59% · Serie BO3: Johnny Speeds 55% - 45% Leo",
+    "Casas: Johnny Speeds 57% · Leo 43%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Elo: Johnny Speeds 1738 (402 series) | Leo 1641 (505 series)",
+    "• Forma: Johnny Speeds ✅✅❌✅✅ | Leo ✅❌✅✅❌",
+    "• H2H: 3: 1-2",
+    "• Torneo: CCT Europe 2026 Series 16 (nivel B)",
+    "• Cambios de plantilla: ninguno",
+    "• Jugadores en forma (rating últimos 10 mapas): Johnny Speeds: dex 6.5, draken 6.1 | Leo: aimy 6.8, drac 6.6",
+    "• Mapas (último año): Johnny Speeds: fuerte overpass 79%, débil anubis 25% | Leo: fuerte overpass 67%, débil anubis 26%",
+    "• Química de la plantilla: Johnny Speeds: 33 mapas juntos de media | Leo: 115 mapas juntos de media",
+    "",
+    "🧩 <b>Marcador exacto «gana + más de 2.5 mapas»</b> (son opciones alternativas: como mucho UNA; solo información, sin stake)",
+    "• Johnny Speeds gana 2-1: 25% → cuota justa 4.04 · casa 24%",
+    "• Leo gana 2-1: 17% → cuota justa 5.83 · casa 22%",
+    "",
+    "🔫 <b>Kills esperados en la serie</b> (rango 80 %; mejor que la media de sus 10 últimas en 53.012 casos: log-loss 0.6818→0.6561; sin cuotas de props, solo referencia)",
+    "Johnny Speeds: draken 36 (21-53) · bsover 35 (20-51) · hampus 33 (19-49) · dex 33 (19-49) · Svedjehed 29 (17-44)",
+    "Leo: drac 36 (20-53) · aimy 35 (20-52) · next1me 33 (19-49) · Tarkky 33 (19-49) · leen 32 (18-48)"
+   ],
+   "context": "CS2 Johnny Speeds vs Leo, BO3, torneo CCT Europe 2026 Series 16 nivel b. Elo por mapa 1738 vs 1641 (prob. mapa 59%, serie 55%). Forma ✅✅❌✅✅ / ✅❌✅✅❌ (✅ victoria ❌ derrota). H2H 3: 1-2. Cambios de plantilla: ninguno. Cuotas Thunderpick 1.62/2.15.",
+   "captured": "2026-12-05T00:11",
+   "version": "60f44ac",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "tizzy",
+   "odds": 1.09,
+   "book": "cuota justa (sin casa)",
+   "implied": 0.92,
+   "edge": 0.0,
+   "p": 0.92,
+   "key": "fc|2414374",
+   "match": "reddevil vs tizzy",
+   "start": "2026-12-05T01:39:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 92.115 partidos)",
+    "Goles esperados: reddevil 1.98 · tizzy 5.93",
+    "Ganador: reddevil 3% · empate 5% · tizzy 92%",
+    "Total: más de 7.5 goles 53% · menos 47%",
+    "Hándicap tizzy: −1.5 81% · −2.5 69%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: reddevil ❌❌❌❌❌ | tizzy ✅✅✅➖✅",
+    "• Partidos: reddevil 337 | tizzy 724",
+    "• Liga: Champions League B",
+    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
+   ],
+   "context": "EA FC Esoccer Battle reddevil vs tizzy (Champions League B): goles esperados 1.98-5.93, 1X2 3%/5%/92%. Sin cuotas de casa.",
+   "captured": "2026-12-05T00:11",
+   "version": "60f44ac",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "Kavviro",
+   "odds": 1.18,
+   "book": "cuota justa (sin casa)",
+   "implied": 0.85,
+   "edge": 0.0,
+   "p": 0.85,
+   "key": "fc|2414378",
+   "match": "Kavviro vs reddevil",
+   "start": "2026-12-05T02:03:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 92.115 partidos)",
+    "Goles esperados: Kavviro 4.20 · reddevil 1.49",
+    "Ganador: Kavviro 85% · empate 9% · reddevil 6%",
+    "Total: más de 5.5 goles 50% · menos 50%",
+    "Hándicap Kavviro: −1.5 69% · −2.5 52%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Kavviro ✅❌✅➖✅ | reddevil ❌❌❌❌❌",
+    "• Partidos: Kavviro 1320 | reddevil 337",
+    "• Liga: Champions League B",
+    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
+   ],
+   "context": "EA FC Esoccer Battle Kavviro vs reddevil (Champions League B): goles esperados 4.20-1.49, 1X2 85%/9%/6%. Sin cuotas de casa.",
+   "captured": "2026-12-05T00:11",
+   "version": "60f44ac",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Nightxx",
+   "odds": 1.23,
+   "book": "cuota justa (sin casa)",
+   "implied": 0.812,
+   "edge": 0.0,
+   "p": 0.812,
+   "key": "fc|2414369",
+   "match": "reddevil vs Nightxx",
+   "start": "2026-12-05T01:15:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 92.115 partidos)",
+    "Goles esperados: reddevil 2.43 · Nightxx 5.20",
+    "Ganador: reddevil 9% · empate 10% · Nightxx 81%",
+    "Total: más de 7.5 goles 49% · menos 51%",
+    "Hándicap Nightxx: −1.5 67% · −2.5 53%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: reddevil ❌❌❌❌❌ | Nightxx ❌✅✅✅❌",
+    "• Partidos: reddevil 337 | Nightxx 1279",
+    "• Liga: Champions League B",
+    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
+   ],
+   "context": "EA FC Esoccer Battle reddevil vs Nightxx (Champions League B): goles esperados 2.43-5.20, 1X2 9%/10%/81%. Sin cuotas de casa.",
+   "captured": "2026-12-05T00:11",
+   "version": "60f44ac",
    "bajas": "",
    "considered": true,
    "placed": false
@@ -44698,1687 +45773,6 @@
     "🎯 No simulada (NFL): cuota DraftKings aprox. 4.05 (producto de piernas) · prob. 24% · ventaja -4%"
    ]
   },
-  "T1|2026-12-04|Galatasaray|Rizespor": {
-   "match": "Galatasaray vs Rizespor",
-   "start": "2026-12-04T17:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4791,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7887,
-       "text": "Menos de 4.5 tiros a puerta de Rizespor",
-       "odds": null
-      },
-      {
-       "var": "fouls_t",
-       "sign": -1,
-       "line": 26.5,
-       "p": 0.7827,
-       "text": "Menos de 26.5 faltas",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7462,
-       "text": "Menos de 2.5 tarjetas de Galatasaray",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.2361,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7887,
-       "text": "Menos de 4.5 tiros a puerta de Rizespor",
-       "odds": null
-      },
-      {
-       "var": "fouls_t",
-       "sign": -1,
-       "line": 26.5,
-       "p": 0.7827,
-       "text": "Menos de 26.5 faltas",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7462,
-       "text": "Menos de 2.5 tarjetas de Galatasaray",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7442,
-       "text": "Menos de 4.5 córners de Rizespor",
-       "odds": 1.34
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.672,
-       "text": "Más de 2.5 goles",
-       "odds": 1.38
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.5022,
-     "legs": [
-      {
-       "stat": "corners",
-       "var": "corners_a",
-       "sign": -1,
-       "p": 0.7441967296256036,
-       "line": 4.5,
-       "text": "Menos de 4.5 córners de Rizespor",
-       "odds": 1.34
-      },
-      {
-       "stat": "goals",
-       "var": "goals_t",
-       "sign": 1,
-       "p": 0.6719618538354849,
-       "line": 2.5,
-       "text": "Más de 2.5 goles",
-       "odds": 1.38
-      }
-     ],
-     "odds": 1.85,
-     "edge": -0.071,
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.7886896139795846,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Rizespor"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_t",
-     "sign": -1,
-     "p": 0.7827019349778293,
-     "line": 26.5,
-     "text": "Menos de 26.5 faltas"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7462078197416936,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Galatasaray"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.7441967296256036,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Rizespor"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": 1,
-     "p": 0.6719618538354849,
-     "line": 2.5,
-     "text": "Más de 2.5 goles"
-    }
-   ]
-  },
-  "D2|2026-12-04|Bielefeld|Dresden": {
-   "match": "Bielefeld vs Dresden",
-   "start": "2026-12-04T17:30:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.3652,
-     "legs": [
-      {
-       "var": "sot_t",
-       "sign": -1,
-       "line": 10.5,
-       "p": 0.728,
-       "text": "Menos de 10.5 tiros a puerta",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7104,
-       "text": "Menos de 5.5 córners de Dresden",
-       "odds": 1.33
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7015,
-       "text": "Menos de 2.5 tarjetas de Bielefeld",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1484,
-     "legs": [
-      {
-       "var": "sot_t",
-       "sign": -1,
-       "line": 10.5,
-       "p": 0.728,
-       "text": "Menos de 10.5 tiros a puerta",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7104,
-       "text": "Menos de 5.5 córners de Dresden",
-       "odds": 1.33
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7015,
-       "text": "Menos de 2.5 tarjetas de Bielefeld",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.6837,
-       "text": "Más de 2.5 goles",
-       "odds": 1.67
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.6602,
-       "text": "Menos de 11.5 faltas de Dresden",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.4879,
-     "legs": [
-      {
-       "stat": "corners",
-       "var": "corners_a",
-       "sign": -1,
-       "p": 0.7103748121447642,
-       "line": 5.5,
-       "text": "Menos de 5.5 córners de Dresden",
-       "odds": 1.33
-      },
-      {
-       "stat": "goals",
-       "var": "goals_t",
-       "sign": 1,
-       "p": 0.6836581050169103,
-       "line": 2.5,
-       "text": "Más de 2.5 goles",
-       "odds": 1.67
-      }
-     ],
-     "odds": 2.22,
-     "edge": 0.084,
-     "sim": true
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_t",
-     "sign": -1,
-     "p": 0.7279574088150287,
-     "line": 10.5,
-     "text": "Menos de 10.5 tiros a puerta"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.7103748121447642,
-     "line": 5.5,
-     "text": "Menos de 5.5 córners de Dresden"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.701450170508866,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Bielefeld"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": 1,
-     "p": 0.6836581050169103,
-     "line": 2.5,
-     "text": "Más de 2.5 goles"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_a",
-     "sign": -1,
-     "p": 0.660211535729589,
-     "line": 11.5,
-     "text": "Menos de 11.5 faltas de Dresden"
-    }
-   ],
-   "anunciada": true
-  },
-  "D2|2026-12-04|Cottbus|Osnabruck": {
-   "match": "Cottbus vs Osnabruck",
-   "start": "2026-12-04T17:30:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.3967,
-     "legs": [
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.8089,
-       "text": "Menos de 11.5 faltas de Cottbus",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7018,
-       "text": "Menos de 2.5 tarjetas de Cottbus",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.671,
-       "text": "Menos de 5.5 córners de Osnabruck",
-       "odds": 1.5
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1054,
-     "legs": [
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.8089,
-       "text": "Menos de 11.5 faltas de Cottbus",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7018,
-       "text": "Menos de 2.5 tarjetas de Cottbus",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.671,
-       "text": "Menos de 5.5 córners de Osnabruck",
-       "odds": 1.5
-      },
-      {
-       "var": "sot_t",
-       "sign": -1,
-       "line": 10.5,
-       "p": 0.605,
-       "text": "Menos de 10.5 tiros a puerta",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.5612,
-       "text": "Más de 2.5 goles",
-       "odds": 1.57
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.3792,
-     "legs": [
-      {
-       "stat": "corners",
-       "var": "corners_a",
-       "sign": -1,
-       "p": 0.6710016333540761,
-       "line": 5.5,
-       "text": "Menos de 5.5 córners de Osnabruck",
-       "odds": 1.5
-      },
-      {
-       "stat": "goals",
-       "var": "goals_t",
-       "sign": 1,
-       "p": 0.5612078365972127,
-       "line": 2.5,
-       "text": "Más de 2.5 goles",
-       "odds": 1.57
-      }
-     ],
-     "odds": 2.35,
-     "edge": -0.107,
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.8088841458624763,
-     "line": 11.5,
-     "text": "Menos de 11.5 faltas de Cottbus"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7018060575939706,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Cottbus"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.6710016333540761,
-     "line": 5.5,
-     "text": "Menos de 5.5 córners de Osnabruck"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_t",
-     "sign": -1,
-     "p": 0.6049682635855895,
-     "line": 10.5,
-     "text": "Menos de 10.5 tiros a puerta"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": 1,
-     "p": 0.5612078365972127,
-     "line": 2.5,
-     "text": "Más de 2.5 goles"
-    }
-   ]
-  },
-  "F2|2026-12-04|Annecy|Laval": {
-   "match": "Annecy vs Laval",
-   "start": "2026-12-04T19:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.3085,
-     "legs": [
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 15.5,
-       "p": 0.734,
-       "text": "Menos de 15.5 faltas de Laval",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6823,
-       "text": "Menos de 2.5 tarjetas de Annecy",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.631,
-       "text": "Menos de 5.5 tiros a puerta de Annecy",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1171,
-     "legs": [
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 15.5,
-       "p": 0.734,
-       "text": "Menos de 15.5 faltas de Laval",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6823,
-       "text": "Menos de 2.5 tarjetas de Annecy",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.631,
-       "text": "Menos de 5.5 tiros a puerta de Annecy",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6242,
-       "text": "Menos de 4.5 córners de Laval",
-       "odds": 1.62
-      },
-      {
-       "var": "goals_t",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.5653,
-       "text": "Menos de 2.5 goles",
-       "odds": 1.91
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.3501,
-     "legs": [
-      {
-       "stat": "corners",
-       "var": "corners_a",
-       "sign": -1,
-       "p": 0.6241798063339135,
-       "line": 4.5,
-       "text": "Menos de 4.5 córners de Laval",
-       "odds": 1.62
-      },
-      {
-       "stat": "goals",
-       "var": "goals_t",
-       "sign": -1,
-       "p": 0.5652619166578381,
-       "line": 2.5,
-       "text": "Menos de 2.5 goles",
-       "odds": 1.91
-      }
-     ],
-     "odds": 3.09,
-     "edge": 0.083,
-     "sim": true
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "fouls",
-     "var": "fouls_a",
-     "sign": -1,
-     "p": 0.73399515579903,
-     "line": 15.5,
-     "text": "Menos de 15.5 faltas de Laval"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.6822763028461648,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Annecy"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": -1,
-     "p": 0.6310457524176768,
-     "line": 5.5,
-     "text": "Menos de 5.5 tiros a puerta de Annecy"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.6241798063339135,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Laval"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": -1,
-     "p": 0.5652619166578381,
-     "line": 2.5,
-     "text": "Menos de 2.5 goles"
-    }
-   ],
-   "anunciada": true
-  },
-  "F2|2026-12-04|Boulogne|Pau FC": {
-   "match": "Boulogne vs Pau FC",
-   "start": "2026-12-04T19:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.2881,
-     "legs": [
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 15.5,
-       "p": 0.6927,
-       "text": "Menos de 15.5 faltas de Pau FC",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6884,
-       "text": "Menos de 5.5 tiros a puerta de Boulogne",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6567,
-       "text": "Menos de 4.5 córners de Pau FC",
-       "odds": 1.65
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.104,
-     "legs": [
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 15.5,
-       "p": 0.6927,
-       "text": "Menos de 15.5 faltas de Pau FC",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6884,
-       "text": "Menos de 5.5 tiros a puerta de Boulogne",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6567,
-       "text": "Menos de 4.5 córners de Pau FC",
-       "odds": 1.65
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6459,
-       "text": "Menos de 2.5 tarjetas de Boulogne",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.6212,
-       "text": "Más de 2.5 goles",
-       "odds": 2.26
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.4105,
-     "legs": [
-      {
-       "stat": "corners",
-       "var": "corners_a",
-       "sign": -1,
-       "p": 0.6566997895784314,
-       "line": 4.5,
-       "text": "Menos de 4.5 córners de Pau FC",
-       "odds": 1.65
-      },
-      {
-       "stat": "goals",
-       "var": "goals_t",
-       "sign": 1,
-       "p": 0.6211513920823237,
-       "line": 2.5,
-       "text": "Más de 2.5 goles",
-       "odds": 2.26
-      }
-     ],
-     "odds": 3.73,
-     "edge": 0.531,
-     "sim": true
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "fouls",
-     "var": "fouls_a",
-     "sign": -1,
-     "p": 0.6926511747630044,
-     "line": 15.5,
-     "text": "Menos de 15.5 faltas de Pau FC"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": -1,
-     "p": 0.6883686347278032,
-     "line": 5.5,
-     "text": "Menos de 5.5 tiros a puerta de Boulogne"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.6566997895784314,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Pau FC"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.6458924086645854,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Boulogne"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": 1,
-     "p": 0.6211513920823237,
-     "line": 2.5,
-     "text": "Más de 2.5 goles"
-    }
-   ],
-   "anunciada": true
-  },
-  "F2|2026-12-04|Clermont|Metz": {
-   "match": "Clermont vs Metz",
-   "start": "2026-12-04T19:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4112,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7968,
-       "text": "Menos de 5.5 tiros a puerta de Clermont",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7445,
-       "text": "Menos de 2.5 tarjetas de Clermont",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6694,
-       "text": "Menos de 5.5 córners de Clermont",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.2701,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7968,
-       "text": "Menos de 5.5 tiros a puerta de Clermont",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7445,
-       "text": "Menos de 2.5 tarjetas de Clermont",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6694,
-       "text": "Menos de 5.5 córners de Clermont",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6131,
-       "text": "Menos de 2.5 goles",
-       "odds": 1.92
-      }
-     ]
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": -1,
-     "p": 0.7968111172764923,
-     "line": 5.5,
-     "text": "Menos de 5.5 tiros a puerta de Clermont"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7445175130941366,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Clermont"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_h",
-     "sign": -1,
-     "p": 0.6694244722714465,
-     "line": 5.5,
-     "text": "Menos de 5.5 córners de Clermont"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": -1,
-     "p": 0.613087070225621,
-     "line": 2.5,
-     "text": "Menos de 2.5 goles"
-    }
-   ]
-  },
-  "F2|2026-12-04|Dijon|Sochaux": {
-   "match": "Dijon vs Sochaux",
-   "start": "2026-12-04T19:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.5086,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7458,
-       "text": "Menos de 2.5 tarjetas de Dijon",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6793,
-       "text": "Menos de 4.5 córners de Sochaux",
-       "odds": 1.42
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1129,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7458,
-       "text": "Menos de 2.5 tarjetas de Dijon",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6793,
-       "text": "Menos de 4.5 córners de Sochaux",
-       "odds": 1.42
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 14.5,
-       "p": 0.5935,
-       "text": "Menos de 14.5 faltas de Dijon",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.581,
-       "text": "Menos de 5.5 tiros a puerta de Dijon",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.5769,
-       "text": "Menos de 2.5 goles",
-       "odds": 2.01
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.3893,
-     "legs": [
-      {
-       "stat": "corners",
-       "var": "corners_a",
-       "sign": -1,
-       "p": 0.6793493098702582,
-       "line": 4.5,
-       "text": "Menos de 4.5 córners de Sochaux",
-       "odds": 1.42
-      },
-      {
-       "stat": "goals",
-       "var": "goals_t",
-       "sign": -1,
-       "p": 0.5768952834565984,
-       "line": 2.5,
-       "text": "Menos de 2.5 goles",
-       "odds": 2.01
-      }
-     ],
-     "odds": 2.85,
-     "edge": 0.111,
-     "sim": true
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7458279500663815,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Dijon"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.6793493098702582,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Sochaux"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.5934823148693078,
-     "line": 14.5,
-     "text": "Menos de 14.5 faltas de Dijon"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": -1,
-     "p": 0.5810179561983575,
-     "line": 5.5,
-     "text": "Menos de 5.5 tiros a puerta de Dijon"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": -1,
-     "p": 0.5768952834565984,
-     "line": 2.5,
-     "text": "Menos de 2.5 goles"
-    }
-   ],
-   "anunciada": true
-  },
-  "F2|2026-12-04|Grenoble|Guingamp": {
-   "match": "Grenoble vs Guingamp",
-   "start": "2026-12-04T19:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4527,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.8147,
-       "text": "Menos de 5.5 tiros a puerta de Grenoble",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7414,
-       "text": "Menos de 5.5 córners de Grenoble",
-       "odds": null
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 15.5,
-       "p": 0.7318,
-       "text": "Menos de 15.5 faltas de Guingamp",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.2095,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.8147,
-       "text": "Menos de 5.5 tiros a puerta de Grenoble",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7414,
-       "text": "Menos de 5.5 córners de Grenoble",
-       "odds": null
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 15.5,
-       "p": 0.7318,
-       "text": "Menos de 15.5 faltas de Guingamp",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7188,
-       "text": "Menos de 2.5 tarjetas de Grenoble",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6044,
-       "text": "Menos de 2.5 goles",
-       "odds": 1.77
-      }
-     ]
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": -1,
-     "p": 0.8146787745600397,
-     "line": 5.5,
-     "text": "Menos de 5.5 tiros a puerta de Grenoble"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_h",
-     "sign": -1,
-     "p": 0.7413799600624376,
-     "line": 5.5,
-     "text": "Menos de 5.5 córners de Grenoble"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_a",
-     "sign": -1,
-     "p": 0.7318065159278893,
-     "line": 15.5,
-     "text": "Menos de 15.5 faltas de Guingamp"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7187905508792818,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Grenoble"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": -1,
-     "p": 0.604396713987376,
-     "line": 2.5,
-     "text": "Menos de 2.5 goles"
-    }
-   ]
-  },
-  "F2|2026-12-04|Montpellier|Nantes": {
-   "match": "Montpellier vs Nantes",
-   "start": "2026-12-04T19:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.3614,
-     "legs": [
-      {
-       "var": "fouls_a",
-       "sign": 1,
-       "line": 15.5,
-       "p": 0.8259,
-       "text": "Más de 15.5 faltas de Nantes",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6781,
-       "text": "Menos de 5.5 tiros a puerta de Montpellier",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6662,
-       "text": "Menos de 2.5 tarjetas de Montpellier",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.2444,
-     "legs": [
-      {
-       "var": "fouls_a",
-       "sign": 1,
-       "line": 15.5,
-       "p": 0.8259,
-       "text": "Más de 15.5 faltas de Nantes",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6781,
-       "text": "Menos de 5.5 tiros a puerta de Montpellier",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6662,
-       "text": "Menos de 2.5 tarjetas de Montpellier",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.623,
-       "text": "Menos de 5.5 córners de Montpellier",
-       "odds": 1.53
-      }
-     ]
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "fouls",
-     "var": "fouls_a",
-     "sign": 1,
-     "p": 0.825901546118435,
-     "line": 15.5,
-     "text": "Más de 15.5 faltas de Nantes"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": -1,
-     "p": 0.678050543829843,
-     "line": 5.5,
-     "text": "Menos de 5.5 tiros a puerta de Montpellier"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.6661993036478651,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Montpellier"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_h",
-     "sign": -1,
-     "p": 0.6230341890211542,
-     "line": 5.5,
-     "text": "Menos de 5.5 córners de Montpellier"
-    }
-   ]
-  },
-  "N1|2026-12-04|Telstar|Groningen": {
-   "match": "Telstar vs Groningen",
-   "start": "2026-12-04T19:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.336,
-     "legs": [
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.7491,
-       "text": "Más de 2.5 goles",
-       "odds": 1.53
-      },
-      {
-       "var": "cards_a",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7011,
-       "text": "Menos de 2.5 tarjetas de Groningen",
-       "odds": 1.28
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 10.5,
-       "p": 0.623,
-       "text": "Menos de 10.5 faltas de Telstar",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1063,
-     "legs": [
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.7491,
-       "text": "Más de 2.5 goles",
-       "odds": 1.53
-      },
-      {
-       "var": "cards_a",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7011,
-       "text": "Menos de 2.5 tarjetas de Groningen",
-       "odds": 1.28
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 10.5,
-       "p": 0.623,
-       "text": "Menos de 10.5 faltas de Telstar",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6036,
-       "text": "Menos de 5.5 tiros a puerta de Telstar",
-       "odds": 1.29
-      },
-      {
-       "var": "corners_t",
-       "sign": -1,
-       "line": 10.5,
-       "p": 0.5597,
-       "text": "Menos de 10.5 córners",
-       "odds": 1.68
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.4234,
-     "legs": [
-      {
-       "stat": "goals",
-       "var": "goals_t",
-       "sign": 1,
-       "p": 0.749084911093984,
-       "line": 2.5,
-       "text": "Más de 2.5 goles",
-       "odds": 1.53
-      },
-      {
-       "stat": "corners",
-       "var": "corners_t",
-       "sign": -1,
-       "p": 0.5596917529911505,
-       "line": 10.5,
-       "text": "Menos de 10.5 córners",
-       "odds": 1.68
-      }
-     ],
-     "odds": 2.57,
-     "edge": 0.088,
-     "sim": true
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": 1,
-     "p": 0.749084911093984,
-     "line": 2.5,
-     "text": "Más de 2.5 goles"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_a",
-     "sign": -1,
-     "p": 0.701051226682962,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Groningen"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.6229559175272849,
-     "line": 10.5,
-     "text": "Menos de 10.5 faltas de Telstar"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": -1,
-     "p": 0.6036354106553923,
-     "line": 5.5,
-     "text": "Menos de 5.5 tiros a puerta de Telstar"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_t",
-     "sign": -1,
-     "p": 0.5596917529911505,
-     "line": 10.5,
-     "text": "Menos de 10.5 córners"
-    }
-   ],
-   "anunciada": true
-  },
-  "D1|2026-12-04|Bayern Munich|Paderborn": {
-   "match": "Bayern Munich vs Paderborn",
-   "start": "2026-12-04T19:30:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.6506,
-     "legs": [
-      {
-       "var": "fouls_t",
-       "sign": -1,
-       "line": 21.5,
-       "p": 0.8861,
-       "text": "Menos de 21.5 faltas",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.8598,
-       "text": "Menos de 2.5 tarjetas de Bayern Munich",
-       "odds": 1.11
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.8412,
-       "text": "Menos de 4.5 tiros a puerta de Paderborn",
-       "odds": 1.17
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.3822,
-     "legs": [
-      {
-       "var": "fouls_t",
-       "sign": -1,
-       "line": 21.5,
-       "p": 0.8861,
-       "text": "Menos de 21.5 faltas",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.8598,
-       "text": "Menos de 2.5 tarjetas de Bayern Munich",
-       "odds": 1.11
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.8412,
-       "text": "Menos de 4.5 tiros a puerta de Paderborn",
-       "odds": 1.17
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.8211,
-       "text": "Menos de 4.5 córners de Paderborn",
-       "odds": 1.14
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.7233,
-       "text": "Más de 2.5 goles",
-       "odds": 1.17
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.7068,
-     "legs": [
-      {
-       "stat": "sot",
-       "var": "sot_a",
-       "sign": -1,
-       "p": 0.8412325904234621,
-       "line": 4.5,
-       "text": "Menos de 4.5 tiros a puerta de Paderborn",
-       "odds": 1.17
-      },
-      {
-       "stat": "corners",
-       "var": "corners_a",
-       "sign": -1,
-       "p": 0.8211119706749593,
-       "line": 4.5,
-       "text": "Menos de 4.5 córners de Paderborn",
-       "odds": 1.14
-      }
-     ],
-     "odds": 1.33,
-     "edge": -0.057,
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "fouls",
-     "var": "fouls_t",
-     "sign": -1,
-     "p": 0.8860962308638326,
-     "line": 21.5,
-     "text": "Menos de 21.5 faltas"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.8597722222943831,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Bayern Munich"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.8412325904234621,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Paderborn"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.8211119706749593,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Paderborn"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": 1,
-     "p": 0.7233199272548736,
-     "line": 2.5,
-     "text": "Más de 2.5 goles"
-    }
-   ]
-  },
-  "I2|2026-12-04|Pisa|Sampdoria": {
-   "match": "Pisa vs Sampdoria",
-   "start": "2026-12-04T19:30:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.3385,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.739,
-       "text": "Menos de 4.5 tiros a puerta de Sampdoria",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.664,
-       "text": "Menos de 2.5 tarjetas de Pisa",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6437,
-       "text": "Menos de 4.5 córners de Sampdoria",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1094,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.739,
-       "text": "Menos de 4.5 tiros a puerta de Sampdoria",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.664,
-       "text": "Menos de 2.5 tarjetas de Pisa",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6437,
-       "text": "Menos de 4.5 córners de Sampdoria",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 13.5,
-       "p": 0.6074,
-       "text": "Menos de 13.5 faltas de Pisa",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.5512,
-       "text": "Más de 2.5 goles",
-       "odds": 1.89
-      }
-     ]
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.7390202884969717,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Sampdoria"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.6640087623480627,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Pisa"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.6436588738148877,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Sampdoria"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.607431004201495,
-     "line": 13.5,
-     "text": "Menos de 13.5 faltas de Pisa"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": 1,
-     "p": 0.5512240500836809,
-     "line": 2.5,
-     "text": "Más de 2.5 goles"
-    }
-   ]
-  },
   "F1|2026-12-04|Toulouse|Paris SG": {
    "match": "Toulouse vs Paris SG",
    "start": "2026-12-04T19:45:00+00:00",
@@ -46530,448 +45924,6 @@
      "text": "Más de 2.5 goles"
     }
    ]
-  },
-  "I1|2026-12-04|Bologna|Roma": {
-   "match": "Bologna vs Roma",
-   "start": "2026-12-04T19:45:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4295,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7637,
-       "text": "Menos de 5.5 tiros a puerta de Bologna",
-       "odds": 1.14
-      },
-      {
-       "var": "fouls_t",
-       "sign": 1,
-       "line": 22.5,
-       "p": 0.7338,
-       "text": "Más de 22.5 faltas",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.71,
-       "text": "Menos de 5.5 córners de Bologna",
-       "odds": 1.33
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.2792,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7637,
-       "text": "Menos de 5.5 tiros a puerta de Bologna",
-       "odds": 1.14
-      },
-      {
-       "var": "fouls_t",
-       "sign": 1,
-       "line": 22.5,
-       "p": 0.7338,
-       "text": "Más de 22.5 faltas",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.71,
-       "text": "Menos de 5.5 córners de Bologna",
-       "odds": 1.33
-      },
-      {
-       "var": "cards_a",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6758,
-       "text": "Menos de 2.5 tarjetas de Roma",
-       "odds": 1.47
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.4869,
-     "legs": [
-      {
-       "stat": "corners",
-       "var": "corners_h",
-       "sign": -1,
-       "p": 0.7099957082390745,
-       "line": 5.5,
-       "text": "Menos de 5.5 córners de Bologna",
-       "odds": 1.33
-      },
-      {
-       "stat": "cards",
-       "var": "cards_a",
-       "sign": -1,
-       "p": 0.6757743235409439,
-       "line": 2.5,
-       "text": "Menos de 2.5 tarjetas de Roma",
-       "odds": 1.47
-      }
-     ],
-     "odds": 1.96,
-     "edge": -0.048,
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": -1,
-     "p": 0.7637428571104337,
-     "line": 5.5,
-     "text": "Menos de 5.5 tiros a puerta de Bologna"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_t",
-     "sign": 1,
-     "p": 0.7338293310914792,
-     "line": 22.5,
-     "text": "Más de 22.5 faltas"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_h",
-     "sign": -1,
-     "p": 0.7099957082390745,
-     "line": 5.5,
-     "text": "Menos de 5.5 córners de Bologna"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_a",
-     "sign": -1,
-     "p": 0.6757743235409439,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Roma"
-    }
-   ]
-  },
-  "E1|2026-12-04|Sheffield United|West Ham": {
-   "match": "Sheffield United vs West Ham",
-   "start": "2026-12-04T20:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.3503,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7347,
-       "text": "Menos de 2.5 tarjetas de Sheffield United",
-       "odds": 1.34
-      },
-      {
-       "var": "sot_a",
-       "sign": 1,
-       "line": 3.5,
-       "p": 0.6857,
-       "text": "Más de 3.5 tiros a puerta de West Ham",
-       "odds": 1.45
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.6427,
-       "text": "Menos de 11.5 faltas de Sheffield United",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1508,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7347,
-       "text": "Menos de 2.5 tarjetas de Sheffield United",
-       "odds": 1.34
-      },
-      {
-       "var": "sot_a",
-       "sign": 1,
-       "line": 3.5,
-       "p": 0.6857,
-       "text": "Más de 3.5 tiros a puerta de West Ham",
-       "odds": 1.45
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.6427,
-       "text": "Menos de 11.5 faltas de Sheffield United",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.6222,
-       "text": "Más de 2.5 goles",
-       "odds": 1.88
-      },
-      {
-       "var": "corners_a",
-       "sign": 1,
-       "line": 4.5,
-       "p": 0.5816,
-       "text": "Más de 4.5 córners de West Ham",
-       "odds": 1.52
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.4757,
-     "legs": [
-      {
-       "stat": "sot",
-       "var": "sot_a",
-       "sign": 1,
-       "p": 0.6856850616590036,
-       "line": 3.5,
-       "text": "Más de 3.5 tiros a puerta de West Ham",
-       "odds": 1.45
-      },
-      {
-       "stat": "goals",
-       "var": "goals_t",
-       "sign": 1,
-       "p": 0.6222170568837921,
-       "line": 2.5,
-       "text": "Más de 2.5 goles",
-       "odds": 1.88
-      }
-     ],
-     "odds": 2.73,
-     "edge": 0.297,
-     "sim": true
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7347495006924232,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Sheffield United"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": 1,
-     "p": 0.6856850616590036,
-     "line": 3.5,
-     "text": "Más de 3.5 tiros a puerta de West Ham"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.6426541470722723,
-     "line": 11.5,
-     "text": "Menos de 11.5 faltas de Sheffield United"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": 1,
-     "p": 0.6222170568837921,
-     "line": 2.5,
-     "text": "Más de 2.5 goles"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": 1,
-     "p": 0.5816284139602697,
-     "line": 4.5,
-     "text": "Más de 4.5 córners de West Ham"
-    }
-   ],
-   "anunciada": true
-  },
-  "SP1|2026-12-04|Alaves|Espanol": {
-   "match": "Alaves vs Espanol",
-   "start": "2026-12-04T20:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4167,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.8015,
-       "text": "Menos de 4.5 tiros a puerta de Espanol",
-       "odds": 1.24
-      },
-      {
-       "var": "fouls_a",
-       "sign": 1,
-       "line": 12.5,
-       "p": 0.7323,
-       "text": "Más de 12.5 faltas de Espanol",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6655,
-       "text": "Menos de 4.5 córners de Espanol",
-       "odds": 1.44
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1778,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.8015,
-       "text": "Menos de 4.5 tiros a puerta de Espanol",
-       "odds": 1.24
-      },
-      {
-       "var": "fouls_a",
-       "sign": 1,
-       "line": 12.5,
-       "p": 0.7323,
-       "text": "Más de 12.5 faltas de Espanol",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6655,
-       "text": "Menos de 4.5 córners de Espanol",
-       "odds": 1.44
-      },
-      {
-       "var": "cards_t",
-       "sign": 1,
-       "line": 4.5,
-       "p": 0.6037,
-       "text": "Más de 4.5 tarjetas",
-       "odds": 1.33
-      },
-      {
-       "var": "goals_t",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6003,
-       "text": "Menos de 2.5 goles",
-       "odds": 1.68
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.5204,
-     "legs": [
-      {
-       "stat": "sot",
-       "var": "sot_a",
-       "sign": -1,
-       "p": 0.8015488036051834,
-       "line": 4.5,
-       "text": "Menos de 4.5 tiros a puerta de Espanol",
-       "odds": 1.24
-      },
-      {
-       "stat": "goals",
-       "var": "goals_t",
-       "sign": -1,
-       "p": 0.600288311927737,
-       "line": 2.5,
-       "text": "Menos de 2.5 goles",
-       "odds": 1.68
-      }
-     ],
-     "odds": 2.08,
-     "edge": 0.084,
-     "sim": true
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.8015488036051834,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Espanol"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_a",
-     "sign": 1,
-     "p": 0.7323210574327552,
-     "line": 12.5,
-     "text": "Más de 12.5 faltas de Espanol"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.6654579339307163,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Espanol"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_t",
-     "sign": 1,
-     "p": 0.6037165251223331,
-     "line": 4.5,
-     "text": "Más de 4.5 tarjetas"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": -1,
-     "p": 0.600288311927737,
-     "line": 2.5,
-     "text": "Menos de 2.5 goles"
-    }
-   ],
-   "anunciada": true
   },
   "P1|2026-12-04|Sp Lisbon|Maritimo": {
    "match": "Sp Lisbon vs Maritimo",
@@ -61313,13 +60265,1258 @@
      "text": "Menos de 8.5 tiros a puerta"
     }
    ]
+  },
+  "SP2|2026-12-07|Burgos|Cadiz": {
+   "match": "Burgos vs Cadiz",
+   "start": "2026-12-07T15:15:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.4533,
+     "legs": [
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.8302,
+       "text": "Menos de 4.5 tiros a puerta de Cadiz",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7317,
+       "text": "Menos de 4.5 córners de Cadiz",
+       "odds": null
+      },
+      {
+       "var": "cards_t",
+       "sign": -1,
+       "line": 6.5,
+       "p": 0.7281,
+       "text": "Menos de 6.5 tarjetas",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.1765,
+     "legs": [
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.8302,
+       "text": "Menos de 4.5 tiros a puerta de Cadiz",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7317,
+       "text": "Menos de 4.5 córners de Cadiz",
+       "odds": null
+      },
+      {
+       "var": "cards_t",
+       "sign": -1,
+       "line": 6.5,
+       "p": 0.7281,
+       "text": "Menos de 6.5 tarjetas",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.6031,
+       "text": "Menos de 2.5 goles",
+       "odds": 1.72
+      },
+      {
+       "var": "fouls_h",
+       "sign": -1,
+       "line": 13.5,
+       "p": 0.5831,
+       "text": "Menos de 13.5 faltas de Burgos",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false,
+   "pool": [
+    {
+     "stat": "sot",
+     "var": "sot_a",
+     "sign": -1,
+     "p": 0.8302129940686981,
+     "line": 4.5,
+     "text": "Menos de 4.5 tiros a puerta de Cadiz"
+    },
+    {
+     "stat": "corners",
+     "var": "corners_a",
+     "sign": -1,
+     "p": 0.7316777205000206,
+     "line": 4.5,
+     "text": "Menos de 4.5 córners de Cadiz"
+    },
+    {
+     "stat": "cards",
+     "var": "cards_t",
+     "sign": -1,
+     "p": 0.7281245040022464,
+     "line": 6.5,
+     "text": "Menos de 6.5 tarjetas"
+    },
+    {
+     "stat": "goals",
+     "var": "goals_t",
+     "sign": -1,
+     "p": 0.6031243366022884,
+     "line": 2.5,
+     "text": "Menos de 2.5 goles"
+    },
+    {
+     "stat": "fouls",
+     "var": "fouls_h",
+     "sign": -1,
+     "p": 0.5830767460773991,
+     "line": 13.5,
+     "text": "Menos de 13.5 faltas de Burgos"
+    }
+   ]
+  },
+  "G1|2026-12-07|Panetolikos|Atromitos": {
+   "match": "Panetolikos vs Atromitos",
+   "start": "2026-12-07T17:00:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.2838,
+     "legs": [
+      {
+       "var": "sot_h",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7323,
+       "text": "Menos de 4.5 tiros a puerta de Panetolikos",
+       "odds": null
+      },
+      {
+       "var": "corners_t",
+       "sign": -1,
+       "line": 9.5,
+       "p": 0.6499,
+       "text": "Menos de 9.5 córners",
+       "odds": null
+      },
+      {
+       "var": "fouls_h",
+       "sign": -1,
+       "line": 15.5,
+       "p": 0.6092,
+       "text": "Menos de 15.5 faltas de Panetolikos",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.112,
+     "legs": [
+      {
+       "var": "sot_h",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7323,
+       "text": "Menos de 4.5 tiros a puerta de Panetolikos",
+       "odds": null
+      },
+      {
+       "var": "corners_t",
+       "sign": -1,
+       "line": 9.5,
+       "p": 0.6499,
+       "text": "Menos de 9.5 córners",
+       "odds": null
+      },
+      {
+       "var": "fouls_h",
+       "sign": -1,
+       "line": 15.5,
+       "p": 0.6092,
+       "text": "Menos de 15.5 faltas de Panetolikos",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.5912,
+       "text": "Menos de 2.5 goles",
+       "odds": 1.66
+      },
+      {
+       "var": "cards_t",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.5522,
+       "text": "Menos de 5.5 tarjetas",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false,
+   "pool": [
+    {
+     "stat": "sot",
+     "var": "sot_h",
+     "sign": -1,
+     "p": 0.7322924598077392,
+     "line": 4.5,
+     "text": "Menos de 4.5 tiros a puerta de Panetolikos"
+    },
+    {
+     "stat": "corners",
+     "var": "corners_t",
+     "sign": -1,
+     "p": 0.6499412255214452,
+     "line": 9.5,
+     "text": "Menos de 9.5 córners"
+    },
+    {
+     "stat": "fouls",
+     "var": "fouls_h",
+     "sign": -1,
+     "p": 0.6092161998656247,
+     "line": 15.5,
+     "text": "Menos de 15.5 faltas de Panetolikos"
+    },
+    {
+     "stat": "goals",
+     "var": "goals_t",
+     "sign": -1,
+     "p": 0.5912309720202198,
+     "line": 2.5,
+     "text": "Menos de 2.5 goles"
+    },
+    {
+     "stat": "cards",
+     "var": "cards_t",
+     "sign": -1,
+     "p": 0.5521732914418626,
+     "line": 5.5,
+     "text": "Menos de 5.5 tarjetas"
+    }
+   ]
+  },
+  "T1|2026-12-07|Kasimpasa|Goztep": {
+   "match": "Kasimpasa vs Goztep",
+   "start": "2026-12-07T17:00:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.4985,
+     "legs": [
+      {
+       "var": "fouls_a",
+       "sign": 1,
+       "line": 13.5,
+       "p": 0.7735,
+       "text": "Más de 13.5 faltas de Goztep",
+       "odds": null
+      },
+      {
+       "var": "sot_h",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.6329,
+       "text": "Menos de 5.5 tiros a puerta de Kasimpasa",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.0893,
+     "legs": [
+      {
+       "var": "fouls_a",
+       "sign": 1,
+       "line": 13.5,
+       "p": 0.7735,
+       "text": "Más de 13.5 faltas de Goztep",
+       "odds": null
+      },
+      {
+       "var": "sot_h",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.6329,
+       "text": "Menos de 5.5 tiros a puerta de Kasimpasa",
+       "odds": null
+      },
+      {
+       "var": "corners_h",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.5946,
+       "text": "Menos de 5.5 córners de Kasimpasa",
+       "odds": null
+      },
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.5945,
+       "text": "Menos de 2.5 tarjetas de Kasimpasa",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.5735,
+       "text": "Más de 2.5 goles",
+       "odds": 1.74
+      }
+     ]
+    }
+   ],
+   "priced": false,
+   "pool": [
+    {
+     "stat": "fouls",
+     "var": "fouls_a",
+     "sign": 1,
+     "p": 0.773472570001235,
+     "line": 13.5,
+     "text": "Más de 13.5 faltas de Goztep"
+    },
+    {
+     "stat": "sot",
+     "var": "sot_h",
+     "sign": -1,
+     "p": 0.6328842903919238,
+     "line": 5.5,
+     "text": "Menos de 5.5 tiros a puerta de Kasimpasa"
+    },
+    {
+     "stat": "corners",
+     "var": "corners_h",
+     "sign": -1,
+     "p": 0.5945722399909033,
+     "line": 5.5,
+     "text": "Menos de 5.5 córners de Kasimpasa"
+    },
+    {
+     "stat": "cards",
+     "var": "cards_h",
+     "sign": -1,
+     "p": 0.594485306387792,
+     "line": 2.5,
+     "text": "Menos de 2.5 tarjetas de Kasimpasa"
+    },
+    {
+     "stat": "goals",
+     "var": "goals_t",
+     "sign": 1,
+     "p": 0.5735219875926958,
+     "line": 2.5,
+     "text": "Más de 2.5 goles"
+    }
+   ]
+  },
+  "I1|2026-12-07|Venezia|Sassuolo": {
+   "match": "Venezia vs Sassuolo",
+   "start": "2026-12-07T17:30:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.346,
+     "legs": [
+      {
+       "var": "fouls_a",
+       "sign": -1,
+       "line": 11.5,
+       "p": 0.7269,
+       "text": "Menos de 11.5 faltas de Sassuolo",
+       "odds": null
+      },
+      {
+       "var": "cards_a",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.7204,
+       "text": "Menos de 2.5 tarjetas de Sassuolo",
+       "odds": null
+      },
+      {
+       "var": "sot_h",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.6144,
+       "text": "Menos de 5.5 tiros a puerta de Venezia",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.144,
+     "legs": [
+      {
+       "var": "fouls_a",
+       "sign": -1,
+       "line": 11.5,
+       "p": 0.7269,
+       "text": "Menos de 11.5 faltas de Sassuolo",
+       "odds": null
+      },
+      {
+       "var": "cards_a",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.7204,
+       "text": "Menos de 2.5 tarjetas de Sassuolo",
+       "odds": null
+      },
+      {
+       "var": "sot_h",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.6144,
+       "text": "Menos de 5.5 tiros a puerta de Venezia",
+       "odds": null
+      },
+      {
+       "var": "corners_h",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.6025,
+       "text": "Menos de 5.5 córners de Venezia",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.5556,
+       "text": "Menos de 2.5 goles",
+       "odds": 2.03
+      }
+     ]
+    }
+   ],
+   "priced": false,
+   "pool": [
+    {
+     "stat": "fouls",
+     "var": "fouls_a",
+     "sign": -1,
+     "p": 0.7268924711496048,
+     "line": 11.5,
+     "text": "Menos de 11.5 faltas de Sassuolo"
+    },
+    {
+     "stat": "cards",
+     "var": "cards_a",
+     "sign": -1,
+     "p": 0.7204342348908614,
+     "line": 2.5,
+     "text": "Menos de 2.5 tarjetas de Sassuolo"
+    },
+    {
+     "stat": "sot",
+     "var": "sot_h",
+     "sign": -1,
+     "p": 0.6143888241155631,
+     "line": 5.5,
+     "text": "Menos de 5.5 tiros a puerta de Venezia"
+    },
+    {
+     "stat": "corners",
+     "var": "corners_h",
+     "sign": -1,
+     "p": 0.6025318263957038,
+     "line": 5.5,
+     "text": "Menos de 5.5 córners de Venezia"
+    },
+    {
+     "stat": "goals",
+     "var": "goals_t",
+     "sign": -1,
+     "p": 0.5555769011101273,
+     "line": 2.5,
+     "text": "Menos de 2.5 goles"
+    }
+   ]
+  },
+  "SP2|2026-12-07|Cordoba|Las Palmas": {
+   "match": "Cordoba vs Las Palmas",
+   "start": "2026-12-07T17:30:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.384,
+     "legs": [
+      {
+       "var": "fouls_a",
+       "sign": -1,
+       "line": 13.5,
+       "p": 0.7371,
+       "text": "Menos de 13.5 faltas de Las Palmas",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7105,
+       "text": "Menos de 4.5 córners de Las Palmas",
+       "odds": null
+      },
+      {
+       "var": "cards_t",
+       "sign": -1,
+       "line": 6.5,
+       "p": 0.6957,
+       "text": "Menos de 6.5 tarjetas",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.1393,
+     "legs": [
+      {
+       "var": "fouls_a",
+       "sign": -1,
+       "line": 13.5,
+       "p": 0.7371,
+       "text": "Menos de 13.5 faltas de Las Palmas",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7105,
+       "text": "Menos de 4.5 córners de Las Palmas",
+       "odds": null
+      },
+      {
+       "var": "cards_t",
+       "sign": -1,
+       "line": 6.5,
+       "p": 0.6957,
+       "text": "Menos de 6.5 tarjetas",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.6887,
+       "text": "Menos de 4.5 tiros a puerta de Las Palmas",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.558,
+       "text": "Más de 2.5 goles",
+       "odds": 1.46
+      }
+     ]
+    }
+   ],
+   "priced": false,
+   "pool": [
+    {
+     "stat": "fouls",
+     "var": "fouls_a",
+     "sign": -1,
+     "p": 0.7371219203516374,
+     "line": 13.5,
+     "text": "Menos de 13.5 faltas de Las Palmas"
+    },
+    {
+     "stat": "corners",
+     "var": "corners_a",
+     "sign": -1,
+     "p": 0.7105309674166514,
+     "line": 4.5,
+     "text": "Menos de 4.5 córners de Las Palmas"
+    },
+    {
+     "stat": "cards",
+     "var": "cards_t",
+     "sign": -1,
+     "p": 0.6957179388237771,
+     "line": 6.5,
+     "text": "Menos de 6.5 tarjetas"
+    },
+    {
+     "stat": "sot",
+     "var": "sot_a",
+     "sign": -1,
+     "p": 0.6886663792199719,
+     "line": 4.5,
+     "text": "Menos de 4.5 tiros a puerta de Las Palmas"
+    },
+    {
+     "stat": "goals",
+     "var": "goals_t",
+     "sign": 1,
+     "p": 0.5580120912902322,
+     "line": 2.5,
+     "text": "Más de 2.5 goles"
+    }
+   ]
+  },
+  "F2|2026-12-07|Rodez|Reims": {
+   "match": "Rodez vs Reims",
+   "start": "2026-12-07T19:45:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.4413,
+     "legs": [
+      {
+       "var": "fouls_a",
+       "sign": -1,
+       "line": 15.5,
+       "p": 0.8394,
+       "text": "Menos de 15.5 faltas de Reims",
+       "odds": null
+      },
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.7343,
+       "text": "Menos de 2.5 tarjetas de Rodez",
+       "odds": null
+      },
+      {
+       "var": "sot_h",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.7264,
+       "text": "Menos de 5.5 tiros a puerta de Rodez",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.2953,
+     "legs": [
+      {
+       "var": "fouls_a",
+       "sign": -1,
+       "line": 15.5,
+       "p": 0.8394,
+       "text": "Menos de 15.5 faltas de Reims",
+       "odds": null
+      },
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.7343,
+       "text": "Menos de 2.5 tarjetas de Rodez",
+       "odds": null
+      },
+      {
+       "var": "sot_h",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.7264,
+       "text": "Menos de 5.5 tiros a puerta de Rodez",
+       "odds": null
+      },
+      {
+       "var": "corners_h",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.6236,
+       "text": "Menos de 5.5 córners de Rodez",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false,
+   "pool": [
+    {
+     "stat": "fouls",
+     "var": "fouls_a",
+     "sign": -1,
+     "p": 0.8393826154387442,
+     "line": 15.5,
+     "text": "Menos de 15.5 faltas de Reims"
+    },
+    {
+     "stat": "cards",
+     "var": "cards_h",
+     "sign": -1,
+     "p": 0.7342620343496111,
+     "line": 2.5,
+     "text": "Menos de 2.5 tarjetas de Rodez"
+    },
+    {
+     "stat": "sot",
+     "var": "sot_h",
+     "sign": -1,
+     "p": 0.7263956756966862,
+     "line": 5.5,
+     "text": "Menos de 5.5 tiros a puerta de Rodez"
+    },
+    {
+     "stat": "corners",
+     "var": "corners_h",
+     "sign": -1,
+     "p": 0.6236046944241623,
+     "line": 5.5,
+     "text": "Menos de 5.5 córners de Rodez"
+    }
+   ]
+  },
+  "I1|2026-12-07|Fiorentina|Cagliari": {
+   "match": "Fiorentina vs Cagliari",
+   "start": "2026-12-07T19:45:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.4574,
+     "legs": [
+      {
+       "var": "fouls_a",
+       "sign": 1,
+       "line": 11.5,
+       "p": 0.78,
+       "text": "Más de 11.5 faltas de Cagliari",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.743,
+       "text": "Menos de 4.5 tiros a puerta de Cagliari",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7402,
+       "text": "Menos de 4.5 córners de Cagliari",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.2624,
+     "legs": [
+      {
+       "var": "fouls_a",
+       "sign": 1,
+       "line": 11.5,
+       "p": 0.78,
+       "text": "Más de 11.5 faltas de Cagliari",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.743,
+       "text": "Menos de 4.5 tiros a puerta de Cagliari",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7402,
+       "text": "Menos de 4.5 córners de Cagliari",
+       "odds": null
+      },
+      {
+       "var": "cards_a",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.6352,
+       "text": "Menos de 2.5 tarjetas de Cagliari",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false,
+   "pool": [
+    {
+     "stat": "fouls",
+     "var": "fouls_a",
+     "sign": 1,
+     "p": 0.7799969932026378,
+     "line": 11.5,
+     "text": "Más de 11.5 faltas de Cagliari"
+    },
+    {
+     "stat": "sot",
+     "var": "sot_a",
+     "sign": -1,
+     "p": 0.7430018580071013,
+     "line": 4.5,
+     "text": "Menos de 4.5 tiros a puerta de Cagliari"
+    },
+    {
+     "stat": "corners",
+     "var": "corners_a",
+     "sign": -1,
+     "p": 0.7402422041325177,
+     "line": 4.5,
+     "text": "Menos de 4.5 córners de Cagliari"
+    },
+    {
+     "stat": "cards",
+     "var": "cards_a",
+     "sign": -1,
+     "p": 0.6352010658330858,
+     "line": 2.5,
+     "text": "Menos de 2.5 tarjetas de Cagliari"
+    }
+   ]
+  },
+  "SC0|2026-12-07|Hibernian|Rangers": {
+   "match": "Hibernian vs Rangers",
+   "start": "2026-12-07T20:00:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.4271,
+     "legs": [
+      {
+       "var": "sot_h",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.8329,
+       "text": "Menos de 5.5 tiros a puerta de Hibernian",
+       "odds": null
+      },
+      {
+       "var": "corners_h",
+       "sign": -1,
+       "line": 6.5,
+       "p": 0.7747,
+       "text": "Menos de 6.5 córners de Hibernian",
+       "odds": null
+      },
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.6511,
+       "text": "Menos de 2.5 tarjetas de Hibernian",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.1213,
+     "legs": [
+      {
+       "var": "sot_h",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.8329,
+       "text": "Menos de 5.5 tiros a puerta de Hibernian",
+       "odds": null
+      },
+      {
+       "var": "corners_h",
+       "sign": -1,
+       "line": 6.5,
+       "p": 0.7747,
+       "text": "Menos de 6.5 córners de Hibernian",
+       "odds": null
+      },
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.6511,
+       "text": "Menos de 2.5 tarjetas de Hibernian",
+       "odds": null
+      },
+      {
+       "var": "fouls_t",
+       "sign": 1,
+       "line": 24.5,
+       "p": 0.5847,
+       "text": "Más de 24.5 faltas",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.5735,
+       "text": "Más de 2.5 goles",
+       "odds": 1.57
+      }
+     ]
+    }
+   ],
+   "priced": false,
+   "pool": [
+    {
+     "stat": "sot",
+     "var": "sot_h",
+     "sign": -1,
+     "p": 0.832862573297886,
+     "line": 5.5,
+     "text": "Menos de 5.5 tiros a puerta de Hibernian"
+    },
+    {
+     "stat": "corners",
+     "var": "corners_h",
+     "sign": -1,
+     "p": 0.7746962073670397,
+     "line": 6.5,
+     "text": "Menos de 6.5 córners de Hibernian"
+    },
+    {
+     "stat": "cards",
+     "var": "cards_h",
+     "sign": -1,
+     "p": 0.6511058453898446,
+     "line": 2.5,
+     "text": "Menos de 2.5 tarjetas de Hibernian"
+    },
+    {
+     "stat": "fouls",
+     "var": "fouls_t",
+     "sign": 1,
+     "p": 0.5847044640746717,
+     "line": 24.5,
+     "text": "Más de 24.5 faltas"
+    },
+    {
+     "stat": "goals",
+     "var": "goals_t",
+     "sign": 1,
+     "p": 0.5735385678452729,
+     "line": 2.5,
+     "text": "Más de 2.5 goles"
+    }
+   ]
+  },
+  "SP1|2026-12-07|Sevilla|Malaga": {
+   "match": "Sevilla vs Malaga",
+   "start": "2026-12-07T20:00:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.4462,
+     "legs": [
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.8416,
+       "text": "Menos de 4.5 tiros a puerta de Malaga",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7419,
+       "text": "Menos de 4.5 córners de Malaga",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.6623,
+       "text": "Menos de 2.5 goles",
+       "odds": 2.01
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.1495,
+     "legs": [
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.8416,
+       "text": "Menos de 4.5 tiros a puerta de Malaga",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7419,
+       "text": "Menos de 4.5 córners de Malaga",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.6623,
+       "text": "Menos de 2.5 goles",
+       "odds": 2.01
+      },
+      {
+       "var": "fouls_h",
+       "sign": 1,
+       "line": 12.5,
+       "p": 0.6233,
+       "text": "Más de 12.5 faltas de Sevilla",
+       "odds": null
+      },
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.5768,
+       "text": "Menos de 2.5 tarjetas de Sevilla",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false,
+   "pool": [
+    {
+     "stat": "sot",
+     "var": "sot_a",
+     "sign": -1,
+     "p": 0.841644359941201,
+     "line": 4.5,
+     "text": "Menos de 4.5 tiros a puerta de Malaga"
+    },
+    {
+     "stat": "corners",
+     "var": "corners_a",
+     "sign": -1,
+     "p": 0.7419233186597418,
+     "line": 4.5,
+     "text": "Menos de 4.5 córners de Malaga"
+    },
+    {
+     "stat": "goals",
+     "var": "goals_t",
+     "sign": -1,
+     "p": 0.6622714032423622,
+     "line": 2.5,
+     "text": "Menos de 2.5 goles"
+    },
+    {
+     "stat": "fouls",
+     "var": "fouls_h",
+     "sign": 1,
+     "p": 0.623279066766229,
+     "line": 12.5,
+     "text": "Más de 12.5 faltas de Sevilla"
+    },
+    {
+     "stat": "cards",
+     "var": "cards_h",
+     "sign": -1,
+     "p": 0.576764022574578,
+     "line": 2.5,
+     "text": "Menos de 2.5 tarjetas de Sevilla"
+    }
+   ]
+  },
+  "P1|2026-12-07|Alverca|Moreirense": {
+   "match": "Alverca vs Moreirense",
+   "start": "2026-12-07T20:15:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.3157,
+     "legs": [
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7717,
+       "text": "Menos de 4.5 córners de Moreirense",
+       "odds": null
+      },
+      {
+       "var": "cards_t",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.6817,
+       "text": "Menos de 5.5 tarjetas",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.6054,
+       "text": "Menos de 2.5 goles",
+       "odds": 1.73
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.1332,
+     "legs": [
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7717,
+       "text": "Menos de 4.5 córners de Moreirense",
+       "odds": null
+      },
+      {
+       "var": "cards_t",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.6817,
+       "text": "Menos de 5.5 tarjetas",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.6054,
+       "text": "Menos de 2.5 goles",
+       "odds": 1.73
+      },
+      {
+       "var": "sot_t",
+       "sign": -1,
+       "line": 8.5,
+       "p": 0.5985,
+       "text": "Menos de 8.5 tiros a puerta",
+       "odds": null
+      },
+      {
+       "var": "fouls_a",
+       "sign": -1,
+       "line": 13.5,
+       "p": 0.5684,
+       "text": "Menos de 13.5 faltas de Moreirense",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false,
+   "pool": [
+    {
+     "stat": "corners",
+     "var": "corners_a",
+     "sign": -1,
+     "p": 0.7717365839307784,
+     "line": 4.5,
+     "text": "Menos de 4.5 córners de Moreirense"
+    },
+    {
+     "stat": "cards",
+     "var": "cards_t",
+     "sign": -1,
+     "p": 0.6817288772962684,
+     "line": 5.5,
+     "text": "Menos de 5.5 tarjetas"
+    },
+    {
+     "stat": "goals",
+     "var": "goals_t",
+     "sign": -1,
+     "p": 0.6053973117118818,
+     "line": 2.5,
+     "text": "Menos de 2.5 goles"
+    },
+    {
+     "stat": "sot",
+     "var": "sot_t",
+     "sign": -1,
+     "p": 0.5985102134993205,
+     "line": 8.5,
+     "text": "Menos de 8.5 tiros a puerta"
+    },
+    {
+     "stat": "fouls",
+     "var": "fouls_a",
+     "sign": -1,
+     "p": 0.5684202958697495,
+     "line": 13.5,
+     "text": "Menos de 13.5 faltas de Moreirense"
+    }
+   ]
+  },
+  "nfl|2026-12-08|Seattle Seahawks|Dallas Cowboys": {
+   "match": "Seattle Seahawks vs Dallas Cowboys",
+   "start": "2026-12-08T01:15Z",
+   "combos": [
+    {
+     "kind": "nfl",
+     "p": 0.1453,
+     "odds": 6.68,
+     "edge": -0.029,
+     "legs": [
+      {
+       "var": "win_away",
+       "sign": 1,
+       "line": 0.0,
+       "p": 0.283,
+       "odds": 3.39,
+       "text": "Gana Dallas Cowboys"
+      },
+      {
+       "var": "total_t",
+       "sign": -1,
+       "line": 51.5,
+       "p": 0.485,
+       "odds": 1.971,
+       "text": "Menos de 51.5 puntos"
+      }
+     ],
+     "sim": false
+    }
+   ],
+   "priced": true,
+   "lines": [
+    "🧩 Combinada: Gana Dallas Cowboys + Menos de 51.5 puntos → prob. 15%, cuota justa 6.88",
+    "🎯 No simulada (NFL): cuota DraftKings aprox. 6.68 (producto de piernas) · prob. 15% · ventaja -3%"
+   ]
   }
  },
  "combo_sent": "2026-12-04T21:40:03.716553+00:00",
  "fc_sim_sent": "2026-12-04T21:40:01.732935+00:00",
  "fc_sim_n": 4800,
  "kambi_ok": [
-  "E0|2026-12-01|Coventry|Ipswich",
   "SP1|2026-12-02|Sociedad|Real Madrid",
   "E0|2026-12-02|Chelsea|Crystal Palace",
   "E0|2026-12-02|Hull|Nott'm Forest",
@@ -61410,7 +61607,7 @@
   "SP2|2026-12-05|Tenerife|Eldense"
  ],
  "paper_sent": "2026-12-04T22:11:30.908057+00:00",
- "sgp_res_n": 1364,
+ "sgp_res_n": 1405,
  "nba_props_ok": [
   "nba|2026-11-05|Detroit Pistons|Philadelphia 76ers",
   "nba|2026-11-05|Washington Wizards|Atlanta Hawks",
@@ -61636,5 +61833,5 @@
   "nba|2026-12-06|Portland Trail Blazers|Memphis Grizzlies"
  ],
  "radar_date": "2026-12-04",
- "sgp_res_sent": "2026-12-04T00:31:04.542807+00:00"
+ "sgp_res_sent": "2026-12-05T00:11:34.450928+00:00"
 }

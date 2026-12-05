@@ -92147,16 +92147,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2413468,264056,River Plate,Boca Juniors,,
 2413469,264056,Racing Club,Boca Juniors,,
 2413470,264056,Racing Club,River Plate,,
-2414841,264100,Chelsea,Arsenal,0,1
-2414842,264100,Tottenham,Liverpool,1,2
-2414843,264100,Liverpool,Chelsea,2,1
-2414844,264100,Arsenal,Man City,1,3
-2414845,264100,Man City,Liverpool,4,2
-2414214,264100,Chelsea,Tottenham,1,3
-2414215,264100,Tottenham,Man City,1,0
-2414846,264100,Liverpool,Arsenal,1,2
-2414847,264100,Arsenal,Tottenham,1,0
-2414218,264100,Man City,Chelsea,1,0
+2414841,264100,Chelsea,Arsenal,0.0,1.0
+2414842,264100,Tottenham,Liverpool,1.0,2.0
+2414843,264100,Liverpool,Chelsea,2.0,1.0
+2414844,264100,Arsenal,Man City,1.0,3.0
+2414845,264100,Man City,Liverpool,4.0,2.0
+2414214,264100,Chelsea,Tottenham,1.0,3.0
+2414215,264100,Tottenham,Man City,1.0,0.0
+2414846,264100,Liverpool,Arsenal,1.0,2.0
+2414847,264100,Arsenal,Tottenham,1.0,0.0
+2414218,264100,Man City,Chelsea,1.0,0.0
 2414848,264100,Arsenal,Chelsea,,
 2414849,264100,Liverpool,Tottenham,,
 2414850,264100,Chelsea,Liverpool,,
@@ -92167,3 +92167,43 @@ id,tournament_id,club1,club2,ht1,ht2
 2414853,264100,Arsenal,Liverpool,,
 2414854,264100,Tottenham,Arsenal,,
 2414228,264100,Chelsea,Man City,,
+2414349,264070,Juventus,Bologna,2,4
+2414350,264070,Sassuolo,Roma,2,2
+2414351,264070,Roma,Juventus,1,1
+2414352,264070,Bologna,Napoli,4,1
+2414353,264070,Napoli,Roma,3,0
+2414354,264070,Juventus,Sassuolo,1,2
+2414355,264070,Sassuolo,Napoli,1,2
+2414356,264070,Roma,Bologna,1,2
+2414357,264070,Bologna,Sassuolo,2,3
+2414358,264070,Napoli,Juventus,1,0
+2414359,264070,Bologna,Juventus,1,0
+2414360,264070,Roma,Sassuolo,0,4
+2414361,264070,Juventus,Roma,,
+2414362,264070,Napoli,Bologna,,
+2414363,264070,Roma,Napoli,,
+2414364,264070,Sassuolo,Juventus,,
+2414365,264070,Napoli,Sassuolo,,
+2414366,264070,Bologna,Roma,,
+2414367,264070,Sassuolo,Bologna,,
+2414368,264070,Juventus,Napoli,,
+2413843,264080,Argentina,Spain,2,2
+2413844,264080,Brazil,England,1,2
+2413845,264080,England,Argentina,1,2
+2413846,264080,Spain,France,2,1
+2413847,264080,France,England,1,1
+2413848,264080,Argentina,Brazil,1,1
+2413849,264080,Brazil,France,1,2
+2413850,264080,England,Spain,0,0
+2413851,264080,Spain,Brazil,1,0
+2413852,264080,France,Argentina,0,1
+2413853,264080,Spain,Argentina,,
+2413854,264080,England,Brazil,,
+2413855,264080,Argentina,England,,
+2413856,264080,France,Spain,,
+2413857,264080,England,France,,
+2413858,264080,Brazil,Argentina,,
+2413859,264080,France,Brazil,,
+2413860,264080,Spain,England,,
+2413861,264080,Brazil,Spain,,
+2413862,264080,Argentina,France,,
