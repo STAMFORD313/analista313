@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 05/12/2026 23:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 23:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Indiana Hoosiers vs UCLA Bruins — 06/12 · 02:00
 
