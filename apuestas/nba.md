@@ -1,6 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 05/12/2026 17:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 18:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Detroit Pistons vs Boston Celtics — 06/12 · 01:30
 
