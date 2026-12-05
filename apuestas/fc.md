@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 05/12/2026 01:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 02:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## reddevil vs Nightxx — 05/12 · 02:15
 
@@ -37,6 +37,63 @@ Hándicap tizzy: −1.5 60% · −2.5 44%
 • Partidos: tizzy 725 | Simaponika 1574  
 • Liga: Champions League B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Taz vs Ganger_29 — 05/12 · 02:24
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Taz** @ **2.38** (Unibet) · prob 51% vs casas 36% · ventaja +21%
+
+- ✅ Valor: ventaja +21% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 92.162 partidos)  
+Goles esperados: Taz 3.82 · Ganger_29 3.19  
+Ganador: Taz 51% · empate 17% · Ganger_29 32%  
+Total: más de 7.5 goles 40% · menos 60%  
+Hándicap Taz: −1.5 37% · −2.5 24%  
+🔎 **Claves**  
+• Forma: Taz ✅✅❌✅✅ | Ganger_29 ❌✅❌❌✅  
+• Partidos: Taz 1443 | Ganger_29 1285  
+• Liga: World Cup B  
+• Unibet: 1 2.38 · X 3.85 · 2 2.12 (sin margen 36%/23%/41%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.38 (+21%) · Paf España 2.38 (+21%)  
+
+## Nightxx vs Kavviro — 05/12 · 02:27
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Kavviro** @ **2.02** (Unibet) · prob 55% vs casas 43% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 92.162 partidos)  
+Goles esperados: Nightxx 2.29 · Kavviro 3.02  
+Ganador: Nightxx 26% · empate 19% · Kavviro 55%  
+Total: más de 5.5 goles 44% · menos 56%  
+Hándicap Kavviro: −1.5 36% · −2.5 21%  
+🔎 **Claves**  
+• Forma: Nightxx ❌✅➖➖❌ | Kavviro ✅➖❌❌✅  
+• Partidos: Nightxx 1283 | Kavviro 1324  
+• Liga: Champions League B  
+• Unibet: 1 2.43 · X 4.20 · 2 2.02 (sin margen 36%/21%/43%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.02 (+10%) · Paf España 2.02 (+10%)  
+
+## Ganger_29 vs Lumix — 05/12 · 02:36
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Lumix** @ **2.07** (Unibet) · prob 52% vs casas 42% · ventaja +9%
+
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 92.162 partidos)  
+Goles esperados: Ganger_29 2.47 · Lumix 3.06  
+Ganador: Ganger_29 28% · empate 19% · Lumix 53%  
+Total: más de 5.5 goles 48% · menos 52%  
+Hándicap Lumix: −1.5 34% · −2.5 20%  
+🔎 **Claves**  
+• Forma: Ganger_29 ❌✅❌❌✅ | Lumix ➖❌❌✅❌  
+• Partidos: Ganger_29 1285 | Lumix 1438  
+• Liga: World Cup B  
+• Unibet: 1 2.85 · X 3.15 · 2 2.07 (sin margen 30%/28%/42%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.07 (+9%) · Paf España 2.07 (+9%)  
 
 ## reddevil vs tizzy — 05/12 · 02:39
 
