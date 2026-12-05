@@ -1,181 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 05/12/2026 18:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Santa Clara vs Porto — 05/12 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Gana Porto** @ **1.44** (Bwin) · prob 67% vs casas 67% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.74 - 1.72)  
-1 12% · X 22% · 2 66%  
-1X 34% · X2 88% · 12 78%  
-+1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 44%  
-Marcadores: 0-1 14% · 0-2 13% · 1-1 11% · 1-2 9%  
-🔎 **Claves**  
-• Forma: Santa Clara ✅❌✅❌✅ | Porto ✅✅✅✅✅  
-• H2H: 14 desde 2018: 0V-2E-12D · 2.1 goles/partido · +2.5 en 36%  
-• Bajas: Santa Clara: 5 fuera, 0 duda (Pedro Pacheco, Emanuel Moreira, Lucas Franca); Porto: 2 fuera, 3 duda (Nehuen Perez, Dominik Prpic)  
-• Favorito de las casas: Porto @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 3.4 - 6.0: total +9.5 46% · Santa Clara +5.5 16% · Porto +4.5 65%  
-Tarjetas 2.9 - 2.4: total +5.5 44% · Santa Clara +2.5 56% · Porto +2.5 44%  
-Faltas 14.8 - 14.1: total +26.5 64% · Santa Clara +13.5 60% · Porto +13.5 54%  
-Tiros a puerta 2.7 - 4.9: total +8.5 36% · Santa Clara +4.5 15% · Porto +3.5 69%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas + Menos de 2.5 tarjetas de Porto + Menos de 2.5 goles → prob. 15%, cuota justa 6.86  
-
-## Santa Clara vs Porto — 05/12 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 2.5 córners de Santa Clara** @ **1.53** (Unibet) · prob 61% vs casas 60% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.74 - 1.72)  
-1 12% · X 22% · 2 66%  
-1X 34% · X2 88% · 12 78%  
-+1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 44%  
-Marcadores: 0-1 14% · 0-2 13% · 1-1 11% · 1-2 9%  
-🔎 **Claves**  
-• Forma: Santa Clara ✅❌✅❌✅ | Porto ✅✅✅✅✅  
-• H2H: 14 desde 2018: 0V-2E-12D · 2.1 goles/partido · +2.5 en 36%  
-• Bajas: Santa Clara: 5 fuera, 0 duda (Pedro Pacheco, Emanuel Moreira, Lucas Franca); Porto: 2 fuera, 3 duda (Nehuen Perez, Dominik Prpic)  
-• Favorito de las casas: Porto @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 3.4 - 6.0: total +9.5 46% · Santa Clara +5.5 16% · Porto +4.5 65%  
-Tarjetas 2.9 - 2.4: total +5.5 44% · Santa Clara +2.5 56% · Porto +2.5 44%  
-Faltas 14.8 - 14.1: total +26.5 64% · Santa Clara +13.5 60% · Porto +13.5 54%  
-Tiros a puerta 2.7 - 4.9: total +8.5 36% · Santa Clara +4.5 15% · Porto +3.5 69%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas + Menos de 2.5 tarjetas de Porto + Menos de 2.5 goles → prob. 15%, cuota justa 6.86  
-
-## Santa Clara vs Porto — 05/12 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 4.5 córners de Santa Clara** @ **1.30** (Unibet) · prob 72% vs casas 70% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.74 - 1.72)  
-1 12% · X 22% · 2 66%  
-1X 34% · X2 88% · 12 78%  
-+1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 44%  
-Marcadores: 0-1 14% · 0-2 13% · 1-1 11% · 1-2 9%  
-🔎 **Claves**  
-• Forma: Santa Clara ✅❌✅❌✅ | Porto ✅✅✅✅✅  
-• H2H: 14 desde 2018: 0V-2E-12D · 2.1 goles/partido · +2.5 en 36%  
-• Bajas: Santa Clara: 5 fuera, 0 duda (Pedro Pacheco, Emanuel Moreira, Lucas Franca); Porto: 2 fuera, 3 duda (Nehuen Perez, Dominik Prpic)  
-• Favorito de las casas: Porto @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 3.4 - 6.0: total +9.5 46% · Santa Clara +5.5 16% · Porto +4.5 65%  
-Tarjetas 2.9 - 2.4: total +5.5 44% · Santa Clara +2.5 56% · Porto +2.5 44%  
-Faltas 14.8 - 14.1: total +26.5 64% · Santa Clara +13.5 60% · Porto +13.5 54%  
-Tiros a puerta 2.7 - 4.9: total +8.5 36% · Santa Clara +4.5 15% · Porto +3.5 69%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas + Menos de 2.5 tarjetas de Porto + Menos de 2.5 goles → prob. 15%, cuota justa 6.86  
-
-## Santa Clara vs Porto — 05/12 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 4.5 córners de Porto** @ **1.46** (Unibet) · prob 64% vs casas 63% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.74 - 1.72)  
-1 12% · X 22% · 2 66%  
-1X 34% · X2 88% · 12 78%  
-+1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 44%  
-Marcadores: 0-1 14% · 0-2 13% · 1-1 11% · 1-2 9%  
-🔎 **Claves**  
-• Forma: Santa Clara ✅❌✅❌✅ | Porto ✅✅✅✅✅  
-• H2H: 14 desde 2018: 0V-2E-12D · 2.1 goles/partido · +2.5 en 36%  
-• Bajas: Santa Clara: 5 fuera, 0 duda (Pedro Pacheco, Emanuel Moreira, Lucas Franca); Porto: 2 fuera, 3 duda (Nehuen Perez, Dominik Prpic)  
-• Favorito de las casas: Porto @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 3.4 - 6.0: total +9.5 46% · Santa Clara +5.5 16% · Porto +4.5 65%  
-Tarjetas 2.9 - 2.4: total +5.5 44% · Santa Clara +2.5 56% · Porto +2.5 44%  
-Faltas 14.8 - 14.1: total +26.5 64% · Santa Clara +13.5 60% · Porto +13.5 54%  
-Tiros a puerta 2.7 - 4.9: total +8.5 36% · Santa Clara +4.5 15% · Porto +3.5 69%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas + Menos de 2.5 tarjetas de Porto + Menos de 2.5 goles → prob. 15%, cuota justa 6.86  
-
-## Santa Clara vs Porto — 05/12 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 6.5 córners de Porto** @ **1.50** (Unibet) · prob 61% vs casas 61% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.74 - 1.72)  
-1 12% · X 22% · 2 66%  
-1X 34% · X2 88% · 12 78%  
-+1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 44%  
-Marcadores: 0-1 14% · 0-2 13% · 1-1 11% · 1-2 9%  
-🔎 **Claves**  
-• Forma: Santa Clara ✅❌✅❌✅ | Porto ✅✅✅✅✅  
-• H2H: 14 desde 2018: 0V-2E-12D · 2.1 goles/partido · +2.5 en 36%  
-• Bajas: Santa Clara: 5 fuera, 0 duda (Pedro Pacheco, Emanuel Moreira, Lucas Franca); Porto: 2 fuera, 3 duda (Nehuen Perez, Dominik Prpic)  
-• Favorito de las casas: Porto @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 3.4 - 6.0: total +9.5 46% · Santa Clara +5.5 16% · Porto +4.5 65%  
-Tarjetas 2.9 - 2.4: total +5.5 44% · Santa Clara +2.5 56% · Porto +2.5 44%  
-Faltas 14.8 - 14.1: total +26.5 64% · Santa Clara +13.5 60% · Porto +13.5 54%  
-Tiros a puerta 2.7 - 4.9: total +8.5 36% · Santa Clara +4.5 15% · Porto +3.5 69%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas + Menos de 2.5 tarjetas de Porto + Menos de 2.5 goles → prob. 15%, cuota justa 6.86  
-
-## Santa Clara vs Porto — 05/12 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 8.5 córners** @ **1.64** (Unibet) · prob 57% vs casas 56% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.74 - 1.72)  
-1 12% · X 22% · 2 66%  
-1X 34% · X2 88% · 12 78%  
-+1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 44%  
-Marcadores: 0-1 14% · 0-2 13% · 1-1 11% · 1-2 9%  
-🔎 **Claves**  
-• Forma: Santa Clara ✅❌✅❌✅ | Porto ✅✅✅✅✅  
-• H2H: 14 desde 2018: 0V-2E-12D · 2.1 goles/partido · +2.5 en 36%  
-• Bajas: Santa Clara: 5 fuera, 0 duda (Pedro Pacheco, Emanuel Moreira, Lucas Franca); Porto: 2 fuera, 3 duda (Nehuen Perez, Dominik Prpic)  
-• Favorito de las casas: Porto @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 3.4 - 6.0: total +9.5 46% · Santa Clara +5.5 16% · Porto +4.5 65%  
-Tarjetas 2.9 - 2.4: total +5.5 44% · Santa Clara +2.5 56% · Porto +2.5 44%  
-Faltas 14.8 - 14.1: total +26.5 64% · Santa Clara +13.5 60% · Porto +13.5 54%  
-Tiros a puerta 2.7 - 4.9: total +8.5 36% · Santa Clara +4.5 15% · Porto +3.5 69%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas + Menos de 2.5 tarjetas de Porto + Menos de 2.5 goles → prob. 15%, cuota justa 6.86  
-
-## Santa Clara vs Porto — 05/12 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 10.5 córners** @ **1.41** (Unibet) · prob 65% vs casas 65% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.74 - 1.72)  
-1 12% · X 22% · 2 66%  
-1X 34% · X2 88% · 12 78%  
-+1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 44%  
-Marcadores: 0-1 14% · 0-2 13% · 1-1 11% · 1-2 9%  
-🔎 **Claves**  
-• Forma: Santa Clara ✅❌✅❌✅ | Porto ✅✅✅✅✅  
-• H2H: 14 desde 2018: 0V-2E-12D · 2.1 goles/partido · +2.5 en 36%  
-• Bajas: Santa Clara: 5 fuera, 0 duda (Pedro Pacheco, Emanuel Moreira, Lucas Franca); Porto: 2 fuera, 3 duda (Nehuen Perez, Dominik Prpic)  
-• Favorito de las casas: Porto @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 3.4 - 6.0: total +9.5 46% · Santa Clara +5.5 16% · Porto +4.5 65%  
-Tarjetas 2.9 - 2.4: total +5.5 44% · Santa Clara +2.5 56% · Porto +2.5 44%  
-Faltas 14.8 - 14.1: total +26.5 64% · Santa Clara +13.5 60% · Porto +13.5 54%  
-Tiros a puerta 2.7 - 4.9: total +8.5 36% · Santa Clara +4.5 15% · Porto +3.5 69%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Santa Clara + Menos de 5.5 córners de Santa Clara + Más de 26.5 faltas + Menos de 2.5 tarjetas de Porto + Menos de 2.5 goles → prob. 15%, cuota justa 6.86  
+Actualizado 05/12/2026 19:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## SK Rapid vs LASK — 05/12 · 19:30
 
@@ -9317,6 +9142,156 @@ Tiros a puerta 5.0 - 4.3: total +8.5 57% · Ceuta +5.5 38% · Albacete +4.5 42%
 
 - ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 1.17)  
+1 30% · X 30% · 2 40%  
+1X 60% · X2 70% · 12 70%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Estoril ❌❌❌❌❌ | Guimaraes ❌✅➖❌➖  
+• H2H: 22 desde 2012: 6V-4E-12D · 2.8 goles/partido · +2.5 en 45%  
+• Bajas: Estoril: 7 fuera, 1 duda (Pedro Carvalho, Ricard Sanchez, Antef Tsoungui); Guimaraes: sin bajas  
+• Favorito de las casas: Guimaraes @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 5.1: total +9.5 49% · Estoril +5.5 31% · Guimaraes +4.5 54%  
+Tarjetas 2.5 - 2.2: total +5.5 35% · Estoril +2.5 46% · Guimaraes +2.5 39%  
+Faltas 13.3 - 14.2: total +26.5 55% · Estoril +13.5 46% · Guimaraes +13.5 55%  
+Tiros a puerta 4.3 - 4.3: total +8.5 48% · Estoril +4.5 42% · Guimaraes +3.5 60%  
+🧩 Crear apuesta: Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas → prob. 45%, cuota justa 2.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas + Más de 3.5 tiros a puerta de Guimaraes + Más de 26.5 faltas → prob. 13%, cuota justa 7.55  
+
+## Estoril vs Guimaraes — 06/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 3.5 córners de Estoril** @ **1.64** (Unibet) · prob 59% vs casas 56% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 1.17)  
+1 30% · X 30% · 2 40%  
+1X 60% · X2 70% · 12 70%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Estoril ❌❌❌❌❌ | Guimaraes ❌✅➖❌➖  
+• H2H: 22 desde 2012: 6V-4E-12D · 2.8 goles/partido · +2.5 en 45%  
+• Bajas: Estoril: 7 fuera, 1 duda (Pedro Carvalho, Ricard Sanchez, Antef Tsoungui); Guimaraes: sin bajas  
+• Favorito de las casas: Guimaraes @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 5.1: total +9.5 49% · Estoril +5.5 31% · Guimaraes +4.5 54%  
+Tarjetas 2.5 - 2.2: total +5.5 35% · Estoril +2.5 46% · Guimaraes +2.5 39%  
+Faltas 13.3 - 14.2: total +26.5 55% · Estoril +13.5 46% · Guimaraes +13.5 55%  
+Tiros a puerta 4.3 - 4.3: total +8.5 48% · Estoril +4.5 42% · Guimaraes +3.5 60%  
+🧩 Crear apuesta: Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas → prob. 45%, cuota justa 2.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas + Más de 3.5 tiros a puerta de Guimaraes + Más de 26.5 faltas → prob. 13%, cuota justa 7.55  
+
+## Estoril vs Guimaraes — 06/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 5.5 córners de Estoril** @ **1.30** (Unibet) · prob 70% vs casas 70% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 1.17)  
+1 30% · X 30% · 2 40%  
+1X 60% · X2 70% · 12 70%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Estoril ❌❌❌❌❌ | Guimaraes ❌✅➖❌➖  
+• H2H: 22 desde 2012: 6V-4E-12D · 2.8 goles/partido · +2.5 en 45%  
+• Bajas: Estoril: 7 fuera, 1 duda (Pedro Carvalho, Ricard Sanchez, Antef Tsoungui); Guimaraes: sin bajas  
+• Favorito de las casas: Guimaraes @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 5.1: total +9.5 49% · Estoril +5.5 31% · Guimaraes +4.5 54%  
+Tarjetas 2.5 - 2.2: total +5.5 35% · Estoril +2.5 46% · Guimaraes +2.5 39%  
+Faltas 13.3 - 14.2: total +26.5 55% · Estoril +13.5 46% · Guimaraes +13.5 55%  
+Tiros a puerta 4.3 - 4.3: total +8.5 48% · Estoril +4.5 42% · Guimaraes +3.5 60%  
+🧩 Crear apuesta: Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas → prob. 45%, cuota justa 2.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas + Más de 3.5 tiros a puerta de Guimaraes + Más de 26.5 faltas → prob. 13%, cuota justa 7.55  
+
+## Estoril vs Guimaraes — 06/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 3.5 córners de Guimaraes** @ **1.34** (Unibet) · prob 69% vs casas 68% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 1.17)  
+1 30% · X 30% · 2 40%  
+1X 60% · X2 70% · 12 70%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Estoril ❌❌❌❌❌ | Guimaraes ❌✅➖❌➖  
+• H2H: 22 desde 2012: 6V-4E-12D · 2.8 goles/partido · +2.5 en 45%  
+• Bajas: Estoril: 7 fuera, 1 duda (Pedro Carvalho, Ricard Sanchez, Antef Tsoungui); Guimaraes: sin bajas  
+• Favorito de las casas: Guimaraes @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 5.1: total +9.5 49% · Estoril +5.5 31% · Guimaraes +4.5 54%  
+Tarjetas 2.5 - 2.2: total +5.5 35% · Estoril +2.5 46% · Guimaraes +2.5 39%  
+Faltas 13.3 - 14.2: total +26.5 55% · Estoril +13.5 46% · Guimaraes +13.5 55%  
+Tiros a puerta 4.3 - 4.3: total +8.5 48% · Estoril +4.5 42% · Guimaraes +3.5 60%  
+🧩 Crear apuesta: Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas → prob. 45%, cuota justa 2.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas + Más de 3.5 tiros a puerta de Guimaraes + Más de 26.5 faltas → prob. 13%, cuota justa 7.55  
+
+## Estoril vs Guimaraes — 06/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 5.5 córners de Guimaraes** @ **1.58** (Unibet) · prob 59% vs casas 58% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 1.17)  
+1 30% · X 30% · 2 40%  
+1X 60% · X2 70% · 12 70%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Estoril ❌❌❌❌❌ | Guimaraes ❌✅➖❌➖  
+• H2H: 22 desde 2012: 6V-4E-12D · 2.8 goles/partido · +2.5 en 45%  
+• Bajas: Estoril: 7 fuera, 1 duda (Pedro Carvalho, Ricard Sanchez, Antef Tsoungui); Guimaraes: sin bajas  
+• Favorito de las casas: Guimaraes @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 5.1: total +9.5 49% · Estoril +5.5 31% · Guimaraes +4.5 54%  
+Tarjetas 2.5 - 2.2: total +5.5 35% · Estoril +2.5 46% · Guimaraes +2.5 39%  
+Faltas 13.3 - 14.2: total +26.5 55% · Estoril +13.5 46% · Guimaraes +13.5 55%  
+Tiros a puerta 4.3 - 4.3: total +8.5 48% · Estoril +4.5 42% · Guimaraes +3.5 60%  
+🧩 Crear apuesta: Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas → prob. 45%, cuota justa 2.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas + Más de 3.5 tiros a puerta de Guimaraes + Más de 26.5 faltas → prob. 13%, cuota justa 7.55  
+
+## Estoril vs Guimaraes — 06/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 7.5 córners** @ **1.34** (Unibet) · prob 71% vs casas 68% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 1.17)  
+1 30% · X 30% · 2 40%  
+1X 60% · X2 70% · 12 70%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Estoril ❌❌❌❌❌ | Guimaraes ❌✅➖❌➖  
+• H2H: 22 desde 2012: 6V-4E-12D · 2.8 goles/partido · +2.5 en 45%  
+• Bajas: Estoril: 7 fuera, 1 duda (Pedro Carvalho, Ricard Sanchez, Antef Tsoungui); Guimaraes: sin bajas  
+• Favorito de las casas: Guimaraes @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 5.1: total +9.5 49% · Estoril +5.5 31% · Guimaraes +4.5 54%  
+Tarjetas 2.5 - 2.2: total +5.5 35% · Estoril +2.5 46% · Guimaraes +2.5 39%  
+Faltas 13.3 - 14.2: total +26.5 55% · Estoril +13.5 46% · Guimaraes +13.5 55%  
+Tiros a puerta 4.3 - 4.3: total +8.5 48% · Estoril +4.5 42% · Guimaraes +3.5 60%  
+🧩 Crear apuesta: Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas → prob. 45%, cuota justa 2.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas + Más de 3.5 tiros a puerta de Guimaraes + Más de 26.5 faltas → prob. 13%, cuota justa 7.55  
+
+## Estoril vs Guimaraes — 06/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 10.5 córners** @ **1.45** (Unibet) · prob 63% vs casas 63% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.33 - 1.17)  
 1 30% · X 30% · 2 40%  
