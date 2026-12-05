@@ -1,31 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 05/12/2026 21:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Sp Braga vs Arouca — 05/12 · 21:30
-
-👀 candidata · 🇵🇹 Primeira Liga · **Sp Braga -1 (hándicap asiático)** @ **2.05** (mejor del mercado) · prob 47% vs casas 47% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.96 - 0.99)  
-1 57% · X 25% · 2 18%  
-1X 82% · X2 43% · 12 75%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 55%  
-Marcadores: 1-1 11% · 2-0 10% · 2-1 10% · 1-0 10%  
-🔎 **Claves**  
-• Forma: Sp Braga ❌❌✅✅➖ | Arouca ✅✅✅❌➖  
-• H2H: 18 desde 2013: 12V-4E-2D · 2.4 goles/partido · +2.5 en 44%  
-• Bajas: Sp Braga: 2 fuera, 1 duda (Carvalho, Diogo Travassos); Arouca: 2 fuera, 0 duda (Jose Fontan, Miguel Puche)  
-• Favorito de las casas: Sp Braga @ 1.57  
-📐 **Estadísticas esperadas**  
-Córners 6.4 - 3.0: total +9.5 47% · Sp Braga +5.5 57% · Arouca +4.5 21%  
-Tarjetas 2.2 - 3.1: total +5.5 43% · Sp Braga +2.5 38% · Arouca +2.5 59%  
-Faltas 11.9 - 11.6: total +26.5 27% · Sp Braga +13.5 31% · Arouca +13.5 28%  
-Tiros a puerta 5.3 - 2.8: total +8.5 42% · Sp Braga +4.5 60% · Arouca +3.5 30%  
-🧩 Crear apuesta: Menos de 4.5 córners de Arouca + Menos de 26.5 faltas + Menos de 3.5 tiros a puerta de Arouca → prob. 41%, cuota justa 2.44 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Arouca + Menos de 26.5 faltas + Menos de 3.5 tiros a puerta de Arouca + Menos de 2.5 tarjetas de Sp Braga + Más de 2.5 goles → prob. 14%, cuota justa 7.10  
+Actualizado 05/12/2026 21:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## New England Revolution vs Columbus Crew — 06/12 · 01:30
 
@@ -8004,6 +7979,163 @@ Faltas 12.2 - 14.7: total +26.5 51% · Famalicao +13.5 35% · Academico Viseu +1
 Tiros a puerta 4.5 - 3.5: total +8.5 41% · Famalicao +4.5 46% · Academico Viseu +3.5 46%  
 🧩 Crear apuesta: Menos de 4.5 córners de Academico Viseu + Menos de 13.5 faltas de Famalicao + Menos de 2.5 goles → prob. 26%, cuota justa 3.92 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 córners de Academico Viseu + Menos de 13.5 faltas de Famalicao + Menos de 2.5 goles + Menos de 2.5 tarjetas de Famalicao + Menos de 8.5 tiros a puerta → prob. 12%, cuota justa 8.38  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Academico Viseu + Menos de 2.5 goles): cuota Unibet aprox. 2.41 (producto de piernas) · prob. 40% · ventaja -4%  
+
+## Famalicao vs Academico Viseu — 06/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 7.5 córners** @ **1.36** (Unibet) · prob 71% vs casas 67% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.11 - 1.13)  
+1 48% · X 28% · 2 24%  
+1X 76% · X2 52% · 12 72%  
++1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
+Marcadores: 1-1 14% · 0-1 11% · 0-0 11% · 1-0 11%  
+🔎 **Claves**  
+• Forma: Famalicao ❌✅❌✅❌ | Academico Viseu ✅✅✅❌❌  
+• H2H: sin precedentes  
+• Bajas: Famalicao: 1 fuera, 0 duda (Otar Mamageishvili); Academico Viseu: sin bajas  
+• Favorito de las casas: Famalicao @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.9: total +9.5 51% · Famalicao +5.5 51% · Academico Viseu +4.5 35%  
+Tarjetas 2.3 - 3.0: total +5.5 43% · Famalicao +2.5 40% · Academico Viseu +2.5 58%  
+Faltas 12.2 - 14.7: total +26.5 51% · Famalicao +13.5 35% · Academico Viseu +13.5 59%  
+Tiros a puerta 4.5 - 3.5: total +8.5 41% · Famalicao +4.5 46% · Academico Viseu +3.5 46%  
+🧩 Crear apuesta: Menos de 4.5 córners de Academico Viseu + Menos de 13.5 faltas de Famalicao + Menos de 2.5 goles → prob. 26%, cuota justa 3.92 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Academico Viseu + Menos de 13.5 faltas de Famalicao + Menos de 2.5 goles + Menos de 2.5 tarjetas de Famalicao + Menos de 8.5 tiros a puerta → prob. 12%, cuota justa 8.38  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Academico Viseu + Menos de 2.5 goles): cuota Unibet aprox. 2.41 (producto de piernas) · prob. 40% · ventaja -4%  
+
+## Famalicao vs Academico Viseu — 06/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 10.5 córners** @ **1.42** (Unibet) · prob 62% vs casas 64% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.11 - 1.13)  
+1 48% · X 28% · 2 24%  
+1X 76% · X2 52% · 12 72%  
++1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
+Marcadores: 1-1 14% · 0-1 11% · 0-0 11% · 1-0 11%  
+🔎 **Claves**  
+• Forma: Famalicao ❌✅❌✅❌ | Academico Viseu ✅✅✅❌❌  
+• H2H: sin precedentes  
+• Bajas: Famalicao: 1 fuera, 0 duda (Otar Mamageishvili); Academico Viseu: sin bajas  
+• Favorito de las casas: Famalicao @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.9: total +9.5 51% · Famalicao +5.5 51% · Academico Viseu +4.5 35%  
+Tarjetas 2.3 - 3.0: total +5.5 43% · Famalicao +2.5 40% · Academico Viseu +2.5 58%  
+Faltas 12.2 - 14.7: total +26.5 51% · Famalicao +13.5 35% · Academico Viseu +13.5 59%  
+Tiros a puerta 4.5 - 3.5: total +8.5 41% · Famalicao +4.5 46% · Academico Viseu +3.5 46%  
+🧩 Crear apuesta: Menos de 4.5 córners de Academico Viseu + Menos de 13.5 faltas de Famalicao + Menos de 2.5 goles → prob. 26%, cuota justa 3.92 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Academico Viseu + Menos de 13.5 faltas de Famalicao + Menos de 2.5 goles + Menos de 2.5 tarjetas de Famalicao + Menos de 8.5 tiros a puerta → prob. 12%, cuota justa 8.38  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Academico Viseu + Menos de 2.5 goles): cuota Unibet aprox. 2.41 (producto de piernas) · prob. 40% · ventaja -4%  
+
+## Famalicao vs Academico Viseu — 06/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 4.5 córners de Famalicao** @ **1.50** (Unibet) · prob 63% vs casas 61% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.11 - 1.13)  
+1 48% · X 28% · 2 24%  
+1X 76% · X2 52% · 12 72%  
++1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
+Marcadores: 1-1 14% · 0-1 11% · 0-0 11% · 1-0 11%  
+🔎 **Claves**  
+• Forma: Famalicao ❌✅❌✅❌ | Academico Viseu ✅✅✅❌❌  
+• H2H: sin precedentes  
+• Bajas: Famalicao: 1 fuera, 0 duda (Otar Mamageishvili); Academico Viseu: sin bajas  
+• Favorito de las casas: Famalicao @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.9: total +9.5 51% · Famalicao +5.5 51% · Academico Viseu +4.5 35%  
+Tarjetas 2.3 - 3.0: total +5.5 43% · Famalicao +2.5 40% · Academico Viseu +2.5 58%  
+Faltas 12.2 - 14.7: total +26.5 51% · Famalicao +13.5 35% · Academico Viseu +13.5 59%  
+Tiros a puerta 4.5 - 3.5: total +8.5 41% · Famalicao +4.5 46% · Academico Viseu +3.5 46%  
+🧩 Crear apuesta: Menos de 4.5 córners de Academico Viseu + Menos de 13.5 faltas de Famalicao + Menos de 2.5 goles → prob. 26%, cuota justa 3.92 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Academico Viseu + Menos de 13.5 faltas de Famalicao + Menos de 2.5 goles + Menos de 2.5 tarjetas de Famalicao + Menos de 8.5 tiros a puerta → prob. 12%, cuota justa 8.38  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Academico Viseu + Menos de 2.5 goles): cuota Unibet aprox. 2.41 (producto de piernas) · prob. 40% · ventaja -4%  
+
+## Famalicao vs Academico Viseu — 06/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 6.5 córners de Famalicao** @ **1.46** (Unibet) · prob 62% vs casas 63% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.11 - 1.13)  
+1 48% · X 28% · 2 24%  
+1X 76% · X2 52% · 12 72%  
++1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
+Marcadores: 1-1 14% · 0-1 11% · 0-0 11% · 1-0 11%  
+🔎 **Claves**  
+• Forma: Famalicao ❌✅❌✅❌ | Academico Viseu ✅✅✅❌❌  
+• H2H: sin precedentes  
+• Bajas: Famalicao: 1 fuera, 0 duda (Otar Mamageishvili); Academico Viseu: sin bajas  
+• Favorito de las casas: Famalicao @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.9: total +9.5 51% · Famalicao +5.5 51% · Academico Viseu +4.5 35%  
+Tarjetas 2.3 - 3.0: total +5.5 43% · Famalicao +2.5 40% · Academico Viseu +2.5 58%  
+Faltas 12.2 - 14.7: total +26.5 51% · Famalicao +13.5 35% · Academico Viseu +13.5 59%  
+Tiros a puerta 4.5 - 3.5: total +8.5 41% · Famalicao +4.5 46% · Academico Viseu +3.5 46%  
+🧩 Crear apuesta: Menos de 4.5 córners de Academico Viseu + Menos de 13.5 faltas de Famalicao + Menos de 2.5 goles → prob. 26%, cuota justa 3.92 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Academico Viseu + Menos de 13.5 faltas de Famalicao + Menos de 2.5 goles + Menos de 2.5 tarjetas de Famalicao + Menos de 8.5 tiros a puerta → prob. 12%, cuota justa 8.38  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Academico Viseu + Menos de 2.5 goles): cuota Unibet aprox. 2.41 (producto de piernas) · prob. 40% · ventaja -4%  
+
+## Famalicao vs Academico Viseu — 06/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 3.5 córners de Academico Viseu** @ **1.96** (Unibet) · prob 49% vs casas 47% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.11 - 1.13)  
+1 48% · X 28% · 2 24%  
+1X 76% · X2 52% · 12 72%  
++1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
+Marcadores: 1-1 14% · 0-1 11% · 0-0 11% · 1-0 11%  
+🔎 **Claves**  
+• Forma: Famalicao ❌✅❌✅❌ | Academico Viseu ✅✅✅❌❌  
+• H2H: sin precedentes  
+• Bajas: Famalicao: 1 fuera, 0 duda (Otar Mamageishvili); Academico Viseu: sin bajas  
+• Favorito de las casas: Famalicao @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.9: total +9.5 51% · Famalicao +5.5 51% · Academico Viseu +4.5 35%  
+Tarjetas 2.3 - 3.0: total +5.5 43% · Famalicao +2.5 40% · Academico Viseu +2.5 58%  
+Faltas 12.2 - 14.7: total +26.5 51% · Famalicao +13.5 35% · Academico Viseu +13.5 59%  
+Tiros a puerta 4.5 - 3.5: total +8.5 41% · Famalicao +4.5 46% · Academico Viseu +3.5 46%  
+🧩 Crear apuesta: Menos de 4.5 córners de Academico Viseu + Menos de 13.5 faltas de Famalicao + Menos de 2.5 goles → prob. 26%, cuota justa 3.92 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Academico Viseu + Menos de 13.5 faltas de Famalicao + Menos de 2.5 goles + Menos de 2.5 tarjetas de Famalicao + Menos de 8.5 tiros a puerta → prob. 12%, cuota justa 8.38  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Academico Viseu + Menos de 2.5 goles): cuota Unibet aprox. 2.41 (producto de piernas) · prob. 40% · ventaja -4%  
+
+## Famalicao vs Academico Viseu — 06/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 4.5 córners de Academico Viseu** @ **1.36** (Unibet) · prob 66% vs casas 67% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.11 - 1.13)  
+1 48% · X 28% · 2 24%  
+1X 76% · X2 52% · 12 72%  
++1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
+Marcadores: 1-1 14% · 0-1 11% · 0-0 11% · 1-0 11%  
+🔎 **Claves**  
+• Forma: Famalicao ❌✅❌✅❌ | Academico Viseu ✅✅✅❌❌  
+• H2H: sin precedentes  
+• Bajas: Famalicao: 1 fuera, 0 duda (Otar Mamageishvili); Academico Viseu: sin bajas  
+• Favorito de las casas: Famalicao @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.9: total +9.5 51% · Famalicao +5.5 51% · Academico Viseu +4.5 35%  
+Tarjetas 2.3 - 3.0: total +5.5 43% · Famalicao +2.5 40% · Academico Viseu +2.5 58%  
+Faltas 12.2 - 14.7: total +26.5 51% · Famalicao +13.5 35% · Academico Viseu +13.5 59%  
+Tiros a puerta 4.5 - 3.5: total +8.5 41% · Famalicao +4.5 46% · Academico Viseu +3.5 46%  
+🧩 Crear apuesta: Menos de 4.5 córners de Academico Viseu + Menos de 13.5 faltas de Famalicao + Menos de 2.5 goles → prob. 26%, cuota justa 3.92 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Academico Viseu + Menos de 13.5 faltas de Famalicao + Menos de 2.5 goles + Menos de 2.5 tarjetas de Famalicao + Menos de 8.5 tiros a puerta → prob. 12%, cuota justa 8.38  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Academico Viseu + Menos de 2.5 goles): cuota Unibet aprox. 2.41 (producto de piernas) · prob. 40% · ventaja -4%  
 
 ## River Plate vs Independiente — 06/12 · 23:00
 
