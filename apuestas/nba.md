@@ -1,65 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 05/12/2026 03:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Dallas Mavericks vs San Antonio Spurs — 05/12 · 03:30
-
-👀 candidata · 🏀 NBA · **Más de 222.5 puntos** @ **1.93** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏀 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **229.3** puntos · línea 222.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Dallas Mavericks ✅✅✅✅❌ | San Antonio Spurs ✅❌✅✅❌  
-• H2H: 41 desde 2016: 21-20  
-• Bajas: Dallas Mavericks: 5 fuera, 1 duda (Tobi Lawal, Marcus Sasser, Tarik Biberovic); San Antonio Spurs: 3 fuera, 1 duda (Stephon Castle, Tobias Harris, Jayden Quaintance)  
-🧩 Combinada: Gana Dallas Mavericks + Más de 222.5 puntos → prob. 14%, cuota justa 7.25  
-🎯 No simulada (NBA): cuota DraftKings aprox. 6.76 (producto de piernas) · prob. 14% · ventaja -7%  
-
-## Dallas Mavericks vs San Antonio Spurs — 05/12 · 03:30
-
-👀 candidata · 🏀 NBA · **Dallas Mavericks +7.5** @ **1.93** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏀 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Dallas Mavericks cubre +7.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Dallas Mavericks ✅✅✅✅❌ | San Antonio Spurs ✅❌✅✅❌  
-• H2H: 41 desde 2016: 21-20  
-• Bajas: Dallas Mavericks: 5 fuera, 1 duda (Tobi Lawal, Marcus Sasser, Tarik Biberovic); San Antonio Spurs: 3 fuera, 1 duda (Stephon Castle, Tobias Harris, Jayden Quaintance)  
-🧩 Combinada: Gana Dallas Mavericks + Más de 222.5 puntos → prob. 14%, cuota justa 7.25  
-🎯 No simulada (NBA): cuota DraftKings aprox. 6.76 (producto de piernas) · prob. 14% · ventaja -7%  
-
-## Dallas Mavericks vs San Antonio Spurs — 05/12 · 03:30
-
-👀 candidata · 🏀 NBA · **Gana Dallas Mavericks** @ **3.51** (DraftKings) · prob 27% vs casas 27% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏀 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 13.905 partidos y bajas)  
-Gana Dallas Mavericks 33% · Gana San Antonio Spurs 67%  
-Casas: Dallas Mavericks 27% · San Antonio Spurs 73%  
-Hándicap SA -7.5 · Total puntos 222.5  
-🔎 **Claves**  
-• Forma: Dallas Mavericks ✅✅✅✅❌ | San Antonio Spurs ✅❌✅✅❌  
-• H2H: 41 desde 2016: 21-20  
-• Bajas: Dallas Mavericks: 5 fuera, 1 duda (Tobi Lawal, Marcus Sasser, Tarik Biberovic); San Antonio Spurs: 3 fuera, 1 duda (Stephon Castle, Tobias Harris, Jayden Quaintance)  
-• Favorito de las casas: San Antonio Spurs @ 1.32  
-🏀 **Props esperados** (pts · reb · ast · triples; rango 80 %; mejor que la media de sus 10 últimos: log-loss puntos 0.6867→0.6607; solo referencia)  
-Cooper Flagg (Mavericks, 34 min): 24.1 (10-41) pts · 6.6 (3-11) reb · 6.1 (2-10) ast · 1.5 (0-3) 3p  
-Kyrie Irving (Mavericks, 31 min): 20.8 (8-35) pts · 4.1 (1-7) reb · 4.3 (1-7) ast · 2.8 (1-5) 3p  
-P.J. Washington (Mavericks, 25 min): 11.4 (4-20) pts · 5.6 (2-9) reb · 1.3 (0-3) ast · 1.6 (0-3) 3p  
-Zaccharie Risacher (Mavericks, 25 min): 10.4 (4-18) pts · 5.2 (2-9) reb · 1.4 (0-3) ast · 1.2 (0-3) 3p  
-Victor Wembanyama (Spurs, 32 min): 28.0 (12-47) pts · 12.0 (6-19) reb · 3.2 (1-6) ast · 2.0 (0-4) 3p  
-Devin Vassell (Spurs, 32 min): 12.3 (5-21) pts · 4.5 (2-8) reb · 2.8 (1-5) ast · 2.0 (0-4) 3p  
-Julian Champagnie (Spurs, 31 min): 12.5 (5-22) pts · 5.4 (2-9) reb · 1.8 (0-4) ast · 2.8 (1-5) 3p  
-Dylan Harper (Spurs, 29 min): 16.7 (7-29) pts · 5.2 (2-9) reb · 3.9 (1-7) ast · 1.2 (0-3) 3p  
-🧩 Combinada: Gana Dallas Mavericks + Más de 222.5 puntos → prob. 14%, cuota justa 7.25  
-🎯 No simulada (NBA): cuota DraftKings aprox. 6.76 (producto de piernas) · prob. 14% · ventaja -7%  
+Actualizado 05/12/2026 03:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Detroit Pistons vs Boston Celtics — 06/12 · 01:30
 

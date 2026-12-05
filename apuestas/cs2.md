@@ -1,6 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 05/12/2026 03:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 03:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## G2 vs Spirit — 05/12 · 12:00
 

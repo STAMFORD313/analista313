@@ -92247,16 +92247,16 @@ id,tournament_id,club1,club2,ht1,ht2
 2414867,264102,Netherlands,Portugal,,
 2414868,264102,Morocco,Netherlands,,
 2414248,264102,Belgium,Germany,,
-2414369,264071,B Dortmund,Man City,0,3
-2414370,264071,Sporting CP,Arsenal,1,1
-2414371,264071,Arsenal,B Dortmund,3,1
-2414372,264071,Man City,Juventus,1,2
-2414373,264071,Juventus,Arsenal,4,1
-2414374,264071,B Dortmund,Sporting CP,0,5
-2414375,264071,Sporting CP,Juventus,2,1
-2414376,264071,Arsenal,Man City,3,1
-2414377,264071,Man City,Sporting CP,1,2
-2414378,264071,Juventus,B Dortmund,5,0
+2414369,264071,B Dortmund,Man City,0.0,3.0
+2414370,264071,Sporting CP,Arsenal,1.0,1.0
+2414371,264071,Arsenal,B Dortmund,3.0,1.0
+2414372,264071,Man City,Juventus,1.0,2.0
+2414373,264071,Juventus,Arsenal,4.0,1.0
+2414374,264071,B Dortmund,Sporting CP,0.0,5.0
+2414375,264071,Sporting CP,Juventus,2.0,1.0
+2414376,264071,Arsenal,Man City,3.0,1.0
+2414377,264071,Man City,Sporting CP,1.0,2.0
+2414378,264071,Juventus,B Dortmund,5.0,0.0
 2414379,264071,Man City,B Dortmund,,
 2414380,264071,Arsenal,Sporting CP,,
 2414381,264071,B Dortmund,Arsenal,,
@@ -92267,3 +92267,53 @@ id,tournament_id,club1,club2,ht1,ht2
 2414386,264071,Man City,Arsenal,,
 2414387,264071,Sporting CP,Man City,,
 2414388,264071,B Dortmund,Juventus,,
+2413419,264054,England,Spain,0,2
+2413420,264054,France,Argentina,0,1
+2413421,264054,Argentina,England,0,1
+2413422,264054,Spain,Germany,0,3
+2413423,264054,Germany,Argentina,4,3
+2413424,264054,England,France,2,0
+2413425,264054,France,Germany,2,1
+2413426,264054,Argentina,Spain,0,1
+2413427,264054,Spain,France,0,3
+2413428,264054,Germany,England,3,2
+2413429,264054,Spain,England,2,3
+2413430,264054,Argentina,France,2,1
+2413431,264054,England,Argentina,3,3
+2413432,264054,Germany,Spain,2,2
+2413433,264054,Argentina,Germany,,
+2413434,264054,France,England,,
+2413435,264054,Germany,France,,
+2413436,264054,Spain,Argentina,,
+2413437,264054,France,Spain,,
+2413438,264054,England,Germany,,
+2413471,264057,Atleti,Real Madrid,0,4
+2413472,264057,Atleti,Barcelona,4,5
+2413473,264057,Real Madrid,Barcelona,3,5
+2413474,264057,Real Madrid,Atleti,,
+2413475,264057,Barcelona,Atleti,,
+2413476,264057,Barcelona,Real Madrid,,
+2413477,264057,Atleti,Real Madrid,,
+2413478,264057,Atleti,Barcelona,,
+2413479,264057,Real Madrid,Barcelona,,
+2413480,264057,Real Madrid,Atleti,,
+2413863,264081,Bayern Munchen,Liverpool,1,4
+2413864,264081,Real Madrid,Paris,2,2
+2413865,264081,Paris,Bayern Munchen,1,1
+2413866,264081,Liverpool,Atleti,2,0
+2413867,264081,Atleti,Paris,2,1
+2413868,264081,Bayern Munchen,Real Madrid,2,0
+2413869,264081,Real Madrid,Atleti,2,3
+2413870,264081,Paris,Liverpool,0,1
+2413871,264081,Liverpool,Real Madrid,3,2
+2413872,264081,Atleti,Bayern Munchen,2,1
+2413873,264081,Liverpool,Bayern Munchen,,
+2413874,264081,Paris,Real Madrid,,
+2413875,264081,Bayern Munchen,Paris,,
+2413876,264081,Atleti,Liverpool,,
+2413877,264081,Paris,Atleti,,
+2413878,264081,Real Madrid,Bayern Munchen,,
+2413879,264081,Atleti,Real Madrid,,
+2413880,264081,Liverpool,Paris,,
+2413881,264081,Real Madrid,Liverpool,,
+2413882,264081,Bayern Munchen,Atleti,,
