@@ -92932,3 +92932,35 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2416308,2026-12-05T17:02:00Z,264167,Super Lig,Maki,chevare,5.0,7.0
 2415895,2026-12-05T16:50:00Z,264213,Champions League B 2x6,steeffant,trisedmice,3.0,3.0
 2415896,2026-12-05T16:50:00Z,264213,Champions League B 2x6,Bosko,aguuero,4.0,4.0
+2415539,2026-12-05T17:14:00Z,264184,A-League,SDI,ramzes,4.0,0.0
+2415540,2026-12-05T17:14:00Z,264184,A-League,CIDCUDI,Shinobu,3.0,0.0
+2415541,2026-12-05T17:26:00Z,264184,A-League,ramzes,CIDCUDI,4.0,2.0
+2415542,2026-12-05T17:26:00Z,264184,A-League,kanufriev,SDI,5.0,6.0
+2416033,2026-12-05T17:08:00Z,264200,World Cup B,Dov1n,dani,4.0,3.0
+2416034,2026-12-05T17:08:00Z,264200,World Cup B,malverz,riko,3.0,5.0
+2416035,2026-12-05T17:20:00Z,264200,World Cup B,Dov1n,riko,1.0,4.0
+2416036,2026-12-05T17:20:00Z,264200,World Cup B,Han,dani,3.0,1.0
+2416037,2026-12-05T17:32:00Z,264200,World Cup B,riko,Han,1.0,2.0
+2416038,2026-12-05T17:32:00Z,264200,World Cup B,malverz,Dov1n,3.0,3.0
+2416171,2026-12-05T17:11:00Z,264159,Champions League A,Firminho,pikalicaaa,2.0,2.0
+2416172,2026-12-05T17:11:00Z,264159,Champions League A,Lukapaja,Dicca,0.0,1.0
+2416173,2026-12-05T17:23:00Z,264159,Champions League A,Dicca,Firminho,4.0,5.0
+2416174,2026-12-05T17:23:00Z,264159,Champions League A,pikalicaaa,Mani,3.0,4.0
+2416175,2026-12-05T17:35:00Z,264159,Champions League A,Dicca,Mani,0.0,1.0
+2416176,2026-12-05T17:35:00Z,264159,Champions League A,Lukapaja,Firminho,4.0,6.0
+2416309,2026-12-05T17:14:00Z,264167,Super Lig,chevare,Animal,7.0,6.0
+2416310,2026-12-05T17:14:00Z,264167,Super Lig,llulle,Krkula,4.0,1.0
+2416311,2026-12-05T17:26:00Z,264167,Super Lig,Krkula,chevare,3.0,6.0
+2416312,2026-12-05T17:26:00Z,264167,Super Lig,Animal,Maki,5.0,5.0
+2415897,2026-12-05T17:08:00Z,264213,Champions League B 2x6,aguuero,steeffant,6.0,5.0
+2415898,2026-12-05T17:08:00Z,264213,Champions League B 2x6,trisedmice,Lufy,4.0,5.0
+2415899,2026-12-05T17:26:00Z,264213,Champions League B 2x6,Lufy,aguuero,5.0,4.0
+2415900,2026-12-05T17:26:00Z,264213,Champions League B 2x6,steeffant,Bosko,8.0,5.0
+2415227,2026-12-05T17:10:00Z,264144,Volta International A,Andrew,Mapiston,3.0,4.0
+2415228,2026-12-05T17:10:00Z,264144,Volta International A,Yerema,Bob,5.0,6.0
+2415229,2026-12-05T17:19:00Z,264144,Volta International A,Bob,Andrew,4.0,3.0
+2415230,2026-12-05T17:19:00Z,264144,Volta International A,Mapiston,Koss,3.0,2.0
+2415231,2026-12-05T17:28:00Z,264144,Volta International A,Koss,Bob,3.0,3.0
+2415232,2026-12-05T17:28:00Z,264144,Volta International A,Andrew,Yerema,4.0,2.0
+2415233,2026-12-05T17:37:00Z,264144,Volta International A,Yerema,Koss,4.0,3.0
+2415234,2026-12-05T17:37:00Z,264144,Volta International A,Bob,Mapiston,5.0,1.0

@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 05/12/2026 18:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 18:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Georgia Bulldogs vs Texas Longhorns — 05/12 · 22:00
 
