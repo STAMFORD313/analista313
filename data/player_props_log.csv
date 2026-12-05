@@ -21008,7 +21008,6 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-11-22,Osasuna vs Malaga,Álex Pastor,To give an assist,0.5,18.0,0.0556,0.0217,1,0.0,0
 2026-11-22,Osasuna vs Malaga,Diego Rico,To give an assist,0.5,8.5,0.1176,0.0275,1,0.0,0
 2026-11-22,Osasuna vs Malaga,Ante Budimir,Player's shots on target,1.5,1.63,0.6135,0.2571,1,1.0,0
-2026-11-22,Osasuna vs Malaga,Rubén García,Player's shots on target,1.5,3.5,0.2857,0.0605,1,0.0,0
 2026-11-22,Osasuna vs Malaga,Jon Moncayola,To Get a Card,0.5,3.9,0.2564,0.2362,1,0.0,0
 2026-11-22,Osasuna vs Malaga,Valentin Rosier,To Score,0.5,10.5,0.0952,0.0338,1,0.0,0
 2026-11-22,Osasuna vs Malaga,Einar Galilea,To Get a Card,0.5,2.9,0.3448,0.0492,0,0.0,0
@@ -21064,11 +21063,12 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-11-22,Osasuna vs Malaga,Valentin Rosier,To give an assist,0.5,7.0,0.1429,0.0247,1,1.0,1
 2026-11-22,Osasuna vs Malaga,Einar Galilea,To Score,0.5,13.0,0.0769,0.0201,0,0.0,0
 2026-11-22,Osasuna vs Malaga,Rafa Rodríguez,Player's shots on target,0.5,2.6,0.3846,0.3072,1,0.0,0
+2026-11-22,Osasuna vs Malaga,Ante Budimir,To Get a Card,0.5,4.0,0.25,0.1525,1,0.0,0
 2026-11-22,Osasuna vs Malaga,Enzo Boyomo,To Get a Card,0.5,3.05,0.3279,0.1442,1,0.0,0
 2026-11-22,Osasuna vs Malaga,Raúl García,Player's shots on target,1.5,2.85,0.3509,0.0168,0,0.0,0
 2026-11-22,Osasuna vs Malaga,Jon Moncayola,To Score,0.5,10.0,0.1,0.039,1,0.0,0
 2026-11-22,Osasuna vs Malaga,Ángel Recio,To Score,0.5,15.0,0.0667,0.0183,1,0.0,0
-2026-11-22,Osasuna vs Malaga,Ante Budimir,To Get a Card,0.5,4.0,0.25,0.1525,1,0.0,0
+2026-11-22,Osasuna vs Malaga,Rubén García,Player's shots on target,1.5,3.5,0.2857,0.0605,1,0.0,0
 2026-11-22,Osasuna vs Malaga,Jens Cajuste,To Get a Card,0.5,2.9,0.3448,0.0251,0,0.0,0
 2026-11-22,Osasuna vs Malaga,David Larrubia,To score at least 2 goals,1.5,41.0,0.0244,0.0102,1,0.0,0
 2026-11-22,Osasuna vs Malaga,Ante Budimir,Player's shots on target,0.5,1.06,0.9434,0.6249,1,1.0,1
@@ -31865,21 +31865,21 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-11-29,Nijmegen vs Twente,Deveron Fonville,To Get a Card,0.5,4.4,0.2273,0.1526,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Tjaronn Chery,Player's shots on target,2.5,9.0,0.1111,0.0596,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Tjaronn Chery,To Score,0.5,3.4,0.2941,0.2408,1,0.0,0
-2026-11-29,Nijmegen vs Twente,Dennis Geiger,To Score,0.5,9.0,0.1111,0.024,0,0.0,0
+2026-11-29,Nijmegen vs Twente,Bart van Rooij,To give an assist,0.5,5.2,0.1923,0.0665,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Marko Pjaca,To Score,0.5,2.8,0.3571,0.0537,0,0.0,0
+2026-11-29,Nijmegen vs Twente,Ahmetcan Kaplan,Player's shots on target,0.5,4.8,0.2083,0.2177,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Daouda Weidmann,To Get a Card,0.5,4.0,0.25,0.0393,0,0.0,0
 2026-11-29,Nijmegen vs Twente,Jamiro Monteiro,To give an assist,0.5,6.0,0.1667,0.0194,0,0.0,0
 2026-11-29,Nijmegen vs Twente,Kevin Kers,Player's shots on target,0.5,2.12,0.4717,0.1004,0,0.0,0
 2026-11-29,Nijmegen vs Twente,Bryan Linssen,Player's shots on target,1.5,3.8,0.2632,0.1778,1,1.0,0
-2026-11-29,Nijmegen vs Twente,Younes Taha,To score at least 3 goals,2.5,81.0,0.0123,0.0004,1,0.0,0
-2026-11-29,Nijmegen vs Twente,Ahmetcan Kaplan,Player's shots on target,0.5,4.8,0.2083,0.2177,1,0.0,0
+2026-11-29,Nijmegen vs Twente,Marko Pjaca,Player's shots on target,2.5,8.0,0.125,0.0004,0,0.0,0
 2026-11-29,Nijmegen vs Twente,Bart van Rooij,To Get a Card,0.5,5.8,0.1724,0.1179,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Dennis Geiger,To Get a Card,0.5,4.2,0.2381,0.0486,0,0.0,0
 2026-11-29,Nijmegen vs Twente,Ramiz Zerrouki,To Get a Card,0.5,3.9,0.2564,0.1243,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Ahmetcan Kaplan,To Get a Card,0.5,3.8,0.2632,0.2097,1,1.0,1
-2026-11-29,Nijmegen vs Twente,Marko Pjaca,Player's shots on target,2.5,8.0,0.125,0.0004,0,0.0,0
-2026-11-29,Nijmegen vs Twente,Bart van Rooij,To give an assist,0.5,5.2,0.1923,0.0665,1,0.0,0
+2026-11-29,Nijmegen vs Twente,Dennis Geiger,To Score,0.5,9.0,0.1111,0.024,0,0.0,0
 2026-11-29,Nijmegen vs Twente,Dennis Geiger,Player's shots on target,0.5,3.9,0.2564,0.0764,0,0.0,0
+2026-11-29,Nijmegen vs Twente,Robin Pröpper,To score at least 2 goals,1.5,81.0,0.0123,0.0025,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Noé Lebreton,To score at least 2 goals,1.5,21.0,0.0476,0.0086,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Dusan Tadic,To Score,0.5,4.1,0.2439,0.1741,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Wout Weghorst,To score at least 3 goals,2.5,17.0,0.0588,0.0074,1,0.0,0
@@ -31888,18 +31888,17 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-11-29,Nijmegen vs Twente,Ruud Nijstad,Player's shots on target,0.5,3.9,0.2564,0.1257,1,1.0,1
 2026-11-29,Nijmegen vs Twente,Daouda Weidmann,Player's shots on target,0.5,1.63,0.6135,0.1535,0,1.0,1
 2026-11-29,Nijmegen vs Twente,Darko Nejasmic,Player's shots on target,0.5,3.8,0.2632,0.3132,1,0.0,0
+2026-11-29,Nijmegen vs Twente,Younes Taha,To score at least 3 goals,2.5,81.0,0.0123,0.0004,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Daan Rots,Player's shots on target,1.5,3.5,0.2857,0.1364,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Daouda Weidmann,To give an assist,0.5,4.2,0.2381,0.0303,0,0.0,0
-2026-11-29,Nijmegen vs Twente,Robin Pröpper,To score at least 2 goals,1.5,81.0,0.0123,0.0025,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Noé Lebreton,Player's shots on target,0.5,1.95,0.5128,0.3788,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Marko Pjaca,To give an assist,0.5,3.7,0.2703,0.0143,0,0.0,0
-2026-11-29,Nijmegen vs Twente,Jamiro Monteiro,To score at least 2 goals,1.5,51.0,0.0196,0.0003,0,0.0,0
+2026-11-29,Nijmegen vs Twente,Clement Bischoff,Player's shots on target,0.5,2.1,0.4762,0.3168,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Kevin Kers,To give an assist,0.5,5.8,0.1724,0.0104,0,0.0,0
 2026-11-29,Nijmegen vs Twente,Daouda Weidmann,Player's shots on target,1.5,3.7,0.2703,0.0124,0,1.0,0
 2026-11-29,Nijmegen vs Twente,Marko Pjaca,Player's shots on target,0.5,1.54,0.6494,0.1279,0,0.0,0
 2026-11-29,Nijmegen vs Twente,Marko Pjaca,Player's shots on target,1.5,3.3,0.303,0.0086,0,0.0,0
 2026-11-29,Nijmegen vs Twente,Daan Rots,Player's shots on target,0.5,1.6,0.625,0.4745,1,0.0,0
-2026-11-29,Nijmegen vs Twente,Clement Bischoff,Player's shots on target,0.5,2.1,0.4762,0.3168,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Bryan Linssen,To give an assist,0.5,5.2,0.1923,0.0546,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Younes Taha,Player's shots on target,0.5,1.67,0.5988,0.5249,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Dusan Tadic,Player's shots on target,0.5,2.1,0.4762,0.4376,1,0.0,0
@@ -31908,18 +31907,19 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-11-29,Nijmegen vs Twente,Dusan Tadic,To give an assist,0.5,4.2,0.2381,0.152,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Younes Taha,To Get a Card,0.5,3.8,0.2632,0.1339,1,1.0,1
 2026-11-29,Nijmegen vs Twente,Noé Lebreton,To Get a Card,0.5,2.9,0.3448,0.1774,1,1.0,1
-2026-11-29,Nijmegen vs Twente,Wout Weghorst,To score at least 2 goals,1.5,5.2,0.1923,0.059,1,0.0,0
+2026-11-29,Nijmegen vs Twente,Clement Bischoff,To Score,0.5,4.2,0.2381,0.1751,1,0.0,0
+2026-11-29,Nijmegen vs Twente,Marko Pjaca,To score at least 2 goals,1.5,11.5,0.087,0.0015,0,0.0,0
 2026-11-29,Nijmegen vs Twente,Clement Bischoff,Player's shots on target,1.5,6.0,0.1667,0.0565,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Deveron Fonville,To Score,0.5,10.5,0.0952,0.0164,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Ruud Nijstad,To Score,0.5,8.0,0.125,0.0508,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Daan Rots,To Score,0.5,2.95,0.339,0.1939,1,0.0,0
-2026-11-29,Nijmegen vs Twente,Clement Bischoff,To Score,0.5,4.2,0.2381,0.1751,1,0.0,0
+2026-11-29,Nijmegen vs Twente,Wout Weghorst,To score at least 2 goals,1.5,5.2,0.1923,0.059,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Kevin Kers,To Score,0.5,4.2,0.2381,0.0428,0,0.0,0
+2026-11-29,Nijmegen vs Twente,Jamiro Monteiro,To score at least 2 goals,1.5,51.0,0.0196,0.0003,0,0.0,0
 2026-11-29,Nijmegen vs Twente,Deveron Fonville,Player's shots on target,0.5,5.0,0.2,0.0899,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Bart van Rooij,To score at least 2 goals,1.5,91.0,0.011,0.0006,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Mitchel Bakker,Player's shots on target,0.5,3.8,0.2632,0.2128,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Jamiro Monteiro,To Score,0.5,6.75,0.1481,0.0234,0,0.0,0
-2026-11-29,Nijmegen vs Twente,Marko Pjaca,To score at least 2 goals,1.5,11.5,0.087,0.0015,0,0.0,0
 2026-11-29,Nijmegen vs Twente,Noé Lebreton,To Score,0.5,3.9,0.2564,0.1285,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Daan Rots,To give an assist,0.5,3.3,0.303,0.102,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Younes Taha,Player's shots on target,1.5,4.0,0.25,0.1713,1,0.0,0
@@ -37288,6 +37288,7 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-05,Charlton vs Birmingham,Tyreece Campbell,To Score,0.5,3.9,0.2564,0.1483,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Dael Fry,To Get a Card,0.5,3.7,0.2703,0.0427,0,0.0,0
 2026-12-05,Charlton vs Birmingham,Jay Stansfield,To Score,0.5,2.9,0.3448,0.1551,1,0.0,0
+2026-12-05,Charlton vs Birmingham,Matthew Godden,Player's shots on target,0.5,1.7,0.5882,0.4985,1,1.0,1
 2026-12-05,Charlton vs Birmingham,Alex Cochrane,To score at least 2 goals,1.5,67.0,0.0149,0.0031,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Christoph Klarer,Player's shots on target,0.5,3.7,0.2703,0.1428,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Jhon Solís,To Get a Card,0.5,4.3,0.2326,0.1939,1,0.0,0
@@ -37299,9 +37300,9 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-05,Charlton vs Birmingham,Matthew Godden,To Get a Card,0.5,6.5,0.1538,0.1071,1,1.0,1
 2026-12-05,Charlton vs Birmingham,Max Bird,To give an assist,0.5,6.25,0.16,0.0449,0,0.0,0
 2026-12-05,Charlton vs Birmingham,Jay Stansfield,To Get a Card,0.5,4.0,0.25,0.1678,1,0.0,0
-2026-12-05,Charlton vs Birmingham,August Priske,Player's shots on target,1.5,2.4,0.4167,0.2059,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Joe Rankin-Costello,To Get a Card,0.5,3.5,0.2857,0.163,1,0.0,0
-2026-12-05,Charlton vs Birmingham,Matthew Godden,Player's shots on target,0.5,1.7,0.5882,0.4985,1,1.0,1
+2026-12-05,Charlton vs Birmingham,August Priske,Player's shots on target,1.5,2.4,0.4167,0.2059,1,0.0,0
+2026-12-05,Charlton vs Birmingham,Millenic Alli,Player's shots on target,0.5,2.05,0.4878,0.1036,0,0.0,0
 2026-12-05,Charlton vs Birmingham,Karlan Grant,Player's shots on target,0.5,1.7,0.5882,0.4572,1,1.0,1
 2026-12-05,Charlton vs Birmingham,Liam Millar,To give an assist,0.5,4.5,0.2222,0.1767,1,0.0,0
 2026-12-05,Charlton vs Birmingham,August Priske,To Get a Card,0.5,3.6,0.2778,0.0942,1,0.0,0
@@ -37314,8 +37315,8 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-05,Charlton vs Birmingham,August Priske,Player's shots on target,0.5,1.32,0.7576,0.5686,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Ivan Mesik,Player's shots on target,0.5,2.6,0.3846,0.1943,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Jay Stansfield,To score at least 2 goals,1.5,12.5,0.08,0.0127,1,0.0,0
-2026-12-05,Charlton vs Birmingham,Millenic Alli,Player's shots on target,0.5,2.05,0.4878,0.1036,0,0.0,0
 2026-12-05,Charlton vs Birmingham,Tyreece Campbell,Player's shots on target,0.5,1.75,0.5714,0.4069,1,0.0,0
+2026-12-05,Charlton vs Birmingham,Sonny Carey,To Score,0.5,3.3,0.303,0.0793,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Joe Rankin-Costello,Player's shots on target,0.5,3.3,0.303,0.2619,1,1.0,1
 2026-12-05,Charlton vs Birmingham,Sonny Carey,To give an assist,0.5,5.75,0.1739,0.078,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Ivan Mesik,To Get a Card,0.5,3.7,0.2703,0.1705,1,0.0,0
@@ -37326,7 +37327,6 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-05,Charlton vs Birmingham,Liam Millar,To score at least 3 goals,2.5,71.0,0.0141,0.0006,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Dael Fry,To Score,0.5,9.0,0.1111,0.0262,0,0.0,0
 2026-12-05,Charlton vs Birmingham,Phil Neumann,Player's shots on target,0.5,3.5,0.2857,0.2235,1,0.0,0
-2026-12-05,Charlton vs Birmingham,Sonny Carey,To Score,0.5,3.3,0.303,0.0793,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Alex Cochrane,To Score,0.5,6.75,0.1481,0.0783,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Ethan Laird,To Score,0.5,8.5,0.1176,0.0192,1,1.0,1
 2026-12-05,Charlton vs Birmingham,Ethan Laird,Player's shots on target,0.5,3.7,0.2703,0.15,1,1.0,1
@@ -37337,12 +37337,12 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-05,Charlton vs Birmingham,Joe Rankin-Costello,To Score,0.5,8.5,0.1176,0.1116,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Phil Neumann,To Score,0.5,8.5,0.1176,0.0615,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Patrick Roberts,To Score,0.5,4.0,0.25,0.0235,0,0.0,0
-2026-12-05,Charlton vs Birmingham,Jhon Solís,Player's shots on target,0.5,2.8,0.3571,0.2646,1,1.0,1
+2026-12-05,Charlton vs Birmingham,Christoph Klarer,To score at least 2 goals,1.5,81.0,0.0123,0.0041,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Tyler Bindon,To Score,0.5,11.0,0.0909,0.0231,1,1.0,1
 2026-12-05,Charlton vs Birmingham,Bright Osayi-Samuel,To Score,0.5,9.0,0.1111,0.0171,0,0.0,0
 2026-12-05,Charlton vs Birmingham,Millenic Alli,To Score,0.5,4.7,0.2128,0.0355,0,0.0,0
 2026-12-05,Charlton vs Birmingham,Alex Cochrane,To give an assist,0.5,4.8,0.2083,0.0872,1,1.0,1
-2026-12-05,Charlton vs Birmingham,Christoph Klarer,To score at least 2 goals,1.5,81.0,0.0123,0.0041,1,0.0,0
+2026-12-05,Charlton vs Birmingham,Jhon Solís,Player's shots on target,0.5,2.8,0.3571,0.2646,1,1.0,1
 2026-12-05,Charlton vs Birmingham,Max Bird,To Get a Card,0.5,5.2,0.1923,0.0213,0,0.0,0
 2026-12-05,Charlton vs Birmingham,Carlos Vicente,To Get a Card,0.5,5.0,0.2,0.1511,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Ivan Mesik,To Score,0.5,6.5,0.1538,0.0873,1,0.0,0
@@ -39040,3 +39040,146 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-05,Santa Clara vs Porto,Alberto Costa,To Score,0.5,7.5,0.1333,0.0181,0,0.0,0
 2026-12-05,Santa Clara vs Porto,Jan Bednarek,To Score,0.5,8.5,0.1176,0.0786,1,0.0,0
 2026-12-05,Santa Clara vs Porto,Borja Sainz,To Score,0.5,2.75,0.3636,0.0683,0,1.0,1
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Filip Kostic,To score at least 2 goals,1.5,41.0,0.0244,0.0059,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Elijah Dijkstra,To Score,0.5,7.5,0.1333,0.016,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Peer Koopmeiners,To Score,0.5,8.0,0.125,0.1147,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Mees de Wit,To Score,0.5,9.5,0.1053,0.0253,0,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Sergiño Dest,To Score,0.5,6.0,0.1667,0.0618,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Sven Mijnans,To score at least 2 goals,1.5,9.5,0.1053,0.0576,1,1.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ruben van Bommel,To score at least 3 goals,2.5,51.0,0.0196,0.0039,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Sven Mijnans,To Score,0.5,2.65,0.3774,0.3196,1,1.0,1
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Wouter Goes,To Score,0.5,9.5,0.1053,0.0226,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Guus Til,To score at least 3 goals,2.5,34.0,0.0294,0.004,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Lutsharel Geertruida,To score at least 2 goals,1.5,81.0,0.0123,0.0006,1,1.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ro-Zangelo Daal,To Score,0.5,3.3,0.303,0.1847,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Mexx Meerdink,To Score,0.5,2.25,0.4444,0.3197,1,1.0,1
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Esmir Bajraktarevic,To score at least 2 goals,1.5,19.0,0.0526,0.0006,0,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Mexx Meerdink,To score at least 2 goals,1.5,7.0,0.1429,0.0576,1,1.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Mexx Meerdink,Player's shots on target,0.5,1.28,0.7812,0.5927,1,2.0,1
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Guus Til,Player's shots on target,0.5,1.38,0.7246,0.4769,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ayoub Oufkir,To Get a Card,0.5,4.0,0.25,0.2681,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Dave Kwakman,Player's shots on target,0.5,2.8,0.3571,0.2915,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ivan Perisic,Player's shots on target,0.5,1.63,0.6135,0.4081,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Elijah Dijkstra,To give an assist,0.5,7.5,0.1333,0.0483,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Calvin Stengs,To give an assist,0.5,4.2,0.2381,0.0364,0,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ro-Zangelo Daal,Player's shots on target,1.5,3.6,0.2778,0.1251,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Mees de Wit,To Get a Card,0.5,3.2,0.3125,0.038,0,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Sergiño Dest,To Get a Card,0.5,3.5,0.2857,0.1452,1,1.0,1
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ro-Zangelo Daal,Player's shots on target,2.5,9.5,0.1053,0.0241,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ivan Perisic,To Get a Card,0.5,3.0,0.3333,0.1312,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Calvin Stengs,To score at least 2 goals,1.5,17.0,0.0588,0.0007,0,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Calvin Stengs,To Get a Card,0.5,3.4,0.2941,0.029,0,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Peer Koopmeiners,To Get a Card,0.5,3.5,0.2857,0.1681,1,1.0,1
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Armando Obispo,To Get a Card,0.5,2.9,0.3448,0.1781,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ro-Zangelo Daal,Player's shots on target,0.5,1.62,0.6173,0.4565,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Dave Kwakman,To Score,0.5,5.8,0.1724,0.0955,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ivan Perisic,To Score,0.5,3.0,0.3333,0.2002,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Kodai Sano,Player's shots on target,0.5,2.3,0.4348,0.313,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ro-Zangelo Daal,To Get a Card,0.5,3.2,0.3125,0.1347,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Lutsharel Geertruida,To Get a Card,0.5,3.5,0.2857,0.1355,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Wouter Goes,To Get a Card,0.5,2.9,0.3448,0.1773,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Kodai Sano,To Get a Card,0.5,3.3,0.303,0.1142,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Peer Koopmeiners,Player's shots on target,0.5,3.6,0.2778,0.3037,1,1.0,1
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ayoub Oufkir,To score at least 3 goals,2.5,91.0,0.011,0.0016,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Wouter Goes,To score at least 2 goals,1.5,101.0,0.0099,0.0003,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Guus Til,Player's shots on target,1.5,2.7,0.3704,0.1379,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Denso Kasius,To score at least 2 goals,1.5,81.0,0.0123,0.0005,0,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Lutsharel Geertruida,To give an assist,0.5,10.0,0.1,0.0614,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Armando Obispo,To give an assist,0.5,11.0,0.0909,0.0637,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ivan Perisic,To score at least 3 goals,2.5,67.0,0.0149,0.0016,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Elijah Dijkstra,To score at least 2 goals,1.5,67.0,0.0149,0.0001,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Wesley Hoedt,To score at least 2 goals,1.5,111.0,0.009,0.0008,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Wouter Goes,To give an assist,0.5,11.0,0.0909,0.0368,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Mateo Chávez,To score at least 2 goals,1.5,91.0,0.011,0.0064,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Wouter Goes,Player's shots on target,0.5,4.3,0.2326,0.0876,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ruben van Bommel,To give an assist,0.5,4.2,0.2381,0.1194,1,1.0,1
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Guus Til,Player's shots on target,2.5,5.8,0.1724,0.0281,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Valdemar Byskov,Player's shots on target,0.5,2.28,0.4386,0.1404,0,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Filip Kostic,To Get a Card,0.5,3.2,0.3125,0.2106,1,1.0,1
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Kodai Sano,To give an assist,0.5,5.0,0.2,0.1048,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Denso Kasius,To give an assist,0.5,6.25,0.16,0.0215,0,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ivan Perisic,To give an assist,0.5,3.3,0.303,0.1383,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Sergiño Dest,Player's shots on target,0.5,2.95,0.339,0.2749,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Mateo Chávez,To Get a Card,0.5,3.2,0.3125,0.1478,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Sven Mijnans,Player's shots on target,2.5,6.5,0.1538,0.0746,1,1.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Mexx Meerdink,To Get a Card,0.5,2.9,0.3448,0.08,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Sergiño Dest,To give an assist,0.5,4.7,0.2128,0.1082,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Peer Koopmeiners,To give an assist,0.5,7.5,0.1333,0.0637,1,1.0,1
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Kodai Sano,Player's shots on target,1.5,7.0,0.1429,0.0551,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Mexx Meerdink,Player's shots on target,1.5,2.25,0.4444,0.2268,1,2.0,1
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ayoub Oufkir,To give an assist,0.5,3.6,0.2778,0.0588,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Mexx Meerdink,Player's shots on target,2.5,4.4,0.2273,0.0626,1,2.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Sven Mijnans,Player's shots on target,0.5,1.44,0.6944,0.6204,1,1.0,1
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Paul Wanner,To give an assist,0.5,5.0,0.2,0.1356,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ivan Perisic,Player's shots on target,1.5,3.6,0.2778,0.0977,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Filip Kostic,To give an assist,0.5,4.8,0.2083,0.0267,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ivan Perisic,To score at least 2 goals,1.5,13.0,0.0769,0.0215,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Elijah Dijkstra,Player's shots on target,0.5,3.5,0.2857,0.0704,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ro-Zangelo Daal,To give an assist,0.5,5.2,0.1923,0.1762,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Calvin Stengs,Player's shots on target,1.5,4.2,0.2381,0.0064,0,1.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Esmir Bajraktarevic,Player's shots on target,0.5,1.9,0.5263,0.1276,0,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ayoub Oufkir,Player's shots on target,1.5,4.3,0.2326,0.1531,1,3.0,1
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Kodai Sano,To Score,0.5,4.4,0.2273,0.1208,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Valdemar Byskov,To Get a Card,0.5,3.5,0.2857,0.0188,0,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Valdemar Byskov,Player's shots on target,1.5,7.0,0.1429,0.0104,0,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Calvin Stengs,Player's shots on target,0.5,1.75,0.5714,0.1114,0,1.0,1
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ayoub Oufkir,Player's shots on target,0.5,1.78,0.5618,0.4995,1,3.0,1
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ruben van Bommel,To Get a Card,0.5,3.7,0.2703,0.1592,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Dave Kwakman,To Get a Card,0.5,3.2,0.3125,0.0784,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Esmir Bajraktarevic,To Get a Card,0.5,3.4,0.2941,0.0174,0,1.0,1
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Wesley Hoedt,To Get a Card,0.5,2.7,0.3704,0.2012,1,1.0,1
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ruben van Bommel,Player's shots on target,1.5,3.15,0.3175,0.1493,1,1.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Kodai Sano,To score at least 2 goals,1.5,30.0,0.0333,0.0076,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ruben van Bommel,To score at least 2 goals,1.5,11.0,0.0909,0.0387,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Filip Kostic,To Score,0.5,5.3,0.1887,0.1069,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ayoub Oufkir,To score at least 2 goals,1.5,18.0,0.0556,0.0221,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Sven Mijnans,To score at least 3 goals,2.5,41.0,0.0244,0.0071,1,1.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Armando Obispo,To score at least 2 goals,1.5,81.0,0.0123,0.0005,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Sergiño Dest,To score at least 2 goals,1.5,51.0,0.0196,0.0019,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ayoub Oufkir,To Score,0.5,3.5,0.2857,0.2025,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Denso Kasius,Player's shots on target,0.5,3.5,0.2857,0.1037,0,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Esmir Bajraktarevic,To Score,0.5,3.6,0.2778,0.0354,0,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Valdemar Byskov,To Score,0.5,5.0,0.2,0.0408,0,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ro-Zangelo Daal,To score at least 3 goals,2.5,81.0,0.0123,0.0012,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Guus Til,To score at least 2 goals,1.5,8.0,0.125,0.0394,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Valdemar Byskov,To score at least 2 goals,1.5,34.0,0.0294,0.0008,0,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Mateo Chávez,Player's shots on target,0.5,4.0,0.25,0.2675,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Lutsharel Geertruida,To Score,0.5,8.5,0.1176,0.0339,1,1.0,1
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Mexx Meerdink,To score at least 3 goals,2.5,29.0,0.0345,0.0072,1,1.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Dave Kwakman,To give an assist,0.5,6.75,0.1481,0.1256,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ruben van Bommel,Player's shots on target,0.5,1.5,0.6667,0.494,1,1.0,1
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Paul Wanner,Player's shots on target,0.5,2.38,0.4202,0.3872,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ruben van Bommel,To Score,0.5,2.8,0.3571,0.2649,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Paul Wanner,To score at least 2 goals,1.5,31.0,0.0323,0.0035,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Calvin Stengs,To score at least 3 goals,2.5,101.0,0.0099,0.0,0,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Esmir Bajraktarevic,To give an assist,0.5,3.9,0.2564,0.0584,0,1.0,1
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Sven Mijnans,To give an assist,0.5,3.4,0.2941,0.1904,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Wesley Hoedt,To give an assist,0.5,7.0,0.1429,0.0502,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Paul Wanner,To Score,0.5,4.5,0.2222,0.0828,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Mees de Wit,To give an assist,0.5,7.5,0.1333,0.0208,0,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Sven Mijnans,To Get a Card,0.5,3.4,0.2941,0.1096,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Guus Til,To give an assist,0.5,4.3,0.2326,0.1205,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Esmir Bajraktarevic,Player's shots on target,1.5,5.0,0.2,0.0085,0,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Wesley Hoedt,Player's shots on target,0.5,4.3,0.2326,0.1444,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Sven Mijnans,Player's shots on target,1.5,2.9,0.3448,0.2527,1,1.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Paul Wanner,To Get a Card,0.5,3.7,0.2703,0.1245,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Mees de Wit,Player's shots on target,0.5,4.5,0.2222,0.0741,0,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Guus Til,To Score,0.5,2.4,0.4167,0.2671,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Calvin Stengs,To Score,0.5,3.4,0.2941,0.0378,0,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ro-Zangelo Daal,To score at least 2 goals,1.5,15.0,0.0667,0.0182,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Mexx Meerdink,To give an assist,0.5,3.9,0.2564,0.1025,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Valdemar Byskov,To give an assist,0.5,6.0,0.1667,0.0394,0,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Lutsharel Geertruida,Player's shots on target,0.5,4.0,0.25,0.1227,1,1.0,1
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Ruben van Bommel,Player's shots on target,2.5,7.5,0.1333,0.0319,1,1.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Elijah Dijkstra,To Get a Card,0.5,4.1,0.2439,0.1067,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Armando Obispo,Player's shots on target,0.5,4.1,0.2439,0.0988,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Denso Kasius,To Get a Card,0.5,3.1,0.3226,0.0388,0,1.0,1
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Guus Til,To Get a Card,0.5,3.7,0.2703,0.1182,1,1.0,1
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Denso Kasius,To Score,0.5,7.5,0.1333,0.0306,0,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Filip Kostic,Player's shots on target,0.5,2.75,0.3636,0.2078,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Mateo Chávez,To Score,0.5,9.0,0.1111,0.1108,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Wesley Hoedt,To Score,0.5,9.5,0.1053,0.0389,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Mateo Chávez,To give an assist,0.5,7.5,0.1333,0.147,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Dave Kwakman,To score at least 2 goals,1.5,41.0,0.0244,0.0047,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Peer Koopmeiners,To score at least 2 goals,1.5,81.0,0.0123,0.0068,1,0.0,0
+2026-12-05,AZ Alkmaar vs PSV Eindhoven,Armando Obispo,To Score,0.5,8.5,0.1176,0.0314,1,0.0,0
