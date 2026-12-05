@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 05/12/2026 21:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Georgia Bulldogs vs Texas Longhorns — 05/12 · 22:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 44.5 puntos** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **48.4** puntos · línea 44.5  
-Más 49% · Menos 51%  
-🔎 **Claves**  
-• Forma: Georgia Bulldogs ✅✅✅✅✅ | Texas Longhorns ✅✅✅✅✅  
-• H2H: 4 desde 2019: 3-1  
-• Bajas: Georgia Bulldogs: sin bajas; Texas Longhorns: sin bajas  
-
-## Georgia Bulldogs vs Texas Longhorns — 05/12 · 22:00
-
-👀 candidata · 🏈 NCAA Football · **Georgia Bulldogs -8.5** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Georgia Bulldogs cubre -8.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Georgia Bulldogs ✅✅✅✅✅ | Texas Longhorns ✅✅✅✅✅  
-• H2H: 4 desde 2019: 3-1  
-• Bajas: Georgia Bulldogs: sin bajas; Texas Longhorns: sin bajas  
-
-## Georgia Bulldogs vs Texas Longhorns — 05/12 · 22:00
-
-👀 candidata · 🏈 NCAA Football · **Gana Georgia Bulldogs** @ **1.29** (DraftKings) · prob 74% vs casas 74% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.724 partidos y bajas)  
-Gana Georgia Bulldogs 73% · Gana Texas Longhorns 27%  
-Casas: Georgia Bulldogs 74% · Texas Longhorns 26%  
-Hándicap UGA -8.5 · Total puntos 44.5  
-🔎 **Claves**  
-• Forma: Georgia Bulldogs ✅✅✅✅✅ | Texas Longhorns ✅✅✅✅✅  
-• H2H: 4 desde 2019: 3-1  
-• Bajas: Georgia Bulldogs: sin bajas; Texas Longhorns: sin bajas  
-• Favorito de las casas: Georgia Bulldogs @ 1.29  
+Actualizado 05/12/2026 22:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Indiana Hoosiers vs UCLA Bruins — 06/12 · 02:00
 

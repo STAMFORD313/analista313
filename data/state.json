@@ -1290,9 +1290,6 @@
   "cbb|2026-12-06|Saint Joseph's Hawks|Villanova Wildcats",
   "wta|2026-12-06|Ipek Oz|Darja Semenistaja",
   "wta|2026-12-06|Clara Burel|Aliona Falei",
-  "fc|2408962",
-  "fc|2407487",
-  "cs2|134889",
   "cs2|134860",
   "fc|2407496",
   "fc|2407655",
@@ -2292,7 +2289,10 @@
   "fc|2416340",
   "fc|2415921",
   "fc|2415600",
-  "fc|2416214"
+  "fc|2416214",
+  "fc|2415601",
+  "fc|2415603",
+  "fc|2416211"
  ],
  "signals": [
   {
@@ -5601,7 +5601,11 @@
    "version": "864bc3c",
    "bajas": "Miami Hurricanes: sin bajas; Wake Forest Demon Deacons: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "31-34",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -5622,7 +5626,11 @@
    "version": "864bc3c",
    "bajas": "Miami Hurricanes: sin bajas; Wake Forest Demon Deacons: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "31-34",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -5642,7 +5650,11 @@
    "version": "864bc3c",
    "bajas": "Miami Hurricanes: sin bajas; Wake Forest Demon Deacons: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "31-34",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "over",
@@ -5664,7 +5676,11 @@
    "version": "864bc3c",
    "bajas": "Buffalo Bulls: sin bajas; Toledo Rockets: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "16-17",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -5685,7 +5701,11 @@
    "version": "864bc3c",
    "bajas": "Buffalo Bulls: sin bajas; Toledo Rockets: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "16-17",
+   "close_p": 0.4817,
+   "logged": true
   },
   {
    "market": "home",
@@ -5705,7 +5725,11 @@
    "version": "864bc3c",
    "bajas": "Buffalo Bulls: sin bajas; Toledo Rockets: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "16-17",
+   "close_p": 0.2648,
+   "logged": true
   },
   {
    "market": "over",
@@ -5722,15 +5746,6 @@
    "pick": "Más de 44.5 puntos",
    "league": "🏈 NCAA Football",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b>: total esperado <b>48.4</b> puntos · línea 44.5",
-    "Más 49% · Menos 51%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Georgia Bulldogs ✅✅✅✅✅ | Texas Longhorns ✅✅✅✅✅",
-    "• H2H: 4 desde 2019: 3-1",
-    "• Bajas: Georgia Bulldogs: sin bajas; Texas Longhorns: sin bajas"
-   ],
    "context": "Georgia Bulldogs vs Texas Longhorns (🏈 NCAA Football). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 48.4 frente a línea 44.5. Forma Georgia Bulldogs ✅✅✅✅✅, Texas Longhorns ✅✅✅✅✅. H2H 4 desde 2019: 3-1. Bajas: Georgia Bulldogs: sin bajas; Texas Longhorns: sin bajas.",
    "captured": "2026-12-03T00:21",
    "version": "864bc3c",
@@ -5752,14 +5767,6 @@
    "pick": "Georgia Bulldogs -8.5",
    "league": "🏈 NCAA Football",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b>: Georgia Bulldogs cubre -8.5 con prob. 50% (casas 50%)",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Georgia Bulldogs ✅✅✅✅✅ | Texas Longhorns ✅✅✅✅✅",
-    "• H2H: 4 desde 2019: 3-1",
-    "• Bajas: Georgia Bulldogs: sin bajas; Texas Longhorns: sin bajas"
-   ],
    "context": "Georgia Bulldogs vs Texas Longhorns (🏈 NCAA Football). Hándicap Georgia Bulldogs -8.5: margen esperado desde el Elo (gana Georgia Bulldogs 73%). Forma Georgia Bulldogs ✅✅✅✅✅, Texas Longhorns ✅✅✅✅✅. H2H 4 desde 2019: 3-1. Bajas: Georgia Bulldogs: sin bajas; Texas Longhorns: sin bajas.",
    "captured": "2026-12-03T00:21",
    "version": "864bc3c",
@@ -5780,18 +5787,6 @@
    "start": "2026-12-05T21:00Z",
    "league": "🏈 NCAA Football",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b> (Elo con 9.724 partidos y bajas)",
-    "Gana Georgia Bulldogs 73% · Gana Texas Longhorns 27%",
-    "Casas: Georgia Bulldogs 74% · Texas Longhorns 26%",
-    "Hándicap UGA -8.5 · Total puntos 44.5",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Georgia Bulldogs ✅✅✅✅✅ | Texas Longhorns ✅✅✅✅✅",
-    "• H2H: 4 desde 2019: 3-1",
-    "• Bajas: Georgia Bulldogs: sin bajas; Texas Longhorns: sin bajas",
-    "• Favorito de las casas: Georgia Bulldogs @ 1.29"
-   ],
    "context": "Georgia Bulldogs vs Texas Longhorns (🏈 NCAA Football, fútbol americano). Modelo Elo con 10 años de historial ajustado por bajas: Georgia Bulldogs 73%, Texas Longhorns 27%. Cuotas DraftKings 1.29/3.75, hándicap UGA -8.5, total 44.5. Forma Georgia Bulldogs ✅✅✅✅✅, Texas Longhorns ✅✅✅✅✅. H2H 4 desde 2019: 3-1. Bajas Georgia Bulldogs: ninguna. Bajas Texas Longhorns: ninguna.",
    "captured": "2026-12-03T00:21",
    "version": "864bc3c",
@@ -42344,7 +42339,11 @@
    "version": "c410389",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-1",
+   "close_p": 0.5046,
+   "logged": true
   },
   {
    "market": "H",
@@ -43981,10 +43980,6 @@
    "start": "2026-12-05T21:00:00+00:00",
    "league": "💎 Valor vs Pinnacle · Chile - Primera Division",
    "sport": "⚽💎",
-   "info": [
-    "💎 <b>Valor contra Pinnacle</b>: Smarkets paga 2.47 y el precio justo de Pinnacle es 2.33 (ventaja +6.2%)",
-    "Backtest 2015-2026 (cuota ≤ 2.5, > 3 %): ROI +11 % ± 3 %, CLV +5 %."
-   ],
    "context": "Palestino vs Everton Vina del Mar (Chile - Primera Division). Estrategia de valor: Smarkets 2.47 frente a Pinnacle justo 2.33.",
    "captured": "2026-12-05T20:18",
    "version": "940c6e3",
@@ -44345,10 +44340,6 @@
    "league": "💎 Valor vs Pinnacle · Chile - Primera Division",
    "sport": "⚽💎⚽",
    "sin_stake": true,
-   "info": [
-    "💎 <b>Valor contra Pinnacle (goles)</b>: Smarkets paga 2.12 y el justo de Pinnacle es 2.05 (+3.3%)",
-    "Candidata sin dinero hasta demostrar su CLV."
-   ],
    "context": "Huachipato vs Nublense: menos de 2.5 goles, valor contra Pinnacle.",
    "captured": "2026-12-05T20:48",
    "version": "6371725",
@@ -44370,20 +44361,6 @@
    "start": "2026-12-05T21:14:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League B 2x6",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 93.121 partidos)",
-    "Goles esperados: Bosko 4.76 · Lufy 4.52",
-    "Ganador: Bosko 48% · empate 15% · Lufy 37%",
-    "Total: más de 9.5 goles 45% · menos 55%",
-    "Hándicap Bosko: −1.5 34% · −2.5 23%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Bosko ➖❌✅❌❌ | Lufy ➖❌❌❌❌",
-    "• Partidos: Bosko 898 | Lufy 1113",
-    "• Liga: Champions League B 2x6",
-    "• Unibet: 1 3.15 · X 5.10 · 2 1.61 (sin margen 28%/17%/55%) · ventaja +51%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 3.15 (+51%) · Paf España 3.15 (+51%)"
-   ],
    "context": "EA FC Esoccer Battle Bosko vs Lufy (Champions League B 2x6): goles esperados 4.76-4.52, 1X2 48%/15%/37%. Sin cuotas de casa.",
    "captured": "2026-12-05T20:48",
    "version": "6371725",
@@ -44457,6 +44434,111 @@
    "context": "EA FC Esoccer Battle reddevil vs kkikus (World Cup A): goles esperados 2.70-3.50, 1X2 25%/17%/57%. Sin cuotas de casa.",
    "captured": "2026-12-05T20:48",
    "version": "6371725",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "curuza",
+   "odds": 3.05,
+   "book": "Unibet",
+   "implied": 0.287,
+   "edge": 0.243,
+   "sin_stake": true,
+   "p": 0.408,
+   "key": "fc|2415601",
+   "match": "curuza vs hrk",
+   "start": "2026-12-05T21:34:00+00:00",
+   "league": "🎮⚽ FC 27 · Portugal Primera",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 93.150 partidos)",
+    "Goles esperados: curuza 3.09 · hrk 3.15",
+    "Ganador: curuza 41% · empate 19% · hrk 41%",
+    "Total: más de 6.5 goles 43% · menos 57%",
+    "Hándicap hrk: −1.5 28% · −2.5 16%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: curuza ✅✅➖❌❌ | hrk ➖❌✅➖✅",
+    "• Partidos: curuza 1150 | hrk 1150",
+    "• Liga: Portugal Primera",
+    "• Unibet: 1 3.05 · X 3.85 · 2 1.80 (sin margen 29%/23%/49%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 3.05 (+24%) · Paf España 3.05 (+24%)"
+   ],
+   "context": "EA FC Esoccer Battle curuza vs hrk (Portugal Primera): goles esperados 3.09-3.15, 1X2 41%/19%/41%. Sin cuotas de casa.",
+   "captured": "2026-12-05T21:18",
+   "version": "125dca0",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "curuza",
+   "odds": 3.05,
+   "book": "Unibet",
+   "implied": 0.288,
+   "edge": 0.193,
+   "sin_stake": true,
+   "p": 0.391,
+   "key": "fc|2415603",
+   "match": "kirman vs curuza",
+   "start": "2026-12-05T21:46:00+00:00",
+   "league": "🎮⚽ FC 27 · Portugal Primera",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 93.150 partidos)",
+    "Goles esperados: kirman 3.39 · curuza 3.23",
+    "Ganador: kirman 43% · empate 18% · curuza 39%",
+    "Total: más de 6.5 goles 49% · menos 51%",
+    "Hándicap kirman: −1.5 30% · −2.5 18%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: kirman ❌✅✅✅❌ | curuza ✅✅➖❌❌",
+    "• Partidos: kirman 995 | curuza 1150",
+    "• Liga: Portugal Primera",
+    "• Unibet: 1 1.65 · X 4.90 · 2 3.05 (sin margen 53%/18%/29%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 3.05 (+19%) · Paf España 3.05 (+19%)"
+   ],
+   "context": "EA FC Esoccer Battle kirman vs curuza (Portugal Primera): goles esperados 3.39-3.23, 1X2 43%/18%/39%. Sin cuotas de casa.",
+   "captured": "2026-12-05T21:18",
+   "version": "125dca0",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "Simaponika",
+   "odds": 1.7,
+   "book": "Unibet",
+   "implied": 0.515,
+   "edge": 0.162,
+   "sin_stake": true,
+   "p": 0.684,
+   "key": "fc|2416211",
+   "match": "Simaponika vs reddevil",
+   "start": "2026-12-05T21:31:00+00:00",
+   "league": "🎮⚽ FC 27 · World Cup A",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 93.150 partidos)",
+    "Goles esperados: Simaponika 3.84 · reddevil 2.41",
+    "Ganador: Simaponika 68% · empate 15% · reddevil 17%",
+    "Total: más de 6.5 goles 43% · menos 57%",
+    "Hándicap Simaponika: −1.5 48% · −2.5 33%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Simaponika ❌❌❌❌❌ | reddevil ❌❌✅❌❌",
+    "• Partidos: Simaponika 1594 | reddevil 357",
+    "• Liga: World Cup A",
+    "• Unibet: 1 1.70 · X 5.10 · 2 2.80 (sin margen 52%/17%/31%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 1.70 (+16%) · Paf España 1.70 (+16%)"
+   ],
+   "context": "EA FC Esoccer Battle Simaponika vs reddevil (World Cup A): goles esperados 3.84-2.41, 1X2 68%/15%/17%. Sin cuotas de casa.",
+   "captured": "2026-12-05T21:18",
+   "version": "125dca0",
    "bajas": "",
    "considered": true,
    "placed": false
