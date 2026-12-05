@@ -1,42 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 05/12/2026 06:43 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Cerezo Osaka vs Mito — 05/12 · 07:00
-
-👀 candidata · 🇯🇵 J1 League · **Gana Cerezo Osaka** @ **1.79** (Bet365) · prob 52% vs casas 52% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.63 - 0.98)  
-1 47% · X 27% · 2 26%  
-1X 74% · X2 53% · 12 73%  
-+1.5 74% · +2.5 48% · +3.5 27% · Ambos marcan 51%  
-Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Cerezo Osaka ❌✅❌➖❌ | Mito ❌❌✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Cerezo Osaka: sin bajas; Mito: sin bajas  
-• Favorito de las casas: Cerezo Osaka @ 1.79  
-
-## V-Varen Nagasaki vs Shimizu S-Pulse — 05/12 · 07:00
-
-👀 candidata · 🇯🇵 J1 League · **Empate** @ **3.30** (Bet365) · prob 29% vs casas 29% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.66 - 1.04)  
-1 46% · X 27% · 2 27%  
-1X 73% · X2 54% · 12 73%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 53%  
-Marcadores: 1-1 12% · 1-0 11% · 2-1 10% · 2-0 9%  
-🔎 **Claves**  
-• Forma: V-Varen Nagasaki ❌➖➖❌❌ | Shimizu S-Pulse ❌❌➖❌✅  
-• H2H: 2 desde 2018: 1V-1E-0D · 4.5 goles/partido · +2.5 en 50%  
-• Bajas: V-Varen Nagasaki: sin bajas; Shimizu S-Pulse: sin bajas  
-• Favorito de las casas: Shimizu S-Pulse @ 2.50  
+Actualizado 05/12/2026 07:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Konyaspor vs Gaziantep — 05/12 · 11:30
 

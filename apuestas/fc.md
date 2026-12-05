@@ -1,61 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 05/12/2026 06:43 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 07:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Bomb1to vs LaikingDast — 05/12 · 06:57
+## Bomb1to vs KraftVK — 05/12 · 07:21
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Bomb1to** @ **2.50** (Unibet) · prob 45% vs casas 35% · ventaja +14%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana KraftVK** @ **2.45** (Unibet) · prob 46% vs casas 35% · ventaja +14%
 
 - ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 92.342 partidos)  
-Goles esperados: Bomb1to 3.35 · LaikingDast 3.02  
-Ganador: Bomb1to 45% · empate 18% · LaikingDast 36%  
-Total: más de 6.5 goles 45% · menos 55%  
-Hándicap Bomb1to: −1.5 32% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 92.357 partidos)  
+Goles esperados: Bomb1to 3.34 · KraftVK 3.70  
+Ganador: Bomb1to 36% · empate 17% · KraftVK 46%  
+Total: más de 7.5 goles 41% · menos 59%  
+Hándicap KraftVK: −1.5 33% · −2.5 20%  
 🔎 **Claves**  
-• Forma: Bomb1to ✅✅✅➖❌ | LaikingDast ➖✅❌❌✅  
-• Partidos: Bomb1to 1702 | LaikingDast 609  
+• Forma: Bomb1to ✅➖❌❌✅ | KraftVK ➖❌✅➖✅  
+• Partidos: Bomb1to 1704 | KraftVK 1197  
 • Liga: World Cup A  
-• Unibet: 1 2.50 · X 2.75 · 2 2.55 (sin margen 35%/31%/34%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.50 (+14%) · Paf España 2.50 (+14%)  
+• Unibet: 1 2.18 · X 3.50 · 2 2.45 (sin margen 40%/25%/35%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.45 (+14%) · Paf España 2.45 (+14%)  
 
-## Bjela vs Gaga — 05/12 · 07:06
+## cl1vlind vs A1ose — 05/12 · 07:24
 
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Bjela** @ **2.55** (Unibet) · prob 45% vs casas 34% · ventaja +16%
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana cl1vlind** @ **2.80** (Unibet) · prob 41% vs casas 31% · ventaja +14%
 
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 92.342 partidos)  
-Goles esperados: Bjela 2.59 · Gaga 2.30  
-Ganador: Bjela 45% · empate 21% · Gaga 33%  
-Total: más de 4.5 goles 54% · menos 46%  
-Hándicap Bjela: −1.5 28% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 92.357 partidos)  
+Goles esperados: cl1vlind 3.20 · A1ose 3.20  
+Ganador: cl1vlind 41% · empate 18% · A1ose 41%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap cl1vlind: −1.5 27% · −2.5 16%  
 🔎 **Claves**  
-• Forma: Bjela ➖❌✅❌✅ | Gaga ✅✅❌✅✅  
-• Partidos: Bjela 1126 | Gaga 1414  
-• Liga: Bundesliga  
-• Unibet: 1 2.55 · X 3.45 · 2 2.14 (sin margen 34%/25%/41%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+16%) · Paf España 2.55 (+16%)  
-
-## Wboy vs Bomb1to — 05/12 · 07:09
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Wboy** @ **3.75** (Unibet) · prob 42% vs casas 23% · ventaja +56%
-
-- ❌ Valor: ventaja +56% (mín. 22% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 92.342 partidos)  
-Goles esperados: Wboy 3.89 · Bomb1to 3.88  
-Ganador: Wboy 42% · empate 17% · Bomb1to 42%  
-Total: más de 7.5 goles 51% · menos 49%  
-Hándicap Wboy: −1.5 29% · −2.5 18%  
-🔎 **Claves**  
-• Forma: Wboy ❌❌➖✅❌ | Bomb1to ✅✅✅➖❌  
-• Partidos: Wboy 1479 | Bomb1to 1702  
-• Liga: World Cup A  
-• Unibet: 1 3.75 · X 4.25 · 2 1.57 (sin margen 23%/21%/56%) · ventaja +56%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.75 (+56%) · Paf España 3.75 (+56%)  
+• Forma: cl1vlind ❌❌✅➖❌ | A1ose ➖❌❌❌➖  
+• Partidos: cl1vlind 1089 | A1ose 1430  
+• Liga: Europa League  
+• Unibet: 1 2.80 · X 2.63 · 2 2.40 (sin margen 31%/33%/36%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.80 (+14%) · Paf España 2.80 (+14%)  
 
