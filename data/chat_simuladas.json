@@ -5456,5 +5456,51 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261205023518425332",
+  "creada": "2026-12-05 02:35:18.425384+00:00",
+  "titulo": "Barrido · Combinada cuota 11.7",
+  "legs": [
+   {
+    "src": "esports:cs2",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-05 09:00:00+00:00",
+    "home": "Minkens finest",
+    "away": "XEPT",
+    "txt": "Gana XEPT",
+    "odds": 2.39,
+    "p": 0.4448400278940028
+   },
+   {
+    "src": "esports:dota2",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-05 11:00:00+00:00",
+    "home": "RISE",
+    "away": "HULIGANI",
+    "txt": "Gana HULIGANI",
+    "odds": 2.3,
+    "p": 0.47425999999999996
+   },
+   {
+    "src": "espn:nfl",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-07 01:20:00+00:00",
+    "home": "Pittsburgh Steelers",
+    "away": "Houston Texans",
+    "txt": "Gana Pittsburgh Steelers",
+    "odds": 2.12,
+    "p": 0.5052
+   }
+  ],
+  "odds": 11.65,
+  "p": 0.10658195893897572,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
