@@ -6421,3 +6421,7 @@ Points & Assists by the player - Including Overtime,Ja Morant,OT_UNDER,24.5,1.79
 Points & Rebounds by the player - Including Overtime,Toumani Camara,OT_OVER,17.5,2.04,2026-12-04T15:04:22.248051+00:00,2026-12-06T03:00Z,Portland Trail Blazers,Memphis Grizzlies
 Points & Rebounds by the player - Including Overtime,Toumani Camara,OT_UNDER,17.5,1.71,2026-12-04T15:04:22.248051+00:00,2026-12-06T03:00Z,Portland Trail Blazers,Memphis Grizzlies
 "35+ Points, Rebounds & Assists By The Player - Including Overtime",Ja Morant,OT_YES,35.0,3.8,2026-12-04T15:04:22.248051+00:00,2026-12-06T03:00Z,Portland Trail Blazers,Memphis Grizzlies
+Point Spread - Including Overtime,Houston Rockets,OT_ONE,-9.5,1.92,2026-12-05T08:40:40.478705+00:00,2026-12-06T20:30Z,Houston Rockets,Phoenix Suns
+Point Spread - Including Overtime,Phoenix Suns,OT_TWO,9.5,1.89,2026-12-05T08:40:40.478705+00:00,2026-12-06T20:30Z,Houston Rockets,Phoenix Suns
+Moneyline - Including Overtime,Houston Rockets,OT_ONE,,1.24,2026-12-05T08:40:40.478705+00:00,2026-12-06T20:30Z,Houston Rockets,Phoenix Suns
+Moneyline - Including Overtime,Phoenix Suns,OT_TWO,,4.0,2026-12-05T08:40:40.478705+00:00,2026-12-06T20:30Z,Houston Rockets,Phoenix Suns
