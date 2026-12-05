@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 05/12/2026 10:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 11:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Konyaspor vs Gaziantep — 05/12 · 11:30
 
