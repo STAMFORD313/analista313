@@ -5134,7 +5134,9 @@
     "away": "Wigan Athletic",
     "txt": "Gana Wigan Athletic",
     "odds": 2.48,
-    "p": 0.4227
+    "p": 0.4227,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "code": null,
@@ -5143,7 +5145,9 @@
     "away": "Stockport County",
     "txt": "Gana Stockport County",
     "odds": 1.88,
-    "p": 0.5453
+    "p": 0.5453,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "code": null,
