@@ -1,6 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 05/12/2026 17:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 17:43 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Without a Roof vs DETONATE — 06/12 · 02:00
 

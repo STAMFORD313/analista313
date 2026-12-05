@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 05/12/2026 17:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Motor Lublin vs Lech Poznan — 05/12 · 17:30
-
-👀 candidata · 🇵🇱 Ekstraklasa · **Gana Lech Poznan** @ **2.25** (Bet365) · prob 42% vs casas 42% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.09 - 1.65)  
-1 26% · X 26% · 2 48%  
-1X 52% · X2 74% · 12 74%  
-+1.5 76% · +2.5 52% · +3.5 29% · Ambos marcan 54%  
-Marcadores: 1-1 12% · 0-1 10% · 1-2 10% · 0-2 9%  
-🔎 **Claves**  
-• Forma: Motor Lublin ➖✅✅❌➖ | Lech Poznan ✅✅➖✅❌  
-• H2H: 4 desde 2024: 1V-1E-2D · 2.8 goles/partido · +2.5 en 75%  
-• Bajas: Motor Lublin: sin bajas; Lech Poznan: sin bajas  
-• Favorito de las casas: Lech Poznan @ 2.25  
+Actualizado 05/12/2026 17:43 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Valerenga vs Rosenborg — 05/12 · 18:00
 
@@ -9296,6 +9278,8 @@ Faltas 12.4 - 14.1: total +24.5 62% · Rennes +12.5 46% · Brest +12.5 63%
 Tiros a puerta 5.7 - 3.5: total +9.5 45% · Rennes +5.5 50% · Brest +4.5 29%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Brest + Menos de 4.5 córners de Brest → prob. 41%, cuota justa 2.41 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Brest + Menos de 4.5 córners de Brest + Más de 12.5 faltas de Brest + Más de 2.5 goles → prob. 13%, cuota justa 7.73  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 41% · ventaja +29% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Brest + Menos de 4.5 córners de Brest): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 42% · ventaja +29% → 1 u en la banca de simulación  
 
 ## Verona vs Palermo — 06/12 · 17:15
 
@@ -9321,6 +9305,325 @@ Faltas 12.7 - 12.2: total +27.5 31% · Verona +13.5 39% · Palermo +13.5 35%
 Tiros a puerta 5.2 - 4.2: total +8.5 58% · Verona +5.5 41% · Palermo +4.5 40%  
 🧩 Crear apuesta: Menos de 27.5 faltas + Menos de 2.5 tarjetas de Verona + Menos de 4.5 tiros a puerta de Palermo → prob. 30%, cuota justa 3.33 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 27.5 faltas + Menos de 2.5 tarjetas de Verona + Menos de 4.5 tiros a puerta de Palermo + Menos de 4.5 córners de Palermo + Más de 2.5 goles → prob. 10%, cuota justa 9.84  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Palermo + Más de 2.5 goles): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 35% · ventaja +2%  
+
+## Rennes vs Brest — 06/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 8.5 córners** @ **1.46** (Unibet) · prob 64% vs casas 63% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.86 - 1.06)  
+1 51% · X 27% · 2 22%  
+1X 78% · X2 49% · 12 73%  
++1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 56%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Rennes ✅❌❌➖❌ | Brest ❌✅✅✅✅  
+• H2H: 20 desde 2010: 10V-7E-3D · 2.8 goles/partido · +2.5 en 50%  
+• Bajas: Rennes: 2 fuera, 3 duda (Adrien Thomasson, Brice Samba); Brest: 0 fuera, 1 duda  
+• Favorito de las casas: Rennes @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.6: total +10.5 43% · Rennes +5.5 58% · Brest +4.5 30%  
+Tarjetas 1.6 - 2.1: total +4.5 31% · Rennes +2.5 22% · Brest +2.5 34%  
+Faltas 12.4 - 14.1: total +24.5 62% · Rennes +12.5 46% · Brest +12.5 63%  
+Tiros a puerta 5.7 - 3.5: total +9.5 45% · Rennes +5.5 50% · Brest +4.5 29%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Brest + Menos de 4.5 córners de Brest → prob. 41%, cuota justa 2.41 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Brest + Menos de 4.5 córners de Brest + Más de 12.5 faltas de Brest + Más de 2.5 goles → prob. 13%, cuota justa 7.73  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 41% · ventaja +29% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Brest + Menos de 4.5 córners de Brest): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 42% · ventaja +29% → 1 u en la banca de simulación  
+
+## Rennes vs Brest — 06/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 12.5 córners** @ **1.21** (Unibet) · prob 77% vs casas 76% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.86 - 1.06)  
+1 51% · X 27% · 2 22%  
+1X 78% · X2 49% · 12 73%  
++1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 56%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Rennes ✅❌❌➖❌ | Brest ❌✅✅✅✅  
+• H2H: 20 desde 2010: 10V-7E-3D · 2.8 goles/partido · +2.5 en 50%  
+• Bajas: Rennes: 2 fuera, 3 duda (Adrien Thomasson, Brice Samba); Brest: 0 fuera, 1 duda  
+• Favorito de las casas: Rennes @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.6: total +10.5 43% · Rennes +5.5 58% · Brest +4.5 30%  
+Tarjetas 1.6 - 2.1: total +4.5 31% · Rennes +2.5 22% · Brest +2.5 34%  
+Faltas 12.4 - 14.1: total +24.5 62% · Rennes +12.5 46% · Brest +12.5 63%  
+Tiros a puerta 5.7 - 3.5: total +9.5 45% · Rennes +5.5 50% · Brest +4.5 29%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Brest + Menos de 4.5 córners de Brest → prob. 41%, cuota justa 2.41 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Brest + Menos de 4.5 córners de Brest + Más de 12.5 faltas de Brest + Más de 2.5 goles → prob. 13%, cuota justa 7.73  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 41% · ventaja +29% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Brest + Menos de 4.5 córners de Brest): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 42% · ventaja +29% → 1 u en la banca de simulación  
+
+## Rennes vs Brest — 06/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 3.5 córners de Brest** @ **1.89** (Unibet) · prob 51% vs casas 49% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.86 - 1.06)  
+1 51% · X 27% · 2 22%  
+1X 78% · X2 49% · 12 73%  
++1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 56%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Rennes ✅❌❌➖❌ | Brest ❌✅✅✅✅  
+• H2H: 20 desde 2010: 10V-7E-3D · 2.8 goles/partido · +2.5 en 50%  
+• Bajas: Rennes: 2 fuera, 3 duda (Adrien Thomasson, Brice Samba); Brest: 0 fuera, 1 duda  
+• Favorito de las casas: Rennes @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.6: total +10.5 43% · Rennes +5.5 58% · Brest +4.5 30%  
+Tarjetas 1.6 - 2.1: total +4.5 31% · Rennes +2.5 22% · Brest +2.5 34%  
+Faltas 12.4 - 14.1: total +24.5 62% · Rennes +12.5 46% · Brest +12.5 63%  
+Tiros a puerta 5.7 - 3.5: total +9.5 45% · Rennes +5.5 50% · Brest +4.5 29%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Brest + Menos de 4.5 córners de Brest → prob. 41%, cuota justa 2.41 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Brest + Menos de 4.5 córners de Brest + Más de 12.5 faltas de Brest + Más de 2.5 goles → prob. 13%, cuota justa 7.73  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 41% · ventaja +29% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Brest + Menos de 4.5 córners de Brest): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 42% · ventaja +29% → 1 u en la banca de simulación  
+
+## Rennes vs Brest — 06/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 2.5 córners de Brest** @ **1.35** (Unibet) · prob 66% vs casas 68% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.86 - 1.06)  
+1 51% · X 27% · 2 22%  
+1X 78% · X2 49% · 12 73%  
++1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 56%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Rennes ✅❌❌➖❌ | Brest ❌✅✅✅✅  
+• H2H: 20 desde 2010: 10V-7E-3D · 2.8 goles/partido · +2.5 en 50%  
+• Bajas: Rennes: 2 fuera, 3 duda (Adrien Thomasson, Brice Samba); Brest: 0 fuera, 1 duda  
+• Favorito de las casas: Rennes @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.6: total +10.5 43% · Rennes +5.5 58% · Brest +4.5 30%  
+Tarjetas 1.6 - 2.1: total +4.5 31% · Rennes +2.5 22% · Brest +2.5 34%  
+Faltas 12.4 - 14.1: total +24.5 62% · Rennes +12.5 46% · Brest +12.5 63%  
+Tiros a puerta 5.7 - 3.5: total +9.5 45% · Rennes +5.5 50% · Brest +4.5 29%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Brest + Menos de 4.5 córners de Brest → prob. 41%, cuota justa 2.41 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Brest + Menos de 4.5 córners de Brest + Más de 12.5 faltas de Brest + Más de 2.5 goles → prob. 13%, cuota justa 7.73  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 41% · ventaja +29% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Brest + Menos de 4.5 córners de Brest): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 42% · ventaja +29% → 1 u en la banca de simulación  
+
+## Rennes vs Brest — 06/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 6.5 córners de Rennes** @ **2.32** (Unibet) · prob 42% vs casas 40% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.86 - 1.06)  
+1 51% · X 27% · 2 22%  
+1X 78% · X2 49% · 12 73%  
++1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 56%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Rennes ✅❌❌➖❌ | Brest ❌✅✅✅✅  
+• H2H: 20 desde 2010: 10V-7E-3D · 2.8 goles/partido · +2.5 en 50%  
+• Bajas: Rennes: 2 fuera, 3 duda (Adrien Thomasson, Brice Samba); Brest: 0 fuera, 1 duda  
+• Favorito de las casas: Rennes @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.6: total +10.5 43% · Rennes +5.5 58% · Brest +4.5 30%  
+Tarjetas 1.6 - 2.1: total +4.5 31% · Rennes +2.5 22% · Brest +2.5 34%  
+Faltas 12.4 - 14.1: total +24.5 62% · Rennes +12.5 46% · Brest +12.5 63%  
+Tiros a puerta 5.7 - 3.5: total +9.5 45% · Rennes +5.5 50% · Brest +4.5 29%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Brest + Menos de 4.5 córners de Brest → prob. 41%, cuota justa 2.41 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Brest + Menos de 4.5 córners de Brest + Más de 12.5 faltas de Brest + Más de 2.5 goles → prob. 13%, cuota justa 7.73  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 41% · ventaja +29% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Brest + Menos de 4.5 córners de Brest): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 42% · ventaja +29% → 1 u en la banca de simulación  
+
+## Rennes vs Brest — 06/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 8.5 córners de Rennes** @ **1.18** (Unibet) · prob 77% vs casas 78% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.86 - 1.06)  
+1 51% · X 27% · 2 22%  
+1X 78% · X2 49% · 12 73%  
++1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 56%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Rennes ✅❌❌➖❌ | Brest ❌✅✅✅✅  
+• H2H: 20 desde 2010: 10V-7E-3D · 2.8 goles/partido · +2.5 en 50%  
+• Bajas: Rennes: 2 fuera, 3 duda (Adrien Thomasson, Brice Samba); Brest: 0 fuera, 1 duda  
+• Favorito de las casas: Rennes @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.6: total +10.5 43% · Rennes +5.5 58% · Brest +4.5 30%  
+Tarjetas 1.6 - 2.1: total +4.5 31% · Rennes +2.5 22% · Brest +2.5 34%  
+Faltas 12.4 - 14.1: total +24.5 62% · Rennes +12.5 46% · Brest +12.5 63%  
+Tiros a puerta 5.7 - 3.5: total +9.5 45% · Rennes +5.5 50% · Brest +4.5 29%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Brest + Menos de 4.5 córners de Brest → prob. 41%, cuota justa 2.41 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Brest + Menos de 4.5 córners de Brest + Más de 12.5 faltas de Brest + Más de 2.5 goles → prob. 13%, cuota justa 7.73  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 41% · ventaja +29% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Brest + Menos de 4.5 córners de Brest): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 42% · ventaja +29% → 1 u en la banca de simulación  
+
+## Verona vs Palermo — 06/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Más de 8.5 córners** @ **1.45** (Unibet) · prob 64% vs casas 62% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.69 - 1.37)  
+1 35% · X 29% · 2 36%  
+1X 64% · X2 65% · 12 71%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 61%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Verona ✅➖❌❌➖ | Palermo ✅➖❌✅✅  
+• H2H: 6 desde 2014: 1V-1E-4D · 2.5 goles/partido · +2.5 en 50%  
+• Bajas: Verona: 0 fuera, 1 duda; Palermo: 1 fuera, 4 duda (D. Toerset Johnsen)  
+• Favorito de las casas: Verona @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.2: total +9.5 53% · Verona +5.5 49% · Palermo +4.5 40%  
+Tarjetas 2.0 - 2.3: total +4.5 42% · Verona +2.5 32% · Palermo +2.5 39%  
+Faltas 12.7 - 12.2: total +27.5 31% · Verona +13.5 39% · Palermo +13.5 35%  
+Tiros a puerta 5.2 - 4.2: total +8.5 58% · Verona +5.5 41% · Palermo +4.5 40%  
+🧩 Crear apuesta: Menos de 27.5 faltas + Menos de 2.5 tarjetas de Verona + Menos de 4.5 tiros a puerta de Palermo → prob. 30%, cuota justa 3.33 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 27.5 faltas + Menos de 2.5 tarjetas de Verona + Menos de 4.5 tiros a puerta de Palermo + Menos de 4.5 córners de Palermo + Más de 2.5 goles → prob. 10%, cuota justa 9.84  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Palermo + Más de 2.5 goles): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 35% · ventaja +2%  
+
+## Verona vs Palermo — 06/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 10.5 córners** @ **1.54** (Unibet) · prob 58% vs casas 58% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.69 - 1.37)  
+1 35% · X 29% · 2 36%  
+1X 64% · X2 65% · 12 71%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 61%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Verona ✅➖❌❌➖ | Palermo ✅➖❌✅✅  
+• H2H: 6 desde 2014: 1V-1E-4D · 2.5 goles/partido · +2.5 en 50%  
+• Bajas: Verona: 0 fuera, 1 duda; Palermo: 1 fuera, 4 duda (D. Toerset Johnsen)  
+• Favorito de las casas: Verona @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.2: total +9.5 53% · Verona +5.5 49% · Palermo +4.5 40%  
+Tarjetas 2.0 - 2.3: total +4.5 42% · Verona +2.5 32% · Palermo +2.5 39%  
+Faltas 12.7 - 12.2: total +27.5 31% · Verona +13.5 39% · Palermo +13.5 35%  
+Tiros a puerta 5.2 - 4.2: total +8.5 58% · Verona +5.5 41% · Palermo +4.5 40%  
+🧩 Crear apuesta: Menos de 27.5 faltas + Menos de 2.5 tarjetas de Verona + Menos de 4.5 tiros a puerta de Palermo → prob. 30%, cuota justa 3.33 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 27.5 faltas + Menos de 2.5 tarjetas de Verona + Menos de 4.5 tiros a puerta de Palermo + Menos de 4.5 córners de Palermo + Más de 2.5 goles → prob. 10%, cuota justa 9.84  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Palermo + Más de 2.5 goles): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 35% · ventaja +2%  
+
+## Verona vs Palermo — 06/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Verona** @ **1.64** (Unibet) · prob 59% vs casas 55% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.69 - 1.37)  
+1 35% · X 29% · 2 36%  
+1X 64% · X2 65% · 12 71%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 61%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Verona ✅➖❌❌➖ | Palermo ✅➖❌✅✅  
+• H2H: 6 desde 2014: 1V-1E-4D · 2.5 goles/partido · +2.5 en 50%  
+• Bajas: Verona: 0 fuera, 1 duda; Palermo: 1 fuera, 4 duda (D. Toerset Johnsen)  
+• Favorito de las casas: Verona @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.2: total +9.5 53% · Verona +5.5 49% · Palermo +4.5 40%  
+Tarjetas 2.0 - 2.3: total +4.5 42% · Verona +2.5 32% · Palermo +2.5 39%  
+Faltas 12.7 - 12.2: total +27.5 31% · Verona +13.5 39% · Palermo +13.5 35%  
+Tiros a puerta 5.2 - 4.2: total +8.5 58% · Verona +5.5 41% · Palermo +4.5 40%  
+🧩 Crear apuesta: Menos de 27.5 faltas + Menos de 2.5 tarjetas de Verona + Menos de 4.5 tiros a puerta de Palermo → prob. 30%, cuota justa 3.33 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 27.5 faltas + Menos de 2.5 tarjetas de Verona + Menos de 4.5 tiros a puerta de Palermo + Menos de 4.5 córners de Palermo + Más de 2.5 goles → prob. 10%, cuota justa 9.84  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Palermo + Más de 2.5 goles): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 35% · ventaja +2%  
+
+## Verona vs Palermo — 06/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 5.5 córners de Verona** @ **1.56** (Unibet) · prob 54% vs casas 57% · ventaja -16%
+
+- ❌ Valor: ventaja -16% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.69 - 1.37)  
+1 35% · X 29% · 2 36%  
+1X 64% · X2 65% · 12 71%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 61%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Verona ✅➖❌❌➖ | Palermo ✅➖❌✅✅  
+• H2H: 6 desde 2014: 1V-1E-4D · 2.5 goles/partido · +2.5 en 50%  
+• Bajas: Verona: 0 fuera, 1 duda; Palermo: 1 fuera, 4 duda (D. Toerset Johnsen)  
+• Favorito de las casas: Verona @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.2: total +9.5 53% · Verona +5.5 49% · Palermo +4.5 40%  
+Tarjetas 2.0 - 2.3: total +4.5 42% · Verona +2.5 32% · Palermo +2.5 39%  
+Faltas 12.7 - 12.2: total +27.5 31% · Verona +13.5 39% · Palermo +13.5 35%  
+Tiros a puerta 5.2 - 4.2: total +8.5 58% · Verona +5.5 41% · Palermo +4.5 40%  
+🧩 Crear apuesta: Menos de 27.5 faltas + Menos de 2.5 tarjetas de Verona + Menos de 4.5 tiros a puerta de Palermo → prob. 30%, cuota justa 3.33 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 27.5 faltas + Menos de 2.5 tarjetas de Verona + Menos de 4.5 tiros a puerta de Palermo + Menos de 4.5 córners de Palermo + Más de 2.5 goles → prob. 10%, cuota justa 9.84  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Palermo + Más de 2.5 goles): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 35% · ventaja +2%  
+
+## Verona vs Palermo — 06/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Palermo** @ **1.90** (Unibet) · prob 44% vs casas 47% · ventaja -17%
+
+- ❌ Valor: ventaja -17% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.69 - 1.37)  
+1 35% · X 29% · 2 36%  
+1X 64% · X2 65% · 12 71%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 61%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Verona ✅➖❌❌➖ | Palermo ✅➖❌✅✅  
+• H2H: 6 desde 2014: 1V-1E-4D · 2.5 goles/partido · +2.5 en 50%  
+• Bajas: Verona: 0 fuera, 1 duda; Palermo: 1 fuera, 4 duda (D. Toerset Johnsen)  
+• Favorito de las casas: Verona @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.2: total +9.5 53% · Verona +5.5 49% · Palermo +4.5 40%  
+Tarjetas 2.0 - 2.3: total +4.5 42% · Verona +2.5 32% · Palermo +2.5 39%  
+Faltas 12.7 - 12.2: total +27.5 31% · Verona +13.5 39% · Palermo +13.5 35%  
+Tiros a puerta 5.2 - 4.2: total +8.5 58% · Verona +5.5 41% · Palermo +4.5 40%  
+🧩 Crear apuesta: Menos de 27.5 faltas + Menos de 2.5 tarjetas de Verona + Menos de 4.5 tiros a puerta de Palermo → prob. 30%, cuota justa 3.33 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 27.5 faltas + Menos de 2.5 tarjetas de Verona + Menos de 4.5 tiros a puerta de Palermo + Menos de 4.5 córners de Palermo + Más de 2.5 goles → prob. 10%, cuota justa 9.84  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Palermo + Más de 2.5 goles): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 35% · ventaja +2%  
+
+## Verona vs Palermo — 06/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Palermo** @ **1.70** (Unibet) · prob 56% vs casas 53% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.69 - 1.37)  
+1 35% · X 29% · 2 36%  
+1X 64% · X2 65% · 12 71%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 61%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Verona ✅➖❌❌➖ | Palermo ✅➖❌✅✅  
+• H2H: 6 desde 2014: 1V-1E-4D · 2.5 goles/partido · +2.5 en 50%  
+• Bajas: Verona: 0 fuera, 1 duda; Palermo: 1 fuera, 4 duda (D. Toerset Johnsen)  
+• Favorito de las casas: Verona @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.2: total +9.5 53% · Verona +5.5 49% · Palermo +4.5 40%  
+Tarjetas 2.0 - 2.3: total +4.5 42% · Verona +2.5 32% · Palermo +2.5 39%  
+Faltas 12.7 - 12.2: total +27.5 31% · Verona +13.5 39% · Palermo +13.5 35%  
+Tiros a puerta 5.2 - 4.2: total +8.5 58% · Verona +5.5 41% · Palermo +4.5 40%  
+🧩 Crear apuesta: Menos de 27.5 faltas + Menos de 2.5 tarjetas de Verona + Menos de 4.5 tiros a puerta de Palermo → prob. 30%, cuota justa 3.33 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 27.5 faltas + Menos de 2.5 tarjetas de Verona + Menos de 4.5 tiros a puerta de Palermo + Menos de 4.5 córners de Palermo + Más de 2.5 goles → prob. 10%, cuota justa 9.84  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Palermo + Más de 2.5 goles): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 35% · ventaja +2%  
 
 ## Piast Gliwice vs Jagiellonia — 06/12 · 17:30
 
@@ -9364,6 +9667,8 @@ Faltas 11.6 - 11.4: total +21.5 60% · Elversberg +10.5 60% · Stuttgart +10.5 5
 Tiros a puerta 5.0 - 5.4: total +10.5 46% · Elversberg +6.5 25% · Stuttgart +4.5 60%  
 🧩 Crear apuesta: Más de 2.5 goles + Menos de 6.5 tiros a puerta de Elversberg + Menos de 2.5 tarjetas de Elversberg → prob. 39%, cuota justa 2.58 (solo vale si la casa paga más)  
 🚀 Combinada larga: Más de 2.5 goles + Menos de 6.5 tiros a puerta de Elversberg + Menos de 2.5 tarjetas de Elversberg + Menos de 5.5 córners de Elversberg + Más de 10.5 faltas de Elversberg → prob. 16%, cuota justa 6.30  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.43 (producto de piernas) · prob. 39% · ventaja -6%  
+🎯 Simulada (con cuota: Más de 2.5 goles + Menos de 2.5 tarjetas de Elversberg): cuota Unibet aprox. 1.94 (producto de piernas) · prob. 56% · ventaja +8% → 1 u en la banca de simulación  
 
 ## Tottenham vs Arsenal — 06/12 · 17:30
 
@@ -9389,6 +9694,325 @@ Faltas 14.0 - 10.3: total +23.5 54% · Tottenham +11.5 73% · Arsenal +12.5 25%
 Tiros a puerta 3.7 - 4.4: total +9.5 31% · Tottenham +5.5 18% · Arsenal +4.5 45%  
 🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Tottenham + Menos de 12.5 faltas de Arsenal + Menos de 2.5 tarjetas de Arsenal → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 5.5 tiros a puerta de Tottenham + Menos de 12.5 faltas de Arsenal + Menos de 2.5 tarjetas de Arsenal + Menos de 5.5 córners de Tottenham → prob. 28%, cuota justa 3.51  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Tottenham + Menos de 2.5 tarjetas de Arsenal): cuota Unibet aprox. 1.62 (producto de piernas) · prob. 56% · ventaja -9%  
+
+## Elversberg vs Stuttgart — 06/12 · 17:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 8.5 córners** @ **1.36** (Unibet) · prob 68% vs casas 68% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.01 - 1.96)  
+1 31% · X 28% · 2 42%  
+1X 58% · X2 69% · 12 72%  
++1.5 91% · +2.5 76% · +3.5 56% · Ambos marcan 75%  
+Marcadores: 1-1 8% · 2-1 7% · 2-2 7% · 1-2 7%  
+🔎 **Claves**  
+• Forma: Elversberg ❌✅❌❌❌ | Stuttgart ❌✅✅➖➖  
+• H2H: sin precedentes  
+• Bajas: Elversberg: 1 fuera, 1 duda (Nicholas Mickelson); Stuttgart: 1 fuera, 1 duda (Jeremy Arevalo)  
+• Favorito de las casas: Stuttgart @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 5.5: total +10.5 46% · Elversberg +5.5 35% · Stuttgart +4.5 60%  
+Tarjetas 1.8 - 1.9: total +3.5 49% · Elversberg +2.5 26% · Stuttgart +2.5 29%  
+Faltas 11.6 - 11.4: total +21.5 60% · Elversberg +10.5 60% · Stuttgart +10.5 58%  
+Tiros a puerta 5.0 - 5.4: total +10.5 46% · Elversberg +6.5 25% · Stuttgart +4.5 60%  
+🧩 Crear apuesta: Más de 2.5 goles + Menos de 6.5 tiros a puerta de Elversberg + Menos de 2.5 tarjetas de Elversberg → prob. 39%, cuota justa 2.58 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 2.5 goles + Menos de 6.5 tiros a puerta de Elversberg + Menos de 2.5 tarjetas de Elversberg + Menos de 5.5 córners de Elversberg + Más de 10.5 faltas de Elversberg → prob. 16%, cuota justa 6.30  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.43 (producto de piernas) · prob. 39% · ventaja -6%  
+🎯 Simulada (con cuota: Más de 2.5 goles + Menos de 2.5 tarjetas de Elversberg): cuota Unibet aprox. 1.94 (producto de piernas) · prob. 56% · ventaja +8% → 1 u en la banca de simulación  
+
+## Elversberg vs Stuttgart — 06/12 · 17:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 13.5 córners** @ **1.16** (Unibet) · prob 81% vs casas 79% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.01 - 1.96)  
+1 31% · X 28% · 2 42%  
+1X 58% · X2 69% · 12 72%  
++1.5 91% · +2.5 76% · +3.5 56% · Ambos marcan 75%  
+Marcadores: 1-1 8% · 2-1 7% · 2-2 7% · 1-2 7%  
+🔎 **Claves**  
+• Forma: Elversberg ❌✅❌❌❌ | Stuttgart ❌✅✅➖➖  
+• H2H: sin precedentes  
+• Bajas: Elversberg: 1 fuera, 1 duda (Nicholas Mickelson); Stuttgart: 1 fuera, 1 duda (Jeremy Arevalo)  
+• Favorito de las casas: Stuttgart @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 5.5: total +10.5 46% · Elversberg +5.5 35% · Stuttgart +4.5 60%  
+Tarjetas 1.8 - 1.9: total +3.5 49% · Elversberg +2.5 26% · Stuttgart +2.5 29%  
+Faltas 11.6 - 11.4: total +21.5 60% · Elversberg +10.5 60% · Stuttgart +10.5 58%  
+Tiros a puerta 5.0 - 5.4: total +10.5 46% · Elversberg +6.5 25% · Stuttgart +4.5 60%  
+🧩 Crear apuesta: Más de 2.5 goles + Menos de 6.5 tiros a puerta de Elversberg + Menos de 2.5 tarjetas de Elversberg → prob. 39%, cuota justa 2.58 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 2.5 goles + Menos de 6.5 tiros a puerta de Elversberg + Menos de 2.5 tarjetas de Elversberg + Menos de 5.5 córners de Elversberg + Más de 10.5 faltas de Elversberg → prob. 16%, cuota justa 6.30  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.43 (producto de piernas) · prob. 39% · ventaja -6%  
+🎯 Simulada (con cuota: Más de 2.5 goles + Menos de 2.5 tarjetas de Elversberg): cuota Unibet aprox. 1.94 (producto de piernas) · prob. 56% · ventaja +8% → 1 u en la banca de simulación  
+
+## Elversberg vs Stuttgart — 06/12 · 17:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 3.5 córners de Stuttgart** @ **1.25** (Unibet) · prob 74% vs casas 73% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.01 - 1.96)  
+1 31% · X 28% · 2 42%  
+1X 58% · X2 69% · 12 72%  
++1.5 91% · +2.5 76% · +3.5 56% · Ambos marcan 75%  
+Marcadores: 1-1 8% · 2-1 7% · 2-2 7% · 1-2 7%  
+🔎 **Claves**  
+• Forma: Elversberg ❌✅❌❌❌ | Stuttgart ❌✅✅➖➖  
+• H2H: sin precedentes  
+• Bajas: Elversberg: 1 fuera, 1 duda (Nicholas Mickelson); Stuttgart: 1 fuera, 1 duda (Jeremy Arevalo)  
+• Favorito de las casas: Stuttgart @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 5.5: total +10.5 46% · Elversberg +5.5 35% · Stuttgart +4.5 60%  
+Tarjetas 1.8 - 1.9: total +3.5 49% · Elversberg +2.5 26% · Stuttgart +2.5 29%  
+Faltas 11.6 - 11.4: total +21.5 60% · Elversberg +10.5 60% · Stuttgart +10.5 58%  
+Tiros a puerta 5.0 - 5.4: total +10.5 46% · Elversberg +6.5 25% · Stuttgart +4.5 60%  
+🧩 Crear apuesta: Más de 2.5 goles + Menos de 6.5 tiros a puerta de Elversberg + Menos de 2.5 tarjetas de Elversberg → prob. 39%, cuota justa 2.58 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 2.5 goles + Menos de 6.5 tiros a puerta de Elversberg + Menos de 2.5 tarjetas de Elversberg + Menos de 5.5 córners de Elversberg + Más de 10.5 faltas de Elversberg → prob. 16%, cuota justa 6.30  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.43 (producto de piernas) · prob. 39% · ventaja -6%  
+🎯 Simulada (con cuota: Más de 2.5 goles + Menos de 2.5 tarjetas de Elversberg): cuota Unibet aprox. 1.94 (producto de piernas) · prob. 56% · ventaja +8% → 1 u en la banca de simulación  
+
+## Elversberg vs Stuttgart — 06/12 · 17:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 7.5 córners de Stuttgart** @ **1.22** (Unibet) · prob 76% vs casas 75% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.01 - 1.96)  
+1 31% · X 28% · 2 42%  
+1X 58% · X2 69% · 12 72%  
++1.5 91% · +2.5 76% · +3.5 56% · Ambos marcan 75%  
+Marcadores: 1-1 8% · 2-1 7% · 2-2 7% · 1-2 7%  
+🔎 **Claves**  
+• Forma: Elversberg ❌✅❌❌❌ | Stuttgart ❌✅✅➖➖  
+• H2H: sin precedentes  
+• Bajas: Elversberg: 1 fuera, 1 duda (Nicholas Mickelson); Stuttgart: 1 fuera, 1 duda (Jeremy Arevalo)  
+• Favorito de las casas: Stuttgart @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 5.5: total +10.5 46% · Elversberg +5.5 35% · Stuttgart +4.5 60%  
+Tarjetas 1.8 - 1.9: total +3.5 49% · Elversberg +2.5 26% · Stuttgart +2.5 29%  
+Faltas 11.6 - 11.4: total +21.5 60% · Elversberg +10.5 60% · Stuttgart +10.5 58%  
+Tiros a puerta 5.0 - 5.4: total +10.5 46% · Elversberg +6.5 25% · Stuttgart +4.5 60%  
+🧩 Crear apuesta: Más de 2.5 goles + Menos de 6.5 tiros a puerta de Elversberg + Menos de 2.5 tarjetas de Elversberg → prob. 39%, cuota justa 2.58 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 2.5 goles + Menos de 6.5 tiros a puerta de Elversberg + Menos de 2.5 tarjetas de Elversberg + Menos de 5.5 córners de Elversberg + Más de 10.5 faltas de Elversberg → prob. 16%, cuota justa 6.30  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.43 (producto de piernas) · prob. 39% · ventaja -6%  
+🎯 Simulada (con cuota: Más de 2.5 goles + Menos de 2.5 tarjetas de Elversberg): cuota Unibet aprox. 1.94 (producto de piernas) · prob. 56% · ventaja +8% → 1 u en la banca de simulación  
+
+## Elversberg vs Stuttgart — 06/12 · 17:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 3.5 córners de Elversberg** @ **1.44** (Unibet) · prob 65% vs casas 64% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.01 - 1.96)  
+1 31% · X 28% · 2 42%  
+1X 58% · X2 69% · 12 72%  
++1.5 91% · +2.5 76% · +3.5 56% · Ambos marcan 75%  
+Marcadores: 1-1 8% · 2-1 7% · 2-2 7% · 1-2 7%  
+🔎 **Claves**  
+• Forma: Elversberg ❌✅❌❌❌ | Stuttgart ❌✅✅➖➖  
+• H2H: sin precedentes  
+• Bajas: Elversberg: 1 fuera, 1 duda (Nicholas Mickelson); Stuttgart: 1 fuera, 1 duda (Jeremy Arevalo)  
+• Favorito de las casas: Stuttgart @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 5.5: total +10.5 46% · Elversberg +5.5 35% · Stuttgart +4.5 60%  
+Tarjetas 1.8 - 1.9: total +3.5 49% · Elversberg +2.5 26% · Stuttgart +2.5 29%  
+Faltas 11.6 - 11.4: total +21.5 60% · Elversberg +10.5 60% · Stuttgart +10.5 58%  
+Tiros a puerta 5.0 - 5.4: total +10.5 46% · Elversberg +6.5 25% · Stuttgart +4.5 60%  
+🧩 Crear apuesta: Más de 2.5 goles + Menos de 6.5 tiros a puerta de Elversberg + Menos de 2.5 tarjetas de Elversberg → prob. 39%, cuota justa 2.58 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 2.5 goles + Menos de 6.5 tiros a puerta de Elversberg + Menos de 2.5 tarjetas de Elversberg + Menos de 5.5 córners de Elversberg + Más de 10.5 faltas de Elversberg → prob. 16%, cuota justa 6.30  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.43 (producto de piernas) · prob. 39% · ventaja -6%  
+🎯 Simulada (con cuota: Más de 2.5 goles + Menos de 2.5 tarjetas de Elversberg): cuota Unibet aprox. 1.94 (producto de piernas) · prob. 56% · ventaja +8% → 1 u en la banca de simulación  
+
+## Elversberg vs Stuttgart — 06/12 · 17:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 7.5 córners de Elversberg** @ **1.12** (Unibet) · prob 83% vs casas 82% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.01 - 1.96)  
+1 31% · X 28% · 2 42%  
+1X 58% · X2 69% · 12 72%  
++1.5 91% · +2.5 76% · +3.5 56% · Ambos marcan 75%  
+Marcadores: 1-1 8% · 2-1 7% · 2-2 7% · 1-2 7%  
+🔎 **Claves**  
+• Forma: Elversberg ❌✅❌❌❌ | Stuttgart ❌✅✅➖➖  
+• H2H: sin precedentes  
+• Bajas: Elversberg: 1 fuera, 1 duda (Nicholas Mickelson); Stuttgart: 1 fuera, 1 duda (Jeremy Arevalo)  
+• Favorito de las casas: Stuttgart @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 5.5: total +10.5 46% · Elversberg +5.5 35% · Stuttgart +4.5 60%  
+Tarjetas 1.8 - 1.9: total +3.5 49% · Elversberg +2.5 26% · Stuttgart +2.5 29%  
+Faltas 11.6 - 11.4: total +21.5 60% · Elversberg +10.5 60% · Stuttgart +10.5 58%  
+Tiros a puerta 5.0 - 5.4: total +10.5 46% · Elversberg +6.5 25% · Stuttgart +4.5 60%  
+🧩 Crear apuesta: Más de 2.5 goles + Menos de 6.5 tiros a puerta de Elversberg + Menos de 2.5 tarjetas de Elversberg → prob. 39%, cuota justa 2.58 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 2.5 goles + Menos de 6.5 tiros a puerta de Elversberg + Menos de 2.5 tarjetas de Elversberg + Menos de 5.5 córners de Elversberg + Más de 10.5 faltas de Elversberg → prob. 16%, cuota justa 6.30  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.43 (producto de piernas) · prob. 39% · ventaja -6%  
+🎯 Simulada (con cuota: Más de 2.5 goles + Menos de 2.5 tarjetas de Elversberg): cuota Unibet aprox. 1.94 (producto de piernas) · prob. 56% · ventaja +8% → 1 u en la banca de simulación  
+
+## Tottenham vs Arsenal — 06/12 · 17:30
+
+👀 candidata · 🏴 Premier League · **Más de 10.5 córners** @ **2.23** (Unibet) · prob 44% vs casas 41% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.96 - 1.70)  
+1 21% · X 26% · 2 53%  
+1X 47% · X2 79% · 12 74%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 0-1 11% · 0-2 10% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Tottenham ✅❌✅✅➖ | Arsenal ✅✅➖➖➖  
+• H2H: 42 desde 2005: 10V-13E-19D · 3.3 goles/partido · +2.5 en 64%  
+• Bajas: Tottenham: 4 fuera, 0 duda (Mathys Tel, Savio, Wilson Odobert); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)  
+• Favorito de las casas: Arsenal @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.2: total +10.5 46% · Tottenham +5.5 41% · Arsenal +4.5 55%  
+Tarjetas 2.3 - 2.0: total +4.5 42% · Tottenham +2.5 40% · Arsenal +2.5 32%  
+Faltas 14.0 - 10.3: total +23.5 54% · Tottenham +11.5 73% · Arsenal +12.5 25%  
+Tiros a puerta 3.7 - 4.4: total +9.5 31% · Tottenham +5.5 18% · Arsenal +4.5 45%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Tottenham + Menos de 12.5 faltas de Arsenal + Menos de 2.5 tarjetas de Arsenal → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Tottenham + Menos de 12.5 faltas de Arsenal + Menos de 2.5 tarjetas de Arsenal + Menos de 5.5 córners de Tottenham → prob. 28%, cuota justa 3.51  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Tottenham + Menos de 2.5 tarjetas de Arsenal): cuota Unibet aprox. 1.62 (producto de piernas) · prob. 56% · ventaja -9%  
+
+## Tottenham vs Arsenal — 06/12 · 17:30
+
+👀 candidata · 🏴 Premier League · **Menos de 13.5 córners** @ **1.11** (Unibet) · prob 82% vs casas 82% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.96 - 1.70)  
+1 21% · X 26% · 2 53%  
+1X 47% · X2 79% · 12 74%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 0-1 11% · 0-2 10% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Tottenham ✅❌✅✅➖ | Arsenal ✅✅➖➖➖  
+• H2H: 42 desde 2005: 10V-13E-19D · 3.3 goles/partido · +2.5 en 64%  
+• Bajas: Tottenham: 4 fuera, 0 duda (Mathys Tel, Savio, Wilson Odobert); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)  
+• Favorito de las casas: Arsenal @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.2: total +10.5 46% · Tottenham +5.5 41% · Arsenal +4.5 55%  
+Tarjetas 2.3 - 2.0: total +4.5 42% · Tottenham +2.5 40% · Arsenal +2.5 32%  
+Faltas 14.0 - 10.3: total +23.5 54% · Tottenham +11.5 73% · Arsenal +12.5 25%  
+Tiros a puerta 3.7 - 4.4: total +9.5 31% · Tottenham +5.5 18% · Arsenal +4.5 45%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Tottenham + Menos de 12.5 faltas de Arsenal + Menos de 2.5 tarjetas de Arsenal → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Tottenham + Menos de 12.5 faltas de Arsenal + Menos de 2.5 tarjetas de Arsenal + Menos de 5.5 córners de Tottenham → prob. 28%, cuota justa 3.51  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Tottenham + Menos de 2.5 tarjetas de Arsenal): cuota Unibet aprox. 1.62 (producto de piernas) · prob. 56% · ventaja -9%  
+
+## Tottenham vs Arsenal — 06/12 · 17:30
+
+👀 candidata · 🏴 Premier League · **Más de 5.5 córners de Tottenham** @ **2.60** (Unibet) · prob 38% vs casas 36% · ventaja -0%
+
+- ❌ Valor: ventaja -0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.96 - 1.70)  
+1 21% · X 26% · 2 53%  
+1X 47% · X2 79% · 12 74%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 0-1 11% · 0-2 10% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Tottenham ✅❌✅✅➖ | Arsenal ✅✅➖➖➖  
+• H2H: 42 desde 2005: 10V-13E-19D · 3.3 goles/partido · +2.5 en 64%  
+• Bajas: Tottenham: 4 fuera, 0 duda (Mathys Tel, Savio, Wilson Odobert); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)  
+• Favorito de las casas: Arsenal @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.2: total +10.5 46% · Tottenham +5.5 41% · Arsenal +4.5 55%  
+Tarjetas 2.3 - 2.0: total +4.5 42% · Tottenham +2.5 40% · Arsenal +2.5 32%  
+Faltas 14.0 - 10.3: total +23.5 54% · Tottenham +11.5 73% · Arsenal +12.5 25%  
+Tiros a puerta 3.7 - 4.4: total +9.5 31% · Tottenham +5.5 18% · Arsenal +4.5 45%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Tottenham + Menos de 12.5 faltas de Arsenal + Menos de 2.5 tarjetas de Arsenal → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Tottenham + Menos de 12.5 faltas de Arsenal + Menos de 2.5 tarjetas de Arsenal + Menos de 5.5 córners de Tottenham → prob. 28%, cuota justa 3.51  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Tottenham + Menos de 2.5 tarjetas de Arsenal): cuota Unibet aprox. 1.62 (producto de piernas) · prob. 56% · ventaja -9%  
+
+## Tottenham vs Arsenal — 06/12 · 17:30
+
+👀 candidata · 🏴 Premier League · **Menos de 8.5 córners de Tottenham** @ **1.04** (Unibet) · prob 87% vs casas 87% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.96 - 1.70)  
+1 21% · X 26% · 2 53%  
+1X 47% · X2 79% · 12 74%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 0-1 11% · 0-2 10% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Tottenham ✅❌✅✅➖ | Arsenal ✅✅➖➖➖  
+• H2H: 42 desde 2005: 10V-13E-19D · 3.3 goles/partido · +2.5 en 64%  
+• Bajas: Tottenham: 4 fuera, 0 duda (Mathys Tel, Savio, Wilson Odobert); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)  
+• Favorito de las casas: Arsenal @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.2: total +10.5 46% · Tottenham +5.5 41% · Arsenal +4.5 55%  
+Tarjetas 2.3 - 2.0: total +4.5 42% · Tottenham +2.5 40% · Arsenal +2.5 32%  
+Faltas 14.0 - 10.3: total +23.5 54% · Tottenham +11.5 73% · Arsenal +12.5 25%  
+Tiros a puerta 3.7 - 4.4: total +9.5 31% · Tottenham +5.5 18% · Arsenal +4.5 45%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Tottenham + Menos de 12.5 faltas de Arsenal + Menos de 2.5 tarjetas de Arsenal → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Tottenham + Menos de 12.5 faltas de Arsenal + Menos de 2.5 tarjetas de Arsenal + Menos de 5.5 córners de Tottenham → prob. 28%, cuota justa 3.51  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Tottenham + Menos de 2.5 tarjetas de Arsenal): cuota Unibet aprox. 1.62 (producto de piernas) · prob. 56% · ventaja -9%  
+
+## Tottenham vs Arsenal — 06/12 · 17:30
+
+👀 candidata · 🏴 Premier League · **Más de 2.5 córners de Arsenal** @ **1.13** (Unibet) · prob 82% vs casas 81% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.96 - 1.70)  
+1 21% · X 26% · 2 53%  
+1X 47% · X2 79% · 12 74%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 0-1 11% · 0-2 10% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Tottenham ✅❌✅✅➖ | Arsenal ✅✅➖➖➖  
+• H2H: 42 desde 2005: 10V-13E-19D · 3.3 goles/partido · +2.5 en 64%  
+• Bajas: Tottenham: 4 fuera, 0 duda (Mathys Tel, Savio, Wilson Odobert); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)  
+• Favorito de las casas: Arsenal @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.2: total +10.5 46% · Tottenham +5.5 41% · Arsenal +4.5 55%  
+Tarjetas 2.3 - 2.0: total +4.5 42% · Tottenham +2.5 40% · Arsenal +2.5 32%  
+Faltas 14.0 - 10.3: total +23.5 54% · Tottenham +11.5 73% · Arsenal +12.5 25%  
+Tiros a puerta 3.7 - 4.4: total +9.5 31% · Tottenham +5.5 18% · Arsenal +4.5 45%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Tottenham + Menos de 12.5 faltas de Arsenal + Menos de 2.5 tarjetas de Arsenal → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Tottenham + Menos de 12.5 faltas de Arsenal + Menos de 2.5 tarjetas de Arsenal + Menos de 5.5 córners de Tottenham → prob. 28%, cuota justa 3.51  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Tottenham + Menos de 2.5 tarjetas de Arsenal): cuota Unibet aprox. 1.62 (producto de piernas) · prob. 56% · ventaja -9%  
+
+## Tottenham vs Arsenal — 06/12 · 17:30
+
+👀 candidata · 🏴 Premier League · **Menos de 6.5 córners de Arsenal** @ **1.32** (Unibet) · prob 71% vs casas 70% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.96 - 1.70)  
+1 21% · X 26% · 2 53%  
+1X 47% · X2 79% · 12 74%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 0-1 11% · 0-2 10% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Tottenham ✅❌✅✅➖ | Arsenal ✅✅➖➖➖  
+• H2H: 42 desde 2005: 10V-13E-19D · 3.3 goles/partido · +2.5 en 64%  
+• Bajas: Tottenham: 4 fuera, 0 duda (Mathys Tel, Savio, Wilson Odobert); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)  
+• Favorito de las casas: Arsenal @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.2: total +10.5 46% · Tottenham +5.5 41% · Arsenal +4.5 55%  
+Tarjetas 2.3 - 2.0: total +4.5 42% · Tottenham +2.5 40% · Arsenal +2.5 32%  
+Faltas 14.0 - 10.3: total +23.5 54% · Tottenham +11.5 73% · Arsenal +12.5 25%  
+Tiros a puerta 3.7 - 4.4: total +9.5 31% · Tottenham +5.5 18% · Arsenal +4.5 45%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Tottenham + Menos de 12.5 faltas de Arsenal + Menos de 2.5 tarjetas de Arsenal → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Tottenham + Menos de 12.5 faltas de Arsenal + Menos de 2.5 tarjetas de Arsenal + Menos de 5.5 córners de Tottenham → prob. 28%, cuota justa 3.51  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Tottenham + Menos de 2.5 tarjetas de Arsenal): cuota Unibet aprox. 1.62 (producto de piernas) · prob. 56% · ventaja -9%  
 
 ## Horsens vs FC Copenhagen — 06/12 · 18:00
 
