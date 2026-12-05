@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 05/12/2026 04:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Chiba vs Kashima Antlers — 05/12 · 05:00
-
-👀 candidata · 🇯🇵 J1 League · **Gana Kashima Antlers** @ **1.61** (Bet365) · prob 58% vs casas 58% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.17 - 1.41)  
-1 29% · X 28% · 2 43%  
-1X 57% · X2 71% · 12 72%  
-+1.5 73% · +2.5 48% · +3.5 26% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Chiba ✅✅✅❌❌ | Kashima Antlers ❌✅❌➖➖  
-• H2H: sin precedentes  
-• Bajas: Chiba: sin bajas; Kashima Antlers: sin bajas  
-• Favorito de las casas: Kashima Antlers @ 1.61  
+Actualizado 05/12/2026 05:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Urawa Reds vs Nagoya Grampus — 05/12 · 06:00
 

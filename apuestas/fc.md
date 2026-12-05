@@ -1,23 +1,23 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 05/12/2026 04:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 05:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Nightxx vs Kavviro — 05/12 · 04:47
+## Nightxx vs tizzy — 05/12 · 05:23
 
-👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Gana Kavviro** @ **1.94** (Unibet) · prob 57% vs casas 45% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Gana tizzy** @ **1.76** (Unibet) · prob 63% vs casas 50% · ventaja +11%
 
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 92.258 partidos)  
-Goles esperados: Nightxx 2.33 · Kavviro 3.14  
-Ganador: Nightxx 25% · empate 19% · Kavviro 57%  
-Total: más de 5.5 goles 47% · menos 53%  
-Hándicap Kavviro: −1.5 38% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 92.280 partidos)  
+Goles esperados: Nightxx 2.90 · tizzy 4.50  
+Ganador: Nightxx 22% · empate 15% · tizzy 63%  
+Total: más de 7.5 goles 46% · menos 54%  
+Hándicap tizzy: −1.5 51% · −2.5 36%  
 🔎 **Claves**  
-• Forma: Nightxx ❌✅❌✅➖ | Kavviro ✅✅✅❌✅  
-• Partidos: Nightxx 1291 | Kavviro 1332  
+• Forma: Nightxx ❌✅➖✅❌ | tizzy ✅✅➖✅✅  
+• Partidos: Nightxx 1293 | tizzy 738  
 • Liga: Club World Cup  
-• Unibet: 1 2.55 · X 4.20 · 2 1.94 (sin margen 34%/21%/45%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.94 (+10%) · Paf España 1.94 (+10%)  
+• Unibet: 1 2.55 · X 5.60 · 2 1.76 (sin margen 34%/16%/50%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.76 (+11%) · Paf España 1.76 (+11%)  
 
