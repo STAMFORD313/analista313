@@ -5546,5 +5546,54 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261205142108732839",
+  "creada": "2026-12-05 14:21:08.732883+00:00",
+  "titulo": "Barrido · Combinada cuota 37.7",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-12-05 14:40:00+00:00",
+    "home": "Al-Riyadh",
+    "away": "Al-Hazem",
+    "txt": "Gana Al-Riyadh",
+    "odds": 2.59,
+    "p": 0.4463
+   },
+   {
+    "code": null,
+    "start": "2026-12-06 11:00:00+00:00",
+    "home": "Ceares",
+    "away": "Praviano",
+    "txt": "Gana Praviano",
+    "odds": 2.4,
+    "p": 0.4631
+   },
+   {
+    "code": null,
+    "start": "2026-12-06 11:00:00+00:00",
+    "home": "Burgos Promesas",
+    "away": "Guijuelo",
+    "txt": "Gana Burgos Promesas",
+    "odds": 2.38,
+    "p": 0.4451
+   },
+   {
+    "code": "E0",
+    "start": "2026-12-06 14:00:00+00:00",
+    "home": "Newcastle United",
+    "away": "Sunderland",
+    "txt": "Menos de 4.5 tarjetas",
+    "odds": 2.55,
+    "p": 0.413392347060611
+   }
+  ],
+  "odds": 37.72,
+  "p": 0.038029594493724325,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
