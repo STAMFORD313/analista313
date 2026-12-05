@@ -1,759 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 05/12/2026 15:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Augsburg vs FC Koln — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Gana Augsburg** @ **2.05** (Betfred) · prob 48% vs casas 48% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.53 - 1.11)  
-1 53% · X 27% · 2 21%  
-1X 79% · X2 47% · 12 73%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Augsburg ➖❌❌✅✅ | FC Koln ➖➖❌➖✅  
-• H2H: 26 desde 2006: 8V-10E-8D · 2.4 goles/partido · +2.5 en 42%  
-• Bajas: Augsburg: 3 fuera, 5 duda (Manuel Baum, Kristijan Jakic, Kristijan Jakic); FC Koln: 3 fuera, 3 duda (A. Castro-Montes, Jusuf Gazibegovic, Timo Huebers)  
-• Favorito de las casas: Augsburg @ 2.05  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.3: total +10.5 44% · Augsburg +5.5 50% · FC Koln +4.5 42%  
-Tarjetas 1.8 - 2.1: total +3.5 53% · Augsburg +2.5 27% · FC Koln +2.5 34%  
-Faltas 8.7 - 9.2: total +21.5 20% · Augsburg +10.5 26% · FC Koln +10.5 32%  
-Tiros a puerta 6.0 - 4.1: total +10.5 43% · Augsburg +6.5 39% · FC Koln +4.5 39%  
-🧩 Crear apuesta: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Augsburg + Menos de 4.5 tiros a puerta de FC Koln → prob. 37%, cuota justa 2.71 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Augsburg + Menos de 4.5 tiros a puerta de FC Koln + Menos de 4.5 córners de FC Koln → prob. 23%, cuota justa 4.30  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Augsburg + Menos de 4.5 tiros a puerta de FC Koln + Menos de 4.5 córners de FC Koln): cuota Unibet aprox. 4.78 (producto de piernas) · prob. 29% · ventaja +37% → 1 u en la banca de simulación  
-
-## Augsburg vs FC Koln — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Más de 7.5 córners** @ **1.24** (Unibet) · prob 76% vs casas 74% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.53 - 1.11)  
-1 53% · X 27% · 2 21%  
-1X 79% · X2 47% · 12 73%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Augsburg ➖❌❌✅✅ | FC Koln ➖➖❌➖✅  
-• H2H: 26 desde 2006: 8V-10E-8D · 2.4 goles/partido · +2.5 en 42%  
-• Bajas: Augsburg: 3 fuera, 5 duda (Manuel Baum, Kristijan Jakic, Kristijan Jakic); FC Koln: 3 fuera, 3 duda (A. Castro-Montes, Jusuf Gazibegovic, Timo Huebers)  
-• Favorito de las casas: Augsburg @ 2.05  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.3: total +10.5 44% · Augsburg +5.5 50% · FC Koln +4.5 42%  
-Tarjetas 1.8 - 2.1: total +3.5 53% · Augsburg +2.5 27% · FC Koln +2.5 34%  
-Faltas 8.7 - 9.2: total +21.5 20% · Augsburg +10.5 26% · FC Koln +10.5 32%  
-Tiros a puerta 6.0 - 4.1: total +10.5 43% · Augsburg +6.5 39% · FC Koln +4.5 39%  
-🧩 Crear apuesta: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Augsburg + Menos de 4.5 tiros a puerta de FC Koln → prob. 37%, cuota justa 2.71 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Augsburg + Menos de 4.5 tiros a puerta de FC Koln + Menos de 4.5 córners de FC Koln → prob. 23%, cuota justa 4.30  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Augsburg + Menos de 4.5 tiros a puerta de FC Koln + Menos de 4.5 córners de FC Koln): cuota Unibet aprox. 4.78 (producto de piernas) · prob. 29% · ventaja +37% → 1 u en la banca de simulación  
-
-## Augsburg vs FC Koln — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Menos de 12.5 córners** @ **1.24** (Unibet) · prob 75% vs casas 74% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.53 - 1.11)  
-1 53% · X 27% · 2 21%  
-1X 79% · X2 47% · 12 73%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Augsburg ➖❌❌✅✅ | FC Koln ➖➖❌➖✅  
-• H2H: 26 desde 2006: 8V-10E-8D · 2.4 goles/partido · +2.5 en 42%  
-• Bajas: Augsburg: 3 fuera, 5 duda (Manuel Baum, Kristijan Jakic, Kristijan Jakic); FC Koln: 3 fuera, 3 duda (A. Castro-Montes, Jusuf Gazibegovic, Timo Huebers)  
-• Favorito de las casas: Augsburg @ 2.05  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.3: total +10.5 44% · Augsburg +5.5 50% · FC Koln +4.5 42%  
-Tarjetas 1.8 - 2.1: total +3.5 53% · Augsburg +2.5 27% · FC Koln +2.5 34%  
-Faltas 8.7 - 9.2: total +21.5 20% · Augsburg +10.5 26% · FC Koln +10.5 32%  
-Tiros a puerta 6.0 - 4.1: total +10.5 43% · Augsburg +6.5 39% · FC Koln +4.5 39%  
-🧩 Crear apuesta: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Augsburg + Menos de 4.5 tiros a puerta de FC Koln → prob. 37%, cuota justa 2.71 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Augsburg + Menos de 4.5 tiros a puerta de FC Koln + Menos de 4.5 córners de FC Koln → prob. 23%, cuota justa 4.30  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Augsburg + Menos de 4.5 tiros a puerta de FC Koln + Menos de 4.5 córners de FC Koln): cuota Unibet aprox. 4.78 (producto de piernas) · prob. 29% · ventaja +37% → 1 u en la banca de simulación  
-
-## Augsburg vs FC Koln — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Más de 2.5 córners de FC Koln** @ **1.16** (Unibet) · prob 77% vs casas 78% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.53 - 1.11)  
-1 53% · X 27% · 2 21%  
-1X 79% · X2 47% · 12 73%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Augsburg ➖❌❌✅✅ | FC Koln ➖➖❌➖✅  
-• H2H: 26 desde 2006: 8V-10E-8D · 2.4 goles/partido · +2.5 en 42%  
-• Bajas: Augsburg: 3 fuera, 5 duda (Manuel Baum, Kristijan Jakic, Kristijan Jakic); FC Koln: 3 fuera, 3 duda (A. Castro-Montes, Jusuf Gazibegovic, Timo Huebers)  
-• Favorito de las casas: Augsburg @ 2.05  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.3: total +10.5 44% · Augsburg +5.5 50% · FC Koln +4.5 42%  
-Tarjetas 1.8 - 2.1: total +3.5 53% · Augsburg +2.5 27% · FC Koln +2.5 34%  
-Faltas 8.7 - 9.2: total +21.5 20% · Augsburg +10.5 26% · FC Koln +10.5 32%  
-Tiros a puerta 6.0 - 4.1: total +10.5 43% · Augsburg +6.5 39% · FC Koln +4.5 39%  
-🧩 Crear apuesta: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Augsburg + Menos de 4.5 tiros a puerta de FC Koln → prob. 37%, cuota justa 2.71 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Augsburg + Menos de 4.5 tiros a puerta de FC Koln + Menos de 4.5 córners de FC Koln → prob. 23%, cuota justa 4.30  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Augsburg + Menos de 4.5 tiros a puerta de FC Koln + Menos de 4.5 córners de FC Koln): cuota Unibet aprox. 4.78 (producto de piernas) · prob. 29% · ventaja +37% → 1 u en la banca de simulación  
-
-## Augsburg vs FC Koln — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Menos de 3.5 córners de FC Koln** @ **2.65** (Unibet) · prob 38% vs casas 35% · ventaja +1%
-
-- ❌ Valor: ventaja +1% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.53 - 1.11)  
-1 53% · X 27% · 2 21%  
-1X 79% · X2 47% · 12 73%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Augsburg ➖❌❌✅✅ | FC Koln ➖➖❌➖✅  
-• H2H: 26 desde 2006: 8V-10E-8D · 2.4 goles/partido · +2.5 en 42%  
-• Bajas: Augsburg: 3 fuera, 5 duda (Manuel Baum, Kristijan Jakic, Kristijan Jakic); FC Koln: 3 fuera, 3 duda (A. Castro-Montes, Jusuf Gazibegovic, Timo Huebers)  
-• Favorito de las casas: Augsburg @ 2.05  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.3: total +10.5 44% · Augsburg +5.5 50% · FC Koln +4.5 42%  
-Tarjetas 1.8 - 2.1: total +3.5 53% · Augsburg +2.5 27% · FC Koln +2.5 34%  
-Faltas 8.7 - 9.2: total +21.5 20% · Augsburg +10.5 26% · FC Koln +10.5 32%  
-Tiros a puerta 6.0 - 4.1: total +10.5 43% · Augsburg +6.5 39% · FC Koln +4.5 39%  
-🧩 Crear apuesta: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Augsburg + Menos de 4.5 tiros a puerta de FC Koln → prob. 37%, cuota justa 2.71 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Augsburg + Menos de 4.5 tiros a puerta de FC Koln + Menos de 4.5 córners de FC Koln → prob. 23%, cuota justa 4.30  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Augsburg + Menos de 4.5 tiros a puerta de FC Koln + Menos de 4.5 córners de FC Koln): cuota Unibet aprox. 4.78 (producto de piernas) · prob. 29% · ventaja +37% → 1 u en la banca de simulación  
-
-## Augsburg vs FC Koln — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Más de 6.5 córners de Augsburg** @ **2.95** (Unibet) · prob 34% vs casas 31% · ventaja +1%
-
-- ❌ Valor: ventaja +1% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.53 - 1.11)  
-1 53% · X 27% · 2 21%  
-1X 79% · X2 47% · 12 73%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Augsburg ➖❌❌✅✅ | FC Koln ➖➖❌➖✅  
-• H2H: 26 desde 2006: 8V-10E-8D · 2.4 goles/partido · +2.5 en 42%  
-• Bajas: Augsburg: 3 fuera, 5 duda (Manuel Baum, Kristijan Jakic, Kristijan Jakic); FC Koln: 3 fuera, 3 duda (A. Castro-Montes, Jusuf Gazibegovic, Timo Huebers)  
-• Favorito de las casas: Augsburg @ 2.05  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.3: total +10.5 44% · Augsburg +5.5 50% · FC Koln +4.5 42%  
-Tarjetas 1.8 - 2.1: total +3.5 53% · Augsburg +2.5 27% · FC Koln +2.5 34%  
-Faltas 8.7 - 9.2: total +21.5 20% · Augsburg +10.5 26% · FC Koln +10.5 32%  
-Tiros a puerta 6.0 - 4.1: total +10.5 43% · Augsburg +6.5 39% · FC Koln +4.5 39%  
-🧩 Crear apuesta: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Augsburg + Menos de 4.5 tiros a puerta de FC Koln → prob. 37%, cuota justa 2.71 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Augsburg + Menos de 4.5 tiros a puerta de FC Koln + Menos de 4.5 córners de FC Koln → prob. 23%, cuota justa 4.30  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Augsburg + Menos de 4.5 tiros a puerta de FC Koln + Menos de 4.5 córners de FC Koln): cuota Unibet aprox. 4.78 (producto de piernas) · prob. 29% · ventaja +37% → 1 u en la banca de simulación  
-
-## Augsburg vs FC Koln — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Menos de 7.5 córners de Augsburg** @ **1.19** (Unibet) · prob 76% vs casas 78% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.53 - 1.11)  
-1 53% · X 27% · 2 21%  
-1X 79% · X2 47% · 12 73%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Augsburg ➖❌❌✅✅ | FC Koln ➖➖❌➖✅  
-• H2H: 26 desde 2006: 8V-10E-8D · 2.4 goles/partido · +2.5 en 42%  
-• Bajas: Augsburg: 3 fuera, 5 duda (Manuel Baum, Kristijan Jakic, Kristijan Jakic); FC Koln: 3 fuera, 3 duda (A. Castro-Montes, Jusuf Gazibegovic, Timo Huebers)  
-• Favorito de las casas: Augsburg @ 2.05  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.3: total +10.5 44% · Augsburg +5.5 50% · FC Koln +4.5 42%  
-Tarjetas 1.8 - 2.1: total +3.5 53% · Augsburg +2.5 27% · FC Koln +2.5 34%  
-Faltas 8.7 - 9.2: total +21.5 20% · Augsburg +10.5 26% · FC Koln +10.5 32%  
-Tiros a puerta 6.0 - 4.1: total +10.5 43% · Augsburg +6.5 39% · FC Koln +4.5 39%  
-🧩 Crear apuesta: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Augsburg + Menos de 4.5 tiros a puerta de FC Koln → prob. 37%, cuota justa 2.71 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Augsburg + Menos de 4.5 tiros a puerta de FC Koln + Menos de 4.5 córners de FC Koln → prob. 23%, cuota justa 4.30  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Augsburg + Menos de 4.5 tiros a puerta de FC Koln + Menos de 4.5 córners de FC Koln): cuota Unibet aprox. 4.78 (producto de piernas) · prob. 29% · ventaja +37% → 1 u en la banca de simulación  
-
-## Freiburg vs Hoffenheim — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Gana Freiburg** @ **1.85** (Bet365) · prob 52% vs casas 52% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.16 - 1.41)  
-1 52% · X 25% · 2 23%  
-1X 77% · X2 48% · 12 75%  
-+1.5 88% · +2.5 69% · +3.5 48% · Ambos marcan 67%  
-Marcadores: 2-1 9% · 1-1 9% · 3-1 7% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Freiburg ❌✅✅✅➖ | Hoffenheim ✅❌✅❌❌  
-• H2H: 34 desde 2007: 13V-13E-8D · 3.2 goles/partido · +2.5 en 56%  
-• Bajas: Freiburg: 2 fuera, 1 duda (Bruno Ogbus, Florent Muslija); Hoffenheim: 3 fuera, 4 duda (Mats Rots, Ozan Kabak, Valentin Gendrey)  
-• Favorito de las casas: Freiburg @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.1: total +10.5 41% · Freiburg +5.5 50% · Hoffenheim +4.5 38%  
-Tarjetas 1.6 - 2.2: total +3.5 52% · Freiburg +2.5 22% · Hoffenheim +2.5 37%  
-Faltas 9.2 - 13.7: total +21.5 59% · Freiburg +10.5 32% · Hoffenheim +10.5 79%  
-Tiros a puerta 5.7 - 3.9: total +10.5 38% · Freiburg +6.5 35% · Hoffenheim +4.5 36%  
-🧩 Crear apuesta: Más de 10.5 faltas de Hoffenheim + Menos de 2.5 tarjetas de Freiburg + Más de 2.5 goles → prob. 41%, cuota justa 2.42 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 10.5 faltas de Hoffenheim + Menos de 2.5 tarjetas de Freiburg + Más de 2.5 goles + Menos de 6.5 tiros a puerta de Freiburg + Menos de 4.5 córners de Hoffenheim → prob. 14%, cuota justa 7.09  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Freiburg + Más de 2.5 goles + Menos de 4.5 córners de Hoffenheim): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 34% · ventaja +4%  
-
-## Freiburg vs Hoffenheim — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Más de 6.5 córners de Freiburg** @ **3.20** (Unibet) · prob 33% vs casas 29% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.16 - 1.41)  
-1 52% · X 25% · 2 23%  
-1X 77% · X2 48% · 12 75%  
-+1.5 88% · +2.5 69% · +3.5 48% · Ambos marcan 67%  
-Marcadores: 2-1 9% · 1-1 9% · 3-1 7% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Freiburg ❌✅✅✅➖ | Hoffenheim ✅❌✅❌❌  
-• H2H: 34 desde 2007: 13V-13E-8D · 3.2 goles/partido · +2.5 en 56%  
-• Bajas: Freiburg: 2 fuera, 1 duda (Bruno Ogbus, Florent Muslija); Hoffenheim: 3 fuera, 4 duda (Mats Rots, Ozan Kabak, Valentin Gendrey)  
-• Favorito de las casas: Freiburg @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.1: total +10.5 41% · Freiburg +5.5 50% · Hoffenheim +4.5 38%  
-Tarjetas 1.6 - 2.2: total +3.5 52% · Freiburg +2.5 22% · Hoffenheim +2.5 37%  
-Faltas 9.2 - 13.7: total +21.5 59% · Freiburg +10.5 32% · Hoffenheim +10.5 79%  
-Tiros a puerta 5.7 - 3.9: total +10.5 38% · Freiburg +6.5 35% · Hoffenheim +4.5 36%  
-🧩 Crear apuesta: Más de 10.5 faltas de Hoffenheim + Menos de 2.5 tarjetas de Freiburg + Más de 2.5 goles → prob. 41%, cuota justa 2.42 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 10.5 faltas de Hoffenheim + Menos de 2.5 tarjetas de Freiburg + Más de 2.5 goles + Menos de 6.5 tiros a puerta de Freiburg + Menos de 4.5 córners de Hoffenheim → prob. 14%, cuota justa 7.09  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Freiburg + Más de 2.5 goles + Menos de 4.5 córners de Hoffenheim): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 34% · ventaja +4%  
-
-## Freiburg vs Hoffenheim — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Menos de 7.5 córners de Freiburg** @ **1.15** (Unibet) · prob 76% vs casas 80% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.16 - 1.41)  
-1 52% · X 25% · 2 23%  
-1X 77% · X2 48% · 12 75%  
-+1.5 88% · +2.5 69% · +3.5 48% · Ambos marcan 67%  
-Marcadores: 2-1 9% · 1-1 9% · 3-1 7% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Freiburg ❌✅✅✅➖ | Hoffenheim ✅❌✅❌❌  
-• H2H: 34 desde 2007: 13V-13E-8D · 3.2 goles/partido · +2.5 en 56%  
-• Bajas: Freiburg: 2 fuera, 1 duda (Bruno Ogbus, Florent Muslija); Hoffenheim: 3 fuera, 4 duda (Mats Rots, Ozan Kabak, Valentin Gendrey)  
-• Favorito de las casas: Freiburg @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.1: total +10.5 41% · Freiburg +5.5 50% · Hoffenheim +4.5 38%  
-Tarjetas 1.6 - 2.2: total +3.5 52% · Freiburg +2.5 22% · Hoffenheim +2.5 37%  
-Faltas 9.2 - 13.7: total +21.5 59% · Freiburg +10.5 32% · Hoffenheim +10.5 79%  
-Tiros a puerta 5.7 - 3.9: total +10.5 38% · Freiburg +6.5 35% · Hoffenheim +4.5 36%  
-🧩 Crear apuesta: Más de 10.5 faltas de Hoffenheim + Menos de 2.5 tarjetas de Freiburg + Más de 2.5 goles → prob. 41%, cuota justa 2.42 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 10.5 faltas de Hoffenheim + Menos de 2.5 tarjetas de Freiburg + Más de 2.5 goles + Menos de 6.5 tiros a puerta de Freiburg + Menos de 4.5 córners de Hoffenheim → prob. 14%, cuota justa 7.09  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Freiburg + Más de 2.5 goles + Menos de 4.5 córners de Hoffenheim): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 34% · ventaja +4%  
-
-## Freiburg vs Hoffenheim — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Menos de 4.5 córners de Hoffenheim** @ **1.60** (Unibet) · prob 60% vs casas 57% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.16 - 1.41)  
-1 52% · X 25% · 2 23%  
-1X 77% · X2 48% · 12 75%  
-+1.5 88% · +2.5 69% · +3.5 48% · Ambos marcan 67%  
-Marcadores: 2-1 9% · 1-1 9% · 3-1 7% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Freiburg ❌✅✅✅➖ | Hoffenheim ✅❌✅❌❌  
-• H2H: 34 desde 2007: 13V-13E-8D · 3.2 goles/partido · +2.5 en 56%  
-• Bajas: Freiburg: 2 fuera, 1 duda (Bruno Ogbus, Florent Muslija); Hoffenheim: 3 fuera, 4 duda (Mats Rots, Ozan Kabak, Valentin Gendrey)  
-• Favorito de las casas: Freiburg @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.1: total +10.5 41% · Freiburg +5.5 50% · Hoffenheim +4.5 38%  
-Tarjetas 1.6 - 2.2: total +3.5 52% · Freiburg +2.5 22% · Hoffenheim +2.5 37%  
-Faltas 9.2 - 13.7: total +21.5 59% · Freiburg +10.5 32% · Hoffenheim +10.5 79%  
-Tiros a puerta 5.7 - 3.9: total +10.5 38% · Freiburg +6.5 35% · Hoffenheim +4.5 36%  
-🧩 Crear apuesta: Más de 10.5 faltas de Hoffenheim + Menos de 2.5 tarjetas de Freiburg + Más de 2.5 goles → prob. 41%, cuota justa 2.42 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 10.5 faltas de Hoffenheim + Menos de 2.5 tarjetas de Freiburg + Más de 2.5 goles + Menos de 6.5 tiros a puerta de Freiburg + Menos de 4.5 córners de Hoffenheim → prob. 14%, cuota justa 7.09  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Freiburg + Más de 2.5 goles + Menos de 4.5 córners de Hoffenheim): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 34% · ventaja +4%  
-
-## Freiburg vs Hoffenheim — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Más de 2.5 córners de Hoffenheim** @ **1.25** (Unibet) · prob 72% vs casas 73% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.16 - 1.41)  
-1 52% · X 25% · 2 23%  
-1X 77% · X2 48% · 12 75%  
-+1.5 88% · +2.5 69% · +3.5 48% · Ambos marcan 67%  
-Marcadores: 2-1 9% · 1-1 9% · 3-1 7% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Freiburg ❌✅✅✅➖ | Hoffenheim ✅❌✅❌❌  
-• H2H: 34 desde 2007: 13V-13E-8D · 3.2 goles/partido · +2.5 en 56%  
-• Bajas: Freiburg: 2 fuera, 1 duda (Bruno Ogbus, Florent Muslija); Hoffenheim: 3 fuera, 4 duda (Mats Rots, Ozan Kabak, Valentin Gendrey)  
-• Favorito de las casas: Freiburg @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.1: total +10.5 41% · Freiburg +5.5 50% · Hoffenheim +4.5 38%  
-Tarjetas 1.6 - 2.2: total +3.5 52% · Freiburg +2.5 22% · Hoffenheim +2.5 37%  
-Faltas 9.2 - 13.7: total +21.5 59% · Freiburg +10.5 32% · Hoffenheim +10.5 79%  
-Tiros a puerta 5.7 - 3.9: total +10.5 38% · Freiburg +6.5 35% · Hoffenheim +4.5 36%  
-🧩 Crear apuesta: Más de 10.5 faltas de Hoffenheim + Menos de 2.5 tarjetas de Freiburg + Más de 2.5 goles → prob. 41%, cuota justa 2.42 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 10.5 faltas de Hoffenheim + Menos de 2.5 tarjetas de Freiburg + Más de 2.5 goles + Menos de 6.5 tiros a puerta de Freiburg + Menos de 4.5 córners de Hoffenheim → prob. 14%, cuota justa 7.09  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Freiburg + Más de 2.5 goles + Menos de 4.5 córners de Hoffenheim): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 34% · ventaja +4%  
-
-## Freiburg vs Hoffenheim — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Más de 10.5 córners** @ **2.60** (Unibet) · prob 38% vs casas 35% · ventaja -1%
-
-- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.16 - 1.41)  
-1 52% · X 25% · 2 23%  
-1X 77% · X2 48% · 12 75%  
-+1.5 88% · +2.5 69% · +3.5 48% · Ambos marcan 67%  
-Marcadores: 2-1 9% · 1-1 9% · 3-1 7% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Freiburg ❌✅✅✅➖ | Hoffenheim ✅❌✅❌❌  
-• H2H: 34 desde 2007: 13V-13E-8D · 3.2 goles/partido · +2.5 en 56%  
-• Bajas: Freiburg: 2 fuera, 1 duda (Bruno Ogbus, Florent Muslija); Hoffenheim: 3 fuera, 4 duda (Mats Rots, Ozan Kabak, Valentin Gendrey)  
-• Favorito de las casas: Freiburg @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.1: total +10.5 41% · Freiburg +5.5 50% · Hoffenheim +4.5 38%  
-Tarjetas 1.6 - 2.2: total +3.5 52% · Freiburg +2.5 22% · Hoffenheim +2.5 37%  
-Faltas 9.2 - 13.7: total +21.5 59% · Freiburg +10.5 32% · Hoffenheim +10.5 79%  
-Tiros a puerta 5.7 - 3.9: total +10.5 38% · Freiburg +6.5 35% · Hoffenheim +4.5 36%  
-🧩 Crear apuesta: Más de 10.5 faltas de Hoffenheim + Menos de 2.5 tarjetas de Freiburg + Más de 2.5 goles → prob. 41%, cuota justa 2.42 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 10.5 faltas de Hoffenheim + Menos de 2.5 tarjetas de Freiburg + Más de 2.5 goles + Menos de 6.5 tiros a puerta de Freiburg + Menos de 4.5 córners de Hoffenheim → prob. 14%, cuota justa 7.09  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Freiburg + Más de 2.5 goles + Menos de 4.5 córners de Hoffenheim): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 34% · ventaja +4%  
-
-## Freiburg vs Hoffenheim — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Menos de 12.5 córners** @ **1.14** (Unibet) · prob 80% vs casas 80% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.16 - 1.41)  
-1 52% · X 25% · 2 23%  
-1X 77% · X2 48% · 12 75%  
-+1.5 88% · +2.5 69% · +3.5 48% · Ambos marcan 67%  
-Marcadores: 2-1 9% · 1-1 9% · 3-1 7% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Freiburg ❌✅✅✅➖ | Hoffenheim ✅❌✅❌❌  
-• H2H: 34 desde 2007: 13V-13E-8D · 3.2 goles/partido · +2.5 en 56%  
-• Bajas: Freiburg: 2 fuera, 1 duda (Bruno Ogbus, Florent Muslija); Hoffenheim: 3 fuera, 4 duda (Mats Rots, Ozan Kabak, Valentin Gendrey)  
-• Favorito de las casas: Freiburg @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.1: total +10.5 41% · Freiburg +5.5 50% · Hoffenheim +4.5 38%  
-Tarjetas 1.6 - 2.2: total +3.5 52% · Freiburg +2.5 22% · Hoffenheim +2.5 37%  
-Faltas 9.2 - 13.7: total +21.5 59% · Freiburg +10.5 32% · Hoffenheim +10.5 79%  
-Tiros a puerta 5.7 - 3.9: total +10.5 38% · Freiburg +6.5 35% · Hoffenheim +4.5 36%  
-🧩 Crear apuesta: Más de 10.5 faltas de Hoffenheim + Menos de 2.5 tarjetas de Freiburg + Más de 2.5 goles → prob. 41%, cuota justa 2.42 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 10.5 faltas de Hoffenheim + Menos de 2.5 tarjetas de Freiburg + Más de 2.5 goles + Menos de 6.5 tiros a puerta de Freiburg + Menos de 4.5 córners de Hoffenheim → prob. 14%, cuota justa 7.09  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Freiburg + Más de 2.5 goles + Menos de 4.5 córners de Hoffenheim): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 34% · ventaja +4%  
-
-## Leverkusen vs M'gladbach — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Gana Leverkusen** @ **1.31** (Bwin) · prob 75% vs casas 75% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.56 - 1.09)  
-1 76% · X 16% · 2 8%  
-1X 92% · X2 24% · 12 84%  
-+1.5 88% · +2.5 71% · +3.5 50% · Ambos marcan 62%  
-Marcadores: 2-1 9% · 2-0 9% · 3-1 8% · 1-1 8%  
-🔎 **Claves**  
-• Forma: Leverkusen ❌❌✅✅✅ | M'gladbach ✅➖❌❌➖  
-• H2H: 40 desde 2005: 21V-10E-9D · 3.5 goles/partido · +2.5 en 65%  
-• Bajas: Leverkusen: 0 fuera, 6 duda; M'gladbach: 1 fuera, 3 duda (Enzo Leopold)  
-• Favorito de las casas: Leverkusen @ 1.31  
-📐 **Estadísticas esperadas**  
-Córners 8.2 - 3.3: total +10.5 59% · Leverkusen +5.5 75% · M'gladbach +4.5 25%  
-Tarjetas 1.6 - 2.3: total +3.5 54% · Leverkusen +2.5 22% · M'gladbach +2.5 41%  
-Faltas 8.9 - 11.2: total +21.5 37% · Leverkusen +10.5 29% · M'gladbach +10.5 56%  
-Tiros a puerta 9.3 - 3.5: total +10.5 71% · Leverkusen +6.5 77% · M'gladbach +4.5 28%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Leverkusen + Más de 6.5 tiros a puerta de Leverkusen + Menos de 4.5 córners de M'gladbach → prob. 47%, cuota justa 2.11 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Leverkusen + Más de 6.5 tiros a puerta de Leverkusen + Menos de 4.5 córners de M'gladbach + Menos de 10.5 faltas de Leverkusen + Más de 2.5 goles → prob. 27%, cuota justa 3.75  
-
-## RB Leipzig vs Mainz — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Gana RB Leipzig** @ **1.55** (Bwin) · prob 63% vs casas 63% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.39 - 1.13)  
-1 67% · X 20% · 2 13%  
-1X 87% · X2 33% · 12 80%  
-+1.5 87% · +2.5 68% · +3.5 47% · Ambos marcan 62%  
-Marcadores: 2-1 10% · 2-0 8% · 1-1 8% · 3-1 8%  
-🔎 **Claves**  
-• Forma: RB Leipzig ✅✅✅✅➖ | Mainz ❌❌❌❌✅  
-• H2H: 20 desde 2016: 9V-4E-7D · 3.5 goles/partido · +2.5 en 70%  
-• Bajas: RB Leipzig: 3 fuera, 2 duda (Lukas Klostermann, F. Assan Ouedraogo, Marc Guiu); Mainz: 1 fuera, 4 duda (Silas Katompa Mvumpa)  
-• Favorito de las casas: RB Leipzig @ 1.55  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.7: total +10.5 45% · RB Leipzig +5.5 58% · Mainz +4.5 32%  
-Tarjetas 1.5 - 2.3: total +3.5 52% · RB Leipzig +2.5 19% · Mainz +2.5 40%  
-Faltas 8.9 - 12.6: total +21.5 49% · RB Leipzig +10.5 29% · Mainz +10.5 70%  
-Tiros a puerta 7.7 - 4.1: total +10.5 62% · RB Leipzig +6.5 62% · Mainz +4.5 39%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig + Más de 2.5 goles → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig + Más de 2.5 goles + Menos de 4.5 córners de Mainz + Más de 6.5 tiros a puerta de RB Leipzig → prob. 21%, cuota justa 4.88  
-🎯 Simulada (con cuota: Menos de 4.5 córners de Mainz + Más de 6.5 tiros a puerta de RB Leipzig): cuota Unibet aprox. 2.45 (producto de piernas) · prob. 44% · ventaja +8% → 1 u en la banca de simulación  
-
-## RB Leipzig vs Mainz — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Más de 7.5 córners** @ **1.16** (Unibet) · prob 78% vs casas 79% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.39 - 1.13)  
-1 67% · X 20% · 2 13%  
-1X 87% · X2 33% · 12 80%  
-+1.5 87% · +2.5 68% · +3.5 47% · Ambos marcan 62%  
-Marcadores: 2-1 10% · 2-0 8% · 1-1 8% · 3-1 8%  
-🔎 **Claves**  
-• Forma: RB Leipzig ✅✅✅✅➖ | Mainz ❌❌❌❌✅  
-• H2H: 20 desde 2016: 9V-4E-7D · 3.5 goles/partido · +2.5 en 70%  
-• Bajas: RB Leipzig: 3 fuera, 2 duda (Lukas Klostermann, F. Assan Ouedraogo, Marc Guiu); Mainz: 1 fuera, 4 duda (Silas Katompa Mvumpa)  
-• Favorito de las casas: RB Leipzig @ 1.55  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.7: total +10.5 45% · RB Leipzig +5.5 58% · Mainz +4.5 32%  
-Tarjetas 1.5 - 2.3: total +3.5 52% · RB Leipzig +2.5 19% · Mainz +2.5 40%  
-Faltas 8.9 - 12.6: total +21.5 49% · RB Leipzig +10.5 29% · Mainz +10.5 70%  
-Tiros a puerta 7.7 - 4.1: total +10.5 62% · RB Leipzig +6.5 62% · Mainz +4.5 39%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig + Más de 2.5 goles → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig + Más de 2.5 goles + Menos de 4.5 córners de Mainz + Más de 6.5 tiros a puerta de RB Leipzig → prob. 21%, cuota justa 4.88  
-🎯 Simulada (con cuota: Menos de 4.5 córners de Mainz + Más de 6.5 tiros a puerta de RB Leipzig): cuota Unibet aprox. 2.45 (producto de piernas) · prob. 44% · ventaja +8% → 1 u en la banca de simulación  
-
-## RB Leipzig vs Mainz — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Menos de 10.5 córners** @ **1.83** (Unibet) · prob 53% vs casas 50% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.39 - 1.13)  
-1 67% · X 20% · 2 13%  
-1X 87% · X2 33% · 12 80%  
-+1.5 87% · +2.5 68% · +3.5 47% · Ambos marcan 62%  
-Marcadores: 2-1 10% · 2-0 8% · 1-1 8% · 3-1 8%  
-🔎 **Claves**  
-• Forma: RB Leipzig ✅✅✅✅➖ | Mainz ❌❌❌❌✅  
-• H2H: 20 desde 2016: 9V-4E-7D · 3.5 goles/partido · +2.5 en 70%  
-• Bajas: RB Leipzig: 3 fuera, 2 duda (Lukas Klostermann, F. Assan Ouedraogo, Marc Guiu); Mainz: 1 fuera, 4 duda (Silas Katompa Mvumpa)  
-• Favorito de las casas: RB Leipzig @ 1.55  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.7: total +10.5 45% · RB Leipzig +5.5 58% · Mainz +4.5 32%  
-Tarjetas 1.5 - 2.3: total +3.5 52% · RB Leipzig +2.5 19% · Mainz +2.5 40%  
-Faltas 8.9 - 12.6: total +21.5 49% · RB Leipzig +10.5 29% · Mainz +10.5 70%  
-Tiros a puerta 7.7 - 4.1: total +10.5 62% · RB Leipzig +6.5 62% · Mainz +4.5 39%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig + Más de 2.5 goles → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig + Más de 2.5 goles + Menos de 4.5 córners de Mainz + Más de 6.5 tiros a puerta de RB Leipzig → prob. 21%, cuota justa 4.88  
-🎯 Simulada (con cuota: Menos de 4.5 córners de Mainz + Más de 6.5 tiros a puerta de RB Leipzig): cuota Unibet aprox. 2.45 (producto de piernas) · prob. 44% · ventaja +8% → 1 u en la banca de simulación  
-
-## RB Leipzig vs Mainz — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Más de 2.5 córners de Mainz** @ **1.24** (Unibet) · prob 70% vs casas 74% · ventaja -13%
-
-- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.39 - 1.13)  
-1 67% · X 20% · 2 13%  
-1X 87% · X2 33% · 12 80%  
-+1.5 87% · +2.5 68% · +3.5 47% · Ambos marcan 62%  
-Marcadores: 2-1 10% · 2-0 8% · 1-1 8% · 3-1 8%  
-🔎 **Claves**  
-• Forma: RB Leipzig ✅✅✅✅➖ | Mainz ❌❌❌❌✅  
-• H2H: 20 desde 2016: 9V-4E-7D · 3.5 goles/partido · +2.5 en 70%  
-• Bajas: RB Leipzig: 3 fuera, 2 duda (Lukas Klostermann, F. Assan Ouedraogo, Marc Guiu); Mainz: 1 fuera, 4 duda (Silas Katompa Mvumpa)  
-• Favorito de las casas: RB Leipzig @ 1.55  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.7: total +10.5 45% · RB Leipzig +5.5 58% · Mainz +4.5 32%  
-Tarjetas 1.5 - 2.3: total +3.5 52% · RB Leipzig +2.5 19% · Mainz +2.5 40%  
-Faltas 8.9 - 12.6: total +21.5 49% · RB Leipzig +10.5 29% · Mainz +10.5 70%  
-Tiros a puerta 7.7 - 4.1: total +10.5 62% · RB Leipzig +6.5 62% · Mainz +4.5 39%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig + Más de 2.5 goles → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig + Más de 2.5 goles + Menos de 4.5 córners de Mainz + Más de 6.5 tiros a puerta de RB Leipzig → prob. 21%, cuota justa 4.88  
-🎯 Simulada (con cuota: Menos de 4.5 córners de Mainz + Más de 6.5 tiros a puerta de RB Leipzig): cuota Unibet aprox. 2.45 (producto de piernas) · prob. 44% · ventaja +8% → 1 u en la banca de simulación  
-
-## RB Leipzig vs Mainz — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Menos de 3.5 córners de Mainz** @ **2.20** (Unibet) · prob 46% vs casas 42% · ventaja +2%
-
-- ❌ Valor: ventaja +2% (mín. 8% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.39 - 1.13)  
-1 67% · X 20% · 2 13%  
-1X 87% · X2 33% · 12 80%  
-+1.5 87% · +2.5 68% · +3.5 47% · Ambos marcan 62%  
-Marcadores: 2-1 10% · 2-0 8% · 1-1 8% · 3-1 8%  
-🔎 **Claves**  
-• Forma: RB Leipzig ✅✅✅✅➖ | Mainz ❌❌❌❌✅  
-• H2H: 20 desde 2016: 9V-4E-7D · 3.5 goles/partido · +2.5 en 70%  
-• Bajas: RB Leipzig: 3 fuera, 2 duda (Lukas Klostermann, F. Assan Ouedraogo, Marc Guiu); Mainz: 1 fuera, 4 duda (Silas Katompa Mvumpa)  
-• Favorito de las casas: RB Leipzig @ 1.55  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.7: total +10.5 45% · RB Leipzig +5.5 58% · Mainz +4.5 32%  
-Tarjetas 1.5 - 2.3: total +3.5 52% · RB Leipzig +2.5 19% · Mainz +2.5 40%  
-Faltas 8.9 - 12.6: total +21.5 49% · RB Leipzig +10.5 29% · Mainz +10.5 70%  
-Tiros a puerta 7.7 - 4.1: total +10.5 62% · RB Leipzig +6.5 62% · Mainz +4.5 39%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig + Más de 2.5 goles → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig + Más de 2.5 goles + Menos de 4.5 córners de Mainz + Más de 6.5 tiros a puerta de RB Leipzig → prob. 21%, cuota justa 4.88  
-🎯 Simulada (con cuota: Menos de 4.5 córners de Mainz + Más de 6.5 tiros a puerta de RB Leipzig): cuota Unibet aprox. 2.45 (producto de piernas) · prob. 44% · ventaja +8% → 1 u en la banca de simulación  
-
-## RB Leipzig vs Mainz — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Más de 4.5 córners de RB Leipzig** @ **1.36** (Unibet) · prob 69% vs casas 68% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.39 - 1.13)  
-1 67% · X 20% · 2 13%  
-1X 87% · X2 33% · 12 80%  
-+1.5 87% · +2.5 68% · +3.5 47% · Ambos marcan 62%  
-Marcadores: 2-1 10% · 2-0 8% · 1-1 8% · 3-1 8%  
-🔎 **Claves**  
-• Forma: RB Leipzig ✅✅✅✅➖ | Mainz ❌❌❌❌✅  
-• H2H: 20 desde 2016: 9V-4E-7D · 3.5 goles/partido · +2.5 en 70%  
-• Bajas: RB Leipzig: 3 fuera, 2 duda (Lukas Klostermann, F. Assan Ouedraogo, Marc Guiu); Mainz: 1 fuera, 4 duda (Silas Katompa Mvumpa)  
-• Favorito de las casas: RB Leipzig @ 1.55  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.7: total +10.5 45% · RB Leipzig +5.5 58% · Mainz +4.5 32%  
-Tarjetas 1.5 - 2.3: total +3.5 52% · RB Leipzig +2.5 19% · Mainz +2.5 40%  
-Faltas 8.9 - 12.6: total +21.5 49% · RB Leipzig +10.5 29% · Mainz +10.5 70%  
-Tiros a puerta 7.7 - 4.1: total +10.5 62% · RB Leipzig +6.5 62% · Mainz +4.5 39%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig + Más de 2.5 goles → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig + Más de 2.5 goles + Menos de 4.5 córners de Mainz + Más de 6.5 tiros a puerta de RB Leipzig → prob. 21%, cuota justa 4.88  
-🎯 Simulada (con cuota: Menos de 4.5 córners de Mainz + Más de 6.5 tiros a puerta de RB Leipzig): cuota Unibet aprox. 2.45 (producto de piernas) · prob. 44% · ventaja +8% → 1 u en la banca de simulación  
-
-## RB Leipzig vs Mainz — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Menos de 9.5 córners de RB Leipzig** @ **1.12** (Unibet) · prob 82% vs casas 81% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.39 - 1.13)  
-1 67% · X 20% · 2 13%  
-1X 87% · X2 33% · 12 80%  
-+1.5 87% · +2.5 68% · +3.5 47% · Ambos marcan 62%  
-Marcadores: 2-1 10% · 2-0 8% · 1-1 8% · 3-1 8%  
-🔎 **Claves**  
-• Forma: RB Leipzig ✅✅✅✅➖ | Mainz ❌❌❌❌✅  
-• H2H: 20 desde 2016: 9V-4E-7D · 3.5 goles/partido · +2.5 en 70%  
-• Bajas: RB Leipzig: 3 fuera, 2 duda (Lukas Klostermann, F. Assan Ouedraogo, Marc Guiu); Mainz: 1 fuera, 4 duda (Silas Katompa Mvumpa)  
-• Favorito de las casas: RB Leipzig @ 1.55  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.7: total +10.5 45% · RB Leipzig +5.5 58% · Mainz +4.5 32%  
-Tarjetas 1.5 - 2.3: total +3.5 52% · RB Leipzig +2.5 19% · Mainz +2.5 40%  
-Faltas 8.9 - 12.6: total +21.5 49% · RB Leipzig +10.5 29% · Mainz +10.5 70%  
-Tiros a puerta 7.7 - 4.1: total +10.5 62% · RB Leipzig +6.5 62% · Mainz +4.5 39%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig + Más de 2.5 goles → prob. 41%, cuota justa 2.45 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig + Más de 2.5 goles + Menos de 4.5 córners de Mainz + Más de 6.5 tiros a puerta de RB Leipzig → prob. 21%, cuota justa 4.88  
-🎯 Simulada (con cuota: Menos de 4.5 córners de Mainz + Más de 6.5 tiros a puerta de RB Leipzig): cuota Unibet aprox. 2.45 (producto de piernas) · prob. 44% · ventaja +8% → 1 u en la banca de simulación  
-
-## Union Berlin vs Hamburg — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Union Berlin +0 (hándicap asiático)** @ **1.80** (mejor del mercado) · prob 54% vs casas 53% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 1.00)  
-1 42% · X 29% · 2 29%  
-1X 71% · X2 58% · 12 71%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 52%  
-Marcadores: 1-1 12% · 1-0 11% · 2-1 10% · 2-0 10%  
-🔎 **Claves**  
-• Forma: Union Berlin ➖➖❌❌❌ | Hamburg ❌❌✅❌➖  
-• H2H: 4 desde 2018: 1V-2E-1D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Union Berlin: 4 fuera, 5 duda (Zeno Van Den Bosch, Derrick Koehn, Stanley N'Soki); Hamburg: 1 fuera, 8 duda (Nicolai Remberg)  
-• Favorito de las casas: Union Berlin @ 2.45  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.3: total +10.5 35% · Union Berlin +5.5 40% · Hamburg +4.5 42%  
-Tarjetas 2.2 - 2.2: total +3.5 63% · Union Berlin +2.5 39% · Hamburg +2.5 38%  
-Faltas 12.1 - 11.9: total +21.5 67% · Union Berlin +10.5 65% · Hamburg +10.5 63%  
-Tiros a puerta 5.3 - 3.7: total +10.5 30% · Union Berlin +6.5 29% · Hamburg +4.5 32%  
-🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Union Berlin + Más de 21.5 faltas + Menos de 10.5 córners → prob. 33%, cuota justa 2.99 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 6.5 tiros a puerta de Union Berlin + Más de 21.5 faltas + Menos de 10.5 córners + Más de 3.5 tarjetas → prob. 23%, cuota justa 4.29  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Más de 3.5 tarjetas): cuota Unibet aprox. 2.28 (producto de piernas) · prob. 40% · ventaja -8%  
-
-## Union Berlin vs Hamburg — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Más de 3.5 córners de Hamburg** @ **1.61** (Unibet) · prob 58% vs casas 57% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 1.00)  
-1 42% · X 29% · 2 29%  
-1X 71% · X2 58% · 12 71%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 52%  
-Marcadores: 1-1 12% · 1-0 11% · 2-1 10% · 2-0 10%  
-🔎 **Claves**  
-• Forma: Union Berlin ➖➖❌❌❌ | Hamburg ❌❌✅❌➖  
-• H2H: 4 desde 2018: 1V-2E-1D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Union Berlin: 4 fuera, 5 duda (Zeno Van Den Bosch, Derrick Koehn, Stanley N'Soki); Hamburg: 1 fuera, 8 duda (Nicolai Remberg)  
-• Favorito de las casas: Union Berlin @ 2.45  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.3: total +10.5 35% · Union Berlin +5.5 40% · Hamburg +4.5 42%  
-Tarjetas 2.2 - 2.2: total +3.5 63% · Union Berlin +2.5 39% · Hamburg +2.5 38%  
-Faltas 12.1 - 11.9: total +21.5 67% · Union Berlin +10.5 65% · Hamburg +10.5 63%  
-Tiros a puerta 5.3 - 3.7: total +10.5 30% · Union Berlin +6.5 29% · Hamburg +4.5 32%  
-🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Union Berlin + Más de 21.5 faltas + Menos de 10.5 córners → prob. 33%, cuota justa 2.99 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 6.5 tiros a puerta de Union Berlin + Más de 21.5 faltas + Menos de 10.5 córners + Más de 3.5 tarjetas → prob. 23%, cuota justa 4.29  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Más de 3.5 tarjetas): cuota Unibet aprox. 2.28 (producto de piernas) · prob. 40% · ventaja -8%  
-
-## Union Berlin vs Hamburg — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Menos de 6.5 córners de Hamburg** @ **1.14** (Unibet) · prob 81% vs casas 80% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 1.00)  
-1 42% · X 29% · 2 29%  
-1X 71% · X2 58% · 12 71%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 52%  
-Marcadores: 1-1 12% · 1-0 11% · 2-1 10% · 2-0 10%  
-🔎 **Claves**  
-• Forma: Union Berlin ➖➖❌❌❌ | Hamburg ❌❌✅❌➖  
-• H2H: 4 desde 2018: 1V-2E-1D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Union Berlin: 4 fuera, 5 duda (Zeno Van Den Bosch, Derrick Koehn, Stanley N'Soki); Hamburg: 1 fuera, 8 duda (Nicolai Remberg)  
-• Favorito de las casas: Union Berlin @ 2.45  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.3: total +10.5 35% · Union Berlin +5.5 40% · Hamburg +4.5 42%  
-Tarjetas 2.2 - 2.2: total +3.5 63% · Union Berlin +2.5 39% · Hamburg +2.5 38%  
-Faltas 12.1 - 11.9: total +21.5 67% · Union Berlin +10.5 65% · Hamburg +10.5 63%  
-Tiros a puerta 5.3 - 3.7: total +10.5 30% · Union Berlin +6.5 29% · Hamburg +4.5 32%  
-🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Union Berlin + Más de 21.5 faltas + Menos de 10.5 córners → prob. 33%, cuota justa 2.99 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 6.5 tiros a puerta de Union Berlin + Más de 21.5 faltas + Menos de 10.5 córners + Más de 3.5 tarjetas → prob. 23%, cuota justa 4.29  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Más de 3.5 tarjetas): cuota Unibet aprox. 2.28 (producto de piernas) · prob. 40% · ventaja -8%  
-
-## Union Berlin vs Hamburg — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Más de 3.5 córners de Union Berlin** @ **1.29** (Unibet) · prob 70% vs casas 71% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 1.00)  
-1 42% · X 29% · 2 29%  
-1X 71% · X2 58% · 12 71%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 52%  
-Marcadores: 1-1 12% · 1-0 11% · 2-1 10% · 2-0 10%  
-🔎 **Claves**  
-• Forma: Union Berlin ➖➖❌❌❌ | Hamburg ❌❌✅❌➖  
-• H2H: 4 desde 2018: 1V-2E-1D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Union Berlin: 4 fuera, 5 duda (Zeno Van Den Bosch, Derrick Koehn, Stanley N'Soki); Hamburg: 1 fuera, 8 duda (Nicolai Remberg)  
-• Favorito de las casas: Union Berlin @ 2.45  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.3: total +10.5 35% · Union Berlin +5.5 40% · Hamburg +4.5 42%  
-Tarjetas 2.2 - 2.2: total +3.5 63% · Union Berlin +2.5 39% · Hamburg +2.5 38%  
-Faltas 12.1 - 11.9: total +21.5 67% · Union Berlin +10.5 65% · Hamburg +10.5 63%  
-Tiros a puerta 5.3 - 3.7: total +10.5 30% · Union Berlin +6.5 29% · Hamburg +4.5 32%  
-🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Union Berlin + Más de 21.5 faltas + Menos de 10.5 córners → prob. 33%, cuota justa 2.99 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 6.5 tiros a puerta de Union Berlin + Más de 21.5 faltas + Menos de 10.5 córners + Más de 3.5 tarjetas → prob. 23%, cuota justa 4.29  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Más de 3.5 tarjetas): cuota Unibet aprox. 2.28 (producto de piernas) · prob. 40% · ventaja -8%  
-
-## Union Berlin vs Hamburg — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Menos de 5.5 córners de Union Berlin** @ **1.66** (Unibet) · prob 58% vs casas 55% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 1.00)  
-1 42% · X 29% · 2 29%  
-1X 71% · X2 58% · 12 71%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 52%  
-Marcadores: 1-1 12% · 1-0 11% · 2-1 10% · 2-0 10%  
-🔎 **Claves**  
-• Forma: Union Berlin ➖➖❌❌❌ | Hamburg ❌❌✅❌➖  
-• H2H: 4 desde 2018: 1V-2E-1D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Union Berlin: 4 fuera, 5 duda (Zeno Van Den Bosch, Derrick Koehn, Stanley N'Soki); Hamburg: 1 fuera, 8 duda (Nicolai Remberg)  
-• Favorito de las casas: Union Berlin @ 2.45  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.3: total +10.5 35% · Union Berlin +5.5 40% · Hamburg +4.5 42%  
-Tarjetas 2.2 - 2.2: total +3.5 63% · Union Berlin +2.5 39% · Hamburg +2.5 38%  
-Faltas 12.1 - 11.9: total +21.5 67% · Union Berlin +10.5 65% · Hamburg +10.5 63%  
-Tiros a puerta 5.3 - 3.7: total +10.5 30% · Union Berlin +6.5 29% · Hamburg +4.5 32%  
-🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Union Berlin + Más de 21.5 faltas + Menos de 10.5 córners → prob. 33%, cuota justa 2.99 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 6.5 tiros a puerta de Union Berlin + Más de 21.5 faltas + Menos de 10.5 córners + Más de 3.5 tarjetas → prob. 23%, cuota justa 4.29  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Más de 3.5 tarjetas): cuota Unibet aprox. 2.28 (producto de piernas) · prob. 40% · ventaja -8%  
-
-## Union Berlin vs Hamburg — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Más de 7.5 córners** @ **1.28** (Unibet) · prob 71% vs casas 71% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 1.00)  
-1 42% · X 29% · 2 29%  
-1X 71% · X2 58% · 12 71%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 52%  
-Marcadores: 1-1 12% · 1-0 11% · 2-1 10% · 2-0 10%  
-🔎 **Claves**  
-• Forma: Union Berlin ➖➖❌❌❌ | Hamburg ❌❌✅❌➖  
-• H2H: 4 desde 2018: 1V-2E-1D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Union Berlin: 4 fuera, 5 duda (Zeno Van Den Bosch, Derrick Koehn, Stanley N'Soki); Hamburg: 1 fuera, 8 duda (Nicolai Remberg)  
-• Favorito de las casas: Union Berlin @ 2.45  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.3: total +10.5 35% · Union Berlin +5.5 40% · Hamburg +4.5 42%  
-Tarjetas 2.2 - 2.2: total +3.5 63% · Union Berlin +2.5 39% · Hamburg +2.5 38%  
-Faltas 12.1 - 11.9: total +21.5 67% · Union Berlin +10.5 65% · Hamburg +10.5 63%  
-Tiros a puerta 5.3 - 3.7: total +10.5 30% · Union Berlin +6.5 29% · Hamburg +4.5 32%  
-🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Union Berlin + Más de 21.5 faltas + Menos de 10.5 córners → prob. 33%, cuota justa 2.99 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 6.5 tiros a puerta de Union Berlin + Más de 21.5 faltas + Menos de 10.5 córners + Más de 3.5 tarjetas → prob. 23%, cuota justa 4.29  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Más de 3.5 tarjetas): cuota Unibet aprox. 2.28 (producto de piernas) · prob. 40% · ventaja -8%  
-
-## Union Berlin vs Hamburg — 05/12 · 15:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Menos de 11.5 córners** @ **1.32** (Unibet) · prob 72% vs casas 70% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 1.00)  
-1 42% · X 29% · 2 29%  
-1X 71% · X2 58% · 12 71%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 52%  
-Marcadores: 1-1 12% · 1-0 11% · 2-1 10% · 2-0 10%  
-🔎 **Claves**  
-• Forma: Union Berlin ➖➖❌❌❌ | Hamburg ❌❌✅❌➖  
-• H2H: 4 desde 2018: 1V-2E-1D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Union Berlin: 4 fuera, 5 duda (Zeno Van Den Bosch, Derrick Koehn, Stanley N'Soki); Hamburg: 1 fuera, 8 duda (Nicolai Remberg)  
-• Favorito de las casas: Union Berlin @ 2.45  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.3: total +10.5 35% · Union Berlin +5.5 40% · Hamburg +4.5 42%  
-Tarjetas 2.2 - 2.2: total +3.5 63% · Union Berlin +2.5 39% · Hamburg +2.5 38%  
-Faltas 12.1 - 11.9: total +21.5 67% · Union Berlin +10.5 65% · Hamburg +10.5 63%  
-Tiros a puerta 5.3 - 3.7: total +10.5 30% · Union Berlin +6.5 29% · Hamburg +4.5 32%  
-🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Union Berlin + Más de 21.5 faltas + Menos de 10.5 córners → prob. 33%, cuota justa 2.99 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 6.5 tiros a puerta de Union Berlin + Más de 21.5 faltas + Menos de 10.5 córners + Más de 3.5 tarjetas → prob. 23%, cuota justa 4.29  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Más de 3.5 tarjetas): cuota Unibet aprox. 2.28 (producto de piernas) · prob. 40% · ventaja -8%  
+Actualizado 05/12/2026 15:45 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Aalesund vs Bodo/Glimt — 05/12 · 16:00
 
@@ -11868,6 +11115,163 @@ Faltas 11.2 - 11.4: total +21.5 57% · Schalke 04 +10.5 56% · Dortmund +10.5 58
 Tiros a puerta 3.8 - 5.3: total +10.5 30% · Schalke 04 +6.5 10% · Dortmund +4.5 58%  
 🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Schalke 04 + Menos de 2.5 tarjetas de Dortmund + Menos de 5.5 córners de Schalke 04 → prob. 49%, cuota justa 2.05 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 6.5 tiros a puerta de Schalke 04 + Menos de 2.5 tarjetas de Dortmund + Menos de 5.5 córners de Schalke 04 + Menos de 2.5 goles + Más de 10.5 faltas de Dortmund → prob. 16%, cuota justa 6.13  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Dortmund + Menos de 2.5 goles): cuota Unibet aprox. 3.79 (producto de piernas) · prob. 43% · ventaja +64% → 1 u en la banca de simulación  
+
+## Schalke 04 vs Dortmund — 06/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 4.5 córners de Dortmund** @ **2.32** (Unibet) · prob 42% vs casas 40% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.77 - 1.56)  
+1 12% · X 24% · 2 64%  
+1X 36% · X2 88% · 12 76%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 43%  
+Marcadores: 0-1 15% · 1-1 12% · 0-2 12% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Schalke 04 ➖❌❌➖❌ | Dortmund ✅➖✅✅❌  
+• H2H: 34 desde 2005: 11V-11E-12D · 3.0 goles/partido · +2.5 en 65%  
+• Bajas: Schalke 04: 0 fuera, 7 duda; Dortmund: 2 fuera, 3 duda (G. Konstantelias, Emre Can)  
+• Favorito de las casas: Dortmund @ 1.65  
+📐 **Estadísticas esperadas**  
+Córners 4.3 - 5.1: total +10.5 36% · Schalke 04 +5.5 29% · Dortmund +4.5 54%  
+Tarjetas 1.9 - 1.8: total +3.5 49% · Schalke 04 +2.5 29% · Dortmund +2.5 27%  
+Faltas 11.2 - 11.4: total +21.5 57% · Schalke 04 +10.5 56% · Dortmund +10.5 58%  
+Tiros a puerta 3.8 - 5.3: total +10.5 30% · Schalke 04 +6.5 10% · Dortmund +4.5 58%  
+🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Schalke 04 + Menos de 2.5 tarjetas de Dortmund + Menos de 5.5 córners de Schalke 04 → prob. 49%, cuota justa 2.05 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tiros a puerta de Schalke 04 + Menos de 2.5 tarjetas de Dortmund + Menos de 5.5 córners de Schalke 04 + Menos de 2.5 goles + Más de 10.5 faltas de Dortmund → prob. 16%, cuota justa 6.13  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Dortmund + Menos de 2.5 goles): cuota Unibet aprox. 3.79 (producto de piernas) · prob. 43% · ventaja +64% → 1 u en la banca de simulación  
+
+## Schalke 04 vs Dortmund — 06/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 3.5 córners de Dortmund** @ **1.24** (Unibet) · prob 72% vs casas 74% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.77 - 1.56)  
+1 12% · X 24% · 2 64%  
+1X 36% · X2 88% · 12 76%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 43%  
+Marcadores: 0-1 15% · 1-1 12% · 0-2 12% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Schalke 04 ➖❌❌➖❌ | Dortmund ✅➖✅✅❌  
+• H2H: 34 desde 2005: 11V-11E-12D · 3.0 goles/partido · +2.5 en 65%  
+• Bajas: Schalke 04: 0 fuera, 7 duda; Dortmund: 2 fuera, 3 duda (G. Konstantelias, Emre Can)  
+• Favorito de las casas: Dortmund @ 1.65  
+📐 **Estadísticas esperadas**  
+Córners 4.3 - 5.1: total +10.5 36% · Schalke 04 +5.5 29% · Dortmund +4.5 54%  
+Tarjetas 1.9 - 1.8: total +3.5 49% · Schalke 04 +2.5 29% · Dortmund +2.5 27%  
+Faltas 11.2 - 11.4: total +21.5 57% · Schalke 04 +10.5 56% · Dortmund +10.5 58%  
+Tiros a puerta 3.8 - 5.3: total +10.5 30% · Schalke 04 +6.5 10% · Dortmund +4.5 58%  
+🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Schalke 04 + Menos de 2.5 tarjetas de Dortmund + Menos de 5.5 córners de Schalke 04 → prob. 49%, cuota justa 2.05 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tiros a puerta de Schalke 04 + Menos de 2.5 tarjetas de Dortmund + Menos de 5.5 córners de Schalke 04 + Menos de 2.5 goles + Más de 10.5 faltas de Dortmund → prob. 16%, cuota justa 6.13  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Dortmund + Menos de 2.5 goles): cuota Unibet aprox. 3.79 (producto de piernas) · prob. 43% · ventaja +64% → 1 u en la banca de simulación  
+
+## Schalke 04 vs Dortmund — 06/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 7.5 córners** @ **1.30** (Unibet) · prob 71% vs casas 71% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.77 - 1.56)  
+1 12% · X 24% · 2 64%  
+1X 36% · X2 88% · 12 76%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 43%  
+Marcadores: 0-1 15% · 1-1 12% · 0-2 12% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Schalke 04 ➖❌❌➖❌ | Dortmund ✅➖✅✅❌  
+• H2H: 34 desde 2005: 11V-11E-12D · 3.0 goles/partido · +2.5 en 65%  
+• Bajas: Schalke 04: 0 fuera, 7 duda; Dortmund: 2 fuera, 3 duda (G. Konstantelias, Emre Can)  
+• Favorito de las casas: Dortmund @ 1.65  
+📐 **Estadísticas esperadas**  
+Córners 4.3 - 5.1: total +10.5 36% · Schalke 04 +5.5 29% · Dortmund +4.5 54%  
+Tarjetas 1.9 - 1.8: total +3.5 49% · Schalke 04 +2.5 29% · Dortmund +2.5 27%  
+Faltas 11.2 - 11.4: total +21.5 57% · Schalke 04 +10.5 56% · Dortmund +10.5 58%  
+Tiros a puerta 3.8 - 5.3: total +10.5 30% · Schalke 04 +6.5 10% · Dortmund +4.5 58%  
+🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Schalke 04 + Menos de 2.5 tarjetas de Dortmund + Menos de 5.5 córners de Schalke 04 → prob. 49%, cuota justa 2.05 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tiros a puerta de Schalke 04 + Menos de 2.5 tarjetas de Dortmund + Menos de 5.5 córners de Schalke 04 + Menos de 2.5 goles + Más de 10.5 faltas de Dortmund → prob. 16%, cuota justa 6.13  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Dortmund + Menos de 2.5 goles): cuota Unibet aprox. 3.79 (producto de piernas) · prob. 43% · ventaja +64% → 1 u en la banca de simulación  
+
+## Schalke 04 vs Dortmund — 06/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 12.5 córners** @ **1.19** (Unibet) · prob 80% vs casas 78% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.77 - 1.56)  
+1 12% · X 24% · 2 64%  
+1X 36% · X2 88% · 12 76%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 43%  
+Marcadores: 0-1 15% · 1-1 12% · 0-2 12% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Schalke 04 ➖❌❌➖❌ | Dortmund ✅➖✅✅❌  
+• H2H: 34 desde 2005: 11V-11E-12D · 3.0 goles/partido · +2.5 en 65%  
+• Bajas: Schalke 04: 0 fuera, 7 duda; Dortmund: 2 fuera, 3 duda (G. Konstantelias, Emre Can)  
+• Favorito de las casas: Dortmund @ 1.65  
+📐 **Estadísticas esperadas**  
+Córners 4.3 - 5.1: total +10.5 36% · Schalke 04 +5.5 29% · Dortmund +4.5 54%  
+Tarjetas 1.9 - 1.8: total +3.5 49% · Schalke 04 +2.5 29% · Dortmund +2.5 27%  
+Faltas 11.2 - 11.4: total +21.5 57% · Schalke 04 +10.5 56% · Dortmund +10.5 58%  
+Tiros a puerta 3.8 - 5.3: total +10.5 30% · Schalke 04 +6.5 10% · Dortmund +4.5 58%  
+🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Schalke 04 + Menos de 2.5 tarjetas de Dortmund + Menos de 5.5 córners de Schalke 04 → prob. 49%, cuota justa 2.05 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tiros a puerta de Schalke 04 + Menos de 2.5 tarjetas de Dortmund + Menos de 5.5 córners de Schalke 04 + Menos de 2.5 goles + Más de 10.5 faltas de Dortmund → prob. 16%, cuota justa 6.13  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Dortmund + Menos de 2.5 goles): cuota Unibet aprox. 3.79 (producto de piernas) · prob. 43% · ventaja +64% → 1 u en la banca de simulación  
+
+## Schalke 04 vs Dortmund — 06/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 4.5 córners de Schalke 04** @ **2.43** (Unibet) · prob 40% vs casas 38% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.77 - 1.56)  
+1 12% · X 24% · 2 64%  
+1X 36% · X2 88% · 12 76%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 43%  
+Marcadores: 0-1 15% · 1-1 12% · 0-2 12% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Schalke 04 ➖❌❌➖❌ | Dortmund ✅➖✅✅❌  
+• H2H: 34 desde 2005: 11V-11E-12D · 3.0 goles/partido · +2.5 en 65%  
+• Bajas: Schalke 04: 0 fuera, 7 duda; Dortmund: 2 fuera, 3 duda (G. Konstantelias, Emre Can)  
+• Favorito de las casas: Dortmund @ 1.65  
+📐 **Estadísticas esperadas**  
+Córners 4.3 - 5.1: total +10.5 36% · Schalke 04 +5.5 29% · Dortmund +4.5 54%  
+Tarjetas 1.9 - 1.8: total +3.5 49% · Schalke 04 +2.5 29% · Dortmund +2.5 27%  
+Faltas 11.2 - 11.4: total +21.5 57% · Schalke 04 +10.5 56% · Dortmund +10.5 58%  
+Tiros a puerta 3.8 - 5.3: total +10.5 30% · Schalke 04 +6.5 10% · Dortmund +4.5 58%  
+🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Schalke 04 + Menos de 2.5 tarjetas de Dortmund + Menos de 5.5 córners de Schalke 04 → prob. 49%, cuota justa 2.05 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tiros a puerta de Schalke 04 + Menos de 2.5 tarjetas de Dortmund + Menos de 5.5 córners de Schalke 04 + Menos de 2.5 goles + Más de 10.5 faltas de Dortmund → prob. 16%, cuota justa 6.13  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Dortmund + Menos de 2.5 goles): cuota Unibet aprox. 3.79 (producto de piernas) · prob. 43% · ventaja +64% → 1 u en la banca de simulación  
+
+## Schalke 04 vs Dortmund — 06/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 6.5 córners de Schalke 04** @ **1.11** (Unibet) · prob 82% vs casas 82% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.77 - 1.56)  
+1 12% · X 24% · 2 64%  
+1X 36% · X2 88% · 12 76%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 43%  
+Marcadores: 0-1 15% · 1-1 12% · 0-2 12% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Schalke 04 ➖❌❌➖❌ | Dortmund ✅➖✅✅❌  
+• H2H: 34 desde 2005: 11V-11E-12D · 3.0 goles/partido · +2.5 en 65%  
+• Bajas: Schalke 04: 0 fuera, 7 duda; Dortmund: 2 fuera, 3 duda (G. Konstantelias, Emre Can)  
+• Favorito de las casas: Dortmund @ 1.65  
+📐 **Estadísticas esperadas**  
+Córners 4.3 - 5.1: total +10.5 36% · Schalke 04 +5.5 29% · Dortmund +4.5 54%  
+Tarjetas 1.9 - 1.8: total +3.5 49% · Schalke 04 +2.5 29% · Dortmund +2.5 27%  
+Faltas 11.2 - 11.4: total +21.5 57% · Schalke 04 +10.5 56% · Dortmund +10.5 58%  
+Tiros a puerta 3.8 - 5.3: total +10.5 30% · Schalke 04 +6.5 10% · Dortmund +4.5 58%  
+🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Schalke 04 + Menos de 2.5 tarjetas de Dortmund + Menos de 5.5 córners de Schalke 04 → prob. 49%, cuota justa 2.05 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tiros a puerta de Schalke 04 + Menos de 2.5 tarjetas de Dortmund + Menos de 5.5 córners de Schalke 04 + Menos de 2.5 goles + Más de 10.5 faltas de Dortmund → prob. 16%, cuota justa 6.13  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Dortmund + Menos de 2.5 goles): cuota Unibet aprox. 3.79 (producto de piernas) · prob. 43% · ventaja +64% → 1 u en la banca de simulación  
 
 ## Brondby vs Odense — 06/12 · 16:00
 
