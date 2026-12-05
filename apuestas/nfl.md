@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 05/12/2026 02:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 02:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## New Mexico Lobos vs North Dakota State Bison — 05/12 · 03:00
 

@@ -1,6 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 05/12/2026 02:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 02:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Dallas Mavericks vs San Antonio Spurs — 05/12 · 03:30
 
