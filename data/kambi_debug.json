@@ -2,11 +2,11 @@
  "nba": {
   "kambi": 7,
   "ejemplo_kambi": [
-   "Phoenix Suns vs Sacramento Kings 2026-12-03 02:10:00+00:00",
-   "LA Clippers vs Minnesota Timberwolves 2026-12-03 03:40:00+00:00",
-   "Miami Heat vs Washington Wizards 2026-12-04 00:30:00+00:00"
+   "Detroit Pistons vs Boston Celtics 2026-12-06 00:30:00+00:00",
+   "Portland Trail Blazers vs Memphis Grizzlies 2026-12-06 03:00:00+00:00",
+   "Houston Rockets vs Phoenix Suns 2026-12-06 20:30:00+00:00"
   ],
-  "buscado": "Portland Trail Blazers vs Utah Jazz 2026-12-04T03:00Z",
-  "hora": "2026-12-03 03:49"
+  "buscado": "Minnesota Timberwolves vs LA Clippers 2026-12-07T00:00Z",
+  "hora": "2026-12-05 12:11"
  }
 }

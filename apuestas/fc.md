@@ -1,62 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 05/12/2026 12:45 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## imagin vs v1nniePuh — 05/12 · 12:50
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana imagin** @ **2.50** (Unibet) · prob 42% vs casas 35% · ventaja +5%
-
-- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 92.633 partidos)  
-Goles esperados: imagin 4.62 · v1nniePuh 4.96  
-Ganador: imagin 42% · empate 15% · v1nniePuh 43%  
-Total: más de 9.5 goles 49% · menos 51%  
-Hándicap v1nniePuh: −1.5 35% · −2.5 24%  
-🔎 **Claves**  
-• Forma: imagin ❌➖❌✅❌ | v1nniePuh ✅➖❌❌❌  
-• Partidos: imagin 576 | v1nniePuh 992  
-• Liga: Champions League A 2x6  
-• Unibet: 1 2.50 · X 6.75 · 2 1.68 (sin margen 35%/13%/52%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.50 (+5%) · Paf España 2.50 (+5%)  
-
-## saportj vs Smetana — 05/12 · 12:56
-
-👀 candidata · 🎮⚽ FC 27 · CSL · **Gana Smetana** @ **1.56** (Unibet) · prob 71% vs casas 56% · ventaja +11%
-
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 92.633 partidos)  
-Goles esperados: saportj 2.67 · Smetana 3.92  
-Ganador: saportj 15% · empate 14% · Smetana 71%  
-Total: más de 6.5 goles 49% · menos 51%  
-Hándicap Smetana: −1.5 46% · −2.5 31%  
-🔎 **Claves**  
-• Forma: saportj ❌❌❌✅❌ | Smetana ✅✅✅❌✅  
-• Partidos: saportj 1437 | Smetana 1693  
-• Liga: CSL  
-• Unibet: 1 3.45 · X 4.90 · 2 1.56 (sin margen 26%/18%/56%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.56 (+11%) · Paf España 1.56 (+11%)  
-
-## Radahn vs Legion — 05/12 · 13:09
-
-👀 candidata · 🎮⚽ FC 27 · Volta Seria A · **Gana Radahn** @ **1.21** (cuota justa (sin casa)) · prob 83% vs casas 83% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 92.573 partidos)  
-Goles esperados: Radahn 4.94 · Legion 2.26  
-Ganador: Radahn 83% · empate 9% · Legion 8%  
-Total: más de 7.5 goles 43% · menos 57%  
-Hándicap Radahn: −1.5 66% · −2.5 52%  
-🔎 **Claves**  
-• Forma: Radahn ➖✅✅❌✅ | Legion ❌❌✅❌❌  
-• Partidos: Radahn 1343 | Legion 1762  
-• Liga: Volta Seria A  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+Actualizado 05/12/2026 13:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Int1liGenT vs Jokadinho — 05/12 · 13:22
 
@@ -77,6 +21,25 @@ Hándicap Int1liGenT: −1.5 30% · −2.5 18%
 • Unibet: 1 1.73 · X 4.90 · 2 2.80 (sin margen 51%/18%/31%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.80 (+5%) · Paf España 2.80 (+5%)  
 
+## Bomb1to vs LaikingDast — 05/12 · 13:37
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Bomb1to** @ **2.40** (Unibet) · prob 48% vs casas 36% · ventaja +16%
+
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 92.656 partidos)  
+Goles esperados: Bomb1to 3.37 · LaikingDast 3.07  
+Ganador: Bomb1to 48% · empate 18% · LaikingDast 33%  
+Total: más de 6.5 goles 47% · menos 53%  
+Hándicap Bomb1to: −1.5 31% · −2.5 19%  
+🔎 **Claves**  
+• Forma: Bomb1to ✅✅❌❌➖ | LaikingDast ➖✅➖✅✅  
+• Partidos: Bomb1to 1726 | LaikingDast 632  
+• Liga: Champions League B  
+• Unibet: 1 2.40 · X 2.50 · 2 2.95 (sin margen 36%/35%/29%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.40 (+16%) · Paf España 2.40 (+16%)  
+
 ## Loka vs spirtes — 05/12 · 13:42
 
 👀 candidata · 🎮⚽ FC 27 · CSL · **Gana Loka** @ **1.15** (cuota justa (sin casa)) · prob 87% vs casas 87% · ventaja +0%
@@ -94,4 +57,42 @@ Hándicap Loka: −1.5 67% · −2.5 53%
 • Partidos: Loka 1734 | spirtes 1658  
 • Liga: CSL  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Wboy vs Bomb1to — 05/12 · 13:49
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Wboy** @ **2.90** (Unibet) · prob 38% vs casas 30% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 92.656 partidos)  
+Goles esperados: Wboy 4.07 · Bomb1to 4.01  
+Ganador: Wboy 38% · empate 16% · Bomb1to 46%  
+Total: más de 8.5 goles 42% · menos 58%  
+Hándicap Wboy: −1.5 30% · −2.5 19%  
+🔎 **Claves**  
+• Forma: Wboy ❌❌✅✅✅ | Bomb1to ✅✅❌❌➖  
+• Partidos: Wboy 1502 | Bomb1to 1726  
+• Liga: Champions League B  
+• Unibet: 1 2.90 · X 4.00 · 2 1.81 (sin margen 30%/22%/48%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.90 (+10%) · Paf España 2.90 (+10%)  
+
+## v1nn vs cl1vlind — 05/12 · 13:52
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana cl1vlind** @ **2.90** (Unibet) · prob 38% vs casas 30% · ventaja +9%
+
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 92.656 partidos)  
+Goles esperados: v1nn 3.42 · cl1vlind 3.01  
+Ganador: v1nn 44% · empate 18% · cl1vlind 37%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap v1nn: −1.5 33% · −2.5 20%  
+🔎 **Claves**  
+• Forma: v1nn ➖✅✅❌✅ | cl1vlind ❌✅➖✅✅  
+• Partidos: v1nn 1106 | cl1vlind 1111  
+• Liga: LaLiga  
+• Unibet: 1 1.81 · X 4.00 · 2 2.90 (sin margen 48%/22%/30%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.90 (+9%) · Paf España 2.90 (+9%)  
 

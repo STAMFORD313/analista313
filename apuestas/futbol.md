@@ -1,552 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 05/12/2026 12:45 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Kaiserslautern vs Greuther Furth — 05/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Kaiserslautern -0.5 (hándicap asiático)** @ **1.93** (mejor del mercado) · prob 50% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.05 - 1.11)  
-1 55% · X 25% · 2 20%  
-1X 80% · X2 45% · 12 75%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 59%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Kaiserslautern ✅❌✅➖❌ | Greuther Furth ❌✅❌❌➖  
-• H2H: 24 desde 2006: 14V-2E-8D · 3.1 goles/partido · +2.5 en 79%  
-• Bajas: Kaiserslautern: 2 fuera, 2 duda (Kenny-Prince Redondo, Hendrick Zuck); Greuther Furth: 0 fuera, 5 duda  
-• Favorito de las casas: Kaiserslautern @ 1.93  
-📐 **Estadísticas esperadas**  
-Córners 6.1 - 4.9: total +10.5 54% · Kaiserslautern +5.5 53% · Greuther Furth +5.5 37%  
-Tarjetas 2.0 - 2.2: total +4.5 39% · Kaiserslautern +2.5 31% · Greuther Furth +2.5 36%  
-Faltas 11.0 - 10.8: total +22.5 42% · Kaiserslautern +11.5 42% · Greuther Furth +11.5 39%  
-Tiros a puerta 6.3 - 3.9: total +10.5 44% · Kaiserslautern +5.5 58% · Greuther Furth +4.5 36%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Kaiserslautern + Menos de 4.5 tiros a puerta de Greuther Furth + Menos de 5.5 córners de Greuther Furth → prob. 31%, cuota justa 3.27 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Kaiserslautern + Menos de 4.5 tiros a puerta de Greuther Furth + Menos de 5.5 córners de Greuther Furth + Más de 2.5 goles + Menos de 11.5 faltas de Greuther Furth → prob. 10%, cuota justa 9.68  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Greuther Furth + Más de 2.5 goles): cuota Unibet aprox. 2.39 (producto de piernas) · prob. 39% · ventaja -7%  
-
-## Kaiserslautern vs Greuther Furth — 05/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 9.5 córners** @ **1.57** (Unibet) · prob 62% vs casas 58% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.05 - 1.11)  
-1 55% · X 25% · 2 20%  
-1X 80% · X2 45% · 12 75%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 59%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Kaiserslautern ✅❌✅➖❌ | Greuther Furth ❌✅❌❌➖  
-• H2H: 24 desde 2006: 14V-2E-8D · 3.1 goles/partido · +2.5 en 79%  
-• Bajas: Kaiserslautern: 2 fuera, 2 duda (Kenny-Prince Redondo, Hendrick Zuck); Greuther Furth: 0 fuera, 5 duda  
-• Favorito de las casas: Kaiserslautern @ 1.93  
-📐 **Estadísticas esperadas**  
-Córners 6.1 - 4.9: total +10.5 54% · Kaiserslautern +5.5 53% · Greuther Furth +5.5 37%  
-Tarjetas 2.0 - 2.2: total +4.5 39% · Kaiserslautern +2.5 31% · Greuther Furth +2.5 36%  
-Faltas 11.0 - 10.8: total +22.5 42% · Kaiserslautern +11.5 42% · Greuther Furth +11.5 39%  
-Tiros a puerta 6.3 - 3.9: total +10.5 44% · Kaiserslautern +5.5 58% · Greuther Furth +4.5 36%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Kaiserslautern + Menos de 4.5 tiros a puerta de Greuther Furth + Menos de 5.5 córners de Greuther Furth → prob. 31%, cuota justa 3.27 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Kaiserslautern + Menos de 4.5 tiros a puerta de Greuther Furth + Menos de 5.5 córners de Greuther Furth + Más de 2.5 goles + Menos de 11.5 faltas de Greuther Furth → prob. 10%, cuota justa 9.68  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Greuther Furth + Más de 2.5 goles): cuota Unibet aprox. 2.39 (producto de piernas) · prob. 39% · ventaja -7%  
-
-## Kaiserslautern vs Greuther Furth — 05/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 12.5 córners** @ **1.30** (Unibet) · prob 69% vs casas 70% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.05 - 1.11)  
-1 55% · X 25% · 2 20%  
-1X 80% · X2 45% · 12 75%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 59%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Kaiserslautern ✅❌✅➖❌ | Greuther Furth ❌✅❌❌➖  
-• H2H: 24 desde 2006: 14V-2E-8D · 3.1 goles/partido · +2.5 en 79%  
-• Bajas: Kaiserslautern: 2 fuera, 2 duda (Kenny-Prince Redondo, Hendrick Zuck); Greuther Furth: 0 fuera, 5 duda  
-• Favorito de las casas: Kaiserslautern @ 1.93  
-📐 **Estadísticas esperadas**  
-Córners 6.1 - 4.9: total +10.5 54% · Kaiserslautern +5.5 53% · Greuther Furth +5.5 37%  
-Tarjetas 2.0 - 2.2: total +4.5 39% · Kaiserslautern +2.5 31% · Greuther Furth +2.5 36%  
-Faltas 11.0 - 10.8: total +22.5 42% · Kaiserslautern +11.5 42% · Greuther Furth +11.5 39%  
-Tiros a puerta 6.3 - 3.9: total +10.5 44% · Kaiserslautern +5.5 58% · Greuther Furth +4.5 36%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Kaiserslautern + Menos de 4.5 tiros a puerta de Greuther Furth + Menos de 5.5 córners de Greuther Furth → prob. 31%, cuota justa 3.27 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Kaiserslautern + Menos de 4.5 tiros a puerta de Greuther Furth + Menos de 5.5 córners de Greuther Furth + Más de 2.5 goles + Menos de 11.5 faltas de Greuther Furth → prob. 10%, cuota justa 9.68  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Greuther Furth + Más de 2.5 goles): cuota Unibet aprox. 2.39 (producto de piernas) · prob. 39% · ventaja -7%  
-
-## Kaiserslautern vs Greuther Furth — 05/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 5.5 córners de Kaiserslautern** @ **1.89** (Unibet) · prob 51% vs casas 48% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.05 - 1.11)  
-1 55% · X 25% · 2 20%  
-1X 80% · X2 45% · 12 75%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 59%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Kaiserslautern ✅❌✅➖❌ | Greuther Furth ❌✅❌❌➖  
-• H2H: 24 desde 2006: 14V-2E-8D · 3.1 goles/partido · +2.5 en 79%  
-• Bajas: Kaiserslautern: 2 fuera, 2 duda (Kenny-Prince Redondo, Hendrick Zuck); Greuther Furth: 0 fuera, 5 duda  
-• Favorito de las casas: Kaiserslautern @ 1.93  
-📐 **Estadísticas esperadas**  
-Córners 6.1 - 4.9: total +10.5 54% · Kaiserslautern +5.5 53% · Greuther Furth +5.5 37%  
-Tarjetas 2.0 - 2.2: total +4.5 39% · Kaiserslautern +2.5 31% · Greuther Furth +2.5 36%  
-Faltas 11.0 - 10.8: total +22.5 42% · Kaiserslautern +11.5 42% · Greuther Furth +11.5 39%  
-Tiros a puerta 6.3 - 3.9: total +10.5 44% · Kaiserslautern +5.5 58% · Greuther Furth +4.5 36%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Kaiserslautern + Menos de 4.5 tiros a puerta de Greuther Furth + Menos de 5.5 córners de Greuther Furth → prob. 31%, cuota justa 3.27 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Kaiserslautern + Menos de 4.5 tiros a puerta de Greuther Furth + Menos de 5.5 córners de Greuther Furth + Más de 2.5 goles + Menos de 11.5 faltas de Greuther Furth → prob. 10%, cuota justa 9.68  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Greuther Furth + Más de 2.5 goles): cuota Unibet aprox. 2.39 (producto de piernas) · prob. 39% · ventaja -7%  
-
-## Kaiserslautern vs Greuther Furth — 05/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 6.5 córners de Kaiserslautern** @ **1.46** (Unibet) · prob 61% vs casas 63% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.05 - 1.11)  
-1 55% · X 25% · 2 20%  
-1X 80% · X2 45% · 12 75%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 59%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Kaiserslautern ✅❌✅➖❌ | Greuther Furth ❌✅❌❌➖  
-• H2H: 24 desde 2006: 14V-2E-8D · 3.1 goles/partido · +2.5 en 79%  
-• Bajas: Kaiserslautern: 2 fuera, 2 duda (Kenny-Prince Redondo, Hendrick Zuck); Greuther Furth: 0 fuera, 5 duda  
-• Favorito de las casas: Kaiserslautern @ 1.93  
-📐 **Estadísticas esperadas**  
-Córners 6.1 - 4.9: total +10.5 54% · Kaiserslautern +5.5 53% · Greuther Furth +5.5 37%  
-Tarjetas 2.0 - 2.2: total +4.5 39% · Kaiserslautern +2.5 31% · Greuther Furth +2.5 36%  
-Faltas 11.0 - 10.8: total +22.5 42% · Kaiserslautern +11.5 42% · Greuther Furth +11.5 39%  
-Tiros a puerta 6.3 - 3.9: total +10.5 44% · Kaiserslautern +5.5 58% · Greuther Furth +4.5 36%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Kaiserslautern + Menos de 4.5 tiros a puerta de Greuther Furth + Menos de 5.5 córners de Greuther Furth → prob. 31%, cuota justa 3.27 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Kaiserslautern + Menos de 4.5 tiros a puerta de Greuther Furth + Menos de 5.5 córners de Greuther Furth + Más de 2.5 goles + Menos de 11.5 faltas de Greuther Furth → prob. 10%, cuota justa 9.68  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Greuther Furth + Más de 2.5 goles): cuota Unibet aprox. 2.39 (producto de piernas) · prob. 39% · ventaja -7%  
-
-## Kaiserslautern vs Greuther Furth — 05/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 3.5 córners de Greuther Furth** @ **1.45** (Unibet) · prob 65% vs casas 63% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.05 - 1.11)  
-1 55% · X 25% · 2 20%  
-1X 80% · X2 45% · 12 75%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 59%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Kaiserslautern ✅❌✅➖❌ | Greuther Furth ❌✅❌❌➖  
-• H2H: 24 desde 2006: 14V-2E-8D · 3.1 goles/partido · +2.5 en 79%  
-• Bajas: Kaiserslautern: 2 fuera, 2 duda (Kenny-Prince Redondo, Hendrick Zuck); Greuther Furth: 0 fuera, 5 duda  
-• Favorito de las casas: Kaiserslautern @ 1.93  
-📐 **Estadísticas esperadas**  
-Córners 6.1 - 4.9: total +10.5 54% · Kaiserslautern +5.5 53% · Greuther Furth +5.5 37%  
-Tarjetas 2.0 - 2.2: total +4.5 39% · Kaiserslautern +2.5 31% · Greuther Furth +2.5 36%  
-Faltas 11.0 - 10.8: total +22.5 42% · Kaiserslautern +11.5 42% · Greuther Furth +11.5 39%  
-Tiros a puerta 6.3 - 3.9: total +10.5 44% · Kaiserslautern +5.5 58% · Greuther Furth +4.5 36%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Kaiserslautern + Menos de 4.5 tiros a puerta de Greuther Furth + Menos de 5.5 córners de Greuther Furth → prob. 31%, cuota justa 3.27 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Kaiserslautern + Menos de 4.5 tiros a puerta de Greuther Furth + Menos de 5.5 córners de Greuther Furth + Más de 2.5 goles + Menos de 11.5 faltas de Greuther Furth → prob. 10%, cuota justa 9.68  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Greuther Furth + Más de 2.5 goles): cuota Unibet aprox. 2.39 (producto de piernas) · prob. 39% · ventaja -7%  
-
-## Kaiserslautern vs Greuther Furth — 05/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 5.5 córners de Greuther Furth** @ **1.44** (Unibet) · prob 63% vs casas 64% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.05 - 1.11)  
-1 55% · X 25% · 2 20%  
-1X 80% · X2 45% · 12 75%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 59%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Kaiserslautern ✅❌✅➖❌ | Greuther Furth ❌✅❌❌➖  
-• H2H: 24 desde 2006: 14V-2E-8D · 3.1 goles/partido · +2.5 en 79%  
-• Bajas: Kaiserslautern: 2 fuera, 2 duda (Kenny-Prince Redondo, Hendrick Zuck); Greuther Furth: 0 fuera, 5 duda  
-• Favorito de las casas: Kaiserslautern @ 1.93  
-📐 **Estadísticas esperadas**  
-Córners 6.1 - 4.9: total +10.5 54% · Kaiserslautern +5.5 53% · Greuther Furth +5.5 37%  
-Tarjetas 2.0 - 2.2: total +4.5 39% · Kaiserslautern +2.5 31% · Greuther Furth +2.5 36%  
-Faltas 11.0 - 10.8: total +22.5 42% · Kaiserslautern +11.5 42% · Greuther Furth +11.5 39%  
-Tiros a puerta 6.3 - 3.9: total +10.5 44% · Kaiserslautern +5.5 58% · Greuther Furth +4.5 36%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Kaiserslautern + Menos de 4.5 tiros a puerta de Greuther Furth + Menos de 5.5 córners de Greuther Furth → prob. 31%, cuota justa 3.27 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Kaiserslautern + Menos de 4.5 tiros a puerta de Greuther Furth + Menos de 5.5 córners de Greuther Furth + Más de 2.5 goles + Menos de 11.5 faltas de Greuther Furth → prob. 10%, cuota justa 9.68  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Greuther Furth + Más de 2.5 goles): cuota Unibet aprox. 2.39 (producto de piernas) · prob. 39% · ventaja -7%  
-
-## Karlsruhe vs Holstein Kiel — 05/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Karlsruhe +0 (hándicap asiático)** @ **2.00** (mejor del mercado) · prob 48% vs casas 48% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.72 - 1.46)  
-1 37% · X 28% · 2 35%  
-1X 65% · X2 63% · 12 72%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Karlsruhe ❌✅❌➖❌ | Holstein Kiel ✅❌❌❌✅  
-• H2H: 12 desde 2019: 4V-1E-7D · 3.2 goles/partido · +2.5 en 67%  
-• Bajas: Karlsruhe: 0 fuera, 1 duda; Holstein Kiel: 1 fuera, 1 duda (Patrick Erras)  
-• Favorito de las casas: Holstein Kiel @ 2.45  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 5.0: total +10.5 48% · Karlsruhe +5.5 45% · Holstein Kiel +5.5 38%  
-Tarjetas 2.1 - 2.5: total +4.5 49% · Karlsruhe +2.5 35% · Holstein Kiel +2.5 47%  
-Faltas 12.7 - 12.9: total +22.5 70% · Karlsruhe +11.5 60% · Holstein Kiel +11.5 63%  
-Tiros a puerta 5.2 - 4.1: total +10.5 35% · Karlsruhe +5.5 42% · Holstein Kiel +4.5 40%  
-🧩 Crear apuesta: Más de 22.5 faltas + Menos de 10.5 tiros a puerta + Menos de 2.5 tarjetas de Karlsruhe → prob. 28%, cuota justa 3.53 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 22.5 faltas + Menos de 10.5 tiros a puerta + Menos de 2.5 tarjetas de Karlsruhe + Menos de 5.5 córners de Holstein Kiel + Más de 2.5 goles → prob. 9%, cuota justa 10.75  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Holstein Kiel + Más de 2.5 goles): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 38% · ventaja -4%  
-
-## Karlsruhe vs Holstein Kiel — 05/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 4.5 córners de Karlsruhe** @ **1.71** (Unibet) · prob 56% vs casas 54% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.72 - 1.46)  
-1 37% · X 28% · 2 35%  
-1X 65% · X2 63% · 12 72%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Karlsruhe ❌✅❌➖❌ | Holstein Kiel ✅❌❌❌✅  
-• H2H: 12 desde 2019: 4V-1E-7D · 3.2 goles/partido · +2.5 en 67%  
-• Bajas: Karlsruhe: 0 fuera, 1 duda; Holstein Kiel: 1 fuera, 1 duda (Patrick Erras)  
-• Favorito de las casas: Holstein Kiel @ 2.45  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 5.0: total +10.5 48% · Karlsruhe +5.5 45% · Holstein Kiel +5.5 38%  
-Tarjetas 2.1 - 2.5: total +4.5 49% · Karlsruhe +2.5 35% · Holstein Kiel +2.5 47%  
-Faltas 12.7 - 12.9: total +22.5 70% · Karlsruhe +11.5 60% · Holstein Kiel +11.5 63%  
-Tiros a puerta 5.2 - 4.1: total +10.5 35% · Karlsruhe +5.5 42% · Holstein Kiel +4.5 40%  
-🧩 Crear apuesta: Más de 22.5 faltas + Menos de 10.5 tiros a puerta + Menos de 2.5 tarjetas de Karlsruhe → prob. 28%, cuota justa 3.53 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 22.5 faltas + Menos de 10.5 tiros a puerta + Menos de 2.5 tarjetas de Karlsruhe + Menos de 5.5 córners de Holstein Kiel + Más de 2.5 goles → prob. 9%, cuota justa 10.75  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Holstein Kiel + Más de 2.5 goles): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 38% · ventaja -4%  
-
-## Karlsruhe vs Holstein Kiel — 05/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 6.5 córners de Karlsruhe** @ **1.30** (Unibet) · prob 69% vs casas 70% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.72 - 1.46)  
-1 37% · X 28% · 2 35%  
-1X 65% · X2 63% · 12 72%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Karlsruhe ❌✅❌➖❌ | Holstein Kiel ✅❌❌❌✅  
-• H2H: 12 desde 2019: 4V-1E-7D · 3.2 goles/partido · +2.5 en 67%  
-• Bajas: Karlsruhe: 0 fuera, 1 duda; Holstein Kiel: 1 fuera, 1 duda (Patrick Erras)  
-• Favorito de las casas: Holstein Kiel @ 2.45  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 5.0: total +10.5 48% · Karlsruhe +5.5 45% · Holstein Kiel +5.5 38%  
-Tarjetas 2.1 - 2.5: total +4.5 49% · Karlsruhe +2.5 35% · Holstein Kiel +2.5 47%  
-Faltas 12.7 - 12.9: total +22.5 70% · Karlsruhe +11.5 60% · Holstein Kiel +11.5 63%  
-Tiros a puerta 5.2 - 4.1: total +10.5 35% · Karlsruhe +5.5 42% · Holstein Kiel +4.5 40%  
-🧩 Crear apuesta: Más de 22.5 faltas + Menos de 10.5 tiros a puerta + Menos de 2.5 tarjetas de Karlsruhe → prob. 28%, cuota justa 3.53 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 22.5 faltas + Menos de 10.5 tiros a puerta + Menos de 2.5 tarjetas de Karlsruhe + Menos de 5.5 córners de Holstein Kiel + Más de 2.5 goles → prob. 9%, cuota justa 10.75  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Holstein Kiel + Más de 2.5 goles): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 38% · ventaja -4%  
-
-## Karlsruhe vs Holstein Kiel — 05/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 4.5 córners de Holstein Kiel** @ **1.68** (Unibet) · prob 54% vs casas 55% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.72 - 1.46)  
-1 37% · X 28% · 2 35%  
-1X 65% · X2 63% · 12 72%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Karlsruhe ❌✅❌➖❌ | Holstein Kiel ✅❌❌❌✅  
-• H2H: 12 desde 2019: 4V-1E-7D · 3.2 goles/partido · +2.5 en 67%  
-• Bajas: Karlsruhe: 0 fuera, 1 duda; Holstein Kiel: 1 fuera, 1 duda (Patrick Erras)  
-• Favorito de las casas: Holstein Kiel @ 2.45  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 5.0: total +10.5 48% · Karlsruhe +5.5 45% · Holstein Kiel +5.5 38%  
-Tarjetas 2.1 - 2.5: total +4.5 49% · Karlsruhe +2.5 35% · Holstein Kiel +2.5 47%  
-Faltas 12.7 - 12.9: total +22.5 70% · Karlsruhe +11.5 60% · Holstein Kiel +11.5 63%  
-Tiros a puerta 5.2 - 4.1: total +10.5 35% · Karlsruhe +5.5 42% · Holstein Kiel +4.5 40%  
-🧩 Crear apuesta: Más de 22.5 faltas + Menos de 10.5 tiros a puerta + Menos de 2.5 tarjetas de Karlsruhe → prob. 28%, cuota justa 3.53 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 22.5 faltas + Menos de 10.5 tiros a puerta + Menos de 2.5 tarjetas de Karlsruhe + Menos de 5.5 córners de Holstein Kiel + Más de 2.5 goles → prob. 9%, cuota justa 10.75  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Holstein Kiel + Más de 2.5 goles): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 38% · ventaja -4%  
-
-## Karlsruhe vs Holstein Kiel — 05/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 6.5 córners de Holstein Kiel** @ **1.33** (Unibet) · prob 71% vs casas 69% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.72 - 1.46)  
-1 37% · X 28% · 2 35%  
-1X 65% · X2 63% · 12 72%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Karlsruhe ❌✅❌➖❌ | Holstein Kiel ✅❌❌❌✅  
-• H2H: 12 desde 2019: 4V-1E-7D · 3.2 goles/partido · +2.5 en 67%  
-• Bajas: Karlsruhe: 0 fuera, 1 duda; Holstein Kiel: 1 fuera, 1 duda (Patrick Erras)  
-• Favorito de las casas: Holstein Kiel @ 2.45  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 5.0: total +10.5 48% · Karlsruhe +5.5 45% · Holstein Kiel +5.5 38%  
-Tarjetas 2.1 - 2.5: total +4.5 49% · Karlsruhe +2.5 35% · Holstein Kiel +2.5 47%  
-Faltas 12.7 - 12.9: total +22.5 70% · Karlsruhe +11.5 60% · Holstein Kiel +11.5 63%  
-Tiros a puerta 5.2 - 4.1: total +10.5 35% · Karlsruhe +5.5 42% · Holstein Kiel +4.5 40%  
-🧩 Crear apuesta: Más de 22.5 faltas + Menos de 10.5 tiros a puerta + Menos de 2.5 tarjetas de Karlsruhe → prob. 28%, cuota justa 3.53 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 22.5 faltas + Menos de 10.5 tiros a puerta + Menos de 2.5 tarjetas de Karlsruhe + Menos de 5.5 córners de Holstein Kiel + Más de 2.5 goles → prob. 9%, cuota justa 10.75  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Holstein Kiel + Más de 2.5 goles): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 38% · ventaja -4%  
-
-## Karlsruhe vs Holstein Kiel — 05/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 9.5 córners** @ **1.64** (Unibet) · prob 58% vs casas 56% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.72 - 1.46)  
-1 37% · X 28% · 2 35%  
-1X 65% · X2 63% · 12 72%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Karlsruhe ❌✅❌➖❌ | Holstein Kiel ✅❌❌❌✅  
-• H2H: 12 desde 2019: 4V-1E-7D · 3.2 goles/partido · +2.5 en 67%  
-• Bajas: Karlsruhe: 0 fuera, 1 duda; Holstein Kiel: 1 fuera, 1 duda (Patrick Erras)  
-• Favorito de las casas: Holstein Kiel @ 2.45  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 5.0: total +10.5 48% · Karlsruhe +5.5 45% · Holstein Kiel +5.5 38%  
-Tarjetas 2.1 - 2.5: total +4.5 49% · Karlsruhe +2.5 35% · Holstein Kiel +2.5 47%  
-Faltas 12.7 - 12.9: total +22.5 70% · Karlsruhe +11.5 60% · Holstein Kiel +11.5 63%  
-Tiros a puerta 5.2 - 4.1: total +10.5 35% · Karlsruhe +5.5 42% · Holstein Kiel +4.5 40%  
-🧩 Crear apuesta: Más de 22.5 faltas + Menos de 10.5 tiros a puerta + Menos de 2.5 tarjetas de Karlsruhe → prob. 28%, cuota justa 3.53 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 22.5 faltas + Menos de 10.5 tiros a puerta + Menos de 2.5 tarjetas de Karlsruhe + Menos de 5.5 córners de Holstein Kiel + Más de 2.5 goles → prob. 9%, cuota justa 10.75  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Holstein Kiel + Más de 2.5 goles): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 38% · ventaja -4%  
-
-## Karlsruhe vs Holstein Kiel — 05/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 11.5 córners** @ **1.45** (Unibet) · prob 63% vs casas 63% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.72 - 1.46)  
-1 37% · X 28% · 2 35%  
-1X 65% · X2 63% · 12 72%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Karlsruhe ❌✅❌➖❌ | Holstein Kiel ✅❌❌❌✅  
-• H2H: 12 desde 2019: 4V-1E-7D · 3.2 goles/partido · +2.5 en 67%  
-• Bajas: Karlsruhe: 0 fuera, 1 duda; Holstein Kiel: 1 fuera, 1 duda (Patrick Erras)  
-• Favorito de las casas: Holstein Kiel @ 2.45  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 5.0: total +10.5 48% · Karlsruhe +5.5 45% · Holstein Kiel +5.5 38%  
-Tarjetas 2.1 - 2.5: total +4.5 49% · Karlsruhe +2.5 35% · Holstein Kiel +2.5 47%  
-Faltas 12.7 - 12.9: total +22.5 70% · Karlsruhe +11.5 60% · Holstein Kiel +11.5 63%  
-Tiros a puerta 5.2 - 4.1: total +10.5 35% · Karlsruhe +5.5 42% · Holstein Kiel +4.5 40%  
-🧩 Crear apuesta: Más de 22.5 faltas + Menos de 10.5 tiros a puerta + Menos de 2.5 tarjetas de Karlsruhe → prob. 28%, cuota justa 3.53 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 22.5 faltas + Menos de 10.5 tiros a puerta + Menos de 2.5 tarjetas de Karlsruhe + Menos de 5.5 córners de Holstein Kiel + Más de 2.5 goles → prob. 9%, cuota justa 10.75  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Holstein Kiel + Más de 2.5 goles): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 38% · ventaja -4%  
-
-## Nurnberg vs Bochum — 05/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 2.5 goles** @ **1.67** (Bet365) · prob 57% vs casas 57% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ goles» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.37 - 1.10)  
-1 43% · X 29% · 2 28%  
-1X 72% · X2 57% · 12 71%  
-+1.5 71% · +2.5 45% · +3.5 24% · Ambos marcan 50%  
-Marcadores: 1-1 13% · 1-0 11% · 0-0 9% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Nurnberg ❌✅✅❌❌ | Bochum ➖✅✅❌✅  
-• H2H: 20 desde 2006: 3V-10E-7D · 2.6 goles/partido · +2.5 en 40%  
-• Bajas: Nurnberg: 2 fuera, 3 duda (Rafael Lubach, Mohamed Ali Zoma); Bochum: 1 fuera, 3 duda (Tom Meyer)  
-• Favorito de las casas: Nurnberg @ 2.10  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 4.6: total +10.5 55% · Nurnberg +5.5 58% · Bochum +5.5 33%  
-Tarjetas 1.8 - 2.8: total +4.5 47% · Nurnberg +2.5 26% · Bochum +2.5 53%  
-Faltas 8.4 - 13.0: total +22.5 40% · Nurnberg +11.5 15% · Bochum +11.5 64%  
-Tiros a puerta 5.9 - 4.1: total +10.5 42% · Nurnberg +5.5 53% · Bochum +4.5 39%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Nurnberg + Menos de 2.5 tarjetas de Nurnberg + Menos de 5.5 córners de Bochum → prob. 44%, cuota justa 2.29 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Nurnberg + Menos de 2.5 tarjetas de Nurnberg + Menos de 5.5 córners de Bochum + Menos de 4.5 tiros a puerta de Bochum + Menos de 2.5 goles → prob. 18%, cuota justa 5.59  
-🎯 Simulada (con cuota: Menos de 5.5 córners de Bochum + Menos de 2.5 goles): cuota Unibet aprox. 3.07 (producto de piernas) · prob. 37% · ventaja +13% → 1 u en la banca de simulación  
-
-## Nurnberg vs Bochum — 05/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 3.5 córners de Bochum** @ **1.49** (Unibet) · prob 62% vs casas 62% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.37 - 1.10)  
-1 43% · X 29% · 2 28%  
-1X 72% · X2 57% · 12 71%  
-+1.5 71% · +2.5 45% · +3.5 24% · Ambos marcan 50%  
-Marcadores: 1-1 13% · 1-0 11% · 0-0 9% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Nurnberg ❌✅✅❌❌ | Bochum ➖✅✅❌✅  
-• H2H: 20 desde 2006: 3V-10E-7D · 2.6 goles/partido · +2.5 en 40%  
-• Bajas: Nurnberg: 2 fuera, 3 duda (Rafael Lubach, Mohamed Ali Zoma); Bochum: 1 fuera, 3 duda (Tom Meyer)  
-• Favorito de las casas: Nurnberg @ 2.10  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 4.6: total +10.5 55% · Nurnberg +5.5 58% · Bochum +5.5 33%  
-Tarjetas 1.8 - 2.8: total +4.5 47% · Nurnberg +2.5 26% · Bochum +2.5 53%  
-Faltas 8.4 - 13.0: total +22.5 40% · Nurnberg +11.5 15% · Bochum +11.5 64%  
-Tiros a puerta 5.9 - 4.1: total +10.5 42% · Nurnberg +5.5 53% · Bochum +4.5 39%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Nurnberg + Menos de 2.5 tarjetas de Nurnberg + Menos de 5.5 córners de Bochum → prob. 44%, cuota justa 2.29 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Nurnberg + Menos de 2.5 tarjetas de Nurnberg + Menos de 5.5 córners de Bochum + Menos de 4.5 tiros a puerta de Bochum + Menos de 2.5 goles → prob. 18%, cuota justa 5.59  
-🎯 Simulada (con cuota: Menos de 5.5 córners de Bochum + Menos de 2.5 goles): cuota Unibet aprox. 3.07 (producto de piernas) · prob. 37% · ventaja +13% → 1 u en la banca de simulación  
-
-## Nurnberg vs Bochum — 05/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 5.5 córners de Bochum** @ **1.41** (Unibet) · prob 66% vs casas 65% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.37 - 1.10)  
-1 43% · X 29% · 2 28%  
-1X 72% · X2 57% · 12 71%  
-+1.5 71% · +2.5 45% · +3.5 24% · Ambos marcan 50%  
-Marcadores: 1-1 13% · 1-0 11% · 0-0 9% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Nurnberg ❌✅✅❌❌ | Bochum ➖✅✅❌✅  
-• H2H: 20 desde 2006: 3V-10E-7D · 2.6 goles/partido · +2.5 en 40%  
-• Bajas: Nurnberg: 2 fuera, 3 duda (Rafael Lubach, Mohamed Ali Zoma); Bochum: 1 fuera, 3 duda (Tom Meyer)  
-• Favorito de las casas: Nurnberg @ 2.10  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 4.6: total +10.5 55% · Nurnberg +5.5 58% · Bochum +5.5 33%  
-Tarjetas 1.8 - 2.8: total +4.5 47% · Nurnberg +2.5 26% · Bochum +2.5 53%  
-Faltas 8.4 - 13.0: total +22.5 40% · Nurnberg +11.5 15% · Bochum +11.5 64%  
-Tiros a puerta 5.9 - 4.1: total +10.5 42% · Nurnberg +5.5 53% · Bochum +4.5 39%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Nurnberg + Menos de 2.5 tarjetas de Nurnberg + Menos de 5.5 córners de Bochum → prob. 44%, cuota justa 2.29 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Nurnberg + Menos de 2.5 tarjetas de Nurnberg + Menos de 5.5 córners de Bochum + Menos de 4.5 tiros a puerta de Bochum + Menos de 2.5 goles → prob. 18%, cuota justa 5.59  
-🎯 Simulada (con cuota: Menos de 5.5 córners de Bochum + Menos de 2.5 goles): cuota Unibet aprox. 3.07 (producto de piernas) · prob. 37% · ventaja +13% → 1 u en la banca de simulación  
-
-## Nurnberg vs Bochum — 05/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 9.5 córners** @ **1.61** (Unibet) · prob 62% vs casas 57% · ventaja -1%
-
-- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.37 - 1.10)  
-1 43% · X 29% · 2 28%  
-1X 72% · X2 57% · 12 71%  
-+1.5 71% · +2.5 45% · +3.5 24% · Ambos marcan 50%  
-Marcadores: 1-1 13% · 1-0 11% · 0-0 9% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Nurnberg ❌✅✅❌❌ | Bochum ➖✅✅❌✅  
-• H2H: 20 desde 2006: 3V-10E-7D · 2.6 goles/partido · +2.5 en 40%  
-• Bajas: Nurnberg: 2 fuera, 3 duda (Rafael Lubach, Mohamed Ali Zoma); Bochum: 1 fuera, 3 duda (Tom Meyer)  
-• Favorito de las casas: Nurnberg @ 2.10  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 4.6: total +10.5 55% · Nurnberg +5.5 58% · Bochum +5.5 33%  
-Tarjetas 1.8 - 2.8: total +4.5 47% · Nurnberg +2.5 26% · Bochum +2.5 53%  
-Faltas 8.4 - 13.0: total +22.5 40% · Nurnberg +11.5 15% · Bochum +11.5 64%  
-Tiros a puerta 5.9 - 4.1: total +10.5 42% · Nurnberg +5.5 53% · Bochum +4.5 39%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Nurnberg + Menos de 2.5 tarjetas de Nurnberg + Menos de 5.5 córners de Bochum → prob. 44%, cuota justa 2.29 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Nurnberg + Menos de 2.5 tarjetas de Nurnberg + Menos de 5.5 córners de Bochum + Menos de 4.5 tiros a puerta de Bochum + Menos de 2.5 goles → prob. 18%, cuota justa 5.59  
-🎯 Simulada (con cuota: Menos de 5.5 córners de Bochum + Menos de 2.5 goles): cuota Unibet aprox. 3.07 (producto de piernas) · prob. 37% · ventaja +13% → 1 u en la banca de simulación  
-
-## Nurnberg vs Bochum — 05/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 12.5 córners** @ **1.30** (Unibet) · prob 68% vs casas 70% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.37 - 1.10)  
-1 43% · X 29% · 2 28%  
-1X 72% · X2 57% · 12 71%  
-+1.5 71% · +2.5 45% · +3.5 24% · Ambos marcan 50%  
-Marcadores: 1-1 13% · 1-0 11% · 0-0 9% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Nurnberg ❌✅✅❌❌ | Bochum ➖✅✅❌✅  
-• H2H: 20 desde 2006: 3V-10E-7D · 2.6 goles/partido · +2.5 en 40%  
-• Bajas: Nurnberg: 2 fuera, 3 duda (Rafael Lubach, Mohamed Ali Zoma); Bochum: 1 fuera, 3 duda (Tom Meyer)  
-• Favorito de las casas: Nurnberg @ 2.10  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 4.6: total +10.5 55% · Nurnberg +5.5 58% · Bochum +5.5 33%  
-Tarjetas 1.8 - 2.8: total +4.5 47% · Nurnberg +2.5 26% · Bochum +2.5 53%  
-Faltas 8.4 - 13.0: total +22.5 40% · Nurnberg +11.5 15% · Bochum +11.5 64%  
-Tiros a puerta 5.9 - 4.1: total +10.5 42% · Nurnberg +5.5 53% · Bochum +4.5 39%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Nurnberg + Menos de 2.5 tarjetas de Nurnberg + Menos de 5.5 córners de Bochum → prob. 44%, cuota justa 2.29 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Nurnberg + Menos de 2.5 tarjetas de Nurnberg + Menos de 5.5 córners de Bochum + Menos de 4.5 tiros a puerta de Bochum + Menos de 2.5 goles → prob. 18%, cuota justa 5.59  
-🎯 Simulada (con cuota: Menos de 5.5 córners de Bochum + Menos de 2.5 goles): cuota Unibet aprox. 3.07 (producto de piernas) · prob. 37% · ventaja +13% → 1 u en la banca de simulación  
-
-## Nurnberg vs Bochum — 05/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 6.5 córners de Nurnberg** @ **2.38** (Unibet) · prob 42% vs casas 38% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.37 - 1.10)  
-1 43% · X 29% · 2 28%  
-1X 72% · X2 57% · 12 71%  
-+1.5 71% · +2.5 45% · +3.5 24% · Ambos marcan 50%  
-Marcadores: 1-1 13% · 1-0 11% · 0-0 9% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Nurnberg ❌✅✅❌❌ | Bochum ➖✅✅❌✅  
-• H2H: 20 desde 2006: 3V-10E-7D · 2.6 goles/partido · +2.5 en 40%  
-• Bajas: Nurnberg: 2 fuera, 3 duda (Rafael Lubach, Mohamed Ali Zoma); Bochum: 1 fuera, 3 duda (Tom Meyer)  
-• Favorito de las casas: Nurnberg @ 2.10  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 4.6: total +10.5 55% · Nurnberg +5.5 58% · Bochum +5.5 33%  
-Tarjetas 1.8 - 2.8: total +4.5 47% · Nurnberg +2.5 26% · Bochum +2.5 53%  
-Faltas 8.4 - 13.0: total +22.5 40% · Nurnberg +11.5 15% · Bochum +11.5 64%  
-Tiros a puerta 5.9 - 4.1: total +10.5 42% · Nurnberg +5.5 53% · Bochum +4.5 39%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Nurnberg + Menos de 2.5 tarjetas de Nurnberg + Menos de 5.5 córners de Bochum → prob. 44%, cuota justa 2.29 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Nurnberg + Menos de 2.5 tarjetas de Nurnberg + Menos de 5.5 córners de Bochum + Menos de 4.5 tiros a puerta de Bochum + Menos de 2.5 goles → prob. 18%, cuota justa 5.59  
-🎯 Simulada (con cuota: Menos de 5.5 córners de Bochum + Menos de 2.5 goles): cuota Unibet aprox. 3.07 (producto de piernas) · prob. 37% · ventaja +13% → 1 u en la banca de simulación  
-
-## Nurnberg vs Bochum — 05/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 6.5 córners de Nurnberg** @ **1.49** (Unibet) · prob 58% vs casas 62% · ventaja -14%
-
-- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.37 - 1.10)  
-1 43% · X 29% · 2 28%  
-1X 72% · X2 57% · 12 71%  
-+1.5 71% · +2.5 45% · +3.5 24% · Ambos marcan 50%  
-Marcadores: 1-1 13% · 1-0 11% · 0-0 9% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Nurnberg ❌✅✅❌❌ | Bochum ➖✅✅❌✅  
-• H2H: 20 desde 2006: 3V-10E-7D · 2.6 goles/partido · +2.5 en 40%  
-• Bajas: Nurnberg: 2 fuera, 3 duda (Rafael Lubach, Mohamed Ali Zoma); Bochum: 1 fuera, 3 duda (Tom Meyer)  
-• Favorito de las casas: Nurnberg @ 2.10  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 4.6: total +10.5 55% · Nurnberg +5.5 58% · Bochum +5.5 33%  
-Tarjetas 1.8 - 2.8: total +4.5 47% · Nurnberg +2.5 26% · Bochum +2.5 53%  
-Faltas 8.4 - 13.0: total +22.5 40% · Nurnberg +11.5 15% · Bochum +11.5 64%  
-Tiros a puerta 5.9 - 4.1: total +10.5 42% · Nurnberg +5.5 53% · Bochum +4.5 39%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Nurnberg + Menos de 2.5 tarjetas de Nurnberg + Menos de 5.5 córners de Bochum → prob. 44%, cuota justa 2.29 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Nurnberg + Menos de 2.5 tarjetas de Nurnberg + Menos de 5.5 córners de Bochum + Menos de 4.5 tiros a puerta de Bochum + Menos de 2.5 goles → prob. 18%, cuota justa 5.59  
-🎯 Simulada (con cuota: Menos de 5.5 córners de Bochum + Menos de 2.5 goles): cuota Unibet aprox. 3.07 (producto de piernas) · prob. 37% · ventaja +13% → 1 u en la banca de simulación  
+Actualizado 05/12/2026 13:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Chelsea vs Liverpool — 05/12 · 13:30
 
@@ -11245,6 +10699,163 @@ Faltas 9.5 - 11.6: total +22.5 37% · Burnley +11.5 26% · Preston +11.5 48%
 Tiros a puerta 5.1 - 2.8: total +8.5 38% · Burnley +4.5 55% · Preston +3.5 30%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 4.5 córners de Preston → prob. 41%, cuota justa 2.41 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 4.5 córners de Preston + Menos de 3.5 tiros a puerta de Preston + Menos de 2.5 goles → prob. 19%, cuota justa 5.17  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Preston + Menos de 3.5 tiros a puerta de Preston + Menos de 2.5 goles): cuota Unibet aprox. 5.65 (producto de piernas) · prob. 33% · ventaja +88% → 1 u en la banca de simulación  
+
+## Burnley vs Preston — 06/12 · 13:00
+
+👀 candidata · 🏴 Championship · **Más de 8.5 córners** @ **1.35** (Unibet) · prob 70% vs casas 68% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.52 - 0.86)  
+1 56% · X 26% · 2 18%  
+1X 82% · X2 44% · 12 74%  
++1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 46%  
+Marcadores: 1-0 14% · 1-1 13% · 2-0 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Burnley ➖❌➖❌✅ | Preston ❌✅➖✅➖  
+• H2H: 16 desde 2005: 6V-4E-6D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Burnley: 0 fuera, 1 duda; Preston: 0 fuera, 1 duda  
+• Favorito de las casas: Burnley @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.5: total +10.5 49% · Burnley +5.5 64% · Preston +4.5 29%  
+Tarjetas 1.7 - 2.1: total +4.5 34% · Burnley +2.5 24% · Preston +2.5 36%  
+Faltas 9.5 - 11.6: total +22.5 37% · Burnley +11.5 26% · Preston +11.5 48%  
+Tiros a puerta 5.1 - 2.8: total +8.5 38% · Burnley +4.5 55% · Preston +3.5 30%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 4.5 córners de Preston → prob. 41%, cuota justa 2.41 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 4.5 córners de Preston + Menos de 3.5 tiros a puerta de Preston + Menos de 2.5 goles → prob. 19%, cuota justa 5.17  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Preston + Menos de 3.5 tiros a puerta de Preston + Menos de 2.5 goles): cuota Unibet aprox. 5.65 (producto de piernas) · prob. 33% · ventaja +88% → 1 u en la banca de simulación  
+
+## Burnley vs Preston — 06/12 · 13:00
+
+👀 candidata · 🏴 Championship · **Menos de 12.5 córners** @ **1.30** (Unibet) · prob 71% vs casas 70% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.52 - 0.86)  
+1 56% · X 26% · 2 18%  
+1X 82% · X2 44% · 12 74%  
++1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 46%  
+Marcadores: 1-0 14% · 1-1 13% · 2-0 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Burnley ➖❌➖❌✅ | Preston ❌✅➖✅➖  
+• H2H: 16 desde 2005: 6V-4E-6D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Burnley: 0 fuera, 1 duda; Preston: 0 fuera, 1 duda  
+• Favorito de las casas: Burnley @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.5: total +10.5 49% · Burnley +5.5 64% · Preston +4.5 29%  
+Tarjetas 1.7 - 2.1: total +4.5 34% · Burnley +2.5 24% · Preston +2.5 36%  
+Faltas 9.5 - 11.6: total +22.5 37% · Burnley +11.5 26% · Preston +11.5 48%  
+Tiros a puerta 5.1 - 2.8: total +8.5 38% · Burnley +4.5 55% · Preston +3.5 30%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 4.5 córners de Preston → prob. 41%, cuota justa 2.41 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 4.5 córners de Preston + Menos de 3.5 tiros a puerta de Preston + Menos de 2.5 goles → prob. 19%, cuota justa 5.17  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Preston + Menos de 3.5 tiros a puerta de Preston + Menos de 2.5 goles): cuota Unibet aprox. 5.65 (producto de piernas) · prob. 33% · ventaja +88% → 1 u en la banca de simulación  
+
+## Burnley vs Preston — 06/12 · 13:00
+
+👀 candidata · 🏴 Championship · **Más de 2.5 córners de Preston** @ **1.29** (Unibet) · prob 68% vs casas 71% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.52 - 0.86)  
+1 56% · X 26% · 2 18%  
+1X 82% · X2 44% · 12 74%  
++1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 46%  
+Marcadores: 1-0 14% · 1-1 13% · 2-0 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Burnley ➖❌➖❌✅ | Preston ❌✅➖✅➖  
+• H2H: 16 desde 2005: 6V-4E-6D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Burnley: 0 fuera, 1 duda; Preston: 0 fuera, 1 duda  
+• Favorito de las casas: Burnley @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.5: total +10.5 49% · Burnley +5.5 64% · Preston +4.5 29%  
+Tarjetas 1.7 - 2.1: total +4.5 34% · Burnley +2.5 24% · Preston +2.5 36%  
+Faltas 9.5 - 11.6: total +22.5 37% · Burnley +11.5 26% · Preston +11.5 48%  
+Tiros a puerta 5.1 - 2.8: total +8.5 38% · Burnley +4.5 55% · Preston +3.5 30%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 4.5 córners de Preston → prob. 41%, cuota justa 2.41 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 4.5 córners de Preston + Menos de 3.5 tiros a puerta de Preston + Menos de 2.5 goles → prob. 19%, cuota justa 5.17  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Preston + Menos de 3.5 tiros a puerta de Preston + Menos de 2.5 goles): cuota Unibet aprox. 5.65 (producto de piernas) · prob. 33% · ventaja +88% → 1 u en la banca de simulación  
+
+## Burnley vs Preston — 06/12 · 13:00
+
+👀 candidata · 🏴 Championship · **Menos de 2.5 córners de Preston** @ **3.20** (Unibet) · prob 32% vs casas 29% · ventaja +3%
+
+- ❌ Valor: ventaja +3% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.52 - 0.86)  
+1 56% · X 26% · 2 18%  
+1X 82% · X2 44% · 12 74%  
++1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 46%  
+Marcadores: 1-0 14% · 1-1 13% · 2-0 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Burnley ➖❌➖❌✅ | Preston ❌✅➖✅➖  
+• H2H: 16 desde 2005: 6V-4E-6D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Burnley: 0 fuera, 1 duda; Preston: 0 fuera, 1 duda  
+• Favorito de las casas: Burnley @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.5: total +10.5 49% · Burnley +5.5 64% · Preston +4.5 29%  
+Tarjetas 1.7 - 2.1: total +4.5 34% · Burnley +2.5 24% · Preston +2.5 36%  
+Faltas 9.5 - 11.6: total +22.5 37% · Burnley +11.5 26% · Preston +11.5 48%  
+Tiros a puerta 5.1 - 2.8: total +8.5 38% · Burnley +4.5 55% · Preston +3.5 30%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 4.5 córners de Preston → prob. 41%, cuota justa 2.41 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 4.5 córners de Preston + Menos de 3.5 tiros a puerta de Preston + Menos de 2.5 goles → prob. 19%, cuota justa 5.17  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Preston + Menos de 3.5 tiros a puerta de Preston + Menos de 2.5 goles): cuota Unibet aprox. 5.65 (producto de piernas) · prob. 33% · ventaja +88% → 1 u en la banca de simulación  
+
+## Burnley vs Preston — 06/12 · 13:00
+
+👀 candidata · 🏴 Championship · **Más de 7.5 córners de Burnley** @ **2.75** (Unibet) · prob 37% vs casas 33% · ventaja +1%
+
+- ❌ Valor: ventaja +1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.52 - 0.86)  
+1 56% · X 26% · 2 18%  
+1X 82% · X2 44% · 12 74%  
++1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 46%  
+Marcadores: 1-0 14% · 1-1 13% · 2-0 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Burnley ➖❌➖❌✅ | Preston ❌✅➖✅➖  
+• H2H: 16 desde 2005: 6V-4E-6D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Burnley: 0 fuera, 1 duda; Preston: 0 fuera, 1 duda  
+• Favorito de las casas: Burnley @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.5: total +10.5 49% · Burnley +5.5 64% · Preston +4.5 29%  
+Tarjetas 1.7 - 2.1: total +4.5 34% · Burnley +2.5 24% · Preston +2.5 36%  
+Faltas 9.5 - 11.6: total +22.5 37% · Burnley +11.5 26% · Preston +11.5 48%  
+Tiros a puerta 5.1 - 2.8: total +8.5 38% · Burnley +4.5 55% · Preston +3.5 30%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 4.5 córners de Preston → prob. 41%, cuota justa 2.41 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 4.5 córners de Preston + Menos de 3.5 tiros a puerta de Preston + Menos de 2.5 goles → prob. 19%, cuota justa 5.17  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Preston + Menos de 3.5 tiros a puerta de Preston + Menos de 2.5 goles): cuota Unibet aprox. 5.65 (producto de piernas) · prob. 33% · ventaja +88% → 1 u en la banca de simulación  
+
+## Burnley vs Preston — 06/12 · 13:00
+
+👀 candidata · 🏴 Championship · **Menos de 7.5 córners de Burnley** @ **1.37** (Unibet) · prob 63% vs casas 67% · ventaja -13%
+
+- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.52 - 0.86)  
+1 56% · X 26% · 2 18%  
+1X 82% · X2 44% · 12 74%  
++1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 46%  
+Marcadores: 1-0 14% · 1-1 13% · 2-0 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Burnley ➖❌➖❌✅ | Preston ❌✅➖✅➖  
+• H2H: 16 desde 2005: 6V-4E-6D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Burnley: 0 fuera, 1 duda; Preston: 0 fuera, 1 duda  
+• Favorito de las casas: Burnley @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.5: total +10.5 49% · Burnley +5.5 64% · Preston +4.5 29%  
+Tarjetas 1.7 - 2.1: total +4.5 34% · Burnley +2.5 24% · Preston +2.5 36%  
+Faltas 9.5 - 11.6: total +22.5 37% · Burnley +11.5 26% · Preston +11.5 48%  
+Tiros a puerta 5.1 - 2.8: total +8.5 38% · Burnley +4.5 55% · Preston +3.5 30%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 4.5 córners de Preston → prob. 41%, cuota justa 2.41 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 4.5 córners de Preston + Menos de 3.5 tiros a puerta de Preston + Menos de 2.5 goles → prob. 19%, cuota justa 5.17  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Preston + Menos de 3.5 tiros a puerta de Preston + Menos de 2.5 goles): cuota Unibet aprox. 5.65 (producto de piernas) · prob. 33% · ventaja +88% → 1 u en la banca de simulación  
 
 ## Darmstadt vs Braunschweig — 06/12 · 13:30
 
