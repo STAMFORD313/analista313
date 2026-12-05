@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-05 18:50",
- "n": 8858,
+ "fecha": "2026-12-05 19:19",
+ "n": 8859,
  "rentables": [
   {
    "segmento": "mercado=total · ventaja=0-5%",
@@ -499,11 +499,11 @@
   },
   {
    "segmento": "ventaja=5-15%",
-   "n": 2180,
-   "roi": -0.0734,
+   "n": 2181,
+   "roi": -0.0738,
    "se": 0.0308,
    "roi_antigua": -0.0784,
-   "roi_nueva": -0.0661,
+   "roi_nueva": -0.0671,
    "clv": -0.0103,
    "clv_se": 0.0105,
    "clv_n": 80
@@ -539,6 +539,17 @@
    "clv_n": 171
   },
   {
+   "segmento": "mercado=1X2 · ventaja=5-15%",
+   "n": 2036,
+   "roi": -0.069,
+   "se": 0.0323,
+   "roi_antigua": -0.0675,
+   "roi_nueva": -0.071,
+   "clv": -0.0131,
+   "clv_se": 0.009,
+   "clv_n": 57
+  },
+  {
    "segmento": "deporte=⚽ · mercado=corners · cuota=1.5-2",
    "n": 766,
    "roi": -0.0647,
@@ -553,17 +564,6 @@
    "se": 0.0304,
    "roi_antigua": -0.0255,
    "roi_nueva": -0.0875
-  },
-  {
-   "segmento": "mercado=1X2 · ventaja=5-15%",
-   "n": 2035,
-   "roi": -0.0685,
-   "se": 0.0324,
-   "roi_antigua": -0.0675,
-   "roi_nueva": -0.0699,
-   "clv": -0.0131,
-   "clv_se": 0.009,
-   "clv_n": 57
   },
   {
    "segmento": "cuota=1.5-2",
