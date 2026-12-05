@@ -92797,3 +92797,34 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2416010,2026-12-05T14:34:00Z,264199,Serie A,riko,dani,3.0,2.0
 2416145,2026-12-05T14:25:00Z,264158,Europa League,Mani,Dicca,4.0,3.0
 2416146,2026-12-05T14:25:00Z,264158,Europa League,Firminho,Lukapaja,6.0,3.0
+2415883,2026-12-05T14:42:00Z,264211,International A 2x6,trisedmice,Bosko,3.0,6.0
+2415884,2026-12-05T14:42:00Z,264211,International A 2x6,Lufy,steeffant,4.0,6.0
+2415885,2026-12-05T15:00:00Z,264211,International A 2x6,trisedmice,steeffant,6.0,5.0
+2415201,2026-12-05T14:43:00Z,264141,Volta Champions League A,Bob,Koss,3.0,2.0
+2415202,2026-12-05T14:43:00Z,264141,Volta Champions League A,Yerema,Andrew,5.0,4.0
+2415203,2026-12-05T14:52:00Z,264141,Volta Champions League A,Koss,Yerema,3.0,3.0
+2415204,2026-12-05T14:52:00Z,264141,Volta Champions League A,Mapiston,Bob,3.0,5.0
+2415205,2026-12-05T15:01:00Z,264141,Volta Champions League A,Yerema,Mapiston,2.0,10.0
+2415206,2026-12-05T15:01:00Z,264141,Volta Champions League A,Andrew,Koss,3.0,5.0
+2415515,2026-12-05T14:40:00Z,264182,Eredivisie,kanufriev,Shinobu,4.0,5.0
+2415516,2026-12-05T14:40:00Z,264182,Eredivisie,SDI,CIDCUDI,4.0,2.0
+2415517,2026-12-05T14:52:00Z,264182,Eredivisie,Shinobu,SDI,6.0,4.0
+2415518,2026-12-05T14:52:00Z,264182,Eredivisie,ramzes,kanufriev,1.0,6.0
+2415519,2026-12-05T15:04:00Z,264182,Eredivisie,SDI,ramzes,6.0,1.0
+2415520,2026-12-05T15:04:00Z,264182,Eredivisie,CIDCUDI,Shinobu,4.0,4.0
+2416009,2026-12-05T14:34:00Z,264199,Serie A,malverz,Han,3.0,3.0
+2416011,2026-12-05T14:46:00Z,264199,Serie A,dani,malverz,0.0,2.0
+2416012,2026-12-05T14:46:00Z,264199,Serie A,Han,Dov1n,1.0,3.0
+2416013,2026-12-05T14:58:00Z,264199,Serie A,Dov1n,dani,1.0,6.0
+2416014,2026-12-05T14:58:00Z,264199,Serie A,malverz,riko,1.0,2.0
+2416147,2026-12-05T14:37:00Z,264158,Europa League,Lukapaja,Mani,4.0,2.0
+2416148,2026-12-05T14:37:00Z,264158,Europa League,Dicca,pikalicaaa,2.0,4.0
+2416149,2026-12-05T14:49:00Z,264158,Europa League,pikalicaaa,Lukapaja,3.0,3.0
+2416150,2026-12-05T14:49:00Z,264158,Europa League,Mani,Firminho,3.0,4.0
+2416151,2026-12-05T15:01:00Z,264158,Europa League,Firminho,pikalicaaa,2.0,0.0
+2416152,2026-12-05T15:01:00Z,264158,Europa League,Lukapaja,Dicca,6.0,4.0
+2416285,2026-12-05T14:40:00Z,264166,Champions League B,llulle,Maki,2.0,2.0
+2416286,2026-12-05T14:40:00Z,264166,Champions League B,Krkula,Animal,4.0,2.0
+2416287,2026-12-05T14:52:00Z,264166,Champions League B,Animal,llulle,4.0,3.0
+2416288,2026-12-05T14:52:00Z,264166,Champions League B,Maki,chevare,3.0,5.0
+2416289,2026-12-05T15:04:00Z,264166,Champions League B,chevare,Animal,2.0,4.0

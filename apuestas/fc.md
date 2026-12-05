@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 05/12/2026 15:45 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 16:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Han vs Dov1n — 05/12 · 15:46
+## Maki vs llulle — 05/12 · 16:40
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Han** @ **3.70** (Unibet) · prob 30% vs casas 23% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana llulle** @ **3.15** (Unibet) · prob 34% vs casas 28% · ventaja +8%
 
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 92.798 partidos)  
-Goles esperados: Han 3.06 · Dov1n 3.54  
-Ganador: Han 30% · empate 18% · Dov1n 52%  
-Total: más de 6.5 goles 49% · menos 51%  
-Hándicap Dov1n: −1.5 34% · −2.5 21%  
+📊 **Escenarios** (Poisson por jugador, 92.829 partidos)  
+Goles esperados: Maki 3.50 · llulle 3.23  
+Ganador: Maki 48% · empate 18% · llulle 34%  
+Total: más de 6.5 goles 51% · menos 49%  
+Hándicap Maki: −1.5 31% · −2.5 19%  
 🔎 **Claves**  
-• Forma: Han ➖❌✅❌➖ | Dov1n ❌❌❌✅✅  
-• Partidos: Han 301 | Dov1n 1369  
+• Forma: Maki ➖➖✅➖❌ | llulle ❌➖✅➖❌  
+• Partidos: Maki 1053 | llulle 1083  
+• Liga: Champions League B  
+• Unibet: 1 1.65 · X 4.70 · 2 3.15 (sin margen 53%/19%/28%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.15 (+8%) · Paf España 3.15 (+8%)  
+
+## Animal vs Krkula — 05/12 · 16:40
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Krkula** @ **2.28** (Unibet) · prob 46% vs casas 38% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 92.829 partidos)  
+Goles esperados: Animal 3.47 · Krkula 3.88  
+Ganador: Animal 37% · empate 17% · Krkula 46%  
+Total: más de 7.5 goles 45% · menos 55%  
+Hándicap Krkula: −1.5 34% · −2.5 21%  
+🔎 **Claves**  
+• Forma: Animal ➖❌❌✅✅ | Krkula ✅✅❌❌✅  
+• Partidos: Animal 1083 | Krkula 889  
+• Liga: Champions League B  
+• Unibet: 1 2.12 · X 4.20 · 2 2.28 (sin margen 41%/21%/38%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.28 (+6%) · Paf España 2.28 (+6%)  
+
+## Dov1n vs Han — 05/12 · 16:46
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Han** @ **3.90** (Unibet) · prob 30% vs casas 22% · ventaja +19%
+
+- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 92.829 partidos)  
+Goles esperados: Dov1n 3.49 · Han 3.05  
+Ganador: Dov1n 52% · empate 18% · Han 30%  
+Total: más de 6.5 goles 48% · menos 52%  
+Hándicap Dov1n: −1.5 33% · −2.5 21%  
+🔎 **Claves**  
+• Forma: Dov1n ❌✅✅✅❌ | Han ✅❌➖➖❌  
+• Partidos: Dov1n 1371 | Han 303  
 • Liga: Serie A  
-• Unibet: 1 3.70 · X 5.80 · 2 1.40 (sin margen 23%/15%/62%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.70 (+12%) · Paf España 3.70 (+12%)  
-
-## Lukapaja vs Dicca — 05/12 · 16:01
-
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Dicca** @ **2.10** (Unibet) · prob 51% vs casas 41% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 92.798 partidos)  
-Goles esperados: Lukapaja 2.67 · Dicca 3.32  
-Ganador: Lukapaja 31% · empate 19% · Dicca 51%  
-Total: más de 5.5 goles 55% · menos 45%  
-Hándicap Dicca: −1.5 36% · −2.5 22%  
-🔎 **Claves**  
-• Forma: Lukapaja ❌➖❌➖❌ | Dicca ➖✅❌✅❌  
-• Partidos: Lukapaja 263 | Dicca 1130  
-• Liga: Europa League  
-• Unibet: 1 2.75 · X 3.15 · 2 2.10 (sin margen 31%/27%/41%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.10 (+7%) · Paf España 2.10 (+7%)  
-
-## Han vs dani — 05/12 · 16:10
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana dani** @ **2.65** (Unibet) · prob 44% vs casas 33% · ventaja +16%
-
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 92.798 partidos)  
-Goles esperados: Han 3.00 · dani 3.35  
-Ganador: Han 38% · empate 18% · dani 44%  
-Total: más de 6.5 goles 45% · menos 55%  
-Hándicap dani: −1.5 32% · −2.5 19%  
-🔎 **Claves**  
-• Forma: Han ➖❌✅❌➖ | dani ✅✅✅✅❌  
-• Partidos: Han 301 | dani 145  
-• Liga: Serie A  
-• Unibet: 1 1.77 · X 5.00 · 2 2.65 (sin margen 49%/18%/33%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.65 (+17%) · Paf España 2.65 (+17%)  
+• Unibet: 1 1.37 · X 5.80 · 2 3.90 (sin margen 63%/15%/22%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.90 (+19%) · Paf España 3.90 (+19%)  
 
