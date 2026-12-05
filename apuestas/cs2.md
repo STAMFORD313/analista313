@@ -1,6 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 05/12/2026 02:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 03:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## G2 vs Spirit — 05/12 · 12:00
 
@@ -133,4 +133,24 @@ Casas: Johnny Speeds 57% · Leo 43%
 🔫 **Kills esperados en la serie** (rango 80 %; mejor que la media de sus 10 últimas en 53.012 casos: log-loss 0.6818→0.6561; sin cuotas de props, solo referencia)  
 Johnny Speeds: draken 36 (21-53) · bsover 35 (20-51) · hampus 33 (19-49) · dex 33 (19-49) · Svedjehed 29 (17-44)  
 Leo: drac 36 (20-53) · aimy 35 (20-52) · next1me 33 (19-49) · Tarkky 33 (19-49) · leen 32 (18-48)  
+
+## Avengers vs Morningstar — 06/12 · 15:00
+
+👀 candidata · 🎮 CS2 · ESL Challenger League Season 52: Asia - Cup 4 · **Gana Avengers** @ **2.50** (Thunderpick) · prob 39% vs casas 36% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮 no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo por mapa, 77.635 partidos)  
+Mapa: Avengers 44% · Serie BO3: Avengers 41% - 59% Morningstar  
+Casas: Avengers 36% · Morningstar 64%  
+🔎 **Claves**  
+• Elo: Avengers 1520 (2 series) | Morningstar 1583 (29 series)  
+• Forma: Avengers ✅✅ | Morningstar ❌❌❌✅✅  
+• H2H: sin precedentes  
+• Torneo: ESL Challenger League Season 52: Asia - Cup 4 (nivel C)  
+• Cambios de plantilla: ninguno  
+🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
+• Avengers gana 2-1: 19% → cuota justa 5.25  
+• Morningstar gana 2-1: 24% → cuota justa 4.15  
 

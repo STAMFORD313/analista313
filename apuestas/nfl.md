@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 05/12/2026 02:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## New Mexico Lobos vs North Dakota State Bison — 05/12 · 03:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 39.5 puntos** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **49.6** puntos · línea 39.5  
-Más 51% · Menos 49%  
-🔎 **Claves**  
-• Forma: New Mexico Lobos ✅✅❌✅✅ | North Dakota State Bison ❌✅✅✅✅  
-• H2H: 1 desde 2026: 1-0  
-• Bajas: New Mexico Lobos: sin bajas; North Dakota State Bison: sin bajas  
-
-## New Mexico Lobos vs North Dakota State Bison — 05/12 · 03:00
-
-👀 candidata · 🏈 NCAA Football · **New Mexico Lobos -7** @ **1.89** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: New Mexico Lobos cubre -7 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: New Mexico Lobos ✅✅❌✅✅ | North Dakota State Bison ❌✅✅✅✅  
-• H2H: 1 desde 2026: 1-0  
-• Bajas: New Mexico Lobos: sin bajas; North Dakota State Bison: sin bajas  
-
-## New Mexico Lobos vs North Dakota State Bison — 05/12 · 03:00
-
-👀 candidata · 🏈 NCAA Football · **Gana New Mexico Lobos** @ **1.35** (DraftKings) · prob 71% vs casas 71% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.724 partidos y bajas)  
-Gana New Mexico Lobos 46% · Gana North Dakota State Bison 54%  
-Casas: New Mexico Lobos 71% · North Dakota State Bison 29%  
-Hándicap UNM -7 · Total puntos 39.5  
-🔎 **Claves**  
-• Forma: New Mexico Lobos ✅✅❌✅✅ | North Dakota State Bison ❌✅✅✅✅  
-• H2H: 1 desde 2026: 1-0  
-• Bajas: New Mexico Lobos: sin bajas; North Dakota State Bison: sin bajas  
-• Favorito de las casas: New Mexico Lobos @ 1.35  
+Actualizado 05/12/2026 03:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Miami Hurricanes vs Wake Forest Demon Deacons — 05/12 · 18:00
 

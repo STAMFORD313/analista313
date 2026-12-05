@@ -92227,14 +92227,14 @@ id,tournament_id,club1,club2,ht1,ht2
 2413416,264053,Boca Juniors,Real Madrid,,
 2413417,264053,Paris,Boca Juniors,,
 2413418,264053,River Plate,Man City,,
-2414855,264102,Belgium,Netherlands,3,2
-2414856,264102,Morocco,Portugal,3,0
-2414857,264102,Portugal,Belgium,3,1
-2414858,264102,Netherlands,Germany,2,4
-2414859,264102,Germany,Portugal,1,1
-2414234,264102,Belgium,Morocco,1,3
-2414235,264102,Morocco,Germany,1,0
-2414860,264102,Portugal,Netherlands,2,0
+2414855,264102,Belgium,Netherlands,3.0,2.0
+2414856,264102,Morocco,Portugal,3.0,0.0
+2414857,264102,Portugal,Belgium,3.0,1.0
+2414858,264102,Netherlands,Germany,2.0,4.0
+2414859,264102,Germany,Portugal,1.0,1.0
+2414234,264102,Belgium,Morocco,1.0,3.0
+2414235,264102,Morocco,Germany,1.0,0.0
+2414860,264102,Portugal,Netherlands,2.0,0.0
 2414861,264102,Netherlands,Morocco,,
 2414238,264102,Germany,Belgium,,
 2414862,264102,Netherlands,Belgium,,
@@ -92247,3 +92247,23 @@ id,tournament_id,club1,club2,ht1,ht2
 2414867,264102,Netherlands,Portugal,,
 2414868,264102,Morocco,Netherlands,,
 2414248,264102,Belgium,Germany,,
+2414369,264071,B Dortmund,Man City,0,3
+2414370,264071,Sporting CP,Arsenal,1,1
+2414371,264071,Arsenal,B Dortmund,3,1
+2414372,264071,Man City,Juventus,1,2
+2414373,264071,Juventus,Arsenal,4,1
+2414374,264071,B Dortmund,Sporting CP,0,5
+2414375,264071,Sporting CP,Juventus,2,1
+2414376,264071,Arsenal,Man City,3,1
+2414377,264071,Man City,Sporting CP,1,2
+2414378,264071,Juventus,B Dortmund,5,0
+2414379,264071,Man City,B Dortmund,,
+2414380,264071,Arsenal,Sporting CP,,
+2414381,264071,B Dortmund,Arsenal,,
+2414382,264071,Juventus,Man City,,
+2414383,264071,Arsenal,Juventus,,
+2414384,264071,Sporting CP,B Dortmund,,
+2414385,264071,Juventus,Sporting CP,,
+2414386,264071,Man City,Arsenal,,
+2414387,264071,Sporting CP,Man City,,
+2414388,264071,B Dortmund,Juventus,,
