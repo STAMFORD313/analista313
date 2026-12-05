@@ -39183,3 +39183,563 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-05,AZ Alkmaar vs PSV Eindhoven,Dave Kwakman,To score at least 2 goals,1.5,41.0,0.0244,0.0047,1,0.0,0
 2026-12-05,AZ Alkmaar vs PSV Eindhoven,Peer Koopmeiners,To score at least 2 goals,1.5,81.0,0.0123,0.0068,1,0.0,0
 2026-12-05,AZ Alkmaar vs PSV Eindhoven,Armando Obispo,To Score,0.5,8.5,0.1176,0.0314,1,0.0,0
+2026-12-05,Hannover vs Hertha,Jón Dagur Thorsteinsson,To Score,0.5,3.4,0.2941,0.1303,1,1.0,1
+2026-12-05,Hannover vs Hertha,Linus Gechter,To Score,0.5,8.0,0.125,0.0328,1,0.0,0
+2026-12-05,Hannover vs Hertha,Waniss Taibi,To score at least 2 goals,1.5,21.0,0.0476,0.0058,1,0.0,0
+2026-12-05,Hannover vs Hertha,Jean Hugonet,To Score,0.5,5.75,0.1739,0.0802,1,0.0,0
+2026-12-05,Hannover vs Hertha,Maurice Neubauer,To Score,0.5,8.5,0.1176,0.0871,1,0.0,0
+2026-12-05,Hannover vs Hertha,Waniss Taibi,To Score,0.5,4.0,0.25,0.1061,1,0.0,0
+2026-12-05,Hannover vs Hertha,Kevin Sessa,To Score,0.5,4.1,0.2439,0.0701,1,0.0,0
+2026-12-05,Hannover vs Hertha,Mads Pedersen,To Score,0.5,8.0,0.125,0.0488,1,0.0,0
+2026-12-05,Hannover vs Hertha,Oluwaseun Adewumi,To score at least 2 goals,1.5,16.0,0.0625,0.0244,1,1.0,0
+2026-12-05,Hannover vs Hertha,Josip Brekalo,To score at least 2 goals,1.5,12.5,0.08,0.0313,1,1.0,0
+2026-12-05,Hannover vs Hertha,Boris Tomiak,To Score,0.5,4.9,0.2041,0.0429,1,0.0,0
+2026-12-05,Hannover vs Hertha,Virgil Ghita,To Score,0.5,9.0,0.1111,0.021,0,0.0,0
+2026-12-05,Hannover vs Hertha,Paul Seguin,To Score,0.5,4.5,0.2222,0.1017,1,0.0,0
+2026-12-05,Hannover vs Hertha,Jón Dagur Thorsteinsson,To score at least 2 goals,1.5,17.0,0.0588,0.0089,1,1.0,0
+2026-12-05,Hannover vs Hertha,Oluwaseun Adewumi,To Score,0.5,3.35,0.2985,0.2127,1,1.0,1
+2026-12-05,Hannover vs Hertha,Josip Brekalo,To Score,0.5,2.95,0.339,0.2396,1,1.0,1
+2026-12-05,Hannover vs Hertha,Marcel Hartel,To Score,0.5,3.0,0.3333,0.2093,1,0.0,0
+2026-12-05,Hannover vs Hertha,Marcel Hartel,To score at least 2 goals,1.5,12.5,0.08,0.0236,1,0.0,0
+2026-12-05,Hannover vs Hertha,Kevin Sessa,To score at least 2 goals,1.5,23.0,0.0435,0.0025,1,0.0,0
+2026-12-05,Lens vs Le Havre,Matthieu Udol,To give an assist,0.5,3.0,0.3333,0.1132,1,0.0,0
+2026-12-05,Lens vs Le Havre,Florian Sotoca,To score at least 2 goals,1.5,13.0,0.0769,0.0005,0,0.0,0
+2026-12-05,Lens vs Le Havre,Amadou Haidara,To Get a Card,0.5,3.9,0.2564,0.1807,1,0.0,0
+2026-12-05,Lens vs Le Havre,Florian Thauvin,To give an assist,0.5,3.4,0.2941,0.2467,1,0.0,0
+2026-12-05,Lens vs Le Havre,Sota Nakamura,To Get a Card,0.5,5.3,0.1887,0.1199,1,0.0,0
+2026-12-05,Lens vs Le Havre,Amadou Haidara,To give an assist,0.5,4.7,0.2128,0.0604,1,0.0,0
+2026-12-05,Lens vs Le Havre,Matthieu Udol,Player's shots on target,1.5,8.0,0.125,0.0876,1,0.0,0
+2026-12-05,Lens vs Le Havre,Josh Maja,To score at least 3 goals,2.5,101.0,0.0099,0.0033,1,0.0,0
+2026-12-05,Lens vs Le Havre,Sota Nakamura,Player's shots on target,0.5,1.82,0.5495,0.4216,1,1.0,1
+2026-12-05,Lens vs Le Havre,Franjo Ivanovic,To score at least 3 goals,2.5,25.0,0.04,0.0,0,0.0,0
+2026-12-05,Lens vs Le Havre,Florian Thauvin,Player's shots on target,3.5,7.0,0.1429,0.0104,1,2.0,0
+2026-12-05,Lens vs Le Havre,Franjo Ivanovic,Player's shots on target,2.5,4.2,0.2381,0.0004,0,0.0,0
+2026-12-05,Lens vs Le Havre,Amadou Haidara,To Score,0.5,5.75,0.1739,0.0595,1,0.0,0
+2026-12-05,Lens vs Le Havre,Ahmed Touba,To Score,0.5,15.0,0.0667,0.0166,1,0.0,0
+2026-12-05,Lens vs Le Havre,Ayumu Seko,To Score,0.5,14.0,0.0714,0.0375,1,0.0,0
+2026-12-05,Lens vs Le Havre,Josh Maja,To score at least 2 goals,1.5,21.0,0.0476,0.0346,1,0.0,0
+2026-12-05,Lens vs Le Havre,Josh Maja,To Get a Card,0.5,4.8,0.2083,0.0955,1,0.0,0
+2026-12-05,Lens vs Le Havre,Franjo Ivanovic,To Score,0.5,2.2,0.4545,0.0488,0,0.0,0
+2026-12-05,Lens vs Le Havre,Kaito Mizuta,Player's shots on target,1.5,8.0,0.125,0.0353,1,0.0,0
+2026-12-05,Lens vs Le Havre,Djibril Ouziad,To Score,0.5,11.0,0.0909,0.0218,1,0.0,0
+2026-12-05,Lens vs Le Havre,Vincent Sasso,To Get a Card,0.5,4.2,0.2381,0.1483,1,1.0,1
+2026-12-05,Lens vs Le Havre,Florian Thauvin,To score at least 3 goals,2.5,16.0,0.0625,0.0027,1,0.0,0
+2026-12-05,Lens vs Le Havre,Djibril Ouziad,To Get a Card,0.5,3.2,0.3125,0.1332,1,0.0,0
+2026-12-05,Lens vs Le Havre,Saud Abdulhamid,To Score,0.5,5.8,0.1724,0.0987,1,0.0,0
+2026-12-05,Lens vs Le Havre,Ruben Aguilar,To Score,0.5,7.5,0.1333,0.0433,0,0.0,0
+2026-12-05,Lens vs Le Havre,Josh Maja,To give an assist,0.5,6.5,0.1538,0.0376,1,0.0,0
+2026-12-05,Lens vs Le Havre,Elias Jelert,To Get a Card,0.5,3.2,0.3125,0.1037,1,0.0,0
+2026-12-05,Lens vs Le Havre,Rassoul Ndiaye,To give an assist,0.5,8.0,0.125,0.0831,1,0.0,0
+2026-12-05,Lens vs Le Havre,Elias Jelert,Player's shots on target,0.5,5.3,0.1887,0.0769,1,0.0,0
+2026-12-05,Lens vs Le Havre,Abdallah Sima,To Get a Card,0.5,5.2,0.1923,0.099,1,0.0,0
+2026-12-05,Lens vs Le Havre,Abdallah Sima,Player's shots on target,2.5,4.1,0.2439,0.0443,1,2.0,0
+2026-12-05,Lens vs Le Havre,Abdallah Sima,Player's shots on target,1.5,2.1,0.4762,0.1832,1,2.0,1
+2026-12-05,Lens vs Le Havre,Abdallah Sima,To score at least 2 goals,1.5,6.1,0.1639,0.0595,1,0.0,0
+2026-12-05,Lens vs Le Havre,Abdallah Sima,Player's shots on target,0.5,1.24,0.8065,0.5406,1,2.0,1
+2026-12-05,Lens vs Le Havre,Rassoul Ndiaye,Player's shots on target,0.5,2.7,0.3704,0.2835,1,0.0,0
+2026-12-05,Lens vs Le Havre,Elias Jelert,To Score,0.5,13.0,0.0769,0.0238,1,0.0,0
+2026-12-05,Lens vs Le Havre,Rassoul Ndiaye,To score at least 2 goals,1.5,61.0,0.0164,0.0027,1,0.0,0
+2026-12-05,Lens vs Le Havre,Franjo Ivanovic,To give an assist,0.5,4.1,0.2439,0.0131,0,0.0,0
+2026-12-05,Lens vs Le Havre,Abdallah Sima,To give an assist,0.5,3.8,0.2632,0.0923,1,0.0,0
+2026-12-05,Lens vs Le Havre,Abdallah Sima,To Score,0.5,2.1,0.4762,0.3246,1,0.0,0
+2026-12-05,Lens vs Le Havre,Abdallah Sima,To score at least 3 goals,2.5,23.0,0.0435,0.0075,1,0.0,0
+2026-12-05,Lens vs Le Havre,Matthieu Udol,To Get a Card,0.5,4.2,0.2381,0.1377,1,0.0,0
+2026-12-05,Lens vs Le Havre,Kaito Mizuta,To give an assist,0.5,5.5,0.1818,0.1032,1,1.0,1
+2026-12-05,Lens vs Le Havre,Jean-Clair Todibo,To Score,0.5,7.5,0.1333,0.0158,1,0.0,0
+2026-12-05,Lens vs Le Havre,Sota Nakamura,To give an assist,0.5,6.5,0.1538,0.1237,1,0.0,0
+2026-12-05,Lens vs Le Havre,Florian Thauvin,Player's shots on target,1.5,1.85,0.5405,0.2031,1,2.0,1
+2026-12-05,Lens vs Le Havre,Florian Thauvin,Player's shots on target,0.5,1.19,0.8403,0.5652,1,2.0,1
+2026-12-05,Lens vs Le Havre,Florian Thauvin,To Get a Card,0.5,4.2,0.2381,0.1795,1,1.0,1
+2026-12-05,Lens vs Le Havre,Saud Abdulhamid,To score at least 2 goals,1.5,46.0,0.0217,0.005,1,0.0,0
+2026-12-05,Lens vs Le Havre,Kaito Mizuta,To Get a Card,0.5,3.3,0.303,0.0989,1,0.0,0
+2026-12-05,Lens vs Le Havre,Rassoul Ndiaye,To Get a Card,0.5,2.8,0.3571,0.1182,1,0.0,0
+2026-12-05,Lens vs Le Havre,Rassoul Ndiaye,To Score,0.5,7.0,0.1429,0.0728,1,0.0,0
+2026-12-05,Lens vs Le Havre,Jhoanner Chávez,To score at least 2 goals,1.5,46.0,0.0217,0.0007,1,0.0,0
+2026-12-05,Lens vs Le Havre,Jhoanner Chávez,To Score,0.5,6.0,0.1667,0.038,1,0.0,0
+2026-12-05,Lens vs Le Havre,Jonathan Gradit,To Score,0.5,7.5,0.1333,0.0174,0,0.0,0
+2026-12-05,Lens vs Le Havre,Jhoanner Chávez,Player's shots on target,0.5,2.75,0.3636,0.1281,1,0.0,0
+2026-12-05,Lens vs Le Havre,Josh Maja,Player's shots on target,1.5,4.2,0.2381,0.1887,1,1.0,0
+2026-12-05,Lens vs Le Havre,Jean-Clair Todibo,To Get a Card,0.5,4.1,0.2439,0.1359,1,1.0,1
+2026-12-05,Lens vs Le Havre,Ayumu Seko,To Get a Card,0.5,3.7,0.2703,0.1856,1,0.0,0
+2026-12-05,Lens vs Le Havre,Amir Richardson,Player's shots on target,0.5,2.85,0.3509,0.0744,0,0.0,0
+2026-12-05,Lens vs Le Havre,Ahmed Touba,To Get a Card,0.5,2.65,0.3774,0.1851,1,0.0,0
+2026-12-05,Lens vs Le Havre,Sota Nakamura,To Score,0.5,4.2,0.2381,0.2022,1,0.0,0
+2026-12-05,Lens vs Le Havre,Kaito Mizuta,To score at least 2 goals,1.5,41.0,0.0244,0.0023,1,0.0,0
+2026-12-05,Lens vs Le Havre,Ruben Aguilar,Player's shots on target,0.5,3.6,0.2778,0.0759,0,0.0,0
+2026-12-05,Lens vs Le Havre,Ruben Aguilar,To Get a Card,0.5,4.5,0.2222,0.0354,0,0.0,0
+2026-12-05,Lens vs Le Havre,Josh Maja,To Score,0.5,3.7,0.2703,0.2514,1,0.0,0
+2026-12-05,Lens vs Le Havre,Kaito Mizuta,To Score,0.5,5.75,0.1739,0.0675,1,0.0,0
+2026-12-05,Lens vs Le Havre,Florian Thauvin,To Score,0.5,1.87,0.5348,0.238,1,0.0,0
+2026-12-05,Lens vs Le Havre,Matthieu Udol,To score at least 2 goals,1.5,35.0,0.0286,0.0068,1,0.0,0
+2026-12-05,Lens vs Le Havre,Matthieu Udol,Player's shots on target,0.5,2.4,0.4167,0.3882,1,0.0,0
+2026-12-05,Lens vs Le Havre,Florian Sotoca,To give an assist,0.5,3.9,0.2564,0.0295,0,0.0,0
+2026-12-05,Lens vs Le Havre,Jean-Clair Todibo,Player's shots on target,0.5,3.6,0.2778,0.0807,1,0.0,0
+2026-12-05,Lens vs Le Havre,Saud Abdulhamid,Player's shots on target,0.5,2.85,0.3509,0.2292,1,0.0,0
+2026-12-05,Lens vs Le Havre,Florian Thauvin,To score at least 2 goals,1.5,4.8,0.2083,0.0309,1,0.0,0
+2026-12-05,Lens vs Le Havre,Ahmed Touba,Player's shots on target,0.5,5.75,0.1739,0.0882,1,0.0,0
+2026-12-05,Lens vs Le Havre,Djibril Ouziad,Player's shots on target,0.5,4.3,0.2326,0.0764,1,0.0,0
+2026-12-05,Lens vs Le Havre,Sota Nakamura,To score at least 2 goals,1.5,26.0,0.0385,0.022,1,0.0,0
+2026-12-05,Lens vs Le Havre,Jhoanner Chávez,To give an assist,0.5,5.5,0.1818,0.0217,1,0.0,0
+2026-12-05,Lens vs Le Havre,Florian Sotoca,Player's shots on target,1.5,3.4,0.2941,0.0065,0,0.0,0
+2026-12-05,Lens vs Le Havre,Saud Abdulhamid,To Get a Card,0.5,4.3,0.2326,0.1716,1,1.0,1
+2026-12-05,Lens vs Le Havre,Franjo Ivanovic,Player's shots on target,1.5,2.17,0.4608,0.0085,0,0.0,0
+2026-12-05,Lens vs Le Havre,Jhoanner Chávez,To Get a Card,0.5,4.7,0.2128,0.1265,1,0.0,0
+2026-12-05,Lens vs Le Havre,Franjo Ivanovic,To score at least 2 goals,1.5,6.75,0.1481,0.0012,0,0.0,0
+2026-12-05,Lens vs Le Havre,Florian Sotoca,Player's shots on target,0.5,1.57,0.6369,0.1122,0,0.0,0
+2026-12-05,Lens vs Le Havre,Franjo Ivanovic,To Get a Card,0.5,5.75,0.1739,0.0236,0,0.0,0
+2026-12-05,Lens vs Le Havre,Vincent Sasso,To Score,0.5,8.5,0.1176,0.0785,1,1.0,1
+2026-12-05,Lens vs Le Havre,Amadou Haidara,Player's shots on target,0.5,2.8,0.3571,0.2399,1,0.0,0
+2026-12-05,Lens vs Le Havre,Saud Abdulhamid,To give an assist,0.5,6.0,0.1667,0.1268,1,0.0,0
+2026-12-05,Lens vs Le Havre,Josh Maja,Player's shots on target,0.5,1.75,0.5714,0.5475,1,1.0,1
+2026-12-05,Lens vs Le Havre,Florian Sotoca,To Score,0.5,3.0,0.3333,0.0318,0,0.0,0
+2026-12-05,Lens vs Le Havre,Amadou Haidara,To score at least 2 goals,1.5,46.0,0.0217,0.0018,1,0.0,0
+2026-12-05,Lens vs Le Havre,Amir Richardson,To Get a Card,0.5,3.0,0.3333,0.0355,0,0.0,0
+2026-12-05,Lens vs Le Havre,Vincent Sasso,Player's shots on target,0.5,3.4,0.2941,0.1653,1,1.0,1
+2026-12-05,Lens vs Le Havre,Franjo Ivanovic,Player's shots on target,0.5,1.27,0.7874,0.1278,0,0.0,0
+2026-12-05,Lens vs Le Havre,Florian Sotoca,To Get a Card,0.5,4.2,0.2381,0.0312,0,0.0,0
+2026-12-05,Lens vs Le Havre,Florian Thauvin,Player's shots on target,2.5,3.4,0.2941,0.0523,1,2.0,0
+2026-12-05,Lens vs Le Havre,Matthieu Udol,To Score,0.5,5.1,0.1961,0.1144,1,0.0,0
+2026-12-05,Lens vs Le Havre,Sota Nakamura,Player's shots on target,1.5,4.5,0.2222,0.1049,1,1.0,0
+2026-12-05,Lens vs Le Havre,Ruben Aguilar,To give an assist,0.5,6.0,0.1667,0.0203,0,0.0,0
+2026-12-05,Lens vs Le Havre,Kaito Mizuta,Player's shots on target,0.5,2.35,0.4255,0.2535,1,0.0,0
+2026-12-05,Lens vs Le Havre,Amir Richardson,To Score,0.5,7.5,0.1333,0.0204,0,0.0,0
+2026-12-05,Lens vs Le Havre,Jonathan Gradit,Player's shots on target,0.5,3.7,0.2703,0.0542,0,0.0,0
+2026-12-05,Lens vs Le Havre,Ayumu Seko,Player's shots on target,0.5,5.75,0.1739,0.2052,1,0.0,0
+2026-12-05,Lens vs Le Havre,Amir Richardson,To score at least 2 goals,1.5,76.0,0.0132,0.0002,0,0.0,0
+2026-12-05,Lens vs Le Havre,Jonathan Gradit,To Get a Card,0.5,3.5,0.2857,0.0444,0,0.0,0
+2026-12-05,Monaco vs Angers,Haris Belkebla,Player's shots on target,0.5,5.75,0.1739,0.1302,1,0.0,0
+2026-12-05,Monaco vs Angers,Yassin Belkhdim,To Get a Card,0.5,3.8,0.2632,0.1611,1,0.0,0
+2026-12-05,Monaco vs Angers,Christian Mawissa,To Get a Card,0.5,4.5,0.2222,0.2153,1,0.0,0
+2026-12-05,Monaco vs Angers,Lamine Camara,To give an assist,0.5,3.9,0.2564,0.0892,1,0.0,0
+2026-12-05,Monaco vs Angers,Haris Belkebla,To Get a Card,0.5,4.5,0.2222,0.1448,1,0.0,0
+2026-12-05,Monaco vs Angers,Jim Allevinah,Player's shots on target,0.5,2.8,0.3571,0.1141,0,0.0,0
+2026-12-05,Monaco vs Angers,Takumi Minamino,To Get a Card,0.5,6.75,0.1481,0.1452,1,0.0,0
+2026-12-05,Monaco vs Angers,Christian Mawissa,To give an assist,0.5,9.0,0.1111,0.02,1,0.0,0
+2026-12-05,Monaco vs Angers,Matthis Abline,To score at least 3 goals,2.5,18.0,0.0556,0.0013,1,2.0,0
+2026-12-05,Monaco vs Angers,Matthis Abline,To give an assist,0.5,2.7,0.3704,0.0962,1,0.0,0
+2026-12-05,Monaco vs Angers,Mathys Detourbet,To Get a Card,0.5,5.75,0.1739,0.0343,0,0.0,0
+2026-12-05,Monaco vs Angers,Jim Allevinah,To Get a Card,0.5,5.0,0.2,0.0443,0,0.0,0
+2026-12-05,Monaco vs Angers,Matthis Abline,Player's shots on target,1.5,1.83,0.5464,0.1495,1,2.0,1
+2026-12-05,Monaco vs Angers,Matthis Abline,Player's shots on target,0.5,1.18,0.8475,0.4942,1,2.0,1
+2026-12-05,Monaco vs Angers,Eric Dier,To Get a Card,0.5,5.2,0.1923,0.1188,1,0.0,0
+2026-12-05,Monaco vs Angers,Haris Belkebla,To Score,0.5,16.0,0.0625,0.0398,1,0.0,0
+2026-12-05,Monaco vs Angers,Prosper Peter,Player's shots on target,0.5,1.83,0.5464,0.1415,0,0.0,0
+2026-12-05,Monaco vs Angers,Vanderson,Player's shots on target,0.5,2.6,0.3846,0.2747,1,0.0,0
+2026-12-05,Monaco vs Angers,Edan Diop,Player's shots on target,1.5,5.2,0.1923,0.0102,0,0.0,0
+2026-12-05,Monaco vs Angers,Mathys Detourbet,To Score,0.5,3.2,0.3125,0.0315,0,0.0,0
+2026-12-05,Monaco vs Angers,Eric Dier,To give an assist,0.5,7.5,0.1333,0.0437,1,0.0,0
+2026-12-05,Monaco vs Angers,Ousmane Camara,Player's shots on target,0.5,6.0,0.1667,0.1088,1,0.0,0
+2026-12-05,Monaco vs Angers,Folarin Balogun,To score at least 2 goals,1.5,4.5,0.2222,0.0559,1,0.0,0
+2026-12-05,Monaco vs Angers,Folarin Balogun,Player's shots on target,0.5,1.14,0.8772,0.5937,1,1.0,1
+2026-12-05,Monaco vs Angers,Sadibou Sané,To Score,0.5,6.5,0.1538,0.0271,1,0.0,0
+2026-12-05,Monaco vs Angers,Sadibou Sané,To Get a Card,0.5,5.0,0.2,0.1375,1,0.0,0
+2026-12-05,Monaco vs Angers,Folarin Balogun,To Get a Card,0.5,5.5,0.1818,0.106,1,0.0,0
+2026-12-05,Monaco vs Angers,Mamadou Coulibaly,Player's shots on target,1.5,4.3,0.2326,0.0034,0,0.0,0
+2026-12-05,Monaco vs Angers,Eric Dier,To score at least 2 goals,1.5,67.0,0.0149,0.0028,1,0.0,0
+2026-12-05,Monaco vs Angers,Folarin Balogun,Player's shots on target,2.5,2.8,0.3571,0.063,1,1.0,0
+2026-12-05,Monaco vs Angers,Prosper Peter,Player's shots on target,1.5,4.5,0.2222,0.0105,0,0.0,0
+2026-12-05,Monaco vs Angers,Lamine Camara,Player's shots on target,1.5,5.5,0.1818,0.0288,1,0.0,0
+2026-12-05,Monaco vs Angers,Takumi Minamino,Player's shots on target,2.5,7.5,0.1333,0.0182,1,0.0,0
+2026-12-05,Monaco vs Angers,Takumi Minamino,To score at least 3 goals,2.5,46.0,0.0217,0.0005,1,0.0,0
+2026-12-05,Monaco vs Angers,Emmanuel Biumla,To Get a Card,0.5,3.3,0.303,0.1427,1,1.0,1
+2026-12-05,Monaco vs Angers,Emmanuel Biumla,Player's shots on target,0.5,6.5,0.1538,0.1165,1,0.0,0
+2026-12-05,Monaco vs Angers,Amine El Ouazzani,To score at least 2 goals,1.5,26.0,0.0385,0.0249,1,1.0,0
+2026-12-05,Monaco vs Angers,Denis Zakaria,Player's shots on target,1.5,6.1,0.1639,0.0369,1,0.0,0
+2026-12-05,Monaco vs Angers,Amine El Ouazzani,To Get a Card,0.5,5.5,0.1818,0.0789,1,0.0,0
+2026-12-05,Monaco vs Angers,Amine El Ouazzani,Player's shots on target,1.5,4.6,0.2174,0.1064,1,2.0,1
+2026-12-05,Monaco vs Angers,Amine El Ouazzani,Player's shots on target,0.5,1.82,0.5495,0.4242,1,2.0,1
+2026-12-05,Monaco vs Angers,Emmanuel Biumla,To Score,0.5,17.0,0.0588,0.0258,1,0.0,0
+2026-12-05,Monaco vs Angers,Amine El Ouazzani,To give an assist,0.5,7.0,0.1429,0.0885,1,0.0,0
+2026-12-05,Monaco vs Angers,Lilian Rao-Lisoa,To score at least 2 goals,1.5,81.0,0.0123,0.0022,1,0.0,0
+2026-12-05,Monaco vs Angers,Mathys Detourbet,Player's shots on target,0.5,1.67,0.5988,0.1147,0,0.0,0
+2026-12-05,Monaco vs Angers,Amine El Ouazzani,To Score,0.5,4.3,0.2326,0.2147,1,1.0,1
+2026-12-05,Monaco vs Angers,Mamadou Coulibaly,To score at least 2 goals,1.5,18.0,0.0556,0.0007,0,0.0,0
+2026-12-05,Monaco vs Angers,Edan Diop,To give an assist,0.5,5.5,0.1818,0.0272,0,0.0,0
+2026-12-05,Monaco vs Angers,Vanderson,To Get a Card,0.5,4.2,0.2381,0.2204,1,1.0,1
+2026-12-05,Monaco vs Angers,Matthis Abline,To Get a Card,0.5,5.5,0.1818,0.115,1,0.0,0
+2026-12-05,Monaco vs Angers,Lilian Rao-Lisoa,To Score,0.5,9.0,0.1111,0.0652,1,0.0,0
+2026-12-05,Monaco vs Angers,Sadibou Sané,To give an assist,0.5,7.5,0.1333,0.029,1,0.0,0
+2026-12-05,Monaco vs Angers,Ousmane Camara,To Score,0.5,16.0,0.0625,0.0201,1,0.0,0
+2026-12-05,Monaco vs Angers,Amine Sbaï,Player's shots on target,1.5,6.75,0.1481,0.0828,1,0.0,0
+2026-12-05,Monaco vs Angers,Amine Sbaï,To Score,0.5,5.0,0.2,0.1175,1,0.0,0
+2026-12-05,Monaco vs Angers,Lamine Camara,To Score,0.5,4.0,0.25,0.0852,1,0.0,0
+2026-12-05,Monaco vs Angers,Lilian Rao-Lisoa,To Get a Card,0.5,3.8,0.2632,0.1152,1,0.0,0
+2026-12-05,Monaco vs Angers,Jim Allevinah,To give an assist,0.5,9.0,0.1111,0.0113,0,0.0,0
+2026-12-05,Monaco vs Angers,Takumi Minamino,To give an assist,0.5,4.0,0.25,0.087,1,0.0,0
+2026-12-05,Monaco vs Angers,Carlens Arcus,Player's shots on target,0.5,6.0,0.1667,0.0597,0,0.0,0
+2026-12-05,Monaco vs Angers,Denis Zakaria,Player's shots on target,0.5,2.07,0.4831,0.2589,1,0.0,0
+2026-12-05,Monaco vs Angers,Branco van den Boomen,To give an assist,0.5,6.75,0.1481,0.1002,1,1.0,1
+2026-12-05,Monaco vs Angers,Yassin Belkhdim,Player's shots on target,0.5,2.6,0.3846,0.286,1,0.0,0
+2026-12-05,Monaco vs Angers,Jordan Teze,To Score,0.5,7.0,0.1429,0.0627,1,0.0,0
+2026-12-05,Monaco vs Angers,Eric Dier,Player's shots on target,0.5,3.2,0.3125,0.1288,1,0.0,0
+2026-12-05,Monaco vs Angers,Denis Zakaria,To give an assist,0.5,5.5,0.1818,0.0453,1,0.0,0
+2026-12-05,Monaco vs Angers,Mael Gernigon,Player's shots on target,0.5,4.5,0.2222,0.0929,1,0.0,0
+2026-12-05,Monaco vs Angers,Christian Mawissa,To score at least 2 goals,1.5,61.0,0.0164,0.0002,1,0.0,0
+2026-12-05,Monaco vs Angers,Jordan Teze,To score at least 2 goals,1.5,61.0,0.0164,0.002,1,0.0,0
+2026-12-05,Monaco vs Angers,Ousmane Camara,To Get a Card,0.5,3.7,0.2703,0.1601,1,1.0,1
+2026-12-05,Monaco vs Angers,Branco van den Boomen,To Get a Card,0.5,3.6,0.2778,0.1695,1,0.0,0
+2026-12-05,Monaco vs Angers,Takumi Minamino,To score at least 2 goals,1.5,11.0,0.0909,0.0105,1,0.0,0
+2026-12-05,Monaco vs Angers,Carlens Arcus,To Score,0.5,16.0,0.0625,0.0216,0,0.0,0
+2026-12-05,Monaco vs Angers,Mamadou Coulibaly,To Get a Card,0.5,4.2,0.2381,0.0547,0,0.0,0
+2026-12-05,Monaco vs Angers,Jordan Teze,To Get a Card,0.5,4.3,0.2326,0.1562,1,0.0,0
+2026-12-05,Monaco vs Angers,Amine Sbaï,To give an assist,0.5,8.0,0.125,0.0595,1,0.0,0
+2026-12-05,Monaco vs Angers,Jim Allevinah,To Score,0.5,7.0,0.1429,0.0283,0,0.0,0
+2026-12-05,Monaco vs Angers,Christian Mawissa,Player's shots on target,0.5,3.3,0.303,0.0861,1,1.0,1
+2026-12-05,Monaco vs Angers,Branco van den Boomen,To Score,0.5,7.5,0.1333,0.0631,1,0.0,0
+2026-12-05,Monaco vs Angers,Denis Zakaria,To Get a Card,0.5,4.5,0.2222,0.1622,1,0.0,0
+2026-12-05,Monaco vs Angers,Amine Sbaï,To Get a Card,0.5,4.6,0.2174,0.0725,1,0.0,0
+2026-12-05,Monaco vs Angers,Prosper Peter,To Get a Card,0.5,4.1,0.2439,0.0226,0,0.0,0
+2026-12-05,Monaco vs Angers,Edan Diop,To score at least 2 goals,1.5,20.0,0.05,0.0021,0,0.0,0
+2026-12-05,Monaco vs Angers,Branco van den Boomen,To score at least 2 goals,1.5,67.0,0.0149,0.002,1,0.0,0
+2026-12-05,Monaco vs Angers,Prosper Peter,To Score,0.5,4.2,0.2381,0.0493,0,0.0,0
+2026-12-05,Monaco vs Angers,Folarin Balogun,Player's shots on target,1.5,1.67,0.5988,0.2278,1,1.0,0
+2026-12-05,Monaco vs Angers,Mathys Detourbet,Player's shots on target,1.5,3.9,0.2564,0.0068,0,0.0,0
+2026-12-05,Monaco vs Angers,Vanderson,To Score,0.5,5.3,0.1887,0.0747,1,0.0,0
+2026-12-05,Monaco vs Angers,Folarin Balogun,Player's shots on target,3.5,5.3,0.1887,0.0135,1,1.0,0
+2026-12-05,Monaco vs Angers,Yassin Belkhdim,Player's shots on target,1.5,9.0,0.1111,0.0455,1,0.0,0
+2026-12-05,Monaco vs Angers,Takumi Minamino,Player's shots on target,0.5,1.5,0.6667,0.4216,1,0.0,0
+2026-12-05,Monaco vs Angers,Sadibou Sané,Player's shots on target,0.5,3.1,0.3226,0.0651,1,0.0,0
+2026-12-05,Monaco vs Angers,Matthis Abline,Player's shots on target,2.5,3.2,0.3125,0.032,1,2.0,0
+2026-12-05,Monaco vs Angers,Matthis Abline,To Score,0.5,1.95,0.5128,0.1889,1,2.0,1
+2026-12-05,Monaco vs Angers,Folarin Balogun,To Score,0.5,1.8,0.5556,0.3152,1,0.0,0
+2026-12-05,Monaco vs Angers,Vanderson,To give an assist,0.5,5.5,0.1818,0.1158,1,1.0,1
+2026-12-05,Monaco vs Angers,Takumi Minamino,To Score,0.5,2.75,0.3636,0.1412,1,0.0,0
+2026-12-05,Monaco vs Angers,Jordan Teze,Player's shots on target,0.5,3.3,0.303,0.2011,1,0.0,0
+2026-12-05,Monaco vs Angers,Edan Diop,To Score,0.5,3.6,0.2778,0.0647,0,0.0,0
+2026-12-05,Monaco vs Angers,Prosper Peter,To give an assist,0.5,6.5,0.1538,0.0088,0,0.0,0
+2026-12-05,Monaco vs Angers,Christian Mawissa,To Score,0.5,7.0,0.1429,0.0196,1,0.0,0
+2026-12-05,Monaco vs Angers,Mathys Detourbet,To score at least 2 goals,1.5,15.0,0.0667,0.0005,0,0.0,0
+2026-12-05,Monaco vs Angers,Edan Diop,To Get a Card,0.5,3.8,0.2632,0.0375,0,0.0,0
+2026-12-05,Monaco vs Angers,Amine Sbaï,Player's shots on target,0.5,2.2,0.4545,0.3782,1,0.0,0
+2026-12-05,Monaco vs Angers,Matthis Abline,Player's shots on target,3.5,6.5,0.1538,0.0052,1,2.0,0
+2026-12-05,Monaco vs Angers,Matthis Abline,To score at least 2 goals,1.5,5.5,0.1818,0.0191,1,2.0,1
+2026-12-05,Monaco vs Angers,Lamine Camara,To Get a Card,0.5,5.2,0.1923,0.1977,1,0.0,0
+2026-12-05,Monaco vs Angers,Takumi Minamino,Player's shots on target,1.5,3.1,0.3226,0.1049,1,0.0,0
+2026-12-05,Monaco vs Angers,Mamadou Coulibaly,To Score,0.5,3.5,0.2857,0.0371,0,0.0,0
+2026-12-05,Monaco vs Angers,Lilian Rao-Lisoa,Player's shots on target,0.5,3.4,0.2941,0.1469,1,1.0,1
+2026-12-05,Monaco vs Angers,Mathys Detourbet,To give an assist,0.5,3.5,0.2857,0.0232,0,0.0,0
+2026-12-05,Monaco vs Angers,Yassin Belkhdim,To score at least 2 goals,1.5,61.0,0.0164,0.0018,1,0.0,0
+2026-12-05,Monaco vs Angers,Mael Gernigon,To Score,0.5,11.5,0.087,0.0266,1,0.0,0
+2026-12-05,Monaco vs Angers,Branco van den Boomen,Player's shots on target,0.5,2.75,0.3636,0.2667,1,0.0,0
+2026-12-05,Monaco vs Angers,Sadibou Sané,To score at least 2 goals,1.5,51.0,0.0196,0.0004,1,0.0,0
+2026-12-05,Monaco vs Angers,Mamadou Coulibaly,To give an assist,0.5,4.5,0.2222,0.0232,0,0.0,0
+2026-12-05,Monaco vs Angers,Lamine Camara,Player's shots on target,0.5,2.0,0.5,0.2302,1,0.0,0
+2026-12-05,Monaco vs Angers,Vanderson,To score at least 2 goals,1.5,36.0,0.0278,0.0029,1,0.0,0
+2026-12-05,Monaco vs Angers,Edan Diop,Player's shots on target,0.5,1.9,0.5263,0.1395,0,0.0,0
+2026-12-05,Monaco vs Angers,Mamadou Coulibaly,Player's shots on target,0.5,1.78,0.5618,0.0814,0,0.0,0
+2026-12-05,Monaco vs Angers,Jordan Teze,To give an assist,0.5,5.5,0.1818,0.1056,1,0.0,0
+2026-12-05,Monaco vs Angers,Yassin Belkhdim,To Score,0.5,6.75,0.1481,0.0597,1,0.0,0
+2026-12-05,Monaco vs Angers,Folarin Balogun,To give an assist,0.5,3.1,0.3226,0.0708,1,0.0,0
+2026-12-05,Monaco vs Angers,Folarin Balogun,To score at least 3 goals,2.5,14.0,0.0714,0.0068,1,0.0,0
+2026-12-05,Monaco vs Angers,Eric Dier,To Score,0.5,6.75,0.1481,0.0733,1,0.0,0
+2026-12-05,Monaco vs Angers,Mael Gernigon,To Get a Card,0.5,4.5,0.2222,0.1211,1,0.0,0
+2026-12-05,Monaco vs Angers,Denis Zakaria,To Score,0.5,4.1,0.2439,0.0687,1,0.0,0
+2026-12-05,Monaco vs Angers,Carlens Arcus,To Get a Card,0.5,3.3,0.303,0.0411,0,0.0,0
+2026-12-05,Paris FC vs Le Mans,Samuel Yohou,Player's shots on target,0.5,5.5,0.1818,0.1478,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Ilan Kebbal,Player's shots on target,2.5,9.0,0.1111,0.0141,1,1.0,0
+2026-12-05,Paris FC vs Le Mans,Luca Koleosho,To give an assist,0.5,4.2,0.2381,0.0935,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Lucas Bretelle,Player's shots on target,0.5,3.05,0.3279,0.1504,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Lucas Buadés,Player's shots on target,0.5,4.1,0.2439,0.2877,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Dame Gueye,To Get a Card,0.5,3.8,0.2632,0.0958,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Lucas Calodat,To Get a Card,0.5,5.4,0.1852,0.0842,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Daouda Traoré,Player's shots on target,0.5,5.0,0.2,0.2572,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Rayan Bamba,To Get a Card,0.5,3.1,0.3226,0.214,1,1.0,1
+2026-12-05,Paris FC vs Le Mans,Maxime Lopez,To give an assist,0.5,4.7,0.2128,0.1199,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Diego Coppola,Player's shots on target,0.5,3.8,0.2632,0.2128,1,1.0,1
+2026-12-05,Paris FC vs Le Mans,Luca Koleosho,To score at least 2 goals,1.5,12.0,0.0833,0.0147,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Ilan Kebbal,To score at least 3 goals,2.5,67.0,0.0149,0.0004,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Moses Simon,Player's shots on target,1.5,4.2,0.2381,0.0049,0,0.0,0
+2026-12-05,Paris FC vs Le Mans,Pablo Pagis,Player's shots on target,1.5,2.6,0.3846,0.1184,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Luca Koleosho,To Score,0.5,2.85,0.3509,0.1664,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Antoine Rabillard,To give an assist,0.5,6.0,0.1667,0.0279,0,0.0,0
+2026-12-05,Paris FC vs Le Mans,Maxime Lopez,Player's shots on target,0.5,3.5,0.2857,0.2735,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Lassine Sinayoko,To score at least 2 goals,1.5,4.5,0.2222,0.0662,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Samuel Yohou,To Score,0.5,14.0,0.0714,0.0632,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Jean Vercruysse,To Get a Card,0.5,4.4,0.2273,0.1223,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Dame Gueye,Player's shots on target,0.5,1.95,0.5128,0.506,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Lassine Sinayoko,To give an assist,0.5,4.0,0.25,0.1871,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Hamari Traoré,To give an assist,0.5,9.0,0.1111,0.0347,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Samuel Yohou,To Get a Card,0.5,2.9,0.3448,0.1836,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Luca Koleosho,Player's shots on target,2.5,8.5,0.1176,0.0336,1,1.0,0
+2026-12-05,Paris FC vs Le Mans,Luca Koleosho,To score at least 3 goals,2.5,56.0,0.0179,0.0009,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Louis Mafouta,To score at least 3 goals,2.5,71.0,0.0141,0.005,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Rayan Bamba,To Score,0.5,14.0,0.0714,0.0365,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Diego Coppola,To give an assist,0.5,6.25,0.16,0.0738,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Louis Mafouta,To Score,0.5,3.0,0.3333,0.2861,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Moses Simon,To Score,0.5,3.4,0.2941,0.026,0,0.0,0
+2026-12-05,Paris FC vs Le Mans,Diego Coppola,To score at least 2 goals,1.5,81.0,0.0123,0.0013,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Dame Gueye,To Score,0.5,4.5,0.2222,0.1844,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Daouda Traoré,To Get a Card,0.5,3.4,0.2941,0.1446,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Moses Simon,To score at least 2 goals,1.5,16.0,0.0625,0.0003,0,0.0,0
+2026-12-05,Paris FC vs Le Mans,Jean Vercruysse,Player's shots on target,0.5,2.7,0.3704,0.3095,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Dame Gueye,Player's shots on target,1.5,5.2,0.1923,0.1576,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Rayan Bamba,Player's shots on target,0.5,5.5,0.1818,0.1224,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Antoine Rabillard,To Score,0.5,4.8,0.2083,0.0522,0,0.0,0
+2026-12-05,Paris FC vs Le Mans,Maxime Lopez,To Get a Card,0.5,3.4,0.2941,0.2219,1,1.0,1
+2026-12-05,Paris FC vs Le Mans,Antoine Rabillard,To Get a Card,0.5,4.7,0.2128,0.0341,0,0.0,0
+2026-12-05,Paris FC vs Le Mans,Dame Gueye,To give an assist,0.5,7.0,0.1429,0.0754,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Lucas Buadés,To Get a Card,0.5,4.0,0.25,0.1076,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Daouda Traoré,To Score,0.5,13.0,0.0769,0.06,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Harold Voyer,To Get a Card,0.5,3.4,0.2941,0.0584,0,0.0,0
+2026-12-05,Paris FC vs Le Mans,Lucas Calodat,To give an assist,0.5,6.0,0.1667,0.118,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Ilan Kebbal,To score at least 2 goals,1.5,13.0,0.0769,0.0091,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Ilan Kebbal,Player's shots on target,1.5,3.4,0.2941,0.0892,1,1.0,0
+2026-12-05,Paris FC vs Le Mans,Lassine Sinayoko,To score at least 3 goals,2.5,13.0,0.0769,0.0089,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Lassine Sinayoko,Player's shots on target,0.5,1.14,0.8772,0.6535,1,2.0,1
+2026-12-05,Paris FC vs Le Mans,Louis Mafouta,Player's shots on target,0.5,1.48,0.6757,0.5832,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Ilan Kebbal,Player's shots on target,0.5,1.57,0.6369,0.3914,1,1.0,1
+2026-12-05,Paris FC vs Le Mans,Hamari Traoré,To score at least 2 goals,1.5,91.0,0.011,0.0001,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Antoine Rabillard,Player's shots on target,0.5,2.15,0.4651,0.1142,0,0.0,0
+2026-12-05,Paris FC vs Le Mans,Ilan Kebbal,To Score,0.5,3.0,0.3333,0.1317,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Harold Voyer,Player's shots on target,0.5,5.75,0.1739,0.0531,0,0.0,0
+2026-12-05,Paris FC vs Le Mans,Luca Koleosho,To Get a Card,0.5,4.5,0.2222,0.1761,1,1.0,1
+2026-12-05,Paris FC vs Le Mans,Lassine Sinayoko,To Score,0.5,1.75,0.5714,0.3411,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Louis Mafouta,To score at least 2 goals,1.5,14.0,0.0714,0.0455,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Maxime Lopez,To Score,0.5,7.5,0.1333,0.1251,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Antoine Rabillard,Player's shots on target,1.5,6.5,0.1538,0.0068,0,0.0,0
+2026-12-05,Paris FC vs Le Mans,Lassine Sinayoko,Player's shots on target,1.5,1.67,0.5988,0.2863,1,2.0,1
+2026-12-05,Paris FC vs Le Mans,Luca Koleosho,Player's shots on target,0.5,1.55,0.6452,0.5014,1,1.0,1
+2026-12-05,Paris FC vs Le Mans,Louis Mafouta,To Get a Card,0.5,4.1,0.2439,0.1061,1,1.0,1
+2026-12-05,Paris FC vs Le Mans,Pablo Pagis,To Score,0.5,2.55,0.3922,0.1775,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Pablo Pagis,Player's shots on target,2.5,6.0,0.1667,0.0221,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Moses Simon,Player's shots on target,0.5,1.72,0.5814,0.0971,0,0.0,0
+2026-12-05,Paris FC vs Le Mans,Diego Coppola,To Get a Card,0.5,3.4,0.2941,0.1212,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Lucas Calodat,To Score,0.5,13.0,0.0769,0.0762,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Ilan Kebbal,To Get a Card,0.5,3.9,0.2564,0.1867,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Lassine Sinayoko,To Get a Card,0.5,4.3,0.2326,0.1588,1,1.0,1
+2026-12-05,Paris FC vs Le Mans,Pablo Pagis,To Get a Card,0.5,4.6,0.2174,0.0963,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Jean Vercruysse,To Score,0.5,7.0,0.1429,0.1157,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Maxime Lopez,To score at least 2 goals,1.5,76.0,0.0132,0.0082,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Louis Mafouta,Player's shots on target,2.5,7.0,0.1429,0.0588,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Lucas Bretelle,To Get a Card,0.5,3.1,0.3226,0.0935,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Luca Koleosho,Player's shots on target,1.5,3.3,0.303,0.1544,1,1.0,0
+2026-12-05,Paris FC vs Le Mans,Lucas Buadés,To Score,0.5,10.5,0.0952,0.1019,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Lucas Bretelle,To Score,0.5,7.5,0.1333,0.0485,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Pablo Pagis,To score at least 2 goals,1.5,9.5,0.1053,0.0168,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Hamari Traoré,Player's shots on target,0.5,4.0,0.25,0.0874,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Hamari Traoré,To Score,0.5,8.5,0.1176,0.0159,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Pablo Pagis,Player's shots on target,0.5,1.38,0.7246,0.4452,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Harold Voyer,To Score,0.5,14.0,0.0714,0.0144,0,0.0,0
+2026-12-05,Paris FC vs Le Mans,Antoine Rabillard,To score at least 2 goals,1.5,34.0,0.0294,0.0014,0,0.0,0
+2026-12-05,Paris FC vs Le Mans,Lucas Calodat,Player's shots on target,0.5,4.8,0.2083,0.3224,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Louis Mafouta,Player's shots on target,1.5,3.0,0.3333,0.2184,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Lucas Bretelle,To give an assist,0.5,8.0,0.125,0.0992,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Moses Simon,To give an assist,0.5,3.1,0.3226,0.0284,0,0.0,0
+2026-12-05,Paris FC vs Le Mans,Moses Simon,To Get a Card,0.5,5.4,0.1852,0.0155,0,0.0,0
+2026-12-05,Paris FC vs Le Mans,Diego Coppola,To Score,0.5,8.0,0.125,0.05,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Lassine Sinayoko,Player's shots on target,3.5,5.5,0.1818,0.0229,1,2.0,0
+2026-12-05,Paris FC vs Le Mans,Ilan Kebbal,To give an assist,0.5,3.4,0.2941,0.0936,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Hamari Traoré,To Get a Card,0.5,3.6,0.2778,0.2315,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Pablo Pagis,To give an assist,0.5,3.0,0.3333,0.188,1,0.0,0
+2026-12-05,Paris FC vs Le Mans,Lassine Sinayoko,Player's shots on target,2.5,2.85,0.3509,0.0916,1,2.0,0
+2026-12-05,Strasbourg vs Lorient,Martial Godo,To Score,0.5,2.9,0.3448,0.2286,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Martial Godo,To give an assist,0.5,6.0,0.1667,0.0578,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Karim Coulibaly,To Score,0.5,9.0,0.1111,0.0218,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Nosa Obaretin,To Get a Card,0.5,4.3,0.2326,0.0287,0,0.0,0
+2026-12-05,Strasbourg vs Lorient,Nathaniel Adjei,Player's shots on target,0.5,4.5,0.2222,0.0541,0,0.0,0
+2026-12-05,Strasbourg vs Lorient,Arthur Avom,To Get a Card,0.5,3.7,0.2703,0.1052,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Giovanni Reyna,Player's shots on target,0.5,2.5,0.4,0.1124,0,0.0,0
+2026-12-05,Strasbourg vs Lorient,Sebastian Nanasi,To score at least 2 goals,1.5,21.0,0.0476,0.0215,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Souleymane Faye,Player's shots on target,1.5,7.5,0.1333,0.0537,1,2.0,1
+2026-12-05,Strasbourg vs Lorient,Montassar Talbi,To Get a Card,0.5,4.0,0.25,0.1193,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Giovanni Reyna,To Score,0.5,5.3,0.1887,0.0527,0,0.0,0
+2026-12-05,Strasbourg vs Lorient,Sebastian Nanasi,To give an assist,0.5,4.2,0.2381,0.1537,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Arthur Avom,Player's shots on target,0.5,3.4,0.2941,0.2175,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Gabin Bernardeau,To Score,0.5,4.3,0.2326,0.0315,0,0.0,0
+2026-12-05,Strasbourg vs Lorient,Gabin Bernardeau,To score at least 2 goals,1.5,26.0,0.0385,0.0005,0,0.0,0
+2026-12-05,Strasbourg vs Lorient,Samir El Mourabet,To give an assist,0.5,7.5,0.1333,0.07,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Noah Cadiou,To Score,0.5,6.0,0.1667,0.1097,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Gabin Bernardeau,To Get a Card,0.5,3.7,0.2703,0.0187,0,0.0,0
+2026-12-05,Strasbourg vs Lorient,Dembo Sylla,Player's shots on target,0.5,4.0,0.25,0.1648,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Mamadou Koné,To score at least 2 goals,1.5,15.0,0.0667,0.0099,1,2.0,1
+2026-12-05,Strasbourg vs Lorient,Martial Godo,To score at least 2 goals,1.5,13.0,0.0769,0.0284,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Conrad Harder,To Score,0.5,3.0,0.3333,0.2185,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Gabin Bernardeau,To give an assist,0.5,4.8,0.2083,0.0101,0,0.0,0
+2026-12-05,Strasbourg vs Lorient,Mamadou Koné,Player's shots on target,0.5,1.48,0.6757,0.4451,1,2.0,1
+2026-12-05,Strasbourg vs Lorient,Gessime Yassine,To Score,0.5,3.6,0.2778,0.1541,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Mamadou Koné,To Score,0.5,3.2,0.3125,0.1372,1,2.0,1
+2026-12-05,Strasbourg vs Lorient,Mateo Del Blanco,To Score,0.5,7.5,0.1333,0.055,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Pape Diop,Player's shots on target,0.5,2.15,0.4651,0.3592,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Pape Diop,To give an assist,0.5,5.0,0.2,0.0452,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Mateo Del Blanco,To Get a Card,0.5,6.0,0.1667,0.159,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Mamadou Koné,To Get a Card,0.5,4.5,0.2222,0.0858,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Mateo Del Blanco,Player's shots on target,0.5,2.8,0.3571,0.2736,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Pape Diop,Player's shots on target,1.5,6.5,0.1538,0.074,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Pape Diop,To Get a Card,0.5,3.2,0.3125,0.1924,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Pape Diop,To Score,0.5,4.4,0.2273,0.0282,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Mamadou Koné,Player's shots on target,2.5,7.5,0.1333,0.022,1,2.0,0
+2026-12-05,Strasbourg vs Lorient,Mamadou Koné,Player's shots on target,1.5,3.0,0.3333,0.1183,1,2.0,1
+2026-12-05,Strasbourg vs Lorient,Gessime Yassine,Player's shots on target,1.5,3.5,0.2857,0.103,1,1.0,0
+2026-12-05,Strasbourg vs Lorient,Noah Cadiou,Player's shots on target,0.5,2.7,0.3704,0.2473,1,1.0,1
+2026-12-05,Strasbourg vs Lorient,Souleymane Faye,To Get a Card,0.5,4.1,0.2439,0.1631,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Nosa Obaretin,Player's shots on target,0.5,4.0,0.25,0.0772,0,0.0,0
+2026-12-05,Strasbourg vs Lorient,Noah Cadiou,To score at least 2 goals,1.5,51.0,0.0196,0.0062,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Souleymane Faye,To score at least 2 goals,1.5,41.0,0.0244,0.0049,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Conrad Harder,Player's shots on target,1.5,3.5,0.2857,0.182,1,1.0,0
+2026-12-05,Strasbourg vs Lorient,Conrad Harder,To score at least 2 goals,1.5,13.0,0.0769,0.0258,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Gabin Bernardeau,Player's shots on target,0.5,1.85,0.5405,0.0828,0,0.0,0
+2026-12-05,Strasbourg vs Lorient,Sebastian Nanasi,Player's shots on target,1.5,4.2,0.2381,0.1361,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Giovanni Reyna,To give an assist,0.5,5.3,0.1887,0.0099,0,0.0,0
+2026-12-05,Strasbourg vs Lorient,Montassar Talbi,To Score,0.5,12.0,0.0833,0.0444,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Dembo Sylla,To give an assist,0.5,9.0,0.1111,0.0636,1,2.0,1
+2026-12-05,Strasbourg vs Lorient,Noah Cadiou,To Get a Card,0.5,4.0,0.25,0.1686,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Karim Coulibaly,Player's shots on target,0.5,4.4,0.2273,0.0905,1,1.0,1
+2026-12-05,Strasbourg vs Lorient,Sebastian Nanasi,Player's shots on target,0.5,1.75,0.5714,0.474,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Karim Coulibaly,To Get a Card,0.5,4.0,0.25,0.1382,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Isaak Touré,To Get a Card,0.5,3.5,0.2857,0.1885,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Dembo Sylla,To Score,0.5,10.0,0.1,0.0408,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Giovanni Reyna,To Get a Card,0.5,4.2,0.2381,0.03,0,0.0,0
+2026-12-05,Strasbourg vs Lorient,Gessime Yassine,To score at least 2 goals,1.5,20.0,0.05,0.0125,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Souleymane Faye,To give an assist,0.5,5.1,0.1961,0.0876,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Conrad Harder,To Get a Card,0.5,4.0,0.25,0.1205,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Martial Godo,Player's shots on target,0.5,1.6,0.625,0.4679,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Martial Godo,To score at least 3 goals,2.5,61.0,0.0164,0.0024,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Samir El Mourabet,To Get a Card,0.5,3.7,0.2703,0.1277,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Martial Godo,Player's shots on target,1.5,3.6,0.2778,0.1322,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Nosa Obaretin,To Score,0.5,11.0,0.0909,0.0194,0,0.0,0
+2026-12-05,Strasbourg vs Lorient,Sebastian Nanasi,To Score,0.5,3.8,0.2632,0.1999,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Giovanni Reyna,To score at least 2 goals,1.5,41.0,0.0244,0.0014,0,0.0,0
+2026-12-05,Strasbourg vs Lorient,Samir El Mourabet,Player's shots on target,0.5,3.7,0.2703,0.2224,1,1.0,1
+2026-12-05,Strasbourg vs Lorient,Gessime Yassine,Player's shots on target,0.5,1.62,0.6173,0.418,1,1.0,1
+2026-12-05,Strasbourg vs Lorient,Conrad Harder,To give an assist,0.5,5.5,0.1818,0.1083,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Nathaniel Adjei,To Score,0.5,11.5,0.087,0.0164,0,0.0,0
+2026-12-05,Strasbourg vs Lorient,Arthur Avom,To score at least 2 goals,1.5,91.0,0.011,0.003,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Montassar Talbi,Player's shots on target,0.5,4.5,0.2222,0.1655,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Arthur Avom,To give an assist,0.5,8.5,0.1176,0.0814,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Souleymane Faye,To Score,0.5,5.6,0.1786,0.0969,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Samir El Mourabet,To Score,0.5,7.5,0.1333,0.0971,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Sebastian Nanasi,To Get a Card,0.5,5.0,0.2,0.1053,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Isaak Touré,Player's shots on target,0.5,3.0,0.3333,0.1734,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Souleymane Faye,Player's shots on target,0.5,2.35,0.4255,0.3094,1,2.0,1
+2026-12-05,Strasbourg vs Lorient,Conrad Harder,Player's shots on target,0.5,1.6,0.625,0.539,1,1.0,1
+2026-12-05,Strasbourg vs Lorient,Isaak Touré,To Score,0.5,7.5,0.1333,0.0731,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Gabin Bernardeau,Player's shots on target,1.5,4.8,0.2083,0.0035,0,0.0,0
+2026-12-05,Strasbourg vs Lorient,Martial Godo,To Get a Card,0.5,4.2,0.2381,0.0838,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Nathaniel Adjei,To Get a Card,0.5,4.0,0.25,0.0273,0,0.0,0
+2026-12-05,Strasbourg vs Lorient,Giovanni Reyna,Player's shots on target,1.5,9.0,0.1111,0.0066,0,0.0,0
+2026-12-05,Strasbourg vs Lorient,Gessime Yassine,To Get a Card,0.5,4.8,0.2083,0.1686,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Gessime Yassine,To give an assist,0.5,4.1,0.2439,0.1877,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Isaak Touré,To score at least 2 goals,1.5,71.0,0.0141,0.0027,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Noah Cadiou,To give an assist,0.5,8.0,0.125,0.0499,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Arthur Avom,To Score,0.5,9.0,0.1111,0.0768,1,0.0,0
+2026-12-05,Strasbourg vs Lorient,Dembo Sylla,To Get a Card,0.5,3.6,0.2778,0.0994,1,0.0,0
+2026-12-05,Napoli vs Lecce,Ali Dembélé,To Score,0.5,15.0,0.0667,0.0225,1,0.0,0
+2026-12-05,Napoli vs Lecce,Matteo Politano,To Score,0.5,3.4,0.2941,0.0366,0,0.0,0
+2026-12-05,Napoli vs Lecce,Olaf Gorter,To Score,0.5,9.5,0.1053,0.034,0,0.0,0
+2026-12-05,Napoli vs Lecce,Rasmus Højlund,To score at least 2 goals,1.5,6.0,0.1667,0.0234,1,0.0,0
+2026-12-05,Napoli vs Lecce,Leonardo Spinazzola,To score at least 2 goals,1.5,71.0,0.0141,0.0002,0,0.0,0
+2026-12-05,Napoli vs Lecce,Sam Beukema,To Score,0.5,7.5,0.1333,0.0286,1,0.0,0
+2026-12-05,Napoli vs Lecce,Frank Anguissa,To Score,0.5,3.6,0.2778,0.1065,1,0.0,0
+2026-12-05,Napoli vs Lecce,Mathías Olivera,To Get a Card,0.5,6.0,0.1667,0.101,1,0.0,0
+2026-12-05,Napoli vs Lecce,Joël Monteiro,To give an assist,0.5,7.5,0.1333,0.0081,0,0.0,0
+2026-12-05,Napoli vs Lecce,Lassana Coulibaly,To Score,0.5,9.0,0.1111,0.1082,1,0.0,0
+2026-12-05,Napoli vs Lecce,Scott McTominay,To Score,0.5,2.7,0.3704,0.2593,1,0.0,0
+2026-12-05,Napoli vs Lecce,Scott McTominay,To Get a Card,0.5,5.1,0.1961,0.0892,1,0.0,0
+2026-12-05,Napoli vs Lecce,Rasmus Højlund,To score at least 3 goals,2.5,21.0,0.0476,0.0018,1,0.0,0
+2026-12-05,Napoli vs Lecce,Matteo Politano,To Get a Card,0.5,6.5,0.1538,0.0273,0,0.0,0
+2026-12-05,Napoli vs Lecce,Leonardo Spinazzola,To give an assist,0.5,5.0,0.2,0.0294,0,0.0,0
+2026-12-05,Napoli vs Lecce,Amir Rrahmani,To Get a Card,0.5,5.2,0.1923,0.1399,1,0.0,0
+2026-12-05,Napoli vs Lecce,Rafa Marín,To Score,0.5,6.75,0.1481,0.024,0,0.0,0
+2026-12-05,Napoli vs Lecce,Billy Gilmour,To give an assist,0.5,5.5,0.1818,0.0821,1,0.0,0
+2026-12-05,Napoli vs Lecce,Noa Lang,To Get a Card,0.5,5.5,0.1818,0.1567,1,0.0,0
+2026-12-05,Napoli vs Lecce,Scott McTominay,To give an assist,0.5,3.7,0.2703,0.0512,1,0.0,0
+2026-12-05,Napoli vs Lecce,Scott McTominay,Player's shots on target,0.5,1.38,0.7246,0.5511,1,1.0,1
+2026-12-05,Napoli vs Lecce,Noa Lang,To give an assist,0.5,3.6,0.2778,0.1463,1,0.0,0
+2026-12-05,Napoli vs Lecce,Jamil Siebert,To Score,0.5,16.0,0.0625,0.0535,1,0.0,0
+2026-12-05,Napoli vs Lecce,Nikola Stulic,To Get a Card,0.5,4.5,0.2222,0.0184,0,0.0,0
+2026-12-05,Napoli vs Lecce,Matteo Politano,To score at least 2 goals,1.5,16.0,0.0625,0.0007,0,0.0,0
+2026-12-05,Napoli vs Lecce,Mathías Olivera,Player's shots on target,0.5,3.8,0.2632,0.146,1,0.0,0
+2026-12-05,Napoli vs Lecce,Oumar Ngom,To Get a Card,0.5,4.1,0.2439,0.1473,1,0.0,0
+2026-12-05,Napoli vs Lecce,Frank Anguissa,Player's shots on target,0.5,1.87,0.5348,0.2601,1,0.0,0
+2026-12-05,Napoli vs Lecce,Olaf Gorter,To Get a Card,0.5,3.9,0.2564,0.0219,0,0.0,0
+2026-12-05,Napoli vs Lecce,Rasmus Højlund,To Get a Card,0.5,6.0,0.1667,0.0574,1,0.0,0
+2026-12-05,Napoli vs Lecce,Nikola Stulic,To Score,0.5,4.8,0.2083,0.0349,0,0.0,0
+2026-12-05,Napoli vs Lecce,Amir Rrahmani,To give an assist,0.5,8.5,0.1176,0.0434,1,0.0,0
+2026-12-05,Napoli vs Lecce,Noa Lang,To score at least 3 goals,2.5,76.0,0.0132,0.0004,1,0.0,0
+2026-12-05,Napoli vs Lecce,Antonino Gallo,To give an assist,0.5,10.5,0.0952,0.076,1,0.0,0
+2026-12-05,Napoli vs Lecce,Nikola Stulic,Player's shots on target,1.5,4.5,0.2222,0.0063,0,1.0,0
+2026-12-05,Napoli vs Lecce,Willem Geubbels,Player's shots on target,1.5,4.5,0.2222,0.1089,1,1.0,0
+2026-12-05,Napoli vs Lecce,Ali Dembélé,To give an assist,0.5,18.0,0.0556,0.0216,1,0.0,0
+2026-12-05,Napoli vs Lecce,Kialonda Gaspar,Player's shots on target,0.5,4.9,0.2041,0.1925,1,0.0,0
+2026-12-05,Napoli vs Lecce,Joël Monteiro,To Get a Card,0.5,4.4,0.2273,0.0374,0,0.0,0
+2026-12-05,Napoli vs Lecce,Olaf Gorter,To give an assist,0.5,11.5,0.087,0.0234,0,0.0,0
+2026-12-05,Napoli vs Lecce,Nikola Stulic,To give an assist,0.5,8.5,0.1176,0.0086,0,0.0,0
+2026-12-05,Napoli vs Lecce,Youssef Maleh,To give an assist,0.5,9.5,0.1053,0.0405,1,0.0,0
+2026-12-05,Napoli vs Lecce,Noa Lang,Player's shots on target,2.5,10.0,0.1,0.0421,1,0.0,0
+2026-12-05,Napoli vs Lecce,Rasmus Højlund,Player's shots on target,3.5,7.5,0.1333,0.0051,1,0.0,0
+2026-12-05,Napoli vs Lecce,Joël Monteiro,Player's shots on target,1.5,4.5,0.2222,0.0061,0,0.0,0
+2026-12-05,Napoli vs Lecce,Antonino Gallo,Player's shots on target,0.5,5.5,0.1818,0.0835,1,0.0,0
+2026-12-05,Napoli vs Lecce,Mathías Olivera,To score at least 2 goals,1.5,71.0,0.0141,0.0001,1,0.0,0
+2026-12-05,Napoli vs Lecce,Frank Anguissa,To score at least 3 goals,2.5,91.0,0.011,0.0002,1,0.0,0
+2026-12-05,Napoli vs Lecce,Matteo Politano,To score at least 3 goals,2.5,81.0,0.0123,0.0,0,0.0,0
+2026-12-05,Napoli vs Lecce,Matteo Politano,Player's shots on target,1.5,4.4,0.2273,0.0097,0,0.0,0
+2026-12-05,Napoli vs Lecce,Frank Anguissa,Player's shots on target,1.5,4.7,0.2128,0.0372,1,0.0,0
+2026-12-05,Napoli vs Lecce,Youssef Maleh,Player's shots on target,0.5,4.7,0.2128,0.2237,1,0.0,0
+2026-12-05,Napoli vs Lecce,Kialonda Gaspar,To give an assist,0.5,12.0,0.0833,0.0179,1,0.0,0
+2026-12-05,Napoli vs Lecce,Mathías Olivera,To give an assist,0.5,9.0,0.1111,0.0481,1,0.0,0
+2026-12-05,Napoli vs Lecce,Oumar Ngom,To give an assist,0.5,8.5,0.1176,0.0441,1,0.0,0
+2026-12-05,Napoli vs Lecce,Rafa Marín,To give an assist,0.5,7.5,0.1333,0.009,0,0.0,0
+2026-12-05,Napoli vs Lecce,Scott McTominay,Player's shots on target,2.5,5.75,0.1739,0.0476,1,1.0,0
+2026-12-05,Napoli vs Lecce,Ali Dembélé,Player's shots on target,0.5,5.3,0.1887,0.0969,1,0.0,0
+2026-12-05,Napoli vs Lecce,Sam Beukema,To give an assist,0.5,8.0,0.125,0.0203,1,0.0,0
+2026-12-05,Napoli vs Lecce,Nikola Stulic,Player's shots on target,0.5,1.85,0.5405,0.1101,0,1.0,1
+2026-12-05,Napoli vs Lecce,Rasmus Højlund,To Score,0.5,2.07,0.4831,0.2083,1,0.0,0
+2026-12-05,Napoli vs Lecce,Jamil Siebert,Player's shots on target,0.5,5.5,0.1818,0.1027,1,0.0,0
+2026-12-05,Napoli vs Lecce,Oumar Ngom,To score at least 2 goals,1.5,81.0,0.0123,0.0011,1,0.0,0
+2026-12-05,Napoli vs Lecce,Amir Rrahmani,To score at least 2 goals,1.5,71.0,0.0141,0.0016,1,0.0,0
+2026-12-05,Napoli vs Lecce,Nikola Stulic,To score at least 2 goals,1.5,34.0,0.0294,0.0006,0,0.0,0
+2026-12-05,Napoli vs Lecce,Willem Geubbels,To give an assist,0.5,6.25,0.16,0.0336,1,0.0,0
+2026-12-05,Napoli vs Lecce,Antonino Gallo,To Score,0.5,16.0,0.0625,0.0139,1,0.0,0
+2026-12-05,Napoli vs Lecce,Lassana Coulibaly,Player's shots on target,0.5,3.4,0.2941,0.3143,1,0.0,0
+2026-12-05,Napoli vs Lecce,Amir Rrahmani,Player's shots on target,0.5,3.7,0.2703,0.2125,1,1.0,1
+2026-12-05,Napoli vs Lecce,Mathías Olivera,To Score,0.5,7.5,0.1333,0.017,1,0.0,0
+2026-12-05,Napoli vs Lecce,Scott McTominay,To score at least 2 goals,1.5,9.5,0.1053,0.037,1,0.0,0
+2026-12-05,Napoli vs Lecce,Willem Geubbels,To score at least 2 goals,1.5,29.0,0.0345,0.0131,1,1.0,0
+2026-12-05,Napoli vs Lecce,Olaf Gorter,Player's shots on target,0.5,3.5,0.2857,0.0925,0,0.0,0
+2026-12-05,Napoli vs Lecce,Noa Lang,Player's shots on target,1.5,3.7,0.2703,0.1777,1,0.0,0
+2026-12-05,Napoli vs Lecce,Scott McTominay,To score at least 3 goals,2.5,41.0,0.0244,0.0036,1,0.0,0
+2026-12-05,Napoli vs Lecce,Youssef Maleh,To Score,0.5,15.0,0.0667,0.0838,1,0.0,0
+2026-12-05,Napoli vs Lecce,Matteo Politano,Player's shots on target,0.5,1.8,0.5556,0.1358,0,0.0,0
+2026-12-05,Napoli vs Lecce,Joël Monteiro,Player's shots on target,0.5,1.82,0.5495,0.1088,0,0.0,0
+2026-12-05,Napoli vs Lecce,Rasmus Højlund,Player's shots on target,1.5,1.98,0.5051,0.1472,1,0.0,0
+2026-12-05,Napoli vs Lecce,Matteo Politano,To give an assist,0.5,4.0,0.25,0.038,0,0.0,0
+2026-12-05,Napoli vs Lecce,Willem Geubbels,To Score,0.5,4.5,0.2222,0.1575,1,1.0,1
+2026-12-05,Napoli vs Lecce,Ali Dembélé,To Get a Card,0.5,3.9,0.2564,0.1621,1,0.0,0
+2026-12-05,Napoli vs Lecce,Frank Anguissa,To Get a Card,0.5,6.25,0.16,0.16,1,0.0,0
+2026-12-05,Napoli vs Lecce,Leonardo Spinazzola,To Get a Card,0.5,6.0,0.1667,0.0164,0,0.0,0
+2026-12-05,Napoli vs Lecce,Leonardo Spinazzola,Player's shots on target,0.5,3.6,0.2778,0.0713,0,0.0,0
+2026-12-05,Napoli vs Lecce,Lassana Coulibaly,To Get a Card,0.5,3.6,0.2778,0.0937,1,0.0,0
+2026-12-05,Napoli vs Lecce,Noa Lang,Player's shots on target,0.5,1.65,0.6061,0.5333,1,0.0,0
+2026-12-05,Napoli vs Lecce,Noa Lang,To Score,0.5,3.2,0.3125,0.128,1,0.0,0
+2026-12-05,Napoli vs Lecce,Jamil Siebert,To Get a Card,0.5,3.8,0.2632,0.2241,1,0.0,0
+2026-12-05,Napoli vs Lecce,Sam Beukema,To score at least 2 goals,1.5,71.0,0.0141,0.0004,1,0.0,0
+2026-12-05,Napoli vs Lecce,Leonardo Spinazzola,To Score,0.5,7.0,0.1429,0.0222,0,0.0,0
+2026-12-05,Napoli vs Lecce,Rasmus Højlund,Player's shots on target,0.5,1.21,0.8264,0.4909,1,0.0,0
+2026-12-05,Napoli vs Lecce,Rafa Marín,To Get a Card,0.5,5.75,0.1739,0.042,0,0.0,0
+2026-12-05,Napoli vs Lecce,Billy Gilmour,Player's shots on target,0.5,3.5,0.2857,0.2649,1,1.0,1
+2026-12-05,Napoli vs Lecce,Frank Anguissa,To give an assist,0.5,6.0,0.1667,0.0547,1,0.0,0
+2026-12-05,Napoli vs Lecce,Amir Rrahmani,To Score,0.5,7.5,0.1333,0.0553,1,0.0,0
+2026-12-05,Napoli vs Lecce,Oumar Ngom,Player's shots on target,0.5,2.9,0.3448,0.2686,1,0.0,0
+2026-12-05,Napoli vs Lecce,Willem Geubbels,To Get a Card,0.5,5.5,0.1818,0.0608,1,0.0,0
+2026-12-05,Napoli vs Lecce,Olaf Gorter,To score at least 2 goals,1.5,101.0,0.0099,0.0006,0,0.0,0
+2026-12-05,Napoli vs Lecce,Joël Monteiro,To score at least 2 goals,1.5,30.0,0.0333,0.0008,0,0.0,0
+2026-12-05,Napoli vs Lecce,Scott McTominay,Player's shots on target,1.5,2.65,0.3774,0.1916,1,1.0,0
+2026-12-05,Napoli vs Lecce,Kialonda Gaspar,To Score,0.5,14.0,0.0714,0.0436,1,0.0,0
+2026-12-05,Napoli vs Lecce,Sam Beukema,Player's shots on target,0.5,3.6,0.2778,0.1292,1,0.0,0
+2026-12-05,Napoli vs Lecce,Billy Gilmour,To Get a Card,0.5,6.0,0.1667,0.1616,1,0.0,0
+2026-12-05,Napoli vs Lecce,Sam Beukema,To Get a Card,0.5,5.5,0.1818,0.0942,1,0.0,0
+2026-12-05,Napoli vs Lecce,Rafa Marín,To score at least 2 goals,1.5,67.0,0.0149,0.0003,0,0.0,0
+2026-12-05,Napoli vs Lecce,Billy Gilmour,To Score,0.5,7.0,0.1429,0.0742,1,0.0,0
+2026-12-05,Napoli vs Lecce,Joël Monteiro,To Score,0.5,4.5,0.2222,0.0406,0,0.0,0
+2026-12-05,Napoli vs Lecce,Rasmus Højlund,Player's shots on target,2.5,3.7,0.2703,0.0312,1,0.0,0
+2026-12-05,Napoli vs Lecce,Billy Gilmour,To score at least 2 goals,1.5,71.0,0.0141,0.0028,1,0.0,0
+2026-12-05,Napoli vs Lecce,Lassana Coulibaly,To score at least 2 goals,1.5,101.0,0.0099,0.0061,1,0.0,0
+2026-12-05,Napoli vs Lecce,Youssef Maleh,To Get a Card,0.5,3.8,0.2632,0.1748,1,0.0,0
+2026-12-05,Napoli vs Lecce,Rasmus Højlund,To give an assist,0.5,3.5,0.2857,0.0667,1,0.0,0
+2026-12-05,Napoli vs Lecce,Frank Anguissa,To score at least 2 goals,1.5,18.0,0.0556,0.0059,1,0.0,0
+2026-12-05,Napoli vs Lecce,Oumar Ngom,To Score,0.5,8.0,0.125,0.0474,1,0.0,0
+2026-12-05,Napoli vs Lecce,Kialonda Gaspar,To Get a Card,0.5,4.0,0.25,0.2569,1,1.0,1
+2026-12-05,Napoli vs Lecce,Noa Lang,To score at least 2 goals,1.5,14.0,0.0714,0.0086,1,0.0,0
+2026-12-05,Napoli vs Lecce,Willem Geubbels,Player's shots on target,0.5,1.8,0.5556,0.4288,1,1.0,1
+2026-12-05,Napoli vs Lecce,Antonino Gallo,To Get a Card,0.5,4.5,0.2222,0.0912,1,0.0,0
+2026-12-05,Napoli vs Lecce,Rafa Marín,Player's shots on target,0.5,3.4,0.2941,0.0564,0,0.0,0
