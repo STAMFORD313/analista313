@@ -1,713 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 05/12/2026 14:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Monza vs Como — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie A · **Gana Como** @ **1.43** (Bwin) · prob 69% vs casas 69% · ventaja -1%
-
-- ❌ Valor: ventaja -1% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.98 - 1.69)  
-1 14% · X 24% · 2 62%  
-1X 38% · X2 86% · 12 76%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 52%  
-Marcadores: 1-1 12% · 0-1 11% · 0-2 10% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Monza ❌❌❌✅❌ | Como ✅✅❌✅✅  
-• H2H: 4 desde 2021: 1V-1E-2D · 3.2 goles/partido · +2.5 en 50%  
-• Bajas: Monza: 0 fuera, 1 duda; Como: 2 fuera, 1 duda (Jesus Rodriguez, Edoardo Goldaniga)  
-• Favorito de las casas: Como @ 1.43  
-📐 **Estadísticas esperadas**  
-Córners 3.8 - 5.6: total +9.5 46% · Monza +5.5 21% · Como +4.5 60%  
-Tarjetas 2.1 - 1.5: total +3.5 48% · Monza +1.5 62% · Como +2.5 19%  
-Faltas 11.9 - 9.7: total +22.5 42% · Monza +10.5 63% · Como +11.5 28%  
-Tiros a puerta 3.8 - 6.0: total +9.5 51% · Monza +5.5 19% · Como +4.5 69%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Monza + Menos de 5.5 córners de Monza → prob. 54%, cuota justa 1.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Monza + Menos de 5.5 córners de Monza + Menos de 11.5 faltas de Como → prob. 41%, cuota justa 2.47  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Como + Menos de 5.5 córners de Monza): cuota Unibet aprox. 1.36 (producto de piernas) · prob. 64% · ventaja -13%  
-
-## Monza vs Como — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie A · **Más de 2.5 córners de Monza** @ **1.37** (Unibet) · prob 68% vs casas 67% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.98 - 1.69)  
-1 14% · X 24% · 2 62%  
-1X 38% · X2 86% · 12 76%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 52%  
-Marcadores: 1-1 12% · 0-1 11% · 0-2 10% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Monza ❌❌❌✅❌ | Como ✅✅❌✅✅  
-• H2H: 4 desde 2021: 1V-1E-2D · 3.2 goles/partido · +2.5 en 50%  
-• Bajas: Monza: 0 fuera, 1 duda; Como: 2 fuera, 1 duda (Jesus Rodriguez, Edoardo Goldaniga)  
-• Favorito de las casas: Como @ 1.43  
-📐 **Estadísticas esperadas**  
-Córners 3.8 - 5.6: total +9.5 46% · Monza +5.5 21% · Como +4.5 60%  
-Tarjetas 2.1 - 1.5: total +3.5 48% · Monza +1.5 62% · Como +2.5 19%  
-Faltas 11.9 - 9.7: total +22.5 42% · Monza +10.5 63% · Como +11.5 28%  
-Tiros a puerta 3.8 - 6.0: total +9.5 51% · Monza +5.5 19% · Como +4.5 69%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Monza + Menos de 5.5 córners de Monza → prob. 54%, cuota justa 1.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Monza + Menos de 5.5 córners de Monza + Menos de 11.5 faltas de Como → prob. 41%, cuota justa 2.47  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Como + Menos de 5.5 córners de Monza): cuota Unibet aprox. 1.36 (producto de piernas) · prob. 64% · ventaja -13%  
-
-## Monza vs Como — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 5.5 córners de Monza** @ **1.21** (Unibet) · prob 77% vs casas 76% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.98 - 1.69)  
-1 14% · X 24% · 2 62%  
-1X 38% · X2 86% · 12 76%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 52%  
-Marcadores: 1-1 12% · 0-1 11% · 0-2 10% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Monza ❌❌❌✅❌ | Como ✅✅❌✅✅  
-• H2H: 4 desde 2021: 1V-1E-2D · 3.2 goles/partido · +2.5 en 50%  
-• Bajas: Monza: 0 fuera, 1 duda; Como: 2 fuera, 1 duda (Jesus Rodriguez, Edoardo Goldaniga)  
-• Favorito de las casas: Como @ 1.43  
-📐 **Estadísticas esperadas**  
-Córners 3.8 - 5.6: total +9.5 46% · Monza +5.5 21% · Como +4.5 60%  
-Tarjetas 2.1 - 1.5: total +3.5 48% · Monza +1.5 62% · Como +2.5 19%  
-Faltas 11.9 - 9.7: total +22.5 42% · Monza +10.5 63% · Como +11.5 28%  
-Tiros a puerta 3.8 - 6.0: total +9.5 51% · Monza +5.5 19% · Como +4.5 69%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Monza + Menos de 5.5 córners de Monza → prob. 54%, cuota justa 1.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Monza + Menos de 5.5 córners de Monza + Menos de 11.5 faltas de Como → prob. 41%, cuota justa 2.47  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Como + Menos de 5.5 córners de Monza): cuota Unibet aprox. 1.36 (producto de piernas) · prob. 64% · ventaja -13%  
-
-## Monza vs Como — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 8.5 córners de Como** @ **1.12** (Unibet) · prob 83% vs casas 82% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.98 - 1.69)  
-1 14% · X 24% · 2 62%  
-1X 38% · X2 86% · 12 76%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 52%  
-Marcadores: 1-1 12% · 0-1 11% · 0-2 10% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Monza ❌❌❌✅❌ | Como ✅✅❌✅✅  
-• H2H: 4 desde 2021: 1V-1E-2D · 3.2 goles/partido · +2.5 en 50%  
-• Bajas: Monza: 0 fuera, 1 duda; Como: 2 fuera, 1 duda (Jesus Rodriguez, Edoardo Goldaniga)  
-• Favorito de las casas: Como @ 1.43  
-📐 **Estadísticas esperadas**  
-Córners 3.8 - 5.6: total +9.5 46% · Monza +5.5 21% · Como +4.5 60%  
-Tarjetas 2.1 - 1.5: total +3.5 48% · Monza +1.5 62% · Como +2.5 19%  
-Faltas 11.9 - 9.7: total +22.5 42% · Monza +10.5 63% · Como +11.5 28%  
-Tiros a puerta 3.8 - 6.0: total +9.5 51% · Monza +5.5 19% · Como +4.5 69%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Monza + Menos de 5.5 córners de Monza → prob. 54%, cuota justa 1.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Monza + Menos de 5.5 córners de Monza + Menos de 11.5 faltas de Como → prob. 41%, cuota justa 2.47  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Como + Menos de 5.5 córners de Monza): cuota Unibet aprox. 1.36 (producto de piernas) · prob. 64% · ventaja -13%  
-
-## Monza vs Como — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie A · **Más de 3.5 córners de Como** @ **1.26** (Unibet) · prob 74% vs casas 73% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.98 - 1.69)  
-1 14% · X 24% · 2 62%  
-1X 38% · X2 86% · 12 76%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 52%  
-Marcadores: 1-1 12% · 0-1 11% · 0-2 10% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Monza ❌❌❌✅❌ | Como ✅✅❌✅✅  
-• H2H: 4 desde 2021: 1V-1E-2D · 3.2 goles/partido · +2.5 en 50%  
-• Bajas: Monza: 0 fuera, 1 duda; Como: 2 fuera, 1 duda (Jesus Rodriguez, Edoardo Goldaniga)  
-• Favorito de las casas: Como @ 1.43  
-📐 **Estadísticas esperadas**  
-Córners 3.8 - 5.6: total +9.5 46% · Monza +5.5 21% · Como +4.5 60%  
-Tarjetas 2.1 - 1.5: total +3.5 48% · Monza +1.5 62% · Como +2.5 19%  
-Faltas 11.9 - 9.7: total +22.5 42% · Monza +10.5 63% · Como +11.5 28%  
-Tiros a puerta 3.8 - 6.0: total +9.5 51% · Monza +5.5 19% · Como +4.5 69%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Monza + Menos de 5.5 córners de Monza → prob. 54%, cuota justa 1.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Monza + Menos de 5.5 córners de Monza + Menos de 11.5 faltas de Como → prob. 41%, cuota justa 2.47  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Como + Menos de 5.5 córners de Monza): cuota Unibet aprox. 1.36 (producto de piernas) · prob. 64% · ventaja -13%  
-
-## Monza vs Como — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners** @ **1.17** (Unibet) · prob 80% vs casas 78% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.98 - 1.69)  
-1 14% · X 24% · 2 62%  
-1X 38% · X2 86% · 12 76%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 52%  
-Marcadores: 1-1 12% · 0-1 11% · 0-2 10% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Monza ❌❌❌✅❌ | Como ✅✅❌✅✅  
-• H2H: 4 desde 2021: 1V-1E-2D · 3.2 goles/partido · +2.5 en 50%  
-• Bajas: Monza: 0 fuera, 1 duda; Como: 2 fuera, 1 duda (Jesus Rodriguez, Edoardo Goldaniga)  
-• Favorito de las casas: Como @ 1.43  
-📐 **Estadísticas esperadas**  
-Córners 3.8 - 5.6: total +9.5 46% · Monza +5.5 21% · Como +4.5 60%  
-Tarjetas 2.1 - 1.5: total +3.5 48% · Monza +1.5 62% · Como +2.5 19%  
-Faltas 11.9 - 9.7: total +22.5 42% · Monza +10.5 63% · Como +11.5 28%  
-Tiros a puerta 3.8 - 6.0: total +9.5 51% · Monza +5.5 19% · Como +4.5 69%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Monza + Menos de 5.5 córners de Monza → prob. 54%, cuota justa 1.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Monza + Menos de 5.5 córners de Monza + Menos de 11.5 faltas de Como → prob. 41%, cuota justa 2.47  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Como + Menos de 5.5 córners de Monza): cuota Unibet aprox. 1.36 (producto de piernas) · prob. 64% · ventaja -13%  
-
-## Monza vs Como — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 11.5 córners** @ **1.28** (Unibet) · prob 74% vs casas 72% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.98 - 1.69)  
-1 14% · X 24% · 2 62%  
-1X 38% · X2 86% · 12 76%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 52%  
-Marcadores: 1-1 12% · 0-1 11% · 0-2 10% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Monza ❌❌❌✅❌ | Como ✅✅❌✅✅  
-• H2H: 4 desde 2021: 1V-1E-2D · 3.2 goles/partido · +2.5 en 50%  
-• Bajas: Monza: 0 fuera, 1 duda; Como: 2 fuera, 1 duda (Jesus Rodriguez, Edoardo Goldaniga)  
-• Favorito de las casas: Como @ 1.43  
-📐 **Estadísticas esperadas**  
-Córners 3.8 - 5.6: total +9.5 46% · Monza +5.5 21% · Como +4.5 60%  
-Tarjetas 2.1 - 1.5: total +3.5 48% · Monza +1.5 62% · Como +2.5 19%  
-Faltas 11.9 - 9.7: total +22.5 42% · Monza +10.5 63% · Como +11.5 28%  
-Tiros a puerta 3.8 - 6.0: total +9.5 51% · Monza +5.5 19% · Como +4.5 69%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Monza + Menos de 5.5 córners de Monza → prob. 54%, cuota justa 1.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Monza + Menos de 5.5 córners de Monza + Menos de 11.5 faltas de Como → prob. 41%, cuota justa 2.47  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Como + Menos de 5.5 córners de Monza): cuota Unibet aprox. 1.36 (producto de piernas) · prob. 64% · ventaja -13%  
-
-## Cesena vs Carrarese — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie B · **Gana Carrarese** @ **3.40** (Bet365) · prob 30% vs casas 30% · ventaja +3%
-
-- ❌ Valor: ventaja +3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.72 - 1.09)  
-1 45% · X 28% · 2 26%  
-1X 74% · X2 55% · 12 72%  
-+1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 55%  
-Marcadores: 1-1 12% · 1-0 10% · 2-1 10% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Cesena ➖✅✅✅➖ | Carrarese ❌❌✅✅✅  
-• H2H: 4 desde 2024: 2V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
-• Bajas: Cesena: 1 fuera, 0 duda (Jonathan Klinsmann); Carrarese: sin bajas  
-• Favorito de las casas: Cesena @ 2.40  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 4.6: total +9.5 56% · Cesena +5.5 46% · Carrarese +4.5 47%  
-Tarjetas 2.1 - 2.2: total +4.5 44% · Cesena +2.5 36% · Carrarese +2.5 39%  
-Faltas 13.6 - 11.1: total +27.5 29% · Cesena +13.5 49% · Carrarese +13.5 24%  
-Tiros a puerta 5.0 - 3.7: total +8.5 50% · Cesena +5.5 38% · Carrarese +4.5 32%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Carrarese + Menos de 4.5 tiros a puerta de Carrarese + Menos de 2.5 tarjetas de Cesena → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Carrarese + Menos de 4.5 tiros a puerta de Carrarese + Menos de 2.5 tarjetas de Cesena + Más de 9.5 córners → prob. 19%, cuota justa 5.34  
-
-## Cesena vs Carrarese — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie B · **Más de 9.5 córners** @ **1.68** (Unibet) · prob 55% vs casas 53% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.72 - 1.09)  
-1 45% · X 28% · 2 26%  
-1X 74% · X2 55% · 12 72%  
-+1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 55%  
-Marcadores: 1-1 12% · 1-0 10% · 2-1 10% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Cesena ➖✅✅✅➖ | Carrarese ❌❌✅✅✅  
-• H2H: 4 desde 2024: 2V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
-• Bajas: Cesena: 1 fuera, 0 duda (Jonathan Klinsmann); Carrarese: sin bajas  
-• Favorito de las casas: Cesena @ 2.40  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 4.6: total +9.5 56% · Cesena +5.5 46% · Carrarese +4.5 47%  
-Tarjetas 2.1 - 2.2: total +4.5 44% · Cesena +2.5 36% · Carrarese +2.5 39%  
-Faltas 13.6 - 11.1: total +27.5 29% · Cesena +13.5 49% · Carrarese +13.5 24%  
-Tiros a puerta 5.0 - 3.7: total +8.5 50% · Cesena +5.5 38% · Carrarese +4.5 32%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Carrarese + Menos de 4.5 tiros a puerta de Carrarese + Menos de 2.5 tarjetas de Cesena → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Carrarese + Menos de 4.5 tiros a puerta de Carrarese + Menos de 2.5 tarjetas de Cesena + Más de 9.5 córners → prob. 19%, cuota justa 5.34  
-
-## Cesena vs Carrarese — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 11.5 córners** @ **1.35** (Unibet) · prob 66% vs casas 66% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.72 - 1.09)  
-1 45% · X 28% · 2 26%  
-1X 74% · X2 55% · 12 72%  
-+1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 55%  
-Marcadores: 1-1 12% · 1-0 10% · 2-1 10% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Cesena ➖✅✅✅➖ | Carrarese ❌❌✅✅✅  
-• H2H: 4 desde 2024: 2V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
-• Bajas: Cesena: 1 fuera, 0 duda (Jonathan Klinsmann); Carrarese: sin bajas  
-• Favorito de las casas: Cesena @ 2.40  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 4.6: total +9.5 56% · Cesena +5.5 46% · Carrarese +4.5 47%  
-Tarjetas 2.1 - 2.2: total +4.5 44% · Cesena +2.5 36% · Carrarese +2.5 39%  
-Faltas 13.6 - 11.1: total +27.5 29% · Cesena +13.5 49% · Carrarese +13.5 24%  
-Tiros a puerta 5.0 - 3.7: total +8.5 50% · Cesena +5.5 38% · Carrarese +4.5 32%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Carrarese + Menos de 4.5 tiros a puerta de Carrarese + Menos de 2.5 tarjetas de Cesena → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Carrarese + Menos de 4.5 tiros a puerta de Carrarese + Menos de 2.5 tarjetas de Cesena + Más de 9.5 córners → prob. 19%, cuota justa 5.34  
-
-## Cesena vs Carrarese — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Cesena** @ **1.58** (Unibet) · prob 58% vs casas 57% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.72 - 1.09)  
-1 45% · X 28% · 2 26%  
-1X 74% · X2 55% · 12 72%  
-+1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 55%  
-Marcadores: 1-1 12% · 1-0 10% · 2-1 10% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Cesena ➖✅✅✅➖ | Carrarese ❌❌✅✅✅  
-• H2H: 4 desde 2024: 2V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
-• Bajas: Cesena: 1 fuera, 0 duda (Jonathan Klinsmann); Carrarese: sin bajas  
-• Favorito de las casas: Cesena @ 2.40  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 4.6: total +9.5 56% · Cesena +5.5 46% · Carrarese +4.5 47%  
-Tarjetas 2.1 - 2.2: total +4.5 44% · Cesena +2.5 36% · Carrarese +2.5 39%  
-Faltas 13.6 - 11.1: total +27.5 29% · Cesena +13.5 49% · Carrarese +13.5 24%  
-Tiros a puerta 5.0 - 3.7: total +8.5 50% · Cesena +5.5 38% · Carrarese +4.5 32%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Carrarese + Menos de 4.5 tiros a puerta de Carrarese + Menos de 2.5 tarjetas de Cesena → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Carrarese + Menos de 4.5 tiros a puerta de Carrarese + Menos de 2.5 tarjetas de Cesena + Más de 9.5 córners → prob. 19%, cuota justa 5.34  
-
-## Cesena vs Carrarese — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 5.5 córners de Cesena** @ **1.62** (Unibet) · prob 55% vs casas 56% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.72 - 1.09)  
-1 45% · X 28% · 2 26%  
-1X 74% · X2 55% · 12 72%  
-+1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 55%  
-Marcadores: 1-1 12% · 1-0 10% · 2-1 10% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Cesena ➖✅✅✅➖ | Carrarese ❌❌✅✅✅  
-• H2H: 4 desde 2024: 2V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
-• Bajas: Cesena: 1 fuera, 0 duda (Jonathan Klinsmann); Carrarese: sin bajas  
-• Favorito de las casas: Cesena @ 2.40  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 4.6: total +9.5 56% · Cesena +5.5 46% · Carrarese +4.5 47%  
-Tarjetas 2.1 - 2.2: total +4.5 44% · Cesena +2.5 36% · Carrarese +2.5 39%  
-Faltas 13.6 - 11.1: total +27.5 29% · Cesena +13.5 49% · Carrarese +13.5 24%  
-Tiros a puerta 5.0 - 3.7: total +8.5 50% · Cesena +5.5 38% · Carrarese +4.5 32%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Carrarese + Menos de 4.5 tiros a puerta de Carrarese + Menos de 2.5 tarjetas de Cesena → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Carrarese + Menos de 4.5 tiros a puerta de Carrarese + Menos de 2.5 tarjetas de Cesena + Más de 9.5 córners → prob. 19%, cuota justa 5.34  
-
-## Cesena vs Carrarese — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Carrarese** @ **1.89** (Unibet) · prob 47% vs casas 48% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.72 - 1.09)  
-1 45% · X 28% · 2 26%  
-1X 74% · X2 55% · 12 72%  
-+1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 55%  
-Marcadores: 1-1 12% · 1-0 10% · 2-1 10% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Cesena ➖✅✅✅➖ | Carrarese ❌❌✅✅✅  
-• H2H: 4 desde 2024: 2V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
-• Bajas: Cesena: 1 fuera, 0 duda (Jonathan Klinsmann); Carrarese: sin bajas  
-• Favorito de las casas: Cesena @ 2.40  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 4.6: total +9.5 56% · Cesena +5.5 46% · Carrarese +4.5 47%  
-Tarjetas 2.1 - 2.2: total +4.5 44% · Cesena +2.5 36% · Carrarese +2.5 39%  
-Faltas 13.6 - 11.1: total +27.5 29% · Cesena +13.5 49% · Carrarese +13.5 24%  
-Tiros a puerta 5.0 - 3.7: total +8.5 50% · Cesena +5.5 38% · Carrarese +4.5 32%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Carrarese + Menos de 4.5 tiros a puerta de Carrarese + Menos de 2.5 tarjetas de Cesena → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Carrarese + Menos de 4.5 tiros a puerta de Carrarese + Menos de 2.5 tarjetas de Cesena + Más de 9.5 córners → prob. 19%, cuota justa 5.34  
-
-## Cesena vs Carrarese — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Carrarese** @ **1.71** (Unibet) · prob 53% vs casas 52% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.72 - 1.09)  
-1 45% · X 28% · 2 26%  
-1X 74% · X2 55% · 12 72%  
-+1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 55%  
-Marcadores: 1-1 12% · 1-0 10% · 2-1 10% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Cesena ➖✅✅✅➖ | Carrarese ❌❌✅✅✅  
-• H2H: 4 desde 2024: 2V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
-• Bajas: Cesena: 1 fuera, 0 duda (Jonathan Klinsmann); Carrarese: sin bajas  
-• Favorito de las casas: Cesena @ 2.40  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 4.6: total +9.5 56% · Cesena +5.5 46% · Carrarese +4.5 47%  
-Tarjetas 2.1 - 2.2: total +4.5 44% · Cesena +2.5 36% · Carrarese +2.5 39%  
-Faltas 13.6 - 11.1: total +27.5 29% · Cesena +13.5 49% · Carrarese +13.5 24%  
-Tiros a puerta 5.0 - 3.7: total +8.5 50% · Cesena +5.5 38% · Carrarese +4.5 32%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Carrarese + Menos de 4.5 tiros a puerta de Carrarese + Menos de 2.5 tarjetas de Cesena → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Carrarese + Menos de 4.5 tiros a puerta de Carrarese + Menos de 2.5 tarjetas de Cesena + Más de 9.5 córners → prob. 19%, cuota justa 5.34  
-
-## Mantova vs Ascoli — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie B · **Gana Ascoli** @ **3.70** (Bet365) · prob 27% vs casas 27% · ventaja -0%
-
-- ❌ Valor: ventaja -0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.39 - 1.28)  
-1 48% · X 28% · 2 24%  
-1X 76% · X2 52% · 12 72%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Mantova ➖➖❌✅✅ | Ascoli ➖➖➖❌✅  
-• H2H: 6 desde 2007: 1V-2E-3D · 1.7 goles/partido · +2.5 en 33%  
-• Bajas: Mantova: sin bajas; Ascoli: sin bajas  
-• Favorito de las casas: Mantova @ 2.00  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.2: total +9.5 48% · Mantova +5.5 43% · Ascoli +4.5 40%  
-Tarjetas 2.1 - 2.7: total +4.5 50% · Mantova +2.5 35% · Ascoli +2.5 50%  
-Faltas 16.0 - 13.2: total +27.5 60% · Mantova +13.5 71% · Ascoli +13.5 45%  
-Tiros a puerta 5.6 - 3.9: total +8.5 59% · Mantova +5.5 47% · Ascoli +4.5 34%  
-🧩 Crear apuesta: Más de 13.5 faltas de Mantova + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Mantova → prob. 29%, cuota justa 3.40 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 13.5 faltas de Mantova + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Mantova + Menos de 4.5 córners de Ascoli → prob. 19%, cuota justa 5.18  
-
-## Mantova vs Ascoli — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie B · **Más de 8.5 córners** @ **1.43** (Unibet) · prob 62% vs casas 63% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.39 - 1.28)  
-1 48% · X 28% · 2 24%  
-1X 76% · X2 52% · 12 72%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Mantova ➖➖❌✅✅ | Ascoli ➖➖➖❌✅  
-• H2H: 6 desde 2007: 1V-2E-3D · 1.7 goles/partido · +2.5 en 33%  
-• Bajas: Mantova: sin bajas; Ascoli: sin bajas  
-• Favorito de las casas: Mantova @ 2.00  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.2: total +9.5 48% · Mantova +5.5 43% · Ascoli +4.5 40%  
-Tarjetas 2.1 - 2.7: total +4.5 50% · Mantova +2.5 35% · Ascoli +2.5 50%  
-Faltas 16.0 - 13.2: total +27.5 60% · Mantova +13.5 71% · Ascoli +13.5 45%  
-Tiros a puerta 5.6 - 3.9: total +8.5 59% · Mantova +5.5 47% · Ascoli +4.5 34%  
-🧩 Crear apuesta: Más de 13.5 faltas de Mantova + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Mantova → prob. 29%, cuota justa 3.40 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 13.5 faltas de Mantova + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Mantova + Menos de 4.5 córners de Ascoli → prob. 19%, cuota justa 5.18  
-
-## Mantova vs Ascoli — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 10.5 córners** @ **1.56** (Unibet) · prob 60% vs casas 57% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.39 - 1.28)  
-1 48% · X 28% · 2 24%  
-1X 76% · X2 52% · 12 72%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Mantova ➖➖❌✅✅ | Ascoli ➖➖➖❌✅  
-• H2H: 6 desde 2007: 1V-2E-3D · 1.7 goles/partido · +2.5 en 33%  
-• Bajas: Mantova: sin bajas; Ascoli: sin bajas  
-• Favorito de las casas: Mantova @ 2.00  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.2: total +9.5 48% · Mantova +5.5 43% · Ascoli +4.5 40%  
-Tarjetas 2.1 - 2.7: total +4.5 50% · Mantova +2.5 35% · Ascoli +2.5 50%  
-Faltas 16.0 - 13.2: total +27.5 60% · Mantova +13.5 71% · Ascoli +13.5 45%  
-Tiros a puerta 5.6 - 3.9: total +8.5 59% · Mantova +5.5 47% · Ascoli +4.5 34%  
-🧩 Crear apuesta: Más de 13.5 faltas de Mantova + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Mantova → prob. 29%, cuota justa 3.40 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 13.5 faltas de Mantova + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Mantova + Menos de 4.5 córners de Ascoli → prob. 19%, cuota justa 5.18  
-
-## Mantova vs Ascoli — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Mantova** @ **1.65** (Unibet) · prob 56% vs casas 54% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.39 - 1.28)  
-1 48% · X 28% · 2 24%  
-1X 76% · X2 52% · 12 72%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Mantova ➖➖❌✅✅ | Ascoli ➖➖➖❌✅  
-• H2H: 6 desde 2007: 1V-2E-3D · 1.7 goles/partido · +2.5 en 33%  
-• Bajas: Mantova: sin bajas; Ascoli: sin bajas  
-• Favorito de las casas: Mantova @ 2.00  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.2: total +9.5 48% · Mantova +5.5 43% · Ascoli +4.5 40%  
-Tarjetas 2.1 - 2.7: total +4.5 50% · Mantova +2.5 35% · Ascoli +2.5 50%  
-Faltas 16.0 - 13.2: total +27.5 60% · Mantova +13.5 71% · Ascoli +13.5 45%  
-Tiros a puerta 5.6 - 3.9: total +8.5 59% · Mantova +5.5 47% · Ascoli +4.5 34%  
-🧩 Crear apuesta: Más de 13.5 faltas de Mantova + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Mantova → prob. 29%, cuota justa 3.40 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 13.5 faltas de Mantova + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Mantova + Menos de 4.5 córners de Ascoli → prob. 19%, cuota justa 5.18  
-
-## Mantova vs Ascoli — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 5.5 córners de Mantova** @ **1.54** (Unibet) · prob 58% vs casas 58% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.39 - 1.28)  
-1 48% · X 28% · 2 24%  
-1X 76% · X2 52% · 12 72%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Mantova ➖➖❌✅✅ | Ascoli ➖➖➖❌✅  
-• H2H: 6 desde 2007: 1V-2E-3D · 1.7 goles/partido · +2.5 en 33%  
-• Bajas: Mantova: sin bajas; Ascoli: sin bajas  
-• Favorito de las casas: Mantova @ 2.00  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.2: total +9.5 48% · Mantova +5.5 43% · Ascoli +4.5 40%  
-Tarjetas 2.1 - 2.7: total +4.5 50% · Mantova +2.5 35% · Ascoli +2.5 50%  
-Faltas 16.0 - 13.2: total +27.5 60% · Mantova +13.5 71% · Ascoli +13.5 45%  
-Tiros a puerta 5.6 - 3.9: total +8.5 59% · Mantova +5.5 47% · Ascoli +4.5 34%  
-🧩 Crear apuesta: Más de 13.5 faltas de Mantova + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Mantova → prob. 29%, cuota justa 3.40 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 13.5 faltas de Mantova + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Mantova + Menos de 4.5 córners de Ascoli → prob. 19%, cuota justa 5.18  
-
-## Mantova vs Ascoli — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Ascoli** @ **1.83** (Unibet) · prob 45% vs casas 49% · ventaja -18%
-
-- ❌ Valor: ventaja -18% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.39 - 1.28)  
-1 48% · X 28% · 2 24%  
-1X 76% · X2 52% · 12 72%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Mantova ➖➖❌✅✅ | Ascoli ➖➖➖❌✅  
-• H2H: 6 desde 2007: 1V-2E-3D · 1.7 goles/partido · +2.5 en 33%  
-• Bajas: Mantova: sin bajas; Ascoli: sin bajas  
-• Favorito de las casas: Mantova @ 2.00  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.2: total +9.5 48% · Mantova +5.5 43% · Ascoli +4.5 40%  
-Tarjetas 2.1 - 2.7: total +4.5 50% · Mantova +2.5 35% · Ascoli +2.5 50%  
-Faltas 16.0 - 13.2: total +27.5 60% · Mantova +13.5 71% · Ascoli +13.5 45%  
-Tiros a puerta 5.6 - 3.9: total +8.5 59% · Mantova +5.5 47% · Ascoli +4.5 34%  
-🧩 Crear apuesta: Más de 13.5 faltas de Mantova + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Mantova → prob. 29%, cuota justa 3.40 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 13.5 faltas de Mantova + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Mantova + Menos de 4.5 córners de Ascoli → prob. 19%, cuota justa 5.18  
-
-## Mantova vs Ascoli — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Ascoli** @ **1.76** (Unibet) · prob 55% vs casas 51% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.39 - 1.28)  
-1 48% · X 28% · 2 24%  
-1X 76% · X2 52% · 12 72%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Mantova ➖➖❌✅✅ | Ascoli ➖➖➖❌✅  
-• H2H: 6 desde 2007: 1V-2E-3D · 1.7 goles/partido · +2.5 en 33%  
-• Bajas: Mantova: sin bajas; Ascoli: sin bajas  
-• Favorito de las casas: Mantova @ 2.00  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.2: total +9.5 48% · Mantova +5.5 43% · Ascoli +4.5 40%  
-Tarjetas 2.1 - 2.7: total +4.5 50% · Mantova +2.5 35% · Ascoli +2.5 50%  
-Faltas 16.0 - 13.2: total +27.5 60% · Mantova +13.5 71% · Ascoli +13.5 45%  
-Tiros a puerta 5.6 - 3.9: total +8.5 59% · Mantova +5.5 47% · Ascoli +4.5 34%  
-🧩 Crear apuesta: Más de 13.5 faltas de Mantova + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Mantova → prob. 29%, cuota justa 3.40 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 13.5 faltas de Mantova + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Mantova + Menos de 4.5 córners de Ascoli → prob. 19%, cuota justa 5.18  
-
-## Modena vs Arezzo — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie B · **Gana Modena** @ **1.41** (Bwin) · prob 69% vs casas 69% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.72 - 0.87)  
-1 61% · X 24% · 2 14%  
-1X 86% · X2 39% · 12 76%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 48%  
-Marcadores: 1-0 12% · 1-1 12% · 2-0 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Modena ➖✅✅➖✅ | Arezzo ➖❌➖❌✅  
-• H2H: 4 desde 2005: 0V-4E-0D · 1.0 goles/partido · +2.5 en 0%  
-• Bajas: Modena: 0 fuera, 3 duda; Arezzo: sin bajas  
-• Favorito de las casas: Modena @ 1.41  
-📐 **Estadísticas esperadas**  
-Córners 6.2 - 3.2: total +9.5 46% · Modena +5.5 54% · Arezzo +4.5 24%  
-Tarjetas 1.9 - 2.6: total +4.5 46% · Modena +2.5 30% · Arezzo +2.5 47%  
-Faltas 13.3 - 15.1: total +27.5 54% · Modena +13.5 46% · Arezzo +13.5 63%  
-Tiros a puerta 5.9 - 2.8: total +8.5 50% · Modena +5.5 52% · Arezzo +4.5 16%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Arezzo + Menos de 4.5 córners de Arezzo + Menos de 2.5 tarjetas de Modena → prob. 46%, cuota justa 2.17 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Arezzo + Menos de 4.5 córners de Arezzo + Menos de 2.5 tarjetas de Modena + Más de 13.5 faltas de Arezzo → prob. 29%, cuota justa 3.48  
-
-## Modena vs Arezzo — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie B · **Más de 8.5 córners** @ **1.43** (Unibet) · prob 60% vs casas 63% · ventaja -13%
-
-- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.72 - 0.87)  
-1 61% · X 24% · 2 14%  
-1X 86% · X2 39% · 12 76%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 48%  
-Marcadores: 1-0 12% · 1-1 12% · 2-0 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Modena ➖✅✅➖✅ | Arezzo ➖❌➖❌✅  
-• H2H: 4 desde 2005: 0V-4E-0D · 1.0 goles/partido · +2.5 en 0%  
-• Bajas: Modena: 0 fuera, 3 duda; Arezzo: sin bajas  
-• Favorito de las casas: Modena @ 1.41  
-📐 **Estadísticas esperadas**  
-Córners 6.2 - 3.2: total +9.5 46% · Modena +5.5 54% · Arezzo +4.5 24%  
-Tarjetas 1.9 - 2.6: total +4.5 46% · Modena +2.5 30% · Arezzo +2.5 47%  
-Faltas 13.3 - 15.1: total +27.5 54% · Modena +13.5 46% · Arezzo +13.5 63%  
-Tiros a puerta 5.9 - 2.8: total +8.5 50% · Modena +5.5 52% · Arezzo +4.5 16%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Arezzo + Menos de 4.5 córners de Arezzo + Menos de 2.5 tarjetas de Modena → prob. 46%, cuota justa 2.17 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Arezzo + Menos de 4.5 córners de Arezzo + Menos de 2.5 tarjetas de Modena + Más de 13.5 faltas de Arezzo → prob. 29%, cuota justa 3.48  
-
-## Modena vs Arezzo — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 9.5 córners** @ **1.92** (Unibet) · prob 50% vs casas 47% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.72 - 0.87)  
-1 61% · X 24% · 2 14%  
-1X 86% · X2 39% · 12 76%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 48%  
-Marcadores: 1-0 12% · 1-1 12% · 2-0 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Modena ➖✅✅➖✅ | Arezzo ➖❌➖❌✅  
-• H2H: 4 desde 2005: 0V-4E-0D · 1.0 goles/partido · +2.5 en 0%  
-• Bajas: Modena: 0 fuera, 3 duda; Arezzo: sin bajas  
-• Favorito de las casas: Modena @ 1.41  
-📐 **Estadísticas esperadas**  
-Córners 6.2 - 3.2: total +9.5 46% · Modena +5.5 54% · Arezzo +4.5 24%  
-Tarjetas 1.9 - 2.6: total +4.5 46% · Modena +2.5 30% · Arezzo +2.5 47%  
-Faltas 13.3 - 15.1: total +27.5 54% · Modena +13.5 46% · Arezzo +13.5 63%  
-Tiros a puerta 5.9 - 2.8: total +8.5 50% · Modena +5.5 52% · Arezzo +4.5 16%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Arezzo + Menos de 4.5 córners de Arezzo + Menos de 2.5 tarjetas de Modena → prob. 46%, cuota justa 2.17 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Arezzo + Menos de 4.5 córners de Arezzo + Menos de 2.5 tarjetas de Modena + Más de 13.5 faltas de Arezzo → prob. 29%, cuota justa 3.48  
-
-## Modena vs Arezzo — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie B · **Más de 3.5 córners de Arezzo** @ **1.79** (Unibet) · prob 45% vs casas 50% · ventaja -20%
-
-- ❌ Valor: ventaja -20% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.72 - 0.87)  
-1 61% · X 24% · 2 14%  
-1X 86% · X2 39% · 12 76%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 48%  
-Marcadores: 1-0 12% · 1-1 12% · 2-0 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Modena ➖✅✅➖✅ | Arezzo ➖❌➖❌✅  
-• H2H: 4 desde 2005: 0V-4E-0D · 1.0 goles/partido · +2.5 en 0%  
-• Bajas: Modena: 0 fuera, 3 duda; Arezzo: sin bajas  
-• Favorito de las casas: Modena @ 1.41  
-📐 **Estadísticas esperadas**  
-Córners 6.2 - 3.2: total +9.5 46% · Modena +5.5 54% · Arezzo +4.5 24%  
-Tarjetas 1.9 - 2.6: total +4.5 46% · Modena +2.5 30% · Arezzo +2.5 47%  
-Faltas 13.3 - 15.1: total +27.5 54% · Modena +13.5 46% · Arezzo +13.5 63%  
-Tiros a puerta 5.9 - 2.8: total +8.5 50% · Modena +5.5 52% · Arezzo +4.5 16%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Arezzo + Menos de 4.5 córners de Arezzo + Menos de 2.5 tarjetas de Modena → prob. 46%, cuota justa 2.17 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Arezzo + Menos de 4.5 córners de Arezzo + Menos de 2.5 tarjetas de Modena + Más de 13.5 faltas de Arezzo → prob. 29%, cuota justa 3.48  
-
-## Modena vs Arezzo — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 3.5 córners de Arezzo** @ **1.80** (Unibet) · prob 55% vs casas 50% · ventaja -0%
-
-- ❌ Valor: ventaja -0% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.72 - 0.87)  
-1 61% · X 24% · 2 14%  
-1X 86% · X2 39% · 12 76%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 48%  
-Marcadores: 1-0 12% · 1-1 12% · 2-0 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Modena ➖✅✅➖✅ | Arezzo ➖❌➖❌✅  
-• H2H: 4 desde 2005: 0V-4E-0D · 1.0 goles/partido · +2.5 en 0%  
-• Bajas: Modena: 0 fuera, 3 duda; Arezzo: sin bajas  
-• Favorito de las casas: Modena @ 1.41  
-📐 **Estadísticas esperadas**  
-Córners 6.2 - 3.2: total +9.5 46% · Modena +5.5 54% · Arezzo +4.5 24%  
-Tarjetas 1.9 - 2.6: total +4.5 46% · Modena +2.5 30% · Arezzo +2.5 47%  
-Faltas 13.3 - 15.1: total +27.5 54% · Modena +13.5 46% · Arezzo +13.5 63%  
-Tiros a puerta 5.9 - 2.8: total +8.5 50% · Modena +5.5 52% · Arezzo +4.5 16%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Arezzo + Menos de 4.5 córners de Arezzo + Menos de 2.5 tarjetas de Modena → prob. 46%, cuota justa 2.17 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Arezzo + Menos de 4.5 córners de Arezzo + Menos de 2.5 tarjetas de Modena + Más de 13.5 faltas de Arezzo → prob. 29%, cuota justa 3.48  
-
-## Modena vs Arezzo — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie B · **Más de 5.5 córners de Modena** @ **1.66** (Unibet) · prob 54% vs casas 54% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.72 - 0.87)  
-1 61% · X 24% · 2 14%  
-1X 86% · X2 39% · 12 76%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 48%  
-Marcadores: 1-0 12% · 1-1 12% · 2-0 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Modena ➖✅✅➖✅ | Arezzo ➖❌➖❌✅  
-• H2H: 4 desde 2005: 0V-4E-0D · 1.0 goles/partido · +2.5 en 0%  
-• Bajas: Modena: 0 fuera, 3 duda; Arezzo: sin bajas  
-• Favorito de las casas: Modena @ 1.41  
-📐 **Estadísticas esperadas**  
-Córners 6.2 - 3.2: total +9.5 46% · Modena +5.5 54% · Arezzo +4.5 24%  
-Tarjetas 1.9 - 2.6: total +4.5 46% · Modena +2.5 30% · Arezzo +2.5 47%  
-Faltas 13.3 - 15.1: total +27.5 54% · Modena +13.5 46% · Arezzo +13.5 63%  
-Tiros a puerta 5.9 - 2.8: total +8.5 50% · Modena +5.5 52% · Arezzo +4.5 16%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Arezzo + Menos de 4.5 córners de Arezzo + Menos de 2.5 tarjetas de Modena → prob. 46%, cuota justa 2.17 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Arezzo + Menos de 4.5 córners de Arezzo + Menos de 2.5 tarjetas de Modena + Más de 13.5 faltas de Arezzo → prob. 29%, cuota justa 3.48  
-
-## Modena vs Arezzo — 05/12 · 15:00
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 5.5 córners de Modena** @ **1.95** (Unibet) · prob 46% vs casas 46% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.72 - 0.87)  
-1 61% · X 24% · 2 14%  
-1X 86% · X2 39% · 12 76%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 48%  
-Marcadores: 1-0 12% · 1-1 12% · 2-0 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Modena ➖✅✅➖✅ | Arezzo ➖❌➖❌✅  
-• H2H: 4 desde 2005: 0V-4E-0D · 1.0 goles/partido · +2.5 en 0%  
-• Bajas: Modena: 0 fuera, 3 duda; Arezzo: sin bajas  
-• Favorito de las casas: Modena @ 1.41  
-📐 **Estadísticas esperadas**  
-Córners 6.2 - 3.2: total +9.5 46% · Modena +5.5 54% · Arezzo +4.5 24%  
-Tarjetas 1.9 - 2.6: total +4.5 46% · Modena +2.5 30% · Arezzo +2.5 47%  
-Faltas 13.3 - 15.1: total +27.5 54% · Modena +13.5 46% · Arezzo +13.5 63%  
-Tiros a puerta 5.9 - 2.8: total +8.5 50% · Modena +5.5 52% · Arezzo +4.5 16%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Arezzo + Menos de 4.5 córners de Arezzo + Menos de 2.5 tarjetas de Modena → prob. 46%, cuota justa 2.17 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Arezzo + Menos de 4.5 córners de Arezzo + Menos de 2.5 tarjetas de Modena + Más de 13.5 faltas de Arezzo → prob. 29%, cuota justa 3.48  
+Actualizado 05/12/2026 15:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Augsburg vs FC Koln — 05/12 · 15:30
 
@@ -11315,6 +10608,7 @@ Faltas 9.0 - 10.5: total +23.5 19% · Everton +11.5 21% · Fulham +12.5 26%
 Tiros a puerta 4.5 - 3.8: total +9.5 32% · Everton +5.5 30% · Fulham +4.5 34%  
 🧩 Crear apuesta: Menos de 23.5 faltas + Menos de 2.5 tarjetas de Everton + Menos de 5.5 tiros a puerta de Everton → prob. 45%, cuota justa 2.20 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 23.5 faltas + Menos de 2.5 tarjetas de Everton + Menos de 5.5 tiros a puerta de Everton + Menos de 10.5 córners + Menos de 2.5 goles → prob. 18%, cuota justa 5.62  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Everton + Menos de 5.5 tiros a puerta de Everton + Menos de 2.5 goles): cuota Unibet aprox. 3.27 (producto de piernas) · prob. 37% · ventaja +20% → 1 u en la banca de simulación  
 
 ## Newcastle vs Sunderland — 06/12 · 15:00
 
@@ -11340,6 +10634,8 @@ Faltas 13.3 - 12.2: total +23.5 62% · Newcastle +11.5 66% · Sunderland +12.5 4
 Tiros a puerta 5.3 - 3.4: total +9.5 37% · Newcastle +5.5 43% · Sunderland +4.5 26%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Newcastle + Menos de 4.5 córners de Sunderland → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Newcastle + Menos de 4.5 córners de Sunderland + Más de 11.5 faltas de Newcastle + Más de 2.5 goles → prob. 12%, cuota justa 8.26  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.05 (producto de piernas) · prob. 37% · ventaja +14% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Newcastle + Más de 2.5 goles): cuota Unibet aprox. 2.92 (producto de piernas) · prob. 39% · ventaja +14% → 1 u en la banca de simulación  
 
 ## Troyes vs Lyon — 06/12 · 15:00
 
@@ -11365,6 +10661,7 @@ Faltas 13.6 - 14.0: total +24.5 69% · Troyes +12.5 59% · Lyon +12.5 63%
 Tiros a puerta 4.4 - 4.5: total +9.5 39% · Troyes +5.5 29% · Lyon +4.5 45%  
 🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Troyes + Menos de 2.5 tarjetas de Lyon + Más de 24.5 faltas → prob. 34%, cuota justa 2.98 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 5.5 tiros a puerta de Troyes + Menos de 2.5 tarjetas de Lyon + Más de 24.5 faltas + Menos de 10.5 córners → prob. 23%, cuota justa 4.42  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners): cuota Unibet aprox. 1.93 (producto de piernas) · prob. 44% · ventaja -15%  
 
 ## Asteras Tripolis vs Kifisia — 06/12 · 15:00
 
@@ -11415,6 +10712,7 @@ Faltas 9.2 - 11.8: total +22.5 37% · Lazio +10.5 32% · Atalanta +11.5 51%
 Tiros a puerta 5.6 - 4.2: total +9.5 52% · Lazio +5.5 48% · Atalanta +4.5 41%  
 🧩 Crear apuesta: Menos de 4.5 córners de Atalanta + Menos de 10.5 faltas de Lazio + Menos de 2.5 tarjetas de Atalanta → prob. 30%, cuota justa 3.33 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 córners de Atalanta + Menos de 10.5 faltas de Lazio + Menos de 2.5 tarjetas de Atalanta + Menos de 4.5 tiros a puerta de Atalanta + Más de 2.5 goles → prob. 9%, cuota justa 11.63  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Atalanta + Menos de 4.5 tiros a puerta de Atalanta): cuota Unibet aprox. 2.69 (producto de piernas) · prob. 44% · ventaja +19% → 1 u en la banca de simulación  
 
 ## Avellino vs Sudtirol — 06/12 · 15:00
 
@@ -11447,6 +10745,1086 @@ Tiros a puerta 5.5 - 3.3: total +8.5 51% · Avellino +5.5 46% · Sudtirol +4.5 2
 
 - ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 1.22)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Cremonese ✅✅❌❌✅ | Catanzaro ➖❌✅✅✅  
+• H2H: 6 desde 2005: 3V-3E-0D · 1.8 goles/partido · +2.5 en 33%  
+• Bajas: Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti); Catanzaro: sin bajas  
+• Favorito de las casas: Cremonese @ 1.73  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.7: total +9.5 45% · Cremonese +5.5 46% · Catanzaro +4.5 32%  
+Tarjetas 1.9 - 2.2: total +4.5 39% · Cremonese +2.5 29% · Catanzaro +2.5 38%  
+Faltas 12.8 - 11.3: total +27.5 26% · Cremonese +13.5 41% · Catanzaro +13.5 25%  
+Tiros a puerta 5.3 - 3.4: total +8.5 50% · Cremonese +5.5 43% · Catanzaro +4.5 26%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Catanzaro + Menos de 4.5 tiros a puerta de Catanzaro + Menos de 2.5 tarjetas de Cremonese → prob. 40%, cuota justa 2.51 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Catanzaro + Menos de 4.5 tiros a puerta de Catanzaro + Menos de 2.5 tarjetas de Cremonese + Menos de 4.5 córners de Catanzaro → prob. 28%, cuota justa 3.53  
+
+## Everton vs Fulham — 06/12 · 15:00
+
+👀 candidata · 🏴 Premier League · **Menos de 7.5 córners de Fulham** @ **1.10** (Unibet) · prob 84% vs casas 83% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.25 - 1.06)  
+1 41% · X 30% · 2 29%  
+1X 71% · X2 59% · 12 70%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 47%  
+Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Everton ✅✅❌➖❌ | Fulham ➖➖➖❌➖  
+• H2H: 30 desde 2005: 17V-5E-8D · 2.6 goles/partido · +2.5 en 53%  
+• Bajas: Everton: 1 fuera, 0 duda (James Tarkowski); Fulham: 2 fuera, 1 duda (Joachim Andersen, Benjamin Lecomte)  
+• Favorito de las casas: Everton @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.7: total +10.5 41% · Everton +5.5 41% · Fulham +4.5 48%  
+Tarjetas 1.5 - 2.1: total +4.5 31% · Everton +2.5 20% · Fulham +2.5 36%  
+Faltas 9.0 - 10.5: total +23.5 19% · Everton +11.5 21% · Fulham +12.5 26%  
+Tiros a puerta 4.5 - 3.8: total +9.5 32% · Everton +5.5 30% · Fulham +4.5 34%  
+🧩 Crear apuesta: Menos de 23.5 faltas + Menos de 2.5 tarjetas de Everton + Menos de 5.5 tiros a puerta de Everton → prob. 45%, cuota justa 2.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 23.5 faltas + Menos de 2.5 tarjetas de Everton + Menos de 5.5 tiros a puerta de Everton + Menos de 10.5 córners + Menos de 2.5 goles → prob. 18%, cuota justa 5.62  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Everton + Menos de 5.5 tiros a puerta de Everton + Menos de 2.5 goles): cuota Unibet aprox. 3.27 (producto de piernas) · prob. 37% · ventaja +20% → 1 u en la banca de simulación  
+
+## Everton vs Fulham — 06/12 · 15:00
+
+👀 candidata · 🏴 Premier League · **Más de 1.5 córners de Fulham** @ **1.06** (Unibet) · prob 89% vs casas 87% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.25 - 1.06)  
+1 41% · X 30% · 2 29%  
+1X 71% · X2 59% · 12 70%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 47%  
+Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Everton ✅✅❌➖❌ | Fulham ➖➖➖❌➖  
+• H2H: 30 desde 2005: 17V-5E-8D · 2.6 goles/partido · +2.5 en 53%  
+• Bajas: Everton: 1 fuera, 0 duda (James Tarkowski); Fulham: 2 fuera, 1 duda (Joachim Andersen, Benjamin Lecomte)  
+• Favorito de las casas: Everton @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.7: total +10.5 41% · Everton +5.5 41% · Fulham +4.5 48%  
+Tarjetas 1.5 - 2.1: total +4.5 31% · Everton +2.5 20% · Fulham +2.5 36%  
+Faltas 9.0 - 10.5: total +23.5 19% · Everton +11.5 21% · Fulham +12.5 26%  
+Tiros a puerta 4.5 - 3.8: total +9.5 32% · Everton +5.5 30% · Fulham +4.5 34%  
+🧩 Crear apuesta: Menos de 23.5 faltas + Menos de 2.5 tarjetas de Everton + Menos de 5.5 tiros a puerta de Everton → prob. 45%, cuota justa 2.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 23.5 faltas + Menos de 2.5 tarjetas de Everton + Menos de 5.5 tiros a puerta de Everton + Menos de 10.5 córners + Menos de 2.5 goles → prob. 18%, cuota justa 5.62  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Everton + Menos de 5.5 tiros a puerta de Everton + Menos de 2.5 goles): cuota Unibet aprox. 3.27 (producto de piernas) · prob. 37% · ventaja +20% → 1 u en la banca de simulación  
+
+## Everton vs Fulham — 06/12 · 15:00
+
+👀 candidata · 🏴 Premier League · **Más de 2.5 córners de Everton** @ **1.14** (Unibet) · prob 82% vs casas 81% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.25 - 1.06)  
+1 41% · X 30% · 2 29%  
+1X 71% · X2 59% · 12 70%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 47%  
+Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Everton ✅✅❌➖❌ | Fulham ➖➖➖❌➖  
+• H2H: 30 desde 2005: 17V-5E-8D · 2.6 goles/partido · +2.5 en 53%  
+• Bajas: Everton: 1 fuera, 0 duda (James Tarkowski); Fulham: 2 fuera, 1 duda (Joachim Andersen, Benjamin Lecomte)  
+• Favorito de las casas: Everton @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.7: total +10.5 41% · Everton +5.5 41% · Fulham +4.5 48%  
+Tarjetas 1.5 - 2.1: total +4.5 31% · Everton +2.5 20% · Fulham +2.5 36%  
+Faltas 9.0 - 10.5: total +23.5 19% · Everton +11.5 21% · Fulham +12.5 26%  
+Tiros a puerta 4.5 - 3.8: total +9.5 32% · Everton +5.5 30% · Fulham +4.5 34%  
+🧩 Crear apuesta: Menos de 23.5 faltas + Menos de 2.5 tarjetas de Everton + Menos de 5.5 tiros a puerta de Everton → prob. 45%, cuota justa 2.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 23.5 faltas + Menos de 2.5 tarjetas de Everton + Menos de 5.5 tiros a puerta de Everton + Menos de 10.5 córners + Menos de 2.5 goles → prob. 18%, cuota justa 5.62  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Everton + Menos de 5.5 tiros a puerta de Everton + Menos de 2.5 goles): cuota Unibet aprox. 3.27 (producto de piernas) · prob. 37% · ventaja +20% → 1 u en la banca de simulación  
+
+## Everton vs Fulham — 06/12 · 15:00
+
+👀 candidata · 🏴 Premier League · **Menos de 8.5 córners de Everton** @ **1.09** (Unibet) · prob 86% vs casas 84% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.25 - 1.06)  
+1 41% · X 30% · 2 29%  
+1X 71% · X2 59% · 12 70%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 47%  
+Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Everton ✅✅❌➖❌ | Fulham ➖➖➖❌➖  
+• H2H: 30 desde 2005: 17V-5E-8D · 2.6 goles/partido · +2.5 en 53%  
+• Bajas: Everton: 1 fuera, 0 duda (James Tarkowski); Fulham: 2 fuera, 1 duda (Joachim Andersen, Benjamin Lecomte)  
+• Favorito de las casas: Everton @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.7: total +10.5 41% · Everton +5.5 41% · Fulham +4.5 48%  
+Tarjetas 1.5 - 2.1: total +4.5 31% · Everton +2.5 20% · Fulham +2.5 36%  
+Faltas 9.0 - 10.5: total +23.5 19% · Everton +11.5 21% · Fulham +12.5 26%  
+Tiros a puerta 4.5 - 3.8: total +9.5 32% · Everton +5.5 30% · Fulham +4.5 34%  
+🧩 Crear apuesta: Menos de 23.5 faltas + Menos de 2.5 tarjetas de Everton + Menos de 5.5 tiros a puerta de Everton → prob. 45%, cuota justa 2.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 23.5 faltas + Menos de 2.5 tarjetas de Everton + Menos de 5.5 tiros a puerta de Everton + Menos de 10.5 córners + Menos de 2.5 goles → prob. 18%, cuota justa 5.62  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Everton + Menos de 5.5 tiros a puerta de Everton + Menos de 2.5 goles): cuota Unibet aprox. 3.27 (producto de piernas) · prob. 37% · ventaja +20% → 1 u en la banca de simulación  
+
+## Everton vs Fulham — 06/12 · 15:00
+
+👀 candidata · 🏴 Premier League · **Más de 8.5 córners** @ **1.46** (Unibet) · prob 64% vs casas 63% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.25 - 1.06)  
+1 41% · X 30% · 2 29%  
+1X 71% · X2 59% · 12 70%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 47%  
+Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Everton ✅✅❌➖❌ | Fulham ➖➖➖❌➖  
+• H2H: 30 desde 2005: 17V-5E-8D · 2.6 goles/partido · +2.5 en 53%  
+• Bajas: Everton: 1 fuera, 0 duda (James Tarkowski); Fulham: 2 fuera, 1 duda (Joachim Andersen, Benjamin Lecomte)  
+• Favorito de las casas: Everton @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.7: total +10.5 41% · Everton +5.5 41% · Fulham +4.5 48%  
+Tarjetas 1.5 - 2.1: total +4.5 31% · Everton +2.5 20% · Fulham +2.5 36%  
+Faltas 9.0 - 10.5: total +23.5 19% · Everton +11.5 21% · Fulham +12.5 26%  
+Tiros a puerta 4.5 - 3.8: total +9.5 32% · Everton +5.5 30% · Fulham +4.5 34%  
+🧩 Crear apuesta: Menos de 23.5 faltas + Menos de 2.5 tarjetas de Everton + Menos de 5.5 tiros a puerta de Everton → prob. 45%, cuota justa 2.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 23.5 faltas + Menos de 2.5 tarjetas de Everton + Menos de 5.5 tiros a puerta de Everton + Menos de 10.5 córners + Menos de 2.5 goles → prob. 18%, cuota justa 5.62  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Everton + Menos de 5.5 tiros a puerta de Everton + Menos de 2.5 goles): cuota Unibet aprox. 3.27 (producto de piernas) · prob. 37% · ventaja +20% → 1 u en la banca de simulación  
+
+## Everton vs Fulham — 06/12 · 15:00
+
+👀 candidata · 🏴 Premier League · **Menos de 13.5 córners** @ **1.11** (Unibet) · prob 84% vs casas 82% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.25 - 1.06)  
+1 41% · X 30% · 2 29%  
+1X 71% · X2 59% · 12 70%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 47%  
+Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Everton ✅✅❌➖❌ | Fulham ➖➖➖❌➖  
+• H2H: 30 desde 2005: 17V-5E-8D · 2.6 goles/partido · +2.5 en 53%  
+• Bajas: Everton: 1 fuera, 0 duda (James Tarkowski); Fulham: 2 fuera, 1 duda (Joachim Andersen, Benjamin Lecomte)  
+• Favorito de las casas: Everton @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.7: total +10.5 41% · Everton +5.5 41% · Fulham +4.5 48%  
+Tarjetas 1.5 - 2.1: total +4.5 31% · Everton +2.5 20% · Fulham +2.5 36%  
+Faltas 9.0 - 10.5: total +23.5 19% · Everton +11.5 21% · Fulham +12.5 26%  
+Tiros a puerta 4.5 - 3.8: total +9.5 32% · Everton +5.5 30% · Fulham +4.5 34%  
+🧩 Crear apuesta: Menos de 23.5 faltas + Menos de 2.5 tarjetas de Everton + Menos de 5.5 tiros a puerta de Everton → prob. 45%, cuota justa 2.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 23.5 faltas + Menos de 2.5 tarjetas de Everton + Menos de 5.5 tiros a puerta de Everton + Menos de 10.5 córners + Menos de 2.5 goles → prob. 18%, cuota justa 5.62  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Everton + Menos de 5.5 tiros a puerta de Everton + Menos de 2.5 goles): cuota Unibet aprox. 3.27 (producto de piernas) · prob. 37% · ventaja +20% → 1 u en la banca de simulación  
+
+## Newcastle vs Sunderland — 06/12 · 15:00
+
+👀 candidata · 🏴 Premier League · **Menos de 12.5 córners** @ **1.18** (Unibet) · prob 79% vs casas 78% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.98 - 0.97)  
+1 60% · X 24% · 2 16%  
+1X 84% · X2 40% · 12 76%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 54%  
+Marcadores: 1-1 11% · 2-0 10% · 2-1 10% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Newcastle ❌➖➖✅✅ | Sunderland ❌✅➖❌❌  
+• H2H: 20 desde 2005: 5V-6E-9D · 2.6 goles/partido · +2.5 en 45%  
+• Bajas: Newcastle: 2 fuera, 2 duda (Joelinton, Ewen Jaouen); Sunderland: 5 fuera, 3 duda (Thomas Meunier, Granit Xhaka, Daniel Ballard)  
+• Favorito de las casas: Newcastle @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.7: total +10.5 40% · Newcastle +5.5 53% · Sunderland +4.5 32%  
+Tarjetas 1.9 - 2.7: total +4.5 48% · Newcastle +2.5 30% · Sunderland +2.5 51%  
+Faltas 13.3 - 12.2: total +23.5 62% · Newcastle +11.5 66% · Sunderland +12.5 44%  
+Tiros a puerta 5.3 - 3.4: total +9.5 37% · Newcastle +5.5 43% · Sunderland +4.5 26%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Newcastle + Menos de 4.5 córners de Sunderland → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Newcastle + Menos de 4.5 córners de Sunderland + Más de 11.5 faltas de Newcastle + Más de 2.5 goles → prob. 12%, cuota justa 8.26  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.05 (producto de piernas) · prob. 37% · ventaja +14% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Newcastle + Más de 2.5 goles): cuota Unibet aprox. 2.92 (producto de piernas) · prob. 39% · ventaja +14% → 1 u en la banca de simulación  
+
+## Newcastle vs Sunderland — 06/12 · 15:00
+
+👀 candidata · 🏴 Premier League · **Más de 8.5 córners** @ **1.55** (Unibet) · prob 62% vs casas 60% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.98 - 0.97)  
+1 60% · X 24% · 2 16%  
+1X 84% · X2 40% · 12 76%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 54%  
+Marcadores: 1-1 11% · 2-0 10% · 2-1 10% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Newcastle ❌➖➖✅✅ | Sunderland ❌✅➖❌❌  
+• H2H: 20 desde 2005: 5V-6E-9D · 2.6 goles/partido · +2.5 en 45%  
+• Bajas: Newcastle: 2 fuera, 2 duda (Joelinton, Ewen Jaouen); Sunderland: 5 fuera, 3 duda (Thomas Meunier, Granit Xhaka, Daniel Ballard)  
+• Favorito de las casas: Newcastle @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.7: total +10.5 40% · Newcastle +5.5 53% · Sunderland +4.5 32%  
+Tarjetas 1.9 - 2.7: total +4.5 48% · Newcastle +2.5 30% · Sunderland +2.5 51%  
+Faltas 13.3 - 12.2: total +23.5 62% · Newcastle +11.5 66% · Sunderland +12.5 44%  
+Tiros a puerta 5.3 - 3.4: total +9.5 37% · Newcastle +5.5 43% · Sunderland +4.5 26%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Newcastle + Menos de 4.5 córners de Sunderland → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Newcastle + Menos de 4.5 córners de Sunderland + Más de 11.5 faltas de Newcastle + Más de 2.5 goles → prob. 12%, cuota justa 8.26  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.05 (producto de piernas) · prob. 37% · ventaja +14% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Newcastle + Más de 2.5 goles): cuota Unibet aprox. 2.92 (producto de piernas) · prob. 39% · ventaja +14% → 1 u en la banca de simulación  
+
+## Newcastle vs Sunderland — 06/12 · 15:00
+
+👀 candidata · 🏴 Premier League · **Más de 6.5 córners de Newcastle** @ **2.48** (Unibet) · prob 39% vs casas 37% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.98 - 0.97)  
+1 60% · X 24% · 2 16%  
+1X 84% · X2 40% · 12 76%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 54%  
+Marcadores: 1-1 11% · 2-0 10% · 2-1 10% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Newcastle ❌➖➖✅✅ | Sunderland ❌✅➖❌❌  
+• H2H: 20 desde 2005: 5V-6E-9D · 2.6 goles/partido · +2.5 en 45%  
+• Bajas: Newcastle: 2 fuera, 2 duda (Joelinton, Ewen Jaouen); Sunderland: 5 fuera, 3 duda (Thomas Meunier, Granit Xhaka, Daniel Ballard)  
+• Favorito de las casas: Newcastle @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.7: total +10.5 40% · Newcastle +5.5 53% · Sunderland +4.5 32%  
+Tarjetas 1.9 - 2.7: total +4.5 48% · Newcastle +2.5 30% · Sunderland +2.5 51%  
+Faltas 13.3 - 12.2: total +23.5 62% · Newcastle +11.5 66% · Sunderland +12.5 44%  
+Tiros a puerta 5.3 - 3.4: total +9.5 37% · Newcastle +5.5 43% · Sunderland +4.5 26%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Newcastle + Menos de 4.5 córners de Sunderland → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Newcastle + Menos de 4.5 córners de Sunderland + Más de 11.5 faltas de Newcastle + Más de 2.5 goles → prob. 12%, cuota justa 8.26  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.05 (producto de piernas) · prob. 37% · ventaja +14% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Newcastle + Más de 2.5 goles): cuota Unibet aprox. 2.92 (producto de piernas) · prob. 39% · ventaja +14% → 1 u en la banca de simulación  
+
+## Newcastle vs Sunderland — 06/12 · 15:00
+
+👀 candidata · 🏴 Premier League · **Menos de 9.5 córners de Newcastle** @ **1.09** (Unibet) · prob 85% vs casas 85% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.98 - 0.97)  
+1 60% · X 24% · 2 16%  
+1X 84% · X2 40% · 12 76%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 54%  
+Marcadores: 1-1 11% · 2-0 10% · 2-1 10% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Newcastle ❌➖➖✅✅ | Sunderland ❌✅➖❌❌  
+• H2H: 20 desde 2005: 5V-6E-9D · 2.6 goles/partido · +2.5 en 45%  
+• Bajas: Newcastle: 2 fuera, 2 duda (Joelinton, Ewen Jaouen); Sunderland: 5 fuera, 3 duda (Thomas Meunier, Granit Xhaka, Daniel Ballard)  
+• Favorito de las casas: Newcastle @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.7: total +10.5 40% · Newcastle +5.5 53% · Sunderland +4.5 32%  
+Tarjetas 1.9 - 2.7: total +4.5 48% · Newcastle +2.5 30% · Sunderland +2.5 51%  
+Faltas 13.3 - 12.2: total +23.5 62% · Newcastle +11.5 66% · Sunderland +12.5 44%  
+Tiros a puerta 5.3 - 3.4: total +9.5 37% · Newcastle +5.5 43% · Sunderland +4.5 26%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Newcastle + Menos de 4.5 córners de Sunderland → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Newcastle + Menos de 4.5 córners de Sunderland + Más de 11.5 faltas de Newcastle + Más de 2.5 goles → prob. 12%, cuota justa 8.26  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.05 (producto de piernas) · prob. 37% · ventaja +14% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Newcastle + Más de 2.5 goles): cuota Unibet aprox. 2.92 (producto de piernas) · prob. 39% · ventaja +14% → 1 u en la banca de simulación  
+
+## Newcastle vs Sunderland — 06/12 · 15:00
+
+👀 candidata · 🏴 Premier League · **Menos de 5.5 córners de Sunderland** @ **1.20** (Unibet) · prob 78% vs casas 76% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.98 - 0.97)  
+1 60% · X 24% · 2 16%  
+1X 84% · X2 40% · 12 76%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 54%  
+Marcadores: 1-1 11% · 2-0 10% · 2-1 10% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Newcastle ❌➖➖✅✅ | Sunderland ❌✅➖❌❌  
+• H2H: 20 desde 2005: 5V-6E-9D · 2.6 goles/partido · +2.5 en 45%  
+• Bajas: Newcastle: 2 fuera, 2 duda (Joelinton, Ewen Jaouen); Sunderland: 5 fuera, 3 duda (Thomas Meunier, Granit Xhaka, Daniel Ballard)  
+• Favorito de las casas: Newcastle @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.7: total +10.5 40% · Newcastle +5.5 53% · Sunderland +4.5 32%  
+Tarjetas 1.9 - 2.7: total +4.5 48% · Newcastle +2.5 30% · Sunderland +2.5 51%  
+Faltas 13.3 - 12.2: total +23.5 62% · Newcastle +11.5 66% · Sunderland +12.5 44%  
+Tiros a puerta 5.3 - 3.4: total +9.5 37% · Newcastle +5.5 43% · Sunderland +4.5 26%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Newcastle + Menos de 4.5 córners de Sunderland → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Newcastle + Menos de 4.5 córners de Sunderland + Más de 11.5 faltas de Newcastle + Más de 2.5 goles → prob. 12%, cuota justa 8.26  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.05 (producto de piernas) · prob. 37% · ventaja +14% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Newcastle + Más de 2.5 goles): cuota Unibet aprox. 2.92 (producto de piernas) · prob. 39% · ventaja +14% → 1 u en la banca de simulación  
+
+## Newcastle vs Sunderland — 06/12 · 15:00
+
+👀 candidata · 🏴 Premier League · **Más de 1.5 córners de Sunderland** @ **1.11** (Unibet) · prob 83% vs casas 82% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.98 - 0.97)  
+1 60% · X 24% · 2 16%  
+1X 84% · X2 40% · 12 76%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 54%  
+Marcadores: 1-1 11% · 2-0 10% · 2-1 10% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Newcastle ❌➖➖✅✅ | Sunderland ❌✅➖❌❌  
+• H2H: 20 desde 2005: 5V-6E-9D · 2.6 goles/partido · +2.5 en 45%  
+• Bajas: Newcastle: 2 fuera, 2 duda (Joelinton, Ewen Jaouen); Sunderland: 5 fuera, 3 duda (Thomas Meunier, Granit Xhaka, Daniel Ballard)  
+• Favorito de las casas: Newcastle @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.7: total +10.5 40% · Newcastle +5.5 53% · Sunderland +4.5 32%  
+Tarjetas 1.9 - 2.7: total +4.5 48% · Newcastle +2.5 30% · Sunderland +2.5 51%  
+Faltas 13.3 - 12.2: total +23.5 62% · Newcastle +11.5 66% · Sunderland +12.5 44%  
+Tiros a puerta 5.3 - 3.4: total +9.5 37% · Newcastle +5.5 43% · Sunderland +4.5 26%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Newcastle + Menos de 4.5 córners de Sunderland → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Newcastle + Menos de 4.5 córners de Sunderland + Más de 11.5 faltas de Newcastle + Más de 2.5 goles → prob. 12%, cuota justa 8.26  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.05 (producto de piernas) · prob. 37% · ventaja +14% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Newcastle + Más de 2.5 goles): cuota Unibet aprox. 2.92 (producto de piernas) · prob. 39% · ventaja +14% → 1 u en la banca de simulación  
+
+## Troyes vs Lyon — 06/12 · 15:00
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 7.5 córners** @ **1.33** (Unibet) · prob 71% vs casas 69% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.13 - 1.54)  
+1 26% · X 29% · 2 45%  
+1X 55% · X2 74% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Troyes ➖✅❌✅❌ | Lyon ❌✅❌✅❌  
+• H2H: 14 desde 2005: 1V-0E-13D · 3.1 goles/partido · +2.5 en 64%  
+• Bajas: Troyes: 0 fuera, 1 duda; Lyon: 1 fuera, 6 duda (Keito Nakamura)  
+• Favorito de las casas: Lyon @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.5: total +10.5 38% · Troyes +5.5 40% · Lyon +4.5 46%  
+Tarjetas 2.1 - 1.9: total +4.5 37% · Troyes +2.5 36% · Lyon +2.5 29%  
+Faltas 13.6 - 14.0: total +24.5 69% · Troyes +12.5 59% · Lyon +12.5 63%  
+Tiros a puerta 4.4 - 4.5: total +9.5 39% · Troyes +5.5 29% · Lyon +4.5 45%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Troyes + Menos de 2.5 tarjetas de Lyon + Más de 24.5 faltas → prob. 34%, cuota justa 2.98 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Troyes + Menos de 2.5 tarjetas de Lyon + Más de 24.5 faltas + Menos de 10.5 córners → prob. 23%, cuota justa 4.42  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners): cuota Unibet aprox. 1.93 (producto de piernas) · prob. 44% · ventaja -15%  
+
+## Troyes vs Lyon — 06/12 · 15:00
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 12.5 córners** @ **1.16** (Unibet) · prob 80% vs casas 80% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.13 - 1.54)  
+1 26% · X 29% · 2 45%  
+1X 55% · X2 74% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Troyes ➖✅❌✅❌ | Lyon ❌✅❌✅❌  
+• H2H: 14 desde 2005: 1V-0E-13D · 3.1 goles/partido · +2.5 en 64%  
+• Bajas: Troyes: 0 fuera, 1 duda; Lyon: 1 fuera, 6 duda (Keito Nakamura)  
+• Favorito de las casas: Lyon @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.5: total +10.5 38% · Troyes +5.5 40% · Lyon +4.5 46%  
+Tarjetas 2.1 - 1.9: total +4.5 37% · Troyes +2.5 36% · Lyon +2.5 29%  
+Faltas 13.6 - 14.0: total +24.5 69% · Troyes +12.5 59% · Lyon +12.5 63%  
+Tiros a puerta 4.4 - 4.5: total +9.5 39% · Troyes +5.5 29% · Lyon +4.5 45%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Troyes + Menos de 2.5 tarjetas de Lyon + Más de 24.5 faltas → prob. 34%, cuota justa 2.98 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Troyes + Menos de 2.5 tarjetas de Lyon + Más de 24.5 faltas + Menos de 10.5 córners → prob. 23%, cuota justa 4.42  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners): cuota Unibet aprox. 1.93 (producto de piernas) · prob. 44% · ventaja -15%  
+
+## Troyes vs Lyon — 06/12 · 15:00
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 5.5 córners de Troyes** @ **2.80** (Unibet) · prob 36% vs casas 33% · ventaja +2%
+
+- ❌ Valor: ventaja +2% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.13 - 1.54)  
+1 26% · X 29% · 2 45%  
+1X 55% · X2 74% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Troyes ➖✅❌✅❌ | Lyon ❌✅❌✅❌  
+• H2H: 14 desde 2005: 1V-0E-13D · 3.1 goles/partido · +2.5 en 64%  
+• Bajas: Troyes: 0 fuera, 1 duda; Lyon: 1 fuera, 6 duda (Keito Nakamura)  
+• Favorito de las casas: Lyon @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.5: total +10.5 38% · Troyes +5.5 40% · Lyon +4.5 46%  
+Tarjetas 2.1 - 1.9: total +4.5 37% · Troyes +2.5 36% · Lyon +2.5 29%  
+Faltas 13.6 - 14.0: total +24.5 69% · Troyes +12.5 59% · Lyon +12.5 63%  
+Tiros a puerta 4.4 - 4.5: total +9.5 39% · Troyes +5.5 29% · Lyon +4.5 45%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Troyes + Menos de 2.5 tarjetas de Lyon + Más de 24.5 faltas → prob. 34%, cuota justa 2.98 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Troyes + Menos de 2.5 tarjetas de Lyon + Más de 24.5 faltas + Menos de 10.5 córners → prob. 23%, cuota justa 4.42  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners): cuota Unibet aprox. 1.93 (producto de piernas) · prob. 44% · ventaja -15%  
+
+## Troyes vs Lyon — 06/12 · 15:00
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 6.5 córners de Troyes** @ **1.19** (Unibet) · prob 75% vs casas 77% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.13 - 1.54)  
+1 26% · X 29% · 2 45%  
+1X 55% · X2 74% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Troyes ➖✅❌✅❌ | Lyon ❌✅❌✅❌  
+• H2H: 14 desde 2005: 1V-0E-13D · 3.1 goles/partido · +2.5 en 64%  
+• Bajas: Troyes: 0 fuera, 1 duda; Lyon: 1 fuera, 6 duda (Keito Nakamura)  
+• Favorito de las casas: Lyon @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.5: total +10.5 38% · Troyes +5.5 40% · Lyon +4.5 46%  
+Tarjetas 2.1 - 1.9: total +4.5 37% · Troyes +2.5 36% · Lyon +2.5 29%  
+Faltas 13.6 - 14.0: total +24.5 69% · Troyes +12.5 59% · Lyon +12.5 63%  
+Tiros a puerta 4.4 - 4.5: total +9.5 39% · Troyes +5.5 29% · Lyon +4.5 45%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Troyes + Menos de 2.5 tarjetas de Lyon + Más de 24.5 faltas → prob. 34%, cuota justa 2.98 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Troyes + Menos de 2.5 tarjetas de Lyon + Más de 24.5 faltas + Menos de 10.5 córners → prob. 23%, cuota justa 4.42  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners): cuota Unibet aprox. 1.93 (producto de piernas) · prob. 44% · ventaja -15%  
+
+## Troyes vs Lyon — 06/12 · 15:00
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 2.5 córners de Lyon** @ **1.17** (Unibet) · prob 78% vs casas 78% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.13 - 1.54)  
+1 26% · X 29% · 2 45%  
+1X 55% · X2 74% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Troyes ➖✅❌✅❌ | Lyon ❌✅❌✅❌  
+• H2H: 14 desde 2005: 1V-0E-13D · 3.1 goles/partido · +2.5 en 64%  
+• Bajas: Troyes: 0 fuera, 1 duda; Lyon: 1 fuera, 6 duda (Keito Nakamura)  
+• Favorito de las casas: Lyon @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.5: total +10.5 38% · Troyes +5.5 40% · Lyon +4.5 46%  
+Tarjetas 2.1 - 1.9: total +4.5 37% · Troyes +2.5 36% · Lyon +2.5 29%  
+Faltas 13.6 - 14.0: total +24.5 69% · Troyes +12.5 59% · Lyon +12.5 63%  
+Tiros a puerta 4.4 - 4.5: total +9.5 39% · Troyes +5.5 29% · Lyon +4.5 45%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Troyes + Menos de 2.5 tarjetas de Lyon + Más de 24.5 faltas → prob. 34%, cuota justa 2.98 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Troyes + Menos de 2.5 tarjetas de Lyon + Más de 24.5 faltas + Menos de 10.5 córners → prob. 23%, cuota justa 4.42  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners): cuota Unibet aprox. 1.93 (producto de piernas) · prob. 44% · ventaja -15%  
+
+## Troyes vs Lyon — 06/12 · 15:00
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 4.5 córners de Lyon** @ **1.86** (Unibet) · prob 52% vs casas 50% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.13 - 1.54)  
+1 26% · X 29% · 2 45%  
+1X 55% · X2 74% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Troyes ➖✅❌✅❌ | Lyon ❌✅❌✅❌  
+• H2H: 14 desde 2005: 1V-0E-13D · 3.1 goles/partido · +2.5 en 64%  
+• Bajas: Troyes: 0 fuera, 1 duda; Lyon: 1 fuera, 6 duda (Keito Nakamura)  
+• Favorito de las casas: Lyon @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.5: total +10.5 38% · Troyes +5.5 40% · Lyon +4.5 46%  
+Tarjetas 2.1 - 1.9: total +4.5 37% · Troyes +2.5 36% · Lyon +2.5 29%  
+Faltas 13.6 - 14.0: total +24.5 69% · Troyes +12.5 59% · Lyon +12.5 63%  
+Tiros a puerta 4.4 - 4.5: total +9.5 39% · Troyes +5.5 29% · Lyon +4.5 45%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Troyes + Menos de 2.5 tarjetas de Lyon + Más de 24.5 faltas → prob. 34%, cuota justa 2.98 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Troyes + Menos de 2.5 tarjetas de Lyon + Más de 24.5 faltas + Menos de 10.5 córners → prob. 23%, cuota justa 4.42  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners): cuota Unibet aprox. 1.93 (producto de piernas) · prob. 44% · ventaja -15%  
+
+## Asteras Tripolis vs Kifisia — 06/12 · 15:00
+
+👀 candidata · 🇬🇷 Super League · **Más de 7.5 córners** @ **1.42** (Unibet) · prob 65% vs casas 63% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 1.20)  
+1 39% · X 30% · 2 31%  
+1X 69% · X2 61% · 12 70%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Asteras Tripolis ➖❌➖❌➖ | Kifisia ✅❌✅❌➖  
+• H2H: 7 desde 2023: 1V-5E-1D · 2.4 goles/partido · +2.5 en 57%  
+• Bajas: Asteras Tripolis: sin bajas; Kifisia: sin bajas  
+• Favorito de las casas: Asteras Tripolis @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 3.8: total +9.5 43% · Asteras Tripolis +4.5 57% · Kifisia +4.5 34%  
+Tarjetas 2.5 - 3.3: total +5.5 51% · Asteras Tripolis +2.5 45% · Kifisia +2.5 64%  
+Faltas 14.6 - 15.1: total +30.5 43% · Asteras Tripolis +15.5 40% · Kifisia +15.5 44%  
+Tiros a puerta 4.3 - 3.7: total +7.5 53% · Asteras Tripolis +4.5 42% · Kifisia +3.5 49%  
+🧩 Crear apuesta: Menos de 4.5 córners de Kifisia + Más de 2.5 tarjetas de Kifisia + Menos de 15.5 faltas de Asteras Tripolis → prob. 25%, cuota justa 4.00 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Kifisia + Más de 2.5 tarjetas de Kifisia + Menos de 15.5 faltas de Asteras Tripolis + Menos de 4.5 tiros a puerta de Asteras Tripolis → prob. 13%, cuota justa 7.81  
+
+## Asteras Tripolis vs Kifisia — 06/12 · 15:00
+
+👀 candidata · 🇬🇷 Super League · **Menos de 9.5 córners** @ **1.53** (Unibet) · prob 58% vs casas 58% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 1.20)  
+1 39% · X 30% · 2 31%  
+1X 69% · X2 61% · 12 70%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Asteras Tripolis ➖❌➖❌➖ | Kifisia ✅❌✅❌➖  
+• H2H: 7 desde 2023: 1V-5E-1D · 2.4 goles/partido · +2.5 en 57%  
+• Bajas: Asteras Tripolis: sin bajas; Kifisia: sin bajas  
+• Favorito de las casas: Asteras Tripolis @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 3.8: total +9.5 43% · Asteras Tripolis +4.5 57% · Kifisia +4.5 34%  
+Tarjetas 2.5 - 3.3: total +5.5 51% · Asteras Tripolis +2.5 45% · Kifisia +2.5 64%  
+Faltas 14.6 - 15.1: total +30.5 43% · Asteras Tripolis +15.5 40% · Kifisia +15.5 44%  
+Tiros a puerta 4.3 - 3.7: total +7.5 53% · Asteras Tripolis +4.5 42% · Kifisia +3.5 49%  
+🧩 Crear apuesta: Menos de 4.5 córners de Kifisia + Más de 2.5 tarjetas de Kifisia + Menos de 15.5 faltas de Asteras Tripolis → prob. 25%, cuota justa 4.00 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Kifisia + Más de 2.5 tarjetas de Kifisia + Menos de 15.5 faltas de Asteras Tripolis + Menos de 4.5 tiros a puerta de Asteras Tripolis → prob. 13%, cuota justa 7.81  
+
+## Asteras Tripolis vs Kifisia — 06/12 · 15:00
+
+👀 candidata · 🇬🇷 Super League · **Más de 3.5 córners de Kifisia** @ **1.70** (Unibet) · prob 51% vs casas 53% · ventaja -13%
+
+- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 1.20)  
+1 39% · X 30% · 2 31%  
+1X 69% · X2 61% · 12 70%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Asteras Tripolis ➖❌➖❌➖ | Kifisia ✅❌✅❌➖  
+• H2H: 7 desde 2023: 1V-5E-1D · 2.4 goles/partido · +2.5 en 57%  
+• Bajas: Asteras Tripolis: sin bajas; Kifisia: sin bajas  
+• Favorito de las casas: Asteras Tripolis @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 3.8: total +9.5 43% · Asteras Tripolis +4.5 57% · Kifisia +4.5 34%  
+Tarjetas 2.5 - 3.3: total +5.5 51% · Asteras Tripolis +2.5 45% · Kifisia +2.5 64%  
+Faltas 14.6 - 15.1: total +30.5 43% · Asteras Tripolis +15.5 40% · Kifisia +15.5 44%  
+Tiros a puerta 4.3 - 3.7: total +7.5 53% · Asteras Tripolis +4.5 42% · Kifisia +3.5 49%  
+🧩 Crear apuesta: Menos de 4.5 córners de Kifisia + Más de 2.5 tarjetas de Kifisia + Menos de 15.5 faltas de Asteras Tripolis → prob. 25%, cuota justa 4.00 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Kifisia + Más de 2.5 tarjetas de Kifisia + Menos de 15.5 faltas de Asteras Tripolis + Menos de 4.5 tiros a puerta de Asteras Tripolis → prob. 13%, cuota justa 7.81  
+
+## Asteras Tripolis vs Kifisia — 06/12 · 15:00
+
+👀 candidata · 🇬🇷 Super League · **Menos de 4.5 córners de Kifisia** @ **1.46** (Unibet) · prob 64% vs casas 62% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 1.20)  
+1 39% · X 30% · 2 31%  
+1X 69% · X2 61% · 12 70%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Asteras Tripolis ➖❌➖❌➖ | Kifisia ✅❌✅❌➖  
+• H2H: 7 desde 2023: 1V-5E-1D · 2.4 goles/partido · +2.5 en 57%  
+• Bajas: Asteras Tripolis: sin bajas; Kifisia: sin bajas  
+• Favorito de las casas: Asteras Tripolis @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 3.8: total +9.5 43% · Asteras Tripolis +4.5 57% · Kifisia +4.5 34%  
+Tarjetas 2.5 - 3.3: total +5.5 51% · Asteras Tripolis +2.5 45% · Kifisia +2.5 64%  
+Faltas 14.6 - 15.1: total +30.5 43% · Asteras Tripolis +15.5 40% · Kifisia +15.5 44%  
+Tiros a puerta 4.3 - 3.7: total +7.5 53% · Asteras Tripolis +4.5 42% · Kifisia +3.5 49%  
+🧩 Crear apuesta: Menos de 4.5 córners de Kifisia + Más de 2.5 tarjetas de Kifisia + Menos de 15.5 faltas de Asteras Tripolis → prob. 25%, cuota justa 4.00 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Kifisia + Más de 2.5 tarjetas de Kifisia + Menos de 15.5 faltas de Asteras Tripolis + Menos de 4.5 tiros a puerta de Asteras Tripolis → prob. 13%, cuota justa 7.81  
+
+## Asteras Tripolis vs Kifisia — 06/12 · 15:00
+
+👀 candidata · 🇬🇷 Super League · **Más de 4.5 córners de Asteras Tripolis** @ **1.77** (Unibet) · prob 54% vs casas 51% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 1.20)  
+1 39% · X 30% · 2 31%  
+1X 69% · X2 61% · 12 70%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Asteras Tripolis ➖❌➖❌➖ | Kifisia ✅❌✅❌➖  
+• H2H: 7 desde 2023: 1V-5E-1D · 2.4 goles/partido · +2.5 en 57%  
+• Bajas: Asteras Tripolis: sin bajas; Kifisia: sin bajas  
+• Favorito de las casas: Asteras Tripolis @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 3.8: total +9.5 43% · Asteras Tripolis +4.5 57% · Kifisia +4.5 34%  
+Tarjetas 2.5 - 3.3: total +5.5 51% · Asteras Tripolis +2.5 45% · Kifisia +2.5 64%  
+Faltas 14.6 - 15.1: total +30.5 43% · Asteras Tripolis +15.5 40% · Kifisia +15.5 44%  
+Tiros a puerta 4.3 - 3.7: total +7.5 53% · Asteras Tripolis +4.5 42% · Kifisia +3.5 49%  
+🧩 Crear apuesta: Menos de 4.5 córners de Kifisia + Más de 2.5 tarjetas de Kifisia + Menos de 15.5 faltas de Asteras Tripolis → prob. 25%, cuota justa 4.00 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Kifisia + Más de 2.5 tarjetas de Kifisia + Menos de 15.5 faltas de Asteras Tripolis + Menos de 4.5 tiros a puerta de Asteras Tripolis → prob. 13%, cuota justa 7.81  
+
+## Asteras Tripolis vs Kifisia — 06/12 · 15:00
+
+👀 candidata · 🇬🇷 Super League · **Menos de 5.5 córners de Asteras Tripolis** @ **1.46** (Unibet) · prob 59% vs casas 62% · ventaja -13%
+
+- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 1.20)  
+1 39% · X 30% · 2 31%  
+1X 69% · X2 61% · 12 70%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Asteras Tripolis ➖❌➖❌➖ | Kifisia ✅❌✅❌➖  
+• H2H: 7 desde 2023: 1V-5E-1D · 2.4 goles/partido · +2.5 en 57%  
+• Bajas: Asteras Tripolis: sin bajas; Kifisia: sin bajas  
+• Favorito de las casas: Asteras Tripolis @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 3.8: total +9.5 43% · Asteras Tripolis +4.5 57% · Kifisia +4.5 34%  
+Tarjetas 2.5 - 3.3: total +5.5 51% · Asteras Tripolis +2.5 45% · Kifisia +2.5 64%  
+Faltas 14.6 - 15.1: total +30.5 43% · Asteras Tripolis +15.5 40% · Kifisia +15.5 44%  
+Tiros a puerta 4.3 - 3.7: total +7.5 53% · Asteras Tripolis +4.5 42% · Kifisia +3.5 49%  
+🧩 Crear apuesta: Menos de 4.5 córners de Kifisia + Más de 2.5 tarjetas de Kifisia + Menos de 15.5 faltas de Asteras Tripolis → prob. 25%, cuota justa 4.00 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Kifisia + Más de 2.5 tarjetas de Kifisia + Menos de 15.5 faltas de Asteras Tripolis + Menos de 4.5 tiros a puerta de Asteras Tripolis → prob. 13%, cuota justa 7.81  
+
+## Lazio vs Atalanta — 06/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners** @ **1.12** (Unibet) · prob 80% vs casas 81% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.32 - 1.57)  
+1 45% · X 27% · 2 28%  
+1X 72% · X2 55% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 1-2 9% · 0-1 8% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Lazio ✅✅➖✅✅ | Atalanta ➖❌✅➖✅  
+• H2H: 38 desde 2006: 15V-9E-14D · 2.6 goles/partido · +2.5 en 45%  
+• Bajas: Lazio: 5 fuera, 3 duda (Kenneth Taylor, Nuno Tavares, Nuno Tavares); Atalanta: 1 fuera, 3 duda (Isak Hien)  
+• Favorito de las casas: Lazio @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.6: total +9.5 43% · Lazio +5.5 46% · Atalanta +4.5 30%  
+Tarjetas 1.8 - 2.2: total +3.5 54% · Lazio +1.5 52% · Atalanta +2.5 36%  
+Faltas 9.2 - 11.8: total +22.5 37% · Lazio +10.5 32% · Atalanta +11.5 51%  
+Tiros a puerta 5.6 - 4.2: total +9.5 52% · Lazio +5.5 48% · Atalanta +4.5 41%  
+🧩 Crear apuesta: Menos de 4.5 córners de Atalanta + Menos de 10.5 faltas de Lazio + Menos de 2.5 tarjetas de Atalanta → prob. 30%, cuota justa 3.33 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Atalanta + Menos de 10.5 faltas de Lazio + Menos de 2.5 tarjetas de Atalanta + Menos de 4.5 tiros a puerta de Atalanta + Más de 2.5 goles → prob. 9%, cuota justa 11.63  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Atalanta + Menos de 4.5 tiros a puerta de Atalanta): cuota Unibet aprox. 2.69 (producto de piernas) · prob. 44% · ventaja +19% → 1 u en la banca de simulación  
+
+## Lazio vs Atalanta — 06/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 8.5 córners** @ **2.50** (Unibet) · prob 41% vs casas 37% · ventaja +2%
+
+- ❌ Valor: ventaja +2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.32 - 1.57)  
+1 45% · X 27% · 2 28%  
+1X 72% · X2 55% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 1-2 9% · 0-1 8% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Lazio ✅✅➖✅✅ | Atalanta ➖❌✅➖✅  
+• H2H: 38 desde 2006: 15V-9E-14D · 2.6 goles/partido · +2.5 en 45%  
+• Bajas: Lazio: 5 fuera, 3 duda (Kenneth Taylor, Nuno Tavares, Nuno Tavares); Atalanta: 1 fuera, 3 duda (Isak Hien)  
+• Favorito de las casas: Lazio @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.6: total +9.5 43% · Lazio +5.5 46% · Atalanta +4.5 30%  
+Tarjetas 1.8 - 2.2: total +3.5 54% · Lazio +1.5 52% · Atalanta +2.5 36%  
+Faltas 9.2 - 11.8: total +22.5 37% · Lazio +10.5 32% · Atalanta +11.5 51%  
+Tiros a puerta 5.6 - 4.2: total +9.5 52% · Lazio +5.5 48% · Atalanta +4.5 41%  
+🧩 Crear apuesta: Menos de 4.5 córners de Atalanta + Menos de 10.5 faltas de Lazio + Menos de 2.5 tarjetas de Atalanta → prob. 30%, cuota justa 3.33 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Atalanta + Menos de 10.5 faltas de Lazio + Menos de 2.5 tarjetas de Atalanta + Menos de 4.5 tiros a puerta de Atalanta + Más de 2.5 goles → prob. 9%, cuota justa 11.63  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Atalanta + Menos de 4.5 tiros a puerta de Atalanta): cuota Unibet aprox. 2.69 (producto de piernas) · prob. 44% · ventaja +19% → 1 u en la banca de simulación  
+
+## Lazio vs Atalanta — 06/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie A · **Más de 3.5 córners de Lazio** @ **1.26** (Unibet) · prob 74% vs casas 73% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.32 - 1.57)  
+1 45% · X 27% · 2 28%  
+1X 72% · X2 55% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 1-2 9% · 0-1 8% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Lazio ✅✅➖✅✅ | Atalanta ➖❌✅➖✅  
+• H2H: 38 desde 2006: 15V-9E-14D · 2.6 goles/partido · +2.5 en 45%  
+• Bajas: Lazio: 5 fuera, 3 duda (Kenneth Taylor, Nuno Tavares, Nuno Tavares); Atalanta: 1 fuera, 3 duda (Isak Hien)  
+• Favorito de las casas: Lazio @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.6: total +9.5 43% · Lazio +5.5 46% · Atalanta +4.5 30%  
+Tarjetas 1.8 - 2.2: total +3.5 54% · Lazio +1.5 52% · Atalanta +2.5 36%  
+Faltas 9.2 - 11.8: total +22.5 37% · Lazio +10.5 32% · Atalanta +11.5 51%  
+Tiros a puerta 5.6 - 4.2: total +9.5 52% · Lazio +5.5 48% · Atalanta +4.5 41%  
+🧩 Crear apuesta: Menos de 4.5 córners de Atalanta + Menos de 10.5 faltas de Lazio + Menos de 2.5 tarjetas de Atalanta → prob. 30%, cuota justa 3.33 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Atalanta + Menos de 10.5 faltas de Lazio + Menos de 2.5 tarjetas de Atalanta + Menos de 4.5 tiros a puerta de Atalanta + Más de 2.5 goles → prob. 9%, cuota justa 11.63  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Atalanta + Menos de 4.5 tiros a puerta de Atalanta): cuota Unibet aprox. 2.69 (producto de piernas) · prob. 44% · ventaja +19% → 1 u en la banca de simulación  
+
+## Lazio vs Atalanta — 06/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 6.5 córners de Lazio** @ **1.43** (Unibet) · prob 66% vs casas 64% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.32 - 1.57)  
+1 45% · X 27% · 2 28%  
+1X 72% · X2 55% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 1-2 9% · 0-1 8% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Lazio ✅✅➖✅✅ | Atalanta ➖❌✅➖✅  
+• H2H: 38 desde 2006: 15V-9E-14D · 2.6 goles/partido · +2.5 en 45%  
+• Bajas: Lazio: 5 fuera, 3 duda (Kenneth Taylor, Nuno Tavares, Nuno Tavares); Atalanta: 1 fuera, 3 duda (Isak Hien)  
+• Favorito de las casas: Lazio @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.6: total +9.5 43% · Lazio +5.5 46% · Atalanta +4.5 30%  
+Tarjetas 1.8 - 2.2: total +3.5 54% · Lazio +1.5 52% · Atalanta +2.5 36%  
+Faltas 9.2 - 11.8: total +22.5 37% · Lazio +10.5 32% · Atalanta +11.5 51%  
+Tiros a puerta 5.6 - 4.2: total +9.5 52% · Lazio +5.5 48% · Atalanta +4.5 41%  
+🧩 Crear apuesta: Menos de 4.5 córners de Atalanta + Menos de 10.5 faltas de Lazio + Menos de 2.5 tarjetas de Atalanta → prob. 30%, cuota justa 3.33 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Atalanta + Menos de 10.5 faltas de Lazio + Menos de 2.5 tarjetas de Atalanta + Menos de 4.5 tiros a puerta de Atalanta + Más de 2.5 goles → prob. 9%, cuota justa 11.63  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Atalanta + Menos de 4.5 tiros a puerta de Atalanta): cuota Unibet aprox. 2.69 (producto de piernas) · prob. 44% · ventaja +19% → 1 u en la banca de simulación  
+
+## Lazio vs Atalanta — 06/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie A · **Más de 1.5 córners de Atalanta** @ **1.07** (Unibet) · prob 84% vs casas 85% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.32 - 1.57)  
+1 45% · X 27% · 2 28%  
+1X 72% · X2 55% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 1-2 9% · 0-1 8% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Lazio ✅✅➖✅✅ | Atalanta ➖❌✅➖✅  
+• H2H: 38 desde 2006: 15V-9E-14D · 2.6 goles/partido · +2.5 en 45%  
+• Bajas: Lazio: 5 fuera, 3 duda (Kenneth Taylor, Nuno Tavares, Nuno Tavares); Atalanta: 1 fuera, 3 duda (Isak Hien)  
+• Favorito de las casas: Lazio @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.6: total +9.5 43% · Lazio +5.5 46% · Atalanta +4.5 30%  
+Tarjetas 1.8 - 2.2: total +3.5 54% · Lazio +1.5 52% · Atalanta +2.5 36%  
+Faltas 9.2 - 11.8: total +22.5 37% · Lazio +10.5 32% · Atalanta +11.5 51%  
+Tiros a puerta 5.6 - 4.2: total +9.5 52% · Lazio +5.5 48% · Atalanta +4.5 41%  
+🧩 Crear apuesta: Menos de 4.5 córners de Atalanta + Menos de 10.5 faltas de Lazio + Menos de 2.5 tarjetas de Atalanta → prob. 30%, cuota justa 3.33 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Atalanta + Menos de 10.5 faltas de Lazio + Menos de 2.5 tarjetas de Atalanta + Menos de 4.5 tiros a puerta de Atalanta + Más de 2.5 goles → prob. 9%, cuota justa 11.63  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Atalanta + Menos de 4.5 tiros a puerta de Atalanta): cuota Unibet aprox. 2.69 (producto de piernas) · prob. 44% · ventaja +19% → 1 u en la banca de simulación  
+
+## Lazio vs Atalanta — 06/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 2.5 córners de Atalanta** @ **3.35** (Unibet) · prob 31% vs casas 27% · ventaja +4%
+
+- ❌ Valor: ventaja +4% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.32 - 1.57)  
+1 45% · X 27% · 2 28%  
+1X 72% · X2 55% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 1-2 9% · 0-1 8% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Lazio ✅✅➖✅✅ | Atalanta ➖❌✅➖✅  
+• H2H: 38 desde 2006: 15V-9E-14D · 2.6 goles/partido · +2.5 en 45%  
+• Bajas: Lazio: 5 fuera, 3 duda (Kenneth Taylor, Nuno Tavares, Nuno Tavares); Atalanta: 1 fuera, 3 duda (Isak Hien)  
+• Favorito de las casas: Lazio @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.6: total +9.5 43% · Lazio +5.5 46% · Atalanta +4.5 30%  
+Tarjetas 1.8 - 2.2: total +3.5 54% · Lazio +1.5 52% · Atalanta +2.5 36%  
+Faltas 9.2 - 11.8: total +22.5 37% · Lazio +10.5 32% · Atalanta +11.5 51%  
+Tiros a puerta 5.6 - 4.2: total +9.5 52% · Lazio +5.5 48% · Atalanta +4.5 41%  
+🧩 Crear apuesta: Menos de 4.5 córners de Atalanta + Menos de 10.5 faltas de Lazio + Menos de 2.5 tarjetas de Atalanta → prob. 30%, cuota justa 3.33 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Atalanta + Menos de 10.5 faltas de Lazio + Menos de 2.5 tarjetas de Atalanta + Menos de 4.5 tiros a puerta de Atalanta + Más de 2.5 goles → prob. 9%, cuota justa 11.63  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Atalanta + Menos de 4.5 tiros a puerta de Atalanta): cuota Unibet aprox. 2.69 (producto de piernas) · prob. 44% · ventaja +19% → 1 u en la banca de simulación  
+
+## Avellino vs Sudtirol — 06/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Más de 8.5 córners** @ **1.58** (Unibet) · prob 56% vs casas 57% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.63 - 1.17)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 56%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Avellino ✅➖✅✅❌ | Sudtirol ➖➖✅❌❌  
+• H2H: 2 desde 2025: 2V-0E-0D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Avellino: 3 fuera, 1 duda (Luca Di Maggio, Andrea Favilli, Antony Iannarilli); Sudtirol: 0 fuera, 1 duda  
+• Favorito de las casas: Avellino @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.5: total +9.5 43% · Avellino +5.5 47% · Sudtirol +4.5 28%  
+Tarjetas 1.9 - 2.4: total +4.5 43% · Avellino +2.5 29% · Sudtirol +2.5 44%  
+Faltas 12.0 - 15.6: total +27.5 49% · Avellino +13.5 32% · Sudtirol +13.5 67%  
+Tiros a puerta 5.5 - 3.3: total +8.5 51% · Avellino +5.5 46% · Sudtirol +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sudtirol + Menos de 4.5 córners de Sudtirol + Menos de 2.5 tarjetas de Avellino → prob. 41%, cuota justa 2.47 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sudtirol + Menos de 4.5 córners de Sudtirol + Menos de 2.5 tarjetas de Avellino + Menos de 13.5 faltas de Avellino → prob. 29%, cuota justa 3.50  
+
+## Avellino vs Sudtirol — 06/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 10.5 córners** @ **1.44** (Unibet) · prob 66% vs casas 62% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.63 - 1.17)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 56%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Avellino ✅➖✅✅❌ | Sudtirol ➖➖✅❌❌  
+• H2H: 2 desde 2025: 2V-0E-0D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Avellino: 3 fuera, 1 duda (Luca Di Maggio, Andrea Favilli, Antony Iannarilli); Sudtirol: 0 fuera, 1 duda  
+• Favorito de las casas: Avellino @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.5: total +9.5 43% · Avellino +5.5 47% · Sudtirol +4.5 28%  
+Tarjetas 1.9 - 2.4: total +4.5 43% · Avellino +2.5 29% · Sudtirol +2.5 44%  
+Faltas 12.0 - 15.6: total +27.5 49% · Avellino +13.5 32% · Sudtirol +13.5 67%  
+Tiros a puerta 5.5 - 3.3: total +8.5 51% · Avellino +5.5 46% · Sudtirol +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sudtirol + Menos de 4.5 córners de Sudtirol + Menos de 2.5 tarjetas de Avellino → prob. 41%, cuota justa 2.47 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sudtirol + Menos de 4.5 córners de Sudtirol + Menos de 2.5 tarjetas de Avellino + Menos de 13.5 faltas de Avellino → prob. 29%, cuota justa 3.50  
+
+## Avellino vs Sudtirol — 06/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Avellino** @ **1.48** (Unibet) · prob 61% vs casas 61% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.63 - 1.17)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 56%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Avellino ✅➖✅✅❌ | Sudtirol ➖➖✅❌❌  
+• H2H: 2 desde 2025: 2V-0E-0D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Avellino: 3 fuera, 1 duda (Luca Di Maggio, Andrea Favilli, Antony Iannarilli); Sudtirol: 0 fuera, 1 duda  
+• Favorito de las casas: Avellino @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.5: total +9.5 43% · Avellino +5.5 47% · Sudtirol +4.5 28%  
+Tarjetas 1.9 - 2.4: total +4.5 43% · Avellino +2.5 29% · Sudtirol +2.5 44%  
+Faltas 12.0 - 15.6: total +27.5 49% · Avellino +13.5 32% · Sudtirol +13.5 67%  
+Tiros a puerta 5.5 - 3.3: total +8.5 51% · Avellino +5.5 46% · Sudtirol +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sudtirol + Menos de 4.5 córners de Sudtirol + Menos de 2.5 tarjetas de Avellino → prob. 41%, cuota justa 2.47 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sudtirol + Menos de 4.5 córners de Sudtirol + Menos de 2.5 tarjetas de Avellino + Menos de 13.5 faltas de Avellino → prob. 29%, cuota justa 3.50  
+
+## Avellino vs Sudtirol — 06/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 5.5 córners de Avellino** @ **1.75** (Unibet) · prob 52% vs casas 51% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.63 - 1.17)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 56%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Avellino ✅➖✅✅❌ | Sudtirol ➖➖✅❌❌  
+• H2H: 2 desde 2025: 2V-0E-0D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Avellino: 3 fuera, 1 duda (Luca Di Maggio, Andrea Favilli, Antony Iannarilli); Sudtirol: 0 fuera, 1 duda  
+• Favorito de las casas: Avellino @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.5: total +9.5 43% · Avellino +5.5 47% · Sudtirol +4.5 28%  
+Tarjetas 1.9 - 2.4: total +4.5 43% · Avellino +2.5 29% · Sudtirol +2.5 44%  
+Faltas 12.0 - 15.6: total +27.5 49% · Avellino +13.5 32% · Sudtirol +13.5 67%  
+Tiros a puerta 5.5 - 3.3: total +8.5 51% · Avellino +5.5 46% · Sudtirol +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sudtirol + Menos de 4.5 córners de Sudtirol + Menos de 2.5 tarjetas de Avellino → prob. 41%, cuota justa 2.47 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sudtirol + Menos de 4.5 córners de Sudtirol + Menos de 2.5 tarjetas de Avellino + Menos de 13.5 faltas de Avellino → prob. 29%, cuota justa 3.50  
+
+## Avellino vs Sudtirol — 06/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Más de 3.5 córners de Sudtirol** @ **1.85** (Unibet) · prob 46% vs casas 48% · ventaja -14%
+
+- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.63 - 1.17)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 56%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Avellino ✅➖✅✅❌ | Sudtirol ➖➖✅❌❌  
+• H2H: 2 desde 2025: 2V-0E-0D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Avellino: 3 fuera, 1 duda (Luca Di Maggio, Andrea Favilli, Antony Iannarilli); Sudtirol: 0 fuera, 1 duda  
+• Favorito de las casas: Avellino @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.5: total +9.5 43% · Avellino +5.5 47% · Sudtirol +4.5 28%  
+Tarjetas 1.9 - 2.4: total +4.5 43% · Avellino +2.5 29% · Sudtirol +2.5 44%  
+Faltas 12.0 - 15.6: total +27.5 49% · Avellino +13.5 32% · Sudtirol +13.5 67%  
+Tiros a puerta 5.5 - 3.3: total +8.5 51% · Avellino +5.5 46% · Sudtirol +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sudtirol + Menos de 4.5 córners de Sudtirol + Menos de 2.5 tarjetas de Avellino → prob. 41%, cuota justa 2.47 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sudtirol + Menos de 4.5 córners de Sudtirol + Menos de 2.5 tarjetas de Avellino + Menos de 13.5 faltas de Avellino → prob. 29%, cuota justa 3.50  
+
+## Avellino vs Sudtirol — 06/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Sudtirol** @ **1.37** (Unibet) · prob 69% vs casas 66% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.63 - 1.17)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 56%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Avellino ✅➖✅✅❌ | Sudtirol ➖➖✅❌❌  
+• H2H: 2 desde 2025: 2V-0E-0D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Avellino: 3 fuera, 1 duda (Luca Di Maggio, Andrea Favilli, Antony Iannarilli); Sudtirol: 0 fuera, 1 duda  
+• Favorito de las casas: Avellino @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.5: total +9.5 43% · Avellino +5.5 47% · Sudtirol +4.5 28%  
+Tarjetas 1.9 - 2.4: total +4.5 43% · Avellino +2.5 29% · Sudtirol +2.5 44%  
+Faltas 12.0 - 15.6: total +27.5 49% · Avellino +13.5 32% · Sudtirol +13.5 67%  
+Tiros a puerta 5.5 - 3.3: total +8.5 51% · Avellino +5.5 46% · Sudtirol +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Sudtirol + Menos de 4.5 córners de Sudtirol + Menos de 2.5 tarjetas de Avellino → prob. 41%, cuota justa 2.47 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Sudtirol + Menos de 4.5 córners de Sudtirol + Menos de 2.5 tarjetas de Avellino + Menos de 13.5 faltas de Avellino → prob. 29%, cuota justa 3.50  
+
+## Cremonese vs Catanzaro — 06/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Más de 5.5 córners de Cremonese** @ **1.85** (Unibet) · prob 48% vs casas 48% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 1.22)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Cremonese ✅✅❌❌✅ | Catanzaro ➖❌✅✅✅  
+• H2H: 6 desde 2005: 3V-3E-0D · 1.8 goles/partido · +2.5 en 33%  
+• Bajas: Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti); Catanzaro: sin bajas  
+• Favorito de las casas: Cremonese @ 1.73  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.7: total +9.5 45% · Cremonese +5.5 46% · Catanzaro +4.5 32%  
+Tarjetas 1.9 - 2.2: total +4.5 39% · Cremonese +2.5 29% · Catanzaro +2.5 38%  
+Faltas 12.8 - 11.3: total +27.5 26% · Cremonese +13.5 41% · Catanzaro +13.5 25%  
+Tiros a puerta 5.3 - 3.4: total +8.5 50% · Cremonese +5.5 43% · Catanzaro +4.5 26%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Catanzaro + Menos de 4.5 tiros a puerta de Catanzaro + Menos de 2.5 tarjetas de Cremonese → prob. 40%, cuota justa 2.51 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Catanzaro + Menos de 4.5 tiros a puerta de Catanzaro + Menos de 2.5 tarjetas de Cremonese + Menos de 4.5 córners de Catanzaro → prob. 28%, cuota justa 3.53  
+
+## Cremonese vs Catanzaro — 06/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 6.5 córners de Cremonese** @ **1.43** (Unibet) · prob 64% vs casas 63% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 1.22)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Cremonese ✅✅❌❌✅ | Catanzaro ➖❌✅✅✅  
+• H2H: 6 desde 2005: 3V-3E-0D · 1.8 goles/partido · +2.5 en 33%  
+• Bajas: Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti); Catanzaro: sin bajas  
+• Favorito de las casas: Cremonese @ 1.73  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.7: total +9.5 45% · Cremonese +5.5 46% · Catanzaro +4.5 32%  
+Tarjetas 1.9 - 2.2: total +4.5 39% · Cremonese +2.5 29% · Catanzaro +2.5 38%  
+Faltas 12.8 - 11.3: total +27.5 26% · Cremonese +13.5 41% · Catanzaro +13.5 25%  
+Tiros a puerta 5.3 - 3.4: total +8.5 50% · Cremonese +5.5 43% · Catanzaro +4.5 26%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Catanzaro + Menos de 4.5 tiros a puerta de Catanzaro + Menos de 2.5 tarjetas de Cremonese → prob. 40%, cuota justa 2.51 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Catanzaro + Menos de 4.5 tiros a puerta de Catanzaro + Menos de 2.5 tarjetas de Cremonese + Menos de 4.5 córners de Catanzaro → prob. 28%, cuota justa 3.53  
+
+## Cremonese vs Catanzaro — 06/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Más de 3.5 córners de Catanzaro** @ **1.82** (Unibet) · prob 49% vs casas 49% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 1.22)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Cremonese ✅✅❌❌✅ | Catanzaro ➖❌✅✅✅  
+• H2H: 6 desde 2005: 3V-3E-0D · 1.8 goles/partido · +2.5 en 33%  
+• Bajas: Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti); Catanzaro: sin bajas  
+• Favorito de las casas: Cremonese @ 1.73  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.7: total +9.5 45% · Cremonese +5.5 46% · Catanzaro +4.5 32%  
+Tarjetas 1.9 - 2.2: total +4.5 39% · Cremonese +2.5 29% · Catanzaro +2.5 38%  
+Faltas 12.8 - 11.3: total +27.5 26% · Cremonese +13.5 41% · Catanzaro +13.5 25%  
+Tiros a puerta 5.3 - 3.4: total +8.5 50% · Cremonese +5.5 43% · Catanzaro +4.5 26%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Catanzaro + Menos de 4.5 tiros a puerta de Catanzaro + Menos de 2.5 tarjetas de Cremonese → prob. 40%, cuota justa 2.51 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Catanzaro + Menos de 4.5 tiros a puerta de Catanzaro + Menos de 2.5 tarjetas de Cremonese + Menos de 4.5 córners de Catanzaro → prob. 28%, cuota justa 3.53  
+
+## Cremonese vs Catanzaro — 06/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 3.5 córners de Catanzaro** @ **1.77** (Unibet) · prob 51% vs casas 51% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 1.22)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Cremonese ✅✅❌❌✅ | Catanzaro ➖❌✅✅✅  
+• H2H: 6 desde 2005: 3V-3E-0D · 1.8 goles/partido · +2.5 en 33%  
+• Bajas: Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti); Catanzaro: sin bajas  
+• Favorito de las casas: Cremonese @ 1.73  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.7: total +9.5 45% · Cremonese +5.5 46% · Catanzaro +4.5 32%  
+Tarjetas 1.9 - 2.2: total +4.5 39% · Cremonese +2.5 29% · Catanzaro +2.5 38%  
+Faltas 12.8 - 11.3: total +27.5 26% · Cremonese +13.5 41% · Catanzaro +13.5 25%  
+Tiros a puerta 5.3 - 3.4: total +8.5 50% · Cremonese +5.5 43% · Catanzaro +4.5 26%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Catanzaro + Menos de 4.5 tiros a puerta de Catanzaro + Menos de 2.5 tarjetas de Cremonese → prob. 40%, cuota justa 2.51 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Catanzaro + Menos de 4.5 tiros a puerta de Catanzaro + Menos de 2.5 tarjetas de Cremonese + Menos de 4.5 córners de Catanzaro → prob. 28%, cuota justa 3.53  
+
+## Cremonese vs Catanzaro — 06/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Más de 8.5 córners** @ **1.55** (Unibet) · prob 58% vs casas 58% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 1.22)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Cremonese ✅✅❌❌✅ | Catanzaro ➖❌✅✅✅  
+• H2H: 6 desde 2005: 3V-3E-0D · 1.8 goles/partido · +2.5 en 33%  
+• Bajas: Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti); Catanzaro: sin bajas  
+• Favorito de las casas: Cremonese @ 1.73  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.7: total +9.5 45% · Cremonese +5.5 46% · Catanzaro +4.5 32%  
+Tarjetas 1.9 - 2.2: total +4.5 39% · Cremonese +2.5 29% · Catanzaro +2.5 38%  
+Faltas 12.8 - 11.3: total +27.5 26% · Cremonese +13.5 41% · Catanzaro +13.5 25%  
+Tiros a puerta 5.3 - 3.4: total +8.5 50% · Cremonese +5.5 43% · Catanzaro +4.5 26%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Catanzaro + Menos de 4.5 tiros a puerta de Catanzaro + Menos de 2.5 tarjetas de Cremonese → prob. 40%, cuota justa 2.51 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Catanzaro + Menos de 4.5 tiros a puerta de Catanzaro + Menos de 2.5 tarjetas de Cremonese + Menos de 4.5 córners de Catanzaro → prob. 28%, cuota justa 3.53  
+
+## Cremonese vs Catanzaro — 06/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 10.5 córners** @ **1.44** (Unibet) · prob 64% vs casas 62% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.33 - 1.22)  
 1 43% · X 29% · 2 28%  
