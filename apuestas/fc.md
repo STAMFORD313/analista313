@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 05/12/2026 19:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Firminho vs Lukapaja — 05/12 · 19:55
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Firminho** @ **1.85** (Unibet) · prob 58% vs casas 47% · ventaja +8%
-
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 93.015 partidos)  
-Goles esperados: Firminho 3.75 · Lukapaja 2.90  
-Ganador: Firminho 58% · empate 17% · Lukapaja 25%  
-Total: más de 6.5 goles 50% · menos 50%  
-Hándicap Firminho: −1.5 39% · −2.5 25%  
-🔎 **Claves**  
-• Forma: Firminho ✅✅➖✅❌ | Lukapaja ❌❌➖❌✅  
-• Partidos: Firminho 1175 | Lukapaja 278  
-• Liga: Serie A  
-• Unibet: 1 1.85 · X 5.10 · 2 2.48 (sin margen 47%/17%/35%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.85 (+8%) · Paf España 1.85 (+8%)  
-
-## Krkula vs Animal — 05/12 · 20:10
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Krkula** @ **2.75** (Unibet) · prob 49% vs casas 32% · ventaja +34%
-
-- ❌ Valor: ventaja +34% (mín. 17% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 93.015 partidos)  
-Goles esperados: Krkula 3.93 · Animal 3.51  
-Ganador: Krkula 49% · empate 17% · Animal 35%  
-Total: más de 7.5 goles 47% · menos 53%  
-Hándicap Krkula: −1.5 34% · −2.5 22%  
-🔎 **Claves**  
-• Forma: Krkula ❌➖✅✅✅ | Animal ➖❌❌✅➖  
-• Partidos: Krkula 903 | Animal 1096  
-• Liga: Premier League  
-• Unibet: 1 2.75 · X 4.30 · 2 1.81 (sin margen 32%/20%/48%) · ventaja +34%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.75 (+34%) · Paf España 2.75 (+34%)  
+Actualizado 05/12/2026 20:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Maki vs chevare — 05/12 · 20:22
 
@@ -58,4 +20,61 @@ Hándicap chevare: −1.5 36% · −2.5 24%
 • Liga: Premier League  
 • Unibet: 1 1.79 · X 5.40 · 2 2.50 (sin margen 49%/16%/35%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.50 (+14%) · Paf España 2.50 (+14%)  
+
+## Firminho vs pikalicaaa — 05/12 · 20:31
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Firminho** @ **1.86** (Unibet) · prob 59% vs casas 47% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 93.037 partidos)  
+Goles esperados: Firminho 3.71 · pikalicaaa 2.78  
+Ganador: Firminho 59% · empate 17% · pikalicaaa 24%  
+Total: más de 6.5 goles 47% · menos 53%  
+Hándicap Firminho: −1.5 41% · −2.5 26%  
+🔎 **Claves**  
+• Forma: Firminho ✅➖✅❌✅ | pikalicaaa ❌❌✅❌✅  
+• Partidos: Firminho 1176 | pikalicaaa 1015  
+• Liga: Serie A  
+• Unibet: 1 1.86 · X 5.00 · 2 2.45 (sin margen 47%/17%/36%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.86 (+10%) · Paf España 1.86 (+10%)  
+
+## llulle vs Krkula — 05/12 · 20:34
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Krkula** @ **2.16** (Unibet) · prob 51% vs casas 40% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 93.037 partidos)  
+Goles esperados: llulle 2.44 · Krkula 3.18  
+Ganador: llulle 30% · empate 19% · Krkula 51%  
+Total: más de 5.5 goles 49% · menos 51%  
+Hándicap Krkula: −1.5 37% · −2.5 22%  
+🔎 **Claves**  
+• Forma: llulle ❌❌✅❌✅ | Krkula ➖✅✅✅❌  
+• Partidos: llulle 1097 | Krkula 904  
+• Liga: Premier League  
+• Unibet: 1 2.14 · X 4.60 · 2 2.16 (sin margen 41%/19%/40%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.16 (+10%) · Paf España 2.16 (+10%)  
+
+## Animal vs Maki — 05/12 · 20:46
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Animal** @ **2.55** (Unibet) · prob 44% vs casas 34% · ventaja +11%
+
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 93.037 partidos)  
+Goles esperados: Animal 4.74 · Maki 4.34  
+Ganador: Animal 44% · empate 15% · Maki 41%  
+Total: más de 9.5 goles 42% · menos 58%  
+Hándicap Animal: −1.5 35% · −2.5 24%  
+🔎 **Claves**  
+• Forma: Animal ➖❌❌✅➖ | Maki ➖✅❌➖✅  
+• Partidos: Animal 1096 | Maki 1067  
+• Liga: Premier League  
+• Unibet: 1 2.55 · X 4.40 · 2 1.89 (sin margen 34%/20%/46%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.55 (+11%) · Paf España 2.55 (+11%)  
 

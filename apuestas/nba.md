@@ -1,6 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 05/12/2026 19:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 20:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Detroit Pistons vs Boston Celtics — 06/12 · 01:30
 
@@ -60,6 +60,50 @@ Derrick White (Celtics, 30 min): 12.4 (5-22) pts · 3.6 (1-6) reb · 4.1 (1-7) a
 Payton Pritchard (Celtics, 29 min): 13.5 (5-23) pts · 3.3 (1-6) reb · 4.5 (2-8) ast · 2.4 (0-5) 3p  
 🧩 Combinada: Gana Detroit Pistons + Más de 208.5 puntos → prob. 23%, cuota justa 4.40  
 🎯 No simulada (NBA): cuota DraftKings aprox. 4.09 (producto de piernas) · prob. 23% · ventaja -7%  
+
+## Saint Joseph's Hawks vs Villanova Wildcats — 06/12 · 01:30
+
+👀 candidata · 🏀 NCAA Basketball · **Más de 146.5 puntos** @ **1.89** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏀 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **144.9** puntos · línea 146.5  
+Más 51% · Menos 49%  
+🔎 **Claves**  
+• Forma: Saint Joseph's Hawks ✅✅❌✅✅ | Villanova Wildcats ❌✅✅❌✅  
+• H2H: 10 desde 2016: 2-7  
+• Bajas: Saint Joseph's Hawks: sin bajas; Villanova Wildcats: sin bajas  
+
+## Saint Joseph's Hawks vs Villanova Wildcats — 06/12 · 01:30
+
+👀 candidata · 🏀 NCAA Basketball · **Saint Joseph's Hawks +9.5** @ **1.96** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏀 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Saint Joseph's Hawks cubre +9.5 con prob. 49% (casas 49%)  
+🔎 **Claves**  
+• Forma: Saint Joseph's Hawks ✅✅❌✅✅ | Villanova Wildcats ❌✅✅❌✅  
+• H2H: 10 desde 2016: 2-7  
+• Bajas: Saint Joseph's Hawks: sin bajas; Villanova Wildcats: sin bajas  
+
+## Saint Joseph's Hawks vs Villanova Wildcats — 06/12 · 01:30
+
+👀 candidata · 🏀 NCAA Basketball · **Gana Villanova Wildcats** @ **1.18** (DraftKings) · prob 81% vs casas 81% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏀 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 62.680 partidos y bajas)  
+Gana Saint Joseph's Hawks 67% · Gana Villanova Wildcats 33%  
+Casas: Saint Joseph's Hawks 19% · Villanova Wildcats 81%  
+Hándicap VILL -9.5 · Total puntos 146.5  
+🔎 **Claves**  
+• Forma: Saint Joseph's Hawks ✅✅❌✅✅ | Villanova Wildcats ❌✅✅❌✅  
+• H2H: 10 desde 2016: 2-7  
+• Bajas: Saint Joseph's Hawks: sin bajas; Villanova Wildcats: sin bajas  
+• Favorito de las casas: Villanova Wildcats @ 1.18  
 
 ## Portland Trail Blazers vs Memphis Grizzlies — 06/12 · 04:00
 
