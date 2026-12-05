@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 05/12/2026 23:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 05/12/2026 23:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## New England Revolution vs Columbus Crew — 06/12 · 01:30
 
