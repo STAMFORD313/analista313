@@ -1,370 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 06/12/2026 20:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Marseille vs Nice — 06/12 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Gana Nice** @ **3.60** (Bet365) · prob 27% vs casas 27% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.03 - 1.23)  
-1 51% · X 26% · 2 23%  
-1X 77% · X2 49% · 12 74%  
-+1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 62%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Marseille ✅✅✅❌✅ | Nice ✅✅✅❌✅  
-• H2H: 41 desde 2005: 23V-6E-12D · 2.8 goles/partido · +2.5 en 51%  
-• Bajas: Marseille: 0 fuera, 3 duda; Nice: 2 fuera, 2 duda (Antoine Mendy, Laurent Abergel)  
-• Favorito de las casas: Marseille @ 2.00  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.0: total +10.5 34% · Marseille +5.5 43% · Nice +4.5 36%  
-Tarjetas 1.9 - 2.1: total +4.5 36% · Marseille +2.5 28% · Nice +2.5 35%  
-Faltas 10.9 - 10.1: total +24.5 23% · Marseille +12.5 31% · Nice +12.5 22%  
-Tiros a puerta 5.8 - 4.3: total +9.5 54% · Marseille +5.5 50% · Nice +4.5 43%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Nice + Menos de 2.5 tarjetas de Marseille + Menos de 10.5 córners → prob. 37%, cuota justa 2.70 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Nice + Menos de 2.5 tarjetas de Marseille + Menos de 10.5 córners + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Nice → prob. 12%, cuota justa 8.37  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Más de 2.5 goles): cuota Unibet aprox. 2.26 (producto de piernas) · prob. 42% · ventaja -4%  
-
-## Milan vs Parma — 06/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Parma +1.75 (hándicap asiático)** @ **2.03** (mejor del mercado) · prob 49% vs casas 48% · ventaja -1%
-
-- ❌ Valor: ventaja -1% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.76 - 0.77)  
-1 72% · X 19% · 2 9%  
-1X 91% · X2 28% · 12 81%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 45%  
-Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Milan ❌✅✅✅✅ | Parma ➖✅❌❌❌  
-• H2H: 28 desde 2006: 17V-6E-5D · 3.3 goles/partido · +2.5 en 57%  
-• Bajas: Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Parma: 1 fuera, 2 duda (David Romero)  
-• Favorito de las casas: Milan @ 1.22  
-📐 **Estadísticas esperadas**  
-Córners 6.7 - 3.1: total +9.5 51% · Milan +5.5 60% · Parma +4.5 21%  
-Tarjetas 1.3 - 2.0: total +3.5 42% · Milan +1.5 38% · Parma +2.5 32%  
-Faltas 9.9 - 10.7: total +22.5 33% · Milan +10.5 40% · Parma +11.5 39%  
-Tiros a puerta 6.5 - 2.9: total +9.5 46% · Milan +5.5 60% · Parma +4.5 19%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Parma + Menos de 4.5 córners de Parma + Menos de 2.5 tarjetas de Parma → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Parma + Menos de 4.5 córners de Parma + Menos de 2.5 tarjetas de Parma + Menos de 22.5 faltas → prob. 31%, cuota justa 3.18  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Parma + Menos de 2.5 tarjetas de Parma): cuota Unibet aprox. 1.60 (producto de piernas) · prob. 53% · ventaja -15%  
-
-## Marseille vs Nice — 06/12 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Más de 7.5 córners** @ **1.28** (Unibet) · prob 70% vs casas 71% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.03 - 1.23)  
-1 51% · X 26% · 2 23%  
-1X 77% · X2 49% · 12 74%  
-+1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 62%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Marseille ✅✅✅❌✅ | Nice ✅✅✅❌✅  
-• H2H: 41 desde 2005: 23V-6E-12D · 2.8 goles/partido · +2.5 en 51%  
-• Bajas: Marseille: 0 fuera, 3 duda; Nice: 2 fuera, 2 duda (Antoine Mendy, Laurent Abergel)  
-• Favorito de las casas: Marseille @ 2.00  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.0: total +10.5 34% · Marseille +5.5 43% · Nice +4.5 36%  
-Tarjetas 1.9 - 2.1: total +4.5 36% · Marseille +2.5 28% · Nice +2.5 35%  
-Faltas 10.9 - 10.1: total +24.5 23% · Marseille +12.5 31% · Nice +12.5 22%  
-Tiros a puerta 5.8 - 4.3: total +9.5 54% · Marseille +5.5 50% · Nice +4.5 43%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Nice + Menos de 2.5 tarjetas de Marseille + Menos de 10.5 córners → prob. 37%, cuota justa 2.70 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Nice + Menos de 2.5 tarjetas de Marseille + Menos de 10.5 córners + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Nice → prob. 12%, cuota justa 8.37  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Más de 2.5 goles): cuota Unibet aprox. 2.26 (producto de piernas) · prob. 42% · ventaja -4%  
-
-## Marseille vs Nice — 06/12 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Menos de 10.5 córners** @ **1.52** (Unibet) · prob 64% vs casas 61% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.03 - 1.23)  
-1 51% · X 26% · 2 23%  
-1X 77% · X2 49% · 12 74%  
-+1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 62%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Marseille ✅✅✅❌✅ | Nice ✅✅✅❌✅  
-• H2H: 41 desde 2005: 23V-6E-12D · 2.8 goles/partido · +2.5 en 51%  
-• Bajas: Marseille: 0 fuera, 3 duda; Nice: 2 fuera, 2 duda (Antoine Mendy, Laurent Abergel)  
-• Favorito de las casas: Marseille @ 2.00  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.0: total +10.5 34% · Marseille +5.5 43% · Nice +4.5 36%  
-Tarjetas 1.9 - 2.1: total +4.5 36% · Marseille +2.5 28% · Nice +2.5 35%  
-Faltas 10.9 - 10.1: total +24.5 23% · Marseille +12.5 31% · Nice +12.5 22%  
-Tiros a puerta 5.8 - 4.3: total +9.5 54% · Marseille +5.5 50% · Nice +4.5 43%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Nice + Menos de 2.5 tarjetas de Marseille + Menos de 10.5 córners → prob. 37%, cuota justa 2.70 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Nice + Menos de 2.5 tarjetas de Marseille + Menos de 10.5 córners + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Nice → prob. 12%, cuota justa 8.37  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Más de 2.5 goles): cuota Unibet aprox. 2.26 (producto de piernas) · prob. 42% · ventaja -4%  
-
-## Marseille vs Nice — 06/12 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Menos de 6.5 córners de Marseille** @ **1.43** (Unibet) · prob 67% vs casas 64% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.03 - 1.23)  
-1 51% · X 26% · 2 23%  
-1X 77% · X2 49% · 12 74%  
-+1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 62%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Marseille ✅✅✅❌✅ | Nice ✅✅✅❌✅  
-• H2H: 41 desde 2005: 23V-6E-12D · 2.8 goles/partido · +2.5 en 51%  
-• Bajas: Marseille: 0 fuera, 3 duda; Nice: 2 fuera, 2 duda (Antoine Mendy, Laurent Abergel)  
-• Favorito de las casas: Marseille @ 2.00  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.0: total +10.5 34% · Marseille +5.5 43% · Nice +4.5 36%  
-Tarjetas 1.9 - 2.1: total +4.5 36% · Marseille +2.5 28% · Nice +2.5 35%  
-Faltas 10.9 - 10.1: total +24.5 23% · Marseille +12.5 31% · Nice +12.5 22%  
-Tiros a puerta 5.8 - 4.3: total +9.5 54% · Marseille +5.5 50% · Nice +4.5 43%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Nice + Menos de 2.5 tarjetas de Marseille + Menos de 10.5 córners → prob. 37%, cuota justa 2.70 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Nice + Menos de 2.5 tarjetas de Marseille + Menos de 10.5 córners + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Nice → prob. 12%, cuota justa 8.37  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Más de 2.5 goles): cuota Unibet aprox. 2.26 (producto de piernas) · prob. 42% · ventaja -4%  
-
-## Marseille vs Nice — 06/12 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Más de 3.5 córners de Marseille** @ **1.25** (Unibet) · prob 73% vs casas 73% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.03 - 1.23)  
-1 51% · X 26% · 2 23%  
-1X 77% · X2 49% · 12 74%  
-+1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 62%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Marseille ✅✅✅❌✅ | Nice ✅✅✅❌✅  
-• H2H: 41 desde 2005: 23V-6E-12D · 2.8 goles/partido · +2.5 en 51%  
-• Bajas: Marseille: 0 fuera, 3 duda; Nice: 2 fuera, 2 duda (Antoine Mendy, Laurent Abergel)  
-• Favorito de las casas: Marseille @ 2.00  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.0: total +10.5 34% · Marseille +5.5 43% · Nice +4.5 36%  
-Tarjetas 1.9 - 2.1: total +4.5 36% · Marseille +2.5 28% · Nice +2.5 35%  
-Faltas 10.9 - 10.1: total +24.5 23% · Marseille +12.5 31% · Nice +12.5 22%  
-Tiros a puerta 5.8 - 4.3: total +9.5 54% · Marseille +5.5 50% · Nice +4.5 43%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Nice + Menos de 2.5 tarjetas de Marseille + Menos de 10.5 córners → prob. 37%, cuota justa 2.70 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Nice + Menos de 2.5 tarjetas de Marseille + Menos de 10.5 córners + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Nice → prob. 12%, cuota justa 8.37  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Más de 2.5 goles): cuota Unibet aprox. 2.26 (producto de piernas) · prob. 42% · ventaja -4%  
-
-## Marseille vs Nice — 06/12 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Más de 2.5 córners de Nice** @ **1.30** (Unibet) · prob 71% vs casas 70% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.03 - 1.23)  
-1 51% · X 26% · 2 23%  
-1X 77% · X2 49% · 12 74%  
-+1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 62%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Marseille ✅✅✅❌✅ | Nice ✅✅✅❌✅  
-• H2H: 41 desde 2005: 23V-6E-12D · 2.8 goles/partido · +2.5 en 51%  
-• Bajas: Marseille: 0 fuera, 3 duda; Nice: 2 fuera, 2 duda (Antoine Mendy, Laurent Abergel)  
-• Favorito de las casas: Marseille @ 2.00  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.0: total +10.5 34% · Marseille +5.5 43% · Nice +4.5 36%  
-Tarjetas 1.9 - 2.1: total +4.5 36% · Marseille +2.5 28% · Nice +2.5 35%  
-Faltas 10.9 - 10.1: total +24.5 23% · Marseille +12.5 31% · Nice +12.5 22%  
-Tiros a puerta 5.8 - 4.3: total +9.5 54% · Marseille +5.5 50% · Nice +4.5 43%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Nice + Menos de 2.5 tarjetas de Marseille + Menos de 10.5 córners → prob. 37%, cuota justa 2.70 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Nice + Menos de 2.5 tarjetas de Marseille + Menos de 10.5 córners + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Nice → prob. 12%, cuota justa 8.37  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Más de 2.5 goles): cuota Unibet aprox. 2.26 (producto de piernas) · prob. 42% · ventaja -4%  
-
-## Marseille vs Nice — 06/12 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Menos de 6.5 córners de Nice** @ **1.13** (Unibet) · prob 84% vs casas 82% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.03 - 1.23)  
-1 51% · X 26% · 2 23%  
-1X 77% · X2 49% · 12 74%  
-+1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 62%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Marseille ✅✅✅❌✅ | Nice ✅✅✅❌✅  
-• H2H: 41 desde 2005: 23V-6E-12D · 2.8 goles/partido · +2.5 en 51%  
-• Bajas: Marseille: 0 fuera, 3 duda; Nice: 2 fuera, 2 duda (Antoine Mendy, Laurent Abergel)  
-• Favorito de las casas: Marseille @ 2.00  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.0: total +10.5 34% · Marseille +5.5 43% · Nice +4.5 36%  
-Tarjetas 1.9 - 2.1: total +4.5 36% · Marseille +2.5 28% · Nice +2.5 35%  
-Faltas 10.9 - 10.1: total +24.5 23% · Marseille +12.5 31% · Nice +12.5 22%  
-Tiros a puerta 5.8 - 4.3: total +9.5 54% · Marseille +5.5 50% · Nice +4.5 43%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Nice + Menos de 2.5 tarjetas de Marseille + Menos de 10.5 córners → prob. 37%, cuota justa 2.70 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Nice + Menos de 2.5 tarjetas de Marseille + Menos de 10.5 córners + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Nice → prob. 12%, cuota justa 8.37  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Más de 2.5 goles): cuota Unibet aprox. 2.26 (producto de piernas) · prob. 42% · ventaja -4%  
-
-## Milan vs Parma — 06/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Más de 2.5 córners de Parma** @ **1.78** (Unibet) · prob 54% vs casas 52% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.76 - 0.77)  
-1 72% · X 19% · 2 9%  
-1X 91% · X2 28% · 12 81%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 45%  
-Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Milan ❌✅✅✅✅ | Parma ➖✅❌❌❌  
-• H2H: 28 desde 2006: 17V-6E-5D · 3.3 goles/partido · +2.5 en 57%  
-• Bajas: Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Parma: 1 fuera, 2 duda (David Romero)  
-• Favorito de las casas: Milan @ 1.22  
-📐 **Estadísticas esperadas**  
-Córners 6.7 - 3.1: total +9.5 51% · Milan +5.5 60% · Parma +4.5 21%  
-Tarjetas 1.3 - 2.0: total +3.5 42% · Milan +1.5 38% · Parma +2.5 32%  
-Faltas 9.9 - 10.7: total +22.5 33% · Milan +10.5 40% · Parma +11.5 39%  
-Tiros a puerta 6.5 - 2.9: total +9.5 46% · Milan +5.5 60% · Parma +4.5 19%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Parma + Menos de 4.5 córners de Parma + Menos de 2.5 tarjetas de Parma → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Parma + Menos de 4.5 córners de Parma + Menos de 2.5 tarjetas de Parma + Menos de 22.5 faltas → prob. 31%, cuota justa 3.18  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Parma + Menos de 2.5 tarjetas de Parma): cuota Unibet aprox. 1.60 (producto de piernas) · prob. 53% · ventaja -15%  
-
-## Milan vs Parma — 06/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 5.5 córners de Parma** @ **1.05** (Unibet) · prob 87% vs casas 86% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.76 - 0.77)  
-1 72% · X 19% · 2 9%  
-1X 91% · X2 28% · 12 81%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 45%  
-Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Milan ❌✅✅✅✅ | Parma ➖✅❌❌❌  
-• H2H: 28 desde 2006: 17V-6E-5D · 3.3 goles/partido · +2.5 en 57%  
-• Bajas: Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Parma: 1 fuera, 2 duda (David Romero)  
-• Favorito de las casas: Milan @ 1.22  
-📐 **Estadísticas esperadas**  
-Córners 6.7 - 3.1: total +9.5 51% · Milan +5.5 60% · Parma +4.5 21%  
-Tarjetas 1.3 - 2.0: total +3.5 42% · Milan +1.5 38% · Parma +2.5 32%  
-Faltas 9.9 - 10.7: total +22.5 33% · Milan +10.5 40% · Parma +11.5 39%  
-Tiros a puerta 6.5 - 2.9: total +9.5 46% · Milan +5.5 60% · Parma +4.5 19%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Parma + Menos de 4.5 córners de Parma + Menos de 2.5 tarjetas de Parma → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Parma + Menos de 4.5 córners de Parma + Menos de 2.5 tarjetas de Parma + Menos de 22.5 faltas → prob. 31%, cuota justa 3.18  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Parma + Menos de 2.5 tarjetas de Parma): cuota Unibet aprox. 1.60 (producto de piernas) · prob. 53% · ventaja -15%  
-
-## Milan vs Parma — 06/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Más de 4.5 córners de Milan** @ **1.30** (Unibet) · prob 72% vs casas 71% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.76 - 0.77)  
-1 72% · X 19% · 2 9%  
-1X 91% · X2 28% · 12 81%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 45%  
-Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Milan ❌✅✅✅✅ | Parma ➖✅❌❌❌  
-• H2H: 28 desde 2006: 17V-6E-5D · 3.3 goles/partido · +2.5 en 57%  
-• Bajas: Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Parma: 1 fuera, 2 duda (David Romero)  
-• Favorito de las casas: Milan @ 1.22  
-📐 **Estadísticas esperadas**  
-Córners 6.7 - 3.1: total +9.5 51% · Milan +5.5 60% · Parma +4.5 21%  
-Tarjetas 1.3 - 2.0: total +3.5 42% · Milan +1.5 38% · Parma +2.5 32%  
-Faltas 9.9 - 10.7: total +22.5 33% · Milan +10.5 40% · Parma +11.5 39%  
-Tiros a puerta 6.5 - 2.9: total +9.5 46% · Milan +5.5 60% · Parma +4.5 19%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Parma + Menos de 4.5 córners de Parma + Menos de 2.5 tarjetas de Parma → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Parma + Menos de 4.5 córners de Parma + Menos de 2.5 tarjetas de Parma + Menos de 22.5 faltas → prob. 31%, cuota justa 3.18  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Parma + Menos de 2.5 tarjetas de Parma): cuota Unibet aprox. 1.60 (producto de piernas) · prob. 53% · ventaja -15%  
-
-## Milan vs Parma — 06/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 10.5 córners de Milan** @ **1.08** (Unibet) · prob 86% vs casas 85% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.76 - 0.77)  
-1 72% · X 19% · 2 9%  
-1X 91% · X2 28% · 12 81%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 45%  
-Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Milan ❌✅✅✅✅ | Parma ➖✅❌❌❌  
-• H2H: 28 desde 2006: 17V-6E-5D · 3.3 goles/partido · +2.5 en 57%  
-• Bajas: Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Parma: 1 fuera, 2 duda (David Romero)  
-• Favorito de las casas: Milan @ 1.22  
-📐 **Estadísticas esperadas**  
-Córners 6.7 - 3.1: total +9.5 51% · Milan +5.5 60% · Parma +4.5 21%  
-Tarjetas 1.3 - 2.0: total +3.5 42% · Milan +1.5 38% · Parma +2.5 32%  
-Faltas 9.9 - 10.7: total +22.5 33% · Milan +10.5 40% · Parma +11.5 39%  
-Tiros a puerta 6.5 - 2.9: total +9.5 46% · Milan +5.5 60% · Parma +4.5 19%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Parma + Menos de 4.5 córners de Parma + Menos de 2.5 tarjetas de Parma → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Parma + Menos de 4.5 córners de Parma + Menos de 2.5 tarjetas de Parma + Menos de 22.5 faltas → prob. 31%, cuota justa 3.18  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Parma + Menos de 2.5 tarjetas de Parma): cuota Unibet aprox. 1.60 (producto de piernas) · prob. 53% · ventaja -15%  
-
-## Milan vs Parma — 06/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Más de 7.5 córners** @ **1.34** (Unibet) · prob 71% vs casas 69% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.76 - 0.77)  
-1 72% · X 19% · 2 9%  
-1X 91% · X2 28% · 12 81%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 45%  
-Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Milan ❌✅✅✅✅ | Parma ➖✅❌❌❌  
-• H2H: 28 desde 2006: 17V-6E-5D · 3.3 goles/partido · +2.5 en 57%  
-• Bajas: Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Parma: 1 fuera, 2 duda (David Romero)  
-• Favorito de las casas: Milan @ 1.22  
-📐 **Estadísticas esperadas**  
-Córners 6.7 - 3.1: total +9.5 51% · Milan +5.5 60% · Parma +4.5 21%  
-Tarjetas 1.3 - 2.0: total +3.5 42% · Milan +1.5 38% · Parma +2.5 32%  
-Faltas 9.9 - 10.7: total +22.5 33% · Milan +10.5 40% · Parma +11.5 39%  
-Tiros a puerta 6.5 - 2.9: total +9.5 46% · Milan +5.5 60% · Parma +4.5 19%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Parma + Menos de 4.5 córners de Parma + Menos de 2.5 tarjetas de Parma → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Parma + Menos de 4.5 córners de Parma + Menos de 2.5 tarjetas de Parma + Menos de 22.5 faltas → prob. 31%, cuota justa 3.18  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Parma + Menos de 2.5 tarjetas de Parma): cuota Unibet aprox. 1.60 (producto de piernas) · prob. 53% · ventaja -15%  
-
-## Milan vs Parma — 06/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 13.5 córners** @ **1.09** (Unibet) · prob 85% vs casas 84% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.76 - 0.77)  
-1 72% · X 19% · 2 9%  
-1X 91% · X2 28% · 12 81%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 45%  
-Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Milan ❌✅✅✅✅ | Parma ➖✅❌❌❌  
-• H2H: 28 desde 2006: 17V-6E-5D · 3.3 goles/partido · +2.5 en 57%  
-• Bajas: Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Parma: 1 fuera, 2 duda (David Romero)  
-• Favorito de las casas: Milan @ 1.22  
-📐 **Estadísticas esperadas**  
-Córners 6.7 - 3.1: total +9.5 51% · Milan +5.5 60% · Parma +4.5 21%  
-Tarjetas 1.3 - 2.0: total +3.5 42% · Milan +1.5 38% · Parma +2.5 32%  
-Faltas 9.9 - 10.7: total +22.5 33% · Milan +10.5 40% · Parma +11.5 39%  
-Tiros a puerta 6.5 - 2.9: total +9.5 46% · Milan +5.5 60% · Parma +4.5 19%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Parma + Menos de 4.5 córners de Parma + Menos de 2.5 tarjetas de Parma → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Parma + Menos de 4.5 córners de Parma + Menos de 2.5 tarjetas de Parma + Menos de 22.5 faltas → prob. 31%, cuota justa 3.18  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Parma + Menos de 2.5 tarjetas de Parma): cuota Unibet aprox. 1.60 (producto de piernas) · prob. 53% · ventaja -15%  
+Actualizado 06/12/2026 20:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Ath Madrid vs Betis — 06/12 · 21:00
 
@@ -1990,6 +1626,313 @@ Faltas 11.2 - 14.7: total +22.5 72% · Fiorentina +10.5 56% · Cagliari +11.5 78
 Tiros a puerta 5.7 - 3.4: total +9.5 42% · Fiorentina +5.5 50% · Cagliari +4.5 26%  
 🧩 Crear apuesta: Más de 11.5 faltas de Cagliari + Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
 🚀 Combinada larga: Más de 11.5 faltas de Cagliari + Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari + Menos de 2.5 tarjetas de Cagliari → prob. 26%, cuota justa 3.81  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari): cuota Unibet aprox. 1.81 (producto de piernas) · prob. 58% · ventaja +4%  
+
+## Rodez vs Reims — 07/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 2 · **Más de 9.5 córners** @ **1.75** (Unibet) · prob 50% vs casas 51% · ventaja -13%
+
+- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.17 - 1.50)  
+1 29% · X 29% · 2 42%  
+1X 58% · X2 71% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Rodez ❌✅✅❌✅ | Reims ✅➖✅❌❌  
+• H2H: 2 desde 2025: 1V-1E-0D · 3.5 goles/partido · +2.5 en 100%  
+• Bajas: Rodez: sin bajas; Reims: sin bajas  
+• Favorito de las casas: Reims @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.6: total +9.5 48% · Rodez +5.5 38% · Reims +4.5 46%  
+Tarjetas 1.8 - 2.1: total +4.5 34% · Rodez +2.5 27% · Reims +2.5 34%  
+Faltas 14.2 - 11.9: total +29.5 26% · Rodez +14.5 44% · Reims +15.5 16%  
+Tiros a puerta 4.3 - 4.5: total +8.5 51% · Rodez +5.5 27% · Reims +3.5 63%  
+🧩 Crear apuesta: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Rodez + Menos de 5.5 tiros a puerta de Rodez → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Rodez + Menos de 5.5 tiros a puerta de Rodez + Menos de 5.5 córners de Rodez → prob. 30%, cuota justa 3.39  
+
+## Rodez vs Reims — 07/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 2 · **Menos de 11.5 córners** @ **1.32** (Unibet) · prob 71% vs casas 68% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.17 - 1.50)  
+1 29% · X 29% · 2 42%  
+1X 58% · X2 71% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Rodez ❌✅✅❌✅ | Reims ✅➖✅❌❌  
+• H2H: 2 desde 2025: 1V-1E-0D · 3.5 goles/partido · +2.5 en 100%  
+• Bajas: Rodez: sin bajas; Reims: sin bajas  
+• Favorito de las casas: Reims @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.6: total +9.5 48% · Rodez +5.5 38% · Reims +4.5 46%  
+Tarjetas 1.8 - 2.1: total +4.5 34% · Rodez +2.5 27% · Reims +2.5 34%  
+Faltas 14.2 - 11.9: total +29.5 26% · Rodez +14.5 44% · Reims +15.5 16%  
+Tiros a puerta 4.3 - 4.5: total +8.5 51% · Rodez +5.5 27% · Reims +3.5 63%  
+🧩 Crear apuesta: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Rodez + Menos de 5.5 tiros a puerta de Rodez → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Rodez + Menos de 5.5 tiros a puerta de Rodez + Menos de 5.5 córners de Rodez → prob. 30%, cuota justa 3.39  
+
+## Rodez vs Reims — 07/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 2 · **Más de 4.5 córners de Rodez** @ **1.68** (Unibet) · prob 53% vs casas 53% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.17 - 1.50)  
+1 29% · X 29% · 2 42%  
+1X 58% · X2 71% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Rodez ❌✅✅❌✅ | Reims ✅➖✅❌❌  
+• H2H: 2 desde 2025: 1V-1E-0D · 3.5 goles/partido · +2.5 en 100%  
+• Bajas: Rodez: sin bajas; Reims: sin bajas  
+• Favorito de las casas: Reims @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.6: total +9.5 48% · Rodez +5.5 38% · Reims +4.5 46%  
+Tarjetas 1.8 - 2.1: total +4.5 34% · Rodez +2.5 27% · Reims +2.5 34%  
+Faltas 14.2 - 11.9: total +29.5 26% · Rodez +14.5 44% · Reims +15.5 16%  
+Tiros a puerta 4.3 - 4.5: total +8.5 51% · Rodez +5.5 27% · Reims +3.5 63%  
+🧩 Crear apuesta: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Rodez + Menos de 5.5 tiros a puerta de Rodez → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Rodez + Menos de 5.5 tiros a puerta de Rodez + Menos de 5.5 córners de Rodez → prob. 30%, cuota justa 3.39  
+
+## Rodez vs Reims — 07/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 2 · **Menos de 5.5 córners de Rodez** @ **1.50** (Unibet) · prob 61% vs casas 60% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.17 - 1.50)  
+1 29% · X 29% · 2 42%  
+1X 58% · X2 71% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Rodez ❌✅✅❌✅ | Reims ✅➖✅❌❌  
+• H2H: 2 desde 2025: 1V-1E-0D · 3.5 goles/partido · +2.5 en 100%  
+• Bajas: Rodez: sin bajas; Reims: sin bajas  
+• Favorito de las casas: Reims @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.6: total +9.5 48% · Rodez +5.5 38% · Reims +4.5 46%  
+Tarjetas 1.8 - 2.1: total +4.5 34% · Rodez +2.5 27% · Reims +2.5 34%  
+Faltas 14.2 - 11.9: total +29.5 26% · Rodez +14.5 44% · Reims +15.5 16%  
+Tiros a puerta 4.3 - 4.5: total +8.5 51% · Rodez +5.5 27% · Reims +3.5 63%  
+🧩 Crear apuesta: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Rodez + Menos de 5.5 tiros a puerta de Rodez → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Rodez + Menos de 5.5 tiros a puerta de Rodez + Menos de 5.5 córners de Rodez → prob. 30%, cuota justa 3.39  
+
+## Rodez vs Reims — 07/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 2 · **Más de 4.5 córners de Reims** @ **1.85** (Unibet) · prob 47% vs casas 48% · ventaja -13%
+
+- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.17 - 1.50)  
+1 29% · X 29% · 2 42%  
+1X 58% · X2 71% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Rodez ❌✅✅❌✅ | Reims ✅➖✅❌❌  
+• H2H: 2 desde 2025: 1V-1E-0D · 3.5 goles/partido · +2.5 en 100%  
+• Bajas: Rodez: sin bajas; Reims: sin bajas  
+• Favorito de las casas: Reims @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.6: total +9.5 48% · Rodez +5.5 38% · Reims +4.5 46%  
+Tarjetas 1.8 - 2.1: total +4.5 34% · Rodez +2.5 27% · Reims +2.5 34%  
+Faltas 14.2 - 11.9: total +29.5 26% · Rodez +14.5 44% · Reims +15.5 16%  
+Tiros a puerta 4.3 - 4.5: total +8.5 51% · Rodez +5.5 27% · Reims +3.5 63%  
+🧩 Crear apuesta: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Rodez + Menos de 5.5 tiros a puerta de Rodez → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Rodez + Menos de 5.5 tiros a puerta de Rodez + Menos de 5.5 córners de Rodez → prob. 30%, cuota justa 3.39  
+
+## Rodez vs Reims — 07/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 2 · **Menos de 4.5 córners de Reims** @ **1.74** (Unibet) · prob 53% vs casas 52% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.17 - 1.50)  
+1 29% · X 29% · 2 42%  
+1X 58% · X2 71% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Rodez ❌✅✅❌✅ | Reims ✅➖✅❌❌  
+• H2H: 2 desde 2025: 1V-1E-0D · 3.5 goles/partido · +2.5 en 100%  
+• Bajas: Rodez: sin bajas; Reims: sin bajas  
+• Favorito de las casas: Reims @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.6: total +9.5 48% · Rodez +5.5 38% · Reims +4.5 46%  
+Tarjetas 1.8 - 2.1: total +4.5 34% · Rodez +2.5 27% · Reims +2.5 34%  
+Faltas 14.2 - 11.9: total +29.5 26% · Rodez +14.5 44% · Reims +15.5 16%  
+Tiros a puerta 4.3 - 4.5: total +8.5 51% · Rodez +5.5 27% · Reims +3.5 63%  
+🧩 Crear apuesta: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Rodez + Menos de 5.5 tiros a puerta de Rodez → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Rodez + Menos de 5.5 tiros a puerta de Rodez + Menos de 5.5 córners de Rodez → prob. 30%, cuota justa 3.39  
+
+## Fiorentina vs Cagliari — 07/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Más de 5.5 córners de Fiorentina** @ **1.75** (Unibet) · prob 54% vs casas 53% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.65 - 0.96)  
+1 52% · X 27% · 2 20%  
+1X 80% · X2 48% · 12 73%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Fiorentina ➖✅➖❌❌ | Cagliari ❌❌✅❌❌  
+• H2H: 38 desde 2005: 19V-10E-9D · 2.4 goles/partido · +2.5 en 47%  
+• Bajas: Fiorentina: 4 fuera, 3 duda (Viery, Luca Ranieri, Marin Pongracic); Cagliari: 3 fuera, 2 duda (Roberto Gagliardini, Mattia Felici, Kingstone Mutandwa)  
+• Favorito de las casas: Fiorentina @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.3: total +9.5 48% · Fiorentina +5.5 55% · Cagliari +4.5 26%  
+Tarjetas 1.5 - 2.2: total +3.5 49% · Fiorentina +1.5 44% · Cagliari +2.5 36%  
+Faltas 11.2 - 14.7: total +22.5 72% · Fiorentina +10.5 56% · Cagliari +11.5 78%  
+Tiros a puerta 5.7 - 3.4: total +9.5 42% · Fiorentina +5.5 50% · Cagliari +4.5 26%  
+🧩 Crear apuesta: Más de 11.5 faltas de Cagliari + Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 11.5 faltas de Cagliari + Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari + Menos de 2.5 tarjetas de Cagliari → prob. 26%, cuota justa 3.81  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari): cuota Unibet aprox. 1.81 (producto de piernas) · prob. 58% · ventaja +4%  
+
+## Fiorentina vs Cagliari — 07/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 10.5 córners de Fiorentina** @ **1.06** (Unibet) · prob 88% vs casas 87% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.65 - 0.96)  
+1 52% · X 27% · 2 20%  
+1X 80% · X2 48% · 12 73%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Fiorentina ➖✅➖❌❌ | Cagliari ❌❌✅❌❌  
+• H2H: 38 desde 2005: 19V-10E-9D · 2.4 goles/partido · +2.5 en 47%  
+• Bajas: Fiorentina: 4 fuera, 3 duda (Viery, Luca Ranieri, Marin Pongracic); Cagliari: 3 fuera, 2 duda (Roberto Gagliardini, Mattia Felici, Kingstone Mutandwa)  
+• Favorito de las casas: Fiorentina @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.3: total +9.5 48% · Fiorentina +5.5 55% · Cagliari +4.5 26%  
+Tarjetas 1.5 - 2.2: total +3.5 49% · Fiorentina +1.5 44% · Cagliari +2.5 36%  
+Faltas 11.2 - 14.7: total +22.5 72% · Fiorentina +10.5 56% · Cagliari +11.5 78%  
+Tiros a puerta 5.7 - 3.4: total +9.5 42% · Fiorentina +5.5 50% · Cagliari +4.5 26%  
+🧩 Crear apuesta: Más de 11.5 faltas de Cagliari + Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 11.5 faltas de Cagliari + Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari + Menos de 2.5 tarjetas de Cagliari → prob. 26%, cuota justa 3.81  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari): cuota Unibet aprox. 1.81 (producto de piernas) · prob. 58% · ventaja +4%  
+
+## Fiorentina vs Cagliari — 07/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners** @ **1.13** (Unibet) · prob 82% vs casas 81% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.65 - 0.96)  
+1 52% · X 27% · 2 20%  
+1X 80% · X2 48% · 12 73%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Fiorentina ➖✅➖❌❌ | Cagliari ❌❌✅❌❌  
+• H2H: 38 desde 2005: 19V-10E-9D · 2.4 goles/partido · +2.5 en 47%  
+• Bajas: Fiorentina: 4 fuera, 3 duda (Viery, Luca Ranieri, Marin Pongracic); Cagliari: 3 fuera, 2 duda (Roberto Gagliardini, Mattia Felici, Kingstone Mutandwa)  
+• Favorito de las casas: Fiorentina @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.3: total +9.5 48% · Fiorentina +5.5 55% · Cagliari +4.5 26%  
+Tarjetas 1.5 - 2.2: total +3.5 49% · Fiorentina +1.5 44% · Cagliari +2.5 36%  
+Faltas 11.2 - 14.7: total +22.5 72% · Fiorentina +10.5 56% · Cagliari +11.5 78%  
+Tiros a puerta 5.7 - 3.4: total +9.5 42% · Fiorentina +5.5 50% · Cagliari +4.5 26%  
+🧩 Crear apuesta: Más de 11.5 faltas de Cagliari + Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 11.5 faltas de Cagliari + Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari + Menos de 2.5 tarjetas de Cagliari → prob. 26%, cuota justa 3.81  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari): cuota Unibet aprox. 1.81 (producto de piernas) · prob. 58% · ventaja +4%  
+
+## Fiorentina vs Cagliari — 07/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 12.5 córners** @ **1.21** (Unibet) · prob 79% vs casas 76% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.65 - 0.96)  
+1 52% · X 27% · 2 20%  
+1X 80% · X2 48% · 12 73%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Fiorentina ➖✅➖❌❌ | Cagliari ❌❌✅❌❌  
+• H2H: 38 desde 2005: 19V-10E-9D · 2.4 goles/partido · +2.5 en 47%  
+• Bajas: Fiorentina: 4 fuera, 3 duda (Viery, Luca Ranieri, Marin Pongracic); Cagliari: 3 fuera, 2 duda (Roberto Gagliardini, Mattia Felici, Kingstone Mutandwa)  
+• Favorito de las casas: Fiorentina @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.3: total +9.5 48% · Fiorentina +5.5 55% · Cagliari +4.5 26%  
+Tarjetas 1.5 - 2.2: total +3.5 49% · Fiorentina +1.5 44% · Cagliari +2.5 36%  
+Faltas 11.2 - 14.7: total +22.5 72% · Fiorentina +10.5 56% · Cagliari +11.5 78%  
+Tiros a puerta 5.7 - 3.4: total +9.5 42% · Fiorentina +5.5 50% · Cagliari +4.5 26%  
+🧩 Crear apuesta: Más de 11.5 faltas de Cagliari + Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 11.5 faltas de Cagliari + Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari + Menos de 2.5 tarjetas de Cagliari → prob. 26%, cuota justa 3.81  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari): cuota Unibet aprox. 1.81 (producto de piernas) · prob. 58% · ventaja +4%  
+
+## Fiorentina vs Cagliari — 07/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Más de 1.5 córners de Cagliari** @ **1.12** (Unibet) · prob 81% vs casas 82% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.65 - 0.96)  
+1 52% · X 27% · 2 20%  
+1X 80% · X2 48% · 12 73%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Fiorentina ➖✅➖❌❌ | Cagliari ❌❌✅❌❌  
+• H2H: 38 desde 2005: 19V-10E-9D · 2.4 goles/partido · +2.5 en 47%  
+• Bajas: Fiorentina: 4 fuera, 3 duda (Viery, Luca Ranieri, Marin Pongracic); Cagliari: 3 fuera, 2 duda (Roberto Gagliardini, Mattia Felici, Kingstone Mutandwa)  
+• Favorito de las casas: Fiorentina @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.3: total +9.5 48% · Fiorentina +5.5 55% · Cagliari +4.5 26%  
+Tarjetas 1.5 - 2.2: total +3.5 49% · Fiorentina +1.5 44% · Cagliari +2.5 36%  
+Faltas 11.2 - 14.7: total +22.5 72% · Fiorentina +10.5 56% · Cagliari +11.5 78%  
+Tiros a puerta 5.7 - 3.4: total +9.5 42% · Fiorentina +5.5 50% · Cagliari +4.5 26%  
+🧩 Crear apuesta: Más de 11.5 faltas de Cagliari + Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 11.5 faltas de Cagliari + Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari + Menos de 2.5 tarjetas de Cagliari → prob. 26%, cuota justa 3.81  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari): cuota Unibet aprox. 1.81 (producto de piernas) · prob. 58% · ventaja +4%  
+
+## Fiorentina vs Cagliari — 07/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 2.5 córners de Cagliari** @ **2.70** (Unibet) · prob 36% vs casas 34% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.65 - 0.96)  
+1 52% · X 27% · 2 20%  
+1X 80% · X2 48% · 12 73%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Fiorentina ➖✅➖❌❌ | Cagliari ❌❌✅❌❌  
+• H2H: 38 desde 2005: 19V-10E-9D · 2.4 goles/partido · +2.5 en 47%  
+• Bajas: Fiorentina: 4 fuera, 3 duda (Viery, Luca Ranieri, Marin Pongracic); Cagliari: 3 fuera, 2 duda (Roberto Gagliardini, Mattia Felici, Kingstone Mutandwa)  
+• Favorito de las casas: Fiorentina @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.3: total +9.5 48% · Fiorentina +5.5 55% · Cagliari +4.5 26%  
+Tarjetas 1.5 - 2.2: total +3.5 49% · Fiorentina +1.5 44% · Cagliari +2.5 36%  
+Faltas 11.2 - 14.7: total +22.5 72% · Fiorentina +10.5 56% · Cagliari +11.5 78%  
+Tiros a puerta 5.7 - 3.4: total +9.5 42% · Fiorentina +5.5 50% · Cagliari +4.5 26%  
+🧩 Crear apuesta: Más de 11.5 faltas de Cagliari + Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 11.5 faltas de Cagliari + Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari + Menos de 2.5 tarjetas de Cagliari → prob. 26%, cuota justa 3.81  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari): cuota Unibet aprox. 1.81 (producto de piernas) · prob. 58% · ventaja +4%  
 
 ## Hibernian vs Rangers — 07/12 · 21:00
 
