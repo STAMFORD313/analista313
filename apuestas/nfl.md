@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 06/12/2026 22:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 06/12/2026 22:34 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Pittsburgh Steelers vs Houston Texans — 07/12 · 02:20
 
