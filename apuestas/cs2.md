@@ -1,6 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 06/12/2026 15:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 06/12/2026 15:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Phantom vs Hype Tech — 06/12 · 16:00
 
