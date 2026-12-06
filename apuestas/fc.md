@@ -1,42 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 06/12/2026 08:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## TikitakaMaster vs v1nniePuh — 06/12 · 08:24
-
-👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana TikitakaMaster** @ **1.37** (cuota justa (sin casa)) · prob 73% vs casas 73% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 93.573 partidos)  
-Goles esperados: TikitakaMaster 5.27 · v1nniePuh 3.51  
-Ganador: TikitakaMaster 73% · empate 12% · v1nniePuh 15%  
-Total: más de 8.5 goles 51% · menos 49%  
-Hándicap TikitakaMaster: −1.5 53% · −2.5 39%  
-🔎 **Claves**  
-• Forma: TikitakaMaster ✅✅➖✅✅ | v1nniePuh ❌❌❌✅❌  
-• Partidos: TikitakaMaster 1022 | v1nniePuh 1001  
-• Liga: Premier League 2x6  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## Dan_dragonio vs Radahn — 06/12 · 08:34
-
-👀 candidata · 🎮⚽ FC 27 · Volta FA Cup · **Gana Radahn** @ **1.37** (cuota justa (sin casa)) · prob 73% vs casas 73% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 93.603 partidos)  
-Goles esperados: Dan_dragonio 3.38 · Radahn 5.12  
-Ganador: Dan_dragonio 15% · empate 12% · Radahn 73%  
-Total: más de 8.5 goles 48% · menos 52%  
-Hándicap Radahn: −1.5 53% · −2.5 39%  
-🔎 **Claves**  
-• Forma: Dan_dragonio ❌❌❌❌❌ | Radahn ❌✅✅✅❌  
-• Partidos: Dan_dragonio 2105 | Radahn 1368  
-• Liga: Volta FA Cup  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+Actualizado 06/12/2026 08:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Legion vs Radahn — 06/12 · 09:01
 
@@ -89,6 +53,42 @@ Hándicap Radahn: −1.5 65% · −2.5 50%
 🔎 **Claves**  
 • Forma: Radahn ❌✅✅✅❌ | Legion ✅❌❌➖✅  
 • Partidos: Radahn 1368 | Legion 1788  
+• Liga: Volta World Cup B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Legion vs vladl3n — 06/12 · 10:33
+
+👀 candidata · 🎮⚽ FC 27 · Volta World Cup B · **Gana vladl3n** @ **1.39** (cuota justa (sin casa)) · prob 72% vs casas 72% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 93.630 partidos)  
+Goles esperados: Legion 2.78 · vladl3n 4.67  
+Ganador: Legion 15% · empate 13% · vladl3n 72%  
+Total: más de 7.5 goles 47% · menos 53%  
+Hándicap vladl3n: −1.5 55% · −2.5 40%  
+🔎 **Claves**  
+• Forma: Legion ❌➖✅❌❌ | vladl3n ✅➖✅❌✅  
+• Partidos: Legion 1790 | vladl3n 2056  
+• Liga: Volta World Cup B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Legion vs Radahn — 06/12 · 10:51
+
+👀 candidata · 🎮⚽ FC 27 · Volta World Cup B · **Gana Radahn** @ **1.23** (cuota justa (sin casa)) · prob 81% vs casas 81% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 93.630 partidos)  
+Goles esperados: Legion 2.27 · Radahn 4.87  
+Ganador: Legion 9% · empate 10% · Radahn 81%  
+Total: más de 7.5 goles 42% · menos 58%  
+Hándicap Radahn: −1.5 66% · −2.5 51%  
+🔎 **Claves**  
+• Forma: Legion ❌➖✅❌❌ | Radahn ✅❌✅✅✅  
+• Partidos: Legion 1790 | Radahn 1371  
 • Liga: Volta World Cup B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
