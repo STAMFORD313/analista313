@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 06/12/2026 01:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## New England Revolution vs Columbus Crew — 06/12 · 01:30
-
-👀 candidata · 🇺🇸 MLS · **Gana Columbus Crew** @ **2.87** (Bet365) · prob 34% vs casas 34% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.52 - 1.53)  
-1 39% · X 26% · 2 35%  
-1X 65% · X2 61% · 12 74%  
-+1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 62%  
-Marcadores: 1-1 12% · 1-2 8% · 2-1 8% · 0-1 7%  
-🔎 **Claves**  
-• Forma: New England Revolution ❌❌✅❌✅ | Columbus Crew ✅✅✅✅✅  
-• H2H: 36 desde 2012: 13V-8E-15D · 2.7 goles/partido · +2.5 en 50%  
-• Bajas: New England Revolution: sin bajas; Columbus Crew: sin bajas  
-• Favorito de las casas: New England Revolution @ 2.35  
+Actualizado 06/12/2026 01:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Cruz Azul vs Toluca — 06/12 · 04:00
 
