@@ -1,61 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 06/12/2026 06:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 06/12/2026 06:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Kholys vs hrk — 06/12 · 06:26
+## flamez vs imagin — 06/12 · 06:54
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Kholys** @ **3.15** (Unibet) · prob 38% vs casas 28% · ventaja +19%
-
-- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 93.495 partidos)  
-Goles esperados: Kholys 2.71 · hrk 2.89  
-Ganador: Kholys 38% · empate 20% · hrk 43%  
-Total: más de 5.5 goles 49% · menos 51%  
-Hándicap hrk: −1.5 28% · −2.5 16%  
-🔎 **Claves**  
-• Forma: Kholys ❌✅❌➖✅ | hrk ✅✅❌➖➖  
-• Partidos: Kholys 755 | hrk 1180  
-• Liga: Serie A  
-• Unibet: 1 3.15 · X 3.60 · 2 1.81 (sin margen 28%/24%/48%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.15 (+19%) · Paf España 3.15 (+19%)  
-
-## Lx7ss vs maggett0 — 06/12 · 06:30
-
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana maggett0** @ **2.60** (Unibet) · prob 45% vs casas 34% · ventaja +17%
+👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana imagin** @ **3.25** (Unibet) · prob 36% vs casas 27% · ventaja +17%
 
 - ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 93.495 partidos)  
-Goles esperados: Lx7ss 3.27 · maggett0 3.30  
-Ganador: Lx7ss 37% · empate 18% · maggett0 45%  
-Total: más de 6.5 goles 48% · menos 52%  
-Hándicap maggett0: −1.5 28% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 93.515 partidos)  
+Goles esperados: flamez 4.54 · imagin 4.22  
+Ganador: flamez 49% · empate 15% · imagin 36%  
+Total: más de 8.5 goles 51% · menos 49%  
+Hándicap flamez: −1.5 34% · −2.5 23%  
 🔎 **Claves**  
-• Forma: Lx7ss ❌✅➖❌✅ | maggett0 ❌❌✅➖➖  
-• Partidos: Lx7ss 1383 | maggett0 1300  
-• Liga: Bundesliga  
-• Unibet: 1 1.80 · X 5.10 · 2 2.60 (sin margen 49%/17%/34%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.60 (+17%) · Paf España 2.60 (+17%)  
+• Forma: flamez ❌❌❌✅✅ | imagin ❌✅❌✅❌  
+• Partidos: flamez 1119 | imagin 582  
+• Liga: Premier League 2x6  
+• Unibet: 1 1.50 · X 5.75 · 2 3.25 (sin margen 58%/15%/27%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.25 (+17%) · Paf España 3.25 (+17%)  
 
-## TikitakaMaster vs flamez — 06/12 · 06:36
+## Gaga vs borees — 06/12 · 07:06
 
-👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana TikitakaMaster** @ **2.02** (Unibet) · prob 67% vs casas 43% · ventaja +36%
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana borees** @ **2.05** (Unibet) · prob 52% vs casas 42% · ventaja +7%
 
-- ❌ Valor: ventaja +36% (mín. 17% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 93.495 partidos)  
-Goles esperados: TikitakaMaster 4.82 · flamez 3.39  
-Ganador: TikitakaMaster 67% · empate 13% · flamez 19%  
-Total: más de 8.5 goles 44% · menos 56%  
-Hándicap TikitakaMaster: −1.5 49% · −2.5 35%  
+📊 **Escenarios** (Poisson por jugador, 93.515 partidos)  
+Goles esperados: Gaga 2.38 · borees 2.99  
+Ganador: Gaga 28% · empate 19% · borees 52%  
+Total: más de 5.5 goles 45% · menos 55%  
+Hándicap borees: −1.5 34% · −2.5 20%  
 🔎 **Claves**  
-• Forma: TikitakaMaster ✅✅✅➖✅ | flamez ✅❌❌❌✅  
-• Partidos: TikitakaMaster 1018 | flamez 1118  
-• Liga: Premier League 2x6  
-• Unibet: 1 2.02 · X 4.60 · 2 2.30 (sin margen 43%/19%/38%) · ventaja +36%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.02 (+36%) · Paf España 2.02 (+36%)  
+• Forma: Gaga ❌➖❌✅❌ | borees ✅❌✅➖✅  
+• Partidos: Gaga 1445 | borees 1215  
+• Liga: Bundesliga  
+• Unibet: 1 2.90 · X 3.10 · 2 2.05 (sin margen 30%/28%/42%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.05 (+7%) · Paf España 2.05 (+7%)  
 

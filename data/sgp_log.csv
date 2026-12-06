@@ -1553,4 +1553,5 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-05,Tenerife vs Eldense,valor,2,0.4878,0,1,0.7002,2.36,0.149,1,-1.0,Menos de 2.5 goles + Menos de 4.5 córners de Eldense,10
 2026-12-05,Sp Braga vs Arouca,corta,3,0.4103,1,3,0.7401,,,0,,Menos de 4.5 córners de Arouca + Menos de 26.5 faltas + Menos de 3.5 tiros a puerta de Arouca,111
 2026-12-05,Sp Braga vs Arouca,larga,5,0.1408,1,5,0.6806,,,0,,Menos de 4.5 córners de Arouca + Menos de 26.5 faltas + Menos de 3.5 tiros a puerta de Arouca + Menos de 2.5 tarjetas de Sp Braga + Más de 2.5 goles,11111
-2026-12-06,Detroit Pistons vs Boston Celtics,nba,2,0.2271,0,1,0.4745,4.09,-0.072,0,,Gana Detroit Pistons + Más de 208.5 puntos,01
+2026-12-06,Detroit Pistons vs Boston Celtics,nba,2,0.2271,0,1,0.4745,4.09,-0.072,0,,Gana Detroit Pistons + Más de 208.5 puntos,1
+2026-12-06,Portland Trail Blazers vs Memphis Grizzlies,nba,2,0.178,1,2,0.425,5.22,-0.071,0,,Gana Memphis Grizzlies + Menos de 224.5 puntos,11

@@ -186,7 +186,6 @@ id,date,event,home,away,hs,as,res
 401921099,2026-12-05T01:00Z,Sam Houston Bearkats at Rice Owls,Rice Owls,Sam Houston Bearkats,79,71,1.0
 401925899,2026-12-05T01:30Z,Florida A&M Rattlers at Norfolk State Spartans,Norfolk State Spartans,Florida A&M Rattlers,70,59,1.0
 401917557,2026-12-05T03:00Z,Hawai'i Rainbow Warriors at Loyola Marymount Lions,Loyola Marymount Lions,Hawai'i Rainbow Warriors,56,61,0.0
-401909765,2026-12-06T03:00Z,Colorado State Rams at Colorado Buffaloes,Colorado Buffaloes,Colorado State Rams,75,60,1.0
 401925704,2026-12-05T22:30Z,Texas State Bobcats at Houston Cougars,Houston Cougars,Texas State Bobcats,73,51,1.0
 401909745,2026-12-05T17:00Z,Arizona Wildcats at St. John's Red Storm,St. John's Red Storm,Arizona Wildcats,64,62,1.0
 401918951,2026-12-05T17:00Z,Louisville Cardinals at Michigan Wolverines,Michigan Wolverines,Louisville Cardinals,91,74,1.0
@@ -306,3 +305,4 @@ id,date,event,home,away,hs,as,res
 401913423,2026-12-06T02:00Z,Idaho State Bengals at Utah Tech Trailblazers,Utah Tech Trailblazers,Idaho State Bengals,84,74,1.0
 401911474,2026-12-06T02:00Z,Seattle U Redhawks at San José State Spartans,San José State Spartans,Seattle U Redhawks,62,73,0.0
 401917384,2026-12-06T03:00Z,UC San Diego Tritons at UC Irvine Anteaters,UC Irvine Anteaters,UC San Diego Tritons,77,57,1.0
+401909765,2026-12-06T03:00Z,Colorado State Rams at Colorado Buffaloes,Colorado Buffaloes,Colorado State Rams,75,60,1.0
