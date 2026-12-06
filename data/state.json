@@ -1128,9 +1128,6 @@
   "ucl|2026-12-08|Manchester United|RB Leipzig",
   "ucl|2026-12-08|Napoli|Club Brugge",
   "nba|2026-12-08|Atlanta Hawks|Boston Celtics",
-  "fc|2408155",
-  "fc|2409127",
-  "fc|2407704",
   "fc|2409130",
   "fc|2408157",
   "fc|2408395",
@@ -2130,7 +2127,10 @@
   "fc|2416131",
   "fc|2415659",
   "fc|2416133",
-  "fc|2415660"
+  "fc|2415660",
+  "fc|2416273",
+  "fc|2415664",
+  "fc|2415663"
  ],
  "signals": [
   {
@@ -4875,31 +4875,6 @@
    "considered": true,
    "placed": false,
    "score": "2-0",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "Lumix",
-   "odds": 1.91,
-   "book": "Unibet",
-   "implied": 0.456,
-   "edge": 0.065,
-   "sin_stake": true,
-   "p": 0.557,
-   "key": "fc|2411210",
-   "match": "Lumix vs Hyper",
-   "start": "2026-12-03T04:08:00+00:00",
-   "league": "🎮⚽ FC 27 · Champions League B",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Lumix vs Hyper (Champions League B): goles esperados 3.95-3.03, 1X2 56%/17%/28%. Sin cuotas de casa.",
-   "captured": "2026-12-03T03:54",
-   "version": "8879157",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "1-1",
    "result": false,
    "close_p": null,
    "logged": true
@@ -45430,7 +45405,11 @@
    "captured": "2026-12-06T04:02",
    "version": "466f19a",
    "bajas": "",
-   "considered": true
+   "considered": true,
+   "score": "2-1",
+   "result": true,
+   "close_p": null,
+   "logged": true
   }
  ],
  "bank": {
@@ -55776,8 +55755,8 @@
   }
  },
  "combo_sent": "2026-12-05T17:47:56.030821+00:00",
- "fc_sim_sent": "2026-12-05T22:17:34.283025+00:00",
- "fc_sim_n": 4955,
+ "fc_sim_sent": "2026-12-06T04:21:59.545266+00:00",
+ "fc_sim_n": 4997,
  "kambi_ok": [
   "E0|2026-12-03|Tottenham|Fulham",
   "T1|2026-12-04|Galatasaray|Rizespor",
