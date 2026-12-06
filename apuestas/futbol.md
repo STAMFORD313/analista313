@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 06/12/2026 05:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Sanfrecce Hiroshima vs Vissel Kobe — 06/12 · 06:00
-
-👀 candidata · 🇯🇵 J1 League · **Gana Vissel Kobe** @ **3.70** (Bet365) · prob 26% vs casas 26% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.49 - 0.99)  
-1 47% · X 27% · 2 26%  
-1X 74% · X2 53% · 12 73%  
-+1.5 72% · +2.5 45% · +3.5 24% · Ambos marcan 49%  
-Marcadores: 1-1 13% · 1-0 12% · 2-0 9% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Sanfrecce Hiroshima ✅➖➖➖❌ | Vissel Kobe ➖✅➖❌✅  
-• H2H: 26 desde 2012: 11V-8E-7D · 2.6 goles/partido · +2.5 en 38%  
-• Bajas: Sanfrecce Hiroshima: sin bajas; Vissel Kobe: sin bajas  
-• Favorito de las casas: Sanfrecce Hiroshima @ 1.86  
+Actualizado 06/12/2026 06:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Gamba Osaka vs Yokohama F. Marinos — 06/12 · 07:00
 

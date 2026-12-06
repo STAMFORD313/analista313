@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 06/12/2026 05:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 06/12/2026 06:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Skif vs hrk — 06/12 · 06:02
+## Kholys vs hrk — 06/12 · 06:26
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana hrk** @ **1.90** (Unibet) · prob 56% vs casas 46% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Kholys** @ **3.15** (Unibet) · prob 38% vs casas 28% · ventaja +19%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 93.475 partidos)  
-Goles esperados: Skif 2.57 · hrk 3.35  
-Ganador: Skif 26% · empate 18% · hrk 56%  
-Total: más de 5.5 goles 54% · menos 46%  
-Hándicap hrk: −1.5 38% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 93.495 partidos)  
+Goles esperados: Kholys 2.71 · hrk 2.89  
+Ganador: Kholys 38% · empate 20% · hrk 43%  
+Total: más de 5.5 goles 49% · menos 51%  
+Hándicap hrk: −1.5 28% · −2.5 16%  
 🔎 **Claves**  
-• Forma: Skif ❌✅❌➖➖ | hrk ➖➖✅✅❌  
-• Partidos: Skif 951 | hrk 1178  
+• Forma: Kholys ❌✅❌➖✅ | hrk ✅✅❌➖➖  
+• Partidos: Kholys 755 | hrk 1180  
 • Liga: Serie A  
-• Unibet: 1 2.95 · X 3.50 · 2 1.90 (sin margen 29%/25%/46%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.90 (+6%) · Paf España 1.90 (+6%)  
+• Unibet: 1 3.15 · X 3.60 · 2 1.81 (sin margen 28%/24%/48%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.15 (+19%) · Paf España 3.15 (+19%)  
 
-## Ganger_29 vs Pavlinho19 — 06/12 · 06:08
+## Lx7ss vs maggett0 — 06/12 · 06:30
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Pavlinho19** @ **1.91** (Unibet) · prob 56% vs casas 46% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana maggett0** @ **2.60** (Unibet) · prob 45% vs casas 34% · ventaja +17%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 93.475 partidos)  
-Goles esperados: Ganger_29 2.39 · Pavlinho19 3.12  
-Ganador: Ganger_29 26% · empate 19% · Pavlinho19 56%  
-Total: más de 5.5 goles 47% · menos 53%  
-Hándicap Pavlinho19: −1.5 36% · −2.5 22%  
+📊 **Escenarios** (Poisson por jugador, 93.495 partidos)  
+Goles esperados: Lx7ss 3.27 · maggett0 3.30  
+Ganador: Lx7ss 37% · empate 18% · maggett0 45%  
+Total: más de 6.5 goles 48% · menos 52%  
+Hándicap maggett0: −1.5 28% · −2.5 16%  
 🔎 **Claves**  
-• Forma: Ganger_29 ✅➖❌❌❌ | Pavlinho19 ✅✅✅❌✅  
-• Partidos: Ganger_29 1329 | Pavlinho19 1379  
-• Liga: Champions League B  
-• Unibet: 1 2.80 · X 3.75 · 2 1.91 (sin margen 31%/23%/46%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.91 (+6%) · Paf España 1.91 (+6%)  
+• Forma: Lx7ss ❌✅➖❌✅ | maggett0 ❌❌✅➖➖  
+• Partidos: Lx7ss 1383 | maggett0 1300  
+• Liga: Bundesliga  
+• Unibet: 1 1.80 · X 5.10 · 2 2.60 (sin margen 49%/17%/34%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.60 (+17%) · Paf España 2.60 (+17%)  
+
+## TikitakaMaster vs flamez — 06/12 · 06:36
+
+👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana TikitakaMaster** @ **2.02** (Unibet) · prob 67% vs casas 43% · ventaja +36%
+
+- ❌ Valor: ventaja +36% (mín. 17% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 93.495 partidos)  
+Goles esperados: TikitakaMaster 4.82 · flamez 3.39  
+Ganador: TikitakaMaster 67% · empate 13% · flamez 19%  
+Total: más de 8.5 goles 44% · menos 56%  
+Hándicap TikitakaMaster: −1.5 49% · −2.5 35%  
+🔎 **Claves**  
+• Forma: TikitakaMaster ✅✅✅➖✅ | flamez ✅❌❌❌✅  
+• Partidos: TikitakaMaster 1018 | flamez 1118  
+• Liga: Premier League 2x6  
+• Unibet: 1 2.02 · X 4.60 · 2 2.30 (sin margen 43%/19%/38%) · ventaja +36%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.02 (+36%) · Paf España 2.02 (+36%)  
 
