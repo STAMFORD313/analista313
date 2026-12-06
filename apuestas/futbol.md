@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 07/12/2026 00:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Vancouver Whitecaps vs San Jose Earthquakes — 07/12 · 00:30
-
-👀 candidata · 🇺🇸 MLS · **Gana Vancouver Whitecaps** @ **1.39** (Bet365) · prob 69% vs casas 69% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.33 - 1.15)  
-1 59% · X 22% · 2 19%  
-1X 81% · X2 41% · 12 78%  
-+1.5 87% · +2.5 68% · +3.5 46% · Ambos marcan 62%  
-Marcadores: 2-1 10% · 1-1 9% · 2-0 8% · 3-1 7%  
-🔎 **Claves**  
-• Forma: Vancouver Whitecaps ✅✅✅✅✅ | San Jose Earthquakes ✅❌✅❌✅  
-• H2H: 38 desde 2012: 14V-11E-13D · 2.8 goles/partido · +2.5 en 55%  
-• Bajas: Vancouver Whitecaps: 0 fuera, 3 duda; San Jose Earthquakes: 0 fuera, 3 duda  
-• Favorito de las casas: Vancouver Whitecaps @ 1.39  
+Actualizado 07/12/2026 00:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Rosario Central vs Boca Juniors — 07/12 · 02:00
 

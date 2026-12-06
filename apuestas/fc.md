@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 07/12/2026 00:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 07/12/2026 00:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## hrk vs Skif — 07/12 · 00:32
+## Hyper vs Pavlinho19 — 07/12 · 01:02
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Skif** @ **4.35** (Unibet) · prob 26% vs casas 20% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Pavlinho19** @ **2.10** (Unibet) · prob 59% vs casas 41% · ventaja +24%
+
+- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 94.451 partidos)  
+Goles esperados: Hyper 2.82 · Pavlinho19 3.59  
+Ganador: Hyper 24% · empate 17% · Pavlinho19 59%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap Pavlinho19: −1.5 38% · −2.5 24%  
+🔎 **Claves**  
+• Forma: Hyper ❌❌❌❌✅ | Pavlinho19 ✅❌✅❌✅  
+• Partidos: Hyper 947 | Pavlinho19 1393  
+• Liga: Premier League  
+• Unibet: 1 2.60 · X 3.45 · 2 2.10 (sin margen 33%/25%/41%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.10 (+24%) · Paf España 2.10 (+24%)  
+
+## curuza vs Skif — 07/12 · 01:08
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Skif** @ **3.55** (Unibet) · prob 32% vs casas 25% · ventaja +12%
 
 - ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 94.429 partidos)  
-Goles esperados: hrk 3.29 · Skif 2.52  
-Ganador: hrk 56% · empate 18% · Skif 26%  
-Total: más de 5.5 goles 52% · menos 48%  
-Hándicap hrk: −1.5 37% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 94.451 partidos)  
+Goles esperados: curuza 3.47 · Skif 2.89  
+Ganador: curuza 51% · empate 18% · Skif 32%  
+Total: más de 6.5 goles 45% · menos 55%  
+Hándicap curuza: −1.5 35% · −2.5 22%  
 🔎 **Claves**  
-• Forma: hrk ✅✅❌➖✅ | Skif ❌❌✅✅➖  
-• Partidos: hrk 1190 | Skif 963  
+• Forma: curuza ➖❌➖❌❌ | Skif ✅➖❌❌❌  
+• Partidos: curuza 1192 | Skif 966  
 • Liga: World Cup A  
-• Unibet: 1 1.57 · X 3.65 · 2 4.35 (sin margen 56%/24%/20%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 4.35 (+12%) · Paf España 4.35 (+12%)  
+• Unibet: 1 1.64 · X 4.00 · 2 3.55 (sin margen 53%/22%/25%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.55 (+12%) · Paf España 3.55 (+12%)  
 
-## kirman vs curuza — 07/12 · 00:56
+## Kholys vs Skif — 07/12 · 01:20
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana curuza** @ **3.50** (Unibet) · prob 33% vs casas 25% · ventaja +15%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Skif** @ **3.75** (Unibet) · prob 30% vs casas 24% · ventaja +10%
 
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 94.429 partidos)  
-Goles esperados: kirman 3.27 · curuza 3.00  
-Ganador: kirman 49% · empate 18% · curuza 33%  
-Total: más de 6.5 goles 44% · menos 56%  
-Hándicap kirman: −1.5 31% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 94.451 partidos)  
+Goles esperados: Kholys 3.46 · Skif 2.78  
+Ganador: Kholys 53% · empate 18% · Skif 29%  
+Total: más de 6.5 goles 43% · menos 57%  
+Hándicap Kholys: −1.5 37% · −2.5 23%  
 🔎 **Claves**  
-• Forma: kirman ❌❌❌✅✅ | curuza ✅✅➖❌➖  
-• Partidos: kirman 1035 | curuza 1190  
+• Forma: Kholys ❌❌❌✅✅ | Skif ✅➖❌❌❌  
+• Partidos: Kholys 767 | Skif 966  
 • Liga: World Cup A  
-• Unibet: 1 1.60 · X 4.50 · 2 3.50 (sin margen 55%/20%/25%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.50 (+15%) · Paf España 3.50 (+15%)  
+• Unibet: 1 1.54 · X 4.60 · 2 3.75 (sin margen 57%/19%/24%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.75 (+11%) · Paf España 3.75 (+11%)  
 
