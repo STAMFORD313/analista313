@@ -1,6 +1,6 @@
 # 🏆 Champions·Europa · apuestas de valor
 
-Actualizado 06/12/2026 19:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 06/12/2026 20:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Viking FK vs Feyenoord Rotterdam — 08/12 · 18:45
 
