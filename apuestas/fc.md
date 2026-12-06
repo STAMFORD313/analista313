@@ -1,42 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 06/12/2026 09:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Radahn vs Dan_dragonio — 06/12 · 09:39
-
-👀 candidata · 🎮⚽ FC 27 · Volta World Cup B · **Gana Radahn** @ **1.43** (cuota justa (sin casa)) · prob 70% vs casas 70% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 93.653 partidos)  
-Goles esperados: Radahn 5.15 · Dan_dragonio 3.30  
-Ganador: Radahn 70% · empate 12% · Dan_dragonio 18%  
-Total: más de 8.5 goles 47% · menos 53%  
-Hándicap Radahn: −1.5 54% · −2.5 40%  
-🔎 **Claves**  
-• Forma: Radahn ✅✅✅✅✅ | Dan_dragonio ❌❌❌✅❌  
-• Partidos: Radahn 1373 | Dan_dragonio 2110  
-• Liga: Volta World Cup B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## vladl3n vs Legion — 06/12 · 09:48
-
-👀 candidata · 🎮⚽ FC 27 · Volta World Cup B · **Gana vladl3n** @ **1.40** (cuota justa (sin casa)) · prob 71% vs casas 71% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 93.603 partidos)  
-Goles esperados: vladl3n 4.66 · Legion 2.82  
-Ganador: vladl3n 71% · empate 13% · Legion 16%  
-Total: más de 7.5 goles 47% · menos 53%  
-Hándicap vladl3n: −1.5 54% · −2.5 40%  
-🔎 **Claves**  
-• Forma: vladl3n ➖✅❌✅➖ | Legion ✅❌❌➖✅  
-• Partidos: vladl3n 2053 | Legion 1788  
-• Liga: Volta World Cup B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+Actualizado 06/12/2026 09:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Radahn vs Legion — 06/12 · 10:06
 
@@ -126,5 +90,59 @@ Hándicap Radahn: −1.5 66% · −2.5 51%
 • Forma: Legion ❌➖✅❌❌ | Radahn ✅❌✅✅✅  
 • Partidos: Legion 1790 | Radahn 1371  
 • Liga: Volta World Cup B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## TikitakaMaster vs imagin — 06/12 · 11:18
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana TikitakaMaster** @ **1.45** (cuota justa (sin casa)) · prob 69% vs casas 69% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 93.677 partidos)  
+Goles esperados: TikitakaMaster 5.56 · imagin 3.67  
+Ganador: TikitakaMaster 69% · empate 12% · imagin 19%  
+Total: más de 9.5 goles 44% · menos 56%  
+Hándicap TikitakaMaster: −1.5 55% · −2.5 41%  
+🔎 **Claves**  
+• Forma: TikitakaMaster ✅✅✅✅➖ | imagin ❌❌❌❌✅  
+• Partidos: TikitakaMaster 1026 | imagin 588  
+• Liga: Champions League A 2x6  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Radahn vs Dan_dragonio — 06/12 · 11:29
+
+👀 candidata · 🎮⚽ FC 27 · Volta Europa League · **Gana Radahn** @ **1.38** (cuota justa (sin casa)) · prob 73% vs casas 73% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 93.677 partidos)  
+Goles esperados: Radahn 5.30 · Dan_dragonio 3.36  
+Ganador: Radahn 73% · empate 12% · Dan_dragonio 16%  
+Total: más de 8.5 goles 50% · menos 50%  
+Hándicap Radahn: −1.5 55% · −2.5 42%  
+🔎 **Claves**  
+• Forma: Radahn ✅✅✅✅✅ | Dan_dragonio ❌❌✅❌❌  
+• Partidos: Radahn 1375 | Dan_dragonio 2111  
+• Liga: Volta Europa League  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## vladl3n vs Legion — 06/12 · 11:38
+
+👀 candidata · 🎮⚽ FC 27 · Volta Europa League · **Gana vladl3n** @ **1.39** (cuota justa (sin casa)) · prob 72% vs casas 72% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 93.677 partidos)  
+Goles esperados: vladl3n 4.72 · Legion 2.90  
+Ganador: vladl3n 72% · empate 13% · Legion 15%  
+Total: más de 7.5 goles 49% · menos 51%  
+Hándicap vladl3n: −1.5 54% · −2.5 39%  
+🔎 **Claves**  
+• Forma: vladl3n ✅➖✅❌❌ | Legion ❌➖❌❌❌  
+• Partidos: vladl3n 2060 | Legion 1794  
+• Liga: Volta Europa League  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
