@@ -5545,15 +5545,18 @@
     "away": "Memphis Grizzlies",
     "txt": "Gana Portland Trail Blazers",
     "odds": 1.617,
-    "p": 0.65001
+    "p": 0.65001,
+    "ok": false,
+    "por": "ganó Memphis Grizzlies 102-88",
+    "clv": -0.032
    }
   ],
   "odds": 6.68,
   "p": 0.17261902163639997,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261205142108732839",
