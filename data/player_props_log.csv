@@ -40796,4 +40796,539 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-06,Go Ahead Eagles vs Twente,Mathis Suray,To score at least 3 goals,2.5,81.0,0.0123,0.0011,1,1.0,0
 2026-12-06,Go Ahead Eagles vs Twente,Tomas Galvez,To Score,0.5,10.5,0.0952,0.029,0,0.0,0
 2026-12-06,Go Ahead Eagles vs Twente,Victor Edvardsen,Player's shots on target,1.5,5.0,0.2,0.1168,1,1.0,0
+2026-12-06,Everton vs Fulham,James Garner,To Get a Card,0.5,3.4,0.2941,0.2366,1,0.0,0
+2026-12-06,Everton vs Fulham,Gonzalo García,To Score,0.5,2.9,0.3448,0.0394,0,0.0,0
+2026-12-06,Everton vs Fulham,Ryan Sessegnon,To Score,0.5,8.0,0.125,0.1288,1,0.0,0
+2026-12-06,Everton vs Fulham,Kiernan Dewsbury-Hall,Player's shots on target,0.5,1.6,0.625,0.4083,1,4.0,1
+2026-12-06,Everton vs Fulham,Harrison Armstrong,To Score,0.5,8.5,0.1176,0.0196,0,0.0,0
+2026-12-06,Everton vs Fulham,Harrison Armstrong,Player's shots on target,0.5,3.6,0.2778,0.0882,0,0.0,0
+2026-12-06,Everton vs Fulham,Jarrad Branthwaite,To Score,0.5,8.5,0.1176,0.032,1,0.0,0
+2026-12-06,Everton vs Fulham,Calvin Bassey,To Score,0.5,12.0,0.0833,0.0228,1,0.0,0
+2026-12-06,Everton vs Fulham,Kiernan Dewsbury-Hall,To Get a Card,0.5,3.8,0.2632,0.1345,1,0.0,0
+2026-12-06,Everton vs Fulham,Jack Grealish,Player's shots on target,0.5,1.98,0.5051,0.2946,1,0.0,0
+2026-12-06,Everton vs Fulham,Tyler Dibling,To Score,0.5,5.0,0.2,0.0633,1,0.0,0
+2026-12-06,Everton vs Fulham,Gonzalo García,To score at least 2 goals,1.5,12.0,0.0833,0.0008,0,0.0,0
+2026-12-06,Everton vs Fulham,James Garner,To give an assist,0.5,4.8,0.2083,0.0918,1,0.0,0
+2026-12-06,Everton vs Fulham,Gonzalo García,To Get a Card,0.5,4.7,0.2128,0.0209,0,0.0,0
+2026-12-06,Everton vs Fulham,Tyler Dibling,Player's shots on target,0.5,2.2,0.4545,0.2306,1,1.0,1
+2026-12-06,Everton vs Fulham,Rodrigo Muniz,Player's shots on target,1.5,3.4,0.2941,0.1407,1,1.0,0
+2026-12-06,Everton vs Fulham,Thierno Barry,To Get a Card,0.5,5.0,0.2,0.0762,1,0.0,0
+2026-12-06,Everton vs Fulham,James Garner,Player's shots on target,0.5,3.1,0.3226,0.2733,1,0.0,0
+2026-12-06,Everton vs Fulham,James Garner,To score at least 2 goals,1.5,67.0,0.0149,0.0011,1,0.0,0
+2026-12-06,Everton vs Fulham,Rodrigo Muniz,Player's shots on target,0.5,1.5,0.6667,0.4812,1,1.0,1
+2026-12-06,Everton vs Fulham,Jarrad Branthwaite,To Get a Card,0.5,3.6,0.2778,0.1238,1,0.0,0
+2026-12-06,Everton vs Fulham,Harrison Armstrong,To Get a Card,0.5,3.8,0.2632,0.0385,0,0.0,0
+2026-12-06,Everton vs Fulham,Rodrigo Muniz,To Score,0.5,3.3,0.303,0.2628,1,0.0,0
+2026-12-06,Everton vs Fulham,Thierno Barry,To score at least 2 goals,1.5,9.5,0.1053,0.04,1,1.0,0
+2026-12-06,Everton vs Fulham,Calvin Bassey,To Get a Card,0.5,3.3,0.303,0.1858,1,1.0,1
+2026-12-06,Everton vs Fulham,Shea Charles,To score at least 2 goals,1.5,71.0,0.0141,0.0041,1,0.0,0
+2026-12-06,Everton vs Fulham,Kiernan Dewsbury-Hall,To give an assist,0.5,4.5,0.2222,0.0915,1,0.0,0
+2026-12-06,Everton vs Fulham,Sander Berge,To Get a Card,0.5,3.8,0.2632,0.1223,1,0.0,0
+2026-12-06,Everton vs Fulham,Thierno Barry,To score at least 3 goals,2.5,41.0,0.0244,0.0041,1,1.0,0
+2026-12-06,Everton vs Fulham,Thierno Barry,To Score,0.5,2.55,0.3922,0.269,1,1.0,1
+2026-12-06,Everton vs Fulham,Shea Charles,To give an assist,0.5,9.0,0.1111,0.0586,1,1.0,1
+2026-12-06,Everton vs Fulham,Tyrique George,To Score,0.5,3.9,0.2564,0.0311,0,0.0,0
+2026-12-06,Everton vs Fulham,Tyrique George,Player's shots on target,1.5,4.6,0.2174,0.0063,0,0.0,0
+2026-12-06,Everton vs Fulham,Michael Keane,To score at least 2 goals,1.5,91.0,0.011,0.001,1,0.0,0
+2026-12-06,Everton vs Fulham,Calvin Bassey,To score at least 2 goals,1.5,141.0,0.0071,0.0003,1,0.0,0
+2026-12-06,Everton vs Fulham,Calvin Bassey,To give an assist,0.5,16.0,0.0625,0.015,1,0.0,0
+2026-12-06,Everton vs Fulham,Antonee Robinson,Player's shots on target,0.5,5.0,0.2,0.1016,1,0.0,0
+2026-12-06,Everton vs Fulham,Jake O'Brien,To give an assist,0.5,14.0,0.0714,0.0091,0,0.0,0
+2026-12-06,Everton vs Fulham,Hayden Hackney,Player's shots on target,1.5,5.4,0.1852,0.0802,1,0.0,0
+2026-12-06,Everton vs Fulham,Merlin Röhl,Player's shots on target,1.5,8.5,0.1176,0.0133,1,0.0,0
+2026-12-06,Everton vs Fulham,Gonzalo García,Player's shots on target,2.5,6.25,0.16,0.0002,0,0.0,0
+2026-12-06,Everton vs Fulham,Timothy Castagne,To give an assist,0.5,12.0,0.0833,0.0396,1,0.0,0
+2026-12-06,Everton vs Fulham,Jarrad Branthwaite,To give an assist,0.5,15.0,0.0667,0.0205,1,0.0,0
+2026-12-06,Everton vs Fulham,Vitaliy Mykolenko,To give an assist,0.5,11.0,0.0909,0.0539,1,0.0,0
+2026-12-06,Everton vs Fulham,Kenny Tete,To give an assist,0.5,12.0,0.0833,0.0097,0,0.0,0
+2026-12-06,Everton vs Fulham,Hayden Hackney,To Score,0.5,4.3,0.2326,0.0892,1,0.0,0
+2026-12-06,Everton vs Fulham,Michael Keane,To give an assist,0.5,14.0,0.0714,0.0403,1,0.0,0
+2026-12-06,Everton vs Fulham,Michael Keane,To Score,0.5,9.0,0.1111,0.0453,1,0.0,0
+2026-12-06,Everton vs Fulham,Tyler Dibling,Player's shots on target,1.5,6.75,0.1481,0.0289,1,1.0,0
+2026-12-06,Everton vs Fulham,Sander Berge,To score at least 2 goals,1.5,121.0,0.0083,0.0008,1,0.0,0
+2026-12-06,Everton vs Fulham,Alex Iwobi,To score at least 2 goals,1.5,46.0,0.0217,0.0005,0,0.0,0
+2026-12-06,Everton vs Fulham,Jake O'Brien,Player's shots on target,0.5,4.9,0.2041,0.0881,0,0.0,0
+2026-12-06,Everton vs Fulham,David Affengruber,To give an assist,0.5,15.0,0.0667,0.0302,1,0.0,0
+2026-12-06,Everton vs Fulham,Kenny Tete,Player's shots on target,0.5,5.0,0.2,0.0583,0,2.0,1
+2026-12-06,Everton vs Fulham,David Affengruber,Player's shots on target,0.5,5.2,0.1923,0.1134,1,0.0,0
+2026-12-06,Everton vs Fulham,Jack Grealish,Player's shots on target,1.5,5.6,0.1786,0.0484,1,0.0,0
+2026-12-06,Everton vs Fulham,Jake O'Brien,To score at least 2 goals,1.5,121.0,0.0083,0.0005,0,0.0,0
+2026-12-06,Everton vs Fulham,Alex Iwobi,Player's shots on target,1.5,7.5,0.1333,0.0068,0,0.0,0
+2026-12-06,Everton vs Fulham,Rodrigo Muniz,Player's shots on target,2.5,8.5,0.1176,0.029,1,1.0,0
+2026-12-06,Everton vs Fulham,Sander Berge,To give an assist,0.5,9.5,0.1053,0.0663,1,0.0,0
+2026-12-06,Everton vs Fulham,Antonee Robinson,To give an assist,0.5,8.5,0.1176,0.0678,1,0.0,0
+2026-12-06,Everton vs Fulham,Vitaliy Mykolenko,To score at least 2 goals,1.5,121.0,0.0083,0.0001,1,0.0,0
+2026-12-06,Everton vs Fulham,Timothy Castagne,Player's shots on target,0.5,5.0,0.2,0.1806,1,0.0,0
+2026-12-06,Everton vs Fulham,Harrison Armstrong,To give an assist,0.5,8.5,0.1176,0.0144,0,0.0,0
+2026-12-06,Everton vs Fulham,Vitaliy Mykolenko,To Score,0.5,11.5,0.087,0.0165,1,0.0,0
+2026-12-06,Everton vs Fulham,Calvin Bassey,Player's shots on target,0.5,5.0,0.2,0.1339,1,0.0,0
+2026-12-06,Everton vs Fulham,Antonee Robinson,To Get a Card,0.5,3.6,0.2778,0.1762,1,0.0,0
+2026-12-06,Everton vs Fulham,David Affengruber,To Score,0.5,12.5,0.08,0.0252,1,0.0,0
+2026-12-06,Everton vs Fulham,David Affengruber,To Get a Card,0.5,3.3,0.303,0.165,1,0.0,0
+2026-12-06,Everton vs Fulham,Kiernan Dewsbury-Hall,To Score,0.5,3.7,0.2703,0.1644,1,1.0,1
+2026-12-06,Everton vs Fulham,Hayden Hackney,To score at least 2 goals,1.5,29.0,0.0345,0.0041,1,0.0,0
+2026-12-06,Everton vs Fulham,Alex Iwobi,To Score,0.5,5.5,0.1818,0.032,0,0.0,0
+2026-12-06,Everton vs Fulham,Ryan Sessegnon,To score at least 2 goals,1.5,76.0,0.0132,0.0087,1,0.0,0
+2026-12-06,Everton vs Fulham,Merlin Röhl,To give an assist,0.5,5.75,0.1739,0.0232,1,0.0,0
+2026-12-06,Everton vs Fulham,Michael Keane,Player's shots on target,0.5,3.6,0.2778,0.1329,1,0.0,0
+2026-12-06,Everton vs Fulham,Harrison Armstrong,To score at least 2 goals,1.5,81.0,0.0123,0.0002,0,0.0,0
+2026-12-06,Everton vs Fulham,Shea Charles,To Get a Card,0.5,3.2,0.3125,0.1876,1,0.0,0
+2026-12-06,Everton vs Fulham,Thierno Barry,Player's shots on target,0.5,1.21,0.8264,0.5308,1,1.0,1
+2026-12-06,Everton vs Fulham,Timothy Castagne,To Get a Card,0.5,3.7,0.2703,0.1526,1,0.0,0
+2026-12-06,Everton vs Fulham,Alex Iwobi,To Get a Card,0.5,4.2,0.2381,0.025,0,0.0,0
+2026-12-06,Everton vs Fulham,Jake O'Brien,To Score,0.5,12.0,0.0833,0.0306,0,0.0,0
+2026-12-06,Everton vs Fulham,Tyler Dibling,To give an assist,0.5,5.75,0.1739,0.0542,1,0.0,0
+2026-12-06,Everton vs Fulham,Shea Charles,To Score,0.5,7.5,0.1333,0.0896,1,0.0,0
+2026-12-06,Everton vs Fulham,Alex Iwobi,Player's shots on target,0.5,2.33,0.4292,0.1144,0,0.0,0
+2026-12-06,Everton vs Fulham,Antonee Robinson,To Score,0.5,11.5,0.087,0.0326,1,0.0,0
+2026-12-06,Everton vs Fulham,Merlin Röhl,To Get a Card,0.5,3.7,0.2703,0.1113,1,0.0,0
+2026-12-06,Everton vs Fulham,Hayden Hackney,To Get a Card,0.5,3.6,0.2778,0.1007,1,0.0,0
+2026-12-06,Everton vs Fulham,Tyrique George,Player's shots on target,0.5,1.76,0.5682,0.11,0,0.0,0
+2026-12-06,Everton vs Fulham,Jack Grealish,To Score,0.5,4.5,0.2222,0.082,1,0.0,0
+2026-12-06,Everton vs Fulham,Tyrique George,To Get a Card,0.5,4.3,0.2326,0.0307,0,0.0,0
+2026-12-06,Everton vs Fulham,Thierno Barry,Player's shots on target,1.5,2.35,0.4255,0.1758,1,1.0,0
+2026-12-06,Everton vs Fulham,Timothy Castagne,To Score,0.5,12.0,0.0833,0.0166,1,0.0,0
+2026-12-06,Everton vs Fulham,Kenny Tete,To Get a Card,0.5,3.3,0.303,0.0303,0,0.0,0
+2026-12-06,Everton vs Fulham,Jarrad Branthwaite,Player's shots on target,0.5,3.6,0.2778,0.1732,1,0.0,0
+2026-12-06,Everton vs Fulham,Merlin Röhl,Player's shots on target,0.5,2.5,0.4,0.1585,1,0.0,0
+2026-12-06,Everton vs Fulham,Jarrad Branthwaite,To score at least 2 goals,1.5,91.0,0.011,0.0005,1,0.0,0
+2026-12-06,Everton vs Fulham,Kenny Tete,To Score,0.5,12.5,0.08,0.0206,0,1.0,1
+2026-12-06,Everton vs Fulham,Jack Grealish,To Get a Card,0.5,3.7,0.2703,0.1894,1,0.0,0
+2026-12-06,Everton vs Fulham,Ryan Sessegnon,Player's shots on target,0.5,3.4,0.2941,0.3197,1,1.0,1
+2026-12-06,Everton vs Fulham,Thierno Barry,To give an assist,0.5,5.0,0.2,0.0944,1,0.0,0
+2026-12-06,Everton vs Fulham,Sander Berge,To Score,0.5,12.0,0.0833,0.04,1,0.0,0
+2026-12-06,Everton vs Fulham,Tyler Dibling,To score at least 2 goals,1.5,35.0,0.0286,0.002,1,0.0,0
+2026-12-06,Everton vs Fulham,Vitaliy Mykolenko,Player's shots on target,0.5,4.8,0.2083,0.088,1,0.0,0
+2026-12-06,Everton vs Fulham,Merlin Röhl,To Score,0.5,6.0,0.1667,0.0406,1,0.0,0
+2026-12-06,Everton vs Fulham,Kiernan Dewsbury-Hall,To score at least 2 goals,1.5,20.0,0.05,0.0143,1,1.0,0
+2026-12-06,Everton vs Fulham,Michael Keane,To Get a Card,0.5,3.7,0.2703,0.116,1,0.0,0
+2026-12-06,Everton vs Fulham,Kiernan Dewsbury-Hall,Player's shots on target,1.5,3.8,0.2632,0.0978,1,4.0,1
+2026-12-06,Everton vs Fulham,Merlin Röhl,To score at least 2 goals,1.5,51.0,0.0196,0.0008,1,0.0,0
+2026-12-06,Everton vs Fulham,Gonzalo García,Player's shots on target,0.5,1.34,0.7463,0.0994,0,0.0,0
+2026-12-06,Everton vs Fulham,Hayden Hackney,Player's shots on target,0.5,1.94,0.5155,0.3728,1,0.0,0
+2026-12-06,Everton vs Fulham,Rodrigo Muniz,To score at least 3 goals,2.5,81.0,0.0123,0.0038,1,0.0,0
+2026-12-06,Everton vs Fulham,Shea Charles,Player's shots on target,0.5,3.0,0.3333,0.3244,1,0.0,0
+2026-12-06,Everton vs Fulham,Thierno Barry,Player's shots on target,2.5,4.6,0.2174,0.0414,1,1.0,0
+2026-12-06,Everton vs Fulham,Ryan Sessegnon,To give an assist,0.5,6.0,0.1667,0.0644,1,0.0,0
+2026-12-06,Everton vs Fulham,Vitaliy Mykolenko,To Get a Card,0.5,4.9,0.2041,0.1993,1,0.0,0
+2026-12-06,Everton vs Fulham,Alex Iwobi,To give an assist,0.5,4.7,0.2128,0.014,0,0.0,0
+2026-12-06,Everton vs Fulham,Hayden Hackney,To give an assist,0.5,5.75,0.1739,0.123,1,0.0,0
+2026-12-06,Everton vs Fulham,Rodrigo Muniz,To give an assist,0.5,5.6,0.1786,0.0482,1,1.0,1
+2026-12-06,Everton vs Fulham,Jack Grealish,To give an assist,0.5,4.0,0.25,0.1178,1,0.0,0
+2026-12-06,Everton vs Fulham,Gonzalo García,Player's shots on target,1.5,2.8,0.3571,0.0051,0,0.0,0
+2026-12-06,Everton vs Fulham,Sander Berge,Player's shots on target,0.5,4.8,0.2083,0.2067,1,0.0,0
+2026-12-06,Everton vs Fulham,Jack Grealish,To score at least 2 goals,1.5,30.0,0.0333,0.0035,1,0.0,0
+2026-12-06,Everton vs Fulham,Tyrique George,To score at least 2 goals,1.5,23.0,0.0435,0.0005,0,0.0,0
+2026-12-06,Everton vs Fulham,Ryan Sessegnon,To Get a Card,0.5,3.3,0.303,0.1406,1,0.0,0
+2026-12-06,Everton vs Fulham,Tyrique George,To give an assist,0.5,5.5,0.1818,0.0102,0,0.0,0
+2026-12-06,Everton vs Fulham,Rodrigo Muniz,To Get a Card,0.5,4.0,0.25,0.1208,1,1.0,1
+2026-12-06,Everton vs Fulham,Rodrigo Muniz,To score at least 2 goals,1.5,15.0,0.0667,0.038,1,0.0,0
+2026-12-06,Everton vs Fulham,Gonzalo García,To score at least 3 goals,2.5,56.0,0.0179,0.0,0,0.0,0
+2026-12-06,Everton vs Fulham,James Garner,To Score,0.5,7.5,0.1333,0.0465,1,0.0,0
+2026-12-06,Everton vs Fulham,Jake O'Brien,To Get a Card,0.5,4.1,0.2439,0.039,0,0.0,0
+2026-12-06,Everton vs Fulham,Kiernan Dewsbury-Hall,To score at least 3 goals,2.5,101.0,0.0099,0.0008,1,1.0,0
+2026-12-06,Everton vs Fulham,Tyler Dibling,To Get a Card,0.5,4.0,0.25,0.1096,1,1.0,1
+2026-12-06,Everton vs Fulham,Gonzalo García,To give an assist,0.5,6.1,0.1639,0.0134,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Nilson Angulo,Player's shots on target,0.5,1.75,0.5714,0.1231,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Tino Livramento,To Score,0.5,10.0,0.1,0.0174,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Chemsdine Talbi,To score at least 2 goals,1.5,41.0,0.0244,0.0051,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Jacob Murphy,To Get a Card,0.5,4.0,0.25,0.0409,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Yoane Wissa,To Score,0.5,2.55,0.3922,0.0419,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,William Osula,To give an assist,0.5,4.2,0.2381,0.0976,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Chemsdine Talbi,Player's shots on target,0.5,2.2,0.4545,0.2794,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Amar Dedic,Player's shots on target,0.5,4.0,0.25,0.0585,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Wilson Isidor,To give an assist,0.5,5.1,0.1961,0.039,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Tino Livramento,To Get a Card,0.5,4.1,0.2439,0.1248,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Chemsdine Talbi,To Get a Card,0.5,3.1,0.3226,0.0775,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Lewis Hall,To give an assist,0.5,7.0,0.1429,0.0535,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Noah Sadiki,To Score,0.5,13.0,0.0769,0.0576,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Jacob Ramsey,To score at least 2 goals,1.5,31.0,0.0323,0.0057,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Anthony Elanga,To score at least 2 goals,1.5,20.0,0.05,0.0096,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Nico Gonzalez,To give an assist,0.5,7.5,0.1333,0.0159,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Malick Thiaw,To score at least 2 goals,1.5,91.0,0.011,0.0026,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Nilson Angulo,To give an assist,0.5,5.75,0.1739,0.0247,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Dan Burn,Player's shots on target,0.5,4.2,0.2381,0.1725,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Chemsdine Talbi,To give an assist,0.5,5.5,0.1818,0.0572,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Malick Fofana,To Score,0.5,5.1,0.1961,0.0303,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,William Osula,To Score,0.5,2.75,0.3636,0.2104,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Joe Willock,To give an assist,0.5,5.2,0.1923,0.1059,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Wilson Isidor,To score at least 2 goals,1.5,16.0,0.0625,0.021,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Nico Gonzalez,To Score,0.5,9.5,0.1053,0.0219,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Kevin Danso,To Score,0.5,13.0,0.0769,0.0164,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Reinildo Mandava,To Score,0.5,13.0,0.0769,0.0155,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Chemsdine Talbi,To Score,0.5,5.4,0.1852,0.0991,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Dan Burn,To Score,0.5,9.5,0.1053,0.042,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Wilson Isidor,To Score,0.5,3.4,0.2941,0.1977,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Joe Willock,To Get a Card,0.5,2.8,0.3571,0.1231,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Nico Gonzalez,To score at least 2 goals,1.5,101.0,0.0099,0.0002,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Nilson Angulo,Player's shots on target,1.5,4.5,0.2222,0.0079,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Joe Willock,Player's shots on target,1.5,6.25,0.16,0.0639,1,1.0,0
+2026-12-06,Newcastle vs Sunderland,Malick Fofana,Player's shots on target,1.5,5.75,0.1739,0.009,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Nico Gonzalez,Player's shots on target,0.5,4.3,0.2326,0.0584,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Jacob Ramsey,Player's shots on target,1.5,6.5,0.1538,0.0291,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Anthony Elanga,Player's shots on target,1.5,4.5,0.2222,0.0641,1,1.0,0
+2026-12-06,Newcastle vs Sunderland,Trai Hume,Player's shots on target,1.5,9.0,0.1111,0.0211,1,1.0,0
+2026-12-06,Newcastle vs Sunderland,Wilson Isidor,Player's shots on target,2.5,8.5,0.1176,0.0262,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,William Osula,Player's shots on target,2.5,6.4,0.1562,0.0131,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Luke O'Nien,To give an assist,0.5,13.0,0.0769,0.0351,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Reinildo Mandava,To give an assist,0.5,14.0,0.0714,0.0251,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Tino Livramento,To give an assist,0.5,11.0,0.0909,0.0338,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Jacob Murphy,Player's shots on target,0.5,1.85,0.5405,0.0864,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Tino Livramento,To score at least 2 goals,1.5,121.0,0.0083,0.0002,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Nilson Angulo,To score at least 3 goals,2.5,151.0,0.0066,0.0,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Lewis Hall,To score at least 2 goals,1.5,121.0,0.0083,0.001,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Wilson Isidor,To score at least 3 goals,2.5,81.0,0.0123,0.0015,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Jacob Murphy,To score at least 3 goals,2.5,121.0,0.0083,0.0,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Malick Thiaw,To give an assist,0.5,13.0,0.0769,0.0486,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Kevin Danso,Player's shots on target,0.5,5.2,0.1923,0.1249,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Noah Sadiki,To give an assist,0.5,18.0,0.0556,0.0448,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Dan Burn,To give an assist,0.5,13.0,0.0769,0.0401,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Dan Burn,To score at least 2 goals,1.5,111.0,0.009,0.0009,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Lewis Miley,To score at least 2 goals,1.5,91.0,0.011,0.0021,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Harvey Barnes,Player's shots on target,2.5,8.5,0.1176,0.0446,1,1.0,0
+2026-12-06,Newcastle vs Sunderland,Tino Livramento,Player's shots on target,0.5,4.5,0.2222,0.0731,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Yoane Wissa,Player's shots on target,2.5,6.0,0.1667,0.0004,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Kevin Danso,To give an assist,0.5,18.0,0.0556,0.0175,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Jacob Murphy,Player's shots on target,1.5,5.0,0.2,0.0038,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Lewis Miley,To give an assist,0.5,8.0,0.125,0.0843,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Trai Hume,To give an assist,0.5,10.0,0.1,0.0755,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Nordi Mukiele,To give an assist,0.5,15.0,0.0667,0.0659,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Jacob Ramsey,To give an assist,0.5,6.1,0.1639,0.1084,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Anthony Elanga,To score at least 3 goals,2.5,111.0,0.009,0.0005,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Lewis Hall,To Score,0.5,9.5,0.1053,0.044,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Malick Fofana,Player's shots on target,0.5,2.0,0.5,0.1313,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Jacob Ramsey,Player's shots on target,0.5,2.18,0.4587,0.2315,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Nilson Angulo,To Get a Card,0.5,2.2,0.4545,0.0401,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Dan Burn,To Get a Card,0.5,2.7,0.3704,0.2245,1,1.0,1
+2026-12-06,Newcastle vs Sunderland,Noah Sadiki,To Get a Card,0.5,2.8,0.3571,0.1564,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Harvey Barnes,Player's shots on target,0.5,1.46,0.6849,0.5415,1,1.0,1
+2026-12-06,Newcastle vs Sunderland,Yoane Wissa,To score at least 2 goals,1.5,9.5,0.1053,0.0009,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Lewis Miley,To Score,0.5,9.0,0.1111,0.064,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Malick Thiaw,To Score,0.5,8.5,0.1176,0.0713,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Nordi Mukiele,Player's shots on target,0.5,4.5,0.2222,0.1461,1,2.0,1
+2026-12-06,Newcastle vs Sunderland,Reinildo Mandava,Player's shots on target,0.5,5.0,0.2,0.0838,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Nilson Angulo,To Score,0.5,4.4,0.2273,0.0316,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Amar Dedic,To Score,0.5,10.0,0.1,0.0176,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Malick Fofana,To Get a Card,0.5,3.0,0.3333,0.0219,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Lewis Hall,Player's shots on target,0.5,4.1,0.2439,0.1965,1,1.0,1
+2026-12-06,Newcastle vs Sunderland,Nico Gonzalez,To Get a Card,0.5,2.8,0.3571,0.0511,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Jacob Murphy,To Score,0.5,4.0,0.25,0.0364,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Yoane Wissa,Player's shots on target,0.5,1.3,0.7692,0.1325,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Luke O'Nien,To Get a Card,0.5,2.5,0.4,0.1519,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Yoane Wissa,To give an assist,0.5,4.1,0.2439,0.0246,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,William Osula,Player's shots on target,0.5,1.34,0.7463,0.3827,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Trai Hume,To score at least 2 goals,1.5,56.0,0.0179,0.0023,1,1.0,0
+2026-12-06,Newcastle vs Sunderland,Trai Hume,To Score,0.5,6.5,0.1538,0.0668,1,1.0,1
+2026-12-06,Newcastle vs Sunderland,Lewis Hall,To Get a Card,0.5,3.4,0.2941,0.1548,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Anthony Elanga,To give an assist,0.5,4.2,0.2381,0.1013,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Harvey Barnes,To give an assist,0.5,4.4,0.2273,0.1278,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Harvey Barnes,To score at least 3 goals,2.5,76.0,0.0132,0.004,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,William Osula,Player's shots on target,1.5,2.8,0.3571,0.0849,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Yoane Wissa,To score at least 3 goals,2.5,46.0,0.0217,0.0,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Nordi Mukiele,To Score,0.5,13.0,0.0769,0.0439,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Joe Willock,Player's shots on target,0.5,2.1,0.4762,0.3355,1,1.0,1
+2026-12-06,Newcastle vs Sunderland,Yoane Wissa,To Get a Card,0.5,3.6,0.2778,0.0617,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Anthony Elanga,To Score,0.5,3.7,0.2703,0.1353,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Malick Thiaw,To Get a Card,0.5,3.5,0.2857,0.1269,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Jacob Murphy,To score at least 2 goals,1.5,21.0,0.0476,0.0007,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Nordi Mukiele,To Get a Card,0.5,2.8,0.3571,0.1584,1,1.0,1
+2026-12-06,Newcastle vs Sunderland,Harvey Barnes,To Score,0.5,3.2,0.3125,0.2679,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Harvey Barnes,Player's shots on target,1.5,3.35,0.2985,0.184,1,1.0,0
+2026-12-06,Newcastle vs Sunderland,Kevin Danso,To Get a Card,0.5,3.0,0.3333,0.2229,1,1.0,1
+2026-12-06,Newcastle vs Sunderland,Harvey Barnes,To Get a Card,0.5,4.0,0.25,0.0983,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Wilson Isidor,To Get a Card,0.5,2.9,0.3448,0.0853,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Malick Fofana,To score at least 2 goals,1.5,35.0,0.0286,0.0005,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Luke O'Nien,Player's shots on target,0.5,5.2,0.1923,0.0848,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Trai Hume,Player's shots on target,0.5,2.6,0.3846,0.1984,1,1.0,1
+2026-12-06,Newcastle vs Sunderland,Joe Willock,To Score,0.5,4.5,0.2222,0.0915,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Malick Thiaw,Player's shots on target,0.5,3.7,0.2703,0.2091,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Lewis Miley,Player's shots on target,0.5,4.0,0.25,0.2183,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Yoane Wissa,Player's shots on target,1.5,2.7,0.3704,0.0092,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Nilson Angulo,To score at least 2 goals,1.5,29.0,0.0345,0.0005,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Wilson Isidor,Player's shots on target,0.5,1.47,0.6803,0.4674,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Trai Hume,To Get a Card,0.5,2.5,0.4,0.2225,1,1.0,1
+2026-12-06,Newcastle vs Sunderland,Reinildo Mandava,To Get a Card,0.5,2.35,0.4255,0.1636,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Amar Dedic,To Get a Card,0.5,3.3,0.303,0.0431,0,1.0,1
+2026-12-06,Newcastle vs Sunderland,William Osula,To score at least 2 goals,1.5,10.5,0.0952,0.0239,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Noah Sadiki,Player's shots on target,0.5,4.9,0.2041,0.2172,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Lewis Miley,To Get a Card,0.5,3.5,0.2857,0.1169,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Jacob Murphy,To give an assist,0.5,4.0,0.25,0.0288,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Wilson Isidor,Player's shots on target,1.5,3.3,0.303,0.1319,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Joe Willock,To score at least 2 goals,1.5,30.0,0.0333,0.0043,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,William Osula,To Get a Card,0.5,3.4,0.2941,0.123,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Amar Dedic,To give an assist,0.5,5.8,0.1724,0.0291,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Malick Fofana,To give an assist,0.5,5.5,0.1818,0.0117,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Luke O'Nien,To Score,0.5,14.0,0.0714,0.0198,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Jacob Ramsey,To Score,0.5,4.7,0.2128,0.1051,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Anthony Elanga,To Get a Card,0.5,3.4,0.2941,0.1317,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,William Osula,To score at least 3 goals,2.5,51.0,0.0196,0.0018,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Jacob Ramsey,To Get a Card,0.5,3.3,0.303,0.2372,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Harvey Barnes,To score at least 2 goals,1.5,14.0,0.0714,0.0396,1,0.0,0
+2026-12-06,Newcastle vs Sunderland,Anthony Elanga,Player's shots on target,0.5,1.74,0.5747,0.336,1,1.0,1
+2026-12-06,Troyes vs Lyon,Dermane Karim,Player's shots on target,0.5,2.2,0.4545,0.1413,1,0.0,0
+2026-12-06,Troyes vs Lyon,Renaud Ripart,To Score,0.5,3.0,0.3333,0.0552,0,0.0,0
+2026-12-06,Troyes vs Lyon,Kandet Diawara,To Score,0.5,3.5,0.2857,0.1239,1,0.0,0
+2026-12-06,Troyes vs Lyon,Corentin Tolisso,To score at least 3 goals,2.5,71.0,0.0141,0.0024,1,0.0,0
+2026-12-06,Troyes vs Lyon,Antoine Mille,Player's shots on target,0.5,3.1,0.3226,0.3397,1,1.0,1
+2026-12-06,Troyes vs Lyon,Merwan Ifnaoui,To Get a Card,0.5,7.0,0.1429,0.0796,1,0.0,0
+2026-12-06,Troyes vs Lyon,Merwan Ifnaoui,To Score,0.5,5.5,0.1818,0.0882,1,0.0,0
+2026-12-06,Troyes vs Lyon,Renaud Ripart,To score at least 2 goals,1.5,13.0,0.0769,0.0016,0,0.0,0
+2026-12-06,Troyes vs Lyon,Antoine Mille,To give an assist,0.5,5.3,0.1887,0.1088,1,0.0,0
+2026-12-06,Troyes vs Lyon,Khalis Merah,Player's shots on target,1.5,4.5,0.2222,0.0208,1,0.0,0
+2026-12-06,Troyes vs Lyon,Corentin Tolisso,Player's shots on target,1.5,3.2,0.3125,0.1831,1,0.0,0
+2026-12-06,Troyes vs Lyon,Khalis Merah,To Score,0.5,3.4,0.2941,0.08,1,0.0,0
+2026-12-06,Troyes vs Lyon,Adrien Monfray,To Get a Card,0.5,3.4,0.2941,0.1364,1,0.0,0
+2026-12-06,Troyes vs Lyon,Ruben Kluivert,To score at least 2 goals,1.5,91.0,0.011,0.0003,0,0.0,0
+2026-12-06,Troyes vs Lyon,Ernest Nuamah,To Score,0.5,2.9,0.3448,0.2102,1,0.0,0
+2026-12-06,Troyes vs Lyon,Tanner Tessmann,Player's shots on target,0.5,3.2,0.3125,0.2629,1,0.0,0
+2026-12-06,Troyes vs Lyon,Adrien Monfray,Player's shots on target,0.5,4.8,0.2083,0.1467,1,0.0,0
+2026-12-06,Troyes vs Lyon,Felix Bacher,To Get a Card,0.5,4.0,0.25,0.1117,1,0.0,0
+2026-12-06,Troyes vs Lyon,Timothe Nkada,Player's shots on target,1.5,3.9,0.2564,0.1078,1,0.0,0
+2026-12-06,Troyes vs Lyon,Noah Nartey,Player's shots on target,0.5,2.08,0.4808,0.0925,0,0.0,0
+2026-12-06,Troyes vs Lyon,Keito Nakamura,Player's shots on target,1.5,3.1,0.3226,0.2003,1,0.0,0
+2026-12-06,Troyes vs Lyon,Zachary Athekame,To Score,0.5,7.5,0.1333,0.0739,1,0.0,0
+2026-12-06,Troyes vs Lyon,Tanner Tessmann,To score at least 2 goals,1.5,56.0,0.0179,0.0031,1,0.0,0
+2026-12-06,Troyes vs Lyon,Ernest Nuamah,Player's shots on target,2.5,9.0,0.1111,0.0411,1,0.0,0
+2026-12-06,Troyes vs Lyon,Corentin Tolisso,To Score,0.5,3.1,0.3226,0.2274,1,0.0,0
+2026-12-06,Troyes vs Lyon,Mouhamed Diop,To Score,0.5,7.5,0.1333,0.1159,1,0.0,0
+2026-12-06,Troyes vs Lyon,Corentin Tolisso,To give an assist,0.5,3.4,0.2941,0.1385,1,1.0,1
+2026-12-06,Troyes vs Lyon,Renaud Ripart,To Get a Card,0.5,2.8,0.3571,0.0316,0,0.0,0
+2026-12-06,Troyes vs Lyon,Dermane Karim,To give an assist,0.5,5.5,0.1818,0.0353,1,0.0,0
+2026-12-06,Troyes vs Lyon,Kail Boudache,Player's shots on target,1.5,4.3,0.2326,0.0055,0,0.0,0
+2026-12-06,Troyes vs Lyon,Mouhamed Diop,To Get a Card,0.5,5.8,0.1724,0.104,1,0.0,0
+2026-12-06,Troyes vs Lyon,Keito Nakamura,To give an assist,0.5,4.0,0.25,0.091,1,1.0,1
+2026-12-06,Troyes vs Lyon,Merwan Ifnaoui,Player's shots on target,0.5,2.5,0.4,0.2432,1,0.0,0
+2026-12-06,Troyes vs Lyon,Khalis Merah,Player's shots on target,0.5,1.8,0.5556,0.1969,1,0.0,0
+2026-12-06,Troyes vs Lyon,Moussa Niakhaté,To Get a Card,0.5,3.6,0.2778,0.1533,1,0.0,0
+2026-12-06,Troyes vs Lyon,Ismael Boura,To Get a Card,0.5,4.0,0.25,0.1961,1,0.0,0
+2026-12-06,Troyes vs Lyon,Zachary Athekame,To Get a Card,0.5,3.8,0.2632,0.1452,1,1.0,1
+2026-12-06,Troyes vs Lyon,Dermane Karim,To Score,0.5,5.0,0.2,0.0284,1,0.0,0
+2026-12-06,Troyes vs Lyon,Adrien Monfray,To Score,0.5,11.5,0.087,0.0135,1,0.0,0
+2026-12-06,Troyes vs Lyon,Timothe Nkada,To Get a Card,0.5,4.8,0.2083,0.112,1,0.0,0
+2026-12-06,Troyes vs Lyon,Ernest Nuamah,To give an assist,0.5,4.4,0.2273,0.0762,1,0.0,0
+2026-12-06,Troyes vs Lyon,Lucas Maronnier,To Get a Card,0.5,3.1,0.3226,0.1476,1,0.0,0
+2026-12-06,Troyes vs Lyon,Tanner Tessmann,To give an assist,0.5,6.5,0.1538,0.0703,1,0.0,0
+2026-12-06,Troyes vs Lyon,Zachary Athekame,To score at least 2 goals,1.5,76.0,0.0132,0.0028,1,0.0,0
+2026-12-06,Troyes vs Lyon,Kandet Diawara,Player's shots on target,1.5,4.0,0.25,0.0914,1,0.0,0
+2026-12-06,Troyes vs Lyon,Noah Nartey,To give an assist,0.5,3.5,0.2857,0.0152,0,0.0,0
+2026-12-06,Troyes vs Lyon,Ruben Kluivert,To Score,0.5,8.5,0.1176,0.0232,0,0.0,0
+2026-12-06,Troyes vs Lyon,Dermane Karim,To Get a Card,0.5,3.5,0.2857,0.1468,1,1.0,1
+2026-12-06,Troyes vs Lyon,Timothe Nkada,To give an assist,0.5,4.3,0.2326,0.0852,1,0.0,0
+2026-12-06,Troyes vs Lyon,Corentin Tolisso,To score at least 2 goals,1.5,15.0,0.0667,0.0281,1,0.0,0
+2026-12-06,Troyes vs Lyon,Kail Boudache,To give an assist,0.5,6.5,0.1538,0.0097,0,0.0,0
+2026-12-06,Troyes vs Lyon,Kandet Diawara,To Get a Card,0.5,4.1,0.2439,0.0903,1,0.0,0
+2026-12-06,Troyes vs Lyon,Ernest Nuamah,To score at least 3 goals,2.5,61.0,0.0164,0.0018,1,0.0,0
+2026-12-06,Troyes vs Lyon,Anis Ouzenadji,To give an assist,0.5,7.0,0.1429,0.0332,0,1.0,1
+2026-12-06,Troyes vs Lyon,Noah Nartey,To Score,0.5,4.0,0.25,0.0409,0,0.0,0
+2026-12-06,Troyes vs Lyon,Renaud Ripart,Player's shots on target,0.5,1.5,0.6667,0.1758,0,0.0,0
+2026-12-06,Troyes vs Lyon,Antoine Mille,To Get a Card,0.5,3.2,0.3125,0.1752,1,0.0,0
+2026-12-06,Troyes vs Lyon,Kandet Diawara,To give an assist,0.5,7.5,0.1333,0.1512,1,0.0,0
+2026-12-06,Troyes vs Lyon,Khalis Merah,To score at least 2 goals,1.5,16.0,0.0625,0.0033,1,0.0,0
+2026-12-06,Troyes vs Lyon,Keito Nakamura,To score at least 2 goals,1.5,12.5,0.08,0.029,1,0.0,0
+2026-12-06,Troyes vs Lyon,Felix Bacher,To score at least 2 goals,1.5,76.0,0.0132,0.0013,1,0.0,0
+2026-12-06,Troyes vs Lyon,Dermane Karim,Player's shots on target,1.5,6.75,0.1481,0.0105,1,0.0,0
+2026-12-06,Troyes vs Lyon,Keito Nakamura,To Get a Card,0.5,4.7,0.2128,0.1415,1,0.0,0
+2026-12-06,Troyes vs Lyon,Corentin Tolisso,Player's shots on target,2.5,8.0,0.125,0.0442,1,0.0,0
+2026-12-06,Troyes vs Lyon,Anis Ouzenadji,Player's shots on target,0.5,3.7,0.2703,0.0631,0,0.0,0
+2026-12-06,Troyes vs Lyon,Timothe Nkada,Player's shots on target,0.5,1.65,0.6061,0.4268,1,0.0,0
+2026-12-06,Troyes vs Lyon,Lucas Maronnier,Player's shots on target,0.5,5.0,0.2,0.1205,1,1.0,1
+2026-12-06,Troyes vs Lyon,Felix Bacher,To Score,0.5,8.0,0.125,0.0497,1,0.0,0
+2026-12-06,Troyes vs Lyon,Zachary Athekame,Player's shots on target,0.5,3.5,0.2857,0.2408,1,1.0,1
+2026-12-06,Troyes vs Lyon,Nicolás Tagliafico,Player's shots on target,0.5,4.0,0.25,0.0674,0,0.0,0
+2026-12-06,Troyes vs Lyon,Khalis Merah,To Get a Card,0.5,5.0,0.2,0.0793,1,0.0,0
+2026-12-06,Troyes vs Lyon,Ismael Boura,To Score,0.5,8.5,0.1176,0.0509,1,0.0,0
+2026-12-06,Troyes vs Lyon,Keito Nakamura,Player's shots on target,0.5,1.5,0.6667,0.5619,1,0.0,0
+2026-12-06,Troyes vs Lyon,Tanner Tessmann,To Get a Card,0.5,4.2,0.2381,0.1082,1,0.0,0
+2026-12-06,Troyes vs Lyon,Merwan Ifnaoui,Player's shots on target,1.5,9.0,0.1111,0.0323,1,0.0,0
+2026-12-06,Troyes vs Lyon,Corentin Tolisso,Player's shots on target,0.5,1.53,0.6536,0.5404,1,0.0,0
+2026-12-06,Troyes vs Lyon,Merwan Ifnaoui,To give an assist,0.5,6.5,0.1538,0.0704,1,0.0,0
+2026-12-06,Troyes vs Lyon,Lucas Maronnier,To Score,0.5,12.0,0.0833,0.0377,1,1.0,1
+2026-12-06,Troyes vs Lyon,Kail Boudache,Player's shots on target,0.5,1.78,0.5618,0.1032,0,0.0,0
+2026-12-06,Troyes vs Lyon,Kandet Diawara,Player's shots on target,0.5,1.7,0.5882,0.3958,1,0.0,0
+2026-12-06,Troyes vs Lyon,Moussa Niakhaté,To score at least 2 goals,1.5,81.0,0.0123,0.0002,1,0.0,0
+2026-12-06,Troyes vs Lyon,Nicolás Tagliafico,To Score,0.5,8.5,0.1176,0.0214,0,0.0,0
+2026-12-06,Troyes vs Lyon,Anis Ouzenadji,To Get a Card,0.5,2.7,0.3704,0.0295,0,0.0,0
+2026-12-06,Troyes vs Lyon,Ernest Nuamah,Player's shots on target,1.5,3.4,0.2941,0.1749,1,0.0,0
+2026-12-06,Troyes vs Lyon,Anis Ouzenadji,To Score,0.5,8.5,0.1176,0.0259,0,0.0,0
+2026-12-06,Troyes vs Lyon,Noah Nartey,To Get a Card,0.5,4.0,0.25,0.0316,0,0.0,0
+2026-12-06,Troyes vs Lyon,Merwan Ifnaoui,To score at least 2 goals,1.5,41.0,0.0244,0.004,1,0.0,0
+2026-12-06,Troyes vs Lyon,Moussa Niakhaté,To Score,0.5,8.5,0.1176,0.0194,1,0.0,0
+2026-12-06,Troyes vs Lyon,Ernest Nuamah,To score at least 2 goals,1.5,13.0,0.0769,0.0238,1,0.0,0
+2026-12-06,Troyes vs Lyon,Zachary Athekame,To give an assist,0.5,6.75,0.1481,0.0974,1,0.0,0
+2026-12-06,Troyes vs Lyon,Keito Nakamura,Player's shots on target,2.5,7.5,0.1333,0.0511,1,0.0,0
+2026-12-06,Troyes vs Lyon,Noah Nartey,Player's shots on target,1.5,6.0,0.1667,0.0044,0,0.0,0
+2026-12-06,Troyes vs Lyon,Timothe Nkada,To score at least 2 goals,1.5,18.0,0.0556,0.0194,1,0.0,0
+2026-12-06,Troyes vs Lyon,Kail Boudache,To Get a Card,0.5,3.8,0.2632,0.0511,0,0.0,0
+2026-12-06,Troyes vs Lyon,Ruben Kluivert,Player's shots on target,0.5,4.0,0.25,0.0693,0,0.0,0
+2026-12-06,Troyes vs Lyon,Keito Nakamura,To Score,0.5,2.9,0.3448,0.2308,1,0.0,0
+2026-12-06,Troyes vs Lyon,Ismael Boura,Player's shots on target,0.5,4.1,0.2439,0.1485,1,0.0,0
+2026-12-06,Troyes vs Lyon,Kail Boudache,To score at least 2 goals,1.5,17.0,0.0588,0.0003,0,0.0,0
+2026-12-06,Troyes vs Lyon,Ernest Nuamah,To Get a Card,0.5,4.0,0.25,0.157,1,1.0,1
+2026-12-06,Troyes vs Lyon,Dermane Karim,To score at least 2 goals,1.5,34.0,0.0294,0.0004,1,0.0,0
+2026-12-06,Troyes vs Lyon,Moussa Niakhaté,Player's shots on target,0.5,4.0,0.25,0.0851,1,0.0,0
+2026-12-06,Troyes vs Lyon,Tanner Tessmann,To Score,0.5,7.0,0.1429,0.0771,1,0.0,0
+2026-12-06,Troyes vs Lyon,Nicolás Tagliafico,To Get a Card,0.5,3.5,0.2857,0.0503,0,0.0,0
+2026-12-06,Troyes vs Lyon,Corentin Tolisso,To Get a Card,0.5,4.3,0.2326,0.1415,1,0.0,0
+2026-12-06,Troyes vs Lyon,Felix Bacher,Player's shots on target,0.5,3.7,0.2703,0.1174,1,0.0,0
+2026-12-06,Troyes vs Lyon,Kail Boudache,To Score,0.5,3.4,0.2941,0.0247,0,0.0,0
+2026-12-06,Troyes vs Lyon,Antoine Mille,To Score,0.5,7.5,0.1333,0.1453,1,0.0,0
+2026-12-06,Troyes vs Lyon,Keito Nakamura,To score at least 3 goals,2.5,61.0,0.0164,0.0025,1,0.0,0
+2026-12-06,Troyes vs Lyon,Ruben Kluivert,To Get a Card,0.5,3.9,0.2564,0.0355,0,0.0,0
+2026-12-06,Troyes vs Lyon,Ernest Nuamah,Player's shots on target,0.5,1.58,0.6329,0.5297,1,0.0,0
+2026-12-06,Troyes vs Lyon,Renaud Ripart,Player's shots on target,1.5,3.0,0.3333,0.0165,0,0.0,0
+2026-12-06,Troyes vs Lyon,Mouhamed Diop,Player's shots on target,0.5,3.1,0.3226,0.3006,1,3.0,1
+2026-12-06,Troyes vs Lyon,Khalis Merah,To give an assist,0.5,7.5,0.1333,0.0556,1,0.0,0
+2026-12-06,Troyes vs Lyon,Kandet Diawara,To score at least 2 goals,1.5,18.0,0.0556,0.008,1,0.0,0
+2026-12-06,Troyes vs Lyon,Noah Nartey,To score at least 2 goals,1.5,25.0,0.04,0.0008,0,0.0,0
+2026-12-06,Troyes vs Lyon,Timothe Nkada,To Score,0.5,3.4,0.2941,0.1903,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Lazar Samardzic,To give an assist,0.5,7.5,0.1333,0.0107,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Danilho Doekhi,To Get a Card,0.5,5.8,0.1724,0.1269,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Lazar Samardzic,To Get a Card,0.5,3.8,0.2632,0.0205,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Oliver Provstgaard,Player's shots on target,0.5,3.7,0.2703,0.143,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Davide Zappacosta,To give an assist,0.5,7.0,0.1429,0.061,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Kamal-Deen Sulemana,To Score,0.5,5.5,0.1818,0.0257,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Franck Kessie,To Score,0.5,5.5,0.1818,0.1646,1,1.0,1
+2026-12-06,Lazio vs Atalanta,Raoul Bellanova,Player's shots on target,0.5,4.7,0.2128,0.1248,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Mario Pasalic,To give an assist,0.5,6.75,0.1481,0.0862,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Lorenzo Bernasconi,To give an assist,0.5,8.0,0.125,0.016,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Lorenzo Bernasconi,To Score,0.5,10.5,0.0952,0.0184,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Reda Belahyane,To Score,0.5,8.5,0.1176,0.0484,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Nikola Krstovic,Player's shots on target,0.5,1.45,0.6897,0.6802,1,2.0,1
+2026-12-06,Lazio vs Atalanta,Diogo Leite,To Score,0.5,8.0,0.125,0.0189,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Nikola Krstovic,To Score,0.5,3.0,0.3333,0.3226,1,1.0,1
+2026-12-06,Lazio vs Atalanta,Tijjani Noslin,Player's shots on target,0.5,1.48,0.6757,0.4553,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Eljif Elmas,Player's shots on target,0.5,2.18,0.4587,0.3529,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Davide Zappacosta,To Score,0.5,7.0,0.1429,0.0599,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Alfonso Pedraza,To Get a Card,0.5,3.9,0.2564,0.1995,1,1.0,1
+2026-12-06,Lazio vs Atalanta,Davide Zappacosta,To Get a Card,0.5,3.3,0.303,0.1193,1,1.0,1
+2026-12-06,Lazio vs Atalanta,Nikola Krstovic,To score at least 2 goals,1.5,13.0,0.0769,0.0588,1,1.0,0
+2026-12-06,Lazio vs Atalanta,Alfonso Pedraza,To Score,0.5,7.5,0.1333,0.0272,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Romano Floriani,Player's shots on target,0.5,3.9,0.2564,0.1081,1,1.0,1
+2026-12-06,Lazio vs Atalanta,Diogo Leite,To Get a Card,0.5,3.1,0.3226,0.0394,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Giorgio Scalvini,Player's shots on target,0.5,4.0,0.25,0.1016,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Alfonso Pedraza,Player's shots on target,0.5,3.4,0.2941,0.1412,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Giorgio Scalvini,To Score,0.5,10.0,0.1,0.039,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Nikola Krstovic,Player's shots on target,1.5,2.9,0.3448,0.3156,1,2.0,1
+2026-12-06,Lazio vs Atalanta,Sead Kolasinac,To Score,0.5,12.0,0.0833,0.0176,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Kamal-Deen Sulemana,To Get a Card,0.5,3.5,0.2857,0.0353,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Davide Zappacosta,Player's shots on target,0.5,2.9,0.3448,0.2177,1,1.0,1
+2026-12-06,Lazio vs Atalanta,Davide Frattesi,To Get a Card,0.5,3.9,0.2564,0.0729,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Nikola Krstovic,To score at least 3 goals,2.5,67.0,0.0149,0.0074,1,1.0,0
+2026-12-06,Lazio vs Atalanta,Franck Kessie,To Get a Card,0.5,3.6,0.2778,0.1446,1,1.0,1
+2026-12-06,Lazio vs Atalanta,Andrea Pinamonti,To Get a Card,0.5,4.1,0.2439,0.0322,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Raoul Bellanova,To give an assist,0.5,9.0,0.1111,0.068,1,1.0,1
+2026-12-06,Lazio vs Atalanta,Relja Obric,To Score,0.5,11.5,0.087,0.0256,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Eljif Elmas,Player's shots on target,1.5,6.5,0.1538,0.0712,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Lorenzo Bernasconi,To score at least 2 goals,1.5,121.0,0.0083,0.0002,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Davide Zappacosta,To score at least 2 goals,1.5,61.0,0.0164,0.0018,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Raoul Bellanova,To score at least 2 goals,1.5,121.0,0.0083,0.0001,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Franck Kessie,To score at least 2 goals,1.5,41.0,0.0244,0.0144,1,1.0,0
+2026-12-06,Lazio vs Atalanta,Nikola Krstovic,Player's shots on target,2.5,6.75,0.1481,0.1078,1,2.0,0
+2026-12-06,Lazio vs Atalanta,Davide Frattesi,To score at least 3 goals,2.5,67.0,0.0149,0.0012,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Relja Obric,To give an assist,0.5,15.0,0.0667,0.0114,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Gustav Isaksen,Player's shots on target,2.5,5.2,0.1923,0.0217,1,2.0,0
+2026-12-06,Lazio vs Atalanta,Sead Kolasinac,To give an assist,0.5,12.0,0.0833,0.0091,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Oliver Provstgaard,To give an assist,0.5,7.5,0.1333,0.0174,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Mattia Zaccagni,Player's shots on target,1.5,2.75,0.3636,0.1086,1,1.0,0
+2026-12-06,Lazio vs Atalanta,Andrea Pinamonti,To score at least 3 goals,2.5,41.0,0.0244,0.0,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Davide Frattesi,Player's shots on target,1.5,3.4,0.2941,0.0916,1,1.0,0
+2026-12-06,Lazio vs Atalanta,Gianluca Scamacca,Player's shots on target,2.5,6.5,0.1538,0.0006,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Danilho Doekhi,Player's shots on target,1.5,7.0,0.1429,0.0161,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Gustav Isaksen,Player's shots on target,1.5,2.45,0.4082,0.1171,1,2.0,1
+2026-12-06,Lazio vs Atalanta,Giorgio Scalvini,To give an assist,0.5,9.0,0.1111,0.0333,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Andrea Pinamonti,Player's shots on target,1.5,2.35,0.4255,0.0102,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Tijjani Noslin,Player's shots on target,1.5,3.05,0.3279,0.1244,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Sead Kolasinac,Player's shots on target,0.5,4.8,0.2083,0.0502,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Lazar Samardzic,Player's shots on target,0.5,2.2,0.4545,0.1088,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Raoul Bellanova,To Get a Card,0.5,3.5,0.2857,0.1326,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Gianluca Scamacca,To Get a Card,0.5,3.7,0.2703,0.023,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Relja Obric,To Get a Card,0.5,3.3,0.303,0.0422,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Gianluca Scamacca,To Score,0.5,2.95,0.339,0.0637,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Alfonso Pedraza,To score at least 2 goals,1.5,76.0,0.0132,0.0004,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Reda Belahyane,To score at least 2 goals,1.5,91.0,0.011,0.0012,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Mattia Zaccagni,Player's shots on target,0.5,1.41,0.7092,0.4281,1,1.0,1
+2026-12-06,Lazio vs Atalanta,Romano Floriani,To score at least 2 goals,1.5,111.0,0.009,0.0001,1,1.0,0
+2026-12-06,Lazio vs Atalanta,Oliver Provstgaard,To score at least 2 goals,1.5,81.0,0.0123,0.0032,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Relja Obric,To score at least 2 goals,1.5,121.0,0.0083,0.0003,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Tijjani Noslin,To score at least 3 goals,2.5,61.0,0.0164,0.0022,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Charles De Ketelaere,To score at least 3 goals,2.5,111.0,0.009,0.0007,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Mario Pasalic,To score at least 2 goals,1.5,41.0,0.0244,0.0045,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Sead Kolasinac,To score at least 2 goals,1.5,121.0,0.0083,0.0002,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Diogo Leite,To score at least 2 goals,1.5,91.0,0.011,0.0002,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Nicola Zalewski,To give an assist,0.5,6.0,0.1667,0.2688,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Danilho Doekhi,To give an assist,0.5,12.0,0.0833,0.0385,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Kamal-Deen Sulemana,Player's shots on target,0.5,2.45,0.4082,0.1105,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Eljif Elmas,To score at least 2 goals,1.5,35.0,0.0286,0.0131,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Nikola Krstovic,To give an assist,0.5,4.4,0.2273,0.1137,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Relja Obric,Player's shots on target,0.5,4.7,0.2128,0.0717,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Danilho Doekhi,To Score,0.5,4.8,0.2083,0.0533,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Kamal-Deen Sulemana,To give an assist,0.5,6.5,0.1538,0.0121,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Diogo Leite,To give an assist,0.5,6.0,0.1667,0.0098,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Tijjani Noslin,To score at least 2 goals,1.5,12.0,0.0833,0.0272,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Nikola Krstovic,To Get a Card,0.5,4.1,0.2439,0.121,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Mario Pasalic,To Get a Card,0.5,3.8,0.2632,0.1001,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Gianluca Scamacca,To score at least 2 goals,1.5,12.5,0.08,0.0021,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Romano Floriani,To Score,0.5,9.0,0.1111,0.017,1,1.0,1
+2026-12-06,Lazio vs Atalanta,Mario Pasalic,To Score,0.5,6.0,0.1667,0.0933,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Eljif Elmas,To give an assist,0.5,5.8,0.1724,0.1107,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Danilho Doekhi,Player's shots on target,0.5,2.3,0.4348,0.1739,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Tijjani Noslin,To Get a Card,0.5,4.5,0.2222,0.1327,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Diogo Leite,Player's shots on target,0.5,3.7,0.2703,0.0659,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Charles De Ketelaere,To Score,0.5,3.9,0.2564,0.1516,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Lazar Samardzic,To score at least 2 goals,1.5,36.0,0.0278,0.0008,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Gustav Isaksen,To score at least 2 goals,1.5,9.0,0.1111,0.0235,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Davide Frattesi,To Score,0.5,3.1,0.3226,0.1857,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Gustav Isaksen,To score at least 3 goals,2.5,41.0,0.0244,0.0018,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Andrea Pinamonti,To score at least 2 goals,1.5,8.5,0.1176,0.0019,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Gianluca Scamacca,To give an assist,0.5,4.5,0.2222,0.0134,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Sead Kolasinac,To Get a Card,0.5,3.8,0.2632,0.0265,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Tijjani Noslin,To give an assist,0.5,4.5,0.2222,0.1853,1,1.0,1
+2026-12-06,Lazio vs Atalanta,Reda Belahyane,To give an assist,0.5,5.5,0.1818,0.0688,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Andrea Pinamonti,To give an assist,0.5,4.0,0.25,0.0226,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Danilho Doekhi,To score at least 2 goals,1.5,30.0,0.0333,0.0014,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Romano Floriani,To Get a Card,0.5,4.1,0.2439,0.1084,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Eljif Elmas,To Score,0.5,4.9,0.2041,0.1575,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Gianluca Scamacca,Player's shots on target,0.5,1.45,0.6897,0.1483,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Nicola Zalewski,To score at least 2 goals,1.5,36.0,0.0278,0.0039,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Eljif Elmas,To Get a Card,0.5,3.9,0.2564,0.1538,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Davide Frattesi,To give an assist,0.5,4.3,0.2326,0.0437,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Gianluca Scamacca,To score at least 3 goals,2.5,61.0,0.0164,0.0,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Alfonso Pedraza,To give an assist,0.5,4.1,0.2439,0.1245,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Charles De Ketelaere,To give an assist,0.5,4.7,0.2128,0.161,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Giorgio Scalvini,To Get a Card,0.5,3.3,0.303,0.1288,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Charles De Ketelaere,Player's shots on target,1.5,4.5,0.2222,0.1044,1,1.0,0
+2026-12-06,Lazio vs Atalanta,Gustav Isaksen,To Score,0.5,2.55,0.3922,0.2087,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Mattia Zaccagni,To Get a Card,0.5,3.8,0.2632,0.2017,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Mattia Zaccagni,To give an assist,0.5,3.4,0.2941,0.1684,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Oliver Provstgaard,To Score,0.5,8.0,0.125,0.0793,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Mattia Zaccagni,To score at least 2 goals,1.5,11.0,0.0909,0.0044,1,1.0,0
+2026-12-06,Lazio vs Atalanta,Romano Floriani,To give an assist,0.5,6.5,0.1538,0.0377,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Charles De Ketelaere,To score at least 2 goals,1.5,23.0,0.0435,0.0121,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Nicola Zalewski,To Score,0.5,5.0,0.2,0.0875,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Nicola Zalewski,Player's shots on target,0.5,2.3,0.4348,0.3249,1,2.0,1
+2026-12-06,Lazio vs Atalanta,Gustav Isaksen,To give an assist,0.5,5.3,0.1887,0.0882,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Davide Frattesi,To score at least 2 goals,1.5,13.0,0.0769,0.0184,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Lazar Samardzic,To Score,0.5,5.0,0.2,0.0407,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Gustav Isaksen,To Get a Card,0.5,4.7,0.2128,0.0934,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Reda Belahyane,To Get a Card,0.5,4.7,0.2128,0.1096,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Franck Kessie,Player's shots on target,0.5,2.45,0.4082,0.3978,1,1.0,1
+2026-12-06,Lazio vs Atalanta,Tijjani Noslin,To Score,0.5,3.0,0.3333,0.2239,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Giorgio Scalvini,To score at least 2 goals,1.5,111.0,0.009,0.0008,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Gianluca Scamacca,Player's shots on target,1.5,2.9,0.3448,0.0116,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Andrea Pinamonti,To Score,0.5,2.5,0.4,0.0605,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Nicola Zalewski,To Get a Card,0.5,3.9,0.2564,0.0971,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Franck Kessie,To give an assist,0.5,7.0,0.1429,0.0622,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Kamal-Deen Sulemana,To score at least 2 goals,1.5,46.0,0.0217,0.0003,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Reda Belahyane,Player's shots on target,0.5,3.9,0.2564,0.2503,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Mario Pasalic,Player's shots on target,0.5,2.55,0.3922,0.3253,1,1.0,1
+2026-12-06,Lazio vs Atalanta,Davide Frattesi,Player's shots on target,0.5,1.58,0.6329,0.3962,1,1.0,1
+2026-12-06,Lazio vs Atalanta,Oliver Provstgaard,To Get a Card,0.5,4.3,0.2326,0.1799,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Charles De Ketelaere,Player's shots on target,0.5,1.81,0.5525,0.4207,1,1.0,1
+2026-12-06,Lazio vs Atalanta,Charles De Ketelaere,To Get a Card,0.5,4.4,0.2273,0.1132,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Lorenzo Bernasconi,Player's shots on target,0.5,4.2,0.2381,0.0696,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Andrea Pinamonti,Player's shots on target,0.5,1.32,0.7576,0.1397,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Raoul Bellanova,To Score,0.5,11.5,0.087,0.0166,1,0.0,0
+2026-12-06,Lazio vs Atalanta,Gustav Isaksen,Player's shots on target,0.5,1.34,0.7463,0.4431,1,2.0,1
+2026-12-06,Lazio vs Atalanta,Lorenzo Bernasconi,To Get a Card,0.5,3.7,0.2703,0.0237,0,0.0,0
+2026-12-06,Lazio vs Atalanta,Mattia Zaccagni,To Score,0.5,2.8,0.3571,0.0924,1,1.0,1
 2026-12-06,Girona vs Valladolid,David López,To Score,0.5,6.5,0.1538,0.0237,0,0.0,0
