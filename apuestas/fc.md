@@ -1,42 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 06/12/2026 11:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Radahn vs Dan_dragonio — 06/12 · 11:29
-
-👀 candidata · 🎮⚽ FC 27 · Volta Europa League · **Gana Radahn** @ **1.38** (cuota justa (sin casa)) · prob 73% vs casas 73% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 93.677 partidos)  
-Goles esperados: Radahn 5.30 · Dan_dragonio 3.36  
-Ganador: Radahn 73% · empate 12% · Dan_dragonio 16%  
-Total: más de 8.5 goles 50% · menos 50%  
-Hándicap Radahn: −1.5 55% · −2.5 42%  
-🔎 **Claves**  
-• Forma: Radahn ✅✅✅✅✅ | Dan_dragonio ❌❌✅❌❌  
-• Partidos: Radahn 1375 | Dan_dragonio 2111  
-• Liga: Volta Europa League  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## vladl3n vs Legion — 06/12 · 11:38
-
-👀 candidata · 🎮⚽ FC 27 · Volta Europa League · **Gana vladl3n** @ **1.39** (cuota justa (sin casa)) · prob 72% vs casas 72% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 93.677 partidos)  
-Goles esperados: vladl3n 4.72 · Legion 2.90  
-Ganador: vladl3n 72% · empate 13% · Legion 15%  
-Total: más de 7.5 goles 49% · menos 51%  
-Hándicap vladl3n: −1.5 54% · −2.5 39%  
-🔎 **Claves**  
-• Forma: vladl3n ✅➖✅❌❌ | Legion ❌➖❌❌❌  
-• Partidos: vladl3n 2060 | Legion 1794  
-• Liga: Volta Europa League  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+Actualizado 06/12/2026 11:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## TikitakaMaster vs v1nniePuh — 06/12 · 11:54
 
@@ -73,6 +37,25 @@ Hándicap Radahn: −1.5 67% · −2.5 52%
 • Partidos: Radahn 1377 | Legion 1797  
 • Liga: Volta Europa League  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## dor1an vs A1ose — 06/12 · 12:03
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana A1ose** @ **1.90** (Unibet) · prob 55% vs casas 46% · ventaja +5%
+
+- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 93.774 partidos)  
+Goles esperados: dor1an 2.46 · A1ose 3.08  
+Ganador: dor1an 26% · empate 19% · A1ose 55%  
+Total: más de 5.5 goles 48% · menos 52%  
+Hándicap A1ose: −1.5 35% · −2.5 21%  
+🔎 **Claves**  
+• Forma: dor1an ❌➖✅❌❌ | A1ose ➖❌❌✅✅  
+• Partidos: dor1an 689 | A1ose 1479  
+• Liga: World Cup B  
+• Unibet: 1 2.45 · X 4.75 · 2 1.90 (sin margen 36%/18%/46%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.90 (+5%) · Paf España 1.90 (+5%)  
 
 ## kamito vs crinner — 06/12 · 12:08
 
