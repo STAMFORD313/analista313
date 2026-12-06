@@ -1,44 +1,63 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 06/12/2026 17:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 06/12/2026 17:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## vivienne vs dani — 06/12 · 17:32
+## Firminho vs Linox — 06/12 · 17:59
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Empate** @ **7.00** (Unibet) · prob 19% vs casas 12% · ventaja +33%
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Empate** @ **5.20** (Unibet) · prob 21% vs casas 17% · ventaja +7%
 
-- ❌ Valor: ventaja +33% (mín. 17% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 94.076 partidos)  
-Goles esperados: vivienne 2.92 · dani 3.06  
-Ganador: vivienne 38% · empate 19% · dani 43%  
-Total: más de 5.5 goles 55% · menos 45%  
-Hándicap dani: −1.5 28% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 94.099 partidos)  
+Goles esperados: Firminho 2.66 · Linox 2.56  
+Ganador: Firminho 42% · empate 21% · Linox 37%  
+Total: más de 5.5 goles 42% · menos 58%  
+Hándicap Firminho: −1.5 26% · −2.5 14%  
 🔎 **Claves**  
-• Forma: vivienne ✅❌❌❌❌ | dani ✅✅✅➖➖  
-• Partidos: vivienne 1178 | dani 175  
-• Liga: World Cup B  
-• Unibet: 1 1.60 · X 7.00 · 2 2.65 (sin margen 55%/12%/33%) · ventaja +33%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.00 (+33%) · Paf España 7.00 (+33%)  
+• Forma: Firminho ➖❌✅➖➖ | Linox ✅❌❌✅✅  
+• Partidos: Firminho 1191 | Linox 1110  
+• Liga: Champions League A  
+• Unibet: 1 2.05 · X 5.20 · 2 2.16 (sin margen 43%/17%/41%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.20 (+7%) · Paf España 5.20 (+7%)  
 
-## Mani vs Linox — 06/12 · 17:35
+## Animal vs hit — 06/12 · 18:02
 
-👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana Linox** @ **2.23** (Unibet) · prob 47% vs casas 39% · ventaja +5%
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Animal** @ **3.00** (Unibet) · prob 41% vs casas 29% · ventaja +22%
 
-- ❌ Valor: ventaja +5% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 94.076 partidos)  
-Goles esperados: Mani 2.04 · Linox 2.28  
-Ganador: Mani 30% · empate 22% · Linox 47%  
-Total: más de 4.5 goles 43% · menos 57%  
-Hándicap Linox: −1.5 26% · −2.5 13%  
+📊 **Escenarios** (Poisson por jugador, 94.099 partidos)  
+Goles esperados: Animal 3.05 · hit 3.07  
+Ganador: Animal 41% · empate 19% · hit 41%  
+Total: más de 6.5 goles 41% · menos 59%  
+Hándicap hit: −1.5 27% · −2.5 15%  
 🔎 **Claves**  
-• Forma: Mani ✅❌❌➖✅ | Linox ✅✅❌❌✅  
-• Partidos: Mani 1302 | Linox 1109  
-• Liga: Champions League A  
-• Unibet: 1 2.14 · X 4.30 · 2 2.23 (sin margen 41%/20%/39%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.23 (+5%) · Paf España 2.23 (+5%)  
+• Forma: Animal ✅✅✅✅➖ | hit ✅➖❌✅➖  
+• Partidos: Animal 1112 | hit 966  
+• Liga: Super Lig  
+• Unibet: 1 3.00 · X 2.90 · 2 2.10 (sin margen 29%/30%/41%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.00 (+22%) · Paf España 3.00 (+22%)  
+
+## vivienne vs riko — 06/12 · 18:08
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Empate** @ **5.60** (Unibet) · prob 20% vs casas 16% · ventaja +11%
+
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 94.099 partidos)  
+Goles esperados: vivienne 2.30 · riko 2.87  
+Ganador: vivienne 27% · empate 20% · riko 53%  
+Total: más de 5.5 goles 41% · menos 59%  
+Hándicap riko: −1.5 33% · −2.5 19%  
+🔎 **Claves**  
+• Forma: vivienne ❌❌❌❌✅ | riko ✅❌➖✅❌  
+• Partidos: vivienne 1180 | riko 887  
+• Liga: World Cup B  
+• Unibet: 1 2.90 · X 5.60 · 2 1.63 (sin margen 30%/16%/54%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.60 (+11%) · Paf España 5.60 (+11%)  
 
 ## pecata1505 vs riko — 06/12 · 18:20
 
