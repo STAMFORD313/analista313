@@ -1130,9 +1130,6 @@
   "nba|2026-12-08|Atlanta Hawks|Boston Celtics",
   "nba|2026-12-09|Atlanta Hawks|Boston Celtics",
   "nba|2026-12-09|Memphis Grizzlies|San Antonio Spurs",
-  "fc|2408455",
-  "fc|2408459",
-  "fc|2409171",
   "fc|2408457",
   "fc|2408224",
   "fc|2409175",
@@ -2132,7 +2129,10 @@
   "fc|2417340",
   "fc|2417263",
   "fc|2417342",
-  "fc|2417844"
+  "fc|2417844",
+  "fc|2417843",
+  "fc|2417267",
+  "fc|2417346"
  ],
  "signals": [
   {
@@ -4942,56 +4942,6 @@
    "placed": false,
    "score": "3-3",
    "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "Uncle",
-   "odds": 3.1,
-   "book": "Unibet",
-   "implied": 0.28,
-   "edge": 0.228,
-   "sin_stake": true,
-   "p": 0.396,
-   "key": "fc|2411550",
-   "match": "Bomb1to vs Uncle",
-   "start": "2026-12-03T13:37:00+00:00",
-   "league": "🎮⚽ FC 27 · Champions League B",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Bomb1to vs Uncle (Champions League B): goles esperados 2.91-3.08, 1X2 41%/19%/40%. Sin cuotas de casa.",
-   "captured": "2026-12-03T13:28",
-   "version": "460b3fe",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "2-1",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "Bjela",
-   "odds": 2.48,
-   "book": "Unibet",
-   "implied": 0.352,
-   "edge": 0.185,
-   "sin_stake": true,
-   "p": 0.478,
-   "key": "fc|2412576",
-   "match": "Maslja vs Bjela",
-   "start": "2026-12-03T13:46:00+00:00",
-   "league": "🎮⚽ FC 27 · FA Cup",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Maslja vs Bjela (FA Cup): goles esperados 2.70-3.02, 1X2 33%/20%/48%. Sin cuotas de casa.",
-   "captured": "2026-12-03T13:28",
-   "version": "460b3fe",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "2-3",
-   "result": true,
    "close_p": null,
    "logged": true
   },
@@ -10008,19 +9958,6 @@
    "start": "2026-12-06T13:45:00+00:00",
    "league": "🇵🇱 Ekstraklasa",
    "sport": "⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (goles esperados 1.49 - 1.15)",
-    "1 42% · X 28% · 2 30%",
-    "1X 70% · X2 58% · 12 72%",
-    "+1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 53%",
-    "Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Pogon Szczecin ✅❌❌❌✅ | Gornik Zabrze ➖➖✅❌✅",
-    "• H2H: 7 desde 2023: 3V-0E-4D · 1.9 goles/partido · +2.5 en 43%",
-    "• Bajas: Pogon Szczecin: sin bajas; Gornik Zabrze: sin bajas",
-    "• Favorito de las casas: Gornik Zabrze @ 2.05"
-   ],
    "context": "Pogon Szczecin vs Gornik Zabrze (🇵🇱 Ekstraklasa). Modelo Poisson con historial desde 2005 y bajas: 1 42% X 28% 2 30%, +2.5 49%, ambos marcan 53%. Forma Pogon Szczecin ✅❌❌❌✅, Gornik Zabrze ➖➖✅❌✅ (✅ victoria ➖ empate ❌ derrota). H2H 7 desde 2023: 3V-0E-4D · 1.9 goles/partido · +2.5 en 43%. Bajas Pogon Szczecin: ninguna. Bajas Gornik Zabrze: ninguna.",
    "captured": "2026-12-04T10:39",
    "version": "898772f",
@@ -42877,10 +42814,6 @@
    "start": "2026-12-06T13:45:00+00:00",
    "league": "💎 Valor vs Pinnacle · Poland - Ekstraklasa",
    "sport": "⚽💎",
-   "info": [
-    "💎 <b>Valor contra Pinnacle</b>: Smarkets paga 2.47 y el precio justo de Pinnacle es 2.38 (ventaja +3.6%)",
-    "Backtest 2015-2026 (cuota ≤ 2.5, > 3 %): ROI +11 % ± 3 %, CLV +5 %."
-   ],
    "context": "Pogon Szczecin vs Gornik Zabrze (Poland - Ekstraklasa). Estrategia de valor: Smarkets 2.47 frente a Pinnacle justo 2.38.",
    "captured": "2026-12-06T08:52",
    "version": "f5651d3",
@@ -43618,7 +43551,11 @@
    "version": "248a476",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "4-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -43638,7 +43575,11 @@
    "captured": "2026-12-06T13:25",
    "version": "248a476",
    "bajas": "",
-   "considered": true
+   "considered": true,
+   "score": "4-3",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -43659,7 +43600,11 @@
    "version": "248a476",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-2",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -43675,26 +43620,16 @@
    "start": "2026-12-06T13:37:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 93.921 partidos)",
-    "Goles esperados: cl1vlind 3.24 · v1nn 3.65",
-    "Ganador: cl1vlind 31% · empate 17% · v1nn 51%",
-    "Total: más de 6.5 goles 53% · menos 47%",
-    "Hándicap v1nn: −1.5 33% · −2.5 21%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: cl1vlind ❌➖❌❌✅ | v1nn ✅➖✅❌✅",
-    "• Partidos: cl1vlind 1148 | v1nn 1143",
-    "• Liga: Champions League B",
-    "• Unibet: 1 2.28 · X 4.20 · 2 2.14 (sin margen 38%/21%/41%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.14 (+10%) · Paf España 2.14 (+10%)"
-   ],
    "context": "EA FC Esoccer Battle cl1vlind vs v1nn (Champions League B): goles esperados 3.24-3.65, 1X2 31%/17%/51%. Sin cuotas de casa.",
    "captured": "2026-12-06T13:32",
    "version": "10b8c54",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-1",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -43710,26 +43645,16 @@
    "start": "2026-12-06T13:40:00+00:00",
    "league": "🎮⚽ FC 27 · LaLiga",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 93.921 partidos)",
-    "Goles esperados: Edwardson 1.64 · DaVa 2.75",
-    "Ganador: Edwardson 16% · empate 19% · DaVa 65%",
-    "Total: más de 4.5 goles 45% · menos 55%",
-    "Hándicap DaVa: −1.5 42% · −2.5 24%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Edwardson ❌❌➖✅❌ | DaVa ➖✅✅✅➖",
-    "• Partidos: Edwardson 1664 | DaVa 1728",
-    "• Liga: LaLiga",
-    "• Unibet: 1 3.85 · X 3.70 · 2 1.63 (sin margen 23%/24%/54%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.63 (+6%) · Paf España 1.63 (+6%)"
-   ],
    "context": "EA FC Esoccer Battle Edwardson vs DaVa (LaLiga): goles esperados 1.64-2.75, 1X2 16%/19%/65%. Sin cuotas de casa.",
    "captured": "2026-12-06T13:32",
    "version": "10b8c54",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "4-4",
+   "result": false,
+   "close_p": null,
+   "logged": true
   }
  ],
  "bank": {

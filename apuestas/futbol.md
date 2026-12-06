@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 06/12/2026 14:32 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Pogon Szczecin vs Gornik Zabrze — 06/12 · 14:45
-
-👀 candidata · 🇵🇱 Ekstraklasa · **Empate** @ **3.40** (Bet365) · prob 28% vs casas 28% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.49 - 1.15)  
-1 42% · X 28% · 2 30%  
-1X 70% · X2 58% · 12 72%  
-+1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Pogon Szczecin ✅❌❌❌✅ | Gornik Zabrze ➖➖✅❌✅  
-• H2H: 7 desde 2023: 3V-0E-4D · 1.9 goles/partido · +2.5 en 43%  
-• Bajas: Pogon Szczecin: sin bajas; Gornik Zabrze: sin bajas  
-• Favorito de las casas: Gornik Zabrze @ 2.05  
+Actualizado 06/12/2026 14:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Everton vs Fulham — 06/12 · 15:00
 
