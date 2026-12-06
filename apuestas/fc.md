@@ -1,97 +1,44 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 06/12/2026 11:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 06/12/2026 12:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## TikitakaMaster vs v1nniePuh — 06/12 · 11:54
+## MeLToSik vs Artrom — 06/12 · 12:30
 
-👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana TikitakaMaster** @ **1.40** (cuota justa (sin casa)) · prob 72% vs casas 72% · ventaja +0%
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana MeLToSik** @ **2.18** (Unibet) · prob 51% vs casas 40% · ventaja +11%
 
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 93.735 partidos)  
-Goles esperados: TikitakaMaster 5.53 · v1nniePuh 3.53  
-Ganador: TikitakaMaster 72% · empate 12% · v1nniePuh 17%  
-Total: más de 9.5 goles 42% · menos 58%  
-Hándicap TikitakaMaster: −1.5 56% · −2.5 43%  
+📊 **Escenarios** (Poisson por jugador, 93.804 partidos)  
+Goles esperados: MeLToSik 2.14 · Artrom 1.57  
+Ganador: MeLToSik 51% · empate 24% · Artrom 25%  
+Total: más de 3.5 goles 51% · menos 49%  
+Hándicap MeLToSik: −1.5 30% · −2.5 15%  
 🔎 **Claves**  
-• Forma: TikitakaMaster ✅➖✅✅✅ | v1nniePuh ❌❌✅❌❌  
-• Partidos: TikitakaMaster 1029 | v1nniePuh 1007  
-• Liga: Champions League A 2x6  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+• Forma: MeLToSik ➖❌✅➖➖ | Artrom ❌❌❌❌❌  
+• Partidos: MeLToSik 1657 | Artrom 797  
+• Liga: Bundesliga  
+• Unibet: 1 2.18 · X 3.20 · 2 2.60 (sin margen 40%/27%/33%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.18 (+11%) · Paf España 2.18 (+11%)  
 
-## Radahn vs Legion — 06/12 · 11:56
+## borees vs Gaga — 06/12 · 12:36
 
-👀 candidata · 🎮⚽ FC 27 · Volta Europa League · **Gana Radahn** @ **1.20** (cuota justa (sin casa)) · prob 84% vs casas 84% · ventaja +0%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana borees** @ **2.25** (Unibet) · prob 50% vs casas 38% · ventaja +12%
 
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 93.706 partidos)  
-Goles esperados: Radahn 4.99 · Legion 2.27  
-Ganador: Radahn 83% · empate 9% · Legion 8%  
-Total: más de 7.5 goles 44% · menos 56%  
-Hándicap Radahn: −1.5 67% · −2.5 52%  
+📊 **Escenarios** (Poisson por jugador, 93.804 partidos)  
+Goles esperados: borees 2.82 · Gaga 2.21  
+Ganador: borees 50% · empate 20% · Gaga 30%  
+Total: más de 5.5 goles 39% · menos 61%  
+Hándicap borees: −1.5 34% · −2.5 19%  
 🔎 **Claves**  
-• Forma: Radahn ✅✅✅✅✅ | Legion ❌❌✅✅❌  
-• Partidos: Radahn 1377 | Legion 1797  
-• Liga: Volta Europa League  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## dor1an vs A1ose — 06/12 · 12:03
-
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana A1ose** @ **1.90** (Unibet) · prob 55% vs casas 46% · ventaja +5%
-
-- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 93.774 partidos)  
-Goles esperados: dor1an 2.46 · A1ose 3.08  
-Ganador: dor1an 26% · empate 19% · A1ose 55%  
-Total: más de 5.5 goles 48% · menos 52%  
-Hándicap A1ose: −1.5 35% · −2.5 21%  
-🔎 **Claves**  
-• Forma: dor1an ❌➖✅❌❌ | A1ose ➖❌❌✅✅  
-• Partidos: dor1an 689 | A1ose 1479  
-• Liga: World Cup B  
-• Unibet: 1 2.45 · X 4.75 · 2 1.90 (sin margen 36%/18%/46%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.90 (+5%) · Paf España 1.90 (+5%)  
-
-## kamito vs crinner — 06/12 · 12:08
-
-👀 candidata · 🎮⚽ FC 27 · CSL · **Gana crinner** @ **1.41** (cuota justa (sin casa)) · prob 71% vs casas 71% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 93.706 partidos)  
-Goles esperados: kamito 2.95 · crinner 4.78  
-Ganador: kamito 16% · empate 13% · crinner 71%  
-Total: más de 7.5 goles 51% · menos 49%  
-Hándicap crinner: −1.5 54% · −2.5 40%  
-🔎 **Claves**  
-• Forma: kamito ❌❌➖❌❌ | crinner ✅✅❌✅✅  
-• Partidos: kamito 900 | crinner 1375  
-• Liga: CSL  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## Dan_dragonio vs Radahn — 06/12 · 12:14
-
-👀 candidata · 🎮⚽ FC 27 · Volta Europa League · **Gana Radahn** @ **1.32** (cuota justa (sin casa)) · prob 76% vs casas 76% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 93.706 partidos)  
-Goles esperados: Dan_dragonio 3.34 · Radahn 5.55  
-Ganador: Dan_dragonio 14% · empate 11% · Radahn 76%  
-Total: más de 8.5 goles 53% · menos 47%  
-Hándicap Radahn: −1.5 59% · −2.5 45%  
-🔎 **Claves**  
-• Forma: Dan_dragonio ❌❌❌❌❌ | Radahn ✅✅✅✅✅  
-• Partidos: Dan_dragonio 2114 | Radahn 1377  
-• Liga: Volta Europa League  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+• Forma: borees ➖✅✅✅✅ | Gaga ✅✅❌✅❌  
+• Partidos: borees 1235 | Gaga 1465  
+• Liga: World Cup A  
+• Unibet: 1 2.25 · X 3.15 · 2 2.55 (sin margen 39%/28%/34%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.25 (+13%) · Paf España 2.25 (+13%)  
 
 ## Legion vs Radahn — 06/12 · 12:41
 
@@ -110,6 +57,25 @@ Hándicap Radahn: −1.5 66% · −2.5 51%
 • Partidos: Legion 1800 | Radahn 1380  
 • Liga: Volta Europa League  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## dirowe vs kamito — 06/12 · 12:44
+
+👀 candidata · 🎮⚽ FC 27 · CSL · **Gana dirowe** @ **1.75** (Unibet) · prob 64% vs casas 50% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 93.804 partidos)  
+Goles esperados: dirowe 4.47 · kamito 3.64  
+Ganador: dirowe 64% · empate 14% · kamito 22%  
+Total: más de 8.5 goles 42% · menos 58%  
+Hándicap dirowe: −1.5 40% · −2.5 27%  
+🔎 **Claves**  
+• Forma: dirowe ➖✅➖✅✅ | kamito ✅✅❌❌❌  
+• Partidos: dirowe 1324 | kamito 908  
+• Liga: CSL  
+• Unibet: 1 1.75 · X 4.80 · 2 2.75 (sin margen 50%/18%/32%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.75 (+12%) · Paf España 1.75 (+12%)  
 
 ## TikitakaMaster vs imagin — 06/12 · 12:50
 
