@@ -1,99 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 06/12/2026 12:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 06/12/2026 12:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## MeLToSik vs Artrom — 06/12 · 12:30
+## Jekunam vs DaVa — 06/12 · 13:06
 
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana MeLToSik** @ **2.18** (Unibet) · prob 51% vs casas 40% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana DaVa** @ **1.97** (Unibet) · prob 57% vs casas 44% · ventaja +13%
 
-- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +13% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 93.804 partidos)  
-Goles esperados: MeLToSik 2.14 · Artrom 1.57  
-Ganador: MeLToSik 51% · empate 24% · Artrom 25%  
-Total: más de 3.5 goles 51% · menos 49%  
-Hándicap MeLToSik: −1.5 30% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 93.832 partidos)  
+Goles esperados: Jekunam 1.97 · DaVa 2.64  
+Ganador: Jekunam 22% · empate 20% · DaVa 57%  
+Total: más de 4.5 goles 49% · menos 51%  
+Hándicap DaVa: −1.5 34% · −2.5 19%  
 🔎 **Claves**  
-• Forma: MeLToSik ➖❌✅➖➖ | Artrom ❌❌❌❌❌  
-• Partidos: MeLToSik 1657 | Artrom 797  
+• Forma: Jekunam ➖❌❌✅❌ | DaVa ➖✅✅✅❌  
+• Partidos: Jekunam 1550 | DaVa 1722  
 • Liga: Bundesliga  
-• Unibet: 1 2.18 · X 3.20 · 2 2.60 (sin margen 40%/27%/33%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.18 (+11%) · Paf España 2.18 (+11%)  
-
-## borees vs Gaga — 06/12 · 12:36
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana borees** @ **2.25** (Unibet) · prob 50% vs casas 38% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 93.804 partidos)  
-Goles esperados: borees 2.82 · Gaga 2.21  
-Ganador: borees 50% · empate 20% · Gaga 30%  
-Total: más de 5.5 goles 39% · menos 61%  
-Hándicap borees: −1.5 34% · −2.5 19%  
-🔎 **Claves**  
-• Forma: borees ➖✅✅✅✅ | Gaga ✅✅❌✅❌  
-• Partidos: borees 1235 | Gaga 1465  
-• Liga: World Cup A  
-• Unibet: 1 2.25 · X 3.15 · 2 2.55 (sin margen 39%/28%/34%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.25 (+13%) · Paf España 2.25 (+13%)  
-
-## Legion vs Radahn — 06/12 · 12:41
-
-👀 candidata · 🎮⚽ FC 27 · Volta Europa League · **Gana Radahn** @ **1.21** (cuota justa (sin casa)) · prob 83% vs casas 83% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 93.735 partidos)  
-Goles esperados: Legion 2.30 · Radahn 4.92  
-Ganador: Legion 8% · empate 9% · Radahn 83%  
-Total: más de 7.5 goles 43% · menos 57%  
-Hándicap Radahn: −1.5 66% · −2.5 51%  
-🔎 **Claves**  
-• Forma: Legion ✅❌➖✅✅ | Radahn ✅✅✅❌✅  
-• Partidos: Legion 1800 | Radahn 1380  
-• Liga: Volta Europa League  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## dirowe vs kamito — 06/12 · 12:44
-
-👀 candidata · 🎮⚽ FC 27 · CSL · **Gana dirowe** @ **1.75** (Unibet) · prob 64% vs casas 50% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 93.804 partidos)  
-Goles esperados: dirowe 4.47 · kamito 3.64  
-Ganador: dirowe 64% · empate 14% · kamito 22%  
-Total: más de 8.5 goles 42% · menos 58%  
-Hándicap dirowe: −1.5 40% · −2.5 27%  
-🔎 **Claves**  
-• Forma: dirowe ➖✅➖✅✅ | kamito ✅✅❌❌❌  
-• Partidos: dirowe 1324 | kamito 908  
-• Liga: CSL  
-• Unibet: 1 1.75 · X 4.80 · 2 2.75 (sin margen 50%/18%/32%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.75 (+12%) · Paf España 1.75 (+12%)  
-
-## TikitakaMaster vs imagin — 06/12 · 12:50
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana TikitakaMaster** @ **1.42** (cuota justa (sin casa)) · prob 70% vs casas 70% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 93.735 partidos)  
-Goles esperados: TikitakaMaster 5.66 · imagin 3.66  
-Ganador: TikitakaMaster 71% · empate 12% · imagin 18%  
-Total: más de 9.5 goles 45% · menos 55%  
-Hándicap TikitakaMaster: −1.5 56% · −2.5 43%  
-🔎 **Claves**  
-• Forma: TikitakaMaster ✅➖✅✅✅ | imagin ❌✅❌❌✅  
-• Partidos: TikitakaMaster 1029 | imagin 591  
-• Liga: Champions League A 2x6  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+• Unibet: 1 3.00 · X 3.20 · 2 1.97 (sin margen 29%/27%/44%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.97 (+13%) · Paf España 1.97 (+13%)  
 
 ## TikitakaMaster vs v1nniePuh — 06/12 · 13:08
 
@@ -130,4 +56,42 @@ Hándicap Radahn: −1.5 60% · −2.5 46%
 • Partidos: Radahn 1381 | Dan_dragonio 2118  
 • Liga: Volta Seria A  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## cl1vlind vs dor1an — 06/12 · 13:25
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana cl1vlind** @ **2.12** (Unibet) · prob 53% vs casas 41% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 93.832 partidos)  
+Goles esperados: cl1vlind 3.13 · dor1an 2.45  
+Ganador: cl1vlind 53% · empate 19% · dor1an 28%  
+Total: más de 5.5 goles 49% · menos 51%  
+Hándicap cl1vlind: −1.5 36% · −2.5 21%  
+🔎 **Claves**  
+• Forma: cl1vlind ❌✅➖✅❌ | dor1an ❌❌❌➖❌  
+• Partidos: cl1vlind 1143 | dor1an 693  
+• Liga: Champions League B  
+• Unibet: 1 2.12 · X 3.25 · 2 2.65 (sin margen 41%/27%/33%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.12 (+12%) · Paf España 2.12 (+12%)  
+
+## crinner vs berg — 06/12 · 13:30
+
+👀 candidata · 🎮⚽ FC 27 · CSL · **Gana berg** @ **3.65** (Unibet) · prob 34% vs casas 24% · ventaja +23%
+
+- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 93.832 partidos)  
+Goles esperados: crinner 4.01 · berg 2.68  
+Ganador: crinner 49% · empate 17% · berg 34%  
+Total: más de 6.5 goles 50% · menos 50%  
+Hándicap crinner: −1.5 47% · −2.5 32%  
+🔎 **Claves**  
+• Forma: crinner ➖➖✅✅➖ | berg ❌❌✅❌✅  
+• Partidos: crinner 1384 | berg 1397  
+• Liga: CSL  
+• Unibet: 1 1.50 · X 5.20 · 2 3.65 (sin margen 59%/17%/24%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.65 (+23%) · Paf España 3.65 (+23%)  
 

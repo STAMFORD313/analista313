@@ -1,6 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 06/12/2026 12:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 06/12/2026 12:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Johnny Speeds vs Leo — 06/12 · 13:00
 
