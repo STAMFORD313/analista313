@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 06/12/2026 21:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 06/12/2026 22:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## River Plate vs Independiente — 06/12 · 23:00
 

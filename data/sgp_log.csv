@@ -1555,3 +1555,10 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-05,Sp Braga vs Arouca,larga,5,0.1408,1,5,0.6806,,,0,,Menos de 4.5 córners de Arouca + Menos de 26.5 faltas + Menos de 3.5 tiros a puerta de Arouca + Menos de 2.5 tarjetas de Sp Braga + Más de 2.5 goles,11111
 2026-12-06,Detroit Pistons vs Boston Celtics,nba,2,0.2271,0,1,0.4745,4.09,-0.072,0,,Gana Detroit Pistons + Más de 208.5 puntos,1
 2026-12-06,Portland Trail Blazers vs Memphis Grizzlies,nba,2,0.178,1,2,0.425,5.22,-0.071,0,,Gana Memphis Grizzlies + Menos de 224.5 puntos,11
+2026-12-06,Atlanta Falcons vs Detroit Lions,nfl,2,0.1698,0,0,0.413,5.71,-0.031,0,,Gana Atlanta Falcons + Más de 54.5 puntos,00
+2026-12-06,Chicago Bears vs Jacksonville Jaguars,nfl,2,0.2135,0,1,0.454,4.5,-0.038,0,,Gana Jacksonville Jaguars + Menos de 44.5 puntos,01
+2026-12-06,Cleveland Browns vs Cincinnati Bengals,nfl,2,0.1357,0,1,0.381,7.18,-0.026,0,,Gana Cleveland Browns + Más de 42.5 puntos,10
+2026-12-06,Tennessee Titans vs Washington Commanders,nfl,2,0.1797,1,2,0.4195,5.38,-0.033,0,,Gana Tennessee Titans + Más de 43.5 puntos,11
+2026-12-06,New Orleans Saints vs Green Bay Packers,nfl,2,0.1545,0,1,0.396,6.29,-0.028,0,,Gana New Orleans Saints + Más de 43.5 puntos,01
+2026-12-06,New York Giants vs San Francisco 49ers,nfl,2,0.1403,0,1,0.3795,6.97,-0.023,0,,Gana New York Giants + Más de 46.5 puntos,01
+2026-12-06,Tampa Bay Buccaneers vs Los Angeles Chargers,nfl,2,0.153,0,1,0.397,6.34,-0.029,0,,Gana Los Angeles Chargers + Menos de 41.5 puntos,01
