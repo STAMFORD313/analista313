@@ -1,6 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 06/12/2026 01:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 06/12/2026 02:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Portland Trail Blazers vs Memphis Grizzlies — 06/12 · 04:00
 

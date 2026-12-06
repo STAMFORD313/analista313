@@ -1,46 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 06/12/2026 01:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Without a Roof vs DETONATE — 06/12 · 02:00
-
-👀 candidata · 🎮 CS2 · CROSSFIRE Season 7 · **Gana DETONATE** @ **3.92** (Thunderpick) · prob 30% vs casas 23% · ventaja +16%
-
-- ✅ Valor: ventaja +16% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo por mapa, 77.589 partidos)  
-Mapa: Without a Roof 60% · Serie BO3: Without a Roof 64% - 36% DETONATE  
-Casas: Without a Roof 77% · DETONATE 23%  
-🔎 **Claves**  
-• Elo: Without a Roof 1622 (35 series) | DETONATE 1518 (141 series)  
-• Forma: Without a Roof ❌✅✅❌✅ | DETONATE ✅✅✅✅✅  
-• H2H: sin precedentes  
-• Torneo: CROSSFIRE Season 7 (nivel C)  
-• Cambios de plantilla: Without a Roof  
-🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
-• Without a Roof gana 2-1: 25% → cuota justa 4.03  
-• DETONATE gana 2-1: 17% → cuota justa 5.95  
-
-## Swole Patrol vs Elusive — 06/12 · 02:00
-
-👀 candidata · 🎮 CS2 · CROSSFIRE Season 7 · **Gana Swole Patrol** @ **1.74** (Thunderpick) · prob 54% vs casas 53% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo por mapa, 77.589 partidos)  
-Mapa: Swole Patrol 54% · Serie BO3: Swole Patrol 56% - 44% Elusive  
-Casas: Swole Patrol 53% · Elusive 47%  
-🔎 **Claves**  
-• Elo: Swole Patrol 1545 (2 series) | Elusive 1501 (21 series)  
-• Forma: Swole Patrol ✅❌ | Elusive ❌✅✅✅✅  
-• H2H: sin precedentes  
-• Torneo: CROSSFIRE Season 7 (nivel C)  
-• Cambios de plantilla: Swole Patrol  
-🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
-• Swole Patrol gana 2-1: 24% → cuota justa 4.24  
-• Elusive gana 2-1: 20% → cuota justa 4.99  
+Actualizado 06/12/2026 02:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Abyssal vs MARKandLARRY — 06/12 · 11:00
 
