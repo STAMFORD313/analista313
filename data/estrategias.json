@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-06 18:12",
+ "fecha": "2026-12-06 18:26",
  "n": 9277,
  "rentables": [
   {
@@ -545,17 +545,6 @@
    "se": 0.029,
    "roi_antigua": -0.0066,
    "roi_nueva": -0.1109
-  },
-  {
-   "segmento": "ventaja=5-15%",
-   "n": 2234,
-   "roi": -0.0716,
-   "se": 0.0304,
-   "roi_antigua": -0.0806,
-   "roi_nueva": -0.0591,
-   "clv": -0.0104,
-   "clv_se": 0.0104,
-   "clv_n": 81
   },
   {
    "segmento": "mercado=ganador · cuota=≤1.5 · ventaja=<0",
