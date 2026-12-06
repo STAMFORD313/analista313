@@ -5634,5 +5634,36 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261206012709485650",
+  "creada": "2026-12-06 01:27:09.485691+00:00",
+  "titulo": "Barrido · Combinada cuota 5.0",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-12-06 11:00:00+00:00",
+    "home": "SC Mineiro Aljustrelense",
+    "away": "JD Lajense",
+    "txt": "Gana JD Lajense",
+    "odds": 2.5,
+    "p": 0.4208
+   },
+   {
+    "code": null,
+    "start": "2026-12-06 12:00:00+00:00",
+    "home": "Marek Dupnitsa",
+    "away": "Spartak Pleven",
+    "txt": "Gana Marek Dupnitsa",
+    "odds": 2.02,
+    "p": 0.5436
+   }
+  ],
+  "odds": 5.05,
+  "p": 0.22874687999999999,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
