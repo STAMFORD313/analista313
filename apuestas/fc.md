@@ -1,24 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 06/12/2026 15:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## pecata1505 vs riko — 06/12 · 16:10
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana riko** @ **1.47** (cuota justa (sin casa)) · prob 68% vs casas 68% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 93.996 partidos)  
-Goles esperados: pecata1505 1.61 · riko 2.97  
-Ganador: pecata1505 15% · empate 17% · riko 68%  
-Total: más de 4.5 goles 48% · menos 52%  
-Hándicap riko: −1.5 46% · −2.5 29%  
-🔎 **Claves**  
-• Forma: pecata1505 ❌✅❌❌❌ | riko ❌❌✅✅➖  
-• Partidos: pecata1505 266 | riko 880  
-• Liga: Serie A  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+Actualizado 06/12/2026 16:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## riko vs pecata1505 — 06/12 · 17:20
 
@@ -54,5 +36,23 @@ Hándicap kanufriev: −1.5 42% · −2.5 28%
 • Forma: kanufriev ❌❌✅✅✅ | SDI ❌✅✅❌✅  
 • Partidos: kanufriev 397 | SDI 928  
 • Liga: A-League  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## pecata1505 vs riko — 06/12 · 18:20
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana riko** @ **1.45** (cuota justa (sin casa)) · prob 69% vs casas 69% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 94.022 partidos)  
+Goles esperados: pecata1505 1.67 · riko 3.01  
+Ganador: pecata1505 14% · empate 17% · riko 69%  
+Total: más de 4.5 goles 50% · menos 50%  
+Hándicap riko: −1.5 46% · −2.5 28%  
+🔎 **Claves**  
+• Forma: pecata1505 ❌❌❌✅❌ | riko ✅➖❌❌✅  
+• Partidos: pecata1505 268 | riko 883  
+• Liga: World Cup B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 

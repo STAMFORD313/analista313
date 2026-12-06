@@ -1,231 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 06/12/2026 15:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Brondby vs Odense — 06/12 · 16:00
-
-👀 candidata · 🇩🇰 Superliga · **Gana Brondby** @ **1.69** (Bet365) · prob 55% vs casas 55% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.56 - 1.22)  
-1 46% · X 27% · 2 27%  
-1X 73% · X2 54% · 12 73%  
-+1.5 77% · +2.5 53% · +3.5 30% · Ambos marcan 56%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 9% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Brondby ✅✅❌❌➖ | Odense ➖✅❌✅✅  
-• H2H: 33 desde 2012: 18V-7E-8D · 2.8 goles/partido · +2.5 en 58%  
-• Bajas: Brondby: sin bajas; Odense: sin bajas  
-• Favorito de las casas: Brondby @ 1.69  
-
-## Ath Bilbao vs Real Madrid — 06/12 · 16:15
-
-👀 candidata · 🇪🇸 LaLiga · **Ath Bilbao +1 (hándicap asiático)** @ **1.95** (mejor del mercado) · prob 50% vs casas 50% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.94 - 1.42)  
-1 16% · X 27% · 2 57%  
-1X 43% · X2 84% · 12 73%  
-+1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 47%  
-Marcadores: 1-1 13% · 0-1 13% · 0-0 10% · 0-2 9%  
-🔎 **Claves**  
-• Forma: Ath Bilbao ✅✅➖❌✅ | Real Madrid ✅✅✅❌✅  
-• H2H: 42 desde 2005: 3V-6E-33D · 3.0 goles/partido · +2.5 en 60%  
-• Bajas: Ath Bilbao: 5 fuera, 2 duda (I. Ruiz de, Yuri Berchiche, Maroan Sannadi); Real Madrid: 3 fuera, 0 duda (Jude Bellingham, Endrick, Raul Asencio)  
-• Favorito de las casas: Real Madrid @ 1.57  
-📐 **Estadísticas esperadas**  
-Córners 4.5 - 5.3: total +10.5 40% · Ath Bilbao +5.5 31% · Real Madrid +4.5 57%  
-Tarjetas 2.6 - 2.1: total +4.5 49% · Ath Bilbao +2.5 48% · Real Madrid +2.5 34%  
-Faltas 14.3 - 9.1: total +25.5 33% · Ath Bilbao +12.5 66% · Real Madrid +12.5 14%  
-Tiros a puerta 3.9 - 5.0: total +9.5 40% · Ath Bilbao +5.5 21% · Real Madrid +4.5 54%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de Ath Bilbao + Menos de 5.5 córners de Ath Bilbao → prob. 49%, cuota justa 2.05 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de Ath Bilbao + Menos de 5.5 córners de Ath Bilbao + Menos de 2.5 tarjetas de Real Madrid + Menos de 2.5 goles → prob. 22%, cuota justa 4.64  
-
-## Castellon vs Almeria — 06/12 · 16:15
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Almeria +0.75 (hándicap asiático)** @ **1.90** (mejor del mercado) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.86 - 1.30)  
-1 50% · X 27% · 2 24%  
-1X 76% · X2 50% · 12 73%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 2-1 10% · 1-0 7% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Castellon ✅➖✅✅➖ | Almeria ➖✅✅✅✅  
-• H2H: 10 desde 2006: 4V-1E-5D · 3.2 goles/partido · +2.5 en 60%  
-• Bajas: Castellon: sin bajas; Almeria: sin bajas  
-• Favorito de las casas: Castellon @ 1.70  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 3.2: total +9.5 43% · Castellon +5.5 50% · Almeria +4.5 24%  
-Tarjetas 2.7 - 3.1: total +6.5 37% · Castellon +2.5 51% · Almeria +3.5 38%  
-Faltas 13.7 - 13.0: total +26.5 50% · Castellon +13.5 50% · Almeria +13.5 42%  
-Tiros a puerta 5.7 - 3.7: total +8.5 59% · Castellon +5.5 50% · Almeria +4.5 32%  
-🧩 Crear apuesta: Menos de 4.5 córners de Almeria + Menos de 4.5 tiros a puerta de Almeria + Menos de 6.5 tarjetas → prob. 34%, cuota justa 2.93 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Almeria + Menos de 4.5 tiros a puerta de Almeria + Menos de 6.5 tarjetas + Más de 2.5 goles + Menos de 13.5 faltas de Almeria → prob. 12%, cuota justa 8.26  
-🎯 Simulada (con cuota: Menos de 4.5 córners de Almeria + Más de 2.5 goles): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 47% · ventaja +8% → 1 u en la banca de simulación  
-
-## Castellon vs Almeria — 06/12 · 16:15
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 8.5 córners** @ **1.45** (Unibet) · prob 59% vs casas 63% · ventaja -14%
-
-- ❌ Valor: ventaja -14% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.86 - 1.30)  
-1 50% · X 27% · 2 24%  
-1X 76% · X2 50% · 12 73%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 2-1 10% · 1-0 7% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Castellon ✅➖✅✅➖ | Almeria ➖✅✅✅✅  
-• H2H: 10 desde 2006: 4V-1E-5D · 3.2 goles/partido · +2.5 en 60%  
-• Bajas: Castellon: sin bajas; Almeria: sin bajas  
-• Favorito de las casas: Castellon @ 1.70  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 3.2: total +9.5 43% · Castellon +5.5 50% · Almeria +4.5 24%  
-Tarjetas 2.7 - 3.1: total +6.5 37% · Castellon +2.5 51% · Almeria +3.5 38%  
-Faltas 13.7 - 13.0: total +26.5 50% · Castellon +13.5 50% · Almeria +13.5 42%  
-Tiros a puerta 5.7 - 3.7: total +8.5 59% · Castellon +5.5 50% · Almeria +4.5 32%  
-🧩 Crear apuesta: Menos de 4.5 córners de Almeria + Menos de 4.5 tiros a puerta de Almeria + Menos de 6.5 tarjetas → prob. 34%, cuota justa 2.93 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Almeria + Menos de 4.5 tiros a puerta de Almeria + Menos de 6.5 tarjetas + Más de 2.5 goles + Menos de 13.5 faltas de Almeria → prob. 12%, cuota justa 8.26  
-🎯 Simulada (con cuota: Menos de 4.5 córners de Almeria + Más de 2.5 goles): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 47% · ventaja +8% → 1 u en la banca de simulación  
-
-## Castellon vs Almeria — 06/12 · 16:15
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 8.5 córners** @ **2.50** (Unibet) · prob 41% vs casas 37% · ventaja +2%
-
-- ❌ Valor: ventaja +2% (mín. 8% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.86 - 1.30)  
-1 50% · X 27% · 2 24%  
-1X 76% · X2 50% · 12 73%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 2-1 10% · 1-0 7% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Castellon ✅➖✅✅➖ | Almeria ➖✅✅✅✅  
-• H2H: 10 desde 2006: 4V-1E-5D · 3.2 goles/partido · +2.5 en 60%  
-• Bajas: Castellon: sin bajas; Almeria: sin bajas  
-• Favorito de las casas: Castellon @ 1.70  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 3.2: total +9.5 43% · Castellon +5.5 50% · Almeria +4.5 24%  
-Tarjetas 2.7 - 3.1: total +6.5 37% · Castellon +2.5 51% · Almeria +3.5 38%  
-Faltas 13.7 - 13.0: total +26.5 50% · Castellon +13.5 50% · Almeria +13.5 42%  
-Tiros a puerta 5.7 - 3.7: total +8.5 59% · Castellon +5.5 50% · Almeria +4.5 32%  
-🧩 Crear apuesta: Menos de 4.5 córners de Almeria + Menos de 4.5 tiros a puerta de Almeria + Menos de 6.5 tarjetas → prob. 34%, cuota justa 2.93 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Almeria + Menos de 4.5 tiros a puerta de Almeria + Menos de 6.5 tarjetas + Más de 2.5 goles + Menos de 13.5 faltas de Almeria → prob. 12%, cuota justa 8.26  
-🎯 Simulada (con cuota: Menos de 4.5 córners de Almeria + Más de 2.5 goles): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 47% · ventaja +8% → 1 u en la banca de simulación  
-
-## Castellon vs Almeria — 06/12 · 16:15
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 4.5 córners de Castellon** @ **1.38** (Unibet) · prob 65% vs casas 66% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.86 - 1.30)  
-1 50% · X 27% · 2 24%  
-1X 76% · X2 50% · 12 73%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 2-1 10% · 1-0 7% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Castellon ✅➖✅✅➖ | Almeria ➖✅✅✅✅  
-• H2H: 10 desde 2006: 4V-1E-5D · 3.2 goles/partido · +2.5 en 60%  
-• Bajas: Castellon: sin bajas; Almeria: sin bajas  
-• Favorito de las casas: Castellon @ 1.70  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 3.2: total +9.5 43% · Castellon +5.5 50% · Almeria +4.5 24%  
-Tarjetas 2.7 - 3.1: total +6.5 37% · Castellon +2.5 51% · Almeria +3.5 38%  
-Faltas 13.7 - 13.0: total +26.5 50% · Castellon +13.5 50% · Almeria +13.5 42%  
-Tiros a puerta 5.7 - 3.7: total +8.5 59% · Castellon +5.5 50% · Almeria +4.5 32%  
-🧩 Crear apuesta: Menos de 4.5 córners de Almeria + Menos de 4.5 tiros a puerta de Almeria + Menos de 6.5 tarjetas → prob. 34%, cuota justa 2.93 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Almeria + Menos de 4.5 tiros a puerta de Almeria + Menos de 6.5 tarjetas + Más de 2.5 goles + Menos de 13.5 faltas de Almeria → prob. 12%, cuota justa 8.26  
-🎯 Simulada (con cuota: Menos de 4.5 córners de Almeria + Más de 2.5 goles): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 47% · ventaja +8% → 1 u en la banca de simulación  
-
-## Castellon vs Almeria — 06/12 · 16:15
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 6.5 córners de Castellon** @ **1.56** (Unibet) · prob 60% vs casas 58% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.86 - 1.30)  
-1 50% · X 27% · 2 24%  
-1X 76% · X2 50% · 12 73%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 2-1 10% · 1-0 7% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Castellon ✅➖✅✅➖ | Almeria ➖✅✅✅✅  
-• H2H: 10 desde 2006: 4V-1E-5D · 3.2 goles/partido · +2.5 en 60%  
-• Bajas: Castellon: sin bajas; Almeria: sin bajas  
-• Favorito de las casas: Castellon @ 1.70  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 3.2: total +9.5 43% · Castellon +5.5 50% · Almeria +4.5 24%  
-Tarjetas 2.7 - 3.1: total +6.5 37% · Castellon +2.5 51% · Almeria +3.5 38%  
-Faltas 13.7 - 13.0: total +26.5 50% · Castellon +13.5 50% · Almeria +13.5 42%  
-Tiros a puerta 5.7 - 3.7: total +8.5 59% · Castellon +5.5 50% · Almeria +4.5 32%  
-🧩 Crear apuesta: Menos de 4.5 córners de Almeria + Menos de 4.5 tiros a puerta de Almeria + Menos de 6.5 tarjetas → prob. 34%, cuota justa 2.93 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Almeria + Menos de 4.5 tiros a puerta de Almeria + Menos de 6.5 tarjetas + Más de 2.5 goles + Menos de 13.5 faltas de Almeria → prob. 12%, cuota justa 8.26  
-🎯 Simulada (con cuota: Menos de 4.5 córners de Almeria + Más de 2.5 goles): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 47% · ventaja +8% → 1 u en la banca de simulación  
-
-## Castellon vs Almeria — 06/12 · 16:15
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 2.5 córners de Almeria** @ **1.35** (Unibet) · prob 63% vs casas 67% · ventaja -15%
-
-- ❌ Valor: ventaja -15% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.86 - 1.30)  
-1 50% · X 27% · 2 24%  
-1X 76% · X2 50% · 12 73%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 2-1 10% · 1-0 7% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Castellon ✅➖✅✅➖ | Almeria ➖✅✅✅✅  
-• H2H: 10 desde 2006: 4V-1E-5D · 3.2 goles/partido · +2.5 en 60%  
-• Bajas: Castellon: sin bajas; Almeria: sin bajas  
-• Favorito de las casas: Castellon @ 1.70  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 3.2: total +9.5 43% · Castellon +5.5 50% · Almeria +4.5 24%  
-Tarjetas 2.7 - 3.1: total +6.5 37% · Castellon +2.5 51% · Almeria +3.5 38%  
-Faltas 13.7 - 13.0: total +26.5 50% · Castellon +13.5 50% · Almeria +13.5 42%  
-Tiros a puerta 5.7 - 3.7: total +8.5 59% · Castellon +5.5 50% · Almeria +4.5 32%  
-🧩 Crear apuesta: Menos de 4.5 córners de Almeria + Menos de 4.5 tiros a puerta de Almeria + Menos de 6.5 tarjetas → prob. 34%, cuota justa 2.93 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Almeria + Menos de 4.5 tiros a puerta de Almeria + Menos de 6.5 tarjetas + Más de 2.5 goles + Menos de 13.5 faltas de Almeria → prob. 12%, cuota justa 8.26  
-🎯 Simulada (con cuota: Menos de 4.5 córners de Almeria + Más de 2.5 goles): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 47% · ventaja +8% → 1 u en la banca de simulación  
-
-## Castellon vs Almeria — 06/12 · 16:15
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 2.5 córners de Almeria** @ **2.75** (Unibet) · prob 37% vs casas 33% · ventaja +2%
-
-- ❌ Valor: ventaja +2% (mín. 8% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.86 - 1.30)  
-1 50% · X 27% · 2 24%  
-1X 76% · X2 50% · 12 73%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 2-1 10% · 1-0 7% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Castellon ✅➖✅✅➖ | Almeria ➖✅✅✅✅  
-• H2H: 10 desde 2006: 4V-1E-5D · 3.2 goles/partido · +2.5 en 60%  
-• Bajas: Castellon: sin bajas; Almeria: sin bajas  
-• Favorito de las casas: Castellon @ 1.70  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 3.2: total +9.5 43% · Castellon +5.5 50% · Almeria +4.5 24%  
-Tarjetas 2.7 - 3.1: total +6.5 37% · Castellon +2.5 51% · Almeria +3.5 38%  
-Faltas 13.7 - 13.0: total +26.5 50% · Castellon +13.5 50% · Almeria +13.5 42%  
-Tiros a puerta 5.7 - 3.7: total +8.5 59% · Castellon +5.5 50% · Almeria +4.5 32%  
-🧩 Crear apuesta: Menos de 4.5 córners de Almeria + Menos de 4.5 tiros a puerta de Almeria + Menos de 6.5 tarjetas → prob. 34%, cuota justa 2.93 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Almeria + Menos de 4.5 tiros a puerta de Almeria + Menos de 6.5 tarjetas + Más de 2.5 goles + Menos de 13.5 faltas de Almeria → prob. 12%, cuota justa 8.26  
-🎯 Simulada (con cuota: Menos de 4.5 córners de Almeria + Más de 2.5 goles): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 47% · ventaja +8% → 1 u en la banca de simulación  
+Actualizado 06/12/2026 16:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Lausanne vs Sion — 06/12 · 16:30
 
@@ -4183,6 +3958,163 @@ Faltas 12.9 - 13.5: total +26.5 48% · Burgos +13.5 42% · Cadiz +13.5 48%
 Tiros a puerta 4.9 - 2.8: total +8.5 38% · Burgos +5.5 37% · Cadiz +4.5 17%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Cadiz + Menos de 4.5 córners de Cadiz + Menos de 6.5 tarjetas → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Cadiz + Menos de 4.5 córners de Cadiz + Menos de 6.5 tarjetas + Menos de 2.5 goles + Menos de 13.5 faltas de Burgos → prob. 18%, cuota justa 5.66  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Cadiz + Menos de 2.5 goles): cuota Unibet aprox. 2.32 (producto de piernas) · prob. 44% · ventaja +2%  
+
+## Burgos vs Cadiz — 07/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 4.5 córners de Burgos** @ **1.52** (Unibet) · prob 62% vs casas 60% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.42 - 0.86)  
+1 58% · X 26% · 2 16%  
+1X 84% · X2 42% · 12 74%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 44%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Burgos ➖✅❌✅❌ | Cadiz ❌❌➖✅❌  
+• H2H: 4 desde 2024: 1V-3E-0D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Burgos: sin bajas; Cadiz: 0 fuera, 1 duda  
+• Favorito de las casas: Burgos @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 3.4: total +9.5 44% · Burgos +5.5 49% · Cadiz +4.5 27%  
+Tarjetas 2.3 - 2.8: total +6.5 27% · Burgos +2.5 41% · Cadiz +3.5 31%  
+Faltas 12.9 - 13.5: total +26.5 48% · Burgos +13.5 42% · Cadiz +13.5 48%  
+Tiros a puerta 4.9 - 2.8: total +8.5 38% · Burgos +5.5 37% · Cadiz +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Cadiz + Menos de 4.5 córners de Cadiz + Menos de 6.5 tarjetas → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Cadiz + Menos de 4.5 córners de Cadiz + Menos de 6.5 tarjetas + Menos de 2.5 goles + Menos de 13.5 faltas de Burgos → prob. 18%, cuota justa 5.66  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Cadiz + Menos de 2.5 goles): cuota Unibet aprox. 2.32 (producto de piernas) · prob. 44% · ventaja +2%  
+
+## Burgos vs Cadiz — 07/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 6.5 córners de Burgos** @ **1.42** (Unibet) · prob 64% vs casas 64% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.42 - 0.86)  
+1 58% · X 26% · 2 16%  
+1X 84% · X2 42% · 12 74%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 44%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Burgos ➖✅❌✅❌ | Cadiz ❌❌➖✅❌  
+• H2H: 4 desde 2024: 1V-3E-0D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Burgos: sin bajas; Cadiz: 0 fuera, 1 duda  
+• Favorito de las casas: Burgos @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 3.4: total +9.5 44% · Burgos +5.5 49% · Cadiz +4.5 27%  
+Tarjetas 2.3 - 2.8: total +6.5 27% · Burgos +2.5 41% · Cadiz +3.5 31%  
+Faltas 12.9 - 13.5: total +26.5 48% · Burgos +13.5 42% · Cadiz +13.5 48%  
+Tiros a puerta 4.9 - 2.8: total +8.5 38% · Burgos +5.5 37% · Cadiz +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Cadiz + Menos de 4.5 córners de Cadiz + Menos de 6.5 tarjetas → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Cadiz + Menos de 4.5 córners de Cadiz + Menos de 6.5 tarjetas + Menos de 2.5 goles + Menos de 13.5 faltas de Burgos → prob. 18%, cuota justa 5.66  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Cadiz + Menos de 2.5 goles): cuota Unibet aprox. 2.32 (producto de piernas) · prob. 44% · ventaja +2%  
+
+## Burgos vs Cadiz — 07/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 7.5 córners** @ **1.35** (Unibet) · prob 68% vs casas 68% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.42 - 0.86)  
+1 58% · X 26% · 2 16%  
+1X 84% · X2 42% · 12 74%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 44%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Burgos ➖✅❌✅❌ | Cadiz ❌❌➖✅❌  
+• H2H: 4 desde 2024: 1V-3E-0D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Burgos: sin bajas; Cadiz: 0 fuera, 1 duda  
+• Favorito de las casas: Burgos @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 3.4: total +9.5 44% · Burgos +5.5 49% · Cadiz +4.5 27%  
+Tarjetas 2.3 - 2.8: total +6.5 27% · Burgos +2.5 41% · Cadiz +3.5 31%  
+Faltas 12.9 - 13.5: total +26.5 48% · Burgos +13.5 42% · Cadiz +13.5 48%  
+Tiros a puerta 4.9 - 2.8: total +8.5 38% · Burgos +5.5 37% · Cadiz +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Cadiz + Menos de 4.5 córners de Cadiz + Menos de 6.5 tarjetas → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Cadiz + Menos de 4.5 córners de Cadiz + Menos de 6.5 tarjetas + Menos de 2.5 goles + Menos de 13.5 faltas de Burgos → prob. 18%, cuota justa 5.66  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Cadiz + Menos de 2.5 goles): cuota Unibet aprox. 2.32 (producto de piernas) · prob. 44% · ventaja +2%  
+
+## Burgos vs Cadiz — 07/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 10.5 córners** @ **1.43** (Unibet) · prob 66% vs casas 64% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.42 - 0.86)  
+1 58% · X 26% · 2 16%  
+1X 84% · X2 42% · 12 74%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 44%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Burgos ➖✅❌✅❌ | Cadiz ❌❌➖✅❌  
+• H2H: 4 desde 2024: 1V-3E-0D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Burgos: sin bajas; Cadiz: 0 fuera, 1 duda  
+• Favorito de las casas: Burgos @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 3.4: total +9.5 44% · Burgos +5.5 49% · Cadiz +4.5 27%  
+Tarjetas 2.3 - 2.8: total +6.5 27% · Burgos +2.5 41% · Cadiz +3.5 31%  
+Faltas 12.9 - 13.5: total +26.5 48% · Burgos +13.5 42% · Cadiz +13.5 48%  
+Tiros a puerta 4.9 - 2.8: total +8.5 38% · Burgos +5.5 37% · Cadiz +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Cadiz + Menos de 4.5 córners de Cadiz + Menos de 6.5 tarjetas → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Cadiz + Menos de 4.5 córners de Cadiz + Menos de 6.5 tarjetas + Menos de 2.5 goles + Menos de 13.5 faltas de Burgos → prob. 18%, cuota justa 5.66  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Cadiz + Menos de 2.5 goles): cuota Unibet aprox. 2.32 (producto de piernas) · prob. 44% · ventaja +2%  
+
+## Burgos vs Cadiz — 07/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 2.5 córners de Cadiz** @ **1.40** (Unibet) · prob 64% vs casas 65% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.42 - 0.86)  
+1 58% · X 26% · 2 16%  
+1X 84% · X2 42% · 12 74%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 44%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Burgos ➖✅❌✅❌ | Cadiz ❌❌➖✅❌  
+• H2H: 4 desde 2024: 1V-3E-0D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Burgos: sin bajas; Cadiz: 0 fuera, 1 duda  
+• Favorito de las casas: Burgos @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 3.4: total +9.5 44% · Burgos +5.5 49% · Cadiz +4.5 27%  
+Tarjetas 2.3 - 2.8: total +6.5 27% · Burgos +2.5 41% · Cadiz +3.5 31%  
+Faltas 12.9 - 13.5: total +26.5 48% · Burgos +13.5 42% · Cadiz +13.5 48%  
+Tiros a puerta 4.9 - 2.8: total +8.5 38% · Burgos +5.5 37% · Cadiz +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Cadiz + Menos de 4.5 córners de Cadiz + Menos de 6.5 tarjetas → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Cadiz + Menos de 4.5 córners de Cadiz + Menos de 6.5 tarjetas + Menos de 2.5 goles + Menos de 13.5 faltas de Burgos → prob. 18%, cuota justa 5.66  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Cadiz + Menos de 2.5 goles): cuota Unibet aprox. 2.32 (producto de piernas) · prob. 44% · ventaja +2%  
+
+## Burgos vs Cadiz — 07/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 3.5 córners de Cadiz** @ **1.75** (Unibet) · prob 55% vs casas 52% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.42 - 0.86)  
+1 58% · X 26% · 2 16%  
+1X 84% · X2 42% · 12 74%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 44%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Burgos ➖✅❌✅❌ | Cadiz ❌❌➖✅❌  
+• H2H: 4 desde 2024: 1V-3E-0D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Burgos: sin bajas; Cadiz: 0 fuera, 1 duda  
+• Favorito de las casas: Burgos @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 3.4: total +9.5 44% · Burgos +5.5 49% · Cadiz +4.5 27%  
+Tarjetas 2.3 - 2.8: total +6.5 27% · Burgos +2.5 41% · Cadiz +3.5 31%  
+Faltas 12.9 - 13.5: total +26.5 48% · Burgos +13.5 42% · Cadiz +13.5 48%  
+Tiros a puerta 4.9 - 2.8: total +8.5 38% · Burgos +5.5 37% · Cadiz +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Cadiz + Menos de 4.5 córners de Cadiz + Menos de 6.5 tarjetas → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Cadiz + Menos de 4.5 córners de Cadiz + Menos de 6.5 tarjetas + Menos de 2.5 goles + Menos de 13.5 faltas de Burgos → prob. 18%, cuota justa 5.66  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Cadiz + Menos de 2.5 goles): cuota Unibet aprox. 2.32 (producto de piernas) · prob. 44% · ventaja +2%  
 
 ## Panetolikos vs Atromitos — 07/12 · 18:00
 
