@@ -1,6 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 06/12/2026 06:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 06/12/2026 07:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Atlanta Hawks vs Boston Celtics — 09/12 · 01:00
 

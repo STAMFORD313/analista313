@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 06/12/2026 06:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Gamba Osaka vs Yokohama F. Marinos — 06/12 · 07:00
-
-👀 candidata · 🇯🇵 J1 League · **Empate** @ **3.60** (Bet365) · prob 26% vs casas 26% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.41 - 1.58)  
-1 35% · X 27% · 2 39%  
-1X 61% · X2 65% · 12 73%  
-+1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 61%  
-Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Gamba Osaka ➖➖❌❌✅ | Yokohama F. Marinos ✅➖➖✅➖  
-• H2H: 26 desde 2012: 8V-6E-12D · 2.7 goles/partido · +2.5 en 54%  
-• Bajas: Gamba Osaka: sin bajas; Yokohama F. Marinos: sin bajas  
-• Favorito de las casas: Gamba Osaka @ 2.15  
+Actualizado 06/12/2026 07:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kashiwa Reysol vs Avispa Fukuoka — 06/12 · 08:00
 
