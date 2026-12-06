@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 06/12/2026 20:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 06/12/2026 21:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Denver Broncos vs Miami Dolphins — 06/12 · 22:05
 

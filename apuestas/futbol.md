@@ -1,363 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 06/12/2026 20:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Ath Madrid vs Betis — 06/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Gana Ath Madrid** @ **1.65** (Bwin) · prob 60% vs casas 60% · ventaja -1%
-
-- ❌ Valor: ventaja -1% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 0.98)  
-1 57% · X 25% · 2 18%  
-1X 82% · X2 43% · 12 75%  
-+1.5 77% · +2.5 53% · +3.5 30% · Ambos marcan 53%  
-Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Ath Madrid ✅❌✅✅❌ | Betis ➖✅✅➖❌  
-• H2H: 36 desde 2006: 23V-7E-6D · 2.2 goles/partido · +2.5 en 31%  
-• Bajas: Ath Madrid: 3 fuera, 3 duda (Marc Pubill, Robin Le Normand, Alexander Soerloth); Betis: 1 fuera, 2 duda (Facundo Bernal)  
-• Favorito de las casas: Ath Madrid @ 1.65  
-📐 **Estadísticas esperadas**  
-Córners 6.8 - 3.7: total +10.5 47% · Ath Madrid +5.5 61% · Betis +4.5 31%  
-Tarjetas 2.1 - 2.0: total +4.5 40% · Ath Madrid +2.5 36% · Betis +2.5 33%  
-Faltas 11.2 - 9.3: total +25.5 16% · Ath Madrid +12.5 34% · Betis +12.5 16%  
-Tiros a puerta 6.7 - 3.6: total +9.5 57% · Ath Madrid +5.5 63% · Betis +4.5 30%  
-🧩 Crear apuesta: Menos de 25.5 faltas + Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 25.5 faltas + Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis + Menos de 2.5 tarjetas de Betis → prob. 29%, cuota justa 3.47  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis + Menos de 2.5 tarjetas de Betis): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 33% · ventaja +2%  
-
-## Girona vs Valladolid — 06/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 2.5 goles** @ **1.75** (Bet365) · prob 55% vs casas 55% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ goles» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 0.84)  
-1 56% · X 25% · 2 18%  
-1X 82% · X2 44% · 12 75%  
-+1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 48%  
-Marcadores: 1-0 12% · 2-0 11% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Girona ❌❌✅✅❌ | Valladolid ✅✅❌➖✅  
-• H2H: 18 desde 2010: 8V-4E-6D · 1.8 goles/partido · +2.5 en 39%  
-• Bajas: Girona: sin bajas; Valladolid: sin bajas  
-• Favorito de las casas: Girona @ 1.70  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 3.9: total +9.5 45% · Girona +5.5 43% · Valladolid +4.5 36%  
-Tarjetas 2.6 - 3.3: total +6.5 38% · Girona +2.5 48% · Valladolid +3.5 42%  
-Faltas 12.5 - 14.7: total +26.5 54% · Girona +13.5 38% · Valladolid +13.5 60%  
-Tiros a puerta 5.3 - 4.0: total +8.5 57% · Girona +5.5 43% · Valladolid +4.5 37%  
-🧩 Crear apuesta: Menos de 4.5 córners de Valladolid + Menos de 4.5 tiros a puerta de Valladolid + Menos de 6.5 tarjetas → prob. 27%, cuota justa 3.76 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Valladolid + Menos de 4.5 tiros a puerta de Valladolid + Menos de 6.5 tarjetas + Menos de 13.5 faltas de Girona → prob. 17%, cuota justa 5.78  
-
-## Ath Madrid vs Betis — 06/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 1.5 córners de Betis** @ **1.12** (Unibet) · prob 83% vs casas 82% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 0.98)  
-1 57% · X 25% · 2 18%  
-1X 82% · X2 43% · 12 75%  
-+1.5 77% · +2.5 53% · +3.5 30% · Ambos marcan 53%  
-Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Ath Madrid ✅❌✅✅❌ | Betis ➖✅✅➖❌  
-• H2H: 36 desde 2006: 23V-7E-6D · 2.2 goles/partido · +2.5 en 31%  
-• Bajas: Ath Madrid: 3 fuera, 3 duda (Marc Pubill, Robin Le Normand, Alexander Soerloth); Betis: 1 fuera, 2 duda (Facundo Bernal)  
-• Favorito de las casas: Ath Madrid @ 1.65  
-📐 **Estadísticas esperadas**  
-Córners 6.8 - 3.7: total +10.5 47% · Ath Madrid +5.5 61% · Betis +4.5 31%  
-Tarjetas 2.1 - 2.0: total +4.5 40% · Ath Madrid +2.5 36% · Betis +2.5 33%  
-Faltas 11.2 - 9.3: total +25.5 16% · Ath Madrid +12.5 34% · Betis +12.5 16%  
-Tiros a puerta 6.7 - 3.6: total +9.5 57% · Ath Madrid +5.5 63% · Betis +4.5 30%  
-🧩 Crear apuesta: Menos de 25.5 faltas + Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 25.5 faltas + Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis + Menos de 2.5 tarjetas de Betis → prob. 29%, cuota justa 3.47  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis + Menos de 2.5 tarjetas de Betis): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 33% · ventaja +2%  
-
-## Ath Madrid vs Betis — 06/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 3.5 córners de Betis** @ **1.87** (Unibet) · prob 51% vs casas 49% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 0.98)  
-1 57% · X 25% · 2 18%  
-1X 82% · X2 43% · 12 75%  
-+1.5 77% · +2.5 53% · +3.5 30% · Ambos marcan 53%  
-Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Ath Madrid ✅❌✅✅❌ | Betis ➖✅✅➖❌  
-• H2H: 36 desde 2006: 23V-7E-6D · 2.2 goles/partido · +2.5 en 31%  
-• Bajas: Ath Madrid: 3 fuera, 3 duda (Marc Pubill, Robin Le Normand, Alexander Soerloth); Betis: 1 fuera, 2 duda (Facundo Bernal)  
-• Favorito de las casas: Ath Madrid @ 1.65  
-📐 **Estadísticas esperadas**  
-Córners 6.8 - 3.7: total +10.5 47% · Ath Madrid +5.5 61% · Betis +4.5 31%  
-Tarjetas 2.1 - 2.0: total +4.5 40% · Ath Madrid +2.5 36% · Betis +2.5 33%  
-Faltas 11.2 - 9.3: total +25.5 16% · Ath Madrid +12.5 34% · Betis +12.5 16%  
-Tiros a puerta 6.7 - 3.6: total +9.5 57% · Ath Madrid +5.5 63% · Betis +4.5 30%  
-🧩 Crear apuesta: Menos de 25.5 faltas + Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 25.5 faltas + Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis + Menos de 2.5 tarjetas de Betis → prob. 29%, cuota justa 3.47  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis + Menos de 2.5 tarjetas de Betis): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 33% · ventaja +2%  
-
-## Ath Madrid vs Betis — 06/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 7.5 córners de Ath Madrid** @ **2.80** (Unibet) · prob 35% vs casas 33% · ventaja -1%
-
-- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 0.98)  
-1 57% · X 25% · 2 18%  
-1X 82% · X2 43% · 12 75%  
-+1.5 77% · +2.5 53% · +3.5 30% · Ambos marcan 53%  
-Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Ath Madrid ✅❌✅✅❌ | Betis ➖✅✅➖❌  
-• H2H: 36 desde 2006: 23V-7E-6D · 2.2 goles/partido · +2.5 en 31%  
-• Bajas: Ath Madrid: 3 fuera, 3 duda (Marc Pubill, Robin Le Normand, Alexander Soerloth); Betis: 1 fuera, 2 duda (Facundo Bernal)  
-• Favorito de las casas: Ath Madrid @ 1.65  
-📐 **Estadísticas esperadas**  
-Córners 6.8 - 3.7: total +10.5 47% · Ath Madrid +5.5 61% · Betis +4.5 31%  
-Tarjetas 2.1 - 2.0: total +4.5 40% · Ath Madrid +2.5 36% · Betis +2.5 33%  
-Faltas 11.2 - 9.3: total +25.5 16% · Ath Madrid +12.5 34% · Betis +12.5 16%  
-Tiros a puerta 6.7 - 3.6: total +9.5 57% · Ath Madrid +5.5 63% · Betis +4.5 30%  
-🧩 Crear apuesta: Menos de 25.5 faltas + Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 25.5 faltas + Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis + Menos de 2.5 tarjetas de Betis → prob. 29%, cuota justa 3.47  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis + Menos de 2.5 tarjetas de Betis): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 33% · ventaja +2%  
-
-## Ath Madrid vs Betis — 06/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 10.5 córners de Ath Madrid** @ **1.05** (Unibet) · prob 86% vs casas 86% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 0.98)  
-1 57% · X 25% · 2 18%  
-1X 82% · X2 43% · 12 75%  
-+1.5 77% · +2.5 53% · +3.5 30% · Ambos marcan 53%  
-Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Ath Madrid ✅❌✅✅❌ | Betis ➖✅✅➖❌  
-• H2H: 36 desde 2006: 23V-7E-6D · 2.2 goles/partido · +2.5 en 31%  
-• Bajas: Ath Madrid: 3 fuera, 3 duda (Marc Pubill, Robin Le Normand, Alexander Soerloth); Betis: 1 fuera, 2 duda (Facundo Bernal)  
-• Favorito de las casas: Ath Madrid @ 1.65  
-📐 **Estadísticas esperadas**  
-Córners 6.8 - 3.7: total +10.5 47% · Ath Madrid +5.5 61% · Betis +4.5 31%  
-Tarjetas 2.1 - 2.0: total +4.5 40% · Ath Madrid +2.5 36% · Betis +2.5 33%  
-Faltas 11.2 - 9.3: total +25.5 16% · Ath Madrid +12.5 34% · Betis +12.5 16%  
-Tiros a puerta 6.7 - 3.6: total +9.5 57% · Ath Madrid +5.5 63% · Betis +4.5 30%  
-🧩 Crear apuesta: Menos de 25.5 faltas + Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 25.5 faltas + Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis + Menos de 2.5 tarjetas de Betis → prob. 29%, cuota justa 3.47  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis + Menos de 2.5 tarjetas de Betis): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 33% · ventaja +2%  
-
-## Ath Madrid vs Betis — 06/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 9.5 córners** @ **1.68** (Unibet) · prob 57% vs casas 55% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 0.98)  
-1 57% · X 25% · 2 18%  
-1X 82% · X2 43% · 12 75%  
-+1.5 77% · +2.5 53% · +3.5 30% · Ambos marcan 53%  
-Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Ath Madrid ✅❌✅✅❌ | Betis ➖✅✅➖❌  
-• H2H: 36 desde 2006: 23V-7E-6D · 2.2 goles/partido · +2.5 en 31%  
-• Bajas: Ath Madrid: 3 fuera, 3 duda (Marc Pubill, Robin Le Normand, Alexander Soerloth); Betis: 1 fuera, 2 duda (Facundo Bernal)  
-• Favorito de las casas: Ath Madrid @ 1.65  
-📐 **Estadísticas esperadas**  
-Córners 6.8 - 3.7: total +10.5 47% · Ath Madrid +5.5 61% · Betis +4.5 31%  
-Tarjetas 2.1 - 2.0: total +4.5 40% · Ath Madrid +2.5 36% · Betis +2.5 33%  
-Faltas 11.2 - 9.3: total +25.5 16% · Ath Madrid +12.5 34% · Betis +12.5 16%  
-Tiros a puerta 6.7 - 3.6: total +9.5 57% · Ath Madrid +5.5 63% · Betis +4.5 30%  
-🧩 Crear apuesta: Menos de 25.5 faltas + Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 25.5 faltas + Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis + Menos de 2.5 tarjetas de Betis → prob. 29%, cuota justa 3.47  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis + Menos de 2.5 tarjetas de Betis): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 33% · ventaja +2%  
-
-## Ath Madrid vs Betis — 06/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 13.5 córners** @ **1.13** (Unibet) · prob 81% vs casas 81% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 0.98)  
-1 57% · X 25% · 2 18%  
-1X 82% · X2 43% · 12 75%  
-+1.5 77% · +2.5 53% · +3.5 30% · Ambos marcan 53%  
-Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Ath Madrid ✅❌✅✅❌ | Betis ➖✅✅➖❌  
-• H2H: 36 desde 2006: 23V-7E-6D · 2.2 goles/partido · +2.5 en 31%  
-• Bajas: Ath Madrid: 3 fuera, 3 duda (Marc Pubill, Robin Le Normand, Alexander Soerloth); Betis: 1 fuera, 2 duda (Facundo Bernal)  
-• Favorito de las casas: Ath Madrid @ 1.65  
-📐 **Estadísticas esperadas**  
-Córners 6.8 - 3.7: total +10.5 47% · Ath Madrid +5.5 61% · Betis +4.5 31%  
-Tarjetas 2.1 - 2.0: total +4.5 40% · Ath Madrid +2.5 36% · Betis +2.5 33%  
-Faltas 11.2 - 9.3: total +25.5 16% · Ath Madrid +12.5 34% · Betis +12.5 16%  
-Tiros a puerta 6.7 - 3.6: total +9.5 57% · Ath Madrid +5.5 63% · Betis +4.5 30%  
-🧩 Crear apuesta: Menos de 25.5 faltas + Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 25.5 faltas + Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis + Menos de 2.5 tarjetas de Betis → prob. 29%, cuota justa 3.47  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis + Menos de 2.5 tarjetas de Betis): cuota Unibet aprox. 3.10 (producto de piernas) · prob. 33% · ventaja +2%  
-
-## Girona vs Valladolid — 06/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 7.5 córners** @ **1.38** (Unibet) · prob 68% vs casas 66% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 0.84)  
-1 56% · X 25% · 2 18%  
-1X 82% · X2 44% · 12 75%  
-+1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 48%  
-Marcadores: 1-0 12% · 2-0 11% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Girona ❌❌✅✅❌ | Valladolid ✅✅❌➖✅  
-• H2H: 18 desde 2010: 8V-4E-6D · 1.8 goles/partido · +2.5 en 39%  
-• Bajas: Girona: sin bajas; Valladolid: sin bajas  
-• Favorito de las casas: Girona @ 1.70  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 3.9: total +9.5 45% · Girona +5.5 43% · Valladolid +4.5 36%  
-Tarjetas 2.6 - 3.3: total +6.5 38% · Girona +2.5 48% · Valladolid +3.5 42%  
-Faltas 12.5 - 14.7: total +26.5 54% · Girona +13.5 38% · Valladolid +13.5 60%  
-Tiros a puerta 5.3 - 4.0: total +8.5 57% · Girona +5.5 43% · Valladolid +4.5 37%  
-🧩 Crear apuesta: Menos de 4.5 córners de Valladolid + Menos de 4.5 tiros a puerta de Valladolid + Menos de 6.5 tarjetas → prob. 27%, cuota justa 3.76 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Valladolid + Menos de 4.5 tiros a puerta de Valladolid + Menos de 6.5 tarjetas + Menos de 13.5 faltas de Girona → prob. 17%, cuota justa 5.78  
-
-## Girona vs Valladolid — 06/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 10.5 córners** @ **1.41** (Unibet) · prob 66% vs casas 65% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 0.84)  
-1 56% · X 25% · 2 18%  
-1X 82% · X2 44% · 12 75%  
-+1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 48%  
-Marcadores: 1-0 12% · 2-0 11% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Girona ❌❌✅✅❌ | Valladolid ✅✅❌➖✅  
-• H2H: 18 desde 2010: 8V-4E-6D · 1.8 goles/partido · +2.5 en 39%  
-• Bajas: Girona: sin bajas; Valladolid: sin bajas  
-• Favorito de las casas: Girona @ 1.70  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 3.9: total +9.5 45% · Girona +5.5 43% · Valladolid +4.5 36%  
-Tarjetas 2.6 - 3.3: total +6.5 38% · Girona +2.5 48% · Valladolid +3.5 42%  
-Faltas 12.5 - 14.7: total +26.5 54% · Girona +13.5 38% · Valladolid +13.5 60%  
-Tiros a puerta 5.3 - 4.0: total +8.5 57% · Girona +5.5 43% · Valladolid +4.5 37%  
-🧩 Crear apuesta: Menos de 4.5 córners de Valladolid + Menos de 4.5 tiros a puerta de Valladolid + Menos de 6.5 tarjetas → prob. 27%, cuota justa 3.76 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Valladolid + Menos de 4.5 tiros a puerta de Valladolid + Menos de 6.5 tarjetas + Menos de 13.5 faltas de Girona → prob. 17%, cuota justa 5.78  
-
-## Girona vs Valladolid — 06/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 3.5 córners de Valladolid** @ **1.88** (Unibet) · prob 50% vs casas 48% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 0.84)  
-1 56% · X 25% · 2 18%  
-1X 82% · X2 44% · 12 75%  
-+1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 48%  
-Marcadores: 1-0 12% · 2-0 11% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Girona ❌❌✅✅❌ | Valladolid ✅✅❌➖✅  
-• H2H: 18 desde 2010: 8V-4E-6D · 1.8 goles/partido · +2.5 en 39%  
-• Bajas: Girona: sin bajas; Valladolid: sin bajas  
-• Favorito de las casas: Girona @ 1.70  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 3.9: total +9.5 45% · Girona +5.5 43% · Valladolid +4.5 36%  
-Tarjetas 2.6 - 3.3: total +6.5 38% · Girona +2.5 48% · Valladolid +3.5 42%  
-Faltas 12.5 - 14.7: total +26.5 54% · Girona +13.5 38% · Valladolid +13.5 60%  
-Tiros a puerta 5.3 - 4.0: total +8.5 57% · Girona +5.5 43% · Valladolid +4.5 37%  
-🧩 Crear apuesta: Menos de 4.5 córners de Valladolid + Menos de 4.5 tiros a puerta de Valladolid + Menos de 6.5 tarjetas → prob. 27%, cuota justa 3.76 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Valladolid + Menos de 4.5 tiros a puerta de Valladolid + Menos de 6.5 tarjetas + Menos de 13.5 faltas de Girona → prob. 17%, cuota justa 5.78  
-
-## Girona vs Valladolid — 06/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 4.5 córners de Valladolid** @ **1.36** (Unibet) · prob 65% vs casas 66% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 0.84)  
-1 56% · X 25% · 2 18%  
-1X 82% · X2 44% · 12 75%  
-+1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 48%  
-Marcadores: 1-0 12% · 2-0 11% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Girona ❌❌✅✅❌ | Valladolid ✅✅❌➖✅  
-• H2H: 18 desde 2010: 8V-4E-6D · 1.8 goles/partido · +2.5 en 39%  
-• Bajas: Girona: sin bajas; Valladolid: sin bajas  
-• Favorito de las casas: Girona @ 1.70  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 3.9: total +9.5 45% · Girona +5.5 43% · Valladolid +4.5 36%  
-Tarjetas 2.6 - 3.3: total +6.5 38% · Girona +2.5 48% · Valladolid +3.5 42%  
-Faltas 12.5 - 14.7: total +26.5 54% · Girona +13.5 38% · Valladolid +13.5 60%  
-Tiros a puerta 5.3 - 4.0: total +8.5 57% · Girona +5.5 43% · Valladolid +4.5 37%  
-🧩 Crear apuesta: Menos de 4.5 córners de Valladolid + Menos de 4.5 tiros a puerta de Valladolid + Menos de 6.5 tarjetas → prob. 27%, cuota justa 3.76 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Valladolid + Menos de 4.5 tiros a puerta de Valladolid + Menos de 6.5 tarjetas + Menos de 13.5 faltas de Girona → prob. 17%, cuota justa 5.78  
-
-## Girona vs Valladolid — 06/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 4.5 córners de Girona** @ **1.54** (Unibet) · prob 58% vs casas 59% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 0.84)  
-1 56% · X 25% · 2 18%  
-1X 82% · X2 44% · 12 75%  
-+1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 48%  
-Marcadores: 1-0 12% · 2-0 11% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Girona ❌❌✅✅❌ | Valladolid ✅✅❌➖✅  
-• H2H: 18 desde 2010: 8V-4E-6D · 1.8 goles/partido · +2.5 en 39%  
-• Bajas: Girona: sin bajas; Valladolid: sin bajas  
-• Favorito de las casas: Girona @ 1.70  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 3.9: total +9.5 45% · Girona +5.5 43% · Valladolid +4.5 36%  
-Tarjetas 2.6 - 3.3: total +6.5 38% · Girona +2.5 48% · Valladolid +3.5 42%  
-Faltas 12.5 - 14.7: total +26.5 54% · Girona +13.5 38% · Valladolid +13.5 60%  
-Tiros a puerta 5.3 - 4.0: total +8.5 57% · Girona +5.5 43% · Valladolid +4.5 37%  
-🧩 Crear apuesta: Menos de 4.5 córners de Valladolid + Menos de 4.5 tiros a puerta de Valladolid + Menos de 6.5 tarjetas → prob. 27%, cuota justa 3.76 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Valladolid + Menos de 4.5 tiros a puerta de Valladolid + Menos de 6.5 tarjetas + Menos de 13.5 faltas de Girona → prob. 17%, cuota justa 5.78  
-
-## Girona vs Valladolid — 06/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 5.5 córners de Girona** @ **1.68** (Unibet) · prob 55% vs casas 54% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 0.84)  
-1 56% · X 25% · 2 18%  
-1X 82% · X2 44% · 12 75%  
-+1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 48%  
-Marcadores: 1-0 12% · 2-0 11% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Girona ❌❌✅✅❌ | Valladolid ✅✅❌➖✅  
-• H2H: 18 desde 2010: 8V-4E-6D · 1.8 goles/partido · +2.5 en 39%  
-• Bajas: Girona: sin bajas; Valladolid: sin bajas  
-• Favorito de las casas: Girona @ 1.70  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 3.9: total +9.5 45% · Girona +5.5 43% · Valladolid +4.5 36%  
-Tarjetas 2.6 - 3.3: total +6.5 38% · Girona +2.5 48% · Valladolid +3.5 42%  
-Faltas 12.5 - 14.7: total +26.5 54% · Girona +13.5 38% · Valladolid +13.5 60%  
-Tiros a puerta 5.3 - 4.0: total +8.5 57% · Girona +5.5 43% · Valladolid +4.5 37%  
-🧩 Crear apuesta: Menos de 4.5 córners de Valladolid + Menos de 4.5 tiros a puerta de Valladolid + Menos de 6.5 tarjetas → prob. 27%, cuota justa 3.76 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Valladolid + Menos de 4.5 tiros a puerta de Valladolid + Menos de 6.5 tarjetas + Menos de 13.5 faltas de Girona → prob. 17%, cuota justa 5.78  
+Actualizado 06/12/2026 21:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## FC Dallas vs St. Louis City — 06/12 · 21:30
 
@@ -1958,6 +1601,7 @@ Faltas 13.0 - 12.9: total +24.5 58% · Hibernian +12.5 53% · Rangers +12.5 52%
 Tiros a puerta 3.6 - 6.4: total +9.5 53% · Hibernian +5.5 17% · Rangers +4.5 73%  
 🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hibernian + Menos de 6.5 córners de Hibernian + Menos de 2.5 tarjetas de Hibernian → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hibernian + Menos de 6.5 córners de Hibernian + Menos de 2.5 tarjetas de Hibernian + Más de 24.5 faltas + Más de 2.5 goles → prob. 12%, cuota justa 8.25  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Hibernian + Más de 2.5 goles): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 37% · ventaja -3%  
 
 ## Sevilla vs Malaga — 07/12 · 21:00
 
@@ -1983,6 +1627,326 @@ Faltas 13.9 - 13.0: total +25.5 59% · Sevilla +12.5 62% · Malaga +12.5 53%
 Tiros a puerta 5.6 - 2.8: total +9.5 34% · Sevilla +5.5 48% · Malaga +4.5 16%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles → prob. 45%, cuota justa 2.24 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles + Más de 12.5 faltas de Sevilla + Menos de 2.5 tarjetas de Sevilla → prob. 15%, cuota justa 6.69  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.93 (producto de piernas) · prob. 45% · ventaja +31% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Malaga + Menos de 2.5 goles): cuota Unibet aprox. 2.25 (producto de piernas) · prob. 59% · ventaja +33% → 1 u en la banca de simulación  
+
+## Hibernian vs Rangers — 07/12 · 21:00
+
+👀 candidata · 🏴 Premiership escocesa · **Más de 5.5 córners de Hibernian** @ **3.40** (Unibet) · prob 31% vs casas 27% · ventaja +4%
+
+- ❌ Valor: ventaja +4% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.15 - 1.83)  
+1 15% · X 24% · 2 62%  
+1X 38% · X2 85% · 12 76%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 58%  
+Marcadores: 1-1 11% · 1-2 10% · 0-1 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Hibernian ✅❌✅❌✅ | Rangers ✅✅✅✅✅  
+• H2H: 60 desde 2005: 10V-13E-37D · 2.9 goles/partido · +2.5 en 60%  
+• Bajas: Hibernian: 0 fuera, 1 duda; Rangers: 1 fuera, 4 duda (Lawrence Shankland)  
+• Favorito de las casas: Rangers @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 6.8: total +11.5 48% · Hibernian +6.5 23% · Rangers +5.5 62%  
+Tarjetas 2.1 - 2.2: total +4.5 42% · Hibernian +2.5 35% · Rangers +2.5 37%  
+Faltas 13.0 - 12.9: total +24.5 58% · Hibernian +12.5 53% · Rangers +12.5 52%  
+Tiros a puerta 3.6 - 6.4: total +9.5 53% · Hibernian +5.5 17% · Rangers +4.5 73%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hibernian + Menos de 6.5 córners de Hibernian + Menos de 2.5 tarjetas de Hibernian → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hibernian + Menos de 6.5 córners de Hibernian + Menos de 2.5 tarjetas de Hibernian + Más de 24.5 faltas + Más de 2.5 goles → prob. 12%, cuota justa 8.25  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Hibernian + Más de 2.5 goles): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 37% · ventaja -3%  
+
+## Hibernian vs Rangers — 07/12 · 21:00
+
+👀 candidata · 🏴 Premiership escocesa · **Menos de 6.5 córners de Hibernian** @ **1.14** (Unibet) · prob 79% vs casas 81% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.15 - 1.83)  
+1 15% · X 24% · 2 62%  
+1X 38% · X2 85% · 12 76%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 58%  
+Marcadores: 1-1 11% · 1-2 10% · 0-1 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Hibernian ✅❌✅❌✅ | Rangers ✅✅✅✅✅  
+• H2H: 60 desde 2005: 10V-13E-37D · 2.9 goles/partido · +2.5 en 60%  
+• Bajas: Hibernian: 0 fuera, 1 duda; Rangers: 1 fuera, 4 duda (Lawrence Shankland)  
+• Favorito de las casas: Rangers @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 6.8: total +11.5 48% · Hibernian +6.5 23% · Rangers +5.5 62%  
+Tarjetas 2.1 - 2.2: total +4.5 42% · Hibernian +2.5 35% · Rangers +2.5 37%  
+Faltas 13.0 - 12.9: total +24.5 58% · Hibernian +12.5 53% · Rangers +12.5 52%  
+Tiros a puerta 3.6 - 6.4: total +9.5 53% · Hibernian +5.5 17% · Rangers +4.5 73%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hibernian + Menos de 6.5 córners de Hibernian + Menos de 2.5 tarjetas de Hibernian → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hibernian + Menos de 6.5 córners de Hibernian + Menos de 2.5 tarjetas de Hibernian + Más de 24.5 faltas + Más de 2.5 goles → prob. 12%, cuota justa 8.25  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Hibernian + Más de 2.5 goles): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 37% · ventaja -3%  
+
+## Hibernian vs Rangers — 07/12 · 21:00
+
+👀 candidata · 🏴 Premiership escocesa · **Más de 4.5 córners de Rangers** @ **1.29** (Unibet) · prob 73% vs casas 72% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.15 - 1.83)  
+1 15% · X 24% · 2 62%  
+1X 38% · X2 85% · 12 76%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 58%  
+Marcadores: 1-1 11% · 1-2 10% · 0-1 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Hibernian ✅❌✅❌✅ | Rangers ✅✅✅✅✅  
+• H2H: 60 desde 2005: 10V-13E-37D · 2.9 goles/partido · +2.5 en 60%  
+• Bajas: Hibernian: 0 fuera, 1 duda; Rangers: 1 fuera, 4 duda (Lawrence Shankland)  
+• Favorito de las casas: Rangers @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 6.8: total +11.5 48% · Hibernian +6.5 23% · Rangers +5.5 62%  
+Tarjetas 2.1 - 2.2: total +4.5 42% · Hibernian +2.5 35% · Rangers +2.5 37%  
+Faltas 13.0 - 12.9: total +24.5 58% · Hibernian +12.5 53% · Rangers +12.5 52%  
+Tiros a puerta 3.6 - 6.4: total +9.5 53% · Hibernian +5.5 17% · Rangers +4.5 73%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hibernian + Menos de 6.5 córners de Hibernian + Menos de 2.5 tarjetas de Hibernian → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hibernian + Menos de 6.5 córners de Hibernian + Menos de 2.5 tarjetas de Hibernian + Más de 24.5 faltas + Más de 2.5 goles → prob. 12%, cuota justa 8.25  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Hibernian + Más de 2.5 goles): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 37% · ventaja -3%  
+
+## Hibernian vs Rangers — 07/12 · 21:00
+
+👀 candidata · 🏴 Premiership escocesa · **Menos de 9.5 córners de Rangers** @ **1.19** (Unibet) · prob 79% vs casas 78% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.15 - 1.83)  
+1 15% · X 24% · 2 62%  
+1X 38% · X2 85% · 12 76%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 58%  
+Marcadores: 1-1 11% · 1-2 10% · 0-1 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Hibernian ✅❌✅❌✅ | Rangers ✅✅✅✅✅  
+• H2H: 60 desde 2005: 10V-13E-37D · 2.9 goles/partido · +2.5 en 60%  
+• Bajas: Hibernian: 0 fuera, 1 duda; Rangers: 1 fuera, 4 duda (Lawrence Shankland)  
+• Favorito de las casas: Rangers @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 6.8: total +11.5 48% · Hibernian +6.5 23% · Rangers +5.5 62%  
+Tarjetas 2.1 - 2.2: total +4.5 42% · Hibernian +2.5 35% · Rangers +2.5 37%  
+Faltas 13.0 - 12.9: total +24.5 58% · Hibernian +12.5 53% · Rangers +12.5 52%  
+Tiros a puerta 3.6 - 6.4: total +9.5 53% · Hibernian +5.5 17% · Rangers +4.5 73%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hibernian + Menos de 6.5 córners de Hibernian + Menos de 2.5 tarjetas de Hibernian → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hibernian + Menos de 6.5 córners de Hibernian + Menos de 2.5 tarjetas de Hibernian + Más de 24.5 faltas + Más de 2.5 goles → prob. 12%, cuota justa 8.25  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Hibernian + Más de 2.5 goles): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 37% · ventaja -3%  
+
+## Hibernian vs Rangers — 07/12 · 21:00
+
+👀 candidata · 🏴 Premiership escocesa · **Más de 11.5 córners** @ **2.23** (Unibet) · prob 45% vs casas 41% · ventaja -0%
+
+- ❌ Valor: ventaja -0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.15 - 1.83)  
+1 15% · X 24% · 2 62%  
+1X 38% · X2 85% · 12 76%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 58%  
+Marcadores: 1-1 11% · 1-2 10% · 0-1 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Hibernian ✅❌✅❌✅ | Rangers ✅✅✅✅✅  
+• H2H: 60 desde 2005: 10V-13E-37D · 2.9 goles/partido · +2.5 en 60%  
+• Bajas: Hibernian: 0 fuera, 1 duda; Rangers: 1 fuera, 4 duda (Lawrence Shankland)  
+• Favorito de las casas: Rangers @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 6.8: total +11.5 48% · Hibernian +6.5 23% · Rangers +5.5 62%  
+Tarjetas 2.1 - 2.2: total +4.5 42% · Hibernian +2.5 35% · Rangers +2.5 37%  
+Faltas 13.0 - 12.9: total +24.5 58% · Hibernian +12.5 53% · Rangers +12.5 52%  
+Tiros a puerta 3.6 - 6.4: total +9.5 53% · Hibernian +5.5 17% · Rangers +4.5 73%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hibernian + Menos de 6.5 córners de Hibernian + Menos de 2.5 tarjetas de Hibernian → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hibernian + Menos de 6.5 córners de Hibernian + Menos de 2.5 tarjetas de Hibernian + Más de 24.5 faltas + Más de 2.5 goles → prob. 12%, cuota justa 8.25  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Hibernian + Más de 2.5 goles): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 37% · ventaja -3%  
+
+## Hibernian vs Rangers — 07/12 · 21:00
+
+👀 candidata · 🏴 Premiership escocesa · **Menos de 13.5 córners** @ **1.21** (Unibet) · prob 74% vs casas 76% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.15 - 1.83)  
+1 15% · X 24% · 2 62%  
+1X 38% · X2 85% · 12 76%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 58%  
+Marcadores: 1-1 11% · 1-2 10% · 0-1 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Hibernian ✅❌✅❌✅ | Rangers ✅✅✅✅✅  
+• H2H: 60 desde 2005: 10V-13E-37D · 2.9 goles/partido · +2.5 en 60%  
+• Bajas: Hibernian: 0 fuera, 1 duda; Rangers: 1 fuera, 4 duda (Lawrence Shankland)  
+• Favorito de las casas: Rangers @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 6.8: total +11.5 48% · Hibernian +6.5 23% · Rangers +5.5 62%  
+Tarjetas 2.1 - 2.2: total +4.5 42% · Hibernian +2.5 35% · Rangers +2.5 37%  
+Faltas 13.0 - 12.9: total +24.5 58% · Hibernian +12.5 53% · Rangers +12.5 52%  
+Tiros a puerta 3.6 - 6.4: total +9.5 53% · Hibernian +5.5 17% · Rangers +4.5 73%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hibernian + Menos de 6.5 córners de Hibernian + Menos de 2.5 tarjetas de Hibernian → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hibernian + Menos de 6.5 córners de Hibernian + Menos de 2.5 tarjetas de Hibernian + Más de 24.5 faltas + Más de 2.5 goles → prob. 12%, cuota justa 8.25  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Hibernian + Más de 2.5 goles): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 37% · ventaja -3%  
+
+## Sevilla vs Malaga — 07/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 1.5 córners de Malaga** @ **1.16** (Unibet) · prob 80% vs casas 79% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.30 - 0.76)  
+1 57% · X 27% · 2 16%  
+1X 84% · X2 43% · 12 73%  
++1.5 61% · +2.5 34% · +3.5 15% · Ambos marcan 39%  
+Marcadores: 1-0 16% · 0-0 13% · 1-1 13% · 2-0 11%  
+🔎 **Claves**  
+• Forma: Sevilla ✅❌➖➖✅ | Malaga ➖❌❌❌❌  
+• H2H: 22 desde 2006: 11V-6E-5D · 2.8 goles/partido · +2.5 en 59%  
+• Bajas: Sevilla: 1 fuera, 4 duda (Isaac Romero); Malaga: 2 fuera, 2 duda (Rafita, Julen Lobete)  
+• Favorito de las casas: Sevilla @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.3: total +10.5 36% · Sevilla +5.5 54% · Malaga +4.5 26%  
+Tarjetas 2.4 - 2.4: total +4.5 51% · Sevilla +2.5 42% · Malaga +2.5 44%  
+Faltas 13.9 - 13.0: total +25.5 59% · Sevilla +12.5 62% · Malaga +12.5 53%  
+Tiros a puerta 5.6 - 2.8: total +9.5 34% · Sevilla +5.5 48% · Malaga +4.5 16%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles → prob. 45%, cuota justa 2.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles + Más de 12.5 faltas de Sevilla + Menos de 2.5 tarjetas de Sevilla → prob. 15%, cuota justa 6.69  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.93 (producto de piernas) · prob. 45% · ventaja +31% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Malaga + Menos de 2.5 goles): cuota Unibet aprox. 2.25 (producto de piernas) · prob. 59% · ventaja +33% → 1 u en la banca de simulación  
+
+## Sevilla vs Malaga — 07/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 5.5 córners de Malaga** @ **1.14** (Unibet) · prob 83% vs casas 80% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.30 - 0.76)  
+1 57% · X 27% · 2 16%  
+1X 84% · X2 43% · 12 73%  
++1.5 61% · +2.5 34% · +3.5 15% · Ambos marcan 39%  
+Marcadores: 1-0 16% · 0-0 13% · 1-1 13% · 2-0 11%  
+🔎 **Claves**  
+• Forma: Sevilla ✅❌➖➖✅ | Malaga ➖❌❌❌❌  
+• H2H: 22 desde 2006: 11V-6E-5D · 2.8 goles/partido · +2.5 en 59%  
+• Bajas: Sevilla: 1 fuera, 4 duda (Isaac Romero); Malaga: 2 fuera, 2 duda (Rafita, Julen Lobete)  
+• Favorito de las casas: Sevilla @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.3: total +10.5 36% · Sevilla +5.5 54% · Malaga +4.5 26%  
+Tarjetas 2.4 - 2.4: total +4.5 51% · Sevilla +2.5 42% · Malaga +2.5 44%  
+Faltas 13.9 - 13.0: total +25.5 59% · Sevilla +12.5 62% · Malaga +12.5 53%  
+Tiros a puerta 5.6 - 2.8: total +9.5 34% · Sevilla +5.5 48% · Malaga +4.5 16%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles → prob. 45%, cuota justa 2.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles + Más de 12.5 faltas de Sevilla + Menos de 2.5 tarjetas de Sevilla → prob. 15%, cuota justa 6.69  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.93 (producto de piernas) · prob. 45% · ventaja +31% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Malaga + Menos de 2.5 goles): cuota Unibet aprox. 2.25 (producto de piernas) · prob. 59% · ventaja +33% → 1 u en la banca de simulación  
+
+## Sevilla vs Malaga — 07/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 6.5 córners** @ **1.17** (Unibet) · prob 80% vs casas 78% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.30 - 0.76)  
+1 57% · X 27% · 2 16%  
+1X 84% · X2 43% · 12 73%  
++1.5 61% · +2.5 34% · +3.5 15% · Ambos marcan 39%  
+Marcadores: 1-0 16% · 0-0 13% · 1-1 13% · 2-0 11%  
+🔎 **Claves**  
+• Forma: Sevilla ✅❌➖➖✅ | Malaga ➖❌❌❌❌  
+• H2H: 22 desde 2006: 11V-6E-5D · 2.8 goles/partido · +2.5 en 59%  
+• Bajas: Sevilla: 1 fuera, 4 duda (Isaac Romero); Malaga: 2 fuera, 2 duda (Rafita, Julen Lobete)  
+• Favorito de las casas: Sevilla @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.3: total +10.5 36% · Sevilla +5.5 54% · Malaga +4.5 26%  
+Tarjetas 2.4 - 2.4: total +4.5 51% · Sevilla +2.5 42% · Malaga +2.5 44%  
+Faltas 13.9 - 13.0: total +25.5 59% · Sevilla +12.5 62% · Malaga +12.5 53%  
+Tiros a puerta 5.6 - 2.8: total +9.5 34% · Sevilla +5.5 48% · Malaga +4.5 16%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles → prob. 45%, cuota justa 2.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles + Más de 12.5 faltas de Sevilla + Menos de 2.5 tarjetas de Sevilla → prob. 15%, cuota justa 6.69  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.93 (producto de piernas) · prob. 45% · ventaja +31% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Malaga + Menos de 2.5 goles): cuota Unibet aprox. 2.25 (producto de piernas) · prob. 59% · ventaja +33% → 1 u en la banca de simulación  
+
+## Sevilla vs Malaga — 07/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 11.5 córners** @ **1.28** (Unibet) · prob 73% vs casas 72% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.30 - 0.76)  
+1 57% · X 27% · 2 16%  
+1X 84% · X2 43% · 12 73%  
++1.5 61% · +2.5 34% · +3.5 15% · Ambos marcan 39%  
+Marcadores: 1-0 16% · 0-0 13% · 1-1 13% · 2-0 11%  
+🔎 **Claves**  
+• Forma: Sevilla ✅❌➖➖✅ | Malaga ➖❌❌❌❌  
+• H2H: 22 desde 2006: 11V-6E-5D · 2.8 goles/partido · +2.5 en 59%  
+• Bajas: Sevilla: 1 fuera, 4 duda (Isaac Romero); Malaga: 2 fuera, 2 duda (Rafita, Julen Lobete)  
+• Favorito de las casas: Sevilla @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.3: total +10.5 36% · Sevilla +5.5 54% · Malaga +4.5 26%  
+Tarjetas 2.4 - 2.4: total +4.5 51% · Sevilla +2.5 42% · Malaga +2.5 44%  
+Faltas 13.9 - 13.0: total +25.5 59% · Sevilla +12.5 62% · Malaga +12.5 53%  
+Tiros a puerta 5.6 - 2.8: total +9.5 34% · Sevilla +5.5 48% · Malaga +4.5 16%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles → prob. 45%, cuota justa 2.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles + Más de 12.5 faltas de Sevilla + Menos de 2.5 tarjetas de Sevilla → prob. 15%, cuota justa 6.69  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.93 (producto de piernas) · prob. 45% · ventaja +31% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Malaga + Menos de 2.5 goles): cuota Unibet aprox. 2.25 (producto de piernas) · prob. 59% · ventaja +33% → 1 u en la banca de simulación  
+
+## Sevilla vs Malaga — 07/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 2.5 córners de Sevilla** @ **1.08** (Unibet) · prob 88% vs casas 85% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.30 - 0.76)  
+1 57% · X 27% · 2 16%  
+1X 84% · X2 43% · 12 73%  
++1.5 61% · +2.5 34% · +3.5 15% · Ambos marcan 39%  
+Marcadores: 1-0 16% · 0-0 13% · 1-1 13% · 2-0 11%  
+🔎 **Claves**  
+• Forma: Sevilla ✅❌➖➖✅ | Malaga ➖❌❌❌❌  
+• H2H: 22 desde 2006: 11V-6E-5D · 2.8 goles/partido · +2.5 en 59%  
+• Bajas: Sevilla: 1 fuera, 4 duda (Isaac Romero); Malaga: 2 fuera, 2 duda (Rafita, Julen Lobete)  
+• Favorito de las casas: Sevilla @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.3: total +10.5 36% · Sevilla +5.5 54% · Malaga +4.5 26%  
+Tarjetas 2.4 - 2.4: total +4.5 51% · Sevilla +2.5 42% · Malaga +2.5 44%  
+Faltas 13.9 - 13.0: total +25.5 59% · Sevilla +12.5 62% · Malaga +12.5 53%  
+Tiros a puerta 5.6 - 2.8: total +9.5 34% · Sevilla +5.5 48% · Malaga +4.5 16%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles → prob. 45%, cuota justa 2.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles + Más de 12.5 faltas de Sevilla + Menos de 2.5 tarjetas de Sevilla → prob. 15%, cuota justa 6.69  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.93 (producto de piernas) · prob. 45% · ventaja +31% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Malaga + Menos de 2.5 goles): cuota Unibet aprox. 2.25 (producto de piernas) · prob. 59% · ventaja +33% → 1 u en la banca de simulación  
+
+## Sevilla vs Malaga — 07/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 8.5 córners de Sevilla** @ **1.18** (Unibet) · prob 78% vs casas 78% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.30 - 0.76)  
+1 57% · X 27% · 2 16%  
+1X 84% · X2 43% · 12 73%  
++1.5 61% · +2.5 34% · +3.5 15% · Ambos marcan 39%  
+Marcadores: 1-0 16% · 0-0 13% · 1-1 13% · 2-0 11%  
+🔎 **Claves**  
+• Forma: Sevilla ✅❌➖➖✅ | Malaga ➖❌❌❌❌  
+• H2H: 22 desde 2006: 11V-6E-5D · 2.8 goles/partido · +2.5 en 59%  
+• Bajas: Sevilla: 1 fuera, 4 duda (Isaac Romero); Malaga: 2 fuera, 2 duda (Rafita, Julen Lobete)  
+• Favorito de las casas: Sevilla @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.3: total +10.5 36% · Sevilla +5.5 54% · Malaga +4.5 26%  
+Tarjetas 2.4 - 2.4: total +4.5 51% · Sevilla +2.5 42% · Malaga +2.5 44%  
+Faltas 13.9 - 13.0: total +25.5 59% · Sevilla +12.5 62% · Malaga +12.5 53%  
+Tiros a puerta 5.6 - 2.8: total +9.5 34% · Sevilla +5.5 48% · Malaga +4.5 16%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles → prob. 45%, cuota justa 2.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles + Más de 12.5 faltas de Sevilla + Menos de 2.5 tarjetas de Sevilla → prob. 15%, cuota justa 6.69  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.93 (producto de piernas) · prob. 45% · ventaja +31% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Malaga + Menos de 2.5 goles): cuota Unibet aprox. 2.25 (producto de piernas) · prob. 59% · ventaja +33% → 1 u en la banca de simulación  
 
 ## Alverca vs Moreirense — 07/12 · 21:15
 
@@ -2008,4 +1972,161 @@ Faltas 13.8 - 13.0: total +26.5 51% · Alverca +13.5 51% · Moreirense +13.5 43%
 Tiros a puerta 4.6 - 3.4: total +8.5 40% · Alverca +4.5 47% · Moreirense +3.5 43%  
 🧩 Crear apuesta: Menos de 4.5 córners de Moreirense + Menos de 5.5 tarjetas + Menos de 2.5 goles → prob. 32%, cuota justa 3.17 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 córners de Moreirense + Menos de 5.5 tarjetas + Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 13.5 faltas de Moreirense → prob. 13%, cuota justa 7.50  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Moreirense + Menos de 2.5 goles): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 46% · ventaja +7% → 1 u en la banca de simulación  
+
+## Alverca vs Moreirense — 07/12 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 2.5 córners de Moreirense** @ **1.46** (Unibet) · prob 60% vs casas 63% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.20 - 1.06)  
+1 45% · X 29% · 2 26%  
+1X 74% · X2 55% · 12 71%  
++1.5 67% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
+Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Alverca ✅❌❌➖✅ | Moreirense ❌✅✅❌❌  
+• H2H: 2 desde 2025: 1V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
+• Bajas: Alverca: 1 fuera, 1 duda (Sabit Abdulai); Moreirense: 0 fuera, 3 duda  
+• Favorito de las casas: Alverca @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 3.2: total +9.5 39% · Alverca +5.5 47% · Moreirense +4.5 23%  
+Tarjetas 2.1 - 2.5: total +5.5 32% · Alverca +2.5 34% · Moreirense +2.5 46%  
+Faltas 13.8 - 13.0: total +26.5 51% · Alverca +13.5 51% · Moreirense +13.5 43%  
+Tiros a puerta 4.6 - 3.4: total +8.5 40% · Alverca +4.5 47% · Moreirense +3.5 43%  
+🧩 Crear apuesta: Menos de 4.5 córners de Moreirense + Menos de 5.5 tarjetas + Menos de 2.5 goles → prob. 32%, cuota justa 3.17 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Moreirense + Menos de 5.5 tarjetas + Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 13.5 faltas de Moreirense → prob. 13%, cuota justa 7.50  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Moreirense + Menos de 2.5 goles): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 46% · ventaja +7% → 1 u en la banca de simulación  
+
+## Alverca vs Moreirense — 07/12 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 3.5 córners de Moreirense** @ **1.68** (Unibet) · prob 58% vs casas 55% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.20 - 1.06)  
+1 45% · X 29% · 2 26%  
+1X 74% · X2 55% · 12 71%  
++1.5 67% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
+Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Alverca ✅❌❌➖✅ | Moreirense ❌✅✅❌❌  
+• H2H: 2 desde 2025: 1V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
+• Bajas: Alverca: 1 fuera, 1 duda (Sabit Abdulai); Moreirense: 0 fuera, 3 duda  
+• Favorito de las casas: Alverca @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 3.2: total +9.5 39% · Alverca +5.5 47% · Moreirense +4.5 23%  
+Tarjetas 2.1 - 2.5: total +5.5 32% · Alverca +2.5 34% · Moreirense +2.5 46%  
+Faltas 13.8 - 13.0: total +26.5 51% · Alverca +13.5 51% · Moreirense +13.5 43%  
+Tiros a puerta 4.6 - 3.4: total +8.5 40% · Alverca +4.5 47% · Moreirense +3.5 43%  
+🧩 Crear apuesta: Menos de 4.5 córners de Moreirense + Menos de 5.5 tarjetas + Menos de 2.5 goles → prob. 32%, cuota justa 3.17 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Moreirense + Menos de 5.5 tarjetas + Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 13.5 faltas de Moreirense → prob. 13%, cuota justa 7.50  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Moreirense + Menos de 2.5 goles): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 46% · ventaja +7% → 1 u en la banca de simulación  
+
+## Alverca vs Moreirense — 07/12 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 4.5 córners de Alverca** @ **1.48** (Unibet) · prob 62% vs casas 62% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.20 - 1.06)  
+1 45% · X 29% · 2 26%  
+1X 74% · X2 55% · 12 71%  
++1.5 67% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
+Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Alverca ✅❌❌➖✅ | Moreirense ❌✅✅❌❌  
+• H2H: 2 desde 2025: 1V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
+• Bajas: Alverca: 1 fuera, 1 duda (Sabit Abdulai); Moreirense: 0 fuera, 3 duda  
+• Favorito de las casas: Alverca @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 3.2: total +9.5 39% · Alverca +5.5 47% · Moreirense +4.5 23%  
+Tarjetas 2.1 - 2.5: total +5.5 32% · Alverca +2.5 34% · Moreirense +2.5 46%  
+Faltas 13.8 - 13.0: total +26.5 51% · Alverca +13.5 51% · Moreirense +13.5 43%  
+Tiros a puerta 4.6 - 3.4: total +8.5 40% · Alverca +4.5 47% · Moreirense +3.5 43%  
+🧩 Crear apuesta: Menos de 4.5 córners de Moreirense + Menos de 5.5 tarjetas + Menos de 2.5 goles → prob. 32%, cuota justa 3.17 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Moreirense + Menos de 5.5 tarjetas + Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 13.5 faltas de Moreirense → prob. 13%, cuota justa 7.50  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Moreirense + Menos de 2.5 goles): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 46% · ventaja +7% → 1 u en la banca de simulación  
+
+## Alverca vs Moreirense — 07/12 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 6.5 córners de Alverca** @ **1.49** (Unibet) · prob 63% vs casas 62% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.20 - 1.06)  
+1 45% · X 29% · 2 26%  
+1X 74% · X2 55% · 12 71%  
++1.5 67% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
+Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Alverca ✅❌❌➖✅ | Moreirense ❌✅✅❌❌  
+• H2H: 2 desde 2025: 1V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
+• Bajas: Alverca: 1 fuera, 1 duda (Sabit Abdulai); Moreirense: 0 fuera, 3 duda  
+• Favorito de las casas: Alverca @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 3.2: total +9.5 39% · Alverca +5.5 47% · Moreirense +4.5 23%  
+Tarjetas 2.1 - 2.5: total +5.5 32% · Alverca +2.5 34% · Moreirense +2.5 46%  
+Faltas 13.8 - 13.0: total +26.5 51% · Alverca +13.5 51% · Moreirense +13.5 43%  
+Tiros a puerta 4.6 - 3.4: total +8.5 40% · Alverca +4.5 47% · Moreirense +3.5 43%  
+🧩 Crear apuesta: Menos de 4.5 córners de Moreirense + Menos de 5.5 tarjetas + Menos de 2.5 goles → prob. 32%, cuota justa 3.17 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Moreirense + Menos de 5.5 tarjetas + Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 13.5 faltas de Moreirense → prob. 13%, cuota justa 7.50  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Moreirense + Menos de 2.5 goles): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 46% · ventaja +7% → 1 u en la banca de simulación  
+
+## Alverca vs Moreirense — 07/12 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 7.5 córners** @ **1.34** (Unibet) · prob 66% vs casas 68% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.20 - 1.06)  
+1 45% · X 29% · 2 26%  
+1X 74% · X2 55% · 12 71%  
++1.5 67% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
+Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Alverca ✅❌❌➖✅ | Moreirense ❌✅✅❌❌  
+• H2H: 2 desde 2025: 1V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
+• Bajas: Alverca: 1 fuera, 1 duda (Sabit Abdulai); Moreirense: 0 fuera, 3 duda  
+• Favorito de las casas: Alverca @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 3.2: total +9.5 39% · Alverca +5.5 47% · Moreirense +4.5 23%  
+Tarjetas 2.1 - 2.5: total +5.5 32% · Alverca +2.5 34% · Moreirense +2.5 46%  
+Faltas 13.8 - 13.0: total +26.5 51% · Alverca +13.5 51% · Moreirense +13.5 43%  
+Tiros a puerta 4.6 - 3.4: total +8.5 40% · Alverca +4.5 47% · Moreirense +3.5 43%  
+🧩 Crear apuesta: Menos de 4.5 córners de Moreirense + Menos de 5.5 tarjetas + Menos de 2.5 goles → prob. 32%, cuota justa 3.17 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Moreirense + Menos de 5.5 tarjetas + Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 13.5 faltas de Moreirense → prob. 13%, cuota justa 7.50  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Moreirense + Menos de 2.5 goles): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 46% · ventaja +7% → 1 u en la banca de simulación  
+
+## Alverca vs Moreirense — 07/12 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 9.5 córners** @ **1.71** (Unibet) · prob 57% vs casas 54% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.20 - 1.06)  
+1 45% · X 29% · 2 26%  
+1X 74% · X2 55% · 12 71%  
++1.5 67% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
+Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Alverca ✅❌❌➖✅ | Moreirense ❌✅✅❌❌  
+• H2H: 2 desde 2025: 1V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
+• Bajas: Alverca: 1 fuera, 1 duda (Sabit Abdulai); Moreirense: 0 fuera, 3 duda  
+• Favorito de las casas: Alverca @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 3.2: total +9.5 39% · Alverca +5.5 47% · Moreirense +4.5 23%  
+Tarjetas 2.1 - 2.5: total +5.5 32% · Alverca +2.5 34% · Moreirense +2.5 46%  
+Faltas 13.8 - 13.0: total +26.5 51% · Alverca +13.5 51% · Moreirense +13.5 43%  
+Tiros a puerta 4.6 - 3.4: total +8.5 40% · Alverca +4.5 47% · Moreirense +3.5 43%  
+🧩 Crear apuesta: Menos de 4.5 córners de Moreirense + Menos de 5.5 tarjetas + Menos de 2.5 goles → prob. 32%, cuota justa 3.17 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Moreirense + Menos de 5.5 tarjetas + Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 13.5 faltas de Moreirense → prob. 13%, cuota justa 7.50  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Moreirense + Menos de 2.5 goles): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 46% · ventaja +7% → 1 u en la banca de simulación  
 

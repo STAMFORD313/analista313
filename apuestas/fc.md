@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 06/12/2026 20:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 06/12/2026 21:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Krkula vs llulle — 06/12 · 20:58
+## riko vs vivienne — 06/12 · 21:28
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Krkula** @ **2.20** (Unibet) · prob 53% vs casas 40% · ventaja +17%
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Empate** @ **5.40** (Unibet) · prob 20% vs casas 16% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 94.283 partidos)  
+Goles esperados: riko 2.89 · vivienne 2.25  
+Ganador: riko 53% · empate 20% · vivienne 27%  
+Total: más de 5.5 goles 41% · menos 59%  
+Hándicap riko: −1.5 34% · −2.5 20%  
+🔎 **Claves**  
+• Forma: riko ✅➖❌❌❌ | vivienne ❌✅✅✅➖  
+• Partidos: riko 900 | vivienne 1192  
+• Liga: Europa League  
+• Unibet: 1 1.58 · X 5.40 · 2 3.15 (sin margen 56%/16%/28%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.40 (+7%) · Paf España 5.40 (+7%)  
+
+## Shinobu vs SDI — 06/12 · 21:32
+
+👀 candidata · 🎮⚽ FC 27 · Copa America · **Empate** @ **7.00** (Unibet) · prob 18% vs casas 12% · ventaja +27%
+
+- ✅ Valor: ventaja +27% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 94.283 partidos)  
+Goles esperados: Shinobu 3.21 · SDI 3.29  
+Ganador: Shinobu 37% · empate 18% · SDI 44%  
+Total: más de 6.5 goles 47% · menos 53%  
+Hándicap SDI: −1.5 28% · −2.5 17%  
+🔎 **Claves**  
+• Forma: Shinobu ❌✅✅✅✅ | SDI ✅❌❌✅✅  
+• Partidos: Shinobu 2028 | SDI 948  
+• Liga: Copa America  
+• Unibet: 1 1.53 · X 7.00 · 2 2.85 (sin margen 57%/12%/31%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.00 (+27%) · Paf España 7.00 (+27%)  
+
+## spirtes vs ramzes — 06/12 · 21:32
+
+👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana spirtes** @ **2.60** (Unibet) · prob 45% vs casas 34% · ventaja +17%
 
 - ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 94.257 partidos)  
-Goles esperados: Krkula 3.12 · llulle 2.49  
-Ganador: Krkula 53% · empate 19% · llulle 28%  
-Total: más de 5.5 goles 49% · menos 51%  
-Hándicap Krkula: −1.5 35% · −2.5 21%  
+📊 **Escenarios** (Poisson por jugador, 94.283 partidos)  
+Goles esperados: spirtes 3.21 · ramzes 3.20  
+Ganador: spirtes 45% · empate 18% · ramzes 37%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap spirtes: −1.5 27% · −2.5 16%  
 🔎 **Claves**  
-• Forma: Krkula ❌✅✅➖✅ | llulle ➖✅❌❌✅  
-• Partidos: Krkula 930 | llulle 1123  
-• Liga: Premier League  
-• Unibet: 1 2.20 · X 5.80 · 2 1.96 (sin margen 40%/15%/45%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.20 (+17%) · Paf España 2.20 (+17%)  
-
-## ramzes vs SDI — 06/12 · 20:58
-
-👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana SDI** @ **2.30** (Unibet) · prob 47% vs casas 38% · ventaja +9%
-
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 94.257 partidos)  
-Goles esperados: ramzes 3.70 · SDI 3.55  
-Ganador: ramzes 36% · empate 17% · SDI 47%  
-Total: más de 7.5 goles 44% · menos 56%  
-Hándicap ramzes: −1.5 30% · −2.5 19%  
-🔎 **Claves**  
-• Forma: ramzes ➖❌❌✅➖ | SDI ❌➖✅❌❌  
-• Partidos: ramzes 1471 | SDI 946  
+• Forma: spirtes ✅❌❌✅❌ | ramzes ❌❌✅➖❌  
+• Partidos: spirtes 1692 | ramzes 1472  
 • Liga: Copa America  
-• Unibet: 1 1.88 · X 5.75 · 2 2.30 (sin margen 47%/15%/38%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.30 (+9%) · Paf España 2.30 (+9%)  
-
-## Animal vs llulle — 06/12 · 21:10
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Animal** @ **2.23** (Unibet) · prob 50% vs casas 39% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 94.257 partidos)  
-Goles esperados: Animal 3.41 · llulle 2.94  
-Ganador: Animal 49% · empate 18% · llulle 32%  
-Total: más de 6.5 goles 45% · menos 55%  
-Hándicap Animal: −1.5 34% · −2.5 20%  
-🔎 **Claves**  
-• Forma: Animal ❌❌✅➖➖ | llulle ➖✅❌❌✅  
-• Partidos: Animal 1123 | llulle 1123  
-• Liga: Premier League  
-• Unibet: 1 2.23 · X 3.65 · 2 2.33 (sin margen 39%/24%/37%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.23 (+10%) · Paf España 2.23 (+10%)  
+• Unibet: 1 2.60 · X 5.75 · 2 1.73 (sin margen 34%/15%/51%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.60 (+17%) · Paf España 2.60 (+17%)  
 
