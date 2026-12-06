@@ -1,42 +1,44 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 06/12/2026 16:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 06/12/2026 17:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## riko vs pecata1505 — 06/12 · 17:20
+## vivienne vs dani — 06/12 · 17:32
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana riko** @ **1.44** (cuota justa (sin casa)) · prob 69% vs casas 69% · ventaja +0%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Empate** @ **7.00** (Unibet) · prob 19% vs casas 12% · ventaja +33%
 
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +33% (mín. 17% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 93.996 partidos)  
-Goles esperados: riko 3.02 · pecata1505 1.63  
-Ganador: riko 69% · empate 17% · pecata1505 14%  
-Total: más de 4.5 goles 50% · menos 50%  
-Hándicap riko: −1.5 47% · −2.5 29%  
+📊 **Escenarios** (Poisson por jugador, 94.076 partidos)  
+Goles esperados: vivienne 2.92 · dani 3.06  
+Ganador: vivienne 38% · empate 19% · dani 43%  
+Total: más de 5.5 goles 55% · menos 45%  
+Hándicap dani: −1.5 28% · −2.5 16%  
 🔎 **Claves**  
-• Forma: riko ❌❌✅✅➖ | pecata1505 ❌✅❌❌❌  
-• Partidos: riko 880 | pecata1505 266  
+• Forma: vivienne ✅❌❌❌❌ | dani ✅✅✅➖➖  
+• Partidos: vivienne 1178 | dani 175  
 • Liga: World Cup B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+• Unibet: 1 1.60 · X 7.00 · 2 2.65 (sin margen 55%/12%/33%) · ventaja +33%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.00 (+33%) · Paf España 7.00 (+33%)  
 
-## kanufriev vs SDI — 06/12 · 17:26
+## Mani vs Linox — 06/12 · 17:35
 
-👀 candidata · 🎮⚽ FC 27 · A-League · **Gana kanufriev** @ **1.43** (cuota justa (sin casa)) · prob 70% vs casas 70% · ventaja +0%
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana Linox** @ **2.23** (Unibet) · prob 47% vs casas 39% · ventaja +5%
 
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +5% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 93.996 partidos)  
-Goles esperados: kanufriev 3.85 · SDI 2.80  
-Ganador: kanufriev 70% · empate 14% · SDI 16%  
-Total: más de 6.5 goles 50% · menos 50%  
-Hándicap kanufriev: −1.5 42% · −2.5 28%  
+📊 **Escenarios** (Poisson por jugador, 94.076 partidos)  
+Goles esperados: Mani 2.04 · Linox 2.28  
+Ganador: Mani 30% · empate 22% · Linox 47%  
+Total: más de 4.5 goles 43% · menos 57%  
+Hándicap Linox: −1.5 26% · −2.5 13%  
 🔎 **Claves**  
-• Forma: kanufriev ❌❌✅✅✅ | SDI ❌✅✅❌✅  
-• Partidos: kanufriev 397 | SDI 928  
-• Liga: A-League  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+• Forma: Mani ✅❌❌➖✅ | Linox ✅✅❌❌✅  
+• Partidos: Mani 1302 | Linox 1109  
+• Liga: Champions League A  
+• Unibet: 1 2.14 · X 4.30 · 2 2.23 (sin margen 41%/20%/39%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.23 (+5%) · Paf España 2.23 (+5%)  
 
 ## pecata1505 vs riko — 06/12 · 18:20
 
