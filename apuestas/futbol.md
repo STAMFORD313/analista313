@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 06/12/2026 22:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## River Plate vs Independiente — 06/12 · 23:00
-
-👀 candidata · 🇦🇷 Liga Profesional · **Gana River Plate** @ **1.46** (Bet365) · prob 65% vs casas 65% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.40 - 0.89)  
-1 51% · X 27% · 2 22%  
-1X 78% · X2 49% · 12 73%  
-+1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 45%  
-Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
-🔎 **Claves**  
-• Forma: River Plate ✅❌✅✅✅ | Independiente ❌➖✅✅➖  
-• H2H: 18 desde 2012: 9V-5E-4D · 2.1 goles/partido · +2.5 en 39%  
-• Bajas: River Plate: sin bajas; Independiente: sin bajas  
-• Favorito de las casas: River Plate @ 1.46  
+Actualizado 06/12/2026 23:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Vancouver Whitecaps vs San Jose Earthquakes — 07/12 · 00:30
 
