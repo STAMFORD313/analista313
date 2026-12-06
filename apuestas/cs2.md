@@ -1,26 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 06/12/2026 14:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Avengers vs Morningstar — 06/12 · 15:00
-
-👀 candidata · 🎮 CS2 · ESL Challenger League Season 52: Asia - Cup 4 · **Gana Avengers** @ **2.50** (Thunderpick) · prob 39% vs casas 36% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo por mapa, 77.635 partidos)  
-Mapa: Avengers 44% · Serie BO3: Avengers 41% - 59% Morningstar  
-Casas: Avengers 36% · Morningstar 64%  
-🔎 **Claves**  
-• Elo: Avengers 1520 (2 series) | Morningstar 1583 (29 series)  
-• Forma: Avengers ✅✅ | Morningstar ❌❌❌✅✅  
-• H2H: sin precedentes  
-• Torneo: ESL Challenger League Season 52: Asia - Cup 4 (nivel C)  
-• Cambios de plantilla: ninguno  
-🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
-• Avengers gana 2-1: 19% → cuota justa 5.25  
-• Morningstar gana 2-1: 24% → cuota justa 4.15  
+Actualizado 06/12/2026 15:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Phantom vs Hype Tech — 06/12 · 16:00
 
