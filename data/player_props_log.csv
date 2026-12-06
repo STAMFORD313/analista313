@@ -21008,6 +21008,7 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-11-22,Osasuna vs Malaga,Álex Pastor,To give an assist,0.5,18.0,0.0556,0.0217,1,0.0,0
 2026-11-22,Osasuna vs Malaga,Diego Rico,To give an assist,0.5,8.5,0.1176,0.0275,1,0.0,0
 2026-11-22,Osasuna vs Malaga,Ante Budimir,Player's shots on target,1.5,1.63,0.6135,0.2571,1,1.0,0
+2026-11-22,Osasuna vs Malaga,Iker Muñoz,To Score,0.5,8.5,0.1176,0.0202,0,0.0,0
 2026-11-22,Osasuna vs Malaga,Jon Moncayola,To Get a Card,0.5,3.9,0.2564,0.2362,1,0.0,0
 2026-11-22,Osasuna vs Malaga,Valentin Rosier,To Score,0.5,10.5,0.0952,0.0338,1,0.0,0
 2026-11-22,Osasuna vs Malaga,Einar Galilea,To Get a Card,0.5,2.9,0.3448,0.0492,0,0.0,0
@@ -21048,7 +21049,7 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-11-22,Osasuna vs Malaga,Alejandro Catena,To Score,0.5,10.5,0.0952,0.0691,1,0.0,0
 2026-11-22,Osasuna vs Malaga,Adrián Niño,Player's shots on target,1.5,2.95,0.339,0.3404,1,0.0,0
 2026-11-22,Osasuna vs Malaga,Izan Merino,To Get a Card,0.5,3.3,0.303,0.0301,0,0.0,0
-2026-11-22,Osasuna vs Malaga,Iker Muñoz,To Score,0.5,8.5,0.1176,0.0202,0,0.0,0
+2026-11-22,Osasuna vs Malaga,Ante Budimir,To Get a Card,0.5,4.0,0.25,0.1525,1,0.0,0
 2026-11-22,Osasuna vs Malaga,Ante Budimir,To give an assist,0.5,4.8,0.2083,0.0323,1,0.0,0
 2026-11-22,Osasuna vs Malaga,Pablo Martínez,Player's shots on target,0.5,3.3,0.303,0.2665,1,0.0,0
 2026-11-22,Osasuna vs Malaga,Iker Muñoz,To score at least 2 goals,1.5,81.0,0.0123,0.0002,0,0.0,0
@@ -21063,7 +21064,6 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-11-22,Osasuna vs Malaga,Valentin Rosier,To give an assist,0.5,7.0,0.1429,0.0247,1,1.0,1
 2026-11-22,Osasuna vs Malaga,Einar Galilea,To Score,0.5,13.0,0.0769,0.0201,0,0.0,0
 2026-11-22,Osasuna vs Malaga,Rafa Rodríguez,Player's shots on target,0.5,2.6,0.3846,0.3072,1,0.0,0
-2026-11-22,Osasuna vs Malaga,Ante Budimir,To Get a Card,0.5,4.0,0.25,0.1525,1,0.0,0
 2026-11-22,Osasuna vs Malaga,Enzo Boyomo,To Get a Card,0.5,3.05,0.3279,0.1442,1,0.0,0
 2026-11-22,Osasuna vs Malaga,Raúl García,Player's shots on target,1.5,2.85,0.3509,0.0168,0,0.0,0
 2026-11-22,Osasuna vs Malaga,Jon Moncayola,To Score,0.5,10.0,0.1,0.039,1,0.0,0
@@ -31882,30 +31882,30 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-11-29,Nijmegen vs Twente,Robin Pröpper,To score at least 2 goals,1.5,81.0,0.0123,0.0025,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Noé Lebreton,To score at least 2 goals,1.5,21.0,0.0476,0.0086,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Dusan Tadic,To Score,0.5,4.1,0.2439,0.1741,1,0.0,0
+2026-11-29,Nijmegen vs Twente,Younes Taha,To score at least 3 goals,2.5,81.0,0.0123,0.0004,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Wout Weghorst,To score at least 3 goals,2.5,17.0,0.0588,0.0074,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Mitchel Bakker,To Get a Card,0.5,4.2,0.2381,0.1666,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Mitchel Bakker,To give an assist,0.5,9.0,0.1111,0.0858,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Ruud Nijstad,Player's shots on target,0.5,3.9,0.2564,0.1257,1,1.0,1
 2026-11-29,Nijmegen vs Twente,Daouda Weidmann,Player's shots on target,0.5,1.63,0.6135,0.1535,0,1.0,1
 2026-11-29,Nijmegen vs Twente,Darko Nejasmic,Player's shots on target,0.5,3.8,0.2632,0.3132,1,0.0,0
-2026-11-29,Nijmegen vs Twente,Younes Taha,To score at least 3 goals,2.5,81.0,0.0123,0.0004,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Daan Rots,Player's shots on target,1.5,3.5,0.2857,0.1364,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Daouda Weidmann,To give an assist,0.5,4.2,0.2381,0.0303,0,0.0,0
 2026-11-29,Nijmegen vs Twente,Noé Lebreton,Player's shots on target,0.5,1.95,0.5128,0.3788,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Marko Pjaca,To give an assist,0.5,3.7,0.2703,0.0143,0,0.0,0
+2026-11-29,Nijmegen vs Twente,Ramiz Zerrouki,Player's shots on target,0.5,3.5,0.2857,0.2519,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Clement Bischoff,Player's shots on target,0.5,2.1,0.4762,0.3168,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Kevin Kers,To give an assist,0.5,5.8,0.1724,0.0104,0,0.0,0
 2026-11-29,Nijmegen vs Twente,Daouda Weidmann,Player's shots on target,1.5,3.7,0.2703,0.0124,0,1.0,0
 2026-11-29,Nijmegen vs Twente,Marko Pjaca,Player's shots on target,0.5,1.54,0.6494,0.1279,0,0.0,0
 2026-11-29,Nijmegen vs Twente,Marko Pjaca,Player's shots on target,1.5,3.3,0.303,0.0086,0,0.0,0
 2026-11-29,Nijmegen vs Twente,Daan Rots,Player's shots on target,0.5,1.6,0.625,0.4745,1,0.0,0
-2026-11-29,Nijmegen vs Twente,Bryan Linssen,To give an assist,0.5,5.2,0.1923,0.0546,1,0.0,0
+2026-11-29,Nijmegen vs Twente,Younes Taha,To Get a Card,0.5,3.8,0.2632,0.1339,1,1.0,1
 2026-11-29,Nijmegen vs Twente,Younes Taha,Player's shots on target,0.5,1.67,0.5988,0.5249,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Dusan Tadic,Player's shots on target,0.5,2.1,0.4762,0.4376,1,0.0,0
-2026-11-29,Nijmegen vs Twente,Ramiz Zerrouki,Player's shots on target,0.5,3.5,0.2857,0.2519,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Wout Weghorst,To give an assist,0.5,4.7,0.2128,0.1156,1,1.0,1
 2026-11-29,Nijmegen vs Twente,Dusan Tadic,To give an assist,0.5,4.2,0.2381,0.152,1,0.0,0
-2026-11-29,Nijmegen vs Twente,Younes Taha,To Get a Card,0.5,3.8,0.2632,0.1339,1,1.0,1
+2026-11-29,Nijmegen vs Twente,Bryan Linssen,To give an assist,0.5,5.2,0.1923,0.0546,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Noé Lebreton,To Get a Card,0.5,2.9,0.3448,0.1774,1,1.0,1
 2026-11-29,Nijmegen vs Twente,Clement Bischoff,To Score,0.5,4.2,0.2381,0.1751,1,0.0,0
 2026-11-29,Nijmegen vs Twente,Marko Pjaca,To score at least 2 goals,1.5,11.5,0.087,0.0015,0,0.0,0
@@ -37316,17 +37316,17 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-05,Charlton vs Birmingham,Ivan Mesik,Player's shots on target,0.5,2.6,0.3846,0.1943,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Jay Stansfield,To score at least 2 goals,1.5,12.5,0.08,0.0127,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Tyreece Campbell,Player's shots on target,0.5,1.75,0.5714,0.4069,1,0.0,0
-2026-12-05,Charlton vs Birmingham,Sonny Carey,To Score,0.5,3.3,0.303,0.0793,1,0.0,0
+2026-12-05,Charlton vs Birmingham,Ethan Laird,To Get a Card,0.5,3.8,0.2632,0.1922,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Joe Rankin-Costello,Player's shots on target,0.5,3.3,0.303,0.2619,1,1.0,1
 2026-12-05,Charlton vs Birmingham,Sonny Carey,To give an assist,0.5,5.75,0.1739,0.078,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Ivan Mesik,To Get a Card,0.5,3.7,0.2703,0.1705,1,0.0,0
-2026-12-05,Charlton vs Birmingham,Ethan Laird,To Get a Card,0.5,3.8,0.2632,0.1922,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Ivan Mesik,To give an assist,0.5,6.25,0.16,0.0175,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Sonny Carey,To score at least 2 goals,1.5,17.0,0.0588,0.0032,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Patrick Roberts,To give an assist,0.5,4.8,0.2083,0.0292,0,0.0,0
 2026-12-05,Charlton vs Birmingham,Liam Millar,To score at least 3 goals,2.5,71.0,0.0141,0.0006,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Dael Fry,To Score,0.5,9.0,0.1111,0.0262,0,0.0,0
 2026-12-05,Charlton vs Birmingham,Phil Neumann,Player's shots on target,0.5,3.5,0.2857,0.2235,1,0.0,0
+2026-12-05,Charlton vs Birmingham,Sonny Carey,To Score,0.5,3.3,0.303,0.0793,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Alex Cochrane,To Score,0.5,6.75,0.1481,0.0783,1,0.0,0
 2026-12-05,Charlton vs Birmingham,Ethan Laird,To Score,0.5,8.5,0.1176,0.0192,1,1.0,1
 2026-12-05,Charlton vs Birmingham,Ethan Laird,Player's shots on target,0.5,3.7,0.2703,0.15,1,1.0,1
@@ -39880,7 +39880,6 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-05,Barcelona vs Celta,Sebastián Cáceres,To Get a Card,0.5,3.4,0.2941,0.1409,1,0.0,0
 2026-12-05,Barcelona vs Celta,Pedri,To score at least 2 goals,1.5,30.0,0.0333,0.0002,0,0.0,0
 2026-12-05,Barcelona vs Celta,Ilaix Moriba,To give an assist,0.5,9.5,0.1053,0.0612,1,0.0,0
-2026-12-05,Barcelona vs Celta,Marcos Alonso,Player's shots on target,0.5,4.4,0.2273,0.0718,1,0.0,0
 2026-12-05,Barcelona vs Celta,Javi Rodríguez,To give an assist,0.5,16.0,0.0625,0.0544,1,0.0,0
 2026-12-05,Barcelona vs Celta,Raphinha,Player's shots on target,4.5,6.5,0.1538,0.0,0,2.0,0
 2026-12-05,Barcelona vs Celta,Hugo Burcio,Player's shots on target,0.5,4.7,0.2128,0.0703,0,0.0,0
@@ -39905,6 +39904,7 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-05,Barcelona vs Celta,Pau Cubarsí,Player's shots on target,0.5,3.2,0.3125,0.0939,1,0.0,0
 2026-12-05,Barcelona vs Celta,Eric García,To score at least 2 goals,1.5,56.0,0.0179,0.0011,1,0.0,0
 2026-12-05,Barcelona vs Celta,Fermín López,Player's shots on target,2.5,5.2,0.1923,0.0628,1,1.0,0
+2026-12-05,Barcelona vs Celta,Couhaib Driouech,To give an assist,0.5,8.0,0.125,0.1236,1,0.0,0
 2026-12-05,Barcelona vs Celta,Sergio Carreira,To give an assist,0.5,13.0,0.0769,0.0718,1,0.0,0
 2026-12-05,Barcelona vs Celta,Hugo Álvarez,To give an assist,0.5,8.0,0.125,0.0329,0,0.0,0
 2026-12-05,Barcelona vs Celta,Aleix Febas,To give an assist,0.5,10.0,0.1,0.0117,0,0.0,0
@@ -39912,7 +39912,7 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-05,Barcelona vs Celta,Javi Rodríguez,Player's shots on target,0.5,4.2,0.2381,0.1637,1,0.0,0
 2026-12-05,Barcelona vs Celta,Yoel Lago,To score at least 2 goals,1.5,141.0,0.0071,0.0001,0,0.0,0
 2026-12-05,Barcelona vs Celta,Raphinha,Player's shots on target,3.5,3.6,0.2778,0.0002,0,2.0,0
-2026-12-05,Barcelona vs Celta,Couhaib Driouech,To give an assist,0.5,8.0,0.125,0.1236,1,0.0,0
+2026-12-05,Barcelona vs Celta,Marcos Alonso,Player's shots on target,0.5,4.4,0.2273,0.0718,1,0.0,0
 2026-12-05,Barcelona vs Celta,Williot Swedberg,To score at least 2 goals,1.5,46.0,0.0217,0.0007,0,1.0,0
 2026-12-05,Barcelona vs Celta,Fermín López,Player's shots on target,0.5,1.26,0.7937,0.5932,1,1.0,1
 2026-12-05,Barcelona vs Celta,Anthony Gordon,To give an assist,0.5,2.8,0.3571,0.1414,1,0.0,0
@@ -40591,4 +40591,209 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-06,Genclerbirligi vs Eyupspor,Cheikh Niasse,To Score,0.5,6.1,0.1639,0.0181,1,0.0,0
 2026-12-06,Genclerbirligi vs Eyupspor,Ogulcan Ulgun,To score at least 2 goals,1.5,21.0,0.0476,0.0077,1,0.0,0
 2026-12-06,Genclerbirligi vs Eyupspor,Pedro Pereira,To Score,0.5,4.9,0.2041,0.016,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Artem Stepanov,To score at least 2 goals,1.5,15.0,0.0667,0.0564,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Nikolas Panagiotou,Player's shots on target,0.5,4.5,0.2222,0.1136,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Davy Klaassen,To give an assist,0.5,3.3,0.303,0.1036,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Oscar Gloukh,To Score,0.5,2.2,0.4545,0.1236,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Matisse Didden,Player's shots on target,0.5,4.3,0.2326,0.1852,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Rayane Bounida,Player's shots on target,1.5,3.8,0.2632,0.0077,0,1.0,0
+2026-12-06,Ajax vs Utrecht,Tolu Arokodare,To Score,0.5,1.54,0.6494,0.2777,1,2.0,1
+2026-12-06,Ajax vs Utrecht,Davy Klaassen,Player's shots on target,0.5,1.37,0.7299,0.394,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Tolu Arokodare,To score at least 2 goals,1.5,3.2,0.3125,0.0427,1,2.0,1
+2026-12-06,Ajax vs Utrecht,Thilo Kehrer,To give an assist,0.5,8.0,0.125,0.0137,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Lucas Rosa,To give an assist,0.5,6.0,0.1667,0.0775,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Lucas Rosa,Player's shots on target,0.5,2.7,0.3704,0.1191,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Ángel Alarcón,To Score,0.5,4.0,0.25,0.0596,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Thilo Kehrer,To Score,0.5,6.0,0.1667,0.0237,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Oualid Agougil,To Score,0.5,7.0,0.1429,0.0255,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Joris Van Overeem,To score at least 2 goals,1.5,71.0,0.0141,0.0018,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Dies Janse,To score at least 2 goals,1.5,30.0,0.0333,0.0009,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Oscar Gloukh,Player's shots on target,3.5,9.0,0.1111,0.0052,1,2.0,0
+2026-12-06,Ajax vs Utrecht,Matisse Didden,To Get a Card,0.5,4.1,0.2439,0.1461,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Davy Klaassen,To Get a Card,0.5,4.0,0.25,0.1207,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Tolu Arokodare,To Get a Card,0.5,5.5,0.1818,0.0979,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Tolu Arokodare,Player's shots on target,2.5,2.15,0.4651,0.0522,1,4.0,1
+2026-12-06,Ajax vs Utrecht,Artem Stepanov,To Score,0.5,3.1,0.3226,0.3165,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Ángel Alarcón,To score at least 2 goals,1.5,21.0,0.0476,0.0018,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Joris Van Overeem,Player's shots on target,0.5,3.1,0.3226,0.1697,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Yoann Cathline,To Get a Card,0.5,4.8,0.2083,0.1349,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Rayane Bounida,To Get a Card,0.5,4.5,0.2222,0.0353,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Thilo Kehrer,To score at least 2 goals,1.5,46.0,0.0217,0.0003,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Aaron Bouwman,Player's shots on target,1.5,8.5,0.1176,0.0224,1,1.0,0
+2026-12-06,Ajax vs Utrecht,Artem Stepanov,To score at least 3 goals,2.5,76.0,0.0132,0.0069,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Artem Stepanov,Player's shots on target,2.5,8.0,0.125,0.0347,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Niklas Vesterlund,To Get a Card,0.5,3.6,0.2778,0.0909,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Tolu Arokodare,Player's shots on target,3.5,3.5,0.2857,0.0104,1,4.0,1
+2026-12-06,Ajax vs Utrecht,Tolu Arokodare,Player's shots on target,0.5,1.08,0.9259,0.5649,1,4.0,1
+2026-12-06,Ajax vs Utrecht,Dies Janse,To give an assist,0.5,7.0,0.1429,0.0468,1,1.0,1
+2026-12-06,Ajax vs Utrecht,Artem Stepanov,Player's shots on target,1.5,3.1,0.3226,0.1574,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Tolu Arokodare,Player's shots on target,1.5,1.4,0.7143,0.2029,1,4.0,1
+2026-12-06,Ajax vs Utrecht,Ángel Alarcón,Player's shots on target,1.5,4.3,0.2326,0.0161,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Joris Van Overeem,To Get a Card,0.5,3.2,0.3125,0.1468,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Thilo Kehrer,Player's shots on target,0.5,2.9,0.3448,0.0686,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Ángel Alarcón,To give an assist,0.5,5.8,0.1724,0.0278,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Oscar Gloukh,Player's shots on target,0.5,1.24,0.8065,0.494,1,2.0,1
+2026-12-06,Ajax vs Utrecht,Yves Bissouma,Player's shots on target,0.5,2.7,0.3704,0.0866,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Oualid Agougil,Player's shots on target,0.5,2.9,0.3448,0.0821,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Niklas Vesterlund,Player's shots on target,0.5,4.4,0.2273,0.1545,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Siebe Horemans,Player's shots on target,0.5,4.6,0.2174,0.0553,0,1.0,1
+2026-12-06,Ajax vs Utrecht,Oualid Agougil,To give an assist,0.5,6.25,0.16,0.0215,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Yves Bissouma,To Get a Card,0.5,4.2,0.2381,0.0563,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Siebe Horemans,To Get a Card,0.5,3.5,0.2857,0.029,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Oscar Gloukh,Player's shots on target,2.5,4.1,0.2439,0.0319,1,2.0,0
+2026-12-06,Ajax vs Utrecht,Oscar Gloukh,Player's shots on target,1.5,2.1,0.4762,0.1493,1,2.0,1
+2026-12-06,Ajax vs Utrecht,Oscar Gloukh,To Get a Card,0.5,4.8,0.2083,0.1391,1,1.0,1
+2026-12-06,Ajax vs Utrecht,Tolu Arokodare,Player's shots on target,4.5,6.5,0.1538,0.0017,1,4.0,0
+2026-12-06,Ajax vs Utrecht,Nikolas Panagiotou,To Score,0.5,12.0,0.0833,0.0213,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Artem Stepanov,Player's shots on target,0.5,1.5,0.6667,0.5057,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Yoann Cathline,To give an assist,0.5,5.8,0.1724,0.1349,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Ángel Alarcón,To Get a Card,0.5,4.0,0.25,0.0148,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Youri Baas,To Get a Card,0.5,4.1,0.2439,0.1271,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Artem Stepanov,To give an assist,0.5,5.5,0.1818,0.0476,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Davy Klaassen,To Score,0.5,2.45,0.4082,0.2273,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Yves Bissouma,To give an assist,0.5,3.7,0.2703,0.0087,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Arthur Zagre,To Get a Card,0.5,3.7,0.2703,0.0441,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Yoann Cathline,Player's shots on target,0.5,1.71,0.5848,0.4888,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Lucas Rosa,To Get a Card,0.5,4.2,0.2381,0.2028,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Per Kloosterboer,Player's shots on target,0.5,5.5,0.1818,0.0868,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Thilo Kehrer,To Get a Card,0.5,4.4,0.2273,0.0336,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Nikolas Panagiotou,To Get a Card,0.5,4.8,0.2083,0.2011,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Oscar Gloukh,To give an assist,0.5,2.45,0.4082,0.2468,1,1.0,1
+2026-12-06,Ajax vs Utrecht,Niklas Vesterlund,To Score,0.5,11.5,0.087,0.0332,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Dies Janse,Player's shots on target,0.5,2.65,0.3774,0.1067,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Oscar Gloukh,To score at least 2 goals,1.5,7.0,0.1429,0.008,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Aaron Bouwman,To Score,0.5,4.9,0.2041,0.0558,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Siebe Horemans,To Score,0.5,12.0,0.0833,0.0167,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Rayane Bounida,To score at least 2 goals,1.5,13.0,0.0769,0.0008,0,1.0,0
+2026-12-06,Ajax vs Utrecht,Davy Klaassen,Player's shots on target,2.5,5.8,0.1724,0.0145,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Per Kloosterboer,To Score,0.5,14.0,0.0714,0.0248,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Lucas Rosa,To score at least 2 goals,1.5,35.0,0.0286,0.0001,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Dies Janse,To Score,0.5,4.5,0.2222,0.041,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Tolu Arokodare,To give an assist,0.5,2.65,0.3774,0.0675,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Youri Baas,To score at least 2 goals,1.5,41.0,0.0244,0.0015,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Youri Baas,To give an assist,0.5,7.5,0.1333,0.0216,1,1.0,1
+2026-12-06,Ajax vs Utrecht,Arthur Zagre,To Score,0.5,9.0,0.1111,0.0269,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Artem Stepanov,To Get a Card,0.5,4.3,0.2326,0.133,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Ángel Alarcón,Player's shots on target,0.5,1.77,0.565,0.1739,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Aaron Bouwman,To Get a Card,0.5,4.3,0.2326,0.161,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Aaron Bouwman,Player's shots on target,0.5,2.5,0.4,0.204,1,1.0,1
+2026-12-06,Ajax vs Utrecht,Joris Van Overeem,To give an assist,0.5,6.5,0.1538,0.2266,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Yoann Cathline,Player's shots on target,1.5,4.0,0.25,0.1458,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Rayane Bounida,To give an assist,0.5,3.2,0.3125,0.032,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Aaron Bouwman,To give an assist,0.5,8.5,0.1176,0.0196,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Oualid Agougil,To Get a Card,0.5,3.6,0.2778,0.0407,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Dies Janse,To Get a Card,0.5,5.4,0.1852,0.1663,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Per Kloosterboer,To Get a Card,0.5,3.5,0.2857,0.1566,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Youri Baas,Player's shots on target,0.5,2.7,0.3704,0.0994,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Arthur Zagre,Player's shots on target,0.5,3.6,0.2778,0.0826,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Youri Baas,To Score,0.5,5.5,0.1818,0.0548,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Davy Klaassen,To score at least 2 goals,1.5,8.5,0.1176,0.0281,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Rayane Bounida,To Score,0.5,3.0,0.3333,0.039,0,1.0,1
+2026-12-06,Ajax vs Utrecht,Yoann Cathline,To Score,0.5,4.1,0.2439,0.193,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Yves Bissouma,To score at least 2 goals,1.5,41.0,0.0244,0.0002,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Yves Bissouma,To Score,0.5,5.5,0.1818,0.0202,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Rayane Bounida,Player's shots on target,0.5,1.65,0.6061,0.1218,0,1.0,1
+2026-12-06,Ajax vs Utrecht,Joris Van Overeem,To Score,0.5,7.5,0.1333,0.0599,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Aaron Bouwman,To score at least 2 goals,1.5,34.0,0.0294,0.0016,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Matisse Didden,To Score,0.5,11.0,0.0909,0.078,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Davy Klaassen,Player's shots on target,1.5,2.6,0.3846,0.0905,1,0.0,0
+2026-12-06,Ajax vs Utrecht,Tolu Arokodare,To score at least 3 goals,2.5,8.0,0.125,0.0045,1,2.0,0
+2026-12-06,Ajax vs Utrecht,Oualid Agougil,To score at least 2 goals,1.5,71.0,0.0141,0.0003,0,0.0,0
+2026-12-06,Ajax vs Utrecht,Lucas Rosa,To Score,0.5,5.3,0.1887,0.0151,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Ramiz Zerrouki,To Score,0.5,6.25,0.16,0.116,1,1.0,1
+2026-12-06,Go Ahead Eagles vs Twente,Victor Edvardsen,To score at least 2 goals,1.5,30.0,0.0333,0.0104,1,1.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Victor Edvardsen,To give an assist,0.5,4.6,0.2174,0.1438,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Evert Linthorst,To Score,0.5,8.5,0.1176,0.0277,0,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Julius Dirksen,To Score,0.5,11.5,0.087,0.0627,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Melle Meulensteen,To Score,0.5,5.8,0.1724,0.0838,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Daan Rots,Player's shots on target,2.5,7.5,0.1333,0.0247,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Daouda Weidmann,Player's shots on target,0.5,1.7,0.5882,0.4777,1,1.0,1
+2026-12-06,Go Ahead Eagles vs Twente,Thibo Baeten,Player's shots on target,0.5,1.9,0.5263,0.2725,1,1.0,1
+2026-12-06,Go Ahead Eagles vs Twente,Mathis Suray,Player's shots on target,0.5,1.65,0.6061,0.4921,1,1.0,1
+2026-12-06,Go Ahead Eagles vs Twente,Wout Weghorst,Player's shots on target,0.5,1.13,0.885,0.5968,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Daouda Weidmann,To Get a Card,0.5,4.3,0.2326,0.1556,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Joris Kramer,To Get a Card,0.5,5.3,0.1887,0.1328,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Tomas Galvez,To Get a Card,0.5,4.0,0.25,0.0379,0,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Wout Weghorst,To Get a Card,0.5,4.2,0.2381,0.1937,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Thibo Baeten,To score at least 2 goals,1.5,25.0,0.04,0.0005,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Melle Meulensteen,To give an assist,0.5,7.5,0.1333,0.0858,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Stefán Ingi Sigurdarson,Player's shots on target,0.5,1.56,0.641,0.1736,0,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Daan Rots,To score at least 2 goals,1.5,10.0,0.1,0.0185,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Mathis Suray,To Get a Card,0.5,3.4,0.2941,0.084,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Evert Linthorst,To give an assist,0.5,9.5,0.1053,0.02,0,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Robin Pröpper,To give an assist,0.5,8.5,0.1176,0.0165,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Wout Weghorst,Player's shots on target,1.5,1.67,0.5988,0.2306,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Tomas Galvez,To give an assist,0.5,8.0,0.125,0.0257,0,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Bart van Rooij,To give an assist,0.5,4.8,0.2083,0.064,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Wout Weghorst,Player's shots on target,3.5,5.2,0.1923,0.0139,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Stefán Ingi Sigurdarson,Player's shots on target,1.5,3.3,0.303,0.016,0,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Daan Rots,Player's shots on target,0.5,1.48,0.6757,0.4597,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Ramiz Zerrouki,Player's shots on target,0.5,3.2,0.3125,0.2458,1,2.0,1
+2026-12-06,Go Ahead Eagles vs Twente,Wout Weghorst,To give an assist,0.5,4.1,0.2439,0.1408,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Robin Pröpper,To Get a Card,0.5,4.0,0.25,0.1713,1,1.0,1
+2026-12-06,Go Ahead Eagles vs Twente,Ramiz Zerrouki,To Get a Card,0.5,4.1,0.2439,0.1208,1,1.0,1
+2026-12-06,Go Ahead Eagles vs Twente,Stefán Ingi Sigurdarson,To score at least 3 goals,2.5,76.0,0.0132,0.0001,0,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Robin Pröpper,Player's shots on target,0.5,3.5,0.2857,0.2656,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Daouda Weidmann,To give an assist,0.5,3.9,0.2564,0.1225,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Bart van Rooij,To Get a Card,0.5,6.0,0.1667,0.1152,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Julius Dirksen,To Get a Card,0.5,3.5,0.2857,0.1868,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Wout Weghorst,To score at least 2 goals,1.5,4.2,0.2381,0.0543,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Melle Meulensteen,To score at least 2 goals,1.5,46.0,0.0217,0.0036,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Younes Taha,To score at least 2 goals,1.5,12.0,0.0833,0.0079,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Daan Rots,To Score,0.5,2.65,0.3774,0.186,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Bart van Rooij,Player's shots on target,0.5,3.4,0.2941,0.1518,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Younes Taha,Player's shots on target,0.5,1.55,0.6452,0.5088,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Thibo Baeten,To Get a Card,0.5,4.3,0.2326,0.2086,1,1.0,1
+2026-12-06,Go Ahead Eagles vs Twente,Stefán Ingi Sigurdarson,To give an assist,0.5,6.25,0.16,0.0146,0,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Stefán Ingi Sigurdarson,To score at least 2 goals,1.5,14.0,0.0714,0.0023,0,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Ramiz Zerrouki,To give an assist,0.5,5.75,0.1739,0.0583,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Evert Linthorst,To Get a Card,0.5,4.5,0.2222,0.0205,0,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Stefán Ingi Sigurdarson,To Get a Card,0.5,4.5,0.2222,0.0187,0,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Younes Taha,Player's shots on target,1.5,3.4,0.2941,0.1596,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Younes Taha,Player's shots on target,2.5,9.0,0.1111,0.0355,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Younes Taha,To Get a Card,0.5,4.2,0.2381,0.159,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Melle Meulensteen,To Get a Card,0.5,4.0,0.25,0.0797,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Daan Rots,To give an assist,0.5,3.0,0.3333,0.0984,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Tomas Galvez,Player's shots on target,0.5,4.2,0.2381,0.1076,0,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Mathis Suray,To give an assist,0.5,6.75,0.1481,0.1278,1,1.0,1
+2026-12-06,Go Ahead Eagles vs Twente,Thibo Baeten,To Score,0.5,4.0,0.25,0.0328,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Daan Rots,To Get a Card,0.5,4.8,0.2083,0.1225,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Victor Edvardsen,To Score,0.5,4.5,0.2222,0.1409,1,1.0,1
+2026-12-06,Go Ahead Eagles vs Twente,Daan Rots,To score at least 3 goals,2.5,46.0,0.0217,0.0012,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Younes Taha,To give an assist,0.5,3.6,0.2778,0.1756,1,1.0,1
+2026-12-06,Go Ahead Eagles vs Twente,Joris Kramer,Player's shots on target,0.5,5.3,0.1887,0.0971,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Daouda Weidmann,To Score,0.5,3.3,0.303,0.1248,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Julius Dirksen,Player's shots on target,0.5,5.0,0.2,0.1226,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Robin Pröpper,To Score,0.5,7.5,0.1333,0.0664,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Mathis Suray,To Score,0.5,3.4,0.2941,0.1771,1,1.0,1
+2026-12-06,Go Ahead Eagles vs Twente,Robin Pröpper,To score at least 2 goals,1.5,67.0,0.0149,0.0023,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Thibo Baeten,Player's shots on target,1.5,5.0,0.2,0.0411,1,1.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Melle Meulensteen,Player's shots on target,0.5,2.6,0.3846,0.3705,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Alfons Sampsted,Player's shots on target,0.5,5.3,0.1887,0.0616,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Wout Weghorst,Player's shots on target,2.5,2.8,0.3571,0.0643,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Bart van Rooij,To score at least 2 goals,1.5,67.0,0.0149,0.0006,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Daouda Weidmann,To score at least 3 goals,2.5,81.0,0.0123,0.0004,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Daouda Weidmann,To score at least 2 goals,1.5,16.0,0.0625,0.0081,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Wout Weghorst,To Score,0.5,1.75,0.5714,0.3108,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Bart van Rooij,To Score,0.5,7.0,0.1429,0.0337,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Wout Weghorst,To score at least 3 goals,2.5,12.5,0.08,0.0065,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Alfons Sampsted,To Score,0.5,12.0,0.0833,0.0151,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Younes Taha,To Score,0.5,2.9,0.3448,0.1234,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Stefán Ingi Sigurdarson,To Score,0.5,3.1,0.3226,0.0676,0,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Daan Rots,Player's shots on target,1.5,3.0,0.3333,0.1271,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Evert Linthorst,Player's shots on target,0.5,3.6,0.2778,0.0793,0,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Joris Kramer,To Score,0.5,12.0,0.0833,0.0244,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Younes Taha,To score at least 3 goals,2.5,56.0,0.0179,0.0003,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Daouda Weidmann,Player's shots on target,1.5,4.0,0.25,0.1385,1,1.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Victor Edvardsen,Player's shots on target,0.5,1.88,0.5319,0.4426,1,1.0,1
+2026-12-06,Go Ahead Eagles vs Twente,Mathis Suray,To score at least 2 goals,1.5,17.0,0.0588,0.0167,1,1.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Stefán Ingi Sigurdarson,Player's shots on target,2.5,8.5,0.1176,0.001,0,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Alfons Sampsted,To Get a Card,0.5,4.1,0.2439,0.0809,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Mathis Suray,Player's shots on target,1.5,3.7,0.2703,0.148,1,1.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Victor Edvardsen,To Get a Card,0.5,3.7,0.2703,0.1082,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Thibo Baeten,To give an assist,0.5,5.1,0.1961,0.0484,1,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Ramiz Zerrouki,To score at least 2 goals,1.5,56.0,0.0179,0.007,1,1.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Mathis Suray,To score at least 3 goals,2.5,81.0,0.0123,0.0011,1,1.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Tomas Galvez,To Score,0.5,10.5,0.0952,0.029,0,0.0,0
+2026-12-06,Go Ahead Eagles vs Twente,Victor Edvardsen,Player's shots on target,1.5,5.0,0.2,0.1168,1,1.0,0
 2026-12-06,Girona vs Valladolid,David López,To Score,0.5,6.5,0.1538,0.0237,0,0.0,0
