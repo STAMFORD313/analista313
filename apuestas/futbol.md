@@ -1,224 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 06/12/2026 17:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Horsens vs FC Copenhagen — 06/12 · 18:00
-
-👀 candidata · 🇩🇰 Superliga · **Gana FC Copenhagen** @ **1.49** (Bet365) · prob 63% vs casas 63% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.42 - 2.01)  
-1 23% · X 25% · 2 52%  
-1X 48% · X2 77% · 12 75%  
-+1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 66%  
-Marcadores: 1-1 10% · 1-2 9% · 2-2 7% · 0-2 7%  
-🔎 **Claves**  
-• Forma: Horsens ✅❌❌✅❌ | FC Copenhagen ➖✅✅❌➖  
-• H2H: 18 desde 2012: 4V-3E-11D · 2.9 goles/partido · +2.5 en 39%  
-• Bajas: Horsens: sin bajas; FC Copenhagen: sin bajas  
-• Favorito de las casas: FC Copenhagen @ 1.49  
-
-## Charlotte vs FC Cincinnati — 06/12 · 18:00
-
-👀 candidata · 🇺🇸 MLS · **Gana FC Cincinnati** @ **3.10** (Bet365) · prob 32% vs casas 32% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.94 - 1.18)  
-1 49% · X 26% · 2 26%  
-1X 74% · X2 51% · 12 74%  
-+1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 60%  
-Marcadores: 1-1 11% · 2-1 10% · 2-0 8% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Charlotte ✅✅➖✅✅ | FC Cincinnati ✅❌✅✅✅  
-• H2H: 10 desde 2022: 4V-4E-2D · 3.0 goles/partido · +2.5 en 50%  
-• Bajas: Charlotte: sin bajas; FC Cincinnati: sin bajas  
-• Favorito de las casas: Charlotte @ 2.05  
-
-## Juventus vs Udinese — 06/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Gana Juventus** @ **1.44** (Bwin) · prob 68% vs casas 68% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.78 - 0.77)  
-1 65% · X 22% · 2 13%  
-1X 87% · X2 35% · 12 78%  
-+1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 45%  
-Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Juventus ❌✅➖✅❌ | Udinese ➖❌❌➖✅  
-• H2H: 40 desde 2005: 29V-4E-7D · 2.5 goles/partido · +2.5 en 48%  
-• Bajas: Juventus: 5 fuera, 1 duda (Randal Kolo Muani, Gleison Bremer, Manuel Locatelli); Udinese: 5 fuera, 3 duda (Hassane Kamara, Thomas Kristensen, Nicolo Bertola)  
-• Favorito de las casas: Juventus @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 7.4 - 3.3: total +9.5 61% · Juventus +5.5 67% · Udinese +4.5 26%  
-Tarjetas 1.3 - 2.2: total +3.5 44% · Juventus +1.5 36% · Udinese +2.5 37%  
-Faltas 10.1 - 10.6: total +22.5 34% · Juventus +10.5 43% · Udinese +11.5 37%  
-Tiros a puerta 6.1 - 2.7: total +9.5 38% · Juventus +5.5 55% · Udinese +4.5 14%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Udinese + Menos de 4.5 córners de Udinese + Menos de 22.5 faltas → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Udinese + Menos de 4.5 córners de Udinese + Menos de 22.5 faltas + Menos de 1.5 tarjetas de Juventus → prob. 30%, cuota justa 3.37  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Udinese + Menos de 1.5 tarjetas de Juventus): cuota Unibet aprox. 1.68 (producto de piernas) · prob. 55% · ventaja -7%  
-
-## Juventus vs Udinese — 06/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Más de 9.5 córners** @ **1.61** (Unibet) · prob 59% vs casas 57% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.78 - 0.77)  
-1 65% · X 22% · 2 13%  
-1X 87% · X2 35% · 12 78%  
-+1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 45%  
-Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Juventus ❌✅➖✅❌ | Udinese ➖❌❌➖✅  
-• H2H: 40 desde 2005: 29V-4E-7D · 2.5 goles/partido · +2.5 en 48%  
-• Bajas: Juventus: 5 fuera, 1 duda (Randal Kolo Muani, Gleison Bremer, Manuel Locatelli); Udinese: 5 fuera, 3 duda (Hassane Kamara, Thomas Kristensen, Nicolo Bertola)  
-• Favorito de las casas: Juventus @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 7.4 - 3.3: total +9.5 61% · Juventus +5.5 67% · Udinese +4.5 26%  
-Tarjetas 1.3 - 2.2: total +3.5 44% · Juventus +1.5 36% · Udinese +2.5 37%  
-Faltas 10.1 - 10.6: total +22.5 34% · Juventus +10.5 43% · Udinese +11.5 37%  
-Tiros a puerta 6.1 - 2.7: total +9.5 38% · Juventus +5.5 55% · Udinese +4.5 14%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Udinese + Menos de 4.5 córners de Udinese + Menos de 22.5 faltas → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Udinese + Menos de 4.5 córners de Udinese + Menos de 22.5 faltas + Menos de 1.5 tarjetas de Juventus → prob. 30%, cuota justa 3.37  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Udinese + Menos de 1.5 tarjetas de Juventus): cuota Unibet aprox. 1.68 (producto de piernas) · prob. 55% · ventaja -7%  
-
-## Juventus vs Udinese — 06/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 13.5 córners** @ **1.19** (Unibet) · prob 78% vs casas 78% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.78 - 0.77)  
-1 65% · X 22% · 2 13%  
-1X 87% · X2 35% · 12 78%  
-+1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 45%  
-Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Juventus ❌✅➖✅❌ | Udinese ➖❌❌➖✅  
-• H2H: 40 desde 2005: 29V-4E-7D · 2.5 goles/partido · +2.5 en 48%  
-• Bajas: Juventus: 5 fuera, 1 duda (Randal Kolo Muani, Gleison Bremer, Manuel Locatelli); Udinese: 5 fuera, 3 duda (Hassane Kamara, Thomas Kristensen, Nicolo Bertola)  
-• Favorito de las casas: Juventus @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 7.4 - 3.3: total +9.5 61% · Juventus +5.5 67% · Udinese +4.5 26%  
-Tarjetas 1.3 - 2.2: total +3.5 44% · Juventus +1.5 36% · Udinese +2.5 37%  
-Faltas 10.1 - 10.6: total +22.5 34% · Juventus +10.5 43% · Udinese +11.5 37%  
-Tiros a puerta 6.1 - 2.7: total +9.5 38% · Juventus +5.5 55% · Udinese +4.5 14%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Udinese + Menos de 4.5 córners de Udinese + Menos de 22.5 faltas → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Udinese + Menos de 4.5 córners de Udinese + Menos de 22.5 faltas + Menos de 1.5 tarjetas de Juventus → prob. 30%, cuota justa 3.37  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Udinese + Menos de 1.5 tarjetas de Juventus): cuota Unibet aprox. 1.68 (producto de piernas) · prob. 55% · ventaja -7%  
-
-## Juventus vs Udinese — 06/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Más de 7.5 córners de Juventus** @ **2.18** (Unibet) · prob 43% vs casas 42% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.78 - 0.77)  
-1 65% · X 22% · 2 13%  
-1X 87% · X2 35% · 12 78%  
-+1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 45%  
-Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Juventus ❌✅➖✅❌ | Udinese ➖❌❌➖✅  
-• H2H: 40 desde 2005: 29V-4E-7D · 2.5 goles/partido · +2.5 en 48%  
-• Bajas: Juventus: 5 fuera, 1 duda (Randal Kolo Muani, Gleison Bremer, Manuel Locatelli); Udinese: 5 fuera, 3 duda (Hassane Kamara, Thomas Kristensen, Nicolo Bertola)  
-• Favorito de las casas: Juventus @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 7.4 - 3.3: total +9.5 61% · Juventus +5.5 67% · Udinese +4.5 26%  
-Tarjetas 1.3 - 2.2: total +3.5 44% · Juventus +1.5 36% · Udinese +2.5 37%  
-Faltas 10.1 - 10.6: total +22.5 34% · Juventus +10.5 43% · Udinese +11.5 37%  
-Tiros a puerta 6.1 - 2.7: total +9.5 38% · Juventus +5.5 55% · Udinese +4.5 14%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Udinese + Menos de 4.5 córners de Udinese + Menos de 22.5 faltas → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Udinese + Menos de 4.5 córners de Udinese + Menos de 22.5 faltas + Menos de 1.5 tarjetas de Juventus → prob. 30%, cuota justa 3.37  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Udinese + Menos de 1.5 tarjetas de Juventus): cuota Unibet aprox. 1.68 (producto de piernas) · prob. 55% · ventaja -7%  
-
-## Juventus vs Udinese — 06/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 10.5 córners de Juventus** @ **1.13** (Unibet) · prob 82% vs casas 81% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.78 - 0.77)  
-1 65% · X 22% · 2 13%  
-1X 87% · X2 35% · 12 78%  
-+1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 45%  
-Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Juventus ❌✅➖✅❌ | Udinese ➖❌❌➖✅  
-• H2H: 40 desde 2005: 29V-4E-7D · 2.5 goles/partido · +2.5 en 48%  
-• Bajas: Juventus: 5 fuera, 1 duda (Randal Kolo Muani, Gleison Bremer, Manuel Locatelli); Udinese: 5 fuera, 3 duda (Hassane Kamara, Thomas Kristensen, Nicolo Bertola)  
-• Favorito de las casas: Juventus @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 7.4 - 3.3: total +9.5 61% · Juventus +5.5 67% · Udinese +4.5 26%  
-Tarjetas 1.3 - 2.2: total +3.5 44% · Juventus +1.5 36% · Udinese +2.5 37%  
-Faltas 10.1 - 10.6: total +22.5 34% · Juventus +10.5 43% · Udinese +11.5 37%  
-Tiros a puerta 6.1 - 2.7: total +9.5 38% · Juventus +5.5 55% · Udinese +4.5 14%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Udinese + Menos de 4.5 córners de Udinese + Menos de 22.5 faltas → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Udinese + Menos de 4.5 córners de Udinese + Menos de 22.5 faltas + Menos de 1.5 tarjetas de Juventus → prob. 30%, cuota justa 3.37  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Udinese + Menos de 1.5 tarjetas de Juventus): cuota Unibet aprox. 1.68 (producto de piernas) · prob. 55% · ventaja -7%  
-
-## Juventus vs Udinese — 06/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Más de 2.5 córners de Udinese** @ **1.57** (Unibet) · prob 60% vs casas 59% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.78 - 0.77)  
-1 65% · X 22% · 2 13%  
-1X 87% · X2 35% · 12 78%  
-+1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 45%  
-Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Juventus ❌✅➖✅❌ | Udinese ➖❌❌➖✅  
-• H2H: 40 desde 2005: 29V-4E-7D · 2.5 goles/partido · +2.5 en 48%  
-• Bajas: Juventus: 5 fuera, 1 duda (Randal Kolo Muani, Gleison Bremer, Manuel Locatelli); Udinese: 5 fuera, 3 duda (Hassane Kamara, Thomas Kristensen, Nicolo Bertola)  
-• Favorito de las casas: Juventus @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 7.4 - 3.3: total +9.5 61% · Juventus +5.5 67% · Udinese +4.5 26%  
-Tarjetas 1.3 - 2.2: total +3.5 44% · Juventus +1.5 36% · Udinese +2.5 37%  
-Faltas 10.1 - 10.6: total +22.5 34% · Juventus +10.5 43% · Udinese +11.5 37%  
-Tiros a puerta 6.1 - 2.7: total +9.5 38% · Juventus +5.5 55% · Udinese +4.5 14%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Udinese + Menos de 4.5 córners de Udinese + Menos de 22.5 faltas → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Udinese + Menos de 4.5 córners de Udinese + Menos de 22.5 faltas + Menos de 1.5 tarjetas de Juventus → prob. 30%, cuota justa 3.37  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Udinese + Menos de 1.5 tarjetas de Juventus): cuota Unibet aprox. 1.68 (producto de piernas) · prob. 55% · ventaja -7%  
-
-## Juventus vs Udinese — 06/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 6.5 córners de Udinese** @ **1.03** (Unibet) · prob 90% vs casas 89% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.78 - 0.77)  
-1 65% · X 22% · 2 13%  
-1X 87% · X2 35% · 12 78%  
-+1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 45%  
-Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Juventus ❌✅➖✅❌ | Udinese ➖❌❌➖✅  
-• H2H: 40 desde 2005: 29V-4E-7D · 2.5 goles/partido · +2.5 en 48%  
-• Bajas: Juventus: 5 fuera, 1 duda (Randal Kolo Muani, Gleison Bremer, Manuel Locatelli); Udinese: 5 fuera, 3 duda (Hassane Kamara, Thomas Kristensen, Nicolo Bertola)  
-• Favorito de las casas: Juventus @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 7.4 - 3.3: total +9.5 61% · Juventus +5.5 67% · Udinese +4.5 26%  
-Tarjetas 1.3 - 2.2: total +3.5 44% · Juventus +1.5 36% · Udinese +2.5 37%  
-Faltas 10.1 - 10.6: total +22.5 34% · Juventus +10.5 43% · Udinese +11.5 37%  
-Tiros a puerta 6.1 - 2.7: total +9.5 38% · Juventus +5.5 55% · Udinese +4.5 14%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Udinese + Menos de 4.5 córners de Udinese + Menos de 22.5 faltas → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Udinese + Menos de 4.5 córners de Udinese + Menos de 22.5 faltas + Menos de 1.5 tarjetas de Juventus → prob. 30%, cuota justa 3.37  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Udinese + Menos de 1.5 tarjetas de Juventus): cuota Unibet aprox. 1.68 (producto de piernas) · prob. 55% · ventaja -7%  
+Actualizado 06/12/2026 18:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## PAOK vs Volos NFC — 06/12 · 18:30
 
@@ -2201,6 +1983,7 @@ Faltas 14.6 - 15.9: total +30.5 48% · Panetolikos +15.5 39% · Atromitos +15.5 
 Tiros a puerta 3.4 - 3.8: total +7.5 44% · Panetolikos +4.5 27% · Atromitos +3.5 52%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Panetolikos + Menos de 9.5 córners + Menos de 15.5 faltas de Panetolikos → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Panetolikos + Menos de 9.5 córners + Menos de 15.5 faltas de Panetolikos + Menos de 2.5 goles + Menos de 5.5 tarjetas → prob. 11%, cuota justa 8.93  
+🎯 No simulada (con cuota: Menos de 9.5 córners + Menos de 2.5 goles): cuota Unibet aprox. 2.46 (producto de piernas) · prob. 38% · ventaja -7%  
 
 ## Kasimpasa vs Goztep — 07/12 · 18:00
 
@@ -2226,6 +2009,319 @@ Faltas 12.2 - 16.9: total +26.5 66% · Kasimpasa +13.5 35% · Goztep +13.5 77%
 Tiros a puerta 4.9 - 4.1: total +9.5 41% · Kasimpasa +5.5 37% · Goztep +4.5 39%  
 🧩 Crear apuesta: Más de 13.5 faltas de Goztep + Menos de 5.5 tiros a puerta de Kasimpasa → prob. 50%, cuota justa 2.01 (solo vale si la casa paga más)  
 🚀 Combinada larga: Más de 13.5 faltas de Goztep + Menos de 5.5 tiros a puerta de Kasimpasa + Menos de 5.5 córners de Kasimpasa + Menos de 2.5 tarjetas de Kasimpasa + Más de 2.5 goles → prob. 9%, cuota justa 11.20  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Kasimpasa + Más de 2.5 goles): cuota Unibet aprox. 2.45 (producto de piernas) · prob. 34% · ventaja -16%  
+
+## Panetolikos vs Atromitos — 07/12 · 18:00
+
+👀 candidata · 🇬🇷 Super League · **Más de 7.5 córners** @ **1.47** (Unibet) · prob 61% vs casas 61% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.96 - 1.36)  
+1 29% · X 29% · 2 42%  
+1X 58% · X2 71% · 12 71%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 46%  
+Marcadores: 1-1 13% · 0-1 13% · 0-0 10% · 0-2 9%  
+🔎 **Claves**  
+• Forma: Panetolikos ❌❌❌✅❌ | Atromitos ❌✅➖➖❌  
+• H2H: 35 desde 2011: 10V-11E-14D · 2.3 goles/partido · +2.5 en 34%  
+• Bajas: Panetolikos: sin bajas; Atromitos: sin bajas  
+• Favorito de las casas: Atromitos @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 4.4 - 4.1: total +9.5 35% · Panetolikos +4.5 43% · Atromitos +4.5 39%  
+Tarjetas 2.6 - 2.8: total +5.5 45% · Panetolikos +2.5 49% · Atromitos +2.5 52%  
+Faltas 14.6 - 15.9: total +30.5 48% · Panetolikos +15.5 39% · Atromitos +15.5 52%  
+Tiros a puerta 3.4 - 3.8: total +7.5 44% · Panetolikos +4.5 27% · Atromitos +3.5 52%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Panetolikos + Menos de 9.5 córners + Menos de 15.5 faltas de Panetolikos → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Panetolikos + Menos de 9.5 córners + Menos de 15.5 faltas de Panetolikos + Menos de 2.5 goles + Menos de 5.5 tarjetas → prob. 11%, cuota justa 8.93  
+🎯 No simulada (con cuota: Menos de 9.5 córners + Menos de 2.5 goles): cuota Unibet aprox. 2.46 (producto de piernas) · prob. 38% · ventaja -7%  
+
+## Panetolikos vs Atromitos — 07/12 · 18:00
+
+👀 candidata · 🇬🇷 Super League · **Menos de 9.5 córners** @ **1.48** (Unibet) · prob 63% vs casas 61% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.96 - 1.36)  
+1 29% · X 29% · 2 42%  
+1X 58% · X2 71% · 12 71%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 46%  
+Marcadores: 1-1 13% · 0-1 13% · 0-0 10% · 0-2 9%  
+🔎 **Claves**  
+• Forma: Panetolikos ❌❌❌✅❌ | Atromitos ❌✅➖➖❌  
+• H2H: 35 desde 2011: 10V-11E-14D · 2.3 goles/partido · +2.5 en 34%  
+• Bajas: Panetolikos: sin bajas; Atromitos: sin bajas  
+• Favorito de las casas: Atromitos @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 4.4 - 4.1: total +9.5 35% · Panetolikos +4.5 43% · Atromitos +4.5 39%  
+Tarjetas 2.6 - 2.8: total +5.5 45% · Panetolikos +2.5 49% · Atromitos +2.5 52%  
+Faltas 14.6 - 15.9: total +30.5 48% · Panetolikos +15.5 39% · Atromitos +15.5 52%  
+Tiros a puerta 3.4 - 3.8: total +7.5 44% · Panetolikos +4.5 27% · Atromitos +3.5 52%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Panetolikos + Menos de 9.5 córners + Menos de 15.5 faltas de Panetolikos → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Panetolikos + Menos de 9.5 córners + Menos de 15.5 faltas de Panetolikos + Menos de 2.5 goles + Menos de 5.5 tarjetas → prob. 11%, cuota justa 8.93  
+🎯 No simulada (con cuota: Menos de 9.5 córners + Menos de 2.5 goles): cuota Unibet aprox. 2.46 (producto de piernas) · prob. 38% · ventaja -7%  
+
+## Panetolikos vs Atromitos — 07/12 · 18:00
+
+👀 candidata · 🇬🇷 Super League · **Más de 3.5 córners de Panetolikos** @ **1.57** (Unibet) · prob 58% vs casas 57% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.96 - 1.36)  
+1 29% · X 29% · 2 42%  
+1X 58% · X2 71% · 12 71%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 46%  
+Marcadores: 1-1 13% · 0-1 13% · 0-0 10% · 0-2 9%  
+🔎 **Claves**  
+• Forma: Panetolikos ❌❌❌✅❌ | Atromitos ❌✅➖➖❌  
+• H2H: 35 desde 2011: 10V-11E-14D · 2.3 goles/partido · +2.5 en 34%  
+• Bajas: Panetolikos: sin bajas; Atromitos: sin bajas  
+• Favorito de las casas: Atromitos @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 4.4 - 4.1: total +9.5 35% · Panetolikos +4.5 43% · Atromitos +4.5 39%  
+Tarjetas 2.6 - 2.8: total +5.5 45% · Panetolikos +2.5 49% · Atromitos +2.5 52%  
+Faltas 14.6 - 15.9: total +30.5 48% · Panetolikos +15.5 39% · Atromitos +15.5 52%  
+Tiros a puerta 3.4 - 3.8: total +7.5 44% · Panetolikos +4.5 27% · Atromitos +3.5 52%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Panetolikos + Menos de 9.5 córners + Menos de 15.5 faltas de Panetolikos → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Panetolikos + Menos de 9.5 córners + Menos de 15.5 faltas de Panetolikos + Menos de 2.5 goles + Menos de 5.5 tarjetas → prob. 11%, cuota justa 8.93  
+🎯 No simulada (con cuota: Menos de 9.5 córners + Menos de 2.5 goles): cuota Unibet aprox. 2.46 (producto de piernas) · prob. 38% · ventaja -7%  
+
+## Panetolikos vs Atromitos — 07/12 · 18:00
+
+👀 candidata · 🇬🇷 Super League · **Menos de 4.5 córners de Panetolikos** @ **1.57** (Unibet) · prob 57% vs casas 57% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.96 - 1.36)  
+1 29% · X 29% · 2 42%  
+1X 58% · X2 71% · 12 71%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 46%  
+Marcadores: 1-1 13% · 0-1 13% · 0-0 10% · 0-2 9%  
+🔎 **Claves**  
+• Forma: Panetolikos ❌❌❌✅❌ | Atromitos ❌✅➖➖❌  
+• H2H: 35 desde 2011: 10V-11E-14D · 2.3 goles/partido · +2.5 en 34%  
+• Bajas: Panetolikos: sin bajas; Atromitos: sin bajas  
+• Favorito de las casas: Atromitos @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 4.4 - 4.1: total +9.5 35% · Panetolikos +4.5 43% · Atromitos +4.5 39%  
+Tarjetas 2.6 - 2.8: total +5.5 45% · Panetolikos +2.5 49% · Atromitos +2.5 52%  
+Faltas 14.6 - 15.9: total +30.5 48% · Panetolikos +15.5 39% · Atromitos +15.5 52%  
+Tiros a puerta 3.4 - 3.8: total +7.5 44% · Panetolikos +4.5 27% · Atromitos +3.5 52%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Panetolikos + Menos de 9.5 córners + Menos de 15.5 faltas de Panetolikos → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Panetolikos + Menos de 9.5 córners + Menos de 15.5 faltas de Panetolikos + Menos de 2.5 goles + Menos de 5.5 tarjetas → prob. 11%, cuota justa 8.93  
+🎯 No simulada (con cuota: Menos de 9.5 córners + Menos de 2.5 goles): cuota Unibet aprox. 2.46 (producto de piernas) · prob. 38% · ventaja -7%  
+
+## Panetolikos vs Atromitos — 07/12 · 18:00
+
+👀 candidata · 🇬🇷 Super League · **Más de 3.5 córners de Atromitos** @ **1.54** (Unibet) · prob 57% vs casas 58% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.96 - 1.36)  
+1 29% · X 29% · 2 42%  
+1X 58% · X2 71% · 12 71%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 46%  
+Marcadores: 1-1 13% · 0-1 13% · 0-0 10% · 0-2 9%  
+🔎 **Claves**  
+• Forma: Panetolikos ❌❌❌✅❌ | Atromitos ❌✅➖➖❌  
+• H2H: 35 desde 2011: 10V-11E-14D · 2.3 goles/partido · +2.5 en 34%  
+• Bajas: Panetolikos: sin bajas; Atromitos: sin bajas  
+• Favorito de las casas: Atromitos @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 4.4 - 4.1: total +9.5 35% · Panetolikos +4.5 43% · Atromitos +4.5 39%  
+Tarjetas 2.6 - 2.8: total +5.5 45% · Panetolikos +2.5 49% · Atromitos +2.5 52%  
+Faltas 14.6 - 15.9: total +30.5 48% · Panetolikos +15.5 39% · Atromitos +15.5 52%  
+Tiros a puerta 3.4 - 3.8: total +7.5 44% · Panetolikos +4.5 27% · Atromitos +3.5 52%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Panetolikos + Menos de 9.5 córners + Menos de 15.5 faltas de Panetolikos → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Panetolikos + Menos de 9.5 córners + Menos de 15.5 faltas de Panetolikos + Menos de 2.5 goles + Menos de 5.5 tarjetas → prob. 11%, cuota justa 8.93  
+🎯 No simulada (con cuota: Menos de 9.5 córners + Menos de 2.5 goles): cuota Unibet aprox. 2.46 (producto de piernas) · prob. 38% · ventaja -7%  
+
+## Panetolikos vs Atromitos — 07/12 · 18:00
+
+👀 candidata · 🇬🇷 Super League · **Menos de 4.5 córners de Atromitos** @ **1.60** (Unibet) · prob 58% vs casas 56% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.96 - 1.36)  
+1 29% · X 29% · 2 42%  
+1X 58% · X2 71% · 12 71%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 46%  
+Marcadores: 1-1 13% · 0-1 13% · 0-0 10% · 0-2 9%  
+🔎 **Claves**  
+• Forma: Panetolikos ❌❌❌✅❌ | Atromitos ❌✅➖➖❌  
+• H2H: 35 desde 2011: 10V-11E-14D · 2.3 goles/partido · +2.5 en 34%  
+• Bajas: Panetolikos: sin bajas; Atromitos: sin bajas  
+• Favorito de las casas: Atromitos @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 4.4 - 4.1: total +9.5 35% · Panetolikos +4.5 43% · Atromitos +4.5 39%  
+Tarjetas 2.6 - 2.8: total +5.5 45% · Panetolikos +2.5 49% · Atromitos +2.5 52%  
+Faltas 14.6 - 15.9: total +30.5 48% · Panetolikos +15.5 39% · Atromitos +15.5 52%  
+Tiros a puerta 3.4 - 3.8: total +7.5 44% · Panetolikos +4.5 27% · Atromitos +3.5 52%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Panetolikos + Menos de 9.5 córners + Menos de 15.5 faltas de Panetolikos → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Panetolikos + Menos de 9.5 córners + Menos de 15.5 faltas de Panetolikos + Menos de 2.5 goles + Menos de 5.5 tarjetas → prob. 11%, cuota justa 8.93  
+🎯 No simulada (con cuota: Menos de 9.5 córners + Menos de 2.5 goles): cuota Unibet aprox. 2.46 (producto de piernas) · prob. 38% · ventaja -7%  
+
+## Kasimpasa vs Goztep — 07/12 · 18:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 5.5 córners de Kasimpasa** @ **2.63** (Unibet) · prob 38% vs casas 35% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.43 - 1.56)  
+1 36% · X 28% · 2 35%  
+1X 65% · X2 64% · 12 72%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 61%  
+Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Kasimpasa ✅➖✅✅❌ | Goztep ✅✅❌✅❌  
+• H2H: 14 desde 2017: 6V-3E-5D · 3.0 goles/partido · +2.5 en 57%  
+• Bajas: Kasimpasa: 2 fuera, 1 duda (Claudio Winck, Ayberk Karapo); Goztep: 0 fuera, 3 duda  
+• Favorito de las casas: Kasimpasa @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.4: total +9.5 48% · Kasimpasa +5.5 41% · Goztep +4.5 44%  
+Tarjetas 2.3 - 2.4: total +4.5 50% · Kasimpasa +2.5 41% · Goztep +2.5 43%  
+Faltas 12.2 - 16.9: total +26.5 66% · Kasimpasa +13.5 35% · Goztep +13.5 77%  
+Tiros a puerta 4.9 - 4.1: total +9.5 41% · Kasimpasa +5.5 37% · Goztep +4.5 39%  
+🧩 Crear apuesta: Más de 13.5 faltas de Goztep + Menos de 5.5 tiros a puerta de Kasimpasa → prob. 50%, cuota justa 2.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 13.5 faltas de Goztep + Menos de 5.5 tiros a puerta de Kasimpasa + Menos de 5.5 córners de Kasimpasa + Menos de 2.5 tarjetas de Kasimpasa + Más de 2.5 goles → prob. 9%, cuota justa 11.20  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Kasimpasa + Más de 2.5 goles): cuota Unibet aprox. 2.45 (producto de piernas) · prob. 34% · ventaja -16%  
+
+## Kasimpasa vs Goztep — 07/12 · 18:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 5.5 córners de Kasimpasa** @ **1.41** (Unibet) · prob 62% vs casas 65% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.43 - 1.56)  
+1 36% · X 28% · 2 35%  
+1X 65% · X2 64% · 12 72%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 61%  
+Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Kasimpasa ✅➖✅✅❌ | Goztep ✅✅❌✅❌  
+• H2H: 14 desde 2017: 6V-3E-5D · 3.0 goles/partido · +2.5 en 57%  
+• Bajas: Kasimpasa: 2 fuera, 1 duda (Claudio Winck, Ayberk Karapo); Goztep: 0 fuera, 3 duda  
+• Favorito de las casas: Kasimpasa @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.4: total +9.5 48% · Kasimpasa +5.5 41% · Goztep +4.5 44%  
+Tarjetas 2.3 - 2.4: total +4.5 50% · Kasimpasa +2.5 41% · Goztep +2.5 43%  
+Faltas 12.2 - 16.9: total +26.5 66% · Kasimpasa +13.5 35% · Goztep +13.5 77%  
+Tiros a puerta 4.9 - 4.1: total +9.5 41% · Kasimpasa +5.5 37% · Goztep +4.5 39%  
+🧩 Crear apuesta: Más de 13.5 faltas de Goztep + Menos de 5.5 tiros a puerta de Kasimpasa → prob. 50%, cuota justa 2.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 13.5 faltas de Goztep + Menos de 5.5 tiros a puerta de Kasimpasa + Menos de 5.5 córners de Kasimpasa + Menos de 2.5 tarjetas de Kasimpasa + Más de 2.5 goles → prob. 9%, cuota justa 11.20  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Kasimpasa + Más de 2.5 goles): cuota Unibet aprox. 2.45 (producto de piernas) · prob. 34% · ventaja -16%  
+
+## Kasimpasa vs Goztep — 07/12 · 18:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 3.5 córners de Goztep** @ **1.47** (Unibet) · prob 61% vs casas 62% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.43 - 1.56)  
+1 36% · X 28% · 2 35%  
+1X 65% · X2 64% · 12 72%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 61%  
+Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Kasimpasa ✅➖✅✅❌ | Goztep ✅✅❌✅❌  
+• H2H: 14 desde 2017: 6V-3E-5D · 3.0 goles/partido · +2.5 en 57%  
+• Bajas: Kasimpasa: 2 fuera, 1 duda (Claudio Winck, Ayberk Karapo); Goztep: 0 fuera, 3 duda  
+• Favorito de las casas: Kasimpasa @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.4: total +9.5 48% · Kasimpasa +5.5 41% · Goztep +4.5 44%  
+Tarjetas 2.3 - 2.4: total +4.5 50% · Kasimpasa +2.5 41% · Goztep +2.5 43%  
+Faltas 12.2 - 16.9: total +26.5 66% · Kasimpasa +13.5 35% · Goztep +13.5 77%  
+Tiros a puerta 4.9 - 4.1: total +9.5 41% · Kasimpasa +5.5 37% · Goztep +4.5 39%  
+🧩 Crear apuesta: Más de 13.5 faltas de Goztep + Menos de 5.5 tiros a puerta de Kasimpasa → prob. 50%, cuota justa 2.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 13.5 faltas de Goztep + Menos de 5.5 tiros a puerta de Kasimpasa + Menos de 5.5 córners de Kasimpasa + Menos de 2.5 tarjetas de Kasimpasa + Más de 2.5 goles → prob. 9%, cuota justa 11.20  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Kasimpasa + Más de 2.5 goles): cuota Unibet aprox. 2.45 (producto de piernas) · prob. 34% · ventaja -16%  
+
+## Kasimpasa vs Goztep — 07/12 · 18:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 4.5 córners de Goztep** @ **1.76** (Unibet) · prob 54% vs casas 52% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.43 - 1.56)  
+1 36% · X 28% · 2 35%  
+1X 65% · X2 64% · 12 72%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 61%  
+Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Kasimpasa ✅➖✅✅❌ | Goztep ✅✅❌✅❌  
+• H2H: 14 desde 2017: 6V-3E-5D · 3.0 goles/partido · +2.5 en 57%  
+• Bajas: Kasimpasa: 2 fuera, 1 duda (Claudio Winck, Ayberk Karapo); Goztep: 0 fuera, 3 duda  
+• Favorito de las casas: Kasimpasa @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.4: total +9.5 48% · Kasimpasa +5.5 41% · Goztep +4.5 44%  
+Tarjetas 2.3 - 2.4: total +4.5 50% · Kasimpasa +2.5 41% · Goztep +2.5 43%  
+Faltas 12.2 - 16.9: total +26.5 66% · Kasimpasa +13.5 35% · Goztep +13.5 77%  
+Tiros a puerta 4.9 - 4.1: total +9.5 41% · Kasimpasa +5.5 37% · Goztep +4.5 39%  
+🧩 Crear apuesta: Más de 13.5 faltas de Goztep + Menos de 5.5 tiros a puerta de Kasimpasa → prob. 50%, cuota justa 2.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 13.5 faltas de Goztep + Menos de 5.5 tiros a puerta de Kasimpasa + Menos de 5.5 córners de Kasimpasa + Menos de 2.5 tarjetas de Kasimpasa + Más de 2.5 goles → prob. 9%, cuota justa 11.20  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Kasimpasa + Más de 2.5 goles): cuota Unibet aprox. 2.45 (producto de piernas) · prob. 34% · ventaja -16%  
+
+## Kasimpasa vs Goztep — 07/12 · 18:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 7.5 córners** @ **1.36** (Unibet) · prob 70% vs casas 67% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.43 - 1.56)  
+1 36% · X 28% · 2 35%  
+1X 65% · X2 64% · 12 72%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 61%  
+Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Kasimpasa ✅➖✅✅❌ | Goztep ✅✅❌✅❌  
+• H2H: 14 desde 2017: 6V-3E-5D · 3.0 goles/partido · +2.5 en 57%  
+• Bajas: Kasimpasa: 2 fuera, 1 duda (Claudio Winck, Ayberk Karapo); Goztep: 0 fuera, 3 duda  
+• Favorito de las casas: Kasimpasa @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.4: total +9.5 48% · Kasimpasa +5.5 41% · Goztep +4.5 44%  
+Tarjetas 2.3 - 2.4: total +4.5 50% · Kasimpasa +2.5 41% · Goztep +2.5 43%  
+Faltas 12.2 - 16.9: total +26.5 66% · Kasimpasa +13.5 35% · Goztep +13.5 77%  
+Tiros a puerta 4.9 - 4.1: total +9.5 41% · Kasimpasa +5.5 37% · Goztep +4.5 39%  
+🧩 Crear apuesta: Más de 13.5 faltas de Goztep + Menos de 5.5 tiros a puerta de Kasimpasa → prob. 50%, cuota justa 2.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 13.5 faltas de Goztep + Menos de 5.5 tiros a puerta de Kasimpasa + Menos de 5.5 córners de Kasimpasa + Menos de 2.5 tarjetas de Kasimpasa + Más de 2.5 goles → prob. 9%, cuota justa 11.20  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Kasimpasa + Más de 2.5 goles): cuota Unibet aprox. 2.45 (producto de piernas) · prob. 34% · ventaja -16%  
+
+## Kasimpasa vs Goztep — 07/12 · 18:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 10.5 córners** @ **1.44** (Unibet) · prob 64% vs casas 64% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.43 - 1.56)  
+1 36% · X 28% · 2 35%  
+1X 65% · X2 64% · 12 72%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 61%  
+Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Kasimpasa ✅➖✅✅❌ | Goztep ✅✅❌✅❌  
+• H2H: 14 desde 2017: 6V-3E-5D · 3.0 goles/partido · +2.5 en 57%  
+• Bajas: Kasimpasa: 2 fuera, 1 duda (Claudio Winck, Ayberk Karapo); Goztep: 0 fuera, 3 duda  
+• Favorito de las casas: Kasimpasa @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.4: total +9.5 48% · Kasimpasa +5.5 41% · Goztep +4.5 44%  
+Tarjetas 2.3 - 2.4: total +4.5 50% · Kasimpasa +2.5 41% · Goztep +2.5 43%  
+Faltas 12.2 - 16.9: total +26.5 66% · Kasimpasa +13.5 35% · Goztep +13.5 77%  
+Tiros a puerta 4.9 - 4.1: total +9.5 41% · Kasimpasa +5.5 37% · Goztep +4.5 39%  
+🧩 Crear apuesta: Más de 13.5 faltas de Goztep + Menos de 5.5 tiros a puerta de Kasimpasa → prob. 50%, cuota justa 2.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 13.5 faltas de Goztep + Menos de 5.5 tiros a puerta de Kasimpasa + Menos de 5.5 córners de Kasimpasa + Menos de 2.5 tarjetas de Kasimpasa + Más de 2.5 goles → prob. 9%, cuota justa 11.20  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Kasimpasa + Más de 2.5 goles): cuota Unibet aprox. 2.45 (producto de piernas) · prob. 34% · ventaja -16%  
 
 ## Venezia vs Sassuolo — 07/12 · 18:30
 
