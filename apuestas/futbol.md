@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 06/12/2026 07:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 06/12/2026 07:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kashiwa Reysol vs Avispa Fukuoka — 06/12 · 08:00
 
