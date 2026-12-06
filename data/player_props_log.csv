@@ -40944,7 +40944,7 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-06,Newcastle vs Sunderland,Noah Sadiki,To Score,0.5,13.0,0.0769,0.0576,1,0.0,0
 2026-12-06,Newcastle vs Sunderland,Jacob Ramsey,To score at least 2 goals,1.5,31.0,0.0323,0.0057,1,0.0,0
 2026-12-06,Newcastle vs Sunderland,Anthony Elanga,To score at least 2 goals,1.5,20.0,0.05,0.0096,1,0.0,0
-2026-12-06,Newcastle vs Sunderland,Nico Gonzalez,To give an assist,0.5,7.5,0.1333,0.0159,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Nico Gonzalez,To give an assist,0.5,7.5,0.1333,0.009,0,0.0,0
 2026-12-06,Newcastle vs Sunderland,Malick Thiaw,To score at least 2 goals,1.5,91.0,0.011,0.0026,1,0.0,0
 2026-12-06,Newcastle vs Sunderland,Nilson Angulo,To give an assist,0.5,5.75,0.1739,0.0247,0,0.0,0
 2026-12-06,Newcastle vs Sunderland,Dan Burn,Player's shots on target,0.5,4.2,0.2381,0.1725,1,0.0,0
@@ -40953,17 +40953,17 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-06,Newcastle vs Sunderland,William Osula,To Score,0.5,2.75,0.3636,0.2104,1,0.0,0
 2026-12-06,Newcastle vs Sunderland,Joe Willock,To give an assist,0.5,5.2,0.1923,0.1059,1,0.0,0
 2026-12-06,Newcastle vs Sunderland,Wilson Isidor,To score at least 2 goals,1.5,16.0,0.0625,0.021,1,0.0,0
-2026-12-06,Newcastle vs Sunderland,Nico Gonzalez,To Score,0.5,9.5,0.1053,0.0219,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Nico Gonzalez,To Score,0.5,9.5,0.1053,0.0531,0,0.0,0
 2026-12-06,Newcastle vs Sunderland,Kevin Danso,To Score,0.5,13.0,0.0769,0.0164,1,0.0,0
 2026-12-06,Newcastle vs Sunderland,Reinildo Mandava,To Score,0.5,13.0,0.0769,0.0155,1,0.0,0
 2026-12-06,Newcastle vs Sunderland,Chemsdine Talbi,To Score,0.5,5.4,0.1852,0.0991,1,0.0,0
 2026-12-06,Newcastle vs Sunderland,Dan Burn,To Score,0.5,9.5,0.1053,0.042,1,0.0,0
 2026-12-06,Newcastle vs Sunderland,Wilson Isidor,To Score,0.5,3.4,0.2941,0.1977,1,0.0,0
 2026-12-06,Newcastle vs Sunderland,Joe Willock,To Get a Card,0.5,2.8,0.3571,0.1231,1,0.0,0
-2026-12-06,Newcastle vs Sunderland,Nico Gonzalez,To score at least 2 goals,1.5,101.0,0.0099,0.0002,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Nico Gonzalez,To score at least 2 goals,1.5,101.0,0.0099,0.0014,0,0.0,0
 2026-12-06,Newcastle vs Sunderland,Nilson Angulo,Player's shots on target,1.5,4.5,0.2222,0.0079,0,0.0,0
 2026-12-06,Newcastle vs Sunderland,Malick Fofana,Player's shots on target,1.5,5.75,0.1739,0.009,0,0.0,0
-2026-12-06,Newcastle vs Sunderland,Nico Gonzalez,Player's shots on target,0.5,4.3,0.2326,0.0584,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Nico Gonzalez,Player's shots on target,0.5,4.3,0.2326,0.1448,0,0.0,0
 2026-12-06,Newcastle vs Sunderland,Jacob Ramsey,Player's shots on target,1.5,6.5,0.1538,0.0291,1,0.0,0
 2026-12-06,Newcastle vs Sunderland,Anthony Elanga,Player's shots on target,1.5,4.5,0.2222,0.0641,1,1.0,0
 2026-12-06,Newcastle vs Sunderland,Trai Hume,Player's shots on target,1.5,9.0,0.1111,0.0211,1,1.0,0
@@ -41012,7 +41012,7 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-06,Newcastle vs Sunderland,Lewis Hall,Player's shots on target,0.5,4.1,0.2439,0.1965,1,1.0,1
 2026-12-06,Newcastle vs Sunderland,Malick Fofana,To Get a Card,0.5,3.0,0.3333,0.0219,0,0.0,0
 2026-12-06,Newcastle vs Sunderland,Anthony Elanga,To Score,0.5,3.7,0.2703,0.1353,1,0.0,0
-2026-12-06,Newcastle vs Sunderland,Nico Gonzalez,To Get a Card,0.5,2.8,0.3571,0.0511,0,0.0,0
+2026-12-06,Newcastle vs Sunderland,Nico Gonzalez,To Get a Card,0.5,2.8,0.3571,0.0325,0,0.0,0
 2026-12-06,Newcastle vs Sunderland,Jacob Murphy,To Score,0.5,4.0,0.25,0.0364,0,0.0,0
 2026-12-06,Newcastle vs Sunderland,Luke O'Nien,To Get a Card,0.5,2.5,0.4,0.1519,1,0.0,0
 2026-12-06,Newcastle vs Sunderland,Yoane Wissa,To give an assist,0.5,4.1,0.2439,0.0246,0,0.0,0
@@ -41615,4 +41615,388 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-06,Rennes vs Brest,Hugo Magnetti,To give an assist,0.5,9.0,0.1111,0.0853,1,0.0,0
 2026-12-06,Rennes vs Brest,Kamory Doumbia,To give an assist,0.5,5.3,0.1887,0.1664,1,0.0,0
 2026-12-06,Rennes vs Brest,Joris Chotard,Player's shots on target,0.5,4.2,0.2381,0.2124,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Maurice Krattenmacher,Player's shots on target,1.5,5.5,0.1818,0.0122,0,2.0,1
+2026-12-06,Elversberg vs Stuttgart,Chris Führich,To score at least 2 goals,1.5,18.0,0.0556,0.0074,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Lukas Petkov,To score at least 2 goals,1.5,11.0,0.0909,0.0237,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Jamie Leweling,To Score,0.5,3.7,0.2703,0.1521,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Lukas Petkov,To Score,0.5,2.8,0.3571,0.2099,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Nikolas Nartey,To Score,0.5,4.0,0.25,0.0406,0,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Ramon Hendriks,To score at least 2 goals,1.5,71.0,0.0141,0.0001,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Ermedin Demirovic,To Score,0.5,2.2,0.4545,0.3344,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Ermedin Demirovic,To give an assist,0.5,3.3,0.303,0.0916,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Felix Keidel,Player's shots on target,0.5,3.8,0.2632,0.2445,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Lukas Petkov,Player's shots on target,1.5,2.65,0.3774,0.1651,1,2.0,1
+2026-12-06,Elversberg vs Stuttgart,Lasse Günther,Player's shots on target,1.5,7.5,0.1333,0.019,1,1.0,0
+2026-12-06,Elversberg vs Stuttgart,Lukas Petkov,Player's shots on target,2.5,5.8,0.1724,0.0374,1,2.0,0
+2026-12-06,Elversberg vs Stuttgart,Felix Keidel,To Score,0.5,9.5,0.1053,0.109,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Bilal El Khannouss,To Get a Card,0.5,3.6,0.2778,0.1447,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Nikolas Nartey,Player's shots on target,0.5,2.1,0.4762,0.1196,0,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Josha Vagnoman,To Get a Card,0.5,3.7,0.2703,0.027,0,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Chris Führich,To Get a Card,0.5,4.8,0.2083,0.0834,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Ramon Hendriks,To Get a Card,0.5,3.1,0.3226,0.1343,1,1.0,1
+2026-12-06,Elversberg vs Stuttgart,Deniz Undav,Player's shots on target,1.5,1.87,0.5348,0.0189,0,1.0,0
+2026-12-06,Elversberg vs Stuttgart,Grischa Prömel,To score at least 2 goals,1.5,20.0,0.05,0.0103,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Felix Keidel,To give an assist,0.5,8.5,0.1176,0.0818,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Ermedin Demirovic,Player's shots on target,1.5,2.35,0.4255,0.2229,1,1.0,0
+2026-12-06,Elversberg vs Stuttgart,Luca Sirch,Player's shots on target,0.5,4.2,0.2381,0.1207,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Bilal El Khannouss,Player's shots on target,1.5,3.4,0.2941,0.1452,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Maurice Krattenmacher,Player's shots on target,0.5,2.0,0.5,0.152,0,2.0,1
+2026-12-06,Elversberg vs Stuttgart,Deniz Undav,Player's shots on target,3.5,7.0,0.1429,0.0001,0,1.0,0
+2026-12-06,Elversberg vs Stuttgart,Deniz Undav,Player's shots on target,2.5,3.4,0.2941,0.0013,0,1.0,0
+2026-12-06,Elversberg vs Stuttgart,Bilal El Khannouss,To score at least 2 goals,1.5,13.0,0.0769,0.0132,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Ermedin Demirovic,To Get a Card,0.5,3.7,0.2703,0.1525,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Nikolas Nartey,To Get a Card,0.5,3.8,0.2632,0.0295,0,1.0,1
+2026-12-06,Elversberg vs Stuttgart,Grischa Prömel,To Get a Card,0.5,4.7,0.2128,0.1627,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Maurice Krattenmacher,To Score,0.5,4.3,0.2326,0.0554,0,1.0,1
+2026-12-06,Elversberg vs Stuttgart,Grischa Prömel,Player's shots on target,0.5,2.0,0.5,0.3703,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Luca Jaquez,To Score,0.5,6.0,0.1667,0.0623,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Deniz Undav,To Get a Card,0.5,4.6,0.2174,0.0291,0,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Josha Vagnoman,To Score,0.5,4.5,0.2222,0.0318,0,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Lukas Petkov,To Get a Card,0.5,4.0,0.25,0.0851,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Luca Sirch,To Get a Card,0.5,3.3,0.303,0.1259,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Deniz Undav,To give an assist,0.5,2.9,0.3448,0.0514,0,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Bilal El Khannouss,To Score,0.5,2.9,0.3448,0.1579,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Lasse Günther,To give an assist,0.5,5.2,0.1923,0.1059,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Ramon Hendriks,To give an assist,0.5,8.5,0.1176,0.0419,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Grischa Prömel,Player's shots on target,1.5,5.75,0.1739,0.0791,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Jamie Leweling,Player's shots on target,0.5,1.93,0.5181,0.3708,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Chris Führich,Player's shots on target,0.5,1.85,0.5405,0.447,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Josha Vagnoman,To give an assist,0.5,5.5,0.1818,0.0195,0,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Jamie Leweling,To give an assist,0.5,4.0,0.25,0.1316,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Felix Keidel,To Get a Card,0.5,3.7,0.2703,0.1758,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Lasse Günther,To score at least 2 goals,1.5,31.0,0.0323,0.0009,1,1.0,0
+2026-12-06,Elversberg vs Stuttgart,Maurice Krattenmacher,To give an assist,0.5,5.0,0.2,0.0213,0,1.0,1
+2026-12-06,Elversberg vs Stuttgart,Lasse Günther,To Get a Card,0.5,3.8,0.2632,0.1295,1,1.0,1
+2026-12-06,Elversberg vs Stuttgart,Deniz Undav,To Score,0.5,1.9,0.5263,0.0564,0,1.0,1
+2026-12-06,Elversberg vs Stuttgart,Chris Führich,Player's shots on target,1.5,4.7,0.2128,0.1194,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Lasse Günther,To Score,0.5,4.9,0.2041,0.0424,1,1.0,1
+2026-12-06,Elversberg vs Stuttgart,Josha Vagnoman,To score at least 2 goals,1.5,30.0,0.0333,0.0005,0,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Luca Sirch,To Score,0.5,10.0,0.1,0.031,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Lukas Petkov,To score at least 3 goals,2.5,56.0,0.0179,0.0018,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Grischa Prömel,To Score,0.5,3.6,0.2778,0.1398,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Grischa Prömel,To give an assist,0.5,5.5,0.1818,0.0851,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Nikolas Nartey,To score at least 2 goals,1.5,23.0,0.0435,0.0008,0,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Chris Führich,To give an assist,0.5,3.8,0.2632,0.1204,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Ramon Hendriks,To Score,0.5,7.0,0.1429,0.0149,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Lukas Petkov,To give an assist,0.5,4.9,0.2041,0.1402,1,1.0,1
+2026-12-06,Elversberg vs Stuttgart,Ramon Hendriks,Player's shots on target,0.5,3.6,0.2778,0.0625,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Ermedin Demirovic,Player's shots on target,2.5,4.9,0.2041,0.0608,1,1.0,0
+2026-12-06,Elversberg vs Stuttgart,Luca Jaquez,To give an assist,0.5,9.0,0.1111,0.0298,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Maurice Krattenmacher,To Get a Card,0.5,3.7,0.2703,0.0304,0,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Ermedin Demirovic,To score at least 2 goals,1.5,6.75,0.1481,0.0635,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Jamie Leweling,To Get a Card,0.5,4.3,0.2326,0.0785,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Deniz Undav,To score at least 2 goals,1.5,5.0,0.2,0.0016,0,1.0,0
+2026-12-06,Elversberg vs Stuttgart,Luca Jaquez,Player's shots on target,0.5,3.1,0.3226,0.1098,1,1.0,1
+2026-12-06,Elversberg vs Stuttgart,Bilal El Khannouss,To give an assist,0.5,3.6,0.2778,0.0772,1,1.0,1
+2026-12-06,Elversberg vs Stuttgart,Deniz Undav,To score at least 3 goals,2.5,17.0,0.0588,0.0,0,1.0,0
+2026-12-06,Elversberg vs Stuttgart,Lukas Petkov,Player's shots on target,0.5,1.4,0.7143,0.5164,1,2.0,1
+2026-12-06,Elversberg vs Stuttgart,Jamie Leweling,Player's shots on target,1.5,5.0,0.2,0.0793,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Ermedin Demirovic,Player's shots on target,0.5,1.3,0.7692,0.5883,1,1.0,1
+2026-12-06,Elversberg vs Stuttgart,Deniz Undav,Player's shots on target,0.5,1.19,0.8403,0.1879,0,1.0,1
+2026-12-06,Elversberg vs Stuttgart,Bilal El Khannouss,Player's shots on target,0.5,1.55,0.6452,0.4879,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Lasse Günther,Player's shots on target,0.5,2.3,0.4348,0.1885,1,1.0,1
+2026-12-06,Elversberg vs Stuttgart,Luca Jaquez,To Get a Card,0.5,3.6,0.2778,0.1744,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Jamie Leweling,To score at least 2 goals,1.5,20.0,0.05,0.0122,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Chris Führich,To Score,0.5,3.5,0.2857,0.1192,1,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Nikolas Nartey,To give an assist,0.5,4.3,0.2326,0.029,0,0.0,0
+2026-12-06,Elversberg vs Stuttgart,Josha Vagnoman,Player's shots on target,0.5,2.45,0.4082,0.1081,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Noni Madueke,To Get a Card,0.5,4.5,0.2222,0.1444,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Ezri Konsa,To Get a Card,0.5,3.7,0.2703,0.1149,1,1.0,1
+2026-12-06,Tottenham vs Arsenal,Kai Havertz,Player's shots on target,0.5,1.38,0.7246,0.4341,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Eberechi Eze,To give an assist,0.5,4.1,0.2439,0.0538,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Viktor Gyökeres,To Score,0.5,2.45,0.4082,0.0697,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Dominic Solanke,Player's shots on target,1.5,3.7,0.2703,0.1681,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Jurriën Timber,To Get a Card,0.5,3.5,0.2857,0.1698,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Kai Havertz,Player's shots on target,1.5,3.0,0.3333,0.1119,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Mateus Fernandes,To Get a Card,0.5,2.6,0.3846,0.0495,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Viktor Gyökeres,To score at least 3 goals,2.5,36.0,0.0278,0.0001,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Myles Lewis-Skelly,To give an assist,0.5,7.5,0.1333,0.0107,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,James Maddison,Player's shots on target,0.5,2.1,0.4762,0.3989,1,2.0,1
+2026-12-06,Tottenham vs Arsenal,Conor Gallagher,To give an assist,0.5,7.5,0.1333,0.0122,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Martin Ødegaard,To Get a Card,0.5,3.8,0.2632,0.0986,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Micky Van de Ven,To Score,0.5,12.0,0.0833,0.0382,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Viktor Gyökeres,Player's shots on target,1.5,2.55,0.3922,0.0117,0,1.0,0
+2026-12-06,Tottenham vs Arsenal,Gabriel Magalhães,Player's shots on target,0.5,3.9,0.2564,0.1547,1,2.0,1
+2026-12-06,Tottenham vs Arsenal,Dominic Solanke,To score at least 2 goals,1.5,19.0,0.0526,0.0248,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Kai Havertz,To give an assist,0.5,5.5,0.1818,0.1345,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Kai Havertz,To score at least 3 goals,2.5,51.0,0.0196,0.0028,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Jan Paul van Hecke,To Get a Card,0.5,3.1,0.3226,0.1945,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Omar Marmoush,Player's shots on target,0.5,1.41,0.7092,0.1315,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Omar Marmoush,To score at least 3 goals,2.5,67.0,0.0149,0.0,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Riccardo Calafiori,Player's shots on target,0.5,3.7,0.2703,0.1553,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Eberechi Eze,Player's shots on target,0.5,1.89,0.5291,0.4445,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Eberechi Eze,To Score,0.5,4.0,0.25,0.1995,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Kai Havertz,To score at least 2 goals,1.5,11.0,0.0909,0.0317,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Eberechi Eze,To score at least 2 goals,1.5,23.0,0.0435,0.0214,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Gabriel Magalhães,To score at least 2 goals,1.5,91.0,0.011,0.0011,1,1.0,0
+2026-12-06,Tottenham vs Arsenal,Christos Tzolis,To score at least 2 goals,1.5,21.0,0.0476,0.0017,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Declan Rice,To give an assist,0.5,4.6,0.2174,0.1489,1,1.0,1
+2026-12-06,Tottenham vs Arsenal,Rodrigo Bentancur,To Get a Card,0.5,2.45,0.4082,0.2172,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Micky Van de Ven,Player's shots on target,0.5,4.7,0.2128,0.0919,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Martin Ødegaard,To give an assist,0.5,4.3,0.2326,0.139,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Riccardo Calafiori,To Get a Card,0.5,3.5,0.2857,0.1357,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Mikel Merino,Player's shots on target,0.5,2.05,0.4878,0.1527,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Andy Robertson,To Get a Card,0.5,3.2,0.3125,0.0815,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Mikel Merino,To score at least 2 goals,1.5,29.0,0.0345,0.0007,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Luca Williams-Barnett,To Get a Card,0.5,3.4,0.2941,0.1491,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Viktor Gyökeres,To score at least 2 goals,1.5,8.5,0.1176,0.0025,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Piero Hincapié,To give an assist,0.5,12.0,0.0833,0.0138,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Declan Rice,To Get a Card,0.5,3.7,0.2703,0.1608,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Ben White,Player's shots on target,0.5,4.7,0.2128,0.0582,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Andy Robertson,Player's shots on target,0.5,5.6,0.1786,0.173,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Noni Madueke,Player's shots on target,1.5,4.6,0.2174,0.115,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Ben White,To give an assist,0.5,7.5,0.1333,0.0286,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Marcos Senesi,Player's shots on target,0.5,5.2,0.1923,0.0602,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Jan Paul van Hecke,To give an assist,0.5,17.0,0.0588,0.0393,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Jan Paul van Hecke,To score at least 2 goals,1.5,161.0,0.0062,0.0027,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Kai Havertz,Player's shots on target,2.5,7.0,0.1429,0.0202,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Rodrigo Bentancur,Player's shots on target,0.5,4.0,0.25,0.2349,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Archie Gray,To give an assist,0.5,16.0,0.0625,0.016,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Sandro Tonali,To Score,0.5,9.0,0.1111,0.0523,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Micky Van de Ven,To give an assist,0.5,17.0,0.0588,0.0233,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Eberechi Eze,Player's shots on target,1.5,5.0,0.2,0.1179,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Marcos Senesi,To score at least 2 goals,1.5,161.0,0.0062,0.0002,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Pedro Porro,To score at least 2 goals,1.5,91.0,0.011,0.0011,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,James Maddison,Player's shots on target,1.5,6.25,0.16,0.093,1,2.0,1
+2026-12-06,Tottenham vs Arsenal,Archie Gray,Player's shots on target,0.5,3.8,0.2632,0.0724,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Omar Marmoush,To give an assist,0.5,6.75,0.1481,0.0272,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Piero Hincapié,Player's shots on target,0.5,4.8,0.2083,0.0742,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Jurriën Timber,To score at least 2 goals,1.5,111.0,0.009,0.0048,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Jurriën Timber,Player's shots on target,0.5,4.1,0.2439,0.2093,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Ben White,To Get a Card,0.5,3.5,0.2857,0.0172,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Conor Gallagher,Player's shots on target,0.5,2.65,0.3774,0.1057,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Sandro Tonali,Player's shots on target,0.5,3.4,0.2941,0.2376,1,1.0,1
+2026-12-06,Tottenham vs Arsenal,Pedro Porro,Player's shots on target,0.5,3.4,0.2941,0.2202,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Riccardo Calafiori,To score at least 2 goals,1.5,111.0,0.009,0.0009,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Mohammed Kudus,Player's shots on target,1.5,6.25,0.16,0.0614,1,1.0,0
+2026-12-06,Tottenham vs Arsenal,Ezri Konsa,To score at least 2 goals,1.5,141.0,0.0071,0.0016,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Omar Marmoush,Player's shots on target,2.5,7.5,0.1333,0.0004,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Myles Lewis-Skelly,Player's shots on target,0.5,4.8,0.2083,0.0571,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Marcos Senesi,To give an assist,0.5,13.0,0.0769,0.0179,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Martin Ødegaard,Player's shots on target,1.5,5.0,0.2,0.0569,1,1.0,0
+2026-12-06,Tottenham vs Arsenal,Riccardo Calafiori,To give an assist,0.5,9.5,0.1053,0.0613,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Rodrigo Bentancur,To give an assist,0.5,12.0,0.0833,0.0467,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Gabriel Magalhães,To give an assist,0.5,10.0,0.1,0.0332,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Jurriën Timber,To give an assist,0.5,11.0,0.0909,0.0752,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Ezri Konsa,To give an assist,0.5,13.0,0.0769,0.0156,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Noni Madueke,To Score,0.5,4.3,0.2326,0.1562,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Christos Tzolis,Player's shots on target,1.5,4.7,0.2128,0.0179,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Omar Marmoush,To Get a Card,0.5,3.2,0.3125,0.0258,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Marcos Senesi,To Get a Card,0.5,2.85,0.3509,0.0309,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Piero Hincapié,To Get a Card,0.5,3.5,0.2857,0.0208,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Kai Havertz,To Score,0.5,2.8,0.3571,0.2411,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Mohammed Kudus,Player's shots on target,0.5,2.12,0.4717,0.3292,1,1.0,1
+2026-12-06,Tottenham vs Arsenal,Pedro Porro,To Score,0.5,8.5,0.1176,0.0468,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Martin Ødegaard,Player's shots on target,0.5,1.88,0.5319,0.3177,1,1.0,1
+2026-12-06,Tottenham vs Arsenal,Sandro Tonali,To give an assist,0.5,7.5,0.1333,0.0727,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Declan Rice,To score at least 2 goals,1.5,61.0,0.0164,0.003,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Mohammed Kudus,To give an assist,0.5,4.6,0.2174,0.1562,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Bruno Guimarães,To Score,0.5,5.8,0.1724,0.1383,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Omar Marmoush,Player's shots on target,1.5,3.1,0.3226,0.009,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Gabriel Magalhães,To Get a Card,0.5,3.7,0.2703,0.1153,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Archie Gray,To Get a Card,0.5,2.9,0.3448,0.0408,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Jurriën Timber,To Score,0.5,9.0,0.1111,0.0962,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Mateus Fernandes,Player's shots on target,0.5,2.75,0.3636,0.0803,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Micky Van de Ven,To Get a Card,0.5,3.5,0.2857,0.2366,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Dominic Solanke,Player's shots on target,0.5,1.58,0.6329,0.5206,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Conor Gallagher,To Get a Card,0.5,2.7,0.3704,0.047,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Bruno Guimarães,Player's shots on target,0.5,2.65,0.3774,0.4,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,James Maddison,To Score,0.5,5.2,0.1923,0.2217,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Piero Hincapié,To Score,0.5,10.5,0.0952,0.0218,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Noni Madueke,To score at least 2 goals,1.5,26.0,0.0385,0.0129,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Mohammed Kudus,To Score,0.5,5.0,0.2,0.0931,1,1.0,1
+2026-12-06,Tottenham vs Arsenal,Noni Madueke,Player's shots on target,0.5,1.8,0.5556,0.4395,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Dominic Solanke,To give an assist,0.5,7.0,0.1429,0.0734,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Viktor Gyökeres,Player's shots on target,2.5,5.4,0.1852,0.0006,0,1.0,0
+2026-12-06,Tottenham vs Arsenal,Sandro Tonali,To Get a Card,0.5,2.9,0.3448,0.1321,1,1.0,1
+2026-12-06,Tottenham vs Arsenal,Noni Madueke,To give an assist,0.5,4.5,0.2222,0.0996,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Mateus Fernandes,To give an assist,0.5,6.0,0.1667,0.0188,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Luca Williams-Barnett,To Score,0.5,5.8,0.1724,0.1184,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Viktor Gyökeres,To Get a Card,0.5,3.9,0.2564,0.0351,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,James Maddison,To give an assist,0.5,6.0,0.1667,0.1211,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Ezri Konsa,Player's shots on target,0.5,4.7,0.2128,0.0959,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Gabriel Magalhães,To Score,0.5,9.0,0.1111,0.0473,1,1.0,1
+2026-12-06,Tottenham vs Arsenal,Luca Williams-Barnett,To give an assist,0.5,6.0,0.1667,0.0622,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Myles Lewis-Skelly,To Score,0.5,11.0,0.0909,0.0204,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Mohammed Kudus,To score at least 2 goals,1.5,36.0,0.0278,0.0045,1,1.0,0
+2026-12-06,Tottenham vs Arsenal,Archie Gray,To Score,0.5,10.5,0.0952,0.0281,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Dominic Solanke,To Score,0.5,3.5,0.2857,0.2144,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Pedro Porro,To Get a Card,0.5,2.95,0.339,0.2109,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Declan Rice,To Score,0.5,6.75,0.1481,0.076,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Bruno Guimarães,To Get a Card,0.5,3.1,0.3226,0.1781,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Omar Marmoush,To score at least 2 goals,1.5,15.0,0.0667,0.001,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Christos Tzolis,To Get a Card,0.5,3.7,0.2703,0.036,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Bruno Guimarães,To score at least 2 goals,1.5,51.0,0.0196,0.01,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Jan Paul van Hecke,To Score,0.5,12.5,0.08,0.0728,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,James Maddison,To Get a Card,0.5,2.9,0.3448,0.1454,1,1.0,1
+2026-12-06,Tottenham vs Arsenal,Declan Rice,Player's shots on target,0.5,3.1,0.3226,0.2583,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Mateus Fernandes,To Score,0.5,6.5,0.1538,0.0208,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Riccardo Calafiori,To Score,0.5,9.0,0.1111,0.0431,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Mikel Merino,To Score,0.5,4.4,0.2273,0.0359,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Christos Tzolis,To give an assist,0.5,3.8,0.2632,0.0735,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Dominic Solanke,To Get a Card,0.5,3.5,0.2857,0.092,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Andy Robertson,To Score,0.5,15.0,0.0667,0.0365,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Ben White,To Score,0.5,11.0,0.0909,0.0184,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Martin Ødegaard,To Score,0.5,4.0,0.25,0.1227,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Conor Gallagher,To Score,0.5,6.5,0.1538,0.0347,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Jan Paul van Hecke,Player's shots on target,0.5,5.0,0.2,0.2094,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Pedro Porro,To give an assist,0.5,7.5,0.1333,0.0807,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Bruno Guimarães,To give an assist,0.5,5.0,0.2,0.0827,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Omar Marmoush,To Score,0.5,3.2,0.3125,0.0438,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Viktor Gyökeres,To give an assist,0.5,5.5,0.1818,0.0358,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Eberechi Eze,To Get a Card,0.5,3.9,0.2564,0.0771,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Mikel Merino,To give an assist,0.5,4.8,0.2083,0.035,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Marcos Senesi,To Score,0.5,12.5,0.08,0.0184,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Luca Williams-Barnett,Player's shots on target,0.5,2.1,0.4762,0.3709,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Martin Ødegaard,To score at least 2 goals,1.5,21.0,0.0476,0.0079,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Christos Tzolis,Player's shots on target,0.5,1.79,0.5587,0.183,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Andy Robertson,To give an assist,0.5,6.75,0.1481,0.112,1,1.0,1
+2026-12-06,Tottenham vs Arsenal,Viktor Gyökeres,Player's shots on target,0.5,1.28,0.7812,0.1491,0,1.0,1
+2026-12-06,Tottenham vs Arsenal,Dominic Solanke,To score at least 3 goals,2.5,91.0,0.011,0.002,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Mikel Merino,To Get a Card,0.5,3.6,0.2778,0.0494,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Ezri Konsa,To Score,0.5,10.5,0.0952,0.0556,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Myles Lewis-Skelly,To Get a Card,0.5,3.4,0.2941,0.036,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,James Maddison,To score at least 2 goals,1.5,35.0,0.0286,0.0266,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Christos Tzolis,To Score,0.5,3.8,0.2632,0.0577,0,0.0,0
+2026-12-06,Tottenham vs Arsenal,Rodrigo Bentancur,To Score,0.5,10.0,0.1,0.0517,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Mohammed Kudus,To Get a Card,0.5,3.2,0.3125,0.1252,1,0.0,0
+2026-12-06,Tottenham vs Arsenal,Kai Havertz,To Get a Card,0.5,3.4,0.2941,0.1572,1,0.0,0
+2026-12-06,Juventus vs Udinese,Jhon Lucumí,To Get a Card,0.5,5.4,0.1852,0.0535,0,0.0,0
+2026-12-06,Juventus vs Udinese,Douglas Luiz,To Score,0.5,4.6,0.2174,0.0258,0,0.0,0
+2026-12-06,Juventus vs Udinese,Kerim Alajbegovic,To give an assist,0.5,4.1,0.2439,0.0817,1,0.0,0
+2026-12-06,Juventus vs Udinese,Teun Koopmeiners,To Get a Card,0.5,5.1,0.1961,0.0837,1,0.0,0
+2026-12-06,Juventus vs Udinese,Bremer,To Get a Card,0.5,5.0,0.2,0.1459,1,0.0,0
+2026-12-06,Juventus vs Udinese,Douglas Luiz,To give an assist,0.5,3.7,0.2703,0.0232,0,0.0,0
+2026-12-06,Juventus vs Udinese,Nick Woltemade,Player's shots on target,1.5,2.02,0.495,0.1118,1,2.0,1
+2026-12-06,Juventus vs Udinese,Oumar Solet,To Get a Card,0.5,3.7,0.2703,0.1085,1,0.0,0
+2026-12-06,Juventus vs Udinese,Nick Woltemade,To Get a Card,0.5,5.0,0.2,0.0642,1,0.0,0
+2026-12-06,Juventus vs Udinese,Nicolò Zaniolo,Player's shots on target,1.5,4.0,0.25,0.1189,1,0.0,0
+2026-12-06,Juventus vs Udinese,Christian Kabasele,Player's shots on target,0.5,5.75,0.1739,0.1302,1,0.0,0
+2026-12-06,Juventus vs Udinese,Mergim Vojvoda,Player's shots on target,0.5,3.9,0.2564,0.2304,1,0.0,0
+2026-12-06,Juventus vs Udinese,Nicolò Zaniolo,To give an assist,0.5,6.5,0.1538,0.1436,1,0.0,0
+2026-12-06,Juventus vs Udinese,Lloyd Kelly,Player's shots on target,0.5,3.6,0.2778,0.0798,1,0.0,0
+2026-12-06,Juventus vs Udinese,Weston McKennie,To give an assist,0.5,4.4,0.2273,0.0942,1,0.0,0
+2026-12-06,Juventus vs Udinese,Nick Woltemade,To give an assist,0.5,3.9,0.2564,0.1537,1,0.0,0
+2026-12-06,Juventus vs Udinese,Edon Zhegrova,Player's shots on target,0.5,1.62,0.6173,0.1976,0,0.0,0
+2026-12-06,Juventus vs Udinese,Nick Woltemade,Player's shots on target,2.5,3.8,0.2632,0.0202,1,2.0,0
+2026-12-06,Juventus vs Udinese,Lennon Miller,To Score,0.5,9.5,0.1053,0.0216,0,0.0,0
+2026-12-06,Juventus vs Udinese,Douglas Luiz,Player's shots on target,0.5,2.15,0.4651,0.0902,0,0.0,0
+2026-12-06,Juventus vs Udinese,Douglas Luiz,To score at least 2 goals,1.5,30.0,0.0333,0.0003,0,0.0,0
+2026-12-06,Juventus vs Udinese,Jeremie Boga,Player's shots on target,1.5,2.6,0.3846,0.0107,0,1.0,0
+2026-12-06,Juventus vs Udinese,Lennon Miller,Player's shots on target,0.5,3.4,0.2941,0.0864,0,0.0,0
+2026-12-06,Juventus vs Udinese,Sandi Lovric,To Score,0.5,10.0,0.1,0.1045,1,0.0,0
+2026-12-06,Juventus vs Udinese,Oumar Solet,Player's shots on target,0.5,3.15,0.3175,0.1555,1,0.0,0
+2026-12-06,Juventus vs Udinese,Jeremie Boga,Player's shots on target,0.5,1.37,0.7299,0.1428,0,1.0,1
+2026-12-06,Juventus vs Udinese,Teun Koopmeiners,To score at least 2 goals,1.5,36.0,0.0278,0.0107,1,0.0,0
+2026-12-06,Juventus vs Udinese,Zeki Çelik,To Get a Card,0.5,4.7,0.2128,0.1164,1,0.0,0
+2026-12-06,Juventus vs Udinese,Lloyd Kelly,To Score,0.5,8.0,0.125,0.0205,1,0.0,0
+2026-12-06,Juventus vs Udinese,Pierre Kalulu,Player's shots on target,0.5,3.7,0.2703,0.0921,1,0.0,0
+2026-12-06,Juventus vs Udinese,Federico Gatti,To Score,0.5,8.0,0.125,0.0321,0,0.0,0
+2026-12-06,Juventus vs Udinese,Edon Zhegrova,To score at least 3 goals,2.5,81.0,0.0123,0.0,0,0.0,0
+2026-12-06,Juventus vs Udinese,Mergim Vojvoda,To give an assist,0.5,9.0,0.1111,0.0579,1,0.0,0
+2026-12-06,Juventus vs Udinese,Zeki Çelik,To score at least 2 goals,1.5,81.0,0.0123,0.0041,1,0.0,0
+2026-12-06,Juventus vs Udinese,Oumar Solet,To score at least 2 goals,1.5,91.0,0.011,0.0011,1,0.0,0
+2026-12-06,Juventus vs Udinese,Nick Woltemade,Player's shots on target,3.5,8.0,0.125,0.0028,1,2.0,0
+2026-12-06,Juventus vs Udinese,Federico Gatti,To score at least 2 goals,1.5,81.0,0.0123,0.0005,0,0.0,0
+2026-12-06,Juventus vs Udinese,Teun Koopmeiners,Player's shots on target,1.5,7.5,0.1333,0.0714,1,0.0,0
+2026-12-06,Juventus vs Udinese,Sandi Lovric,To give an assist,0.5,9.5,0.1053,0.0634,1,0.0,0
+2026-12-06,Juventus vs Udinese,Jesper Karlström,To give an assist,0.5,11.5,0.087,0.0374,1,0.0,0
+2026-12-06,Juventus vs Udinese,Pierre Kalulu,To give an assist,0.5,8.0,0.125,0.0408,1,0.0,0
+2026-12-06,Juventus vs Udinese,Jeremie Boga,Player's shots on target,2.5,5.5,0.1818,0.0005,0,1.0,0
+2026-12-06,Juventus vs Udinese,Matteo Palma,To give an assist,0.5,17.0,0.0588,0.0087,0,0.0,0
+2026-12-06,Juventus vs Udinese,Jesper Karlström,To score at least 2 goals,1.5,151.0,0.0066,0.0018,1,0.0,0
+2026-12-06,Juventus vs Udinese,Nicolò Zaniolo,To score at least 3 goals,2.5,141.0,0.0071,0.0007,1,0.0,0
+2026-12-06,Juventus vs Udinese,Lennon Miller,To score at least 2 goals,1.5,91.0,0.011,0.0002,0,0.0,0
+2026-12-06,Juventus vs Udinese,Sandi Lovric,To score at least 2 goals,1.5,111.0,0.009,0.0057,1,0.0,0
+2026-12-06,Juventus vs Udinese,Mergim Vojvoda,To score at least 2 goals,1.5,131.0,0.0076,0.0019,1,0.0,0
+2026-12-06,Juventus vs Udinese,Nicolò Zaniolo,To score at least 2 goals,1.5,26.0,0.0385,0.0126,1,0.0,0
+2026-12-06,Juventus vs Udinese,Lloyd Kelly,To score at least 2 goals,1.5,71.0,0.0141,0.0002,1,0.0,0
+2026-12-06,Juventus vs Udinese,Jhon Lucumí,To score at least 2 goals,1.5,91.0,0.011,0.0001,0,0.0,0
+2026-12-06,Juventus vs Udinese,Jhon Lucumí,To give an assist,0.5,9.0,0.1111,0.0139,0,0.0,0
+2026-12-06,Juventus vs Udinese,Bremer,To score at least 2 goals,1.5,81.0,0.0123,0.0054,1,0.0,0
+2026-12-06,Juventus vs Udinese,Douglas Luiz,Player's shots on target,1.5,6.25,0.16,0.0042,0,0.0,0
+2026-12-06,Juventus vs Udinese,Weston McKennie,Player's shots on target,1.5,4.5,0.2222,0.0408,1,0.0,0
+2026-12-06,Juventus vs Udinese,James Abankwah,Player's shots on target,0.5,4.5,0.2222,0.0865,1,0.0,0
+2026-12-06,Juventus vs Udinese,Bremer,To give an assist,0.5,9.5,0.1053,0.0297,1,1.0,1
+2026-12-06,Juventus vs Udinese,Christian Kabasele,To give an assist,0.5,16.0,0.0625,0.0169,1,0.0,0
+2026-12-06,Juventus vs Udinese,Jurgen Ekkelenkamp,Player's shots on target,1.5,8.0,0.125,0.1105,1,0.0,0
+2026-12-06,Juventus vs Udinese,Lennon Miller,To give an assist,0.5,10.5,0.0952,0.0195,0,0.0,0
+2026-12-06,Juventus vs Udinese,Jurgen Ekkelenkamp,To give an assist,0.5,8.0,0.125,0.0828,1,0.0,0
+2026-12-06,Juventus vs Udinese,James Abankwah,To give an assist,0.5,16.0,0.0625,0.0156,1,0.0,0
+2026-12-06,Juventus vs Udinese,Lloyd Kelly,To give an assist,0.5,10.0,0.1,0.0317,1,0.0,0
+2026-12-06,Juventus vs Udinese,Hassane Kamara,To give an assist,0.5,13.0,0.0769,0.1056,1,0.0,0
+2026-12-06,Juventus vs Udinese,Pierre Kalulu,To score at least 2 goals,1.5,81.0,0.0123,0.0003,1,0.0,0
+2026-12-06,Juventus vs Udinese,Andrea Cambiaso,To score at least 2 goals,1.5,81.0,0.0123,0.0047,1,0.0,0
+2026-12-06,Juventus vs Udinese,Kerim Alajbegovic,Player's shots on target,2.5,5.8,0.1724,0.0368,1,1.0,0
+2026-12-06,Juventus vs Udinese,Federico Gatti,To give an assist,0.5,8.5,0.1176,0.0168,0,0.0,0
+2026-12-06,Juventus vs Udinese,Lloyd Kelly,To Get a Card,0.5,6.0,0.1667,0.1386,1,0.0,0
+2026-12-06,Juventus vs Udinese,Kerim Alajbegovic,To score at least 3 goals,2.5,51.0,0.0196,0.0012,1,1.0,0
+2026-12-06,Juventus vs Udinese,Jeremie Boga,To score at least 3 goals,2.5,46.0,0.0217,0.0,0,1.0,0
+2026-12-06,Juventus vs Udinese,Oumar Solet,To Score,0.5,8.5,0.1176,0.0461,1,0.0,0
+2026-12-06,Juventus vs Udinese,Jhon Lucumí,To Score,0.5,8.0,0.125,0.0165,0,0.0,0
+2026-12-06,Juventus vs Udinese,Jesper Karlström,Player's shots on target,0.5,4.7,0.2128,0.225,1,0.0,0
+2026-12-06,Juventus vs Udinese,Christian Kabasele,To Get a Card,0.5,3.4,0.2941,0.137,1,0.0,0
+2026-12-06,Juventus vs Udinese,Nick Woltemade,To score at least 3 goals,2.5,25.0,0.04,0.0025,1,1.0,0
+2026-12-06,Juventus vs Udinese,Andrea Cambiaso,To Get a Card,0.5,5.0,0.2,0.1519,1,0.0,0
+2026-12-06,Juventus vs Udinese,James Abankwah,To Score,0.5,12.0,0.0833,0.0506,1,0.0,0
+2026-12-06,Juventus vs Udinese,Sandi Lovric,To Get a Card,0.5,4.6,0.2174,0.1275,1,0.0,0
+2026-12-06,Juventus vs Udinese,Weston McKennie,To Score,0.5,3.7,0.2703,0.1159,1,0.0,0
+2026-12-06,Juventus vs Udinese,Andrea Cambiaso,Player's shots on target,0.5,3.4,0.2941,0.2947,1,2.0,1
+2026-12-06,Juventus vs Udinese,Teun Koopmeiners,To Score,0.5,5.1,0.1961,0.1426,1,0.0,0
+2026-12-06,Juventus vs Udinese,Nicolò Zaniolo,To Score,0.5,4.2,0.2381,0.1544,1,0.0,0
+2026-12-06,Juventus vs Udinese,Pierre Kalulu,To Score,0.5,8.0,0.125,0.0247,1,0.0,0
+2026-12-06,Juventus vs Udinese,Weston McKennie,To Get a Card,0.5,5.0,0.2,0.106,1,0.0,0
+2026-12-06,Juventus vs Udinese,Kerim Alajbegovic,Player's shots on target,0.5,1.38,0.7246,0.5138,1,1.0,1
+2026-12-06,Juventus vs Udinese,Jeremie Boga,To score at least 2 goals,1.5,10.0,0.1,0.0017,0,1.0,0
+2026-12-06,Juventus vs Udinese,Federico Gatti,Player's shots on target,0.5,3.6,0.2778,0.0937,0,0.0,0
+2026-12-06,Juventus vs Udinese,Weston McKennie,Player's shots on target,0.5,1.8,0.5556,0.2716,1,0.0,0
+2026-12-06,Juventus vs Udinese,Bremer,Player's shots on target,0.5,3.7,0.2703,0.197,1,0.0,0
+2026-12-06,Juventus vs Udinese,Hassane Kamara,Player's shots on target,0.5,3.9,0.2564,0.2777,1,0.0,0
+2026-12-06,Juventus vs Udinese,Jurgen Ekkelenkamp,To score at least 2 goals,1.5,46.0,0.0217,0.0138,1,0.0,0
+2026-12-06,Juventus vs Udinese,Sandi Lovric,Player's shots on target,0.5,3.6,0.2778,0.2959,1,0.0,0
+2026-12-06,Juventus vs Udinese,Nick Woltemade,To Score,0.5,2.23,0.4484,0.2328,1,1.0,1
+2026-12-06,Juventus vs Udinese,Kerim Alajbegovic,Player's shots on target,1.5,2.7,0.3704,0.1632,1,1.0,0
+2026-12-06,Juventus vs Udinese,James Abankwah,To Get a Card,0.5,3.6,0.2778,0.1407,1,0.0,0
+2026-12-06,Juventus vs Udinese,Nicolò Zaniolo,Player's shots on target,0.5,1.75,0.5714,0.4461,1,0.0,0
+2026-12-06,Juventus vs Udinese,Kerim Alajbegovic,To score at least 2 goals,1.5,10.5,0.0952,0.0178,1,1.0,0
+2026-12-06,Juventus vs Udinese,Jurgen Ekkelenkamp,To Get a Card,0.5,3.9,0.2564,0.0911,1,0.0,0
+2026-12-06,Juventus vs Udinese,Matteo Palma,To Score,0.5,15.0,0.0667,0.033,0,0.0,0
+2026-12-06,Juventus vs Udinese,Jeremie Boga,To give an assist,0.5,3.8,0.2632,0.0139,0,0.0,0
+2026-12-06,Juventus vs Udinese,Mergim Vojvoda,To Get a Card,0.5,4.0,0.25,0.0808,1,0.0,0
+2026-12-06,Juventus vs Udinese,Edon Zhegrova,Player's shots on target,1.5,3.6,0.2778,0.021,0,0.0,0
+2026-12-06,Juventus vs Udinese,Matteo Palma,To Get a Card,0.5,3.9,0.2564,0.0526,0,0.0,0
+2026-12-06,Juventus vs Udinese,Jurgen Ekkelenkamp,To Score,0.5,5.75,0.1739,0.1614,1,0.0,0
+2026-12-06,Juventus vs Udinese,Zeki Çelik,To Score,0.5,8.0,0.125,0.0895,1,0.0,0
+2026-12-06,Juventus vs Udinese,Teun Koopmeiners,To give an assist,0.5,4.7,0.2128,0.0694,1,0.0,0
+2026-12-06,Juventus vs Udinese,Jesper Karlström,To Score,0.5,13.0,0.0769,0.0592,1,0.0,0
+2026-12-06,Juventus vs Udinese,Edon Zhegrova,To Score,0.5,3.4,0.2941,0.0445,0,0.0,0
+2026-12-06,Juventus vs Udinese,Jeremie Boga,To Get a Card,0.5,5.8,0.1724,0.0219,0,0.0,0
+2026-12-06,Juventus vs Udinese,Jurgen Ekkelenkamp,Player's shots on target,0.5,2.4,0.4167,0.4316,1,0.0,0
+2026-12-06,Juventus vs Udinese,Andrea Cambiaso,To Score,0.5,7.5,0.1333,0.095,1,0.0,0
+2026-12-06,Juventus vs Udinese,Teun Koopmeiners,Player's shots on target,0.5,2.4,0.4167,0.3533,1,0.0,0
+2026-12-06,Juventus vs Udinese,Jhon Lucumí,Player's shots on target,0.5,3.7,0.2703,0.0567,0,0.0,0
+2026-12-06,Juventus vs Udinese,Matteo Palma,Player's shots on target,0.5,5.5,0.1818,0.0899,0,0.0,0
+2026-12-06,Juventus vs Udinese,Nicolò Zaniolo,To Get a Card,0.5,4.2,0.2381,0.1933,1,0.0,0
+2026-12-06,Juventus vs Udinese,Nick Woltemade,To score at least 2 goals,1.5,6.75,0.1481,0.0295,1,1.0,0
+2026-12-06,Juventus vs Udinese,Hassane Kamara,To Get a Card,0.5,4.1,0.2439,0.1346,1,1.0,1
+2026-12-06,Juventus vs Udinese,Andrea Cambiaso,To give an assist,0.5,5.5,0.1818,0.1515,1,0.0,0
+2026-12-06,Juventus vs Udinese,Pierre Kalulu,To Get a Card,0.5,5.4,0.1852,0.0888,1,0.0,0
+2026-12-06,Juventus vs Udinese,Edon Zhegrova,To give an assist,0.5,3.9,0.2564,0.0453,0,0.0,0
+2026-12-06,Juventus vs Udinese,Edon Zhegrova,To score at least 2 goals,1.5,17.0,0.0588,0.001,0,0.0,0
+2026-12-06,Juventus vs Udinese,Zeki Çelik,Player's shots on target,0.5,3.6,0.2778,0.2079,1,0.0,0
+2026-12-06,Juventus vs Udinese,Jeremie Boga,To Score,0.5,2.7,0.3704,0.0578,0,1.0,1
+2026-12-06,Juventus vs Udinese,Douglas Luiz,To Get a Card,0.5,4.8,0.2083,0.0379,0,0.0,0
+2026-12-06,Juventus vs Udinese,Kerim Alajbegovic,To Get a Card,0.5,7.5,0.1333,0.1102,1,0.0,0
+2026-12-06,Juventus vs Udinese,Lennon Miller,To Get a Card,0.5,3.9,0.2564,0.0484,0,0.0,0
+2026-12-06,Juventus vs Udinese,Edon Zhegrova,To Get a Card,0.5,4.8,0.2083,0.0406,0,0.0,0
+2026-12-06,Juventus vs Udinese,Mergim Vojvoda,To Score,0.5,10.5,0.0952,0.0617,1,0.0,0
+2026-12-06,Juventus vs Udinese,Kerim Alajbegovic,To Score,0.5,2.8,0.3571,0.1827,1,1.0,1
+2026-12-06,Juventus vs Udinese,Bremer,To Score,0.5,8.0,0.125,0.1016,1,0.0,0
+2026-12-06,Juventus vs Udinese,Weston McKennie,To score at least 2 goals,1.5,21.0,0.0476,0.007,1,0.0,0
+2026-12-06,Juventus vs Udinese,Jesper Karlström,To Get a Card,0.5,4.0,0.25,0.1878,1,0.0,0
+2026-12-06,Juventus vs Udinese,Hassane Kamara,To Score,0.5,14.0,0.0714,0.0745,1,0.0,0
+2026-12-06,Juventus vs Udinese,Zeki Çelik,To give an assist,0.5,5.0,0.2,0.0758,1,0.0,0
+2026-12-06,Juventus vs Udinese,Christian Kabasele,To Score,0.5,16.0,0.0625,0.0436,1,0.0,0
+2026-12-06,Juventus vs Udinese,Federico Gatti,To Get a Card,0.5,4.7,0.2128,0.0316,0,0.0,0
+2026-12-06,Juventus vs Udinese,Nick Woltemade,Player's shots on target,0.5,1.22,0.8197,0.4339,1,2.0,1
 2026-12-06,Girona vs Valladolid,David López,To Score,0.5,6.5,0.1538,0.0237,0,0.0,0
