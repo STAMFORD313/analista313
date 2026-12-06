@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 06/12/2026 04:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 06/12/2026 05:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Sanfrecce Hiroshima vs Vissel Kobe — 06/12 · 06:00
 

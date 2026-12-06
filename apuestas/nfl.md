@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 06/12/2026 04:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 06/12/2026 05:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Atlanta Falcons vs Detroit Lions — 06/12 · 19:00
 
