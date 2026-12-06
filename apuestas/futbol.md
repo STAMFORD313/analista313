@@ -1,42 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 06/12/2026 07:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Kashiwa Reysol vs Avispa Fukuoka — 06/12 · 08:00
-
-👀 candidata · 🇯🇵 J1 League · **Gana Kashiwa Reysol** @ **1.46** (Bet365) · prob 64% vs casas 64% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.40 - 0.84)  
-1 61% · X 23% · 2 16%  
-1X 84% · X2 39% · 12 77%  
-+1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 43%  
-Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
-🔎 **Claves**  
-• Forma: Kashiwa Reysol ✅✅✅❌✅ | Avispa Fukuoka ❌➖❌❌❌  
-• H2H: 12 desde 2016: 5V-1E-6D · 2.3 goles/partido · +2.5 en 50%  
-• Bajas: Kashiwa Reysol: sin bajas; Avispa Fukuoka: sin bajas  
-• Favorito de las casas: Kashiwa Reysol @ 1.46  
-
-## Machida vs Okayama — 06/12 · 08:00
-
-👀 candidata · 🇯🇵 J1 League · **Empate** @ **3.70** (Bet365) · prob 26% vs casas 26% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.49 - 0.88)  
-1 57% · X 25% · 2 19%  
-1X 81% · X2 43% · 12 75%  
-+1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 46%  
-Marcadores: 1-0 13% · 1-1 13% · 2-0 10% · 0-0 10%  
-🔎 **Claves**  
-• Forma: Machida ➖➖➖➖✅ | Okayama ❌➖✅✅➖  
-• H2H: 2 desde 2025: 1V-1E-0D · 2.5 goles/partido · +2.5 en 50%  
-• Bajas: Machida: sin bajas; Okayama: sin bajas  
-• Favorito de las casas: Machida @ 1.79  
+Actualizado 06/12/2026 08:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Erzurumspor vs Kocaelispor — 06/12 · 11:30
 
