@@ -419,3 +419,15 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1641376958,2026-12-06 02:00:00+00:00,Mexican Pacific League,Aguilas de Mexicali,Mayos de Navojoa,moneyline,,1.3968,2.75,,,,2026-12-06 01:47:06.862538+00:00
 1641376958,2026-12-06 02:00:00+00:00,Mexican Pacific League,Aguilas de Mexicali,Mayos de Navojoa,spread,-1.5,1.7812,1.9709,,,,2026-12-06 01:47:06.862538+00:00
 1641376958,2026-12-06 02:00:00+00:00,Mexican Pacific League,Aguilas de Mexicali,Mayos de Navojoa,total,9.5,,,,1.813,1.9259,2026-12-06 01:47:06.862538+00:00
+1641410190,2026-12-06 23:00:00+00:00,Mexican Pacific League,Charros de Jalisco,Tomateros de Culiacan,moneyline,,1.8696,1.8696,,,,2026-12-06 17:52:53.948245+00:00
+1641410190,2026-12-06 23:00:00+00:00,Mexican Pacific League,Charros de Jalisco,Tomateros de Culiacan,spread,1.5,1.5814,2.27,,,,2026-12-06 17:52:53.948245+00:00
+1641410190,2026-12-06 23:00:00+00:00,Mexican Pacific League,Charros de Jalisco,Tomateros de Culiacan,total,11.5,,,,1.9091,1.8333,2026-12-06 17:52:53.948245+00:00
+1641409812,2026-12-07 00:10:00+00:00,Mexican Pacific League,Yaquis de Obregon,Algodonerose Guasave,moneyline,,1.9174,1.8264,,,,2026-12-06 17:52:53.948245+00:00
+1641409812,2026-12-07 00:10:00+00:00,Mexican Pacific League,Yaquis de Obregon,Algodonerose Guasave,spread,1.5,1.578,2.28,,,,2026-12-06 17:52:53.948245+00:00
+1641409812,2026-12-07 00:10:00+00:00,Mexican Pacific League,Yaquis de Obregon,Algodonerose Guasave,total,9.5,,,,1.9009,1.8403,2026-12-06 17:52:53.948245+00:00
+1641410191,2026-12-06 23:00:00+00:00,Mexican Pacific League,Aguilas de Mexicali,Mayos de Navojoa,moneyline,,1.3448,2.95,,,,2026-12-06 17:52:53.948245+00:00
+1641410191,2026-12-06 23:00:00+00:00,Mexican Pacific League,Aguilas de Mexicali,Mayos de Navojoa,spread,-1.5,1.6623,2.13,,,,2026-12-06 17:52:53.948245+00:00
+1641410191,2026-12-06 23:00:00+00:00,Mexican Pacific League,Aguilas de Mexicali,Mayos de Navojoa,total,10.5,,,,1.8621,1.8772,2026-12-06 17:52:53.948245+00:00
+1641408527,2026-12-07 00:00:00+00:00,Mexican Pacific League,Naranjeros de Hermosillo,Caneros De Los Mochis,moneyline,,1.7937,1.9524,,,,2026-12-06 17:52:53.948245+00:00
+1641408527,2026-12-07 00:00:00+00:00,Mexican Pacific League,Naranjeros de Hermosillo,Caneros De Los Mochis,spread,-1.5,2.48,1.4878,,,,2026-12-06 17:52:53.948245+00:00
+1641408527,2026-12-07 00:00:00+00:00,Mexican Pacific League,Naranjeros de Hermosillo,Caneros De Los Mochis,total,10.0,,,,1.813,1.9259,2026-12-06 17:52:53.948245+00:00
