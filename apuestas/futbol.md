@@ -1,420 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 06/12/2026 18:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## PAOK vs Volos NFC — 06/12 · 18:30
-
-👀 candidata · 🇬🇷 Super League · **Gana PAOK** @ **1.21** (Bwin) · prob 81% vs casas 81% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.41 - 0.63)  
-1 82% · X 13% · 2 5%  
-1X 95% · X2 18% · 12 87%  
-+1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 43%  
-Marcadores: 2-0 14% · 1-0 11% · 3-0 11% · 2-1 9%  
-🔎 **Claves**  
-• Forma: PAOK ❌✅➖✅❌ | Volos NFC ❌❌❌❌➖  
-• H2H: 16 desde 2019: 12V-2E-2D · 3.4 goles/partido · +2.5 en 69%  
-• Bajas: PAOK: sin bajas; Volos NFC: sin bajas  
-• Favorito de las casas: PAOK @ 1.21  
-📐 **Estadísticas esperadas**  
-Córners 7.0 - 2.5: total +9.5 48% · PAOK +4.5 75% · Volos NFC +4.5 13%  
-Tarjetas 2.0 - 3.4: total +5.5 44% · PAOK +2.5 32% · Volos NFC +2.5 65%  
-Faltas 13.5 - 14.2: total +30.5 30% · PAOK +15.5 29% · Volos NFC +15.5 35%  
-Tiros a puerta 6.4 - 2.4: total +7.5 65% · PAOK +4.5 73% · Volos NFC +3.5 24%  
-🧩 Crear apuesta: Menos de 4.5 córners de Volos NFC + Menos de 3.5 tiros a puerta de Volos NFC + Menos de 15.5 faltas de PAOK → prob. 47%, cuota justa 2.12 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Volos NFC + Menos de 3.5 tiros a puerta de Volos NFC + Menos de 15.5 faltas de PAOK + Menos de 2.5 tarjetas de PAOK + Más de 2.5 goles → prob. 19%, cuota justa 5.39  
-
-## Getafe vs Valencia — 06/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga · **Getafe -0.25 (hándicap asiático)** @ **2.10** (mejor del mercado) · prob 46% vs casas 46% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.01 - 0.90)  
-1 38% · X 32% · 2 31%  
-1X 69% · X2 62% · 12 68%  
-+1.5 58% · +2.5 30% · +3.5 13% · Ambos marcan 38%  
-Marcadores: 0-0 16% · 1-0 14% · 1-1 14% · 0-1 13%  
-🔎 **Claves**  
-• Forma: Getafe ❌✅❌❌➖ | Valencia ❌✅❌✅➖  
-• H2H: 40 desde 2005: 11V-9E-20D · 2.7 goles/partido · +2.5 en 57%  
-• Bajas: Getafe: 5 fuera, 1 duda (Martin Satriano, Djene, Djene); Valencia: 2 fuera, 3 duda (Guido Rodriguez, Sergi Canos)  
-• Favorito de las casas: Getafe @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 3.9: total +10.5 29% · Getafe +5.5 38% · Valencia +4.5 36%  
-Tarjetas 2.5 - 2.5: total +4.5 55% · Getafe +2.5 47% · Valencia +2.5 46%  
-Faltas 13.3 - 14.0: total +25.5 61% · Getafe +12.5 56% · Valencia +12.5 63%  
-Tiros a puerta 4.0 - 3.0: total +9.5 18% · Getafe +5.5 22% · Valencia +4.5 19%  
-🧩 Crear apuesta: Menos de 9.5 tiros a puerta + Menos de 10.5 córners + Menos de 2.5 goles → prob. 45%, cuota justa 2.23 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 9.5 tiros a puerta + Menos de 10.5 córners + Menos de 2.5 goles + Más de 12.5 faltas de Valencia + Más de 4.5 tarjetas → prob. 18%, cuota justa 5.42  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 45% · ventaja +2%  
-🎯 Simulada (con cuota: Menos de 9.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 1.68 (producto de piernas) · prob. 63% · ventaja +6% → 1 u en la banca de simulación  
-
-## Ceuta vs Albacete — 06/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Albacete -0.25 (hándicap asiático)** @ **2.05** (mejor del mercado) · prob 46% vs casas 46% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.26 - 1.31)  
-1 31% · X 30% · 2 39%  
-1X 61% · X2 69% · 12 70%  
-+1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 0-1 9% · 1-0 9% · 0-0 8%  
-🔎 **Claves**  
-• Forma: Ceuta ❌❌❌❌❌ | Albacete ✅✅✅❌✅  
-• H2H: 2 desde 2025: 1V-1E-0D · 0.5 goles/partido · +2.5 en 0%  
-• Bajas: Ceuta: sin bajas; Albacete: sin bajas  
-• Favorito de las casas: Albacete @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 4.5: total +9.5 57% · Ceuta +5.5 50% · Albacete +4.5 45%  
-Tarjetas 2.9 - 2.6: total +6.5 32% · Ceuta +2.5 55% · Albacete +3.5 27%  
-Faltas 13.7 - 15.0: total +26.5 63% · Ceuta +13.5 50% · Albacete +13.5 63%  
-Tiros a puerta 5.0 - 4.3: total +8.5 57% · Ceuta +5.5 38% · Albacete +4.5 42%  
-🧩 Crear apuesta: Menos de 3.5 tarjetas de Albacete + Más de 26.5 faltas + Menos de 5.5 tiros a puerta de Ceuta → prob. 28%, cuota justa 3.55 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 3.5 tarjetas de Albacete + Más de 26.5 faltas + Menos de 5.5 tiros a puerta de Ceuta + Más de 9.5 córners → prob. 14%, cuota justa 6.97  
-
-## Sp Gijon vs Granada — 06/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Gana Granada** @ **3.20** (Bet365) · prob 30% vs casas 30% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.39 - 1.19)  
-1 42% · X 29% · 2 29%  
-1X 71% · X2 58% · 12 71%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Sp Gijon ✅❌➖❌❌ | Granada ✅✅✅➖✅  
-• H2H: 16 desde 2011: 8V-2E-6D · 2.8 goles/partido · +2.5 en 62%  
-• Bajas: Sp Gijon: sin bajas; Granada: sin bajas  
-• Favorito de las casas: Sp Gijon @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 3.9: total +9.5 44% · Sp Gijon +5.5 43% · Granada +4.5 35%  
-Tarjetas 2.6 - 3.0: total +6.5 35% · Sp Gijon +2.5 49% · Granada +3.5 36%  
-Faltas 14.5 - 12.4: total +26.5 51% · Sp Gijon +13.5 58% · Granada +13.5 36%  
-Tiros a puerta 5.2 - 3.5: total +8.5 50% · Sp Gijon +5.5 41% · Granada +4.5 29%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas + Menos de 4.5 córners de Granada → prob. 32%, cuota justa 3.16 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas + Menos de 4.5 córners de Granada + Menos de 13.5 faltas de Granada → prob. 22%, cuota justa 4.61  
-
-## Getafe vs Valencia — 06/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 1.5 córners de Valencia** @ **1.08** (Unibet) · prob 85% vs casas 84% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.01 - 0.90)  
-1 38% · X 32% · 2 31%  
-1X 69% · X2 62% · 12 68%  
-+1.5 58% · +2.5 30% · +3.5 13% · Ambos marcan 38%  
-Marcadores: 0-0 16% · 1-0 14% · 1-1 14% · 0-1 13%  
-🔎 **Claves**  
-• Forma: Getafe ❌✅❌❌➖ | Valencia ❌✅❌✅➖  
-• H2H: 40 desde 2005: 11V-9E-20D · 2.7 goles/partido · +2.5 en 57%  
-• Bajas: Getafe: 5 fuera, 1 duda (Martin Satriano, Djene, Djene); Valencia: 2 fuera, 3 duda (Guido Rodriguez, Sergi Canos)  
-• Favorito de las casas: Getafe @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 3.9: total +10.5 29% · Getafe +5.5 38% · Valencia +4.5 36%  
-Tarjetas 2.5 - 2.5: total +4.5 55% · Getafe +2.5 47% · Valencia +2.5 46%  
-Faltas 13.3 - 14.0: total +25.5 61% · Getafe +12.5 56% · Valencia +12.5 63%  
-Tiros a puerta 4.0 - 3.0: total +9.5 18% · Getafe +5.5 22% · Valencia +4.5 19%  
-🧩 Crear apuesta: Menos de 9.5 tiros a puerta + Menos de 10.5 córners + Menos de 2.5 goles → prob. 45%, cuota justa 2.23 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 9.5 tiros a puerta + Menos de 10.5 córners + Menos de 2.5 goles + Más de 12.5 faltas de Valencia + Más de 4.5 tarjetas → prob. 18%, cuota justa 5.42  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 45% · ventaja +2%  
-🎯 Simulada (con cuota: Menos de 9.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 1.68 (producto de piernas) · prob. 63% · ventaja +6% → 1 u en la banca de simulación  
-
-## Getafe vs Valencia — 06/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 4.5 córners de Valencia** @ **1.54** (Unibet) · prob 62% vs casas 60% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.01 - 0.90)  
-1 38% · X 32% · 2 31%  
-1X 69% · X2 62% · 12 68%  
-+1.5 58% · +2.5 30% · +3.5 13% · Ambos marcan 38%  
-Marcadores: 0-0 16% · 1-0 14% · 1-1 14% · 0-1 13%  
-🔎 **Claves**  
-• Forma: Getafe ❌✅❌❌➖ | Valencia ❌✅❌✅➖  
-• H2H: 40 desde 2005: 11V-9E-20D · 2.7 goles/partido · +2.5 en 57%  
-• Bajas: Getafe: 5 fuera, 1 duda (Martin Satriano, Djene, Djene); Valencia: 2 fuera, 3 duda (Guido Rodriguez, Sergi Canos)  
-• Favorito de las casas: Getafe @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 3.9: total +10.5 29% · Getafe +5.5 38% · Valencia +4.5 36%  
-Tarjetas 2.5 - 2.5: total +4.5 55% · Getafe +2.5 47% · Valencia +2.5 46%  
-Faltas 13.3 - 14.0: total +25.5 61% · Getafe +12.5 56% · Valencia +12.5 63%  
-Tiros a puerta 4.0 - 3.0: total +9.5 18% · Getafe +5.5 22% · Valencia +4.5 19%  
-🧩 Crear apuesta: Menos de 9.5 tiros a puerta + Menos de 10.5 córners + Menos de 2.5 goles → prob. 45%, cuota justa 2.23 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 9.5 tiros a puerta + Menos de 10.5 córners + Menos de 2.5 goles + Más de 12.5 faltas de Valencia + Más de 4.5 tarjetas → prob. 18%, cuota justa 5.42  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 45% · ventaja +2%  
-🎯 Simulada (con cuota: Menos de 9.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 1.68 (producto de piernas) · prob. 63% · ventaja +6% → 1 u en la banca de simulación  
-
-## Getafe vs Valencia — 06/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 6.5 córners** @ **1.22** (Unibet) · prob 76% vs casas 75% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.01 - 0.90)  
-1 38% · X 32% · 2 31%  
-1X 69% · X2 62% · 12 68%  
-+1.5 58% · +2.5 30% · +3.5 13% · Ambos marcan 38%  
-Marcadores: 0-0 16% · 1-0 14% · 1-1 14% · 0-1 13%  
-🔎 **Claves**  
-• Forma: Getafe ❌✅❌❌➖ | Valencia ❌✅❌✅➖  
-• H2H: 40 desde 2005: 11V-9E-20D · 2.7 goles/partido · +2.5 en 57%  
-• Bajas: Getafe: 5 fuera, 1 duda (Martin Satriano, Djene, Djene); Valencia: 2 fuera, 3 duda (Guido Rodriguez, Sergi Canos)  
-• Favorito de las casas: Getafe @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 3.9: total +10.5 29% · Getafe +5.5 38% · Valencia +4.5 36%  
-Tarjetas 2.5 - 2.5: total +4.5 55% · Getafe +2.5 47% · Valencia +2.5 46%  
-Faltas 13.3 - 14.0: total +25.5 61% · Getafe +12.5 56% · Valencia +12.5 63%  
-Tiros a puerta 4.0 - 3.0: total +9.5 18% · Getafe +5.5 22% · Valencia +4.5 19%  
-🧩 Crear apuesta: Menos de 9.5 tiros a puerta + Menos de 10.5 córners + Menos de 2.5 goles → prob. 45%, cuota justa 2.23 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 9.5 tiros a puerta + Menos de 10.5 córners + Menos de 2.5 goles + Más de 12.5 faltas de Valencia + Más de 4.5 tarjetas → prob. 18%, cuota justa 5.42  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 45% · ventaja +2%  
-🎯 Simulada (con cuota: Menos de 9.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 1.68 (producto de piernas) · prob. 63% · ventaja +6% → 1 u en la banca de simulación  
-
-## Getafe vs Valencia — 06/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 11.5 córners** @ **1.21** (Unibet) · prob 78% vs casas 76% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.01 - 0.90)  
-1 38% · X 32% · 2 31%  
-1X 69% · X2 62% · 12 68%  
-+1.5 58% · +2.5 30% · +3.5 13% · Ambos marcan 38%  
-Marcadores: 0-0 16% · 1-0 14% · 1-1 14% · 0-1 13%  
-🔎 **Claves**  
-• Forma: Getafe ❌✅❌❌➖ | Valencia ❌✅❌✅➖  
-• H2H: 40 desde 2005: 11V-9E-20D · 2.7 goles/partido · +2.5 en 57%  
-• Bajas: Getafe: 5 fuera, 1 duda (Martin Satriano, Djene, Djene); Valencia: 2 fuera, 3 duda (Guido Rodriguez, Sergi Canos)  
-• Favorito de las casas: Getafe @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 3.9: total +10.5 29% · Getafe +5.5 38% · Valencia +4.5 36%  
-Tarjetas 2.5 - 2.5: total +4.5 55% · Getafe +2.5 47% · Valencia +2.5 46%  
-Faltas 13.3 - 14.0: total +25.5 61% · Getafe +12.5 56% · Valencia +12.5 63%  
-Tiros a puerta 4.0 - 3.0: total +9.5 18% · Getafe +5.5 22% · Valencia +4.5 19%  
-🧩 Crear apuesta: Menos de 9.5 tiros a puerta + Menos de 10.5 córners + Menos de 2.5 goles → prob. 45%, cuota justa 2.23 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 9.5 tiros a puerta + Menos de 10.5 córners + Menos de 2.5 goles + Más de 12.5 faltas de Valencia + Más de 4.5 tarjetas → prob. 18%, cuota justa 5.42  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 45% · ventaja +2%  
-🎯 Simulada (con cuota: Menos de 9.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 1.68 (producto de piernas) · prob. 63% · ventaja +6% → 1 u en la banca de simulación  
-
-## Getafe vs Valencia — 06/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 2.5 córners de Getafe** @ **1.19** (Unibet) · prob 80% vs casas 78% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.01 - 0.90)  
-1 38% · X 32% · 2 31%  
-1X 69% · X2 62% · 12 68%  
-+1.5 58% · +2.5 30% · +3.5 13% · Ambos marcan 38%  
-Marcadores: 0-0 16% · 1-0 14% · 1-1 14% · 0-1 13%  
-🔎 **Claves**  
-• Forma: Getafe ❌✅❌❌➖ | Valencia ❌✅❌✅➖  
-• H2H: 40 desde 2005: 11V-9E-20D · 2.7 goles/partido · +2.5 en 57%  
-• Bajas: Getafe: 5 fuera, 1 duda (Martin Satriano, Djene, Djene); Valencia: 2 fuera, 3 duda (Guido Rodriguez, Sergi Canos)  
-• Favorito de las casas: Getafe @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 3.9: total +10.5 29% · Getafe +5.5 38% · Valencia +4.5 36%  
-Tarjetas 2.5 - 2.5: total +4.5 55% · Getafe +2.5 47% · Valencia +2.5 46%  
-Faltas 13.3 - 14.0: total +25.5 61% · Getafe +12.5 56% · Valencia +12.5 63%  
-Tiros a puerta 4.0 - 3.0: total +9.5 18% · Getafe +5.5 22% · Valencia +4.5 19%  
-🧩 Crear apuesta: Menos de 9.5 tiros a puerta + Menos de 10.5 córners + Menos de 2.5 goles → prob. 45%, cuota justa 2.23 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 9.5 tiros a puerta + Menos de 10.5 córners + Menos de 2.5 goles + Más de 12.5 faltas de Valencia + Más de 4.5 tarjetas → prob. 18%, cuota justa 5.42  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 45% · ventaja +2%  
-🎯 Simulada (con cuota: Menos de 9.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 1.68 (producto de piernas) · prob. 63% · ventaja +6% → 1 u en la banca de simulación  
-
-## Getafe vs Valencia — 06/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 8.5 córners de Getafe** @ **1.06** (Unibet) · prob 88% vs casas 86% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.01 - 0.90)  
-1 38% · X 32% · 2 31%  
-1X 69% · X2 62% · 12 68%  
-+1.5 58% · +2.5 30% · +3.5 13% · Ambos marcan 38%  
-Marcadores: 0-0 16% · 1-0 14% · 1-1 14% · 0-1 13%  
-🔎 **Claves**  
-• Forma: Getafe ❌✅❌❌➖ | Valencia ❌✅❌✅➖  
-• H2H: 40 desde 2005: 11V-9E-20D · 2.7 goles/partido · +2.5 en 57%  
-• Bajas: Getafe: 5 fuera, 1 duda (Martin Satriano, Djene, Djene); Valencia: 2 fuera, 3 duda (Guido Rodriguez, Sergi Canos)  
-• Favorito de las casas: Getafe @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 3.9: total +10.5 29% · Getafe +5.5 38% · Valencia +4.5 36%  
-Tarjetas 2.5 - 2.5: total +4.5 55% · Getafe +2.5 47% · Valencia +2.5 46%  
-Faltas 13.3 - 14.0: total +25.5 61% · Getafe +12.5 56% · Valencia +12.5 63%  
-Tiros a puerta 4.0 - 3.0: total +9.5 18% · Getafe +5.5 22% · Valencia +4.5 19%  
-🧩 Crear apuesta: Menos de 9.5 tiros a puerta + Menos de 10.5 córners + Menos de 2.5 goles → prob. 45%, cuota justa 2.23 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 9.5 tiros a puerta + Menos de 10.5 córners + Menos de 2.5 goles + Más de 12.5 faltas de Valencia + Más de 4.5 tarjetas → prob. 18%, cuota justa 5.42  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 45% · ventaja +2%  
-🎯 Simulada (con cuota: Menos de 9.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 1.68 (producto de piernas) · prob. 63% · ventaja +6% → 1 u en la banca de simulación  
-
-## Ceuta vs Albacete — 06/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 3.5 córners de Albacete** @ **1.40** (Unibet) · prob 63% vs casas 65% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.26 - 1.31)  
-1 31% · X 30% · 2 39%  
-1X 61% · X2 69% · 12 70%  
-+1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 0-1 9% · 1-0 9% · 0-0 8%  
-🔎 **Claves**  
-• Forma: Ceuta ❌❌❌❌❌ | Albacete ✅✅✅❌✅  
-• H2H: 2 desde 2025: 1V-1E-0D · 0.5 goles/partido · +2.5 en 0%  
-• Bajas: Ceuta: sin bajas; Albacete: sin bajas  
-• Favorito de las casas: Albacete @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 4.5: total +9.5 57% · Ceuta +5.5 50% · Albacete +4.5 45%  
-Tarjetas 2.9 - 2.6: total +6.5 32% · Ceuta +2.5 55% · Albacete +3.5 27%  
-Faltas 13.7 - 15.0: total +26.5 63% · Ceuta +13.5 50% · Albacete +13.5 63%  
-Tiros a puerta 5.0 - 4.3: total +8.5 57% · Ceuta +5.5 38% · Albacete +4.5 42%  
-🧩 Crear apuesta: Menos de 3.5 tarjetas de Albacete + Más de 26.5 faltas + Menos de 5.5 tiros a puerta de Ceuta → prob. 28%, cuota justa 3.55 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 3.5 tarjetas de Albacete + Más de 26.5 faltas + Menos de 5.5 tiros a puerta de Ceuta + Más de 9.5 córners → prob. 14%, cuota justa 6.97  
-
-## Ceuta vs Albacete — 06/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 3.5 córners de Albacete** @ **2.60** (Unibet) · prob 37% vs casas 35% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.26 - 1.31)  
-1 31% · X 30% · 2 39%  
-1X 61% · X2 69% · 12 70%  
-+1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 0-1 9% · 1-0 9% · 0-0 8%  
-🔎 **Claves**  
-• Forma: Ceuta ❌❌❌❌❌ | Albacete ✅✅✅❌✅  
-• H2H: 2 desde 2025: 1V-1E-0D · 0.5 goles/partido · +2.5 en 0%  
-• Bajas: Ceuta: sin bajas; Albacete: sin bajas  
-• Favorito de las casas: Albacete @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 4.5: total +9.5 57% · Ceuta +5.5 50% · Albacete +4.5 45%  
-Tarjetas 2.9 - 2.6: total +6.5 32% · Ceuta +2.5 55% · Albacete +3.5 27%  
-Faltas 13.7 - 15.0: total +26.5 63% · Ceuta +13.5 50% · Albacete +13.5 63%  
-Tiros a puerta 5.0 - 4.3: total +8.5 57% · Ceuta +5.5 38% · Albacete +4.5 42%  
-🧩 Crear apuesta: Menos de 3.5 tarjetas de Albacete + Más de 26.5 faltas + Menos de 5.5 tiros a puerta de Ceuta → prob. 28%, cuota justa 3.55 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 3.5 tarjetas de Albacete + Más de 26.5 faltas + Menos de 5.5 tiros a puerta de Ceuta + Más de 9.5 córners → prob. 14%, cuota justa 6.97  
-
-## Ceuta vs Albacete — 06/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 5.5 córners de Ceuta** @ **2.23** (Unibet) · prob 45% vs casas 41% · ventaja +1%
-
-- ❌ Valor: ventaja +1% (mín. 8% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.26 - 1.31)  
-1 31% · X 30% · 2 39%  
-1X 61% · X2 69% · 12 70%  
-+1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 0-1 9% · 1-0 9% · 0-0 8%  
-🔎 **Claves**  
-• Forma: Ceuta ❌❌❌❌❌ | Albacete ✅✅✅❌✅  
-• H2H: 2 desde 2025: 1V-1E-0D · 0.5 goles/partido · +2.5 en 0%  
-• Bajas: Ceuta: sin bajas; Albacete: sin bajas  
-• Favorito de las casas: Albacete @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 4.5: total +9.5 57% · Ceuta +5.5 50% · Albacete +4.5 45%  
-Tarjetas 2.9 - 2.6: total +6.5 32% · Ceuta +2.5 55% · Albacete +3.5 27%  
-Faltas 13.7 - 15.0: total +26.5 63% · Ceuta +13.5 50% · Albacete +13.5 63%  
-Tiros a puerta 5.0 - 4.3: total +8.5 57% · Ceuta +5.5 38% · Albacete +4.5 42%  
-🧩 Crear apuesta: Menos de 3.5 tarjetas de Albacete + Más de 26.5 faltas + Menos de 5.5 tiros a puerta de Ceuta → prob. 28%, cuota justa 3.55 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 3.5 tarjetas de Albacete + Más de 26.5 faltas + Menos de 5.5 tiros a puerta de Ceuta + Más de 9.5 córners → prob. 14%, cuota justa 6.97  
-
-## Ceuta vs Albacete — 06/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 6.5 córners de Ceuta** @ **1.29** (Unibet) · prob 66% vs casas 70% · ventaja -14%
-
-- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.26 - 1.31)  
-1 31% · X 30% · 2 39%  
-1X 61% · X2 69% · 12 70%  
-+1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 0-1 9% · 1-0 9% · 0-0 8%  
-🔎 **Claves**  
-• Forma: Ceuta ❌❌❌❌❌ | Albacete ✅✅✅❌✅  
-• H2H: 2 desde 2025: 1V-1E-0D · 0.5 goles/partido · +2.5 en 0%  
-• Bajas: Ceuta: sin bajas; Albacete: sin bajas  
-• Favorito de las casas: Albacete @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 4.5: total +9.5 57% · Ceuta +5.5 50% · Albacete +4.5 45%  
-Tarjetas 2.9 - 2.6: total +6.5 32% · Ceuta +2.5 55% · Albacete +3.5 27%  
-Faltas 13.7 - 15.0: total +26.5 63% · Ceuta +13.5 50% · Albacete +13.5 63%  
-Tiros a puerta 5.0 - 4.3: total +8.5 57% · Ceuta +5.5 38% · Albacete +4.5 42%  
-🧩 Crear apuesta: Menos de 3.5 tarjetas de Albacete + Más de 26.5 faltas + Menos de 5.5 tiros a puerta de Ceuta → prob. 28%, cuota justa 3.55 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 3.5 tarjetas de Albacete + Más de 26.5 faltas + Menos de 5.5 tiros a puerta de Ceuta + Más de 9.5 córners → prob. 14%, cuota justa 6.97  
-
-## Ceuta vs Albacete — 06/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 8.5 córners** @ **1.45** (Unibet) · prob 66% vs casas 63% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.26 - 1.31)  
-1 31% · X 30% · 2 39%  
-1X 61% · X2 69% · 12 70%  
-+1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 0-1 9% · 1-0 9% · 0-0 8%  
-🔎 **Claves**  
-• Forma: Ceuta ❌❌❌❌❌ | Albacete ✅✅✅❌✅  
-• H2H: 2 desde 2025: 1V-1E-0D · 0.5 goles/partido · +2.5 en 0%  
-• Bajas: Ceuta: sin bajas; Albacete: sin bajas  
-• Favorito de las casas: Albacete @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 4.5: total +9.5 57% · Ceuta +5.5 50% · Albacete +4.5 45%  
-Tarjetas 2.9 - 2.6: total +6.5 32% · Ceuta +2.5 55% · Albacete +3.5 27%  
-Faltas 13.7 - 15.0: total +26.5 63% · Ceuta +13.5 50% · Albacete +13.5 63%  
-Tiros a puerta 5.0 - 4.3: total +8.5 57% · Ceuta +5.5 38% · Albacete +4.5 42%  
-🧩 Crear apuesta: Menos de 3.5 tarjetas de Albacete + Más de 26.5 faltas + Menos de 5.5 tiros a puerta de Ceuta → prob. 28%, cuota justa 3.55 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 3.5 tarjetas de Albacete + Más de 26.5 faltas + Menos de 5.5 tiros a puerta de Ceuta + Más de 9.5 córners → prob. 14%, cuota justa 6.97  
-
-## Ceuta vs Albacete — 06/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 11.5 córners** @ **1.37** (Unibet) · prob 66% vs casas 67% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.26 - 1.31)  
-1 31% · X 30% · 2 39%  
-1X 61% · X2 69% · 12 70%  
-+1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 0-1 9% · 1-0 9% · 0-0 8%  
-🔎 **Claves**  
-• Forma: Ceuta ❌❌❌❌❌ | Albacete ✅✅✅❌✅  
-• H2H: 2 desde 2025: 1V-1E-0D · 0.5 goles/partido · +2.5 en 0%  
-• Bajas: Ceuta: sin bajas; Albacete: sin bajas  
-• Favorito de las casas: Albacete @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 4.5: total +9.5 57% · Ceuta +5.5 50% · Albacete +4.5 45%  
-Tarjetas 2.9 - 2.6: total +6.5 32% · Ceuta +2.5 55% · Albacete +3.5 27%  
-Faltas 13.7 - 15.0: total +26.5 63% · Ceuta +13.5 50% · Albacete +13.5 63%  
-Tiros a puerta 5.0 - 4.3: total +8.5 57% · Ceuta +5.5 38% · Albacete +4.5 42%  
-🧩 Crear apuesta: Menos de 3.5 tarjetas de Albacete + Más de 26.5 faltas + Menos de 5.5 tiros a puerta de Ceuta → prob. 28%, cuota justa 3.55 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 3.5 tarjetas de Albacete + Más de 26.5 faltas + Menos de 5.5 tiros a puerta de Ceuta + Más de 9.5 córners → prob. 14%, cuota justa 6.97  
+Actualizado 06/12/2026 18:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Estoril vs Guimaraes — 06/12 · 19:00
 
@@ -2347,6 +1933,7 @@ Faltas 10.5 - 9.7: total +22.5 31% · Venezia +10.5 48% · Sassuolo +11.5 27%
 Tiros a puerta 5.0 - 4.2: total +9.5 44% · Venezia +5.5 39% · Sassuolo +4.5 41%  
 🧩 Crear apuesta: Menos de 11.5 faltas de Sassuolo + Menos de 2.5 tarjetas de Sassuolo + Menos de 5.5 tiros a puerta de Venezia → prob. 35%, cuota justa 2.89 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 11.5 faltas de Sassuolo + Menos de 2.5 tarjetas de Sassuolo + Menos de 5.5 tiros a puerta de Venezia + Menos de 5.5 córners de Venezia + Menos de 2.5 goles → prob. 14%, cuota justa 6.95  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Venezia + Menos de 5.5 córners de Venezia + Menos de 2.5 goles): cuota Unibet aprox. 5.15 (producto de piernas) · prob. 26% · ventaja +32% → 1 u en la banca de simulación  
 
 ## Cordoba vs Las Palmas — 07/12 · 18:30
 
@@ -2372,6 +1959,319 @@ Faltas 16.3 - 11.4: total +26.5 56% · Cordoba +13.5 73% · Las Palmas +13.5 26%
 Tiros a puerta 5.9 - 3.7: total +8.5 60% · Cordoba +5.5 52% · Las Palmas +4.5 31%  
 🧩 Crear apuesta: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 córners de Las Palmas + Menos de 6.5 tarjetas → prob. 38%, cuota justa 2.60 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 córners de Las Palmas + Menos de 6.5 tarjetas + Menos de 4.5 tiros a puerta de Las Palmas + Más de 2.5 goles → prob. 14%, cuota justa 7.18  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Las Palmas + Más de 2.5 goles): cuota Unibet aprox. 2.13 (producto de piernas) · prob. 40% · ventaja -15%  
+
+## Venezia vs Sassuolo — 07/12 · 18:30
+
+👀 candidata · 🇮🇹 Serie A · **Más de 2.5 córners de Venezia** @ **1.12** (Unibet) · prob 83% vs casas 82% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.19 - 1.26)  
+1 41% · X 29% · 2 29%  
+1X 71% · X2 59% · 12 71%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 51%  
+Marcadores: 1-1 14% · 0-1 10% · 1-0 10% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Venezia ❌❌✅❌➖ | Sassuolo ❌❌❌❌➖  
+• H2H: 2 desde 2021: 0V-0E-2D · 4.5 goles/partido · +2.5 en 100%  
+• Bajas: Venezia: 1 fuera, 5 duda (Marin Sverko); Sassuolo: 4 fuera, 1 duda (Vasilije Adzic, Jay Idzes, Janis Antiste)  
+• Favorito de las casas: Venezia @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.2: total +9.5 45% · Venezia +5.5 40% · Sassuolo +4.5 41%  
+Tarjetas 1.9 - 1.8: total +3.5 51% · Venezia +1.5 57% · Sassuolo +2.5 28%  
+Faltas 10.5 - 9.7: total +22.5 31% · Venezia +10.5 48% · Sassuolo +11.5 27%  
+Tiros a puerta 5.0 - 4.2: total +9.5 44% · Venezia +5.5 39% · Sassuolo +4.5 41%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Sassuolo + Menos de 2.5 tarjetas de Sassuolo + Menos de 5.5 tiros a puerta de Venezia → prob. 35%, cuota justa 2.89 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Sassuolo + Menos de 2.5 tarjetas de Sassuolo + Menos de 5.5 tiros a puerta de Venezia + Menos de 5.5 córners de Venezia + Menos de 2.5 goles → prob. 14%, cuota justa 6.95  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Venezia + Menos de 5.5 córners de Venezia + Menos de 2.5 goles): cuota Unibet aprox. 5.15 (producto de piernas) · prob. 26% · ventaja +32% → 1 u en la banca de simulación  
+
+## Venezia vs Sassuolo — 07/12 · 18:30
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 5.5 córners de Venezia** @ **1.67** (Unibet) · prob 58% vs casas 55% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.19 - 1.26)  
+1 41% · X 29% · 2 29%  
+1X 71% · X2 59% · 12 71%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 51%  
+Marcadores: 1-1 14% · 0-1 10% · 1-0 10% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Venezia ❌❌✅❌➖ | Sassuolo ❌❌❌❌➖  
+• H2H: 2 desde 2021: 0V-0E-2D · 4.5 goles/partido · +2.5 en 100%  
+• Bajas: Venezia: 1 fuera, 5 duda (Marin Sverko); Sassuolo: 4 fuera, 1 duda (Vasilije Adzic, Jay Idzes, Janis Antiste)  
+• Favorito de las casas: Venezia @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.2: total +9.5 45% · Venezia +5.5 40% · Sassuolo +4.5 41%  
+Tarjetas 1.9 - 1.8: total +3.5 51% · Venezia +1.5 57% · Sassuolo +2.5 28%  
+Faltas 10.5 - 9.7: total +22.5 31% · Venezia +10.5 48% · Sassuolo +11.5 27%  
+Tiros a puerta 5.0 - 4.2: total +9.5 44% · Venezia +5.5 39% · Sassuolo +4.5 41%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Sassuolo + Menos de 2.5 tarjetas de Sassuolo + Menos de 5.5 tiros a puerta de Venezia → prob. 35%, cuota justa 2.89 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Sassuolo + Menos de 2.5 tarjetas de Sassuolo + Menos de 5.5 tiros a puerta de Venezia + Menos de 5.5 córners de Venezia + Menos de 2.5 goles → prob. 14%, cuota justa 6.95  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Venezia + Menos de 5.5 córners de Venezia + Menos de 2.5 goles): cuota Unibet aprox. 5.15 (producto de piernas) · prob. 26% · ventaja +32% → 1 u en la banca de simulación  
+
+## Venezia vs Sassuolo — 07/12 · 18:30
+
+👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners** @ **1.16** (Unibet) · prob 80% vs casas 79% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.19 - 1.26)  
+1 41% · X 29% · 2 29%  
+1X 71% · X2 59% · 12 71%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 51%  
+Marcadores: 1-1 14% · 0-1 10% · 1-0 10% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Venezia ❌❌✅❌➖ | Sassuolo ❌❌❌❌➖  
+• H2H: 2 desde 2021: 0V-0E-2D · 4.5 goles/partido · +2.5 en 100%  
+• Bajas: Venezia: 1 fuera, 5 duda (Marin Sverko); Sassuolo: 4 fuera, 1 duda (Vasilije Adzic, Jay Idzes, Janis Antiste)  
+• Favorito de las casas: Venezia @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.2: total +9.5 45% · Venezia +5.5 40% · Sassuolo +4.5 41%  
+Tarjetas 1.9 - 1.8: total +3.5 51% · Venezia +1.5 57% · Sassuolo +2.5 28%  
+Faltas 10.5 - 9.7: total +22.5 31% · Venezia +10.5 48% · Sassuolo +11.5 27%  
+Tiros a puerta 5.0 - 4.2: total +9.5 44% · Venezia +5.5 39% · Sassuolo +4.5 41%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Sassuolo + Menos de 2.5 tarjetas de Sassuolo + Menos de 5.5 tiros a puerta de Venezia → prob. 35%, cuota justa 2.89 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Sassuolo + Menos de 2.5 tarjetas de Sassuolo + Menos de 5.5 tiros a puerta de Venezia + Menos de 5.5 córners de Venezia + Menos de 2.5 goles → prob. 14%, cuota justa 6.95  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Venezia + Menos de 5.5 córners de Venezia + Menos de 2.5 goles): cuota Unibet aprox. 5.15 (producto de piernas) · prob. 26% · ventaja +32% → 1 u en la banca de simulación  
+
+## Venezia vs Sassuolo — 07/12 · 18:30
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 11.5 córners** @ **1.28** (Unibet) · prob 74% vs casas 72% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.19 - 1.26)  
+1 41% · X 29% · 2 29%  
+1X 71% · X2 59% · 12 71%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 51%  
+Marcadores: 1-1 14% · 0-1 10% · 1-0 10% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Venezia ❌❌✅❌➖ | Sassuolo ❌❌❌❌➖  
+• H2H: 2 desde 2021: 0V-0E-2D · 4.5 goles/partido · +2.5 en 100%  
+• Bajas: Venezia: 1 fuera, 5 duda (Marin Sverko); Sassuolo: 4 fuera, 1 duda (Vasilije Adzic, Jay Idzes, Janis Antiste)  
+• Favorito de las casas: Venezia @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.2: total +9.5 45% · Venezia +5.5 40% · Sassuolo +4.5 41%  
+Tarjetas 1.9 - 1.8: total +3.5 51% · Venezia +1.5 57% · Sassuolo +2.5 28%  
+Faltas 10.5 - 9.7: total +22.5 31% · Venezia +10.5 48% · Sassuolo +11.5 27%  
+Tiros a puerta 5.0 - 4.2: total +9.5 44% · Venezia +5.5 39% · Sassuolo +4.5 41%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Sassuolo + Menos de 2.5 tarjetas de Sassuolo + Menos de 5.5 tiros a puerta de Venezia → prob. 35%, cuota justa 2.89 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Sassuolo + Menos de 2.5 tarjetas de Sassuolo + Menos de 5.5 tiros a puerta de Venezia + Menos de 5.5 córners de Venezia + Menos de 2.5 goles → prob. 14%, cuota justa 6.95  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Venezia + Menos de 5.5 córners de Venezia + Menos de 2.5 goles): cuota Unibet aprox. 5.15 (producto de piernas) · prob. 26% · ventaja +32% → 1 u en la banca de simulación  
+
+## Venezia vs Sassuolo — 07/12 · 18:30
+
+👀 candidata · 🇮🇹 Serie A · **Más de 4.5 córners de Sassuolo** @ **2.35** (Unibet) · prob 40% vs casas 39% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.19 - 1.26)  
+1 41% · X 29% · 2 29%  
+1X 71% · X2 59% · 12 71%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 51%  
+Marcadores: 1-1 14% · 0-1 10% · 1-0 10% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Venezia ❌❌✅❌➖ | Sassuolo ❌❌❌❌➖  
+• H2H: 2 desde 2021: 0V-0E-2D · 4.5 goles/partido · +2.5 en 100%  
+• Bajas: Venezia: 1 fuera, 5 duda (Marin Sverko); Sassuolo: 4 fuera, 1 duda (Vasilije Adzic, Jay Idzes, Janis Antiste)  
+• Favorito de las casas: Venezia @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.2: total +9.5 45% · Venezia +5.5 40% · Sassuolo +4.5 41%  
+Tarjetas 1.9 - 1.8: total +3.5 51% · Venezia +1.5 57% · Sassuolo +2.5 28%  
+Faltas 10.5 - 9.7: total +22.5 31% · Venezia +10.5 48% · Sassuolo +11.5 27%  
+Tiros a puerta 5.0 - 4.2: total +9.5 44% · Venezia +5.5 39% · Sassuolo +4.5 41%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Sassuolo + Menos de 2.5 tarjetas de Sassuolo + Menos de 5.5 tiros a puerta de Venezia → prob. 35%, cuota justa 2.89 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Sassuolo + Menos de 2.5 tarjetas de Sassuolo + Menos de 5.5 tiros a puerta de Venezia + Menos de 5.5 córners de Venezia + Menos de 2.5 goles → prob. 14%, cuota justa 6.95  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Venezia + Menos de 5.5 córners de Venezia + Menos de 2.5 goles): cuota Unibet aprox. 5.15 (producto de piernas) · prob. 26% · ventaja +32% → 1 u en la banca de simulación  
+
+## Venezia vs Sassuolo — 07/12 · 18:30
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 7.5 córners de Sassuolo** @ **1.06** (Unibet) · prob 88% vs casas 87% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.19 - 1.26)  
+1 41% · X 29% · 2 29%  
+1X 71% · X2 59% · 12 71%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 51%  
+Marcadores: 1-1 14% · 0-1 10% · 1-0 10% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Venezia ❌❌✅❌➖ | Sassuolo ❌❌❌❌➖  
+• H2H: 2 desde 2021: 0V-0E-2D · 4.5 goles/partido · +2.5 en 100%  
+• Bajas: Venezia: 1 fuera, 5 duda (Marin Sverko); Sassuolo: 4 fuera, 1 duda (Vasilije Adzic, Jay Idzes, Janis Antiste)  
+• Favorito de las casas: Venezia @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.2: total +9.5 45% · Venezia +5.5 40% · Sassuolo +4.5 41%  
+Tarjetas 1.9 - 1.8: total +3.5 51% · Venezia +1.5 57% · Sassuolo +2.5 28%  
+Faltas 10.5 - 9.7: total +22.5 31% · Venezia +10.5 48% · Sassuolo +11.5 27%  
+Tiros a puerta 5.0 - 4.2: total +9.5 44% · Venezia +5.5 39% · Sassuolo +4.5 41%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Sassuolo + Menos de 2.5 tarjetas de Sassuolo + Menos de 5.5 tiros a puerta de Venezia → prob. 35%, cuota justa 2.89 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Sassuolo + Menos de 2.5 tarjetas de Sassuolo + Menos de 5.5 tiros a puerta de Venezia + Menos de 5.5 córners de Venezia + Menos de 2.5 goles → prob. 14%, cuota justa 6.95  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Venezia + Menos de 5.5 córners de Venezia + Menos de 2.5 goles): cuota Unibet aprox. 5.15 (producto de piernas) · prob. 26% · ventaja +32% → 1 u en la banca de simulación  
+
+## Cordoba vs Las Palmas — 07/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 8.5 córners** @ **1.36** (Unibet) · prob 65% vs casas 67% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 1.41)  
+1 42% · X 28% · 2 30%  
+1X 70% · X2 58% · 12 72%  
++1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Cordoba ➖✅➖✅✅ | Las Palmas ✅✅❌✅✅  
+• H2H: 18 desde 2007: 9V-1E-8D · 2.3 goles/partido · +2.5 en 39%  
+• Bajas: Cordoba: sin bajas; Las Palmas: sin bajas  
+• Favorito de las casas: Cordoba @ 1.73  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 3.5: total +9.5 52% · Cordoba +5.5 56% · Las Palmas +4.5 29%  
+Tarjetas 2.5 - 2.9: total +6.5 30% · Cordoba +2.5 46% · Las Palmas +3.5 32%  
+Faltas 16.3 - 11.4: total +26.5 56% · Cordoba +13.5 73% · Las Palmas +13.5 26%  
+Tiros a puerta 5.9 - 3.7: total +8.5 60% · Cordoba +5.5 52% · Las Palmas +4.5 31%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 córners de Las Palmas + Menos de 6.5 tarjetas → prob. 38%, cuota justa 2.60 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 córners de Las Palmas + Menos de 6.5 tarjetas + Menos de 4.5 tiros a puerta de Las Palmas + Más de 2.5 goles → prob. 14%, cuota justa 7.18  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Las Palmas + Más de 2.5 goles): cuota Unibet aprox. 2.13 (producto de piernas) · prob. 40% · ventaja -15%  
+
+## Cordoba vs Las Palmas — 07/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 10.5 córners** @ **1.71** (Unibet) · prob 57% vs casas 54% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 1.41)  
+1 42% · X 28% · 2 30%  
+1X 70% · X2 58% · 12 72%  
++1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Cordoba ➖✅➖✅✅ | Las Palmas ✅✅❌✅✅  
+• H2H: 18 desde 2007: 9V-1E-8D · 2.3 goles/partido · +2.5 en 39%  
+• Bajas: Cordoba: sin bajas; Las Palmas: sin bajas  
+• Favorito de las casas: Cordoba @ 1.73  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 3.5: total +9.5 52% · Cordoba +5.5 56% · Las Palmas +4.5 29%  
+Tarjetas 2.5 - 2.9: total +6.5 30% · Cordoba +2.5 46% · Las Palmas +3.5 32%  
+Faltas 16.3 - 11.4: total +26.5 56% · Cordoba +13.5 73% · Las Palmas +13.5 26%  
+Tiros a puerta 5.9 - 3.7: total +8.5 60% · Cordoba +5.5 52% · Las Palmas +4.5 31%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 córners de Las Palmas + Menos de 6.5 tarjetas → prob. 38%, cuota justa 2.60 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 córners de Las Palmas + Menos de 6.5 tarjetas + Menos de 4.5 tiros a puerta de Las Palmas + Más de 2.5 goles → prob. 14%, cuota justa 7.18  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Las Palmas + Más de 2.5 goles): cuota Unibet aprox. 2.13 (producto de piernas) · prob. 40% · ventaja -15%  
+
+## Cordoba vs Las Palmas — 07/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 5.5 córners de Cordoba** @ **1.62** (Unibet) · prob 56% vs casas 56% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 1.41)  
+1 42% · X 28% · 2 30%  
+1X 70% · X2 58% · 12 72%  
++1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Cordoba ➖✅➖✅✅ | Las Palmas ✅✅❌✅✅  
+• H2H: 18 desde 2007: 9V-1E-8D · 2.3 goles/partido · +2.5 en 39%  
+• Bajas: Cordoba: sin bajas; Las Palmas: sin bajas  
+• Favorito de las casas: Cordoba @ 1.73  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 3.5: total +9.5 52% · Cordoba +5.5 56% · Las Palmas +4.5 29%  
+Tarjetas 2.5 - 2.9: total +6.5 30% · Cordoba +2.5 46% · Las Palmas +3.5 32%  
+Faltas 16.3 - 11.4: total +26.5 56% · Cordoba +13.5 73% · Las Palmas +13.5 26%  
+Tiros a puerta 5.9 - 3.7: total +8.5 60% · Cordoba +5.5 52% · Las Palmas +4.5 31%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 córners de Las Palmas + Menos de 6.5 tarjetas → prob. 38%, cuota justa 2.60 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 córners de Las Palmas + Menos de 6.5 tarjetas + Menos de 4.5 tiros a puerta de Las Palmas + Más de 2.5 goles → prob. 14%, cuota justa 7.18  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Las Palmas + Más de 2.5 goles): cuota Unibet aprox. 2.13 (producto de piernas) · prob. 40% · ventaja -15%  
+
+## Cordoba vs Las Palmas — 07/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 7.5 córners de Cordoba** @ **1.37** (Unibet) · prob 67% vs casas 66% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 1.41)  
+1 42% · X 28% · 2 30%  
+1X 70% · X2 58% · 12 72%  
++1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Cordoba ➖✅➖✅✅ | Las Palmas ✅✅❌✅✅  
+• H2H: 18 desde 2007: 9V-1E-8D · 2.3 goles/partido · +2.5 en 39%  
+• Bajas: Cordoba: sin bajas; Las Palmas: sin bajas  
+• Favorito de las casas: Cordoba @ 1.73  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 3.5: total +9.5 52% · Cordoba +5.5 56% · Las Palmas +4.5 29%  
+Tarjetas 2.5 - 2.9: total +6.5 30% · Cordoba +2.5 46% · Las Palmas +3.5 32%  
+Faltas 16.3 - 11.4: total +26.5 56% · Cordoba +13.5 73% · Las Palmas +13.5 26%  
+Tiros a puerta 5.9 - 3.7: total +8.5 60% · Cordoba +5.5 52% · Las Palmas +4.5 31%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 córners de Las Palmas + Menos de 6.5 tarjetas → prob. 38%, cuota justa 2.60 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 córners de Las Palmas + Menos de 6.5 tarjetas + Menos de 4.5 tiros a puerta de Las Palmas + Más de 2.5 goles → prob. 14%, cuota justa 7.18  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Las Palmas + Más de 2.5 goles): cuota Unibet aprox. 2.13 (producto de piernas) · prob. 40% · ventaja -15%  
+
+## Cordoba vs Las Palmas — 07/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 3.5 córners de Las Palmas** @ **1.72** (Unibet) · prob 49% vs casas 53% · ventaja -16%
+
+- ❌ Valor: ventaja -16% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 1.41)  
+1 42% · X 28% · 2 30%  
+1X 70% · X2 58% · 12 72%  
++1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Cordoba ➖✅➖✅✅ | Las Palmas ✅✅❌✅✅  
+• H2H: 18 desde 2007: 9V-1E-8D · 2.3 goles/partido · +2.5 en 39%  
+• Bajas: Cordoba: sin bajas; Las Palmas: sin bajas  
+• Favorito de las casas: Cordoba @ 1.73  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 3.5: total +9.5 52% · Cordoba +5.5 56% · Las Palmas +4.5 29%  
+Tarjetas 2.5 - 2.9: total +6.5 30% · Cordoba +2.5 46% · Las Palmas +3.5 32%  
+Faltas 16.3 - 11.4: total +26.5 56% · Cordoba +13.5 73% · Las Palmas +13.5 26%  
+Tiros a puerta 5.9 - 3.7: total +8.5 60% · Cordoba +5.5 52% · Las Palmas +4.5 31%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 córners de Las Palmas + Menos de 6.5 tarjetas → prob. 38%, cuota justa 2.60 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 córners de Las Palmas + Menos de 6.5 tarjetas + Menos de 4.5 tiros a puerta de Las Palmas + Más de 2.5 goles → prob. 14%, cuota justa 7.18  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Las Palmas + Más de 2.5 goles): cuota Unibet aprox. 2.13 (producto de piernas) · prob. 40% · ventaja -15%  
+
+## Cordoba vs Las Palmas — 07/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 3.5 córners de Las Palmas** @ **1.93** (Unibet) · prob 51% vs casas 47% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 1.41)  
+1 42% · X 28% · 2 30%  
+1X 70% · X2 58% · 12 72%  
++1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Cordoba ➖✅➖✅✅ | Las Palmas ✅✅❌✅✅  
+• H2H: 18 desde 2007: 9V-1E-8D · 2.3 goles/partido · +2.5 en 39%  
+• Bajas: Cordoba: sin bajas; Las Palmas: sin bajas  
+• Favorito de las casas: Cordoba @ 1.73  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 3.5: total +9.5 52% · Cordoba +5.5 56% · Las Palmas +4.5 29%  
+Tarjetas 2.5 - 2.9: total +6.5 30% · Cordoba +2.5 46% · Las Palmas +3.5 32%  
+Faltas 16.3 - 11.4: total +26.5 56% · Cordoba +13.5 73% · Las Palmas +13.5 26%  
+Tiros a puerta 5.9 - 3.7: total +8.5 60% · Cordoba +5.5 52% · Las Palmas +4.5 31%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 córners de Las Palmas + Menos de 6.5 tarjetas → prob. 38%, cuota justa 2.60 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 córners de Las Palmas + Menos de 6.5 tarjetas + Menos de 4.5 tiros a puerta de Las Palmas + Más de 2.5 goles → prob. 14%, cuota justa 7.18  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Las Palmas + Más de 2.5 goles): cuota Unibet aprox. 2.13 (producto de piernas) · prob. 40% · ventaja -15%  
 
 ## Viborg vs Sonderjyske — 07/12 · 19:00
 
