@@ -1,32 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 06/12/2026 12:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Johnny Speeds vs Leo — 06/12 · 13:00
-
-👀 candidata · 🎮 CS2 · CCT Europe 2026 Series 16 · **Gana Leo** @ **2.15** (Thunderpick) · prob 44% vs casas 43% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo por mapa, 77.629 partidos)  
-Mapa: Johnny Speeds 59% · Serie BO3: Johnny Speeds 55% - 45% Leo  
-Casas: Johnny Speeds 57% · Leo 43%  
-🔎 **Claves**  
-• Elo: Johnny Speeds 1738 (402 series) | Leo 1641 (505 series)  
-• Forma: Johnny Speeds ✅✅❌✅✅ | Leo ✅❌✅✅❌  
-• H2H: 3: 1-2  
-• Torneo: CCT Europe 2026 Series 16 (nivel B)  
-• Cambios de plantilla: ninguno  
-• Jugadores en forma (rating últimos 10 mapas): Johnny Speeds: dex 6.5, draken 6.1 | Leo: aimy 6.8, drac 6.6  
-• Mapas (último año): Johnny Speeds: fuerte overpass 79%, débil anubis 25% | Leo: fuerte overpass 67%, débil anubis 26%  
-• Química de la plantilla: Johnny Speeds: 33 mapas juntos de media | Leo: 115 mapas juntos de media  
-🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
-• Johnny Speeds gana 2-1: 25% → cuota justa 4.04 · casa 24%  
-• Leo gana 2-1: 17% → cuota justa 5.83 · casa 22%  
-🔫 **Kills esperados en la serie** (rango 80 %; mejor que la media de sus 10 últimas en 53.012 casos: log-loss 0.6818→0.6561; sin cuotas de props, solo referencia)  
-Johnny Speeds: draken 36 (21-53) · bsover 35 (20-51) · hampus 33 (19-49) · dex 33 (19-49) · Svedjehed 29 (17-44)  
-Leo: drac 36 (20-53) · aimy 35 (20-52) · next1me 33 (19-49) · Tarkky 33 (19-49) · leen 32 (18-48)  
+Actualizado 06/12/2026 13:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Avengers vs Morningstar — 06/12 · 15:00
 
