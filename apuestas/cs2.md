@@ -1,46 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 06/12/2026 10:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Abyssal vs MARKandLARRY — 06/12 · 11:00
-
-👀 candidata · 🎮 CS2 · ESL Challenger League Season 52: Oceania - Cup 4 · **Gana Abyssal** @ **1.20** (Thunderpick) · prob 75% vs casas 77% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo por mapa, 77.626 partidos)  
-Mapa: Abyssal 66% · Serie BO3: Abyssal 73% - 27% MARKandLARRY  
-Casas: Abyssal 77% · MARKandLARRY 23%  
-🔎 **Claves**  
-• Elo: Abyssal 1520 (55 series) | MARKandLARRY 1340 (20 series)  
-• Forma: Abyssal ✅✅❌❌✅ | MARKandLARRY ❌✅✅❌✅  
-• H2H: 1: 0-1  
-• Torneo: ESL Challenger League Season 52: Oceania - Cup 4 (nivel C)  
-• Cambios de plantilla: ninguno  
-🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
-• Abyssal gana 2-1: 25% → cuota justa 4.07  
-• MARKandLARRY gana 2-1: 13% → cuota justa 7.96  
-
-## Rooster vs Ground Zero — 06/12 · 11:00
-
-👀 candidata · 🎮 CS2 · ESL Challenger League Season 52: Oceania - Cup 4 · **Gana Rooster** @ **2.20** (Thunderpick) · prob 42% vs casas 42% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo por mapa, 77.626 partidos)  
-Mapa: Rooster 45% · Serie BO3: Rooster 43% - 57% Ground Zero  
-Casas: Rooster 42% · Ground Zero 58%  
-🔎 **Claves**  
-• Elo: Rooster 1494 (270 series) | Ground Zero 1547 (120 series)  
-• Forma: Rooster ❌✅❌❌✅ | Ground Zero ❌❌❌❌✅  
-• H2H: 20: 9-11  
-• Torneo: ESL Challenger League Season 52: Oceania - Cup 4 (nivel C)  
-• Cambios de plantilla: ninguno  
-🧩 **Marcador exacto «gana + más de 2.5 mapas»** (son opciones alternativas: como mucho UNA; solo información, sin stake)  
-• Rooster gana 2-1: 20% → cuota justa 5.11  
-• Ground Zero gana 2-1: 24% → cuota justa 4.19  
+Actualizado 06/12/2026 11:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Johnny Speeds vs Leo — 06/12 · 13:00
 

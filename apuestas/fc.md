@@ -1,24 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 06/12/2026 10:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## TikitakaMaster vs imagin — 06/12 · 11:18
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana TikitakaMaster** @ **1.45** (cuota justa (sin casa)) · prob 69% vs casas 69% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 93.677 partidos)  
-Goles esperados: TikitakaMaster 5.56 · imagin 3.67  
-Ganador: TikitakaMaster 69% · empate 12% · imagin 19%  
-Total: más de 9.5 goles 44% · menos 56%  
-Hándicap TikitakaMaster: −1.5 55% · −2.5 41%  
-🔎 **Claves**  
-• Forma: TikitakaMaster ✅✅✅✅➖ | imagin ❌❌❌❌✅  
-• Partidos: TikitakaMaster 1026 | imagin 588  
-• Liga: Champions League A 2x6  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+Actualizado 06/12/2026 11:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Radahn vs Dan_dragonio — 06/12 · 11:29
 
@@ -162,5 +144,41 @@ Hándicap TikitakaMaster: −1.5 56% · −2.5 43%
 • Forma: TikitakaMaster ✅➖✅✅✅ | imagin ❌✅❌❌✅  
 • Partidos: TikitakaMaster 1029 | imagin 591  
 • Liga: Champions League A 2x6  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## TikitakaMaster vs v1nniePuh — 06/12 · 13:08
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana TikitakaMaster** @ **1.38** (cuota justa (sin casa)) · prob 72% vs casas 72% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 93.748 partidos)  
+Goles esperados: TikitakaMaster 5.59 · v1nniePuh 3.54  
+Ganador: TikitakaMaster 72% · empate 11% · v1nniePuh 16%  
+Total: más de 9.5 goles 43% · menos 57%  
+Hándicap TikitakaMaster: −1.5 57% · −2.5 43%  
+🔎 **Claves**  
+• Forma: TikitakaMaster ✅➖✅✅✅ | v1nniePuh ❌✅❌❌❌  
+• Partidos: TikitakaMaster 1029 | v1nniePuh 1008  
+• Liga: Champions League A 2x6  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Radahn vs Dan_dragonio — 06/12 · 13:09
+
+👀 candidata · 🎮⚽ FC 27 · Volta Seria A · **Gana Radahn** @ **1.32** (cuota justa (sin casa)) · prob 76% vs casas 76% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 93.748 partidos)  
+Goles esperados: Radahn 5.65 · Dan_dragonio 3.37  
+Ganador: Radahn 76% · empate 11% · Dan_dragonio 14%  
+Total: más de 9.5 goles 41% · menos 59%  
+Hándicap Radahn: −1.5 60% · −2.5 46%  
+🔎 **Claves**  
+• Forma: Radahn ✅✅❌✅✅ | Dan_dragonio ❌✅✅❌❌  
+• Partidos: Radahn 1381 | Dan_dragonio 2118  
+• Liga: Volta Seria A  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
