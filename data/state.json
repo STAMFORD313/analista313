@@ -1127,9 +1127,6 @@
   "ucl|2026-12-08|Bayern Munich|Slavia Prague",
   "ucl|2026-12-08|Manchester United|RB Leipzig",
   "ucl|2026-12-08|Napoli|Club Brugge",
-  "fc|2407566",
-  "fc|2408979",
-  "fc|2407532",
   "fc|2407397",
   "fc|2407694",
   "fc|2407535",
@@ -2129,7 +2126,11 @@
   "fc|2415645",
   "fc|2415651",
   "fc|2415650",
-  "fc|2415649"
+  "fc|2415649",
+  "nba|2026-12-08|Atlanta Hawks|Boston Celtics",
+  "fc|2415655",
+  "fc|2416127",
+  "fc|2415656"
  ],
  "signals": [
   {
@@ -2959,30 +2960,6 @@
    "result": false,
    "score": "10-17",
    "close_p": 0.5196,
-   "logged": true
-  },
-  {
-   "market": "D",
-   "odds": 3.75,
-   "book": "Bet365",
-   "p": 0.262,
-   "implied": 0.262,
-   "edge": -0.017,
-   "key": "USA|2026-12-03|San Jose Earthquakes|Houston Dynamo",
-   "match": "San Jose Earthquakes vs Houston Dynamo",
-   "pick": "Empate",
-   "start": "2026-12-03T03:00:00+00:00",
-   "league": "🇺🇸 MLS",
-   "sport": "⚽",
-   "context": "San Jose Earthquakes vs Houston Dynamo (🇺🇸 MLS). Modelo Poisson con historial desde 2005 y bajas: 1 42% X 26% 2 32%, +2.5 60%, ambos marcan 63%. Forma San Jose Earthquakes ➖✅❌✅❌, Houston Dynamo ✅❌❌❌✅ (✅ victoria ➖ empate ❌ derrota). H2H 30 desde 2012: 9V-5E-16D · 2.9 goles/partido · +2.5 en 60%. Bajas San Jose Earthquakes: Nonso Adimabua F duda 0 PJ; DeJuan Jones D duda 0 PJ. Bajas Houston Dynamo: Jimmy Maurer G duda 0 PJ; Reese Miller D duda 0 PJ.",
-   "captured": "2026-12-01T10:39",
-   "version": "4db2bd9",
-   "bajas": "San Jose Earthquakes: 0 fuera, 2 duda; Houston Dynamo: 0 fuera, 2 duda",
-   "considered": true,
-   "placed": false,
-   "result": false,
-   "score": "3-1",
-   "clv": 0.126,
    "logged": true
   },
   {
@@ -3938,31 +3915,6 @@
    "logged": true
   },
   {
-   "key": "vp|2026-12-03|San Jose Earthquakes|Houston Dynamo",
-   "market": "O25",
-   "line": 2.5,
-   "odds": 2.0,
-   "book": "Smarkets",
-   "p": 0.5191,
-   "implied": 0.5191,
-   "edge": 0.0382,
-   "match": "San Jose Earthquakes vs Houston Dynamo",
-   "start": "2026-12-03T03:00:00+00:00",
-   "league": "💎 Valor vs Pinnacle · USA - Major League Soccer",
-   "sport": "⚽💎⚽",
-   "sin_stake": true,
-   "context": "San Jose Earthquakes vs Houston Dynamo: más de 2.5 goles, valor contra Pinnacle.",
-   "captured": "2026-12-02T13:18",
-   "version": "a6ed120",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "result": true,
-   "score": "3-1",
-   "close_p": 0.4885,
-   "logged": true
-  },
-  {
    "key": "vp|2026-12-03|Adelaide United|BG Pathum United",
    "market": "H",
    "pick": "Adelaide United",
@@ -4483,7 +4435,11 @@
    "version": "864bc3c",
    "bajas": "Detroit Pistons: 4 fuera, 0 duda (Jalen Duren, Cade Cunningham, Ebuka Okorie); Boston Celtics: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "103-117",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -4504,7 +4460,11 @@
    "version": "864bc3c",
    "bajas": "Detroit Pistons: 4 fuera, 0 duda (Jalen Duren, Cade Cunningham, Ebuka Okorie); Boston Celtics: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "103-117",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -4524,7 +4484,11 @@
    "version": "864bc3c",
    "bajas": "Detroit Pistons: 4 fuera, 0 duda (Jalen Duren, Cade Cunningham, Ebuka Okorie); Boston Celtics: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "103-117",
+   "close_p": 0.3655,
+   "logged": true
   },
   {
    "market": "over",
@@ -4541,18 +4505,6 @@
    "pick": "Más de 224.5 puntos",
    "league": "🏀 NBA",
    "sport": "🏀",
-   "info": [
-    "📊 <b>Escenarios</b>: total esperado <b>228.0</b> puntos · línea 224.5",
-    "Más 50% · Menos 50%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Portland Trail Blazers ✅✅✅✅❌ | Memphis Grizzlies ✅✅✅❌❌",
-    "• H2H: 38 desde 2016: 20-16",
-    "• Bajas: Portland Trail Blazers: 4 fuera, 2 duda (Chris Youngblood, Damian Lillard, Vit Krejci); Memphis Grizzlies: 5 fuera, 0 duda (Scotty Pippen Jr., Cameron Boozer, Jerami Grant)",
-    "",
-    "🧩 Combinada: Gana Memphis Grizzlies + Menos de 224.5 puntos → prob. 18%, cuota justa 5.62",
-    "🎯 No simulada (NBA): cuota DraftKings aprox. 5.22 (producto de piernas) · prob. 18% · ventaja -7%"
-   ],
    "context": "Portland Trail Blazers vs Memphis Grizzlies (🏀 NBA). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 228.0 frente a línea 224.5. Forma Portland Trail Blazers ✅✅✅✅❌, Memphis Grizzlies ✅✅✅❌❌. H2H 38 desde 2016: 20-16. Bajas: Portland Trail Blazers: 4 fuera, 2 duda (Chris Youngblood, Damian Lillard, Vit Krejci); Memphis Grizzlies: 5 fuera, 0 duda (Scotty Pippen Jr., Cameron Boozer, Jerami Grant).",
    "captured": "2026-12-03T00:21",
    "version": "864bc3c",
@@ -4574,17 +4526,6 @@
    "pick": "Portland Trail Blazers -4.5",
    "league": "🏀 NBA",
    "sport": "🏀",
-   "info": [
-    "📊 <b>Escenarios</b>: Portland Trail Blazers cubre -4.5 con prob. 51% (casas 51%)",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Portland Trail Blazers ✅✅✅✅❌ | Memphis Grizzlies ✅✅✅❌❌",
-    "• H2H: 38 desde 2016: 20-16",
-    "• Bajas: Portland Trail Blazers: 4 fuera, 2 duda (Chris Youngblood, Damian Lillard, Vit Krejci); Memphis Grizzlies: 5 fuera, 0 duda (Scotty Pippen Jr., Cameron Boozer, Jerami Grant)",
-    "",
-    "🧩 Combinada: Gana Memphis Grizzlies + Menos de 224.5 puntos → prob. 18%, cuota justa 5.62",
-    "🎯 No simulada (NBA): cuota DraftKings aprox. 5.22 (producto de piernas) · prob. 18% · ventaja -7%"
-   ],
    "context": "Portland Trail Blazers vs Memphis Grizzlies (🏀 NBA). Hándicap Portland Trail Blazers -4.5: margen esperado desde el Elo (gana Portland Trail Blazers 67%). Forma Portland Trail Blazers ✅✅✅✅❌, Memphis Grizzlies ✅✅✅❌❌. H2H 38 desde 2016: 20-16. Bajas: Portland Trail Blazers: 4 fuera, 2 duda (Chris Youngblood, Damian Lillard, Vit Krejci); Memphis Grizzlies: 5 fuera, 0 duda (Scotty Pippen Jr., Cameron Boozer, Jerami Grant).",
    "captured": "2026-12-03T00:21",
    "version": "864bc3c",
@@ -4605,31 +4546,6 @@
    "start": "2026-12-06T03:00Z",
    "league": "🏀 NBA",
    "sport": "🏀",
-   "info": [
-    "📊 <b>Escenarios</b> (Elo con 13.913 partidos y bajas)",
-    "Gana Portland Trail Blazers 67% · Gana Memphis Grizzlies 33%",
-    "Casas: Portland Trail Blazers 65% · Memphis Grizzlies 35%",
-    "Hándicap POR -4.5 · Total puntos 224.5",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Portland Trail Blazers ✅✅✅✅❌ | Memphis Grizzlies ✅✅✅❌❌",
-    "• H2H: 38 desde 2016: 20-16",
-    "• Bajas: Portland Trail Blazers: 4 fuera, 2 duda (Chris Youngblood, Damian Lillard, Vit Krejci); Memphis Grizzlies: 5 fuera, 0 duda (Scotty Pippen Jr., Cameron Boozer, Jerami Grant)",
-    "• Favorito de las casas: Portland Trail Blazers @ 1.49",
-    "",
-    "🏀 <b>Props esperados</b> (pts · reb · ast · triples; rango 80 %; mejor que la media de sus 10 últimos: log-loss puntos 0.6869→0.661; solo referencia)",
-    "Toumani Camara (Blazers, 33 min): 12.6 (5-22) pts · 4.9 (2-8) reb · 1.9 (0-4) ast · 2.4 (0-5) 3p",
-    "Deni Avdija (Blazers, 31 min): 22.5 (9-38) pts · 6.4 (3-11) reb · 5.5 (2-9) ast · 1.9 (0-4) 3p",
-    "Jrue Holiday (Blazers, 31 min): 15.4 (6-26) pts · 4.6 (2-8) reb · 5.0 (2-8) ast · 2.5 (0-5) 3p",
-    "Donovan Clingan (Blazers, 30 min): 12.6 (5-22) pts · 12.1 (6-19) reb · 2.6 (1-5) ast · 1.2 (0-3) 3p",
-    "Cedric Coward (Grizzlies, 29 min): 15.8 (6-27) pts · 7.3 (3-12) reb · 3.3 (1-6) ast · 2.0 (0-4) 3p",
-    "Ty Jerome (Grizzlies, 28 min): 20.4 (8-35) pts · 3.3 (1-6) reb · 5.0 (2-8) ast · 2.6 (0-5) 3p",
-    "Cam Spencer (Grizzlies, 26 min): 12.8 (5-22) pts · 3.2 (1-6) reb · 5.9 (2-10) ast · 2.0 (0-4) 3p",
-    "Jaylen Wells (Grizzlies, 26 min): 11.8 (4-21) pts · 3.2 (1-6) reb · 1.4 (0-3) ast · 2.0 (0-4) 3p",
-    "",
-    "🧩 Combinada: Gana Memphis Grizzlies + Menos de 224.5 puntos → prob. 18%, cuota justa 5.62",
-    "🎯 No simulada (NBA): cuota DraftKings aprox. 5.22 (producto de piernas) · prob. 18% · ventaja -7%"
-   ],
    "context": "Portland Trail Blazers vs Memphis Grizzlies (🏀 NBA, baloncesto). Modelo Elo con 10 años de historial ajustado por bajas: Portland Trail Blazers 67%, Memphis Grizzlies 33%. Cuotas DraftKings 1.488/2.71, hándicap POR -4.5, total 224.5. Forma Portland Trail Blazers ✅✅✅✅❌, Memphis Grizzlies ✅✅✅❌❌. H2H 38 desde 2016: 20-16. Bajas Portland Trail Blazers: Robert Williams III duda; Yang Hansen duda; Chris Youngblood lesionado; Damian Lillard lesionado; Vit Krejci lesionado; Shaedon Sharpe lesionado. Bajas Memphis Grizzlies: Scotty Pippen Jr. lesionado; Cameron Boozer lesionado; Jerami Grant lesionado; GG Jackson lesionado; Richie Saunders lesionado.",
    "captured": "2026-12-03T00:21",
    "version": "864bc3c",
@@ -5034,31 +4950,6 @@
    "considered": true,
    "placed": false,
    "score": "2-0",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "Lumix",
-   "odds": 2.02,
-   "book": "Unibet",
-   "implied": 0.429,
-   "edge": 0.115,
-   "sin_stake": true,
-   "p": 0.552,
-   "key": "fc|2411202",
-   "match": "Ganger_29 vs Lumix",
-   "start": "2026-12-03T03:20:00+00:00",
-   "league": "🎮⚽ FC 27 · Champions League B",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Ganger_29 vs Lumix (Champions League B): goles esperados 2.44-3.27, 1X2 26%/19%/55%. Sin cuotas de casa.",
-   "captured": "2026-12-03T02:53",
-   "version": "a62a83b",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "1-1",
    "result": false,
    "close_p": null,
    "logged": true
@@ -11410,19 +11301,6 @@
    "start": "2026-12-06T03:00:00+00:00",
    "league": "🇲🇽 Liga MX",
    "sport": "⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (goles esperados 1.59 - 1.28)",
-    "1 46% · X 26% · 2 28%",
-    "1X 72% · X2 54% · 12 74%",
-    "+1.5 79% · +2.5 55% · +3.5 32% · Ambos marcan 58%",
-    "Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 7%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Cruz Azul ✅❌✅➖❌ | Toluca ✅❌✅➖✅",
-    "• H2H: 34 desde 2012: 13V-10E-11D · 2.7 goles/partido · +2.5 en 47%",
-    "• Bajas: Cruz Azul: 1 fuera, 0 duda (Cristian Jimenez); Toluca: sin bajas",
-    "• Favorito de las casas: Cruz Azul @ 1.41"
-   ],
    "context": "Cruz Azul vs Toluca (🇲🇽 Liga MX). Modelo Poisson con historial desde 2005 y bajas: 1 46% X 26% 2 28%, +2.5 55%, ambos marcan 58%. Forma Cruz Azul ✅❌✅➖❌, Toluca ✅❌✅➖✅ (✅ victoria ➖ empate ❌ derrota). H2H 34 desde 2012: 13V-10E-11D · 2.7 goles/partido · +2.5 en 47%. Bajas Cruz Azul: Cristian Jimenez M lesionado 0 PJ. Bajas Toluca: ninguna.",
    "captured": "2026-12-04T10:39",
    "version": "898772f",
@@ -42932,7 +42810,11 @@
    "version": "ae3814b",
    "bajas": "Saint Joseph's Hawks: sin bajas; Villanova Wildcats: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "68-74",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -42953,7 +42835,11 @@
    "version": "ae3814b",
    "bajas": "Saint Joseph's Hawks: sin bajas; Villanova Wildcats: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "68-74",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "away",
@@ -42973,7 +42859,11 @@
    "version": "ae3814b",
    "bajas": "Saint Joseph's Hawks: sin bajas; Villanova Wildcats: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "68-74",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -45443,7 +45333,11 @@
    "version": "9658efb",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "D",
@@ -45465,7 +45359,11 @@
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "2-1",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -45530,10 +45428,6 @@
    "start": "2026-12-06T03:00:00+00:00",
    "league": "💎 Valor vs Pinnacle · Mexico - Liga MX",
    "sport": "⚽💎",
-   "info": [
-    "💎 <b>Valor contra Pinnacle</b>: Smarkets paga 1.78 y el precio justo de Pinnacle es 1.64 (ventaja +8.8%)",
-    "Backtest 2015-2026 (cuota ≤ 2.5, > 3 %): ROI +11 % ± 3 %, CLV +5 %."
-   ],
    "context": "Cruz Azul vs Deportivo Toluca (Mexico - Liga MX). Estrategia de valor: Smarkets 1.78 frente a Pinnacle justo 1.64.",
    "captured": "2026-12-06T02:51",
    "version": "70e879d",
@@ -45561,26 +45455,16 @@
    "start": "2026-12-06T03:04:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 93.388 partidos)",
-    "Goles esperados: hrk 3.05 · curuza 2.95",
-    "Ganador: hrk 41% · empate 19% · curuza 39%",
-    "Total: más de 5.5 goles 55% · menos 45%",
-    "Hándicap hrk: −1.5 28% · −2.5 16%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: hrk ✅❌✅❌✅ | curuza ➖➖✅❌❌",
-    "• Partidos: hrk 1170 | curuza 1170",
-    "• Liga: Champions League A",
-    "• Unibet: 1 1.70 · X 4.00 · 2 3.30 (sin margen 52%/22%/27%) · ventaja +30%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 3.30 (+30%) · Paf España 3.30 (+30%)"
-   ],
    "context": "EA FC Esoccer Battle hrk vs curuza (Champions League A): goles esperados 3.05-2.95, 1X2 41%/19%/39%. Sin cuotas de casa.",
    "captured": "2026-12-06T02:51",
    "version": "70e879d",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "4-3",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -45600,7 +45484,11 @@
    "captured": "2026-12-06T02:51",
    "version": "70e879d",
    "bajas": "",
-   "considered": true
+   "considered": true,
+   "score": "2-6",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -45620,7 +45508,116 @@
    "captured": "2026-12-06T02:51",
    "version": "70e879d",
    "bajas": "",
-   "considered": true
+   "considered": true,
+   "score": "3-5",
+   "result": true,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "H",
+   "pick": "kirman",
+   "odds": 2.23,
+   "book": "Unibet",
+   "implied": 0.391,
+   "edge": 0.137,
+   "sin_stake": true,
+   "p": 0.51,
+   "key": "fc|2415655",
+   "match": "kirman vs Kholys",
+   "start": "2026-12-06T03:28:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League A",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 93.410 partidos)",
+    "Goles esperados: kirman 3.16 · Kholys 2.92",
+    "Ganador: kirman 51% · empate 18% · Kholys 31%",
+    "Total: más de 6.5 goles 41% · menos 59%",
+    "Hándicap kirman: −1.5 30% · −2.5 17%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: kirman ➖✅❌❌❌ | Kholys ➖❌✅✅✅",
+    "• Partidos: kirman 1017 | Kholys 747",
+    "• Liga: Champions League A",
+    "• Unibet: 1 2.23 · X 4.10 · 2 2.20 (sin margen 39%/21%/40%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.23 (+14%) · Paf España 2.23 (+14%)"
+   ],
+   "context": "EA FC Esoccer Battle kirman vs Kholys (Champions League A): goles esperados 3.16-2.92, 1X2 51%/18%/31%. Sin cuotas de casa.",
+   "captured": "2026-12-06T03:21",
+   "version": "628626c",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "Hyper",
+   "odds": 2.55,
+   "book": "Unibet",
+   "implied": 0.342,
+   "edge": 0.094,
+   "sin_stake": true,
+   "p": 0.429,
+   "key": "fc|2416127",
+   "match": "Hyper vs w1nkos",
+   "start": "2026-12-06T03:32:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 93.410 partidos)",
+    "Goles esperados: Hyper 3.93 · w1nkos 4.03",
+    "Ganador: Hyper 43% · empate 16% · w1nkos 41%",
+    "Total: más de 7.5 goles 54% · menos 46%",
+    "Hándicap w1nkos: −1.5 31% · −2.5 19%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Hyper ❌➖✅✅➖ | w1nkos ✅❌❌➖❌",
+    "• Partidos: Hyper 927 | w1nkos 1616",
+    "• Liga: Champions League B",
+    "• Unibet: 1 2.55 · X 4.60 · 2 1.86 (sin margen 34%/19%/47%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.55 (+9%) · Paf España 2.55 (+9%)"
+   ],
+   "context": "EA FC Esoccer Battle Hyper vs w1nkos (Champions League B): goles esperados 3.93-4.03, 1X2 43%/16%/41%. Sin cuotas de casa.",
+   "captured": "2026-12-06T03:21",
+   "version": "628626c",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "Skif",
+   "odds": 4.0,
+   "book": "Unibet",
+   "implied": 0.217,
+   "edge": 0.059,
+   "sin_stake": true,
+   "p": 0.265,
+   "key": "fc|2415656",
+   "match": "Skif vs curuza",
+   "start": "2026-12-06T03:28:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League A",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 93.410 partidos)",
+    "Goles esperados: Skif 2.99 · curuza 3.68",
+    "Ganador: Skif 26% · empate 17% · curuza 57%",
+    "Total: más de 6.5 goles 50% · menos 50%",
+    "Hándicap curuza: −1.5 37% · −2.5 24%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Skif ➖✅❌❌✅ | curuza ✅❌❌❌❌",
+    "• Partidos: Skif 946 | curuza 1172",
+    "• Liga: Champions League A",
+    "• Unibet: 1 4.00 · X 4.90 · 2 1.43 (sin margen 22%/18%/61%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 4.00 (+6%) · Paf España 4.00 (+6%)"
+   ],
+   "context": "EA FC Esoccer Battle Skif vs curuza (Champions League A): goles esperados 2.99-3.68, 1X2 26%/17%/57%. Sin cuotas de casa.",
+   "captured": "2026-12-06T03:21",
+   "version": "628626c",
+   "bajas": "",
+   "considered": true,
+   "placed": false
   }
  ],
  "bank": {
@@ -46085,42 +46082,6 @@
  "scoreboard_text": "📊 <b>MARCADOR DEL BOT</b>\n━━━━━━━━━━━━━━━\n🟩 Ganadas: <b>11</b> (37 %)\n🟥 Perdidas: <b>19</b> (63 %)\n⏳ En juego: 0\n\nÚltimas 30:\n🟥🟥🟥🟩🟥🟩🟥🟥🟥🟥🟥🟥🟥🟥🟩🟥🟥🟩🟩🟩🟩🟩🟥🟥🟥🟥🟩🟩🟥🟩\n━━━━━━━━━━━━━━━\n💵 Beneficio -17.17 $ · ROI -30.9 %\n📐 CLV medio +2.5 % (cuota cogida vs cierre)\n💰 Banca: <b>82.83 €</b> (-17.17 € desde 100 €) · libre 82.83 €{\"inline_keyboard\": [[{\"text\": \"\\ud83d\\udcc8 Ver historial completo y fallos\", \"url\": \"https://github.com/STAMFORD313/analista313/blob/main/ESTADISTICAS.md\"}], [{\"text\": \"\\u26bd F\\u00fatbol\", \"callback_data\": \"dep:futbol\"}, {\"text\": \"\\ud83c\\udfc0 NBA\\u00b7NCAA\", \"callback_data\": \"dep:nba\"}, {\"text\": \"\\ud83c\\udfc8 NFL\\u00b7NCAA\", \"callback_data\": \"dep:nfl\"}], [{\"text\": \"\\ud83c\\udfc6 Champions\\u00b7Europa\", \"callback_data\": \"dep:europa\"}, {\"text\": \"\\ud83c\\udfd2 NHL\", \"callback_data\": \"dep:nhl\"}, {\"text\": \"\\u26be MLB\", \"callback_data\": \"dep:mlb\"}], [{\"text\": \"\\ud83e\\udd4a UFC\", \"callback_data\": \"dep:ufc\"}, {\"text\": \"\\ud83c\\udfbe Tenis\", \"callback_data\": \"dep:tenis\"}, {\"text\": \"\\ud83c\\udfae CS2\", \"callback_data\": \"dep:cs2\"}], [{\"text\": \"\\ud83d\\udc09 Dota 2\", \"callback_data\": \"dep:dota2\"}, {\"text\": \"\\ud83e\\uddd9 LoL\", \"callback_data\": \"dep:lol\"}, {\"text\": \"\\ud83d\\udd2b R6 Siege\", \"callback_data\": \"dep:r6\"}], [{\"text\": \"\\ud83d\\udcf1 MLBB\", \"callback_data\": \"dep:mlbb\"}, {\"text\": \"\\ud83c\\udfae\\u26bd FC 27\", \"callback_data\": \"dep:fc\"}]]}",
  "fc_sent": "2026-12-06T02:20:03.015928+00:00",
  "sgp": {
-  "nba|2026-12-06|Detroit Pistons|Boston Celtics": {
-   "match": "Detroit Pistons vs Boston Celtics",
-   "start": "2026-12-06T00:30Z",
-   "combos": [
-    {
-     "kind": "nba",
-     "p": 0.2271,
-     "odds": 4.09,
-     "edge": -0.072,
-     "legs": [
-      {
-       "var": "win_home",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.449,
-       "odds": 2.14,
-       "text": "Gana Detroit Pistons"
-      },
-      {
-       "var": "total_t",
-       "sign": 1,
-       "line": 208.5,
-       "p": 0.5,
-       "odds": 1.909,
-       "text": "Más de 208.5 puntos"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana Detroit Pistons + Más de 208.5 puntos → prob. 23%, cuota justa 4.40",
-    "🎯 No simulada (NBA): cuota DraftKings aprox. 4.09 (producto de piernas) · prob. 23% · ventaja -7%"
-   ]
-  },
   "nba|2026-12-06|Portland Trail Blazers|Memphis Grizzlies": {
    "match": "Portland Trail Blazers vs Memphis Grizzlies",
    "start": "2026-12-06T03:00Z",
