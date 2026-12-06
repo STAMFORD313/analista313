@@ -1,6 +1,6 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 06/12/2026 02:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 06/12/2026 03:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Abyssal vs MARKandLARRY — 06/12 · 11:00
 
