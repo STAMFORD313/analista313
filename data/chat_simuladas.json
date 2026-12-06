@@ -5597,15 +5597,17 @@
     "away": "Sunderland",
     "txt": "Menos de 4.5 tarjetas",
     "odds": 2.55,
-    "p": 0.413392347060611
+    "p": 0.413392347060611,
+    "ok": false,
+    "por": "hubo 5 tarjetas"
    }
   ],
   "odds": 37.72,
   "p": 0.038029594493724325,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261205222657849088",
@@ -5619,7 +5621,9 @@
     "away": "Borussia Dortmund",
     "txt": "Menos de 3.5 tarjetas",
     "odds": 2.25,
-    "p": 0.46388033165628034
+    "p": 0.46388033165628034,
+    "ok": false,
+    "por": "hubo 4 tarjetas"
    },
    {
     "code": "SP1",
@@ -5634,9 +5638,9 @@
   "odds": 5.35,
   "p": 0.20314016579467167,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261206012709485650",
