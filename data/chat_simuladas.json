@@ -5672,5 +5672,38 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261206215020314298",
+  "creada": "2026-12-06 21:50:20.314351+00:00",
+  "titulo": "Barrido · Combinada cuota 5.3",
+  "legs": [
+   {
+    "src": "espn:nba",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-07 00:00:00+00:00",
+    "home": "Oklahoma City Thunder",
+    "away": "Los Angeles Lakers",
+    "txt": "Gana Los Angeles Lakers",
+    "odds": 2.03,
+    "p": 0.5155299999999999
+   },
+   {
+    "code": null,
+    "start": "2026-12-07 13:45:00+00:00",
+    "home": "Pakhtakor Tashkent",
+    "away": "Tractor",
+    "txt": "Gana Pakhtakor Tashkent",
+    "odds": 2.6,
+    "p": 0.4249
+   }
+  ],
+  "odds": 5.28,
+  "p": 0.21904869699999996,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
