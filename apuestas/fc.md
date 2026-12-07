@@ -1,44 +1,63 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 07/12/2026 15:32 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 07/12/2026 16:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## marto1505 vs Noltzer — 07/12 · 15:34
+## SDI vs kanufriev — 07/12 · 16:04
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **8.50** (Unibet) · prob 15% vs casas 10% · ventaja +27%
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **6.50** (Unibet) · prob 17% vs casas 13% · ventaja +10%
 
-- ✅ Valor: ventaja +27% (mín. 15% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 95.166 partidos)  
-Goles esperados: marto1505 2.19 · Noltzer 3.73  
-Ganador: marto1505 16% · empate 15% · Noltzer 69%  
-Total: más de 5.5 goles 54% · menos 46%  
-Hándicap Noltzer: −1.5 50% · −2.5 34%  
+📊 **Escenarios** (Poisson por jugador, 95.196 partidos)  
+Goles esperados: SDI 3.06 · kanufriev 3.74  
+Ganador: SDI 29% · empate 17% · kanufriev 54%  
+Total: más de 6.5 goles 52% · menos 48%  
+Hándicap kanufriev: −1.5 37% · −2.5 24%  
 🔎 **Claves**  
-• Forma: marto1505 ❌✅➖❌✅ | Noltzer ❌✅✅❌❌  
-• Partidos: marto1505 287 | Noltzer 365  
-• Liga: Serie A  
-• Unibet: 1 4.80 · X 8.50 · 2 1.21 (sin margen 18%/10%/72%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 8.50 (+27%) · Paf España 8.50 (+27%)  
+• Forma: SDI ➖❌➖➖✅ | kanufriev ➖❌✅✅❌  
+• Partidos: SDI 957 | kanufriev 425  
+• Liga: Eredivisie  
+• Unibet: 1 3.35 · X 6.50 · 2 1.42 (sin margen 26%/13%/61%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.50 (+10%) · Paf España 6.50 (+10%)  
 
-## Noltzer vs malverz — 07/12 · 15:46
+## malverz vs riko — 07/12 · 16:10
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **6.25** (Unibet) · prob 19% vs casas 14% · ventaja +17%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **6.00** (Unibet) · prob 18% vs casas 14% · ventaja +7%
 
-- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 95.166 partidos)  
-Goles esperados: Noltzer 3.19 · malverz 2.97  
-Ganador: Noltzer 46% · empate 19% · malverz 35%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap Noltzer: −1.5 30% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 95.196 partidos)  
+Goles esperados: malverz 2.35 · riko 3.26  
+Ganador: malverz 23% · empate 18% · riko 59%  
+Total: más de 5.5 goles 49% · menos 51%  
+Hándicap riko: −1.5 39% · −2.5 24%  
 🔎 **Claves**  
-• Forma: Noltzer ❌✅✅❌❌ | malverz ❌✅❌❌✅  
-• Partidos: Noltzer 365 | malverz 370  
+• Forma: malverz ❌❌✅✅✅ | riko ❌✅❌➖✅  
+• Partidos: malverz 372 | riko 905  
 • Liga: Serie A  
-• Unibet: 1 1.88 · X 6.25 · 2 2.25 (sin margen 47%/14%/39%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.25 (+17%) · Paf España 6.25 (+17%)  
+• Unibet: 1 3.75 · X 6.00 · 2 1.38 (sin margen 23%/14%/63%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.00 (+7%) · Paf España 6.00 (+7%)  
+
+## Firminho vs Lukapaja — 07/12 · 16:13
+
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Firminho** @ **1.94** (Unibet) · prob 56% vs casas 45% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 95.196 partidos)  
+Goles esperados: Firminho 3.47 · Lukapaja 2.62  
+Ganador: Firminho 56% · empate 18% · Lukapaja 26%  
+Total: más de 6.5 goles 41% · menos 59%  
+Hándicap Firminho: −1.5 39% · −2.5 24%  
+🔎 **Claves**  
+• Forma: Firminho ✅✅✅➖✅ | Lukapaja ✅✅❌❌❌  
+• Partidos: Firminho 1209 | Lukapaja 311  
+• Liga: Europa League  
+• Unibet: 1 1.94 · X 4.60 · 2 2.43 (sin margen 45%/19%/36%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.94 (+10%) · Paf España 1.94 (+10%)  
 
 ## steeffant vs Buu — 07/12 · 16:18
 

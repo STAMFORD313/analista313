@@ -7198,3 +7198,777 @@ Handicap - 1st Half,Boston Celtics,OT_TWO,2.5,1.46,2026-12-07T12:28:59.667904+00
 4+ Assists By The Player - Including Overtime,Jayson Tatum,OT_YES,4.0,1.06,2026-12-07T12:28:59.667904+00:00,2026-12-09T00:00Z,Atlanta Hawks,Boston Celtics
 25+ Points & Assists By The Player - Including Overtime,Payton Pritchard,OT_YES,25.0,4.1,2026-12-07T12:28:59.667904+00:00,2026-12-09T00:00Z,Atlanta Hawks,Boston Celtics
 12+ Assists By The Player - Including Overtime,Jayson Tatum,OT_YES,12.0,9.5,2026-12-07T12:28:59.667904+00:00,2026-12-09T00:00Z,Atlanta Hawks,Boston Celtics
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,7.5,1.93,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,-7.5,1.88,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,5.5,2.18,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,-5.5,1.68,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Moneyline - Including Overtime,Memphis Grizzlies,OT_ONE,,3.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Moneyline - Including Overtime,San Antonio Spurs,OT_TWO,,1.34,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,6.5,2.05,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,-6.5,1.78,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Dylan Harper,OT_OVER,17.5,1.73,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Dylan Harper,OT_UNDER,17.5,2.02,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,De'Aaron Fox,OT_OVER,12.5,1.87,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,De'Aaron Fox,OT_UNDER,12.5,1.86,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Taylor Hendricks,OT_OVER,7.5,1.85,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Taylor Hendricks,OT_UNDER,7.5,1.88,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Jaylen Wells,OT_OVER,9.5,1.92,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Jaylen Wells,OT_UNDER,9.5,1.81,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Zach Edey,OT_OVER,7.5,1.79,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Zach Edey,OT_UNDER,7.5,1.95,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Assists by the player - Including Overtime,Dylan Harper,OT_OVER,4.5,2.15,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Assists by the player - Including Overtime,Dylan Harper,OT_UNDER,4.5,1.65,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Assists by the player - Including Overtime,Cam Spencer,OT_OVER,4.5,1.72,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Assists by the player - Including Overtime,Cam Spencer,OT_UNDER,4.5,2.04,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,9.5,1.72,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,-9.5,2.14,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,3.5,2.48,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,-3.5,1.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,11.5,1.53,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,-11.5,2.43,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Kris Murray,OT_OVER,6.5,1.83,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Kris Murray,OT_UNDER,6.5,1.9,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Cedric Coward,OT_OVER,15.5,1.87,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Cedric Coward,OT_UNDER,15.5,1.86,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Assists by the player - Including Overtime,Devin Vassell,OT_OVER,14.5,2.06,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Assists by the player - Including Overtime,Devin Vassell,OT_UNDER,14.5,1.7,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Assists by the player - Including Overtime,Victor Wembanyama,OT_OVER,33.5,1.97,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Assists by the player - Including Overtime,Victor Wembanyama,OT_UNDER,33.5,1.77,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Moneyline - 20UP Early Payout,Memphis Grizzlies,OT_ONE,,3.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Moneyline - 20UP Early Payout,San Antonio Spurs,OT_TWO,,1.33,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3-point field goals made by the player - Including Overtime,Stephon Castle,OT_OVER,1.5,1.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3-point field goals made by the player - Including Overtime,Stephon Castle,OT_UNDER,1.5,2.48,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Keldon Johnson,OT_OVER,4.5,2.25,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Keldon Johnson,OT_UNDER,4.5,1.58,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Assists by the player - Including Overtime,Cam Spencer,OT_OVER,18.5,1.98,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Assists by the player - Including Overtime,Cam Spencer,OT_UNDER,18.5,1.76,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Assists by the player - Including Overtime,Cedric Coward,OT_OVER,2.5,1.58,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Assists by the player - Including Overtime,Cedric Coward,OT_UNDER,2.5,2.25,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Jaylen Wells,OT_OVER,12.5,1.87,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Jaylen Wells,OT_UNDER,12.5,1.86,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Dylan Harper,OT_OVER,23.5,1.88,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Dylan Harper,OT_UNDER,23.5,1.85,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Assists by the player - Including Overtime,Dylan Harper,OT_OVER,22.5,1.83,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Assists by the player - Including Overtime,Dylan Harper,OT_UNDER,22.5,1.89,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,De'Aaron Fox,OT_OVER,3.5,1.7,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,De'Aaron Fox,OT_UNDER,3.5,2.06,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Assists by the player - Including Overtime,Kris Murray,OT_OVER,8.5,1.87,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Assists by the player - Including Overtime,Kris Murray,OT_UNDER,8.5,1.86,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"Points, rebounds & assists by the player - Including Overtime",Cam Spencer,OT_OVER,21.5,1.92,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"Points, rebounds & assists by the player - Including Overtime",Cam Spencer,OT_UNDER,21.5,1.81,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Isaiah Stewart,OT_OVER,13.5,1.98,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Isaiah Stewart,OT_UNDER,13.5,1.75,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Ty Jerome,OT_OVER,3.5,2.25,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Ty Jerome,OT_UNDER,3.5,1.58,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Kris Murray,OT_OVER,4.5,2.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Kris Murray,OT_UNDER,4.5,1.67,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Devin Vassell,OT_OVER,3.5,1.74,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Devin Vassell,OT_UNDER,3.5,2.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Stephon Castle,OT_OVER,21.5,1.79,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Stephon Castle,OT_UNDER,21.5,1.94,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"Points, rebounds & assists by the player - Including Overtime",Stephon Castle,OT_OVER,28.5,1.82,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"Points, rebounds & assists by the player - Including Overtime",Stephon Castle,OT_UNDER,28.5,1.91,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Julian Champagnie,OT_OVER,13.5,1.93,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Julian Champagnie,OT_UNDER,13.5,1.8,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds & Assists by the player - Including Overtime,Ty Jerome,OT_OVER,7.5,1.91,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds & Assists by the player - Including Overtime,Ty Jerome,OT_UNDER,7.5,1.82,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds & Assists by the player - Including Overtime,Kris Murray,OT_OVER,6.5,2.14,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds & Assists by the player - Including Overtime,Kris Murray,OT_UNDER,6.5,1.64,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+1+ Three-Point Field Goals Made By The Player - Including Overtime,Kris Murray,OT_YES,1.0,1.56,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds & Assists by the player - Including Overtime,De'Aaron Fox,OT_OVER,9.5,1.95,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds & Assists by the player - Including Overtime,De'Aaron Fox,OT_UNDER,9.5,1.78,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Three-Point Field Goals Made By The Player - Including Overtime,Cam Spencer,OT_YES,3.0,2.95,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+1+ Three-Point Field Goals Made By The Player - Including Overtime,Cam Spencer,OT_YES,1.0,1.15,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Rebounds By The Player - Including Overtime,Julian Champagnie,OT_YES,4.0,1.56,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Three-Point Field Goals Made By The Player - Including Overtime,Julian Champagnie,OT_YES,3.0,2.28,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Rebounds By The Player - Including Overtime,Stephon Castle,OT_YES,4.0,1.26,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Rebounds By The Player - Including Overtime,Taylor Hendricks,OT_YES,6.0,3.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Rebounds By The Player - Including Overtime,Keldon Johnson,OT_YES,4.0,1.66,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Three-Point Field Goals Made By The Player - Including Overtime,Isaiah Stewart,OT_YES,2.0,3.85,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Rebounds By The Player - Including Overtime,Isaiah Stewart,OT_YES,6.0,2.85,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Three-Point Field Goals Made By The Player - Including Overtime,Devin Vassell,OT_YES,2.0,1.68,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+1+ Three-Point Field Goals Made By The Player - Including Overtime,Isaiah Stewart,OT_YES,1.0,1.67,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Rebounds By The Player - Including Overtime,Cedric Coward,OT_YES,6.0,1.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Three-Point Field Goals Made By The Player - Including Overtime,Devin Vassell,OT_YES,3.0,2.95,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Three-Point Field Goals Made By The Player - Including Overtime,Julian Champagnie,OT_YES,4.0,3.9,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Three-Point Field Goals Made By The Player - Including Overtime,Cedric Coward,OT_YES,2.0,1.53,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Rebounds By The Player - Including Overtime,Victor Wembanyama,OT_YES,10.0,1.28,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"35+ Points, Rebounds & Assists By The Player - Including Overtime",Dylan Harper,OT_YES,35.0,3.7,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"30+ Points, Rebounds & Assists By The Player - Including Overtime",Ty Jerome,OT_YES,30.0,2.48,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"20+ Points, Rebounds & Assists By The Player - Including Overtime",De'Aaron Fox,OT_YES,20.0,1.48,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Three-Point Field Goals Made By The Player - Including Overtime,Cedric Coward,OT_YES,3.0,2.48,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"25+ Points, Rebounds & Assists By The Player - Including Overtime",De'Aaron Fox,OT_YES,25.0,2.43,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Rebounds By The Player - Including Overtime,Zach Edey,OT_YES,10.0,3.85,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Rebounds By The Player - Including Overtime,Ty Jerome,OT_YES,4.0,2.25,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Points Scored By The Player - Including Overtime,Keldon Johnson,OT_YES,8.0,2.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Points Scored By The Player - Including Overtime,Julian Champagnie,OT_YES,8.0,1.58,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+16+ Points Scored By The Player - Including Overtime,De'Aaron Fox,OT_YES,16.0,2.85,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+14+ Points Scored By The Player - Including Overtime,De'Aaron Fox,OT_YES,14.0,2.12,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Rebounds By The Player - Including Overtime,Ty Jerome,OT_YES,2.0,1.18,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Points Scored By The Player - Including Overtime,Keldon Johnson,OT_YES,6.0,1.65,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+18+ Points Scored By The Player - Including Overtime,Dylan Harper,OT_YES,18.0,1.73,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Rebounds By The Player - Including Overtime,Kris Murray,OT_YES,6.0,3.05,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"25+ Points, Rebounds & Assists By The Player - Including Overtime",Stephon Castle,OT_YES,25.0,1.38,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"30+ Points, Rebounds & Assists By The Player - Including Overtime",Cedric Coward,OT_YES,30.0,2.43,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Rebounds By The Player - Including Overtime,De'Aaron Fox,OT_YES,4.0,1.7,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"45+ Points, Rebounds & Assists By The Player - Including Overtime",Victor Wembanyama,OT_YES,45.0,1.77,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+15+ Rebounds & Assists By The Player - Including Overtime,Stephon Castle,OT_YES,15.0,3.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points & Rebounds By The Player - Including Overtime,Stephon Castle,OT_YES,20.0,1.52,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+To record a double-double - Including Overtime,Dylan Harper,OT_YES,2.0,8.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points & Rebounds By The Player - Including Overtime,Dylan Harper,OT_YES,20.0,1.38,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Assists By The Player - Including Overtime,Ty Jerome,OT_YES,6.0,3.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+18+ Points Scored By The Player - Including Overtime,Ty Jerome,OT_YES,18.0,1.68,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+36+ Points Scored By The Player - Including Overtime,Victor Wembanyama,OT_YES,36.0,3.25,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+24+ Points Scored By The Player - Including Overtime,Ty Jerome,OT_YES,24.0,3.2,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+15+ Points & Rebounds By The Player - Including Overtime,Cam Spencer,OT_YES,15.0,1.58,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+16+ Points Scored By The Player - Including Overtime,Cam Spencer,OT_YES,16.0,2.6,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+12+ Points Scored By The Player - Including Overtime,Cedric Coward,OT_YES,12.0,1.32,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points Scored By The Player - Including Overtime,Stephon Castle,OT_YES,20.0,2.7,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+25+ Points & Rebounds By The Player - Including Overtime,Stephon Castle,OT_YES,25.0,2.43,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+28+ Points Scored By The Player - Including Overtime,Victor Wembanyama,OT_YES,28.0,1.62,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points Scored By The Player - Including Overtime,Ty Jerome,OT_YES,20.0,2.02,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+15+ Points & Rebounds By The Player - Including Overtime,Taylor Hendricks,OT_YES,15.0,2.65,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points & Assists By The Player - Including Overtime,Cedric Coward,OT_YES,20.0,2.02,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Points Scored By The Player - Including Overtime,Zach Edey,OT_YES,10.0,2.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"55+ Points, Rebounds & Assists By The Player - Including Overtime",Victor Wembanyama,OT_YES,55.0,3.75,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+15+ Points & Rebounds By The Player - Including Overtime,Keldon Johnson,OT_YES,15.0,3.45,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Assists By The Player - Including Overtime,Devin Vassell,OT_YES,3.0,1.73,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points & Rebounds By The Player - Including Overtime,Ty Jerome,OT_YES,20.0,1.54,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+To record a double-double - Including Overtime,Isaiah Stewart,OT_YES,2.0,19.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Assists By The Player - Including Overtime,Devin Vassell,OT_YES,2.0,1.25,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Points & Rebounds By The Player - Including Overtime,Keldon Johnson,OT_YES,10.0,1.64,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+15+ Points & Rebounds By The Player - Including Overtime,Jaylen Wells,OT_YES,15.0,2.43,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Rebounds & Assists By The Player - Including Overtime,Devin Vassell,OT_YES,5.0,1.24,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+30+ Points & Rebounds By The Player - Including Overtime,Cedric Coward,OT_YES,30.0,3.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Points Scored By The Player - Including Overtime,Jaylen Wells,OT_YES,8.0,1.49,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Points & Rebounds By The Player - Including Overtime,Isaiah Stewart,OT_YES,10.0,1.35,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Assists By The Player - Including Overtime,Kris Murray,OT_YES,2.0,1.71,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+7+ Assists By The Player - Including Overtime,Ty Jerome,OT_YES,7.0,4.8,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Assists By The Player - Including Overtime,Cam Spencer,OT_YES,6.0,2.35,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+25+ Points & Assists By The Player - Including Overtime,Dylan Harper,OT_YES,25.0,2.23,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+18+ Points Scored By The Player - Including Overtime,Cedric Coward,OT_YES,18.0,2.33,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+To record a double-double - Including Overtime,Cam Spencer,OT_YES,2.0,13.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+15+ Points & Assists By The Player - Including Overtime,De'Aaron Fox,OT_YES,15.0,1.34,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points & Assists By The Player - Including Overtime,Dylan Harper,OT_YES,20.0,1.43,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Assists By The Player - Including Overtime,Kris Murray,OT_YES,4.0,5.75,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+16+ Points Scored By The Player - Including Overtime,Devin Vassell,OT_YES,16.0,3.85,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+To record a double-double - Including Overtime,Zach Edey,OT_YES,2.0,6.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Assists By The Player - Including Overtime,Devin Vassell,OT_YES,4.0,2.7,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Assists By The Player - Including Overtime,Ty Jerome,OT_YES,5.0,2.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+1+ Assists By The Player - Including Overtime,Kris Murray,OT_YES,1.0,1.15,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+25+ Points & Assists By The Player - Including Overtime,Cedric Coward,OT_YES,25.0,3.7,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Assists By The Player - Including Overtime,Cam Spencer,OT_YES,5.0,1.71,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Assists By The Player - Including Overtime,Cam Spencer,OT_YES,8.0,5.2,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points & Rebounds By The Player - Including Overtime,De'Aaron Fox,OT_YES,20.0,2.7,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Assists By The Player - Including Overtime,Ty Jerome,OT_YES,4.0,1.52,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Assists By The Player - Including Overtime,Victor Wembanyama,OT_YES,3.0,1.54,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+To record a double-double - Including Overtime,Ty Jerome,OT_YES,2.0,20.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+7+ Assists By The Player - Including Overtime,De'Aaron Fox,OT_YES,7.0,2.75,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Assists By The Player - Including Overtime,Stephon Castle,OT_YES,4.0,1.08,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Assists By The Player - Including Overtime,Stephon Castle,OT_YES,6.0,1.45,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Cam Spencer,OT_OVER,3.5,2.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Cam Spencer,OT_UNDER,3.5,1.56,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+12+ Rebounds By The Player - Including Overtime,Cedric Coward,OT_YES,12.0,5.4,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds & Assists by the player - Including Overtime,Cam Spencer,OT_OVER,8.5,2.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds & Assists by the player - Including Overtime,Cam Spencer,OT_UNDER,8.5,1.67,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+First to 25 Points - Including Overtime,Memphis Grizzlies,OT_ONE,,2.15,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+First to 25 Points - Including Overtime,San Antonio Spurs,OT_TWO,,1.64,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+First to 50 Points - Including Overtime,Memphis Grizzlies,OT_ONE,,2.48,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+First to 50 Points - Including Overtime,San Antonio Spurs,OT_TWO,,1.49,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+First to 75 Points - Including Overtime,Memphis Grizzlies,OT_ONE,,2.75,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+First to 75 Points - Including Overtime,San Antonio Spurs,OT_TWO,,1.41,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Winning Margin - Including Overtime,San Antonio Spurs,OT_WM_AWAY_WIN_SAME_OR_ABOVE,,6.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Winning Margin - Including Overtime,San Antonio Spurs,OT_WM_AWAY_WIN_RANGE,,4.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Winning Margin - Including Overtime,Memphis Grizzlies,OT_WM_MARGIN_HOME_WIN_SAME_OR_ABOVE,,31.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Winning Margin - Including Overtime,Memphis Grizzlies,OT_WM_HOME_WIN_RANGE,,10.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Assists by the player - Including Overtime,Ty Jerome,OT_OVER,23.5,1.94,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Assists by the player - Including Overtime,Ty Jerome,OT_UNDER,23.5,1.79,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Julian Champagnie,OT_OVER,8.5,1.79,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Julian Champagnie,OT_UNDER,8.5,1.95,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,8.5,1.82,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,-8.5,2.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Cam Spencer,OT_OVER,12.5,1.78,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Cam Spencer,OT_UNDER,12.5,1.95,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,10.5,1.62,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,-10.5,2.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3-point field goals made by the player - Including Overtime,Julian Champagnie,OT_OVER,2.5,2.28,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3-point field goals made by the player - Including Overtime,Julian Champagnie,OT_UNDER,2.5,1.58,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3-point field goals made by the player - Including Overtime,Dylan Harper,OT_OVER,1.5,2.48,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3-point field goals made by the player - Including Overtime,Dylan Harper,OT_UNDER,1.5,1.49,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Isaiah Stewart,OT_OVER,8.5,1.88,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Isaiah Stewart,OT_UNDER,8.5,1.85,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Assists by the player - Including Overtime,Victor Wembanyama,OT_OVER,3.5,2.32,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Assists by the player - Including Overtime,Victor Wembanyama,OT_UNDER,3.5,1.56,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Assists by the player - Including Overtime,De'Aaron Fox,OT_OVER,5.5,1.98,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Assists by the player - Including Overtime,De'Aaron Fox,OT_UNDER,5.5,1.76,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3-point field goals made by the player - Including Overtime,Cam Spencer,OT_OVER,1.5,1.71,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3-point field goals made by the player - Including Overtime,Cam Spencer,OT_UNDER,1.5,2.05,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Keldon Johnson,OT_OVER,10.5,1.86,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Keldon Johnson,OT_UNDER,10.5,1.87,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3-point field goals made by the player - Including Overtime,Jaylen Wells,OT_OVER,1.5,2.02,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3-point field goals made by the player - Including Overtime,Jaylen Wells,OT_UNDER,1.5,1.72,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3-point field goals made by the player - Including Overtime,Isaiah Stewart,OT_OVER,0.5,1.68,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3-point field goals made by the player - Including Overtime,Isaiah Stewart,OT_UNDER,0.5,2.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Keldon Johnson,OT_OVER,6.5,1.91,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Keldon Johnson,OT_UNDER,6.5,1.82,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3-point field goals made by the player - Including Overtime,Devin Vassell,OT_OVER,1.5,1.68,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3-point field goals made by the player - Including Overtime,Devin Vassell,OT_UNDER,1.5,2.08,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3-point field goals made by the player - Including Overtime,Ty Jerome,OT_OVER,2.5,2.43,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3-point field goals made by the player - Including Overtime,Ty Jerome,OT_UNDER,2.5,1.52,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Ty Jerome,OT_OVER,22.5,1.96,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Ty Jerome,OT_UNDER,22.5,1.77,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Devin Vassell,OT_OVER,15.5,2.04,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Devin Vassell,OT_UNDER,15.5,1.71,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Jaylen Wells,OT_OVER,3.5,2.35,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Jaylen Wells,OT_UNDER,3.5,1.55,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3-point field goals made by the player - Including Overtime,Cedric Coward,OT_OVER,2.5,2.48,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3-point field goals made by the player - Including Overtime,Cedric Coward,OT_UNDER,2.5,1.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Cedric Coward,OT_OVER,7.5,1.84,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Cedric Coward,OT_UNDER,7.5,1.89,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"Points, rebounds & assists by the player - Including Overtime",Devin Vassell,OT_OVER,18.5,2.05,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"Points, rebounds & assists by the player - Including Overtime",Devin Vassell,OT_UNDER,18.5,1.7,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds & Assists by the player - Including Overtime,Dylan Harper,OT_OVER,9.5,1.95,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds & Assists by the player - Including Overtime,Dylan Harper,OT_UNDER,9.5,1.78,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Zach Edey,OT_OVER,15.5,2.02,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Zach Edey,OT_UNDER,15.5,1.73,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds & Assists by the player - Including Overtime,Stephon Castle,OT_OVER,11.5,1.71,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds & Assists by the player - Including Overtime,Stephon Castle,OT_UNDER,11.5,2.05,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Taylor Hendricks,OT_OVER,12.5,2.05,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Taylor Hendricks,OT_UNDER,12.5,1.71,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Three-Point Field Goals Made By The Player - Including Overtime,Victor Wembanyama,OT_YES,3.0,2.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds & Assists by the player - Including Overtime,Devin Vassell,OT_OVER,6.5,1.83,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds & Assists by the player - Including Overtime,Devin Vassell,OT_UNDER,6.5,1.9,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds & Assists by the player - Including Overtime,Victor Wembanyama,OT_OVER,15.5,1.88,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds & Assists by the player - Including Overtime,Victor Wembanyama,OT_UNDER,15.5,1.85,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+1+ Three-Point Field Goals Made By The Player - Including Overtime,Victor Wembanyama,OT_YES,1.0,1.09,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Victor Wembanyama,OT_OVER,42.5,1.91,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Victor Wembanyama,OT_UNDER,42.5,1.82,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"Points, rebounds & assists by the player - Including Overtime",Dylan Harper,OT_OVER,27.5,1.82,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"Points, rebounds & assists by the player - Including Overtime",Dylan Harper,OT_UNDER,27.5,1.9,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Three-Point Field Goals Made By The Player - Including Overtime,Victor Wembanyama,OT_YES,2.0,1.46,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+1+ Three-Point Field Goals Made By The Player - Including Overtime,Dylan Harper,OT_YES,1.0,1.34,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+1+ Three-Point Field Goals Made By The Player - Including Overtime,Jaylen Wells,OT_YES,1.0,1.24,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"Points, rebounds & assists by the player - Including Overtime",Kris Murray,OT_OVER,13.5,2.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"Points, rebounds & assists by the player - Including Overtime",Kris Murray,OT_UNDER,13.5,1.74,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Three-Point Field Goals Made By The Player - Including Overtime,Victor Wembanyama,OT_YES,4.0,4.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Three-Point Field Goals Made By The Player - Including Overtime,Jaylen Wells,OT_YES,2.0,2.02,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Three-Point Field Goals Made By The Player - Including Overtime,Cam Spencer,OT_YES,4.0,5.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Three-Point Field Goals Made By The Player - Including Overtime,Kris Murray,OT_YES,2.0,3.45,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+1+ Three-Point Field Goals Made By The Player - Including Overtime,Devin Vassell,OT_YES,1.0,1.15,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Rebounds By The Player - Including Overtime,Dylan Harper,OT_YES,4.0,1.32,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Rebounds By The Player - Including Overtime,Isaiah Stewart,OT_YES,4.0,1.56,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Rebounds By The Player - Including Overtime,Julian Champagnie,OT_YES,6.0,3.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Three-Point Field Goals Made By The Player - Including Overtime,Stephon Castle,OT_YES,2.0,1.49,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Rebounds By The Player - Including Overtime,Cedric Coward,OT_YES,10.0,3.05,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Rebounds By The Player - Including Overtime,Cedric Coward,OT_YES,8.0,1.84,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Rebounds By The Player - Including Overtime,Dylan Harper,OT_YES,8.0,4.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Three-Point Field Goals Made By The Player - Including Overtime,Stephon Castle,OT_YES,3.0,2.4,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Three-Point Field Goals Made By The Player - Including Overtime,Devin Vassell,OT_YES,4.0,5.75,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Rebounds & Assists By The Player - Including Overtime,Dylan Harper,OT_YES,10.0,1.95,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Rebounds By The Player - Including Overtime,Dylan Harper,OT_YES,6.0,2.2,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"20+ Points, Rebounds & Assists By The Player - Including Overtime",Cam Spencer,OT_YES,20.0,1.61,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"15+ Points, Rebounds & Assists By The Player - Including Overtime",Devin Vassell,OT_YES,15.0,1.38,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Rebounds By The Player - Including Overtime,Jaylen Wells,OT_YES,2.0,1.2,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"25+ Points, Rebounds & Assists By The Player - Including Overtime",Ty Jerome,OT_YES,25.0,1.62,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Three-Point Field Goals Made By The Player - Including Overtime,Cedric Coward,OT_YES,4.0,4.4,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Three-Point Field Goals Made By The Player - Including Overtime,Ty Jerome,OT_YES,3.0,2.43,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Rebounds & Assists By The Player - Including Overtime,Ty Jerome,OT_YES,10.0,3.35,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Rebounds By The Player - Including Overtime,Zach Edey,OT_YES,6.0,1.45,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Rebounds & Assists By The Player - Including Overtime,Kris Murray,OT_YES,10.0,5.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+12+ Rebounds By The Player - Including Overtime,Victor Wembanyama,OT_YES,12.0,1.66,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"50+ Points, Rebounds & Assists By The Player - Including Overtime",Victor Wembanyama,OT_YES,50.0,2.48,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+14+ Rebounds By The Player - Including Overtime,Victor Wembanyama,OT_YES,14.0,2.35,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+12+ Points Scored By The Player - Including Overtime,Julian Champagnie,OT_YES,12.0,2.8,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Rebounds & Assists By The Player - Including Overtime,Ty Jerome,OT_YES,5.0,1.15,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+15+ Rebounds & Assists By The Player - Including Overtime,Victor Wembanyama,OT_YES,15.0,1.64,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"30+ Points, Rebounds & Assists By The Player - Including Overtime",Dylan Harper,OT_YES,30.0,2.17,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Rebounds & Assists By The Player - Including Overtime,De'Aaron Fox,OT_YES,10.0,1.95,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+16+ Points Scored By The Player - Including Overtime,Dylan Harper,OT_YES,16.0,1.45,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+1+ Three-Point Field Goals Made By The Player - Including Overtime,Cedric Coward,OT_YES,1.0,1.11,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Points Scored By The Player - Including Overtime,Kris Murray,OT_YES,6.0,1.57,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Points Scored By The Player - Including Overtime,Devin Vassell,OT_YES,10.0,1.58,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+25+ Points & Rebounds By The Player - Including Overtime,Dylan Harper,OT_YES,25.0,2.06,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+15+ Points & Rebounds By The Player - Including Overtime,Devin Vassell,OT_YES,15.0,1.82,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points & Rebounds By The Player - Including Overtime,Cam Spencer,OT_YES,20.0,2.8,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+7+ Assists By The Player - Including Overtime,Cam Spencer,OT_YES,7.0,3.45,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+14+ Points Scored By The Player - Including Overtime,Devin Vassell,OT_YES,14.0,2.75,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points & Rebounds By The Player - Including Overtime,Devin Vassell,OT_YES,20.0,3.55,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Assists By The Player - Including Overtime,Dylan Harper,OT_YES,4.0,1.52,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+15+ Points & Rebounds By The Player - Including Overtime,Zach Edey,OT_YES,15.0,1.8,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points & Rebounds By The Player - Including Overtime,Zach Edey,OT_YES,20.0,3.55,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+34+ Points Scored By The Player - Including Overtime,Victor Wembanyama,OT_YES,34.0,2.65,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+12+ Points Scored By The Player - Including Overtime,Devin Vassell,OT_YES,12.0,2.05,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Points & Rebounds By The Player - Including Overtime,Julian Champagnie,OT_YES,10.0,1.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+15+ Points & Assists By The Player - Including Overtime,Cam Spencer,OT_YES,15.0,1.37,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+30+ Points Scored By The Player - Including Overtime,Victor Wembanyama,OT_YES,30.0,1.87,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Points Scored By The Player - Including Overtime,Kris Murray,OT_YES,8.0,2.18,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Points & Assists By The Player - Including Overtime,Kris Murray,OT_YES,10.0,2.2,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+14+ Points Scored By The Player - Including Overtime,Jaylen Wells,OT_YES,14.0,3.7,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Assists By The Player - Including Overtime,Cedric Coward,OT_YES,2.0,1.2,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+25+ Points & Rebounds By The Player - Including Overtime,Ty Jerome,OT_YES,25.0,2.38,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Rebounds & Assists By The Player - Including Overtime,Stephon Castle,OT_YES,10.0,1.29,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Assists By The Player - Including Overtime,Cedric Coward,OT_YES,5.0,3.9,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+24+ Points Scored By The Player - Including Overtime,Dylan Harper,OT_YES,24.0,3.55,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+26+ Points Scored By The Player - Including Overtime,Victor Wembanyama,OT_YES,26.0,1.42,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+45+ Points & Rebounds By The Player - Including Overtime,Victor Wembanyama,OT_YES,45.0,2.18,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Assists By The Player - Including Overtime,Dylan Harper,OT_YES,6.0,3.2,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+To record a double-double - Including Overtime,Victor Wembanyama,OT_YES,2.0,1.29,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+7+ Assists By The Player - Including Overtime,Dylan Harper,OT_YES,7.0,5.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Rebounds & Assists By The Player - Including Overtime,Cam Spencer,OT_YES,10.0,2.75,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Points & Rebounds By The Player - Including Overtime,Jaylen Wells,OT_YES,10.0,1.36,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+16+ Points Scored By The Player - Including Overtime,Cedric Coward,OT_YES,16.0,1.87,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+25+ Points & Assists By The Player - Including Overtime,Stephon Castle,OT_YES,25.0,2.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Assists By The Player - Including Overtime,Cam Spencer,OT_YES,4.0,1.34,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Points Scored By The Player - Including Overtime,Isaiah Stewart,OT_YES,6.0,1.32,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Rebounds & Assists By The Player - Including Overtime,Cedric Coward,OT_YES,10.0,1.54,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+25+ Points & Rebounds By The Player - Including Overtime,Cedric Coward,OT_YES,25.0,2.06,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+22+ Points Scored By The Player - Including Overtime,Ty Jerome,OT_YES,22.0,2.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"30+ Points, Rebounds & Assists By The Player - Including Overtime",Stephon Castle,OT_YES,30.0,1.98,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Points & Rebounds By The Player - Including Overtime,Taylor Hendricks,OT_YES,10.0,1.48,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Assists By The Player - Including Overtime,Cedric Coward,OT_YES,4.0,2.38,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+12+ Points Scored By The Player - Including Overtime,Isaiah Stewart,OT_YES,12.0,3.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Assists By The Player - Including Overtime,Ty Jerome,OT_YES,3.0,1.21,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+To record a double-double - Including Overtime,De'Aaron Fox,OT_YES,2.0,9.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+40+ Points & Assists By The Player - Including Overtime,Victor Wembanyama,OT_YES,40.0,3.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+50+ Points & Rebounds By The Player - Including Overtime,Victor Wembanyama,OT_YES,50.0,3.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Points Scored By The Player - Including Overtime,Taylor Hendricks,OT_YES,8.0,1.85,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Points Scored By The Player - Including Overtime,Taylor Hendricks,OT_YES,10.0,2.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Assists By The Player - Including Overtime,De'Aaron Fox,OT_YES,5.0,1.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Assists By The Player - Including Overtime,De'Aaron Fox,OT_YES,4.0,1.23,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Assists By The Player - Including Overtime,Stephon Castle,OT_YES,5.0,1.22,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+9+ Assists By The Player - Including Overtime,Stephon Castle,OT_YES,9.0,3.45,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Dylan Harper,OT_OVER,5.5,2.2,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Dylan Harper,OT_UNDER,5.5,1.62,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Stephon Castle,OT_OVER,15.5,1.7,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Stephon Castle,OT_UNDER,15.5,2.05,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Ty Jerome,OT_OVER,18.5,1.84,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Ty Jerome,OT_UNDER,18.5,1.89,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+First to 100 Points - Including Overtime,Memphis Grizzlies,OT_ONE,,3.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+First to 100 Points - Including Overtime,San Antonio Spurs,OT_TWO,,1.35,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Victor Wembanyama,OT_OVER,29.5,1.87,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Victor Wembanyama,OT_UNDER,29.5,1.86,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Assists by the player - Including Overtime,Cedric Coward,OT_OVER,19.5,2.02,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Assists by the player - Including Overtime,Cedric Coward,OT_UNDER,19.5,1.73,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3-point field goals made by the player - Including Overtime,Kris Murray,OT_OVER,0.5,1.56,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3-point field goals made by the player - Including Overtime,Kris Murray,OT_UNDER,0.5,2.32,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Assists by the player - Including Overtime,Stephon Castle,OT_OVER,6.5,1.84,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Assists by the player - Including Overtime,Stephon Castle,OT_UNDER,6.5,1.89,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,4.5,2.35,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,-4.5,1.6,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Devin Vassell,OT_OVER,10.5,1.79,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points scored by the player - Including Overtime,Devin Vassell,OT_UNDER,10.5,1.94,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Assists by the player - Including Overtime,Devin Vassell,OT_OVER,2.5,1.73,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Assists by the player - Including Overtime,Devin Vassell,OT_UNDER,2.5,2.02,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Assists by the player - Including Overtime,Ty Jerome,OT_OVER,4.5,2.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Assists by the player - Including Overtime,Ty Jerome,OT_UNDER,4.5,1.67,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Victor Wembanyama,OT_OVER,12.5,1.95,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Victor Wembanyama,OT_UNDER,12.5,1.79,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,De'Aaron Fox,OT_OVER,16.5,1.85,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,De'Aaron Fox,OT_UNDER,16.5,1.87,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3-point field goals made by the player - Including Overtime,Victor Wembanyama,OT_OVER,2.5,2.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3-point field goals made by the player - Including Overtime,Victor Wembanyama,OT_UNDER,2.5,1.56,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Julian Champagnie,OT_OVER,4.5,2.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Julian Champagnie,OT_UNDER,4.5,1.67,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Zach Edey,OT_OVER,6.5,1.77,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Zach Edey,OT_UNDER,6.5,1.97,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Assists by the player - Including Overtime,Kris Murray,OT_OVER,1.5,1.71,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Assists by the player - Including Overtime,Kris Murray,OT_UNDER,1.5,2.05,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Kris Murray,OT_OVER,11.5,2.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Kris Murray,OT_UNDER,11.5,1.74,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Stephon Castle,OT_OVER,5.5,2.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Stephon Castle,OT_UNDER,5.5,1.75,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Taylor Hendricks,OT_OVER,3.5,1.71,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Taylor Hendricks,OT_UNDER,3.5,2.05,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Cam Spencer,OT_OVER,16.5,1.95,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Cam Spencer,OT_UNDER,16.5,1.79,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Isaiah Stewart,OT_OVER,4.5,2.05,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds by the player - Including Overtime,Isaiah Stewart,OT_UNDER,4.5,1.71,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds & Assists by the player - Including Overtime,Cedric Coward,OT_OVER,10.5,1.82,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Rebounds & Assists by the player - Including Overtime,Cedric Coward,OT_UNDER,10.5,1.91,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"Points, rebounds & assists by the player - Including Overtime",De'Aaron Fox,OT_OVER,21.5,1.76,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"Points, rebounds & assists by the player - Including Overtime",De'Aaron Fox,OT_UNDER,21.5,1.98,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"Points, rebounds & assists by the player - Including Overtime",Ty Jerome,OT_OVER,26.5,1.89,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"Points, rebounds & assists by the player - Including Overtime",Ty Jerome,OT_UNDER,26.5,1.84,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Cedric Coward,OT_OVER,23.5,1.89,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Rebounds by the player - Including Overtime,Cedric Coward,OT_UNDER,23.5,1.84,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Three-Point Field Goals Made By The Player - Including Overtime,Jaylen Wells,OT_YES,3.0,3.9,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Three-Point Field Goals Made By The Player - Including Overtime,Dylan Harper,OT_YES,2.0,2.48,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"Points, rebounds & assists by the player - Including Overtime",Cedric Coward,OT_OVER,26.5,1.86,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"Points, rebounds & assists by the player - Including Overtime",Cedric Coward,OT_UNDER,26.5,1.87,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Three-Point Field Goals Made By The Player - Including Overtime,Stephon Castle,OT_YES,4.0,4.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"Points, rebounds & assists by the player - Including Overtime",Victor Wembanyama,OT_OVER,45.5,1.88,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"Points, rebounds & assists by the player - Including Overtime",Victor Wembanyama,OT_UNDER,45.5,1.85,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Three-Point Field Goals Made By The Player - Including Overtime,Dylan Harper,OT_YES,3.0,5.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Three-Point Field Goals Made By The Player - Including Overtime,Cam Spencer,OT_YES,2.0,1.71,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Rebounds By The Player - Including Overtime,Cam Spencer,OT_YES,2.0,1.2,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Rebounds By The Player - Including Overtime,Devin Vassell,OT_YES,4.0,1.74,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Rebounds By The Player - Including Overtime,Devin Vassell,OT_YES,6.0,3.8,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Rebounds By The Player - Including Overtime,Taylor Hendricks,OT_YES,4.0,1.71,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Three-Point Field Goals Made By The Player - Including Overtime,Julian Champagnie,OT_YES,2.0,1.45,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Rebounds By The Player - Including Overtime,Cam Spencer,OT_YES,6.0,6.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+1+ Three-Point Field Goals Made By The Player - Including Overtime,Stephon Castle,OT_YES,1.0,1.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Rebounds By The Player - Including Overtime,Stephon Castle,OT_YES,6.0,2.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Rebounds By The Player - Including Overtime,Keldon Johnson,OT_YES,6.0,3.2,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Rebounds By The Player - Including Overtime,Cam Spencer,OT_YES,4.0,2.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Rebounds By The Player - Including Overtime,Stephon Castle,OT_YES,8.0,3.9,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+1+ Three-Point Field Goals Made By The Player - Including Overtime,Ty Jerome,OT_YES,1.0,1.11,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Rebounds By The Player - Including Overtime,Jaylen Wells,OT_YES,4.0,2.35,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+16+ Rebounds By The Player - Including Overtime,Victor Wembanyama,OT_YES,16.0,3.6,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Rebounds By The Player - Including Overtime,Jaylen Wells,OT_YES,6.0,6.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"25+ Points, Rebounds & Assists By The Player - Including Overtime",Cam Spencer,OT_YES,25.0,2.65,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"25+ Points, Rebounds & Assists By The Player - Including Overtime",Dylan Harper,OT_YES,25.0,1.46,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Three-Point Field Goals Made By The Player - Including Overtime,Ty Jerome,OT_YES,4.0,4.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"20+ Points, Rebounds & Assists By The Player - Including Overtime",Devin Vassell,OT_YES,20.0,2.32,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points Scored By The Player - Including Overtime,Dylan Harper,OT_YES,20.0,2.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Rebounds By The Player - Including Overtime,Zach Edey,OT_YES,8.0,2.23,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Rebounds & Assists By The Player - Including Overtime,Kris Murray,OT_YES,5.0,1.36,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"35+ Points, Rebounds & Assists By The Player - Including Overtime",Stephon Castle,OT_YES,35.0,3.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"15+ Points, Rebounds & Assists By The Player - Including Overtime",Kris Murray,OT_YES,15.0,2.33,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+14+ Points Scored By The Player - Including Overtime,Julian Champagnie,OT_YES,14.0,3.85,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"25+ Points, Rebounds & Assists By The Player - Including Overtime",Cedric Coward,OT_YES,25.0,1.6,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Three-Point Field Goals Made By The Player - Including Overtime,Ty Jerome,OT_YES,2.0,1.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Rebounds & Assists By The Player - Including Overtime,Devin Vassell,OT_YES,10.0,4.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+12+ Points Scored By The Player - Including Overtime,De'Aaron Fox,OT_YES,12.0,1.65,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+22+ Points Scored By The Player - Including Overtime,Dylan Harper,OT_YES,22.0,2.7,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+15+ Rebounds & Assists By The Player - Including Overtime,Cedric Coward,OT_YES,15.0,4.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Rebounds By The Player - Including Overtime,Kris Murray,OT_YES,4.0,1.56,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Rebounds By The Player - Including Overtime,Ty Jerome,OT_YES,6.0,5.8,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+14+ Points Scored By The Player - Including Overtime,Dylan Harper,OT_YES,14.0,1.27,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Rebounds By The Player - Including Overtime,De'Aaron Fox,OT_YES,6.0,3.65,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Points Scored By The Player - Including Overtime,Keldon Johnson,OT_YES,10.0,3.4,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Points Scored By The Player - Including Overtime,Jaylen Wells,OT_YES,10.0,1.92,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Assists By The Player - Including Overtime,Dylan Harper,OT_YES,5.0,2.14,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+15+ Points & Rebounds By The Player - Including Overtime,Isaiah Stewart,OT_YES,15.0,2.23,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Points Scored By The Player - Including Overtime,Taylor Hendricks,OT_YES,6.0,1.44,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+18+ Points Scored By The Player - Including Overtime,Stephon Castle,OT_YES,18.0,2.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+22+ Points Scored By The Player - Including Overtime,Stephon Castle,OT_YES,22.0,3.55,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Rebounds & Assists By The Player - Including Overtime,Victor Wembanyama,OT_YES,20.0,3.8,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+14+ Points Scored By The Player - Including Overtime,Cam Spencer,OT_YES,14.0,2.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+18+ Points Scored By The Player - Including Overtime,Cam Spencer,OT_YES,18.0,3.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+30+ Points & Assists By The Player - Including Overtime,Victor Wembanyama,OT_YES,30.0,1.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Points Scored By The Player - Including Overtime,Isaiah Stewart,OT_YES,8.0,1.65,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+40+ Points & Rebounds By The Player - Including Overtime,Victor Wembanyama,OT_YES,40.0,1.58,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points & Rebounds By The Player - Including Overtime,Cedric Coward,OT_YES,20.0,1.4,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+30+ Points & Assists By The Player - Including Overtime,Ty Jerome,OT_YES,30.0,3.7,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+15+ Points & Rebounds By The Player - Including Overtime,Julian Champagnie,OT_YES,15.0,2.18,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+35+ Points & Assists By The Player - Including Overtime,Victor Wembanyama,OT_YES,35.0,2.14,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+14+ Points Scored By The Player - Including Overtime,Cedric Coward,OT_YES,14.0,1.54,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+12+ Points Scored By The Player - Including Overtime,Stephon Castle,OT_YES,12.0,1.24,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+14+ Points Scored By The Player - Including Overtime,Stephon Castle,OT_YES,14.0,1.42,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+16+ Points Scored By The Player - Including Overtime,Stephon Castle,OT_YES,16.0,1.7,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Points Scored By The Player - Including Overtime,De'Aaron Fox,OT_YES,10.0,1.36,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Assists By The Player - Including Overtime,Cedric Coward,OT_YES,3.0,1.58,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points Scored By The Player - Including Overtime,Cedric Coward,OT_YES,20.0,3.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+12+ Points Scored By The Player - Including Overtime,Zach Edey,OT_YES,12.0,3.8,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Assists By The Player - Including Overtime,Devin Vassell,OT_YES,5.0,4.6,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+30+ Points & Rebounds By The Player - Including Overtime,Dylan Harper,OT_YES,30.0,3.6,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Points Scored By The Player - Including Overtime,Zach Edey,OT_YES,6.0,1.35,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Points Scored By The Player - Including Overtime,Zach Edey,OT_YES,8.0,1.79,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+15+ Points & Rebounds By The Player - Including Overtime,Kris Murray,OT_YES,15.0,3.25,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+15+ Points & Rebounds By The Player - Including Overtime,De'Aaron Fox,OT_YES,15.0,1.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+25+ Points & Assists By The Player - Including Overtime,Ty Jerome,OT_YES,25.0,2.12,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+To record a double-double - Including Overtime,Cedric Coward,OT_YES,2.0,3.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"10+ Points, Rebounds & Assists By The Player - Including Overtime",Kris Murray,OT_YES,10.0,1.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Assists By The Player - Including Overtime,Kris Murray,OT_YES,3.0,3.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points & Assists By The Player - Including Overtime,De'Aaron Fox,OT_YES,20.0,2.2,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+12+ Points Scored By The Player - Including Overtime,Jaylen Wells,OT_YES,12.0,2.6,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Points Scored By The Player - Including Overtime,Isaiah Stewart,OT_YES,10.0,2.16,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Points & Rebounds By The Player - Including Overtime,Kris Murray,OT_YES,10.0,1.54,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+24+ Points Scored By The Player - Including Overtime,Victor Wembanyama,OT_YES,24.0,1.28,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Assists By The Player - Including Overtime,Cam Spencer,OT_YES,3.0,1.13,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"40+ Points, Rebounds & Assists By The Player - Including Overtime",Victor Wembanyama,OT_YES,40.0,1.38,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+32+ Points Scored By The Player - Including Overtime,Victor Wembanyama,OT_YES,32.0,2.2,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points & Assists By The Player - Including Overtime,Cam Spencer,OT_YES,20.0,2.23,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+12+ Points Scored By The Player - Including Overtime,Taylor Hendricks,OT_YES,12.0,3.55,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Points Scored By The Player - Including Overtime,Julian Champagnie,OT_YES,10.0,2.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+35+ Points & Rebounds By The Player - Including Overtime,Victor Wembanyama,OT_YES,35.0,1.27,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Points Scored By The Player - Including Overtime,Devin Vassell,OT_YES,8.0,1.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points & Assists By The Player - Including Overtime,Ty Jerome,OT_YES,20.0,1.42,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+16+ Points Scored By The Player - Including Overtime,Ty Jerome,OT_YES,16.0,1.43,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+12+ Points Scored By The Player - Including Overtime,Cam Spencer,OT_YES,12.0,1.6,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Assists By The Player - Including Overtime,Dylan Harper,OT_YES,3.0,1.2,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+To record a double-double - Including Overtime,Stephon Castle,OT_YES,2.0,4.2,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points & Assists By The Player - Including Overtime,Stephon Castle,OT_YES,20.0,1.38,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Points Scored By The Player - Including Overtime,Cam Spencer,OT_YES,10.0,1.33,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Points Scored By The Player - Including Overtime,Kris Murray,OT_YES,10.0,3.25,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+15+ Points & Assists By The Player - Including Overtime,Cedric Coward,OT_YES,15.0,1.33,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+15+ Points & Assists By The Player - Including Overtime,Devin Vassell,OT_YES,15.0,2.06,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Assists By The Player - Including Overtime,Victor Wembanyama,OT_YES,6.0,6.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Assists By The Player - Including Overtime,Victor Wembanyama,OT_YES,2.0,1.17,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Assists By The Player - Including Overtime,De'Aaron Fox,OT_YES,6.0,1.98,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Assists By The Player - Including Overtime,Victor Wembanyama,OT_YES,4.0,2.32,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Assists By The Player - Including Overtime,Victor Wembanyama,OT_YES,5.0,3.85,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Assists By The Player - Including Overtime,De'Aaron Fox,OT_YES,8.0,4.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Assists By The Player - Including Overtime,Stephon Castle,OT_YES,10.0,5.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+7+ Assists By The Player - Including Overtime,Stephon Castle,OT_YES,7.0,1.84,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Assists By The Player - Including Overtime,Stephon Castle,OT_YES,8.0,2.48,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Assists by the player - Including Overtime,Stephon Castle,OT_OVER,22.5,1.73,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Assists by the player - Including Overtime,Stephon Castle,OT_UNDER,22.5,2.02,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Player to Score the First Field Goal of the Game,Cedric Coward,OT_UNTYPED,,10.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Player to Score the First Field Goal of the Game,Jaylen Wells,OT_UNTYPED,,13.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Player to Score the First Field Goal of the Game,Kris Murray,OT_UNTYPED,,14.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Player to Score the First Field Goal of the Game,Ty Jerome,OT_UNTYPED,,7.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Player to Score the First Field Goal of the Game,Zach Edey,OT_UNTYPED,,10.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Player to Score the First Field Goal of the Game,De'Aaron Fox,OT_UNTYPED,,8.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Player to Score the First Field Goal of the Game,Devin Vassell,OT_UNTYPED,,9.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Player to Score the First Field Goal of the Game,Dylan Harper,OT_UNTYPED,,7.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Player to Score the First Field Goal of the Game,Stephon Castle,OT_UNTYPED,,9.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Player to Score the First Field Goal of the Game,Victor Wembanyama,OT_UNTYPED,,4.75,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Assists by the player - Including Overtime,De'Aaron Fox,OT_OVER,18.5,1.95,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Points & Assists by the player - Including Overtime,De'Aaron Fox,OT_UNDER,18.5,1.78,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - Quarter 1,Memphis Grizzlies,OT_ONE,0.5,2.06,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - Quarter 1,San Antonio Spurs,OT_TWO,-0.5,1.7,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Draw No Bet - Quarter 1,Memphis Grizzlies,OT_ONE,,2.2,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Draw No Bet - Quarter 1,San Antonio Spurs,OT_TWO,,1.63,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Quarter 1 - First to 15 Points,Memphis Grizzlies,OT_ONE,,2.06,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Quarter 1 - First to 15 Points,San Antonio Spurs,OT_TWO,,1.7,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,2.5,2.7,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,-2.5,1.44,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,15.5,1.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,-15.5,3.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - 1st Half,Memphis Grizzlies,OT_ONE,3.5,1.95,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - 1st Half,San Antonio Spurs,OT_TWO,-3.5,1.79,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - 1st Half,Memphis Grizzlies,OT_ONE,6.5,1.6,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - 1st Half,San Antonio Spurs,OT_TWO,-6.5,2.23,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,13.5,1.4,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,-13.5,2.8,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,19.5,1.17,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,-19.5,4.6,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Three-Point Field Goals Made By The Player - Including Overtime,Stephon Castle,OT_YES,5.0,7.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Three-Point Field Goals Made By The Player - Including Overtime,Kris Murray,OT_YES,3.0,8.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,18.5,1.2,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,-18.5,4.2,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,-1.5,3.45,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,1.5,1.29,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - 1st Half,Memphis Grizzlies,OT_ONE,2.5,2.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - 1st Half,San Antonio Spurs,OT_TWO,-2.5,1.68,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,16.5,1.27,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,-16.5,3.55,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - 1st Half,Memphis Grizzlies,OT_ONE,7.5,1.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - 1st Half,San Antonio Spurs,OT_TWO,-7.5,2.43,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - 1st Half,Memphis Grizzlies,OT_ONE,8.5,1.44,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - 1st Half,San Antonio Spurs,OT_TWO,-8.5,2.63,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Three-Point Field Goals Made By The Player - Including Overtime,Ty Jerome,OT_YES,5.0,7.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,12.5,1.46,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,-12.5,2.6,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Rebounds By The Player - Including Overtime,Jaylen Wells,OT_YES,3.0,1.58,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Rebounds By The Player - Including Overtime,Dylan Harper,OT_YES,5.0,1.65,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Rebounds By The Player - Including Overtime,Dylan Harper,OT_YES,3.0,1.13,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+7+ Rebounds By The Player - Including Overtime,Dylan Harper,OT_YES,7.0,3.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+13+ Rebounds By The Player - Including Overtime,Cedric Coward,OT_YES,13.0,7.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"30+ Points, Rebounds & Assists By The Player - Including Overtime",De'Aaron Fox,OT_YES,30.0,4.6,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+9+ Rebounds By The Player - Including Overtime,Stephon Castle,OT_YES,9.0,5.75,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Points & Rebounds By The Player - Including Overtime,Zach Edey,OT_YES,10.0,1.18,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+12+ Rebounds By The Player - Including Overtime,Zach Edey,OT_YES,12.0,7.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Rebounds By The Player - Including Overtime,Zach Edey,OT_YES,5.0,1.25,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Rebounds By The Player - Including Overtime,Isaiah Stewart,OT_YES,5.0,2.05,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"30+ Points, Rebounds & Assists By The Player - Including Overtime",Cam Spencer,OT_YES,30.0,5.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Points Scored By The Player - Including Overtime,Taylor Hendricks,OT_YES,4.0,1.18,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Rebounds By The Player - Including Overtime,Cedric Coward,OT_YES,5.0,1.15,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+7+ Rebounds By The Player - Including Overtime,Isaiah Stewart,OT_YES,7.0,4.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Rebounds By The Player - Including Overtime,Keldon Johnson,OT_YES,2.0,1.11,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+26+ Points Scored By The Player - Including Overtime,Cedric Coward,OT_YES,26.0,7.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Rebounds By The Player - Including Overtime,Kris Murray,OT_YES,2.0,1.07,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+7+ Rebounds By The Player - Including Overtime,Kris Murray,OT_YES,7.0,4.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Rebounds By The Player - Including Overtime,Kris Murray,OT_YES,8.0,6.75,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Rebounds By The Player - Including Overtime,Taylor Hendricks,OT_YES,3.0,1.34,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Rebounds By The Player - Including Overtime,Taylor Hendricks,OT_YES,8.0,7.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Rebounds By The Player - Including Overtime,Taylor Hendricks,OT_YES,2.0,1.13,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Rebounds By The Player - Including Overtime,Devin Vassell,OT_YES,3.0,1.32,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+22+ Points Scored By The Player - Including Overtime,Cedric Coward,OT_YES,22.0,4.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points Scored By The Player - Including Overtime,Victor Wembanyama,OT_YES,20.0,1.11,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+42+ Points Scored By The Player - Including Overtime,Victor Wembanyama,OT_YES,42.0,6.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+15+ Rebounds By The Player - Including Overtime,Victor Wembanyama,OT_YES,15.0,2.88,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Points Scored By The Player - Including Overtime,Keldon Johnson,OT_YES,4.0,1.26,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+16+ Points Scored By The Player - Including Overtime,Zach Edey,OT_YES,16.0,8.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Points Scored By The Player - Including Overtime,Jaylen Wells,OT_YES,4.0,1.08,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Points Scored By The Player - Including Overtime,Dylan Harper,OT_YES,10.0,1.06,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+18+ Rebounds By The Player - Including Overtime,Victor Wembanyama,OT_YES,18.0,5.75,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+7+ Rebounds By The Player - Including Overtime,Taylor Hendricks,OT_YES,7.0,4.8,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+24+ Points Scored By The Player - Including Overtime,Cedric Coward,OT_YES,24.0,5.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+26+ Points Scored By The Player - Including Overtime,Stephon Castle,OT_YES,26.0,6.25,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+17+ Rebounds By The Player - Including Overtime,Victor Wembanyama,OT_YES,17.0,4.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+7+ Rebounds By The Player - Including Overtime,Julian Champagnie,OT_YES,7.0,4.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+19+ Rebounds By The Player - Including Overtime,Victor Wembanyama,OT_YES,19.0,7.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points & Rebounds By The Player - Including Overtime,Isaiah Stewart,OT_YES,20.0,4.6,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+14+ Points Scored By The Player - Including Overtime,Zach Edey,OT_YES,14.0,5.8,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+9+ Assists By The Player - Including Overtime,De'Aaron Fox,OT_YES,9.0,6.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Assists By The Player - Including Overtime,Cedric Coward,OT_YES,6.0,6.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Rebounds By The Player - Including Overtime,De'Aaron Fox,OT_YES,5.0,2.4,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+7+ Rebounds By The Player - Including Overtime,De'Aaron Fox,OT_YES,7.0,5.75,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+14+ Points Scored By The Player - Including Overtime,Kris Murray,OT_YES,14.0,7.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+12+ Points Scored By The Player - Including Overtime,Kris Murray,OT_YES,12.0,5.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points Scored By The Player - Including Overtime,Cam Spencer,OT_YES,20.0,4.8,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Points Scored By The Player - Including Overtime,Julian Champagnie,OT_YES,4.0,1.14,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+15+ Rebounds & Assists By The Player - Including Overtime,De'Aaron Fox,OT_YES,15.0,7.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Assists By The Player - Including Overtime,Dylan Harper,OT_YES,2.0,1.04,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Quarter 1,Memphis Grizzlies,OT_ONE,,2.38,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Quarter 1,San Antonio Spurs,OT_TWO,,1.75,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - Quarter 1,Memphis Grizzlies,OT_ONE,5.5,1.4,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - Quarter 1,San Antonio Spurs,OT_TWO,-5.5,2.8,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - Quarter 1,Memphis Grizzlies,OT_ONE,1.5,1.9,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - Quarter 1,San Antonio Spurs,OT_TWO,-1.5,1.87,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - Quarter 1,Memphis Grizzlies,OT_ONE,4.5,1.49,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - Quarter 1,San Antonio Spurs,OT_TWO,-4.5,2.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - Quarter 1,Memphis Grizzlies,OT_ONE,-0.5,2.28,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - Quarter 1,San Antonio Spurs,OT_TWO,0.5,1.57,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Three-Point Field Goals Made By The Player - Including Overtime,Cedric Coward,OT_YES,5.0,8.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,-2.5,3.75,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,2.5,1.25,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,0.5,3.15,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,-0.5,1.33,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Quarter 1 - First to 25 Points,Memphis Grizzlies,OT_ONE,,2.15,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Quarter 1 - First to 25 Points,San Antonio Spurs,OT_TWO,,1.65,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,-3.5,4.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,3.5,1.21,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,14.5,1.35,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,-14.5,3.05,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+1st Half,Memphis Grizzlies,OT_ONE,,2.8,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+1st Half,San Antonio Spurs,OT_TWO,,1.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - 1st Half,Memphis Grizzlies,OT_ONE,0.5,2.48,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - 1st Half,San Antonio Spurs,OT_TWO,-0.5,1.49,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,-0.5,3.15,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,0.5,1.33,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,1.5,2.9,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,-1.5,1.38,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - 1st Half,Memphis Grizzlies,OT_ONE,5.5,1.7,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - 1st Half,San Antonio Spurs,OT_TWO,-5.5,2.05,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+1+ Three-Point Field Goals Made By The Player - Including Overtime,Julian Champagnie,OT_YES,1.0,1.09,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - 1st Half,Memphis Grizzlies,OT_ONE,4.5,1.83,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - 1st Half,San Antonio Spurs,OT_TWO,-4.5,1.94,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Rebounds By The Player - Including Overtime,Jaylen Wells,OT_YES,5.0,3.7,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+7+ Rebounds By The Player - Including Overtime,Stephon Castle,OT_YES,7.0,2.75,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Rebounds By The Player - Including Overtime,Keldon Johnson,OT_YES,3.0,1.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Rebounds By The Player - Including Overtime,Ty Jerome,OT_YES,3.0,1.55,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Rebounds By The Player - Including Overtime,Isaiah Stewart,OT_YES,2.0,1.09,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+9+ Rebounds By The Player - Including Overtime,Zach Edey,OT_YES,9.0,2.9,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+30+ Points & Assists By The Player - Including Overtime,Stephon Castle,OT_YES,30.0,3.8,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+7+ Rebounds By The Player - Including Overtime,Zach Edey,OT_YES,7.0,1.77,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Rebounds By The Player - Including Overtime,Keldon Johnson,OT_YES,5.0,2.25,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+11+ Rebounds By The Player - Including Overtime,Cedric Coward,OT_YES,11.0,4.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Rebounds By The Player - Including Overtime,Zach Edey,OT_YES,4.0,1.11,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+7+ Rebounds By The Player - Including Overtime,Keldon Johnson,OT_YES,7.0,4.7,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Rebounds By The Player - Including Overtime,Taylor Hendricks,OT_YES,5.0,2.33,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Rebounds By The Player - Including Overtime,Julian Champagnie,OT_YES,3.0,1.24,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+40+ Points Scored By The Player - Including Overtime,Victor Wembanyama,OT_YES,40.0,5.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+44+ Points Scored By The Player - Including Overtime,Victor Wembanyama,OT_YES,44.0,8.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Rebounds By The Player - Including Overtime,Cam Spencer,OT_YES,5.0,3.65,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+22+ Points Scored By The Player - Including Overtime,Victor Wembanyama,OT_YES,22.0,1.18,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Points & Assists By The Player - Including Overtime,Kris Murray,OT_YES,5.0,1.16,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+11+ Rebounds By The Player - Including Overtime,Victor Wembanyama,OT_YES,11.0,1.44,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+14+ Points Scored By The Player - Including Overtime,Ty Jerome,OT_YES,14.0,1.26,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"20+ Points, Rebounds & Assists By The Player - Including Overtime",Kris Murray,OT_YES,20.0,5.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+16+ Points Scored By The Player - Including Overtime,Isaiah Stewart,OT_YES,16.0,6.25,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Points Scored By The Player - Including Overtime,Jaylen Wells,OT_YES,6.0,1.23,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+26+ Points Scored By The Player - Including Overtime,Ty Jerome,OT_YES,26.0,4.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+15+ Points & Rebounds By The Player - Including Overtime,Stephon Castle,OT_YES,15.0,1.15,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Rebounds By The Player - Including Overtime,Cam Spencer,OT_YES,3.0,1.57,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Rebounds By The Player - Including Overtime,Julian Champagnie,OT_YES,5.0,2.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+16+ Points Scored By The Player - Including Overtime,Jaylen Wells,OT_YES,16.0,5.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+22+ Points Scored By The Player - Including Overtime,De'Aaron Fox,OT_YES,22.0,7.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+30+ Points Scored By The Player - Including Overtime,Ty Jerome,OT_YES,30.0,7.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Points Scored By The Player - Including Overtime,De'Aaron Fox,OT_YES,8.0,1.17,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+28+ Points Scored By The Player - Including Overtime,Dylan Harper,OT_YES,28.0,6.25,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+18+ Points Scored By The Player - Including Overtime,Jaylen Wells,OT_YES,18.0,7.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+18+ Points Scored By The Player - Including Overtime,De'Aaron Fox,OT_YES,18.0,3.9,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+25+ Points & Assists By The Player - Including Overtime,Cam Spencer,OT_YES,25.0,4.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points Scored By The Player - Including Overtime,Devin Vassell,OT_YES,20.0,7.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Rebounds By The Player - Including Overtime,Victor Wembanyama,OT_YES,8.0,1.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+26+ Points Scored By The Player - Including Overtime,Dylan Harper,OT_YES,26.0,4.7,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Assists By The Player - Including Overtime,De'Aaron Fox,OT_YES,3.0,1.08,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Rebounds By The Player - Including Overtime,Julian Champagnie,OT_YES,8.0,6.75,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+24+ Points Scored By The Player - Including Overtime,Stephon Castle,OT_YES,24.0,4.6,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+38+ Points Scored By The Player - Including Overtime,Victor Wembanyama,OT_YES,38.0,4.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+30+ Points & Rebounds By The Player - Including Overtime,Stephon Castle,OT_YES,30.0,4.4,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+18+ Points Scored By The Player - Including Overtime,Devin Vassell,OT_YES,18.0,5.4,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Points Scored By The Player - Including Overtime,Zach Edey,OT_YES,4.0,1.12,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points & Rebounds By The Player - Including Overtime,Julian Champagnie,OT_YES,20.0,4.4,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+9+ Rebounds By The Player - Including Overtime,Victor Wembanyama,OT_YES,9.0,1.17,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points & Assists By The Player - Including Overtime,Devin Vassell,OT_YES,20.0,4.4,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Rebounds By The Player - Including Overtime,De'Aaron Fox,OT_YES,2.0,1.09,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Points & Assists By The Player - Including Overtime,Devin Vassell,OT_YES,10.0,1.25,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Rebounds By The Player - Including Overtime,De'Aaron Fox,OT_YES,3.0,1.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Points Scored By The Player - Including Overtime,Julian Champagnie,OT_YES,6.0,1.28,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Assists By The Player - Including Overtime,Dylan Harper,OT_YES,8.0,7.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Assists By The Player - Including Overtime,Devin Vassell,OT_YES,6.0,8.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+22+ Points Scored By The Player - Including Overtime,Cam Spencer,OT_YES,22.0,6.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - Quarter 1,Memphis Grizzlies,OT_ONE,2.5,1.72,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - Quarter 1,San Antonio Spurs,OT_TWO,-2.5,2.02,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - Quarter 1,Memphis Grizzlies,OT_ONE,3.5,1.58,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - Quarter 1,San Antonio Spurs,OT_TWO,-3.5,2.25,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - Quarter 1,Memphis Grizzlies,OT_ONE,-1.5,2.55,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - Quarter 1,San Antonio Spurs,OT_TWO,1.5,1.47,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Three-Point Field Goals Made By The Player - Including Overtime,Victor Wembanyama,OT_YES,5.0,7.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Three-Point Field Goals Made By The Player - Including Overtime,Isaiah Stewart,OT_YES,3.0,9.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Quarter 1 - First to 10 Points,Memphis Grizzlies,OT_ONE,,2.02,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Quarter 1 - First to 10 Points,San Antonio Spurs,OT_TWO,,1.73,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - 1st Half,Memphis Grizzlies,OT_ONE,1.5,2.28,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - 1st Half,San Antonio Spurs,OT_TWO,-1.5,1.58,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - 1st Half,Memphis Grizzlies,OT_ONE,9.5,1.38,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - 1st Half,San Antonio Spurs,OT_TWO,-9.5,2.88,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Draw No Bet - 1st Half,Memphis Grizzlies,OT_ONE,,2.65,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Draw No Bet - 1st Half,San Antonio Spurs,OT_TWO,,1.44,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Quarter 1 - First to 20 Points,Memphis Grizzlies,OT_ONE,,2.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Quarter 1 - First to 20 Points,San Antonio Spurs,OT_TWO,,1.68,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Three-Point Field Goals Made By The Player - Including Overtime,Julian Champagnie,OT_YES,5.0,7.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Three-Point Field Goals Made By The Player - Including Overtime,Jaylen Wells,OT_YES,4.0,8.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,-4.5,4.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,4.5,1.18,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Quarter 1 - First to 30 Points,Memphis Grizzlies,OT_ONE,,2.2,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Quarter 1 - First to 30 Points,San Antonio Spurs,OT_TWO,,1.61,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,17.5,1.23,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,-17.5,3.9,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - 1st Half,Memphis Grizzlies,OT_ONE,-0.5,2.7,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Handicap - 1st Half,San Antonio Spurs,OT_TWO,0.5,1.42,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Rebounds By The Player - Including Overtime,Stephon Castle,OT_YES,3.0,1.09,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Rebounds By The Player - Including Overtime,Isaiah Stewart,OT_YES,8.0,5.8,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+9+ Rebounds By The Player - Including Overtime,Dylan Harper,OT_YES,9.0,6.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Rebounds By The Player - Including Overtime,Stephon Castle,OT_YES,5.0,1.54,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+9+ Rebounds By The Player - Including Overtime,Cedric Coward,OT_YES,9.0,2.33,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+16+ Points Scored By The Player - Including Overtime,Taylor Hendricks,OT_YES,16.0,7.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+14+ Points Scored By The Player - Including Overtime,Taylor Hendricks,OT_YES,14.0,5.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+15+ Rebounds & Assists By The Player - Including Overtime,Dylan Harper,OT_YES,15.0,7.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+25+ Points & Assists By The Player - Including Overtime,Victor Wembanyama,OT_YES,25.0,1.18,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Rebounds By The Player - Including Overtime,Keldon Johnson,OT_YES,8.0,7.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Rebounds By The Player - Including Overtime,Ty Jerome,OT_YES,5.0,3.55,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+7+ Rebounds By The Player - Including Overtime,Cedric Coward,OT_YES,7.0,1.52,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+11+ Rebounds By The Player - Including Overtime,Zach Edey,OT_YES,11.0,5.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Rebounds By The Player - Including Overtime,Isaiah Stewart,OT_YES,3.0,1.26,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"20+ Points, Rebounds & Assists By The Player - Including Overtime",Cedric Coward,OT_YES,20.0,1.22,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Rebounds & Assists By The Player - Including Overtime,Cam Spencer,OT_YES,5.0,1.11,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"35+ Points, Rebounds & Assists By The Player - Including Overtime",Cedric Coward,OT_YES,35.0,4.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"15+ Points, Rebounds & Assists By The Player - Including Overtime",Cam Spencer,OT_YES,15.0,1.17,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+28+ Points Scored By The Player - Including Overtime,Ty Jerome,OT_YES,28.0,5.4,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Points Scored By The Player - Including Overtime,Devin Vassell,OT_YES,6.0,1.14,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+30+ Points & Assists By The Player - Including Overtime,Dylan Harper,OT_YES,30.0,4.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Points Scored By The Player - Including Overtime,Cedric Coward,OT_YES,10.0,1.17,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Rebounds By The Player - Including Overtime,Devin Vassell,OT_YES,5.0,2.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+11+ Assists By The Player - Including Overtime,Stephon Castle,OT_YES,11.0,7.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+5+ Rebounds By The Player - Including Overtime,Kris Murray,OT_YES,5.0,2.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+13+ Rebounds By The Player - Including Overtime,Victor Wembanyama,OT_YES,13.0,1.94,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Points Scored By The Player - Including Overtime,Isaiah Stewart,OT_YES,4.0,1.12,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+14+ Points Scored By The Player - Including Overtime,Isaiah Stewart,OT_YES,14.0,4.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Rebounds By The Player - Including Overtime,Devin Vassell,OT_YES,2.0,1.1,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+7+ Rebounds By The Player - Including Overtime,Devin Vassell,OT_YES,7.0,5.8,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+20+ Points Scored By The Player - Including Overtime,De'Aaron Fox,OT_YES,20.0,5.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Assists By The Player - Including Overtime,Ty Jerome,OT_YES,8.0,7.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Assists By The Player - Including Overtime,Ty Jerome,OT_YES,2.0,1.04,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"20+ Points, Rebounds & Assists By The Player - Including Overtime",Ty Jerome,OT_YES,20.0,1.22,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+6+ Points Scored By The Player - Including Overtime,De'Aaron Fox,OT_YES,6.0,1.06,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+25+ Points & Assists By The Player - Including Overtime,De'Aaron Fox,OT_YES,25.0,4.4,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"25+ Points, Rebounds & Assists By The Player - Including Overtime",Devin Vassell,OT_YES,25.0,4.6,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+2+ Rebounds By The Player - Including Overtime,Julian Champagnie,OT_YES,2.0,1.06,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+12+ Points Scored By The Player - Including Overtime,Ty Jerome,OT_YES,12.0,1.14,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Points Scored By The Player - Including Overtime,Stephon Castle,OT_YES,10.0,1.12,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+9+ Assists By The Player - Including Overtime,Cam Spencer,OT_YES,9.0,7.5,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+3+ Rebounds By The Player - Including Overtime,Kris Murray,OT_YES,3.0,1.25,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+30+ Points & Rebounds By The Player - Including Overtime,Ty Jerome,OT_YES,30.0,4.25,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+12+ Points Scored By The Player - Including Overtime,Keldon Johnson,OT_YES,12.0,5.2,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+14+ Points Scored By The Player - Including Overtime,Keldon Johnson,OT_YES,14.0,8.0,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+12+ Points Scored By The Player - Including Overtime,Dylan Harper,OT_YES,12.0,1.14,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+"35+ Points, Rebounds & Assists By The Player - Including Overtime",Ty Jerome,OT_YES,35.0,4.3,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+16+ Points Scored By The Player - Including Overtime,Julian Champagnie,OT_YES,16.0,5.6,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+8+ Points Scored By The Player - Including Overtime,Cam Spencer,OT_YES,8.0,1.16,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+10+ Points & Rebounds By The Player - Including Overtime,Devin Vassell,OT_YES,10.0,1.18,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+1+ Assists By The Player - Including Overtime,Devin Vassell,OT_YES,1.0,1.02,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+4+ Points Scored By The Player - Including Overtime,Kris Murray,OT_YES,4.0,1.22,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
