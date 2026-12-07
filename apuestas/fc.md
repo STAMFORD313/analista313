@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 07/12/2026 01:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 07/12/2026 01:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## ssstasonn vs Nightxx — 07/12 · 02:15
 
@@ -19,6 +19,25 @@ Hándicap Nightxx: −1.5 61% · −2.5 46%
 • Partidos: ssstasonn 1569 | Nightxx 1344  
 • Liga: Champions League B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Nightxx vs tizzy — 07/12 · 02:27
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.49** (Unibet) · prob 72% vs casas 58% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 94.498 partidos)  
+Goles esperados: Nightxx 2.55 · tizzy 4.55  
+Ganador: Nightxx 15% · empate 13% · tizzy 72%  
+Total: más de 7.5 goles 42% · menos 58%  
+Hándicap tizzy: −1.5 57% · −2.5 42%  
+🔎 **Claves**  
+• Forma: Nightxx ✅✅❌✅❌ | tizzy ✅✅➖✅✅  
+• Partidos: Nightxx 1347 | tizzy 759  
+• Liga: Champions League B  
+• Unibet: 1 3.15 · X 6.00 · 2 1.49 (sin margen 27%/14%/58%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.49 (+7%) · Paf España 1.49 (+7%)  
 
 ## tizzy vs ssstasonn — 07/12 · 02:39
 
