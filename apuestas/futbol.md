@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 07/12/2026 17:04 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 07/12/2026 17:34 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Panetolikos vs Atromitos — 07/12 · 18:00
 

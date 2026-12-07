@@ -1,23 +1,23 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 07/12/2026 17:04 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 07/12/2026 17:34 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Piljar vs aguuero — 07/12 · 17:12
+## Dicca vs DEKSON — 07/12 · 17:47
 
-👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Empate** @ **7.00** (Unibet) · prob 15% vs casas 12% · ventaja +7%
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Empate** @ **5.75** (Unibet) · prob 20% vs casas 15% · ventaja +16%
 
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 95.256 partidos)  
-Goles esperados: Piljar 4.54 · aguuero 4.06  
-Ganador: Piljar 51% · empate 15% · aguuero 33%  
-Total: más de 8.5 goles 49% · menos 51%  
-Hándicap Piljar: −1.5 36% · −2.5 24%  
+📊 **Escenarios** (Poisson por jugador, 95.285 partidos)  
+Goles esperados: Dicca 2.87 · DEKSON 2.43  
+Ganador: Dicca 46% · empate 20% · DEKSON 34%  
+Total: más de 5.5 goles 44% · menos 56%  
+Hándicap Dicca: −1.5 32% · −2.5 18%  
 🔎 **Claves**  
-• Forma: Piljar ❌❌➖✅❌ | aguuero ✅✅➖✅✅  
-• Partidos: Piljar 782 | aguuero 241  
-• Liga: International A 2x6  
-• Unibet: 1 1.60 · X 7.00 · 2 2.63 (sin margen 54%/12%/33%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.00 (+7%) · Paf España 7.00 (+7%)  
+• Forma: Dicca ❌➖✅❌➖ | DEKSON ❌❌❌❌❌  
+• Partidos: Dicca 1161 | DEKSON 705  
+• Liga: Champions League A  
+• Unibet: 1 1.76 · X 5.75 · 2 2.55 (sin margen 50%/15%/35%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.75 (+16%) · Paf España 5.75 (+16%)  
 
