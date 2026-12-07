@@ -5,25 +5,25 @@
  "n_test": 179819,
  "stats": {
   "goles": {
-   "ll": 0.2716,
-   "ll_media": 0.31,
+   "ll": 0.2715,
+   "ll_media": 0.3099,
    "ll_propia": 0.2835,
    "se_propia": 0.0004
   },
   "tiros_puerta": {
    "ll": 0.4742,
    "ll_media": 0.5616,
-   "ll_propia": 0.5168,
+   "ll_propia": 0.5169,
    "se_propia": 0.0008
   },
   "cards": {
    "ll": 0.4142,
    "ll_media": 0.4241,
-   "ll_propia": 0.4356,
+   "ll_propia": 0.4357,
    "se_propia": 0.0006
   },
   "asist": {
-   "ll": 0.2366,
+   "ll": 0.2365,
    "ll_media": 0.2506,
    "ll_propia": 0.2449,
    "se_propia": 0.0004
