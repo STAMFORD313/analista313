@@ -5759,5 +5759,47 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261207200049532389",
+  "creada": "2026-12-07 20:00:49.532441+00:00",
+  "titulo": "Barrido · Combinada cuota 6.4",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-12-07 23:00:00+00:00",
+    "home": "Independiente Petrolero",
+    "away": "The Strongest",
+    "txt": "Gana Independiente Petrolero",
+    "odds": 1.5,
+    "p": 0.6882
+   },
+   {
+    "src": "espn:nba",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-08 01:00:00+00:00",
+    "home": "Chicago Bulls",
+    "away": "Brooklyn Nets",
+    "txt": "Gana Chicago Bulls",
+    "odds": 1.676,
+    "p": 0.60983
+   },
+   {
+    "code": null,
+    "start": "2026-12-08 19:45:00+00:00",
+    "home": "Eastleigh",
+    "away": "Hornchurch",
+    "txt": "Gana Eastleigh",
+    "odds": 2.55,
+    "p": 0.4067
+   }
+  ],
+  "odds": 6.41,
+  "p": 0.1706858919402,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
