@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 07/12/2026 19:04 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 07/12/2026 19:34 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## dani vs malverz — 07/12 · 19:08
+## Maki vs Animal — 07/12 · 19:38
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana dani** @ **2.18** (Unibet) · prob 50% vs casas 40% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Animal** @ **2.16** (Unibet) · prob 50% vs casas 40% · ventaja +8%
 
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 95.365 partidos)  
-Goles esperados: dani 3.70 · malverz 3.10  
-Ganador: dani 50% · empate 17% · malverz 32%  
-Total: más de 6.5 goles 52% · menos 48%  
-Hándicap dani: −1.5 36% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 95.389 partidos)  
+Goles esperados: Maki 4.35 · Animal 4.74  
+Ganador: Maki 35% · empate 15% · Animal 50%  
+Total: más de 9.5 goles 42% · menos 58%  
+Hándicap Animal: −1.5 35% · −2.5 24%  
 🔎 **Claves**  
-• Forma: dani ✅✅✅➖✅ | malverz ❌✅❌❌❌  
-• Partidos: dani 205 | malverz 383  
-• Liga: World Cup B  
-• Unibet: 1 2.18 · X 6.25 · 2 1.92 (sin margen 40%/14%/46%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.18 (+10%) · Paf España 2.18 (+10%)  
+• Forma: Maki ✅➖➖❌✅ | Animal ❌➖➖❌✅  
+• Partidos: Maki 1113 | Animal 1142  
+• Liga: Super Lig  
+• Unibet: 1 2.20 · X 4.30 · 2 2.16 (sin margen 40%/20%/40%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.16 (+8%) · Paf España 2.16 (+8%)  
 
-## kanufriev vs CIDCUDI — 07/12 · 19:10
+## steeffant vs Buu — 07/12 · 19:48
 
-👀 candidata · 🎮⚽ FC 27 · Copa America · **Empate** @ **7.00** (Unibet) · prob 16% vs casas 12% · ventaja +9%
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Buu** @ **3.15** (Unibet) · prob 35% vs casas 28% · ventaja +9%
 
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +9% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 95.389 partidos)  
+Goles esperados: steeffant 5.27 · Buu 4.98  
+Ganador: steeffant 51% · empate 14% · Buu 35%  
+Total: más de 10.5 goles 45% · menos 55%  
+Hándicap steeffant: −1.5 35% · −2.5 24%  
+🔎 **Claves**  
+• Forma: steeffant ✅➖❌✅✅ | Buu ❌❌✅✅❌  
+• Partidos: steeffant 1196 | Buu 1045  
+• Liga: Champions League B 2x6  
+• Unibet: 1 1.45 · X 7.00 · 2 3.15 (sin margen 60%/12%/28%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.15 (+9%) · Paf España 3.15 (+9%)  
+
+## Firminho vs Sena — 07/12 · 20:07
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **5.80** (Unibet) · prob 19% vs casas 15% · ventaja +11%
+
+- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 95.365 partidos)  
-Goles esperados: kanufriev 3.83 · CIDCUDI 2.27  
-Ganador: kanufriev 66% · empate 16% · CIDCUDI 18%  
-Total: más de 6.5 goles 41% · menos 59%  
-Hándicap kanufriev: −1.5 50% · −2.5 34%  
+📊 **Escenarios** (Poisson por jugador, 95.389 partidos)  
+Goles esperados: Firminho 3.11 · Sena 2.78  
+Ganador: Firminho 47% · empate 19% · Sena 34%  
+Total: más de 5.5 goles 54% · menos 46%  
+Hándicap Firminho: −1.5 31% · −2.5 18%  
 🔎 **Claves**  
-• Forma: kanufriev ✅❌❌✅✅ | CIDCUDI ✅✅➖➖➖  
-• Partidos: kanufriev 436 | CIDCUDI 296  
-• Liga: Copa America  
-• Unibet: 1 1.22 · X 7.00 · 2 5.30 (sin margen 71%/12%/16%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.00 (+9%) · Paf España 7.00 (+9%)  
-
-## Firminho vs Dicca — 07/12 · 19:11
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana Firminho** @ **2.33** (Unibet) · prob 49% vs casas 38% · ventaja +15%
-
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 95.365 partidos)  
-Goles esperados: Firminho 3.41 · Dicca 3.08  
-Ganador: Firminho 49% · empate 18% · Dicca 33%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap Firminho: −1.5 32% · −2.5 19%  
-🔎 **Claves**  
-• Forma: Firminho ❌✅✅✅✅ | Dicca ❌➖❌✅❌  
-• Partidos: Firminho 1221 | Dicca 1167  
-• Liga: Champions League A  
-• Unibet: 1 2.33 · X 5.20 · 2 1.92 (sin margen 38%/17%/46%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.33 (+15%) · Paf España 2.33 (+15%)  
+• Forma: Firminho ✅✅✅✅✅ | Sena ➖❌❌❌➖  
+• Partidos: Firminho 1222 | Sena 1095  
+• Liga: Serie A  
+• Unibet: 1 1.97 · X 5.80 · 2 2.18 (sin margen 45%/15%/40%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.80 (+11%) · Paf España 5.80 (+11%)  
 
