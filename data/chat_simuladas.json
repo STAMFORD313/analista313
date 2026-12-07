@@ -5341,7 +5341,9 @@
     "away": "FC Nordsjaelland",
     "txt": "Gana FC Nordsjaelland",
     "odds": 1.68,
-    "p": 0.6289
+    "p": 0.6289,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "code": null,
