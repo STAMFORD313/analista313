@@ -1,80 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 07/12/2026 07:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 07/12/2026 07:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## cl1vlind vs A1ose — 07/12 · 07:09
+## why vs imagin — 07/12 · 07:48
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana cl1vlind** @ **2.70** (Unibet) · prob 40% vs casas 32% · ventaja +8%
-
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 94.662 partidos)  
-Goles esperados: cl1vlind 2.99 · A1ose 3.02  
-Ganador: cl1vlind 40% · empate 19% · A1ose 41%  
-Total: más de 6.5 goles 40% · menos 60%  
-Hándicap A1ose: −1.5 27% · −2.5 15%  
-🔎 **Claves**  
-• Forma: cl1vlind ✅❌✅✅➖ | A1ose ✅❌❌✅❌  
-• Partidos: cl1vlind 1152 | A1ose 1493  
-• Liga: World Cup A  
-• Unibet: 1 2.70 · X 2.65 · 2 2.43 (sin margen 32%/33%/35%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.70 (+8%) · Paf España 2.70 (+8%)  
-
-## A1ose vs RuBIX — 07/12 · 07:21
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana RuBIX** @ **2.45** (Unibet) · prob 44% vs casas 36% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 94.662 partidos)  
-Goles esperados: A1ose 2.68 · RuBIX 3.01  
-Ganador: A1ose 37% · empate 20% · RuBIX 44%  
-Total: más de 5.5 goles 50% · menos 50%  
-Hándicap RuBIX: −1.5 31% · −2.5 18%  
-🔎 **Claves**  
-• Forma: A1ose ✅❌❌✅❌ | RuBIX ❌✅❌❌➖  
-• Partidos: A1ose 1493 | RuBIX 704  
-• Liga: World Cup A  
-• Unibet: 1 1.98 · X 4.25 · 2 2.45 (sin margen 44%/20%/36%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.45 (+7%) · Paf España 2.45 (+7%)  
-
-## berg vs Smetana — 07/12 · 07:26
-
-👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **6.40** (Unibet) · prob 18% vs casas 14% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana imagin** @ **1.75** (Unibet) · prob 64% vs casas 50% · ventaja +12%
 
 - ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 94.706 partidos)  
-Goles esperados: berg 2.54 · Smetana 3.63  
-Ganador: berg 27% · empate 17% · Smetana 56%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap Smetana: −1.5 43% · −2.5 28%  
+📊 **Escenarios** (Poisson por jugador, 94.735 partidos)  
+Goles esperados: why 3.69 · imagin 4.81  
+Ganador: why 22% · empate 14% · imagin 64%  
+Total: más de 8.5 goles 48% · menos 52%  
+Hándicap imagin: −1.5 44% · −2.5 31%  
 🔎 **Claves**  
-• Forma: berg ❌❌✅➖❌ | Smetana ✅✅➖✅❌  
-• Partidos: berg 1403 | Smetana 1700  
-• Liga: MLS  
-• Unibet: 1 3.55 · X 6.40 · 2 1.40 (sin margen 24%/14%/62%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.40 (+12%) · Paf España 6.40 (+12%)  
+• Forma: why ✅❌❌❌❌ | imagin ❌➖✅✅✅  
+• Partidos: why 936 | imagin 603  
+• Liga: Premier League 2x6  
+• Unibet: 1 2.60 · X 5.50 · 2 1.75 (sin margen 34%/16%/50%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.75 (+12%) · Paf España 1.75 (+12%)  
 
-## imagin vs zoyir — 07/12 · 07:30
+## cl1vlind vs v1nn — 07/12 · 07:57
 
-👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana imagin** @ **3.65** (Unibet) · prob 31% vs casas 24% · ventaja +14%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana v1nn** @ **2.23** (Unibet) · prob 49% vs casas 39% · ventaja +10%
 
-- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 94.706 partidos)  
-Goles esperados: imagin 3.66 · zoyir 4.46  
-Ganador: imagin 31% · empate 16% · zoyir 53%  
-Total: más de 8.5 goles 42% · menos 58%  
-Hándicap zoyir: −1.5 40% · −2.5 27%  
+📊 **Escenarios** (Poisson por jugador, 94.735 partidos)  
+Goles esperados: cl1vlind 3.10 · v1nn 3.56  
+Ganador: cl1vlind 33% · empate 18% · v1nn 49%  
+Total: más de 6.5 goles 50% · menos 50%  
+Hándicap v1nn: −1.5 34% · −2.5 21%  
 🔎 **Claves**  
-• Forma: imagin ❌❌➖✅✅ | zoyir ✅✅➖➖✅  
-• Partidos: imagin 602 | zoyir 882  
+• Forma: cl1vlind ✅➖❌❌➖ | v1nn ✅✅➖✅✅  
+• Partidos: cl1vlind 1155 | v1nn 1150  
+• Liga: World Cup A  
+• Unibet: 1 2.17 · X 4.10 · 2 2.23 (sin margen 40%/21%/39%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.23 (+10%) · Paf España 2.23 (+10%)  
+
+## imagin vs Frantsuz — 07/12 · 08:06
+
+👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana imagin** @ **3.55** (Unibet) · prob 42% vs casas 25% · ventaja +50%
+
+- ❌ Valor: ventaja +50% (mín. 20% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 94.735 partidos)  
+Goles esperados: imagin 4.58 · Frantsuz 4.69  
+Ganador: imagin 42% · empate 15% · Frantsuz 43%  
+Total: más de 9.5 goles 45% · menos 55%  
+Hándicap Frantsuz: −1.5 32% · −2.5 21%  
+🔎 **Claves**  
+• Forma: imagin ❌➖✅✅✅ | Frantsuz ✅❌❌✅✅  
+• Partidos: imagin 603 | Frantsuz 987  
 • Liga: Premier League 2x6  
-• Unibet: 1 3.65 · X 4.90 · 2 1.48 (sin margen 24%/18%/59%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.65 (+14%) · Paf España 3.65 (+14%)  
+• Unibet: 1 3.55 · X 5.10 · 2 1.52 (sin margen 25%/17%/58%) · ventaja +50%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.55 (+50%) · Paf España 3.55 (+50%)  
 
