@@ -5687,7 +5687,10 @@
     "away": "Los Angeles Lakers",
     "txt": "Gana Los Angeles Lakers",
     "odds": 2.03,
-    "p": 0.5155299999999999
+    "p": 0.5155299999999999,
+    "ok": true,
+    "por": "ganó Los Angeles Lakers 117-113",
+    "clv": -0.047
    },
    {
     "code": null,
