@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 07/12/2026 03:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Guadalajara Chivas vs Monterrey — 07/12 · 03:07
-
-👀 candidata · 🇲🇽 Liga MX · **Gana Guadalajara Chivas** @ **2.25** (mejor del mercado) · prob 44% vs casas 44% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.56 - 1.14)  
-1 49% · X 26% · 2 25%  
-1X 75% · X2 51% · 12 74%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Guadalajara Chivas ➖✅❌✅➖ | Monterrey ✅✅➖✅➖  
-• H2H: 30 desde 2012: 14V-6E-10D · 2.7 goles/partido · +2.5 en 53%  
-• Bajas: Guadalajara Chivas: sin bajas; Monterrey: sin bajas  
-• Favorito de las casas: Guadalajara Chivas @ 2.25  
+Actualizado 07/12/2026 03:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Burgos vs Cadiz — 07/12 · 16:15
 
