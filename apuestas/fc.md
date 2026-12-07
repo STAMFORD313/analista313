@@ -1,63 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 07/12/2026 10:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## zoyir vs Frantsuz — 07/12 · 10:14
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana zoyir** @ **2.30** (Unibet) · prob 54% vs casas 38% · ventaja +24%
-
-- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 94.841 partidos)  
-Goles esperados: zoyir 4.31 · Frantsuz 3.55  
-Ganador: zoyir 54% · empate 16% · Frantsuz 30%  
-Total: más de 7.5 goles 53% · menos 47%  
-Hándicap zoyir: −1.5 39% · −2.5 26%  
-🔎 **Claves**  
-• Forma: zoyir ❌✅❌✅➖ | Frantsuz ✅❌❌❌❌  
-• Partidos: zoyir 888 | Frantsuz 991  
-• Liga: Champions League A 2x6  
-• Unibet: 1 2.30 · X 4.40 · 2 2.07 (sin margen 38%/20%/42%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.30 (+24%) · Paf España 2.30 (+24%)  
-
-## A1ose vs cl1vlind — 07/12 · 10:19
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana cl1vlind** @ **2.80** (Unibet) · prob 40% vs casas 31% · ventaja +13%
-
-- ✅ Valor: ventaja +13% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 94.873 partidos)  
-Goles esperados: A1ose 3.03 · cl1vlind 3.08  
-Ganador: A1ose 41% · empate 19% · cl1vlind 40%  
-Total: más de 6.5 goles 41% · menos 59%  
-Hándicap cl1vlind: −1.5 27% · −2.5 16%  
-🔎 **Claves**  
-• Forma: A1ose ✅➖➖❌✅ | cl1vlind ➖✅❌➖❌  
-• Partidos: A1ose 1505 | cl1vlind 1164  
-• Liga: Serie A  
-• Unibet: 1 2.10 · X 3.15 · 2 2.80 (sin margen 41%/28%/31%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.80 (+13%) · Paf España 2.80 (+13%)  
-
-## Maslja vs Jokadinho — 07/12 · 10:28
-
-👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Jokadinho** @ **2.80** (Unibet) · prob 40% vs casas 31% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 94.873 partidos)  
-Goles esperados: Maslja 3.33 · Jokadinho 3.37  
-Ganador: Maslja 42% · empate 18% · Jokadinho 40%  
-Total: más de 6.5 goles 51% · menos 49%  
-Hándicap Jokadinho: −1.5 28% · −2.5 17%  
-🔎 **Claves**  
-• Forma: Maslja ➖➖❌✅❌ | Jokadinho ✅✅✅❌✅  
-• Partidos: Maslja 1294 | Jokadinho 1305  
-• Liga: Ligue 1  
-• Unibet: 1 1.79 · X 4.35 · 2 2.80 (sin margen 49%/20%/31%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.80 (+12%) · Paf España 2.80 (+12%)  
+Actualizado 07/12/2026 10:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## RuBIX vs A1ose — 07/12 · 10:31
 
@@ -77,4 +20,61 @@ Hándicap RuBIX: −1.5 33% · −2.5 20%
 • Liga: Serie A  
 • Unibet: 1 2.43 · X 4.40 · 2 1.97 (sin margen 36%/20%/44%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.43 (+20%) · Paf España 2.43 (+20%)  
+
+## Loka vs crinner — 07/12 · 10:36
+
+👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Gana crinner** @ **4.00** (Unibet) · prob 34% vs casas 22% · ventaja +34%
+
+- ❌ Valor: ventaja +34% (mín. 17% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 94.901 partidos)  
+Goles esperados: Loka 3.22 · crinner 2.87  
+Ganador: Loka 48% · empate 19% · crinner 33%  
+Total: más de 6.5 goles 41% · menos 59%  
+Hándicap Loka: −1.5 31% · −2.5 19%  
+🔎 **Claves**  
+• Forma: Loka ➖✅✅✅✅ | crinner ➖✅❌✅✅  
+• Partidos: Loka 1757 | crinner 1403  
+• Liga: EFL Championship  
+• Unibet: 1 1.47 · X 4.90 · 2 4.00 (sin margen 60%/18%/22%) · ventaja +34%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.00 (+34%) · Paf España 4.00 (+34%)  
+
+## Jekunam vs DaVa — 07/12 · 10:46
+
+👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana DaVa** @ **1.96** (Unibet) · prob 57% vs casas 44% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 94.901 partidos)  
+Goles esperados: Jekunam 1.89 · DaVa 2.64  
+Ganador: Jekunam 22% · empate 20% · DaVa 57%  
+Total: más de 4.5 goles 47% · menos 53%  
+Hándicap DaVa: −1.5 35% · −2.5 20%  
+🔎 **Claves**  
+• Forma: Jekunam ❌✅❌❌✅ | DaVa ✅✅✅❌❌  
+• Partidos: Jekunam 1573 | DaVa 1746  
+• Liga: Champions League AFC  
+• Unibet: 1 3.10 · X 3.15 · 2 1.96 (sin margen 28%/28%/44%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.96 (+12%) · Paf España 1.96 (+12%)  
+
+## crinner vs Smetana — 07/12 · 10:48
+
+👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Gana crinner** @ **2.75** (Unibet) · prob 53% vs casas 32% · ventaja +47%
+
+- ❌ Valor: ventaja +47% (mín. 20% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 94.901 partidos)  
+Goles esperados: crinner 3.14 · Smetana 2.83  
+Ganador: crinner 53% · empate 18% · Smetana 28%  
+Total: más de 5.5 goles 55% · menos 45%  
+Hándicap crinner: −1.5 31% · −2.5 18%  
+🔎 **Claves**  
+• Forma: crinner ➖✅❌✅✅ | Smetana ➖❌❌✅❌  
+• Partidos: crinner 1403 | Smetana 1714  
+• Liga: EFL Championship  
+• Unibet: 1 2.75 · X 5.20 · 2 1.72 (sin margen 32%/17%/51%) · ventaja +47%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.75 (+47%) · Paf España 2.75 (+47%)  
 
