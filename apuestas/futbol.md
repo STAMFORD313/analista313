@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 07/12/2026 01:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Rosario Central vs Boca Juniors — 07/12 · 02:00
-
-👀 candidata · 🇦🇷 Liga Profesional · **Gana Boca Juniors** @ **2.55** (Bet365) · prob 38% vs casas 38% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.25 - 1.10)  
-1 39% · X 29% · 2 32%  
-1X 68% · X2 61% · 12 71%  
-+1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 48%  
-Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Rosario Central ✅✅✅✅➖ | Boca Juniors ✅✅✅✅➖  
-• H2H: 15 desde 2013: 4V-6E-5D · 2.1 goles/partido · +2.5 en 47%  
-• Bajas: Rosario Central: sin bajas; Boca Juniors: sin bajas  
-• Favorito de las casas: Boca Juniors @ 2.55  
+Actualizado 07/12/2026 02:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Guadalajara Chivas vs Monterrey — 07/12 · 03:07
 
