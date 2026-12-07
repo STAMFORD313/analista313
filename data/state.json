@@ -992,9 +992,6 @@
   "ucl|2026-12-09|Liverpool|FC Porto",
   "ucl|2026-12-09|PSV Eindhoven|Atlético Madrid",
   "ucl|2026-12-09|VfB Stuttgart|Lille",
-  "fc|2409062",
-  "cs2|135507",
-  "cs2|134605",
   "cs2|134606",
   "fc|2409067",
   "fc|2409449",
@@ -1994,7 +1991,10 @@
   "fc|2417547",
   "fc|2417185",
   "fc|2417410",
-  "fc|2417967"
+  "fc|2417967",
+  "fc|2417407",
+  "fc|2417186",
+  "fc|2417409"
  ],
  "signals": [
   {
@@ -2749,30 +2749,6 @@
    "result": true,
    "score": "1-3",
    "close_p": 0.5866,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "odds": 3.1,
-   "book": "Bet365",
-   "p": 0.308,
-   "implied": 0.308,
-   "edge": -0.046,
-   "key": "MEX|2026-12-04|Monterrey|Guadalajara Chivas",
-   "match": "Monterrey vs Guadalajara Chivas",
-   "pick": "Guadalajara Chivas",
-   "start": "2026-12-04T03:00:00+00:00",
-   "league": "🇲🇽 Liga MX",
-   "sport": "⚽",
-   "context": "Monterrey vs Guadalajara Chivas (🇲🇽 Liga MX). Modelo Poisson con historial desde 2005 y bajas: 1 39% X 29% 2 33%, +2.5 47%, ambos marcan 52%. Forma Monterrey ❌✅✅➖✅, Guadalajara Chivas ✅➖✅❌✅ (✅ victoria ➖ empate ❌ derrota). H2H 29 desde 2012: 10V-5E-14D · 2.8 goles/partido · +2.5 en 55%. Bajas Monterrey: ninguna. Bajas Guadalajara Chivas: ninguna.",
-   "captured": "2026-12-02T00:14",
-   "version": "79065ea",
-   "bajas": "Monterrey: sin bajas; Guadalajara Chivas: sin bajas",
-   "considered": true,
-   "placed": false,
-   "result": false,
-   "score": "0-0",
-   "clv": 0.342,
    "logged": true
   },
   {
@@ -41553,7 +41529,11 @@
    "version": "3f5b089",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "4-5",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "D",
@@ -41574,7 +41554,11 @@
    "version": "3f5b089",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "D",
@@ -41590,20 +41574,6 @@
    "start": "2026-12-07T03:02:00+00:00",
    "league": "🎮⚽ FC 27 · LaLiga 2x6",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 94.578 partidos)",
-    "Goles esperados: nicky 4.52 · rostyk 5.32",
-    "Ganador: nicky 29% · empate 14% · rostyk 58%",
-    "Total: más de 9.5 goles 52% · menos 48%",
-    "Hándicap rostyk: −1.5 41% · −2.5 29%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: nicky ❌❌❌❌✅ | rostyk ❌✅✅✅✅",
-    "• Partidos: nicky 516 | rostyk 502",
-    "• Liga: LaLiga 2x6",
-    "• Unibet: 1 3.55 · X 10.50 · 2 1.30 (sin margen 25%/8%/67%) · ventaja +43%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 10.50 (+43%) · Paf España 10.50 (+43%)"
-   ],
    "context": "EA FC Esoccer Battle nicky vs rostyk (LaLiga 2x6): goles esperados 4.52-5.32, 1X2 29%/14%/58%. Sin cuotas de casa.",
    "captured": "2026-12-07T02:58",
    "version": "53f343a",
