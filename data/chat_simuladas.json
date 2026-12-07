@@ -5330,7 +5330,9 @@
     "away": "Dinamo Zagreb",
     "txt": "Gana Dinamo Zagreb",
     "odds": 2.08,
-    "p": 0.4985
+    "p": 0.4985,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "code": null,
