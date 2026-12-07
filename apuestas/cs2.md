@@ -1,5 +1,5 @@
 # 🎮 CS2 · apuestas de valor
 
-Actualizado 07/12/2026 07:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 07/12/2026 08:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 _No hay apuestas de valor próximas en este deporte ahora mismo._

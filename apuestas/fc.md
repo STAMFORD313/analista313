@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 07/12/2026 07:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## why vs imagin — 07/12 · 07:48
-
-👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana imagin** @ **1.75** (Unibet) · prob 64% vs casas 50% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 94.735 partidos)  
-Goles esperados: why 3.69 · imagin 4.81  
-Ganador: why 22% · empate 14% · imagin 64%  
-Total: más de 8.5 goles 48% · menos 52%  
-Hándicap imagin: −1.5 44% · −2.5 31%  
-🔎 **Claves**  
-• Forma: why ✅❌❌❌❌ | imagin ❌➖✅✅✅  
-• Partidos: why 936 | imagin 603  
-• Liga: Premier League 2x6  
-• Unibet: 1 2.60 · X 5.50 · 2 1.75 (sin margen 34%/16%/50%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.75 (+12%) · Paf España 1.75 (+12%)  
-
-## cl1vlind vs v1nn — 07/12 · 07:57
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana v1nn** @ **2.23** (Unibet) · prob 49% vs casas 39% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 94.735 partidos)  
-Goles esperados: cl1vlind 3.10 · v1nn 3.56  
-Ganador: cl1vlind 33% · empate 18% · v1nn 49%  
-Total: más de 6.5 goles 50% · menos 50%  
-Hándicap v1nn: −1.5 34% · −2.5 21%  
-🔎 **Claves**  
-• Forma: cl1vlind ✅➖❌❌➖ | v1nn ✅✅➖✅✅  
-• Partidos: cl1vlind 1155 | v1nn 1150  
-• Liga: World Cup A  
-• Unibet: 1 2.17 · X 4.10 · 2 2.23 (sin margen 40%/21%/39%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.23 (+10%) · Paf España 2.23 (+10%)  
+Actualizado 07/12/2026 08:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## imagin vs Frantsuz — 07/12 · 08:06
 
@@ -58,4 +20,61 @@ Hándicap Frantsuz: −1.5 32% · −2.5 21%
 • Liga: Premier League 2x6  
 • Unibet: 1 3.55 · X 5.10 · 2 1.52 (sin margen 25%/17%/58%) · ventaja +50%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 3.55 (+50%) · Paf España 3.55 (+50%)  
+
+## A1ose vs cl1vlind — 07/12 · 08:09
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana cl1vlind** @ **2.75** (Unibet) · prob 40% vs casas 31% · ventaja +11%
+
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 94.765 partidos)  
+Goles esperados: A1ose 3.03 · cl1vlind 3.02  
+Ganador: A1ose 41% · empate 19% · cl1vlind 40%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap A1ose: −1.5 27% · −2.5 15%  
+🔎 **Claves**  
+• Forma: A1ose ➖➖❌❌❌ | cl1vlind ❌❌➖❌✅  
+• Partidos: A1ose 1498 | cl1vlind 1157  
+• Liga: World Cup A  
+• Unibet: 1 2.40 · X 2.65 · 2 2.75 (sin margen 36%/33%/31%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.75 (+11%) · Paf España 2.75 (+11%)  
+
+## v1nniePuh vs imagin — 07/12 · 08:24
+
+👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana imagin** @ **2.50** (Unibet) · prob 47% vs casas 35% · ventaja +18%
+
+- ✅ Valor: ventaja +18% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 94.765 partidos)  
+Goles esperados: v1nniePuh 4.60 · imagin 4.98  
+Ganador: v1nniePuh 38% · empate 15% · imagin 47%  
+Total: más de 9.5 goles 49% · menos 51%  
+Hándicap imagin: −1.5 36% · −2.5 24%  
+🔎 **Claves**  
+• Forma: v1nniePuh ✅✅❌✅✅ | imagin ➖✅✅✅❌  
+• Partidos: v1nniePuh 1020 | imagin 604  
+• Liga: Premier League 2x6  
+• Unibet: 1 1.77 · X 5.75 · 2 2.50 (sin margen 50%/15%/35%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.50 (+18%) · Paf España 2.50 (+18%)  
+
+## Frantsuz vs zoyir — 07/12 · 08:24
+
+👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana zoyir** @ **2.17** (Unibet) · prob 50% vs casas 40% · ventaja +8%
+
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 94.765 partidos)  
+Goles esperados: Frantsuz 3.56 · zoyir 4.09  
+Ganador: Frantsuz 34% · empate 16% · zoyir 50%  
+Total: más de 7.5 goles 50% · menos 50%  
+Hándicap zoyir: −1.5 36% · −2.5 23%  
+🔎 **Claves**  
+• Forma: Frantsuz ✅❌❌✅✅ | zoyir ➖✅❌❌✅  
+• Partidos: Frantsuz 987 | zoyir 885  
+• Liga: Premier League 2x6  
+• Unibet: 1 2.18 · X 4.35 · 2 2.17 (sin margen 40%/20%/40%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.17 (+8%) · Paf España 2.17 (+8%)  
 

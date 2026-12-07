@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 07/12/2026 07:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 07/12/2026 08:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Burgos vs Cadiz — 07/12 · 16:15
 
