@@ -253586,3 +253586,7 @@ match_id,start_time,duration,league,series_id,series_type,radiant_id,radiant,dir
 9126222762,2026-12-07T14:26:11+00:00,2496,DreamLeague Season 30,1177001.0,1.0,2586976.0,OG,7119388.0,Team Spirit,17.0,31.0,False
 9126223192,2026-12-07T14:25:01+00:00,3348,DreamLeague Season 30,1177002.0,1.0,9691969.0,Team Nemesis,9964962.0,GamerLegion,27.0,27.0,True
 9126223993,2026-12-07T14:24:59+00:00,2859,DreamLeague Season 30,1177003.0,1.0,9467224.0,Aurora Gaming,2576071.0,Yellow Submarine,22.0,27.0,False
+9126383435,2026-12-07T15:43:22+00:00,2092,DreamLeague Season 30,1177003.0,1.0,9467224.0,Aurora Gaming,2576071.0,Yellow Submarine,21.0,32.0,False
+9126392164,2026-12-07T15:38:53+00:00,2462,DreamLeague Season 30,1177001.0,1.0,2586976.0,OG,7119388.0,Team Spirit,14.0,39.0,False
+9126405817,2026-12-07T15:44:02+00:00,2596,DreamLeague Season 30,1177000.0,1.0,9640842.0,Team Tidebound,5017210.0,Team Resilience,17.0,32.0,False
+9126424695,2026-12-07T15:52:01+00:00,1904,DreamLeague Season 30,1177002.0,1.0,9964962.0,GamerLegion,9691969.0,Team Nemesis,33.0,8.0,True
