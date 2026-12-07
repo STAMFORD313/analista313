@@ -1668,4 +1668,5 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-06,Famalicao vs Academico Viseu,larga,5,0.1193,0,3,0.6223,,,0,,Menos de 4.5 córners de Academico Viseu + Menos de 13.5 faltas de Famalicao + Menos de 2.5 goles + Menos de 2.5 tarjetas de Famalicao + Menos de 8.5 tiros a puerta,11010
 2026-12-06,Famalicao vs Academico Viseu,valor,2,0.3974,0,1,0.6332,2.41,-0.043,0,,Menos de 4.5 córners de Academico Viseu + Menos de 2.5 goles,10
 2026-12-06,Arizona Cardinals vs Philadelphia Eagles,nfl,2,0.1763,1,2,0.4155,5.49,-0.032,0,,Gana Arizona Cardinals + Más de 38.5 puntos,11
-2026-12-06,Minnesota Vikings vs Carolina Panthers,nfl,2,0.1444,0,0,0.3875,6.74,-0.027,0,,Gana Carolina Panthers + Menos de 44.5 puntos,00
+2026-12-06,Minnesota Vikings vs Carolina Panthers,nfl,2,0.1444,0,0,0.3875,6.74,-0.027,0,,Gana Carolina Panthers + Menos de 44.5 puntos,0
+2026-12-07,Pittsburgh Steelers vs Houston Texans,nfl,2,0.2368,0,1,0.4775,4.05,-0.041,0,,Gana Pittsburgh Steelers + Más de 37.5 puntos,10
