@@ -1,61 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 07/12/2026 04:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 07/12/2026 04:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Hyper vs Lumix — 07/12 · 04:44
+## kkikus vs Nightxx — 07/12 · 04:59
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Lumix** @ **2.08** (Unibet) · prob 56% vs casas 42% · ventaja +15%
+👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Empate** @ **7.50** (Unibet) · prob 14% vs casas 12% · ventaja +7%
 
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 94.594 partidos)  
-Goles esperados: Hyper 2.80 · Lumix 3.48  
-Ganador: Hyper 27% · empate 17% · Lumix 55%  
-Total: más de 6.5 goles 44% · menos 56%  
-Hándicap Lumix: −1.5 37% · −2.5 23%  
-🔎 **Claves**  
-• Forma: Hyper ❌➖➖❌❌ | Lumix ✅✅✅✅✅  
-• Partidos: Hyper 959 | Lumix 1478  
-• Liga: Champions League B  
-• Unibet: 1 2.45 · X 3.80 · 2 2.08 (sin margen 35%/23%/42%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.08 (+15%) · Paf España 2.08 (+15%)  
-
-## kirman vs hrk — 07/12 · 04:50
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana kirman** @ **2.55** (Unibet) · prob 44% vs casas 34% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 94.594 partidos)  
-Goles esperados: kirman 2.91 · hrk 2.75  
-Ganador: kirman 44% · empate 20% · hrk 36%  
-Total: más de 5.5 goles 50% · menos 50%  
-Hándicap kirman: −1.5 28% · −2.5 16%  
-🔎 **Claves**  
-• Forma: kirman ✅✅➖❌✅ | hrk ❌➖✅➖✅  
-• Partidos: kirman 1049 | hrk 1205  
-• Liga: Serie A  
-• Unibet: 1 2.55 · X 4.80 · 2 1.84 (sin margen 34%/18%/48%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+12%) · Paf España 2.55 (+12%)  
-
-## rostyk vs nicky — 07/12 · 04:56
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Empate** @ **9.50** (Unibet) · prob 13% vs casas 9% · ventaja +28%
-
-- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 94.594 partidos)  
-Goles esperados: rostyk 5.38 · nicky 4.47  
-Ganador: rostyk 59% · empate 13% · nicky 28%  
-Total: más de 9.5 goles 52% · menos 48%  
-Hándicap rostyk: −1.5 42% · −2.5 30%  
+📊 **Escenarios** (Poisson por jugador, 94.616 partidos)  
+Goles esperados: kkikus 2.44 · Nightxx 4.16  
+Ganador: kkikus 17% · empate 14% · Nightxx 68%  
+Total: más de 6.5 goles 49% · menos 51%  
+Hándicap Nightxx: −1.5 53% · −2.5 37%  
 🔎 **Claves**  
-• Forma: rostyk ✅✅✅✅✅ | nicky ❌❌❌✅❌  
-• Partidos: rostyk 504 | nicky 517  
+• Forma: kkikus ❌➖❌✅❌ | Nightxx ✅❌✅➖✅  
+• Partidos: kkikus 1470 | Nightxx 1356  
+• Liga: Club World Cup  
+• Unibet: 1 4.50 · X 7.50 · 2 1.26 (sin margen 19%/12%/69%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.50 (+7%) · Paf España 7.50 (+7%)  
+
+## zaha vs nicky — 07/12 · 05:14
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Empate** @ **10.00** (Unibet) · prob 12% vs casas 9% · ventaja +16%
+
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 94.616 partidos)  
+Goles esperados: zaha 5.74 · nicky 4.06  
+Ganador: zaha 70% · empate 12% · nicky 18%  
+Total: más de 9.5 goles 52% · menos 48%  
+Hándicap zaha: −1.5 52% · −2.5 39%  
+🔎 **Claves**  
+• Forma: zaha ❌❌❌✅✅ | nicky ❌❌✅❌❌  
+• Partidos: zaha 542 | nicky 518  
 • Liga: LaLiga 2x6  
-• Unibet: 1 1.32 · X 9.50 · 2 3.50 (sin margen 66%/9%/25%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 9.50 (+28%) · Paf España 9.50 (+28%)  
+• Unibet: 1 1.25 · X 10.00 · 2 4.10 (sin margen 70%/9%/21%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 10.00 (+16%) · Paf España 10.00 (+16%)  
 

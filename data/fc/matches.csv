@@ -94593,3 +94593,25 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2417405,2026-12-07T03:04:00Z,264275,Champions League A,hrk,curuza,5.0,2.0
 2417406,2026-12-07T03:04:00Z,264275,Champions League A,kirman,Skif,5.0,2.0
 2417185,2026-12-07T03:02:00Z,264317,LaLiga 2x6,nicky,rostyk,4.0,7.0
+2417407,2026-12-07T03:16:00Z,264275,Champions League A,curuza,kirman,1.0,1.0
+2417408,2026-12-07T03:16:00Z,264275,Champions League A,Kholys,hrk,3.0,3.0
+2417409,2026-12-07T03:28:00Z,264275,Champions League A,kirman,Kholys,5.0,2.0
+2417410,2026-12-07T03:28:00Z,264275,Champions League A,Skif,curuza,3.0,2.0
+2417186,2026-12-07T03:20:00Z,264317,LaLiga 2x6,nicky,zaha,3.0,6.0
+2417187,2026-12-07T03:38:00Z,264317,LaLiga 2x6,rostyk,zaha,0.0,2.0
+2417009,2026-12-07T03:20:00Z,264255,Volta BundesLiga,Andrew,pimchik,0.0,2.0
+2417010,2026-12-07T03:20:00Z,264255,Volta BundesLiga,fantazer,Kostolom89,3.0,1.0
+2417011,2026-12-07T03:29:00Z,264255,Volta BundesLiga,Kostolom89,Andrew,4.0,1.0
+2417012,2026-12-07T03:29:00Z,264255,Volta BundesLiga,pimchik,Sheva,4.0,1.0
+2417013,2026-12-07T03:38:00Z,264255,Volta BundesLiga,Sheva,Kostolom89,4.0,3.0
+2417014,2026-12-07T03:38:00Z,264255,Volta BundesLiga,Andrew,fantazer,4.0,3.0
+2417015,2026-12-07T03:47:00Z,264255,Volta BundesLiga,fantazer,Sheva,3.0,2.0
+2417016,2026-12-07T03:47:00Z,264255,Volta BundesLiga,Kostolom89,pimchik,3.0,1.0
+2417965,2026-12-07T03:20:00Z,264308,Champions League B,Hyper,Totti,6.0,2.0
+2417966,2026-12-07T03:20:00Z,264308,Champions League B,Lumix,Pavlinho19,1.0,2.0
+2417967,2026-12-07T03:32:00Z,264308,Champions League B,Pavlinho19,Hyper,6.0,7.0
+2417968,2026-12-07T03:32:00Z,264308,Champions League B,Totti,Tesla,1.0,4.0
+2417969,2026-12-07T03:44:00Z,264308,Champions League B,Tesla,Pavlinho19,3.0,3.0
+2417970,2026-12-07T03:44:00Z,264308,Champions League B,Hyper,Lumix,4.0,3.0
+2417551,2026-12-07T03:35:00Z,264266,Club World Cup,tizzy,goldfer,5.0,1.0
+2417552,2026-12-07T03:35:00Z,264266,Club World Cup,ssstasonn,Nightxx,0.0,7.0
