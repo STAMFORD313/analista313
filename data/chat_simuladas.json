@@ -5501,7 +5501,10 @@
     "away": "Houston Texans",
     "txt": "Gana Pittsburgh Steelers",
     "odds": 2.12,
-    "p": 0.5052
+    "p": 0.5052,
+    "ok": true,
+    "por": "ganó Pittsburgh Steelers 13-10",
+    "clv": -0.005
    }
   ],
   "odds": 11.65,
