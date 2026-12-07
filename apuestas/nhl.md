@@ -1,5 +1,5 @@
 # 🏒 NHL · apuestas de valor
 
-Actualizado 07/12/2026 18:34 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 07/12/2026 19:04 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 _No hay apuestas de valor próximas en este deporte ahora mismo._

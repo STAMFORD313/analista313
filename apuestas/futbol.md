@@ -1,42 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 07/12/2026 18:34 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Viborg vs Sonderjyske — 07/12 · 19:00
-
-👀 candidata · 🇩🇰 Superliga · **Gana Viborg** @ **1.39** (Bet365) · prob 67% vs casas 67% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.90 - 1.08)  
-1 59% · X 23% · 2 18%  
-1X 82% · X2 41% · 12 77%  
-+1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 57%  
-Marcadores: 1-1 11% · 2-1 10% · 2-0 9% · 1-0 9%  
-🔎 **Claves**  
-• Forma: Viborg ❌✅✅➖✅ | Sonderjyske ❌❌➖❌➖  
-• H2H: 21 desde 2013: 7V-9E-5D · 2.6 goles/partido · +2.5 en 52%  
-• Bajas: Viborg: sin bajas; Sonderjyske: sin bajas  
-• Favorito de las casas: Viborg @ 1.39  
-
-## Wisla Plock vs Slask Wroclaw — 07/12 · 19:00
-
-👀 candidata · 🇵🇱 Ekstraklasa · **Gana Wisla Plock** @ **1.85** (Bet365) · prob 50% vs casas 50% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.19 - 1.02)  
-1 42% · X 29% · 2 30%  
-1X 70% · X2 58% · 12 71%  
-+1.5 65% · +2.5 38% · +3.5 18% · Ambos marcan 45%  
-Marcadores: 1-1 14% · 1-0 12% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Wisla Plock ❌➖❌❌❌ | Slask Wroclaw ✅❌➖✅❌  
-• H2H: 16 desde 2016: 4V-4E-8D · 2.6 goles/partido · +2.5 en 62%  
-• Bajas: Wisla Plock: sin bajas; Slask Wroclaw: sin bajas  
-• Favorito de las casas: Wisla Plock @ 1.85  
+Actualizado 07/12/2026 19:04 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Rodez vs Reims — 07/12 · 20:45
 
