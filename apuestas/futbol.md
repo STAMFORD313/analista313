@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 07/12/2026 19:34 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 07/12/2026 20:05 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Rodez vs Reims — 07/12 · 20:45
 
