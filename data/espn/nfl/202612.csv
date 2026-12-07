@@ -1,4 +1,5 @@
 id,date,event,home,away,hs,as,res
+401873096,2026-12-04T01:15Z,Kansas City Chiefs at Los Angeles Rams,Los Angeles Rams,Kansas City Chiefs,10,17,0.0
 401873098,2026-12-06T18:00Z,Detroit Lions at Atlanta Falcons,Atlanta Falcons,Detroit Lions,12,20,0.0
 401873100,2026-12-06T18:00Z,Jacksonville Jaguars at Chicago Bears,Chicago Bears,Jacksonville Jaguars,27,9,1.0
 401873097,2026-12-06T18:00Z,Cincinnati Bengals at Cleveland Browns,Cleveland Browns,Cincinnati Bengals,27,10,1.0
@@ -11,4 +12,3 @@ id,date,event,home,away,hs,as,res
 401873106,2026-12-06T21:25Z,Carolina Panthers at Minnesota Vikings,Minnesota Vikings,Carolina Panthers,30,17,1.0
 401873105,2026-12-06T21:25Z,Buffalo Bills at New England Patriots,New England Patriots,Buffalo Bills,26,24,1.0
 401873107,2026-12-07T01:20Z,Houston Texans at Pittsburgh Steelers,Pittsburgh Steelers,Houston Texans,13,10,1.0
-401873096,2026-12-04T01:15Z,Kansas City Chiefs at Los Angeles Rams,Los Angeles Rams,Kansas City Chiefs,10,17,0.0
