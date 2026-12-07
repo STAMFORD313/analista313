@@ -9681,3 +9681,247 @@ fecha,deporte,mercado,p,implied,odds,edge,gano,retorno,clv,apostada,ia,ia_aposta
 2026-12-06,🎮⚽,H,0.301,0.234,3.75,0.13,0,0.0,,0,,,2026-12-06T22:56,1f9ebf3,,Unibet
 2026-12-06,🎮⚽,A,0.406,0.331,2.65,0.075,0,0.0,,0,,,2026-12-06T22:56,1f9ebf3,,Unibet
 2026-12-06,🎮⚽,A,0.258,0.202,4.35,0.123,0,0.0,,0,,,2026-12-06T23:27,d7772c0,,Unibet
+2026-12-06,🏈,over,0.492,0.492,1.943,-0.043,1,1.943,,0,,,2026-12-04T00:31,07ed47f,"Denver Broncos: 3 fuera, 22 duda (RJ Harvey, Sai'vion Jones, Caleb Lohner); Miami Dolphins: 3 fuera, 22 duda (Ronnie Harrison Jr., Malik Washington, Malik Willis)",DraftKings
+2026-12-06,🏈,sph,0.505,0.505,1.893,-0.043,1,1.893,,0,,,2026-12-04T00:31,07ed47f,"Denver Broncos: 3 fuera, 22 duda (RJ Harvey, Sai'vion Jones, Caleb Lohner); Miami Dolphins: 3 fuera, 22 duda (Ronnie Harrison Jr., Malik Washington, Malik Willis)",DraftKings
+2026-12-06,🏈,home,0.896,0.896,1.072,-0.04,1,1.072,-0.029,0,,,2026-12-04T00:31,07ed47f,"Denver Broncos: 3 fuera, 22 duda (RJ Harvey, Sai'vion Jones, Caleb Lohner); Miami Dolphins: 3 fuera, 22 duda (Ronnie Harrison Jr., Malik Washington, Malik Willis)",DraftKings
+2026-12-06,🏈,over,0.488,0.488,1.962,-0.043,1,1.962,,0,,,2026-12-04T00:31,07ed47f,"Arizona Cardinals: 2 fuera, 23 duda (Jeremiyah Love, Cody Simon); Philadelphia Eagles: 1 fuera, 24 duda (Tank Bigsby)",DraftKings
+2026-12-06,🏈,sph,0.5,0.5,1.909,-0.045,1,1.909,,0,,,2026-12-04T00:31,07ed47f,"Arizona Cardinals: 2 fuera, 23 duda (Jeremiyah Love, Cody Simon); Philadelphia Eagles: 1 fuera, 24 duda (Tank Bigsby)",DraftKings
+2026-12-06,🏈,home,0.343,0.343,2.8,-0.039,1,2.8,-0.053,0,,,2026-12-04T00:31,07ed47f,"Arizona Cardinals: 2 fuera, 23 duda (Jeremiyah Love, Cody Simon); Philadelphia Eagles: 1 fuera, 24 duda (Tank Bigsby)",DraftKings
+2026-12-06,⚽,corners_a_o,0.688,0.705,1.3,-0.105,1,1.3,,0,,,2026-12-05T11:45,2ac8410,"Heerenveen: sin bajas; Cambuur: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_a_u,0.483,0.452,2.04,-0.015,0,0.0,,0,,,2026-12-05T11:45,2ac8410,"Heerenveen: sin bajas; Cambuur: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_h_o,0.454,0.424,2.17,-0.014,1,2.17,,0,,,2026-12-05T11:45,2ac8410,"Heerenveen: sin bajas; Cambuur: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_h_u,0.744,0.76,1.2,-0.107,1,1.2,,0,,,2026-12-05T11:45,2ac8410,"Heerenveen: sin bajas; Cambuur: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_t_o,0.683,0.666,1.38,-0.057,1,1.38,,0,,,2026-12-05T11:45,2ac8410,"Heerenveen: sin bajas; Cambuur: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_t_u,0.801,0.788,1.16,-0.071,0,0.0,,0,,,2026-12-05T11:45,2ac8410,"Heerenveen: sin bajas; Cambuur: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_h_o,0.799,0.775,1.19,-0.049,1,1.19,,0,,,2026-12-05T11:45,2ac8410,"Genoa: 3 fuera, 2 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Torino: 1 fuera, 3 duda (Franco Israel)",Unibet
+2026-12-06,⚽,corners_h_u,0.733,0.732,1.26,-0.076,1,1.26,,0,,,2026-12-05T11:45,2ac8410,"Genoa: 3 fuera, 2 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Torino: 1 fuera, 3 duda (Franco Israel)",Unibet
+2026-12-06,⚽,corners_a_o,0.854,0.842,1.08,-0.077,1,1.08,,0,,,2026-12-05T11:45,2ac8410,"Genoa: 3 fuera, 2 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Torino: 1 fuera, 3 duda (Franco Israel)",Unibet
+2026-12-06,⚽,corners_a_u,0.894,0.868,1.06,-0.052,1,1.06,,0,,,2026-12-05T11:45,2ac8410,"Genoa: 3 fuera, 2 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Torino: 1 fuera, 3 duda (Franco Israel)",Unibet
+2026-12-06,⚽,corners_t_o,0.762,0.745,1.23,-0.063,1,1.23,,0,,,2026-12-05T11:45,2ac8410,"Genoa: 3 fuera, 2 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Torino: 1 fuera, 3 duda (Franco Israel)",Unibet
+2026-12-06,⚽,corners_t_u,0.845,0.828,1.1,-0.071,1,1.1,,0,,,2026-12-05T11:45,2ac8410,"Genoa: 3 fuera, 2 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Torino: 1 fuera, 3 duda (Franco Israel)",Unibet
+2026-12-06,⚽,corners_t_o,0.695,0.679,1.35,-0.061,1,1.35,,0,,,2026-12-05T12:14,8d41aef,"Burnley: 0 fuera, 1 duda; Preston: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_t_u,0.714,0.705,1.3,-0.072,1,1.3,,0,,,2026-12-05T12:14,8d41aef,"Burnley: 0 fuera, 1 duda; Preston: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_a_o,0.679,0.713,1.29,-0.124,1,1.29,,0,,,2026-12-05T12:14,8d41aef,"Burnley: 0 fuera, 1 duda; Preston: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_a_u,0.321,0.287,3.2,0.028,0,0.0,,0,,,2026-12-05T12:14,8d41aef,"Burnley: 0 fuera, 1 duda; Preston: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_h_o,0.368,0.333,2.75,0.012,0,0.0,,0,,,2026-12-05T12:14,8d41aef,"Burnley: 0 fuera, 1 duda; Preston: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_h_u,0.632,0.667,1.37,-0.134,1,1.37,,0,,,2026-12-05T12:14,8d41aef,"Burnley: 0 fuera, 1 duda; Preston: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_a_o,0.546,0.559,1.64,-0.105,1,1.64,,0,,,2026-12-05T12:47,940ce02,"Darmstadt: 0 fuera, 1 duda; Braunschweig: 1 fuera, 2 duda (Andi Hoti)",Unibet
+2026-12-06,⚽,corners_a_u,0.705,0.679,1.35,-0.048,0,0.0,,0,,,2026-12-05T12:47,940ce02,"Darmstadt: 0 fuera, 1 duda; Braunschweig: 1 fuera, 2 duda (Andi Hoti)",Unibet
+2026-12-06,⚽,corners_t_o,0.606,0.61,1.5,-0.09,0,0.0,,0,,,2026-12-05T12:47,940ce02,"Darmstadt: 0 fuera, 1 duda; Braunschweig: 1 fuera, 2 duda (Andi Hoti)",Unibet
+2026-12-06,⚽,corners_t_u,0.697,0.673,1.36,-0.052,1,1.36,,0,,,2026-12-05T12:47,940ce02,"Darmstadt: 0 fuera, 1 duda; Braunschweig: 1 fuera, 2 duda (Andi Hoti)",Unibet
+2026-12-06,⚽,corners_h_o,0.592,0.584,1.57,-0.071,0,0.0,,0,,,2026-12-05T12:47,940ce02,"Darmstadt: 0 fuera, 1 duda; Braunschweig: 1 fuera, 2 duda (Andi Hoti)",Unibet
+2026-12-06,⚽,corners_h_u,0.659,0.651,1.41,-0.071,1,1.41,,0,,,2026-12-05T12:47,940ce02,"Darmstadt: 0 fuera, 1 duda; Braunschweig: 1 fuera, 2 duda (Andi Hoti)",Unibet
+2026-12-06,⚽,corners_h_o,0.529,0.507,1.81,-0.042,1,1.81,,0,,,2026-12-05T12:47,940ce02,"St Pauli: 2 fuera, 0 duda (Joel Chima Fujita, Louis Oppie); Heidenheim: 0 fuera, 2 duda",Unibet
+2026-12-06,⚽,corners_h_u,0.589,0.604,1.52,-0.104,0,0.0,,0,,,2026-12-05T12:47,940ce02,"St Pauli: 2 fuera, 0 duda (Joel Chima Fujita, Louis Oppie); Heidenheim: 0 fuera, 2 duda",Unibet
+2026-12-06,⚽,corners_a_o,0.629,0.625,1.47,-0.076,1,1.47,,0,,,2026-12-05T12:47,940ce02,"St Pauli: 2 fuera, 0 duda (Joel Chima Fujita, Louis Oppie); Heidenheim: 0 fuera, 2 duda",Unibet
+2026-12-06,⚽,corners_a_u,0.658,0.647,1.42,-0.066,0,0.0,,0,,,2026-12-05T12:47,940ce02,"St Pauli: 2 fuera, 0 duda (Joel Chima Fujita, Louis Oppie); Heidenheim: 0 fuera, 2 duda",Unibet
+2026-12-06,⚽,corners_t_o,0.716,0.689,1.33,-0.048,1,1.33,,0,,,2026-12-05T12:47,940ce02,"St Pauli: 2 fuera, 0 duda (Joel Chima Fujita, Louis Oppie); Heidenheim: 0 fuera, 2 duda",Unibet
+2026-12-06,⚽,corners_t_u,0.596,0.604,1.52,-0.094,0,0.0,,0,,,2026-12-05T12:47,940ce02,"St Pauli: 2 fuera, 0 duda (Joel Chima Fujita, Louis Oppie); Heidenheim: 0 fuera, 2 duda",Unibet
+2026-12-06,⚽,corners_a_o,0.611,0.651,1.41,-0.138,1,1.41,,0,,,2026-12-05T12:47,940ce02,"Wolfsburg: 4 fuera, 1 duda (Vini Souza, Cleiton Santos, Aster Vranckx); Magdeburg: 0 fuera, 3 duda",Unibet
+2026-12-06,⚽,corners_a_u,0.389,0.349,2.63,0.022,0,0.0,,0,,,2026-12-05T12:47,940ce02,"Wolfsburg: 4 fuera, 1 duda (Vini Souza, Cleiton Santos, Aster Vranckx); Magdeburg: 0 fuera, 3 duda",Unibet
+2026-12-06,⚽,corners_t_o,0.626,0.608,1.5,-0.061,1,1.5,,0,,,2026-12-05T12:47,940ce02,"Wolfsburg: 4 fuera, 1 duda (Vini Souza, Cleiton Santos, Aster Vranckx); Magdeburg: 0 fuera, 3 duda",Unibet
+2026-12-06,⚽,corners_t_u,0.681,0.681,1.35,-0.08,0,0.0,,0,,,2026-12-05T12:47,940ce02,"Wolfsburg: 4 fuera, 1 duda (Vini Souza, Cleiton Santos, Aster Vranckx); Magdeburg: 0 fuera, 3 duda",Unibet
+2026-12-06,⚽,corners_h_o,0.435,0.385,2.38,0.035,0,0.0,,0,,,2026-12-05T12:47,940ce02,"Wolfsburg: 4 fuera, 1 duda (Vini Souza, Cleiton Santos, Aster Vranckx); Magdeburg: 0 fuera, 3 duda",Unibet
+2026-12-06,⚽,corners_h_u,0.565,0.615,1.49,-0.158,1,1.49,,0,,,2026-12-05T12:47,940ce02,"Wolfsburg: 4 fuera, 1 duda (Vini Souza, Cleiton Santos, Aster Vranckx); Magdeburg: 0 fuera, 3 duda",Unibet
+2026-12-06,⚽,corners_t_o,0.381,0.345,2.6,-0.01,1,2.6,,0,,,2026-12-05T13:17,ceec672,Kalamata: sin bajas; Levadeiakos: sin bajas,Unibet
+2026-12-06,⚽,corners_t_u,0.619,0.655,1.37,-0.152,0,0.0,,0,,,2026-12-05T13:17,ceec672,Kalamata: sin bajas; Levadeiakos: sin bajas,Unibet
+2026-12-06,⚽,corners_h_o,0.483,0.467,1.92,-0.072,0,0.0,,0,,,2026-12-05T13:17,ceec672,Kalamata: sin bajas; Levadeiakos: sin bajas,Unibet
+2026-12-06,⚽,corners_h_u,0.517,0.533,1.68,-0.132,1,1.68,,0,,,2026-12-05T13:17,ceec672,Kalamata: sin bajas; Levadeiakos: sin bajas,Unibet
+2026-12-06,⚽,corners_a_o,0.52,0.472,1.9,-0.012,1,1.9,,0,,,2026-12-05T13:17,ceec672,Kalamata: sin bajas; Levadeiakos: sin bajas,Unibet
+2026-12-06,⚽,corners_a_u,0.48,0.528,1.7,-0.184,0,0.0,,0,,,2026-12-05T13:17,ceec672,Kalamata: sin bajas; Levadeiakos: sin bajas,Unibet
+2026-12-06,⚽,corners_a_o,0.82,0.824,1.11,-0.089,1,1.11,,0,,,2026-12-05T13:17,ceec672,"Osasuna: 2 fuera, 3 duda (Alejandro Catena, Iker Munoz); Elche: 1 fuera, 2 duda (Adam Boayar)",Unibet
+2026-12-06,⚽,corners_a_u,0.346,0.321,2.85,-0.014,0,0.0,,0,,,2026-12-05T13:17,ceec672,"Osasuna: 2 fuera, 3 duda (Alejandro Catena, Iker Munoz); Elche: 1 fuera, 2 duda (Adam Boayar)",Unibet
+2026-12-06,⚽,corners_t_o,0.759,0.745,1.23,-0.067,1,1.23,,0,,,2026-12-05T13:17,ceec672,"Osasuna: 2 fuera, 3 duda (Alejandro Catena, Iker Munoz); Elche: 1 fuera, 2 duda (Adam Boayar)",Unibet
+2026-12-06,⚽,corners_t_u,0.781,0.765,1.2,-0.063,0,0.0,,0,,,2026-12-05T13:17,ceec672,"Osasuna: 2 fuera, 3 duda (Alejandro Catena, Iker Munoz); Elche: 1 fuera, 2 duda (Adam Boayar)",Unibet
+2026-12-06,⚽,corners_h_o,0.426,0.399,2.3,-0.021,0,0.0,,0,,,2026-12-05T13:17,ceec672,"Osasuna: 2 fuera, 3 duda (Alejandro Catena, Iker Munoz); Elche: 1 fuera, 2 duda (Adam Boayar)",Unibet
+2026-12-06,⚽,corners_h_u,0.851,0.851,1.07,-0.089,1,1.07,,0,,,2026-12-05T13:17,ceec672,"Osasuna: 2 fuera, 3 duda (Alejandro Catena, Iker Munoz); Elche: 1 fuera, 2 duda (Adam Boayar)",Unibet
+2026-12-06,⚽,corners_t_o,0.688,0.677,1.36,-0.065,1,1.36,,0,,,2026-12-05T13:17,ceec672,"Besiktas: sin bajas; Samsunspor: 0 fuera, 2 duda",Unibet
+2026-12-06,⚽,corners_t_u,0.717,0.698,1.32,-0.053,0,0.0,,0,,,2026-12-05T13:17,ceec672,"Besiktas: sin bajas; Samsunspor: 0 fuera, 2 duda",Unibet
+2026-12-06,⚽,corners_a_o,0.611,0.601,1.53,-0.065,0,0.0,,0,,,2026-12-05T13:17,ceec672,"Besiktas: sin bajas; Samsunspor: 0 fuera, 2 duda",Unibet
+2026-12-06,⚽,corners_a_u,0.572,0.572,1.6,-0.085,1,1.6,,0,,,2026-12-05T13:17,ceec672,"Besiktas: sin bajas; Samsunspor: 0 fuera, 2 duda",Unibet
+2026-12-06,⚽,corners_h_o,0.64,0.641,1.43,-0.085,1,1.43,,0,,,2026-12-05T13:17,ceec672,"Besiktas: sin bajas; Samsunspor: 0 fuera, 2 duda",Unibet
+2026-12-06,⚽,corners_h_u,0.681,0.666,1.38,-0.06,0,0.0,,0,,,2026-12-05T13:17,ceec672,"Besiktas: sin bajas; Samsunspor: 0 fuera, 2 duda",Unibet
+2026-12-06,⚽,corners_a_o,0.642,0.627,1.46,-0.062,1,1.46,,0,,,2026-12-05T13:17,ceec672,"Genclerbirligi: 2 fuera, 5 duda (Dimitrios Goutas, Kevin Rodrigues); Eyupspor: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_a_u,0.689,0.684,1.34,-0.077,1,1.34,,0,,,2026-12-05T13:17,ceec672,"Genclerbirligi: 2 fuera, 5 duda (Dimitrios Goutas, Kevin Rodrigues); Eyupspor: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_t_o,0.416,0.381,2.4,-0.001,1,2.4,,0,,,2026-12-05T13:17,ceec672,"Genclerbirligi: 2 fuera, 5 duda (Dimitrios Goutas, Kevin Rodrigues); Eyupspor: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_t_u,0.681,0.705,1.3,-0.115,0,0.0,,0,,,2026-12-05T13:17,ceec672,"Genclerbirligi: 2 fuera, 5 duda (Dimitrios Goutas, Kevin Rodrigues); Eyupspor: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_h_o,0.439,0.403,2.28,-0.0,1,2.28,,0,,,2026-12-05T13:17,ceec672,"Genclerbirligi: 2 fuera, 5 duda (Dimitrios Goutas, Kevin Rodrigues); Eyupspor: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_h_u,0.561,0.597,1.54,-0.135,0,0.0,,0,,,2026-12-05T13:17,ceec672,"Genclerbirligi: 2 fuera, 5 duda (Dimitrios Goutas, Kevin Rodrigues); Eyupspor: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_h_u,0.78,0.775,1.19,-0.072,0,0.0,,0,,,2026-12-05T13:45,8afc7d5,"Ajax: 1 fuera, 4 duda (Anton Gaaei); Utrecht: 4 fuera, 3 duda (Dani de Wit, Victor Jensen, Noah Ohio)",Unibet
+2026-12-06,⚽,corners_h_o,0.624,0.613,1.5,-0.065,1,1.5,,0,,,2026-12-05T13:45,8afc7d5,"Ajax: 1 fuera, 4 duda (Anton Gaaei); Utrecht: 4 fuera, 3 duda (Dani de Wit, Victor Jensen, Noah Ohio)",Unibet
+2026-12-06,⚽,corners_t_o,0.684,0.666,1.38,-0.056,1,1.38,,0,,,2026-12-05T13:45,8afc7d5,"Ajax: 1 fuera, 4 duda (Anton Gaaei); Utrecht: 4 fuera, 3 duda (Dani de Wit, Victor Jensen, Noah Ohio)",Unibet
+2026-12-06,⚽,corners_t_u,0.8,0.788,1.16,-0.072,0,0.0,,0,,,2026-12-05T13:45,8afc7d5,"Ajax: 1 fuera, 4 duda (Anton Gaaei); Utrecht: 4 fuera, 3 duda (Dani de Wit, Victor Jensen, Noah Ohio)",Unibet
+2026-12-06,⚽,corners_a_u,0.817,0.801,1.14,-0.068,1,1.14,,0,,,2026-12-05T13:45,8afc7d5,"Ajax: 1 fuera, 4 duda (Anton Gaaei); Utrecht: 4 fuera, 3 duda (Dani de Wit, Victor Jensen, Noah Ohio)",Unibet
+2026-12-06,⚽,corners_a_o,0.807,0.793,1.15,-0.072,1,1.15,,0,,,2026-12-05T13:45,8afc7d5,"Ajax: 1 fuera, 4 duda (Anton Gaaei); Utrecht: 4 fuera, 3 duda (Dani de Wit, Victor Jensen, Noah Ohio)",Unibet
+2026-12-06,⚽,corners_a_o,0.778,0.768,1.19,-0.074,1,1.19,,0,,,2026-12-05T13:45,8afc7d5,"Go Ahead Eagles: 1 fuera, 2 duda (Pim Saathof); Twente: 0 fuera, 4 duda",Unibet
+2026-12-06,⚽,corners_a_u,0.788,0.777,1.18,-0.071,1,1.18,,0,,,2026-12-05T13:45,8afc7d5,"Go Ahead Eagles: 1 fuera, 2 duda (Pim Saathof); Twente: 0 fuera, 4 duda",Unibet
+2026-12-06,⚽,corners_h_o,0.331,0.292,3.15,0.044,1,3.15,,0,,,2026-12-05T13:45,8afc7d5,"Go Ahead Eagles: 1 fuera, 2 duda (Pim Saathof); Twente: 0 fuera, 4 duda",Unibet
+2026-12-06,⚽,corners_h_u,0.774,0.801,1.14,-0.117,0,0.0,,0,,,2026-12-05T13:45,8afc7d5,"Go Ahead Eagles: 1 fuera, 2 duda (Pim Saathof); Twente: 0 fuera, 4 duda",Unibet
+2026-12-06,⚽,corners_t_o,0.492,0.454,2.02,-0.006,1,2.02,,0,,,2026-12-05T13:45,8afc7d5,"Go Ahead Eagles: 1 fuera, 2 duda (Pim Saathof); Twente: 0 fuera, 4 duda",Unibet
+2026-12-06,⚽,corners_t_u,0.781,0.793,1.15,-0.102,1,1.15,,0,,,2026-12-05T13:45,8afc7d5,"Go Ahead Eagles: 1 fuera, 2 duda (Pim Saathof); Twente: 0 fuera, 4 duda",Unibet
+2026-12-06,⚽,corners_a_u,0.843,0.831,1.1,-0.072,1,1.1,,0,,,2026-12-05T14:15,3e08317,"Everton: 1 fuera, 0 duda (James Tarkowski); Fulham: 2 fuera, 1 duda (Joachim Andersen, Benjamin Lecomte)",Unibet
+2026-12-06,⚽,corners_a_o,0.891,0.868,1.06,-0.056,1,1.06,,0,,,2026-12-05T14:15,3e08317,"Everton: 1 fuera, 0 duda (James Tarkowski); Fulham: 2 fuera, 1 duda (Joachim Andersen, Benjamin Lecomte)",Unibet
+2026-12-06,⚽,corners_h_o,0.822,0.808,1.14,-0.063,1,1.14,,0,,,2026-12-05T14:15,3e08317,"Everton: 1 fuera, 0 duda (James Tarkowski); Fulham: 2 fuera, 1 duda (Joachim Andersen, Benjamin Lecomte)",Unibet
+2026-12-06,⚽,corners_h_u,0.859,0.841,1.09,-0.064,0,0.0,,0,,,2026-12-05T14:15,3e08317,"Everton: 1 fuera, 0 duda (James Tarkowski); Fulham: 2 fuera, 1 duda (Joachim Andersen, Benjamin Lecomte)",Unibet
+2026-12-06,⚽,corners_t_o,0.638,0.631,1.46,-0.069,1,1.46,,0,,,2026-12-05T14:15,3e08317,"Everton: 1 fuera, 0 duda (James Tarkowski); Fulham: 2 fuera, 1 duda (Joachim Andersen, Benjamin Lecomte)",Unibet
+2026-12-06,⚽,corners_t_u,0.838,0.821,1.11,-0.069,0,0.0,,0,,,2026-12-05T14:15,3e08317,"Everton: 1 fuera, 0 duda (James Tarkowski); Fulham: 2 fuera, 1 duda (Joachim Andersen, Benjamin Lecomte)",Unibet
+2026-12-06,⚽,corners_t_u,0.787,0.781,1.18,-0.071,0,0.0,,0,,,2026-12-05T14:15,3e08317,"Newcastle: 2 fuera, 2 duda (Joelinton, Ewen Jaouen); Sunderland: 5 fuera, 3 duda (Thomas Meunier, Granit Xhaka, Daniel Ballard)",Unibet
+2026-12-06,⚽,corners_t_o,0.615,0.595,1.55,-0.046,1,1.55,,0,,,2026-12-05T14:15,3e08317,"Newcastle: 2 fuera, 2 duda (Joelinton, Ewen Jaouen); Sunderland: 5 fuera, 3 duda (Thomas Meunier, Granit Xhaka, Daniel Ballard)",Unibet
+2026-12-06,⚽,corners_h_o,0.389,0.371,2.48,-0.036,1,2.48,,0,,,2026-12-05T14:15,3e08317,"Newcastle: 2 fuera, 2 duda (Joelinton, Ewen Jaouen); Sunderland: 5 fuera, 3 duda (Thomas Meunier, Granit Xhaka, Daniel Ballard)",Unibet
+2026-12-06,⚽,corners_h_u,0.853,0.846,1.09,-0.07,0,0.0,,0,,,2026-12-05T14:15,3e08317,"Newcastle: 2 fuera, 2 duda (Joelinton, Ewen Jaouen); Sunderland: 5 fuera, 3 duda (Thomas Meunier, Granit Xhaka, Daniel Ballard)",Unibet
+2026-12-06,⚽,corners_a_u,0.784,0.765,1.2,-0.06,1,1.2,,0,,,2026-12-05T14:15,3e08317,"Newcastle: 2 fuera, 2 duda (Joelinton, Ewen Jaouen); Sunderland: 5 fuera, 3 duda (Thomas Meunier, Granit Xhaka, Daniel Ballard)",Unibet
+2026-12-06,⚽,corners_a_o,0.832,0.821,1.11,-0.076,0,0.0,,0,,,2026-12-05T14:15,3e08317,"Newcastle: 2 fuera, 2 duda (Joelinton, Ewen Jaouen); Sunderland: 5 fuera, 3 duda (Thomas Meunier, Granit Xhaka, Daniel Ballard)",Unibet
+2026-12-06,⚽,corners_t_o,0.71,0.689,1.33,-0.056,1,1.33,,0,,,2026-12-05T14:15,3e08317,"Troyes: 0 fuera, 1 duda; Lyon: 1 fuera, 6 duda (Keito Nakamura)",Unibet
+2026-12-06,⚽,corners_t_u,0.803,0.795,1.16,-0.069,1,1.16,,0,,,2026-12-05T14:15,3e08317,"Troyes: 0 fuera, 1 duda; Lyon: 1 fuera, 6 duda (Keito Nakamura)",Unibet
+2026-12-06,⚽,corners_h_o,0.363,0.327,2.8,0.016,1,2.8,,0,,,2026-12-05T14:15,3e08317,"Troyes: 0 fuera, 1 duda; Lyon: 1 fuera, 6 duda (Keito Nakamura)",Unibet
+2026-12-06,⚽,corners_h_u,0.747,0.771,1.19,-0.111,0,0.0,,0,,,2026-12-05T14:15,3e08317,"Troyes: 0 fuera, 1 duda; Lyon: 1 fuera, 6 duda (Keito Nakamura)",Unibet
+2026-12-06,⚽,corners_a_o,0.78,0.784,1.17,-0.087,0,0.0,,0,,,2026-12-05T14:15,3e08317,"Troyes: 0 fuera, 1 duda; Lyon: 1 fuera, 6 duda (Keito Nakamura)",Unibet
+2026-12-06,⚽,corners_a_u,0.52,0.495,1.86,-0.034,1,1.86,,0,,,2026-12-05T14:15,3e08317,"Troyes: 0 fuera, 1 duda; Lyon: 1 fuera, 6 duda (Keito Nakamura)",Unibet
+2026-12-06,⚽,corners_t_o,0.653,0.631,1.42,-0.073,1,1.42,,0,,,2026-12-05T14:15,3e08317,Asteras Tripolis: sin bajas; Kifisia: sin bajas,Unibet
+2026-12-06,⚽,corners_t_u,0.58,0.585,1.53,-0.113,1,1.53,,0,,,2026-12-05T14:15,3e08317,Asteras Tripolis: sin bajas; Kifisia: sin bajas,Unibet
+2026-12-06,⚽,corners_a_o,0.514,0.528,1.7,-0.127,1,1.7,,0,,,2026-12-05T14:15,3e08317,Asteras Tripolis: sin bajas; Kifisia: sin bajas,Unibet
+2026-12-06,⚽,corners_a_u,0.64,0.615,1.46,-0.066,1,1.46,,0,,,2026-12-05T14:15,3e08317,Asteras Tripolis: sin bajas; Kifisia: sin bajas,Unibet
+2026-12-06,⚽,corners_h_o,0.538,0.507,1.77,-0.048,1,1.77,,0,,,2026-12-05T14:15,3e08317,Asteras Tripolis: sin bajas; Kifisia: sin bajas,Unibet
+2026-12-06,⚽,corners_h_u,0.594,0.615,1.46,-0.133,1,1.46,,0,,,2026-12-05T14:15,3e08317,Asteras Tripolis: sin bajas; Kifisia: sin bajas,Unibet
+2026-12-06,⚽,corners_t_o,0.803,0.814,1.12,-0.101,1,1.12,,0,,,2026-12-05T14:15,3e08317,"Lazio: 5 fuera, 3 duda (Kenneth Taylor, Nuno Tavares, Nuno Tavares); Atalanta: 1 fuera, 3 duda (Isak Hien)",Unibet
+2026-12-06,⚽,corners_t_u,0.406,0.369,2.5,0.015,0,0.0,,0,,,2026-12-05T14:15,3e08317,"Lazio: 5 fuera, 3 duda (Kenneth Taylor, Nuno Tavares, Nuno Tavares); Atalanta: 1 fuera, 3 duda (Isak Hien)",Unibet
+2026-12-06,⚽,corners_h_o,0.736,0.73,1.26,-0.072,1,1.26,,0,,,2026-12-05T14:15,3e08317,"Lazio: 5 fuera, 3 duda (Kenneth Taylor, Nuno Tavares, Nuno Tavares); Atalanta: 1 fuera, 3 duda (Isak Hien)",Unibet
+2026-12-06,⚽,corners_h_u,0.655,0.645,1.43,-0.064,0,0.0,,0,,,2026-12-05T14:15,3e08317,"Lazio: 5 fuera, 3 duda (Kenneth Taylor, Nuno Tavares, Nuno Tavares); Atalanta: 1 fuera, 3 duda (Isak Hien)",Unibet
+2026-12-06,⚽,corners_a_o,0.843,0.854,1.07,-0.098,1,1.07,,0,,,2026-12-05T14:15,3e08317,"Lazio: 5 fuera, 3 duda (Kenneth Taylor, Nuno Tavares, Nuno Tavares); Atalanta: 1 fuera, 3 duda (Isak Hien)",Unibet
+2026-12-06,⚽,corners_a_u,0.31,0.273,3.35,0.039,0,0.0,,0,,,2026-12-05T14:15,3e08317,"Lazio: 5 fuera, 3 duda (Kenneth Taylor, Nuno Tavares, Nuno Tavares); Atalanta: 1 fuera, 3 duda (Isak Hien)",Unibet
+2026-12-06,⚽,corners_t_o,0.559,0.568,1.58,-0.117,0,0.0,,0,,,2026-12-05T14:15,3e08317,"Avellino: 3 fuera, 1 duda (Luca Di Maggio, Andrea Favilli, Antony Iannarilli); Sudtirol: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_t_u,0.655,0.623,1.44,-0.056,1,1.44,,0,,,2026-12-05T14:15,3e08317,"Avellino: 3 fuera, 1 duda (Luca Di Maggio, Andrea Favilli, Antony Iannarilli); Sudtirol: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_h_o,0.608,0.606,1.48,-0.1,0,0.0,,0,,,2026-12-05T14:15,3e08317,"Avellino: 3 fuera, 1 duda (Luca Di Maggio, Andrea Favilli, Antony Iannarilli); Sudtirol: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_h_u,0.522,0.514,1.75,-0.087,1,1.75,,0,,,2026-12-05T14:15,3e08317,"Avellino: 3 fuera, 1 duda (Luca Di Maggio, Andrea Favilli, Antony Iannarilli); Sudtirol: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_a_o,0.462,0.485,1.85,-0.144,0,0.0,,0,,,2026-12-05T14:15,3e08317,"Avellino: 3 fuera, 1 duda (Luca Di Maggio, Andrea Favilli, Antony Iannarilli); Sudtirol: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_a_u,0.688,0.655,1.37,-0.058,1,1.37,,0,,,2026-12-05T14:15,3e08317,"Avellino: 3 fuera, 1 duda (Luca Di Maggio, Andrea Favilli, Antony Iannarilli); Sudtirol: 0 fuera, 1 duda",Unibet
+2026-12-06,⚽,corners_h_o,0.475,0.485,1.85,-0.122,0,0.0,,0,,,2026-12-05T14:15,3e08317,"Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti); Catanzaro: sin bajas",Unibet
+2026-12-06,⚽,corners_h_u,0.644,0.627,1.43,-0.079,1,1.43,,0,,,2026-12-05T14:15,3e08317,"Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti); Catanzaro: sin bajas",Unibet
+2026-12-06,⚽,corners_a_o,0.49,0.493,1.82,-0.107,1,1.82,,0,,,2026-12-05T14:15,3e08317,"Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti); Catanzaro: sin bajas",Unibet
+2026-12-06,⚽,corners_a_u,0.51,0.507,1.77,-0.098,0,0.0,,0,,,2026-12-05T14:15,3e08317,"Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti); Catanzaro: sin bajas",Unibet
+2026-12-06,⚽,corners_t_o,0.578,0.58,1.55,-0.105,1,1.55,,0,,,2026-12-05T14:15,3e08317,"Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti); Catanzaro: sin bajas",Unibet
+2026-12-06,⚽,corners_t_u,0.643,0.623,1.44,-0.074,1,1.44,,0,,,2026-12-05T14:15,3e08317,"Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti); Catanzaro: sin bajas",Unibet
+2026-12-06,⚽,corners_a_u,0.425,0.396,2.32,-0.014,1,2.32,,0,,,2026-12-05T14:45,413fc09,"Schalke 04: 0 fuera, 7 duda; Dortmund: 2 fuera, 3 duda (G. Konstantelias, Emre Can)",Unibet
+2026-12-06,⚽,corners_a_o,0.716,0.736,1.24,-0.113,1,1.24,,0,,,2026-12-05T14:45,413fc09,"Schalke 04: 0 fuera, 7 duda; Dortmund: 2 fuera, 3 duda (G. Konstantelias, Emre Can)",Unibet
+2026-12-06,⚽,corners_t_o,0.71,0.708,1.3,-0.077,0,0.0,,0,,,2026-12-05T14:45,413fc09,"Schalke 04: 0 fuera, 7 duda; Dortmund: 2 fuera, 3 duda (G. Konstantelias, Emre Can)",Unibet
+2026-12-06,⚽,corners_t_u,0.8,0.775,1.19,-0.048,1,1.19,,0,,,2026-12-05T14:45,413fc09,"Schalke 04: 0 fuera, 7 duda; Dortmund: 2 fuera, 3 duda (G. Konstantelias, Emre Can)",Unibet
+2026-12-06,⚽,corners_h_o,0.401,0.379,2.43,-0.025,0,0.0,,0,,,2026-12-05T14:45,413fc09,"Schalke 04: 0 fuera, 7 duda; Dortmund: 2 fuera, 3 duda (G. Konstantelias, Emre Can)",Unibet
+2026-12-06,⚽,corners_h_u,0.822,0.824,1.11,-0.088,1,1.11,,0,,,2026-12-05T14:45,413fc09,"Schalke 04: 0 fuera, 7 duda; Dortmund: 2 fuera, 3 duda (G. Konstantelias, Emre Can)",Unibet
+2026-12-06,⚽,corners_t_o,0.591,0.633,1.45,-0.143,1,1.45,,0,,,2026-12-05T15:46,34affd9,Castellon: sin bajas; Almeria: sin bajas,Unibet
+2026-12-06,⚽,corners_t_u,0.409,0.367,2.5,0.022,0,0.0,,0,,,2026-12-05T15:46,34affd9,Castellon: sin bajas; Almeria: sin bajas,Unibet
+2026-12-06,⚽,corners_h_o,0.649,0.658,1.38,-0.104,1,1.38,,0,,,2026-12-05T15:46,34affd9,Castellon: sin bajas; Almeria: sin bajas,Unibet
+2026-12-06,⚽,corners_h_u,0.603,0.583,1.56,-0.059,1,1.56,,0,,,2026-12-05T15:46,34affd9,Castellon: sin bajas; Almeria: sin bajas,Unibet
+2026-12-06,⚽,corners_a_o,0.63,0.671,1.35,-0.149,1,1.35,,0,,,2026-12-05T15:46,34affd9,Castellon: sin bajas; Almeria: sin bajas,Unibet
+2026-12-06,⚽,corners_a_u,0.37,0.329,2.75,0.017,0,0.0,,0,,,2026-12-05T15:46,34affd9,Castellon: sin bajas; Almeria: sin bajas,Unibet
+2026-12-06,⚽,corners_a_o,0.396,0.411,2.18,-0.137,1,2.18,,0,,,2026-12-05T15:46,34affd9,Panathinaikos: sin bajas; Aris: sin bajas,Unibet
+2026-12-06,⚽,corners_a_u,0.604,0.589,1.52,-0.082,0,0.0,,0,,,2026-12-05T15:46,34affd9,Panathinaikos: sin bajas; Aris: sin bajas,Unibet
+2026-12-06,⚽,corners_t_o,0.572,0.547,1.64,-0.062,1,1.64,,0,,,2026-12-05T15:46,34affd9,Panathinaikos: sin bajas; Aris: sin bajas,Unibet
+2026-12-06,⚽,corners_t_u,0.648,0.655,1.37,-0.112,0,0.0,,0,,,2026-12-05T15:46,34affd9,Panathinaikos: sin bajas; Aris: sin bajas,Unibet
+2026-12-06,⚽,corners_h_o,0.534,0.507,1.77,-0.054,1,1.77,,0,,,2026-12-05T15:46,34affd9,Panathinaikos: sin bajas; Aris: sin bajas,Unibet
+2026-12-06,⚽,corners_h_u,0.585,0.606,1.48,-0.134,0,0.0,,0,,,2026-12-05T15:46,34affd9,Panathinaikos: sin bajas; Aris: sin bajas,Unibet
+2026-12-06,⚽,corners_a_o,0.634,0.629,1.46,-0.074,1,1.46,,0,,,2026-12-05T15:46,34affd9,"Estrela: 1 fuera, 1 duda (Beni Souza); Gil Vicente: 2 fuera, 1 duda (Ricardo Esgaio, Luis Pinto)",Unibet
+2026-12-06,⚽,corners_a_u,0.652,0.641,1.43,-0.068,0,0.0,,0,,,2026-12-05T15:46,34affd9,"Estrela: 1 fuera, 1 duda (Beni Souza); Gil Vicente: 2 fuera, 1 duda (Ricardo Esgaio, Luis Pinto)",Unibet
+2026-12-06,⚽,corners_t_o,0.698,0.679,1.35,-0.058,1,1.35,,0,,,2026-12-05T15:46,34affd9,"Estrela: 1 fuera, 1 duda (Beni Souza); Gil Vicente: 2 fuera, 1 duda (Ricardo Esgaio, Luis Pinto)",Unibet
+2026-12-06,⚽,corners_t_u,0.641,0.642,1.42,-0.09,1,1.42,,0,,,2026-12-05T15:46,34affd9,"Estrela: 1 fuera, 1 duda (Beni Souza); Gil Vicente: 2 fuera, 1 duda (Ricardo Esgaio, Luis Pinto)",Unibet
+2026-12-06,⚽,corners_h_o,0.636,0.615,1.49,-0.053,0,0.0,,0,,,2026-12-05T15:46,34affd9,"Estrela: 1 fuera, 1 duda (Beni Souza); Gil Vicente: 2 fuera, 1 duda (Ricardo Esgaio, Luis Pinto)",Unibet
+2026-12-06,⚽,corners_h_u,0.646,0.648,1.41,-0.089,1,1.41,,0,,,2026-12-05T15:46,34affd9,"Estrela: 1 fuera, 1 duda (Beni Souza); Gil Vicente: 2 fuera, 1 duda (Ricardo Esgaio, Luis Pinto)",Unibet
+2026-12-06,⚽,corners_t_o,0.652,0.642,1.42,-0.074,0,0.0,,0,,,2026-12-05T15:46,34affd9,"Rio Ave: 3 fuera, 2 duda (Francisco Petrasso, A. Ntoi, Ryan Guilherme); Casa Pia: 1 fuera, 3 duda (Kaly)",Unibet
+2026-12-06,⚽,corners_t_u,0.671,0.662,1.38,-0.074,1,1.38,,0,,,2026-12-05T15:46,34affd9,"Rio Ave: 3 fuera, 2 duda (Francisco Petrasso, A. Ntoi, Ryan Guilherme); Casa Pia: 1 fuera, 3 duda (Kaly)",Unibet
+2026-12-06,⚽,corners_h_o,0.721,0.694,1.32,-0.048,0,0.0,,0,,,2026-12-05T15:46,34affd9,"Rio Ave: 3 fuera, 2 duda (Francisco Petrasso, A. Ntoi, Ryan Guilherme); Casa Pia: 1 fuera, 3 duda (Kaly)",Unibet
+2026-12-06,⚽,corners_h_u,0.546,0.561,1.63,-0.11,1,1.63,,0,,,2026-12-05T15:46,34affd9,"Rio Ave: 3 fuera, 2 duda (Francisco Petrasso, A. Ntoi, Ryan Guilherme); Casa Pia: 1 fuera, 3 duda (Kaly)",Unibet
+2026-12-06,⚽,corners_a_o,0.615,0.623,1.47,-0.096,1,1.47,,0,,,2026-12-05T15:46,34affd9,"Rio Ave: 3 fuera, 2 duda (Francisco Petrasso, A. Ntoi, Ryan Guilherme); Casa Pia: 1 fuera, 3 duda (Kaly)",Unibet
+2026-12-06,⚽,corners_a_u,0.668,0.641,1.43,-0.044,1,1.43,,0,,,2026-12-05T15:46,34affd9,"Rio Ave: 3 fuera, 2 duda (Francisco Petrasso, A. Ntoi, Ryan Guilherme); Casa Pia: 1 fuera, 3 duda (Kaly)",Unibet
+2026-12-06,⚽,corners_a_o,0.492,0.496,1.81,-0.11,1,1.81,,0,,,2026-12-05T16:16,964e6d7,OFI Crete: sin bajas; Iraklis: sin bajas,Unibet
+2026-12-06,⚽,corners_a_u,0.508,0.504,1.78,-0.096,0,0.0,,0,,,2026-12-05T16:16,964e6d7,OFI Crete: sin bajas; Iraklis: sin bajas,Unibet
+2026-12-06,⚽,corners_t_o,0.383,0.347,2.6,-0.004,0,0.0,,0,,,2026-12-05T16:16,964e6d7,OFI Crete: sin bajas; Iraklis: sin bajas,Unibet
+2026-12-06,⚽,corners_t_u,0.617,0.653,1.38,-0.149,1,1.38,,0,,,2026-12-05T16:16,964e6d7,OFI Crete: sin bajas; Iraklis: sin bajas,Unibet
+2026-12-06,⚽,corners_h_o,0.511,0.452,1.98,0.012,0,0.0,,0,,,2026-12-05T16:16,964e6d7,OFI Crete: sin bajas; Iraklis: sin bajas,Unibet
+2026-12-06,⚽,corners_h_u,0.489,0.548,1.63,-0.203,1,1.63,,0,,,2026-12-05T16:16,964e6d7,OFI Crete: sin bajas; Iraklis: sin bajas,Unibet
+2026-12-06,⚽,corners_t_o,0.73,0.698,1.32,-0.036,0,0.0,,0,,,2026-12-05T16:16,964e6d7,"Trabzonspor: 2 fuera, 2 duda (Muhammed Cham, Batista Mendy); Corum: 1 fuera, 3 duda (Berat Ozdemir)",Unibet
+2026-12-06,⚽,corners_t_u,0.695,0.701,1.3,-0.097,1,1.3,,0,,,2026-12-05T16:16,964e6d7,"Trabzonspor: 2 fuera, 2 duda (Muhammed Cham, Batista Mendy); Corum: 1 fuera, 3 duda (Berat Ozdemir)",Unibet
+2026-12-06,⚽,corners_h_o,0.565,0.538,1.7,-0.039,0,0.0,,0,,,2026-12-05T16:16,964e6d7,"Trabzonspor: 2 fuera, 2 duda (Muhammed Cham, Batista Mendy); Corum: 1 fuera, 3 duda (Berat Ozdemir)",Unibet
+2026-12-06,⚽,corners_h_u,0.555,0.578,1.58,-0.123,1,1.58,,0,,,2026-12-05T16:16,964e6d7,"Trabzonspor: 2 fuera, 2 duda (Muhammed Cham, Batista Mendy); Corum: 1 fuera, 3 duda (Berat Ozdemir)",Unibet
+2026-12-06,⚽,corners_a_o,0.621,0.621,1.48,-0.081,1,1.48,,0,,,2026-12-05T16:16,964e6d7,"Trabzonspor: 2 fuera, 2 duda (Muhammed Cham, Batista Mendy); Corum: 1 fuera, 3 duda (Berat Ozdemir)",Unibet
+2026-12-06,⚽,corners_a_u,0.713,0.694,1.32,-0.059,1,1.32,,0,,,2026-12-05T16:16,964e6d7,"Trabzonspor: 2 fuera, 2 duda (Muhammed Cham, Batista Mendy); Corum: 1 fuera, 3 duda (Berat Ozdemir)",Unibet
+2026-12-06,⚽,corners_t_o,0.636,0.618,1.45,-0.078,0,0.0,,0,,,2026-12-05T16:43,ea7181e,"Verona: 0 fuera, 1 duda; Palermo: 1 fuera, 4 duda (D. Toerset Johnsen)",Unibet
+2026-12-06,⚽,corners_t_u,0.583,0.584,1.54,-0.102,1,1.54,,0,,,2026-12-05T16:43,ea7181e,"Verona: 0 fuera, 1 duda; Palermo: 1 fuera, 4 duda (D. Toerset Johnsen)",Unibet
+2026-12-06,⚽,corners_h_o,0.588,0.546,1.64,-0.036,0,0.0,,0,,,2026-12-05T16:43,ea7181e,"Verona: 0 fuera, 1 duda; Palermo: 1 fuera, 4 duda (D. Toerset Johnsen)",Unibet
+2026-12-06,⚽,corners_h_u,0.541,0.574,1.56,-0.156,1,1.56,,0,,,2026-12-05T16:43,ea7181e,"Verona: 0 fuera, 1 duda; Palermo: 1 fuera, 4 duda (D. Toerset Johnsen)",Unibet
+2026-12-06,⚽,corners_a_o,0.438,0.472,1.9,-0.167,0,0.0,,0,,,2026-12-05T16:43,ea7181e,"Verona: 0 fuera, 1 duda; Palermo: 1 fuera, 4 duda (D. Toerset Johnsen)",Unibet
+2026-12-06,⚽,corners_a_u,0.562,0.528,1.7,-0.045,1,1.7,,0,,,2026-12-05T16:43,ea7181e,"Verona: 0 fuera, 1 duda; Palermo: 1 fuera, 4 duda (D. Toerset Johnsen)",Unibet
+2026-12-06,⚽,corners_t_o,0.682,0.677,1.36,-0.072,1,1.36,,0,,,2026-12-05T16:43,ea7181e,"Elversberg: 1 fuera, 1 duda (Nicholas Mickelson); Stuttgart: 1 fuera, 1 duda (Jeremy Arevalo)",Unibet
+2026-12-06,⚽,corners_t_u,0.806,0.788,1.16,-0.065,1,1.16,,0,,,2026-12-05T16:43,ea7181e,"Elversberg: 1 fuera, 1 duda (Nicholas Mickelson); Stuttgart: 1 fuera, 1 duda (Jeremy Arevalo)",Unibet
+2026-12-06,⚽,corners_a_o,0.735,0.731,1.25,-0.082,1,1.25,,0,,,2026-12-05T16:43,ea7181e,"Elversberg: 1 fuera, 1 duda (Nicholas Mickelson); Stuttgart: 1 fuera, 1 duda (Jeremy Arevalo)",Unibet
+2026-12-06,⚽,corners_a_u,0.761,0.749,1.22,-0.072,1,1.22,,0,,,2026-12-05T16:43,ea7181e,"Elversberg: 1 fuera, 1 duda (Nicholas Mickelson); Stuttgart: 1 fuera, 1 duda (Jeremy Arevalo)",Unibet
+2026-12-06,⚽,corners_h_o,0.647,0.639,1.44,-0.068,1,1.44,,0,,,2026-12-05T16:43,ea7181e,"Elversberg: 1 fuera, 1 duda (Nicholas Mickelson); Stuttgart: 1 fuera, 1 duda (Jeremy Arevalo)",Unibet
+2026-12-06,⚽,corners_h_u,0.832,0.817,1.12,-0.068,1,1.12,,0,,,2026-12-05T16:43,ea7181e,"Elversberg: 1 fuera, 1 duda (Nicholas Mickelson); Stuttgart: 1 fuera, 1 duda (Jeremy Arevalo)",Unibet
+2026-12-06,⚽,corners_t_o,0.436,0.413,2.23,-0.027,0,0.0,,0,,,2026-12-05T16:43,ea7181e,"Tottenham: 4 fuera, 0 duda (Mathys Tel, Savio, Wilson Odobert); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)",Unibet
+2026-12-06,⚽,corners_t_u,0.822,0.821,1.11,-0.088,1,1.11,,0,,,2026-12-05T16:43,ea7181e,"Tottenham: 4 fuera, 0 duda (Mathys Tel, Savio, Wilson Odobert); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)",Unibet
+2026-12-06,⚽,corners_h_o,0.383,0.355,2.6,-0.004,0,0.0,,0,,,2026-12-05T16:43,ea7181e,"Tottenham: 4 fuera, 0 duda (Mathys Tel, Savio, Wilson Odobert); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)",Unibet
+2026-12-06,⚽,corners_h_u,0.874,0.871,1.04,-0.092,1,1.04,,0,,,2026-12-05T16:43,ea7181e,"Tottenham: 4 fuera, 0 duda (Mathys Tel, Savio, Wilson Odobert); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)",Unibet
+2026-12-06,⚽,corners_a_o,0.821,0.809,1.13,-0.072,1,1.13,,0,,,2026-12-05T16:43,ea7181e,"Tottenham: 4 fuera, 0 duda (Mathys Tel, Savio, Wilson Odobert); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)",Unibet
+2026-12-06,⚽,corners_a_u,0.708,0.698,1.32,-0.066,1,1.32,,0,,,2026-12-05T16:43,ea7181e,"Tottenham: 4 fuera, 0 duda (Mathys Tel, Savio, Wilson Odobert); Arsenal: 2 fuera, 0 duda (Martin Zubimendi, Bukayo Saka)",Unibet
+2026-12-06,⚽,corners_t_o,0.592,0.571,1.61,-0.046,1,1.61,,0,,,2026-12-05T17:17,2bb9cf2,"Juventus: 5 fuera, 1 duda (Randal Kolo Muani, Gleison Bremer, Manuel Locatelli); Udinese: 5 fuera, 3 duda (Hassane Kamara, Thomas Kristensen, Nicolo Bertola)",Unibet
+2026-12-06,⚽,corners_t_u,0.784,0.775,1.19,-0.067,1,1.19,,0,,,2026-12-05T17:17,2bb9cf2,"Juventus: 5 fuera, 1 duda (Randal Kolo Muani, Gleison Bremer, Manuel Locatelli); Udinese: 5 fuera, 3 duda (Hassane Kamara, Thomas Kristensen, Nicolo Bertola)",Unibet
+2026-12-06,⚽,corners_h_o,0.431,0.423,2.18,-0.06,1,2.18,,0,,,2026-12-05T17:17,2bb9cf2,"Juventus: 5 fuera, 1 duda (Randal Kolo Muani, Gleison Bremer, Manuel Locatelli); Udinese: 5 fuera, 3 duda (Hassane Kamara, Thomas Kristensen, Nicolo Bertola)",Unibet
+2026-12-06,⚽,corners_h_u,0.815,0.809,1.13,-0.079,1,1.13,,0,,,2026-12-05T17:17,2bb9cf2,"Juventus: 5 fuera, 1 duda (Randal Kolo Muani, Gleison Bremer, Manuel Locatelli); Udinese: 5 fuera, 3 duda (Hassane Kamara, Thomas Kristensen, Nicolo Bertola)",Unibet
+2026-12-06,⚽,corners_a_o,0.6,0.587,1.57,-0.059,0,0.0,,0,,,2026-12-05T17:17,2bb9cf2,"Juventus: 5 fuera, 1 duda (Randal Kolo Muani, Gleison Bremer, Manuel Locatelli); Udinese: 5 fuera, 3 duda (Hassane Kamara, Thomas Kristensen, Nicolo Bertola)",Unibet
+2026-12-06,⚽,corners_a_u,0.903,0.886,1.03,-0.07,1,1.03,,0,,,2026-12-05T17:17,2bb9cf2,"Juventus: 5 fuera, 1 duda (Randal Kolo Muani, Gleison Bremer, Manuel Locatelli); Udinese: 5 fuera, 3 duda (Hassane Kamara, Thomas Kristensen, Nicolo Bertola)",Unibet
+2026-12-06,⚽,corners_a_o,0.852,0.843,1.08,-0.079,0,0.0,,0,,,2026-12-05T17:47,8e2e677,"Getafe: 5 fuera, 1 duda (Martin Satriano, Djene, Djene); Valencia: 2 fuera, 3 duda (Guido Rodriguez, Sergi Canos)",Unibet
+2026-12-06,⚽,corners_a_u,0.621,0.599,1.54,-0.044,1,1.54,,0,,,2026-12-05T17:47,8e2e677,"Getafe: 5 fuera, 1 duda (Martin Satriano, Djene, Djene); Valencia: 2 fuera, 3 duda (Guido Rodriguez, Sergi Canos)",Unibet
+2026-12-06,⚽,corners_t_o,0.759,0.752,1.22,-0.074,1,1.22,,0,,,2026-12-05T17:47,8e2e677,"Getafe: 5 fuera, 1 duda (Martin Satriano, Djene, Djene); Valencia: 2 fuera, 3 duda (Guido Rodriguez, Sergi Canos)",Unibet
+2026-12-06,⚽,corners_t_u,0.781,0.758,1.21,-0.055,1,1.21,,0,,,2026-12-05T17:47,8e2e677,"Getafe: 5 fuera, 1 duda (Martin Satriano, Djene, Djene); Valencia: 2 fuera, 3 duda (Guido Rodriguez, Sergi Canos)",Unibet
+2026-12-06,⚽,corners_h_o,0.795,0.775,1.19,-0.053,1,1.19,,0,,,2026-12-05T17:47,8e2e677,"Getafe: 5 fuera, 1 duda (Martin Satriano, Djene, Djene); Valencia: 2 fuera, 3 duda (Guido Rodriguez, Sergi Canos)",Unibet
+2026-12-06,⚽,corners_h_u,0.878,0.86,1.06,-0.069,1,1.06,,0,,,2026-12-05T17:47,8e2e677,"Getafe: 5 fuera, 1 duda (Martin Satriano, Djene, Djene); Valencia: 2 fuera, 3 duda (Guido Rodriguez, Sergi Canos)",Unibet
+2026-12-06,⚽,corners_a_o,0.63,0.65,1.4,-0.118,0,0.0,,0,,,2026-12-05T17:47,8e2e677,Ceuta: sin bajas; Albacete: sin bajas,Unibet
+2026-12-06,⚽,corners_a_u,0.37,0.35,2.6,-0.039,1,2.6,,0,,,2026-12-05T17:47,8e2e677,Ceuta: sin bajas; Albacete: sin bajas,Unibet
+2026-12-06,⚽,corners_h_o,0.452,0.407,2.23,0.009,0,0.0,,0,,,2026-12-05T17:47,8e2e677,Ceuta: sin bajas; Albacete: sin bajas,Unibet
+2026-12-06,⚽,corners_h_u,0.664,0.699,1.29,-0.143,1,1.29,,0,,,2026-12-05T17:47,8e2e677,Ceuta: sin bajas; Albacete: sin bajas,Unibet
+2026-12-06,⚽,corners_t_o,0.659,0.631,1.45,-0.044,0,0.0,,0,,,2026-12-05T17:47,8e2e677,Ceuta: sin bajas; Albacete: sin bajas,Unibet
+2026-12-06,⚽,corners_t_u,0.66,0.667,1.37,-0.095,1,1.37,,0,,,2026-12-05T17:47,8e2e677,Ceuta: sin bajas; Albacete: sin bajas,Unibet
+2026-12-06,⚽,corners_h_o,0.587,0.559,1.64,-0.037,1,1.64,,0,,,2026-12-05T18:16,c410389,"Estoril: 7 fuera, 1 duda (Pedro Carvalho, Ricard Sanchez, Antef Tsoungui); Guimaraes: sin bajas",Unibet
+2026-12-06,⚽,corners_h_u,0.696,0.705,1.3,-0.095,1,1.3,,0,,,2026-12-05T18:16,c410389,"Estoril: 7 fuera, 1 duda (Pedro Carvalho, Ricard Sanchez, Antef Tsoungui); Guimaraes: sin bajas",Unibet
+2026-12-06,⚽,corners_a_o,0.689,0.682,1.34,-0.077,1,1.34,,0,,,2026-12-05T18:16,c410389,"Estoril: 7 fuera, 1 duda (Pedro Carvalho, Ricard Sanchez, Antef Tsoungui); Guimaraes: sin bajas",Unibet
+2026-12-06,⚽,corners_a_u,0.59,0.58,1.58,-0.068,0,0.0,,0,,,2026-12-05T18:16,c410389,"Estoril: 7 fuera, 1 duda (Pedro Carvalho, Ricard Sanchez, Antef Tsoungui); Guimaraes: sin bajas",Unibet
+2026-12-06,⚽,corners_t_o,0.707,0.684,1.34,-0.052,1,1.34,,0,,,2026-12-05T18:16,c410389,"Estoril: 7 fuera, 1 duda (Pedro Carvalho, Ricard Sanchez, Antef Tsoungui); Guimaraes: sin bajas",Unibet
+2026-12-06,⚽,corners_t_u,0.628,0.633,1.45,-0.089,0,0.0,,0,,,2026-12-05T18:16,c410389,"Estoril: 7 fuera, 1 duda (Pedro Carvalho, Ricard Sanchez, Antef Tsoungui); Guimaraes: sin bajas",Unibet
+2026-12-06,⚽,corners_h_o,0.582,0.576,1.56,-0.092,1,1.56,,0,,,2026-12-05T18:47,d6cdcc5,"Virtus Entella: 1 fuera, 0 duda (Leonardo Benedetti); Empoli: sin bajas",Unibet
+2026-12-06,⚽,corners_h_u,0.55,0.547,1.64,-0.097,0,0.0,,0,,,2026-12-05T18:47,d6cdcc5,"Virtus Entella: 1 fuera, 0 duda (Leonardo Benedetti); Empoli: sin bajas",Unibet
+2026-12-06,⚽,corners_t_o,0.589,0.574,1.56,-0.081,0,0.0,,0,,,2026-12-05T18:47,d6cdcc5,"Virtus Entella: 1 fuera, 0 duda (Leonardo Benedetti); Empoli: sin bajas",Unibet
+2026-12-06,⚽,corners_t_u,0.632,0.63,1.43,-0.096,1,1.43,,0,,,2026-12-05T18:47,d6cdcc5,"Virtus Entella: 1 fuera, 0 duda (Leonardo Benedetti); Empoli: sin bajas",Unibet
+2026-12-06,⚽,corners_a_o,0.538,0.524,1.71,-0.081,0,0.0,,0,,,2026-12-05T18:47,d6cdcc5,"Virtus Entella: 1 fuera, 0 duda (Leonardo Benedetti); Empoli: sin bajas",Unibet
+2026-12-06,⚽,corners_a_u,0.616,0.618,1.45,-0.107,1,1.45,,0,,,2026-12-05T18:47,d6cdcc5,"Virtus Entella: 1 fuera, 0 duda (Leonardo Benedetti); Empoli: sin bajas",Unibet
+2026-12-06,⚽,corners_t_o,0.705,0.714,1.28,-0.097,1,1.28,,0,,,2026-12-05T20:18,940c6e3,"Marseille: 0 fuera, 3 duda; Nice: 2 fuera, 2 duda (Antoine Mendy, Laurent Abergel)",Unibet
+2026-12-06,⚽,corners_t_u,0.635,0.607,1.52,-0.034,0,0.0,,0,,,2026-12-05T20:18,940c6e3,"Marseille: 0 fuera, 3 duda; Nice: 2 fuera, 2 duda (Antoine Mendy, Laurent Abergel)",Unibet
+2026-12-06,⚽,corners_h_u,0.67,0.645,1.43,-0.042,1,1.43,,0,,,2026-12-05T20:18,940c6e3,"Marseille: 0 fuera, 3 duda; Nice: 2 fuera, 2 duda (Antoine Mendy, Laurent Abergel)",Unibet
+2026-12-06,⚽,corners_h_o,0.726,0.734,1.25,-0.092,1,1.25,,0,,,2026-12-05T20:18,940c6e3,"Marseille: 0 fuera, 3 duda; Nice: 2 fuera, 2 duda (Antoine Mendy, Laurent Abergel)",Unibet
+2026-12-06,⚽,corners_a_o,0.707,0.705,1.3,-0.081,1,1.3,,0,,,2026-12-05T20:18,940c6e3,"Marseille: 0 fuera, 3 duda; Nice: 2 fuera, 2 duda (Antoine Mendy, Laurent Abergel)",Unibet
+2026-12-06,⚽,corners_a_u,0.838,0.816,1.13,-0.053,0,0.0,,0,,,2026-12-05T20:18,940c6e3,"Marseille: 0 fuera, 3 duda; Nice: 2 fuera, 2 duda (Antoine Mendy, Laurent Abergel)",Unibet
+2026-12-06,⚽,corners_a_o,0.539,0.518,1.78,-0.04,0,0.0,,0,,,2026-12-05T20:18,940c6e3,"Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Parma: 1 fuera, 2 duda (David Romero)",Unibet
+2026-12-06,⚽,corners_a_u,0.872,0.861,1.05,-0.084,1,1.05,,0,,,2026-12-05T20:18,940c6e3,"Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Parma: 1 fuera, 2 duda (David Romero)",Unibet
+2026-12-06,⚽,corners_h_o,0.716,0.708,1.3,-0.069,1,1.3,,0,,,2026-12-05T20:18,940c6e3,"Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Parma: 1 fuera, 2 duda (David Romero)",Unibet
+2026-12-06,⚽,corners_h_u,0.86,0.847,1.08,-0.072,0,0.0,,0,,,2026-12-05T20:18,940c6e3,"Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Parma: 1 fuera, 2 duda (David Romero)",Unibet
+2026-12-06,⚽,corners_t_o,0.714,0.688,1.34,-0.044,1,1.34,,0,,,2026-12-05T20:18,940c6e3,"Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Parma: 1 fuera, 2 duda (David Romero)",Unibet
+2026-12-06,⚽,corners_t_u,0.854,0.841,1.09,-0.069,1,1.09,,0,,,2026-12-05T20:18,940c6e3,"Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Parma: 1 fuera, 2 duda (David Romero)",Unibet
+2026-12-06,⚽,corners_a_o,0.831,0.823,1.12,-0.07,1,1.12,,0,,,2026-12-05T20:18,940c6e3,"Ath Madrid: 3 fuera, 3 duda (Marc Pubill, Robin Le Normand, Alexander Soerloth); Betis: 1 fuera, 2 duda (Facundo Bernal)",Unibet
+2026-12-06,⚽,corners_a_u,0.508,0.492,1.87,-0.051,1,1.87,,0,,,2026-12-05T20:18,940c6e3,"Ath Madrid: 3 fuera, 3 duda (Marc Pubill, Robin Le Normand, Alexander Soerloth); Betis: 1 fuera, 2 duda (Facundo Bernal)",Unibet
+2026-12-06,⚽,corners_h_o,0.353,0.329,2.8,-0.013,1,2.8,,0,,,2026-12-05T20:18,940c6e3,"Ath Madrid: 3 fuera, 3 duda (Marc Pubill, Robin Le Normand, Alexander Soerloth); Betis: 1 fuera, 2 duda (Facundo Bernal)",Unibet
+2026-12-06,⚽,corners_h_u,0.864,0.865,1.05,-0.093,1,1.05,,0,,,2026-12-05T20:18,940c6e3,"Ath Madrid: 3 fuera, 3 duda (Marc Pubill, Robin Le Normand, Alexander Soerloth); Betis: 1 fuera, 2 duda (Facundo Bernal)",Unibet
+2026-12-06,⚽,corners_t_o,0.568,0.548,1.68,-0.045,1,1.68,,0,,,2026-12-05T20:18,940c6e3,"Ath Madrid: 3 fuera, 3 duda (Marc Pubill, Robin Le Normand, Alexander Soerloth); Betis: 1 fuera, 2 duda (Facundo Bernal)",Unibet
+2026-12-06,⚽,corners_t_u,0.81,0.806,1.13,-0.085,1,1.13,,0,,,2026-12-05T20:18,940c6e3,"Ath Madrid: 3 fuera, 3 duda (Marc Pubill, Robin Le Normand, Alexander Soerloth); Betis: 1 fuera, 2 duda (Facundo Bernal)",Unibet
+2026-12-06,⚽,corners_t_o,0.678,0.662,1.38,-0.065,1,1.38,,0,,,2026-12-05T20:18,940c6e3,Girona: sin bajas; Valladolid: sin bajas,Unibet
+2026-12-06,⚽,corners_t_u,0.658,0.651,1.41,-0.072,0,0.0,,0,,,2026-12-05T20:18,940c6e3,Girona: sin bajas; Valladolid: sin bajas,Unibet
+2026-12-06,⚽,corners_a_o,0.503,0.484,1.88,-0.054,1,1.88,,0,,,2026-12-05T20:18,940c6e3,Girona: sin bajas; Valladolid: sin bajas,Unibet
+2026-12-06,⚽,corners_a_u,0.654,0.665,1.36,-0.111,0,0.0,,0,,,2026-12-05T20:18,940c6e3,Girona: sin bajas; Valladolid: sin bajas,Unibet
+2026-12-06,⚽,corners_h_o,0.582,0.588,1.54,-0.104,1,1.54,,0,,,2026-12-05T20:18,940c6e3,Girona: sin bajas; Valladolid: sin bajas,Unibet
+2026-12-06,⚽,corners_h_u,0.554,0.541,1.68,-0.069,0,0.0,,0,,,2026-12-05T20:18,940c6e3,Girona: sin bajas; Valladolid: sin bajas,Unibet
+2026-12-06,⚽,corners_t_o,0.708,0.673,1.36,-0.037,0,0.0,,0,,,2026-12-05T20:48,6371725,"Famalicao: 1 fuera, 0 duda (Otar Mamageishvili); Academico Viseu: sin bajas",Unibet
+2026-12-06,⚽,corners_t_u,0.625,0.642,1.42,-0.112,1,1.42,,0,,,2026-12-05T20:48,6371725,"Famalicao: 1 fuera, 0 duda (Otar Mamageishvili); Academico Viseu: sin bajas",Unibet
+2026-12-06,⚽,corners_h_o,0.628,0.61,1.5,-0.059,0,0.0,,0,,,2026-12-05T20:48,6371725,"Famalicao: 1 fuera, 0 duda (Otar Mamageishvili); Academico Viseu: sin bajas",Unibet
+2026-12-06,⚽,corners_h_u,0.624,0.629,1.46,-0.089,1,1.46,,0,,,2026-12-05T20:48,6371725,"Famalicao: 1 fuera, 0 duda (Otar Mamageishvili); Academico Viseu: sin bajas",Unibet
+2026-12-06,⚽,corners_a_o,0.49,0.469,1.96,-0.04,0,0.0,,0,,,2026-12-05T20:48,6371725,"Famalicao: 1 fuera, 0 duda (Otar Mamageishvili); Academico Viseu: sin bajas",Unibet
+2026-12-06,⚽,corners_a_u,0.663,0.673,1.36,-0.098,1,1.36,,0,,,2026-12-05T20:48,6371725,"Famalicao: 1 fuera, 0 duda (Otar Mamageishvili); Academico Viseu: sin bajas",Unibet
+2026-12-06,⚽💎⚽,O25,0.4908,0.4908,2.14,0.0489,1,2.14,,0,,,2026-12-06T21:25,c0b1cda,,Smarkets
+2026-12-06,🎮⚽,A,0.329,0.252,3.5,0.15,0,0.0,,0,,,2026-12-06T23:27,d7772c0,,Unibet
+2026-12-07,🎮⚽,A,0.591,0.414,2.1,0.242,0,0.0,,0,,,2026-12-06T23:57,0f0783c,,Unibet
+2026-12-07,🎮⚽,A,0.315,0.247,3.55,0.119,1,3.55,,0,,,2026-12-06T23:57,0f0783c,,Unibet

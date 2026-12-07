@@ -1,61 +1,58 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 07/12/2026 00:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 07/12/2026 01:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Hyper vs Pavlinho19 — 07/12 · 01:02
+## ssstasonn vs Nightxx — 07/12 · 02:15
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Pavlinho19** @ **2.10** (Unibet) · prob 59% vs casas 41% · ventaja +24%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Nightxx** @ **1.24** (cuota justa (sin casa)) · prob 80% vs casas 80% · ventaja +0%
 
-- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 94.451 partidos)  
-Goles esperados: Hyper 2.82 · Pavlinho19 3.59  
-Ganador: Hyper 24% · empate 17% · Pavlinho19 59%  
-Total: más de 6.5 goles 46% · menos 54%  
-Hándicap Pavlinho19: −1.5 38% · −2.5 24%  
+📊 **Escenarios** (Poisson por jugador, 94.475 partidos)  
+Goles esperados: ssstasonn 2.37 · Nightxx 4.66  
+Ganador: ssstasonn 9% · empate 10% · Nightxx 80%  
+Total: más de 7.5 goles 40% · menos 60%  
+Hándicap Nightxx: −1.5 61% · −2.5 46%  
 🔎 **Claves**  
-• Forma: Hyper ❌❌❌❌✅ | Pavlinho19 ✅❌✅❌✅  
-• Partidos: Hyper 947 | Pavlinho19 1393  
-• Liga: Premier League  
-• Unibet: 1 2.60 · X 3.45 · 2 2.10 (sin margen 33%/25%/41%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.10 (+24%) · Paf España 2.10 (+24%)  
+• Forma: ssstasonn ❌❌✅❌❌ | Nightxx ✅❌✅✅✅  
+• Partidos: ssstasonn 1569 | Nightxx 1344  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
-## curuza vs Skif — 07/12 · 01:08
+## tizzy vs ssstasonn — 07/12 · 02:39
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Skif** @ **3.55** (Unibet) · prob 32% vs casas 25% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.07** (cuota justa (sin casa)) · prob 93% vs casas 93% · ventaja +0%
 
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 94.451 partidos)  
-Goles esperados: curuza 3.47 · Skif 2.89  
-Ganador: curuza 51% · empate 18% · Skif 32%  
-Total: más de 6.5 goles 45% · menos 55%  
-Hándicap curuza: −1.5 35% · −2.5 22%  
+📊 **Escenarios** (Poisson por jugador, 94.475 partidos)  
+Goles esperados: tizzy 5.70 · ssstasonn 1.69  
+Ganador: tizzy 93% · empate 4% · ssstasonn 2%  
+Total: más de 7.5 goles 46% · menos 54%  
+Hándicap tizzy: −1.5 82% · −2.5 70%  
 🔎 **Claves**  
-• Forma: curuza ➖❌➖❌❌ | Skif ✅➖❌❌❌  
-• Partidos: curuza 1192 | Skif 966  
-• Liga: World Cup A  
-• Unibet: 1 1.64 · X 4.00 · 2 3.55 (sin margen 53%/22%/25%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.55 (+12%) · Paf España 3.55 (+12%)  
+• Forma: tizzy ✅✅✅✅➖ | ssstasonn ❌❌✅❌❌  
+• Partidos: tizzy 757 | ssstasonn 1569  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
-## Kholys vs Skif — 07/12 · 01:20
+## kkikus vs tizzy — 07/12 · 03:03
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Skif** @ **3.75** (Unibet) · prob 30% vs casas 24% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.11** (cuota justa (sin casa)) · prob 90% vs casas 90% · ventaja +0%
 
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 94.451 partidos)  
-Goles esperados: Kholys 3.46 · Skif 2.78  
-Ganador: Kholys 53% · empate 18% · Skif 29%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap Kholys: −1.5 37% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 94.475 partidos)  
+Goles esperados: kkikus 1.77 · tizzy 5.24  
+Ganador: kkikus 4% · empate 6% · tizzy 90%  
+Total: más de 7.5 goles 40% · menos 60%  
+Hándicap tizzy: −1.5 77% · −2.5 64%  
 🔎 **Claves**  
-• Forma: Kholys ❌❌❌✅✅ | Skif ✅➖❌❌❌  
-• Partidos: Kholys 767 | Skif 966  
-• Liga: World Cup A  
-• Unibet: 1 1.54 · X 4.60 · 2 3.75 (sin margen 57%/19%/24%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.75 (+11%) · Paf España 3.75 (+11%)  
+• Forma: kkikus ❌❌❌❌❌ | tizzy ✅✅✅✅➖  
+• Partidos: kkikus 1458 | tizzy 757  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 

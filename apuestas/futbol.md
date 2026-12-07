@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 07/12/2026 00:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 07/12/2026 01:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Rosario Central vs Boca Juniors — 07/12 · 02:00
 
