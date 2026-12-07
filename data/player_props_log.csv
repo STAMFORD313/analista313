@@ -42728,3 +42728,341 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-07,Cordoba vs Las Palmas,Adnane Ghailan,To Score,0.5,2.7,0.3704,0.1756,1,0.0,0
 2026-12-07,Cordoba vs Las Palmas,Kirian Rodríguez,To Score,0.5,5.6,0.1786,0.0803,1,0.0,0
 2026-12-07,Cordoba vs Las Palmas,Eder García,To score at least 2 goals,1.5,23.0,0.0435,0.0123,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Alessandro Romano,Player's shots on target,0.5,3.15,0.3175,0.3278,1,1.0,1
+2026-12-07,Fiorentina vs Cagliari,Franco Mastantuono,Player's shots on target,1.5,2.55,0.3922,0.139,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Adam Obert,To score at least 2 goals,1.5,151.0,0.0066,0.0001,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,M'Bala Nzola,Player's shots on target,1.5,3.6,0.2778,0.0086,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Daniel Maldini,Player's shots on target,0.5,1.8,0.5556,0.3695,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Radu Dragusin,Player's shots on target,0.5,3.2,0.3125,0.0712,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Franco Mastantuono,To score at least 3 goals,2.5,41.0,0.0244,0.0007,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Pedro Goncalves,To score at least 2 goals,1.5,19.0,0.0526,0.0136,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Daniel Maldini,To Get a Card,0.5,3.9,0.2564,0.0954,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Alessandro Deiola,To Score,0.5,8.0,0.125,0.0264,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Jacopo Fazzini,To Score,0.5,7.0,0.1429,0.0982,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Marco Brescianini,To score at least 2 goals,1.5,31.0,0.0323,0.0025,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Radu Dragusin,To score at least 2 goals,1.5,61.0,0.0164,0.0001,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Paul Mendy,Player's shots on target,1.5,3.4,0.2941,0.0975,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Daniel Maldini,To give an assist,0.5,7.0,0.1429,0.0409,1,1.0,1
+2026-12-07,Fiorentina vs Cagliari,Pedro Goncalves,Player's shots on target,0.5,1.76,0.5682,0.471,1,3.0,1
+2026-12-07,Fiorentina vs Cagliari,Franco Mastantuono,Player's shots on target,0.5,1.36,0.7353,0.4785,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Cher Ndour,To give an assist,0.5,6.5,0.1538,0.0887,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,M'Bala Nzola,To give an assist,0.5,5.5,0.1818,0.0163,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Alieu Njie,To give an assist,0.5,3.6,0.2778,0.0293,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Michel Adopo,Player's shots on target,0.5,3.2,0.3125,0.2704,1,2.0,1
+2026-12-07,Fiorentina vs Cagliari,Alessandro Deiola,To Get a Card,0.5,3.3,0.303,0.2013,1,1.0,1
+2026-12-07,Fiorentina vs Cagliari,Radu Dragusin,To Score,0.5,6.75,0.1481,0.0166,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Michel Adopo,To Get a Card,0.5,3.6,0.2778,0.0987,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Alieu Njie,Player's shots on target,0.5,1.77,0.565,0.1382,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Pedro Goncalves,To Get a Card,0.5,4.7,0.2128,0.1246,1,1.0,1
+2026-12-07,Fiorentina vs Cagliari,Marco Brescianini,To Get a Card,0.5,4.7,0.2128,0.0946,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Mateo Pellegrino,Player's shots on target,2.5,4.0,0.25,0.0237,1,4.0,1
+2026-12-07,Fiorentina vs Cagliari,Marco Brescianini,Player's shots on target,0.5,2.25,0.4444,0.2739,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Adam Obert,Player's shots on target,0.5,5.3,0.1887,0.1208,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Mateo Pellegrino,Player's shots on target,3.5,8.5,0.1176,0.0035,1,4.0,1
+2026-12-07,Fiorentina vs Cagliari,Alessandro Deiola,To give an assist,0.5,9.0,0.1111,0.0385,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Radu Dragusin,To give an assist,0.5,8.5,0.1176,0.0387,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Paul Mendy,Player's shots on target,2.5,8.5,0.1176,0.0163,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Marco Brescianini,Player's shots on target,1.5,6.75,0.1481,0.0415,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,M'Bala Nzola,Player's shots on target,2.5,9.5,0.1053,0.0004,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,M'Bala Nzola,To score at least 3 goals,2.5,101.0,0.0099,0.0,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Alieu Fadera,To give an assist,0.5,8.0,0.125,0.0236,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Alessandro Romano,To give an assist,0.5,9.5,0.1053,0.0528,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,João Mário,To give an assist,0.5,9.0,0.1111,0.0091,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Pedro Goncalves,Player's shots on target,1.5,4.1,0.2439,0.1341,1,3.0,1
+2026-12-07,Fiorentina vs Cagliari,Cher Ndour,Player's shots on target,1.5,5.0,0.2,0.0389,1,2.0,1
+2026-12-07,Fiorentina vs Cagliari,Mateo Pellegrino,To Score,0.5,2.35,0.4255,0.2137,1,2.0,1
+2026-12-07,Fiorentina vs Cagliari,Cher Ndour,To score at least 2 goals,1.5,21.0,0.0476,0.003,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Christ Inao Oulaï,To Get a Card,0.5,4.0,0.25,0.2192,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Jacopo Fazzini,Player's shots on target,0.5,2.7,0.3704,0.2689,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Jacopo Fazzini,Player's shots on target,1.5,10.0,0.1,0.0399,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Jacopo Fazzini,To give an assist,0.5,8.5,0.1176,0.0687,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Adam Obert,To give an assist,0.5,9.5,0.1053,0.0408,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Daniel Maldini,To score at least 3 goals,2.5,131.0,0.0076,0.0013,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Alieu Njie,Player's shots on target,1.5,4.2,0.2381,0.01,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Paul Mendy,To score at least 3 goals,2.5,111.0,0.009,0.0005,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Nicolò Fagioli,To score at least 2 goals,1.5,51.0,0.0196,0.0003,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Mateo Pellegrino,Player's shots on target,1.5,2.12,0.4717,0.1238,1,4.0,1
+2026-12-07,Fiorentina vs Cagliari,Alessandro Romano,To Score,0.5,8.0,0.125,0.0634,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Marco Brescianini,To Score,0.5,4.6,0.2174,0.0693,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Daniel Maldini,To score at least 2 goals,1.5,25.0,0.04,0.0193,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Alieu Njie,To Score,0.5,3.6,0.2778,0.0502,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Christ Inao Oulaï,To Score,0.5,5.6,0.1786,0.0652,1,1.0,1
+2026-12-07,Fiorentina vs Cagliari,Daniel Maldini,Player's shots on target,1.5,4.3,0.2326,0.0787,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Daniel Maldini,To Score,0.5,4.0,0.25,0.1897,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Cher Ndour,Player's shots on target,0.5,1.9,0.5263,0.2655,1,2.0,1
+2026-12-07,Fiorentina vs Cagliari,Michel Adopo,To give an assist,0.5,7.0,0.1429,0.0885,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Alessandro Romano,To Get a Card,0.5,3.5,0.2857,0.1139,1,1.0,1
+2026-12-07,Fiorentina vs Cagliari,Jacopo Fazzini,To Get a Card,0.5,3.6,0.2778,0.1986,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Mateo Pellegrino,To give an assist,0.5,3.8,0.2632,0.0353,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Christ Inao Oulaï,Player's shots on target,0.5,2.7,0.3704,0.2475,1,1.0,1
+2026-12-07,Fiorentina vs Cagliari,Franco Mastantuono,Player's shots on target,2.5,5.4,0.1852,0.0285,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Alieu Njie,To Get a Card,0.5,4.8,0.2083,0.0389,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Adam Obert,To Get a Card,0.5,3.5,0.2857,0.1466,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Alessandro Romano,To score at least 2 goals,1.5,71.0,0.0141,0.0021,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Paul Mendy,To Get a Card,0.5,4.1,0.2439,0.0847,1,1.0,1
+2026-12-07,Fiorentina vs Cagliari,João Mário,To score at least 2 goals,1.5,81.0,0.0123,0.0005,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Paul Mendy,To score at least 2 goals,1.5,20.0,0.05,0.0098,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Christ Inao Oulaï,To score at least 2 goals,1.5,46.0,0.0217,0.0022,1,1.0,0
+2026-12-07,Fiorentina vs Cagliari,Adam Obert,To Score,0.5,14.0,0.0714,0.0152,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Franco Mastantuono,To Score,0.5,2.7,0.3704,0.1541,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Franco Mastantuono,To Get a Card,0.5,5.0,0.2,0.1557,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Cher Ndour,To Get a Card,0.5,4.6,0.2174,0.1365,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Mateo Pellegrino,Player's shots on target,0.5,1.25,0.8,0.4543,1,4.0,1
+2026-12-07,Fiorentina vs Cagliari,Cher Ndour,To Score,0.5,3.8,0.2632,0.0763,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Nicolò Fagioli,To Score,0.5,6.1,0.1639,0.0223,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Mateo Pellegrino,To score at least 3 goals,2.5,30.0,0.0333,0.0019,1,2.0,0
+2026-12-07,Fiorentina vs Cagliari,Radu Dragusin,To Get a Card,0.5,4.7,0.2128,0.1619,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Franco Mastantuono,To give an assist,0.5,4.0,0.25,0.0482,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Pedro Goncalves,To Score,0.5,3.5,0.2857,0.1604,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Nicolò Fagioli,Player's shots on target,0.5,2.9,0.3448,0.0849,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Paul Mendy,To give an assist,0.5,6.0,0.1667,0.1011,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Paul Mendy,Player's shots on target,0.5,1.58,0.6329,0.4077,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Marco Brescianini,To give an assist,0.5,6.0,0.1667,0.1018,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,João Mário,To Get a Card,0.5,4.7,0.2128,0.0235,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,João Mário,To Score,0.5,8.0,0.125,0.0315,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Mateo Pellegrino,To score at least 2 goals,1.5,7.5,0.1333,0.0247,1,2.0,1
+2026-12-07,Fiorentina vs Cagliari,Pedro Goncalves,To give an assist,0.5,3.9,0.2564,0.1915,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Michel Adopo,To score at least 2 goals,1.5,76.0,0.0132,0.0028,1,1.0,0
+2026-12-07,Fiorentina vs Cagliari,Jacopo Fazzini,To score at least 2 goals,1.5,67.0,0.0149,0.005,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Michel Adopo,To Score,0.5,8.0,0.125,0.0743,1,1.0,1
+2026-12-07,Fiorentina vs Cagliari,Nicolò Fagioli,To Get a Card,0.5,5.0,0.2,0.0275,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,M'Bala Nzola,Player's shots on target,0.5,1.63,0.6135,0.1284,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Alieu Fadera,Player's shots on target,0.5,2.8,0.3571,0.0842,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Alieu Njie,To score at least 2 goals,1.5,18.0,0.0556,0.0013,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,João Mário,Player's shots on target,0.5,3.9,0.2564,0.0867,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Alieu Fadera,To Score,0.5,7.0,0.1429,0.0278,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Mateo Pellegrino,To Get a Card,0.5,4.8,0.2083,0.128,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Nicolò Fagioli,To give an assist,0.5,4.0,0.25,0.025,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Alessandro Deiola,Player's shots on target,0.5,3.3,0.303,0.1578,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,M'Bala Nzola,To Score,0.5,3.7,0.2703,0.0479,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Alieu Fadera,To score at least 2 goals,1.5,67.0,0.0149,0.0004,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Christ Inao Oulaï,To give an assist,0.5,5.0,0.2,0.0708,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Franco Mastantuono,To score at least 2 goals,1.5,9.5,0.1053,0.0125,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,M'Bala Nzola,To Get a Card,0.5,3.8,0.2632,0.0309,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Alessandro Deiola,To score at least 2 goals,1.5,71.0,0.0141,0.0004,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Paul Mendy,To Score,0.5,3.7,0.2703,0.1368,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Alieu Fadera,To Get a Card,0.5,4.0,0.25,0.048,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,M'Bala Nzola,To score at least 2 goals,1.5,19.0,0.0526,0.0012,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Alex Williams,To Score,0.5,12.0,0.0833,0.0271,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Ryan Naderi,To Score,0.5,2.23,0.4484,0.3161,1,2.0,1
+2026-12-07,Hibernian vs Rangers,Josh Mulligan,To Score,0.5,6.0,0.1667,0.0215,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Miguel Chaiwa,Player's shots on target,0.5,2.7,0.3704,0.1775,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Josh Mulligan,To score at least 2 goals,1.5,51.0,0.0196,0.0002,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Ryan Naderi,Player's shots on target,1.5,2.15,0.4651,0.2591,1,2.0,1
+2026-12-07,Hibernian vs Rangers,Kevin Kelsy,To score at least 3 goals,2.5,21.0,0.0476,0.0001,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Djeidi Gassama,Player's shots on target,0.5,1.6,0.625,0.4514,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Ryan Naderi,Player's shots on target,2.5,4.3,0.2326,0.0778,1,2.0,0
+2026-12-07,Hibernian vs Rangers,Nicolas Raskin,To score at least 2 goals,1.5,35.0,0.0286,0.0149,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Badredine Bouanani,To score at least 2 goals,1.5,23.0,0.0435,0.0101,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Djeidi Gassama,To Score,0.5,3.2,0.3125,0.109,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Olwethu Makhanya,To Get a Card,0.5,2.9,0.3448,0.1829,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Kevin Kelsy,Player's shots on target,1.5,1.85,0.5405,0.0161,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Miguel Chaiwa,To give an assist,0.5,7.5,0.1333,0.0857,1,0.0,0
+2026-12-07,Hibernian vs Rangers,James Penrice,To Get a Card,0.5,3.7,0.2703,0.1437,1,1.0,1
+2026-12-07,Hibernian vs Rangers,Nicky Cadden,Player's shots on target,0.5,2.8,0.3571,0.293,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Findlay Curtis,To give an assist,0.5,6.0,0.1667,0.0145,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Nicolas Raskin,To give an assist,0.5,4.7,0.2128,0.0879,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Badredine Bouanani,Player's shots on target,0.5,1.65,0.6061,0.4617,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Tuur Rommens,To Get a Card,0.5,3.5,0.2857,0.1519,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Findlay Curtis,To Score,0.5,3.0,0.3333,0.0413,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Owen Elding,Player's shots on target,0.5,1.5,0.6667,0.3502,1,1.0,1
+2026-12-07,Hibernian vs Rangers,Emmanuel Fernandez,To Get a Card,0.5,4.5,0.2222,0.1303,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Owen Elding,To give an assist,0.5,7.5,0.1333,0.0623,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Nicolas Raskin,Player's shots on target,1.5,7.0,0.1429,0.0891,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Josh Mulligan,Player's shots on target,1.5,9.5,0.1053,0.027,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Findlay Curtis,Player's shots on target,1.5,3.4,0.2941,0.0099,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Kevin Kelsy,Player's shots on target,3.5,6.75,0.1481,0.0,0,0.0,0
+2026-12-07,Hibernian vs Rangers,James Penrice,To give an assist,0.5,7.5,0.1333,0.0495,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Djeidi Gassama,Player's shots on target,1.5,3.7,0.2703,0.122,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Marko Ivezic,To give an assist,0.5,9.5,0.1053,0.0242,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Badredine Bouanani,Player's shots on target,1.5,3.9,0.2564,0.1283,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Owen Elding,Player's shots on target,2.5,8.0,0.125,0.0097,1,1.0,0
+2026-12-07,Hibernian vs Rangers,Emmanuel Fernandez,Player's shots on target,1.5,5.5,0.1818,0.0159,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Ben Godfrey,To give an assist,0.5,7.0,0.1429,0.0092,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Jamie McGrath,Player's shots on target,1.5,5.2,0.1923,0.0657,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Jason Kerr,To Get a Card,0.5,3.1,0.3226,0.0851,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Ben Godfrey,To Get a Card,0.5,3.7,0.2703,0.0308,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Jamie McGrath,To Get a Card,0.5,3.3,0.303,0.1631,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Jamie McGrath,To give an assist,0.5,6.0,0.1667,0.0738,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Badredine Bouanani,To Score,0.5,4.0,0.25,0.1388,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Ryan Naderi,To give an assist,0.5,3.7,0.2703,0.1626,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Nicky Cadden,To give an assist,0.5,6.75,0.1481,0.1154,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Jack Iredale,To Score,0.5,10.5,0.0952,0.0178,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Djeidi Gassama,To give an assist,0.5,3.3,0.303,0.1653,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Nicolas Raskin,To Score,0.5,4.6,0.2174,0.1677,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Emmanuel Fernandez,To Score,0.5,4.0,0.25,0.0685,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Josh Mulligan,To give an assist,0.5,4.8,0.2083,0.0838,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Alex Williams,To Get a Card,0.5,3.0,0.3333,0.0355,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Kevin Kelsy,To Get a Card,0.5,3.9,0.2564,0.0303,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Badredine Bouanani,To Get a Card,0.5,4.2,0.2381,0.1738,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Alex Williams,Player's shots on target,0.5,4.8,0.2083,0.0759,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Jack Iredale,To Get a Card,0.5,3.0,0.3333,0.0287,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Badredine Bouanani,To give an assist,0.5,3.4,0.2941,0.1257,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Owen Elding,To Get a Card,0.5,3.5,0.2857,0.1003,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Miguel Chaiwa,To Get a Card,0.5,2.8,0.3571,0.1877,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Josh Mulligan,Player's shots on target,0.5,2.6,0.3846,0.2231,1,0.0,0
+2026-12-07,Hibernian vs Rangers,James Penrice,Player's shots on target,0.5,3.5,0.2857,0.1588,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Nicolas Raskin,Player's shots on target,0.5,2.23,0.4484,0.3913,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Owen Elding,To score at least 2 goals,1.5,15.0,0.0667,0.0196,1,1.0,0
+2026-12-07,Hibernian vs Rangers,Kevin Kelsy,To Score,0.5,2.05,0.4878,0.0859,0,0.0,0
+2026-12-07,Hibernian vs Rangers,James Penrice,To Score,0.5,7.5,0.1333,0.02,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Ryan Naderi,Player's shots on target,0.5,1.2,0.8333,0.627,1,2.0,1
+2026-12-07,Hibernian vs Rangers,Jason Kerr,Player's shots on target,0.5,3.5,0.2857,0.1681,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Kevin Kelsy,Player's shots on target,2.5,3.3,0.303,0.001,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Kevin Kelsy,To score at least 2 goals,1.5,5.8,0.1724,0.0038,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Ben Godfrey,Player's shots on target,0.5,3.5,0.2857,0.067,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Marko Ivezic,To Score,0.5,10.0,0.1,0.0415,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Miguel Chaiwa,To Score,0.5,6.5,0.1538,0.0471,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Tuur Rommens,To Score,0.5,6.0,0.1667,0.0324,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Miguel Chaiwa,To score at least 2 goals,1.5,61.0,0.0164,0.0011,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Olwethu Makhanya,Player's shots on target,0.5,3.4,0.2941,0.1297,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Findlay Curtis,To Get a Card,0.5,4.2,0.2381,0.0278,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Marko Ivezic,To Get a Card,0.5,3.5,0.2857,0.1961,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Ben Godfrey,To Score,0.5,8.0,0.125,0.0249,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Nicolas Raskin,To Get a Card,0.5,3.4,0.2941,0.1825,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Jamie McGrath,Player's shots on target,0.5,1.95,0.5128,0.3399,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Ryan Naderi,To Get a Card,0.5,5.0,0.2,0.0953,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Ryan Naderi,To score at least 2 goals,1.5,7.0,0.1429,0.0563,1,2.0,1
+2026-12-07,Hibernian vs Rangers,Kevin Kelsy,To give an assist,0.5,3.3,0.303,0.0139,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Owen Elding,Player's shots on target,1.5,3.2,0.3125,0.0701,1,1.0,0
+2026-12-07,Hibernian vs Rangers,Tuur Rommens,To give an assist,0.5,5.75,0.1739,0.0981,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Jack Iredale,Player's shots on target,0.5,4.1,0.2439,0.0508,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Emmanuel Fernandez,To score at least 2 goals,1.5,23.0,0.0435,0.0024,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Marko Ivezic,Player's shots on target,0.5,4.1,0.2439,0.0847,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Nicky Cadden,To Score,0.5,6.5,0.1538,0.1264,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Jamie McGrath,To Score,0.5,4.5,0.2222,0.1487,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Findlay Curtis,Player's shots on target,0.5,1.52,0.6579,0.1374,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Kevin Kelsy,Player's shots on target,0.5,1.11,0.9009,0.1742,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Tuur Rommens,Player's shots on target,0.5,2.8,0.3571,0.1853,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Emmanuel Fernandez,Player's shots on target,0.5,1.98,0.5051,0.1731,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Owen Elding,To Score,0.5,3.2,0.3125,0.1915,1,1.0,1
+2026-12-07,Hibernian vs Rangers,Olwethu Makhanya,To Score,0.5,7.5,0.1333,0.0425,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Jason Kerr,To Score,0.5,9.0,0.1111,0.0184,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Findlay Curtis,To score at least 2 goals,1.5,14.0,0.0714,0.0009,0,0.0,0
+2026-12-07,Hibernian vs Rangers,Djeidi Gassama,To score at least 2 goals,1.5,16.0,0.0625,0.0062,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Josh Mulligan,To Get a Card,0.5,3.0,0.3333,0.1839,1,1.0,1
+2026-12-07,Hibernian vs Rangers,Djeidi Gassama,To Get a Card,0.5,4.8,0.2083,0.0884,1,0.0,0
+2026-12-07,Hibernian vs Rangers,Nicky Cadden,To Get a Card,0.5,3.5,0.2857,0.1125,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Chidera Ejuke,Player's shots on target,0.5,1.56,0.641,0.1026,0,1.0,1
+2026-12-07,Sevilla vs Malaga,Rubén Vargas,Player's shots on target,0.5,1.45,0.6897,0.36,1,2.0,1
+2026-12-07,Sevilla vs Malaga,Rubén Vargas,To score at least 3 goals,2.5,76.0,0.0132,0.0003,1,2.0,0
+2026-12-07,Sevilla vs Malaga,Félix Correia,To Get a Card,0.5,4.5,0.2222,0.1398,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Félix Correia,To score at least 2 goals,1.5,14.0,0.0714,0.0118,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Andres Castrin,To Get a Card,0.5,2.9,0.3448,0.2263,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Isaac Romero,To Score,0.5,2.8,0.3571,0.0596,0,1.0,1
+2026-12-07,Sevilla vs Malaga,Chidera Ejuke,To Get a Card,0.5,4.3,0.2326,0.0265,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Lucien Agoumé,To Get a Card,0.5,3.0,0.3333,0.2155,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Arouna Sangante,To Get a Card,0.5,3.2,0.3125,0.0563,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Félix Correia,To give an assist,0.5,3.5,0.2857,0.1095,1,1.0,1
+2026-12-07,Sevilla vs Malaga,Arouna Sangante,To Score,0.5,8.5,0.1176,0.021,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Diego Murillo,To Get a Card,0.5,2.6,0.3846,0.2071,1,1.0,1
+2026-12-07,Sevilla vs Malaga,Gabriel Suazo,Player's shots on target,0.5,3.5,0.2857,0.1505,1,1.0,1
+2026-12-07,Sevilla vs Malaga,Rubén Vargas,To give an assist,0.5,3.2,0.3125,0.1162,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Fernando Calero,To Score,0.5,16.0,0.0625,0.0178,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Rubén Vargas,To Get a Card,0.5,3.6,0.2778,0.1038,1,1.0,1
+2026-12-07,Sevilla vs Malaga,Adrián Niño,To Score,0.5,4.2,0.2381,0.3576,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Youssouf Fofana,Player's shots on target,0.5,1.74,0.5747,0.3928,1,1.0,1
+2026-12-07,Sevilla vs Malaga,Isaac Romero,Player's shots on target,0.5,1.32,0.7576,0.1298,0,1.0,1
+2026-12-07,Sevilla vs Malaga,Einar Galilea,To Get a Card,0.5,2.65,0.3774,0.0475,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Isaac Romero,To score at least 3 goals,2.5,56.0,0.0179,0.0,0,1.0,0
+2026-12-07,Sevilla vs Malaga,Pablo Martínez,To Score,0.5,10.5,0.0952,0.0882,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Juan Iglesias,Player's shots on target,0.5,3.6,0.2778,0.1989,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Gabriel Suazo,To Score,0.5,8.0,0.125,0.0142,1,1.0,1
+2026-12-07,Sevilla vs Malaga,Adrián Niño,To Get a Card,0.5,5.2,0.1923,0.0996,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Ramón Enríquez,To Score,0.5,12.0,0.0833,0.0238,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Rafa Rodríguez,To give an assist,0.5,5.75,0.1739,0.023,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Chidera Ejuke,To score at least 2 goals,1.5,16.0,0.0625,0.0005,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Lucas Stassin,Player's shots on target,3.5,8.0,0.125,0.007,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Ramón Enríquez,To Get a Card,0.5,3.3,0.303,0.0481,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Arouna Sangante,To give an assist,0.5,11.0,0.0909,0.0106,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Carlos Puga,To give an assist,0.5,15.0,0.0667,0.0224,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Juan Iglesias,To give an assist,0.5,8.0,0.125,0.0599,1,1.0,1
+2026-12-07,Sevilla vs Malaga,David Larrubia,To give an assist,0.5,10.0,0.1,0.0832,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Diego Murillo,Player's shots on target,0.5,5.5,0.1818,0.1102,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Ángel Recio,To Get a Card,0.5,2.65,0.3774,0.0867,1,1.0,1
+2026-12-07,Sevilla vs Malaga,Andres Castrin,To give an assist,0.5,11.5,0.087,0.0184,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Ángel Recio,Player's shots on target,0.5,6.5,0.1538,0.0931,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Chidera Ejuke,Player's shots on target,2.5,10.0,0.1,0.0002,0,1.0,0
+2026-12-07,Sevilla vs Malaga,Pablo Martínez,To score at least 2 goals,1.5,111.0,0.009,0.004,1,0.0,0
+2026-12-07,Sevilla vs Malaga,David Larrubia,Player's shots on target,1.5,7.5,0.1333,0.0937,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Ramón Enríquez,Player's shots on target,0.5,4.7,0.2128,0.0721,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Félix Correia,To Score,0.5,3.2,0.3125,0.1497,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Youssouf Fofana,To Score,0.5,4.5,0.2222,0.1104,1,1.0,1
+2026-12-07,Sevilla vs Malaga,Rubén Vargas,Player's shots on target,2.5,8.0,0.125,0.0106,1,2.0,0
+2026-12-07,Sevilla vs Malaga,Carlos Puga,Player's shots on target,0.5,6.5,0.1538,0.0664,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Fernando Calero,Player's shots on target,0.5,6.5,0.1538,0.0522,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Joaquín Muñoz,To score at least 2 goals,1.5,81.0,0.0123,0.0071,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Andres Castrin,To score at least 2 goals,1.5,91.0,0.011,0.0006,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Arouna Sangante,To score at least 2 goals,1.5,111.0,0.009,0.0002,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Adrián Niño,To score at least 3 goals,2.5,141.0,0.0071,0.0104,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Einar Galilea,Player's shots on target,0.5,5.75,0.1739,0.0587,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Félix Correia,Player's shots on target,2.5,8.5,0.1176,0.0065,1,2.0,0
+2026-12-07,Sevilla vs Malaga,Isaac Romero,Player's shots on target,2.5,6.0,0.1667,0.0004,0,1.0,0
+2026-12-07,Sevilla vs Malaga,Jose Salinas,Player's shots on target,0.5,6.5,0.1538,0.0693,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Adrián Niño,To give an assist,0.5,15.0,0.0667,0.086,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Joaquín Muñoz,To Get a Card,0.5,3.5,0.2857,0.0874,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Arouna Sangante,Player's shots on target,0.5,3.8,0.2632,0.0625,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Lucas Stassin,To give an assist,0.5,4.6,0.2174,0.1543,1,1.0,1
+2026-12-07,Sevilla vs Malaga,Isaac Romero,To Get a Card,0.5,3.7,0.2703,0.0699,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Rafa Rodríguez,To Get a Card,0.5,2.45,0.4082,0.029,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Rafa Rodríguez,To score at least 2 goals,1.5,71.0,0.0141,0.0004,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Pablo Martínez,To Get a Card,0.5,2.8,0.3571,0.1152,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Youssouf Fofana,Player's shots on target,1.5,4.5,0.2222,0.0899,1,1.0,0
+2026-12-07,Sevilla vs Malaga,Rafa Rodríguez,Player's shots on target,0.5,3.0,0.3333,0.0951,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Juan Iglesias,To Score,0.5,8.5,0.1176,0.036,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Carlos Puga,To Score,0.5,16.0,0.0625,0.0152,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Rafa Rodríguez,To Score,0.5,7.0,0.1429,0.0271,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Rubén Vargas,Player's shots on target,1.5,3.3,0.303,0.0744,1,2.0,1
+2026-12-07,Sevilla vs Malaga,Gabriel Suazo,To Get a Card,0.5,3.1,0.3226,0.1689,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Isaac Romero,To give an assist,0.5,4.6,0.2174,0.025,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Pablo Martínez,Player's shots on target,0.5,3.9,0.2564,0.2848,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Lucas Stassin,To Get a Card,0.5,4.0,0.25,0.0715,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Adrián Niño,Player's shots on target,0.5,1.74,0.5747,0.6849,1,0.0,0
+2026-12-07,Sevilla vs Malaga,David Larrubia,To Score,0.5,6.0,0.1667,0.1292,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Youssouf Fofana,To Get a Card,0.5,2.9,0.3448,0.114,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Rubén Vargas,To Score,0.5,3.3,0.303,0.1228,1,2.0,1
+2026-12-07,Sevilla vs Malaga,Andres Castrin,To Score,0.5,8.0,0.125,0.0338,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Lucien Agoumé,Player's shots on target,0.5,3.6,0.2778,0.16,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Ramón Enríquez,To give an assist,0.5,5.75,0.1739,0.0282,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Félix Correia,Player's shots on target,1.5,3.3,0.303,0.0543,1,2.0,1
+2026-12-07,Sevilla vs Malaga,Isaac Romero,To score at least 2 goals,1.5,11.0,0.0909,0.0018,0,1.0,0
+2026-12-07,Sevilla vs Malaga,Adrián Niño,Player's shots on target,1.5,4.4,0.2273,0.3211,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Joaquín Muñoz,Player's shots on target,0.5,3.0,0.3333,0.358,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Einar Galilea,To Score,0.5,15.0,0.0667,0.0206,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Lucas Stassin,To score at least 2 goals,1.5,7.0,0.1429,0.0259,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Jose Salinas,To Score,0.5,16.0,0.0625,0.0212,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Gabriel Suazo,To give an assist,0.5,4.6,0.2174,0.0322,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Lucas Stassin,To Score,0.5,2.2,0.4545,0.2189,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Chidera Ejuke,To score at least 3 goals,2.5,81.0,0.0123,0.0,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Chidera Ejuke,To Score,0.5,3.4,0.2941,0.0325,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Gabriel Suazo,To score at least 2 goals,1.5,81.0,0.0123,0.0001,1,1.0,0
+2026-12-07,Sevilla vs Malaga,Isaac Romero,Player's shots on target,1.5,2.7,0.3704,0.0088,0,1.0,0
+2026-12-07,Sevilla vs Malaga,Félix Correia,Player's shots on target,0.5,1.47,0.6803,0.3109,1,2.0,1
+2026-12-07,Sevilla vs Malaga,David Larrubia,To Get a Card,0.5,4.3,0.2326,0.1583,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Félix Correia,To score at least 3 goals,2.5,71.0,0.0141,0.0006,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Juan Iglesias,To score at least 2 goals,1.5,81.0,0.0123,0.0007,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Juan Iglesias,To Get a Card,0.5,3.8,0.2632,0.1786,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Carlos Puga,To Get a Card,0.5,2.5,0.4,0.2029,1,1.0,1
+2026-12-07,Sevilla vs Malaga,Ángel Recio,To Score,0.5,17.0,0.0588,0.0177,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Pablo Martínez,To give an assist,0.5,7.0,0.1429,0.1609,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Chidera Ejuke,Player's shots on target,1.5,3.7,0.2703,0.0055,0,1.0,0
+2026-12-07,Sevilla vs Malaga,Andres Castrin,Player's shots on target,0.5,3.7,0.2703,0.1518,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Diego Murillo,To Score,0.5,15.0,0.0667,0.0494,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Lucas Stassin,Player's shots on target,0.5,1.14,0.8772,0.5232,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Jose Salinas,To Get a Card,0.5,2.8,0.3571,0.0323,0,0.0,0
+2026-12-07,Sevilla vs Malaga,Lucien Agoumé,To score at least 2 goals,1.5,81.0,0.0123,0.0009,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Lucien Agoumé,To Score,0.5,8.5,0.1176,0.0429,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Chidera Ejuke,To give an assist,0.5,3.7,0.2703,0.0122,0,2.0,1
+2026-12-07,Sevilla vs Malaga,Youssouf Fofana,To score at least 2 goals,1.5,30.0,0.0333,0.0063,1,1.0,0
+2026-12-07,Sevilla vs Malaga,David Larrubia,To score at least 2 goals,1.5,46.0,0.0217,0.0087,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Rubén Vargas,To score at least 2 goals,1.5,15.0,0.0667,0.0079,1,2.0,1
+2026-12-07,Sevilla vs Malaga,Joaquín Muñoz,To Score,0.5,8.0,0.125,0.117,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Youssouf Fofana,To give an assist,0.5,6.5,0.1538,0.1394,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Lucas Stassin,Player's shots on target,1.5,1.96,0.5102,0.1701,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Adrián Niño,To score at least 2 goals,1.5,26.0,0.0385,0.0733,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Lucien Agoumé,To give an assist,0.5,6.25,0.16,0.0931,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Fernando Calero,To Get a Card,0.5,2.7,0.3704,0.0332,0,0.0,0
+2026-12-07,Sevilla vs Malaga,David Larrubia,Player's shots on target,0.5,2.38,0.4202,0.4004,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Lucas Stassin,Player's shots on target,2.5,3.7,0.2703,0.0393,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Joaquín Muñoz,To give an assist,0.5,6.25,0.16,0.113,1,0.0,0
+2026-12-07,Sevilla vs Malaga,Lucas Stassin,To score at least 3 goals,2.5,29.0,0.0345,0.0021,1,0.0,0
