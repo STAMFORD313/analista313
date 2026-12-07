@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 07/12/2026 08:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 07/12/2026 08:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Seattle Seahawks vs Dallas Cowboys — 08/12 · 02:15
 
