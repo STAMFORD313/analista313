@@ -10397,3 +10397,15 @@ fecha,deporte,mercado,p,implied,odds,edge,gano,retorno,clv,apostada,ia,ia_aposta
 2026-12-08,🎮⚽,A,0.476,0.337,2.6,0.238,0,0.0,,0,,,2026-12-08T20:52,7d4889e,,Unibet
 2026-12-08,🎮⚽,H,0.291,0.216,4.0,0.166,0,0.0,,0,,,2026-12-08T20:52,7d4889e,,Unibet
 2026-12-08,🎮⚽,A,0.355,0.284,3.05,0.084,0,0.0,,0,,,2026-12-08T21:22,8b37358,,Unibet
+2026-12-08,🏆,away,0.424,0.366,2.6,0.103,0,0.0,-0.101,0,,,2026-12-06T00:19,c5ec3b9,AEK Athens: sin bajas; Galatasaray: sin bajas,DraftKings
+2026-12-08,🏆,away,0.296,0.182,5.25,0.555,0,0.0,-0.252,0,,,2026-12-06T00:19,c5ec3b9,AS Roma: sin bajas; Sporting CP: sin bajas,DraftKings
+2026-12-08,🏆,home,0.273,0.255,3.75,0.025,0,0.0,-0.041,0,,,2026-12-06T00:19,c5ec3b9,Aston Villa: sin bajas; Paris Saint-Germain: sin bajas,DraftKings
+2026-12-08,🏆,home,0.577,0.499,1.909,0.101,1,1.909,-0.083,0,sin IA,True,2026-12-06T00:19,c5ec3b9,Barcelona: sin bajas; Manchester City: sin bajas,DraftKings
+2026-12-08,🏆,home,0.862,0.826,1.154,-0.005,0,0.0,-0.035,0,,,2026-12-06T00:19,c5ec3b9,Bayern Munich: sin bajas; Slavia Prague: sin bajas,DraftKings
+2026-12-08,🏆,home,0.579,0.476,2.0,0.159,0,0.0,-0.062,0,sin IA,True,2026-12-06T00:19,c5ec3b9,Manchester United: sin bajas; RB Leipzig: sin bajas,DraftKings
+2026-12-08,🏆,away,0.347,0.241,3.95,0.37,0,0.0,-0.121,0,,,2026-12-06T00:19,c5ec3b9,Napoli: sin bajas; Club Brugge: sin bajas,DraftKings
+2026-12-08,⚽💎⚽,U25,0.4762,0.4762,2.21,0.0548,0,0.0,,0,,,2026-12-08T18:50,15248b0,,Smarkets
+2026-12-08,🎮⚽,A,0.353,0.258,3.35,0.182,0,0.0,,0,,,2026-12-08T21:22,8b37358,,Unibet
+2026-12-08,🎮⚽,A,0.47,0.362,2.4,0.128,0,0.0,,0,,,2026-12-08T21:22,8b37358,,Unibet
+2026-12-08,🎮⚽,H,0.341,0.271,3.2,0.091,0,0.0,,0,,,2026-12-08T21:50,81619bd,,Unibet
+2026-12-08,🎮⚽,H,0.31,0.255,3.4,0.053,0,0.0,,0,,,2026-12-08T21:50,81619bd,,Unibet
