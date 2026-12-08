@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 08/12/2026 14:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 08/12/2026 14:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Carrarese vs Pisa — 08/12 · 15:00
 
