@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 08/12/2026 14:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Uncle vs Bomb1to — 08/12 · 14:49
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Uncle** @ **3.00** (Unibet) · prob 43% vs casas 29% · ventaja +28%
-
-- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 96.290 partidos)  
-Goles esperados: Uncle 2.97 · Bomb1to 2.86  
-Ganador: Uncle 43% · empate 20% · Bomb1to 38%  
-Total: más de 5.5 goles 53% · menos 47%  
-Hándicap Uncle: −1.5 28% · −2.5 16%  
-🔎 **Claves**  
-• Forma: Uncle ➖➖❌➖✅ | Bomb1to ➖❌❌➖➖  
-• Partidos: Uncle 1085 | Bomb1to 1761  
-• Liga: Champions League B  
-• Unibet: 1 3.00 · X 2.88 · 2 2.10 (sin margen 29%/30%/41%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.00 (+28%) · Paf España 3.00 (+28%)  
-
-## steeffant vs trisedmice — 08/12 · 15:06
-
-👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana steeffant** @ **2.70** (Unibet) · prob 45% vs casas 33% · ventaja +23%
-
-- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 96.312 partidos)  
-Goles esperados: steeffant 4.27 · trisedmice 4.03  
-Ganador: steeffant 45% · empate 16% · trisedmice 39%  
-Total: más de 8.5 goles 45% · menos 55%  
-Hándicap steeffant: −1.5 33% · −2.5 21%  
-🔎 **Claves**  
-• Forma: steeffant ➖✅✅✅✅ | trisedmice ✅➖✅❌❌  
-• Partidos: steeffant 1205 | trisedmice 233  
-• Liga: International A 2x6  
-• Unibet: 1 2.70 · X 5.20 · 2 1.75 (sin margen 33%/17%/50%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.70 (+23%) · Paf España 2.70 (+23%)  
+Actualizado 08/12/2026 15:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## trisedmice vs Piljar — 08/12 · 15:24
 
@@ -77,4 +39,23 @@ Hándicap Dov1n: −1.5 34% · −2.5 21%
 • Liga: Serie A  
 • Unibet: 1 1.36 · X 6.75 · 2 3.70 (sin margen 64%/13%/23%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 6.75 (+19%) · Paf España 6.75 (+19%)  
+
+## marto1505 vs Noltzer — 08/12 · 15:34
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **7.50** (Unibet) · prob 15% vs casas 12% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 96.346 partidos)  
+Goles esperados: marto1505 2.29 · Noltzer 3.82  
+Ganador: marto1505 15% · empate 15% · Noltzer 70%  
+Total: más de 6.5 goles 41% · menos 59%  
+Hándicap Noltzer: −1.5 50% · −2.5 34%  
+🔎 **Claves**  
+• Forma: marto1505 ✅✅❌❌❌ | Noltzer ❌✅❌➖❌  
+• Partidos: marto1505 311 | Noltzer 372  
+• Liga: Serie A  
+• Unibet: 1 4.40 · X 7.50 · 2 1.27 (sin margen 20%/12%/69%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.50 (+10%) · Paf España 7.50 (+10%)  
 
