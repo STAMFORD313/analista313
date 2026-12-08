@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 08/12/2026 17:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 08/12/2026 17:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Sampdoria vs Modena — 08/12 · 19:30
 
