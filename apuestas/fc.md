@@ -1,80 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 08/12/2026 19:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 08/12/2026 19:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## aguuero vs trisedmice — 08/12 · 19:30
+## malverz vs Han — 08/12 · 20:28
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana aguuero** @ **3.60** (Unibet) · prob 36% vs casas 24% · ventaja +29%
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana malverz** @ **2.18** (Unibet) · prob 52% vs casas 40% · ventaja +14%
 
-- ✅ Valor: ventaja +29% (mín. 16% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 96.540 partidos)  
-Goles esperados: aguuero 4.01 · trisedmice 4.29  
-Ganador: aguuero 36% · empate 16% · trisedmice 48%  
-Total: más de 8.5 goles 45% · menos 55%  
-Hándicap trisedmice: −1.5 33% · −2.5 22%  
+📊 **Escenarios** (Poisson por jugador, 96.590 partidos)  
+Goles esperados: malverz 3.82 · Han 3.21  
+Ganador: malverz 52% · empate 17% · Han 31%  
+Total: más de 7.5 goles 41% · menos 59%  
+Hándicap malverz: −1.5 36% · −2.5 23%  
 🔎 **Claves**  
-• Forma: aguuero ❌➖❌✅❌ | trisedmice ❌✅❌✅❌  
-• Partidos: aguuero 266 | trisedmice 242  
-• Liga: Champions League B 2x6  
-• Unibet: 1 3.60 · X 6.25 · 2 1.40 (sin margen 24%/14%/62%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.60 (+29%) · Paf España 3.60 (+29%)  
+• Forma: malverz ✅✅✅➖✅ | Han ❌➖❌❌❌  
+• Partidos: malverz 409 | Han 354  
+• Liga: Europa League  
+• Unibet: 1 2.18 · X 4.80 · 2 2.08 (sin margen 40%/18%/42%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.18 (+14%) · Paf España 2.18 (+14%)  
 
-## Buu vs steeffant — 08/12 · 19:30
+## CIDCUDI vs Shinobu — 08/12 · 20:32
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Buu** @ **3.05** (Unibet) · prob 38% vs casas 28% · ventaja +17%
+👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana Shinobu** @ **1.89** (Unibet) · prob 58% vs casas 46% · ventaja +10%
 
-- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 96.590 partidos)  
+Goles esperados: CIDCUDI 2.40 · Shinobu 3.10  
+Ganador: CIDCUDI 23% · empate 19% · Shinobu 58%  
+Total: más de 5.5 goles 47% · menos 53%  
+Hándicap Shinobu: −1.5 36% · −2.5 21%  
+🔎 **Claves**  
+• Forma: CIDCUDI ❌➖❌❌➖ | Shinobu ✅❌❌➖❌  
+• Partidos: CIDCUDI 326 | Shinobu 2078  
+• Liga: Copa America  
+• Unibet: 1 2.85 · X 3.70 · 2 1.89 (sin margen 31%/23%/46%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.89 (+9%) · Paf España 1.89 (+9%)  
+
+## Maki vs Krkula — 08/12 · 20:34
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Krkula** @ **2.14** (Unibet) · prob 52% vs casas 41% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 96.568 partidos)  
-Goles esperados: Buu 5.11 · steeffant 5.48  
-Ganador: Buu 38% · empate 14% · steeffant 48%  
-Total: más de 10.5 goles 49% · menos 51%  
-Hándicap steeffant: −1.5 36% · −2.5 25%  
+📊 **Escenarios** (Poisson por jugador, 96.590 partidos)  
+Goles esperados: Maki 3.66 · Krkula 4.36  
+Ganador: Maki 32% · empate 16% · Krkula 52%  
+Total: más de 8.5 goles 41% · menos 59%  
+Hándicap Krkula: −1.5 39% · −2.5 26%  
 🔎 **Claves**  
-• Forma: Buu ✅❌➖✅❌ | steeffant ✅✅❌✅✅  
-• Partidos: Buu 1065 | steeffant 1216  
-• Liga: Champions League B 2x6  
-• Unibet: 1 3.05 · X 7.00 · 2 1.46 (sin margen 28%/12%/59%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.05 (+17%) · Paf España 3.05 (+17%)  
-
-## Krkula vs hit — 08/12 · 19:38
-
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Krkula** @ **2.50** (Unibet) · prob 46% vs casas 35% · ventaja +15%
-
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 96.568 partidos)  
-Goles esperados: Krkula 2.90 · hit 2.49  
-Ganador: Krkula 46% · empate 20% · hit 34%  
-Total: más de 5.5 goles 45% · menos 55%  
-Hándicap Krkula: −1.5 31% · −2.5 18%  
-🔎 **Claves**  
-• Forma: Krkula ❌✅✅✅❌ | hit ❌❌❌❌❌  
-• Partidos: Krkula 972 | hit 1019  
-• Liga: Super Lig  
-• Unibet: 1 2.50 · X 3.60 · 2 2.12 (sin margen 35%/24%/41%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.50 (+15%) · Paf España 2.50 (+15%)  
-
-## Piljar vs Buu — 08/12 · 19:48
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Buu** @ **3.05** (Unibet) · prob 40% vs casas 28% · ventaja +21%
-
-- ✅ Valor: ventaja +21% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 96.568 partidos)  
-Goles esperados: Piljar 4.57 · Buu 4.56  
-Ganador: Piljar 45% · empate 15% · Buu 40%  
-Total: más de 9.5 goles 43% · menos 57%  
-Hándicap Piljar: −1.5 31% · −2.5 20%  
-🔎 **Claves**  
-• Forma: Piljar ❌➖✅❌❌ | Buu ✅❌➖✅❌  
-• Partidos: Piljar 808 | Buu 1065  
-• Liga: Champions League B 2x6  
-• Unibet: 1 1.49 · X 6.50 · 2 3.05 (sin margen 58%/13%/28%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.05 (+21%) · Paf España 3.05 (+21%)  
+• Forma: Maki ❌✅✅❌✅ | Krkula ✅✅❌❌✅  
+• Partidos: Maki 1138 | Krkula 974  
+• Liga: Premier League  
+• Unibet: 1 2.02 · X 5.60 · 2 2.14 (sin margen 43%/16%/41%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.14 (+12%) · Paf España 2.14 (+12%)  
 
