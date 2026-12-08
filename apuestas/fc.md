@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 08/12/2026 21:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 08/12/2026 22:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Maki vs Dicca — 08/12 · 21:58
+## hotShot vs RossFCDK — 08/12 · 22:34
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Dicca** @ **2.70** (Unibet) · prob 50% vs casas 32% · ventaja +36%
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana RossFCDK** @ **3.05** (Unibet) · prob 36% vs casas 28% · ventaja +8%
 
-- ❌ Valor: ventaja +36% (mín. 17% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 96.698 partidos)  
-Goles esperados: Maki 3.68 · Dicca 4.03  
-Ganador: Maki 33% · empate 16% · Dicca 50%  
-Total: más de 7.5 goles 51% · menos 49%  
-Hándicap Dicca: −1.5 34% · −2.5 21%  
+📊 **Escenarios** (Poisson por jugador, 96.730 partidos)  
+Goles esperados: hotShot 2.32 · RossFCDK 2.09  
+Ganador: hotShot 42% · empate 23% · RossFCDK 36%  
+Total: más de 4.5 goles 45% · menos 55%  
+Hándicap hotShot: −1.5 26% · −2.5 13%  
 🔎 **Claves**  
-• Forma: Maki ❌➖❌❌✅ | Dicca ➖✅➖❌❌  
-• Partidos: Maki 1146 | Dicca 1199  
-• Liga: Premier League  
-• Unibet: 1 1.75 · X 5.00 · 2 2.70 (sin margen 50%/18%/32%) · ventaja +36%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.70 (+36%) · Paf España 2.70 (+36%)  
-
-## RossFCDK vs Kray — 08/12 · 22:10
-
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana RossFCDK** @ **4.00** (Unibet) · prob 29% vs casas 22% · ventaja +17%
-
-- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 96.698 partidos)  
-Goles esperados: RossFCDK 2.53 · Kray 3.26  
-Ganador: RossFCDK 29% · empate 19% · Kray 52%  
-Total: más de 5.5 goles 52% · menos 48%  
-Hándicap Kray: −1.5 37% · −2.5 22%  
-🔎 **Claves**  
-• Forma: RossFCDK ✅✅✅❌❌ | Kray ❌❌➖✅✅  
-• Partidos: RossFCDK 835 | Kray 901  
+• Forma: hotShot ➖❌➖❌❌ | RossFCDK ✅✅✅❌❌  
+• Partidos: hotShot 868 | RossFCDK 835  
 • Liga: Portugal Primera  
-• Unibet: 1 4.00 · X 5.40 · 2 1.38 (sin margen 22%/16%/62%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 4.00 (+17%) · Paf España 4.00 (+17%)  
+• Unibet: 1 2.55 · X 2.30 · 2 3.05 (sin margen 34%/38%/28%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.05 (+8%) · Paf España 3.05 (+8%)  
 
-## aguuero vs Buu — 08/12 · 22:14
+## RossFCDK vs OG — 08/12 · 22:46
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Buu** @ **2.60** (Unibet) · prob 48% vs casas 34% · ventaja +24%
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana OG** @ **3.35** (Unibet) · prob 35% vs casas 26% · ventaja +18%
 
-- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 96.698 partidos)  
-Goles esperados: aguuero 4.84 · Buu 5.23  
-Ganador: aguuero 38% · empate 14% · Buu 48%  
-Total: más de 10.5 goles 43% · menos 57%  
-Hándicap Buu: −1.5 36% · −2.5 25%  
+📊 **Escenarios** (Poisson por jugador, 96.730 partidos)  
+Goles esperados: RossFCDK 2.76 · OG 2.68  
+Ganador: RossFCDK 44% · empate 20% · OG 35%  
+Total: más de 5.5 goles 46% · menos 54%  
+Hándicap RossFCDK: −1.5 27% · −2.5 14%  
 🔎 **Claves**  
-• Forma: aguuero ✅❌✅❌❌ | Buu ❌❌✅❌❌  
-• Partidos: aguuero 272 | Buu 1070  
-• Liga: Champions League B 2x6  
-• Unibet: 1 1.76 · X 5.30 · 2 2.60 (sin margen 50%/17%/34%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.60 (+24%) · Paf España 2.60 (+24%)  
+• Forma: RossFCDK ✅✅✅❌❌ | OG ➖❌❌✅✅  
+• Partidos: RossFCDK 835 | OG 872  
+• Liga: Portugal Primera  
+• Unibet: 1 2.08 · X 2.65 · 2 3.35 (sin margen 42%/33%/26%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.35 (+18%) · Paf España 3.35 (+18%)  
+
+## Pavlinho19 vs Tesla — 08/12 · 22:52
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Tesla** @ **2.40** (Unibet) · prob 47% vs casas 36% · ventaja +13%
+
+- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 96.730 partidos)  
+Goles esperados: Pavlinho19 2.86 · Tesla 3.08  
+Ganador: Pavlinho19 34% · empate 19% · Tesla 47%  
+Total: más de 5.5 goles 55% · menos 45%  
+Hándicap Tesla: −1.5 29% · −2.5 17%  
+🔎 **Claves**  
+• Forma: Pavlinho19 ❌❌❌➖❌ | Tesla ✅✅❌✅➖  
+• Partidos: Pavlinho19 1415 | Tesla 1483  
+• Liga: LaLiga  
+• Unibet: 1 2.15 · X 3.70 · 2 2.40 (sin margen 40%/23%/36%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.40 (+13%) · Paf España 2.40 (+13%)  
 
