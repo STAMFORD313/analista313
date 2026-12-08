@@ -1,42 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 08/12/2026 16:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 08/12/2026 17:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Gazi vs ramzes — 08/12 · 16:50
+## Maki vs Dicca — 08/12 · 17:28
 
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **6.00** (Unibet) · prob 20% vs casas 15% · ventaja +22%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Dicca** @ **2.40** (Unibet) · prob 48% vs casas 36% · ventaja +16%
 
-- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 96.433 partidos)  
-Goles esperados: Gazi 2.79 · ramzes 2.50  
-Ganador: Gazi 48% · empate 20% · ramzes 32%  
-Total: más de 5.5 goles 44% · menos 56%  
-Hándicap Gazi: −1.5 29% · −2.5 16%  
-🔎 **Claves**  
-• Forma: Gazi ✅✅✅❌✅ | ramzes ✅❌✅✅✅  
-• Partidos: Gazi 876 | ramzes 1484  
-• Liga: Eredivisie  
-• Unibet: 1 1.83 · X 6.00 · 2 2.35 (sin margen 48%/15%/37%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.00 (+22%) · Paf España 6.00 (+22%)  
-
-## Piljar vs trisedmice — 08/12 · 16:54
-
-👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Piljar** @ **2.55** (Unibet) · prob 41% vs casas 34% · ventaja +5%
-
-- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 96.433 partidos)  
-Goles esperados: Piljar 3.63 · trisedmice 3.67  
-Ganador: Piljar 41% · empate 17% · trisedmice 41%  
-Total: más de 7.5 goles 45% · menos 55%  
-Hándicap trisedmice: −1.5 29% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 96.462 partidos)  
+Goles esperados: Maki 3.58 · Dicca 4.00  
+Ganador: Maki 35% · empate 17% · Dicca 48%  
+Total: más de 7.5 goles 49% · menos 51%  
+Hándicap Dicca: −1.5 34% · −2.5 22%  
 🔎 **Claves**  
-• Forma: Piljar ❌✅❌❌✅ | trisedmice ❌✅✅❌✅  
-• Partidos: Piljar 801 | trisedmice 237  
-• Liga: International A 2x6  
-• Unibet: 1 2.55 · X 5.10 · 2 1.80 (sin margen 34%/17%/49%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+5%) · Paf España 2.55 (+5%)  
+• Forma: Maki ❌✅❌✅❌ | Dicca ❌➖❌➖❌  
+• Partidos: Maki 1130 | Dicca 1183  
+• Liga: Champions League B  
+• Unibet: 1 1.90 · X 4.90 · 2 2.40 (sin margen 46%/18%/36%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.40 (+16%) · Paf España 2.40 (+16%)  
+
+## Shinobu vs SDI — 08/12 · 17:38
+
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **5.50** (Unibet) · prob 20% vs casas 16% · ventaja +8%
+
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 96.462 partidos)  
+Goles esperados: Shinobu 2.89 · SDI 2.95  
+Ganador: Shinobu 39% · empate 20% · SDI 41%  
+Total: más de 5.5 goles 53% · menos 47%  
+Hándicap SDI: −1.5 27% · −2.5 15%  
+🔎 **Claves**  
+• Forma: Shinobu ✅❌✅✅✅ | SDI ❌❌❌➖✅  
+• Partidos: Shinobu 2069 | SDI 990  
+• Liga: Eredivisie  
+• Unibet: 1 1.93 · X 5.50 · 2 2.25 (sin margen 45%/16%/39%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.50 (+8%) · Paf España 5.50 (+8%)  
 
