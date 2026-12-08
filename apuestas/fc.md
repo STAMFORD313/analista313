@@ -1,6 +1,44 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 08/12/2026 19:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 08/12/2026 20:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+
+## Buu vs aguuero — 08/12 · 20:24
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Buu** @ **2.25** (Unibet) · prob 48% vs casas 39% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 96.614 partidos)  
+Goles esperados: Buu 5.29 · aguuero 4.89  
+Ganador: Buu 48% · empate 14% · aguuero 38%  
+Total: más de 10.5 goles 44% · menos 56%  
+Hándicap Buu: −1.5 36% · −2.5 25%  
+🔎 **Claves**  
+• Forma: Buu ➖✅❌❌❌ | aguuero ✅❌❌✅❌  
+• Partidos: Buu 1067 | aguuero 269  
+• Liga: Champions League B 2x6  
+• Unibet: 1 2.25 · X 5.10 · 2 1.98 (sin margen 39%/17%/44%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.25 (+7%) · Paf España 2.25 (+7%)  
+
+## Piljar vs trisedmice — 08/12 · 20:24
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Piljar** @ **2.55** (Unibet) · prob 42% vs casas 34% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 96.614 partidos)  
+Goles esperados: Piljar 3.81 · trisedmice 3.77  
+Ganador: Piljar 42% · empate 17% · trisedmice 41%  
+Total: más de 7.5 goles 49% · menos 51%  
+Hándicap Piljar: −1.5 29% · −2.5 18%  
+🔎 **Claves**  
+• Forma: Piljar ➖✅❌❌✅ | trisedmice ✅❌✅✅❌  
+• Partidos: Piljar 809 | trisedmice 245  
+• Liga: Champions League B 2x6  
+• Unibet: 1 2.55 · X 5.00 · 2 1.82 (sin margen 34%/18%/48%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.55 (+7%) · Paf España 2.55 (+7%)  
 
 ## malverz vs Han — 08/12 · 20:28
 
@@ -58,4 +96,23 @@ Hándicap Krkula: −1.5 39% · −2.5 26%
 • Liga: Premier League  
 • Unibet: 1 2.02 · X 5.60 · 2 2.14 (sin margen 43%/16%/41%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.14 (+12%) · Paf España 2.14 (+12%)  
+
+## Dicca vs chevare — 08/12 · 20:34
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Dicca** @ **2.50** (Unibet) · prob 44% vs casas 35% · ventaja +9%
+
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 96.614 partidos)  
+Goles esperados: Dicca 3.18 · chevare 3.04  
+Ganador: Dicca 44% · empate 19% · chevare 38%  
+Total: más de 6.5 goles 43% · menos 57%  
+Hándicap Dicca: −1.5 29% · −2.5 17%  
+🔎 **Claves**  
+• Forma: Dicca ❌✅✅❌✅ | chevare ✅✅✅❌❌  
+• Partidos: Dicca 1193 | chevare 903  
+• Liga: Premier League  
+• Unibet: 1 2.50 · X 4.75 · 2 1.87 (sin margen 35%/18%/47%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.50 (+9%) · Paf España 2.50 (+9%)  
 
