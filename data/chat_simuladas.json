@@ -5739,7 +5739,10 @@
     "away": "Miami Heat",
     "txt": "Gana Miami Heat",
     "odds": 2.0,
-    "p": 0.52955
+    "p": 0.52955,
+    "ok": false,
+    "por": "ganó Indiana Pacers 138-110",
+    "clv": -0.216
    },
    {
     "src": "espn:nba",
@@ -5750,15 +5753,18 @@
     "away": "Golden State Warriors",
     "txt": "Gana New Orleans Pelicans",
     "odds": 2.3,
-    "p": 0.45036999999999994
+    "p": 0.45036999999999994,
+    "ok": false,
+    "por": "ganó Golden State Warriors 120-119",
+    "clv": -0.007
    }
   ],
   "odds": 7.41,
   "p": 0.15280274284345,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261207200049532389",
@@ -5783,7 +5789,10 @@
     "away": "Brooklyn Nets",
     "txt": "Gana Chicago Bulls",
     "odds": 1.676,
-    "p": 0.60983
+    "p": 0.60983,
+    "ok": false,
+    "por": "ganó Brooklyn Nets 118-91",
+    "clv": -0.142
    },
    {
     "code": null,
@@ -5798,8 +5807,8 @@
   "odds": 6.41,
   "p": 0.1706858919402,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  }
 ]
