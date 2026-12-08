@@ -1,6 +1,6 @@
 # 🏆 Champions·Europa · apuestas de valor
 
-Actualizado 08/12/2026 20:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 08/12/2026 20:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## AEK Athens vs Galatasaray — 08/12 · 21:00
 
