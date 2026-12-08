@@ -95709,3 +95709,17 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2418628,2026-12-08T01:02:00Z,264381,Volta Club World Cup,Andrew,Koss,4.0,4.0
 2419613,2026-12-08T01:00:00Z,264349,World Cup B,Taz,Hyper,5.0,5.0
 2419614,2026-12-08T01:00:00Z,264349,World Cup B,Lumix,Tesla,1.0,3.0
+2418681,2026-12-08T01:00:00Z,264353,Argentina Super League 2x6,Solya,URIST,8.0,3.0
+2418682,2026-12-08T01:18:00Z,264353,Argentina Super League 2x6,Solya,Stenido,8.0,3.0
+2419091,2026-12-08T01:08:00Z,264385,World Cup A,RossFCDK,DangerDim77,2.0,3.0
+2419092,2026-12-08T01:08:00Z,264385,World Cup A,hotShot,OG,5.0,4.0
+2418629,2026-12-08T01:11:00Z,264381,Volta Club World Cup,fantazer,Andrew,6.0,4.0
+2418630,2026-12-08T01:11:00Z,264381,Volta Club World Cup,Yerema,Kostolom89,7.0,5.0
+2419615,2026-12-08T01:12:00Z,264349,World Cup B,Tesla,Taz,3.0,1.0
+2419616,2026-12-08T01:12:00Z,264349,World Cup B,Hyper,Totti,5.0,3.0
+2419617,2026-12-08T01:24:00Z,264349,World Cup B,Totti,Tesla,5.0,5.0
+2419618,2026-12-08T01:24:00Z,264349,World Cup B,Taz,Lumix,5.0,2.0
+2419333,2026-12-08T01:15:00Z,264401,Champions League B,reddevil,Kavviro,2.0,12.0
+2419334,2026-12-08T01:15:00Z,264401,Champions League B,ssstasonn,kkikus,3.0,6.0
+2419335,2026-12-08T01:27:00Z,264401,Champions League B,kkikus,reddevil,9.0,1.0
+2419336,2026-12-08T01:27:00Z,264401,Champions League B,Kavviro,goldfer,3.0,2.0

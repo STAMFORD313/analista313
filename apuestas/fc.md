@@ -1,63 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 08/12/2026 02:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 08/12/2026 02:45 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Taz vs Lumix — 08/12 · 02:24
+## Totti vs Taz — 08/12 · 02:48
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Lumix** @ **2.30** (Unibet) · prob 48% vs casas 38% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Totti** @ **2.70** (Unibet) · prob 40% vs casas 32% · ventaja +7%
 
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 95.710 partidos)  
-Goles esperados: Taz 3.04 · Lumix 3.31  
-Ganador: Taz 34% · empate 18% · Lumix 48%  
-Total: más de 6.5 goles 45% · menos 55%  
-Hándicap Lumix: −1.5 31% · −2.5 18%  
-🔎 **Claves**  
-• Forma: Taz ❌❌❌❌➖ | Lumix ➖✅➖✅❌  
-• Partidos: Taz 1475 | Lumix 1503  
-• Liga: World Cup B  
-• Unibet: 1 2.17 · X 3.95 · 2 2.30 (sin margen 40%/22%/38%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.30 (+10%) · Paf España 2.30 (+10%)  
-
-## kkikus vs reddevil — 08/12 · 02:27
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana kkikus** @ **2.12** (Unibet) · prob 56% vs casas 41% · ventaja +19%
-
-- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 95.710 partidos)  
-Goles esperados: kkikus 3.75 · reddevil 2.98  
-Ganador: kkikus 56% · empate 17% · reddevil 27%  
+📊 **Escenarios** (Poisson por jugador, 95.724 partidos)  
+Goles esperados: Totti 3.32 · Taz 3.43  
+Ganador: Totti 40% · empate 18% · Taz 42%  
 Total: más de 6.5 goles 51% · menos 49%  
-Hándicap kkikus: −1.5 38% · −2.5 25%  
+Hándicap Taz: −1.5 29% · −2.5 17%  
 🔎 **Claves**  
-• Forma: kkikus ❌✅✅❌❌ | reddevil ❌❌❌✅❌  
-• Partidos: kkikus 1494 | reddevil 405  
-• Liga: Champions League B  
-• Unibet: 1 2.12 · X 5.00 · 2 2.12 (sin margen 41%/17%/41%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.12 (+19%) · Paf España 2.12 (+19%)  
-
-## reddevil vs ssstasonn — 08/12 · 02:39
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana ssstasonn** @ **3.00** (Unibet) · prob 38% vs casas 29% · ventaja +13%
-
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 95.710 partidos)  
-Goles esperados: reddevil 3.58 · ssstasonn 3.35  
-Ganador: reddevil 45% · empate 18% · ssstasonn 38%  
-Total: más de 6.5 goles 54% · menos 46%  
-Hándicap reddevil: −1.5 31% · −2.5 19%  
-🔎 **Claves**  
-• Forma: reddevil ❌❌❌✅❌ | ssstasonn ❌❌❌❌❌  
-• Partidos: reddevil 405 | ssstasonn 1604  
-• Liga: Champions League B  
-• Unibet: 1 1.62 · X 5.40 · 2 3.00 (sin margen 54%/16%/29%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.00 (+13%) · Paf España 3.00 (+13%)  
+• Forma: Totti ➖➖✅❌➖ | Taz ❌❌➖❌✅  
+• Partidos: Totti 1473 | Taz 1477  
+• Liga: World Cup B  
+• Unibet: 1 2.70 · X 4.25 · 2 1.85 (sin margen 32%/21%/47%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.70 (+7%) · Paf España 2.70 (+7%)  
 
 ## ssstasonn vs goldfer — 08/12 · 02:51
 
