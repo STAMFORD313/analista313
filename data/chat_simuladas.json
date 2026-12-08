@@ -5352,15 +5352,17 @@
     "away": "Motril",
     "txt": "Gana Motril",
     "odds": 2.35,
-    "p": 0.4394
+    "p": 0.4394,
+    "ok": "nula",
+    "por": "sin datos del partido"
    }
   ],
   "odds": 8.21,
   "p": 0.13775482201,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "nula",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261204085540922660",
