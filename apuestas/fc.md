@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 08/12/2026 04:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 08/12/2026 04:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## hotShot vs OG — 08/12 · 04:28
 
