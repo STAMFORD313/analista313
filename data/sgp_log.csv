@@ -1737,4 +1737,16 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-07,Alverca vs Moreirense,corta,3,0.3157,0,1,0.6863,,,0,,Menos de 4.5 córners de Moreirense + Menos de 5.5 tarjetas + Menos de 2.5 goles,100
 2026-12-07,Alverca vs Moreirense,larga,5,0.1332,0,1,0.6451,,,0,,Menos de 4.5 córners de Moreirense + Menos de 5.5 tarjetas + Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 13.5 faltas de Moreirense,10000
 2026-12-07,Alverca vs Moreirense,valor,2,0.4646,0,1,0.6886,2.3,0.069,1,-1.0,Menos de 4.5 córners de Moreirense + Menos de 2.5 goles,10
-2026-12-08,Seattle Seahawks vs Dallas Cowboys,nfl,2,0.1453,0,1,0.384,6.68,-0.029,0,,Gana Dallas Cowboys + Menos de 51.5 puntos,01
+2026-12-08,Seattle Seahawks vs Dallas Cowboys,nfl,2,0.1453,0,1,0.384,6.68,-0.029,0,,Gana Dallas Cowboys + Menos de 51.5 puntos,1
+2026-12-08,AS Roma vs Sporting CP,corta,3,0.2996,0,1,0.6616,,,0,,Menos de 5.5 tiros a puerta de AS Roma + Menos de 5.5 córners de AS Roma + Menos de 2.5 tarjetas de AS Roma,100
+2026-12-08,AS Roma vs Sporting CP,larga,4,0.1834,0,1,0.6465,,,0,,Menos de 5.5 tiros a puerta de AS Roma + Menos de 5.5 córners de AS Roma + Menos de 2.5 tarjetas de AS Roma + Menos de 12.5 faltas de Sporting CP,1000
+2026-12-08,Aston Villa vs Paris Saint-Germain,corta,3,0.4087,0,2,0.7402,,,0,,Menos de 24.5 faltas + Menos de 2.5 tarjetas de Aston Villa + Menos de 5.5 tiros a puerta de Aston Villa,110
+2026-12-08,Aston Villa vs Paris Saint-Germain,larga,5,0.1659,0,2,0.7019,,,0,,Menos de 24.5 faltas + Menos de 2.5 tarjetas de Aston Villa + Menos de 5.5 tiros a puerta de Aston Villa + Menos de 5.5 córners de Aston Villa + Más de 2.5 goles,11000
+2026-12-08,Barcelona vs Manchester City,corta,3,0.3242,0,1,0.6836,,,0,,Menos de 12.5 faltas de Manchester City + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Manchester City,010
+2026-12-08,Barcelona vs Manchester City,larga,4,0.1822,0,2,0.6684,,,0,,Menos de 12.5 faltas de Manchester City + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Manchester City + Más de 2.5 goles,0101
+2026-12-08,Bayern Munich vs Slavia Prague,corta,3,0.3242,0,2,0.6836,,,0,,Menos de 12.5 faltas de Manchester City + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Manchester City,110
+2026-12-08,Bayern Munich vs Slavia Prague,larga,4,0.1822,0,3,0.6684,,,0,,Menos de 12.5 faltas de Manchester City + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 tiros a puerta de Manchester City + Más de 2.5 goles,1101
+2026-12-08,Manchester United vs RB Leipzig,corta,3,0.2689,0,2,0.6798,,,0,,Menos de 2.5 tarjetas de Manchester United + Menos de 6.5 tiros a puerta de Manchester United + Más de 2.5 goles,110
+2026-12-08,Manchester United vs RB Leipzig,larga,4,0.1654,0,3,0.6527,,,0,,Menos de 2.5 tarjetas de Manchester United + Menos de 6.5 tiros a puerta de Manchester United + Más de 2.5 goles + Menos de 10.5 córners,1101
+2026-12-08,Napoli vs Club Brugge,corta,2,0.5412,0,1,0.7158,,,0,,Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli,01
+2026-12-08,Napoli vs Club Brugge,larga,3,0.3101,0,1,0.6761,,,0,,Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 tiros a puerta de Napoli,010
