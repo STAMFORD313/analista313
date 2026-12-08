@@ -1044,9 +1044,6 @@
   "SP2|2026-12-09|Andorra|Mallorca",
   "SP2|2026-12-09|Castellon|Eibar",
   "SP2|2026-12-09|Granada|Tenerife",
-  "cs2|135406",
-  "fc|2411162",
-  "fc|2410960",
   "fc|2410959",
   "cs2|134990",
   "cs2|134991",
@@ -2046,7 +2043,10 @@
   "fc|2421210",
   "fc|2421209",
   "fc|2420810",
-  "fc|2421007"
+  "fc|2421007",
+  "fc|2421212",
+  "fc|2420601",
+  "fc|2420600"
  ],
  "signals": [
   {
@@ -37497,7 +37497,11 @@
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "3-4",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -37513,20 +37517,6 @@
    "start": "2026-12-08T14:24:00+00:00",
    "league": "🎮⚽ FC 27 · International A 2x6",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 96.312 partidos)",
-    "Goles esperados: trisedmice 3.57 · Piljar 3.68",
-    "Ganador: trisedmice 39% · empate 17% · Piljar 44%",
-    "Total: más de 7.5 goles 44% · menos 56%",
-    "Hándicap Piljar: −1.5 30% · −2.5 18%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: trisedmice ✅➖✅❌❌ | Piljar ✅❌❌❌➖",
-    "• Partidos: trisedmice 233 | Piljar 796",
-    "• Liga: International A 2x6",
-    "• Unibet: 1 1.67 · X 5.60 · 2 2.75 (sin margen 52%/16%/32%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.75 (+20%) · Paf España 2.75 (+20%)"
-   ],
    "context": "EA FC Esoccer Battle trisedmice vs Piljar (International A 2x6): goles esperados 3.57-3.68, 1X2 39%/17%/44%. Sin cuotas de casa.",
    "captured": "2026-12-08T13:48",
    "version": "dfc1b3c",
@@ -37602,6 +37592,41 @@
    "context": "EA FC Esoccer Battle marto1505 vs Noltzer (Serie A): goles esperados 2.29-3.82, 1X2 15%/15%/70%. Sin cuotas de casa.",
    "captured": "2026-12-08T14:19",
    "version": "2b947d2",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "D",
+   "pick": "Empate",
+   "odds": 5.75,
+   "book": "Unibet",
+   "implied": 0.153,
+   "edge": 0.063,
+   "sin_stake": true,
+   "p": 0.185,
+   "key": "fc|2421212",
+   "match": "Noltzer vs malverz",
+   "start": "2026-12-08T14:46:00+00:00",
+   "league": "🎮⚽ FC 27 · Serie A",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 96.354 partidos)",
+    "Goles esperados: Noltzer 3.34 · malverz 3.09",
+    "Ganador: Noltzer 45% · empate 18% · malverz 37%",
+    "Total: más de 6.5 goles 46% · menos 54%",
+    "Hándicap Noltzer: −1.5 31% · −2.5 18%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Noltzer ✅❌➖❌➖ | malverz ✅❌❌➖❌",
+    "• Partidos: Noltzer 373 | malverz 394",
+    "• Liga: Serie A",
+    "• Unibet: 1 1.94 · X 5.75 · 2 2.23 (sin margen 45%/15%/39%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 5.75 (+6%) · Paf España 5.75 (+6%)"
+   ],
+   "context": "EA FC Esoccer Battle Noltzer vs malverz (Serie A): goles esperados 3.34-3.09, 1X2 45%/18%/37%. Sin cuotas de casa.",
+   "captured": "2026-12-08T14:27",
+   "version": "70b9889",
    "bajas": "",
    "considered": true,
    "placed": false

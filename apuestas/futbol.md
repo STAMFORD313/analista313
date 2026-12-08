@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 08/12/2026 15:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 08/12/2026 15:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Ascoli vs Juve Stabia — 08/12 · 17:15
 

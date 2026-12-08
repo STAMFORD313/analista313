@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 08/12/2026 15:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## trisedmice vs Piljar — 08/12 · 15:24
-
-👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Piljar** @ **2.75** (Unibet) · prob 44% vs casas 32% · ventaja +20%
-
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 96.312 partidos)  
-Goles esperados: trisedmice 3.57 · Piljar 3.68  
-Ganador: trisedmice 39% · empate 17% · Piljar 44%  
-Total: más de 7.5 goles 44% · menos 56%  
-Hándicap Piljar: −1.5 30% · −2.5 18%  
-🔎 **Claves**  
-• Forma: trisedmice ✅➖✅❌❌ | Piljar ✅❌❌❌➖  
-• Partidos: trisedmice 233 | Piljar 796  
-• Liga: International A 2x6  
-• Unibet: 1 1.67 · X 5.60 · 2 2.75 (sin margen 52%/16%/32%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.75 (+20%) · Paf España 2.75 (+20%)  
+Actualizado 08/12/2026 15:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Dov1n vs Han — 08/12 · 15:34
 
@@ -58,4 +39,23 @@ Hándicap Noltzer: −1.5 50% · −2.5 34%
 • Liga: Serie A  
 • Unibet: 1 4.40 · X 7.50 · 2 1.27 (sin margen 20%/12%/69%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 7.50 (+10%) · Paf España 7.50 (+10%)  
+
+## Noltzer vs malverz — 08/12 · 15:46
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **5.75** (Unibet) · prob 18% vs casas 15% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 96.354 partidos)  
+Goles esperados: Noltzer 3.34 · malverz 3.09  
+Ganador: Noltzer 45% · empate 18% · malverz 37%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap Noltzer: −1.5 31% · −2.5 18%  
+🔎 **Claves**  
+• Forma: Noltzer ✅❌➖❌➖ | malverz ✅❌❌➖❌  
+• Partidos: Noltzer 373 | malverz 394  
+• Liga: Serie A  
+• Unibet: 1 1.94 · X 5.75 · 2 2.23 (sin margen 45%/15%/39%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.75 (+6%) · Paf España 5.75 (+6%)  
 
