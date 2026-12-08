@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-07 11:59",
+ "fecha": "2026-12-08 00:11",
  "bo3": {
   "1": {
    "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
@@ -48,14 +48,17 @@
   }
  },
  "kambi_esports": {
-  "Esports / Dota 2 / DreamLeague": 12,
+  "Esports / Dota 2 / DreamLeague": 4,
   "Esports / CS2 / PGL Major": 4,
   "Esports / Call of Duty / CDL Stage 1": 4,
-  "Esports / CS2 / CCT European Series 16": 3,
-  "Esports / CS2 / United21": 2,
-  "Esports / Valorant / VCT: Pacific Kick-Off SEA Qual.": 2,
+  "Esports / Valorant / VCT: Pacific Kick-Off SEA Qual.": 3,
+  "Esports / CS2 / CCT European Series 16": 2,
   "Esports / Valorant / China National Tournament Split Omega: Pro Division": 2,
-  "Esports / CS2 / CCT European Series 15": 1,
+  "Esports / CS2 / CROSSFIRE": 1,
+  "Esports / CS2 / ESL Challenger League NA Cup": 1,
+  "Esports / CS2 / United21": 1,
+  "Esports / CS2 / European Pro League": 1,
+  "Esports / CS2 / ESL Challenger League SA Cup": 1,
   "Esports / Valorant / VCT: Pacific Kick-Off Japan Qual.": 1,
   "Esports / CS2 / DACH CS Masters": 1
  }
