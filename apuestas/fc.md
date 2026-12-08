@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 08/12/2026 01:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 08/12/2026 01:45 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## reddevil vs Kavviro — 08/12 · 02:15
 
@@ -53,6 +53,24 @@ Hándicap Kavviro: −1.5 72% · −2.5 55%
 🔎 **Claves**  
 • Forma: Kavviro ➖✅✅✅✅ | ssstasonn ➖❌➖❌❌  
 • Partidos: Kavviro 1352 | ssstasonn 1600  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Kavviro vs reddevil — 08/12 · 03:15
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Kavviro** @ **1.13** (cuota justa (sin casa)) · prob 89% vs casas 89% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 95.687 partidos)  
+Goles esperados: Kavviro 4.63 · reddevil 1.51  
+Ganador: Kavviro 89% · empate 7% · reddevil 4%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap Kavviro: −1.5 74% · −2.5 59%  
+🔎 **Claves**  
+• Forma: Kavviro ✅✅✅✅➖ | reddevil ➖❌❌❌✅  
+• Partidos: Kavviro 1354 | reddevil 404  
 • Liga: Champions League B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
