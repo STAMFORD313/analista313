@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 08/12/2026 12:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 08/12/2026 12:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## d1pseN vs Uncle — 08/12 · 12:27
+## Bomb1to vs LaikingDast — 08/12 · 12:51
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Uncle** @ **3.00** (Unibet) · prob 43% vs casas 29% · ventaja +29%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana LaikingDast** @ **3.35** (Unibet) · prob 34% vs casas 26% · ventaja +15%
 
-- ✅ Valor: ventaja +29% (mín. 16% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 96.182 partidos)  
-Goles esperados: d1pseN 2.36 · Uncle 2.48  
-Ganador: d1pseN 35% · empate 22% · Uncle 43%  
-Total: más de 4.5 goles 53% · menos 47%  
-Hándicap Uncle: −1.5 26% · −2.5 13%  
+📊 **Escenarios** (Poisson por jugador, 96.208 partidos)  
+Goles esperados: Bomb1to 3.22 · LaikingDast 2.88  
+Ganador: Bomb1to 47% · empate 19% · LaikingDast 34%  
+Total: más de 6.5 goles 41% · menos 59%  
+Hándicap Bomb1to: −1.5 31% · −2.5 19%  
 🔎 **Claves**  
-• Forma: d1pseN ✅❌✅❌➖ | Uncle ✅➖❌❌❌  
-• Partidos: d1pseN 441 | Uncle 1077  
+• Forma: Bomb1to ➖✅✅➖➖ | LaikingDast ➖✅❌✅❌  
+• Partidos: Bomb1to 1755 | LaikingDast 662  
 • Liga: World Cup B  
-• Unibet: 1 2.65 · X 2.23 · 2 3.00 (sin margen 33%/39%/29%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.00 (+29%) · Paf España 3.00 (+29%)  
+• Unibet: 1 2.23 · X 2.45 · 2 3.35 (sin margen 39%/35%/26%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.35 (+15%) · Paf España 3.35 (+15%)  
 
-## Uncle vs Bomb1to — 08/12 · 12:39
+## d1pseN vs Bomb1to — 08/12 · 13:03
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Uncle** @ **2.88** (Unibet) · prob 42% vs casas 30% · ventaja +20%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana d1pseN** @ **3.10** (Unibet) · prob 37% vs casas 28% · ventaja +15%
 
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 96.182 partidos)  
-Goles esperados: Uncle 2.98 · Bomb1to 3.00  
-Ganador: Uncle 42% · empate 19% · Bomb1to 39%  
-Total: más de 5.5 goles 55% · menos 45%  
-Hándicap Bomb1to: −1.5 27% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 96.208 partidos)  
+Goles esperados: d1pseN 2.83 · Bomb1to 3.01  
+Ganador: d1pseN 37% · empate 19% · Bomb1to 43%  
+Total: más de 5.5 goles 53% · menos 47%  
+Hándicap Bomb1to: −1.5 29% · −2.5 16%  
 🔎 **Claves**  
-• Forma: Uncle ✅➖❌❌❌ | Bomb1to ❌➖✅✅➖  
-• Partidos: Uncle 1077 | Bomb1to 1754  
+• Forma: d1pseN ✅❌➖➖❌ | Bomb1to ➖✅✅➖➖  
+• Partidos: d1pseN 443 | Bomb1to 1755  
 • Liga: World Cup B  
-• Unibet: 1 2.88 · X 2.90 · 2 2.17 (sin margen 30%/30%/40%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.88 (+20%) · Paf España 2.88 (+20%)  
+• Unibet: 1 3.10 · X 2.60 · 2 2.23 (sin margen 28%/33%/39%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.10 (+15%) · Paf España 3.10 (+15%)  
 
-## cl1vlind vs v1nn — 08/12 · 12:42
+## LaikingDast vs Uncle — 08/12 · 13:25
 
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana v1nn** @ **2.00** (Unibet) · prob 58% vs casas 44% · ventaja +16%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Uncle** @ **2.65** (Unibet) · prob 46% vs casas 33% · ventaja +22%
 
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 96.182 partidos)  
-Goles esperados: cl1vlind 3.33 · v1nn 4.10  
-Ganador: cl1vlind 26% · empate 16% · v1nn 58%  
-Total: más de 7.5 goles 46% · menos 54%  
-Hándicap v1nn: −1.5 39% · −2.5 26%  
+📊 **Escenarios** (Poisson por jugador, 96.208 partidos)  
+Goles esperados: LaikingDast 2.33 · Uncle 2.61  
+Ganador: LaikingDast 33% · empate 21% · Uncle 46%  
+Total: más de 4.5 goles 55% · menos 45%  
+Hándicap Uncle: −1.5 29% · −2.5 15%  
 🔎 **Claves**  
-• Forma: cl1vlind ❌✅➖➖❌ | v1nn ✅✅✅➖✅  
-• Partidos: cl1vlind 1203 | v1nn 1198  
-• Liga: Bundesliga  
-• Unibet: 1 2.45 · X 4.20 · 2 2.00 (sin margen 36%/21%/44%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.00 (+16%) · Paf España 2.00 (+16%)  
+• Forma: LaikingDast ➖✅❌✅❌ | Uncle ❌❌❌✅✅  
+• Partidos: LaikingDast 662 | Uncle 1079  
+• Liga: Champions League B  
+• Unibet: 1 3.10 · X 2.20 · 2 2.65 (sin margen 28%/39%/33%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.65 (+22%) · Paf España 2.65 (+22%)  
 

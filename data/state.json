@@ -1020,9 +1020,6 @@
   "uel|2026-12-10|Lyon|Union St.-Gilloise",
   "uel|2026-12-10|RB Salzburg|Sparta Prague",
   "uel|2026-12-10|Real Sociedad|Torreense",
-  "fc|2410935",
-  "fc|2411072",
-  "fc|2411078",
   "fc|2411075",
   "fc|2410778",
   "cs2|135300",
@@ -2022,7 +2019,10 @@
   "fc|2420569",
   "fc|2420051",
   "fc|2420053",
-  "fc|2420131"
+  "fc|2420131",
+  "fc|2420060",
+  "fc|2420055",
+  "fc|2420058"
  ],
  "signals": [
   {
@@ -4222,7 +4222,11 @@
    "version": "898772f",
    "bajas": "Cracovia: sin bajas; Widzew Lodz: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "3-1",
+   "clv": 0.071,
+   "logged": true
   },
   {
    "market": "A",
@@ -4242,7 +4246,11 @@
    "version": "898772f",
    "bajas": "Aalesund: sin bajas; Bodo/Glimt: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-4",
+   "clv": 0.068,
+   "logged": true
   },
   {
    "market": "H",
@@ -4262,7 +4270,11 @@
    "version": "898772f",
    "bajas": "Hartberg: sin bajas; Grazer AK: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-2",
+   "clv": 0.04,
+   "logged": true
   },
   {
    "market": "H",
@@ -4282,7 +4294,11 @@
    "version": "898772f",
    "bajas": "Aarhus: sin bajas; Randers FC: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "clv": 0.034,
+   "logged": true
   },
   {
    "market": "A",
@@ -4302,7 +4318,11 @@
    "version": "898772f",
    "bajas": "Motor Lublin: sin bajas; Lech Poznan: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "clv": -0.062,
+   "logged": true
   },
   {
    "market": "A",
@@ -4322,7 +4342,11 @@
    "version": "898772f",
    "bajas": "Valerenga: sin bajas; Rosenborg: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "3-3",
+   "clv": 0.0,
+   "logged": true
   },
   {
    "market": "H",
@@ -4342,7 +4366,11 @@
    "version": "898772f",
    "bajas": "Thun: sin bajas; Luzern: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "3-3",
+   "clv": 0.034,
+   "logged": true
   },
   {
    "market": "A",
@@ -4362,7 +4390,11 @@
    "version": "898772f",
    "bajas": "Vaduz: sin bajas; Young Boys: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "0-1",
+   "clv": 0.034,
+   "logged": true
   },
   {
    "market": "A",
@@ -4382,7 +4414,11 @@
    "version": "898772f",
    "bajas": "SK Rapid: sin bajas; LASK: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "0-1",
+   "clv": -0.117,
+   "logged": true
   },
   {
    "market": "H",
@@ -4402,7 +4438,11 @@
    "version": "898772f",
    "bajas": "GKS Katowice: sin bajas; Legia: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-1",
+   "clv": -0.061,
+   "logged": true
   },
   {
    "market": "H",
@@ -4422,7 +4462,11 @@
    "version": "898772f",
    "bajas": "Zurich: sin bajas; Lugano: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-1",
+   "clv": 0.087,
+   "logged": true
   },
   {
    "market": "A",
@@ -4442,7 +4486,11 @@
    "version": "898772f",
    "bajas": "New England Revolution: sin bajas; Columbus Crew: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-1",
+   "clv": 0.067,
+   "logged": true
   },
   {
    "market": "H",
@@ -4462,7 +4510,11 @@
    "version": "898772f",
    "bajas": "Cruz Azul: 1 fuera, 0 duda (Cristian Jimenez); Toluca: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-0",
+   "clv": -0.18,
+   "logged": true
   },
   {
    "market": "A",
@@ -4482,7 +4534,11 @@
    "version": "898772f",
    "bajas": "Sanfrecce Hiroshima: sin bajas; Vissel Kobe: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "0-1",
+   "clv": 0.06,
+   "logged": true
   },
   {
    "market": "D",
@@ -4502,7 +4558,11 @@
    "version": "898772f",
    "bajas": "Gamba Osaka: sin bajas; Yokohama F. Marinos: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "0-0",
+   "clv": 0.029,
+   "logged": true
   },
   {
    "market": "H",
@@ -4522,7 +4582,11 @@
    "version": "898772f",
    "bajas": "Kashiwa Reysol: sin bajas; Avispa Fukuoka: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-0",
+   "clv": 0.028,
+   "logged": true
   },
   {
    "market": "D",
@@ -4542,7 +4606,11 @@
    "version": "898772f",
    "bajas": "Machida: sin bajas; Okayama: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-1",
+   "clv": 0.008,
+   "logged": true
   },
   {
    "market": "H",
@@ -4562,7 +4630,11 @@
    "version": "898772f",
    "bajas": "Radomiak Radom: sin bajas; Rakow: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-5",
+   "clv": -0.054,
+   "logged": true
   },
   {
    "market": "H",
@@ -4582,7 +4654,11 @@
    "version": "898772f",
    "bajas": "Midtjylland: sin bajas; Silkeborg: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "3-1",
+   "clv": 0.0,
+   "logged": true
   },
   {
    "market": "H",
@@ -4602,7 +4678,11 @@
    "version": "898772f",
    "bajas": "Nordsjaelland: sin bajas; Lyngby: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-0",
+   "clv": 0.086,
+   "logged": true
   },
   {
    "market": "D",
@@ -4622,7 +4702,11 @@
    "version": "898772f",
    "bajas": "Basel: sin bajas; Servette: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-1",
+   "clv": 0.1,
+   "logged": true
   },
   {
    "market": "A",
@@ -4642,7 +4726,11 @@
    "version": "898772f",
    "bajas": "Ried: sin bajas; Tirol: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "4-2",
+   "clv": 0.047,
+   "logged": true
   },
   {
    "market": "A",
@@ -4662,7 +4750,11 @@
    "version": "898772f",
    "bajas": "Wolfsberger AC: sin bajas; A. Lustenau: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "5-1",
+   "clv": 0.051,
+   "logged": true
   },
   {
    "market": "H",
@@ -4682,7 +4774,11 @@
    "version": "898772f",
    "bajas": "Sarpsborg 08: sin bajas; Brann: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "3-2",
+   "clv": 0.014,
+   "logged": true
   },
   {
    "market": "D",
@@ -4702,7 +4798,11 @@
    "version": "898772f",
    "bajas": "Pogon Szczecin: sin bajas; Gornik Zabrze: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-2",
+   "clv": 0.059,
+   "logged": true
   },
   {
    "market": "H",
@@ -4722,7 +4822,11 @@
    "version": "898772f",
    "bajas": "Brondby: sin bajas; Odense: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "clv": -0.082,
+   "logged": true
   },
   {
    "market": "A",
@@ -4742,7 +4846,11 @@
    "version": "898772f",
    "bajas": "Lausanne: sin bajas; Sion: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "clv": -0.042,
+   "logged": true
   },
   {
    "market": "H",
@@ -4762,7 +4870,11 @@
    "version": "898772f",
    "bajas": "St. Gallen: sin bajas; Grasshoppers: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "3-1",
+   "clv": -0.036,
+   "logged": true
   },
   {
    "market": "H",
@@ -4782,7 +4894,11 @@
    "version": "898772f",
    "bajas": "Sturm Graz: sin bajas; Austria Vienna: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-0",
+   "clv": 0.06,
+   "logged": true
   },
   {
    "market": "D",
@@ -4802,7 +4918,11 @@
    "version": "898772f",
    "bajas": "KFUM Oslo: sin bajas; Fredrikstad: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-1",
+   "clv": 0.057,
+   "logged": true
   },
   {
    "market": "A",
@@ -4822,7 +4942,11 @@
    "version": "898772f",
    "bajas": "Kristiansund: sin bajas; Lillestrom: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "4-0",
+   "clv": -0.094,
+   "logged": true
   },
   {
    "market": "H",
@@ -4842,7 +4966,11 @@
    "version": "898772f",
    "bajas": "Tromso: sin bajas; Start: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "5-0",
+   "clv": 0.054,
+   "logged": true
   },
   {
    "market": "A",
@@ -4862,7 +4990,11 @@
    "version": "898772f",
    "bajas": "Piast Gliwice: sin bajas; Jagiellonia: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "0-1",
+   "clv": -0.02,
+   "logged": true
   },
   {
    "market": "A",
@@ -4882,7 +5014,11 @@
    "version": "898772f",
    "bajas": "Horsens: sin bajas; FC Copenhagen: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "clv": -0.026,
+   "logged": true
   },
   {
    "market": "A",
@@ -4902,7 +5038,11 @@
    "version": "898772f",
    "bajas": "Charlotte: sin bajas; FC Cincinnati: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "3-1",
+   "clv": 0.136,
+   "logged": true
   },
   {
    "market": "D",
@@ -4922,7 +5062,11 @@
    "version": "898772f",
    "bajas": "HamKam: sin bajas; Sandefjord: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "3-3",
+   "clv": 0.168,
+   "logged": true
   },
   {
    "market": "D",
@@ -4942,7 +5086,11 @@
    "version": "898772f",
    "bajas": "FC Dallas: 2 fuera, 1 duda (Ramiro, Petar Musa); St. Louis City: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-2",
+   "clv": 0.083,
+   "logged": true
   },
   {
    "market": "H",
@@ -4962,7 +5110,11 @@
    "version": "898772f",
    "bajas": "River Plate: sin bajas; Independiente: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "6-1",
+   "clv": 0.035,
+   "logged": true
   },
   {
    "market": "H",
@@ -4982,7 +5134,11 @@
    "version": "898772f",
    "bajas": "Vancouver Whitecaps: 0 fuera, 3 duda; San Jose Earthquakes: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "4-2",
+   "clv": 0.037,
+   "logged": true
   },
   {
    "market": "t2",
@@ -16546,7 +16702,11 @@
    "version": "60f44ac",
    "bajas": "Rosario Central: sin bajas; Boca Juniors: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-0",
+   "clv": 0.186,
+   "logged": true
   },
   {
    "market": "H",
@@ -16566,7 +16726,11 @@
    "version": "60f44ac",
    "bajas": "Guadalajara Chivas: sin bajas; Monterrey: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-1",
+   "clv": 0.25,
+   "logged": true
   },
   {
    "market": "AHA",
@@ -16712,7 +16876,11 @@
    "version": "60f44ac",
    "bajas": "Viborg: sin bajas; Sonderjyske: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-0",
+   "clv": 0.015,
+   "logged": true
   },
   {
    "market": "H",
@@ -16732,7 +16900,11 @@
    "version": "60f44ac",
    "bajas": "Wisla Plock: sin bajas; Slask Wroclaw: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-0",
+   "clv": -0.011,
+   "logged": true
   },
   {
    "market": "AHA",
@@ -17189,30 +17361,6 @@
    "placed": false
   },
   {
-   "market": "A",
-   "pick": "Loka",
-   "odds": 1.15,
-   "book": "cuota justa (sin casa)",
-   "implied": 0.872,
-   "edge": 0.0,
-   "p": 0.872,
-   "key": "fc|2415487",
-   "match": "spirtes vs Loka",
-   "start": "2026-12-05T11:32:00+00:00",
-   "league": "🎮⚽ FC 27 · CSL",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle spirtes vs Loka (CSL): goles esperados 2.43-5.21, 1X2 5%/7%/87%. Sin cuotas de casa.",
-   "captured": "2026-12-05T10:44",
-   "version": "433a895",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "3-4",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
    "market": "H",
    "pick": "Loka",
    "odds": 1.15,
@@ -17441,81 +17589,6 @@
     "modelo": null
    },
    "placed": false
-  },
-  {
-   "market": "A",
-   "pick": "Bomb1to",
-   "odds": 2.8,
-   "book": "Unibet",
-   "implied": 0.309,
-   "edge": 0.348,
-   "sin_stake": true,
-   "p": 0.481,
-   "key": "fc|2415079",
-   "match": "LaikingDast vs Bomb1to",
-   "start": "2026-12-05T11:27:00+00:00",
-   "league": "🎮⚽ FC 27 · World Cup B",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle LaikingDast vs Bomb1to (World Cup B): goles esperados 2.97-3.35, 1X2 34%/18%/48%. Sin cuotas de casa.",
-   "captured": "2026-12-05T11:15",
-   "version": "99a99c3",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "5-3",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "A1ose",
-   "odds": 3.9,
-   "book": "Unibet",
-   "implied": 0.226,
-   "edge": 0.243,
-   "sin_stake": true,
-   "p": 0.319,
-   "key": "fc|2415158",
-   "match": "v1nn vs A1ose",
-   "start": "2026-12-05T11:30:00+00:00",
-   "league": "🎮⚽ FC 27 · Bundesliga",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle v1nn vs A1ose (Bundesliga): goles esperados 3.50-3.08, 1X2 50%/18%/32%. Sin cuotas de casa.",
-   "captured": "2026-12-05T11:15",
-   "version": "99a99c3",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "5-3",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "Wboy",
-   "odds": 3.0,
-   "book": "Unibet",
-   "implied": 0.29,
-   "edge": 0.192,
-   "sin_stake": true,
-   "p": 0.397,
-   "key": "fc|2415081",
-   "match": "Bomb1to vs Wboy",
-   "start": "2026-12-05T11:39:00+00:00",
-   "league": "🎮⚽ FC 27 · World Cup B",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Bomb1to vs Wboy (World Cup B): goles esperados 4.02-3.94, 1X2 44%/16%/40%. Sin cuotas de casa.",
-   "captured": "2026-12-05T11:15",
-   "version": "99a99c3",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "5-7",
-   "result": true,
-   "close_p": null,
-   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -36432,7 +36505,11 @@
    "version": "a42f733",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "1-0",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -36453,7 +36530,11 @@
    "version": "a42f733",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "5-4",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "key": "vp|2026-12-08|Motril|Arenas Armilla",
@@ -36517,26 +36598,16 @@
    "start": "2026-12-08T11:27:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 96.182 partidos)",
-    "Goles esperados: d1pseN 2.36 · Uncle 2.48",
-    "Ganador: d1pseN 35% · empate 22% · Uncle 43%",
-    "Total: más de 4.5 goles 53% · menos 47%",
-    "Hándicap Uncle: −1.5 26% · −2.5 13%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: d1pseN ✅❌✅❌➖ | Uncle ✅➖❌❌❌",
-    "• Partidos: d1pseN 441 | Uncle 1077",
-    "• Liga: World Cup B",
-    "• Unibet: 1 2.65 · X 2.23 · 2 3.00 (sin margen 33%/39%/29%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 3.00 (+29%) · Paf España 3.00 (+29%)"
-   ],
    "context": "EA FC Esoccer Battle d1pseN vs Uncle (World Cup B): goles esperados 2.36-2.48, 1X2 35%/22%/43%. Sin cuotas de casa.",
    "captured": "2026-12-08T11:18",
    "version": "2310801",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "1-3",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -36552,20 +36623,6 @@
    "start": "2026-12-08T11:39:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 96.182 partidos)",
-    "Goles esperados: Uncle 2.98 · Bomb1to 3.00",
-    "Ganador: Uncle 42% · empate 19% · Bomb1to 39%",
-    "Total: más de 5.5 goles 55% · menos 45%",
-    "Hándicap Bomb1to: −1.5 27% · −2.5 15%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Uncle ✅➖❌❌❌ | Bomb1to ❌➖✅✅➖",
-    "• Partidos: Uncle 1077 | Bomb1to 1754",
-    "• Liga: World Cup B",
-    "• Unibet: 1 2.88 · X 2.90 · 2 2.17 (sin margen 30%/30%/40%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.88 (+20%) · Paf España 2.88 (+20%)"
-   ],
    "context": "EA FC Esoccer Battle Uncle vs Bomb1to (World Cup B): goles esperados 2.98-3.00, 1X2 42%/19%/39%. Sin cuotas de casa.",
    "captured": "2026-12-08T11:18",
    "version": "2310801",
@@ -36587,23 +36644,114 @@
    "start": "2026-12-08T11:42:00+00:00",
    "league": "🎮⚽ FC 27 · Bundesliga",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 96.182 partidos)",
-    "Goles esperados: cl1vlind 3.33 · v1nn 4.10",
-    "Ganador: cl1vlind 26% · empate 16% · v1nn 58%",
-    "Total: más de 7.5 goles 46% · menos 54%",
-    "Hándicap v1nn: −1.5 39% · −2.5 26%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: cl1vlind ❌✅➖➖❌ | v1nn ✅✅✅➖✅",
-    "• Partidos: cl1vlind 1203 | v1nn 1198",
-    "• Liga: Bundesliga",
-    "• Unibet: 1 2.45 · X 4.20 · 2 2.00 (sin margen 36%/21%/44%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.00 (+16%) · Paf España 2.00 (+16%)"
-   ],
    "context": "EA FC Esoccer Battle cl1vlind vs v1nn (Bundesliga): goles esperados 3.33-4.10, 1X2 26%/16%/58%. Sin cuotas de casa.",
    "captured": "2026-12-08T11:18",
    "version": "2310801",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Uncle",
+   "odds": 2.65,
+   "book": "Unibet",
+   "implied": 0.327,
+   "edge": 0.218,
+   "sin_stake": true,
+   "p": 0.46,
+   "key": "fc|2420060",
+   "match": "LaikingDast vs Uncle",
+   "start": "2026-12-08T12:25:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 96.208 partidos)",
+    "Goles esperados: LaikingDast 2.33 · Uncle 2.61",
+    "Ganador: LaikingDast 33% · empate 21% · Uncle 46%",
+    "Total: más de 4.5 goles 55% · menos 45%",
+    "Hándicap Uncle: −1.5 29% · −2.5 15%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: LaikingDast ➖✅❌✅❌ | Uncle ❌❌❌✅✅",
+    "• Partidos: LaikingDast 662 | Uncle 1079",
+    "• Liga: Champions League B",
+    "• Unibet: 1 3.10 · X 2.20 · 2 2.65 (sin margen 28%/39%/33%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.65 (+22%) · Paf España 2.65 (+22%)"
+   ],
+   "context": "EA FC Esoccer Battle LaikingDast vs Uncle (Champions League B): goles esperados 2.33-2.61, 1X2 33%/21%/46%. Sin cuotas de casa.",
+   "captured": "2026-12-08T11:47",
+   "version": "67ccfd8",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "LaikingDast",
+   "odds": 3.35,
+   "book": "Unibet",
+   "implied": 0.258,
+   "edge": 0.151,
+   "sin_stake": true,
+   "p": 0.344,
+   "key": "fc|2420055",
+   "match": "Bomb1to vs LaikingDast",
+   "start": "2026-12-08T11:51:00+00:00",
+   "league": "🎮⚽ FC 27 · World Cup B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 96.208 partidos)",
+    "Goles esperados: Bomb1to 3.22 · LaikingDast 2.88",
+    "Ganador: Bomb1to 47% · empate 19% · LaikingDast 34%",
+    "Total: más de 6.5 goles 41% · menos 59%",
+    "Hándicap Bomb1to: −1.5 31% · −2.5 19%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Bomb1to ➖✅✅➖➖ | LaikingDast ➖✅❌✅❌",
+    "• Partidos: Bomb1to 1755 | LaikingDast 662",
+    "• Liga: World Cup B",
+    "• Unibet: 1 2.23 · X 2.45 · 2 3.35 (sin margen 39%/35%/26%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 3.35 (+15%) · Paf España 3.35 (+15%)"
+   ],
+   "context": "EA FC Esoccer Battle Bomb1to vs LaikingDast (World Cup B): goles esperados 3.22-2.88, 1X2 47%/19%/34%. Sin cuotas de casa.",
+   "captured": "2026-12-08T11:47",
+   "version": "67ccfd8",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "d1pseN",
+   "odds": 3.1,
+   "book": "Unibet",
+   "implied": 0.279,
+   "edge": 0.148,
+   "sin_stake": true,
+   "p": 0.37,
+   "key": "fc|2420058",
+   "match": "d1pseN vs Bomb1to",
+   "start": "2026-12-08T12:03:00+00:00",
+   "league": "🎮⚽ FC 27 · World Cup B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 96.208 partidos)",
+    "Goles esperados: d1pseN 2.83 · Bomb1to 3.01",
+    "Ganador: d1pseN 37% · empate 19% · Bomb1to 43%",
+    "Total: más de 5.5 goles 53% · menos 47%",
+    "Hándicap Bomb1to: −1.5 29% · −2.5 16%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: d1pseN ✅❌➖➖❌ | Bomb1to ➖✅✅➖➖",
+    "• Partidos: d1pseN 443 | Bomb1to 1755",
+    "• Liga: World Cup B",
+    "• Unibet: 1 3.10 · X 2.60 · 2 2.23 (sin margen 28%/33%/39%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 3.10 (+15%) · Paf España 3.10 (+15%)"
+   ],
+   "context": "EA FC Esoccer Battle d1pseN vs Bomb1to (World Cup B): goles esperados 2.83-3.01, 1X2 37%/19%/43%. Sin cuotas de casa.",
+   "captured": "2026-12-08T11:47",
+   "version": "67ccfd8",
    "bajas": "",
    "considered": true,
    "placed": false
