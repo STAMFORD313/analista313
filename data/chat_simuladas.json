@@ -5376,7 +5376,9 @@
     "away": "Wolaita Dicha",
     "txt": "Empate",
     "odds": 2.63,
-    "p": 0.4025
+    "p": 0.4025,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "src": "esports:dota2",
@@ -5410,9 +5412,9 @@
   "odds": 13.57,
   "p": 0.0993766282985,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "ganada",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261204190603759885",
