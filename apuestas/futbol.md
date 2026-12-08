@@ -1,370 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 08/12/2026 20:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Birmingham vs Watford — 08/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Watford +1.25 (hándicap asiático)** @ **1.88** (mejor del mercado) · prob 52% vs casas 52% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.81 - 0.96)  
-1 63% · X 23% · 2 14%  
-1X 86% · X2 37% · 12 77%  
-+1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 52%  
-Marcadores: 1-1 11% · 1-0 11% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Birmingham ✅❌✅❌❌ | Watford ➖❌❌➖❌  
-• H2H: 18 desde 2008: 5V-2E-11D · 2.4 goles/partido · +2.5 en 50%  
-• Bajas: Birmingham: 0 fuera, 1 duda; Watford: sin bajas  
-• Favorito de las casas: Birmingham @ 1.46  
-📐 **Estadísticas esperadas**  
-Córners 6.7 - 3.4: total +10.5 44% · Birmingham +5.5 61% · Watford +4.5 28%  
-Tarjetas 1.9 - 2.5: total +4.5 45% · Birmingham +2.5 31% · Watford +2.5 46%  
-Faltas 10.8 - 11.4: total +22.5 46% · Birmingham +11.5 40% · Watford +11.5 47%  
-Tiros a puerta 6.4 - 2.8: total +8.5 55% · Birmingham +4.5 73% · Watford +3.5 31%  
-🧩 Crear apuesta: Más de 4.5 tiros a puerta de Birmingham + Menos de 4.5 córners de Watford + Menos de 2.5 tarjetas de Birmingham → prob. 39%, cuota justa 2.58 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 4.5 tiros a puerta de Birmingham + Menos de 4.5 córners de Watford + Menos de 2.5 tarjetas de Birmingham + Menos de 11.5 faltas de Birmingham → prob. 25%, cuota justa 3.95  
-🎯 No simulada (con cuota: Más de 4.5 tiros a puerta de Birmingham + Menos de 4.5 córners de Watford): cuota Unibet aprox. 1.80 (producto de piernas) · prob. 54% · ventaja -2%  
-
-## Birmingham vs Watford — 08/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Más de 2.5 córners de Watford** @ **1.43** (Unibet) · prob 64% vs casas 64% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.81 - 0.96)  
-1 63% · X 23% · 2 14%  
-1X 86% · X2 37% · 12 77%  
-+1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 52%  
-Marcadores: 1-1 11% · 1-0 11% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Birmingham ✅❌✅❌❌ | Watford ➖❌❌➖❌  
-• H2H: 18 desde 2008: 5V-2E-11D · 2.4 goles/partido · +2.5 en 50%  
-• Bajas: Birmingham: 0 fuera, 1 duda; Watford: sin bajas  
-• Favorito de las casas: Birmingham @ 1.46  
-📐 **Estadísticas esperadas**  
-Córners 6.7 - 3.4: total +10.5 44% · Birmingham +5.5 61% · Watford +4.5 28%  
-Tarjetas 1.9 - 2.5: total +4.5 45% · Birmingham +2.5 31% · Watford +2.5 46%  
-Faltas 10.8 - 11.4: total +22.5 46% · Birmingham +11.5 40% · Watford +11.5 47%  
-Tiros a puerta 6.4 - 2.8: total +8.5 55% · Birmingham +4.5 73% · Watford +3.5 31%  
-🧩 Crear apuesta: Más de 4.5 tiros a puerta de Birmingham + Menos de 4.5 córners de Watford + Menos de 2.5 tarjetas de Birmingham → prob. 39%, cuota justa 2.58 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 4.5 tiros a puerta de Birmingham + Menos de 4.5 córners de Watford + Menos de 2.5 tarjetas de Birmingham + Menos de 11.5 faltas de Birmingham → prob. 25%, cuota justa 3.95  
-🎯 No simulada (con cuota: Más de 4.5 tiros a puerta de Birmingham + Menos de 4.5 córners de Watford): cuota Unibet aprox. 1.80 (producto de piernas) · prob. 54% · ventaja -2%  
-
-## Birmingham vs Watford — 08/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Menos de 4.5 córners de Watford** @ **1.36** (Unibet) · prob 70% vs casas 67% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.81 - 0.96)  
-1 63% · X 23% · 2 14%  
-1X 86% · X2 37% · 12 77%  
-+1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 52%  
-Marcadores: 1-1 11% · 1-0 11% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Birmingham ✅❌✅❌❌ | Watford ➖❌❌➖❌  
-• H2H: 18 desde 2008: 5V-2E-11D · 2.4 goles/partido · +2.5 en 50%  
-• Bajas: Birmingham: 0 fuera, 1 duda; Watford: sin bajas  
-• Favorito de las casas: Birmingham @ 1.46  
-📐 **Estadísticas esperadas**  
-Córners 6.7 - 3.4: total +10.5 44% · Birmingham +5.5 61% · Watford +4.5 28%  
-Tarjetas 1.9 - 2.5: total +4.5 45% · Birmingham +2.5 31% · Watford +2.5 46%  
-Faltas 10.8 - 11.4: total +22.5 46% · Birmingham +11.5 40% · Watford +11.5 47%  
-Tiros a puerta 6.4 - 2.8: total +8.5 55% · Birmingham +4.5 73% · Watford +3.5 31%  
-🧩 Crear apuesta: Más de 4.5 tiros a puerta de Birmingham + Menos de 4.5 córners de Watford + Menos de 2.5 tarjetas de Birmingham → prob. 39%, cuota justa 2.58 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 4.5 tiros a puerta de Birmingham + Menos de 4.5 córners de Watford + Menos de 2.5 tarjetas de Birmingham + Menos de 11.5 faltas de Birmingham → prob. 25%, cuota justa 3.95  
-🎯 No simulada (con cuota: Más de 4.5 tiros a puerta de Birmingham + Menos de 4.5 córners de Watford): cuota Unibet aprox. 1.80 (producto de piernas) · prob. 54% · ventaja -2%  
-
-## Birmingham vs Watford — 08/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Más de 8.5 córners** @ **1.38** (Unibet) · prob 67% vs casas 66% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.81 - 0.96)  
-1 63% · X 23% · 2 14%  
-1X 86% · X2 37% · 12 77%  
-+1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 52%  
-Marcadores: 1-1 11% · 1-0 11% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Birmingham ✅❌✅❌❌ | Watford ➖❌❌➖❌  
-• H2H: 18 desde 2008: 5V-2E-11D · 2.4 goles/partido · +2.5 en 50%  
-• Bajas: Birmingham: 0 fuera, 1 duda; Watford: sin bajas  
-• Favorito de las casas: Birmingham @ 1.46  
-📐 **Estadísticas esperadas**  
-Córners 6.7 - 3.4: total +10.5 44% · Birmingham +5.5 61% · Watford +4.5 28%  
-Tarjetas 1.9 - 2.5: total +4.5 45% · Birmingham +2.5 31% · Watford +2.5 46%  
-Faltas 10.8 - 11.4: total +22.5 46% · Birmingham +11.5 40% · Watford +11.5 47%  
-Tiros a puerta 6.4 - 2.8: total +8.5 55% · Birmingham +4.5 73% · Watford +3.5 31%  
-🧩 Crear apuesta: Más de 4.5 tiros a puerta de Birmingham + Menos de 4.5 córners de Watford + Menos de 2.5 tarjetas de Birmingham → prob. 39%, cuota justa 2.58 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 4.5 tiros a puerta de Birmingham + Menos de 4.5 córners de Watford + Menos de 2.5 tarjetas de Birmingham + Menos de 11.5 faltas de Birmingham → prob. 25%, cuota justa 3.95  
-🎯 No simulada (con cuota: Más de 4.5 tiros a puerta de Birmingham + Menos de 4.5 córners de Watford): cuota Unibet aprox. 1.80 (producto de piernas) · prob. 54% · ventaja -2%  
-
-## Birmingham vs Watford — 08/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Menos de 12.5 córners** @ **1.28** (Unibet) · prob 74% vs casas 72% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.81 - 0.96)  
-1 63% · X 23% · 2 14%  
-1X 86% · X2 37% · 12 77%  
-+1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 52%  
-Marcadores: 1-1 11% · 1-0 11% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Birmingham ✅❌✅❌❌ | Watford ➖❌❌➖❌  
-• H2H: 18 desde 2008: 5V-2E-11D · 2.4 goles/partido · +2.5 en 50%  
-• Bajas: Birmingham: 0 fuera, 1 duda; Watford: sin bajas  
-• Favorito de las casas: Birmingham @ 1.46  
-📐 **Estadísticas esperadas**  
-Córners 6.7 - 3.4: total +10.5 44% · Birmingham +5.5 61% · Watford +4.5 28%  
-Tarjetas 1.9 - 2.5: total +4.5 45% · Birmingham +2.5 31% · Watford +2.5 46%  
-Faltas 10.8 - 11.4: total +22.5 46% · Birmingham +11.5 40% · Watford +11.5 47%  
-Tiros a puerta 6.4 - 2.8: total +8.5 55% · Birmingham +4.5 73% · Watford +3.5 31%  
-🧩 Crear apuesta: Más de 4.5 tiros a puerta de Birmingham + Menos de 4.5 córners de Watford + Menos de 2.5 tarjetas de Birmingham → prob. 39%, cuota justa 2.58 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 4.5 tiros a puerta de Birmingham + Menos de 4.5 córners de Watford + Menos de 2.5 tarjetas de Birmingham + Menos de 11.5 faltas de Birmingham → prob. 25%, cuota justa 3.95  
-🎯 No simulada (con cuota: Más de 4.5 tiros a puerta de Birmingham + Menos de 4.5 córners de Watford): cuota Unibet aprox. 1.80 (producto de piernas) · prob. 54% · ventaja -2%  
-
-## Birmingham vs Watford — 08/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Más de 5.5 córners de Birmingham** @ **1.54** (Unibet) · prob 60% vs casas 59% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.81 - 0.96)  
-1 63% · X 23% · 2 14%  
-1X 86% · X2 37% · 12 77%  
-+1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 52%  
-Marcadores: 1-1 11% · 1-0 11% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Birmingham ✅❌✅❌❌ | Watford ➖❌❌➖❌  
-• H2H: 18 desde 2008: 5V-2E-11D · 2.4 goles/partido · +2.5 en 50%  
-• Bajas: Birmingham: 0 fuera, 1 duda; Watford: sin bajas  
-• Favorito de las casas: Birmingham @ 1.46  
-📐 **Estadísticas esperadas**  
-Córners 6.7 - 3.4: total +10.5 44% · Birmingham +5.5 61% · Watford +4.5 28%  
-Tarjetas 1.9 - 2.5: total +4.5 45% · Birmingham +2.5 31% · Watford +2.5 46%  
-Faltas 10.8 - 11.4: total +22.5 46% · Birmingham +11.5 40% · Watford +11.5 47%  
-Tiros a puerta 6.4 - 2.8: total +8.5 55% · Birmingham +4.5 73% · Watford +3.5 31%  
-🧩 Crear apuesta: Más de 4.5 tiros a puerta de Birmingham + Menos de 4.5 córners de Watford + Menos de 2.5 tarjetas de Birmingham → prob. 39%, cuota justa 2.58 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 4.5 tiros a puerta de Birmingham + Menos de 4.5 córners de Watford + Menos de 2.5 tarjetas de Birmingham + Menos de 11.5 faltas de Birmingham → prob. 25%, cuota justa 3.95  
-🎯 No simulada (con cuota: Más de 4.5 tiros a puerta de Birmingham + Menos de 4.5 córners de Watford): cuota Unibet aprox. 1.80 (producto de piernas) · prob. 54% · ventaja -2%  
-
-## Birmingham vs Watford — 08/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Menos de 8.5 córners de Birmingham** @ **1.29** (Unibet) · prob 72% vs casas 71% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.81 - 0.96)  
-1 63% · X 23% · 2 14%  
-1X 86% · X2 37% · 12 77%  
-+1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 52%  
-Marcadores: 1-1 11% · 1-0 11% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Birmingham ✅❌✅❌❌ | Watford ➖❌❌➖❌  
-• H2H: 18 desde 2008: 5V-2E-11D · 2.4 goles/partido · +2.5 en 50%  
-• Bajas: Birmingham: 0 fuera, 1 duda; Watford: sin bajas  
-• Favorito de las casas: Birmingham @ 1.46  
-📐 **Estadísticas esperadas**  
-Córners 6.7 - 3.4: total +10.5 44% · Birmingham +5.5 61% · Watford +4.5 28%  
-Tarjetas 1.9 - 2.5: total +4.5 45% · Birmingham +2.5 31% · Watford +2.5 46%  
-Faltas 10.8 - 11.4: total +22.5 46% · Birmingham +11.5 40% · Watford +11.5 47%  
-Tiros a puerta 6.4 - 2.8: total +8.5 55% · Birmingham +4.5 73% · Watford +3.5 31%  
-🧩 Crear apuesta: Más de 4.5 tiros a puerta de Birmingham + Menos de 4.5 córners de Watford + Menos de 2.5 tarjetas de Birmingham → prob. 39%, cuota justa 2.58 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 4.5 tiros a puerta de Birmingham + Menos de 4.5 córners de Watford + Menos de 2.5 tarjetas de Birmingham + Menos de 11.5 faltas de Birmingham → prob. 25%, cuota justa 3.95  
-🎯 No simulada (con cuota: Más de 4.5 tiros a puerta de Birmingham + Menos de 4.5 córners de Watford): cuota Unibet aprox. 1.80 (producto de piernas) · prob. 54% · ventaja -2%  
-
-## West Ham vs Middlesbrough — 08/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Middlesbrough +0.25 (hándicap asiático)** @ **1.90** (mejor del mercado) · prob 51% vs casas 51% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.82 - 1.64)  
-1 49% · X 26% · 2 25%  
-1X 75% · X2 51% · 12 74%  
-+1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 68%  
-Marcadores: 1-1 10% · 2-1 9% · 1-2 8% · 2-2 7%  
-🔎 **Claves**  
-• Forma: West Ham ❌➖❌✅➖ | Middlesbrough ➖✅✅❌➖  
-• H2H: 12 desde 2005: 7V-3E-2D · 2.4 goles/partido · +2.5 en 42%  
-• Bajas: West Ham: sin bajas; Middlesbrough: 0 fuera, 1 duda  
-• Favorito de las casas: West Ham @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 6.4 - 4.7: total +10.5 54% · West Ham +5.5 56% · Middlesbrough +4.5 48%  
-Tarjetas 1.8 - 1.9: total +4.5 33% · West Ham +2.5 28% · Middlesbrough +2.5 30%  
-Faltas 11.1 - 9.3: total +22.5 32% · West Ham +11.5 43% · Middlesbrough +11.5 24%  
-Tiros a puerta 5.4 - 4.3: total +8.5 62% · West Ham +4.5 61% · Middlesbrough +3.5 61%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de West Ham + Más de 2.5 goles → prob. 38%, cuota justa 2.61 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de West Ham + Más de 2.5 goles + Más de 8.5 tiros a puerta + Más de 5.5 córners de West Ham → prob. 17%, cuota justa 6.06  
-🎯 Simulada (con cuota: Más de 2.5 goles + Más de 8.5 tiros a puerta + Más de 5.5 córners de West Ham): cuota Unibet aprox. 5.65 (producto de piernas) · prob. 28% · ventaja +58% → 1 u en la banca de simulación  
-
-## West Ham vs Middlesbrough — 08/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Más de 11.5 córners** @ **2.43** (Unibet) · prob 40% vs casas 38% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.82 - 1.64)  
-1 49% · X 26% · 2 25%  
-1X 75% · X2 51% · 12 74%  
-+1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 68%  
-Marcadores: 1-1 10% · 2-1 9% · 1-2 8% · 2-2 7%  
-🔎 **Claves**  
-• Forma: West Ham ❌➖❌✅➖ | Middlesbrough ➖✅✅❌➖  
-• H2H: 12 desde 2005: 7V-3E-2D · 2.4 goles/partido · +2.5 en 42%  
-• Bajas: West Ham: sin bajas; Middlesbrough: 0 fuera, 1 duda  
-• Favorito de las casas: West Ham @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 6.4 - 4.7: total +10.5 54% · West Ham +5.5 56% · Middlesbrough +4.5 48%  
-Tarjetas 1.8 - 1.9: total +4.5 33% · West Ham +2.5 28% · Middlesbrough +2.5 30%  
-Faltas 11.1 - 9.3: total +22.5 32% · West Ham +11.5 43% · Middlesbrough +11.5 24%  
-Tiros a puerta 5.4 - 4.3: total +8.5 62% · West Ham +4.5 61% · Middlesbrough +3.5 61%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de West Ham + Más de 2.5 goles → prob. 38%, cuota justa 2.61 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de West Ham + Más de 2.5 goles + Más de 8.5 tiros a puerta + Más de 5.5 córners de West Ham → prob. 17%, cuota justa 6.06  
-🎯 Simulada (con cuota: Más de 2.5 goles + Más de 8.5 tiros a puerta + Más de 5.5 córners de West Ham): cuota Unibet aprox. 5.65 (producto de piernas) · prob. 28% · ventaja +58% → 1 u en la banca de simulación  
-
-## West Ham vs Middlesbrough — 08/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Menos de 13.5 córners** @ **1.18** (Unibet) · prob 77% vs casas 78% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.82 - 1.64)  
-1 49% · X 26% · 2 25%  
-1X 75% · X2 51% · 12 74%  
-+1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 68%  
-Marcadores: 1-1 10% · 2-1 9% · 1-2 8% · 2-2 7%  
-🔎 **Claves**  
-• Forma: West Ham ❌➖❌✅➖ | Middlesbrough ➖✅✅❌➖  
-• H2H: 12 desde 2005: 7V-3E-2D · 2.4 goles/partido · +2.5 en 42%  
-• Bajas: West Ham: sin bajas; Middlesbrough: 0 fuera, 1 duda  
-• Favorito de las casas: West Ham @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 6.4 - 4.7: total +10.5 54% · West Ham +5.5 56% · Middlesbrough +4.5 48%  
-Tarjetas 1.8 - 1.9: total +4.5 33% · West Ham +2.5 28% · Middlesbrough +2.5 30%  
-Faltas 11.1 - 9.3: total +22.5 32% · West Ham +11.5 43% · Middlesbrough +11.5 24%  
-Tiros a puerta 5.4 - 4.3: total +8.5 62% · West Ham +4.5 61% · Middlesbrough +3.5 61%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de West Ham + Más de 2.5 goles → prob. 38%, cuota justa 2.61 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de West Ham + Más de 2.5 goles + Más de 8.5 tiros a puerta + Más de 5.5 córners de West Ham → prob. 17%, cuota justa 6.06  
-🎯 Simulada (con cuota: Más de 2.5 goles + Más de 8.5 tiros a puerta + Más de 5.5 córners de West Ham): cuota Unibet aprox. 5.65 (producto de piernas) · prob. 28% · ventaja +58% → 1 u en la banca de simulación  
-
-## West Ham vs Middlesbrough — 08/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Más de 7.5 córners de West Ham** @ **3.70** (Unibet) · prob 29% vs casas 25% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.82 - 1.64)  
-1 49% · X 26% · 2 25%  
-1X 75% · X2 51% · 12 74%  
-+1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 68%  
-Marcadores: 1-1 10% · 2-1 9% · 1-2 8% · 2-2 7%  
-🔎 **Claves**  
-• Forma: West Ham ❌➖❌✅➖ | Middlesbrough ➖✅✅❌➖  
-• H2H: 12 desde 2005: 7V-3E-2D · 2.4 goles/partido · +2.5 en 42%  
-• Bajas: West Ham: sin bajas; Middlesbrough: 0 fuera, 1 duda  
-• Favorito de las casas: West Ham @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 6.4 - 4.7: total +10.5 54% · West Ham +5.5 56% · Middlesbrough +4.5 48%  
-Tarjetas 1.8 - 1.9: total +4.5 33% · West Ham +2.5 28% · Middlesbrough +2.5 30%  
-Faltas 11.1 - 9.3: total +22.5 32% · West Ham +11.5 43% · Middlesbrough +11.5 24%  
-Tiros a puerta 5.4 - 4.3: total +8.5 62% · West Ham +4.5 61% · Middlesbrough +3.5 61%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de West Ham + Más de 2.5 goles → prob. 38%, cuota justa 2.61 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de West Ham + Más de 2.5 goles + Más de 8.5 tiros a puerta + Más de 5.5 córners de West Ham → prob. 17%, cuota justa 6.06  
-🎯 Simulada (con cuota: Más de 2.5 goles + Más de 8.5 tiros a puerta + Más de 5.5 córners de West Ham): cuota Unibet aprox. 5.65 (producto de piernas) · prob. 28% · ventaja +58% → 1 u en la banca de simulación  
-
-## West Ham vs Middlesbrough — 08/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Menos de 7.5 córners de West Ham** @ **1.22** (Unibet) · prob 71% vs casas 75% · ventaja -13%
-
-- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.82 - 1.64)  
-1 49% · X 26% · 2 25%  
-1X 75% · X2 51% · 12 74%  
-+1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 68%  
-Marcadores: 1-1 10% · 2-1 9% · 1-2 8% · 2-2 7%  
-🔎 **Claves**  
-• Forma: West Ham ❌➖❌✅➖ | Middlesbrough ➖✅✅❌➖  
-• H2H: 12 desde 2005: 7V-3E-2D · 2.4 goles/partido · +2.5 en 42%  
-• Bajas: West Ham: sin bajas; Middlesbrough: 0 fuera, 1 duda  
-• Favorito de las casas: West Ham @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 6.4 - 4.7: total +10.5 54% · West Ham +5.5 56% · Middlesbrough +4.5 48%  
-Tarjetas 1.8 - 1.9: total +4.5 33% · West Ham +2.5 28% · Middlesbrough +2.5 30%  
-Faltas 11.1 - 9.3: total +22.5 32% · West Ham +11.5 43% · Middlesbrough +11.5 24%  
-Tiros a puerta 5.4 - 4.3: total +8.5 62% · West Ham +4.5 61% · Middlesbrough +3.5 61%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de West Ham + Más de 2.5 goles → prob. 38%, cuota justa 2.61 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de West Ham + Más de 2.5 goles + Más de 8.5 tiros a puerta + Más de 5.5 córners de West Ham → prob. 17%, cuota justa 6.06  
-🎯 Simulada (con cuota: Más de 2.5 goles + Más de 8.5 tiros a puerta + Más de 5.5 córners de West Ham): cuota Unibet aprox. 5.65 (producto de piernas) · prob. 28% · ventaja +58% → 1 u en la banca de simulación  
-
-## West Ham vs Middlesbrough — 08/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Más de 3.5 córners de Middlesbrough** @ **1.38** (Unibet) · prob 65% vs casas 67% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.82 - 1.64)  
-1 49% · X 26% · 2 25%  
-1X 75% · X2 51% · 12 74%  
-+1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 68%  
-Marcadores: 1-1 10% · 2-1 9% · 1-2 8% · 2-2 7%  
-🔎 **Claves**  
-• Forma: West Ham ❌➖❌✅➖ | Middlesbrough ➖✅✅❌➖  
-• H2H: 12 desde 2005: 7V-3E-2D · 2.4 goles/partido · +2.5 en 42%  
-• Bajas: West Ham: sin bajas; Middlesbrough: 0 fuera, 1 duda  
-• Favorito de las casas: West Ham @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 6.4 - 4.7: total +10.5 54% · West Ham +5.5 56% · Middlesbrough +4.5 48%  
-Tarjetas 1.8 - 1.9: total +4.5 33% · West Ham +2.5 28% · Middlesbrough +2.5 30%  
-Faltas 11.1 - 9.3: total +22.5 32% · West Ham +11.5 43% · Middlesbrough +11.5 24%  
-Tiros a puerta 5.4 - 4.3: total +8.5 62% · West Ham +4.5 61% · Middlesbrough +3.5 61%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de West Ham + Más de 2.5 goles → prob. 38%, cuota justa 2.61 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de West Ham + Más de 2.5 goles + Más de 8.5 tiros a puerta + Más de 5.5 córners de West Ham → prob. 17%, cuota justa 6.06  
-🎯 Simulada (con cuota: Más de 2.5 goles + Más de 8.5 tiros a puerta + Más de 5.5 córners de West Ham): cuota Unibet aprox. 5.65 (producto de piernas) · prob. 28% · ventaja +58% → 1 u en la banca de simulación  
-
-## West Ham vs Middlesbrough — 08/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Menos de 5.5 córners de Middlesbrough** @ **1.53** (Unibet) · prob 63% vs casas 60% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.82 - 1.64)  
-1 49% · X 26% · 2 25%  
-1X 75% · X2 51% · 12 74%  
-+1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 68%  
-Marcadores: 1-1 10% · 2-1 9% · 1-2 8% · 2-2 7%  
-🔎 **Claves**  
-• Forma: West Ham ❌➖❌✅➖ | Middlesbrough ➖✅✅❌➖  
-• H2H: 12 desde 2005: 7V-3E-2D · 2.4 goles/partido · +2.5 en 42%  
-• Bajas: West Ham: sin bajas; Middlesbrough: 0 fuera, 1 duda  
-• Favorito de las casas: West Ham @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 6.4 - 4.7: total +10.5 54% · West Ham +5.5 56% · Middlesbrough +4.5 48%  
-Tarjetas 1.8 - 1.9: total +4.5 33% · West Ham +2.5 28% · Middlesbrough +2.5 30%  
-Faltas 11.1 - 9.3: total +22.5 32% · West Ham +11.5 43% · Middlesbrough +11.5 24%  
-Tiros a puerta 5.4 - 4.3: total +8.5 62% · West Ham +4.5 61% · Middlesbrough +3.5 61%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de West Ham + Más de 2.5 goles → prob. 38%, cuota justa 2.61 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de West Ham + Más de 2.5 goles + Más de 8.5 tiros a puerta + Más de 5.5 córners de West Ham → prob. 17%, cuota justa 6.06  
-🎯 Simulada (con cuota: Más de 2.5 goles + Más de 8.5 tiros a puerta + Más de 5.5 córners de West Ham): cuota Unibet aprox. 5.65 (producto de piernas) · prob. 28% · ventaja +58% → 1 u en la banca de simulación  
+Actualizado 08/12/2026 21:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Verona vs Avellino — 09/12 · 19:00
 
@@ -1818,6 +1454,7 @@ Faltas 8.5 - 10.9: total +22.5 24% · Southampton +11.5 16% · Burnley +11.5 41%
 Tiros a puerta 5.6 - 3.8: total +8.5 58% · Southampton +4.5 64% · Burnley +3.5 51%  
 🧩 Crear apuesta: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Más de 4.5 tiros a puerta de Southampton → prob. 44%, cuota justa 2.28 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Más de 4.5 tiros a puerta de Southampton + Menos de 4.5 córners de Burnley → prob. 29%, cuota justa 3.49  
+🎯 No simulada (con cuota: Más de 4.5 tiros a puerta de Southampton + Menos de 4.5 córners de Burnley): cuota Unibet aprox. 2.00 (producto de piernas) · prob. 42% · ventaja -17%  
 
 ## Andorra vs Mallorca — 09/12 · 21:00
 
@@ -1843,6 +1480,7 @@ Faltas 14.3 - 13.9: total +27.5 53% · Andorra +13.5 56% · Mallorca +13.5 52%
 Tiros a puerta 5.1 - 3.1: total +8.5 43% · Andorra +5.5 39% · Mallorca +4.5 22%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Mallorca + Menos de 2.5 goles + Menos de 6.5 tarjetas → prob. 43%, cuota justa 2.35 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Mallorca + Menos de 2.5 goles + Menos de 6.5 tarjetas + Menos de 4.5 córners de Mallorca + Más de 13.5 faltas de Andorra → prob. 14%, cuota justa 7.28  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Mallorca): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 44% · ventaja +16% → 1 u en la banca de simulación  
 
 ## Castellon vs Eibar — 09/12 · 21:00
 
@@ -1875,6 +1513,618 @@ Tiros a puerta 5.4 - 3.3: total +8.5 50% · Castellon +5.5 45% · Eibar +4.5 25%
 
 - ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.73 - 0.81)  
+1 51% · X 27% · 2 21%  
+1X 79% · X2 49% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 46%  
+Marcadores: 1-0 13% · 2-0 12% · 1-1 12% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Granada ✅✅➖✅➖ | Tenerife ➖✅➖❌➖  
+• H2H: 10 desde 2011: 5V-3E-2D · 3.0 goles/partido · +2.5 en 70%  
+• Bajas: Granada: sin bajas; Tenerife: sin bajas  
+• Favorito de las casas: Granada @ 1.93  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.0: total +9.5 45% · Granada +5.5 41% · Tenerife +4.5 38%  
+Tarjetas 2.4 - 3.2: total +6.5 33% · Granada +2.5 43% · Tenerife +3.5 40%  
+Faltas 13.6 - 14.4: total +27.5 52% · Granada +13.5 49% · Tenerife +13.5 57%  
+Tiros a puerta 4.6 - 3.0: total +8.5 36% · Granada +5.5 32% · Tenerife +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Tenerife + Menos de 6.5 tarjetas + Menos de 4.5 córners de Tenerife → prob. 34%, cuota justa 2.91 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Tenerife + Menos de 6.5 tarjetas + Menos de 4.5 córners de Tenerife + Más de 13.5 faltas de Tenerife → prob. 18%, cuota justa 5.54  
+
+## Southampton vs Burnley — 09/12 · 21:00
+
+👀 candidata · 🏴 Championship · **Más de 2.5 córners de Burnley** @ **1.34** (Unibet) · prob 70% vs casas 68% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.72 - 1.13)  
+1 52% · X 26% · 2 21%  
+1X 79% · X2 48% · 12 74%  
++1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 56%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Southampton ❌✅➖✅❌ | Burnley ❌➖❌✅➖  
+• H2H: 24 desde 2005: 7V-9E-8D · 2.5 goles/partido · +2.5 en 38%  
+• Bajas: Southampton: sin bajas; Burnley: 0 fuera, 1 duda  
+• Favorito de las casas: Southampton @ 1.66  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 4.1: total +10.5 51% · Southampton +5.5 60% · Burnley +4.5 38%  
+Tarjetas 1.7 - 2.3: total +4.5 37% · Southampton +2.5 23% · Burnley +2.5 41%  
+Faltas 8.5 - 10.9: total +22.5 24% · Southampton +11.5 16% · Burnley +11.5 41%  
+Tiros a puerta 5.6 - 3.8: total +8.5 58% · Southampton +4.5 64% · Burnley +3.5 51%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Más de 4.5 tiros a puerta de Southampton → prob. 44%, cuota justa 2.28 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Más de 4.5 tiros a puerta de Southampton + Menos de 4.5 córners de Burnley → prob. 29%, cuota justa 3.49  
+🎯 No simulada (con cuota: Más de 4.5 tiros a puerta de Southampton + Menos de 4.5 córners de Burnley): cuota Unibet aprox. 2.00 (producto de piernas) · prob. 42% · ventaja -17%  
+
+## Southampton vs Burnley — 09/12 · 21:00
+
+👀 candidata · 🏴 Championship · **Menos de 5.5 córners de Burnley** @ **1.25** (Unibet) · prob 74% vs casas 73% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.72 - 1.13)  
+1 52% · X 26% · 2 21%  
+1X 79% · X2 48% · 12 74%  
++1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 56%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Southampton ❌✅➖✅❌ | Burnley ❌➖❌✅➖  
+• H2H: 24 desde 2005: 7V-9E-8D · 2.5 goles/partido · +2.5 en 38%  
+• Bajas: Southampton: sin bajas; Burnley: 0 fuera, 1 duda  
+• Favorito de las casas: Southampton @ 1.66  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 4.1: total +10.5 51% · Southampton +5.5 60% · Burnley +4.5 38%  
+Tarjetas 1.7 - 2.3: total +4.5 37% · Southampton +2.5 23% · Burnley +2.5 41%  
+Faltas 8.5 - 10.9: total +22.5 24% · Southampton +11.5 16% · Burnley +11.5 41%  
+Tiros a puerta 5.6 - 3.8: total +8.5 58% · Southampton +4.5 64% · Burnley +3.5 51%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Más de 4.5 tiros a puerta de Southampton → prob. 44%, cuota justa 2.28 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Más de 4.5 tiros a puerta de Southampton + Menos de 4.5 córners de Burnley → prob. 29%, cuota justa 3.49  
+🎯 No simulada (con cuota: Más de 4.5 tiros a puerta de Southampton + Menos de 4.5 córners de Burnley): cuota Unibet aprox. 2.00 (producto de piernas) · prob. 42% · ventaja -17%  
+
+## Southampton vs Burnley — 09/12 · 21:00
+
+👀 candidata · 🏴 Championship · **Más de 9.5 córners** @ **1.61** (Unibet) · prob 60% vs casas 57% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.72 - 1.13)  
+1 52% · X 26% · 2 21%  
+1X 79% · X2 48% · 12 74%  
++1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 56%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Southampton ❌✅➖✅❌ | Burnley ❌➖❌✅➖  
+• H2H: 24 desde 2005: 7V-9E-8D · 2.5 goles/partido · +2.5 en 38%  
+• Bajas: Southampton: sin bajas; Burnley: 0 fuera, 1 duda  
+• Favorito de las casas: Southampton @ 1.66  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 4.1: total +10.5 51% · Southampton +5.5 60% · Burnley +4.5 38%  
+Tarjetas 1.7 - 2.3: total +4.5 37% · Southampton +2.5 23% · Burnley +2.5 41%  
+Faltas 8.5 - 10.9: total +22.5 24% · Southampton +11.5 16% · Burnley +11.5 41%  
+Tiros a puerta 5.6 - 3.8: total +8.5 58% · Southampton +4.5 64% · Burnley +3.5 51%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Más de 4.5 tiros a puerta de Southampton → prob. 44%, cuota justa 2.28 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Más de 4.5 tiros a puerta de Southampton + Menos de 4.5 córners de Burnley → prob. 29%, cuota justa 3.49  
+🎯 No simulada (con cuota: Más de 4.5 tiros a puerta de Southampton + Menos de 4.5 córners de Burnley): cuota Unibet aprox. 2.00 (producto de piernas) · prob. 42% · ventaja -17%  
+
+## Southampton vs Burnley — 09/12 · 21:00
+
+👀 candidata · 🏴 Championship · **Menos de 12.5 córners** @ **1.29** (Unibet) · prob 71% vs casas 71% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.72 - 1.13)  
+1 52% · X 26% · 2 21%  
+1X 79% · X2 48% · 12 74%  
++1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 56%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Southampton ❌✅➖✅❌ | Burnley ❌➖❌✅➖  
+• H2H: 24 desde 2005: 7V-9E-8D · 2.5 goles/partido · +2.5 en 38%  
+• Bajas: Southampton: sin bajas; Burnley: 0 fuera, 1 duda  
+• Favorito de las casas: Southampton @ 1.66  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 4.1: total +10.5 51% · Southampton +5.5 60% · Burnley +4.5 38%  
+Tarjetas 1.7 - 2.3: total +4.5 37% · Southampton +2.5 23% · Burnley +2.5 41%  
+Faltas 8.5 - 10.9: total +22.5 24% · Southampton +11.5 16% · Burnley +11.5 41%  
+Tiros a puerta 5.6 - 3.8: total +8.5 58% · Southampton +4.5 64% · Burnley +3.5 51%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Más de 4.5 tiros a puerta de Southampton → prob. 44%, cuota justa 2.28 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Más de 4.5 tiros a puerta de Southampton + Menos de 4.5 córners de Burnley → prob. 29%, cuota justa 3.49  
+🎯 No simulada (con cuota: Más de 4.5 tiros a puerta de Southampton + Menos de 4.5 córners de Burnley): cuota Unibet aprox. 2.00 (producto de piernas) · prob. 42% · ventaja -17%  
+
+## Southampton vs Burnley — 09/12 · 21:00
+
+👀 candidata · 🏴 Championship · **Más de 5.5 córners de Southampton** @ **1.62** (Unibet) · prob 58% vs casas 57% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.72 - 1.13)  
+1 52% · X 26% · 2 21%  
+1X 79% · X2 48% · 12 74%  
++1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 56%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Southampton ❌✅➖✅❌ | Burnley ❌➖❌✅➖  
+• H2H: 24 desde 2005: 7V-9E-8D · 2.5 goles/partido · +2.5 en 38%  
+• Bajas: Southampton: sin bajas; Burnley: 0 fuera, 1 duda  
+• Favorito de las casas: Southampton @ 1.66  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 4.1: total +10.5 51% · Southampton +5.5 60% · Burnley +4.5 38%  
+Tarjetas 1.7 - 2.3: total +4.5 37% · Southampton +2.5 23% · Burnley +2.5 41%  
+Faltas 8.5 - 10.9: total +22.5 24% · Southampton +11.5 16% · Burnley +11.5 41%  
+Tiros a puerta 5.6 - 3.8: total +8.5 58% · Southampton +4.5 64% · Burnley +3.5 51%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Más de 4.5 tiros a puerta de Southampton → prob. 44%, cuota justa 2.28 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Más de 4.5 tiros a puerta de Southampton + Menos de 4.5 córners de Burnley → prob. 29%, cuota justa 3.49  
+🎯 No simulada (con cuota: Más de 4.5 tiros a puerta de Southampton + Menos de 4.5 córners de Burnley): cuota Unibet aprox. 2.00 (producto de piernas) · prob. 42% · ventaja -17%  
+
+## Southampton vs Burnley — 09/12 · 21:00
+
+👀 candidata · 🏴 Championship · **Menos de 7.5 córners de Southampton** @ **1.41** (Unibet) · prob 64% vs casas 65% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.72 - 1.13)  
+1 52% · X 26% · 2 21%  
+1X 79% · X2 48% · 12 74%  
++1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 56%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Southampton ❌✅➖✅❌ | Burnley ❌➖❌✅➖  
+• H2H: 24 desde 2005: 7V-9E-8D · 2.5 goles/partido · +2.5 en 38%  
+• Bajas: Southampton: sin bajas; Burnley: 0 fuera, 1 duda  
+• Favorito de las casas: Southampton @ 1.66  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 4.1: total +10.5 51% · Southampton +5.5 60% · Burnley +4.5 38%  
+Tarjetas 1.7 - 2.3: total +4.5 37% · Southampton +2.5 23% · Burnley +2.5 41%  
+Faltas 8.5 - 10.9: total +22.5 24% · Southampton +11.5 16% · Burnley +11.5 41%  
+Tiros a puerta 5.6 - 3.8: total +8.5 58% · Southampton +4.5 64% · Burnley +3.5 51%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Más de 4.5 tiros a puerta de Southampton → prob. 44%, cuota justa 2.28 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Más de 4.5 tiros a puerta de Southampton + Menos de 4.5 córners de Burnley → prob. 29%, cuota justa 3.49  
+🎯 No simulada (con cuota: Más de 4.5 tiros a puerta de Southampton + Menos de 4.5 córners de Burnley): cuota Unibet aprox. 2.00 (producto de piernas) · prob. 42% · ventaja -17%  
+
+## Andorra vs Mallorca — 09/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 7.5 córners** @ **1.32** (Unibet) · prob 72% vs casas 69% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.86 - 0.87)  
+1 29% · X 33% · 2 37%  
+1X 63% · X2 71% · 12 67%  
++1.5 52% · +2.5 25% · +3.5 10% · Ambos marcan 34%  
+Marcadores: 0-0 18% · 0-1 15% · 1-0 15% · 1-1 14%  
+🔎 **Claves**  
+• Forma: Andorra ➖❌❌❌✅ | Mallorca ✅➖➖➖✅  
+• H2H: sin precedentes  
+• Bajas: Andorra: sin bajas; Mallorca: 0 fuera, 1 duda  
+• Favorito de las casas: Mallorca @ 2.87  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.2: total +9.5 50% · Andorra +5.5 45% · Mallorca +4.5 41%  
+Tarjetas 2.5 - 3.0: total +6.5 32% · Andorra +2.5 44% · Mallorca +3.5 36%  
+Faltas 14.3 - 13.9: total +27.5 53% · Andorra +13.5 56% · Mallorca +13.5 52%  
+Tiros a puerta 5.1 - 3.1: total +8.5 43% · Andorra +5.5 39% · Mallorca +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Mallorca + Menos de 2.5 goles + Menos de 6.5 tarjetas → prob. 43%, cuota justa 2.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Mallorca + Menos de 2.5 goles + Menos de 6.5 tarjetas + Menos de 4.5 córners de Mallorca + Más de 13.5 faltas de Andorra → prob. 14%, cuota justa 7.28  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Mallorca): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 44% · ventaja +16% → 1 u en la banca de simulación  
+
+## Andorra vs Mallorca — 09/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 11.5 córners** @ **1.28** (Unibet) · prob 71% vs casas 71% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.86 - 0.87)  
+1 29% · X 33% · 2 37%  
+1X 63% · X2 71% · 12 67%  
++1.5 52% · +2.5 25% · +3.5 10% · Ambos marcan 34%  
+Marcadores: 0-0 18% · 0-1 15% · 1-0 15% · 1-1 14%  
+🔎 **Claves**  
+• Forma: Andorra ➖❌❌❌✅ | Mallorca ✅➖➖➖✅  
+• H2H: sin precedentes  
+• Bajas: Andorra: sin bajas; Mallorca: 0 fuera, 1 duda  
+• Favorito de las casas: Mallorca @ 2.87  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.2: total +9.5 50% · Andorra +5.5 45% · Mallorca +4.5 41%  
+Tarjetas 2.5 - 3.0: total +6.5 32% · Andorra +2.5 44% · Mallorca +3.5 36%  
+Faltas 14.3 - 13.9: total +27.5 53% · Andorra +13.5 56% · Mallorca +13.5 52%  
+Tiros a puerta 5.1 - 3.1: total +8.5 43% · Andorra +5.5 39% · Mallorca +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Mallorca + Menos de 2.5 goles + Menos de 6.5 tarjetas → prob. 43%, cuota justa 2.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Mallorca + Menos de 2.5 goles + Menos de 6.5 tarjetas + Menos de 4.5 córners de Mallorca + Más de 13.5 faltas de Andorra → prob. 14%, cuota justa 7.28  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Mallorca): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 44% · ventaja +16% → 1 u en la banca de simulación  
+
+## Andorra vs Mallorca — 09/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 3.5 córners de Mallorca** @ **1.68** (Unibet) · prob 56% vs casas 54% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.86 - 0.87)  
+1 29% · X 33% · 2 37%  
+1X 63% · X2 71% · 12 67%  
++1.5 52% · +2.5 25% · +3.5 10% · Ambos marcan 34%  
+Marcadores: 0-0 18% · 0-1 15% · 1-0 15% · 1-1 14%  
+🔎 **Claves**  
+• Forma: Andorra ➖❌❌❌✅ | Mallorca ✅➖➖➖✅  
+• H2H: sin precedentes  
+• Bajas: Andorra: sin bajas; Mallorca: 0 fuera, 1 duda  
+• Favorito de las casas: Mallorca @ 2.87  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.2: total +9.5 50% · Andorra +5.5 45% · Mallorca +4.5 41%  
+Tarjetas 2.5 - 3.0: total +6.5 32% · Andorra +2.5 44% · Mallorca +3.5 36%  
+Faltas 14.3 - 13.9: total +27.5 53% · Andorra +13.5 56% · Mallorca +13.5 52%  
+Tiros a puerta 5.1 - 3.1: total +8.5 43% · Andorra +5.5 39% · Mallorca +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Mallorca + Menos de 2.5 goles + Menos de 6.5 tarjetas → prob. 43%, cuota justa 2.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Mallorca + Menos de 2.5 goles + Menos de 6.5 tarjetas + Menos de 4.5 córners de Mallorca + Más de 13.5 faltas de Andorra → prob. 14%, cuota justa 7.28  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Mallorca): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 44% · ventaja +16% → 1 u en la banca de simulación  
+
+## Andorra vs Mallorca — 09/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 4.5 córners de Mallorca** @ **1.50** (Unibet) · prob 60% vs casas 60% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.86 - 0.87)  
+1 29% · X 33% · 2 37%  
+1X 63% · X2 71% · 12 67%  
++1.5 52% · +2.5 25% · +3.5 10% · Ambos marcan 34%  
+Marcadores: 0-0 18% · 0-1 15% · 1-0 15% · 1-1 14%  
+🔎 **Claves**  
+• Forma: Andorra ➖❌❌❌✅ | Mallorca ✅➖➖➖✅  
+• H2H: sin precedentes  
+• Bajas: Andorra: sin bajas; Mallorca: 0 fuera, 1 duda  
+• Favorito de las casas: Mallorca @ 2.87  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.2: total +9.5 50% · Andorra +5.5 45% · Mallorca +4.5 41%  
+Tarjetas 2.5 - 3.0: total +6.5 32% · Andorra +2.5 44% · Mallorca +3.5 36%  
+Faltas 14.3 - 13.9: total +27.5 53% · Andorra +13.5 56% · Mallorca +13.5 52%  
+Tiros a puerta 5.1 - 3.1: total +8.5 43% · Andorra +5.5 39% · Mallorca +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Mallorca + Menos de 2.5 goles + Menos de 6.5 tarjetas → prob. 43%, cuota justa 2.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Mallorca + Menos de 2.5 goles + Menos de 6.5 tarjetas + Menos de 4.5 córners de Mallorca + Más de 13.5 faltas de Andorra → prob. 14%, cuota justa 7.28  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Mallorca): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 44% · ventaja +16% → 1 u en la banca de simulación  
+
+## Andorra vs Mallorca — 09/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 4.5 córners de Andorra** @ **1.58** (Unibet) · prob 58% vs casas 58% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.86 - 0.87)  
+1 29% · X 33% · 2 37%  
+1X 63% · X2 71% · 12 67%  
++1.5 52% · +2.5 25% · +3.5 10% · Ambos marcan 34%  
+Marcadores: 0-0 18% · 0-1 15% · 1-0 15% · 1-1 14%  
+🔎 **Claves**  
+• Forma: Andorra ➖❌❌❌✅ | Mallorca ✅➖➖➖✅  
+• H2H: sin precedentes  
+• Bajas: Andorra: sin bajas; Mallorca: 0 fuera, 1 duda  
+• Favorito de las casas: Mallorca @ 2.87  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.2: total +9.5 50% · Andorra +5.5 45% · Mallorca +4.5 41%  
+Tarjetas 2.5 - 3.0: total +6.5 32% · Andorra +2.5 44% · Mallorca +3.5 36%  
+Faltas 14.3 - 13.9: total +27.5 53% · Andorra +13.5 56% · Mallorca +13.5 52%  
+Tiros a puerta 5.1 - 3.1: total +8.5 43% · Andorra +5.5 39% · Mallorca +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Mallorca + Menos de 2.5 goles + Menos de 6.5 tarjetas → prob. 43%, cuota justa 2.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Mallorca + Menos de 2.5 goles + Menos de 6.5 tarjetas + Menos de 4.5 córners de Mallorca + Más de 13.5 faltas de Andorra → prob. 14%, cuota justa 7.28  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Mallorca): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 44% · ventaja +16% → 1 u en la banca de simulación  
+
+## Andorra vs Mallorca — 09/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 6.5 córners de Andorra** @ **1.36** (Unibet) · prob 67% vs casas 66% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.86 - 0.87)  
+1 29% · X 33% · 2 37%  
+1X 63% · X2 71% · 12 67%  
++1.5 52% · +2.5 25% · +3.5 10% · Ambos marcan 34%  
+Marcadores: 0-0 18% · 0-1 15% · 1-0 15% · 1-1 14%  
+🔎 **Claves**  
+• Forma: Andorra ➖❌❌❌✅ | Mallorca ✅➖➖➖✅  
+• H2H: sin precedentes  
+• Bajas: Andorra: sin bajas; Mallorca: 0 fuera, 1 duda  
+• Favorito de las casas: Mallorca @ 2.87  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.2: total +9.5 50% · Andorra +5.5 45% · Mallorca +4.5 41%  
+Tarjetas 2.5 - 3.0: total +6.5 32% · Andorra +2.5 44% · Mallorca +3.5 36%  
+Faltas 14.3 - 13.9: total +27.5 53% · Andorra +13.5 56% · Mallorca +13.5 52%  
+Tiros a puerta 5.1 - 3.1: total +8.5 43% · Andorra +5.5 39% · Mallorca +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Mallorca + Menos de 2.5 goles + Menos de 6.5 tarjetas → prob. 43%, cuota justa 2.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Mallorca + Menos de 2.5 goles + Menos de 6.5 tarjetas + Menos de 4.5 córners de Mallorca + Más de 13.5 faltas de Andorra → prob. 14%, cuota justa 7.28  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Mallorca): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 44% · ventaja +16% → 1 u en la banca de simulación  
+
+## Castellon vs Eibar — 09/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 2.5 córners de Eibar** @ **1.46** (Unibet) · prob 60% vs casas 62% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.55 - 0.95)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 49%  
+Marcadores: 1-1 13% · 1-0 12% · 2-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Castellon ➖✅✅➖✅ | Eibar ➖➖❌✅➖  
+• H2H: 10 desde 2005: 6V-2E-2D · 1.8 goles/partido · +2.5 en 30%  
+• Bajas: Castellon: sin bajas; Eibar: 0 fuera, 1 duda  
+• Favorito de las casas: Castellon @ 1.58  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.2: total +9.5 50% · Castellon +5.5 58% · Eibar +4.5 23%  
+Tarjetas 2.4 - 2.8: total +6.5 28% · Castellon +2.5 43% · Eibar +3.5 32%  
+Faltas 12.1 - 12.4: total +27.5 27% · Castellon +13.5 33% · Eibar +13.5 36%  
+Tiros a puerta 5.4 - 3.3: total +8.5 50% · Castellon +5.5 45% · Eibar +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 córners de Eibar + Menos de 4.5 tiros a puerta de Eibar + Menos de 27.5 faltas → prob. 43%, cuota justa 2.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Eibar + Menos de 4.5 tiros a puerta de Eibar + Menos de 27.5 faltas + Menos de 6.5 tarjetas → prob. 33%, cuota justa 3.04  
+
+## Castellon vs Eibar — 09/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 3.5 córners de Eibar** @ **1.66** (Unibet) · prob 58% vs casas 55% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.55 - 0.95)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 49%  
+Marcadores: 1-1 13% · 1-0 12% · 2-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Castellon ➖✅✅➖✅ | Eibar ➖➖❌✅➖  
+• H2H: 10 desde 2005: 6V-2E-2D · 1.8 goles/partido · +2.5 en 30%  
+• Bajas: Castellon: sin bajas; Eibar: 0 fuera, 1 duda  
+• Favorito de las casas: Castellon @ 1.58  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.2: total +9.5 50% · Castellon +5.5 58% · Eibar +4.5 23%  
+Tarjetas 2.4 - 2.8: total +6.5 28% · Castellon +2.5 43% · Eibar +3.5 32%  
+Faltas 12.1 - 12.4: total +27.5 27% · Castellon +13.5 33% · Eibar +13.5 36%  
+Tiros a puerta 5.4 - 3.3: total +8.5 50% · Castellon +5.5 45% · Eibar +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 córners de Eibar + Menos de 4.5 tiros a puerta de Eibar + Menos de 27.5 faltas → prob. 43%, cuota justa 2.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Eibar + Menos de 4.5 tiros a puerta de Eibar + Menos de 27.5 faltas + Menos de 6.5 tarjetas → prob. 33%, cuota justa 3.04  
+
+## Castellon vs Eibar — 09/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 6.5 córners de Castellon** @ **2.12** (Unibet) · prob 44% vs casas 43% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.55 - 0.95)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 49%  
+Marcadores: 1-1 13% · 1-0 12% · 2-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Castellon ➖✅✅➖✅ | Eibar ➖➖❌✅➖  
+• H2H: 10 desde 2005: 6V-2E-2D · 1.8 goles/partido · +2.5 en 30%  
+• Bajas: Castellon: sin bajas; Eibar: 0 fuera, 1 duda  
+• Favorito de las casas: Castellon @ 1.58  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.2: total +9.5 50% · Castellon +5.5 58% · Eibar +4.5 23%  
+Tarjetas 2.4 - 2.8: total +6.5 28% · Castellon +2.5 43% · Eibar +3.5 32%  
+Faltas 12.1 - 12.4: total +27.5 27% · Castellon +13.5 33% · Eibar +13.5 36%  
+Tiros a puerta 5.4 - 3.3: total +8.5 50% · Castellon +5.5 45% · Eibar +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 córners de Eibar + Menos de 4.5 tiros a puerta de Eibar + Menos de 27.5 faltas → prob. 43%, cuota justa 2.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Eibar + Menos de 4.5 tiros a puerta de Eibar + Menos de 27.5 faltas + Menos de 6.5 tarjetas → prob. 33%, cuota justa 3.04  
+
+## Castellon vs Eibar — 09/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 7.5 córners de Castellon** @ **1.35** (Unibet) · prob 66% vs casas 67% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.55 - 0.95)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 49%  
+Marcadores: 1-1 13% · 1-0 12% · 2-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Castellon ➖✅✅➖✅ | Eibar ➖➖❌✅➖  
+• H2H: 10 desde 2005: 6V-2E-2D · 1.8 goles/partido · +2.5 en 30%  
+• Bajas: Castellon: sin bajas; Eibar: 0 fuera, 1 duda  
+• Favorito de las casas: Castellon @ 1.58  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.2: total +9.5 50% · Castellon +5.5 58% · Eibar +4.5 23%  
+Tarjetas 2.4 - 2.8: total +6.5 28% · Castellon +2.5 43% · Eibar +3.5 32%  
+Faltas 12.1 - 12.4: total +27.5 27% · Castellon +13.5 33% · Eibar +13.5 36%  
+Tiros a puerta 5.4 - 3.3: total +8.5 50% · Castellon +5.5 45% · Eibar +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 córners de Eibar + Menos de 4.5 tiros a puerta de Eibar + Menos de 27.5 faltas → prob. 43%, cuota justa 2.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Eibar + Menos de 4.5 tiros a puerta de Eibar + Menos de 27.5 faltas + Menos de 6.5 tarjetas → prob. 33%, cuota justa 3.04  
+
+## Castellon vs Eibar — 09/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 8.5 córners** @ **1.50** (Unibet) · prob 61% vs casas 61% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.55 - 0.95)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 49%  
+Marcadores: 1-1 13% · 1-0 12% · 2-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Castellon ➖✅✅➖✅ | Eibar ➖➖❌✅➖  
+• H2H: 10 desde 2005: 6V-2E-2D · 1.8 goles/partido · +2.5 en 30%  
+• Bajas: Castellon: sin bajas; Eibar: 0 fuera, 1 duda  
+• Favorito de las casas: Castellon @ 1.58  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.2: total +9.5 50% · Castellon +5.5 58% · Eibar +4.5 23%  
+Tarjetas 2.4 - 2.8: total +6.5 28% · Castellon +2.5 43% · Eibar +3.5 32%  
+Faltas 12.1 - 12.4: total +27.5 27% · Castellon +13.5 33% · Eibar +13.5 36%  
+Tiros a puerta 5.4 - 3.3: total +8.5 50% · Castellon +5.5 45% · Eibar +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 córners de Eibar + Menos de 4.5 tiros a puerta de Eibar + Menos de 27.5 faltas → prob. 43%, cuota justa 2.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Eibar + Menos de 4.5 tiros a puerta de Eibar + Menos de 27.5 faltas + Menos de 6.5 tarjetas → prob. 33%, cuota justa 3.04  
+
+## Castellon vs Eibar — 09/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 11.5 córners** @ **1.34** (Unibet) · prob 70% vs casas 68% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.55 - 0.95)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 49%  
+Marcadores: 1-1 13% · 1-0 12% · 2-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Castellon ➖✅✅➖✅ | Eibar ➖➖❌✅➖  
+• H2H: 10 desde 2005: 6V-2E-2D · 1.8 goles/partido · +2.5 en 30%  
+• Bajas: Castellon: sin bajas; Eibar: 0 fuera, 1 duda  
+• Favorito de las casas: Castellon @ 1.58  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 3.2: total +9.5 50% · Castellon +5.5 58% · Eibar +4.5 23%  
+Tarjetas 2.4 - 2.8: total +6.5 28% · Castellon +2.5 43% · Eibar +3.5 32%  
+Faltas 12.1 - 12.4: total +27.5 27% · Castellon +13.5 33% · Eibar +13.5 36%  
+Tiros a puerta 5.4 - 3.3: total +8.5 50% · Castellon +5.5 45% · Eibar +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 córners de Eibar + Menos de 4.5 tiros a puerta de Eibar + Menos de 27.5 faltas → prob. 43%, cuota justa 2.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Eibar + Menos de 4.5 tiros a puerta de Eibar + Menos de 27.5 faltas + Menos de 6.5 tarjetas → prob. 33%, cuota justa 3.04  
+
+## Granada vs Tenerife — 09/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 3.5 córners de Granada** @ **1.35** (Unibet) · prob 69% vs casas 67% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.73 - 0.81)  
+1 51% · X 27% · 2 21%  
+1X 79% · X2 49% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 46%  
+Marcadores: 1-0 13% · 2-0 12% · 1-1 12% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Granada ✅✅➖✅➖ | Tenerife ➖✅➖❌➖  
+• H2H: 10 desde 2011: 5V-3E-2D · 3.0 goles/partido · +2.5 en 70%  
+• Bajas: Granada: sin bajas; Tenerife: sin bajas  
+• Favorito de las casas: Granada @ 1.93  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.0: total +9.5 45% · Granada +5.5 41% · Tenerife +4.5 38%  
+Tarjetas 2.4 - 3.2: total +6.5 33% · Granada +2.5 43% · Tenerife +3.5 40%  
+Faltas 13.6 - 14.4: total +27.5 52% · Granada +13.5 49% · Tenerife +13.5 57%  
+Tiros a puerta 4.6 - 3.0: total +8.5 36% · Granada +5.5 32% · Tenerife +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Tenerife + Menos de 6.5 tarjetas + Menos de 4.5 córners de Tenerife → prob. 34%, cuota justa 2.91 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Tenerife + Menos de 6.5 tarjetas + Menos de 4.5 córners de Tenerife + Más de 13.5 faltas de Tenerife → prob. 18%, cuota justa 5.54  
+
+## Granada vs Tenerife — 09/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 6.5 córners de Granada** @ **1.30** (Unibet) · prob 70% vs casas 70% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.73 - 0.81)  
+1 51% · X 27% · 2 21%  
+1X 79% · X2 49% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 46%  
+Marcadores: 1-0 13% · 2-0 12% · 1-1 12% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Granada ✅✅➖✅➖ | Tenerife ➖✅➖❌➖  
+• H2H: 10 desde 2011: 5V-3E-2D · 3.0 goles/partido · +2.5 en 70%  
+• Bajas: Granada: sin bajas; Tenerife: sin bajas  
+• Favorito de las casas: Granada @ 1.93  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.0: total +9.5 45% · Granada +5.5 41% · Tenerife +4.5 38%  
+Tarjetas 2.4 - 3.2: total +6.5 33% · Granada +2.5 43% · Tenerife +3.5 40%  
+Faltas 13.6 - 14.4: total +27.5 52% · Granada +13.5 49% · Tenerife +13.5 57%  
+Tiros a puerta 4.6 - 3.0: total +8.5 36% · Granada +5.5 32% · Tenerife +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Tenerife + Menos de 6.5 tarjetas + Menos de 4.5 córners de Tenerife → prob. 34%, cuota justa 2.91 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Tenerife + Menos de 6.5 tarjetas + Menos de 4.5 córners de Tenerife + Más de 13.5 faltas de Tenerife → prob. 18%, cuota justa 5.54  
+
+## Granada vs Tenerife — 09/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 3.5 córners de Tenerife** @ **1.71** (Unibet) · prob 54% vs casas 53% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.73 - 0.81)  
+1 51% · X 27% · 2 21%  
+1X 79% · X2 49% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 46%  
+Marcadores: 1-0 13% · 2-0 12% · 1-1 12% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Granada ✅✅➖✅➖ | Tenerife ➖✅➖❌➖  
+• H2H: 10 desde 2011: 5V-3E-2D · 3.0 goles/partido · +2.5 en 70%  
+• Bajas: Granada: sin bajas; Tenerife: sin bajas  
+• Favorito de las casas: Granada @ 1.93  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.0: total +9.5 45% · Granada +5.5 41% · Tenerife +4.5 38%  
+Tarjetas 2.4 - 3.2: total +6.5 33% · Granada +2.5 43% · Tenerife +3.5 40%  
+Faltas 13.6 - 14.4: total +27.5 52% · Granada +13.5 49% · Tenerife +13.5 57%  
+Tiros a puerta 4.6 - 3.0: total +8.5 36% · Granada +5.5 32% · Tenerife +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Tenerife + Menos de 6.5 tarjetas + Menos de 4.5 córners de Tenerife → prob. 34%, cuota justa 2.91 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Tenerife + Menos de 6.5 tarjetas + Menos de 4.5 córners de Tenerife + Más de 13.5 faltas de Tenerife → prob. 18%, cuota justa 5.54  
+
+## Granada vs Tenerife — 09/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 4.5 córners de Tenerife** @ **1.47** (Unibet) · prob 62% vs casas 62% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.73 - 0.81)  
+1 51% · X 27% · 2 21%  
+1X 79% · X2 49% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 46%  
+Marcadores: 1-0 13% · 2-0 12% · 1-1 12% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Granada ✅✅➖✅➖ | Tenerife ➖✅➖❌➖  
+• H2H: 10 desde 2011: 5V-3E-2D · 3.0 goles/partido · +2.5 en 70%  
+• Bajas: Granada: sin bajas; Tenerife: sin bajas  
+• Favorito de las casas: Granada @ 1.93  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.0: total +9.5 45% · Granada +5.5 41% · Tenerife +4.5 38%  
+Tarjetas 2.4 - 3.2: total +6.5 33% · Granada +2.5 43% · Tenerife +3.5 40%  
+Faltas 13.6 - 14.4: total +27.5 52% · Granada +13.5 49% · Tenerife +13.5 57%  
+Tiros a puerta 4.6 - 3.0: total +8.5 36% · Granada +5.5 32% · Tenerife +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Tenerife + Menos de 6.5 tarjetas + Menos de 4.5 córners de Tenerife → prob. 34%, cuota justa 2.91 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Tenerife + Menos de 6.5 tarjetas + Menos de 4.5 córners de Tenerife + Más de 13.5 faltas de Tenerife → prob. 18%, cuota justa 5.54  
+
+## Granada vs Tenerife — 09/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 7.5 córners** @ **1.40** (Unibet) · prob 67% vs casas 65% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.73 - 0.81)  
+1 51% · X 27% · 2 21%  
+1X 79% · X2 49% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 46%  
+Marcadores: 1-0 13% · 2-0 12% · 1-1 12% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Granada ✅✅➖✅➖ | Tenerife ➖✅➖❌➖  
+• H2H: 10 desde 2011: 5V-3E-2D · 3.0 goles/partido · +2.5 en 70%  
+• Bajas: Granada: sin bajas; Tenerife: sin bajas  
+• Favorito de las casas: Granada @ 1.93  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.0: total +9.5 45% · Granada +5.5 41% · Tenerife +4.5 38%  
+Tarjetas 2.4 - 3.2: total +6.5 33% · Granada +2.5 43% · Tenerife +3.5 40%  
+Faltas 13.6 - 14.4: total +27.5 52% · Granada +13.5 49% · Tenerife +13.5 57%  
+Tiros a puerta 4.6 - 3.0: total +8.5 36% · Granada +5.5 32% · Tenerife +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Tenerife + Menos de 6.5 tarjetas + Menos de 4.5 córners de Tenerife → prob. 34%, cuota justa 2.91 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Tenerife + Menos de 6.5 tarjetas + Menos de 4.5 córners de Tenerife + Más de 13.5 faltas de Tenerife → prob. 18%, cuota justa 5.54  
+
+## Granada vs Tenerife — 09/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 10.5 córners** @ **1.37** (Unibet) · prob 67% vs casas 67% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.73 - 0.81)  
 1 51% · X 27% · 2 21%  
