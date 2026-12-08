@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-08 20:55",
- "n": 10031,
+ "fecha": "2026-12-08 21:23",
+ "n": 10033,
  "rentables": [
   {
    "segmento": "mercado=total · ventaja=0-5%",
@@ -386,11 +386,11 @@
   },
   {
    "segmento": "cuota=>2.5",
-   "n": 2762,
-   "roi": -0.0831,
+   "n": 2763,
+   "roi": -0.0834,
    "se": 0.033,
    "roi_antigua": -0.1144,
-   "roi_nueva": -0.0457,
+   "roi_nueva": -0.0465,
    "clv": 0.024,
    "clv_se": 0.0075,
    "clv_n": 344
@@ -466,8 +466,8 @@
    "n": 2361,
    "roi": -0.067,
    "se": 0.0296,
-   "roi_antigua": -0.082,
-   "roi_nueva": -0.0483,
+   "roi_antigua": -0.0813,
+   "roi_nueva": -0.049,
    "clv": -0.011,
    "clv_se": 0.0102,
    "clv_n": 83
@@ -545,8 +545,8 @@
    "n": 3023,
    "roi": -0.0361,
    "se": 0.0162,
-   "roi_antigua": -0.0611,
-   "roi_nueva": -0.0097,
+   "roi_antigua": -0.0605,
+   "roi_nueva": -0.0103,
    "clv": -0.0196,
    "clv_se": 0.003,
    "clv_n": 523
@@ -578,8 +578,8 @@
    "n": 2210,
    "roi": -0.0641,
    "se": 0.031,
-   "roi_antigua": -0.07,
-   "roi_nueva": -0.0569,
+   "roi_antigua": -0.0693,
+   "roi_nueva": -0.0577,
    "clv": -0.0139,
    "clv_se": 0.0086,
    "clv_n": 60
@@ -597,11 +597,11 @@
   },
   {
    "segmento": "mercado=1X2",
-   "n": 4530,
-   "roi": -0.0436,
+   "n": 4532,
+   "roi": -0.0435,
    "se": 0.0217,
-   "roi_antigua": -0.0682,
-   "roi_nueva": -0.0168,
+   "roi_antigua": -0.0679,
+   "roi_nueva": -0.0171,
    "clv": 0.0186,
    "clv_se": 0.003,
    "clv_n": 696
