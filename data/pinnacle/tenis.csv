@@ -9940,94 +9940,106 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1641805436,2026-12-08 21:20:00+00:00,ATP Challenger Rio de Janeiro - R1,Federico Agustin Gomez,Thiago Cigarran,moneyline,,1.2208,4.46,,,,2026-12-08 21:19:10.985798+00:00
 1641805436,2026-12-08 21:20:00+00:00,ATP Challenger Rio de Janeiro - R1,Federico Agustin Gomez,Thiago Cigarran,spread,-1.5,1.6993,2.2,,,,2026-12-08 21:19:10.985798+00:00
 1641805436,2026-12-08 21:20:00+00:00,ATP Challenger Rio de Janeiro - R1,Federico Agustin Gomez,Thiago Cigarran,total,2.5,,,,2.91,1.4292,2026-12-08 21:19:10.985798+00:00
-1641849813,2026-12-09 08:00:00+00:00,ATP Challenger Monastir - R16,Jacopo Berrettini,Pavel Lagutin,moneyline,,4.7,1.2045,,,,2026-12-08 21:49:07.425093+00:00
-1641849813,2026-12-09 08:00:00+00:00,ATP Challenger Monastir - R16,Jacopo Berrettini,Pavel Lagutin,spread,1.5,2.46,1.5714,,,,2026-12-08 21:49:07.425093+00:00
-1641849813,2026-12-09 08:00:00+00:00,ATP Challenger Monastir - R16,Jacopo Berrettini,Pavel Lagutin,total,2.5,,,,3.39,1.3367,2026-12-08 21:49:07.425093+00:00
-1641876512,2026-12-09 02:30:00+00:00,ITF Men Singapore - R1,Hugo Car,Vignesh Gogineni,moneyline,,3.18,1.3472,,,,2026-12-08 21:49:07.425093+00:00
-1641876512,2026-12-09 02:30:00+00:00,ITF Men Singapore - R1,Hugo Car,Vignesh Gogineni,spread,1.5,1.8621,1.9259,,,,2026-12-08 21:49:07.425093+00:00
-1641876512,2026-12-09 02:30:00+00:00,ITF Men Singapore - R1,Hugo Car,Vignesh Gogineni,total,2.5,,,,2.73,1.4484,2026-12-08 21:49:07.425093+00:00
-1641876507,2026-12-09 07:00:00+00:00,ITF Men Islamabad - R1,Abraham Asaba,Muhammad Talha Khan,moneyline,,1.1692,4.76,,,,2026-12-08 21:49:07.425093+00:00
-1641876507,2026-12-09 07:00:00+00:00,ITF Men Islamabad - R1,Abraham Asaba,Muhammad Talha Khan,spread,-1.5,1.4149,2.78,,,,2026-12-08 21:49:07.425093+00:00
-1641876507,2026-12-09 07:00:00+00:00,ITF Men Islamabad - R1,Abraham Asaba,Muhammad Talha Khan,total,2.5,,,,4.15,1.2123,2026-12-08 21:49:07.425093+00:00
-1641876653,2026-12-09 00:00:00+00:00,ITF Men Hamilton - R1,Oscar Brown,Matthew Shearer,moneyline,,1.1524,5.59,,,,2026-12-08 21:49:07.425093+00:00
-1641876653,2026-12-09 00:00:00+00:00,ITF Men Hamilton - R1,Oscar Brown,Matthew Shearer,spread,-1.5,1.5051,2.61,,,,2026-12-08 21:49:07.425093+00:00
-1641876653,2026-12-09 00:00:00+00:00,ITF Men Hamilton - R1,Oscar Brown,Matthew Shearer,total,2.5,,,,3.36,1.3322,2026-12-08 21:49:07.425093+00:00
-1641886241,2026-12-10 02:00:00+00:00,ATP Challenger Nonthaburi - R16,Yaroslav Demin,Max Purcell,moneyline,,3.87,1.266,,,,2026-12-08 21:49:07.425093+00:00
-1641886241,2026-12-10 02:00:00+00:00,ATP Challenger Nonthaburi - R16,Yaroslav Demin,Max Purcell,spread,1.5,2.04,1.7937,,,,2026-12-08 21:49:07.425093+00:00
-1641886241,2026-12-10 02:00:00+00:00,ATP Challenger Nonthaburi - R16,Yaroslav Demin,Max Purcell,total,2.5,,,,2.74,1.4651,2026-12-08 21:49:07.425093+00:00
-1641869974,2026-12-09 08:00:00+00:00,ATP Challenger Copenhagen - R16,Leonardo Rossi,Daniel Rincon,moneyline,,4.72,1.2037,,,,2026-12-08 21:49:07.425093+00:00
-1641869974,2026-12-09 08:00:00+00:00,ATP Challenger Copenhagen - R16,Leonardo Rossi,Daniel Rincon,spread,1.5,2.44,1.578,,,,2026-12-08 21:49:07.425093+00:00
-1641869974,2026-12-09 08:00:00+00:00,ATP Challenger Copenhagen - R16,Leonardo Rossi,Daniel Rincon,total,2.5,,,,3.3,1.3509,2026-12-08 21:49:07.425093+00:00
-1641883298,2026-12-10 02:00:00+00:00,ATP Challenger Nonthaburi - R16,Filip Peliwo,Marat Sharipov,moneyline,,6.11,1.1227,,,,2026-12-08 21:49:07.425093+00:00
-1641883298,2026-12-10 02:00:00+00:00,ATP Challenger Nonthaburi - R16,Filip Peliwo,Marat Sharipov,spread,1.5,3.04,1.3906,,,,2026-12-08 21:49:07.425093+00:00
-1641883298,2026-12-10 02:00:00+00:00,ATP Challenger Nonthaburi - R16,Filip Peliwo,Marat Sharipov,total,2.5,,,,3.79,1.2755,2026-12-08 21:49:07.425093+00:00
 1641876573,2026-12-08 22:00:00+00:00,ITF Men Hamilton - R1,Cody Atkinson,Lachlan Rye,moneyline,,1.2793,3.75,,,,2026-12-08 21:49:07.425093+00:00
 1641876573,2026-12-08 22:00:00+00:00,ITF Men Hamilton - R1,Cody Atkinson,Lachlan Rye,spread,-1.5,1.6536,2.26,,,,2026-12-08 21:49:07.425093+00:00
 1641876573,2026-12-08 22:00:00+00:00,ITF Men Hamilton - R1,Cody Atkinson,Lachlan Rye,total,2.5,,,,3.47,1.3155,2026-12-08 21:49:07.425093+00:00
-1641886080,2026-12-09 04:00:00+00:00,ATP Challenger Nonthaburi - R16,Yasutaka Uchiyama,Florent Bax,moneyline,,2.3,1.6289,,,,2026-12-08 21:49:07.425093+00:00
-1641886080,2026-12-09 04:00:00+00:00,ATP Challenger Nonthaburi - R16,Yasutaka Uchiyama,Florent Bax,spread,1.5,1.565,2.45,,,,2026-12-08 21:49:07.425093+00:00
-1641886080,2026-12-09 04:00:00+00:00,ATP Challenger Nonthaburi - R16,Yasutaka Uchiyama,Florent Bax,total,2.5,,,,2.61,1.5051,2026-12-08 21:49:07.425093+00:00
-1641876606,2026-12-09 05:00:00+00:00,ITF Men Islamabad - R1,Denis Vishenchuk Vishenko,Samir Hamza Reguig,moneyline,,10.12,1.0482,,,,2026-12-08 21:49:07.425093+00:00
-1641876655,2026-12-09 01:30:00+00:00,ITF Men Hamilton - R1,Elias Julian Werner,Jacob Bradshaw,moneyline,,10.16,1.0628,,,,2026-12-08 21:49:07.425093+00:00
-1641876510,2026-12-09 07:00:00+00:00,ITF Men Islamabad - R1,Edoardo Cherie Ligniere,Mehluli Don Ayanda Sibanda,moneyline,,1.0471,10.25,,,,2026-12-08 21:49:07.425093+00:00
-1641870024,2026-12-09 06:00:00+00:00,ITF Men Islamabad - R1,Niels Villard,Ahmad Nael Qureshi,moneyline,,1.0443,10.62,,,,2026-12-08 21:49:07.425093+00:00
-1641883271,2026-12-09 01:30:00+00:00,ITF Men Hamilton - R1,Aleksandar Govedarica,Hong-Lin Fu,moneyline,,7.41,1.1003,,,,2026-12-08 21:49:07.425093+00:00
-1641841034,2026-12-09 05:00:00+00:00,ATP Challenger Nonthaburi - R16,Moerani Bouzige,Ognjen Milic,moneyline,,3.37,1.3401,,,,2026-12-08 21:49:07.425093+00:00
-1641841034,2026-12-09 05:00:00+00:00,ATP Challenger Nonthaburi - R16,Moerani Bouzige,Ognjen Milic,spread,1.5,1.8403,2.0,,,,2026-12-08 21:49:07.425093+00:00
-1641841034,2026-12-09 05:00:00+00:00,ATP Challenger Nonthaburi - R16,Moerani Bouzige,Ognjen Milic,total,2.5,,,,2.55,1.5376,2026-12-08 21:49:07.425093+00:00
-1641883273,2026-12-09 00:00:00+00:00,ITF Men Hamilton - R1,Masaki Ishikawa,Reece Falck,moneyline,,6.92,1.1111,,,,2026-12-08 21:49:07.425093+00:00
-1641883273,2026-12-09 00:00:00+00:00,ITF Men Hamilton - R1,Masaki Ishikawa,Reece Falck,spread,1.5,3.3,1.3425,,,,2026-12-08 21:49:07.425093+00:00
-1641883273,2026-12-09 00:00:00+00:00,ITF Men Hamilton - R1,Masaki Ishikawa,Reece Falck,total,2.5,,,,4.3,1.2262,2026-12-08 21:49:07.425093+00:00
-1641883270,2026-12-09 00:00:00+00:00,ITF Men Hamilton - R1,Ryuichiro Nakano,Kai Milburn,moneyline,,12.81,1.0443,,,,2026-12-08 21:49:07.425093+00:00
-1641876513,2026-12-09 01:30:00+00:00,ITF Men Singapore - R1,Arjun Mehrotra,Chan-Yeong Oh,moneyline,,2.47,1.5587,,,,2026-12-08 21:49:07.425093+00:00
-1641876513,2026-12-09 01:30:00+00:00,ITF Men Singapore - R1,Arjun Mehrotra,Chan-Yeong Oh,spread,1.5,1.7143,2.15,,,,2026-12-08 21:49:07.425093+00:00
-1641876513,2026-12-09 01:30:00+00:00,ITF Men Singapore - R1,Arjun Mehrotra,Chan-Yeong Oh,total,2.5,,,,2.95,1.4115,2026-12-08 21:49:07.425093+00:00
-1641876506,2026-12-09 05:00:00+00:00,ITF Men Islamabad - R1,Ivan Iutkin,Muhammad Shoaib,moneyline,,3.34,1.3049,,,,2026-12-08 21:49:07.425093+00:00
-1641876506,2026-12-09 05:00:00+00:00,ITF Men Islamabad - R1,Ivan Iutkin,Muhammad Shoaib,spread,1.5,2.02,1.7519,,,,2026-12-08 21:49:07.425093+00:00
-1641876506,2026-12-09 05:00:00+00:00,ITF Men Islamabad - R1,Ivan Iutkin,Muhammad Shoaib,total,2.5,,,,2.98,1.369,2026-12-08 21:49:07.425093+00:00
-1641876610,2026-12-09 04:00:00+00:00,ITF Men Singapore - R1,Pierre Yves Bailly,Noritaka Koizumi,moneyline,,1.202,4.27,,,,2026-12-08 21:49:07.425093+00:00
-1641876610,2026-12-09 04:00:00+00:00,ITF Men Singapore - R1,Pierre Yves Bailly,Noritaka Koizumi,spread,-1.5,1.5814,2.31,,,,2026-12-08 21:49:07.425093+00:00
-1641876610,2026-12-09 04:00:00+00:00,ITF Men Singapore - R1,Pierre Yves Bailly,Noritaka Koizumi,total,2.5,,,,3.15,1.3356,2026-12-08 21:49:07.425093+00:00
-1641876608,2026-12-09 07:00:00+00:00,ITF Men Islamabad - R1,Cemil Tugra Duran,Adrian Arcon,moneyline,,1.4651,2.61,,,,2026-12-08 21:49:07.425093+00:00
-1641876608,2026-12-09 07:00:00+00:00,ITF Men Islamabad - R1,Cemil Tugra Duran,Adrian Arcon,spread,-1.5,2.07,1.7143,,,,2026-12-08 21:49:07.425093+00:00
-1641876608,2026-12-09 07:00:00+00:00,ITF Men Islamabad - R1,Cemil Tugra Duran,Adrian Arcon,total,2.5,,,,2.71,1.4348,2026-12-08 21:49:07.425093+00:00
-1641883269,2026-12-09 04:00:00+00:00,ATP Challenger Nonthaburi - R16,Matthew Dellavedova,Pierre Delage,moneyline,,1.1692,5.22,,,,2026-12-08 21:49:07.425093+00:00
-1641883269,2026-12-09 04:00:00+00:00,ATP Challenger Nonthaburi - R16,Matthew Dellavedova,Pierre Delage,spread,-1.5,1.5319,2.54,,,,2026-12-08 21:49:07.425093+00:00
-1641883269,2026-12-09 04:00:00+00:00,ATP Challenger Nonthaburi - R16,Matthew Dellavedova,Pierre Delage,total,2.5,,,,3.36,1.3333,2026-12-08 21:49:07.425093+00:00
-1641870023,2026-12-09 07:00:00+00:00,ITF Men Islamabad - R1,Aqeel Khan,Dominik Palan,moneyline,,5.48,1.1342,,,,2026-12-08 21:49:07.425093+00:00
-1641870023,2026-12-09 07:00:00+00:00,ITF Men Islamabad - R1,Aqeel Khan,Dominik Palan,spread,1.5,3.0,1.3636,,,,2026-12-08 21:49:07.425093+00:00
-1641870023,2026-12-09 07:00:00+00:00,ITF Men Islamabad - R1,Aqeel Khan,Dominik Palan,total,2.5,,,,3.99,1.2257,2026-12-08 21:49:07.425093+00:00
-1641876612,2026-12-09 01:30:00+00:00,ITF Men Singapore - R1,Maximus Zavier Wong,Uisung Park,moneyline,,17.88,1.0265,,,,2026-12-08 21:49:07.425093+00:00
-1641876652,2026-12-09 00:00:00+00:00,ITF Men Hamilton - R1,Daniel Jovanovski,Harry Pugh,moneyline,,1.4854,2.67,,,,2026-12-08 21:49:07.425093+00:00
-1641876652,2026-12-09 00:00:00+00:00,ITF Men Hamilton - R1,Daniel Jovanovski,Harry Pugh,spread,-1.5,2.03,1.8,,,,2026-12-08 21:49:07.425093+00:00
-1641876652,2026-12-09 00:00:00+00:00,ITF Men Hamilton - R1,Daniel Jovanovski,Harry Pugh,total,2.5,,,,2.94,1.4132,2026-12-08 21:49:07.425093+00:00
-1641876511,2026-12-09 01:30:00+00:00,ITF Men Singapore - R1,Mukund Sasikumar,Rafalentino Ali Da Costa,moneyline,,1.2732,3.81,,,,2026-12-08 21:49:07.425093+00:00
-1641876511,2026-12-09 01:30:00+00:00,ITF Men Singapore - R1,Mukund Sasikumar,Rafalentino Ali Da Costa,spread,-1.5,1.7463,2.11,,,,2026-12-08 21:49:07.425093+00:00
-1641876511,2026-12-09 01:30:00+00:00,ITF Men Singapore - R1,Mukund Sasikumar,Rafalentino Ali Da Costa,total,2.5,,,,2.92,1.4184,2026-12-08 21:49:07.425093+00:00
-1641876649,2026-12-09 04:00:00+00:00,ATP Challenger Nonthaburi - R16,Seong Chan Hong,Maximus Jones,moneyline,,1.4608,2.75,,,,2026-12-08 21:49:07.425093+00:00
-1641876649,2026-12-09 04:00:00+00:00,ATP Challenger Nonthaburi - R16,Seong Chan Hong,Maximus Jones,spread,-1.5,2.12,1.7353,,,,2026-12-08 21:49:07.425093+00:00
-1641876649,2026-12-09 04:00:00+00:00,ATP Challenger Nonthaburi - R16,Seong Chan Hong,Maximus Jones,total,2.5,,,,2.59,1.5128,2026-12-08 21:49:07.425093+00:00
-1641876609,2026-12-09 01:30:00+00:00,ITF Men Singapore - R1,Maximilian Marterer,Shaheed Alam,moneyline,,1.0216,20.33,,,,2026-12-08 21:49:07.425093+00:00
 1641883272,2026-12-08 22:00:00+00:00,ITF Men Hamilton - R1,Toshiki Karigyo,Jack Loutit,moneyline,,4.52,1.2105,,,,2026-12-08 21:49:07.425093+00:00
 1641883272,2026-12-08 22:00:00+00:00,ITF Men Hamilton - R1,Toshiki Karigyo,Jack Loutit,spread,1.5,2.52,1.5376,,,,2026-12-08 21:49:07.425093+00:00
 1641883272,2026-12-08 22:00:00+00:00,ITF Men Hamilton - R1,Toshiki Karigyo,Jack Loutit,total,2.5,,,,3.58,1.3012,2026-12-08 21:49:07.425093+00:00
-1641876508,2026-12-09 06:00:00+00:00,ITF Men Islamabad - R1,Saveliy Ivanov,Mohammad Alkotop,moneyline,,1.8621,1.8929,,,,2026-12-08 21:49:07.425093+00:00
-1641876508,2026-12-09 06:00:00+00:00,ITF Men Islamabad - R1,Saveliy Ivanov,Mohammad Alkotop,spread,1.5,1.4444,2.68,,,,2026-12-08 21:49:07.425093+00:00
-1641876508,2026-12-09 06:00:00+00:00,ITF Men Islamabad - R1,Saveliy Ivanov,Mohammad Alkotop,total,2.5,,,,2.84,1.4016,2026-12-08 21:49:07.425093+00:00
-1641855756,2026-12-09 09:00:00+00:00,ATP Challenger Copenhagen - R1,Alec Deckers,Adrian Oetzbach,moneyline,,1.3106,3.57,,,,2026-12-08 21:49:07.425093+00:00
-1641855756,2026-12-09 09:00:00+00:00,ATP Challenger Copenhagen - R1,Alec Deckers,Adrian Oetzbach,spread,-1.5,1.8929,1.9434,,,,2026-12-08 21:49:07.425093+00:00
-1641855756,2026-12-09 09:00:00+00:00,ATP Challenger Copenhagen - R1,Alec Deckers,Adrian Oetzbach,total,2.5,,,,2.66,1.4975,2026-12-08 21:49:07.425093+00:00
-1641797966,2026-12-08 22:30:00+00:00,ATP Challenger La Paz - R1,Nicolas Jarry,Lorenzo Claverie,moneyline,,1.2174,4.51,,,,2026-12-08 21:49:07.425093+00:00
-1641797966,2026-12-08 22:30:00+00:00,ATP Challenger La Paz - R1,Nicolas Jarry,Lorenzo Claverie,spread,-1.5,1.7576,2.11,,,,2026-12-08 21:49:07.425093+00:00
-1641797966,2026-12-08 22:30:00+00:00,ATP Challenger La Paz - R1,Nicolas Jarry,Lorenzo Claverie,total,2.5,,,,2.64,1.5051,2026-12-08 21:49:07.425093+00:00
-1641804904,2026-12-09 09:00:00+00:00,ATP Challenger Copenhagen - R1,Elmer Moller,Olle Wallin,moneyline,,1.4329,2.9,,,,2026-12-08 21:49:07.425093+00:00
-1641804904,2026-12-09 09:00:00+00:00,ATP Challenger Copenhagen - R1,Elmer Moller,Olle Wallin,spread,-1.5,2.18,1.7143,,,,2026-12-08 21:49:07.425093+00:00
-1641804904,2026-12-09 09:00:00+00:00,ATP Challenger Copenhagen - R1,Elmer Moller,Olle Wallin,total,2.5,,,,2.51,1.5525,2026-12-08 21:49:07.425093+00:00
-1641876514,2026-12-09 01:30:00+00:00,ITF Men Singapore - R1,Thantub Suksumrarn,Michael Dylan Jimenez,moneyline,,1.0337,15.31,,,,2026-12-08 21:49:07.425093+00:00
-1641876572,2026-12-09 01:30:00+00:00,ITF Men Hamilton - R1,Harry Roberts,Nick Beamish,moneyline,,9.11,1.0739,,,,2026-12-08 21:49:07.425093+00:00
-1641857809,2026-12-09 09:00:00+00:00,ATP Challenger Copenhagen - R1,Georgii Kravchenko,Oliver Okonkwo,moneyline,,1.5076,2.63,,,,2026-12-08 21:49:07.425093+00:00
-1641857809,2026-12-09 09:00:00+00:00,ATP Challenger Copenhagen - R1,Georgii Kravchenko,Oliver Okonkwo,spread,-1.5,2.3,1.641,,,,2026-12-08 21:49:07.425093+00:00
-1641857809,2026-12-09 09:00:00+00:00,ATP Challenger Copenhagen - R1,Georgii Kravchenko,Oliver Okonkwo,total,2.5,,,,2.48,1.565,2026-12-08 21:49:07.425093+00:00
-1641876509,2026-12-09 06:00:00+00:00,ITF Men Islamabad - R1,Makar Elesin,Alexey Aleshchev,moneyline,,3.54,1.2755,,,,2026-12-08 21:49:07.425093+00:00
-1641876509,2026-12-09 06:00:00+00:00,ITF Men Islamabad - R1,Makar Elesin,Alexey Aleshchev,spread,1.5,2.12,1.6849,,,,2026-12-08 21:49:07.425093+00:00
-1641876509,2026-12-09 06:00:00+00:00,ITF Men Islamabad - R1,Makar Elesin,Alexey Aleshchev,total,2.5,,,,3.12,1.3401,2026-12-08 21:49:07.425093+00:00
+1641876507,2026-12-09 07:00:00+00:00,ITF Men Islamabad - R1,Abraham Asaba,Muhammad Talha Khan,moneyline,,1.1721,4.71,,,,2026-12-08 22:19:42.343990+00:00
+1641876507,2026-12-09 07:00:00+00:00,ITF Men Islamabad - R1,Abraham Asaba,Muhammad Talha Khan,spread,-1.5,1.4237,2.75,,,,2026-12-08 22:19:42.343990+00:00
+1641876507,2026-12-09 07:00:00+00:00,ITF Men Islamabad - R1,Abraham Asaba,Muhammad Talha Khan,total,2.5,,,,4.11,1.2155,2026-12-08 22:19:42.343990+00:00
+1641883269,2026-12-09 04:00:00+00:00,ATP Challenger Nonthaburi - R16,Matthew Dellavedova,Pierre Delage,moneyline,,1.1692,5.22,,,,2026-12-08 22:19:42.343990+00:00
+1641883269,2026-12-09 04:00:00+00:00,ATP Challenger Nonthaburi - R16,Matthew Dellavedova,Pierre Delage,spread,-1.5,1.5319,2.54,,,,2026-12-08 22:19:42.343990+00:00
+1641883269,2026-12-09 04:00:00+00:00,ATP Challenger Nonthaburi - R16,Matthew Dellavedova,Pierre Delage,total,2.5,,,,3.36,1.3333,2026-12-08 22:19:42.343990+00:00
+1641883271,2026-12-09 01:30:00+00:00,ITF Men Hamilton - R1,Aleksandar Govedarica,Hong-Lin Fu,moneyline,,7.41,1.1003,,,,2026-12-08 22:19:42.343990+00:00
+1641876655,2026-12-09 01:30:00+00:00,ITF Men Hamilton - R1,Elias Julian Werner,Jacob Bradshaw,moneyline,,9.91,1.0651,,,,2026-12-08 22:19:42.343990+00:00
+1641883270,2026-12-09 00:00:00+00:00,ITF Men Hamilton - R1,Ryuichiro Nakano,Kai Milburn,moneyline,,12.81,1.0443,,,,2026-12-08 22:19:42.343990+00:00
+1641876610,2026-12-09 04:00:00+00:00,ITF Men Singapore - R1,Pierre Yves Bailly,Noritaka Koizumi,moneyline,,1.211,4.33,,,,2026-12-08 22:19:42.343990+00:00
+1641876610,2026-12-09 04:00:00+00:00,ITF Men Singapore - R1,Pierre Yves Bailly,Noritaka Koizumi,spread,-1.5,1.5952,2.33,,,,2026-12-08 22:19:42.343990+00:00
+1641876610,2026-12-09 04:00:00+00:00,ITF Men Singapore - R1,Pierre Yves Bailly,Noritaka Koizumi,total,2.5,,,,3.19,1.3448,2026-12-08 22:19:42.343990+00:00
+1641886080,2026-12-09 04:00:00+00:00,ATP Challenger Nonthaburi - R16,Yasutaka Uchiyama,Florent Bax,moneyline,,2.3,1.6289,,,,2026-12-08 22:19:42.343990+00:00
+1641886080,2026-12-09 04:00:00+00:00,ATP Challenger Nonthaburi - R16,Yasutaka Uchiyama,Florent Bax,spread,1.5,1.565,2.45,,,,2026-12-08 22:19:42.343990+00:00
+1641886080,2026-12-09 04:00:00+00:00,ATP Challenger Nonthaburi - R16,Yasutaka Uchiyama,Florent Bax,total,2.5,,,,2.61,1.5051,2026-12-08 22:19:42.343990+00:00
+1641870023,2026-12-09 07:00:00+00:00,ITF Men Islamabad - R1,Aqeel Khan,Dominik Palan,moneyline,,5.48,1.1342,,,,2026-12-08 22:19:42.343990+00:00
+1641870023,2026-12-09 07:00:00+00:00,ITF Men Islamabad - R1,Aqeel Khan,Dominik Palan,spread,1.5,3.0,1.3636,,,,2026-12-08 22:19:42.343990+00:00
+1641870023,2026-12-09 07:00:00+00:00,ITF Men Islamabad - R1,Aqeel Khan,Dominik Palan,total,2.5,,,,3.99,1.2257,2026-12-08 22:19:42.343990+00:00
+1641804904,2026-12-09 09:00:00+00:00,ATP Challenger Copenhagen - R1,Elmer Moller,Olle Wallin,moneyline,,1.4329,2.9,,,,2026-12-08 22:19:42.343990+00:00
+1641804904,2026-12-09 09:00:00+00:00,ATP Challenger Copenhagen - R1,Elmer Moller,Olle Wallin,spread,-1.5,2.18,1.7143,,,,2026-12-08 22:19:42.343990+00:00
+1641804904,2026-12-09 09:00:00+00:00,ATP Challenger Copenhagen - R1,Elmer Moller,Olle Wallin,total,2.5,,,,2.51,1.5525,2026-12-08 22:19:42.343990+00:00
+1641883273,2026-12-09 00:00:00+00:00,ITF Men Hamilton - R1,Masaki Ishikawa,Reece Falck,moneyline,,6.92,1.1111,,,,2026-12-08 22:19:42.343990+00:00
+1641883273,2026-12-09 00:00:00+00:00,ITF Men Hamilton - R1,Masaki Ishikawa,Reece Falck,spread,1.5,3.3,1.3425,,,,2026-12-08 22:19:42.343990+00:00
+1641883273,2026-12-09 00:00:00+00:00,ITF Men Hamilton - R1,Masaki Ishikawa,Reece Falck,total,2.5,,,,4.3,1.2262,2026-12-08 22:19:42.343990+00:00
+1641883298,2026-12-10 02:00:00+00:00,ATP Challenger Nonthaburi - R16,Filip Peliwo,Marat Sharipov,moneyline,,5.97,1.1328,,,,2026-12-08 22:19:42.343990+00:00
+1641883298,2026-12-10 02:00:00+00:00,ATP Challenger Nonthaburi - R16,Filip Peliwo,Marat Sharipov,spread,1.5,2.97,1.4049,,,,2026-12-08 22:19:42.343990+00:00
+1641883298,2026-12-10 02:00:00+00:00,ATP Challenger Nonthaburi - R16,Filip Peliwo,Marat Sharipov,total,2.5,,,,3.73,1.2825,2026-12-08 22:19:42.343990+00:00
+1641876510,2026-12-09 07:00:00+00:00,ITF Men Islamabad - R1,Edoardo Cherie Ligniere,Mehluli Don Ayanda Sibanda,moneyline,,1.0471,10.25,,,,2026-12-08 22:19:42.343990+00:00
+1641876608,2026-12-09 07:00:00+00:00,ITF Men Islamabad - R1,Cemil Tugra Duran,Adrian Arcon,moneyline,,1.4651,2.61,,,,2026-12-08 22:19:42.343990+00:00
+1641876608,2026-12-09 07:00:00+00:00,ITF Men Islamabad - R1,Cemil Tugra Duran,Adrian Arcon,spread,-1.5,2.07,1.7143,,,,2026-12-08 22:19:42.343990+00:00
+1641876608,2026-12-09 07:00:00+00:00,ITF Men Islamabad - R1,Cemil Tugra Duran,Adrian Arcon,total,2.5,,,,2.71,1.4348,2026-12-08 22:19:42.343990+00:00
+1641876513,2026-12-09 01:30:00+00:00,ITF Men Singapore - R1,Arjun Mehrotra,Chan-Yeong Oh,moneyline,,2.47,1.5587,,,,2026-12-08 22:19:42.343990+00:00
+1641876513,2026-12-09 01:30:00+00:00,ITF Men Singapore - R1,Arjun Mehrotra,Chan-Yeong Oh,spread,1.5,1.7143,2.15,,,,2026-12-08 22:19:42.343990+00:00
+1641876513,2026-12-09 01:30:00+00:00,ITF Men Singapore - R1,Arjun Mehrotra,Chan-Yeong Oh,total,2.5,,,,2.95,1.4115,2026-12-08 22:19:42.343990+00:00
+1641916486,2026-12-09 14:10:00+00:00,Next Generation ATP Finals - Round Robin,Rei Sakamoto,Jan Kumstat,moneyline,,1.565,2.54,,,,2026-12-08 22:19:42.343990+00:00
+1641916486,2026-12-09 14:10:00+00:00,Next Generation ATP Finals - Round Robin,Rei Sakamoto,Jan Kumstat,spread,-1.5,2.03,1.8475,,,,2026-12-08 22:19:42.343990+00:00
+1641916486,2026-12-09 14:10:00+00:00,Next Generation ATP Finals - Round Robin,Rei Sakamoto,Jan Kumstat,total,3.5,,,,1.5814,2.49,2026-12-08 22:19:42.343990+00:00
+1641849813,2026-12-09 08:00:00+00:00,ATP Challenger Monastir - R16,Jacopo Berrettini,Pavel Lagutin,moneyline,,4.7,1.2045,,,,2026-12-08 22:19:42.343990+00:00
+1641849813,2026-12-09 08:00:00+00:00,ATP Challenger Monastir - R16,Jacopo Berrettini,Pavel Lagutin,spread,1.5,2.46,1.5714,,,,2026-12-08 22:19:42.343990+00:00
+1641849813,2026-12-09 08:00:00+00:00,ATP Challenger Monastir - R16,Jacopo Berrettini,Pavel Lagutin,total,2.5,,,,3.39,1.3367,2026-12-08 22:19:42.343990+00:00
+1641876606,2026-12-09 05:00:00+00:00,ITF Men Islamabad - R1,Denis Vishenchuk Vishenko,Samir Hamza Reguig,moneyline,,10.12,1.0482,,,,2026-12-08 22:19:42.343990+00:00
+1641870024,2026-12-09 06:00:00+00:00,ITF Men Islamabad - R1,Niels Villard,Ahmad Nael Qureshi,moneyline,,1.0443,10.62,,,,2026-12-08 22:19:42.343990+00:00
+1641915975,2026-12-09 18:30:00+00:00,Next Generation ATP Finals - Round Robin,Federico Cina,Darwin Blanch,moneyline,,1.9434,1.9259,,,,2026-12-08 22:19:42.343990+00:00
+1641915975,2026-12-09 18:30:00+00:00,Next Generation ATP Finals - Round Robin,Federico Cina,Darwin Blanch,spread,1.5,1.5155,2.64,,,,2026-12-08 22:19:42.343990+00:00
+1641915975,2026-12-09 18:30:00+00:00,Next Generation ATP Finals - Round Robin,Federico Cina,Darwin Blanch,total,3.5,,,,1.5236,2.62,2026-12-08 22:19:42.343990+00:00
+1641876653,2026-12-09 00:00:00+00:00,ITF Men Hamilton - R1,Oscar Brown,Matthew Shearer,moneyline,,1.1515,5.62,,,,2026-12-08 22:19:42.343990+00:00
+1641876653,2026-12-09 00:00:00+00:00,ITF Men Hamilton - R1,Oscar Brown,Matthew Shearer,spread,-1.5,1.4975,2.63,,,,2026-12-08 22:19:42.343990+00:00
+1641876653,2026-12-09 00:00:00+00:00,ITF Men Hamilton - R1,Oscar Brown,Matthew Shearer,total,2.5,,,,3.39,1.3279,2026-12-08 22:19:42.343990+00:00
+1641876572,2026-12-09 01:30:00+00:00,ITF Men Hamilton - R1,Harry Roberts,Nick Beamish,moneyline,,9.11,1.0739,,,,2026-12-08 22:19:42.343990+00:00
+1641841034,2026-12-09 05:00:00+00:00,ATP Challenger Nonthaburi - R16,Moerani Bouzige,Ognjen Milic,moneyline,,3.37,1.3401,,,,2026-12-08 22:19:42.343990+00:00
+1641841034,2026-12-09 05:00:00+00:00,ATP Challenger Nonthaburi - R16,Moerani Bouzige,Ognjen Milic,spread,1.5,1.8403,2.0,,,,2026-12-08 22:19:42.343990+00:00
+1641841034,2026-12-09 05:00:00+00:00,ATP Challenger Nonthaburi - R16,Moerani Bouzige,Ognjen Milic,total,2.5,,,,2.55,1.5376,2026-12-08 22:19:42.343990+00:00
+1641855756,2026-12-09 09:00:00+00:00,ATP Challenger Copenhagen - R1,Alec Deckers,Adrian Oetzbach,moneyline,,1.3106,3.57,,,,2026-12-08 22:19:42.343990+00:00
+1641855756,2026-12-09 09:00:00+00:00,ATP Challenger Copenhagen - R1,Alec Deckers,Adrian Oetzbach,spread,-1.5,1.8929,1.9434,,,,2026-12-08 22:19:42.343990+00:00
+1641855756,2026-12-09 09:00:00+00:00,ATP Challenger Copenhagen - R1,Alec Deckers,Adrian Oetzbach,total,2.5,,,,2.66,1.4975,2026-12-08 22:19:42.343990+00:00
+1641876612,2026-12-09 01:30:00+00:00,ITF Men Singapore - R1,Maximus Zavier Wong,Uisung Park,moneyline,,17.88,1.0265,,,,2026-12-08 22:19:42.343990+00:00
+1641916487,2026-12-09 13:00:00+00:00,Next Generation ATP Finals - Round Robin,Moise Kouame,Pierluigi Basile,moneyline,,1.2778,3.98,,,,2026-12-08 22:19:42.343990+00:00
+1641916487,2026-12-09 13:00:00+00:00,Next Generation ATP Finals - Round Robin,Moise Kouame,Pierluigi Basile,spread,-1.5,1.5618,2.51,,,,2026-12-08 22:19:42.343990+00:00
+1641916487,2026-12-09 13:00:00+00:00,Next Generation ATP Finals - Round Robin,Moise Kouame,Pierluigi Basile,total,3.5,,,,1.7299,2.17,2026-12-08 22:19:42.343990+00:00
+1641916489,2026-12-09 19:40:00+00:00,Next Generation ATP Finals - Round Robin,Martin Landaluce,Joel Josef Schwaerzler,moneyline,,1.6061,2.43,,,,2026-12-08 22:19:42.343990+00:00
+1641916489,2026-12-09 19:40:00+00:00,Next Generation ATP Finals - Round Robin,Martin Landaluce,Joel Josef Schwaerzler,spread,-1.5,2.08,1.7937,,,,2026-12-08 22:19:42.343990+00:00
+1641916489,2026-12-09 19:40:00+00:00,Next Generation ATP Finals - Round Robin,Martin Landaluce,Joel Josef Schwaerzler,total,3.5,,,,1.6211,2.37,2026-12-08 22:19:42.343990+00:00
+1641876509,2026-12-09 06:00:00+00:00,ITF Men Islamabad - R1,Makar Elesin,Alexey Aleshchev,moneyline,,3.54,1.2755,,,,2026-12-08 22:19:42.343990+00:00
+1641876509,2026-12-09 06:00:00+00:00,ITF Men Islamabad - R1,Makar Elesin,Alexey Aleshchev,spread,1.5,2.12,1.6849,,,,2026-12-08 22:19:42.343990+00:00
+1641876509,2026-12-09 06:00:00+00:00,ITF Men Islamabad - R1,Makar Elesin,Alexey Aleshchev,total,2.5,,,,3.12,1.3401,2026-12-08 22:19:42.343990+00:00
+1641876512,2026-12-09 02:30:00+00:00,ITF Men Singapore - R1,Hugo Car,Vignesh Gogineni,moneyline,,3.18,1.3472,,,,2026-12-08 22:19:42.343990+00:00
+1641876512,2026-12-09 02:30:00+00:00,ITF Men Singapore - R1,Hugo Car,Vignesh Gogineni,spread,1.5,1.8621,1.9259,,,,2026-12-08 22:19:42.343990+00:00
+1641876512,2026-12-09 02:30:00+00:00,ITF Men Singapore - R1,Hugo Car,Vignesh Gogineni,total,2.5,,,,2.73,1.4484,2026-12-08 22:19:42.343990+00:00
+1641876649,2026-12-09 04:00:00+00:00,ATP Challenger Nonthaburi - R16,Seong Chan Hong,Maximus Jones,moneyline,,1.4651,2.74,,,,2026-12-08 22:19:42.343990+00:00
+1641876649,2026-12-09 04:00:00+00:00,ATP Challenger Nonthaburi - R16,Seong Chan Hong,Maximus Jones,spread,-1.5,2.14,1.7246,,,,2026-12-08 22:19:42.343990+00:00
+1641876649,2026-12-09 04:00:00+00:00,ATP Challenger Nonthaburi - R16,Seong Chan Hong,Maximus Jones,total,2.5,,,,2.58,1.5155,2026-12-08 22:19:42.343990+00:00
+1641869974,2026-12-09 08:00:00+00:00,ATP Challenger Copenhagen - R16,Leonardo Rossi,Daniel Rincon,moneyline,,4.72,1.2037,,,,2026-12-08 22:19:42.343990+00:00
+1641869974,2026-12-09 08:00:00+00:00,ATP Challenger Copenhagen - R16,Leonardo Rossi,Daniel Rincon,spread,1.5,2.44,1.578,,,,2026-12-08 22:19:42.343990+00:00
+1641869974,2026-12-09 08:00:00+00:00,ATP Challenger Copenhagen - R16,Leonardo Rossi,Daniel Rincon,total,2.5,,,,3.3,1.3509,2026-12-08 22:19:42.343990+00:00
+1641876609,2026-12-09 01:30:00+00:00,ITF Men Singapore - R1,Maximilian Marterer,Shaheed Alam,moneyline,,1.0216,20.33,,,,2026-12-08 22:19:42.343990+00:00
+1641857809,2026-12-09 09:00:00+00:00,ATP Challenger Copenhagen - R1,Georgii Kravchenko,Oliver Okonkwo,moneyline,,1.5076,2.63,,,,2026-12-08 22:19:42.343990+00:00
+1641857809,2026-12-09 09:00:00+00:00,ATP Challenger Copenhagen - R1,Georgii Kravchenko,Oliver Okonkwo,spread,-1.5,2.3,1.641,,,,2026-12-08 22:19:42.343990+00:00
+1641857809,2026-12-09 09:00:00+00:00,ATP Challenger Copenhagen - R1,Georgii Kravchenko,Oliver Okonkwo,total,2.5,,,,2.48,1.565,2026-12-08 22:19:42.343990+00:00
+1641876514,2026-12-09 01:30:00+00:00,ITF Men Singapore - R1,Thantub Suksumrarn,Michael Dylan Jimenez,moneyline,,1.0337,15.31,,,,2026-12-08 22:19:42.343990+00:00
+1641876511,2026-12-09 01:30:00+00:00,ITF Men Singapore - R1,Mukund Sasikumar,Rafalentino Ali Da Costa,moneyline,,1.2732,3.81,,,,2026-12-08 22:19:42.343990+00:00
+1641876511,2026-12-09 01:30:00+00:00,ITF Men Singapore - R1,Mukund Sasikumar,Rafalentino Ali Da Costa,spread,-1.5,1.7463,2.11,,,,2026-12-08 22:19:42.343990+00:00
+1641876511,2026-12-09 01:30:00+00:00,ITF Men Singapore - R1,Mukund Sasikumar,Rafalentino Ali Da Costa,total,2.5,,,,2.92,1.4184,2026-12-08 22:19:42.343990+00:00
+1641876508,2026-12-09 06:00:00+00:00,ITF Men Islamabad - R1,Saveliy Ivanov,Mohammad Alkotop,moneyline,,1.8621,1.8929,,,,2026-12-08 22:19:42.343990+00:00
+1641876508,2026-12-09 06:00:00+00:00,ITF Men Islamabad - R1,Saveliy Ivanov,Mohammad Alkotop,spread,1.5,1.4444,2.68,,,,2026-12-08 22:19:42.343990+00:00
+1641876508,2026-12-09 06:00:00+00:00,ITF Men Islamabad - R1,Saveliy Ivanov,Mohammad Alkotop,total,2.5,,,,2.84,1.4016,2026-12-08 22:19:42.343990+00:00
+1641876652,2026-12-09 00:00:00+00:00,ITF Men Hamilton - R1,Daniel Jovanovski,Harry Pugh,moneyline,,1.4854,2.67,,,,2026-12-08 22:19:42.343990+00:00
+1641876652,2026-12-09 00:00:00+00:00,ITF Men Hamilton - R1,Daniel Jovanovski,Harry Pugh,spread,-1.5,2.03,1.8,,,,2026-12-08 22:19:42.343990+00:00
+1641876652,2026-12-09 00:00:00+00:00,ITF Men Hamilton - R1,Daniel Jovanovski,Harry Pugh,total,2.5,,,,2.94,1.4132,2026-12-08 22:19:42.343990+00:00
+1641797966,2026-12-08 22:30:00+00:00,ATP Challenger La Paz - R1,Nicolas Jarry,Lorenzo Claverie,moneyline,,1.2174,4.51,,,,2026-12-08 22:19:42.343990+00:00
+1641797966,2026-12-08 22:30:00+00:00,ATP Challenger La Paz - R1,Nicolas Jarry,Lorenzo Claverie,spread,-1.5,1.7576,2.11,,,,2026-12-08 22:19:42.343990+00:00
+1641797966,2026-12-08 22:30:00+00:00,ATP Challenger La Paz - R1,Nicolas Jarry,Lorenzo Claverie,total,2.5,,,,2.64,1.5051,2026-12-08 22:19:42.343990+00:00
+1641876506,2026-12-09 05:00:00+00:00,ITF Men Islamabad - R1,Ivan Iutkin,Muhammad Shoaib,moneyline,,3.34,1.3049,,,,2026-12-08 22:19:42.343990+00:00
+1641876506,2026-12-09 05:00:00+00:00,ITF Men Islamabad - R1,Ivan Iutkin,Muhammad Shoaib,spread,1.5,2.02,1.7519,,,,2026-12-08 22:19:42.343990+00:00
+1641876506,2026-12-09 05:00:00+00:00,ITF Men Islamabad - R1,Ivan Iutkin,Muhammad Shoaib,total,2.5,,,,2.98,1.369,2026-12-08 22:19:42.343990+00:00
+1641886241,2026-12-10 02:00:00+00:00,ATP Challenger Nonthaburi - R16,Yaroslav Demin,Max Purcell,moneyline,,3.87,1.266,,,,2026-12-08 22:19:42.343990+00:00
+1641886241,2026-12-10 02:00:00+00:00,ATP Challenger Nonthaburi - R16,Yaroslav Demin,Max Purcell,spread,1.5,2.04,1.7937,,,,2026-12-08 22:19:42.343990+00:00
+1641886241,2026-12-10 02:00:00+00:00,ATP Challenger Nonthaburi - R16,Yaroslav Demin,Max Purcell,total,2.5,,,,2.74,1.4651,2026-12-08 22:19:42.343990+00:00
