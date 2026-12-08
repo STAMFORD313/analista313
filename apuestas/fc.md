@@ -1,42 +1,58 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 08/12/2026 00:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 08/12/2026 01:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## hotShot vs RossFCDK — 08/12 · 00:44
+## reddevil vs Kavviro — 08/12 · 02:15
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana RossFCDK** @ **3.95** (Unibet) · prob 30% vs casas 22% · ventaja +20%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Kavviro** @ **1.14** (cuota justa (sin casa)) · prob 88% vs casas 88% · ventaja +0%
 
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 95.620 partidos)  
-Goles esperados: hotShot 2.36 · RossFCDK 2.06  
-Ganador: hotShot 47% · empate 22% · RossFCDK 30%  
-Total: más de 4.5 goles 45% · menos 55%  
-Hándicap hotShot: −1.5 27% · −2.5 14%  
+📊 **Escenarios** (Poisson por jugador, 95.663 partidos)  
+Goles esperados: reddevil 1.48 · Kavviro 4.47  
+Ganador: reddevil 4% · empate 8% · Kavviro 88%  
+Total: más de 5.5 goles 55% · menos 45%  
+Hándicap Kavviro: −1.5 73% · −2.5 57%  
 🔎 **Claves**  
-• Forma: hotShot ✅➖❌✅❌ | RossFCDK ➖❌❌✅❌  
-• Partidos: hotShot 844 | RossFCDK 811  
-• Liga: World Cup A  
-• Unibet: 1 2.33 · X 2.14 · 2 3.95 (sin margen 37%/41%/22%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.95 (+20%) · Paf España 3.95 (+20%)  
+• Forma: reddevil ❌❌❌➖❌ | Kavviro ➖✅✅✅✅  
+• Partidos: reddevil 401 | Kavviro 1352  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
-## RossFCDK vs OG — 08/12 · 00:56
+## ssstasonn vs goldfer — 08/12 · 02:51
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana RossFCDK** @ **2.45** (Unibet) · prob 44% vs casas 35% · ventaja +8%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana goldfer** @ **1.17** (cuota justa (sin casa)) · prob 86% vs casas 86% · ventaja +0%
 
-- ❌ Valor: ventaja +8% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 95.643 partidos)  
-Goles esperados: RossFCDK 2.75 · OG 2.65  
-Ganador: RossFCDK 44% · empate 20% · OG 36%  
-Total: más de 5.5 goles 45% · menos 55%  
-Hándicap RossFCDK: −1.5 27% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 95.663 partidos)  
+Goles esperados: ssstasonn 1.63 · goldfer 3.94  
+Ganador: ssstasonn 5% · empate 9% · goldfer 85%  
+Total: más de 5.5 goles 48% · menos 52%  
+Hándicap goldfer: −1.5 63% · −2.5 45%  
 🔎 **Claves**  
-• Forma: RossFCDK ❌❌✅❌✅ | OG ❌✅➖❌✅  
-• Partidos: RossFCDK 812 | OG 848  
-• Liga: World Cup A  
-• Unibet: 1 2.45 · X 2.85 · 2 2.50 (sin margen 35%/30%/35%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.45 (+8%) · Paf España 2.45 (+8%)  
+• Forma: ssstasonn ➖❌➖❌❌ | goldfer ✅❌✅✅✅  
+• Partidos: ssstasonn 1600 | goldfer 727  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Kavviro vs ssstasonn — 08/12 · 03:03
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Kavviro** @ **1.14** (cuota justa (sin casa)) · prob 88% vs casas 88% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 95.663 partidos)  
+Goles esperados: Kavviro 4.17 · ssstasonn 1.30  
+Ganador: Kavviro 88% · empate 8% · ssstasonn 4%  
+Total: más de 5.5 goles 47% · menos 53%  
+Hándicap Kavviro: −1.5 72% · −2.5 55%  
+🔎 **Claves**  
+• Forma: Kavviro ➖✅✅✅✅ | ssstasonn ➖❌➖❌❌  
+• Partidos: Kavviro 1352 | ssstasonn 1600  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 

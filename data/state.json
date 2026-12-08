@@ -1,24 +1,5 @@
 {
  "analyzed": [
-  "nba|2026-11-30|Golden State Warriors|LA Clippers",
-  "nba|2026-11-30|Sacramento Kings|Minnesota Timberwolves",
-  "nfl|2026-11-30|Cleveland Browns|Las Vegas Raiders",
-  "cbb|2026-11-30|Washington Huskies|Norfolk State Spartans",
-  "cbb|2026-11-30|Grand Canyon Lopes|Incarnate Word Cardinals",
-  "MEX|2026-11-30|Guadalajara Chivas|Pachuca",
-  "MEX|2026-11-30|Cruz Azul|Club Leon",
-  "T1|2026-11-30|Goztep|Trabzonspor",
-  "I1|2026-11-30|Lecce|Atalanta",
-  "T1|2026-11-30|Besiktas|Galatasaray",
-  "DNK|2026-11-30|Odense|Nordsjaelland",
-  "NOR|2026-11-30|Lillestrom|HamKam",
-  "POL|2026-11-30|Korona Kielce|Cracovia",
-  "I2|2026-11-30|Catanzaro|Avellino",
-  "SP2|2026-11-30|Oviedo|Celta B",
-  "I1|2026-11-30|Cagliari|Milan",
-  "SP1|2026-11-30|Espanol|Getafe",
-  "P1|2026-11-30|Benfica|Famalicao",
-  "P1|2026-11-30|Casa Pia|Sp Braga",
   "nba|2026-12-01|Charlotte Hornets|Washington Wizards",
   "nba|2026-12-01|Detroit Pistons|Denver Nuggets",
   "nba|2026-12-01|Brooklyn Nets|Oklahoma City Thunder",
@@ -27,14 +8,11 @@
   "nba|2026-12-01|Milwaukee Bucks|San Antonio Spurs",
   "nba|2026-12-01|Sacramento Kings|New Orleans Pelicans",
   "nfl|2026-12-01|Tampa Bay Buccaneers|Carolina Panthers",
-  "nhl|2026-11-30|Nashville Predators|Ottawa Senators",
   "nhl|2026-12-01|New York Rangers|Carolina Hurricanes",
   "nhl|2026-12-01|Pittsburgh Penguins|Columbus Blue Jackets",
   "nhl|2026-12-01|Toronto Maple Leafs|Philadelphia Flyers",
   "nhl|2026-12-01|Winnipeg Jets|Chicago Blackhawks",
   "nhl|2026-12-01|Utah Mammoth|Montreal Canadiens",
-  "cbb|2026-11-30|Texas A&M-Corpus Christi Islanders|Southwestern Adventist Knights",
-  "cbb|2026-11-30|UConn Huskies|Rider Broncs",
   "cbb|2026-12-01|Kennesaw State Owls|Florida A&M Rattlers",
   "cbb|2026-12-01|Coppin State Eagles|Central Penn Knights",
   "cbb|2026-12-01|Loyola Maryland Greyhounds|Hartwick Hawks",
@@ -48,22 +26,6 @@
   "cbb|2026-12-01|Kansas City Roos|Peru State PERU STATE",
   "cbb|2026-12-01|Evansville Purple Aces|Chicago State Cougars",
   "cbb|2026-12-01|Arizona State Sun Devils|Montana Grizzlies",
-  "wta|2026-11-30|Sonay Kartal|Barbora Palicova",
-  "wta|2026-11-30|Katarina Zavatska|Diana Martynov",
-  "wta|2026-11-30|Clervie Ngounoue|Clara Burel",
-  "wta|2026-11-30|Veronika Podrez|Mariam Bolkvadze",
-  "wta|2026-11-30|Rositsa Dencheva|Weronika Falkowska",
-  "wta|2026-11-30|Darya Khamutsianskaya|Jessika Ponchet",
-  "wta|2026-11-30|Manon Leonard|Teodora Kostovic",
-  "wta|2026-11-30|Lidia Encheva|Greet Minnen",
-  "wta|2026-11-30|Elsa Jacquemot|Liv Boulard",
-  "wta|2026-11-30|Aliona Falei|Alice Soulie",
-  "wta|2026-11-30|Alice Tubello|Oceane Dodin",
-  "wta|2026-11-30|Samira De Stefano|Mina Hodzic",
-  "wta|2026-11-30|Sarah Iliev|Jenny Lim",
-  "wta|2026-11-30|Darya Astakhova|Zhang Shuai",
-  "wta|2026-11-30|Anna-Lena Friedsam|Lisa Pigato",
-  "wta|2026-11-30|Elena Pridankina|Valentina Ryser",
   "nba|2026-12-02|Cleveland Cavaliers|Indiana Pacers",
   "nba|2026-12-02|Philadelphia 76ers|Memphis Grizzlies",
   "nba|2026-12-02|Miami Heat|Atlanta Hawks",
@@ -155,7 +117,6 @@
   "wta|2026-12-01|Elsa Jacquemot|Liv Boulard",
   "wta|2026-12-01|Aliona Falei|Alice Soulie",
   "wta|2026-12-01|Rositsa Dencheva|Weronika Falkowska",
-  "wta|2026-11-30|Marie Vogt|Tania Varela",
   "nba|2026-12-03|Detroit Pistons|Memphis Grizzlies",
   "nba|2026-12-03|Philadelphia 76ers|Denver Nuggets",
   "nba|2026-12-03|Boston Celtics|Charlotte Hornets",
@@ -170,13 +131,6 @@
   "nhl|2026-12-03|Montreal Canadiens|Tampa Bay Lightning",
   "nhl|2026-12-03|St. Louis Blues|Pittsburgh Penguins",
   "nhl|2026-12-03|Utah Mammoth|Winnipeg Jets",
-  "wta|2026-11-30|Alexandra Osborne|Ana Isabel Martin Morales",
-  "wta|2026-11-30|Fernanda Labrana|Rafaella Bernal",
-  "wta|2026-11-30|Abigail Rencheli|Dulce Maria Villarreal",
-  "wta|2026-11-30|Lea Ma|Polona Hercog",
-  "wta|2026-11-30|Zhibek Kulambayeva|Martina Colmegna",
-  "wta|2026-11-30|Valentina Vargas|Laura Pigossi",
-  "wta|2026-11-30|Aran Teixido Garcia|Carolina Alves",
   "wta|2026-12-01|Tatjana Maria|Sol Ailin Larraya Guidi",
   "wta|2026-12-01|Anastasia Zolotareva|Laura Samson",
   "wta|2026-12-01|Ipek Oz|Bianca Jolie Fernandez",
@@ -1004,9 +958,6 @@
   "atp|2026-12-10|Moise Kouame|Jan Kumstat",
   "atp|2026-12-10|Rei Sakamoto|Pierluigi Basile",
   "atp|2026-12-10|Jan Kumstat|Pierluigi Basile",
-  "fc|2410182",
-  "fc|2410185",
-  "fc|2410848",
   "fc|2410595",
   "fc|2410594",
   "fc|2410741",
@@ -2006,7 +1957,72 @@
   "fc|2419073",
   "fc|2419079",
   "fc|2419077",
-  "fc|2419603"
+  "fc|2419603",
+  "nba|2026-12-11|Charlotte Hornets|New York Knicks",
+  "nba|2026-12-11|Orlando Magic|Chicago Bulls",
+  "nba|2026-12-11|Washington Wizards|Indiana Pacers",
+  "nba|2026-12-11|Philadelphia 76ers|Detroit Pistons",
+  "nba|2026-12-11|Brooklyn Nets|New Orleans Pelicans",
+  "nba|2026-12-11|Miami Heat|Cleveland Cavaliers",
+  "nba|2026-12-11|Milwaukee Bucks|Toronto Raptors",
+  "nba|2026-12-11|Dallas Mavericks|Portland Trail Blazers",
+  "nba|2026-12-11|Phoenix Suns|Oklahoma City Thunder",
+  "nba|2026-12-11|Golden State Warriors|Denver Nuggets",
+  "nba|2026-12-11|Los Angeles Lakers|Utah Jazz",
+  "nba|2026-12-11|Sacramento Kings|Minnesota Timberwolves",
+  "nba|2026-12-11|LA Clippers|Houston Rockets",
+  "nfl|2026-12-11|New England Patriots|Minnesota Vikings",
+  "nhl|2026-12-11|Buffalo Sabres|Edmonton Oilers",
+  "nhl|2026-12-11|Montreal Canadiens|Anaheim Ducks",
+  "nhl|2026-12-11|Ottawa Senators|Vegas Golden Knights",
+  "nhl|2026-12-11|Tampa Bay Lightning|Boston Bruins",
+  "nhl|2026-12-11|Florida Panthers|Pittsburgh Penguins",
+  "nhl|2026-12-11|New York Islanders|Calgary Flames",
+  "nhl|2026-12-11|Columbus Blue Jackets|Minnesota Wild",
+  "nhl|2026-12-11|Winnipeg Jets|Chicago Blackhawks",
+  "nhl|2026-12-11|Utah Mammoth|St. Louis Blues",
+  "nhl|2026-12-11|Vancouver Canucks|Nashville Predators",
+  "nhl|2026-12-11|Seattle Kraken|Washington Capitals",
+  "cbb|2026-12-10|Portland Pilots|Lamar Cardinals",
+  "cbb|2026-12-10|VMI Keydets|Bluefield Ramblin' Rams",
+  "cbb|2026-12-11|Illinois State Redbirds|Long Beach State Beach",
+  "cbb|2026-12-11|Bellarmine Knights|Spalding Pelicans",
+  "cbb|2026-12-11|Coppin State Eagles|Mount St. Mary's Mountaineers",
+  "cbb|2026-12-11|Merrimack Warriors|Vermont Catamounts",
+  "cbb|2026-12-11|Virginia Tech Hokies|Maryland Eastern Shore Hawks",
+  "cbb|2026-12-11|Delaware Blue Hens|William & Mary Tribe",
+  "cbb|2026-12-11|Fordham Rams|Bryant Bulldogs",
+  "cbb|2026-12-11|Iowa Hawkeyes|Iowa State Cyclones",
+  "cbb|2026-12-11|McNeese Cowboys|Southern Miss Golden Eagles",
+  "cbb|2026-12-11|Northern Arizona Lumberjacks|Nelson American Indian Warriors",
+  "cbb|2026-12-11|Howard Bison|Loyola Chicago Ramblers",
+  "cbb|2026-12-11|Rice Owls|Nicholls Colonels",
+  "cbb|2026-12-11|St. Thomas Tommies|UNC Asheville Bulldogs",
+  "cbb|2026-12-11|Austin Peay Governors|Air Force Falcons",
+  "cbb|2026-12-11|Utah Tech Trailblazers|Justice Lions",
+  "cbb|2026-12-11|Idaho State Bengals|Cal State Fullerton Titans",
+  "cbb|2026-12-11|California Golden Bears|SE Louisiana Lions",
+  "uel|2026-12-10|Anderlecht|TSG Hoffenheim",
+  "uel|2026-12-10|Ararat-Armenia|NEC Nijmegen",
+  "uel|2026-12-10|AZ Alkmaar|SK Sturm Graz",
+  "uel|2026-12-10|Hapoel Be'er|Juventus",
+  "uel|2026-12-10|Jagiellonia Bialystok|Crystal Palace",
+  "uel|2026-12-10|Marseille|Celta Vigo",
+  "uel|2026-12-10|NK Celje|Olympiacos",
+  "uel|2026-12-10|Omonia Nicosia|Celtic",
+  "uel|2026-12-10|Stade Rennais|Dinamo Zagreb",
+  "uel|2026-12-10|AC Milan|Sunderland",
+  "uel|2026-12-10|AFC Bournemouth|Viktoria Plzen",
+  "uel|2026-12-10|Bayer Leverkusen|Besiktas",
+  "uel|2026-12-10|Benfica|OFI Crete",
+  "uel|2026-12-10|Lech Poznan|Ferencvaros",
+  "uel|2026-12-10|Levski Sofia|Lillestrom",
+  "uel|2026-12-10|Lyon|Union St.-Gilloise",
+  "uel|2026-12-10|RB Salzburg|Sparta Prague",
+  "uel|2026-12-10|Real Sociedad|Torreense",
+  "fc|2419333",
+  "fc|2419341",
+  "fc|2419339"
  ],
  "signals": [
   {
@@ -2765,81 +2781,6 @@
   },
   {
    "market": "over",
-   "line": 229.5,
-   "odds": 1.935,
-   "book": "DraftKings",
-   "p": 0.493,
-   "implied": 0.493,
-   "edge": -0.045,
-   "expected": 230.2,
-   "key": "nba|2026-12-05|Atlanta Hawks|Philadelphia 76ers",
-   "match": "Atlanta Hawks vs Philadelphia 76ers",
-   "start": "2026-12-05T00:00Z",
-   "pick": "Más de 229.5 puntos",
-   "league": "🏀 NBA",
-   "sport": "🏀",
-   "context": "Atlanta Hawks vs Philadelphia 76ers (🏀 NBA). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 230.2 frente a línea 229.5. Forma Atlanta Hawks ✅✅✅✅✅, Philadelphia 76ers ✅❌✅✅❌. H2H 43 desde 2016: 23-20. Bajas: Atlanta Hawks: 5 fuera, 0 duda (Jock Landale, Asa Newell, CJ McCollum); Philadelphia 76ers: 3 fuera, 0 duda (Dean Wade, Jaylen Brown, Ariel Hukporti).",
-   "captured": "2026-12-02T00:14",
-   "version": "79065ea",
-   "bajas": "Atlanta Hawks: 5 fuera, 0 duda (Jock Landale, Asa Newell, CJ McCollum); Philadelphia 76ers: 3 fuera, 0 duda (Dean Wade, Jaylen Brown, Ariel Hukporti)",
-   "considered": true,
-   "placed": false,
-   "result": false,
-   "score": "107-98",
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "sph",
-   "odds": 1.943,
-   "book": "DraftKings",
-   "p": 0.491,
-   "implied": 0.491,
-   "edge": -0.045,
-   "line": 1.5,
-   "key": "nba|2026-12-05|Atlanta Hawks|Philadelphia 76ers",
-   "match": "Atlanta Hawks vs Philadelphia 76ers",
-   "start": "2026-12-05T00:00Z",
-   "pick": "Atlanta Hawks +1.5",
-   "league": "🏀 NBA",
-   "sport": "🏀",
-   "context": "Atlanta Hawks vs Philadelphia 76ers (🏀 NBA). Hándicap Atlanta Hawks +1.5: margen esperado desde el Elo (gana Atlanta Hawks 57%). Forma Atlanta Hawks ✅✅✅✅✅, Philadelphia 76ers ✅❌✅✅❌. H2H 43 desde 2016: 23-20. Bajas: Atlanta Hawks: 5 fuera, 0 duda (Jock Landale, Asa Newell, CJ McCollum); Philadelphia 76ers: 3 fuera, 0 duda (Dean Wade, Jaylen Brown, Ariel Hukporti).",
-   "captured": "2026-12-02T00:14",
-   "version": "79065ea",
-   "bajas": "Atlanta Hawks: 5 fuera, 0 duda (Jock Landale, Asa Newell, CJ McCollum); Philadelphia 76ers: 3 fuera, 0 duda (Dean Wade, Jaylen Brown, Ariel Hukporti)",
-   "considered": true,
-   "placed": false,
-   "result": true,
-   "score": "107-98",
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "home",
-   "odds": 2.04,
-   "book": "DraftKings",
-   "p": 0.471,
-   "implied": 0.471,
-   "edge": -0.04,
-   "key": "nba|2026-12-05|Atlanta Hawks|Philadelphia 76ers",
-   "match": "Atlanta Hawks vs Philadelphia 76ers",
-   "pick": "Atlanta Hawks",
-   "start": "2026-12-05T00:00Z",
-   "league": "🏀 NBA",
-   "sport": "🏀",
-   "context": "Atlanta Hawks vs Philadelphia 76ers (🏀 NBA, baloncesto). Modelo Elo con 10 años de historial ajustado por bajas: Atlanta Hawks 57%, Philadelphia 76ers 43%. Cuotas DraftKings 2.04/1.813, hándicap PHI -1.5, total 229.5. Forma Atlanta Hawks ✅✅✅✅✅, Philadelphia 76ers ✅❌✅✅❌. H2H 43 desde 2016: 23-20. Bajas Atlanta Hawks: Jock Landale lesionado; Asa Newell lesionado; CJ McCollum lesionado; Mouhamed Gueye lesionado; Henri Veesaar lesionado. Bajas Philadelphia 76ers: Dean Wade lesionado; Jaylen Brown lesionado; Ariel Hukporti lesionado.",
-   "captured": "2026-12-02T00:14",
-   "version": "79065ea",
-   "bajas": "Atlanta Hawks: 5 fuera, 0 duda (Jock Landale, Asa Newell, CJ McCollum); Philadelphia 76ers: 3 fuera, 0 duda (Dean Wade, Jaylen Brown, Ariel Hukporti)",
-   "considered": true,
-   "placed": false,
-   "result": true,
-   "score": "107-98",
-   "close_p": 0.4859,
-   "logged": true
-  },
-  {
-   "market": "over",
    "line": 222.5,
    "odds": 1.926,
    "book": "DraftKings",
@@ -2911,81 +2852,6 @@
    "result": false,
    "score": "122-129",
    "close_p": 0.2531,
-   "logged": true
-  },
-  {
-   "market": "over",
-   "line": 52.5,
-   "odds": 1.909,
-   "book": "DraftKings",
-   "p": 0.5,
-   "implied": 0.5,
-   "edge": -0.045,
-   "expected": 50.1,
-   "key": "cfb|2026-12-05|Georgia Southern Eagles|Louisiana Tech Bulldogs",
-   "match": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
-   "start": "2026-12-05T00:00Z",
-   "pick": "Más de 52.5 puntos",
-   "league": "🏈 NCAA Football",
-   "sport": "🏈",
-   "context": "Georgia Southern Eagles vs Louisiana Tech Bulldogs (🏈 NCAA Football). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 50.1 frente a línea 52.5. Forma Georgia Southern Eagles ✅✅✅✅✅, Louisiana Tech Bulldogs ✅✅✅✅❌. H2H 2 desde 2020: 2-0. Bajas: Georgia Southern Eagles: sin bajas; Louisiana Tech Bulldogs: sin bajas.",
-   "captured": "2026-12-02T00:14",
-   "version": "79065ea",
-   "bajas": "Georgia Southern Eagles: sin bajas; Louisiana Tech Bulldogs: sin bajas",
-   "considered": true,
-   "placed": false,
-   "result": true,
-   "score": "41-17",
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "sph",
-   "odds": 1.87,
-   "book": "DraftKings",
-   "p": 0.511,
-   "implied": 0.511,
-   "edge": -0.045,
-   "line": -2.5,
-   "key": "cfb|2026-12-05|Georgia Southern Eagles|Louisiana Tech Bulldogs",
-   "match": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
-   "start": "2026-12-05T00:00Z",
-   "pick": "Georgia Southern Eagles -2.5",
-   "league": "🏈 NCAA Football",
-   "sport": "🏈",
-   "context": "Georgia Southern Eagles vs Louisiana Tech Bulldogs (🏈 NCAA Football). Hándicap Georgia Southern Eagles -2.5: margen esperado desde el Elo (gana Georgia Southern Eagles 71%). Forma Georgia Southern Eagles ✅✅✅✅✅, Louisiana Tech Bulldogs ✅✅✅✅❌. H2H 2 desde 2020: 2-0. Bajas: Georgia Southern Eagles: sin bajas; Louisiana Tech Bulldogs: sin bajas.",
-   "captured": "2026-12-02T00:14",
-   "version": "79065ea",
-   "bajas": "Georgia Southern Eagles: sin bajas; Louisiana Tech Bulldogs: sin bajas",
-   "considered": true,
-   "placed": false,
-   "result": true,
-   "score": "41-17",
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "home",
-   "odds": 1.704,
-   "book": "DraftKings",
-   "p": 0.564,
-   "implied": 0.564,
-   "edge": -0.04,
-   "key": "cfb|2026-12-05|Georgia Southern Eagles|Louisiana Tech Bulldogs",
-   "match": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
-   "pick": "Georgia Southern Eagles",
-   "start": "2026-12-05T00:00Z",
-   "league": "🏈 NCAA Football",
-   "sport": "🏈",
-   "context": "Georgia Southern Eagles vs Louisiana Tech Bulldogs (🏈 NCAA Football, fútbol americano). Modelo Elo con 10 años de historial ajustado por bajas: Georgia Southern Eagles 71%, Louisiana Tech Bulldogs 29%. Cuotas DraftKings 1.704/2.2, hándicap GASO -2.5, total 52.5. Forma Georgia Southern Eagles ✅✅✅✅✅, Louisiana Tech Bulldogs ✅✅✅✅❌. H2H 2 desde 2020: 2-0. Bajas Georgia Southern Eagles: ninguna. Bajas Louisiana Tech Bulldogs: ninguna.",
-   "captured": "2026-12-02T00:14",
-   "version": "79065ea",
-   "bajas": "Georgia Southern Eagles: sin bajas; Louisiana Tech Bulldogs: sin bajas",
-   "considered": true,
-   "placed": false,
-   "result": true,
-   "score": "41-17",
-   "close_p": 0.6119,
    "logged": true
   },
   {
@@ -17136,81 +17002,6 @@
    "bajas": "",
    "considered": true,
    "placed": false
-  },
-  {
-   "market": "A",
-   "pick": "Taz",
-   "odds": 2.55,
-   "book": "Unibet",
-   "implied": 0.343,
-   "edge": 0.294,
-   "sin_stake": true,
-   "p": 0.507,
-   "key": "fc|2414848",
-   "match": "w1nkos vs Taz",
-   "start": "2026-12-04T23:50:00+00:00",
-   "league": "🎮⚽ FC 27 · Premier League",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle w1nkos vs Taz (Premier League): goles esperados 3.66-4.03, 1X2 33%/16%/51%. Sin cuotas de casa.",
-   "captured": "2026-12-04T23:42",
-   "version": "d4efc34",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "4-7",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "tizzy",
-   "odds": 1.97,
-   "book": "Unibet",
-   "implied": 0.445,
-   "edge": 0.178,
-   "sin_stake": true,
-   "p": 0.598,
-   "key": "fc|2414357",
-   "match": "Nightxx vs tizzy",
-   "start": "2026-12-04T23:53:00+00:00",
-   "league": "🎮⚽ FC 27 · Serie A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Nightxx vs tizzy (Serie A): goles esperados 2.97-4.18, 1X2 24%/16%/60%. Sin cuotas de casa.",
-   "captured": "2026-12-04T23:42",
-   "version": "d4efc34",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "3-5",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "Kholys",
-   "odds": 2.65,
-   "book": "Unibet",
-   "implied": 0.328,
-   "edge": 0.111,
-   "sin_stake": true,
-   "p": 0.419,
-   "key": "fc|2413850",
-   "match": "hrk vs Kholys",
-   "start": "2026-12-04T23:56:00+00:00",
-   "league": "🎮⚽ FC 27 · World Cup A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle hrk vs Kholys (World Cup A): goles esperados 3.00-3.01, 1X2 39%/19%/42%. Sin cuotas de casa.",
-   "captured": "2026-12-04T23:42",
-   "version": "d4efc34",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "3-3",
-   "result": false,
-   "close_p": null,
-   "logged": true
   },
   {
    "market": "A",
@@ -36861,26 +36652,16 @@
    "start": "2026-12-07T23:44:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 95.620 partidos)",
-    "Goles esperados: hotShot 2.36 · RossFCDK 2.06",
-    "Ganador: hotShot 47% · empate 22% · RossFCDK 30%",
-    "Total: más de 4.5 goles 45% · menos 55%",
-    "Hándicap hotShot: −1.5 27% · −2.5 14%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: hotShot ✅➖❌✅❌ | RossFCDK ➖❌❌✅❌",
-    "• Partidos: hotShot 844 | RossFCDK 811",
-    "• Liga: World Cup A",
-    "• Unibet: 1 2.33 · X 2.14 · 2 3.95 (sin margen 37%/41%/22%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 3.95 (+20%) · Paf España 3.95 (+20%)"
-   ],
    "context": "EA FC Esoccer Battle hotShot vs RossFCDK (World Cup A): goles esperados 2.36-2.06, 1X2 47%/22%/30%. Sin cuotas de casa.",
    "captured": "2026-12-07T23:14",
    "version": "1db84e4",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "0-3",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -36946,23 +36727,829 @@
    "start": "2026-12-07T23:56:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 95.643 partidos)",
-    "Goles esperados: RossFCDK 2.75 · OG 2.65",
-    "Ganador: RossFCDK 44% · empate 20% · OG 36%",
-    "Total: más de 5.5 goles 45% · menos 55%",
-    "Hándicap RossFCDK: −1.5 27% · −2.5 15%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: RossFCDK ❌❌✅❌✅ | OG ❌✅➖❌✅",
-    "• Partidos: RossFCDK 812 | OG 848",
-    "• Liga: World Cup A",
-    "• Unibet: 1 2.45 · X 2.85 · 2 2.50 (sin margen 35%/30%/35%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.45 (+8%) · Paf España 2.45 (+8%)"
-   ],
    "context": "EA FC Esoccer Battle RossFCDK vs OG (World Cup A): goles esperados 2.75-2.65, 1X2 44%/20%/36%. Sin cuotas de casa.",
    "captured": "2026-12-07T23:42",
    "version": "c1de463",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "score": "3-6",
+   "result": false,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "over",
+   "line": 39.5,
+   "odds": 1.901,
+   "book": "DraftKings",
+   "p": 0.503,
+   "implied": 0.503,
+   "edge": -0.043,
+   "expected": 39.5,
+   "key": "nfl|2026-12-11|New England Patriots|Minnesota Vikings",
+   "match": "New England Patriots vs Minnesota Vikings",
+   "start": "2026-12-11T01:15Z",
+   "pick": "Más de 39.5 puntos",
+   "league": "🏈 NFL",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b>: total esperado <b>39.5</b> puntos · línea 39.5",
+    "Más 50% · Menos 50%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: New England Patriots ✅❌❌✅✅ | Minnesota Vikings ❌✅❌✅✅",
+    "• H2H: 3 desde 2018: 2-1",
+    "• Bajas: New England Patriots: 5 fuera, 20 duda (Drake Maye, Carlton Davis III, Christian Barmore); Minnesota Vikings: 3 fuera, 22 duda (Isaiah Rodgers, Blake Cashman, Myles Price)",
+    "",
+    "🧩 Combinada: Gana New England Patriots + Más de 39.5 puntos → prob. 17%, cuota justa 5.93",
+    "🎯 No simulada (NFL): cuota DraftKings aprox. 5.76 (producto de piernas) · prob. 17% · ventaja -3%"
+   ],
+   "context": "New England Patriots vs Minnesota Vikings (🏈 NFL). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 39.5 frente a línea 39.5. Forma New England Patriots ✅❌❌✅✅, Minnesota Vikings ❌✅❌✅✅. H2H 3 desde 2018: 2-1. Bajas: New England Patriots: 5 fuera, 20 duda (Drake Maye, Carlton Davis III, Christian Barmore); Minnesota Vikings: 3 fuera, 22 duda (Isaiah Rodgers, Blake Cashman, Myles Price).",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
+   "bajas": "New England Patriots: 5 fuera, 20 duda (Drake Maye, Carlton Davis III, Christian Barmore); Minnesota Vikings: 3 fuera, 22 duda (Isaiah Rodgers, Blake Cashman, Myles Price)",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "sph",
+   "odds": 1.877,
+   "book": "DraftKings",
+   "p": 0.51,
+   "implied": 0.51,
+   "edge": -0.043,
+   "line": 5.5,
+   "key": "nfl|2026-12-11|New England Patriots|Minnesota Vikings",
+   "match": "New England Patriots vs Minnesota Vikings",
+   "start": "2026-12-11T01:15Z",
+   "pick": "New England Patriots +5.5",
+   "league": "🏈 NFL",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b>: New England Patriots cubre +5.5 con prob. 51% (casas 51%)",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: New England Patriots ✅❌❌✅✅ | Minnesota Vikings ❌✅❌✅✅",
+    "• H2H: 3 desde 2018: 2-1",
+    "• Bajas: New England Patriots: 5 fuera, 20 duda (Drake Maye, Carlton Davis III, Christian Barmore); Minnesota Vikings: 3 fuera, 22 duda (Isaiah Rodgers, Blake Cashman, Myles Price)",
+    "",
+    "🧩 Combinada: Gana New England Patriots + Más de 39.5 puntos → prob. 17%, cuota justa 5.93",
+    "🎯 No simulada (NFL): cuota DraftKings aprox. 5.76 (producto de piernas) · prob. 17% · ventaja -3%"
+   ],
+   "context": "New England Patriots vs Minnesota Vikings (🏈 NFL). Hándicap New England Patriots +5.5: margen esperado desde el Elo (gana New England Patriots 47%). Forma New England Patriots ✅❌❌✅✅, Minnesota Vikings ❌✅❌✅✅. H2H 3 desde 2018: 2-1. Bajas: New England Patriots: 5 fuera, 20 duda (Drake Maye, Carlton Davis III, Christian Barmore); Minnesota Vikings: 3 fuera, 22 duda (Isaiah Rodgers, Blake Cashman, Myles Price).",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
+   "bajas": "New England Patriots: 5 fuera, 20 duda (Drake Maye, Carlton Davis III, Christian Barmore); Minnesota Vikings: 3 fuera, 22 duda (Isaiah Rodgers, Blake Cashman, Myles Price)",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 3.03,
+   "book": "DraftKings",
+   "p": 0.317,
+   "implied": 0.317,
+   "edge": -0.039,
+   "key": "nfl|2026-12-11|New England Patriots|Minnesota Vikings",
+   "match": "New England Patriots vs Minnesota Vikings",
+   "pick": "New England Patriots",
+   "start": "2026-12-11T01:15Z",
+   "league": "🏈 NFL",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 3.330 partidos y bajas)",
+    "Gana New England Patriots 47% · Gana Minnesota Vikings 53%",
+    "Casas: New England Patriots 32% · Minnesota Vikings 68%",
+    "Hándicap MIN -5.5 · Total puntos 39.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: New England Patriots ✅❌❌✅✅ | Minnesota Vikings ❌✅❌✅✅",
+    "• H2H: 3 desde 2018: 2-1",
+    "• Bajas: New England Patriots: 5 fuera, 20 duda (Drake Maye, Carlton Davis III, Christian Barmore); Minnesota Vikings: 3 fuera, 22 duda (Isaiah Rodgers, Blake Cashman, Myles Price)",
+    "• Favorito de las casas: Minnesota Vikings @ 1.41",
+    "",
+    "🧩 Combinada: Gana New England Patriots + Más de 39.5 puntos → prob. 17%, cuota justa 5.93",
+    "🎯 No simulada (NFL): cuota DraftKings aprox. 5.76 (producto de piernas) · prob. 17% · ventaja -3%"
+   ],
+   "context": "New England Patriots vs Minnesota Vikings (🏈 NFL, fútbol americano). Modelo Elo con 10 años de historial ajustado por bajas: New England Patriots 47%, Minnesota Vikings 53%. Cuotas DraftKings 3.03/1.407, hándicap MIN -5.5, total 39.5. Forma New England Patriots ✅❌❌✅✅, Minnesota Vikings ❌✅❌✅✅. H2H 3 desde 2018: 2-1. Bajas New England Patriots: DeMario Douglas duda; Charles Woods duda; Morgan Moses duda; Marcus Jones duda; Christian Elliss duda; Reggie Gilliam duda; Drake Maye lesionado; Carlton Davis III lesionado; Karon Prunty duda; Marcus Bryant duda; Dametrious Crownover duda; Christian Barmore lesionado; Eli Raridon duda; Mack Hollins duda; Hunter Henry duda; Romeo Doubs duda; Tommy DeVito duda; Rhamondre Stevenson duda; Will Campbell duda; Alijah Vera-Tucker duda; Jared Wilson duda; A.J. Brown lesionado; Walter Rouse duda; TreVeyon Henderson lesionado; Dre'Mont Jones duda. Bajas Minnesota Vikings: Charles Demmings duda; Joe Huber duda; Christian Darrisaw duda; Jordan Addison duda; Isaiah Rodgers lesionado; Blake Cashman lesionado; Henry Byrd duda; Max Brosmer duda; Tai Felton duda; T.J. Hockenson duda; Aaron Jones Sr. duda; Jordan Mason duda; Kirk Cousins duda; Justin Jefferson duda; Andrew Van Ginkel duda; Myles Price lesionado; Carson Wentz duda; Jalen Redmond duda; Ivan Pace Jr. duda; Byron Murphy Jr. duda; James Pierre duda; Max Bredeson duda; Gavin Bartholomew duda; Ben Yurosek duda; Kyler Murray duda.",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
+   "bajas": "New England Patriots: 5 fuera, 20 duda (Drake Maye, Carlton Davis III, Christian Barmore); Minnesota Vikings: 3 fuera, 22 duda (Isaiah Rodgers, Blake Cashman, Myles Price)",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 2.6,
+   "book": "DraftKings",
+   "p": 0.367,
+   "implied": 0.367,
+   "edge": -0.046,
+   "key": "uel|2026-12-10|Anderlecht|TSG Hoffenheim",
+   "match": "Anderlecht vs TSG Hoffenheim",
+   "pick": "Anderlecht",
+   "start": "2026-12-10T17:45Z",
+   "league": "🏆 Europa League",
+   "sport": "🏆",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 5.223 partidos y bajas)",
+    "1 55% · X 19% · 2 26%",
+    "Casas: 1 37% · X 25% · 2 38%",
+    "Hándicap TSG +150 · Total puntos 3.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Anderlecht ❌❌✅✅✅ | TSG Hoffenheim ❌❌✅➖✅",
+    "• H2H: 1 desde 2025: 0-1",
+    "• Bajas: Anderlecht: sin bajas; TSG Hoffenheim: sin bajas",
+    "• Favorito de las casas: TSG Hoffenheim @ 2.50",
+    "",
+    "📐 <b>Estadísticas esperadas</b> · cruce de las dos ligas, sin backtest en Europa",
+    "Córners 5.7 - 4.3: total +10.5 42% · Anderlecht +5.5 48% · TSG Hoffenheim +4.5 42%",
+    "Tarjetas 1.9 - 2.3: total +4.5 41% · Anderlecht +2.5 30% · TSG Hoffenheim +2.5 41%",
+    "Faltas 10.3 - 13.7: total +22.5 59% · Anderlecht +11.5 34% · TSG Hoffenheim +11.5 70%",
+    "Tiros a puerta 5.5 - 3.7: total +10.5 33% · Anderlecht +6.5 33% · TSG Hoffenheim +4.5 32%",
+    "🧩 Crear apuesta: Menos de 2.5 tarjetas de Anderlecht + Más de 11.5 faltas de TSG Hoffenheim + Menos de 4.5 tiros a puerta de TSG Hoffenheim → prob. 33%, cuota justa 3.01 (solo vale si la casa paga más)",
+    "🚀 Combinada larga: Menos de 2.5 tarjetas de Anderlecht + Más de 11.5 faltas de TSG Hoffenheim + Menos de 4.5 tiros a puerta de TSG Hoffenheim + Más de 2.5 goles + Menos de 10.5 córners → prob. 11%, cuota justa 9.34"
+   ],
+   "context": "Anderlecht vs TSG Hoffenheim (🏆 Europa League, fútbol). Modelo Elo con 10 años de historial ajustado por bajas: Anderlecht 55%, empate 19%, TSG Hoffenheim 26%. Cuotas DraftKings 2.6/3.8/2.5, hándicap TSG +150, total 3.5. Forma Anderlecht ❌❌✅✅✅, TSG Hoffenheim ❌❌✅➖✅. H2H 1 desde 2025: 0-1. Bajas Anderlecht: ninguna. Bajas TSG Hoffenheim: ninguna.",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
+   "bajas": "Anderlecht: sin bajas; TSG Hoffenheim: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "away",
+   "odds": 1.408,
+   "book": "DraftKings",
+   "p": 0.679,
+   "implied": 0.679,
+   "edge": -0.044,
+   "key": "uel|2026-12-10|Ararat-Armenia|NEC Nijmegen",
+   "match": "Ararat-Armenia vs NEC Nijmegen",
+   "pick": "NEC Nijmegen",
+   "start": "2026-12-10T17:45Z",
+   "league": "🏆 Europa League",
+   "sport": "🏆",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 5.223 partidos y bajas)",
+    "1 35% · X 21% · 2 44%",
+    "Casas: 1 15% · X 17% · 2 68%",
+    "Hándicap NEC -245 · Total puntos 3.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Ararat-Armenia ❌❌❌❌❌ | NEC Nijmegen ❌➖✅✅✅",
+    "• H2H: sin precedentes",
+    "• Bajas: Ararat-Armenia: sin bajas; NEC Nijmegen: sin bajas",
+    "• Favorito de las casas: NEC Nijmegen @ 1.41"
+   ],
+   "context": "Ararat-Armenia vs NEC Nijmegen (🏆 Europa League, fútbol). Modelo Elo con 10 años de historial ajustado por bajas: Ararat-Armenia 35%, empate 21%, NEC Nijmegen 44%. Cuotas DraftKings 6.5/5.5/1.408, hándicap NEC -245, total 3.5. Forma Ararat-Armenia ❌❌❌❌❌, NEC Nijmegen ❌➖✅✅✅. H2H sin precedentes. Bajas Ararat-Armenia: ninguna. Bajas NEC Nijmegen: ninguna.",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
+   "bajas": "Ararat-Armenia: sin bajas; NEC Nijmegen: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 1.408,
+   "book": "DraftKings",
+   "p": 0.681,
+   "implied": 0.681,
+   "edge": -0.042,
+   "key": "uel|2026-12-10|AZ Alkmaar|SK Sturm Graz",
+   "match": "AZ Alkmaar vs SK Sturm Graz",
+   "pick": "AZ Alkmaar",
+   "start": "2026-12-10T17:45Z",
+   "league": "🏆 Europa League",
+   "sport": "🏆",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 5.223 partidos y bajas)",
+    "1 74% · X 13% · 2 13%",
+    "Casas: 1 68% · X 18% · 2 14%",
+    "Hándicap AZ -245 · Total puntos 3.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: AZ Alkmaar ❌✅✅❌✅ | SK Sturm Graz ➖❌✅❌❌",
+    "• H2H: sin precedentes",
+    "• Bajas: AZ Alkmaar: sin bajas; SK Sturm Graz: sin bajas",
+    "• Favorito de las casas: AZ Alkmaar @ 1.41"
+   ],
+   "context": "AZ Alkmaar vs SK Sturm Graz (🏆 Europa League, fútbol). Modelo Elo con 10 años de historial ajustado por bajas: AZ Alkmaar 74%, empate 13%, SK Sturm Graz 13%. Cuotas DraftKings 1.408/5.25/7.0, hándicap AZ -245, total 3.5. Forma AZ Alkmaar ❌✅✅❌✅, SK Sturm Graz ➖❌✅❌❌. H2H sin precedentes. Bajas AZ Alkmaar: ninguna. Bajas SK Sturm Graz: ninguna.",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
+   "bajas": "AZ Alkmaar: sin bajas; SK Sturm Graz: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "away",
+   "odds": 1.303,
+   "book": "DraftKings",
+   "p": 0.73,
+   "implied": 0.73,
+   "edge": -0.049,
+   "key": "uel|2026-12-10|Hapoel Be'er|Juventus",
+   "match": "Hapoel Be'er vs Juventus",
+   "pick": "Juventus",
+   "start": "2026-12-10T17:45Z",
+   "league": "🏆 Europa League",
+   "sport": "🏆",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 5.223 partidos y bajas)",
+    "1 22% · X 18% · 2 61%",
+    "Casas: 1 11% · X 16% · 2 73%",
+    "Hándicap JUV -330 · Total puntos 3.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Hapoel Be'er ➖❌❌❌❌ | Juventus ✅✅➖✅✅",
+    "• H2H: sin precedentes",
+    "• Bajas: Hapoel Be'er: sin bajas; Juventus: sin bajas",
+    "• Favorito de las casas: Juventus @ 1.30"
+   ],
+   "context": "Hapoel Be'er vs Juventus (🏆 Europa League, fútbol). Modelo Elo con 10 años de historial ajustado por bajas: Hapoel Be'er 22%, empate 18%, Juventus 61%. Cuotas DraftKings 8.5/6.0/1.303, hándicap JUV -330, total 3.5. Forma Hapoel Be'er ➖❌❌❌❌, Juventus ✅✅➖✅✅. H2H sin precedentes. Bajas Hapoel Be'er: ninguna. Bajas Juventus: ninguna.",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
+   "bajas": "Hapoel Be'er: sin bajas; Juventus: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "away",
+   "odds": 1.714,
+   "book": "DraftKings",
+   "p": 0.559,
+   "implied": 0.559,
+   "edge": -0.041,
+   "key": "uel|2026-12-10|Jagiellonia Bialystok|Crystal Palace",
+   "match": "Jagiellonia Bialystok vs Crystal Palace",
+   "pick": "Crystal Palace",
+   "start": "2026-12-10T17:45Z",
+   "league": "🏆 Europa League",
+   "sport": "🏆",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 5.223 partidos y bajas)",
+    "1 28% · X 20% · 2 52%",
+    "Casas: 1 22% · X 22% · 2 56%",
+    "Hándicap CRY -140 · Total puntos 3.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Jagiellonia Bialystok ❌✅❌❌➖ | Crystal Palace ✅❌➖➖✅",
+    "• H2H: sin precedentes",
+    "• Bajas: Jagiellonia Bialystok: sin bajas; Crystal Palace: sin bajas",
+    "• Favorito de las casas: Crystal Palace @ 1.71"
+   ],
+   "context": "Jagiellonia Bialystok vs Crystal Palace (🏆 Europa League, fútbol). Modelo Elo con 10 años de historial ajustado por bajas: Jagiellonia Bialystok 28%, empate 20%, Crystal Palace 52%. Cuotas DraftKings 4.4/4.3/1.714, hándicap CRY -140, total 3.5. Forma Jagiellonia Bialystok ❌✅❌❌➖, Crystal Palace ✅❌➖➖✅. H2H sin precedentes. Bajas Jagiellonia Bialystok: ninguna. Bajas Crystal Palace: ninguna.",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
+   "bajas": "Jagiellonia Bialystok: sin bajas; Crystal Palace: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 2.4,
+   "book": "DraftKings",
+   "p": 0.399,
+   "implied": 0.399,
+   "edge": -0.044,
+   "key": "uel|2026-12-10|Marseille|Celta Vigo",
+   "match": "Marseille vs Celta Vigo",
+   "pick": "Marseille",
+   "start": "2026-12-10T17:45Z",
+   "league": "🏆 Europa League",
+   "sport": "🏆",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 5.223 partidos y bajas)",
+    "1 54% · X 19% · 2 27%",
+    "Casas: 1 40% · X 28% · 2 32%",
+    "Hándicap OLM +140 · Total puntos 2.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Marseille ❌❌❌✅✅ | Celta Vigo ❌❌✅❌❌",
+    "• H2H: sin precedentes",
+    "• Bajas: Marseille: sin bajas; Celta Vigo: sin bajas",
+    "• Favorito de las casas: Marseille @ 2.40",
+    "",
+    "📐 <b>Estadísticas esperadas</b> · cruce de las dos ligas, sin backtest en Europa",
+    "Córners 5.0 - 3.5: total +10.5 24% · Marseille +5.5 38% · Celta Vigo +4.5 28%",
+    "Tarjetas 2.1 - 2.3: total +4.5 44% · Marseille +2.5 35% · Celta Vigo +2.5 40%",
+    "Faltas 11.9 - 12.0: total +25.5 37% · Marseille +12.5 41% · Celta Vigo +12.5 42%",
+    "Tiros a puerta 5.0 - 3.9: total +9.5 40% · Marseille +5.5 39% · Celta Vigo +4.5 36%",
+    "🧩 Crear apuesta: Menos de 10.5 córners + Menos de 2.5 tarjetas de Marseille + Menos de 4.5 tiros a puerta de Celta Vigo → prob. 33%, cuota justa 3.06 (solo vale si la casa paga más)",
+    "🚀 Combinada larga: Menos de 10.5 córners + Menos de 2.5 tarjetas de Marseille + Menos de 4.5 tiros a puerta de Celta Vigo + Menos de 25.5 faltas + Más de 2.5 goles → prob. 12%, cuota justa 8.61"
+   ],
+   "context": "Marseille vs Celta Vigo (🏆 Europa League, fútbol). Modelo Elo con 10 años de historial ajustado por bajas: Marseille 54%, empate 19%, Celta Vigo 27%. Cuotas DraftKings 2.4/3.45/2.95, hándicap OLM +140, total 2.5. Forma Marseille ❌❌❌✅✅, Celta Vigo ❌❌✅❌❌. H2H sin precedentes. Bajas Marseille: ninguna. Bajas Celta Vigo: ninguna.",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
+   "bajas": "Marseille: sin bajas; Celta Vigo: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "away",
+   "odds": 1.571,
+   "book": "DraftKings",
+   "p": 0.606,
+   "implied": 0.606,
+   "edge": -0.048,
+   "key": "uel|2026-12-10|NK Celje|Olympiacos",
+   "match": "NK Celje vs Olympiacos",
+   "pick": "Olympiacos",
+   "start": "2026-12-10T17:45Z",
+   "league": "🏆 Europa League",
+   "sport": "🏆",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 5.223 partidos y bajas)",
+    "1 33% · X 20% · 2 47%",
+    "Casas: 1 17% · X 22% · 2 61%",
+    "Hándicap OLY -175 · Total puntos 2.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: NK Celje ❌❌➖✅➖ | Olympiacos ✅✅✅➖❌",
+    "• H2H: sin precedentes",
+    "• Bajas: NK Celje: sin bajas; Olympiacos: sin bajas",
+    "• Favorito de las casas: Olympiacos @ 1.57"
+   ],
+   "context": "NK Celje vs Olympiacos (🏆 Europa League, fútbol). Modelo Elo con 10 años de historial ajustado por bajas: NK Celje 33%, empate 20%, Olympiacos 47%. Cuotas DraftKings 5.5/4.3/1.571, hándicap OLY -175, total 2.5. Forma NK Celje ❌❌➖✅➖, Olympiacos ✅✅✅➖❌. H2H sin precedentes. Bajas NK Celje: ninguna. Bajas Olympiacos: ninguna.",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
+   "bajas": "NK Celje: sin bajas; Olympiacos: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 3.1,
+   "book": "DraftKings",
+   "p": 0.309,
+   "implied": 0.309,
+   "edge": -0.042,
+   "key": "uel|2026-12-10|Omonia Nicosia|Celtic",
+   "match": "Omonia Nicosia vs Celtic",
+   "pick": "Omonia Nicosia",
+   "start": "2026-12-10T17:45Z",
+   "league": "🏆 Europa League",
+   "sport": "🏆",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 5.223 partidos y bajas)",
+    "1 46% · X 20% · 2 33%",
+    "Casas: 1 31% · X 26% · 2 44%",
+    "Hándicap CEL +120 · Total puntos 2.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Omonia Nicosia ✅✅❌❌❌ | Celtic ❌❌❌✅✅",
+    "• H2H: sin precedentes",
+    "• Bajas: Omonia Nicosia: sin bajas; Celtic: sin bajas",
+    "• Favorito de las casas: Celtic @ 2.20"
+   ],
+   "context": "Omonia Nicosia vs Celtic (🏆 Europa League, fútbol). Modelo Elo con 10 años de historial ajustado por bajas: Omonia Nicosia 46%, empate 20%, Celtic 33%. Cuotas DraftKings 3.1/3.75/2.2, hándicap CEL +120, total 2.5. Forma Omonia Nicosia ✅✅❌❌❌, Celtic ❌❌❌✅✅. H2H sin precedentes. Bajas Omonia Nicosia: ninguna. Bajas Celtic: ninguna.",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
+   "bajas": "Omonia Nicosia: sin bajas; Celtic: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 1.741,
+   "book": "DraftKings",
+   "p": 0.546,
+   "implied": 0.546,
+   "edge": -0.049,
+   "key": "uel|2026-12-10|Stade Rennais|Dinamo Zagreb",
+   "match": "Stade Rennais vs Dinamo Zagreb",
+   "pick": "Stade Rennais",
+   "start": "2026-12-10T17:45Z",
+   "league": "🏆 Europa League",
+   "sport": "🏆",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 5.223 partidos y bajas)",
+    "1 53% · X 19% · 2 28%",
+    "Casas: 1 55% · X 24% · 2 22%",
+    "Hándicap REN -135 · Total puntos 2.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Stade Rennais ➖✅➖➖❌ | Dinamo Zagreb ➖✅❌✅❌",
+    "• H2H: sin precedentes",
+    "• Bajas: Stade Rennais: sin bajas; Dinamo Zagreb: sin bajas",
+    "• Favorito de las casas: Stade Rennais @ 1.74"
+   ],
+   "context": "Stade Rennais vs Dinamo Zagreb (🏆 Europa League, fútbol). Modelo Elo con 10 años de historial ajustado por bajas: Stade Rennais 53%, empate 19%, Dinamo Zagreb 28%. Cuotas DraftKings 1.741/4.0/4.4, hándicap REN -135, total 2.5. Forma Stade Rennais ➖✅➖➖❌, Dinamo Zagreb ➖✅❌✅❌. H2H sin precedentes. Bajas Stade Rennais: ninguna. Bajas Dinamo Zagreb: ninguna.",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
+   "bajas": "Stade Rennais: sin bajas; Dinamo Zagreb: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 1.769,
+   "book": "DraftKings",
+   "p": 0.539,
+   "implied": 0.539,
+   "edge": -0.047,
+   "key": "uel|2026-12-10|AC Milan|Sunderland",
+   "match": "AC Milan vs Sunderland",
+   "pick": "AC Milan",
+   "start": "2026-12-10T20:00Z",
+   "league": "🏆 Europa League",
+   "sport": "🏆",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 5.223 partidos y bajas)",
+    "1 65% · X 16% · 2 19%",
+    "Casas: 1 54% · X 24% · 2 22%",
+    "Hándicap MIL -130 · Total puntos 2.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: AC Milan ❌✅❌❌✅ | Sunderland ✅✅➖❌➖",
+    "• H2H: sin precedentes",
+    "• Bajas: AC Milan: sin bajas; Sunderland: sin bajas",
+    "• Favorito de las casas: AC Milan @ 1.77",
+    "",
+    "📐 <b>Estadísticas esperadas</b> · cruce de las dos ligas, sin backtest en Europa",
+    "Córners 5.2 - 3.7: total +10.5 29% · AC Milan +5.5 42% · Sunderland +4.5 32%",
+    "Tarjetas 1.6 - 2.3: total +4.5 35% · AC Milan +2.5 22% · Sunderland +2.5 39%",
+    "Faltas 10.2 - 12.5: total +22.5 50% · AC Milan +11.5 34% · Sunderland +12.5 48%",
+    "Tiros a puerta 5.1 - 3.3: total +9.5 35% · AC Milan +5.5 41% · Sunderland +4.5 25%",
+    "🧩 Crear apuesta: Menos de 2.5 tarjetas de AC Milan + Menos de 4.5 tiros a puerta de Sunderland + Menos de 10.5 córners → prob. 42%, cuota justa 2.39 (solo vale si la casa paga más)",
+    "🚀 Combinada larga: Menos de 2.5 tarjetas de AC Milan + Menos de 4.5 tiros a puerta de Sunderland + Menos de 10.5 córners + Menos de 11.5 faltas de AC Milan → prob. 28%, cuota justa 3.55"
+   ],
+   "context": "AC Milan vs Sunderland (🏆 Europa League, fútbol). Modelo Elo con 10 años de historial ajustado por bajas: AC Milan 65%, empate 16%, Sunderland 19%. Cuotas DraftKings 1.769/3.9/4.4, hándicap MIL -130, total 2.5. Forma AC Milan ❌✅❌❌✅, Sunderland ✅✅➖❌➖. H2H sin precedentes. Bajas AC Milan: ninguna. Bajas Sunderland: ninguna.",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
+   "bajas": "AC Milan: sin bajas; Sunderland: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 1.2,
+   "book": "DraftKings",
+   "p": 0.794,
+   "implied": 0.794,
+   "edge": -0.048,
+   "key": "uel|2026-12-10|AFC Bournemouth|Viktoria Plzen",
+   "match": "AFC Bournemouth vs Viktoria Plzen",
+   "pick": "AFC Bournemouth",
+   "start": "2026-12-10T20:00Z",
+   "league": "🏆 Europa League",
+   "sport": "🏆",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 5.223 partidos y bajas)",
+    "1 56% · X 19% · 2 26%",
+    "Casas: 1 79% · X 13% · 2 8%",
+    "Hándicap BOU -500 · Total puntos 3.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: AFC Bournemouth ✅✅✅✅✅ | Viktoria Plzen ❌❌❌✅✅",
+    "• H2H: sin precedentes",
+    "• Bajas: AFC Bournemouth: sin bajas; Viktoria Plzen: sin bajas",
+    "• Favorito de las casas: AFC Bournemouth @ 1.20"
+   ],
+   "context": "AFC Bournemouth vs Viktoria Plzen (🏆 Europa League, fútbol). Modelo Elo con 10 años de historial ajustado por bajas: AFC Bournemouth 56%, empate 19%, Viktoria Plzen 26%. Cuotas DraftKings 1.2/7.5/12.0, hándicap BOU -500, total 3.5. Forma AFC Bournemouth ✅✅✅✅✅, Viktoria Plzen ❌❌❌✅✅. H2H sin precedentes. Bajas AFC Bournemouth: ninguna. Bajas Viktoria Plzen: ninguna.",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
+   "bajas": "AFC Bournemouth: sin bajas; Viktoria Plzen: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 1.571,
+   "book": "DraftKings",
+   "p": 0.607,
+   "implied": 0.607,
+   "edge": -0.047,
+   "key": "uel|2026-12-10|Bayer Leverkusen|Besiktas",
+   "match": "Bayer Leverkusen vs Besiktas",
+   "pick": "Bayer Leverkusen",
+   "start": "2026-12-10T20:00Z",
+   "league": "🏆 Europa League",
+   "sport": "🏆",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 5.223 partidos y bajas)",
+    "1 77% · X 12% · 2 11%",
+    "Casas: 1 61% · X 20% · 2 19%",
+    "Hándicap B04 -175 · Total puntos 3.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Bayer Leverkusen ✅✅✅❌✅ | Besiktas ✅✅➖❌✅",
+    "• H2H: sin precedentes",
+    "• Bajas: Bayer Leverkusen: sin bajas; Besiktas: sin bajas",
+    "• Favorito de las casas: Bayer Leverkusen @ 1.57",
+    "",
+    "📐 <b>Estadísticas esperadas</b> · cruce de las dos ligas, sin backtest en Europa",
+    "Córners 6.2 - 4.1: total +10.5 45% · Bayer Leverkusen +5.5 54% · Besiktas +4.5 39%",
+    "Tarjetas 2.1 - 2.3: total +4.5 44% · Bayer Leverkusen +2.5 34% · Besiktas +2.5 40%",
+    "Faltas 11.2 - 11.9: total +24.5 38% · Bayer Leverkusen +12.5 33% · Besiktas +12.5 41%",
+    "Tiros a puerta 6.0 - 4.6: total +10.5 48% · Bayer Leverkusen +6.5 39% · Besiktas +4.5 47%",
+    "🧩 Crear apuesta: Menos de 12.5 faltas de Bayer Leverkusen + Menos de 2.5 tarjetas de Bayer Leverkusen + Menos de 6.5 tiros a puerta de Bayer Leverkusen → prob. 28%, cuota justa 3.62 (solo vale si la casa paga más)",
+    "🚀 Combinada larga: Menos de 12.5 faltas de Bayer Leverkusen + Menos de 2.5 tarjetas de Bayer Leverkusen + Menos de 6.5 tiros a puerta de Bayer Leverkusen + Menos de 4.5 córners de Besiktas + Más de 2.5 goles → prob. 8%, cuota justa 12.87"
+   ],
+   "context": "Bayer Leverkusen vs Besiktas (🏆 Europa League, fútbol). Modelo Elo con 10 años de historial ajustado por bajas: Bayer Leverkusen 77%, empate 12%, Besiktas 11%. Cuotas DraftKings 1.571/4.7/5.0, hándicap B04 -175, total 3.5. Forma Bayer Leverkusen ✅✅✅❌✅, Besiktas ✅✅➖❌✅. H2H sin precedentes. Bajas Bayer Leverkusen: ninguna. Bajas Besiktas: ninguna.",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
+   "bajas": "Bayer Leverkusen: sin bajas; Besiktas: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 1.143,
+   "book": "DraftKings",
+   "p": 0.836,
+   "implied": 0.836,
+   "edge": -0.045,
+   "key": "uel|2026-12-10|Benfica|OFI Crete",
+   "match": "Benfica vs OFI Crete",
+   "pick": "Benfica",
+   "start": "2026-12-10T20:00Z",
+   "league": "🏆 Europa League",
+   "sport": "🏆",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 5.223 partidos y bajas)",
+    "1 67% · X 15% · 2 17%",
+    "Casas: 1 84% · X 10% · 2 6%",
+    "Hándicap SLB -700 · Total puntos 3.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Benfica ✅✅✅✅❌ | OFI Crete ✅❌❌✅❌",
+    "• H2H: sin precedentes",
+    "• Bajas: Benfica: sin bajas; OFI Crete: sin bajas",
+    "• Favorito de las casas: Benfica @ 1.14",
+    "",
+    "📐 <b>Estadísticas esperadas</b> · cruce de las dos ligas, sin backtest en Europa",
+    "Córners 6.5 - 3.6: total +9.5 55% · Benfica +5.5 58% · OFI Crete +4.5 30%",
+    "Tarjetas 2.1 - 2.7: total +5.5 35% · Benfica +2.5 35% · OFI Crete +2.5 50%",
+    "Faltas 13.0 - 13.5: total +28.5 35% · Benfica +14.5 33% · OFI Crete +14.5 38%",
+    "Tiros a puerta 6.9 - 2.9: total +8.5 62% · Benfica +4.5 78% · OFI Crete +3.5 32%",
+    "🧩 Crear apuesta: Más de 4.5 tiros a puerta de Benfica + Más de 2.5 goles + Menos de 4.5 córners de OFI Crete → prob. 43%, cuota justa 2.35 (solo vale si la casa paga más)",
+    "🚀 Combinada larga: Más de 4.5 tiros a puerta de Benfica + Más de 2.5 goles + Menos de 4.5 córners de OFI Crete + Menos de 14.5 faltas de Benfica + Menos de 5.5 tarjetas → prob. 20%, cuota justa 5.02"
+   ],
+   "context": "Benfica vs OFI Crete (🏆 Europa League, fútbol). Modelo Elo con 10 años de historial ajustado por bajas: Benfica 67%, empate 15%, OFI Crete 17%. Cuotas DraftKings 1.143/9.5/15.0, hándicap SLB -700, total 3.5. Forma Benfica ✅✅✅✅❌, OFI Crete ✅❌❌✅❌. H2H sin precedentes. Bajas Benfica: ninguna. Bajas OFI Crete: ninguna.",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
+   "bajas": "Benfica: sin bajas; OFI Crete: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 2.75,
+   "book": "DraftKings",
+   "p": 0.349,
+   "implied": 0.349,
+   "edge": -0.04,
+   "key": "uel|2026-12-10|Lech Poznan|Ferencvaros",
+   "match": "Lech Poznan vs Ferencvaros",
+   "pick": "Lech Poznan",
+   "start": "2026-12-10T20:00Z",
+   "league": "🏆 Europa League",
+   "sport": "🏆",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 5.223 partidos y bajas)",
+    "1 43% · X 21% · 2 36%",
+    "Casas: 1 35% · X 27% · 2 38%",
+    "Hándicap FER +150 · Total puntos 2.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Lech Poznan ❌❌➖❌➖ | Ferencvaros ✅✅✅✅➖",
+    "• H2H: sin precedentes",
+    "• Bajas: Lech Poznan: sin bajas; Ferencvaros: sin bajas",
+    "• Favorito de las casas: Ferencvaros @ 2.50"
+   ],
+   "context": "Lech Poznan vs Ferencvaros (🏆 Europa League, fútbol). Modelo Elo con 10 años de historial ajustado por bajas: Lech Poznan 43%, empate 21%, Ferencvaros 36%. Cuotas DraftKings 2.75/3.6/2.5, hándicap FER +150, total 2.5. Forma Lech Poznan ❌❌➖❌➖, Ferencvaros ✅✅✅✅➖. H2H sin precedentes. Bajas Lech Poznan: ninguna. Bajas Ferencvaros: ninguna.",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
+   "bajas": "Lech Poznan: sin bajas; Ferencvaros: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 1.714,
+   "book": "DraftKings",
+   "p": 0.558,
+   "implied": 0.558,
+   "edge": -0.043,
+   "key": "uel|2026-12-10|Levski Sofia|Lillestrom",
+   "match": "Levski Sofia vs Lillestrom",
+   "pick": "Levski Sofia",
+   "start": "2026-12-10T20:00Z",
+   "league": "🏆 Europa League",
+   "sport": "🏆",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 5.223 partidos y bajas)",
+    "1 58% · X 18% · 2 24%",
+    "Casas: 1 56% · X 24% · 2 20%",
+    "Hándicap LEV -140 · Total puntos 2.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Levski Sofia ❌➖✅✅❌ | Lillestrom ❌➖❌❌➖",
+    "• H2H: sin precedentes",
+    "• Bajas: Levski Sofia: sin bajas; Lillestrom: sin bajas",
+    "• Favorito de las casas: Levski Sofia @ 1.71"
+   ],
+   "context": "Levski Sofia vs Lillestrom (🏆 Europa League, fútbol). Modelo Elo con 10 años de historial ajustado por bajas: Levski Sofia 58%, empate 18%, Lillestrom 24%. Cuotas DraftKings 1.714/3.95/4.8, hándicap LEV -140, total 2.5. Forma Levski Sofia ❌➖✅✅❌, Lillestrom ❌➖❌❌➖. H2H sin precedentes. Bajas Levski Sofia: ninguna. Bajas Lillestrom: ninguna.",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
+   "bajas": "Levski Sofia: sin bajas; Lillestrom: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 2.2,
+   "book": "DraftKings",
+   "p": 0.435,
+   "implied": 0.435,
+   "edge": -0.042,
+   "key": "uel|2026-12-10|Lyon|Union St.-Gilloise",
+   "match": "Lyon vs Union St.-Gilloise",
+   "pick": "Lyon",
+   "start": "2026-12-10T20:00Z",
+   "league": "🏆 Europa League",
+   "sport": "🏆",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 5.223 partidos y bajas)",
+    "1 60% · X 18% · 2 22%",
+    "Casas: 1 44% · X 27% · 2 29%",
+    "Hándicap LYON +120 · Total puntos 2.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Lyon ✅✅❌➖➖ | Union St.-Gilloise ✅➖✅✅➖",
+    "• H2H: sin precedentes",
+    "• Bajas: Lyon: sin bajas; Union St.-Gilloise: sin bajas",
+    "• Favorito de las casas: Lyon @ 2.20"
+   ],
+   "context": "Lyon vs Union St.-Gilloise (🏆 Europa League, fútbol). Modelo Elo con 10 años de historial ajustado por bajas: Lyon 60%, empate 18%, Union St.-Gilloise 22%. Cuotas DraftKings 2.2/3.55/3.25, hándicap LYON +120, total 2.5. Forma Lyon ✅✅❌➖➖, Union St.-Gilloise ✅➖✅✅➖. H2H sin precedentes. Bajas Lyon: ninguna. Bajas Union St.-Gilloise: ninguna.",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
+   "bajas": "Lyon: sin bajas; Union St.-Gilloise: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 2.0,
+   "book": "DraftKings",
+   "p": 0.477,
+   "implied": 0.477,
+   "edge": -0.046,
+   "key": "uel|2026-12-10|RB Salzburg|Sparta Prague",
+   "match": "RB Salzburg vs Sparta Prague",
+   "pick": "RB Salzburg",
+   "start": "2026-12-10T20:00Z",
+   "league": "🏆 Europa League",
+   "sport": "🏆",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 5.223 partidos y bajas)",
+    "1 48% · X 20% · 2 32%",
+    "Casas: 1 48% · X 24% · 2 28%",
+    "Hándicap SLZ +100 · Total puntos 3.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: RB Salzburg ✅❌➖❌✅ | Sparta Prague ✅➖❌❌❌",
+    "• H2H: 1 desde 2024: 0-1",
+    "• Bajas: RB Salzburg: sin bajas; Sparta Prague: sin bajas",
+    "• Favorito de las casas: RB Salzburg @ 2.00"
+   ],
+   "context": "RB Salzburg vs Sparta Prague (🏆 Europa League, fútbol). Modelo Elo con 10 años de historial ajustado por bajas: RB Salzburg 48%, empate 20%, Sparta Prague 32%. Cuotas DraftKings 2.0/4.0/3.35, hándicap SLZ +100, total 3.5. Forma RB Salzburg ✅❌➖❌✅, Sparta Prague ✅➖❌❌❌. H2H 1 desde 2024: 0-1. Bajas RB Salzburg: ninguna. Bajas Sparta Prague: ninguna.",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
+   "bajas": "RB Salzburg: sin bajas; Sparta Prague: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 1.2,
+   "book": "DraftKings",
+   "p": 0.791,
+   "implied": 0.791,
+   "edge": -0.051,
+   "key": "uel|2026-12-10|Real Sociedad|Torreense",
+   "match": "Real Sociedad vs Torreense",
+   "pick": "Real Sociedad",
+   "start": "2026-12-10T20:00Z",
+   "league": "🏆 Europa League",
+   "sport": "🏆",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 5.223 partidos y bajas)",
+    "1 68% · X 15% · 2 17%",
+    "Casas: 1 79% · X 15% · 2 6%",
+    "Hándicap RSO -500 · Total puntos 3.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Real Sociedad ❌➖✅➖❌ | Torreense ✅❌❌✅❌",
+    "• H2H: sin precedentes",
+    "• Bajas: Real Sociedad: sin bajas; Torreense: sin bajas",
+    "• Favorito de las casas: Real Sociedad @ 1.20"
+   ],
+   "context": "Real Sociedad vs Torreense (🏆 Europa League, fútbol). Modelo Elo con 10 años de historial ajustado por bajas: Real Sociedad 68%, empate 15%, Torreense 17%. Cuotas DraftKings 1.2/6.5/15.0, hándicap RSO -500, total 3.5. Forma Real Sociedad ❌➖✅➖❌, Torreense ✅❌❌✅❌. H2H sin precedentes. Bajas Real Sociedad: ninguna. Bajas Torreense: ninguna.",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
+   "bajas": "Real Sociedad: sin bajas; Torreense: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Kavviro",
+   "odds": 1.14,
+   "book": "cuota justa (sin casa)",
+   "implied": 0.878,
+   "edge": 0.0,
+   "p": 0.878,
+   "key": "fc|2419333",
+   "match": "reddevil vs Kavviro",
+   "start": "2026-12-08T01:15:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 95.663 partidos)",
+    "Goles esperados: reddevil 1.48 · Kavviro 4.47",
+    "Ganador: reddevil 4% · empate 8% · Kavviro 88%",
+    "Total: más de 5.5 goles 55% · menos 45%",
+    "Hándicap Kavviro: −1.5 73% · −2.5 57%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: reddevil ❌❌❌➖❌ | Kavviro ➖✅✅✅✅",
+    "• Partidos: reddevil 401 | Kavviro 1352",
+    "• Liga: Champions League B",
+    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
+   ],
+   "context": "EA FC Esoccer Battle reddevil vs Kavviro (Champions League B): goles esperados 1.48-4.47, 1X2 4%/8%/88%. Sin cuotas de casa.",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "Kavviro",
+   "odds": 1.14,
+   "book": "cuota justa (sin casa)",
+   "implied": 0.875,
+   "edge": 0.0,
+   "p": 0.875,
+   "key": "fc|2419341",
+   "match": "Kavviro vs ssstasonn",
+   "start": "2026-12-08T02:03:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 95.663 partidos)",
+    "Goles esperados: Kavviro 4.17 · ssstasonn 1.30",
+    "Ganador: Kavviro 88% · empate 8% · ssstasonn 4%",
+    "Total: más de 5.5 goles 47% · menos 53%",
+    "Hándicap Kavviro: −1.5 72% · −2.5 55%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Kavviro ➖✅✅✅✅ | ssstasonn ➖❌➖❌❌",
+    "• Partidos: Kavviro 1352 | ssstasonn 1600",
+    "• Liga: Champions League B",
+    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
+   ],
+   "context": "EA FC Esoccer Battle Kavviro vs ssstasonn (Champions League B): goles esperados 4.17-1.30, 1X2 88%/8%/4%. Sin cuotas de casa.",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "goldfer",
+   "odds": 1.17,
+   "book": "cuota justa (sin casa)",
+   "implied": 0.855,
+   "edge": 0.0,
+   "p": 0.855,
+   "key": "fc|2419339",
+   "match": "ssstasonn vs goldfer",
+   "start": "2026-12-08T01:51:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 95.663 partidos)",
+    "Goles esperados: ssstasonn 1.63 · goldfer 3.94",
+    "Ganador: ssstasonn 5% · empate 9% · goldfer 85%",
+    "Total: más de 5.5 goles 48% · menos 52%",
+    "Hándicap goldfer: −1.5 63% · −2.5 45%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: ssstasonn ➖❌➖❌❌ | goldfer ✅❌✅✅✅",
+    "• Partidos: ssstasonn 1600 | goldfer 727",
+    "• Liga: Champions League B",
+    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
+   ],
+   "context": "EA FC Esoccer Battle ssstasonn vs goldfer (Champions League B): goles esperados 1.63-3.94, 1X2 5%/9%/85%. Sin cuotas de casa.",
+   "captured": "2026-12-08T00:13",
+   "version": "e859efc",
    "bajas": "",
    "considered": true,
    "placed": false
@@ -38843,29 +39430,1526 @@
     }
    ],
    "priced": false
+  },
+  "nfl|2026-12-11|New England Patriots|Minnesota Vikings": {
+   "match": "New England Patriots vs Minnesota Vikings",
+   "start": "2026-12-11T01:15Z",
+   "combos": [
+    {
+     "kind": "nfl",
+     "p": 0.1685,
+     "odds": 5.76,
+     "edge": -0.03,
+     "legs": [
+      {
+       "var": "win_home",
+       "sign": 1,
+       "line": 0.0,
+       "p": 0.317,
+       "odds": 3.03,
+       "text": "Gana New England Patriots"
+      },
+      {
+       "var": "total_t",
+       "sign": 1,
+       "line": 39.5,
+       "p": 0.503,
+       "odds": 1.901,
+       "text": "Más de 39.5 puntos"
+      }
+     ],
+     "sim": false
+    }
+   ],
+   "priced": true,
+   "lines": [
+    "🧩 Combinada: Gana New England Patriots + Más de 39.5 puntos → prob. 17%, cuota justa 5.93",
+    "🎯 No simulada (NFL): cuota DraftKings aprox. 5.76 (producto de piernas) · prob. 17% · ventaja -3%"
+   ]
+  },
+  "uel|2026-12-10|Anderlecht|TSG Hoffenheim": {
+   "match": "Anderlecht vs TSG Hoffenheim",
+   "start": "2026-12-10T17:45:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.3321,
+     "legs": [
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.7032,
+       "text": "Menos de 2.5 tarjetas de Anderlecht",
+       "odds": null
+      },
+      {
+       "var": "fouls_a",
+       "sign": 1,
+       "line": 11.5,
+       "p": 0.6958,
+       "text": "Más de 11.5 faltas de TSG Hoffenheim",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.676,
+       "text": "Menos de 4.5 tiros a puerta de TSG Hoffenheim",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.107,
+     "legs": [
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.7032,
+       "text": "Menos de 2.5 tarjetas de Anderlecht",
+       "odds": null
+      },
+      {
+       "var": "fouls_a",
+       "sign": 1,
+       "line": 11.5,
+       "p": 0.6958,
+       "text": "Más de 11.5 faltas de TSG Hoffenheim",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.676,
+       "text": "Menos de 4.5 tiros a puerta de TSG Hoffenheim",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.6009,
+       "text": "Más de 2.5 goles",
+       "odds": null
+      },
+      {
+       "var": "corners_t",
+       "sign": -1,
+       "line": 10.5,
+       "p": 0.5798,
+       "text": "Menos de 10.5 córners",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false
+  },
+  "uel|2026-12-10|Ararat-Armenia|NEC Nijmegen": {
+   "match": "Ararat-Armenia vs NEC Nijmegen",
+   "start": "2026-12-10T17:45:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.3321,
+     "legs": [
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.7032,
+       "text": "Menos de 2.5 tarjetas de Anderlecht",
+       "odds": null
+      },
+      {
+       "var": "fouls_a",
+       "sign": 1,
+       "line": 11.5,
+       "p": 0.6958,
+       "text": "Más de 11.5 faltas de TSG Hoffenheim",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.676,
+       "text": "Menos de 4.5 tiros a puerta de TSG Hoffenheim",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.107,
+     "legs": [
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.7032,
+       "text": "Menos de 2.5 tarjetas de Anderlecht",
+       "odds": null
+      },
+      {
+       "var": "fouls_a",
+       "sign": 1,
+       "line": 11.5,
+       "p": 0.6958,
+       "text": "Más de 11.5 faltas de TSG Hoffenheim",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.676,
+       "text": "Menos de 4.5 tiros a puerta de TSG Hoffenheim",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.6009,
+       "text": "Más de 2.5 goles",
+       "odds": null
+      },
+      {
+       "var": "corners_t",
+       "sign": -1,
+       "line": 10.5,
+       "p": 0.5798,
+       "text": "Menos de 10.5 córners",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false
+  },
+  "uel|2026-12-10|AZ Alkmaar|SK Sturm Graz": {
+   "match": "AZ Alkmaar vs SK Sturm Graz",
+   "start": "2026-12-10T17:45:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.3321,
+     "legs": [
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.7032,
+       "text": "Menos de 2.5 tarjetas de Anderlecht",
+       "odds": null
+      },
+      {
+       "var": "fouls_a",
+       "sign": 1,
+       "line": 11.5,
+       "p": 0.6958,
+       "text": "Más de 11.5 faltas de TSG Hoffenheim",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.676,
+       "text": "Menos de 4.5 tiros a puerta de TSG Hoffenheim",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.107,
+     "legs": [
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.7032,
+       "text": "Menos de 2.5 tarjetas de Anderlecht",
+       "odds": null
+      },
+      {
+       "var": "fouls_a",
+       "sign": 1,
+       "line": 11.5,
+       "p": 0.6958,
+       "text": "Más de 11.5 faltas de TSG Hoffenheim",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.676,
+       "text": "Menos de 4.5 tiros a puerta de TSG Hoffenheim",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.6009,
+       "text": "Más de 2.5 goles",
+       "odds": null
+      },
+      {
+       "var": "corners_t",
+       "sign": -1,
+       "line": 10.5,
+       "p": 0.5798,
+       "text": "Menos de 10.5 córners",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false
+  },
+  "uel|2026-12-10|Hapoel Be'er|Juventus": {
+   "match": "Hapoel Be'er vs Juventus",
+   "start": "2026-12-10T17:45:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.3321,
+     "legs": [
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.7032,
+       "text": "Menos de 2.5 tarjetas de Anderlecht",
+       "odds": null
+      },
+      {
+       "var": "fouls_a",
+       "sign": 1,
+       "line": 11.5,
+       "p": 0.6958,
+       "text": "Más de 11.5 faltas de TSG Hoffenheim",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.676,
+       "text": "Menos de 4.5 tiros a puerta de TSG Hoffenheim",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.107,
+     "legs": [
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.7032,
+       "text": "Menos de 2.5 tarjetas de Anderlecht",
+       "odds": null
+      },
+      {
+       "var": "fouls_a",
+       "sign": 1,
+       "line": 11.5,
+       "p": 0.6958,
+       "text": "Más de 11.5 faltas de TSG Hoffenheim",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.676,
+       "text": "Menos de 4.5 tiros a puerta de TSG Hoffenheim",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.6009,
+       "text": "Más de 2.5 goles",
+       "odds": null
+      },
+      {
+       "var": "corners_t",
+       "sign": -1,
+       "line": 10.5,
+       "p": 0.5798,
+       "text": "Menos de 10.5 córners",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false
+  },
+  "uel|2026-12-10|Jagiellonia Bialystok|Crystal Palace": {
+   "match": "Jagiellonia Bialystok vs Crystal Palace",
+   "start": "2026-12-10T17:45:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.3321,
+     "legs": [
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.7032,
+       "text": "Menos de 2.5 tarjetas de Anderlecht",
+       "odds": null
+      },
+      {
+       "var": "fouls_a",
+       "sign": 1,
+       "line": 11.5,
+       "p": 0.6958,
+       "text": "Más de 11.5 faltas de TSG Hoffenheim",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.676,
+       "text": "Menos de 4.5 tiros a puerta de TSG Hoffenheim",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.107,
+     "legs": [
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.7032,
+       "text": "Menos de 2.5 tarjetas de Anderlecht",
+       "odds": null
+      },
+      {
+       "var": "fouls_a",
+       "sign": 1,
+       "line": 11.5,
+       "p": 0.6958,
+       "text": "Más de 11.5 faltas de TSG Hoffenheim",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.676,
+       "text": "Menos de 4.5 tiros a puerta de TSG Hoffenheim",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.6009,
+       "text": "Más de 2.5 goles",
+       "odds": null
+      },
+      {
+       "var": "corners_t",
+       "sign": -1,
+       "line": 10.5,
+       "p": 0.5798,
+       "text": "Menos de 10.5 córners",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false
+  },
+  "uel|2026-12-10|Marseille|Celta Vigo": {
+   "match": "Marseille vs Celta Vigo",
+   "start": "2026-12-10T17:45:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.3263,
+     "legs": [
+      {
+       "var": "corners_t",
+       "sign": -1,
+       "line": 10.5,
+       "p": 0.7553,
+       "text": "Menos de 10.5 córners",
+       "odds": null
+      },
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.6534,
+       "text": "Menos de 2.5 tarjetas de Marseille",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.6449,
+       "text": "Menos de 4.5 tiros a puerta de Celta Vigo",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.1162,
+     "legs": [
+      {
+       "var": "corners_t",
+       "sign": -1,
+       "line": 10.5,
+       "p": 0.7553,
+       "text": "Menos de 10.5 córners",
+       "odds": null
+      },
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.6534,
+       "text": "Menos de 2.5 tarjetas de Marseille",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.6449,
+       "text": "Menos de 4.5 tiros a puerta de Celta Vigo",
+       "odds": null
+      },
+      {
+       "var": "fouls_t",
+       "sign": -1,
+       "line": 25.5,
+       "p": 0.6324,
+       "text": "Menos de 25.5 faltas",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.6071,
+       "text": "Más de 2.5 goles",
+       "odds": 1.625
+      }
+     ]
+    }
+   ],
+   "priced": false
+  },
+  "uel|2026-12-10|NK Celje|Olympiacos": {
+   "match": "NK Celje vs Olympiacos",
+   "start": "2026-12-10T17:45:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.3263,
+     "legs": [
+      {
+       "var": "corners_t",
+       "sign": -1,
+       "line": 10.5,
+       "p": 0.7553,
+       "text": "Menos de 10.5 córners",
+       "odds": null
+      },
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.6534,
+       "text": "Menos de 2.5 tarjetas de Marseille",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.6449,
+       "text": "Menos de 4.5 tiros a puerta de Celta Vigo",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.1162,
+     "legs": [
+      {
+       "var": "corners_t",
+       "sign": -1,
+       "line": 10.5,
+       "p": 0.7553,
+       "text": "Menos de 10.5 córners",
+       "odds": null
+      },
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.6534,
+       "text": "Menos de 2.5 tarjetas de Marseille",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.6449,
+       "text": "Menos de 4.5 tiros a puerta de Celta Vigo",
+       "odds": null
+      },
+      {
+       "var": "fouls_t",
+       "sign": -1,
+       "line": 25.5,
+       "p": 0.6324,
+       "text": "Menos de 25.5 faltas",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.6071,
+       "text": "Más de 2.5 goles",
+       "odds": 1.625
+      }
+     ]
+    }
+   ],
+   "priced": false
+  },
+  "uel|2026-12-10|Omonia Nicosia|Celtic": {
+   "match": "Omonia Nicosia vs Celtic",
+   "start": "2026-12-10T17:45:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.3263,
+     "legs": [
+      {
+       "var": "corners_t",
+       "sign": -1,
+       "line": 10.5,
+       "p": 0.7553,
+       "text": "Menos de 10.5 córners",
+       "odds": null
+      },
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.6534,
+       "text": "Menos de 2.5 tarjetas de Marseille",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.6449,
+       "text": "Menos de 4.5 tiros a puerta de Celta Vigo",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.1162,
+     "legs": [
+      {
+       "var": "corners_t",
+       "sign": -1,
+       "line": 10.5,
+       "p": 0.7553,
+       "text": "Menos de 10.5 córners",
+       "odds": null
+      },
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.6534,
+       "text": "Menos de 2.5 tarjetas de Marseille",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.6449,
+       "text": "Menos de 4.5 tiros a puerta de Celta Vigo",
+       "odds": null
+      },
+      {
+       "var": "fouls_t",
+       "sign": -1,
+       "line": 25.5,
+       "p": 0.6324,
+       "text": "Menos de 25.5 faltas",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.6071,
+       "text": "Más de 2.5 goles",
+       "odds": 1.625
+      }
+     ]
+    }
+   ],
+   "priced": false
+  },
+  "uel|2026-12-10|Stade Rennais|Dinamo Zagreb": {
+   "match": "Stade Rennais vs Dinamo Zagreb",
+   "start": "2026-12-10T17:45:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.3263,
+     "legs": [
+      {
+       "var": "corners_t",
+       "sign": -1,
+       "line": 10.5,
+       "p": 0.7553,
+       "text": "Menos de 10.5 córners",
+       "odds": null
+      },
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.6534,
+       "text": "Menos de 2.5 tarjetas de Marseille",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.6449,
+       "text": "Menos de 4.5 tiros a puerta de Celta Vigo",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.1162,
+     "legs": [
+      {
+       "var": "corners_t",
+       "sign": -1,
+       "line": 10.5,
+       "p": 0.7553,
+       "text": "Menos de 10.5 córners",
+       "odds": null
+      },
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.6534,
+       "text": "Menos de 2.5 tarjetas de Marseille",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.6449,
+       "text": "Menos de 4.5 tiros a puerta de Celta Vigo",
+       "odds": null
+      },
+      {
+       "var": "fouls_t",
+       "sign": -1,
+       "line": 25.5,
+       "p": 0.6324,
+       "text": "Menos de 25.5 faltas",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.6071,
+       "text": "Más de 2.5 goles",
+       "odds": 1.625
+      }
+     ]
+    }
+   ],
+   "priced": false
+  },
+  "uel|2026-12-10|AC Milan|Sunderland": {
+   "match": "AC Milan vs Sunderland",
+   "start": "2026-12-10T20:00:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.4181,
+     "legs": [
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.7777,
+       "text": "Menos de 2.5 tarjetas de AC Milan",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7475,
+       "text": "Menos de 4.5 tiros a puerta de Sunderland",
+       "odds": null
+      },
+      {
+       "var": "corners_t",
+       "sign": -1,
+       "line": 10.5,
+       "p": 0.706,
+       "text": "Menos de 10.5 córners",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.2813,
+     "legs": [
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.7777,
+       "text": "Menos de 2.5 tarjetas de AC Milan",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7475,
+       "text": "Menos de 4.5 tiros a puerta de Sunderland",
+       "odds": null
+      },
+      {
+       "var": "corners_t",
+       "sign": -1,
+       "line": 10.5,
+       "p": 0.706,
+       "text": "Menos de 10.5 córners",
+       "odds": null
+      },
+      {
+       "var": "fouls_h",
+       "sign": -1,
+       "line": 11.5,
+       "p": 0.6642,
+       "text": "Menos de 11.5 faltas de AC Milan",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false
+  },
+  "uel|2026-12-10|AFC Bournemouth|Viktoria Plzen": {
+   "match": "AFC Bournemouth vs Viktoria Plzen",
+   "start": "2026-12-10T20:00:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.4181,
+     "legs": [
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.7777,
+       "text": "Menos de 2.5 tarjetas de AC Milan",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7475,
+       "text": "Menos de 4.5 tiros a puerta de Sunderland",
+       "odds": null
+      },
+      {
+       "var": "corners_t",
+       "sign": -1,
+       "line": 10.5,
+       "p": 0.706,
+       "text": "Menos de 10.5 córners",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.2813,
+     "legs": [
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.7777,
+       "text": "Menos de 2.5 tarjetas de AC Milan",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7475,
+       "text": "Menos de 4.5 tiros a puerta de Sunderland",
+       "odds": null
+      },
+      {
+       "var": "corners_t",
+       "sign": -1,
+       "line": 10.5,
+       "p": 0.706,
+       "text": "Menos de 10.5 córners",
+       "odds": null
+      },
+      {
+       "var": "fouls_h",
+       "sign": -1,
+       "line": 11.5,
+       "p": 0.6642,
+       "text": "Menos de 11.5 faltas de AC Milan",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false
+  },
+  "uel|2026-12-10|Bayer Leverkusen|Besiktas": {
+   "match": "Bayer Leverkusen vs Besiktas",
+   "start": "2026-12-10T20:00:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.276,
+     "legs": [
+      {
+       "var": "fouls_h",
+       "sign": -1,
+       "line": 12.5,
+       "p": 0.6665,
+       "text": "Menos de 12.5 faltas de Bayer Leverkusen",
+       "odds": null
+      },
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.6574,
+       "text": "Menos de 2.5 tarjetas de Bayer Leverkusen",
+       "odds": null
+      },
+      {
+       "var": "sot_h",
+       "sign": -1,
+       "line": 6.5,
+       "p": 0.6119,
+       "text": "Menos de 6.5 tiros a puerta de Bayer Leverkusen",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.0777,
+     "legs": [
+      {
+       "var": "fouls_h",
+       "sign": -1,
+       "line": 12.5,
+       "p": 0.6665,
+       "text": "Menos de 12.5 faltas de Bayer Leverkusen",
+       "odds": null
+      },
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.6574,
+       "text": "Menos de 2.5 tarjetas de Bayer Leverkusen",
+       "odds": null
+      },
+      {
+       "var": "sot_h",
+       "sign": -1,
+       "line": 6.5,
+       "p": 0.6119,
+       "text": "Menos de 6.5 tiros a puerta de Bayer Leverkusen",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.6089,
+       "text": "Menos de 4.5 córners de Besiktas",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.5933,
+       "text": "Más de 2.5 goles",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false
+  },
+  "uel|2026-12-10|Benfica|OFI Crete": {
+   "match": "Benfica vs OFI Crete",
+   "start": "2026-12-10T20:00:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.4262,
+     "legs": [
+      {
+       "var": "sot_h",
+       "sign": 1,
+       "line": 4.5,
+       "p": 0.7775,
+       "text": "Más de 4.5 tiros a puerta de Benfica",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.7066,
+       "text": "Más de 2.5 goles",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7027,
+       "text": "Menos de 4.5 córners de OFI Crete",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.1991,
+     "legs": [
+      {
+       "var": "sot_h",
+       "sign": 1,
+       "line": 4.5,
+       "p": 0.7775,
+       "text": "Más de 4.5 tiros a puerta de Benfica",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.7066,
+       "text": "Más de 2.5 goles",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7027,
+       "text": "Menos de 4.5 córners de OFI Crete",
+       "odds": null
+      },
+      {
+       "var": "fouls_h",
+       "sign": -1,
+       "line": 14.5,
+       "p": 0.6675,
+       "text": "Menos de 14.5 faltas de Benfica",
+       "odds": null
+      },
+      {
+       "var": "cards_t",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.6539,
+       "text": "Menos de 5.5 tarjetas",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false
+  },
+  "uel|2026-12-10|Lech Poznan|Ferencvaros": {
+   "match": "Lech Poznan vs Ferencvaros",
+   "start": "2026-12-10T20:00:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.4262,
+     "legs": [
+      {
+       "var": "sot_h",
+       "sign": 1,
+       "line": 4.5,
+       "p": 0.7775,
+       "text": "Más de 4.5 tiros a puerta de Benfica",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.7066,
+       "text": "Más de 2.5 goles",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7027,
+       "text": "Menos de 4.5 córners de OFI Crete",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.1991,
+     "legs": [
+      {
+       "var": "sot_h",
+       "sign": 1,
+       "line": 4.5,
+       "p": 0.7775,
+       "text": "Más de 4.5 tiros a puerta de Benfica",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.7066,
+       "text": "Más de 2.5 goles",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7027,
+       "text": "Menos de 4.5 córners de OFI Crete",
+       "odds": null
+      },
+      {
+       "var": "fouls_h",
+       "sign": -1,
+       "line": 14.5,
+       "p": 0.6675,
+       "text": "Menos de 14.5 faltas de Benfica",
+       "odds": null
+      },
+      {
+       "var": "cards_t",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.6539,
+       "text": "Menos de 5.5 tarjetas",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false
+  },
+  "uel|2026-12-10|Levski Sofia|Lillestrom": {
+   "match": "Levski Sofia vs Lillestrom",
+   "start": "2026-12-10T20:00:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.4262,
+     "legs": [
+      {
+       "var": "sot_h",
+       "sign": 1,
+       "line": 4.5,
+       "p": 0.7775,
+       "text": "Más de 4.5 tiros a puerta de Benfica",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.7066,
+       "text": "Más de 2.5 goles",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7027,
+       "text": "Menos de 4.5 córners de OFI Crete",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.1991,
+     "legs": [
+      {
+       "var": "sot_h",
+       "sign": 1,
+       "line": 4.5,
+       "p": 0.7775,
+       "text": "Más de 4.5 tiros a puerta de Benfica",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.7066,
+       "text": "Más de 2.5 goles",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7027,
+       "text": "Menos de 4.5 córners de OFI Crete",
+       "odds": null
+      },
+      {
+       "var": "fouls_h",
+       "sign": -1,
+       "line": 14.5,
+       "p": 0.6675,
+       "text": "Menos de 14.5 faltas de Benfica",
+       "odds": null
+      },
+      {
+       "var": "cards_t",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.6539,
+       "text": "Menos de 5.5 tarjetas",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false
+  },
+  "uel|2026-12-10|Lyon|Union St.-Gilloise": {
+   "match": "Lyon vs Union St.-Gilloise",
+   "start": "2026-12-10T20:00:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.4262,
+     "legs": [
+      {
+       "var": "sot_h",
+       "sign": 1,
+       "line": 4.5,
+       "p": 0.7775,
+       "text": "Más de 4.5 tiros a puerta de Benfica",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.7066,
+       "text": "Más de 2.5 goles",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7027,
+       "text": "Menos de 4.5 córners de OFI Crete",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.1991,
+     "legs": [
+      {
+       "var": "sot_h",
+       "sign": 1,
+       "line": 4.5,
+       "p": 0.7775,
+       "text": "Más de 4.5 tiros a puerta de Benfica",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.7066,
+       "text": "Más de 2.5 goles",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7027,
+       "text": "Menos de 4.5 córners de OFI Crete",
+       "odds": null
+      },
+      {
+       "var": "fouls_h",
+       "sign": -1,
+       "line": 14.5,
+       "p": 0.6675,
+       "text": "Menos de 14.5 faltas de Benfica",
+       "odds": null
+      },
+      {
+       "var": "cards_t",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.6539,
+       "text": "Menos de 5.5 tarjetas",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false
+  },
+  "uel|2026-12-10|RB Salzburg|Sparta Prague": {
+   "match": "RB Salzburg vs Sparta Prague",
+   "start": "2026-12-10T20:00:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.4262,
+     "legs": [
+      {
+       "var": "sot_h",
+       "sign": 1,
+       "line": 4.5,
+       "p": 0.7775,
+       "text": "Más de 4.5 tiros a puerta de Benfica",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.7066,
+       "text": "Más de 2.5 goles",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7027,
+       "text": "Menos de 4.5 córners de OFI Crete",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.1991,
+     "legs": [
+      {
+       "var": "sot_h",
+       "sign": 1,
+       "line": 4.5,
+       "p": 0.7775,
+       "text": "Más de 4.5 tiros a puerta de Benfica",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.7066,
+       "text": "Más de 2.5 goles",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7027,
+       "text": "Menos de 4.5 córners de OFI Crete",
+       "odds": null
+      },
+      {
+       "var": "fouls_h",
+       "sign": -1,
+       "line": 14.5,
+       "p": 0.6675,
+       "text": "Menos de 14.5 faltas de Benfica",
+       "odds": null
+      },
+      {
+       "var": "cards_t",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.6539,
+       "text": "Menos de 5.5 tarjetas",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false
+  },
+  "uel|2026-12-10|Real Sociedad|Torreense": {
+   "match": "Real Sociedad vs Torreense",
+   "start": "2026-12-10T20:00:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.4262,
+     "legs": [
+      {
+       "var": "sot_h",
+       "sign": 1,
+       "line": 4.5,
+       "p": 0.7775,
+       "text": "Más de 4.5 tiros a puerta de Benfica",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.7066,
+       "text": "Más de 2.5 goles",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7027,
+       "text": "Menos de 4.5 córners de OFI Crete",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.1991,
+     "legs": [
+      {
+       "var": "sot_h",
+       "sign": 1,
+       "line": 4.5,
+       "p": 0.7775,
+       "text": "Más de 4.5 tiros a puerta de Benfica",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.7066,
+       "text": "Más de 2.5 goles",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7027,
+       "text": "Menos de 4.5 córners de OFI Crete",
+       "odds": null
+      },
+      {
+       "var": "fouls_h",
+       "sign": -1,
+       "line": 14.5,
+       "p": 0.6675,
+       "text": "Menos de 14.5 faltas de Benfica",
+       "odds": null
+      },
+      {
+       "var": "cards_t",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.6539,
+       "text": "Menos de 5.5 tarjetas",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false
   }
  },
  "combo_sent": "2026-12-06T20:57:03.933877+00:00",
  "fc_sim_sent": "2026-12-07T22:43:07.361895+00:00",
  "fc_sim_n": 5246,
  "kambi_ok": [
-  "T1|2026-12-04|Galatasaray|Rizespor",
-  "D2|2026-12-04|Bielefeld|Dresden",
-  "D2|2026-12-04|Cottbus|Osnabruck",
-  "F2|2026-12-04|Annecy|Laval",
-  "F2|2026-12-04|Boulogne|Pau FC",
-  "F2|2026-12-04|Clermont|Metz",
-  "F2|2026-12-04|Dijon|Sochaux",
-  "F2|2026-12-04|Grenoble|Guingamp",
-  "F2|2026-12-04|Montpellier|Nantes",
-  "N1|2026-12-04|Telstar|Groningen",
-  "D1|2026-12-04|Bayern Munich|Paderborn",
-  "I2|2026-12-04|Pisa|Sampdoria",
-  "F1|2026-12-04|Toulouse|Paris SG",
-  "I1|2026-12-04|Bologna|Roma",
-  "E1|2026-12-04|Sheffield United|West Ham",
-  "SP1|2026-12-04|Alaves|Espanol",
-  "P1|2026-12-04|Sp Lisbon|Maritimo",
   "D2|2026-12-05|Kaiserslautern|Greuther Furth",
   "D2|2026-12-05|Karlsruhe|Holstein Kiel",
   "D2|2026-12-05|Nurnberg|Bochum",
