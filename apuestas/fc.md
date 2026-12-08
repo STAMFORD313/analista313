@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 08/12/2026 18:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 08/12/2026 18:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Krkula vs Dicca — 08/12 · 18:26
+## ramzes vs Gazi — 08/12 · 19:10
 
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Dicca** @ **3.05** (Unibet) · prob 39% vs casas 29% · ventaja +18%
+👀 candidata · 🎮⚽ FC 27 · A-League · **Empate** @ **5.50** (Unibet) · prob 21% vs casas 16% · ventaja +15%
 
-- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 96.505 partidos)  
-Goles esperados: Krkula 3.29 · Dicca 3.06  
-Ganador: Krkula 43% · empate 19% · Dicca 39%  
-Total: más de 6.5 goles 45% · menos 55%  
-Hándicap Krkula: −1.5 30% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 96.540 partidos)  
+Goles esperados: ramzes 2.48 · Gazi 2.71  
+Ganador: ramzes 36% · empate 21% · Gazi 43%  
+Total: más de 5.5 goles 42% · menos 58%  
+Hándicap Gazi: −1.5 28% · −2.5 15%  
 🔎 **Claves**  
-• Forma: Krkula ✅✅➖✅❌ | Dicca ➖❌➖❌✅  
-• Partidos: Krkula 968 | Dicca 1186  
-• Liga: Super Lig  
-• Unibet: 1 1.68 · X 4.50 · 2 3.05 (sin margen 52%/19%/29%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.05 (+18%) · Paf España 3.05 (+18%)  
+• Forma: ramzes ❌❌✅❌❌ | Gazi ✅❌➖❌❌  
+• Partidos: ramzes 1491 | Gazi 882  
+• Liga: A-League  
+• Unibet: 1 2.06 · X 5.50 · 2 2.10 (sin margen 42%/16%/42%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.50 (+15%) · Paf España 5.50 (+15%)  
 
-## Shinobu vs ramzes — 08/12 · 18:34
+## chevare vs Dicca — 08/12 · 19:14
 
-👀 candidata · 🎮⚽ FC 27 · A-League · **Gana ramzes** @ **2.35** (Unibet) · prob 54% vs casas 37% · ventaja +26%
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Dicca** @ **2.70** (Unibet) · prob 47% vs casas 32% · ventaja +26%
 
 - ✅ Valor: ventaja +26% (mín. 15% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 96.505 partidos)  
-Goles esperados: Shinobu 2.58 · ramzes 2.76  
-Ganador: Shinobu 27% · empate 20% · ramzes 54%  
-Total: más de 5.5 goles 44% · menos 56%  
-Hándicap ramzes: −1.5 28% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 96.540 partidos)  
+Goles esperados: chevare 3.09 · Dicca 3.21  
+Ganador: chevare 35% · empate 19% · Dicca 47%  
+Total: más de 6.5 goles 44% · menos 56%  
+Hándicap Dicca: −1.5 29% · −2.5 17%  
 🔎 **Claves**  
-• Forma: Shinobu ✅✅✅✅❌ | ramzes ✅✅❌❌❌  
-• Partidos: Shinobu 2072 | ramzes 1488  
-• Liga: A-League  
-• Unibet: 1 2.04 · X 4.30 · 2 2.35 (sin margen 43%/20%/37%) · ventaja +26%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.35 (+26%) · Paf España 2.35 (+26%)  
+• Forma: chevare ✅✅✅❌✅ | Dicca ❌✅✅❌❌  
+• Partidos: chevare 899 | Dicca 1189  
+• Liga: Super Lig  
+• Unibet: 1 1.77 · X 4.75 · 2 2.70 (sin margen 49%/18%/32%) · ventaja +26%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.70 (+26%) · Paf España 2.70 (+26%)  
 
-## Dicca vs Maki — 08/12 · 18:38
+## aguuero vs trisedmice — 08/12 · 19:30
 
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Dicca** @ **2.30** (Unibet) · prob 49% vs casas 38% · ventaja +13%
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana aguuero** @ **3.60** (Unibet) · prob 36% vs casas 24% · ventaja +29%
 
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +29% (mín. 16% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 96.505 partidos)  
-Goles esperados: Dicca 4.08 · Maki 3.60  
-Ganador: Dicca 49% · empate 17% · Maki 34%  
-Total: más de 7.5 goles 50% · menos 50%  
-Hándicap Dicca: −1.5 35% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 96.540 partidos)  
+Goles esperados: aguuero 4.01 · trisedmice 4.29  
+Ganador: aguuero 36% · empate 16% · trisedmice 48%  
+Total: más de 8.5 goles 45% · menos 55%  
+Hándicap trisedmice: −1.5 33% · −2.5 22%  
 🔎 **Claves**  
-• Forma: Dicca ➖❌➖❌✅ | Maki ✅❌✅❌❌  
-• Partidos: Dicca 1186 | Maki 1133  
-• Liga: Super Lig  
-• Unibet: 1 2.30 · X 5.10 · 2 1.95 (sin margen 38%/17%/45%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.30 (+13%) · Paf España 2.30 (+13%)  
+• Forma: aguuero ❌➖❌✅❌ | trisedmice ❌✅❌✅❌  
+• Partidos: aguuero 266 | trisedmice 242  
+• Liga: Champions League B 2x6  
+• Unibet: 1 3.60 · X 6.25 · 2 1.40 (sin margen 24%/14%/62%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.60 (+29%) · Paf España 3.60 (+29%)  
 

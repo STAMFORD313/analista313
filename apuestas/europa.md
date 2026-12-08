@@ -1,40 +1,6 @@
 # 🏆 Champions·Europa · apuestas de valor
 
-Actualizado 08/12/2026 18:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Viking FK vs Feyenoord Rotterdam — 08/12 · 18:45
-
-👀 candidata · 🏆 Champions League · **Gana Viking FK** @ **2.60** (DraftKings) · prob 50% vs casas 37% · ventaja +31%
-
-- ❌ Valor: ventaja +31% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏆 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 5.223 partidos y bajas)  
-1 64% · X 17% · 2 19%  
-Casas: 1 37% · X 24% · 2 39%  
-Hándicap FEY +145 · Total puntos 3.5  
-🔎 **Claves**  
-• Forma: Viking FK ❌➖❌✅❌ | Feyenoord Rotterdam ❌✅❌❌❌  
-• H2H: sin precedentes  
-• Bajas: Viking FK: sin bajas; Feyenoord Rotterdam: sin bajas  
-• Favorito de las casas: Feyenoord Rotterdam @ 2.45  
-
-## Villarreal vs Sabah FK — 08/12 · 18:45
-
-👀 candidata · 🏆 Champions League · **Gana Villarreal** @ **1.18** (DraftKings) · prob 67% vs casas 80% · ventaja -21%
-
-- ❌ Valor: ventaja -21% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏆 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 5.223 partidos y bajas)  
-1 54% · X 19% · 2 27%  
-Casas: 1 80% · X 12% · 2 8%  
-Hándicap VIL -550 · Total puntos 3.5  
-🔎 **Claves**  
-• Forma: Villarreal ❌✅❌❌✅ | Sabah FK ❌✅❌❌❌  
-• H2H: sin precedentes  
-• Bajas: Villarreal: sin bajas; Sabah FK: sin bajas  
-• Favorito de las casas: Villarreal @ 1.18  
+Actualizado 08/12/2026 18:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## AEK Athens vs Galatasaray — 08/12 · 21:00
 
