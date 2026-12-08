@@ -2019,7 +2019,10 @@
   "fc|2419354",
   "fc|2419635",
   "fc|2419636",
-  "fc|2419111"
+  "fc|2419111",
+  "fc|2418692",
+  "fc|2419643",
+  "fc|2419119"
  ],
  "signals": [
   {
@@ -4230,26 +4233,6 @@
    "score": "2-0",
    "close_p": 0.5096,
    "logged": true
-  },
-  {
-   "market": "A",
-   "odds": 1.61,
-   "book": "Bet365",
-   "p": 0.583,
-   "implied": 0.583,
-   "edge": -0.061,
-   "key": "JPN|2026-12-05|Chiba|Kashima Antlers",
-   "match": "Chiba vs Kashima Antlers",
-   "pick": "Kashima Antlers",
-   "start": "2026-12-05T04:00:00+00:00",
-   "league": "🇯🇵 J1 League",
-   "sport": "⚽",
-   "context": "Chiba vs Kashima Antlers (🇯🇵 J1 League). Modelo Poisson con historial desde 2005 y bajas: 1 29% X 28% 2 43%, +2.5 48%, ambos marcan 53%. Forma Chiba ✅✅✅❌❌, Kashima Antlers ❌✅❌➖➖ (✅ victoria ➖ empate ❌ derrota). H2H sin precedentes. Bajas Chiba: ninguna. Bajas Kashima Antlers: ninguna.",
-   "captured": "2026-12-04T10:39",
-   "version": "898772f",
-   "bajas": "Chiba: sin bajas; Kashima Antlers: sin bajas",
-   "considered": true,
-   "placed": false
   },
   {
    "market": "A",
@@ -17050,7 +17033,11 @@
    "version": "60f44ac",
    "bajas": "Seattle Seahawks: 2 fuera, 23 duda (Drew Lock, Chris Stoll); Dallas Cowboys: 3 fuera, 22 duda (KaVontae Turpin, Malachi Lawrence, T.J. Bass)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "36-10",
+   "close_p": 0.4829,
+   "logged": true
   },
   {
    "market": "sph",
@@ -17071,7 +17058,11 @@
    "version": "60f44ac",
    "bajas": "Seattle Seahawks: 2 fuera, 23 duda (Drew Lock, Chris Stoll); Dallas Cowboys: 3 fuera, 22 duda (KaVontae Turpin, Malachi Lawrence, T.J. Bass)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "36-10",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -17091,7 +17082,11 @@
    "version": "60f44ac",
    "bajas": "Seattle Seahawks: 2 fuera, 23 duda (Drew Lock, Chris Stoll); Dallas Cowboys: 3 fuera, 22 duda (KaVontae Turpin, Malachi Lawrence, T.J. Bass)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "36-10",
+   "close_p": 0.7025,
+   "logged": true
   },
   {
    "market": "t2",
@@ -17134,36 +17129,6 @@
    "bajas": "",
    "considered": true,
    "placed": false
-  },
-  {
-   "key": "vp|2026-12-05|JEF United Chiba|Kashima Antlers",
-   "market": "A",
-   "pick": "Kashima Antlers",
-   "odds": 1.81,
-   "book": "Smarkets",
-   "p": 0.5844,
-   "implied": 0.5844,
-   "edge": 0.0601,
-   "match": "JEF United Chiba vs Kashima Antlers",
-   "start": "2026-12-05T04:00:00+00:00",
-   "league": "💎 Valor vs Pinnacle · Japan - J League",
-   "sport": "⚽💎",
-   "context": "JEF United Chiba vs Kashima Antlers (Japan - J League). Estrategia de valor: Smarkets 1.81 frente a Pinnacle justo 1.71.",
-   "captured": "2026-12-05T02:43",
-   "version": "16c6ae9",
-   "bajas": "",
-   "considered": true,
-   "ai": {
-    "apostar": true,
-    "motivo": null,
-    "confianza": null,
-    "modelo": null
-   },
-   "placed": false,
-   "result": false,
-   "score": "3-2",
-   "close_p": 0.5137,
-   "logged": true
   },
   {
    "key": "vp|2026-12-05|Urawa Red Diamonds|Nagoya Grampus",
@@ -17218,31 +17183,6 @@
   },
   {
    "market": "A",
-   "pick": "Kavviro",
-   "odds": 1.94,
-   "book": "Unibet",
-   "implied": 0.45,
-   "edge": 0.098,
-   "sin_stake": true,
-   "p": 0.566,
-   "key": "fc|2414392",
-   "match": "Nightxx vs Kavviro",
-   "start": "2026-12-05T03:47:00+00:00",
-   "league": "🎮⚽ FC 27 · Club World Cup",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Nightxx vs Kavviro (Club World Cup): goles esperados 2.33-3.14, 1X2 25%/19%/57%. Sin cuotas de casa.",
-   "captured": "2026-12-05T03:44",
-   "version": "733b573",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "0-4",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
    "pick": "tizzy",
    "odds": 1.76,
    "book": "Unibet",
@@ -17263,30 +17203,6 @@
    "placed": false,
    "score": "1-4",
    "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "nicky",
-   "odds": 3.4,
-   "book": "Unibet",
-   "implied": 0.255,
-   "edge": 0.093,
-   "sin_stake": true,
-   "p": 0.322,
-   "key": "fc|2413479",
-   "match": "nicky vs rostyk",
-   "start": "2026-12-05T04:14:00+00:00",
-   "league": "🎮⚽ FC 27 · LaLiga 2x6",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle nicky vs rostyk (LaLiga 2x6): goles esperados 4.56-5.40, 1X2 32%/14%/54%. Sin cuotas de casa.",
-   "captured": "2026-12-05T04:14",
-   "version": "1d91c3a",
-   "bajas": "",
-   "considered": true,
-   "score": "3-8",
-   "result": false,
    "close_p": null,
    "logged": true
   },
@@ -36766,6 +36682,41 @@
    "result": false,
    "close_p": null,
    "logged": true
+  },
+  {
+   "market": "A",
+   "pick": "URIST",
+   "odds": 3.2,
+   "book": "Unibet",
+   "implied": 0.276,
+   "edge": 0.113,
+   "sin_stake": true,
+   "p": 0.348,
+   "key": "fc|2418692",
+   "match": "Stenido vs URIST",
+   "start": "2026-12-08T04:32:00+00:00",
+   "league": "🎮⚽ FC 27 · LaLiga 2x6",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 95.832 partidos)",
+    "Goles esperados: Stenido 5.11 · URIST 4.60",
+    "Ganador: Stenido 51% · empate 14% · URIST 35%",
+    "Total: más de 9.5 goles 51% · menos 49%",
+    "Hándicap Stenido: −1.5 37% · −2.5 26%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Stenido ❌❌✅❌❌ | URIST ❌❌➖✅❌",
+    "• Partidos: Stenido 292 | URIST 230",
+    "• Liga: LaLiga 2x6",
+    "• Unibet: 1 1.54 · X 5.80 · 2 3.20 (sin margen 57%/15%/28%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 3.20 (+11%) · Paf España 3.20 (+11%)"
+   ],
+   "context": "EA FC Esoccer Battle Stenido vs URIST (LaLiga 2x6): goles esperados 5.11-4.60, 1X2 51%/14%/35%. Sin cuotas de casa.",
+   "captured": "2026-12-08T04:16",
+   "version": "e6a011d",
+   "bajas": "",
+   "considered": true,
+   "placed": false
   }
  ],
  "bank": {
@@ -37394,42 +37345,6 @@
     }
    ],
    "anunciada": true
-  },
-  "nfl|2026-12-08|Seattle Seahawks|Dallas Cowboys": {
-   "match": "Seattle Seahawks vs Dallas Cowboys",
-   "start": "2026-12-08T01:15Z",
-   "combos": [
-    {
-     "kind": "nfl",
-     "p": 0.1453,
-     "odds": 6.68,
-     "edge": -0.029,
-     "legs": [
-      {
-       "var": "win_away",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.283,
-       "odds": 3.39,
-       "text": "Gana Dallas Cowboys"
-      },
-      {
-       "var": "total_t",
-       "sign": -1,
-       "line": 51.5,
-       "p": 0.485,
-       "odds": 1.971,
-       "text": "Menos de 51.5 puntos"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana Dallas Cowboys + Menos de 51.5 puntos → prob. 15%, cuota justa 6.88",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 6.68 (producto de piernas) · prob. 15% · ventaja -3%"
-   ]
   },
   "ucl|2026-12-08|AS Roma|Sporting CP": {
    "match": "AS Roma vs Sporting CP",
