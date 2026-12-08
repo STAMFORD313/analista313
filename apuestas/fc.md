@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 08/12/2026 23:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 09/12/2026 00:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## k0mych vs nicky — 09/12 · 00:12
+## kkikus vs ssstasonn — 09/12 · 00:29
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **6.75** (Unibet) · prob 16% vs casas 13% · ventaja +11%
+
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 96.819 partidos)  
+Goles esperados: kkikus 3.69 · ssstasonn 2.46  
+Ganador: kkikus 63% · empate 17% · ssstasonn 21%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap kkikus: −1.5 45% · −2.5 30%  
+🔎 **Claves**  
+• Forma: kkikus ❌➖✅❌❌ | ssstasonn ✅❌❌❌❌  
+• Partidos: kkikus 1518 | ssstasonn 1629  
+• Liga: Serie A  
+• Unibet: 1 1.38 · X 6.75 · 2 3.60 (sin margen 63%/13%/24%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.75 (+11%) · Paf España 6.75 (+11%)  
+
+## k0mych vs Kosta — 09/12 · 00:30
 
 👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Empate** @ **7.50** (Unibet) · prob 16% vs casas 12% · ventaja +17%
 
 - ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 96.798 partidos)  
-Goles esperados: k0mych 4.03 · nicky 4.46  
-Ganador: k0mych 34% · empate 16% · nicky 51%  
-Total: más de 8.5 goles 48% · menos 52%  
-Hándicap nicky: −1.5 35% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 96.819 partidos)  
+Goles esperados: k0mych 4.47 · Kosta 4.20  
+Ganador: k0mych 47% · empate 16% · Kosta 38%  
+Total: más de 8.5 goles 50% · menos 50%  
+Hándicap k0mych: −1.5 33% · −2.5 22%  
 🔎 **Claves**  
-• Forma: k0mych ❌➖➖➖✅ | nicky ❌❌❌➖❌  
-• Partidos: k0mych 535 | nicky 522  
+• Forma: k0mych ➖➖➖✅❌ | Kosta ➖❌➖✅✅  
+• Partidos: k0mych 536 | Kosta 443  
 • Liga: Argentina Super League 2x6  
-• Unibet: 1 2.38 · X 7.50 · 2 1.70 (sin margen 37%/12%/52%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• Unibet: 1 1.82 · X 7.50 · 2 2.18 (sin margen 48%/12%/40%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 7.50 (+17%) · Paf España 7.50 (+17%)  
 
-## RossFCDK vs Kray — 09/12 · 00:20
+## Tesla vs Ganger_29 — 09/12 · 00:38
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Empate** @ **5.75** (Unibet) · prob 18% vs casas 15% · ventaja +5%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Ganger_29** @ **3.70** (Unibet) · prob 31% vs casas 24% · ventaja +14%
 
-- ❌ Valor: ventaja +5% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+- ✅ Valor: ventaja +14% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 96.798 partidos)  
-Goles esperados: RossFCDK 2.70 · Kray 3.40  
-Ganador: RossFCDK 29% · empate 18% · Kray 53%  
-Total: más de 6.5 goles 41% · menos 59%  
-Hándicap Kray: −1.5 37% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 96.819 partidos)  
+Goles esperados: Tesla 3.73 · Ganger_29 2.83  
+Ganador: Tesla 52% · empate 18% · Ganger_29 31%  
+Total: más de 6.5 goles 48% · menos 52%  
+Hándicap Tesla: −1.5 40% · −2.5 26%  
 🔎 **Claves**  
-• Forma: RossFCDK ❌✅✅➖✅ | Kray ✅➖➖❌❌  
-• Partidos: RossFCDK 841 | Kray 908  
-• Liga: World Cup A  
-• Unibet: 1 3.45 · X 5.75 · 2 1.45 (sin margen 25%/15%/60%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.75 (+5%) · Paf España 5.75 (+5%)  
+• Forma: Tesla ❌❌✅❌✅ | Ganger_29 ✅➖❌❌➖  
+• Partidos: Tesla 1491 | Ganger_29 1341  
+• Liga: Premier League  
+• Unibet: 1 1.56 · X 4.40 · 2 3.70 (sin margen 56%/20%/24%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.70 (+14%) · Paf España 3.70 (+14%)  
 
