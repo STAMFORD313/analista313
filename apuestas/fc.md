@@ -1,23 +1,23 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 09/12/2026 16:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 09/12/2026 17:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Lufy vs Buu — 09/12 · 17:12
+## kanufriev vs Shinobu — 09/12 · 17:38
 
-👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Buu** @ **1.77** (Unibet) · prob 65% vs casas 50% · ventaja +15%
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **5.60** (Unibet) · prob 19% vs casas 16% · ventaja +7%
 
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 97.636 partidos)  
-Goles esperados: Lufy 4.29 · Buu 5.62  
-Ganador: Lufy 22% · empate 13% · Buu 65%  
-Total: más de 9.5 goles 53% · menos 47%  
-Hándicap Buu: −1.5 47% · −2.5 35%  
+📊 **Escenarios** (Poisson por jugador, 97.668 partidos)  
+Goles esperados: kanufriev 3.18 · Shinobu 2.25  
+Ganador: kanufriev 56% · empate 19% · Shinobu 25%  
+Total: más de 5.5 goles 46% · menos 54%  
+Hándicap kanufriev: −1.5 39% · −2.5 24%  
 🔎 **Claves**  
-• Forma: Lufy ❌❌❌➖✅ | Buu ❌✅✅✅✅  
-• Partidos: Lufy 1144 | Buu 1079  
-• Liga: International A 2x6  
-• Unibet: 1 2.35 · X 7.00 · 2 1.77 (sin margen 38%/13%/50%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.77 (+15%) · Paf España 1.77 (+15%)  
+• Forma: kanufriev ➖✅❌✅✅ | Shinobu ✅❌✅✅❌  
+• Partidos: kanufriev 458 | Shinobu 2098  
+• Liga: Eredivisie  
+• Unibet: 1 1.52 · X 5.60 · 2 3.20 (sin margen 57%/16%/27%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.60 (+7%) · Paf España 5.60 (+7%)  
 

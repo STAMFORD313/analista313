@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 09/12/2026 16:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 09/12/2026 17:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Verona vs Avellino — 09/12 · 19:00
 

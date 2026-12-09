@@ -97635,3 +97635,35 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2422089,2026-12-09T15:38:00Z,264558,Volta Premier League,Senya,Nemo,3.0,2.0
 2422090,2026-12-09T15:47:00Z,264558,Volta Premier League,Nemo,Kolesya,4.0,1.0
 2422091,2026-12-09T15:47:00Z,264558,Volta Premier League,Bob,Mapiston,3.0,2.0
+2422932,2026-12-09T15:54:00Z,264630,International A 2x6,Buu,ivke,7.0,6.0
+2422933,2026-12-09T15:54:00Z,264630,International A 2x6,trisedmice,steeffant,2.0,4.0
+2422934,2026-12-09T16:12:00Z,264630,International A 2x6,ivke,trisedmice,4.0,2.0
+2422935,2026-12-09T16:12:00Z,264630,International A 2x6,Lufy,Buu,1.0,8.0
+2422602,2026-12-09T15:46:00Z,264618,Serie A,Han,Noltzer,4.0,5.0
+2422603,2026-12-09T15:46:00Z,264618,Serie A,riko,marto1505,8.0,0.0
+2422604,2026-12-09T15:58:00Z,264618,Serie A,Noltzer,riko,3.0,3.0
+2422605,2026-12-09T15:58:00Z,264618,Serie A,malverz,Han,3.0,1.0
+2422740,2026-12-09T15:49:00Z,264574,Europa League,Sena,pikalicaaa,3.0,2.0
+2422741,2026-12-09T15:49:00Z,264574,Europa League,Linox,Mani,1.0,2.0
+2422742,2026-12-09T16:01:00Z,264574,Europa League,pikalicaaa,Linox,1.0,2.0
+2422743,2026-12-09T16:01:00Z,264574,Europa League,Lukapaja,Sena,0.0,4.0
+2422744,2026-12-09T16:13:00Z,264574,Europa League,Linox,Lukapaja,1.0,3.0
+2422745,2026-12-09T16:13:00Z,264574,Europa League,Mani,pikalicaaa,3.0,5.0
+2422978,2026-12-09T15:52:00Z,264581,Champions League B,Animal,Maki,6.0,4.0
+2422979,2026-12-09T15:52:00Z,264581,Champions League B,hit,Krkula,2.0,6.0
+2422980,2026-12-09T16:04:00Z,264581,Champions League B,Maki,hit,4.0,3.0
+2422981,2026-12-09T16:04:00Z,264581,Champions League B,Dicca,Animal,0.0,1.0
+2422982,2026-12-09T16:16:00Z,264581,Champions League B,hit,Dicca,3.0,2.0
+2422983,2026-12-09T16:16:00Z,264581,Champions League B,Krkula,Maki,4.0,4.0
+2422092,2026-12-09T15:56:00Z,264558,Volta Premier League,Mapiston,Nemo,6.0,0.0
+2422093,2026-12-09T15:56:00Z,264558,Volta Premier League,Kolesya,Senya,4.0,1.0
+2422094,2026-12-09T16:05:00Z,264558,Volta Premier League,Mapiston,Senya,3.0,4.0
+2422095,2026-12-09T16:05:00Z,264558,Volta Premier League,Bob,Nemo,4.0,1.0
+2422096,2026-12-09T16:14:00Z,264558,Volta Premier League,Senya,Bob,2.0,2.0
+2422097,2026-12-09T16:14:00Z,264558,Volta Premier League,Kolesya,Mapiston,3.0,2.0
+2422014,2026-12-09T15:50:00Z,264598,Eredivisie,Gazi,kanufriev,3.0,4.0
+2422015,2026-12-09T15:50:00Z,264598,Eredivisie,Shinobu,CIDCUDI,6.0,2.0
+2422016,2026-12-09T16:02:00Z,264598,Eredivisie,CIDCUDI,Gazi,3.0,1.0
+2422017,2026-12-09T16:02:00Z,264598,Eredivisie,kanufriev,astroboy,3.0,1.0
+2422018,2026-12-09T16:14:00Z,264598,Eredivisie,astroboy,CIDCUDI,4.0,1.0
+2422019,2026-12-09T16:14:00Z,264598,Eredivisie,Gazi,Shinobu,4.0,2.0
