@@ -7972,3 +7972,11 @@ Handicap - 1st Half,San Antonio Spurs,OT_TWO,0.5,1.42,2026-12-07T14:59:45.078074
 10+ Points & Rebounds By The Player - Including Overtime,Devin Vassell,OT_YES,10.0,1.18,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
 1+ Assists By The Player - Including Overtime,Devin Vassell,OT_YES,1.0,1.02,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
 4+ Points Scored By The Player - Including Overtime,Kris Murray,OT_YES,4.0,1.22,2026-12-07T14:59:45.078074+00:00,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs
+Point Spread - Including Overtime,Charlotte Hornets,OT_ONE,5.5,1.93,2026-12-09T12:24:31.727698+00:00,2026-12-11T00:00Z,Charlotte Hornets,New York Knicks
+Point Spread - Including Overtime,New York Knicks,OT_TWO,-5.5,1.88,2026-12-09T12:24:31.727698+00:00,2026-12-11T00:00Z,Charlotte Hornets,New York Knicks
+Moneyline - Including Overtime,Charlotte Hornets,OT_ONE,,2.75,2026-12-09T12:24:31.727698+00:00,2026-12-11T00:00Z,Charlotte Hornets,New York Knicks
+Moneyline - Including Overtime,New York Knicks,OT_TWO,,1.45,2026-12-09T12:24:31.727698+00:00,2026-12-11T00:00Z,Charlotte Hornets,New York Knicks
+Moneyline - Including Overtime,Washington Wizards,OT_ONE,,2.7,2026-12-09T12:24:31.727698+00:00,2026-12-11T00:00Z,Washington Wizards,Indiana Pacers
+Moneyline - Including Overtime,Indiana Pacers,OT_TWO,,1.46,2026-12-09T12:24:31.727698+00:00,2026-12-11T00:00Z,Washington Wizards,Indiana Pacers
+Point Spread - Including Overtime,Washington Wizards,OT_ONE,4.5,2.02,2026-12-09T12:24:31.727698+00:00,2026-12-11T00:00Z,Washington Wizards,Indiana Pacers
+Point Spread - Including Overtime,Indiana Pacers,OT_TWO,-4.5,1.79,2026-12-09T12:24:31.727698+00:00,2026-12-11T00:00Z,Washington Wizards,Indiana Pacers

@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 09/12/2026 12:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 09/12/2026 13:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Loka vs Smetana — 09/12 · 13:06
+## Maslja vs Bjela — 09/12 · 13:46
 
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Empate** @ **6.10** (Unibet) · prob 18% vs casas 14% · ventaja +13%
+👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Maslja** @ **2.30** (Unibet) · prob 48% vs casas 38% · ventaja +9%
 
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 97.412 partidos)  
-Goles esperados: Loka 3.43 · Smetana 3.09  
-Ganador: Loka 44% · empate 18% · Smetana 38%  
-Total: más de 6.5 goles 48% · menos 52%  
-Hándicap Loka: −1.5 32% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 97.438 partidos)  
+Goles esperados: Maslja 3.01 · Bjela 2.79  
+Ganador: Maslja 47% · empate 20% · Bjela 33%  
+Total: más de 5.5 goles 52% · menos 48%  
+Hándicap Maslja: −1.5 29% · −2.5 17%  
 🔎 **Claves**  
-• Forma: Loka ❌✅✅❌✅ | Smetana ✅✅❌✅✅  
-• Partidos: Loka 1821 | Smetana 1777  
-• Liga: Portugal Primera  
-• Unibet: 1 1.68 · X 6.10 · 2 2.65 (sin margen 52%/14%/33%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.10 (+13%) · Paf España 6.10 (+13%)  
+• Forma: Maslja ➖❌✅➖➖ | Bjela ❌✅➖✅✅  
+• Partidos: Maslja 1341 | Bjela 1215  
+• Liga: FA Cup  
+• Unibet: 1 2.30 · X 4.50 · 2 2.05 (sin margen 38%/19%/43%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.30 (+9%) · Paf España 2.30 (+9%)  
 
-## berg vs saportj — 09/12 · 13:06
+## Bomb1to vs mko1919 — 09/12 · 14:01
 
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Empate** @ **5.80** (Unibet) · prob 19% vs casas 15% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Bomb1to** @ **1.85** (Unibet) · prob 57% vs casas 47% · ventaja +6%
 
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 97.412 partidos)  
-Goles esperados: berg 3.08 · saportj 2.65  
-Ganador: berg 51% · empate 19% · saportj 30%  
-Total: más de 5.5 goles 51% · menos 49%  
-Hándicap berg: −1.5 32% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 97.438 partidos)  
+Goles esperados: Bomb1to 3.58 · mko1919 2.66  
+Ganador: Bomb1to 57% · empate 18% · mko1919 25%  
+Total: más de 6.5 goles 43% · menos 57%  
+Hándicap Bomb1to: −1.5 40% · −2.5 26%  
 🔎 **Claves**  
-• Forma: berg ➖❌✅❌✅ | saportj ❌❌✅➖❌  
-• Partidos: berg 1453 | saportj 1522  
-• Liga: Portugal Primera  
-• Unibet: 1 1.64 · X 5.80 · 2 2.85 (sin margen 54%/15%/31%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.80 (+12%) · Paf España 5.80 (+12%)  
+• Forma: Bomb1to ✅➖❌✅❌ | mko1919 ✅➖❌❌➖  
+• Partidos: Bomb1to 1790 | mko1919 1657  
+• Liga: Champions League B  
+• Unibet: 1 1.85 · X 3.45 · 2 3.15 (sin margen 47%/25%/28%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.85 (+6%) · Paf España 1.85 (+6%)  
 
-## Smetana vs dirowe — 09/12 · 13:18
+## cl1vlind vs A1ose — 09/12 · 14:04
 
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Empate** @ **6.50** (Unibet) · prob 17% vs casas 13% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana A1ose** @ **2.20** (Unibet) · prob 48% vs casas 39% · ventaja +6%
 
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 97.412 partidos)  
-Goles esperados: Smetana 3.75 · dirowe 2.86  
-Ganador: Smetana 56% · empate 17% · dirowe 26%  
-Total: más de 6.5 goles 49% · menos 51%  
-Hándicap Smetana: −1.5 40% · −2.5 26%  
+📊 **Escenarios** (Poisson por jugador, 97.438 partidos)  
+Goles esperados: cl1vlind 3.15 · A1ose 3.30  
+Ganador: cl1vlind 33% · empate 18% · A1ose 48%  
+Total: más de 6.5 goles 47% · menos 53%  
+Hándicap A1ose: −1.5 29% · −2.5 17%  
 🔎 **Claves**  
-• Forma: Smetana ✅✅❌✅✅ | dirowe ➖❌❌➖❌  
-• Partidos: Smetana 1777 | dirowe 1354  
-• Liga: Portugal Primera  
-• Unibet: 1 1.52 · X 6.50 · 2 2.95 (sin margen 57%/13%/29%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.50 (+12%) · Paf España 6.50 (+12%)  
+• Forma: cl1vlind ✅✅❌❌❌ | A1ose ➖➖✅✅❌  
+• Partidos: cl1vlind 1239 | A1ose 1580  
+• Liga: LaLiga  
+• Unibet: 1 2.40 · X 3.55 · 2 2.20 (sin margen 36%/24%/39%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.20 (+6%) · Paf España 2.20 (+6%)  
 
