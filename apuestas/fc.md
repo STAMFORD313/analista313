@@ -1,61 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 10/12/2026 00:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 10/12/2026 00:31 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## zaha vs Solya — 10/12 · 00:12
+## Kray vs RossFCDK — 10/12 · 00:32
 
-👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Gana Solya** @ **2.28** (Unibet) · prob 56% vs casas 38% · ventaja +28%
-
-- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 97.992 partidos)  
-Goles esperados: zaha 4.21 · Solya 4.97  
-Ganador: zaha 30% · empate 14% · Solya 56%  
-Total: más de 9.5 goles 44% · menos 56%  
-Hándicap Solya: −1.5 40% · −2.5 28%  
-🔎 **Claves**  
-• Forma: zaha ✅✅❌➖❌ | Solya ✅✅✅✅➖  
-• Partidos: zaha 546 | Solya 516  
-• Liga: Argentina Super League 2x6  
-• Unibet: 1 2.02 · X 4.80 · 2 2.28 (sin margen 43%/18%/38%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.28 (+27%) · Paf España 2.28 (+27%)  
-
-## w1nkos vs Ganger_29 — 10/12 · 00:14
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Ganger_29** @ **2.33** (Unibet) · prob 46% vs casas 37% · ventaja +7%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana RossFCDK** @ **4.10** (Unibet) · prob 26% vs casas 21% · ventaja +7%
 
 - ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 97.992 partidos)  
-Goles esperados: w1nkos 3.21 · Ganger_29 3.20  
-Ganador: w1nkos 35% · empate 19% · Ganger_29 46%  
-Total: más de 6.5 goles 46% · menos 54%  
-Hándicap w1nkos: −1.5 27% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 98.012 partidos)  
+Goles esperados: Kray 3.40 · RossFCDK 2.67  
+Ganador: Kray 56% · empate 18% · RossFCDK 26%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap Kray: −1.5 37% · −2.5 23%  
 🔎 **Claves**  
-• Forma: w1nkos ➖✅➖✅❌ | Ganger_29 ❌✅✅➖✅  
-• Partidos: w1nkos 1632 | Ganger_29 1372  
-• Liga: Premier League  
-• Unibet: 1 2.02 · X 4.50 · 2 2.33 (sin margen 43%/19%/37%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.33 (+7%) · Paf España 2.33 (+7%)  
-
-## hotShot vs RossFCDK — 10/12 · 00:20
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana hotShot** @ **2.43** (Unibet) · prob 46% vs casas 36% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 97.992 partidos)  
-Goles esperados: hotShot 2.46 · RossFCDK 2.25  
-Ganador: hotShot 46% · empate 22% · RossFCDK 32%  
-Total: más de 4.5 goles 51% · menos 49%  
-Hándicap hotShot: −1.5 27% · −2.5 14%  
-🔎 **Claves**  
-• Forma: hotShot ➖✅❌✅❌ | RossFCDK ➖❌➖❌❌  
-• Partidos: hotShot 908 | RossFCDK 875  
+• Forma: Kray ✅✅❌✅❌ | RossFCDK ❌➖❌❌➖  
+• Partidos: Kray 942 | RossFCDK 876  
 • Liga: World Cup A  
-• Unibet: 1 2.43 · X 2.60 · 2 2.80 (sin margen 36%/33%/31%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.43 (+12%) · Paf España 2.43 (+12%)  
+• Unibet: 1 1.56 · X 3.90 · 2 4.10 (sin margen 56%/22%/21%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.10 (+7%) · Paf España 4.10 (+7%)  
+
+## w1nkos vs Pavlinho19 — 10/12 · 00:38
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Pavlinho19** @ **1.92** (Unibet) · prob 55% vs casas 46% · ventaja +5%
+
+- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 98.012 partidos)  
+Goles esperados: w1nkos 2.80 · Pavlinho19 3.56  
+Ganador: w1nkos 28% · empate 18% · Pavlinho19 55%  
+Total: más de 6.5 goles 45% · menos 55%  
+Hándicap Pavlinho19: −1.5 38% · −2.5 24%  
+🔎 **Claves**  
+• Forma: w1nkos ➖✅❌❌❌ | Pavlinho19 ✅✅✅✅❌  
+• Partidos: w1nkos 1634 | Pavlinho19 1456  
+• Liga: Premier League  
+• Unibet: 1 2.63 · X 4.10 · 2 1.92 (sin margen 33%/21%/45%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.92 (+5%) · Paf España 1.92 (+5%)  
 

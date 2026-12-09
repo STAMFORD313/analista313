@@ -8004,3 +8004,11 @@ Point Spread - Including Overtime,Philadelphia 76ers,OT_ONE,-4.5,1.87,2026-12-09
 Point Spread - Including Overtime,Detroit Pistons,OT_TWO,4.5,1.94,2026-12-09T22:28:13.269352+00:00,2026-12-11T00:00Z,Philadelphia 76ers,Detroit Pistons
 Moneyline - Including Overtime,Philadelphia 76ers,OT_ONE,,1.5,2026-12-09T22:28:13.269352+00:00,2026-12-11T00:00Z,Philadelphia 76ers,Detroit Pistons
 Moneyline - Including Overtime,Detroit Pistons,OT_TWO,,2.6,2026-12-09T22:28:13.269352+00:00,2026-12-11T00:00Z,Philadelphia 76ers,Detroit Pistons
+Moneyline - Including Overtime,Miami Heat,OT_ONE,,1.83,2026-12-09T23:28:24.498373+00:00,2026-12-11T00:30Z,Miami Heat,Cleveland Cavaliers
+Moneyline - Including Overtime,Cleveland Cavaliers,OT_TWO,,1.98,2026-12-09T23:28:24.498373+00:00,2026-12-11T00:30Z,Miami Heat,Cleveland Cavaliers
+Point Spread - Including Overtime,Miami Heat,OT_ONE,-0.5,1.83,2026-12-09T23:28:24.498373+00:00,2026-12-11T00:30Z,Miami Heat,Cleveland Cavaliers
+Point Spread - Including Overtime,Cleveland Cavaliers,OT_TWO,0.5,1.98,2026-12-09T23:28:24.498373+00:00,2026-12-11T00:30Z,Miami Heat,Cleveland Cavaliers
+Moneyline - Including Overtime,Dallas Mavericks,OT_ONE,,1.78,2026-12-09T23:28:24.498373+00:00,2026-12-11T01:00Z,Dallas Mavericks,Portland Trail Blazers
+Moneyline - Including Overtime,Portland Trail Blazers,OT_TWO,,2.04,2026-12-09T23:28:24.498373+00:00,2026-12-11T01:00Z,Dallas Mavericks,Portland Trail Blazers
+Point Spread - Including Overtime,Dallas Mavericks,OT_ONE,-1.5,1.88,2026-12-09T23:28:24.498373+00:00,2026-12-11T01:00Z,Dallas Mavericks,Portland Trail Blazers
+Point Spread - Including Overtime,Portland Trail Blazers,OT_TWO,1.5,1.92,2026-12-09T23:28:24.498373+00:00,2026-12-11T01:00Z,Dallas Mavericks,Portland Trail Blazers
