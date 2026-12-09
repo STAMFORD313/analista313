@@ -1,6 +1,6 @@
 # 🏆 Champions·Europa · apuestas de valor
 
-Actualizado 09/12/2026 02:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 09/12/2026 03:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Real Betis vs Como — 09/12 · 18:45
 
