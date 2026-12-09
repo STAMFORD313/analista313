@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 09/12/2026 01:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 09/12/2026 02:03 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## New England Patriots vs Minnesota Vikings — 11/12 · 02:15
 
