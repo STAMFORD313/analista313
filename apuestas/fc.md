@@ -1,23 +1,23 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 09/12/2026 16:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 09/12/2026 16:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## steeffant vs Buu — 09/12 · 16:36
+## Lufy vs Buu — 09/12 · 17:12
 
-👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Buu** @ **3.55** (Unibet) · prob 37% vs casas 24% · ventaja +33%
+👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Buu** @ **1.77** (Unibet) · prob 65% vs casas 50% · ventaja +15%
 
-- ❌ Valor: ventaja +33% (mín. 17% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 97.608 partidos)  
-Goles esperados: steeffant 5.24 · Buu 4.80  
-Ganador: steeffant 48% · empate 14% · Buu 37%  
-Total: más de 10.5 goles 42% · menos 58%  
-Hándicap steeffant: −1.5 37% · −2.5 25%  
+📊 **Escenarios** (Poisson por jugador, 97.636 partidos)  
+Goles esperados: Lufy 4.29 · Buu 5.62  
+Ganador: Lufy 22% · empate 13% · Buu 65%  
+Total: más de 9.5 goles 53% · menos 47%  
+Hándicap Buu: −1.5 47% · −2.5 35%  
 🔎 **Claves**  
-• Forma: steeffant ❌❌✅❌✅ | Buu ❌❌❌✅✅  
-• Partidos: steeffant 1229 | Buu 1077  
+• Forma: Lufy ❌❌❌➖✅ | Buu ❌✅✅✅✅  
+• Partidos: Lufy 1144 | Buu 1079  
 • Liga: International A 2x6  
-• Unibet: 1 1.40 · X 6.40 · 2 3.55 (sin margen 62%/14%/24%) · ventaja +33%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.55 (+33%) · Paf España 3.55 (+33%)  
+• Unibet: 1 2.35 · X 7.00 · 2 1.77 (sin margen 38%/13%/50%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.77 (+15%) · Paf España 1.77 (+15%)  
 
