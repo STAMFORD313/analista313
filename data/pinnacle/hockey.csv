@@ -4619,167 +4619,176 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1641518282,2026-12-09 03:00:00+00:00,USA - American Hockey League,Coachella Valley Firebirds,Calgary Wranglers,moneyline,,1.813,2.02,,,,2026-12-09 02:51:54.579127+00:00
 1641518282,2026-12-09 03:00:00+00:00,USA - American Hockey League,Coachella Valley Firebirds,Calgary Wranglers,spread,-1.5,2.91,1.3546,,,,2026-12-09 02:51:54.579127+00:00
 1641518282,2026-12-09 03:00:00+00:00,USA - American Hockey League,Coachella Valley Firebirds,Calgary Wranglers,total,5.5,,,,2.18,1.6329,2026-12-09 02:51:54.579127+00:00
-1641561671,2026-12-09 16:00:00+00:00,Russia - Vysshaya hokkeinaya Liga,HC Akm Tula,Zauralye Kurgan,moneyline,,1.3717,2.66,,,,2026-12-09 03:21:45.939027+00:00
-1641561760,2026-12-09 18:00:00+00:00,Sweden - HockeyEttan,Grums IK,Boras HC,moneyline,,4.17,1.1706,,,,2026-12-09 03:21:45.939027+00:00
-1641576998,2026-12-10 00:07:00+00:00,NHL,New Jersey Devils,Detroit Red Wings,moneyline,,1.4926,2.81,,,,2026-12-09 03:21:45.939027+00:00
-1641576998,2026-12-10 00:07:00+00:00,NHL,New Jersey Devils,Detroit Red Wings,spread,-1.5,2.24,1.7042,,,,2026-12-09 03:21:45.939027+00:00
-1641576998,2026-12-10 00:07:00+00:00,NHL,New Jersey Devils,Detroit Red Wings,total,6.0,,,,1.9524,1.9346,2026-12-09 03:21:45.939027+00:00
-1641689025,2026-12-11 18:00:00+00:00,Sweden - HockeyEttan,Norrtalje,Hudiksvalls HC,moneyline,,7.32,1.044,,,,2026-12-09 03:21:45.939027+00:00
-1641846040,2026-12-09 16:00:00+00:00,Russia - Vysshaya hokkeinaya Liga,Kaluga,Rubin Tyumen,moneyline,,1.6173,2.1,,,,2026-12-09 03:21:45.939027+00:00
-1641583740,2026-12-09 16:30:00+00:00,Finland - SM Liiga,Pelicans,Ilves,moneyline,,2.78,1.4202,,,,2026-12-09 03:21:45.939027+00:00
-1641631014,2026-12-11 00:00:00+00:00,Canada - Ontario Hockey League,North Bay Battalion,Kingston Frontenacs,moneyline,,1.9615,1.8621,,,,2026-12-09 03:21:45.939027+00:00
-1641631014,2026-12-11 00:00:00+00:00,Canada - Ontario Hockey League,North Bay Battalion,Kingston Frontenacs,spread,1.5,1.3906,2.78,,,,2026-12-09 03:21:45.939027+00:00
-1641631014,2026-12-11 00:00:00+00:00,Canada - Ontario Hockey League,North Bay Battalion,Kingston Frontenacs,total,7.5,,,,2.29,1.5714,2026-12-09 03:21:45.939027+00:00
-1641690734,2026-12-11 18:00:00+00:00,Sweden - Hockey Allsvenskan,Leksands IF,Ostersunds IK,moneyline,,1.3236,3.05,,,,2026-12-09 03:21:45.939027+00:00
-1641577065,2026-12-10 00:00:00+00:00,USA - American Hockey League,Toronto Marlies,Cleveland Monsters,moneyline,,1.6579,2.24,,,,2026-12-09 03:21:45.939027+00:00
-1641577065,2026-12-10 00:00:00+00:00,USA - American Hockey League,Toronto Marlies,Cleveland Monsters,spread,-1.5,2.48,1.4878,,,,2026-12-09 03:21:45.939027+00:00
-1641577065,2026-12-10 00:00:00+00:00,USA - American Hockey League,Toronto Marlies,Cleveland Monsters,total,5.5,,,,1.7353,2.02,2026-12-09 03:21:45.939027+00:00
-1641561821,2026-12-09 16:30:00+00:00,Finland - SM Liiga,Jokerit,Oulun Karpat,moneyline,,1.813,1.9804,,,,2026-12-09 03:21:45.939027+00:00
-1641561675,2026-12-09 16:00:00+00:00,Russia - Junior Hockey League (MHL),MHK Krylia Sovetov,Amurskie Tigry Khabarovsk,moneyline,,3.34,1.3185,,,,2026-12-09 03:21:45.939027+00:00
-1641583780,2026-12-10 10:00:00+00:00,World - Asian Hockey League,Anyang Halla,Stars Kobe,moneyline,,1.1333,4.67,,,,2026-12-09 03:21:45.939027+00:00
-1641550154,2026-12-09 15:30:00+00:00,Russia - Junior Hockey League (MHL),Irbis Kazan,Dinamo Shinnik Bobruysk,moneyline,,1.3268,3.3,,,,2026-12-09 03:21:45.939027+00:00
-1641561878,2026-12-09 18:00:00+00:00,Sweden - Hockey Allsvenskan,Vasteras IK,BIK Karlskoga,moneyline,,2.05,1.7143,,,,2026-12-09 03:21:45.939027+00:00
-1641577191,2026-12-10 01:00:00+00:00,USA - American Hockey League,Iowa Wild,Milwaukee Admirals,moneyline,,2.32,1.6211,,,,2026-12-09 03:21:45.939027+00:00
-1641577191,2026-12-10 01:00:00+00:00,USA - American Hockey League,Iowa Wild,Milwaukee Admirals,spread,1.5,1.4831,2.49,,,,2026-12-09 03:21:45.939027+00:00
-1641577191,2026-12-10 01:00:00+00:00,USA - American Hockey League,Iowa Wild,Milwaukee Admirals,total,5.5,,,,2.1,1.6803,2026-12-09 03:21:45.939027+00:00
-1641718179,2026-12-12 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Shawinigan Cataractes,Victoriaville Tigres,moneyline,,2.35,1.6024,,,,2026-12-09 03:21:45.939027+00:00
-1641718179,2026-12-12 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Shawinigan Cataractes,Victoriaville Tigres,spread,1.5,1.5181,2.41,,,,2026-12-09 03:21:45.939027+00:00
-1641718179,2026-12-12 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Shawinigan Cataractes,Victoriaville Tigres,total,7.5,,,,2.19,1.625,2026-12-09 03:21:45.939027+00:00
-1641689046,2026-12-11 19:00:00+00:00,Germany - DEL 2,Memmingen Indians,Regensburg,moneyline,,1.7246,2.04,,,,2026-12-09 03:21:45.939027+00:00
-1641598408,2026-12-10 15:00:00+00:00,Russia - Vysshaya hokkeinaya Liga,CSK VVS Samara,Dizel Penza,moneyline,,2.07,1.6369,,,,2026-12-09 03:21:45.939027+00:00
-1641579927,2026-12-10 03:05:00+00:00,Canada - Western Hockey League,Spokane Chiefs,Calgary Hitmen,moneyline,,1.6135,2.33,,,,2026-12-09 03:21:45.939027+00:00
-1641579927,2026-12-10 03:05:00+00:00,Canada - Western Hockey League,Spokane Chiefs,Calgary Hitmen,spread,-1.5,2.48,1.4854,,,,2026-12-09 03:21:45.939027+00:00
-1641579927,2026-12-10 03:05:00+00:00,Canada - Western Hockey League,Spokane Chiefs,Calgary Hitmen,total,5.5,,,,1.565,2.3,2026-12-09 03:21:45.939027+00:00
-1641529988,2026-12-09 15:30:00+00:00,Russia - Junior Hockey League (MHL),MHC Spartak Max,Sakhalinskie Akuly,moneyline,,1.9615,1.8547,,,,2026-12-09 03:21:45.939027+00:00
-1641690708,2026-12-11 17:00:00+00:00,Slovakia - 1. Liga,HK Nove Zamky,HC TEBS Bratislava,moneyline,,1.5181,2.4,,,,2026-12-09 03:21:45.939027+00:00
-1641689035,2026-12-11 18:30:00+00:00,Germany - DEL 2,Landshut Cannibals,Weiden,moneyline,,1.4098,2.71,,,,2026-12-09 03:21:45.939027+00:00
-1641562034,2026-12-09 18:30:00+00:00,Germany - DEL,Adler Mannheim,EHC Munchen,moneyline,,1.7634,2.08,,,,2026-12-09 03:21:45.939027+00:00
-1641624594,2026-12-11 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Rouyn Noranda Huskies,Chicoutimi Sagueneens,moneyline,,1.5525,2.46,,,,2026-12-09 03:21:45.939027+00:00
-1641624594,2026-12-11 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Rouyn Noranda Huskies,Chicoutimi Sagueneens,spread,-1.5,2.37,1.5348,,,,2026-12-09 03:21:45.939027+00:00
-1641624594,2026-12-11 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Rouyn Noranda Huskies,Chicoutimi Sagueneens,total,5.5,,,,1.6536,2.14,2026-12-09 03:21:45.939027+00:00
-1641690245,2026-12-11 18:15:00+00:00,Austria - EHL,UPC Vienna Capitals,Black Wings Linz,moneyline,,2.09,1.7519,,,,2026-12-09 03:21:45.939027+00:00
-1641689026,2026-12-11 18:00:00+00:00,Sweden - HockeyEttan,Surahammar IF,IF Vallentuna,moneyline,,1.6289,2.19,,,,2026-12-09 03:21:45.939027+00:00
-1641561761,2026-12-09 18:00:00+00:00,Sweden - HockeyEttan,Sollentuna HC,Vasby IK HK,moneyline,,2.31,1.565,,,,2026-12-09 03:21:45.939027+00:00
-1641841033,2026-12-09 15:30:00+00:00,Russia - Junior Hockey League (MHL),Sputnik Almetievsk,JHC Molot,moneyline,,1.7576,2.09,,,,2026-12-09 03:21:45.939027+00:00
-1641561688,2026-12-09 16:30:00+00:00,Finland - SM Liiga,Kiekko-Espoo,HPK,moneyline,,1.6667,2.18,,,,2026-12-09 03:21:45.939027+00:00
-1641550153,2026-12-09 15:30:00+00:00,Russia - Vysshaya hokkeinaya Liga,Zvezda Moscow,Toros Neftekamsk,moneyline,,2.39,1.4717,,,,2026-12-09 03:21:45.939027+00:00
-1641624599,2026-12-11 00:05:00+00:00,Canada - Ontario Hockey League,Peterborough Petes,Oshawa Generals,moneyline,,1.339,3.23,,,,2026-12-09 03:21:45.939027+00:00
-1641624599,2026-12-11 00:05:00+00:00,Canada - Ontario Hockey League,Peterborough Petes,Oshawa Generals,spread,-1.5,1.813,1.9346,,,,2026-12-09 03:21:45.939027+00:00
-1641624599,2026-12-11 00:05:00+00:00,Canada - Ontario Hockey League,Peterborough Petes,Oshawa Generals,total,7.5,,,,2.34,1.5464,2026-12-09 03:21:45.939027+00:00
-1641561693,2026-12-09 16:30:00+00:00,Slovakia - 1. Liga,HK Gladiators Trnava,HK Spartak Dubnica,moneyline,,2.51,1.4762,,,,2026-12-09 03:21:45.939027+00:00
-1641883297,2026-12-10 16:00:00+00:00,Russia - Junior Hockey League (MHL),Akm-Junior,Red Mashine Yuniors,moneyline,,1.2024,4.34,,,,2026-12-09 03:21:45.939027+00:00
-1641577153,2026-12-09 18:00:00+00:00,Norway - 1st Division,Lorenskog IK,Comet,moneyline,,3.01,1.3322,,,,2026-12-09 03:21:45.939027+00:00
-1641644641,2026-12-11 16:00:00+00:00,Russia - Junior Hockey League (MHL),Krasnaya Mashina Atlant,Akademiya SKA Krasnogorsk,moneyline,,1.4405,2.79,,,,2026-12-09 03:21:45.939027+00:00
-1641689006,2026-12-11 17:00:00+00:00,Slovakia - 1. Liga,HK MSK Ziar nad Hronom,HC Detva,moneyline,,1.3165,3.08,,,,2026-12-09 03:21:45.939027+00:00
-1641550165,2026-12-09 16:00:00+00:00,Russia - Junior Hockey League (MHL),SKA-1946,Krasnaya Armiya,moneyline,,1.6757,2.21,,,,2026-12-09 03:21:45.939027+00:00
-1641624576,2026-12-10 23:00:00+00:00,Canada - Quebec Major Junior Hockey League,Cape Breton Eagles,Halifax Mooseheads,moneyline,,1.495,2.61,,,,2026-12-09 03:21:45.939027+00:00
-1641624576,2026-12-10 23:00:00+00:00,Canada - Quebec Major Junior Hockey League,Cape Breton Eagles,Halifax Mooseheads,spread,-1.5,2.19,1.625,,,,2026-12-09 03:21:45.939027+00:00
-1641624576,2026-12-10 23:00:00+00:00,Canada - Quebec Major Junior Hockey League,Cape Breton Eagles,Halifax Mooseheads,total,5.5,,,,1.6623,2.13,2026-12-09 03:21:45.939027+00:00
-1641717589,2026-12-12 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Rimouski Oceanic,Blainville-Boisbriand Armada,moneyline,,1.6061,2.34,,,,2026-12-09 03:21:45.939027+00:00
-1641717589,2026-12-12 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Rimouski Oceanic,Blainville-Boisbriand Armada,spread,-1.5,2.35,1.5405,,,,2026-12-09 03:21:45.939027+00:00
-1641717589,2026-12-12 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Rimouski Oceanic,Blainville-Boisbriand Armada,total,5.5,,,,1.6173,2.21,2026-12-09 03:21:45.939027+00:00
-1641624593,2026-12-11 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Gatineau Olympiques,Moncton Wildcats,moneyline,,1.5405,2.49,,,,2026-12-09 03:21:45.939027+00:00
-1641624593,2026-12-11 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Gatineau Olympiques,Moncton Wildcats,spread,-1.5,2.33,1.5525,,,,2026-12-09 03:21:45.939027+00:00
-1641624593,2026-12-11 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Gatineau Olympiques,Moncton Wildcats,total,5.5,,,,1.6211,2.2,2026-12-09 03:21:45.939027+00:00
-1641690235,2026-12-11 18:00:00+00:00,Sweden - HockeyEttan,Mariestads BOIS,Hanvikens SK,moneyline,,1.3571,2.9,,,,2026-12-09 03:21:45.939027+00:00
-1641583593,2026-12-10 03:00:00+00:00,USA - American Hockey League,Ontario Reign,San Jose Barracuda,moneyline,,1.7752,2.06,,,,2026-12-09 03:21:45.939027+00:00
-1641583593,2026-12-10 03:00:00+00:00,USA - American Hockey League,Ontario Reign,San Jose Barracuda,spread,-1.5,2.76,1.3953,,,,2026-12-09 03:21:45.939027+00:00
-1641583593,2026-12-10 03:00:00+00:00,USA - American Hockey League,Ontario Reign,San Jose Barracuda,total,5.5,,,,1.7519,2.0,2026-12-09 03:21:45.939027+00:00
-1641587802,2026-12-10 18:15:00+00:00,Austria - EHL,EC Red Bull Salzburg,HK Olimpija Ljubljana,moneyline,,1.7194,2.14,,,,2026-12-09 03:21:45.939027+00:00
-1641598414,2026-12-10 15:30:00+00:00,Russia - Junior Hockey League (MHL),Loko Yaroslavl,HC Taifun,moneyline,,1.1372,5.41,,,,2026-12-09 03:21:45.939027+00:00
-1641577078,2026-12-10 00:37:00+00:00,NHL,Dallas Stars,Toronto Maple Leafs,moneyline,,1.5587,2.6,,,,2026-12-09 03:21:45.939027+00:00
-1641577078,2026-12-10 00:37:00+00:00,NHL,Dallas Stars,Toronto Maple Leafs,spread,-1.5,2.41,1.6135,,,,2026-12-09 03:21:45.939027+00:00
-1641577078,2026-12-10 00:37:00+00:00,NHL,Dallas Stars,Toronto Maple Leafs,total,5.5,,,,1.8403,2.06,2026-12-09 03:21:45.939027+00:00
-1641689045,2026-12-11 19:00:00+00:00,Germany - DEL 2,Ravensburg Towerstars,Lausitzer Fuchse,moneyline,,1.6452,2.16,,,,2026-12-09 03:21:45.939027+00:00
-1641846067,2026-12-09 18:00:00+00:00,Sweden - HockeyEttan,Halmstad HF,Karlskrona HK,moneyline,,2.07,1.6993,,,,2026-12-09 03:21:45.939027+00:00
-1641587713,2026-12-10 12:00:00+00:00,Russia - Vysshaya hokkeinaya Liga,Dinamo-Altai Barnaul,HC Norilsk,moneyline,,2.12,1.6098,,,,2026-12-09 03:21:45.939027+00:00
-1641550152,2026-12-09 15:30:00+00:00,Russia - Vysshaya hokkeinaya Liga,HC Khimik Voskresensk,Izhstal Izhevsk,moneyline,,1.2558,3.14,,,,2026-12-09 03:21:45.939027+00:00
-1641577172,2026-12-10 00:00:00+00:00,Canada - Ontario Hockey League,Flint Firebirds,Saginaw Spirit,moneyline,,1.5051,2.58,,,,2026-12-09 03:21:45.939027+00:00
-1641577172,2026-12-10 00:00:00+00:00,Canada - Ontario Hockey League,Flint Firebirds,Saginaw Spirit,spread,-1.5,2.11,1.6757,,,,2026-12-09 03:21:45.939027+00:00
-1641577172,2026-12-10 00:00:00+00:00,Canada - Ontario Hockey League,Flint Firebirds,Saginaw Spirit,total,7.5,,,,2.13,1.6623,2026-12-09 03:21:45.939027+00:00
-1641561814,2026-12-09 16:00:00+00:00,Canada - Ontario Hockey League,Brampton Steelheads,Guelph Storm,moneyline,,4.26,1.2088,,,,2026-12-09 03:21:45.939027+00:00
-1641561814,2026-12-09 16:00:00+00:00,Canada - Ontario Hockey League,Brampton Steelheads,Guelph Storm,spread,1.5,2.36,1.5376,,,,2026-12-09 03:21:45.939027+00:00
-1641561814,2026-12-09 16:00:00+00:00,Canada - Ontario Hockey League,Brampton Steelheads,Guelph Storm,total,7.5,,,,2.22,1.6098,2026-12-09 03:21:45.939027+00:00
-1641561882,2026-12-09 18:00:00+00:00,Sweden - HockeyEttan,Kalix HC,Bodens HF,moneyline,,2.52,1.4739,,,,2026-12-09 03:21:45.939027+00:00
-1641718178,2026-12-12 00:00:00+00:00,USA - American Hockey League,Hamilton Hammers,Belleville Senators,moneyline,,2.06,1.7752,,,,2026-12-09 03:21:45.939027+00:00
-1641718178,2026-12-12 00:00:00+00:00,USA - American Hockey League,Hamilton Hammers,Belleville Senators,spread,1.5,1.3906,2.77,,,,2026-12-09 03:21:45.939027+00:00
-1641718178,2026-12-12 00:00:00+00:00,USA - American Hockey League,Hamilton Hammers,Belleville Senators,total,5.5,,,,1.9009,1.8403,2026-12-09 03:21:45.939027+00:00
-1641718220,2026-12-12 02:05:00+00:00,Canada - Western Hockey League,Kelowna Rockets,Vancouver Giants,moneyline,,2.12,1.7353,,,,2026-12-09 03:21:45.939027+00:00
-1641718220,2026-12-12 02:05:00+00:00,Canada - Western Hockey League,Kelowna Rockets,Vancouver Giants,spread,1.5,1.4274,2.65,,,,2026-12-09 03:21:45.939027+00:00
-1641718220,2026-12-12 02:05:00+00:00,Canada - Western Hockey League,Kelowna Rockets,Vancouver Giants,total,5.5,,,,1.625,2.19,2026-12-09 03:21:45.939027+00:00
-1641690701,2026-12-11 16:30:00+00:00,Finland - Mestis,Pyry,Tuto,moneyline,,2.69,1.4149,,,,2026-12-09 03:21:45.939027+00:00
-1641717604,2026-12-12 01:00:00+00:00,USA - American Hockey League,Texas Stars,Grand Rapids Griffins,moneyline,,2.54,1.5208,,,,2026-12-09 03:21:45.939027+00:00
-1641717604,2026-12-12 01:00:00+00:00,USA - American Hockey League,Texas Stars,Grand Rapids Griffins,spread,1.5,1.5814,2.27,,,,2026-12-09 03:21:45.939027+00:00
-1641717604,2026-12-12 01:00:00+00:00,USA - American Hockey League,Texas Stars,Grand Rapids Griffins,total,5.5,,,,1.7692,1.9804,2026-12-09 03:21:45.939027+00:00
-1641624595,2026-12-11 00:00:00+00:00,Canada - Ontario Hockey League,Niagara Icedogs,Brantford Bulldogs,moneyline,,2.89,1.4132,,,,2026-12-09 03:21:45.939027+00:00
-1641624595,2026-12-11 00:00:00+00:00,Canada - Ontario Hockey League,Niagara Icedogs,Brantford Bulldogs,spread,1.5,1.8,1.9434,,,,2026-12-09 03:21:45.939027+00:00
-1641624595,2026-12-11 00:00:00+00:00,Canada - Ontario Hockey League,Niagara Icedogs,Brantford Bulldogs,total,7.5,,,,2.32,1.5587,2026-12-09 03:21:45.939027+00:00
-1641577170,2026-12-10 00:00:00+00:00,USA - American Hockey League,Laval Rocket,Utica Comets,moneyline,,1.7874,2.04,,,,2026-12-09 03:21:45.939027+00:00
-1641577170,2026-12-10 00:00:00+00:00,USA - American Hockey League,Laval Rocket,Utica Comets,spread,-1.5,2.87,1.3663,,,,2026-12-09 03:21:45.939027+00:00
-1641577170,2026-12-10 00:00:00+00:00,USA - American Hockey League,Laval Rocket,Utica Comets,total,5.5,,,,2.07,1.7042,2026-12-09 03:21:45.939027+00:00
-1641643916,2026-12-11 13:30:00+00:00,Russia - Vysshaya hokkeinaya Liga,Chelmet Chelyabinsk,Yuzhny Ural Orsk,moneyline,,2.06,1.6494,,,,2026-12-09 03:21:45.939027+00:00
-1641689002,2026-12-11 18:00:00+00:00,Denmark - Metal Ligaen,SoenderjyskE Ishockey,Odense Bulldogs,moneyline,,1.8929,1.8475,,,,2026-12-09 03:21:45.939027+00:00
-1641598415,2026-12-10 15:30:00+00:00,Russia - Vysshaya hokkeinaya Liga,Neftyanik Almetyevsk,Kristall Saratov,moneyline,,1.3356,2.79,,,,2026-12-09 03:21:45.939027+00:00
-1641608550,2026-12-10 16:30:00+00:00,Finland - Mestis,Hermes,IPK,moneyline,,2.21,1.6135,,,,2026-12-09 03:21:45.939027+00:00
-1641689061,2026-12-11 19:30:00+00:00,Europe - Alps Hockey League,HC Gherdeina,HC Merano,moneyline,,1.6667,2.12,,,,2026-12-09 03:21:45.939027+00:00
-1641690698,2026-12-11 16:30:00+00:00,Slovakia - 1. Liga,HK 36 Skalica,HC Topolcany,moneyline,,1.2874,3.24,,,,2026-12-09 03:21:45.939027+00:00
-1641562036,2026-12-09 18:30:00+00:00,Germany - DEL,Eisbaren Berlin,Iserlohn Roosters,moneyline,,1.188,4.52,,,,2026-12-09 03:21:45.939027+00:00
-1641561762,2026-12-09 18:00:00+00:00,Sweden - Hockey Allsvenskan,Mora IK,AIK IF Stockholm,moneyline,,2.0,1.7576,,,,2026-12-09 03:21:45.939027+00:00
-1641561687,2026-12-09 16:30:00+00:00,Finland - SM Liiga,Mikkelin Jukurit,HIFK,moneyline,,1.8065,1.9901,,,,2026-12-09 03:21:45.939027+00:00
-1641690753,2026-12-11 18:30:00+00:00,Germany - DEL 2,Bietigheim Steelers,Wolfe Freiburg,moneyline,,1.4545,2.57,,,,2026-12-09 03:21:45.939027+00:00
-1641561877,2026-12-09 18:00:00+00:00,Sweden - HockeyEttan,Grastorps IK,Tyringe SoS,moneyline,,1.7092,2.06,,,,2026-12-09 03:21:45.939027+00:00
-1641561757,2026-12-09 18:00:00+00:00,Sweden - Hockey Allsvenskan,Almtuna IS,IK Oskarshamn,moneyline,,2.49,1.4854,,,,2026-12-09 03:21:45.939027+00:00
-1641717607,2026-12-12 01:00:00+00:00,Canada - Western Hockey League,Moose Jaw Warriors,Medicine Hat Tigers,moneyline,,3.75,1.2611,,,,2026-12-09 03:21:45.939027+00:00
-1641717607,2026-12-12 01:00:00+00:00,Canada - Western Hockey League,Moose Jaw Warriors,Medicine Hat Tigers,spread,1.5,2.16,1.6452,,,,2026-12-09 03:21:45.939027+00:00
-1641717607,2026-12-12 01:00:00+00:00,Canada - Western Hockey League,Moose Jaw Warriors,Medicine Hat Tigers,total,7.5,,,,2.19,1.625,2026-12-09 03:21:45.939027+00:00
-1641550160,2026-12-09 16:00:00+00:00,Russia - Vysshaya hokkeinaya Liga,HK Ryazan,Omskie Kryliya,moneyline,,2.23,1.5464,,,,2026-12-09 03:21:45.939027+00:00
-1641690733,2026-12-11 18:00:00+00:00,Sweden - HockeyEttan,Stromsbro IF,IF Sundsvall,moneyline,,3.19,1.2959,,,,2026-12-09 03:21:45.939027+00:00
-1641842848,2026-12-09 13:30:00+00:00,Russia - Junior Hockey League (MHL),Avto Yekaterinburg,Mamonty Yugry K. M.,moneyline,,1.4274,2.83,,,,2026-12-09 03:21:45.939027+00:00
-1641576993,2026-12-09 23:30:00+00:00,USA - American Hockey League,Hartford Wolf Pack,Springfield Thunderbirds,moneyline,,1.9524,1.8696,,,,2026-12-09 03:21:45.939027+00:00
-1641576993,2026-12-09 23:30:00+00:00,USA - American Hockey League,Hartford Wolf Pack,Springfield Thunderbirds,spread,1.5,1.3356,3.0,,,,2026-12-09 03:21:45.939027+00:00
-1641576993,2026-12-09 23:30:00+00:00,USA - American Hockey League,Hartford Wolf Pack,Springfield Thunderbirds,total,5.5,,,,1.9615,1.7812,2026-12-09 03:21:45.939027+00:00
-1641805445,2026-12-11 17:00:00+00:00,Czech Republic - 1. Liga,SC Kolin,HC Banik Sokolov,moneyline,,1.3448,3.19,,,,2026-12-09 03:21:45.939027+00:00
-1641583799,2026-12-10 12:00:00+00:00,Russia - Vysshaya hokkeinaya Liga,Metallurg Novokuznetsk,Sokol Krasnoyarsk,moneyline,,1.2294,3.29,,,,2026-12-09 03:21:45.939027+00:00
-1641689003,2026-12-11 18:00:00+00:00,Denmark - Metal Ligaen,Esbjerg Energy,Frederikshavn White Hawks,moneyline,,1.3584,2.89,,,,2026-12-09 03:21:45.939027+00:00
-1641690697,2026-12-11 16:30:00+00:00,Slovakia - 1. Liga,MHC Mountfield Martin,95 Povazska Bystrica,moneyline,,1.2137,3.75,,,,2026-12-09 03:21:45.939027+00:00
-1641562035,2026-12-09 18:30:00+00:00,Germany - DEL,Lowen Frankfurt,Augsburger Panther,moneyline,,2.34,1.6098,,,,2026-12-09 03:21:45.939027+00:00
-1641718186,2026-12-12 00:05:00+00:00,USA - American Hockey League,Lehigh Valley Phantoms,Hershey Bears,moneyline,,2.44,1.5618,,,,2026-12-09 03:21:45.939027+00:00
-1641718186,2026-12-12 00:05:00+00:00,USA - American Hockey League,Lehigh Valley Phantoms,Hershey Bears,spread,1.5,1.5405,2.36,,,,2026-12-09 03:21:45.939027+00:00
-1641718186,2026-12-12 00:05:00+00:00,USA - American Hockey League,Lehigh Valley Phantoms,Hershey Bears,total,5.5,,,,1.7937,1.9524,2026-12-09 03:21:45.939027+00:00
-1641690273,2026-12-11 19:00:00+00:00,British - Elite League,Belfast Giants,Cardiff Devils,moneyline,,1.4566,2.56,,,,2026-12-09 03:21:45.939027+00:00
-1641619040,2026-12-11 00:00:00+00:00,Canada - Ontario Hockey League,Barrie Colts,Owen Sound Attack,moneyline,,2.25,1.6536,,,,2026-12-09 03:21:45.939027+00:00
-1641619040,2026-12-11 00:00:00+00:00,Canada - Ontario Hockey League,Barrie Colts,Owen Sound Attack,spread,1.5,1.4854,2.48,,,,2026-12-09 03:21:45.939027+00:00
-1641619040,2026-12-11 00:00:00+00:00,Canada - Ontario Hockey League,Barrie Colts,Owen Sound Attack,total,5.5,,,,1.578,2.28,2026-12-09 03:21:45.939027+00:00
-1641583624,2026-12-09 16:30:00+00:00,Finland - SM Liiga,Assat,Kookoo,moneyline,,1.3344,3.14,,,,2026-12-09 03:21:45.939027+00:00
-1641690260,2026-12-11 18:45:00+00:00,Austria - EHL,HC Val Pusteria,EC KAC,moneyline,,1.6452,2.27,,,,2026-12-09 03:21:45.939027+00:00
-1641690736,2026-12-11 18:00:00+00:00,Sweden - HockeyEttan,HC Vita Hasten,Tranas AIF,moneyline,,1.6897,2.09,,,,2026-12-09 03:21:45.939027+00:00
-1641579951,2026-12-09 16:30:00+00:00,Finland - SM Liiga,Kalpa,TPS,moneyline,,1.6849,2.15,,,,2026-12-09 03:21:45.939027+00:00
-1641561759,2026-12-09 18:00:00+00:00,Sweden - HockeyEttan,Kungalvs,Nykopings SK,moneyline,,1.4219,2.67,,,,2026-12-09 03:21:45.939027+00:00
-1641624596,2026-12-11 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Baie-Comeau Drakkar,Quebec Remparts,moneyline,,4.62,1.1812,,,,2026-12-09 03:21:45.939027+00:00
-1641624596,2026-12-11 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Baie-Comeau Drakkar,Quebec Remparts,spread,1.5,2.42,1.5128,,,,2026-12-09 03:21:45.939027+00:00
-1641624596,2026-12-11 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Baie-Comeau Drakkar,Quebec Remparts,total,5.5,,,,1.625,2.19,2026-12-09 03:21:45.939027+00:00
-1641577176,2026-12-10 00:07:00+00:00,Canada - Ontario Hockey League,Sault Sainte Marie Greyhounds,Sudbury Wolves,moneyline,,1.7092,2.16,,,,2026-12-09 03:21:45.939027+00:00
-1641577176,2026-12-10 00:07:00+00:00,Canada - Ontario Hockey League,Sault Sainte Marie Greyhounds,Sudbury Wolves,spread,-1.5,2.55,1.463,,,,2026-12-09 03:21:45.939027+00:00
-1641577176,2026-12-10 00:07:00+00:00,Canada - Ontario Hockey League,Sault Sainte Marie Greyhounds,Sudbury Wolves,total,5.5,,,,1.4785,2.5,2026-12-09 03:21:45.939027+00:00
-1641583592,2026-12-10 03:00:00+00:00,USA - American Hockey League,Henderson Silver Knights,Bakersfield Condors,moneyline,,1.4367,2.8,,,,2026-12-09 03:21:45.939027+00:00
-1641583592,2026-12-10 03:00:00+00:00,USA - American Hockey League,Henderson Silver Knights,Bakersfield Condors,spread,-1.5,2.1,1.6803,,,,2026-12-09 03:21:45.939027+00:00
-1641583592,2026-12-10 03:00:00+00:00,USA - American Hockey League,Henderson Silver Knights,Bakersfield Condors,total,5.5,,,,1.7576,1.9901,2026-12-09 03:21:45.939027+00:00
-1641562028,2026-12-09 18:00:00+00:00,Sweden - HockeyEttan,Mjolby HC,Huddinge IK,moneyline,,1.4386,2.61,,,,2026-12-09 03:21:45.939027+00:00
-1641576997,2026-12-10 00:00:00+00:00,USA - American Hockey League,Charlotte Checkers,Wilkes-Barre/Scranton Penguins,moneyline,,1.7874,2.05,,,,2026-12-09 03:21:45.939027+00:00
-1641576997,2026-12-10 00:00:00+00:00,USA - American Hockey League,Charlotte Checkers,Wilkes-Barre/Scranton Penguins,spread,-1.5,2.77,1.3906,,,,2026-12-09 03:21:45.939027+00:00
-1641576997,2026-12-10 00:00:00+00:00,USA - American Hockey League,Charlotte Checkers,Wilkes-Barre/Scranton Penguins,total,5.5,,,,1.8696,1.8696,2026-12-09 03:21:45.939027+00:00
-1641598394,2026-12-10 13:30:00+00:00,Russia - Vysshaya hokkeinaya Liga,Gornyak-UGMK Verkhnyaya Pyshma,Magnitka Magnitogorsk,moneyline,,1.4016,2.57,,,,2026-12-09 03:21:45.939027+00:00
-1641583589,2026-12-10 02:37:00+00:00,NHL,Los Angeles Kings,San Jose Sharks,moneyline,,1.4902,2.81,,,,2026-12-09 03:21:45.939027+00:00
-1641583589,2026-12-10 02:37:00+00:00,NHL,Los Angeles Kings,San Jose Sharks,spread,-1.5,2.28,1.6944,,,,2026-12-09 03:21:45.939027+00:00
-1641583589,2026-12-10 02:37:00+00:00,NHL,Los Angeles Kings,San Jose Sharks,total,6.0,,,,1.8929,1.9804,2026-12-09 03:21:45.939027+00:00
-1641608542,2026-12-10 17:00:00+00:00,Europe - Hockey Tour,Finland,Czech Republic,moneyline,,1.8929,1.8929,,,,2026-12-09 03:21:45.939027+00:00
-1641598453,2026-12-10 18:30:00+00:00,Germany - DEL,Nurnberg Ice Tigers,ERC Ingolstadt,moneyline,,1.5882,2.38,,,,2026-12-09 03:21:45.939027+00:00
-1641608574,2026-12-10 18:45:00+00:00,Europe - Hockey Tour,Sweden,Switzerland,moneyline,,1.7299,2.09,,,,2026-12-09 03:21:45.939027+00:00
-1641561768,2026-12-09 18:30:00+00:00,Germany - DEL 2,Dresdner Eislowen,Starbulls Rosenheim,moneyline,,1.4808,2.5,,,,2026-12-09 03:21:45.939027+00:00
-1641561758,2026-12-09 18:00:00+00:00,Sweden - Hockey Allsvenskan,Sodertalje SK,Kalmar HC,moneyline,,1.7463,2.01,,,,2026-12-09 03:21:45.939027+00:00
-1641846041,2026-12-09 16:00:00+00:00,Russia - Vysshaya hokkeinaya Liga,HK Dinamo St. Petersburg,JHC Molot,moneyline,,2.21,1.5587,,,,2026-12-09 03:21:45.939027+00:00
-1641576947,2026-12-09 19:00:00+00:00,British - Elite League,Manchester Storm,Dundee Stars,moneyline,,1.211,3.77,,,,2026-12-09 03:21:45.939027+00:00
-1641690738,2026-12-11 18:00:00+00:00,Sweden - HockeyEttan,IF Troja-Ljungby,Vasterviks IK,moneyline,,1.4739,2.51,,,,2026-12-09 03:21:45.939027+00:00
-1641690252,2026-12-11 18:30:00+00:00,Germany - DEL,Grizzlys Wolfsburg,Straubing Tigers,moneyline,,1.9434,1.8696,,,,2026-12-09 03:21:45.939027+00:00
-1641690752,2026-12-11 18:30:00+00:00,Germany - DEL 2,Kassel Huskies,Dusseldorfer EG,moneyline,,1.7463,2.01,,,,2026-12-09 03:21:45.939027+00:00
-1641644415,2026-12-11 16:30:00+00:00,Finland - Mestis,JoKP,Roki,moneyline,,1.5376,2.36,,,,2026-12-09 03:21:45.939027+00:00
+1641577153,2026-12-09 18:00:00+00:00,Norway - 1st Division,Lorenskog IK,Comet,moneyline,,3.01,1.3322,,,,2026-12-09 03:51:28.674012+00:00
+1641690736,2026-12-11 18:00:00+00:00,Sweden - HockeyEttan,HC Vita Hasten,Tranas AIF,moneyline,,1.6897,2.09,,,,2026-12-09 03:51:28.674012+00:00
+1641562028,2026-12-09 18:00:00+00:00,Sweden - HockeyEttan,Mjolby HC,Huddinge IK,moneyline,,1.4386,2.61,,,,2026-12-09 03:51:28.674012+00:00
+1641561671,2026-12-09 16:00:00+00:00,Russia - Vysshaya hokkeinaya Liga,HC Akm Tula,Zauralye Kurgan,moneyline,,1.3717,2.66,,,,2026-12-09 03:51:28.674012+00:00
+1641690708,2026-12-11 17:00:00+00:00,Slovakia - 1. Liga,HK Nove Zamky,HC TEBS Bratislava,moneyline,,1.5181,2.4,,,,2026-12-09 03:51:28.674012+00:00
+1641561758,2026-12-09 18:00:00+00:00,Sweden - Hockey Allsvenskan,Sodertalje SK,Kalmar HC,moneyline,,1.7463,2.01,,,,2026-12-09 03:51:28.674012+00:00
+1641562035,2026-12-09 18:30:00+00:00,Germany - DEL,Lowen Frankfurt,Augsburger Panther,moneyline,,2.34,1.6098,,,,2026-12-09 03:51:28.674012+00:00
+1641624594,2026-12-11 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Rouyn Noranda Huskies,Chicoutimi Sagueneens,moneyline,,1.5525,2.46,,,,2026-12-09 03:51:28.674012+00:00
+1641624594,2026-12-11 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Rouyn Noranda Huskies,Chicoutimi Sagueneens,spread,-1.5,2.37,1.5348,,,,2026-12-09 03:51:28.674012+00:00
+1641624594,2026-12-11 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Rouyn Noranda Huskies,Chicoutimi Sagueneens,total,5.5,,,,1.6536,2.14,2026-12-09 03:51:28.674012+00:00
+1641624593,2026-12-11 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Gatineau Olympiques,Moncton Wildcats,moneyline,,1.5405,2.49,,,,2026-12-09 03:51:28.674012+00:00
+1641624593,2026-12-11 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Gatineau Olympiques,Moncton Wildcats,spread,-1.5,2.33,1.5525,,,,2026-12-09 03:51:28.674012+00:00
+1641624593,2026-12-11 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Gatineau Olympiques,Moncton Wildcats,total,5.5,,,,1.6211,2.2,2026-12-09 03:51:28.674012+00:00
+1641576997,2026-12-10 00:00:00+00:00,USA - American Hockey League,Charlotte Checkers,Wilkes-Barre/Scranton Penguins,moneyline,,1.7874,2.05,,,,2026-12-09 03:51:28.674012+00:00
+1641576997,2026-12-10 00:00:00+00:00,USA - American Hockey League,Charlotte Checkers,Wilkes-Barre/Scranton Penguins,spread,-1.5,2.77,1.3906,,,,2026-12-09 03:51:28.674012+00:00
+1641576997,2026-12-10 00:00:00+00:00,USA - American Hockey League,Charlotte Checkers,Wilkes-Barre/Scranton Penguins,total,5.5,,,,1.8696,1.8696,2026-12-09 03:51:28.674012+00:00
+1641561693,2026-12-09 16:30:00+00:00,Slovakia - 1. Liga,HK Gladiators Trnava,HK Spartak Dubnica,moneyline,,2.51,1.4762,,,,2026-12-09 03:51:28.674012+00:00
+1641690698,2026-12-11 16:30:00+00:00,Slovakia - 1. Liga,HK 36 Skalica,HC Topolcany,moneyline,,1.2874,3.24,,,,2026-12-09 03:51:28.674012+00:00
+1641583740,2026-12-09 16:30:00+00:00,Finland - SM Liiga,Pelicans,Ilves,moneyline,,2.78,1.4202,,,,2026-12-09 03:51:28.674012+00:00
+1641583592,2026-12-10 03:00:00+00:00,USA - American Hockey League,Henderson Silver Knights,Bakersfield Condors,moneyline,,1.4367,2.8,,,,2026-12-09 03:51:28.674012+00:00
+1641583592,2026-12-10 03:00:00+00:00,USA - American Hockey League,Henderson Silver Knights,Bakersfield Condors,spread,-1.5,2.1,1.6803,,,,2026-12-09 03:51:28.674012+00:00
+1641583592,2026-12-10 03:00:00+00:00,USA - American Hockey League,Henderson Silver Knights,Bakersfield Condors,total,5.5,,,,1.7576,1.9901,2026-12-09 03:51:28.674012+00:00
+1641883297,2026-12-10 16:00:00+00:00,Russia - Junior Hockey League (MHL),Akm-Junior,Red Mashine Yuniors,moneyline,,1.2024,4.34,,,,2026-12-09 03:51:28.674012+00:00
+1641583593,2026-12-10 03:00:00+00:00,USA - American Hockey League,Ontario Reign,San Jose Barracuda,moneyline,,1.7752,2.06,,,,2026-12-09 03:51:28.674012+00:00
+1641583593,2026-12-10 03:00:00+00:00,USA - American Hockey League,Ontario Reign,San Jose Barracuda,spread,-1.5,2.76,1.3953,,,,2026-12-09 03:51:28.674012+00:00
+1641583593,2026-12-10 03:00:00+00:00,USA - American Hockey League,Ontario Reign,San Jose Barracuda,total,5.5,,,,1.7519,2.0,2026-12-09 03:51:28.674012+00:00
+1641561814,2026-12-09 16:00:00+00:00,Canada - Ontario Hockey League,Brampton Steelheads,Guelph Storm,moneyline,,4.26,1.2088,,,,2026-12-09 03:51:28.674012+00:00
+1641561814,2026-12-09 16:00:00+00:00,Canada - Ontario Hockey League,Brampton Steelheads,Guelph Storm,spread,1.5,2.36,1.5376,,,,2026-12-09 03:51:28.674012+00:00
+1641561814,2026-12-09 16:00:00+00:00,Canada - Ontario Hockey League,Brampton Steelheads,Guelph Storm,total,7.5,,,,2.22,1.6098,2026-12-09 03:51:28.674012+00:00
+1641690701,2026-12-11 16:30:00+00:00,Finland - Mestis,Pyry,Tuto,moneyline,,2.69,1.4149,,,,2026-12-09 03:51:28.674012+00:00
+1641561768,2026-12-09 18:30:00+00:00,Germany - DEL 2,Dresdner Eislowen,Starbulls Rosenheim,moneyline,,1.4808,2.5,,,,2026-12-09 03:51:28.674012+00:00
+1641561675,2026-12-09 16:00:00+00:00,Russia - Junior Hockey League (MHL),MHK Krylia Sovetov,Amurskie Tigry Khabarovsk,moneyline,,3.34,1.3185,,,,2026-12-09 03:51:28.674012+00:00
+1641713774,2026-12-12 03:00:00+00:00,Canada - Western Hockey League,Wenatchee Wild,Seattle Thunderbirds,moneyline,,2.62,1.4902,,,,2026-12-09 03:51:28.674012+00:00
+1641713774,2026-12-12 03:00:00+00:00,Canada - Western Hockey League,Wenatchee Wild,Seattle Thunderbirds,spread,1.5,1.6173,2.2,,,,2026-12-09 03:51:28.674012+00:00
+1641713774,2026-12-12 03:00:00+00:00,Canada - Western Hockey League,Wenatchee Wild,Seattle Thunderbirds,total,5.5,,,,1.7194,2.04,2026-12-09 03:51:28.674012+00:00
+1641598394,2026-12-10 13:30:00+00:00,Russia - Vysshaya hokkeinaya Liga,Gornyak-UGMK Verkhnyaya Pyshma,Magnitka Magnitogorsk,moneyline,,1.4016,2.57,,,,2026-12-09 03:51:28.674012+00:00
+1641577176,2026-12-10 00:07:00+00:00,Canada - Ontario Hockey League,Sault Sainte Marie Greyhounds,Sudbury Wolves,moneyline,,1.7092,2.16,,,,2026-12-09 03:51:28.674012+00:00
+1641577176,2026-12-10 00:07:00+00:00,Canada - Ontario Hockey League,Sault Sainte Marie Greyhounds,Sudbury Wolves,spread,-1.5,2.55,1.463,,,,2026-12-09 03:51:28.674012+00:00
+1641577176,2026-12-10 00:07:00+00:00,Canada - Ontario Hockey League,Sault Sainte Marie Greyhounds,Sudbury Wolves,total,5.5,,,,1.4785,2.5,2026-12-09 03:51:28.674012+00:00
+1641624598,2026-12-11 00:05:00+00:00,Canada - Ontario Hockey League,Windsor Spitfires,Ottawa 67s,moneyline,,1.4831,2.64,,,,2026-12-09 03:51:28.674012+00:00
+1641624598,2026-12-11 00:05:00+00:00,Canada - Ontario Hockey League,Windsor Spitfires,Ottawa 67s,spread,-1.5,2.14,1.6536,,,,2026-12-09 03:51:28.674012+00:00
+1641624598,2026-12-11 00:05:00+00:00,Canada - Ontario Hockey League,Windsor Spitfires,Ottawa 67s,total,5.5,,,,1.5376,2.36,2026-12-09 03:51:28.674012+00:00
+1641577078,2026-12-10 00:37:00+00:00,NHL,Dallas Stars,Toronto Maple Leafs,moneyline,,1.5587,2.6,,,,2026-12-09 03:51:28.674012+00:00
+1641577078,2026-12-10 00:37:00+00:00,NHL,Dallas Stars,Toronto Maple Leafs,spread,-1.5,2.41,1.6135,,,,2026-12-09 03:51:28.674012+00:00
+1641577078,2026-12-10 00:37:00+00:00,NHL,Dallas Stars,Toronto Maple Leafs,total,5.5,,,,1.8403,2.06,2026-12-09 03:51:28.674012+00:00
+1641550153,2026-12-09 15:30:00+00:00,Russia - Vysshaya hokkeinaya Liga,Zvezda Moscow,Toros Neftekamsk,moneyline,,2.39,1.4717,,,,2026-12-09 03:51:28.674012+00:00
+1641718186,2026-12-12 00:05:00+00:00,USA - American Hockey League,Lehigh Valley Phantoms,Hershey Bears,moneyline,,2.44,1.5618,,,,2026-12-09 03:51:28.674012+00:00
+1641718186,2026-12-12 00:05:00+00:00,USA - American Hockey League,Lehigh Valley Phantoms,Hershey Bears,spread,1.5,1.5405,2.36,,,,2026-12-09 03:51:28.674012+00:00
+1641718186,2026-12-12 00:05:00+00:00,USA - American Hockey League,Lehigh Valley Phantoms,Hershey Bears,total,5.5,,,,1.7937,1.9524,2026-12-09 03:51:28.674012+00:00
+1641561757,2026-12-09 18:00:00+00:00,Sweden - Hockey Allsvenskan,Almtuna IS,IK Oskarshamn,moneyline,,2.49,1.4854,,,,2026-12-09 03:51:28.674012+00:00
+1641624599,2026-12-11 00:05:00+00:00,Canada - Ontario Hockey League,Peterborough Petes,Oshawa Generals,moneyline,,1.339,3.23,,,,2026-12-09 03:51:28.674012+00:00
+1641624599,2026-12-11 00:05:00+00:00,Canada - Ontario Hockey League,Peterborough Petes,Oshawa Generals,spread,-1.5,1.813,1.9346,,,,2026-12-09 03:51:28.674012+00:00
+1641624599,2026-12-11 00:05:00+00:00,Canada - Ontario Hockey League,Peterborough Petes,Oshawa Generals,total,7.5,,,,2.34,1.5464,2026-12-09 03:51:28.674012+00:00
+1641644641,2026-12-11 16:00:00+00:00,Russia - Junior Hockey League (MHL),Krasnaya Mashina Atlant,Akademiya SKA Krasnogorsk,moneyline,,1.4405,2.79,,,,2026-12-09 03:51:28.674012+00:00
+1641583780,2026-12-10 10:00:00+00:00,World - Asian Hockey League,Anyang Halla,Stars Kobe,moneyline,,1.1333,4.67,,,,2026-12-09 03:51:28.674012+00:00
+1641577065,2026-12-10 00:00:00+00:00,USA - American Hockey League,Toronto Marlies,Cleveland Monsters,moneyline,,1.6579,2.24,,,,2026-12-09 03:51:28.674012+00:00
+1641577065,2026-12-10 00:00:00+00:00,USA - American Hockey League,Toronto Marlies,Cleveland Monsters,spread,-1.5,2.48,1.4878,,,,2026-12-09 03:51:28.674012+00:00
+1641577065,2026-12-10 00:00:00+00:00,USA - American Hockey League,Toronto Marlies,Cleveland Monsters,total,5.5,,,,1.7353,2.02,2026-12-09 03:51:28.674012+00:00
+1641561878,2026-12-09 18:00:00+00:00,Sweden - Hockey Allsvenskan,Vasteras IK,BIK Karlskoga,moneyline,,2.05,1.7143,,,,2026-12-09 03:51:28.674012+00:00
+1641690252,2026-12-11 18:30:00+00:00,Germany - DEL,Grizzlys Wolfsburg,Straubing Tigers,moneyline,,1.9434,1.8696,,,,2026-12-09 03:51:28.674012+00:00
+1641718176,2026-12-12 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Drummondville Voltigeurs,Sherbrooke Phoenix,moneyline,,2.14,1.7246,,,,2026-12-09 03:51:28.674012+00:00
+1641718176,2026-12-12 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Drummondville Voltigeurs,Sherbrooke Phoenix,spread,1.5,1.4505,2.58,,,,2026-12-09 03:51:28.674012+00:00
+1641718176,2026-12-12 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Drummondville Voltigeurs,Sherbrooke Phoenix,total,5.5,,,,1.4808,2.5,2026-12-09 03:51:28.674012+00:00
+1641619040,2026-12-11 00:00:00+00:00,Canada - Ontario Hockey League,Barrie Colts,Owen Sound Attack,moneyline,,2.25,1.6536,,,,2026-12-09 03:51:28.674012+00:00
+1641619040,2026-12-11 00:00:00+00:00,Canada - Ontario Hockey League,Barrie Colts,Owen Sound Attack,spread,1.5,1.4854,2.48,,,,2026-12-09 03:51:28.674012+00:00
+1641619040,2026-12-11 00:00:00+00:00,Canada - Ontario Hockey League,Barrie Colts,Owen Sound Attack,total,5.5,,,,1.578,2.28,2026-12-09 03:51:28.674012+00:00
+1641690235,2026-12-11 18:00:00+00:00,Sweden - HockeyEttan,Mariestads BOIS,Hanvikens SK,moneyline,,1.3571,2.9,,,,2026-12-09 03:51:28.674012+00:00
+1641717589,2026-12-12 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Rimouski Oceanic,Blainville-Boisbriand Armada,moneyline,,1.6061,2.34,,,,2026-12-09 03:51:28.674012+00:00
+1641717589,2026-12-12 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Rimouski Oceanic,Blainville-Boisbriand Armada,spread,-1.5,2.35,1.5405,,,,2026-12-09 03:51:28.674012+00:00
+1641717589,2026-12-12 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Rimouski Oceanic,Blainville-Boisbriand Armada,total,5.5,,,,1.6173,2.21,2026-12-09 03:51:28.674012+00:00
+1641587713,2026-12-10 12:00:00+00:00,Russia - Vysshaya hokkeinaya Liga,Dinamo-Altai Barnaul,HC Norilsk,moneyline,,2.12,1.6098,,,,2026-12-09 03:51:28.674012+00:00
+1641598415,2026-12-10 15:30:00+00:00,Russia - Vysshaya hokkeinaya Liga,Neftyanik Almetyevsk,Kristall Saratov,moneyline,,1.3356,2.79,,,,2026-12-09 03:51:28.674012+00:00
+1641690734,2026-12-11 18:00:00+00:00,Sweden - Hockey Allsvenskan,Leksands IF,Ostersunds IK,moneyline,,1.3236,3.05,,,,2026-12-09 03:51:28.674012+00:00
+1641690260,2026-12-11 18:45:00+00:00,Austria - EHL,HC Val Pusteria,EC KAC,moneyline,,1.6452,2.27,,,,2026-12-09 03:51:28.674012+00:00
+1641577172,2026-12-10 00:00:00+00:00,Canada - Ontario Hockey League,Flint Firebirds,Saginaw Spirit,moneyline,,1.5051,2.58,,,,2026-12-09 03:51:28.674012+00:00
+1641577172,2026-12-10 00:00:00+00:00,Canada - Ontario Hockey League,Flint Firebirds,Saginaw Spirit,spread,-1.5,2.11,1.6757,,,,2026-12-09 03:51:28.674012+00:00
+1641577172,2026-12-10 00:00:00+00:00,Canada - Ontario Hockey League,Flint Firebirds,Saginaw Spirit,total,7.5,,,,2.13,1.6623,2026-12-09 03:51:28.674012+00:00
+1641579951,2026-12-09 16:30:00+00:00,Finland - SM Liiga,Kalpa,TPS,moneyline,,1.6849,2.15,,,,2026-12-09 03:51:28.674012+00:00
+1641689035,2026-12-11 18:30:00+00:00,Germany - DEL 2,Landshut Cannibals,Weiden,moneyline,,1.4098,2.71,,,,2026-12-09 03:51:28.674012+00:00
+1641550152,2026-12-09 15:30:00+00:00,Russia - Vysshaya hokkeinaya Liga,HC Khimik Voskresensk,Izhstal Izhevsk,moneyline,,1.2558,3.14,,,,2026-12-09 03:51:28.674012+00:00
+1641717607,2026-12-12 01:00:00+00:00,Canada - Western Hockey League,Moose Jaw Warriors,Medicine Hat Tigers,moneyline,,3.75,1.2611,,,,2026-12-09 03:51:28.674012+00:00
+1641717607,2026-12-12 01:00:00+00:00,Canada - Western Hockey League,Moose Jaw Warriors,Medicine Hat Tigers,spread,1.5,2.16,1.6452,,,,2026-12-09 03:51:28.674012+00:00
+1641717607,2026-12-12 01:00:00+00:00,Canada - Western Hockey League,Moose Jaw Warriors,Medicine Hat Tigers,total,7.5,,,,2.19,1.625,2026-12-09 03:51:28.674012+00:00
+1641846040,2026-12-09 16:00:00+00:00,Russia - Vysshaya hokkeinaya Liga,Kaluga,Rubin Tyumen,moneyline,,1.6173,2.1,,,,2026-12-09 03:51:28.674012+00:00
+1641529988,2026-12-09 15:30:00+00:00,Russia - Junior Hockey League (MHL),MHC Spartak Max,Sakhalinskie Akuly,moneyline,,1.9615,1.8547,,,,2026-12-09 03:51:28.674012+00:00
+1641550160,2026-12-09 16:00:00+00:00,Russia - Vysshaya hokkeinaya Liga,HK Ryazan,Omskie Kryliya,moneyline,,2.23,1.5464,,,,2026-12-09 03:51:28.674012+00:00
+1641576993,2026-12-09 23:30:00+00:00,USA - American Hockey League,Hartford Wolf Pack,Springfield Thunderbirds,moneyline,,1.9524,1.8696,,,,2026-12-09 03:51:28.674012+00:00
+1641576993,2026-12-09 23:30:00+00:00,USA - American Hockey League,Hartford Wolf Pack,Springfield Thunderbirds,spread,1.5,1.3356,3.0,,,,2026-12-09 03:51:28.674012+00:00
+1641576993,2026-12-09 23:30:00+00:00,USA - American Hockey League,Hartford Wolf Pack,Springfield Thunderbirds,total,5.5,,,,1.9615,1.7812,2026-12-09 03:51:28.674012+00:00
+1641608574,2026-12-10 18:45:00+00:00,Europe - Hockey Tour,Sweden,Switzerland,moneyline,,1.7299,2.09,,,,2026-12-09 03:51:28.674012+00:00
+1641718179,2026-12-12 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Shawinigan Cataractes,Victoriaville Tigres,moneyline,,2.35,1.6024,,,,2026-12-09 03:51:28.674012+00:00
+1641718179,2026-12-12 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Shawinigan Cataractes,Victoriaville Tigres,spread,1.5,1.5181,2.41,,,,2026-12-09 03:51:28.674012+00:00
+1641718179,2026-12-12 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Shawinigan Cataractes,Victoriaville Tigres,total,7.5,,,,2.19,1.625,2026-12-09 03:51:28.674012+00:00
+1641583624,2026-12-09 16:30:00+00:00,Finland - SM Liiga,Assat,Kookoo,moneyline,,1.3344,3.14,,,,2026-12-09 03:51:28.674012+00:00
+1641576947,2026-12-09 19:00:00+00:00,British - Elite League,Manchester Storm,Dundee Stars,moneyline,,1.211,3.77,,,,2026-12-09 03:51:28.674012+00:00
+1641689002,2026-12-11 18:00:00+00:00,Denmark - Metal Ligaen,SoenderjyskE Ishockey,Odense Bulldogs,moneyline,,1.8929,1.8475,,,,2026-12-09 03:51:28.674012+00:00
+1641846041,2026-12-09 16:00:00+00:00,Russia - Vysshaya hokkeinaya Liga,HK Dinamo St. Petersburg,JHC Molot,moneyline,,2.21,1.5587,,,,2026-12-09 03:51:28.674012+00:00
+1641550154,2026-12-09 15:30:00+00:00,Russia - Junior Hockey League (MHL),Irbis Kazan,Dinamo Shinnik Bobruysk,moneyline,,1.3268,3.3,,,,2026-12-09 03:51:28.674012+00:00
+1641562036,2026-12-09 18:30:00+00:00,Germany - DEL,Eisbaren Berlin,Iserlohn Roosters,moneyline,,1.188,4.52,,,,2026-12-09 03:51:28.674012+00:00
+1641561687,2026-12-09 16:30:00+00:00,Finland - SM Liiga,Mikkelin Jukurit,HIFK,moneyline,,1.8065,1.9901,,,,2026-12-09 03:51:28.674012+00:00
+1641624595,2026-12-11 00:00:00+00:00,Canada - Ontario Hockey League,Niagara Icedogs,Brantford Bulldogs,moneyline,,2.89,1.4132,,,,2026-12-09 03:51:28.674012+00:00
+1641624595,2026-12-11 00:00:00+00:00,Canada - Ontario Hockey League,Niagara Icedogs,Brantford Bulldogs,spread,1.5,1.8,1.9434,,,,2026-12-09 03:51:28.674012+00:00
+1641624595,2026-12-11 00:00:00+00:00,Canada - Ontario Hockey League,Niagara Icedogs,Brantford Bulldogs,total,7.5,,,,2.32,1.5587,2026-12-09 03:51:28.674012+00:00
+1641583799,2026-12-10 12:00:00+00:00,Russia - Vysshaya hokkeinaya Liga,Metallurg Novokuznetsk,Sokol Krasnoyarsk,moneyline,,1.2294,3.29,,,,2026-12-09 03:51:28.674012+00:00
+1641842848,2026-12-09 13:30:00+00:00,Russia - Junior Hockey League (MHL),Avto Yekaterinburg,Mamonty Yugry K. M.,moneyline,,1.4274,2.83,,,,2026-12-09 03:51:28.674012+00:00
+1641690733,2026-12-11 18:00:00+00:00,Sweden - HockeyEttan,Stromsbro IF,IF Sundsvall,moneyline,,3.19,1.2959,,,,2026-12-09 03:51:28.674012+00:00
+1641689025,2026-12-11 18:00:00+00:00,Sweden - HockeyEttan,Norrtalje,Hudiksvalls HC,moneyline,,7.32,1.044,,,,2026-12-09 03:51:28.674012+00:00
+1641690273,2026-12-11 19:00:00+00:00,British - Elite League,Belfast Giants,Cardiff Devils,moneyline,,1.4566,2.56,,,,2026-12-09 03:51:28.674012+00:00
+1641690738,2026-12-11 18:00:00+00:00,Sweden - HockeyEttan,IF Troja-Ljungby,Vasterviks IK,moneyline,,1.4739,2.51,,,,2026-12-09 03:51:28.674012+00:00
+1641690245,2026-12-11 18:15:00+00:00,Austria - EHL,UPC Vienna Capitals,Black Wings Linz,moneyline,,2.09,1.7519,,,,2026-12-09 03:51:28.674012+00:00
+1641689003,2026-12-11 18:00:00+00:00,Denmark - Metal Ligaen,Esbjerg Energy,Frederikshavn White Hawks,moneyline,,1.3584,2.89,,,,2026-12-09 03:51:28.674012+00:00
+1641562034,2026-12-09 18:30:00+00:00,Germany - DEL,Adler Mannheim,EHC Munchen,moneyline,,1.7634,2.08,,,,2026-12-09 03:51:28.674012+00:00
+1641631014,2026-12-11 00:00:00+00:00,Canada - Ontario Hockey League,North Bay Battalion,Kingston Frontenacs,moneyline,,1.9615,1.8621,,,,2026-12-09 03:51:28.674012+00:00
+1641631014,2026-12-11 00:00:00+00:00,Canada - Ontario Hockey League,North Bay Battalion,Kingston Frontenacs,spread,1.5,1.3906,2.78,,,,2026-12-09 03:51:28.674012+00:00
+1641631014,2026-12-11 00:00:00+00:00,Canada - Ontario Hockey League,North Bay Battalion,Kingston Frontenacs,total,7.5,,,,2.29,1.5714,2026-12-09 03:51:28.674012+00:00
+1641561688,2026-12-09 16:30:00+00:00,Finland - SM Liiga,Kiekko-Espoo,HPK,moneyline,,1.6667,2.18,,,,2026-12-09 03:51:28.674012+00:00
+1641718178,2026-12-12 00:00:00+00:00,USA - American Hockey League,Hamilton Hammers,Belleville Senators,moneyline,,2.06,1.7752,,,,2026-12-09 03:51:28.674012+00:00
+1641718178,2026-12-12 00:00:00+00:00,USA - American Hockey League,Hamilton Hammers,Belleville Senators,spread,1.5,1.3906,2.77,,,,2026-12-09 03:51:28.674012+00:00
+1641718178,2026-12-12 00:00:00+00:00,USA - American Hockey League,Hamilton Hammers,Belleville Senators,total,5.5,,,,1.9009,1.8403,2026-12-09 03:51:28.674012+00:00
+1641598453,2026-12-10 18:30:00+00:00,Germany - DEL,Nurnberg Ice Tigers,ERC Ingolstadt,moneyline,,1.5882,2.38,,,,2026-12-09 03:51:28.674012+00:00
+1641598408,2026-12-10 15:00:00+00:00,Russia - Vysshaya hokkeinaya Liga,CSK VVS Samara,Dizel Penza,moneyline,,2.07,1.6369,,,,2026-12-09 03:51:28.674012+00:00
+1641846067,2026-12-09 18:00:00+00:00,Sweden - HockeyEttan,Halmstad HF,Karlskrona HK,moneyline,,2.07,1.6993,,,,2026-12-09 03:51:28.674012+00:00
+1641805445,2026-12-11 17:00:00+00:00,Czech Republic - 1. Liga,SC Kolin,HC Banik Sokolov,moneyline,,1.3448,3.19,,,,2026-12-09 03:51:28.674012+00:00
+1641689006,2026-12-11 17:00:00+00:00,Slovakia - 1. Liga,HK MSK Ziar nad Hronom,HC Detva,moneyline,,1.3165,3.08,,,,2026-12-09 03:51:28.674012+00:00
+1641841033,2026-12-09 15:30:00+00:00,Russia - Junior Hockey League (MHL),Sputnik Almetievsk,JHC Molot,moneyline,,1.7576,2.09,,,,2026-12-09 03:51:28.674012+00:00
+1641561821,2026-12-09 16:30:00+00:00,Finland - SM Liiga,Jokerit,Oulun Karpat,moneyline,,1.813,1.9804,,,,2026-12-09 03:51:28.674012+00:00
+1641577170,2026-12-10 00:00:00+00:00,USA - American Hockey League,Laval Rocket,Utica Comets,moneyline,,1.7874,2.04,,,,2026-12-09 03:51:28.674012+00:00
+1641577170,2026-12-10 00:00:00+00:00,USA - American Hockey League,Laval Rocket,Utica Comets,spread,-1.5,2.87,1.3663,,,,2026-12-09 03:51:28.674012+00:00
+1641577170,2026-12-10 00:00:00+00:00,USA - American Hockey League,Laval Rocket,Utica Comets,total,5.5,,,,2.07,1.7042,2026-12-09 03:51:28.674012+00:00
+1641608550,2026-12-10 16:30:00+00:00,Finland - Mestis,Hermes,IPK,moneyline,,2.21,1.6135,,,,2026-12-09 03:51:28.674012+00:00
+1641561762,2026-12-09 18:00:00+00:00,Sweden - Hockey Allsvenskan,Mora IK,AIK IF Stockholm,moneyline,,2.0,1.7576,,,,2026-12-09 03:51:28.674012+00:00
+1641624576,2026-12-10 23:00:00+00:00,Canada - Quebec Major Junior Hockey League,Cape Breton Eagles,Halifax Mooseheads,moneyline,,1.495,2.61,,,,2026-12-09 03:51:28.674012+00:00
+1641624576,2026-12-10 23:00:00+00:00,Canada - Quebec Major Junior Hockey League,Cape Breton Eagles,Halifax Mooseheads,spread,-1.5,2.19,1.625,,,,2026-12-09 03:51:28.674012+00:00
+1641624576,2026-12-10 23:00:00+00:00,Canada - Quebec Major Junior Hockey League,Cape Breton Eagles,Halifax Mooseheads,total,5.5,,,,1.6623,2.13,2026-12-09 03:51:28.674012+00:00
+1641643916,2026-12-11 13:30:00+00:00,Russia - Vysshaya hokkeinaya Liga,Chelmet Chelyabinsk,Yuzhny Ural Orsk,moneyline,,2.06,1.6494,,,,2026-12-09 03:51:28.674012+00:00
+1641577191,2026-12-10 01:00:00+00:00,USA - American Hockey League,Iowa Wild,Milwaukee Admirals,moneyline,,2.32,1.6211,,,,2026-12-09 03:51:28.674012+00:00
+1641577191,2026-12-10 01:00:00+00:00,USA - American Hockey League,Iowa Wild,Milwaukee Admirals,spread,1.5,1.4831,2.49,,,,2026-12-09 03:51:28.674012+00:00
+1641577191,2026-12-10 01:00:00+00:00,USA - American Hockey League,Iowa Wild,Milwaukee Admirals,total,5.5,,,,2.1,1.6803,2026-12-09 03:51:28.674012+00:00
+1641583589,2026-12-10 02:37:00+00:00,NHL,Los Angeles Kings,San Jose Sharks,moneyline,,1.4717,2.88,,,,2026-12-09 03:51:28.674012+00:00
+1641583589,2026-12-10 02:37:00+00:00,NHL,Los Angeles Kings,San Jose Sharks,spread,-1.5,2.23,1.7194,,,,2026-12-09 03:51:28.674012+00:00
+1641583589,2026-12-10 02:37:00+00:00,NHL,Los Angeles Kings,San Jose Sharks,total,6.0,,,,1.8929,1.9804,2026-12-09 03:51:28.674012+00:00
+1641689061,2026-12-11 19:30:00+00:00,Europe - Alps Hockey League,HC Gherdeina,HC Merano,moneyline,,1.6667,2.12,,,,2026-12-09 03:51:28.674012+00:00
+1641644415,2026-12-11 16:30:00+00:00,Finland - Mestis,JoKP,Roki,moneyline,,1.5376,2.36,,,,2026-12-09 03:51:28.674012+00:00
+1641576998,2026-12-10 00:07:00+00:00,NHL,New Jersey Devils,Detroit Red Wings,moneyline,,1.4717,2.88,,,,2026-12-09 03:51:28.674012+00:00
+1641576998,2026-12-10 00:07:00+00:00,NHL,New Jersey Devils,Detroit Red Wings,spread,-1.5,2.19,1.7299,,,,2026-12-09 03:51:28.674012+00:00
+1641576998,2026-12-10 00:07:00+00:00,NHL,New Jersey Devils,Detroit Red Wings,total,6.0,,,,1.9524,1.9346,2026-12-09 03:51:28.674012+00:00
+1641579927,2026-12-10 03:05:00+00:00,Canada - Western Hockey League,Spokane Chiefs,Calgary Hitmen,moneyline,,1.6135,2.33,,,,2026-12-09 03:51:28.674012+00:00
+1641579927,2026-12-10 03:05:00+00:00,Canada - Western Hockey League,Spokane Chiefs,Calgary Hitmen,spread,-1.5,2.48,1.4854,,,,2026-12-09 03:51:28.674012+00:00
+1641579927,2026-12-10 03:05:00+00:00,Canada - Western Hockey League,Spokane Chiefs,Calgary Hitmen,total,5.5,,,,1.565,2.3,2026-12-09 03:51:28.674012+00:00
+1641624596,2026-12-11 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Baie-Comeau Drakkar,Quebec Remparts,moneyline,,4.62,1.1812,,,,2026-12-09 03:51:28.674012+00:00
+1641624596,2026-12-11 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Baie-Comeau Drakkar,Quebec Remparts,spread,1.5,2.42,1.5128,,,,2026-12-09 03:51:28.674012+00:00
+1641624596,2026-12-11 00:00:00+00:00,Canada - Quebec Major Junior Hockey League,Baie-Comeau Drakkar,Quebec Remparts,total,5.5,,,,1.625,2.19,2026-12-09 03:51:28.674012+00:00
+1641561761,2026-12-09 18:00:00+00:00,Sweden - HockeyEttan,Sollentuna HC,Vasby IK HK,moneyline,,2.31,1.565,,,,2026-12-09 03:51:28.674012+00:00
+1641690753,2026-12-11 18:30:00+00:00,Germany - DEL 2,Bietigheim Steelers,Wolfe Freiburg,moneyline,,1.4545,2.57,,,,2026-12-09 03:51:28.674012+00:00
+1641718220,2026-12-12 02:05:00+00:00,Canada - Western Hockey League,Kelowna Rockets,Vancouver Giants,moneyline,,2.12,1.7353,,,,2026-12-09 03:51:28.674012+00:00
+1641718220,2026-12-12 02:05:00+00:00,Canada - Western Hockey League,Kelowna Rockets,Vancouver Giants,spread,1.5,1.4274,2.65,,,,2026-12-09 03:51:28.674012+00:00
+1641718220,2026-12-12 02:05:00+00:00,Canada - Western Hockey League,Kelowna Rockets,Vancouver Giants,total,5.5,,,,1.625,2.19,2026-12-09 03:51:28.674012+00:00
+1641690752,2026-12-11 18:30:00+00:00,Germany - DEL 2,Kassel Huskies,Dusseldorfer EG,moneyline,,1.7463,2.01,,,,2026-12-09 03:51:28.674012+00:00
+1641561877,2026-12-09 18:00:00+00:00,Sweden - HockeyEttan,Grastorps IK,Tyringe SoS,moneyline,,1.7092,2.06,,,,2026-12-09 03:51:28.674012+00:00
+1641608542,2026-12-10 17:00:00+00:00,Europe - Hockey Tour,Finland,Czech Republic,moneyline,,1.8929,1.8929,,,,2026-12-09 03:51:28.674012+00:00
+1641598414,2026-12-10 15:30:00+00:00,Russia - Junior Hockey League (MHL),Loko Yaroslavl,HC Taifun,moneyline,,1.1372,5.41,,,,2026-12-09 03:51:28.674012+00:00
+1641561882,2026-12-09 18:00:00+00:00,Sweden - HockeyEttan,Kalix HC,Bodens HF,moneyline,,2.52,1.4739,,,,2026-12-09 03:51:28.674012+00:00
+1641689045,2026-12-11 19:00:00+00:00,Germany - DEL 2,Ravensburg Towerstars,Lausitzer Fuchse,moneyline,,1.6452,2.16,,,,2026-12-09 03:51:28.674012+00:00
+1641689026,2026-12-11 18:00:00+00:00,Sweden - HockeyEttan,Surahammar IF,IF Vallentuna,moneyline,,1.6289,2.19,,,,2026-12-09 03:51:28.674012+00:00
+1641717604,2026-12-12 01:00:00+00:00,USA - American Hockey League,Texas Stars,Grand Rapids Griffins,moneyline,,2.54,1.5208,,,,2026-12-09 03:51:28.674012+00:00
+1641717604,2026-12-12 01:00:00+00:00,USA - American Hockey League,Texas Stars,Grand Rapids Griffins,spread,1.5,1.5814,2.27,,,,2026-12-09 03:51:28.674012+00:00
+1641717604,2026-12-12 01:00:00+00:00,USA - American Hockey League,Texas Stars,Grand Rapids Griffins,total,5.5,,,,1.7692,1.9804,2026-12-09 03:51:28.674012+00:00
+1641689046,2026-12-11 19:00:00+00:00,Germany - DEL 2,Memmingen Indians,Regensburg,moneyline,,1.7246,2.04,,,,2026-12-09 03:51:28.674012+00:00
+1641550165,2026-12-09 16:00:00+00:00,Russia - Junior Hockey League (MHL),SKA-1946,Krasnaya Armiya,moneyline,,1.6757,2.21,,,,2026-12-09 03:51:28.674012+00:00
+1641561760,2026-12-09 18:00:00+00:00,Sweden - HockeyEttan,Grums IK,Boras HC,moneyline,,4.17,1.1706,,,,2026-12-09 03:51:28.674012+00:00
+1641561759,2026-12-09 18:00:00+00:00,Sweden - HockeyEttan,Kungalvs,Nykopings SK,moneyline,,1.4219,2.67,,,,2026-12-09 03:51:28.674012+00:00
+1641690697,2026-12-11 16:30:00+00:00,Slovakia - 1. Liga,MHC Mountfield Martin,95 Povazska Bystrica,moneyline,,1.2137,3.75,,,,2026-12-09 03:51:28.674012+00:00
+1641587802,2026-12-10 18:15:00+00:00,Austria - EHL,EC Red Bull Salzburg,HK Olimpija Ljubljana,moneyline,,1.7194,2.14,,,,2026-12-09 03:51:28.674012+00:00
