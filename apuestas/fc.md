@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 09/12/2026 03:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 09/12/2026 03:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Kosta vs k0mych — 09/12 · 03:26
+## k0mych vs nicky — 09/12 · 04:02
 
-👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Empate** @ **7.50** (Unibet) · prob 15% vs casas 12% · ventaja +14%
+👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Empate** @ **9.00** (Unibet) · prob 16% vs casas 10% · ventaja +40%
 
-- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +40% (mín. 18% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 96.924 partidos)  
-Goles esperados: Kosta 4.32 · k0mych 4.70  
-Ganador: Kosta 38% · empate 15% · k0mych 47%  
-Total: más de 9.5 goles 42% · menos 58%  
-Hándicap k0mych: −1.5 35% · −2.5 24%  
+📊 **Escenarios** (Poisson por jugador, 96.971 partidos)  
+Goles esperados: k0mych 4.19 · nicky 4.46  
+Ganador: k0mych 35% · empate 16% · nicky 49%  
+Total: más de 8.5 goles 50% · menos 50%  
+Hándicap nicky: −1.5 33% · −2.5 22%  
 🔎 **Claves**  
-• Forma: Kosta ❌✅❌❌❌ | k0mych ✅➖✅✅✅  
-• Partidos: Kosta 448 | k0mych 542  
+• Forma: k0mych ✅✅✅✅➖ | nicky ➖✅❌❌❌  
+• Partidos: k0mych 544 | nicky 530  
 • Liga: LaLiga 2x6  
-• Unibet: 1 2.18 · X 7.50 · 2 1.83 (sin margen 40%/12%/48%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.50 (+15%) · Paf España 7.50 (+15%)  
+• Unibet: 1 2.28 · X 9.00 · 2 1.68 (sin margen 38%/10%/52%) · ventaja +40%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 9.00 (+40%) · Paf España 9.00 (+40%)  
 
-## ssstasonn vs kkikus — 09/12 · 03:39
+## RossFCDK vs hotShot — 09/12 · 04:04
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Empate** @ **6.75** (Unibet) · prob 17% vs casas 13% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana RossFCDK** @ **3.35** (Unibet) · prob 38% vs casas 26% · ventaja +27%
 
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+- ✅ Valor: ventaja +27% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 96.943 partidos)  
-Goles esperados: ssstasonn 2.51 · kkikus 3.78  
-Ganador: ssstasonn 22% · empate 17% · kkikus 61%  
-Total: más de 6.5 goles 44% · menos 56%  
-Hándicap kkikus: −1.5 46% · −2.5 30%  
+📊 **Escenarios** (Poisson por jugador, 96.971 partidos)  
+Goles esperados: RossFCDK 2.31 · hotShot 2.53  
+Ganador: RossFCDK 38% · empate 22% · hotShot 40%  
+Total: más de 4.5 goles 53% · menos 47%  
+Hándicap hotShot: −1.5 27% · −2.5 14%  
 🔎 **Claves**  
-• Forma: ssstasonn ✅❌❌❌❌ | kkikus ❌➖✅❌❌  
-• Partidos: ssstasonn 1640 | kkikus 1530  
-• Liga: Champions League B  
-• Unibet: 1 3.55 · X 6.75 · 2 1.38 (sin margen 24%/13%/63%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.75 (+12%) · Paf España 6.75 (+12%)  
+• Forma: RossFCDK ❌✅✅✅➖ | hotShot ✅➖❌❌➖  
+• Partidos: RossFCDK 856 | hotShot 889  
+• Liga: Champions League A  
+• Unibet: 1 3.35 · X 2.75 · 2 2.05 (sin margen 26%/32%/42%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.35 (+27%) · Paf España 3.35 (+27%)  
+
+## OG vs RossFCDK — 09/12 · 04:16
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana RossFCDK** @ **2.75** (Unibet) · prob 45% vs casas 32% · ventaja +25%
+
+- ✅ Valor: ventaja +25% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 96.971 partidos)  
+Goles esperados: OG 2.90 · RossFCDK 3.02  
+Ganador: OG 35% · empate 19% · RossFCDK 45%  
+Total: más de 5.5 goles 54% · menos 46%  
+Hándicap RossFCDK: −1.5 28% · −2.5 16%  
+🔎 **Claves**  
+• Forma: OG ➖➖✅❌✅ | RossFCDK ❌✅✅✅➖  
+• Partidos: OG 892 | RossFCDK 856  
+• Liga: Champions League A  
+• Unibet: 1 2.08 · X 3.25 · 2 2.75 (sin margen 42%/27%/32%) · ventaja +25%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.75 (+25%) · Paf España 2.75 (+25%)  
 

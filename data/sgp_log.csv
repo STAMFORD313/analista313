@@ -1755,13 +1755,13 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-08,Carrarese vs Pisa,valor,2,0.4101,0,1,0.6425,2.88,0.181,1,-1.0,Menos de 2.5 goles + Menos de 5.5 córners de Carrarese,10
 2026-12-08,Vicenza vs Mantova,corta,3,0.3348,1,3,0.6974,,,0,,Menos de 5.5 tiros a puerta de Vicenza + Más de 13.5 faltas de Vicenza + Menos de 2.5 tarjetas de Mantova,111
 2026-12-08,Vicenza vs Mantova,larga,4,0.2408,1,4,0.6858,,,0,,Menos de 5.5 tiros a puerta de Vicenza + Más de 13.5 faltas de Vicenza + Menos de 2.5 tarjetas de Mantova + Menos de 5.5 córners de Vicenza,1111
-2026-12-08,Ascoli vs Juve Stabia,corta,3,0.3912,0,2,0.7175,,,0,,Menos de 4.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Ascoli + Menos de 4.5 córners de Juve Stabia,011
-2026-12-08,Ascoli vs Juve Stabia,larga,5,0.1885,0,3,0.6921,,,0,,Menos de 4.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Ascoli + Menos de 4.5 córners de Juve Stabia + Menos de 13.5 faltas de Ascoli + Menos de 2.5 goles,01110
+2026-12-08,Ascoli vs Juve Stabia,corta,3,0.3912,0,2,0.7175,,,0,,Menos de 4.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Ascoli + Menos de 4.5 córners de Juve Stabia,11
+2026-12-08,Ascoli vs Juve Stabia,larga,5,0.1885,0,3,0.6921,,,0,,Menos de 4.5 tiros a puerta de Juve Stabia + Menos de 2.5 tarjetas de Ascoli + Menos de 4.5 córners de Juve Stabia + Menos de 13.5 faltas de Ascoli + Menos de 2.5 goles,1110
 2026-12-08,Ascoli vs Juve Stabia,valor,2,0.4385,0,1,0.6652,2.65,0.163,1,-1.0,Menos de 4.5 córners de Juve Stabia + Menos de 2.5 goles,10
 2026-12-08,Sampdoria vs Modena,corta,3,0.3907,0,2,0.7178,,,0,,Menos de 5.5 tiros a puerta de Sampdoria + Más de 13.5 faltas de Modena + Menos de 5.5 córners de Sampdoria,110
 2026-12-08,Sampdoria vs Modena,larga,5,0.1443,0,4,0.6743,,,0,,Menos de 5.5 tiros a puerta de Sampdoria + Más de 13.5 faltas de Modena + Menos de 5.5 córners de Sampdoria + Menos de 2.5 goles + Menos de 2.5 tarjetas de Modena,11011
-2026-12-08,Blackburn vs Norwich,corta,3,0.3538,0,1,0.6879,,,0,,Menos de 11.5 faltas de Norwich + Menos de 2.5 tarjetas de Norwich + Menos de 4.5 tiros a puerta de Blackburn,001
-2026-12-08,Blackburn vs Norwich,larga,4,0.2325,0,1,0.6647,,,0,,Menos de 11.5 faltas de Norwich + Menos de 2.5 tarjetas de Norwich + Menos de 4.5 tiros a puerta de Blackburn + Menos de 5.5 córners de Blackburn,0010
+2026-12-08,Blackburn vs Norwich,corta,3,0.3538,0,1,0.6879,,,0,,Menos de 11.5 faltas de Norwich + Menos de 2.5 tarjetas de Norwich + Menos de 4.5 tiros a puerta de Blackburn,1
+2026-12-08,Blackburn vs Norwich,larga,4,0.2325,0,1,0.6647,,,0,,Menos de 11.5 faltas de Norwich + Menos de 2.5 tarjetas de Norwich + Menos de 4.5 tiros a puerta de Blackburn + Menos de 5.5 córners de Blackburn,10
 2026-12-08,Blackburn vs Norwich,valor,2,0.4334,0,1,0.6309,2.1,-0.089,0,,Menos de 4.5 tiros a puerta de Blackburn + Menos de 5.5 córners de Blackburn,10
 2026-12-08,Millwall vs Sheffield United,corta,2,0.4712,0,1,0.6762,,,0,,Menos de 11.5 faltas de Sheffield United + Menos de 2.5 tarjetas de Millwall,10
 2026-12-08,Millwall vs Sheffield United,larga,4,0.1794,0,2,0.6341,,,0,,Menos de 11.5 faltas de Sheffield United + Menos de 2.5 tarjetas de Millwall + Menos de 4.5 tiros a puerta de Millwall + Menos de 2.5 goles,1010
@@ -1771,7 +1771,7 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-08,Swansea vs Bolton,valor,2,0.3748,1,2,0.6103,2.59,-0.028,0,,Menos de 4.5 córners de Bolton + Más de 2.5 goles,11
 2026-12-08,West Brom vs Cardiff,corta,3,0.3572,0,2,0.6947,,,0,,Menos de 2.5 tarjetas de West Brom + Menos de 4.5 córners de Cardiff + Más de 4.5 tiros a puerta de West Brom,101
 2026-12-08,West Brom vs Cardiff,larga,4,0.226,0,2,0.6684,,,0,,Menos de 2.5 tarjetas de West Brom + Menos de 4.5 córners de Cardiff + Más de 4.5 tiros a puerta de West Brom + Menos de 11.5 faltas de West Brom,1010
-2026-12-08,West Brom vs Cardiff,valor,2,0.4507,0,1,0.6552,1.95,-0.121,0,,Menos de 4.5 córners de Cardiff + Más de 4.5 tiros a puerta de West Brom,01
+2026-12-08,West Brom vs Cardiff,valor,2,0.4507,0,1,0.6552,1.95,-0.121,0,,Menos de 4.5 córners de Cardiff + Más de 4.5 tiros a puerta de West Brom,1
 2026-12-08,Wrexham vs Charlton,corta,3,0.4116,1,3,0.737,,,0,,Menos de 2.5 tarjetas de Wrexham + Menos de 11.5 faltas de Wrexham + Menos de 4.5 córners de Charlton,111
 2026-12-08,Wrexham vs Charlton,larga,5,0.1274,0,4,0.6734,,,0,,Menos de 2.5 tarjetas de Wrexham + Menos de 11.5 faltas de Wrexham + Menos de 4.5 córners de Charlton + Menos de 3.5 tiros a puerta de Charlton + Más de 2.5 goles,11110
 2026-12-08,Wrexham vs Charlton,valor,2,0.3687,0,1,0.6065,3.01,0.111,1,-1.0,Menos de 4.5 córners de Charlton + Más de 2.5 goles,10
@@ -1780,4 +1780,5 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-08,Birmingham vs Watford,valor,2,0.5446,1,2,0.7255,1.8,-0.022,0,,Más de 4.5 tiros a puerta de Birmingham + Menos de 4.5 córners de Watford,11
 2026-12-08,West Ham vs Middlesbrough,corta,3,0.383,0,2,0.7197,,,0,,Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de West Ham + Más de 2.5 goles,110
 2026-12-08,West Ham vs Middlesbrough,larga,5,0.165,0,4,0.6691,,,0,,Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de West Ham + Más de 2.5 goles + Más de 8.5 tiros a puerta + Más de 5.5 córners de West Ham,11011
-2026-12-08,West Ham vs Middlesbrough,valor,3,0.2806,0,2,0.6194,5.65,0.585,1,-1.0,Más de 2.5 goles + Más de 8.5 tiros a puerta + Más de 5.5 córners de West Ham,011
+2026-12-08,West Ham vs Middlesbrough,valor,3,0.2806,0,2,0.6194,5.65,0.585,1,-1.0,Más de 2.5 goles + Más de 8.5 tiros a puerta + Más de 5.5 córners de West Ham,11
+2026-12-09,Atlanta Hawks vs Boston Celtics,nba,2,0.2078,0,0,0.4545,4.49,-0.068,0,,Gana Atlanta Hawks + Más de 208.5 puntos,00
