@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 09/12/2026 06:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 09/12/2026 06:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Frantsuz vs v1nniePuh — 09/12 · 06:36
+## saportj vs Smetana — 09/12 · 07:02
 
-👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana Frantsuz** @ **2.12** (Unibet) · prob 55% vs casas 42% · ventaja +16%
+👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **7.00** (Unibet) · prob 17% vs casas 12% · ventaja +21%
 
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +21% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 97.074 partidos)  
-Goles esperados: Frantsuz 4.84 · v1nniePuh 4.23  
-Ganador: Frantsuz 55% · empate 15% · v1nniePuh 30%  
-Total: más de 9.5 goles 42% · menos 58%  
-Hándicap Frantsuz: −1.5 38% · −2.5 26%  
+📊 **Escenarios** (Poisson por jugador, 97.095 partidos)  
+Goles esperados: saportj 2.15 · Smetana 3.25  
+Ganador: saportj 18% · empate 17% · Smetana 65%  
+Total: más de 5.5 goles 45% · menos 55%  
+Hándicap Smetana: −1.5 42% · −2.5 27%  
 🔎 **Claves**  
-• Forma: Frantsuz ❌✅❌✅✅ | v1nniePuh ✅❌❌❌✅  
-• Partidos: Frantsuz 1024 | v1nniePuh 1036  
-• Liga: Premier League 2x6  
-• Unibet: 1 2.12 · X 7.00 · 2 1.93 (sin margen 42%/13%/46%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.12 (+16%) · Paf España 2.12 (+16%)  
+• Forma: saportj ✅❌➖➖✅ | Smetana ❌➖✅✅✅  
+• Partidos: saportj 1500 | Smetana 1756  
+• Liga: MLS  
+• Unibet: 1 3.60 · X 7.00 · 2 1.36 (sin margen 24%/12%/64%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.00 (+21%) · Paf España 7.00 (+21%)  
 
-## hotShot vs OG — 09/12 · 06:38
+## Smetana vs berg — 09/12 · 07:14
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana OG** @ **3.80** (Unibet) · prob 32% vs casas 23% · ventaja +24%
+👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **6.75** (Unibet) · prob 18% vs casas 13% · ventaja +22%
 
-- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 97.074 partidos)  
-Goles esperados: hotShot 2.63 · OG 2.37  
-Ganador: hotShot 46% · empate 21% · OG 33%  
-Total: más de 4.5 goles 56% · menos 44%  
-Hándicap hotShot: −1.5 28% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 97.095 partidos)  
+Goles esperados: Smetana 3.39 · berg 2.37  
+Ganador: Smetana 58% · empate 18% · berg 24%  
+Total: más de 5.5 goles 51% · menos 49%  
+Hándicap Smetana: −1.5 41% · −2.5 26%  
 🔎 **Claves**  
-• Forma: hotShot ➖✅❌➖✅ | OG ✅❌❌✅➖  
-• Partidos: hotShot 898 | OG 901  
-• Liga: Serie A  
-• Unibet: 1 1.75 · X 3.20 · 2 3.80 (sin margen 50%/27%/23%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.80 (+24%) · Paf España 3.80 (+24%)  
+• Forma: Smetana ❌➖✅✅✅ | berg ❌✅❌❌❌  
+• Partidos: Smetana 1756 | berg 1431  
+• Liga: MLS  
+• Unibet: 1 1.35 · X 6.75 · 2 3.85 (sin margen 64%/13%/23%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.75 (+22%) · Paf España 6.75 (+22%)  
 
-## Bomb1to vs Uncle — 09/12 · 06:45
+## dirowe vs Loka — 09/12 · 07:14
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Uncle** @ **3.00** (Unibet) · prob 41% vs casas 29% · ventaja +24%
+👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **6.10** (Unibet) · prob 18% vs casas 14% · ventaja +11%
 
-- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 97.074 partidos)  
-Goles esperados: Bomb1to 2.74 · Uncle 2.86  
-Ganador: Bomb1to 38% · empate 20% · Uncle 41%  
-Total: más de 5.5 goles 49% · menos 51%  
-Hándicap Uncle: −1.5 27% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 97.095 partidos)  
+Goles esperados: dirowe 2.37 · Loka 3.48  
+Ganador: dirowe 26% · empate 18% · Loka 56%  
+Total: más de 5.5 goles 53% · menos 47%  
+Hándicap Loka: −1.5 43% · −2.5 27%  
 🔎 **Claves**  
-• Forma: Bomb1to ➖✅✅❌❌ | Uncle ✅✅➖❌➖  
-• Partidos: Bomb1to 1766 | Uncle 1089  
-• Liga: World Cup A  
-• Unibet: 1 2.14 · X 2.85 · 2 3.00 (sin margen 41%/30%/29%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.00 (+24%) · Paf España 3.00 (+24%)  
+• Forma: dirowe ❌❌➖✅➖ | Loka ✅✅❌➖❌  
+• Partidos: dirowe 1332 | Loka 1800  
+• Liga: MLS  
+• Unibet: 1 4.00 · X 6.10 · 2 1.35 (sin margen 22%/14%/64%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.10 (+11%) · Paf España 6.10 (+11%)  
 
