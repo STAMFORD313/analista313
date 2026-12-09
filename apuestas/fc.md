@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 09/12/2026 07:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 09/12/2026 08:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Smetana vs saportj — 09/12 · 08:02
+## RuBIX vs A1ose — 09/12 · 08:36
 
-👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **7.50** (Unibet) · prob 17% vs casas 12% · ventaja +30%
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana RuBIX** @ **2.63** (Unibet) · prob 44% vs casas 33% · ventaja +15%
 
-- ❌ Valor: ventaja +30% (mín. 16% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 97.149 partidos)  
-Goles esperados: Smetana 3.21 · saportj 2.11  
-Ganador: Smetana 65% · empate 17% · saportj 18%  
-Total: más de 5.5 goles 44% · menos 56%  
-Hándicap Smetana: −1.5 42% · −2.5 26%  
+📊 **Escenarios** (Poisson por jugador, 97.183 partidos)  
+Goles esperados: RuBIX 3.28 · A1ose 3.05  
+Ganador: RuBIX 44% · empate 19% · A1ose 37%  
+Total: más de 6.5 goles 45% · menos 55%  
+Hándicap RuBIX: −1.5 30% · −2.5 18%  
 🔎 **Claves**  
-• Forma: Smetana ✅✅❌❌✅ | saportj ✅❌❌❌✅  
-• Partidos: Smetana 1760 | saportj 1504  
-• Liga: MLS  
-• Unibet: 1 1.30 · X 7.50 · 2 4.00 (sin margen 67%/12%/22%) · ventaja +30%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.50 (+30%) · Paf España 7.50 (+30%)  
-
-## RuBIX vs dor1an — 09/12 · 08:12
-
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Empate** @ **7.50** (Unibet) · prob 17% vs casas 12% · ventaja +30%
-
-- ❌ Valor: ventaja +30% (mín. 16% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 97.149 partidos)  
-Goles esperados: RuBIX 3.50 · dor1an 2.52  
-Ganador: RuBIX 60% · empate 17% · dor1an 23%  
-Total: más de 6.5 goles 40% · menos 60%  
-Hándicap RuBIX: −1.5 41% · −2.5 26%  
-🔎 **Claves**  
-• Forma: RuBIX ➖➖✅➖✅ | dor1an ✅➖✅❌❌  
-• Partidos: RuBIX 771 | dor1an 770  
+• Forma: RuBIX ✅➖✅➖✅ | A1ose ❌➖❌➖✅  
+• Partidos: RuBIX 773 | A1ose 1562  
 • Liga: Europa League  
-• Unibet: 1 1.29 · X 7.50 · 2 4.10 (sin margen 67%/12%/21%) · ventaja +30%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.50 (+30%) · Paf España 7.50 (+30%)  
+• Unibet: 1 2.63 · X 5.00 · 2 1.78 (sin margen 33%/18%/49%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.63 (+15%) · Paf España 2.63 (+15%)  
 
-## saportj vs berg — 09/12 · 08:26
+## dirowe vs Smetana — 09/12 · 08:38
 
-👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **6.00** (Unibet) · prob 21% vs casas 15% · ventaja +26%
+👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **6.50** (Unibet) · prob 19% vs casas 13% · ventaja +24%
 
-- ✅ Valor: ventaja +26% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 97.149 partidos)  
-Goles esperados: saportj 2.41 · berg 2.61  
-Ganador: saportj 30% · empate 21% · berg 49%  
-Total: más de 5.5 goles 39% · menos 61%  
-Hándicap berg: −1.5 27% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 97.183 partidos)  
+Goles esperados: dirowe 2.52 · Smetana 3.22  
+Ganador: dirowe 29% · empate 19% · Smetana 52%  
+Total: más de 5.5 goles 51% · menos 49%  
+Hándicap Smetana: −1.5 36% · −2.5 22%  
 🔎 **Claves**  
-• Forma: saportj ✅❌❌❌✅ | berg ❌➖➖✅✅  
-• Partidos: saportj 1504 | berg 1435  
+• Forma: dirowe ❌❌❌✅✅ | Smetana ❌❌✅✅❌  
+• Partidos: dirowe 1339 | Smetana 1762  
 • Liga: MLS  
-• Unibet: 1 2.75 · X 6.00 · 2 1.66 (sin margen 32%/15%/53%) · ventaja +26%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.00 (+26%) · Paf España 6.00 (+26%)  
+• Unibet: 1 3.20 · X 6.50 · 2 1.46 (sin margen 27%/13%/59%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.50 (+24%) · Paf España 6.50 (+24%)  
+
+## Bomb1to vs Uncle — 09/12 · 08:55
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Uncle** @ **3.10** (Unibet) · prob 43% vs casas 28% · ventaja +33%
+
+- ❌ Valor: ventaja +33% (mín. 17% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 97.183 partidos)  
+Goles esperados: Bomb1to 2.80 · Uncle 2.95  
+Ganador: Bomb1to 37% · empate 20% · Uncle 43%  
+Total: más de 5.5 goles 51% · menos 49%  
+Hándicap Uncle: −1.5 28% · −2.5 16%  
+🔎 **Claves**  
+• Forma: Bomb1to ✅❌✅➖✅ | Uncle ✅➖➖➖✅  
+• Partidos: Bomb1to 1771 | Uncle 1095  
+• Liga: Serie A  
+• Unibet: 1 2.10 · X 2.80 · 2 3.10 (sin margen 41%/31%/28%) · ventaja +33%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.10 (+33%) · Paf España 3.10 (+33%)  
 
