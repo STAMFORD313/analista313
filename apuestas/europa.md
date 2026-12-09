@@ -1,6 +1,6 @@
 # 🏆 Champions·Europa · apuestas de valor
 
-Actualizado 09/12/2026 20:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 09/12/2026 20:31 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Arsenal vs Real Madrid — 09/12 · 21:00
 

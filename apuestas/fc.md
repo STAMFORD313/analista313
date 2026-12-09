@@ -1,80 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 09/12/2026 20:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 09/12/2026 20:31 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## steeffant vs Buu — 09/12 · 20:06
+## kanufriev vs astroboy — 09/12 · 20:32
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Buu** @ **3.50** (Unibet) · prob 42% vs casas 25% · ventaja +45%
+👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana astroboy** @ **3.00** (Unibet) · prob 38% vs casas 29% · ventaja +13%
 
-- ❌ Valor: ventaja +45% (mín. 20% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +13% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 97.772 partidos)  
-Goles esperados: steeffant 5.18 · Buu 5.03  
-Ganador: steeffant 44% · empate 14% · Buu 42%  
-Total: más de 10.5 goles 44% · menos 56%  
-Hándicap steeffant: −1.5 33% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 97.820 partidos)  
+Goles esperados: kanufriev 3.03 · astroboy 2.78  
+Ganador: kanufriev 42% · empate 20% · astroboy 38%  
+Total: más de 5.5 goles 52% · menos 48%  
+Hándicap kanufriev: −1.5 30% · −2.5 17%  
 🔎 **Claves**  
-• Forma: steeffant ✅✅✅❌❌ | Buu ✅❌✅✅❌  
-• Partidos: steeffant 1236 | Buu 1085  
-• Liga: Champions League B 2x6  
-• Unibet: 1 1.40 · X 6.50 · 2 3.50 (sin margen 62%/13%/25%) · ventaja +45%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.50 (+45%) · Paf España 3.50 (+45%)  
+• Forma: kanufriev ✅✅➖✅✅ | astroboy ✅➖✅❌➖  
+• Partidos: kanufriev 468 | astroboy 132  
+• Liga: Copa America  
+• Unibet: 1 1.86 · X 3.65 · 2 3.00 (sin margen 47%/24%/29%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.00 (+13%) · Paf España 3.00 (+13%)  
 
-## Animal vs Krkula — 09/12 · 20:10
+## Lufy vs Buu — 09/12 · 20:42
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Animal** @ **2.95** (Unibet) · prob 37% vs casas 30% · ventaja +8%
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Buu** @ **1.76** (Unibet) · prob 67% vs casas 50% · ventaja +18%
 
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 97.794 partidos)  
-Goles esperados: Animal 3.61 · Krkula 4.01  
-Ganador: Animal 37% · empate 17% · Krkula 46%  
-Total: más de 7.5 goles 49% · menos 51%  
-Hándicap Krkula: −1.5 34% · −2.5 22%  
-🔎 **Claves**  
-• Forma: Animal ❌✅❌❌✅ | Krkula ✅❌➖✅✅  
-• Partidos: Animal 1168 | Krkula 999  
-• Liga: Premier League  
-• Unibet: 1 2.95 · X 4.75 · 2 1.70 (sin margen 30%/19%/52%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.95 (+8%) · Paf España 2.95 (+8%)  
-
-## marto1505 vs riko — 09/12 · 20:16
-
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana riko** @ **1.34** (Unibet) · prob 79% vs casas 65% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +18% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 97.794 partidos)  
-Goles esperados: marto1505 1.88 · riko 3.97  
-Ganador: marto1505 9% · empate 12% · riko 79%  
+📊 **Escenarios** (Poisson por jugador, 97.820 partidos)  
+Goles esperados: Lufy 4.21 · Buu 5.72  
+Ganador: Lufy 21% · empate 12% · Buu 67%  
+Total: más de 9.5 goles 53% · menos 47%  
+Hándicap Buu: −1.5 50% · −2.5 37%  
+🔎 **Claves**  
+• Forma: Lufy ❌✅❌✅❌ | Buu ✅✅❌✅❌  
+• Partidos: Lufy 1152 | Buu 1087  
+• Liga: Champions League B 2x6  
+• Unibet: 1 2.43 · X 6.50 · 2 1.76 (sin margen 36%/14%/50%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.76 (+17%) · Paf España 1.76 (+17%)  
+
+## Han vs riko — 09/12 · 20:52
+
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana riko** @ **1.72** (Unibet) · prob 70% vs casas 51% · ventaja +21%
+
+- ✅ Valor: ventaja +21% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 97.820 partidos)  
+Goles esperados: Han 2.14 · riko 3.71  
+Ganador: Han 15% · empate 15% · riko 70%  
 Total: más de 5.5 goles 53% · menos 47%  
-Hándicap riko: −1.5 59% · −2.5 42%  
+Hándicap riko: −1.5 50% · −2.5 34%  
 🔎 **Claves**  
-• Forma: marto1505 ❌❌➖❌✅ | riko ➖✅✅✅❌  
-• Partidos: marto1505 352 | riko 943  
+• Forma: Han ❌❌❌✅❌ | riko ✅✅❌✅✅  
+• Partidos: Han 381 | riko 945  
 • Liga: Europa League  
-• Unibet: 1 4.70 · X 5.10 · 2 1.34 (sin margen 18%/17%/65%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.34 (+6%) · Paf España 1.34 (+6%)  
-
-## Han vs malverz — 09/12 · 20:28
-
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana malverz** @ **2.05** (Unibet) · prob 56% vs casas 43% · ventaja +16%
-
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 97.794 partidos)  
-Goles esperados: Han 3.14 · malverz 3.99  
-Ganador: Han 27% · empate 17% · malverz 56%  
-Total: más de 7.5 goles 42% · menos 58%  
-Hándicap malverz: −1.5 40% · −2.5 26%  
-🔎 **Claves**  
-• Forma: Han ✅❌➖❌❌ | malverz ➖✅➖✅✅  
-• Partidos: Han 378 | malverz 434  
-• Liga: Europa League  
-• Unibet: 1 2.28 · X 4.60 · 2 2.05 (sin margen 38%/19%/43%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.05 (+16%) · Paf España 2.05 (+16%)  
+• Unibet: 1 3.05 · X 4.30 · 2 1.72 (sin margen 29%/20%/51%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.72 (+21%) · Paf España 1.72 (+21%)  
 
