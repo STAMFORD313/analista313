@@ -1782,4 +1782,8 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-08,West Ham vs Middlesbrough,larga,5,0.165,0,4,0.6691,,,0,,Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de West Ham + Más de 2.5 goles + Más de 8.5 tiros a puerta + Más de 5.5 córners de West Ham,11011
 2026-12-08,West Ham vs Middlesbrough,valor,3,0.2806,0,2,0.6194,5.65,0.585,1,-1.0,Más de 2.5 goles + Más de 8.5 tiros a puerta + Más de 5.5 córners de West Ham,11
 2026-12-09,Atlanta Hawks vs Boston Celtics,nba,2,0.2078,0,0,0.4545,4.49,-0.068,0,,Gana Atlanta Hawks + Más de 208.5 puntos,0
-2026-12-09,Memphis Grizzlies vs San Antonio Spurs,nba,2,0.1469,0,0,0.394,6.38,-0.063,0,,Gana Memphis Grizzlies + Más de 216.5 puntos,00
+2026-12-09,Memphis Grizzlies vs San Antonio Spurs,nba,2,0.1469,0,0,0.394,6.38,-0.063,0,,Gana Memphis Grizzlies + Más de 216.5 puntos,0
+2026-12-09,Real Betis vs Como,corta,3,0.2565,0,1,0.6395,,,0,,Menos de 5.5 tiros a puerta de Real Betis + Menos de 2.5 tarjetas de Real Betis + Menos de 12.5 faltas de Como,100
+2026-12-09,Real Betis vs Como,larga,4,0.1614,0,1,0.634,,,0,,Menos de 5.5 tiros a puerta de Real Betis + Menos de 2.5 tarjetas de Real Betis + Menos de 12.5 faltas de Como + Menos de 10.5 córners,1000
+2026-12-09,Slovan Bratislava vs Shakhtar Donetsk,corta,3,0.2565,1,3,0.6395,,,0,,Menos de 5.5 tiros a puerta de Real Betis + Menos de 2.5 tarjetas de Real Betis + Menos de 12.5 faltas de Como,111
+2026-12-09,Slovan Bratislava vs Shakhtar Donetsk,larga,4,0.1614,1,4,0.634,,,0,,Menos de 5.5 tiros a puerta de Real Betis + Menos de 2.5 tarjetas de Real Betis + Menos de 12.5 faltas de Como + Menos de 10.5 córners,1111
