@@ -1008,9 +1008,6 @@
   "cbb|2026-12-12|UC Irvine Anteaters|Northern Iowa Panthers",
   "cbb|2026-12-12|San Diego State Aztecs|Montana State Bobcats",
   "nba|2026-12-12|Boston Celtics|San Antonio Spurs",
-  "cs2|135521",
-  "fc|2412645",
-  "fc|2412782",
   "fc|2412644",
   "cs2|134610",
   "cs2|134611",
@@ -2010,7 +2007,10 @@
   "fc|2422965",
   "fc|2422798",
   "fc|2424741",
-  "fc|2421854"
+  "fc|2421854",
+  "fc|2422662",
+  "fc|2422665",
+  "fc|2424745"
  ],
  "signals": [
   {
@@ -2840,30 +2840,6 @@
    "result": true,
    "score": "13-10",
    "close_p": 0.4694,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "odds": 1.46,
-   "book": "Bet365",
-   "p": 0.65,
-   "implied": 0.65,
-   "edge": -0.051,
-   "key": "ARG|2026-12-06|River Plate|Independiente",
-   "match": "River Plate vs Independiente",
-   "pick": "River Plate",
-   "start": "2026-12-06T22:00:00+00:00",
-   "league": "🇦🇷 Liga Profesional",
-   "sport": "⚽",
-   "context": "River Plate vs Independiente (🇦🇷 Liga Profesional). Modelo Poisson con historial desde 2005 y bajas: 1 51% X 27% 2 22%, +2.5 40%, ambos marcan 45%. Forma River Plate ✅❌✅✅✅, Independiente ❌➖✅✅➖ (✅ victoria ➖ empate ❌ derrota). H2H 18 desde 2012: 9V-5E-4D · 2.1 goles/partido · +2.5 en 39%. Bajas River Plate: ninguna. Bajas Independiente: ninguna.",
-   "captured": "2026-12-04T10:39",
-   "version": "898772f",
-   "bajas": "River Plate: sin bajas; Independiente: sin bajas",
-   "considered": true,
-   "placed": false,
-   "result": true,
-   "score": "6-1",
-   "clv": 0.035,
    "logged": true
   },
   {
@@ -5216,79 +5192,6 @@
    "placed": false
   },
   {
-   "key": "vp|2026-12-06|River Plate|CA Independiente",
-   "market": "O25",
-   "line": 2.5,
-   "odds": 2.14,
-   "book": "Smarkets",
-   "p": 0.4908,
-   "implied": 0.4908,
-   "edge": 0.0489,
-   "match": "River Plate vs CA Independiente",
-   "start": "2026-12-06T22:00:00+00:00",
-   "league": "💎 Valor vs Pinnacle · Argentina - Liga Pro",
-   "sport": "⚽💎⚽",
-   "sin_stake": true,
-   "context": "River Plate vs CA Independiente: más de 2.5 goles, valor contra Pinnacle.",
-   "captured": "2026-12-06T21:25",
-   "version": "c0b1cda",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "result": true,
-   "score": "6-1",
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "Skif",
-   "odds": 4.35,
-   "book": "Unibet",
-   "implied": 0.203,
-   "edge": 0.179,
-   "sin_stake": true,
-   "p": 0.271,
-   "key": "fc|2417356",
-   "match": "Skif vs kirman",
-   "start": "2026-12-06T21:34:00+00:00",
-   "league": "🎮⚽ FC 27 · Portugal Primera",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Skif vs kirman (Portugal Primera): goles esperados 2.70-3.53, 1X2 27%/18%/55%. Sin cuotas de casa.",
-   "captured": "2026-12-06T21:34",
-   "version": "a22f42e",
-   "bajas": "",
-   "considered": true,
-   "score": "3-4",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "curuza",
-   "odds": 3.1,
-   "book": "Unibet",
-   "implied": 0.281,
-   "edge": 0.064,
-   "sin_stake": true,
-   "p": 0.343,
-   "key": "fc|2417355",
-   "match": "curuza vs hrk",
-   "start": "2026-12-06T21:34:00+00:00",
-   "league": "🎮⚽ FC 27 · Portugal Primera",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle curuza vs hrk (Portugal Primera): goles esperados 2.81-2.97, 1X2 34%/19%/46%. Sin cuotas de casa.",
-   "captured": "2026-12-06T21:34",
-   "version": "a22f42e",
-   "bajas": "",
-   "considered": true,
-   "score": "2-3",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
    "market": "A",
    "pick": "kirman",
    "odds": 3.05,
@@ -5334,31 +5237,6 @@
    "considered": true,
    "placed": false,
    "score": "4-0",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "Skif",
-   "odds": 3.7,
-   "book": "Unibet",
-   "implied": 0.234,
-   "edge": 0.212,
-   "sin_stake": true,
-   "p": 0.327,
-   "key": "fc|2417360",
-   "match": "curuza vs Skif",
-   "start": "2026-12-06T21:58:00+00:00",
-   "league": "🎮⚽ FC 27 · Portugal Primera",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle curuza vs Skif (Portugal Primera): goles esperados 3.50-2.89, 1X2 49%/18%/33%. Sin cuotas de casa.",
-   "captured": "2026-12-06T21:56",
-   "version": "bcaacb1",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "4-3",
    "result": false,
    "close_p": null,
    "logged": true
@@ -5710,7 +5588,11 @@
     "confianza": null,
     "modelo": null
    },
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-4",
+   "close_p": 0.4249,
+   "logged": true
   },
   {
    "market": "home",
@@ -5730,7 +5612,11 @@
    "version": "cab96d6",
    "bajas": "Borussia Dortmund: sin bajas; Internazionale: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-1",
+   "close_p": 0.3218,
+   "logged": true
   },
   {
    "market": "home",
@@ -5750,7 +5636,11 @@
    "version": "cab96d6",
    "bajas": "LASK Linz: sin bajas; Fenerbahce: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "close_p": 0.3026,
+   "logged": true
   },
   {
    "market": "away",
@@ -5770,7 +5660,11 @@
    "version": "cab96d6",
    "bajas": "Lens: sin bajas; Bodo/Glimt: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "4-0",
+   "close_p": 0.3354,
+   "logged": true
   },
   {
    "market": "home",
@@ -5790,7 +5684,11 @@
    "version": "cab96d6",
    "bajas": "Liverpool: sin bajas; FC Porto: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-2",
+   "close_p": 0.5754,
+   "logged": true
   },
   {
    "market": "away",
@@ -5810,7 +5708,11 @@
    "version": "cab96d6",
    "bajas": "PSV Eindhoven: sin bajas; Atlético Madrid: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-1",
+   "close_p": 0.5079,
+   "logged": true
   },
   {
    "market": "away",
@@ -5830,7 +5732,11 @@
    "version": "cab96d6",
    "bajas": "VfB Stuttgart: sin bajas; Lille: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "0-1",
+   "close_p": 0.2605,
+   "logged": true
   },
   {
    "market": "H",
@@ -19162,7 +19068,11 @@
    "version": "8ec6930",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-7",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "D",
@@ -19228,26 +19138,16 @@
    "start": "2026-12-09T21:46:00+00:00",
    "league": "🎮⚽ FC 27 · Portugal Primera",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 97.899 partidos)",
-    "Goles esperados: hotShot 2.50 · RossFCDK 2.27",
-    "Ganador: hotShot 47% · empate 22% · RossFCDK 31%",
-    "Total: más de 4.5 goles 52% · menos 48%",
-    "Hándicap hotShot: −1.5 27% · −2.5 14%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: hotShot ❌➖✅❌➖ | RossFCDK ❌➖✅✅❌",
-    "• Partidos: hotShot 900 | RossFCDK 867",
-    "• Liga: Portugal Primera",
-    "• Unibet: 1 2.43 · X 2.45 · 2 3.00 (sin margen 36%/35%/29%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.43 (+15%) · Paf España 2.43 (+15%)"
-   ],
    "context": "EA FC Esoccer Battle hotShot vs RossFCDK (Portugal Primera): goles esperados 2.50-2.27, 1X2 47%/22%/31%. Sin cuotas de casa.",
    "captured": "2026-12-09T21:00",
    "version": "f071d62",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-3",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -19263,26 +19163,16 @@
    "start": "2026-12-09T21:32:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League B 2x6",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 97.899 partidos)",
-    "Goles esperados: Buu 5.77 · Lufy 4.26",
-    "Ganador: Buu 66% · empate 12% · Lufy 21%",
-    "Total: más de 10.5 goles 42% · menos 58%",
-    "Hándicap Buu: −1.5 50% · −2.5 37%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Buu ✅❌❌❌✅ | Lufy ✅❌✅❌❌",
-    "• Partidos: Buu 1090 | Lufy 1155",
-    "• Liga: Champions League B 2x6",
-    "• Unibet: 1 1.67 · X 7.00 · 2 2.48 (sin margen 52%/12%/35%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.67 (+11%) · Paf España 1.67 (+11%)"
-   ],
    "context": "EA FC Esoccer Battle Buu vs Lufy (Champions League B 2x6): goles esperados 5.77-4.26, 1X2 66%/12%/21%. Sin cuotas de casa.",
    "captured": "2026-12-09T21:00",
    "version": "f071d62",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "6-8",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -19315,6 +19205,41 @@
    "context": "EA FC Esoccer Battle Simaponika vs tizzy (World Cup A): goles esperados 1.88-4.37, 1X2 8%/10%/82%. Sin cuotas de casa.",
    "captured": "2026-12-09T21:31",
    "version": "7030cf4",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Lumix",
+   "odds": 2.16,
+   "book": "Unibet",
+   "implied": 0.403,
+   "edge": 0.093,
+   "sin_stake": true,
+   "p": 0.506,
+   "key": "fc|2422662",
+   "match": "w1nkos vs Lumix",
+   "start": "2026-12-09T22:16:00+00:00",
+   "league": "🎮⚽ FC 27 · LaLiga",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 97.953 partidos)",
+    "Goles esperados: w1nkos 2.84 · Lumix 3.17",
+    "Ganador: w1nkos 31% · empate 19% · Lumix 51%",
+    "Total: más de 6.5 goles 39% · menos 61%",
+    "Hándicap Lumix: −1.5 31% · −2.5 18%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: w1nkos ✅❌✅➖➖ | Lumix ✅❌➖✅❌",
+    "• Partidos: w1nkos 1628 | Lumix 1555",
+    "• Liga: LaLiga",
+    "• Unibet: 1 2.23 · X 4.20 · 2 2.16 (sin margen 39%/21%/40%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.16 (+9%) · Paf España 2.16 (+9%)"
+   ],
+   "context": "EA FC Esoccer Battle w1nkos vs Lumix (LaLiga): goles esperados 2.84-3.17, 1X2 31%/19%/51%. Sin cuotas de casa.",
+   "captured": "2026-12-09T22:01",
+   "version": "ac5c075",
    "bajas": "",
    "considered": true,
    "placed": false
@@ -23953,7 +23878,9 @@
   "nba|2026-12-11|Washington Wizards|Indiana Pacers",
   "nba|2026-12-11|Brooklyn Nets|New Orleans Pelicans",
   "nba|2026-12-11|Phoenix Suns|Oklahoma City Thunder",
-  "nba|2026-12-11|LA Clippers|Houston Rockets"
+  "nba|2026-12-11|LA Clippers|Houston Rockets",
+  "nba|2026-12-11|Orlando Magic|Chicago Bulls",
+  "nba|2026-12-11|Milwaukee Bucks|Toronto Raptors"
  ],
  "radar_date": "2026-12-09",
  "sgp_res_sent": "2026-12-09T00:22:26.081224+00:00"
