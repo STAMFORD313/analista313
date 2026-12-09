@@ -1,63 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 09/12/2026 01:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Kosta vs k0mych — 09/12 · 01:24
-
-👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Empate** @ **8.00** (Unibet) · prob 16% vs casas 11% · ventaja +24%
-
-- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 96.840 partidos)  
-Goles esperados: Kosta 4.29 · k0mych 4.55  
-Ganador: Kosta 38% · empate 15% · k0mych 47%  
-Total: más de 8.5 goles 52% · menos 48%  
-Hándicap k0mych: −1.5 33% · −2.5 22%  
-🔎 **Claves**  
-• Forma: Kosta ❌➖✅✅❌ | k0mych ➖✅❌❌✅  
-• Partidos: Kosta 444 | k0mych 538  
-• Liga: Argentina Super League 2x6  
-• Unibet: 1 2.08 · X 8.00 · 2 1.88 (sin margen 42%/11%/47%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 8.00 (+24%) · Paf España 8.00 (+24%)  
-
-## ssstasonn vs kkikus — 09/12 · 01:29
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **6.75** (Unibet) · prob 17% vs casas 13% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 96.840 partidos)  
-Goles esperados: ssstasonn 2.48 · kkikus 3.69  
-Ganador: ssstasonn 21% · empate 17% · kkikus 62%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap kkikus: −1.5 45% · −2.5 29%  
-🔎 **Claves**  
-• Forma: ssstasonn ❌❌❌✅❌ | kkikus ✅❌❌✅✅  
-• Partidos: ssstasonn 1631 | kkikus 1520  
-• Liga: Serie A  
-• Unibet: 1 3.50 · X 6.75 · 2 1.40 (sin margen 25%/13%/62%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.75 (+12%) · Paf España 6.75 (+12%)  
-
-## tizzy vs Kavviro — 09/12 · 01:29
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **5.00** (Unibet) · prob 22% vs casas 18% · ventaja +9%
-
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 96.840 partidos)  
-Goles esperados: tizzy 2.49 · Kavviro 2.34  
-Ganador: tizzy 43% · empate 22% · Kavviro 35%  
-Total: más de 4.5 goles 53% · menos 47%  
-Hándicap tizzy: −1.5 26% · −2.5 14%  
-🔎 **Claves**  
-• Forma: tizzy ✅✅✅✅❌ | Kavviro ❌✅➖❌✅  
-• Partidos: tizzy 786 | Kavviro 1383  
-• Liga: Serie A  
-• Unibet: 1 2.06 · X 5.00 · 2 2.18 (sin margen 42%/17%/40%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.00 (+9%) · Paf España 5.00 (+9%)  
+Actualizado 09/12/2026 01:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## tizzy vs ssstasonn — 09/12 · 02:15
 
@@ -94,6 +37,25 @@ Hándicap Kavviro: −1.5 79% · −2.5 64%
 • Partidos: ssstasonn 1633 | Kavviro 1385  
 • Liga: Champions League B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Taz vs Tesla — 09/12 · 02:36
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Taz** @ **3.20** (Unibet) · prob 34% vs casas 28% · ventaja +8%
+
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 96.886 partidos)  
+Goles esperados: Taz 3.58 · Tesla 4.07  
+Ganador: Taz 34% · empate 17% · Tesla 50%  
+Total: más de 7.5 goles 50% · menos 50%  
+Hándicap Tesla: −1.5 35% · −2.5 23%  
+🔎 **Claves**  
+• Forma: Taz ❌✅❌✅➖ | Tesla ❌✅❌➖❌  
+• Partidos: Taz 1506 | Tesla 1497  
+• Liga: World Cup B  
+• Unibet: 1 3.20 · X 4.80 · 2 1.62 (sin margen 27%/18%/54%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.20 (+9%) · Paf España 3.20 (+9%)  
 
 ## ssstasonn vs tizzy — 09/12 · 03:15
 
