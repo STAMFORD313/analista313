@@ -1,82 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 09/12/2026 14:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Lufy vs trisedmice — 09/12 · 14:30
-
-👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Empate** @ **8.00** (Unibet) · prob 14% vs casas 11% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 97.458 partidos)  
-Goles esperados: Lufy 3.50 · trisedmice 4.76  
-Ganador: Lufy 20% · empate 14% · trisedmice 66%  
-Total: más de 8.5 goles 44% · menos 56%  
-Hándicap trisedmice: −1.5 46% · −2.5 33%  
-🔎 **Claves**  
-• Forma: Lufy ❌➖✅✅❌ | trisedmice ✅✅✅✅✅  
-• Partidos: Lufy 1137 | trisedmice 252  
-• Liga: International A 2x6  
-• Unibet: 1 3.75 · X 8.00 · 2 1.32 (sin margen 23%/11%/66%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 8.00 (+10%) · Paf España 8.00 (+10%)  
-
-## trisedmice vs Buu — 09/12 · 14:48
-
-👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Empate** @ **7.00** (Unibet) · prob 16% vs casas 13% · ventaja +8%
-
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 97.466 partidos)  
-Goles esperados: trisedmice 4.55 · Buu 4.33  
-Ganador: trisedmice 47% · empate 15% · Buu 37%  
-Total: más de 8.5 goles 53% · menos 47%  
-Hándicap trisedmice: −1.5 33% · −2.5 22%  
-🔎 **Claves**  
-• Forma: trisedmice ✅✅✅✅✅ | Buu ❌❌✅❌❌  
-• Partidos: trisedmice 252 | Buu 1073  
-• Liga: International A 2x6  
-• Unibet: 1 1.97 · X 7.00 · 2 2.07 (sin margen 45%/13%/43%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.00 (+8%) · Paf España 7.00 (+8%)  
-
-## Bomb1to vs Wboy — 09/12 · 14:49
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Wboy** @ **3.05** (Unibet) · prob 39% vs casas 29% · ventaja +19%
-
-- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 97.496 partidos)  
-Goles esperados: Bomb1to 3.85 · Wboy 3.86  
-Ganador: Bomb1to 44% · empate 17% · Wboy 39%  
-Total: más de 7.5 goles 51% · menos 49%  
-Hándicap Wboy: −1.5 29% · −2.5 18%  
-🔎 **Claves**  
-• Forma: Bomb1to ❌❌❌✅❌ | Wboy ➖✅❌✅✅  
-• Partidos: Bomb1to 1794 | Wboy 1539  
-• Liga: Champions League B  
-• Unibet: 1 1.77 · X 3.95 · 2 3.05 (sin margen 49%/22%/29%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.05 (+19%) · Paf España 3.05 (+19%)  
-
-## RuBIX vs dor1an — 09/12 · 14:52
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga · **Empate** @ **6.00** (Unibet) · prob 18% vs casas 14% · ventaja +9%
-
-- ❌ Valor: ventaja +9% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 97.496 partidos)  
-Goles esperados: RuBIX 3.36 · dor1an 2.48  
-Ganador: RuBIX 57% · empate 18% · dor1an 25%  
-Total: más de 5.5 goles 53% · menos 47%  
-Hándicap RuBIX: −1.5 39% · −2.5 24%  
-🔎 **Claves**  
-• Forma: RuBIX ✅✅✅❌✅ | dor1an ❌❌❌❌❌  
-• Partidos: RuBIX 795 | dor1an 794  
-• Liga: LaLiga  
-• Unibet: 1 1.36 · X 6.00 · 2 4.00 (sin margen 64%/14%/22%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.00 (+9%) · Paf España 6.00 (+9%)  
+Actualizado 09/12/2026 14:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## mko1919 vs Bomb1to — 09/12 · 15:01
 
@@ -96,6 +20,44 @@ Hándicap Bomb1to: −1.5 40% · −2.5 26%
 • Liga: Champions League B  
 • Unibet: 1 2.88 · X 3.50 · 2 1.93 (sin margen 30%/25%/45%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 1.93 (+11%) · Paf España 1.93 (+11%)  
+
+## Buu vs steeffant — 09/12 · 15:06
+
+👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Buu** @ **3.00** (Unibet) · prob 36% vs casas 29% · ventaja +9%
+
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 97.520 partidos)  
+Goles esperados: Buu 4.82 · steeffant 5.35  
+Ganador: Buu 36% · empate 14% · steeffant 49%  
+Total: más de 10.5 goles 44% · menos 56%  
+Hándicap steeffant: −1.5 38% · −2.5 26%  
+🔎 **Claves**  
+• Forma: Buu ❌❌✅❌❌ | steeffant ✅✅❌✅❌  
+• Partidos: Buu 1073 | steeffant 1225  
+• Liga: International A 2x6  
+• Unibet: 1 3.00 · X 5.80 · 2 1.58 (sin margen 29%/15%/56%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.00 (+9%) · Paf España 3.00 (+9%)  
+
+## malverz vs riko — 09/12 · 15:10
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **5.80** (Unibet) · prob 18% vs casas 15% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 97.520 partidos)  
+Goles esperados: malverz 2.53 · riko 3.38  
+Ganador: malverz 27% · empate 18% · riko 55%  
+Total: más de 5.5 goles 54% · menos 46%  
+Hándicap riko: −1.5 39% · −2.5 24%  
+🔎 **Claves**  
+• Forma: malverz ❌➖❌❌✅ | riko ❌❌✅➖✅  
+• Partidos: malverz 417 | riko 926  
+• Liga: Serie A  
+• Unibet: 1 3.40 · X 5.80 · 2 1.50 (sin margen 26%/15%/59%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.80 (+7%) · Paf España 5.80 (+7%)  
 
 ## Buu vs Lufy — 09/12 · 15:42
 
