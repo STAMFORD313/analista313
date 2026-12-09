@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 09/12/2026 04:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## hotShot vs OG — 09/12 · 04:28
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana OG** @ **3.25** (Unibet) · prob 34% vs casas 27% · ventaja +9%
-
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 96.987 partidos)  
-Goles esperados: hotShot 2.64 · OG 2.32  
-Ganador: hotShot 45% · empate 21% · OG 33%  
-Total: más de 4.5 goles 55% · menos 45%  
-Hándicap hotShot: −1.5 29% · −2.5 16%  
-🔎 **Claves**  
-• Forma: hotShot ❌❌➖➖✅ | OG ✅❌✅✅➖  
-• Partidos: hotShot 891 | OG 894  
-• Liga: Champions League A  
-• Unibet: 1 1.91 · X 3.15 · 2 3.25 (sin margen 46%/28%/27%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.25 (+9%) · Paf España 3.25 (+9%)  
-
-## tizzy vs ssstasonn — 09/12 · 04:35
-
-👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Gana tizzy** @ **1.09** (Unibet) · prob 96% vs casas 81% · ventaja +5%
-
-- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 96.987 partidos)  
-Goles esperados: tizzy 6.57 · ssstasonn 1.65  
-Ganador: tizzy 96% · empate 2% · ssstasonn 1%  
-Total: más de 8.5 goles 43% · menos 57%  
-Hándicap tizzy: −1.5 89% · −2.5 80%  
-🔎 **Claves**  
-• Forma: tizzy ✅✅✅✅✅ | ssstasonn ❌❌❌✅✅  
-• Partidos: tizzy 800 | ssstasonn 1644  
-• Liga: Club World Cup  
-• Unibet: 1 1.09 · X 9.00 · 2 9.50 (sin margen 81%/10%/9%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.09 (+5%) · Paf España 1.09 (+5%)  
+Actualizado 09/12/2026 04:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## nicky vs k0mych — 09/12 · 04:56
 
@@ -58,4 +20,61 @@ Hándicap nicky: −1.5 32% · −2.5 21%
 • Liga: LaLiga 2x6  
 • Unibet: 1 1.97 · X 8.00 · 2 2.00 (sin margen 45%/11%/44%) · ventaja +25%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 8.00 (+25%) · Paf España 8.00 (+25%)  
+
+## hotShot vs RossFCDK — 09/12 · 05:14
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana hotShot** @ **2.45** (Unibet) · prob 48% vs casas 36% · ventaja +17%
+
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 97.004 partidos)  
+Goles esperados: hotShot 2.56 · RossFCDK 2.31  
+Ganador: hotShot 48% · empate 21% · RossFCDK 31%  
+Total: más de 4.5 goles 54% · menos 46%  
+Hándicap hotShot: −1.5 28% · −2.5 15%  
+🔎 **Claves**  
+• Forma: hotShot ❌➖➖✅❌ | RossFCDK ✅➖❌➖❌  
+• Partidos: hotShot 892 | RossFCDK 859  
+• Liga: Serie A  
+• Unibet: 1 2.45 · X 2.48 · 2 2.95 (sin margen 35%/35%/29%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.45 (+17%) · Paf España 2.45 (+17%)  
+
+## Kosta vs k0mych — 09/12 · 05:14
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Empate** @ **7.50** (Unibet) · prob 15% vs casas 12% · ventaja +14%
+
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 97.004 partidos)  
+Goles esperados: Kosta 4.37 · k0mych 4.69  
+Ganador: Kosta 38% · empate 15% · k0mych 46%  
+Total: más de 9.5 goles 42% · menos 58%  
+Hándicap k0mych: −1.5 34% · −2.5 23%  
+🔎 **Claves**  
+• Forma: Kosta ❌✅➖➖✅ | k0mych ✅✅➖✅❌  
+• Partidos: Kosta 452 | k0mych 546  
+• Liga: LaLiga 2x6  
+• Unibet: 1 2.40 · X 7.50 · 2 1.68 (sin margen 36%/12%/52%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.50 (+14%) · Paf España 7.50 (+14%)  
+
+## RossFCDK vs OG — 09/12 · 05:26
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana RossFCDK** @ **2.70** (Unibet) · prob 43% vs casas 32% · ventaja +15%
+
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 97.004 partidos)  
+Goles esperados: RossFCDK 3.00 · OG 2.95  
+Ganador: RossFCDK 43% · empate 19% · OG 38%  
+Total: más de 5.5 goles 55% · menos 45%  
+Hándicap RossFCDK: −1.5 27% · −2.5 15%  
+🔎 **Claves**  
+• Forma: RossFCDK ✅➖❌➖❌ | OG ✅✅➖➖✅  
+• Partidos: RossFCDK 859 | OG 896  
+• Liga: Serie A  
+• Unibet: 1 2.70 · X 3.30 · 2 2.10 (sin margen 32%/26%/41%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.70 (+15%) · Paf España 2.70 (+15%)  
 
