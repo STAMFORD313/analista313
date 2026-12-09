@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 09/12/2026 08:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 09/12/2026 09:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Loka vs berg — 09/12 · 09:00
+## berg vs saportj — 09/12 · 09:36
 
-👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **6.75** (Unibet) · prob 18% vs casas 13% · ventaja +22%
+👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **6.25** (Unibet) · prob 21% vs casas 14% · ventaja +30%
 
-- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +30% (mín. 16% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 97.207 partidos)  
-Goles esperados: Loka 3.45 · berg 2.25  
-Ganador: Loka 57% · empate 18% · berg 24%  
-Total: más de 5.5 goles 51% · menos 49%  
-Hándicap Loka: −1.5 44% · −2.5 28%  
+📊 **Escenarios** (Poisson por jugador, 97.230 partidos)  
+Goles esperados: berg 2.64 · saportj 2.40  
+Ganador: berg 50% · empate 21% · saportj 30%  
+Total: más de 5.5 goles 39% · menos 61%  
+Hándicap berg: −1.5 28% · −2.5 15%  
 🔎 **Claves**  
-• Forma: Loka ❌❌❌❌➖ | berg ✅✅❌✅✅  
-• Partidos: Loka 1808 | berg 1439  
+• Forma: berg ❌✅✅❌➖ | saportj ❌❌➖❌✅  
+• Partidos: berg 1441 | saportj 1510  
 • Liga: MLS  
-• Unibet: 1 1.49 · X 6.75 · 2 3.05 (sin margen 59%/13%/29%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.75 (+22%) · Paf España 6.75 (+22%)  
+• Unibet: 1 1.52 · X 6.25 · 2 3.00 (sin margen 57%/14%/29%) · ventaja +30%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.25 (+30%) · Paf España 6.25 (+30%)  
 
-## saportj vs Smetana — 09/12 · 09:12
+## saportj vs Loka — 09/12 · 09:48
 
-👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **7.50** (Unibet) · prob 17% vs casas 12% · ventaja +29%
+👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **8.00** (Unibet) · prob 17% vs casas 11% · ventaja +34%
 
-- ✅ Valor: ventaja +29% (mín. 16% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +34% (mín. 17% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 97.207 partidos)  
-Goles esperados: saportj 2.15 · Smetana 3.26  
-Ganador: saportj 18% · empate 17% · Smetana 65%  
-Total: más de 5.5 goles 45% · menos 55%  
-Hándicap Smetana: −1.5 43% · −2.5 27%  
+📊 **Escenarios** (Poisson por jugador, 97.230 partidos)  
+Goles esperados: saportj 1.97 · Loka 3.36  
+Ganador: saportj 17% · empate 17% · Loka 66%  
+Total: más de 5.5 goles 44% · menos 56%  
+Hándicap Loka: −1.5 47% · −2.5 30%  
 🔎 **Claves**  
-• Forma: saportj ✅✅❌❌➖ | Smetana ✅✅❌✅❌  
-• Partidos: saportj 1508 | Smetana 1764  
+• Forma: saportj ❌❌➖❌✅ | Loka ❌❌❌➖✅  
+• Partidos: saportj 1510 | Loka 1809  
 • Liga: MLS  
-• Unibet: 1 3.90 · X 7.50 · 2 1.30 (sin margen 22%/12%/66%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.50 (+29%) · Paf España 7.50 (+29%)  
+• Unibet: 1 3.10 · X 8.00 · 2 1.42 (sin margen 28%/11%/61%) · ventaja +34%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 8.00 (+34%) · Paf España 8.00 (+34%)  
 
-## dirowe vs Loka — 09/12 · 09:24
+## Uncle vs Bomb1to — 09/12 · 09:55
 
-👀 candidata · 🎮⚽ FC 27 · MLS · **Gana dirowe** @ **4.30** (Unibet) · prob 27% vs casas 20% · ventaja +18%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Uncle** @ **3.05** (Unibet) · prob 42% vs casas 28% · ventaja +27%
 
-- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +27% (mín. 15% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 97.207 partidos)  
-Goles esperados: dirowe 2.38 · Loka 3.37  
-Ganador: dirowe 27% · empate 19% · Loka 54%  
-Total: más de 5.5 goles 51% · menos 49%  
-Hándicap Loka: −1.5 41% · −2.5 26%  
+📊 **Escenarios** (Poisson por jugador, 97.230 partidos)  
+Goles esperados: Uncle 2.94 · Bomb1to 2.86  
+Ganador: Uncle 41% · empate 20% · Bomb1to 39%  
+Total: más de 5.5 goles 52% · menos 48%  
+Hándicap Uncle: −1.5 27% · −2.5 15%  
 🔎 **Claves**  
-• Forma: dirowe ❌❌✅✅✅ | Loka ❌❌❌❌➖  
-• Partidos: dirowe 1340 | Loka 1808  
-• Liga: MLS  
-• Unibet: 1 4.30 · X 5.60 · 2 1.34 (sin margen 20%/15%/64%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 4.30 (+18%) · Paf España 4.30 (+18%)  
+• Forma: Uncle ✅➖❌❌✅ | Bomb1to ✅✅➖✅✅  
+• Partidos: Uncle 1099 | Bomb1to 1775  
+• Liga: Serie A  
+• Unibet: 1 3.05 · X 2.90 · 2 2.08 (sin margen 28%/30%/42%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.05 (+27%) · Paf España 3.05 (+27%)  
 
