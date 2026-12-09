@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 09/12/2026 10:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 09/12/2026 10:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## saportj vs Smetana — 09/12 · 10:32
+## Smetana vs dirowe — 09/12 · 11:08
 
-👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Gana Smetana** @ **1.70** (Unibet) · prob 68% vs casas 51% · ventaja +15%
+👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Empate** @ **7.50** (Unibet) · prob 17% vs casas 12% · ventaja +29%
 
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 97.282 partidos)  
-Goles esperados: saportj 2.47 · Smetana 3.67  
-Ganador: saportj 17% · empate 16% · Smetana 68%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap Smetana: −1.5 45% · −2.5 29%  
-🔎 **Claves**  
-• Forma: saportj ➖❌✅➖✅ | Smetana ❌❌❌➖✅  
-• Partidos: saportj 1512 | Smetana 1768  
-• Liga: EFL Championship  
-• Unibet: 1 2.88 · X 4.80 · 2 1.70 (sin margen 30%/18%/51%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.70 (+15%) · Paf España 1.70 (+15%)  
-
-## berg vs dirowe — 09/12 · 10:32
-
-👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Empate** @ **6.10** (Unibet) · prob 19% vs casas 14% · ventaja +15%
-
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +29% (mín. 15% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 97.282 partidos)  
-Goles esperados: berg 3.03 · dirowe 3.32  
-Ganador: berg 39% · empate 19% · dirowe 42%  
-Total: más de 6.5 goles 45% · menos 55%  
-Hándicap dirowe: −1.5 31% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 97.312 partidos)  
+Goles esperados: Smetana 3.80 · dirowe 3.04  
+Ganador: Smetana 54% · empate 17% · dirowe 29%  
+Total: más de 6.5 goles 53% · menos 47%  
+Hándicap Smetana: −1.5 38% · −2.5 25%  
 🔎 **Claves**  
-• Forma: berg ✅❌➖✅➖ | dirowe ✅✅➖✅❌  
-• Partidos: berg 1443 | dirowe 1344  
+• Forma: Smetana ❌➖✅✅✅ | dirowe ✅❌➖✅❌  
+• Partidos: Smetana 1770 | dirowe 1347  
 • Liga: EFL Championship  
-• Unibet: 1 2.55 · X 6.10 · 2 1.72 (sin margen 34%/14%/51%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.10 (+15%) · Paf España 6.10 (+15%)  
+• Unibet: 1 1.48 · X 7.50 · 2 2.90 (sin margen 59%/12%/30%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.50 (+29%) · Paf España 7.50 (+29%)  
 
-## RuBIX vs A1ose — 09/12 · 10:46
+## Maslja vs borees — 09/12 · 11:12
 
-👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana RuBIX** @ **2.65** (Unibet) · prob 42% vs casas 33% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana borees** @ **2.75** (Unibet) · prob 47% vs casas 32% · ventaja +28%
 
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 97.282 partidos)  
-Goles esperados: RuBIX 3.10 · A1ose 2.94  
-Ganador: RuBIX 42% · empate 19% · A1ose 39%  
-Total: más de 6.5 goles 40% · menos 60%  
-Hándicap RuBIX: −1.5 29% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 97.312 partidos)  
+Goles esperados: Maslja 2.98 · borees 3.34  
+Ganador: Maslja 35% · empate 19% · borees 47%  
+Total: más de 6.5 goles 44% · menos 56%  
+Hándicap borees: −1.5 32% · −2.5 19%  
 🔎 **Claves**  
-• Forma: RuBIX ✅❌❌➖✅ | A1ose ➖✅➖✅➖  
-• Partidos: RuBIX 780 | A1ose 1570  
-• Liga: Champions League AFC  
-• Unibet: 1 2.65 · X 4.80 · 2 1.78 (sin margen 33%/18%/49%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.65 (+12%) · Paf España 2.65 (+12%)  
+• Forma: Maslja ❌✅✅➖❌ | borees ✅✅❌➖✅  
+• Partidos: Maslja 1331 | borees 1297  
+• Liga: World Cup A  
+• Unibet: 1 1.79 · X 4.50 · 2 2.75 (sin margen 49%/19%/32%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.75 (+28%) · Paf España 2.75 (+28%)  
+
+## berg vs Loka — 09/12 · 11:20
+
+👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Empate** @ **8.00** (Unibet) · prob 16% vs casas 11% · ventaja +28%
+
+- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 97.312 partidos)  
+Goles esperados: berg 2.60 · Loka 4.06  
+Ganador: berg 23% · empate 16% · Loka 61%  
+Total: más de 6.5 goles 50% · menos 50%  
+Hándicap Loka: −1.5 49% · −2.5 34%  
+🔎 **Claves**  
+• Forma: berg ✅➖❌❌❌ | Loka ❌➖❌✅✅  
+• Partidos: berg 1446 | Loka 1814  
+• Liga: EFL Championship  
+• Unibet: 1 3.45 · X 8.00 · 2 1.36 (sin margen 25%/11%/64%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 8.00 (+28%) · Paf España 8.00 (+28%)  
 
