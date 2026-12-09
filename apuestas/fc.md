@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 09/12/2026 12:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 09/12/2026 12:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Maslja vs borees — 09/12 · 12:36
+## Loka vs Smetana — 09/12 · 13:06
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana borees** @ **2.45** (Unibet) · prob 45% vs casas 36% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Empate** @ **6.10** (Unibet) · prob 18% vs casas 14% · ventaja +13%
 
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 97.387 partidos)  
-Goles esperados: Maslja 3.05 · borees 3.32  
-Ganador: Maslja 36% · empate 19% · borees 45%  
-Total: más de 6.5 goles 45% · menos 55%  
-Hándicap borees: −1.5 31% · −2.5 18%  
-🔎 **Claves**  
-• Forma: Maslja ✅➖✅➖➖ | borees ❌❌❌➖✅  
-• Partidos: Maslja 1337 | borees 1303  
-• Liga: World Cup A  
-• Unibet: 1 2.02 · X 4.10 · 2 2.45 (sin margen 43%/21%/36%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.45 (+11%) · Paf España 2.45 (+11%)  
-
-## berg vs dirowe — 09/12 · 12:42
-
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Empate** @ **5.75** (Unibet) · prob 19% vs casas 15% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 97.387 partidos)  
-Goles esperados: berg 2.97 · dirowe 3.18  
-Ganador: berg 36% · empate 19% · dirowe 45%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap dirowe: −1.5 30% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 97.412 partidos)  
+Goles esperados: Loka 3.43 · Smetana 3.09  
+Ganador: Loka 44% · empate 18% · Smetana 38%  
+Total: más de 6.5 goles 48% · menos 52%  
+Hándicap Loka: −1.5 32% · −2.5 19%  
 🔎 **Claves**  
-• Forma: berg ✅✅➖❌✅ | dirowe ❌✅➖❌❌  
-• Partidos: berg 1451 | dirowe 1352  
+• Forma: Loka ❌✅✅❌✅ | Smetana ✅✅❌✅✅  
+• Partidos: Loka 1821 | Smetana 1777  
 • Liga: Portugal Primera  
-• Unibet: 1 2.43 · X 5.75 · 2 1.82 (sin margen 36%/15%/48%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.75 (+10%) · Paf España 5.75 (+10%)  
+• Unibet: 1 1.68 · X 6.10 · 2 2.65 (sin margen 52%/14%/33%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.10 (+13%) · Paf España 6.10 (+13%)  
 
-## mko1919 vs Bomb1to — 09/12 · 12:51
+## berg vs saportj — 09/12 · 13:06
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Bomb1to** @ **1.81** (Unibet) · prob 61% vs casas 48% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Empate** @ **5.80** (Unibet) · prob 19% vs casas 15% · ventaja +12%
 
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 97.387 partidos)  
-Goles esperados: mko1919 2.74 · Bomb1to 3.72  
-Ganador: mko1919 22% · empate 17% · Bomb1to 61%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap Bomb1to: −1.5 41% · −2.5 27%  
+📊 **Escenarios** (Poisson por jugador, 97.412 partidos)  
+Goles esperados: berg 3.08 · saportj 2.65  
+Ganador: berg 51% · empate 19% · saportj 30%  
+Total: más de 5.5 goles 51% · menos 49%  
+Hándicap berg: −1.5 32% · −2.5 19%  
 🔎 **Claves**  
-• Forma: mko1919 ❌➖✅❌✅ | Bomb1to ✅✅✅✅➖  
-• Partidos: mko1919 1653 | Bomb1to 1787  
-• Liga: World Cup B  
-• Unibet: 1 3.20 · X 3.50 · 2 1.81 (sin margen 27%/25%/48%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.81 (+11%) · Paf España 1.81 (+11%)  
+• Forma: berg ➖❌✅❌✅ | saportj ❌❌✅➖❌  
+• Partidos: berg 1453 | saportj 1522  
+• Liga: Portugal Primera  
+• Unibet: 1 1.64 · X 5.80 · 2 2.85 (sin margen 54%/15%/31%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.80 (+12%) · Paf España 5.80 (+12%)  
+
+## Smetana vs dirowe — 09/12 · 13:18
+
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Empate** @ **6.50** (Unibet) · prob 17% vs casas 13% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 97.412 partidos)  
+Goles esperados: Smetana 3.75 · dirowe 2.86  
+Ganador: Smetana 56% · empate 17% · dirowe 26%  
+Total: más de 6.5 goles 49% · menos 51%  
+Hándicap Smetana: −1.5 40% · −2.5 26%  
+🔎 **Claves**  
+• Forma: Smetana ✅✅❌✅✅ | dirowe ➖❌❌➖❌  
+• Partidos: Smetana 1777 | dirowe 1354  
+• Liga: Portugal Primera  
+• Unibet: 1 1.52 · X 6.50 · 2 2.95 (sin margen 57%/13%/29%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.50 (+12%) · Paf España 6.50 (+12%)  
 
