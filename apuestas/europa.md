@@ -1,47 +1,6 @@
 # 🏆 Champions·Europa · apuestas de valor
 
-Actualizado 09/12/2026 18:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Real Betis vs Como — 09/12 · 18:45
-
-👀 candidata · 🏆 Champions League · **Gana Real Betis** @ **2.70** (DraftKings) · prob 40% vs casas 36% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 8% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏆 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 5.223 partidos y bajas)  
-1 44% · X 21% · 2 36%  
-Casas: 1 36% · X 25% · 2 39%  
-Hándicap COMO +145 · Total puntos 3.5  
-🔎 **Claves**  
-• Forma: Real Betis ✅✅✅❌✅ | Como ✅❌✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Real Betis: sin bajas; Como: sin bajas  
-• Favorito de las casas: Como @ 2.45  
-📐 **Estadísticas esperadas** · cruce de las dos ligas, sin backtest en Europa  
-Córners 5.1 - 4.6: total +10.5 38% · Real Betis +5.5 40% · Como +4.5 47%  
-Tarjetas 2.1 - 2.1: total +4.5 42% · Real Betis +2.5 36% · Como +2.5 36%  
-Faltas 11.7 - 11.5: total +24.5 39% · Real Betis +11.5 50% · Como +12.5 37%  
-Tiros a puerta 4.8 - 4.4: total +9.5 44% · Real Betis +5.5 35% · Como +4.5 45%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Real Betis + Menos de 2.5 tarjetas de Real Betis + Menos de 12.5 faltas de Como → prob. 26%, cuota justa 3.90 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Real Betis + Menos de 2.5 tarjetas de Real Betis + Menos de 12.5 faltas de Como + Menos de 10.5 córners → prob. 16%, cuota justa 6.20  
-
-## Slovan Bratislava vs Shakhtar Donetsk — 09/12 · 18:45
-
-👀 candidata · 🏆 Champions League · **Gana Shakhtar Donetsk** @ **1.65** (DraftKings) · prob 57% vs casas 58% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏆 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 5.223 partidos y bajas)  
-1 25% · X 19% · 2 56%  
-Casas: 1 19% · X 23% · 2 58%  
-Hándicap SHK -155 · Total puntos 2.5  
-🔎 **Claves**  
-• Forma: Slovan Bratislava ❌❌❌❌❌ | Shakhtar Donetsk ➖✅❌❌❌  
-• H2H: sin precedentes  
-• Bajas: Slovan Bratislava: sin bajas; Shakhtar Donetsk: sin bajas  
-• Favorito de las casas: Shakhtar Donetsk @ 1.65  
+Actualizado 09/12/2026 19:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Arsenal vs Real Madrid — 09/12 · 21:00
 
