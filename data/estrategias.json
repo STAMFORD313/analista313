@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-09 01:25",
+ "fecha": "2026-12-09 01:55",
  "n": 10129,
  "rentables": [
   {
@@ -569,17 +569,6 @@
    "clv": -0.0198,
    "clv_se": 0.003,
    "clv_n": 525
-  },
-  {
-   "segmento": "mercado=1X2 · ventaja=5-15%",
-   "n": 2220,
-   "roi": -0.0653,
-   "se": 0.0309,
-   "roi_antigua": -0.0716,
-   "roi_nueva": -0.0575,
-   "clv": -0.014,
-   "clv_se": 0.0084,
-   "clv_n": 61
   },
   {
    "segmento": "deporte=⚽ · cuota=1.5-2 · ventaja=<0",
