@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 09/12/2026 09:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 09/12/2026 10:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## v1nniePuh vs flamez — 09/12 · 10:14
+## saportj vs Smetana — 09/12 · 10:32
 
-👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana flamez** @ **2.38** (Unibet) · prob 50% vs casas 37% · ventaja +18%
+👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Gana Smetana** @ **1.70** (Unibet) · prob 68% vs casas 51% · ventaja +15%
 
-- ✅ Valor: ventaja +18% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 97.282 partidos)  
+Goles esperados: saportj 2.47 · Smetana 3.67  
+Ganador: saportj 17% · empate 16% · Smetana 68%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap Smetana: −1.5 45% · −2.5 29%  
+🔎 **Claves**  
+• Forma: saportj ➖❌✅➖✅ | Smetana ❌❌❌➖✅  
+• Partidos: saportj 1512 | Smetana 1768  
+• Liga: EFL Championship  
+• Unibet: 1 2.88 · X 4.80 · 2 1.70 (sin margen 30%/18%/51%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.70 (+15%) · Paf España 1.70 (+15%)  
+
+## berg vs dirowe — 09/12 · 10:32
+
+👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Empate** @ **6.10** (Unibet) · prob 19% vs casas 14% · ventaja +15%
+
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 97.282 partidos)  
+Goles esperados: berg 3.03 · dirowe 3.32  
+Ganador: berg 39% · empate 19% · dirowe 42%  
+Total: más de 6.5 goles 45% · menos 55%  
+Hándicap dirowe: −1.5 31% · −2.5 18%  
+🔎 **Claves**  
+• Forma: berg ✅❌➖✅➖ | dirowe ✅✅➖✅❌  
+• Partidos: berg 1443 | dirowe 1344  
+• Liga: EFL Championship  
+• Unibet: 1 2.55 · X 6.10 · 2 1.72 (sin margen 34%/14%/51%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.10 (+15%) · Paf España 6.10 (+15%)  
+
+## RuBIX vs A1ose — 09/12 · 10:46
+
+👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana RuBIX** @ **2.65** (Unibet) · prob 42% vs casas 33% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 97.256 partidos)  
-Goles esperados: v1nniePuh 4.40 · flamez 4.77  
-Ganador: v1nniePuh 35% · empate 15% · flamez 50%  
-Total: más de 9.5 goles 43% · menos 57%  
-Hándicap flamez: −1.5 35% · −2.5 24%  
+📊 **Escenarios** (Poisson por jugador, 97.282 partidos)  
+Goles esperados: RuBIX 3.10 · A1ose 2.94  
+Ganador: RuBIX 42% · empate 19% · A1ose 39%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap RuBIX: −1.5 29% · −2.5 17%  
 🔎 **Claves**  
-• Forma: v1nniePuh ❌➖✅❌❌ | flamez ✅❌✅❌❌  
-• Partidos: v1nniePuh 1045 | flamez 1167  
-• Liga: Champions League A 2x6  
-• Unibet: 1 1.83 · X 6.00 · 2 2.38 (sin margen 48%/15%/37%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.38 (+18%) · Paf España 2.38 (+18%)  
-
-## Maslja vs borees — 09/12 · 10:16
-
-👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana borees** @ **2.75** (Unibet) · prob 45% vs casas 32% · ventaja +24%
-
-- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 97.256 partidos)  
-Goles esperados: Maslja 3.06 · borees 3.40  
-Ganador: Maslja 36% · empate 18% · borees 45%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap borees: −1.5 32% · −2.5 19%  
-🔎 **Claves**  
-• Forma: Maslja ➖✅✅➖❌ | borees ✅❌✅✅✅  
-• Partidos: Maslja 1327 | borees 1293  
-• Liga: Ligue 1  
-• Unibet: 1 1.82 · X 4.35 · 2 2.75 (sin margen 48%/20%/32%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.75 (+24%) · Paf España 2.75 (+24%)  
-
-## Bomb1to vs Wboy — 09/12 · 10:19
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Wboy** @ **3.25** (Unibet) · prob 38% vs casas 27% · ventaja +24%
-
-- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 97.256 partidos)  
-Goles esperados: Bomb1to 3.98 · Wboy 3.85  
-Ganador: Bomb1to 45% · empate 17% · Wboy 38%  
-Total: más de 7.5 goles 52% · menos 48%  
-Hándicap Bomb1to: −1.5 31% · −2.5 19%  
-🔎 **Claves**  
-• Forma: Bomb1to ✅✅❌✅❌ | Wboy ✅✅❌✅✅  
-• Partidos: Bomb1to 1778 | Wboy 1523  
-• Liga: Serie A  
-• Unibet: 1 1.63 · X 4.50 · 2 3.25 (sin margen 54%/19%/27%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.25 (+24%) · Paf España 3.25 (+24%)  
+• Forma: RuBIX ✅❌❌➖✅ | A1ose ➖✅➖✅➖  
+• Partidos: RuBIX 780 | A1ose 1570  
+• Liga: Champions League AFC  
+• Unibet: 1 2.65 · X 4.80 · 2 1.78 (sin margen 33%/18%/49%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.65 (+12%) · Paf España 2.65 (+12%)  
 
