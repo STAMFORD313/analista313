@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 09/12/2026 05:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 09/12/2026 06:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## ssstasonn vs kkikus — 09/12 · 05:59
+## Frantsuz vs v1nniePuh — 09/12 · 06:36
 
-👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Empate** @ **7.00** (Unibet) · prob 16% vs casas 12% · ventaja +14%
+👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana Frantsuz** @ **2.12** (Unibet) · prob 55% vs casas 42% · ventaja +16%
 
-- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 97.052 partidos)  
-Goles esperados: ssstasonn 2.61 · kkikus 3.79  
-Ganador: ssstasonn 21% · empate 16% · kkikus 63%  
-Total: más de 6.5 goles 46% · menos 54%  
-Hándicap kkikus: −1.5 44% · −2.5 29%  
-🔎 **Claves**  
-• Forma: ssstasonn ❌❌➖➖❌ | kkikus ❌❌➖❌❌  
-• Partidos: ssstasonn 1649 | kkikus 1538  
-• Liga: Club World Cup  
-• Unibet: 1 3.25 · X 7.00 · 2 1.42 (sin margen 27%/12%/61%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.00 (+14%) · Paf España 7.00 (+14%)  
-
-## RossFCDK vs hotShot — 09/12 · 06:14
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana hotShot** @ **2.45** (Unibet) · prob 46% vs casas 35% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 97.052 partidos)  
-Goles esperados: RossFCDK 2.28 · hotShot 2.54  
-Ganador: RossFCDK 33% · empate 22% · hotShot 46%  
-Total: más de 4.5 goles 53% · menos 47%  
+📊 **Escenarios** (Poisson por jugador, 97.074 partidos)  
+Goles esperados: Frantsuz 4.84 · v1nniePuh 4.23  
+Ganador: Frantsuz 55% · empate 15% · v1nniePuh 30%  
+Total: más de 9.5 goles 42% · menos 58%  
+Hándicap Frantsuz: −1.5 38% · −2.5 26%  
+🔎 **Claves**  
+• Forma: Frantsuz ❌✅❌✅✅ | v1nniePuh ✅❌❌❌✅  
+• Partidos: Frantsuz 1024 | v1nniePuh 1036  
+• Liga: Premier League 2x6  
+• Unibet: 1 2.12 · X 7.00 · 2 1.93 (sin margen 42%/13%/46%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.12 (+16%) · Paf España 2.12 (+16%)  
+
+## hotShot vs OG — 09/12 · 06:38
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana OG** @ **3.80** (Unibet) · prob 32% vs casas 23% · ventaja +24%
+
+- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 97.074 partidos)  
+Goles esperados: hotShot 2.63 · OG 2.37  
+Ganador: hotShot 46% · empate 21% · OG 33%  
+Total: más de 4.5 goles 56% · menos 44%  
 Hándicap hotShot: −1.5 28% · −2.5 15%  
 🔎 **Claves**  
-• Forma: RossFCDK ❌❌❌✅❌ | hotShot ❌❌➖✅❌  
-• Partidos: RossFCDK 863 | hotShot 896  
+• Forma: hotShot ➖✅❌➖✅ | OG ✅❌❌✅➖  
+• Partidos: hotShot 898 | OG 901  
 • Liga: Serie A  
-• Unibet: 1 2.90 · X 2.50 · 2 2.45 (sin margen 30%/35%/35%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.45 (+12%) · Paf España 2.45 (+12%)  
+• Unibet: 1 1.75 · X 3.20 · 2 3.80 (sin margen 50%/27%/23%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.80 (+24%) · Paf España 3.80 (+24%)  
 
-## flamez vs Frantsuz — 09/12 · 06:18
+## Bomb1to vs Uncle — 09/12 · 06:45
 
-👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana Frantsuz** @ **2.38** (Unibet) · prob 48% vs casas 37% · ventaja +13%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Uncle** @ **3.00** (Unibet) · prob 41% vs casas 29% · ventaja +24%
 
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 97.052 partidos)  
-Goles esperados: flamez 4.18 · Frantsuz 4.29  
-Ganador: flamez 37% · empate 16% · Frantsuz 48%  
-Total: más de 8.5 goles 47% · menos 53%  
-Hándicap Frantsuz: −1.5 31% · −2.5 20%  
+📊 **Escenarios** (Poisson por jugador, 97.074 partidos)  
+Goles esperados: Bomb1to 2.74 · Uncle 2.86  
+Ganador: Bomb1to 38% · empate 20% · Uncle 41%  
+Total: más de 5.5 goles 49% · menos 51%  
+Hándicap Uncle: −1.5 27% · −2.5 15%  
 🔎 **Claves**  
-• Forma: flamez ✅❌✅✅✅ | Frantsuz ❌✅❌✅✅  
-• Partidos: flamez 1157 | Frantsuz 1024  
-• Liga: Premier League 2x6  
-• Unibet: 1 1.85 · X 5.60 · 2 2.38 (sin margen 47%/16%/37%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.38 (+13%) · Paf España 2.38 (+13%)  
+• Forma: Bomb1to ➖✅✅❌❌ | Uncle ✅✅➖❌➖  
+• Partidos: Bomb1to 1766 | Uncle 1089  
+• Liga: World Cup A  
+• Unibet: 1 2.14 · X 2.85 · 2 3.00 (sin margen 41%/30%/29%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.00 (+24%) · Paf España 3.00 (+24%)  
 
