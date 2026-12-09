@@ -1008,9 +1008,6 @@
   "cbb|2026-12-12|UC Irvine Anteaters|Northern Iowa Panthers",
   "cbb|2026-12-12|San Diego State Aztecs|Montana State Bobcats",
   "nba|2026-12-12|Boston Celtics|San Antonio Spurs",
-  "fc|2412644",
-  "cs2|134610",
-  "cs2|134611",
   "cs2|135531",
   "cs2|134612",
   "cs2|134613",
@@ -2010,7 +2007,14 @@
   "fc|2421854",
   "fc|2422662",
   "fc|2422665",
-  "fc|2424745"
+  "fc|2424745",
+  "atp|2026-12-11|Martin Landaluce|Federico Cina",
+  "atp|2026-12-11|Darwin Blanch|Joel Josef Schwaerzler",
+  "atp|2026-12-11|Moise Kouame|Rei Sakamoto",
+  "atp|2026-12-11|Jan Kumstat|Pierluigi Basile",
+  "fc|2424746",
+  "fc|2422246",
+  "fc|2424748"
  ],
  "signals": [
   {
@@ -5190,56 +5194,6 @@
     "modelo": null
    },
    "placed": false
-  },
-  {
-   "market": "A",
-   "pick": "kirman",
-   "odds": 3.05,
-   "book": "Unibet",
-   "implied": 0.286,
-   "edge": 0.257,
-   "sin_stake": true,
-   "p": 0.412,
-   "key": "fc|2417362",
-   "match": "hrk vs kirman",
-   "start": "2026-12-06T22:10:00+00:00",
-   "league": "🎮⚽ FC 27 · Portugal Primera",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle hrk vs kirman (Portugal Primera): goles esperados 2.77-2.81, 1X2 39%/20%/41%. Sin cuotas de casa.",
-   "captured": "2026-12-06T21:56",
-   "version": "bcaacb1",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "2-1",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "Skif",
-   "odds": 4.0,
-   "book": "Unibet",
-   "implied": 0.217,
-   "edge": 0.24,
-   "sin_stake": true,
-   "p": 0.31,
-   "key": "fc|2417361",
-   "match": "Kholys vs Skif",
-   "start": "2026-12-06T22:10:00+00:00",
-   "league": "🎮⚽ FC 27 · Portugal Primera",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Kholys vs Skif (Portugal Primera): goles esperados 3.36-2.75, 1X2 51%/18%/31%. Sin cuotas de casa.",
-   "captured": "2026-12-06T21:56",
-   "version": "bcaacb1",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "4-0",
-   "result": false,
-   "close_p": null,
-   "logged": true
   },
   {
    "market": "A",
@@ -12801,7 +12755,11 @@
    "version": "df37ef4",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-1",
+   "close_p": 0.4896,
+   "logged": true
   },
   {
    "market": "A",
@@ -18797,7 +18755,11 @@
    "version": "09c8f75",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-2",
+   "close_p": 0.4391,
+   "logged": true
   },
   {
    "market": "A",
@@ -19188,26 +19150,16 @@
    "start": "2026-12-09T22:07:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 97.927 partidos)",
-    "Goles esperados: Simaponika 1.88 · tizzy 4.37",
-    "Ganador: Simaponika 8% · empate 10% · tizzy 82%",
-    "Total: más de 6.5 goles 43% · menos 57%",
-    "Hándicap tizzy: −1.5 65% · −2.5 49%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Simaponika ❌❌✅❌❌ | tizzy ➖✅✅✅✅",
-    "• Partidos: Simaponika 1627 | tizzy 810",
-    "• Liga: World Cup A",
-    "• Unibet: 1 5.25 · X 5.50 · 2 1.28 (sin margen 17%/16%/68%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.28 (+5%) · Paf España 1.28 (+5%)"
-   ],
    "context": "EA FC Esoccer Battle Simaponika vs tizzy (World Cup A): goles esperados 1.88-4.37, 1X2 8%/10%/82%. Sin cuotas de casa.",
    "captured": "2026-12-09T21:31",
    "version": "7030cf4",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "0-5",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -19223,26 +19175,88 @@
    "start": "2026-12-09T22:16:00+00:00",
    "league": "🎮⚽ FC 27 · LaLiga",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 97.953 partidos)",
-    "Goles esperados: w1nkos 2.84 · Lumix 3.17",
-    "Ganador: w1nkos 31% · empate 19% · Lumix 51%",
-    "Total: más de 6.5 goles 39% · menos 61%",
-    "Hándicap Lumix: −1.5 31% · −2.5 18%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: w1nkos ✅❌✅➖➖ | Lumix ✅❌➖✅❌",
-    "• Partidos: w1nkos 1628 | Lumix 1555",
-    "• Liga: LaLiga",
-    "• Unibet: 1 2.23 · X 4.20 · 2 2.16 (sin margen 39%/21%/40%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.16 (+9%) · Paf España 2.16 (+9%)"
-   ],
    "context": "EA FC Esoccer Battle w1nkos vs Lumix (LaLiga): goles esperados 2.84-3.17, 1X2 31%/19%/51%. Sin cuotas de casa.",
    "captured": "2026-12-09T22:01",
    "version": "ac5c075",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "H",
+   "pick": "hotShot",
+   "odds": 2.48,
+   "book": "Unibet",
+   "implied": 0.349,
+   "edge": 0.176,
+   "sin_stake": true,
+   "p": 0.474,
+   "key": "fc|2424746",
+   "match": "hotShot vs RossFCDK",
+   "start": "2026-12-09T22:34:00+00:00",
+   "league": "🎮⚽ FC 27 · Portugal Primera",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 97.971 partidos)",
+    "Goles esperados: hotShot 2.51 · RossFCDK 2.28",
+    "Ganador: hotShot 47% · empate 22% · RossFCDK 31%",
+    "Total: más de 4.5 goles 52% · menos 48%",
+    "Hándicap hotShot: −1.5 27% · −2.5 14%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: hotShot ✅❌➖➖✅ | RossFCDK ❌✅✅➖❌",
+    "• Partidos: hotShot 905 | RossFCDK 872",
+    "• Liga: Portugal Primera",
+    "• Unibet: 1 2.48 · X 2.43 · 2 2.95 (sin margen 35%/36%/29%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.48 (+18%) · Paf España 2.48 (+18%)"
+   ],
+   "context": "EA FC Esoccer Battle hotShot vs RossFCDK (Portugal Primera): goles esperados 2.51-2.28, 1X2 47%/22%/31%. Sin cuotas de casa.",
+   "captured": "2026-12-09T22:31",
+   "version": "ef0ddbd",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "anunciada": true
+  },
+  {
+   "market": "H",
+   "pick": "rostyk",
+   "odds": 3.05,
+   "book": "Unibet",
+   "implied": 0.284,
+   "edge": 0.127,
+   "sin_stake": true,
+   "p": 0.37,
+   "key": "fc|2422246",
+   "match": "rostyk vs zaha",
+   "start": "2026-12-09T22:36:00+00:00",
+   "league": "🎮⚽ FC 27 · Argentina Super League 2x6",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 97.971 partidos)",
+    "Goles esperados: rostyk 4.90 · zaha 5.50",
+    "Ganador: rostyk 37% · empate 14% · zaha 49%",
+    "Total: más de 10.5 goles 47% · menos 53%",
+    "Hándicap zaha: −1.5 39% · −2.5 27%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: rostyk ✅❌✅✅❌ | zaha ❌✅✅✅❌",
+    "• Partidos: rostyk 508 | zaha 544",
+    "• Liga: Argentina Super League 2x6",
+    "• Unibet: 1 3.05 · X 6.50 · 2 1.49 (sin margen 28%/13%/58%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 3.05 (+13%) · Paf España 3.05 (+13%)"
+   ],
+   "context": "EA FC Esoccer Battle rostyk vs zaha (Argentina Super League 2x6): goles esperados 4.90-5.50, 1X2 37%/14%/49%. Sin cuotas de casa.",
+   "captured": "2026-12-09T22:31",
+   "version": "ef0ddbd",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "anunciada": true
   }
  ],
  "bank": {
@@ -19705,7 +19719,7 @@
  },
  "scoreboard_id": 156,
  "scoreboard_text": "📊 <b>MARCADOR DEL BOT</b>\n━━━━━━━━━━━━━━━\n🟩 Ganadas: <b>11</b> (37 %)\n🟥 Perdidas: <b>19</b> (63 %)\n⏳ En juego: 0\n\nÚltimas 30:\n🟥🟥🟥🟩🟥🟩🟥🟥🟥🟥🟥🟥🟥🟥🟩🟥🟥🟩🟩🟩🟩🟩🟥🟥🟥🟥🟩🟩🟥🟩\n━━━━━━━━━━━━━━━\n💵 Beneficio -17.17 $ · ROI -30.9 %\n📐 CLV medio +2.5 % (cuota cogida vs cierre)\n💰 Banca: <b>82.83 €</b> (-17.17 € desde 100 €) · libre 82.83 €{\"inline_keyboard\": [[{\"text\": \"\\ud83d\\udcc8 Ver historial completo y fallos\", \"url\": \"https://github.com/STAMFORD313/analista313/blob/main/ESTADISTICAS.md\"}], [{\"text\": \"\\u26bd F\\u00fatbol\", \"callback_data\": \"dep:futbol\"}, {\"text\": \"\\ud83c\\udfc0 NBA\\u00b7NCAA\", \"callback_data\": \"dep:nba\"}, {\"text\": \"\\ud83c\\udfc8 NFL\\u00b7NCAA\", \"callback_data\": \"dep:nfl\"}], [{\"text\": \"\\ud83c\\udfc6 Champions\\u00b7Europa\", \"callback_data\": \"dep:europa\"}, {\"text\": \"\\ud83c\\udfd2 NHL\", \"callback_data\": \"dep:nhl\"}, {\"text\": \"\\u26be MLB\", \"callback_data\": \"dep:mlb\"}], [{\"text\": \"\\ud83e\\udd4a UFC\", \"callback_data\": \"dep:ufc\"}, {\"text\": \"\\ud83c\\udfbe Tenis\", \"callback_data\": \"dep:tenis\"}, {\"text\": \"\\ud83c\\udfae CS2\", \"callback_data\": \"dep:cs2\"}], [{\"text\": \"\\ud83d\\udc09 Dota 2\", \"callback_data\": \"dep:dota2\"}, {\"text\": \"\\ud83e\\uddd9 LoL\", \"callback_data\": \"dep:lol\"}, {\"text\": \"\\ud83d\\udd2b R6 Siege\", \"callback_data\": \"dep:r6\"}], [{\"text\": \"\\ud83d\\udcf1 MLBB\", \"callback_data\": \"dep:mlbb\"}, {\"text\": \"\\ud83c\\udfae\\u26bd FC 27\", \"callback_data\": \"dep:fc\"}]]}",
- "fc_sent": "2026-12-09T18:30:19.603047+00:00",
+ "fc_sent": "2026-12-09T22:31:40.717211+00:00",
  "sgp": {
   "N1|2026-12-06|Den Haag|Excelsior": {
    "match": "Den Haag vs Excelsior",
@@ -19872,81 +19886,6 @@
    ],
    "anunciada": true
   },
-  "ucl|2026-12-09|Arsenal|Real Madrid": {
-   "match": "Arsenal vs Real Madrid",
-   "start": "2026-12-09T20:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.31,
-     "legs": [
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 12.5,
-       "p": 0.7208,
-       "text": "Menos de 12.5 faltas de Real Madrid",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6832,
-       "text": "Menos de 5.5 tiros a puerta de Arsenal",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6405,
-       "text": "Menos de 2.5 tarjetas de Arsenal",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.2011,
-     "legs": [
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 12.5,
-       "p": 0.7208,
-       "text": "Menos de 12.5 faltas de Real Madrid",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6832,
-       "text": "Menos de 5.5 tiros a puerta de Arsenal",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6405,
-       "text": "Menos de 2.5 tarjetas de Arsenal",
-       "odds": null
-      },
-      {
-       "var": "corners_t",
-       "sign": -1,
-       "line": 10.5,
-       "p": 0.6352,
-       "text": "Menos de 10.5 córners",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": false
-  },
   "ucl|2026-12-09|Borussia Dortmund|Internazionale": {
    "match": "Borussia Dortmund vs Internazionale",
    "start": "2026-12-09T20:00:00+00:00",
@@ -20023,397 +19962,6 @@
        "line": 2.5,
        "p": 0.6256,
        "text": "Más de 2.5 goles",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": false
-  },
-  "ucl|2026-12-09|LASK Linz|Fenerbahce": {
-   "match": "LASK Linz vs Fenerbahce",
-   "start": "2026-12-09T20:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4553,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 6.5,
-       "p": 0.814,
-       "text": "Menos de 6.5 tiros a puerta de Borussia Dortmund",
-       "odds": null
-      },
-      {
-       "var": "cards_a",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7562,
-       "text": "Menos de 2.5 tarjetas de Internazionale",
-       "odds": null
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.6883,
-       "text": "Menos de 11.5 faltas de Internazionale",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1801,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 6.5,
-       "p": 0.814,
-       "text": "Menos de 6.5 tiros a puerta de Borussia Dortmund",
-       "odds": null
-      },
-      {
-       "var": "cards_a",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7562,
-       "text": "Menos de 2.5 tarjetas de Internazionale",
-       "odds": null
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.6883,
-       "text": "Menos de 11.5 faltas de Internazionale",
-       "odds": null
-      },
-      {
-       "var": "corners_t",
-       "sign": -1,
-       "line": 10.5,
-       "p": 0.6489,
-       "text": "Menos de 10.5 córners",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.6256,
-       "text": "Más de 2.5 goles",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": false
-  },
-  "ucl|2026-12-09|Lens|Bodo/Glimt": {
-   "match": "Lens vs Bodo/Glimt",
-   "start": "2026-12-09T20:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4553,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 6.5,
-       "p": 0.814,
-       "text": "Menos de 6.5 tiros a puerta de Borussia Dortmund",
-       "odds": null
-      },
-      {
-       "var": "cards_a",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7562,
-       "text": "Menos de 2.5 tarjetas de Internazionale",
-       "odds": null
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.6883,
-       "text": "Menos de 11.5 faltas de Internazionale",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1801,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 6.5,
-       "p": 0.814,
-       "text": "Menos de 6.5 tiros a puerta de Borussia Dortmund",
-       "odds": null
-      },
-      {
-       "var": "cards_a",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7562,
-       "text": "Menos de 2.5 tarjetas de Internazionale",
-       "odds": null
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.6883,
-       "text": "Menos de 11.5 faltas de Internazionale",
-       "odds": null
-      },
-      {
-       "var": "corners_t",
-       "sign": -1,
-       "line": 10.5,
-       "p": 0.6489,
-       "text": "Menos de 10.5 córners",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.6256,
-       "text": "Más de 2.5 goles",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": false
-  },
-  "ucl|2026-12-09|Liverpool|FC Porto": {
-   "match": "Liverpool vs FC Porto",
-   "start": "2026-12-09T20:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4203,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7572,
-       "text": "Menos de 5.5 tiros a puerta de Liverpool",
-       "odds": null
-      },
-      {
-       "var": "cards_t",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7428,
-       "text": "Menos de 5.5 tarjetas",
-       "odds": null
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 13.5,
-       "p": 0.7151,
-       "text": "Menos de 13.5 faltas de FC Porto",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.2685,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7572,
-       "text": "Menos de 5.5 tiros a puerta de Liverpool",
-       "odds": null
-      },
-      {
-       "var": "cards_t",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7428,
-       "text": "Menos de 5.5 tarjetas",
-       "odds": null
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 13.5,
-       "p": 0.7151,
-       "text": "Menos de 13.5 faltas de FC Porto",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.5917,
-       "text": "Menos de 5.5 córners de Liverpool",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": false
-  },
-  "ucl|2026-12-09|PSV Eindhoven|Atlético Madrid": {
-   "match": "PSV Eindhoven vs Atlético Madrid",
-   "start": "2026-12-09T20:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4203,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7572,
-       "text": "Menos de 5.5 tiros a puerta de Liverpool",
-       "odds": null
-      },
-      {
-       "var": "cards_t",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7428,
-       "text": "Menos de 5.5 tarjetas",
-       "odds": null
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 13.5,
-       "p": 0.7151,
-       "text": "Menos de 13.5 faltas de FC Porto",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.2685,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7572,
-       "text": "Menos de 5.5 tiros a puerta de Liverpool",
-       "odds": null
-      },
-      {
-       "var": "cards_t",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7428,
-       "text": "Menos de 5.5 tarjetas",
-       "odds": null
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 13.5,
-       "p": 0.7151,
-       "text": "Menos de 13.5 faltas de FC Porto",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.5917,
-       "text": "Menos de 5.5 córners de Liverpool",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": false
-  },
-  "ucl|2026-12-09|VfB Stuttgart|Lille": {
-   "match": "VfB Stuttgart vs Lille",
-   "start": "2026-12-09T20:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.3167,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 6.5,
-       "p": 0.7463,
-       "text": "Menos de 6.5 tiros a puerta de VfB Stuttgart",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.669,
-       "text": "Menos de 2.5 tarjetas de VfB Stuttgart",
-       "odds": null
-      },
-      {
-       "var": "corners_t",
-       "sign": -1,
-       "line": 10.5,
-       "p": 0.6263,
-       "text": "Menos de 10.5 córners",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1958,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 6.5,
-       "p": 0.7463,
-       "text": "Menos de 6.5 tiros a puerta de VfB Stuttgart",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.669,
-       "text": "Menos de 2.5 tarjetas de VfB Stuttgart",
-       "odds": null
-      },
-      {
-       "var": "corners_t",
-       "sign": -1,
-       "line": 10.5,
-       "p": 0.6263,
-       "text": "Menos de 10.5 córners",
-       "odds": null
-      },
-      {
-       "var": "fouls_t",
-       "sign": -1,
-       "line": 23.5,
-       "p": 0.5993,
-       "text": "Menos de 23.5 faltas",
        "odds": null
       }
      ]
@@ -23637,7 +23185,7 @@
   "SP2|2026-12-09|Granada|Tenerife"
  ],
  "paper_sent": "2026-12-08T22:52:20.382408+00:00",
- "sgp_res_n": 1788,
+ "sgp_res_n": 1800,
  "nba_props_ok": [
   "nba|2026-11-05|Detroit Pistons|Philadelphia 76ers",
   "nba|2026-11-05|Washington Wizards|Atlanta Hawks",
@@ -23880,7 +23428,8 @@
   "nba|2026-12-11|Phoenix Suns|Oklahoma City Thunder",
   "nba|2026-12-11|LA Clippers|Houston Rockets",
   "nba|2026-12-11|Orlando Magic|Chicago Bulls",
-  "nba|2026-12-11|Milwaukee Bucks|Toronto Raptors"
+  "nba|2026-12-11|Milwaukee Bucks|Toronto Raptors",
+  "nba|2026-12-11|Philadelphia 76ers|Detroit Pistons"
  ],
  "radar_date": "2026-12-09",
  "sgp_res_sent": "2026-12-09T00:22:26.081224+00:00"

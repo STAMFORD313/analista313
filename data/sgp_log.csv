@@ -1787,3 +1787,15 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-09,Real Betis vs Como,larga,4,0.1614,0,1,0.634,,,0,,Menos de 5.5 tiros a puerta de Real Betis + Menos de 2.5 tarjetas de Real Betis + Menos de 12.5 faltas de Como + Menos de 10.5 córners,1000
 2026-12-09,Slovan Bratislava vs Shakhtar Donetsk,corta,3,0.2565,1,3,0.6395,,,0,,Menos de 5.5 tiros a puerta de Real Betis + Menos de 2.5 tarjetas de Real Betis + Menos de 12.5 faltas de Como,111
 2026-12-09,Slovan Bratislava vs Shakhtar Donetsk,larga,4,0.1614,1,4,0.634,,,0,,Menos de 5.5 tiros a puerta de Real Betis + Menos de 2.5 tarjetas de Real Betis + Menos de 12.5 faltas de Como + Menos de 10.5 córners,1111
+2026-12-09,Arsenal vs Real Madrid,corta,3,0.31,0,2,0.6815,,,0,,Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de Arsenal + Menos de 2.5 tarjetas de Arsenal,110
+2026-12-09,Arsenal vs Real Madrid,larga,4,0.2011,0,2,0.6699,,,0,,Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de Arsenal + Menos de 2.5 tarjetas de Arsenal + Menos de 10.5 córners,1100
+2026-12-09,LASK Linz vs Fenerbahce,corta,3,0.4553,1,3,0.7528,,,0,,Menos de 6.5 tiros a puerta de Borussia Dortmund + Menos de 2.5 tarjetas de Internazionale + Menos de 11.5 faltas de Internazionale,111
+2026-12-09,LASK Linz vs Fenerbahce,larga,5,0.1801,1,5,0.7066,,,0,,Menos de 6.5 tiros a puerta de Borussia Dortmund + Menos de 2.5 tarjetas de Internazionale + Menos de 11.5 faltas de Internazionale + Menos de 10.5 córners + Más de 2.5 goles,11111
+2026-12-09,Lens vs Bodo/Glimt,corta,3,0.4553,0,1,0.7528,,,0,,Menos de 6.5 tiros a puerta de Borussia Dortmund + Menos de 2.5 tarjetas de Internazionale + Menos de 11.5 faltas de Internazionale,010
+2026-12-09,Lens vs Bodo/Glimt,larga,5,0.1801,0,3,0.7066,,,0,,Menos de 6.5 tiros a puerta de Borussia Dortmund + Menos de 2.5 tarjetas de Internazionale + Menos de 11.5 faltas de Internazionale + Menos de 10.5 córners + Más de 2.5 goles,01011
+2026-12-09,Liverpool vs FC Porto,corta,3,0.4203,0,1,0.7384,,,0,,Menos de 5.5 tiros a puerta de Liverpool + Menos de 5.5 tarjetas + Menos de 13.5 faltas de FC Porto,001
+2026-12-09,Liverpool vs FC Porto,larga,4,0.2685,0,1,0.7017,,,0,,Menos de 5.5 tiros a puerta de Liverpool + Menos de 5.5 tarjetas + Menos de 13.5 faltas de FC Porto + Menos de 5.5 córners de Liverpool,0010
+2026-12-09,PSV Eindhoven vs Atlético Madrid,corta,3,0.4203,1,3,0.7384,,,0,,Menos de 5.5 tiros a puerta de Liverpool + Menos de 5.5 tarjetas + Menos de 13.5 faltas de FC Porto,111
+2026-12-09,PSV Eindhoven vs Atlético Madrid,larga,4,0.2685,1,4,0.7017,,,0,,Menos de 5.5 tiros a puerta de Liverpool + Menos de 5.5 tarjetas + Menos de 13.5 faltas de FC Porto + Menos de 5.5 córners de Liverpool,1111
+2026-12-09,VfB Stuttgart vs Lille,corta,3,0.3167,0,2,0.6805,,,0,,Menos de 6.5 tiros a puerta de VfB Stuttgart + Menos de 2.5 tarjetas de VfB Stuttgart + Menos de 10.5 córners,110
+2026-12-09,VfB Stuttgart vs Lille,larga,4,0.1958,0,2,0.6602,,,0,,Menos de 6.5 tiros a puerta de VfB Stuttgart + Menos de 2.5 tarjetas de VfB Stuttgart + Menos de 10.5 córners + Menos de 23.5 faltas,1100
