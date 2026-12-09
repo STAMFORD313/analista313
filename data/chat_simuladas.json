@@ -5487,7 +5487,9 @@
     "away": "XEPT",
     "txt": "Gana XEPT",
     "odds": 2.39,
-    "p": 0.4448400278940028
+    "p": 0.4448400278940028,
+    "ok": "nula",
+    "por": "sin resultado"
    },
    {
     "src": "esports:dota2",
@@ -5498,7 +5500,9 @@
     "away": "HULIGANI",
     "txt": "Gana HULIGANI",
     "odds": 2.3,
-    "p": 0.47425999999999996
+    "p": 0.47425999999999996,
+    "ok": "nula",
+    "por": "sin resultado"
    },
    {
     "src": "espn:nfl",
@@ -5518,9 +5522,9 @@
   "odds": 11.65,
   "p": 0.10658195893897572,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "ganada",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261205053526490961",
