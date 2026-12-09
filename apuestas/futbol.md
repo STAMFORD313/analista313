@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 09/12/2026 19:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 09/12/2026 19:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Arezzo vs Cesena — 09/12 · 20:00
 
