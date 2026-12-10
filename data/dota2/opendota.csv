@@ -253646,3 +253646,5 @@ match_id,start_time,duration,league,series_id,series_type,radiant_id,radiant,dir
 9132840203,2026-12-10T16:04:52+00:00,2112,EPL Masters 2026 ,1177833.0,1.0,9928636.0,Team Lynx,9948367.0,Team Spirit Academy,45.0,22.0,True
 9133038725,2026-12-10T17:09:44+00:00,2468,EPL Masters 2026 ,1177833.0,1.0,9948367.0,Team Spirit Academy,9928636.0,Team Lynx,23.0,36.0,False
 9133148857,2026-12-10T17:55:12+00:00,2145,DreamLeague Season 30,1177864.0,1.0,36.0,Natus Vincere,2163.0,Team Liquid,28.0,19.0,True
+9133317760,2026-12-10T19:01:08+00:00,3070,DreamLeague Season 30,1177864.0,1.0,36.0,Natus Vincere,2163.0,Team Liquid,23.0,38.0,False
+9133326955,2026-12-10T19:09:35+00:00,2843,EPL Masters 2026 ,1177881.0,1.0,10323249.0,Red John,10370704.0,Kalmychata,26.0,36.0,False
