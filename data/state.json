@@ -1038,9 +1038,6 @@
   "cbb|2026-12-13|Nevada Wolf Pack|Sam Houston Bearkats",
   "cbb|2026-12-13|Creighton Bluejays|Gonzaga Bulldogs",
   "cbb|2026-12-13|Hawai'i Rainbow Warriors|SE Louisiana Lions",
-  "fc|2413770",
-  "fc|2413695",
-  "fc|2413694",
   "fc|2414081",
   "fc|2413771",
   "fc|2413693",
@@ -2040,7 +2037,10 @@
   "fc|2424562",
   "fc|2424011",
   "fc|2424564",
-  "fc|2424008"
+  "fc|2424008",
+  "fc|2424290",
+  "fc|2424432",
+  "fc|2424569"
  ],
  "signals": [
   {
@@ -4367,31 +4367,6 @@
    "placed": false
   },
   {
-   "market": "H",
-   "pick": "Firminho",
-   "odds": 2.33,
-   "book": "Unibet",
-   "implied": 0.376,
-   "edge": 0.151,
-   "sin_stake": true,
-   "p": 0.494,
-   "key": "fc|2419270",
-   "match": "Firminho vs Dicca",
-   "start": "2026-12-07T18:11:00+00:00",
-   "league": "🎮⚽ FC 27 · Champions League A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Firminho vs Dicca (Champions League A): goles esperados 3.41-3.08, 1X2 49%/18%/33%. Sin cuotas de casa.",
-   "captured": "2026-12-07T18:04",
-   "version": "a261d85",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "3-2",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
    "market": "D",
    "pick": "Empate",
    "odds": 5.8,
@@ -4438,31 +4413,6 @@
    "placed": false,
    "score": "7-4",
    "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "Animal",
-   "odds": 2.16,
-   "book": "Unibet",
-   "implied": 0.403,
-   "edge": 0.083,
-   "sin_stake": true,
-   "p": 0.501,
-   "key": "fc|2419411",
-   "match": "Maki vs Animal",
-   "start": "2026-12-07T18:38:00+00:00",
-   "league": "🎮⚽ FC 27 · Super Lig",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Maki vs Animal (Super Lig): goles esperados 4.35-4.74, 1X2 35%/15%/50%. Sin cuotas de casa.",
-   "captured": "2026-12-07T18:34",
-   "version": "dfc5bcf",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "5-6",
-   "result": true,
    "close_p": null,
    "logged": true
   },
@@ -18448,7 +18398,11 @@
    "version": "2389497",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "4-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -18464,26 +18418,16 @@
    "start": "2026-12-10T18:22:00+00:00",
    "league": "🎮⚽ FC 27 · A-League",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 98.937 partidos)",
-    "Goles esperados: dirowe 3.21 · Shinobu 2.37",
-    "Ganador: dirowe 48% · empate 20% · Shinobu 33%",
-    "Total: más de 5.5 goles 48% · menos 52%",
-    "Hándicap dirowe: −1.5 38% · −2.5 23%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: dirowe ➖❌❌❌➖ | Shinobu ➖✅❌✅❌",
-    "• Partidos: dirowe 1375 | Shinobu 2131",
-    "• Liga: A-League",
-    "• Unibet: 1 1.33 · X 6.50 · 2 4.00 (sin margen 65%/13%/22%) · ventaja +31%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 4.00 (+31%) · Paf España 4.00 (+31%)"
-   ],
    "context": "EA FC Esoccer Battle dirowe vs Shinobu (A-League): goles esperados 3.21-2.37, 1X2 48%/20%/33%. Sin cuotas de casa.",
    "captured": "2026-12-10T18:10",
    "version": "c89c268",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "D",
@@ -18499,26 +18443,16 @@
    "start": "2026-12-10T18:11:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 98.937 partidos)",
-    "Goles esperados: Firminho 3.22 · pikalicaaa 2.61",
-    "Ganador: Firminho 49% · empate 19% · pikalicaaa 32%",
-    "Total: más de 5.5 goles 53% · menos 47%",
-    "Hándicap Firminho: −1.5 35% · −2.5 21%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Firminho ✅✅❌✅✅ | pikalicaaa ❌✅✅✅➖",
-    "• Partidos: Firminho 1268 | pikalicaaa 1060",
-    "• Liga: Champions League A",
-    "• Unibet: 1 1.60 · X 6.00 · 2 2.80 (sin margen 54%/15%/31%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 6.00 (+15%) · Paf España 6.00 (+15%)"
-   ],
    "context": "EA FC Esoccer Battle Firminho vs pikalicaaa (Champions League A): goles esperados 3.22-2.61, 1X2 49%/19%/32%. Sin cuotas de casa.",
    "captured": "2026-12-10T18:10",
    "version": "c89c268",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "D",
@@ -18538,7 +18472,11 @@
    "captured": "2026-12-10T18:10",
    "version": "c89c268",
    "bajas": "",
-   "considered": true
+   "considered": true,
+   "score": "4-5",
+   "result": false,
+   "close_p": null,
+   "logged": true
   }
  ],
  "bank": {
