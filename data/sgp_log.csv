@@ -1805,18 +1805,18 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-08,QPR vs Wolves,larga,5,0.1113,0,3,0.6186,,,0,,Menos de 2.5 tarjetas de Wolves + Menos de 11.5 faltas de QPR + Más de 3.5 tiros a puerta de Wolves + Menos de 5.5 córners de QPR + Más de 2.5 goles,11100
 2026-12-09,Verona vs Avellino,corta,3,0.3936,0,1,0.72,,,0,,Menos de 4.5 tiros a puerta de Avellino + Menos de 4.5 córners de Avellino + Menos de 2.5 tarjetas de Verona,100
 2026-12-09,Verona vs Avellino,larga,4,0.2559,0,2,0.7021,,,0,,Menos de 4.5 tiros a puerta de Avellino + Menos de 4.5 córners de Avellino + Menos de 2.5 tarjetas de Verona + Menos de 13.5 faltas de Avellino,1001
-2026-12-09,Arezzo vs Cesena,corta,3,0.4056,0,2,0.7325,,,0,,Menos de 5.5 tiros a puerta de Arezzo + Menos de 13.5 faltas de Arezzo + Menos de 2.5 tarjetas de Arezzo,011
-2026-12-09,Arezzo vs Cesena,larga,5,0.1818,0,2,0.6938,,,0,,Menos de 5.5 tiros a puerta de Arezzo + Menos de 13.5 faltas de Arezzo + Menos de 2.5 tarjetas de Arezzo + Menos de 2.5 goles + Menos de 5.5 córners de Arezzo,01100
-2026-12-09,Arezzo vs Cesena,valor,2,0.4014,0,0,0.6357,2.39,-0.041,0,,Menos de 2.5 goles + Menos de 5.5 córners de Arezzo,00
+2026-12-09,Arezzo vs Cesena,corta,3,0.4056,0,2,0.7325,,,0,,Menos de 5.5 tiros a puerta de Arezzo + Menos de 13.5 faltas de Arezzo + Menos de 2.5 tarjetas de Arezzo,11
+2026-12-09,Arezzo vs Cesena,larga,5,0.1818,0,2,0.6938,,,0,,Menos de 5.5 tiros a puerta de Arezzo + Menos de 13.5 faltas de Arezzo + Menos de 2.5 tarjetas de Arezzo + Menos de 2.5 goles + Menos de 5.5 córners de Arezzo,1100
+2026-12-09,Arezzo vs Cesena,valor,2,0.4014,0,0,0.6357,2.39,-0.041,0,,Menos de 2.5 goles + Menos de 5.5 córners de Arezzo,0
 2026-12-09,Catanzaro vs Virtus Entella,corta,3,0.3668,0,1,0.7019,,,0,,Menos de 4.5 tiros a puerta de Virtus Entella + Menos de 2.5 tarjetas de Catanzaro + Menos de 13.5 faltas de Catanzaro,100
 2026-12-09,Catanzaro vs Virtus Entella,larga,4,0.2407,0,2,0.6814,,,0,,Menos de 4.5 tiros a puerta de Virtus Entella + Menos de 2.5 tarjetas de Catanzaro + Menos de 13.5 faltas de Catanzaro + Menos de 4.5 córners de Virtus Entella,1001
-2026-12-09,Empoli vs Sudtirol,corta,3,0.3594,0,1,0.7107,,,0,,Más de 13.5 faltas de Sudtirol + Menos de 4.5 tiros a puerta de Sudtirol + Menos de 2.5 tarjetas de Empoli,001
-2026-12-09,Empoli vs Sudtirol,larga,4,0.249,0,2,0.6932,,,0,,Más de 13.5 faltas de Sudtirol + Menos de 4.5 tiros a puerta de Sudtirol + Menos de 2.5 tarjetas de Empoli + Menos de 4.5 córners de Sudtirol,0011
+2026-12-09,Empoli vs Sudtirol,corta,3,0.3594,0,1,0.7107,,,0,,Más de 13.5 faltas de Sudtirol + Menos de 4.5 tiros a puerta de Sudtirol + Menos de 2.5 tarjetas de Empoli,1
+2026-12-09,Empoli vs Sudtirol,larga,4,0.249,0,2,0.6932,,,0,,Más de 13.5 faltas de Sudtirol + Menos de 4.5 tiros a puerta de Sudtirol + Menos de 2.5 tarjetas de Empoli + Menos de 4.5 córners de Sudtirol,11
 2026-12-09,Palermo vs Cremonese,corta,3,0.357,0,2,0.6987,,,0,,Menos de 26.5 faltas + Menos de 4.5 tiros a puerta de Cremonese + Menos de 2.5 tarjetas de Palermo,101
 2026-12-09,Palermo vs Cremonese,larga,4,0.2273,0,3,0.6715,,,0,,Menos de 26.5 faltas + Menos de 4.5 tiros a puerta de Cremonese + Menos de 2.5 tarjetas de Palermo + Menos de 4.5 córners de Cremonese,1011
 2026-12-09,Derby vs Bristol City,corta,3,0.3085,0,2,0.6803,,,0,,Menos de 2.5 tarjetas de Derby + Menos de 11.5 faltas de Bristol City + Menos de 4.5 tiros a puerta de Derby,110
 2026-12-09,Derby vs Bristol City,larga,5,0.1184,0,2,0.6425,,,0,,Menos de 2.5 tarjetas de Derby + Menos de 11.5 faltas de Bristol City + Menos de 4.5 tiros a puerta de Derby + Menos de 2.5 goles + Menos de 10.5 córners,11000
-2026-12-09,Derby vs Bristol City,valor,2,0.4546,0,0,0.6353,2.78,0.266,1,-1.0,Menos de 4.5 tiros a puerta de Derby + Menos de 2.5 goles,00
+2026-12-09,Derby vs Bristol City,valor,2,0.4546,0,0,0.6353,2.78,0.266,1,-1.0,Menos de 4.5 tiros a puerta de Derby + Menos de 2.5 goles,0
 2026-12-09,Lincoln vs Stoke,larga,4,0.166,0,2,0.6152,6.01,-0.002,0,,Menos de 2.5 tarjetas de Lincoln + Menos de 4.5 tiros a puerta de Lincoln + Menos de 10.5 córners + Menos de 2.5 goles,1001
 2026-12-09,Lincoln vs Stoke,valor,2,0.414,1,2,0.6469,2.89,0.196,1,1.8900000000000001,Menos de 2.5 tarjetas de Lincoln + Menos de 2.5 goles,11
 2026-12-09,Preston vs Portsmouth,corta,3,0.4079,0,2,0.7275,,,0,,Menos de 8.5 tiros a puerta + Menos de 2.5 tarjetas de Portsmouth + Menos de 11.5 faltas de Portsmouth,101
@@ -1824,11 +1824,13 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-09,Preston vs Portsmouth,valor,2,0.472,0,1,0.6865,2.26,0.067,1,-1.0,Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Preston,10
 2026-12-09,Southampton vs Burnley,corta,3,0.4385,0,1,0.7499,,,0,,Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Más de 4.5 tiros a puerta de Southampton,100
 2026-12-09,Southampton vs Burnley,larga,4,0.2863,0,2,0.7169,,,0,,Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Más de 4.5 tiros a puerta de Southampton + Menos de 4.5 córners de Burnley,1001
-2026-12-09,Southampton vs Burnley,valor,2,0.4173,0,1,0.6279,2.0,-0.167,0,,Más de 4.5 tiros a puerta de Southampton + Menos de 4.5 córners de Burnley,01
+2026-12-09,Southampton vs Burnley,valor,2,0.4173,0,1,0.6279,2.0,-0.167,0,,Más de 4.5 tiros a puerta de Southampton + Menos de 4.5 córners de Burnley,1
 2026-12-09,Andorra vs Mallorca,corta,3,0.4252,1,3,0.7393,,,0,,Menos de 4.5 tiros a puerta de Mallorca + Menos de 2.5 goles + Menos de 6.5 tarjetas,111
 2026-12-09,Andorra vs Mallorca,larga,5,0.1375,0,4,0.6733,,,0,,Menos de 4.5 tiros a puerta de Mallorca + Menos de 2.5 goles + Menos de 6.5 tarjetas + Menos de 4.5 córners de Mallorca + Más de 13.5 faltas de Andorra,11110
 2026-12-09,Andorra vs Mallorca,valor,2,0.4406,1,2,0.6706,2.62,0.157,1,1.62,Menos de 2.5 goles + Menos de 4.5 córners de Mallorca,11
 2026-12-09,Castellon vs Eibar,corta,3,0.4261,1,3,0.7488,,,0,,Menos de 4.5 córners de Eibar + Menos de 4.5 tiros a puerta de Eibar + Menos de 27.5 faltas,111
 2026-12-09,Castellon vs Eibar,larga,4,0.3289,1,4,0.7412,,,0,,Menos de 4.5 córners de Eibar + Menos de 4.5 tiros a puerta de Eibar + Menos de 27.5 faltas + Menos de 6.5 tarjetas,1111
-2026-12-09,Granada vs Tenerife,corta,3,0.3437,0,1,0.6959,,,0,,Menos de 4.5 tiros a puerta de Tenerife + Menos de 6.5 tarjetas + Menos de 4.5 córners de Tenerife,010
-2026-12-09,Granada vs Tenerife,larga,4,0.1805,0,2,0.6641,,,0,,Menos de 4.5 tiros a puerta de Tenerife + Menos de 6.5 tarjetas + Menos de 4.5 córners de Tenerife + Más de 13.5 faltas de Tenerife,0101
+2026-12-09,Granada vs Tenerife,corta,3,0.3437,0,1,0.6959,,,0,,Menos de 4.5 tiros a puerta de Tenerife + Menos de 6.5 tarjetas + Menos de 4.5 córners de Tenerife,10
+2026-12-09,Granada vs Tenerife,larga,4,0.1805,0,2,0.6641,,,0,,Menos de 4.5 tiros a puerta de Tenerife + Menos de 6.5 tarjetas + Menos de 4.5 córners de Tenerife + Más de 13.5 faltas de Tenerife,101
+2026-12-10,NK Celje vs Olympiacos,corta,3,0.3263,0,2,0.6845,,,0,,Menos de 10.5 córners + Menos de 2.5 tarjetas de Marseille + Menos de 4.5 tiros a puerta de Celta Vigo,110
+2026-12-10,NK Celje vs Olympiacos,larga,5,0.1162,0,3,0.6586,,,0,,Menos de 10.5 córners + Menos de 2.5 tarjetas de Marseille + Menos de 4.5 tiros a puerta de Celta Vigo + Menos de 25.5 faltas + Más de 2.5 goles,11010
