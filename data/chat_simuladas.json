@@ -5818,5 +5818,51 @@
   "estado": "perdida",
   "avisada": true,
   "rev": 2
+ },
+ {
+  "id": "20261210054816511962",
+  "creada": "2026-12-10 05:48:16.512009+00:00",
+  "titulo": "Barrido · Combinada cuota 12.7",
+  "legs": [
+   {
+    "src": "espn:nhl",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-11 00:00:00+00:00",
+    "home": "Columbus Blue Jackets",
+    "away": "Minnesota Wild",
+    "txt": "Gana Columbus Blue Jackets",
+    "odds": 2.36,
+    "p": 0.4432299999999999
+   },
+   {
+    "src": "espn:nba",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-11 02:00:00+00:00",
+    "home": "Phoenix Suns",
+    "away": "Oklahoma City Thunder",
+    "txt": "Gana Phoenix Suns",
+    "odds": 2.41,
+    "p": 0.45550999999999997
+   },
+   {
+    "src": "espn:nba",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-12 01:00:00+00:00",
+    "home": "Boston Celtics",
+    "away": "San Antonio Spurs",
+    "txt": "Gana Boston Celtics",
+    "odds": 2.24,
+    "p": 0.48289904761904756
+   }
+  ],
+  "odds": 12.74,
+  "p": 0.09749523994455349,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
