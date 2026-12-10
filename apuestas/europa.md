@@ -1,6 +1,6 @@
 # 🏆 Champions·Europa · apuestas de valor
 
-Actualizado 10/12/2026 20:05 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 10/12/2026 20:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## AC Milan vs Sunderland — 10/12 · 21:00
 
