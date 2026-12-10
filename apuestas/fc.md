@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 10/12/2026 22:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 10/12/2026 22:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## trisedmice vs Lufy — 10/12 · 22:14
+## w1nkos vs Maxa — 10/12 · 23:04
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana trisedmice** @ **1.60** (Unibet) · prob 72% vs casas 55% · ventaja +16%
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Maxa** @ **2.33** (Unibet) · prob 48% vs casas 37% · ventaja +11%
 
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 99.098 partidos)  
-Goles esperados: trisedmice 5.30 · Lufy 3.52  
-Ganador: trisedmice 72% · empate 12% · Lufy 16%  
-Total: más de 8.5 goles 52% · menos 48%  
-Hándicap trisedmice: −1.5 53% · −2.5 40%  
-🔎 **Claves**  
-• Forma: trisedmice ✅❌✅➖✅ | Lufy ❌❌✅❌❌  
-• Partidos: trisedmice 290 | Lufy 1175  
-• Liga: Champions League B 2x6  
-• Unibet: 1 1.60 · X 4.60 · 2 3.40 (sin margen 55%/19%/26%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.60 (+15%) · Paf España 1.60 (+15%)  
-
-## DangerDim77 vs hotShot — 10/12 · 22:22
-
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana hotShot** @ **2.63** (Unibet) · prob 46% vs casas 33% · ventaja +20%
-
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 99.098 partidos)  
-Goles esperados: DangerDim77 2.90 · hotShot 2.89  
-Ganador: DangerDim77 35% · empate 20% · hotShot 46%  
-Total: más de 5.5 goles 52% · menos 48%  
-Hándicap DangerDim77: −1.5 26% · −2.5 14%  
+📊 **Escenarios** (Poisson por jugador, 99.126 partidos)  
+Goles esperados: w1nkos 3.38 · Maxa 3.67  
+Ganador: w1nkos 35% · empate 17% · Maxa 48%  
+Total: más de 7.5 goles 41% · menos 59%  
+Hándicap Maxa: −1.5 32% · −2.5 20%  
 🔎 **Claves**  
-• Forma: DangerDim77 ➖❌❌➖✅ | hotShot ➖❌✅➖✅  
-• Partidos: DangerDim77 956 | hotShot 936  
-• Liga: Portugal Primera  
-• Unibet: 1 2.38 · X 2.80 · 2 2.63 (sin margen 36%/31%/33%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.63 (+20%) · Paf España 2.63 (+20%)  
-
-## Tesla vs w1nkos — 10/12 · 22:28
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Tesla** @ **1.82** (Unibet) · prob 59% vs casas 48% · ventaja +8%
-
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 99.098 partidos)  
-Goles esperados: Tesla 4.17 · w1nkos 3.20  
-Ganador: Tesla 59% · empate 16% · w1nkos 25%  
-Total: más de 7.5 goles 46% · menos 54%  
-Hándicap Tesla: −1.5 42% · −2.5 28%  
-🔎 **Claves**  
-• Forma: Tesla ❌➖✅✅✅ | w1nkos ✅✅❌✅➖  
-• Partidos: Tesla 1515 | w1nkos 1657  
+• Forma: w1nkos ✅➖✅✅✅ | Maxa ✅❌❌❌❌  
+• Partidos: w1nkos 1660 | Maxa 1307  
 • Liga: LaLiga  
-• Unibet: 1 1.82 · X 3.70 · 2 3.05 (sin margen 48%/24%/29%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.82 (+8%) · Paf España 1.82 (+8%)  
+• Unibet: 1 2.06 · X 4.25 · 2 2.33 (sin margen 42%/20%/37%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.33 (+11%) · Paf España 2.33 (+11%)  
+
+## DangerDim77 vs OG — 10/12 · 23:10
+
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana OG** @ **2.90** (Unibet) · prob 38% vs casas 30% · ventaja +11%
+
+- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 99.126 partidos)  
+Goles esperados: DangerDim77 3.72 · OG 3.48  
+Ganador: DangerDim77 45% · empate 17% · OG 38%  
+Total: más de 7.5 goles 43% · menos 57%  
+Hándicap DangerDim77: −1.5 31% · −2.5 19%  
+🔎 **Claves**  
+• Forma: DangerDim77 ❌❌➖✅❌ | OG ✅❌➖✅✅  
+• Partidos: DangerDim77 957 | OG 906  
+• Liga: Portugal Primera  
+• Unibet: 1 1.80 · X 4.00 · 2 2.90 (sin margen 48%/22%/30%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.90 (+11%) · Paf España 2.90 (+11%)  
+
+## k0mych vs URIST — 10/12 · 23:18
+
+👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Gana k0mych** @ **2.80** (Unibet) · prob 47% vs casas 31% · ventaja +31%
+
+- ❌ Valor: ventaja +31% (mín. 16% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 99.126 partidos)  
+Goles esperados: k0mych 4.36 · URIST 4.14  
+Ganador: k0mych 47% · empate 16% · URIST 38%  
+Total: más de 8.5 goles 48% · menos 52%  
+Hándicap k0mych: −1.5 33% · −2.5 21%  
+🔎 **Claves**  
+• Forma: k0mych ➖✅❌❌❌ | URIST ❌➖✅❌❌  
+• Partidos: k0mych 548 | URIST 231  
+• Liga: Argentina Super League 2x6  
+• Unibet: 1 2.80 · X 5.60 · 2 1.66 (sin margen 31%/16%/53%) · ventaja +31%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.80 (+31%) · Paf España 2.80 (+31%)  
 
