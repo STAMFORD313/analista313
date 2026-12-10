@@ -98907,3 +98907,32 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2423999,2026-12-10T17:10:00Z,264719,A-League,spirtes,ramzes,0.0,1.0
 2424000,2026-12-10T17:22:00Z,264719,A-League,ramzes,astroboy,2.0,1.0
 2424001,2026-12-10T17:22:00Z,264719,A-League,Shinobu,dirowe,3.0,1.0
+2424420,2026-12-10T17:32:00Z,264730,World Cup B,vivienne,Han,6.0,4.0
+2424421,2026-12-10T17:32:00Z,264730,World Cup B,dani,SpeciAL,3.0,4.0
+2424422,2026-12-10T17:44:00Z,264730,World Cup B,Han,dani,3.0,4.0
+2424423,2026-12-10T17:44:00Z,264730,World Cup B,maggett0,vivienne,4.0,4.0
+2424424,2026-12-10T17:56:00Z,264730,World Cup B,dani,maggett0,3.0,5.0
+2424425,2026-12-10T17:56:00Z,264730,World Cup B,SpeciAL,Han,2.0,0.0
+2424558,2026-12-10T17:35:00Z,264702,Champions League A,ZORO,Lukapaja,0.0,0.0
+2424559,2026-12-10T17:35:00Z,264702,Champions League A,Linox,pikalicaaa,1.0,1.0
+2424560,2026-12-10T17:47:00Z,264702,Champions League A,Lukapaja,Linox,2.0,4.0
+2424561,2026-12-10T17:47:00Z,264702,Champions League A,Firminho,ZORO,5.0,4.0
+2424282,2026-12-10T17:26:00Z,264694,Champions League B 2x6,ivke,trisedmice,1.0,1.0
+2424283,2026-12-10T17:26:00Z,264694,Champions League B 2x6,steeffant,aguuero,5.0,3.0
+2424284,2026-12-10T17:44:00Z,264694,Champions League B 2x6,aguuero,ivke,7.0,7.0
+2424285,2026-12-10T17:44:00Z,264694,Champions League B 2x6,trisedmice,Lufy,6.0,5.0
+2424704,2026-12-10T17:38:00Z,264710,Super Lig,chevare,lzrn,3.0,3.0
+2424705,2026-12-10T17:38:00Z,264710,Super Lig,Dicca,Maki,4.0,4.0
+2424706,2026-12-10T17:50:00Z,264710,Super Lig,chevare,Maki,1.0,4.0
+2424707,2026-12-10T17:50:00Z,264710,Super Lig,Animal,lzrn,5.0,2.0
+2423758,2026-12-10T17:10:00Z,264667,Volta International A,bucho55,Sheva,1.0,2.0
+2423764,2026-12-10T17:37:00Z,264667,Volta International A,Nemo,Stasyan,2.0,2.0
+2423765,2026-12-10T17:37:00Z,264667,Volta International A,Bob,Sheva,1.0,2.0
+2423766,2026-12-10T17:46:00Z,264667,Volta International A,Sheva,Nemo,3.0,3.0
+2423767,2026-12-10T17:46:00Z,264667,Volta International A,Stasyan,bucho55,2.0,2.0
+2423768,2026-12-10T17:55:00Z,264667,Volta International A,Sheva,bucho55,1.0,3.0
+2423769,2026-12-10T17:55:00Z,264667,Volta International A,Bob,Nemo,3.0,6.0
+2424002,2026-12-10T17:34:00Z,264719,A-League,dirowe,ramzes,2.0,3.0
+2424003,2026-12-10T17:34:00Z,264719,A-League,astroboy,spirtes,3.0,3.0
+2424004,2026-12-10T17:46:00Z,264719,A-League,spirtes,dirowe,3.0,3.0
+2424005,2026-12-10T17:46:00Z,264719,A-League,ramzes,Shinobu,5.0,2.0
