@@ -1,6 +1,6 @@
 # 🏆 Champions·Europa · apuestas de valor
 
-Actualizado 10/12/2026 13:07 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 10/12/2026 13:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Anderlecht vs TSG Hoffenheim — 10/12 · 18:45
 
