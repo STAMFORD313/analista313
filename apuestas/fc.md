@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 10/12/2026 08:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## berg vs Loka — 10/12 · 08:14
-
-👀 candidata · 🎮⚽ FC 27 · MLS · **Gana Loka** @ **1.58** (Unibet) · prob 67% vs casas 56% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 98.351 partidos)  
-Goles esperados: berg 2.31 · Loka 3.74  
-Ganador: berg 17% · empate 16% · Loka 67%  
-Total: más de 6.5 goles 40% · menos 60%  
-Hándicap Loka: −1.5 48% · −2.5 32%  
-🔎 **Claves**  
-• Forma: berg ➖➖➖✅❌ | Loka ✅➖➖➖✅  
-• Partidos: berg 1464 | Loka 1832  
-• Liga: MLS  
-• Unibet: 1 3.00 · X 6.00 · 2 1.58 (sin margen 29%/15%/56%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.58 (+6%) · Paf España 1.58 (+6%)  
+Actualizado 10/12/2026 08:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## why vs imagin — 10/12 · 08:42
 
