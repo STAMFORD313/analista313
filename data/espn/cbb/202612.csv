@@ -424,9 +424,8 @@ id,date,event,home,away,hs,as,res
 401925918,2026-12-09T03:00Z,Evergreen State Geoducks at Portland State Vikings,Portland State Vikings,Evergreen State Geoducks,102,48,1.0
 401921736,2026-12-09T03:00Z,Mercer Bears at Arizona State Sun Devils,Arizona State Sun Devils,Mercer Bears,88,63,1.0
 401911475,2026-12-09T03:00Z,Long Beach State Beach at San José State Spartans,San José State Spartans,Long Beach State Beach,80,71,1.0
-401920351,2026-12-10T03:00Z,Bethesda Flames at Sacramento State Hornets,Sacramento State Hornets,Bethesda Flames,116,55,1.0
-401917564,2026-12-10T03:00Z,New Mexico State Aggies at Saint Mary's Gaels,Saint Mary's Gaels,New Mexico State Aggies,77,73,1.0
 401921886,2026-12-10T01:42Z,Michigan State Spartans at Maryland Terrapins,Maryland Terrapins,Michigan State Spartans,66,76,0.0
+401921743,2026-12-10T03:00Z,Utah State Aggies at BYU Cougars,BYU Cougars,Utah State Aggies,82,95,0.0
 401909712,2026-12-09T23:00Z,West Virginia Mountaineers at Pittsburgh Panthers,Pittsburgh Panthers,West Virginia Mountaineers,59,93,0.0
 401923326,2026-12-09T16:00Z,UMass Lowell River Hawks at Sacred Heart Pioneers,Sacred Heart Pioneers,UMass Lowell River Hawks,62,63,0.0
 401925951,2026-12-09T19:00Z,Washington State Cougars at Weber State Wildcats,Weber State Wildcats,Washington State Cougars,76,75,1.0
@@ -475,3 +474,6 @@ id,date,event,home,away,hs,as,res
 401920300,2026-12-10T02:00Z,Cal State Northridge Matadors at Fresno State Bulldogs,Fresno State Bulldogs,Cal State Northridge Matadors,89,75,1.0
 401909558,2026-12-10T02:00Z,Northeastern Huskies at Boston College Eagles,Boston College Eagles,Northeastern Huskies,80,58,1.0
 401926120,2026-12-10T02:30Z,Prairie View A&M Panthers at Pepperdine Waves,Pepperdine Waves,Prairie View A&M Panthers,75,68,1.0
+401920351,2026-12-10T03:00Z,Bethesda Flames at Sacramento State Hornets,Sacramento State Hornets,Bethesda Flames,116,55,1.0
+401917564,2026-12-10T03:00Z,New Mexico State Aggies at Saint Mary's Gaels,Saint Mary's Gaels,New Mexico State Aggies,77,73,1.0
+401911461,2026-12-10T03:00Z,Loyola Marymount Lions at Nevada Wolf Pack,Nevada Wolf Pack,Loyola Marymount Lions,78,68,1.0
