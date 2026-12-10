@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 10/12/2026 07:38 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 10/12/2026 08:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## v1nniePuh vs zoyir — 10/12 · 07:48
+## berg vs Loka — 10/12 · 08:14
 
-👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana v1nniePuh** @ **3.55** (Unibet) · prob 34% vs casas 24% · ventaja +21%
+👀 candidata · 🎮⚽ FC 27 · MLS · **Gana Loka** @ **1.58** (Unibet) · prob 67% vs casas 56% · ventaja +6%
 
-- ✅ Valor: ventaja +21% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 98.319 partidos)  
-Goles esperados: v1nniePuh 3.89 · zoyir 4.27  
-Ganador: v1nniePuh 34% · empate 16% · zoyir 50%  
-Total: más de 8.5 goles 43% · menos 57%  
-Hándicap zoyir: −1.5 34% · −2.5 22%  
-🔎 **Claves**  
-• Forma: v1nniePuh ✅❌❌✅✅ | zoyir ✅✅✅✅❌  
-• Partidos: v1nniePuh 1059 | zoyir 904  
-• Liga: Premier League 2x6  
-• Unibet: 1 3.55 · X 5.30 · 2 1.46 (sin margen 24%/16%/59%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.55 (+21%) · Paf España 3.55 (+21%)  
-
-## berg vs Smetana — 10/12 · 07:50
-
-👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **6.75** (Unibet) · prob 17% vs casas 13% · ventaja +15%
-
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 98.319 partidos)  
-Goles esperados: berg 2.49 · Smetana 3.68  
-Ganador: berg 23% · empate 17% · Smetana 60%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap Smetana: −1.5 44% · −2.5 29%  
-🔎 **Claves**  
-• Forma: berg ➖➖➖➖✅ | Smetana ✅✅➖❌➖  
-• Partidos: berg 1463 | Smetana 1787  
-• Liga: MLS  
-• Unibet: 1 2.95 · X 6.75 · 2 1.50 (sin margen 29%/13%/58%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.75 (+15%) · Paf España 6.75 (+15%)  
-
-## mko1919 vs KraftVK — 10/12 · 07:57
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana KraftVK** @ **1.87** (Unibet) · prob 64% vs casas 47% · ventaja +19%
-
-- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +6% (mín. 9% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 98.319 partidos)  
-Goles esperados: mko1919 2.55 · KraftVK 3.84  
-Ganador: mko1919 20% · empate 16% · KraftVK 64%  
-Total: más de 6.5 goles 46% · menos 54%  
-Hándicap KraftVK: −1.5 46% · −2.5 31%  
+📊 **Escenarios** (Poisson por jugador, 98.351 partidos)  
+Goles esperados: berg 2.31 · Loka 3.74  
+Ganador: berg 17% · empate 16% · Loka 67%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap Loka: −1.5 48% · −2.5 32%  
 🔎 **Claves**  
-• Forma: mko1919 ✅✅❌❌❌ | KraftVK ✅✅➖✅➖  
-• Partidos: mko1919 1668 | KraftVK 1230  
-• Liga: World Cup A  
-• Unibet: 1 2.75 · X 4.00 · 2 1.87 (sin margen 32%/22%/47%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.87 (+19%) · Paf España 1.87 (+19%)  
+• Forma: berg ➖➖➖✅❌ | Loka ✅➖➖➖✅  
+• Partidos: berg 1464 | Loka 1832  
+• Liga: MLS  
+• Unibet: 1 3.00 · X 6.00 · 2 1.58 (sin margen 29%/15%/56%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.58 (+6%) · Paf España 1.58 (+6%)  
+
+## why vs imagin — 10/12 · 08:42
+
+👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana imagin** @ **1.75** (Unibet) · prob 64% vs casas 50% · ventaja +11%
+
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 98.351 partidos)  
+Goles esperados: why 3.73 · imagin 5.14  
+Ganador: why 23% · empate 14% · imagin 64%  
+Total: más de 8.5 goles 53% · menos 47%  
+Hándicap imagin: −1.5 48% · −2.5 35%  
+🔎 **Claves**  
+• Forma: why ❌❌➖➖❌ | imagin ❌✅➖❌✅  
+• Partidos: why 957 | imagin 625  
+• Liga: Premier League 2x6  
+• Unibet: 1 2.75 · X 4.90 · 2 1.75 (sin margen 32%/18%/50%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.75 (+11%) · Paf España 1.75 (+11%)  
+
+## dm1trena vs Jekunam — 10/12 · 08:48
+
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Jekunam** @ **2.43** (Unibet) · prob 46% vs casas 36% · ventaja +11%
+
+- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 98.351 partidos)  
+Goles esperados: dm1trena 2.36 · Jekunam 2.60  
+Ganador: dm1trena 33% · empate 21% · Jekunam 46%  
+Total: más de 4.5 goles 55% · menos 45%  
+Hándicap Jekunam: −1.5 28% · −2.5 15%  
+🔎 **Claves**  
+• Forma: dm1trena ✅➖✅➖❌ | Jekunam ❌❌❌❌➖  
+• Partidos: dm1trena 1456 | Jekunam 1597  
+• Liga: Europa League  
+• Unibet: 1 2.65 · X 2.75 · 2 2.43 (sin margen 33%/32%/36%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.43 (+11%) · Paf España 2.43 (+11%)  
 
