@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 10/12/2026 08:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 10/12/2026 09:05 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## why vs imagin — 10/12 · 08:42
+## KraftVK vs mko1919 — 10/12 · 09:07
 
-👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana imagin** @ **1.75** (Unibet) · prob 64% vs casas 50% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana KraftVK** @ **1.73** (Unibet) · prob 66% vs casas 50% · ventaja +14%
 
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 98.351 partidos)  
-Goles esperados: why 3.73 · imagin 5.14  
-Ganador: why 23% · empate 14% · imagin 64%  
-Total: más de 8.5 goles 53% · menos 47%  
-Hándicap imagin: −1.5 48% · −2.5 35%  
+📊 **Escenarios** (Poisson por jugador, 98.399 partidos)  
+Goles esperados: KraftVK 3.96 · mko1919 2.59  
+Ganador: KraftVK 66% · empate 15% · mko1919 19%  
+Total: más de 6.5 goles 48% · menos 52%  
+Hándicap KraftVK: −1.5 47% · −2.5 32%  
 🔎 **Claves**  
-• Forma: why ❌❌➖➖❌ | imagin ❌✅➖❌✅  
-• Partidos: why 957 | imagin 625  
-• Liga: Premier League 2x6  
-• Unibet: 1 2.75 · X 4.90 · 2 1.75 (sin margen 32%/18%/50%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.75 (+11%) · Paf España 1.75 (+11%)  
+• Forma: KraftVK ➖✅✅✅✅ | mko1919 ❌❌❌✅❌  
+• Partidos: KraftVK 1235 | mko1919 1673  
+• Liga: Serie A  
+• Unibet: 1 1.73 · X 4.00 · 2 3.15 (sin margen 50%/22%/28%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.73 (+14%) · Paf España 1.73 (+14%)  
 
-## dm1trena vs Jekunam — 10/12 · 08:48
+## dm1trena vs BlackStar98 — 10/12 · 09:10
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Jekunam** @ **2.43** (Unibet) · prob 46% vs casas 36% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana BlackStar98** @ **2.35** (Unibet) · prob 52% vs casas 37% · ventaja +23%
 
-- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 98.351 partidos)  
-Goles esperados: dm1trena 2.36 · Jekunam 2.60  
-Ganador: dm1trena 33% · empate 21% · Jekunam 46%  
-Total: más de 4.5 goles 55% · menos 45%  
-Hándicap Jekunam: −1.5 28% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 98.399 partidos)  
+Goles esperados: dm1trena 1.90 · BlackStar98 2.49  
+Ganador: dm1trena 26% · empate 22% · BlackStar98 53%  
+Total: más de 4.5 goles 45% · menos 55%  
+Hándicap BlackStar98: −1.5 32% · −2.5 17%  
 🔎 **Claves**  
-• Forma: dm1trena ✅➖✅➖❌ | Jekunam ❌❌❌❌➖  
-• Partidos: dm1trena 1456 | Jekunam 1597  
-• Liga: Europa League  
-• Unibet: 1 2.65 · X 2.75 · 2 2.43 (sin margen 33%/32%/36%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.43 (+11%) · Paf España 2.43 (+11%)  
+• Forma: dm1trena ➖❌✅❌➖ | BlackStar98 ✅✅✅❌❌  
+• Partidos: dm1trena 1459 | BlackStar98 375  
+• Liga: Champions League AFC  
+• Unibet: 1 2.95 · X 2.55 · 2 2.35 (sin margen 29%/34%/37%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.35 (+23%) · Paf España 2.35 (+23%)  
+
+## Edwardson vs dm1trena — 10/12 · 09:22
+
+👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana dm1trena** @ **3.00** (Unibet) · prob 38% vs casas 29% · ventaja +14%
+
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 98.399 partidos)  
+Goles esperados: Edwardson 2.11 · dm1trena 2.10  
+Ganador: Edwardson 38% · empate 24% · dm1trena 38%  
+Total: más de 4.5 goles 41% · menos 59%  
+Hándicap Edwardson: −1.5 23% · −2.5 11%  
+🔎 **Claves**  
+• Forma: Edwardson ✅✅❌➖✅ | dm1trena ➖❌✅❌➖  
+• Partidos: Edwardson 1708 | dm1trena 1459  
+• Liga: Champions League AFC  
+• Unibet: 1 2.40 · X 2.48 · 2 3.00 (sin margen 36%/35%/29%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.00 (+14%) · Paf España 3.00 (+14%)  
 
