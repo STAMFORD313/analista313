@@ -1,44 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 10/12/2026 02:32 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 10/12/2026 03:05 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Nightxx vs tizzy — 10/12 · 02:39
+## Solya vs zaha — 10/12 · 03:08
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.54** (Unibet) · prob 75% vs casas 57% · ventaja +15%
+👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana Solya** @ **2.32** (Unibet) · prob 54% vs casas 38% · ventaja +25%
 
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 98.096 partidos)  
-Goles esperados: Nightxx 2.43 · tizzy 4.61  
-Ganador: Nightxx 13% · empate 12% · tizzy 75%  
-Total: más de 7.5 goles 41% · menos 59%  
-Hándicap tizzy: −1.5 60% · −2.5 44%  
-🔎 **Claves**  
-• Forma: Nightxx ✅✅❌✅➖ | tizzy ✅✅✅✅✅  
-• Partidos: Nightxx 1379 | tizzy 825  
-• Liga: Champions League B  
-• Unibet: 1 3.35 · X 5.40 · 2 1.54 (sin margen 26%/16%/57%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.54 (+15%) · Paf España 1.54 (+15%)  
-
-## hotShot vs RossFCDK — 10/12 · 02:40
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana hotShot** @ **2.17** (Unibet) · prob 50% vs casas 40% · ventaja +8%
-
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +25% (mín. 14% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 98.096 partidos)  
-Goles esperados: hotShot 2.49 · RossFCDK 2.22  
-Ganador: hotShot 50% · empate 22% · RossFCDK 29%  
-Total: más de 4.5 goles 51% · menos 49%  
-Hándicap hotShot: −1.5 28% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 98.113 partidos)  
+Goles esperados: Solya 5.05 · zaha 4.50  
+Ganador: Solya 54% · empate 14% · zaha 32%  
+Total: más de 9.5 goles 48% · menos 52%  
+Hándicap Solya: −1.5 37% · −2.5 26%  
 🔎 **Claves**  
-• Forma: hotShot ✅✅❌✅➖ | RossFCDK ❌❌✅❌❌  
-• Partidos: hotShot 918 | RossFCDK 885  
-• Liga: Champions League A  
-• Unibet: 1 2.17 · X 2.63 · 2 3.20 (sin margen 40%/33%/27%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.17 (+8%) · Paf España 2.17 (+8%)  
+• Forma: Solya ✅✅❌❌❌ | zaha ✅✅✅✅➖  
+• Partidos: Solya 522 | zaha 552  
+• Liga: LaLiga 2x6  
+• Unibet: 1 2.32 · X 5.10 · 2 1.94 (sin margen 38%/17%/45%) · ventaja +25%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.32 (+25%) · Paf España 2.32 (+25%)  
 
 ## tizzy vs ssstasonn — 10/12 · 03:15
 
@@ -57,6 +38,44 @@ Hándicap tizzy: −1.5 89% · −2.5 80%
 • Partidos: tizzy 822 | ssstasonn 1665  
 • Liga: Champions League B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## hotShot vs RossFCDK — 10/12 · 03:16
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana hotShot** @ **2.23** (Unibet) · prob 50% vs casas 39% · ventaja +11%
+
+- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 98.113 partidos)  
+Goles esperados: hotShot 2.50 · RossFCDK 2.23  
+Ganador: hotShot 50% · empate 22% · RossFCDK 29%  
+Total: más de 4.5 goles 51% · menos 49%  
+Hándicap hotShot: −1.5 28% · −2.5 15%  
+🔎 **Claves**  
+• Forma: hotShot ✅❌✅➖➖ | RossFCDK ❌✅❌❌➖  
+• Partidos: hotShot 919 | RossFCDK 886  
+• Liga: Champions League A  
+• Unibet: 1 2.23 · X 2.60 · 2 3.15 (sin margen 39%/33%/28%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.23 (+11%) · Paf España 2.23 (+11%)  
+
+## rostyk vs zaha — 10/12 · 03:26
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana rostyk** @ **2.85** (Unibet) · prob 38% vs casas 30% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 98.113 partidos)  
+Goles esperados: rostyk 5.10 · zaha 5.77  
+Ganador: rostyk 38% · empate 14% · zaha 49%  
+Total: más de 10.5 goles 52% · menos 48%  
+Hándicap zaha: −1.5 40% · −2.5 29%  
+🔎 **Claves**  
+• Forma: rostyk ❌❌❌✅➖ | zaha ✅✅✅✅➖  
+• Partidos: rostyk 515 | zaha 552  
+• Liga: LaLiga 2x6  
+• Unibet: 1 2.85 · X 7.50 · 2 1.50 (sin margen 30%/12%/58%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.85 (+7%) · Paf España 2.85 (+7%)  
 
 ## Simaponika vs tizzy — 10/12 · 03:27
 
