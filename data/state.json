@@ -1038,9 +1038,6 @@
   "cbb|2026-12-13|Nevada Wolf Pack|Sam Houston Bearkats",
   "cbb|2026-12-13|Creighton Bluejays|Gonzaga Bulldogs",
   "cbb|2026-12-13|Hawai'i Rainbow Warriors|SE Louisiana Lions",
-  "fc|2414436",
-  "fc|2413700",
-  "fc|2413176",
   "fc|2413704",
   "fc|2413781",
   "fc|2413708",
@@ -2040,7 +2037,10 @@
   "fc|2424456",
   "fc|2424039",
   "fc|2424463",
-  "fc|2423560"
+  "fc|2423560",
+  "fc|2424467",
+  "fc|2424466",
+  "fc|2423562"
  ],
  "signals": [
   {
@@ -3499,32 +3499,6 @@
    "logged": true
   },
   {
-   "market": "A",
-   "pick": "kkikus",
-   "odds": 2.45,
-   "book": "Unibet",
-   "implied": 0.355,
-   "edge": 0.14,
-   "sin_stake": true,
-   "p": 0.465,
-   "key": "fc|2419305",
-   "match": "reddevil vs kkikus",
-   "start": "2026-12-07T22:07:00+00:00",
-   "league": "🎮⚽ FC 27 · World Cup A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle reddevil vs kkikus (World Cup A): goles esperados 2.87-3.33, 1X2 35%/19%/47%. Sin cuotas de casa.",
-   "captured": "2026-12-07T21:43",
-   "version": "fe05ca5",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "6-7",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
    "market": "H",
    "pick": "Hyper",
    "odds": 3.85,
@@ -4110,7 +4084,11 @@
    "version": "e859efc",
    "bajas": "AC Milan: sin bajas; Sunderland: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "3-0",
+   "close_p": 0.489,
+   "logged": true
   },
   {
    "market": "home",
@@ -4130,7 +4108,11 @@
    "version": "e859efc",
    "bajas": "AFC Bournemouth: sin bajas; Viktoria Plzen: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-3",
+   "close_p": 0.6925,
+   "logged": true
   },
   {
    "market": "home",
@@ -4150,7 +4132,11 @@
    "version": "e859efc",
    "bajas": "Bayer Leverkusen: sin bajas; Besiktas: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "4-0",
+   "close_p": 0.6972,
+   "logged": true
   },
   {
    "market": "home",
@@ -4170,7 +4156,11 @@
    "version": "e859efc",
    "bajas": "Benfica: sin bajas; OFI Crete: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "6-1",
+   "close_p": 0.8973,
+   "logged": true
   },
   {
    "market": "home",
@@ -4190,7 +4180,11 @@
    "version": "e859efc",
    "bajas": "Lech Poznan: sin bajas; Ferencvaros: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-1",
+   "close_p": 0.3717,
+   "logged": true
   },
   {
    "market": "home",
@@ -4210,7 +4204,11 @@
    "version": "e859efc",
    "bajas": "Levski Sofia: sin bajas; Lillestrom: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "3-3",
+   "close_p": 0.536,
+   "logged": true
   },
   {
    "market": "home",
@@ -4230,7 +4228,11 @@
    "version": "e859efc",
    "bajas": "Lyon: sin bajas; Union St.-Gilloise: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "close_p": 0.3932,
+   "logged": true
   },
   {
    "market": "home",
@@ -4250,7 +4252,11 @@
    "version": "e859efc",
    "bajas": "RB Salzburg: sin bajas; Sparta Prague: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-0",
+   "close_p": 0.46,
+   "logged": true
   },
   {
    "market": "home",
@@ -4270,7 +4276,11 @@
    "version": "e859efc",
    "bajas": "Real Sociedad: sin bajas; Torreense: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "3-2",
+   "close_p": 0.849,
+   "logged": true
   },
   {
    "market": "A",
@@ -17420,20 +17430,6 @@
    "start": "2026-12-10T22:04:00+00:00",
    "league": "🎮⚽ FC 27 · LaLiga",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 99.126 partidos)",
-    "Goles esperados: w1nkos 3.38 · Maxa 3.67",
-    "Ganador: w1nkos 35% · empate 17% · Maxa 48%",
-    "Total: más de 7.5 goles 41% · menos 59%",
-    "Hándicap Maxa: −1.5 32% · −2.5 20%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: w1nkos ✅➖✅✅✅ | Maxa ✅❌❌❌❌",
-    "• Partidos: w1nkos 1660 | Maxa 1307",
-    "• Liga: LaLiga",
-    "• Unibet: 1 2.06 · X 4.25 · 2 2.33 (sin margen 42%/20%/37%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.33 (+11%) · Paf España 2.33 (+11%)"
-   ],
    "context": "EA FC Esoccer Battle w1nkos vs Maxa (LaLiga): goles esperados 3.38-3.67, 1X2 35%/17%/48%. Sin cuotas de casa.",
    "captured": "2026-12-10T21:42",
    "version": "7fe4884",
@@ -17455,20 +17451,6 @@
    "start": "2026-12-10T22:10:00+00:00",
    "league": "🎮⚽ FC 27 · Portugal Primera",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 99.126 partidos)",
-    "Goles esperados: DangerDim77 3.72 · OG 3.48",
-    "Ganador: DangerDim77 45% · empate 17% · OG 38%",
-    "Total: más de 7.5 goles 43% · menos 57%",
-    "Hándicap DangerDim77: −1.5 31% · −2.5 19%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: DangerDim77 ❌❌➖✅❌ | OG ✅❌➖✅✅",
-    "• Partidos: DangerDim77 957 | OG 906",
-    "• Liga: Portugal Primera",
-    "• Unibet: 1 1.80 · X 4.00 · 2 2.90 (sin margen 48%/22%/30%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.90 (+11%) · Paf España 2.90 (+11%)"
-   ],
    "context": "EA FC Esoccer Battle DangerDim77 vs OG (Portugal Primera): goles esperados 3.72-3.48, 1X2 45%/17%/38%. Sin cuotas de casa.",
    "captured": "2026-12-10T21:42",
    "version": "7fe4884",

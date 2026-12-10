@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 10/12/2026 22:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## w1nkos vs Maxa — 10/12 · 23:04
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Maxa** @ **2.33** (Unibet) · prob 48% vs casas 37% · ventaja +11%
-
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 99.126 partidos)  
-Goles esperados: w1nkos 3.38 · Maxa 3.67  
-Ganador: w1nkos 35% · empate 17% · Maxa 48%  
-Total: más de 7.5 goles 41% · menos 59%  
-Hándicap Maxa: −1.5 32% · −2.5 20%  
-🔎 **Claves**  
-• Forma: w1nkos ✅➖✅✅✅ | Maxa ✅❌❌❌❌  
-• Partidos: w1nkos 1660 | Maxa 1307  
-• Liga: LaLiga  
-• Unibet: 1 2.06 · X 4.25 · 2 2.33 (sin margen 42%/20%/37%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.33 (+11%) · Paf España 2.33 (+11%)  
-
-## DangerDim77 vs OG — 10/12 · 23:10
-
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana OG** @ **2.90** (Unibet) · prob 38% vs casas 30% · ventaja +11%
-
-- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 99.126 partidos)  
-Goles esperados: DangerDim77 3.72 · OG 3.48  
-Ganador: DangerDim77 45% · empate 17% · OG 38%  
-Total: más de 7.5 goles 43% · menos 57%  
-Hándicap DangerDim77: −1.5 31% · −2.5 19%  
-🔎 **Claves**  
-• Forma: DangerDim77 ❌❌➖✅❌ | OG ✅❌➖✅✅  
-• Partidos: DangerDim77 957 | OG 906  
-• Liga: Portugal Primera  
-• Unibet: 1 1.80 · X 4.00 · 2 2.90 (sin margen 48%/22%/30%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.90 (+11%) · Paf España 2.90 (+11%)  
+Actualizado 10/12/2026 23:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## k0mych vs URIST — 10/12 · 23:18
 
