@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 10/12/2026 15:08 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 10/12/2026 15:38 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## ramzes vs Shinobu — 10/12 · 15:16
+## Shinobu vs astroboy — 10/12 · 15:40
 
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana ramzes** @ **2.95** (Unibet) · prob 43% vs casas 30% · ventaja +27%
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **5.50** (Unibet) · prob 22% vs casas 16% · ventaja +19%
 
-- ✅ Valor: ventaja +27% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 98.717 partidos)  
-Goles esperados: ramzes 2.81 · Shinobu 2.50  
-Ganador: ramzes 43% · empate 21% · Shinobu 37%  
-Total: más de 5.5 goles 44% · menos 56%  
-Hándicap ramzes: −1.5 29% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 98.743 partidos)  
+Goles esperados: Shinobu 2.08 · astroboy 2.58  
+Ganador: Shinobu 29% · empate 22% · astroboy 49%  
+Total: más de 4.5 goles 50% · menos 50%  
+Hándicap astroboy: −1.5 31% · −2.5 17%  
 🔎 **Claves**  
-• Forma: ramzes ✅❌✅❌✅ | Shinobu ➖❌✅❌➖  
-• Partidos: ramzes 1506 | Shinobu 2118  
+• Forma: Shinobu ❌✅❌➖❌ | astroboy ✅➖✅❌❌  
+• Partidos: Shinobu 2119 | astroboy 143  
 • Liga: Eredivisie  
-• Unibet: 1 2.95 · X 4.75 · 2 1.70 (sin margen 30%/19%/52%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.95 (+27%) · Paf España 2.95 (+27%)  
+• Unibet: 1 2.70 · X 5.50 · 2 1.72 (sin margen 33%/16%/51%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.50 (+19%) · Paf España 5.50 (+19%)  
 
-## dm1trena vs Jekunam — 10/12 · 15:28
+## lzrn vs Animal — 10/12 · 15:40
 
-👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana dm1trena** @ **3.45** (Unibet) · prob 32% vs casas 25% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Animal** @ **1.88** (Unibet) · prob 56% vs casas 46% · ventaja +6%
 
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 98.717 partidos)  
-Goles esperados: dm1trena 2.33 · Jekunam 2.56  
-Ganador: dm1trena 32% · empate 21% · Jekunam 46%  
-Total: más de 4.5 goles 54% · menos 46%  
-Hándicap Jekunam: −1.5 28% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 98.743 partidos)  
+Goles esperados: lzrn 3.17 · Animal 4.20  
+Ganador: lzrn 28% · empate 16% · Animal 56%  
+Total: más de 7.5 goles 46% · menos 54%  
+Hándicap Animal: −1.5 43% · −2.5 29%  
 🔎 **Claves**  
-• Forma: dm1trena ✅✅❌✅➖ | Jekunam ➖❌✅✅❌  
-• Partidos: dm1trena 1481 | Jekunam 1622  
-• Liga: LaLiga  
-• Unibet: 1 3.45 · X 2.60 · 2 2.10 (sin margen 25%/33%/41%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.45 (+11%) · Paf España 3.45 (+11%)  
+• Forma: lzrn ❌❌❌✅❌ | Animal ✅➖➖➖✅  
+• Partidos: lzrn 1007 | Animal 1174  
+• Liga: Champions League B  
+• Unibet: 1 2.75 · X 4.00 · 2 1.88 (sin margen 32%/22%/46%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.88 (+6%) · Paf España 1.88 (+6%)  
 
-## Shinobu vs spirtes — 10/12 · 15:28
+## ramzes vs spirtes — 10/12 · 15:40
 
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana spirtes** @ **2.45** (Unibet) · prob 44% vs casas 36% · ventaja +8%
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **5.50** (Unibet) · prob 19% vs casas 16% · ventaja +6%
 
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 98.717 partidos)  
-Goles esperados: Shinobu 2.52 · spirtes 2.75  
-Ganador: Shinobu 35% · empate 21% · spirtes 44%  
-Total: más de 5.5 goles 43% · menos 57%  
-Hándicap spirtes: −1.5 28% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 98.743 partidos)  
+Goles esperados: ramzes 3.04 · spirtes 2.99  
+Ganador: ramzes 39% · empate 19% · spirtes 42%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap ramzes: −1.5 27% · −2.5 16%  
 🔎 **Claves**  
-• Forma: Shinobu ➖❌✅❌➖ | spirtes ✅✅❌❌✅  
-• Partidos: Shinobu 2118 | spirtes 1697  
+• Forma: ramzes ✅❌✅➖✅ | spirtes ❌❌✅✅➖  
+• Partidos: ramzes 1508 | spirtes 1699  
 • Liga: Eredivisie  
-• Unibet: 1 1.91 · X 4.70 · 2 2.45 (sin margen 46%/19%/36%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.45 (+8%) · Paf España 2.45 (+8%)  
+• Unibet: 1 2.06 · X 5.50 · 2 2.10 (sin margen 42%/16%/42%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.50 (+6%) · Paf España 5.50 (+6%)  
 
