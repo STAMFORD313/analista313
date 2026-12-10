@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-10 15:40",
- "n": 10430,
+ "fecha": "2026-12-10 16:10",
+ "n": 10432,
  "rentables": [
   {
    "segmento": "mercado=total · ventaja=0-5%",
@@ -318,8 +318,8 @@
    "n": 4443,
    "roi": -0.0599,
    "se": 0.0125,
-   "roi_antigua": -0.0764,
-   "roi_nueva": -0.0484,
+   "roi_antigua": -0.0769,
+   "roi_nueva": -0.0481,
    "clv": 0.0285,
    "clv_se": 0.0031,
    "clv_n": 664
@@ -329,16 +329,16 @@
    "n": 3516,
    "roi": -0.0592,
    "se": 0.013,
-   "roi_antigua": -0.067,
-   "roi_nueva": -0.0537
+   "roi_antigua": -0.0676,
+   "roi_nueva": -0.0533
   },
   {
    "segmento": "mercado=corners",
    "n": 3516,
    "roi": -0.0592,
    "se": 0.013,
-   "roi_antigua": -0.067,
-   "roi_nueva": -0.0537
+   "roi_antigua": -0.0676,
+   "roi_nueva": -0.0533
   },
   {
    "segmento": "deporte=🎮",
@@ -353,11 +353,11 @@
   },
   {
    "segmento": "cuota=>2.5",
-   "n": 2910,
-   "roi": -0.0923,
+   "n": 2912,
+   "roi": -0.0919,
    "se": 0.032,
-   "roi_antigua": -0.1222,
-   "roi_nueva": -0.0576,
+   "roi_antigua": -0.1227,
+   "roi_nueva": -0.0562,
    "clv": 0.0203,
    "clv_se": 0.0074,
    "clv_n": 357
@@ -515,11 +515,11 @@
   },
   {
    "segmento": "mercado=1X2 · cuota=>2.5",
-   "n": 2506,
-   "roi": -0.0811,
+   "n": 2508,
+   "roi": -0.0807,
    "se": 0.0356,
    "roi_antigua": -0.1014,
-   "roi_nueva": -0.058,
+   "roi_nueva": -0.0571,
    "clv": 0.0409,
    "clv_se": 0.0068,
    "clv_n": 230
@@ -574,17 +574,6 @@
    "clv_n": 13
   },
   {
-   "segmento": "mercado=1X2",
-   "n": 4751,
-   "roi": -0.0489,
-   "se": 0.0212,
-   "roi_antigua": -0.0753,
-   "roi_nueva": -0.0205,
-   "clv": 0.0183,
-   "clv_se": 0.003,
-   "clv_n": 707
-  },
-  {
    "segmento": "mercado=ganador · ventaja=>15%",
    "n": 71,
    "roi": -0.2885,
@@ -594,6 +583,17 @@
    "clv": -0.0587,
    "clv_se": 0.0263,
    "clv_n": 20
+  },
+  {
+   "segmento": "mercado=1X2",
+   "n": 4753,
+   "roi": -0.0486,
+   "se": 0.0212,
+   "roi_antigua": -0.0753,
+   "roi_nueva": -0.0201,
+   "clv": 0.0183,
+   "clv_se": 0.003,
+   "clv_n": 707
   },
   {
    "segmento": "deporte=🏈 · cuota=1.5-2",
