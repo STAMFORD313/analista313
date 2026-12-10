@@ -1038,9 +1038,6 @@
   "cbb|2026-12-13|Nevada Wolf Pack|Sam Houston Bearkats",
   "cbb|2026-12-13|Creighton Bluejays|Gonzaga Bulldogs",
   "cbb|2026-12-13|Hawai'i Rainbow Warriors|SE Louisiana Lions",
-  "fc|2413704",
-  "fc|2413781",
-  "fc|2413708",
   "fc|2413705",
   "fc|2413180",
   "fc|2414446",
@@ -2040,7 +2037,10 @@
   "fc|2423560",
   "fc|2424467",
   "fc|2424466",
-  "fc|2423562"
+  "fc|2423562",
+  "fc|2425024",
+  "fc|2424470",
+  "fc|2423569"
  ],
  "signals": [
   {
@@ -3470,108 +3470,6 @@
    "result": true,
    "score": "0-1",
    "close_p": 0.2605,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "ssstasonn",
-   "odds": 3.85,
-   "book": "Unibet",
-   "implied": 0.224,
-   "edge": 0.254,
-   "sin_stake": true,
-   "p": 0.326,
-   "key": "fc|2419308",
-   "match": "ssstasonn vs reddevil",
-   "start": "2026-12-07T22:19:00+00:00",
-   "league": "🎮⚽ FC 27 · World Cup A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle ssstasonn vs reddevil (World Cup A): goles esperados 3.05-3.30, 1X2 33%/18%/49%. Sin cuotas de casa.",
-   "captured": "2026-12-07T21:43",
-   "version": "fe05ca5",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "4-5",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "Hyper",
-   "odds": 3.85,
-   "book": "Unibet",
-   "implied": 0.229,
-   "edge": 0.104,
-   "sin_stake": true,
-   "p": 0.287,
-   "key": "fc|2419590",
-   "match": "Hyper vs Tesla",
-   "start": "2026-12-07T22:16:00+00:00",
-   "league": "🎮⚽ FC 27 · LaLiga",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Hyper vs Tesla (LaLiga): goles esperados 3.40-4.43, 1X2 29%/15%/56%. Sin cuotas de casa.",
-   "captured": "2026-12-07T21:43",
-   "version": "fe05ca5",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "2-4",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "RossFCDK",
-   "odds": 4.1,
-   "book": "Unibet",
-   "implied": 0.212,
-   "edge": 0.187,
-   "sin_stake": true,
-   "p": 0.29,
-   "key": "fc|2419068",
-   "match": "RossFCDK vs hotShot",
-   "start": "2026-12-07T22:34:00+00:00",
-   "league": "🎮⚽ FC 27 · Portugal Primera",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle RossFCDK vs hotShot (Portugal Primera): goles esperados 2.02-2.32, 1X2 29%/22%/49%. Sin cuotas de casa.",
-   "captured": "2026-12-07T22:12",
-   "version": "e3a1c6a",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "0-1",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "Kray",
-   "odds": 1.74,
-   "book": "Unibet",
-   "implied": 0.503,
-   "edge": 0.068,
-   "sin_stake": true,
-   "p": 0.614,
-   "key": "fc|2419067",
-   "match": "Kray vs OG",
-   "start": "2026-12-07T22:34:00+00:00",
-   "league": "🎮⚽ FC 27 · Portugal Primera",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Kray vs OG (Portugal Primera): goles esperados 3.52-2.52, 1X2 61%/17%/22%. Sin cuotas de casa.",
-   "captured": "2026-12-07T22:12",
-   "version": "e3a1c6a",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "5-5",
-   "result": false,
-   "close_p": null,
    "logged": true
   },
   {
@@ -15733,7 +15631,11 @@
    "version": "e90d46e",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "3-0",
+   "close_p": 0.489,
+   "logged": true
   },
   {
    "market": "A",
@@ -17305,7 +17207,11 @@
    "version": "33873af",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "3-0",
+   "close_p": 0.4977,
+   "logged": true
   },
   {
    "market": "A",
@@ -17395,26 +17301,16 @@
    "start": "2026-12-10T22:18:00+00:00",
    "league": "🎮⚽ FC 27 · Argentina Super League 2x6",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 99.126 partidos)",
-    "Goles esperados: k0mych 4.36 · URIST 4.14",
-    "Ganador: k0mych 47% · empate 16% · URIST 38%",
-    "Total: más de 8.5 goles 48% · menos 52%",
-    "Hándicap k0mych: −1.5 33% · −2.5 21%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: k0mych ➖✅❌❌❌ | URIST ❌➖✅❌❌",
-    "• Partidos: k0mych 548 | URIST 231",
-    "• Liga: Argentina Super League 2x6",
-    "• Unibet: 1 2.80 · X 5.60 · 2 1.66 (sin margen 31%/16%/53%) · ventaja +31%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.80 (+31%) · Paf España 2.80 (+31%)"
-   ],
    "context": "EA FC Esoccer Battle k0mych vs URIST (Argentina Super League 2x6): goles esperados 4.36-4.14, 1X2 47%/16%/38%. Sin cuotas de casa.",
    "captured": "2026-12-10T21:42",
    "version": "7fe4884",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-6",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -17435,7 +17331,11 @@
    "version": "7fe4884",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-5",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -17456,7 +17356,11 @@
    "version": "7fe4884",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "6-3",
+   "result": false,
+   "close_p": null,
+   "logged": true
   }
  ],
  "bank": {
@@ -18122,156 +18026,6 @@
     "🎯 No simulada (NFL): cuota DraftKings aprox. 5.76 (producto de piernas) · prob. 17% · ventaja -3%"
    ]
   },
-  "uel|2026-12-10|AC Milan|Sunderland": {
-   "match": "AC Milan vs Sunderland",
-   "start": "2026-12-10T20:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4181,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7777,
-       "text": "Menos de 2.5 tarjetas de AC Milan",
-       "odds": null
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7475,
-       "text": "Menos de 4.5 tiros a puerta de Sunderland",
-       "odds": null
-      },
-      {
-       "var": "corners_t",
-       "sign": -1,
-       "line": 10.5,
-       "p": 0.706,
-       "text": "Menos de 10.5 córners",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.2813,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7777,
-       "text": "Menos de 2.5 tarjetas de AC Milan",
-       "odds": null
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7475,
-       "text": "Menos de 4.5 tiros a puerta de Sunderland",
-       "odds": null
-      },
-      {
-       "var": "corners_t",
-       "sign": -1,
-       "line": 10.5,
-       "p": 0.706,
-       "text": "Menos de 10.5 córners",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.6642,
-       "text": "Menos de 11.5 faltas de AC Milan",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": false
-  },
-  "uel|2026-12-10|AFC Bournemouth|Viktoria Plzen": {
-   "match": "AFC Bournemouth vs Viktoria Plzen",
-   "start": "2026-12-10T20:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4181,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7777,
-       "text": "Menos de 2.5 tarjetas de AC Milan",
-       "odds": null
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7475,
-       "text": "Menos de 4.5 tiros a puerta de Sunderland",
-       "odds": null
-      },
-      {
-       "var": "corners_t",
-       "sign": -1,
-       "line": 10.5,
-       "p": 0.706,
-       "text": "Menos de 10.5 córners",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.2813,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7777,
-       "text": "Menos de 2.5 tarjetas de AC Milan",
-       "odds": null
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7475,
-       "text": "Menos de 4.5 tiros a puerta de Sunderland",
-       "odds": null
-      },
-      {
-       "var": "corners_t",
-       "sign": -1,
-       "line": 10.5,
-       "p": 0.706,
-       "text": "Menos de 10.5 córners",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.6642,
-       "text": "Menos de 11.5 faltas de AC Milan",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": false
-  },
   "uel|2026-12-10|Bayer Leverkusen|Besiktas": {
    "match": "Bayer Leverkusen vs Besiktas",
    "start": "2026-12-10T20:00:00+00:00",
@@ -18354,504 +18108,6 @@
     }
    ],
    "priced": false
-  },
-  "uel|2026-12-10|Benfica|OFI Crete": {
-   "match": "Benfica vs OFI Crete",
-   "start": "2026-12-10T20:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4262,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": 1,
-       "line": 4.5,
-       "p": 0.7775,
-       "text": "Más de 4.5 tiros a puerta de Benfica",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.7066,
-       "text": "Más de 2.5 goles",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7027,
-       "text": "Menos de 4.5 córners de OFI Crete",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1991,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": 1,
-       "line": 4.5,
-       "p": 0.7775,
-       "text": "Más de 4.5 tiros a puerta de Benfica",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.7066,
-       "text": "Más de 2.5 goles",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7027,
-       "text": "Menos de 4.5 córners de OFI Crete",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 14.5,
-       "p": 0.6675,
-       "text": "Menos de 14.5 faltas de Benfica",
-       "odds": null
-      },
-      {
-       "var": "cards_t",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6539,
-       "text": "Menos de 5.5 tarjetas",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": false
-  },
-  "uel|2026-12-10|Lech Poznan|Ferencvaros": {
-   "match": "Lech Poznan vs Ferencvaros",
-   "start": "2026-12-10T20:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4262,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": 1,
-       "line": 4.5,
-       "p": 0.7775,
-       "text": "Más de 4.5 tiros a puerta de Benfica",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.7066,
-       "text": "Más de 2.5 goles",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7027,
-       "text": "Menos de 4.5 córners de OFI Crete",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1991,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": 1,
-       "line": 4.5,
-       "p": 0.7775,
-       "text": "Más de 4.5 tiros a puerta de Benfica",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.7066,
-       "text": "Más de 2.5 goles",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7027,
-       "text": "Menos de 4.5 córners de OFI Crete",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 14.5,
-       "p": 0.6675,
-       "text": "Menos de 14.5 faltas de Benfica",
-       "odds": null
-      },
-      {
-       "var": "cards_t",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6539,
-       "text": "Menos de 5.5 tarjetas",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": false
-  },
-  "uel|2026-12-10|Levski Sofia|Lillestrom": {
-   "match": "Levski Sofia vs Lillestrom",
-   "start": "2026-12-10T20:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4262,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": 1,
-       "line": 4.5,
-       "p": 0.7775,
-       "text": "Más de 4.5 tiros a puerta de Benfica",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.7066,
-       "text": "Más de 2.5 goles",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7027,
-       "text": "Menos de 4.5 córners de OFI Crete",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1991,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": 1,
-       "line": 4.5,
-       "p": 0.7775,
-       "text": "Más de 4.5 tiros a puerta de Benfica",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.7066,
-       "text": "Más de 2.5 goles",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7027,
-       "text": "Menos de 4.5 córners de OFI Crete",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 14.5,
-       "p": 0.6675,
-       "text": "Menos de 14.5 faltas de Benfica",
-       "odds": null
-      },
-      {
-       "var": "cards_t",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6539,
-       "text": "Menos de 5.5 tarjetas",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": false
-  },
-  "uel|2026-12-10|Lyon|Union St.-Gilloise": {
-   "match": "Lyon vs Union St.-Gilloise",
-   "start": "2026-12-10T20:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4262,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": 1,
-       "line": 4.5,
-       "p": 0.7775,
-       "text": "Más de 4.5 tiros a puerta de Benfica",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.7066,
-       "text": "Más de 2.5 goles",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7027,
-       "text": "Menos de 4.5 córners de OFI Crete",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1991,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": 1,
-       "line": 4.5,
-       "p": 0.7775,
-       "text": "Más de 4.5 tiros a puerta de Benfica",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.7066,
-       "text": "Más de 2.5 goles",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7027,
-       "text": "Menos de 4.5 córners de OFI Crete",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 14.5,
-       "p": 0.6675,
-       "text": "Menos de 14.5 faltas de Benfica",
-       "odds": null
-      },
-      {
-       "var": "cards_t",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6539,
-       "text": "Menos de 5.5 tarjetas",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": false
-  },
-  "uel|2026-12-10|RB Salzburg|Sparta Prague": {
-   "match": "RB Salzburg vs Sparta Prague",
-   "start": "2026-12-10T20:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4262,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": 1,
-       "line": 4.5,
-       "p": 0.7775,
-       "text": "Más de 4.5 tiros a puerta de Benfica",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.7066,
-       "text": "Más de 2.5 goles",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7027,
-       "text": "Menos de 4.5 córners de OFI Crete",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1991,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": 1,
-       "line": 4.5,
-       "p": 0.7775,
-       "text": "Más de 4.5 tiros a puerta de Benfica",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.7066,
-       "text": "Más de 2.5 goles",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7027,
-       "text": "Menos de 4.5 córners de OFI Crete",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 14.5,
-       "p": 0.6675,
-       "text": "Menos de 14.5 faltas de Benfica",
-       "odds": null
-      },
-      {
-       "var": "cards_t",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6539,
-       "text": "Menos de 5.5 tarjetas",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": false
-  },
-  "uel|2026-12-10|Real Sociedad|Torreense": {
-   "match": "Real Sociedad vs Torreense",
-   "start": "2026-12-10T20:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4262,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": 1,
-       "line": 4.5,
-       "p": 0.7775,
-       "text": "Más de 4.5 tiros a puerta de Benfica",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.7066,
-       "text": "Más de 2.5 goles",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7027,
-       "text": "Menos de 4.5 córners de OFI Crete",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1991,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": 1,
-       "line": 4.5,
-       "p": 0.7775,
-       "text": "Más de 4.5 tiros a puerta de Benfica",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.7066,
-       "text": "Más de 2.5 goles",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7027,
-       "text": "Menos de 4.5 córners de OFI Crete",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 14.5,
-       "p": 0.6675,
-       "text": "Menos de 14.5 faltas de Benfica",
-       "odds": null
-      },
-      {
-       "var": "cards_t",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6539,
-       "text": "Menos de 5.5 tarjetas",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": false
   }
  },
  "combo_sent": "2026-12-08T22:52:21.963736+00:00",
@@ -18893,7 +18149,7 @@
   "SP2|2026-12-09|Granada|Tenerife"
  ],
  "paper_sent": "2026-12-09T23:01:49.616198+00:00",
- "sgp_res_n": 1851,
+ "sgp_res_n": 1867,
  "nba_props_ok": [
   "nba|2026-11-05|Detroit Pistons|Philadelphia 76ers",
   "nba|2026-11-05|Washington Wizards|Atlanta Hawks",
