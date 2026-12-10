@@ -4344,31 +4344,6 @@
    "logged": true
   },
   {
-   "market": "H",
-   "pick": "Animal",
-   "odds": 3.1,
-   "book": "Unibet",
-   "implied": 0.28,
-   "edge": 0.225,
-   "sin_stake": true,
-   "p": 0.395,
-   "key": "fc|2419416",
-   "match": "Animal vs hit",
-   "start": "2026-12-07T19:22:00+00:00",
-   "league": "🎮⚽ FC 27 · Premier League",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Animal vs hit (Premier League): goles esperados 3.02-3.05, 1X2 40%/19%/41%. Sin cuotas de casa.",
-   "captured": "2026-12-07T19:05",
-   "version": "1e0b727",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "3-4",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
    "market": "A",
    "pick": "aguuero",
    "odds": 3.5,
@@ -4865,7 +4840,11 @@
    "version": "e859efc",
    "bajas": "Anderlecht: sin bajas; TSG Hoffenheim: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-4",
+   "close_p": 0.319,
+   "logged": true
   },
   {
    "market": "away",
@@ -4905,7 +4884,11 @@
    "version": "e859efc",
    "bajas": "AZ Alkmaar: sin bajas; SK Sturm Graz: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-0",
+   "close_p": 0.6445,
+   "logged": true
   },
   {
    "market": "away",
@@ -4985,7 +4968,11 @@
    "version": "e859efc",
    "bajas": "NK Celje: sin bajas; Olympiacos: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-1",
+   "close_p": 0.6724,
+   "logged": true
   },
   {
    "market": "home",
@@ -5005,7 +4992,11 @@
    "version": "e859efc",
    "bajas": "Omonia Nicosia: sin bajas; Celtic: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-3",
+   "close_p": 0.314,
+   "logged": true
   },
   {
    "market": "home",
