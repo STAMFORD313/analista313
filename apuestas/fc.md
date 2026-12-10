@@ -1,6 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 10/12/2026 01:31 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 10/12/2026 02:03 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+
+## Totti vs w1nkos — 10/12 · 02:12
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Totti** @ **2.45** (Unibet) · prob 44% vs casas 36% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 98.078 partidos)  
+Goles esperados: Totti 3.28 · w1nkos 3.14  
+Ganador: Totti 44% · empate 19% · w1nkos 38%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap Totti: −1.5 29% · −2.5 17%  
+🔎 **Claves**  
+• Forma: Totti ✅❌❌➖❌ | w1nkos ❌✅❌❌❌  
+• Partidos: Totti 1503 | w1nkos 1640  
+• Liga: World Cup B  
+• Unibet: 1 2.45 · X 4.25 · 2 1.98 (sin margen 36%/20%/44%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.45 (+7%) · Paf España 2.45 (+7%)  
 
 ## ssstasonn vs tizzy — 10/12 · 02:15
 
