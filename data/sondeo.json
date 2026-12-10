@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-10 01:51",
+ "fecha": "2026-12-10 02:43",
  "bo3": {
   "1": {
    "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
@@ -55,10 +55,10 @@
   "Esports / Call of Duty / CDL Stage 1": 4,
   "Esports / Valorant / VCT: Pacific Kick-Off SEA Qual.": 3,
   "Esports / Dota 2 / DreamLeague": 3,
+  "Esports / Dota 2 / EPL Masters": 3,
   "Esports / Valorant / Radiant International Invitational": 2,
   "Esports / Dota 2 / EPL Masters": 2,
   "Esports / Valorant / China National Tournament Split Omega: Pro Division": 2,
-  "Esports / CS2 / ESL Challenger League SA Cup": 1,
   "Esports / CS2 / ESL Challenger League NA Cup": 1,
   "Esports / CS2 / United21": 1,
   "Esports / CS2 / ESL Challenger League OCE Cup": 1,
