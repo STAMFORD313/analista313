@@ -1,25 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 10/12/2026 10:36 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 10/12/2026 11:05 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## berg vs kamito — 10/12 · 10:56
+## v1nniePuh vs zoyir — 10/12 · 11:18
 
-👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Empate** @ **8.00** (Unibet) · prob 17% vs casas 11% · ventaja +33%
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana v1nniePuh** @ **3.95** (Unibet) · prob 30% vs casas 22% · ventaja +19%
 
-- ❌ Valor: ventaja +33% (mín. 16% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 98.479 partidos)  
-Goles esperados: berg 3.65 · kamito 3.49  
-Ganador: berg 56% · empate 17% · kamito 28%  
-Total: más de 7.5 goles 42% · menos 58%  
-Hándicap berg: −1.5 30% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 98.501 partidos)  
+Goles esperados: v1nniePuh 3.86 · zoyir 4.26  
+Ganador: v1nniePuh 30% · empate 16% · zoyir 54%  
+Total: más de 8.5 goles 42% · menos 58%  
+Hándicap zoyir: −1.5 34% · −2.5 23%  
 🔎 **Claves**  
-• Forma: berg ❌❌❌❌❌ | kamito ❌✅✅➖✅  
-• Partidos: berg 1472 | kamito 985  
-• Liga: EFL Championship  
-• Unibet: 1 1.45 · X 8.00 · 2 3.00 (sin margen 60%/11%/29%) · ventaja +33%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 8.00 (+33%) · Paf España 8.00 (+33%)  
+• Forma: v1nniePuh ➖✅❌❌✅ | zoyir ✅✅✅❌❌  
+• Partidos: v1nniePuh 1067 | zoyir 912  
+• Liga: Champions League A 2x6  
+• Unibet: 1 3.95 · X 6.25 · 2 1.35 (sin margen 22%/14%/64%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.95 (+19%) · Paf España 3.95 (+19%)  
 
 ## KraftVK vs mko1919 — 10/12 · 11:27
 
@@ -58,4 +58,23 @@ Hándicap BlackStar98: −1.5 33% · −2.5 18%
 • Liga: Bundesliga  
 • Unibet: 1 2.88 · X 2.32 · 2 2.65 (sin margen 30%/37%/33%) · ventaja +40%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.65 (+40%) · Paf España 2.65 (+40%)  
+
+## Loka vs kamito — 10/12 · 11:32
+
+👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Gana Loka** @ **1.35** (Unibet) · prob 82% vs casas 64% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 98.501 partidos)  
+Goles esperados: Loka 5.03 · kamito 2.71  
+Ganador: Loka 82% · empate 10% · kamito 9%  
+Total: más de 7.5 goles 51% · menos 49%  
+Hándicap Loka: −1.5 61% · −2.5 47%  
+🔎 **Claves**  
+• Forma: Loka ✅✅➖✅✅ | kamito ✅✅➖✅❌  
+• Partidos: Loka 1842 | kamito 986  
+• Liga: EFL Championship  
+• Unibet: 1 1.35 · X 6.10 · 2 4.00 (sin margen 64%/14%/22%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.35 (+11%) · Paf España 1.35 (+11%)  
 
