@@ -1,42 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 10/12/2026 12:06 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 10/12/2026 12:35 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## saportj vs Loka — 10/12 · 12:08
+## dm1trena vs Edwardson — 10/12 · 12:42
 
-👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Empate** @ **9.00** (Unibet) · prob 12% vs casas 10% · ventaja +13%
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana dm1trena** @ **3.00** (Unibet) · prob 42% vs casas 29% · ventaja +26%
 
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 98.550 partidos)  
-Goles esperados: saportj 2.36 · Loka 4.30  
-Ganador: saportj 12% · empate 13% · Loka 75%  
-Total: más de 6.5 goles 50% · menos 50%  
-Hándicap Loka: −1.5 56% · −2.5 40%  
-🔎 **Claves**  
-• Forma: saportj ❌❌✅✅✅ | Loka ✅❌✅✅❌  
-• Partidos: saportj 1547 | Loka 1846  
-• Liga: EFL Championship  
-• Unibet: 1 4.75 · X 9.00 · 2 1.21 (sin margen 18%/10%/72%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 9.00 (+13%) · Paf España 9.00 (+13%)  
-
-## BlackStar98 vs dm1trena — 10/12 · 12:30
-
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana BlackStar98** @ **2.17** (Unibet) · prob 53% vs casas 40% · ventaja +15%
-
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +26% (mín. 15% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 98.550 partidos)  
-Goles esperados: BlackStar98 2.63 · dm1trena 2.02  
-Ganador: BlackStar98 53% · empate 21% · dm1trena 26%  
-Total: más de 4.5 goles 50% · menos 50%  
-Hándicap BlackStar98: −1.5 33% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 98.579 partidos)  
+Goles esperados: dm1trena 2.20 · Edwardson 2.21  
+Ganador: dm1trena 42% · empate 23% · Edwardson 35%  
+Total: más de 4.5 goles 45% · menos 55%  
+Hándicap Edwardson: −1.5 23% · −2.5 11%  
 🔎 **Claves**  
-• Forma: BlackStar98 ➖✅✅✅❌ | dm1trena ❌✅➖❌✅  
-• Partidos: BlackStar98 385 | dm1trena 1469  
+• Forma: dm1trena ➖❌✅❌➖ | Edwardson ❌❌❌✅➖  
+• Partidos: dm1trena 1471 | Edwardson 1720  
 • Liga: Bundesliga  
-• Unibet: 1 2.17 · X 2.60 · 2 3.30 (sin margen 40%/33%/26%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.17 (+15%) · Paf España 2.17 (+15%)  
+• Unibet: 1 3.00 · X 2.70 · 2 2.20 (sin margen 29%/32%/39%) · ventaja +26%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.00 (+26%) · Paf España 3.00 (+26%)  
+
+## berg vs saportj — 10/12 · 12:42
+
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Empate** @ **5.80** (Unibet) · prob 19% vs casas 15% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 98.579 partidos)  
+Goles esperados: berg 3.05 · saportj 2.85  
+Ganador: berg 45% · empate 19% · saportj 36%  
+Total: más de 5.5 goles 54% · menos 46%  
+Hándicap berg: −1.5 29% · −2.5 17%  
+🔎 **Claves**  
+• Forma: berg ✅✅❌✅✅ | saportj ❌✅✅✅❌  
+• Partidos: berg 1479 | saportj 1548  
+• Liga: Portugal Primera  
+• Unibet: 1 1.88 · X 5.80 · 2 2.28 (sin margen 47%/15%/38%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.80 (+12%) · Paf España 5.80 (+12%)  
 
