@@ -5864,5 +5864,47 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261210084835438839",
+  "creada": "2026-12-10 08:48:35.438879+00:00",
+  "titulo": "Barrido · Combinada cuota 6.5",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-12-10 15:30:00+00:00",
+    "home": "Kairat Almaty",
+    "away": "Universitatea Craiova",
+    "txt": "Gana Universitatea Craiova",
+    "odds": 2.33,
+    "p": 0.4597
+   },
+   {
+    "code": null,
+    "start": "2026-12-10 18:00:00+00:00",
+    "home": "Ghazl El Mahallah",
+    "away": "Al Ahly",
+    "txt": "Gana Al Ahly",
+    "odds": 1.56,
+    "p": 0.6765
+   },
+   {
+    "src": "espn:nba",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-11 00:30:00+00:00",
+    "home": "Miami Heat",
+    "away": "Cleveland Cavaliers",
+    "txt": "Gana Miami Heat",
+    "odds": 1.8,
+    "p": 0.5813
+   }
+  ],
+  "odds": 6.54,
+  "p": 0.18077677216500002,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
