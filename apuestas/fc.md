@@ -1,42 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 10/12/2026 17:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 10/12/2026 18:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## lzrn vs Animal — 10/12 · 17:50
+## pikalicaaa vs Firminho — 10/12 · 18:11
 
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Animal** @ **1.98** (Unibet) · prob 63% vs casas 44% · ventaja +24%
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Empate** @ **6.10** (Unibet) · prob 19% vs casas 14% · ventaja +17%
 
-- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 98.859 partidos)  
-Goles esperados: lzrn 3.17 · Animal 4.32  
-Ganador: lzrn 22% · empate 15% · Animal 63%  
-Total: más de 7.5 goles 47% · menos 53%  
-Hándicap Animal: −1.5 44% · −2.5 31%  
+📊 **Escenarios** (Poisson por jugador, 98.881 partidos)  
+Goles esperados: pikalicaaa 2.56 · Firminho 3.22  
+Ganador: pikalicaaa 32% · empate 19% · Firminho 49%  
+Total: más de 5.5 goles 52% · menos 48%  
+Hándicap Firminho: −1.5 36% · −2.5 21%  
 🔎 **Claves**  
-• Forma: lzrn ✅❌❌✅❌ | Animal ➖✅✅✅✅  
-• Partidos: lzrn 1014 | Animal 1182  
-• Liga: Super Lig  
-• Unibet: 1 2.38 · X 4.50 · 2 1.98 (sin margen 37%/19%/44%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.98 (+24%) · Paf España 1.98 (+24%)  
+• Forma: pikalicaaa ✅❌❌❌❌ | Firminho ✅➖✅❌✅  
+• Partidos: pikalicaaa 1056 | Firminho 1264  
+• Liga: Champions League A  
+• Unibet: 1 2.65 · X 6.10 · 2 1.68 (sin margen 33%/14%/52%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.10 (+17%) · Paf España 6.10 (+17%)  
 
-## Animal vs Maki — 10/12 · 18:02
+## Shinobu vs dirowe — 10/12 · 18:22
 
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Animal** @ **2.15** (Unibet) · prob 53% vs casas 40% · ventaja +14%
+👀 candidata · 🎮⚽ FC 27 · A-League · **Empate** @ **7.50** (Unibet) · prob 19% vs casas 12% · ventaja +46%
 
-- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +46% (mín. 20% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 98.859 partidos)  
-Goles esperados: Animal 4.69 · Maki 4.20  
-Ganador: Animal 53% · empate 15% · Maki 32%  
-Total: más de 8.5 goles 53% · menos 47%  
-Hándicap Animal: −1.5 36% · −2.5 25%  
+📊 **Escenarios** (Poisson por jugador, 98.881 partidos)  
+Goles esperados: Shinobu 2.36 · dirowe 3.24  
+Ganador: Shinobu 32% · empate 19% · dirowe 48%  
+Total: más de 5.5 goles 49% · menos 51%  
+Hándicap dirowe: −1.5 39% · −2.5 24%  
 🔎 **Claves**  
-• Forma: Animal ➖✅✅✅✅ | Maki ➖✅➖❌❌  
-• Partidos: Animal 1182 | Maki 1171  
-• Liga: Super Lig  
-• Unibet: 1 2.15 · X 4.20 · 2 2.25 (sin margen 41%/21%/39%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.15 (+14%) · Paf España 2.15 (+14%)  
+• Forma: Shinobu ✅✅❌➖✅ | dirowe ❌✅❌➖❌  
+• Partidos: Shinobu 2128 | dirowe 1372  
+• Liga: A-League  
+• Unibet: 1 4.50 · X 7.50 · 2 1.26 (sin margen 19%/12%/69%) · ventaja +46%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.50 (+46%) · Paf España 7.50 (+46%)  
 
