@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-10 17:11",
- "n": 10436,
+ "fecha": "2026-12-10 17:42",
+ "n": 10438,
  "rentables": [
   {
    "segmento": "mercado=total · ventaja=0-5%",
@@ -181,8 +181,8 @@
    "n": 5740,
    "roi": -0.0673,
    "se": 0.011,
-   "roi_antigua": -0.0912,
-   "roi_nueva": -0.0464,
+   "roi_antigua": -0.0915,
+   "roi_nueva": -0.0461,
    "clv": -0.0089,
    "clv_se": 0.0026,
    "clv_n": 1233
@@ -280,16 +280,16 @@
    "n": 3336,
    "roi": -0.064,
    "se": 0.0126,
-   "roi_antigua": -0.066,
-   "roi_nueva": -0.0626
+   "roi_antigua": -0.0667,
+   "roi_nueva": -0.0621
   },
   {
    "segmento": "mercado=corners · ventaja=<0",
    "n": 3336,
    "roi": -0.064,
    "se": 0.0126,
-   "roi_antigua": -0.066,
-   "roi_nueva": -0.0626
+   "roi_antigua": -0.0667,
+   "roi_nueva": -0.0621
   },
   {
    "segmento": "deporte=⚽ · mercado=total",
@@ -307,8 +307,8 @@
    "n": 4216,
    "roi": -0.0601,
    "se": 0.0124,
-   "roi_antigua": -0.0665,
-   "roi_nueva": -0.0557,
+   "roi_antigua": -0.067,
+   "roi_nueva": -0.0554,
    "clv": 0.0256,
    "clv_se": 0.003,
    "clv_n": 622
@@ -318,8 +318,8 @@
    "n": 4443,
    "roi": -0.0599,
    "se": 0.0125,
-   "roi_antigua": -0.0763,
-   "roi_nueva": -0.0485,
+   "roi_antigua": -0.0768,
+   "roi_nueva": -0.0481,
    "clv": 0.0285,
    "clv_se": 0.0031,
    "clv_n": 664
@@ -329,16 +329,16 @@
    "n": 3516,
    "roi": -0.0592,
    "se": 0.013,
-   "roi_antigua": -0.0669,
-   "roi_nueva": -0.0538
+   "roi_antigua": -0.0675,
+   "roi_nueva": -0.0533
   },
   {
    "segmento": "mercado=corners",
    "n": 3516,
    "roi": -0.0592,
    "se": 0.013,
-   "roi_antigua": -0.0669,
-   "roi_nueva": -0.0538
+   "roi_antigua": -0.0675,
+   "roi_nueva": -0.0533
   },
   {
    "segmento": "deporte=🎮",
@@ -364,11 +364,11 @@
   },
   {
    "segmento": "cuota=>2.5",
-   "n": 2914,
-   "roi": -0.0908,
+   "n": 2915,
+   "roi": -0.0911,
    "se": 0.032,
    "roi_antigua": -0.1227,
-   "roi_nueva": -0.0538,
+   "roi_nueva": -0.0545,
    "clv": 0.0203,
    "clv_se": 0.0074,
    "clv_n": 357
@@ -507,11 +507,22 @@
    "n": 2295,
    "roi": -0.0465,
    "se": 0.0186,
-   "roi_antigua": -0.0722,
-   "roi_nueva": -0.0228,
+   "roi_antigua": -0.0731,
+   "roi_nueva": -0.022,
    "clv": -0.0156,
    "clv_se": 0.0033,
    "clv_n": 458
+  },
+  {
+   "segmento": "mercado=1X2 · cuota=>2.5",
+   "n": 2511,
+   "roi": -0.0798,
+   "se": 0.0356,
+   "roi_antigua": -0.1014,
+   "roi_nueva": -0.0552,
+   "clv": 0.0409,
+   "clv_se": 0.0068,
+   "clv_n": 230
   },
   {
    "segmento": "mercado=ganador · cuota=2-2.5 · ventaja=<0",
@@ -523,17 +534,6 @@
    "clv": -0.0347,
    "clv_se": 0.0108,
    "clv_n": 59
-  },
-  {
-   "segmento": "mercado=1X2 · cuota=>2.5",
-   "n": 2510,
-   "roi": -0.0794,
-   "se": 0.0356,
-   "roi_antigua": -0.1014,
-   "roi_nueva": -0.0544,
-   "clv": 0.0409,
-   "clv_se": 0.0068,
-   "clv_n": 230
   },
   {
    "segmento": "deporte=🏀 · cuota=≤1.5 · ventaja=<0",
@@ -597,11 +597,11 @@
   },
   {
    "segmento": "mercado=1X2",
-   "n": 4757,
+   "n": 4759,
    "roi": -0.0474,
    "se": 0.0212,
    "roi_antigua": -0.0753,
-   "roi_nueva": -0.0177,
+   "roi_nueva": -0.0176,
    "clv": 0.0183,
    "clv_se": 0.003,
    "clv_n": 707
@@ -622,8 +622,8 @@
    "n": 969,
    "roi": -0.0561,
    "se": 0.027,
-   "roi_antigua": -0.0286,
-   "roi_nueva": -0.0748
+   "roi_antigua": -0.0311,
+   "roi_nueva": -0.0732
   },
   {
    "segmento": "deporte=🏈 · cuota=1.5-2 · ventaja=<0",
@@ -638,11 +638,11 @@
   },
   {
    "segmento": "cuota=1.5-2",
-   "n": 3133,
-   "roi": -0.0322,
+   "n": 3134,
+   "roi": -0.0319,
    "se": 0.0159,
-   "roi_antigua": -0.0586,
-   "roi_nueva": -0.0047,
+   "roi_antigua": -0.0592,
+   "roi_nueva": -0.0034,
    "clv": -0.0191,
    "clv_se": 0.0029,
    "clv_n": 534
