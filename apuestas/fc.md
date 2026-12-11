@@ -1,23 +1,23 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 11/12/2026 21:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 11/12/2026 22:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Shinobu vs CIDCUDI — 11/12 · 21:56
+## w1nkos vs Maxa — 11/12 · 22:28
 
-👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana Shinobu** @ **1.89** (Unibet) · prob 57% vs casas 46% · ventaja +7%
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Maxa** @ **2.17** (Unibet) · prob 55% vs casas 40% · ventaja +20%
 
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 100.273 partidos)  
-Goles esperados: Shinobu 3.26 · CIDCUDI 2.60  
-Ganador: Shinobu 57% · empate 18% · CIDCUDI 25%  
-Total: más de 5.5 goles 53% · menos 47%  
-Hándicap Shinobu: −1.5 36% · −2.5 22%  
+📊 **Escenarios** (Poisson por jugador, 100.300 partidos)  
+Goles esperados: w1nkos 3.24 · Maxa 4.01  
+Ganador: w1nkos 29% · empate 16% · Maxa 55%  
+Total: más de 7.5 goles 44% · menos 56%  
+Hándicap Maxa: −1.5 39% · −2.5 25%  
 🔎 **Claves**  
-• Forma: Shinobu ❌❌✅❌✅ | CIDCUDI ✅➖❌➖➖  
-• Partidos: Shinobu 2169 | CIDCUDI 389  
-• Liga: Copa America  
-• Unibet: 1 1.89 · X 3.75 · 2 2.85 (sin margen 46%/23%/31%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.89 (+7%) · Paf España 1.89 (+7%)  
+• Forma: w1nkos ❌❌➖❌➖ | Maxa ✅✅➖➖➖  
+• Partidos: w1nkos 1690 | Maxa 1337  
+• Liga: LaLiga  
+• Unibet: 1 2.30 · X 3.95 · 2 2.17 (sin margen 38%/22%/40%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.17 (+20%) · Paf España 2.17 (+20%)  
 
