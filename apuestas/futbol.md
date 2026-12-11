@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 11/12/2026 14:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 11/12/2026 15:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Wisla Plock vs Rakow — 11/12 · 18:00
 
@@ -4693,6 +4693,8 @@ Faltas 12.2 - 11.6: total +22.5 58% · Cagliari +11.5 55% · Venezia +11.5 49%
 Tiros a puerta 4.4 - 3.7: total +9.5 31% · Cagliari +5.5 29% · Venezia +4.5 32%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Venezia + Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Venezia + Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 goles + Más de 22.5 faltas → prob. 14%, cuota justa 7.18  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 37% · ventaja -8%  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Cagliari + Menos de 2.5 goles): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 47% · ventaja +8% → 1 u en la banca de simulación  
 
 ## Juve Stabia vs Padova — 12/12 · 15:00
 
@@ -4718,6 +4720,7 @@ Faltas 12.2 - 15.2: total +26.5 55% · Juve Stabia +13.5 35% · Padova +13.5 64%
 Tiros a puerta 5.7 - 3.0: total +9.5 38% · Juve Stabia +5.5 50% · Padova +4.5 20%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Padova + Menos de 2.5 tarjetas de Juve Stabia + Menos de 4.5 córners de Padova → prob. 43%, cuota justa 2.33 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Padova + Menos de 2.5 tarjetas de Juve Stabia + Menos de 4.5 córners de Padova + Menos de 13.5 faltas de Juve Stabia + Menos de 2.5 goles → prob. 19%, cuota justa 5.29  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Padova + Menos de 2.5 goles): cuota Unibet aprox. 2.61 (producto de piernas) · prob. 40% · ventaja +5% → 1 u en la banca de simulación  
 
 ## Mantova vs Benevento — 12/12 · 15:00
 
@@ -4768,6 +4771,631 @@ Faltas 13.5 - 10.8: total +26.5 33% · Pisa +13.5 48% · Ascoli +13.5 21%
 Tiros a puerta 5.9 - 3.6: total +9.5 48% · Pisa +5.5 53% · Ascoli +4.5 30%  
 🧩 Crear apuesta: Menos de 13.5 faltas de Ascoli + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli → prob. 38%, cuota justa 2.60 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 13.5 faltas de Ascoli + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli + Menos de 4.5 córners de Ascoli + Más de 2.5 goles → prob. 12%, cuota justa 8.00  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Ascoli + Más de 2.5 goles): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 34% · ventaja -4%  
+
+## Cagliari vs Venezia — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie A · **Más de 2.5 córners de Cagliari** @ **1.18** (Unibet) · prob 80% vs casas 78% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.43 - 0.86)  
+1 40% · X 30% · 2 29%  
+1X 71% · X2 60% · 12 70%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 45%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Cagliari ❌✅❌❌❌ | Venezia ❌✅❌➖✅  
+• H2H: 6 desde 2021: 1V-3E-2D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Cagliari: 4 fuera, 2 duda (Alessandro Deiola, Roberto Gagliardini, Mattia Felici); Venezia: 1 fuera, 4 duda (Marin Sverko)  
+• Favorito de las casas: Cagliari @ 2.70  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.6: total +9.5 47% · Cagliari +5.5 36% · Venezia +4.5 47%  
+Tarjetas 1.6 - 1.7: total +3.5 42% · Cagliari +1.5 47% · Venezia +2.5 25%  
+Faltas 12.2 - 11.6: total +22.5 58% · Cagliari +11.5 55% · Venezia +11.5 49%  
+Tiros a puerta 4.4 - 3.7: total +9.5 31% · Cagliari +5.5 29% · Venezia +4.5 32%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Venezia + Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Venezia + Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 goles + Más de 22.5 faltas → prob. 14%, cuota justa 7.18  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 37% · ventaja -8%  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Cagliari + Menos de 2.5 goles): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 47% · ventaja +8% → 1 u en la banca de simulación  
+
+## Cagliari vs Venezia — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 8.5 córners de Cagliari** @ **1.06** (Unibet) · prob 88% vs casas 86% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.43 - 0.86)  
+1 40% · X 30% · 2 29%  
+1X 71% · X2 60% · 12 70%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 45%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Cagliari ❌✅❌❌❌ | Venezia ❌✅❌➖✅  
+• H2H: 6 desde 2021: 1V-3E-2D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Cagliari: 4 fuera, 2 duda (Alessandro Deiola, Roberto Gagliardini, Mattia Felici); Venezia: 1 fuera, 4 duda (Marin Sverko)  
+• Favorito de las casas: Cagliari @ 2.70  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.6: total +9.5 47% · Cagliari +5.5 36% · Venezia +4.5 47%  
+Tarjetas 1.6 - 1.7: total +3.5 42% · Cagliari +1.5 47% · Venezia +2.5 25%  
+Faltas 12.2 - 11.6: total +22.5 58% · Cagliari +11.5 55% · Venezia +11.5 49%  
+Tiros a puerta 4.4 - 3.7: total +9.5 31% · Cagliari +5.5 29% · Venezia +4.5 32%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Venezia + Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Venezia + Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 goles + Más de 22.5 faltas → prob. 14%, cuota justa 7.18  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 37% · ventaja -8%  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Cagliari + Menos de 2.5 goles): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 47% · ventaja +8% → 1 u en la banca de simulación  
+
+## Cagliari vs Venezia — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie A · **Más de 4.5 córners de Venezia** @ **2.20** (Unibet) · prob 44% vs casas 42% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.43 - 0.86)  
+1 40% · X 30% · 2 29%  
+1X 71% · X2 60% · 12 70%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 45%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Cagliari ❌✅❌❌❌ | Venezia ❌✅❌➖✅  
+• H2H: 6 desde 2021: 1V-3E-2D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Cagliari: 4 fuera, 2 duda (Alessandro Deiola, Roberto Gagliardini, Mattia Felici); Venezia: 1 fuera, 4 duda (Marin Sverko)  
+• Favorito de las casas: Cagliari @ 2.70  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.6: total +9.5 47% · Cagliari +5.5 36% · Venezia +4.5 47%  
+Tarjetas 1.6 - 1.7: total +3.5 42% · Cagliari +1.5 47% · Venezia +2.5 25%  
+Faltas 12.2 - 11.6: total +22.5 58% · Cagliari +11.5 55% · Venezia +11.5 49%  
+Tiros a puerta 4.4 - 3.7: total +9.5 31% · Cagliari +5.5 29% · Venezia +4.5 32%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Venezia + Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Venezia + Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 goles + Más de 22.5 faltas → prob. 14%, cuota justa 7.18  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 37% · ventaja -8%  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Cagliari + Menos de 2.5 goles): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 47% · ventaja +8% → 1 u en la banca de simulación  
+
+## Cagliari vs Venezia — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 7.5 córners de Venezia** @ **1.06** (Unibet) · prob 86% vs casas 86% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.43 - 0.86)  
+1 40% · X 30% · 2 29%  
+1X 71% · X2 60% · 12 70%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 45%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Cagliari ❌✅❌❌❌ | Venezia ❌✅❌➖✅  
+• H2H: 6 desde 2021: 1V-3E-2D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Cagliari: 4 fuera, 2 duda (Alessandro Deiola, Roberto Gagliardini, Mattia Felici); Venezia: 1 fuera, 4 duda (Marin Sverko)  
+• Favorito de las casas: Cagliari @ 2.70  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.6: total +9.5 47% · Cagliari +5.5 36% · Venezia +4.5 47%  
+Tarjetas 1.6 - 1.7: total +3.5 42% · Cagliari +1.5 47% · Venezia +2.5 25%  
+Faltas 12.2 - 11.6: total +22.5 58% · Cagliari +11.5 55% · Venezia +11.5 49%  
+Tiros a puerta 4.4 - 3.7: total +9.5 31% · Cagliari +5.5 29% · Venezia +4.5 32%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Venezia + Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Venezia + Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 goles + Más de 22.5 faltas → prob. 14%, cuota justa 7.18  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 37% · ventaja -8%  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Cagliari + Menos de 2.5 goles): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 47% · ventaja +8% → 1 u en la banca de simulación  
+
+## Cagliari vs Venezia — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie A · **Más de 9.5 córners** @ **2.10** (Unibet) · prob 46% vs casas 44% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.43 - 0.86)  
+1 40% · X 30% · 2 29%  
+1X 71% · X2 60% · 12 70%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 45%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Cagliari ❌✅❌❌❌ | Venezia ❌✅❌➖✅  
+• H2H: 6 desde 2021: 1V-3E-2D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Cagliari: 4 fuera, 2 duda (Alessandro Deiola, Roberto Gagliardini, Mattia Felici); Venezia: 1 fuera, 4 duda (Marin Sverko)  
+• Favorito de las casas: Cagliari @ 2.70  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.6: total +9.5 47% · Cagliari +5.5 36% · Venezia +4.5 47%  
+Tarjetas 1.6 - 1.7: total +3.5 42% · Cagliari +1.5 47% · Venezia +2.5 25%  
+Faltas 12.2 - 11.6: total +22.5 58% · Cagliari +11.5 55% · Venezia +11.5 49%  
+Tiros a puerta 4.4 - 3.7: total +9.5 31% · Cagliari +5.5 29% · Venezia +4.5 32%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Venezia + Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Venezia + Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 goles + Más de 22.5 faltas → prob. 14%, cuota justa 7.18  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 37% · ventaja -8%  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Cagliari + Menos de 2.5 goles): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 47% · ventaja +8% → 1 u en la banca de simulación  
+
+## Cagliari vs Venezia — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 12.5 córners** @ **1.12** (Unibet) · prob 82% vs casas 81% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.43 - 0.86)  
+1 40% · X 30% · 2 29%  
+1X 71% · X2 60% · 12 70%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 45%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Cagliari ❌✅❌❌❌ | Venezia ❌✅❌➖✅  
+• H2H: 6 desde 2021: 1V-3E-2D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Cagliari: 4 fuera, 2 duda (Alessandro Deiola, Roberto Gagliardini, Mattia Felici); Venezia: 1 fuera, 4 duda (Marin Sverko)  
+• Favorito de las casas: Cagliari @ 2.70  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.6: total +9.5 47% · Cagliari +5.5 36% · Venezia +4.5 47%  
+Tarjetas 1.6 - 1.7: total +3.5 42% · Cagliari +1.5 47% · Venezia +2.5 25%  
+Faltas 12.2 - 11.6: total +22.5 58% · Cagliari +11.5 55% · Venezia +11.5 49%  
+Tiros a puerta 4.4 - 3.7: total +9.5 31% · Cagliari +5.5 29% · Venezia +4.5 32%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Venezia + Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Venezia + Menos de 5.5 tiros a puerta de Cagliari + Menos de 5.5 córners de Cagliari + Menos de 2.5 goles + Más de 22.5 faltas → prob. 14%, cuota justa 7.18  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 37% · ventaja -8%  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Cagliari + Menos de 2.5 goles): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 47% · ventaja +8% → 1 u en la banca de simulación  
+
+## Juve Stabia vs Padova — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Más de 5.5 córners de Juve Stabia** @ **1.80** (Unibet) · prob 51% vs casas 50% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 0.86)  
+1 55% · X 27% · 2 18%  
+1X 82% · X2 45% · 12 73%  
++1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 44%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Juve Stabia ❌❌❌✅➖ | Padova ➖❌❌➖❌  
+• H2H: 8 desde 2011: 2V-4E-2D · 2.9 goles/partido · +2.5 en 50%  
+• Bajas: Juve Stabia: 0 fuera, 2 duda; Padova: 0 fuera, 2 duda  
+• Favorito de las casas: Juve Stabia @ 1.98  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 3.8: total +9.5 51% · Juve Stabia +5.5 52% · Padova +4.5 33%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Juve Stabia +2.5 24% · Padova +2.5 46%  
+Faltas 12.2 - 15.2: total +26.5 55% · Juve Stabia +13.5 35% · Padova +13.5 64%  
+Tiros a puerta 5.7 - 3.0: total +9.5 38% · Juve Stabia +5.5 50% · Padova +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Padova + Menos de 2.5 tarjetas de Juve Stabia + Menos de 4.5 córners de Padova → prob. 43%, cuota justa 2.33 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Padova + Menos de 2.5 tarjetas de Juve Stabia + Menos de 4.5 córners de Padova + Menos de 13.5 faltas de Juve Stabia + Menos de 2.5 goles → prob. 19%, cuota justa 5.29  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Padova + Menos de 2.5 goles): cuota Unibet aprox. 2.61 (producto de piernas) · prob. 40% · ventaja +5% → 1 u en la banca de simulación  
+
+## Juve Stabia vs Padova — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 6.5 córners de Juve Stabia** @ **1.47** (Unibet) · prob 61% vs casas 61% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 0.86)  
+1 55% · X 27% · 2 18%  
+1X 82% · X2 45% · 12 73%  
++1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 44%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Juve Stabia ❌❌❌✅➖ | Padova ➖❌❌➖❌  
+• H2H: 8 desde 2011: 2V-4E-2D · 2.9 goles/partido · +2.5 en 50%  
+• Bajas: Juve Stabia: 0 fuera, 2 duda; Padova: 0 fuera, 2 duda  
+• Favorito de las casas: Juve Stabia @ 1.98  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 3.8: total +9.5 51% · Juve Stabia +5.5 52% · Padova +4.5 33%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Juve Stabia +2.5 24% · Padova +2.5 46%  
+Faltas 12.2 - 15.2: total +26.5 55% · Juve Stabia +13.5 35% · Padova +13.5 64%  
+Tiros a puerta 5.7 - 3.0: total +9.5 38% · Juve Stabia +5.5 50% · Padova +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Padova + Menos de 2.5 tarjetas de Juve Stabia + Menos de 4.5 córners de Padova → prob. 43%, cuota justa 2.33 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Padova + Menos de 2.5 tarjetas de Juve Stabia + Menos de 4.5 córners de Padova + Menos de 13.5 faltas de Juve Stabia + Menos de 2.5 goles → prob. 19%, cuota justa 5.29  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Padova + Menos de 2.5 goles): cuota Unibet aprox. 2.61 (producto de piernas) · prob. 40% · ventaja +5% → 1 u en la banca de simulación  
+
+## Juve Stabia vs Padova — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Más de 8.5 córners** @ **1.47** (Unibet) · prob 62% vs casas 61% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 0.86)  
+1 55% · X 27% · 2 18%  
+1X 82% · X2 45% · 12 73%  
++1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 44%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Juve Stabia ❌❌❌✅➖ | Padova ➖❌❌➖❌  
+• H2H: 8 desde 2011: 2V-4E-2D · 2.9 goles/partido · +2.5 en 50%  
+• Bajas: Juve Stabia: 0 fuera, 2 duda; Padova: 0 fuera, 2 duda  
+• Favorito de las casas: Juve Stabia @ 1.98  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 3.8: total +9.5 51% · Juve Stabia +5.5 52% · Padova +4.5 33%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Juve Stabia +2.5 24% · Padova +2.5 46%  
+Faltas 12.2 - 15.2: total +26.5 55% · Juve Stabia +13.5 35% · Padova +13.5 64%  
+Tiros a puerta 5.7 - 3.0: total +9.5 38% · Juve Stabia +5.5 50% · Padova +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Padova + Menos de 2.5 tarjetas de Juve Stabia + Menos de 4.5 córners de Padova → prob. 43%, cuota justa 2.33 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Padova + Menos de 2.5 tarjetas de Juve Stabia + Menos de 4.5 córners de Padova + Menos de 13.5 faltas de Juve Stabia + Menos de 2.5 goles → prob. 19%, cuota justa 5.29  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Padova + Menos de 2.5 goles): cuota Unibet aprox. 2.61 (producto de piernas) · prob. 40% · ventaja +5% → 1 u en la banca de simulación  
+
+## Juve Stabia vs Padova — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 10.5 córners** @ **1.50** (Unibet) · prob 60% vs casas 60% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 0.86)  
+1 55% · X 27% · 2 18%  
+1X 82% · X2 45% · 12 73%  
++1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 44%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Juve Stabia ❌❌❌✅➖ | Padova ➖❌❌➖❌  
+• H2H: 8 desde 2011: 2V-4E-2D · 2.9 goles/partido · +2.5 en 50%  
+• Bajas: Juve Stabia: 0 fuera, 2 duda; Padova: 0 fuera, 2 duda  
+• Favorito de las casas: Juve Stabia @ 1.98  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 3.8: total +9.5 51% · Juve Stabia +5.5 52% · Padova +4.5 33%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Juve Stabia +2.5 24% · Padova +2.5 46%  
+Faltas 12.2 - 15.2: total +26.5 55% · Juve Stabia +13.5 35% · Padova +13.5 64%  
+Tiros a puerta 5.7 - 3.0: total +9.5 38% · Juve Stabia +5.5 50% · Padova +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Padova + Menos de 2.5 tarjetas de Juve Stabia + Menos de 4.5 córners de Padova → prob. 43%, cuota justa 2.33 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Padova + Menos de 2.5 tarjetas de Juve Stabia + Menos de 4.5 córners de Padova + Menos de 13.5 faltas de Juve Stabia + Menos de 2.5 goles → prob. 19%, cuota justa 5.29  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Padova + Menos de 2.5 goles): cuota Unibet aprox. 2.61 (producto de piernas) · prob. 40% · ventaja +5% → 1 u en la banca de simulación  
+
+## Juve Stabia vs Padova — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Más de 3.5 córners de Padova** @ **1.72** (Unibet) · prob 51% vs casas 52% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 0.86)  
+1 55% · X 27% · 2 18%  
+1X 82% · X2 45% · 12 73%  
++1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 44%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Juve Stabia ❌❌❌✅➖ | Padova ➖❌❌➖❌  
+• H2H: 8 desde 2011: 2V-4E-2D · 2.9 goles/partido · +2.5 en 50%  
+• Bajas: Juve Stabia: 0 fuera, 2 duda; Padova: 0 fuera, 2 duda  
+• Favorito de las casas: Juve Stabia @ 1.98  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 3.8: total +9.5 51% · Juve Stabia +5.5 52% · Padova +4.5 33%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Juve Stabia +2.5 24% · Padova +2.5 46%  
+Faltas 12.2 - 15.2: total +26.5 55% · Juve Stabia +13.5 35% · Padova +13.5 64%  
+Tiros a puerta 5.7 - 3.0: total +9.5 38% · Juve Stabia +5.5 50% · Padova +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Padova + Menos de 2.5 tarjetas de Juve Stabia + Menos de 4.5 córners de Padova → prob. 43%, cuota justa 2.33 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Padova + Menos de 2.5 tarjetas de Juve Stabia + Menos de 4.5 córners de Padova + Menos de 13.5 faltas de Juve Stabia + Menos de 2.5 goles → prob. 19%, cuota justa 5.29  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Padova + Menos de 2.5 goles): cuota Unibet aprox. 2.61 (producto de piernas) · prob. 40% · ventaja +5% → 1 u en la banca de simulación  
+
+## Juve Stabia vs Padova — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Padova** @ **1.44** (Unibet) · prob 64% vs casas 62% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.39 - 0.86)  
+1 55% · X 27% · 2 18%  
+1X 82% · X2 45% · 12 73%  
++1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 44%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Juve Stabia ❌❌❌✅➖ | Padova ➖❌❌➖❌  
+• H2H: 8 desde 2011: 2V-4E-2D · 2.9 goles/partido · +2.5 en 50%  
+• Bajas: Juve Stabia: 0 fuera, 2 duda; Padova: 0 fuera, 2 duda  
+• Favorito de las casas: Juve Stabia @ 1.98  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 3.8: total +9.5 51% · Juve Stabia +5.5 52% · Padova +4.5 33%  
+Tarjetas 1.7 - 2.5: total +4.5 41% · Juve Stabia +2.5 24% · Padova +2.5 46%  
+Faltas 12.2 - 15.2: total +26.5 55% · Juve Stabia +13.5 35% · Padova +13.5 64%  
+Tiros a puerta 5.7 - 3.0: total +9.5 38% · Juve Stabia +5.5 50% · Padova +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Padova + Menos de 2.5 tarjetas de Juve Stabia + Menos de 4.5 córners de Padova → prob. 43%, cuota justa 2.33 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Padova + Menos de 2.5 tarjetas de Juve Stabia + Menos de 4.5 córners de Padova + Menos de 13.5 faltas de Juve Stabia + Menos de 2.5 goles → prob. 19%, cuota justa 5.29  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Padova + Menos de 2.5 goles): cuota Unibet aprox. 2.61 (producto de piernas) · prob. 40% · ventaja +5% → 1 u en la banca de simulación  
+
+## Mantova vs Benevento — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Más de 8.5 córners** @ **1.56** (Unibet) · prob 60% vs casas 57% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.41 - 1.13)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Mantova ❌✅✅➖✅ | Benevento ❌✅❌❌✅  
+• H2H: sin precedentes  
+• Bajas: Mantova: sin bajas; Benevento: sin bajas  
+• Favorito de las casas: Mantova @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 4.3: total +9.5 50% · Mantova +5.5 44% · Benevento +4.5 41%  
+Tarjetas 1.8 - 2.8: total +4.5 48% · Mantova +2.5 27% · Benevento +2.5 53%  
+Faltas 12.2 - 16.1: total +26.5 60% · Mantova +13.5 35% · Benevento +13.5 71%  
+Tiros a puerta 5.5 - 3.8: total +9.5 45% · Mantova +5.5 46% · Benevento +4.5 34%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Mantova + Más de 13.5 faltas de Benevento + Menos de 4.5 tiros a puerta de Benevento → prob. 35%, cuota justa 2.90 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Mantova + Más de 13.5 faltas de Benevento + Menos de 4.5 tiros a puerta de Benevento + Menos de 4.5 córners de Benevento → prob. 22%, cuota justa 4.47  
+
+## Mantova vs Benevento — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 10.5 córners** @ **1.42** (Unibet) · prob 62% vs casas 63% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.41 - 1.13)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Mantova ❌✅✅➖✅ | Benevento ❌✅❌❌✅  
+• H2H: sin precedentes  
+• Bajas: Mantova: sin bajas; Benevento: sin bajas  
+• Favorito de las casas: Mantova @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 4.3: total +9.5 50% · Mantova +5.5 44% · Benevento +4.5 41%  
+Tarjetas 1.8 - 2.8: total +4.5 48% · Mantova +2.5 27% · Benevento +2.5 53%  
+Faltas 12.2 - 16.1: total +26.5 60% · Mantova +13.5 35% · Benevento +13.5 71%  
+Tiros a puerta 5.5 - 3.8: total +9.5 45% · Mantova +5.5 46% · Benevento +4.5 34%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Mantova + Más de 13.5 faltas de Benevento + Menos de 4.5 tiros a puerta de Benevento → prob. 35%, cuota justa 2.90 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Mantova + Más de 13.5 faltas de Benevento + Menos de 4.5 tiros a puerta de Benevento + Menos de 4.5 córners de Benevento → prob. 22%, cuota justa 4.47  
+
+## Mantova vs Benevento — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Benevento** @ **1.88** (Unibet) · prob 45% vs casas 48% · ventaja -16%
+
+- ❌ Valor: ventaja -16% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.41 - 1.13)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Mantova ❌✅✅➖✅ | Benevento ❌✅❌❌✅  
+• H2H: sin precedentes  
+• Bajas: Mantova: sin bajas; Benevento: sin bajas  
+• Favorito de las casas: Mantova @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 4.3: total +9.5 50% · Mantova +5.5 44% · Benevento +4.5 41%  
+Tarjetas 1.8 - 2.8: total +4.5 48% · Mantova +2.5 27% · Benevento +2.5 53%  
+Faltas 12.2 - 16.1: total +26.5 60% · Mantova +13.5 35% · Benevento +13.5 71%  
+Tiros a puerta 5.5 - 3.8: total +9.5 45% · Mantova +5.5 46% · Benevento +4.5 34%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Mantova + Más de 13.5 faltas de Benevento + Menos de 4.5 tiros a puerta de Benevento → prob. 35%, cuota justa 2.90 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Mantova + Más de 13.5 faltas de Benevento + Menos de 4.5 tiros a puerta de Benevento + Menos de 4.5 córners de Benevento → prob. 22%, cuota justa 4.47  
+
+## Mantova vs Benevento — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Benevento** @ **1.72** (Unibet) · prob 55% vs casas 52% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.41 - 1.13)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Mantova ❌✅✅➖✅ | Benevento ❌✅❌❌✅  
+• H2H: sin precedentes  
+• Bajas: Mantova: sin bajas; Benevento: sin bajas  
+• Favorito de las casas: Mantova @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 4.3: total +9.5 50% · Mantova +5.5 44% · Benevento +4.5 41%  
+Tarjetas 1.8 - 2.8: total +4.5 48% · Mantova +2.5 27% · Benevento +2.5 53%  
+Faltas 12.2 - 16.1: total +26.5 60% · Mantova +13.5 35% · Benevento +13.5 71%  
+Tiros a puerta 5.5 - 3.8: total +9.5 45% · Mantova +5.5 46% · Benevento +4.5 34%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Mantova + Más de 13.5 faltas de Benevento + Menos de 4.5 tiros a puerta de Benevento → prob. 35%, cuota justa 2.90 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Mantova + Más de 13.5 faltas de Benevento + Menos de 4.5 tiros a puerta de Benevento + Menos de 4.5 córners de Benevento → prob. 22%, cuota justa 4.47  
+
+## Mantova vs Benevento — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Mantova** @ **1.84** (Unibet) · prob 54% vs casas 49% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.41 - 1.13)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Mantova ❌✅✅➖✅ | Benevento ❌✅❌❌✅  
+• H2H: sin precedentes  
+• Bajas: Mantova: sin bajas; Benevento: sin bajas  
+• Favorito de las casas: Mantova @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 4.3: total +9.5 50% · Mantova +5.5 44% · Benevento +4.5 41%  
+Tarjetas 1.8 - 2.8: total +4.5 48% · Mantova +2.5 27% · Benevento +2.5 53%  
+Faltas 12.2 - 16.1: total +26.5 60% · Mantova +13.5 35% · Benevento +13.5 71%  
+Tiros a puerta 5.5 - 3.8: total +9.5 45% · Mantova +5.5 46% · Benevento +4.5 34%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Mantova + Más de 13.5 faltas de Benevento + Menos de 4.5 tiros a puerta de Benevento → prob. 35%, cuota justa 2.90 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Mantova + Más de 13.5 faltas de Benevento + Menos de 4.5 tiros a puerta de Benevento + Menos de 4.5 córners de Benevento → prob. 22%, cuota justa 4.47  
+
+## Mantova vs Benevento — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Mantova** @ **1.75** (Unibet) · prob 46% vs casas 51% · ventaja -19%
+
+- ❌ Valor: ventaja -19% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.41 - 1.13)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Mantova ❌✅✅➖✅ | Benevento ❌✅❌❌✅  
+• H2H: sin precedentes  
+• Bajas: Mantova: sin bajas; Benevento: sin bajas  
+• Favorito de las casas: Mantova @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 4.3: total +9.5 50% · Mantova +5.5 44% · Benevento +4.5 41%  
+Tarjetas 1.8 - 2.8: total +4.5 48% · Mantova +2.5 27% · Benevento +2.5 53%  
+Faltas 12.2 - 16.1: total +26.5 60% · Mantova +13.5 35% · Benevento +13.5 71%  
+Tiros a puerta 5.5 - 3.8: total +9.5 45% · Mantova +5.5 46% · Benevento +4.5 34%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Mantova + Más de 13.5 faltas de Benevento + Menos de 4.5 tiros a puerta de Benevento → prob. 35%, cuota justa 2.90 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Mantova + Más de 13.5 faltas de Benevento + Menos de 4.5 tiros a puerta de Benevento + Menos de 4.5 córners de Benevento → prob. 22%, cuota justa 4.47  
+
+## Pisa vs Ascoli — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Más de 9.5 córners** @ **1.77** (Unibet) · prob 54% vs casas 51% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.58 - 1.32)  
+1 48% · X 27% · 2 24%  
+1X 76% · X2 52% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
+🔎 **Claves**  
+• Forma: Pisa ✅➖❌✅❌ | Ascoli ➖❌✅➖➖  
+• H2H: 16 desde 2007: 8V-2E-6D · 2.2 goles/partido · +2.5 en 38%  
+• Bajas: Pisa: 2 fuera, 2 duda (Andrea Petagna, Henrik Meister); Ascoli: sin bajas  
+• Favorito de las casas: Pisa @ 1.87  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.1: total +9.5 58% · Pisa +5.5 55% · Ascoli +4.5 38%  
+Tarjetas 2.2 - 2.1: total +4.5 42% · Pisa +2.5 38% · Ascoli +2.5 34%  
+Faltas 13.5 - 10.8: total +26.5 33% · Pisa +13.5 48% · Ascoli +13.5 21%  
+Tiros a puerta 5.9 - 3.6: total +9.5 48% · Pisa +5.5 53% · Ascoli +4.5 30%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Ascoli + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli → prob. 38%, cuota justa 2.60 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Ascoli + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli + Menos de 4.5 córners de Ascoli + Más de 2.5 goles → prob. 12%, cuota justa 8.00  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Ascoli + Más de 2.5 goles): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 34% · ventaja -4%  
+
+## Pisa vs Ascoli — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 10.5 córners** @ **1.52** (Unibet) · prob 57% vs casas 59% · ventaja -14%
+
+- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.58 - 1.32)  
+1 48% · X 27% · 2 24%  
+1X 76% · X2 52% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
+🔎 **Claves**  
+• Forma: Pisa ✅➖❌✅❌ | Ascoli ➖❌✅➖➖  
+• H2H: 16 desde 2007: 8V-2E-6D · 2.2 goles/partido · +2.5 en 38%  
+• Bajas: Pisa: 2 fuera, 2 duda (Andrea Petagna, Henrik Meister); Ascoli: sin bajas  
+• Favorito de las casas: Pisa @ 1.87  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.1: total +9.5 58% · Pisa +5.5 55% · Ascoli +4.5 38%  
+Tarjetas 2.2 - 2.1: total +4.5 42% · Pisa +2.5 38% · Ascoli +2.5 34%  
+Faltas 13.5 - 10.8: total +26.5 33% · Pisa +13.5 48% · Ascoli +13.5 21%  
+Tiros a puerta 5.9 - 3.6: total +9.5 48% · Pisa +5.5 53% · Ascoli +4.5 30%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Ascoli + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli → prob. 38%, cuota justa 2.60 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Ascoli + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli + Menos de 4.5 córners de Ascoli + Más de 2.5 goles → prob. 12%, cuota justa 8.00  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Ascoli + Más de 2.5 goles): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 34% · ventaja -4%  
+
+## Pisa vs Ascoli — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Más de 5.5 córners de Pisa** @ **2.02** (Unibet) · prob 50% vs casas 44% · ventaja +1%
+
+- ❌ Valor: ventaja +1% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.58 - 1.32)  
+1 48% · X 27% · 2 24%  
+1X 76% · X2 52% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
+🔎 **Claves**  
+• Forma: Pisa ✅➖❌✅❌ | Ascoli ➖❌✅➖➖  
+• H2H: 16 desde 2007: 8V-2E-6D · 2.2 goles/partido · +2.5 en 38%  
+• Bajas: Pisa: 2 fuera, 2 duda (Andrea Petagna, Henrik Meister); Ascoli: sin bajas  
+• Favorito de las casas: Pisa @ 1.87  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.1: total +9.5 58% · Pisa +5.5 55% · Ascoli +4.5 38%  
+Tarjetas 2.2 - 2.1: total +4.5 42% · Pisa +2.5 38% · Ascoli +2.5 34%  
+Faltas 13.5 - 10.8: total +26.5 33% · Pisa +13.5 48% · Ascoli +13.5 21%  
+Tiros a puerta 5.9 - 3.6: total +9.5 48% · Pisa +5.5 53% · Ascoli +4.5 30%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Ascoli + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli → prob. 38%, cuota justa 2.60 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Ascoli + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli + Menos de 4.5 córners de Ascoli + Más de 2.5 goles → prob. 12%, cuota justa 8.00  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Ascoli + Más de 2.5 goles): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 34% · ventaja -4%  
+
+## Pisa vs Ascoli — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 5.5 córners de Pisa** @ **1.61** (Unibet) · prob 50% vs casas 56% · ventaja -19%
+
+- ❌ Valor: ventaja -19% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.58 - 1.32)  
+1 48% · X 27% · 2 24%  
+1X 76% · X2 52% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
+🔎 **Claves**  
+• Forma: Pisa ✅➖❌✅❌ | Ascoli ➖❌✅➖➖  
+• H2H: 16 desde 2007: 8V-2E-6D · 2.2 goles/partido · +2.5 en 38%  
+• Bajas: Pisa: 2 fuera, 2 duda (Andrea Petagna, Henrik Meister); Ascoli: sin bajas  
+• Favorito de las casas: Pisa @ 1.87  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.1: total +9.5 58% · Pisa +5.5 55% · Ascoli +4.5 38%  
+Tarjetas 2.2 - 2.1: total +4.5 42% · Pisa +2.5 38% · Ascoli +2.5 34%  
+Faltas 13.5 - 10.8: total +26.5 33% · Pisa +13.5 48% · Ascoli +13.5 21%  
+Tiros a puerta 5.9 - 3.6: total +9.5 48% · Pisa +5.5 53% · Ascoli +4.5 30%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Ascoli + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli → prob. 38%, cuota justa 2.60 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Ascoli + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli + Menos de 4.5 córners de Ascoli + Más de 2.5 goles → prob. 12%, cuota justa 8.00  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Ascoli + Más de 2.5 goles): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 34% · ventaja -4%  
+
+## Pisa vs Ascoli — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Más de 3.5 córners de Ascoli** @ **1.54** (Unibet) · prob 57% vs casas 58% · ventaja -13%
+
+- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.58 - 1.32)  
+1 48% · X 27% · 2 24%  
+1X 76% · X2 52% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
+🔎 **Claves**  
+• Forma: Pisa ✅➖❌✅❌ | Ascoli ➖❌✅➖➖  
+• H2H: 16 desde 2007: 8V-2E-6D · 2.2 goles/partido · +2.5 en 38%  
+• Bajas: Pisa: 2 fuera, 2 duda (Andrea Petagna, Henrik Meister); Ascoli: sin bajas  
+• Favorito de las casas: Pisa @ 1.87  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.1: total +9.5 58% · Pisa +5.5 55% · Ascoli +4.5 38%  
+Tarjetas 2.2 - 2.1: total +4.5 42% · Pisa +2.5 38% · Ascoli +2.5 34%  
+Faltas 13.5 - 10.8: total +26.5 33% · Pisa +13.5 48% · Ascoli +13.5 21%  
+Tiros a puerta 5.9 - 3.6: total +9.5 48% · Pisa +5.5 53% · Ascoli +4.5 30%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Ascoli + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli → prob. 38%, cuota justa 2.60 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Ascoli + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli + Menos de 4.5 córners de Ascoli + Más de 2.5 goles → prob. 12%, cuota justa 8.00  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Ascoli + Más de 2.5 goles): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 34% · ventaja -4%  
+
+## Pisa vs Ascoli — 12/12 · 15:00
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Ascoli** @ **1.61** (Unibet) · prob 59% vs casas 56% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.58 - 1.32)  
+1 48% · X 27% · 2 24%  
+1X 76% · X2 52% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
+🔎 **Claves**  
+• Forma: Pisa ✅➖❌✅❌ | Ascoli ➖❌✅➖➖  
+• H2H: 16 desde 2007: 8V-2E-6D · 2.2 goles/partido · +2.5 en 38%  
+• Bajas: Pisa: 2 fuera, 2 duda (Andrea Petagna, Henrik Meister); Ascoli: sin bajas  
+• Favorito de las casas: Pisa @ 1.87  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.1: total +9.5 58% · Pisa +5.5 55% · Ascoli +4.5 38%  
+Tarjetas 2.2 - 2.1: total +4.5 42% · Pisa +2.5 38% · Ascoli +2.5 34%  
+Faltas 13.5 - 10.8: total +26.5 33% · Pisa +13.5 48% · Ascoli +13.5 21%  
+Tiros a puerta 5.9 - 3.6: total +9.5 48% · Pisa +5.5 53% · Ascoli +4.5 30%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Ascoli + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli → prob. 38%, cuota justa 2.60 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Ascoli + Menos de 4.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli + Menos de 4.5 córners de Ascoli + Más de 2.5 goles → prob. 12%, cuota justa 8.00  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Ascoli + Más de 2.5 goles): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 34% · ventaja -4%  
 
 ## Dortmund vs Augsburg — 12/12 · 15:30
 

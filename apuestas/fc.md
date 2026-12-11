@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 11/12/2026 14:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Piljar vs Buu — 11/12 · 15:06
-
-👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Buu** @ **2.43** (Unibet) · prob 44% vs casas 36% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 99.835 partidos)  
-Goles esperados: Piljar 4.37 · Buu 4.48  
-Ganador: Piljar 41% · empate 15% · Buu 44%  
-Total: más de 8.5 goles 52% · menos 48%  
-Hándicap Buu: −1.5 32% · −2.5 21%  
-🔎 **Claves**  
-• Forma: Piljar ✅❌✅❌❌ | Buu ❌✅✅✅❌  
-• Partidos: Piljar 816 | Buu 1093  
-• Liga: International A 2x6  
-• Unibet: 1 1.78 · X 6.25 · 2 2.43 (sin margen 50%/14%/36%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.43 (+6%) · Paf España 2.43 (+6%)  
+Actualizado 11/12/2026 15:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## trisedmice vs Piljar — 11/12 · 15:24
 
