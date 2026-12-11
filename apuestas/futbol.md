@@ -1,363 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 11/12/2026 18:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Bielefeld vs Kaiserslautern — 11/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Gana Bielefeld** @ **1.98** (Bwin) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.80 - 1.02)  
-1 46% · X 29% · 2 25%  
-1X 75% · X2 54% · 12 71%  
-+1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 54%  
-Marcadores: 1-1 11% · 1-0 10% · 2-1 10% · 2-0 10%  
-🔎 **Claves**  
-• Forma: Bielefeld ✅✅❌➖➖ | Kaiserslautern ❌✅➖❌✅  
-• H2H: 16 desde 2005: 5V-4E-7D · 2.1 goles/partido · +2.5 en 31%  
-• Bajas: Bielefeld: sin bajas; Kaiserslautern: 2 fuera, 2 duda (Kenny-Prince Redondo, Hendrick Zuck)  
-• Favorito de las casas: Bielefeld @ 1.98  
-📐 **Estadísticas esperadas**  
-Córners 6.4 - 3.8: total +10.5 45% · Bielefeld +5.5 57% · Kaiserslautern +5.5 22%  
-Tarjetas 1.8 - 2.3: total +4.5 39% · Bielefeld +2.5 27% · Kaiserslautern +2.5 41%  
-Faltas 12.2 - 11.7: total +22.5 59% · Bielefeld +11.5 55% · Kaiserslautern +11.5 50%  
-Tiros a puerta 5.5 - 3.6: total +10.5 32% · Bielefeld +5.5 47% · Kaiserslautern +4.5 30%  
-🧩 Crear apuesta: Menos de 5.5 córners de Kaiserslautern + Menos de 2.5 tarjetas de Bielefeld + Menos de 4.5 tiros a puerta de Kaiserslautern → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 córners de Kaiserslautern + Menos de 2.5 tarjetas de Bielefeld + Menos de 4.5 tiros a puerta de Kaiserslautern + Más de 22.5 faltas → prob. 24%, cuota justa 4.12  
-
-## Bielefeld vs Kaiserslautern — 11/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 3.5 córners de Kaiserslautern** @ **1.72** (Unibet) · prob 52% vs casas 53% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.80 - 1.02)  
-1 46% · X 29% · 2 25%  
-1X 75% · X2 54% · 12 71%  
-+1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 54%  
-Marcadores: 1-1 11% · 1-0 10% · 2-1 10% · 2-0 10%  
-🔎 **Claves**  
-• Forma: Bielefeld ✅✅❌➖➖ | Kaiserslautern ❌✅➖❌✅  
-• H2H: 16 desde 2005: 5V-4E-7D · 2.1 goles/partido · +2.5 en 31%  
-• Bajas: Bielefeld: sin bajas; Kaiserslautern: 2 fuera, 2 duda (Kenny-Prince Redondo, Hendrick Zuck)  
-• Favorito de las casas: Bielefeld @ 1.98  
-📐 **Estadísticas esperadas**  
-Córners 6.4 - 3.8: total +10.5 45% · Bielefeld +5.5 57% · Kaiserslautern +5.5 22%  
-Tarjetas 1.8 - 2.3: total +4.5 39% · Bielefeld +2.5 27% · Kaiserslautern +2.5 41%  
-Faltas 12.2 - 11.7: total +22.5 59% · Bielefeld +11.5 55% · Kaiserslautern +11.5 50%  
-Tiros a puerta 5.5 - 3.6: total +10.5 32% · Bielefeld +5.5 47% · Kaiserslautern +4.5 30%  
-🧩 Crear apuesta: Menos de 5.5 córners de Kaiserslautern + Menos de 2.5 tarjetas de Bielefeld + Menos de 4.5 tiros a puerta de Kaiserslautern → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 córners de Kaiserslautern + Menos de 2.5 tarjetas de Bielefeld + Menos de 4.5 tiros a puerta de Kaiserslautern + Más de 22.5 faltas → prob. 24%, cuota justa 4.12  
-
-## Bielefeld vs Kaiserslautern — 11/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 5.5 córners de Kaiserslautern** @ **1.26** (Unibet) · prob 76% vs casas 73% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.80 - 1.02)  
-1 46% · X 29% · 2 25%  
-1X 75% · X2 54% · 12 71%  
-+1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 54%  
-Marcadores: 1-1 11% · 1-0 10% · 2-1 10% · 2-0 10%  
-🔎 **Claves**  
-• Forma: Bielefeld ✅✅❌➖➖ | Kaiserslautern ❌✅➖❌✅  
-• H2H: 16 desde 2005: 5V-4E-7D · 2.1 goles/partido · +2.5 en 31%  
-• Bajas: Bielefeld: sin bajas; Kaiserslautern: 2 fuera, 2 duda (Kenny-Prince Redondo, Hendrick Zuck)  
-• Favorito de las casas: Bielefeld @ 1.98  
-📐 **Estadísticas esperadas**  
-Córners 6.4 - 3.8: total +10.5 45% · Bielefeld +5.5 57% · Kaiserslautern +5.5 22%  
-Tarjetas 1.8 - 2.3: total +4.5 39% · Bielefeld +2.5 27% · Kaiserslautern +2.5 41%  
-Faltas 12.2 - 11.7: total +22.5 59% · Bielefeld +11.5 55% · Kaiserslautern +11.5 50%  
-Tiros a puerta 5.5 - 3.6: total +10.5 32% · Bielefeld +5.5 47% · Kaiserslautern +4.5 30%  
-🧩 Crear apuesta: Menos de 5.5 córners de Kaiserslautern + Menos de 2.5 tarjetas de Bielefeld + Menos de 4.5 tiros a puerta de Kaiserslautern → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 córners de Kaiserslautern + Menos de 2.5 tarjetas de Bielefeld + Menos de 4.5 tiros a puerta de Kaiserslautern + Más de 22.5 faltas → prob. 24%, cuota justa 4.12  
-
-## Bielefeld vs Kaiserslautern — 11/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 5.5 córners de Bielefeld** @ **1.76** (Unibet) · prob 55% vs casas 52% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.80 - 1.02)  
-1 46% · X 29% · 2 25%  
-1X 75% · X2 54% · 12 71%  
-+1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 54%  
-Marcadores: 1-1 11% · 1-0 10% · 2-1 10% · 2-0 10%  
-🔎 **Claves**  
-• Forma: Bielefeld ✅✅❌➖➖ | Kaiserslautern ❌✅➖❌✅  
-• H2H: 16 desde 2005: 5V-4E-7D · 2.1 goles/partido · +2.5 en 31%  
-• Bajas: Bielefeld: sin bajas; Kaiserslautern: 2 fuera, 2 duda (Kenny-Prince Redondo, Hendrick Zuck)  
-• Favorito de las casas: Bielefeld @ 1.98  
-📐 **Estadísticas esperadas**  
-Córners 6.4 - 3.8: total +10.5 45% · Bielefeld +5.5 57% · Kaiserslautern +5.5 22%  
-Tarjetas 1.8 - 2.3: total +4.5 39% · Bielefeld +2.5 27% · Kaiserslautern +2.5 41%  
-Faltas 12.2 - 11.7: total +22.5 59% · Bielefeld +11.5 55% · Kaiserslautern +11.5 50%  
-Tiros a puerta 5.5 - 3.6: total +10.5 32% · Bielefeld +5.5 47% · Kaiserslautern +4.5 30%  
-🧩 Crear apuesta: Menos de 5.5 córners de Kaiserslautern + Menos de 2.5 tarjetas de Bielefeld + Menos de 4.5 tiros a puerta de Kaiserslautern → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 córners de Kaiserslautern + Menos de 2.5 tarjetas de Bielefeld + Menos de 4.5 tiros a puerta de Kaiserslautern + Más de 22.5 faltas → prob. 24%, cuota justa 4.12  
-
-## Bielefeld vs Kaiserslautern — 11/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 7.5 córners de Bielefeld** @ **1.33** (Unibet) · prob 68% vs casas 69% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.80 - 1.02)  
-1 46% · X 29% · 2 25%  
-1X 75% · X2 54% · 12 71%  
-+1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 54%  
-Marcadores: 1-1 11% · 1-0 10% · 2-1 10% · 2-0 10%  
-🔎 **Claves**  
-• Forma: Bielefeld ✅✅❌➖➖ | Kaiserslautern ❌✅➖❌✅  
-• H2H: 16 desde 2005: 5V-4E-7D · 2.1 goles/partido · +2.5 en 31%  
-• Bajas: Bielefeld: sin bajas; Kaiserslautern: 2 fuera, 2 duda (Kenny-Prince Redondo, Hendrick Zuck)  
-• Favorito de las casas: Bielefeld @ 1.98  
-📐 **Estadísticas esperadas**  
-Córners 6.4 - 3.8: total +10.5 45% · Bielefeld +5.5 57% · Kaiserslautern +5.5 22%  
-Tarjetas 1.8 - 2.3: total +4.5 39% · Bielefeld +2.5 27% · Kaiserslautern +2.5 41%  
-Faltas 12.2 - 11.7: total +22.5 59% · Bielefeld +11.5 55% · Kaiserslautern +11.5 50%  
-Tiros a puerta 5.5 - 3.6: total +10.5 32% · Bielefeld +5.5 47% · Kaiserslautern +4.5 30%  
-🧩 Crear apuesta: Menos de 5.5 córners de Kaiserslautern + Menos de 2.5 tarjetas de Bielefeld + Menos de 4.5 tiros a puerta de Kaiserslautern → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 córners de Kaiserslautern + Menos de 2.5 tarjetas de Bielefeld + Menos de 4.5 tiros a puerta de Kaiserslautern + Más de 22.5 faltas → prob. 24%, cuota justa 4.12  
-
-## Bielefeld vs Kaiserslautern — 11/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 8.5 córners** @ **1.43** (Unibet) · prob 66% vs casas 64% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.80 - 1.02)  
-1 46% · X 29% · 2 25%  
-1X 75% · X2 54% · 12 71%  
-+1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 54%  
-Marcadores: 1-1 11% · 1-0 10% · 2-1 10% · 2-0 10%  
-🔎 **Claves**  
-• Forma: Bielefeld ✅✅❌➖➖ | Kaiserslautern ❌✅➖❌✅  
-• H2H: 16 desde 2005: 5V-4E-7D · 2.1 goles/partido · +2.5 en 31%  
-• Bajas: Bielefeld: sin bajas; Kaiserslautern: 2 fuera, 2 duda (Kenny-Prince Redondo, Hendrick Zuck)  
-• Favorito de las casas: Bielefeld @ 1.98  
-📐 **Estadísticas esperadas**  
-Córners 6.4 - 3.8: total +10.5 45% · Bielefeld +5.5 57% · Kaiserslautern +5.5 22%  
-Tarjetas 1.8 - 2.3: total +4.5 39% · Bielefeld +2.5 27% · Kaiserslautern +2.5 41%  
-Faltas 12.2 - 11.7: total +22.5 59% · Bielefeld +11.5 55% · Kaiserslautern +11.5 50%  
-Tiros a puerta 5.5 - 3.6: total +10.5 32% · Bielefeld +5.5 47% · Kaiserslautern +4.5 30%  
-🧩 Crear apuesta: Menos de 5.5 córners de Kaiserslautern + Menos de 2.5 tarjetas de Bielefeld + Menos de 4.5 tiros a puerta de Kaiserslautern → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 córners de Kaiserslautern + Menos de 2.5 tarjetas de Bielefeld + Menos de 4.5 tiros a puerta de Kaiserslautern + Más de 22.5 faltas → prob. 24%, cuota justa 4.12  
-
-## Bielefeld vs Kaiserslautern — 11/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 11.5 córners** @ **1.38** (Unibet) · prob 66% vs casas 66% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.80 - 1.02)  
-1 46% · X 29% · 2 25%  
-1X 75% · X2 54% · 12 71%  
-+1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 54%  
-Marcadores: 1-1 11% · 1-0 10% · 2-1 10% · 2-0 10%  
-🔎 **Claves**  
-• Forma: Bielefeld ✅✅❌➖➖ | Kaiserslautern ❌✅➖❌✅  
-• H2H: 16 desde 2005: 5V-4E-7D · 2.1 goles/partido · +2.5 en 31%  
-• Bajas: Bielefeld: sin bajas; Kaiserslautern: 2 fuera, 2 duda (Kenny-Prince Redondo, Hendrick Zuck)  
-• Favorito de las casas: Bielefeld @ 1.98  
-📐 **Estadísticas esperadas**  
-Córners 6.4 - 3.8: total +10.5 45% · Bielefeld +5.5 57% · Kaiserslautern +5.5 22%  
-Tarjetas 1.8 - 2.3: total +4.5 39% · Bielefeld +2.5 27% · Kaiserslautern +2.5 41%  
-Faltas 12.2 - 11.7: total +22.5 59% · Bielefeld +11.5 55% · Kaiserslautern +11.5 50%  
-Tiros a puerta 5.5 - 3.6: total +10.5 32% · Bielefeld +5.5 47% · Kaiserslautern +4.5 30%  
-🧩 Crear apuesta: Menos de 5.5 córners de Kaiserslautern + Menos de 2.5 tarjetas de Bielefeld + Menos de 4.5 tiros a puerta de Kaiserslautern → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 córners de Kaiserslautern + Menos de 2.5 tarjetas de Bielefeld + Menos de 4.5 tiros a puerta de Kaiserslautern + Más de 22.5 faltas → prob. 24%, cuota justa 4.12  
-
-## Magdeburg vs Nurnberg — 11/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Nurnberg +0.75 (hándicap asiático)** @ **1.87** (mejor del mercado) · prob 52% vs casas 51% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.86 - 1.42)  
-1 51% · X 26% · 2 23%  
-1X 77% · X2 49% · 12 74%  
-+1.5 85% · +2.5 64% · +3.5 42% · Ambos marcan 65%  
-Marcadores: 1-1 10% · 2-1 9% · 1-2 7% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Magdeburg ➖✅✅✅✅ | Nurnberg ✅✅❌❌❌  
-• H2H: 8 desde 2022: 3V-1E-4D · 3.0 goles/partido · +2.5 en 62%  
-• Bajas: Magdeburg: 0 fuera, 3 duda; Nurnberg: 4 fuera, 2 duda (A. Kalogeropoulos, Javier Fernandez, Rafael Lubach)  
-• Favorito de las casas: Magdeburg @ 1.77  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 4.4: total +10.5 43% · Magdeburg +5.5 48% · Nurnberg +5.5 29%  
-Tarjetas 2.0 - 2.5: total +4.5 46% · Magdeburg +2.5 32% · Nurnberg +2.5 46%  
-Faltas 10.7 - 12.0: total +22.5 50% · Magdeburg +11.5 39% · Nurnberg +11.5 54%  
-Tiros a puerta 6.3 - 4.5: total +10.5 51% · Magdeburg +5.5 58% · Nurnberg +4.5 45%  
-🧩 Crear apuesta: Menos de 5.5 córners de Nurnberg + Menos de 2.5 tarjetas de Magdeburg + Más de 2.5 goles → prob. 31%, cuota justa 3.24 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 córners de Nurnberg + Menos de 2.5 tarjetas de Magdeburg + Más de 2.5 goles + Menos de 11.5 faltas de Magdeburg + Más de 5.5 tiros a puerta de Magdeburg → prob. 15%, cuota justa 6.81  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Nurnberg + Más de 2.5 goles): cuota Unibet aprox. 2.04 (producto de piernas) · prob. 45% · ventaja -7%  
-
-## Magdeburg vs Nurnberg — 11/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 3.5 córners de Nurnberg** @ **1.45** (Unibet) · prob 62% vs casas 63% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.86 - 1.42)  
-1 51% · X 26% · 2 23%  
-1X 77% · X2 49% · 12 74%  
-+1.5 85% · +2.5 64% · +3.5 42% · Ambos marcan 65%  
-Marcadores: 1-1 10% · 2-1 9% · 1-2 7% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Magdeburg ➖✅✅✅✅ | Nurnberg ✅✅❌❌❌  
-• H2H: 8 desde 2022: 3V-1E-4D · 3.0 goles/partido · +2.5 en 62%  
-• Bajas: Magdeburg: 0 fuera, 3 duda; Nurnberg: 4 fuera, 2 duda (A. Kalogeropoulos, Javier Fernandez, Rafael Lubach)  
-• Favorito de las casas: Magdeburg @ 1.77  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 4.4: total +10.5 43% · Magdeburg +5.5 48% · Nurnberg +5.5 29%  
-Tarjetas 2.0 - 2.5: total +4.5 46% · Magdeburg +2.5 32% · Nurnberg +2.5 46%  
-Faltas 10.7 - 12.0: total +22.5 50% · Magdeburg +11.5 39% · Nurnberg +11.5 54%  
-Tiros a puerta 6.3 - 4.5: total +10.5 51% · Magdeburg +5.5 58% · Nurnberg +4.5 45%  
-🧩 Crear apuesta: Menos de 5.5 córners de Nurnberg + Menos de 2.5 tarjetas de Magdeburg + Más de 2.5 goles → prob. 31%, cuota justa 3.24 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 córners de Nurnberg + Menos de 2.5 tarjetas de Magdeburg + Más de 2.5 goles + Menos de 11.5 faltas de Magdeburg + Más de 5.5 tiros a puerta de Magdeburg → prob. 15%, cuota justa 6.81  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Nurnberg + Más de 2.5 goles): cuota Unibet aprox. 2.04 (producto de piernas) · prob. 45% · ventaja -7%  
-
-## Magdeburg vs Nurnberg — 11/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 4.5 córners de Nurnberg** @ **1.82** (Unibet) · prob 54% vs casas 50% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.86 - 1.42)  
-1 51% · X 26% · 2 23%  
-1X 77% · X2 49% · 12 74%  
-+1.5 85% · +2.5 64% · +3.5 42% · Ambos marcan 65%  
-Marcadores: 1-1 10% · 2-1 9% · 1-2 7% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Magdeburg ➖✅✅✅✅ | Nurnberg ✅✅❌❌❌  
-• H2H: 8 desde 2022: 3V-1E-4D · 3.0 goles/partido · +2.5 en 62%  
-• Bajas: Magdeburg: 0 fuera, 3 duda; Nurnberg: 4 fuera, 2 duda (A. Kalogeropoulos, Javier Fernandez, Rafael Lubach)  
-• Favorito de las casas: Magdeburg @ 1.77  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 4.4: total +10.5 43% · Magdeburg +5.5 48% · Nurnberg +5.5 29%  
-Tarjetas 2.0 - 2.5: total +4.5 46% · Magdeburg +2.5 32% · Nurnberg +2.5 46%  
-Faltas 10.7 - 12.0: total +22.5 50% · Magdeburg +11.5 39% · Nurnberg +11.5 54%  
-Tiros a puerta 6.3 - 4.5: total +10.5 51% · Magdeburg +5.5 58% · Nurnberg +4.5 45%  
-🧩 Crear apuesta: Menos de 5.5 córners de Nurnberg + Menos de 2.5 tarjetas de Magdeburg + Más de 2.5 goles → prob. 31%, cuota justa 3.24 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 córners de Nurnberg + Menos de 2.5 tarjetas de Magdeburg + Más de 2.5 goles + Menos de 11.5 faltas de Magdeburg + Más de 5.5 tiros a puerta de Magdeburg → prob. 15%, cuota justa 6.81  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Nurnberg + Más de 2.5 goles): cuota Unibet aprox. 2.04 (producto de piernas) · prob. 45% · ventaja -7%  
-
-## Magdeburg vs Nurnberg — 11/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 4.5 córners de Magdeburg** @ **1.53** (Unibet) · prob 61% vs casas 60% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.86 - 1.42)  
-1 51% · X 26% · 2 23%  
-1X 77% · X2 49% · 12 74%  
-+1.5 85% · +2.5 64% · +3.5 42% · Ambos marcan 65%  
-Marcadores: 1-1 10% · 2-1 9% · 1-2 7% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Magdeburg ➖✅✅✅✅ | Nurnberg ✅✅❌❌❌  
-• H2H: 8 desde 2022: 3V-1E-4D · 3.0 goles/partido · +2.5 en 62%  
-• Bajas: Magdeburg: 0 fuera, 3 duda; Nurnberg: 4 fuera, 2 duda (A. Kalogeropoulos, Javier Fernandez, Rafael Lubach)  
-• Favorito de las casas: Magdeburg @ 1.77  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 4.4: total +10.5 43% · Magdeburg +5.5 48% · Nurnberg +5.5 29%  
-Tarjetas 2.0 - 2.5: total +4.5 46% · Magdeburg +2.5 32% · Nurnberg +2.5 46%  
-Faltas 10.7 - 12.0: total +22.5 50% · Magdeburg +11.5 39% · Nurnberg +11.5 54%  
-Tiros a puerta 6.3 - 4.5: total +10.5 51% · Magdeburg +5.5 58% · Nurnberg +4.5 45%  
-🧩 Crear apuesta: Menos de 5.5 córners de Nurnberg + Menos de 2.5 tarjetas de Magdeburg + Más de 2.5 goles → prob. 31%, cuota justa 3.24 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 córners de Nurnberg + Menos de 2.5 tarjetas de Magdeburg + Más de 2.5 goles + Menos de 11.5 faltas de Magdeburg + Más de 5.5 tiros a puerta de Magdeburg → prob. 15%, cuota justa 6.81  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Nurnberg + Más de 2.5 goles): cuota Unibet aprox. 2.04 (producto de piernas) · prob. 45% · ventaja -7%  
-
-## Magdeburg vs Nurnberg — 11/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 6.5 córners de Magdeburg** @ **1.43** (Unibet) · prob 64% vs casas 64% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.86 - 1.42)  
-1 51% · X 26% · 2 23%  
-1X 77% · X2 49% · 12 74%  
-+1.5 85% · +2.5 64% · +3.5 42% · Ambos marcan 65%  
-Marcadores: 1-1 10% · 2-1 9% · 1-2 7% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Magdeburg ➖✅✅✅✅ | Nurnberg ✅✅❌❌❌  
-• H2H: 8 desde 2022: 3V-1E-4D · 3.0 goles/partido · +2.5 en 62%  
-• Bajas: Magdeburg: 0 fuera, 3 duda; Nurnberg: 4 fuera, 2 duda (A. Kalogeropoulos, Javier Fernandez, Rafael Lubach)  
-• Favorito de las casas: Magdeburg @ 1.77  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 4.4: total +10.5 43% · Magdeburg +5.5 48% · Nurnberg +5.5 29%  
-Tarjetas 2.0 - 2.5: total +4.5 46% · Magdeburg +2.5 32% · Nurnberg +2.5 46%  
-Faltas 10.7 - 12.0: total +22.5 50% · Magdeburg +11.5 39% · Nurnberg +11.5 54%  
-Tiros a puerta 6.3 - 4.5: total +10.5 51% · Magdeburg +5.5 58% · Nurnberg +4.5 45%  
-🧩 Crear apuesta: Menos de 5.5 córners de Nurnberg + Menos de 2.5 tarjetas de Magdeburg + Más de 2.5 goles → prob. 31%, cuota justa 3.24 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 córners de Nurnberg + Menos de 2.5 tarjetas de Magdeburg + Más de 2.5 goles + Menos de 11.5 faltas de Magdeburg + Más de 5.5 tiros a puerta de Magdeburg → prob. 15%, cuota justa 6.81  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Nurnberg + Más de 2.5 goles): cuota Unibet aprox. 2.04 (producto de piernas) · prob. 45% · ventaja -7%  
-
-## Magdeburg vs Nurnberg — 11/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 8.5 córners** @ **1.37** (Unibet) · prob 67% vs casas 67% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.86 - 1.42)  
-1 51% · X 26% · 2 23%  
-1X 77% · X2 49% · 12 74%  
-+1.5 85% · +2.5 64% · +3.5 42% · Ambos marcan 65%  
-Marcadores: 1-1 10% · 2-1 9% · 1-2 7% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Magdeburg ➖✅✅✅✅ | Nurnberg ✅✅❌❌❌  
-• H2H: 8 desde 2022: 3V-1E-4D · 3.0 goles/partido · +2.5 en 62%  
-• Bajas: Magdeburg: 0 fuera, 3 duda; Nurnberg: 4 fuera, 2 duda (A. Kalogeropoulos, Javier Fernandez, Rafael Lubach)  
-• Favorito de las casas: Magdeburg @ 1.77  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 4.4: total +10.5 43% · Magdeburg +5.5 48% · Nurnberg +5.5 29%  
-Tarjetas 2.0 - 2.5: total +4.5 46% · Magdeburg +2.5 32% · Nurnberg +2.5 46%  
-Faltas 10.7 - 12.0: total +22.5 50% · Magdeburg +11.5 39% · Nurnberg +11.5 54%  
-Tiros a puerta 6.3 - 4.5: total +10.5 51% · Magdeburg +5.5 58% · Nurnberg +4.5 45%  
-🧩 Crear apuesta: Menos de 5.5 córners de Nurnberg + Menos de 2.5 tarjetas de Magdeburg + Más de 2.5 goles → prob. 31%, cuota justa 3.24 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 córners de Nurnberg + Menos de 2.5 tarjetas de Magdeburg + Más de 2.5 goles + Menos de 11.5 faltas de Magdeburg + Más de 5.5 tiros a puerta de Magdeburg → prob. 15%, cuota justa 6.81  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Nurnberg + Más de 2.5 goles): cuota Unibet aprox. 2.04 (producto de piernas) · prob. 45% · ventaja -7%  
-
-## Magdeburg vs Nurnberg — 11/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 11.5 córners** @ **1.46** (Unibet) · prob 65% vs casas 63% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.86 - 1.42)  
-1 51% · X 26% · 2 23%  
-1X 77% · X2 49% · 12 74%  
-+1.5 85% · +2.5 64% · +3.5 42% · Ambos marcan 65%  
-Marcadores: 1-1 10% · 2-1 9% · 1-2 7% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Magdeburg ➖✅✅✅✅ | Nurnberg ✅✅❌❌❌  
-• H2H: 8 desde 2022: 3V-1E-4D · 3.0 goles/partido · +2.5 en 62%  
-• Bajas: Magdeburg: 0 fuera, 3 duda; Nurnberg: 4 fuera, 2 duda (A. Kalogeropoulos, Javier Fernandez, Rafael Lubach)  
-• Favorito de las casas: Magdeburg @ 1.77  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 4.4: total +10.5 43% · Magdeburg +5.5 48% · Nurnberg +5.5 29%  
-Tarjetas 2.0 - 2.5: total +4.5 46% · Magdeburg +2.5 32% · Nurnberg +2.5 46%  
-Faltas 10.7 - 12.0: total +22.5 50% · Magdeburg +11.5 39% · Nurnberg +11.5 54%  
-Tiros a puerta 6.3 - 4.5: total +10.5 51% · Magdeburg +5.5 58% · Nurnberg +4.5 45%  
-🧩 Crear apuesta: Menos de 5.5 córners de Nurnberg + Menos de 2.5 tarjetas de Magdeburg + Más de 2.5 goles → prob. 31%, cuota justa 3.24 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 córners de Nurnberg + Menos de 2.5 tarjetas de Magdeburg + Más de 2.5 goles + Menos de 11.5 faltas de Magdeburg + Más de 5.5 tiros a puerta de Magdeburg → prob. 15%, cuota justa 6.81  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Nurnberg + Más de 2.5 goles): cuota Unibet aprox. 2.04 (producto de piernas) · prob. 45% · ventaja -7%  
+Actualizado 11/12/2026 18:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## A. Lustenau vs Hartberg — 11/12 · 19:30
 
@@ -10707,6 +10350,163 @@ Faltas 10.9 - 12.4: total +22.5 55% · RAAL La Louviere +11.5 41% · Antwerp +11
 Tiros a puerta 5.0 - 4.1: total +9.5 42% · RAAL La Louviere +5.5 39% · Antwerp +4.5 38%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp + Menos de 11.5 faltas de RAAL La Louviere → prob. 12%, cuota justa 8.18  
+🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp): cuota Unibet aprox. 4.79 (producto de piernas) · prob. 28% · ventaja +35% → 1 u en la banca de simulación  
+
+## RAAL La Louviere vs Antwerp — 12/12 · 18:15
+
+👀 candidata · 🇧🇪 Pro League · **Más de 3.5 córners de Antwerp** @ **1.49** (Unibet) · prob 58% vs casas 62% · ventaja -13%
+
+- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.05 - 1.11)  
+1 37% · X 31% · 2 32%  
+1X 68% · X2 63% · 12 69%  
++1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
+Marcadores: 1-1 14% · 0-0 12% · 0-1 12% · 1-0 11%  
+🔎 **Claves**  
+• Forma: RAAL La Louviere ✅❌❌❌✅ | Antwerp ✅❌➖➖❌  
+• H2H: 2 desde 2025: 0V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: RAAL La Louviere: sin bajas; Antwerp: sin bajas  
+• Favorito de las casas: RAAL La Louviere @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.1: total +10.5 37% · RAAL La Louviere +5.5 45% · Antwerp +4.5 39%  
+Tarjetas 1.9 - 2.2: total +4.5 38% · RAAL La Louviere +2.5 28% · Antwerp +2.5 38%  
+Faltas 10.9 - 12.4: total +22.5 55% · RAAL La Louviere +11.5 41% · Antwerp +11.5 58%  
+Tiros a puerta 5.0 - 4.1: total +9.5 42% · RAAL La Louviere +5.5 39% · Antwerp +4.5 38%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp + Menos de 11.5 faltas de RAAL La Louviere → prob. 12%, cuota justa 8.18  
+🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp): cuota Unibet aprox. 4.79 (producto de piernas) · prob. 28% · ventaja +35% → 1 u en la banca de simulación  
+
+## RAAL La Louviere vs Antwerp — 12/12 · 18:15
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 3.5 córners de Antwerp** @ **2.38** (Unibet) · prob 42% vs casas 38% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.05 - 1.11)  
+1 37% · X 31% · 2 32%  
+1X 68% · X2 63% · 12 69%  
++1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
+Marcadores: 1-1 14% · 0-0 12% · 0-1 12% · 1-0 11%  
+🔎 **Claves**  
+• Forma: RAAL La Louviere ✅❌❌❌✅ | Antwerp ✅❌➖➖❌  
+• H2H: 2 desde 2025: 0V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: RAAL La Louviere: sin bajas; Antwerp: sin bajas  
+• Favorito de las casas: RAAL La Louviere @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.1: total +10.5 37% · RAAL La Louviere +5.5 45% · Antwerp +4.5 39%  
+Tarjetas 1.9 - 2.2: total +4.5 38% · RAAL La Louviere +2.5 28% · Antwerp +2.5 38%  
+Faltas 10.9 - 12.4: total +22.5 55% · RAAL La Louviere +11.5 41% · Antwerp +11.5 58%  
+Tiros a puerta 5.0 - 4.1: total +9.5 42% · RAAL La Louviere +5.5 39% · Antwerp +4.5 38%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp + Menos de 11.5 faltas de RAAL La Louviere → prob. 12%, cuota justa 8.18  
+🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp): cuota Unibet aprox. 4.79 (producto de piernas) · prob. 28% · ventaja +35% → 1 u en la banca de simulación  
+
+## RAAL La Louviere vs Antwerp — 12/12 · 18:15
+
+👀 candidata · 🇧🇪 Pro League · **Más de 3.5 córners de RAAL La Louviere** @ **1.32** (Unibet) · prob 71% vs casas 69% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.05 - 1.11)  
+1 37% · X 31% · 2 32%  
+1X 68% · X2 63% · 12 69%  
++1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
+Marcadores: 1-1 14% · 0-0 12% · 0-1 12% · 1-0 11%  
+🔎 **Claves**  
+• Forma: RAAL La Louviere ✅❌❌❌✅ | Antwerp ✅❌➖➖❌  
+• H2H: 2 desde 2025: 0V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: RAAL La Louviere: sin bajas; Antwerp: sin bajas  
+• Favorito de las casas: RAAL La Louviere @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.1: total +10.5 37% · RAAL La Louviere +5.5 45% · Antwerp +4.5 39%  
+Tarjetas 1.9 - 2.2: total +4.5 38% · RAAL La Louviere +2.5 28% · Antwerp +2.5 38%  
+Faltas 10.9 - 12.4: total +22.5 55% · RAAL La Louviere +11.5 41% · Antwerp +11.5 58%  
+Tiros a puerta 5.0 - 4.1: total +9.5 42% · RAAL La Louviere +5.5 39% · Antwerp +4.5 38%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp + Menos de 11.5 faltas de RAAL La Louviere → prob. 12%, cuota justa 8.18  
+🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp): cuota Unibet aprox. 4.79 (producto de piernas) · prob. 28% · ventaja +35% → 1 u en la banca de simulación  
+
+## RAAL La Louviere vs Antwerp — 12/12 · 18:15
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 6.5 córners de RAAL La Louviere** @ **1.37** (Unibet) · prob 67% vs casas 67% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.05 - 1.11)  
+1 37% · X 31% · 2 32%  
+1X 68% · X2 63% · 12 69%  
++1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
+Marcadores: 1-1 14% · 0-0 12% · 0-1 12% · 1-0 11%  
+🔎 **Claves**  
+• Forma: RAAL La Louviere ✅❌❌❌✅ | Antwerp ✅❌➖➖❌  
+• H2H: 2 desde 2025: 0V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: RAAL La Louviere: sin bajas; Antwerp: sin bajas  
+• Favorito de las casas: RAAL La Louviere @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.1: total +10.5 37% · RAAL La Louviere +5.5 45% · Antwerp +4.5 39%  
+Tarjetas 1.9 - 2.2: total +4.5 38% · RAAL La Louviere +2.5 28% · Antwerp +2.5 38%  
+Faltas 10.9 - 12.4: total +22.5 55% · RAAL La Louviere +11.5 41% · Antwerp +11.5 58%  
+Tiros a puerta 5.0 - 4.1: total +9.5 42% · RAAL La Louviere +5.5 39% · Antwerp +4.5 38%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp + Menos de 11.5 faltas de RAAL La Louviere → prob. 12%, cuota justa 8.18  
+🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp): cuota Unibet aprox. 4.79 (producto de piernas) · prob. 28% · ventaja +35% → 1 u en la banca de simulación  
+
+## RAAL La Louviere vs Antwerp — 12/12 · 18:15
+
+👀 candidata · 🇧🇪 Pro League · **Más de 7.5 córners** @ **1.25** (Unibet) · prob 73% vs casas 73% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.05 - 1.11)  
+1 37% · X 31% · 2 32%  
+1X 68% · X2 63% · 12 69%  
++1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
+Marcadores: 1-1 14% · 0-0 12% · 0-1 12% · 1-0 11%  
+🔎 **Claves**  
+• Forma: RAAL La Louviere ✅❌❌❌✅ | Antwerp ✅❌➖➖❌  
+• H2H: 2 desde 2025: 0V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: RAAL La Louviere: sin bajas; Antwerp: sin bajas  
+• Favorito de las casas: RAAL La Louviere @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.1: total +10.5 37% · RAAL La Louviere +5.5 45% · Antwerp +4.5 39%  
+Tarjetas 1.9 - 2.2: total +4.5 38% · RAAL La Louviere +2.5 28% · Antwerp +2.5 38%  
+Faltas 10.9 - 12.4: total +22.5 55% · RAAL La Louviere +11.5 41% · Antwerp +11.5 58%  
+Tiros a puerta 5.0 - 4.1: total +9.5 42% · RAAL La Louviere +5.5 39% · Antwerp +4.5 38%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp + Menos de 11.5 faltas de RAAL La Louviere → prob. 12%, cuota justa 8.18  
+🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp): cuota Unibet aprox. 4.79 (producto de piernas) · prob. 28% · ventaja +35% → 1 u en la banca de simulación  
+
+## RAAL La Louviere vs Antwerp — 12/12 · 18:15
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 10.5 córners** @ **1.60** (Unibet) · prob 60% vs casas 57% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.05 - 1.11)  
+1 37% · X 31% · 2 32%  
+1X 68% · X2 63% · 12 69%  
++1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
+Marcadores: 1-1 14% · 0-0 12% · 0-1 12% · 1-0 11%  
+🔎 **Claves**  
+• Forma: RAAL La Louviere ✅❌❌❌✅ | Antwerp ✅❌➖➖❌  
+• H2H: 2 desde 2025: 0V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: RAAL La Louviere: sin bajas; Antwerp: sin bajas  
+• Favorito de las casas: RAAL La Louviere @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.1: total +10.5 37% · RAAL La Louviere +5.5 45% · Antwerp +4.5 39%  
+Tarjetas 1.9 - 2.2: total +4.5 38% · RAAL La Louviere +2.5 28% · Antwerp +2.5 38%  
+Faltas 10.9 - 12.4: total +22.5 55% · RAAL La Louviere +11.5 41% · Antwerp +11.5 58%  
+Tiros a puerta 5.0 - 4.1: total +9.5 42% · RAAL La Louviere +5.5 39% · Antwerp +4.5 38%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp + Menos de 11.5 faltas de RAAL La Louviere → prob. 12%, cuota justa 8.18  
+🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp): cuota Unibet aprox. 4.79 (producto de piernas) · prob. 28% · ventaja +35% → 1 u en la banca de simulación  
 
 ## M'gladbach vs Ein Frankfurt — 12/12 · 18:30
 
@@ -10782,6 +10582,7 @@ Faltas 11.2 - 8.6: total +25.5 12% · Malaga +12.5 34% · Barcelona +12.5 11%
 Tiros a puerta 3.6 - 7.9: total +9.5 69% · Malaga +5.5 17% · Barcelona +4.5 86%  
 🧩 Crear apuesta: Menos de 12.5 faltas de Barcelona + Más de 4.5 tiros a puerta de Barcelona + Más de 2.5 goles → prob. 65%, cuota justa 1.55 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 12.5 faltas de Barcelona + Más de 4.5 tiros a puerta de Barcelona + Más de 2.5 goles + Menos de 5.5 córners de Malaga + Menos de 2.5 tarjetas de Barcelona → prob. 38%, cuota justa 2.61  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 2.5 tarjetas de Barcelona): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 59% · ventaja -14%  
 
 ## Oviedo vs Sociedad B — 12/12 · 18:30
 
@@ -10789,6 +10590,312 @@ Tiros a puerta 3.6 - 7.9: total +9.5 69% · Malaga +5.5 17% · Barcelona +4.5 86
 
 - ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 0.99)  
+1 48% · X 28% · 2 24%  
+1X 76% · X2 52% · 12 72%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Oviedo ✅❌❌➖❌ | Sociedad B ➖➖❌❌✅  
+• H2H: 2 desde 2021: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Oviedo: sin bajas; Sociedad B: sin bajas  
+• Favorito de las casas: Oviedo @ 1.90  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 4.1: total +9.5 60% · Oviedo +5.5 58% · Sociedad B +4.5 38%  
+Tarjetas 2.4 - 3.0: total +6.5 31% · Oviedo +2.5 44% · Sociedad B +3.5 35%  
+Faltas 11.9 - 15.8: total +27.5 50% · Oviedo +14.5 23% · Sociedad B +13.5 70%  
+Tiros a puerta 5.7 - 3.8: total +8.5 60% · Oviedo +5.5 50% · Sociedad B +3.5 52%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Oviedo + Menos de 6.5 tarjetas + Menos de 4.5 córners de Sociedad B → prob. 34%, cuota justa 2.93 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Oviedo + Menos de 6.5 tarjetas + Menos de 4.5 córners de Sociedad B + Más de 8.5 tiros a puerta → prob. 21%, cuota justa 4.84  
+
+## Malaga vs Barcelona — 12/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 3.5 córners de Barcelona** @ **1.10** (Unibet) · prob 81% vs casas 83% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.07 - 3.27)  
+1 5% · X 11% · 2 84%  
+1X 16% · X2 95% · 12 89%  
++1.5 93% · +2.5 81% · +3.5 63% · Ambos marcan 63%  
+Marcadores: 1-3 8% · 0-3 8% · 1-2 7% · 0-2 7%  
+🔎 **Claves**  
+• Forma: Malaga ❌❌❌❌❌ | Barcelona ✅✅✅✅✅  
+• H2H: 22 desde 2005: 2V-3E-17D · 2.8 goles/partido · +2.5 en 50%  
+• Bajas: Malaga: 2 fuera, 1 duda (Rafita, Julen Lobete); Barcelona: 2 fuera, 5 duda (Lamine Yamal, Roony Bardghji)  
+• Favorito de las casas: Barcelona @ 1.13  
+📐 **Estadísticas esperadas**  
+Córners 3.9 - 6.2: total +10.5 43% · Malaga +5.5 23% · Barcelona +4.5 67%  
+Tarjetas 2.5 - 1.8: total +4.5 43% · Malaga +2.5 46% · Barcelona +2.5 27%  
+Faltas 11.2 - 8.6: total +25.5 12% · Malaga +12.5 34% · Barcelona +12.5 11%  
+Tiros a puerta 3.6 - 7.9: total +9.5 69% · Malaga +5.5 17% · Barcelona +4.5 86%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Barcelona + Más de 4.5 tiros a puerta de Barcelona + Más de 2.5 goles → prob. 65%, cuota justa 1.55 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Barcelona + Más de 4.5 tiros a puerta de Barcelona + Más de 2.5 goles + Menos de 5.5 córners de Malaga + Menos de 2.5 tarjetas de Barcelona → prob. 38%, cuota justa 2.61  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 2.5 tarjetas de Barcelona): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 59% · ventaja -14%  
+
+## Malaga vs Barcelona — 12/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 4.5 córners de Barcelona** @ **3.50** (Unibet) · prob 30% vs casas 26% · ventaja +3%
+
+- ❌ Valor: ventaja +3% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.07 - 3.27)  
+1 5% · X 11% · 2 84%  
+1X 16% · X2 95% · 12 89%  
++1.5 93% · +2.5 81% · +3.5 63% · Ambos marcan 63%  
+Marcadores: 1-3 8% · 0-3 8% · 1-2 7% · 0-2 7%  
+🔎 **Claves**  
+• Forma: Malaga ❌❌❌❌❌ | Barcelona ✅✅✅✅✅  
+• H2H: 22 desde 2005: 2V-3E-17D · 2.8 goles/partido · +2.5 en 50%  
+• Bajas: Malaga: 2 fuera, 1 duda (Rafita, Julen Lobete); Barcelona: 2 fuera, 5 duda (Lamine Yamal, Roony Bardghji)  
+• Favorito de las casas: Barcelona @ 1.13  
+📐 **Estadísticas esperadas**  
+Córners 3.9 - 6.2: total +10.5 43% · Malaga +5.5 23% · Barcelona +4.5 67%  
+Tarjetas 2.5 - 1.8: total +4.5 43% · Malaga +2.5 46% · Barcelona +2.5 27%  
+Faltas 11.2 - 8.6: total +25.5 12% · Malaga +12.5 34% · Barcelona +12.5 11%  
+Tiros a puerta 3.6 - 7.9: total +9.5 69% · Malaga +5.5 17% · Barcelona +4.5 86%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Barcelona + Más de 4.5 tiros a puerta de Barcelona + Más de 2.5 goles → prob. 65%, cuota justa 1.55 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Barcelona + Más de 4.5 tiros a puerta de Barcelona + Más de 2.5 goles + Menos de 5.5 córners de Malaga + Menos de 2.5 tarjetas de Barcelona → prob. 38%, cuota justa 2.61  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 2.5 tarjetas de Barcelona): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 59% · ventaja -14%  
+
+## Malaga vs Barcelona — 12/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 6.5 córners** @ **1.10** (Unibet) · prob 84% vs casas 83% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.07 - 3.27)  
+1 5% · X 11% · 2 84%  
+1X 16% · X2 95% · 12 89%  
++1.5 93% · +2.5 81% · +3.5 63% · Ambos marcan 63%  
+Marcadores: 1-3 8% · 0-3 8% · 1-2 7% · 0-2 7%  
+🔎 **Claves**  
+• Forma: Malaga ❌❌❌❌❌ | Barcelona ✅✅✅✅✅  
+• H2H: 22 desde 2005: 2V-3E-17D · 2.8 goles/partido · +2.5 en 50%  
+• Bajas: Malaga: 2 fuera, 1 duda (Rafita, Julen Lobete); Barcelona: 2 fuera, 5 duda (Lamine Yamal, Roony Bardghji)  
+• Favorito de las casas: Barcelona @ 1.13  
+📐 **Estadísticas esperadas**  
+Córners 3.9 - 6.2: total +10.5 43% · Malaga +5.5 23% · Barcelona +4.5 67%  
+Tarjetas 2.5 - 1.8: total +4.5 43% · Malaga +2.5 46% · Barcelona +2.5 27%  
+Faltas 11.2 - 8.6: total +25.5 12% · Malaga +12.5 34% · Barcelona +12.5 11%  
+Tiros a puerta 3.6 - 7.9: total +9.5 69% · Malaga +5.5 17% · Barcelona +4.5 86%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Barcelona + Más de 4.5 tiros a puerta de Barcelona + Más de 2.5 goles → prob. 65%, cuota justa 1.55 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Barcelona + Más de 4.5 tiros a puerta de Barcelona + Más de 2.5 goles + Menos de 5.5 córners de Malaga + Menos de 2.5 tarjetas de Barcelona → prob. 38%, cuota justa 2.61  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 2.5 tarjetas de Barcelona): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 59% · ventaja -14%  
+
+## Malaga vs Barcelona — 12/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 11.5 córners** @ **1.44** (Unibet) · prob 66% vs casas 64% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.07 - 3.27)  
+1 5% · X 11% · 2 84%  
+1X 16% · X2 95% · 12 89%  
++1.5 93% · +2.5 81% · +3.5 63% · Ambos marcan 63%  
+Marcadores: 1-3 8% · 0-3 8% · 1-2 7% · 0-2 7%  
+🔎 **Claves**  
+• Forma: Malaga ❌❌❌❌❌ | Barcelona ✅✅✅✅✅  
+• H2H: 22 desde 2005: 2V-3E-17D · 2.8 goles/partido · +2.5 en 50%  
+• Bajas: Malaga: 2 fuera, 1 duda (Rafita, Julen Lobete); Barcelona: 2 fuera, 5 duda (Lamine Yamal, Roony Bardghji)  
+• Favorito de las casas: Barcelona @ 1.13  
+📐 **Estadísticas esperadas**  
+Córners 3.9 - 6.2: total +10.5 43% · Malaga +5.5 23% · Barcelona +4.5 67%  
+Tarjetas 2.5 - 1.8: total +4.5 43% · Malaga +2.5 46% · Barcelona +2.5 27%  
+Faltas 11.2 - 8.6: total +25.5 12% · Malaga +12.5 34% · Barcelona +12.5 11%  
+Tiros a puerta 3.6 - 7.9: total +9.5 69% · Malaga +5.5 17% · Barcelona +4.5 86%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Barcelona + Más de 4.5 tiros a puerta de Barcelona + Más de 2.5 goles → prob. 65%, cuota justa 1.55 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Barcelona + Más de 4.5 tiros a puerta de Barcelona + Más de 2.5 goles + Menos de 5.5 córners de Malaga + Menos de 2.5 tarjetas de Barcelona → prob. 38%, cuota justa 2.61  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 2.5 tarjetas de Barcelona): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 59% · ventaja -14%  
+
+## Malaga vs Barcelona — 12/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 4.5 córners de Malaga** @ **3.25** (Unibet) · prob 32% vs casas 28% · ventaja +4%
+
+- ❌ Valor: ventaja +4% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.07 - 3.27)  
+1 5% · X 11% · 2 84%  
+1X 16% · X2 95% · 12 89%  
++1.5 93% · +2.5 81% · +3.5 63% · Ambos marcan 63%  
+Marcadores: 1-3 8% · 0-3 8% · 1-2 7% · 0-2 7%  
+🔎 **Claves**  
+• Forma: Malaga ❌❌❌❌❌ | Barcelona ✅✅✅✅✅  
+• H2H: 22 desde 2005: 2V-3E-17D · 2.8 goles/partido · +2.5 en 50%  
+• Bajas: Malaga: 2 fuera, 1 duda (Rafita, Julen Lobete); Barcelona: 2 fuera, 5 duda (Lamine Yamal, Roony Bardghji)  
+• Favorito de las casas: Barcelona @ 1.13  
+📐 **Estadísticas esperadas**  
+Córners 3.9 - 6.2: total +10.5 43% · Malaga +5.5 23% · Barcelona +4.5 67%  
+Tarjetas 2.5 - 1.8: total +4.5 43% · Malaga +2.5 46% · Barcelona +2.5 27%  
+Faltas 11.2 - 8.6: total +25.5 12% · Malaga +12.5 34% · Barcelona +12.5 11%  
+Tiros a puerta 3.6 - 7.9: total +9.5 69% · Malaga +5.5 17% · Barcelona +4.5 86%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Barcelona + Más de 4.5 tiros a puerta de Barcelona + Más de 2.5 goles → prob. 65%, cuota justa 1.55 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Barcelona + Más de 4.5 tiros a puerta de Barcelona + Más de 2.5 goles + Menos de 5.5 córners de Malaga + Menos de 2.5 tarjetas de Barcelona → prob. 38%, cuota justa 2.61  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 2.5 tarjetas de Barcelona): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 59% · ventaja -14%  
+
+## Malaga vs Barcelona — 12/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 6.5 córners de Malaga** @ **1.06** (Unibet) · prob 87% vs casas 87% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.07 - 3.27)  
+1 5% · X 11% · 2 84%  
+1X 16% · X2 95% · 12 89%  
++1.5 93% · +2.5 81% · +3.5 63% · Ambos marcan 63%  
+Marcadores: 1-3 8% · 0-3 8% · 1-2 7% · 0-2 7%  
+🔎 **Claves**  
+• Forma: Malaga ❌❌❌❌❌ | Barcelona ✅✅✅✅✅  
+• H2H: 22 desde 2005: 2V-3E-17D · 2.8 goles/partido · +2.5 en 50%  
+• Bajas: Malaga: 2 fuera, 1 duda (Rafita, Julen Lobete); Barcelona: 2 fuera, 5 duda (Lamine Yamal, Roony Bardghji)  
+• Favorito de las casas: Barcelona @ 1.13  
+📐 **Estadísticas esperadas**  
+Córners 3.9 - 6.2: total +10.5 43% · Malaga +5.5 23% · Barcelona +4.5 67%  
+Tarjetas 2.5 - 1.8: total +4.5 43% · Malaga +2.5 46% · Barcelona +2.5 27%  
+Faltas 11.2 - 8.6: total +25.5 12% · Malaga +12.5 34% · Barcelona +12.5 11%  
+Tiros a puerta 3.6 - 7.9: total +9.5 69% · Malaga +5.5 17% · Barcelona +4.5 86%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Barcelona + Más de 4.5 tiros a puerta de Barcelona + Más de 2.5 goles → prob. 65%, cuota justa 1.55 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Barcelona + Más de 4.5 tiros a puerta de Barcelona + Más de 2.5 goles + Menos de 5.5 córners de Malaga + Menos de 2.5 tarjetas de Barcelona → prob. 38%, cuota justa 2.61  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 2.5 tarjetas de Barcelona): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 59% · ventaja -14%  
+
+## Oviedo vs Sociedad B — 12/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 3.5 córners de Sociedad B** @ **1.73** (Unibet) · prob 54% vs casas 53% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 0.99)  
+1 48% · X 28% · 2 24%  
+1X 76% · X2 52% · 12 72%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Oviedo ✅❌❌➖❌ | Sociedad B ➖➖❌❌✅  
+• H2H: 2 desde 2021: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Oviedo: sin bajas; Sociedad B: sin bajas  
+• Favorito de las casas: Oviedo @ 1.90  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 4.1: total +9.5 60% · Oviedo +5.5 58% · Sociedad B +4.5 38%  
+Tarjetas 2.4 - 3.0: total +6.5 31% · Oviedo +2.5 44% · Sociedad B +3.5 35%  
+Faltas 11.9 - 15.8: total +27.5 50% · Oviedo +14.5 23% · Sociedad B +13.5 70%  
+Tiros a puerta 5.7 - 3.8: total +8.5 60% · Oviedo +5.5 50% · Sociedad B +3.5 52%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Oviedo + Menos de 6.5 tarjetas + Menos de 4.5 córners de Sociedad B → prob. 34%, cuota justa 2.93 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Oviedo + Menos de 6.5 tarjetas + Menos de 4.5 córners de Sociedad B + Más de 8.5 tiros a puerta → prob. 21%, cuota justa 4.84  
+
+## Oviedo vs Sociedad B — 12/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 4.5 córners de Sociedad B** @ **1.45** (Unibet) · prob 62% vs casas 63% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 0.99)  
+1 48% · X 28% · 2 24%  
+1X 76% · X2 52% · 12 72%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Oviedo ✅❌❌➖❌ | Sociedad B ➖➖❌❌✅  
+• H2H: 2 desde 2021: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Oviedo: sin bajas; Sociedad B: sin bajas  
+• Favorito de las casas: Oviedo @ 1.90  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 4.1: total +9.5 60% · Oviedo +5.5 58% · Sociedad B +4.5 38%  
+Tarjetas 2.4 - 3.0: total +6.5 31% · Oviedo +2.5 44% · Sociedad B +3.5 35%  
+Faltas 11.9 - 15.8: total +27.5 50% · Oviedo +14.5 23% · Sociedad B +13.5 70%  
+Tiros a puerta 5.7 - 3.8: total +8.5 60% · Oviedo +5.5 50% · Sociedad B +3.5 52%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Oviedo + Menos de 6.5 tarjetas + Menos de 4.5 córners de Sociedad B → prob. 34%, cuota justa 2.93 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Oviedo + Menos de 6.5 tarjetas + Menos de 4.5 córners de Sociedad B + Más de 8.5 tiros a puerta → prob. 21%, cuota justa 4.84  
+
+## Oviedo vs Sociedad B — 12/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 6.5 córners de Oviedo** @ **2.33** (Unibet) · prob 42% vs casas 39% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 0.99)  
+1 48% · X 28% · 2 24%  
+1X 76% · X2 52% · 12 72%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Oviedo ✅❌❌➖❌ | Sociedad B ➖➖❌❌✅  
+• H2H: 2 desde 2021: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Oviedo: sin bajas; Sociedad B: sin bajas  
+• Favorito de las casas: Oviedo @ 1.90  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 4.1: total +9.5 60% · Oviedo +5.5 58% · Sociedad B +4.5 38%  
+Tarjetas 2.4 - 3.0: total +6.5 31% · Oviedo +2.5 44% · Sociedad B +3.5 35%  
+Faltas 11.9 - 15.8: total +27.5 50% · Oviedo +14.5 23% · Sociedad B +13.5 70%  
+Tiros a puerta 5.7 - 3.8: total +8.5 60% · Oviedo +5.5 50% · Sociedad B +3.5 52%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Oviedo + Menos de 6.5 tarjetas + Menos de 4.5 córners de Sociedad B → prob. 34%, cuota justa 2.93 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Oviedo + Menos de 6.5 tarjetas + Menos de 4.5 córners de Sociedad B + Más de 8.5 tiros a puerta → prob. 21%, cuota justa 4.84  
+
+## Oviedo vs Sociedad B — 12/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 7.5 córners de Oviedo** @ **1.28** (Unibet) · prob 68% vs casas 71% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 0.99)  
+1 48% · X 28% · 2 24%  
+1X 76% · X2 52% · 12 72%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Oviedo ✅❌❌➖❌ | Sociedad B ➖➖❌❌✅  
+• H2H: 2 desde 2021: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Oviedo: sin bajas; Sociedad B: sin bajas  
+• Favorito de las casas: Oviedo @ 1.90  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 4.1: total +9.5 60% · Oviedo +5.5 58% · Sociedad B +4.5 38%  
+Tarjetas 2.4 - 3.0: total +6.5 31% · Oviedo +2.5 44% · Sociedad B +3.5 35%  
+Faltas 11.9 - 15.8: total +27.5 50% · Oviedo +14.5 23% · Sociedad B +13.5 70%  
+Tiros a puerta 5.7 - 3.8: total +8.5 60% · Oviedo +5.5 50% · Sociedad B +3.5 52%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Oviedo + Menos de 6.5 tarjetas + Menos de 4.5 córners de Sociedad B → prob. 34%, cuota justa 2.93 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Oviedo + Menos de 6.5 tarjetas + Menos de 4.5 córners de Sociedad B + Más de 8.5 tiros a puerta → prob. 21%, cuota justa 4.84  
+
+## Oviedo vs Sociedad B — 12/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 10.5 córners** @ **2.20** (Unibet) · prob 45% vs casas 42% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 0.99)  
+1 48% · X 28% · 2 24%  
+1X 76% · X2 52% · 12 72%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Oviedo ✅❌❌➖❌ | Sociedad B ➖➖❌❌✅  
+• H2H: 2 desde 2021: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Oviedo: sin bajas; Sociedad B: sin bajas  
+• Favorito de las casas: Oviedo @ 1.90  
+📐 **Estadísticas esperadas**  
+Córners 6.5 - 4.1: total +9.5 60% · Oviedo +5.5 58% · Sociedad B +4.5 38%  
+Tarjetas 2.4 - 3.0: total +6.5 31% · Oviedo +2.5 44% · Sociedad B +3.5 35%  
+Faltas 11.9 - 15.8: total +27.5 50% · Oviedo +14.5 23% · Sociedad B +13.5 70%  
+Tiros a puerta 5.7 - 3.8: total +8.5 60% · Oviedo +5.5 50% · Sociedad B +3.5 52%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Oviedo + Menos de 6.5 tarjetas + Menos de 4.5 córners de Sociedad B → prob. 34%, cuota justa 2.93 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Oviedo + Menos de 6.5 tarjetas + Menos de 4.5 córners de Sociedad B + Más de 8.5 tiros a puerta → prob. 21%, cuota justa 4.84  
+
+## Oviedo vs Sociedad B — 12/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 11.5 córners** @ **1.34** (Unibet) · prob 65% vs casas 68% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.64 - 0.99)  
 1 48% · X 28% · 2 24%  
