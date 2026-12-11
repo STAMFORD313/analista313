@@ -1,82 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 11/12/2026 11:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## LaikingDast vs Uncle — 11/12 · 11:15
-
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Uncle** @ **2.75** (Unibet) · prob 44% vs casas 31% · ventaja +20%
-
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 99.685 partidos)  
-Goles esperados: LaikingDast 2.38 · Uncle 2.62  
-Ganador: LaikingDast 35% · empate 21% · Uncle 43%  
-Total: más de 5.5 goles 38% · menos 62%  
-Hándicap Uncle: −1.5 28% · −2.5 15%  
-🔎 **Claves**  
-• Forma: LaikingDast ➖❌➖✅➖ | Uncle ➖➖✅✅❌  
-• Partidos: LaikingDast 688 | Uncle 1137  
-• Liga: World Cup B  
-• Unibet: 1 2.60 · X 2.43 · 2 2.75 (sin margen 33%/35%/31%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.75 (+20%) · Paf España 2.75 (+20%)  
-
-## imagin vs zoyir — 11/12 · 11:18
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana imagin** @ **3.20** (Unibet) · prob 35% vs casas 28% · ventaja +11%
-
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 99.685 partidos)  
-Goles esperados: imagin 4.06 · zoyir 4.51  
-Ganador: imagin 35% · empate 15% · zoyir 50%  
-Total: más de 8.5 goles 49% · menos 51%  
-Hándicap zoyir: −1.5 36% · −2.5 24%  
-🔎 **Claves**  
-• Forma: imagin ✅✅❌✅❌ | zoyir ✅✅➖✅✅  
-• Partidos: imagin 650 | zoyir 931  
-• Liga: Champions League A 2x6  
-• Unibet: 1 3.20 · X 5.10 · 2 1.60 (sin margen 28%/17%/55%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.20 (+11%) · Paf España 3.20 (+11%)  
-
-## Smetana vs spirtes — 11/12 · 11:20
-
-👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Gana Smetana** @ **1.52** (Unibet) · prob 71% vs casas 57% · ventaja +8%
-
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 99.702 partidos)  
-Goles esperados: Smetana 4.70 · spirtes 2.57  
-Ganador: Smetana 71% · empate 13% · spirtes 16%  
-Total: más de 7.5 goles 44% · menos 56%  
-Hándicap Smetana: −1.5 59% · −2.5 44%  
-🔎 **Claves**  
-• Forma: Smetana ✅❌❌✅✅ | spirtes ❌✅✅❌✅  
-• Partidos: Smetana 1827 | spirtes 1739  
-• Liga: EFL Championship  
-• Unibet: 1 1.52 · X 6.00 · 2 3.05 (sin margen 57%/14%/28%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.52 (+8%) · Paf España 1.52 (+8%)  
-
-## Dov1n vs Lx7ss — 11/12 · 11:24
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Dov1n** @ **2.23** (Unibet) · prob 48% vs casas 39% · ventaja +8%
-
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 99.702 partidos)  
-Goles esperados: Dov1n 3.62 · Lx7ss 3.25  
-Ganador: Dov1n 48% · empate 18% · Lx7ss 34%  
-Total: más de 6.5 goles 53% · menos 47%  
-Hándicap Dov1n: −1.5 33% · −2.5 20%  
-🔎 **Claves**  
-• Forma: Dov1n ➖❌➖❌✅ | Lx7ss ✅✅➖❌❌  
-• Partidos: Dov1n 1462 | Lx7ss 1496  
-• Liga: World Cup A  
-• Unibet: 1 2.23 · X 5.00 · 2 2.02 (sin margen 39%/17%/43%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.23 (+8%) · Paf España 2.23 (+8%)  
+Actualizado 11/12/2026 11:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## imagin vs Frantsuz — 11/12 · 11:54
 
@@ -96,4 +20,61 @@ Hándicap Frantsuz: −1.5 33% · −2.5 22%
 • Liga: Champions League A 2x6  
 • Unibet: 1 3.00 · X 5.75 · 2 1.55 (sin margen 29%/15%/56%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 3.00 (+15%) · Paf España 3.00 (+15%)  
+
+## Artrom vs dm1trena — 11/12 · 12:18
+
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana dm1trena** @ **2.14** (Unibet) · prob 50% vs casas 40% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 99.727 partidos)  
+Goles esperados: Artrom 1.87 · dm1trena 2.42  
+Ganador: Artrom 28% · empate 23% · dm1trena 49%  
+Total: más de 4.5 goles 43% · menos 57%  
+Hándicap dm1trena: −1.5 31% · −2.5 17%  
+🔎 **Claves**  
+• Forma: Artrom ➖➖❌➖➖ | dm1trena ➖➖➖➖✅  
+• Partidos: Artrom 857 | dm1trena 1499  
+• Liga: Bundesliga  
+• Unibet: 1 3.60 · X 2.45 · 2 2.14 (sin margen 24%/35%/41%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.14 (+6%) · Paf España 2.14 (+6%)  
+
+## Int1liGenT vs Rodja — 11/12 · 12:24
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Empate** @ **5.75** (Unibet) · prob 21% vs casas 15% · ventaja +18%
+
+- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 99.727 partidos)  
+Goles esperados: Int1liGenT 2.66 · Rodja 2.68  
+Ganador: Int1liGenT 40% · empate 21% · Rodja 40%  
+Total: más de 5.5 goles 44% · menos 56%  
+Hándicap Rodja: −1.5 25% · −2.5 14%  
+🔎 **Claves**  
+• Forma: Int1liGenT ✅✅➖✅✅ | Rodja ❌❌✅❌❌  
+• Partidos: Int1liGenT 547 | Rodja 1375  
+• Liga: World Cup A  
+• Unibet: 1 1.92 · X 5.75 · 2 2.25 (sin margen 46%/15%/39%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.75 (+18%) · Paf España 5.75 (+18%)  
+
+## Lx7ss vs Dov1n — 11/12 · 12:24
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Dov1n** @ **2.28** (Unibet) · prob 46% vs casas 38% · ventaja +5%
+
+- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 99.727 partidos)  
+Goles esperados: Lx7ss 3.35 · Dov1n 3.59  
+Ganador: Lx7ss 36% · empate 18% · Dov1n 46%  
+Total: más de 6.5 goles 54% · menos 46%  
+Hándicap Dov1n: −1.5 31% · −2.5 19%  
+🔎 **Claves**  
+• Forma: Lx7ss ➖❌❌✅✅ | Dov1n ➖❌✅❌❌  
+• Partidos: Lx7ss 1498 | Dov1n 1464  
+• Liga: World Cup A  
+• Unibet: 1 1.95 · X 5.30 · 2 2.28 (sin margen 45%/17%/38%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.28 (+5%) · Paf España 2.28 (+5%)  
 
