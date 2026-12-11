@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 11/12/2026 10:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 11/12/2026 10:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Wisla Plock vs Rakow — 11/12 · 18:00
 
