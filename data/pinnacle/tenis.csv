@@ -10626,19 +10626,25 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1642029266,2026-12-11 18:18:15+00:00,ITF Men Lima - QF,Gabriele Crivellaro,James Connel,moneyline,,1.4444,2.82,,,,2026-12-11 18:15:42.368026+00:00
 1642029266,2026-12-11 18:18:15+00:00,ITF Men Lima - QF,Gabriele Crivellaro,James Connel,spread,-1.5,2.06,1.7812,,,,2026-12-11 18:15:42.368026+00:00
 1642029266,2026-12-11 18:18:15+00:00,ITF Men Lima - QF,Gabriele Crivellaro,James Connel,total,2.5,,,,2.73,1.4673,2026-12-11 18:15:42.368026+00:00
-1642023135,2026-12-11 20:00:00+00:00,ITF Men San Diego - QF,Ryan Seggerman,Joaquim Almeida,moneyline,,1.1946,4.75,,,,2026-12-11 18:45:32.492659+00:00
-1642023135,2026-12-11 20:00:00+00:00,ITF Men San Diego - QF,Ryan Seggerman,Joaquim Almeida,spread,-1.5,1.6536,2.26,,,,2026-12-11 18:45:32.492659+00:00
-1642023135,2026-12-11 20:00:00+00:00,ITF Men San Diego - QF,Ryan Seggerman,Joaquim Almeida,total,2.5,,,,2.94,1.4132,2026-12-11 18:45:32.492659+00:00
-1642033852,2026-12-11 20:00:00+00:00,ITF Men San Diego - QF,Vincent Marysko,Manvydas Balciunas,moneyline,,1.9346,1.885,,,,2026-12-11 18:45:32.492659+00:00
-1642033852,2026-12-11 20:00:00+00:00,ITF Men San Diego - QF,Vincent Marysko,Manvydas Balciunas,spread,1.5,1.4255,2.89,,,,2026-12-11 18:45:32.492659+00:00
-1642033852,2026-12-11 20:00:00+00:00,ITF Men San Diego - QF,Vincent Marysko,Manvydas Balciunas,total,2.5,,,,2.54,1.5319,2026-12-11 18:45:32.492659+00:00
-1641978863,2026-12-11 20:00:00+00:00,Next Generation ATP Finals - Round Robin,Darwin Blanch,Joel Josef Schwaerzler,moneyline,,1.6211,2.43,,,,2026-12-11 18:45:32.492659+00:00
-1641978863,2026-12-11 20:00:00+00:00,Next Generation ATP Finals - Round Robin,Darwin Blanch,Joel Josef Schwaerzler,spread,-1.5,2.1,1.7937,,,,2026-12-11 18:45:32.492659+00:00
-1641978863,2026-12-11 20:00:00+00:00,Next Generation ATP Finals - Round Robin,Darwin Blanch,Joel Josef Schwaerzler,total,3.5,,,,1.578,2.5,2026-12-11 18:45:32.492659+00:00
-1642041603,2026-12-12 04:00:00+00:00,ATP Challenger Nonthaburi - SF,Maximus Jones,Max Purcell,moneyline,,3.5,1.3279,,,,2026-12-11 18:45:32.492659+00:00
-1642041603,2026-12-12 04:00:00+00:00,ATP Challenger Nonthaburi - SF,Maximus Jones,Max Purcell,spread,1.5,1.9524,1.9009,,,,2026-12-11 18:45:32.492659+00:00
-1642041603,2026-12-12 04:00:00+00:00,ATP Challenger Nonthaburi - SF,Maximus Jones,Max Purcell,total,2.5,,,,2.74,1.4854,2026-12-11 18:45:32.492659+00:00
-1641978858,2026-12-11 19:00:00+00:00,ATP Challenger Rio de Janeiro - QF,Leonardo Storck Franca,Joaquin Rodriguez,moneyline,,2.72,1.5,,,,2026-12-11 18:45:32.492659+00:00
-1642033896,2026-12-12 02:00:00+00:00,ATP Challenger Nonthaburi - SF,Matthew Dellavedova,Casey Hoole,moneyline,,1.7092,2.21,,,,2026-12-11 18:45:32.492659+00:00
-1642033896,2026-12-12 02:00:00+00:00,ATP Challenger Nonthaburi - SF,Matthew Dellavedova,Casey Hoole,spread,-1.5,2.66,1.5102,,,,2026-12-11 18:45:32.492659+00:00
-1642033896,2026-12-12 02:00:00+00:00,ATP Challenger Nonthaburi - SF,Matthew Dellavedova,Casey Hoole,total,2.5,,,,2.47,1.578,2026-12-11 18:45:32.492659+00:00
+1642041603,2026-12-12 04:00:00+00:00,ATP Challenger Nonthaburi - SF,Maximus Jones,Max Purcell,moneyline,,3.5,1.3279,,,,2026-12-11 19:16:23.749977+00:00
+1642041603,2026-12-12 04:00:00+00:00,ATP Challenger Nonthaburi - SF,Maximus Jones,Max Purcell,spread,1.5,1.9524,1.9009,,,,2026-12-11 19:16:23.749977+00:00
+1642041603,2026-12-12 04:00:00+00:00,ATP Challenger Nonthaburi - SF,Maximus Jones,Max Purcell,total,2.5,,,,2.74,1.4854,2026-12-11 19:16:23.749977+00:00
+1642023135,2026-12-11 20:00:00+00:00,ITF Men San Diego - QF,Ryan Seggerman,Joaquim Almeida,moneyline,,1.1946,4.75,,,,2026-12-11 19:16:23.749977+00:00
+1642023135,2026-12-11 20:00:00+00:00,ITF Men San Diego - QF,Ryan Seggerman,Joaquim Almeida,spread,-1.5,1.6536,2.26,,,,2026-12-11 19:16:23.749977+00:00
+1642023135,2026-12-11 20:00:00+00:00,ITF Men San Diego - QF,Ryan Seggerman,Joaquim Almeida,total,2.5,,,,2.94,1.4132,2026-12-11 19:16:23.749977+00:00
+1642029349,2026-12-12 02:00:00+00:00,ITF Men Singapore - SF,Pierre Yves Bailly,Kosuke Ogura,moneyline,,1.1264,5.69,,,,2026-12-11 19:16:23.749977+00:00
+1642029349,2026-12-12 02:00:00+00:00,ITF Men Singapore - SF,Pierre Yves Bailly,Kosuke Ogura,spread,-1.5,1.431,2.72,,,,2026-12-11 19:16:23.749977+00:00
+1642029349,2026-12-12 02:00:00+00:00,ITF Men Singapore - SF,Pierre Yves Bailly,Kosuke Ogura,total,2.5,,,,3.44,1.2899,2026-12-11 19:16:23.749977+00:00
+1642033852,2026-12-11 20:00:00+00:00,ITF Men San Diego - QF,Vincent Marysko,Manvydas Balciunas,moneyline,,1.9346,1.885,,,,2026-12-11 19:16:23.749977+00:00
+1642033852,2026-12-11 20:00:00+00:00,ITF Men San Diego - QF,Vincent Marysko,Manvydas Balciunas,spread,1.5,1.4255,2.89,,,,2026-12-11 19:16:23.749977+00:00
+1642033852,2026-12-11 20:00:00+00:00,ITF Men San Diego - QF,Vincent Marysko,Manvydas Balciunas,total,2.5,,,,2.54,1.5319,2026-12-11 19:16:23.749977+00:00
+1641978863,2026-12-11 20:00:00+00:00,Next Generation ATP Finals - Round Robin,Darwin Blanch,Joel Josef Schwaerzler,moneyline,,1.6211,2.43,,,,2026-12-11 19:16:23.749977+00:00
+1641978863,2026-12-11 20:00:00+00:00,Next Generation ATP Finals - Round Robin,Darwin Blanch,Joel Josef Schwaerzler,spread,-1.5,2.1,1.7937,,,,2026-12-11 19:16:23.749977+00:00
+1641978863,2026-12-11 20:00:00+00:00,Next Generation ATP Finals - Round Robin,Darwin Blanch,Joel Josef Schwaerzler,total,3.5,,,,1.578,2.5,2026-12-11 19:16:23.749977+00:00
+1642033896,2026-12-12 02:00:00+00:00,ATP Challenger Nonthaburi - SF,Matthew Dellavedova,Casey Hoole,moneyline,,1.7092,2.21,,,,2026-12-11 19:16:23.749977+00:00
+1642033896,2026-12-12 02:00:00+00:00,ATP Challenger Nonthaburi - SF,Matthew Dellavedova,Casey Hoole,spread,-1.5,2.66,1.5102,,,,2026-12-11 19:16:23.749977+00:00
+1642033896,2026-12-12 02:00:00+00:00,ATP Challenger Nonthaburi - SF,Matthew Dellavedova,Casey Hoole,total,2.5,,,,2.47,1.578,2026-12-11 19:16:23.749977+00:00
+1642033919,2026-12-12 02:00:00+00:00,ITF Men Singapore - SF,Arthur Weber,Chan-Yeong Oh,moneyline,,1.1779,4.62,,,,2026-12-11 19:16:23.749977+00:00
+1642033919,2026-12-12 02:00:00+00:00,ITF Men Singapore - SF,Arthur Weber,Chan-Yeong Oh,spread,-1.5,1.5263,2.44,,,,2026-12-11 19:16:23.749977+00:00
+1642033919,2026-12-12 02:00:00+00:00,ITF Men Singapore - SF,Arthur Weber,Chan-Yeong Oh,total,2.5,,,,3.26,1.3175,2026-12-11 19:16:23.749977+00:00
+1641978858,2026-12-11 20:00:00+00:00,ATP Challenger Rio de Janeiro - QF,Leonardo Storck Franca,Joaquin Rodriguez,moneyline,,2.7,1.5076,,,,2026-12-11 19:16:23.749977+00:00
