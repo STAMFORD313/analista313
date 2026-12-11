@@ -1,61 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 11/12/2026 05:43 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 11/12/2026 06:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Hyper vs Ganger_29 — 11/12 · 05:44
+## zoyir vs imagin — 11/12 · 06:18
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Hyper** @ **2.43** (Unibet) · prob 49% vs casas 36% · ventaja +19%
+👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana imagin** @ **3.65** (Unibet) · prob 34% vs casas 24% · ventaja +24%
 
-- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 99.421 partidos)  
-Goles esperados: Hyper 3.77 · Ganger_29 3.31  
-Ganador: Hyper 49% · empate 17% · Ganger_29 34%  
-Total: más de 7.5 goles 41% · menos 59%  
-Hándicap Hyper: −1.5 34% · −2.5 22%  
+📊 **Escenarios** (Poisson por jugador, 99.443 partidos)  
+Goles esperados: zoyir 4.41 · imagin 3.97  
+Ganador: zoyir 50% · empate 16% · imagin 34%  
+Total: más de 8.5 goles 46% · menos 54%  
+Hándicap zoyir: −1.5 35% · −2.5 23%  
 🔎 **Claves**  
-• Forma: Hyper ➖✅✅✅✅ | Ganger_29 ❌❌❌✅❌  
-• Partidos: Hyper 1028 | Ganger_29 1424  
-• Liga: Champions League B  
-• Unibet: 1 2.43 · X 4.75 · 2 1.92 (sin margen 36%/18%/46%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.43 (+19%) · Paf España 2.43 (+19%)  
+• Forma: zoyir ❌✅➖➖➖ | imagin ✅✅➖➖✅  
+• Partidos: zoyir 920 | imagin 639  
+• Liga: Premier League 2x6  
+• Unibet: 1 1.44 · X 5.40 · 2 3.65 (sin margen 60%/16%/24%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.65 (+24%) · Paf España 3.65 (+24%)  
 
-## w1nkos vs Maxa — 11/12 · 05:44
+## OG vs hotShot — 11/12 · 06:38
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Maxa** @ **2.16** (Unibet) · prob 52% vs casas 40% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana OG** @ **3.85** (Unibet) · prob 33% vs casas 23% · ventaja +26%
 
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +26% (mín. 15% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 99.421 partidos)  
-Goles esperados: w1nkos 3.33 · Maxa 4.04  
-Ganador: w1nkos 32% · empate 17% · Maxa 51%  
-Total: más de 7.5 goles 46% · menos 54%  
-Hándicap Maxa: −1.5 38% · −2.5 25%  
+📊 **Escenarios** (Poisson por jugador, 99.443 partidos)  
+Goles esperados: OG 2.40 · hotShot 2.64  
+Ganador: OG 33% · empate 21% · hotShot 46%  
+Total: más de 5.5 goles 39% · menos 61%  
+Hándicap hotShot: −1.5 28% · −2.5 15%  
 🔎 **Claves**  
-• Forma: w1nkos ➖➖❌❌❌ | Maxa ❌❌➖✅❌  
-• Partidos: w1nkos 1685 | Maxa 1332  
-• Liga: Champions League B  
-• Unibet: 1 2.33 · X 3.85 · 2 2.16 (sin margen 37%/23%/40%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.16 (+11%) · Paf España 2.16 (+11%)  
-
-## Kray vs R0ge — 11/12 · 05:50
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana R0ge** @ **3.65** (Unibet) · prob 29% vs casas 24% · ventaja +5%
-
-- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 99.421 partidos)  
-Goles esperados: Kray 2.76 · R0ge 2.18  
-Ganador: Kray 50% · empate 21% · R0ge 29%  
-Total: más de 4.5 goles 55% · menos 45%  
-Hándicap Kray: −1.5 33% · −2.5 19%  
-🔎 **Claves**  
-• Forma: Kray ❌✅❌❌❌ | R0ge ❌❌❌❌❌  
-• Partidos: Kray 996 | R0ge 888  
+• Forma: OG ❌✅✅✅✅ | hotShot ➖✅✅❌✅  
+• Partidos: OG 932 | hotShot 962  
 • Liga: Serie A  
-• Unibet: 1 1.90 · X 2.88 · 2 3.65 (sin margen 46%/30%/24%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.65 (+5%) · Paf España 3.65 (+5%)  
+• Unibet: 1 3.85 · X 3.05 · 2 1.79 (sin margen 23%/29%/49%) · ventaja +26%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.85 (+26%) · Paf España 3.85 (+26%)  
 
