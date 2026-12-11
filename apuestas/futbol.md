@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 11/12/2026 17:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 11/12/2026 17:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Wisla Plock vs Rakow — 11/12 · 18:00
 
@@ -9982,6 +9982,7 @@ Faltas 8.9 - 10.8: total +24.5 16% · Paris SG +12.5 13% · Paris FC +12.5 30%
 Tiros a puerta 7.1 - 3.1: total +9.5 56% · Paris SG +5.5 68% · Paris FC +4.5 22%  
 🧩 Crear apuesta: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC → prob. 58%, cuota justa 1.73 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC → prob. 47%, cuota justa 2.14  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC): cuota Unibet aprox. 1.57 (producto de piernas) · prob. 63% · ventaja -0%  
 
 ## Cesena vs Palermo — 12/12 · 17:15
 
@@ -9989,6 +9990,312 @@ Tiros a puerta 7.1 - 3.1: total +9.5 56% · Paris SG +5.5 68% · Paris FC +4.5 2
 
 - ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.46 - 1.55)  
+1 25% · X 28% · 2 46%  
+1X 54% · X2 75% · 12 72%  
++1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 61%  
+Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Cesena ✅✅➖❌❌ | Palermo ❌✅✅➖➖  
+• H2H: 14 desde 2010: 2V-8E-4D · 1.9 goles/partido · +2.5 en 43%  
+• Bajas: Cesena: 1 fuera, 0 duda (Jonathan Klinsmann); Palermo: 1 fuera, 5 duda (D. Toerset Johnsen)  
+• Favorito de las casas: Palermo @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.6: total +9.5 48% · Cesena +5.5 38% · Palermo +4.5 46%  
+Tarjetas 2.3 - 1.9: total +4.5 40% · Cesena +2.5 39% · Palermo +2.5 30%  
+Faltas 12.5 - 10.7: total +26.5 26% · Cesena +13.5 38% · Palermo +13.5 20%  
+Tiros a puerta 4.4 - 4.9: total +9.5 46% · Cesena +5.5 29% · Palermo +4.5 53%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo + Menos de 5.5 córners de Cesena + Más de 2.5 goles → prob. 15%, cuota justa 6.58  
+
+## Paris SG vs Paris FC — 12/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 8.5 córners de Paris SG** @ **3.75** (Unibet) · prob 28% vs casas 24% · ventaja +5%
+
+- ❌ Valor: ventaja +5% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.79 - 0.78)  
+1 65% · X 22% · 2 13%  
+1X 87% · X2 35% · 12 78%  
++1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 46%  
+Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Paris SG ✅✅✅✅✅ | Paris FC ✅✅✅❌➖  
+• H2H: 2 desde 2026: 1V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
+• Bajas: Paris SG: 3 fuera, 2 duda (Desire Doue, Senny Mayulu, K. Kvaratskhelia); Paris FC: 2 fuera, 0 duda (Mamadou Mbow, Nhoa Sangui)  
+• Favorito de las casas: Paris SG @ 1.47  
+📐 **Estadísticas esperadas**  
+Córners 7.2 - 3.1: total +10.5 45% · Paris SG +5.5 65% · Paris FC +4.5 22%  
+Tarjetas 1.4 - 2.0: total +4.5 26% · Paris SG +2.5 17% · Paris FC +2.5 32%  
+Faltas 8.9 - 10.8: total +24.5 16% · Paris SG +12.5 13% · Paris FC +12.5 30%  
+Tiros a puerta 7.1 - 3.1: total +9.5 56% · Paris SG +5.5 68% · Paris FC +4.5 22%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC → prob. 58%, cuota justa 1.73 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC → prob. 47%, cuota justa 2.14  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC): cuota Unibet aprox. 1.57 (producto de piernas) · prob. 63% · ventaja -0%  
+
+## Paris SG vs Paris FC — 12/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 10.5 córners de Paris SG** @ **1.05** (Unibet) · prob 85% vs casas 86% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.79 - 0.78)  
+1 65% · X 22% · 2 13%  
+1X 87% · X2 35% · 12 78%  
++1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 46%  
+Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Paris SG ✅✅✅✅✅ | Paris FC ✅✅✅❌➖  
+• H2H: 2 desde 2026: 1V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
+• Bajas: Paris SG: 3 fuera, 2 duda (Desire Doue, Senny Mayulu, K. Kvaratskhelia); Paris FC: 2 fuera, 0 duda (Mamadou Mbow, Nhoa Sangui)  
+• Favorito de las casas: Paris SG @ 1.47  
+📐 **Estadísticas esperadas**  
+Córners 7.2 - 3.1: total +10.5 45% · Paris SG +5.5 65% · Paris FC +4.5 22%  
+Tarjetas 1.4 - 2.0: total +4.5 26% · Paris SG +2.5 17% · Paris FC +2.5 32%  
+Faltas 8.9 - 10.8: total +24.5 16% · Paris SG +12.5 13% · Paris FC +12.5 30%  
+Tiros a puerta 7.1 - 3.1: total +9.5 56% · Paris SG +5.5 68% · Paris FC +4.5 22%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC → prob. 58%, cuota justa 1.73 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC → prob. 47%, cuota justa 2.14  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC): cuota Unibet aprox. 1.57 (producto de piernas) · prob. 63% · ventaja -0%  
+
+## Paris SG vs Paris FC — 12/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 1.5 córners de Paris FC** @ **1.21** (Unibet) · prob 76% vs casas 75% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.79 - 0.78)  
+1 65% · X 22% · 2 13%  
+1X 87% · X2 35% · 12 78%  
++1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 46%  
+Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Paris SG ✅✅✅✅✅ | Paris FC ✅✅✅❌➖  
+• H2H: 2 desde 2026: 1V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
+• Bajas: Paris SG: 3 fuera, 2 duda (Desire Doue, Senny Mayulu, K. Kvaratskhelia); Paris FC: 2 fuera, 0 duda (Mamadou Mbow, Nhoa Sangui)  
+• Favorito de las casas: Paris SG @ 1.47  
+📐 **Estadísticas esperadas**  
+Córners 7.2 - 3.1: total +10.5 45% · Paris SG +5.5 65% · Paris FC +4.5 22%  
+Tarjetas 1.4 - 2.0: total +4.5 26% · Paris SG +2.5 17% · Paris FC +2.5 32%  
+Faltas 8.9 - 10.8: total +24.5 16% · Paris SG +12.5 13% · Paris FC +12.5 30%  
+Tiros a puerta 7.1 - 3.1: total +9.5 56% · Paris SG +5.5 68% · Paris FC +4.5 22%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC → prob. 58%, cuota justa 1.73 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC → prob. 47%, cuota justa 2.14  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC): cuota Unibet aprox. 1.57 (producto de piernas) · prob. 63% · ventaja -0%  
+
+## Paris SG vs Paris FC — 12/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 5.5 córners de Paris FC** @ **1.09** (Unibet) · prob 86% vs casas 84% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.79 - 0.78)  
+1 65% · X 22% · 2 13%  
+1X 87% · X2 35% · 12 78%  
++1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 46%  
+Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Paris SG ✅✅✅✅✅ | Paris FC ✅✅✅❌➖  
+• H2H: 2 desde 2026: 1V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
+• Bajas: Paris SG: 3 fuera, 2 duda (Desire Doue, Senny Mayulu, K. Kvaratskhelia); Paris FC: 2 fuera, 0 duda (Mamadou Mbow, Nhoa Sangui)  
+• Favorito de las casas: Paris SG @ 1.47  
+📐 **Estadísticas esperadas**  
+Córners 7.2 - 3.1: total +10.5 45% · Paris SG +5.5 65% · Paris FC +4.5 22%  
+Tarjetas 1.4 - 2.0: total +4.5 26% · Paris SG +2.5 17% · Paris FC +2.5 32%  
+Faltas 8.9 - 10.8: total +24.5 16% · Paris SG +12.5 13% · Paris FC +12.5 30%  
+Tiros a puerta 7.1 - 3.1: total +9.5 56% · Paris SG +5.5 68% · Paris FC +4.5 22%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC → prob. 58%, cuota justa 1.73 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC → prob. 47%, cuota justa 2.14  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC): cuota Unibet aprox. 1.57 (producto de piernas) · prob. 63% · ventaja -0%  
+
+## Paris SG vs Paris FC — 12/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 10.5 córners** @ **2.55** (Unibet) · prob 40% vs casas 36% · ventaja +3%
+
+- ❌ Valor: ventaja +3% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.79 - 0.78)  
+1 65% · X 22% · 2 13%  
+1X 87% · X2 35% · 12 78%  
++1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 46%  
+Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Paris SG ✅✅✅✅✅ | Paris FC ✅✅✅❌➖  
+• H2H: 2 desde 2026: 1V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
+• Bajas: Paris SG: 3 fuera, 2 duda (Desire Doue, Senny Mayulu, K. Kvaratskhelia); Paris FC: 2 fuera, 0 duda (Mamadou Mbow, Nhoa Sangui)  
+• Favorito de las casas: Paris SG @ 1.47  
+📐 **Estadísticas esperadas**  
+Córners 7.2 - 3.1: total +10.5 45% · Paris SG +5.5 65% · Paris FC +4.5 22%  
+Tarjetas 1.4 - 2.0: total +4.5 26% · Paris SG +2.5 17% · Paris FC +2.5 32%  
+Faltas 8.9 - 10.8: total +24.5 16% · Paris SG +12.5 13% · Paris FC +12.5 30%  
+Tiros a puerta 7.1 - 3.1: total +9.5 56% · Paris SG +5.5 68% · Paris FC +4.5 22%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC → prob. 58%, cuota justa 1.73 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC → prob. 47%, cuota justa 2.14  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC): cuota Unibet aprox. 1.57 (producto de piernas) · prob. 63% · ventaja -0%  
+
+## Paris SG vs Paris FC — 12/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 12.5 córners** @ **1.15** (Unibet) · prob 78% vs casas 80% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.79 - 0.78)  
+1 65% · X 22% · 2 13%  
+1X 87% · X2 35% · 12 78%  
++1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 46%  
+Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Paris SG ✅✅✅✅✅ | Paris FC ✅✅✅❌➖  
+• H2H: 2 desde 2026: 1V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
+• Bajas: Paris SG: 3 fuera, 2 duda (Desire Doue, Senny Mayulu, K. Kvaratskhelia); Paris FC: 2 fuera, 0 duda (Mamadou Mbow, Nhoa Sangui)  
+• Favorito de las casas: Paris SG @ 1.47  
+📐 **Estadísticas esperadas**  
+Córners 7.2 - 3.1: total +10.5 45% · Paris SG +5.5 65% · Paris FC +4.5 22%  
+Tarjetas 1.4 - 2.0: total +4.5 26% · Paris SG +2.5 17% · Paris FC +2.5 32%  
+Faltas 8.9 - 10.8: total +24.5 16% · Paris SG +12.5 13% · Paris FC +12.5 30%  
+Tiros a puerta 7.1 - 3.1: total +9.5 56% · Paris SG +5.5 68% · Paris FC +4.5 22%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC → prob. 58%, cuota justa 1.73 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC → prob. 47%, cuota justa 2.14  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC): cuota Unibet aprox. 1.57 (producto de piernas) · prob. 63% · ventaja -0%  
+
+## Cesena vs Palermo — 12/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Más de 9.5 córners** @ **1.68** (Unibet) · prob 51% vs casas 54% · ventaja -15%
+
+- ❌ Valor: ventaja -15% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.46 - 1.55)  
+1 25% · X 28% · 2 46%  
+1X 54% · X2 75% · 12 72%  
++1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 61%  
+Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Cesena ✅✅➖❌❌ | Palermo ❌✅✅➖➖  
+• H2H: 14 desde 2010: 2V-8E-4D · 1.9 goles/partido · +2.5 en 43%  
+• Bajas: Cesena: 1 fuera, 0 duda (Jonathan Klinsmann); Palermo: 1 fuera, 5 duda (D. Toerset Johnsen)  
+• Favorito de las casas: Palermo @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.6: total +9.5 48% · Cesena +5.5 38% · Palermo +4.5 46%  
+Tarjetas 2.3 - 1.9: total +4.5 40% · Cesena +2.5 39% · Palermo +2.5 30%  
+Faltas 12.5 - 10.7: total +26.5 26% · Cesena +13.5 38% · Palermo +13.5 20%  
+Tiros a puerta 4.4 - 4.9: total +9.5 46% · Cesena +5.5 29% · Palermo +4.5 53%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo + Menos de 5.5 córners de Cesena + Más de 2.5 goles → prob. 15%, cuota justa 6.58  
+
+## Cesena vs Palermo — 12/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 11.5 córners** @ **1.37** (Unibet) · prob 70% vs casas 66% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.46 - 1.55)  
+1 25% · X 28% · 2 46%  
+1X 54% · X2 75% · 12 72%  
++1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 61%  
+Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Cesena ✅✅➖❌❌ | Palermo ❌✅✅➖➖  
+• H2H: 14 desde 2010: 2V-8E-4D · 1.9 goles/partido · +2.5 en 43%  
+• Bajas: Cesena: 1 fuera, 0 duda (Jonathan Klinsmann); Palermo: 1 fuera, 5 duda (D. Toerset Johnsen)  
+• Favorito de las casas: Palermo @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.6: total +9.5 48% · Cesena +5.5 38% · Palermo +4.5 46%  
+Tarjetas 2.3 - 1.9: total +4.5 40% · Cesena +2.5 39% · Palermo +2.5 30%  
+Faltas 12.5 - 10.7: total +26.5 26% · Cesena +13.5 38% · Palermo +13.5 20%  
+Tiros a puerta 4.4 - 4.9: total +9.5 46% · Cesena +5.5 29% · Palermo +4.5 53%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo + Menos de 5.5 córners de Cesena + Más de 2.5 goles → prob. 15%, cuota justa 6.58  
+
+## Cesena vs Palermo — 12/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Palermo** @ **1.60** (Unibet) · prob 51% vs casas 56% · ventaja -18%
+
+- ❌ Valor: ventaja -18% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.46 - 1.55)  
+1 25% · X 28% · 2 46%  
+1X 54% · X2 75% · 12 72%  
++1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 61%  
+Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Cesena ✅✅➖❌❌ | Palermo ❌✅✅➖➖  
+• H2H: 14 desde 2010: 2V-8E-4D · 1.9 goles/partido · +2.5 en 43%  
+• Bajas: Cesena: 1 fuera, 0 duda (Jonathan Klinsmann); Palermo: 1 fuera, 5 duda (D. Toerset Johnsen)  
+• Favorito de las casas: Palermo @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.6: total +9.5 48% · Cesena +5.5 38% · Palermo +4.5 46%  
+Tarjetas 2.3 - 1.9: total +4.5 40% · Cesena +2.5 39% · Palermo +2.5 30%  
+Faltas 12.5 - 10.7: total +26.5 26% · Cesena +13.5 38% · Palermo +13.5 20%  
+Tiros a puerta 4.4 - 4.9: total +9.5 46% · Cesena +5.5 29% · Palermo +4.5 53%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo + Menos de 5.5 córners de Cesena + Más de 2.5 goles → prob. 15%, cuota justa 6.58  
+
+## Cesena vs Palermo — 12/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Palermo** @ **2.04** (Unibet) · prob 49% vs casas 44% · ventaja -0%
+
+- ❌ Valor: ventaja -0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.46 - 1.55)  
+1 25% · X 28% · 2 46%  
+1X 54% · X2 75% · 12 72%  
++1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 61%  
+Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Cesena ✅✅➖❌❌ | Palermo ❌✅✅➖➖  
+• H2H: 14 desde 2010: 2V-8E-4D · 1.9 goles/partido · +2.5 en 43%  
+• Bajas: Cesena: 1 fuera, 0 duda (Jonathan Klinsmann); Palermo: 1 fuera, 5 duda (D. Toerset Johnsen)  
+• Favorito de las casas: Palermo @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.6: total +9.5 48% · Cesena +5.5 38% · Palermo +4.5 46%  
+Tarjetas 2.3 - 1.9: total +4.5 40% · Cesena +2.5 39% · Palermo +2.5 30%  
+Faltas 12.5 - 10.7: total +26.5 26% · Cesena +13.5 38% · Palermo +13.5 20%  
+Tiros a puerta 4.4 - 4.9: total +9.5 46% · Cesena +5.5 29% · Palermo +4.5 53%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo + Menos de 5.5 córners de Cesena + Más de 2.5 goles → prob. 15%, cuota justa 6.58  
+
+## Cesena vs Palermo — 12/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Cesena** @ **1.86** (Unibet) · prob 50% vs casas 48% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.46 - 1.55)  
+1 25% · X 28% · 2 46%  
+1X 54% · X2 75% · 12 72%  
++1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 61%  
+Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Cesena ✅✅➖❌❌ | Palermo ❌✅✅➖➖  
+• H2H: 14 desde 2010: 2V-8E-4D · 1.9 goles/partido · +2.5 en 43%  
+• Bajas: Cesena: 1 fuera, 0 duda (Jonathan Klinsmann); Palermo: 1 fuera, 5 duda (D. Toerset Johnsen)  
+• Favorito de las casas: Palermo @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.6: total +9.5 48% · Cesena +5.5 38% · Palermo +4.5 46%  
+Tarjetas 2.3 - 1.9: total +4.5 40% · Cesena +2.5 39% · Palermo +2.5 30%  
+Faltas 12.5 - 10.7: total +26.5 26% · Cesena +13.5 38% · Palermo +13.5 20%  
+Tiros a puerta 4.4 - 4.9: total +9.5 46% · Cesena +5.5 29% · Palermo +4.5 53%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo + Menos de 5.5 córners de Cesena + Más de 2.5 goles → prob. 15%, cuota justa 6.58  
+
+## Cesena vs Palermo — 12/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Cesena** @ **1.74** (Unibet) · prob 50% vs casas 52% · ventaja -13%
+
+- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.46 - 1.55)  
 1 25% · X 28% · 2 46%  
@@ -10032,6 +10339,156 @@ Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%
 
 - ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ goles» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.67 - 0.92)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 49%  
+Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Levadeiakos ✅❌➖❌❌ | Asteras Tripolis ❌➖❌➖❌  
+• H2H: 30 desde 2007: 10V-9E-11D · 1.8 goles/partido · +2.5 en 27%  
+• Bajas: Levadeiakos: sin bajas; Asteras Tripolis: sin bajas  
+• Favorito de las casas: Levadeiakos @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.7: total +9.5 40% · Levadeiakos +4.5 56% · Asteras Tripolis +4.5 32%  
+Tarjetas 2.4 - 3.2: total +5.5 48% · Levadeiakos +2.5 42% · Asteras Tripolis +2.5 63%  
+Faltas 14.7 - 16.5: total +30.5 53% · Levadeiakos +15.5 41% · Asteras Tripolis +15.5 57%  
+Tiros a puerta 4.6 - 3.0: total +8.5 35% · Levadeiakos +4.5 48% · Asteras Tripolis +3.5 35%  
+🧩 Crear apuesta: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis → prob. 31%, cuota justa 3.25 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis + Menos de 15.5 faltas de Levadeiakos → prob. 17%, cuota justa 5.83  
+
+## Levadeiakos vs Asteras Tripolis — 12/12 · 17:30
+
+👀 candidata · 🇬🇷 Super League · **Más de 4.5 córners de Levadeiakos** @ **1.77** (Unibet) · prob 53% vs casas 51% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.67 - 0.92)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 49%  
+Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Levadeiakos ✅❌➖❌❌ | Asteras Tripolis ❌➖❌➖❌  
+• H2H: 30 desde 2007: 10V-9E-11D · 1.8 goles/partido · +2.5 en 27%  
+• Bajas: Levadeiakos: sin bajas; Asteras Tripolis: sin bajas  
+• Favorito de las casas: Levadeiakos @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.7: total +9.5 40% · Levadeiakos +4.5 56% · Asteras Tripolis +4.5 32%  
+Tarjetas 2.4 - 3.2: total +5.5 48% · Levadeiakos +2.5 42% · Asteras Tripolis +2.5 63%  
+Faltas 14.7 - 16.5: total +30.5 53% · Levadeiakos +15.5 41% · Asteras Tripolis +15.5 57%  
+Tiros a puerta 4.6 - 3.0: total +8.5 35% · Levadeiakos +4.5 48% · Asteras Tripolis +3.5 35%  
+🧩 Crear apuesta: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis → prob. 31%, cuota justa 3.25 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis + Menos de 15.5 faltas de Levadeiakos → prob. 17%, cuota justa 5.83  
+
+## Levadeiakos vs Asteras Tripolis — 12/12 · 17:30
+
+👀 candidata · 🇬🇷 Super League · **Menos de 5.5 córners de Levadeiakos** @ **1.46** (Unibet) · prob 60% vs casas 61% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.67 - 0.92)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 49%  
+Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Levadeiakos ✅❌➖❌❌ | Asteras Tripolis ❌➖❌➖❌  
+• H2H: 30 desde 2007: 10V-9E-11D · 1.8 goles/partido · +2.5 en 27%  
+• Bajas: Levadeiakos: sin bajas; Asteras Tripolis: sin bajas  
+• Favorito de las casas: Levadeiakos @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.7: total +9.5 40% · Levadeiakos +4.5 56% · Asteras Tripolis +4.5 32%  
+Tarjetas 2.4 - 3.2: total +5.5 48% · Levadeiakos +2.5 42% · Asteras Tripolis +2.5 63%  
+Faltas 14.7 - 16.5: total +30.5 53% · Levadeiakos +15.5 41% · Asteras Tripolis +15.5 57%  
+Tiros a puerta 4.6 - 3.0: total +8.5 35% · Levadeiakos +4.5 48% · Asteras Tripolis +3.5 35%  
+🧩 Crear apuesta: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis → prob. 31%, cuota justa 3.25 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis + Menos de 15.5 faltas de Levadeiakos → prob. 17%, cuota justa 5.83  
+
+## Levadeiakos vs Asteras Tripolis — 12/12 · 17:30
+
+👀 candidata · 🇬🇷 Super League · **Más de 3.5 córners de Asteras Tripolis** @ **1.66** (Unibet) · prob 51% vs casas 54% · ventaja -15%
+
+- ❌ Valor: ventaja -15% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.67 - 0.92)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 49%  
+Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Levadeiakos ✅❌➖❌❌ | Asteras Tripolis ❌➖❌➖❌  
+• H2H: 30 desde 2007: 10V-9E-11D · 1.8 goles/partido · +2.5 en 27%  
+• Bajas: Levadeiakos: sin bajas; Asteras Tripolis: sin bajas  
+• Favorito de las casas: Levadeiakos @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.7: total +9.5 40% · Levadeiakos +4.5 56% · Asteras Tripolis +4.5 32%  
+Tarjetas 2.4 - 3.2: total +5.5 48% · Levadeiakos +2.5 42% · Asteras Tripolis +2.5 63%  
+Faltas 14.7 - 16.5: total +30.5 53% · Levadeiakos +15.5 41% · Asteras Tripolis +15.5 57%  
+Tiros a puerta 4.6 - 3.0: total +8.5 35% · Levadeiakos +4.5 48% · Asteras Tripolis +3.5 35%  
+🧩 Crear apuesta: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis → prob. 31%, cuota justa 3.25 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis + Menos de 15.5 faltas de Levadeiakos → prob. 17%, cuota justa 5.83  
+
+## Levadeiakos vs Asteras Tripolis — 12/12 · 17:30
+
+👀 candidata · 🇬🇷 Super League · **Menos de 3.5 córners de Asteras Tripolis** @ **1.95** (Unibet) · prob 49% vs casas 46% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.67 - 0.92)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 49%  
+Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Levadeiakos ✅❌➖❌❌ | Asteras Tripolis ❌➖❌➖❌  
+• H2H: 30 desde 2007: 10V-9E-11D · 1.8 goles/partido · +2.5 en 27%  
+• Bajas: Levadeiakos: sin bajas; Asteras Tripolis: sin bajas  
+• Favorito de las casas: Levadeiakos @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.7: total +9.5 40% · Levadeiakos +4.5 56% · Asteras Tripolis +4.5 32%  
+Tarjetas 2.4 - 3.2: total +5.5 48% · Levadeiakos +2.5 42% · Asteras Tripolis +2.5 63%  
+Faltas 14.7 - 16.5: total +30.5 53% · Levadeiakos +15.5 41% · Asteras Tripolis +15.5 57%  
+Tiros a puerta 4.6 - 3.0: total +8.5 35% · Levadeiakos +4.5 48% · Asteras Tripolis +3.5 35%  
+🧩 Crear apuesta: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis → prob. 31%, cuota justa 3.25 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis + Menos de 15.5 faltas de Levadeiakos → prob. 17%, cuota justa 5.83  
+
+## Levadeiakos vs Asteras Tripolis — 12/12 · 17:30
+
+👀 candidata · 🇬🇷 Super League · **Más de 7.5 córners** @ **1.40** (Unibet) · prob 65% vs casas 64% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.67 - 0.92)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 49%  
+Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Levadeiakos ✅❌➖❌❌ | Asteras Tripolis ❌➖❌➖❌  
+• H2H: 30 desde 2007: 10V-9E-11D · 1.8 goles/partido · +2.5 en 27%  
+• Bajas: Levadeiakos: sin bajas; Asteras Tripolis: sin bajas  
+• Favorito de las casas: Levadeiakos @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.7: total +9.5 40% · Levadeiakos +4.5 56% · Asteras Tripolis +4.5 32%  
+Tarjetas 2.4 - 3.2: total +5.5 48% · Levadeiakos +2.5 42% · Asteras Tripolis +2.5 63%  
+Faltas 14.7 - 16.5: total +30.5 53% · Levadeiakos +15.5 41% · Asteras Tripolis +15.5 57%  
+Tiros a puerta 4.6 - 3.0: total +8.5 35% · Levadeiakos +4.5 48% · Asteras Tripolis +3.5 35%  
+🧩 Crear apuesta: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis → prob. 31%, cuota justa 3.25 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis + Menos de 15.5 faltas de Levadeiakos → prob. 17%, cuota justa 5.83  
+
+## Levadeiakos vs Asteras Tripolis — 12/12 · 17:30
+
+👀 candidata · 🇬🇷 Super League · **Menos de 9.5 córners** @ **1.55** (Unibet) · prob 59% vs casas 58% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.67 - 0.92)  
 1 53% · X 27% · 2 20%  
