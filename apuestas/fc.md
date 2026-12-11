@@ -1,42 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 11/12/2026 19:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 11/12/2026 19:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## kanufriev vs Gazi — 11/12 · 19:22
+## Buu vs Piljar — 11/12 · 20:06
 
-👀 candidata · 🎮⚽ FC 27 · A-League · **Gana Gazi** @ **3.65** (Unibet) · prob 32% vs casas 24% · ventaja +18%
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Buu** @ **2.85** (Unibet) · prob 42% vs casas 30% · ventaja +20%
 
-- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 100.140 partidos)  
-Goles esperados: kanufriev 2.78 · Gazi 2.37  
-Ganador: kanufriev 47% · empate 21% · Gazi 32%  
-Total: más de 5.5 goles 41% · menos 59%  
-Hándicap kanufriev: −1.5 31% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 100.165 partidos)  
+Goles esperados: Buu 4.66 · Piljar 4.79  
+Ganador: Buu 42% · empate 15% · Piljar 43%  
+Total: más de 9.5 goles 47% · menos 53%  
+Hándicap Piljar: −1.5 33% · −2.5 22%  
 🔎 **Claves**  
-• Forma: kanufriev ✅❌➖✅✅ | Gazi ❌❌➖✅✅  
-• Partidos: kanufriev 492 | Gazi 940  
-• Liga: A-League  
-• Unibet: 1 1.46 · X 5.00 · 2 3.65 (sin margen 59%/17%/24%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.65 (+18%) · Paf España 3.65 (+18%)  
+• Forma: Buu ❌❌❌❌✅ | Piljar ❌❌✅✅✅  
+• Partidos: Buu 1106 | Piljar 828  
+• Liga: Champions League B 2x6  
+• Unibet: 1 2.85 · X 6.10 · 2 1.57 (sin margen 30%/14%/55%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.85 (+20%) · Paf España 2.85 (+20%)  
 
-## lzrn vs hit — 11/12 · 19:26
+## lzrn vs chevare — 11/12 · 20:22
 
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana hit** @ **2.10** (Unibet) · prob 55% vs casas 41% · ventaja +15%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana chevare** @ **2.07** (Unibet) · prob 56% vs casas 42% · ventaja +16%
 
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 100.140 partidos)  
-Goles esperados: lzrn 2.18 · hit 3.08  
-Ganador: lzrn 26% · empate 19% · hit 55%  
-Total: más de 5.5 goles 43% · menos 57%  
-Hándicap hit: −1.5 39% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 100.165 partidos)  
+Goles esperados: lzrn 2.65 · chevare 3.77  
+Ganador: lzrn 27% · empate 17% · chevare 56%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap chevare: −1.5 43% · −2.5 29%  
 🔎 **Claves**  
-• Forma: lzrn ❌❌❌❌❌ | hit ❌➖✅➖❌  
-• Partidos: lzrn 1045 | hit 1065  
-• Liga: Super Lig  
-• Unibet: 1 2.70 · X 3.25 · 2 2.10 (sin margen 32%/27%/41%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.10 (+15%) · Paf España 2.10 (+15%)  
+• Forma: lzrn ❌❌❌❌❌ | chevare ❌✅✅➖✅  
+• Partidos: lzrn 1046 | chevare 950  
+• Liga: Premier League  
+• Unibet: 1 2.38 · X 4.00 · 2 2.07 (sin margen 36%/22%/42%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.07 (+16%) · Paf España 2.07 (+16%)  
 

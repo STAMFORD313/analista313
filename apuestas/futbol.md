@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 11/12/2026 19:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## A. Lustenau vs Hartberg — 11/12 · 19:30
-
-👀 candidata · 🇦🇹 Bundesliga · **Gana A. Lustenau** @ **3.70** (Bet365) · prob 26% vs casas 26% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.13 - 1.82)  
-1 28% · X 25% · 2 47%  
-1X 53% · X2 72% · 12 75%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 57%  
-Marcadores: 1-1 11% · 1-2 10% · 0-1 9% · 0-2 9%  
-🔎 **Claves**  
-• Forma: A. Lustenau ❌✅✅❌❌ | Hartberg ✅✅❌➖❌  
-• H2H: 7 desde 2022: 3V-2E-2D · 4.1 goles/partido · +2.5 en 71%  
-• Bajas: A. Lustenau: sin bajas; Hartberg: sin bajas  
-• Favorito de las casas: Hartberg @ 1.86  
+Actualizado 11/12/2026 19:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Boulogne vs Rodez — 11/12 · 20:00
 
@@ -11303,6 +11285,156 @@ Marcadores: 2-0 11% · 1-1 11% · 1-0 10% · 2-1 10%
 
 - ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.37 - 1.15)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 10% · 0-0 9% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Sampdoria ✅✅❌❌✅ | Vicenza ➖❌➖➖❌  
+• H2H: 2 desde 2011: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Sampdoria: 0 fuera, 4 duda; Vicenza: sin bajas  
+• Favorito de las casas: Sampdoria @ 1.83  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 3.9: total +9.5 46% · Sampdoria +5.5 44% · Vicenza +4.5 36%  
+Tarjetas 2.3 - 2.7: total +4.5 54% · Sampdoria +2.5 39% · Vicenza +2.5 51%  
+Faltas 13.1 - 18.0: total +26.5 76% · Sampdoria +13.5 43% · Vicenza +13.5 84%  
+Tiros a puerta 5.2 - 3.0: total +9.5 32% · Sampdoria +5.5 42% · Vicenza +4.5 20%  
+🧩 Crear apuesta: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza + Menos de 2.5 tarjetas de Sampdoria → prob. 28%, cuota justa 3.63  
+
+## Sampdoria vs Vicenza — 12/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Sampdoria** @ **1.61** (Unibet) · prob 57% vs casas 56% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.37 - 1.15)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 10% · 0-0 9% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Sampdoria ✅✅❌❌✅ | Vicenza ➖❌➖➖❌  
+• H2H: 2 desde 2011: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Sampdoria: 0 fuera, 4 duda; Vicenza: sin bajas  
+• Favorito de las casas: Sampdoria @ 1.83  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 3.9: total +9.5 46% · Sampdoria +5.5 44% · Vicenza +4.5 36%  
+Tarjetas 2.3 - 2.7: total +4.5 54% · Sampdoria +2.5 39% · Vicenza +2.5 51%  
+Faltas 13.1 - 18.0: total +26.5 76% · Sampdoria +13.5 43% · Vicenza +13.5 84%  
+Tiros a puerta 5.2 - 3.0: total +9.5 32% · Sampdoria +5.5 42% · Vicenza +4.5 20%  
+🧩 Crear apuesta: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza + Menos de 2.5 tarjetas de Sampdoria → prob. 28%, cuota justa 3.63  
+
+## Sampdoria vs Vicenza — 12/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 5.5 córners de Sampdoria** @ **1.58** (Unibet) · prob 56% vs casas 57% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.37 - 1.15)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 10% · 0-0 9% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Sampdoria ✅✅❌❌✅ | Vicenza ➖❌➖➖❌  
+• H2H: 2 desde 2011: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Sampdoria: 0 fuera, 4 duda; Vicenza: sin bajas  
+• Favorito de las casas: Sampdoria @ 1.83  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 3.9: total +9.5 46% · Sampdoria +5.5 44% · Vicenza +4.5 36%  
+Tarjetas 2.3 - 2.7: total +4.5 54% · Sampdoria +2.5 39% · Vicenza +2.5 51%  
+Faltas 13.1 - 18.0: total +26.5 76% · Sampdoria +13.5 43% · Vicenza +13.5 84%  
+Tiros a puerta 5.2 - 3.0: total +9.5 32% · Sampdoria +5.5 42% · Vicenza +4.5 20%  
+🧩 Crear apuesta: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza + Menos de 2.5 tarjetas de Sampdoria → prob. 28%, cuota justa 3.63  
+
+## Sampdoria vs Vicenza — 12/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Más de 3.5 córners de Vicenza** @ **1.58** (Unibet) · prob 55% vs casas 57% · ventaja -14%
+
+- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.37 - 1.15)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 10% · 0-0 9% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Sampdoria ✅✅❌❌✅ | Vicenza ➖❌➖➖❌  
+• H2H: 2 desde 2011: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Sampdoria: 0 fuera, 4 duda; Vicenza: sin bajas  
+• Favorito de las casas: Sampdoria @ 1.83  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 3.9: total +9.5 46% · Sampdoria +5.5 44% · Vicenza +4.5 36%  
+Tarjetas 2.3 - 2.7: total +4.5 54% · Sampdoria +2.5 39% · Vicenza +2.5 51%  
+Faltas 13.1 - 18.0: total +26.5 76% · Sampdoria +13.5 43% · Vicenza +13.5 84%  
+Tiros a puerta 5.2 - 3.0: total +9.5 32% · Sampdoria +5.5 42% · Vicenza +4.5 20%  
+🧩 Crear apuesta: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza + Menos de 2.5 tarjetas de Sampdoria → prob. 28%, cuota justa 3.63  
+
+## Sampdoria vs Vicenza — 12/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Vicenza** @ **1.56** (Unibet) · prob 61% vs casas 57% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.37 - 1.15)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 10% · 0-0 9% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Sampdoria ✅✅❌❌✅ | Vicenza ➖❌➖➖❌  
+• H2H: 2 desde 2011: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Sampdoria: 0 fuera, 4 duda; Vicenza: sin bajas  
+• Favorito de las casas: Sampdoria @ 1.83  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 3.9: total +9.5 46% · Sampdoria +5.5 44% · Vicenza +4.5 36%  
+Tarjetas 2.3 - 2.7: total +4.5 54% · Sampdoria +2.5 39% · Vicenza +2.5 51%  
+Faltas 13.1 - 18.0: total +26.5 76% · Sampdoria +13.5 43% · Vicenza +13.5 84%  
+Tiros a puerta 5.2 - 3.0: total +9.5 32% · Sampdoria +5.5 42% · Vicenza +4.5 20%  
+🧩 Crear apuesta: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza + Menos de 2.5 tarjetas de Sampdoria → prob. 28%, cuota justa 3.63  
+
+## Sampdoria vs Vicenza — 12/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Más de 8.5 córners** @ **1.52** (Unibet) · prob 58% vs casas 59% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.37 - 1.15)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 10% · 0-0 9% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Sampdoria ✅✅❌❌✅ | Vicenza ➖❌➖➖❌  
+• H2H: 2 desde 2011: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Sampdoria: 0 fuera, 4 duda; Vicenza: sin bajas  
+• Favorito de las casas: Sampdoria @ 1.83  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 3.9: total +9.5 46% · Sampdoria +5.5 44% · Vicenza +4.5 36%  
+Tarjetas 2.3 - 2.7: total +4.5 54% · Sampdoria +2.5 39% · Vicenza +2.5 51%  
+Faltas 13.1 - 18.0: total +26.5 76% · Sampdoria +13.5 43% · Vicenza +13.5 84%  
+Tiros a puerta 5.2 - 3.0: total +9.5 32% · Sampdoria +5.5 42% · Vicenza +4.5 20%  
+🧩 Crear apuesta: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza + Menos de 2.5 tarjetas de Sampdoria → prob. 28%, cuota justa 3.63  
+
+## Sampdoria vs Vicenza — 12/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 10.5 córners** @ **1.46** (Unibet) · prob 64% vs casas 61% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.37 - 1.15)  
 1 53% · X 27% · 2 20%  

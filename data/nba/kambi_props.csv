@@ -8711,3 +8711,7 @@ Handicap - 1st Half,San Antonio Spurs,OT_TWO,2.5,1.47,2026-12-10T13:03:25.499830
 20+ Points Scored By The Player - Including Overtime,Payton Pritchard,OT_YES,20.0,5.3,2026-12-10T13:03:25.499830+00:00,2026-12-12T01:00Z,Boston Celtics,San Antonio Spurs
 22+ Points Scored By The Player - Including Overtime,Payton Pritchard,OT_YES,22.0,7.0,2026-12-10T13:03:25.499830+00:00,2026-12-12T01:00Z,Boston Celtics,San Antonio Spurs
 18+ Points Scored By The Player - Including Overtime,Neemias Queta,OT_YES,18.0,8.0,2026-12-10T13:03:25.499830+00:00,2026-12-12T01:00Z,Boston Celtics,San Antonio Spurs
+Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,-8.5,1.84,2026-12-11T18:45:02.882560+00:00,2026-12-12T22:00Z,Memphis Grizzlies,Milwaukee Bucks
+Point Spread - Including Overtime,Milwaukee Bucks,OT_TWO,8.5,1.97,2026-12-11T18:45:02.882560+00:00,2026-12-12T22:00Z,Memphis Grizzlies,Milwaukee Bucks
+Moneyline - Including Overtime,Memphis Grizzlies,OT_ONE,,1.27,2026-12-11T18:45:02.882560+00:00,2026-12-12T22:00Z,Memphis Grizzlies,Milwaukee Bucks
+Moneyline - Including Overtime,Milwaukee Bucks,OT_TWO,,3.8,2026-12-11T18:45:02.882560+00:00,2026-12-12T22:00Z,Memphis Grizzlies,Milwaukee Bucks
