@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 11/12/2026 15:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 11/12/2026 15:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Wisla Plock vs Rakow — 11/12 · 18:00
 
@@ -5421,6 +5421,7 @@ Faltas 10.4 - 9.6: total +21.5 36% · Dortmund +10.5 47% · Augsburg +10.5 37%
 Tiros a puerta 7.0 - 3.9: total +10.5 52% · Dortmund +6.5 53% · Augsburg +4.5 35%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Dortmund + Más de 2.5 goles + Menos de 4.5 córners de Augsburg → prob. 42%, cuota justa 2.39 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Dortmund + Más de 2.5 goles + Menos de 4.5 córners de Augsburg + Menos de 4.5 tiros a puerta de Augsburg + Menos de 21.5 faltas → prob. 18%, cuota justa 5.69  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Augsburg + Menos de 4.5 tiros a puerta de Augsburg): cuota Unibet aprox. 2.03 (producto de piernas) · prob. 50% · ventaja +0%  
 
 ## FC Koln vs RB Leipzig — 12/12 · 15:30
 
@@ -5446,6 +5447,7 @@ Faltas 9.4 - 11.0: total +21.5 39% · FC Koln +10.5 34% · RB Leipzig +10.5 53%
 Tiros a puerta 5.0 - 5.6: total +10.5 48% · FC Koln +6.5 25% · RB Leipzig +4.5 63%  
 🧩 Crear apuesta: Menos de 6.5 córners de FC Koln + Menos de 6.5 tiros a puerta de FC Koln + Menos de 2.5 tarjetas de FC Koln → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 6.5 córners de FC Koln + Menos de 6.5 tiros a puerta de FC Koln + Menos de 2.5 tarjetas de FC Koln + Menos de 10.5 faltas de FC Koln + Más de 2.5 goles → prob. 17%, cuota justa 5.95  
+🎯 No simulada (con cuota: Menos de 6.5 córners de FC Koln + Menos de 2.5 tarjetas de FC Koln): cuota Unibet aprox. 1.73 (producto de piernas) · prob. 57% · ventaja -1%  
 
 ## Paderborn vs Elversberg — 12/12 · 15:30
 
@@ -5471,6 +5473,8 @@ Faltas 10.5 - 11.3: total +21.5 50% · Paderborn +10.5 47% · Elversberg +10.5 5
 Tiros a puerta 5.6 - 4.1: total +10.5 38% · Paderborn +6.5 33% · Elversberg +4.5 39%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Paderborn + Menos de 6.5 córners de Paderborn + Menos de 6.5 tiros a puerta de Paderborn → prob. 39%, cuota justa 2.57 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Paderborn + Menos de 6.5 córners de Paderborn + Menos de 6.5 tiros a puerta de Paderborn + Más de 2.5 goles + Más de 10.5 faltas de Elversberg → prob. 13%, cuota justa 7.54  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.33 (producto de piernas) · prob. 39% · ventaja -9%  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Paderborn + Más de 2.5 goles): cuota Unibet aprox. 1.97 (producto de piernas) · prob. 54% · ventaja +7% → 1 u en la banca de simulación  
 
 ## Stuttgart vs Union Berlin — 12/12 · 15:30
 
@@ -5496,6 +5500,637 @@ Faltas 8.4 - 12.0: total +21.5 40% · Stuttgart +10.5 24% · Union Berlin +10.5 
 Tiros a puerta 7.1 - 3.2: total +10.5 45% · Stuttgart +6.5 55% · Union Berlin +4.5 22%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Stuttgart + Menos de 4.5 tiros a puerta de Union Berlin + Menos de 10.5 faltas de Stuttgart → prob. 48%, cuota justa 2.07 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Stuttgart + Menos de 4.5 tiros a puerta de Union Berlin + Menos de 10.5 faltas de Stuttgart + Menos de 4.5 córners de Union Berlin + Más de 2.5 goles → prob. 20%, cuota justa 5.08  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Stuttgart + Menos de 4.5 tiros a puerta de Union Berlin + Menos de 4.5 córners de Union Berlin): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 47% · ventaja +8% → 1 u en la banca de simulación  
+
+## Dortmund vs Augsburg — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 10.5 córners** @ **2.08** (Unibet) · prob 47% vs casas 44% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.63 - 1.14)  
+1 63% · X 21% · 2 16%  
+1X 84% · X2 37% · 12 79%  
++1.5 89% · +2.5 73% · +3.5 52% · Ambos marcan 63%  
+Marcadores: 2-1 9% · 2-0 8% · 3-1 8% · 1-1 7%  
+🔎 **Claves**  
+• Forma: Dortmund ➖✅✅❌✅ | Augsburg ❌❌✅✅✅  
+• H2H: 30 desde 2011: 18V-7E-5D · 3.6 goles/partido · +2.5 en 63%  
+• Bajas: Dortmund: 2 fuera, 6 duda (G. Konstantelias, Emre Can); Augsburg: 2 fuera, 4 duda (Kristijan Jakic, Kristijan Jakic)  
+• Favorito de las casas: Dortmund @ 1.53  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 3.5: total +10.5 49% · Dortmund +6.5 53% · Augsburg +4.5 29%  
+Tarjetas 1.5 - 1.8: total +3.5 42% · Dortmund +2.5 20% · Augsburg +2.5 28%  
+Faltas 10.4 - 9.6: total +21.5 36% · Dortmund +10.5 47% · Augsburg +10.5 37%  
+Tiros a puerta 7.0 - 3.9: total +10.5 52% · Dortmund +6.5 53% · Augsburg +4.5 35%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Dortmund + Más de 2.5 goles + Menos de 4.5 córners de Augsburg → prob. 42%, cuota justa 2.39 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Dortmund + Más de 2.5 goles + Menos de 4.5 córners de Augsburg + Menos de 4.5 tiros a puerta de Augsburg + Menos de 21.5 faltas → prob. 18%, cuota justa 5.69  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Augsburg + Menos de 4.5 tiros a puerta de Augsburg): cuota Unibet aprox. 2.03 (producto de piernas) · prob. 50% · ventaja +0%  
+
+## Dortmund vs Augsburg — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 13.5 córners** @ **1.14** (Unibet) · prob 80% vs casas 80% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.63 - 1.14)  
+1 63% · X 21% · 2 16%  
+1X 84% · X2 37% · 12 79%  
++1.5 89% · +2.5 73% · +3.5 52% · Ambos marcan 63%  
+Marcadores: 2-1 9% · 2-0 8% · 3-1 8% · 1-1 7%  
+🔎 **Claves**  
+• Forma: Dortmund ➖✅✅❌✅ | Augsburg ❌❌✅✅✅  
+• H2H: 30 desde 2011: 18V-7E-5D · 3.6 goles/partido · +2.5 en 63%  
+• Bajas: Dortmund: 2 fuera, 6 duda (G. Konstantelias, Emre Can); Augsburg: 2 fuera, 4 duda (Kristijan Jakic, Kristijan Jakic)  
+• Favorito de las casas: Dortmund @ 1.53  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 3.5: total +10.5 49% · Dortmund +6.5 53% · Augsburg +4.5 29%  
+Tarjetas 1.5 - 1.8: total +3.5 42% · Dortmund +2.5 20% · Augsburg +2.5 28%  
+Faltas 10.4 - 9.6: total +21.5 36% · Dortmund +10.5 47% · Augsburg +10.5 37%  
+Tiros a puerta 7.0 - 3.9: total +10.5 52% · Dortmund +6.5 53% · Augsburg +4.5 35%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Dortmund + Más de 2.5 goles + Menos de 4.5 córners de Augsburg → prob. 42%, cuota justa 2.39 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Dortmund + Más de 2.5 goles + Menos de 4.5 córners de Augsburg + Menos de 4.5 tiros a puerta de Augsburg + Menos de 21.5 faltas → prob. 18%, cuota justa 5.69  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Augsburg + Menos de 4.5 tiros a puerta de Augsburg): cuota Unibet aprox. 2.03 (producto de piernas) · prob. 50% · ventaja +0%  
+
+## Dortmund vs Augsburg — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 9.5 córners de Dortmund** @ **1.13** (Unibet) · prob 79% vs casas 81% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.63 - 1.14)  
+1 63% · X 21% · 2 16%  
+1X 84% · X2 37% · 12 79%  
++1.5 89% · +2.5 73% · +3.5 52% · Ambos marcan 63%  
+Marcadores: 2-1 9% · 2-0 8% · 3-1 8% · 1-1 7%  
+🔎 **Claves**  
+• Forma: Dortmund ➖✅✅❌✅ | Augsburg ❌❌✅✅✅  
+• H2H: 30 desde 2011: 18V-7E-5D · 3.6 goles/partido · +2.5 en 63%  
+• Bajas: Dortmund: 2 fuera, 6 duda (G. Konstantelias, Emre Can); Augsburg: 2 fuera, 4 duda (Kristijan Jakic, Kristijan Jakic)  
+• Favorito de las casas: Dortmund @ 1.53  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 3.5: total +10.5 49% · Dortmund +6.5 53% · Augsburg +4.5 29%  
+Tarjetas 1.5 - 1.8: total +3.5 42% · Dortmund +2.5 20% · Augsburg +2.5 28%  
+Faltas 10.4 - 9.6: total +21.5 36% · Dortmund +10.5 47% · Augsburg +10.5 37%  
+Tiros a puerta 7.0 - 3.9: total +10.5 52% · Dortmund +6.5 53% · Augsburg +4.5 35%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Dortmund + Más de 2.5 goles + Menos de 4.5 córners de Augsburg → prob. 42%, cuota justa 2.39 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Dortmund + Más de 2.5 goles + Menos de 4.5 córners de Augsburg + Menos de 4.5 tiros a puerta de Augsburg + Menos de 21.5 faltas → prob. 18%, cuota justa 5.69  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Augsburg + Menos de 4.5 tiros a puerta de Augsburg): cuota Unibet aprox. 2.03 (producto de piernas) · prob. 50% · ventaja +0%  
+
+## Dortmund vs Augsburg — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 7.5 córners de Dortmund** @ **2.70** (Unibet) · prob 38% vs casas 34% · ventaja +2%
+
+- ❌ Valor: ventaja +2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.63 - 1.14)  
+1 63% · X 21% · 2 16%  
+1X 84% · X2 37% · 12 79%  
++1.5 89% · +2.5 73% · +3.5 52% · Ambos marcan 63%  
+Marcadores: 2-1 9% · 2-0 8% · 3-1 8% · 1-1 7%  
+🔎 **Claves**  
+• Forma: Dortmund ➖✅✅❌✅ | Augsburg ❌❌✅✅✅  
+• H2H: 30 desde 2011: 18V-7E-5D · 3.6 goles/partido · +2.5 en 63%  
+• Bajas: Dortmund: 2 fuera, 6 duda (G. Konstantelias, Emre Can); Augsburg: 2 fuera, 4 duda (Kristijan Jakic, Kristijan Jakic)  
+• Favorito de las casas: Dortmund @ 1.53  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 3.5: total +10.5 49% · Dortmund +6.5 53% · Augsburg +4.5 29%  
+Tarjetas 1.5 - 1.8: total +3.5 42% · Dortmund +2.5 20% · Augsburg +2.5 28%  
+Faltas 10.4 - 9.6: total +21.5 36% · Dortmund +10.5 47% · Augsburg +10.5 37%  
+Tiros a puerta 7.0 - 3.9: total +10.5 52% · Dortmund +6.5 53% · Augsburg +4.5 35%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Dortmund + Más de 2.5 goles + Menos de 4.5 córners de Augsburg → prob. 42%, cuota justa 2.39 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Dortmund + Más de 2.5 goles + Menos de 4.5 córners de Augsburg + Menos de 4.5 tiros a puerta de Augsburg + Menos de 21.5 faltas → prob. 18%, cuota justa 5.69  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Augsburg + Menos de 4.5 tiros a puerta de Augsburg): cuota Unibet aprox. 2.03 (producto de piernas) · prob. 50% · ventaja +0%  
+
+## Dortmund vs Augsburg — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 1.5 córners de Augsburg** @ **1.12** (Unibet) · prob 82% vs casas 81% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.63 - 1.14)  
+1 63% · X 21% · 2 16%  
+1X 84% · X2 37% · 12 79%  
++1.5 89% · +2.5 73% · +3.5 52% · Ambos marcan 63%  
+Marcadores: 2-1 9% · 2-0 8% · 3-1 8% · 1-1 7%  
+🔎 **Claves**  
+• Forma: Dortmund ➖✅✅❌✅ | Augsburg ❌❌✅✅✅  
+• H2H: 30 desde 2011: 18V-7E-5D · 3.6 goles/partido · +2.5 en 63%  
+• Bajas: Dortmund: 2 fuera, 6 duda (G. Konstantelias, Emre Can); Augsburg: 2 fuera, 4 duda (Kristijan Jakic, Kristijan Jakic)  
+• Favorito de las casas: Dortmund @ 1.53  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 3.5: total +10.5 49% · Dortmund +6.5 53% · Augsburg +4.5 29%  
+Tarjetas 1.5 - 1.8: total +3.5 42% · Dortmund +2.5 20% · Augsburg +2.5 28%  
+Faltas 10.4 - 9.6: total +21.5 36% · Dortmund +10.5 47% · Augsburg +10.5 37%  
+Tiros a puerta 7.0 - 3.9: total +10.5 52% · Dortmund +6.5 53% · Augsburg +4.5 35%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Dortmund + Más de 2.5 goles + Menos de 4.5 córners de Augsburg → prob. 42%, cuota justa 2.39 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Dortmund + Más de 2.5 goles + Menos de 4.5 córners de Augsburg + Menos de 4.5 tiros a puerta de Augsburg + Menos de 21.5 faltas → prob. 18%, cuota justa 5.69  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Augsburg + Menos de 4.5 tiros a puerta de Augsburg): cuota Unibet aprox. 2.03 (producto de piernas) · prob. 50% · ventaja +0%  
+
+## Dortmund vs Augsburg — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 3.5 córners de Augsburg** @ **1.79** (Unibet) · prob 53% vs casas 51% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.63 - 1.14)  
+1 63% · X 21% · 2 16%  
+1X 84% · X2 37% · 12 79%  
++1.5 89% · +2.5 73% · +3.5 52% · Ambos marcan 63%  
+Marcadores: 2-1 9% · 2-0 8% · 3-1 8% · 1-1 7%  
+🔎 **Claves**  
+• Forma: Dortmund ➖✅✅❌✅ | Augsburg ❌❌✅✅✅  
+• H2H: 30 desde 2011: 18V-7E-5D · 3.6 goles/partido · +2.5 en 63%  
+• Bajas: Dortmund: 2 fuera, 6 duda (G. Konstantelias, Emre Can); Augsburg: 2 fuera, 4 duda (Kristijan Jakic, Kristijan Jakic)  
+• Favorito de las casas: Dortmund @ 1.53  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 3.5: total +10.5 49% · Dortmund +6.5 53% · Augsburg +4.5 29%  
+Tarjetas 1.5 - 1.8: total +3.5 42% · Dortmund +2.5 20% · Augsburg +2.5 28%  
+Faltas 10.4 - 9.6: total +21.5 36% · Dortmund +10.5 47% · Augsburg +10.5 37%  
+Tiros a puerta 7.0 - 3.9: total +10.5 52% · Dortmund +6.5 53% · Augsburg +4.5 35%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Dortmund + Más de 2.5 goles + Menos de 4.5 córners de Augsburg → prob. 42%, cuota justa 2.39 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Dortmund + Más de 2.5 goles + Menos de 4.5 córners de Augsburg + Menos de 4.5 tiros a puerta de Augsburg + Menos de 21.5 faltas → prob. 18%, cuota justa 5.69  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Augsburg + Menos de 4.5 tiros a puerta de Augsburg): cuota Unibet aprox. 2.03 (producto de piernas) · prob. 50% · ventaja +0%  
+
+## FC Koln vs RB Leipzig — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 7.5 córners** @ **1.18** (Unibet) · prob 77% vs casas 77% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.47 - 1.69)  
+1 24% · X 28% · 2 48%  
+1X 52% · X2 76% · 12 72%  
++1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: FC Koln ➖❌➖✅❌ | RB Leipzig ✅✅✅➖❌  
+• H2H: 16 desde 2016: 2V-5E-9D · 3.4 goles/partido · +2.5 en 75%  
+• Bajas: FC Koln: 3 fuera, 3 duda (Joel Schmied, A. Castro-Montes, Timo Huebers); RB Leipzig: 3 fuera, 4 duda (Lukas Klostermann, F. Assan Ouedraogo, Marc Guiu)  
+• Favorito de las casas: RB Leipzig @ 1.90  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 5.3: total +10.5 41% · FC Koln +6.5 23% · RB Leipzig +4.5 56%  
+Tarjetas 1.8 - 1.9: total +3.5 49% · FC Koln +2.5 26% · RB Leipzig +2.5 29%  
+Faltas 9.4 - 11.0: total +21.5 39% · FC Koln +10.5 34% · RB Leipzig +10.5 53%  
+Tiros a puerta 5.0 - 5.6: total +10.5 48% · FC Koln +6.5 25% · RB Leipzig +4.5 63%  
+🧩 Crear apuesta: Menos de 6.5 córners de FC Koln + Menos de 6.5 tiros a puerta de FC Koln + Menos de 2.5 tarjetas de FC Koln → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 córners de FC Koln + Menos de 6.5 tiros a puerta de FC Koln + Menos de 2.5 tarjetas de FC Koln + Menos de 10.5 faltas de FC Koln + Más de 2.5 goles → prob. 17%, cuota justa 5.95  
+🎯 No simulada (con cuota: Menos de 6.5 córners de FC Koln + Menos de 2.5 tarjetas de FC Koln): cuota Unibet aprox. 1.73 (producto de piernas) · prob. 57% · ventaja -1%  
+
+## FC Koln vs RB Leipzig — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 9.5 córners** @ **2.20** (Unibet) · prob 44% vs casas 42% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.47 - 1.69)  
+1 24% · X 28% · 2 48%  
+1X 52% · X2 76% · 12 72%  
++1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: FC Koln ➖❌➖✅❌ | RB Leipzig ✅✅✅➖❌  
+• H2H: 16 desde 2016: 2V-5E-9D · 3.4 goles/partido · +2.5 en 75%  
+• Bajas: FC Koln: 3 fuera, 3 duda (Joel Schmied, A. Castro-Montes, Timo Huebers); RB Leipzig: 3 fuera, 4 duda (Lukas Klostermann, F. Assan Ouedraogo, Marc Guiu)  
+• Favorito de las casas: RB Leipzig @ 1.90  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 5.3: total +10.5 41% · FC Koln +6.5 23% · RB Leipzig +4.5 56%  
+Tarjetas 1.8 - 1.9: total +3.5 49% · FC Koln +2.5 26% · RB Leipzig +2.5 29%  
+Faltas 9.4 - 11.0: total +21.5 39% · FC Koln +10.5 34% · RB Leipzig +10.5 53%  
+Tiros a puerta 5.0 - 5.6: total +10.5 48% · FC Koln +6.5 25% · RB Leipzig +4.5 63%  
+🧩 Crear apuesta: Menos de 6.5 córners de FC Koln + Menos de 6.5 tiros a puerta de FC Koln + Menos de 2.5 tarjetas de FC Koln → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 córners de FC Koln + Menos de 6.5 tiros a puerta de FC Koln + Menos de 2.5 tarjetas de FC Koln + Menos de 10.5 faltas de FC Koln + Más de 2.5 goles → prob. 17%, cuota justa 5.95  
+🎯 No simulada (con cuota: Menos de 6.5 córners de FC Koln + Menos de 2.5 tarjetas de FC Koln): cuota Unibet aprox. 1.73 (producto de piernas) · prob. 57% · ventaja -1%  
+
+## FC Koln vs RB Leipzig — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 2.5 córners de FC Koln** @ **1.15** (Unibet) · prob 80% vs casas 80% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.47 - 1.69)  
+1 24% · X 28% · 2 48%  
+1X 52% · X2 76% · 12 72%  
++1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: FC Koln ➖❌➖✅❌ | RB Leipzig ✅✅✅➖❌  
+• H2H: 16 desde 2016: 2V-5E-9D · 3.4 goles/partido · +2.5 en 75%  
+• Bajas: FC Koln: 3 fuera, 3 duda (Joel Schmied, A. Castro-Montes, Timo Huebers); RB Leipzig: 3 fuera, 4 duda (Lukas Klostermann, F. Assan Ouedraogo, Marc Guiu)  
+• Favorito de las casas: RB Leipzig @ 1.90  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 5.3: total +10.5 41% · FC Koln +6.5 23% · RB Leipzig +4.5 56%  
+Tarjetas 1.8 - 1.9: total +3.5 49% · FC Koln +2.5 26% · RB Leipzig +2.5 29%  
+Faltas 9.4 - 11.0: total +21.5 39% · FC Koln +10.5 34% · RB Leipzig +10.5 53%  
+Tiros a puerta 5.0 - 5.6: total +10.5 48% · FC Koln +6.5 25% · RB Leipzig +4.5 63%  
+🧩 Crear apuesta: Menos de 6.5 córners de FC Koln + Menos de 6.5 tiros a puerta de FC Koln + Menos de 2.5 tarjetas de FC Koln → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 córners de FC Koln + Menos de 6.5 tiros a puerta de FC Koln + Menos de 2.5 tarjetas de FC Koln + Menos de 10.5 faltas de FC Koln + Más de 2.5 goles → prob. 17%, cuota justa 5.95  
+🎯 No simulada (con cuota: Menos de 6.5 córners de FC Koln + Menos de 2.5 tarjetas de FC Koln): cuota Unibet aprox. 1.73 (producto de piernas) · prob. 57% · ventaja -1%  
+
+## FC Koln vs RB Leipzig — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 4.5 córners de FC Koln** @ **1.95** (Unibet) · prob 49% vs casas 47% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.47 - 1.69)  
+1 24% · X 28% · 2 48%  
+1X 52% · X2 76% · 12 72%  
++1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: FC Koln ➖❌➖✅❌ | RB Leipzig ✅✅✅➖❌  
+• H2H: 16 desde 2016: 2V-5E-9D · 3.4 goles/partido · +2.5 en 75%  
+• Bajas: FC Koln: 3 fuera, 3 duda (Joel Schmied, A. Castro-Montes, Timo Huebers); RB Leipzig: 3 fuera, 4 duda (Lukas Klostermann, F. Assan Ouedraogo, Marc Guiu)  
+• Favorito de las casas: RB Leipzig @ 1.90  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 5.3: total +10.5 41% · FC Koln +6.5 23% · RB Leipzig +4.5 56%  
+Tarjetas 1.8 - 1.9: total +3.5 49% · FC Koln +2.5 26% · RB Leipzig +2.5 29%  
+Faltas 9.4 - 11.0: total +21.5 39% · FC Koln +10.5 34% · RB Leipzig +10.5 53%  
+Tiros a puerta 5.0 - 5.6: total +10.5 48% · FC Koln +6.5 25% · RB Leipzig +4.5 63%  
+🧩 Crear apuesta: Menos de 6.5 córners de FC Koln + Menos de 6.5 tiros a puerta de FC Koln + Menos de 2.5 tarjetas de FC Koln → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 córners de FC Koln + Menos de 6.5 tiros a puerta de FC Koln + Menos de 2.5 tarjetas de FC Koln + Menos de 10.5 faltas de FC Koln + Más de 2.5 goles → prob. 17%, cuota justa 5.95  
+🎯 No simulada (con cuota: Menos de 6.5 córners de FC Koln + Menos de 2.5 tarjetas de FC Koln): cuota Unibet aprox. 1.73 (producto de piernas) · prob. 57% · ventaja -1%  
+
+## FC Koln vs RB Leipzig — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 3.5 córners de RB Leipzig** @ **1.28** (Unibet) · prob 71% vs casas 71% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.47 - 1.69)  
+1 24% · X 28% · 2 48%  
+1X 52% · X2 76% · 12 72%  
++1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: FC Koln ➖❌➖✅❌ | RB Leipzig ✅✅✅➖❌  
+• H2H: 16 desde 2016: 2V-5E-9D · 3.4 goles/partido · +2.5 en 75%  
+• Bajas: FC Koln: 3 fuera, 3 duda (Joel Schmied, A. Castro-Montes, Timo Huebers); RB Leipzig: 3 fuera, 4 duda (Lukas Klostermann, F. Assan Ouedraogo, Marc Guiu)  
+• Favorito de las casas: RB Leipzig @ 1.90  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 5.3: total +10.5 41% · FC Koln +6.5 23% · RB Leipzig +4.5 56%  
+Tarjetas 1.8 - 1.9: total +3.5 49% · FC Koln +2.5 26% · RB Leipzig +2.5 29%  
+Faltas 9.4 - 11.0: total +21.5 39% · FC Koln +10.5 34% · RB Leipzig +10.5 53%  
+Tiros a puerta 5.0 - 5.6: total +10.5 48% · FC Koln +6.5 25% · RB Leipzig +4.5 63%  
+🧩 Crear apuesta: Menos de 6.5 córners de FC Koln + Menos de 6.5 tiros a puerta de FC Koln + Menos de 2.5 tarjetas de FC Koln → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 córners de FC Koln + Menos de 6.5 tiros a puerta de FC Koln + Menos de 2.5 tarjetas de FC Koln + Menos de 10.5 faltas de FC Koln + Más de 2.5 goles → prob. 17%, cuota justa 5.95  
+🎯 No simulada (con cuota: Menos de 6.5 córners de FC Koln + Menos de 2.5 tarjetas de FC Koln): cuota Unibet aprox. 1.73 (producto de piernas) · prob. 57% · ventaja -1%  
+
+## FC Koln vs RB Leipzig — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 6.5 córners de RB Leipzig** @ **1.37** (Unibet) · prob 69% vs casas 67% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.47 - 1.69)  
+1 24% · X 28% · 2 48%  
+1X 52% · X2 76% · 12 72%  
++1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: FC Koln ➖❌➖✅❌ | RB Leipzig ✅✅✅➖❌  
+• H2H: 16 desde 2016: 2V-5E-9D · 3.4 goles/partido · +2.5 en 75%  
+• Bajas: FC Koln: 3 fuera, 3 duda (Joel Schmied, A. Castro-Montes, Timo Huebers); RB Leipzig: 3 fuera, 4 duda (Lukas Klostermann, F. Assan Ouedraogo, Marc Guiu)  
+• Favorito de las casas: RB Leipzig @ 1.90  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 5.3: total +10.5 41% · FC Koln +6.5 23% · RB Leipzig +4.5 56%  
+Tarjetas 1.8 - 1.9: total +3.5 49% · FC Koln +2.5 26% · RB Leipzig +2.5 29%  
+Faltas 9.4 - 11.0: total +21.5 39% · FC Koln +10.5 34% · RB Leipzig +10.5 53%  
+Tiros a puerta 5.0 - 5.6: total +10.5 48% · FC Koln +6.5 25% · RB Leipzig +4.5 63%  
+🧩 Crear apuesta: Menos de 6.5 córners de FC Koln + Menos de 6.5 tiros a puerta de FC Koln + Menos de 2.5 tarjetas de FC Koln → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 córners de FC Koln + Menos de 6.5 tiros a puerta de FC Koln + Menos de 2.5 tarjetas de FC Koln + Menos de 10.5 faltas de FC Koln + Más de 2.5 goles → prob. 17%, cuota justa 5.95  
+🎯 No simulada (con cuota: Menos de 6.5 córners de FC Koln + Menos de 2.5 tarjetas de FC Koln): cuota Unibet aprox. 1.73 (producto de piernas) · prob. 57% · ventaja -1%  
+
+## Paderborn vs Elversberg — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 7.5 córners** @ **1.24** (Unibet) · prob 75% vs casas 74% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.38 - 1.06)  
+1 45% · X 27% · 2 28%  
+1X 72% · X2 55% · 12 73%  
++1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 60%  
+Marcadores: 2-1 10% · 2-0 9% · 1-1 8% · 3-1 8%  
+🔎 **Claves**  
+• Forma: Paderborn ➖➖❌✅❌ | Elversberg ✅❌❌❌✅  
+• H2H: 6 desde 2023: 2V-1E-3D · 4.0 goles/partido · +2.5 en 83%  
+• Bajas: Paderborn: 0 fuera, 6 duda; Elversberg: 0 fuera, 2 duda  
+• Favorito de las casas: Paderborn @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.3: total +10.5 40% · Paderborn +6.5 33% · Elversberg +4.5 43%  
+Tarjetas 1.5 - 1.7: total +3.5 39% · Paderborn +2.5 18% · Elversberg +2.5 25%  
+Faltas 10.5 - 11.3: total +21.5 50% · Paderborn +10.5 47% · Elversberg +10.5 57%  
+Tiros a puerta 5.6 - 4.1: total +10.5 38% · Paderborn +6.5 33% · Elversberg +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Paderborn + Menos de 6.5 córners de Paderborn + Menos de 6.5 tiros a puerta de Paderborn → prob. 39%, cuota justa 2.57 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Paderborn + Menos de 6.5 córners de Paderborn + Menos de 6.5 tiros a puerta de Paderborn + Más de 2.5 goles + Más de 10.5 faltas de Elversberg → prob. 13%, cuota justa 7.54  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.33 (producto de piernas) · prob. 39% · ventaja -9%  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Paderborn + Más de 2.5 goles): cuota Unibet aprox. 1.97 (producto de piernas) · prob. 54% · ventaja +7% → 1 u en la banca de simulación  
+
+## Paderborn vs Elversberg — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 11.5 córners** @ **1.40** (Unibet) · prob 68% vs casas 66% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.38 - 1.06)  
+1 45% · X 27% · 2 28%  
+1X 72% · X2 55% · 12 73%  
++1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 60%  
+Marcadores: 2-1 10% · 2-0 9% · 1-1 8% · 3-1 8%  
+🔎 **Claves**  
+• Forma: Paderborn ➖➖❌✅❌ | Elversberg ✅❌❌❌✅  
+• H2H: 6 desde 2023: 2V-1E-3D · 4.0 goles/partido · +2.5 en 83%  
+• Bajas: Paderborn: 0 fuera, 6 duda; Elversberg: 0 fuera, 2 duda  
+• Favorito de las casas: Paderborn @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.3: total +10.5 40% · Paderborn +6.5 33% · Elversberg +4.5 43%  
+Tarjetas 1.5 - 1.7: total +3.5 39% · Paderborn +2.5 18% · Elversberg +2.5 25%  
+Faltas 10.5 - 11.3: total +21.5 50% · Paderborn +10.5 47% · Elversberg +10.5 57%  
+Tiros a puerta 5.6 - 4.1: total +10.5 38% · Paderborn +6.5 33% · Elversberg +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Paderborn + Menos de 6.5 córners de Paderborn + Menos de 6.5 tiros a puerta de Paderborn → prob. 39%, cuota justa 2.57 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Paderborn + Menos de 6.5 córners de Paderborn + Menos de 6.5 tiros a puerta de Paderborn + Más de 2.5 goles + Más de 10.5 faltas de Elversberg → prob. 13%, cuota justa 7.54  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.33 (producto de piernas) · prob. 39% · ventaja -9%  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Paderborn + Más de 2.5 goles): cuota Unibet aprox. 1.97 (producto de piernas) · prob. 54% · ventaja +7% → 1 u en la banca de simulación  
+
+## Paderborn vs Elversberg — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 4.5 córners de Elversberg** @ **1.73** (Unibet) · prob 55% vs casas 53% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.38 - 1.06)  
+1 45% · X 27% · 2 28%  
+1X 72% · X2 55% · 12 73%  
++1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 60%  
+Marcadores: 2-1 10% · 2-0 9% · 1-1 8% · 3-1 8%  
+🔎 **Claves**  
+• Forma: Paderborn ➖➖❌✅❌ | Elversberg ✅❌❌❌✅  
+• H2H: 6 desde 2023: 2V-1E-3D · 4.0 goles/partido · +2.5 en 83%  
+• Bajas: Paderborn: 0 fuera, 6 duda; Elversberg: 0 fuera, 2 duda  
+• Favorito de las casas: Paderborn @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.3: total +10.5 40% · Paderborn +6.5 33% · Elversberg +4.5 43%  
+Tarjetas 1.5 - 1.7: total +3.5 39% · Paderborn +2.5 18% · Elversberg +2.5 25%  
+Faltas 10.5 - 11.3: total +21.5 50% · Paderborn +10.5 47% · Elversberg +10.5 57%  
+Tiros a puerta 5.6 - 4.1: total +10.5 38% · Paderborn +6.5 33% · Elversberg +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Paderborn + Menos de 6.5 córners de Paderborn + Menos de 6.5 tiros a puerta de Paderborn → prob. 39%, cuota justa 2.57 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Paderborn + Menos de 6.5 córners de Paderborn + Menos de 6.5 tiros a puerta de Paderborn + Más de 2.5 goles + Más de 10.5 faltas de Elversberg → prob. 13%, cuota justa 7.54  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.33 (producto de piernas) · prob. 39% · ventaja -9%  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Paderborn + Más de 2.5 goles): cuota Unibet aprox. 1.97 (producto de piernas) · prob. 54% · ventaja +7% → 1 u en la banca de simulación  
+
+## Paderborn vs Elversberg — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 2.5 córners de Elversberg** @ **1.19** (Unibet) · prob 76% vs casas 76% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.38 - 1.06)  
+1 45% · X 27% · 2 28%  
+1X 72% · X2 55% · 12 73%  
++1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 60%  
+Marcadores: 2-1 10% · 2-0 9% · 1-1 8% · 3-1 8%  
+🔎 **Claves**  
+• Forma: Paderborn ➖➖❌✅❌ | Elversberg ✅❌❌❌✅  
+• H2H: 6 desde 2023: 2V-1E-3D · 4.0 goles/partido · +2.5 en 83%  
+• Bajas: Paderborn: 0 fuera, 6 duda; Elversberg: 0 fuera, 2 duda  
+• Favorito de las casas: Paderborn @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.3: total +10.5 40% · Paderborn +6.5 33% · Elversberg +4.5 43%  
+Tarjetas 1.5 - 1.7: total +3.5 39% · Paderborn +2.5 18% · Elversberg +2.5 25%  
+Faltas 10.5 - 11.3: total +21.5 50% · Paderborn +10.5 47% · Elversberg +10.5 57%  
+Tiros a puerta 5.6 - 4.1: total +10.5 38% · Paderborn +6.5 33% · Elversberg +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Paderborn + Menos de 6.5 córners de Paderborn + Menos de 6.5 tiros a puerta de Paderborn → prob. 39%, cuota justa 2.57 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Paderborn + Menos de 6.5 córners de Paderborn + Menos de 6.5 tiros a puerta de Paderborn + Más de 2.5 goles + Más de 10.5 faltas de Elversberg → prob. 13%, cuota justa 7.54  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.33 (producto de piernas) · prob. 39% · ventaja -9%  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Paderborn + Más de 2.5 goles): cuota Unibet aprox. 1.97 (producto de piernas) · prob. 54% · ventaja +7% → 1 u en la banca de simulación  
+
+## Paderborn vs Elversberg — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 3.5 córners de Paderborn** @ **1.28** (Unibet) · prob 73% vs casas 72% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.38 - 1.06)  
+1 45% · X 27% · 2 28%  
+1X 72% · X2 55% · 12 73%  
++1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 60%  
+Marcadores: 2-1 10% · 2-0 9% · 1-1 8% · 3-1 8%  
+🔎 **Claves**  
+• Forma: Paderborn ➖➖❌✅❌ | Elversberg ✅❌❌❌✅  
+• H2H: 6 desde 2023: 2V-1E-3D · 4.0 goles/partido · +2.5 en 83%  
+• Bajas: Paderborn: 0 fuera, 6 duda; Elversberg: 0 fuera, 2 duda  
+• Favorito de las casas: Paderborn @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.3: total +10.5 40% · Paderborn +6.5 33% · Elversberg +4.5 43%  
+Tarjetas 1.5 - 1.7: total +3.5 39% · Paderborn +2.5 18% · Elversberg +2.5 25%  
+Faltas 10.5 - 11.3: total +21.5 50% · Paderborn +10.5 47% · Elversberg +10.5 57%  
+Tiros a puerta 5.6 - 4.1: total +10.5 38% · Paderborn +6.5 33% · Elversberg +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Paderborn + Menos de 6.5 córners de Paderborn + Menos de 6.5 tiros a puerta de Paderborn → prob. 39%, cuota justa 2.57 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Paderborn + Menos de 6.5 córners de Paderborn + Menos de 6.5 tiros a puerta de Paderborn + Más de 2.5 goles + Más de 10.5 faltas de Elversberg → prob. 13%, cuota justa 7.54  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.33 (producto de piernas) · prob. 39% · ventaja -9%  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Paderborn + Más de 2.5 goles): cuota Unibet aprox. 1.97 (producto de piernas) · prob. 54% · ventaja +7% → 1 u en la banca de simulación  
+
+## Paderborn vs Elversberg — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 8.5 córners de Paderborn** @ **1.11** (Unibet) · prob 84% vs casas 82% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.38 - 1.06)  
+1 45% · X 27% · 2 28%  
+1X 72% · X2 55% · 12 73%  
++1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 60%  
+Marcadores: 2-1 10% · 2-0 9% · 1-1 8% · 3-1 8%  
+🔎 **Claves**  
+• Forma: Paderborn ➖➖❌✅❌ | Elversberg ✅❌❌❌✅  
+• H2H: 6 desde 2023: 2V-1E-3D · 4.0 goles/partido · +2.5 en 83%  
+• Bajas: Paderborn: 0 fuera, 6 duda; Elversberg: 0 fuera, 2 duda  
+• Favorito de las casas: Paderborn @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.3: total +10.5 40% · Paderborn +6.5 33% · Elversberg +4.5 43%  
+Tarjetas 1.5 - 1.7: total +3.5 39% · Paderborn +2.5 18% · Elversberg +2.5 25%  
+Faltas 10.5 - 11.3: total +21.5 50% · Paderborn +10.5 47% · Elversberg +10.5 57%  
+Tiros a puerta 5.6 - 4.1: total +10.5 38% · Paderborn +6.5 33% · Elversberg +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Paderborn + Menos de 6.5 córners de Paderborn + Menos de 6.5 tiros a puerta de Paderborn → prob. 39%, cuota justa 2.57 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Paderborn + Menos de 6.5 córners de Paderborn + Menos de 6.5 tiros a puerta de Paderborn + Más de 2.5 goles + Más de 10.5 faltas de Elversberg → prob. 13%, cuota justa 7.54  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.33 (producto de piernas) · prob. 39% · ventaja -9%  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Paderborn + Más de 2.5 goles): cuota Unibet aprox. 1.97 (producto de piernas) · prob. 54% · ventaja +7% → 1 u en la banca de simulación  
+
+## Stuttgart vs Union Berlin — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 7.5 córners de Stuttgart** @ **2.40** (Unibet) · prob 39% vs casas 38% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.08 - 0.91)  
+1 65% · X 22% · 2 13%  
+1X 87% · X2 35% · 12 78%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 53%  
+Marcadores: 2-0 11% · 1-0 10% · 1-1 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Stuttgart ✅✅➖➖❌ | Union Berlin ➖❌❌❌❌  
+• H2H: 14 desde 2016: 4V-6E-4D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: Stuttgart: 2 fuera, 1 duda (Jeff Chabot, Jeremy Arevalo); Union Berlin: 3 fuera, 4 duda (Derrick Koehn, Stanley N'Soki, Andrik Markgraf)  
+• Favorito de las casas: Stuttgart @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.4: total +10.5 46% · Stuttgart +6.5 52% · Union Berlin +4.5 26%  
+Tarjetas 1.6 - 2.2: total +3.5 52% · Stuttgart +2.5 22% · Union Berlin +2.5 38%  
+Faltas 8.4 - 12.0: total +21.5 40% · Stuttgart +10.5 24% · Union Berlin +10.5 64%  
+Tiros a puerta 7.1 - 3.2: total +10.5 45% · Stuttgart +6.5 55% · Union Berlin +4.5 22%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Stuttgart + Menos de 4.5 tiros a puerta de Union Berlin + Menos de 10.5 faltas de Stuttgart → prob. 48%, cuota justa 2.07 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Stuttgart + Menos de 4.5 tiros a puerta de Union Berlin + Menos de 10.5 faltas de Stuttgart + Menos de 4.5 córners de Union Berlin + Más de 2.5 goles → prob. 20%, cuota justa 5.08  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Stuttgart + Menos de 4.5 tiros a puerta de Union Berlin + Menos de 4.5 córners de Union Berlin): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 47% · ventaja +8% → 1 u en la banca de simulación  
+
+## Stuttgart vs Union Berlin — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 9.5 córners de Stuttgart** @ **1.18** (Unibet) · prob 78% vs casas 78% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.08 - 0.91)  
+1 65% · X 22% · 2 13%  
+1X 87% · X2 35% · 12 78%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 53%  
+Marcadores: 2-0 11% · 1-0 10% · 1-1 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Stuttgart ✅✅➖➖❌ | Union Berlin ➖❌❌❌❌  
+• H2H: 14 desde 2016: 4V-6E-4D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: Stuttgart: 2 fuera, 1 duda (Jeff Chabot, Jeremy Arevalo); Union Berlin: 3 fuera, 4 duda (Derrick Koehn, Stanley N'Soki, Andrik Markgraf)  
+• Favorito de las casas: Stuttgart @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.4: total +10.5 46% · Stuttgart +6.5 52% · Union Berlin +4.5 26%  
+Tarjetas 1.6 - 2.2: total +3.5 52% · Stuttgart +2.5 22% · Union Berlin +2.5 38%  
+Faltas 8.4 - 12.0: total +21.5 40% · Stuttgart +10.5 24% · Union Berlin +10.5 64%  
+Tiros a puerta 7.1 - 3.2: total +10.5 45% · Stuttgart +6.5 55% · Union Berlin +4.5 22%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Stuttgart + Menos de 4.5 tiros a puerta de Union Berlin + Menos de 10.5 faltas de Stuttgart → prob. 48%, cuota justa 2.07 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Stuttgart + Menos de 4.5 tiros a puerta de Union Berlin + Menos de 10.5 faltas de Stuttgart + Menos de 4.5 córners de Union Berlin + Más de 2.5 goles → prob. 20%, cuota justa 5.08  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Stuttgart + Menos de 4.5 tiros a puerta de Union Berlin + Menos de 4.5 córners de Union Berlin): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 47% · ventaja +8% → 1 u en la banca de simulación  
+
+## Stuttgart vs Union Berlin — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 7.5 córners** @ **1.20** (Unibet) · prob 78% vs casas 76% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.08 - 0.91)  
+1 65% · X 22% · 2 13%  
+1X 87% · X2 35% · 12 78%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 53%  
+Marcadores: 2-0 11% · 1-0 10% · 1-1 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Stuttgart ✅✅➖➖❌ | Union Berlin ➖❌❌❌❌  
+• H2H: 14 desde 2016: 4V-6E-4D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: Stuttgart: 2 fuera, 1 duda (Jeff Chabot, Jeremy Arevalo); Union Berlin: 3 fuera, 4 duda (Derrick Koehn, Stanley N'Soki, Andrik Markgraf)  
+• Favorito de las casas: Stuttgart @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.4: total +10.5 46% · Stuttgart +6.5 52% · Union Berlin +4.5 26%  
+Tarjetas 1.6 - 2.2: total +3.5 52% · Stuttgart +2.5 22% · Union Berlin +2.5 38%  
+Faltas 8.4 - 12.0: total +21.5 40% · Stuttgart +10.5 24% · Union Berlin +10.5 64%  
+Tiros a puerta 7.1 - 3.2: total +10.5 45% · Stuttgart +6.5 55% · Union Berlin +4.5 22%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Stuttgart + Menos de 4.5 tiros a puerta de Union Berlin + Menos de 10.5 faltas de Stuttgart → prob. 48%, cuota justa 2.07 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Stuttgart + Menos de 4.5 tiros a puerta de Union Berlin + Menos de 10.5 faltas de Stuttgart + Menos de 4.5 córners de Union Berlin + Más de 2.5 goles → prob. 20%, cuota justa 5.08  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Stuttgart + Menos de 4.5 tiros a puerta de Union Berlin + Menos de 4.5 córners de Union Berlin): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 47% · ventaja +8% → 1 u en la banca de simulación  
+
+## Stuttgart vs Union Berlin — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 12.5 córners** @ **1.30** (Unibet) · prob 72% vs casas 71% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.08 - 0.91)  
+1 65% · X 22% · 2 13%  
+1X 87% · X2 35% · 12 78%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 53%  
+Marcadores: 2-0 11% · 1-0 10% · 1-1 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Stuttgart ✅✅➖➖❌ | Union Berlin ➖❌❌❌❌  
+• H2H: 14 desde 2016: 4V-6E-4D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: Stuttgart: 2 fuera, 1 duda (Jeff Chabot, Jeremy Arevalo); Union Berlin: 3 fuera, 4 duda (Derrick Koehn, Stanley N'Soki, Andrik Markgraf)  
+• Favorito de las casas: Stuttgart @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.4: total +10.5 46% · Stuttgart +6.5 52% · Union Berlin +4.5 26%  
+Tarjetas 1.6 - 2.2: total +3.5 52% · Stuttgart +2.5 22% · Union Berlin +2.5 38%  
+Faltas 8.4 - 12.0: total +21.5 40% · Stuttgart +10.5 24% · Union Berlin +10.5 64%  
+Tiros a puerta 7.1 - 3.2: total +10.5 45% · Stuttgart +6.5 55% · Union Berlin +4.5 22%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Stuttgart + Menos de 4.5 tiros a puerta de Union Berlin + Menos de 10.5 faltas de Stuttgart → prob. 48%, cuota justa 2.07 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Stuttgart + Menos de 4.5 tiros a puerta de Union Berlin + Menos de 10.5 faltas de Stuttgart + Menos de 4.5 córners de Union Berlin + Más de 2.5 goles → prob. 20%, cuota justa 5.08  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Stuttgart + Menos de 4.5 tiros a puerta de Union Berlin + Menos de 4.5 córners de Union Berlin): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 47% · ventaja +8% → 1 u en la banca de simulación  
+
+## Stuttgart vs Union Berlin — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 3.5 córners de Union Berlin** @ **1.71** (Unibet) · prob 56% vs casas 53% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.08 - 0.91)  
+1 65% · X 22% · 2 13%  
+1X 87% · X2 35% · 12 78%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 53%  
+Marcadores: 2-0 11% · 1-0 10% · 1-1 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Stuttgart ✅✅➖➖❌ | Union Berlin ➖❌❌❌❌  
+• H2H: 14 desde 2016: 4V-6E-4D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: Stuttgart: 2 fuera, 1 duda (Jeff Chabot, Jeremy Arevalo); Union Berlin: 3 fuera, 4 duda (Derrick Koehn, Stanley N'Soki, Andrik Markgraf)  
+• Favorito de las casas: Stuttgart @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.4: total +10.5 46% · Stuttgart +6.5 52% · Union Berlin +4.5 26%  
+Tarjetas 1.6 - 2.2: total +3.5 52% · Stuttgart +2.5 22% · Union Berlin +2.5 38%  
+Faltas 8.4 - 12.0: total +21.5 40% · Stuttgart +10.5 24% · Union Berlin +10.5 64%  
+Tiros a puerta 7.1 - 3.2: total +10.5 45% · Stuttgart +6.5 55% · Union Berlin +4.5 22%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Stuttgart + Menos de 4.5 tiros a puerta de Union Berlin + Menos de 10.5 faltas de Stuttgart → prob. 48%, cuota justa 2.07 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Stuttgart + Menos de 4.5 tiros a puerta de Union Berlin + Menos de 10.5 faltas de Stuttgart + Menos de 4.5 córners de Union Berlin + Más de 2.5 goles → prob. 20%, cuota justa 5.08  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Stuttgart + Menos de 4.5 tiros a puerta de Union Berlin + Menos de 4.5 córners de Union Berlin): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 47% · ventaja +8% → 1 u en la banca de simulación  
+
+## Stuttgart vs Union Berlin — 12/12 · 15:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 1.5 córners de Union Berlin** @ **1.14** (Unibet) · prob 80% vs casas 80% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.08 - 0.91)  
+1 65% · X 22% · 2 13%  
+1X 87% · X2 35% · 12 78%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 53%  
+Marcadores: 2-0 11% · 1-0 10% · 1-1 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Stuttgart ✅✅➖➖❌ | Union Berlin ➖❌❌❌❌  
+• H2H: 14 desde 2016: 4V-6E-4D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: Stuttgart: 2 fuera, 1 duda (Jeff Chabot, Jeremy Arevalo); Union Berlin: 3 fuera, 4 duda (Derrick Koehn, Stanley N'Soki, Andrik Markgraf)  
+• Favorito de las casas: Stuttgart @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 3.4: total +10.5 46% · Stuttgart +6.5 52% · Union Berlin +4.5 26%  
+Tarjetas 1.6 - 2.2: total +3.5 52% · Stuttgart +2.5 22% · Union Berlin +2.5 38%  
+Faltas 8.4 - 12.0: total +21.5 40% · Stuttgart +10.5 24% · Union Berlin +10.5 64%  
+Tiros a puerta 7.1 - 3.2: total +10.5 45% · Stuttgart +6.5 55% · Union Berlin +4.5 22%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Stuttgart + Menos de 4.5 tiros a puerta de Union Berlin + Menos de 10.5 faltas de Stuttgart → prob. 48%, cuota justa 2.07 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Stuttgart + Menos de 4.5 tiros a puerta de Union Berlin + Menos de 10.5 faltas de Stuttgart + Menos de 4.5 córners de Union Berlin + Más de 2.5 goles → prob. 20%, cuota justa 5.08  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Stuttgart + Menos de 4.5 tiros a puerta de Union Berlin + Menos de 4.5 córners de Union Berlin): cuota Unibet aprox. 2.30 (producto de piernas) · prob. 47% · ventaja +8% → 1 u en la banca de simulación  
 
 ## Kortrijk vs Lommel SK — 12/12 · 16:00
 
