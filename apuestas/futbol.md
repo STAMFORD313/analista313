@@ -1,49 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 11/12/2026 17:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Wisla Plock vs Rakow — 11/12 · 18:00
-
-👀 candidata · 🇵🇱 Ekstraklasa · **Empate** @ **3.60** (Bet365) · prob 26% vs casas 26% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.94 - 1.31)  
-1 31% · X 28% · 2 41%  
-1X 59% · X2 69% · 12 72%  
-+1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 45%  
-Marcadores: 1-1 14% · 0-1 13% · 0-0 11% · 1-0 9%  
-🔎 **Claves**  
-• Forma: Wisla Plock ➖❌❌❌✅ | Rakow ✅✅✅❌✅  
-• H2H: 12 desde 2019: 4V-2E-6D · 3.2 goles/partido · +2.5 en 75%  
-• Bajas: Wisla Plock: sin bajas; Rakow: sin bajas  
-• Favorito de las casas: Rakow @ 1.90  
-
-## Corum vs Amedspor — 11/12 · 18:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Amedspor -0 (hándicap asiático)** @ **2.03** (mejor del mercado) · prob 47% vs casas 47% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.38 - 1.80)  
-1 31% · X 27% · 2 42%  
-1X 58% · X2 69% · 12 73%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 1-2 9% · 2-1 7% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Corum ✅❌❌❌❌ | Amedspor ✅❌❌✅➖  
-• H2H: sin precedentes  
-• Bajas: Corum: 1 fuera, 3 duda (Berat Ozdemir); Amedspor: 1 fuera, 1 duda (Furkan Soyalp)  
-• Favorito de las casas: Corum @ 2.45  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.3: total +9.5 47% · Corum +5.5 40% · Amedspor +4.5 42%  
-Tarjetas 2.2 - 2.5: total +4.5 48% · Corum +2.5 37% · Amedspor +2.5 45%  
-Faltas 13.6 - 12.1: total +26.5 43% · Corum +13.5 49% · Amedspor +13.5 33%  
-Tiros a puerta 5.0 - 4.0: total +9.5 41% · Corum +5.5 38% · Amedspor +4.5 37%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Amedspor + Menos de 4.5 tiros a puerta de Amedspor + Menos de 2.5 tarjetas de Corum → prob. 27%, cuota justa 3.68 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Amedspor + Menos de 4.5 tiros a puerta de Amedspor + Menos de 2.5 tarjetas de Corum + Más de 2.5 goles + Menos de 5.5 córners de Corum → prob. 8%, cuota justa 11.94  
+Actualizado 11/12/2026 18:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Bielefeld vs Kaiserslautern — 11/12 · 18:30
 
@@ -10568,6 +10525,163 @@ Faltas 12.8 - 11.5: total +22.5 62% · Lecce +11.5 62% · Sassuolo +11.5 48%
 Tiros a puerta 5.1 - 4.0: total +9.5 43% · Lecce +5.5 40% · Sassuolo +4.5 38%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo → prob. 26%, cuota justa 3.82 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles → prob. 11%, cuota justa 8.85  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles): cuota Unibet aprox. 5.25 (producto de piernas) · prob. 26% · ventaja +38% → 1 u en la banca de simulación  
+
+## Lecce vs Sassuolo — 12/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Más de 1.5 córners de Sassuolo** @ **1.06** (Unibet) · prob 87% vs casas 86% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.02 - 1.44)  
+1 44% · X 28% · 2 28%  
+1X 72% · X2 56% · 12 72%  
++1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 49%  
+Marcadores: 1-1 13% · 0-1 12% · 0-0 9% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Lecce ❌➖❌❌✅ | Sassuolo ❌❌❌➖❌  
+• H2H: 10 desde 2010: 2V-5E-3D · 2.4 goles/partido · +2.5 en 40%  
+• Bajas: Lecce: 4 fuera, 3 duda (Danilo Veiga, Kialonda Gaspar, Santiago Pierotti); Sassuolo: 4 fuera, 3 duda (Vasilije Adzic, Jay Idzes, Janis Antiste)  
+• Favorito de las casas: Lecce @ 2.63  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.1: total +9.5 48% · Lecce +5.5 45% · Sassuolo +4.5 38%  
+Tarjetas 2.0 - 1.8: total +3.5 53% · Lecce +1.5 60% · Sassuolo +2.5 28%  
+Faltas 12.8 - 11.5: total +22.5 62% · Lecce +11.5 62% · Sassuolo +11.5 48%  
+Tiros a puerta 5.1 - 4.0: total +9.5 43% · Lecce +5.5 40% · Sassuolo +4.5 38%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo → prob. 26%, cuota justa 3.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles → prob. 11%, cuota justa 8.85  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles): cuota Unibet aprox. 5.25 (producto de piernas) · prob. 26% · ventaja +38% → 1 u en la banca de simulación  
+
+## Lecce vs Sassuolo — 12/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 3.5 córners de Sassuolo** @ **2.28** (Unibet) · prob 43% vs casas 40% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.02 - 1.44)  
+1 44% · X 28% · 2 28%  
+1X 72% · X2 56% · 12 72%  
++1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 49%  
+Marcadores: 1-1 13% · 0-1 12% · 0-0 9% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Lecce ❌➖❌❌✅ | Sassuolo ❌❌❌➖❌  
+• H2H: 10 desde 2010: 2V-5E-3D · 2.4 goles/partido · +2.5 en 40%  
+• Bajas: Lecce: 4 fuera, 3 duda (Danilo Veiga, Kialonda Gaspar, Santiago Pierotti); Sassuolo: 4 fuera, 3 duda (Vasilije Adzic, Jay Idzes, Janis Antiste)  
+• Favorito de las casas: Lecce @ 2.63  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.1: total +9.5 48% · Lecce +5.5 45% · Sassuolo +4.5 38%  
+Tarjetas 2.0 - 1.8: total +3.5 53% · Lecce +1.5 60% · Sassuolo +2.5 28%  
+Faltas 12.8 - 11.5: total +22.5 62% · Lecce +11.5 62% · Sassuolo +11.5 48%  
+Tiros a puerta 5.1 - 4.0: total +9.5 43% · Lecce +5.5 40% · Sassuolo +4.5 38%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo → prob. 26%, cuota justa 3.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles → prob. 11%, cuota justa 8.85  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles): cuota Unibet aprox. 5.25 (producto de piernas) · prob. 26% · ventaja +38% → 1 u en la banca de simulación  
+
+## Lecce vs Sassuolo — 12/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners** @ **1.13** (Unibet) · prob 81% vs casas 81% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.02 - 1.44)  
+1 44% · X 28% · 2 28%  
+1X 72% · X2 56% · 12 72%  
++1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 49%  
+Marcadores: 1-1 13% · 0-1 12% · 0-0 9% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Lecce ❌➖❌❌✅ | Sassuolo ❌❌❌➖❌  
+• H2H: 10 desde 2010: 2V-5E-3D · 2.4 goles/partido · +2.5 en 40%  
+• Bajas: Lecce: 4 fuera, 3 duda (Danilo Veiga, Kialonda Gaspar, Santiago Pierotti); Sassuolo: 4 fuera, 3 duda (Vasilije Adzic, Jay Idzes, Janis Antiste)  
+• Favorito de las casas: Lecce @ 2.63  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.1: total +9.5 48% · Lecce +5.5 45% · Sassuolo +4.5 38%  
+Tarjetas 2.0 - 1.8: total +3.5 53% · Lecce +1.5 60% · Sassuolo +2.5 28%  
+Faltas 12.8 - 11.5: total +22.5 62% · Lecce +11.5 62% · Sassuolo +11.5 48%  
+Tiros a puerta 5.1 - 4.0: total +9.5 43% · Lecce +5.5 40% · Sassuolo +4.5 38%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo → prob. 26%, cuota justa 3.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles → prob. 11%, cuota justa 8.85  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles): cuota Unibet aprox. 5.25 (producto de piernas) · prob. 26% · ventaja +38% → 1 u en la banca de simulación  
+
+## Lecce vs Sassuolo — 12/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 11.5 córners** @ **1.34** (Unibet) · prob 71% vs casas 69% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.02 - 1.44)  
+1 44% · X 28% · 2 28%  
+1X 72% · X2 56% · 12 72%  
++1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 49%  
+Marcadores: 1-1 13% · 0-1 12% · 0-0 9% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Lecce ❌➖❌❌✅ | Sassuolo ❌❌❌➖❌  
+• H2H: 10 desde 2010: 2V-5E-3D · 2.4 goles/partido · +2.5 en 40%  
+• Bajas: Lecce: 4 fuera, 3 duda (Danilo Veiga, Kialonda Gaspar, Santiago Pierotti); Sassuolo: 4 fuera, 3 duda (Vasilije Adzic, Jay Idzes, Janis Antiste)  
+• Favorito de las casas: Lecce @ 2.63  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.1: total +9.5 48% · Lecce +5.5 45% · Sassuolo +4.5 38%  
+Tarjetas 2.0 - 1.8: total +3.5 53% · Lecce +1.5 60% · Sassuolo +2.5 28%  
+Faltas 12.8 - 11.5: total +22.5 62% · Lecce +11.5 62% · Sassuolo +11.5 48%  
+Tiros a puerta 5.1 - 4.0: total +9.5 43% · Lecce +5.5 40% · Sassuolo +4.5 38%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo → prob. 26%, cuota justa 3.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles → prob. 11%, cuota justa 8.85  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles): cuota Unibet aprox. 5.25 (producto de piernas) · prob. 26% · ventaja +38% → 1 u en la banca de simulación  
+
+## Lecce vs Sassuolo — 12/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Más de 2.5 córners de Lecce** @ **1.12** (Unibet) · prob 84% vs casas 82% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.02 - 1.44)  
+1 44% · X 28% · 2 28%  
+1X 72% · X2 56% · 12 72%  
++1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 49%  
+Marcadores: 1-1 13% · 0-1 12% · 0-0 9% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Lecce ❌➖❌❌✅ | Sassuolo ❌❌❌➖❌  
+• H2H: 10 desde 2010: 2V-5E-3D · 2.4 goles/partido · +2.5 en 40%  
+• Bajas: Lecce: 4 fuera, 3 duda (Danilo Veiga, Kialonda Gaspar, Santiago Pierotti); Sassuolo: 4 fuera, 3 duda (Vasilije Adzic, Jay Idzes, Janis Antiste)  
+• Favorito de las casas: Lecce @ 2.63  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.1: total +9.5 48% · Lecce +5.5 45% · Sassuolo +4.5 38%  
+Tarjetas 2.0 - 1.8: total +3.5 53% · Lecce +1.5 60% · Sassuolo +2.5 28%  
+Faltas 12.8 - 11.5: total +22.5 62% · Lecce +11.5 62% · Sassuolo +11.5 48%  
+Tiros a puerta 5.1 - 4.0: total +9.5 43% · Lecce +5.5 40% · Sassuolo +4.5 38%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo → prob. 26%, cuota justa 3.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles → prob. 11%, cuota justa 8.85  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles): cuota Unibet aprox. 5.25 (producto de piernas) · prob. 26% · ventaja +38% → 1 u en la banca de simulación  
+
+## Lecce vs Sassuolo — 12/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 8.5 córners de Lecce** @ **1.10** (Unibet) · prob 84% vs casas 83% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.02 - 1.44)  
+1 44% · X 28% · 2 28%  
+1X 72% · X2 56% · 12 72%  
++1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 49%  
+Marcadores: 1-1 13% · 0-1 12% · 0-0 9% · 1-2 9%  
+🔎 **Claves**  
+• Forma: Lecce ❌➖❌❌✅ | Sassuolo ❌❌❌➖❌  
+• H2H: 10 desde 2010: 2V-5E-3D · 2.4 goles/partido · +2.5 en 40%  
+• Bajas: Lecce: 4 fuera, 3 duda (Danilo Veiga, Kialonda Gaspar, Santiago Pierotti); Sassuolo: 4 fuera, 3 duda (Vasilije Adzic, Jay Idzes, Janis Antiste)  
+• Favorito de las casas: Lecce @ 2.63  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.1: total +9.5 48% · Lecce +5.5 45% · Sassuolo +4.5 38%  
+Tarjetas 2.0 - 1.8: total +3.5 53% · Lecce +1.5 60% · Sassuolo +2.5 28%  
+Faltas 12.8 - 11.5: total +22.5 62% · Lecce +11.5 62% · Sassuolo +11.5 48%  
+Tiros a puerta 5.1 - 4.0: total +9.5 43% · Lecce +5.5 40% · Sassuolo +4.5 38%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo → prob. 26%, cuota justa 3.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles → prob. 11%, cuota justa 8.85  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles): cuota Unibet aprox. 5.25 (producto de piernas) · prob. 26% · ventaja +38% → 1 u en la banca de simulación  
 
 ## RAAL La Louviere vs Antwerp — 12/12 · 18:15
 
