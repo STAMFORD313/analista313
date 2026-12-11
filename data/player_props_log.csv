@@ -24238,7 +24238,7 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-11-28,Blackburn vs Charlton,Miles Leaburn,To Score,0.5,4.2,0.2381,0.0333,0,0.0,0
 2026-11-28,Blackburn vs Charlton,Andri Gudjohnsen,To Score,0.5,2.6,0.3846,0.3368,1,0.0,0
 2026-11-28,Blackburn vs Charlton,Miles Leaburn,To score at least 2 goals,1.5,25.0,0.04,0.0006,0,0.0,0
-2026-11-28,Blackburn vs Charlton,Andri Gudjohnsen,To score at least 2 goals,1.5,10.0,0.1,0.0645,1,0.0,0
+2026-11-28,Blackburn vs Charlton,Moussa Baradji,To give an assist,0.5,4.6,0.2174,0.0419,1,0.0,0
 2026-11-28,Blackburn vs Charlton,Charlie Kelman,To give an assist,0.5,3.9,0.2564,0.0524,1,0.0,0
 2026-11-28,Blackburn vs Charlton,Tyler Bindon,Player's shots on target,0.5,4.3,0.2326,0.103,1,0.0,0
 2026-11-28,Blackburn vs Charlton,Todd Cantwell,To Score,0.5,3.0,0.3333,0.1615,1,0.0,0
@@ -24247,7 +24247,7 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-11-28,Blackburn vs Charlton,Karlan Grant,Player's shots on target,0.5,1.7,0.5882,0.4523,1,1.0,1
 2026-11-28,Blackburn vs Charlton,Andri Gudjohnsen,Player's shots on target,0.5,1.42,0.7042,0.4649,1,0.0,0
 2026-11-28,Blackburn vs Charlton,Harvey Knibbs,To score at least 2 goals,1.5,51.0,0.0196,0.0005,0,0.0,0
-2026-11-28,Blackburn vs Charlton,Amari'i Bell,Player's shots on target,0.5,4.5,0.2222,0.0461,0,0.0,0
+2026-11-28,Blackburn vs Charlton,Andri Gudjohnsen,To score at least 2 goals,1.5,10.0,0.1,0.0645,1,0.0,0
 2026-11-28,Blackburn vs Charlton,Billy Koumetio,To Score,0.5,9.0,0.1111,0.0154,1,0.0,0
 2026-11-28,Blackburn vs Charlton,Moussa Baradji,Player's shots on target,0.5,1.48,0.6757,0.2938,1,1.0,1
 2026-11-28,Blackburn vs Charlton,Sean McLoughlin,Player's shots on target,0.5,4.0,0.25,0.0841,1,0.0,0
@@ -24274,7 +24274,7 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-11-28,Blackburn vs Charlton,Harvey Knibbs,To Get a Card,0.5,4.1,0.2439,0.0509,0,0.0,0
 2026-11-28,Blackburn vs Charlton,Amari'i Bell,To Get a Card,0.5,3.7,0.2703,0.0195,0,0.0,0
 2026-11-28,Blackburn vs Charlton,Joe Rankin-Costello,Player's shots on target,0.5,3.3,0.303,0.2713,1,0.0,0
-2026-11-28,Blackburn vs Charlton,Moussa Baradji,To give an assist,0.5,4.6,0.2174,0.0419,1,0.0,0
+2026-11-28,Blackburn vs Charlton,Amari'i Bell,Player's shots on target,0.5,4.5,0.2222,0.0461,0,0.0,0
 2026-11-28,Blackburn vs Charlton,Oladapo Afolayan,Player's shots on target,0.5,1.58,0.6329,0.4008,1,2.0,1
 2026-11-28,Blackburn vs Charlton,Oladapo Afolayan,To give an assist,0.5,4.5,0.2222,0.0801,1,0.0,0
 2026-11-28,Blackburn vs Charlton,Oliver Skipp,To Get a Card,0.5,3.6,0.2778,0.0465,0,0.0,0
@@ -36664,13 +36664,12 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-05,Union Berlin vs Hamburg,Oliver Burke,To score at least 2 goals,1.5,17.0,0.0588,0.0009,0,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Martin Adeline,To give an assist,0.5,5.3,0.1887,0.139,1,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Alexander Røssing-Lelesiit,To score at least 2 goals,1.5,16.0,0.0625,0.0048,1,0.0,0
-2026-12-05,Union Berlin vs Hamburg,Tim Skarke,Player's shots on target,1.5,2.45,0.4082,0.0083,0,0.0,0
+2026-12-05,Union Berlin vs Hamburg,David Møller Wolfe,To Get a Card,0.5,3.6,0.2778,0.1141,1,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Nicolas Capaldo,To Score,0.5,6.0,0.1667,0.0285,0,1.0,1
 2026-12-05,Union Berlin vs Hamburg,Oliver Burke,To Get a Card,0.5,3.3,0.303,0.0355,0,0.0,0
 2026-12-05,Union Berlin vs Hamburg,David Møller Wolfe,To give an assist,0.5,9.0,0.1111,0.0571,1,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Martin Adeline,To Get a Card,0.5,3.8,0.2632,0.1326,1,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Oliver Burke,To give an assist,0.5,3.7,0.2703,0.0192,0,0.0,0
-2026-12-05,Union Berlin vs Hamburg,Zakaria El Ouahdi,To give an assist,0.5,9.5,0.1053,0.0953,1,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Janik Haberer,To Get a Card,0.5,3.0,0.3333,0.2031,1,1.0,1
 2026-12-05,Union Berlin vs Hamburg,Marvin Friedrich,Player's shots on target,0.5,3.7,0.2703,0.0634,0,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Warmed Omari,To Get a Card,0.5,3.5,0.2857,0.1834,1,0.0,0
@@ -36678,12 +36677,12 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-05,Union Berlin vs Hamburg,András Schäfer,Player's shots on target,0.5,2.3,0.4348,0.2866,1,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Tim Skarke,To give an assist,0.5,4.7,0.2128,0.0265,0,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Livan Burcu,To Get a Card,0.5,3.3,0.303,0.0472,0,0.0,0
+2026-12-05,Union Berlin vs Hamburg,Tim Skarke,Player's shots on target,1.5,2.45,0.4082,0.0083,0,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Sebastiaan Bornauw,Player's shots on target,0.5,4.2,0.2381,0.1476,1,0.0,0
-2026-12-05,Union Berlin vs Hamburg,David Møller Wolfe,To Get a Card,0.5,3.6,0.2778,0.1141,1,0.0,0
-2026-12-05,Union Berlin vs Hamburg,Alexander Røssing-Lelesiit,Player's shots on target,1.5,3.9,0.2564,0.0659,1,0.0,0
 2026-12-05,Union Berlin vs Hamburg,David Møller Wolfe,Player's shots on target,0.5,4.3,0.2326,0.2566,1,1.0,1
 2026-12-05,Union Berlin vs Hamburg,Kastriot Imeri,To Get a Card,0.5,3.6,0.2778,0.0346,0,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Janik Haberer,To Score,0.5,5.5,0.1818,0.1337,1,0.0,0
+2026-12-05,Union Berlin vs Hamburg,Zakaria El Ouahdi,To give an assist,0.5,9.5,0.1053,0.0953,1,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Michel Aebischer,Player's shots on target,1.5,8.0,0.125,0.0257,1,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Patson Daka,Player's shots on target,2.5,7.0,0.1429,0.019,1,1.0,0
 2026-12-05,Union Berlin vs Hamburg,András Schäfer,To give an assist,0.5,6.5,0.1538,0.0608,1,0.0,0
@@ -36691,8 +36690,9 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-05,Union Berlin vs Hamburg,Michel Aebischer,Player's shots on target,0.5,2.4,0.4167,0.218,1,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Zakaria El Ouahdi,To Score,0.5,5.3,0.1887,0.1114,1,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Andrej Ilic,To Score,0.5,2.9,0.3448,0.2075,1,1.0,1
+2026-12-05,Union Berlin vs Hamburg,Alexander Røssing-Lelesiit,Player's shots on target,1.5,3.9,0.2564,0.0659,1,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Zeno Van Den Bosch,Player's shots on target,0.5,3.5,0.2857,0.1025,1,0.0,0
-2026-12-05,Union Berlin vs Hamburg,Terem Moffi,To Score,0.5,2.8,0.3571,0.0562,0,0.0,0
+2026-12-05,Union Berlin vs Hamburg,Nicolas Capaldo,To give an assist,0.5,6.5,0.1538,0.0197,0,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Zakaria El Ouahdi,Player's shots on target,1.5,7.5,0.1333,0.0658,1,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Kastriot Imeri,To give an assist,0.5,5.0,0.2,0.0198,0,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Alexander Røssing-Lelesiit,To Get a Card,0.5,3.8,0.2632,0.1425,1,1.0,1
@@ -36703,7 +36703,6 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-05,Union Berlin vs Hamburg,Jordan Torunarigha,Player's shots on target,0.5,4.1,0.2439,0.0498,0,0.0,0
 2026-12-05,Union Berlin vs Hamburg,András Schäfer,To Get a Card,0.5,3.7,0.2703,0.1332,1,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Jordan Torunarigha,To Get a Card,0.5,3.8,0.2632,0.0298,0,0.0,0
-2026-12-05,Union Berlin vs Hamburg,Nicolas Capaldo,To give an assist,0.5,6.5,0.1538,0.0197,0,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Kastriot Imeri,Player's shots on target,1.5,4.2,0.2381,0.0036,0,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Kastriot Imeri,Player's shots on target,0.5,1.75,0.5714,0.0837,0,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Patson Daka,Player's shots on target,1.5,2.95,0.339,0.1078,1,1.0,0
@@ -36712,17 +36711,18 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-05,Union Berlin vs Hamburg,Tim Skarke,To Score,0.5,2.6,0.3846,0.0389,0,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Tim Skarke,To score at least 3 goals,2.5,46.0,0.0217,0.0,0,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Patson Daka,To give an assist,0.5,4.2,0.2381,0.0723,1,0.0,0
-2026-12-05,Union Berlin vs Hamburg,Derrick Köhn,Player's shots on target,0.5,2.65,0.3774,0.2612,1,0.0,0
+2026-12-05,Union Berlin vs Hamburg,Andrej Ilic,To score at least 2 goals,1.5,12.0,0.0833,0.0232,1,1.0,0
 2026-12-05,Union Berlin vs Hamburg,Jordan Torunarigha,To Score,0.5,9.5,0.1053,0.0165,0,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Patson Daka,To score at least 2 goals,1.5,13.0,0.0769,0.0094,1,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Martin Adeline,To score at least 2 goals,1.5,16.0,0.0625,0.0103,1,0.0,0
+2026-12-05,Union Berlin vs Hamburg,Terem Moffi,To Score,0.5,2.8,0.3571,0.0562,0,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Kastriot Imeri,To score at least 2 goals,1.5,20.0,0.05,0.0003,0,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Sebastiaan Bornauw,To Score,0.5,10.0,0.1,0.0227,1,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Marvin Friedrich,To Score,0.5,9.0,0.1111,0.0215,0,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Nicolas Capaldo,Player's shots on target,0.5,2.6,0.3846,0.084,0,1.0,1
 2026-12-05,Union Berlin vs Hamburg,Patson Daka,Player's shots on target,0.5,1.46,0.6849,0.4267,1,1.0,1
 2026-12-05,Union Berlin vs Hamburg,Derrick Köhn,To give an assist,0.5,5.75,0.1739,0.0741,1,0.0,0
-2026-12-05,Union Berlin vs Hamburg,Andrej Ilic,To score at least 2 goals,1.5,12.0,0.0833,0.0232,1,1.0,0
+2026-12-05,Union Berlin vs Hamburg,Derrick Köhn,Player's shots on target,0.5,2.65,0.3774,0.2612,1,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Janik Haberer,Player's shots on target,0.5,2.4,0.4167,0.2705,1,1.0,1
 2026-12-05,Union Berlin vs Hamburg,Livan Burcu,To give an assist,0.5,4.8,0.2083,0.0229,0,0.0,0
 2026-12-05,Union Berlin vs Hamburg,Janik Haberer,To score at least 2 goals,1.5,41.0,0.0244,0.0094,1,0.0,0
@@ -42728,7 +42728,7 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-07,Cordoba vs Las Palmas,Adnane Ghailan,To Score,0.5,2.7,0.3704,0.1756,1,0.0,0
 2026-12-07,Cordoba vs Las Palmas,Kirian Rodríguez,To Score,0.5,5.6,0.1786,0.0803,1,0.0,0
 2026-12-07,Cordoba vs Las Palmas,Eder García,To score at least 2 goals,1.5,23.0,0.0435,0.0123,1,0.0,0
-2026-12-07,Fiorentina vs Cagliari,Adam Obert,To score at least 2 goals,1.5,151.0,0.0066,0.0001,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Daniel Maldini,To Get a Card,0.5,3.9,0.2564,0.0954,1,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Alessandro Romano,Player's shots on target,0.5,3.15,0.3175,0.3278,1,1.0,1
 2026-12-07,Fiorentina vs Cagliari,Franco Mastantuono,Player's shots on target,1.5,2.55,0.3922,0.139,1,0.0,0
 2026-12-07,Fiorentina vs Cagliari,M'Bala Nzola,Player's shots on target,1.5,3.6,0.2778,0.0086,0,0.0,0
@@ -42736,25 +42736,25 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-07,Fiorentina vs Cagliari,Radu Dragusin,Player's shots on target,0.5,3.2,0.3125,0.0712,1,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Franco Mastantuono,To score at least 3 goals,2.5,41.0,0.0244,0.0007,1,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Pedro Goncalves,To score at least 2 goals,1.5,19.0,0.0526,0.0136,1,0.0,0
-2026-12-07,Fiorentina vs Cagliari,Daniel Maldini,To Get a Card,0.5,3.9,0.2564,0.0954,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Marco Brescianini,To score at least 2 goals,1.5,31.0,0.0323,0.0025,1,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Alessandro Deiola,To Score,0.5,8.0,0.125,0.0264,1,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Jacopo Fazzini,To Score,0.5,7.0,0.1429,0.0982,1,0.0,0
-2026-12-07,Fiorentina vs Cagliari,Marco Brescianini,To score at least 2 goals,1.5,31.0,0.0323,0.0025,1,0.0,0
-2026-12-07,Fiorentina vs Cagliari,Radu Dragusin,To score at least 2 goals,1.5,61.0,0.0164,0.0001,1,0.0,0
-2026-12-07,Fiorentina vs Cagliari,Paul Mendy,Player's shots on target,1.5,3.4,0.2941,0.0975,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Alieu Njie,To give an assist,0.5,3.6,0.2778,0.0293,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Radu Dragusin,To Score,0.5,6.75,0.1481,0.0166,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Pedro Goncalves,To Get a Card,0.5,4.7,0.2128,0.1246,1,1.0,1
 2026-12-07,Fiorentina vs Cagliari,Daniel Maldini,To give an assist,0.5,7.0,0.1429,0.0409,1,1.0,1
 2026-12-07,Fiorentina vs Cagliari,Pedro Goncalves,Player's shots on target,0.5,1.76,0.5682,0.471,1,3.0,1
 2026-12-07,Fiorentina vs Cagliari,Franco Mastantuono,Player's shots on target,0.5,1.36,0.7353,0.4785,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Adam Obert,To score at least 2 goals,1.5,151.0,0.0066,0.0001,1,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Cher Ndour,To give an assist,0.5,6.5,0.1538,0.0887,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Paul Mendy,Player's shots on target,1.5,3.4,0.2941,0.0975,1,0.0,0
 2026-12-07,Fiorentina vs Cagliari,M'Bala Nzola,To give an assist,0.5,5.5,0.1818,0.0163,0,0.0,0
-2026-12-07,Fiorentina vs Cagliari,Alieu Njie,To give an assist,0.5,3.6,0.2778,0.0293,0,0.0,0
-2026-12-07,Fiorentina vs Cagliari,Michel Adopo,Player's shots on target,0.5,3.2,0.3125,0.2704,1,2.0,1
-2026-12-07,Fiorentina vs Cagliari,Alessandro Deiola,To Get a Card,0.5,3.3,0.303,0.2013,1,1.0,1
-2026-12-07,Fiorentina vs Cagliari,Radu Dragusin,To Score,0.5,6.75,0.1481,0.0166,1,0.0,0
-2026-12-07,Fiorentina vs Cagliari,Michel Adopo,To Get a Card,0.5,3.6,0.2778,0.0987,1,0.0,0
-2026-12-07,Fiorentina vs Cagliari,Alieu Njie,Player's shots on target,0.5,1.77,0.565,0.1382,0,0.0,0
-2026-12-07,Fiorentina vs Cagliari,Pedro Goncalves,To Get a Card,0.5,4.7,0.2128,0.1246,1,1.0,1
 2026-12-07,Fiorentina vs Cagliari,Marco Brescianini,To Get a Card,0.5,4.7,0.2128,0.0946,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Alessandro Deiola,To Get a Card,0.5,3.3,0.303,0.2013,1,1.0,1
+2026-12-07,Fiorentina vs Cagliari,Michel Adopo,To Get a Card,0.5,3.6,0.2778,0.0987,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Radu Dragusin,To score at least 2 goals,1.5,61.0,0.0164,0.0001,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Alieu Njie,Player's shots on target,0.5,1.77,0.565,0.1382,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Michel Adopo,Player's shots on target,0.5,3.2,0.3125,0.2704,1,2.0,1
 2026-12-07,Fiorentina vs Cagliari,Mateo Pellegrino,Player's shots on target,2.5,4.0,0.25,0.0237,1,4.0,1
 2026-12-07,Fiorentina vs Cagliari,Marco Brescianini,Player's shots on target,0.5,2.25,0.4444,0.2739,1,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Adam Obert,Player's shots on target,0.5,5.3,0.1887,0.1208,1,0.0,0
@@ -42781,7 +42781,7 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-07,Fiorentina vs Cagliari,Alieu Njie,Player's shots on target,1.5,4.2,0.2381,0.01,0,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Paul Mendy,To score at least 3 goals,2.5,111.0,0.009,0.0005,1,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Nicolò Fagioli,To score at least 2 goals,1.5,51.0,0.0196,0.0003,0,0.0,0
-2026-12-07,Fiorentina vs Cagliari,M'Bala Nzola,To Get a Card,0.5,3.8,0.2632,0.0309,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,João Mário,To Get a Card,0.5,4.7,0.2128,0.0235,0,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Alessandro Romano,To Score,0.5,8.0,0.125,0.0634,1,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Marco Brescianini,To Score,0.5,4.6,0.2174,0.0693,1,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Daniel Maldini,To score at least 2 goals,1.5,25.0,0.04,0.0193,1,0.0,0
@@ -42818,7 +42818,6 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-07,Fiorentina vs Cagliari,Paul Mendy,To give an assist,0.5,6.0,0.1667,0.1011,1,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Paul Mendy,Player's shots on target,0.5,1.58,0.6329,0.4077,1,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Marco Brescianini,To give an assist,0.5,6.0,0.1667,0.1018,1,0.0,0
-2026-12-07,Fiorentina vs Cagliari,João Mário,To Get a Card,0.5,4.7,0.2128,0.0235,0,0.0,0
 2026-12-07,Fiorentina vs Cagliari,João Mário,To Score,0.5,8.0,0.125,0.0315,0,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Mateo Pellegrino,To score at least 2 goals,1.5,7.5,0.1333,0.0247,1,2.0,1
 2026-12-07,Fiorentina vs Cagliari,Pedro Goncalves,To give an assist,0.5,3.9,0.2564,0.1915,1,0.0,0
@@ -42827,21 +42826,22 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-07,Fiorentina vs Cagliari,Michel Adopo,To Score,0.5,8.0,0.125,0.0743,1,1.0,1
 2026-12-07,Fiorentina vs Cagliari,Nicolò Fagioli,To Get a Card,0.5,5.0,0.2,0.0275,0,0.0,0
 2026-12-07,Fiorentina vs Cagliari,M'Bala Nzola,Player's shots on target,0.5,1.63,0.6135,0.1284,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,João Mário,Player's shots on target,0.5,3.9,0.2564,0.0867,0,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Alieu Fadera,Player's shots on target,0.5,2.8,0.3571,0.0842,0,0.0,0
-2026-12-07,Fiorentina vs Cagliari,Alieu Njie,To score at least 2 goals,1.5,18.0,0.0556,0.0013,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Alieu Fadera,To Get a Card,0.5,4.0,0.25,0.048,0,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Alieu Fadera,To score at least 2 goals,1.5,67.0,0.0149,0.0004,0,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Alieu Fadera,To Score,0.5,7.0,0.1429,0.0278,0,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Mateo Pellegrino,To Get a Card,0.5,4.8,0.2083,0.128,1,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Nicolò Fagioli,To give an assist,0.5,4.0,0.25,0.025,0,0.0,0
-2026-12-07,Fiorentina vs Cagliari,João Mário,Player's shots on target,0.5,3.9,0.2564,0.0867,0,0.0,0
+2026-12-07,Fiorentina vs Cagliari,Alieu Njie,To score at least 2 goals,1.5,18.0,0.0556,0.0013,0,0.0,0
 2026-12-07,Fiorentina vs Cagliari,M'Bala Nzola,To Score,0.5,3.7,0.2703,0.0479,0,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Alessandro Deiola,Player's shots on target,0.5,3.3,0.303,0.1578,1,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Mateo Pellegrino,Player's shots on target,1.5,2.12,0.4717,0.1238,1,4.0,1
 2026-12-07,Fiorentina vs Cagliari,Christ Inao Oulaï,To give an assist,0.5,5.0,0.2,0.0708,1,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Franco Mastantuono,To score at least 2 goals,1.5,9.5,0.1053,0.0125,1,0.0,0
+2026-12-07,Fiorentina vs Cagliari,M'Bala Nzola,To Get a Card,0.5,3.8,0.2632,0.0309,0,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Alessandro Deiola,To score at least 2 goals,1.5,71.0,0.0141,0.0004,1,0.0,0
 2026-12-07,Fiorentina vs Cagliari,Paul Mendy,To Score,0.5,3.7,0.2703,0.1368,1,0.0,0
-2026-12-07,Fiorentina vs Cagliari,Alieu Fadera,To Get a Card,0.5,4.0,0.25,0.048,0,0.0,0
 2026-12-07,Fiorentina vs Cagliari,M'Bala Nzola,To score at least 2 goals,1.5,19.0,0.0526,0.0012,0,0.0,0
 2026-12-07,Hibernian vs Rangers,Ryan Naderi,To Score,0.5,2.23,0.4484,0.3161,1,2.0,1
 2026-12-07,Hibernian vs Rangers,Josh Mulligan,To Score,0.5,6.0,0.1667,0.0215,1,0.0,0
