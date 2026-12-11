@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 12/12/2026 00:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 12/12/2026 00:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Army Black Knights vs Navy Midshipmen — 12/12 · 21:00
 
