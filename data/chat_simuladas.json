@@ -5851,7 +5851,10 @@
     "away": "Oklahoma City Thunder",
     "txt": "Gana Phoenix Suns",
     "odds": 2.41,
-    "p": 0.45550999999999997
+    "p": 0.45550999999999997,
+    "ok": false,
+    "por": "ganó Oklahoma City Thunder 123-104",
+    "clv": -0.011
    },
    {
     "src": "espn:nba",
@@ -5868,9 +5871,9 @@
   "odds": 12.74,
   "p": 0.09749523994455349,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261210084835438839",
