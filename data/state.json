@@ -1174,9 +1174,8 @@
   "SP2|2026-12-13|Valladolid|Tenerife",
   "P1|2026-12-13|Porto|Estrela",
   "cbb|2026-12-13|Nebraska Cornhuskers|Missouri Tigers",
-  "fc|2414357",
-  "fc|2413850",
-  "cs2|135003",
+  "atp|2026-12-12|Martin Landaluce|Rei Sakamoto",
+  "atp|2026-12-12|Jan Kumstat|Darwin Blanch",
   "fc|2414374",
   "fc|2414378",
   "fc|2414369",
@@ -2174,11 +2173,12 @@
   "fc|2425318",
   "fc|2425320",
   "fc|2425986",
-  "atp|2026-12-12|Martin Landaluce|Rei Sakamoto",
-  "atp|2026-12-12|Jan Kumstat|Darwin Blanch",
   "fc|2425322",
   "fc|2425323",
-  "fc|2426785"
+  "fc|2426785",
+  "fc|2425328",
+  "fc|2425990",
+  "fc|2426449"
  ],
  "signals": [
   {
@@ -5965,109 +5965,6 @@
    "placed": false,
    "result": false,
    "score": "0-2",
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "Ganger_29",
-   "odds": 4.0,
-   "book": "Unibet",
-   "implied": 0.22,
-   "edge": 0.103,
-   "sin_stake": true,
-   "p": 0.276,
-   "key": "fc|2421283",
-   "match": "Ganger_29 vs Tesla",
-   "start": "2026-12-08T22:28:00+00:00",
-   "league": "🎮⚽ FC 27 · LaLiga",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Ganger_29 vs Tesla (LaLiga): goles esperados 2.74-3.69, 1X2 28%/17%/55%. Sin cuotas de casa.",
-   "captured": "2026-12-08T21:50",
-   "version": "81619bd",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "2-3",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "RossFCDK",
-   "odds": 3.0,
-   "book": "Unibet",
-   "implied": 0.29,
-   "edge": 0.369,
-   "sin_stake": true,
-   "p": 0.456,
-   "key": "fc|2420175",
-   "match": "OG vs RossFCDK",
-   "start": "2026-12-08T22:46:00+00:00",
-   "league": "🎮⚽ FC 27 · Portugal Primera",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle OG vs RossFCDK (Portugal Primera): goles esperados 2.81-2.94, 1X2 35%/20%/46%. Sin cuotas de casa.",
-   "captured": "2026-12-08T22:22",
-   "version": "e5b788f",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "4-2",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "D",
-   "pick": "Empate",
-   "odds": 7.5,
-   "book": "Unibet",
-   "implied": 0.117,
-   "edge": 0.167,
-   "sin_stake": true,
-   "p": 0.156,
-   "key": "fc|2420433",
-   "match": "Kosta vs k0mych",
-   "start": "2026-12-08T22:36:00+00:00",
-   "league": "🎮⚽ FC 27 · Argentina Super League 2x6",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Kosta vs k0mych (Argentina Super League 2x6): goles esperados 4.19-4.50, 1X2 37%/16%/47%. Sin cuotas de casa.",
-   "captured": "2026-12-08T22:22",
-   "version": "e5b788f",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "6-5",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "RossFCDK",
-   "odds": 3.1,
-   "book": "Unibet",
-   "implied": 0.28,
-   "edge": 0.106,
-   "sin_stake": true,
-   "p": 0.357,
-   "key": "fc|2420174",
-   "match": "RossFCDK vs hotShot",
-   "start": "2026-12-08T22:34:00+00:00",
-   "league": "🎮⚽ FC 27 · Portugal Primera",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle RossFCDK vs hotShot (Portugal Primera): goles esperados 2.20-2.45, 1X2 36%/22%/42%. Sin cuotas de casa.",
-   "captured": "2026-12-08T22:22",
-   "version": "e5b788f",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "6-5",
-   "result": true,
    "close_p": null,
    "logged": true
   },
@@ -14266,7 +14163,11 @@
    "version": "86bec34",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-1",
+   "close_p": 0.4784,
+   "logged": true
   },
   {
    "market": "A",
@@ -40158,7 +40059,11 @@
    "version": "a36fa12",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-2",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -40174,26 +40079,71 @@
    "start": "2026-12-11T22:22:00+00:00",
    "league": "🎮⚽ FC 27 · Portugal Primera",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 100.345 partidos)",
-    "Goles esperados: KravaRK 2.28 · hrk 2.92",
-    "Ganador: KravaRK 26% · empate 20% · hrk 54%",
-    "Total: más de 5.5 goles 42% · menos 58%",
-    "Hándicap hrk: −1.5 34% · −2.5 20%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: KravaRK ❌✅❌✅✅ | hrk ➖❌✅➖❌",
-    "• Partidos: KravaRK 685 | hrk 1218",
-    "• Liga: Portugal Primera",
-    "• Unibet: 1 2.70 · X 3.60 · 2 2.00 (sin margen 32%/24%/44%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.00 (+8%) · Paf España 2.00 (+8%)"
-   ],
    "context": "EA FC Esoccer Battle KravaRK vs hrk (Portugal Primera): goles esperados 2.28-2.92, 1X2 26%/20%/54%. Sin cuotas de casa.",
    "captured": "2026-12-11T22:19",
    "version": "d398c03",
    "bajas": "",
    "considered": true,
+   "placed": false,
+   "score": "4-3",
+   "result": false,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "H",
+   "pick": "kirman",
+   "odds": 2.35,
+   "book": "Unibet",
+   "implied": 0.37,
+   "edge": 0.149,
+   "sin_stake": true,
+   "p": 0.489,
+   "key": "fc|2425328",
+   "match": "kirman vs Kholys",
+   "start": "2026-12-11T22:58:00+00:00",
+   "league": "🎮⚽ FC 27 · Portugal Primera",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 100.369 partidos)",
+    "Goles esperados: kirman 3.24 · Kholys 2.86",
+    "Ganador: kirman 49% · empate 19% · Kholys 32%",
+    "Total: más de 6.5 goles 41% · menos 59%",
+    "Hándicap kirman: −1.5 32% · −2.5 19%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: kirman ❌❌✅➖✅ | Kholys ❌✅❌✅❌",
+    "• Partidos: kirman 1065 | Kholys 795",
+    "• Liga: Portugal Primera",
+    "• Unibet: 1 2.35 · X 4.25 · 2 2.05 (sin margen 37%/20%/42%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.35 (+15%) · Paf España 2.35 (+15%)"
+   ],
+   "context": "EA FC Esoccer Battle kirman vs Kholys (Portugal Primera): goles esperados 3.24-2.86, 1X2 49%/19%/32%. Sin cuotas de casa.",
+   "captured": "2026-12-11T22:51",
+   "version": "988e80e",
+   "bajas": "",
+   "considered": true,
    "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "Totti",
+   "odds": 2.45,
+   "book": "Unibet",
+   "implied": 0.354,
+   "edge": 0.093,
+   "sin_stake": true,
+   "p": 0.446,
+   "key": "fc|2425990",
+   "match": "Totti vs w1nkos",
+   "start": "2026-12-11T22:50:00+00:00",
+   "league": "🎮⚽ FC 27 · Premier League",
+   "sport": "🎮⚽",
+   "context": "EA FC Esoccer Battle Totti vs w1nkos (Premier League): goles esperados 3.49-3.21, 1X2 45%/18%/37%. Sin cuotas de casa.",
+   "captured": "2026-12-11T22:51",
+   "version": "988e80e",
+   "bajas": "",
+   "considered": true
   }
  ],
  "bank": {
@@ -49376,7 +49326,8 @@
      "line": 2.5,
      "text": "Menos de 2.5 goles"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "B1|2026-12-12|RAAL La Louviere|Antwerp": {
    "match": "RAAL La Louviere vs Antwerp",
@@ -49537,7 +49488,8 @@
      "line": 11.5,
      "text": "Menos de 11.5 faltas de RAAL La Louviere"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "D1|2026-12-12|M'gladbach|Ein Frankfurt": {
    "match": "M'gladbach vs Ein Frankfurt",
@@ -50209,7 +50161,8 @@
      "line": 2.5,
      "text": "Más de 2.5 goles"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "P1|2026-12-12|Maritimo|Rio Ave": {
    "match": "Maritimo vs Rio Ave",
@@ -51240,7 +51193,8 @@
      "line": 12.5,
      "text": "Menos de 12.5 faltas de Brest"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "F1|2026-12-12|Le Havre|Le Mans": {
    "match": "Le Havre vs Le Mans",
@@ -51376,7 +51330,8 @@
      "line": 5.5,
      "text": "Menos de 5.5 tiros a puerta de Le Havre"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "F1|2026-12-12|Nice|Lens": {
    "match": "Nice vs Lens",
@@ -51676,7 +51631,8 @@
      "line": 2.5,
      "text": "Menos de 2.5 goles"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "N1|2026-12-12|Zwolle|Excelsior": {
    "match": "Zwolle vs Excelsior",
@@ -58456,7 +58412,7 @@
    ]
   }
  },
- "combo_sent": "2026-12-11T19:20:05.634004+00:00",
+ "combo_sent": "2026-12-11T22:51:07.416306+00:00",
  "fc_sim_sent": "2026-12-11T17:18:40.942331+00:00",
  "fc_sim_n": 5777,
  "kambi_ok": [
@@ -58817,7 +58773,8 @@
   "nba|2026-12-13|Philadelphia 76ers|Orlando Magic",
   "nba|2026-12-13|Phoenix Suns|Minnesota Timberwolves",
   "nba|2026-12-13|Utah Jazz|Denver Nuggets",
-  "nba|2026-12-13|Portland Trail Blazers|Atlanta Hawks"
+  "nba|2026-12-13|Portland Trail Blazers|Atlanta Hawks",
+  "nba|2026-12-13|Cleveland Cavaliers|Golden State Warriors"
  ],
  "radar_date": "2026-12-11",
  "sgp_res_sent": "2026-12-09T23:01:51.167150+00:00"
