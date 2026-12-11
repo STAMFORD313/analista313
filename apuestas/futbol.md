@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 11/12/2026 18:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 11/12/2026 19:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## A. Lustenau vs Hartberg — 11/12 · 19:30
 
@@ -10939,6 +10939,163 @@ Faltas 8.4 - 7.7: total +21.5 11% · Heerenveen +10.5 23% · Go Ahead Eagles +11
 Tiros a puerta 7.1 - 4.0: total +10.5 54% · Heerenveen +5.5 68% · Go Ahead Eagles +5.5 22%  
 🧩 Crear apuesta: Menos de 11.5 faltas de Go Ahead Eagles + Menos de 2.5 tarjetas de Go Ahead Eagles + Menos de 5.5 tiros a puerta de Go Ahead Eagles → prob. 56%, cuota justa 1.77 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 11.5 faltas de Go Ahead Eagles + Menos de 2.5 tarjetas de Go Ahead Eagles + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Más de 5.5 córners de Heerenveen + Más de 2.5 goles → prob. 19%, cuota justa 5.36  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Go Ahead Eagles + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Más de 5.5 córners de Heerenveen): cuota Unibet aprox. 2.96 (producto de piernas) · prob. 38% · ventaja +12% → 1 u en la banca de simulación  
+
+## Heerenveen vs Go Ahead Eagles — 12/12 · 18:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 2.5 córners de Go Ahead Eagles** @ **1.23** (Unibet) · prob 74% vs casas 74% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.94 - 1.09)  
+1 58% · X 24% · 2 18%  
+1X 82% · X2 42% · 12 76%  
++1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 58%  
+Marcadores: 1-1 11% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Heerenveen ✅✅✅✅✅ | Go Ahead Eagles ❌✅❌❌✅  
+• H2H: 16 desde 2013: 8V-5E-3D · 2.9 goles/partido · +2.5 en 50%  
+• Bajas: Heerenveen: 0 fuera, 1 duda; Go Ahead Eagles: 1 fuera, 3 duda (Pim Saathof)  
+• Favorito de las casas: Heerenveen @ 1.71  
+📐 **Estadísticas esperadas**  
+Córners 6.8 - 4.2: total +10.5 53% · Heerenveen +5.5 61% · Go Ahead Eagles +4.5 40%  
+Tarjetas 1.2 - 1.6: total +3.5 29% · Heerenveen +1.5 32% · Go Ahead Eagles +2.5 20%  
+Faltas 8.4 - 7.7: total +21.5 11% · Heerenveen +10.5 23% · Go Ahead Eagles +11.5 10%  
+Tiros a puerta 7.1 - 4.0: total +10.5 54% · Heerenveen +5.5 68% · Go Ahead Eagles +5.5 22%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Go Ahead Eagles + Menos de 2.5 tarjetas de Go Ahead Eagles + Menos de 5.5 tiros a puerta de Go Ahead Eagles → prob. 56%, cuota justa 1.77 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Go Ahead Eagles + Menos de 2.5 tarjetas de Go Ahead Eagles + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Más de 5.5 córners de Heerenveen + Más de 2.5 goles → prob. 19%, cuota justa 5.36  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Go Ahead Eagles + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Más de 5.5 córners de Heerenveen): cuota Unibet aprox. 2.96 (producto de piernas) · prob. 38% · ventaja +12% → 1 u en la banca de simulación  
+
+## Heerenveen vs Go Ahead Eagles — 12/12 · 18:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 4.5 córners de Go Ahead Eagles** @ **1.67** (Unibet) · prob 58% vs casas 55% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.94 - 1.09)  
+1 58% · X 24% · 2 18%  
+1X 82% · X2 42% · 12 76%  
++1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 58%  
+Marcadores: 1-1 11% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Heerenveen ✅✅✅✅✅ | Go Ahead Eagles ❌✅❌❌✅  
+• H2H: 16 desde 2013: 8V-5E-3D · 2.9 goles/partido · +2.5 en 50%  
+• Bajas: Heerenveen: 0 fuera, 1 duda; Go Ahead Eagles: 1 fuera, 3 duda (Pim Saathof)  
+• Favorito de las casas: Heerenveen @ 1.71  
+📐 **Estadísticas esperadas**  
+Córners 6.8 - 4.2: total +10.5 53% · Heerenveen +5.5 61% · Go Ahead Eagles +4.5 40%  
+Tarjetas 1.2 - 1.6: total +3.5 29% · Heerenveen +1.5 32% · Go Ahead Eagles +2.5 20%  
+Faltas 8.4 - 7.7: total +21.5 11% · Heerenveen +10.5 23% · Go Ahead Eagles +11.5 10%  
+Tiros a puerta 7.1 - 4.0: total +10.5 54% · Heerenveen +5.5 68% · Go Ahead Eagles +5.5 22%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Go Ahead Eagles + Menos de 2.5 tarjetas de Go Ahead Eagles + Menos de 5.5 tiros a puerta de Go Ahead Eagles → prob. 56%, cuota justa 1.77 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Go Ahead Eagles + Menos de 2.5 tarjetas de Go Ahead Eagles + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Más de 5.5 córners de Heerenveen + Más de 2.5 goles → prob. 19%, cuota justa 5.36  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Go Ahead Eagles + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Más de 5.5 córners de Heerenveen): cuota Unibet aprox. 2.96 (producto de piernas) · prob. 38% · ventaja +12% → 1 u en la banca de simulación  
+
+## Heerenveen vs Go Ahead Eagles — 12/12 · 18:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 7.5 córners de Heerenveen** @ **2.95** (Unibet) · prob 34% vs casas 31% · ventaja +1%
+
+- ❌ Valor: ventaja +1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.94 - 1.09)  
+1 58% · X 24% · 2 18%  
+1X 82% · X2 42% · 12 76%  
++1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 58%  
+Marcadores: 1-1 11% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Heerenveen ✅✅✅✅✅ | Go Ahead Eagles ❌✅❌❌✅  
+• H2H: 16 desde 2013: 8V-5E-3D · 2.9 goles/partido · +2.5 en 50%  
+• Bajas: Heerenveen: 0 fuera, 1 duda; Go Ahead Eagles: 1 fuera, 3 duda (Pim Saathof)  
+• Favorito de las casas: Heerenveen @ 1.71  
+📐 **Estadísticas esperadas**  
+Córners 6.8 - 4.2: total +10.5 53% · Heerenveen +5.5 61% · Go Ahead Eagles +4.5 40%  
+Tarjetas 1.2 - 1.6: total +3.5 29% · Heerenveen +1.5 32% · Go Ahead Eagles +2.5 20%  
+Faltas 8.4 - 7.7: total +21.5 11% · Heerenveen +10.5 23% · Go Ahead Eagles +11.5 10%  
+Tiros a puerta 7.1 - 4.0: total +10.5 54% · Heerenveen +5.5 68% · Go Ahead Eagles +5.5 22%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Go Ahead Eagles + Menos de 2.5 tarjetas de Go Ahead Eagles + Menos de 5.5 tiros a puerta de Go Ahead Eagles → prob. 56%, cuota justa 1.77 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Go Ahead Eagles + Menos de 2.5 tarjetas de Go Ahead Eagles + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Más de 5.5 córners de Heerenveen + Más de 2.5 goles → prob. 19%, cuota justa 5.36  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Go Ahead Eagles + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Más de 5.5 córners de Heerenveen): cuota Unibet aprox. 2.96 (producto de piernas) · prob. 38% · ventaja +12% → 1 u en la banca de simulación  
+
+## Heerenveen vs Go Ahead Eagles — 12/12 · 18:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 8.5 córners de Heerenveen** @ **1.19** (Unibet) · prob 75% vs casas 77% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.94 - 1.09)  
+1 58% · X 24% · 2 18%  
+1X 82% · X2 42% · 12 76%  
++1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 58%  
+Marcadores: 1-1 11% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Heerenveen ✅✅✅✅✅ | Go Ahead Eagles ❌✅❌❌✅  
+• H2H: 16 desde 2013: 8V-5E-3D · 2.9 goles/partido · +2.5 en 50%  
+• Bajas: Heerenveen: 0 fuera, 1 duda; Go Ahead Eagles: 1 fuera, 3 duda (Pim Saathof)  
+• Favorito de las casas: Heerenveen @ 1.71  
+📐 **Estadísticas esperadas**  
+Córners 6.8 - 4.2: total +10.5 53% · Heerenveen +5.5 61% · Go Ahead Eagles +4.5 40%  
+Tarjetas 1.2 - 1.6: total +3.5 29% · Heerenveen +1.5 32% · Go Ahead Eagles +2.5 20%  
+Faltas 8.4 - 7.7: total +21.5 11% · Heerenveen +10.5 23% · Go Ahead Eagles +11.5 10%  
+Tiros a puerta 7.1 - 4.0: total +10.5 54% · Heerenveen +5.5 68% · Go Ahead Eagles +5.5 22%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Go Ahead Eagles + Menos de 2.5 tarjetas de Go Ahead Eagles + Menos de 5.5 tiros a puerta de Go Ahead Eagles → prob. 56%, cuota justa 1.77 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Go Ahead Eagles + Menos de 2.5 tarjetas de Go Ahead Eagles + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Más de 5.5 córners de Heerenveen + Más de 2.5 goles → prob. 19%, cuota justa 5.36  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Go Ahead Eagles + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Más de 5.5 córners de Heerenveen): cuota Unibet aprox. 2.96 (producto de piernas) · prob. 38% · ventaja +12% → 1 u en la banca de simulación  
+
+## Heerenveen vs Go Ahead Eagles — 12/12 · 18:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 10.5 córners** @ **1.90** (Unibet) · prob 50% vs casas 48% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.94 - 1.09)  
+1 58% · X 24% · 2 18%  
+1X 82% · X2 42% · 12 76%  
++1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 58%  
+Marcadores: 1-1 11% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Heerenveen ✅✅✅✅✅ | Go Ahead Eagles ❌✅❌❌✅  
+• H2H: 16 desde 2013: 8V-5E-3D · 2.9 goles/partido · +2.5 en 50%  
+• Bajas: Heerenveen: 0 fuera, 1 duda; Go Ahead Eagles: 1 fuera, 3 duda (Pim Saathof)  
+• Favorito de las casas: Heerenveen @ 1.71  
+📐 **Estadísticas esperadas**  
+Córners 6.8 - 4.2: total +10.5 53% · Heerenveen +5.5 61% · Go Ahead Eagles +4.5 40%  
+Tarjetas 1.2 - 1.6: total +3.5 29% · Heerenveen +1.5 32% · Go Ahead Eagles +2.5 20%  
+Faltas 8.4 - 7.7: total +21.5 11% · Heerenveen +10.5 23% · Go Ahead Eagles +11.5 10%  
+Tiros a puerta 7.1 - 4.0: total +10.5 54% · Heerenveen +5.5 68% · Go Ahead Eagles +5.5 22%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Go Ahead Eagles + Menos de 2.5 tarjetas de Go Ahead Eagles + Menos de 5.5 tiros a puerta de Go Ahead Eagles → prob. 56%, cuota justa 1.77 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Go Ahead Eagles + Menos de 2.5 tarjetas de Go Ahead Eagles + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Más de 5.5 córners de Heerenveen + Más de 2.5 goles → prob. 19%, cuota justa 5.36  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Go Ahead Eagles + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Más de 5.5 córners de Heerenveen): cuota Unibet aprox. 2.96 (producto de piernas) · prob. 38% · ventaja +12% → 1 u en la banca de simulación  
+
+## Heerenveen vs Go Ahead Eagles — 12/12 · 18:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 13.5 córners** @ **1.18** (Unibet) · prob 77% vs casas 77% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.94 - 1.09)  
+1 58% · X 24% · 2 18%  
+1X 82% · X2 42% · 12 76%  
++1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 58%  
+Marcadores: 1-1 11% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Heerenveen ✅✅✅✅✅ | Go Ahead Eagles ❌✅❌❌✅  
+• H2H: 16 desde 2013: 8V-5E-3D · 2.9 goles/partido · +2.5 en 50%  
+• Bajas: Heerenveen: 0 fuera, 1 duda; Go Ahead Eagles: 1 fuera, 3 duda (Pim Saathof)  
+• Favorito de las casas: Heerenveen @ 1.71  
+📐 **Estadísticas esperadas**  
+Córners 6.8 - 4.2: total +10.5 53% · Heerenveen +5.5 61% · Go Ahead Eagles +4.5 40%  
+Tarjetas 1.2 - 1.6: total +3.5 29% · Heerenveen +1.5 32% · Go Ahead Eagles +2.5 20%  
+Faltas 8.4 - 7.7: total +21.5 11% · Heerenveen +10.5 23% · Go Ahead Eagles +11.5 10%  
+Tiros a puerta 7.1 - 4.0: total +10.5 54% · Heerenveen +5.5 68% · Go Ahead Eagles +5.5 22%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Go Ahead Eagles + Menos de 2.5 tarjetas de Go Ahead Eagles + Menos de 5.5 tiros a puerta de Go Ahead Eagles → prob. 56%, cuota justa 1.77 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Go Ahead Eagles + Menos de 2.5 tarjetas de Go Ahead Eagles + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Más de 5.5 córners de Heerenveen + Más de 2.5 goles → prob. 19%, cuota justa 5.36  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Go Ahead Eagles + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Más de 5.5 córners de Heerenveen): cuota Unibet aprox. 2.96 (producto de piernas) · prob. 38% · ventaja +12% → 1 u en la banca de simulación  
 
 ## Maritimo vs Rio Ave — 12/12 · 19:00
 
@@ -10964,6 +11121,163 @@ Faltas 15.4 - 13.2: total +26.5 63% · Maritimo +13.5 66% · Rio Ave +13.5 45%
 Tiros a puerta 4.7 - 3.8: total +8.5 47% · Maritimo +4.5 50% · Rio Ave +3.5 51%  
 🧩 Crear apuesta: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo + Menos de 2.5 tarjetas de Maritimo + Menos de 2.5 goles → prob. 14%, cuota justa 7.08  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Rio Ave + Menos de 2.5 goles): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 39% · ventaja -4%  
+
+## Maritimo vs Rio Ave — 12/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 8.5 córners** @ **1.71** (Unibet) · prob 56% vs casas 54% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.11)  
+1 34% · X 31% · 2 35%  
+1X 65% · X2 66% · 12 69%  
++1.5 70% · +2.5 43% · +3.5 22% · Ambos marcan 49%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 9%  
+🔎 **Claves**  
+• Forma: Maritimo ❌❌❌❌❌ | Rio Ave ❌❌❌➖➖  
+• H2H: 30 desde 2005: 10V-13E-7D · 1.9 goles/partido · +2.5 en 30%  
+• Bajas: Maritimo: 2 fuera, 0 duda (Romain Correia, M. van der); Rio Ave: 3 fuera, 3 duda (Francisco Petrasso, Giorgos Liavas, Ryan Guilherme)  
+• Favorito de las casas: Maritimo @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 3.7: total +9.5 47% · Maritimo +5.5 49% · Rio Ave +4.5 31%  
+Tarjetas 2.3 - 2.9: total +5.5 42% · Maritimo +2.5 41% · Rio Ave +2.5 55%  
+Faltas 15.4 - 13.2: total +26.5 63% · Maritimo +13.5 66% · Rio Ave +13.5 45%  
+Tiros a puerta 4.7 - 3.8: total +8.5 47% · Maritimo +4.5 50% · Rio Ave +3.5 51%  
+🧩 Crear apuesta: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo + Menos de 2.5 tarjetas de Maritimo + Menos de 2.5 goles → prob. 14%, cuota justa 7.08  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Rio Ave + Menos de 2.5 goles): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 39% · ventaja -4%  
+
+## Maritimo vs Rio Ave — 12/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 10.5 córners** @ **1.35** (Unibet) · prob 66% vs casas 68% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.11)  
+1 34% · X 31% · 2 35%  
+1X 65% · X2 66% · 12 69%  
++1.5 70% · +2.5 43% · +3.5 22% · Ambos marcan 49%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 9%  
+🔎 **Claves**  
+• Forma: Maritimo ❌❌❌❌❌ | Rio Ave ❌❌❌➖➖  
+• H2H: 30 desde 2005: 10V-13E-7D · 1.9 goles/partido · +2.5 en 30%  
+• Bajas: Maritimo: 2 fuera, 0 duda (Romain Correia, M. van der); Rio Ave: 3 fuera, 3 duda (Francisco Petrasso, Giorgos Liavas, Ryan Guilherme)  
+• Favorito de las casas: Maritimo @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 3.7: total +9.5 47% · Maritimo +5.5 49% · Rio Ave +4.5 31%  
+Tarjetas 2.3 - 2.9: total +5.5 42% · Maritimo +2.5 41% · Rio Ave +2.5 55%  
+Faltas 15.4 - 13.2: total +26.5 63% · Maritimo +13.5 66% · Rio Ave +13.5 45%  
+Tiros a puerta 4.7 - 3.8: total +8.5 47% · Maritimo +4.5 50% · Rio Ave +3.5 51%  
+🧩 Crear apuesta: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo + Menos de 2.5 tarjetas de Maritimo + Menos de 2.5 goles → prob. 14%, cuota justa 7.08  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Rio Ave + Menos de 2.5 goles): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 39% · ventaja -4%  
+
+## Maritimo vs Rio Ave — 12/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 5.5 córners de Maritimo** @ **2.17** (Unibet) · prob 45% vs casas 42% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.11)  
+1 34% · X 31% · 2 35%  
+1X 65% · X2 66% · 12 69%  
++1.5 70% · +2.5 43% · +3.5 22% · Ambos marcan 49%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 9%  
+🔎 **Claves**  
+• Forma: Maritimo ❌❌❌❌❌ | Rio Ave ❌❌❌➖➖  
+• H2H: 30 desde 2005: 10V-13E-7D · 1.9 goles/partido · +2.5 en 30%  
+• Bajas: Maritimo: 2 fuera, 0 duda (Romain Correia, M. van der); Rio Ave: 3 fuera, 3 duda (Francisco Petrasso, Giorgos Liavas, Ryan Guilherme)  
+• Favorito de las casas: Maritimo @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 3.7: total +9.5 47% · Maritimo +5.5 49% · Rio Ave +4.5 31%  
+Tarjetas 2.3 - 2.9: total +5.5 42% · Maritimo +2.5 41% · Rio Ave +2.5 55%  
+Faltas 15.4 - 13.2: total +26.5 63% · Maritimo +13.5 66% · Rio Ave +13.5 45%  
+Tiros a puerta 4.7 - 3.8: total +8.5 47% · Maritimo +4.5 50% · Rio Ave +3.5 51%  
+🧩 Crear apuesta: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo + Menos de 2.5 tarjetas de Maritimo + Menos de 2.5 goles → prob. 14%, cuota justa 7.08  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Rio Ave + Menos de 2.5 goles): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 39% · ventaja -4%  
+
+## Maritimo vs Rio Ave — 12/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 6.5 córners de Maritimo** @ **1.34** (Unibet) · prob 66% vs casas 68% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.11)  
+1 34% · X 31% · 2 35%  
+1X 65% · X2 66% · 12 69%  
++1.5 70% · +2.5 43% · +3.5 22% · Ambos marcan 49%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 9%  
+🔎 **Claves**  
+• Forma: Maritimo ❌❌❌❌❌ | Rio Ave ❌❌❌➖➖  
+• H2H: 30 desde 2005: 10V-13E-7D · 1.9 goles/partido · +2.5 en 30%  
+• Bajas: Maritimo: 2 fuera, 0 duda (Romain Correia, M. van der); Rio Ave: 3 fuera, 3 duda (Francisco Petrasso, Giorgos Liavas, Ryan Guilherme)  
+• Favorito de las casas: Maritimo @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 3.7: total +9.5 47% · Maritimo +5.5 49% · Rio Ave +4.5 31%  
+Tarjetas 2.3 - 2.9: total +5.5 42% · Maritimo +2.5 41% · Rio Ave +2.5 55%  
+Faltas 15.4 - 13.2: total +26.5 63% · Maritimo +13.5 66% · Rio Ave +13.5 45%  
+Tiros a puerta 4.7 - 3.8: total +8.5 47% · Maritimo +4.5 50% · Rio Ave +3.5 51%  
+🧩 Crear apuesta: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo + Menos de 2.5 tarjetas de Maritimo + Menos de 2.5 goles → prob. 14%, cuota justa 7.08  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Rio Ave + Menos de 2.5 goles): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 39% · ventaja -4%  
+
+## Maritimo vs Rio Ave — 12/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 2.5 córners de Rio Ave** @ **1.38** (Unibet) · prob 66% vs casas 66% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.11)  
+1 34% · X 31% · 2 35%  
+1X 65% · X2 66% · 12 69%  
++1.5 70% · +2.5 43% · +3.5 22% · Ambos marcan 49%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 9%  
+🔎 **Claves**  
+• Forma: Maritimo ❌❌❌❌❌ | Rio Ave ❌❌❌➖➖  
+• H2H: 30 desde 2005: 10V-13E-7D · 1.9 goles/partido · +2.5 en 30%  
+• Bajas: Maritimo: 2 fuera, 0 duda (Romain Correia, M. van der); Rio Ave: 3 fuera, 3 duda (Francisco Petrasso, Giorgos Liavas, Ryan Guilherme)  
+• Favorito de las casas: Maritimo @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 3.7: total +9.5 47% · Maritimo +5.5 49% · Rio Ave +4.5 31%  
+Tarjetas 2.3 - 2.9: total +5.5 42% · Maritimo +2.5 41% · Rio Ave +2.5 55%  
+Faltas 15.4 - 13.2: total +26.5 63% · Maritimo +13.5 66% · Rio Ave +13.5 45%  
+Tiros a puerta 4.7 - 3.8: total +8.5 47% · Maritimo +4.5 50% · Rio Ave +3.5 51%  
+🧩 Crear apuesta: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo + Menos de 2.5 tarjetas de Maritimo + Menos de 2.5 goles → prob. 14%, cuota justa 7.08  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Rio Ave + Menos de 2.5 goles): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 39% · ventaja -4%  
+
+## Maritimo vs Rio Ave — 12/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 4.5 córners de Rio Ave** @ **1.41** (Unibet) · prob 67% vs casas 65% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.11)  
+1 34% · X 31% · 2 35%  
+1X 65% · X2 66% · 12 69%  
++1.5 70% · +2.5 43% · +3.5 22% · Ambos marcan 49%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 9%  
+🔎 **Claves**  
+• Forma: Maritimo ❌❌❌❌❌ | Rio Ave ❌❌❌➖➖  
+• H2H: 30 desde 2005: 10V-13E-7D · 1.9 goles/partido · +2.5 en 30%  
+• Bajas: Maritimo: 2 fuera, 0 duda (Romain Correia, M. van der); Rio Ave: 3 fuera, 3 duda (Francisco Petrasso, Giorgos Liavas, Ryan Guilherme)  
+• Favorito de las casas: Maritimo @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 3.7: total +9.5 47% · Maritimo +5.5 49% · Rio Ave +4.5 31%  
+Tarjetas 2.3 - 2.9: total +5.5 42% · Maritimo +2.5 41% · Rio Ave +2.5 55%  
+Faltas 15.4 - 13.2: total +26.5 63% · Maritimo +13.5 66% · Rio Ave +13.5 45%  
+Tiros a puerta 4.7 - 3.8: total +8.5 47% · Maritimo +4.5 50% · Rio Ave +3.5 51%  
+🧩 Crear apuesta: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo + Menos de 2.5 tarjetas de Maritimo + Menos de 2.5 goles → prob. 14%, cuota justa 7.08  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Rio Ave + Menos de 2.5 goles): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 39% · ventaja -4%  
 
 ## SK Rapid vs Ried — 12/12 · 19:30
 
