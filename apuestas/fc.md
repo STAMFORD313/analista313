@@ -1,61 +1,23 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 11/12/2026 06:43 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 11/12/2026 07:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Frantsuz vs imagin — 11/12 · 06:54
+## saportj vs Smetana — 11/12 · 07:26
 
-👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana imagin** @ **3.30** (Unibet) · prob 35% vs casas 26% · ventaja +16%
+👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **8.50** (Unibet) · prob 17% vs casas 10% · ventaja +46%
 
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +46% (mín. 20% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 99.466 partidos)  
-Goles esperados: Frantsuz 5.29 · imagin 4.89  
-Ganador: Frantsuz 51% · empate 14% · imagin 35%  
-Total: más de 10.5 goles 44% · menos 56%  
-Hándicap Frantsuz: −1.5 36% · −2.5 25%  
+📊 **Escenarios** (Poisson por jugador, 99.491 partidos)  
+Goles esperados: saportj 2.32 · Smetana 3.62  
+Ganador: saportj 23% · empate 17% · Smetana 60%  
+Total: más de 5.5 goles 54% · menos 46%  
+Hándicap Smetana: −1.5 46% · −2.5 30%  
 🔎 **Claves**  
-• Forma: Frantsuz ✅❌❌➖✅ | imagin ✅➖➖✅❌  
-• Partidos: Frantsuz 1045 | imagin 640  
-• Liga: Premier League 2x6  
-• Unibet: 1 1.50 · X 5.50 · 2 3.30 (sin margen 58%/16%/26%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.30 (+16%) · Paf España 3.30 (+16%)  
-
-## Dov1n vs Lx7ss — 11/12 · 06:54
-
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Dov1n** @ **2.17** (Unibet) · prob 51% vs casas 40% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 99.466 partidos)  
-Goles esperados: Dov1n 3.69 · Lx7ss 3.22  
-Ganador: Dov1n 51% · empate 17% · Lx7ss 32%  
-Total: más de 6.5 goles 54% · menos 46%  
-Hándicap Dov1n: −1.5 34% · −2.5 22%  
-🔎 **Claves**  
-• Forma: Dov1n ✅✅❌✅❌ | Lx7ss ❌✅✅✅✅  
-• Partidos: Dov1n 1446 | Lx7ss 1480  
-• Liga: Bundesliga  
-• Unibet: 1 2.17 · X 5.40 · 2 2.02 (sin margen 40%/16%/43%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.17 (+10%) · Paf España 2.17 (+10%)  
-
-## Wboy vs Uncle — 11/12 · 07:09
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Wboy** @ **2.90** (Unibet) · prob 37% vs casas 30% · ventaja +8%
-
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 99.466 partidos)  
-Goles esperados: Wboy 3.04 · Uncle 3.17  
-Ganador: Wboy 37% · empate 19% · Uncle 44%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap Uncle: −1.5 29% · −2.5 17%  
-🔎 **Claves**  
-• Forma: Wboy ✅❌✅❌❌ | Uncle ➖❌❌✅➖  
-• Partidos: Wboy 1543 | Uncle 1121  
-• Liga: World Cup A  
-• Unibet: 1 2.90 · X 3.70 · 2 1.87 (sin margen 30%/24%/47%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.90 (+8%) · Paf España 2.90 (+8%)  
+• Forma: saportj ❌➖❌❌❌ | Smetana ❌✅✅✅✅  
+• Partidos: saportj 1557 | Smetana 1813  
+• Liga: MLS  
+• Unibet: 1 3.45 · X 8.50 · 2 1.35 (sin margen 25%/10%/65%) · ventaja +46%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 8.50 (+46%) · Paf España 8.50 (+46%)  
 
