@@ -1,881 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 11/12/2026 19:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Boulogne vs Rodez — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Rodez +0.25 (hándicap asiático)** @ **1.95** (mejor del mercado) · prob 50% vs casas 49% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 1.81)  
-1 37% · X 28% · 2 35%  
-1X 65% · X2 63% · 12 72%  
-+1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 64%  
-Marcadores: 1-1 11% · 1-2 9% · 2-1 7% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Boulogne ➖❌✅❌✅ | Rodez ✅✅❌✅❌  
-• H2H: 2 desde 2025: 0V-0E-2D · 2.0 goles/partido · +2.5 en 50%  
-• Bajas: Boulogne: sin bajas; Rodez: sin bajas  
-• Favorito de las casas: Boulogne @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.3: total +9.5 48% · Boulogne +5.5 41% · Rodez +4.5 42%  
-Tarjetas 1.8 - 2.1: total +4.5 37% · Boulogne +2.5 28% · Rodez +2.5 36%  
-Faltas 12.8 - 15.6: total +29.5 41% · Boulogne +14.5 31% · Rodez +15.5 49%  
-Tiros a puerta 4.7 - 3.7: total +8.5 47% · Boulogne +5.5 34% · Rodez +3.5 50%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Boulogne + Menos de 14.5 faltas de Boulogne + Menos de 5.5 tiros a puerta de Boulogne → prob. 33%, cuota justa 2.99 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Boulogne + Menos de 14.5 faltas de Boulogne + Menos de 5.5 tiros a puerta de Boulogne + Más de 2.5 goles + Menos de 5.5 córners de Boulogne → prob. 12%, cuota justa 8.34  
-
-## Boulogne vs Rodez — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 8.5 córners** @ **1.49** (Unibet) · prob 60% vs casas 60% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 1.81)  
-1 37% · X 28% · 2 35%  
-1X 65% · X2 63% · 12 72%  
-+1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 64%  
-Marcadores: 1-1 11% · 1-2 9% · 2-1 7% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Boulogne ➖❌✅❌✅ | Rodez ✅✅❌✅❌  
-• H2H: 2 desde 2025: 0V-0E-2D · 2.0 goles/partido · +2.5 en 50%  
-• Bajas: Boulogne: sin bajas; Rodez: sin bajas  
-• Favorito de las casas: Boulogne @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.3: total +9.5 48% · Boulogne +5.5 41% · Rodez +4.5 42%  
-Tarjetas 1.8 - 2.1: total +4.5 37% · Boulogne +2.5 28% · Rodez +2.5 36%  
-Faltas 12.8 - 15.6: total +29.5 41% · Boulogne +14.5 31% · Rodez +15.5 49%  
-Tiros a puerta 4.7 - 3.7: total +8.5 47% · Boulogne +5.5 34% · Rodez +3.5 50%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Boulogne + Menos de 14.5 faltas de Boulogne + Menos de 5.5 tiros a puerta de Boulogne → prob. 33%, cuota justa 2.99 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Boulogne + Menos de 14.5 faltas de Boulogne + Menos de 5.5 tiros a puerta de Boulogne + Más de 2.5 goles + Menos de 5.5 córners de Boulogne → prob. 12%, cuota justa 8.34  
-
-## Boulogne vs Rodez — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 10.5 córners** @ **1.49** (Unibet) · prob 62% vs casas 60% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 1.81)  
-1 37% · X 28% · 2 35%  
-1X 65% · X2 63% · 12 72%  
-+1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 64%  
-Marcadores: 1-1 11% · 1-2 9% · 2-1 7% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Boulogne ➖❌✅❌✅ | Rodez ✅✅❌✅❌  
-• H2H: 2 desde 2025: 0V-0E-2D · 2.0 goles/partido · +2.5 en 50%  
-• Bajas: Boulogne: sin bajas; Rodez: sin bajas  
-• Favorito de las casas: Boulogne @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.3: total +9.5 48% · Boulogne +5.5 41% · Rodez +4.5 42%  
-Tarjetas 1.8 - 2.1: total +4.5 37% · Boulogne +2.5 28% · Rodez +2.5 36%  
-Faltas 12.8 - 15.6: total +29.5 41% · Boulogne +14.5 31% · Rodez +15.5 49%  
-Tiros a puerta 4.7 - 3.7: total +8.5 47% · Boulogne +5.5 34% · Rodez +3.5 50%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Boulogne + Menos de 14.5 faltas de Boulogne + Menos de 5.5 tiros a puerta de Boulogne → prob. 33%, cuota justa 2.99 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Boulogne + Menos de 14.5 faltas de Boulogne + Menos de 5.5 tiros a puerta de Boulogne + Más de 2.5 goles + Menos de 5.5 córners de Boulogne → prob. 12%, cuota justa 8.34  
-
-## Boulogne vs Rodez — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 4.5 córners de Rodez** @ **1.80** (Unibet) · prob 46% vs casas 50% · ventaja -17%
-
-- ❌ Valor: ventaja -17% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 1.81)  
-1 37% · X 28% · 2 35%  
-1X 65% · X2 63% · 12 72%  
-+1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 64%  
-Marcadores: 1-1 11% · 1-2 9% · 2-1 7% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Boulogne ➖❌✅❌✅ | Rodez ✅✅❌✅❌  
-• H2H: 2 desde 2025: 0V-0E-2D · 2.0 goles/partido · +2.5 en 50%  
-• Bajas: Boulogne: sin bajas; Rodez: sin bajas  
-• Favorito de las casas: Boulogne @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.3: total +9.5 48% · Boulogne +5.5 41% · Rodez +4.5 42%  
-Tarjetas 1.8 - 2.1: total +4.5 37% · Boulogne +2.5 28% · Rodez +2.5 36%  
-Faltas 12.8 - 15.6: total +29.5 41% · Boulogne +14.5 31% · Rodez +15.5 49%  
-Tiros a puerta 4.7 - 3.7: total +8.5 47% · Boulogne +5.5 34% · Rodez +3.5 50%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Boulogne + Menos de 14.5 faltas de Boulogne + Menos de 5.5 tiros a puerta de Boulogne → prob. 33%, cuota justa 2.99 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Boulogne + Menos de 14.5 faltas de Boulogne + Menos de 5.5 tiros a puerta de Boulogne + Más de 2.5 goles + Menos de 5.5 córners de Boulogne → prob. 12%, cuota justa 8.34  
-
-## Boulogne vs Rodez — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 4.5 córners de Rodez** @ **1.79** (Unibet) · prob 54% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 1.81)  
-1 37% · X 28% · 2 35%  
-1X 65% · X2 63% · 12 72%  
-+1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 64%  
-Marcadores: 1-1 11% · 1-2 9% · 2-1 7% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Boulogne ➖❌✅❌✅ | Rodez ✅✅❌✅❌  
-• H2H: 2 desde 2025: 0V-0E-2D · 2.0 goles/partido · +2.5 en 50%  
-• Bajas: Boulogne: sin bajas; Rodez: sin bajas  
-• Favorito de las casas: Boulogne @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.3: total +9.5 48% · Boulogne +5.5 41% · Rodez +4.5 42%  
-Tarjetas 1.8 - 2.1: total +4.5 37% · Boulogne +2.5 28% · Rodez +2.5 36%  
-Faltas 12.8 - 15.6: total +29.5 41% · Boulogne +14.5 31% · Rodez +15.5 49%  
-Tiros a puerta 4.7 - 3.7: total +8.5 47% · Boulogne +5.5 34% · Rodez +3.5 50%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Boulogne + Menos de 14.5 faltas de Boulogne + Menos de 5.5 tiros a puerta de Boulogne → prob. 33%, cuota justa 2.99 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Boulogne + Menos de 14.5 faltas de Boulogne + Menos de 5.5 tiros a puerta de Boulogne + Más de 2.5 goles + Menos de 5.5 córners de Boulogne → prob. 12%, cuota justa 8.34  
-
-## Boulogne vs Rodez — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 4.5 córners de Boulogne** @ **1.80** (Unibet) · prob 52% vs casas 50% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 1.81)  
-1 37% · X 28% · 2 35%  
-1X 65% · X2 63% · 12 72%  
-+1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 64%  
-Marcadores: 1-1 11% · 1-2 9% · 2-1 7% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Boulogne ➖❌✅❌✅ | Rodez ✅✅❌✅❌  
-• H2H: 2 desde 2025: 0V-0E-2D · 2.0 goles/partido · +2.5 en 50%  
-• Bajas: Boulogne: sin bajas; Rodez: sin bajas  
-• Favorito de las casas: Boulogne @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.3: total +9.5 48% · Boulogne +5.5 41% · Rodez +4.5 42%  
-Tarjetas 1.8 - 2.1: total +4.5 37% · Boulogne +2.5 28% · Rodez +2.5 36%  
-Faltas 12.8 - 15.6: total +29.5 41% · Boulogne +14.5 31% · Rodez +15.5 49%  
-Tiros a puerta 4.7 - 3.7: total +8.5 47% · Boulogne +5.5 34% · Rodez +3.5 50%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Boulogne + Menos de 14.5 faltas de Boulogne + Menos de 5.5 tiros a puerta de Boulogne → prob. 33%, cuota justa 2.99 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Boulogne + Menos de 14.5 faltas de Boulogne + Menos de 5.5 tiros a puerta de Boulogne + Más de 2.5 goles + Menos de 5.5 córners de Boulogne → prob. 12%, cuota justa 8.34  
-
-## Boulogne vs Rodez — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 4.5 córners de Boulogne** @ **1.79** (Unibet) · prob 48% vs casas 50% · ventaja -15%
-
-- ❌ Valor: ventaja -15% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 1.81)  
-1 37% · X 28% · 2 35%  
-1X 65% · X2 63% · 12 72%  
-+1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 64%  
-Marcadores: 1-1 11% · 1-2 9% · 2-1 7% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Boulogne ➖❌✅❌✅ | Rodez ✅✅❌✅❌  
-• H2H: 2 desde 2025: 0V-0E-2D · 2.0 goles/partido · +2.5 en 50%  
-• Bajas: Boulogne: sin bajas; Rodez: sin bajas  
-• Favorito de las casas: Boulogne @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.3: total +9.5 48% · Boulogne +5.5 41% · Rodez +4.5 42%  
-Tarjetas 1.8 - 2.1: total +4.5 37% · Boulogne +2.5 28% · Rodez +2.5 36%  
-Faltas 12.8 - 15.6: total +29.5 41% · Boulogne +14.5 31% · Rodez +15.5 49%  
-Tiros a puerta 4.7 - 3.7: total +8.5 47% · Boulogne +5.5 34% · Rodez +3.5 50%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Boulogne + Menos de 14.5 faltas de Boulogne + Menos de 5.5 tiros a puerta de Boulogne → prob. 33%, cuota justa 2.99 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Boulogne + Menos de 14.5 faltas de Boulogne + Menos de 5.5 tiros a puerta de Boulogne + Más de 2.5 goles + Menos de 5.5 córners de Boulogne → prob. 12%, cuota justa 8.34  
-
-## Guingamp vs Dijon — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Guingamp -0.25 (hándicap asiático)** @ **2.00** (mejor del mercado) · prob 48% vs casas 48% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.45 - 1.35)  
-1 42% · X 29% · 2 29%  
-1X 71% · X2 58% · 12 71%  
-+1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 57%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Guingamp ✅✅❌❌✅ | Dijon ❌✅✅❌➖  
-• H2H: 22 desde 2005: 8V-8E-6D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Guingamp: sin bajas; Dijon: sin bajas  
-• Favorito de las casas: Guingamp @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.0: total +9.5 44% · Guingamp +5.5 42% · Dijon +4.5 36%  
-Tarjetas 1.7 - 2.2: total +4.5 35% · Guingamp +2.5 24% · Dijon +2.5 38%  
-Faltas 11.8 - 17.5: total +29.5 48% · Guingamp +14.5 22% · Dijon +15.5 66%  
-Tiros a puerta 4.9 - 3.7: total +8.5 48% · Guingamp +5.5 36% · Dijon +3.5 49%  
-🧩 Crear apuesta: Menos de 14.5 faltas de Guingamp + Menos de 2.5 tarjetas de Guingamp + Menos de 5.5 tiros a puerta de Guingamp → prob. 38%, cuota justa 2.63 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 14.5 faltas de Guingamp + Menos de 2.5 tarjetas de Guingamp + Menos de 5.5 tiros a puerta de Guingamp + Menos de 4.5 córners de Dijon → prob. 23%, cuota justa 4.40  
-
-## Guingamp vs Dijon — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 7.5 córners** @ **1.38** (Unibet) · prob 67% vs casas 65% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.45 - 1.35)  
-1 42% · X 29% · 2 29%  
-1X 71% · X2 58% · 12 71%  
-+1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 57%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Guingamp ✅✅❌❌✅ | Dijon ❌✅✅❌➖  
-• H2H: 22 desde 2005: 8V-8E-6D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Guingamp: sin bajas; Dijon: sin bajas  
-• Favorito de las casas: Guingamp @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.0: total +9.5 44% · Guingamp +5.5 42% · Dijon +4.5 36%  
-Tarjetas 1.7 - 2.2: total +4.5 35% · Guingamp +2.5 24% · Dijon +2.5 38%  
-Faltas 11.8 - 17.5: total +29.5 48% · Guingamp +14.5 22% · Dijon +15.5 66%  
-Tiros a puerta 4.9 - 3.7: total +8.5 48% · Guingamp +5.5 36% · Dijon +3.5 49%  
-🧩 Crear apuesta: Menos de 14.5 faltas de Guingamp + Menos de 2.5 tarjetas de Guingamp + Menos de 5.5 tiros a puerta de Guingamp → prob. 38%, cuota justa 2.63 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 14.5 faltas de Guingamp + Menos de 2.5 tarjetas de Guingamp + Menos de 5.5 tiros a puerta de Guingamp + Menos de 4.5 córners de Dijon → prob. 23%, cuota justa 4.40  
-
-## Guingamp vs Dijon — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 9.5 córners** @ **1.58** (Unibet) · prob 56% vs casas 57% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.45 - 1.35)  
-1 42% · X 29% · 2 29%  
-1X 71% · X2 58% · 12 71%  
-+1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 57%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Guingamp ✅✅❌❌✅ | Dijon ❌✅✅❌➖  
-• H2H: 22 desde 2005: 8V-8E-6D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Guingamp: sin bajas; Dijon: sin bajas  
-• Favorito de las casas: Guingamp @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.0: total +9.5 44% · Guingamp +5.5 42% · Dijon +4.5 36%  
-Tarjetas 1.7 - 2.2: total +4.5 35% · Guingamp +2.5 24% · Dijon +2.5 38%  
-Faltas 11.8 - 17.5: total +29.5 48% · Guingamp +14.5 22% · Dijon +15.5 66%  
-Tiros a puerta 4.9 - 3.7: total +8.5 48% · Guingamp +5.5 36% · Dijon +3.5 49%  
-🧩 Crear apuesta: Menos de 14.5 faltas de Guingamp + Menos de 2.5 tarjetas de Guingamp + Menos de 5.5 tiros a puerta de Guingamp → prob. 38%, cuota justa 2.63 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 14.5 faltas de Guingamp + Menos de 2.5 tarjetas de Guingamp + Menos de 5.5 tiros a puerta de Guingamp + Menos de 4.5 córners de Dijon → prob. 23%, cuota justa 4.40  
-
-## Guingamp vs Dijon — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 4.5 córners de Dijon** @ **1.85** (Unibet) · prob 42% vs casas 49% · ventaja -21%
-
-- ❌ Valor: ventaja -21% (mín. 8% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.45 - 1.35)  
-1 42% · X 29% · 2 29%  
-1X 71% · X2 58% · 12 71%  
-+1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 57%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Guingamp ✅✅❌❌✅ | Dijon ❌✅✅❌➖  
-• H2H: 22 desde 2005: 8V-8E-6D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Guingamp: sin bajas; Dijon: sin bajas  
-• Favorito de las casas: Guingamp @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.0: total +9.5 44% · Guingamp +5.5 42% · Dijon +4.5 36%  
-Tarjetas 1.7 - 2.2: total +4.5 35% · Guingamp +2.5 24% · Dijon +2.5 38%  
-Faltas 11.8 - 17.5: total +29.5 48% · Guingamp +14.5 22% · Dijon +15.5 66%  
-Tiros a puerta 4.9 - 3.7: total +8.5 48% · Guingamp +5.5 36% · Dijon +3.5 49%  
-🧩 Crear apuesta: Menos de 14.5 faltas de Guingamp + Menos de 2.5 tarjetas de Guingamp + Menos de 5.5 tiros a puerta de Guingamp → prob. 38%, cuota justa 2.63 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 14.5 faltas de Guingamp + Menos de 2.5 tarjetas de Guingamp + Menos de 5.5 tiros a puerta de Guingamp + Menos de 4.5 córners de Dijon → prob. 23%, cuota justa 4.40  
-
-## Guingamp vs Dijon — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 4.5 córners de Dijon** @ **1.75** (Unibet) · prob 57% vs casas 51% · ventaja +1%
-
-- ❌ Valor: ventaja +1% (mín. 8% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.45 - 1.35)  
-1 42% · X 29% · 2 29%  
-1X 71% · X2 58% · 12 71%  
-+1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 57%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Guingamp ✅✅❌❌✅ | Dijon ❌✅✅❌➖  
-• H2H: 22 desde 2005: 8V-8E-6D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Guingamp: sin bajas; Dijon: sin bajas  
-• Favorito de las casas: Guingamp @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.0: total +9.5 44% · Guingamp +5.5 42% · Dijon +4.5 36%  
-Tarjetas 1.7 - 2.2: total +4.5 35% · Guingamp +2.5 24% · Dijon +2.5 38%  
-Faltas 11.8 - 17.5: total +29.5 48% · Guingamp +14.5 22% · Dijon +15.5 66%  
-Tiros a puerta 4.9 - 3.7: total +8.5 48% · Guingamp +5.5 36% · Dijon +3.5 49%  
-🧩 Crear apuesta: Menos de 14.5 faltas de Guingamp + Menos de 2.5 tarjetas de Guingamp + Menos de 5.5 tiros a puerta de Guingamp → prob. 38%, cuota justa 2.63 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 14.5 faltas de Guingamp + Menos de 2.5 tarjetas de Guingamp + Menos de 5.5 tiros a puerta de Guingamp + Menos de 4.5 córners de Dijon → prob. 23%, cuota justa 4.40  
-
-## Guingamp vs Dijon — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 4.5 córners de Guingamp** @ **2.02** (Unibet) · prob 50% vs casas 44% · ventaja +2%
-
-- ❌ Valor: ventaja +2% (mín. 8% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.45 - 1.35)  
-1 42% · X 29% · 2 29%  
-1X 71% · X2 58% · 12 71%  
-+1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 57%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Guingamp ✅✅❌❌✅ | Dijon ❌✅✅❌➖  
-• H2H: 22 desde 2005: 8V-8E-6D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Guingamp: sin bajas; Dijon: sin bajas  
-• Favorito de las casas: Guingamp @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.0: total +9.5 44% · Guingamp +5.5 42% · Dijon +4.5 36%  
-Tarjetas 1.7 - 2.2: total +4.5 35% · Guingamp +2.5 24% · Dijon +2.5 38%  
-Faltas 11.8 - 17.5: total +29.5 48% · Guingamp +14.5 22% · Dijon +15.5 66%  
-Tiros a puerta 4.9 - 3.7: total +8.5 48% · Guingamp +5.5 36% · Dijon +3.5 49%  
-🧩 Crear apuesta: Menos de 14.5 faltas de Guingamp + Menos de 2.5 tarjetas de Guingamp + Menos de 5.5 tiros a puerta de Guingamp → prob. 38%, cuota justa 2.63 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 14.5 faltas de Guingamp + Menos de 2.5 tarjetas de Guingamp + Menos de 5.5 tiros a puerta de Guingamp + Menos de 4.5 córners de Dijon → prob. 23%, cuota justa 4.40  
-
-## Guingamp vs Dijon — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 4.5 córners de Guingamp** @ **1.61** (Unibet) · prob 50% vs casas 56% · ventaja -20%
-
-- ❌ Valor: ventaja -20% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.45 - 1.35)  
-1 42% · X 29% · 2 29%  
-1X 71% · X2 58% · 12 71%  
-+1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 57%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Guingamp ✅✅❌❌✅ | Dijon ❌✅✅❌➖  
-• H2H: 22 desde 2005: 8V-8E-6D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Guingamp: sin bajas; Dijon: sin bajas  
-• Favorito de las casas: Guingamp @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.0: total +9.5 44% · Guingamp +5.5 42% · Dijon +4.5 36%  
-Tarjetas 1.7 - 2.2: total +4.5 35% · Guingamp +2.5 24% · Dijon +2.5 38%  
-Faltas 11.8 - 17.5: total +29.5 48% · Guingamp +14.5 22% · Dijon +15.5 66%  
-Tiros a puerta 4.9 - 3.7: total +8.5 48% · Guingamp +5.5 36% · Dijon +3.5 49%  
-🧩 Crear apuesta: Menos de 14.5 faltas de Guingamp + Menos de 2.5 tarjetas de Guingamp + Menos de 5.5 tiros a puerta de Guingamp → prob. 38%, cuota justa 2.63 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 14.5 faltas de Guingamp + Menos de 2.5 tarjetas de Guingamp + Menos de 5.5 tiros a puerta de Guingamp + Menos de 4.5 córners de Dijon → prob. 23%, cuota justa 4.40  
-
-## Laval vs Dunkerque — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 2.5 goles** @ **1.85** (Bet365) · prob 52% vs casas 52% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ goles» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.38 - 1.50)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Laval ❌✅❌✅➖ | Dunkerque ➖❌✅✅✅  
-• H2H: 6 desde 2023: 3V-1E-2D · 2.5 goles/partido · +2.5 en 50%  
-• Bajas: Laval: sin bajas; Dunkerque: sin bajas  
-• Favorito de las casas: Laval @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.0: total +9.5 44% · Laval +5.5 41% · Dunkerque +4.5 37%  
-Tarjetas 1.9 - 2.2: total +4.5 40% · Laval +2.5 31% · Dunkerque +2.5 39%  
-Faltas 15.6 - 13.4: total +29.5 45% · Laval +14.5 58% · Dunkerque +15.5 28%  
-Tiros a puerta 4.7 - 3.7: total +8.5 46% · Laval +5.5 34% · Dunkerque +3.5 50%  
-🧩 Crear apuesta: Menos de 15.5 faltas de Dunkerque + Menos de 2.5 tarjetas de Laval + Menos de 5.5 tiros a puerta de Laval → prob. 32%, cuota justa 3.11 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 15.5 faltas de Dunkerque + Menos de 2.5 tarjetas de Laval + Menos de 5.5 tiros a puerta de Laval + Menos de 4.5 córners de Dunkerque → prob. 19%, cuota justa 5.27  
-
-## Laval vs Dunkerque — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 4.5 córners de Dunkerque** @ **1.87** (Unibet) · prob 42% vs casas 48% · ventaja -21%
-
-- ❌ Valor: ventaja -21% (mín. 8% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.38 - 1.50)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Laval ❌✅❌✅➖ | Dunkerque ➖❌✅✅✅  
-• H2H: 6 desde 2023: 3V-1E-2D · 2.5 goles/partido · +2.5 en 50%  
-• Bajas: Laval: sin bajas; Dunkerque: sin bajas  
-• Favorito de las casas: Laval @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.0: total +9.5 44% · Laval +5.5 41% · Dunkerque +4.5 37%  
-Tarjetas 1.9 - 2.2: total +4.5 40% · Laval +2.5 31% · Dunkerque +2.5 39%  
-Faltas 15.6 - 13.4: total +29.5 45% · Laval +14.5 58% · Dunkerque +15.5 28%  
-Tiros a puerta 4.7 - 3.7: total +8.5 46% · Laval +5.5 34% · Dunkerque +3.5 50%  
-🧩 Crear apuesta: Menos de 15.5 faltas de Dunkerque + Menos de 2.5 tarjetas de Laval + Menos de 5.5 tiros a puerta de Laval → prob. 32%, cuota justa 3.11 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 15.5 faltas de Dunkerque + Menos de 2.5 tarjetas de Laval + Menos de 5.5 tiros a puerta de Laval + Menos de 4.5 córners de Dunkerque → prob. 19%, cuota justa 5.27  
-
-## Laval vs Dunkerque — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 4.5 córners de Dunkerque** @ **1.73** (Unibet) · prob 58% vs casas 52% · ventaja -0%
-
-- ❌ Valor: ventaja -0% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.38 - 1.50)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Laval ❌✅❌✅➖ | Dunkerque ➖❌✅✅✅  
-• H2H: 6 desde 2023: 3V-1E-2D · 2.5 goles/partido · +2.5 en 50%  
-• Bajas: Laval: sin bajas; Dunkerque: sin bajas  
-• Favorito de las casas: Laval @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.0: total +9.5 44% · Laval +5.5 41% · Dunkerque +4.5 37%  
-Tarjetas 1.9 - 2.2: total +4.5 40% · Laval +2.5 31% · Dunkerque +2.5 39%  
-Faltas 15.6 - 13.4: total +29.5 45% · Laval +14.5 58% · Dunkerque +15.5 28%  
-Tiros a puerta 4.7 - 3.7: total +8.5 46% · Laval +5.5 34% · Dunkerque +3.5 50%  
-🧩 Crear apuesta: Menos de 15.5 faltas de Dunkerque + Menos de 2.5 tarjetas de Laval + Menos de 5.5 tiros a puerta de Laval → prob. 32%, cuota justa 3.11 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 15.5 faltas de Dunkerque + Menos de 2.5 tarjetas de Laval + Menos de 5.5 tiros a puerta de Laval + Menos de 4.5 córners de Dunkerque → prob. 19%, cuota justa 5.27  
-
-## Laval vs Dunkerque — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 4.5 córners de Laval** @ **1.87** (Unibet) · prob 52% vs casas 48% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.38 - 1.50)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Laval ❌✅❌✅➖ | Dunkerque ➖❌✅✅✅  
-• H2H: 6 desde 2023: 3V-1E-2D · 2.5 goles/partido · +2.5 en 50%  
-• Bajas: Laval: sin bajas; Dunkerque: sin bajas  
-• Favorito de las casas: Laval @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.0: total +9.5 44% · Laval +5.5 41% · Dunkerque +4.5 37%  
-Tarjetas 1.9 - 2.2: total +4.5 40% · Laval +2.5 31% · Dunkerque +2.5 39%  
-Faltas 15.6 - 13.4: total +29.5 45% · Laval +14.5 58% · Dunkerque +15.5 28%  
-Tiros a puerta 4.7 - 3.7: total +8.5 46% · Laval +5.5 34% · Dunkerque +3.5 50%  
-🧩 Crear apuesta: Menos de 15.5 faltas de Dunkerque + Menos de 2.5 tarjetas de Laval + Menos de 5.5 tiros a puerta de Laval → prob. 32%, cuota justa 3.11 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 15.5 faltas de Dunkerque + Menos de 2.5 tarjetas de Laval + Menos de 5.5 tiros a puerta de Laval + Menos de 4.5 córners de Dunkerque → prob. 19%, cuota justa 5.27  
-
-## Laval vs Dunkerque — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 5.5 córners de Laval** @ **1.40** (Unibet) · prob 62% vs casas 64% · ventaja -14%
-
-- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.38 - 1.50)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Laval ❌✅❌✅➖ | Dunkerque ➖❌✅✅✅  
-• H2H: 6 desde 2023: 3V-1E-2D · 2.5 goles/partido · +2.5 en 50%  
-• Bajas: Laval: sin bajas; Dunkerque: sin bajas  
-• Favorito de las casas: Laval @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.0: total +9.5 44% · Laval +5.5 41% · Dunkerque +4.5 37%  
-Tarjetas 1.9 - 2.2: total +4.5 40% · Laval +2.5 31% · Dunkerque +2.5 39%  
-Faltas 15.6 - 13.4: total +29.5 45% · Laval +14.5 58% · Dunkerque +15.5 28%  
-Tiros a puerta 4.7 - 3.7: total +8.5 46% · Laval +5.5 34% · Dunkerque +3.5 50%  
-🧩 Crear apuesta: Menos de 15.5 faltas de Dunkerque + Menos de 2.5 tarjetas de Laval + Menos de 5.5 tiros a puerta de Laval → prob. 32%, cuota justa 3.11 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 15.5 faltas de Dunkerque + Menos de 2.5 tarjetas de Laval + Menos de 5.5 tiros a puerta de Laval + Menos de 4.5 córners de Dunkerque → prob. 19%, cuota justa 5.27  
-
-## Laval vs Dunkerque — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 9.5 córners** @ **1.92** (Unibet) · prob 45% vs casas 47% · ventaja -13%
-
-- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.38 - 1.50)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Laval ❌✅❌✅➖ | Dunkerque ➖❌✅✅✅  
-• H2H: 6 desde 2023: 3V-1E-2D · 2.5 goles/partido · +2.5 en 50%  
-• Bajas: Laval: sin bajas; Dunkerque: sin bajas  
-• Favorito de las casas: Laval @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.0: total +9.5 44% · Laval +5.5 41% · Dunkerque +4.5 37%  
-Tarjetas 1.9 - 2.2: total +4.5 40% · Laval +2.5 31% · Dunkerque +2.5 39%  
-Faltas 15.6 - 13.4: total +29.5 45% · Laval +14.5 58% · Dunkerque +15.5 28%  
-Tiros a puerta 4.7 - 3.7: total +8.5 46% · Laval +5.5 34% · Dunkerque +3.5 50%  
-🧩 Crear apuesta: Menos de 15.5 faltas de Dunkerque + Menos de 2.5 tarjetas de Laval + Menos de 5.5 tiros a puerta de Laval → prob. 32%, cuota justa 3.11 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 15.5 faltas de Dunkerque + Menos de 2.5 tarjetas de Laval + Menos de 5.5 tiros a puerta de Laval + Menos de 4.5 córners de Dunkerque → prob. 19%, cuota justa 5.27  
-
-## Laval vs Dunkerque — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 11.5 córners** @ **1.25** (Unibet) · prob 74% vs casas 72% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.38 - 1.50)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Laval ❌✅❌✅➖ | Dunkerque ➖❌✅✅✅  
-• H2H: 6 desde 2023: 3V-1E-2D · 2.5 goles/partido · +2.5 en 50%  
-• Bajas: Laval: sin bajas; Dunkerque: sin bajas  
-• Favorito de las casas: Laval @ 2.25  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.0: total +9.5 44% · Laval +5.5 41% · Dunkerque +4.5 37%  
-Tarjetas 1.9 - 2.2: total +4.5 40% · Laval +2.5 31% · Dunkerque +2.5 39%  
-Faltas 15.6 - 13.4: total +29.5 45% · Laval +14.5 58% · Dunkerque +15.5 28%  
-Tiros a puerta 4.7 - 3.7: total +8.5 46% · Laval +5.5 34% · Dunkerque +3.5 50%  
-🧩 Crear apuesta: Menos de 15.5 faltas de Dunkerque + Menos de 2.5 tarjetas de Laval + Menos de 5.5 tiros a puerta de Laval → prob. 32%, cuota justa 3.11 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 15.5 faltas de Dunkerque + Menos de 2.5 tarjetas de Laval + Menos de 5.5 tiros a puerta de Laval + Menos de 4.5 córners de Dunkerque → prob. 19%, cuota justa 5.27  
-
-## Nancy vs Clermont — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Clermont +1 (hándicap asiático)** @ **2.00** (mejor del mercado) · prob 49% vs casas 48% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.25 - 1.25)  
-1 55% · X 26% · 2 19%  
-1X 81% · X2 45% · 12 74%  
-+1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 52%  
-Marcadores: 1-1 13% · 1-0 10% · 0-1 10% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Nancy ✅✅✅✅➖ | Clermont ❌➖✅❌❌  
-• H2H: 16 desde 2013: 7V-3E-6D · 2.8 goles/partido · +2.5 en 56%  
-• Bajas: Nancy: sin bajas; Clermont: sin bajas  
-• Favorito de las casas: Nancy @ 1.47  
-📐 **Estadísticas esperadas**  
-Córners 6.2 - 3.4: total +9.5 49% · Nancy +5.5 55% · Clermont +4.5 27%  
-Tarjetas 1.6 - 2.5: total +4.5 39% · Nancy +2.5 22% · Clermont +2.5 45%  
-Faltas 15.0 - 15.8: total +29.5 57% · Nancy +14.5 53% · Clermont +15.5 51%  
-Tiros a puerta 5.0 - 2.7: total +8.5 37% · Nancy +5.5 38% · Clermont +3.5 30%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Nancy + Menos de 4.5 córners de Clermont + Menos de 3.5 tiros a puerta de Clermont → prob. 42%, cuota justa 2.35 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Nancy + Menos de 4.5 córners de Clermont + Menos de 3.5 tiros a puerta de Clermont + Más de 29.5 faltas → prob. 24%, cuota justa 4.21  
-
-## Nancy vs Clermont — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 8.5 córners** @ **1.66** (Unibet) · prob 58% vs casas 54% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.25 - 1.25)  
-1 55% · X 26% · 2 19%  
-1X 81% · X2 45% · 12 74%  
-+1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 52%  
-Marcadores: 1-1 13% · 1-0 10% · 0-1 10% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Nancy ✅✅✅✅➖ | Clermont ❌➖✅❌❌  
-• H2H: 16 desde 2013: 7V-3E-6D · 2.8 goles/partido · +2.5 en 56%  
-• Bajas: Nancy: sin bajas; Clermont: sin bajas  
-• Favorito de las casas: Nancy @ 1.47  
-📐 **Estadísticas esperadas**  
-Córners 6.2 - 3.4: total +9.5 49% · Nancy +5.5 55% · Clermont +4.5 27%  
-Tarjetas 1.6 - 2.5: total +4.5 39% · Nancy +2.5 22% · Clermont +2.5 45%  
-Faltas 15.0 - 15.8: total +29.5 57% · Nancy +14.5 53% · Clermont +15.5 51%  
-Tiros a puerta 5.0 - 2.7: total +8.5 37% · Nancy +5.5 38% · Clermont +3.5 30%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Nancy + Menos de 4.5 córners de Clermont + Menos de 3.5 tiros a puerta de Clermont → prob. 42%, cuota justa 2.35 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Nancy + Menos de 4.5 córners de Clermont + Menos de 3.5 tiros a puerta de Clermont + Más de 29.5 faltas → prob. 24%, cuota justa 4.21  
-
-## Nancy vs Clermont — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 10.5 córners** @ **1.36** (Unibet) · prob 64% vs casas 66% · ventaja -13%
-
-- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.25 - 1.25)  
-1 55% · X 26% · 2 19%  
-1X 81% · X2 45% · 12 74%  
-+1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 52%  
-Marcadores: 1-1 13% · 1-0 10% · 0-1 10% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Nancy ✅✅✅✅➖ | Clermont ❌➖✅❌❌  
-• H2H: 16 desde 2013: 7V-3E-6D · 2.8 goles/partido · +2.5 en 56%  
-• Bajas: Nancy: sin bajas; Clermont: sin bajas  
-• Favorito de las casas: Nancy @ 1.47  
-📐 **Estadísticas esperadas**  
-Córners 6.2 - 3.4: total +9.5 49% · Nancy +5.5 55% · Clermont +4.5 27%  
-Tarjetas 1.6 - 2.5: total +4.5 39% · Nancy +2.5 22% · Clermont +2.5 45%  
-Faltas 15.0 - 15.8: total +29.5 57% · Nancy +14.5 53% · Clermont +15.5 51%  
-Tiros a puerta 5.0 - 2.7: total +8.5 37% · Nancy +5.5 38% · Clermont +3.5 30%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Nancy + Menos de 4.5 córners de Clermont + Menos de 3.5 tiros a puerta de Clermont → prob. 42%, cuota justa 2.35 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Nancy + Menos de 4.5 córners de Clermont + Menos de 3.5 tiros a puerta de Clermont + Más de 29.5 faltas → prob. 24%, cuota justa 4.21  
-
-## Nancy vs Clermont — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 5.5 córners de Nancy** @ **1.83** (Unibet) · prob 52% vs casas 49% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.25 - 1.25)  
-1 55% · X 26% · 2 19%  
-1X 81% · X2 45% · 12 74%  
-+1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 52%  
-Marcadores: 1-1 13% · 1-0 10% · 0-1 10% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Nancy ✅✅✅✅➖ | Clermont ❌➖✅❌❌  
-• H2H: 16 desde 2013: 7V-3E-6D · 2.8 goles/partido · +2.5 en 56%  
-• Bajas: Nancy: sin bajas; Clermont: sin bajas  
-• Favorito de las casas: Nancy @ 1.47  
-📐 **Estadísticas esperadas**  
-Córners 6.2 - 3.4: total +9.5 49% · Nancy +5.5 55% · Clermont +4.5 27%  
-Tarjetas 1.6 - 2.5: total +4.5 39% · Nancy +2.5 22% · Clermont +2.5 45%  
-Faltas 15.0 - 15.8: total +29.5 57% · Nancy +14.5 53% · Clermont +15.5 51%  
-Tiros a puerta 5.0 - 2.7: total +8.5 37% · Nancy +5.5 38% · Clermont +3.5 30%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Nancy + Menos de 4.5 córners de Clermont + Menos de 3.5 tiros a puerta de Clermont → prob. 42%, cuota justa 2.35 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Nancy + Menos de 4.5 córners de Clermont + Menos de 3.5 tiros a puerta de Clermont + Más de 29.5 faltas → prob. 24%, cuota justa 4.21  
-
-## Nancy vs Clermont — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 6.5 córners de Nancy** @ **1.44** (Unibet) · prob 60% vs casas 62% · ventaja -14%
-
-- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.25 - 1.25)  
-1 55% · X 26% · 2 19%  
-1X 81% · X2 45% · 12 74%  
-+1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 52%  
-Marcadores: 1-1 13% · 1-0 10% · 0-1 10% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Nancy ✅✅✅✅➖ | Clermont ❌➖✅❌❌  
-• H2H: 16 desde 2013: 7V-3E-6D · 2.8 goles/partido · +2.5 en 56%  
-• Bajas: Nancy: sin bajas; Clermont: sin bajas  
-• Favorito de las casas: Nancy @ 1.47  
-📐 **Estadísticas esperadas**  
-Córners 6.2 - 3.4: total +9.5 49% · Nancy +5.5 55% · Clermont +4.5 27%  
-Tarjetas 1.6 - 2.5: total +4.5 39% · Nancy +2.5 22% · Clermont +2.5 45%  
-Faltas 15.0 - 15.8: total +29.5 57% · Nancy +14.5 53% · Clermont +15.5 51%  
-Tiros a puerta 5.0 - 2.7: total +8.5 37% · Nancy +5.5 38% · Clermont +3.5 30%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Nancy + Menos de 4.5 córners de Clermont + Menos de 3.5 tiros a puerta de Clermont → prob. 42%, cuota justa 2.35 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Nancy + Menos de 4.5 córners de Clermont + Menos de 3.5 tiros a puerta de Clermont + Más de 29.5 faltas → prob. 24%, cuota justa 4.21  
-
-## Nancy vs Clermont — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 3.5 córners de Clermont** @ **2.10** (Unibet) · prob 43% vs casas 43% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.25 - 1.25)  
-1 55% · X 26% · 2 19%  
-1X 81% · X2 45% · 12 74%  
-+1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 52%  
-Marcadores: 1-1 13% · 1-0 10% · 0-1 10% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Nancy ✅✅✅✅➖ | Clermont ❌➖✅❌❌  
-• H2H: 16 desde 2013: 7V-3E-6D · 2.8 goles/partido · +2.5 en 56%  
-• Bajas: Nancy: sin bajas; Clermont: sin bajas  
-• Favorito de las casas: Nancy @ 1.47  
-📐 **Estadísticas esperadas**  
-Córners 6.2 - 3.4: total +9.5 49% · Nancy +5.5 55% · Clermont +4.5 27%  
-Tarjetas 1.6 - 2.5: total +4.5 39% · Nancy +2.5 22% · Clermont +2.5 45%  
-Faltas 15.0 - 15.8: total +29.5 57% · Nancy +14.5 53% · Clermont +15.5 51%  
-Tiros a puerta 5.0 - 2.7: total +8.5 37% · Nancy +5.5 38% · Clermont +3.5 30%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Nancy + Menos de 4.5 córners de Clermont + Menos de 3.5 tiros a puerta de Clermont → prob. 42%, cuota justa 2.35 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Nancy + Menos de 4.5 córners de Clermont + Menos de 3.5 tiros a puerta de Clermont + Más de 29.5 faltas → prob. 24%, cuota justa 4.21  
-
-## Nancy vs Clermont — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 3.5 córners de Clermont** @ **1.56** (Unibet) · prob 57% vs casas 57% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.25 - 1.25)  
-1 55% · X 26% · 2 19%  
-1X 81% · X2 45% · 12 74%  
-+1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 52%  
-Marcadores: 1-1 13% · 1-0 10% · 0-1 10% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Nancy ✅✅✅✅➖ | Clermont ❌➖✅❌❌  
-• H2H: 16 desde 2013: 7V-3E-6D · 2.8 goles/partido · +2.5 en 56%  
-• Bajas: Nancy: sin bajas; Clermont: sin bajas  
-• Favorito de las casas: Nancy @ 1.47  
-📐 **Estadísticas esperadas**  
-Córners 6.2 - 3.4: total +9.5 49% · Nancy +5.5 55% · Clermont +4.5 27%  
-Tarjetas 1.6 - 2.5: total +4.5 39% · Nancy +2.5 22% · Clermont +2.5 45%  
-Faltas 15.0 - 15.8: total +29.5 57% · Nancy +14.5 53% · Clermont +15.5 51%  
-Tiros a puerta 5.0 - 2.7: total +8.5 37% · Nancy +5.5 38% · Clermont +3.5 30%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Nancy + Menos de 4.5 córners de Clermont + Menos de 3.5 tiros a puerta de Clermont → prob. 42%, cuota justa 2.35 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Nancy + Menos de 4.5 córners de Clermont + Menos de 3.5 tiros a puerta de Clermont + Más de 29.5 faltas → prob. 24%, cuota justa 4.21  
-
-## Nantes vs Annecy — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Annecy +1 (hándicap asiático)** @ **1.83** (mejor del mercado) · prob 53% vs casas 52% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.22 - 1.41)  
-1 41% · X 28% · 2 31%  
-1X 69% · X2 59% · 12 72%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Nantes ❌➖✅✅➖ | Annecy ✅❌❌✅➖  
-• H2H: sin precedentes  
-• Bajas: Nantes: sin bajas; Annecy: sin bajas  
-• Favorito de las casas: Nantes @ 1.58  
-📐 **Estadísticas esperadas**  
-Córners 6.2 - 4.0: total +9.5 55% · Nantes +5.5 54% · Annecy +4.5 37%  
-Tarjetas 1.8 - 2.4: total +4.5 40% · Nantes +2.5 26% · Annecy +2.5 42%  
-Faltas 12.9 - 15.2: total +29.5 39% · Nantes +14.5 32% · Annecy +15.5 45%  
-Tiros a puerta 5.0 - 3.3: total +8.5 45% · Nantes +5.5 38% · Annecy +3.5 41%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Nantes + Menos de 14.5 faltas de Nantes + Menos de 4.5 córners de Annecy → prob. 33%, cuota justa 2.99 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Nantes + Menos de 14.5 faltas de Nantes + Menos de 4.5 córners de Annecy + Menos de 5.5 tiros a puerta de Nantes → prob. 19%, cuota justa 5.37  
-
-## Nantes vs Annecy — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 3.5 córners de Annecy** @ **1.78** (Unibet) · prob 52% vs casas 50% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.22 - 1.41)  
-1 41% · X 28% · 2 31%  
-1X 69% · X2 59% · 12 72%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Nantes ❌➖✅✅➖ | Annecy ✅❌❌✅➖  
-• H2H: sin precedentes  
-• Bajas: Nantes: sin bajas; Annecy: sin bajas  
-• Favorito de las casas: Nantes @ 1.58  
-📐 **Estadísticas esperadas**  
-Córners 6.2 - 4.0: total +9.5 55% · Nantes +5.5 54% · Annecy +4.5 37%  
-Tarjetas 1.8 - 2.4: total +4.5 40% · Nantes +2.5 26% · Annecy +2.5 42%  
-Faltas 12.9 - 15.2: total +29.5 39% · Nantes +14.5 32% · Annecy +15.5 45%  
-Tiros a puerta 5.0 - 3.3: total +8.5 45% · Nantes +5.5 38% · Annecy +3.5 41%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Nantes + Menos de 14.5 faltas de Nantes + Menos de 4.5 córners de Annecy → prob. 33%, cuota justa 2.99 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Nantes + Menos de 14.5 faltas de Nantes + Menos de 4.5 córners de Annecy + Menos de 5.5 tiros a puerta de Nantes → prob. 19%, cuota justa 5.37  
-
-## Nantes vs Annecy — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 3.5 córners de Annecy** @ **1.81** (Unibet) · prob 48% vs casas 50% · ventaja -13%
-
-- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.22 - 1.41)  
-1 41% · X 28% · 2 31%  
-1X 69% · X2 59% · 12 72%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Nantes ❌➖✅✅➖ | Annecy ✅❌❌✅➖  
-• H2H: sin precedentes  
-• Bajas: Nantes: sin bajas; Annecy: sin bajas  
-• Favorito de las casas: Nantes @ 1.58  
-📐 **Estadísticas esperadas**  
-Córners 6.2 - 4.0: total +9.5 55% · Nantes +5.5 54% · Annecy +4.5 37%  
-Tarjetas 1.8 - 2.4: total +4.5 40% · Nantes +2.5 26% · Annecy +2.5 42%  
-Faltas 12.9 - 15.2: total +29.5 39% · Nantes +14.5 32% · Annecy +15.5 45%  
-Tiros a puerta 5.0 - 3.3: total +8.5 45% · Nantes +5.5 38% · Annecy +3.5 41%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Nantes + Menos de 14.5 faltas de Nantes + Menos de 4.5 córners de Annecy → prob. 33%, cuota justa 2.99 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Nantes + Menos de 14.5 faltas de Nantes + Menos de 4.5 córners de Annecy + Menos de 5.5 tiros a puerta de Nantes → prob. 19%, cuota justa 5.37  
-
-## Nantes vs Annecy — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 5.5 córners de Nantes** @ **1.70** (Unibet) · prob 54% vs casas 53% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.22 - 1.41)  
-1 41% · X 28% · 2 31%  
-1X 69% · X2 59% · 12 72%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Nantes ❌➖✅✅➖ | Annecy ✅❌❌✅➖  
-• H2H: sin precedentes  
-• Bajas: Nantes: sin bajas; Annecy: sin bajas  
-• Favorito de las casas: Nantes @ 1.58  
-📐 **Estadísticas esperadas**  
-Córners 6.2 - 4.0: total +9.5 55% · Nantes +5.5 54% · Annecy +4.5 37%  
-Tarjetas 1.8 - 2.4: total +4.5 40% · Nantes +2.5 26% · Annecy +2.5 42%  
-Faltas 12.9 - 15.2: total +29.5 39% · Nantes +14.5 32% · Annecy +15.5 45%  
-Tiros a puerta 5.0 - 3.3: total +8.5 45% · Nantes +5.5 38% · Annecy +3.5 41%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Nantes + Menos de 14.5 faltas de Nantes + Menos de 4.5 córners de Annecy → prob. 33%, cuota justa 2.99 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Nantes + Menos de 14.5 faltas de Nantes + Menos de 4.5 córners de Annecy + Menos de 5.5 tiros a puerta de Nantes → prob. 19%, cuota justa 5.37  
-
-## Nantes vs Annecy — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 6.5 córners de Nantes** @ **1.53** (Unibet) · prob 58% vs casas 58% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.22 - 1.41)  
-1 41% · X 28% · 2 31%  
-1X 69% · X2 59% · 12 72%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Nantes ❌➖✅✅➖ | Annecy ✅❌❌✅➖  
-• H2H: sin precedentes  
-• Bajas: Nantes: sin bajas; Annecy: sin bajas  
-• Favorito de las casas: Nantes @ 1.58  
-📐 **Estadísticas esperadas**  
-Córners 6.2 - 4.0: total +9.5 55% · Nantes +5.5 54% · Annecy +4.5 37%  
-Tarjetas 1.8 - 2.4: total +4.5 40% · Nantes +2.5 26% · Annecy +2.5 42%  
-Faltas 12.9 - 15.2: total +29.5 39% · Nantes +14.5 32% · Annecy +15.5 45%  
-Tiros a puerta 5.0 - 3.3: total +8.5 45% · Nantes +5.5 38% · Annecy +3.5 41%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Nantes + Menos de 14.5 faltas de Nantes + Menos de 4.5 córners de Annecy → prob. 33%, cuota justa 2.99 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Nantes + Menos de 14.5 faltas de Nantes + Menos de 4.5 córners de Annecy + Menos de 5.5 tiros a puerta de Nantes → prob. 19%, cuota justa 5.37  
-
-## Nantes vs Annecy — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 8.5 córners** @ **1.45** (Unibet) · prob 65% vs casas 62% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.22 - 1.41)  
-1 41% · X 28% · 2 31%  
-1X 69% · X2 59% · 12 72%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Nantes ❌➖✅✅➖ | Annecy ✅❌❌✅➖  
-• H2H: sin precedentes  
-• Bajas: Nantes: sin bajas; Annecy: sin bajas  
-• Favorito de las casas: Nantes @ 1.58  
-📐 **Estadísticas esperadas**  
-Córners 6.2 - 4.0: total +9.5 55% · Nantes +5.5 54% · Annecy +4.5 37%  
-Tarjetas 1.8 - 2.4: total +4.5 40% · Nantes +2.5 26% · Annecy +2.5 42%  
-Faltas 12.9 - 15.2: total +29.5 39% · Nantes +14.5 32% · Annecy +15.5 45%  
-Tiros a puerta 5.0 - 3.3: total +8.5 45% · Nantes +5.5 38% · Annecy +3.5 41%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Nantes + Menos de 14.5 faltas de Nantes + Menos de 4.5 córners de Annecy → prob. 33%, cuota justa 2.99 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Nantes + Menos de 14.5 faltas de Nantes + Menos de 4.5 córners de Annecy + Menos de 5.5 tiros a puerta de Nantes → prob. 19%, cuota justa 5.37  
-
-## Nantes vs Annecy — 11/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 10.5 córners** @ **1.55** (Unibet) · prob 57% vs casas 58% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.22 - 1.41)  
-1 41% · X 28% · 2 31%  
-1X 69% · X2 59% · 12 72%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Nantes ❌➖✅✅➖ | Annecy ✅❌❌✅➖  
-• H2H: sin precedentes  
-• Bajas: Nantes: sin bajas; Annecy: sin bajas  
-• Favorito de las casas: Nantes @ 1.58  
-📐 **Estadísticas esperadas**  
-Córners 6.2 - 4.0: total +9.5 55% · Nantes +5.5 54% · Annecy +4.5 37%  
-Tarjetas 1.8 - 2.4: total +4.5 40% · Nantes +2.5 26% · Annecy +2.5 42%  
-Faltas 12.9 - 15.2: total +29.5 39% · Nantes +14.5 32% · Annecy +15.5 45%  
-Tiros a puerta 5.0 - 3.3: total +8.5 45% · Nantes +5.5 38% · Annecy +3.5 41%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Nantes + Menos de 14.5 faltas de Nantes + Menos de 4.5 córners de Annecy → prob. 33%, cuota justa 2.99 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Nantes + Menos de 14.5 faltas de Nantes + Menos de 4.5 córners de Annecy + Menos de 5.5 tiros a puerta de Nantes → prob. 19%, cuota justa 5.37  
+Actualizado 11/12/2026 20:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Legia vs Pogon Szczecin — 11/12 · 20:30
 
@@ -11460,6 +10585,156 @@ Tiros a puerta 5.2 - 3.0: total +9.5 32% · Sampdoria +5.5 42% · Vicenza +4.5 2
 
 - ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ goles» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.48 - 1.35)  
+1 33% · X 30% · 2 37%  
+1X 63% · X2 67% · 12 70%  
++1.5 78% · +2.5 54% · +3.5 31% · Ambos marcan 58%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
+🔎 **Claves**  
+• Forma: Metz ➖❌✅✅✅ | Reims ➖✅❌❌✅  
+• H2H: 18 desde 2006: 5V-10E-3D · 1.9 goles/partido · +2.5 en 39%  
+• Bajas: Metz: sin bajas; Reims: sin bajas  
+• Favorito de las casas: Metz @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.4: total +9.5 46% · Metz +5.5 38% · Reims +4.5 43%  
+Tarjetas 1.8 - 2.1: total +4.5 36% · Metz +2.5 28% · Reims +2.5 35%  
+Faltas 14.0 - 13.2: total +29.5 33% · Metz +14.5 43% · Reims +15.5 26%  
+Tiros a puerta 4.7 - 4.5: total +8.5 55% · Metz +5.5 33% · Reims +3.5 63%  
+🧩 Crear apuesta: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz → prob. 35%, cuota justa 2.86 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz + Menos de 5.5 córners de Metz → prob. 23%, cuota justa 4.29  
+
+## Metz vs Reims — 12/12 · 20:00
+
+👀 candidata · 🇫🇷 Ligue 2 · **Más de 8.5 córners** @ **1.50** (Unibet) · prob 59% vs casas 60% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.48 - 1.35)  
+1 33% · X 30% · 2 37%  
+1X 63% · X2 67% · 12 70%  
++1.5 78% · +2.5 54% · +3.5 31% · Ambos marcan 58%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
+🔎 **Claves**  
+• Forma: Metz ➖❌✅✅✅ | Reims ➖✅❌❌✅  
+• H2H: 18 desde 2006: 5V-10E-3D · 1.9 goles/partido · +2.5 en 39%  
+• Bajas: Metz: sin bajas; Reims: sin bajas  
+• Favorito de las casas: Metz @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.4: total +9.5 46% · Metz +5.5 38% · Reims +4.5 43%  
+Tarjetas 1.8 - 2.1: total +4.5 36% · Metz +2.5 28% · Reims +2.5 35%  
+Faltas 14.0 - 13.2: total +29.5 33% · Metz +14.5 43% · Reims +15.5 26%  
+Tiros a puerta 4.7 - 4.5: total +8.5 55% · Metz +5.5 33% · Reims +3.5 63%  
+🧩 Crear apuesta: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz → prob. 35%, cuota justa 2.86 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz + Menos de 5.5 córners de Metz → prob. 23%, cuota justa 4.29  
+
+## Metz vs Reims — 12/12 · 20:00
+
+👀 candidata · 🇫🇷 Ligue 2 · **Menos de 10.5 córners** @ **1.48** (Unibet) · prob 63% vs casas 61% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.48 - 1.35)  
+1 33% · X 30% · 2 37%  
+1X 63% · X2 67% · 12 70%  
++1.5 78% · +2.5 54% · +3.5 31% · Ambos marcan 58%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
+🔎 **Claves**  
+• Forma: Metz ➖❌✅✅✅ | Reims ➖✅❌❌✅  
+• H2H: 18 desde 2006: 5V-10E-3D · 1.9 goles/partido · +2.5 en 39%  
+• Bajas: Metz: sin bajas; Reims: sin bajas  
+• Favorito de las casas: Metz @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.4: total +9.5 46% · Metz +5.5 38% · Reims +4.5 43%  
+Tarjetas 1.8 - 2.1: total +4.5 36% · Metz +2.5 28% · Reims +2.5 35%  
+Faltas 14.0 - 13.2: total +29.5 33% · Metz +14.5 43% · Reims +15.5 26%  
+Tiros a puerta 4.7 - 4.5: total +8.5 55% · Metz +5.5 33% · Reims +3.5 63%  
+🧩 Crear apuesta: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz → prob. 35%, cuota justa 2.86 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz + Menos de 5.5 córners de Metz → prob. 23%, cuota justa 4.29  
+
+## Metz vs Reims — 12/12 · 20:00
+
+👀 candidata · 🇫🇷 Ligue 2 · **Más de 4.5 córners de Reims** @ **1.85** (Unibet) · prob 46% vs casas 48% · ventaja -15%
+
+- ❌ Valor: ventaja -15% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.48 - 1.35)  
+1 33% · X 30% · 2 37%  
+1X 63% · X2 67% · 12 70%  
++1.5 78% · +2.5 54% · +3.5 31% · Ambos marcan 58%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
+🔎 **Claves**  
+• Forma: Metz ➖❌✅✅✅ | Reims ➖✅❌❌✅  
+• H2H: 18 desde 2006: 5V-10E-3D · 1.9 goles/partido · +2.5 en 39%  
+• Bajas: Metz: sin bajas; Reims: sin bajas  
+• Favorito de las casas: Metz @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.4: total +9.5 46% · Metz +5.5 38% · Reims +4.5 43%  
+Tarjetas 1.8 - 2.1: total +4.5 36% · Metz +2.5 28% · Reims +2.5 35%  
+Faltas 14.0 - 13.2: total +29.5 33% · Metz +14.5 43% · Reims +15.5 26%  
+Tiros a puerta 4.7 - 4.5: total +8.5 55% · Metz +5.5 33% · Reims +3.5 63%  
+🧩 Crear apuesta: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz → prob. 35%, cuota justa 2.86 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz + Menos de 5.5 córners de Metz → prob. 23%, cuota justa 4.29  
+
+## Metz vs Reims — 12/12 · 20:00
+
+👀 candidata · 🇫🇷 Ligue 2 · **Menos de 4.5 córners de Reims** @ **1.74** (Unibet) · prob 54% vs casas 52% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.48 - 1.35)  
+1 33% · X 30% · 2 37%  
+1X 63% · X2 67% · 12 70%  
++1.5 78% · +2.5 54% · +3.5 31% · Ambos marcan 58%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
+🔎 **Claves**  
+• Forma: Metz ➖❌✅✅✅ | Reims ➖✅❌❌✅  
+• H2H: 18 desde 2006: 5V-10E-3D · 1.9 goles/partido · +2.5 en 39%  
+• Bajas: Metz: sin bajas; Reims: sin bajas  
+• Favorito de las casas: Metz @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.4: total +9.5 46% · Metz +5.5 38% · Reims +4.5 43%  
+Tarjetas 1.8 - 2.1: total +4.5 36% · Metz +2.5 28% · Reims +2.5 35%  
+Faltas 14.0 - 13.2: total +29.5 33% · Metz +14.5 43% · Reims +15.5 26%  
+Tiros a puerta 4.7 - 4.5: total +8.5 55% · Metz +5.5 33% · Reims +3.5 63%  
+🧩 Crear apuesta: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz → prob. 35%, cuota justa 2.86 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz + Menos de 5.5 córners de Metz → prob. 23%, cuota justa 4.29  
+
+## Metz vs Reims — 12/12 · 20:00
+
+👀 candidata · 🇫🇷 Ligue 2 · **Más de 4.5 córners de Metz** @ **1.75** (Unibet) · prob 52% vs casas 51% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.48 - 1.35)  
+1 33% · X 30% · 2 37%  
+1X 63% · X2 67% · 12 70%  
++1.5 78% · +2.5 54% · +3.5 31% · Ambos marcan 58%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
+🔎 **Claves**  
+• Forma: Metz ➖❌✅✅✅ | Reims ➖✅❌❌✅  
+• H2H: 18 desde 2006: 5V-10E-3D · 1.9 goles/partido · +2.5 en 39%  
+• Bajas: Metz: sin bajas; Reims: sin bajas  
+• Favorito de las casas: Metz @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.4: total +9.5 46% · Metz +5.5 38% · Reims +4.5 43%  
+Tarjetas 1.8 - 2.1: total +4.5 36% · Metz +2.5 28% · Reims +2.5 35%  
+Faltas 14.0 - 13.2: total +29.5 33% · Metz +14.5 43% · Reims +15.5 26%  
+Tiros a puerta 4.7 - 4.5: total +8.5 55% · Metz +5.5 33% · Reims +3.5 63%  
+🧩 Crear apuesta: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz → prob. 35%, cuota justa 2.86 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz + Menos de 5.5 córners de Metz → prob. 23%, cuota justa 4.29  
+
+## Metz vs Reims — 12/12 · 20:00
+
+👀 candidata · 🇫🇷 Ligue 2 · **Menos de 5.5 córners de Metz** @ **1.47** (Unibet) · prob 61% vs casas 61% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.48 - 1.35)  
 1 33% · X 30% · 2 37%  
