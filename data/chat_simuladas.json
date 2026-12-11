@@ -5924,5 +5924,58 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261211220319849358",
+  "creada": "2026-12-11 22:03:19.849399+00:00",
+  "titulo": "Barrido · Combinada cuota 19.6",
+  "legs": [
+   {
+    "src": "espn:nba",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-12 01:00:00+00:00",
+    "home": "Boston Celtics",
+    "away": "San Antonio Spurs",
+    "txt": "Gana Boston Celtics",
+    "odds": 2.1,
+    "p": 0.5134099999999999
+   },
+   {
+    "code": "E0",
+    "start": "2026-12-12 15:00:00+00:00",
+    "home": "Fulham",
+    "away": "Brentford",
+    "txt": "Menos de 3.5 tarjetas",
+    "odds": 2.6,
+    "p": 0.40410410780245787
+   },
+   {
+    "code": "ARG",
+    "start": "2026-12-12 22:00:00+00:00",
+    "home": "Rosario Central",
+    "away": "River Plate",
+    "txt": "Menos de 6.5 tarjetas",
+    "odds": 2.2,
+    "p": 0.5158518101931259
+   },
+   {
+    "src": "espn:nfl",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-13 18:00:00+00:00",
+    "home": "New York Jets",
+    "away": "Denver Broncos",
+    "txt": "Gana Denver Broncos",
+    "odds": 1.633,
+    "p": 0.6345599999999999
+   }
+  ],
+  "odds": 19.62,
+  "p": 0.06791336349768745,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
