@@ -1995,7 +1995,10 @@
   "fc|2424497",
   "fc|2423599",
   "fc|2425036",
-  "fc|2424505"
+  "fc|2424505",
+  "fc|2423609",
+  "fc|2424509",
+  "fc|2425041"
  ],
  "signals": [
   {
@@ -18293,25 +18296,16 @@
    "start": "2026-12-11T02:51:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 99.279 partidos)",
-    "Goles esperados: Kavviro 4.37 · ssstasonn 1.33",
-    "Ganador: Kavviro 88% · empate 8% · ssstasonn 4%",
-    "Total: más de 5.5 goles 51% · menos 49%",
-    "Hándicap Kavviro: −1.5 74% · −2.5 58%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Kavviro ✅✅✅➖✅ | ssstasonn ✅✅❌➖❌",
-    "• Partidos: Kavviro 1420 | ssstasonn 1700",
-    "• Liga: Champions League B",
-    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
-   ],
    "context": "EA FC Esoccer Battle Kavviro vs ssstasonn (Champions League B): goles esperados 4.37-1.33, 1X2 88%/8%/4%. Sin cuotas de casa.",
    "captured": "2026-12-11T01:13",
    "version": "94fe56b",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "7-3",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -18331,7 +18325,11 @@
    "version": "94fe56b",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "4-6",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
