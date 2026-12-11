@@ -996,9 +996,6 @@
   "cbb|2026-12-13|Iowa State Cyclones|North Carolina Central Eagles",
   "cbb|2026-12-14|McNeese Cowboys|Loyola Marymount Lions",
   "cbb|2026-12-14|Washington Huskies|UCLA Bruins",
-  "cs2|135304",
-  "cs2|135306",
-  "cs2|135408",
   "fc|2413219",
   "fc|2413220",
   "fc|2414714",
@@ -1998,7 +1995,10 @@
   "fc|2425042",
   "fc|2424519",
   "fc|2425044",
-  "fc|2424058"
+  "fc|2424058",
+  "fc|2424522",
+  "fc|2424523",
+  "fc|2425046"
  ],
  "signals": [
   {
@@ -3375,7 +3375,11 @@
    "version": "e859efc",
    "bajas": "New England Patriots: 5 fuera, 20 duda (Drake Maye, Carlton Davis III, Christian Barmore); Minnesota Vikings: 3 fuera, 22 duda (Isaiah Rodgers, Blake Cashman, Myles Price)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "9-10",
+   "close_p": 0.4954,
+   "logged": true
   },
   {
    "market": "sph",
@@ -3396,7 +3400,11 @@
    "version": "e859efc",
    "bajas": "New England Patriots: 5 fuera, 20 duda (Drake Maye, Carlton Davis III, Christian Barmore); Minnesota Vikings: 3 fuera, 22 duda (Isaiah Rodgers, Blake Cashman, Myles Price)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "9-10",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -3416,7 +3424,11 @@
    "version": "e859efc",
    "bajas": "New England Patriots: 5 fuera, 20 duda (Drake Maye, Carlton Davis III, Christian Barmore); Minnesota Vikings: 3 fuera, 22 duda (Isaiah Rodgers, Blake Cashman, Myles Price)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "9-10",
+   "close_p": 0.3234,
+   "logged": true
   },
   {
    "market": "home",
@@ -3848,31 +3860,6 @@
    "result": true,
    "score": "3-2",
    "close_p": 0.849,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "URIST",
-   "odds": 3.2,
-   "book": "Unibet",
-   "implied": 0.276,
-   "edge": 0.113,
-   "sin_stake": true,
-   "p": 0.348,
-   "key": "fc|2418692",
-   "match": "Stenido vs URIST",
-   "start": "2026-12-08T04:32:00+00:00",
-   "league": "🎮⚽ FC 27 · LaLiga 2x6",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Stenido vs URIST (LaLiga 2x6): goles esperados 5.11-4.60, 1X2 51%/14%/35%. Sin cuotas de casa.",
-   "captured": "2026-12-08T04:16",
-   "version": "e6a011d",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "7-3",
-   "result": false,
-   "close_p": null,
    "logged": true
   },
   {
@@ -18480,6 +18467,111 @@
    "result": false,
    "close_p": null,
    "logged": true
+  },
+  {
+   "market": "H",
+   "pick": "Hyper",
+   "odds": 2.43,
+   "book": "Unibet",
+   "implied": 0.36,
+   "edge": 0.19,
+   "sin_stake": true,
+   "p": 0.49,
+   "key": "fc|2424522",
+   "match": "Hyper vs Ganger_29",
+   "start": "2026-12-11T04:44:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 99.421 partidos)",
+    "Goles esperados: Hyper 3.77 · Ganger_29 3.31",
+    "Ganador: Hyper 49% · empate 17% · Ganger_29 34%",
+    "Total: más de 7.5 goles 41% · menos 59%",
+    "Hándicap Hyper: −1.5 34% · −2.5 22%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Hyper ➖✅✅✅✅ | Ganger_29 ❌❌❌✅❌",
+    "• Partidos: Hyper 1028 | Ganger_29 1424",
+    "• Liga: Champions League B",
+    "• Unibet: 1 2.43 · X 4.75 · 2 1.92 (sin margen 36%/18%/46%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.43 (+19%) · Paf España 2.43 (+19%)"
+   ],
+   "context": "EA FC Esoccer Battle Hyper vs Ganger_29 (Champions League B): goles esperados 3.77-3.31, 1X2 49%/17%/34%. Sin cuotas de casa.",
+   "captured": "2026-12-11T04:43",
+   "version": "5e62dc2",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Maxa",
+   "odds": 2.16,
+   "book": "Unibet",
+   "implied": 0.402,
+   "edge": 0.112,
+   "sin_stake": true,
+   "p": 0.515,
+   "key": "fc|2424523",
+   "match": "w1nkos vs Maxa",
+   "start": "2026-12-11T04:44:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 99.421 partidos)",
+    "Goles esperados: w1nkos 3.33 · Maxa 4.04",
+    "Ganador: w1nkos 32% · empate 17% · Maxa 51%",
+    "Total: más de 7.5 goles 46% · menos 54%",
+    "Hándicap Maxa: −1.5 38% · −2.5 25%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: w1nkos ➖➖❌❌❌ | Maxa ❌❌➖✅❌",
+    "• Partidos: w1nkos 1685 | Maxa 1332",
+    "• Liga: Champions League B",
+    "• Unibet: 1 2.33 · X 3.85 · 2 2.16 (sin margen 37%/23%/40%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.16 (+11%) · Paf España 2.16 (+11%)"
+   ],
+   "context": "EA FC Esoccer Battle w1nkos vs Maxa (Champions League B): goles esperados 3.33-4.04, 1X2 32%/17%/51%. Sin cuotas de casa.",
+   "captured": "2026-12-11T04:43",
+   "version": "5e62dc2",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "R0ge",
+   "odds": 3.65,
+   "book": "Unibet",
+   "implied": 0.239,
+   "edge": 0.051,
+   "sin_stake": true,
+   "p": 0.288,
+   "key": "fc|2425046",
+   "match": "Kray vs R0ge",
+   "start": "2026-12-11T04:50:00+00:00",
+   "league": "🎮⚽ FC 27 · Serie A",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 99.421 partidos)",
+    "Goles esperados: Kray 2.76 · R0ge 2.18",
+    "Ganador: Kray 50% · empate 21% · R0ge 29%",
+    "Total: más de 4.5 goles 55% · menos 45%",
+    "Hándicap Kray: −1.5 33% · −2.5 19%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Kray ❌✅❌❌❌ | R0ge ❌❌❌❌❌",
+    "• Partidos: Kray 996 | R0ge 888",
+    "• Liga: Serie A",
+    "• Unibet: 1 1.90 · X 2.88 · 2 3.65 (sin margen 46%/30%/24%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 3.65 (+5%) · Paf España 3.65 (+5%)"
+   ],
+   "context": "EA FC Esoccer Battle Kray vs R0ge (Serie A): goles esperados 2.76-2.18, 1X2 50%/21%/29%. Sin cuotas de casa.",
+   "captured": "2026-12-11T04:43",
+   "version": "5e62dc2",
+   "bajas": "",
+   "considered": true,
+   "placed": false
   }
  ],
  "bank": {
@@ -19109,42 +19201,6 @@
    ],
    "anunciada": true
   },
-  "nfl|2026-12-11|New England Patriots|Minnesota Vikings": {
-   "match": "New England Patriots vs Minnesota Vikings",
-   "start": "2026-12-11T01:15Z",
-   "combos": [
-    {
-     "kind": "nfl",
-     "p": 0.1685,
-     "odds": 5.76,
-     "edge": -0.03,
-     "legs": [
-      {
-       "var": "win_home",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.317,
-       "odds": 3.03,
-       "text": "Gana New England Patriots"
-      },
-      {
-       "var": "total_t",
-       "sign": 1,
-       "line": 39.5,
-       "p": 0.503,
-       "odds": 1.901,
-       "text": "Más de 39.5 puntos"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana New England Patriots + Más de 39.5 puntos → prob. 17%, cuota justa 5.93",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 5.76 (producto de piernas) · prob. 17% · ventaja -3%"
-   ]
-  },
   "nfl|2026-12-13|Cincinnati Bengals|Kansas City Chiefs": {
    "match": "Cincinnati Bengals vs Kansas City Chiefs",
    "start": "2026-12-13T18:00Z",
@@ -19535,7 +19591,7 @@
   "SP2|2026-12-09|Granada|Tenerife"
  ],
  "paper_sent": "2026-12-10T23:12:43.570233+00:00",
- "sgp_res_n": 1869,
+ "sgp_res_n": 1870,
  "nba_props_ok": [
   "nba|2026-11-05|Detroit Pistons|Philadelphia 76ers",
   "nba|2026-11-05|Washington Wizards|Atlanta Hawks",
