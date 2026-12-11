@@ -1,531 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 11/12/2026 20:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Bolton vs Wrexham — 11/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Bolton +0 (hándicap asiático)** @ **2.03** (mejor del mercado) · prob 48% vs casas 48% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.25 - 1.51)  
-1 33% · X 29% · 2 38%  
-1X 62% · X2 67% · 12 71%  
-+1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 1-2 9% · 0-1 9% · 2-1 7%  
-🔎 **Claves**  
-• Forma: Bolton ➖❌✅✅✅ | Wrexham ✅➖✅➖✅  
-• H2H: sin precedentes  
-• Bajas: Bolton: sin bajas; Wrexham: 1 fuera, 4 duda (Callum O'Hare)  
-• Favorito de las casas: Wrexham @ 2.60  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 4.7: total +10.5 46% · Bolton +5.5 48% · Wrexham +4.5 48%  
-Tarjetas 1.8 - 1.8: total +4.5 30% · Bolton +2.5 26% · Wrexham +2.5 28%  
-Faltas 8.5 - 11.7: total +22.5 30% · Bolton +11.5 16% · Wrexham +11.5 49%  
-Tiros a puerta 5.0 - 3.5: total +8.5 47% · Bolton +4.5 54% · Wrexham +3.5 45%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Bolton + Menos de 2.5 tarjetas de Bolton → prob. 64%, cuota justa 1.56 (solo vale si la casa paga más)  
-
-## Bolton vs Wrexham — 11/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Más de 10.5 córners** @ **2.33** (Unibet) · prob 43% vs casas 40% · ventaja -0%
-
-- ❌ Valor: ventaja -0% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.25 - 1.51)  
-1 33% · X 29% · 2 38%  
-1X 62% · X2 67% · 12 71%  
-+1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 1-2 9% · 0-1 9% · 2-1 7%  
-🔎 **Claves**  
-• Forma: Bolton ➖❌✅✅✅ | Wrexham ✅➖✅➖✅  
-• H2H: sin precedentes  
-• Bajas: Bolton: sin bajas; Wrexham: 1 fuera, 4 duda (Callum O'Hare)  
-• Favorito de las casas: Wrexham @ 2.60  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 4.7: total +10.5 46% · Bolton +5.5 48% · Wrexham +4.5 48%  
-Tarjetas 1.8 - 1.8: total +4.5 30% · Bolton +2.5 26% · Wrexham +2.5 28%  
-Faltas 8.5 - 11.7: total +22.5 30% · Bolton +11.5 16% · Wrexham +11.5 49%  
-Tiros a puerta 5.0 - 3.5: total +8.5 47% · Bolton +4.5 54% · Wrexham +3.5 45%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Bolton + Menos de 2.5 tarjetas de Bolton → prob. 64%, cuota justa 1.56 (solo vale si la casa paga más)  
-
-## Bolton vs Wrexham — 11/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Menos de 12.5 córners** @ **1.18** (Unibet) · prob 76% vs casas 77% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.25 - 1.51)  
-1 33% · X 29% · 2 38%  
-1X 62% · X2 67% · 12 71%  
-+1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 1-2 9% · 0-1 9% · 2-1 7%  
-🔎 **Claves**  
-• Forma: Bolton ➖❌✅✅✅ | Wrexham ✅➖✅➖✅  
-• H2H: sin precedentes  
-• Bajas: Bolton: sin bajas; Wrexham: 1 fuera, 4 duda (Callum O'Hare)  
-• Favorito de las casas: Wrexham @ 2.60  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 4.7: total +10.5 46% · Bolton +5.5 48% · Wrexham +4.5 48%  
-Tarjetas 1.8 - 1.8: total +4.5 30% · Bolton +2.5 26% · Wrexham +2.5 28%  
-Faltas 8.5 - 11.7: total +22.5 30% · Bolton +11.5 16% · Wrexham +11.5 49%  
-Tiros a puerta 5.0 - 3.5: total +8.5 47% · Bolton +4.5 54% · Wrexham +3.5 45%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Bolton + Menos de 2.5 tarjetas de Bolton → prob. 64%, cuota justa 1.56 (solo vale si la casa paga más)  
-
-## Bolton vs Wrexham — 11/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Más de 3.5 córners de Wrexham** @ **1.48** (Unibet) · prob 63% vs casas 62% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.25 - 1.51)  
-1 33% · X 29% · 2 38%  
-1X 62% · X2 67% · 12 71%  
-+1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 1-2 9% · 0-1 9% · 2-1 7%  
-🔎 **Claves**  
-• Forma: Bolton ➖❌✅✅✅ | Wrexham ✅➖✅➖✅  
-• H2H: sin precedentes  
-• Bajas: Bolton: sin bajas; Wrexham: 1 fuera, 4 duda (Callum O'Hare)  
-• Favorito de las casas: Wrexham @ 2.60  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 4.7: total +10.5 46% · Bolton +5.5 48% · Wrexham +4.5 48%  
-Tarjetas 1.8 - 1.8: total +4.5 30% · Bolton +2.5 26% · Wrexham +2.5 28%  
-Faltas 8.5 - 11.7: total +22.5 30% · Bolton +11.5 16% · Wrexham +11.5 49%  
-Tiros a puerta 5.0 - 3.5: total +8.5 47% · Bolton +4.5 54% · Wrexham +3.5 45%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Bolton + Menos de 2.5 tarjetas de Bolton → prob. 64%, cuota justa 1.56 (solo vale si la casa paga más)  
-
-## Bolton vs Wrexham — 11/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Menos de 7.5 córners de Wrexham** @ **1.10** (Unibet) · prob 85% vs casas 83% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.25 - 1.51)  
-1 33% · X 29% · 2 38%  
-1X 62% · X2 67% · 12 71%  
-+1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 1-2 9% · 0-1 9% · 2-1 7%  
-🔎 **Claves**  
-• Forma: Bolton ➖❌✅✅✅ | Wrexham ✅➖✅➖✅  
-• H2H: sin precedentes  
-• Bajas: Bolton: sin bajas; Wrexham: 1 fuera, 4 duda (Callum O'Hare)  
-• Favorito de las casas: Wrexham @ 2.60  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 4.7: total +10.5 46% · Bolton +5.5 48% · Wrexham +4.5 48%  
-Tarjetas 1.8 - 1.8: total +4.5 30% · Bolton +2.5 26% · Wrexham +2.5 28%  
-Faltas 8.5 - 11.7: total +22.5 30% · Bolton +11.5 16% · Wrexham +11.5 49%  
-Tiros a puerta 5.0 - 3.5: total +8.5 47% · Bolton +4.5 54% · Wrexham +3.5 45%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Bolton + Menos de 2.5 tarjetas de Bolton → prob. 64%, cuota justa 1.56 (solo vale si la casa paga más)  
-
-## Bolton vs Wrexham — 11/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Más de 5.5 córners de Bolton** @ **2.32** (Unibet) · prob 44% vs casas 40% · ventaja +2%
-
-- ❌ Valor: ventaja +2% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.25 - 1.51)  
-1 33% · X 29% · 2 38%  
-1X 62% · X2 67% · 12 71%  
-+1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 1-2 9% · 0-1 9% · 2-1 7%  
-🔎 **Claves**  
-• Forma: Bolton ➖❌✅✅✅ | Wrexham ✅➖✅➖✅  
-• H2H: sin precedentes  
-• Bajas: Bolton: sin bajas; Wrexham: 1 fuera, 4 duda (Callum O'Hare)  
-• Favorito de las casas: Wrexham @ 2.60  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 4.7: total +10.5 46% · Bolton +5.5 48% · Wrexham +4.5 48%  
-Tarjetas 1.8 - 1.8: total +4.5 30% · Bolton +2.5 26% · Wrexham +2.5 28%  
-Faltas 8.5 - 11.7: total +22.5 30% · Bolton +11.5 16% · Wrexham +11.5 49%  
-Tiros a puerta 5.0 - 3.5: total +8.5 47% · Bolton +4.5 54% · Wrexham +3.5 45%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Bolton + Menos de 2.5 tarjetas de Bolton → prob. 64%, cuota justa 1.56 (solo vale si la casa paga más)  
-
-## Bolton vs Wrexham — 11/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Menos de 7.5 córners de Bolton** @ **1.15** (Unibet) · prob 77% vs casas 79% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.25 - 1.51)  
-1 33% · X 29% · 2 38%  
-1X 62% · X2 67% · 12 71%  
-+1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 1-2 9% · 0-1 9% · 2-1 7%  
-🔎 **Claves**  
-• Forma: Bolton ➖❌✅✅✅ | Wrexham ✅➖✅➖✅  
-• H2H: sin precedentes  
-• Bajas: Bolton: sin bajas; Wrexham: 1 fuera, 4 duda (Callum O'Hare)  
-• Favorito de las casas: Wrexham @ 2.60  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 4.7: total +10.5 46% · Bolton +5.5 48% · Wrexham +4.5 48%  
-Tarjetas 1.8 - 1.8: total +4.5 30% · Bolton +2.5 26% · Wrexham +2.5 28%  
-Faltas 8.5 - 11.7: total +22.5 30% · Bolton +11.5 16% · Wrexham +11.5 49%  
-Tiros a puerta 5.0 - 3.5: total +8.5 47% · Bolton +4.5 54% · Wrexham +3.5 45%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Bolton + Menos de 2.5 tarjetas de Bolton → prob. 64%, cuota justa 1.56 (solo vale si la casa paga más)  
-
-## Elche vs Sevilla — 11/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Elche +0.5 (hándicap asiático)** @ **1.93** (mejor del mercado) · prob 51% vs casas 50% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 1.46)  
-1 32% · X 29% · 2 39%  
-1X 61% · X2 68% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 1-2 8% · 2-1 8% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Elche ❌❌➖❌❌ | Sevilla ❌➖➖✅✅  
-• H2H: 12 desde 2014: 1V-5E-6D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Elche: 0 fuera, 2 duda; Sevilla: 1 fuera, 4 duda (Isaac Romero)  
-• Favorito de las casas: Sevilla @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 4.3: total +10.5 31% · Elche +5.5 34% · Sevilla +4.5 42%  
-Tarjetas 2.4 - 2.6: total +4.5 54% · Elche +2.5 42% · Sevilla +2.5 48%  
-Faltas 12.9 - 14.5: total +25.5 62% · Elche +12.5 52% · Sevilla +12.5 68%  
-Tiros a puerta 4.2 - 4.7: total +9.5 40% · Elche +5.5 26% · Sevilla +4.5 49%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Elche + Menos de 10.5 córners + Más de 12.5 faltas de Sevilla → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Elche + Menos de 10.5 córners + Más de 12.5 faltas de Sevilla + Menos de 2.5 tarjetas de Elche + Más de 2.5 goles → prob. 10%, cuota justa 10.22  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Más de 2.5 goles): cuota Unibet aprox. 2.60 (producto de piernas) · prob. 39% · ventaja +1%  
-
-## Elche vs Sevilla — 11/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 2.5 córners de Elche** @ **1.22** (Unibet) · prob 77% vs casas 75% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 1.46)  
-1 32% · X 29% · 2 39%  
-1X 61% · X2 68% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 1-2 8% · 2-1 8% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Elche ❌❌➖❌❌ | Sevilla ❌➖➖✅✅  
-• H2H: 12 desde 2014: 1V-5E-6D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Elche: 0 fuera, 2 duda; Sevilla: 1 fuera, 4 duda (Isaac Romero)  
-• Favorito de las casas: Sevilla @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 4.3: total +10.5 31% · Elche +5.5 34% · Sevilla +4.5 42%  
-Tarjetas 2.4 - 2.6: total +4.5 54% · Elche +2.5 42% · Sevilla +2.5 48%  
-Faltas 12.9 - 14.5: total +25.5 62% · Elche +12.5 52% · Sevilla +12.5 68%  
-Tiros a puerta 4.2 - 4.7: total +9.5 40% · Elche +5.5 26% · Sevilla +4.5 49%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Elche + Menos de 10.5 córners + Más de 12.5 faltas de Sevilla → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Elche + Menos de 10.5 córners + Más de 12.5 faltas de Sevilla + Menos de 2.5 tarjetas de Elche + Más de 2.5 goles → prob. 10%, cuota justa 10.22  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Más de 2.5 goles): cuota Unibet aprox. 2.60 (producto de piernas) · prob. 39% · ventaja +1%  
-
-## Elche vs Sevilla — 11/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 7.5 córners de Elche** @ **1.09** (Unibet) · prob 84% vs casas 84% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 1.46)  
-1 32% · X 29% · 2 39%  
-1X 61% · X2 68% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 1-2 8% · 2-1 8% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Elche ❌❌➖❌❌ | Sevilla ❌➖➖✅✅  
-• H2H: 12 desde 2014: 1V-5E-6D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Elche: 0 fuera, 2 duda; Sevilla: 1 fuera, 4 duda (Isaac Romero)  
-• Favorito de las casas: Sevilla @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 4.3: total +10.5 31% · Elche +5.5 34% · Sevilla +4.5 42%  
-Tarjetas 2.4 - 2.6: total +4.5 54% · Elche +2.5 42% · Sevilla +2.5 48%  
-Faltas 12.9 - 14.5: total +25.5 62% · Elche +12.5 52% · Sevilla +12.5 68%  
-Tiros a puerta 4.2 - 4.7: total +9.5 40% · Elche +5.5 26% · Sevilla +4.5 49%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Elche + Menos de 10.5 córners + Más de 12.5 faltas de Sevilla → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Elche + Menos de 10.5 córners + Más de 12.5 faltas de Sevilla + Menos de 2.5 tarjetas de Elche + Más de 2.5 goles → prob. 10%, cuota justa 10.22  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Más de 2.5 goles): cuota Unibet aprox. 2.60 (producto de piernas) · prob. 39% · ventaja +1%  
-
-## Elche vs Sevilla — 11/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 1.5 córners de Sevilla** @ **1.06** (Unibet) · prob 88% vs casas 87% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 1.46)  
-1 32% · X 29% · 2 39%  
-1X 61% · X2 68% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 1-2 8% · 2-1 8% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Elche ❌❌➖❌❌ | Sevilla ❌➖➖✅✅  
-• H2H: 12 desde 2014: 1V-5E-6D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Elche: 0 fuera, 2 duda; Sevilla: 1 fuera, 4 duda (Isaac Romero)  
-• Favorito de las casas: Sevilla @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 4.3: total +10.5 31% · Elche +5.5 34% · Sevilla +4.5 42%  
-Tarjetas 2.4 - 2.6: total +4.5 54% · Elche +2.5 42% · Sevilla +2.5 48%  
-Faltas 12.9 - 14.5: total +25.5 62% · Elche +12.5 52% · Sevilla +12.5 68%  
-Tiros a puerta 4.2 - 4.7: total +9.5 40% · Elche +5.5 26% · Sevilla +4.5 49%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Elche + Menos de 10.5 córners + Más de 12.5 faltas de Sevilla → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Elche + Menos de 10.5 córners + Más de 12.5 faltas de Sevilla + Menos de 2.5 tarjetas de Elche + Más de 2.5 goles → prob. 10%, cuota justa 10.22  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Más de 2.5 goles): cuota Unibet aprox. 2.60 (producto de piernas) · prob. 39% · ventaja +1%  
-
-## Elche vs Sevilla — 11/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 3.5 córners de Sevilla** @ **2.45** (Unibet) · prob 40% vs casas 38% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 1.46)  
-1 32% · X 29% · 2 39%  
-1X 61% · X2 68% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 1-2 8% · 2-1 8% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Elche ❌❌➖❌❌ | Sevilla ❌➖➖✅✅  
-• H2H: 12 desde 2014: 1V-5E-6D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Elche: 0 fuera, 2 duda; Sevilla: 1 fuera, 4 duda (Isaac Romero)  
-• Favorito de las casas: Sevilla @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 4.3: total +10.5 31% · Elche +5.5 34% · Sevilla +4.5 42%  
-Tarjetas 2.4 - 2.6: total +4.5 54% · Elche +2.5 42% · Sevilla +2.5 48%  
-Faltas 12.9 - 14.5: total +25.5 62% · Elche +12.5 52% · Sevilla +12.5 68%  
-Tiros a puerta 4.2 - 4.7: total +9.5 40% · Elche +5.5 26% · Sevilla +4.5 49%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Elche + Menos de 10.5 córners + Más de 12.5 faltas de Sevilla → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Elche + Menos de 10.5 córners + Más de 12.5 faltas de Sevilla + Menos de 2.5 tarjetas de Elche + Más de 2.5 goles → prob. 10%, cuota justa 10.22  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Más de 2.5 goles): cuota Unibet aprox. 2.60 (producto de piernas) · prob. 39% · ventaja +1%  
-
-## Elche vs Sevilla — 11/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 5.5 córners** @ **1.08** (Unibet) · prob 86% vs casas 84% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 1.46)  
-1 32% · X 29% · 2 39%  
-1X 61% · X2 68% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 1-2 8% · 2-1 8% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Elche ❌❌➖❌❌ | Sevilla ❌➖➖✅✅  
-• H2H: 12 desde 2014: 1V-5E-6D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Elche: 0 fuera, 2 duda; Sevilla: 1 fuera, 4 duda (Isaac Romero)  
-• Favorito de las casas: Sevilla @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 4.3: total +10.5 31% · Elche +5.5 34% · Sevilla +4.5 42%  
-Tarjetas 2.4 - 2.6: total +4.5 54% · Elche +2.5 42% · Sevilla +2.5 48%  
-Faltas 12.9 - 14.5: total +25.5 62% · Elche +12.5 52% · Sevilla +12.5 68%  
-Tiros a puerta 4.2 - 4.7: total +9.5 40% · Elche +5.5 26% · Sevilla +4.5 49%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Elche + Menos de 10.5 córners + Más de 12.5 faltas de Sevilla → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Elche + Menos de 10.5 córners + Más de 12.5 faltas de Sevilla + Menos de 2.5 tarjetas de Elche + Más de 2.5 goles → prob. 10%, cuota justa 10.22  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Más de 2.5 goles): cuota Unibet aprox. 2.60 (producto de piernas) · prob. 39% · ventaja +1%  
-
-## Elche vs Sevilla — 11/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 10.5 córners** @ **1.40** (Unibet) · prob 68% vs casas 66% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 1.46)  
-1 32% · X 29% · 2 39%  
-1X 61% · X2 68% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 1-2 8% · 2-1 8% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Elche ❌❌➖❌❌ | Sevilla ❌➖➖✅✅  
-• H2H: 12 desde 2014: 1V-5E-6D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Elche: 0 fuera, 2 duda; Sevilla: 1 fuera, 4 duda (Isaac Romero)  
-• Favorito de las casas: Sevilla @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 4.3: total +10.5 31% · Elche +5.5 34% · Sevilla +4.5 42%  
-Tarjetas 2.4 - 2.6: total +4.5 54% · Elche +2.5 42% · Sevilla +2.5 48%  
-Faltas 12.9 - 14.5: total +25.5 62% · Elche +12.5 52% · Sevilla +12.5 68%  
-Tiros a puerta 4.2 - 4.7: total +9.5 40% · Elche +5.5 26% · Sevilla +4.5 49%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Elche + Menos de 10.5 córners + Más de 12.5 faltas de Sevilla → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Elche + Menos de 10.5 córners + Más de 12.5 faltas de Sevilla + Menos de 2.5 tarjetas de Elche + Más de 2.5 goles → prob. 10%, cuota justa 10.22  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Más de 2.5 goles): cuota Unibet aprox. 2.60 (producto de piernas) · prob. 39% · ventaja +1%  
-
-## Academico Viseu vs Arouca — 11/12 · 21:15
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 2.5 goles** @ **1.90** (Bet365) · prob 51% vs casas 51% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ goles» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.46 - 1.29)  
-1 35% · X 29% · 2 36%  
-1X 64% · X2 65% · 12 71%  
-+1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 2-1 9% · 1-0 9% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Academico Viseu ✅✅❌❌❌ | Arouca ✅✅❌➖❌  
-• H2H: sin precedentes  
-• Bajas: Academico Viseu: sin bajas; Arouca: 2 fuera, 0 duda (Jose Fontan, Miguel Puche)  
-• Favorito de las casas: Arouca @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.0: total +9.5 43% · Academico Viseu +5.5 40% · Arouca +4.5 37%  
-Tarjetas 2.3 - 2.6: total +5.5 37% · Academico Viseu +2.5 42% · Arouca +2.5 47%  
-Faltas 12.0 - 12.7: total +26.5 35% · Academico Viseu +13.5 32% · Arouca +13.5 40%  
-Tiros a puerta 4.4 - 3.9: total +8.5 44% · Academico Viseu +4.5 44% · Arouca +3.5 53%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Academico Viseu + Menos de 5.5 tarjetas + Menos de 4.5 córners de Arouca → prob. 28%, cuota justa 3.53 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Academico Viseu + Menos de 5.5 tarjetas + Menos de 4.5 córners de Arouca + Menos de 4.5 tiros a puerta de Academico Viseu → prob. 14%, cuota justa 6.98  
-
-## Academico Viseu vs Arouca — 11/12 · 21:15
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 5.5 córners de Academico Viseu** @ **2.80** (Unibet) · prob 36% vs casas 33% · ventaja +2%
-
-- ❌ Valor: ventaja +2% (mín. 8% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.46 - 1.29)  
-1 35% · X 29% · 2 36%  
-1X 64% · X2 65% · 12 71%  
-+1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 2-1 9% · 1-0 9% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Academico Viseu ✅✅❌❌❌ | Arouca ✅✅❌➖❌  
-• H2H: sin precedentes  
-• Bajas: Academico Viseu: sin bajas; Arouca: 2 fuera, 0 duda (Jose Fontan, Miguel Puche)  
-• Favorito de las casas: Arouca @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.0: total +9.5 43% · Academico Viseu +5.5 40% · Arouca +4.5 37%  
-Tarjetas 2.3 - 2.6: total +5.5 37% · Academico Viseu +2.5 42% · Arouca +2.5 47%  
-Faltas 12.0 - 12.7: total +26.5 35% · Academico Viseu +13.5 32% · Arouca +13.5 40%  
-Tiros a puerta 4.4 - 3.9: total +8.5 44% · Academico Viseu +4.5 44% · Arouca +3.5 53%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Academico Viseu + Menos de 5.5 tarjetas + Menos de 4.5 córners de Arouca → prob. 28%, cuota justa 3.53 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Academico Viseu + Menos de 5.5 tarjetas + Menos de 4.5 córners de Arouca + Menos de 4.5 tiros a puerta de Academico Viseu → prob. 14%, cuota justa 6.98  
-
-## Academico Viseu vs Arouca — 11/12 · 21:15
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 5.5 córners de Academico Viseu** @ **1.37** (Unibet) · prob 64% vs casas 67% · ventaja -13%
-
-- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.46 - 1.29)  
-1 35% · X 29% · 2 36%  
-1X 64% · X2 65% · 12 71%  
-+1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 2-1 9% · 1-0 9% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Academico Viseu ✅✅❌❌❌ | Arouca ✅✅❌➖❌  
-• H2H: sin precedentes  
-• Bajas: Academico Viseu: sin bajas; Arouca: 2 fuera, 0 duda (Jose Fontan, Miguel Puche)  
-• Favorito de las casas: Arouca @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.0: total +9.5 43% · Academico Viseu +5.5 40% · Arouca +4.5 37%  
-Tarjetas 2.3 - 2.6: total +5.5 37% · Academico Viseu +2.5 42% · Arouca +2.5 47%  
-Faltas 12.0 - 12.7: total +26.5 35% · Academico Viseu +13.5 32% · Arouca +13.5 40%  
-Tiros a puerta 4.4 - 3.9: total +8.5 44% · Academico Viseu +4.5 44% · Arouca +3.5 53%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Academico Viseu + Menos de 5.5 tarjetas + Menos de 4.5 córners de Arouca → prob. 28%, cuota justa 3.53 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Academico Viseu + Menos de 5.5 tarjetas + Menos de 4.5 córners de Arouca + Menos de 4.5 tiros a puerta de Academico Viseu → prob. 14%, cuota justa 6.98  
-
-## Academico Viseu vs Arouca — 11/12 · 21:15
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 3.5 córners de Arouca** @ **1.52** (Unibet) · prob 57% vs casas 60% · ventaja -14%
-
-- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.46 - 1.29)  
-1 35% · X 29% · 2 36%  
-1X 64% · X2 65% · 12 71%  
-+1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 2-1 9% · 1-0 9% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Academico Viseu ✅✅❌❌❌ | Arouca ✅✅❌➖❌  
-• H2H: sin precedentes  
-• Bajas: Academico Viseu: sin bajas; Arouca: 2 fuera, 0 duda (Jose Fontan, Miguel Puche)  
-• Favorito de las casas: Arouca @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.0: total +9.5 43% · Academico Viseu +5.5 40% · Arouca +4.5 37%  
-Tarjetas 2.3 - 2.6: total +5.5 37% · Academico Viseu +2.5 42% · Arouca +2.5 47%  
-Faltas 12.0 - 12.7: total +26.5 35% · Academico Viseu +13.5 32% · Arouca +13.5 40%  
-Tiros a puerta 4.4 - 3.9: total +8.5 44% · Academico Viseu +4.5 44% · Arouca +3.5 53%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Academico Viseu + Menos de 5.5 tarjetas + Menos de 4.5 córners de Arouca → prob. 28%, cuota justa 3.53 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Academico Viseu + Menos de 5.5 tarjetas + Menos de 4.5 córners de Arouca + Menos de 4.5 tiros a puerta de Academico Viseu → prob. 14%, cuota justa 6.98  
-
-## Academico Viseu vs Arouca — 11/12 · 21:15
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 3.5 córners de Arouca** @ **2.30** (Unibet) · prob 43% vs casas 40% · ventaja -1%
-
-- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.46 - 1.29)  
-1 35% · X 29% · 2 36%  
-1X 64% · X2 65% · 12 71%  
-+1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 2-1 9% · 1-0 9% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Academico Viseu ✅✅❌❌❌ | Arouca ✅✅❌➖❌  
-• H2H: sin precedentes  
-• Bajas: Academico Viseu: sin bajas; Arouca: 2 fuera, 0 duda (Jose Fontan, Miguel Puche)  
-• Favorito de las casas: Arouca @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.0: total +9.5 43% · Academico Viseu +5.5 40% · Arouca +4.5 37%  
-Tarjetas 2.3 - 2.6: total +5.5 37% · Academico Viseu +2.5 42% · Arouca +2.5 47%  
-Faltas 12.0 - 12.7: total +26.5 35% · Academico Viseu +13.5 32% · Arouca +13.5 40%  
-Tiros a puerta 4.4 - 3.9: total +8.5 44% · Academico Viseu +4.5 44% · Arouca +3.5 53%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Academico Viseu + Menos de 5.5 tarjetas + Menos de 4.5 córners de Arouca → prob. 28%, cuota justa 3.53 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Academico Viseu + Menos de 5.5 tarjetas + Menos de 4.5 córners de Arouca + Menos de 4.5 tiros a puerta de Academico Viseu → prob. 14%, cuota justa 6.98  
-
-## Academico Viseu vs Arouca — 11/12 · 21:15
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 8.5 córners** @ **1.71** (Unibet) · prob 55% vs casas 54% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.46 - 1.29)  
-1 35% · X 29% · 2 36%  
-1X 64% · X2 65% · 12 71%  
-+1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 2-1 9% · 1-0 9% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Academico Viseu ✅✅❌❌❌ | Arouca ✅✅❌➖❌  
-• H2H: sin precedentes  
-• Bajas: Academico Viseu: sin bajas; Arouca: 2 fuera, 0 duda (Jose Fontan, Miguel Puche)  
-• Favorito de las casas: Arouca @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.0: total +9.5 43% · Academico Viseu +5.5 40% · Arouca +4.5 37%  
-Tarjetas 2.3 - 2.6: total +5.5 37% · Academico Viseu +2.5 42% · Arouca +2.5 47%  
-Faltas 12.0 - 12.7: total +26.5 35% · Academico Viseu +13.5 32% · Arouca +13.5 40%  
-Tiros a puerta 4.4 - 3.9: total +8.5 44% · Academico Viseu +4.5 44% · Arouca +3.5 53%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Academico Viseu + Menos de 5.5 tarjetas + Menos de 4.5 córners de Arouca → prob. 28%, cuota justa 3.53 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Academico Viseu + Menos de 5.5 tarjetas + Menos de 4.5 córners de Arouca + Menos de 4.5 tiros a puerta de Academico Viseu → prob. 14%, cuota justa 6.98  
-
-## Academico Viseu vs Arouca — 11/12 · 21:15
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 10.5 córners** @ **1.35** (Unibet) · prob 68% vs casas 68% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.46 - 1.29)  
-1 35% · X 29% · 2 36%  
-1X 64% · X2 65% · 12 71%  
-+1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 2-1 9% · 1-0 9% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Academico Viseu ✅✅❌❌❌ | Arouca ✅✅❌➖❌  
-• H2H: sin precedentes  
-• Bajas: Academico Viseu: sin bajas; Arouca: 2 fuera, 0 duda (Jose Fontan, Miguel Puche)  
-• Favorito de las casas: Arouca @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.0: total +9.5 43% · Academico Viseu +5.5 40% · Arouca +4.5 37%  
-Tarjetas 2.3 - 2.6: total +5.5 37% · Academico Viseu +2.5 42% · Arouca +2.5 47%  
-Faltas 12.0 - 12.7: total +26.5 35% · Academico Viseu +13.5 32% · Arouca +13.5 40%  
-Tiros a puerta 4.4 - 3.9: total +8.5 44% · Academico Viseu +4.5 44% · Arouca +3.5 53%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Academico Viseu + Menos de 5.5 tarjetas + Menos de 4.5 córners de Arouca → prob. 28%, cuota justa 3.53 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Academico Viseu + Menos de 5.5 tarjetas + Menos de 4.5 córners de Arouca + Menos de 4.5 tiros a puerta de Academico Viseu → prob. 14%, cuota justa 6.98  
+Actualizado 11/12/2026 21:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Cerezo Osaka vs Machida — 12/12 · 06:00
 
@@ -11492,6 +10967,7 @@ Faltas 9.6 - 12.6: total +21.5 54% · Zwolle +10.5 37% · Excelsior +11.5 59%
 Tiros a puerta 5.1 - 4.2: total +10.5 33% · Zwolle +5.5 40% · Excelsior +5.5 25%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle → prob. 36%, cuota justa 2.74 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle + Más de 2.5 goles → prob. 18%, cuota justa 5.43  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Excelsior + Más de 2.5 goles): cuota Unibet aprox. 2.15 (producto de piernas) · prob. 38% · ventaja -18%  
 
 ## Betis vs Santander — 12/12 · 21:00
 
@@ -11542,6 +11018,162 @@ Faltas 12.2 - 14.6: total +27.5 43% · Las Palmas +14.5 25% · Celta B +13.5 58%
 Tiros a puerta 5.7 - 3.3: total +8.5 53% · Las Palmas +5.5 49% · Celta B +3.5 40%  
 🧩 Crear apuesta: Menos de 14.5 faltas de Las Palmas + Menos de 4.5 córners de Celta B + Menos de 6.5 tarjetas → prob. 37%, cuota justa 2.72 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 14.5 faltas de Las Palmas + Menos de 4.5 córners de Celta B + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Celta B → prob. 23%, cuota justa 4.31  
+
+## Zwolle vs Excelsior — 12/12 · 21:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 6.5 córners de Zwolle** @ **3.00** (Unibet) · prob 34% vs casas 31% · ventaja +3%
+
+- ❌ Valor: ventaja +3% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.44)  
+1 48% · X 26% · 2 26%  
+1X 74% · X2 52% · 12 74%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 60%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Zwolle ✅➖✅➖➖ | Excelsior ❌❌❌✅✅  
+• H2H: 14 desde 2014: 8V-5E-1D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: Zwolle: 0 fuera, 2 duda; Excelsior: 0 fuera, 2 duda  
+• Favorito de las casas: Zwolle @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 4.6: total +10.5 48% · Zwolle +5.5 51% · Excelsior +4.5 47%  
+Tarjetas 1.4 - 1.6: total +3.5 35% · Zwolle +1.5 40% · Excelsior +2.5 22%  
+Faltas 9.6 - 12.6: total +21.5 54% · Zwolle +10.5 37% · Excelsior +11.5 59%  
+Tiros a puerta 5.1 - 4.2: total +10.5 33% · Zwolle +5.5 40% · Excelsior +5.5 25%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle → prob. 36%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle + Más de 2.5 goles → prob. 18%, cuota justa 5.43  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Excelsior + Más de 2.5 goles): cuota Unibet aprox. 2.15 (producto de piernas) · prob. 38% · ventaja -18%  
+
+## Zwolle vs Excelsior — 12/12 · 21:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 7.5 córners de Zwolle** @ **1.17** (Unibet) · prob 75% vs casas 78% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.44)  
+1 48% · X 26% · 2 26%  
+1X 74% · X2 52% · 12 74%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 60%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Zwolle ✅➖✅➖➖ | Excelsior ❌❌❌✅✅  
+• H2H: 14 desde 2014: 8V-5E-1D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: Zwolle: 0 fuera, 2 duda; Excelsior: 0 fuera, 2 duda  
+• Favorito de las casas: Zwolle @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 4.6: total +10.5 48% · Zwolle +5.5 51% · Excelsior +4.5 47%  
+Tarjetas 1.4 - 1.6: total +3.5 35% · Zwolle +1.5 40% · Excelsior +2.5 22%  
+Faltas 9.6 - 12.6: total +21.5 54% · Zwolle +10.5 37% · Excelsior +11.5 59%  
+Tiros a puerta 5.1 - 4.2: total +10.5 33% · Zwolle +5.5 40% · Excelsior +5.5 25%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle → prob. 36%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle + Más de 2.5 goles → prob. 18%, cuota justa 5.43  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Excelsior + Más de 2.5 goles): cuota Unibet aprox. 2.15 (producto de piernas) · prob. 38% · ventaja -18%  
+
+## Zwolle vs Excelsior — 12/12 · 21:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 11.5 córners** @ **3.00** (Unibet) · prob 34% vs casas 31% · ventaja +2%
+
+- ❌ Valor: ventaja +2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.44)  
+1 48% · X 26% · 2 26%  
+1X 74% · X2 52% · 12 74%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 60%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Zwolle ✅➖✅➖➖ | Excelsior ❌❌❌✅✅  
+• H2H: 14 desde 2014: 8V-5E-1D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: Zwolle: 0 fuera, 2 duda; Excelsior: 0 fuera, 2 duda  
+• Favorito de las casas: Zwolle @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 4.6: total +10.5 48% · Zwolle +5.5 51% · Excelsior +4.5 47%  
+Tarjetas 1.4 - 1.6: total +3.5 35% · Zwolle +1.5 40% · Excelsior +2.5 22%  
+Faltas 9.6 - 12.6: total +21.5 54% · Zwolle +10.5 37% · Excelsior +11.5 59%  
+Tiros a puerta 5.1 - 4.2: total +10.5 33% · Zwolle +5.5 40% · Excelsior +5.5 25%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle → prob. 36%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle + Más de 2.5 goles → prob. 18%, cuota justa 5.43  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Excelsior + Más de 2.5 goles): cuota Unibet aprox. 2.15 (producto de piernas) · prob. 38% · ventaja -18%  
+
+## Zwolle vs Excelsior — 12/12 · 21:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 12.5 córners** @ **1.19** (Unibet) · prob 75% vs casas 77% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.44)  
+1 48% · X 26% · 2 26%  
+1X 74% · X2 52% · 12 74%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 60%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Zwolle ✅➖✅➖➖ | Excelsior ❌❌❌✅✅  
+• H2H: 14 desde 2014: 8V-5E-1D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: Zwolle: 0 fuera, 2 duda; Excelsior: 0 fuera, 2 duda  
+• Favorito de las casas: Zwolle @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 4.6: total +10.5 48% · Zwolle +5.5 51% · Excelsior +4.5 47%  
+Tarjetas 1.4 - 1.6: total +3.5 35% · Zwolle +1.5 40% · Excelsior +2.5 22%  
+Faltas 9.6 - 12.6: total +21.5 54% · Zwolle +10.5 37% · Excelsior +11.5 59%  
+Tiros a puerta 5.1 - 4.2: total +10.5 33% · Zwolle +5.5 40% · Excelsior +5.5 25%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle → prob. 36%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle + Más de 2.5 goles → prob. 18%, cuota justa 5.43  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Excelsior + Más de 2.5 goles): cuota Unibet aprox. 2.15 (producto de piernas) · prob. 38% · ventaja -18%  
+
+## Zwolle vs Excelsior — 12/12 · 21:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 2.5 córners de Excelsior** @ **1.21** (Unibet) · prob 77% vs casas 76% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.44)  
+1 48% · X 26% · 2 26%  
+1X 74% · X2 52% · 12 74%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 60%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Zwolle ✅➖✅➖➖ | Excelsior ❌❌❌✅✅  
+• H2H: 14 desde 2014: 8V-5E-1D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: Zwolle: 0 fuera, 2 duda; Excelsior: 0 fuera, 2 duda  
+• Favorito de las casas: Zwolle @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 4.6: total +10.5 48% · Zwolle +5.5 51% · Excelsior +4.5 47%  
+Tarjetas 1.4 - 1.6: total +3.5 35% · Zwolle +1.5 40% · Excelsior +2.5 22%  
+Faltas 9.6 - 12.6: total +21.5 54% · Zwolle +10.5 37% · Excelsior +11.5 59%  
+Tiros a puerta 5.1 - 4.2: total +10.5 33% · Zwolle +5.5 40% · Excelsior +5.5 25%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle → prob. 36%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle + Más de 2.5 goles → prob. 18%, cuota justa 5.43  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Excelsior + Más de 2.5 goles): cuota Unibet aprox. 2.15 (producto de piernas) · prob. 38% · ventaja -18%  
+
+## Zwolle vs Excelsior — 12/12 · 21:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 6.5 córners de Excelsior** @ **1.20** (Unibet) · prob 77% vs casas 76% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.44)  
+1 48% · X 26% · 2 26%  
+1X 74% · X2 52% · 12 74%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 60%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Zwolle ✅➖✅➖➖ | Excelsior ❌❌❌✅✅  
+• H2H: 14 desde 2014: 8V-5E-1D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: Zwolle: 0 fuera, 2 duda; Excelsior: 0 fuera, 2 duda  
+• Favorito de las casas: Zwolle @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 4.6: total +10.5 48% · Zwolle +5.5 51% · Excelsior +4.5 47%  
+Tarjetas 1.4 - 1.6: total +3.5 35% · Zwolle +1.5 40% · Excelsior +2.5 22%  
+Faltas 9.6 - 12.6: total +21.5 54% · Zwolle +10.5 37% · Excelsior +11.5 59%  
+Tiros a puerta 5.1 - 4.2: total +10.5 33% · Zwolle +5.5 40% · Excelsior +5.5 25%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle → prob. 36%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle + Más de 2.5 goles → prob. 18%, cuota justa 5.43  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Excelsior + Más de 2.5 goles): cuota Unibet aprox. 2.15 (producto de piernas) · prob. 38% · ventaja -18%  
 
 ## Gil Vicente vs Sp Lisbon — 12/12 · 21:30
 
