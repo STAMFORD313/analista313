@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 11/12/2026 16:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 11/12/2026 17:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Wisla Plock vs Rakow — 11/12 · 18:00
 
@@ -9789,6 +9789,156 @@ Marcadores: 1-1 13% · 1-0 12% · 0-0 10% · 2-0 9%
 
 - ❌ Valor: ventaja +2% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ goles» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.79 - 2.33)  
+1 7% · X 16% · 2 77%  
+1X 23% · X2 93% · 12 84%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 50%  
+Marcadores: 0-2 12% · 0-1 10% · 1-2 9% · 0-3 9%  
+🔎 **Claves**  
+• Forma: Eyupspor ❌❌❌❌➖ | Galatasaray ✅✅✅➖✅  
+• H2H: 4 desde 2024: 0V-1E-3D · 4.5 goles/partido · +2.5 en 75%  
+• Bajas: Eyupspor: 1 fuera, 3 duda (Lenny Pintor); Galatasaray: 1 fuera, 1 duda (Davinson Sanchez)  
+• Favorito de las casas: Galatasaray @ 1.16  
+📐 **Estadísticas esperadas**  
+Córners 3.6 - 6.6: total +9.5 55% · Eyupspor +5.5 18% · Galatasaray +4.5 71%  
+Tarjetas 2.0 - 1.8: total +4.5 35% · Eyupspor +2.5 34% · Galatasaray +2.5 28%  
+Faltas 10.9 - 13.7: total +26.5 35% · Eyupspor +13.5 22% · Galatasaray +13.5 50%  
+Tiros a puerta 3.3 - 6.2: total +9.5 47% · Eyupspor +5.5 13% · Galatasaray +4.5 71%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 24%, cuota justa 4.17  
+
+## Eyupspor vs Galatasaray — 12/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 5.5 córners de Galatasaray** @ **1.46** (Unibet) · prob 61% vs casas 63% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.79 - 2.33)  
+1 7% · X 16% · 2 77%  
+1X 23% · X2 93% · 12 84%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 50%  
+Marcadores: 0-2 12% · 0-1 10% · 1-2 9% · 0-3 9%  
+🔎 **Claves**  
+• Forma: Eyupspor ❌❌❌❌➖ | Galatasaray ✅✅✅➖✅  
+• H2H: 4 desde 2024: 0V-1E-3D · 4.5 goles/partido · +2.5 en 75%  
+• Bajas: Eyupspor: 1 fuera, 3 duda (Lenny Pintor); Galatasaray: 1 fuera, 1 duda (Davinson Sanchez)  
+• Favorito de las casas: Galatasaray @ 1.16  
+📐 **Estadísticas esperadas**  
+Córners 3.6 - 6.6: total +9.5 55% · Eyupspor +5.5 18% · Galatasaray +4.5 71%  
+Tarjetas 2.0 - 1.8: total +4.5 35% · Eyupspor +2.5 34% · Galatasaray +2.5 28%  
+Faltas 10.9 - 13.7: total +26.5 35% · Eyupspor +13.5 22% · Galatasaray +13.5 50%  
+Tiros a puerta 3.3 - 6.2: total +9.5 47% · Eyupspor +5.5 13% · Galatasaray +4.5 71%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 24%, cuota justa 4.17  
+
+## Eyupspor vs Galatasaray — 12/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 5.5 córners de Galatasaray** @ **2.48** (Unibet) · prob 39% vs casas 37% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.79 - 2.33)  
+1 7% · X 16% · 2 77%  
+1X 23% · X2 93% · 12 84%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 50%  
+Marcadores: 0-2 12% · 0-1 10% · 1-2 9% · 0-3 9%  
+🔎 **Claves**  
+• Forma: Eyupspor ❌❌❌❌➖ | Galatasaray ✅✅✅➖✅  
+• H2H: 4 desde 2024: 0V-1E-3D · 4.5 goles/partido · +2.5 en 75%  
+• Bajas: Eyupspor: 1 fuera, 3 duda (Lenny Pintor); Galatasaray: 1 fuera, 1 duda (Davinson Sanchez)  
+• Favorito de las casas: Galatasaray @ 1.16  
+📐 **Estadísticas esperadas**  
+Córners 3.6 - 6.6: total +9.5 55% · Eyupspor +5.5 18% · Galatasaray +4.5 71%  
+Tarjetas 2.0 - 1.8: total +4.5 35% · Eyupspor +2.5 34% · Galatasaray +2.5 28%  
+Faltas 10.9 - 13.7: total +26.5 35% · Eyupspor +13.5 22% · Galatasaray +13.5 50%  
+Tiros a puerta 3.3 - 6.2: total +9.5 47% · Eyupspor +5.5 13% · Galatasaray +4.5 71%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 24%, cuota justa 4.17  
+
+## Eyupspor vs Galatasaray — 12/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 8.5 córners** @ **1.45** (Unibet) · prob 65% vs casas 63% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.79 - 2.33)  
+1 7% · X 16% · 2 77%  
+1X 23% · X2 93% · 12 84%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 50%  
+Marcadores: 0-2 12% · 0-1 10% · 1-2 9% · 0-3 9%  
+🔎 **Claves**  
+• Forma: Eyupspor ❌❌❌❌➖ | Galatasaray ✅✅✅➖✅  
+• H2H: 4 desde 2024: 0V-1E-3D · 4.5 goles/partido · +2.5 en 75%  
+• Bajas: Eyupspor: 1 fuera, 3 duda (Lenny Pintor); Galatasaray: 1 fuera, 1 duda (Davinson Sanchez)  
+• Favorito de las casas: Galatasaray @ 1.16  
+📐 **Estadísticas esperadas**  
+Córners 3.6 - 6.6: total +9.5 55% · Eyupspor +5.5 18% · Galatasaray +4.5 71%  
+Tarjetas 2.0 - 1.8: total +4.5 35% · Eyupspor +2.5 34% · Galatasaray +2.5 28%  
+Faltas 10.9 - 13.7: total +26.5 35% · Eyupspor +13.5 22% · Galatasaray +13.5 50%  
+Tiros a puerta 3.3 - 6.2: total +9.5 47% · Eyupspor +5.5 13% · Galatasaray +4.5 71%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 24%, cuota justa 4.17  
+
+## Eyupspor vs Galatasaray — 12/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 11.5 córners** @ **1.37** (Unibet) · prob 67% vs casas 67% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.79 - 2.33)  
+1 7% · X 16% · 2 77%  
+1X 23% · X2 93% · 12 84%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 50%  
+Marcadores: 0-2 12% · 0-1 10% · 1-2 9% · 0-3 9%  
+🔎 **Claves**  
+• Forma: Eyupspor ❌❌❌❌➖ | Galatasaray ✅✅✅➖✅  
+• H2H: 4 desde 2024: 0V-1E-3D · 4.5 goles/partido · +2.5 en 75%  
+• Bajas: Eyupspor: 1 fuera, 3 duda (Lenny Pintor); Galatasaray: 1 fuera, 1 duda (Davinson Sanchez)  
+• Favorito de las casas: Galatasaray @ 1.16  
+📐 **Estadísticas esperadas**  
+Córners 3.6 - 6.6: total +9.5 55% · Eyupspor +5.5 18% · Galatasaray +4.5 71%  
+Tarjetas 2.0 - 1.8: total +4.5 35% · Eyupspor +2.5 34% · Galatasaray +2.5 28%  
+Faltas 10.9 - 13.7: total +26.5 35% · Eyupspor +13.5 22% · Galatasaray +13.5 50%  
+Tiros a puerta 3.3 - 6.2: total +9.5 47% · Eyupspor +5.5 13% · Galatasaray +4.5 71%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 24%, cuota justa 4.17  
+
+## Eyupspor vs Galatasaray — 12/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 3.5 córners de Eyupspor** @ **2.50** (Unibet) · prob 41% vs casas 36% · ventaja +3%
+
+- ❌ Valor: ventaja +3% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.79 - 2.33)  
+1 7% · X 16% · 2 77%  
+1X 23% · X2 93% · 12 84%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 50%  
+Marcadores: 0-2 12% · 0-1 10% · 1-2 9% · 0-3 9%  
+🔎 **Claves**  
+• Forma: Eyupspor ❌❌❌❌➖ | Galatasaray ✅✅✅➖✅  
+• H2H: 4 desde 2024: 0V-1E-3D · 4.5 goles/partido · +2.5 en 75%  
+• Bajas: Eyupspor: 1 fuera, 3 duda (Lenny Pintor); Galatasaray: 1 fuera, 1 duda (Davinson Sanchez)  
+• Favorito de las casas: Galatasaray @ 1.16  
+📐 **Estadísticas esperadas**  
+Córners 3.6 - 6.6: total +9.5 55% · Eyupspor +5.5 18% · Galatasaray +4.5 71%  
+Tarjetas 2.0 - 1.8: total +4.5 35% · Eyupspor +2.5 34% · Galatasaray +2.5 28%  
+Faltas 10.9 - 13.7: total +26.5 35% · Eyupspor +13.5 22% · Galatasaray +13.5 50%  
+Tiros a puerta 3.3 - 6.2: total +9.5 47% · Eyupspor +5.5 13% · Galatasaray +4.5 71%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 24%, cuota justa 4.17  
+
+## Eyupspor vs Galatasaray — 12/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 3.5 córners de Eyupspor** @ **1.44** (Unibet) · prob 59% vs casas 64% · ventaja -15%
+
+- ❌ Valor: ventaja -15% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 0.79 - 2.33)  
 1 7% · X 16% · 2 77%  

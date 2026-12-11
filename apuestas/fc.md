@@ -1,42 +1,58 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 11/12/2026 16:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 11/12/2026 17:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## CIDCUDI vs Gazi — 11/12 · 16:50
+## Nemo vs Sheva — 11/12 · 17:41
 
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **6.10** (Unibet) · prob 18% vs casas 14% · ventaja +13%
+👀 candidata · 🎮⚽ FC 27 · Volta Premier League · **Gana Sheva** @ **1.29** (cuota justa (sin casa)) · prob 77% vs casas 77% · ventaja +0%
 
-- ✅ Valor: ventaja +13% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 100.007 partidos)  
-Goles esperados: CIDCUDI 2.07 · Gazi 3.16  
-Ganador: CIDCUDI 21% · empate 19% · Gazi 60%  
-Total: más de 5.5 goles 42% · menos 58%  
-Hándicap Gazi: −1.5 42% · −2.5 26%  
-🔎 **Claves**  
-• Forma: CIDCUDI ➖❌❌✅❌ | Gazi ✅✅❌➖❌  
-• Partidos: CIDCUDI 372 | Gazi 932  
-• Liga: Eredivisie  
-• Unibet: 1 5.00 · X 6.10 · 2 1.26 (sin margen 17%/14%/69%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.10 (+13%) · Paf España 6.10 (+13%)  
-
-## chevare vs lzrn — 11/12 · 16:52
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana chevare** @ **1.90** (Unibet) · prob 56% vs casas 46% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 100.007 partidos)  
-Goles esperados: chevare 3.58 · lzrn 2.74  
-Ganador: chevare 56% · empate 18% · lzrn 27%  
-Total: más de 6.5 goles 45% · menos 55%  
-Hándicap chevare: −1.5 39% · −2.5 25%  
+📊 **Escenarios** (Poisson por jugador, 100.037 partidos)  
+Goles esperados: Nemo 1.83 · Sheva 3.65  
+Ganador: Nemo 10% · empate 13% · Sheva 77%  
+Total: más de 5.5 goles 47% · menos 53%  
+Hándicap Sheva: −1.5 55% · −2.5 37%  
 🔎 **Claves**  
-• Forma: chevare ✅✅❌✅✅ | lzrn ❌❌❌➖✅  
-• Partidos: chevare 939 | lzrn 1035  
-• Liga: Champions League B  
-• Unibet: 1 1.90 · X 3.70 · 2 2.85 (sin margen 46%/24%/31%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.90 (+6%) · Paf España 1.90 (+6%)  
+• Forma: Nemo ❌❌➖❌❌ | Sheva ✅➖❌✅❌  
+• Partidos: Nemo 285 | Sheva 2403  
+• Liga: Volta Premier League  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Koss vs Sheva — 11/12 · 18:10
+
+👀 candidata · 🎮⚽ FC 27 · Volta International A · **Gana Sheva** @ **1.35** (cuota justa (sin casa)) · prob 74% vs casas 74% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 100.037 partidos)  
+Goles esperados: Koss 1.94 · Sheva 3.64  
+Ganador: Koss 12% · empate 14% · Sheva 74%  
+Total: más de 5.5 goles 48% · menos 52%  
+Hándicap Sheva: −1.5 53% · −2.5 36%  
+🔎 **Claves**  
+• Forma: Koss ❌❌✅❌✅ | Sheva ✅➖❌✅❌  
+• Partidos: Koss 1893 | Sheva 2403  
+• Liga: Volta International A  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Sheva vs Nemo — 11/12 · 18:46
+
+👀 candidata · 🎮⚽ FC 27 · Volta International A · **Gana Sheva** @ **1.29** (cuota justa (sin casa)) · prob 78% vs casas 78% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 100.037 partidos)  
+Goles esperados: Sheva 3.72 · Nemo 1.86  
+Ganador: Sheva 78% · empate 13% · Nemo 10%  
+Total: más de 5.5 goles 49% · menos 51%  
+Hándicap Sheva: −1.5 55% · −2.5 38%  
+🔎 **Claves**  
+• Forma: Sheva ✅➖❌✅❌ | Nemo ❌❌➖❌❌  
+• Partidos: Sheva 2403 | Nemo 285  
+• Liga: Volta International A  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
