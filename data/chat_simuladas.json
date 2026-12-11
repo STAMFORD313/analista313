@@ -5718,15 +5718,17 @@
     "away": "Tractor",
     "txt": "Gana Pakhtakor Tashkent",
     "odds": 2.6,
-    "p": 0.4249
+    "p": 0.4249,
+    "ok": "nula",
+    "por": "sin datos del partido"
    }
   ],
   "odds": 5.28,
   "p": 0.21904869699999996,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "ganada",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261207170029444067",
