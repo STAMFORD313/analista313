@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 11/12/2026 16:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 11/12/2026 16:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Wisla Plock vs Rakow — 11/12 · 18:00
 
@@ -8886,6 +8886,7 @@ Faltas 10.2 - 12.0: total +25.5 25% · Villarreal +12.5 24% · Vallecano +12.5 4
 Tiros a puerta 6.1 - 3.4: total +9.5 47% · Villarreal +5.5 55% · Vallecano +4.5 26%  
 🧩 Crear apuesta: Menos de 12.5 faltas de Villarreal + Menos de 4.5 tiros a puerta de Vallecano + Menos de 2.5 tarjetas de Villarreal → prob. 39%, cuota justa 2.53 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 12.5 faltas de Villarreal + Menos de 4.5 tiros a puerta de Vallecano + Menos de 2.5 tarjetas de Villarreal + Menos de 4.5 córners de Vallecano → prob. 28%, cuota justa 3.63  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Vallecano + Menos de 2.5 tarjetas de Villarreal + Menos de 4.5 córners de Vallecano): cuota Unibet aprox. 3.28 (producto de piernas) · prob. 35% · ventaja +14% → 1 u en la banca de simulación  
 
 ## Cadiz vs Sabadell — 12/12 · 16:15
 
@@ -8911,6 +8912,319 @@ Faltas 11.4 - 15.8: total +27.5 46% · Cadiz +14.5 19% · Sabadell +13.5 69%
 Tiros a puerta 3.9 - 3.6: total +8.5 35% · Cadiz +5.5 22% · Sabadell +3.5 48%  
 🧩 Crear apuesta: Menos de 14.5 faltas de Cadiz + Menos de 5.5 tiros a puerta de Cadiz + Menos de 2.5 goles → prob. 49%, cuota justa 2.03 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 14.5 faltas de Cadiz + Menos de 5.5 tiros a puerta de Cadiz + Menos de 2.5 goles + Menos de 3.5 tarjetas de Sabadell + Menos de 5.5 córners de Cadiz → prob. 23%, cuota justa 4.28  
+🎯 No simulada (con cuota: Menos de 2.5 goles + Menos de 5.5 córners de Cadiz): cuota Unibet aprox. 2.06 (producto de piernas) · prob. 47% · ventaja -2%  
+
+## Villarreal vs Vallecano — 12/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 1.5 córners de Vallecano** @ **1.07** (Unibet) · prob 85% vs casas 85% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.97 - 0.88)  
+1 58% · X 25% · 2 17%  
+1X 83% · X2 42% · 12 75%  
++1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 51%  
+Marcadores: 2-0 11% · 1-0 11% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Villarreal ❌✅❌✅✅ | Vallecano ✅❌❌✅✅  
+• H2H: 20 desde 2011: 12V-3E-5D · 3.1 goles/partido · +2.5 en 55%  
+• Bajas: Villarreal: 0 fuera, 4 duda; Vallecano: 3 fuera, 0 duda (Unai Lopez, Augusto Batalla, Luiz Felipe)  
+• Favorito de las casas: Villarreal @ 1.65  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 3.8: total +10.5 52% · Villarreal +5.5 64% · Vallecano +4.5 34%  
+Tarjetas 2.1 - 2.5: total +4.5 47% · Villarreal +2.5 34% · Vallecano +2.5 46%  
+Faltas 10.2 - 12.0: total +25.5 25% · Villarreal +12.5 24% · Vallecano +12.5 42%  
+Tiros a puerta 6.1 - 3.4: total +9.5 47% · Villarreal +5.5 55% · Vallecano +4.5 26%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Villarreal + Menos de 4.5 tiros a puerta de Vallecano + Menos de 2.5 tarjetas de Villarreal → prob. 39%, cuota justa 2.53 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Villarreal + Menos de 4.5 tiros a puerta de Vallecano + Menos de 2.5 tarjetas de Villarreal + Menos de 4.5 córners de Vallecano → prob. 28%, cuota justa 3.63  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Vallecano + Menos de 2.5 tarjetas de Villarreal + Menos de 4.5 córners de Vallecano): cuota Unibet aprox. 3.28 (producto de piernas) · prob. 35% · ventaja +14% → 1 u en la banca de simulación  
+
+## Villarreal vs Vallecano — 12/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 3.5 córners de Vallecano** @ **2.14** (Unibet) · prob 46% vs casas 43% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.97 - 0.88)  
+1 58% · X 25% · 2 17%  
+1X 83% · X2 42% · 12 75%  
++1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 51%  
+Marcadores: 2-0 11% · 1-0 11% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Villarreal ❌✅❌✅✅ | Vallecano ✅❌❌✅✅  
+• H2H: 20 desde 2011: 12V-3E-5D · 3.1 goles/partido · +2.5 en 55%  
+• Bajas: Villarreal: 0 fuera, 4 duda; Vallecano: 3 fuera, 0 duda (Unai Lopez, Augusto Batalla, Luiz Felipe)  
+• Favorito de las casas: Villarreal @ 1.65  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 3.8: total +10.5 52% · Villarreal +5.5 64% · Vallecano +4.5 34%  
+Tarjetas 2.1 - 2.5: total +4.5 47% · Villarreal +2.5 34% · Vallecano +2.5 46%  
+Faltas 10.2 - 12.0: total +25.5 25% · Villarreal +12.5 24% · Vallecano +12.5 42%  
+Tiros a puerta 6.1 - 3.4: total +9.5 47% · Villarreal +5.5 55% · Vallecano +4.5 26%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Villarreal + Menos de 4.5 tiros a puerta de Vallecano + Menos de 2.5 tarjetas de Villarreal → prob. 39%, cuota justa 2.53 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Villarreal + Menos de 4.5 tiros a puerta de Vallecano + Menos de 2.5 tarjetas de Villarreal + Menos de 4.5 córners de Vallecano → prob. 28%, cuota justa 3.63  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Vallecano + Menos de 2.5 tarjetas de Villarreal + Menos de 4.5 córners de Vallecano): cuota Unibet aprox. 3.28 (producto de piernas) · prob. 35% · ventaja +14% → 1 u en la banca de simulación  
+
+## Villarreal vs Vallecano — 12/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 6.5 córners de Villarreal** @ **1.93** (Unibet) · prob 50% vs casas 48% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.97 - 0.88)  
+1 58% · X 25% · 2 17%  
+1X 83% · X2 42% · 12 75%  
++1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 51%  
+Marcadores: 2-0 11% · 1-0 11% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Villarreal ❌✅❌✅✅ | Vallecano ✅❌❌✅✅  
+• H2H: 20 desde 2011: 12V-3E-5D · 3.1 goles/partido · +2.5 en 55%  
+• Bajas: Villarreal: 0 fuera, 4 duda; Vallecano: 3 fuera, 0 duda (Unai Lopez, Augusto Batalla, Luiz Felipe)  
+• Favorito de las casas: Villarreal @ 1.65  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 3.8: total +10.5 52% · Villarreal +5.5 64% · Vallecano +4.5 34%  
+Tarjetas 2.1 - 2.5: total +4.5 47% · Villarreal +2.5 34% · Vallecano +2.5 46%  
+Faltas 10.2 - 12.0: total +25.5 25% · Villarreal +12.5 24% · Vallecano +12.5 42%  
+Tiros a puerta 6.1 - 3.4: total +9.5 47% · Villarreal +5.5 55% · Vallecano +4.5 26%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Villarreal + Menos de 4.5 tiros a puerta de Vallecano + Menos de 2.5 tarjetas de Villarreal → prob. 39%, cuota justa 2.53 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Villarreal + Menos de 4.5 tiros a puerta de Vallecano + Menos de 2.5 tarjetas de Villarreal + Menos de 4.5 córners de Vallecano → prob. 28%, cuota justa 3.63  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Vallecano + Menos de 2.5 tarjetas de Villarreal + Menos de 4.5 córners de Vallecano): cuota Unibet aprox. 3.28 (producto de piernas) · prob. 35% · ventaja +14% → 1 u en la banca de simulación  
+
+## Villarreal vs Vallecano — 12/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 10.5 córners de Villarreal** @ **1.09** (Unibet) · prob 84% vs casas 84% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.97 - 0.88)  
+1 58% · X 25% · 2 17%  
+1X 83% · X2 42% · 12 75%  
++1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 51%  
+Marcadores: 2-0 11% · 1-0 11% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Villarreal ❌✅❌✅✅ | Vallecano ✅❌❌✅✅  
+• H2H: 20 desde 2011: 12V-3E-5D · 3.1 goles/partido · +2.5 en 55%  
+• Bajas: Villarreal: 0 fuera, 4 duda; Vallecano: 3 fuera, 0 duda (Unai Lopez, Augusto Batalla, Luiz Felipe)  
+• Favorito de las casas: Villarreal @ 1.65  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 3.8: total +10.5 52% · Villarreal +5.5 64% · Vallecano +4.5 34%  
+Tarjetas 2.1 - 2.5: total +4.5 47% · Villarreal +2.5 34% · Vallecano +2.5 46%  
+Faltas 10.2 - 12.0: total +25.5 25% · Villarreal +12.5 24% · Vallecano +12.5 42%  
+Tiros a puerta 6.1 - 3.4: total +9.5 47% · Villarreal +5.5 55% · Vallecano +4.5 26%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Villarreal + Menos de 4.5 tiros a puerta de Vallecano + Menos de 2.5 tarjetas de Villarreal → prob. 39%, cuota justa 2.53 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Villarreal + Menos de 4.5 tiros a puerta de Vallecano + Menos de 2.5 tarjetas de Villarreal + Menos de 4.5 córners de Vallecano → prob. 28%, cuota justa 3.63  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Vallecano + Menos de 2.5 tarjetas de Villarreal + Menos de 4.5 córners de Vallecano): cuota Unibet aprox. 3.28 (producto de piernas) · prob. 35% · ventaja +14% → 1 u en la banca de simulación  
+
+## Villarreal vs Vallecano — 12/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 7.5 córners** @ **1.14** (Unibet) · prob 82% vs casas 80% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.97 - 0.88)  
+1 58% · X 25% · 2 17%  
+1X 83% · X2 42% · 12 75%  
++1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 51%  
+Marcadores: 2-0 11% · 1-0 11% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Villarreal ❌✅❌✅✅ | Vallecano ✅❌❌✅✅  
+• H2H: 20 desde 2011: 12V-3E-5D · 3.1 goles/partido · +2.5 en 55%  
+• Bajas: Villarreal: 0 fuera, 4 duda; Vallecano: 3 fuera, 0 duda (Unai Lopez, Augusto Batalla, Luiz Felipe)  
+• Favorito de las casas: Villarreal @ 1.65  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 3.8: total +10.5 52% · Villarreal +5.5 64% · Vallecano +4.5 34%  
+Tarjetas 2.1 - 2.5: total +4.5 47% · Villarreal +2.5 34% · Vallecano +2.5 46%  
+Faltas 10.2 - 12.0: total +25.5 25% · Villarreal +12.5 24% · Vallecano +12.5 42%  
+Tiros a puerta 6.1 - 3.4: total +9.5 47% · Villarreal +5.5 55% · Vallecano +4.5 26%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Villarreal + Menos de 4.5 tiros a puerta de Vallecano + Menos de 2.5 tarjetas de Villarreal → prob. 39%, cuota justa 2.53 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Villarreal + Menos de 4.5 tiros a puerta de Vallecano + Menos de 2.5 tarjetas de Villarreal + Menos de 4.5 córners de Vallecano → prob. 28%, cuota justa 3.63  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Vallecano + Menos de 2.5 tarjetas de Villarreal + Menos de 4.5 córners de Vallecano): cuota Unibet aprox. 3.28 (producto de piernas) · prob. 35% · ventaja +14% → 1 u en la banca de simulación  
+
+## Villarreal vs Vallecano — 12/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 14.5 córners** @ **1.14** (Unibet) · prob 82% vs casas 80% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.97 - 0.88)  
+1 58% · X 25% · 2 17%  
+1X 83% · X2 42% · 12 75%  
++1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 51%  
+Marcadores: 2-0 11% · 1-0 11% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Villarreal ❌✅❌✅✅ | Vallecano ✅❌❌✅✅  
+• H2H: 20 desde 2011: 12V-3E-5D · 3.1 goles/partido · +2.5 en 55%  
+• Bajas: Villarreal: 0 fuera, 4 duda; Vallecano: 3 fuera, 0 duda (Unai Lopez, Augusto Batalla, Luiz Felipe)  
+• Favorito de las casas: Villarreal @ 1.65  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 3.8: total +10.5 52% · Villarreal +5.5 64% · Vallecano +4.5 34%  
+Tarjetas 2.1 - 2.5: total +4.5 47% · Villarreal +2.5 34% · Vallecano +2.5 46%  
+Faltas 10.2 - 12.0: total +25.5 25% · Villarreal +12.5 24% · Vallecano +12.5 42%  
+Tiros a puerta 6.1 - 3.4: total +9.5 47% · Villarreal +5.5 55% · Vallecano +4.5 26%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Villarreal + Menos de 4.5 tiros a puerta de Vallecano + Menos de 2.5 tarjetas de Villarreal → prob. 39%, cuota justa 2.53 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Villarreal + Menos de 4.5 tiros a puerta de Vallecano + Menos de 2.5 tarjetas de Villarreal + Menos de 4.5 córners de Vallecano → prob. 28%, cuota justa 3.63  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Vallecano + Menos de 2.5 tarjetas de Villarreal + Menos de 4.5 córners de Vallecano): cuota Unibet aprox. 3.28 (producto de piernas) · prob. 35% · ventaja +14% → 1 u en la banca de simulación  
+
+## Cadiz vs Sabadell — 12/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 4.5 córners de Cadiz** @ **2.16** (Unibet) · prob 46% vs casas 42% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 0.78)  
+1 35% · X 32% · 2 33%  
+1X 67% · X2 65% · 12 68%  
++1.5 54% · +2.5 26% · +3.5 11% · Ambos marcan 35%  
+Marcadores: 0-0 17% · 1-0 16% · 1-1 14% · 0-1 12%  
+🔎 **Claves**  
+• Forma: Cadiz ❌➖✅❌❌ | Sabadell ➖❌➖➖➖  
+• H2H: sin precedentes  
+• Bajas: Cadiz: 0 fuera, 1 duda; Sabadell: sin bajas  
+• Favorito de las casas: Sabadell @ 2.65  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 5.0: total +9.5 51% · Cadiz +5.5 35% · Sabadell +4.5 52%  
+Tarjetas 2.8 - 2.8: total +6.5 34% · Cadiz +2.5 53% · Sabadell +3.5 31%  
+Faltas 11.4 - 15.8: total +27.5 46% · Cadiz +14.5 19% · Sabadell +13.5 69%  
+Tiros a puerta 3.9 - 3.6: total +8.5 35% · Cadiz +5.5 22% · Sabadell +3.5 48%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Cadiz + Menos de 5.5 tiros a puerta de Cadiz + Menos de 2.5 goles → prob. 49%, cuota justa 2.03 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Cadiz + Menos de 5.5 tiros a puerta de Cadiz + Menos de 2.5 goles + Menos de 3.5 tarjetas de Sabadell + Menos de 5.5 córners de Cadiz → prob. 23%, cuota justa 4.28  
+🎯 No simulada (con cuota: Menos de 2.5 goles + Menos de 5.5 córners de Cadiz): cuota Unibet aprox. 2.06 (producto de piernas) · prob. 47% · ventaja -2%  
+
+## Cadiz vs Sabadell — 12/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 5.5 córners de Cadiz** @ **1.29** (Unibet) · prob 67% vs casas 70% · ventaja -13%
+
+- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 0.78)  
+1 35% · X 32% · 2 33%  
+1X 67% · X2 65% · 12 68%  
++1.5 54% · +2.5 26% · +3.5 11% · Ambos marcan 35%  
+Marcadores: 0-0 17% · 1-0 16% · 1-1 14% · 0-1 12%  
+🔎 **Claves**  
+• Forma: Cadiz ❌➖✅❌❌ | Sabadell ➖❌➖➖➖  
+• H2H: sin precedentes  
+• Bajas: Cadiz: 0 fuera, 1 duda; Sabadell: sin bajas  
+• Favorito de las casas: Sabadell @ 2.65  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 5.0: total +9.5 51% · Cadiz +5.5 35% · Sabadell +4.5 52%  
+Tarjetas 2.8 - 2.8: total +6.5 34% · Cadiz +2.5 53% · Sabadell +3.5 31%  
+Faltas 11.4 - 15.8: total +27.5 46% · Cadiz +14.5 19% · Sabadell +13.5 69%  
+Tiros a puerta 3.9 - 3.6: total +8.5 35% · Cadiz +5.5 22% · Sabadell +3.5 48%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Cadiz + Menos de 5.5 tiros a puerta de Cadiz + Menos de 2.5 goles → prob. 49%, cuota justa 2.03 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Cadiz + Menos de 5.5 tiros a puerta de Cadiz + Menos de 2.5 goles + Menos de 3.5 tarjetas de Sabadell + Menos de 5.5 córners de Cadiz → prob. 23%, cuota justa 4.28  
+🎯 No simulada (con cuota: Menos de 2.5 goles + Menos de 5.5 córners de Cadiz): cuota Unibet aprox. 2.06 (producto de piernas) · prob. 47% · ventaja -2%  
+
+## Cadiz vs Sabadell — 12/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 5.5 córners de Sabadell** @ **2.70** (Unibet) · prob 36% vs casas 34% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 0.78)  
+1 35% · X 32% · 2 33%  
+1X 67% · X2 65% · 12 68%  
++1.5 54% · +2.5 26% · +3.5 11% · Ambos marcan 35%  
+Marcadores: 0-0 17% · 1-0 16% · 1-1 14% · 0-1 12%  
+🔎 **Claves**  
+• Forma: Cadiz ❌➖✅❌❌ | Sabadell ➖❌➖➖➖  
+• H2H: sin precedentes  
+• Bajas: Cadiz: 0 fuera, 1 duda; Sabadell: sin bajas  
+• Favorito de las casas: Sabadell @ 2.65  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 5.0: total +9.5 51% · Cadiz +5.5 35% · Sabadell +4.5 52%  
+Tarjetas 2.8 - 2.8: total +6.5 34% · Cadiz +2.5 53% · Sabadell +3.5 31%  
+Faltas 11.4 - 15.8: total +27.5 46% · Cadiz +14.5 19% · Sabadell +13.5 69%  
+Tiros a puerta 3.9 - 3.6: total +8.5 35% · Cadiz +5.5 22% · Sabadell +3.5 48%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Cadiz + Menos de 5.5 tiros a puerta de Cadiz + Menos de 2.5 goles → prob. 49%, cuota justa 2.03 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Cadiz + Menos de 5.5 tiros a puerta de Cadiz + Menos de 2.5 goles + Menos de 3.5 tarjetas de Sabadell + Menos de 5.5 córners de Cadiz → prob. 23%, cuota justa 4.28  
+🎯 No simulada (con cuota: Menos de 2.5 goles + Menos de 5.5 córners de Cadiz): cuota Unibet aprox. 2.06 (producto de piernas) · prob. 47% · ventaja -2%  
+
+## Cadiz vs Sabadell — 12/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 5.5 córners de Sabadell** @ **1.37** (Unibet) · prob 64% vs casas 66% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 0.78)  
+1 35% · X 32% · 2 33%  
+1X 67% · X2 65% · 12 68%  
++1.5 54% · +2.5 26% · +3.5 11% · Ambos marcan 35%  
+Marcadores: 0-0 17% · 1-0 16% · 1-1 14% · 0-1 12%  
+🔎 **Claves**  
+• Forma: Cadiz ❌➖✅❌❌ | Sabadell ➖❌➖➖➖  
+• H2H: sin precedentes  
+• Bajas: Cadiz: 0 fuera, 1 duda; Sabadell: sin bajas  
+• Favorito de las casas: Sabadell @ 2.65  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 5.0: total +9.5 51% · Cadiz +5.5 35% · Sabadell +4.5 52%  
+Tarjetas 2.8 - 2.8: total +6.5 34% · Cadiz +2.5 53% · Sabadell +3.5 31%  
+Faltas 11.4 - 15.8: total +27.5 46% · Cadiz +14.5 19% · Sabadell +13.5 69%  
+Tiros a puerta 3.9 - 3.6: total +8.5 35% · Cadiz +5.5 22% · Sabadell +3.5 48%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Cadiz + Menos de 5.5 tiros a puerta de Cadiz + Menos de 2.5 goles → prob. 49%, cuota justa 2.03 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Cadiz + Menos de 5.5 tiros a puerta de Cadiz + Menos de 2.5 goles + Menos de 3.5 tarjetas de Sabadell + Menos de 5.5 córners de Cadiz → prob. 23%, cuota justa 4.28  
+🎯 No simulada (con cuota: Menos de 2.5 goles + Menos de 5.5 córners de Cadiz): cuota Unibet aprox. 2.06 (producto de piernas) · prob. 47% · ventaja -2%  
+
+## Cadiz vs Sabadell — 12/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 10.5 córners** @ **2.90** (Unibet) · prob 35% vs casas 32% · ventaja +3%
+
+- ❌ Valor: ventaja +3% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 0.78)  
+1 35% · X 32% · 2 33%  
+1X 67% · X2 65% · 12 68%  
++1.5 54% · +2.5 26% · +3.5 11% · Ambos marcan 35%  
+Marcadores: 0-0 17% · 1-0 16% · 1-1 14% · 0-1 12%  
+🔎 **Claves**  
+• Forma: Cadiz ❌➖✅❌❌ | Sabadell ➖❌➖➖➖  
+• H2H: sin precedentes  
+• Bajas: Cadiz: 0 fuera, 1 duda; Sabadell: sin bajas  
+• Favorito de las casas: Sabadell @ 2.65  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 5.0: total +9.5 51% · Cadiz +5.5 35% · Sabadell +4.5 52%  
+Tarjetas 2.8 - 2.8: total +6.5 34% · Cadiz +2.5 53% · Sabadell +3.5 31%  
+Faltas 11.4 - 15.8: total +27.5 46% · Cadiz +14.5 19% · Sabadell +13.5 69%  
+Tiros a puerta 3.9 - 3.6: total +8.5 35% · Cadiz +5.5 22% · Sabadell +3.5 48%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Cadiz + Menos de 5.5 tiros a puerta de Cadiz + Menos de 2.5 goles → prob. 49%, cuota justa 2.03 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Cadiz + Menos de 5.5 tiros a puerta de Cadiz + Menos de 2.5 goles + Menos de 3.5 tarjetas de Sabadell + Menos de 5.5 córners de Cadiz → prob. 23%, cuota justa 4.28  
+🎯 No simulada (con cuota: Menos de 2.5 goles + Menos de 5.5 córners de Cadiz): cuota Unibet aprox. 2.06 (producto de piernas) · prob. 47% · ventaja -2%  
+
+## Cadiz vs Sabadell — 12/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 10.5 córners** @ **1.34** (Unibet) · prob 65% vs casas 68% · ventaja -14%
+
+- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 0.78)  
+1 35% · X 32% · 2 33%  
+1X 67% · X2 65% · 12 68%  
++1.5 54% · +2.5 26% · +3.5 11% · Ambos marcan 35%  
+Marcadores: 0-0 17% · 1-0 16% · 1-1 14% · 0-1 12%  
+🔎 **Claves**  
+• Forma: Cadiz ❌➖✅❌❌ | Sabadell ➖❌➖➖➖  
+• H2H: sin precedentes  
+• Bajas: Cadiz: 0 fuera, 1 duda; Sabadell: sin bajas  
+• Favorito de las casas: Sabadell @ 2.65  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 5.0: total +9.5 51% · Cadiz +5.5 35% · Sabadell +4.5 52%  
+Tarjetas 2.8 - 2.8: total +6.5 34% · Cadiz +2.5 53% · Sabadell +3.5 31%  
+Faltas 11.4 - 15.8: total +27.5 46% · Cadiz +14.5 19% · Sabadell +13.5 69%  
+Tiros a puerta 3.9 - 3.6: total +8.5 35% · Cadiz +5.5 22% · Sabadell +3.5 48%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Cadiz + Menos de 5.5 tiros a puerta de Cadiz + Menos de 2.5 goles → prob. 49%, cuota justa 2.03 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Cadiz + Menos de 5.5 tiros a puerta de Cadiz + Menos de 2.5 goles + Menos de 3.5 tarjetas de Sabadell + Menos de 5.5 córners de Cadiz → prob. 23%, cuota justa 4.28  
+🎯 No simulada (con cuota: Menos de 2.5 goles + Menos de 5.5 córners de Cadiz): cuota Unibet aprox. 2.06 (producto de piernas) · prob. 47% · ventaja -2%  
 
 ## Iraklis vs Aris — 12/12 · 16:30
 
@@ -8961,6 +9275,7 @@ Faltas 12.9 - 11.4: total +21.5 69% · Utrecht +10.5 73% · For Sittard +11.5 47
 Tiros a puerta 6.2 - 4.0: total +10.5 44% · Utrecht +5.5 57% · For Sittard +5.5 23%  
 🧩 Crear apuesta: Menos de 5.5 tiros a puerta de For Sittard + Más de 10.5 faltas de Utrecht + Menos de 4.5 córners de For Sittard → prob. 43%, cuota justa 2.35 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 5.5 tiros a puerta de For Sittard + Más de 10.5 faltas de Utrecht + Menos de 4.5 córners de For Sittard + Menos de 2.5 tarjetas de For Sittard + Más de 2.5 goles → prob. 14%, cuota justa 7.00  
+🎯 No simulada (con cuota: Menos de 4.5 córners de For Sittard + Menos de 2.5 tarjetas de For Sittard): cuota Unibet aprox. 1.96 (producto de piernas) · prob. 47% · ventaja -8%  
 
 ## Estoril vs Santa Clara — 12/12 · 16:30
 
@@ -8986,6 +9301,469 @@ Faltas 13.0 - 14.3: total +26.5 54% · Estoril +13.5 43% · Santa Clara +13.5 56
 Tiros a puerta 4.1 - 3.6: total +8.5 37% · Estoril +4.5 38% · Santa Clara +3.5 48%  
 🧩 Crear apuesta: Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas → prob. 25%, cuota justa 3.97 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas + Menos de 2.5 goles + Menos de 13.5 faltas de Estoril → prob. 10%, cuota justa 9.73  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Estoril + Menos de 2.5 goles): cuota Unibet aprox. 2.53 (producto de piernas) · prob. 36% · ventaja -8%  
+
+## Iraklis vs Aris — 12/12 · 16:30
+
+👀 candidata · 🇬🇷 Super League · **Más de 3.5 córners de Iraklis** @ **1.67** (Unibet) · prob 55% vs casas 54% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.52 - 1.07)  
+1 35% · X 31% · 2 35%  
+1X 65% · X2 65% · 12 69%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Iraklis ➖❌❌✅❌ | Aris ❌✅✅❌❌  
+• H2H: 11 desde 2006: 2V-4E-5D · 1.9 goles/partido · +2.5 en 27%  
+• Bajas: Iraklis: sin bajas; Aris: sin bajas  
+• Favorito de las casas: Aris @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 4.1 - 4.0: total +9.5 31% · Iraklis +4.5 39% · Aris +4.5 38%  
+Tarjetas 2.4 - 2.5: total +5.5 38% · Iraklis +2.5 44% · Aris +2.5 46%  
+Faltas 14.2 - 16.6: total +30.5 50% · Iraklis +15.5 35% · Aris +15.5 58%  
+Tiros a puerta 4.1 - 3.4: total +8.5 34% · Iraklis +4.5 38% · Aris +3.5 44%  
+🧩 Crear apuesta: Menos de 9.5 córners + Menos de 8.5 tiros a puerta + Menos de 15.5 faltas de Iraklis → prob. 29%, cuota justa 3.47 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 9.5 córners + Menos de 8.5 tiros a puerta + Menos de 15.5 faltas de Iraklis + Menos de 5.5 tarjetas → prob. 19%, cuota justa 5.16  
+
+## Iraklis vs Aris — 12/12 · 16:30
+
+👀 candidata · 🇬🇷 Super League · **Menos de 4.5 córners de Iraklis** @ **1.49** (Unibet) · prob 61% vs casas 60% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.52 - 1.07)  
+1 35% · X 31% · 2 35%  
+1X 65% · X2 65% · 12 69%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Iraklis ➖❌❌✅❌ | Aris ❌✅✅❌❌  
+• H2H: 11 desde 2006: 2V-4E-5D · 1.9 goles/partido · +2.5 en 27%  
+• Bajas: Iraklis: sin bajas; Aris: sin bajas  
+• Favorito de las casas: Aris @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 4.1 - 4.0: total +9.5 31% · Iraklis +4.5 39% · Aris +4.5 38%  
+Tarjetas 2.4 - 2.5: total +5.5 38% · Iraklis +2.5 44% · Aris +2.5 46%  
+Faltas 14.2 - 16.6: total +30.5 50% · Iraklis +15.5 35% · Aris +15.5 58%  
+Tiros a puerta 4.1 - 3.4: total +8.5 34% · Iraklis +4.5 38% · Aris +3.5 44%  
+🧩 Crear apuesta: Menos de 9.5 córners + Menos de 8.5 tiros a puerta + Menos de 15.5 faltas de Iraklis → prob. 29%, cuota justa 3.47 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 9.5 córners + Menos de 8.5 tiros a puerta + Menos de 15.5 faltas de Iraklis + Menos de 5.5 tarjetas → prob. 19%, cuota justa 5.16  
+
+## Iraklis vs Aris — 12/12 · 16:30
+
+👀 candidata · 🇬🇷 Super League · **Más de 7.5 córners** @ **1.58** (Unibet) · prob 56% vs casas 57% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.52 - 1.07)  
+1 35% · X 31% · 2 35%  
+1X 65% · X2 65% · 12 69%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Iraklis ➖❌❌✅❌ | Aris ❌✅✅❌❌  
+• H2H: 11 desde 2006: 2V-4E-5D · 1.9 goles/partido · +2.5 en 27%  
+• Bajas: Iraklis: sin bajas; Aris: sin bajas  
+• Favorito de las casas: Aris @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 4.1 - 4.0: total +9.5 31% · Iraklis +4.5 39% · Aris +4.5 38%  
+Tarjetas 2.4 - 2.5: total +5.5 38% · Iraklis +2.5 44% · Aris +2.5 46%  
+Faltas 14.2 - 16.6: total +30.5 50% · Iraklis +15.5 35% · Aris +15.5 58%  
+Tiros a puerta 4.1 - 3.4: total +8.5 34% · Iraklis +4.5 38% · Aris +3.5 44%  
+🧩 Crear apuesta: Menos de 9.5 córners + Menos de 8.5 tiros a puerta + Menos de 15.5 faltas de Iraklis → prob. 29%, cuota justa 3.47 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 9.5 córners + Menos de 8.5 tiros a puerta + Menos de 15.5 faltas de Iraklis + Menos de 5.5 tarjetas → prob. 19%, cuota justa 5.16  
+
+## Iraklis vs Aris — 12/12 · 16:30
+
+👀 candidata · 🇬🇷 Super League · **Menos de 9.5 córners** @ **1.38** (Unibet) · prob 67% vs casas 65% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.52 - 1.07)  
+1 35% · X 31% · 2 35%  
+1X 65% · X2 65% · 12 69%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Iraklis ➖❌❌✅❌ | Aris ❌✅✅❌❌  
+• H2H: 11 desde 2006: 2V-4E-5D · 1.9 goles/partido · +2.5 en 27%  
+• Bajas: Iraklis: sin bajas; Aris: sin bajas  
+• Favorito de las casas: Aris @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 4.1 - 4.0: total +9.5 31% · Iraklis +4.5 39% · Aris +4.5 38%  
+Tarjetas 2.4 - 2.5: total +5.5 38% · Iraklis +2.5 44% · Aris +2.5 46%  
+Faltas 14.2 - 16.6: total +30.5 50% · Iraklis +15.5 35% · Aris +15.5 58%  
+Tiros a puerta 4.1 - 3.4: total +8.5 34% · Iraklis +4.5 38% · Aris +3.5 44%  
+🧩 Crear apuesta: Menos de 9.5 córners + Menos de 8.5 tiros a puerta + Menos de 15.5 faltas de Iraklis → prob. 29%, cuota justa 3.47 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 9.5 córners + Menos de 8.5 tiros a puerta + Menos de 15.5 faltas de Iraklis + Menos de 5.5 tarjetas → prob. 19%, cuota justa 5.16  
+
+## Iraklis vs Aris — 12/12 · 16:30
+
+👀 candidata · 🇬🇷 Super League · **Más de 3.5 córners de Aris** @ **1.62** (Unibet) · prob 55% vs casas 55% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.52 - 1.07)  
+1 35% · X 31% · 2 35%  
+1X 65% · X2 65% · 12 69%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Iraklis ➖❌❌✅❌ | Aris ❌✅✅❌❌  
+• H2H: 11 desde 2006: 2V-4E-5D · 1.9 goles/partido · +2.5 en 27%  
+• Bajas: Iraklis: sin bajas; Aris: sin bajas  
+• Favorito de las casas: Aris @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 4.1 - 4.0: total +9.5 31% · Iraklis +4.5 39% · Aris +4.5 38%  
+Tarjetas 2.4 - 2.5: total +5.5 38% · Iraklis +2.5 44% · Aris +2.5 46%  
+Faltas 14.2 - 16.6: total +30.5 50% · Iraklis +15.5 35% · Aris +15.5 58%  
+Tiros a puerta 4.1 - 3.4: total +8.5 34% · Iraklis +4.5 38% · Aris +3.5 44%  
+🧩 Crear apuesta: Menos de 9.5 córners + Menos de 8.5 tiros a puerta + Menos de 15.5 faltas de Iraklis → prob. 29%, cuota justa 3.47 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 9.5 córners + Menos de 8.5 tiros a puerta + Menos de 15.5 faltas de Iraklis + Menos de 5.5 tarjetas → prob. 19%, cuota justa 5.16  
+
+## Iraklis vs Aris — 12/12 · 16:30
+
+👀 candidata · 🇬🇷 Super League · **Menos de 4.5 córners de Aris** @ **1.52** (Unibet) · prob 61% vs casas 59% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.52 - 1.07)  
+1 35% · X 31% · 2 35%  
+1X 65% · X2 65% · 12 69%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Iraklis ➖❌❌✅❌ | Aris ❌✅✅❌❌  
+• H2H: 11 desde 2006: 2V-4E-5D · 1.9 goles/partido · +2.5 en 27%  
+• Bajas: Iraklis: sin bajas; Aris: sin bajas  
+• Favorito de las casas: Aris @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 4.1 - 4.0: total +9.5 31% · Iraklis +4.5 39% · Aris +4.5 38%  
+Tarjetas 2.4 - 2.5: total +5.5 38% · Iraklis +2.5 44% · Aris +2.5 46%  
+Faltas 14.2 - 16.6: total +30.5 50% · Iraklis +15.5 35% · Aris +15.5 58%  
+Tiros a puerta 4.1 - 3.4: total +8.5 34% · Iraklis +4.5 38% · Aris +3.5 44%  
+🧩 Crear apuesta: Menos de 9.5 córners + Menos de 8.5 tiros a puerta + Menos de 15.5 faltas de Iraklis → prob. 29%, cuota justa 3.47 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 9.5 córners + Menos de 8.5 tiros a puerta + Menos de 15.5 faltas de Iraklis + Menos de 5.5 tarjetas → prob. 19%, cuota justa 5.16  
+
+## Utrecht vs For Sittard — 12/12 · 16:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 7.5 córners** @ **1.18** (Unibet) · prob 78% vs casas 77% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.80 - 1.15)  
+1 50% · X 27% · 2 23%  
+1X 77% · X2 50% · 12 73%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 58%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Utrecht ❌❌❌✅❌ | For Sittard ➖➖✅❌➖  
+• H2H: 15 desde 2018: 6V-6E-3D · 2.9 goles/partido · +2.5 en 47%  
+• Bajas: Utrecht: 4 fuera, 1 duda (Dani de Wit, Victor Jensen, Noah Ohio); For Sittard: 0 fuera, 4 duda  
+• Favorito de las casas: Utrecht @ 1.71  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.5: total +10.5 44% · Utrecht +5.5 60% · For Sittard +4.5 29%  
+Tarjetas 1.4 - 2.0: total +3.5 43% · Utrecht +1.5 40% · For Sittard +2.5 32%  
+Faltas 12.9 - 11.4: total +21.5 69% · Utrecht +10.5 73% · For Sittard +11.5 47%  
+Tiros a puerta 6.2 - 4.0: total +10.5 44% · Utrecht +5.5 57% · For Sittard +5.5 23%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de For Sittard + Más de 10.5 faltas de Utrecht + Menos de 4.5 córners de For Sittard → prob. 43%, cuota justa 2.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de For Sittard + Más de 10.5 faltas de Utrecht + Menos de 4.5 córners de For Sittard + Menos de 2.5 tarjetas de For Sittard + Más de 2.5 goles → prob. 14%, cuota justa 7.00  
+🎯 No simulada (con cuota: Menos de 4.5 córners de For Sittard + Menos de 2.5 tarjetas de For Sittard): cuota Unibet aprox. 1.96 (producto de piernas) · prob. 47% · ventaja -8%  
+
+## Utrecht vs For Sittard — 12/12 · 16:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 10.5 córners** @ **1.77** (Unibet) · prob 54% vs casas 52% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.80 - 1.15)  
+1 50% · X 27% · 2 23%  
+1X 77% · X2 50% · 12 73%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 58%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Utrecht ❌❌❌✅❌ | For Sittard ➖➖✅❌➖  
+• H2H: 15 desde 2018: 6V-6E-3D · 2.9 goles/partido · +2.5 en 47%  
+• Bajas: Utrecht: 4 fuera, 1 duda (Dani de Wit, Victor Jensen, Noah Ohio); For Sittard: 0 fuera, 4 duda  
+• Favorito de las casas: Utrecht @ 1.71  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.5: total +10.5 44% · Utrecht +5.5 60% · For Sittard +4.5 29%  
+Tarjetas 1.4 - 2.0: total +3.5 43% · Utrecht +1.5 40% · For Sittard +2.5 32%  
+Faltas 12.9 - 11.4: total +21.5 69% · Utrecht +10.5 73% · For Sittard +11.5 47%  
+Tiros a puerta 6.2 - 4.0: total +10.5 44% · Utrecht +5.5 57% · For Sittard +5.5 23%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de For Sittard + Más de 10.5 faltas de Utrecht + Menos de 4.5 córners de For Sittard → prob. 43%, cuota justa 2.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de For Sittard + Más de 10.5 faltas de Utrecht + Menos de 4.5 córners de For Sittard + Menos de 2.5 tarjetas de For Sittard + Más de 2.5 goles → prob. 14%, cuota justa 7.00  
+🎯 No simulada (con cuota: Menos de 4.5 córners de For Sittard + Menos de 2.5 tarjetas de For Sittard): cuota Unibet aprox. 1.96 (producto de piernas) · prob. 47% · ventaja -8%  
+
+## Utrecht vs For Sittard — 12/12 · 16:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 3.5 córners de For Sittard** @ **1.94** (Unibet) · prob 51% vs casas 47% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.80 - 1.15)  
+1 50% · X 27% · 2 23%  
+1X 77% · X2 50% · 12 73%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 58%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Utrecht ❌❌❌✅❌ | For Sittard ➖➖✅❌➖  
+• H2H: 15 desde 2018: 6V-6E-3D · 2.9 goles/partido · +2.5 en 47%  
+• Bajas: Utrecht: 4 fuera, 1 duda (Dani de Wit, Victor Jensen, Noah Ohio); For Sittard: 0 fuera, 4 duda  
+• Favorito de las casas: Utrecht @ 1.71  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.5: total +10.5 44% · Utrecht +5.5 60% · For Sittard +4.5 29%  
+Tarjetas 1.4 - 2.0: total +3.5 43% · Utrecht +1.5 40% · For Sittard +2.5 32%  
+Faltas 12.9 - 11.4: total +21.5 69% · Utrecht +10.5 73% · For Sittard +11.5 47%  
+Tiros a puerta 6.2 - 4.0: total +10.5 44% · Utrecht +5.5 57% · For Sittard +5.5 23%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de For Sittard + Más de 10.5 faltas de Utrecht + Menos de 4.5 córners de For Sittard → prob. 43%, cuota justa 2.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de For Sittard + Más de 10.5 faltas de Utrecht + Menos de 4.5 córners de For Sittard + Menos de 2.5 tarjetas de For Sittard + Más de 2.5 goles → prob. 14%, cuota justa 7.00  
+🎯 No simulada (con cuota: Menos de 4.5 córners de For Sittard + Menos de 2.5 tarjetas de For Sittard): cuota Unibet aprox. 1.96 (producto de piernas) · prob. 47% · ventaja -8%  
+
+## Utrecht vs For Sittard — 12/12 · 16:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 2.5 córners de For Sittard** @ **1.33** (Unibet) · prob 67% vs casas 69% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.80 - 1.15)  
+1 50% · X 27% · 2 23%  
+1X 77% · X2 50% · 12 73%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 58%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Utrecht ❌❌❌✅❌ | For Sittard ➖➖✅❌➖  
+• H2H: 15 desde 2018: 6V-6E-3D · 2.9 goles/partido · +2.5 en 47%  
+• Bajas: Utrecht: 4 fuera, 1 duda (Dani de Wit, Victor Jensen, Noah Ohio); For Sittard: 0 fuera, 4 duda  
+• Favorito de las casas: Utrecht @ 1.71  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.5: total +10.5 44% · Utrecht +5.5 60% · For Sittard +4.5 29%  
+Tarjetas 1.4 - 2.0: total +3.5 43% · Utrecht +1.5 40% · For Sittard +2.5 32%  
+Faltas 12.9 - 11.4: total +21.5 69% · Utrecht +10.5 73% · For Sittard +11.5 47%  
+Tiros a puerta 6.2 - 4.0: total +10.5 44% · Utrecht +5.5 57% · For Sittard +5.5 23%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de For Sittard + Más de 10.5 faltas de Utrecht + Menos de 4.5 córners de For Sittard → prob. 43%, cuota justa 2.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de For Sittard + Más de 10.5 faltas de Utrecht + Menos de 4.5 córners de For Sittard + Menos de 2.5 tarjetas de For Sittard + Más de 2.5 goles → prob. 14%, cuota justa 7.00  
+🎯 No simulada (con cuota: Menos de 4.5 córners de For Sittard + Menos de 2.5 tarjetas de For Sittard): cuota Unibet aprox. 1.96 (producto de piernas) · prob. 47% · ventaja -8%  
+
+## Utrecht vs For Sittard — 12/12 · 16:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 4.5 córners de Utrecht** @ **1.32** (Unibet) · prob 71% vs casas 70% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.80 - 1.15)  
+1 50% · X 27% · 2 23%  
+1X 77% · X2 50% · 12 73%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 58%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Utrecht ❌❌❌✅❌ | For Sittard ➖➖✅❌➖  
+• H2H: 15 desde 2018: 6V-6E-3D · 2.9 goles/partido · +2.5 en 47%  
+• Bajas: Utrecht: 4 fuera, 1 duda (Dani de Wit, Victor Jensen, Noah Ohio); For Sittard: 0 fuera, 4 duda  
+• Favorito de las casas: Utrecht @ 1.71  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.5: total +10.5 44% · Utrecht +5.5 60% · For Sittard +4.5 29%  
+Tarjetas 1.4 - 2.0: total +3.5 43% · Utrecht +1.5 40% · For Sittard +2.5 32%  
+Faltas 12.9 - 11.4: total +21.5 69% · Utrecht +10.5 73% · For Sittard +11.5 47%  
+Tiros a puerta 6.2 - 4.0: total +10.5 44% · Utrecht +5.5 57% · For Sittard +5.5 23%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de For Sittard + Más de 10.5 faltas de Utrecht + Menos de 4.5 córners de For Sittard → prob. 43%, cuota justa 2.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de For Sittard + Más de 10.5 faltas de Utrecht + Menos de 4.5 córners de For Sittard + Menos de 2.5 tarjetas de For Sittard + Más de 2.5 goles → prob. 14%, cuota justa 7.00  
+🎯 No simulada (con cuota: Menos de 4.5 córners de For Sittard + Menos de 2.5 tarjetas de For Sittard): cuota Unibet aprox. 1.96 (producto de piernas) · prob. 47% · ventaja -8%  
+
+## Utrecht vs For Sittard — 12/12 · 16:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 9.5 córners de Utrecht** @ **1.15** (Unibet) · prob 80% vs casas 80% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.80 - 1.15)  
+1 50% · X 27% · 2 23%  
+1X 77% · X2 50% · 12 73%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 58%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Utrecht ❌❌❌✅❌ | For Sittard ➖➖✅❌➖  
+• H2H: 15 desde 2018: 6V-6E-3D · 2.9 goles/partido · +2.5 en 47%  
+• Bajas: Utrecht: 4 fuera, 1 duda (Dani de Wit, Victor Jensen, Noah Ohio); For Sittard: 0 fuera, 4 duda  
+• Favorito de las casas: Utrecht @ 1.71  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.5: total +10.5 44% · Utrecht +5.5 60% · For Sittard +4.5 29%  
+Tarjetas 1.4 - 2.0: total +3.5 43% · Utrecht +1.5 40% · For Sittard +2.5 32%  
+Faltas 12.9 - 11.4: total +21.5 69% · Utrecht +10.5 73% · For Sittard +11.5 47%  
+Tiros a puerta 6.2 - 4.0: total +10.5 44% · Utrecht +5.5 57% · For Sittard +5.5 23%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de For Sittard + Más de 10.5 faltas de Utrecht + Menos de 4.5 córners de For Sittard → prob. 43%, cuota justa 2.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de For Sittard + Más de 10.5 faltas de Utrecht + Menos de 4.5 córners de For Sittard + Menos de 2.5 tarjetas de For Sittard + Más de 2.5 goles → prob. 14%, cuota justa 7.00  
+🎯 No simulada (con cuota: Menos de 4.5 córners de For Sittard + Menos de 2.5 tarjetas de For Sittard): cuota Unibet aprox. 1.96 (producto de piernas) · prob. 47% · ventaja -8%  
+
+## Estoril vs Santa Clara — 12/12 · 16:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 7.5 córners** @ **1.34** (Unibet) · prob 70% vs casas 68% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.12 - 1.22)  
+1 30% · X 30% · 2 40%  
+1X 60% · X2 70% · 12 70%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 0-1 11% · 0-0 10% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Estoril ❌❌❌❌➖ | Santa Clara ❌✅❌✅➖  
+• H2H: 8 desde 2021: 3V-1E-4D · 3.8 goles/partido · +2.5 en 75%  
+• Bajas: Estoril: 5 fuera, 1 duda (Antef Tsoungui, Pedro Carvalho, Antef Tsoungui); Santa Clara: 3 fuera, 1 duda (Lucas Franca, Matheus Nunes, Matheus Nunes)  
+• Favorito de las casas: Santa Clara @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.6: total +9.5 48% · Estoril +5.5 37% · Santa Clara +4.5 46%  
+Tarjetas 2.5 - 2.5: total +5.5 38% · Estoril +2.5 47% · Santa Clara +2.5 45%  
+Faltas 13.0 - 14.3: total +26.5 54% · Estoril +13.5 43% · Santa Clara +13.5 56%  
+Tiros a puerta 4.1 - 3.6: total +8.5 37% · Estoril +4.5 38% · Santa Clara +3.5 48%  
+🧩 Crear apuesta: Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas → prob. 25%, cuota justa 3.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas + Menos de 2.5 goles + Menos de 13.5 faltas de Estoril → prob. 10%, cuota justa 9.73  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Estoril + Menos de 2.5 goles): cuota Unibet aprox. 2.53 (producto de piernas) · prob. 36% · ventaja -8%  
+
+## Estoril vs Santa Clara — 12/12 · 16:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 10.5 córners** @ **1.44** (Unibet) · prob 64% vs casas 63% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.12 - 1.22)  
+1 30% · X 30% · 2 40%  
+1X 60% · X2 70% · 12 70%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 0-1 11% · 0-0 10% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Estoril ❌❌❌❌➖ | Santa Clara ❌✅❌✅➖  
+• H2H: 8 desde 2021: 3V-1E-4D · 3.8 goles/partido · +2.5 en 75%  
+• Bajas: Estoril: 5 fuera, 1 duda (Antef Tsoungui, Pedro Carvalho, Antef Tsoungui); Santa Clara: 3 fuera, 1 duda (Lucas Franca, Matheus Nunes, Matheus Nunes)  
+• Favorito de las casas: Santa Clara @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.6: total +9.5 48% · Estoril +5.5 37% · Santa Clara +4.5 46%  
+Tarjetas 2.5 - 2.5: total +5.5 38% · Estoril +2.5 47% · Santa Clara +2.5 45%  
+Faltas 13.0 - 14.3: total +26.5 54% · Estoril +13.5 43% · Santa Clara +13.5 56%  
+Tiros a puerta 4.1 - 3.6: total +8.5 37% · Estoril +4.5 38% · Santa Clara +3.5 48%  
+🧩 Crear apuesta: Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas → prob. 25%, cuota justa 3.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas + Menos de 2.5 goles + Menos de 13.5 faltas de Estoril → prob. 10%, cuota justa 9.73  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Estoril + Menos de 2.5 goles): cuota Unibet aprox. 2.53 (producto de piernas) · prob. 36% · ventaja -8%  
+
+## Estoril vs Santa Clara — 12/12 · 16:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 3.5 córners de Estoril** @ **1.43** (Unibet) · prob 66% vs casas 64% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.12 - 1.22)  
+1 30% · X 30% · 2 40%  
+1X 60% · X2 70% · 12 70%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 0-1 11% · 0-0 10% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Estoril ❌❌❌❌➖ | Santa Clara ❌✅❌✅➖  
+• H2H: 8 desde 2021: 3V-1E-4D · 3.8 goles/partido · +2.5 en 75%  
+• Bajas: Estoril: 5 fuera, 1 duda (Antef Tsoungui, Pedro Carvalho, Antef Tsoungui); Santa Clara: 3 fuera, 1 duda (Lucas Franca, Matheus Nunes, Matheus Nunes)  
+• Favorito de las casas: Santa Clara @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.6: total +9.5 48% · Estoril +5.5 37% · Santa Clara +4.5 46%  
+Tarjetas 2.5 - 2.5: total +5.5 38% · Estoril +2.5 47% · Santa Clara +2.5 45%  
+Faltas 13.0 - 14.3: total +26.5 54% · Estoril +13.5 43% · Santa Clara +13.5 56%  
+Tiros a puerta 4.1 - 3.6: total +8.5 37% · Estoril +4.5 38% · Santa Clara +3.5 48%  
+🧩 Crear apuesta: Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas → prob. 25%, cuota justa 3.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas + Menos de 2.5 goles + Menos de 13.5 faltas de Estoril → prob. 10%, cuota justa 9.73  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Estoril + Menos de 2.5 goles): cuota Unibet aprox. 2.53 (producto de piernas) · prob. 36% · ventaja -8%  
+
+## Estoril vs Santa Clara — 12/12 · 16:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 5.5 córners de Estoril** @ **1.46** (Unibet) · prob 63% vs casas 63% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.12 - 1.22)  
+1 30% · X 30% · 2 40%  
+1X 60% · X2 70% · 12 70%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 0-1 11% · 0-0 10% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Estoril ❌❌❌❌➖ | Santa Clara ❌✅❌✅➖  
+• H2H: 8 desde 2021: 3V-1E-4D · 3.8 goles/partido · +2.5 en 75%  
+• Bajas: Estoril: 5 fuera, 1 duda (Antef Tsoungui, Pedro Carvalho, Antef Tsoungui); Santa Clara: 3 fuera, 1 duda (Lucas Franca, Matheus Nunes, Matheus Nunes)  
+• Favorito de las casas: Santa Clara @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.6: total +9.5 48% · Estoril +5.5 37% · Santa Clara +4.5 46%  
+Tarjetas 2.5 - 2.5: total +5.5 38% · Estoril +2.5 47% · Santa Clara +2.5 45%  
+Faltas 13.0 - 14.3: total +26.5 54% · Estoril +13.5 43% · Santa Clara +13.5 56%  
+Tiros a puerta 4.1 - 3.6: total +8.5 37% · Estoril +4.5 38% · Santa Clara +3.5 48%  
+🧩 Crear apuesta: Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas → prob. 25%, cuota justa 3.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas + Menos de 2.5 goles + Menos de 13.5 faltas de Estoril → prob. 10%, cuota justa 9.73  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Estoril + Menos de 2.5 goles): cuota Unibet aprox. 2.53 (producto de piernas) · prob. 36% · ventaja -8%  
+
+## Estoril vs Santa Clara — 12/12 · 16:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 3.5 córners de Santa Clara** @ **1.50** (Unibet) · prob 62% vs casas 61% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.12 - 1.22)  
+1 30% · X 30% · 2 40%  
+1X 60% · X2 70% · 12 70%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 0-1 11% · 0-0 10% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Estoril ❌❌❌❌➖ | Santa Clara ❌✅❌✅➖  
+• H2H: 8 desde 2021: 3V-1E-4D · 3.8 goles/partido · +2.5 en 75%  
+• Bajas: Estoril: 5 fuera, 1 duda (Antef Tsoungui, Pedro Carvalho, Antef Tsoungui); Santa Clara: 3 fuera, 1 duda (Lucas Franca, Matheus Nunes, Matheus Nunes)  
+• Favorito de las casas: Santa Clara @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.6: total +9.5 48% · Estoril +5.5 37% · Santa Clara +4.5 46%  
+Tarjetas 2.5 - 2.5: total +5.5 38% · Estoril +2.5 47% · Santa Clara +2.5 45%  
+Faltas 13.0 - 14.3: total +26.5 54% · Estoril +13.5 43% · Santa Clara +13.5 56%  
+Tiros a puerta 4.1 - 3.6: total +8.5 37% · Estoril +4.5 38% · Santa Clara +3.5 48%  
+🧩 Crear apuesta: Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas → prob. 25%, cuota justa 3.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas + Menos de 2.5 goles + Menos de 13.5 faltas de Estoril → prob. 10%, cuota justa 9.73  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Estoril + Menos de 2.5 goles): cuota Unibet aprox. 2.53 (producto de piernas) · prob. 36% · ventaja -8%  
+
+## Estoril vs Santa Clara — 12/12 · 16:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 5.5 córners de Santa Clara** @ **1.40** (Unibet) · prob 67% vs casas 65% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.12 - 1.22)  
+1 30% · X 30% · 2 40%  
+1X 60% · X2 70% · 12 70%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 0-1 11% · 0-0 10% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Estoril ❌❌❌❌➖ | Santa Clara ❌✅❌✅➖  
+• H2H: 8 desde 2021: 3V-1E-4D · 3.8 goles/partido · +2.5 en 75%  
+• Bajas: Estoril: 5 fuera, 1 duda (Antef Tsoungui, Pedro Carvalho, Antef Tsoungui); Santa Clara: 3 fuera, 1 duda (Lucas Franca, Matheus Nunes, Matheus Nunes)  
+• Favorito de las casas: Santa Clara @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.6: total +9.5 48% · Estoril +5.5 37% · Santa Clara +4.5 46%  
+Tarjetas 2.5 - 2.5: total +5.5 38% · Estoril +2.5 47% · Santa Clara +2.5 45%  
+Faltas 13.0 - 14.3: total +26.5 54% · Estoril +13.5 43% · Santa Clara +13.5 56%  
+Tiros a puerta 4.1 - 3.6: total +8.5 37% · Estoril +4.5 38% · Santa Clara +3.5 48%  
+🧩 Crear apuesta: Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas → prob. 25%, cuota justa 3.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Estoril + Menos de 5.5 tarjetas + Menos de 2.5 goles + Menos de 13.5 faltas de Estoril → prob. 10%, cuota justa 9.73  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Estoril + Menos de 2.5 goles): cuota Unibet aprox. 2.53 (producto de piernas) · prob. 36% · ventaja -8%  
 
 ## Tirol vs Altach — 12/12 · 17:00
 
