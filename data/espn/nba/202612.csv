@@ -42,4 +42,7 @@ id,date,event,home,away,hs,as,res
 401937108,2026-12-11T00:00Z,Chicago Bulls at Orlando Magic,Orlando Magic,Chicago Bulls,101,106,0.0
 401937109,2026-12-11T00:00Z,Indiana Pacers at Washington Wizards,Washington Wizards,Indiana Pacers,106,105,1.0
 401938680,2026-12-11T00:00Z,Detroit Pistons at Philadelphia 76ers,Philadelphia 76ers,Detroit Pistons,93,110,0.0
+401937110,2026-12-11T00:30Z,New Orleans Pelicans at Brooklyn Nets,Brooklyn Nets,New Orleans Pelicans,121,116,1.0
 401937111,2026-12-11T00:30Z,Cleveland Cavaliers at Miami Heat,Miami Heat,Cleveland Cavaliers,139,89,1.0
+401937112,2026-12-11T01:00Z,Toronto Raptors at Milwaukee Bucks,Milwaukee Bucks,Toronto Raptors,119,130,0.0
+401938765,2026-12-11T01:00Z,Portland Trail Blazers at Dallas Mavericks,Dallas Mavericks,Portland Trail Blazers,129,95,1.0
