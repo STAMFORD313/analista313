@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 11/12/2026 21:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 11/12/2026 21:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Cerezo Osaka vs Machida — 12/12 · 06:00
 
@@ -11181,6 +11181,150 @@ Tiros a puerta 5.1 - 4.2: total +10.5 33% · Zwolle +5.5 40% · Excelsior +5.5 2
 
 - ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.90 - 1.84)  
+1 16% · X 24% · 2 60%  
+1X 40% · X2 84% · 12 76%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 50%  
+Marcadores: 0-1 11% · 1-1 11% · 0-2 11% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Gil Vicente ❌➖✅✅❌ | Sp Lisbon ❌✅✅❌✅  
+• H2H: 24 desde 2005: 2V-4E-18D · 3.1 goles/partido · +2.5 en 67%  
+• Bajas: Gil Vicente: 2 fuera, 1 duda (Ricardo Esgaio, Luis Pinto); Sp Lisbon: sin bajas  
+• Favorito de las casas: Sp Lisbon @ 1.68  
+📐 **Estadísticas esperadas**  
+Córners 3.7 - 5.2: total +9.5 40% · Gil Vicente +5.5 20% · Sp Lisbon +4.5 55%  
+Tarjetas 2.5 - 2.2: total +5.5 33% · Gil Vicente +2.5 46% · Sp Lisbon +2.5 37%  
+Faltas 13.5 - 13.3: total +26.5 50% · Gil Vicente +13.5 48% · Sp Lisbon +13.5 46%  
+Tiros a puerta 3.3 - 5.0: total +8.5 45% · Gil Vicente +4.5 24% · Sp Lisbon +3.5 71%  
+🧩 Crear apuesta: Menos de 5.5 córners de Gil Vicente + Menos de 4.5 tiros a puerta de Gil Vicente + Menos de 5.5 tarjetas → prob. 42%, cuota justa 2.35 (solo vale si la casa paga más)  
+
+## Gil Vicente vs Sp Lisbon — 12/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 7.5 córners** @ **1.38** (Unibet) · prob 66% vs casas 66% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.90 - 1.84)  
+1 16% · X 24% · 2 60%  
+1X 40% · X2 84% · 12 76%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 50%  
+Marcadores: 0-1 11% · 1-1 11% · 0-2 11% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Gil Vicente ❌➖✅✅❌ | Sp Lisbon ❌✅✅❌✅  
+• H2H: 24 desde 2005: 2V-4E-18D · 3.1 goles/partido · +2.5 en 67%  
+• Bajas: Gil Vicente: 2 fuera, 1 duda (Ricardo Esgaio, Luis Pinto); Sp Lisbon: sin bajas  
+• Favorito de las casas: Sp Lisbon @ 1.68  
+📐 **Estadísticas esperadas**  
+Córners 3.7 - 5.2: total +9.5 40% · Gil Vicente +5.5 20% · Sp Lisbon +4.5 55%  
+Tarjetas 2.5 - 2.2: total +5.5 33% · Gil Vicente +2.5 46% · Sp Lisbon +2.5 37%  
+Faltas 13.5 - 13.3: total +26.5 50% · Gil Vicente +13.5 48% · Sp Lisbon +13.5 46%  
+Tiros a puerta 3.3 - 5.0: total +8.5 45% · Gil Vicente +4.5 24% · Sp Lisbon +3.5 71%  
+🧩 Crear apuesta: Menos de 5.5 córners de Gil Vicente + Menos de 4.5 tiros a puerta de Gil Vicente + Menos de 5.5 tarjetas → prob. 42%, cuota justa 2.35 (solo vale si la casa paga más)  
+
+## Gil Vicente vs Sp Lisbon — 12/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 10.5 córners** @ **1.41** (Unibet) · prob 68% vs casas 65% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.90 - 1.84)  
+1 16% · X 24% · 2 60%  
+1X 40% · X2 84% · 12 76%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 50%  
+Marcadores: 0-1 11% · 1-1 11% · 0-2 11% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Gil Vicente ❌➖✅✅❌ | Sp Lisbon ❌✅✅❌✅  
+• H2H: 24 desde 2005: 2V-4E-18D · 3.1 goles/partido · +2.5 en 67%  
+• Bajas: Gil Vicente: 2 fuera, 1 duda (Ricardo Esgaio, Luis Pinto); Sp Lisbon: sin bajas  
+• Favorito de las casas: Sp Lisbon @ 1.68  
+📐 **Estadísticas esperadas**  
+Córners 3.7 - 5.2: total +9.5 40% · Gil Vicente +5.5 20% · Sp Lisbon +4.5 55%  
+Tarjetas 2.5 - 2.2: total +5.5 33% · Gil Vicente +2.5 46% · Sp Lisbon +2.5 37%  
+Faltas 13.5 - 13.3: total +26.5 50% · Gil Vicente +13.5 48% · Sp Lisbon +13.5 46%  
+Tiros a puerta 3.3 - 5.0: total +8.5 45% · Gil Vicente +4.5 24% · Sp Lisbon +3.5 71%  
+🧩 Crear apuesta: Menos de 5.5 córners de Gil Vicente + Menos de 4.5 tiros a puerta de Gil Vicente + Menos de 5.5 tarjetas → prob. 42%, cuota justa 2.35 (solo vale si la casa paga más)  
+
+## Gil Vicente vs Sp Lisbon — 12/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 2.5 córners de Gil Vicente** @ **1.37** (Unibet) · prob 67% vs casas 67% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.90 - 1.84)  
+1 16% · X 24% · 2 60%  
+1X 40% · X2 84% · 12 76%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 50%  
+Marcadores: 0-1 11% · 1-1 11% · 0-2 11% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Gil Vicente ❌➖✅✅❌ | Sp Lisbon ❌✅✅❌✅  
+• H2H: 24 desde 2005: 2V-4E-18D · 3.1 goles/partido · +2.5 en 67%  
+• Bajas: Gil Vicente: 2 fuera, 1 duda (Ricardo Esgaio, Luis Pinto); Sp Lisbon: sin bajas  
+• Favorito de las casas: Sp Lisbon @ 1.68  
+📐 **Estadísticas esperadas**  
+Córners 3.7 - 5.2: total +9.5 40% · Gil Vicente +5.5 20% · Sp Lisbon +4.5 55%  
+Tarjetas 2.5 - 2.2: total +5.5 33% · Gil Vicente +2.5 46% · Sp Lisbon +2.5 37%  
+Faltas 13.5 - 13.3: total +26.5 50% · Gil Vicente +13.5 48% · Sp Lisbon +13.5 46%  
+Tiros a puerta 3.3 - 5.0: total +8.5 45% · Gil Vicente +4.5 24% · Sp Lisbon +3.5 71%  
+🧩 Crear apuesta: Menos de 5.5 córners de Gil Vicente + Menos de 4.5 tiros a puerta de Gil Vicente + Menos de 5.5 tarjetas → prob. 42%, cuota justa 2.35 (solo vale si la casa paga más)  
+
+## Gil Vicente vs Sp Lisbon — 12/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 4.5 córners de Gil Vicente** @ **1.45** (Unibet) · prob 66% vs casas 63% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.90 - 1.84)  
+1 16% · X 24% · 2 60%  
+1X 40% · X2 84% · 12 76%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 50%  
+Marcadores: 0-1 11% · 1-1 11% · 0-2 11% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Gil Vicente ❌➖✅✅❌ | Sp Lisbon ❌✅✅❌✅  
+• H2H: 24 desde 2005: 2V-4E-18D · 3.1 goles/partido · +2.5 en 67%  
+• Bajas: Gil Vicente: 2 fuera, 1 duda (Ricardo Esgaio, Luis Pinto); Sp Lisbon: sin bajas  
+• Favorito de las casas: Sp Lisbon @ 1.68  
+📐 **Estadísticas esperadas**  
+Córners 3.7 - 5.2: total +9.5 40% · Gil Vicente +5.5 20% · Sp Lisbon +4.5 55%  
+Tarjetas 2.5 - 2.2: total +5.5 33% · Gil Vicente +2.5 46% · Sp Lisbon +2.5 37%  
+Faltas 13.5 - 13.3: total +26.5 50% · Gil Vicente +13.5 48% · Sp Lisbon +13.5 46%  
+Tiros a puerta 3.3 - 5.0: total +8.5 45% · Gil Vicente +4.5 24% · Sp Lisbon +3.5 71%  
+🧩 Crear apuesta: Menos de 5.5 córners de Gil Vicente + Menos de 4.5 tiros a puerta de Gil Vicente + Menos de 5.5 tarjetas → prob. 42%, cuota justa 2.35 (solo vale si la casa paga más)  
+
+## Gil Vicente vs Sp Lisbon — 12/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 4.5 córners de Sp Lisbon** @ **1.63** (Unibet) · prob 56% vs casas 56% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.90 - 1.84)  
+1 16% · X 24% · 2 60%  
+1X 40% · X2 84% · 12 76%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 50%  
+Marcadores: 0-1 11% · 1-1 11% · 0-2 11% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Gil Vicente ❌➖✅✅❌ | Sp Lisbon ❌✅✅❌✅  
+• H2H: 24 desde 2005: 2V-4E-18D · 3.1 goles/partido · +2.5 en 67%  
+• Bajas: Gil Vicente: 2 fuera, 1 duda (Ricardo Esgaio, Luis Pinto); Sp Lisbon: sin bajas  
+• Favorito de las casas: Sp Lisbon @ 1.68  
+📐 **Estadísticas esperadas**  
+Córners 3.7 - 5.2: total +9.5 40% · Gil Vicente +5.5 20% · Sp Lisbon +4.5 55%  
+Tarjetas 2.5 - 2.2: total +5.5 33% · Gil Vicente +2.5 46% · Sp Lisbon +2.5 37%  
+Faltas 13.5 - 13.3: total +26.5 50% · Gil Vicente +13.5 48% · Sp Lisbon +13.5 46%  
+Tiros a puerta 3.3 - 5.0: total +8.5 45% · Gil Vicente +4.5 24% · Sp Lisbon +3.5 71%  
+🧩 Crear apuesta: Menos de 5.5 córners de Gil Vicente + Menos de 4.5 tiros a puerta de Gil Vicente + Menos de 5.5 tarjetas → prob. 42%, cuota justa 2.35 (solo vale si la casa paga más)  
+
+## Gil Vicente vs Sp Lisbon — 12/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 6.5 córners de Sp Lisbon** @ **1.36** (Unibet) · prob 69% vs casas 67% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 0.90 - 1.84)  
 1 16% · X 24% · 2 60%  
