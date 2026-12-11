@@ -1,24 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 11/12/2026 02:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Kavviro vs kkikus — 11/12 · 02:39
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Kavviro** @ **1.24** (cuota justa (sin casa)) · prob 81% vs casas 81% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 99.233 partidos)  
-Goles esperados: Kavviro 3.85 · kkikus 1.54  
-Ganador: Kavviro 81% · empate 11% · kkikus 8%  
-Total: más de 5.5 goles 45% · menos 55%  
-Hándicap Kavviro: −1.5 63% · −2.5 45%  
-🔎 **Claves**  
-• Forma: Kavviro ✅➖✅❌✅ | kkikus ❌➖✅❌❌  
-• Partidos: Kavviro 1416 | kkikus 1554  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+Actualizado 11/12/2026 02:43 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## k0mych vs Solya — 11/12 · 02:50
 
@@ -55,6 +37,25 @@ Hándicap Kavviro: −1.5 75% · −2.5 60%
 • Partidos: ssstasonn 1696 | Kavviro 1416  
 • Liga: Champions League B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## DangerDim77 vs hotShot — 11/12 · 02:52
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana hotShot** @ **2.12** (Unibet) · prob 50% vs casas 41% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 99.294 partidos)  
+Goles esperados: DangerDim77 2.88 · hotShot 3.04  
+Ganador: DangerDim77 31% · empate 19% · hotShot 50%  
+Total: más de 5.5 goles 54% · menos 46%  
+Hándicap hotShot: −1.5 29% · −2.5 16%  
+🔎 **Claves**  
+• Forma: DangerDim77 ➖❌❌❌✅ | hotShot ✅✅➖❌❌  
+• Partidos: DangerDim77 972 | hotShot 949  
+• Liga: Champions League A  
+• Unibet: 1 2.70 · X 3.25 · 2 2.12 (sin margen 32%/27%/41%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.12 (+6%) · Paf España 2.12 (+6%)  
 
 ## Solya vs URIST — 11/12 · 03:26
 
