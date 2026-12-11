@@ -5680,15 +5680,17 @@
     "away": "Spartak Pleven",
     "txt": "Gana Marek Dupnitsa",
     "odds": 2.02,
-    "p": 0.5436
+    "p": 0.5436,
+    "ok": "nula",
+    "por": "sin datos del partido"
    }
   ],
   "odds": 5.05,
   "p": 0.22874687999999999,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "nula",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261206215020314298",
@@ -5835,7 +5837,10 @@
     "away": "Minnesota Wild",
     "txt": "Gana Columbus Blue Jackets",
     "odds": 2.36,
-    "p": 0.4432299999999999
+    "p": 0.4432299999999999,
+    "ok": true,
+    "por": "ganó Columbus Blue Jackets 7-4",
+    "clv": 0.071
    },
    {
     "src": "espn:nba",
@@ -5879,7 +5884,10 @@
     "away": "Universitatea Craiova",
     "txt": "Gana Universitatea Craiova",
     "odds": 2.33,
-    "p": 0.4597
+    "p": 0.4597,
+    "ok": true,
+    "por": "ganó Universitatea Craiova, acabó 0-3",
+    "clv": 0.004
    },
    {
     "code": null,
@@ -5899,7 +5907,10 @@
     "away": "Cleveland Cavaliers",
     "txt": "Gana Miami Heat",
     "odds": 1.8,
-    "p": 0.5813
+    "p": 0.5813,
+    "ok": true,
+    "por": "ganó Miami Heat 139-89",
+    "clv": -0.013
    }
   ],
   "odds": 6.54,
