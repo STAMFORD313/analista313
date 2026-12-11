@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 11/12/2026 11:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## imagin vs Frantsuz — 11/12 · 11:54
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana imagin** @ **3.00** (Unibet) · prob 38% vs casas 29% · ventaja +15%
-
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 99.702 partidos)  
-Goles esperados: imagin 4.99 · Frantsuz 5.12  
-Ganador: imagin 38% · empate 14% · Frantsuz 47%  
-Total: más de 10.5 goles 43% · menos 57%  
-Hándicap Frantsuz: −1.5 33% · −2.5 22%  
-🔎 **Claves**  
-• Forma: imagin ✅❌✅❌✅ | Frantsuz ❌➖✅✅➖  
-• Partidos: imagin 651 | Frantsuz 1056  
-• Liga: Champions League A 2x6  
-• Unibet: 1 3.00 · X 5.75 · 2 1.55 (sin margen 29%/15%/56%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.00 (+15%) · Paf España 3.00 (+15%)  
+Actualizado 11/12/2026 12:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Artrom vs dm1trena — 11/12 · 12:18
 
@@ -77,4 +58,42 @@ Hándicap Dov1n: −1.5 31% · −2.5 19%
 • Liga: World Cup A  
 • Unibet: 1 1.95 · X 5.30 · 2 2.28 (sin margen 45%/17%/38%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.28 (+5%) · Paf España 2.28 (+5%)  
+
+## spirtes vs Smetana — 11/12 · 12:30
+
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana Smetana** @ **1.48** (Unibet) · prob 75% vs casas 58% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 99.759 partidos)  
+Goles esperados: spirtes 2.47 · Smetana 4.66  
+Ganador: spirtes 13% · empate 12% · Smetana 75%  
+Total: más de 7.5 goles 42% · menos 58%  
+Hándicap Smetana: −1.5 60% · −2.5 44%  
+🔎 **Claves**  
+• Forma: spirtes ✅❌❌❌❌ | Smetana ✅✅✅✅✅  
+• Partidos: spirtes 1743 | Smetana 1831  
+• Liga: Portugal Primera  
+• Unibet: 1 3.25 · X 5.80 · 2 1.48 (sin margen 27%/15%/58%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.48 (+10%) · Paf España 1.48 (+10%)  
+
+## zoyir vs imagin — 11/12 · 13:08
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana imagin** @ **3.40** (Unibet) · prob 34% vs casas 26% · ventaja +17%
+
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 99.759 partidos)  
+Goles esperados: zoyir 4.50 · imagin 4.03  
+Ganador: zoyir 50% · empate 15% · imagin 34%  
+Total: más de 8.5 goles 48% · menos 52%  
+Hándicap zoyir: −1.5 36% · −2.5 24%  
+🔎 **Claves**  
+• Forma: zoyir ✅➖✅✅✅ | imagin ❌✅❌✅➖  
+• Partidos: zoyir 935 | imagin 654  
+• Liga: Champions League A 2x6  
+• Unibet: 1 1.49 · X 5.30 · 2 3.40 (sin margen 58%/16%/25%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.40 (+17%) · Paf España 3.40 (+17%)  
 
