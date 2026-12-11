@@ -1,23 +1,58 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 11/12/2026 00:40 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 11/12/2026 01:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## R0ge vs hotShot — 11/12 · 00:56
+## Kavviro vs kkikus — 11/12 · 02:39
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana R0ge** @ **3.35** (Unibet) · prob 31% vs casas 26% · ventaja +5%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Kavviro** @ **1.24** (cuota justa (sin casa)) · prob 81% vs casas 81% · ventaja +0%
 
-- ❌ Valor: ventaja +5% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 99.211 partidos)  
-Goles esperados: R0ge 1.84 · hotShot 2.04  
-Ganador: R0ge 31% · empate 25% · hotShot 44%  
-Total: más de 3.5 goles 54% · menos 46%  
-Hándicap hotShot: −1.5 25% · −2.5 12%  
+📊 **Escenarios** (Poisson por jugador, 99.233 partidos)  
+Goles esperados: Kavviro 3.85 · kkikus 1.54  
+Ganador: Kavviro 81% · empate 11% · kkikus 8%  
+Total: más de 5.5 goles 45% · menos 55%  
+Hándicap Kavviro: −1.5 63% · −2.5 45%  
 🔎 **Claves**  
-• Forma: R0ge ➖✅➖➖✅ | hotShot ✅✅➖❌➖  
-• Partidos: R0ge 870 | hotShot 941  
-• Liga: World Cup A  
-• Unibet: 1 3.35 · X 2.60 · 2 2.12 (sin margen 26%/33%/41%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.35 (+5%) · Paf España 3.35 (+5%)  
+• Forma: Kavviro ✅➖✅❌✅ | kkikus ❌➖✅❌❌  
+• Partidos: Kavviro 1416 | kkikus 1554  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## k0mych vs Solya — 11/12 · 02:50
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana Solya** @ **1.31** (cuota justa (sin casa)) · prob 76% vs casas 76% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 99.233 partidos)  
+Goles esperados: k0mych 3.28 · Solya 5.44  
+Ganador: k0mych 13% · empate 11% · Solya 76%  
+Total: más de 8.5 goles 51% · menos 49%  
+Hándicap Solya: −1.5 58% · −2.5 45%  
+🔎 **Claves**  
+• Forma: k0mych ❌❌✅❌➖ | Solya ✅❌❌✅➖  
+• Partidos: k0mych 553 | Solya 534  
+• Liga: LaLiga 2x6  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## ssstasonn vs Kavviro — 11/12 · 02:51
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Kavviro** @ **1.12** (cuota justa (sin casa)) · prob 89% vs casas 89% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 99.233 partidos)  
+Goles esperados: ssstasonn 1.34 · Kavviro 4.50  
+Ganador: ssstasonn 4% · empate 7% · Kavviro 89%  
+Total: más de 5.5 goles 53% · menos 47%  
+Hándicap Kavviro: −1.5 75% · −2.5 60%  
+🔎 **Claves**  
+• Forma: ssstasonn ✅➖✅✅✅ | Kavviro ✅➖✅❌✅  
+• Partidos: ssstasonn 1696 | Kavviro 1416  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
