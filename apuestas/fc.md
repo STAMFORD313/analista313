@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 11/12/2026 09:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 11/12/2026 09:45 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Frantsuz vs why — 11/12 · 09:20
+## Uncle vs LaikingDast — 11/12 · 09:55
 
-👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana Frantsuz** @ **1.55** (Unibet) · prob 68% vs casas 57% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Uncle** @ **2.65** (Unibet) · prob 45% vs casas 33% · ventaja +20%
 
-- ❌ Valor: ventaja +6% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 99.575 partidos)  
-Goles esperados: Frantsuz 5.19 · why 3.68  
-Ganador: Frantsuz 68% · empate 13% · why 19%  
-Total: más de 8.5 goles 53% · menos 47%  
-Hándicap Frantsuz: −1.5 50% · −2.5 36%  
+📊 **Escenarios** (Poisson por jugador, 99.625 partidos)  
+Goles esperados: Uncle 2.61 · LaikingDast 2.38  
+Ganador: Uncle 45% · empate 21% · LaikingDast 33%  
+Total: más de 4.5 goles 56% · menos 44%  
+Hándicap Uncle: −1.5 28% · −2.5 15%  
 🔎 **Claves**  
-• Forma: Frantsuz ❌❌✅❌✅ | why ❌✅✅❌❌  
-• Partidos: Frantsuz 1050 | why 980  
+• Forma: Uncle ✅➖✅✅➖ | LaikingDast ✅✅➖❌➖  
+• Partidos: Uncle 1133 | LaikingDast 684  
+• Liga: Serie A  
+• Unibet: 1 2.65 · X 2.40 · 2 2.75 (sin margen 33%/36%/31%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.65 (+20%) · Paf España 2.65 (+20%)  
+
+## Lx7ss vs Dov1n — 11/12 · 10:04
+
+👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Dov1n** @ **2.20** (Unibet) · prob 51% vs casas 40% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 99.625 partidos)  
+Goles esperados: Lx7ss 3.28 · Dov1n 3.74  
+Ganador: Lx7ss 32% · empate 17% · Dov1n 51%  
+Total: más de 7.5 goles 41% · menos 59%  
+Hándicap Dov1n: −1.5 34% · −2.5 22%  
+🔎 **Claves**  
+• Forma: Lx7ss ❌❌✅➖➖ | Dov1n ✅✅➖✅➖  
+• Partidos: Lx7ss 1491 | Dov1n 1458  
+• Liga: Ligue 1  
+• Unibet: 1 2.04 · X 5.00 · 2 2.20 (sin margen 43%/17%/40%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.20 (+13%) · Paf España 2.20 (+13%)  
+
+## Frantsuz vs imagin — 11/12 · 10:14
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana imagin** @ **3.10** (Unibet) · prob 40% vs casas 28% · ventaja +25%
+
+- ✅ Valor: ventaja +25% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 99.625 partidos)  
+Goles esperados: Frantsuz 5.12 · imagin 5.14  
+Ganador: Frantsuz 46% · empate 14% · imagin 40%  
+Total: más de 10.5 goles 45% · menos 55%  
+Hándicap imagin: −1.5 32% · −2.5 22%  
+🔎 **Claves**  
+• Forma: Frantsuz ❌✅❌❌➖ | imagin ❌✅✅✅✅  
+• Partidos: Frantsuz 1053 | imagin 647  
 • Liga: Champions League A 2x6  
-• Unibet: 1 1.55 · X 5.60 · 2 3.20 (sin margen 57%/16%/28%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.55 (+6%) · Paf España 1.55 (+6%)  
-
-## saportj vs Smetana — 11/12 · 09:36
-
-👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **6.50** (Unibet) · prob 18% vs casas 13% · ventaja +18%
-
-- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 99.601 partidos)  
-Goles esperados: saportj 2.45 · Smetana 3.48  
-Ganador: saportj 27% · empate 18% · Smetana 55%  
-Total: más de 5.5 goles 54% · menos 46%  
-Hándicap Smetana: −1.5 42% · −2.5 27%  
-🔎 **Claves**  
-• Forma: saportj ❌✅✅✅➖ | Smetana ➖✅❌✅✅  
-• Partidos: saportj 1565 | Smetana 1821  
-• Liga: MLS  
-• Unibet: 1 3.40 · X 6.50 · 2 1.42 (sin margen 26%/13%/61%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.50 (+18%) · Paf España 6.50 (+18%)  
+• Unibet: 1 1.54 · X 5.50 · 2 3.10 (sin margen 56%/16%/28%) · ventaja +25%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.10 (+25%) · Paf España 3.10 (+25%)  
 
