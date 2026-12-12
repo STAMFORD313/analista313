@@ -2140,7 +2140,10 @@
   "fc|2426020",
   "fc|2425358",
   "fc|2425361",
-  "fc|2426461"
+  "fc|2426461",
+  "fc|2425367",
+  "fc|2426462",
+  "fc|2425364"
  ],
  "signals": [
   {
@@ -40703,7 +40706,11 @@
    "version": "f9eca53",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-1",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
