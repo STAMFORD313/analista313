@@ -1,63 +1,63 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 12/12/2026 20:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 12/12/2026 20:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## chevare vs llulle — 12/12 · 20:34
+## lzrn vs Dicca — 12/12 · 20:58
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana chevare** @ **1.86** (Unibet) · prob 59% vs casas 47% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Dicca** @ **1.98** (Unibet) · prob 56% vs casas 44% · ventaja +11%
 
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 101.350 partidos)  
-Goles esperados: chevare 3.37 · llulle 2.51  
-Ganador: chevare 59% · empate 17% · llulle 23%  
-Total: más de 5.5 goles 54% · menos 46%  
-Hándicap chevare: −1.5 39% · −2.5 24%  
+📊 **Escenarios** (Poisson por jugador, 101.405 partidos)  
+Goles esperados: lzrn 2.71 · Dicca 3.66  
+Ganador: lzrn 27% · empate 17% · Dicca 56%  
+Total: más de 6.5 goles 45% · menos 55%  
+Hándicap Dicca: −1.5 41% · −2.5 26%  
 🔎 **Claves**  
-• Forma: chevare ✅➖➖❌✅ | llulle ❌✅✅➖➖  
-• Partidos: chevare 975 | llulle 1145  
+• Forma: lzrn ➖➖➖❌✅ | Dicca ✅✅➖✅❌  
+• Partidos: lzrn 1073 | Dicca 1290  
 • Liga: Premier League  
-• Unibet: 1 1.86 · X 4.35 · 2 2.63 (sin margen 47%/20%/33%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.86 (+10%) · Paf España 1.86 (+10%)  
+• Unibet: 1 2.45 · X 4.20 · 2 1.98 (sin margen 35%/21%/44%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.98 (+11%) · Paf España 1.98 (+11%)  
 
-## dani vs pecata1505 — 12/12 · 20:40
+## lzrn vs Krkula — 12/12 · 21:10
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana dani** @ **1.65** (Unibet) · prob 66% vs casas 53% · ventaja +8%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Krkula** @ **1.68** (Unibet) · prob 66% vs casas 52% · ventaja +12%
 
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 101.376 partidos)  
-Goles esperados: dani 3.26 · pecata1505 2.13  
-Ganador: dani 66% · empate 16% · pecata1505 18%  
-Total: más de 5.5 goles 45% · menos 55%  
-Hándicap dani: −1.5 43% · −2.5 27%  
+📊 **Escenarios** (Poisson por jugador, 101.405 partidos)  
+Goles esperados: lzrn 2.82 · Krkula 4.19  
+Ganador: lzrn 19% · empate 14% · Krkula 67%  
+Total: más de 7.5 goles 40% · menos 60%  
+Hándicap Krkula: −1.5 47% · −2.5 33%  
 🔎 **Claves**  
-• Forma: dani ❌✅✅❌✅ | pecata1505 ❌❌❌❌❌  
-• Partidos: dani 282 | pecata1505 305  
-• Liga: Europa League  
-• Unibet: 1 1.65 · X 4.10 · 2 3.40 (sin margen 53%/21%/26%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.65 (+8%) · Paf España 1.65 (+8%)  
+• Forma: lzrn ➖➖➖❌✅ | Krkula ❌❌✅✅✅  
+• Partidos: lzrn 1073 | Krkula 1048  
+• Liga: Premier League  
+• Unibet: 1 3.05 · X 4.60 · 2 1.68 (sin margen 29%/19%/52%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.68 (+12%) · Paf España 1.68 (+12%)  
 
-## aguuero vs Lufy — 12/12 · 20:42
+## llulle vs Dicca — 12/12 · 21:10
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana aguuero** @ **1.66** (Unibet) · prob 65% vs casas 53% · ventaja +8%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Dicca** @ **2.18** (Unibet) · prob 51% vs casas 40% · ventaja +11%
 
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 101.376 partidos)  
-Goles esperados: aguuero 5.67 · Lufy 4.24  
-Ganador: aguuero 65% · empate 10% · Lufy 25%  
-Total: más de 9.5 goles 53% · menos 47%  
-Hándicap aguuero: −1.5 49% · −2.5 36%  
+📊 **Escenarios** (Poisson por jugador, 101.405 partidos)  
+Goles esperados: llulle 2.51 · Dicca 3.10  
+Ganador: llulle 30% · empate 19% · Dicca 51%  
+Total: más de 5.5 goles 49% · menos 51%  
+Hándicap Dicca: −1.5 34% · −2.5 20%  
 🔎 **Claves**  
-• Forma: aguuero ➖➖❌❌➖ | Lufy ❌❌✅❌❌  
-• Partidos: aguuero 329 | Lufy 1191  
-• Liga: Champions League B 2x6  
-• Unibet: 1 1.66 · X 4.50 · 2 3.20 (sin margen 53%/20%/27%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.66 (+8%) · Paf España 1.66 (+8%)  
+• Forma: llulle ➖➖❌❌➖ | Dicca ✅✅➖✅❌  
+• Partidos: llulle 1148 | Dicca 1290  
+• Liga: Premier League  
+• Unibet: 1 2.20 · X 4.25 · 2 2.18 (sin margen 40%/20%/40%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.18 (+11%) · Paf España 2.18 (+11%)  
 
 ## Dicca vs lzrn — 12/12 · 21:58
 
