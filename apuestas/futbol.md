@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 12/12/2026 14:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Wieczysta Krakow vs Radomiak Radom — 12/12 · 14:45
-
-👀 candidata · 🇵🇱 Ekstraklasa · **Gana Wieczysta Krakow** @ **1.75** (Bet365) · prob 52% vs casas 52% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.91 - 1.41)  
-1 42% · X 27% · 2 31%  
-1X 69% · X2 58% · 12 73%  
-+1.5 85% · +2.5 64% · +3.5 42% · Ambos marcan 65%  
-Marcadores: 1-1 10% · 2-1 9% · 1-2 7% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Wieczysta Krakow ❌❌✅❌❌ | Radomiak Radom ✅✅➖❌❌  
-• H2H: 1 desde 2026: 0V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
-• Bajas: Wieczysta Krakow: sin bajas; Radomiak Radom: sin bajas  
-• Favorito de las casas: Wieczysta Krakow @ 1.75  
+Actualizado 12/12/2026 14:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Cagliari vs Venezia — 12/12 · 15:00
 
@@ -11240,6 +11222,7 @@ Faltas 10.6 - 9.5: total +21.5 37% · Groningen +10.5 49% · Feyenoord +11.5 26%
 Tiros a puerta 4.9 - 5.9: total +10.5 51% · Groningen +5.5 37% · Feyenoord +5.5 52%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Feyenoord + Menos de 11.5 faltas de Feyenoord + Menos de 5.5 córners de Groningen → prob. 41%, cuota justa 2.41 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Feyenoord + Menos de 11.5 faltas de Feyenoord + Menos de 5.5 córners de Groningen + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Groningen → prob. 16%, cuota justa 6.24  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Feyenoord + Menos de 5.5 córners de Groningen): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 52% · ventaja -10%  
 
 ## Willem II vs Den Haag — 13/12 · 14:30
 
@@ -11265,6 +11248,319 @@ Faltas 10.0 - 10.1: total +21.5 37% · Willem II +10.5 41% · Den Haag +11.5 32%
 Tiros a puerta 5.2 - 4.8: total +10.5 43% · Willem II +5.5 42% · Den Haag +5.5 36%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Den Haag + Menos de 11.5 faltas de Den Haag + Menos de 5.5 tiros a puerta de Den Haag → prob. 36%, cuota justa 2.77 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Den Haag + Menos de 11.5 faltas de Den Haag + Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 córners → prob. 20%, cuota justa 4.99  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 córners): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 37% · ventaja -9%  
+
+## Groningen vs Feyenoord — 13/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 4.5 córners de Feyenoord** @ **2.40** (Unibet) · prob 40% vs casas 38% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.22 - 2.04)  
+1 27% · X 26% · 2 47%  
+1X 53% · X2 73% · 12 74%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 62%  
+Marcadores: 1-1 10% · 1-2 10% · 0-2 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Groningen ❌❌❌➖➖ | Feyenoord ➖❌❌➖❌  
+• H2H: 39 desde 2005: 7V-12E-20D · 2.8 goles/partido · +2.5 en 46%  
+• Bajas: Groningen: 2 fuera, 1 duda (Etienne Vaessen, Rijk Janse); Feyenoord: 4 fuera, 2 duda (Luciano Valente, Jordan Bos, Bart Nieuwkoop)  
+• Favorito de las casas: Feyenoord @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 5.4: total +10.5 41% · Groningen +5.5 32% · Feyenoord +4.5 58%  
+Tarjetas 1.3 - 1.7: total +3.5 36% · Groningen +1.5 38% · Feyenoord +2.5 24%  
+Faltas 10.6 - 9.5: total +21.5 37% · Groningen +10.5 49% · Feyenoord +11.5 26%  
+Tiros a puerta 4.9 - 5.9: total +10.5 51% · Groningen +5.5 37% · Feyenoord +5.5 52%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Feyenoord + Menos de 11.5 faltas de Feyenoord + Menos de 5.5 córners de Groningen → prob. 41%, cuota justa 2.41 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Feyenoord + Menos de 11.5 faltas de Feyenoord + Menos de 5.5 córners de Groningen + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Groningen → prob. 16%, cuota justa 6.24  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Feyenoord + Menos de 5.5 córners de Groningen): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 52% · ventaja -10%  
+
+## Groningen vs Feyenoord — 13/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 3.5 córners de Feyenoord** @ **1.24** (Unibet) · prob 73% vs casas 74% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.22 - 2.04)  
+1 27% · X 26% · 2 47%  
+1X 53% · X2 73% · 12 74%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 62%  
+Marcadores: 1-1 10% · 1-2 10% · 0-2 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Groningen ❌❌❌➖➖ | Feyenoord ➖❌❌➖❌  
+• H2H: 39 desde 2005: 7V-12E-20D · 2.8 goles/partido · +2.5 en 46%  
+• Bajas: Groningen: 2 fuera, 1 duda (Etienne Vaessen, Rijk Janse); Feyenoord: 4 fuera, 2 duda (Luciano Valente, Jordan Bos, Bart Nieuwkoop)  
+• Favorito de las casas: Feyenoord @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 5.4: total +10.5 41% · Groningen +5.5 32% · Feyenoord +4.5 58%  
+Tarjetas 1.3 - 1.7: total +3.5 36% · Groningen +1.5 38% · Feyenoord +2.5 24%  
+Faltas 10.6 - 9.5: total +21.5 37% · Groningen +10.5 49% · Feyenoord +11.5 26%  
+Tiros a puerta 4.9 - 5.9: total +10.5 51% · Groningen +5.5 37% · Feyenoord +5.5 52%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Feyenoord + Menos de 11.5 faltas de Feyenoord + Menos de 5.5 córners de Groningen → prob. 41%, cuota justa 2.41 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Feyenoord + Menos de 11.5 faltas de Feyenoord + Menos de 5.5 córners de Groningen + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Groningen → prob. 16%, cuota justa 6.24  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Feyenoord + Menos de 5.5 córners de Groningen): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 52% · ventaja -10%  
+
+## Groningen vs Feyenoord — 13/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 7.5 córners** @ **1.23** (Unibet) · prob 75% vs casas 74% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.22 - 2.04)  
+1 27% · X 26% · 2 47%  
+1X 53% · X2 73% · 12 74%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 62%  
+Marcadores: 1-1 10% · 1-2 10% · 0-2 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Groningen ❌❌❌➖➖ | Feyenoord ➖❌❌➖❌  
+• H2H: 39 desde 2005: 7V-12E-20D · 2.8 goles/partido · +2.5 en 46%  
+• Bajas: Groningen: 2 fuera, 1 duda (Etienne Vaessen, Rijk Janse); Feyenoord: 4 fuera, 2 duda (Luciano Valente, Jordan Bos, Bart Nieuwkoop)  
+• Favorito de las casas: Feyenoord @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 5.4: total +10.5 41% · Groningen +5.5 32% · Feyenoord +4.5 58%  
+Tarjetas 1.3 - 1.7: total +3.5 36% · Groningen +1.5 38% · Feyenoord +2.5 24%  
+Faltas 10.6 - 9.5: total +21.5 37% · Groningen +10.5 49% · Feyenoord +11.5 26%  
+Tiros a puerta 4.9 - 5.9: total +10.5 51% · Groningen +5.5 37% · Feyenoord +5.5 52%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Feyenoord + Menos de 11.5 faltas de Feyenoord + Menos de 5.5 córners de Groningen → prob. 41%, cuota justa 2.41 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Feyenoord + Menos de 11.5 faltas de Feyenoord + Menos de 5.5 córners de Groningen + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Groningen → prob. 16%, cuota justa 6.24  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Feyenoord + Menos de 5.5 córners de Groningen): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 52% · ventaja -10%  
+
+## Groningen vs Feyenoord — 13/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 12.5 córners** @ **1.23** (Unibet) · prob 77% vs casas 74% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.22 - 2.04)  
+1 27% · X 26% · 2 47%  
+1X 53% · X2 73% · 12 74%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 62%  
+Marcadores: 1-1 10% · 1-2 10% · 0-2 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Groningen ❌❌❌➖➖ | Feyenoord ➖❌❌➖❌  
+• H2H: 39 desde 2005: 7V-12E-20D · 2.8 goles/partido · +2.5 en 46%  
+• Bajas: Groningen: 2 fuera, 1 duda (Etienne Vaessen, Rijk Janse); Feyenoord: 4 fuera, 2 duda (Luciano Valente, Jordan Bos, Bart Nieuwkoop)  
+• Favorito de las casas: Feyenoord @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 5.4: total +10.5 41% · Groningen +5.5 32% · Feyenoord +4.5 58%  
+Tarjetas 1.3 - 1.7: total +3.5 36% · Groningen +1.5 38% · Feyenoord +2.5 24%  
+Faltas 10.6 - 9.5: total +21.5 37% · Groningen +10.5 49% · Feyenoord +11.5 26%  
+Tiros a puerta 4.9 - 5.9: total +10.5 51% · Groningen +5.5 37% · Feyenoord +5.5 52%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Feyenoord + Menos de 11.5 faltas de Feyenoord + Menos de 5.5 córners de Groningen → prob. 41%, cuota justa 2.41 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Feyenoord + Menos de 11.5 faltas de Feyenoord + Menos de 5.5 córners de Groningen + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Groningen → prob. 16%, cuota justa 6.24  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Feyenoord + Menos de 5.5 córners de Groningen): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 52% · ventaja -10%  
+
+## Groningen vs Feyenoord — 13/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 4.5 córners de Groningen** @ **2.15** (Unibet) · prob 44% vs casas 43% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.22 - 2.04)  
+1 27% · X 26% · 2 47%  
+1X 53% · X2 73% · 12 74%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 62%  
+Marcadores: 1-1 10% · 1-2 10% · 0-2 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Groningen ❌❌❌➖➖ | Feyenoord ➖❌❌➖❌  
+• H2H: 39 desde 2005: 7V-12E-20D · 2.8 goles/partido · +2.5 en 46%  
+• Bajas: Groningen: 2 fuera, 1 duda (Etienne Vaessen, Rijk Janse); Feyenoord: 4 fuera, 2 duda (Luciano Valente, Jordan Bos, Bart Nieuwkoop)  
+• Favorito de las casas: Feyenoord @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 5.4: total +10.5 41% · Groningen +5.5 32% · Feyenoord +4.5 58%  
+Tarjetas 1.3 - 1.7: total +3.5 36% · Groningen +1.5 38% · Feyenoord +2.5 24%  
+Faltas 10.6 - 9.5: total +21.5 37% · Groningen +10.5 49% · Feyenoord +11.5 26%  
+Tiros a puerta 4.9 - 5.9: total +10.5 51% · Groningen +5.5 37% · Feyenoord +5.5 52%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Feyenoord + Menos de 11.5 faltas de Feyenoord + Menos de 5.5 córners de Groningen → prob. 41%, cuota justa 2.41 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Feyenoord + Menos de 11.5 faltas de Feyenoord + Menos de 5.5 córners de Groningen + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Groningen → prob. 16%, cuota justa 6.24  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Feyenoord + Menos de 5.5 córners de Groningen): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 52% · ventaja -10%  
+
+## Groningen vs Feyenoord — 13/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 6.5 córners de Groningen** @ **1.16** (Unibet) · prob 79% vs casas 79% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.22 - 2.04)  
+1 27% · X 26% · 2 47%  
+1X 53% · X2 73% · 12 74%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 62%  
+Marcadores: 1-1 10% · 1-2 10% · 0-2 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Groningen ❌❌❌➖➖ | Feyenoord ➖❌❌➖❌  
+• H2H: 39 desde 2005: 7V-12E-20D · 2.8 goles/partido · +2.5 en 46%  
+• Bajas: Groningen: 2 fuera, 1 duda (Etienne Vaessen, Rijk Janse); Feyenoord: 4 fuera, 2 duda (Luciano Valente, Jordan Bos, Bart Nieuwkoop)  
+• Favorito de las casas: Feyenoord @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 5.4: total +10.5 41% · Groningen +5.5 32% · Feyenoord +4.5 58%  
+Tarjetas 1.3 - 1.7: total +3.5 36% · Groningen +1.5 38% · Feyenoord +2.5 24%  
+Faltas 10.6 - 9.5: total +21.5 37% · Groningen +10.5 49% · Feyenoord +11.5 26%  
+Tiros a puerta 4.9 - 5.9: total +10.5 51% · Groningen +5.5 37% · Feyenoord +5.5 52%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Feyenoord + Menos de 11.5 faltas de Feyenoord + Menos de 5.5 córners de Groningen → prob. 41%, cuota justa 2.41 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Feyenoord + Menos de 11.5 faltas de Feyenoord + Menos de 5.5 córners de Groningen + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Groningen → prob. 16%, cuota justa 6.24  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Feyenoord + Menos de 5.5 córners de Groningen): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 52% · ventaja -10%  
+
+## Willem II vs Den Haag — 13/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 7.5 córners de Willem II** @ **1.13** (Unibet) · prob 78% vs casas 81% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.40 - 1.26)  
+1 38% · X 29% · 2 34%  
+1X 66% · X2 62% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Willem II ❌➖❌➖✅ | Den Haag ❌❌✅❌❌  
+• H2H: 25 desde 2005: 5V-7E-13D · 3.1 goles/partido · +2.5 en 56%  
+• Bajas: Willem II: 1 fuera, 3 duda (Amine Lachkar); Den Haag: sin bajas  
+• Favorito de las casas: Den Haag @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.6: total +10.5 44% · Willem II +5.5 47% · Den Haag +4.5 47%  
+Tarjetas 1.4 - 1.5: total +3.5 34% · Willem II +1.5 41% · Den Haag +2.5 20%  
+Faltas 10.0 - 10.1: total +21.5 37% · Willem II +10.5 41% · Den Haag +11.5 32%  
+Tiros a puerta 5.2 - 4.8: total +10.5 43% · Willem II +5.5 42% · Den Haag +5.5 36%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Den Haag + Menos de 11.5 faltas de Den Haag + Menos de 5.5 tiros a puerta de Den Haag → prob. 36%, cuota justa 2.77 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Den Haag + Menos de 11.5 faltas de Den Haag + Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 córners → prob. 20%, cuota justa 4.99  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 córners): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 37% · ventaja -9%  
+
+## Willem II vs Den Haag — 13/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 6.5 córners de Willem II** @ **3.35** (Unibet) · prob 31% vs casas 27% · ventaja +3%
+
+- ❌ Valor: ventaja +3% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.40 - 1.26)  
+1 38% · X 29% · 2 34%  
+1X 66% · X2 62% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Willem II ❌➖❌➖✅ | Den Haag ❌❌✅❌❌  
+• H2H: 25 desde 2005: 5V-7E-13D · 3.1 goles/partido · +2.5 en 56%  
+• Bajas: Willem II: 1 fuera, 3 duda (Amine Lachkar); Den Haag: sin bajas  
+• Favorito de las casas: Den Haag @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.6: total +10.5 44% · Willem II +5.5 47% · Den Haag +4.5 47%  
+Tarjetas 1.4 - 1.5: total +3.5 34% · Willem II +1.5 41% · Den Haag +2.5 20%  
+Faltas 10.0 - 10.1: total +21.5 37% · Willem II +10.5 41% · Den Haag +11.5 32%  
+Tiros a puerta 5.2 - 4.8: total +10.5 43% · Willem II +5.5 42% · Den Haag +5.5 36%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Den Haag + Menos de 11.5 faltas de Den Haag + Menos de 5.5 tiros a puerta de Den Haag → prob. 36%, cuota justa 2.77 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Den Haag + Menos de 11.5 faltas de Den Haag + Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 córners → prob. 20%, cuota justa 4.99  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 córners): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 37% · ventaja -9%  
+
+## Willem II vs Den Haag — 13/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 2.5 córners de Den Haag** @ **1.10** (Unibet) · prob 80% vs casas 83% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.40 - 1.26)  
+1 38% · X 29% · 2 34%  
+1X 66% · X2 62% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Willem II ❌➖❌➖✅ | Den Haag ❌❌✅❌❌  
+• H2H: 25 desde 2005: 5V-7E-13D · 3.1 goles/partido · +2.5 en 56%  
+• Bajas: Willem II: 1 fuera, 3 duda (Amine Lachkar); Den Haag: sin bajas  
+• Favorito de las casas: Den Haag @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.6: total +10.5 44% · Willem II +5.5 47% · Den Haag +4.5 47%  
+Tarjetas 1.4 - 1.5: total +3.5 34% · Willem II +1.5 41% · Den Haag +2.5 20%  
+Faltas 10.0 - 10.1: total +21.5 37% · Willem II +10.5 41% · Den Haag +11.5 32%  
+Tiros a puerta 5.2 - 4.8: total +10.5 43% · Willem II +5.5 42% · Den Haag +5.5 36%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Den Haag + Menos de 11.5 faltas de Den Haag + Menos de 5.5 tiros a puerta de Den Haag → prob. 36%, cuota justa 2.77 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Den Haag + Menos de 11.5 faltas de Den Haag + Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 córners → prob. 20%, cuota justa 4.99  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 córners): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 37% · ventaja -9%  
+
+## Willem II vs Den Haag — 13/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 3.5 córners de Den Haag** @ **3.25** (Unibet) · prob 33% vs casas 28% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.40 - 1.26)  
+1 38% · X 29% · 2 34%  
+1X 66% · X2 62% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Willem II ❌➖❌➖✅ | Den Haag ❌❌✅❌❌  
+• H2H: 25 desde 2005: 5V-7E-13D · 3.1 goles/partido · +2.5 en 56%  
+• Bajas: Willem II: 1 fuera, 3 duda (Amine Lachkar); Den Haag: sin bajas  
+• Favorito de las casas: Den Haag @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.6: total +10.5 44% · Willem II +5.5 47% · Den Haag +4.5 47%  
+Tarjetas 1.4 - 1.5: total +3.5 34% · Willem II +1.5 41% · Den Haag +2.5 20%  
+Faltas 10.0 - 10.1: total +21.5 37% · Willem II +10.5 41% · Den Haag +11.5 32%  
+Tiros a puerta 5.2 - 4.8: total +10.5 43% · Willem II +5.5 42% · Den Haag +5.5 36%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Den Haag + Menos de 11.5 faltas de Den Haag + Menos de 5.5 tiros a puerta de Den Haag → prob. 36%, cuota justa 2.77 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Den Haag + Menos de 11.5 faltas de Den Haag + Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 córners → prob. 20%, cuota justa 4.99  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 córners): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 37% · ventaja -9%  
+
+## Willem II vs Den Haag — 13/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 7.5 córners** @ **1.19** (Unibet) · prob 78% vs casas 77% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.40 - 1.26)  
+1 38% · X 29% · 2 34%  
+1X 66% · X2 62% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Willem II ❌➖❌➖✅ | Den Haag ❌❌✅❌❌  
+• H2H: 25 desde 2005: 5V-7E-13D · 3.1 goles/partido · +2.5 en 56%  
+• Bajas: Willem II: 1 fuera, 3 duda (Amine Lachkar); Den Haag: sin bajas  
+• Favorito de las casas: Den Haag @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.6: total +10.5 44% · Willem II +5.5 47% · Den Haag +4.5 47%  
+Tarjetas 1.4 - 1.5: total +3.5 34% · Willem II +1.5 41% · Den Haag +2.5 20%  
+Faltas 10.0 - 10.1: total +21.5 37% · Willem II +10.5 41% · Den Haag +11.5 32%  
+Tiros a puerta 5.2 - 4.8: total +10.5 43% · Willem II +5.5 42% · Den Haag +5.5 36%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Den Haag + Menos de 11.5 faltas de Den Haag + Menos de 5.5 tiros a puerta de Den Haag → prob. 36%, cuota justa 2.77 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Den Haag + Menos de 11.5 faltas de Den Haag + Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 córners → prob. 20%, cuota justa 4.99  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 córners): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 37% · ventaja -9%  
+
+## Willem II vs Den Haag — 13/12 · 14:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 11.5 córners** @ **1.47** (Unibet) · prob 65% vs casas 63% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.40 - 1.26)  
+1 38% · X 29% · 2 34%  
+1X 66% · X2 62% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Willem II ❌➖❌➖✅ | Den Haag ❌❌✅❌❌  
+• H2H: 25 desde 2005: 5V-7E-13D · 3.1 goles/partido · +2.5 en 56%  
+• Bajas: Willem II: 1 fuera, 3 duda (Amine Lachkar); Den Haag: sin bajas  
+• Favorito de las casas: Den Haag @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.6: total +10.5 44% · Willem II +5.5 47% · Den Haag +4.5 47%  
+Tarjetas 1.4 - 1.5: total +3.5 34% · Willem II +1.5 41% · Den Haag +2.5 20%  
+Faltas 10.0 - 10.1: total +21.5 37% · Willem II +10.5 41% · Den Haag +11.5 32%  
+Tiros a puerta 5.2 - 4.8: total +10.5 43% · Willem II +5.5 42% · Den Haag +5.5 36%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Den Haag + Menos de 11.5 faltas de Den Haag + Menos de 5.5 tiros a puerta de Den Haag → prob. 36%, cuota justa 2.77 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Den Haag + Menos de 11.5 faltas de Den Haag + Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 córners → prob. 20%, cuota justa 4.99  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 córners): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 37% · ventaja -9%  
 
 ## Cracovia vs Lech Poznan — 13/12 · 14:45
 
