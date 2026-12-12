@@ -1,25 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 12/12/2026 16:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 12/12/2026 16:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## lzrn vs Dicca — 12/12 · 16:28
+## aguuero vs Lufy — 12/12 · 17:12
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Dicca** @ **2.18** (Unibet) · prob 53% vs casas 40% · ventaja +16%
+👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana aguuero** @ **1.55** (Unibet) · prob 69% vs casas 56% · ventaja +8%
 
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 101.166 partidos)  
-Goles esperados: lzrn 2.68 · Dicca 3.52  
-Ganador: lzrn 29% · empate 18% · Dicca 53%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap Dicca: −1.5 39% · −2.5 25%  
+📊 **Escenarios** (Poisson por jugador, 101.195 partidos)  
+Goles esperados: aguuero 5.91 · Lufy 4.17  
+Ganador: aguuero 69% · empate 9% · Lufy 22%  
+Total: más de 10.5 goles 42% · menos 58%  
+Hándicap aguuero: −1.5 53% · −2.5 40%  
 🔎 **Claves**  
-• Forma: lzrn ❌➖❌✅➖ | Dicca ✅❌✅❌❌  
-• Partidos: lzrn 1057 | Dicca 1274  
-• Liga: Champions League B  
-• Unibet: 1 2.25 · X 4.10 · 2 2.18 (sin margen 39%/21%/40%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.18 (+16%) · Paf España 2.18 (+16%)  
+• Forma: aguuero ❌❌✅❌✅ | Lufy ❌❌❌❌❌  
+• Partidos: aguuero 321 | Lufy 1183  
+• Liga: International A 2x6  
+• Unibet: 1 1.55 · X 5.60 · 2 3.05 (sin margen 56%/16%/28%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.55 (+7%) · Paf España 1.55 (+7%)  
 
 ## Lufy vs trisedmice — 12/12 · 18:08
 
