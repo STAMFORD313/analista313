@@ -1,181 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 12/12/2026 11:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Erzurumspor vs Kasimpasa — 12/12 · 11:30
-
-👀 candidata · 🇹🇷 Süper Lig · **Erzurumspor +0 (hándicap asiático)** @ **1.83** (mejor del mercado) · prob 52% vs casas 52% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.43)  
-1 27% · X 29% · 2 44%  
-1X 56% · X2 73% · 12 71%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Erzurumspor ❌❌❌❌➖ | Kasimpasa ➖✅✅❌➖  
-• H2H: sin precedentes  
-• Bajas: Erzurumspor: 0 fuera, 1 duda; Kasimpasa: 1 fuera, 1 duda (Claudio Winck)  
-• Favorito de las casas: Erzurumspor @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 3.9: total +9.5 43% · Erzurumspor +5.5 41% · Kasimpasa +4.5 35%  
-Tarjetas 2.1 - 2.5: total +4.5 47% · Erzurumspor +2.5 34% · Kasimpasa +2.5 46%  
-Faltas 13.0 - 13.8: total +26.5 51% · Erzurumspor +13.5 43% · Kasimpasa +13.5 51%  
-Tiros a puerta 4.7 - 3.6: total +9.5 34% · Erzurumspor +5.5 34% · Kasimpasa +4.5 31%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Kasimpasa + Menos de 2.5 tarjetas de Erzurumspor + Menos de 4.5 córners de Kasimpasa → prob. 32%, cuota justa 3.08 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Kasimpasa + Menos de 2.5 tarjetas de Erzurumspor + Menos de 4.5 córners de Kasimpasa + Menos de 13.5 faltas de Erzurumspor → prob. 20%, cuota justa 5.05  
-
-## Erzurumspor vs Kasimpasa — 12/12 · 11:30
-
-👀 candidata · 🇹🇷 Süper Lig · **Más de 3.5 córners de Kasimpasa** @ **1.74** (Unibet) · prob 52% vs casas 53% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.43)  
-1 27% · X 29% · 2 44%  
-1X 56% · X2 73% · 12 71%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Erzurumspor ❌❌❌❌➖ | Kasimpasa ➖✅✅❌➖  
-• H2H: sin precedentes  
-• Bajas: Erzurumspor: 0 fuera, 1 duda; Kasimpasa: 1 fuera, 1 duda (Claudio Winck)  
-• Favorito de las casas: Erzurumspor @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 3.9: total +9.5 43% · Erzurumspor +5.5 41% · Kasimpasa +4.5 35%  
-Tarjetas 2.1 - 2.5: total +4.5 47% · Erzurumspor +2.5 34% · Kasimpasa +2.5 46%  
-Faltas 13.0 - 13.8: total +26.5 51% · Erzurumspor +13.5 43% · Kasimpasa +13.5 51%  
-Tiros a puerta 4.7 - 3.6: total +9.5 34% · Erzurumspor +5.5 34% · Kasimpasa +4.5 31%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Kasimpasa + Menos de 2.5 tarjetas de Erzurumspor + Menos de 4.5 córners de Kasimpasa → prob. 32%, cuota justa 3.08 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Kasimpasa + Menos de 2.5 tarjetas de Erzurumspor + Menos de 4.5 córners de Kasimpasa + Menos de 13.5 faltas de Erzurumspor → prob. 20%, cuota justa 5.05  
-
-## Erzurumspor vs Kasimpasa — 12/12 · 11:30
-
-👀 candidata · 🇹🇷 Süper Lig · **Menos de 4.5 córners de Kasimpasa** @ **1.49** (Unibet) · prob 63% vs casas 62% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.43)  
-1 27% · X 29% · 2 44%  
-1X 56% · X2 73% · 12 71%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Erzurumspor ❌❌❌❌➖ | Kasimpasa ➖✅✅❌➖  
-• H2H: sin precedentes  
-• Bajas: Erzurumspor: 0 fuera, 1 duda; Kasimpasa: 1 fuera, 1 duda (Claudio Winck)  
-• Favorito de las casas: Erzurumspor @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 3.9: total +9.5 43% · Erzurumspor +5.5 41% · Kasimpasa +4.5 35%  
-Tarjetas 2.1 - 2.5: total +4.5 47% · Erzurumspor +2.5 34% · Kasimpasa +2.5 46%  
-Faltas 13.0 - 13.8: total +26.5 51% · Erzurumspor +13.5 43% · Kasimpasa +13.5 51%  
-Tiros a puerta 4.7 - 3.6: total +9.5 34% · Erzurumspor +5.5 34% · Kasimpasa +4.5 31%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Kasimpasa + Menos de 2.5 tarjetas de Erzurumspor + Menos de 4.5 córners de Kasimpasa → prob. 32%, cuota justa 3.08 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Kasimpasa + Menos de 2.5 tarjetas de Erzurumspor + Menos de 4.5 córners de Kasimpasa + Menos de 13.5 faltas de Erzurumspor → prob. 20%, cuota justa 5.05  
-
-## Erzurumspor vs Kasimpasa — 12/12 · 11:30
-
-👀 candidata · 🇹🇷 Süper Lig · **Más de 5.5 córners de Erzurumspor** @ **2.60** (Unibet) · prob 38% vs casas 35% · ventaja -0%
-
-- ❌ Valor: ventaja -0% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.43)  
-1 27% · X 29% · 2 44%  
-1X 56% · X2 73% · 12 71%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Erzurumspor ❌❌❌❌➖ | Kasimpasa ➖✅✅❌➖  
-• H2H: sin precedentes  
-• Bajas: Erzurumspor: 0 fuera, 1 duda; Kasimpasa: 1 fuera, 1 duda (Claudio Winck)  
-• Favorito de las casas: Erzurumspor @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 3.9: total +9.5 43% · Erzurumspor +5.5 41% · Kasimpasa +4.5 35%  
-Tarjetas 2.1 - 2.5: total +4.5 47% · Erzurumspor +2.5 34% · Kasimpasa +2.5 46%  
-Faltas 13.0 - 13.8: total +26.5 51% · Erzurumspor +13.5 43% · Kasimpasa +13.5 51%  
-Tiros a puerta 4.7 - 3.6: total +9.5 34% · Erzurumspor +5.5 34% · Kasimpasa +4.5 31%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Kasimpasa + Menos de 2.5 tarjetas de Erzurumspor + Menos de 4.5 córners de Kasimpasa → prob. 32%, cuota justa 3.08 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Kasimpasa + Menos de 2.5 tarjetas de Erzurumspor + Menos de 4.5 córners de Kasimpasa + Menos de 13.5 faltas de Erzurumspor → prob. 20%, cuota justa 5.05  
-
-## Erzurumspor vs Kasimpasa — 12/12 · 11:30
-
-👀 candidata · 🇹🇷 Süper Lig · **Menos de 5.5 córners de Erzurumspor** @ **1.42** (Unibet) · prob 62% vs casas 65% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.43)  
-1 27% · X 29% · 2 44%  
-1X 56% · X2 73% · 12 71%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Erzurumspor ❌❌❌❌➖ | Kasimpasa ➖✅✅❌➖  
-• H2H: sin precedentes  
-• Bajas: Erzurumspor: 0 fuera, 1 duda; Kasimpasa: 1 fuera, 1 duda (Claudio Winck)  
-• Favorito de las casas: Erzurumspor @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 3.9: total +9.5 43% · Erzurumspor +5.5 41% · Kasimpasa +4.5 35%  
-Tarjetas 2.1 - 2.5: total +4.5 47% · Erzurumspor +2.5 34% · Kasimpasa +2.5 46%  
-Faltas 13.0 - 13.8: total +26.5 51% · Erzurumspor +13.5 43% · Kasimpasa +13.5 51%  
-Tiros a puerta 4.7 - 3.6: total +9.5 34% · Erzurumspor +5.5 34% · Kasimpasa +4.5 31%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Kasimpasa + Menos de 2.5 tarjetas de Erzurumspor + Menos de 4.5 córners de Kasimpasa → prob. 32%, cuota justa 3.08 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Kasimpasa + Menos de 2.5 tarjetas de Erzurumspor + Menos de 4.5 córners de Kasimpasa + Menos de 13.5 faltas de Erzurumspor → prob. 20%, cuota justa 5.05  
-
-## Erzurumspor vs Kasimpasa — 12/12 · 11:30
-
-👀 candidata · 🇹🇷 Süper Lig · **Más de 7.5 córners** @ **1.50** (Unibet) · prob 64% vs casas 61% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.43)  
-1 27% · X 29% · 2 44%  
-1X 56% · X2 73% · 12 71%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Erzurumspor ❌❌❌❌➖ | Kasimpasa ➖✅✅❌➖  
-• H2H: sin precedentes  
-• Bajas: Erzurumspor: 0 fuera, 1 duda; Kasimpasa: 1 fuera, 1 duda (Claudio Winck)  
-• Favorito de las casas: Erzurumspor @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 3.9: total +9.5 43% · Erzurumspor +5.5 41% · Kasimpasa +4.5 35%  
-Tarjetas 2.1 - 2.5: total +4.5 47% · Erzurumspor +2.5 34% · Kasimpasa +2.5 46%  
-Faltas 13.0 - 13.8: total +26.5 51% · Erzurumspor +13.5 43% · Kasimpasa +13.5 51%  
-Tiros a puerta 4.7 - 3.6: total +9.5 34% · Erzurumspor +5.5 34% · Kasimpasa +4.5 31%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Kasimpasa + Menos de 2.5 tarjetas de Erzurumspor + Menos de 4.5 córners de Kasimpasa → prob. 32%, cuota justa 3.08 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Kasimpasa + Menos de 2.5 tarjetas de Erzurumspor + Menos de 4.5 córners de Kasimpasa + Menos de 13.5 faltas de Erzurumspor → prob. 20%, cuota justa 5.05  
-
-## Erzurumspor vs Kasimpasa — 12/12 · 11:30
-
-👀 candidata · 🇹🇷 Süper Lig · **Menos de 10.5 córners** @ **1.30** (Unibet) · prob 70% vs casas 70% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.43)  
-1 27% · X 29% · 2 44%  
-1X 56% · X2 73% · 12 71%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Erzurumspor ❌❌❌❌➖ | Kasimpasa ➖✅✅❌➖  
-• H2H: sin precedentes  
-• Bajas: Erzurumspor: 0 fuera, 1 duda; Kasimpasa: 1 fuera, 1 duda (Claudio Winck)  
-• Favorito de las casas: Erzurumspor @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 3.9: total +9.5 43% · Erzurumspor +5.5 41% · Kasimpasa +4.5 35%  
-Tarjetas 2.1 - 2.5: total +4.5 47% · Erzurumspor +2.5 34% · Kasimpasa +2.5 46%  
-Faltas 13.0 - 13.8: total +26.5 51% · Erzurumspor +13.5 43% · Kasimpasa +13.5 51%  
-Tiros a puerta 4.7 - 3.6: total +9.5 34% · Erzurumspor +5.5 34% · Kasimpasa +4.5 31%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Kasimpasa + Menos de 2.5 tarjetas de Erzurumspor + Menos de 4.5 córners de Kasimpasa → prob. 32%, cuota justa 3.08 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Kasimpasa + Menos de 2.5 tarjetas de Erzurumspor + Menos de 4.5 córners de Kasimpasa + Menos de 13.5 faltas de Erzurumspor → prob. 20%, cuota justa 5.05  
+Actualizado 12/12/2026 11:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Braunschweig vs Karlsruhe — 12/12 · 13:00
 
@@ -11493,6 +11318,163 @@ Faltas 14.1 - 15.8: total +26.5 70% · Kocaelispor +13.5 54% · Genclerbirligi +
 Tiros a puerta 5.8 - 2.7: total +9.5 35% · Kocaelispor +5.5 51% · Genclerbirligi +4.5 15%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Genclerbirligi + Menos de 2.5 goles + Más de 26.5 faltas → prob. 48%, cuota justa 2.10 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Genclerbirligi + Menos de 2.5 goles + Más de 26.5 faltas + Menos de 4.5 córners de Genclerbirligi + Menos de 2.5 tarjetas de Kocaelispor → prob. 22%, cuota justa 4.63  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Genclerbirligi): cuota Unibet aprox. 2.63 (producto de piernas) · prob. 51% · ventaja +35% → 1 u en la banca de simulación  
+
+## Kocaelispor vs Genclerbirligi — 13/12 · 11:30
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 3.5 córners de Genclerbirligi** @ **1.85** (Unibet) · prob 48% vs casas 50% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 0.53)  
+1 56% · X 28% · 2 16%  
+1X 84% · X2 44% · 12 72%  
++1.5 53% · +2.5 26% · +3.5 10% · Ambos marcan 30%  
+Marcadores: 1-0 21% · 0-0 18% · 2-0 13% · 1-1 12%  
+🔎 **Claves**  
+• Forma: Kocaelispor ➖✅➖✅➖ | Genclerbirligi ✅❌✅❌➖  
+• H2H: 4 desde 2008: 1V-1E-2D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Kocaelispor: 2 fuera, 2 duda (Dan Agyei, Tayfur Bingol); Genclerbirligi: 2 fuera, 1 duda (Dimitrios Goutas, Kevin Rodrigues)  
+• Favorito de las casas: Kocaelispor @ 1.78  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 3.6: total +9.5 45% · Kocaelispor +5.5 48% · Genclerbirligi +4.5 30%  
+Tarjetas 2.0 - 2.6: total +4.5 48% · Kocaelispor +2.5 34% · Genclerbirligi +2.5 47%  
+Faltas 14.1 - 15.8: total +26.5 70% · Kocaelispor +13.5 54% · Genclerbirligi +13.5 69%  
+Tiros a puerta 5.8 - 2.7: total +9.5 35% · Kocaelispor +5.5 51% · Genclerbirligi +4.5 15%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Genclerbirligi + Menos de 2.5 goles + Más de 26.5 faltas → prob. 48%, cuota justa 2.10 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Genclerbirligi + Menos de 2.5 goles + Más de 26.5 faltas + Menos de 4.5 córners de Genclerbirligi + Menos de 2.5 tarjetas de Kocaelispor → prob. 22%, cuota justa 4.63  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Genclerbirligi): cuota Unibet aprox. 2.63 (producto de piernas) · prob. 51% · ventaja +35% → 1 u en la banca de simulación  
+
+## Kocaelispor vs Genclerbirligi — 13/12 · 11:30
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 4.5 córners de Genclerbirligi** @ **1.42** (Unibet) · prob 67% vs casas 65% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 0.53)  
+1 56% · X 28% · 2 16%  
+1X 84% · X2 44% · 12 72%  
++1.5 53% · +2.5 26% · +3.5 10% · Ambos marcan 30%  
+Marcadores: 1-0 21% · 0-0 18% · 2-0 13% · 1-1 12%  
+🔎 **Claves**  
+• Forma: Kocaelispor ➖✅➖✅➖ | Genclerbirligi ✅❌✅❌➖  
+• H2H: 4 desde 2008: 1V-1E-2D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Kocaelispor: 2 fuera, 2 duda (Dan Agyei, Tayfur Bingol); Genclerbirligi: 2 fuera, 1 duda (Dimitrios Goutas, Kevin Rodrigues)  
+• Favorito de las casas: Kocaelispor @ 1.78  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 3.6: total +9.5 45% · Kocaelispor +5.5 48% · Genclerbirligi +4.5 30%  
+Tarjetas 2.0 - 2.6: total +4.5 48% · Kocaelispor +2.5 34% · Genclerbirligi +2.5 47%  
+Faltas 14.1 - 15.8: total +26.5 70% · Kocaelispor +13.5 54% · Genclerbirligi +13.5 69%  
+Tiros a puerta 5.8 - 2.7: total +9.5 35% · Kocaelispor +5.5 51% · Genclerbirligi +4.5 15%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Genclerbirligi + Menos de 2.5 goles + Más de 26.5 faltas → prob. 48%, cuota justa 2.10 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Genclerbirligi + Menos de 2.5 goles + Más de 26.5 faltas + Menos de 4.5 córners de Genclerbirligi + Menos de 2.5 tarjetas de Kocaelispor → prob. 22%, cuota justa 4.63  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Genclerbirligi): cuota Unibet aprox. 2.63 (producto de piernas) · prob. 51% · ventaja +35% → 1 u en la banca de simulación  
+
+## Kocaelispor vs Genclerbirligi — 13/12 · 11:30
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 7.5 córners** @ **1.42** (Unibet) · prob 67% vs casas 65% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 0.53)  
+1 56% · X 28% · 2 16%  
+1X 84% · X2 44% · 12 72%  
++1.5 53% · +2.5 26% · +3.5 10% · Ambos marcan 30%  
+Marcadores: 1-0 21% · 0-0 18% · 2-0 13% · 1-1 12%  
+🔎 **Claves**  
+• Forma: Kocaelispor ➖✅➖✅➖ | Genclerbirligi ✅❌✅❌➖  
+• H2H: 4 desde 2008: 1V-1E-2D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Kocaelispor: 2 fuera, 2 duda (Dan Agyei, Tayfur Bingol); Genclerbirligi: 2 fuera, 1 duda (Dimitrios Goutas, Kevin Rodrigues)  
+• Favorito de las casas: Kocaelispor @ 1.78  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 3.6: total +9.5 45% · Kocaelispor +5.5 48% · Genclerbirligi +4.5 30%  
+Tarjetas 2.0 - 2.6: total +4.5 48% · Kocaelispor +2.5 34% · Genclerbirligi +2.5 47%  
+Faltas 14.1 - 15.8: total +26.5 70% · Kocaelispor +13.5 54% · Genclerbirligi +13.5 69%  
+Tiros a puerta 5.8 - 2.7: total +9.5 35% · Kocaelispor +5.5 51% · Genclerbirligi +4.5 15%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Genclerbirligi + Menos de 2.5 goles + Más de 26.5 faltas → prob. 48%, cuota justa 2.10 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Genclerbirligi + Menos de 2.5 goles + Más de 26.5 faltas + Menos de 4.5 córners de Genclerbirligi + Menos de 2.5 tarjetas de Kocaelispor → prob. 22%, cuota justa 4.63  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Genclerbirligi): cuota Unibet aprox. 2.63 (producto de piernas) · prob. 51% · ventaja +35% → 1 u en la banca de simulación  
+
+## Kocaelispor vs Genclerbirligi — 13/12 · 11:30
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 10.5 córners** @ **1.38** (Unibet) · prob 67% vs casas 67% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 0.53)  
+1 56% · X 28% · 2 16%  
+1X 84% · X2 44% · 12 72%  
++1.5 53% · +2.5 26% · +3.5 10% · Ambos marcan 30%  
+Marcadores: 1-0 21% · 0-0 18% · 2-0 13% · 1-1 12%  
+🔎 **Claves**  
+• Forma: Kocaelispor ➖✅➖✅➖ | Genclerbirligi ✅❌✅❌➖  
+• H2H: 4 desde 2008: 1V-1E-2D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Kocaelispor: 2 fuera, 2 duda (Dan Agyei, Tayfur Bingol); Genclerbirligi: 2 fuera, 1 duda (Dimitrios Goutas, Kevin Rodrigues)  
+• Favorito de las casas: Kocaelispor @ 1.78  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 3.6: total +9.5 45% · Kocaelispor +5.5 48% · Genclerbirligi +4.5 30%  
+Tarjetas 2.0 - 2.6: total +4.5 48% · Kocaelispor +2.5 34% · Genclerbirligi +2.5 47%  
+Faltas 14.1 - 15.8: total +26.5 70% · Kocaelispor +13.5 54% · Genclerbirligi +13.5 69%  
+Tiros a puerta 5.8 - 2.7: total +9.5 35% · Kocaelispor +5.5 51% · Genclerbirligi +4.5 15%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Genclerbirligi + Menos de 2.5 goles + Más de 26.5 faltas → prob. 48%, cuota justa 2.10 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Genclerbirligi + Menos de 2.5 goles + Más de 26.5 faltas + Menos de 4.5 córners de Genclerbirligi + Menos de 2.5 tarjetas de Kocaelispor → prob. 22%, cuota justa 4.63  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Genclerbirligi): cuota Unibet aprox. 2.63 (producto de piernas) · prob. 51% · ventaja +35% → 1 u en la banca de simulación  
+
+## Kocaelispor vs Genclerbirligi — 13/12 · 11:30
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 4.5 córners de Kocaelispor** @ **1.63** (Unibet) · prob 59% vs casas 56% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 0.53)  
+1 56% · X 28% · 2 16%  
+1X 84% · X2 44% · 12 72%  
++1.5 53% · +2.5 26% · +3.5 10% · Ambos marcan 30%  
+Marcadores: 1-0 21% · 0-0 18% · 2-0 13% · 1-1 12%  
+🔎 **Claves**  
+• Forma: Kocaelispor ➖✅➖✅➖ | Genclerbirligi ✅❌✅❌➖  
+• H2H: 4 desde 2008: 1V-1E-2D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Kocaelispor: 2 fuera, 2 duda (Dan Agyei, Tayfur Bingol); Genclerbirligi: 2 fuera, 1 duda (Dimitrios Goutas, Kevin Rodrigues)  
+• Favorito de las casas: Kocaelispor @ 1.78  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 3.6: total +9.5 45% · Kocaelispor +5.5 48% · Genclerbirligi +4.5 30%  
+Tarjetas 2.0 - 2.6: total +4.5 48% · Kocaelispor +2.5 34% · Genclerbirligi +2.5 47%  
+Faltas 14.1 - 15.8: total +26.5 70% · Kocaelispor +13.5 54% · Genclerbirligi +13.5 69%  
+Tiros a puerta 5.8 - 2.7: total +9.5 35% · Kocaelispor +5.5 51% · Genclerbirligi +4.5 15%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Genclerbirligi + Menos de 2.5 goles + Más de 26.5 faltas → prob. 48%, cuota justa 2.10 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Genclerbirligi + Menos de 2.5 goles + Más de 26.5 faltas + Menos de 4.5 córners de Genclerbirligi + Menos de 2.5 tarjetas de Kocaelispor → prob. 22%, cuota justa 4.63  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Genclerbirligi): cuota Unibet aprox. 2.63 (producto de piernas) · prob. 51% · ventaja +35% → 1 u en la banca de simulación  
+
+## Kocaelispor vs Genclerbirligi — 13/12 · 11:30
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 6.5 córners de Kocaelispor** @ **1.36** (Unibet) · prob 66% vs casas 67% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 0.53)  
+1 56% · X 28% · 2 16%  
+1X 84% · X2 44% · 12 72%  
++1.5 53% · +2.5 26% · +3.5 10% · Ambos marcan 30%  
+Marcadores: 1-0 21% · 0-0 18% · 2-0 13% · 1-1 12%  
+🔎 **Claves**  
+• Forma: Kocaelispor ➖✅➖✅➖ | Genclerbirligi ✅❌✅❌➖  
+• H2H: 4 desde 2008: 1V-1E-2D · 1.5 goles/partido · +2.5 en 0%  
+• Bajas: Kocaelispor: 2 fuera, 2 duda (Dan Agyei, Tayfur Bingol); Genclerbirligi: 2 fuera, 1 duda (Dimitrios Goutas, Kevin Rodrigues)  
+• Favorito de las casas: Kocaelispor @ 1.78  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 3.6: total +9.5 45% · Kocaelispor +5.5 48% · Genclerbirligi +4.5 30%  
+Tarjetas 2.0 - 2.6: total +4.5 48% · Kocaelispor +2.5 34% · Genclerbirligi +2.5 47%  
+Faltas 14.1 - 15.8: total +26.5 70% · Kocaelispor +13.5 54% · Genclerbirligi +13.5 69%  
+Tiros a puerta 5.8 - 2.7: total +9.5 35% · Kocaelispor +5.5 51% · Genclerbirligi +4.5 15%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Genclerbirligi + Menos de 2.5 goles + Más de 26.5 faltas → prob. 48%, cuota justa 2.10 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Genclerbirligi + Menos de 2.5 goles + Más de 26.5 faltas + Menos de 4.5 córners de Genclerbirligi + Menos de 2.5 tarjetas de Kocaelispor → prob. 22%, cuota justa 4.63  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Genclerbirligi): cuota Unibet aprox. 2.63 (producto de piernas) · prob. 51% · ventaja +35% → 1 u en la banca de simulación  
 
 ## Korona Kielce vs Jagiellonia — 13/12 · 12:15
 
