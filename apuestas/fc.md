@@ -1,79 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 12/12/2026 17:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 12/12/2026 18:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## lzrn vs chevare — 12/12 · 18:02
+## DEKSON vs pikalicaaa — 12/12 · 18:47
 
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana chevare** @ **1.76** (Unibet) · prob 67% vs casas 50% · ventaja +17%
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana pikalicaaa** @ **3.05** (Unibet) · prob 38% vs casas 29% · ventaja +17%
 
 - ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 101.222 partidos)  
-Goles esperados: lzrn 2.61 · chevare 4.03  
-Ganador: lzrn 19% · empate 15% · chevare 67%  
-Total: más de 6.5 goles 50% · menos 50%  
-Hándicap chevare: −1.5 48% · −2.5 33%  
-🔎 **Claves**  
-• Forma: lzrn ➖❌❌➖❌ | chevare ❌➖❌✅✅  
-• Partidos: lzrn 1061 | chevare 965  
-• Liga: Super Lig  
-• Unibet: 1 3.15 · X 3.85 · 2 1.76 (sin margen 28%/23%/50%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.76 (+17%) · Paf España 1.76 (+17%)  
-
-## Lufy vs trisedmice — 12/12 · 18:08
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana trisedmice** @ **1.35** (cuota justa (sin casa)) · prob 74% vs casas 74% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 101.166 partidos)  
-Goles esperados: Lufy 3.54 · trisedmice 5.28  
-Ganador: Lufy 16% · empate 9% · trisedmice 74%  
-Total: más de 8.5 goles 52% · menos 48%  
-Hándicap trisedmice: −1.5 53% · −2.5 39%  
-🔎 **Claves**  
-• Forma: Lufy ❌❌❌❌❌ | trisedmice ✅✅❌✅❌  
-• Partidos: Lufy 1182 | trisedmice 316  
-• Liga: Champions League B 2x6  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## mPm vs SDI — 12/12 · 18:10
-
-👀 candidata · 🎮⚽ FC 27 · A-League · **Gana SDI** @ **3.10** (Unibet) · prob 35% vs casas 28% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 101.248 partidos)  
-Goles esperados: mPm 3.62 · SDI 3.16  
-Ganador: mPm 48% · empate 18% · SDI 35%  
-Total: más de 6.5 goles 52% · menos 48%  
-Hándicap mPm: −1.5 34% · −2.5 21%  
+📊 **Escenarios** (Poisson por jugador, 101.272 partidos)  
+Goles esperados: DEKSON 2.29 · pikalicaaa 2.26  
+Ganador: DEKSON 41% · empate 21% · pikalicaaa 38%  
+Total: más de 4.5 goles 48% · menos 52%  
+Hándicap DEKSON: −1.5 24% · −2.5 12%  
 🔎 **Claves**  
-• Forma: mPm ✅❌✅✅➖ | SDI ✅✅✅❌✅  
-• Partidos: mPm 942 | SDI 1020  
-• Liga: A-League  
-• Unibet: 1 1.56 · X 5.80 · 2 3.10 (sin margen 56%/15%/28%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.10 (+7%) · Paf España 3.10 (+7%)  
+• Forma: DEKSON ✅➖❌❌❌ | pikalicaaa ❌❌✅❌✅  
+• Partidos: DEKSON 756 | pikalicaaa 1083  
+• Liga: Champions League A  
+• Unibet: 1 1.67 · X 4.60 · 2 3.05 (sin margen 52%/19%/29%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.05 (+17%) · Paf España 3.05 (+17%)  
 
-## chevare vs llulle — 12/12 · 18:14
+## llulle vs Dicca — 12/12 · 18:50
 
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana chevare** @ **1.90** (Unibet) · prob 59% vs casas 46% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Dicca** @ **2.15** (Unibet) · prob 52% vs casas 40% · ventaja +11%
 
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 101.272 partidos)  
+Goles esperados: llulle 2.50 · Dicca 3.05  
+Ganador: llulle 30% · empate 19% · Dicca 52%  
+Total: más de 5.5 goles 48% · menos 52%  
+Hándicap Dicca: −1.5 34% · −2.5 20%  
+🔎 **Claves**  
+• Forma: llulle ❌❌❌❌❌ | Dicca ✅❌❌✅✅  
+• Partidos: llulle 1140 | Dicca 1282  
+• Liga: Super Lig  
+• Unibet: 1 2.25 · X 4.20 · 2 2.15 (sin margen 39%/21%/41%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.15 (+11%) · Paf España 2.15 (+11%)  
+
+## chevare vs lzrn — 12/12 · 19:02
+
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana chevare** @ **1.78** (Unibet) · prob 66% vs casas 49% · ventaja +18%
+
+- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 101.248 partidos)  
-Goles esperados: chevare 3.34 · llulle 2.42  
-Ganador: chevare 59% · empate 18% · llulle 23%  
-Total: más de 5.5 goles 51% · menos 49%  
-Hándicap chevare: −1.5 40% · −2.5 25%  
+📊 **Escenarios** (Poisson por jugador, 101.272 partidos)  
+Goles esperados: chevare 4.01 · lzrn 2.62  
+Ganador: chevare 66% · empate 15% · lzrn 19%  
+Total: más de 6.5 goles 49% · menos 51%  
+Hándicap chevare: −1.5 48% · −2.5 32%  
 🔎 **Claves**  
-• Forma: chevare ❌✅✅✅✅ | llulle ✅❌❌❌❌  
-• Partidos: chevare 967 | llulle 1137  
+• Forma: chevare ✅✅✅✅✅ | lzrn ❌✅✅❌❌  
+• Partidos: chevare 969 | lzrn 1065  
 • Liga: Super Lig  
-• Unibet: 1 1.90 · X 4.60 · 2 2.50 (sin margen 46%/19%/35%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.90 (+11%) · Paf España 1.90 (+11%)  
+• Unibet: 1 1.78 · X 3.75 · 2 3.15 (sin margen 49%/23%/28%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.78 (+18%) · Paf España 1.78 (+18%)  
 

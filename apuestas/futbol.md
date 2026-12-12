@@ -1,406 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 12/12/2026 17:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## St. Gallen vs Vaduz — 12/12 · 18:00
-
-👀 candidata · 🇨🇭 Super League · **Gana St. Gallen** @ **1.46** (Bet365) · prob 63% vs casas 63% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.24 - 1.35)  
-1 62% · X 21% · 2 17%  
-1X 83% · X2 38% · 12 79%  
-+1.5 88% · +2.5 69% · +3.5 48% · Ambos marcan 67%  
-Marcadores: 2-1 9% · 1-1 9% · 3-1 7% · 2-0 7%  
-🔎 **Claves**  
-• Forma: St. Gallen ✅✅➖❌✅ | Vaduz ➖❌➖➖❌  
-• H2H: 17 desde 2014: 5V-4E-8D · 2.9 goles/partido · +2.5 en 53%  
-• Bajas: St. Gallen: sin bajas; Vaduz: sin bajas  
-• Favorito de las casas: St. Gallen @ 1.46  
-
-## Zurich vs Grasshoppers — 12/12 · 18:00
-
-👀 candidata · 🇨🇭 Super League · **Gana Grasshoppers** @ **3.75** (Bet365) · prob 26% vs casas 26% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.72 - 1.13)  
-1 52% · X 25% · 2 23%  
-1X 77% · X2 48% · 12 75%  
-+1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 56%  
-Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Zurich ✅➖➖➖➖ | Grasshoppers ➖➖❌✅❌  
-• H2H: 44 desde 2012: 22V-9E-13D · 3.0 goles/partido · +2.5 en 57%  
-• Bajas: Zurich: sin bajas; Grasshoppers: sin bajas  
-• Favorito de las casas: Zurich @ 1.81  
-
-## Lecce vs Sassuolo — 12/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Sassuolo -0 (hándicap asiático)** @ **1.98** (mejor del mercado) · prob 50% vs casas 50% · ventaja -1%
-
-- ❌ Valor: ventaja -1% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.02 - 1.44)  
-1 44% · X 28% · 2 28%  
-1X 72% · X2 56% · 12 72%  
-+1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 49%  
-Marcadores: 1-1 13% · 0-1 12% · 0-0 9% · 1-2 9%  
-🔎 **Claves**  
-• Forma: Lecce ❌➖❌❌✅ | Sassuolo ❌❌❌➖❌  
-• H2H: 10 desde 2010: 2V-5E-3D · 2.4 goles/partido · +2.5 en 40%  
-• Bajas: Lecce: 4 fuera, 3 duda (Danilo Veiga, Kialonda Gaspar, Santiago Pierotti); Sassuolo: 4 fuera, 3 duda (Vasilije Adzic, Jay Idzes, Janis Antiste)  
-• Favorito de las casas: Lecce @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 4.1: total +9.5 48% · Lecce +5.5 45% · Sassuolo +4.5 38%  
-Tarjetas 2.0 - 1.8: total +3.5 53% · Lecce +1.5 60% · Sassuolo +2.5 28%  
-Faltas 12.8 - 11.5: total +22.5 62% · Lecce +11.5 62% · Sassuolo +11.5 48%  
-Tiros a puerta 5.1 - 4.0: total +9.5 43% · Lecce +5.5 40% · Sassuolo +4.5 38%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo → prob. 26%, cuota justa 3.82 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles → prob. 11%, cuota justa 8.85  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles): cuota Unibet aprox. 5.25 (producto de piernas) · prob. 26% · ventaja +38% → 1 u en la banca de simulación  
-
-## Lecce vs Sassuolo — 12/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Más de 1.5 córners de Sassuolo** @ **1.06** (Unibet) · prob 87% vs casas 86% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.02 - 1.44)  
-1 44% · X 28% · 2 28%  
-1X 72% · X2 56% · 12 72%  
-+1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 49%  
-Marcadores: 1-1 13% · 0-1 12% · 0-0 9% · 1-2 9%  
-🔎 **Claves**  
-• Forma: Lecce ❌➖❌❌✅ | Sassuolo ❌❌❌➖❌  
-• H2H: 10 desde 2010: 2V-5E-3D · 2.4 goles/partido · +2.5 en 40%  
-• Bajas: Lecce: 4 fuera, 3 duda (Danilo Veiga, Kialonda Gaspar, Santiago Pierotti); Sassuolo: 4 fuera, 3 duda (Vasilije Adzic, Jay Idzes, Janis Antiste)  
-• Favorito de las casas: Lecce @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 4.1: total +9.5 48% · Lecce +5.5 45% · Sassuolo +4.5 38%  
-Tarjetas 2.0 - 1.8: total +3.5 53% · Lecce +1.5 60% · Sassuolo +2.5 28%  
-Faltas 12.8 - 11.5: total +22.5 62% · Lecce +11.5 62% · Sassuolo +11.5 48%  
-Tiros a puerta 5.1 - 4.0: total +9.5 43% · Lecce +5.5 40% · Sassuolo +4.5 38%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo → prob. 26%, cuota justa 3.82 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles → prob. 11%, cuota justa 8.85  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles): cuota Unibet aprox. 5.25 (producto de piernas) · prob. 26% · ventaja +38% → 1 u en la banca de simulación  
-
-## Lecce vs Sassuolo — 12/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 3.5 córners de Sassuolo** @ **2.28** (Unibet) · prob 43% vs casas 40% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.02 - 1.44)  
-1 44% · X 28% · 2 28%  
-1X 72% · X2 56% · 12 72%  
-+1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 49%  
-Marcadores: 1-1 13% · 0-1 12% · 0-0 9% · 1-2 9%  
-🔎 **Claves**  
-• Forma: Lecce ❌➖❌❌✅ | Sassuolo ❌❌❌➖❌  
-• H2H: 10 desde 2010: 2V-5E-3D · 2.4 goles/partido · +2.5 en 40%  
-• Bajas: Lecce: 4 fuera, 3 duda (Danilo Veiga, Kialonda Gaspar, Santiago Pierotti); Sassuolo: 4 fuera, 3 duda (Vasilije Adzic, Jay Idzes, Janis Antiste)  
-• Favorito de las casas: Lecce @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 4.1: total +9.5 48% · Lecce +5.5 45% · Sassuolo +4.5 38%  
-Tarjetas 2.0 - 1.8: total +3.5 53% · Lecce +1.5 60% · Sassuolo +2.5 28%  
-Faltas 12.8 - 11.5: total +22.5 62% · Lecce +11.5 62% · Sassuolo +11.5 48%  
-Tiros a puerta 5.1 - 4.0: total +9.5 43% · Lecce +5.5 40% · Sassuolo +4.5 38%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo → prob. 26%, cuota justa 3.82 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles → prob. 11%, cuota justa 8.85  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles): cuota Unibet aprox. 5.25 (producto de piernas) · prob. 26% · ventaja +38% → 1 u en la banca de simulación  
-
-## Lecce vs Sassuolo — 12/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners** @ **1.13** (Unibet) · prob 81% vs casas 81% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.02 - 1.44)  
-1 44% · X 28% · 2 28%  
-1X 72% · X2 56% · 12 72%  
-+1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 49%  
-Marcadores: 1-1 13% · 0-1 12% · 0-0 9% · 1-2 9%  
-🔎 **Claves**  
-• Forma: Lecce ❌➖❌❌✅ | Sassuolo ❌❌❌➖❌  
-• H2H: 10 desde 2010: 2V-5E-3D · 2.4 goles/partido · +2.5 en 40%  
-• Bajas: Lecce: 4 fuera, 3 duda (Danilo Veiga, Kialonda Gaspar, Santiago Pierotti); Sassuolo: 4 fuera, 3 duda (Vasilije Adzic, Jay Idzes, Janis Antiste)  
-• Favorito de las casas: Lecce @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 4.1: total +9.5 48% · Lecce +5.5 45% · Sassuolo +4.5 38%  
-Tarjetas 2.0 - 1.8: total +3.5 53% · Lecce +1.5 60% · Sassuolo +2.5 28%  
-Faltas 12.8 - 11.5: total +22.5 62% · Lecce +11.5 62% · Sassuolo +11.5 48%  
-Tiros a puerta 5.1 - 4.0: total +9.5 43% · Lecce +5.5 40% · Sassuolo +4.5 38%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo → prob. 26%, cuota justa 3.82 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles → prob. 11%, cuota justa 8.85  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles): cuota Unibet aprox. 5.25 (producto de piernas) · prob. 26% · ventaja +38% → 1 u en la banca de simulación  
-
-## Lecce vs Sassuolo — 12/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 11.5 córners** @ **1.34** (Unibet) · prob 71% vs casas 69% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.02 - 1.44)  
-1 44% · X 28% · 2 28%  
-1X 72% · X2 56% · 12 72%  
-+1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 49%  
-Marcadores: 1-1 13% · 0-1 12% · 0-0 9% · 1-2 9%  
-🔎 **Claves**  
-• Forma: Lecce ❌➖❌❌✅ | Sassuolo ❌❌❌➖❌  
-• H2H: 10 desde 2010: 2V-5E-3D · 2.4 goles/partido · +2.5 en 40%  
-• Bajas: Lecce: 4 fuera, 3 duda (Danilo Veiga, Kialonda Gaspar, Santiago Pierotti); Sassuolo: 4 fuera, 3 duda (Vasilije Adzic, Jay Idzes, Janis Antiste)  
-• Favorito de las casas: Lecce @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 4.1: total +9.5 48% · Lecce +5.5 45% · Sassuolo +4.5 38%  
-Tarjetas 2.0 - 1.8: total +3.5 53% · Lecce +1.5 60% · Sassuolo +2.5 28%  
-Faltas 12.8 - 11.5: total +22.5 62% · Lecce +11.5 62% · Sassuolo +11.5 48%  
-Tiros a puerta 5.1 - 4.0: total +9.5 43% · Lecce +5.5 40% · Sassuolo +4.5 38%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo → prob. 26%, cuota justa 3.82 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles → prob. 11%, cuota justa 8.85  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles): cuota Unibet aprox. 5.25 (producto de piernas) · prob. 26% · ventaja +38% → 1 u en la banca de simulación  
-
-## Lecce vs Sassuolo — 12/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Más de 2.5 córners de Lecce** @ **1.12** (Unibet) · prob 84% vs casas 82% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.02 - 1.44)  
-1 44% · X 28% · 2 28%  
-1X 72% · X2 56% · 12 72%  
-+1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 49%  
-Marcadores: 1-1 13% · 0-1 12% · 0-0 9% · 1-2 9%  
-🔎 **Claves**  
-• Forma: Lecce ❌➖❌❌✅ | Sassuolo ❌❌❌➖❌  
-• H2H: 10 desde 2010: 2V-5E-3D · 2.4 goles/partido · +2.5 en 40%  
-• Bajas: Lecce: 4 fuera, 3 duda (Danilo Veiga, Kialonda Gaspar, Santiago Pierotti); Sassuolo: 4 fuera, 3 duda (Vasilije Adzic, Jay Idzes, Janis Antiste)  
-• Favorito de las casas: Lecce @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 4.1: total +9.5 48% · Lecce +5.5 45% · Sassuolo +4.5 38%  
-Tarjetas 2.0 - 1.8: total +3.5 53% · Lecce +1.5 60% · Sassuolo +2.5 28%  
-Faltas 12.8 - 11.5: total +22.5 62% · Lecce +11.5 62% · Sassuolo +11.5 48%  
-Tiros a puerta 5.1 - 4.0: total +9.5 43% · Lecce +5.5 40% · Sassuolo +4.5 38%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo → prob. 26%, cuota justa 3.82 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles → prob. 11%, cuota justa 8.85  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles): cuota Unibet aprox. 5.25 (producto de piernas) · prob. 26% · ventaja +38% → 1 u en la banca de simulación  
-
-## Lecce vs Sassuolo — 12/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 8.5 córners de Lecce** @ **1.10** (Unibet) · prob 84% vs casas 83% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.02 - 1.44)  
-1 44% · X 28% · 2 28%  
-1X 72% · X2 56% · 12 72%  
-+1.5 71% · +2.5 45% · +3.5 23% · Ambos marcan 49%  
-Marcadores: 1-1 13% · 0-1 12% · 0-0 9% · 1-2 9%  
-🔎 **Claves**  
-• Forma: Lecce ❌➖❌❌✅ | Sassuolo ❌❌❌➖❌  
-• H2H: 10 desde 2010: 2V-5E-3D · 2.4 goles/partido · +2.5 en 40%  
-• Bajas: Lecce: 4 fuera, 3 duda (Danilo Veiga, Kialonda Gaspar, Santiago Pierotti); Sassuolo: 4 fuera, 3 duda (Vasilije Adzic, Jay Idzes, Janis Antiste)  
-• Favorito de las casas: Lecce @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 4.1: total +9.5 48% · Lecce +5.5 45% · Sassuolo +4.5 38%  
-Tarjetas 2.0 - 1.8: total +3.5 53% · Lecce +1.5 60% · Sassuolo +2.5 28%  
-Faltas 12.8 - 11.5: total +22.5 62% · Lecce +11.5 62% · Sassuolo +11.5 48%  
-Tiros a puerta 5.1 - 4.0: total +9.5 43% · Lecce +5.5 40% · Sassuolo +4.5 38%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo → prob. 26%, cuota justa 3.82 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Sassuolo + Más de 22.5 faltas + Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles → prob. 11%, cuota justa 8.85  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Sassuolo + Menos de 4.5 córners de Sassuolo + Menos de 2.5 goles): cuota Unibet aprox. 5.25 (producto de piernas) · prob. 26% · ventaja +38% → 1 u en la banca de simulación  
-
-## RAAL La Louviere vs Antwerp — 12/12 · 18:15
-
-👀 candidata · 🇧🇪 Pro League · **Gana Antwerp** @ **3.00** (Bet365) · prob 32% vs casas 32% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.05 - 1.11)  
-1 37% · X 31% · 2 32%  
-1X 68% · X2 63% · 12 69%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
-Marcadores: 1-1 14% · 0-0 12% · 0-1 12% · 1-0 11%  
-🔎 **Claves**  
-• Forma: RAAL La Louviere ✅❌❌❌✅ | Antwerp ✅❌➖➖❌  
-• H2H: 2 desde 2025: 0V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
-• Bajas: RAAL La Louviere: sin bajas; Antwerp: sin bajas  
-• Favorito de las casas: RAAL La Louviere @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 4.1: total +10.5 37% · RAAL La Louviere +5.5 45% · Antwerp +4.5 39%  
-Tarjetas 1.9 - 2.2: total +4.5 38% · RAAL La Louviere +2.5 28% · Antwerp +2.5 38%  
-Faltas 10.9 - 12.4: total +22.5 55% · RAAL La Louviere +11.5 41% · Antwerp +11.5 58%  
-Tiros a puerta 5.0 - 4.1: total +9.5 42% · RAAL La Louviere +5.5 39% · Antwerp +4.5 38%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp + Menos de 11.5 faltas de RAAL La Louviere → prob. 12%, cuota justa 8.18  
-🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp): cuota Unibet aprox. 4.79 (producto de piernas) · prob. 28% · ventaja +35% → 1 u en la banca de simulación  
-
-## RAAL La Louviere vs Antwerp — 12/12 · 18:15
-
-👀 candidata · 🇧🇪 Pro League · **Más de 3.5 córners de Antwerp** @ **1.49** (Unibet) · prob 58% vs casas 62% · ventaja -13%
-
-- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.05 - 1.11)  
-1 37% · X 31% · 2 32%  
-1X 68% · X2 63% · 12 69%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
-Marcadores: 1-1 14% · 0-0 12% · 0-1 12% · 1-0 11%  
-🔎 **Claves**  
-• Forma: RAAL La Louviere ✅❌❌❌✅ | Antwerp ✅❌➖➖❌  
-• H2H: 2 desde 2025: 0V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
-• Bajas: RAAL La Louviere: sin bajas; Antwerp: sin bajas  
-• Favorito de las casas: RAAL La Louviere @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 4.1: total +10.5 37% · RAAL La Louviere +5.5 45% · Antwerp +4.5 39%  
-Tarjetas 1.9 - 2.2: total +4.5 38% · RAAL La Louviere +2.5 28% · Antwerp +2.5 38%  
-Faltas 10.9 - 12.4: total +22.5 55% · RAAL La Louviere +11.5 41% · Antwerp +11.5 58%  
-Tiros a puerta 5.0 - 4.1: total +9.5 42% · RAAL La Louviere +5.5 39% · Antwerp +4.5 38%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp + Menos de 11.5 faltas de RAAL La Louviere → prob. 12%, cuota justa 8.18  
-🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp): cuota Unibet aprox. 4.79 (producto de piernas) · prob. 28% · ventaja +35% → 1 u en la banca de simulación  
-
-## RAAL La Louviere vs Antwerp — 12/12 · 18:15
-
-👀 candidata · 🇧🇪 Pro League · **Menos de 3.5 córners de Antwerp** @ **2.38** (Unibet) · prob 42% vs casas 38% · ventaja -1%
-
-- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.05 - 1.11)  
-1 37% · X 31% · 2 32%  
-1X 68% · X2 63% · 12 69%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
-Marcadores: 1-1 14% · 0-0 12% · 0-1 12% · 1-0 11%  
-🔎 **Claves**  
-• Forma: RAAL La Louviere ✅❌❌❌✅ | Antwerp ✅❌➖➖❌  
-• H2H: 2 desde 2025: 0V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
-• Bajas: RAAL La Louviere: sin bajas; Antwerp: sin bajas  
-• Favorito de las casas: RAAL La Louviere @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 4.1: total +10.5 37% · RAAL La Louviere +5.5 45% · Antwerp +4.5 39%  
-Tarjetas 1.9 - 2.2: total +4.5 38% · RAAL La Louviere +2.5 28% · Antwerp +2.5 38%  
-Faltas 10.9 - 12.4: total +22.5 55% · RAAL La Louviere +11.5 41% · Antwerp +11.5 58%  
-Tiros a puerta 5.0 - 4.1: total +9.5 42% · RAAL La Louviere +5.5 39% · Antwerp +4.5 38%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp + Menos de 11.5 faltas de RAAL La Louviere → prob. 12%, cuota justa 8.18  
-🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp): cuota Unibet aprox. 4.79 (producto de piernas) · prob. 28% · ventaja +35% → 1 u en la banca de simulación  
-
-## RAAL La Louviere vs Antwerp — 12/12 · 18:15
-
-👀 candidata · 🇧🇪 Pro League · **Más de 3.5 córners de RAAL La Louviere** @ **1.32** (Unibet) · prob 71% vs casas 69% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.05 - 1.11)  
-1 37% · X 31% · 2 32%  
-1X 68% · X2 63% · 12 69%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
-Marcadores: 1-1 14% · 0-0 12% · 0-1 12% · 1-0 11%  
-🔎 **Claves**  
-• Forma: RAAL La Louviere ✅❌❌❌✅ | Antwerp ✅❌➖➖❌  
-• H2H: 2 desde 2025: 0V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
-• Bajas: RAAL La Louviere: sin bajas; Antwerp: sin bajas  
-• Favorito de las casas: RAAL La Louviere @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 4.1: total +10.5 37% · RAAL La Louviere +5.5 45% · Antwerp +4.5 39%  
-Tarjetas 1.9 - 2.2: total +4.5 38% · RAAL La Louviere +2.5 28% · Antwerp +2.5 38%  
-Faltas 10.9 - 12.4: total +22.5 55% · RAAL La Louviere +11.5 41% · Antwerp +11.5 58%  
-Tiros a puerta 5.0 - 4.1: total +9.5 42% · RAAL La Louviere +5.5 39% · Antwerp +4.5 38%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp + Menos de 11.5 faltas de RAAL La Louviere → prob. 12%, cuota justa 8.18  
-🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp): cuota Unibet aprox. 4.79 (producto de piernas) · prob. 28% · ventaja +35% → 1 u en la banca de simulación  
-
-## RAAL La Louviere vs Antwerp — 12/12 · 18:15
-
-👀 candidata · 🇧🇪 Pro League · **Menos de 6.5 córners de RAAL La Louviere** @ **1.37** (Unibet) · prob 67% vs casas 67% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.05 - 1.11)  
-1 37% · X 31% · 2 32%  
-1X 68% · X2 63% · 12 69%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
-Marcadores: 1-1 14% · 0-0 12% · 0-1 12% · 1-0 11%  
-🔎 **Claves**  
-• Forma: RAAL La Louviere ✅❌❌❌✅ | Antwerp ✅❌➖➖❌  
-• H2H: 2 desde 2025: 0V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
-• Bajas: RAAL La Louviere: sin bajas; Antwerp: sin bajas  
-• Favorito de las casas: RAAL La Louviere @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 4.1: total +10.5 37% · RAAL La Louviere +5.5 45% · Antwerp +4.5 39%  
-Tarjetas 1.9 - 2.2: total +4.5 38% · RAAL La Louviere +2.5 28% · Antwerp +2.5 38%  
-Faltas 10.9 - 12.4: total +22.5 55% · RAAL La Louviere +11.5 41% · Antwerp +11.5 58%  
-Tiros a puerta 5.0 - 4.1: total +9.5 42% · RAAL La Louviere +5.5 39% · Antwerp +4.5 38%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp + Menos de 11.5 faltas de RAAL La Louviere → prob. 12%, cuota justa 8.18  
-🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp): cuota Unibet aprox. 4.79 (producto de piernas) · prob. 28% · ventaja +35% → 1 u en la banca de simulación  
-
-## RAAL La Louviere vs Antwerp — 12/12 · 18:15
-
-👀 candidata · 🇧🇪 Pro League · **Más de 7.5 córners** @ **1.25** (Unibet) · prob 73% vs casas 73% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.05 - 1.11)  
-1 37% · X 31% · 2 32%  
-1X 68% · X2 63% · 12 69%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
-Marcadores: 1-1 14% · 0-0 12% · 0-1 12% · 1-0 11%  
-🔎 **Claves**  
-• Forma: RAAL La Louviere ✅❌❌❌✅ | Antwerp ✅❌➖➖❌  
-• H2H: 2 desde 2025: 0V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
-• Bajas: RAAL La Louviere: sin bajas; Antwerp: sin bajas  
-• Favorito de las casas: RAAL La Louviere @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 4.1: total +10.5 37% · RAAL La Louviere +5.5 45% · Antwerp +4.5 39%  
-Tarjetas 1.9 - 2.2: total +4.5 38% · RAAL La Louviere +2.5 28% · Antwerp +2.5 38%  
-Faltas 10.9 - 12.4: total +22.5 55% · RAAL La Louviere +11.5 41% · Antwerp +11.5 58%  
-Tiros a puerta 5.0 - 4.1: total +9.5 42% · RAAL La Louviere +5.5 39% · Antwerp +4.5 38%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp + Menos de 11.5 faltas de RAAL La Louviere → prob. 12%, cuota justa 8.18  
-🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp): cuota Unibet aprox. 4.79 (producto de piernas) · prob. 28% · ventaja +35% → 1 u en la banca de simulación  
-
-## RAAL La Louviere vs Antwerp — 12/12 · 18:15
-
-👀 candidata · 🇧🇪 Pro League · **Menos de 10.5 córners** @ **1.60** (Unibet) · prob 60% vs casas 57% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.05 - 1.11)  
-1 37% · X 31% · 2 32%  
-1X 68% · X2 63% · 12 69%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
-Marcadores: 1-1 14% · 0-0 12% · 0-1 12% · 1-0 11%  
-🔎 **Claves**  
-• Forma: RAAL La Louviere ✅❌❌❌✅ | Antwerp ✅❌➖➖❌  
-• H2H: 2 desde 2025: 0V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
-• Bajas: RAAL La Louviere: sin bajas; Antwerp: sin bajas  
-• Favorito de las casas: RAAL La Louviere @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 4.1: total +10.5 37% · RAAL La Louviere +5.5 45% · Antwerp +4.5 39%  
-Tarjetas 1.9 - 2.2: total +4.5 38% · RAAL La Louviere +2.5 28% · Antwerp +2.5 38%  
-Faltas 10.9 - 12.4: total +22.5 55% · RAAL La Louviere +11.5 41% · Antwerp +11.5 58%  
-Tiros a puerta 5.0 - 4.1: total +9.5 42% · RAAL La Louviere +5.5 39% · Antwerp +4.5 38%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles → prob. 28%, cuota justa 3.52 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp + Menos de 11.5 faltas de RAAL La Louviere → prob. 12%, cuota justa 8.18  
-🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Antwerp): cuota Unibet aprox. 4.79 (producto de piernas) · prob. 28% · ventaja +35% → 1 u en la banca de simulación  
+Actualizado 12/12/2026 18:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## M'gladbach vs Ein Frankfurt — 12/12 · 18:30
 
@@ -10014,6 +9614,170 @@ Faltas 12.0 - 13.2: total +22.5 68% · Parma +11.5 53% · Fiorentina +11.5 66%
 Tiros a puerta 3.7 - 5.3: total +9.5 41% · Parma +5.5 19% · Fiorentina +4.5 58%  
 🧩 Crear apuesta: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina → prob. 48%, cuota justa 2.10 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina + Más de 22.5 faltas → prob. 31%, cuota justa 3.26  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.98 (producto de piernas) · prob. 48% · ventaja -6%  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Parma + Menos de 2.5 tarjetas de Fiorentina): cuota Unibet aprox. 1.77 (producto de piernas) · prob. 56% · ventaja -0%  
+
+## Parma vs Fiorentina — 13/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners** @ **1.13** (Unibet) · prob 78% vs casas 81% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.14 - 1.47)  
+1 24% · X 28% · 2 48%  
+1X 52% · X2 76% · 12 72%  
++1.5 74% · +2.5 48% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Parma ✅❌❌❌❌ | Fiorentina ✅➖❌❌✅  
+• H2H: 28 desde 2005: 6V-12E-10D · 2.5 goles/partido · +2.5 en 43%  
+• Bajas: Parma: 0 fuera, 2 duda; Fiorentina: 4 fuera, 3 duda (Giovanni Fabbian, Luca Ranieri, Marin Pongracic)  
+• Favorito de las casas: Fiorentina @ 1.58  
+📐 **Estadísticas esperadas**  
+Córners 3.6 - 5.2: total +9.5 39% · Parma +5.5 19% · Fiorentina +4.5 55%  
+Tarjetas 1.9 - 2.0: total +3.5 53% · Parma +1.5 57% · Fiorentina +2.5 31%  
+Faltas 12.0 - 13.2: total +22.5 68% · Parma +11.5 53% · Fiorentina +11.5 66%  
+Tiros a puerta 3.7 - 5.3: total +9.5 41% · Parma +5.5 19% · Fiorentina +4.5 58%  
+🧩 Crear apuesta: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina → prob. 48%, cuota justa 2.10 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina + Más de 22.5 faltas → prob. 31%, cuota justa 3.26  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.98 (producto de piernas) · prob. 48% · ventaja -6%  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Parma + Menos de 2.5 tarjetas de Fiorentina): cuota Unibet aprox. 1.77 (producto de piernas) · prob. 56% · ventaja -0%  
+
+## Parma vs Fiorentina — 13/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 7.5 córners** @ **3.40** (Unibet) · prob 31% vs casas 27% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.14 - 1.47)  
+1 24% · X 28% · 2 48%  
+1X 52% · X2 76% · 12 72%  
++1.5 74% · +2.5 48% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Parma ✅❌❌❌❌ | Fiorentina ✅➖❌❌✅  
+• H2H: 28 desde 2005: 6V-12E-10D · 2.5 goles/partido · +2.5 en 43%  
+• Bajas: Parma: 0 fuera, 2 duda; Fiorentina: 4 fuera, 3 duda (Giovanni Fabbian, Luca Ranieri, Marin Pongracic)  
+• Favorito de las casas: Fiorentina @ 1.58  
+📐 **Estadísticas esperadas**  
+Córners 3.6 - 5.2: total +9.5 39% · Parma +5.5 19% · Fiorentina +4.5 55%  
+Tarjetas 1.9 - 2.0: total +3.5 53% · Parma +1.5 57% · Fiorentina +2.5 31%  
+Faltas 12.0 - 13.2: total +22.5 68% · Parma +11.5 53% · Fiorentina +11.5 66%  
+Tiros a puerta 3.7 - 5.3: total +9.5 41% · Parma +5.5 19% · Fiorentina +4.5 58%  
+🧩 Crear apuesta: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina → prob. 48%, cuota justa 2.10 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina + Más de 22.5 faltas → prob. 31%, cuota justa 3.26  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.98 (producto de piernas) · prob. 48% · ventaja -6%  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Parma + Menos de 2.5 tarjetas de Fiorentina): cuota Unibet aprox. 1.77 (producto de piernas) · prob. 56% · ventaja -0%  
+
+## Parma vs Fiorentina — 13/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Más de 1.5 córners de Parma** @ **1.08** (Unibet) · prob 84% vs casas 85% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.14 - 1.47)  
+1 24% · X 28% · 2 48%  
+1X 52% · X2 76% · 12 72%  
++1.5 74% · +2.5 48% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Parma ✅❌❌❌❌ | Fiorentina ✅➖❌❌✅  
+• H2H: 28 desde 2005: 6V-12E-10D · 2.5 goles/partido · +2.5 en 43%  
+• Bajas: Parma: 0 fuera, 2 duda; Fiorentina: 4 fuera, 3 duda (Giovanni Fabbian, Luca Ranieri, Marin Pongracic)  
+• Favorito de las casas: Fiorentina @ 1.58  
+📐 **Estadísticas esperadas**  
+Córners 3.6 - 5.2: total +9.5 39% · Parma +5.5 19% · Fiorentina +4.5 55%  
+Tarjetas 1.9 - 2.0: total +3.5 53% · Parma +1.5 57% · Fiorentina +2.5 31%  
+Faltas 12.0 - 13.2: total +22.5 68% · Parma +11.5 53% · Fiorentina +11.5 66%  
+Tiros a puerta 3.7 - 5.3: total +9.5 41% · Parma +5.5 19% · Fiorentina +4.5 58%  
+🧩 Crear apuesta: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina → prob. 48%, cuota justa 2.10 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina + Más de 22.5 faltas → prob. 31%, cuota justa 3.26  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.98 (producto de piernas) · prob. 48% · ventaja -6%  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Parma + Menos de 2.5 tarjetas de Fiorentina): cuota Unibet aprox. 1.77 (producto de piernas) · prob. 56% · ventaja -0%  
+
+## Parma vs Fiorentina — 13/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 2.5 córners de Parma** @ **3.25** (Unibet) · prob 31% vs casas 28% · ventaja +1%
+
+- ❌ Valor: ventaja +1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.14 - 1.47)  
+1 24% · X 28% · 2 48%  
+1X 52% · X2 76% · 12 72%  
++1.5 74% · +2.5 48% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Parma ✅❌❌❌❌ | Fiorentina ✅➖❌❌✅  
+• H2H: 28 desde 2005: 6V-12E-10D · 2.5 goles/partido · +2.5 en 43%  
+• Bajas: Parma: 0 fuera, 2 duda; Fiorentina: 4 fuera, 3 duda (Giovanni Fabbian, Luca Ranieri, Marin Pongracic)  
+• Favorito de las casas: Fiorentina @ 1.58  
+📐 **Estadísticas esperadas**  
+Córners 3.6 - 5.2: total +9.5 39% · Parma +5.5 19% · Fiorentina +4.5 55%  
+Tarjetas 1.9 - 2.0: total +3.5 53% · Parma +1.5 57% · Fiorentina +2.5 31%  
+Faltas 12.0 - 13.2: total +22.5 68% · Parma +11.5 53% · Fiorentina +11.5 66%  
+Tiros a puerta 3.7 - 5.3: total +9.5 41% · Parma +5.5 19% · Fiorentina +4.5 58%  
+🧩 Crear apuesta: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina → prob. 48%, cuota justa 2.10 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina + Más de 22.5 faltas → prob. 31%, cuota justa 3.26  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.98 (producto de piernas) · prob. 48% · ventaja -6%  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Parma + Menos de 2.5 tarjetas de Fiorentina): cuota Unibet aprox. 1.77 (producto de piernas) · prob. 56% · ventaja -0%  
+
+## Parma vs Fiorentina — 13/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Más de 2.5 córners de Fiorentina** @ **1.08** (Unibet) · prob 84% vs casas 84% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.14 - 1.47)  
+1 24% · X 28% · 2 48%  
+1X 52% · X2 76% · 12 72%  
++1.5 74% · +2.5 48% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Parma ✅❌❌❌❌ | Fiorentina ✅➖❌❌✅  
+• H2H: 28 desde 2005: 6V-12E-10D · 2.5 goles/partido · +2.5 en 43%  
+• Bajas: Parma: 0 fuera, 2 duda; Fiorentina: 4 fuera, 3 duda (Giovanni Fabbian, Luca Ranieri, Marin Pongracic)  
+• Favorito de las casas: Fiorentina @ 1.58  
+📐 **Estadísticas esperadas**  
+Córners 3.6 - 5.2: total +9.5 39% · Parma +5.5 19% · Fiorentina +4.5 55%  
+Tarjetas 1.9 - 2.0: total +3.5 53% · Parma +1.5 57% · Fiorentina +2.5 31%  
+Faltas 12.0 - 13.2: total +22.5 68% · Parma +11.5 53% · Fiorentina +11.5 66%  
+Tiros a puerta 3.7 - 5.3: total +9.5 41% · Parma +5.5 19% · Fiorentina +4.5 58%  
+🧩 Crear apuesta: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina → prob. 48%, cuota justa 2.10 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina + Más de 22.5 faltas → prob. 31%, cuota justa 3.26  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.98 (producto de piernas) · prob. 48% · ventaja -6%  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Parma + Menos de 2.5 tarjetas de Fiorentina): cuota Unibet aprox. 1.77 (producto de piernas) · prob. 56% · ventaja -0%  
+
+## Parma vs Fiorentina — 13/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 4.5 córners de Fiorentina** @ **2.35** (Unibet) · prob 42% vs casas 39% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.14 - 1.47)  
+1 24% · X 28% · 2 48%  
+1X 52% · X2 76% · 12 72%  
++1.5 74% · +2.5 48% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Parma ✅❌❌❌❌ | Fiorentina ✅➖❌❌✅  
+• H2H: 28 desde 2005: 6V-12E-10D · 2.5 goles/partido · +2.5 en 43%  
+• Bajas: Parma: 0 fuera, 2 duda; Fiorentina: 4 fuera, 3 duda (Giovanni Fabbian, Luca Ranieri, Marin Pongracic)  
+• Favorito de las casas: Fiorentina @ 1.58  
+📐 **Estadísticas esperadas**  
+Córners 3.6 - 5.2: total +9.5 39% · Parma +5.5 19% · Fiorentina +4.5 55%  
+Tarjetas 1.9 - 2.0: total +3.5 53% · Parma +1.5 57% · Fiorentina +2.5 31%  
+Faltas 12.0 - 13.2: total +22.5 68% · Parma +11.5 53% · Fiorentina +11.5 66%  
+Tiros a puerta 3.7 - 5.3: total +9.5 41% · Parma +5.5 19% · Fiorentina +4.5 58%  
+🧩 Crear apuesta: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina → prob. 48%, cuota justa 2.10 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina + Más de 22.5 faltas → prob. 31%, cuota justa 3.26  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.98 (producto de piernas) · prob. 48% · ventaja -6%  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Parma + Menos de 2.5 tarjetas de Fiorentina): cuota Unibet aprox. 1.77 (producto de piernas) · prob. 56% · ventaja -0%  
 
 ## Mechelen vs St. Gilloise — 13/12 · 18:30
 

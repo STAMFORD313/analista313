@@ -1,50 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 12/12/2026 17:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Villanova Wildcats vs Wisconsin Badgers — 12/12 · 18:00
-
-👀 candidata · 🏀 NCAA Basketball · **Más de 144.5 puntos** @ **1.90** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏀 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **148.0** puntos · línea 144.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Villanova Wildcats ✅✅❌✅✅ | Wisconsin Badgers ❌✅✅❌❌  
-• H2H: 2 desde 2017: 1-1  
-• Bajas: Villanova Wildcats: sin bajas; Wisconsin Badgers: sin bajas  
-
-## Villanova Wildcats vs Wisconsin Badgers — 12/12 · 18:00
-
-👀 candidata · 🏀 NCAA Basketball · **Villanova Wildcats +3.5** @ **1.89** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏀 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Villanova Wildcats cubre +3.5 con prob. 51% (casas 51%)  
-🔎 **Claves**  
-• Forma: Villanova Wildcats ✅✅❌✅✅ | Wisconsin Badgers ❌✅✅❌❌  
-• H2H: 2 desde 2017: 1-1  
-• Bajas: Villanova Wildcats: sin bajas; Wisconsin Badgers: sin bajas  
-
-## Villanova Wildcats vs Wisconsin Badgers — 12/12 · 18:00
-
-👀 candidata · 🏀 NCAA Basketball · **Gana Villanova Wildcats** @ **2.43** (DraftKings) · prob 39% vs casas 39% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏀 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 63.005 partidos y bajas)  
-Gana Villanova Wildcats 73% · Gana Wisconsin Badgers 27%  
-Casas: Villanova Wildcats 39% · Wisconsin Badgers 61%  
-Hándicap VILL -3.5 · Total puntos 144.5  
-🔎 **Claves**  
-• Forma: Villanova Wildcats ✅✅❌✅✅ | Wisconsin Badgers ❌✅✅❌❌  
-• H2H: 2 desde 2017: 1-1  
-• Bajas: Villanova Wildcats: sin bajas; Wisconsin Badgers: sin bajas  
-• Favorito de las casas: Wisconsin Badgers @ 1.58  
+Actualizado 12/12/2026 18:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## VCU Rams vs Florida Atlantic Owls — 12/12 · 20:30
 
