@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-12 11:54",
- "n": 10706,
+ "fecha": "2026-12-12 12:26",
+ "n": 10707,
  "rentables": [
   {
    "segmento": "mercado=total · ventaja=0-5%",
@@ -515,11 +515,11 @@
   },
   {
    "segmento": "mercado=1X2",
-   "n": 4919,
-   "roi": -0.049,
+   "n": 4920,
+   "roi": -0.0492,
    "se": 0.0208,
    "roi_antigua": -0.0753,
-   "roi_nueva": -0.0227,
+   "roi_nueva": -0.0231,
    "clv": 0.0181,
    "clv_se": 0.003,
    "clv_n": 711
