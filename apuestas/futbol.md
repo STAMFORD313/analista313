@@ -1,199 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 12/12/2026 19:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## SK Rapid vs Ried — 12/12 · 19:30
-
-👀 candidata · 🇦🇹 Bundesliga · **Gana SK Rapid** @ **1.26** (Bet365) · prob 76% vs casas 76% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.95 - 0.93)  
-1 60% · X 23% · 2 17%  
-1X 83% · X2 40% · 12 77%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 52%  
-Marcadores: 2-0 11% · 1-1 11% · 1-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: SK Rapid ✅✅✅✅❌ | Ried ➖❌✅➖✅  
-• H2H: 29 desde 2012: 20V-1E-8D · 3.0 goles/partido · +2.5 en 59%  
-• Bajas: SK Rapid: sin bajas; Ried: sin bajas  
-• Favorito de las casas: SK Rapid @ 1.26  
-
-## Sampdoria vs Vicenza — 12/12 · 19:30
-
-👀 candidata · 🇮🇹 Serie B · **Vicenza +0.5 (hándicap asiático)** @ **2.00** (mejor del mercado) · prob 48% vs casas 48% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.37 - 1.15)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 10% · 0-0 9% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Sampdoria ✅✅❌❌✅ | Vicenza ➖❌➖➖❌  
-• H2H: 2 desde 2011: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
-• Bajas: Sampdoria: 0 fuera, 4 duda; Vicenza: sin bajas  
-• Favorito de las casas: Sampdoria @ 1.83  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 3.9: total +9.5 46% · Sampdoria +5.5 44% · Vicenza +4.5 36%  
-Tarjetas 2.3 - 2.7: total +4.5 54% · Sampdoria +2.5 39% · Vicenza +2.5 51%  
-Faltas 13.1 - 18.0: total +26.5 76% · Sampdoria +13.5 43% · Vicenza +13.5 84%  
-Tiros a puerta 5.2 - 3.0: total +9.5 32% · Sampdoria +5.5 42% · Vicenza +4.5 20%  
-🧩 Crear apuesta: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza + Menos de 2.5 tarjetas de Sampdoria → prob. 28%, cuota justa 3.63  
-
-## Sampdoria vs Vicenza — 12/12 · 19:30
-
-👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Sampdoria** @ **1.61** (Unibet) · prob 57% vs casas 56% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.37 - 1.15)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 10% · 0-0 9% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Sampdoria ✅✅❌❌✅ | Vicenza ➖❌➖➖❌  
-• H2H: 2 desde 2011: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
-• Bajas: Sampdoria: 0 fuera, 4 duda; Vicenza: sin bajas  
-• Favorito de las casas: Sampdoria @ 1.83  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 3.9: total +9.5 46% · Sampdoria +5.5 44% · Vicenza +4.5 36%  
-Tarjetas 2.3 - 2.7: total +4.5 54% · Sampdoria +2.5 39% · Vicenza +2.5 51%  
-Faltas 13.1 - 18.0: total +26.5 76% · Sampdoria +13.5 43% · Vicenza +13.5 84%  
-Tiros a puerta 5.2 - 3.0: total +9.5 32% · Sampdoria +5.5 42% · Vicenza +4.5 20%  
-🧩 Crear apuesta: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza + Menos de 2.5 tarjetas de Sampdoria → prob. 28%, cuota justa 3.63  
-
-## Sampdoria vs Vicenza — 12/12 · 19:30
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 5.5 córners de Sampdoria** @ **1.58** (Unibet) · prob 56% vs casas 57% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.37 - 1.15)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 10% · 0-0 9% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Sampdoria ✅✅❌❌✅ | Vicenza ➖❌➖➖❌  
-• H2H: 2 desde 2011: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
-• Bajas: Sampdoria: 0 fuera, 4 duda; Vicenza: sin bajas  
-• Favorito de las casas: Sampdoria @ 1.83  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 3.9: total +9.5 46% · Sampdoria +5.5 44% · Vicenza +4.5 36%  
-Tarjetas 2.3 - 2.7: total +4.5 54% · Sampdoria +2.5 39% · Vicenza +2.5 51%  
-Faltas 13.1 - 18.0: total +26.5 76% · Sampdoria +13.5 43% · Vicenza +13.5 84%  
-Tiros a puerta 5.2 - 3.0: total +9.5 32% · Sampdoria +5.5 42% · Vicenza +4.5 20%  
-🧩 Crear apuesta: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza + Menos de 2.5 tarjetas de Sampdoria → prob. 28%, cuota justa 3.63  
-
-## Sampdoria vs Vicenza — 12/12 · 19:30
-
-👀 candidata · 🇮🇹 Serie B · **Más de 3.5 córners de Vicenza** @ **1.58** (Unibet) · prob 55% vs casas 57% · ventaja -14%
-
-- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.37 - 1.15)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 10% · 0-0 9% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Sampdoria ✅✅❌❌✅ | Vicenza ➖❌➖➖❌  
-• H2H: 2 desde 2011: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
-• Bajas: Sampdoria: 0 fuera, 4 duda; Vicenza: sin bajas  
-• Favorito de las casas: Sampdoria @ 1.83  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 3.9: total +9.5 46% · Sampdoria +5.5 44% · Vicenza +4.5 36%  
-Tarjetas 2.3 - 2.7: total +4.5 54% · Sampdoria +2.5 39% · Vicenza +2.5 51%  
-Faltas 13.1 - 18.0: total +26.5 76% · Sampdoria +13.5 43% · Vicenza +13.5 84%  
-Tiros a puerta 5.2 - 3.0: total +9.5 32% · Sampdoria +5.5 42% · Vicenza +4.5 20%  
-🧩 Crear apuesta: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza + Menos de 2.5 tarjetas de Sampdoria → prob. 28%, cuota justa 3.63  
-
-## Sampdoria vs Vicenza — 12/12 · 19:30
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Vicenza** @ **1.56** (Unibet) · prob 61% vs casas 57% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.37 - 1.15)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 10% · 0-0 9% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Sampdoria ✅✅❌❌✅ | Vicenza ➖❌➖➖❌  
-• H2H: 2 desde 2011: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
-• Bajas: Sampdoria: 0 fuera, 4 duda; Vicenza: sin bajas  
-• Favorito de las casas: Sampdoria @ 1.83  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 3.9: total +9.5 46% · Sampdoria +5.5 44% · Vicenza +4.5 36%  
-Tarjetas 2.3 - 2.7: total +4.5 54% · Sampdoria +2.5 39% · Vicenza +2.5 51%  
-Faltas 13.1 - 18.0: total +26.5 76% · Sampdoria +13.5 43% · Vicenza +13.5 84%  
-Tiros a puerta 5.2 - 3.0: total +9.5 32% · Sampdoria +5.5 42% · Vicenza +4.5 20%  
-🧩 Crear apuesta: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza + Menos de 2.5 tarjetas de Sampdoria → prob. 28%, cuota justa 3.63  
-
-## Sampdoria vs Vicenza — 12/12 · 19:30
-
-👀 candidata · 🇮🇹 Serie B · **Más de 8.5 córners** @ **1.52** (Unibet) · prob 58% vs casas 59% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.37 - 1.15)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 10% · 0-0 9% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Sampdoria ✅✅❌❌✅ | Vicenza ➖❌➖➖❌  
-• H2H: 2 desde 2011: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
-• Bajas: Sampdoria: 0 fuera, 4 duda; Vicenza: sin bajas  
-• Favorito de las casas: Sampdoria @ 1.83  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 3.9: total +9.5 46% · Sampdoria +5.5 44% · Vicenza +4.5 36%  
-Tarjetas 2.3 - 2.7: total +4.5 54% · Sampdoria +2.5 39% · Vicenza +2.5 51%  
-Faltas 13.1 - 18.0: total +26.5 76% · Sampdoria +13.5 43% · Vicenza +13.5 84%  
-Tiros a puerta 5.2 - 3.0: total +9.5 32% · Sampdoria +5.5 42% · Vicenza +4.5 20%  
-🧩 Crear apuesta: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza + Menos de 2.5 tarjetas de Sampdoria → prob. 28%, cuota justa 3.63  
-
-## Sampdoria vs Vicenza — 12/12 · 19:30
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 10.5 córners** @ **1.46** (Unibet) · prob 64% vs casas 61% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.37 - 1.15)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 10% · 0-0 9% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Sampdoria ✅✅❌❌✅ | Vicenza ➖❌➖➖❌  
-• H2H: 2 desde 2011: 0V-1E-1D · 1.5 goles/partido · +2.5 en 0%  
-• Bajas: Sampdoria: 0 fuera, 4 duda; Vicenza: sin bajas  
-• Favorito de las casas: Sampdoria @ 1.83  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 3.9: total +9.5 46% · Sampdoria +5.5 44% · Vicenza +4.5 36%  
-Tarjetas 2.3 - 2.7: total +4.5 54% · Sampdoria +2.5 39% · Vicenza +2.5 51%  
-Faltas 13.1 - 18.0: total +26.5 76% · Sampdoria +13.5 43% · Vicenza +13.5 84%  
-Tiros a puerta 5.2 - 3.0: total +9.5 32% · Sampdoria +5.5 42% · Vicenza +4.5 20%  
-🧩 Crear apuesta: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 13.5 faltas de Vicenza + Menos de 4.5 tiros a puerta de Vicenza + Menos de 4.5 córners de Vicenza + Menos de 2.5 tarjetas de Sampdoria → prob. 28%, cuota justa 3.63  
+Actualizado 12/12/2026 19:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Metz vs Reims — 12/12 · 20:00
 
@@ -10128,6 +9935,7 @@ Faltas 11.0 - 9.3: total +21.5 38% · Werder Bremen +10.5 53% · Leverkusen +10.
 Tiros a puerta 5.4 - 5.1: total +10.5 48% · Werder Bremen +6.5 31% · Leverkusen +4.5 56%  
 🧩 Crear apuesta: Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen + Menos de 6.5 tiros a puerta de Werder Bremen → prob. 44%, cuota justa 2.25 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen + Menos de 6.5 tiros a puerta de Werder Bremen + Menos de 10.5 faltas de Leverkusen + Más de 2.5 goles → prob. 19%, cuota justa 5.13  
+🎯 No simulada (con cuota: Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen): cuota Unibet aprox. 1.57 (producto de piernas) · prob. 61% · ventaja -5%  
 
 ## Modena vs Catanzaro — 13/12 · 19:30
 
@@ -10135,6 +9943,312 @@ Tiros a puerta 5.4 - 5.1: total +10.5 48% · Werder Bremen +6.5 31% · Leverkuse
 
 - ❌ Valor: ventaja -1% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 1.12)  
+1 52% · X 27% · 2 21%  
+1X 79% · X2 48% · 12 73%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Modena ✅➖✅✅❌ | Catanzaro ✅✅✅➖✅  
+• H2H: 8 desde 2005: 3V-2E-3D · 2.9 goles/partido · +2.5 en 75%  
+• Bajas: Modena: 0 fuera, 2 duda; Catanzaro: sin bajas  
+• Favorito de las casas: Modena @ 1.49  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.3: total +9.5 46% · Modena +5.5 53% · Catanzaro +4.5 25%  
+Tarjetas 2.0 - 2.7: total +4.5 49% · Modena +2.5 32% · Catanzaro +2.5 50%  
+Faltas 14.1 - 13.1: total +26.5 53% · Modena +13.5 53% · Catanzaro +13.5 44%  
+Tiros a puerta 5.9 - 3.1: total +9.5 42% · Modena +5.5 52% · Catanzaro +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Catanzaro + Menos de 4.5 córners de Catanzaro + Menos de 2.5 tarjetas de Modena → prob. 42%, cuota justa 2.40 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Catanzaro + Menos de 4.5 córners de Catanzaro + Menos de 2.5 tarjetas de Modena + Menos de 13.5 faltas de Catanzaro → prob. 24%, cuota justa 4.24  
+
+## Werder Bremen vs Leverkusen — 13/12 · 19:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 7.5 córners** @ **1.19** (Unibet) · prob 74% vs casas 77% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 2.07)  
+1 24% · X 25% · 2 51%  
+1X 49% · X2 76% · 12 75%  
++1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 65%  
+Marcadores: 1-1 10% · 1-2 9% · 0-2 7% · 1-3 7%  
+🔎 **Claves**  
+• Forma: Werder Bremen ✅❌✅➖❌ | Leverkusen ❌✅✅✅✅  
+• H2H: 40 desde 2005: 11V-16E-13D · 3.0 goles/partido · +2.5 en 55%  
+• Bajas: Werder Bremen: 3 fuera, 5 duda (Felix Agu, Keke Topp, Jens Stage); Leverkusen: 1 fuera, 5 duda (Facundo Medina)  
+• Favorito de las casas: Leverkusen @ 1.83  
+📐 **Estadísticas esperadas**  
+Córners 4.3 - 5.2: total +10.5 36% · Werder Bremen +6.5 18% · Leverkusen +4.5 56%  
+Tarjetas 2.3 - 1.8: total +3.5 57% · Werder Bremen +2.5 40% · Leverkusen +2.5 27%  
+Faltas 11.0 - 9.3: total +21.5 38% · Werder Bremen +10.5 53% · Leverkusen +10.5 33%  
+Tiros a puerta 5.4 - 5.1: total +10.5 48% · Werder Bremen +6.5 31% · Leverkusen +4.5 56%  
+🧩 Crear apuesta: Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen + Menos de 6.5 tiros a puerta de Werder Bremen → prob. 44%, cuota justa 2.25 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen + Menos de 6.5 tiros a puerta de Werder Bremen + Menos de 10.5 faltas de Leverkusen + Más de 2.5 goles → prob. 19%, cuota justa 5.13  
+🎯 No simulada (con cuota: Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen): cuota Unibet aprox. 1.57 (producto de piernas) · prob. 61% · ventaja -5%  
+
+## Werder Bremen vs Leverkusen — 13/12 · 19:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 9.5 córners** @ **2.18** (Unibet) · prob 47% vs casas 42% · ventaja +3%
+
+- ❌ Valor: ventaja +3% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 2.07)  
+1 24% · X 25% · 2 51%  
+1X 49% · X2 76% · 12 75%  
++1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 65%  
+Marcadores: 1-1 10% · 1-2 9% · 0-2 7% · 1-3 7%  
+🔎 **Claves**  
+• Forma: Werder Bremen ✅❌✅➖❌ | Leverkusen ❌✅✅✅✅  
+• H2H: 40 desde 2005: 11V-16E-13D · 3.0 goles/partido · +2.5 en 55%  
+• Bajas: Werder Bremen: 3 fuera, 5 duda (Felix Agu, Keke Topp, Jens Stage); Leverkusen: 1 fuera, 5 duda (Facundo Medina)  
+• Favorito de las casas: Leverkusen @ 1.83  
+📐 **Estadísticas esperadas**  
+Córners 4.3 - 5.2: total +10.5 36% · Werder Bremen +6.5 18% · Leverkusen +4.5 56%  
+Tarjetas 2.3 - 1.8: total +3.5 57% · Werder Bremen +2.5 40% · Leverkusen +2.5 27%  
+Faltas 11.0 - 9.3: total +21.5 38% · Werder Bremen +10.5 53% · Leverkusen +10.5 33%  
+Tiros a puerta 5.4 - 5.1: total +10.5 48% · Werder Bremen +6.5 31% · Leverkusen +4.5 56%  
+🧩 Crear apuesta: Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen + Menos de 6.5 tiros a puerta de Werder Bremen → prob. 44%, cuota justa 2.25 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen + Menos de 6.5 tiros a puerta de Werder Bremen + Menos de 10.5 faltas de Leverkusen + Más de 2.5 goles → prob. 19%, cuota justa 5.13  
+🎯 No simulada (con cuota: Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen): cuota Unibet aprox. 1.57 (producto de piernas) · prob. 61% · ventaja -5%  
+
+## Werder Bremen vs Leverkusen — 13/12 · 19:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 2.5 córners de Werder Bremen** @ **1.25** (Unibet) · prob 74% vs casas 73% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 2.07)  
+1 24% · X 25% · 2 51%  
+1X 49% · X2 76% · 12 75%  
++1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 65%  
+Marcadores: 1-1 10% · 1-2 9% · 0-2 7% · 1-3 7%  
+🔎 **Claves**  
+• Forma: Werder Bremen ✅❌✅➖❌ | Leverkusen ❌✅✅✅✅  
+• H2H: 40 desde 2005: 11V-16E-13D · 3.0 goles/partido · +2.5 en 55%  
+• Bajas: Werder Bremen: 3 fuera, 5 duda (Felix Agu, Keke Topp, Jens Stage); Leverkusen: 1 fuera, 5 duda (Facundo Medina)  
+• Favorito de las casas: Leverkusen @ 1.83  
+📐 **Estadísticas esperadas**  
+Córners 4.3 - 5.2: total +10.5 36% · Werder Bremen +6.5 18% · Leverkusen +4.5 56%  
+Tarjetas 2.3 - 1.8: total +3.5 57% · Werder Bremen +2.5 40% · Leverkusen +2.5 27%  
+Faltas 11.0 - 9.3: total +21.5 38% · Werder Bremen +10.5 53% · Leverkusen +10.5 33%  
+Tiros a puerta 5.4 - 5.1: total +10.5 48% · Werder Bremen +6.5 31% · Leverkusen +4.5 56%  
+🧩 Crear apuesta: Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen + Menos de 6.5 tiros a puerta de Werder Bremen → prob. 44%, cuota justa 2.25 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen + Menos de 6.5 tiros a puerta de Werder Bremen + Menos de 10.5 faltas de Leverkusen + Más de 2.5 goles → prob. 19%, cuota justa 5.13  
+🎯 No simulada (con cuota: Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen): cuota Unibet aprox. 1.57 (producto de piernas) · prob. 61% · ventaja -5%  
+
+## Werder Bremen vs Leverkusen — 13/12 · 19:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 6.5 córners de Werder Bremen** @ **1.16** (Unibet) · prob 81% vs casas 79% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 2.07)  
+1 24% · X 25% · 2 51%  
+1X 49% · X2 76% · 12 75%  
++1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 65%  
+Marcadores: 1-1 10% · 1-2 9% · 0-2 7% · 1-3 7%  
+🔎 **Claves**  
+• Forma: Werder Bremen ✅❌✅➖❌ | Leverkusen ❌✅✅✅✅  
+• H2H: 40 desde 2005: 11V-16E-13D · 3.0 goles/partido · +2.5 en 55%  
+• Bajas: Werder Bremen: 3 fuera, 5 duda (Felix Agu, Keke Topp, Jens Stage); Leverkusen: 1 fuera, 5 duda (Facundo Medina)  
+• Favorito de las casas: Leverkusen @ 1.83  
+📐 **Estadísticas esperadas**  
+Córners 4.3 - 5.2: total +10.5 36% · Werder Bremen +6.5 18% · Leverkusen +4.5 56%  
+Tarjetas 2.3 - 1.8: total +3.5 57% · Werder Bremen +2.5 40% · Leverkusen +2.5 27%  
+Faltas 11.0 - 9.3: total +21.5 38% · Werder Bremen +10.5 53% · Leverkusen +10.5 33%  
+Tiros a puerta 5.4 - 5.1: total +10.5 48% · Werder Bremen +6.5 31% · Leverkusen +4.5 56%  
+🧩 Crear apuesta: Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen + Menos de 6.5 tiros a puerta de Werder Bremen → prob. 44%, cuota justa 2.25 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen + Menos de 6.5 tiros a puerta de Werder Bremen + Menos de 10.5 faltas de Leverkusen + Más de 2.5 goles → prob. 19%, cuota justa 5.13  
+🎯 No simulada (con cuota: Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen): cuota Unibet aprox. 1.57 (producto de piernas) · prob. 61% · ventaja -5%  
+
+## Werder Bremen vs Leverkusen — 13/12 · 19:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 3.5 córners de Leverkusen** @ **1.18** (Unibet) · prob 74% vs casas 77% · ventaja -13%
+
+- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 2.07)  
+1 24% · X 25% · 2 51%  
+1X 49% · X2 76% · 12 75%  
++1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 65%  
+Marcadores: 1-1 10% · 1-2 9% · 0-2 7% · 1-3 7%  
+🔎 **Claves**  
+• Forma: Werder Bremen ✅❌✅➖❌ | Leverkusen ❌✅✅✅✅  
+• H2H: 40 desde 2005: 11V-16E-13D · 3.0 goles/partido · +2.5 en 55%  
+• Bajas: Werder Bremen: 3 fuera, 5 duda (Felix Agu, Keke Topp, Jens Stage); Leverkusen: 1 fuera, 5 duda (Facundo Medina)  
+• Favorito de las casas: Leverkusen @ 1.83  
+📐 **Estadísticas esperadas**  
+Córners 4.3 - 5.2: total +10.5 36% · Werder Bremen +6.5 18% · Leverkusen +4.5 56%  
+Tarjetas 2.3 - 1.8: total +3.5 57% · Werder Bremen +2.5 40% · Leverkusen +2.5 27%  
+Faltas 11.0 - 9.3: total +21.5 38% · Werder Bremen +10.5 53% · Leverkusen +10.5 33%  
+Tiros a puerta 5.4 - 5.1: total +10.5 48% · Werder Bremen +6.5 31% · Leverkusen +4.5 56%  
+🧩 Crear apuesta: Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen + Menos de 6.5 tiros a puerta de Werder Bremen → prob. 44%, cuota justa 2.25 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen + Menos de 6.5 tiros a puerta de Werder Bremen + Menos de 10.5 faltas de Leverkusen + Más de 2.5 goles → prob. 19%, cuota justa 5.13  
+🎯 No simulada (con cuota: Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen): cuota Unibet aprox. 1.57 (producto de piernas) · prob. 61% · ventaja -5%  
+
+## Werder Bremen vs Leverkusen — 13/12 · 19:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 4.5 córners de Leverkusen** @ **2.65** (Unibet) · prob 39% vs casas 35% · ventaja +4%
+
+- ❌ Valor: ventaja +4% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 2.07)  
+1 24% · X 25% · 2 51%  
+1X 49% · X2 76% · 12 75%  
++1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 65%  
+Marcadores: 1-1 10% · 1-2 9% · 0-2 7% · 1-3 7%  
+🔎 **Claves**  
+• Forma: Werder Bremen ✅❌✅➖❌ | Leverkusen ❌✅✅✅✅  
+• H2H: 40 desde 2005: 11V-16E-13D · 3.0 goles/partido · +2.5 en 55%  
+• Bajas: Werder Bremen: 3 fuera, 5 duda (Felix Agu, Keke Topp, Jens Stage); Leverkusen: 1 fuera, 5 duda (Facundo Medina)  
+• Favorito de las casas: Leverkusen @ 1.83  
+📐 **Estadísticas esperadas**  
+Córners 4.3 - 5.2: total +10.5 36% · Werder Bremen +6.5 18% · Leverkusen +4.5 56%  
+Tarjetas 2.3 - 1.8: total +3.5 57% · Werder Bremen +2.5 40% · Leverkusen +2.5 27%  
+Faltas 11.0 - 9.3: total +21.5 38% · Werder Bremen +10.5 53% · Leverkusen +10.5 33%  
+Tiros a puerta 5.4 - 5.1: total +10.5 48% · Werder Bremen +6.5 31% · Leverkusen +4.5 56%  
+🧩 Crear apuesta: Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen + Menos de 6.5 tiros a puerta de Werder Bremen → prob. 44%, cuota justa 2.25 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen + Menos de 6.5 tiros a puerta de Werder Bremen + Menos de 10.5 faltas de Leverkusen + Más de 2.5 goles → prob. 19%, cuota justa 5.13  
+🎯 No simulada (con cuota: Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen): cuota Unibet aprox. 1.57 (producto de piernas) · prob. 61% · ventaja -5%  
+
+## Modena vs Catanzaro — 13/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Más de 8.5 córners** @ **1.50** (Unibet) · prob 59% vs casas 60% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 1.12)  
+1 52% · X 27% · 2 21%  
+1X 79% · X2 48% · 12 73%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Modena ✅➖✅✅❌ | Catanzaro ✅✅✅➖✅  
+• H2H: 8 desde 2005: 3V-2E-3D · 2.9 goles/partido · +2.5 en 75%  
+• Bajas: Modena: 0 fuera, 2 duda; Catanzaro: sin bajas  
+• Favorito de las casas: Modena @ 1.49  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.3: total +9.5 46% · Modena +5.5 53% · Catanzaro +4.5 25%  
+Tarjetas 2.0 - 2.7: total +4.5 49% · Modena +2.5 32% · Catanzaro +2.5 50%  
+Faltas 14.1 - 13.1: total +26.5 53% · Modena +13.5 53% · Catanzaro +13.5 44%  
+Tiros a puerta 5.9 - 3.1: total +9.5 42% · Modena +5.5 52% · Catanzaro +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Catanzaro + Menos de 4.5 córners de Catanzaro + Menos de 2.5 tarjetas de Modena → prob. 42%, cuota justa 2.40 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Catanzaro + Menos de 4.5 córners de Catanzaro + Menos de 2.5 tarjetas de Modena + Menos de 13.5 faltas de Catanzaro → prob. 24%, cuota justa 4.24  
+
+## Modena vs Catanzaro — 13/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 10.5 córners** @ **1.49** (Unibet) · prob 63% vs casas 60% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 1.12)  
+1 52% · X 27% · 2 21%  
+1X 79% · X2 48% · 12 73%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Modena ✅➖✅✅❌ | Catanzaro ✅✅✅➖✅  
+• H2H: 8 desde 2005: 3V-2E-3D · 2.9 goles/partido · +2.5 en 75%  
+• Bajas: Modena: 0 fuera, 2 duda; Catanzaro: sin bajas  
+• Favorito de las casas: Modena @ 1.49  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.3: total +9.5 46% · Modena +5.5 53% · Catanzaro +4.5 25%  
+Tarjetas 2.0 - 2.7: total +4.5 49% · Modena +2.5 32% · Catanzaro +2.5 50%  
+Faltas 14.1 - 13.1: total +26.5 53% · Modena +13.5 53% · Catanzaro +13.5 44%  
+Tiros a puerta 5.9 - 3.1: total +9.5 42% · Modena +5.5 52% · Catanzaro +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Catanzaro + Menos de 4.5 córners de Catanzaro + Menos de 2.5 tarjetas de Modena → prob. 42%, cuota justa 2.40 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Catanzaro + Menos de 4.5 córners de Catanzaro + Menos de 2.5 tarjetas de Modena + Menos de 13.5 faltas de Catanzaro → prob. 24%, cuota justa 4.24  
+
+## Modena vs Catanzaro — 13/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Más de 5.5 córners de Modena** @ **1.75** (Unibet) · prob 52% vs casas 51% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 1.12)  
+1 52% · X 27% · 2 21%  
+1X 79% · X2 48% · 12 73%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Modena ✅➖✅✅❌ | Catanzaro ✅✅✅➖✅  
+• H2H: 8 desde 2005: 3V-2E-3D · 2.9 goles/partido · +2.5 en 75%  
+• Bajas: Modena: 0 fuera, 2 duda; Catanzaro: sin bajas  
+• Favorito de las casas: Modena @ 1.49  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.3: total +9.5 46% · Modena +5.5 53% · Catanzaro +4.5 25%  
+Tarjetas 2.0 - 2.7: total +4.5 49% · Modena +2.5 32% · Catanzaro +2.5 50%  
+Faltas 14.1 - 13.1: total +26.5 53% · Modena +13.5 53% · Catanzaro +13.5 44%  
+Tiros a puerta 5.9 - 3.1: total +9.5 42% · Modena +5.5 52% · Catanzaro +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Catanzaro + Menos de 4.5 córners de Catanzaro + Menos de 2.5 tarjetas de Modena → prob. 42%, cuota justa 2.40 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Catanzaro + Menos de 4.5 córners de Catanzaro + Menos de 2.5 tarjetas de Modena + Menos de 13.5 faltas de Catanzaro → prob. 24%, cuota justa 4.24  
+
+## Modena vs Catanzaro — 13/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 6.5 córners de Modena** @ **1.50** (Unibet) · prob 60% vs casas 60% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 1.12)  
+1 52% · X 27% · 2 21%  
+1X 79% · X2 48% · 12 73%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Modena ✅➖✅✅❌ | Catanzaro ✅✅✅➖✅  
+• H2H: 8 desde 2005: 3V-2E-3D · 2.9 goles/partido · +2.5 en 75%  
+• Bajas: Modena: 0 fuera, 2 duda; Catanzaro: sin bajas  
+• Favorito de las casas: Modena @ 1.49  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.3: total +9.5 46% · Modena +5.5 53% · Catanzaro +4.5 25%  
+Tarjetas 2.0 - 2.7: total +4.5 49% · Modena +2.5 32% · Catanzaro +2.5 50%  
+Faltas 14.1 - 13.1: total +26.5 53% · Modena +13.5 53% · Catanzaro +13.5 44%  
+Tiros a puerta 5.9 - 3.1: total +9.5 42% · Modena +5.5 52% · Catanzaro +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Catanzaro + Menos de 4.5 córners de Catanzaro + Menos de 2.5 tarjetas de Modena → prob. 42%, cuota justa 2.40 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Catanzaro + Menos de 4.5 córners de Catanzaro + Menos de 2.5 tarjetas de Modena + Menos de 13.5 faltas de Catanzaro → prob. 24%, cuota justa 4.24  
+
+## Modena vs Catanzaro — 13/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Más de 3.5 córners de Catanzaro** @ **1.85** (Unibet) · prob 45% vs casas 48% · ventaja -18%
+
+- ❌ Valor: ventaja -18% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 1.12)  
+1 52% · X 27% · 2 21%  
+1X 79% · X2 48% · 12 73%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Modena ✅➖✅✅❌ | Catanzaro ✅✅✅➖✅  
+• H2H: 8 desde 2005: 3V-2E-3D · 2.9 goles/partido · +2.5 en 75%  
+• Bajas: Modena: 0 fuera, 2 duda; Catanzaro: sin bajas  
+• Favorito de las casas: Modena @ 1.49  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.3: total +9.5 46% · Modena +5.5 53% · Catanzaro +4.5 25%  
+Tarjetas 2.0 - 2.7: total +4.5 49% · Modena +2.5 32% · Catanzaro +2.5 50%  
+Faltas 14.1 - 13.1: total +26.5 53% · Modena +13.5 53% · Catanzaro +13.5 44%  
+Tiros a puerta 5.9 - 3.1: total +9.5 42% · Modena +5.5 52% · Catanzaro +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Catanzaro + Menos de 4.5 córners de Catanzaro + Menos de 2.5 tarjetas de Modena → prob. 42%, cuota justa 2.40 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Catanzaro + Menos de 4.5 córners de Catanzaro + Menos de 2.5 tarjetas de Modena + Menos de 13.5 faltas de Catanzaro → prob. 24%, cuota justa 4.24  
+
+## Modena vs Catanzaro — 13/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 3.5 córners de Catanzaro** @ **1.74** (Unibet) · prob 55% vs casas 52% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.51 - 1.12)  
 1 52% · X 27% · 2 21%  
