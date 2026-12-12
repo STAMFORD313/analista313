@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 12/12/2026 11:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 12/12/2026 12:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Braunschweig vs Karlsruhe — 12/12 · 13:00
 
@@ -11518,6 +11518,163 @@ Faltas 9.7 - 7.7: total +21.5 18% · PSV Eindhoven +10.5 38% · Telstar +11.5 10
 Tiros a puerta 9.3 - 3.4: total +10.5 70% · PSV Eindhoven +5.5 86% · Telstar +5.5 15%  
 🧩 Crear apuesta: Menos de 11.5 faltas de Telstar + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 5.5 córners de PSV Eindhoven → prob. 64%, cuota justa 1.57 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 11.5 faltas de Telstar + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 5.5 córners de PSV Eindhoven + Menos de 2.5 tarjetas de Telstar + Más de 2.5 goles → prob. 36%, cuota justa 2.81  
+🎯 No simulada (con cuota: Más de 5.5 córners de PSV Eindhoven + Más de 2.5 goles): cuota Unibet aprox. 1.36 (producto de piernas) · prob. 54% · ventaja -27%  
+
+## PSV Eindhoven vs Telstar — 13/12 · 12:15
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 5.5 córners de PSV Eindhoven** @ **1.16** (Unibet) · prob 80% vs casas 80% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.70 - 0.81)  
+1 82% · X 13% · 2 6%  
+1X 94% · X2 18% · 12 87%  
++1.5 87% · +2.5 68% · +3.5 47% · Ambos marcan 52%  
+Marcadores: 2-0 11% · 3-0 10% · 2-1 9% · 3-1 8%  
+🔎 **Claves**  
+• Forma: PSV Eindhoven ✅✅✅✅✅ | Telstar ✅➖❌❌➖  
+• H2H: 2 desde 2025: 0V-0E-2D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: PSV Eindhoven: 1 fuera, 5 duda (Jerdy Schouten); Telstar: 0 fuera, 2 duda  
+• Favorito de las casas: PSV Eindhoven @ 1.14  
+📐 **Estadísticas esperadas**  
+Córners 9.0 - 3.2: total +10.5 65% · PSV Eindhoven +5.5 80% · Telstar +4.5 23%  
+Tarjetas 1.1 - 1.6: total +3.5 30% · PSV Eindhoven +1.5 32% · Telstar +2.5 23%  
+Faltas 9.7 - 7.7: total +21.5 18% · PSV Eindhoven +10.5 38% · Telstar +11.5 10%  
+Tiros a puerta 9.3 - 3.4: total +10.5 70% · PSV Eindhoven +5.5 86% · Telstar +5.5 15%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Telstar + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 5.5 córners de PSV Eindhoven → prob. 64%, cuota justa 1.57 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Telstar + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 5.5 córners de PSV Eindhoven + Menos de 2.5 tarjetas de Telstar + Más de 2.5 goles → prob. 36%, cuota justa 2.81  
+🎯 No simulada (con cuota: Más de 5.5 córners de PSV Eindhoven + Más de 2.5 goles): cuota Unibet aprox. 1.36 (producto de piernas) · prob. 54% · ventaja -27%  
+
+## PSV Eindhoven vs Telstar — 13/12 · 12:15
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 7.5 córners de PSV Eindhoven** @ **2.43** (Unibet) · prob 39% vs casas 38% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.70 - 0.81)  
+1 82% · X 13% · 2 6%  
+1X 94% · X2 18% · 12 87%  
++1.5 87% · +2.5 68% · +3.5 47% · Ambos marcan 52%  
+Marcadores: 2-0 11% · 3-0 10% · 2-1 9% · 3-1 8%  
+🔎 **Claves**  
+• Forma: PSV Eindhoven ✅✅✅✅✅ | Telstar ✅➖❌❌➖  
+• H2H: 2 desde 2025: 0V-0E-2D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: PSV Eindhoven: 1 fuera, 5 duda (Jerdy Schouten); Telstar: 0 fuera, 2 duda  
+• Favorito de las casas: PSV Eindhoven @ 1.14  
+📐 **Estadísticas esperadas**  
+Córners 9.0 - 3.2: total +10.5 65% · PSV Eindhoven +5.5 80% · Telstar +4.5 23%  
+Tarjetas 1.1 - 1.6: total +3.5 30% · PSV Eindhoven +1.5 32% · Telstar +2.5 23%  
+Faltas 9.7 - 7.7: total +21.5 18% · PSV Eindhoven +10.5 38% · Telstar +11.5 10%  
+Tiros a puerta 9.3 - 3.4: total +10.5 70% · PSV Eindhoven +5.5 86% · Telstar +5.5 15%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Telstar + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 5.5 córners de PSV Eindhoven → prob. 64%, cuota justa 1.57 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Telstar + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 5.5 córners de PSV Eindhoven + Menos de 2.5 tarjetas de Telstar + Más de 2.5 goles → prob. 36%, cuota justa 2.81  
+🎯 No simulada (con cuota: Más de 5.5 córners de PSV Eindhoven + Más de 2.5 goles): cuota Unibet aprox. 1.36 (producto de piernas) · prob. 54% · ventaja -27%  
+
+## PSV Eindhoven vs Telstar — 13/12 · 12:15
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 4.5 córners de Telstar** @ **1.12** (Unibet) · prob 79% vs casas 81% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.70 - 0.81)  
+1 82% · X 13% · 2 6%  
+1X 94% · X2 18% · 12 87%  
++1.5 87% · +2.5 68% · +3.5 47% · Ambos marcan 52%  
+Marcadores: 2-0 11% · 3-0 10% · 2-1 9% · 3-1 8%  
+🔎 **Claves**  
+• Forma: PSV Eindhoven ✅✅✅✅✅ | Telstar ✅➖❌❌➖  
+• H2H: 2 desde 2025: 0V-0E-2D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: PSV Eindhoven: 1 fuera, 5 duda (Jerdy Schouten); Telstar: 0 fuera, 2 duda  
+• Favorito de las casas: PSV Eindhoven @ 1.14  
+📐 **Estadísticas esperadas**  
+Córners 9.0 - 3.2: total +10.5 65% · PSV Eindhoven +5.5 80% · Telstar +4.5 23%  
+Tarjetas 1.1 - 1.6: total +3.5 30% · PSV Eindhoven +1.5 32% · Telstar +2.5 23%  
+Faltas 9.7 - 7.7: total +21.5 18% · PSV Eindhoven +10.5 38% · Telstar +11.5 10%  
+Tiros a puerta 9.3 - 3.4: total +10.5 70% · PSV Eindhoven +5.5 86% · Telstar +5.5 15%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Telstar + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 5.5 córners de PSV Eindhoven → prob. 64%, cuota justa 1.57 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Telstar + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 5.5 córners de PSV Eindhoven + Menos de 2.5 tarjetas de Telstar + Más de 2.5 goles → prob. 36%, cuota justa 2.81  
+🎯 No simulada (con cuota: Más de 5.5 córners de PSV Eindhoven + Más de 2.5 goles): cuota Unibet aprox. 1.36 (producto de piernas) · prob. 54% · ventaja -27%  
+
+## PSV Eindhoven vs Telstar — 13/12 · 12:15
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 3.5 córners de Telstar** @ **3.00** (Unibet) · prob 34% vs casas 31% · ventaja +3%
+
+- ❌ Valor: ventaja +3% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.70 - 0.81)  
+1 82% · X 13% · 2 6%  
+1X 94% · X2 18% · 12 87%  
++1.5 87% · +2.5 68% · +3.5 47% · Ambos marcan 52%  
+Marcadores: 2-0 11% · 3-0 10% · 2-1 9% · 3-1 8%  
+🔎 **Claves**  
+• Forma: PSV Eindhoven ✅✅✅✅✅ | Telstar ✅➖❌❌➖  
+• H2H: 2 desde 2025: 0V-0E-2D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: PSV Eindhoven: 1 fuera, 5 duda (Jerdy Schouten); Telstar: 0 fuera, 2 duda  
+• Favorito de las casas: PSV Eindhoven @ 1.14  
+📐 **Estadísticas esperadas**  
+Córners 9.0 - 3.2: total +10.5 65% · PSV Eindhoven +5.5 80% · Telstar +4.5 23%  
+Tarjetas 1.1 - 1.6: total +3.5 30% · PSV Eindhoven +1.5 32% · Telstar +2.5 23%  
+Faltas 9.7 - 7.7: total +21.5 18% · PSV Eindhoven +10.5 38% · Telstar +11.5 10%  
+Tiros a puerta 9.3 - 3.4: total +10.5 70% · PSV Eindhoven +5.5 86% · Telstar +5.5 15%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Telstar + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 5.5 córners de PSV Eindhoven → prob. 64%, cuota justa 1.57 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Telstar + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 5.5 córners de PSV Eindhoven + Menos de 2.5 tarjetas de Telstar + Más de 2.5 goles → prob. 36%, cuota justa 2.81  
+🎯 No simulada (con cuota: Más de 5.5 córners de PSV Eindhoven + Más de 2.5 goles): cuota Unibet aprox. 1.36 (producto de piernas) · prob. 54% · ventaja -27%  
+
+## PSV Eindhoven vs Telstar — 13/12 · 12:15
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 10.5 córners** @ **1.55** (Unibet) · prob 62% vs casas 60% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.70 - 0.81)  
+1 82% · X 13% · 2 6%  
+1X 94% · X2 18% · 12 87%  
++1.5 87% · +2.5 68% · +3.5 47% · Ambos marcan 52%  
+Marcadores: 2-0 11% · 3-0 10% · 2-1 9% · 3-1 8%  
+🔎 **Claves**  
+• Forma: PSV Eindhoven ✅✅✅✅✅ | Telstar ✅➖❌❌➖  
+• H2H: 2 desde 2025: 0V-0E-2D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: PSV Eindhoven: 1 fuera, 5 duda (Jerdy Schouten); Telstar: 0 fuera, 2 duda  
+• Favorito de las casas: PSV Eindhoven @ 1.14  
+📐 **Estadísticas esperadas**  
+Córners 9.0 - 3.2: total +10.5 65% · PSV Eindhoven +5.5 80% · Telstar +4.5 23%  
+Tarjetas 1.1 - 1.6: total +3.5 30% · PSV Eindhoven +1.5 32% · Telstar +2.5 23%  
+Faltas 9.7 - 7.7: total +21.5 18% · PSV Eindhoven +10.5 38% · Telstar +11.5 10%  
+Tiros a puerta 9.3 - 3.4: total +10.5 70% · PSV Eindhoven +5.5 86% · Telstar +5.5 15%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Telstar + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 5.5 córners de PSV Eindhoven → prob. 64%, cuota justa 1.57 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Telstar + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 5.5 córners de PSV Eindhoven + Menos de 2.5 tarjetas de Telstar + Más de 2.5 goles → prob. 36%, cuota justa 2.81  
+🎯 No simulada (con cuota: Más de 5.5 córners de PSV Eindhoven + Más de 2.5 goles): cuota Unibet aprox. 1.36 (producto de piernas) · prob. 54% · ventaja -27%  
+
+## PSV Eindhoven vs Telstar — 13/12 · 12:15
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 14.5 córners** @ **1.24** (Unibet) · prob 74% vs casas 74% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.70 - 0.81)  
+1 82% · X 13% · 2 6%  
+1X 94% · X2 18% · 12 87%  
++1.5 87% · +2.5 68% · +3.5 47% · Ambos marcan 52%  
+Marcadores: 2-0 11% · 3-0 10% · 2-1 9% · 3-1 8%  
+🔎 **Claves**  
+• Forma: PSV Eindhoven ✅✅✅✅✅ | Telstar ✅➖❌❌➖  
+• H2H: 2 desde 2025: 0V-0E-2D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: PSV Eindhoven: 1 fuera, 5 duda (Jerdy Schouten); Telstar: 0 fuera, 2 duda  
+• Favorito de las casas: PSV Eindhoven @ 1.14  
+📐 **Estadísticas esperadas**  
+Córners 9.0 - 3.2: total +10.5 65% · PSV Eindhoven +5.5 80% · Telstar +4.5 23%  
+Tarjetas 1.1 - 1.6: total +3.5 30% · PSV Eindhoven +1.5 32% · Telstar +2.5 23%  
+Faltas 9.7 - 7.7: total +21.5 18% · PSV Eindhoven +10.5 38% · Telstar +11.5 10%  
+Tiros a puerta 9.3 - 3.4: total +10.5 70% · PSV Eindhoven +5.5 86% · Telstar +5.5 15%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Telstar + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 5.5 córners de PSV Eindhoven → prob. 64%, cuota justa 1.57 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Telstar + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 5.5 córners de PSV Eindhoven + Menos de 2.5 tarjetas de Telstar + Más de 2.5 goles → prob. 36%, cuota justa 2.81  
+🎯 No simulada (con cuota: Más de 5.5 córners de PSV Eindhoven + Más de 2.5 goles): cuota Unibet aprox. 1.36 (producto de piernas) · prob. 54% · ventaja -27%  
 
 ## Lazio vs Roma — 13/12 · 12:30
 
