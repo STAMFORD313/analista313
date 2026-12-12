@@ -1,5 +1,5 @@
 # ⚾ MLB · apuestas de valor
 
-Actualizado 12/12/2026 02:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 12/12/2026 02:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 _No hay apuestas de valor próximas en este deporte ahora mismo._
