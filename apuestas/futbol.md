@@ -1,238 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 12/12/2026 20:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Zwolle vs Excelsior — 12/12 · 21:00
-
-👀 candidata · 🇳🇱 Eredivisie · **Gana Zwolle** @ **2.50** (Bet365) · prob 41% vs casas 41% · ventaja +2%
-
-- ❌ Valor: ventaja +2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.50 - 1.44)  
-1 48% · X 26% · 2 26%  
-1X 74% · X2 52% · 12 74%  
-+1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 60%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Zwolle ✅➖✅➖➖ | Excelsior ❌❌❌✅✅  
-• H2H: 14 desde 2014: 8V-5E-1D · 3.1 goles/partido · +2.5 en 57%  
-• Bajas: Zwolle: 0 fuera, 2 duda; Excelsior: 0 fuera, 2 duda  
-• Favorito de las casas: Zwolle @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.6: total +10.5 48% · Zwolle +5.5 51% · Excelsior +4.5 47%  
-Tarjetas 1.4 - 1.6: total +3.5 35% · Zwolle +1.5 40% · Excelsior +2.5 22%  
-Faltas 9.6 - 12.6: total +21.5 54% · Zwolle +10.5 37% · Excelsior +11.5 59%  
-Tiros a puerta 5.1 - 4.2: total +10.5 33% · Zwolle +5.5 40% · Excelsior +5.5 25%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle → prob. 36%, cuota justa 2.74 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle + Más de 2.5 goles → prob. 18%, cuota justa 5.43  
-🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Excelsior + Más de 2.5 goles): cuota Unibet aprox. 2.15 (producto de piernas) · prob. 38% · ventaja -18%  
-
-## Betis vs Santander — 12/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Gana Betis** @ **1.44** (Sky Bet) · prob 68% vs casas 68% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.47 - 1.14)  
-1 63% · X 21% · 2 16%  
-1X 84% · X2 37% · 12 79%  
-+1.5 88% · +2.5 70% · +3.5 49% · Ambos marcan 63%  
-Marcadores: 2-1 9% · 2-0 8% · 1-1 8% · 3-1 8%  
-🔎 **Claves**  
-• Forma: Betis ✅✅➖❌✅ | Santander ❌✅✅✅❌  
-• H2H: 12 desde 2005: 6V-4E-2D · 2.7 goles/partido · +2.5 en 33%  
-• Bajas: Betis: 1 fuera, 1 duda (Facundo Bernal); Santander: 2 fuera, 2 duda (Pablo Ramon, Maguette Gueye)  
-• Favorito de las casas: Betis @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 7.1 - 3.6: total +10.5 50% · Betis +5.5 65% · Santander +4.5 30%  
-Tarjetas 2.1 - 2.6: total +4.5 50% · Betis +2.5 36% · Santander +2.5 49%  
-Faltas 11.4 - 11.4: total +25.5 29% · Betis +12.5 36% · Santander +12.5 36%  
-Tiros a puerta 7.0 - 3.8: total +9.5 61% · Betis +5.5 66% · Santander +4.5 33%  
-🧩 Crear apuesta: Menos de 25.5 faltas + Menos de 4.5 córners de Santander + Más de 2.5 goles → prob. 35%, cuota justa 2.89 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 25.5 faltas + Menos de 4.5 córners de Santander + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Santander + Menos de 2.5 tarjetas de Betis → prob. 16%, cuota justa 6.37  
-
-## Las Palmas vs Celta B — 12/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Gana Las Palmas** @ **1.60** (Bwin) · prob 60% vs casas 60% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.81 - 0.84)  
-1 57% · X 25% · 2 17%  
-1X 83% · X2 43% · 12 75%  
-+1.5 75% · +2.5 49% · +3.5 28% · Ambos marcan 48%  
-Marcadores: 1-0 12% · 2-0 12% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Las Palmas ✅❌✅✅❌ | Celta B ❌❌➖➖❌  
-• H2H: sin precedentes  
-• Bajas: Las Palmas: sin bajas; Celta B: sin bajas  
-• Favorito de las casas: Las Palmas @ 1.60  
-📐 **Estadísticas esperadas**  
-Córners 6.0 - 3.6: total +9.5 49% · Las Palmas +5.5 52% · Celta B +4.5 31%  
-Tarjetas 2.4 - 3.1: total +6.5 31% · Las Palmas +2.5 42% · Celta B +3.5 37%  
-Faltas 12.2 - 14.6: total +27.5 43% · Las Palmas +14.5 25% · Celta B +13.5 58%  
-Tiros a puerta 5.7 - 3.3: total +8.5 53% · Las Palmas +5.5 49% · Celta B +3.5 40%  
-🧩 Crear apuesta: Menos de 14.5 faltas de Las Palmas + Menos de 4.5 córners de Celta B + Menos de 6.5 tarjetas → prob. 37%, cuota justa 2.72 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 14.5 faltas de Las Palmas + Menos de 4.5 córners de Celta B + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Celta B → prob. 23%, cuota justa 4.31  
-
-## Zwolle vs Excelsior — 12/12 · 21:00
-
-👀 candidata · 🇳🇱 Eredivisie · **Más de 6.5 córners de Zwolle** @ **3.00** (Unibet) · prob 34% vs casas 31% · ventaja +3%
-
-- ❌ Valor: ventaja +3% (mín. 8% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.50 - 1.44)  
-1 48% · X 26% · 2 26%  
-1X 74% · X2 52% · 12 74%  
-+1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 60%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Zwolle ✅➖✅➖➖ | Excelsior ❌❌❌✅✅  
-• H2H: 14 desde 2014: 8V-5E-1D · 3.1 goles/partido · +2.5 en 57%  
-• Bajas: Zwolle: 0 fuera, 2 duda; Excelsior: 0 fuera, 2 duda  
-• Favorito de las casas: Zwolle @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.6: total +10.5 48% · Zwolle +5.5 51% · Excelsior +4.5 47%  
-Tarjetas 1.4 - 1.6: total +3.5 35% · Zwolle +1.5 40% · Excelsior +2.5 22%  
-Faltas 9.6 - 12.6: total +21.5 54% · Zwolle +10.5 37% · Excelsior +11.5 59%  
-Tiros a puerta 5.1 - 4.2: total +10.5 33% · Zwolle +5.5 40% · Excelsior +5.5 25%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle → prob. 36%, cuota justa 2.74 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle + Más de 2.5 goles → prob. 18%, cuota justa 5.43  
-🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Excelsior + Más de 2.5 goles): cuota Unibet aprox. 2.15 (producto de piernas) · prob. 38% · ventaja -18%  
-
-## Zwolle vs Excelsior — 12/12 · 21:00
-
-👀 candidata · 🇳🇱 Eredivisie · **Menos de 7.5 córners de Zwolle** @ **1.17** (Unibet) · prob 75% vs casas 78% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.50 - 1.44)  
-1 48% · X 26% · 2 26%  
-1X 74% · X2 52% · 12 74%  
-+1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 60%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Zwolle ✅➖✅➖➖ | Excelsior ❌❌❌✅✅  
-• H2H: 14 desde 2014: 8V-5E-1D · 3.1 goles/partido · +2.5 en 57%  
-• Bajas: Zwolle: 0 fuera, 2 duda; Excelsior: 0 fuera, 2 duda  
-• Favorito de las casas: Zwolle @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.6: total +10.5 48% · Zwolle +5.5 51% · Excelsior +4.5 47%  
-Tarjetas 1.4 - 1.6: total +3.5 35% · Zwolle +1.5 40% · Excelsior +2.5 22%  
-Faltas 9.6 - 12.6: total +21.5 54% · Zwolle +10.5 37% · Excelsior +11.5 59%  
-Tiros a puerta 5.1 - 4.2: total +10.5 33% · Zwolle +5.5 40% · Excelsior +5.5 25%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle → prob. 36%, cuota justa 2.74 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle + Más de 2.5 goles → prob. 18%, cuota justa 5.43  
-🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Excelsior + Más de 2.5 goles): cuota Unibet aprox. 2.15 (producto de piernas) · prob. 38% · ventaja -18%  
-
-## Zwolle vs Excelsior — 12/12 · 21:00
-
-👀 candidata · 🇳🇱 Eredivisie · **Más de 11.5 córners** @ **3.00** (Unibet) · prob 34% vs casas 31% · ventaja +2%
-
-- ❌ Valor: ventaja +2% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.50 - 1.44)  
-1 48% · X 26% · 2 26%  
-1X 74% · X2 52% · 12 74%  
-+1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 60%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Zwolle ✅➖✅➖➖ | Excelsior ❌❌❌✅✅  
-• H2H: 14 desde 2014: 8V-5E-1D · 3.1 goles/partido · +2.5 en 57%  
-• Bajas: Zwolle: 0 fuera, 2 duda; Excelsior: 0 fuera, 2 duda  
-• Favorito de las casas: Zwolle @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.6: total +10.5 48% · Zwolle +5.5 51% · Excelsior +4.5 47%  
-Tarjetas 1.4 - 1.6: total +3.5 35% · Zwolle +1.5 40% · Excelsior +2.5 22%  
-Faltas 9.6 - 12.6: total +21.5 54% · Zwolle +10.5 37% · Excelsior +11.5 59%  
-Tiros a puerta 5.1 - 4.2: total +10.5 33% · Zwolle +5.5 40% · Excelsior +5.5 25%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle → prob. 36%, cuota justa 2.74 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle + Más de 2.5 goles → prob. 18%, cuota justa 5.43  
-🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Excelsior + Más de 2.5 goles): cuota Unibet aprox. 2.15 (producto de piernas) · prob. 38% · ventaja -18%  
-
-## Zwolle vs Excelsior — 12/12 · 21:00
-
-👀 candidata · 🇳🇱 Eredivisie · **Menos de 12.5 córners** @ **1.19** (Unibet) · prob 75% vs casas 77% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.50 - 1.44)  
-1 48% · X 26% · 2 26%  
-1X 74% · X2 52% · 12 74%  
-+1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 60%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Zwolle ✅➖✅➖➖ | Excelsior ❌❌❌✅✅  
-• H2H: 14 desde 2014: 8V-5E-1D · 3.1 goles/partido · +2.5 en 57%  
-• Bajas: Zwolle: 0 fuera, 2 duda; Excelsior: 0 fuera, 2 duda  
-• Favorito de las casas: Zwolle @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.6: total +10.5 48% · Zwolle +5.5 51% · Excelsior +4.5 47%  
-Tarjetas 1.4 - 1.6: total +3.5 35% · Zwolle +1.5 40% · Excelsior +2.5 22%  
-Faltas 9.6 - 12.6: total +21.5 54% · Zwolle +10.5 37% · Excelsior +11.5 59%  
-Tiros a puerta 5.1 - 4.2: total +10.5 33% · Zwolle +5.5 40% · Excelsior +5.5 25%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle → prob. 36%, cuota justa 2.74 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle + Más de 2.5 goles → prob. 18%, cuota justa 5.43  
-🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Excelsior + Más de 2.5 goles): cuota Unibet aprox. 2.15 (producto de piernas) · prob. 38% · ventaja -18%  
-
-## Zwolle vs Excelsior — 12/12 · 21:00
-
-👀 candidata · 🇳🇱 Eredivisie · **Más de 2.5 córners de Excelsior** @ **1.21** (Unibet) · prob 77% vs casas 76% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.50 - 1.44)  
-1 48% · X 26% · 2 26%  
-1X 74% · X2 52% · 12 74%  
-+1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 60%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Zwolle ✅➖✅➖➖ | Excelsior ❌❌❌✅✅  
-• H2H: 14 desde 2014: 8V-5E-1D · 3.1 goles/partido · +2.5 en 57%  
-• Bajas: Zwolle: 0 fuera, 2 duda; Excelsior: 0 fuera, 2 duda  
-• Favorito de las casas: Zwolle @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.6: total +10.5 48% · Zwolle +5.5 51% · Excelsior +4.5 47%  
-Tarjetas 1.4 - 1.6: total +3.5 35% · Zwolle +1.5 40% · Excelsior +2.5 22%  
-Faltas 9.6 - 12.6: total +21.5 54% · Zwolle +10.5 37% · Excelsior +11.5 59%  
-Tiros a puerta 5.1 - 4.2: total +10.5 33% · Zwolle +5.5 40% · Excelsior +5.5 25%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle → prob. 36%, cuota justa 2.74 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle + Más de 2.5 goles → prob. 18%, cuota justa 5.43  
-🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Excelsior + Más de 2.5 goles): cuota Unibet aprox. 2.15 (producto de piernas) · prob. 38% · ventaja -18%  
-
-## Zwolle vs Excelsior — 12/12 · 21:00
-
-👀 candidata · 🇳🇱 Eredivisie · **Menos de 6.5 córners de Excelsior** @ **1.20** (Unibet) · prob 77% vs casas 76% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.50 - 1.44)  
-1 48% · X 26% · 2 26%  
-1X 74% · X2 52% · 12 74%  
-+1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 60%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Zwolle ✅➖✅➖➖ | Excelsior ❌❌❌✅✅  
-• H2H: 14 desde 2014: 8V-5E-1D · 3.1 goles/partido · +2.5 en 57%  
-• Bajas: Zwolle: 0 fuera, 2 duda; Excelsior: 0 fuera, 2 duda  
-• Favorito de las casas: Zwolle @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.6: total +10.5 48% · Zwolle +5.5 51% · Excelsior +4.5 47%  
-Tarjetas 1.4 - 1.6: total +3.5 35% · Zwolle +1.5 40% · Excelsior +2.5 22%  
-Faltas 9.6 - 12.6: total +21.5 54% · Zwolle +10.5 37% · Excelsior +11.5 59%  
-Tiros a puerta 5.1 - 4.2: total +10.5 33% · Zwolle +5.5 40% · Excelsior +5.5 25%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle → prob. 36%, cuota justa 2.74 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle + Más de 2.5 goles → prob. 18%, cuota justa 5.43  
-🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Excelsior + Más de 2.5 goles): cuota Unibet aprox. 2.15 (producto de piernas) · prob. 38% · ventaja -18%  
+Actualizado 12/12/2026 21:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Gil Vicente vs Sp Lisbon — 12/12 · 21:30
 
@@ -9203,6 +8971,7 @@ Faltas 8.0 - 13.3: total +25.5 19% · Real Madrid +12.5 7% · Osasuna +12.5 56%
 Tiros a puerta 8.6 - 2.5: total +9.5 65% · Real Madrid +5.5 82% · Osasuna +4.5 12%  
 🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna → prob. 70%, cuota justa 1.44 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 31%, cuota justa 3.25  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna): cuota Unibet aprox. 1.28 (producto de piernas) · prob. 75% · ventaja -4%  
 
 ## Valladolid vs Tenerife — 13/12 · 21:00
 
@@ -9210,6 +8979,312 @@ Tiros a puerta 8.6 - 2.5: total +9.5 65% · Real Madrid +5.5 82% · Osasuna +4.5
 
 - ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 0.89)  
+1 46% · X 29% · 2 25%  
+1X 75% · X2 54% · 12 71%  
++1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 48%  
+Marcadores: 1-0 13% · 1-1 12% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Valladolid ✅❌➖✅❌ | Tenerife ✅➖❌➖✅  
+• H2H: 20 desde 2005: 7V-6E-7D · 2.6 goles/partido · +2.5 en 45%  
+• Bajas: Valladolid: sin bajas; Tenerife: sin bajas  
+• Favorito de las casas: Valladolid @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.8: total +9.5 52% · Valladolid +5.5 52% · Tenerife +4.5 34%  
+Tarjetas 2.5 - 3.2: total +6.5 34% · Valladolid +2.5 46% · Tenerife +3.5 39%  
+Faltas 14.1 - 13.7: total +27.5 51% · Valladolid +14.5 44% · Tenerife +13.5 50%  
+Tiros a puerta 5.3 - 3.1: total +8.5 46% · Valladolid +5.5 43% · Tenerife +3.5 37%  
+🧩 Crear apuesta: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife → prob. 29%, cuota justa 3.45 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife + Menos de 14.5 faltas de Valladolid → prob. 17%, cuota justa 5.87  
+
+## Real Madrid vs Osasuna — 13/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 2.5 córners de Osasuna** @ **2.00** (Unibet) · prob 48% vs casas 46% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.49 - 0.65)  
+1 80% · X 14% · 2 6%  
+1X 94% · X2 20% · 12 86%  
++1.5 82% · +2.5 61% · +3.5 38% · Ambos marcan 44%  
+Marcadores: 2-0 13% · 3-0 11% · 1-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Real Madrid ✅✅❌✅➖ | Osasuna ❌➖✅➖✅  
+• H2H: 34 desde 2005: 23V-8E-3D · 3.1 goles/partido · +2.5 en 53%  
+• Bajas: Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio); Osasuna: 1 fuera, 4 duda (Iker Munoz)  
+• Favorito de las casas: Real Madrid @ 1.13  
+📐 **Estadísticas esperadas**  
+Córners 8.5 - 2.7: total +10.5 56% · Real Madrid +5.5 77% · Osasuna +4.5 16%  
+Tarjetas 1.8 - 2.6: total +4.5 43% · Real Madrid +2.5 26% · Osasuna +2.5 47%  
+Faltas 8.0 - 13.3: total +25.5 19% · Real Madrid +12.5 7% · Osasuna +12.5 56%  
+Tiros a puerta 8.6 - 2.5: total +9.5 65% · Real Madrid +5.5 82% · Osasuna +4.5 12%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna → prob. 70%, cuota justa 1.44 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 31%, cuota justa 3.25  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna): cuota Unibet aprox. 1.28 (producto de piernas) · prob. 75% · ventaja -4%  
+
+## Real Madrid vs Osasuna — 13/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 4.5 córners de Osasuna** @ **1.11** (Unibet) · prob 83% vs casas 82% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.49 - 0.65)  
+1 80% · X 14% · 2 6%  
+1X 94% · X2 20% · 12 86%  
++1.5 82% · +2.5 61% · +3.5 38% · Ambos marcan 44%  
+Marcadores: 2-0 13% · 3-0 11% · 1-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Real Madrid ✅✅❌✅➖ | Osasuna ❌➖✅➖✅  
+• H2H: 34 desde 2005: 23V-8E-3D · 3.1 goles/partido · +2.5 en 53%  
+• Bajas: Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio); Osasuna: 1 fuera, 4 duda (Iker Munoz)  
+• Favorito de las casas: Real Madrid @ 1.13  
+📐 **Estadísticas esperadas**  
+Córners 8.5 - 2.7: total +10.5 56% · Real Madrid +5.5 77% · Osasuna +4.5 16%  
+Tarjetas 1.8 - 2.6: total +4.5 43% · Real Madrid +2.5 26% · Osasuna +2.5 47%  
+Faltas 8.0 - 13.3: total +25.5 19% · Real Madrid +12.5 7% · Osasuna +12.5 56%  
+Tiros a puerta 8.6 - 2.5: total +9.5 65% · Real Madrid +5.5 82% · Osasuna +4.5 12%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna → prob. 70%, cuota justa 1.44 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 31%, cuota justa 3.25  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna): cuota Unibet aprox. 1.28 (producto de piernas) · prob. 75% · ventaja -4%  
+
+## Real Madrid vs Osasuna — 13/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 10.5 córners** @ **1.84** (Unibet) · prob 53% vs casas 50% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.49 - 0.65)  
+1 80% · X 14% · 2 6%  
+1X 94% · X2 20% · 12 86%  
++1.5 82% · +2.5 61% · +3.5 38% · Ambos marcan 44%  
+Marcadores: 2-0 13% · 3-0 11% · 1-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Real Madrid ✅✅❌✅➖ | Osasuna ❌➖✅➖✅  
+• H2H: 34 desde 2005: 23V-8E-3D · 3.1 goles/partido · +2.5 en 53%  
+• Bajas: Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio); Osasuna: 1 fuera, 4 duda (Iker Munoz)  
+• Favorito de las casas: Real Madrid @ 1.13  
+📐 **Estadísticas esperadas**  
+Córners 8.5 - 2.7: total +10.5 56% · Real Madrid +5.5 77% · Osasuna +4.5 16%  
+Tarjetas 1.8 - 2.6: total +4.5 43% · Real Madrid +2.5 26% · Osasuna +2.5 47%  
+Faltas 8.0 - 13.3: total +25.5 19% · Real Madrid +12.5 7% · Osasuna +12.5 56%  
+Tiros a puerta 8.6 - 2.5: total +9.5 65% · Real Madrid +5.5 82% · Osasuna +4.5 12%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna → prob. 70%, cuota justa 1.44 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 31%, cuota justa 3.25  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna): cuota Unibet aprox. 1.28 (producto de piernas) · prob. 75% · ventaja -4%  
+
+## Real Madrid vs Osasuna — 13/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 14.5 córners** @ **1.13** (Unibet) · prob 81% vs casas 81% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.49 - 0.65)  
+1 80% · X 14% · 2 6%  
+1X 94% · X2 20% · 12 86%  
++1.5 82% · +2.5 61% · +3.5 38% · Ambos marcan 44%  
+Marcadores: 2-0 13% · 3-0 11% · 1-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Real Madrid ✅✅❌✅➖ | Osasuna ❌➖✅➖✅  
+• H2H: 34 desde 2005: 23V-8E-3D · 3.1 goles/partido · +2.5 en 53%  
+• Bajas: Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio); Osasuna: 1 fuera, 4 duda (Iker Munoz)  
+• Favorito de las casas: Real Madrid @ 1.13  
+📐 **Estadísticas esperadas**  
+Córners 8.5 - 2.7: total +10.5 56% · Real Madrid +5.5 77% · Osasuna +4.5 16%  
+Tarjetas 1.8 - 2.6: total +4.5 43% · Real Madrid +2.5 26% · Osasuna +2.5 47%  
+Faltas 8.0 - 13.3: total +25.5 19% · Real Madrid +12.5 7% · Osasuna +12.5 56%  
+Tiros a puerta 8.6 - 2.5: total +9.5 65% · Real Madrid +5.5 82% · Osasuna +4.5 12%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna → prob. 70%, cuota justa 1.44 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 31%, cuota justa 3.25  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna): cuota Unibet aprox. 1.28 (producto de piernas) · prob. 75% · ventaja -4%  
+
+## Real Madrid vs Osasuna — 13/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 8.5 córners de Real Madrid** @ **2.15** (Unibet) · prob 44% vs casas 43% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.49 - 0.65)  
+1 80% · X 14% · 2 6%  
+1X 94% · X2 20% · 12 86%  
++1.5 82% · +2.5 61% · +3.5 38% · Ambos marcan 44%  
+Marcadores: 2-0 13% · 3-0 11% · 1-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Real Madrid ✅✅❌✅➖ | Osasuna ❌➖✅➖✅  
+• H2H: 34 desde 2005: 23V-8E-3D · 3.1 goles/partido · +2.5 en 53%  
+• Bajas: Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio); Osasuna: 1 fuera, 4 duda (Iker Munoz)  
+• Favorito de las casas: Real Madrid @ 1.13  
+📐 **Estadísticas esperadas**  
+Córners 8.5 - 2.7: total +10.5 56% · Real Madrid +5.5 77% · Osasuna +4.5 16%  
+Tarjetas 1.8 - 2.6: total +4.5 43% · Real Madrid +2.5 26% · Osasuna +2.5 47%  
+Faltas 8.0 - 13.3: total +25.5 19% · Real Madrid +12.5 7% · Osasuna +12.5 56%  
+Tiros a puerta 8.6 - 2.5: total +9.5 65% · Real Madrid +5.5 82% · Osasuna +4.5 12%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna → prob. 70%, cuota justa 1.44 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 31%, cuota justa 3.25  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna): cuota Unibet aprox. 1.28 (producto de piernas) · prob. 75% · ventaja -4%  
+
+## Real Madrid vs Osasuna — 13/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 10.5 córners de Real Madrid** @ **1.26** (Unibet) · prob 73% vs casas 73% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.49 - 0.65)  
+1 80% · X 14% · 2 6%  
+1X 94% · X2 20% · 12 86%  
++1.5 82% · +2.5 61% · +3.5 38% · Ambos marcan 44%  
+Marcadores: 2-0 13% · 3-0 11% · 1-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Real Madrid ✅✅❌✅➖ | Osasuna ❌➖✅➖✅  
+• H2H: 34 desde 2005: 23V-8E-3D · 3.1 goles/partido · +2.5 en 53%  
+• Bajas: Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio); Osasuna: 1 fuera, 4 duda (Iker Munoz)  
+• Favorito de las casas: Real Madrid @ 1.13  
+📐 **Estadísticas esperadas**  
+Córners 8.5 - 2.7: total +10.5 56% · Real Madrid +5.5 77% · Osasuna +4.5 16%  
+Tarjetas 1.8 - 2.6: total +4.5 43% · Real Madrid +2.5 26% · Osasuna +2.5 47%  
+Faltas 8.0 - 13.3: total +25.5 19% · Real Madrid +12.5 7% · Osasuna +12.5 56%  
+Tiros a puerta 8.6 - 2.5: total +9.5 65% · Real Madrid +5.5 82% · Osasuna +4.5 12%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna → prob. 70%, cuota justa 1.44 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 31%, cuota justa 3.25  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna): cuota Unibet aprox. 1.28 (producto de piernas) · prob. 75% · ventaja -4%  
+
+## Valladolid vs Tenerife — 13/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 8.5 córners** @ **1.63** (Unibet) · prob 60% vs casas 56% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 0.89)  
+1 46% · X 29% · 2 25%  
+1X 75% · X2 54% · 12 71%  
++1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 48%  
+Marcadores: 1-0 13% · 1-1 12% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Valladolid ✅❌➖✅❌ | Tenerife ✅➖❌➖✅  
+• H2H: 20 desde 2005: 7V-6E-7D · 2.6 goles/partido · +2.5 en 45%  
+• Bajas: Valladolid: sin bajas; Tenerife: sin bajas  
+• Favorito de las casas: Valladolid @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.8: total +9.5 52% · Valladolid +5.5 52% · Tenerife +4.5 34%  
+Tarjetas 2.5 - 3.2: total +6.5 34% · Valladolid +2.5 46% · Tenerife +3.5 39%  
+Faltas 14.1 - 13.7: total +27.5 51% · Valladolid +14.5 44% · Tenerife +13.5 50%  
+Tiros a puerta 5.3 - 3.1: total +8.5 46% · Valladolid +5.5 43% · Tenerife +3.5 37%  
+🧩 Crear apuesta: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife → prob. 29%, cuota justa 3.45 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife + Menos de 14.5 faltas de Valladolid → prob. 17%, cuota justa 5.87  
+
+## Valladolid vs Tenerife — 13/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 10.5 córners** @ **1.43** (Unibet) · prob 62% vs casas 64% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 0.89)  
+1 46% · X 29% · 2 25%  
+1X 75% · X2 54% · 12 71%  
++1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 48%  
+Marcadores: 1-0 13% · 1-1 12% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Valladolid ✅❌➖✅❌ | Tenerife ✅➖❌➖✅  
+• H2H: 20 desde 2005: 7V-6E-7D · 2.6 goles/partido · +2.5 en 45%  
+• Bajas: Valladolid: sin bajas; Tenerife: sin bajas  
+• Favorito de las casas: Valladolid @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.8: total +9.5 52% · Valladolid +5.5 52% · Tenerife +4.5 34%  
+Tarjetas 2.5 - 3.2: total +6.5 34% · Valladolid +2.5 46% · Tenerife +3.5 39%  
+Faltas 14.1 - 13.7: total +27.5 51% · Valladolid +14.5 44% · Tenerife +13.5 50%  
+Tiros a puerta 5.3 - 3.1: total +8.5 46% · Valladolid +5.5 43% · Tenerife +3.5 37%  
+🧩 Crear apuesta: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife → prob. 29%, cuota justa 3.45 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife + Menos de 14.5 faltas de Valladolid → prob. 17%, cuota justa 5.87  
+
+## Valladolid vs Tenerife — 13/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 6.5 córners de Valladolid** @ **2.80** (Unibet) · prob 36% vs casas 32% · ventaja +1%
+
+- ❌ Valor: ventaja +1% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 0.89)  
+1 46% · X 29% · 2 25%  
+1X 75% · X2 54% · 12 71%  
++1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 48%  
+Marcadores: 1-0 13% · 1-1 12% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Valladolid ✅❌➖✅❌ | Tenerife ✅➖❌➖✅  
+• H2H: 20 desde 2005: 7V-6E-7D · 2.6 goles/partido · +2.5 en 45%  
+• Bajas: Valladolid: sin bajas; Tenerife: sin bajas  
+• Favorito de las casas: Valladolid @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.8: total +9.5 52% · Valladolid +5.5 52% · Tenerife +4.5 34%  
+Tarjetas 2.5 - 3.2: total +6.5 34% · Valladolid +2.5 46% · Tenerife +3.5 39%  
+Faltas 14.1 - 13.7: total +27.5 51% · Valladolid +14.5 44% · Tenerife +13.5 50%  
+Tiros a puerta 5.3 - 3.1: total +8.5 46% · Valladolid +5.5 43% · Tenerife +3.5 37%  
+🧩 Crear apuesta: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife → prob. 29%, cuota justa 3.45 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife + Menos de 14.5 faltas de Valladolid → prob. 17%, cuota justa 5.87  
+
+## Valladolid vs Tenerife — 13/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 6.5 córners de Valladolid** @ **1.34** (Unibet) · prob 64% vs casas 68% · ventaja -14%
+
+- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 0.89)  
+1 46% · X 29% · 2 25%  
+1X 75% · X2 54% · 12 71%  
++1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 48%  
+Marcadores: 1-0 13% · 1-1 12% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Valladolid ✅❌➖✅❌ | Tenerife ✅➖❌➖✅  
+• H2H: 20 desde 2005: 7V-6E-7D · 2.6 goles/partido · +2.5 en 45%  
+• Bajas: Valladolid: sin bajas; Tenerife: sin bajas  
+• Favorito de las casas: Valladolid @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.8: total +9.5 52% · Valladolid +5.5 52% · Tenerife +4.5 34%  
+Tarjetas 2.5 - 3.2: total +6.5 34% · Valladolid +2.5 46% · Tenerife +3.5 39%  
+Faltas 14.1 - 13.7: total +27.5 51% · Valladolid +14.5 44% · Tenerife +13.5 50%  
+Tiros a puerta 5.3 - 3.1: total +8.5 46% · Valladolid +5.5 43% · Tenerife +3.5 37%  
+🧩 Crear apuesta: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife → prob. 29%, cuota justa 3.45 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife + Menos de 14.5 faltas de Valladolid → prob. 17%, cuota justa 5.87  
+
+## Valladolid vs Tenerife — 13/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 3.5 córners de Tenerife** @ **1.75** (Unibet) · prob 51% vs casas 52% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 0.89)  
+1 46% · X 29% · 2 25%  
+1X 75% · X2 54% · 12 71%  
++1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 48%  
+Marcadores: 1-0 13% · 1-1 12% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Valladolid ✅❌➖✅❌ | Tenerife ✅➖❌➖✅  
+• H2H: 20 desde 2005: 7V-6E-7D · 2.6 goles/partido · +2.5 en 45%  
+• Bajas: Valladolid: sin bajas; Tenerife: sin bajas  
+• Favorito de las casas: Valladolid @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.8: total +9.5 52% · Valladolid +5.5 52% · Tenerife +4.5 34%  
+Tarjetas 2.5 - 3.2: total +6.5 34% · Valladolid +2.5 46% · Tenerife +3.5 39%  
+Faltas 14.1 - 13.7: total +27.5 51% · Valladolid +14.5 44% · Tenerife +13.5 50%  
+Tiros a puerta 5.3 - 3.1: total +8.5 46% · Valladolid +5.5 43% · Tenerife +3.5 37%  
+🧩 Crear apuesta: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife → prob. 29%, cuota justa 3.45 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife + Menos de 14.5 faltas de Valladolid → prob. 17%, cuota justa 5.87  
+
+## Valladolid vs Tenerife — 13/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 4.5 córners de Tenerife** @ **1.45** (Unibet) · prob 64% vs casas 63% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.64 - 0.89)  
 1 46% · X 29% · 2 25%  
