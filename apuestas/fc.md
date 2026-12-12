@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 12/12/2026 08:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## d1pseN vs Wboy — 12/12 · 08:33
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Wboy** @ **3.05** (Unibet) · prob 42% vs casas 29% · ventaja +30%
-
-- ✅ Valor: ventaja +30% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 100.713 partidos)  
-Goles esperados: d1pseN 2.79 · Wboy 2.95  
-Ganador: d1pseN 38% · empate 20% · Wboy 42%  
-Total: más de 5.5 goles 51% · menos 49%  
-Hándicap Wboy: −1.5 28% · −2.5 16%  
-🔎 **Claves**  
-• Forma: d1pseN ❌➖➖❌❌ | Wboy ❌✅✅➖✅  
-• Partidos: d1pseN 520 | Wboy 1579  
-• Liga: World Cup A  
-• Unibet: 1 1.63 · X 5.10 · 2 3.05 (sin margen 54%/17%/29%) · ventaja +30%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.70 (+15%) · Paf España 2.70 (+15%)  
-
-## d1pseN vs KraftVK — 12/12 · 08:55
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana d1pseN** @ **3.95** (Unibet) · prob 33% vs casas 22% · ventaja +30%
-
-- ❌ Valor: ventaja +30% (mín. 16% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 100.744 partidos)  
-Goles esperados: d1pseN 2.48 · KraftVK 2.81  
-Ganador: d1pseN 33% · empate 20% · KraftVK 47%  
-Total: más de 5.5 goles 43% · menos 57%  
-Hándicap KraftVK: −1.5 30% · −2.5 17%  
-🔎 **Claves**  
-• Forma: d1pseN ❌❌➖✅➖ | KraftVK ❌✅❌➖❌  
-• Partidos: d1pseN 523 | KraftVK 1296  
-• Liga: Serie A  
-• Unibet: 1 3.95 · X 3.80 · 2 1.60 (sin margen 22%/23%/55%) · ventaja +30%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.95 (+30%) · Paf España 3.95 (+30%)  
+Actualizado 12/12/2026 08:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Lx7ss vs borees — 12/12 · 09:04
 
@@ -77,4 +39,61 @@ Hándicap Bomb1to: −1.5 25% · −2.5 14%
 • Liga: Serie A  
 • Unibet: 1 1.80 · X 3.00 · 2 3.90 (sin margen 49%/29%/22%) · ventaja +51%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 3.90 (+51%) · Paf España 3.90 (+51%)  
+
+## Wboy vs Bomb1to — 12/12 · 09:19
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Wboy** @ **3.55** (Unibet) · prob 42% vs casas 25% · ventaja +48%
+
+- ❌ Valor: ventaja +48% (mín. 20% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 100.769 partidos)  
+Goles esperados: Wboy 4.02 · Bomb1to 3.87  
+Ganador: Wboy 42% · empate 16% · Bomb1to 42%  
+Total: más de 7.5 goles 53% · menos 47%  
+Hándicap Wboy: −1.5 31% · −2.5 20%  
+🔎 **Claves**  
+• Forma: Wboy ✅✅❌❌✅ | Bomb1to ❌✅❌✅✅  
+• Partidos: Wboy 1583 | Bomb1to 1838  
+• Liga: Serie A  
+• Unibet: 1 3.55 · X 4.20 · 2 1.62 (sin margen 25%/21%/54%) · ventaja +48%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.55 (+48%) · Paf España 3.55 (+48%)  
+
+## imagin vs Frantsuz — 12/12 · 09:20
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana imagin** @ **3.75** (Unibet) · prob 38% vs casas 23% · ventaja +41%
+
+- ❌ Valor: ventaja +41% (mín. 19% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 100.769 partidos)  
+Goles esperados: imagin 4.68 · Frantsuz 5.00  
+Ganador: imagin 38% · empate 15% · Frantsuz 48%  
+Total: más de 9.5 goles 50% · menos 50%  
+Hándicap Frantsuz: −1.5 35% · −2.5 24%  
+🔎 **Claves**  
+• Forma: imagin ❌✅❌❌❌ | Frantsuz ❌❌✅✅❌  
+• Partidos: imagin 666 | Frantsuz 1071  
+• Liga: Champions League A 2x6  
+• Unibet: 1 3.75 · X 5.80 · 2 1.40 (sin margen 23%/15%/62%) · ventaja +41%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.75 (+41%) · Paf España 3.75 (+41%)  
+
+## cl1vlind vs A1ose — 12/12 · 09:34
+
+👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana cl1vlind** @ **2.75** (Unibet) · prob 41% vs casas 32% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 100.769 partidos)  
+Goles esperados: cl1vlind 3.14 · A1ose 3.10  
+Ganador: cl1vlind 41% · empate 19% · A1ose 40%  
+Total: más de 6.5 goles 43% · menos 57%  
+Hándicap cl1vlind: −1.5 27% · −2.5 16%  
+🔎 **Claves**  
+• Forma: cl1vlind ✅✅✅✅❌ | A1ose ➖✅➖✅❌  
+• Partidos: cl1vlind 1255 | A1ose 1596  
+• Liga: Champions League AFC  
+• Unibet: 1 2.75 · X 3.70 · 2 1.94 (sin margen 32%/24%/45%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.75 (+12%) · Paf España 2.75 (+12%)  
 
