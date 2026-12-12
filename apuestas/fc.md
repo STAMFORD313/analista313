@@ -1,44 +1,63 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 12/12/2026 01:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 12/12/2026 02:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Totti vs w1nkos — 12/12 · 02:00
+## Ganger_29 vs Duka — 12/12 · 02:24
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Totti** @ **2.65** (Unibet) · prob 46% vs casas 33% · ventaja +22%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Ganger_29** @ **2.32** (Unibet) · prob 50% vs casas 38% · ventaja +17%
 
-- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +17% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 100.457 partidos)  
-Goles esperados: Totti 3.44 · w1nkos 3.05  
-Ganador: Totti 46% · empate 18% · w1nkos 36%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap Totti: −1.5 33% · −2.5 20%  
+📊 **Escenarios** (Poisson por jugador, 100.479 partidos)  
+Goles esperados: Ganger_29 2.52 · Duka 2.14  
+Ganador: Ganger_29 50% · empate 21% · Duka 28%  
+Total: más de 4.5 goles 50% · menos 50%  
+Hándicap Ganger_29: −1.5 29% · −2.5 16%  
 🔎 **Claves**  
-• Forma: Totti ✅✅✅➖✅ | w1nkos ❌❌❌❌❌  
-• Partidos: Totti 1535 | w1nkos 1704  
+• Forma: Ganger_29 ❌✅✅❌❌ | Duka ❌❌❌✅✅  
+• Partidos: Ganger_29 1444 | Duka 1377  
 • Liga: World Cup B  
-• Unibet: 1 2.65 · X 4.30 · 2 1.86 (sin margen 33%/20%/47%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.65 (+22%) · Paf España 2.65 (+22%)  
+• Unibet: 1 2.32 · X 3.70 · 2 2.23 (sin margen 37%/24%/39%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.32 (+17%) · Paf España 2.32 (+17%)  
 
-## mixes vs Mbaba — 12/12 · 02:15
+## KravaRK vs Kholys — 12/12 · 02:40
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Mbaba** @ **1.57** (Unibet) · prob 70% vs casas 56% · ventaja +9%
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana Kholys** @ **2.35** (Unibet) · prob 49% vs casas 37% · ventaja +15%
 
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 100.457 partidos)  
-Goles esperados: mixes 2.56 · Mbaba 4.16  
-Ganador: mixes 16% · empate 14% · Mbaba 70%  
-Total: más de 6.5 goles 51% · menos 49%  
-Hándicap Mbaba: −1.5 51% · −2.5 36%  
+📊 **Escenarios** (Poisson por jugador, 100.479 partidos)  
+Goles esperados: KravaRK 2.58 · Kholys 3.14  
+Ganador: KravaRK 32% · empate 19% · Kholys 49%  
+Total: más de 5.5 goles 51% · menos 49%  
+Hándicap Kholys: −1.5 34% · −2.5 20%  
 🔎 **Claves**  
-• Forma: mixes ❌❌❌❌❌ | Mbaba ✅➖✅➖✅  
-• Partidos: mixes 461 | Mbaba 255  
-• Liga: Champions League B  
-• Unibet: 1 3.45 · X 4.75 · 2 1.57 (sin margen 25%/19%/56%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.57 (+9%) · Paf España 1.57 (+9%)  
+• Forma: KravaRK ➖❌❌❌❌ | Kholys ✅✅❌❌❌  
+• Partidos: KravaRK 697 | Kholys 805  
+• Liga: Champions League A  
+• Unibet: 1 2.63 · X 2.85 · 2 2.35 (sin margen 33%/30%/37%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.35 (+15%) · Paf España 2.35 (+15%)  
+
+## w1nkos vs Maxa — 12/12 · 02:48
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Maxa** @ **2.08** (Unibet) · prob 54% vs casas 42% · ventaja +13%
+
+- ✅ Valor: ventaja +13% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 100.479 partidos)  
+Goles esperados: w1nkos 3.16 · Maxa 4.04  
+Ganador: w1nkos 29% · empate 16% · Maxa 54%  
+Total: más de 7.5 goles 43% · menos 57%  
+Hándicap Maxa: −1.5 40% · −2.5 27%  
+🔎 **Claves**  
+• Forma: w1nkos ❌❌❌❌❌ | Maxa ✅➖✅✅❌  
+• Partidos: w1nkos 1705 | Maxa 1352  
+• Liga: World Cup B  
+• Unibet: 1 2.45 · X 3.80 · 2 2.08 (sin margen 35%/23%/42%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.08 (+13%) · Paf España 2.08 (+13%)  
 
 ## fantazer vs Uruchi — 12/12 · 02:58
 
