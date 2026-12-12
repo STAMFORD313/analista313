@@ -1,556 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 12/12/2026 16:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Tirol vs Altach — 12/12 · 17:00
-
-👀 candidata · 🇦🇹 Bundesliga · **Gana Altach** @ **2.65** (Bet365) · prob 35% vs casas 35% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.39 - 0.98)  
-1 45% · X 28% · 2 28%  
-1X 72% · X2 55% · 12 72%  
-+1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 48%  
-Marcadores: 1-1 13% · 1-0 12% · 0-0 10% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Tirol ❌➖❌✅❌ | Altach ➖❌✅✅❌  
-• H2H: 27 desde 2019: 7V-9E-11D · 2.2 goles/partido · +2.5 en 44%  
-• Bajas: Tirol: sin bajas; Altach: sin bajas  
-• Favorito de las casas: Tirol @ 2.45  
-
-## Eyupspor vs Galatasaray — 12/12 · 17:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Menos de 2.5 goles** @ **3.40** (Bet365) · prob 30% vs casas 30% · ventaja +2%
-
-- ❌ Valor: ventaja +2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ goles» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.79 - 2.33)  
-1 7% · X 16% · 2 77%  
-1X 23% · X2 93% · 12 84%  
-+1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 50%  
-Marcadores: 0-2 12% · 0-1 10% · 1-2 9% · 0-3 9%  
-🔎 **Claves**  
-• Forma: Eyupspor ❌❌❌❌➖ | Galatasaray ✅✅✅➖✅  
-• H2H: 4 desde 2024: 0V-1E-3D · 4.5 goles/partido · +2.5 en 75%  
-• Bajas: Eyupspor: 1 fuera, 3 duda (Lenny Pintor); Galatasaray: 1 fuera, 1 duda (Davinson Sanchez)  
-• Favorito de las casas: Galatasaray @ 1.16  
-📐 **Estadísticas esperadas**  
-Córners 3.6 - 6.6: total +9.5 55% · Eyupspor +5.5 18% · Galatasaray +4.5 71%  
-Tarjetas 2.0 - 1.8: total +4.5 35% · Eyupspor +2.5 34% · Galatasaray +2.5 28%  
-Faltas 10.9 - 13.7: total +26.5 35% · Eyupspor +13.5 22% · Galatasaray +13.5 50%  
-Tiros a puerta 3.3 - 6.2: total +9.5 47% · Eyupspor +5.5 13% · Galatasaray +4.5 71%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 24%, cuota justa 4.17  
-
-## Eyupspor vs Galatasaray — 12/12 · 17:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Más de 5.5 córners de Galatasaray** @ **1.46** (Unibet) · prob 61% vs casas 63% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.79 - 2.33)  
-1 7% · X 16% · 2 77%  
-1X 23% · X2 93% · 12 84%  
-+1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 50%  
-Marcadores: 0-2 12% · 0-1 10% · 1-2 9% · 0-3 9%  
-🔎 **Claves**  
-• Forma: Eyupspor ❌❌❌❌➖ | Galatasaray ✅✅✅➖✅  
-• H2H: 4 desde 2024: 0V-1E-3D · 4.5 goles/partido · +2.5 en 75%  
-• Bajas: Eyupspor: 1 fuera, 3 duda (Lenny Pintor); Galatasaray: 1 fuera, 1 duda (Davinson Sanchez)  
-• Favorito de las casas: Galatasaray @ 1.16  
-📐 **Estadísticas esperadas**  
-Córners 3.6 - 6.6: total +9.5 55% · Eyupspor +5.5 18% · Galatasaray +4.5 71%  
-Tarjetas 2.0 - 1.8: total +4.5 35% · Eyupspor +2.5 34% · Galatasaray +2.5 28%  
-Faltas 10.9 - 13.7: total +26.5 35% · Eyupspor +13.5 22% · Galatasaray +13.5 50%  
-Tiros a puerta 3.3 - 6.2: total +9.5 47% · Eyupspor +5.5 13% · Galatasaray +4.5 71%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 24%, cuota justa 4.17  
-
-## Eyupspor vs Galatasaray — 12/12 · 17:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Menos de 5.5 córners de Galatasaray** @ **2.48** (Unibet) · prob 39% vs casas 37% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.79 - 2.33)  
-1 7% · X 16% · 2 77%  
-1X 23% · X2 93% · 12 84%  
-+1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 50%  
-Marcadores: 0-2 12% · 0-1 10% · 1-2 9% · 0-3 9%  
-🔎 **Claves**  
-• Forma: Eyupspor ❌❌❌❌➖ | Galatasaray ✅✅✅➖✅  
-• H2H: 4 desde 2024: 0V-1E-3D · 4.5 goles/partido · +2.5 en 75%  
-• Bajas: Eyupspor: 1 fuera, 3 duda (Lenny Pintor); Galatasaray: 1 fuera, 1 duda (Davinson Sanchez)  
-• Favorito de las casas: Galatasaray @ 1.16  
-📐 **Estadísticas esperadas**  
-Córners 3.6 - 6.6: total +9.5 55% · Eyupspor +5.5 18% · Galatasaray +4.5 71%  
-Tarjetas 2.0 - 1.8: total +4.5 35% · Eyupspor +2.5 34% · Galatasaray +2.5 28%  
-Faltas 10.9 - 13.7: total +26.5 35% · Eyupspor +13.5 22% · Galatasaray +13.5 50%  
-Tiros a puerta 3.3 - 6.2: total +9.5 47% · Eyupspor +5.5 13% · Galatasaray +4.5 71%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 24%, cuota justa 4.17  
-
-## Eyupspor vs Galatasaray — 12/12 · 17:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Más de 8.5 córners** @ **1.45** (Unibet) · prob 65% vs casas 63% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.79 - 2.33)  
-1 7% · X 16% · 2 77%  
-1X 23% · X2 93% · 12 84%  
-+1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 50%  
-Marcadores: 0-2 12% · 0-1 10% · 1-2 9% · 0-3 9%  
-🔎 **Claves**  
-• Forma: Eyupspor ❌❌❌❌➖ | Galatasaray ✅✅✅➖✅  
-• H2H: 4 desde 2024: 0V-1E-3D · 4.5 goles/partido · +2.5 en 75%  
-• Bajas: Eyupspor: 1 fuera, 3 duda (Lenny Pintor); Galatasaray: 1 fuera, 1 duda (Davinson Sanchez)  
-• Favorito de las casas: Galatasaray @ 1.16  
-📐 **Estadísticas esperadas**  
-Córners 3.6 - 6.6: total +9.5 55% · Eyupspor +5.5 18% · Galatasaray +4.5 71%  
-Tarjetas 2.0 - 1.8: total +4.5 35% · Eyupspor +2.5 34% · Galatasaray +2.5 28%  
-Faltas 10.9 - 13.7: total +26.5 35% · Eyupspor +13.5 22% · Galatasaray +13.5 50%  
-Tiros a puerta 3.3 - 6.2: total +9.5 47% · Eyupspor +5.5 13% · Galatasaray +4.5 71%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 24%, cuota justa 4.17  
-
-## Eyupspor vs Galatasaray — 12/12 · 17:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Menos de 11.5 córners** @ **1.37** (Unibet) · prob 67% vs casas 67% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.79 - 2.33)  
-1 7% · X 16% · 2 77%  
-1X 23% · X2 93% · 12 84%  
-+1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 50%  
-Marcadores: 0-2 12% · 0-1 10% · 1-2 9% · 0-3 9%  
-🔎 **Claves**  
-• Forma: Eyupspor ❌❌❌❌➖ | Galatasaray ✅✅✅➖✅  
-• H2H: 4 desde 2024: 0V-1E-3D · 4.5 goles/partido · +2.5 en 75%  
-• Bajas: Eyupspor: 1 fuera, 3 duda (Lenny Pintor); Galatasaray: 1 fuera, 1 duda (Davinson Sanchez)  
-• Favorito de las casas: Galatasaray @ 1.16  
-📐 **Estadísticas esperadas**  
-Córners 3.6 - 6.6: total +9.5 55% · Eyupspor +5.5 18% · Galatasaray +4.5 71%  
-Tarjetas 2.0 - 1.8: total +4.5 35% · Eyupspor +2.5 34% · Galatasaray +2.5 28%  
-Faltas 10.9 - 13.7: total +26.5 35% · Eyupspor +13.5 22% · Galatasaray +13.5 50%  
-Tiros a puerta 3.3 - 6.2: total +9.5 47% · Eyupspor +5.5 13% · Galatasaray +4.5 71%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 24%, cuota justa 4.17  
-
-## Eyupspor vs Galatasaray — 12/12 · 17:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Más de 3.5 córners de Eyupspor** @ **2.50** (Unibet) · prob 41% vs casas 36% · ventaja +3%
-
-- ❌ Valor: ventaja +3% (mín. 8% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.79 - 2.33)  
-1 7% · X 16% · 2 77%  
-1X 23% · X2 93% · 12 84%  
-+1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 50%  
-Marcadores: 0-2 12% · 0-1 10% · 1-2 9% · 0-3 9%  
-🔎 **Claves**  
-• Forma: Eyupspor ❌❌❌❌➖ | Galatasaray ✅✅✅➖✅  
-• H2H: 4 desde 2024: 0V-1E-3D · 4.5 goles/partido · +2.5 en 75%  
-• Bajas: Eyupspor: 1 fuera, 3 duda (Lenny Pintor); Galatasaray: 1 fuera, 1 duda (Davinson Sanchez)  
-• Favorito de las casas: Galatasaray @ 1.16  
-📐 **Estadísticas esperadas**  
-Córners 3.6 - 6.6: total +9.5 55% · Eyupspor +5.5 18% · Galatasaray +4.5 71%  
-Tarjetas 2.0 - 1.8: total +4.5 35% · Eyupspor +2.5 34% · Galatasaray +2.5 28%  
-Faltas 10.9 - 13.7: total +26.5 35% · Eyupspor +13.5 22% · Galatasaray +13.5 50%  
-Tiros a puerta 3.3 - 6.2: total +9.5 47% · Eyupspor +5.5 13% · Galatasaray +4.5 71%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 24%, cuota justa 4.17  
-
-## Eyupspor vs Galatasaray — 12/12 · 17:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Menos de 3.5 córners de Eyupspor** @ **1.44** (Unibet) · prob 59% vs casas 64% · ventaja -15%
-
-- ❌ Valor: ventaja -15% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.79 - 2.33)  
-1 7% · X 16% · 2 77%  
-1X 23% · X2 93% · 12 84%  
-+1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 50%  
-Marcadores: 0-2 12% · 0-1 10% · 1-2 9% · 0-3 9%  
-🔎 **Claves**  
-• Forma: Eyupspor ❌❌❌❌➖ | Galatasaray ✅✅✅➖✅  
-• H2H: 4 desde 2024: 0V-1E-3D · 4.5 goles/partido · +2.5 en 75%  
-• Bajas: Eyupspor: 1 fuera, 3 duda (Lenny Pintor); Galatasaray: 1 fuera, 1 duda (Davinson Sanchez)  
-• Favorito de las casas: Galatasaray @ 1.16  
-📐 **Estadísticas esperadas**  
-Córners 3.6 - 6.6: total +9.5 55% · Eyupspor +5.5 18% · Galatasaray +4.5 71%  
-Tarjetas 2.0 - 1.8: total +4.5 35% · Eyupspor +2.5 34% · Galatasaray +2.5 28%  
-Faltas 10.9 - 13.7: total +26.5 35% · Eyupspor +13.5 22% · Galatasaray +13.5 50%  
-Tiros a puerta 3.3 - 6.2: total +9.5 47% · Eyupspor +5.5 13% · Galatasaray +4.5 71%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Eyupspor + Menos de 5.5 córners de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 24%, cuota justa 4.17  
-
-## Paris SG vs Paris FC — 12/12 · 17:15
-
-👀 candidata · 🇫🇷 Ligue 1 · **Gana Paris SG** @ **1.47** (Bwin) · prob 68% vs casas 68% · ventaja -1%
-
-- ❌ Valor: ventaja -1% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 0.78)  
-1 65% · X 22% · 2 13%  
-1X 87% · X2 35% · 12 78%  
-+1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 46%  
-Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Paris SG ✅✅✅✅✅ | Paris FC ✅✅✅❌➖  
-• H2H: 2 desde 2026: 1V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
-• Bajas: Paris SG: 3 fuera, 2 duda (Desire Doue, Senny Mayulu, K. Kvaratskhelia); Paris FC: 2 fuera, 0 duda (Mamadou Mbow, Nhoa Sangui)  
-• Favorito de las casas: Paris SG @ 1.47  
-📐 **Estadísticas esperadas**  
-Córners 7.2 - 3.1: total +10.5 45% · Paris SG +5.5 65% · Paris FC +4.5 22%  
-Tarjetas 1.4 - 2.0: total +4.5 26% · Paris SG +2.5 17% · Paris FC +2.5 32%  
-Faltas 8.9 - 10.8: total +24.5 16% · Paris SG +12.5 13% · Paris FC +12.5 30%  
-Tiros a puerta 7.1 - 3.1: total +9.5 56% · Paris SG +5.5 68% · Paris FC +4.5 22%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC → prob. 58%, cuota justa 1.73 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC → prob. 47%, cuota justa 2.14  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC): cuota Unibet aprox. 1.57 (producto de piernas) · prob. 63% · ventaja -0%  
-
-## Cesena vs Palermo — 12/12 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Gana Palermo** @ **2.05** (Bwin) · prob 47% vs casas 47% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.46 - 1.55)  
-1 25% · X 28% · 2 46%  
-1X 54% · X2 75% · 12 72%  
-+1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 61%  
-Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Cesena ✅✅➖❌❌ | Palermo ❌✅✅➖➖  
-• H2H: 14 desde 2010: 2V-8E-4D · 1.9 goles/partido · +2.5 en 43%  
-• Bajas: Cesena: 1 fuera, 0 duda (Jonathan Klinsmann); Palermo: 1 fuera, 5 duda (D. Toerset Johnsen)  
-• Favorito de las casas: Palermo @ 2.05  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 4.6: total +9.5 48% · Cesena +5.5 38% · Palermo +4.5 46%  
-Tarjetas 2.3 - 1.9: total +4.5 40% · Cesena +2.5 39% · Palermo +2.5 30%  
-Faltas 12.5 - 10.7: total +26.5 26% · Cesena +13.5 38% · Palermo +13.5 20%  
-Tiros a puerta 4.4 - 4.9: total +9.5 46% · Cesena +5.5 29% · Palermo +4.5 53%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo + Menos de 5.5 córners de Cesena + Más de 2.5 goles → prob. 15%, cuota justa 6.58  
-
-## Paris SG vs Paris FC — 12/12 · 17:15
-
-👀 candidata · 🇫🇷 Ligue 1 · **Más de 8.5 córners de Paris SG** @ **3.75** (Unibet) · prob 28% vs casas 24% · ventaja +5%
-
-- ❌ Valor: ventaja +5% (mín. 8% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 0.78)  
-1 65% · X 22% · 2 13%  
-1X 87% · X2 35% · 12 78%  
-+1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 46%  
-Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Paris SG ✅✅✅✅✅ | Paris FC ✅✅✅❌➖  
-• H2H: 2 desde 2026: 1V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
-• Bajas: Paris SG: 3 fuera, 2 duda (Desire Doue, Senny Mayulu, K. Kvaratskhelia); Paris FC: 2 fuera, 0 duda (Mamadou Mbow, Nhoa Sangui)  
-• Favorito de las casas: Paris SG @ 1.47  
-📐 **Estadísticas esperadas**  
-Córners 7.2 - 3.1: total +10.5 45% · Paris SG +5.5 65% · Paris FC +4.5 22%  
-Tarjetas 1.4 - 2.0: total +4.5 26% · Paris SG +2.5 17% · Paris FC +2.5 32%  
-Faltas 8.9 - 10.8: total +24.5 16% · Paris SG +12.5 13% · Paris FC +12.5 30%  
-Tiros a puerta 7.1 - 3.1: total +9.5 56% · Paris SG +5.5 68% · Paris FC +4.5 22%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC → prob. 58%, cuota justa 1.73 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC → prob. 47%, cuota justa 2.14  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC): cuota Unibet aprox. 1.57 (producto de piernas) · prob. 63% · ventaja -0%  
-
-## Paris SG vs Paris FC — 12/12 · 17:15
-
-👀 candidata · 🇫🇷 Ligue 1 · **Menos de 10.5 córners de Paris SG** @ **1.05** (Unibet) · prob 85% vs casas 86% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 0.78)  
-1 65% · X 22% · 2 13%  
-1X 87% · X2 35% · 12 78%  
-+1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 46%  
-Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Paris SG ✅✅✅✅✅ | Paris FC ✅✅✅❌➖  
-• H2H: 2 desde 2026: 1V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
-• Bajas: Paris SG: 3 fuera, 2 duda (Desire Doue, Senny Mayulu, K. Kvaratskhelia); Paris FC: 2 fuera, 0 duda (Mamadou Mbow, Nhoa Sangui)  
-• Favorito de las casas: Paris SG @ 1.47  
-📐 **Estadísticas esperadas**  
-Córners 7.2 - 3.1: total +10.5 45% · Paris SG +5.5 65% · Paris FC +4.5 22%  
-Tarjetas 1.4 - 2.0: total +4.5 26% · Paris SG +2.5 17% · Paris FC +2.5 32%  
-Faltas 8.9 - 10.8: total +24.5 16% · Paris SG +12.5 13% · Paris FC +12.5 30%  
-Tiros a puerta 7.1 - 3.1: total +9.5 56% · Paris SG +5.5 68% · Paris FC +4.5 22%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC → prob. 58%, cuota justa 1.73 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC → prob. 47%, cuota justa 2.14  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC): cuota Unibet aprox. 1.57 (producto de piernas) · prob. 63% · ventaja -0%  
-
-## Paris SG vs Paris FC — 12/12 · 17:15
-
-👀 candidata · 🇫🇷 Ligue 1 · **Más de 1.5 córners de Paris FC** @ **1.21** (Unibet) · prob 76% vs casas 75% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 0.78)  
-1 65% · X 22% · 2 13%  
-1X 87% · X2 35% · 12 78%  
-+1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 46%  
-Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Paris SG ✅✅✅✅✅ | Paris FC ✅✅✅❌➖  
-• H2H: 2 desde 2026: 1V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
-• Bajas: Paris SG: 3 fuera, 2 duda (Desire Doue, Senny Mayulu, K. Kvaratskhelia); Paris FC: 2 fuera, 0 duda (Mamadou Mbow, Nhoa Sangui)  
-• Favorito de las casas: Paris SG @ 1.47  
-📐 **Estadísticas esperadas**  
-Córners 7.2 - 3.1: total +10.5 45% · Paris SG +5.5 65% · Paris FC +4.5 22%  
-Tarjetas 1.4 - 2.0: total +4.5 26% · Paris SG +2.5 17% · Paris FC +2.5 32%  
-Faltas 8.9 - 10.8: total +24.5 16% · Paris SG +12.5 13% · Paris FC +12.5 30%  
-Tiros a puerta 7.1 - 3.1: total +9.5 56% · Paris SG +5.5 68% · Paris FC +4.5 22%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC → prob. 58%, cuota justa 1.73 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC → prob. 47%, cuota justa 2.14  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC): cuota Unibet aprox. 1.57 (producto de piernas) · prob. 63% · ventaja -0%  
-
-## Paris SG vs Paris FC — 12/12 · 17:15
-
-👀 candidata · 🇫🇷 Ligue 1 · **Menos de 5.5 córners de Paris FC** @ **1.09** (Unibet) · prob 86% vs casas 84% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 0.78)  
-1 65% · X 22% · 2 13%  
-1X 87% · X2 35% · 12 78%  
-+1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 46%  
-Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Paris SG ✅✅✅✅✅ | Paris FC ✅✅✅❌➖  
-• H2H: 2 desde 2026: 1V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
-• Bajas: Paris SG: 3 fuera, 2 duda (Desire Doue, Senny Mayulu, K. Kvaratskhelia); Paris FC: 2 fuera, 0 duda (Mamadou Mbow, Nhoa Sangui)  
-• Favorito de las casas: Paris SG @ 1.47  
-📐 **Estadísticas esperadas**  
-Córners 7.2 - 3.1: total +10.5 45% · Paris SG +5.5 65% · Paris FC +4.5 22%  
-Tarjetas 1.4 - 2.0: total +4.5 26% · Paris SG +2.5 17% · Paris FC +2.5 32%  
-Faltas 8.9 - 10.8: total +24.5 16% · Paris SG +12.5 13% · Paris FC +12.5 30%  
-Tiros a puerta 7.1 - 3.1: total +9.5 56% · Paris SG +5.5 68% · Paris FC +4.5 22%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC → prob. 58%, cuota justa 1.73 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC → prob. 47%, cuota justa 2.14  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC): cuota Unibet aprox. 1.57 (producto de piernas) · prob. 63% · ventaja -0%  
-
-## Paris SG vs Paris FC — 12/12 · 17:15
-
-👀 candidata · 🇫🇷 Ligue 1 · **Más de 10.5 córners** @ **2.55** (Unibet) · prob 40% vs casas 36% · ventaja +3%
-
-- ❌ Valor: ventaja +3% (mín. 8% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 0.78)  
-1 65% · X 22% · 2 13%  
-1X 87% · X2 35% · 12 78%  
-+1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 46%  
-Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Paris SG ✅✅✅✅✅ | Paris FC ✅✅✅❌➖  
-• H2H: 2 desde 2026: 1V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
-• Bajas: Paris SG: 3 fuera, 2 duda (Desire Doue, Senny Mayulu, K. Kvaratskhelia); Paris FC: 2 fuera, 0 duda (Mamadou Mbow, Nhoa Sangui)  
-• Favorito de las casas: Paris SG @ 1.47  
-📐 **Estadísticas esperadas**  
-Córners 7.2 - 3.1: total +10.5 45% · Paris SG +5.5 65% · Paris FC +4.5 22%  
-Tarjetas 1.4 - 2.0: total +4.5 26% · Paris SG +2.5 17% · Paris FC +2.5 32%  
-Faltas 8.9 - 10.8: total +24.5 16% · Paris SG +12.5 13% · Paris FC +12.5 30%  
-Tiros a puerta 7.1 - 3.1: total +9.5 56% · Paris SG +5.5 68% · Paris FC +4.5 22%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC → prob. 58%, cuota justa 1.73 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC → prob. 47%, cuota justa 2.14  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC): cuota Unibet aprox. 1.57 (producto de piernas) · prob. 63% · ventaja -0%  
-
-## Paris SG vs Paris FC — 12/12 · 17:15
-
-👀 candidata · 🇫🇷 Ligue 1 · **Menos de 12.5 córners** @ **1.15** (Unibet) · prob 78% vs casas 80% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.79 - 0.78)  
-1 65% · X 22% · 2 13%  
-1X 87% · X2 35% · 12 78%  
-+1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 46%  
-Marcadores: 1-0 13% · 2-0 12% · 1-1 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Paris SG ✅✅✅✅✅ | Paris FC ✅✅✅❌➖  
-• H2H: 2 desde 2026: 1V-0E-1D · 3.0 goles/partido · +2.5 en 100%  
-• Bajas: Paris SG: 3 fuera, 2 duda (Desire Doue, Senny Mayulu, K. Kvaratskhelia); Paris FC: 2 fuera, 0 duda (Mamadou Mbow, Nhoa Sangui)  
-• Favorito de las casas: Paris SG @ 1.47  
-📐 **Estadísticas esperadas**  
-Córners 7.2 - 3.1: total +10.5 45% · Paris SG +5.5 65% · Paris FC +4.5 22%  
-Tarjetas 1.4 - 2.0: total +4.5 26% · Paris SG +2.5 17% · Paris FC +2.5 32%  
-Faltas 8.9 - 10.8: total +24.5 16% · Paris SG +12.5 13% · Paris FC +12.5 30%  
-Tiros a puerta 7.1 - 3.1: total +9.5 56% · Paris SG +5.5 68% · Paris FC +4.5 22%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC → prob. 58%, cuota justa 1.73 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Paris SG + Menos de 2.5 tarjetas de Paris SG + Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC → prob. 47%, cuota justa 2.14  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Paris FC + Menos de 4.5 córners de Paris FC): cuota Unibet aprox. 1.57 (producto de piernas) · prob. 63% · ventaja -0%  
-
-## Cesena vs Palermo — 12/12 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Más de 9.5 córners** @ **1.68** (Unibet) · prob 51% vs casas 54% · ventaja -15%
-
-- ❌ Valor: ventaja -15% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.46 - 1.55)  
-1 25% · X 28% · 2 46%  
-1X 54% · X2 75% · 12 72%  
-+1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 61%  
-Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Cesena ✅✅➖❌❌ | Palermo ❌✅✅➖➖  
-• H2H: 14 desde 2010: 2V-8E-4D · 1.9 goles/partido · +2.5 en 43%  
-• Bajas: Cesena: 1 fuera, 0 duda (Jonathan Klinsmann); Palermo: 1 fuera, 5 duda (D. Toerset Johnsen)  
-• Favorito de las casas: Palermo @ 2.05  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 4.6: total +9.5 48% · Cesena +5.5 38% · Palermo +4.5 46%  
-Tarjetas 2.3 - 1.9: total +4.5 40% · Cesena +2.5 39% · Palermo +2.5 30%  
-Faltas 12.5 - 10.7: total +26.5 26% · Cesena +13.5 38% · Palermo +13.5 20%  
-Tiros a puerta 4.4 - 4.9: total +9.5 46% · Cesena +5.5 29% · Palermo +4.5 53%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo + Menos de 5.5 córners de Cesena + Más de 2.5 goles → prob. 15%, cuota justa 6.58  
-
-## Cesena vs Palermo — 12/12 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 11.5 córners** @ **1.37** (Unibet) · prob 70% vs casas 66% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.46 - 1.55)  
-1 25% · X 28% · 2 46%  
-1X 54% · X2 75% · 12 72%  
-+1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 61%  
-Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Cesena ✅✅➖❌❌ | Palermo ❌✅✅➖➖  
-• H2H: 14 desde 2010: 2V-8E-4D · 1.9 goles/partido · +2.5 en 43%  
-• Bajas: Cesena: 1 fuera, 0 duda (Jonathan Klinsmann); Palermo: 1 fuera, 5 duda (D. Toerset Johnsen)  
-• Favorito de las casas: Palermo @ 2.05  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 4.6: total +9.5 48% · Cesena +5.5 38% · Palermo +4.5 46%  
-Tarjetas 2.3 - 1.9: total +4.5 40% · Cesena +2.5 39% · Palermo +2.5 30%  
-Faltas 12.5 - 10.7: total +26.5 26% · Cesena +13.5 38% · Palermo +13.5 20%  
-Tiros a puerta 4.4 - 4.9: total +9.5 46% · Cesena +5.5 29% · Palermo +4.5 53%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo + Menos de 5.5 córners de Cesena + Más de 2.5 goles → prob. 15%, cuota justa 6.58  
-
-## Cesena vs Palermo — 12/12 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Palermo** @ **1.60** (Unibet) · prob 51% vs casas 56% · ventaja -18%
-
-- ❌ Valor: ventaja -18% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.46 - 1.55)  
-1 25% · X 28% · 2 46%  
-1X 54% · X2 75% · 12 72%  
-+1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 61%  
-Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Cesena ✅✅➖❌❌ | Palermo ❌✅✅➖➖  
-• H2H: 14 desde 2010: 2V-8E-4D · 1.9 goles/partido · +2.5 en 43%  
-• Bajas: Cesena: 1 fuera, 0 duda (Jonathan Klinsmann); Palermo: 1 fuera, 5 duda (D. Toerset Johnsen)  
-• Favorito de las casas: Palermo @ 2.05  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 4.6: total +9.5 48% · Cesena +5.5 38% · Palermo +4.5 46%  
-Tarjetas 2.3 - 1.9: total +4.5 40% · Cesena +2.5 39% · Palermo +2.5 30%  
-Faltas 12.5 - 10.7: total +26.5 26% · Cesena +13.5 38% · Palermo +13.5 20%  
-Tiros a puerta 4.4 - 4.9: total +9.5 46% · Cesena +5.5 29% · Palermo +4.5 53%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo + Menos de 5.5 córners de Cesena + Más de 2.5 goles → prob. 15%, cuota justa 6.58  
-
-## Cesena vs Palermo — 12/12 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Palermo** @ **2.04** (Unibet) · prob 49% vs casas 44% · ventaja -0%
-
-- ❌ Valor: ventaja -0% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.46 - 1.55)  
-1 25% · X 28% · 2 46%  
-1X 54% · X2 75% · 12 72%  
-+1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 61%  
-Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Cesena ✅✅➖❌❌ | Palermo ❌✅✅➖➖  
-• H2H: 14 desde 2010: 2V-8E-4D · 1.9 goles/partido · +2.5 en 43%  
-• Bajas: Cesena: 1 fuera, 0 duda (Jonathan Klinsmann); Palermo: 1 fuera, 5 duda (D. Toerset Johnsen)  
-• Favorito de las casas: Palermo @ 2.05  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 4.6: total +9.5 48% · Cesena +5.5 38% · Palermo +4.5 46%  
-Tarjetas 2.3 - 1.9: total +4.5 40% · Cesena +2.5 39% · Palermo +2.5 30%  
-Faltas 12.5 - 10.7: total +26.5 26% · Cesena +13.5 38% · Palermo +13.5 20%  
-Tiros a puerta 4.4 - 4.9: total +9.5 46% · Cesena +5.5 29% · Palermo +4.5 53%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo + Menos de 5.5 córners de Cesena + Más de 2.5 goles → prob. 15%, cuota justa 6.58  
-
-## Cesena vs Palermo — 12/12 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Cesena** @ **1.86** (Unibet) · prob 50% vs casas 48% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.46 - 1.55)  
-1 25% · X 28% · 2 46%  
-1X 54% · X2 75% · 12 72%  
-+1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 61%  
-Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Cesena ✅✅➖❌❌ | Palermo ❌✅✅➖➖  
-• H2H: 14 desde 2010: 2V-8E-4D · 1.9 goles/partido · +2.5 en 43%  
-• Bajas: Cesena: 1 fuera, 0 duda (Jonathan Klinsmann); Palermo: 1 fuera, 5 duda (D. Toerset Johnsen)  
-• Favorito de las casas: Palermo @ 2.05  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 4.6: total +9.5 48% · Cesena +5.5 38% · Palermo +4.5 46%  
-Tarjetas 2.3 - 1.9: total +4.5 40% · Cesena +2.5 39% · Palermo +2.5 30%  
-Faltas 12.5 - 10.7: total +26.5 26% · Cesena +13.5 38% · Palermo +13.5 20%  
-Tiros a puerta 4.4 - 4.9: total +9.5 46% · Cesena +5.5 29% · Palermo +4.5 53%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo + Menos de 5.5 córners de Cesena + Más de 2.5 goles → prob. 15%, cuota justa 6.58  
-
-## Cesena vs Palermo — 12/12 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Cesena** @ **1.74** (Unibet) · prob 50% vs casas 52% · ventaja -13%
-
-- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.46 - 1.55)  
-1 25% · X 28% · 2 46%  
-1X 54% · X2 75% · 12 72%  
-+1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 61%  
-Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Cesena ✅✅➖❌❌ | Palermo ❌✅✅➖➖  
-• H2H: 14 desde 2010: 2V-8E-4D · 1.9 goles/partido · +2.5 en 43%  
-• Bajas: Cesena: 1 fuera, 0 duda (Jonathan Klinsmann); Palermo: 1 fuera, 5 duda (D. Toerset Johnsen)  
-• Favorito de las casas: Palermo @ 2.05  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 4.6: total +9.5 48% · Cesena +5.5 38% · Palermo +4.5 46%  
-Tarjetas 2.3 - 1.9: total +4.5 40% · Cesena +2.5 39% · Palermo +2.5 30%  
-Faltas 12.5 - 10.7: total +26.5 26% · Cesena +13.5 38% · Palermo +13.5 20%  
-Tiros a puerta 4.4 - 4.9: total +9.5 46% · Cesena +5.5 29% · Palermo +4.5 53%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Palermo + Menos de 5.5 tiros a puerta de Cesena + Menos de 2.5 tarjetas de Palermo + Menos de 5.5 córners de Cesena + Más de 2.5 goles → prob. 15%, cuota justa 6.58  
+Actualizado 12/12/2026 17:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Motor Lublin vs Widzew Lodz — 12/12 · 17:30
 
@@ -9797,6 +9247,163 @@ Faltas 13.0 - 11.3: total +26.5 33% · Fenerbahce +13.5 43% · Trabzonspor +13.5
 Tiros a puerta 6.7 - 4.0: total +9.5 61% · Fenerbahce +5.5 64% · Trabzonspor +4.5 37%  
 🧩 Crear apuesta: Menos de 13.5 faltas de Trabzonspor + Menos de 4.5 córners de Trabzonspor + Menos de 2.5 tarjetas de Fenerbahce → prob. 35%, cuota justa 2.82 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 13.5 faltas de Trabzonspor + Menos de 4.5 córners de Trabzonspor + Menos de 2.5 tarjetas de Fenerbahce + Más de 2.5 goles + Más de 5.5 tiros a puerta de Fenerbahce → prob. 18%, cuota justa 5.55  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Trabzonspor + Más de 2.5 goles): cuota Unibet aprox. 2.09 (producto de piernas) · prob. 45% · ventaja -6%  
+
+## Fenerbahce vs Trabzonspor — 13/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 8.5 córners** @ **1.40** (Unibet) · prob 66% vs casas 65% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.00 - 1.35)  
+1 51% · X 26% · 2 23%  
+1X 77% · X2 49% · 12 74%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 65%  
+Marcadores: 1-1 10% · 2-1 9% · 2-0 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Fenerbahce ❌✅➖✅➖ | Trabzonspor ✅✅✅✅✅  
+• H2H: 42 desde 2005: 20V-15E-7D · 2.7 goles/partido · +2.5 en 52%  
+• Bajas: Fenerbahce: sin bajas; Trabzonspor: 2 fuera, 1 duda (Muhammed Cham, Batista Mendy)  
+• Favorito de las casas: Fenerbahce @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 6.4 - 3.7: total +9.5 55% · Fenerbahce +5.5 57% · Trabzonspor +4.5 31%  
+Tarjetas 2.0 - 2.3: total +4.5 42% · Fenerbahce +2.5 32% · Trabzonspor +2.5 40%  
+Faltas 13.0 - 11.3: total +26.5 33% · Fenerbahce +13.5 43% · Trabzonspor +13.5 25%  
+Tiros a puerta 6.7 - 4.0: total +9.5 61% · Fenerbahce +5.5 64% · Trabzonspor +4.5 37%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Trabzonspor + Menos de 4.5 córners de Trabzonspor + Menos de 2.5 tarjetas de Fenerbahce → prob. 35%, cuota justa 2.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Trabzonspor + Menos de 4.5 córners de Trabzonspor + Menos de 2.5 tarjetas de Fenerbahce + Más de 2.5 goles + Más de 5.5 tiros a puerta de Fenerbahce → prob. 18%, cuota justa 5.55  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Trabzonspor + Más de 2.5 goles): cuota Unibet aprox. 2.09 (producto de piernas) · prob. 45% · ventaja -6%  
+
+## Fenerbahce vs Trabzonspor — 13/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 11.5 córners** @ **1.43** (Unibet) · prob 66% vs casas 64% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.00 - 1.35)  
+1 51% · X 26% · 2 23%  
+1X 77% · X2 49% · 12 74%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 65%  
+Marcadores: 1-1 10% · 2-1 9% · 2-0 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Fenerbahce ❌✅➖✅➖ | Trabzonspor ✅✅✅✅✅  
+• H2H: 42 desde 2005: 20V-15E-7D · 2.7 goles/partido · +2.5 en 52%  
+• Bajas: Fenerbahce: sin bajas; Trabzonspor: 2 fuera, 1 duda (Muhammed Cham, Batista Mendy)  
+• Favorito de las casas: Fenerbahce @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 6.4 - 3.7: total +9.5 55% · Fenerbahce +5.5 57% · Trabzonspor +4.5 31%  
+Tarjetas 2.0 - 2.3: total +4.5 42% · Fenerbahce +2.5 32% · Trabzonspor +2.5 40%  
+Faltas 13.0 - 11.3: total +26.5 33% · Fenerbahce +13.5 43% · Trabzonspor +13.5 25%  
+Tiros a puerta 6.7 - 4.0: total +9.5 61% · Fenerbahce +5.5 64% · Trabzonspor +4.5 37%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Trabzonspor + Menos de 4.5 córners de Trabzonspor + Menos de 2.5 tarjetas de Fenerbahce → prob. 35%, cuota justa 2.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Trabzonspor + Menos de 4.5 córners de Trabzonspor + Menos de 2.5 tarjetas de Fenerbahce + Más de 2.5 goles + Más de 5.5 tiros a puerta de Fenerbahce → prob. 18%, cuota justa 5.55  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Trabzonspor + Más de 2.5 goles): cuota Unibet aprox. 2.09 (producto de piernas) · prob. 45% · ventaja -6%  
+
+## Fenerbahce vs Trabzonspor — 13/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 4.5 córners de Fenerbahce** @ **1.38** (Unibet) · prob 68% vs casas 67% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.00 - 1.35)  
+1 51% · X 26% · 2 23%  
+1X 77% · X2 49% · 12 74%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 65%  
+Marcadores: 1-1 10% · 2-1 9% · 2-0 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Fenerbahce ❌✅➖✅➖ | Trabzonspor ✅✅✅✅✅  
+• H2H: 42 desde 2005: 20V-15E-7D · 2.7 goles/partido · +2.5 en 52%  
+• Bajas: Fenerbahce: sin bajas; Trabzonspor: 2 fuera, 1 duda (Muhammed Cham, Batista Mendy)  
+• Favorito de las casas: Fenerbahce @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 6.4 - 3.7: total +9.5 55% · Fenerbahce +5.5 57% · Trabzonspor +4.5 31%  
+Tarjetas 2.0 - 2.3: total +4.5 42% · Fenerbahce +2.5 32% · Trabzonspor +2.5 40%  
+Faltas 13.0 - 11.3: total +26.5 33% · Fenerbahce +13.5 43% · Trabzonspor +13.5 25%  
+Tiros a puerta 6.7 - 4.0: total +9.5 61% · Fenerbahce +5.5 64% · Trabzonspor +4.5 37%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Trabzonspor + Menos de 4.5 córners de Trabzonspor + Menos de 2.5 tarjetas de Fenerbahce → prob. 35%, cuota justa 2.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Trabzonspor + Menos de 4.5 córners de Trabzonspor + Menos de 2.5 tarjetas de Fenerbahce + Más de 2.5 goles + Más de 5.5 tiros a puerta de Fenerbahce → prob. 18%, cuota justa 5.55  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Trabzonspor + Más de 2.5 goles): cuota Unibet aprox. 2.09 (producto de piernas) · prob. 45% · ventaja -6%  
+
+## Fenerbahce vs Trabzonspor — 13/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 6.5 córners de Fenerbahce** @ **1.62** (Unibet) · prob 56% vs casas 57% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.00 - 1.35)  
+1 51% · X 26% · 2 23%  
+1X 77% · X2 49% · 12 74%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 65%  
+Marcadores: 1-1 10% · 2-1 9% · 2-0 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Fenerbahce ❌✅➖✅➖ | Trabzonspor ✅✅✅✅✅  
+• H2H: 42 desde 2005: 20V-15E-7D · 2.7 goles/partido · +2.5 en 52%  
+• Bajas: Fenerbahce: sin bajas; Trabzonspor: 2 fuera, 1 duda (Muhammed Cham, Batista Mendy)  
+• Favorito de las casas: Fenerbahce @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 6.4 - 3.7: total +9.5 55% · Fenerbahce +5.5 57% · Trabzonspor +4.5 31%  
+Tarjetas 2.0 - 2.3: total +4.5 42% · Fenerbahce +2.5 32% · Trabzonspor +2.5 40%  
+Faltas 13.0 - 11.3: total +26.5 33% · Fenerbahce +13.5 43% · Trabzonspor +13.5 25%  
+Tiros a puerta 6.7 - 4.0: total +9.5 61% · Fenerbahce +5.5 64% · Trabzonspor +4.5 37%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Trabzonspor + Menos de 4.5 córners de Trabzonspor + Menos de 2.5 tarjetas de Fenerbahce → prob. 35%, cuota justa 2.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Trabzonspor + Menos de 4.5 córners de Trabzonspor + Menos de 2.5 tarjetas de Fenerbahce + Más de 2.5 goles + Más de 5.5 tiros a puerta de Fenerbahce → prob. 18%, cuota justa 5.55  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Trabzonspor + Más de 2.5 goles): cuota Unibet aprox. 2.09 (producto de piernas) · prob. 45% · ventaja -6%  
+
+## Fenerbahce vs Trabzonspor — 13/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 2.5 córners de Trabzonspor** @ **1.34** (Unibet) · prob 68% vs casas 68% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.00 - 1.35)  
+1 51% · X 26% · 2 23%  
+1X 77% · X2 49% · 12 74%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 65%  
+Marcadores: 1-1 10% · 2-1 9% · 2-0 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Fenerbahce ❌✅➖✅➖ | Trabzonspor ✅✅✅✅✅  
+• H2H: 42 desde 2005: 20V-15E-7D · 2.7 goles/partido · +2.5 en 52%  
+• Bajas: Fenerbahce: sin bajas; Trabzonspor: 2 fuera, 1 duda (Muhammed Cham, Batista Mendy)  
+• Favorito de las casas: Fenerbahce @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 6.4 - 3.7: total +9.5 55% · Fenerbahce +5.5 57% · Trabzonspor +4.5 31%  
+Tarjetas 2.0 - 2.3: total +4.5 42% · Fenerbahce +2.5 32% · Trabzonspor +2.5 40%  
+Faltas 13.0 - 11.3: total +26.5 33% · Fenerbahce +13.5 43% · Trabzonspor +13.5 25%  
+Tiros a puerta 6.7 - 4.0: total +9.5 61% · Fenerbahce +5.5 64% · Trabzonspor +4.5 37%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Trabzonspor + Menos de 4.5 córners de Trabzonspor + Menos de 2.5 tarjetas de Fenerbahce → prob. 35%, cuota justa 2.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Trabzonspor + Menos de 4.5 córners de Trabzonspor + Menos de 2.5 tarjetas de Fenerbahce + Más de 2.5 goles + Más de 5.5 tiros a puerta de Fenerbahce → prob. 18%, cuota justa 5.55  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Trabzonspor + Más de 2.5 goles): cuota Unibet aprox. 2.09 (producto de piernas) · prob. 45% · ventaja -6%  
+
+## Fenerbahce vs Trabzonspor — 13/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 4.5 córners de Trabzonspor** @ **1.48** (Unibet) · prob 65% vs casas 62% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.00 - 1.35)  
+1 51% · X 26% · 2 23%  
+1X 77% · X2 49% · 12 74%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 65%  
+Marcadores: 1-1 10% · 2-1 9% · 2-0 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Fenerbahce ❌✅➖✅➖ | Trabzonspor ✅✅✅✅✅  
+• H2H: 42 desde 2005: 20V-15E-7D · 2.7 goles/partido · +2.5 en 52%  
+• Bajas: Fenerbahce: sin bajas; Trabzonspor: 2 fuera, 1 duda (Muhammed Cham, Batista Mendy)  
+• Favorito de las casas: Fenerbahce @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 6.4 - 3.7: total +9.5 55% · Fenerbahce +5.5 57% · Trabzonspor +4.5 31%  
+Tarjetas 2.0 - 2.3: total +4.5 42% · Fenerbahce +2.5 32% · Trabzonspor +2.5 40%  
+Faltas 13.0 - 11.3: total +26.5 33% · Fenerbahce +13.5 43% · Trabzonspor +13.5 25%  
+Tiros a puerta 6.7 - 4.0: total +9.5 61% · Fenerbahce +5.5 64% · Trabzonspor +4.5 37%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Trabzonspor + Menos de 4.5 córners de Trabzonspor + Menos de 2.5 tarjetas de Fenerbahce → prob. 35%, cuota justa 2.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Trabzonspor + Menos de 4.5 córners de Trabzonspor + Menos de 2.5 tarjetas de Fenerbahce + Más de 2.5 goles + Más de 5.5 tiros a puerta de Fenerbahce → prob. 18%, cuota justa 5.55  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Trabzonspor + Más de 2.5 goles): cuota Unibet aprox. 2.09 (producto de piernas) · prob. 45% · ventaja -6%  
 
 ## Rennes vs Monaco — 13/12 · 17:15
 
@@ -9822,6 +9429,8 @@ Faltas 11.8 - 12.2: total +24.5 45% · Rennes +12.5 41% · Monaco +12.5 44%
 Tiros a puerta 5.4 - 4.0: total +9.5 47% · Rennes +5.5 45% · Monaco +4.5 38%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Rennes + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Monaco → prob. 27%, cuota justa 3.76 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Rennes + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Monaco + Menos de 10.5 córners + Menos de 12.5 faltas de Rennes → prob. 10%, cuota justa 9.72  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 4.03 (producto de piernas) · prob. 27% · ventaja +7% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Monaco): cuota Unibet aprox. 2.53 (producto de piernas) · prob. 49% · ventaja +24% → 1 u en la banca de simulación  
 
 ## Avellino vs Empoli — 13/12 · 17:15
 
@@ -9847,6 +9456,325 @@ Faltas 11.3 - 15.3: total +26.5 49% · Avellino +13.5 25% · Empoli +13.5 65%
 Tiros a puerta 6.2 - 3.2: total +9.5 45% · Avellino +5.5 56% · Empoli +4.5 22%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Empoli + Menos de 13.5 faltas de Avellino + Menos de 2.5 tarjetas de Avellino → prob. 44%, cuota justa 2.29 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Empoli + Menos de 13.5 faltas de Avellino + Menos de 2.5 tarjetas de Avellino + Menos de 4.5 córners de Empoli + Más de 2.5 goles → prob. 15%, cuota justa 6.57  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Empoli + Más de 2.5 goles): cuota Unibet aprox. 2.63 (producto de piernas) · prob. 36% · ventaja -5%  
+
+## Rennes vs Monaco — 13/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 2.5 córners de Rennes** @ **1.14** (Unibet) · prob 82% vs casas 80% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.84 - 1.40)  
+1 44% · X 28% · 2 28%  
+1X 72% · X2 56% · 12 72%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 64%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Rennes ❌❌➖❌✅ | Monaco ❌➖➖✅✅  
+• H2H: 37 desde 2005: 11V-7E-19D · 2.7 goles/partido · +2.5 en 51%  
+• Bajas: Rennes: 1 fuera, 3 duda (Brice Samba); Monaco: 0 fuera, 3 duda  
+• Favorito de las casas: Rennes @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 4.4: total +10.5 38% · Rennes +5.5 42% · Monaco +4.5 44%  
+Tarjetas 1.6 - 2.1: total +4.5 32% · Rennes +2.5 23% · Monaco +2.5 35%  
+Faltas 11.8 - 12.2: total +24.5 45% · Rennes +12.5 41% · Monaco +12.5 44%  
+Tiros a puerta 5.4 - 4.0: total +9.5 47% · Rennes +5.5 45% · Monaco +4.5 38%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Rennes + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Monaco → prob. 27%, cuota justa 3.76 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Rennes + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Monaco + Menos de 10.5 córners + Menos de 12.5 faltas de Rennes → prob. 10%, cuota justa 9.72  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 4.03 (producto de piernas) · prob. 27% · ventaja +7% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Monaco): cuota Unibet aprox. 2.53 (producto de piernas) · prob. 49% · ventaja +24% → 1 u en la banca de simulación  
+
+## Rennes vs Monaco — 13/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 7.5 córners de Rennes** @ **1.18** (Unibet) · prob 79% vs casas 78% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.84 - 1.40)  
+1 44% · X 28% · 2 28%  
+1X 72% · X2 56% · 12 72%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 64%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Rennes ❌❌➖❌✅ | Monaco ❌➖➖✅✅  
+• H2H: 37 desde 2005: 11V-7E-19D · 2.7 goles/partido · +2.5 en 51%  
+• Bajas: Rennes: 1 fuera, 3 duda (Brice Samba); Monaco: 0 fuera, 3 duda  
+• Favorito de las casas: Rennes @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 4.4: total +10.5 38% · Rennes +5.5 42% · Monaco +4.5 44%  
+Tarjetas 1.6 - 2.1: total +4.5 32% · Rennes +2.5 23% · Monaco +2.5 35%  
+Faltas 11.8 - 12.2: total +24.5 45% · Rennes +12.5 41% · Monaco +12.5 44%  
+Tiros a puerta 5.4 - 4.0: total +9.5 47% · Rennes +5.5 45% · Monaco +4.5 38%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Rennes + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Monaco → prob. 27%, cuota justa 3.76 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Rennes + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Monaco + Menos de 10.5 córners + Menos de 12.5 faltas de Rennes → prob. 10%, cuota justa 9.72  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 4.03 (producto de piernas) · prob. 27% · ventaja +7% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Monaco): cuota Unibet aprox. 2.53 (producto de piernas) · prob. 49% · ventaja +24% → 1 u en la banca de simulación  
+
+## Rennes vs Monaco — 13/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 5.5 córners de Monaco** @ **1.37** (Unibet) · prob 69% vs casas 67% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.84 - 1.40)  
+1 44% · X 28% · 2 28%  
+1X 72% · X2 56% · 12 72%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 64%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Rennes ❌❌➖❌✅ | Monaco ❌➖➖✅✅  
+• H2H: 37 desde 2005: 11V-7E-19D · 2.7 goles/partido · +2.5 en 51%  
+• Bajas: Rennes: 1 fuera, 3 duda (Brice Samba); Monaco: 0 fuera, 3 duda  
+• Favorito de las casas: Rennes @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 4.4: total +10.5 38% · Rennes +5.5 42% · Monaco +4.5 44%  
+Tarjetas 1.6 - 2.1: total +4.5 32% · Rennes +2.5 23% · Monaco +2.5 35%  
+Faltas 11.8 - 12.2: total +24.5 45% · Rennes +12.5 41% · Monaco +12.5 44%  
+Tiros a puerta 5.4 - 4.0: total +9.5 47% · Rennes +5.5 45% · Monaco +4.5 38%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Rennes + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Monaco → prob. 27%, cuota justa 3.76 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Rennes + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Monaco + Menos de 10.5 córners + Menos de 12.5 faltas de Rennes → prob. 10%, cuota justa 9.72  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 4.03 (producto de piernas) · prob. 27% · ventaja +7% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Monaco): cuota Unibet aprox. 2.53 (producto de piernas) · prob. 49% · ventaja +24% → 1 u en la banca de simulación  
+
+## Rennes vs Monaco — 13/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 2.5 córners de Monaco** @ **1.22** (Unibet) · prob 76% vs casas 75% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.84 - 1.40)  
+1 44% · X 28% · 2 28%  
+1X 72% · X2 56% · 12 72%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 64%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Rennes ❌❌➖❌✅ | Monaco ❌➖➖✅✅  
+• H2H: 37 desde 2005: 11V-7E-19D · 2.7 goles/partido · +2.5 en 51%  
+• Bajas: Rennes: 1 fuera, 3 duda (Brice Samba); Monaco: 0 fuera, 3 duda  
+• Favorito de las casas: Rennes @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 4.4: total +10.5 38% · Rennes +5.5 42% · Monaco +4.5 44%  
+Tarjetas 1.6 - 2.1: total +4.5 32% · Rennes +2.5 23% · Monaco +2.5 35%  
+Faltas 11.8 - 12.2: total +24.5 45% · Rennes +12.5 41% · Monaco +12.5 44%  
+Tiros a puerta 5.4 - 4.0: total +9.5 47% · Rennes +5.5 45% · Monaco +4.5 38%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Rennes + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Monaco → prob. 27%, cuota justa 3.76 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Rennes + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Monaco + Menos de 10.5 córners + Menos de 12.5 faltas de Rennes → prob. 10%, cuota justa 9.72  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 4.03 (producto de piernas) · prob. 27% · ventaja +7% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Monaco): cuota Unibet aprox. 2.53 (producto de piernas) · prob. 49% · ventaja +24% → 1 u en la banca de simulación  
+
+## Rennes vs Monaco — 13/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Más de 7.5 córners** @ **1.28** (Unibet) · prob 72% vs casas 72% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.84 - 1.40)  
+1 44% · X 28% · 2 28%  
+1X 72% · X2 56% · 12 72%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 64%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Rennes ❌❌➖❌✅ | Monaco ❌➖➖✅✅  
+• H2H: 37 desde 2005: 11V-7E-19D · 2.7 goles/partido · +2.5 en 51%  
+• Bajas: Rennes: 1 fuera, 3 duda (Brice Samba); Monaco: 0 fuera, 3 duda  
+• Favorito de las casas: Rennes @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 4.4: total +10.5 38% · Rennes +5.5 42% · Monaco +4.5 44%  
+Tarjetas 1.6 - 2.1: total +4.5 32% · Rennes +2.5 23% · Monaco +2.5 35%  
+Faltas 11.8 - 12.2: total +24.5 45% · Rennes +12.5 41% · Monaco +12.5 44%  
+Tiros a puerta 5.4 - 4.0: total +9.5 47% · Rennes +5.5 45% · Monaco +4.5 38%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Rennes + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Monaco → prob. 27%, cuota justa 3.76 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Rennes + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Monaco + Menos de 10.5 córners + Menos de 12.5 faltas de Rennes → prob. 10%, cuota justa 9.72  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 4.03 (producto de piernas) · prob. 27% · ventaja +7% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Monaco): cuota Unibet aprox. 2.53 (producto de piernas) · prob. 49% · ventaja +24% → 1 u en la banca de simulación  
+
+## Rennes vs Monaco — 13/12 · 17:15
+
+👀 candidata · 🇫🇷 Ligue 1 · **Menos de 12.5 córners** @ **1.19** (Unibet) · prob 79% vs casas 77% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.84 - 1.40)  
+1 44% · X 28% · 2 28%  
+1X 72% · X2 56% · 12 72%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 64%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 7% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Rennes ❌❌➖❌✅ | Monaco ❌➖➖✅✅  
+• H2H: 37 desde 2005: 11V-7E-19D · 2.7 goles/partido · +2.5 en 51%  
+• Bajas: Rennes: 1 fuera, 3 duda (Brice Samba); Monaco: 0 fuera, 3 duda  
+• Favorito de las casas: Rennes @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 5.3 - 4.4: total +10.5 38% · Rennes +5.5 42% · Monaco +4.5 44%  
+Tarjetas 1.6 - 2.1: total +4.5 32% · Rennes +2.5 23% · Monaco +2.5 35%  
+Faltas 11.8 - 12.2: total +24.5 45% · Rennes +12.5 41% · Monaco +12.5 44%  
+Tiros a puerta 5.4 - 4.0: total +9.5 47% · Rennes +5.5 45% · Monaco +4.5 38%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Rennes + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Monaco → prob. 27%, cuota justa 3.76 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Rennes + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Monaco + Menos de 10.5 córners + Menos de 12.5 faltas de Rennes → prob. 10%, cuota justa 9.72  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 4.03 (producto de piernas) · prob. 27% · ventaja +7% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Rennes + Menos de 4.5 tiros a puerta de Monaco): cuota Unibet aprox. 2.53 (producto de piernas) · prob. 49% · ventaja +24% → 1 u en la banca de simulación  
+
+## Avellino vs Empoli — 13/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Más de 5.5 córners de Avellino** @ **1.97** (Unibet) · prob 50% vs casas 46% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.82 - 1.07)  
+1 59% · X 24% · 2 16%  
+1X 84% · X2 41% · 12 76%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 56%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Avellino ✅✅❌➖❌ | Empoli ❌❌➖➖❌  
+• H2H: 8 desde 2009: 3V-2E-3D · 2.0 goles/partido · +2.5 en 25%  
+• Bajas: Avellino: 2 fuera, 0 duda (Andrea Favilli, Antony Iannarilli); Empoli: sin bajas  
+• Favorito de las casas: Avellino @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.9: total +9.5 54% · Avellino +5.5 54% · Empoli +4.5 35%  
+Tarjetas 1.9 - 2.5: total +4.5 44% · Avellino +2.5 29% · Empoli +2.5 46%  
+Faltas 11.3 - 15.3: total +26.5 49% · Avellino +13.5 25% · Empoli +13.5 65%  
+Tiros a puerta 6.2 - 3.2: total +9.5 45% · Avellino +5.5 56% · Empoli +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Empoli + Menos de 13.5 faltas de Avellino + Menos de 2.5 tarjetas de Avellino → prob. 44%, cuota justa 2.29 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Empoli + Menos de 13.5 faltas de Avellino + Menos de 2.5 tarjetas de Avellino + Menos de 4.5 córners de Empoli + Más de 2.5 goles → prob. 15%, cuota justa 6.57  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Empoli + Más de 2.5 goles): cuota Unibet aprox. 2.63 (producto de piernas) · prob. 36% · ventaja -5%  
+
+## Avellino vs Empoli — 13/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 5.5 córners de Avellino** @ **1.65** (Unibet) · prob 50% vs casas 54% · ventaja -17%
+
+- ❌ Valor: ventaja -17% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.82 - 1.07)  
+1 59% · X 24% · 2 16%  
+1X 84% · X2 41% · 12 76%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 56%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Avellino ✅✅❌➖❌ | Empoli ❌❌➖➖❌  
+• H2H: 8 desde 2009: 3V-2E-3D · 2.0 goles/partido · +2.5 en 25%  
+• Bajas: Avellino: 2 fuera, 0 duda (Andrea Favilli, Antony Iannarilli); Empoli: sin bajas  
+• Favorito de las casas: Avellino @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.9: total +9.5 54% · Avellino +5.5 54% · Empoli +4.5 35%  
+Tarjetas 1.9 - 2.5: total +4.5 44% · Avellino +2.5 29% · Empoli +2.5 46%  
+Faltas 11.3 - 15.3: total +26.5 49% · Avellino +13.5 25% · Empoli +13.5 65%  
+Tiros a puerta 6.2 - 3.2: total +9.5 45% · Avellino +5.5 56% · Empoli +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Empoli + Menos de 13.5 faltas de Avellino + Menos de 2.5 tarjetas de Avellino → prob. 44%, cuota justa 2.29 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Empoli + Menos de 13.5 faltas de Avellino + Menos de 2.5 tarjetas de Avellino + Menos de 4.5 córners de Empoli + Más de 2.5 goles → prob. 15%, cuota justa 6.57  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Empoli + Más de 2.5 goles): cuota Unibet aprox. 2.63 (producto de piernas) · prob. 36% · ventaja -5%  
+
+## Avellino vs Empoli — 13/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Más de 9.5 córners** @ **1.92** (Unibet) · prob 50% vs casas 47% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.82 - 1.07)  
+1 59% · X 24% · 2 16%  
+1X 84% · X2 41% · 12 76%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 56%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Avellino ✅✅❌➖❌ | Empoli ❌❌➖➖❌  
+• H2H: 8 desde 2009: 3V-2E-3D · 2.0 goles/partido · +2.5 en 25%  
+• Bajas: Avellino: 2 fuera, 0 duda (Andrea Favilli, Antony Iannarilli); Empoli: sin bajas  
+• Favorito de las casas: Avellino @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.9: total +9.5 54% · Avellino +5.5 54% · Empoli +4.5 35%  
+Tarjetas 1.9 - 2.5: total +4.5 44% · Avellino +2.5 29% · Empoli +2.5 46%  
+Faltas 11.3 - 15.3: total +26.5 49% · Avellino +13.5 25% · Empoli +13.5 65%  
+Tiros a puerta 6.2 - 3.2: total +9.5 45% · Avellino +5.5 56% · Empoli +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Empoli + Menos de 13.5 faltas de Avellino + Menos de 2.5 tarjetas de Avellino → prob. 44%, cuota justa 2.29 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Empoli + Menos de 13.5 faltas de Avellino + Menos de 2.5 tarjetas de Avellino + Menos de 4.5 córners de Empoli + Más de 2.5 goles → prob. 15%, cuota justa 6.57  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Empoli + Más de 2.5 goles): cuota Unibet aprox. 2.63 (producto de piernas) · prob. 36% · ventaja -5%  
+
+## Avellino vs Empoli — 13/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 10.5 córners** @ **1.42** (Unibet) · prob 60% vs casas 63% · ventaja -14%
+
+- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.82 - 1.07)  
+1 59% · X 24% · 2 16%  
+1X 84% · X2 41% · 12 76%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 56%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Avellino ✅✅❌➖❌ | Empoli ❌❌➖➖❌  
+• H2H: 8 desde 2009: 3V-2E-3D · 2.0 goles/partido · +2.5 en 25%  
+• Bajas: Avellino: 2 fuera, 0 duda (Andrea Favilli, Antony Iannarilli); Empoli: sin bajas  
+• Favorito de las casas: Avellino @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.9: total +9.5 54% · Avellino +5.5 54% · Empoli +4.5 35%  
+Tarjetas 1.9 - 2.5: total +4.5 44% · Avellino +2.5 29% · Empoli +2.5 46%  
+Faltas 11.3 - 15.3: total +26.5 49% · Avellino +13.5 25% · Empoli +13.5 65%  
+Tiros a puerta 6.2 - 3.2: total +9.5 45% · Avellino +5.5 56% · Empoli +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Empoli + Menos de 13.5 faltas de Avellino + Menos de 2.5 tarjetas de Avellino → prob. 44%, cuota justa 2.29 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Empoli + Menos de 13.5 faltas de Avellino + Menos de 2.5 tarjetas de Avellino + Menos de 4.5 córners de Empoli + Más de 2.5 goles → prob. 15%, cuota justa 6.57  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Empoli + Más de 2.5 goles): cuota Unibet aprox. 2.63 (producto de piernas) · prob. 36% · ventaja -5%  
+
+## Avellino vs Empoli — 13/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Más de 3.5 córners de Empoli** @ **1.74** (Unibet) · prob 52% vs casas 52% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.82 - 1.07)  
+1 59% · X 24% · 2 16%  
+1X 84% · X2 41% · 12 76%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 56%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Avellino ✅✅❌➖❌ | Empoli ❌❌➖➖❌  
+• H2H: 8 desde 2009: 3V-2E-3D · 2.0 goles/partido · +2.5 en 25%  
+• Bajas: Avellino: 2 fuera, 0 duda (Andrea Favilli, Antony Iannarilli); Empoli: sin bajas  
+• Favorito de las casas: Avellino @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.9: total +9.5 54% · Avellino +5.5 54% · Empoli +4.5 35%  
+Tarjetas 1.9 - 2.5: total +4.5 44% · Avellino +2.5 29% · Empoli +2.5 46%  
+Faltas 11.3 - 15.3: total +26.5 49% · Avellino +13.5 25% · Empoli +13.5 65%  
+Tiros a puerta 6.2 - 3.2: total +9.5 45% · Avellino +5.5 56% · Empoli +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Empoli + Menos de 13.5 faltas de Avellino + Menos de 2.5 tarjetas de Avellino → prob. 44%, cuota justa 2.29 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Empoli + Menos de 13.5 faltas de Avellino + Menos de 2.5 tarjetas de Avellino + Menos de 4.5 córners de Empoli + Más de 2.5 goles → prob. 15%, cuota justa 6.57  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Empoli + Más de 2.5 goles): cuota Unibet aprox. 2.63 (producto de piernas) · prob. 36% · ventaja -5%  
+
+## Avellino vs Empoli — 13/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Empoli** @ **1.43** (Unibet) · prob 64% vs casas 63% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.82 - 1.07)  
+1 59% · X 24% · 2 16%  
+1X 84% · X2 41% · 12 76%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 56%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Avellino ✅✅❌➖❌ | Empoli ❌❌➖➖❌  
+• H2H: 8 desde 2009: 3V-2E-3D · 2.0 goles/partido · +2.5 en 25%  
+• Bajas: Avellino: 2 fuera, 0 duda (Andrea Favilli, Antony Iannarilli); Empoli: sin bajas  
+• Favorito de las casas: Avellino @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.9: total +9.5 54% · Avellino +5.5 54% · Empoli +4.5 35%  
+Tarjetas 1.9 - 2.5: total +4.5 44% · Avellino +2.5 29% · Empoli +2.5 46%  
+Faltas 11.3 - 15.3: total +26.5 49% · Avellino +13.5 25% · Empoli +13.5 65%  
+Tiros a puerta 6.2 - 3.2: total +9.5 45% · Avellino +5.5 56% · Empoli +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Empoli + Menos de 13.5 faltas de Avellino + Menos de 2.5 tarjetas de Avellino → prob. 44%, cuota justa 2.29 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Empoli + Menos de 13.5 faltas de Avellino + Menos de 2.5 tarjetas de Avellino + Menos de 4.5 córners de Empoli + Más de 2.5 goles → prob. 15%, cuota justa 6.57  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Empoli + Más de 2.5 goles): cuota Unibet aprox. 2.63 (producto de piernas) · prob. 36% · ventaja -5%  
 
 ## GKS Katowice vs Wisla — 13/12 · 17:30
 
