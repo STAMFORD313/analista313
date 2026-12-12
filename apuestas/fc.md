@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 12/12/2026 19:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## CIDCUDI vs SDI — 12/12 · 19:22
-
-👀 candidata · 🎮⚽ FC 27 · A-League · **Gana SDI** @ **1.73** (Unibet) · prob 68% vs casas 51% · ventaja +18%
-
-- ✅ Valor: ventaja +18% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 101.300 partidos)  
-Goles esperados: CIDCUDI 2.76 · SDI 3.74  
-Ganador: CIDCUDI 18% · empate 14% · SDI 68%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap SDI: −1.5 41% · −2.5 27%  
-🔎 **Claves**  
-• Forma: CIDCUDI ✅✅➖➖➖ | SDI ✅❌✅✅➖  
-• Partidos: CIDCUDI 405 | SDI 1022  
-• Liga: A-League  
-• Unibet: 1 2.85 · X 4.80 · 2 1.73 (sin margen 31%/18%/51%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.73 (+18%) · Paf España 1.73 (+18%)  
-
-## Mani vs Cofi111 — 12/12 · 19:23
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana Mani** @ **2.55** (Unibet) · prob 43% vs casas 34% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 101.300 partidos)  
-Goles esperados: Mani 2.98 · Cofi111 2.85  
-Ganador: Mani 43% · empate 18% · Cofi111 39%  
-Total: más de 5.5 goles 53% · menos 47%  
-Hándicap Mani: −1.5 28% · −2.5 16%  
-🔎 **Claves**  
-• Forma: Mani ✅✅➖❌❌ | Cofi111 ✅❌❌✅✅  
-• Partidos: Mani 1403 | Cofi111 37  
-• Liga: Champions League A  
-• Unibet: 1 2.55 · X 4.50 · 2 1.89 (sin margen 34%/19%/46%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+10%) · Paf España 2.55 (+10%)  
+Actualizado 12/12/2026 19:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## lzrn vs llulle — 12/12 · 19:26
 
@@ -58,6 +20,25 @@ Hándicap llulle: −1.5 29% · −2.5 17%
 • Liga: Super Lig  
 • Unibet: 1 2.02 · X 3.90 · 2 2.50 (sin margen 43%/22%/35%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.50 (+7%) · Paf España 2.50 (+7%)  
+
+## kanufriev vs CIDCUDI — 12/12 · 19:34
+
+👀 candidata · 🎮⚽ FC 27 · A-League · **Gana kanufriev** @ **1.40** (Unibet) · prob 78% vs casas 62% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 101.332 partidos)  
+Goles esperados: kanufriev 3.81 · CIDCUDI 2.30  
+Ganador: kanufriev 78% · empate 11% · CIDCUDI 10%  
+Total: más de 6.5 goles 41% · menos 59%  
+Hándicap kanufriev: −1.5 49% · −2.5 33%  
+🔎 **Claves**  
+• Forma: kanufriev ✅✅➖❌❌ | CIDCUDI ➖➖➖❌❌  
+• Partidos: kanufriev 520 | CIDCUDI 407  
+• Liga: A-League  
+• Unibet: 1 1.40 · X 5.30 · 2 4.00 (sin margen 62%/16%/22%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.40 (+10%) · Paf España 1.40 (+10%)  
 
 ## Dicca vs lzrn — 12/12 · 19:38
 

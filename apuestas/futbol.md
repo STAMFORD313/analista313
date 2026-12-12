@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 12/12/2026 19:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 12/12/2026 19:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## SK Rapid vs Ried — 12/12 · 19:30
 
@@ -9946,6 +9946,163 @@ Faltas 9.7 - 11.0: total +22.5 34% · Gent +11.5 27% · St Truiden +11.5 42%
 Tiros a puerta 4.8 - 4.2: total +9.5 42% · Gent +5.5 36% · St Truiden +4.5 41%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Gent + Menos de 11.5 faltas de Gent + Menos de 5.5 tiros a puerta de Gent → prob. 35%, cuota justa 2.88 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Gent + Menos de 11.5 faltas de Gent + Menos de 5.5 tiros a puerta de Gent + Más de 2.5 goles → prob. 17%, cuota justa 5.89  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Gent + Más de 2.5 goles): cuota Unibet aprox. 2.45 (producto de piernas) · prob. 32% · ventaja -22%  
+
+## Gent vs St Truiden — 13/12 · 19:15
+
+👀 candidata · 🇧🇪 Pro League · **Más de 9.5 córners** @ **1.72** (Unibet) · prob 55% vs casas 53% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.79 - 1.21)  
+1 41% · X 28% · 2 31%  
+1X 69% · X2 59% · 12 72%  
++1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 59%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 8% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Gent ✅❌✅❌❌ | St Truiden ❌❌✅➖➖  
+• H2H: 38 desde 2005: 18V-9E-11D · 2.8 goles/partido · +2.5 en 53%  
+• Bajas: Gent: sin bajas; St Truiden: sin bajas  
+• Favorito de las casas: Gent @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.8: total +10.5 45% · Gent +5.5 45% · St Truiden +4.5 49%  
+Tarjetas 1.8 - 2.2: total +4.5 36% · Gent +2.5 27% · St Truiden +2.5 37%  
+Faltas 9.7 - 11.0: total +22.5 34% · Gent +11.5 27% · St Truiden +11.5 42%  
+Tiros a puerta 4.8 - 4.2: total +9.5 42% · Gent +5.5 36% · St Truiden +4.5 41%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Gent + Menos de 11.5 faltas de Gent + Menos de 5.5 tiros a puerta de Gent → prob. 35%, cuota justa 2.88 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Gent + Menos de 11.5 faltas de Gent + Menos de 5.5 tiros a puerta de Gent + Más de 2.5 goles → prob. 17%, cuota justa 5.89  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Gent + Más de 2.5 goles): cuota Unibet aprox. 2.45 (producto de piernas) · prob. 32% · ventaja -22%  
+
+## Gent vs St Truiden — 13/12 · 19:15
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 12.5 córners** @ **1.24** (Unibet) · prob 75% vs casas 74% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.79 - 1.21)  
+1 41% · X 28% · 2 31%  
+1X 69% · X2 59% · 12 72%  
++1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 59%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 8% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Gent ✅❌✅❌❌ | St Truiden ❌❌✅➖➖  
+• H2H: 38 desde 2005: 18V-9E-11D · 2.8 goles/partido · +2.5 en 53%  
+• Bajas: Gent: sin bajas; St Truiden: sin bajas  
+• Favorito de las casas: Gent @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.8: total +10.5 45% · Gent +5.5 45% · St Truiden +4.5 49%  
+Tarjetas 1.8 - 2.2: total +4.5 36% · Gent +2.5 27% · St Truiden +2.5 37%  
+Faltas 9.7 - 11.0: total +22.5 34% · Gent +11.5 27% · St Truiden +11.5 42%  
+Tiros a puerta 4.8 - 4.2: total +9.5 42% · Gent +5.5 36% · St Truiden +4.5 41%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Gent + Menos de 11.5 faltas de Gent + Menos de 5.5 tiros a puerta de Gent → prob. 35%, cuota justa 2.88 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Gent + Menos de 11.5 faltas de Gent + Menos de 5.5 tiros a puerta de Gent + Más de 2.5 goles → prob. 17%, cuota justa 5.89  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Gent + Más de 2.5 goles): cuota Unibet aprox. 2.45 (producto de piernas) · prob. 32% · ventaja -22%  
+
+## Gent vs St Truiden — 13/12 · 19:15
+
+👀 candidata · 🇧🇪 Pro League · **Más de 4.5 córners de Gent** @ **1.60** (Unibet) · prob 58% vs casas 57% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.79 - 1.21)  
+1 41% · X 28% · 2 31%  
+1X 69% · X2 59% · 12 72%  
++1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 59%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 8% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Gent ✅❌✅❌❌ | St Truiden ❌❌✅➖➖  
+• H2H: 38 desde 2005: 18V-9E-11D · 2.8 goles/partido · +2.5 en 53%  
+• Bajas: Gent: sin bajas; St Truiden: sin bajas  
+• Favorito de las casas: Gent @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.8: total +10.5 45% · Gent +5.5 45% · St Truiden +4.5 49%  
+Tarjetas 1.8 - 2.2: total +4.5 36% · Gent +2.5 27% · St Truiden +2.5 37%  
+Faltas 9.7 - 11.0: total +22.5 34% · Gent +11.5 27% · St Truiden +11.5 42%  
+Tiros a puerta 4.8 - 4.2: total +9.5 42% · Gent +5.5 36% · St Truiden +4.5 41%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Gent + Menos de 11.5 faltas de Gent + Menos de 5.5 tiros a puerta de Gent → prob. 35%, cuota justa 2.88 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Gent + Menos de 11.5 faltas de Gent + Menos de 5.5 tiros a puerta de Gent + Más de 2.5 goles → prob. 17%, cuota justa 5.89  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Gent + Más de 2.5 goles): cuota Unibet aprox. 2.45 (producto de piernas) · prob. 32% · ventaja -22%  
+
+## Gent vs St Truiden — 13/12 · 19:15
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 6.5 córners de Gent** @ **1.37** (Unibet) · prob 67% vs casas 67% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.79 - 1.21)  
+1 41% · X 28% · 2 31%  
+1X 69% · X2 59% · 12 72%  
++1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 59%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 8% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Gent ✅❌✅❌❌ | St Truiden ❌❌✅➖➖  
+• H2H: 38 desde 2005: 18V-9E-11D · 2.8 goles/partido · +2.5 en 53%  
+• Bajas: Gent: sin bajas; St Truiden: sin bajas  
+• Favorito de las casas: Gent @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.8: total +10.5 45% · Gent +5.5 45% · St Truiden +4.5 49%  
+Tarjetas 1.8 - 2.2: total +4.5 36% · Gent +2.5 27% · St Truiden +2.5 37%  
+Faltas 9.7 - 11.0: total +22.5 34% · Gent +11.5 27% · St Truiden +11.5 42%  
+Tiros a puerta 4.8 - 4.2: total +9.5 42% · Gent +5.5 36% · St Truiden +4.5 41%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Gent + Menos de 11.5 faltas de Gent + Menos de 5.5 tiros a puerta de Gent → prob. 35%, cuota justa 2.88 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Gent + Menos de 11.5 faltas de Gent + Menos de 5.5 tiros a puerta de Gent + Más de 2.5 goles → prob. 17%, cuota justa 5.89  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Gent + Más de 2.5 goles): cuota Unibet aprox. 2.45 (producto de piernas) · prob. 32% · ventaja -22%  
+
+## Gent vs St Truiden — 13/12 · 19:15
+
+👀 candidata · 🇧🇪 Pro League · **Más de 3.5 córners de St Truiden** @ **1.48** (Unibet) · prob 64% vs casas 62% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.79 - 1.21)  
+1 41% · X 28% · 2 31%  
+1X 69% · X2 59% · 12 72%  
++1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 59%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 8% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Gent ✅❌✅❌❌ | St Truiden ❌❌✅➖➖  
+• H2H: 38 desde 2005: 18V-9E-11D · 2.8 goles/partido · +2.5 en 53%  
+• Bajas: Gent: sin bajas; St Truiden: sin bajas  
+• Favorito de las casas: Gent @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.8: total +10.5 45% · Gent +5.5 45% · St Truiden +4.5 49%  
+Tarjetas 1.8 - 2.2: total +4.5 36% · Gent +2.5 27% · St Truiden +2.5 37%  
+Faltas 9.7 - 11.0: total +22.5 34% · Gent +11.5 27% · St Truiden +11.5 42%  
+Tiros a puerta 4.8 - 4.2: total +9.5 42% · Gent +5.5 36% · St Truiden +4.5 41%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Gent + Menos de 11.5 faltas de Gent + Menos de 5.5 tiros a puerta de Gent → prob. 35%, cuota justa 2.88 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Gent + Menos de 11.5 faltas de Gent + Menos de 5.5 tiros a puerta de Gent + Más de 2.5 goles → prob. 17%, cuota justa 5.89  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Gent + Más de 2.5 goles): cuota Unibet aprox. 2.45 (producto de piernas) · prob. 32% · ventaja -22%  
+
+## Gent vs St Truiden — 13/12 · 19:15
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 5.5 córners de St Truiden** @ **1.41** (Unibet) · prob 65% vs casas 65% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.79 - 1.21)  
+1 41% · X 28% · 2 31%  
+1X 69% · X2 59% · 12 72%  
++1.5 81% · +2.5 58% · +3.5 35% · Ambos marcan 59%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 8% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Gent ✅❌✅❌❌ | St Truiden ❌❌✅➖➖  
+• H2H: 38 desde 2005: 18V-9E-11D · 2.8 goles/partido · +2.5 en 53%  
+• Bajas: Gent: sin bajas; St Truiden: sin bajas  
+• Favorito de las casas: Gent @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.8: total +10.5 45% · Gent +5.5 45% · St Truiden +4.5 49%  
+Tarjetas 1.8 - 2.2: total +4.5 36% · Gent +2.5 27% · St Truiden +2.5 37%  
+Faltas 9.7 - 11.0: total +22.5 34% · Gent +11.5 27% · St Truiden +11.5 42%  
+Tiros a puerta 4.8 - 4.2: total +9.5 42% · Gent +5.5 36% · St Truiden +4.5 41%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Gent + Menos de 11.5 faltas de Gent + Menos de 5.5 tiros a puerta de Gent → prob. 35%, cuota justa 2.88 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Gent + Menos de 11.5 faltas de Gent + Menos de 5.5 tiros a puerta de Gent + Más de 2.5 goles → prob. 17%, cuota justa 5.89  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Gent + Más de 2.5 goles): cuota Unibet aprox. 2.45 (producto de piernas) · prob. 32% · ventaja -22%  
 
 ## Werder Bremen vs Leverkusen — 13/12 · 19:30
 
