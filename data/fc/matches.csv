@@ -100514,3 +100514,28 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2425354,2026-12-12T02:04:00Z,264799,Champions League A,curuza,hrk,4.0,2.0
 2425355,2026-12-12T02:04:00Z,264799,Champions League A,KravaRK,kirman,4.0,3.0
 2426458,2026-12-12T01:50:00Z,264843,LaLiga 2x6,zaha,nicky,4.0,2.0
+2426022,2026-12-12T02:12:00Z,264823,World Cup B,Totti,Duka,3.0,4.0
+2426023,2026-12-12T02:12:00Z,264823,World Cup B,Ganger_29,w1nkos,4.0,6.0
+2426024,2026-12-12T02:24:00Z,264823,World Cup B,Duka,Ganger_29,2.0,3.0
+2426025,2026-12-12T02:24:00Z,264823,World Cup B,Maxa,Totti,4.0,4.0
+2426026,2026-12-12T02:36:00Z,264823,World Cup B,Ganger_29,Maxa,4.0,5.0
+2426027,2026-12-12T02:36:00Z,264823,World Cup B,w1nkos,Duka,3.0,1.0
+2426801,2026-12-12T02:15:00Z,264789,Champions League B,Lunjo,Shadow,1.0,4.0
+2426802,2026-12-12T02:15:00Z,264789,Champions League B,Mbaba,mixes,4.0,4.0
+2426803,2026-12-12T02:27:00Z,264789,Champions League B,Shadow,Mbaba,4.0,3.0
+2426804,2026-12-12T02:27:00Z,264789,Champions League B,cosske,Lunjo,2.0,3.0
+2426805,2026-12-12T02:39:00Z,264789,Champions League B,Mbaba,cosske,4.0,1.0
+2426806,2026-12-12T02:39:00Z,264789,Champions League B,mixes,Shadow,2.0,4.0
+2426414,2026-12-12T02:16:00Z,264778,Volta International A,Gula14,Yerema,1.0,3.0
+2426415,2026-12-12T02:16:00Z,264778,Volta International A,fantazer,bucho55,3.0,0.0
+2426416,2026-12-12T02:25:00Z,264778,Volta International A,Gula14,bucho55,1.0,2.0
+2426417,2026-12-12T02:25:00Z,264778,Volta International A,Uruchi,Yerema,2.0,2.0
+2426418,2026-12-12T02:34:00Z,264778,Volta International A,bucho55,Uruchi,5.0,2.0
+2426419,2026-12-12T02:34:00Z,264778,Volta International A,fantazer,Gula14,3.0,1.0
+2425356,2026-12-12T02:16:00Z,264799,Champions League A,kirman,curuza,3.0,1.0
+2425357,2026-12-12T02:16:00Z,264799,Champions League A,hrk,Kholys,2.0,4.0
+2425358,2026-12-12T02:28:00Z,264799,Champions League A,Kholys,kirman,2.0,2.0
+2425359,2026-12-12T02:28:00Z,264799,Champions League A,curuza,KravaRK,4.0,3.0
+2425360,2026-12-12T02:40:00Z,264799,Champions League A,Kholys,KravaRK,2.0,2.0
+2426459,2026-12-12T02:08:00Z,264843,LaLiga 2x6,zaha,Kosta,10.0,6.0
+2426460,2026-12-12T02:26:00Z,264843,LaLiga 2x6,nicky,Kosta,4.0,3.0
