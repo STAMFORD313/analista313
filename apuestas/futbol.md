@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 12/12/2026 07:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Gamba Osaka vs Verdy — 12/12 · 08:00
-
-👀 candidata · 🇯🇵 J1 League · **Gana Gamba Osaka** @ **1.76** (Bet365) · prob 54% vs casas 54% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.29 - 0.91)  
-1 48% · X 28% · 2 25%  
-1X 75% · X2 52% · 12 72%  
-+1.5 65% · +2.5 38% · +3.5 18% · Ambos marcan 44%  
-Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 9%  
-🔎 **Claves**  
-• Forma: Gamba Osaka ➖❌❌✅➖ | Verdy ✅➖❌❌✅  
-• H2H: 4 desde 2024: 2V-2E-0D · 2.0 goles/partido · +2.5 en 25%  
-• Bajas: Gamba Osaka: sin bajas; Verdy: sin bajas  
-• Favorito de las casas: Gamba Osaka @ 1.76  
+Actualizado 12/12/2026 08:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Erzurumspor vs Kasimpasa — 12/12 · 11:30
 
