@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 12/12/2026 12:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 12/12/2026 12:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Braunschweig vs Karlsruhe — 12/12 · 13:00
 
@@ -11700,6 +11700,163 @@ Faltas 10.5 - 13.0: total +22.5 56% · Lazio +11.5 37% · Roma +11.5 64%
 Tiros a puerta 4.8 - 4.9: total +9.5 49% · Lazio +5.5 34% · Roma +4.5 52%  
 🧩 Crear apuesta: Menos de 5.5 córners de Lazio + Menos de 5.5 tiros a puerta de Lazio + Más de 11.5 faltas de Roma → prob. 31%, cuota justa 3.22 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 5.5 córners de Lazio + Menos de 5.5 tiros a puerta de Lazio + Más de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Roma → prob. 17%, cuota justa 5.76  
+🎯 Simulada (con cuota: Menos de 5.5 córners de Lazio + Menos de 2.5 tarjetas de Roma): cuota Unibet aprox. 3.73 (producto de piernas) · prob. 42% · ventaja +55% → 1 u en la banca de simulación  
+
+## Lazio vs Roma — 13/12 · 12:30
+
+👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners** @ **1.15** (Unibet) · prob 80% vs casas 80% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 1.50)  
+1 32% · X 28% · 2 39%  
+1X 61% · X2 68% · 12 72%  
++1.5 79% · +2.5 55% · +3.5 32% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 1-2 9% · 0-1 8% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Lazio ✅➖✅✅➖ | Roma ✅✅✅✅❌  
+• H2H: 42 desde 2005: 12V-10E-20D · 2.5 goles/partido · +2.5 en 43%  
+• Bajas: Lazio: 5 fuera, 3 duda (Kenneth Taylor, Nuno Tavares, Fisayo Dele-Bashiru); Roma: 3 fuera, 4 duda (Wesley, Devyne Rensch, Lorenzo Pellegrini)  
+• Favorito de las casas: Roma @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 4.7: total +9.5 46% · Lazio +5.5 33% · Roma +4.5 48%  
+Tarjetas 1.8 - 2.3: total +3.5 57% · Lazio +1.5 55% · Roma +2.5 39%  
+Faltas 10.5 - 13.0: total +22.5 56% · Lazio +11.5 37% · Roma +11.5 64%  
+Tiros a puerta 4.8 - 4.9: total +9.5 49% · Lazio +5.5 34% · Roma +4.5 52%  
+🧩 Crear apuesta: Menos de 5.5 córners de Lazio + Menos de 5.5 tiros a puerta de Lazio + Más de 11.5 faltas de Roma → prob. 31%, cuota justa 3.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Lazio + Menos de 5.5 tiros a puerta de Lazio + Más de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Roma → prob. 17%, cuota justa 5.76  
+🎯 Simulada (con cuota: Menos de 5.5 córners de Lazio + Menos de 2.5 tarjetas de Roma): cuota Unibet aprox. 3.73 (producto de piernas) · prob. 42% · ventaja +55% → 1 u en la banca de simulación  
+
+## Lazio vs Roma — 13/12 · 12:30
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 12.5 córners** @ **1.19** (Unibet) · prob 80% vs casas 78% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 1.50)  
+1 32% · X 28% · 2 39%  
+1X 61% · X2 68% · 12 72%  
++1.5 79% · +2.5 55% · +3.5 32% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 1-2 9% · 0-1 8% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Lazio ✅➖✅✅➖ | Roma ✅✅✅✅❌  
+• H2H: 42 desde 2005: 12V-10E-20D · 2.5 goles/partido · +2.5 en 43%  
+• Bajas: Lazio: 5 fuera, 3 duda (Kenneth Taylor, Nuno Tavares, Fisayo Dele-Bashiru); Roma: 3 fuera, 4 duda (Wesley, Devyne Rensch, Lorenzo Pellegrini)  
+• Favorito de las casas: Roma @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 4.7: total +9.5 46% · Lazio +5.5 33% · Roma +4.5 48%  
+Tarjetas 1.8 - 2.3: total +3.5 57% · Lazio +1.5 55% · Roma +2.5 39%  
+Faltas 10.5 - 13.0: total +22.5 56% · Lazio +11.5 37% · Roma +11.5 64%  
+Tiros a puerta 4.8 - 4.9: total +9.5 49% · Lazio +5.5 34% · Roma +4.5 52%  
+🧩 Crear apuesta: Menos de 5.5 córners de Lazio + Menos de 5.5 tiros a puerta de Lazio + Más de 11.5 faltas de Roma → prob. 31%, cuota justa 3.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Lazio + Menos de 5.5 tiros a puerta de Lazio + Más de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Roma → prob. 17%, cuota justa 5.76  
+🎯 Simulada (con cuota: Menos de 5.5 córners de Lazio + Menos de 2.5 tarjetas de Roma): cuota Unibet aprox. 3.73 (producto de piernas) · prob. 42% · ventaja +55% → 1 u en la banca de simulación  
+
+## Lazio vs Roma — 13/12 · 12:30
+
+👀 candidata · 🇮🇹 Serie A · **Más de 2.5 córners de Roma** @ **1.16** (Unibet) · prob 79% vs casas 79% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 1.50)  
+1 32% · X 28% · 2 39%  
+1X 61% · X2 68% · 12 72%  
++1.5 79% · +2.5 55% · +3.5 32% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 1-2 9% · 0-1 8% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Lazio ✅➖✅✅➖ | Roma ✅✅✅✅❌  
+• H2H: 42 desde 2005: 12V-10E-20D · 2.5 goles/partido · +2.5 en 43%  
+• Bajas: Lazio: 5 fuera, 3 duda (Kenneth Taylor, Nuno Tavares, Fisayo Dele-Bashiru); Roma: 3 fuera, 4 duda (Wesley, Devyne Rensch, Lorenzo Pellegrini)  
+• Favorito de las casas: Roma @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 4.7: total +9.5 46% · Lazio +5.5 33% · Roma +4.5 48%  
+Tarjetas 1.8 - 2.3: total +3.5 57% · Lazio +1.5 55% · Roma +2.5 39%  
+Faltas 10.5 - 13.0: total +22.5 56% · Lazio +11.5 37% · Roma +11.5 64%  
+Tiros a puerta 4.8 - 4.9: total +9.5 49% · Lazio +5.5 34% · Roma +4.5 52%  
+🧩 Crear apuesta: Menos de 5.5 córners de Lazio + Menos de 5.5 tiros a puerta de Lazio + Más de 11.5 faltas de Roma → prob. 31%, cuota justa 3.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Lazio + Menos de 5.5 tiros a puerta de Lazio + Más de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Roma → prob. 17%, cuota justa 5.76  
+🎯 Simulada (con cuota: Menos de 5.5 córners de Lazio + Menos de 2.5 tarjetas de Roma): cuota Unibet aprox. 3.73 (producto de piernas) · prob. 42% · ventaja +55% → 1 u en la banca de simulación  
+
+## Lazio vs Roma — 13/12 · 12:30
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 4.5 córners de Roma** @ **1.89** (Unibet) · prob 50% vs casas 49% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 1.50)  
+1 32% · X 28% · 2 39%  
+1X 61% · X2 68% · 12 72%  
++1.5 79% · +2.5 55% · +3.5 32% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 1-2 9% · 0-1 8% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Lazio ✅➖✅✅➖ | Roma ✅✅✅✅❌  
+• H2H: 42 desde 2005: 12V-10E-20D · 2.5 goles/partido · +2.5 en 43%  
+• Bajas: Lazio: 5 fuera, 3 duda (Kenneth Taylor, Nuno Tavares, Fisayo Dele-Bashiru); Roma: 3 fuera, 4 duda (Wesley, Devyne Rensch, Lorenzo Pellegrini)  
+• Favorito de las casas: Roma @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 4.7: total +9.5 46% · Lazio +5.5 33% · Roma +4.5 48%  
+Tarjetas 1.8 - 2.3: total +3.5 57% · Lazio +1.5 55% · Roma +2.5 39%  
+Faltas 10.5 - 13.0: total +22.5 56% · Lazio +11.5 37% · Roma +11.5 64%  
+Tiros a puerta 4.8 - 4.9: total +9.5 49% · Lazio +5.5 34% · Roma +4.5 52%  
+🧩 Crear apuesta: Menos de 5.5 córners de Lazio + Menos de 5.5 tiros a puerta de Lazio + Más de 11.5 faltas de Roma → prob. 31%, cuota justa 3.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Lazio + Menos de 5.5 tiros a puerta de Lazio + Más de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Roma → prob. 17%, cuota justa 5.76  
+🎯 Simulada (con cuota: Menos de 5.5 córners de Lazio + Menos de 2.5 tarjetas de Roma): cuota Unibet aprox. 3.73 (producto de piernas) · prob. 42% · ventaja +55% → 1 u en la banca de simulación  
+
+## Lazio vs Roma — 13/12 · 12:30
+
+👀 candidata · 🇮🇹 Serie A · **Más de 2.5 córners de Lazio** @ **1.20** (Unibet) · prob 78% vs casas 76% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 1.50)  
+1 32% · X 28% · 2 39%  
+1X 61% · X2 68% · 12 72%  
++1.5 79% · +2.5 55% · +3.5 32% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 1-2 9% · 0-1 8% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Lazio ✅➖✅✅➖ | Roma ✅✅✅✅❌  
+• H2H: 42 desde 2005: 12V-10E-20D · 2.5 goles/partido · +2.5 en 43%  
+• Bajas: Lazio: 5 fuera, 3 duda (Kenneth Taylor, Nuno Tavares, Fisayo Dele-Bashiru); Roma: 3 fuera, 4 duda (Wesley, Devyne Rensch, Lorenzo Pellegrini)  
+• Favorito de las casas: Roma @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 4.7: total +9.5 46% · Lazio +5.5 33% · Roma +4.5 48%  
+Tarjetas 1.8 - 2.3: total +3.5 57% · Lazio +1.5 55% · Roma +2.5 39%  
+Faltas 10.5 - 13.0: total +22.5 56% · Lazio +11.5 37% · Roma +11.5 64%  
+Tiros a puerta 4.8 - 4.9: total +9.5 49% · Lazio +5.5 34% · Roma +4.5 52%  
+🧩 Crear apuesta: Menos de 5.5 córners de Lazio + Menos de 5.5 tiros a puerta de Lazio + Más de 11.5 faltas de Roma → prob. 31%, cuota justa 3.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Lazio + Menos de 5.5 tiros a puerta de Lazio + Más de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Roma → prob. 17%, cuota justa 5.76  
+🎯 Simulada (con cuota: Menos de 5.5 córners de Lazio + Menos de 2.5 tarjetas de Roma): cuota Unibet aprox. 3.73 (producto de piernas) · prob. 42% · ventaja +55% → 1 u en la banca de simulación  
+
+## Lazio vs Roma — 13/12 · 12:30
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 8.5 córners de Lazio** @ **1.06** (Unibet) · prob 89% vs casas 87% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 1.50)  
+1 32% · X 28% · 2 39%  
+1X 61% · X2 68% · 12 72%  
++1.5 79% · +2.5 55% · +3.5 32% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 1-2 9% · 0-1 8% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Lazio ✅➖✅✅➖ | Roma ✅✅✅✅❌  
+• H2H: 42 desde 2005: 12V-10E-20D · 2.5 goles/partido · +2.5 en 43%  
+• Bajas: Lazio: 5 fuera, 3 duda (Kenneth Taylor, Nuno Tavares, Fisayo Dele-Bashiru); Roma: 3 fuera, 4 duda (Wesley, Devyne Rensch, Lorenzo Pellegrini)  
+• Favorito de las casas: Roma @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 4.7: total +9.5 46% · Lazio +5.5 33% · Roma +4.5 48%  
+Tarjetas 1.8 - 2.3: total +3.5 57% · Lazio +1.5 55% · Roma +2.5 39%  
+Faltas 10.5 - 13.0: total +22.5 56% · Lazio +11.5 37% · Roma +11.5 64%  
+Tiros a puerta 4.8 - 4.9: total +9.5 49% · Lazio +5.5 34% · Roma +4.5 52%  
+🧩 Crear apuesta: Menos de 5.5 córners de Lazio + Menos de 5.5 tiros a puerta de Lazio + Más de 11.5 faltas de Roma → prob. 31%, cuota justa 3.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Lazio + Menos de 5.5 tiros a puerta de Lazio + Más de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Roma → prob. 17%, cuota justa 5.76  
+🎯 Simulada (con cuota: Menos de 5.5 córners de Lazio + Menos de 2.5 tarjetas de Roma): cuota Unibet aprox. 3.73 (producto de piernas) · prob. 42% · ventaja +55% → 1 u en la banca de simulación  
 
 ## Anderlecht vs Charleroi — 13/12 · 13:30
 
