@@ -1,895 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 12/12/2026 13:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Pau FC vs St Etienne — 12/12 · 14:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Pau FC +0.75 (hándicap asiático)** @ **1.80** (mejor del mercado) · prob 53% vs casas 53% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.15 - 1.50)  
-1 24% · X 28% · 2 48%  
-1X 52% · X2 76% · 12 72%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
-🔎 **Claves**  
-• Forma: Pau FC ✅✅❌❌❌ | St Etienne ✅❌✅✅➖  
-• H2H: 6 desde 2022: 1V-1E-4D · 3.2 goles/partido · +2.5 en 67%  
-• Bajas: Pau FC: sin bajas; St Etienne: sin bajas  
-• Favorito de las casas: St Etienne @ 1.80  
-📐 **Estadísticas esperadas**  
-Córners 4.3 - 4.6: total +9.5 41% · Pau FC +5.5 28% · St Etienne +4.5 47%  
-Tarjetas 2.3 - 2.2: total +4.5 46% · Pau FC +2.5 40% · St Etienne +2.5 37%  
-Faltas 13.9 - 15.9: total +29.5 50% · Pau FC +14.5 42% · St Etienne +15.5 51%  
-Tiros a puerta 3.9 - 4.6: total +8.5 47% · Pau FC +5.5 22% · St Etienne +3.5 64%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Pau FC + Menos de 5.5 córners de Pau FC + Menos de 2.5 tarjetas de St Etienne → prob. 38%, cuota justa 2.63 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Pau FC + Menos de 5.5 córners de Pau FC + Menos de 2.5 tarjetas de St Etienne + Menos de 14.5 faltas de Pau FC → prob. 22%, cuota justa 4.56  
-
-## Pau FC vs St Etienne — 12/12 · 14:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 3.5 córners de Pau FC** @ **1.80** (Unibet) · prob 54% vs casas 50% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.15 - 1.50)  
-1 24% · X 28% · 2 48%  
-1X 52% · X2 76% · 12 72%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
-🔎 **Claves**  
-• Forma: Pau FC ✅✅❌❌❌ | St Etienne ✅❌✅✅➖  
-• H2H: 6 desde 2022: 1V-1E-4D · 3.2 goles/partido · +2.5 en 67%  
-• Bajas: Pau FC: sin bajas; St Etienne: sin bajas  
-• Favorito de las casas: St Etienne @ 1.80  
-📐 **Estadísticas esperadas**  
-Córners 4.3 - 4.6: total +9.5 41% · Pau FC +5.5 28% · St Etienne +4.5 47%  
-Tarjetas 2.3 - 2.2: total +4.5 46% · Pau FC +2.5 40% · St Etienne +2.5 37%  
-Faltas 13.9 - 15.9: total +29.5 50% · Pau FC +14.5 42% · St Etienne +15.5 51%  
-Tiros a puerta 3.9 - 4.6: total +8.5 47% · Pau FC +5.5 22% · St Etienne +3.5 64%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Pau FC + Menos de 5.5 córners de Pau FC + Menos de 2.5 tarjetas de St Etienne → prob. 38%, cuota justa 2.63 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Pau FC + Menos de 5.5 córners de Pau FC + Menos de 2.5 tarjetas de St Etienne + Menos de 14.5 faltas de Pau FC → prob. 22%, cuota justa 4.56  
-
-## Pau FC vs St Etienne — 12/12 · 14:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 3.5 córners de Pau FC** @ **1.79** (Unibet) · prob 46% vs casas 50% · ventaja -18%
-
-- ❌ Valor: ventaja -18% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.15 - 1.50)  
-1 24% · X 28% · 2 48%  
-1X 52% · X2 76% · 12 72%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
-🔎 **Claves**  
-• Forma: Pau FC ✅✅❌❌❌ | St Etienne ✅❌✅✅➖  
-• H2H: 6 desde 2022: 1V-1E-4D · 3.2 goles/partido · +2.5 en 67%  
-• Bajas: Pau FC: sin bajas; St Etienne: sin bajas  
-• Favorito de las casas: St Etienne @ 1.80  
-📐 **Estadísticas esperadas**  
-Córners 4.3 - 4.6: total +9.5 41% · Pau FC +5.5 28% · St Etienne +4.5 47%  
-Tarjetas 2.3 - 2.2: total +4.5 46% · Pau FC +2.5 40% · St Etienne +2.5 37%  
-Faltas 13.9 - 15.9: total +29.5 50% · Pau FC +14.5 42% · St Etienne +15.5 51%  
-Tiros a puerta 3.9 - 4.6: total +8.5 47% · Pau FC +5.5 22% · St Etienne +3.5 64%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Pau FC + Menos de 5.5 córners de Pau FC + Menos de 2.5 tarjetas de St Etienne → prob. 38%, cuota justa 2.63 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Pau FC + Menos de 5.5 córners de Pau FC + Menos de 2.5 tarjetas de St Etienne + Menos de 14.5 faltas de Pau FC → prob. 22%, cuota justa 4.56  
-
-## Pau FC vs St Etienne — 12/12 · 14:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 4.5 córners de St Etienne** @ **1.56** (Unibet) · prob 52% vs casas 58% · ventaja -18%
-
-- ❌ Valor: ventaja -18% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.15 - 1.50)  
-1 24% · X 28% · 2 48%  
-1X 52% · X2 76% · 12 72%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
-🔎 **Claves**  
-• Forma: Pau FC ✅✅❌❌❌ | St Etienne ✅❌✅✅➖  
-• H2H: 6 desde 2022: 1V-1E-4D · 3.2 goles/partido · +2.5 en 67%  
-• Bajas: Pau FC: sin bajas; St Etienne: sin bajas  
-• Favorito de las casas: St Etienne @ 1.80  
-📐 **Estadísticas esperadas**  
-Córners 4.3 - 4.6: total +9.5 41% · Pau FC +5.5 28% · St Etienne +4.5 47%  
-Tarjetas 2.3 - 2.2: total +4.5 46% · Pau FC +2.5 40% · St Etienne +2.5 37%  
-Faltas 13.9 - 15.9: total +29.5 50% · Pau FC +14.5 42% · St Etienne +15.5 51%  
-Tiros a puerta 3.9 - 4.6: total +8.5 47% · Pau FC +5.5 22% · St Etienne +3.5 64%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Pau FC + Menos de 5.5 córners de Pau FC + Menos de 2.5 tarjetas de St Etienne → prob. 38%, cuota justa 2.63 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Pau FC + Menos de 5.5 córners de Pau FC + Menos de 2.5 tarjetas de St Etienne + Menos de 14.5 faltas de Pau FC → prob. 22%, cuota justa 4.56  
-
-## Pau FC vs St Etienne — 12/12 · 14:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 4.5 córners de St Etienne** @ **2.12** (Unibet) · prob 48% vs casas 42% · ventaja +1%
-
-- ❌ Valor: ventaja +1% (mín. 8% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.15 - 1.50)  
-1 24% · X 28% · 2 48%  
-1X 52% · X2 76% · 12 72%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
-🔎 **Claves**  
-• Forma: Pau FC ✅✅❌❌❌ | St Etienne ✅❌✅✅➖  
-• H2H: 6 desde 2022: 1V-1E-4D · 3.2 goles/partido · +2.5 en 67%  
-• Bajas: Pau FC: sin bajas; St Etienne: sin bajas  
-• Favorito de las casas: St Etienne @ 1.80  
-📐 **Estadísticas esperadas**  
-Córners 4.3 - 4.6: total +9.5 41% · Pau FC +5.5 28% · St Etienne +4.5 47%  
-Tarjetas 2.3 - 2.2: total +4.5 46% · Pau FC +2.5 40% · St Etienne +2.5 37%  
-Faltas 13.9 - 15.9: total +29.5 50% · Pau FC +14.5 42% · St Etienne +15.5 51%  
-Tiros a puerta 3.9 - 4.6: total +8.5 47% · Pau FC +5.5 22% · St Etienne +3.5 64%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Pau FC + Menos de 5.5 córners de Pau FC + Menos de 2.5 tarjetas de St Etienne → prob. 38%, cuota justa 2.63 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Pau FC + Menos de 5.5 córners de Pau FC + Menos de 2.5 tarjetas de St Etienne + Menos de 14.5 faltas de Pau FC → prob. 22%, cuota justa 4.56  
-
-## Pau FC vs St Etienne — 12/12 · 14:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 8.5 córners** @ **1.61** (Unibet) · prob 54% vs casas 56% · ventaja -13%
-
-- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.15 - 1.50)  
-1 24% · X 28% · 2 48%  
-1X 52% · X2 76% · 12 72%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
-🔎 **Claves**  
-• Forma: Pau FC ✅✅❌❌❌ | St Etienne ✅❌✅✅➖  
-• H2H: 6 desde 2022: 1V-1E-4D · 3.2 goles/partido · +2.5 en 67%  
-• Bajas: Pau FC: sin bajas; St Etienne: sin bajas  
-• Favorito de las casas: St Etienne @ 1.80  
-📐 **Estadísticas esperadas**  
-Córners 4.3 - 4.6: total +9.5 41% · Pau FC +5.5 28% · St Etienne +4.5 47%  
-Tarjetas 2.3 - 2.2: total +4.5 46% · Pau FC +2.5 40% · St Etienne +2.5 37%  
-Faltas 13.9 - 15.9: total +29.5 50% · Pau FC +14.5 42% · St Etienne +15.5 51%  
-Tiros a puerta 3.9 - 4.6: total +8.5 47% · Pau FC +5.5 22% · St Etienne +3.5 64%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Pau FC + Menos de 5.5 córners de Pau FC + Menos de 2.5 tarjetas de St Etienne → prob. 38%, cuota justa 2.63 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Pau FC + Menos de 5.5 córners de Pau FC + Menos de 2.5 tarjetas de St Etienne + Menos de 14.5 faltas de Pau FC → prob. 22%, cuota justa 4.56  
-
-## Pau FC vs St Etienne — 12/12 · 14:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 10.5 córners** @ **1.40** (Unibet) · prob 67% vs casas 64% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.15 - 1.50)  
-1 24% · X 28% · 2 48%  
-1X 52% · X2 76% · 12 72%  
-+1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
-🔎 **Claves**  
-• Forma: Pau FC ✅✅❌❌❌ | St Etienne ✅❌✅✅➖  
-• H2H: 6 desde 2022: 1V-1E-4D · 3.2 goles/partido · +2.5 en 67%  
-• Bajas: Pau FC: sin bajas; St Etienne: sin bajas  
-• Favorito de las casas: St Etienne @ 1.80  
-📐 **Estadísticas esperadas**  
-Córners 4.3 - 4.6: total +9.5 41% · Pau FC +5.5 28% · St Etienne +4.5 47%  
-Tarjetas 2.3 - 2.2: total +4.5 46% · Pau FC +2.5 40% · St Etienne +2.5 37%  
-Faltas 13.9 - 15.9: total +29.5 50% · Pau FC +14.5 42% · St Etienne +15.5 51%  
-Tiros a puerta 3.9 - 4.6: total +8.5 47% · Pau FC +5.5 22% · St Etienne +3.5 64%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Pau FC + Menos de 5.5 córners de Pau FC + Menos de 2.5 tarjetas de St Etienne → prob. 38%, cuota justa 2.63 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Pau FC + Menos de 5.5 córners de Pau FC + Menos de 2.5 tarjetas de St Etienne + Menos de 14.5 faltas de Pau FC → prob. 22%, cuota justa 4.56  
-
-## Red Star vs Grenoble — 12/12 · 14:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Grenoble +0.75 (hándicap asiático)** @ **2.00** (mejor del mercado) · prob 49% vs casas 48% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.25 - 1.17)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 70% · +2.5 44% · +3.5 23% · Ambos marcan 50%  
-Marcadores: 1-1 14% · 1-0 10% · 0-1 10% · 0-0 10%  
-🔎 **Claves**  
-• Forma: Red Star ❌❌❌✅❌ | Grenoble ❌❌✅❌❌  
-• H2H: 6 desde 2018: 3V-1E-2D · 2.5 goles/partido · +2.5 en 50%  
-• Bajas: Red Star: sin bajas; Grenoble: sin bajas  
-• Favorito de las casas: Red Star @ 1.61  
-📐 **Estadísticas esperadas**  
-Córners 6.6 - 3.4: total +9.5 53% · Red Star +5.5 60% · Grenoble +4.5 26%  
-Tarjetas 2.0 - 2.4: total +4.5 44% · Red Star +2.5 33% · Grenoble +2.5 42%  
-Faltas 13.9 - 15.7: total +29.5 49% · Red Star +14.5 42% · Grenoble +15.5 49%  
-Tiros a puerta 5.7 - 3.2: total +8.5 52% · Red Star +5.5 49% · Grenoble +3.5 39%  
-🧩 Crear apuesta: Menos de 4.5 córners de Grenoble + Menos de 2.5 tarjetas de Red Star + Menos de 3.5 tiros a puerta de Grenoble → prob. 33%, cuota justa 3.06 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Grenoble + Menos de 2.5 tarjetas de Red Star + Menos de 3.5 tiros a puerta de Grenoble + Menos de 14.5 faltas de Red Star + Menos de 2.5 goles → prob. 13%, cuota justa 7.73  
-
-## Red Star vs Grenoble — 12/12 · 14:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 2.5 córners de Grenoble** @ **1.61** (Unibet) · prob 59% vs casas 56% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.25 - 1.17)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 70% · +2.5 44% · +3.5 23% · Ambos marcan 50%  
-Marcadores: 1-1 14% · 1-0 10% · 0-1 10% · 0-0 10%  
-🔎 **Claves**  
-• Forma: Red Star ❌❌❌✅❌ | Grenoble ❌❌✅❌❌  
-• H2H: 6 desde 2018: 3V-1E-2D · 2.5 goles/partido · +2.5 en 50%  
-• Bajas: Red Star: sin bajas; Grenoble: sin bajas  
-• Favorito de las casas: Red Star @ 1.61  
-📐 **Estadísticas esperadas**  
-Córners 6.6 - 3.4: total +9.5 53% · Red Star +5.5 60% · Grenoble +4.5 26%  
-Tarjetas 2.0 - 2.4: total +4.5 44% · Red Star +2.5 33% · Grenoble +2.5 42%  
-Faltas 13.9 - 15.7: total +29.5 49% · Red Star +14.5 42% · Grenoble +15.5 49%  
-Tiros a puerta 5.7 - 3.2: total +8.5 52% · Red Star +5.5 49% · Grenoble +3.5 39%  
-🧩 Crear apuesta: Menos de 4.5 córners de Grenoble + Menos de 2.5 tarjetas de Red Star + Menos de 3.5 tiros a puerta de Grenoble → prob. 33%, cuota justa 3.06 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Grenoble + Menos de 2.5 tarjetas de Red Star + Menos de 3.5 tiros a puerta de Grenoble + Menos de 14.5 faltas de Red Star + Menos de 2.5 goles → prob. 13%, cuota justa 7.73  
-
-## Red Star vs Grenoble — 12/12 · 14:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 3.5 córners de Grenoble** @ **1.47** (Unibet) · prob 60% vs casas 61% · ventaja -13%
-
-- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.25 - 1.17)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 70% · +2.5 44% · +3.5 23% · Ambos marcan 50%  
-Marcadores: 1-1 14% · 1-0 10% · 0-1 10% · 0-0 10%  
-🔎 **Claves**  
-• Forma: Red Star ❌❌❌✅❌ | Grenoble ❌❌✅❌❌  
-• H2H: 6 desde 2018: 3V-1E-2D · 2.5 goles/partido · +2.5 en 50%  
-• Bajas: Red Star: sin bajas; Grenoble: sin bajas  
-• Favorito de las casas: Red Star @ 1.61  
-📐 **Estadísticas esperadas**  
-Córners 6.6 - 3.4: total +9.5 53% · Red Star +5.5 60% · Grenoble +4.5 26%  
-Tarjetas 2.0 - 2.4: total +4.5 44% · Red Star +2.5 33% · Grenoble +2.5 42%  
-Faltas 13.9 - 15.7: total +29.5 49% · Red Star +14.5 42% · Grenoble +15.5 49%  
-Tiros a puerta 5.7 - 3.2: total +8.5 52% · Red Star +5.5 49% · Grenoble +3.5 39%  
-🧩 Crear apuesta: Menos de 4.5 córners de Grenoble + Menos de 2.5 tarjetas de Red Star + Menos de 3.5 tiros a puerta de Grenoble → prob. 33%, cuota justa 3.06 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Grenoble + Menos de 2.5 tarjetas de Red Star + Menos de 3.5 tiros a puerta de Grenoble + Menos de 14.5 faltas de Red Star + Menos de 2.5 goles → prob. 13%, cuota justa 7.73  
-
-## Red Star vs Grenoble — 12/12 · 14:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 5.5 córners de Red Star** @ **1.55** (Unibet) · prob 59% vs casas 58% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.25 - 1.17)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 70% · +2.5 44% · +3.5 23% · Ambos marcan 50%  
-Marcadores: 1-1 14% · 1-0 10% · 0-1 10% · 0-0 10%  
-🔎 **Claves**  
-• Forma: Red Star ❌❌❌✅❌ | Grenoble ❌❌✅❌❌  
-• H2H: 6 desde 2018: 3V-1E-2D · 2.5 goles/partido · +2.5 en 50%  
-• Bajas: Red Star: sin bajas; Grenoble: sin bajas  
-• Favorito de las casas: Red Star @ 1.61  
-📐 **Estadísticas esperadas**  
-Córners 6.6 - 3.4: total +9.5 53% · Red Star +5.5 60% · Grenoble +4.5 26%  
-Tarjetas 2.0 - 2.4: total +4.5 44% · Red Star +2.5 33% · Grenoble +2.5 42%  
-Faltas 13.9 - 15.7: total +29.5 49% · Red Star +14.5 42% · Grenoble +15.5 49%  
-Tiros a puerta 5.7 - 3.2: total +8.5 52% · Red Star +5.5 49% · Grenoble +3.5 39%  
-🧩 Crear apuesta: Menos de 4.5 córners de Grenoble + Menos de 2.5 tarjetas de Red Star + Menos de 3.5 tiros a puerta de Grenoble → prob. 33%, cuota justa 3.06 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Grenoble + Menos de 2.5 tarjetas de Red Star + Menos de 3.5 tiros a puerta de Grenoble + Menos de 14.5 faltas de Red Star + Menos de 2.5 goles → prob. 13%, cuota justa 7.73  
-
-## Red Star vs Grenoble — 12/12 · 14:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 6.5 córners de Red Star** @ **1.68** (Unibet) · prob 53% vs casas 53% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.25 - 1.17)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 70% · +2.5 44% · +3.5 23% · Ambos marcan 50%  
-Marcadores: 1-1 14% · 1-0 10% · 0-1 10% · 0-0 10%  
-🔎 **Claves**  
-• Forma: Red Star ❌❌❌✅❌ | Grenoble ❌❌✅❌❌  
-• H2H: 6 desde 2018: 3V-1E-2D · 2.5 goles/partido · +2.5 en 50%  
-• Bajas: Red Star: sin bajas; Grenoble: sin bajas  
-• Favorito de las casas: Red Star @ 1.61  
-📐 **Estadísticas esperadas**  
-Córners 6.6 - 3.4: total +9.5 53% · Red Star +5.5 60% · Grenoble +4.5 26%  
-Tarjetas 2.0 - 2.4: total +4.5 44% · Red Star +2.5 33% · Grenoble +2.5 42%  
-Faltas 13.9 - 15.7: total +29.5 49% · Red Star +14.5 42% · Grenoble +15.5 49%  
-Tiros a puerta 5.7 - 3.2: total +8.5 52% · Red Star +5.5 49% · Grenoble +3.5 39%  
-🧩 Crear apuesta: Menos de 4.5 córners de Grenoble + Menos de 2.5 tarjetas de Red Star + Menos de 3.5 tiros a puerta de Grenoble → prob. 33%, cuota justa 3.06 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Grenoble + Menos de 2.5 tarjetas de Red Star + Menos de 3.5 tiros a puerta de Grenoble + Menos de 14.5 faltas de Red Star + Menos de 2.5 goles → prob. 13%, cuota justa 7.73  
-
-## Red Star vs Grenoble — 12/12 · 14:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 8.5 córners** @ **1.50** (Unibet) · prob 62% vs casas 60% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.25 - 1.17)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 70% · +2.5 44% · +3.5 23% · Ambos marcan 50%  
-Marcadores: 1-1 14% · 1-0 10% · 0-1 10% · 0-0 10%  
-🔎 **Claves**  
-• Forma: Red Star ❌❌❌✅❌ | Grenoble ❌❌✅❌❌  
-• H2H: 6 desde 2018: 3V-1E-2D · 2.5 goles/partido · +2.5 en 50%  
-• Bajas: Red Star: sin bajas; Grenoble: sin bajas  
-• Favorito de las casas: Red Star @ 1.61  
-📐 **Estadísticas esperadas**  
-Córners 6.6 - 3.4: total +9.5 53% · Red Star +5.5 60% · Grenoble +4.5 26%  
-Tarjetas 2.0 - 2.4: total +4.5 44% · Red Star +2.5 33% · Grenoble +2.5 42%  
-Faltas 13.9 - 15.7: total +29.5 49% · Red Star +14.5 42% · Grenoble +15.5 49%  
-Tiros a puerta 5.7 - 3.2: total +8.5 52% · Red Star +5.5 49% · Grenoble +3.5 39%  
-🧩 Crear apuesta: Menos de 4.5 córners de Grenoble + Menos de 2.5 tarjetas de Red Star + Menos de 3.5 tiros a puerta de Grenoble → prob. 33%, cuota justa 3.06 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Grenoble + Menos de 2.5 tarjetas de Red Star + Menos de 3.5 tiros a puerta de Grenoble + Menos de 14.5 faltas de Red Star + Menos de 2.5 goles → prob. 13%, cuota justa 7.73  
-
-## Red Star vs Grenoble — 12/12 · 14:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 10.5 córners** @ **1.50** (Unibet) · prob 59% vs casas 60% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.25 - 1.17)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 70% · +2.5 44% · +3.5 23% · Ambos marcan 50%  
-Marcadores: 1-1 14% · 1-0 10% · 0-1 10% · 0-0 10%  
-🔎 **Claves**  
-• Forma: Red Star ❌❌❌✅❌ | Grenoble ❌❌✅❌❌  
-• H2H: 6 desde 2018: 3V-1E-2D · 2.5 goles/partido · +2.5 en 50%  
-• Bajas: Red Star: sin bajas; Grenoble: sin bajas  
-• Favorito de las casas: Red Star @ 1.61  
-📐 **Estadísticas esperadas**  
-Córners 6.6 - 3.4: total +9.5 53% · Red Star +5.5 60% · Grenoble +4.5 26%  
-Tarjetas 2.0 - 2.4: total +4.5 44% · Red Star +2.5 33% · Grenoble +2.5 42%  
-Faltas 13.9 - 15.7: total +29.5 49% · Red Star +14.5 42% · Grenoble +15.5 49%  
-Tiros a puerta 5.7 - 3.2: total +8.5 52% · Red Star +5.5 49% · Grenoble +3.5 39%  
-🧩 Crear apuesta: Menos de 4.5 córners de Grenoble + Menos de 2.5 tarjetas de Red Star + Menos de 3.5 tiros a puerta de Grenoble → prob. 33%, cuota justa 3.06 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Grenoble + Menos de 2.5 tarjetas de Red Star + Menos de 3.5 tiros a puerta de Grenoble + Menos de 14.5 faltas de Red Star + Menos de 2.5 goles → prob. 13%, cuota justa 7.73  
-
-## Levante vs Alaves — 12/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga · **Levante +0 (hándicap asiático)** @ **1.93** (mejor del mercado) · prob 50% vs casas 50% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.74 - 1.33)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 61%  
-Marcadores: 1-1 11% · 2-1 9% · 1-0 8% · 1-2 7%  
-🔎 **Claves**  
-• Forma: Levante ❌➖➖❌❌ | Alaves ❌➖✅✅➖  
-• H2H: 16 desde 2008: 5V-3E-8D · 2.6 goles/partido · +2.5 en 44%  
-• Bajas: Levante: 0 fuera, 2 duda; Alaves: 3 fuera, 1 duda (Hugo Novoa, Mikel Rodriguez, Facundo Garces)  
-• Favorito de las casas: Levante @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.0: total +10.5 34% · Levante +5.5 43% · Alaves +4.5 38%  
-Tarjetas 2.2 - 2.4: total +4.5 49% · Levante +2.5 38% · Alaves +2.5 44%  
-Faltas 12.7 - 14.3: total +25.5 59% · Levante +12.5 50% · Alaves +12.5 65%  
-Tiros a puerta 4.4 - 4.1: total +9.5 35% · Levante +5.5 29% · Alaves +4.5 38%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Levante + Menos de 10.5 córners + Más de 12.5 faltas de Alaves → prob. 33%, cuota justa 3.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Levante + Menos de 10.5 córners + Más de 12.5 faltas de Alaves + Menos de 2.5 tarjetas de Levante + Más de 2.5 goles → prob. 10%, cuota justa 10.08  
-🎯 Simulada (con cuota: Menos de 10.5 córners + Más de 2.5 goles): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 39% · ventaja +13% → 1 u en la banca de simulación  
-
-## Levante vs Alaves — 12/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 1.5 córners de Alaves** @ **1.04** (Unibet) · prob 87% vs casas 88% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.74 - 1.33)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 61%  
-Marcadores: 1-1 11% · 2-1 9% · 1-0 8% · 1-2 7%  
-🔎 **Claves**  
-• Forma: Levante ❌➖➖❌❌ | Alaves ❌➖✅✅➖  
-• H2H: 16 desde 2008: 5V-3E-8D · 2.6 goles/partido · +2.5 en 44%  
-• Bajas: Levante: 0 fuera, 2 duda; Alaves: 3 fuera, 1 duda (Hugo Novoa, Mikel Rodriguez, Facundo Garces)  
-• Favorito de las casas: Levante @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.0: total +10.5 34% · Levante +5.5 43% · Alaves +4.5 38%  
-Tarjetas 2.2 - 2.4: total +4.5 49% · Levante +2.5 38% · Alaves +2.5 44%  
-Faltas 12.7 - 14.3: total +25.5 59% · Levante +12.5 50% · Alaves +12.5 65%  
-Tiros a puerta 4.4 - 4.1: total +9.5 35% · Levante +5.5 29% · Alaves +4.5 38%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Levante + Menos de 10.5 córners + Más de 12.5 faltas de Alaves → prob. 33%, cuota justa 3.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Levante + Menos de 10.5 córners + Más de 12.5 faltas de Alaves + Menos de 2.5 tarjetas de Levante + Más de 2.5 goles → prob. 10%, cuota justa 10.08  
-🎯 Simulada (con cuota: Menos de 10.5 córners + Más de 2.5 goles): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 39% · ventaja +13% → 1 u en la banca de simulación  
-
-## Levante vs Alaves — 12/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 3.5 córners de Alaves** @ **2.50** (Unibet) · prob 41% vs casas 37% · ventaja +4%
-
-- ❌ Valor: ventaja +4% (mín. 8% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.74 - 1.33)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 61%  
-Marcadores: 1-1 11% · 2-1 9% · 1-0 8% · 1-2 7%  
-🔎 **Claves**  
-• Forma: Levante ❌➖➖❌❌ | Alaves ❌➖✅✅➖  
-• H2H: 16 desde 2008: 5V-3E-8D · 2.6 goles/partido · +2.5 en 44%  
-• Bajas: Levante: 0 fuera, 2 duda; Alaves: 3 fuera, 1 duda (Hugo Novoa, Mikel Rodriguez, Facundo Garces)  
-• Favorito de las casas: Levante @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.0: total +10.5 34% · Levante +5.5 43% · Alaves +4.5 38%  
-Tarjetas 2.2 - 2.4: total +4.5 49% · Levante +2.5 38% · Alaves +2.5 44%  
-Faltas 12.7 - 14.3: total +25.5 59% · Levante +12.5 50% · Alaves +12.5 65%  
-Tiros a puerta 4.4 - 4.1: total +9.5 35% · Levante +5.5 29% · Alaves +4.5 38%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Levante + Menos de 10.5 córners + Más de 12.5 faltas de Alaves → prob. 33%, cuota justa 3.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Levante + Menos de 10.5 córners + Más de 12.5 faltas de Alaves + Menos de 2.5 tarjetas de Levante + Más de 2.5 goles → prob. 10%, cuota justa 10.08  
-🎯 Simulada (con cuota: Menos de 10.5 córners + Más de 2.5 goles): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 39% · ventaja +13% → 1 u en la banca de simulación  
-
-## Levante vs Alaves — 12/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 6.5 córners** @ **1.14** (Unibet) · prob 80% vs casas 80% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.74 - 1.33)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 61%  
-Marcadores: 1-1 11% · 2-1 9% · 1-0 8% · 1-2 7%  
-🔎 **Claves**  
-• Forma: Levante ❌➖➖❌❌ | Alaves ❌➖✅✅➖  
-• H2H: 16 desde 2008: 5V-3E-8D · 2.6 goles/partido · +2.5 en 44%  
-• Bajas: Levante: 0 fuera, 2 duda; Alaves: 3 fuera, 1 duda (Hugo Novoa, Mikel Rodriguez, Facundo Garces)  
-• Favorito de las casas: Levante @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.0: total +10.5 34% · Levante +5.5 43% · Alaves +4.5 38%  
-Tarjetas 2.2 - 2.4: total +4.5 49% · Levante +2.5 38% · Alaves +2.5 44%  
-Faltas 12.7 - 14.3: total +25.5 59% · Levante +12.5 50% · Alaves +12.5 65%  
-Tiros a puerta 4.4 - 4.1: total +9.5 35% · Levante +5.5 29% · Alaves +4.5 38%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Levante + Menos de 10.5 córners + Más de 12.5 faltas de Alaves → prob. 33%, cuota justa 3.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Levante + Menos de 10.5 córners + Más de 12.5 faltas de Alaves + Menos de 2.5 tarjetas de Levante + Más de 2.5 goles → prob. 10%, cuota justa 10.08  
-🎯 Simulada (con cuota: Menos de 10.5 córners + Más de 2.5 goles): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 39% · ventaja +13% → 1 u en la banca de simulación  
-
-## Levante vs Alaves — 12/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 11.5 córners** @ **1.32** (Unibet) · prob 73% vs casas 70% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.74 - 1.33)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 61%  
-Marcadores: 1-1 11% · 2-1 9% · 1-0 8% · 1-2 7%  
-🔎 **Claves**  
-• Forma: Levante ❌➖➖❌❌ | Alaves ❌➖✅✅➖  
-• H2H: 16 desde 2008: 5V-3E-8D · 2.6 goles/partido · +2.5 en 44%  
-• Bajas: Levante: 0 fuera, 2 duda; Alaves: 3 fuera, 1 duda (Hugo Novoa, Mikel Rodriguez, Facundo Garces)  
-• Favorito de las casas: Levante @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.0: total +10.5 34% · Levante +5.5 43% · Alaves +4.5 38%  
-Tarjetas 2.2 - 2.4: total +4.5 49% · Levante +2.5 38% · Alaves +2.5 44%  
-Faltas 12.7 - 14.3: total +25.5 59% · Levante +12.5 50% · Alaves +12.5 65%  
-Tiros a puerta 4.4 - 4.1: total +9.5 35% · Levante +5.5 29% · Alaves +4.5 38%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Levante + Menos de 10.5 córners + Más de 12.5 faltas de Alaves → prob. 33%, cuota justa 3.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Levante + Menos de 10.5 córners + Más de 12.5 faltas de Alaves + Menos de 2.5 tarjetas de Levante + Más de 2.5 goles → prob. 10%, cuota justa 10.08  
-🎯 Simulada (con cuota: Menos de 10.5 córners + Más de 2.5 goles): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 39% · ventaja +13% → 1 u en la banca de simulación  
-
-## Levante vs Alaves — 12/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 5.5 córners de Levante** @ **2.35** (Unibet) · prob 41% vs casas 39% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.74 - 1.33)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 61%  
-Marcadores: 1-1 11% · 2-1 9% · 1-0 8% · 1-2 7%  
-🔎 **Claves**  
-• Forma: Levante ❌➖➖❌❌ | Alaves ❌➖✅✅➖  
-• H2H: 16 desde 2008: 5V-3E-8D · 2.6 goles/partido · +2.5 en 44%  
-• Bajas: Levante: 0 fuera, 2 duda; Alaves: 3 fuera, 1 duda (Hugo Novoa, Mikel Rodriguez, Facundo Garces)  
-• Favorito de las casas: Levante @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.0: total +10.5 34% · Levante +5.5 43% · Alaves +4.5 38%  
-Tarjetas 2.2 - 2.4: total +4.5 49% · Levante +2.5 38% · Alaves +2.5 44%  
-Faltas 12.7 - 14.3: total +25.5 59% · Levante +12.5 50% · Alaves +12.5 65%  
-Tiros a puerta 4.4 - 4.1: total +9.5 35% · Levante +5.5 29% · Alaves +4.5 38%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Levante + Menos de 10.5 córners + Más de 12.5 faltas de Alaves → prob. 33%, cuota justa 3.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Levante + Menos de 10.5 córners + Más de 12.5 faltas de Alaves + Menos de 2.5 tarjetas de Levante + Más de 2.5 goles → prob. 10%, cuota justa 10.08  
-🎯 Simulada (con cuota: Menos de 10.5 córners + Más de 2.5 goles): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 39% · ventaja +13% → 1 u en la banca de simulación  
-
-## Levante vs Alaves — 12/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 7.5 córners de Levante** @ **1.15** (Unibet) · prob 80% vs casas 80% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.74 - 1.33)  
-1 37% · X 29% · 2 34%  
-1X 66% · X2 63% · 12 71%  
-+1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 61%  
-Marcadores: 1-1 11% · 2-1 9% · 1-0 8% · 1-2 7%  
-🔎 **Claves**  
-• Forma: Levante ❌➖➖❌❌ | Alaves ❌➖✅✅➖  
-• H2H: 16 desde 2008: 5V-3E-8D · 2.6 goles/partido · +2.5 en 44%  
-• Bajas: Levante: 0 fuera, 2 duda; Alaves: 3 fuera, 1 duda (Hugo Novoa, Mikel Rodriguez, Facundo Garces)  
-• Favorito de las casas: Levante @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.0: total +10.5 34% · Levante +5.5 43% · Alaves +4.5 38%  
-Tarjetas 2.2 - 2.4: total +4.5 49% · Levante +2.5 38% · Alaves +2.5 44%  
-Faltas 12.7 - 14.3: total +25.5 59% · Levante +12.5 50% · Alaves +12.5 65%  
-Tiros a puerta 4.4 - 4.1: total +9.5 35% · Levante +5.5 29% · Alaves +4.5 38%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Levante + Menos de 10.5 córners + Más de 12.5 faltas de Alaves → prob. 33%, cuota justa 3.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Levante + Menos de 10.5 córners + Más de 12.5 faltas de Alaves + Menos de 2.5 tarjetas de Levante + Más de 2.5 goles → prob. 10%, cuota justa 10.08  
-🎯 Simulada (con cuota: Menos de 10.5 córners + Más de 2.5 goles): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 39% · ventaja +13% → 1 u en la banca de simulación  
-
-## Leganes vs Ceuta — 12/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Ceuta +0.5 (hándicap asiático)** @ **2.05** (mejor del mercado) · prob 48% vs casas 48% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.80 - 0.92)  
-1 53% · X 27% · 2 21%  
-1X 79% · X2 47% · 12 73%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 51%  
-Marcadores: 1-1 11% · 1-0 11% · 2-0 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Leganes ❌✅✅➖❌ | Ceuta ❌❌❌❌➖  
-• H2H: 2 desde 2025: 2V-0E-0D · 5.0 goles/partido · +2.5 en 100%  
-• Bajas: Leganes: sin bajas; Ceuta: sin bajas  
-• Favorito de las casas: Leganes @ 1.82  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 4.3: total +9.5 52% · Leganes +5.5 47% · Ceuta +4.5 41%  
-Tarjetas 3.0 - 2.8: total +6.5 36% · Leganes +2.5 57% · Ceuta +3.5 31%  
-Faltas 16.2 - 13.3: total +27.5 61% · Leganes +14.5 64% · Ceuta +13.5 45%  
-Tiros a puerta 5.3 - 3.2: total +8.5 47% · Leganes +5.5 43% · Ceuta +3.5 39%  
-🧩 Crear apuesta: Menos de 3.5 tarjetas de Ceuta + Más de 14.5 faltas de Leganes + Menos de 3.5 tiros a puerta de Ceuta → prob. 26%, cuota justa 3.78 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 3.5 tarjetas de Ceuta + Más de 14.5 faltas de Leganes + Menos de 3.5 tiros a puerta de Ceuta + Menos de 4.5 córners de Ceuta → prob. 17%, cuota justa 5.89  
-
-## Leganes vs Ceuta — 12/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 3.5 córners de Ceuta** @ **1.50** (Unibet) · prob 59% vs casas 60% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.80 - 0.92)  
-1 53% · X 27% · 2 21%  
-1X 79% · X2 47% · 12 73%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 51%  
-Marcadores: 1-1 11% · 1-0 11% · 2-0 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Leganes ❌✅✅➖❌ | Ceuta ❌❌❌❌➖  
-• H2H: 2 desde 2025: 2V-0E-0D · 5.0 goles/partido · +2.5 en 100%  
-• Bajas: Leganes: sin bajas; Ceuta: sin bajas  
-• Favorito de las casas: Leganes @ 1.82  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 4.3: total +9.5 52% · Leganes +5.5 47% · Ceuta +4.5 41%  
-Tarjetas 3.0 - 2.8: total +6.5 36% · Leganes +2.5 57% · Ceuta +3.5 31%  
-Faltas 16.2 - 13.3: total +27.5 61% · Leganes +14.5 64% · Ceuta +13.5 45%  
-Tiros a puerta 5.3 - 3.2: total +8.5 47% · Leganes +5.5 43% · Ceuta +3.5 39%  
-🧩 Crear apuesta: Menos de 3.5 tarjetas de Ceuta + Más de 14.5 faltas de Leganes + Menos de 3.5 tiros a puerta de Ceuta → prob. 26%, cuota justa 3.78 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 3.5 tarjetas de Ceuta + Más de 14.5 faltas de Leganes + Menos de 3.5 tiros a puerta de Ceuta + Menos de 4.5 córners de Ceuta → prob. 17%, cuota justa 5.89  
-
-## Leganes vs Ceuta — 12/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 4.5 córners de Ceuta** @ **1.68** (Unibet) · prob 57% vs casas 54% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.80 - 0.92)  
-1 53% · X 27% · 2 21%  
-1X 79% · X2 47% · 12 73%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 51%  
-Marcadores: 1-1 11% · 1-0 11% · 2-0 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Leganes ❌✅✅➖❌ | Ceuta ❌❌❌❌➖  
-• H2H: 2 desde 2025: 2V-0E-0D · 5.0 goles/partido · +2.5 en 100%  
-• Bajas: Leganes: sin bajas; Ceuta: sin bajas  
-• Favorito de las casas: Leganes @ 1.82  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 4.3: total +9.5 52% · Leganes +5.5 47% · Ceuta +4.5 41%  
-Tarjetas 3.0 - 2.8: total +6.5 36% · Leganes +2.5 57% · Ceuta +3.5 31%  
-Faltas 16.2 - 13.3: total +27.5 61% · Leganes +14.5 64% · Ceuta +13.5 45%  
-Tiros a puerta 5.3 - 3.2: total +8.5 47% · Leganes +5.5 43% · Ceuta +3.5 39%  
-🧩 Crear apuesta: Menos de 3.5 tarjetas de Ceuta + Más de 14.5 faltas de Leganes + Menos de 3.5 tiros a puerta de Ceuta → prob. 26%, cuota justa 3.78 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 3.5 tarjetas de Ceuta + Más de 14.5 faltas de Leganes + Menos de 3.5 tiros a puerta de Ceuta + Menos de 4.5 córners de Ceuta → prob. 17%, cuota justa 5.89  
-
-## Leganes vs Ceuta — 12/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 8.5 córners** @ **1.38** (Unibet) · prob 65% vs casas 66% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.80 - 0.92)  
-1 53% · X 27% · 2 21%  
-1X 79% · X2 47% · 12 73%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 51%  
-Marcadores: 1-1 11% · 1-0 11% · 2-0 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Leganes ❌✅✅➖❌ | Ceuta ❌❌❌❌➖  
-• H2H: 2 desde 2025: 2V-0E-0D · 5.0 goles/partido · +2.5 en 100%  
-• Bajas: Leganes: sin bajas; Ceuta: sin bajas  
-• Favorito de las casas: Leganes @ 1.82  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 4.3: total +9.5 52% · Leganes +5.5 47% · Ceuta +4.5 41%  
-Tarjetas 3.0 - 2.8: total +6.5 36% · Leganes +2.5 57% · Ceuta +3.5 31%  
-Faltas 16.2 - 13.3: total +27.5 61% · Leganes +14.5 64% · Ceuta +13.5 45%  
-Tiros a puerta 5.3 - 3.2: total +8.5 47% · Leganes +5.5 43% · Ceuta +3.5 39%  
-🧩 Crear apuesta: Menos de 3.5 tarjetas de Ceuta + Más de 14.5 faltas de Leganes + Menos de 3.5 tiros a puerta de Ceuta → prob. 26%, cuota justa 3.78 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 3.5 tarjetas de Ceuta + Más de 14.5 faltas de Leganes + Menos de 3.5 tiros a puerta de Ceuta + Menos de 4.5 córners de Ceuta → prob. 17%, cuota justa 5.89  
-
-## Leganes vs Ceuta — 12/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 10.5 córners** @ **1.68** (Unibet) · prob 57% vs casas 54% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.80 - 0.92)  
-1 53% · X 27% · 2 21%  
-1X 79% · X2 47% · 12 73%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 51%  
-Marcadores: 1-1 11% · 1-0 11% · 2-0 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Leganes ❌✅✅➖❌ | Ceuta ❌❌❌❌➖  
-• H2H: 2 desde 2025: 2V-0E-0D · 5.0 goles/partido · +2.5 en 100%  
-• Bajas: Leganes: sin bajas; Ceuta: sin bajas  
-• Favorito de las casas: Leganes @ 1.82  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 4.3: total +9.5 52% · Leganes +5.5 47% · Ceuta +4.5 41%  
-Tarjetas 3.0 - 2.8: total +6.5 36% · Leganes +2.5 57% · Ceuta +3.5 31%  
-Faltas 16.2 - 13.3: total +27.5 61% · Leganes +14.5 64% · Ceuta +13.5 45%  
-Tiros a puerta 5.3 - 3.2: total +8.5 47% · Leganes +5.5 43% · Ceuta +3.5 39%  
-🧩 Crear apuesta: Menos de 3.5 tarjetas de Ceuta + Más de 14.5 faltas de Leganes + Menos de 3.5 tiros a puerta de Ceuta → prob. 26%, cuota justa 3.78 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 3.5 tarjetas de Ceuta + Más de 14.5 faltas de Leganes + Menos de 3.5 tiros a puerta de Ceuta + Menos de 4.5 córners de Ceuta → prob. 17%, cuota justa 5.89  
-
-## Leganes vs Ceuta — 12/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 4.5 córners de Leganes** @ **1.48** (Unibet) · prob 61% vs casas 61% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.80 - 0.92)  
-1 53% · X 27% · 2 21%  
-1X 79% · X2 47% · 12 73%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 51%  
-Marcadores: 1-1 11% · 1-0 11% · 2-0 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Leganes ❌✅✅➖❌ | Ceuta ❌❌❌❌➖  
-• H2H: 2 desde 2025: 2V-0E-0D · 5.0 goles/partido · +2.5 en 100%  
-• Bajas: Leganes: sin bajas; Ceuta: sin bajas  
-• Favorito de las casas: Leganes @ 1.82  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 4.3: total +9.5 52% · Leganes +5.5 47% · Ceuta +4.5 41%  
-Tarjetas 3.0 - 2.8: total +6.5 36% · Leganes +2.5 57% · Ceuta +3.5 31%  
-Faltas 16.2 - 13.3: total +27.5 61% · Leganes +14.5 64% · Ceuta +13.5 45%  
-Tiros a puerta 5.3 - 3.2: total +8.5 47% · Leganes +5.5 43% · Ceuta +3.5 39%  
-🧩 Crear apuesta: Menos de 3.5 tarjetas de Ceuta + Más de 14.5 faltas de Leganes + Menos de 3.5 tiros a puerta de Ceuta → prob. 26%, cuota justa 3.78 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 3.5 tarjetas de Ceuta + Más de 14.5 faltas de Leganes + Menos de 3.5 tiros a puerta de Ceuta + Menos de 4.5 córners de Ceuta → prob. 17%, cuota justa 5.89  
-
-## Leganes vs Ceuta — 12/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 6.5 córners de Leganes** @ **1.45** (Unibet) · prob 64% vs casas 63% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.80 - 0.92)  
-1 53% · X 27% · 2 21%  
-1X 79% · X2 47% · 12 73%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 51%  
-Marcadores: 1-1 11% · 1-0 11% · 2-0 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Leganes ❌✅✅➖❌ | Ceuta ❌❌❌❌➖  
-• H2H: 2 desde 2025: 2V-0E-0D · 5.0 goles/partido · +2.5 en 100%  
-• Bajas: Leganes: sin bajas; Ceuta: sin bajas  
-• Favorito de las casas: Leganes @ 1.82  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 4.3: total +9.5 52% · Leganes +5.5 47% · Ceuta +4.5 41%  
-Tarjetas 3.0 - 2.8: total +6.5 36% · Leganes +2.5 57% · Ceuta +3.5 31%  
-Faltas 16.2 - 13.3: total +27.5 61% · Leganes +14.5 64% · Ceuta +13.5 45%  
-Tiros a puerta 5.3 - 3.2: total +8.5 47% · Leganes +5.5 43% · Ceuta +3.5 39%  
-🧩 Crear apuesta: Menos de 3.5 tarjetas de Ceuta + Más de 14.5 faltas de Leganes + Menos de 3.5 tiros a puerta de Ceuta → prob. 26%, cuota justa 3.78 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 3.5 tarjetas de Ceuta + Más de 14.5 faltas de Leganes + Menos de 3.5 tiros a puerta de Ceuta + Menos de 4.5 córners de Ceuta → prob. 17%, cuota justa 5.89  
-
-## Alanyaspor vs Samsunspor — 12/12 · 14:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Alanyaspor -0.25 (hándicap asiático)** @ **2.03** (mejor del mercado) · prob 47% vs casas 47% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 1.26)  
-1 43% · X 29% · 2 28%  
-1X 72% · X2 57% · 12 71%  
-+1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Alanyaspor ❌❌❌❌➖ | Samsunspor ❌✅❌✅❌  
-• H2H: 6 desde 2023: 2V-3E-1D · 2.7 goles/partido · +2.5 en 33%  
-• Bajas: Alanyaspor: 4 fuera, 0 duda (Nuno Lima, Nuno Lima, Meschack Elia); Samsunspor: 2 fuera, 1 duda (Josafat Mendes, Cherif Ndiaye)  
-• Favorito de las casas: Alanyaspor @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 4.1: total +9.5 47% · Alanyaspor +5.5 44% · Samsunspor +4.5 39%  
-Tarjetas 2.1 - 2.3: total +4.5 44% · Alanyaspor +2.5 34% · Samsunspor +2.5 40%  
-Faltas 12.1 - 13.5: total +26.5 42% · Alanyaspor +13.5 34% · Samsunspor +13.5 48%  
-Tiros a puerta 4.8 - 3.8: total +9.5 36% · Alanyaspor +5.5 35% · Samsunspor +4.5 33%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Alanyaspor → prob. 31%, cuota justa 3.20 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Alanyaspor + Menos de 4.5 córners de Samsunspor + Más de 2.5 goles → prob. 10%, cuota justa 9.76  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Samsunspor + Más de 2.5 goles): cuota Unibet aprox. 2.82 (producto de piernas) · prob. 35% · ventaja -2%  
-
-## Alanyaspor vs Samsunspor — 12/12 · 14:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Más de 7.5 córners** @ **1.30** (Unibet) · prob 71% vs casas 70% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 1.26)  
-1 43% · X 29% · 2 28%  
-1X 72% · X2 57% · 12 71%  
-+1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Alanyaspor ❌❌❌❌➖ | Samsunspor ❌✅❌✅❌  
-• H2H: 6 desde 2023: 2V-3E-1D · 2.7 goles/partido · +2.5 en 33%  
-• Bajas: Alanyaspor: 4 fuera, 0 duda (Nuno Lima, Nuno Lima, Meschack Elia); Samsunspor: 2 fuera, 1 duda (Josafat Mendes, Cherif Ndiaye)  
-• Favorito de las casas: Alanyaspor @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 4.1: total +9.5 47% · Alanyaspor +5.5 44% · Samsunspor +4.5 39%  
-Tarjetas 2.1 - 2.3: total +4.5 44% · Alanyaspor +2.5 34% · Samsunspor +2.5 40%  
-Faltas 12.1 - 13.5: total +26.5 42% · Alanyaspor +13.5 34% · Samsunspor +13.5 48%  
-Tiros a puerta 4.8 - 3.8: total +9.5 36% · Alanyaspor +5.5 35% · Samsunspor +4.5 33%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Alanyaspor → prob. 31%, cuota justa 3.20 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Alanyaspor + Menos de 4.5 córners de Samsunspor + Más de 2.5 goles → prob. 10%, cuota justa 9.76  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Samsunspor + Más de 2.5 goles): cuota Unibet aprox. 2.82 (producto de piernas) · prob. 35% · ventaja -2%  
-
-## Alanyaspor vs Samsunspor — 12/12 · 14:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Menos de 10.5 córners** @ **1.50** (Unibet) · prob 63% vs casas 61% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 1.26)  
-1 43% · X 29% · 2 28%  
-1X 72% · X2 57% · 12 71%  
-+1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Alanyaspor ❌❌❌❌➖ | Samsunspor ❌✅❌✅❌  
-• H2H: 6 desde 2023: 2V-3E-1D · 2.7 goles/partido · +2.5 en 33%  
-• Bajas: Alanyaspor: 4 fuera, 0 duda (Nuno Lima, Nuno Lima, Meschack Elia); Samsunspor: 2 fuera, 1 duda (Josafat Mendes, Cherif Ndiaye)  
-• Favorito de las casas: Alanyaspor @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 4.1: total +9.5 47% · Alanyaspor +5.5 44% · Samsunspor +4.5 39%  
-Tarjetas 2.1 - 2.3: total +4.5 44% · Alanyaspor +2.5 34% · Samsunspor +2.5 40%  
-Faltas 12.1 - 13.5: total +26.5 42% · Alanyaspor +13.5 34% · Samsunspor +13.5 48%  
-Tiros a puerta 4.8 - 3.8: total +9.5 36% · Alanyaspor +5.5 35% · Samsunspor +4.5 33%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Alanyaspor → prob. 31%, cuota justa 3.20 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Alanyaspor + Menos de 4.5 córners de Samsunspor + Más de 2.5 goles → prob. 10%, cuota justa 9.76  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Samsunspor + Más de 2.5 goles): cuota Unibet aprox. 2.82 (producto de piernas) · prob. 35% · ventaja -2%  
-
-## Alanyaspor vs Samsunspor — 12/12 · 14:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Más de 4.5 córners de Alanyaspor** @ **1.58** (Unibet) · prob 58% vs casas 58% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 1.26)  
-1 43% · X 29% · 2 28%  
-1X 72% · X2 57% · 12 71%  
-+1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Alanyaspor ❌❌❌❌➖ | Samsunspor ❌✅❌✅❌  
-• H2H: 6 desde 2023: 2V-3E-1D · 2.7 goles/partido · +2.5 en 33%  
-• Bajas: Alanyaspor: 4 fuera, 0 duda (Nuno Lima, Nuno Lima, Meschack Elia); Samsunspor: 2 fuera, 1 duda (Josafat Mendes, Cherif Ndiaye)  
-• Favorito de las casas: Alanyaspor @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 4.1: total +9.5 47% · Alanyaspor +5.5 44% · Samsunspor +4.5 39%  
-Tarjetas 2.1 - 2.3: total +4.5 44% · Alanyaspor +2.5 34% · Samsunspor +2.5 40%  
-Faltas 12.1 - 13.5: total +26.5 42% · Alanyaspor +13.5 34% · Samsunspor +13.5 48%  
-Tiros a puerta 4.8 - 3.8: total +9.5 36% · Alanyaspor +5.5 35% · Samsunspor +4.5 33%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Alanyaspor → prob. 31%, cuota justa 3.20 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Alanyaspor + Menos de 4.5 córners de Samsunspor + Más de 2.5 goles → prob. 10%, cuota justa 9.76  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Samsunspor + Más de 2.5 goles): cuota Unibet aprox. 2.82 (producto de piernas) · prob. 35% · ventaja -2%  
-
-## Alanyaspor vs Samsunspor — 12/12 · 14:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Menos de 6.5 córners de Alanyaspor** @ **1.38** (Unibet) · prob 68% vs casas 66% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 1.26)  
-1 43% · X 29% · 2 28%  
-1X 72% · X2 57% · 12 71%  
-+1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Alanyaspor ❌❌❌❌➖ | Samsunspor ❌✅❌✅❌  
-• H2H: 6 desde 2023: 2V-3E-1D · 2.7 goles/partido · +2.5 en 33%  
-• Bajas: Alanyaspor: 4 fuera, 0 duda (Nuno Lima, Nuno Lima, Meschack Elia); Samsunspor: 2 fuera, 1 duda (Josafat Mendes, Cherif Ndiaye)  
-• Favorito de las casas: Alanyaspor @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 4.1: total +9.5 47% · Alanyaspor +5.5 44% · Samsunspor +4.5 39%  
-Tarjetas 2.1 - 2.3: total +4.5 44% · Alanyaspor +2.5 34% · Samsunspor +2.5 40%  
-Faltas 12.1 - 13.5: total +26.5 42% · Alanyaspor +13.5 34% · Samsunspor +13.5 48%  
-Tiros a puerta 4.8 - 3.8: total +9.5 36% · Alanyaspor +5.5 35% · Samsunspor +4.5 33%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Alanyaspor → prob. 31%, cuota justa 3.20 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Alanyaspor + Menos de 4.5 córners de Samsunspor + Más de 2.5 goles → prob. 10%, cuota justa 9.76  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Samsunspor + Más de 2.5 goles): cuota Unibet aprox. 2.82 (producto de piernas) · prob. 35% · ventaja -2%  
-
-## Alanyaspor vs Samsunspor — 12/12 · 14:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Más de 3.5 córners de Samsunspor** @ **1.63** (Unibet) · prob 56% vs casas 56% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 1.26)  
-1 43% · X 29% · 2 28%  
-1X 72% · X2 57% · 12 71%  
-+1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Alanyaspor ❌❌❌❌➖ | Samsunspor ❌✅❌✅❌  
-• H2H: 6 desde 2023: 2V-3E-1D · 2.7 goles/partido · +2.5 en 33%  
-• Bajas: Alanyaspor: 4 fuera, 0 duda (Nuno Lima, Nuno Lima, Meschack Elia); Samsunspor: 2 fuera, 1 duda (Josafat Mendes, Cherif Ndiaye)  
-• Favorito de las casas: Alanyaspor @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 4.1: total +9.5 47% · Alanyaspor +5.5 44% · Samsunspor +4.5 39%  
-Tarjetas 2.1 - 2.3: total +4.5 44% · Alanyaspor +2.5 34% · Samsunspor +2.5 40%  
-Faltas 12.1 - 13.5: total +26.5 42% · Alanyaspor +13.5 34% · Samsunspor +13.5 48%  
-Tiros a puerta 4.8 - 3.8: total +9.5 36% · Alanyaspor +5.5 35% · Samsunspor +4.5 33%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Alanyaspor → prob. 31%, cuota justa 3.20 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Alanyaspor + Menos de 4.5 córners de Samsunspor + Más de 2.5 goles → prob. 10%, cuota justa 9.76  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Samsunspor + Más de 2.5 goles): cuota Unibet aprox. 2.82 (producto de piernas) · prob. 35% · ventaja -2%  
-
-## Alanyaspor vs Samsunspor — 12/12 · 14:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Menos de 4.5 córners de Samsunspor** @ **1.56** (Unibet) · prob 60% vs casas 59% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 1.26)  
-1 43% · X 29% · 2 28%  
-1X 72% · X2 57% · 12 71%  
-+1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Alanyaspor ❌❌❌❌➖ | Samsunspor ❌✅❌✅❌  
-• H2H: 6 desde 2023: 2V-3E-1D · 2.7 goles/partido · +2.5 en 33%  
-• Bajas: Alanyaspor: 4 fuera, 0 duda (Nuno Lima, Nuno Lima, Meschack Elia); Samsunspor: 2 fuera, 1 duda (Josafat Mendes, Cherif Ndiaye)  
-• Favorito de las casas: Alanyaspor @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 4.1: total +9.5 47% · Alanyaspor +5.5 44% · Samsunspor +4.5 39%  
-Tarjetas 2.1 - 2.3: total +4.5 44% · Alanyaspor +2.5 34% · Samsunspor +2.5 40%  
-Faltas 12.1 - 13.5: total +26.5 42% · Alanyaspor +13.5 34% · Samsunspor +13.5 48%  
-Tiros a puerta 4.8 - 3.8: total +9.5 36% · Alanyaspor +5.5 35% · Samsunspor +4.5 33%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Alanyaspor → prob. 31%, cuota justa 3.20 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Samsunspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Alanyaspor + Menos de 4.5 córners de Samsunspor + Más de 2.5 goles → prob. 10%, cuota justa 9.76  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Samsunspor + Más de 2.5 goles): cuota Unibet aprox. 2.82 (producto de piernas) · prob. 35% · ventaja -2%  
+Actualizado 12/12/2026 14:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Wieczysta Krakow vs Radomiak Radom — 12/12 · 14:45
 
@@ -11686,6 +10797,7 @@ Faltas 10.9 - 10.7: total +25.5 21% · Ath Madrid +12.5 30% · Valencia +12.5 29
 Tiros a puerta 6.8 - 2.6: total +9.5 46% · Ath Madrid +5.5 65% · Valencia +4.5 13%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Valencia + Menos de 4.5 córners de Valencia + Menos de 25.5 faltas → prob. 55%, cuota justa 1.82 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Valencia + Menos de 4.5 córners de Valencia + Menos de 25.5 faltas + Menos de 2.5 tarjetas de Ath Madrid + Más de 2.5 goles → prob. 21%, cuota justa 4.78  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Valencia + Menos de 2.5 tarjetas de Ath Madrid): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 54% · ventaja -7%  
 
 ## Eibar vs Sp Gijon — 13/12 · 14:00
 
@@ -11761,6 +10873,312 @@ Faltas 10.6 - 12.2: total +26.5 23% · Rizespor +13.5 19% · Buyuksehyr +13.5 35
 Tiros a puerta 5.3 - 4.4: total +9.5 50% · Rizespor +5.5 43% · Buyuksehyr +4.5 45%  
 🧩 Crear apuesta: Menos de 13.5 faltas de Rizespor + Menos de 2.5 tarjetas de Rizespor → prob. 64%, cuota justa 1.57 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 13.5 faltas de Rizespor + Menos de 2.5 tarjetas de Rizespor + Menos de 4.5 córners de Buyuksehyr + Menos de 5.5 tiros a puerta de Rizespor + Más de 2.5 goles → prob. 9%, cuota justa 11.26  
+
+## Ath Madrid vs Valencia — 13/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 7.5 córners de Ath Madrid** @ **2.30** (Unibet) · prob 41% vs casas 40% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.98 - 0.92)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 52%  
+Marcadores: 2-0 11% · 1-1 11% · 1-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Ath Madrid ❌✅✅❌❌ | Valencia ✅❌✅➖✅  
+• H2H: 42 desde 2006: 21V-12E-9D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Ath Madrid: 2 fuera, 1 duda (Robin Le Normand, Alexander Soerloth); Valencia: 2 fuera, 3 duda (Guido Rodriguez, Sergi Canos)  
+• Favorito de las casas: Ath Madrid @ 1.34  
+📐 **Estadísticas esperadas**  
+Córners 7.3 - 3.0: total +10.5 45% · Ath Madrid +5.5 66% · Valencia +4.5 20%  
+Tarjetas 2.0 - 2.3: total +4.5 42% · Ath Madrid +2.5 33% · Valencia +2.5 40%  
+Faltas 10.9 - 10.7: total +25.5 21% · Ath Madrid +12.5 30% · Valencia +12.5 29%  
+Tiros a puerta 6.8 - 2.6: total +9.5 46% · Ath Madrid +5.5 65% · Valencia +4.5 13%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Valencia + Menos de 4.5 córners de Valencia + Menos de 25.5 faltas → prob. 55%, cuota justa 1.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Valencia + Menos de 4.5 córners de Valencia + Menos de 25.5 faltas + Menos de 2.5 tarjetas de Ath Madrid + Más de 2.5 goles → prob. 21%, cuota justa 4.78  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Valencia + Menos de 2.5 tarjetas de Ath Madrid): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 54% · ventaja -7%  
+
+## Ath Madrid vs Valencia — 13/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 10.5 córners de Ath Madrid** @ **1.12** (Unibet) · prob 83% vs casas 82% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.98 - 0.92)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 52%  
+Marcadores: 2-0 11% · 1-1 11% · 1-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Ath Madrid ❌✅✅❌❌ | Valencia ✅❌✅➖✅  
+• H2H: 42 desde 2006: 21V-12E-9D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Ath Madrid: 2 fuera, 1 duda (Robin Le Normand, Alexander Soerloth); Valencia: 2 fuera, 3 duda (Guido Rodriguez, Sergi Canos)  
+• Favorito de las casas: Ath Madrid @ 1.34  
+📐 **Estadísticas esperadas**  
+Córners 7.3 - 3.0: total +10.5 45% · Ath Madrid +5.5 66% · Valencia +4.5 20%  
+Tarjetas 2.0 - 2.3: total +4.5 42% · Ath Madrid +2.5 33% · Valencia +2.5 40%  
+Faltas 10.9 - 10.7: total +25.5 21% · Ath Madrid +12.5 30% · Valencia +12.5 29%  
+Tiros a puerta 6.8 - 2.6: total +9.5 46% · Ath Madrid +5.5 65% · Valencia +4.5 13%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Valencia + Menos de 4.5 córners de Valencia + Menos de 25.5 faltas → prob. 55%, cuota justa 1.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Valencia + Menos de 4.5 córners de Valencia + Menos de 25.5 faltas + Menos de 2.5 tarjetas de Ath Madrid + Más de 2.5 goles → prob. 21%, cuota justa 4.78  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Valencia + Menos de 2.5 tarjetas de Ath Madrid): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 54% · ventaja -7%  
+
+## Ath Madrid vs Valencia — 13/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 8.5 córners** @ **1.42** (Unibet) · prob 66% vs casas 65% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.98 - 0.92)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 52%  
+Marcadores: 2-0 11% · 1-1 11% · 1-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Ath Madrid ❌✅✅❌❌ | Valencia ✅❌✅➖✅  
+• H2H: 42 desde 2006: 21V-12E-9D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Ath Madrid: 2 fuera, 1 duda (Robin Le Normand, Alexander Soerloth); Valencia: 2 fuera, 3 duda (Guido Rodriguez, Sergi Canos)  
+• Favorito de las casas: Ath Madrid @ 1.34  
+📐 **Estadísticas esperadas**  
+Córners 7.3 - 3.0: total +10.5 45% · Ath Madrid +5.5 66% · Valencia +4.5 20%  
+Tarjetas 2.0 - 2.3: total +4.5 42% · Ath Madrid +2.5 33% · Valencia +2.5 40%  
+Faltas 10.9 - 10.7: total +25.5 21% · Ath Madrid +12.5 30% · Valencia +12.5 29%  
+Tiros a puerta 6.8 - 2.6: total +9.5 46% · Ath Madrid +5.5 65% · Valencia +4.5 13%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Valencia + Menos de 4.5 córners de Valencia + Menos de 25.5 faltas → prob. 55%, cuota justa 1.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Valencia + Menos de 4.5 córners de Valencia + Menos de 25.5 faltas + Menos de 2.5 tarjetas de Ath Madrid + Más de 2.5 goles → prob. 21%, cuota justa 4.78  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Valencia + Menos de 2.5 tarjetas de Ath Madrid): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 54% · ventaja -7%  
+
+## Ath Madrid vs Valencia — 13/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 13.5 córners** @ **1.14** (Unibet) · prob 82% vs casas 80% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.98 - 0.92)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 52%  
+Marcadores: 2-0 11% · 1-1 11% · 1-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Ath Madrid ❌✅✅❌❌ | Valencia ✅❌✅➖✅  
+• H2H: 42 desde 2006: 21V-12E-9D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Ath Madrid: 2 fuera, 1 duda (Robin Le Normand, Alexander Soerloth); Valencia: 2 fuera, 3 duda (Guido Rodriguez, Sergi Canos)  
+• Favorito de las casas: Ath Madrid @ 1.34  
+📐 **Estadísticas esperadas**  
+Córners 7.3 - 3.0: total +10.5 45% · Ath Madrid +5.5 66% · Valencia +4.5 20%  
+Tarjetas 2.0 - 2.3: total +4.5 42% · Ath Madrid +2.5 33% · Valencia +2.5 40%  
+Faltas 10.9 - 10.7: total +25.5 21% · Ath Madrid +12.5 30% · Valencia +12.5 29%  
+Tiros a puerta 6.8 - 2.6: total +9.5 46% · Ath Madrid +5.5 65% · Valencia +4.5 13%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Valencia + Menos de 4.5 córners de Valencia + Menos de 25.5 faltas → prob. 55%, cuota justa 1.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Valencia + Menos de 4.5 córners de Valencia + Menos de 25.5 faltas + Menos de 2.5 tarjetas de Ath Madrid + Más de 2.5 goles → prob. 21%, cuota justa 4.78  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Valencia + Menos de 2.5 tarjetas de Ath Madrid): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 54% · ventaja -7%  
+
+## Ath Madrid vs Valencia — 13/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 4.5 córners de Valencia** @ **1.23** (Unibet) · prob 77% vs casas 74% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.98 - 0.92)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 52%  
+Marcadores: 2-0 11% · 1-1 11% · 1-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Ath Madrid ❌✅✅❌❌ | Valencia ✅❌✅➖✅  
+• H2H: 42 desde 2006: 21V-12E-9D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Ath Madrid: 2 fuera, 1 duda (Robin Le Normand, Alexander Soerloth); Valencia: 2 fuera, 3 duda (Guido Rodriguez, Sergi Canos)  
+• Favorito de las casas: Ath Madrid @ 1.34  
+📐 **Estadísticas esperadas**  
+Córners 7.3 - 3.0: total +10.5 45% · Ath Madrid +5.5 66% · Valencia +4.5 20%  
+Tarjetas 2.0 - 2.3: total +4.5 42% · Ath Madrid +2.5 33% · Valencia +2.5 40%  
+Faltas 10.9 - 10.7: total +25.5 21% · Ath Madrid +12.5 30% · Valencia +12.5 29%  
+Tiros a puerta 6.8 - 2.6: total +9.5 46% · Ath Madrid +5.5 65% · Valencia +4.5 13%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Valencia + Menos de 4.5 córners de Valencia + Menos de 25.5 faltas → prob. 55%, cuota justa 1.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Valencia + Menos de 4.5 córners de Valencia + Menos de 25.5 faltas + Menos de 2.5 tarjetas de Ath Madrid + Más de 2.5 goles → prob. 21%, cuota justa 4.78  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Valencia + Menos de 2.5 tarjetas de Ath Madrid): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 54% · ventaja -7%  
+
+## Ath Madrid vs Valencia — 13/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 1.5 córners de Valencia** @ **1.21** (Unibet) · prob 76% vs casas 76% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.98 - 0.92)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 52%  
+Marcadores: 2-0 11% · 1-1 11% · 1-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Ath Madrid ❌✅✅❌❌ | Valencia ✅❌✅➖✅  
+• H2H: 42 desde 2006: 21V-12E-9D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Ath Madrid: 2 fuera, 1 duda (Robin Le Normand, Alexander Soerloth); Valencia: 2 fuera, 3 duda (Guido Rodriguez, Sergi Canos)  
+• Favorito de las casas: Ath Madrid @ 1.34  
+📐 **Estadísticas esperadas**  
+Córners 7.3 - 3.0: total +10.5 45% · Ath Madrid +5.5 66% · Valencia +4.5 20%  
+Tarjetas 2.0 - 2.3: total +4.5 42% · Ath Madrid +2.5 33% · Valencia +2.5 40%  
+Faltas 10.9 - 10.7: total +25.5 21% · Ath Madrid +12.5 30% · Valencia +12.5 29%  
+Tiros a puerta 6.8 - 2.6: total +9.5 46% · Ath Madrid +5.5 65% · Valencia +4.5 13%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Valencia + Menos de 4.5 córners de Valencia + Menos de 25.5 faltas → prob. 55%, cuota justa 1.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Valencia + Menos de 4.5 córners de Valencia + Menos de 25.5 faltas + Menos de 2.5 tarjetas de Ath Madrid + Más de 2.5 goles → prob. 21%, cuota justa 4.78  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Valencia + Menos de 2.5 tarjetas de Ath Madrid): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 54% · ventaja -7%  
+
+## Goztep vs Konyaspor — 13/12 · 14:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 7.5 córners** @ **1.37** (Unibet) · prob 69% vs casas 67% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 1.03)  
+1 52% · X 27% · 2 21%  
+1X 79% · X2 48% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Goztep ✅❌✅❌➖ | Konyaspor ❌❌❌✅✅  
+• H2H: 14 desde 2017: 6V-4E-4D · 2.2 goles/partido · +2.5 en 29%  
+• Bajas: Goztep: 0 fuera, 4 duda; Konyaspor: 2 fuera, 0 duda (Melih Ibrahimoglu, Adil Demirbag)  
+• Favorito de las casas: Goztep @ 1.93  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.6: total +9.5 47% · Goztep +5.5 50% · Konyaspor +4.5 31%  
+Tarjetas 2.3 - 2.5: total +4.5 51% · Goztep +2.5 40% · Konyaspor +2.5 46%  
+Faltas 16.5 - 10.3: total +26.5 50% · Goztep +13.5 75% · Konyaspor +13.5 17%  
+Tiros a puerta 5.7 - 3.3: total +9.5 41% · Goztep +5.5 50% · Konyaspor +4.5 24%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Konyaspor + Menos de 4.5 tiros a puerta de Konyaspor + Menos de 4.5 córners de Konyaspor → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Konyaspor + Menos de 4.5 tiros a puerta de Konyaspor + Menos de 4.5 córners de Konyaspor + Menos de 2.5 tarjetas de Goztep → prob. 28%, cuota justa 3.54  
+
+## Goztep vs Konyaspor — 13/12 · 14:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 10.5 córners** @ **1.42** (Unibet) · prob 64% vs casas 65% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 1.03)  
+1 52% · X 27% · 2 21%  
+1X 79% · X2 48% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Goztep ✅❌✅❌➖ | Konyaspor ❌❌❌✅✅  
+• H2H: 14 desde 2017: 6V-4E-4D · 2.2 goles/partido · +2.5 en 29%  
+• Bajas: Goztep: 0 fuera, 4 duda; Konyaspor: 2 fuera, 0 duda (Melih Ibrahimoglu, Adil Demirbag)  
+• Favorito de las casas: Goztep @ 1.93  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.6: total +9.5 47% · Goztep +5.5 50% · Konyaspor +4.5 31%  
+Tarjetas 2.3 - 2.5: total +4.5 51% · Goztep +2.5 40% · Konyaspor +2.5 46%  
+Faltas 16.5 - 10.3: total +26.5 50% · Goztep +13.5 75% · Konyaspor +13.5 17%  
+Tiros a puerta 5.7 - 3.3: total +9.5 41% · Goztep +5.5 50% · Konyaspor +4.5 24%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Konyaspor + Menos de 4.5 tiros a puerta de Konyaspor + Menos de 4.5 córners de Konyaspor → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Konyaspor + Menos de 4.5 tiros a puerta de Konyaspor + Menos de 4.5 córners de Konyaspor + Menos de 2.5 tarjetas de Goztep → prob. 28%, cuota justa 3.54  
+
+## Goztep vs Konyaspor — 13/12 · 14:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 2.5 córners de Konyaspor** @ **1.42** (Unibet) · prob 65% vs casas 65% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 1.03)  
+1 52% · X 27% · 2 21%  
+1X 79% · X2 48% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Goztep ✅❌✅❌➖ | Konyaspor ❌❌❌✅✅  
+• H2H: 14 desde 2017: 6V-4E-4D · 2.2 goles/partido · +2.5 en 29%  
+• Bajas: Goztep: 0 fuera, 4 duda; Konyaspor: 2 fuera, 0 duda (Melih Ibrahimoglu, Adil Demirbag)  
+• Favorito de las casas: Goztep @ 1.93  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.6: total +9.5 47% · Goztep +5.5 50% · Konyaspor +4.5 31%  
+Tarjetas 2.3 - 2.5: total +4.5 51% · Goztep +2.5 40% · Konyaspor +2.5 46%  
+Faltas 16.5 - 10.3: total +26.5 50% · Goztep +13.5 75% · Konyaspor +13.5 17%  
+Tiros a puerta 5.7 - 3.3: total +9.5 41% · Goztep +5.5 50% · Konyaspor +4.5 24%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Konyaspor + Menos de 4.5 tiros a puerta de Konyaspor + Menos de 4.5 córners de Konyaspor → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Konyaspor + Menos de 4.5 tiros a puerta de Konyaspor + Menos de 4.5 córners de Konyaspor + Menos de 2.5 tarjetas de Goztep → prob. 28%, cuota justa 3.54  
+
+## Goztep vs Konyaspor — 13/12 · 14:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 4.5 córners de Konyaspor** @ **1.38** (Unibet) · prob 68% vs casas 67% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 1.03)  
+1 52% · X 27% · 2 21%  
+1X 79% · X2 48% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Goztep ✅❌✅❌➖ | Konyaspor ❌❌❌✅✅  
+• H2H: 14 desde 2017: 6V-4E-4D · 2.2 goles/partido · +2.5 en 29%  
+• Bajas: Goztep: 0 fuera, 4 duda; Konyaspor: 2 fuera, 0 duda (Melih Ibrahimoglu, Adil Demirbag)  
+• Favorito de las casas: Goztep @ 1.93  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.6: total +9.5 47% · Goztep +5.5 50% · Konyaspor +4.5 31%  
+Tarjetas 2.3 - 2.5: total +4.5 51% · Goztep +2.5 40% · Konyaspor +2.5 46%  
+Faltas 16.5 - 10.3: total +26.5 50% · Goztep +13.5 75% · Konyaspor +13.5 17%  
+Tiros a puerta 5.7 - 3.3: total +9.5 41% · Goztep +5.5 50% · Konyaspor +4.5 24%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Konyaspor + Menos de 4.5 tiros a puerta de Konyaspor + Menos de 4.5 córners de Konyaspor → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Konyaspor + Menos de 4.5 tiros a puerta de Konyaspor + Menos de 4.5 córners de Konyaspor + Menos de 2.5 tarjetas de Goztep → prob. 28%, cuota justa 3.54  
+
+## Goztep vs Konyaspor — 13/12 · 14:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 4.5 córners de Goztep** @ **1.54** (Unibet) · prob 62% vs casas 59% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 1.03)  
+1 52% · X 27% · 2 21%  
+1X 79% · X2 48% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Goztep ✅❌✅❌➖ | Konyaspor ❌❌❌✅✅  
+• H2H: 14 desde 2017: 6V-4E-4D · 2.2 goles/partido · +2.5 en 29%  
+• Bajas: Goztep: 0 fuera, 4 duda; Konyaspor: 2 fuera, 0 duda (Melih Ibrahimoglu, Adil Demirbag)  
+• Favorito de las casas: Goztep @ 1.93  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.6: total +9.5 47% · Goztep +5.5 50% · Konyaspor +4.5 31%  
+Tarjetas 2.3 - 2.5: total +4.5 51% · Goztep +2.5 40% · Konyaspor +2.5 46%  
+Faltas 16.5 - 10.3: total +26.5 50% · Goztep +13.5 75% · Konyaspor +13.5 17%  
+Tiros a puerta 5.7 - 3.3: total +9.5 41% · Goztep +5.5 50% · Konyaspor +4.5 24%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Konyaspor + Menos de 4.5 tiros a puerta de Konyaspor + Menos de 4.5 córners de Konyaspor → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Konyaspor + Menos de 4.5 tiros a puerta de Konyaspor + Menos de 4.5 córners de Konyaspor + Menos de 2.5 tarjetas de Goztep → prob. 28%, cuota justa 3.54  
+
+## Goztep vs Konyaspor — 13/12 · 14:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 6.5 córners de Goztep** @ **1.43** (Unibet) · prob 63% vs casas 64% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 1.03)  
+1 52% · X 27% · 2 21%  
+1X 79% · X2 48% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Goztep ✅❌✅❌➖ | Konyaspor ❌❌❌✅✅  
+• H2H: 14 desde 2017: 6V-4E-4D · 2.2 goles/partido · +2.5 en 29%  
+• Bajas: Goztep: 0 fuera, 4 duda; Konyaspor: 2 fuera, 0 duda (Melih Ibrahimoglu, Adil Demirbag)  
+• Favorito de las casas: Goztep @ 1.93  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.6: total +9.5 47% · Goztep +5.5 50% · Konyaspor +4.5 31%  
+Tarjetas 2.3 - 2.5: total +4.5 51% · Goztep +2.5 40% · Konyaspor +2.5 46%  
+Faltas 16.5 - 10.3: total +26.5 50% · Goztep +13.5 75% · Konyaspor +13.5 17%  
+Tiros a puerta 5.7 - 3.3: total +9.5 41% · Goztep +5.5 50% · Konyaspor +4.5 24%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Konyaspor + Menos de 4.5 tiros a puerta de Konyaspor + Menos de 4.5 córners de Konyaspor → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Konyaspor + Menos de 4.5 tiros a puerta de Konyaspor + Menos de 4.5 córners de Konyaspor + Menos de 2.5 tarjetas de Goztep → prob. 28%, cuota justa 3.54  
 
 ## Grazer AK vs Sturm Graz — 13/12 · 14:30
 

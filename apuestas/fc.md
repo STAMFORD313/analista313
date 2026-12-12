@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 12/12/2026 13:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 12/12/2026 14:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Gaga vs borees — 12/12 · 13:58
+## SPACE vs cl1vlind — 12/12 · 14:28
 
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana borees** @ **2.85** (Unibet) · prob 49% vs casas 30% · ventaja +41%
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana cl1vlind** @ **2.50** (Unibet) · prob 49% vs casas 35% · ventaja +23%
 
-- ❌ Valor: ventaja +41% (mín. 18% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 101.024 partidos)  
-Goles esperados: Gaga 2.28 · borees 2.54  
-Ganador: Gaga 32% · empate 19% · borees 49%  
-Total: más de 4.5 goles 53% · menos 47%  
-Hándicap borees: −1.5 28% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 101.054 partidos)  
+Goles esperados: SPACE 2.61 · cl1vlind 3.00  
+Ganador: SPACE 32% · empate 19% · cl1vlind 49%  
+Total: más de 5.5 goles 49% · menos 51%  
+Hándicap cl1vlind: −1.5 31% · −2.5 18%  
 🔎 **Claves**  
-• Forma: Gaga ❌❌❌❌❌ | borees ❌❌✅❌❌  
-• Partidos: Gaga 1534 | borees 1340  
-• Liga: FA Cup  
-• Unibet: 1 2.12 · X 3.05 · 2 2.85 (sin margen 41%/28%/30%) · ventaja +41%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.85 (+41%) · Paf España 2.85 (+41%)  
+• Forma: SPACE ❌❌❌✅❌ | cl1vlind ➖✅✅➖✅  
+• Partidos: SPACE 474 | cl1vlind 1275  
+• Liga: LaLiga  
+• Unibet: 1 2.80 · X 2.50 · 2 2.50 (sin margen 31%/35%/35%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.50 (+23%) · Paf España 2.50 (+23%)  
 
-## Jokadinho vs borees — 12/12 · 14:10
+## dor1an vs cl1vlind — 12/12 · 14:40
 
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana borees** @ **2.43** (Unibet) · prob 49% vs casas 36% · ventaja +20%
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana cl1vlind** @ **2.12** (Unibet) · prob 57% vs casas 41% · ventaja +21%
 
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +21% (mín. 14% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 101.024 partidos)  
-Goles esperados: Jokadinho 2.82 · borees 3.26  
-Ganador: Jokadinho 34% · empate 17% · borees 49%  
-Total: más de 6.5 goles 41% · menos 59%  
-Hándicap borees: −1.5 33% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 101.054 partidos)  
+Goles esperados: dor1an 2.49 · cl1vlind 3.32  
+Ganador: dor1an 25% · empate 18% · cl1vlind 57%  
+Total: más de 5.5 goles 52% · menos 48%  
+Hándicap cl1vlind: −1.5 38% · −2.5 24%  
 🔎 **Claves**  
-• Forma: Jokadinho ✅✅✅✅✅ | borees ❌❌✅❌❌  
-• Partidos: Jokadinho 1390 | borees 1340  
-• Liga: FA Cup  
-• Unibet: 1 2.16 · X 3.60 · 2 2.43 (sin margen 40%/24%/36%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.43 (+20%) · Paf España 2.43 (+20%)  
+• Forma: dor1an ❌❌✅❌❌ | cl1vlind ➖✅✅➖✅  
+• Partidos: dor1an 825 | cl1vlind 1275  
+• Liga: LaLiga  
+• Unibet: 1 3.05 · X 2.80 · 2 2.12 (sin margen 28%/31%/41%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.12 (+21%) · Paf España 2.12 (+21%)  
 
-## Gaga vs Lx7ss — 12/12 · 14:10
+## Gaga vs Jokadinho — 12/12 · 14:46
 
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Lx7ss** @ **2.40** (Unibet) · prob 49% vs casas 36% · ventaja +17%
+👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Jokadinho** @ **2.80** (Unibet) · prob 41% vs casas 31% · ventaja +16%
 
-- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 101.024 partidos)  
-Goles esperados: Gaga 2.60 · Lx7ss 2.77  
-Ganador: Gaga 33% · empate 18% · Lx7ss 49%  
-Total: más de 5.5 goles 45% · menos 55%  
-Hándicap Lx7ss: −1.5 28% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 101.054 partidos)  
+Goles esperados: Gaga 2.57 · Jokadinho 2.50  
+Ganador: Gaga 40% · empate 19% · Jokadinho 41%  
+Total: más de 5.5 goles 39% · menos 61%  
+Hándicap Gaga: −1.5 26% · −2.5 13%  
 🔎 **Claves**  
-• Forma: Gaga ❌❌❌❌❌ | Lx7ss ✅❌✅❌✅  
-• Partidos: Gaga 1534 | Lx7ss 1536  
+• Forma: Gaga ❌❌❌➖➖ | Jokadinho ✅✅✅✅➖  
+• Partidos: Gaga 1537 | Jokadinho 1392  
 • Liga: FA Cup  
-• Unibet: 1 2.28 · X 3.40 · 2 2.40 (sin margen 38%/26%/36%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.40 (+17%) · Paf España 2.40 (+17%)  
+• Unibet: 1 1.92 · X 3.65 · 2 2.80 (sin margen 45%/24%/31%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.80 (+16%) · Paf España 2.80 (+16%)  
 
