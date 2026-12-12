@@ -1,58 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 12/12/2026 02:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 12/12/2026 03:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## fantazer vs Uruchi — 12/12 · 02:58
+## Kholys vs kirman — 12/12 · 03:28
 
-👀 candidata · 🎮⚽ FC 27 · Volta International A · **Gana fantazer** @ **1.27** (cuota justa (sin casa)) · prob 79% vs casas 79% · ventaja +0%
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana kirman** @ **2.20** (Unibet) · prob 51% vs casas 40% · ventaja +13%
 
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 100.515 partidos)  
+Goles esperados: Kholys 2.95 · kirman 3.31  
+Ganador: Kholys 31% · empate 18% · kirman 51%  
+Total: más de 6.5 goles 44% · menos 56%  
+Hándicap kirman: −1.5 32% · −2.5 19%  
+🔎 **Claves**  
+• Forma: Kholys ❌❌❌✅✅ | kirman ✅❌✅✅❌  
+• Partidos: Kholys 807 | kirman 1077  
+• Liga: Champions League A  
+• Unibet: 1 2.33 · X 3.75 · 2 2.20 (sin margen 37%/23%/40%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.20 (+13%) · Paf España 2.20 (+13%)  
+
+## hrk vs kirman — 12/12 · 03:40
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana kirman** @ **2.60** (Unibet) · prob 43% vs casas 34% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 100.515 partidos)  
+Goles esperados: hrk 2.77 · kirman 2.91  
+Ganador: hrk 37% · empate 20% · kirman 43%  
+Total: más de 5.5 goles 50% · menos 50%  
+Hándicap kirman: −1.5 28% · −2.5 16%  
+🔎 **Claves**  
+• Forma: hrk ❌✅❌➖❌ | kirman ✅❌✅✅❌  
+• Partidos: hrk 1233 | kirman 1077  
+• Liga: Champions League A  
+• Unibet: 1 1.91 · X 4.20 · 2 2.60 (sin margen 46%/21%/34%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.60 (+11%) · Paf España 2.60 (+11%)  
+
+## nicky vs zaha — 12/12 · 03:44
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana zaha** @ **1.38** (Unibet) · prob 77% vs casas 63% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 100.435 partidos)  
-Goles esperados: fantazer 3.24 · Uruchi 1.40  
-Ganador: fantazer 79% · empate 13% · Uruchi 8%  
-Total: más de 4.5 goles 49% · menos 51%  
-Hándicap fantazer: −1.5 55% · −2.5 36%  
+📊 **Escenarios** (Poisson por jugador, 100.515 partidos)  
+Goles esperados: nicky 3.96 · zaha 6.36  
+Ganador: nicky 14% · empate 10% · zaha 77%  
+Total: más de 10.5 goles 45% · menos 55%  
+Hándicap zaha: −1.5 61% · −2.5 48%  
 🔎 **Claves**  
-• Forma: fantazer ➖✅✅✅✅ | Uruchi ➖❌✅✅❌  
-• Partidos: fantazer 2610 | Uruchi 1891  
-• Liga: Volta International A  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## Yerema vs fantazer — 12/12 · 03:07
-
-👀 candidata · 🎮⚽ FC 27 · Volta International A · **Gana fantazer** @ **1.22** (cuota justa (sin casa)) · prob 82% vs casas 82% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 100.435 partidos)  
-Goles esperados: Yerema 2.20 · fantazer 4.64  
-Ganador: Yerema 8% · empate 10% · fantazer 82%  
-Total: más de 6.5 goles 53% · menos 47%  
-Hándicap fantazer: −1.5 63% · −2.5 48%  
-🔎 **Claves**  
-• Forma: Yerema ❌❌✅❌❌ | fantazer ➖✅✅✅✅  
-• Partidos: Yerema 1074 | fantazer 2610  
-• Liga: Volta International A  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## zaha vs Kosta — 12/12 · 03:08
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana zaha** @ **1.20** (cuota justa (sin casa)) · prob 84% vs casas 84% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 100.435 partidos)  
-Goles esperados: zaha 6.93 · Kosta 3.92  
-Ganador: zaha 83% · empate 7% · Kosta 9%  
-Total: más de 10.5 goles 52% · menos 48%  
-Hándicap zaha: −1.5 67% · −2.5 55%  
-🔎 **Claves**  
-• Forma: zaha ✅✅✅✅✅ | Kosta ❌❌❌❌➖  
-• Partidos: zaha 563 | Kosta 459  
+• Forma: nicky ❌✅❌➖❌ | zaha ✅✅✅✅✅  
+• Partidos: nicky 544 | zaha 567  
 • Liga: LaLiga 2x6  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+• Unibet: 1 3.65 · X 6.50 · 2 1.38 (sin margen 24%/13%/63%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.38 (+6%) · Paf España 1.38 (+6%)  
 
