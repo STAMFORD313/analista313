@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 12/12/2026 04:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 12/12/2026 05:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Cerezo Osaka vs Machida — 12/12 · 06:00
 
