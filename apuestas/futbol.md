@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 12/12/2026 00:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 12/12/2026 01:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Cerezo Osaka vs Machida — 12/12 · 06:00
 
@@ -13177,4 +13177,264 @@ Faltas 13.8 - 11.7: total +26.5 42% · Porto +13.5 51% · Estrela +13.5 30%
 Tiros a puerta 7.3 - 2.3: total +8.5 61% · Porto +4.5 82% · Estrela +3.5 20%  
 🧩 Crear apuesta: Más de 4.5 tiros a puerta de Porto + Menos de 4.5 córners de Estrela + Menos de 13.5 faltas de Estrela → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
 🚀 Combinada larga: Más de 4.5 tiros a puerta de Porto + Menos de 4.5 córners de Estrela + Menos de 13.5 faltas de Estrela + Menos de 2.5 tarjetas de Porto + Más de 2.5 goles → prob. 21%, cuota justa 4.74  
+
+## Guadalajara Chivas vs Cruz Azul — 14/12 · 03:07
+
+👀 candidata · 🇲🇽 Liga MX · **Empate** @ **3.60** (Bet365) · prob 29% vs casas 29% · ventaja +4%
+
+- ❌ Valor: ventaja +4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.37 - 1.25)  
+1 38% · X 28% · 2 34%  
+1X 66% · X2 62% · 12 72%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Guadalajara Chivas ❌✅➖➖❌ | Cruz Azul ✅➖❌✅✅  
+• H2H: 34 desde 2012: 7V-9E-18D · 2.2 goles/partido · +2.5 en 44%  
+• Bajas: Guadalajara Chivas: 0 fuera, 1 duda; Cruz Azul: 1 fuera, 0 duda (Cristian Jimenez)  
+• Favorito de las casas: Guadalajara Chivas @ 2.10  
+
+## Kifisia vs OFI Crete — 14/12 · 18:00
+
+👀 candidata · 🇬🇷 Super League · **Kifisia -0.25 (hándicap asiático)** @ **1.95** (mejor del mercado) · prob 49% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.32)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
+🔎 **Claves**  
+• Forma: Kifisia ❌✅❌➖✅ | OFI Crete ✅➖❌✅✅  
+• H2H: 6 desde 2023: 2V-3E-1D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Kifisia: sin bajas; OFI Crete: sin bajas  
+• Favorito de las casas: Kifisia @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 3.8: total +9.5 44% · Kifisia +4.5 59% · OFI Crete +4.5 33%  
+Tarjetas 2.7 - 2.7: total +5.5 46% · Kifisia +2.5 51% · OFI Crete +2.5 52%  
+Faltas 16.2 - 13.4: total +30.5 43% · Kifisia +15.5 55% · OFI Crete +15.5 28%  
+Tiros a puerta 5.7 - 3.2: total +8.5 53% · Kifisia +4.5 65% · OFI Crete +3.5 39%  
+🧩 Crear apuesta: Menos de 15.5 faltas de OFI Crete + Menos de 4.5 córners de OFI Crete + Más de 4.5 tiros a puerta de Kifisia → prob. 33%, cuota justa 3.01 (solo vale si la casa paga más)  
+
+## Gaziantep vs Besiktas — 14/12 · 18:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Gana Besiktas** @ **1.51** (Bwin) · prob 64% vs casas 64% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.02 - 1.63)  
+1 14% · X 25% · 2 61%  
+1X 39% · X2 86% · 12 75%  
++1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 52%  
+Marcadores: 1-1 12% · 0-1 11% · 1-2 10% · 0-2 9%  
+🔎 **Claves**  
+• Forma: Gaziantep ❌❌❌❌❌ | Besiktas ➖✅✅➖✅  
+• H2H: 14 desde 2019: 4V-4E-6D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Gaziantep: 0 fuera, 2 duda; Besiktas: 2 fuera, 2 duda (Emmanuel Agbadou, Leandro Trossard)  
+• Favorito de las casas: Besiktas @ 1.51  
+📐 **Estadísticas esperadas**  
+Córners 4.5 - 5.6: total +9.5 55% · Gaziantep +5.5 32% · Besiktas +4.5 60%  
+Tarjetas 2.4 - 2.3: total +4.5 49% · Gaziantep +2.5 43% · Besiktas +2.5 39%  
+Faltas 11.7 - 14.2: total +26.5 44% · Gaziantep +13.5 29% · Besiktas +13.5 55%  
+Tiros a puerta 3.9 - 6.0: total +9.5 52% · Gaziantep +5.5 21% · Besiktas +4.5 69%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Gaziantep + Menos de 13.5 faltas de Gaziantep + Menos de 5.5 córners de Gaziantep → prob. 39%, cuota justa 2.56 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Gaziantep + Menos de 13.5 faltas de Gaziantep + Menos de 5.5 córners de Gaziantep + Menos de 2.5 tarjetas de Besiktas → prob. 25%, cuota justa 3.99  
+
+## Atalanta vs Genoa — 14/12 · 18:30
+
+👀 candidata · 🇮🇹 Serie A · **Gana Atalanta** @ **1.83** (Betfred) · prob 53% vs casas 53% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.73 - 0.89)  
+1 58% · X 25% · 2 17%  
+1X 83% · X2 42% · 12 75%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 1-1 12% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Atalanta ❌✅➖✅➖ | Genoa ✅❌✅❌➖  
+• H2H: 34 desde 2008: 15V-12E-7D · 2.7 goles/partido · +2.5 en 50%  
+• Bajas: Atalanta: 2 fuera, 1 duda (Marco Carnesecchi, Isak Hien); Genoa: 3 fuera, 2 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini)  
+• Favorito de las casas: Atalanta @ 1.83  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.4: total +9.5 49% · Atalanta +5.5 54% · Genoa +4.5 28%  
+Tarjetas 1.5 - 1.6: total +3.5 37% · Atalanta +1.5 43% · Genoa +2.5 22%  
+Faltas 11.7 - 9.7: total +22.5 40% · Atalanta +11.5 50% · Genoa +11.5 28%  
+Tiros a puerta 6.2 - 3.2: total +9.5 47% · Atalanta +5.5 57% · Genoa +4.5 23%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Genoa + Menos de 4.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Genoa + Menos de 4.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Genoa → prob. 34%, cuota justa 2.95  
+
+## Piast Gliwice vs Zaglebie — 14/12 · 19:00
+
+👀 candidata · 🇵🇱 Ekstraklasa · **Gana Piast Gliwice** @ **2.10** (Bet365) · prob 45% vs casas 45% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.46 - 1.11)  
+1 45% · X 27% · 2 28%  
+1X 72% · X2 55% · 12 73%  
++1.5 73% · +2.5 48% · +3.5 26% · Ambos marcan 52%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Piast Gliwice ➖➖✅✅❌ | Zaglebie ✅➖✅❌✅  
+• H2H: 31 desde 2012: 12V-10E-9D · 2.3 goles/partido · +2.5 en 39%  
+• Bajas: Piast Gliwice: sin bajas; Zaglebie: sin bajas  
+• Favorito de las casas: Piast Gliwice @ 2.10  
+
+## Eldense vs Andorra — 14/12 · 20:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Gana Andorra** @ **3.00** (Bet365) · prob 32% vs casas 32% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.40)  
+1 36% · X 29% · 2 35%  
+1X 65% · X2 64% · 12 71%  
++1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Eldense ❌✅❌✅➖ | Andorra ❌❌❌✅✅  
+• H2H: 2 desde 2023: 1V-0E-1D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Eldense: sin bajas; Andorra: sin bajas  
+• Favorito de las casas: Eldense @ 2.38  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.9: total +9.5 42% · Eldense +5.5 41% · Andorra +4.5 35%  
+Tarjetas 2.6 - 3.2: total +6.5 36% · Eldense +2.5 47% · Andorra +3.5 40%  
+Faltas 12.8 - 14.6: total +27.5 48% · Eldense +14.5 31% · Andorra +13.5 59%  
+Tiros a puerta 5.5 - 3.9: total +8.5 58% · Eldense +5.5 46% · Andorra +3.5 54%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Eldense + Menos de 4.5 córners de Andorra + Menos de 6.5 tarjetas → prob. 30%, cuota justa 3.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Eldense + Menos de 4.5 córners de Andorra + Menos de 6.5 tarjetas + Más de 8.5 tiros a puerta + Más de 2.5 goles → prob. 12%, cuota justa 8.20  
+
+## Sochaux vs Montpellier — 14/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 2 · **Más de 2.5 goles** @ **2.00** (Bet365) · prob 48% vs casas 48% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ goles» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.75 - 1.16)  
+1 26% · X 30% · 2 44%  
+1X 56% · X2 74% · 12 70%  
++1.5 58% · +2.5 30% · +3.5 13% · Ambos marcan 37%  
+Marcadores: 0-1 17% · 0-0 15% · 1-1 14% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Sochaux ❌❌❌❌➖ | Montpellier ✅✅❌❌➖  
+• H2H: 10 desde 2009: 0V-1E-9D · 2.3 goles/partido · +2.5 en 40%  
+• Bajas: Sochaux: sin bajas; Montpellier: sin bajas  
+• Favorito de las casas: Montpellier @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.7: total +9.5 48% · Sochaux +5.5 37% · Montpellier +4.5 47%  
+Tarjetas 1.8 - 2.1: total +4.5 36% · Sochaux +2.5 28% · Montpellier +2.5 35%  
+Faltas 15.0 - 14.9: total +29.5 51% · Sochaux +14.5 53% · Montpellier +15.5 42%  
+Tiros a puerta 3.9 - 4.4: total +8.5 45% · Sochaux +5.5 22% · Montpellier +3.5 62%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Sochaux + Menos de 2.5 tarjetas de Sochaux + Menos de 2.5 goles → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Sochaux + Menos de 2.5 tarjetas de Sochaux + Menos de 2.5 goles + Menos de 5.5 córners de Sochaux + Menos de 15.5 faltas de Montpellier → prob. 16%, cuota justa 6.23  
+
+## Juventus vs Monza — 14/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Gana Juventus** @ **1.43** (Bwin) · prob 68% vs casas 68% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.29 - 0.68)  
+1 74% · X 18% · 2 9%  
+1X 91% · X2 26% · 12 82%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 45%  
+Marcadores: 2-0 13% · 1-0 11% · 3-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Juventus ✅➖✅❌✅ | Monza ❌❌✅❌✅  
+• H2H: 6 desde 2022: 4V-0E-2D · 2.2 goles/partido · +2.5 en 33%  
+• Bajas: Juventus: 6 fuera, 1 duda (Gleison Bremer, Randal Kolo Muani, Juan Cabal); Monza: 0 fuera, 2 duda  
+• Favorito de las casas: Juventus @ 1.43  
+📐 **Estadísticas esperadas**  
+Córners 7.2 - 3.0: total +9.5 56% · Juventus +5.5 65% · Monza +4.5 21%  
+Tarjetas 1.4 - 2.1: total +3.5 47% · Juventus +1.5 42% · Monza +2.5 35%  
+Faltas 10.9 - 10.2: total +22.5 37% · Juventus +11.5 40% · Monza +11.5 32%  
+Tiros a puerta 6.4 - 2.6: total +9.5 42% · Juventus +5.5 60% · Monza +4.5 14%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Monza + Menos de 4.5 córners de Monza + Menos de 11.5 faltas de Monza → prob. 46%, cuota justa 2.16 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Monza + Menos de 4.5 córners de Monza + Menos de 11.5 faltas de Monza + Menos de 2.5 tarjetas de Monza + Más de 2.5 goles → prob. 18%, cuota justa 5.52  
+
+## Hull vs Tottenham — 14/12 · 21:00
+
+👀 candidata · 🏴 Premier League · **Hull +0.75 (hándicap asiático)** @ **1.88** (mejor del mercado) · prob 52% vs casas 52% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 1.12)  
+1 25% · X 30% · 2 44%  
+1X 56% · X2 75% · 12 70%  
++1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Hull ❌✅✅➖✅ | Tottenham ❌✅✅➖➖  
+• H2H: 10 desde 2008: 1V-2E-7D · 2.9 goles/partido · +2.5 en 50%  
+• Bajas: Hull: 6 fuera, 2 duda (Oli McBurnie, Tim Iroegbunam, Joe Gelhardt); Tottenham: 4 fuera, 0 duda (Mathys Tel, Savio, Wilson Odobert)  
+• Favorito de las casas: Tottenham @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.5: total +10.5 43% · Hull +5.5 33% · Tottenham +4.5 59%  
+Tarjetas 2.2 - 2.1: total +4.5 42% · Hull +2.5 36% · Tottenham +2.5 35%  
+Faltas 11.7 - 12.0: total +23.5 50% · Hull +11.5 50% · Tottenham +12.5 42%  
+Tiros a puerta 3.9 - 4.8: total +9.5 37% · Hull +5.5 21% · Tottenham +4.5 51%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hull + Menos de 5.5 córners de Hull + Menos de 2.5 tarjetas de Tottenham → prob. 37%, cuota justa 2.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hull + Menos de 5.5 córners de Hull + Menos de 2.5 tarjetas de Tottenham + Menos de 2.5 goles + Menos de 12.5 faltas de Tottenham → prob. 15%, cuota justa 6.87  
+
+## Espanol vs Celta — 14/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Celta -0 (hándicap asiático)** @ **2.03** (mejor del mercado) · prob 48% vs casas 48% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.05 - 1.09)  
+1 36% · X 31% · 2 34%  
+1X 66% · X2 64% · 12 69%  
++1.5 64% · +2.5 36% · +3.5 17% · Ambos marcan 44%  
+Marcadores: 1-1 14% · 0-0 12% · 0-1 12% · 1-0 12%  
+🔎 **Claves**  
+• Forma: Espanol ✅➖✅➖➖ | Celta ❌➖❌❌❌  
+• H2H: 28 desde 2005: 11V-10E-7D · 2.4 goles/partido · +2.5 en 39%  
+• Bajas: Espanol: 3 fuera, 4 duda (Omar El Hilali, Pol Lozano, Kike Garcia); Celta: 1 fuera, 6 duda (Manuel Sanchez)  
+• Favorito de las casas: Espanol @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 3.8: total +10.5 29% · Espanol +5.5 39% · Celta +4.5 34%  
+Tarjetas 2.3 - 2.7: total +4.5 54% · Espanol +2.5 41% · Celta +2.5 49%  
+Faltas 13.5 - 13.8: total +25.5 61% · Espanol +12.5 58% · Celta +12.5 61%  
+Tiros a puerta 4.2 - 3.7: total +9.5 29% · Espanol +5.5 26% · Celta +4.5 32%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Espanol + Menos de 10.5 córners + Menos de 2.5 goles → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Espanol + Menos de 10.5 córners + Menos de 2.5 goles + Más de 12.5 faltas de Celta + Menos de 2.5 tarjetas de Espanol → prob. 13%, cuota justa 7.46  
+
+## Benfica vs Sp Braga — 14/12 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Gana Benfica** @ **1.47** (Bwin) · prob 66% vs casas 66% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.91 - 0.90)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 51%  
+Marcadores: 1-0 11% · 2-0 11% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Benfica ✅✅✅✅✅ | Sp Braga ❌✅✅➖✅  
+• H2H: 42 desde 2005: 24V-8E-10D · 2.9 goles/partido · +2.5 en 55%  
+• Bajas: Benfica: 1 fuera, 0 duda (Leandro Barreiro); Sp Braga: 3 fuera, 2 duda (Gabri Martinez, Carvalho, Diogo Travassos)  
+• Favorito de las casas: Benfica @ 1.47  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.6: total +9.5 58% · Benfica +5.5 61% · Sp Braga +4.5 31%  
+Tarjetas 1.9 - 2.7: total +5.5 33% · Benfica +2.5 30% · Sp Braga +2.5 52%  
+Faltas 10.9 - 14.9: total +26.5 43% · Benfica +13.5 22% · Sp Braga +13.5 61%  
+Tiros a puerta 6.0 - 3.0: total +8.5 54% · Benfica +4.5 69% · Sp Braga +3.5 35%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Benfica + Menos de 2.5 tarjetas de Benfica + Menos de 4.5 córners de Sp Braga → prob. 40%, cuota justa 2.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Benfica + Menos de 2.5 tarjetas de Benfica + Menos de 4.5 córners de Sp Braga + Más de 4.5 tiros a puerta de Benfica → prob. 29%, cuota justa 3.41  
 

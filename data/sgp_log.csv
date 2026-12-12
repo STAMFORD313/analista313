@@ -1868,4 +1868,37 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-10,Real Sociedad vs Torreense,larga,5,0.1991,1,5,0.7016,,,0,,Más de 4.5 tiros a puerta de Benfica + Más de 2.5 goles + Menos de 4.5 córners de OFI Crete + Menos de 14.5 faltas de Benfica + Menos de 5.5 tarjetas,11111
 2026-12-10,Bayer Leverkusen vs Besiktas,corta,3,0.276,1,3,0.6453,,,0,,Menos de 12.5 faltas de Bayer Leverkusen + Menos de 2.5 tarjetas de Bayer Leverkusen + Menos de 6.5 tiros a puerta de Bayer Leverkusen,111
 2026-12-10,Bayer Leverkusen vs Besiktas,larga,5,0.0777,0,4,0.6276,,,0,,Menos de 12.5 faltas de Bayer Leverkusen + Menos de 2.5 tarjetas de Bayer Leverkusen + Menos de 6.5 tiros a puerta de Bayer Leverkusen + Menos de 4.5 córners de Besiktas + Más de 2.5 goles,11101
-2026-12-11,New England Patriots vs Minnesota Vikings,nfl,2,0.1685,0,0,0.41,5.76,-0.03,0,,Gana New England Patriots + Más de 39.5 puntos,00
+2026-12-11,New England Patriots vs Minnesota Vikings,nfl,2,0.1685,0,0,0.41,5.76,-0.03,0,,Gana New England Patriots + Más de 39.5 puntos,0
+2026-12-11,Bielefeld vs Kaiserslautern,corta,3,0.4271,0,2,0.7405,,,0,,Menos de 5.5 córners de Kaiserslautern + Menos de 2.5 tarjetas de Bielefeld + Menos de 4.5 tiros a puerta de Kaiserslautern,101
+2026-12-11,Bielefeld vs Kaiserslautern,larga,4,0.243,0,3,0.7026,,,0,,Menos de 5.5 córners de Kaiserslautern + Menos de 2.5 tarjetas de Bielefeld + Menos de 4.5 tiros a puerta de Kaiserslautern + Más de 22.5 faltas,1011
+2026-12-11,Magdeburg vs Nurnberg,corta,3,0.3088,0,1,0.6754,,,0,,Menos de 5.5 córners de Nurnberg + Menos de 2.5 tarjetas de Magdeburg + Más de 2.5 goles,010
+2026-12-11,Magdeburg vs Nurnberg,larga,5,0.1468,0,2,0.6438,,,0,,Menos de 5.5 córners de Nurnberg + Menos de 2.5 tarjetas de Magdeburg + Más de 2.5 goles + Menos de 11.5 faltas de Magdeburg + Más de 5.5 tiros a puerta de Magdeburg,01010
+2026-12-11,Magdeburg vs Nurnberg,valor,2,0.4536,0,0,0.6725,2.04,-0.072,0,,Menos de 5.5 córners de Nurnberg + Más de 2.5 goles,00
+2026-12-11,Boulogne vs Rodez,corta,3,0.3349,0,2,0.689,,,0,,Menos de 2.5 tarjetas de Boulogne + Menos de 14.5 faltas de Boulogne + Menos de 5.5 tiros a puerta de Boulogne,110
+2026-12-11,Boulogne vs Rodez,larga,5,0.1199,0,3,0.6575,,,0,,Menos de 2.5 tarjetas de Boulogne + Menos de 14.5 faltas de Boulogne + Menos de 5.5 tiros a puerta de Boulogne + Más de 2.5 goles + Menos de 5.5 córners de Boulogne,11010
+2026-12-11,Guingamp vs Dijon,corta,3,0.3809,1,3,0.7252,,,0,,Menos de 14.5 faltas de Guingamp + Menos de 2.5 tarjetas de Guingamp + Menos de 5.5 tiros a puerta de Guingamp,111
+2026-12-11,Guingamp vs Dijon,larga,4,0.2273,1,4,0.7028,,,0,,Menos de 14.5 faltas de Guingamp + Menos de 2.5 tarjetas de Guingamp + Menos de 5.5 tiros a puerta de Guingamp + Menos de 4.5 córners de Dijon,1111
+2026-12-11,Laval vs Dunkerque,corta,3,0.3216,0,0,0.6903,,,0,,Menos de 15.5 faltas de Dunkerque + Menos de 2.5 tarjetas de Laval + Menos de 5.5 tiros a puerta de Laval,000
+2026-12-11,Laval vs Dunkerque,larga,4,0.1896,0,1,0.6758,,,0,,Menos de 15.5 faltas de Dunkerque + Menos de 2.5 tarjetas de Laval + Menos de 5.5 tiros a puerta de Laval + Menos de 4.5 córners de Dunkerque,0001
+2026-12-11,Nancy vs Clermont,corta,3,0.4249,1,3,0.7372,,,0,,Menos de 2.5 tarjetas de Nancy + Menos de 4.5 córners de Clermont + Menos de 3.5 tiros a puerta de Clermont,111
+2026-12-11,Nancy vs Clermont,larga,4,0.2373,1,4,0.6955,,,0,,Menos de 2.5 tarjetas de Nancy + Menos de 4.5 córners de Clermont + Menos de 3.5 tiros a puerta de Clermont + Más de 29.5 faltas,1111
+2026-12-11,Nantes vs Annecy,corta,3,0.3349,0,1,0.6834,,,0,,Menos de 2.5 tarjetas de Nantes + Menos de 14.5 faltas de Nantes + Menos de 4.5 córners de Annecy,001
+2026-12-11,Nantes vs Annecy,larga,4,0.1861,0,1,0.6664,,,0,,Menos de 2.5 tarjetas de Nantes + Menos de 14.5 faltas de Nantes + Menos de 4.5 córners de Annecy + Menos de 5.5 tiros a puerta de Nantes,0010
+2026-12-11,Hamburg vs Schalke 04,corta,3,0.35,0,0,0.6934,2.2,-0.23,0,,Menos de 2.5 tarjetas de Hamburg + Menos de 6.5 córners de Hamburg + Menos de 6.5 tiros a puerta de Hamburg,000
+2026-12-11,Hamburg vs Schalke 04,larga,4,0.1989,0,1,0.6617,,,0,,Menos de 2.5 tarjetas de Hamburg + Menos de 6.5 córners de Hamburg + Menos de 6.5 tiros a puerta de Hamburg + Más de 10.5 faltas de Schalke 04,0001
+2026-12-11,Hamburg vs Schalke 04,valor,2,0.5024,0,0,0.711,1.73,-0.131,0,,Menos de 2.5 tarjetas de Hamburg + Menos de 6.5 córners de Hamburg,00
+2026-12-11,Almeria vs Albacete,corta,3,0.3182,0,1,0.6769,,,0,,Menos de 6.5 tarjetas + Menos de 14.5 faltas de Almeria + Menos de 4.5 córners de Albacete,100
+2026-12-11,Almeria vs Albacete,larga,5,0.134,0,3,0.6387,,,0,,Menos de 6.5 tarjetas + Menos de 14.5 faltas de Almeria + Menos de 4.5 córners de Albacete + Más de 2.5 goles + Más de 8.5 tiros a puerta,10011
+2026-12-11,Almeria vs Albacete,valor,2,0.3675,0,1,0.6039,2.84,0.043,0,,Menos de 4.5 córners de Albacete + Más de 2.5 goles,01
+2026-12-11,Auxerre vs Toulouse,corta,3,0.3904,1,3,0.7238,,,0,,Menos de 5.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Auxerre + Menos de 5.5 córners de Auxerre,111
+2026-12-11,Auxerre vs Toulouse,larga,5,0.1507,1,5,0.677,,,0,,Menos de 5.5 tiros a puerta de Auxerre + Menos de 2.5 tarjetas de Auxerre + Menos de 5.5 córners de Auxerre + Más de 24.5 faltas + Menos de 2.5 goles,11111
+2026-12-11,Auxerre vs Toulouse,valor,2,0.4317,1,2,0.6574,2.87,0.239,1,1.87,Menos de 2.5 tarjetas de Auxerre + Menos de 2.5 goles,11
+2026-12-11,Udinese vs Frosinone,corta,3,0.3466,0,1,0.6796,3.25,0.126,1,-1.0,Menos de 2.5 tarjetas de Frosinone + Menos de 5.5 tiros a puerta de Udinese + Menos de 5.5 córners de Udinese,010
+2026-12-11,Udinese vs Frosinone,larga,4,0.1895,0,2,0.6547,,,0,,Menos de 2.5 tarjetas de Frosinone + Menos de 5.5 tiros a puerta de Udinese + Menos de 5.5 córners de Udinese + Más de 11.5 faltas de Frosinone,0101
+2026-12-11,Udinese vs Frosinone,valor,3,0.3466,0,1,0.6796,3.25,0.125,1,-1.0,Menos de 2.5 tarjetas de Frosinone + Menos de 5.5 tiros a puerta de Udinese + Menos de 5.5 córners de Udinese,010
+2026-12-11,Bolton vs Wrexham,corta,2,0.6408,1,2,0.7887,,,0,,Menos de 11.5 faltas de Bolton + Menos de 2.5 tarjetas de Bolton,11
+2026-12-11,Elche vs Sevilla,corta,3,0.3722,1,3,0.7036,,,0,,Menos de 5.5 tiros a puerta de Elche + Menos de 10.5 córners + Más de 12.5 faltas de Sevilla,111
+2026-12-11,Elche vs Sevilla,larga,5,0.0978,0,4,0.6488,,,0,,Menos de 5.5 tiros a puerta de Elche + Menos de 10.5 córners + Más de 12.5 faltas de Sevilla + Menos de 2.5 tarjetas de Elche + Más de 2.5 goles,11110
+2026-12-11,Elche vs Sevilla,valor,2,0.387,0,1,0.6228,2.6,0.008,0,,Menos de 10.5 córners + Más de 2.5 goles,10
+2026-12-11,Academico Viseu vs Arouca,corta,3,0.2836,1,3,0.6471,,,0,,Menos de 13.5 faltas de Academico Viseu + Menos de 5.5 tarjetas + Menos de 4.5 córners de Arouca,111
+2026-12-11,Academico Viseu vs Arouca,larga,4,0.1432,1,4,0.6256,,,0,,Menos de 13.5 faltas de Academico Viseu + Menos de 5.5 tarjetas + Menos de 4.5 córners de Arouca + Menos de 4.5 tiros a puerta de Academico Viseu,1111

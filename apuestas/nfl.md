@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 12/12/2026 00:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 12/12/2026 01:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Army Black Knights vs Navy Midshipmen — 12/12 · 21:00
 
@@ -677,4 +677,54 @@ Hándicap BUF -2.5 · Total puntos 50.5
 • Favorito de las casas: Buffalo Bills @ 1.69  
 🧩 Combinada: Gana Green Bay Packers + Más de 50.5 puntos → prob. 23%, cuota justa 4.42  
 🎯 No simulada (NFL): cuota DraftKings aprox. 4.19 (producto de piernas) · prob. 23% · ventaja -5%  
+
+## Jacksonville Jaguars vs Pittsburgh Steelers — 15/12 · 02:15
+
+👀 candidata · 🏈 NFL · **Más de 38.5 puntos** @ **1.92** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **44.0** puntos · línea 38.5  
+Más 50% · Menos 50%  
+🔎 **Claves**  
+• Forma: Jacksonville Jaguars ✅✅❌✅❌ | Pittsburgh Steelers ✅❌❌✅✅  
+• H2H: 7 desde 2017: 3-4  
+• Bajas: Jacksonville Jaguars: 1 fuera, 24 duda (Matt Dickerson); Pittsburgh Steelers: 2 fuera, 23 duda (Donte Kent, DeShon Elliott)  
+🧩 Combinada: Gana Pittsburgh Steelers + Menos de 38.5 puntos → prob. 15%, cuota justa 6.76  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.49 (producto de piernas) · prob. 15% · ventaja -4%  
+
+## Jacksonville Jaguars vs Pittsburgh Steelers — 15/12 · 02:15
+
+👀 candidata · 🏈 NFL · **Jacksonville Jaguars -6.5** @ **1.89** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Jacksonville Jaguars cubre -6.5 con prob. 50% (casas 50%)  
+🔎 **Claves**  
+• Forma: Jacksonville Jaguars ✅✅❌✅❌ | Pittsburgh Steelers ✅❌❌✅✅  
+• H2H: 7 desde 2017: 3-4  
+• Bajas: Jacksonville Jaguars: 1 fuera, 24 duda (Matt Dickerson); Pittsburgh Steelers: 2 fuera, 23 duda (Donte Kent, DeShon Elliott)  
+🧩 Combinada: Gana Pittsburgh Steelers + Menos de 38.5 puntos → prob. 15%, cuota justa 6.76  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.49 (producto de piernas) · prob. 15% · ventaja -4%  
+
+## Jacksonville Jaguars vs Pittsburgh Steelers — 15/12 · 02:15
+
+👀 candidata · 🏈 NFL · **Gana Jacksonville Jaguars** @ **1.34** (DraftKings) · prob 72% vs casas 72% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 3.332 partidos y bajas)  
+Gana Jacksonville Jaguars 58% · Gana Pittsburgh Steelers 42%  
+Casas: Jacksonville Jaguars 72% · Pittsburgh Steelers 28%  
+Hándicap JAX -6.5 · Total puntos 38.5  
+🔎 **Claves**  
+• Forma: Jacksonville Jaguars ✅✅❌✅❌ | Pittsburgh Steelers ✅❌❌✅✅  
+• H2H: 7 desde 2017: 3-4  
+• Bajas: Jacksonville Jaguars: 1 fuera, 24 duda (Matt Dickerson); Pittsburgh Steelers: 2 fuera, 23 duda (Donte Kent, DeShon Elliott)  
+• Favorito de las casas: Jacksonville Jaguars @ 1.34  
+🧩 Combinada: Gana Pittsburgh Steelers + Menos de 38.5 puntos → prob. 15%, cuota justa 6.76  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.49 (producto de piernas) · prob. 15% · ventaja -4%  
 
