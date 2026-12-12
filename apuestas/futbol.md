@@ -1,174 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 12/12/2026 21:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Gil Vicente vs Sp Lisbon — 12/12 · 21:30
-
-👀 candidata · 🇵🇹 Primeira Liga · **Sp Lisbon -0.75 (hándicap asiático)** @ **1.90** (mejor del mercado) · prob 51% vs casas 51% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.90 - 1.84)  
-1 16% · X 24% · 2 60%  
-1X 40% · X2 84% · 12 76%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 50%  
-Marcadores: 0-1 11% · 1-1 11% · 0-2 11% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Gil Vicente ❌➖✅✅❌ | Sp Lisbon ❌✅✅❌✅  
-• H2H: 24 desde 2005: 2V-4E-18D · 3.1 goles/partido · +2.5 en 67%  
-• Bajas: Gil Vicente: 2 fuera, 1 duda (Ricardo Esgaio, Luis Pinto); Sp Lisbon: sin bajas  
-• Favorito de las casas: Sp Lisbon @ 1.68  
-📐 **Estadísticas esperadas**  
-Córners 3.7 - 5.2: total +9.5 40% · Gil Vicente +5.5 20% · Sp Lisbon +4.5 55%  
-Tarjetas 2.5 - 2.2: total +5.5 33% · Gil Vicente +2.5 46% · Sp Lisbon +2.5 37%  
-Faltas 13.5 - 13.3: total +26.5 50% · Gil Vicente +13.5 48% · Sp Lisbon +13.5 46%  
-Tiros a puerta 3.3 - 5.0: total +8.5 45% · Gil Vicente +4.5 24% · Sp Lisbon +3.5 71%  
-🧩 Crear apuesta: Menos de 5.5 córners de Gil Vicente + Menos de 4.5 tiros a puerta de Gil Vicente + Menos de 5.5 tarjetas → prob. 42%, cuota justa 2.35 (solo vale si la casa paga más)  
-
-## Gil Vicente vs Sp Lisbon — 12/12 · 21:30
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 7.5 córners** @ **1.38** (Unibet) · prob 66% vs casas 66% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.90 - 1.84)  
-1 16% · X 24% · 2 60%  
-1X 40% · X2 84% · 12 76%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 50%  
-Marcadores: 0-1 11% · 1-1 11% · 0-2 11% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Gil Vicente ❌➖✅✅❌ | Sp Lisbon ❌✅✅❌✅  
-• H2H: 24 desde 2005: 2V-4E-18D · 3.1 goles/partido · +2.5 en 67%  
-• Bajas: Gil Vicente: 2 fuera, 1 duda (Ricardo Esgaio, Luis Pinto); Sp Lisbon: sin bajas  
-• Favorito de las casas: Sp Lisbon @ 1.68  
-📐 **Estadísticas esperadas**  
-Córners 3.7 - 5.2: total +9.5 40% · Gil Vicente +5.5 20% · Sp Lisbon +4.5 55%  
-Tarjetas 2.5 - 2.2: total +5.5 33% · Gil Vicente +2.5 46% · Sp Lisbon +2.5 37%  
-Faltas 13.5 - 13.3: total +26.5 50% · Gil Vicente +13.5 48% · Sp Lisbon +13.5 46%  
-Tiros a puerta 3.3 - 5.0: total +8.5 45% · Gil Vicente +4.5 24% · Sp Lisbon +3.5 71%  
-🧩 Crear apuesta: Menos de 5.5 córners de Gil Vicente + Menos de 4.5 tiros a puerta de Gil Vicente + Menos de 5.5 tarjetas → prob. 42%, cuota justa 2.35 (solo vale si la casa paga más)  
-
-## Gil Vicente vs Sp Lisbon — 12/12 · 21:30
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 10.5 córners** @ **1.41** (Unibet) · prob 68% vs casas 65% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.90 - 1.84)  
-1 16% · X 24% · 2 60%  
-1X 40% · X2 84% · 12 76%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 50%  
-Marcadores: 0-1 11% · 1-1 11% · 0-2 11% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Gil Vicente ❌➖✅✅❌ | Sp Lisbon ❌✅✅❌✅  
-• H2H: 24 desde 2005: 2V-4E-18D · 3.1 goles/partido · +2.5 en 67%  
-• Bajas: Gil Vicente: 2 fuera, 1 duda (Ricardo Esgaio, Luis Pinto); Sp Lisbon: sin bajas  
-• Favorito de las casas: Sp Lisbon @ 1.68  
-📐 **Estadísticas esperadas**  
-Córners 3.7 - 5.2: total +9.5 40% · Gil Vicente +5.5 20% · Sp Lisbon +4.5 55%  
-Tarjetas 2.5 - 2.2: total +5.5 33% · Gil Vicente +2.5 46% · Sp Lisbon +2.5 37%  
-Faltas 13.5 - 13.3: total +26.5 50% · Gil Vicente +13.5 48% · Sp Lisbon +13.5 46%  
-Tiros a puerta 3.3 - 5.0: total +8.5 45% · Gil Vicente +4.5 24% · Sp Lisbon +3.5 71%  
-🧩 Crear apuesta: Menos de 5.5 córners de Gil Vicente + Menos de 4.5 tiros a puerta de Gil Vicente + Menos de 5.5 tarjetas → prob. 42%, cuota justa 2.35 (solo vale si la casa paga más)  
-
-## Gil Vicente vs Sp Lisbon — 12/12 · 21:30
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 2.5 córners de Gil Vicente** @ **1.37** (Unibet) · prob 67% vs casas 67% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.90 - 1.84)  
-1 16% · X 24% · 2 60%  
-1X 40% · X2 84% · 12 76%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 50%  
-Marcadores: 0-1 11% · 1-1 11% · 0-2 11% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Gil Vicente ❌➖✅✅❌ | Sp Lisbon ❌✅✅❌✅  
-• H2H: 24 desde 2005: 2V-4E-18D · 3.1 goles/partido · +2.5 en 67%  
-• Bajas: Gil Vicente: 2 fuera, 1 duda (Ricardo Esgaio, Luis Pinto); Sp Lisbon: sin bajas  
-• Favorito de las casas: Sp Lisbon @ 1.68  
-📐 **Estadísticas esperadas**  
-Córners 3.7 - 5.2: total +9.5 40% · Gil Vicente +5.5 20% · Sp Lisbon +4.5 55%  
-Tarjetas 2.5 - 2.2: total +5.5 33% · Gil Vicente +2.5 46% · Sp Lisbon +2.5 37%  
-Faltas 13.5 - 13.3: total +26.5 50% · Gil Vicente +13.5 48% · Sp Lisbon +13.5 46%  
-Tiros a puerta 3.3 - 5.0: total +8.5 45% · Gil Vicente +4.5 24% · Sp Lisbon +3.5 71%  
-🧩 Crear apuesta: Menos de 5.5 córners de Gil Vicente + Menos de 4.5 tiros a puerta de Gil Vicente + Menos de 5.5 tarjetas → prob. 42%, cuota justa 2.35 (solo vale si la casa paga más)  
-
-## Gil Vicente vs Sp Lisbon — 12/12 · 21:30
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 4.5 córners de Gil Vicente** @ **1.45** (Unibet) · prob 66% vs casas 63% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.90 - 1.84)  
-1 16% · X 24% · 2 60%  
-1X 40% · X2 84% · 12 76%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 50%  
-Marcadores: 0-1 11% · 1-1 11% · 0-2 11% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Gil Vicente ❌➖✅✅❌ | Sp Lisbon ❌✅✅❌✅  
-• H2H: 24 desde 2005: 2V-4E-18D · 3.1 goles/partido · +2.5 en 67%  
-• Bajas: Gil Vicente: 2 fuera, 1 duda (Ricardo Esgaio, Luis Pinto); Sp Lisbon: sin bajas  
-• Favorito de las casas: Sp Lisbon @ 1.68  
-📐 **Estadísticas esperadas**  
-Córners 3.7 - 5.2: total +9.5 40% · Gil Vicente +5.5 20% · Sp Lisbon +4.5 55%  
-Tarjetas 2.5 - 2.2: total +5.5 33% · Gil Vicente +2.5 46% · Sp Lisbon +2.5 37%  
-Faltas 13.5 - 13.3: total +26.5 50% · Gil Vicente +13.5 48% · Sp Lisbon +13.5 46%  
-Tiros a puerta 3.3 - 5.0: total +8.5 45% · Gil Vicente +4.5 24% · Sp Lisbon +3.5 71%  
-🧩 Crear apuesta: Menos de 5.5 córners de Gil Vicente + Menos de 4.5 tiros a puerta de Gil Vicente + Menos de 5.5 tarjetas → prob. 42%, cuota justa 2.35 (solo vale si la casa paga más)  
-
-## Gil Vicente vs Sp Lisbon — 12/12 · 21:30
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 4.5 córners de Sp Lisbon** @ **1.63** (Unibet) · prob 56% vs casas 56% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.90 - 1.84)  
-1 16% · X 24% · 2 60%  
-1X 40% · X2 84% · 12 76%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 50%  
-Marcadores: 0-1 11% · 1-1 11% · 0-2 11% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Gil Vicente ❌➖✅✅❌ | Sp Lisbon ❌✅✅❌✅  
-• H2H: 24 desde 2005: 2V-4E-18D · 3.1 goles/partido · +2.5 en 67%  
-• Bajas: Gil Vicente: 2 fuera, 1 duda (Ricardo Esgaio, Luis Pinto); Sp Lisbon: sin bajas  
-• Favorito de las casas: Sp Lisbon @ 1.68  
-📐 **Estadísticas esperadas**  
-Córners 3.7 - 5.2: total +9.5 40% · Gil Vicente +5.5 20% · Sp Lisbon +4.5 55%  
-Tarjetas 2.5 - 2.2: total +5.5 33% · Gil Vicente +2.5 46% · Sp Lisbon +2.5 37%  
-Faltas 13.5 - 13.3: total +26.5 50% · Gil Vicente +13.5 48% · Sp Lisbon +13.5 46%  
-Tiros a puerta 3.3 - 5.0: total +8.5 45% · Gil Vicente +4.5 24% · Sp Lisbon +3.5 71%  
-🧩 Crear apuesta: Menos de 5.5 córners de Gil Vicente + Menos de 4.5 tiros a puerta de Gil Vicente + Menos de 5.5 tarjetas → prob. 42%, cuota justa 2.35 (solo vale si la casa paga más)  
-
-## Gil Vicente vs Sp Lisbon — 12/12 · 21:30
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 6.5 córners de Sp Lisbon** @ **1.36** (Unibet) · prob 69% vs casas 67% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.90 - 1.84)  
-1 16% · X 24% · 2 60%  
-1X 40% · X2 84% · 12 76%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 50%  
-Marcadores: 0-1 11% · 1-1 11% · 0-2 11% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Gil Vicente ❌➖✅✅❌ | Sp Lisbon ❌✅✅❌✅  
-• H2H: 24 desde 2005: 2V-4E-18D · 3.1 goles/partido · +2.5 en 67%  
-• Bajas: Gil Vicente: 2 fuera, 1 duda (Ricardo Esgaio, Luis Pinto); Sp Lisbon: sin bajas  
-• Favorito de las casas: Sp Lisbon @ 1.68  
-📐 **Estadísticas esperadas**  
-Córners 3.7 - 5.2: total +9.5 40% · Gil Vicente +5.5 20% · Sp Lisbon +4.5 55%  
-Tarjetas 2.5 - 2.2: total +5.5 33% · Gil Vicente +2.5 46% · Sp Lisbon +2.5 37%  
-Faltas 13.5 - 13.3: total +26.5 50% · Gil Vicente +13.5 48% · Sp Lisbon +13.5 46%  
-Tiros a puerta 3.3 - 5.0: total +8.5 45% · Gil Vicente +4.5 24% · Sp Lisbon +3.5 71%  
-🧩 Crear apuesta: Menos de 5.5 córners de Gil Vicente + Menos de 4.5 tiros a puerta de Gil Vicente + Menos de 5.5 tarjetas → prob. 42%, cuota justa 2.35 (solo vale si la casa paga más)  
+Actualizado 12/12/2026 21:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Rosario Central vs River Plate — 12/12 · 23:00
 
@@ -9310,6 +9142,156 @@ Tiros a puerta 5.3 - 3.1: total +8.5 46% · Valladolid +5.5 43% · Tenerife +3.5
 
 - ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.54 - 0.47)  
+1 88% · X 9% · 2 3%  
+1X 97% · X2 12% · 12 91%  
++1.5 81% · +2.5 58% · +3.5 36% · Ambos marcan 35%  
+Marcadores: 2-0 16% · 3-0 13% · 1-0 12% · 4-0 9%  
+🔎 **Claves**  
+• Forma: Porto ✅✅✅✅➖ | Estrela ❌❌❌➖✅  
+• H2H: 6 desde 2023: 5V-0E-1D · 2.3 goles/partido · +2.5 en 33%  
+• Bajas: Porto: 2 fuera, 3 duda (Nehuen Perez, Dominik Prpic); Estrela: 1 fuera, 2 duda (Beni Souza)  
+• Favorito de las casas: Porto @ 1.14  
+📐 **Estadísticas esperadas**  
+Córners 7.8 - 2.9: total +9.5 61% · Porto +5.5 71% · Estrela +4.5 19%  
+Tarjetas 2.0 - 2.9: total +5.5 38% · Porto +2.5 33% · Estrela +2.5 56%  
+Faltas 13.8 - 11.7: total +26.5 42% · Porto +13.5 51% · Estrela +13.5 30%  
+Tiros a puerta 7.3 - 2.3: total +8.5 61% · Porto +4.5 82% · Estrela +3.5 20%  
+🧩 Crear apuesta: Más de 4.5 tiros a puerta de Porto + Menos de 4.5 córners de Estrela + Menos de 13.5 faltas de Estrela → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 4.5 tiros a puerta de Porto + Menos de 4.5 córners de Estrela + Menos de 13.5 faltas de Estrela + Menos de 2.5 tarjetas de Porto + Más de 2.5 goles → prob. 21%, cuota justa 4.74  
+
+## Porto vs Estrela — 13/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 9.5 córners** @ **1.61** (Unibet) · prob 59% vs casas 57% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.54 - 0.47)  
+1 88% · X 9% · 2 3%  
+1X 97% · X2 12% · 12 91%  
++1.5 81% · +2.5 58% · +3.5 36% · Ambos marcan 35%  
+Marcadores: 2-0 16% · 3-0 13% · 1-0 12% · 4-0 9%  
+🔎 **Claves**  
+• Forma: Porto ✅✅✅✅➖ | Estrela ❌❌❌➖✅  
+• H2H: 6 desde 2023: 5V-0E-1D · 2.3 goles/partido · +2.5 en 33%  
+• Bajas: Porto: 2 fuera, 3 duda (Nehuen Perez, Dominik Prpic); Estrela: 1 fuera, 2 duda (Beni Souza)  
+• Favorito de las casas: Porto @ 1.14  
+📐 **Estadísticas esperadas**  
+Córners 7.8 - 2.9: total +9.5 61% · Porto +5.5 71% · Estrela +4.5 19%  
+Tarjetas 2.0 - 2.9: total +5.5 38% · Porto +2.5 33% · Estrela +2.5 56%  
+Faltas 13.8 - 11.7: total +26.5 42% · Porto +13.5 51% · Estrela +13.5 30%  
+Tiros a puerta 7.3 - 2.3: total +8.5 61% · Porto +4.5 82% · Estrela +3.5 20%  
+🧩 Crear apuesta: Más de 4.5 tiros a puerta de Porto + Menos de 4.5 córners de Estrela + Menos de 13.5 faltas de Estrela → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 4.5 tiros a puerta de Porto + Menos de 4.5 córners de Estrela + Menos de 13.5 faltas de Estrela + Menos de 2.5 tarjetas de Porto + Más de 2.5 goles → prob. 21%, cuota justa 4.74  
+
+## Porto vs Estrela — 13/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 12.5 córners** @ **1.30** (Unibet) · prob 71% vs casas 70% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.54 - 0.47)  
+1 88% · X 9% · 2 3%  
+1X 97% · X2 12% · 12 91%  
++1.5 81% · +2.5 58% · +3.5 36% · Ambos marcan 35%  
+Marcadores: 2-0 16% · 3-0 13% · 1-0 12% · 4-0 9%  
+🔎 **Claves**  
+• Forma: Porto ✅✅✅✅➖ | Estrela ❌❌❌➖✅  
+• H2H: 6 desde 2023: 5V-0E-1D · 2.3 goles/partido · +2.5 en 33%  
+• Bajas: Porto: 2 fuera, 3 duda (Nehuen Perez, Dominik Prpic); Estrela: 1 fuera, 2 duda (Beni Souza)  
+• Favorito de las casas: Porto @ 1.14  
+📐 **Estadísticas esperadas**  
+Córners 7.8 - 2.9: total +9.5 61% · Porto +5.5 71% · Estrela +4.5 19%  
+Tarjetas 2.0 - 2.9: total +5.5 38% · Porto +2.5 33% · Estrela +2.5 56%  
+Faltas 13.8 - 11.7: total +26.5 42% · Porto +13.5 51% · Estrela +13.5 30%  
+Tiros a puerta 7.3 - 2.3: total +8.5 61% · Porto +4.5 82% · Estrela +3.5 20%  
+🧩 Crear apuesta: Más de 4.5 tiros a puerta de Porto + Menos de 4.5 córners de Estrela + Menos de 13.5 faltas de Estrela → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 4.5 tiros a puerta de Porto + Menos de 4.5 córners de Estrela + Menos de 13.5 faltas de Estrela + Menos de 2.5 tarjetas de Porto + Más de 2.5 goles → prob. 21%, cuota justa 4.74  
+
+## Porto vs Estrela — 13/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 6.5 córners de Porto** @ **1.57** (Unibet) · prob 59% vs casas 58% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.54 - 0.47)  
+1 88% · X 9% · 2 3%  
+1X 97% · X2 12% · 12 91%  
++1.5 81% · +2.5 58% · +3.5 36% · Ambos marcan 35%  
+Marcadores: 2-0 16% · 3-0 13% · 1-0 12% · 4-0 9%  
+🔎 **Claves**  
+• Forma: Porto ✅✅✅✅➖ | Estrela ❌❌❌➖✅  
+• H2H: 6 desde 2023: 5V-0E-1D · 2.3 goles/partido · +2.5 en 33%  
+• Bajas: Porto: 2 fuera, 3 duda (Nehuen Perez, Dominik Prpic); Estrela: 1 fuera, 2 duda (Beni Souza)  
+• Favorito de las casas: Porto @ 1.14  
+📐 **Estadísticas esperadas**  
+Córners 7.8 - 2.9: total +9.5 61% · Porto +5.5 71% · Estrela +4.5 19%  
+Tarjetas 2.0 - 2.9: total +5.5 38% · Porto +2.5 33% · Estrela +2.5 56%  
+Faltas 13.8 - 11.7: total +26.5 42% · Porto +13.5 51% · Estrela +13.5 30%  
+Tiros a puerta 7.3 - 2.3: total +8.5 61% · Porto +4.5 82% · Estrela +3.5 20%  
+🧩 Crear apuesta: Más de 4.5 tiros a puerta de Porto + Menos de 4.5 córners de Estrela + Menos de 13.5 faltas de Estrela → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 4.5 tiros a puerta de Porto + Menos de 4.5 córners de Estrela + Menos de 13.5 faltas de Estrela + Menos de 2.5 tarjetas de Porto + Más de 2.5 goles → prob. 21%, cuota justa 4.74  
+
+## Porto vs Estrela — 13/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 8.5 córners de Porto** @ **1.48** (Unibet) · prob 62% vs casas 62% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.54 - 0.47)  
+1 88% · X 9% · 2 3%  
+1X 97% · X2 12% · 12 91%  
++1.5 81% · +2.5 58% · +3.5 36% · Ambos marcan 35%  
+Marcadores: 2-0 16% · 3-0 13% · 1-0 12% · 4-0 9%  
+🔎 **Claves**  
+• Forma: Porto ✅✅✅✅➖ | Estrela ❌❌❌➖✅  
+• H2H: 6 desde 2023: 5V-0E-1D · 2.3 goles/partido · +2.5 en 33%  
+• Bajas: Porto: 2 fuera, 3 duda (Nehuen Perez, Dominik Prpic); Estrela: 1 fuera, 2 duda (Beni Souza)  
+• Favorito de las casas: Porto @ 1.14  
+📐 **Estadísticas esperadas**  
+Córners 7.8 - 2.9: total +9.5 61% · Porto +5.5 71% · Estrela +4.5 19%  
+Tarjetas 2.0 - 2.9: total +5.5 38% · Porto +2.5 33% · Estrela +2.5 56%  
+Faltas 13.8 - 11.7: total +26.5 42% · Porto +13.5 51% · Estrela +13.5 30%  
+Tiros a puerta 7.3 - 2.3: total +8.5 61% · Porto +4.5 82% · Estrela +3.5 20%  
+🧩 Crear apuesta: Más de 4.5 tiros a puerta de Porto + Menos de 4.5 córners de Estrela + Menos de 13.5 faltas de Estrela → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 4.5 tiros a puerta de Porto + Menos de 4.5 córners de Estrela + Menos de 13.5 faltas de Estrela + Menos de 2.5 tarjetas de Porto + Más de 2.5 goles → prob. 21%, cuota justa 4.74  
+
+## Porto vs Estrela — 13/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 2.5 córners de Estrela** @ **1.84** (Unibet) · prob 51% vs casas 50% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.54 - 0.47)  
+1 88% · X 9% · 2 3%  
+1X 97% · X2 12% · 12 91%  
++1.5 81% · +2.5 58% · +3.5 36% · Ambos marcan 35%  
+Marcadores: 2-0 16% · 3-0 13% · 1-0 12% · 4-0 9%  
+🔎 **Claves**  
+• Forma: Porto ✅✅✅✅➖ | Estrela ❌❌❌➖✅  
+• H2H: 6 desde 2023: 5V-0E-1D · 2.3 goles/partido · +2.5 en 33%  
+• Bajas: Porto: 2 fuera, 3 duda (Nehuen Perez, Dominik Prpic); Estrela: 1 fuera, 2 duda (Beni Souza)  
+• Favorito de las casas: Porto @ 1.14  
+📐 **Estadísticas esperadas**  
+Córners 7.8 - 2.9: total +9.5 61% · Porto +5.5 71% · Estrela +4.5 19%  
+Tarjetas 2.0 - 2.9: total +5.5 38% · Porto +2.5 33% · Estrela +2.5 56%  
+Faltas 13.8 - 11.7: total +26.5 42% · Porto +13.5 51% · Estrela +13.5 30%  
+Tiros a puerta 7.3 - 2.3: total +8.5 61% · Porto +4.5 82% · Estrela +3.5 20%  
+🧩 Crear apuesta: Más de 4.5 tiros a puerta de Porto + Menos de 4.5 córners de Estrela + Menos de 13.5 faltas de Estrela → prob. 48%, cuota justa 2.09 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 4.5 tiros a puerta de Porto + Menos de 4.5 córners de Estrela + Menos de 13.5 faltas de Estrela + Menos de 2.5 tarjetas de Porto + Más de 2.5 goles → prob. 21%, cuota justa 4.74  
+
+## Porto vs Estrela — 13/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 3.5 córners de Estrela** @ **1.37** (Unibet) · prob 67% vs casas 67% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 2.54 - 0.47)  
 1 88% · X 9% · 2 3%  
