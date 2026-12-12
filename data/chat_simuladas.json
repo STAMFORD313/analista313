@@ -5980,5 +5980,45 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261212144507433660",
+  "creada": "2026-12-12 14:45:07.433703+00:00",
+  "titulo": "Barrido · Combinada cuota 17.7",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-12-12 15:00:00+00:00",
+    "home": "Worthing",
+    "away": "Forest Green Rovers",
+    "txt": "Gana Forest Green Rovers",
+    "odds": 2.47,
+    "p": 0.47
+   },
+   {
+    "code": "N1",
+    "start": "2026-12-12 17:45:00+00:00",
+    "home": "Heerenveen",
+    "away": "Go Ahead Eagles",
+    "txt": "Menos de 2.5 tarjetas",
+    "odds": 2.6,
+    "p": 0.41475975677620847
+   },
+   {
+    "code": null,
+    "start": "2026-12-13 11:00:00+00:00",
+    "home": "San Clemente",
+    "away": "Tarancon",
+    "txt": "Gana Tarancon",
+    "odds": 2.75,
+    "p": 0.4004
+   }
+  ],
+  "odds": 17.66,
+  "p": 0.0780528091082011,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
