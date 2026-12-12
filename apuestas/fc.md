@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 12/12/2026 06:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 12/12/2026 07:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Bomb1to vs d1pseN — 12/12 · 06:57
+## Frantsuz vs imagin — 12/12 · 07:30
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana d1pseN** @ **3.15** (Unibet) · prob 39% vs casas 27% · ventaja +22%
+👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana imagin** @ **3.15** (Unibet) · prob 36% vs casas 28% · ventaja +15%
 
-- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 100.660 partidos)  
-Goles esperados: Bomb1to 2.74 · d1pseN 2.71  
-Ganador: Bomb1to 41% · empate 20% · d1pseN 39%  
-Total: más de 5.5 goles 46% · menos 54%  
-Hándicap Bomb1to: −1.5 26% · −2.5 14%  
+📊 **Escenarios** (Poisson por jugador, 100.683 partidos)  
+Goles esperados: Frantsuz 4.97 · imagin 4.64  
+Ganador: Frantsuz 49% · empate 14% · imagin 36%  
+Total: más de 9.5 goles 49% · menos 51%  
+Hándicap Frantsuz: −1.5 35% · −2.5 24%  
 🔎 **Claves**  
-• Forma: Bomb1to ❌❌✅❌➖ | d1pseN ❌➖✅✅❌  
-• Partidos: Bomb1to 1830 | d1pseN 516  
+• Forma: Frantsuz ➖❌✅❌❌ | imagin ➖✅❌❌❌  
+• Partidos: Frantsuz 1067 | imagin 662  
+• Liga: Premier League 2x6  
+• Unibet: 1 1.49 · X 6.10 · 2 3.15 (sin margen 58%/14%/28%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.15 (+15%) · Paf España 3.15 (+15%)  
+
+## KraftVK vs d1pseN — 12/12 · 07:45
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana d1pseN** @ **3.80** (Unibet) · prob 34% vs casas 23% · ventaja +30%
+
+- ❌ Valor: ventaja +30% (mín. 16% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 100.683 partidos)  
+Goles esperados: KraftVK 2.85 · d1pseN 2.45  
+Ganador: KraftVK 45% · empate 20% · d1pseN 34%  
+Total: más de 5.5 goles 44% · menos 56%  
+Hándicap KraftVK: −1.5 31% · −2.5 17%  
+🔎 **Claves**  
+• Forma: KraftVK ❌✅✅➖❌ | d1pseN ✅✅❌➖➖  
+• Partidos: KraftVK 1292 | d1pseN 518  
 • Liga: World Cup A  
-• Unibet: 1 2.12 · X 2.70 · 2 3.15 (sin margen 41%/32%/27%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.15 (+22%) · Paf España 3.15 (+22%)  
+• Unibet: 1 1.63 · X 3.75 · 2 3.80 (sin margen 54%/23%/23%) · ventaja +30%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.80 (+30%) · Paf España 3.80 (+30%)  
 
-## cl1vlind vs dor1an — 12/12 · 07:00
+## d1pseN vs Bomb1to — 12/12 · 07:57
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana cl1vlind** @ **2.15** (Unibet) · prob 56% vs casas 40% · ventaja +20%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana d1pseN** @ **3.75** (Unibet) · prob 39% vs casas 23% · ventaja +45%
 
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +45% (mín. 19% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 100.660 partidos)  
-Goles esperados: cl1vlind 3.33 · dor1an 2.64  
-Ganador: cl1vlind 56% · empate 18% · dor1an 26%  
-Total: más de 5.5 goles 55% · menos 45%  
-Hándicap cl1vlind: −1.5 36% · −2.5 22%  
+📊 **Escenarios** (Poisson por jugador, 100.683 partidos)  
+Goles esperados: d1pseN 2.66 · Bomb1to 2.68  
+Ganador: d1pseN 39% · empate 20% · Bomb1to 41%  
+Total: más de 5.5 goles 44% · menos 56%  
+Hándicap Bomb1to: −1.5 25% · −2.5 14%  
 🔎 **Claves**  
-• Forma: cl1vlind ❌➖❌❌✅ | dor1an ✅➖❌✅❌  
-• Partidos: cl1vlind 1248 | dor1an 799  
-• Liga: Europa League  
-• Unibet: 1 2.15 · X 3.45 · 2 2.50 (sin margen 40%/25%/35%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.15 (+20%) · Paf España 2.15 (+20%)  
-
-## crinner vs dirowe — 12/12 · 07:14
-
-👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **6.00** (Unibet) · prob 19% vs casas 14% · ventaja +14%
-
-- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 100.660 partidos)  
-Goles esperados: crinner 3.12 · dirowe 2.24  
-Ganador: crinner 56% · empate 19% · dirowe 25%  
-Total: más de 5.5 goles 45% · menos 55%  
-Hándicap crinner: −1.5 39% · −2.5 23%  
-🔎 **Claves**  
-• Forma: crinner ✅✅✅❌➖ | dirowe ❌❌❌✅✅  
-• Partidos: crinner 1446 | dirowe 1416  
-• Liga: MLS  
-• Unibet: 1 1.41 · X 6.00 · 2 3.60 (sin margen 61%/14%/24%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.00 (+14%) · Paf España 6.00 (+14%)  
+• Forma: d1pseN ✅✅❌➖➖ | Bomb1to ❌➖✅➖❌  
+• Partidos: d1pseN 518 | Bomb1to 1833  
+• Liga: World Cup A  
+• Unibet: 1 3.75 · X 2.85 · 2 1.89 (sin margen 23%/31%/46%) · ventaja +45%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.75 (+45%) · Paf España 3.75 (+45%)  
 
