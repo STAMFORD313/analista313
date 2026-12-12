@@ -6022,5 +6022,58 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261212174530971119",
+  "creada": "2026-12-12 17:45:30.971171+00:00",
+  "titulo": "Barrido · Combinada cuota 25.5",
+  "legs": [
+   {
+    "code": "ARG",
+    "start": "2026-12-12 22:00:00+00:00",
+    "home": "Rosario Central",
+    "away": "River Plate",
+    "txt": "Menos de 6.5 tarjetas",
+    "odds": 2.65,
+    "p": 0.46589848781198284
+   },
+   {
+    "code": null,
+    "start": "2026-12-13 11:00:00+00:00",
+    "home": "Cerdanyola del Valles",
+    "away": "CF Vilanova",
+    "txt": "Gana Cerdanyola del Valles",
+    "odds": 2.63,
+    "p": 0.4021
+   },
+   {
+    "src": "espn:nfl",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-13 18:00:00+00:00",
+    "home": "New York Jets",
+    "away": "Denver Broncos",
+    "txt": "Gana Denver Broncos",
+    "odds": 1.633,
+    "p": 0.63414
+   },
+   {
+    "src": "espn:nhl",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-13 23:00:00+00:00",
+    "home": "New York Rangers",
+    "away": "Columbus Blue Jackets",
+    "txt": "Gana Columbus Blue Jackets",
+    "odds": 2.24,
+    "p": 0.47923904761904756
+   }
+  ],
+  "odds": 25.49,
+  "p": 0.056932822990817325,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
