@@ -1,199 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 12/12/2026 19:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Metz vs Reims — 12/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 2.5 goles** @ **1.70** (Bet365) · prob 57% vs casas 57% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ goles» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.48 - 1.35)  
-1 33% · X 30% · 2 37%  
-1X 63% · X2 67% · 12 70%  
-+1.5 78% · +2.5 54% · +3.5 31% · Ambos marcan 58%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Metz ➖❌✅✅✅ | Reims ➖✅❌❌✅  
-• H2H: 18 desde 2006: 5V-10E-3D · 1.9 goles/partido · +2.5 en 39%  
-• Bajas: Metz: sin bajas; Reims: sin bajas  
-• Favorito de las casas: Metz @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 4.4: total +9.5 46% · Metz +5.5 38% · Reims +4.5 43%  
-Tarjetas 1.8 - 2.1: total +4.5 36% · Metz +2.5 28% · Reims +2.5 35%  
-Faltas 14.0 - 13.2: total +29.5 33% · Metz +14.5 43% · Reims +15.5 26%  
-Tiros a puerta 4.7 - 4.5: total +8.5 55% · Metz +5.5 33% · Reims +3.5 63%  
-🧩 Crear apuesta: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz → prob. 35%, cuota justa 2.86 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz + Menos de 5.5 córners de Metz → prob. 23%, cuota justa 4.29  
-
-## Metz vs Reims — 12/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 8.5 córners** @ **1.50** (Unibet) · prob 59% vs casas 60% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.48 - 1.35)  
-1 33% · X 30% · 2 37%  
-1X 63% · X2 67% · 12 70%  
-+1.5 78% · +2.5 54% · +3.5 31% · Ambos marcan 58%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Metz ➖❌✅✅✅ | Reims ➖✅❌❌✅  
-• H2H: 18 desde 2006: 5V-10E-3D · 1.9 goles/partido · +2.5 en 39%  
-• Bajas: Metz: sin bajas; Reims: sin bajas  
-• Favorito de las casas: Metz @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 4.4: total +9.5 46% · Metz +5.5 38% · Reims +4.5 43%  
-Tarjetas 1.8 - 2.1: total +4.5 36% · Metz +2.5 28% · Reims +2.5 35%  
-Faltas 14.0 - 13.2: total +29.5 33% · Metz +14.5 43% · Reims +15.5 26%  
-Tiros a puerta 4.7 - 4.5: total +8.5 55% · Metz +5.5 33% · Reims +3.5 63%  
-🧩 Crear apuesta: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz → prob. 35%, cuota justa 2.86 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz + Menos de 5.5 córners de Metz → prob. 23%, cuota justa 4.29  
-
-## Metz vs Reims — 12/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 10.5 córners** @ **1.48** (Unibet) · prob 63% vs casas 61% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.48 - 1.35)  
-1 33% · X 30% · 2 37%  
-1X 63% · X2 67% · 12 70%  
-+1.5 78% · +2.5 54% · +3.5 31% · Ambos marcan 58%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Metz ➖❌✅✅✅ | Reims ➖✅❌❌✅  
-• H2H: 18 desde 2006: 5V-10E-3D · 1.9 goles/partido · +2.5 en 39%  
-• Bajas: Metz: sin bajas; Reims: sin bajas  
-• Favorito de las casas: Metz @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 4.4: total +9.5 46% · Metz +5.5 38% · Reims +4.5 43%  
-Tarjetas 1.8 - 2.1: total +4.5 36% · Metz +2.5 28% · Reims +2.5 35%  
-Faltas 14.0 - 13.2: total +29.5 33% · Metz +14.5 43% · Reims +15.5 26%  
-Tiros a puerta 4.7 - 4.5: total +8.5 55% · Metz +5.5 33% · Reims +3.5 63%  
-🧩 Crear apuesta: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz → prob. 35%, cuota justa 2.86 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz + Menos de 5.5 córners de Metz → prob. 23%, cuota justa 4.29  
-
-## Metz vs Reims — 12/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 4.5 córners de Reims** @ **1.85** (Unibet) · prob 46% vs casas 48% · ventaja -15%
-
-- ❌ Valor: ventaja -15% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.48 - 1.35)  
-1 33% · X 30% · 2 37%  
-1X 63% · X2 67% · 12 70%  
-+1.5 78% · +2.5 54% · +3.5 31% · Ambos marcan 58%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Metz ➖❌✅✅✅ | Reims ➖✅❌❌✅  
-• H2H: 18 desde 2006: 5V-10E-3D · 1.9 goles/partido · +2.5 en 39%  
-• Bajas: Metz: sin bajas; Reims: sin bajas  
-• Favorito de las casas: Metz @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 4.4: total +9.5 46% · Metz +5.5 38% · Reims +4.5 43%  
-Tarjetas 1.8 - 2.1: total +4.5 36% · Metz +2.5 28% · Reims +2.5 35%  
-Faltas 14.0 - 13.2: total +29.5 33% · Metz +14.5 43% · Reims +15.5 26%  
-Tiros a puerta 4.7 - 4.5: total +8.5 55% · Metz +5.5 33% · Reims +3.5 63%  
-🧩 Crear apuesta: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz → prob. 35%, cuota justa 2.86 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz + Menos de 5.5 córners de Metz → prob. 23%, cuota justa 4.29  
-
-## Metz vs Reims — 12/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 4.5 córners de Reims** @ **1.74** (Unibet) · prob 54% vs casas 52% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.48 - 1.35)  
-1 33% · X 30% · 2 37%  
-1X 63% · X2 67% · 12 70%  
-+1.5 78% · +2.5 54% · +3.5 31% · Ambos marcan 58%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Metz ➖❌✅✅✅ | Reims ➖✅❌❌✅  
-• H2H: 18 desde 2006: 5V-10E-3D · 1.9 goles/partido · +2.5 en 39%  
-• Bajas: Metz: sin bajas; Reims: sin bajas  
-• Favorito de las casas: Metz @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 4.4: total +9.5 46% · Metz +5.5 38% · Reims +4.5 43%  
-Tarjetas 1.8 - 2.1: total +4.5 36% · Metz +2.5 28% · Reims +2.5 35%  
-Faltas 14.0 - 13.2: total +29.5 33% · Metz +14.5 43% · Reims +15.5 26%  
-Tiros a puerta 4.7 - 4.5: total +8.5 55% · Metz +5.5 33% · Reims +3.5 63%  
-🧩 Crear apuesta: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz → prob. 35%, cuota justa 2.86 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz + Menos de 5.5 córners de Metz → prob. 23%, cuota justa 4.29  
-
-## Metz vs Reims — 12/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Más de 4.5 córners de Metz** @ **1.75** (Unibet) · prob 52% vs casas 51% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.48 - 1.35)  
-1 33% · X 30% · 2 37%  
-1X 63% · X2 67% · 12 70%  
-+1.5 78% · +2.5 54% · +3.5 31% · Ambos marcan 58%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Metz ➖❌✅✅✅ | Reims ➖✅❌❌✅  
-• H2H: 18 desde 2006: 5V-10E-3D · 1.9 goles/partido · +2.5 en 39%  
-• Bajas: Metz: sin bajas; Reims: sin bajas  
-• Favorito de las casas: Metz @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 4.4: total +9.5 46% · Metz +5.5 38% · Reims +4.5 43%  
-Tarjetas 1.8 - 2.1: total +4.5 36% · Metz +2.5 28% · Reims +2.5 35%  
-Faltas 14.0 - 13.2: total +29.5 33% · Metz +14.5 43% · Reims +15.5 26%  
-Tiros a puerta 4.7 - 4.5: total +8.5 55% · Metz +5.5 33% · Reims +3.5 63%  
-🧩 Crear apuesta: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz → prob. 35%, cuota justa 2.86 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz + Menos de 5.5 córners de Metz → prob. 23%, cuota justa 4.29  
-
-## Metz vs Reims — 12/12 · 20:00
-
-👀 candidata · 🇫🇷 Ligue 2 · **Menos de 5.5 córners de Metz** @ **1.47** (Unibet) · prob 61% vs casas 61% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.48 - 1.35)  
-1 33% · X 30% · 2 37%  
-1X 63% · X2 67% · 12 70%  
-+1.5 78% · +2.5 54% · +3.5 31% · Ambos marcan 58%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Metz ➖❌✅✅✅ | Reims ➖✅❌❌✅  
-• H2H: 18 desde 2006: 5V-10E-3D · 1.9 goles/partido · +2.5 en 39%  
-• Bajas: Metz: sin bajas; Reims: sin bajas  
-• Favorito de las casas: Metz @ 2.50  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 4.4: total +9.5 46% · Metz +5.5 38% · Reims +4.5 43%  
-Tarjetas 1.8 - 2.1: total +4.5 36% · Metz +2.5 28% · Reims +2.5 35%  
-Faltas 14.0 - 13.2: total +29.5 33% · Metz +14.5 43% · Reims +15.5 26%  
-Tiros a puerta 4.7 - 4.5: total +8.5 55% · Metz +5.5 33% · Reims +3.5 63%  
-🧩 Crear apuesta: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz → prob. 35%, cuota justa 2.86 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 15.5 faltas de Reims + Menos de 2.5 tarjetas de Metz + Menos de 5.5 tiros a puerta de Metz + Menos de 5.5 córners de Metz → prob. 23%, cuota justa 4.29  
-
-## Slask Wroclaw vs Gornik Zabrze — 12/12 · 20:15
-
-👀 candidata · 🇵🇱 Ekstraklasa · **Gana Gornik Zabrze** @ **1.67** (Bet365) · prob 56% vs casas 56% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.04 - 1.27)  
-1 28% · X 28% · 2 44%  
-1X 56% · X2 72% · 12 72%  
-+1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 47%  
-Marcadores: 1-1 14% · 0-1 12% · 0-0 11% · 1-0 10%  
-🔎 **Claves**  
-• Forma: Slask Wroclaw ❌➖✅❌❌ | Gornik Zabrze ➖✅❌✅✅  
-• H2H: 6 desde 2023: 0V-1E-5D · 2.0 goles/partido · +2.5 en 17%  
-• Bajas: Slask Wroclaw: sin bajas; Gornik Zabrze: sin bajas  
-• Favorito de las casas: Gornik Zabrze @ 1.67  
+Actualizado 12/12/2026 20:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Young Boys vs Lausanne — 12/12 · 20:30
 
@@ -10317,6 +10124,163 @@ Faltas 10.4 - 12.2: total +21.5 57% · Ajax +10.5 47% · Cambuur +11.5 56%
 Tiros a puerta 8.1 - 4.1: total +10.5 66% · Ajax +5.5 78% · Cambuur +5.5 25%  
 🧩 Crear apuesta: Más de 5.5 tiros a puerta de Ajax + Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur → prob. 40%, cuota justa 2.52 (solo vale si la casa paga más)  
 🚀 Combinada larga: Más de 5.5 tiros a puerta de Ajax + Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur + Más de 2.5 goles + Más de 21.5 faltas → prob. 14%, cuota justa 7.01  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur): cuota Unibet aprox. 1.70 (producto de piernas) · prob. 50% · ventaja -15%  
+
+## Ajax vs Cambuur — 13/12 · 20:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 5.5 córners de Ajax** @ **1.36** (Unibet) · prob 69% vs casas 68% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.23 - 1.16)  
+1 76% · X 16% · 2 8%  
+1X 92% · X2 24% · 12 84%  
++1.5 86% · +2.5 66% · +3.5 44% · Ambos marcan 62%  
+Marcadores: 2-1 10% · 1-1 9% · 2-0 8% · 3-1 7%  
+🔎 **Claves**  
+• Forma: Ajax ✅➖✅➖✅ | Cambuur ✅❌✅➖❌  
+• H2H: 10 desde 2013: 9V-1E-0D · 4.4 goles/partido · +2.5 en 80%  
+• Bajas: Ajax: 1 fuera, 6 duda (Anton Gaaei); Cambuur: 0 fuera, 1 duda  
+• Favorito de las casas: Ajax @ 1.38  
+📐 **Estadísticas esperadas**  
+Córners 7.7 - 3.5: total +10.5 55% · Ajax +5.5 70% · Cambuur +4.5 28%  
+Tarjetas 1.3 - 1.9: total +3.5 40% · Ajax +1.5 38% · Cambuur +2.5 30%  
+Faltas 10.4 - 12.2: total +21.5 57% · Ajax +10.5 47% · Cambuur +11.5 56%  
+Tiros a puerta 8.1 - 4.1: total +10.5 66% · Ajax +5.5 78% · Cambuur +5.5 25%  
+🧩 Crear apuesta: Más de 5.5 tiros a puerta de Ajax + Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur → prob. 40%, cuota justa 2.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 5.5 tiros a puerta de Ajax + Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur + Más de 2.5 goles + Más de 21.5 faltas → prob. 14%, cuota justa 7.01  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur): cuota Unibet aprox. 1.70 (producto de piernas) · prob. 50% · ventaja -15%  
+
+## Ajax vs Cambuur — 13/12 · 20:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 9.5 córners de Ajax** @ **1.28** (Unibet) · prob 72% vs casas 72% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.23 - 1.16)  
+1 76% · X 16% · 2 8%  
+1X 92% · X2 24% · 12 84%  
++1.5 86% · +2.5 66% · +3.5 44% · Ambos marcan 62%  
+Marcadores: 2-1 10% · 1-1 9% · 2-0 8% · 3-1 7%  
+🔎 **Claves**  
+• Forma: Ajax ✅➖✅➖✅ | Cambuur ✅❌✅➖❌  
+• H2H: 10 desde 2013: 9V-1E-0D · 4.4 goles/partido · +2.5 en 80%  
+• Bajas: Ajax: 1 fuera, 6 duda (Anton Gaaei); Cambuur: 0 fuera, 1 duda  
+• Favorito de las casas: Ajax @ 1.38  
+📐 **Estadísticas esperadas**  
+Córners 7.7 - 3.5: total +10.5 55% · Ajax +5.5 70% · Cambuur +4.5 28%  
+Tarjetas 1.3 - 1.9: total +3.5 40% · Ajax +1.5 38% · Cambuur +2.5 30%  
+Faltas 10.4 - 12.2: total +21.5 57% · Ajax +10.5 47% · Cambuur +11.5 56%  
+Tiros a puerta 8.1 - 4.1: total +10.5 66% · Ajax +5.5 78% · Cambuur +5.5 25%  
+🧩 Crear apuesta: Más de 5.5 tiros a puerta de Ajax + Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur → prob. 40%, cuota justa 2.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 5.5 tiros a puerta de Ajax + Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur + Más de 2.5 goles + Más de 21.5 faltas → prob. 14%, cuota justa 7.01  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur): cuota Unibet aprox. 1.70 (producto de piernas) · prob. 50% · ventaja -15%  
+
+## Ajax vs Cambuur — 13/12 · 20:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 10.5 córners** @ **1.92** (Unibet) · prob 51% vs casas 48% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.23 - 1.16)  
+1 76% · X 16% · 2 8%  
+1X 92% · X2 24% · 12 84%  
++1.5 86% · +2.5 66% · +3.5 44% · Ambos marcan 62%  
+Marcadores: 2-1 10% · 1-1 9% · 2-0 8% · 3-1 7%  
+🔎 **Claves**  
+• Forma: Ajax ✅➖✅➖✅ | Cambuur ✅❌✅➖❌  
+• H2H: 10 desde 2013: 9V-1E-0D · 4.4 goles/partido · +2.5 en 80%  
+• Bajas: Ajax: 1 fuera, 6 duda (Anton Gaaei); Cambuur: 0 fuera, 1 duda  
+• Favorito de las casas: Ajax @ 1.38  
+📐 **Estadísticas esperadas**  
+Córners 7.7 - 3.5: total +10.5 55% · Ajax +5.5 70% · Cambuur +4.5 28%  
+Tarjetas 1.3 - 1.9: total +3.5 40% · Ajax +1.5 38% · Cambuur +2.5 30%  
+Faltas 10.4 - 12.2: total +21.5 57% · Ajax +10.5 47% · Cambuur +11.5 56%  
+Tiros a puerta 8.1 - 4.1: total +10.5 66% · Ajax +5.5 78% · Cambuur +5.5 25%  
+🧩 Crear apuesta: Más de 5.5 tiros a puerta de Ajax + Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur → prob. 40%, cuota justa 2.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 5.5 tiros a puerta de Ajax + Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur + Más de 2.5 goles + Más de 21.5 faltas → prob. 14%, cuota justa 7.01  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur): cuota Unibet aprox. 1.70 (producto de piernas) · prob. 50% · ventaja -15%  
+
+## Ajax vs Cambuur — 13/12 · 20:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 13.5 córners** @ **1.19** (Unibet) · prob 76% vs casas 77% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.23 - 1.16)  
+1 76% · X 16% · 2 8%  
+1X 92% · X2 24% · 12 84%  
++1.5 86% · +2.5 66% · +3.5 44% · Ambos marcan 62%  
+Marcadores: 2-1 10% · 1-1 9% · 2-0 8% · 3-1 7%  
+🔎 **Claves**  
+• Forma: Ajax ✅➖✅➖✅ | Cambuur ✅❌✅➖❌  
+• H2H: 10 desde 2013: 9V-1E-0D · 4.4 goles/partido · +2.5 en 80%  
+• Bajas: Ajax: 1 fuera, 6 duda (Anton Gaaei); Cambuur: 0 fuera, 1 duda  
+• Favorito de las casas: Ajax @ 1.38  
+📐 **Estadísticas esperadas**  
+Córners 7.7 - 3.5: total +10.5 55% · Ajax +5.5 70% · Cambuur +4.5 28%  
+Tarjetas 1.3 - 1.9: total +3.5 40% · Ajax +1.5 38% · Cambuur +2.5 30%  
+Faltas 10.4 - 12.2: total +21.5 57% · Ajax +10.5 47% · Cambuur +11.5 56%  
+Tiros a puerta 8.1 - 4.1: total +10.5 66% · Ajax +5.5 78% · Cambuur +5.5 25%  
+🧩 Crear apuesta: Más de 5.5 tiros a puerta de Ajax + Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur → prob. 40%, cuota justa 2.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 5.5 tiros a puerta de Ajax + Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur + Más de 2.5 goles + Más de 21.5 faltas → prob. 14%, cuota justa 7.01  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur): cuota Unibet aprox. 1.70 (producto de piernas) · prob. 50% · ventaja -15%  
+
+## Ajax vs Cambuur — 13/12 · 20:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 4.5 córners de Cambuur** @ **3.95** (Unibet) · prob 26% vs casas 23% · ventaja +1%
+
+- ❌ Valor: ventaja +1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.23 - 1.16)  
+1 76% · X 16% · 2 8%  
+1X 92% · X2 24% · 12 84%  
++1.5 86% · +2.5 66% · +3.5 44% · Ambos marcan 62%  
+Marcadores: 2-1 10% · 1-1 9% · 2-0 8% · 3-1 7%  
+🔎 **Claves**  
+• Forma: Ajax ✅➖✅➖✅ | Cambuur ✅❌✅➖❌  
+• H2H: 10 desde 2013: 9V-1E-0D · 4.4 goles/partido · +2.5 en 80%  
+• Bajas: Ajax: 1 fuera, 6 duda (Anton Gaaei); Cambuur: 0 fuera, 1 duda  
+• Favorito de las casas: Ajax @ 1.38  
+📐 **Estadísticas esperadas**  
+Córners 7.7 - 3.5: total +10.5 55% · Ajax +5.5 70% · Cambuur +4.5 28%  
+Tarjetas 1.3 - 1.9: total +3.5 40% · Ajax +1.5 38% · Cambuur +2.5 30%  
+Faltas 10.4 - 12.2: total +21.5 57% · Ajax +10.5 47% · Cambuur +11.5 56%  
+Tiros a puerta 8.1 - 4.1: total +10.5 66% · Ajax +5.5 78% · Cambuur +5.5 25%  
+🧩 Crear apuesta: Más de 5.5 tiros a puerta de Ajax + Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur → prob. 40%, cuota justa 2.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 5.5 tiros a puerta de Ajax + Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur + Más de 2.5 goles + Más de 21.5 faltas → prob. 14%, cuota justa 7.01  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur): cuota Unibet aprox. 1.70 (producto de piernas) · prob. 50% · ventaja -15%  
+
+## Ajax vs Cambuur — 13/12 · 20:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 4.5 córners de Cambuur** @ **1.19** (Unibet) · prob 74% vs casas 77% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.23 - 1.16)  
+1 76% · X 16% · 2 8%  
+1X 92% · X2 24% · 12 84%  
++1.5 86% · +2.5 66% · +3.5 44% · Ambos marcan 62%  
+Marcadores: 2-1 10% · 1-1 9% · 2-0 8% · 3-1 7%  
+🔎 **Claves**  
+• Forma: Ajax ✅➖✅➖✅ | Cambuur ✅❌✅➖❌  
+• H2H: 10 desde 2013: 9V-1E-0D · 4.4 goles/partido · +2.5 en 80%  
+• Bajas: Ajax: 1 fuera, 6 duda (Anton Gaaei); Cambuur: 0 fuera, 1 duda  
+• Favorito de las casas: Ajax @ 1.38  
+📐 **Estadísticas esperadas**  
+Córners 7.7 - 3.5: total +10.5 55% · Ajax +5.5 70% · Cambuur +4.5 28%  
+Tarjetas 1.3 - 1.9: total +3.5 40% · Ajax +1.5 38% · Cambuur +2.5 30%  
+Faltas 10.4 - 12.2: total +21.5 57% · Ajax +10.5 47% · Cambuur +11.5 56%  
+Tiros a puerta 8.1 - 4.1: total +10.5 66% · Ajax +5.5 78% · Cambuur +5.5 25%  
+🧩 Crear apuesta: Más de 5.5 tiros a puerta de Ajax + Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur → prob. 40%, cuota justa 2.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 5.5 tiros a puerta de Ajax + Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur + Más de 2.5 goles + Más de 21.5 faltas → prob. 14%, cuota justa 7.01  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur): cuota Unibet aprox. 1.70 (producto de piernas) · prob. 50% · ventaja -15%  
 
 ## Lyon vs Marseille — 13/12 · 20:45
 
