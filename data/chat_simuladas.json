@@ -5939,7 +5939,10 @@
     "away": "San Antonio Spurs",
     "txt": "Gana Boston Celtics",
     "odds": 2.1,
-    "p": 0.5134099999999999
+    "p": 0.5134099999999999,
+    "ok": true,
+    "por": "ganó Boston Celtics 94-84",
+    "clv": -0.113
    },
    {
     "code": "E0",
