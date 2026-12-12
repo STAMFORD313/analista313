@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 12/12/2026 21:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 12/12/2026 22:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Rosario Central vs River Plate — 12/12 · 23:00
 

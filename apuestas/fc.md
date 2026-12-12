@@ -1,25 +1,63 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 12/12/2026 21:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 12/12/2026 22:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Dicca vs lzrn — 12/12 · 21:58
+## Duka vs Hyper — 12/12 · 22:28
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Dicca** @ **2.00** (Unibet) · prob 57% vs casas 44% · ventaja +13%
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Hyper** @ **2.10** (Unibet) · prob 52% vs casas 41% · ventaja +9%
 
-- ✅ Valor: ventaja +13% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +9% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 101.376 partidos)  
-Goles esperados: Dicca 3.69 · lzrn 2.69  
-Ganador: Dicca 57% · empate 17% · lzrn 26%  
-Total: más de 6.5 goles 45% · menos 55%  
-Hándicap Dicca: −1.5 42% · −2.5 27%  
+📊 **Escenarios** (Poisson por jugador, 101.491 partidos)  
+Goles esperados: Duka 2.39 · Hyper 3.04  
+Ganador: Duka 29% · empate 19% · Hyper 52%  
+Total: más de 5.5 goles 46% · menos 54%  
+Hándicap Hyper: −1.5 35% · −2.5 21%  
 🔎 **Claves**  
-• Forma: Dicca ❌✅✅➖✅ | lzrn ❌➖➖➖❌  
-• Partidos: Dicca 1289 | lzrn 1072  
-• Liga: Premier League  
-• Unibet: 1 2.00 · X 4.20 · 2 2.45 (sin margen 44%/21%/36%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.00 (+13%) · Paf España 2.00 (+13%)  
+• Forma: Duka ✅❌❌❌✅ | Hyper ❌➖❌✅❌  
+• Partidos: Duka 1395 | Hyper 1033  
+• Liga: LaLiga  
+• Unibet: 1 2.33 · X 4.10 · 2 2.10 (sin margen 37%/21%/41%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.10 (+9%) · Paf España 2.10 (+9%)  
+
+## Lufy vs aguuero — 12/12 · 22:32
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana aguuero** @ **1.71** (Unibet) · prob 65% vs casas 51% · ventaja +11%
+
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 101.491 partidos)  
+Goles esperados: Lufy 4.22 · aguuero 5.64  
+Ganador: Lufy 25% · empate 11% · aguuero 65%  
+Total: más de 9.5 goles 52% · menos 48%  
+Hándicap aguuero: −1.5 49% · −2.5 36%  
+🔎 **Claves**  
+• Forma: Lufy ❌❌❌❌❌ | aguuero ➖❌✅➖❌  
+• Partidos: Lufy 1195 | aguuero 333  
+• Liga: Champions League B 2x6  
+• Unibet: 1 2.85 · X 4.90 · 2 1.71 (sin margen 31%/18%/51%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.71 (+11%) · Paf España 1.71 (+11%)  
+
+## Kholys vs kirman — 12/12 · 22:58
+
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana kirman** @ **2.30** (Unibet) · prob 50% vs casas 38% · ventaja +15%
+
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 101.491 partidos)  
+Goles esperados: Kholys 2.87 · kirman 3.41  
+Ganador: Kholys 31% · empate 19% · kirman 50%  
+Total: más de 6.5 goles 44% · menos 56%  
+Hándicap kirman: −1.5 35% · −2.5 21%  
+🔎 **Claves**  
+• Forma: Kholys ➖✅❌❌✅ | kirman ❌✅✅✅✅  
+• Partidos: Kholys 822 | kirman 1092  
+• Liga: Portugal Primera  
+• Unibet: 1 2.20 · X 3.90 · 2 2.30 (sin margen 40%/22%/38%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.30 (+15%) · Paf España 2.30 (+15%)  
 
 ## Solya vs Kosta — 12/12 · 23:00
 
