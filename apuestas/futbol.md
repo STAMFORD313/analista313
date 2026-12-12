@@ -1,402 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 12/12/2026 13:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Preston vs Middlesbrough — 12/12 · 13:30
-
-👀 candidata · 🏴 Championship · **Preston +1.25 (hándicap asiático)** @ **1.93** (mejor del mercado) · prob 51% vs casas 50% · ventaja -1%
-
-- ❌ Valor: ventaja -1% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.11 - 1.61)  
-1 17% · X 26% · 2 57%  
-1X 43% · X2 83% · 12 74%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 54%  
-Marcadores: 1-1 12% · 0-1 10% · 1-2 9% · 0-2 9%  
-🔎 **Claves**  
-• Forma: Preston ➖✅➖➖❌ | Middlesbrough ✅✅❌➖✅  
-• H2H: 24 desde 2009: 7V-8E-9D · 2.8 goles/partido · +2.5 en 58%  
-• Bajas: Preston: 1 fuera, 1 duda (Johnny Kenny); Middlesbrough: 0 fuera, 5 duda  
-• Favorito de las casas: Middlesbrough @ 1.47  
-📐 **Estadísticas esperadas**  
-Córners 4.3 - 6.5: total +10.5 51% · Preston +5.5 28% · Middlesbrough +4.5 71%  
-Tarjetas 2.2 - 1.6: total +4.5 34% · Preston +2.5 38% · Middlesbrough +2.5 22%  
-Faltas 10.9 - 8.7: total +22.5 26% · Preston +11.5 41% · Middlesbrough +11.5 18%  
-Tiros a puerta 2.9 - 5.9: total +8.5 50% · Preston +4.5 17% · Middlesbrough +3.5 80%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Preston + Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de Middlesbrough → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Preston + Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de Middlesbrough + Menos de 5.5 córners de Preston → prob. 42%, cuota justa 2.37  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Preston + Menos de 5.5 córners de Preston): cuota Unibet aprox. 1.56 (producto de piernas) · prob. 62% · ventaja -3%  
-
-## Preston vs Middlesbrough — 12/12 · 13:30
-
-👀 candidata · 🏴 Championship · **Más de 4.5 córners de Preston** @ **2.48** (Unibet) · prob 39% vs casas 37% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.11 - 1.61)  
-1 17% · X 26% · 2 57%  
-1X 43% · X2 83% · 12 74%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 54%  
-Marcadores: 1-1 12% · 0-1 10% · 1-2 9% · 0-2 9%  
-🔎 **Claves**  
-• Forma: Preston ➖✅➖➖❌ | Middlesbrough ✅✅❌➖✅  
-• H2H: 24 desde 2009: 7V-8E-9D · 2.8 goles/partido · +2.5 en 58%  
-• Bajas: Preston: 1 fuera, 1 duda (Johnny Kenny); Middlesbrough: 0 fuera, 5 duda  
-• Favorito de las casas: Middlesbrough @ 1.47  
-📐 **Estadísticas esperadas**  
-Córners 4.3 - 6.5: total +10.5 51% · Preston +5.5 28% · Middlesbrough +4.5 71%  
-Tarjetas 2.2 - 1.6: total +4.5 34% · Preston +2.5 38% · Middlesbrough +2.5 22%  
-Faltas 10.9 - 8.7: total +22.5 26% · Preston +11.5 41% · Middlesbrough +11.5 18%  
-Tiros a puerta 2.9 - 5.9: total +8.5 50% · Preston +4.5 17% · Middlesbrough +3.5 80%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Preston + Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de Middlesbrough → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Preston + Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de Middlesbrough + Menos de 5.5 córners de Preston → prob. 42%, cuota justa 2.37  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Preston + Menos de 5.5 córners de Preston): cuota Unibet aprox. 1.56 (producto de piernas) · prob. 62% · ventaja -3%  
-
-## Preston vs Middlesbrough — 12/12 · 13:30
-
-👀 candidata · 🏴 Championship · **Menos de 5.5 córners de Preston** @ **1.24** (Unibet) · prob 73% vs casas 74% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.11 - 1.61)  
-1 17% · X 26% · 2 57%  
-1X 43% · X2 83% · 12 74%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 54%  
-Marcadores: 1-1 12% · 0-1 10% · 1-2 9% · 0-2 9%  
-🔎 **Claves**  
-• Forma: Preston ➖✅➖➖❌ | Middlesbrough ✅✅❌➖✅  
-• H2H: 24 desde 2009: 7V-8E-9D · 2.8 goles/partido · +2.5 en 58%  
-• Bajas: Preston: 1 fuera, 1 duda (Johnny Kenny); Middlesbrough: 0 fuera, 5 duda  
-• Favorito de las casas: Middlesbrough @ 1.47  
-📐 **Estadísticas esperadas**  
-Córners 4.3 - 6.5: total +10.5 51% · Preston +5.5 28% · Middlesbrough +4.5 71%  
-Tarjetas 2.2 - 1.6: total +4.5 34% · Preston +2.5 38% · Middlesbrough +2.5 22%  
-Faltas 10.9 - 8.7: total +22.5 26% · Preston +11.5 41% · Middlesbrough +11.5 18%  
-Tiros a puerta 2.9 - 5.9: total +8.5 50% · Preston +4.5 17% · Middlesbrough +3.5 80%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Preston + Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de Middlesbrough → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Preston + Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de Middlesbrough + Menos de 5.5 córners de Preston → prob. 42%, cuota justa 2.37  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Preston + Menos de 5.5 córners de Preston): cuota Unibet aprox. 1.56 (producto de piernas) · prob. 62% · ventaja -3%  
-
-## Preston vs Middlesbrough — 12/12 · 13:30
-
-👀 candidata · 🏴 Championship · **Más de 8.5 córners** @ **1.29** (Unibet) · prob 72% vs casas 71% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.11 - 1.61)  
-1 17% · X 26% · 2 57%  
-1X 43% · X2 83% · 12 74%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 54%  
-Marcadores: 1-1 12% · 0-1 10% · 1-2 9% · 0-2 9%  
-🔎 **Claves**  
-• Forma: Preston ➖✅➖➖❌ | Middlesbrough ✅✅❌➖✅  
-• H2H: 24 desde 2009: 7V-8E-9D · 2.8 goles/partido · +2.5 en 58%  
-• Bajas: Preston: 1 fuera, 1 duda (Johnny Kenny); Middlesbrough: 0 fuera, 5 duda  
-• Favorito de las casas: Middlesbrough @ 1.47  
-📐 **Estadísticas esperadas**  
-Córners 4.3 - 6.5: total +10.5 51% · Preston +5.5 28% · Middlesbrough +4.5 71%  
-Tarjetas 2.2 - 1.6: total +4.5 34% · Preston +2.5 38% · Middlesbrough +2.5 22%  
-Faltas 10.9 - 8.7: total +22.5 26% · Preston +11.5 41% · Middlesbrough +11.5 18%  
-Tiros a puerta 2.9 - 5.9: total +8.5 50% · Preston +4.5 17% · Middlesbrough +3.5 80%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Preston + Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de Middlesbrough → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Preston + Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de Middlesbrough + Menos de 5.5 córners de Preston → prob. 42%, cuota justa 2.37  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Preston + Menos de 5.5 córners de Preston): cuota Unibet aprox. 1.56 (producto de piernas) · prob. 62% · ventaja -3%  
-
-## Preston vs Middlesbrough — 12/12 · 13:30
-
-👀 candidata · 🏴 Championship · **Menos de 13.5 córners** @ **1.24** (Unibet) · prob 76% vs casas 74% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.11 - 1.61)  
-1 17% · X 26% · 2 57%  
-1X 43% · X2 83% · 12 74%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 54%  
-Marcadores: 1-1 12% · 0-1 10% · 1-2 9% · 0-2 9%  
-🔎 **Claves**  
-• Forma: Preston ➖✅➖➖❌ | Middlesbrough ✅✅❌➖✅  
-• H2H: 24 desde 2009: 7V-8E-9D · 2.8 goles/partido · +2.5 en 58%  
-• Bajas: Preston: 1 fuera, 1 duda (Johnny Kenny); Middlesbrough: 0 fuera, 5 duda  
-• Favorito de las casas: Middlesbrough @ 1.47  
-📐 **Estadísticas esperadas**  
-Córners 4.3 - 6.5: total +10.5 51% · Preston +5.5 28% · Middlesbrough +4.5 71%  
-Tarjetas 2.2 - 1.6: total +4.5 34% · Preston +2.5 38% · Middlesbrough +2.5 22%  
-Faltas 10.9 - 8.7: total +22.5 26% · Preston +11.5 41% · Middlesbrough +11.5 18%  
-Tiros a puerta 2.9 - 5.9: total +8.5 50% · Preston +4.5 17% · Middlesbrough +3.5 80%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Preston + Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de Middlesbrough → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Preston + Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de Middlesbrough + Menos de 5.5 córners de Preston → prob. 42%, cuota justa 2.37  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Preston + Menos de 5.5 córners de Preston): cuota Unibet aprox. 1.56 (producto de piernas) · prob. 62% · ventaja -3%  
-
-## Preston vs Middlesbrough — 12/12 · 13:30
-
-👀 candidata · 🏴 Championship · **Más de 5.5 córners de Middlesbrough** @ **1.47** (Unibet) · prob 60% vs casas 62% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.11 - 1.61)  
-1 17% · X 26% · 2 57%  
-1X 43% · X2 83% · 12 74%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 54%  
-Marcadores: 1-1 12% · 0-1 10% · 1-2 9% · 0-2 9%  
-🔎 **Claves**  
-• Forma: Preston ➖✅➖➖❌ | Middlesbrough ✅✅❌➖✅  
-• H2H: 24 desde 2009: 7V-8E-9D · 2.8 goles/partido · +2.5 en 58%  
-• Bajas: Preston: 1 fuera, 1 duda (Johnny Kenny); Middlesbrough: 0 fuera, 5 duda  
-• Favorito de las casas: Middlesbrough @ 1.47  
-📐 **Estadísticas esperadas**  
-Córners 4.3 - 6.5: total +10.5 51% · Preston +5.5 28% · Middlesbrough +4.5 71%  
-Tarjetas 2.2 - 1.6: total +4.5 34% · Preston +2.5 38% · Middlesbrough +2.5 22%  
-Faltas 10.9 - 8.7: total +22.5 26% · Preston +11.5 41% · Middlesbrough +11.5 18%  
-Tiros a puerta 2.9 - 5.9: total +8.5 50% · Preston +4.5 17% · Middlesbrough +3.5 80%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Preston + Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de Middlesbrough → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Preston + Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de Middlesbrough + Menos de 5.5 córners de Preston → prob. 42%, cuota justa 2.37  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Preston + Menos de 5.5 córners de Preston): cuota Unibet aprox. 1.56 (producto de piernas) · prob. 62% · ventaja -3%  
-
-## Preston vs Middlesbrough — 12/12 · 13:30
-
-👀 candidata · 🏴 Championship · **Menos de 6.5 córners de Middlesbrough** @ **1.88** (Unibet) · prob 52% vs casas 49% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.11 - 1.61)  
-1 17% · X 26% · 2 57%  
-1X 43% · X2 83% · 12 74%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 54%  
-Marcadores: 1-1 12% · 0-1 10% · 1-2 9% · 0-2 9%  
-🔎 **Claves**  
-• Forma: Preston ➖✅➖➖❌ | Middlesbrough ✅✅❌➖✅  
-• H2H: 24 desde 2009: 7V-8E-9D · 2.8 goles/partido · +2.5 en 58%  
-• Bajas: Preston: 1 fuera, 1 duda (Johnny Kenny); Middlesbrough: 0 fuera, 5 duda  
-• Favorito de las casas: Middlesbrough @ 1.47  
-📐 **Estadísticas esperadas**  
-Córners 4.3 - 6.5: total +10.5 51% · Preston +5.5 28% · Middlesbrough +4.5 71%  
-Tarjetas 2.2 - 1.6: total +4.5 34% · Preston +2.5 38% · Middlesbrough +2.5 22%  
-Faltas 10.9 - 8.7: total +22.5 26% · Preston +11.5 41% · Middlesbrough +11.5 18%  
-Tiros a puerta 2.9 - 5.9: total +8.5 50% · Preston +4.5 17% · Middlesbrough +3.5 80%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Preston + Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de Middlesbrough → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Preston + Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 tarjetas de Middlesbrough + Menos de 5.5 córners de Preston → prob. 42%, cuota justa 2.37  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Preston + Menos de 5.5 córners de Preston): cuota Unibet aprox. 1.56 (producto de piernas) · prob. 62% · ventaja -3%  
-
-## QPR vs Watford — 12/12 · 13:30
-
-👀 candidata · 🏴 Championship · **Watford +1 (hándicap asiático)** @ **1.98** (mejor del mercado) · prob 49% vs casas 49% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.70 - 1.22)  
-1 56% · X 25% · 2 19%  
-1X 81% · X2 44% · 12 75%  
-+1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 58%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 9% · 2-0 8%  
-🔎 **Claves**  
-• Forma: QPR ✅➖➖❌❌ | Watford ❌❌➖❌➖  
-• H2H: 22 desde 2005: 9V-5E-8D · 2.7 goles/partido · +2.5 en 64%  
-• Bajas: QPR: 2 fuera, 1 duda (Kwame Poku, Dennis Cirkin); Watford: 1 fuera, 0 duda (Marc Bola)  
-• Favorito de las casas: QPR @ 1.53  
-📐 **Estadísticas esperadas**  
-Córners 7.1 - 3.5: total +10.5 49% · QPR +5.5 65% · Watford +4.5 29%  
-Tarjetas 2.0 - 2.6: total +4.5 47% · QPR +2.5 33% · Watford +2.5 47%  
-Faltas 9.7 - 11.7: total +22.5 40% · QPR +11.5 28% · Watford +11.5 50%  
-Tiros a puerta 5.7 - 3.0: total +8.5 51% · QPR +4.5 65% · Watford +3.5 36%  
-🧩 Crear apuesta: Menos de 11.5 faltas de QPR + Menos de 4.5 córners de Watford + Menos de 2.5 tarjetas de QPR → prob. 37%, cuota justa 2.70 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de QPR + Menos de 4.5 córners de Watford + Menos de 2.5 tarjetas de QPR + Más de 4.5 tiros a puerta de QPR + Más de 2.5 goles → prob. 16%, cuota justa 6.09  
-
-## Stoke vs West Brom — 12/12 · 13:30
-
-👀 candidata · 🏴 Championship · **Más de 2.5 goles** @ **2.20** (Bet365) · prob 45% vs casas 45% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ goles» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.19 - 1.04)  
-1 31% · X 31% · 2 39%  
-1X 61% · X2 69% · 12 69%  
-+1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Stoke ✅✅❌✅❌ | West Brom ➖✅✅✅➖  
-• H2H: 36 desde 2006: 14V-10E-12D · 2.0 goles/partido · +2.5 en 33%  
-• Bajas: Stoke: 2 fuera, 0 duda (Djibril Soumare, Milan Smit); West Brom: 2 fuera, 1 duda (Isaac Price, Ousmane Diakite)  
-• Favorito de las casas: West Brom @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.8: total +10.5 43% · Stoke +5.5 43% · West Brom +4.5 50%  
-Tarjetas 1.9 - 2.1: total +4.5 37% · Stoke +2.5 29% · West Brom +2.5 36%  
-Faltas 12.5 - 10.8: total +22.5 54% · Stoke +11.5 59% · West Brom +11.5 39%  
-Tiros a puerta 3.9 - 3.8: total +8.5 38% · Stoke +4.5 36% · West Brom +3.5 52%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Stoke + Menos de 4.5 tiros a puerta de Stoke + Menos de 2.5 goles → prob. 31%, cuota justa 3.23 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Stoke + Menos de 4.5 tiros a puerta de Stoke + Menos de 2.5 goles + Menos de 11.5 faltas de West Brom + Menos de 5.5 córners de Stoke → prob. 11%, cuota justa 8.75  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 3.26 (producto de piernas) · prob. 31% · ventaja +1%  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Stoke + Menos de 2.5 goles): cuota Unibet aprox. 2.43 (producto de piernas) · prob. 44% · ventaja +6% → 1 u en la banca de simulación  
-
-## Stoke vs West Brom — 12/12 · 13:30
-
-👀 candidata · 🏴 Championship · **Más de 3.5 córners de West Brom** @ **1.33** (Unibet) · prob 67% vs casas 69% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.19 - 1.04)  
-1 31% · X 31% · 2 39%  
-1X 61% · X2 69% · 12 69%  
-+1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Stoke ✅✅❌✅❌ | West Brom ➖✅✅✅➖  
-• H2H: 36 desde 2006: 14V-10E-12D · 2.0 goles/partido · +2.5 en 33%  
-• Bajas: Stoke: 2 fuera, 0 duda (Djibril Soumare, Milan Smit); West Brom: 2 fuera, 1 duda (Isaac Price, Ousmane Diakite)  
-• Favorito de las casas: West Brom @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.8: total +10.5 43% · Stoke +5.5 43% · West Brom +4.5 50%  
-Tarjetas 1.9 - 2.1: total +4.5 37% · Stoke +2.5 29% · West Brom +2.5 36%  
-Faltas 12.5 - 10.8: total +22.5 54% · Stoke +11.5 59% · West Brom +11.5 39%  
-Tiros a puerta 3.9 - 3.8: total +8.5 38% · Stoke +4.5 36% · West Brom +3.5 52%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Stoke + Menos de 4.5 tiros a puerta de Stoke + Menos de 2.5 goles → prob. 31%, cuota justa 3.23 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Stoke + Menos de 4.5 tiros a puerta de Stoke + Menos de 2.5 goles + Menos de 11.5 faltas de West Brom + Menos de 5.5 córners de Stoke → prob. 11%, cuota justa 8.75  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 3.26 (producto de piernas) · prob. 31% · ventaja +1%  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Stoke + Menos de 2.5 goles): cuota Unibet aprox. 2.43 (producto de piernas) · prob. 44% · ventaja +6% → 1 u en la banca de simulación  
-
-## Stoke vs West Brom — 12/12 · 13:30
-
-👀 candidata · 🏴 Championship · **Menos de 4.5 córners de West Brom** @ **2.08** (Unibet) · prob 47% vs casas 44% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.19 - 1.04)  
-1 31% · X 31% · 2 39%  
-1X 61% · X2 69% · 12 69%  
-+1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Stoke ✅✅❌✅❌ | West Brom ➖✅✅✅➖  
-• H2H: 36 desde 2006: 14V-10E-12D · 2.0 goles/partido · +2.5 en 33%  
-• Bajas: Stoke: 2 fuera, 0 duda (Djibril Soumare, Milan Smit); West Brom: 2 fuera, 1 duda (Isaac Price, Ousmane Diakite)  
-• Favorito de las casas: West Brom @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.8: total +10.5 43% · Stoke +5.5 43% · West Brom +4.5 50%  
-Tarjetas 1.9 - 2.1: total +4.5 37% · Stoke +2.5 29% · West Brom +2.5 36%  
-Faltas 12.5 - 10.8: total +22.5 54% · Stoke +11.5 59% · West Brom +11.5 39%  
-Tiros a puerta 3.9 - 3.8: total +8.5 38% · Stoke +4.5 36% · West Brom +3.5 52%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Stoke + Menos de 4.5 tiros a puerta de Stoke + Menos de 2.5 goles → prob. 31%, cuota justa 3.23 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Stoke + Menos de 4.5 tiros a puerta de Stoke + Menos de 2.5 goles + Menos de 11.5 faltas de West Brom + Menos de 5.5 córners de Stoke → prob. 11%, cuota justa 8.75  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 3.26 (producto de piernas) · prob. 31% · ventaja +1%  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Stoke + Menos de 2.5 goles): cuota Unibet aprox. 2.43 (producto de piernas) · prob. 44% · ventaja +6% → 1 u en la banca de simulación  
-
-## Stoke vs West Brom — 12/12 · 13:30
-
-👀 candidata · 🏴 Championship · **Más de 8.5 córners** @ **1.38** (Unibet) · prob 67% vs casas 67% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.19 - 1.04)  
-1 31% · X 31% · 2 39%  
-1X 61% · X2 69% · 12 69%  
-+1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Stoke ✅✅❌✅❌ | West Brom ➖✅✅✅➖  
-• H2H: 36 desde 2006: 14V-10E-12D · 2.0 goles/partido · +2.5 en 33%  
-• Bajas: Stoke: 2 fuera, 0 duda (Djibril Soumare, Milan Smit); West Brom: 2 fuera, 1 duda (Isaac Price, Ousmane Diakite)  
-• Favorito de las casas: West Brom @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.8: total +10.5 43% · Stoke +5.5 43% · West Brom +4.5 50%  
-Tarjetas 1.9 - 2.1: total +4.5 37% · Stoke +2.5 29% · West Brom +2.5 36%  
-Faltas 12.5 - 10.8: total +22.5 54% · Stoke +11.5 59% · West Brom +11.5 39%  
-Tiros a puerta 3.9 - 3.8: total +8.5 38% · Stoke +4.5 36% · West Brom +3.5 52%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Stoke + Menos de 4.5 tiros a puerta de Stoke + Menos de 2.5 goles → prob. 31%, cuota justa 3.23 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Stoke + Menos de 4.5 tiros a puerta de Stoke + Menos de 2.5 goles + Menos de 11.5 faltas de West Brom + Menos de 5.5 córners de Stoke → prob. 11%, cuota justa 8.75  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 3.26 (producto de piernas) · prob. 31% · ventaja +1%  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Stoke + Menos de 2.5 goles): cuota Unibet aprox. 2.43 (producto de piernas) · prob. 44% · ventaja +6% → 1 u en la banca de simulación  
-
-## Stoke vs West Brom — 12/12 · 13:30
-
-👀 candidata · 🏴 Championship · **Menos de 12.5 córners** @ **1.28** (Unibet) · prob 74% vs casas 72% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.19 - 1.04)  
-1 31% · X 31% · 2 39%  
-1X 61% · X2 69% · 12 69%  
-+1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Stoke ✅✅❌✅❌ | West Brom ➖✅✅✅➖  
-• H2H: 36 desde 2006: 14V-10E-12D · 2.0 goles/partido · +2.5 en 33%  
-• Bajas: Stoke: 2 fuera, 0 duda (Djibril Soumare, Milan Smit); West Brom: 2 fuera, 1 duda (Isaac Price, Ousmane Diakite)  
-• Favorito de las casas: West Brom @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.8: total +10.5 43% · Stoke +5.5 43% · West Brom +4.5 50%  
-Tarjetas 1.9 - 2.1: total +4.5 37% · Stoke +2.5 29% · West Brom +2.5 36%  
-Faltas 12.5 - 10.8: total +22.5 54% · Stoke +11.5 59% · West Brom +11.5 39%  
-Tiros a puerta 3.9 - 3.8: total +8.5 38% · Stoke +4.5 36% · West Brom +3.5 52%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Stoke + Menos de 4.5 tiros a puerta de Stoke + Menos de 2.5 goles → prob. 31%, cuota justa 3.23 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Stoke + Menos de 4.5 tiros a puerta de Stoke + Menos de 2.5 goles + Menos de 11.5 faltas de West Brom + Menos de 5.5 córners de Stoke → prob. 11%, cuota justa 8.75  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 3.26 (producto de piernas) · prob. 31% · ventaja +1%  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Stoke + Menos de 2.5 goles): cuota Unibet aprox. 2.43 (producto de piernas) · prob. 44% · ventaja +6% → 1 u en la banca de simulación  
-
-## Stoke vs West Brom — 12/12 · 13:30
-
-👀 candidata · 🏴 Championship · **Más de 4.5 córners de Stoke** @ **1.74** (Unibet) · prob 55% vs casas 53% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.19 - 1.04)  
-1 31% · X 31% · 2 39%  
-1X 61% · X2 69% · 12 69%  
-+1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Stoke ✅✅❌✅❌ | West Brom ➖✅✅✅➖  
-• H2H: 36 desde 2006: 14V-10E-12D · 2.0 goles/partido · +2.5 en 33%  
-• Bajas: Stoke: 2 fuera, 0 duda (Djibril Soumare, Milan Smit); West Brom: 2 fuera, 1 duda (Isaac Price, Ousmane Diakite)  
-• Favorito de las casas: West Brom @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.8: total +10.5 43% · Stoke +5.5 43% · West Brom +4.5 50%  
-Tarjetas 1.9 - 2.1: total +4.5 37% · Stoke +2.5 29% · West Brom +2.5 36%  
-Faltas 12.5 - 10.8: total +22.5 54% · Stoke +11.5 59% · West Brom +11.5 39%  
-Tiros a puerta 3.9 - 3.8: total +8.5 38% · Stoke +4.5 36% · West Brom +3.5 52%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Stoke + Menos de 4.5 tiros a puerta de Stoke + Menos de 2.5 goles → prob. 31%, cuota justa 3.23 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Stoke + Menos de 4.5 tiros a puerta de Stoke + Menos de 2.5 goles + Menos de 11.5 faltas de West Brom + Menos de 5.5 córners de Stoke → prob. 11%, cuota justa 8.75  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 3.26 (producto de piernas) · prob. 31% · ventaja +1%  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Stoke + Menos de 2.5 goles): cuota Unibet aprox. 2.43 (producto de piernas) · prob. 44% · ventaja +6% → 1 u en la banca de simulación  
-
-## Stoke vs West Brom — 12/12 · 13:30
-
-👀 candidata · 🏴 Championship · **Menos de 6.5 córners de Stoke** @ **1.30** (Unibet) · prob 70% vs casas 70% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.19 - 1.04)  
-1 31% · X 31% · 2 39%  
-1X 61% · X2 69% · 12 69%  
-+1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Stoke ✅✅❌✅❌ | West Brom ➖✅✅✅➖  
-• H2H: 36 desde 2006: 14V-10E-12D · 2.0 goles/partido · +2.5 en 33%  
-• Bajas: Stoke: 2 fuera, 0 duda (Djibril Soumare, Milan Smit); West Brom: 2 fuera, 1 duda (Isaac Price, Ousmane Diakite)  
-• Favorito de las casas: West Brom @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 4.8: total +10.5 43% · Stoke +5.5 43% · West Brom +4.5 50%  
-Tarjetas 1.9 - 2.1: total +4.5 37% · Stoke +2.5 29% · West Brom +2.5 36%  
-Faltas 12.5 - 10.8: total +22.5 54% · Stoke +11.5 59% · West Brom +11.5 39%  
-Tiros a puerta 3.9 - 3.8: total +8.5 38% · Stoke +4.5 36% · West Brom +3.5 52%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Stoke + Menos de 4.5 tiros a puerta de Stoke + Menos de 2.5 goles → prob. 31%, cuota justa 3.23 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Stoke + Menos de 4.5 tiros a puerta de Stoke + Menos de 2.5 goles + Menos de 11.5 faltas de West Brom + Menos de 5.5 córners de Stoke → prob. 11%, cuota justa 8.75  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 3.26 (producto de piernas) · prob. 31% · ventaja +1%  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Stoke + Menos de 2.5 goles): cuota Unibet aprox. 2.43 (producto de piernas) · prob. 44% · ventaja +6% → 1 u en la banca de simulación  
+Actualizado 12/12/2026 13:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Pau FC vs St Etienne — 12/12 · 14:00
 
@@ -11350,6 +10954,7 @@ Faltas 10.7 - 12.0: total +22.5 50% · Anderlecht +11.5 39% · Charleroi +11.5 5
 Tiros a puerta 5.2 - 3.8: total +9.5 42% · Anderlecht +5.5 42% · Charleroi +4.5 33%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Anderlecht + Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi → prob. 35%, cuota justa 2.90 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Anderlecht + Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi + Menos de 11.5 faltas de Anderlecht → prob. 22%, cuota justa 4.58  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi): cuota Unibet aprox. 2.07 (producto de piernas) · prob. 46% · ventaja -6%  
 
 ## Bochum vs Heidenheim — 13/12 · 13:30
 
@@ -11375,6 +10980,7 @@ Faltas 12.1 - 10.3: total +22.5 48% · Bochum +11.5 54% · Heidenheim +11.5 34%
 Tiros a puerta 6.2 - 4.4: total +10.5 49% · Bochum +5.5 57% · Heidenheim +4.5 45%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Bochum + Menos de 11.5 faltas de Heidenheim + Menos de 5.5 córners de Heidenheim → prob. 29%, cuota justa 3.49 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Bochum + Menos de 11.5 faltas de Heidenheim + Menos de 5.5 córners de Heidenheim + Más de 2.5 goles + Más de 5.5 tiros a puerta de Bochum → prob. 12%, cuota justa 8.21  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Heidenheim + Más de 2.5 goles): cuota Unibet aprox. 2.16 (producto de piernas) · prob. 36% · ventaja -22%  
 
 ## Greuther Furth vs Wolfsburg — 13/12 · 13:30
 
@@ -11407,6 +11013,618 @@ Tiros a puerta 4.4 - 5.5: total +10.5 40% · Greuther Furth +5.5 28% · Wolfsbur
 
 - ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.13 - 1.51)  
+1 22% · X 28% · 2 50%  
+1X 50% · X2 78% · 12 72%  
++1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Osnabruck ❌❌➖❌❌ | St Pauli ❌❌✅❌✅  
+• H2H: 10 desde 2007: 2V-4E-4D · 3.1 goles/partido · +2.5 en 70%  
+• Bajas: Osnabruck: 0 fuera, 2 duda; St Pauli: 1 fuera, 0 duda (Joel Chima Fujita)  
+• Favorito de las casas: St Pauli @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 5.7: total +10.5 49% · Osnabruck +5.5 37% · St Pauli +5.5 49%  
+Tarjetas 2.1 - 2.4: total +4.5 46% · Osnabruck +2.5 34% · St Pauli +2.5 44%  
+Faltas 10.9 - 11.5: total +22.5 47% · Osnabruck +11.5 41% · St Pauli +11.5 47%  
+Tiros a puerta 4.8 - 5.3: total +10.5 42% · Osnabruck +5.5 35% · St Pauli +4.5 58%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Osnabruck + Menos de 5.5 tiros a puerta de Osnabruck + Menos de 5.5 córners de Osnabruck → prob. 29%, cuota justa 3.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Osnabruck + Menos de 5.5 tiros a puerta de Osnabruck + Menos de 5.5 córners de Osnabruck + Menos de 11.5 faltas de Osnabruck → prob. 18%, cuota justa 5.68  
+
+## Anderlecht vs Charleroi — 13/12 · 13:30
+
+👀 candidata · 🇧🇪 Pro League · **Más de 2.5 córners de Charleroi** @ **1.32** (Unibet) · prob 70% vs casas 69% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.03)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 73% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Anderlecht ❌✅➖✅✅ | Charleroi ❌✅✅➖➖  
+• H2H: 40 desde 2005: 23V-7E-10D · 2.5 goles/partido · +2.5 en 42%  
+• Bajas: Anderlecht: sin bajas; Charleroi: sin bajas  
+• Favorito de las casas: Anderlecht @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 4.0: total +10.5 41% · Anderlecht +5.5 52% · Charleroi +4.5 37%  
+Tarjetas 1.7 - 2.4: total +4.5 39% · Anderlecht +2.5 25% · Charleroi +2.5 43%  
+Faltas 10.7 - 12.0: total +22.5 50% · Anderlecht +11.5 39% · Charleroi +11.5 53%  
+Tiros a puerta 5.2 - 3.8: total +9.5 42% · Anderlecht +5.5 42% · Charleroi +4.5 33%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Anderlecht + Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi → prob. 35%, cuota justa 2.90 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Anderlecht + Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi + Menos de 11.5 faltas de Anderlecht → prob. 22%, cuota justa 4.58  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi): cuota Unibet aprox. 2.07 (producto de piernas) · prob. 46% · ventaja -6%  
+
+## Anderlecht vs Charleroi — 13/12 · 13:30
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 5.5 córners de Charleroi** @ **1.26** (Unibet) · prob 75% vs casas 73% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.03)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 73% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Anderlecht ❌✅➖✅✅ | Charleroi ❌✅✅➖➖  
+• H2H: 40 desde 2005: 23V-7E-10D · 2.5 goles/partido · +2.5 en 42%  
+• Bajas: Anderlecht: sin bajas; Charleroi: sin bajas  
+• Favorito de las casas: Anderlecht @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 4.0: total +10.5 41% · Anderlecht +5.5 52% · Charleroi +4.5 37%  
+Tarjetas 1.7 - 2.4: total +4.5 39% · Anderlecht +2.5 25% · Charleroi +2.5 43%  
+Faltas 10.7 - 12.0: total +22.5 50% · Anderlecht +11.5 39% · Charleroi +11.5 53%  
+Tiros a puerta 5.2 - 3.8: total +9.5 42% · Anderlecht +5.5 42% · Charleroi +4.5 33%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Anderlecht + Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi → prob. 35%, cuota justa 2.90 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Anderlecht + Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi + Menos de 11.5 faltas de Anderlecht → prob. 22%, cuota justa 4.58  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi): cuota Unibet aprox. 2.07 (producto de piernas) · prob. 46% · ventaja -6%  
+
+## Anderlecht vs Charleroi — 13/12 · 13:30
+
+👀 candidata · 🇧🇪 Pro League · **Más de 4.5 córners de Anderlecht** @ **1.47** (Unibet) · prob 64% vs casas 62% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.03)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 73% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Anderlecht ❌✅➖✅✅ | Charleroi ❌✅✅➖➖  
+• H2H: 40 desde 2005: 23V-7E-10D · 2.5 goles/partido · +2.5 en 42%  
+• Bajas: Anderlecht: sin bajas; Charleroi: sin bajas  
+• Favorito de las casas: Anderlecht @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 4.0: total +10.5 41% · Anderlecht +5.5 52% · Charleroi +4.5 37%  
+Tarjetas 1.7 - 2.4: total +4.5 39% · Anderlecht +2.5 25% · Charleroi +2.5 43%  
+Faltas 10.7 - 12.0: total +22.5 50% · Anderlecht +11.5 39% · Charleroi +11.5 53%  
+Tiros a puerta 5.2 - 3.8: total +9.5 42% · Anderlecht +5.5 42% · Charleroi +4.5 33%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Anderlecht + Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi → prob. 35%, cuota justa 2.90 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Anderlecht + Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi + Menos de 11.5 faltas de Anderlecht → prob. 22%, cuota justa 4.58  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi): cuota Unibet aprox. 2.07 (producto de piernas) · prob. 46% · ventaja -6%  
+
+## Anderlecht vs Charleroi — 13/12 · 13:30
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 7.5 córners de Anderlecht** @ **1.29** (Unibet) · prob 71% vs casas 71% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.03)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 73% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Anderlecht ❌✅➖✅✅ | Charleroi ❌✅✅➖➖  
+• H2H: 40 desde 2005: 23V-7E-10D · 2.5 goles/partido · +2.5 en 42%  
+• Bajas: Anderlecht: sin bajas; Charleroi: sin bajas  
+• Favorito de las casas: Anderlecht @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 4.0: total +10.5 41% · Anderlecht +5.5 52% · Charleroi +4.5 37%  
+Tarjetas 1.7 - 2.4: total +4.5 39% · Anderlecht +2.5 25% · Charleroi +2.5 43%  
+Faltas 10.7 - 12.0: total +22.5 50% · Anderlecht +11.5 39% · Charleroi +11.5 53%  
+Tiros a puerta 5.2 - 3.8: total +9.5 42% · Anderlecht +5.5 42% · Charleroi +4.5 33%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Anderlecht + Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi → prob. 35%, cuota justa 2.90 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Anderlecht + Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi + Menos de 11.5 faltas de Anderlecht → prob. 22%, cuota justa 4.58  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi): cuota Unibet aprox. 2.07 (producto de piernas) · prob. 46% · ventaja -6%  
+
+## Anderlecht vs Charleroi — 13/12 · 13:30
+
+👀 candidata · 🇧🇪 Pro League · **Más de 7.5 córners** @ **1.26** (Unibet) · prob 74% vs casas 73% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.03)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 73% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Anderlecht ❌✅➖✅✅ | Charleroi ❌✅✅➖➖  
+• H2H: 40 desde 2005: 23V-7E-10D · 2.5 goles/partido · +2.5 en 42%  
+• Bajas: Anderlecht: sin bajas; Charleroi: sin bajas  
+• Favorito de las casas: Anderlecht @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 4.0: total +10.5 41% · Anderlecht +5.5 52% · Charleroi +4.5 37%  
+Tarjetas 1.7 - 2.4: total +4.5 39% · Anderlecht +2.5 25% · Charleroi +2.5 43%  
+Faltas 10.7 - 12.0: total +22.5 50% · Anderlecht +11.5 39% · Charleroi +11.5 53%  
+Tiros a puerta 5.2 - 3.8: total +9.5 42% · Anderlecht +5.5 42% · Charleroi +4.5 33%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Anderlecht + Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi → prob. 35%, cuota justa 2.90 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Anderlecht + Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi + Menos de 11.5 faltas de Anderlecht → prob. 22%, cuota justa 4.58  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi): cuota Unibet aprox. 2.07 (producto de piernas) · prob. 46% · ventaja -6%  
+
+## Anderlecht vs Charleroi — 13/12 · 13:30
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 12.5 córners** @ **1.22** (Unibet) · prob 77% vs casas 75% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.03)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 73% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Anderlecht ❌✅➖✅✅ | Charleroi ❌✅✅➖➖  
+• H2H: 40 desde 2005: 23V-7E-10D · 2.5 goles/partido · +2.5 en 42%  
+• Bajas: Anderlecht: sin bajas; Charleroi: sin bajas  
+• Favorito de las casas: Anderlecht @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 4.0: total +10.5 41% · Anderlecht +5.5 52% · Charleroi +4.5 37%  
+Tarjetas 1.7 - 2.4: total +4.5 39% · Anderlecht +2.5 25% · Charleroi +2.5 43%  
+Faltas 10.7 - 12.0: total +22.5 50% · Anderlecht +11.5 39% · Charleroi +11.5 53%  
+Tiros a puerta 5.2 - 3.8: total +9.5 42% · Anderlecht +5.5 42% · Charleroi +4.5 33%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Anderlecht + Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi → prob. 35%, cuota justa 2.90 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Anderlecht + Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi + Menos de 11.5 faltas de Anderlecht → prob. 22%, cuota justa 4.58  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi): cuota Unibet aprox. 2.07 (producto de piernas) · prob. 46% · ventaja -6%  
+
+## Bochum vs Heidenheim — 13/12 · 13:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Más de 4.5 córners de Heidenheim** @ **1.82** (Unibet) · prob 51% vs casas 50% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.84 - 1.12)  
+1 46% · X 28% · 2 26%  
+1X 74% · X2 54% · 12 72%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 57%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Bochum ✅✅❌✅✅ | Heidenheim ❌➖❌✅❌  
+• H2H: 18 desde 2014: 9V-5E-4D · 2.7 goles/partido · +2.5 en 50%  
+• Bajas: Bochum: 0 fuera, 2 duda; Heidenheim: 1 fuera, 3 duda (Oualid Mhamdi)  
+• Favorito de las casas: Bochum @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.9: total +10.5 50% · Bochum +5.5 50% · Heidenheim +5.5 37%  
+Tarjetas 2.0 - 2.4: total +4.5 43% · Bochum +2.5 32% · Heidenheim +2.5 42%  
+Faltas 12.1 - 10.3: total +22.5 48% · Bochum +11.5 54% · Heidenheim +11.5 34%  
+Tiros a puerta 6.2 - 4.4: total +10.5 49% · Bochum +5.5 57% · Heidenheim +4.5 45%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Bochum + Menos de 11.5 faltas de Heidenheim + Menos de 5.5 córners de Heidenheim → prob. 29%, cuota justa 3.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Bochum + Menos de 11.5 faltas de Heidenheim + Menos de 5.5 córners de Heidenheim + Más de 2.5 goles + Más de 5.5 tiros a puerta de Bochum → prob. 12%, cuota justa 8.21  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Heidenheim + Más de 2.5 goles): cuota Unibet aprox. 2.16 (producto de piernas) · prob. 36% · ventaja -22%  
+
+## Bochum vs Heidenheim — 13/12 · 13:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 6.5 córners de Heidenheim** @ **1.25** (Unibet) · prob 74% vs casas 73% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.84 - 1.12)  
+1 46% · X 28% · 2 26%  
+1X 74% · X2 54% · 12 72%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 57%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Bochum ✅✅❌✅✅ | Heidenheim ❌➖❌✅❌  
+• H2H: 18 desde 2014: 9V-5E-4D · 2.7 goles/partido · +2.5 en 50%  
+• Bajas: Bochum: 0 fuera, 2 duda; Heidenheim: 1 fuera, 3 duda (Oualid Mhamdi)  
+• Favorito de las casas: Bochum @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.9: total +10.5 50% · Bochum +5.5 50% · Heidenheim +5.5 37%  
+Tarjetas 2.0 - 2.4: total +4.5 43% · Bochum +2.5 32% · Heidenheim +2.5 42%  
+Faltas 12.1 - 10.3: total +22.5 48% · Bochum +11.5 54% · Heidenheim +11.5 34%  
+Tiros a puerta 6.2 - 4.4: total +10.5 49% · Bochum +5.5 57% · Heidenheim +4.5 45%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Bochum + Menos de 11.5 faltas de Heidenheim + Menos de 5.5 córners de Heidenheim → prob. 29%, cuota justa 3.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Bochum + Menos de 11.5 faltas de Heidenheim + Menos de 5.5 córners de Heidenheim + Más de 2.5 goles + Más de 5.5 tiros a puerta de Bochum → prob. 12%, cuota justa 8.21  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Heidenheim + Más de 2.5 goles): cuota Unibet aprox. 2.16 (producto de piernas) · prob. 36% · ventaja -22%  
+
+## Bochum vs Heidenheim — 13/12 · 13:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Más de 9.5 córners** @ **1.57** (Unibet) · prob 60% vs casas 58% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.84 - 1.12)  
+1 46% · X 28% · 2 26%  
+1X 74% · X2 54% · 12 72%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 57%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Bochum ✅✅❌✅✅ | Heidenheim ❌➖❌✅❌  
+• H2H: 18 desde 2014: 9V-5E-4D · 2.7 goles/partido · +2.5 en 50%  
+• Bajas: Bochum: 0 fuera, 2 duda; Heidenheim: 1 fuera, 3 duda (Oualid Mhamdi)  
+• Favorito de las casas: Bochum @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.9: total +10.5 50% · Bochum +5.5 50% · Heidenheim +5.5 37%  
+Tarjetas 2.0 - 2.4: total +4.5 43% · Bochum +2.5 32% · Heidenheim +2.5 42%  
+Faltas 12.1 - 10.3: total +22.5 48% · Bochum +11.5 54% · Heidenheim +11.5 34%  
+Tiros a puerta 6.2 - 4.4: total +10.5 49% · Bochum +5.5 57% · Heidenheim +4.5 45%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Bochum + Menos de 11.5 faltas de Heidenheim + Menos de 5.5 córners de Heidenheim → prob. 29%, cuota justa 3.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Bochum + Menos de 11.5 faltas de Heidenheim + Menos de 5.5 córners de Heidenheim + Más de 2.5 goles + Más de 5.5 tiros a puerta de Bochum → prob. 12%, cuota justa 8.21  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Heidenheim + Más de 2.5 goles): cuota Unibet aprox. 2.16 (producto de piernas) · prob. 36% · ventaja -22%  
+
+## Bochum vs Heidenheim — 13/12 · 13:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 12.5 córners** @ **1.30** (Unibet) · prob 70% vs casas 70% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.84 - 1.12)  
+1 46% · X 28% · 2 26%  
+1X 74% · X2 54% · 12 72%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 57%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Bochum ✅✅❌✅✅ | Heidenheim ❌➖❌✅❌  
+• H2H: 18 desde 2014: 9V-5E-4D · 2.7 goles/partido · +2.5 en 50%  
+• Bajas: Bochum: 0 fuera, 2 duda; Heidenheim: 1 fuera, 3 duda (Oualid Mhamdi)  
+• Favorito de las casas: Bochum @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.9: total +10.5 50% · Bochum +5.5 50% · Heidenheim +5.5 37%  
+Tarjetas 2.0 - 2.4: total +4.5 43% · Bochum +2.5 32% · Heidenheim +2.5 42%  
+Faltas 12.1 - 10.3: total +22.5 48% · Bochum +11.5 54% · Heidenheim +11.5 34%  
+Tiros a puerta 6.2 - 4.4: total +10.5 49% · Bochum +5.5 57% · Heidenheim +4.5 45%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Bochum + Menos de 11.5 faltas de Heidenheim + Menos de 5.5 córners de Heidenheim → prob. 29%, cuota justa 3.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Bochum + Menos de 11.5 faltas de Heidenheim + Menos de 5.5 córners de Heidenheim + Más de 2.5 goles + Más de 5.5 tiros a puerta de Bochum → prob. 12%, cuota justa 8.21  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Heidenheim + Más de 2.5 goles): cuota Unibet aprox. 2.16 (producto de piernas) · prob. 36% · ventaja -22%  
+
+## Bochum vs Heidenheim — 13/12 · 13:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Más de 4.5 córners de Bochum** @ **1.50** (Unibet) · prob 62% vs casas 61% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.84 - 1.12)  
+1 46% · X 28% · 2 26%  
+1X 74% · X2 54% · 12 72%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 57%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Bochum ✅✅❌✅✅ | Heidenheim ❌➖❌✅❌  
+• H2H: 18 desde 2014: 9V-5E-4D · 2.7 goles/partido · +2.5 en 50%  
+• Bajas: Bochum: 0 fuera, 2 duda; Heidenheim: 1 fuera, 3 duda (Oualid Mhamdi)  
+• Favorito de las casas: Bochum @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.9: total +10.5 50% · Bochum +5.5 50% · Heidenheim +5.5 37%  
+Tarjetas 2.0 - 2.4: total +4.5 43% · Bochum +2.5 32% · Heidenheim +2.5 42%  
+Faltas 12.1 - 10.3: total +22.5 48% · Bochum +11.5 54% · Heidenheim +11.5 34%  
+Tiros a puerta 6.2 - 4.4: total +10.5 49% · Bochum +5.5 57% · Heidenheim +4.5 45%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Bochum + Menos de 11.5 faltas de Heidenheim + Menos de 5.5 córners de Heidenheim → prob. 29%, cuota justa 3.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Bochum + Menos de 11.5 faltas de Heidenheim + Menos de 5.5 córners de Heidenheim + Más de 2.5 goles + Más de 5.5 tiros a puerta de Bochum → prob. 12%, cuota justa 8.21  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Heidenheim + Más de 2.5 goles): cuota Unibet aprox. 2.16 (producto de piernas) · prob. 36% · ventaja -22%  
+
+## Bochum vs Heidenheim — 13/12 · 13:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 6.5 córners de Bochum** @ **1.46** (Unibet) · prob 63% vs casas 63% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.84 - 1.12)  
+1 46% · X 28% · 2 26%  
+1X 74% · X2 54% · 12 72%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 57%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Bochum ✅✅❌✅✅ | Heidenheim ❌➖❌✅❌  
+• H2H: 18 desde 2014: 9V-5E-4D · 2.7 goles/partido · +2.5 en 50%  
+• Bajas: Bochum: 0 fuera, 2 duda; Heidenheim: 1 fuera, 3 duda (Oualid Mhamdi)  
+• Favorito de las casas: Bochum @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.9: total +10.5 50% · Bochum +5.5 50% · Heidenheim +5.5 37%  
+Tarjetas 2.0 - 2.4: total +4.5 43% · Bochum +2.5 32% · Heidenheim +2.5 42%  
+Faltas 12.1 - 10.3: total +22.5 48% · Bochum +11.5 54% · Heidenheim +11.5 34%  
+Tiros a puerta 6.2 - 4.4: total +10.5 49% · Bochum +5.5 57% · Heidenheim +4.5 45%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Bochum + Menos de 11.5 faltas de Heidenheim + Menos de 5.5 córners de Heidenheim → prob. 29%, cuota justa 3.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Bochum + Menos de 11.5 faltas de Heidenheim + Menos de 5.5 córners de Heidenheim + Más de 2.5 goles + Más de 5.5 tiros a puerta de Bochum → prob. 12%, cuota justa 8.21  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Heidenheim + Más de 2.5 goles): cuota Unibet aprox. 2.16 (producto de piernas) · prob. 36% · ventaja -22%  
+
+## Greuther Furth vs Wolfsburg — 13/12 · 13:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Más de 9.5 córners** @ **1.46** (Unibet) · prob 64% vs casas 63% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.68)  
+1 22% · X 27% · 2 51%  
+1X 49% · X2 78% · 12 73%  
++1.5 82% · +2.5 61% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Greuther Furth ✅❌❌➖❌ | Wolfsburg ✅❌✅➖❌  
+• H2H: 4 desde 2012: 0V-1E-3D · 2.5 goles/partido · +2.5 en 25%  
+• Bajas: Greuther Furth: 0 fuera, 6 duda; Wolfsburg: 3 fuera, 1 duda (Vini Souza, Aster Vranckx, Kamil Grabara)  
+• Favorito de las casas: Wolfsburg @ 1.90  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 5.6: total +10.5 54% · Greuther Furth +5.5 45% · Wolfsburg +5.5 47%  
+Tarjetas 1.7 - 2.3: total +4.5 37% · Greuther Furth +2.5 24% · Wolfsburg +2.5 41%  
+Faltas 9.9 - 12.6: total +22.5 48% · Greuther Furth +11.5 30% · Wolfsburg +11.5 60%  
+Tiros a puerta 4.4 - 5.5: total +10.5 40% · Greuther Furth +5.5 28% · Wolfsburg +4.5 62%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Greuther Furth + Menos de 5.5 tiros a puerta de Greuther Furth + Menos de 11.5 faltas de Greuther Furth → prob. 39%, cuota justa 2.56 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Greuther Furth + Menos de 5.5 tiros a puerta de Greuther Furth + Menos de 11.5 faltas de Greuther Furth + Más de 2.5 goles → prob. 21%, cuota justa 4.75  
+
+## Greuther Furth vs Wolfsburg — 13/12 · 13:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 12.5 córners** @ **1.38** (Unibet) · prob 67% vs casas 66% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.68)  
+1 22% · X 27% · 2 51%  
+1X 49% · X2 78% · 12 73%  
++1.5 82% · +2.5 61% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Greuther Furth ✅❌❌➖❌ | Wolfsburg ✅❌✅➖❌  
+• H2H: 4 desde 2012: 0V-1E-3D · 2.5 goles/partido · +2.5 en 25%  
+• Bajas: Greuther Furth: 0 fuera, 6 duda; Wolfsburg: 3 fuera, 1 duda (Vini Souza, Aster Vranckx, Kamil Grabara)  
+• Favorito de las casas: Wolfsburg @ 1.90  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 5.6: total +10.5 54% · Greuther Furth +5.5 45% · Wolfsburg +5.5 47%  
+Tarjetas 1.7 - 2.3: total +4.5 37% · Greuther Furth +2.5 24% · Wolfsburg +2.5 41%  
+Faltas 9.9 - 12.6: total +22.5 48% · Greuther Furth +11.5 30% · Wolfsburg +11.5 60%  
+Tiros a puerta 4.4 - 5.5: total +10.5 40% · Greuther Furth +5.5 28% · Wolfsburg +4.5 62%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Greuther Furth + Menos de 5.5 tiros a puerta de Greuther Furth + Menos de 11.5 faltas de Greuther Furth → prob. 39%, cuota justa 2.56 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Greuther Furth + Menos de 5.5 tiros a puerta de Greuther Furth + Menos de 11.5 faltas de Greuther Furth + Más de 2.5 goles → prob. 21%, cuota justa 4.75  
+
+## Greuther Furth vs Wolfsburg — 13/12 · 13:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Más de 4.5 córners de Wolfsburg** @ **1.50** (Unibet) · prob 61% vs casas 61% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.68)  
+1 22% · X 27% · 2 51%  
+1X 49% · X2 78% · 12 73%  
++1.5 82% · +2.5 61% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Greuther Furth ✅❌❌➖❌ | Wolfsburg ✅❌✅➖❌  
+• H2H: 4 desde 2012: 0V-1E-3D · 2.5 goles/partido · +2.5 en 25%  
+• Bajas: Greuther Furth: 0 fuera, 6 duda; Wolfsburg: 3 fuera, 1 duda (Vini Souza, Aster Vranckx, Kamil Grabara)  
+• Favorito de las casas: Wolfsburg @ 1.90  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 5.6: total +10.5 54% · Greuther Furth +5.5 45% · Wolfsburg +5.5 47%  
+Tarjetas 1.7 - 2.3: total +4.5 37% · Greuther Furth +2.5 24% · Wolfsburg +2.5 41%  
+Faltas 9.9 - 12.6: total +22.5 48% · Greuther Furth +11.5 30% · Wolfsburg +11.5 60%  
+Tiros a puerta 4.4 - 5.5: total +10.5 40% · Greuther Furth +5.5 28% · Wolfsburg +4.5 62%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Greuther Furth + Menos de 5.5 tiros a puerta de Greuther Furth + Menos de 11.5 faltas de Greuther Furth → prob. 39%, cuota justa 2.56 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Greuther Furth + Menos de 5.5 tiros a puerta de Greuther Furth + Menos de 11.5 faltas de Greuther Furth + Más de 2.5 goles → prob. 21%, cuota justa 4.75  
+
+## Greuther Furth vs Wolfsburg — 13/12 · 13:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 6.5 córners de Wolfsburg** @ **1.44** (Unibet) · prob 65% vs casas 64% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.68)  
+1 22% · X 27% · 2 51%  
+1X 49% · X2 78% · 12 73%  
++1.5 82% · +2.5 61% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Greuther Furth ✅❌❌➖❌ | Wolfsburg ✅❌✅➖❌  
+• H2H: 4 desde 2012: 0V-1E-3D · 2.5 goles/partido · +2.5 en 25%  
+• Bajas: Greuther Furth: 0 fuera, 6 duda; Wolfsburg: 3 fuera, 1 duda (Vini Souza, Aster Vranckx, Kamil Grabara)  
+• Favorito de las casas: Wolfsburg @ 1.90  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 5.6: total +10.5 54% · Greuther Furth +5.5 45% · Wolfsburg +5.5 47%  
+Tarjetas 1.7 - 2.3: total +4.5 37% · Greuther Furth +2.5 24% · Wolfsburg +2.5 41%  
+Faltas 9.9 - 12.6: total +22.5 48% · Greuther Furth +11.5 30% · Wolfsburg +11.5 60%  
+Tiros a puerta 4.4 - 5.5: total +10.5 40% · Greuther Furth +5.5 28% · Wolfsburg +4.5 62%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Greuther Furth + Menos de 5.5 tiros a puerta de Greuther Furth + Menos de 11.5 faltas de Greuther Furth → prob. 39%, cuota justa 2.56 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Greuther Furth + Menos de 5.5 tiros a puerta de Greuther Furth + Menos de 11.5 faltas de Greuther Furth + Más de 2.5 goles → prob. 21%, cuota justa 4.75  
+
+## Greuther Furth vs Wolfsburg — 13/12 · 13:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Más de 4.5 córners de Greuther Furth** @ **1.64** (Unibet) · prob 58% vs casas 56% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.68)  
+1 22% · X 27% · 2 51%  
+1X 49% · X2 78% · 12 73%  
++1.5 82% · +2.5 61% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Greuther Furth ✅❌❌➖❌ | Wolfsburg ✅❌✅➖❌  
+• H2H: 4 desde 2012: 0V-1E-3D · 2.5 goles/partido · +2.5 en 25%  
+• Bajas: Greuther Furth: 0 fuera, 6 duda; Wolfsburg: 3 fuera, 1 duda (Vini Souza, Aster Vranckx, Kamil Grabara)  
+• Favorito de las casas: Wolfsburg @ 1.90  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 5.6: total +10.5 54% · Greuther Furth +5.5 45% · Wolfsburg +5.5 47%  
+Tarjetas 1.7 - 2.3: total +4.5 37% · Greuther Furth +2.5 24% · Wolfsburg +2.5 41%  
+Faltas 9.9 - 12.6: total +22.5 48% · Greuther Furth +11.5 30% · Wolfsburg +11.5 60%  
+Tiros a puerta 4.4 - 5.5: total +10.5 40% · Greuther Furth +5.5 28% · Wolfsburg +4.5 62%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Greuther Furth + Menos de 5.5 tiros a puerta de Greuther Furth + Menos de 11.5 faltas de Greuther Furth → prob. 39%, cuota justa 2.56 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Greuther Furth + Menos de 5.5 tiros a puerta de Greuther Furth + Menos de 11.5 faltas de Greuther Furth + Más de 2.5 goles → prob. 21%, cuota justa 4.75  
+
+## Greuther Furth vs Wolfsburg — 13/12 · 13:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 6.5 córners de Greuther Furth** @ **1.35** (Unibet) · prob 68% vs casas 68% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.68)  
+1 22% · X 27% · 2 51%  
+1X 49% · X2 78% · 12 73%  
++1.5 82% · +2.5 61% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Greuther Furth ✅❌❌➖❌ | Wolfsburg ✅❌✅➖❌  
+• H2H: 4 desde 2012: 0V-1E-3D · 2.5 goles/partido · +2.5 en 25%  
+• Bajas: Greuther Furth: 0 fuera, 6 duda; Wolfsburg: 3 fuera, 1 duda (Vini Souza, Aster Vranckx, Kamil Grabara)  
+• Favorito de las casas: Wolfsburg @ 1.90  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 5.6: total +10.5 54% · Greuther Furth +5.5 45% · Wolfsburg +5.5 47%  
+Tarjetas 1.7 - 2.3: total +4.5 37% · Greuther Furth +2.5 24% · Wolfsburg +2.5 41%  
+Faltas 9.9 - 12.6: total +22.5 48% · Greuther Furth +11.5 30% · Wolfsburg +11.5 60%  
+Tiros a puerta 4.4 - 5.5: total +10.5 40% · Greuther Furth +5.5 28% · Wolfsburg +4.5 62%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Greuther Furth + Menos de 5.5 tiros a puerta de Greuther Furth + Menos de 11.5 faltas de Greuther Furth → prob. 39%, cuota justa 2.56 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Greuther Furth + Menos de 5.5 tiros a puerta de Greuther Furth + Menos de 11.5 faltas de Greuther Furth + Más de 2.5 goles → prob. 21%, cuota justa 4.75  
+
+## Osnabruck vs St Pauli — 13/12 · 13:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Más de 4.5 córners de St Pauli** @ **1.52** (Unibet) · prob 61% vs casas 60% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.13 - 1.51)  
+1 22% · X 28% · 2 50%  
+1X 50% · X2 78% · 12 72%  
++1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Osnabruck ❌❌➖❌❌ | St Pauli ❌❌✅❌✅  
+• H2H: 10 desde 2007: 2V-4E-4D · 3.1 goles/partido · +2.5 en 70%  
+• Bajas: Osnabruck: 0 fuera, 2 duda; St Pauli: 1 fuera, 0 duda (Joel Chima Fujita)  
+• Favorito de las casas: St Pauli @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 5.7: total +10.5 49% · Osnabruck +5.5 37% · St Pauli +5.5 49%  
+Tarjetas 2.1 - 2.4: total +4.5 46% · Osnabruck +2.5 34% · St Pauli +2.5 44%  
+Faltas 10.9 - 11.5: total +22.5 47% · Osnabruck +11.5 41% · St Pauli +11.5 47%  
+Tiros a puerta 4.8 - 5.3: total +10.5 42% · Osnabruck +5.5 35% · St Pauli +4.5 58%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Osnabruck + Menos de 5.5 tiros a puerta de Osnabruck + Menos de 5.5 córners de Osnabruck → prob. 29%, cuota justa 3.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Osnabruck + Menos de 5.5 tiros a puerta de Osnabruck + Menos de 5.5 córners de Osnabruck + Menos de 11.5 faltas de Osnabruck → prob. 18%, cuota justa 5.68  
+
+## Osnabruck vs St Pauli — 13/12 · 13:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 6.5 córners de St Pauli** @ **1.44** (Unibet) · prob 64% vs casas 64% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.13 - 1.51)  
+1 22% · X 28% · 2 50%  
+1X 50% · X2 78% · 12 72%  
++1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Osnabruck ❌❌➖❌❌ | St Pauli ❌❌✅❌✅  
+• H2H: 10 desde 2007: 2V-4E-4D · 3.1 goles/partido · +2.5 en 70%  
+• Bajas: Osnabruck: 0 fuera, 2 duda; St Pauli: 1 fuera, 0 duda (Joel Chima Fujita)  
+• Favorito de las casas: St Pauli @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 5.7: total +10.5 49% · Osnabruck +5.5 37% · St Pauli +5.5 49%  
+Tarjetas 2.1 - 2.4: total +4.5 46% · Osnabruck +2.5 34% · St Pauli +2.5 44%  
+Faltas 10.9 - 11.5: total +22.5 47% · Osnabruck +11.5 41% · St Pauli +11.5 47%  
+Tiros a puerta 4.8 - 5.3: total +10.5 42% · Osnabruck +5.5 35% · St Pauli +4.5 58%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Osnabruck + Menos de 5.5 tiros a puerta de Osnabruck + Menos de 5.5 córners de Osnabruck → prob. 29%, cuota justa 3.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Osnabruck + Menos de 5.5 tiros a puerta de Osnabruck + Menos de 5.5 córners de Osnabruck + Menos de 11.5 faltas de Osnabruck → prob. 18%, cuota justa 5.68  
+
+## Osnabruck vs St Pauli — 13/12 · 13:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Más de 9.5 córners** @ **1.64** (Unibet) · prob 58% vs casas 56% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.13 - 1.51)  
+1 22% · X 28% · 2 50%  
+1X 50% · X2 78% · 12 72%  
++1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Osnabruck ❌❌➖❌❌ | St Pauli ❌❌✅❌✅  
+• H2H: 10 desde 2007: 2V-4E-4D · 3.1 goles/partido · +2.5 en 70%  
+• Bajas: Osnabruck: 0 fuera, 2 duda; St Pauli: 1 fuera, 0 duda (Joel Chima Fujita)  
+• Favorito de las casas: St Pauli @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 5.7: total +10.5 49% · Osnabruck +5.5 37% · St Pauli +5.5 49%  
+Tarjetas 2.1 - 2.4: total +4.5 46% · Osnabruck +2.5 34% · St Pauli +2.5 44%  
+Faltas 10.9 - 11.5: total +22.5 47% · Osnabruck +11.5 41% · St Pauli +11.5 47%  
+Tiros a puerta 4.8 - 5.3: total +10.5 42% · Osnabruck +5.5 35% · St Pauli +4.5 58%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Osnabruck + Menos de 5.5 tiros a puerta de Osnabruck + Menos de 5.5 córners de Osnabruck → prob. 29%, cuota justa 3.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Osnabruck + Menos de 5.5 tiros a puerta de Osnabruck + Menos de 5.5 córners de Osnabruck + Menos de 11.5 faltas de Osnabruck → prob. 18%, cuota justa 5.68  
+
+## Osnabruck vs St Pauli — 13/12 · 13:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 11.5 córners** @ **1.44** (Unibet) · prob 63% vs casas 64% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.13 - 1.51)  
+1 22% · X 28% · 2 50%  
+1X 50% · X2 78% · 12 72%  
++1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Osnabruck ❌❌➖❌❌ | St Pauli ❌❌✅❌✅  
+• H2H: 10 desde 2007: 2V-4E-4D · 3.1 goles/partido · +2.5 en 70%  
+• Bajas: Osnabruck: 0 fuera, 2 duda; St Pauli: 1 fuera, 0 duda (Joel Chima Fujita)  
+• Favorito de las casas: St Pauli @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 5.7: total +10.5 49% · Osnabruck +5.5 37% · St Pauli +5.5 49%  
+Tarjetas 2.1 - 2.4: total +4.5 46% · Osnabruck +2.5 34% · St Pauli +2.5 44%  
+Faltas 10.9 - 11.5: total +22.5 47% · Osnabruck +11.5 41% · St Pauli +11.5 47%  
+Tiros a puerta 4.8 - 5.3: total +10.5 42% · Osnabruck +5.5 35% · St Pauli +4.5 58%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Osnabruck + Menos de 5.5 tiros a puerta de Osnabruck + Menos de 5.5 córners de Osnabruck → prob. 29%, cuota justa 3.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Osnabruck + Menos de 5.5 tiros a puerta de Osnabruck + Menos de 5.5 córners de Osnabruck + Menos de 11.5 faltas de Osnabruck → prob. 18%, cuota justa 5.68  
+
+## Osnabruck vs St Pauli — 13/12 · 13:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Más de 4.5 córners de Osnabruck** @ **1.94** (Unibet) · prob 49% vs casas 47% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.13 - 1.51)  
+1 22% · X 28% · 2 50%  
+1X 50% · X2 78% · 12 72%  
++1.5 75% · +2.5 49% · +3.5 27% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
+🔎 **Claves**  
+• Forma: Osnabruck ❌❌➖❌❌ | St Pauli ❌❌✅❌✅  
+• H2H: 10 desde 2007: 2V-4E-4D · 3.1 goles/partido · +2.5 en 70%  
+• Bajas: Osnabruck: 0 fuera, 2 duda; St Pauli: 1 fuera, 0 duda (Joel Chima Fujita)  
+• Favorito de las casas: St Pauli @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 5.7: total +10.5 49% · Osnabruck +5.5 37% · St Pauli +5.5 49%  
+Tarjetas 2.1 - 2.4: total +4.5 46% · Osnabruck +2.5 34% · St Pauli +2.5 44%  
+Faltas 10.9 - 11.5: total +22.5 47% · Osnabruck +11.5 41% · St Pauli +11.5 47%  
+Tiros a puerta 4.8 - 5.3: total +10.5 42% · Osnabruck +5.5 35% · St Pauli +4.5 58%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Osnabruck + Menos de 5.5 tiros a puerta de Osnabruck + Menos de 5.5 córners de Osnabruck → prob. 29%, cuota justa 3.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Osnabruck + Menos de 5.5 tiros a puerta de Osnabruck + Menos de 5.5 córners de Osnabruck + Menos de 11.5 faltas de Osnabruck → prob. 18%, cuota justa 5.68  
+
+## Osnabruck vs St Pauli — 13/12 · 13:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 5.5 córners de Osnabruck** @ **1.40** (Unibet) · prob 64% vs casas 65% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.13 - 1.51)  
 1 22% · X 28% · 2 50%  
