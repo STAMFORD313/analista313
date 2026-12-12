@@ -2302,20 +2302,21 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1641979949,2026-12-12 10:30:00+00:00,Dota 2 - EPL Masters Play-In,Lynx,Legends,moneyline,,1.2198,3.94,,,,2026-12-12 10:21:52.754888+00:00
 1641979949,2026-12-12 10:30:00+00:00,Dota 2 - EPL Masters Play-In,Lynx,Legends,spread,-1.5,1.8547,1.9346,,,,2026-12-12 10:21:52.754888+00:00
 1641979949,2026-12-12 10:30:00+00:00,Dota 2 - EPL Masters Play-In,Lynx,Legends,total,2.5,,,,2.28,1.5988,2026-12-12 10:21:52.754888+00:00
-1642004241,2026-12-12 14:30:00+00:00,Dota 2 - DreamLeague,Yandex,Liquid,moneyline,,1.5102,2.64,,,,2026-12-12 11:21:47.621896+00:00
-1642004241,2026-12-12 14:30:00+00:00,Dota 2 - DreamLeague,Yandex,Liquid,spread,-1.5,2.62,1.5155,,,,2026-12-12 11:21:47.621896+00:00
-1642004241,2026-12-12 14:30:00+00:00,Dota 2 - DreamLeague,Yandex,Liquid,total,2.5,,,,1.9709,1.8065,2026-12-12 11:21:47.621896+00:00
-1642065164,2026-12-12 12:00:00+00:00,CS2 - PGL Major Singapore,1W,FURIA,moneyline,,4.75,1.2105,,,,2026-12-12 11:21:47.621896+00:00
-1642065164,2026-12-12 12:00:00+00:00,CS2 - PGL Major Singapore,1W,FURIA,spread,1.5,2.05,1.813,,,,2026-12-12 11:21:47.621896+00:00
-1642065164,2026-12-12 12:00:00+00:00,CS2 - PGL Major Singapore,1W,FURIA,total,2.5,,,,2.52,1.5587,2026-12-12 11:21:47.621896+00:00
-1642100912,2026-12-12 20:30:00+00:00,Call of Duty - Kick Off Classic,M80 Boston,FaZe Vegas,moneyline,,3.36,1.2667,,,,2026-12-12 11:21:47.621896+00:00
-1642070201,2026-12-12 18:15:00+00:00,Rocket League - Club Championship Kick Off,Twisted Minds,Heretics,moneyline,,1.2222,3.67,,,,2026-12-12 11:21:47.621896+00:00
-1642095620,2026-12-12 19:00:00+00:00,Call of Duty - Kick Off Classic,Paris Gentle Mates,Los Angeles Thieves,moneyline,,1.5495,2.34,,,,2026-12-12 11:21:47.621896+00:00
-1642029307,2026-12-12 16:15:00+00:00,Rocket League - Club Championship Kick Off,Falcons,Gen.G Mobil1 Racing,moneyline,,1.2,3.87,,,,2026-12-12 11:21:47.621896+00:00
 1642065219,2026-12-12 11:30:00+00:00,Dota 2 - DreamLeague,1W,Spirit,moneyline,,2.13,1.7519,,,,2026-12-12 11:21:47.621896+00:00
 1642065219,2026-12-12 11:30:00+00:00,Dota 2 - DreamLeague,1W,Spirit,spread,1.5,1.369,3.18,,,,2026-12-12 11:21:47.621896+00:00
 1642065219,2026-12-12 11:30:00+00:00,Dota 2 - DreamLeague,1W,Spirit,total,2.5,,,,1.9091,1.8621,2026-12-12 11:21:47.621896+00:00
-1642029306,2026-12-12 15:00:00+00:00,Rocket League - Club Championship Kick Off,FURIA,Gentle Mates,moneyline,,4.27,1.1626,,,,2026-12-12 11:21:47.621896+00:00
-1642100939,2026-12-12 23:00:00+00:00,Valorant - Red Bull Home Ground,G2,ZETA DIVISION,moneyline,,1.5814,2.47,,,,2026-12-12 11:21:47.621896+00:00
-1642070200,2026-12-12 19:30:00+00:00,Rocket League - Club Championship Kick Off,Vitality,Ninjas in Pyjamas,moneyline,,1.2632,3.38,,,,2026-12-12 11:21:47.621896+00:00
-1642110773,2026-12-12 22:00:00+00:00,Valorant - Red Bull Home Ground,LOUD,ENVY,moneyline,,1.565,2.5,,,,2026-12-12 11:21:47.621896+00:00
+1642004241,2026-12-12 14:30:00+00:00,Dota 2 - DreamLeague,Yandex,Liquid,moneyline,,1.5102,2.64,,,,2026-12-12 11:51:20.252993+00:00
+1642004241,2026-12-12 14:30:00+00:00,Dota 2 - DreamLeague,Yandex,Liquid,spread,-1.5,2.62,1.5155,,,,2026-12-12 11:51:20.252993+00:00
+1642004241,2026-12-12 14:30:00+00:00,Dota 2 - DreamLeague,Yandex,Liquid,total,2.5,,,,1.9709,1.8065,2026-12-12 11:51:20.252993+00:00
+1642095620,2026-12-12 19:00:00+00:00,Call of Duty - Kick Off Classic,Paris Gentle Mates,Los Angeles Thieves,moneyline,,1.5495,2.34,,,,2026-12-12 11:51:20.252993+00:00
+1642070200,2026-12-12 19:30:00+00:00,Rocket League - Club Championship Kick Off,Vitality,Ninjas in Pyjamas,moneyline,,1.2632,3.38,,,,2026-12-12 11:51:20.252993+00:00
+1642100912,2026-12-12 20:30:00+00:00,Call of Duty - Kick Off Classic,M80 Boston,FaZe Vegas,moneyline,,3.36,1.2667,,,,2026-12-12 11:51:20.252993+00:00
+1642029307,2026-12-12 16:15:00+00:00,Rocket League - Club Championship Kick Off,Falcons,Gen.G Mobil1 Racing,moneyline,,1.2,3.87,,,,2026-12-12 11:51:20.252993+00:00
+1642100939,2026-12-12 23:00:00+00:00,Valorant - Red Bull Home Ground,G2,ZETA DIVISION,moneyline,,1.5814,2.47,,,,2026-12-12 11:51:20.252993+00:00
+1642070201,2026-12-12 18:15:00+00:00,Rocket League - Club Championship Kick Off,Twisted Minds,Heretics,moneyline,,1.2222,3.67,,,,2026-12-12 11:51:20.252993+00:00
+1642065164,2026-12-12 12:00:00+00:00,CS2 - PGL Major Singapore,1W,FURIA,moneyline,,4.75,1.2101,,,,2026-12-12 11:51:20.252993+00:00
+1642065164,2026-12-12 12:00:00+00:00,CS2 - PGL Major Singapore,1W,FURIA,spread,1.5,2.04,1.8197,,,,2026-12-12 11:51:20.252993+00:00
+1642065164,2026-12-12 12:00:00+00:00,CS2 - PGL Major Singapore,1W,FURIA,total,2.5,,,,2.5,1.565,2026-12-12 11:51:20.252993+00:00
+1642110779,2026-12-15 11:45:00+00:00,CS2 - DraculaN,Luminosity,Monte,moneyline,,1.5376,2.58,,,,2026-12-12 11:51:20.252993+00:00
+1642110773,2026-12-12 22:00:00+00:00,Valorant - Red Bull Home Ground,LOUD,ENVY,moneyline,,1.565,2.5,,,,2026-12-12 11:51:20.252993+00:00
+1642029306,2026-12-12 15:00:00+00:00,Rocket League - Club Championship Kick Off,FURIA,Gentle Mates,moneyline,,4.27,1.1626,,,,2026-12-12 11:51:20.252993+00:00
