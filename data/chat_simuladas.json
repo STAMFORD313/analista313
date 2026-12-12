@@ -5951,7 +5951,9 @@
     "away": "Brentford",
     "txt": "Menos de 3.5 tarjetas",
     "odds": 2.6,
-    "p": 0.40410410780245787
+    "p": 0.40410410780245787,
+    "ok": false,
+    "por": "hubo 4 tarjetas"
    },
    {
     "code": "ARG",
@@ -5977,9 +5979,9 @@
   "odds": 19.62,
   "p": 0.06791336349768745,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261212144507433660",
