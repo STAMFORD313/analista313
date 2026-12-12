@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 13/12/2026 00:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## New England Revolution vs Charlotte — 13/12 · 00:30
-
-👀 candidata · 🇺🇸 MLS · **Empate** @ **3.70** (Bet365) · prob 26% vs casas 26% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.62 - 1.35)  
-1 40% · X 27% · 2 33%  
-1X 67% · X2 60% · 12 73%  
-+1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 60%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
-🔎 **Claves**  
-• Forma: New England Revolution ❌✅❌✅✅ | Charlotte ✅➖✅✅✅  
-• H2H: 10 desde 2022: 6V-0E-4D · 2.2 goles/partido · +2.5 en 50%  
-• Bajas: New England Revolution: sin bajas; Charlotte: sin bajas  
-• Favorito de las casas: New England Revolution @ 2.05  
+Actualizado 13/12/2026 00:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Vancouver Whitecaps vs St. Louis City — 13/12 · 03:00
 
