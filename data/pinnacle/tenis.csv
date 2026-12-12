@@ -10724,18 +10724,24 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1642113909,2026-12-12 21:00:00+00:00,ITF Men Hamilton - SF,Cody Atkinson,Jacob Bradshaw,moneyline,,4.73,1.1965,,,,2026-12-12 20:55:13.080977+00:00
 1642113909,2026-12-12 21:00:00+00:00,ITF Men Hamilton - SF,Cody Atkinson,Jacob Bradshaw,spread,1.5,2.44,1.5682,,,,2026-12-12 20:55:13.080977+00:00
 1642113909,2026-12-12 21:00:00+00:00,ITF Men Hamilton - SF,Cody Atkinson,Jacob Bradshaw,total,2.5,,,,3.31,1.3413,2026-12-12 20:55:13.080977+00:00
-1642122778,2026-12-13 08:00:00+00:00,ATP Challenger Monastir - Final,Felix Balshaw,Roberto Carballes Baena,moneyline,,1.578,2.47,,,,2026-12-12 21:25:00.627447+00:00
-1642122778,2026-12-13 08:00:00+00:00,ATP Challenger Monastir - Final,Felix Balshaw,Roberto Carballes Baena,spread,-1.5,2.38,1.6173,,,,2026-12-12 21:25:00.627447+00:00
-1642122778,2026-12-13 08:00:00+00:00,ATP Challenger Monastir - Final,Felix Balshaw,Roberto Carballes Baena,total,2.5,,,,2.54,1.5525,2026-12-12 21:25:00.627447+00:00
-1642113893,2026-12-13 04:00:00+00:00,ATP Challenger Nonthaburi - Final,Matthew Dellavedova,Max Purcell,moneyline,,3.63,1.3096,,,,2026-12-12 21:25:00.627447+00:00
-1642113893,2026-12-13 04:00:00+00:00,ATP Challenger Nonthaburi - Final,Matthew Dellavedova,Max Purcell,spread,1.5,2.01,1.8475,,,,2026-12-12 21:25:00.627447+00:00
-1642113893,2026-12-13 04:00:00+00:00,ATP Challenger Nonthaburi - Final,Matthew Dellavedova,Max Purcell,total,2.5,,,,2.83,1.4587,2026-12-12 21:25:00.627447+00:00
-1642113914,2026-12-13 07:00:00+00:00,ITF Men Islamabad - Final,Edoardo Cherie Ligniere,Mohammad Alkotop,moneyline,,1.4367,2.7,,,,2026-12-12 21:25:00.627447+00:00
-1642113914,2026-12-13 07:00:00+00:00,ITF Men Islamabad - Final,Edoardo Cherie Ligniere,Mohammad Alkotop,spread,-1.5,1.9174,1.8403,,,,2026-12-12 21:25:00.627447+00:00
-1642113914,2026-12-13 07:00:00+00:00,ITF Men Islamabad - Final,Edoardo Cherie Ligniere,Mohammad Alkotop,total,2.5,,,,2.97,1.3704,2026-12-12 21:25:00.627447+00:00
-1642149167,2026-12-13 08:00:00+00:00,ATP Challenger Copenhagen - Final,Arthur Cazaux,Johannus Monday,moneyline,,1.1471,5.89,,,,2026-12-12 21:25:00.627447+00:00
-1642149167,2026-12-13 08:00:00+00:00,ATP Challenger Copenhagen - Final,Arthur Cazaux,Johannus Monday,spread,-1.5,1.4854,2.74,,,,2026-12-12 21:25:00.627447+00:00
-1642149167,2026-12-13 08:00:00+00:00,ATP Challenger Copenhagen - Final,Arthur Cazaux,Johannus Monday,total,2.5,,,,3.4,1.3425,2026-12-12 21:25:00.627447+00:00
-1642110808,2026-12-13 04:00:00+00:00,ITF Men Singapore - Final,Chan-Yeong Oh,Kosuke Ogura,moneyline,,2.15,1.6667,,,,2026-12-12 21:25:00.627447+00:00
-1642110808,2026-12-13 04:00:00+00:00,ITF Men Singapore - Final,Chan-Yeong Oh,Kosuke Ogura,spread,1.5,1.5025,2.5,,,,2026-12-12 21:25:00.627447+00:00
-1642110808,2026-12-13 04:00:00+00:00,ITF Men Singapore - Final,Chan-Yeong Oh,Kosuke Ogura,total,2.5,,,,2.47,1.5155,2026-12-12 21:25:00.627447+00:00
+1642122778,2026-12-13 08:00:00+00:00,ATP Challenger Monastir - Final,Felix Balshaw,Roberto Carballes Baena,moneyline,,1.6944,2.23,,,,2026-12-12 21:55:18.761847+00:00
+1642122778,2026-12-13 08:00:00+00:00,ATP Challenger Monastir - Final,Felix Balshaw,Roberto Carballes Baena,spread,-1.5,2.53,1.5525,,,,2026-12-12 21:55:18.761847+00:00
+1642122778,2026-12-13 08:00:00+00:00,ATP Challenger Monastir - Final,Felix Balshaw,Roberto Carballes Baena,total,2.5,,,,2.56,1.5435,2026-12-12 21:55:18.761847+00:00
+1642113914,2026-12-13 07:00:00+00:00,ITF Men Islamabad - Final,Edoardo Cherie Ligniere,Mohammad Alkotop,moneyline,,1.4367,2.7,,,,2026-12-12 21:55:18.761847+00:00
+1642113914,2026-12-13 07:00:00+00:00,ITF Men Islamabad - Final,Edoardo Cherie Ligniere,Mohammad Alkotop,spread,-1.5,1.9174,1.8403,,,,2026-12-12 21:55:18.761847+00:00
+1642113914,2026-12-13 07:00:00+00:00,ITF Men Islamabad - Final,Edoardo Cherie Ligniere,Mohammad Alkotop,total,2.5,,,,2.97,1.3704,2026-12-12 21:55:18.761847+00:00
+1642110808,2026-12-13 04:00:00+00:00,ITF Men Singapore - Final,Chan-Yeong Oh,Kosuke Ogura,moneyline,,2.15,1.6667,,,,2026-12-12 21:55:18.761847+00:00
+1642110808,2026-12-13 04:00:00+00:00,ITF Men Singapore - Final,Chan-Yeong Oh,Kosuke Ogura,spread,1.5,1.5025,2.5,,,,2026-12-12 21:55:18.761847+00:00
+1642110808,2026-12-13 04:00:00+00:00,ITF Men Singapore - Final,Chan-Yeong Oh,Kosuke Ogura,total,2.5,,,,2.47,1.5155,2026-12-12 21:55:18.761847+00:00
+1642159172,2026-12-13 13:00:00+00:00,ATP Challenger Rio de Janeiro - Final,Oriol Roca Batalla,Gonzalo Villanueva,moneyline,,1.5155,2.64,,,,2026-12-12 21:55:18.761847+00:00
+1642159172,2026-12-13 13:00:00+00:00,ATP Challenger Rio de Janeiro - Final,Oriol Roca Batalla,Gonzalo Villanueva,spread,-1.5,2.21,1.7092,,,,2026-12-12 21:55:18.761847+00:00
+1642159172,2026-12-13 13:00:00+00:00,ATP Challenger Rio de Janeiro - Final,Oriol Roca Batalla,Gonzalo Villanueva,total,2.5,,,,2.59,1.5348,2026-12-12 21:55:18.761847+00:00
+1642170332,2026-12-13 19:00:00+00:00,ITF Men San Diego - Final,Manvydas Balciunas,Olaf Pieczkowski,moneyline,,2.12,1.6849,,,,2026-12-12 21:55:18.761847+00:00
+1642170332,2026-12-13 19:00:00+00:00,ITF Men San Diego - Final,Manvydas Balciunas,Olaf Pieczkowski,spread,1.5,1.4762,2.58,,,,2026-12-12 21:55:18.761847+00:00
+1642170332,2026-12-13 19:00:00+00:00,ITF Men San Diego - Final,Manvydas Balciunas,Olaf Pieczkowski,total,2.5,,,,2.43,1.5291,2026-12-12 21:55:18.761847+00:00
+1642113893,2026-12-13 04:00:00+00:00,ATP Challenger Nonthaburi - Final,Matthew Dellavedova,Max Purcell,moneyline,,3.63,1.3096,,,,2026-12-12 21:55:18.761847+00:00
+1642113893,2026-12-13 04:00:00+00:00,ATP Challenger Nonthaburi - Final,Matthew Dellavedova,Max Purcell,spread,1.5,2.01,1.8475,,,,2026-12-12 21:55:18.761847+00:00
+1642113893,2026-12-13 04:00:00+00:00,ATP Challenger Nonthaburi - Final,Matthew Dellavedova,Max Purcell,total,2.5,,,,2.83,1.4587,2026-12-12 21:55:18.761847+00:00
+1642149167,2026-12-13 08:00:00+00:00,ATP Challenger Copenhagen - Final,Arthur Cazaux,Johannus Monday,moneyline,,1.161,5.53,,,,2026-12-12 21:55:18.761847+00:00
+1642149167,2026-12-13 08:00:00+00:00,ATP Challenger Copenhagen - Final,Arthur Cazaux,Johannus Monday,spread,-1.5,1.5181,2.63,,,,2026-12-12 21:55:18.761847+00:00
+1642149167,2026-12-13 08:00:00+00:00,ATP Challenger Copenhagen - Final,Arthur Cazaux,Johannus Monday,total,2.5,,,,3.29,1.361,2026-12-12 21:55:18.761847+00:00
