@@ -1160,9 +1160,6 @@
   "wta|2026-12-14|Samira De Stefano|Ekaterine Gorgodze",
   "wta|2026-12-14|Amandine Monnot|Jessika Ponchet",
   "atp|2026-12-13|Martin Landaluce|Darwin Blanch",
-  "fc|2416220",
-  "fc|2415610",
-  "fc|2416221",
   "fc|2415611",
   "fc|2415615",
   "fc|2415616",
@@ -2162,7 +2159,10 @@
   "fc|2427025",
   "fc|2427030",
   "fc|2428090",
-  "fc|2427029"
+  "fc|2427029",
+  "fc|2427036",
+  "fc|2427959",
+  "fc|2427958"
  ],
  "signals": [
   {
@@ -3493,81 +3493,6 @@
   },
   {
    "market": "A",
-   "pick": "Solya",
-   "odds": 2.28,
-   "book": "Unibet",
-   "implied": 0.384,
-   "edge": 0.275,
-   "sin_stake": true,
-   "p": 0.559,
-   "key": "fc|2422248",
-   "match": "zaha vs Solya",
-   "start": "2026-12-09T23:12:00+00:00",
-   "league": "🎮⚽ FC 27 · Argentina Super League 2x6",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle zaha vs Solya (Argentina Super League 2x6): goles esperados 4.21-4.97, 1X2 30%/14%/56%. Sin cuotas de casa.",
-   "captured": "2026-12-09T23:01",
-   "version": "81be3f8",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "4-6",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "hotShot",
-   "odds": 2.43,
-   "book": "Unibet",
-   "implied": 0.357,
-   "edge": 0.117,
-   "sin_stake": true,
-   "p": 0.46,
-   "key": "fc|2424751",
-   "match": "hotShot vs RossFCDK",
-   "start": "2026-12-09T23:20:00+00:00",
-   "league": "🎮⚽ FC 27 · World Cup A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle hotShot vs RossFCDK (World Cup A): goles esperados 2.46-2.25, 1X2 46%/22%/32%. Sin cuotas de casa.",
-   "captured": "2026-12-09T23:01",
-   "version": "81be3f8",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "1-1",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "Ganger_29",
-   "odds": 2.33,
-   "book": "Unibet",
-   "implied": 0.374,
-   "edge": 0.071,
-   "sin_stake": true,
-   "p": 0.46,
-   "key": "fc|2422670",
-   "match": "w1nkos vs Ganger_29",
-   "start": "2026-12-09T23:14:00+00:00",
-   "league": "🎮⚽ FC 27 · Premier League",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle w1nkos vs Ganger_29 (Premier League): goles esperados 3.21-3.20, 1X2 35%/19%/46%. Sin cuotas de casa.",
-   "captured": "2026-12-09T23:01",
-   "version": "81be3f8",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "3-6",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
    "pick": "RossFCDK",
    "odds": 4.1,
    "book": "Unibet",
@@ -3711,7 +3636,11 @@
    "version": "57f4485",
    "bajas": "Army Black Knights: sin bajas; Navy Midshipmen: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "27-24",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -3732,7 +3661,11 @@
    "version": "57f4485",
    "bajas": "Army Black Knights: sin bajas; Navy Midshipmen: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "27-24",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -3752,7 +3685,11 @@
    "version": "57f4485",
    "bajas": "Army Black Knights: sin bajas; Navy Midshipmen: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "27-24",
+   "close_p": 0.3951,
+   "logged": true
   },
   {
    "market": "A",
@@ -41438,7 +41375,11 @@
    "version": "a0f9373",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "1-4",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -41635,7 +41576,11 @@
    "captured": "2026-12-12T22:58",
    "version": "2824d0a",
    "bajas": "",
-   "considered": true
+   "considered": true,
+   "score": "2-5",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -41651,26 +41596,16 @@
    "start": "2026-12-12T23:05:00+00:00",
    "league": "🎮⚽ FC 27 · Serie A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 101.560 partidos)",
-    "Goles esperados: mixes 2.09 · Shadow 3.54",
-    "Ganador: mixes 16% · empate 16% · Shadow 68%",
-    "Total: más de 5.5 goles 49% · menos 51%",
-    "Hándicap Shadow: −1.5 48% · −2.5 32%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: mixes ➖❌❌✅➖ | Shadow ❌✅✅❌➖",
-    "• Partidos: mixes 487 | Shadow 232",
-    "• Liga: Serie A",
-    "• Unibet: 1 3.10 · X 5.50 · 2 1.58 (sin margen 28%/16%/56%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.58 (+7%) · Paf España 1.58 (+7%)"
-   ],
    "context": "EA FC Esoccer Battle mixes vs Shadow (Serie A): goles esperados 2.09-3.54, 1X2 16%/16%/68%. Sin cuotas de casa.",
    "captured": "2026-12-12T22:58",
    "version": "2824d0a",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-4",
+   "result": true,
+   "close_p": null,
+   "logged": true
   }
  ],
  "bank": {
@@ -60198,8 +60133,8 @@
   }
  },
  "combo_sent": "2026-12-12T20:28:26.577794+00:00",
- "fc_sim_sent": "2026-12-12T17:26:49.113806+00:00",
- "fc_sim_n": 5921,
+ "fc_sim_sent": "2026-12-12T23:27:14.895029+00:00",
+ "fc_sim_n": 5960,
  "kambi_ok": [
   "I2|2026-12-09|Verona|Avellino",
   "I2|2026-12-09|Arezzo|Cesena",
@@ -60337,7 +60272,7 @@
   "SP2|2026-12-13|Valladolid|Tenerife",
   "P1|2026-12-13|Porto|Estrela"
  ],
- "paper_sent": "2026-12-11T23:19:22.199449+00:00",
+ "paper_sent": "2026-12-12T23:27:16.812063+00:00",
  "sgp_res_n": 1903,
  "nba_props_ok": [
   "nba|2026-11-05|Detroit Pistons|Philadelphia 76ers",
