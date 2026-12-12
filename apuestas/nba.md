@@ -1,6 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 12/12/2026 17:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 12/12/2026 17:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Villanova Wildcats vs Wisconsin Badgers — 12/12 · 18:00
 

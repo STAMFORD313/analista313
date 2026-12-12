@@ -1,199 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 12/12/2026 17:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Motor Lublin vs Widzew Lodz — 12/12 · 17:30
-
-👀 candidata · 🇵🇱 Ekstraklasa · **Gana Widzew Lodz** @ **3.25** (Bet365) · prob 28% vs casas 28% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.52 - 1.34)  
-1 43% · X 27% · 2 30%  
-1X 70% · X2 57% · 12 73%  
-+1.5 79% · +2.5 55% · +3.5 32% · Ambos marcan 58%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Motor Lublin ✅✅❌➖➖ | Widzew Lodz ❌✅❌✅❌  
-• H2H: 5 desde 2024: 2V-1E-2D · 3.8 goles/partido · +2.5 en 80%  
-• Bajas: Motor Lublin: sin bajas; Widzew Lodz: sin bajas  
-• Favorito de las casas: Motor Lublin @ 1.95  
-
-## Levadeiakos vs Asteras Tripolis — 12/12 · 17:30
-
-👀 candidata · 🇬🇷 Super League · **Más de 2.5 goles** @ **2.60** (Bet365) · prob 37% vs casas 37% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ goles» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.67 - 0.92)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 49%  
-Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Levadeiakos ✅❌➖❌❌ | Asteras Tripolis ❌➖❌➖❌  
-• H2H: 30 desde 2007: 10V-9E-11D · 1.8 goles/partido · +2.5 en 27%  
-• Bajas: Levadeiakos: sin bajas; Asteras Tripolis: sin bajas  
-• Favorito de las casas: Levadeiakos @ 2.20  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 3.7: total +9.5 40% · Levadeiakos +4.5 56% · Asteras Tripolis +4.5 32%  
-Tarjetas 2.4 - 3.2: total +5.5 48% · Levadeiakos +2.5 42% · Asteras Tripolis +2.5 63%  
-Faltas 14.7 - 16.5: total +30.5 53% · Levadeiakos +15.5 41% · Asteras Tripolis +15.5 57%  
-Tiros a puerta 4.6 - 3.0: total +8.5 35% · Levadeiakos +4.5 48% · Asteras Tripolis +3.5 35%  
-🧩 Crear apuesta: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis → prob. 31%, cuota justa 3.25 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis + Menos de 15.5 faltas de Levadeiakos → prob. 17%, cuota justa 5.83  
-
-## Levadeiakos vs Asteras Tripolis — 12/12 · 17:30
-
-👀 candidata · 🇬🇷 Super League · **Más de 4.5 córners de Levadeiakos** @ **1.77** (Unibet) · prob 53% vs casas 51% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.67 - 0.92)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 49%  
-Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Levadeiakos ✅❌➖❌❌ | Asteras Tripolis ❌➖❌➖❌  
-• H2H: 30 desde 2007: 10V-9E-11D · 1.8 goles/partido · +2.5 en 27%  
-• Bajas: Levadeiakos: sin bajas; Asteras Tripolis: sin bajas  
-• Favorito de las casas: Levadeiakos @ 2.20  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 3.7: total +9.5 40% · Levadeiakos +4.5 56% · Asteras Tripolis +4.5 32%  
-Tarjetas 2.4 - 3.2: total +5.5 48% · Levadeiakos +2.5 42% · Asteras Tripolis +2.5 63%  
-Faltas 14.7 - 16.5: total +30.5 53% · Levadeiakos +15.5 41% · Asteras Tripolis +15.5 57%  
-Tiros a puerta 4.6 - 3.0: total +8.5 35% · Levadeiakos +4.5 48% · Asteras Tripolis +3.5 35%  
-🧩 Crear apuesta: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis → prob. 31%, cuota justa 3.25 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis + Menos de 15.5 faltas de Levadeiakos → prob. 17%, cuota justa 5.83  
-
-## Levadeiakos vs Asteras Tripolis — 12/12 · 17:30
-
-👀 candidata · 🇬🇷 Super League · **Menos de 5.5 córners de Levadeiakos** @ **1.46** (Unibet) · prob 60% vs casas 61% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.67 - 0.92)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 49%  
-Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Levadeiakos ✅❌➖❌❌ | Asteras Tripolis ❌➖❌➖❌  
-• H2H: 30 desde 2007: 10V-9E-11D · 1.8 goles/partido · +2.5 en 27%  
-• Bajas: Levadeiakos: sin bajas; Asteras Tripolis: sin bajas  
-• Favorito de las casas: Levadeiakos @ 2.20  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 3.7: total +9.5 40% · Levadeiakos +4.5 56% · Asteras Tripolis +4.5 32%  
-Tarjetas 2.4 - 3.2: total +5.5 48% · Levadeiakos +2.5 42% · Asteras Tripolis +2.5 63%  
-Faltas 14.7 - 16.5: total +30.5 53% · Levadeiakos +15.5 41% · Asteras Tripolis +15.5 57%  
-Tiros a puerta 4.6 - 3.0: total +8.5 35% · Levadeiakos +4.5 48% · Asteras Tripolis +3.5 35%  
-🧩 Crear apuesta: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis → prob. 31%, cuota justa 3.25 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis + Menos de 15.5 faltas de Levadeiakos → prob. 17%, cuota justa 5.83  
-
-## Levadeiakos vs Asteras Tripolis — 12/12 · 17:30
-
-👀 candidata · 🇬🇷 Super League · **Más de 3.5 córners de Asteras Tripolis** @ **1.66** (Unibet) · prob 51% vs casas 54% · ventaja -15%
-
-- ❌ Valor: ventaja -15% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.67 - 0.92)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 49%  
-Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Levadeiakos ✅❌➖❌❌ | Asteras Tripolis ❌➖❌➖❌  
-• H2H: 30 desde 2007: 10V-9E-11D · 1.8 goles/partido · +2.5 en 27%  
-• Bajas: Levadeiakos: sin bajas; Asteras Tripolis: sin bajas  
-• Favorito de las casas: Levadeiakos @ 2.20  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 3.7: total +9.5 40% · Levadeiakos +4.5 56% · Asteras Tripolis +4.5 32%  
-Tarjetas 2.4 - 3.2: total +5.5 48% · Levadeiakos +2.5 42% · Asteras Tripolis +2.5 63%  
-Faltas 14.7 - 16.5: total +30.5 53% · Levadeiakos +15.5 41% · Asteras Tripolis +15.5 57%  
-Tiros a puerta 4.6 - 3.0: total +8.5 35% · Levadeiakos +4.5 48% · Asteras Tripolis +3.5 35%  
-🧩 Crear apuesta: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis → prob. 31%, cuota justa 3.25 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis + Menos de 15.5 faltas de Levadeiakos → prob. 17%, cuota justa 5.83  
-
-## Levadeiakos vs Asteras Tripolis — 12/12 · 17:30
-
-👀 candidata · 🇬🇷 Super League · **Menos de 3.5 córners de Asteras Tripolis** @ **1.95** (Unibet) · prob 49% vs casas 46% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.67 - 0.92)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 49%  
-Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Levadeiakos ✅❌➖❌❌ | Asteras Tripolis ❌➖❌➖❌  
-• H2H: 30 desde 2007: 10V-9E-11D · 1.8 goles/partido · +2.5 en 27%  
-• Bajas: Levadeiakos: sin bajas; Asteras Tripolis: sin bajas  
-• Favorito de las casas: Levadeiakos @ 2.20  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 3.7: total +9.5 40% · Levadeiakos +4.5 56% · Asteras Tripolis +4.5 32%  
-Tarjetas 2.4 - 3.2: total +5.5 48% · Levadeiakos +2.5 42% · Asteras Tripolis +2.5 63%  
-Faltas 14.7 - 16.5: total +30.5 53% · Levadeiakos +15.5 41% · Asteras Tripolis +15.5 57%  
-Tiros a puerta 4.6 - 3.0: total +8.5 35% · Levadeiakos +4.5 48% · Asteras Tripolis +3.5 35%  
-🧩 Crear apuesta: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis → prob. 31%, cuota justa 3.25 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis + Menos de 15.5 faltas de Levadeiakos → prob. 17%, cuota justa 5.83  
-
-## Levadeiakos vs Asteras Tripolis — 12/12 · 17:30
-
-👀 candidata · 🇬🇷 Super League · **Más de 7.5 córners** @ **1.40** (Unibet) · prob 65% vs casas 64% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.67 - 0.92)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 49%  
-Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Levadeiakos ✅❌➖❌❌ | Asteras Tripolis ❌➖❌➖❌  
-• H2H: 30 desde 2007: 10V-9E-11D · 1.8 goles/partido · +2.5 en 27%  
-• Bajas: Levadeiakos: sin bajas; Asteras Tripolis: sin bajas  
-• Favorito de las casas: Levadeiakos @ 2.20  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 3.7: total +9.5 40% · Levadeiakos +4.5 56% · Asteras Tripolis +4.5 32%  
-Tarjetas 2.4 - 3.2: total +5.5 48% · Levadeiakos +2.5 42% · Asteras Tripolis +2.5 63%  
-Faltas 14.7 - 16.5: total +30.5 53% · Levadeiakos +15.5 41% · Asteras Tripolis +15.5 57%  
-Tiros a puerta 4.6 - 3.0: total +8.5 35% · Levadeiakos +4.5 48% · Asteras Tripolis +3.5 35%  
-🧩 Crear apuesta: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis → prob. 31%, cuota justa 3.25 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis + Menos de 15.5 faltas de Levadeiakos → prob. 17%, cuota justa 5.83  
-
-## Levadeiakos vs Asteras Tripolis — 12/12 · 17:30
-
-👀 candidata · 🇬🇷 Super League · **Menos de 9.5 córners** @ **1.55** (Unibet) · prob 59% vs casas 58% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.67 - 0.92)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 49%  
-Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Levadeiakos ✅❌➖❌❌ | Asteras Tripolis ❌➖❌➖❌  
-• H2H: 30 desde 2007: 10V-9E-11D · 1.8 goles/partido · +2.5 en 27%  
-• Bajas: Levadeiakos: sin bajas; Asteras Tripolis: sin bajas  
-• Favorito de las casas: Levadeiakos @ 2.20  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 3.7: total +9.5 40% · Levadeiakos +4.5 56% · Asteras Tripolis +4.5 32%  
-Tarjetas 2.4 - 3.2: total +5.5 48% · Levadeiakos +2.5 42% · Asteras Tripolis +2.5 63%  
-Faltas 14.7 - 16.5: total +30.5 53% · Levadeiakos +15.5 41% · Asteras Tripolis +15.5 57%  
-Tiros a puerta 4.6 - 3.0: total +8.5 35% · Levadeiakos +4.5 48% · Asteras Tripolis +3.5 35%  
-🧩 Crear apuesta: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis → prob. 31%, cuota justa 3.25 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Asteras Tripolis + Menos de 3.5 tiros a puerta de Asteras Tripolis + Más de 2.5 tarjetas de Asteras Tripolis + Menos de 15.5 faltas de Levadeiakos → prob. 17%, cuota justa 5.83  
+Actualizado 12/12/2026 17:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## St. Gallen vs Vaduz — 12/12 · 18:00
 
@@ -9818,6 +9625,7 @@ Faltas 10.9 - 8.2: total +21.5 29% · Hoffenheim +10.5 52% · Bayern Munich +10.
 Tiros a puerta 4.1 - 6.8: total +10.5 53% · Hoffenheim +6.5 14% · Bayern Munich +4.5 77%  
 🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Hoffenheim + Menos de 2.5 tarjetas de Bayern Munich + Menos de 10.5 faltas de Bayern Munich → prob. 57%, cuota justa 1.76 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 6.5 tiros a puerta de Hoffenheim + Menos de 2.5 tarjetas de Bayern Munich + Menos de 10.5 faltas de Bayern Munich + Menos de 6.5 córners de Hoffenheim + Más de 2.5 goles → prob. 34%, cuota justa 2.91  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Bayern Munich + Más de 2.5 goles): cuota Unibet aprox. 1.52 (producto de piernas) · prob. 60% · ventaja -8%  
 
 ## Coventry vs Aston Villa — 13/12 · 17:30
 
@@ -9843,6 +9651,319 @@ Faltas 11.6 - 10.4: total +23.5 36% · Coventry +11.5 49% · Aston Villa +12.5 2
 Tiros a puerta 4.6 - 4.4: total +9.5 42% · Coventry +5.5 32% · Aston Villa +4.5 45%  
 🧩 Crear apuesta: Menos de 12.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Coventry + Menos de 5.5 córners de Coventry → prob. 38%, cuota justa 2.62 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 12.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Coventry + Menos de 5.5 córners de Coventry + Menos de 5.5 tiros a puerta de Coventry + Más de 2.5 goles → prob. 14%, cuota justa 6.96  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Coventry + Más de 2.5 goles): cuota Unibet aprox. 2.21 (producto de piernas) · prob. 44% · ventaja -3%  
+
+## Hoffenheim vs Bayern Munich — 13/12 · 17:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 9.5 córners** @ **2.38** (Unibet) · prob 40% vs casas 39% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.29 - 2.69)  
+1 12% · X 19% · 2 69%  
+1X 31% · X2 88% · 12 81%  
++1.5 91% · +2.5 76% · +3.5 56% · Ambos marcan 68%  
+Marcadores: 1-2 9% · 1-3 8% · 1-1 7% · 0-2 7%  
+🔎 **Claves**  
+• Forma: Hoffenheim ❌✅❌❌➖ | Bayern Munich ➖✅➖➖✅  
+• H2H: 36 desde 2008: 5V-7E-24D · 3.5 goles/partido · +2.5 en 64%  
+• Bajas: Hoffenheim: 3 fuera, 3 duda (Mats Rots, Ozan Kabak, Valentin Gendrey); Bayern Munich: 4 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer)  
+• Favorito de las casas: Bayern Munich @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.8: total +10.5 46% · Hoffenheim +6.5 21% · Bayern Munich +4.5 63%  
+Tarjetas 2.0 - 1.5: total +3.5 47% · Hoffenheim +2.5 32% · Bayern Munich +2.5 20%  
+Faltas 10.9 - 8.2: total +21.5 29% · Hoffenheim +10.5 52% · Bayern Munich +10.5 21%  
+Tiros a puerta 4.1 - 6.8: total +10.5 53% · Hoffenheim +6.5 14% · Bayern Munich +4.5 77%  
+🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Hoffenheim + Menos de 2.5 tarjetas de Bayern Munich + Menos de 10.5 faltas de Bayern Munich → prob. 57%, cuota justa 1.76 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tiros a puerta de Hoffenheim + Menos de 2.5 tarjetas de Bayern Munich + Menos de 10.5 faltas de Bayern Munich + Menos de 6.5 córners de Hoffenheim + Más de 2.5 goles → prob. 34%, cuota justa 2.91  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Bayern Munich + Más de 2.5 goles): cuota Unibet aprox. 1.52 (producto de piernas) · prob. 60% · ventaja -8%  
+
+## Hoffenheim vs Bayern Munich — 13/12 · 17:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 7.5 córners** @ **1.16** (Unibet) · prob 79% vs casas 79% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.29 - 2.69)  
+1 12% · X 19% · 2 69%  
+1X 31% · X2 88% · 12 81%  
++1.5 91% · +2.5 76% · +3.5 56% · Ambos marcan 68%  
+Marcadores: 1-2 9% · 1-3 8% · 1-1 7% · 0-2 7%  
+🔎 **Claves**  
+• Forma: Hoffenheim ❌✅❌❌➖ | Bayern Munich ➖✅➖➖✅  
+• H2H: 36 desde 2008: 5V-7E-24D · 3.5 goles/partido · +2.5 en 64%  
+• Bajas: Hoffenheim: 3 fuera, 3 duda (Mats Rots, Ozan Kabak, Valentin Gendrey); Bayern Munich: 4 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer)  
+• Favorito de las casas: Bayern Munich @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.8: total +10.5 46% · Hoffenheim +6.5 21% · Bayern Munich +4.5 63%  
+Tarjetas 2.0 - 1.5: total +3.5 47% · Hoffenheim +2.5 32% · Bayern Munich +2.5 20%  
+Faltas 10.9 - 8.2: total +21.5 29% · Hoffenheim +10.5 52% · Bayern Munich +10.5 21%  
+Tiros a puerta 4.1 - 6.8: total +10.5 53% · Hoffenheim +6.5 14% · Bayern Munich +4.5 77%  
+🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Hoffenheim + Menos de 2.5 tarjetas de Bayern Munich + Menos de 10.5 faltas de Bayern Munich → prob. 57%, cuota justa 1.76 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tiros a puerta de Hoffenheim + Menos de 2.5 tarjetas de Bayern Munich + Menos de 10.5 faltas de Bayern Munich + Menos de 6.5 córners de Hoffenheim + Más de 2.5 goles → prob. 34%, cuota justa 2.91  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Bayern Munich + Más de 2.5 goles): cuota Unibet aprox. 1.52 (producto de piernas) · prob. 60% · ventaja -8%  
+
+## Hoffenheim vs Bayern Munich — 13/12 · 17:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 5.5 córners de Hoffenheim** @ **3.40** (Unibet) · prob 30% vs casas 27% · ventaja +1%
+
+- ❌ Valor: ventaja +1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.29 - 2.69)  
+1 12% · X 19% · 2 69%  
+1X 31% · X2 88% · 12 81%  
++1.5 91% · +2.5 76% · +3.5 56% · Ambos marcan 68%  
+Marcadores: 1-2 9% · 1-3 8% · 1-1 7% · 0-2 7%  
+🔎 **Claves**  
+• Forma: Hoffenheim ❌✅❌❌➖ | Bayern Munich ➖✅➖➖✅  
+• H2H: 36 desde 2008: 5V-7E-24D · 3.5 goles/partido · +2.5 en 64%  
+• Bajas: Hoffenheim: 3 fuera, 3 duda (Mats Rots, Ozan Kabak, Valentin Gendrey); Bayern Munich: 4 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer)  
+• Favorito de las casas: Bayern Munich @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.8: total +10.5 46% · Hoffenheim +6.5 21% · Bayern Munich +4.5 63%  
+Tarjetas 2.0 - 1.5: total +3.5 47% · Hoffenheim +2.5 32% · Bayern Munich +2.5 20%  
+Faltas 10.9 - 8.2: total +21.5 29% · Hoffenheim +10.5 52% · Bayern Munich +10.5 21%  
+Tiros a puerta 4.1 - 6.8: total +10.5 53% · Hoffenheim +6.5 14% · Bayern Munich +4.5 77%  
+🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Hoffenheim + Menos de 2.5 tarjetas de Bayern Munich + Menos de 10.5 faltas de Bayern Munich → prob. 57%, cuota justa 1.76 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tiros a puerta de Hoffenheim + Menos de 2.5 tarjetas de Bayern Munich + Menos de 10.5 faltas de Bayern Munich + Menos de 6.5 córners de Hoffenheim + Más de 2.5 goles → prob. 34%, cuota justa 2.91  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Bayern Munich + Más de 2.5 goles): cuota Unibet aprox. 1.52 (producto de piernas) · prob. 60% · ventaja -8%  
+
+## Hoffenheim vs Bayern Munich — 13/12 · 17:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 7.5 córners de Hoffenheim** @ **1.06** (Unibet) · prob 87% vs casas 87% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.29 - 2.69)  
+1 12% · X 19% · 2 69%  
+1X 31% · X2 88% · 12 81%  
++1.5 91% · +2.5 76% · +3.5 56% · Ambos marcan 68%  
+Marcadores: 1-2 9% · 1-3 8% · 1-1 7% · 0-2 7%  
+🔎 **Claves**  
+• Forma: Hoffenheim ❌✅❌❌➖ | Bayern Munich ➖✅➖➖✅  
+• H2H: 36 desde 2008: 5V-7E-24D · 3.5 goles/partido · +2.5 en 64%  
+• Bajas: Hoffenheim: 3 fuera, 3 duda (Mats Rots, Ozan Kabak, Valentin Gendrey); Bayern Munich: 4 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer)  
+• Favorito de las casas: Bayern Munich @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.8: total +10.5 46% · Hoffenheim +6.5 21% · Bayern Munich +4.5 63%  
+Tarjetas 2.0 - 1.5: total +3.5 47% · Hoffenheim +2.5 32% · Bayern Munich +2.5 20%  
+Faltas 10.9 - 8.2: total +21.5 29% · Hoffenheim +10.5 52% · Bayern Munich +10.5 21%  
+Tiros a puerta 4.1 - 6.8: total +10.5 53% · Hoffenheim +6.5 14% · Bayern Munich +4.5 77%  
+🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Hoffenheim + Menos de 2.5 tarjetas de Bayern Munich + Menos de 10.5 faltas de Bayern Munich → prob. 57%, cuota justa 1.76 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tiros a puerta de Hoffenheim + Menos de 2.5 tarjetas de Bayern Munich + Menos de 10.5 faltas de Bayern Munich + Menos de 6.5 córners de Hoffenheim + Más de 2.5 goles → prob. 34%, cuota justa 2.91  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Bayern Munich + Más de 2.5 goles): cuota Unibet aprox. 1.52 (producto de piernas) · prob. 60% · ventaja -8%  
+
+## Hoffenheim vs Bayern Munich — 13/12 · 17:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 3.5 córners de Bayern Munich** @ **1.12** (Unibet) · prob 79% vs casas 81% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.29 - 2.69)  
+1 12% · X 19% · 2 69%  
+1X 31% · X2 88% · 12 81%  
++1.5 91% · +2.5 76% · +3.5 56% · Ambos marcan 68%  
+Marcadores: 1-2 9% · 1-3 8% · 1-1 7% · 0-2 7%  
+🔎 **Claves**  
+• Forma: Hoffenheim ❌✅❌❌➖ | Bayern Munich ➖✅➖➖✅  
+• H2H: 36 desde 2008: 5V-7E-24D · 3.5 goles/partido · +2.5 en 64%  
+• Bajas: Hoffenheim: 3 fuera, 3 duda (Mats Rots, Ozan Kabak, Valentin Gendrey); Bayern Munich: 4 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer)  
+• Favorito de las casas: Bayern Munich @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.8: total +10.5 46% · Hoffenheim +6.5 21% · Bayern Munich +4.5 63%  
+Tarjetas 2.0 - 1.5: total +3.5 47% · Hoffenheim +2.5 32% · Bayern Munich +2.5 20%  
+Faltas 10.9 - 8.2: total +21.5 29% · Hoffenheim +10.5 52% · Bayern Munich +10.5 21%  
+Tiros a puerta 4.1 - 6.8: total +10.5 53% · Hoffenheim +6.5 14% · Bayern Munich +4.5 77%  
+🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Hoffenheim + Menos de 2.5 tarjetas de Bayern Munich + Menos de 10.5 faltas de Bayern Munich → prob. 57%, cuota justa 1.76 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tiros a puerta de Hoffenheim + Menos de 2.5 tarjetas de Bayern Munich + Menos de 10.5 faltas de Bayern Munich + Menos de 6.5 córners de Hoffenheim + Más de 2.5 goles → prob. 34%, cuota justa 2.91  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Bayern Munich + Más de 2.5 goles): cuota Unibet aprox. 1.52 (producto de piernas) · prob. 60% · ventaja -8%  
+
+## Hoffenheim vs Bayern Munich — 13/12 · 17:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 4.5 córners de Bayern Munich** @ **3.20** (Unibet) · prob 33% vs casas 29% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.29 - 2.69)  
+1 12% · X 19% · 2 69%  
+1X 31% · X2 88% · 12 81%  
++1.5 91% · +2.5 76% · +3.5 56% · Ambos marcan 68%  
+Marcadores: 1-2 9% · 1-3 8% · 1-1 7% · 0-2 7%  
+🔎 **Claves**  
+• Forma: Hoffenheim ❌✅❌❌➖ | Bayern Munich ➖✅➖➖✅  
+• H2H: 36 desde 2008: 5V-7E-24D · 3.5 goles/partido · +2.5 en 64%  
+• Bajas: Hoffenheim: 3 fuera, 3 duda (Mats Rots, Ozan Kabak, Valentin Gendrey); Bayern Munich: 4 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer)  
+• Favorito de las casas: Bayern Munich @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.8: total +10.5 46% · Hoffenheim +6.5 21% · Bayern Munich +4.5 63%  
+Tarjetas 2.0 - 1.5: total +3.5 47% · Hoffenheim +2.5 32% · Bayern Munich +2.5 20%  
+Faltas 10.9 - 8.2: total +21.5 29% · Hoffenheim +10.5 52% · Bayern Munich +10.5 21%  
+Tiros a puerta 4.1 - 6.8: total +10.5 53% · Hoffenheim +6.5 14% · Bayern Munich +4.5 77%  
+🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Hoffenheim + Menos de 2.5 tarjetas de Bayern Munich + Menos de 10.5 faltas de Bayern Munich → prob. 57%, cuota justa 1.76 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tiros a puerta de Hoffenheim + Menos de 2.5 tarjetas de Bayern Munich + Menos de 10.5 faltas de Bayern Munich + Menos de 6.5 córners de Hoffenheim + Más de 2.5 goles → prob. 34%, cuota justa 2.91  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Bayern Munich + Más de 2.5 goles): cuota Unibet aprox. 1.52 (producto de piernas) · prob. 60% · ventaja -8%  
+
+## Coventry vs Aston Villa — 13/12 · 17:30
+
+👀 candidata · 🏴 Premier League · **Más de 6.5 córners** @ **1.12** (Unibet) · prob 82% vs casas 82% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.60 - 1.46)  
+1 29% · X 29% · 2 42%  
+1X 58% · X2 71% · 12 71%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Coventry ❌✅❌✅❌ | Aston Villa ➖➖➖✅➖  
+• H2H: sin precedentes  
+• Bajas: Coventry: 5 fuera, 1 duda (Taiwo Awoniyi, Aurele Amenda, Haji Wright); Aston Villa: 2 fuera, 0 duda (Matteo Ruggeri, Amadou Onana)  
+• Favorito de las casas: Aston Villa @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.1: total +10.5 38% · Coventry +5.5 32% · Aston Villa +4.5 53%  
+Tarjetas 1.7 - 2.1: total +4.5 33% · Coventry +2.5 26% · Aston Villa +2.5 34%  
+Faltas 11.6 - 10.4: total +23.5 36% · Coventry +11.5 49% · Aston Villa +12.5 25%  
+Tiros a puerta 4.6 - 4.4: total +9.5 42% · Coventry +5.5 32% · Aston Villa +4.5 45%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Coventry + Menos de 5.5 córners de Coventry → prob. 38%, cuota justa 2.62 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Coventry + Menos de 5.5 córners de Coventry + Menos de 5.5 tiros a puerta de Coventry + Más de 2.5 goles → prob. 14%, cuota justa 6.96  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Coventry + Más de 2.5 goles): cuota Unibet aprox. 2.21 (producto de piernas) · prob. 44% · ventaja -3%  
+
+## Coventry vs Aston Villa — 13/12 · 17:30
+
+👀 candidata · 🏴 Premier League · **Menos de 10.5 córners** @ **1.60** (Unibet) · prob 60% vs casas 58% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.60 - 1.46)  
+1 29% · X 29% · 2 42%  
+1X 58% · X2 71% · 12 71%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Coventry ❌✅❌✅❌ | Aston Villa ➖➖➖✅➖  
+• H2H: sin precedentes  
+• Bajas: Coventry: 5 fuera, 1 duda (Taiwo Awoniyi, Aurele Amenda, Haji Wright); Aston Villa: 2 fuera, 0 duda (Matteo Ruggeri, Amadou Onana)  
+• Favorito de las casas: Aston Villa @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.1: total +10.5 38% · Coventry +5.5 32% · Aston Villa +4.5 53%  
+Tarjetas 1.7 - 2.1: total +4.5 33% · Coventry +2.5 26% · Aston Villa +2.5 34%  
+Faltas 11.6 - 10.4: total +23.5 36% · Coventry +11.5 49% · Aston Villa +12.5 25%  
+Tiros a puerta 4.6 - 4.4: total +9.5 42% · Coventry +5.5 32% · Aston Villa +4.5 45%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Coventry + Menos de 5.5 córners de Coventry → prob. 38%, cuota justa 2.62 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Coventry + Menos de 5.5 córners de Coventry + Menos de 5.5 tiros a puerta de Coventry + Más de 2.5 goles → prob. 14%, cuota justa 6.96  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Coventry + Más de 2.5 goles): cuota Unibet aprox. 2.21 (producto de piernas) · prob. 44% · ventaja -3%  
+
+## Coventry vs Aston Villa — 13/12 · 17:30
+
+👀 candidata · 🏴 Premier League · **Más de 2.5 córners de Aston Villa** @ **1.10** (Unibet) · prob 83% vs casas 83% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.60 - 1.46)  
+1 29% · X 29% · 2 42%  
+1X 58% · X2 71% · 12 71%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Coventry ❌✅❌✅❌ | Aston Villa ➖➖➖✅➖  
+• H2H: sin precedentes  
+• Bajas: Coventry: 5 fuera, 1 duda (Taiwo Awoniyi, Aurele Amenda, Haji Wright); Aston Villa: 2 fuera, 0 duda (Matteo Ruggeri, Amadou Onana)  
+• Favorito de las casas: Aston Villa @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.1: total +10.5 38% · Coventry +5.5 32% · Aston Villa +4.5 53%  
+Tarjetas 1.7 - 2.1: total +4.5 33% · Coventry +2.5 26% · Aston Villa +2.5 34%  
+Faltas 11.6 - 10.4: total +23.5 36% · Coventry +11.5 49% · Aston Villa +12.5 25%  
+Tiros a puerta 4.6 - 4.4: total +9.5 42% · Coventry +5.5 32% · Aston Villa +4.5 45%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Coventry + Menos de 5.5 córners de Coventry → prob. 38%, cuota justa 2.62 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Coventry + Menos de 5.5 córners de Coventry + Menos de 5.5 tiros a puerta de Coventry + Más de 2.5 goles → prob. 14%, cuota justa 6.96  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Coventry + Más de 2.5 goles): cuota Unibet aprox. 2.21 (producto de piernas) · prob. 44% · ventaja -3%  
+
+## Coventry vs Aston Villa — 13/12 · 17:30
+
+👀 candidata · 🏴 Premier League · **Menos de 4.5 córners de Aston Villa** @ **2.20** (Unibet) · prob 44% vs casas 42% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.60 - 1.46)  
+1 29% · X 29% · 2 42%  
+1X 58% · X2 71% · 12 71%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Coventry ❌✅❌✅❌ | Aston Villa ➖➖➖✅➖  
+• H2H: sin precedentes  
+• Bajas: Coventry: 5 fuera, 1 duda (Taiwo Awoniyi, Aurele Amenda, Haji Wright); Aston Villa: 2 fuera, 0 duda (Matteo Ruggeri, Amadou Onana)  
+• Favorito de las casas: Aston Villa @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.1: total +10.5 38% · Coventry +5.5 32% · Aston Villa +4.5 53%  
+Tarjetas 1.7 - 2.1: total +4.5 33% · Coventry +2.5 26% · Aston Villa +2.5 34%  
+Faltas 11.6 - 10.4: total +23.5 36% · Coventry +11.5 49% · Aston Villa +12.5 25%  
+Tiros a puerta 4.6 - 4.4: total +9.5 42% · Coventry +5.5 32% · Aston Villa +4.5 45%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Coventry + Menos de 5.5 córners de Coventry → prob. 38%, cuota justa 2.62 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Coventry + Menos de 5.5 córners de Coventry + Menos de 5.5 tiros a puerta de Coventry + Más de 2.5 goles → prob. 14%, cuota justa 6.96  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Coventry + Más de 2.5 goles): cuota Unibet aprox. 2.21 (producto de piernas) · prob. 44% · ventaja -3%  
+
+## Coventry vs Aston Villa — 13/12 · 17:30
+
+👀 candidata · 🏴 Premier League · **Más de 3.5 córners de Coventry** @ **1.52** (Unibet) · prob 62% vs casas 61% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.60 - 1.46)  
+1 29% · X 29% · 2 42%  
+1X 58% · X2 71% · 12 71%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Coventry ❌✅❌✅❌ | Aston Villa ➖➖➖✅➖  
+• H2H: sin precedentes  
+• Bajas: Coventry: 5 fuera, 1 duda (Taiwo Awoniyi, Aurele Amenda, Haji Wright); Aston Villa: 2 fuera, 0 duda (Matteo Ruggeri, Amadou Onana)  
+• Favorito de las casas: Aston Villa @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.1: total +10.5 38% · Coventry +5.5 32% · Aston Villa +4.5 53%  
+Tarjetas 1.7 - 2.1: total +4.5 33% · Coventry +2.5 26% · Aston Villa +2.5 34%  
+Faltas 11.6 - 10.4: total +23.5 36% · Coventry +11.5 49% · Aston Villa +12.5 25%  
+Tiros a puerta 4.6 - 4.4: total +9.5 42% · Coventry +5.5 32% · Aston Villa +4.5 45%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Coventry + Menos de 5.5 córners de Coventry → prob. 38%, cuota justa 2.62 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Coventry + Menos de 5.5 córners de Coventry + Menos de 5.5 tiros a puerta de Coventry + Más de 2.5 goles → prob. 14%, cuota justa 6.96  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Coventry + Más de 2.5 goles): cuota Unibet aprox. 2.21 (producto de piernas) · prob. 44% · ventaja -3%  
+
+## Coventry vs Aston Villa — 13/12 · 17:30
+
+👀 candidata · 🏴 Premier League · **Menos de 7.5 córners de Coventry** @ **1.09** (Unibet) · prob 85% vs casas 84% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.60 - 1.46)  
+1 29% · X 29% · 2 42%  
+1X 58% · X2 71% · 12 71%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Coventry ❌✅❌✅❌ | Aston Villa ➖➖➖✅➖  
+• H2H: sin precedentes  
+• Bajas: Coventry: 5 fuera, 1 duda (Taiwo Awoniyi, Aurele Amenda, Haji Wright); Aston Villa: 2 fuera, 0 duda (Matteo Ruggeri, Amadou Onana)  
+• Favorito de las casas: Aston Villa @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.1: total +10.5 38% · Coventry +5.5 32% · Aston Villa +4.5 53%  
+Tarjetas 1.7 - 2.1: total +4.5 33% · Coventry +2.5 26% · Aston Villa +2.5 34%  
+Faltas 11.6 - 10.4: total +23.5 36% · Coventry +11.5 49% · Aston Villa +12.5 25%  
+Tiros a puerta 4.6 - 4.4: total +9.5 42% · Coventry +5.5 32% · Aston Villa +4.5 45%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Coventry + Menos de 5.5 córners de Coventry → prob. 38%, cuota justa 2.62 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Coventry + Menos de 5.5 córners de Coventry + Menos de 5.5 tiros a puerta de Coventry + Más de 2.5 goles → prob. 14%, cuota justa 6.96  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Coventry + Más de 2.5 goles): cuota Unibet aprox. 2.21 (producto de piernas) · prob. 44% · ventaja -3%  
 
 ## AEK vs Volos NFC — 13/12 · 18:00
 
