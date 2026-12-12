@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 12/12/2026 22:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Rosario Central vs River Plate — 12/12 · 23:00
-
-👀 candidata · 🇦🇷 Liga Profesional · **Empate** @ **3.25** (Bet365) · prob 29% vs casas 29% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.03 - 1.04)  
-1 42% · X 28% · 2 30%  
-1X 70% · X2 58% · 12 72%  
-+1.5 62% · +2.5 34% · +3.5 16% · Ambos marcan 42%  
-Marcadores: 1-1 14% · 0-0 13% · 0-1 12% · 1-0 12%  
-🔎 **Claves**  
-• Forma: Rosario Central ✅✅✅➖✅ | River Plate ❌✅✅✅✅  
-• H2H: 24 desde 2013: 5V-9E-10D · 2.5 goles/partido · +2.5 en 46%  
-• Bajas: Rosario Central: sin bajas; River Plate: sin bajas  
-• Favorito de las casas: River Plate @ 1.90  
+Actualizado 12/12/2026 23:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## New England Revolution vs Charlotte — 13/12 · 00:30
 
