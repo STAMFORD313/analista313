@@ -1,42 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 12/12/2026 05:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Cerezo Osaka vs Machida — 12/12 · 06:00
-
-👀 candidata · 🇯🇵 J1 League · **Empate** @ **3.60** (Bet365) · prob 26% vs casas 26% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.85 - 1.58)  
-1 27% · X 26% · 2 47%  
-1X 53% · X2 73% · 12 74%  
-+1.5 70% · +2.5 44% · +3.5 23% · Ambos marcan 46%  
-Marcadores: 0-1 13% · 1-1 12% · 0-2 11% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Cerezo Osaka ✅❌➖❌➖ | Machida ➖➖➖✅➖  
-• H2H: 4 desde 2024: 0V-1E-3D · 2.2 goles/partido · +2.5 en 75%  
-• Bajas: Cerezo Osaka: sin bajas; Machida: sin bajas  
-• Favorito de las casas: Machida @ 1.86  
-
-## Shimizu S-Pulse vs Vissel Kobe — 12/12 · 06:00
-
-👀 candidata · 🇯🇵 J1 League · **Empate** @ **3.40** (Bet365) · prob 28% vs casas 28% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.91 - 1.58)  
-1 24% · X 26% · 2 50%  
-1X 50% · X2 76% · 12 74%  
-+1.5 72% · +2.5 45% · +3.5 24% · Ambos marcan 48%  
-Marcadores: 1-1 13% · 0-1 12% · 0-2 10% · 1-2 9%  
-🔎 **Claves**  
-• Forma: Shimizu S-Pulse ❌➖❌✅➖ | Vissel Kobe ✅➖❌✅✅  
-• H2H: 20 desde 2012: 7V-6E-7D · 3.1 goles/partido · +2.5 en 60%  
-• Bajas: Shimizu S-Pulse: sin bajas; Vissel Kobe: sin bajas  
-• Favorito de las casas: Vissel Kobe @ 2.00  
+Actualizado 12/12/2026 06:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Gamba Osaka vs Verdy — 12/12 · 08:00
 
