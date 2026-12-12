@@ -1,82 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 12/12/2026 08:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Lx7ss vs borees — 12/12 · 09:04
-
-👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Lx7ss** @ **3.00** (Unibet) · prob 37% vs casas 29% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 100.744 partidos)  
-Goles esperados: Lx7ss 3.30 · borees 3.44  
-Ganador: Lx7ss 37% · empate 18% · borees 45%  
-Total: más de 6.5 goles 51% · menos 49%  
-Hándicap borees: −1.5 30% · −2.5 18%  
-🔎 **Claves**  
-• Forma: Lx7ss ✅✅➖➖✅ | borees ✅➖➖❌✅  
-• Partidos: Lx7ss 1516 | borees 1320  
-• Liga: Ligue 1  
-• Unibet: 1 3.00 · X 4.50 · 2 1.70 (sin margen 29%/19%/51%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.00 (+10%) · Paf España 3.00 (+10%)  
-
-## Bomb1to vs d1pseN — 12/12 · 09:07
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana d1pseN** @ **3.90** (Unibet) · prob 39% vs casas 22% · ventaja +51%
-
-- ❌ Valor: ventaja +51% (mín. 21% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 100.744 partidos)  
-Goles esperados: Bomb1to 2.69 · d1pseN 2.67  
-Ganador: Bomb1to 41% · empate 20% · d1pseN 39%  
-Total: más de 5.5 goles 45% · menos 55%  
-Hándicap Bomb1to: −1.5 25% · −2.5 14%  
-🔎 **Claves**  
-• Forma: Bomb1to ❌❌✅❌✅ | d1pseN ❌❌➖✅➖  
-• Partidos: Bomb1to 1837 | d1pseN 523  
-• Liga: Serie A  
-• Unibet: 1 1.80 · X 3.00 · 2 3.90 (sin margen 49%/29%/22%) · ventaja +51%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.90 (+51%) · Paf España 3.90 (+51%)  
-
-## Wboy vs Bomb1to — 12/12 · 09:19
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Wboy** @ **3.55** (Unibet) · prob 42% vs casas 25% · ventaja +48%
-
-- ❌ Valor: ventaja +48% (mín. 20% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 100.769 partidos)  
-Goles esperados: Wboy 4.02 · Bomb1to 3.87  
-Ganador: Wboy 42% · empate 16% · Bomb1to 42%  
-Total: más de 7.5 goles 53% · menos 47%  
-Hándicap Wboy: −1.5 31% · −2.5 20%  
-🔎 **Claves**  
-• Forma: Wboy ✅✅❌❌✅ | Bomb1to ❌✅❌✅✅  
-• Partidos: Wboy 1583 | Bomb1to 1838  
-• Liga: Serie A  
-• Unibet: 1 3.55 · X 4.20 · 2 1.62 (sin margen 25%/21%/54%) · ventaja +48%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.55 (+48%) · Paf España 3.55 (+48%)  
-
-## imagin vs Frantsuz — 12/12 · 09:20
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana imagin** @ **3.75** (Unibet) · prob 38% vs casas 23% · ventaja +41%
-
-- ❌ Valor: ventaja +41% (mín. 19% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 100.769 partidos)  
-Goles esperados: imagin 4.68 · Frantsuz 5.00  
-Ganador: imagin 38% · empate 15% · Frantsuz 48%  
-Total: más de 9.5 goles 50% · menos 50%  
-Hándicap Frantsuz: −1.5 35% · −2.5 24%  
-🔎 **Claves**  
-• Forma: imagin ❌✅❌❌❌ | Frantsuz ❌❌✅✅❌  
-• Partidos: imagin 666 | Frantsuz 1071  
-• Liga: Champions League A 2x6  
-• Unibet: 1 3.75 · X 5.80 · 2 1.40 (sin margen 23%/15%/62%) · ventaja +41%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.75 (+41%) · Paf España 3.75 (+41%)  
+Actualizado 12/12/2026 09:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## cl1vlind vs A1ose — 12/12 · 09:34
 
@@ -96,4 +20,61 @@ Hándicap cl1vlind: −1.5 27% · −2.5 16%
 • Liga: Champions League AFC  
 • Unibet: 1 2.75 · X 3.70 · 2 1.94 (sin margen 32%/24%/45%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.75 (+12%) · Paf España 2.75 (+12%)  
+
+## Jokadinho vs borees — 12/12 · 09:40
+
+👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana borees** @ **2.10** (Unibet) · prob 53% vs casas 42% · ventaja +11%
+
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 100.792 partidos)  
+Goles esperados: Jokadinho 2.92 · borees 3.49  
+Ganador: Jokadinho 29% · empate 18% · borees 53%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap borees: −1.5 35% · −2.5 22%  
+🔎 **Claves**  
+• Forma: Jokadinho ✅❌❌❌❌ | borees ✅✅✅✅✅  
+• Partidos: Jokadinho 1374 | borees 1324  
+• Liga: Ligue 1  
+• Unibet: 1 2.08 · X 5.30 · 2 2.10 (sin margen 42%/16%/42%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.10 (+11%) · Paf España 2.10 (+11%)  
+
+## KraftVK vs d1pseN — 12/12 · 09:55
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana d1pseN** @ **3.75** (Unibet) · prob 34% vs casas 23% · ventaja +28%
+
+- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 100.792 partidos)  
+Goles esperados: KraftVK 2.85 · d1pseN 2.56  
+Ganador: KraftVK 46% · empate 20% · d1pseN 34%  
+Total: más de 5.5 goles 46% · menos 54%  
+Hándicap KraftVK: −1.5 29% · −2.5 16%  
+🔎 **Claves**  
+• Forma: KraftVK ❌❌❌❌✅ | d1pseN ✅➖❌✅✅  
+• Partidos: KraftVK 1300 | d1pseN 526  
+• Liga: Serie A  
+• Unibet: 1 1.57 · X 4.25 · 2 3.75 (sin margen 56%/21%/23%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.75 (+28%) · Paf España 3.75 (+28%)  
+
+## imagin vs TikitakaMaster — 12/12 · 09:56
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana imagin** @ **5.10** (Unibet) · prob 24% vs casas 17% · ventaja +22%
+
+- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 100.792 partidos)  
+Goles esperados: imagin 3.98 · TikitakaMaster 5.61  
+Ganador: imagin 24% · empate 13% · TikitakaMaster 63%  
+Total: más de 9.5 goles 49% · menos 51%  
+Hándicap TikitakaMaster: −1.5 51% · −2.5 38%  
+🔎 **Claves**  
+• Forma: imagin ✅❌❌❌✅ | TikitakaMaster ✅❌✅✅✅  
+• Partidos: imagin 667 | TikitakaMaster 1066  
+• Liga: Champions League A 2x6  
+• Unibet: 1 5.10 · X 6.50 · 2 1.24 (sin margen 17%/13%/70%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.10 (+22%) · Paf España 5.10 (+22%)  
 
