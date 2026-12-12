@@ -1,188 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 12/12/2026 18:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Maritimo vs Rio Ave — 12/12 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Rio Ave +0.5 (hándicap asiático)** @ **1.80** (mejor del mercado) · prob 54% vs casas 54% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.11)  
-1 34% · X 31% · 2 35%  
-1X 65% · X2 66% · 12 69%  
-+1.5 70% · +2.5 43% · +3.5 22% · Ambos marcan 49%  
-Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 9%  
-🔎 **Claves**  
-• Forma: Maritimo ❌❌❌❌❌ | Rio Ave ❌❌❌➖➖  
-• H2H: 30 desde 2005: 10V-13E-7D · 1.9 goles/partido · +2.5 en 30%  
-• Bajas: Maritimo: 2 fuera, 0 duda (Romain Correia, M. van der); Rio Ave: 3 fuera, 3 duda (Francisco Petrasso, Giorgos Liavas, Ryan Guilherme)  
-• Favorito de las casas: Maritimo @ 2.10  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 3.7: total +9.5 47% · Maritimo +5.5 49% · Rio Ave +4.5 31%  
-Tarjetas 2.3 - 2.9: total +5.5 42% · Maritimo +2.5 41% · Rio Ave +2.5 55%  
-Faltas 15.4 - 13.2: total +26.5 63% · Maritimo +13.5 66% · Rio Ave +13.5 45%  
-Tiros a puerta 4.7 - 3.8: total +8.5 47% · Maritimo +4.5 50% · Rio Ave +3.5 51%  
-🧩 Crear apuesta: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo + Menos de 2.5 tarjetas de Maritimo + Menos de 2.5 goles → prob. 14%, cuota justa 7.08  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Rio Ave + Menos de 2.5 goles): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 39% · ventaja -4%  
-
-## Maritimo vs Rio Ave — 12/12 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 8.5 córners** @ **1.71** (Unibet) · prob 56% vs casas 54% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.11)  
-1 34% · X 31% · 2 35%  
-1X 65% · X2 66% · 12 69%  
-+1.5 70% · +2.5 43% · +3.5 22% · Ambos marcan 49%  
-Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 9%  
-🔎 **Claves**  
-• Forma: Maritimo ❌❌❌❌❌ | Rio Ave ❌❌❌➖➖  
-• H2H: 30 desde 2005: 10V-13E-7D · 1.9 goles/partido · +2.5 en 30%  
-• Bajas: Maritimo: 2 fuera, 0 duda (Romain Correia, M. van der); Rio Ave: 3 fuera, 3 duda (Francisco Petrasso, Giorgos Liavas, Ryan Guilherme)  
-• Favorito de las casas: Maritimo @ 2.10  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 3.7: total +9.5 47% · Maritimo +5.5 49% · Rio Ave +4.5 31%  
-Tarjetas 2.3 - 2.9: total +5.5 42% · Maritimo +2.5 41% · Rio Ave +2.5 55%  
-Faltas 15.4 - 13.2: total +26.5 63% · Maritimo +13.5 66% · Rio Ave +13.5 45%  
-Tiros a puerta 4.7 - 3.8: total +8.5 47% · Maritimo +4.5 50% · Rio Ave +3.5 51%  
-🧩 Crear apuesta: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo + Menos de 2.5 tarjetas de Maritimo + Menos de 2.5 goles → prob. 14%, cuota justa 7.08  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Rio Ave + Menos de 2.5 goles): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 39% · ventaja -4%  
-
-## Maritimo vs Rio Ave — 12/12 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 10.5 córners** @ **1.35** (Unibet) · prob 66% vs casas 68% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.11)  
-1 34% · X 31% · 2 35%  
-1X 65% · X2 66% · 12 69%  
-+1.5 70% · +2.5 43% · +3.5 22% · Ambos marcan 49%  
-Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 9%  
-🔎 **Claves**  
-• Forma: Maritimo ❌❌❌❌❌ | Rio Ave ❌❌❌➖➖  
-• H2H: 30 desde 2005: 10V-13E-7D · 1.9 goles/partido · +2.5 en 30%  
-• Bajas: Maritimo: 2 fuera, 0 duda (Romain Correia, M. van der); Rio Ave: 3 fuera, 3 duda (Francisco Petrasso, Giorgos Liavas, Ryan Guilherme)  
-• Favorito de las casas: Maritimo @ 2.10  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 3.7: total +9.5 47% · Maritimo +5.5 49% · Rio Ave +4.5 31%  
-Tarjetas 2.3 - 2.9: total +5.5 42% · Maritimo +2.5 41% · Rio Ave +2.5 55%  
-Faltas 15.4 - 13.2: total +26.5 63% · Maritimo +13.5 66% · Rio Ave +13.5 45%  
-Tiros a puerta 4.7 - 3.8: total +8.5 47% · Maritimo +4.5 50% · Rio Ave +3.5 51%  
-🧩 Crear apuesta: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo + Menos de 2.5 tarjetas de Maritimo + Menos de 2.5 goles → prob. 14%, cuota justa 7.08  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Rio Ave + Menos de 2.5 goles): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 39% · ventaja -4%  
-
-## Maritimo vs Rio Ave — 12/12 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 5.5 córners de Maritimo** @ **2.17** (Unibet) · prob 45% vs casas 42% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.11)  
-1 34% · X 31% · 2 35%  
-1X 65% · X2 66% · 12 69%  
-+1.5 70% · +2.5 43% · +3.5 22% · Ambos marcan 49%  
-Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 9%  
-🔎 **Claves**  
-• Forma: Maritimo ❌❌❌❌❌ | Rio Ave ❌❌❌➖➖  
-• H2H: 30 desde 2005: 10V-13E-7D · 1.9 goles/partido · +2.5 en 30%  
-• Bajas: Maritimo: 2 fuera, 0 duda (Romain Correia, M. van der); Rio Ave: 3 fuera, 3 duda (Francisco Petrasso, Giorgos Liavas, Ryan Guilherme)  
-• Favorito de las casas: Maritimo @ 2.10  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 3.7: total +9.5 47% · Maritimo +5.5 49% · Rio Ave +4.5 31%  
-Tarjetas 2.3 - 2.9: total +5.5 42% · Maritimo +2.5 41% · Rio Ave +2.5 55%  
-Faltas 15.4 - 13.2: total +26.5 63% · Maritimo +13.5 66% · Rio Ave +13.5 45%  
-Tiros a puerta 4.7 - 3.8: total +8.5 47% · Maritimo +4.5 50% · Rio Ave +3.5 51%  
-🧩 Crear apuesta: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo + Menos de 2.5 tarjetas de Maritimo + Menos de 2.5 goles → prob. 14%, cuota justa 7.08  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Rio Ave + Menos de 2.5 goles): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 39% · ventaja -4%  
-
-## Maritimo vs Rio Ave — 12/12 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 6.5 córners de Maritimo** @ **1.34** (Unibet) · prob 66% vs casas 68% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.11)  
-1 34% · X 31% · 2 35%  
-1X 65% · X2 66% · 12 69%  
-+1.5 70% · +2.5 43% · +3.5 22% · Ambos marcan 49%  
-Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 9%  
-🔎 **Claves**  
-• Forma: Maritimo ❌❌❌❌❌ | Rio Ave ❌❌❌➖➖  
-• H2H: 30 desde 2005: 10V-13E-7D · 1.9 goles/partido · +2.5 en 30%  
-• Bajas: Maritimo: 2 fuera, 0 duda (Romain Correia, M. van der); Rio Ave: 3 fuera, 3 duda (Francisco Petrasso, Giorgos Liavas, Ryan Guilherme)  
-• Favorito de las casas: Maritimo @ 2.10  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 3.7: total +9.5 47% · Maritimo +5.5 49% · Rio Ave +4.5 31%  
-Tarjetas 2.3 - 2.9: total +5.5 42% · Maritimo +2.5 41% · Rio Ave +2.5 55%  
-Faltas 15.4 - 13.2: total +26.5 63% · Maritimo +13.5 66% · Rio Ave +13.5 45%  
-Tiros a puerta 4.7 - 3.8: total +8.5 47% · Maritimo +4.5 50% · Rio Ave +3.5 51%  
-🧩 Crear apuesta: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo + Menos de 2.5 tarjetas de Maritimo + Menos de 2.5 goles → prob. 14%, cuota justa 7.08  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Rio Ave + Menos de 2.5 goles): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 39% · ventaja -4%  
-
-## Maritimo vs Rio Ave — 12/12 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 2.5 córners de Rio Ave** @ **1.38** (Unibet) · prob 66% vs casas 66% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.11)  
-1 34% · X 31% · 2 35%  
-1X 65% · X2 66% · 12 69%  
-+1.5 70% · +2.5 43% · +3.5 22% · Ambos marcan 49%  
-Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 9%  
-🔎 **Claves**  
-• Forma: Maritimo ❌❌❌❌❌ | Rio Ave ❌❌❌➖➖  
-• H2H: 30 desde 2005: 10V-13E-7D · 1.9 goles/partido · +2.5 en 30%  
-• Bajas: Maritimo: 2 fuera, 0 duda (Romain Correia, M. van der); Rio Ave: 3 fuera, 3 duda (Francisco Petrasso, Giorgos Liavas, Ryan Guilherme)  
-• Favorito de las casas: Maritimo @ 2.10  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 3.7: total +9.5 47% · Maritimo +5.5 49% · Rio Ave +4.5 31%  
-Tarjetas 2.3 - 2.9: total +5.5 42% · Maritimo +2.5 41% · Rio Ave +2.5 55%  
-Faltas 15.4 - 13.2: total +26.5 63% · Maritimo +13.5 66% · Rio Ave +13.5 45%  
-Tiros a puerta 4.7 - 3.8: total +8.5 47% · Maritimo +4.5 50% · Rio Ave +3.5 51%  
-🧩 Crear apuesta: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo + Menos de 2.5 tarjetas de Maritimo + Menos de 2.5 goles → prob. 14%, cuota justa 7.08  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Rio Ave + Menos de 2.5 goles): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 39% · ventaja -4%  
-
-## Maritimo vs Rio Ave — 12/12 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 4.5 córners de Rio Ave** @ **1.41** (Unibet) · prob 67% vs casas 65% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.11)  
-1 34% · X 31% · 2 35%  
-1X 65% · X2 66% · 12 69%  
-+1.5 70% · +2.5 43% · +3.5 22% · Ambos marcan 49%  
-Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 9%  
-🔎 **Claves**  
-• Forma: Maritimo ❌❌❌❌❌ | Rio Ave ❌❌❌➖➖  
-• H2H: 30 desde 2005: 10V-13E-7D · 1.9 goles/partido · +2.5 en 30%  
-• Bajas: Maritimo: 2 fuera, 0 duda (Romain Correia, M. van der); Rio Ave: 3 fuera, 3 duda (Francisco Petrasso, Giorgos Liavas, Ryan Guilherme)  
-• Favorito de las casas: Maritimo @ 2.10  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 3.7: total +9.5 47% · Maritimo +5.5 49% · Rio Ave +4.5 31%  
-Tarjetas 2.3 - 2.9: total +5.5 42% · Maritimo +2.5 41% · Rio Ave +2.5 55%  
-Faltas 15.4 - 13.2: total +26.5 63% · Maritimo +13.5 66% · Rio Ave +13.5 45%  
-Tiros a puerta 4.7 - 3.8: total +8.5 47% · Maritimo +4.5 50% · Rio Ave +3.5 51%  
-🧩 Crear apuesta: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Rio Ave + Más de 13.5 faltas de Maritimo + Menos de 2.5 tarjetas de Maritimo + Menos de 2.5 goles → prob. 14%, cuota justa 7.08  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Rio Ave + Menos de 2.5 goles): cuota Unibet aprox. 2.48 (producto de piernas) · prob. 39% · ventaja -4%  
+Actualizado 12/12/2026 19:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## SK Rapid vs Ried — 12/12 · 19:30
 
@@ -9935,6 +9753,156 @@ Tiros a puerta 4.9 - 2.9: total +8.5 38% · Mallorca +5.5 37% · Burgos +3.5 33%
 
 - ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.70 - 0.97)  
+1 47% · X 29% · 2 24%  
+1X 76% · X2 53% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Guimaraes ✅➖❌➖➖ | Alverca ❌❌➖✅✅  
+• H2H: 2 desde 2025: 0V-1E-1D · 2.0 goles/partido · +2.5 en 0%  
+• Bajas: Guimaraes: sin bajas; Alverca: 3 fuera, 2 duda (Yaya Bojang, Chiquinho, Sabit Abdulai)  
+• Favorito de las casas: Guimaraes @ 1.98  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 3.8: total +9.5 55% · Guimaraes +5.5 56% · Alverca +4.5 34%  
+Tarjetas 2.3 - 2.9: total +5.5 41% · Guimaraes +2.5 40% · Alverca +2.5 55%  
+Faltas 13.4 - 13.5: total +26.5 51% · Guimaraes +13.5 47% · Alverca +13.5 48%  
+Tiros a puerta 5.0 - 3.4: total +8.5 47% · Guimaraes +4.5 55% · Alverca +3.5 44%  
+🧩 Crear apuesta: Menos de 4.5 córners de Alverca + Menos de 2.5 tarjetas de Guimaraes → prob. 40%, cuota justa 2.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Alverca + Menos de 2.5 tarjetas de Guimaraes + Menos de 3.5 tiros a puerta de Alverca → prob. 25%, cuota justa 4.03  
+
+## Guimaraes vs Alverca — 13/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 6.5 córners de Guimaraes** @ **2.75** (Unibet) · prob 38% vs casas 33% · ventaja +5%
+
+- ❌ Valor: ventaja +5% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.70 - 0.97)  
+1 47% · X 29% · 2 24%  
+1X 76% · X2 53% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Guimaraes ✅➖❌➖➖ | Alverca ❌❌➖✅✅  
+• H2H: 2 desde 2025: 0V-1E-1D · 2.0 goles/partido · +2.5 en 0%  
+• Bajas: Guimaraes: sin bajas; Alverca: 3 fuera, 2 duda (Yaya Bojang, Chiquinho, Sabit Abdulai)  
+• Favorito de las casas: Guimaraes @ 1.98  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 3.8: total +9.5 55% · Guimaraes +5.5 56% · Alverca +4.5 34%  
+Tarjetas 2.3 - 2.9: total +5.5 41% · Guimaraes +2.5 40% · Alverca +2.5 55%  
+Faltas 13.4 - 13.5: total +26.5 51% · Guimaraes +13.5 47% · Alverca +13.5 48%  
+Tiros a puerta 5.0 - 3.4: total +8.5 47% · Guimaraes +4.5 55% · Alverca +3.5 44%  
+🧩 Crear apuesta: Menos de 4.5 córners de Alverca + Menos de 2.5 tarjetas de Guimaraes → prob. 40%, cuota justa 2.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Alverca + Menos de 2.5 tarjetas de Guimaraes + Menos de 3.5 tiros a puerta de Alverca → prob. 25%, cuota justa 4.03  
+
+## Guimaraes vs Alverca — 13/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 6.5 córners de Guimaraes** @ **1.37** (Unibet) · prob 62% vs casas 67% · ventaja -15%
+
+- ❌ Valor: ventaja -15% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.70 - 0.97)  
+1 47% · X 29% · 2 24%  
+1X 76% · X2 53% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Guimaraes ✅➖❌➖➖ | Alverca ❌❌➖✅✅  
+• H2H: 2 desde 2025: 0V-1E-1D · 2.0 goles/partido · +2.5 en 0%  
+• Bajas: Guimaraes: sin bajas; Alverca: 3 fuera, 2 duda (Yaya Bojang, Chiquinho, Sabit Abdulai)  
+• Favorito de las casas: Guimaraes @ 1.98  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 3.8: total +9.5 55% · Guimaraes +5.5 56% · Alverca +4.5 34%  
+Tarjetas 2.3 - 2.9: total +5.5 41% · Guimaraes +2.5 40% · Alverca +2.5 55%  
+Faltas 13.4 - 13.5: total +26.5 51% · Guimaraes +13.5 47% · Alverca +13.5 48%  
+Tiros a puerta 5.0 - 3.4: total +8.5 47% · Guimaraes +4.5 55% · Alverca +3.5 44%  
+🧩 Crear apuesta: Menos de 4.5 córners de Alverca + Menos de 2.5 tarjetas de Guimaraes → prob. 40%, cuota justa 2.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Alverca + Menos de 2.5 tarjetas de Guimaraes + Menos de 3.5 tiros a puerta de Alverca → prob. 25%, cuota justa 4.03  
+
+## Guimaraes vs Alverca — 13/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 9.5 córners** @ **1.92** (Unibet) · prob 51% vs casas 48% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.70 - 0.97)  
+1 47% · X 29% · 2 24%  
+1X 76% · X2 53% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Guimaraes ✅➖❌➖➖ | Alverca ❌❌➖✅✅  
+• H2H: 2 desde 2025: 0V-1E-1D · 2.0 goles/partido · +2.5 en 0%  
+• Bajas: Guimaraes: sin bajas; Alverca: 3 fuera, 2 duda (Yaya Bojang, Chiquinho, Sabit Abdulai)  
+• Favorito de las casas: Guimaraes @ 1.98  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 3.8: total +9.5 55% · Guimaraes +5.5 56% · Alverca +4.5 34%  
+Tarjetas 2.3 - 2.9: total +5.5 41% · Guimaraes +2.5 40% · Alverca +2.5 55%  
+Faltas 13.4 - 13.5: total +26.5 51% · Guimaraes +13.5 47% · Alverca +13.5 48%  
+Tiros a puerta 5.0 - 3.4: total +8.5 47% · Guimaraes +4.5 55% · Alverca +3.5 44%  
+🧩 Crear apuesta: Menos de 4.5 córners de Alverca + Menos de 2.5 tarjetas de Guimaraes → prob. 40%, cuota justa 2.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Alverca + Menos de 2.5 tarjetas de Guimaraes + Menos de 3.5 tiros a puerta de Alverca → prob. 25%, cuota justa 4.03  
+
+## Guimaraes vs Alverca — 13/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 11.5 córners** @ **1.29** (Unibet) · prob 69% vs casas 71% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.70 - 0.97)  
+1 47% · X 29% · 2 24%  
+1X 76% · X2 53% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Guimaraes ✅➖❌➖➖ | Alverca ❌❌➖✅✅  
+• H2H: 2 desde 2025: 0V-1E-1D · 2.0 goles/partido · +2.5 en 0%  
+• Bajas: Guimaraes: sin bajas; Alverca: 3 fuera, 2 duda (Yaya Bojang, Chiquinho, Sabit Abdulai)  
+• Favorito de las casas: Guimaraes @ 1.98  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 3.8: total +9.5 55% · Guimaraes +5.5 56% · Alverca +4.5 34%  
+Tarjetas 2.3 - 2.9: total +5.5 41% · Guimaraes +2.5 40% · Alverca +2.5 55%  
+Faltas 13.4 - 13.5: total +26.5 51% · Guimaraes +13.5 47% · Alverca +13.5 48%  
+Tiros a puerta 5.0 - 3.4: total +8.5 47% · Guimaraes +4.5 55% · Alverca +3.5 44%  
+🧩 Crear apuesta: Menos de 4.5 córners de Alverca + Menos de 2.5 tarjetas de Guimaraes → prob. 40%, cuota justa 2.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Alverca + Menos de 2.5 tarjetas de Guimaraes + Menos de 3.5 tiros a puerta de Alverca → prob. 25%, cuota justa 4.03  
+
+## Guimaraes vs Alverca — 13/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 3.5 córners de Alverca** @ **1.68** (Unibet) · prob 52% vs casas 55% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.70 - 0.97)  
+1 47% · X 29% · 2 24%  
+1X 76% · X2 53% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Guimaraes ✅➖❌➖➖ | Alverca ❌❌➖✅✅  
+• H2H: 2 desde 2025: 0V-1E-1D · 2.0 goles/partido · +2.5 en 0%  
+• Bajas: Guimaraes: sin bajas; Alverca: 3 fuera, 2 duda (Yaya Bojang, Chiquinho, Sabit Abdulai)  
+• Favorito de las casas: Guimaraes @ 1.98  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 3.8: total +9.5 55% · Guimaraes +5.5 56% · Alverca +4.5 34%  
+Tarjetas 2.3 - 2.9: total +5.5 41% · Guimaraes +2.5 40% · Alverca +2.5 55%  
+Faltas 13.4 - 13.5: total +26.5 51% · Guimaraes +13.5 47% · Alverca +13.5 48%  
+Tiros a puerta 5.0 - 3.4: total +8.5 47% · Guimaraes +4.5 55% · Alverca +3.5 44%  
+🧩 Crear apuesta: Menos de 4.5 córners de Alverca + Menos de 2.5 tarjetas de Guimaraes → prob. 40%, cuota justa 2.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Alverca + Menos de 2.5 tarjetas de Guimaraes + Menos de 3.5 tiros a puerta de Alverca → prob. 25%, cuota justa 4.03  
+
+## Guimaraes vs Alverca — 13/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 4.5 córners de Alverca** @ **1.53** (Unibet) · prob 63% vs casas 60% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.70 - 0.97)  
 1 47% · X 29% · 2 24%  
