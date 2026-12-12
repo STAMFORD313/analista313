@@ -2,10 +2,10 @@
  "alpha": 0.05,
  "k": 12.0,
  "sub_w": 0.25,
- "n_test": 180544,
+ "n_test": 180610,
  "stats": {
   "goles": {
-   "ll": 0.272,
+   "ll": 0.2719,
    "ll_media": 0.3105,
    "ll_propia": 0.2841,
    "se_propia": 0.0004
@@ -19,7 +19,7 @@
   "cards": {
    "ll": 0.4141,
    "ll_media": 0.4241,
-   "ll_propia": 0.4356,
+   "ll_propia": 0.4355,
    "se_propia": 0.0006
   },
   "asist": {
