@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 12/12/2026 14:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 12/12/2026 15:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## borees vs Gaga — 12/12 · 14:58
+## cl1vlind vs SPACE — 12/12 · 15:28
 
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana borees** @ **2.38** (Unibet) · prob 48% vs casas 36% · ventaja +16%
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana cl1vlind** @ **2.30** (Unibet) · prob 48% vs casas 38% · ventaja +11%
 
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 101.078 partidos)  
-Goles esperados: borees 2.53 · Gaga 2.32  
-Ganador: borees 49% · empate 19% · Gaga 33%  
-Total: más de 4.5 goles 53% · menos 47%  
-Hándicap borees: −1.5 27% · −2.5 14%  
+📊 **Escenarios** (Poisson por jugador, 101.110 partidos)  
+Goles esperados: cl1vlind 3.02 · SPACE 2.69  
+Ganador: cl1vlind 48% · empate 19% · SPACE 33%  
+Total: más de 5.5 goles 51% · menos 49%  
+Hándicap cl1vlind: −1.5 31% · −2.5 18%  
 🔎 **Claves**  
-• Forma: borees ❌❌➖➖❌ | Gaga ❌❌➖➖❌  
-• Partidos: borees 1344 | Gaga 1538  
-• Liga: FA Cup  
-• Unibet: 1 2.38 · X 3.15 · 2 2.38 (sin margen 36%/27%/36%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.38 (+16%) · Paf España 2.38 (+16%)  
-
-## A1ose vs cl1vlind — 12/12 · 15:04
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana cl1vlind** @ **2.75** (Unibet) · prob 44% vs casas 32% · ventaja +22%
-
-- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 101.078 partidos)  
-Goles esperados: A1ose 3.10 · cl1vlind 3.30  
-Ganador: A1ose 38% · empate 18% · cl1vlind 44%  
-Total: más de 6.5 goles 46% · menos 54%  
-Hándicap cl1vlind: −1.5 30% · −2.5 18%  
-🔎 **Claves**  
-• Forma: A1ose ❌❌➖➖❌ | cl1vlind ✅➖✅❌✅  
-• Partidos: A1ose 1618 | cl1vlind 1277  
+• Forma: cl1vlind ✅❌✅✅❌ | SPACE ❌➖✅✅❌  
+• Partidos: cl1vlind 1279 | SPACE 478  
 • Liga: LaLiga  
-• Unibet: 1 2.04 · X 3.40 · 2 2.75 (sin margen 43%/26%/32%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.75 (+21%) · Paf España 2.75 (+21%)  
+• Unibet: 1 2.30 · X 2.60 · 2 3.00 (sin margen 38%/33%/29%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.30 (+11%) · Paf España 2.30 (+11%)  
 
-## pecata1505 vs dani — 12/12 · 15:10
+## lzrn vs chevare — 12/12 · 15:52
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana pecata1505** @ **4.75** (Unibet) · prob 22% vs casas 18% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana chevare** @ **1.75** (Unibet) · prob 62% vs casas 50% · ventaja +9%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 101.078 partidos)  
-Goles esperados: pecata1505 2.22 · dani 3.05  
-Ganador: pecata1505 22% · empate 19% · dani 59%  
-Total: más de 5.5 goles 43% · menos 57%  
-Hándicap dani: −1.5 38% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 101.110 partidos)  
+Goles esperados: lzrn 2.55 · chevare 3.90  
+Ganador: lzrn 21% · empate 16% · chevare 62%  
+Total: más de 6.5 goles 47% · menos 53%  
+Hándicap chevare: −1.5 47% · −2.5 32%  
 🔎 **Claves**  
-• Forma: pecata1505 ❌✅❌❌❌ | dani ❌✅❌❌✅  
-• Partidos: pecata1505 287 | dani 263  
-• Liga: Serie A  
-• Unibet: 1 4.75 · X 5.20 · 2 1.33 (sin margen 18%/17%/65%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 4.75 (+6%) · Paf España 4.75 (+6%)  
+• Forma: lzrn ✅✅❌➖❌ | chevare ✅✅➖✅✅  
+• Partidos: lzrn 1055 | chevare 959  
+• Liga: Champions League B  
+• Unibet: 1 3.15 · X 3.90 · 2 1.75 (sin margen 28%/22%/50%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.75 (+9%) · Paf España 1.75 (+9%)  
+
+## llulle vs Krkula — 12/12 · 15:52
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Empate** @ **6.00** (Unibet) · prob 18% vs casas 14% · ventaja +9%
+
+- ❌ Valor: ventaja +9% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 101.110 partidos)  
+Goles esperados: llulle 2.57 · Krkula 3.43  
+Ganador: llulle 26% · empate 18% · Krkula 56%  
+Total: más de 6.5 goles 39% · menos 61%  
+Hándicap Krkula: −1.5 39% · −2.5 24%  
+🔎 **Claves**  
+• Forma: llulle ❌❌➖❌❌ | Krkula ❌❌✅❌❌  
+• Partidos: llulle 1129 | Krkula 1029  
+• Liga: Champions League B  
+• Unibet: 1 3.60 · X 6.00 · 2 1.41 (sin margen 24%/14%/61%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.00 (+9%) · Paf España 6.00 (+9%)  
 
