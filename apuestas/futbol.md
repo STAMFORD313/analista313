@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 12/12/2026 09:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 12/12/2026 10:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Erzurumspor vs Kasimpasa — 12/12 · 11:30
 
