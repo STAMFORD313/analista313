@@ -18,12 +18,12 @@
   "se": 0.00131
  },
  "nhl": {
-  "rho": 0.0447,
+  "rho": 0.0445,
   "sd_margin": 2.57,
   "sd_total": 2.3,
-  "n_test": 1490,
-  "ll_indep": 1.36641,
-  "ll_copula": 1.36577,
+  "n_test": 1492,
+  "ll_indep": 1.36603,
+  "ll_copula": 1.36542,
   "se": 0.00073
  }
 }
