@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 12/12/2026 22:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Duka vs Hyper — 12/12 · 22:28
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Hyper** @ **2.10** (Unibet) · prob 52% vs casas 41% · ventaja +9%
-
-- ❌ Valor: ventaja +9% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 101.491 partidos)  
-Goles esperados: Duka 2.39 · Hyper 3.04  
-Ganador: Duka 29% · empate 19% · Hyper 52%  
-Total: más de 5.5 goles 46% · menos 54%  
-Hándicap Hyper: −1.5 35% · −2.5 21%  
-🔎 **Claves**  
-• Forma: Duka ✅❌❌❌✅ | Hyper ❌➖❌✅❌  
-• Partidos: Duka 1395 | Hyper 1033  
-• Liga: LaLiga  
-• Unibet: 1 2.33 · X 4.10 · 2 2.10 (sin margen 37%/21%/41%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.10 (+9%) · Paf España 2.10 (+9%)  
-
-## Lufy vs aguuero — 12/12 · 22:32
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana aguuero** @ **1.71** (Unibet) · prob 65% vs casas 51% · ventaja +11%
-
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 101.491 partidos)  
-Goles esperados: Lufy 4.22 · aguuero 5.64  
-Ganador: Lufy 25% · empate 11% · aguuero 65%  
-Total: más de 9.5 goles 52% · menos 48%  
-Hándicap aguuero: −1.5 49% · −2.5 36%  
-🔎 **Claves**  
-• Forma: Lufy ❌❌❌❌❌ | aguuero ➖❌✅➖❌  
-• Partidos: Lufy 1195 | aguuero 333  
-• Liga: Champions League B 2x6  
-• Unibet: 1 2.85 · X 4.90 · 2 1.71 (sin margen 31%/18%/51%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.71 (+11%) · Paf España 1.71 (+11%)  
+Actualizado 12/12/2026 22:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kholys vs kirman — 12/12 · 22:58
 
@@ -76,6 +38,44 @@ Hándicap Solya: −1.5 69% · −2.5 57%
 • Partidos: Solya 544 | Kosta 469  
 • Liga: Argentina Super League 2x6  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## hrk vs kirman — 12/12 · 23:10
+
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana kirman** @ **3.15** (Unibet) · prob 44% vs casas 28% · ventaja +39%
+
+- ❌ Valor: ventaja +39% (mín. 18% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 101.516 partidos)  
+Goles esperados: hrk 2.68 · kirman 2.96  
+Ganador: hrk 35% · empate 21% · kirman 44%  
+Total: más de 5.5 goles 49% · menos 51%  
+Hándicap kirman: −1.5 30% · −2.5 17%  
+🔎 **Claves**  
+• Forma: hrk ➖✅❌✅✅ | kirman ✅✅✅✅✅  
+• Partidos: hrk 1249 | kirman 1093  
+• Liga: Portugal Primera  
+• Unibet: 1 1.68 · X 4.40 · 2 3.15 (sin margen 52%/20%/28%) · ventaja +39%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.15 (+39%) · Paf España 3.15 (+39%)  
+
+## Kholys vs KravaRK — 12/12 · 23:10
+
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana Kholys** @ **2.30** (Unibet) · prob 49% vs casas 38% · ventaja +14%
+
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 101.516 partidos)  
+Goles esperados: Kholys 3.20 · KravaRK 2.59  
+Ganador: Kholys 49% · empate 20% · KravaRK 30%  
+Total: más de 5.5 goles 52% · menos 48%  
+Hándicap Kholys: −1.5 35% · −2.5 21%  
+🔎 **Claves**  
+• Forma: Kholys ✅❌❌✅✅ | KravaRK ❌➖❌❌❌  
+• Partidos: Kholys 823 | KravaRK 716  
+• Liga: Portugal Primera  
+• Unibet: 1 2.30 · X 3.00 · 2 2.55 (sin margen 37%/29%/34%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.30 (+14%) · Paf España 2.30 (+14%)  
 
 ## fantazer vs Uruchi — 12/12 · 23:28
 
