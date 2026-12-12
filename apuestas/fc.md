@@ -1,42 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 12/12/2026 12:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 12/12/2026 13:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Lx7ss vs Gaga — 12/12 · 13:10
+## Lx7ss vs borees — 12/12 · 13:34
 
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Lx7ss** @ **2.48** (Unibet) · prob 47% vs casas 35% · ventaja +16%
+👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Lx7ss** @ **2.65** (Unibet) · prob 42% vs casas 33% · ventaja +10%
 
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 100.972 partidos)  
-Goles esperados: Lx7ss 2.75 · Gaga 2.67  
-Ganador: Lx7ss 47% · empate 18% · Gaga 35%  
+📊 **Escenarios** (Poisson por jugador, 100.998 partidos)  
+Goles esperados: Lx7ss 3.14 · borees 3.34  
+Ganador: Lx7ss 42% · empate 17% · borees 42%  
+Total: más de 6.5 goles 47% · menos 53%  
+Hándicap borees: −1.5 30% · −2.5 18%  
+🔎 **Claves**  
+• Forma: Lx7ss ➖❌✅❌✅ | borees ➖❌❌✅❌  
+• Partidos: Lx7ss 1534 | borees 1339  
+• Liga: FA Cup  
+• Unibet: 1 2.65 · X 4.60 · 2 1.82 (sin margen 33%/19%/48%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.65 (+10%) · Paf España 2.65 (+10%)  
+
+## Bomb1to vs d1pseN — 12/12 · 13:37
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana d1pseN** @ **3.20** (Unibet) · prob 34% vs casas 27% · ventaja +9%
+
+- ❌ Valor: ventaja +9% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 100.998 partidos)  
+Goles esperados: Bomb1to 2.82 · d1pseN 2.65  
+Ganador: Bomb1to 46% · empate 20% · d1pseN 34%  
 Total: más de 5.5 goles 46% · menos 54%  
-Hándicap Lx7ss: −1.5 27% · −2.5 14%  
+Hándicap Bomb1to: −1.5 28% · −2.5 15%  
 🔎 **Claves**  
-• Forma: Lx7ss ✅➖➖❌✅ | Gaga ❌❌➖❌❌  
-• Partidos: Lx7ss 1532 | Gaga 1531  
-• Liga: FA Cup  
-• Unibet: 1 2.48 · X 3.40 · 2 2.20 (sin margen 35%/26%/39%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.48 (+16%) · Paf España 2.48 (+16%)  
-
-## borees vs Jokadinho — 12/12 · 13:10
-
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana borees** @ **2.17** (Unibet) · prob 51% vs casas 40% · ventaja +11%
-
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 100.972 partidos)  
-Goles esperados: borees 3.35 · Jokadinho 2.83  
-Ganador: borees 51% · empate 17% · Jokadinho 32%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap borees: −1.5 34% · −2.5 21%  
-🔎 **Claves**  
-• Forma: borees ❌✅➖❌❌ | Jokadinho ✅➖✅✅✅  
-• Partidos: borees 1337 | Jokadinho 1387  
-• Liga: FA Cup  
-• Unibet: 1 2.17 · X 4.20 · 2 2.23 (sin margen 40%/21%/39%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.17 (+11%) · Paf España 2.17 (+11%)  
+• Forma: Bomb1to ✅➖➖➖✅ | d1pseN ❌✅➖➖❌  
+• Partidos: Bomb1to 1854 | d1pseN 540  
+• Liga: Champions League B  
+• Unibet: 1 2.17 · X 2.63 · 2 3.20 (sin margen 40%/33%/27%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.20 (+9%) · Paf España 3.20 (+9%)  
 
