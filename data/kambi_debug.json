@@ -1,12 +1,8 @@
 {
  "nba": {
-  "kambi": 11,
-  "ejemplo_kambi": [
-   "Washington Wizards vs Charlotte Hornets 2026-12-13 00:12:00+00:00",
-   "Philadelphia 76ers vs Orlando Magic 2026-12-13 00:40:00+00:00",
-   "Cleveland Cavaliers vs Golden State Warriors 2026-12-13 01:12:00+00:00"
-  ],
-  "buscado": "Sacramento Kings vs New Orleans Pelicans 2026-12-14T02:00Z",
-  "hora": "2026-12-13 01:26"
+  "kambi": 0,
+  "ejemplo_kambi": [],
+  "buscado": "Orlando Magic vs Philadelphia 76ers 2026-12-15T00:00Z",
+  "hora": "2026-12-13 12:00"
  }
 }

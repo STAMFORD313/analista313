@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 13/12/2026 12:33 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 13/12/2026 13:04 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Anderlecht vs Charleroi — 13/12 · 13:30
 

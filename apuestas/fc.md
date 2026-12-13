@@ -1,61 +1,58 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 13/12/2026 12:33 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 13/12/2026 13:04 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Int1liGenT vs Gaga — 13/12 · 12:48
+## TikitakaMaster vs Grellz — 13/12 · 13:08
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Int1liGenT** @ **2.55** (Unibet) · prob 44% vs casas 34% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana TikitakaMaster** @ **1.24** (cuota justa (sin casa)) · prob 80% vs casas 80% · ventaja +0%
 
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 102.154 partidos)  
-Goles esperados: Int1liGenT 2.57 · Gaga 2.27  
-Ganador: Int1liGenT 44% · empate 19% · Gaga 38%  
-Total: más de 4.5 goles 53% · menos 47%  
-Hándicap Int1liGenT: −1.5 29% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 102.177 partidos)  
+Goles esperados: TikitakaMaster 5.26 · Grellz 2.88  
+Ganador: TikitakaMaster 80% · empate 10% · Grellz 10%  
+Total: más de 8.5 goles 43% · menos 57%  
+Hándicap TikitakaMaster: −1.5 62% · −2.5 48%  
 🔎 **Claves**  
-• Forma: Int1liGenT ❌❌✅❌✅ | Gaga ❌✅✅❌➖  
-• Partidos: Int1liGenT 582 | Gaga 1561  
-• Liga: World Cup A  
-• Unibet: 1 2.55 · X 4.80 · 2 1.85 (sin margen 34%/18%/47%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+11%) · Paf España 2.55 (+11%)  
+• Forma: TikitakaMaster ➖✅✅➖✅ | Grellz ✅❌➖➖❌  
+• Partidos: TikitakaMaster 1094 | Grellz 1446  
+• Liga: Champions League A 2x6  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
-## RuBIX vs A1ose — 13/12 · 12:51
+## Legion vs Radahn — 13/12 · 13:27
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana RuBIX** @ **2.43** (Unibet) · prob 46% vs casas 36% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · Volta Seria A · **Gana Radahn** @ **1.24** (cuota justa (sin casa)) · prob 81% vs casas 81% · ventaja +0%
 
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 102.154 partidos)  
-Goles esperados: RuBIX 3.32 · A1ose 3.01  
-Ganador: RuBIX 46% · empate 16% · A1ose 38%  
-Total: más de 6.5 goles 45% · menos 55%  
-Hándicap RuBIX: −1.5 31% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 102.177 partidos)  
+Goles esperados: Legion 2.30 · Radahn 4.87  
+Ganador: Legion 9% · empate 10% · Radahn 81%  
+Total: más de 7.5 goles 43% · menos 57%  
+Hándicap Radahn: −1.5 65% · −2.5 50%  
 🔎 **Claves**  
-• Forma: RuBIX ❌✅✅❌❌ | A1ose ✅❌✅✅❌  
-• Partidos: RuBIX 820 | A1ose 1642  
-• Liga: World Cup B  
-• Unibet: 1 2.43 · X 4.00 · 2 2.05 (sin margen 36%/22%/42%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.43 (+11%) · Paf España 2.43 (+11%)  
+• Forma: Legion ❌✅❌✅❌ | Radahn ❌✅➖✅➖  
+• Partidos: Legion 1976 | Radahn 1514  
+• Liga: Volta Seria A  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
-## Edwardson vs Jekunam — 13/12 · 12:54
+## Radahn vs Legion — 13/12 · 14:12
 
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Edwardson** @ **2.55** (Unibet) · prob 42% vs casas 34% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · Volta Seria A · **Gana Radahn** @ **1.24** (cuota justa (sin casa)) · prob 81% vs casas 81% · ventaja +0%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 102.154 partidos)  
-Goles esperados: Edwardson 2.20 · Jekunam 2.26  
-Ganador: Edwardson 42% · empate 19% · Jekunam 39%  
-Total: más de 4.5 goles 46% · menos 54%  
-Hándicap Jekunam: −1.5 24% · −2.5 12%  
+📊 **Escenarios** (Poisson por jugador, 102.177 partidos)  
+Goles esperados: Radahn 4.87 · Legion 2.30  
+Ganador: Radahn 81% · empate 10% · Legion 9%  
+Total: más de 7.5 goles 43% · menos 57%  
+Hándicap Radahn: −1.5 65% · −2.5 50%  
 🔎 **Claves**  
-• Forma: Edwardson ❌✅✅❌✅ | Jekunam ✅❌✅✅❌  
-• Partidos: Edwardson 1784 | Jekunam 1677  
-• Liga: Bundesliga  
-• Unibet: 1 2.55 · X 4.35 · 2 1.91 (sin margen 34%/20%/46%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+6%) · Paf España 2.55 (+6%)  
+• Forma: Radahn ❌✅➖✅➖ | Legion ❌✅❌✅❌  
+• Partidos: Radahn 1514 | Legion 1976  
+• Liga: Volta Seria A  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
