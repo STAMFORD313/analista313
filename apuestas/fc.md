@@ -1,23 +1,23 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 13/12/2026 10:33 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 13/12/2026 11:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## cl1vlind vs RuBIX — 13/12 · 10:43
+## Jokadinho vs Int1liGenT — 13/12 · 11:12
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana cl1vlind** @ **3.05** (Unibet) · prob 35% vs casas 29% · ventaja +7%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Int1liGenT** @ **1.97** (Unibet) · prob 55% vs casas 45% · ventaja +9%
 
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 102.048 partidos)  
-Goles esperados: cl1vlind 2.98 · RuBIX 3.32  
-Ganador: cl1vlind 35% · empate 16% · RuBIX 49%  
-Total: más de 6.5 goles 44% · menos 56%  
-Hándicap RuBIX: −1.5 32% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 102.076 partidos)  
+Goles esperados: Jokadinho 2.67 · Int1liGenT 3.49  
+Ganador: Jokadinho 29% · empate 16% · Int1liGenT 55%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap Int1liGenT: −1.5 39% · −2.5 24%  
 🔎 **Claves**  
-• Forma: cl1vlind ➖✅❌❌❌ | RuBIX ✅✅❌❌✅  
-• Partidos: cl1vlind 1295 | RuBIX 814  
-• Liga: Serie A  
-• Unibet: 1 3.05 · X 4.25 · 2 1.72 (sin margen 29%/21%/51%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.05 (+7%) · Paf España 3.05 (+7%)  
+• Forma: Jokadinho ✅❌✅✅➖ | Int1liGenT ✅❌❌✅✅  
+• Partidos: Jokadinho 1411 | Int1liGenT 576  
+• Liga: World Cup A  
+• Unibet: 1 2.28 · X 5.20 · 2 1.97 (sin margen 39%/17%/45%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.97 (+9%) · Paf España 1.97 (+9%)  
 
