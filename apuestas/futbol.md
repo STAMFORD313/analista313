@@ -1,220 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 13/12/2026 17:33 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## AEK vs Volos NFC — 13/12 · 18:00
-
-👀 candidata · 🇬🇷 Super League · **Gana AEK** @ **1.14** (Bwin) · prob 86% vs casas 86% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.61 - 0.56)  
-1 87% · X 10% · 2 3%  
-1X 97% · X2 13% · 12 90%  
-+1.5 83% · +2.5 61% · +3.5 39% · Ambos marcan 40%  
-Marcadores: 2-0 14% · 3-0 12% · 1-0 11% · 4-0 8%  
-🔎 **Claves**  
-• Forma: AEK ✅❌✅✅✅ | Volos NFC ❌❌❌➖❌  
-• H2H: 17 desde 2019: 12V-2E-3D · 3.2 goles/partido · +2.5 en 71%  
-• Bajas: AEK: sin bajas; Volos NFC: sin bajas  
-• Favorito de las casas: AEK @ 1.14  
-📐 **Estadísticas esperadas**  
-Córners 7.3 - 2.3: total +9.5 49% · AEK +4.5 77% · Volos NFC +4.5 11%  
-Tarjetas 2.1 - 3.2: total +5.5 42% · AEK +2.5 34% · Volos NFC +2.5 61%  
-Faltas 15.1 - 15.4: total +30.5 49% · AEK +15.5 44% · Volos NFC +15.5 47%  
-Tiros a puerta 7.4 - 2.3: total +8.5 61% · AEK +4.5 82% · Volos NFC +3.5 20%  
-🧩 Crear apuesta: Menos de 4.5 córners de Volos NFC + Más de 4.5 tiros a puerta de AEK + Menos de 2.5 tarjetas de AEK → prob. 50%, cuota justa 2.02 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Volos NFC + Más de 4.5 tiros a puerta de AEK + Menos de 2.5 tarjetas de AEK + Más de 2.5 goles + Menos de 15.5 faltas de AEK → prob. 20%, cuota justa 5.01  
-
-## Parma vs Fiorentina — 13/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Parma +1 (hándicap asiático)** @ **1.88** (mejor del mercado) · prob 52% vs casas 52% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.14 - 1.47)  
-1 24% · X 28% · 2 48%  
-1X 52% · X2 76% · 12 72%  
-+1.5 74% · +2.5 48% · +3.5 27% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
-🔎 **Claves**  
-• Forma: Parma ✅❌❌❌❌ | Fiorentina ✅➖❌❌✅  
-• H2H: 28 desde 2005: 6V-12E-10D · 2.5 goles/partido · +2.5 en 43%  
-• Bajas: Parma: 0 fuera, 2 duda; Fiorentina: 4 fuera, 3 duda (Giovanni Fabbian, Luca Ranieri, Marin Pongracic)  
-• Favorito de las casas: Fiorentina @ 1.58  
-📐 **Estadísticas esperadas**  
-Córners 3.6 - 5.2: total +9.5 39% · Parma +5.5 19% · Fiorentina +4.5 55%  
-Tarjetas 1.9 - 2.0: total +3.5 53% · Parma +1.5 57% · Fiorentina +2.5 31%  
-Faltas 12.0 - 13.2: total +22.5 68% · Parma +11.5 53% · Fiorentina +11.5 66%  
-Tiros a puerta 3.7 - 5.3: total +9.5 41% · Parma +5.5 19% · Fiorentina +4.5 58%  
-🧩 Crear apuesta: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina → prob. 48%, cuota justa 2.10 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina + Más de 22.5 faltas → prob. 31%, cuota justa 3.26  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.98 (producto de piernas) · prob. 48% · ventaja -6%  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Parma + Menos de 2.5 tarjetas de Fiorentina): cuota Unibet aprox. 1.77 (producto de piernas) · prob. 56% · ventaja -0%  
-
-## Parma vs Fiorentina — 13/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners** @ **1.13** (Unibet) · prob 78% vs casas 81% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.14 - 1.47)  
-1 24% · X 28% · 2 48%  
-1X 52% · X2 76% · 12 72%  
-+1.5 74% · +2.5 48% · +3.5 27% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
-🔎 **Claves**  
-• Forma: Parma ✅❌❌❌❌ | Fiorentina ✅➖❌❌✅  
-• H2H: 28 desde 2005: 6V-12E-10D · 2.5 goles/partido · +2.5 en 43%  
-• Bajas: Parma: 0 fuera, 2 duda; Fiorentina: 4 fuera, 3 duda (Giovanni Fabbian, Luca Ranieri, Marin Pongracic)  
-• Favorito de las casas: Fiorentina @ 1.58  
-📐 **Estadísticas esperadas**  
-Córners 3.6 - 5.2: total +9.5 39% · Parma +5.5 19% · Fiorentina +4.5 55%  
-Tarjetas 1.9 - 2.0: total +3.5 53% · Parma +1.5 57% · Fiorentina +2.5 31%  
-Faltas 12.0 - 13.2: total +22.5 68% · Parma +11.5 53% · Fiorentina +11.5 66%  
-Tiros a puerta 3.7 - 5.3: total +9.5 41% · Parma +5.5 19% · Fiorentina +4.5 58%  
-🧩 Crear apuesta: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina → prob. 48%, cuota justa 2.10 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina + Más de 22.5 faltas → prob. 31%, cuota justa 3.26  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.98 (producto de piernas) · prob. 48% · ventaja -6%  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Parma + Menos de 2.5 tarjetas de Fiorentina): cuota Unibet aprox. 1.77 (producto de piernas) · prob. 56% · ventaja -0%  
-
-## Parma vs Fiorentina — 13/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 7.5 córners** @ **3.40** (Unibet) · prob 31% vs casas 27% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.14 - 1.47)  
-1 24% · X 28% · 2 48%  
-1X 52% · X2 76% · 12 72%  
-+1.5 74% · +2.5 48% · +3.5 27% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
-🔎 **Claves**  
-• Forma: Parma ✅❌❌❌❌ | Fiorentina ✅➖❌❌✅  
-• H2H: 28 desde 2005: 6V-12E-10D · 2.5 goles/partido · +2.5 en 43%  
-• Bajas: Parma: 0 fuera, 2 duda; Fiorentina: 4 fuera, 3 duda (Giovanni Fabbian, Luca Ranieri, Marin Pongracic)  
-• Favorito de las casas: Fiorentina @ 1.58  
-📐 **Estadísticas esperadas**  
-Córners 3.6 - 5.2: total +9.5 39% · Parma +5.5 19% · Fiorentina +4.5 55%  
-Tarjetas 1.9 - 2.0: total +3.5 53% · Parma +1.5 57% · Fiorentina +2.5 31%  
-Faltas 12.0 - 13.2: total +22.5 68% · Parma +11.5 53% · Fiorentina +11.5 66%  
-Tiros a puerta 3.7 - 5.3: total +9.5 41% · Parma +5.5 19% · Fiorentina +4.5 58%  
-🧩 Crear apuesta: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina → prob. 48%, cuota justa 2.10 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina + Más de 22.5 faltas → prob. 31%, cuota justa 3.26  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.98 (producto de piernas) · prob. 48% · ventaja -6%  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Parma + Menos de 2.5 tarjetas de Fiorentina): cuota Unibet aprox. 1.77 (producto de piernas) · prob. 56% · ventaja -0%  
-
-## Parma vs Fiorentina — 13/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Más de 1.5 córners de Parma** @ **1.08** (Unibet) · prob 84% vs casas 85% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.14 - 1.47)  
-1 24% · X 28% · 2 48%  
-1X 52% · X2 76% · 12 72%  
-+1.5 74% · +2.5 48% · +3.5 27% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
-🔎 **Claves**  
-• Forma: Parma ✅❌❌❌❌ | Fiorentina ✅➖❌❌✅  
-• H2H: 28 desde 2005: 6V-12E-10D · 2.5 goles/partido · +2.5 en 43%  
-• Bajas: Parma: 0 fuera, 2 duda; Fiorentina: 4 fuera, 3 duda (Giovanni Fabbian, Luca Ranieri, Marin Pongracic)  
-• Favorito de las casas: Fiorentina @ 1.58  
-📐 **Estadísticas esperadas**  
-Córners 3.6 - 5.2: total +9.5 39% · Parma +5.5 19% · Fiorentina +4.5 55%  
-Tarjetas 1.9 - 2.0: total +3.5 53% · Parma +1.5 57% · Fiorentina +2.5 31%  
-Faltas 12.0 - 13.2: total +22.5 68% · Parma +11.5 53% · Fiorentina +11.5 66%  
-Tiros a puerta 3.7 - 5.3: total +9.5 41% · Parma +5.5 19% · Fiorentina +4.5 58%  
-🧩 Crear apuesta: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina → prob. 48%, cuota justa 2.10 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina + Más de 22.5 faltas → prob. 31%, cuota justa 3.26  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.98 (producto de piernas) · prob. 48% · ventaja -6%  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Parma + Menos de 2.5 tarjetas de Fiorentina): cuota Unibet aprox. 1.77 (producto de piernas) · prob. 56% · ventaja -0%  
-
-## Parma vs Fiorentina — 13/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 2.5 córners de Parma** @ **3.25** (Unibet) · prob 31% vs casas 28% · ventaja +1%
-
-- ❌ Valor: ventaja +1% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.14 - 1.47)  
-1 24% · X 28% · 2 48%  
-1X 52% · X2 76% · 12 72%  
-+1.5 74% · +2.5 48% · +3.5 27% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
-🔎 **Claves**  
-• Forma: Parma ✅❌❌❌❌ | Fiorentina ✅➖❌❌✅  
-• H2H: 28 desde 2005: 6V-12E-10D · 2.5 goles/partido · +2.5 en 43%  
-• Bajas: Parma: 0 fuera, 2 duda; Fiorentina: 4 fuera, 3 duda (Giovanni Fabbian, Luca Ranieri, Marin Pongracic)  
-• Favorito de las casas: Fiorentina @ 1.58  
-📐 **Estadísticas esperadas**  
-Córners 3.6 - 5.2: total +9.5 39% · Parma +5.5 19% · Fiorentina +4.5 55%  
-Tarjetas 1.9 - 2.0: total +3.5 53% · Parma +1.5 57% · Fiorentina +2.5 31%  
-Faltas 12.0 - 13.2: total +22.5 68% · Parma +11.5 53% · Fiorentina +11.5 66%  
-Tiros a puerta 3.7 - 5.3: total +9.5 41% · Parma +5.5 19% · Fiorentina +4.5 58%  
-🧩 Crear apuesta: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina → prob. 48%, cuota justa 2.10 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina + Más de 22.5 faltas → prob. 31%, cuota justa 3.26  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.98 (producto de piernas) · prob. 48% · ventaja -6%  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Parma + Menos de 2.5 tarjetas de Fiorentina): cuota Unibet aprox. 1.77 (producto de piernas) · prob. 56% · ventaja -0%  
-
-## Parma vs Fiorentina — 13/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Más de 2.5 córners de Fiorentina** @ **1.08** (Unibet) · prob 84% vs casas 84% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.14 - 1.47)  
-1 24% · X 28% · 2 48%  
-1X 52% · X2 76% · 12 72%  
-+1.5 74% · +2.5 48% · +3.5 27% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
-🔎 **Claves**  
-• Forma: Parma ✅❌❌❌❌ | Fiorentina ✅➖❌❌✅  
-• H2H: 28 desde 2005: 6V-12E-10D · 2.5 goles/partido · +2.5 en 43%  
-• Bajas: Parma: 0 fuera, 2 duda; Fiorentina: 4 fuera, 3 duda (Giovanni Fabbian, Luca Ranieri, Marin Pongracic)  
-• Favorito de las casas: Fiorentina @ 1.58  
-📐 **Estadísticas esperadas**  
-Córners 3.6 - 5.2: total +9.5 39% · Parma +5.5 19% · Fiorentina +4.5 55%  
-Tarjetas 1.9 - 2.0: total +3.5 53% · Parma +1.5 57% · Fiorentina +2.5 31%  
-Faltas 12.0 - 13.2: total +22.5 68% · Parma +11.5 53% · Fiorentina +11.5 66%  
-Tiros a puerta 3.7 - 5.3: total +9.5 41% · Parma +5.5 19% · Fiorentina +4.5 58%  
-🧩 Crear apuesta: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina → prob. 48%, cuota justa 2.10 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina + Más de 22.5 faltas → prob. 31%, cuota justa 3.26  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.98 (producto de piernas) · prob. 48% · ventaja -6%  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Parma + Menos de 2.5 tarjetas de Fiorentina): cuota Unibet aprox. 1.77 (producto de piernas) · prob. 56% · ventaja -0%  
-
-## Parma vs Fiorentina — 13/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 4.5 córners de Fiorentina** @ **2.35** (Unibet) · prob 42% vs casas 39% · ventaja -1%
-
-- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.14 - 1.47)  
-1 24% · X 28% · 2 48%  
-1X 52% · X2 76% · 12 72%  
-+1.5 74% · +2.5 48% · +3.5 27% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
-🔎 **Claves**  
-• Forma: Parma ✅❌❌❌❌ | Fiorentina ✅➖❌❌✅  
-• H2H: 28 desde 2005: 6V-12E-10D · 2.5 goles/partido · +2.5 en 43%  
-• Bajas: Parma: 0 fuera, 2 duda; Fiorentina: 4 fuera, 3 duda (Giovanni Fabbian, Luca Ranieri, Marin Pongracic)  
-• Favorito de las casas: Fiorentina @ 1.58  
-📐 **Estadísticas esperadas**  
-Córners 3.6 - 5.2: total +9.5 39% · Parma +5.5 19% · Fiorentina +4.5 55%  
-Tarjetas 1.9 - 2.0: total +3.5 53% · Parma +1.5 57% · Fiorentina +2.5 31%  
-Faltas 12.0 - 13.2: total +22.5 68% · Parma +11.5 53% · Fiorentina +11.5 66%  
-Tiros a puerta 3.7 - 5.3: total +9.5 41% · Parma +5.5 19% · Fiorentina +4.5 58%  
-🧩 Crear apuesta: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina → prob. 48%, cuota justa 2.10 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina + Más de 22.5 faltas → prob. 31%, cuota justa 3.26  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.98 (producto de piernas) · prob. 48% · ventaja -6%  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Parma + Menos de 2.5 tarjetas de Fiorentina): cuota Unibet aprox. 1.77 (producto de piernas) · prob. 56% · ventaja -0%  
+Actualizado 13/12/2026 18:03 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Mechelen vs St. Gilloise — 13/12 · 18:30
 
@@ -2852,6 +2638,150 @@ Faltas 11.7 - 14.2: total +26.5 44% · Gaziantep +13.5 29% · Besiktas +13.5 55%
 Tiros a puerta 3.9 - 6.0: total +9.5 52% · Gaziantep +5.5 21% · Besiktas +4.5 69%  
 🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Gaziantep + Menos de 13.5 faltas de Gaziantep + Menos de 5.5 córners de Gaziantep → prob. 39%, cuota justa 2.56 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 5.5 tiros a puerta de Gaziantep + Menos de 13.5 faltas de Gaziantep + Menos de 5.5 córners de Gaziantep + Menos de 2.5 tarjetas de Besiktas → prob. 25%, cuota justa 3.99  
+
+## Kifisia vs OFI Crete — 14/12 · 18:00
+
+👀 candidata · 🇬🇷 Super League · **Más de 4.5 córners de Kifisia** @ **1.60** (Unibet) · prob 58% vs casas 56% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.32)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
+🔎 **Claves**  
+• Forma: Kifisia ❌✅❌➖✅ | OFI Crete ✅➖❌✅✅  
+• H2H: 6 desde 2023: 2V-3E-1D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Kifisia: sin bajas; OFI Crete: sin bajas  
+• Favorito de las casas: Kifisia @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 3.8: total +9.5 44% · Kifisia +4.5 59% · OFI Crete +4.5 33%  
+Tarjetas 2.7 - 2.7: total +5.5 46% · Kifisia +2.5 51% · OFI Crete +2.5 52%  
+Faltas 16.2 - 13.4: total +30.5 43% · Kifisia +15.5 55% · OFI Crete +15.5 28%  
+Tiros a puerta 5.7 - 3.2: total +8.5 53% · Kifisia +4.5 65% · OFI Crete +3.5 39%  
+🧩 Crear apuesta: Menos de 15.5 faltas de OFI Crete + Menos de 4.5 córners de OFI Crete + Más de 4.5 tiros a puerta de Kifisia → prob. 33%, cuota justa 3.01 (solo vale si la casa paga más)  
+
+## Kifisia vs OFI Crete — 14/12 · 18:00
+
+👀 candidata · 🇬🇷 Super League · **Menos de 5.5 córners de Kifisia** @ **1.60** (Unibet) · prob 56% vs casas 56% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.32)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
+🔎 **Claves**  
+• Forma: Kifisia ❌✅❌➖✅ | OFI Crete ✅➖❌✅✅  
+• H2H: 6 desde 2023: 2V-3E-1D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Kifisia: sin bajas; OFI Crete: sin bajas  
+• Favorito de las casas: Kifisia @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 3.8: total +9.5 44% · Kifisia +4.5 59% · OFI Crete +4.5 33%  
+Tarjetas 2.7 - 2.7: total +5.5 46% · Kifisia +2.5 51% · OFI Crete +2.5 52%  
+Faltas 16.2 - 13.4: total +30.5 43% · Kifisia +15.5 55% · OFI Crete +15.5 28%  
+Tiros a puerta 5.7 - 3.2: total +8.5 53% · Kifisia +4.5 65% · OFI Crete +3.5 39%  
+🧩 Crear apuesta: Menos de 15.5 faltas de OFI Crete + Menos de 4.5 córners de OFI Crete + Más de 4.5 tiros a puerta de Kifisia → prob. 33%, cuota justa 3.01 (solo vale si la casa paga más)  
+
+## Kifisia vs OFI Crete — 14/12 · 18:00
+
+👀 candidata · 🇬🇷 Super League · **Más de 3.5 córners de OFI Crete** @ **1.85** (Unibet) · prob 49% vs casas 48% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.32)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
+🔎 **Claves**  
+• Forma: Kifisia ❌✅❌➖✅ | OFI Crete ✅➖❌✅✅  
+• H2H: 6 desde 2023: 2V-3E-1D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Kifisia: sin bajas; OFI Crete: sin bajas  
+• Favorito de las casas: Kifisia @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 3.8: total +9.5 44% · Kifisia +4.5 59% · OFI Crete +4.5 33%  
+Tarjetas 2.7 - 2.7: total +5.5 46% · Kifisia +2.5 51% · OFI Crete +2.5 52%  
+Faltas 16.2 - 13.4: total +30.5 43% · Kifisia +15.5 55% · OFI Crete +15.5 28%  
+Tiros a puerta 5.7 - 3.2: total +8.5 53% · Kifisia +4.5 65% · OFI Crete +3.5 39%  
+🧩 Crear apuesta: Menos de 15.5 faltas de OFI Crete + Menos de 4.5 córners de OFI Crete + Más de 4.5 tiros a puerta de Kifisia → prob. 33%, cuota justa 3.01 (solo vale si la casa paga más)  
+
+## Kifisia vs OFI Crete — 14/12 · 18:00
+
+👀 candidata · 🇬🇷 Super League · **Menos de 3.5 córners de OFI Crete** @ **1.74** (Unibet) · prob 51% vs casas 52% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.32)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
+🔎 **Claves**  
+• Forma: Kifisia ❌✅❌➖✅ | OFI Crete ✅➖❌✅✅  
+• H2H: 6 desde 2023: 2V-3E-1D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Kifisia: sin bajas; OFI Crete: sin bajas  
+• Favorito de las casas: Kifisia @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 3.8: total +9.5 44% · Kifisia +4.5 59% · OFI Crete +4.5 33%  
+Tarjetas 2.7 - 2.7: total +5.5 46% · Kifisia +2.5 51% · OFI Crete +2.5 52%  
+Faltas 16.2 - 13.4: total +30.5 43% · Kifisia +15.5 55% · OFI Crete +15.5 28%  
+Tiros a puerta 5.7 - 3.2: total +8.5 53% · Kifisia +4.5 65% · OFI Crete +3.5 39%  
+🧩 Crear apuesta: Menos de 15.5 faltas de OFI Crete + Menos de 4.5 córners de OFI Crete + Más de 4.5 tiros a puerta de Kifisia → prob. 33%, cuota justa 3.01 (solo vale si la casa paga más)  
+
+## Kifisia vs OFI Crete — 14/12 · 18:00
+
+👀 candidata · 🇬🇷 Super League · **Más de 7.5 córners** @ **1.41** (Unibet) · prob 66% vs casas 64% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.32)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
+🔎 **Claves**  
+• Forma: Kifisia ❌✅❌➖✅ | OFI Crete ✅➖❌✅✅  
+• H2H: 6 desde 2023: 2V-3E-1D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Kifisia: sin bajas; OFI Crete: sin bajas  
+• Favorito de las casas: Kifisia @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 3.8: total +9.5 44% · Kifisia +4.5 59% · OFI Crete +4.5 33%  
+Tarjetas 2.7 - 2.7: total +5.5 46% · Kifisia +2.5 51% · OFI Crete +2.5 52%  
+Faltas 16.2 - 13.4: total +30.5 43% · Kifisia +15.5 55% · OFI Crete +15.5 28%  
+Tiros a puerta 5.7 - 3.2: total +8.5 53% · Kifisia +4.5 65% · OFI Crete +3.5 39%  
+🧩 Crear apuesta: Menos de 15.5 faltas de OFI Crete + Menos de 4.5 córners de OFI Crete + Más de 4.5 tiros a puerta de Kifisia → prob. 33%, cuota justa 3.01 (solo vale si la casa paga más)  
+
+## Kifisia vs OFI Crete — 14/12 · 18:00
+
+👀 candidata · 🇬🇷 Super League · **Menos de 9.5 córners** @ **1.57** (Unibet) · prob 56% vs casas 57% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.32)  
+1 43% · X 29% · 2 28%  
+1X 72% · X2 57% · 12 71%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
+🔎 **Claves**  
+• Forma: Kifisia ❌✅❌➖✅ | OFI Crete ✅➖❌✅✅  
+• H2H: 6 desde 2023: 2V-3E-1D · 2.2 goles/partido · +2.5 en 50%  
+• Bajas: Kifisia: sin bajas; OFI Crete: sin bajas  
+• Favorito de las casas: Kifisia @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 3.8: total +9.5 44% · Kifisia +4.5 59% · OFI Crete +4.5 33%  
+Tarjetas 2.7 - 2.7: total +5.5 46% · Kifisia +2.5 51% · OFI Crete +2.5 52%  
+Faltas 16.2 - 13.4: total +30.5 43% · Kifisia +15.5 55% · OFI Crete +15.5 28%  
+Tiros a puerta 5.7 - 3.2: total +8.5 53% · Kifisia +4.5 65% · OFI Crete +3.5 39%  
+🧩 Crear apuesta: Menos de 15.5 faltas de OFI Crete + Menos de 4.5 córners de OFI Crete + Más de 4.5 tiros a puerta de Kifisia → prob. 33%, cuota justa 3.01 (solo vale si la casa paga más)  
 
 ## Atalanta vs Genoa — 14/12 · 18:30
 
