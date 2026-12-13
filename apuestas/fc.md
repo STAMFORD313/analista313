@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 13/12/2026 01:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 13/12/2026 01:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Solya vs Kosta — 13/12 · 02:50
 
