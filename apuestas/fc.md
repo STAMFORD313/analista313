@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 13/12/2026 03:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 13/12/2026 03:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## hrk vs kirman — 13/12 · 03:40
+## hrk vs curuza — 13/12 · 04:04
 
-👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana kirman** @ **2.95** (Unibet) · prob 46% vs casas 30% · ventaja +35%
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana hrk** @ **2.02** (Unibet) · prob 55% vs casas 43% · ventaja +12%
 
-- ❌ Valor: ventaja +35% (mín. 17% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 101.708 partidos)  
-Goles esperados: hrk 2.68 · kirman 3.05  
-Ganador: hrk 36% · empate 18% · kirman 46%  
-Total: más de 5.5 goles 51% · menos 49%  
-Hándicap kirman: −1.5 31% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 101.727 partidos)  
+Goles esperados: hrk 3.22 · curuza 2.79  
+Ganador: hrk 55% · empate 17% · curuza 27%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap hrk: −1.5 33% · −2.5 19%  
 🔎 **Claves**  
-• Forma: hrk ✅❌➖✅➖ | kirman ❌✅✅✅➖  
-• Partidos: hrk 1266 | kirman 1110  
+• Forma: hrk ❌➖✅➖➖ | curuza ➖❌❌➖✅  
+• Partidos: hrk 1267 | curuza 1266  
 • Liga: Champions League A  
-• Unibet: 1 1.73 · X 4.50 · 2 2.95 (sin margen 51%/20%/30%) · ventaja +35%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.95 (+35%) · Paf España 2.95 (+35%)  
+• Unibet: 1 2.02 · X 3.35 · 2 2.75 (sin margen 43%/26%/31%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.02 (+12%) · Paf España 2.02 (+12%)  
 
-## Kholys vs KravaRK — 13/12 · 03:40
+## curuza vs kirman — 13/12 · 04:16
 
-👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana Kholys** @ **2.35** (Unibet) · prob 49% vs casas 37% · ventaja +14%
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana kirman** @ **1.81** (Unibet) · prob 62% vs casas 48% · ventaja +12%
 
-- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 101.708 partidos)  
-Goles esperados: Kholys 3.18 · KravaRK 2.72  
-Ganador: Kholys 49% · empate 18% · KravaRK 33%  
-Total: más de 5.5 goles 54% · menos 46%  
-Hándicap Kholys: −1.5 33% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 101.727 partidos)  
+Goles esperados: curuza 2.77 · kirman 3.66  
+Ganador: curuza 23% · empate 16% · kirman 62%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap kirman: −1.5 40% · −2.5 26%  
 🔎 **Claves**  
-• Forma: Kholys ❌❌❌✅➖ | KravaRK ❌➖✅➖❌  
-• Partidos: Kholys 840 | KravaRK 732  
+• Forma: curuza ➖❌❌➖✅ | kirman ✅✅➖✅➖  
+• Partidos: curuza 1266 | kirman 1112  
 • Liga: Champions League A  
-• Unibet: 1 2.35 · X 2.90 · 2 2.60 (sin margen 37%/30%/33%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.35 (+14%) · Paf España 2.35 (+14%)  
+• Unibet: 1 2.75 · X 4.40 · 2 1.81 (sin margen 32%/20%/48%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.81 (+11%) · Paf España 1.81 (+11%)  
 
-## w1nkos vs Tesla — 13/12 · 03:48
+## kirman vs Kholys — 13/12 · 04:28
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana w1nkos** @ **4.25** (Unibet) · prob 26% vs casas 21% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana kirman** @ **2.23** (Unibet) · prob 54% vs casas 39% · ventaja +21%
 
-- ❌ Valor: ventaja +10% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +21% (mín. 14% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 101.708 partidos)  
-Goles esperados: w1nkos 3.33 · Tesla 4.29  
-Ganador: w1nkos 26% · empate 15% · Tesla 59%  
-Total: más de 7.5 goles 49% · menos 51%  
-Hándicap Tesla: −1.5 42% · −2.5 28%  
+📊 **Escenarios** (Poisson por jugador, 101.727 partidos)  
+Goles esperados: kirman 3.60 · Kholys 2.87  
+Ganador: kirman 54% · empate 17% · Kholys 29%  
+Total: más de 6.5 goles 47% · menos 53%  
+Hándicap kirman: −1.5 37% · −2.5 24%  
 🔎 **Claves**  
-• Forma: w1nkos ✅✅❌✅✅ | Tesla ➖➖✅✅✅  
-• Partidos: w1nkos 1741 | Tesla 1566  
-• Liga: World Cup B  
-• Unibet: 1 4.25 · X 3.80 · 2 1.57 (sin margen 21%/23%/56%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 4.25 (+10%) · Paf España 4.25 (+10%)  
+• Forma: kirman ✅✅➖✅➖ | Kholys ❌✅➖❌➖  
+• Partidos: kirman 1112 | Kholys 842  
+• Liga: Champions League A  
+• Unibet: 1 2.23 · X 4.20 · 2 2.15 (sin margen 39%/21%/40%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.23 (+21%) · Paf España 2.23 (+21%)  
 
