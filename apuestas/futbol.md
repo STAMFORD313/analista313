@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 13/12/2026 02:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Vancouver Whitecaps vs St. Louis City — 13/12 · 03:00
-
-👀 candidata · 🇺🇸 MLS · **Gana Vancouver Whitecaps** @ **1.53** (Bet365) · prob 61% vs casas 61% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.22 - 1.19)  
-1 57% · X 23% · 2 20%  
-1X 80% · X2 43% · 12 77%  
-+1.5 86% · +2.5 66% · +3.5 45% · Ambos marcan 63%  
-Marcadores: 2-1 10% · 1-1 9% · 2-0 8% · 3-1 7%  
-🔎 **Claves**  
-• Forma: Vancouver Whitecaps ✅✅✅✅✅ | St. Louis City ✅✅❌✅✅  
-• H2H: 8 desde 2023: 4V-2E-2D · 3.5 goles/partido · +2.5 en 75%  
-• Bajas: Vancouver Whitecaps: 0 fuera, 5 duda; St. Louis City: 0 fuera, 3 duda  
-• Favorito de las casas: Vancouver Whitecaps @ 1.53  
+Actualizado 13/12/2026 03:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Yokohama F. Marinos vs V-Varen Nagasaki — 13/12 · 05:00
 
