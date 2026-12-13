@@ -10733,68 +10733,74 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1642113893,2026-12-13 04:00:00+00:00,ATP Challenger Nonthaburi - Final,Matthew Dellavedova,Max Purcell,spread,1.5,2.09,1.8,,,,2026-12-13 03:56:53.316406+00:00
 1642113893,2026-12-13 04:00:00+00:00,ATP Challenger Nonthaburi - Final,Matthew Dellavedova,Max Purcell,total,2.5,,,,2.92,1.4464,2026-12-13 03:56:53.316406+00:00
 1642166496,2026-12-13 05:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Tai Leonard Sach,Aryan Lakshmanan,moneyline,,1.1466,5.32,,,,2026-12-13 03:56:53.316406+00:00
-1642170240,2026-12-13 07:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Christopher Papa,Josip Simundza,moneyline,,4.22,1.2193,,,,2026-12-13 05:01:06.024555+00:00
-1642170240,2026-12-13 07:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Christopher Papa,Josip Simundza,spread,1.5,2.29,1.6135,,,,2026-12-13 05:01:06.024555+00:00
-1642170240,2026-12-13 07:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Christopher Papa,Josip Simundza,total,2.5,,,,3.08,1.3663,2026-12-13 05:01:06.024555+00:00
-1642170239,2026-12-13 09:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Yasutaka Uchiyama,Jesse Delaney,moneyline,,1.1259,5.85,,,,2026-12-13 05:01:06.024555+00:00
-1642170332,2026-12-13 19:00:00+00:00,ITF Men San Diego - Final,Manvydas Balciunas,Olaf Pieczkowski,moneyline,,1.9709,1.7937,,,,2026-12-13 05:01:06.024555+00:00
-1642170332,2026-12-13 19:00:00+00:00,ITF Men San Diego - Final,Manvydas Balciunas,Olaf Pieczkowski,spread,1.5,1.4255,2.74,,,,2026-12-13 05:01:06.024555+00:00
-1642170332,2026-12-13 19:00:00+00:00,ITF Men San Diego - Final,Manvydas Balciunas,Olaf Pieczkowski,total,2.5,,,,2.42,1.5319,2026-12-13 05:01:06.024555+00:00
-1642170344,2026-12-13 15:00:00+00:00,ATP Challenger La Paz - Final,Luis Carlos Alvarez,Lucas Andrade Da Silva,moneyline,,1.6329,2.35,,,,2026-12-13 05:01:06.024555+00:00
-1642170344,2026-12-13 15:00:00+00:00,ATP Challenger La Paz - Final,Luis Carlos Alvarez,Lucas Andrade Da Silva,spread,-1.5,2.44,1.5917,,,,2026-12-13 05:01:06.024555+00:00
-1642170344,2026-12-13 15:00:00+00:00,ATP Challenger La Paz - Final,Luis Carlos Alvarez,Lucas Andrade Da Silva,total,2.5,,,,2.54,1.5495,2026-12-13 05:01:06.024555+00:00
-1642149167,2026-12-13 08:00:00+00:00,ATP Challenger Copenhagen - Final,Arthur Cazaux,Johannus Monday,moneyline,,1.1647,5.59,,,,2026-12-13 05:01:06.024555+00:00
-1642149167,2026-12-13 08:00:00+00:00,ATP Challenger Copenhagen - Final,Arthur Cazaux,Johannus Monday,spread,-1.5,1.5291,2.64,,,,2026-12-13 05:01:06.024555+00:00
-1642149167,2026-12-13 08:00:00+00:00,ATP Challenger Copenhagen - Final,Arthur Cazaux,Johannus Monday,total,2.5,,,,3.3,1.369,2026-12-13 05:01:06.024555+00:00
-1642170336,2026-12-13 07:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Naoya Honda,Ali Habib,moneyline,,1.083,7.11,,,,2026-12-13 05:01:06.024555+00:00
-1642122778,2026-12-13 08:00:00+00:00,ATP Challenger Monastir - Final,Felix Balshaw,Roberto Carballes Baena,moneyline,,1.6803,2.28,,,,2026-12-13 05:01:06.024555+00:00
-1642122778,2026-12-13 08:00:00+00:00,ATP Challenger Monastir - Final,Felix Balshaw,Roberto Carballes Baena,spread,-1.5,2.52,1.5714,,,,2026-12-13 05:01:06.024555+00:00
-1642122778,2026-12-13 08:00:00+00:00,ATP Challenger Monastir - Final,Felix Balshaw,Roberto Carballes Baena,total,2.5,,,,2.58,1.5495,2026-12-13 05:01:06.024555+00:00
-1642133836,2026-12-13 11:00:00+00:00,ITF Men Monastir 2 - Final,Cesar Bouchelaghem,Aljaz Jeran,moneyline,,1.1645,4.84,,,,2026-12-13 05:01:06.024555+00:00
-1642133836,2026-12-13 11:00:00+00:00,ITF Men Monastir 2 - Final,Cesar Bouchelaghem,Aljaz Jeran,spread,-1.5,1.4854,2.55,,,,2026-12-13 05:01:06.024555+00:00
-1642133836,2026-12-13 11:00:00+00:00,ITF Men Monastir 2 - Final,Cesar Bouchelaghem,Aljaz Jeran,total,2.5,,,,3.44,1.289,2026-12-13 05:01:06.024555+00:00
-1642170350,2026-12-13 11:30:00+00:00,WTA 125k Limoges - Qualifiers,Mina Hodzic,Liv Boulard,moneyline,,1.1414,5.73,,,,2026-12-13 05:01:06.024555+00:00
-1642170350,2026-12-13 11:30:00+00:00,WTA 125k Limoges - Qualifiers,Mina Hodzic,Liv Boulard,spread,-1.5,1.4545,2.77,,,,2026-12-13 05:01:06.024555+00:00
-1642170350,2026-12-13 11:30:00+00:00,WTA 125k Limoges - Qualifiers,Mina Hodzic,Liv Boulard,total,2.5,,,,3.61,1.2967,2026-12-13 05:01:06.024555+00:00
-1642174768,2026-12-13 17:00:00+00:00,ITF Men Lima - Final,James Connel,Noah Lopez,moneyline,,2.5,1.5025,,,,2026-12-13 05:01:06.024555+00:00
-1642174768,2026-12-13 17:00:00+00:00,ITF Men Lima - Final,James Connel,Noah Lopez,spread,1.5,1.641,2.2,,,,2026-12-13 05:01:06.024555+00:00
-1642174768,2026-12-13 17:00:00+00:00,ITF Men Lima - Final,James Connel,Noah Lopez,total,2.5,,,,2.55,1.4831,2026-12-13 05:01:06.024555+00:00
-1642177292,2026-12-13 09:00:00+00:00,ATP Challenger Guanzate - Qualifiers,Martin Borisiouk,Hunter Heck,moneyline,,1.5263,2.5,,,,2026-12-13 05:01:06.024555+00:00
-1642177292,2026-12-13 09:00:00+00:00,ATP Challenger Guanzate - Qualifiers,Martin Borisiouk,Hunter Heck,spread,-1.5,2.2,1.6623,,,,2026-12-13 05:01:06.024555+00:00
-1642177292,2026-12-13 09:00:00+00:00,ATP Challenger Guanzate - Qualifiers,Martin Borisiouk,Hunter Heck,total,2.5,,,,2.66,1.4673,2026-12-13 05:01:06.024555+00:00
-1642174784,2026-12-13 15:00:00+00:00,ITF Men Santiago - Final,Yannick Theodor Alexandrescou,Rodrigo Alujas,moneyline,,1.1361,5.44,,,,2026-12-13 05:01:06.024555+00:00
-1642174784,2026-12-13 15:00:00+00:00,ITF Men Santiago - Final,Yannick Theodor Alexandrescou,Rodrigo Alujas,spread,-1.5,1.3984,2.85,,,,2026-12-13 05:01:06.024555+00:00
-1642174784,2026-12-13 15:00:00+00:00,ITF Men Santiago - Final,Yannick Theodor Alexandrescou,Rodrigo Alujas,total,2.5,,,,3.82,1.2427,2026-12-13 05:01:06.024555+00:00
-1642159172,2026-12-13 13:00:00+00:00,ATP Challenger Rio de Janeiro - Final,Oriol Roca Batalla,Gonzalo Villanueva,moneyline,,1.4717,2.78,,,,2026-12-13 05:01:06.024555+00:00
-1642159172,2026-12-13 13:00:00+00:00,ATP Challenger Rio de Janeiro - Final,Oriol Roca Batalla,Gonzalo Villanueva,spread,-1.5,2.11,1.7692,,,,2026-12-13 05:01:06.024555+00:00
-1642159172,2026-12-13 13:00:00+00:00,ATP Challenger Rio de Janeiro - Final,Oriol Roca Batalla,Gonzalo Villanueva,total,2.5,,,,2.65,1.5128,2026-12-13 05:01:06.024555+00:00
-1642170237,2026-12-13 09:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Grigoriy Lomakin,S D Prajwal Dev,moneyline,,4.18,1.2232,,,,2026-12-13 05:01:06.024555+00:00
-1642170237,2026-12-13 09:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Grigoriy Lomakin,S D Prajwal Dev,spread,1.5,2.22,1.6494,,,,2026-12-13 05:01:06.024555+00:00
-1642170237,2026-12-13 09:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Grigoriy Lomakin,S D Prajwal Dev,total,2.5,,,,3.01,1.3788,2026-12-13 05:01:06.024555+00:00
-1642170338,2026-12-13 10:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Muhamad Rifqi Fitriadi,Veerawit Kamput,moneyline,,1.0939,6.61,,,,2026-12-13 05:01:06.024555+00:00
-1642177720,2026-12-13 10:30:00+00:00,ATP Challenger Guanzate - Qualifiers,William Mirarchi,Alec Deckers,moneyline,,8.2,1.0649,,,,2026-12-13 05:01:06.024555+00:00
-1642170351,2026-12-13 15:30:00+00:00,WTA 125k Limoges - Qualifiers,Diana Martynov,Tina Nadine Smith,moneyline,,2.42,1.5747,,,,2026-12-13 05:01:06.024555+00:00
-1642170351,2026-12-13 15:30:00+00:00,WTA 125k Limoges - Qualifiers,Diana Martynov,Tina Nadine Smith,spread,1.5,1.5988,2.37,,,,2026-12-13 05:01:06.024555+00:00
-1642170351,2026-12-13 15:30:00+00:00,WTA 125k Limoges - Qualifiers,Diana Martynov,Tina Nadine Smith,total,2.5,,,,2.49,1.5464,2026-12-13 05:01:06.024555+00:00
-1642170349,2026-12-13 09:30:00+00:00,WTA 125k Limoges - Qualifiers,Aneta Kucmova,Min Liu,moneyline,,1.0304,13.84,,,,2026-12-13 05:01:06.024555+00:00
-1642174790,2026-12-13 16:00:00+00:00,Next Generation ATP Finals - Final,Martin Landaluce,Darwin Blanch,moneyline,,1.3106,3.69,,,,2026-12-13 05:01:06.024555+00:00
-1642174790,2026-12-13 16:00:00+00:00,Next Generation ATP Finals - Final,Martin Landaluce,Darwin Blanch,spread,-1.5,1.6711,2.27,,,,2026-12-13 05:01:06.024555+00:00
-1642174790,2026-12-13 16:00:00+00:00,Next Generation ATP Finals - Final,Martin Landaluce,Darwin Blanch,total,3.5,,,,1.6623,2.29,2026-12-13 05:01:06.024555+00:00
-1642174777,2026-12-13 13:30:00+00:00,WTA 125k Limoges - Qualifiers,Aneta Laboutkova,Ekaterina Kazionova,moneyline,,1.4673,2.73,,,,2026-12-13 05:01:06.024555+00:00
-1642174777,2026-12-13 13:30:00+00:00,WTA 125k Limoges - Qualifiers,Aneta Laboutkova,Ekaterina Kazionova,spread,-1.5,2.18,1.6993,,,,2026-12-13 05:01:06.024555+00:00
-1642174777,2026-12-13 13:30:00+00:00,WTA 125k Limoges - Qualifiers,Aneta Laboutkova,Ekaterina Kazionova,total,2.5,,,,2.58,1.5128,2026-12-13 05:01:06.024555+00:00
-1642113914,2026-12-13 07:00:00+00:00,ITF Men Islamabad - Final,Edoardo Cherie Ligniere,Mohammad Alkotop,moneyline,,1.4132,2.94,,,,2026-12-13 05:01:06.024555+00:00
-1642113914,2026-12-13 07:00:00+00:00,ITF Men Islamabad - Final,Edoardo Cherie Ligniere,Mohammad Alkotop,spread,-1.5,1.8772,1.9434,,,,2026-12-13 05:01:06.024555+00:00
-1642113914,2026-12-13 07:00:00+00:00,ITF Men Islamabad - Final,Edoardo Cherie Ligniere,Mohammad Alkotop,total,2.5,,,,3.13,1.3731,2026-12-13 05:01:06.024555+00:00
-1642133826,2026-12-13 08:00:00+00:00,ATP Challenger Trnava - Final,Milos Karol,Lui Maxted,moneyline,,2.29,1.6623,,,,2026-12-13 05:01:06.024555+00:00
-1642133826,2026-12-13 08:00:00+00:00,ATP Challenger Trnava - Final,Milos Karol,Lui Maxted,spread,1.5,1.5291,2.6,,,,2026-12-13 05:01:06.024555+00:00
-1642133826,2026-12-13 08:00:00+00:00,ATP Challenger Trnava - Final,Milos Karol,Lui Maxted,total,2.5,,,,2.4,1.6098,2026-12-13 05:01:06.024555+00:00
-1642170238,2026-12-13 11:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Volodymyr Iakubenko,Daniil Sarksian,moneyline,,1.5263,2.49,,,,2026-12-13 05:01:06.024555+00:00
-1642170238,2026-12-13 11:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Volodymyr Iakubenko,Daniil Sarksian,spread,-1.5,2.25,1.6329,,,,2026-12-13 05:01:06.024555+00:00
-1642170238,2026-12-13 11:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Volodymyr Iakubenko,Daniil Sarksian,total,2.5,,,,2.58,1.495,2026-12-13 05:01:06.024555+00:00
-1642170258,2026-12-13 14:00:00+00:00,ITF Men Punta Cana - Final,Juan Bautista Torres,Ivan Gakhov,moneyline,,1.2801,3.51,,,,2026-12-13 05:01:06.024555+00:00
-1642170258,2026-12-13 14:00:00+00:00,ITF Men Punta Cana - Final,Juan Bautista Torres,Ivan Gakhov,spread,-1.5,1.8065,1.9524,,,,2026-12-13 05:01:06.024555+00:00
-1642170258,2026-12-13 14:00:00+00:00,ITF Men Punta Cana - Final,Juan Bautista Torres,Ivan Gakhov,total,2.5,,,,2.66,1.4484,2026-12-13 05:01:06.024555+00:00
-1642177719,2026-12-13 09:00:00+00:00,ATP Challenger Guanzate - Qualifiers,Federico Iannaccone,Lorenzo Rottoli,moneyline,,1.5348,2.47,,,,2026-12-13 05:01:06.024555+00:00
-1642177719,2026-12-13 09:00:00+00:00,ATP Challenger Guanzate - Qualifiers,Federico Iannaccone,Lorenzo Rottoli,spread,-1.5,2.2,1.6623,,,,2026-12-13 05:01:06.024555+00:00
-1642177719,2026-12-13 09:00:00+00:00,ATP Challenger Guanzate - Qualifiers,Federico Iannaccone,Lorenzo Rottoli,total,2.5,,,,2.7,1.4587,2026-12-13 05:01:06.024555+00:00
+1642122778,2026-12-13 08:00:00+00:00,ATP Challenger Monastir - Final,Felix Balshaw,Roberto Carballes Baena,moneyline,,1.6803,2.28,,,,2026-12-13 05:58:07.494564+00:00
+1642122778,2026-12-13 08:00:00+00:00,ATP Challenger Monastir - Final,Felix Balshaw,Roberto Carballes Baena,spread,-1.5,2.52,1.5714,,,,2026-12-13 05:58:07.494564+00:00
+1642122778,2026-12-13 08:00:00+00:00,ATP Challenger Monastir - Final,Felix Balshaw,Roberto Carballes Baena,total,2.5,,,,2.58,1.5495,2026-12-13 05:58:07.494564+00:00
+1642177301,2026-12-13 06:40:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Parth Aggarwal,Tri Srisen,moneyline,,1.1661,4.92,,,,2026-12-13 05:58:07.494564+00:00
+1642177301,2026-12-13 06:40:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Parth Aggarwal,Tri Srisen,spread,-1.5,1.4717,2.65,,,,2026-12-13 05:58:07.494564+00:00
+1642177301,2026-12-13 06:40:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Parth Aggarwal,Tri Srisen,total,2.5,,,,3.65,1.277,2026-12-13 05:58:07.494564+00:00
+1642174784,2026-12-13 15:00:00+00:00,ITF Men Santiago - Final,Yannick Theodor Alexandrescou,Rodrigo Alujas,moneyline,,1.1587,4.95,,,,2026-12-13 05:58:07.494564+00:00
+1642174784,2026-12-13 15:00:00+00:00,ITF Men Santiago - Final,Yannick Theodor Alexandrescou,Rodrigo Alujas,spread,-1.5,1.4831,2.56,,,,2026-12-13 05:58:07.494564+00:00
+1642174784,2026-12-13 15:00:00+00:00,ITF Men Santiago - Final,Yannick Theodor Alexandrescou,Rodrigo Alujas,total,2.5,,,,3.41,1.2933,2026-12-13 05:58:07.494564+00:00
+1642170350,2026-12-13 11:30:00+00:00,WTA 125k Limoges - Qualifiers,Mina Hodzic,Liv Boulard,moneyline,,1.1414,5.73,,,,2026-12-13 05:58:07.494564+00:00
+1642170350,2026-12-13 11:30:00+00:00,WTA 125k Limoges - Qualifiers,Mina Hodzic,Liv Boulard,spread,-1.5,1.4545,2.77,,,,2026-12-13 05:58:07.494564+00:00
+1642170350,2026-12-13 11:30:00+00:00,WTA 125k Limoges - Qualifiers,Mina Hodzic,Liv Boulard,total,2.5,,,,3.61,1.2967,2026-12-13 05:58:07.494564+00:00
+1642177720,2026-12-13 10:30:00+00:00,ATP Challenger Guanzate - Qualifiers,William Mirarchi,Alec Deckers,moneyline,,8.2,1.0649,,,,2026-12-13 05:58:07.494564+00:00
+1642170344,2026-12-13 15:00:00+00:00,ATP Challenger La Paz - Final,Luis Carlos Alvarez,Lucas Andrade Da Silva,moneyline,,1.6211,2.37,,,,2026-12-13 05:58:07.494564+00:00
+1642170344,2026-12-13 15:00:00+00:00,ATP Challenger La Paz - Final,Luis Carlos Alvarez,Lucas Andrade Da Silva,spread,-1.5,2.47,1.578,,,,2026-12-13 05:58:07.494564+00:00
+1642170344,2026-12-13 15:00:00+00:00,ATP Challenger La Paz - Final,Luis Carlos Alvarez,Lucas Andrade Da Silva,total,2.5,,,,2.49,1.5714,2026-12-13 05:58:07.494564+00:00
+1642170336,2026-12-13 07:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Naoya Honda,Ali Habib,moneyline,,1.083,7.11,,,,2026-12-13 05:58:07.494564+00:00
+1642170349,2026-12-13 09:30:00+00:00,WTA 125k Limoges - Qualifiers,Aneta Kucmova,Min Liu,moneyline,,1.0304,13.84,,,,2026-12-13 05:58:07.494564+00:00
+1642170338,2026-12-13 10:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Muhamad Rifqi Fitriadi,Veerawit Kamput,moneyline,,1.0872,6.91,,,,2026-12-13 05:58:07.494564+00:00
+1642133836,2026-12-13 11:00:00+00:00,ITF Men Monastir 2 - Final,Cesar Bouchelaghem,Aljaz Jeran,moneyline,,1.1701,4.96,,,,2026-12-13 05:58:07.494564+00:00
+1642133836,2026-12-13 11:00:00+00:00,ITF Men Monastir 2 - Final,Cesar Bouchelaghem,Aljaz Jeran,spread,-1.5,1.495,2.58,,,,2026-12-13 05:58:07.494564+00:00
+1642133836,2026-12-13 11:00:00+00:00,ITF Men Monastir 2 - Final,Cesar Bouchelaghem,Aljaz Jeran,total,2.5,,,,3.5,1.2967,2026-12-13 05:58:07.494564+00:00
+1642170237,2026-12-13 09:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Grigoriy Lomakin,S D Prajwal Dev,moneyline,,4.06,1.2336,,,,2026-12-13 05:58:07.494564+00:00
+1642170237,2026-12-13 09:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Grigoriy Lomakin,S D Prajwal Dev,spread,1.5,2.1,1.7246,,,,2026-12-13 05:58:07.494564+00:00
+1642170237,2026-12-13 09:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Grigoriy Lomakin,S D Prajwal Dev,total,2.5,,,,2.79,1.4329,2026-12-13 05:58:07.494564+00:00
+1642170240,2026-12-13 07:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Christopher Papa,Josip Simundza,moneyline,,4.08,1.2309,,,,2026-12-13 05:58:07.494564+00:00
+1642170240,2026-12-13 07:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Christopher Papa,Josip Simundza,spread,1.5,2.2,1.6623,,,,2026-12-13 05:58:07.494564+00:00
+1642170240,2026-12-13 07:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Christopher Papa,Josip Simundza,total,2.5,,,,2.96,1.3906,2026-12-13 05:58:07.494564+00:00
+1642177292,2026-12-13 09:00:00+00:00,ATP Challenger Guanzate - Qualifiers,Martin Borisiouk,Hunter Heck,moneyline,,1.5263,2.5,,,,2026-12-13 05:58:07.494564+00:00
+1642177292,2026-12-13 09:00:00+00:00,ATP Challenger Guanzate - Qualifiers,Martin Borisiouk,Hunter Heck,spread,-1.5,2.2,1.6623,,,,2026-12-13 05:58:07.494564+00:00
+1642177292,2026-12-13 09:00:00+00:00,ATP Challenger Guanzate - Qualifiers,Martin Borisiouk,Hunter Heck,total,2.5,,,,2.66,1.4673,2026-12-13 05:58:07.494564+00:00
+1642177719,2026-12-13 09:00:00+00:00,ATP Challenger Guanzate - Qualifiers,Federico Iannaccone,Lorenzo Rottoli,moneyline,,1.6579,2.21,,,,2026-12-13 05:58:07.494564+00:00
+1642177719,2026-12-13 09:00:00+00:00,ATP Challenger Guanzate - Qualifiers,Federico Iannaccone,Lorenzo Rottoli,spread,-1.5,2.38,1.5747,,,,2026-12-13 05:58:07.494564+00:00
+1642177719,2026-12-13 09:00:00+00:00,ATP Challenger Guanzate - Qualifiers,Federico Iannaccone,Lorenzo Rottoli,total,2.5,,,,2.67,1.4651,2026-12-13 05:58:07.494564+00:00
+1642170239,2026-12-13 09:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Yasutaka Uchiyama,Jesse Delaney,moneyline,,1.1259,5.85,,,,2026-12-13 05:58:07.494564+00:00
+1642113914,2026-12-13 07:00:00+00:00,ITF Men Islamabad - Final,Edoardo Cherie Ligniere,Mohammad Alkotop,moneyline,,1.4132,2.94,,,,2026-12-13 05:58:07.494564+00:00
+1642113914,2026-12-13 07:00:00+00:00,ITF Men Islamabad - Final,Edoardo Cherie Ligniere,Mohammad Alkotop,spread,-1.5,1.8772,1.9434,,,,2026-12-13 05:58:07.494564+00:00
+1642113914,2026-12-13 07:00:00+00:00,ITF Men Islamabad - Final,Edoardo Cherie Ligniere,Mohammad Alkotop,total,2.5,,,,3.13,1.3731,2026-12-13 05:58:07.494564+00:00
+1642174842,2026-12-14 04:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Pierre Delage,Julien De Cuyper,moneyline,,1.1163,5.99,,,,2026-12-13 05:58:07.494564+00:00
+1642174842,2026-12-14 04:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Pierre Delage,Julien De Cuyper,spread,-1.5,1.3846,2.99,,,,2026-12-13 05:58:07.494564+00:00
+1642174842,2026-12-14 04:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Pierre Delage,Julien De Cuyper,total,2.5,,,,3.9,1.2488,2026-12-13 05:58:07.494564+00:00
+1642133826,2026-12-13 08:00:00+00:00,ATP Challenger Trnava - Final,Milos Karol,Lui Maxted,moneyline,,2.28,1.6667,,,,2026-12-13 05:58:07.494564+00:00
+1642133826,2026-12-13 08:00:00+00:00,ATP Challenger Trnava - Final,Milos Karol,Lui Maxted,spread,1.5,1.5208,2.63,,,,2026-12-13 05:58:07.494564+00:00
+1642133826,2026-12-13 08:00:00+00:00,ATP Challenger Trnava - Final,Milos Karol,Lui Maxted,total,2.5,,,,2.36,1.625,2026-12-13 05:58:07.494564+00:00
+1642159172,2026-12-13 13:00:00+00:00,ATP Challenger Rio de Janeiro - Final,Oriol Roca Batalla,Gonzalo Villanueva,moneyline,,1.4717,2.78,,,,2026-12-13 05:58:07.494564+00:00
+1642159172,2026-12-13 13:00:00+00:00,ATP Challenger Rio de Janeiro - Final,Oriol Roca Batalla,Gonzalo Villanueva,spread,-1.5,2.11,1.7692,,,,2026-12-13 05:58:07.494564+00:00
+1642159172,2026-12-13 13:00:00+00:00,ATP Challenger Rio de Janeiro - Final,Oriol Roca Batalla,Gonzalo Villanueva,total,2.5,,,,2.65,1.5128,2026-12-13 05:58:07.494564+00:00
+1642170238,2026-12-13 11:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Volodymyr Iakubenko,Daniil Sarksian,moneyline,,1.5263,2.49,,,,2026-12-13 05:58:07.494564+00:00
+1642170238,2026-12-13 11:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Volodymyr Iakubenko,Daniil Sarksian,spread,-1.5,2.25,1.6329,,,,2026-12-13 05:58:07.494564+00:00
+1642170238,2026-12-13 11:00:00+00:00,ATP Challenger Nonthaburi - Qualifiers,Volodymyr Iakubenko,Daniil Sarksian,total,2.5,,,,2.58,1.495,2026-12-13 05:58:07.494564+00:00
+1642170332,2026-12-13 19:00:00+00:00,ITF Men San Diego - Final,Manvydas Balciunas,Olaf Pieczkowski,moneyline,,2.0,1.7634,,,,2026-12-13 05:58:07.494564+00:00
+1642170332,2026-12-13 19:00:00+00:00,ITF Men San Diego - Final,Manvydas Balciunas,Olaf Pieczkowski,spread,1.5,1.4505,2.66,,,,2026-12-13 05:58:07.494564+00:00
+1642170332,2026-12-13 19:00:00+00:00,ITF Men San Diego - Final,Manvydas Balciunas,Olaf Pieczkowski,total,2.5,,,,2.5,1.5025,2026-12-13 05:58:07.494564+00:00
+1642174777,2026-12-13 13:30:00+00:00,WTA 125k Limoges - Qualifiers,Aneta Laboutkova,Ekaterina Kazionova,moneyline,,1.4673,2.73,,,,2026-12-13 05:58:07.494564+00:00
+1642174777,2026-12-13 13:30:00+00:00,WTA 125k Limoges - Qualifiers,Aneta Laboutkova,Ekaterina Kazionova,spread,-1.5,2.18,1.6993,,,,2026-12-13 05:58:07.494564+00:00
+1642174777,2026-12-13 13:30:00+00:00,WTA 125k Limoges - Qualifiers,Aneta Laboutkova,Ekaterina Kazionova,total,2.5,,,,2.58,1.5128,2026-12-13 05:58:07.494564+00:00
+1642149167,2026-12-13 08:00:00+00:00,ATP Challenger Copenhagen - Final,Arthur Cazaux,Johannus Monday,moneyline,,1.1647,5.59,,,,2026-12-13 05:58:07.494564+00:00
+1642149167,2026-12-13 08:00:00+00:00,ATP Challenger Copenhagen - Final,Arthur Cazaux,Johannus Monday,spread,-1.5,1.5291,2.64,,,,2026-12-13 05:58:07.494564+00:00
+1642149167,2026-12-13 08:00:00+00:00,ATP Challenger Copenhagen - Final,Arthur Cazaux,Johannus Monday,total,2.5,,,,3.3,1.369,2026-12-13 05:58:07.494564+00:00
+1642170258,2026-12-13 14:00:00+00:00,ITF Men Punta Cana - Final,Juan Bautista Torres,Ivan Gakhov,moneyline,,1.2801,3.51,,,,2026-12-13 05:58:07.494564+00:00
+1642170258,2026-12-13 14:00:00+00:00,ITF Men Punta Cana - Final,Juan Bautista Torres,Ivan Gakhov,spread,-1.5,1.8065,1.9524,,,,2026-12-13 05:58:07.494564+00:00
+1642170258,2026-12-13 14:00:00+00:00,ITF Men Punta Cana - Final,Juan Bautista Torres,Ivan Gakhov,total,2.5,,,,2.66,1.4484,2026-12-13 05:58:07.494564+00:00
+1642174790,2026-12-13 16:00:00+00:00,Next Generation ATP Finals - Final,Martin Landaluce,Darwin Blanch,moneyline,,1.3106,3.69,,,,2026-12-13 05:58:07.494564+00:00
+1642174790,2026-12-13 16:00:00+00:00,Next Generation ATP Finals - Final,Martin Landaluce,Darwin Blanch,spread,-1.5,1.6711,2.27,,,,2026-12-13 05:58:07.494564+00:00
+1642174790,2026-12-13 16:00:00+00:00,Next Generation ATP Finals - Final,Martin Landaluce,Darwin Blanch,total,3.5,,,,1.6623,2.29,2026-12-13 05:58:07.494564+00:00
+1642174768,2026-12-13 17:00:00+00:00,ITF Men Lima - Final,James Connel,Noah Lopez,moneyline,,2.5,1.5025,,,,2026-12-13 05:58:07.494564+00:00
+1642174768,2026-12-13 17:00:00+00:00,ITF Men Lima - Final,James Connel,Noah Lopez,spread,1.5,1.641,2.2,,,,2026-12-13 05:58:07.494564+00:00
+1642174768,2026-12-13 17:00:00+00:00,ITF Men Lima - Final,James Connel,Noah Lopez,total,2.5,,,,2.55,1.4831,2026-12-13 05:58:07.494564+00:00
+1642170351,2026-12-13 15:30:00+00:00,WTA 125k Limoges - Qualifiers,Diana Martynov,Tina Nadine Smith,moneyline,,2.42,1.5747,,,,2026-12-13 05:58:07.494564+00:00
+1642170351,2026-12-13 15:30:00+00:00,WTA 125k Limoges - Qualifiers,Diana Martynov,Tina Nadine Smith,spread,1.5,1.5988,2.37,,,,2026-12-13 05:58:07.494564+00:00
+1642170351,2026-12-13 15:30:00+00:00,WTA 125k Limoges - Qualifiers,Diana Martynov,Tina Nadine Smith,total,2.5,,,,2.49,1.5464,2026-12-13 05:58:07.494564+00:00
