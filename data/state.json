@@ -1045,9 +1045,6 @@
   "wta|2026-12-14|Lisa Pigato|Aneta Laboutkova",
   "wta|2026-12-14|Berfu Cengiz|Aneta Kucmova",
   "wta|2026-12-15|Tina Nadine Smith|Vendula Valdmannova",
-  "fc|2417472",
-  "fc|2417621",
-  "fc|2417477",
   "fc|2417478",
   "fc|2417627",
   "fc|2417633",
@@ -2047,7 +2044,10 @@
   "fc|2429912",
   "fc|2428955",
   "fc|2429852",
-  "fc|2429678"
+  "fc|2429678",
+  "fc|2429684",
+  "fc|2429855",
+  "fc|2429307"
  ],
  "signals": [
   {
@@ -2979,26 +2979,6 @@
    "logged": true
   },
   {
-   "key": "vp|2026-12-10|Colo Colo|O'Higgins",
-   "market": "H",
-   "pick": "Colo Colo",
-   "odds": 1.44,
-   "book": "Smarkets",
-   "p": 0.7288,
-   "implied": 0.7288,
-   "edge": 0.0502,
-   "match": "Colo Colo vs O'Higgins",
-   "start": "2026-12-10T21:00:00+00:00",
-   "league": "💎 Valor vs Pinnacle · Chile - Cup",
-   "sport": "⚽💎",
-   "context": "Colo Colo vs O'Higgins (Chile - Cup). Estrategia de valor: Smarkets 1.44 frente a Pinnacle justo 1.37.",
-   "captured": "2026-12-10T15:38",
-   "version": "63522e2",
-   "bajas": "",
-   "considered": true,
-   "placed": false
-  },
-  {
    "market": "A",
    "pick": "hotShot",
    "odds": 2.63,
@@ -3021,32 +3001,6 @@
    "anunciada": true,
    "score": "1-1",
    "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "trisedmice",
-   "odds": 1.6,
-   "book": "Unibet",
-   "implied": 0.55,
-   "edge": 0.155,
-   "sin_stake": true,
-   "p": 0.722,
-   "key": "fc|2424305",
-   "match": "trisedmice vs Lufy",
-   "start": "2026-12-10T21:14:00+00:00",
-   "league": "🎮⚽ FC 27 · Champions League B 2x6",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle trisedmice vs Lufy (Champions League B 2x6): goles esperados 5.30-3.52, 1X2 72%/12%/16%. Sin cuotas de casa.",
-   "captured": "2026-12-10T21:12",
-   "version": "dba0086",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "4-3",
-   "result": true,
    "close_p": null,
    "logged": true
   },
@@ -3270,7 +3224,11 @@
    "version": "ce100bc",
    "bajas": "Cincinnati Bengals: 0 fuera, 25 duda; Kansas City Chiefs: 2 fuera, 23 duda (L'Jarius Sneed, Tyquan Thornton)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "30-20",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -3291,7 +3249,11 @@
    "version": "ce100bc",
    "bajas": "Cincinnati Bengals: 0 fuera, 25 duda; Kansas City Chiefs: 2 fuera, 23 duda (L'Jarius Sneed, Tyquan Thornton)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "30-20",
+   "close_p": 0.5139,
+   "logged": true
   },
   {
    "market": "home",
@@ -3311,7 +3273,11 @@
    "version": "ce100bc",
    "bajas": "Cincinnati Bengals: 0 fuera, 25 duda; Kansas City Chiefs: 2 fuera, 23 duda (L'Jarius Sneed, Tyquan Thornton)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "30-20",
+   "close_p": 0.4589,
+   "logged": true
   },
   {
    "market": "over",
@@ -3333,7 +3299,11 @@
    "version": "ce100bc",
    "bajas": "Cleveland Browns: 1 fuera, 24 duda (Carson Schwesinger); Atlanta Falcons: 3 fuera, 22 duda (Michael Penix Jr., Samson Ebukam, Brian Robinson Jr.)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "27-13",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -3354,7 +3324,11 @@
    "version": "ce100bc",
    "bajas": "Cleveland Browns: 1 fuera, 24 duda (Carson Schwesinger); Atlanta Falcons: 3 fuera, 22 duda (Michael Penix Jr., Samson Ebukam, Brian Robinson Jr.)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "27-13",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -3374,7 +3348,11 @@
    "version": "ce100bc",
    "bajas": "Cleveland Browns: 1 fuera, 24 duda (Carson Schwesinger); Atlanta Falcons: 3 fuera, 22 duda (Michael Penix Jr., Samson Ebukam, Brian Robinson Jr.)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "27-13",
+   "close_p": 0.6252,
+   "logged": true
   },
   {
    "market": "over",
@@ -3396,7 +3374,11 @@
    "version": "ce100bc",
    "bajas": "Detroit Lions: 4 fuera, 21 duda (Isiah Pacheco, Penei Sewell, Malcolm Rodriguez); Tennessee Titans: 2 fuera, 23 duda (Chimere Dike, Jackson Slater)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "31-24",
+   "close_p": 0.4954,
+   "logged": true
   },
   {
    "market": "sph",
@@ -3417,7 +3399,11 @@
    "version": "ce100bc",
    "bajas": "Detroit Lions: 4 fuera, 21 duda (Isiah Pacheco, Penei Sewell, Malcolm Rodriguez); Tennessee Titans: 2 fuera, 23 duda (Chimere Dike, Jackson Slater)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "31-24",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -3437,7 +3423,11 @@
    "version": "ce100bc",
    "bajas": "Detroit Lions: 4 fuera, 21 duda (Isiah Pacheco, Penei Sewell, Malcolm Rodriguez); Tennessee Titans: 2 fuera, 23 duda (Chimere Dike, Jackson Slater)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "31-24",
+   "close_p": 0.7877,
+   "logged": true
   },
   {
    "market": "over",
@@ -3459,7 +3449,11 @@
    "version": "ce100bc",
    "bajas": "Miami Dolphins: 6 fuera, 19 duda (Malik Willis, Trey Moore, Bradley Pinion); Chicago Bears: 3 fuera, 22 duda (Josh Blackwell, Colston Loveland, Hayden Large)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "23-29",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -3480,7 +3474,11 @@
    "version": "ce100bc",
    "bajas": "Miami Dolphins: 6 fuera, 19 duda (Malik Willis, Trey Moore, Bradley Pinion); Chicago Bears: 3 fuera, 22 duda (Josh Blackwell, Colston Loveland, Hayden Large)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "23-29",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "away",
@@ -3500,7 +3498,11 @@
    "version": "ce100bc",
    "bajas": "Miami Dolphins: 6 fuera, 19 duda (Malik Willis, Trey Moore, Bradley Pinion); Chicago Bears: 3 fuera, 22 duda (Josh Blackwell, Colston Loveland, Hayden Large)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "23-29",
+   "close_p": 0.905,
+   "logged": true
   },
   {
    "market": "over",
@@ -3585,7 +3587,11 @@
    "version": "ce100bc",
    "bajas": "Philadelphia Eagles: 2 fuera, 23 duda (Tank Bigsby, Jalen Hurts); Indianapolis Colts: 3 fuera, 22 duda (Micheal Clemons, Alec Pierce, Caden Curry)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-27",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -3606,7 +3612,11 @@
    "version": "ce100bc",
    "bajas": "Philadelphia Eagles: 2 fuera, 23 duda (Tank Bigsby, Jalen Hurts); Indianapolis Colts: 3 fuera, 22 duda (Micheal Clemons, Alec Pierce, Caden Curry)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-27",
+   "close_p": 0.4884,
+   "logged": true
   },
   {
    "market": "home",
@@ -3626,7 +3636,11 @@
    "version": "ce100bc",
    "bajas": "Philadelphia Eagles: 2 fuera, 23 duda (Tank Bigsby, Jalen Hurts); Indianapolis Colts: 3 fuera, 22 duda (Micheal Clemons, Alec Pierce, Caden Curry)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-27",
+   "close_p": 0.5971,
+   "logged": true
   },
   {
    "market": "over",
@@ -3648,7 +3662,11 @@
    "version": "ce100bc",
    "bajas": "Washington Commanders: 2 fuera, 23 duda (Laremy Tunsil, Antonio Williams); Houston Texans: 2 fuera, 23 duda (David Montgomery, Jake Hummel)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "22-19",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -3669,7 +3687,11 @@
    "version": "ce100bc",
    "bajas": "Washington Commanders: 2 fuera, 23 duda (Laremy Tunsil, Antonio Williams); Houston Texans: 2 fuera, 23 duda (David Montgomery, Jake Hummel)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "22-19",
+   "close_p": 0.5093,
+   "logged": true
   },
   {
    "market": "home",
@@ -3689,7 +3711,11 @@
    "version": "ce100bc",
    "bajas": "Washington Commanders: 2 fuera, 23 duda (Laremy Tunsil, Antonio Williams); Houston Texans: 2 fuera, 23 duda (David Montgomery, Jake Hummel)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "22-19",
+   "close_p": 0.4083,
+   "logged": true
   },
   {
    "market": "over",
@@ -3711,7 +3737,11 @@
    "version": "ce100bc",
    "bajas": "Carolina Panthers: 2 fuera, 23 duda (Ikem Ekwonu, Jaycee Horn); New Orleans Saints: 2 fuera, 23 duda (Barion Brown, Tyler Shough)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "52-35",
+   "close_p": 0.4885,
+   "logged": true
   },
   {
    "market": "sph",
@@ -3732,7 +3762,11 @@
    "version": "ce100bc",
    "bajas": "Carolina Panthers: 2 fuera, 23 duda (Ikem Ekwonu, Jaycee Horn); New Orleans Saints: 2 fuera, 23 duda (Barion Brown, Tyler Shough)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "52-35",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -3752,7 +3786,11 @@
    "version": "ce100bc",
    "bajas": "Carolina Panthers: 2 fuera, 23 duda (Ikem Ekwonu, Jaycee Horn); New Orleans Saints: 2 fuera, 23 duda (Barion Brown, Tyler Shough)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "52-35",
+   "close_p": 0.7097,
+   "logged": true
   },
   {
    "market": "over",
@@ -3832,18 +3870,6 @@
    "pick": "Más de 43.5 puntos",
    "league": "🏈 NFL",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b>: total esperado <b>39.6</b> puntos · línea 43.5",
-    "Más 49% · Menos 51%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Las Vegas Raiders ✅❌❌❌✅ | Los Angeles Chargers ❌✅❌❌❌",
-    "• H2H: 13 desde 2020: 5-8",
-    "• Bajas: Las Vegas Raiders: 2 fuera, 23 duda (Jackson Powers-Johnson, Tim Keenan III); Los Angeles Chargers: 1 fuera, 24 duda (Brenen Thompson)",
-    "",
-    "🧩 Combinada: Gana Los Angeles Chargers + Menos de 43.5 puntos → prob. 21%, cuota justa 4.81",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.58 (producto de piernas) · prob. 21% · ventaja -5%"
-   ],
    "context": "Las Vegas Raiders vs Los Angeles Chargers (🏈 NFL). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 39.6 frente a línea 43.5. Forma Las Vegas Raiders ✅❌❌❌✅, Los Angeles Chargers ❌✅❌❌❌. H2H 13 desde 2020: 5-8. Bajas: Las Vegas Raiders: 2 fuera, 23 duda (Jackson Powers-Johnson, Tim Keenan III); Los Angeles Chargers: 1 fuera, 24 duda (Brenen Thompson).",
    "captured": "2026-12-11T00:11",
    "version": "ce100bc",
@@ -3865,17 +3891,6 @@
    "pick": "Las Vegas Raiders -3",
    "league": "🏈 NFL",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b>: Las Vegas Raiders cubre -3 con prob. 50% (casas 50%)",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Las Vegas Raiders ✅❌❌❌✅ | Los Angeles Chargers ❌✅❌❌❌",
-    "• H2H: 13 desde 2020: 5-8",
-    "• Bajas: Las Vegas Raiders: 2 fuera, 23 duda (Jackson Powers-Johnson, Tim Keenan III); Los Angeles Chargers: 1 fuera, 24 duda (Brenen Thompson)",
-    "",
-    "🧩 Combinada: Gana Los Angeles Chargers + Menos de 43.5 puntos → prob. 21%, cuota justa 4.81",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.58 (producto de piernas) · prob. 21% · ventaja -5%"
-   ],
    "context": "Las Vegas Raiders vs Los Angeles Chargers (🏈 NFL). Hándicap Las Vegas Raiders -3: margen esperado desde el Elo (gana Las Vegas Raiders 67%). Forma Las Vegas Raiders ✅❌❌❌✅, Los Angeles Chargers ❌✅❌❌❌. H2H 13 desde 2020: 5-8. Bajas: Las Vegas Raiders: 2 fuera, 23 duda (Jackson Powers-Johnson, Tim Keenan III); Los Angeles Chargers: 1 fuera, 24 duda (Brenen Thompson).",
    "captured": "2026-12-11T00:11",
    "version": "ce100bc",
@@ -3896,21 +3911,6 @@
    "start": "2026-12-13T21:05Z",
    "league": "🏈 NFL",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b> (Elo con 3.331 partidos y bajas)",
-    "Gana Las Vegas Raiders 67% · Gana Los Angeles Chargers 33%",
-    "Casas: Las Vegas Raiders 61% · Los Angeles Chargers 39%",
-    "Hándicap LV -3 · Total puntos 43.5",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Las Vegas Raiders ✅❌❌❌✅ | Los Angeles Chargers ❌✅❌❌❌",
-    "• H2H: 13 desde 2020: 5-8",
-    "• Bajas: Las Vegas Raiders: 2 fuera, 23 duda (Jackson Powers-Johnson, Tim Keenan III); Los Angeles Chargers: 1 fuera, 24 duda (Brenen Thompson)",
-    "• Favorito de las casas: Las Vegas Raiders @ 1.58",
-    "",
-    "🧩 Combinada: Gana Los Angeles Chargers + Menos de 43.5 puntos → prob. 21%, cuota justa 4.81",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.58 (producto de piernas) · prob. 21% · ventaja -5%"
-   ],
    "context": "Las Vegas Raiders vs Los Angeles Chargers (🏈 NFL, fútbol americano). Modelo Elo con 10 años de historial ajustado por bajas: Las Vegas Raiders 67%, Los Angeles Chargers 33%. Cuotas DraftKings 1.581/2.45, hándicap LV -3, total 43.5. Forma Las Vegas Raiders ✅❌❌❌✅, Los Angeles Chargers ❌✅❌❌❌. H2H 13 desde 2020: 5-8. Bajas Las Vegas Raiders: Jermod McCoy duda; Brock Bowers duda; JJ Pegues duda; Adam Butler duda; Tonka Hemingway duda; Ian Thomas duda; Maxx Crosby duda; Darrell Luter Jr. duda; Nakobe Dean duda; Connor Heyward duda; Jack Bech duda; Jalen Nailor duda; Mike Washington Jr. duda; Tre Tucker duda; Matt Gay duda; Jackson Powers-Johnson lesionado; Dalton Johnson duda; Dont'e Thornton Jr. duda; Michael Mayer duda; Fernando Mendoza duda; Ashton Jeanty duda; Patrick Johnson duda; Tim Keenan III lesionado; Carter Runyon duda; Dareke Young duda. Bajas Los Angeles Chargers: Teair Tart duda; Theo Wease Jr. duda; Derius Davis duda; Daiyan Henley duda; Travis Burke duda; Tre' Harris duda; Kimani Vidal duda; David Njoku duda; Charlie Kolar duda; Oronde Gadsden duda; Logan Taylor duda; Bud Dupree duda; Cameron Dicker duda; Keaton Mitchell duda; Jaleel McLaughlin duda; Jake Browning duda; Quentin Johnston duda; Justin Herbert duda; Ladd McConkey duda; Omarion Hampton duda; Tarheeb Still duda; Brenen Thompson lesionado; Akheem Mesidor duda; Dalvin Tomlinson duda; Tuli Tuipulotu duda.",
    "captured": "2026-12-11T00:11",
    "version": "ce100bc",
@@ -40357,10 +40357,6 @@
    "league": "💎 Valor vs Pinnacle · Chile - Cup",
    "sport": "⚽💎⚽",
    "sin_stake": true,
-   "info": [
-    "💎 <b>Valor contra Pinnacle (goles)</b>: Smarkets paga 1.94 y el justo de Pinnacle es 1.88 (+3.2%)",
-    "Candidata sin dinero hasta demostrar su CLV."
-   ],
    "context": "Colo Colo vs Universidad de Chile: menos de 2.5 goles, valor contra Pinnacle.",
    "captured": "2026-12-13T20:19",
    "version": "0b43da3",
@@ -40446,6 +40442,41 @@
     "confianza": null,
     "modelo": null
    },
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Shadow",
+   "odds": 1.57,
+   "book": "Unibet",
+   "implied": 0.561,
+   "edge": 0.082,
+   "sin_stake": true,
+   "p": 0.689,
+   "key": "fc|2429684",
+   "match": "mixes vs Shadow",
+   "start": "2026-12-13T21:31:00+00:00",
+   "league": "🎮⚽ FC 27 · World Cup A",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 102.668 partidos)",
+    "Goles esperados: mixes 2.16 · Shadow 3.52",
+    "Ganador: mixes 17% · empate 14% · Shadow 69%",
+    "Total: más de 5.5 goles 50% · menos 50%",
+    "Hándicap Shadow: −1.5 47% · −2.5 31%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: mixes ❌❌➖❌✅ | Shadow ❌✅➖✅❌",
+    "• Partidos: mixes 513 | Shadow 258",
+    "• Liga: World Cup A",
+    "• Unibet: 1 3.40 · X 4.90 · 2 1.57 (sin margen 26%/18%/56%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 1.57 (+8%) · Paf España 1.57 (+8%)"
+   ],
+   "context": "EA FC Esoccer Battle mixes vs Shadow (World Cup A): goles esperados 2.16-3.52, 1X2 17%/14%/69%. Sin cuotas de casa.",
+   "captured": "2026-12-13T21:19",
+   "version": "32db482",
+   "bajas": "",
+   "considered": true,
    "placed": false
   }
  ],
@@ -41076,78 +41107,6 @@
    ],
    "anunciada": true
   },
-  "nfl|2026-12-13|Cincinnati Bengals|Kansas City Chiefs": {
-   "match": "Cincinnati Bengals vs Kansas City Chiefs",
-   "start": "2026-12-13T18:00Z",
-   "combos": [
-    {
-     "kind": "nfl",
-     "p": 0.2134,
-     "odds": 4.46,
-     "edge": -0.048,
-     "legs": [
-      {
-       "var": "win_home",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.433,
-       "odds": 2.22,
-       "text": "Gana Cincinnati Bengals"
-      },
-      {
-       "var": "total_t",
-       "sign": 1,
-       "line": 47.5,
-       "p": 0.476,
-       "odds": 2.01,
-       "text": "Más de 47.5 puntos"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana Cincinnati Bengals + Más de 47.5 puntos → prob. 21%, cuota justa 4.69",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.46 (producto de piernas) · prob. 21% · ventaja -5%"
-   ]
-  },
-  "nfl|2026-12-13|Cleveland Browns|Atlanta Falcons": {
-   "match": "Cleveland Browns vs Atlanta Falcons",
-   "start": "2026-12-13T18:00Z",
-   "combos": [
-    {
-     "kind": "nfl",
-     "p": 0.202,
-     "odds": 4.72,
-     "edge": -0.046,
-     "legs": [
-      {
-       "var": "win_away",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.396,
-       "odds": 2.43,
-       "text": "Gana Atlanta Falcons"
-      },
-      {
-       "var": "total_t",
-       "sign": -1,
-       "line": 35.5,
-       "p": 0.492,
-       "odds": 1.943,
-       "text": "Menos de 35.5 puntos"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana Atlanta Falcons + Menos de 35.5 puntos → prob. 20%, cuota justa 4.95",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.72 (producto de piernas) · prob. 20% · ventaja -5%"
-   ]
-  },
   "nfl|2026-12-13|New York Jets|Denver Broncos": {
    "match": "New York Jets vs Denver Broncos",
    "start": "2026-12-13T18:00Z",
@@ -41182,114 +41141,6 @@
    "lines": [
     "🧩 Combinada: Gana New York Jets + Más de 42.5 puntos → prob. 22%, cuota justa 4.55",
     "🎯 No simulada (NFL): cuota DraftKings aprox. 4.32 (producto de piernas) · prob. 22% · ventaja -5%"
-   ]
-  },
-  "nfl|2026-12-13|Philadelphia Eagles|Indianapolis Colts": {
-   "match": "Philadelphia Eagles vs Indianapolis Colts",
-   "start": "2026-12-13T18:00Z",
-   "combos": [
-    {
-     "kind": "nfl",
-     "p": 0.2114,
-     "odds": 4.51,
-     "edge": -0.048,
-     "legs": [
-      {
-       "var": "win_away",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.403,
-       "odds": 2.39,
-       "text": "Gana Indianapolis Colts"
-      },
-      {
-       "var": "total_t",
-       "sign": -1,
-       "line": 42.5,
-       "p": 0.508,
-       "odds": 1.885,
-       "text": "Menos de 42.5 puntos"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana Indianapolis Colts + Menos de 42.5 puntos → prob. 21%, cuota justa 4.73",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.51 (producto de piernas) · prob. 21% · ventaja -5%"
-   ]
-  },
-  "nfl|2026-12-13|Washington Commanders|Houston Texans": {
-   "match": "Washington Commanders vs Houston Texans",
-   "start": "2026-12-13T18:00Z",
-   "combos": [
-    {
-     "kind": "nfl",
-     "p": 0.2165,
-     "odds": 4.39,
-     "edge": -0.049,
-     "legs": [
-      {
-       "var": "win_home",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.412,
-       "odds": 2.33,
-       "text": "Gana Washington Commanders"
-      },
-      {
-       "var": "total_t",
-       "sign": 1,
-       "line": 44.5,
-       "p": 0.508,
-       "odds": 1.885,
-       "text": "Más de 44.5 puntos"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana Washington Commanders + Más de 44.5 puntos → prob. 22%, cuota justa 4.62",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.39 (producto de piernas) · prob. 22% · ventaja -5%"
-   ]
-  },
-  "nfl|2026-12-13|Carolina Panthers|New Orleans Saints": {
-   "match": "Carolina Panthers vs New Orleans Saints",
-   "start": "2026-12-13T18:00Z",
-   "combos": [
-    {
-     "kind": "nfl",
-     "p": 0.1631,
-     "odds": 5.87,
-     "edge": -0.043,
-     "legs": [
-      {
-       "var": "win_away",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.31,
-       "odds": 3.1,
-       "text": "Gana New Orleans Saints"
-      },
-      {
-       "var": "total_t",
-       "sign": -1,
-       "line": 45.5,
-       "p": 0.505,
-       "odds": 1.893,
-       "text": "Menos de 45.5 puntos"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana New Orleans Saints + Menos de 45.5 puntos → prob. 16%, cuota justa 6.13",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 5.87 (producto de piernas) · prob. 16% · ventaja -4%"
    ]
   },
   "nfl|2026-12-13|Baltimore Ravens|Tampa Bay Buccaneers": {
@@ -51625,7 +51476,7 @@
   "P1|2026-12-14|Benfica|Sp Braga"
  ],
  "paper_sent": "2026-12-12T23:27:16.812063+00:00",
- "sgp_res_n": 2053,
+ "sgp_res_n": 2058,
  "nba_props_ok": [
   "nba|2026-11-05|Detroit Pistons|Philadelphia 76ers",
   "nba|2026-11-05|Washington Wizards|Atlanta Hawks",

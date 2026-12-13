@@ -1,56 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 13/12/2026 21:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Las Vegas Raiders vs Los Angeles Chargers — 13/12 · 22:05
-
-👀 candidata · 🏈 NFL · **Más de 43.5 puntos** @ **1.96** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **39.6** puntos · línea 43.5  
-Más 49% · Menos 51%  
-🔎 **Claves**  
-• Forma: Las Vegas Raiders ✅❌❌❌✅ | Los Angeles Chargers ❌✅❌❌❌  
-• H2H: 13 desde 2020: 5-8  
-• Bajas: Las Vegas Raiders: 2 fuera, 23 duda (Jackson Powers-Johnson, Tim Keenan III); Los Angeles Chargers: 1 fuera, 24 duda (Brenen Thompson)  
-🧩 Combinada: Gana Los Angeles Chargers + Menos de 43.5 puntos → prob. 21%, cuota justa 4.81  
-🎯 No simulada (NFL): cuota DraftKings aprox. 4.58 (producto de piernas) · prob. 21% · ventaja -5%  
-
-## Las Vegas Raiders vs Los Angeles Chargers — 13/12 · 22:05
-
-👀 candidata · 🏈 NFL · **Las Vegas Raiders -3** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Las Vegas Raiders cubre -3 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Las Vegas Raiders ✅❌❌❌✅ | Los Angeles Chargers ❌✅❌❌❌  
-• H2H: 13 desde 2020: 5-8  
-• Bajas: Las Vegas Raiders: 2 fuera, 23 duda (Jackson Powers-Johnson, Tim Keenan III); Los Angeles Chargers: 1 fuera, 24 duda (Brenen Thompson)  
-🧩 Combinada: Gana Los Angeles Chargers + Menos de 43.5 puntos → prob. 21%, cuota justa 4.81  
-🎯 No simulada (NFL): cuota DraftKings aprox. 4.58 (producto de piernas) · prob. 21% · ventaja -5%  
-
-## Las Vegas Raiders vs Los Angeles Chargers — 13/12 · 22:05
-
-👀 candidata · 🏈 NFL · **Gana Las Vegas Raiders** @ **1.58** (DraftKings) · prob 61% vs casas 61% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 3.331 partidos y bajas)  
-Gana Las Vegas Raiders 67% · Gana Los Angeles Chargers 33%  
-Casas: Las Vegas Raiders 61% · Los Angeles Chargers 39%  
-Hándicap LV -3 · Total puntos 43.5  
-🔎 **Claves**  
-• Forma: Las Vegas Raiders ✅❌❌❌✅ | Los Angeles Chargers ❌✅❌❌❌  
-• H2H: 13 desde 2020: 5-8  
-• Bajas: Las Vegas Raiders: 2 fuera, 23 duda (Jackson Powers-Johnson, Tim Keenan III); Los Angeles Chargers: 1 fuera, 24 duda (Brenen Thompson)  
-• Favorito de las casas: Las Vegas Raiders @ 1.58  
-🧩 Combinada: Gana Los Angeles Chargers + Menos de 43.5 puntos → prob. 21%, cuota justa 4.81  
-🎯 No simulada (NFL): cuota DraftKings aprox. 4.58 (producto de piernas) · prob. 21% · ventaja -5%  
+Actualizado 13/12/2026 22:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## San Francisco 49ers vs Los Angeles Rams — 13/12 · 22:25
 
