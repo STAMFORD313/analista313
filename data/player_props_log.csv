@@ -50614,7 +50614,7 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-13,Granada vs Girona,Baïla Diallo,To Score,0.5,8.0,0.125,0.0152,1,0.0,0
 2026-12-13,Granada vs Girona,Alejandro Francés,To Score,0.5,8.0,0.125,0.0165,1,0.0,0
 2026-12-13,Granada vs Girona,Gerard Gumbau,To Score,0.5,7.5,0.1333,0.0967,1,0.0,0
-2026-12-13,Granada vs Girona,David López,To Score,0.5,8.0,0.125,0.0196,1,0.0,0
+2026-12-13,Granada vs Girona,David López,To Score,0.5,8.0,0.125,0.024,0,0.0,0
 2026-12-13,Granada vs Girona,Vladyslav Vanat,To Score,0.5,2.33,0.4292,0.2864,1,0.0,0
 2026-12-13,Casa Pia vs Nacional,Sebastián Perez,To Score,0.5,10.5,0.0952,0.0836,1,0.0,0
 2026-12-13,Casa Pia vs Nacional,Benjamin Pauwels,To score at least 2 goals,1.5,21.0,0.0476,0.0006,0,0.0,0
@@ -51342,3 +51342,176 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-13,Parma vs Fiorentina,Christ Inao Oulaï,To Get a Card,0.5,3.4,0.2941,0.21,1,0.0,0
 2026-12-13,Parma vs Fiorentina,Enrico Del Prato,To Get a Card,0.5,4.5,0.2222,0.18,1,0.0,0
 2026-12-13,Parma vs Fiorentina,Nesta Elphege,Player's shots on target,0.5,1.58,0.6329,0.3922,1,1.0,1
+2026-12-13,Sociedad vs Getafe,Takefusa Kubo,To give an assist,0.5,4.2,0.2381,0.1353,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Mikel Oyarzabal,To give an assist,0.5,3.6,0.2778,0.2411,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Héctor Fort,Player's shots on target,0.5,3.3,0.303,0.0794,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Takefusa Kubo,To score at least 2 goals,1.5,23.0,0.0435,0.0139,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Carlos Soler,Player's shots on target,0.5,2.3,0.4348,0.3136,1,3.0,1
+2026-12-13,Sociedad vs Getafe,Sergio Gomez,To give an assist,0.5,4.7,0.2128,0.0267,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Andrés García,To Get a Card,0.5,2.55,0.3922,0.1206,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Davinchi,Player's shots on target,0.5,3.9,0.2564,0.0779,0,1.0,1
+2026-12-13,Sociedad vs Getafe,Jon Gorrotxategi,To Score,0.5,9.5,0.1053,0.0497,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Sergio Gomez,To Score,0.5,8.5,0.1176,0.0306,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Borja Mayoral,Player's shots on target,0.5,1.72,0.5814,0.0988,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Mikel Oyarzabal,To Get a Card,0.5,4.5,0.2222,0.1399,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Beñat Turrientes,Player's shots on target,0.5,3.2,0.3125,0.1035,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Borja Mayoral,Player's shots on target,1.5,4.3,0.2326,0.005,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Borja Mayoral,To score at least 2 goals,1.5,29.0,0.0345,0.001,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Beñat Turrientes,To Get a Card,0.5,4.2,0.2381,0.0538,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Luka Sucic,To score at least 2 goals,1.5,26.0,0.0385,0.0024,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Gonçalo Guedes,To give an assist,0.5,4.0,0.25,0.0263,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Gonçalo Guedes,Player's shots on target,1.5,3.8,0.2632,0.0142,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Aihen Muñoz,To Score,0.5,9.0,0.1111,0.0353,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Takefusa Kubo,Player's shots on target,0.5,1.82,0.5495,0.3168,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Carlos Soler,To give an assist,0.5,5.3,0.1887,0.1083,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Mario Martín,Player's shots on target,0.5,2.8,0.3571,0.2633,1,1.0,1
+2026-12-13,Sociedad vs Getafe,Francho Serrano,To Score,0.5,8.5,0.1176,0.0522,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Martín Satriano,To score at least 2 goals,1.5,23.0,0.0435,0.0169,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Beñat Turrientes,To Score,0.5,8.0,0.125,0.0307,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Francho Serrano,To Get a Card,0.5,2.7,0.3704,0.1099,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Mikel Oyarzabal,Player's shots on target,2.5,3.2,0.3125,0.0478,1,1.0,0
+2026-12-13,Sociedad vs Getafe,Enes Ünal,To Score,0.5,4.0,0.25,0.1434,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Nemanja Gudelj,To Get a Card,0.5,2.75,0.3636,0.2532,1,1.0,1
+2026-12-13,Sociedad vs Getafe,Sergio Gomez,Player's shots on target,0.5,3.6,0.2778,0.0837,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Carlos Soler,To Get a Card,0.5,3.5,0.2857,0.1167,1,1.0,1
+2026-12-13,Sociedad vs Getafe,Martín Satriano,Player's shots on target,0.5,1.63,0.6135,0.3885,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Francho Serrano,To score at least 2 goals,1.5,81.0,0.0123,0.0014,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Job Ochieng,Player's shots on target,2.5,9.0,0.1111,0.01,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Sergio Gomez,To score at least 2 goals,1.5,81.0,0.0123,0.0005,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Jon Martín,To give an assist,0.5,11.5,0.087,0.0375,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Jon Gorrotxategi,To score at least 2 goals,1.5,101.0,0.0099,0.0013,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Aihen Muñoz,Player's shots on target,0.5,3.9,0.2564,0.0945,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Jon Martín,Player's shots on target,0.5,4.0,0.25,0.1201,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Héctor Fort,To give an assist,0.5,8.0,0.125,0.021,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Johan Mojica,To give an assist,0.5,10.5,0.0952,0.0447,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Zaid Romero,Player's shots on target,0.5,5.0,0.2,0.1298,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Enes Ünal,To score at least 3 goals,2.5,121.0,0.0083,0.0006,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Davinchi,To score at least 2 goals,1.5,111.0,0.009,0.0003,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Carlos Soler,Player's shots on target,1.5,7.5,0.1333,0.0553,1,3.0,1
+2026-12-13,Sociedad vs Getafe,Jon Gorrotxategi,To give an assist,0.5,9.5,0.1053,0.0828,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Nemanja Gudelj,To give an assist,0.5,15.0,0.0667,0.0174,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Mamadou Sarr,To score at least 2 goals,1.5,101.0,0.0099,0.001,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Mamadou Sarr,Player's shots on target,0.5,4.3,0.2326,0.0822,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Francho Serrano,To give an assist,0.5,7.5,0.1333,0.1228,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Jon Aramburu,To give an assist,0.5,8.5,0.1176,0.0175,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Andrés García,Player's shots on target,0.5,5.0,0.2,0.1605,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Johan Mojica,Player's shots on target,0.5,5.3,0.1887,0.0877,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Mamadou Sarr,To give an assist,0.5,10.0,0.1,0.0183,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Davinchi,To give an assist,0.5,10.0,0.1,0.0111,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Aihen Muñoz,To give an assist,0.5,9.0,0.1111,0.0231,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Nemanja Gudelj,To score at least 2 goals,1.5,141.0,0.0071,0.0006,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Héctor Fort,To score at least 2 goals,1.5,67.0,0.0149,0.0004,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Luka Sucic,Player's shots on target,1.5,4.1,0.2439,0.012,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Gonçalo Guedes,To score at least 3 goals,2.5,91.0,0.011,0.0,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Martín Satriano,To score at least 3 goals,2.5,131.0,0.0076,0.0011,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Mikel Oyarzabal,Player's shots on target,3.5,6.25,0.16,0.0092,1,1.0,0
+2026-12-13,Sociedad vs Getafe,Jon Aramburu,Player's shots on target,0.5,4.0,0.25,0.1107,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Takefusa Kubo,Player's shots on target,1.5,4.9,0.2041,0.0565,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Saba Sazonov,Player's shots on target,0.5,5.3,0.1887,0.0751,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Andrés García,To give an assist,0.5,8.0,0.125,0.0558,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Enes Ünal,Player's shots on target,2.5,10.0,0.1,0.0142,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Martín Satriano,To Score,0.5,3.9,0.2564,0.1783,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Martín Satriano,To give an assist,0.5,6.25,0.16,0.0988,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Borja Mayoral,To Score,0.5,4.3,0.2326,0.0434,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Aihen Muñoz,To Get a Card,0.5,3.9,0.2564,0.105,1,1.0,1
+2026-12-13,Sociedad vs Getafe,Takefusa Kubo,To Score,0.5,4.0,0.25,0.162,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Arsen Zakharyan,To Score,0.5,6.75,0.1481,0.0398,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Luka Sucic,To Get a Card,0.5,3.7,0.2703,0.0349,0,1.0,1
+2026-12-13,Sociedad vs Getafe,Gonçalo Guedes,Player's shots on target,0.5,1.6,0.625,0.1635,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Mamadou Sarr,To Get a Card,0.5,3.5,0.2857,0.1932,1,1.0,1
+2026-12-13,Sociedad vs Getafe,Jon Aramburu,To Get a Card,0.5,2.9,0.3448,0.2443,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Arsen Zakharyan,Player's shots on target,0.5,2.9,0.3448,0.0982,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Enes Ünal,To Get a Card,0.5,2.9,0.3448,0.1872,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Job Ochieng,To score at least 3 goals,2.5,76.0,0.0132,0.0006,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Mario Martín,To give an assist,0.5,7.5,0.1333,0.0515,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Enes Ünal,To score at least 2 goals,1.5,25.0,0.04,0.0108,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Enes Ünal,Player's shots on target,0.5,1.6,0.625,0.3921,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Arsen Zakharyan,To score at least 2 goals,1.5,61.0,0.0164,0.0008,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Mamadou Sarr,To Score,0.5,10.0,0.1,0.044,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Zaid Romero,To Get a Card,0.5,2.75,0.3636,0.15,1,1.0,1
+2026-12-13,Sociedad vs Getafe,Jon Aramburu,To Score,0.5,9.5,0.1053,0.0229,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Borja Mayoral,To give an assist,0.5,5.5,0.1818,0.0139,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Mikel Oyarzabal,To score at least 3 goals,2.5,23.0,0.0435,0.0012,1,1.0,0
+2026-12-13,Sociedad vs Getafe,Mikel Oyarzabal,To score at least 2 goals,1.5,6.5,0.1538,0.018,1,1.0,0
+2026-12-13,Sociedad vs Getafe,Carlos Soler,To score at least 2 goals,1.5,41.0,0.0244,0.0036,1,1.0,0
+2026-12-13,Sociedad vs Getafe,Martín Satriano,Player's shots on target,1.5,3.9,0.2564,0.0877,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Mikel Oyarzabal,Player's shots on target,1.5,1.76,0.5682,0.192,1,1.0,0
+2026-12-13,Sociedad vs Getafe,Sergio Gomez,To Get a Card,0.5,3.4,0.2941,0.0284,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Johan Mojica,To Get a Card,0.5,3.0,0.3333,0.2253,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Héctor Fort,To Score,0.5,7.5,0.1333,0.027,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Job Ochieng,To Get a Card,0.5,3.6,0.2778,0.1068,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Carlos Soler,To Score,0.5,5.0,0.2,0.0836,1,1.0,1
+2026-12-13,Sociedad vs Getafe,Saba Sazonov,To Get a Card,0.5,3.0,0.3333,0.0349,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Davinchi,To Score,0.5,10.5,0.0952,0.0249,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Jon Martín,To Score,0.5,9.5,0.1053,0.0523,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Luka Sucic,To Score,0.5,4.2,0.2381,0.069,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Gonçalo Guedes,To Score,0.5,3.5,0.2857,0.0473,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Nemanja Gudelj,To Score,0.5,11.5,0.087,0.0344,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Martín Satriano,To Get a Card,0.5,3.1,0.3226,0.1383,1,1.0,1
+2026-12-13,Sociedad vs Getafe,Arsen Zakharyan,To give an assist,0.5,7.0,0.1429,0.0117,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Takefusa Kubo,To Get a Card,0.5,3.9,0.2564,0.0973,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Arsen Zakharyan,To Get a Card,0.5,4.2,0.2381,0.0256,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Andrés García,To Score,0.5,14.0,0.0714,0.0242,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Job Ochieng,Player's shots on target,0.5,1.52,0.6579,0.3535,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Enes Ünal,Player's shots on target,1.5,3.8,0.2632,0.0895,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Gonçalo Guedes,To score at least 2 goals,1.5,18.0,0.0556,0.0011,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Luka Sucic,Player's shots on target,0.5,1.7,0.5882,0.1511,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Mario Martín,To Get a Card,0.5,2.35,0.4255,0.2871,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Mario Martín,To score at least 2 goals,1.5,81.0,0.0123,0.0013,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Nemanja Gudelj,Player's shots on target,0.5,4.1,0.2439,0.1633,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Beñat Turrientes,To give an assist,0.5,7.5,0.1333,0.0201,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Enes Ünal,To give an assist,0.5,7.5,0.1333,0.0748,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Borja Mayoral,To Get a Card,0.5,4.3,0.2326,0.0184,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Johan Mojica,To Score,0.5,14.0,0.0714,0.0151,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Jon Gorrotxategi,To Get a Card,0.5,3.5,0.2857,0.1157,1,1.0,1
+2026-12-13,Sociedad vs Getafe,Mikel Oyarzabal,Player's shots on target,0.5,1.08,0.9259,0.5517,1,1.0,1
+2026-12-13,Sociedad vs Getafe,Gonçalo Guedes,To Get a Card,0.5,5.4,0.1852,0.0273,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Job Ochieng,To Score,0.5,3.4,0.2941,0.1458,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Mario Martín,To Score,0.5,7.5,0.1333,0.0515,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Mikel Oyarzabal,To Score,0.5,2.1,0.4762,0.1834,1,1.0,1
+2026-12-13,Sociedad vs Getafe,Luka Sucic,To give an assist,0.5,4.7,0.2128,0.0097,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Job Ochieng,To give an assist,0.5,4.3,0.2326,0.1424,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Job Ochieng,Player's shots on target,1.5,3.5,0.2857,0.0715,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Saba Sazonov,To Score,0.5,14.0,0.0714,0.0269,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Francho Serrano,Player's shots on target,0.5,3.1,0.3226,0.2668,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Jon Gorrotxategi,Player's shots on target,0.5,4.0,0.25,0.172,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Job Ochieng,To score at least 2 goals,1.5,16.0,0.0625,0.0112,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Jon Martín,To Get a Card,0.5,3.4,0.2941,0.2074,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Zaid Romero,To Score,0.5,13.0,0.0769,0.0346,1,0.0,0
+2026-12-13,Sociedad vs Getafe,Héctor Fort,To Get a Card,0.5,3.5,0.2857,0.0274,0,0.0,0
+2026-12-13,Sociedad vs Getafe,Davinchi,To Get a Card,0.5,2.4,0.4167,0.0547,0,1.0,1
+2026-12-13,Cordoba vs Castellon,Iñigo Córdoba,To score at least 2 goals,1.5,15.0,0.0667,0.0016,1,0.0,0
+2026-12-13,Cordoba vs Castellon,Adnane Ghailan,To Score,0.5,3.15,0.3175,0.1661,1,0.0,0
+2026-12-13,Cordoba vs Castellon,Adam Jakobsen,To Score,0.5,3.1,0.3226,0.1853,1,1.0,1
+2026-12-13,Cordoba vs Castellon,Eder García,To Score,0.5,4.8,0.2083,0.1456,1,0.0,0
+2026-12-13,Cordoba vs Castellon,Diego Bri,To Score,0.5,4.1,0.2439,0.1673,1,0.0,0
+2026-12-13,Cordoba vs Castellon,Adnane Ghailan,To score at least 2 goals,1.5,15.0,0.0667,0.0146,1,0.0,0
+2026-12-13,Cordoba vs Castellon,Pablo Santiago,To Score,0.5,3.9,0.2564,0.0376,0,0.0,0
+2026-12-13,Cordoba vs Castellon,Álvaro Martín,To Score,0.5,3.4,0.2941,0.0829,1,0.0,0
+2026-12-13,Cordoba vs Castellon,Iñigo Córdoba,To Score,0.5,3.1,0.3226,0.0562,1,0.0,0
+2026-12-13,Cordoba vs Castellon,Juan Gutiérrez,To Score,0.5,7.5,0.1333,0.0149,1,0.0,0
+2026-12-13,Cordoba vs Castellon,Isma Ruiz,To Score,0.5,8.0,0.125,0.0956,1,0.0,0
+2026-12-13,Cordoba vs Castellon,Agustin Sienra,To Score,0.5,8.5,0.1176,0.1028,1,0.0,0
+2026-12-13,Cordoba vs Castellon,Álvaro Martín,To score at least 2 goals,1.5,17.0,0.0588,0.0035,1,0.0,0
+2026-12-13,Cordoba vs Castellon,Adam Jakobsen,To score at least 2 goals,1.5,13.0,0.0769,0.0183,1,1.0,0
+2026-12-13,Cordoba vs Castellon,Jérémy Mellot,To Score,0.5,7.5,0.1333,0.0139,1,0.0,0
+2026-12-13,Mallorca vs Burgos,José Gragera,To Score,0.5,7.0,0.1429,0.0217,0,0.0,0
+2026-12-13,Mallorca vs Burgos,Adrián Liso,To Score,0.5,3.6,0.2778,0.0207,0,0.0,0
+2026-12-13,Mallorca vs Burgos,Martin Valjent,To Score,0.5,8.5,0.1176,0.0471,1,0.0,0
+2026-12-13,Mallorca vs Burgos,Pablo Torre,To score at least 2 goals,1.5,17.0,0.0588,0.0108,1,0.0,0
+2026-12-13,Mallorca vs Burgos,Pablo Torre,To Score,0.5,3.4,0.2941,0.1434,1,0.0,0
+2026-12-13,Mallorca vs Burgos,Álex Sala,To Score,0.5,5.2,0.1923,0.0922,1,0.0,0
+2026-12-13,Mallorca vs Burgos,Arnau Puigmal,To Score,0.5,5.0,0.2,0.0255,0,0.0,0
+2026-12-13,Mallorca vs Burgos,Sergio González,To Score,0.5,12.0,0.0833,0.0189,1,0.0,0
+2026-12-13,Mallorca vs Burgos,Alberto Moreno,To Score,0.5,9.0,0.1111,0.0458,1,0.0,0
+2026-12-13,Mallorca vs Burgos,Adrián Liso,To score at least 2 goals,1.5,19.0,0.0526,0.0002,0,0.0,0
+2026-12-13,Mallorca vs Burgos,Pablo Galdames,To Score,0.5,7.5,0.1333,0.095,1,0.0,0
+2026-12-13,Mallorca vs Burgos,Josep Cerdà,To score at least 2 goals,1.5,15.0,0.0667,0.0127,1,0.0,0
+2026-12-13,Mallorca vs Burgos,Zito Luvumbo,To Score,0.5,3.4,0.2941,0.0274,0,0.0,0
+2026-12-13,Mallorca vs Burgos,Álex Forés,To Score,0.5,4.9,0.2041,0.0565,0,0.0,0
+2026-12-13,Mallorca vs Burgos,Ignasi Vilarrasa,To Score,0.5,10.0,0.1,0.019,0,0.0,0
+2026-12-13,Mallorca vs Burgos,Unai Vencedor,To Score,0.5,10.5,0.0952,0.044,1,0.0,0
+2026-12-13,Mallorca vs Burgos,Toni Lato,To Score,0.5,8.5,0.1176,0.0215,0,0.0,0
+2026-12-13,Mallorca vs Burgos,Josep Cerdà,To Score,0.5,3.2,0.3125,0.1549,1,0.0,0
+2026-12-13,Mallorca vs Burgos,Sergi Darder,To Score,0.5,5.1,0.1961,0.1099,1,0.0,0
+2026-12-13,Mallorca vs Burgos,Javi Llabrés,To Score,0.5,7.0,0.1429,0.0679,1,0.0,0
