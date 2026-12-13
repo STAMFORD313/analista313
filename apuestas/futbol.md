@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 13/12/2026 03:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 13/12/2026 04:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Yokohama F. Marinos vs V-Varen Nagasaki — 13/12 · 05:00
 
