@@ -1,23 +1,23 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 13/12/2026 10:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 13/12/2026 10:33 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## cl1vlind vs SPACE — 13/12 · 10:07
+## cl1vlind vs RuBIX — 13/12 · 10:43
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana cl1vlind** @ **2.28** (Unibet) · prob 48% vs casas 38% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana cl1vlind** @ **3.05** (Unibet) · prob 35% vs casas 29% · ventaja +7%
 
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 102.022 partidos)  
-Goles esperados: cl1vlind 3.05 · SPACE 2.76  
-Ganador: cl1vlind 48% · empate 17% · SPACE 35%  
-Total: más de 5.5 goles 52% · menos 48%  
-Hándicap cl1vlind: −1.5 30% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 102.048 partidos)  
+Goles esperados: cl1vlind 2.98 · RuBIX 3.32  
+Ganador: cl1vlind 35% · empate 16% · RuBIX 49%  
+Total: más de 6.5 goles 44% · menos 56%  
+Hándicap RuBIX: −1.5 32% · −2.5 19%  
 🔎 **Claves**  
-• Forma: cl1vlind ❌✅➖➖✅ | SPACE ❌❌➖❌✅  
-• Partidos: cl1vlind 1292 | SPACE 492  
+• Forma: cl1vlind ➖✅❌❌❌ | RuBIX ✅✅❌❌✅  
+• Partidos: cl1vlind 1295 | RuBIX 814  
 • Liga: Serie A  
-• Unibet: 1 2.28 · X 3.40 · 2 2.38 (sin margen 38%/26%/36%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.28 (+10%) · Paf España 2.28 (+10%)  
+• Unibet: 1 3.05 · X 4.25 · 2 1.72 (sin margen 29%/21%/51%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.05 (+7%) · Paf España 3.05 (+7%)  
 
