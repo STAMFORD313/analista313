@@ -1,24 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 13/12/2026 05:31 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Kosta vs Solya — 13/12 · 05:32
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana Solya** @ **1.15** (cuota justa (sin casa)) · prob 87% vs casas 87% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 101.788 partidos)  
-Goles esperados: Kosta 3.54 · Solya 6.72  
-Ganador: Kosta 7% · empate 6% · Solya 87%  
-Total: más de 10.5 goles 45% · menos 55%  
-Hándicap Solya: −1.5 69% · −2.5 57%  
-🔎 **Claves**  
-• Forma: Kosta ❌❌➖❌❌ | Solya ✅➖❌✅❌  
-• Partidos: Kosta 482 | Solya 558  
-• Liga: LaLiga 2x6  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+Actualizado 13/12/2026 06:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Smetana vs spirtes — 13/12 · 07:26
 
@@ -36,5 +18,23 @@ Hándicap Smetana: −1.5 52% · −2.5 36%
 • Forma: Smetana ❌✅✅➖➖ | spirtes ✅❌➖➖❌  
 • Partidos: Smetana 1868 | spirtes 1780  
 • Liga: MLS  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Legion vs Kril — 13/12 · 07:49
+
+👀 candidata · 🎮⚽ FC 27 · Volta FA Cup · **Gana Kril** @ **1.32** (cuota justa (sin casa)) · prob 76% vs casas 76% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 101.812 partidos)  
+Goles esperados: Legion 2.52 · Kril 4.36  
+Ganador: Legion 13% · empate 12% · Kril 76%  
+Total: más de 6.5 goles 53% · menos 47%  
+Hándicap Kril: −1.5 55% · −2.5 39%  
+🔎 **Claves**  
+• Forma: Legion ❌❌❌❌✅ | Kril ❌✅✅➖❌  
+• Partidos: Legion 1944 | Kril 1654  
+• Liga: Volta FA Cup  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 

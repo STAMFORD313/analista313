@@ -1,60 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 13/12/2026 05:31 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Kyoto vs Chiba — 13/12 · 06:00
-
-👀 candidata · 🇯🇵 J1 League · **Empate** @ **3.50** (Bet365) · prob 27% vs casas 27% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.97 - 1.17)  
-1 54% · X 24% · 2 22%  
-1X 78% · X2 46% · 12 76%  
-+1.5 83% · +2.5 61% · +3.5 38% · Ambos marcan 60%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 8% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Kyoto ✅✅✅✅❌ | Chiba ✅✅❌❌✅  
-• H2H: sin precedentes  
-• Bajas: Kyoto: sin bajas; Chiba: sin bajas  
-• Favorito de las casas: Kyoto @ 2.00  
-
-## Okayama vs Kashiwa Reysol — 13/12 · 06:00
-
-👀 candidata · 🇯🇵 J1 League · **Empate** @ **3.80** (Bet365) · prob 25% vs casas 25% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.94 - 1.37)  
-1 28% · X 28% · 2 45%  
-1X 55% · X2 72% · 12 72%  
-+1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 46%  
-Marcadores: 1-1 13% · 0-1 13% · 0-0 11% · 0-2 9%  
-🔎 **Claves**  
-• Forma: Okayama ➖✅✅➖➖ | Kashiwa Reysol ✅✅❌✅✅  
-• H2H: 2 desde 2025: 1V-0E-1D · 2.5 goles/partido · +2.5 en 50%  
-• Bajas: Okayama: sin bajas; Kashiwa Reysol: sin bajas  
-• Favorito de las casas: Kashiwa Reysol @ 1.79  
-
-## Sanfrecce Hiroshima vs Kashima Antlers — 13/12 · 06:00
-
-👀 candidata · 🇯🇵 J1 League · **Gana Kashima Antlers** @ **3.30** (Bet365) · prob 29% vs casas 29% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.71 - 1.11)  
-1 48% · X 26% · 2 25%  
-1X 75% · X2 52% · 12 74%  
-+1.5 78% · +2.5 54% · +3.5 31% · Ambos marcan 55%  
-Marcadores: 1-1 12% · 2-1 10% · 1-0 10% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Sanfrecce Hiroshima ➖➖➖❌❌ | Kashima Antlers ✅❌➖➖❌  
-• H2H: 28 desde 2012: 9V-9E-10D · 2.9 goles/partido · +2.5 en 54%  
-• Bajas: Sanfrecce Hiroshima: sin bajas; Kashima Antlers: sin bajas  
-• Favorito de las casas: Sanfrecce Hiroshima @ 2.00  
+Actualizado 13/12/2026 06:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Avispa Fukuoka vs FC Tokyo — 13/12 · 07:00
 
