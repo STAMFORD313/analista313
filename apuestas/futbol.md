@@ -1,363 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 13/12/2026 20:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Real Madrid vs Osasuna — 13/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Osasuna +2.5 (hándicap asiático)** @ **1.85** (mejor del mercado) · prob 53% vs casas 52% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.49 - 0.65)  
-1 80% · X 14% · 2 6%  
-1X 94% · X2 20% · 12 86%  
-+1.5 82% · +2.5 61% · +3.5 38% · Ambos marcan 44%  
-Marcadores: 2-0 13% · 3-0 11% · 1-0 10% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Real Madrid ✅✅❌✅➖ | Osasuna ❌➖✅➖✅  
-• H2H: 34 desde 2005: 23V-8E-3D · 3.1 goles/partido · +2.5 en 53%  
-• Bajas: Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio); Osasuna: 1 fuera, 4 duda (Iker Munoz)  
-• Favorito de las casas: Real Madrid @ 1.13  
-📐 **Estadísticas esperadas**  
-Córners 8.5 - 2.7: total +10.5 56% · Real Madrid +5.5 77% · Osasuna +4.5 16%  
-Tarjetas 1.8 - 2.6: total +4.5 43% · Real Madrid +2.5 26% · Osasuna +2.5 47%  
-Faltas 8.0 - 13.3: total +25.5 19% · Real Madrid +12.5 7% · Osasuna +12.5 56%  
-Tiros a puerta 8.6 - 2.5: total +9.5 65% · Real Madrid +5.5 82% · Osasuna +4.5 12%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna → prob. 70%, cuota justa 1.44 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 31%, cuota justa 3.25  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna): cuota Unibet aprox. 1.28 (producto de piernas) · prob. 75% · ventaja -4%  
-
-## Valladolid vs Tenerife — 13/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Valladolid -0.5 (hándicap asiático)** @ **1.87** (mejor del mercado) · prob 51% vs casas 51% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.64 - 0.89)  
-1 46% · X 29% · 2 25%  
-1X 75% · X2 54% · 12 71%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 48%  
-Marcadores: 1-0 13% · 1-1 12% · 2-0 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Valladolid ✅❌➖✅❌ | Tenerife ✅➖❌➖✅  
-• H2H: 20 desde 2005: 7V-6E-7D · 2.6 goles/partido · +2.5 en 45%  
-• Bajas: Valladolid: sin bajas; Tenerife: sin bajas  
-• Favorito de las casas: Valladolid @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 6.1 - 3.8: total +9.5 52% · Valladolid +5.5 52% · Tenerife +4.5 34%  
-Tarjetas 2.5 - 3.2: total +6.5 34% · Valladolid +2.5 46% · Tenerife +3.5 39%  
-Faltas 14.1 - 13.7: total +27.5 51% · Valladolid +14.5 44% · Tenerife +13.5 50%  
-Tiros a puerta 5.3 - 3.1: total +8.5 46% · Valladolid +5.5 43% · Tenerife +3.5 37%  
-🧩 Crear apuesta: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife → prob. 29%, cuota justa 3.45 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife + Menos de 14.5 faltas de Valladolid → prob. 17%, cuota justa 5.87  
-
-## Real Madrid vs Osasuna — 13/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 2.5 córners de Osasuna** @ **2.00** (Unibet) · prob 48% vs casas 46% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.49 - 0.65)  
-1 80% · X 14% · 2 6%  
-1X 94% · X2 20% · 12 86%  
-+1.5 82% · +2.5 61% · +3.5 38% · Ambos marcan 44%  
-Marcadores: 2-0 13% · 3-0 11% · 1-0 10% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Real Madrid ✅✅❌✅➖ | Osasuna ❌➖✅➖✅  
-• H2H: 34 desde 2005: 23V-8E-3D · 3.1 goles/partido · +2.5 en 53%  
-• Bajas: Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio); Osasuna: 1 fuera, 4 duda (Iker Munoz)  
-• Favorito de las casas: Real Madrid @ 1.13  
-📐 **Estadísticas esperadas**  
-Córners 8.5 - 2.7: total +10.5 56% · Real Madrid +5.5 77% · Osasuna +4.5 16%  
-Tarjetas 1.8 - 2.6: total +4.5 43% · Real Madrid +2.5 26% · Osasuna +2.5 47%  
-Faltas 8.0 - 13.3: total +25.5 19% · Real Madrid +12.5 7% · Osasuna +12.5 56%  
-Tiros a puerta 8.6 - 2.5: total +9.5 65% · Real Madrid +5.5 82% · Osasuna +4.5 12%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna → prob. 70%, cuota justa 1.44 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 31%, cuota justa 3.25  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna): cuota Unibet aprox. 1.28 (producto de piernas) · prob. 75% · ventaja -4%  
-
-## Real Madrid vs Osasuna — 13/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 4.5 córners de Osasuna** @ **1.11** (Unibet) · prob 83% vs casas 82% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.49 - 0.65)  
-1 80% · X 14% · 2 6%  
-1X 94% · X2 20% · 12 86%  
-+1.5 82% · +2.5 61% · +3.5 38% · Ambos marcan 44%  
-Marcadores: 2-0 13% · 3-0 11% · 1-0 10% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Real Madrid ✅✅❌✅➖ | Osasuna ❌➖✅➖✅  
-• H2H: 34 desde 2005: 23V-8E-3D · 3.1 goles/partido · +2.5 en 53%  
-• Bajas: Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio); Osasuna: 1 fuera, 4 duda (Iker Munoz)  
-• Favorito de las casas: Real Madrid @ 1.13  
-📐 **Estadísticas esperadas**  
-Córners 8.5 - 2.7: total +10.5 56% · Real Madrid +5.5 77% · Osasuna +4.5 16%  
-Tarjetas 1.8 - 2.6: total +4.5 43% · Real Madrid +2.5 26% · Osasuna +2.5 47%  
-Faltas 8.0 - 13.3: total +25.5 19% · Real Madrid +12.5 7% · Osasuna +12.5 56%  
-Tiros a puerta 8.6 - 2.5: total +9.5 65% · Real Madrid +5.5 82% · Osasuna +4.5 12%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna → prob. 70%, cuota justa 1.44 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 31%, cuota justa 3.25  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna): cuota Unibet aprox. 1.28 (producto de piernas) · prob. 75% · ventaja -4%  
-
-## Real Madrid vs Osasuna — 13/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 10.5 córners** @ **1.84** (Unibet) · prob 53% vs casas 50% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.49 - 0.65)  
-1 80% · X 14% · 2 6%  
-1X 94% · X2 20% · 12 86%  
-+1.5 82% · +2.5 61% · +3.5 38% · Ambos marcan 44%  
-Marcadores: 2-0 13% · 3-0 11% · 1-0 10% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Real Madrid ✅✅❌✅➖ | Osasuna ❌➖✅➖✅  
-• H2H: 34 desde 2005: 23V-8E-3D · 3.1 goles/partido · +2.5 en 53%  
-• Bajas: Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio); Osasuna: 1 fuera, 4 duda (Iker Munoz)  
-• Favorito de las casas: Real Madrid @ 1.13  
-📐 **Estadísticas esperadas**  
-Córners 8.5 - 2.7: total +10.5 56% · Real Madrid +5.5 77% · Osasuna +4.5 16%  
-Tarjetas 1.8 - 2.6: total +4.5 43% · Real Madrid +2.5 26% · Osasuna +2.5 47%  
-Faltas 8.0 - 13.3: total +25.5 19% · Real Madrid +12.5 7% · Osasuna +12.5 56%  
-Tiros a puerta 8.6 - 2.5: total +9.5 65% · Real Madrid +5.5 82% · Osasuna +4.5 12%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna → prob. 70%, cuota justa 1.44 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 31%, cuota justa 3.25  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna): cuota Unibet aprox. 1.28 (producto de piernas) · prob. 75% · ventaja -4%  
-
-## Real Madrid vs Osasuna — 13/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 14.5 córners** @ **1.13** (Unibet) · prob 81% vs casas 81% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.49 - 0.65)  
-1 80% · X 14% · 2 6%  
-1X 94% · X2 20% · 12 86%  
-+1.5 82% · +2.5 61% · +3.5 38% · Ambos marcan 44%  
-Marcadores: 2-0 13% · 3-0 11% · 1-0 10% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Real Madrid ✅✅❌✅➖ | Osasuna ❌➖✅➖✅  
-• H2H: 34 desde 2005: 23V-8E-3D · 3.1 goles/partido · +2.5 en 53%  
-• Bajas: Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio); Osasuna: 1 fuera, 4 duda (Iker Munoz)  
-• Favorito de las casas: Real Madrid @ 1.13  
-📐 **Estadísticas esperadas**  
-Córners 8.5 - 2.7: total +10.5 56% · Real Madrid +5.5 77% · Osasuna +4.5 16%  
-Tarjetas 1.8 - 2.6: total +4.5 43% · Real Madrid +2.5 26% · Osasuna +2.5 47%  
-Faltas 8.0 - 13.3: total +25.5 19% · Real Madrid +12.5 7% · Osasuna +12.5 56%  
-Tiros a puerta 8.6 - 2.5: total +9.5 65% · Real Madrid +5.5 82% · Osasuna +4.5 12%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna → prob. 70%, cuota justa 1.44 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 31%, cuota justa 3.25  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna): cuota Unibet aprox. 1.28 (producto de piernas) · prob. 75% · ventaja -4%  
-
-## Real Madrid vs Osasuna — 13/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 8.5 córners de Real Madrid** @ **2.15** (Unibet) · prob 44% vs casas 43% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.49 - 0.65)  
-1 80% · X 14% · 2 6%  
-1X 94% · X2 20% · 12 86%  
-+1.5 82% · +2.5 61% · +3.5 38% · Ambos marcan 44%  
-Marcadores: 2-0 13% · 3-0 11% · 1-0 10% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Real Madrid ✅✅❌✅➖ | Osasuna ❌➖✅➖✅  
-• H2H: 34 desde 2005: 23V-8E-3D · 3.1 goles/partido · +2.5 en 53%  
-• Bajas: Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio); Osasuna: 1 fuera, 4 duda (Iker Munoz)  
-• Favorito de las casas: Real Madrid @ 1.13  
-📐 **Estadísticas esperadas**  
-Córners 8.5 - 2.7: total +10.5 56% · Real Madrid +5.5 77% · Osasuna +4.5 16%  
-Tarjetas 1.8 - 2.6: total +4.5 43% · Real Madrid +2.5 26% · Osasuna +2.5 47%  
-Faltas 8.0 - 13.3: total +25.5 19% · Real Madrid +12.5 7% · Osasuna +12.5 56%  
-Tiros a puerta 8.6 - 2.5: total +9.5 65% · Real Madrid +5.5 82% · Osasuna +4.5 12%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna → prob. 70%, cuota justa 1.44 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 31%, cuota justa 3.25  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna): cuota Unibet aprox. 1.28 (producto de piernas) · prob. 75% · ventaja -4%  
-
-## Real Madrid vs Osasuna — 13/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 10.5 córners de Real Madrid** @ **1.26** (Unibet) · prob 73% vs casas 73% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.49 - 0.65)  
-1 80% · X 14% · 2 6%  
-1X 94% · X2 20% · 12 86%  
-+1.5 82% · +2.5 61% · +3.5 38% · Ambos marcan 44%  
-Marcadores: 2-0 13% · 3-0 11% · 1-0 10% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Real Madrid ✅✅❌✅➖ | Osasuna ❌➖✅➖✅  
-• H2H: 34 desde 2005: 23V-8E-3D · 3.1 goles/partido · +2.5 en 53%  
-• Bajas: Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio); Osasuna: 1 fuera, 4 duda (Iker Munoz)  
-• Favorito de las casas: Real Madrid @ 1.13  
-📐 **Estadísticas esperadas**  
-Córners 8.5 - 2.7: total +10.5 56% · Real Madrid +5.5 77% · Osasuna +4.5 16%  
-Tarjetas 1.8 - 2.6: total +4.5 43% · Real Madrid +2.5 26% · Osasuna +2.5 47%  
-Faltas 8.0 - 13.3: total +25.5 19% · Real Madrid +12.5 7% · Osasuna +12.5 56%  
-Tiros a puerta 8.6 - 2.5: total +9.5 65% · Real Madrid +5.5 82% · Osasuna +4.5 12%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna → prob. 70%, cuota justa 1.44 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 31%, cuota justa 3.25  
-🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna): cuota Unibet aprox. 1.28 (producto de piernas) · prob. 75% · ventaja -4%  
-
-## Valladolid vs Tenerife — 13/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 8.5 córners** @ **1.63** (Unibet) · prob 60% vs casas 56% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.64 - 0.89)  
-1 46% · X 29% · 2 25%  
-1X 75% · X2 54% · 12 71%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 48%  
-Marcadores: 1-0 13% · 1-1 12% · 2-0 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Valladolid ✅❌➖✅❌ | Tenerife ✅➖❌➖✅  
-• H2H: 20 desde 2005: 7V-6E-7D · 2.6 goles/partido · +2.5 en 45%  
-• Bajas: Valladolid: sin bajas; Tenerife: sin bajas  
-• Favorito de las casas: Valladolid @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 6.1 - 3.8: total +9.5 52% · Valladolid +5.5 52% · Tenerife +4.5 34%  
-Tarjetas 2.5 - 3.2: total +6.5 34% · Valladolid +2.5 46% · Tenerife +3.5 39%  
-Faltas 14.1 - 13.7: total +27.5 51% · Valladolid +14.5 44% · Tenerife +13.5 50%  
-Tiros a puerta 5.3 - 3.1: total +8.5 46% · Valladolid +5.5 43% · Tenerife +3.5 37%  
-🧩 Crear apuesta: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife → prob. 29%, cuota justa 3.45 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife + Menos de 14.5 faltas de Valladolid → prob. 17%, cuota justa 5.87  
-
-## Valladolid vs Tenerife — 13/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 10.5 córners** @ **1.43** (Unibet) · prob 62% vs casas 64% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.64 - 0.89)  
-1 46% · X 29% · 2 25%  
-1X 75% · X2 54% · 12 71%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 48%  
-Marcadores: 1-0 13% · 1-1 12% · 2-0 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Valladolid ✅❌➖✅❌ | Tenerife ✅➖❌➖✅  
-• H2H: 20 desde 2005: 7V-6E-7D · 2.6 goles/partido · +2.5 en 45%  
-• Bajas: Valladolid: sin bajas; Tenerife: sin bajas  
-• Favorito de las casas: Valladolid @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 6.1 - 3.8: total +9.5 52% · Valladolid +5.5 52% · Tenerife +4.5 34%  
-Tarjetas 2.5 - 3.2: total +6.5 34% · Valladolid +2.5 46% · Tenerife +3.5 39%  
-Faltas 14.1 - 13.7: total +27.5 51% · Valladolid +14.5 44% · Tenerife +13.5 50%  
-Tiros a puerta 5.3 - 3.1: total +8.5 46% · Valladolid +5.5 43% · Tenerife +3.5 37%  
-🧩 Crear apuesta: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife → prob. 29%, cuota justa 3.45 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife + Menos de 14.5 faltas de Valladolid → prob. 17%, cuota justa 5.87  
-
-## Valladolid vs Tenerife — 13/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 6.5 córners de Valladolid** @ **2.80** (Unibet) · prob 36% vs casas 32% · ventaja +1%
-
-- ❌ Valor: ventaja +1% (mín. 8% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.64 - 0.89)  
-1 46% · X 29% · 2 25%  
-1X 75% · X2 54% · 12 71%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 48%  
-Marcadores: 1-0 13% · 1-1 12% · 2-0 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Valladolid ✅❌➖✅❌ | Tenerife ✅➖❌➖✅  
-• H2H: 20 desde 2005: 7V-6E-7D · 2.6 goles/partido · +2.5 en 45%  
-• Bajas: Valladolid: sin bajas; Tenerife: sin bajas  
-• Favorito de las casas: Valladolid @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 6.1 - 3.8: total +9.5 52% · Valladolid +5.5 52% · Tenerife +4.5 34%  
-Tarjetas 2.5 - 3.2: total +6.5 34% · Valladolid +2.5 46% · Tenerife +3.5 39%  
-Faltas 14.1 - 13.7: total +27.5 51% · Valladolid +14.5 44% · Tenerife +13.5 50%  
-Tiros a puerta 5.3 - 3.1: total +8.5 46% · Valladolid +5.5 43% · Tenerife +3.5 37%  
-🧩 Crear apuesta: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife → prob. 29%, cuota justa 3.45 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife + Menos de 14.5 faltas de Valladolid → prob. 17%, cuota justa 5.87  
-
-## Valladolid vs Tenerife — 13/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 6.5 córners de Valladolid** @ **1.34** (Unibet) · prob 64% vs casas 68% · ventaja -14%
-
-- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.64 - 0.89)  
-1 46% · X 29% · 2 25%  
-1X 75% · X2 54% · 12 71%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 48%  
-Marcadores: 1-0 13% · 1-1 12% · 2-0 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Valladolid ✅❌➖✅❌ | Tenerife ✅➖❌➖✅  
-• H2H: 20 desde 2005: 7V-6E-7D · 2.6 goles/partido · +2.5 en 45%  
-• Bajas: Valladolid: sin bajas; Tenerife: sin bajas  
-• Favorito de las casas: Valladolid @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 6.1 - 3.8: total +9.5 52% · Valladolid +5.5 52% · Tenerife +4.5 34%  
-Tarjetas 2.5 - 3.2: total +6.5 34% · Valladolid +2.5 46% · Tenerife +3.5 39%  
-Faltas 14.1 - 13.7: total +27.5 51% · Valladolid +14.5 44% · Tenerife +13.5 50%  
-Tiros a puerta 5.3 - 3.1: total +8.5 46% · Valladolid +5.5 43% · Tenerife +3.5 37%  
-🧩 Crear apuesta: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife → prob. 29%, cuota justa 3.45 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife + Menos de 14.5 faltas de Valladolid → prob. 17%, cuota justa 5.87  
-
-## Valladolid vs Tenerife — 13/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 3.5 córners de Tenerife** @ **1.75** (Unibet) · prob 51% vs casas 52% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.64 - 0.89)  
-1 46% · X 29% · 2 25%  
-1X 75% · X2 54% · 12 71%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 48%  
-Marcadores: 1-0 13% · 1-1 12% · 2-0 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Valladolid ✅❌➖✅❌ | Tenerife ✅➖❌➖✅  
-• H2H: 20 desde 2005: 7V-6E-7D · 2.6 goles/partido · +2.5 en 45%  
-• Bajas: Valladolid: sin bajas; Tenerife: sin bajas  
-• Favorito de las casas: Valladolid @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 6.1 - 3.8: total +9.5 52% · Valladolid +5.5 52% · Tenerife +4.5 34%  
-Tarjetas 2.5 - 3.2: total +6.5 34% · Valladolid +2.5 46% · Tenerife +3.5 39%  
-Faltas 14.1 - 13.7: total +27.5 51% · Valladolid +14.5 44% · Tenerife +13.5 50%  
-Tiros a puerta 5.3 - 3.1: total +8.5 46% · Valladolid +5.5 43% · Tenerife +3.5 37%  
-🧩 Crear apuesta: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife → prob. 29%, cuota justa 3.45 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife + Menos de 14.5 faltas de Valladolid → prob. 17%, cuota justa 5.87  
-
-## Valladolid vs Tenerife — 13/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 4.5 córners de Tenerife** @ **1.45** (Unibet) · prob 64% vs casas 63% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.64 - 0.89)  
-1 46% · X 29% · 2 25%  
-1X 75% · X2 54% · 12 71%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 48%  
-Marcadores: 1-0 13% · 1-1 12% · 2-0 11% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Valladolid ✅❌➖✅❌ | Tenerife ✅➖❌➖✅  
-• H2H: 20 desde 2005: 7V-6E-7D · 2.6 goles/partido · +2.5 en 45%  
-• Bajas: Valladolid: sin bajas; Tenerife: sin bajas  
-• Favorito de las casas: Valladolid @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 6.1 - 3.8: total +9.5 52% · Valladolid +5.5 52% · Tenerife +4.5 34%  
-Tarjetas 2.5 - 3.2: total +6.5 34% · Valladolid +2.5 46% · Tenerife +3.5 39%  
-Faltas 14.1 - 13.7: total +27.5 51% · Valladolid +14.5 44% · Tenerife +13.5 50%  
-Tiros a puerta 5.3 - 3.1: total +8.5 46% · Valladolid +5.5 43% · Tenerife +3.5 37%  
-🧩 Crear apuesta: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife → prob. 29%, cuota justa 3.45 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife + Menos de 14.5 faltas de Valladolid → prob. 17%, cuota justa 5.87  
+Actualizado 13/12/2026 21:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Porto vs Estrela — 13/12 · 21:30
 
@@ -1508,6 +1151,7 @@ Faltas 11.7 - 12.0: total +23.5 50% · Hull +11.5 50% · Tottenham +12.5 42%
 Tiros a puerta 3.9 - 4.8: total +9.5 37% · Hull +5.5 21% · Tottenham +4.5 51%  
 🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hull + Menos de 5.5 córners de Hull + Menos de 2.5 tarjetas de Tottenham → prob. 37%, cuota justa 2.68 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hull + Menos de 5.5 córners de Hull + Menos de 2.5 tarjetas de Tottenham + Menos de 2.5 goles + Menos de 12.5 faltas de Tottenham → prob. 15%, cuota justa 6.87  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Tottenham + Menos de 2.5 goles): cuota Unibet aprox. 2.73 (producto de piernas) · prob. 38% · ventaja +4%  
 
 ## Espanol vs Celta — 14/12 · 21:00
 
@@ -1533,6 +1177,326 @@ Faltas 13.5 - 13.8: total +25.5 61% · Espanol +12.5 58% · Celta +12.5 61%
 Tiros a puerta 4.2 - 3.7: total +9.5 29% · Espanol +5.5 26% · Celta +4.5 32%  
 🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Espanol + Menos de 10.5 córners + Menos de 2.5 goles → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 5.5 tiros a puerta de Espanol + Menos de 10.5 córners + Menos de 2.5 goles + Más de 12.5 faltas de Celta + Menos de 2.5 tarjetas de Espanol → prob. 13%, cuota justa 7.46  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.67 (producto de piernas) · prob. 37% · ventaja -1%  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Espanol + Menos de 2.5 goles): cuota Unibet aprox. 2.06 (producto de piernas) · prob. 51% · ventaja +6% → 1 u en la banca de simulación  
+
+## Hull vs Tottenham — 14/12 · 21:00
+
+👀 candidata · 🏴 Premier League · **Más de 2.5 córners de Tottenham** @ **1.06** (Unibet) · prob 86% vs casas 86% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 1.12)  
+1 25% · X 30% · 2 44%  
+1X 56% · X2 75% · 12 70%  
++1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Hull ❌✅✅➖✅ | Tottenham ❌✅✅➖➖  
+• H2H: 10 desde 2008: 1V-2E-7D · 2.9 goles/partido · +2.5 en 50%  
+• Bajas: Hull: 6 fuera, 2 duda (Oli McBurnie, Tim Iroegbunam, Joe Gelhardt); Tottenham: 4 fuera, 0 duda (Mathys Tel, Savio, Wilson Odobert)  
+• Favorito de las casas: Tottenham @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.5: total +10.5 43% · Hull +5.5 33% · Tottenham +4.5 59%  
+Tarjetas 2.2 - 2.1: total +4.5 42% · Hull +2.5 36% · Tottenham +2.5 35%  
+Faltas 11.7 - 12.0: total +23.5 50% · Hull +11.5 50% · Tottenham +12.5 42%  
+Tiros a puerta 3.9 - 4.8: total +9.5 37% · Hull +5.5 21% · Tottenham +4.5 51%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hull + Menos de 5.5 córners de Hull + Menos de 2.5 tarjetas de Tottenham → prob. 37%, cuota justa 2.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hull + Menos de 5.5 córners de Hull + Menos de 2.5 tarjetas de Tottenham + Menos de 2.5 goles + Menos de 12.5 faltas de Tottenham → prob. 15%, cuota justa 6.87  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Tottenham + Menos de 2.5 goles): cuota Unibet aprox. 2.73 (producto de piernas) · prob. 38% · ventaja +4%  
+
+## Hull vs Tottenham — 14/12 · 21:00
+
+👀 candidata · 🏴 Premier League · **Menos de 5.5 córners de Tottenham** @ **1.86** (Unibet) · prob 52% vs casas 50% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 1.12)  
+1 25% · X 30% · 2 44%  
+1X 56% · X2 75% · 12 70%  
++1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Hull ❌✅✅➖✅ | Tottenham ❌✅✅➖➖  
+• H2H: 10 desde 2008: 1V-2E-7D · 2.9 goles/partido · +2.5 en 50%  
+• Bajas: Hull: 6 fuera, 2 duda (Oli McBurnie, Tim Iroegbunam, Joe Gelhardt); Tottenham: 4 fuera, 0 duda (Mathys Tel, Savio, Wilson Odobert)  
+• Favorito de las casas: Tottenham @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.5: total +10.5 43% · Hull +5.5 33% · Tottenham +4.5 59%  
+Tarjetas 2.2 - 2.1: total +4.5 42% · Hull +2.5 36% · Tottenham +2.5 35%  
+Faltas 11.7 - 12.0: total +23.5 50% · Hull +11.5 50% · Tottenham +12.5 42%  
+Tiros a puerta 3.9 - 4.8: total +9.5 37% · Hull +5.5 21% · Tottenham +4.5 51%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hull + Menos de 5.5 córners de Hull + Menos de 2.5 tarjetas de Tottenham → prob. 37%, cuota justa 2.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hull + Menos de 5.5 córners de Hull + Menos de 2.5 tarjetas de Tottenham + Menos de 2.5 goles + Menos de 12.5 faltas de Tottenham → prob. 15%, cuota justa 6.87  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Tottenham + Menos de 2.5 goles): cuota Unibet aprox. 2.73 (producto de piernas) · prob. 38% · ventaja +4%  
+
+## Hull vs Tottenham — 14/12 · 21:00
+
+👀 candidata · 🏴 Premier League · **Más de 4.5 córners de Hull** @ **2.25** (Unibet) · prob 44% vs casas 41% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 1.12)  
+1 25% · X 30% · 2 44%  
+1X 56% · X2 75% · 12 70%  
++1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Hull ❌✅✅➖✅ | Tottenham ❌✅✅➖➖  
+• H2H: 10 desde 2008: 1V-2E-7D · 2.9 goles/partido · +2.5 en 50%  
+• Bajas: Hull: 6 fuera, 2 duda (Oli McBurnie, Tim Iroegbunam, Joe Gelhardt); Tottenham: 4 fuera, 0 duda (Mathys Tel, Savio, Wilson Odobert)  
+• Favorito de las casas: Tottenham @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.5: total +10.5 43% · Hull +5.5 33% · Tottenham +4.5 59%  
+Tarjetas 2.2 - 2.1: total +4.5 42% · Hull +2.5 36% · Tottenham +2.5 35%  
+Faltas 11.7 - 12.0: total +23.5 50% · Hull +11.5 50% · Tottenham +12.5 42%  
+Tiros a puerta 3.9 - 4.8: total +9.5 37% · Hull +5.5 21% · Tottenham +4.5 51%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hull + Menos de 5.5 córners de Hull + Menos de 2.5 tarjetas de Tottenham → prob. 37%, cuota justa 2.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hull + Menos de 5.5 córners de Hull + Menos de 2.5 tarjetas de Tottenham + Menos de 2.5 goles + Menos de 12.5 faltas de Tottenham → prob. 15%, cuota justa 6.87  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Tottenham + Menos de 2.5 goles): cuota Unibet aprox. 2.73 (producto de piernas) · prob. 38% · ventaja +4%  
+
+## Hull vs Tottenham — 14/12 · 21:00
+
+👀 candidata · 🏴 Premier League · **Menos de 7.5 córners de Hull** @ **1.05** (Unibet) · prob 86% vs casas 86% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 1.12)  
+1 25% · X 30% · 2 44%  
+1X 56% · X2 75% · 12 70%  
++1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Hull ❌✅✅➖✅ | Tottenham ❌✅✅➖➖  
+• H2H: 10 desde 2008: 1V-2E-7D · 2.9 goles/partido · +2.5 en 50%  
+• Bajas: Hull: 6 fuera, 2 duda (Oli McBurnie, Tim Iroegbunam, Joe Gelhardt); Tottenham: 4 fuera, 0 duda (Mathys Tel, Savio, Wilson Odobert)  
+• Favorito de las casas: Tottenham @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.5: total +10.5 43% · Hull +5.5 33% · Tottenham +4.5 59%  
+Tarjetas 2.2 - 2.1: total +4.5 42% · Hull +2.5 36% · Tottenham +2.5 35%  
+Faltas 11.7 - 12.0: total +23.5 50% · Hull +11.5 50% · Tottenham +12.5 42%  
+Tiros a puerta 3.9 - 4.8: total +9.5 37% · Hull +5.5 21% · Tottenham +4.5 51%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hull + Menos de 5.5 córners de Hull + Menos de 2.5 tarjetas de Tottenham → prob. 37%, cuota justa 2.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hull + Menos de 5.5 córners de Hull + Menos de 2.5 tarjetas de Tottenham + Menos de 2.5 goles + Menos de 12.5 faltas de Tottenham → prob. 15%, cuota justa 6.87  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Tottenham + Menos de 2.5 goles): cuota Unibet aprox. 2.73 (producto de piernas) · prob. 38% · ventaja +4%  
+
+## Hull vs Tottenham — 14/12 · 21:00
+
+👀 candidata · 🏴 Premier League · **Más de 6.5 córners** @ **1.11** (Unibet) · prob 84% vs casas 82% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 1.12)  
+1 25% · X 30% · 2 44%  
+1X 56% · X2 75% · 12 70%  
++1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Hull ❌✅✅➖✅ | Tottenham ❌✅✅➖➖  
+• H2H: 10 desde 2008: 1V-2E-7D · 2.9 goles/partido · +2.5 en 50%  
+• Bajas: Hull: 6 fuera, 2 duda (Oli McBurnie, Tim Iroegbunam, Joe Gelhardt); Tottenham: 4 fuera, 0 duda (Mathys Tel, Savio, Wilson Odobert)  
+• Favorito de las casas: Tottenham @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.5: total +10.5 43% · Hull +5.5 33% · Tottenham +4.5 59%  
+Tarjetas 2.2 - 2.1: total +4.5 42% · Hull +2.5 36% · Tottenham +2.5 35%  
+Faltas 11.7 - 12.0: total +23.5 50% · Hull +11.5 50% · Tottenham +12.5 42%  
+Tiros a puerta 3.9 - 4.8: total +9.5 37% · Hull +5.5 21% · Tottenham +4.5 51%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hull + Menos de 5.5 córners de Hull + Menos de 2.5 tarjetas de Tottenham → prob. 37%, cuota justa 2.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hull + Menos de 5.5 córners de Hull + Menos de 2.5 tarjetas de Tottenham + Menos de 2.5 goles + Menos de 12.5 faltas de Tottenham → prob. 15%, cuota justa 6.87  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Tottenham + Menos de 2.5 goles): cuota Unibet aprox. 2.73 (producto de piernas) · prob. 38% · ventaja +4%  
+
+## Hull vs Tottenham — 14/12 · 21:00
+
+👀 candidata · 🏴 Premier League · **Menos de 11.5 córners** @ **1.40** (Unibet) · prob 67% vs casas 66% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 1.12)  
+1 25% · X 30% · 2 44%  
+1X 56% · X2 75% · 12 70%  
++1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Hull ❌✅✅➖✅ | Tottenham ❌✅✅➖➖  
+• H2H: 10 desde 2008: 1V-2E-7D · 2.9 goles/partido · +2.5 en 50%  
+• Bajas: Hull: 6 fuera, 2 duda (Oli McBurnie, Tim Iroegbunam, Joe Gelhardt); Tottenham: 4 fuera, 0 duda (Mathys Tel, Savio, Wilson Odobert)  
+• Favorito de las casas: Tottenham @ 1.75  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.5: total +10.5 43% · Hull +5.5 33% · Tottenham +4.5 59%  
+Tarjetas 2.2 - 2.1: total +4.5 42% · Hull +2.5 36% · Tottenham +2.5 35%  
+Faltas 11.7 - 12.0: total +23.5 50% · Hull +11.5 50% · Tottenham +12.5 42%  
+Tiros a puerta 3.9 - 4.8: total +9.5 37% · Hull +5.5 21% · Tottenham +4.5 51%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Hull + Menos de 5.5 córners de Hull + Menos de 2.5 tarjetas de Tottenham → prob. 37%, cuota justa 2.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Hull + Menos de 5.5 córners de Hull + Menos de 2.5 tarjetas de Tottenham + Menos de 2.5 goles + Menos de 12.5 faltas de Tottenham → prob. 15%, cuota justa 6.87  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Tottenham + Menos de 2.5 goles): cuota Unibet aprox. 2.73 (producto de piernas) · prob. 38% · ventaja +4%  
+
+## Espanol vs Celta — 14/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 4.5 córners de Espanol** @ **1.93** (Unibet) · prob 50% vs casas 48% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.05 - 1.09)  
+1 36% · X 31% · 2 34%  
+1X 66% · X2 64% · 12 69%  
++1.5 64% · +2.5 36% · +3.5 17% · Ambos marcan 44%  
+Marcadores: 1-1 14% · 0-0 12% · 0-1 12% · 1-0 12%  
+🔎 **Claves**  
+• Forma: Espanol ✅➖✅➖➖ | Celta ❌➖❌❌❌  
+• H2H: 28 desde 2005: 11V-10E-7D · 2.4 goles/partido · +2.5 en 39%  
+• Bajas: Espanol: 3 fuera, 4 duda (Omar El Hilali, Pol Lozano, Kike Garcia); Celta: 1 fuera, 6 duda (Manuel Sanchez)  
+• Favorito de las casas: Espanol @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 3.8: total +10.5 29% · Espanol +5.5 39% · Celta +4.5 34%  
+Tarjetas 2.3 - 2.7: total +4.5 54% · Espanol +2.5 41% · Celta +2.5 49%  
+Faltas 13.5 - 13.8: total +25.5 61% · Espanol +12.5 58% · Celta +12.5 61%  
+Tiros a puerta 4.2 - 3.7: total +9.5 29% · Espanol +5.5 26% · Celta +4.5 32%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Espanol + Menos de 10.5 córners + Menos de 2.5 goles → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Espanol + Menos de 10.5 córners + Menos de 2.5 goles + Más de 12.5 faltas de Celta + Menos de 2.5 tarjetas de Espanol → prob. 13%, cuota justa 7.46  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.67 (producto de piernas) · prob. 37% · ventaja -1%  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Espanol + Menos de 2.5 goles): cuota Unibet aprox. 2.06 (producto de piernas) · prob. 51% · ventaja +6% → 1 u en la banca de simulación  
+
+## Espanol vs Celta — 14/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 8.5 córners de Espanol** @ **1.04** (Unibet) · prob 88% vs casas 88% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.05 - 1.09)  
+1 36% · X 31% · 2 34%  
+1X 66% · X2 64% · 12 69%  
++1.5 64% · +2.5 36% · +3.5 17% · Ambos marcan 44%  
+Marcadores: 1-1 14% · 0-0 12% · 0-1 12% · 1-0 12%  
+🔎 **Claves**  
+• Forma: Espanol ✅➖✅➖➖ | Celta ❌➖❌❌❌  
+• H2H: 28 desde 2005: 11V-10E-7D · 2.4 goles/partido · +2.5 en 39%  
+• Bajas: Espanol: 3 fuera, 4 duda (Omar El Hilali, Pol Lozano, Kike Garcia); Celta: 1 fuera, 6 duda (Manuel Sanchez)  
+• Favorito de las casas: Espanol @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 3.8: total +10.5 29% · Espanol +5.5 39% · Celta +4.5 34%  
+Tarjetas 2.3 - 2.7: total +4.5 54% · Espanol +2.5 41% · Celta +2.5 49%  
+Faltas 13.5 - 13.8: total +25.5 61% · Espanol +12.5 58% · Celta +12.5 61%  
+Tiros a puerta 4.2 - 3.7: total +9.5 29% · Espanol +5.5 26% · Celta +4.5 32%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Espanol + Menos de 10.5 córners + Menos de 2.5 goles → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Espanol + Menos de 10.5 córners + Menos de 2.5 goles + Más de 12.5 faltas de Celta + Menos de 2.5 tarjetas de Espanol → prob. 13%, cuota justa 7.46  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.67 (producto de piernas) · prob. 37% · ventaja -1%  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Espanol + Menos de 2.5 goles): cuota Unibet aprox. 2.06 (producto de piernas) · prob. 51% · ventaja +6% → 1 u en la banca de simulación  
+
+## Espanol vs Celta — 14/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 1.5 córners de Celta** @ **1.08** (Unibet) · prob 85% vs casas 84% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.05 - 1.09)  
+1 36% · X 31% · 2 34%  
+1X 66% · X2 64% · 12 69%  
++1.5 64% · +2.5 36% · +3.5 17% · Ambos marcan 44%  
+Marcadores: 1-1 14% · 0-0 12% · 0-1 12% · 1-0 12%  
+🔎 **Claves**  
+• Forma: Espanol ✅➖✅➖➖ | Celta ❌➖❌❌❌  
+• H2H: 28 desde 2005: 11V-10E-7D · 2.4 goles/partido · +2.5 en 39%  
+• Bajas: Espanol: 3 fuera, 4 duda (Omar El Hilali, Pol Lozano, Kike Garcia); Celta: 1 fuera, 6 duda (Manuel Sanchez)  
+• Favorito de las casas: Espanol @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 3.8: total +10.5 29% · Espanol +5.5 39% · Celta +4.5 34%  
+Tarjetas 2.3 - 2.7: total +4.5 54% · Espanol +2.5 41% · Celta +2.5 49%  
+Faltas 13.5 - 13.8: total +25.5 61% · Espanol +12.5 58% · Celta +12.5 61%  
+Tiros a puerta 4.2 - 3.7: total +9.5 29% · Espanol +5.5 26% · Celta +4.5 32%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Espanol + Menos de 10.5 córners + Menos de 2.5 goles → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Espanol + Menos de 10.5 córners + Menos de 2.5 goles + Más de 12.5 faltas de Celta + Menos de 2.5 tarjetas de Espanol → prob. 13%, cuota justa 7.46  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.67 (producto de piernas) · prob. 37% · ventaja -1%  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Espanol + Menos de 2.5 goles): cuota Unibet aprox. 2.06 (producto de piernas) · prob. 51% · ventaja +6% → 1 u en la banca de simulación  
+
+## Espanol vs Celta — 14/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 3.5 córners de Celta** @ **2.02** (Unibet) · prob 48% vs casas 46% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.05 - 1.09)  
+1 36% · X 31% · 2 34%  
+1X 66% · X2 64% · 12 69%  
++1.5 64% · +2.5 36% · +3.5 17% · Ambos marcan 44%  
+Marcadores: 1-1 14% · 0-0 12% · 0-1 12% · 1-0 12%  
+🔎 **Claves**  
+• Forma: Espanol ✅➖✅➖➖ | Celta ❌➖❌❌❌  
+• H2H: 28 desde 2005: 11V-10E-7D · 2.4 goles/partido · +2.5 en 39%  
+• Bajas: Espanol: 3 fuera, 4 duda (Omar El Hilali, Pol Lozano, Kike Garcia); Celta: 1 fuera, 6 duda (Manuel Sanchez)  
+• Favorito de las casas: Espanol @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 3.8: total +10.5 29% · Espanol +5.5 39% · Celta +4.5 34%  
+Tarjetas 2.3 - 2.7: total +4.5 54% · Espanol +2.5 41% · Celta +2.5 49%  
+Faltas 13.5 - 13.8: total +25.5 61% · Espanol +12.5 58% · Celta +12.5 61%  
+Tiros a puerta 4.2 - 3.7: total +9.5 29% · Espanol +5.5 26% · Celta +4.5 32%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Espanol + Menos de 10.5 córners + Menos de 2.5 goles → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Espanol + Menos de 10.5 córners + Menos de 2.5 goles + Más de 12.5 faltas de Celta + Menos de 2.5 tarjetas de Espanol → prob. 13%, cuota justa 7.46  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.67 (producto de piernas) · prob. 37% · ventaja -1%  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Espanol + Menos de 2.5 goles): cuota Unibet aprox. 2.06 (producto de piernas) · prob. 51% · ventaja +6% → 1 u en la banca de simulación  
+
+## Espanol vs Celta — 14/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 5.5 córners** @ **1.13** (Unibet) · prob 84% vs casas 82% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.05 - 1.09)  
+1 36% · X 31% · 2 34%  
+1X 66% · X2 64% · 12 69%  
++1.5 64% · +2.5 36% · +3.5 17% · Ambos marcan 44%  
+Marcadores: 1-1 14% · 0-0 12% · 0-1 12% · 1-0 12%  
+🔎 **Claves**  
+• Forma: Espanol ✅➖✅➖➖ | Celta ❌➖❌❌❌  
+• H2H: 28 desde 2005: 11V-10E-7D · 2.4 goles/partido · +2.5 en 39%  
+• Bajas: Espanol: 3 fuera, 4 duda (Omar El Hilali, Pol Lozano, Kike Garcia); Celta: 1 fuera, 6 duda (Manuel Sanchez)  
+• Favorito de las casas: Espanol @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 3.8: total +10.5 29% · Espanol +5.5 39% · Celta +4.5 34%  
+Tarjetas 2.3 - 2.7: total +4.5 54% · Espanol +2.5 41% · Celta +2.5 49%  
+Faltas 13.5 - 13.8: total +25.5 61% · Espanol +12.5 58% · Celta +12.5 61%  
+Tiros a puerta 4.2 - 3.7: total +9.5 29% · Espanol +5.5 26% · Celta +4.5 32%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Espanol + Menos de 10.5 córners + Menos de 2.5 goles → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Espanol + Menos de 10.5 córners + Menos de 2.5 goles + Más de 12.5 faltas de Celta + Menos de 2.5 tarjetas de Espanol → prob. 13%, cuota justa 7.46  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.67 (producto de piernas) · prob. 37% · ventaja -1%  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Espanol + Menos de 2.5 goles): cuota Unibet aprox. 2.06 (producto de piernas) · prob. 51% · ventaja +6% → 1 u en la banca de simulación  
+
+## Espanol vs Celta — 14/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 11.5 córners** @ **1.17** (Unibet) · prob 79% vs casas 78% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.05 - 1.09)  
+1 36% · X 31% · 2 34%  
+1X 66% · X2 64% · 12 69%  
++1.5 64% · +2.5 36% · +3.5 17% · Ambos marcan 44%  
+Marcadores: 1-1 14% · 0-0 12% · 0-1 12% · 1-0 12%  
+🔎 **Claves**  
+• Forma: Espanol ✅➖✅➖➖ | Celta ❌➖❌❌❌  
+• H2H: 28 desde 2005: 11V-10E-7D · 2.4 goles/partido · +2.5 en 39%  
+• Bajas: Espanol: 3 fuera, 4 duda (Omar El Hilali, Pol Lozano, Kike Garcia); Celta: 1 fuera, 6 duda (Manuel Sanchez)  
+• Favorito de las casas: Espanol @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 3.8: total +10.5 29% · Espanol +5.5 39% · Celta +4.5 34%  
+Tarjetas 2.3 - 2.7: total +4.5 54% · Espanol +2.5 41% · Celta +2.5 49%  
+Faltas 13.5 - 13.8: total +25.5 61% · Espanol +12.5 58% · Celta +12.5 61%  
+Tiros a puerta 4.2 - 3.7: total +9.5 29% · Espanol +5.5 26% · Celta +4.5 32%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Espanol + Menos de 10.5 córners + Menos de 2.5 goles → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Espanol + Menos de 10.5 córners + Menos de 2.5 goles + Más de 12.5 faltas de Celta + Menos de 2.5 tarjetas de Espanol → prob. 13%, cuota justa 7.46  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.67 (producto de piernas) · prob. 37% · ventaja -1%  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de Espanol + Menos de 2.5 goles): cuota Unibet aprox. 2.06 (producto de piernas) · prob. 51% · ventaja +6% → 1 u en la banca de simulación  
 
 ## Benfica vs Sp Braga — 14/12 · 21:15
 
@@ -1558,4 +1522,161 @@ Faltas 10.9 - 14.9: total +26.5 43% · Benfica +13.5 22% · Sp Braga +13.5 61%
 Tiros a puerta 6.0 - 3.0: total +8.5 54% · Benfica +4.5 69% · Sp Braga +3.5 35%  
 🧩 Crear apuesta: Menos de 13.5 faltas de Benfica + Menos de 2.5 tarjetas de Benfica + Menos de 4.5 córners de Sp Braga → prob. 40%, cuota justa 2.52 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 13.5 faltas de Benfica + Menos de 2.5 tarjetas de Benfica + Menos de 4.5 córners de Sp Braga + Más de 4.5 tiros a puerta de Benfica → prob. 29%, cuota justa 3.41  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Sp Braga + Más de 4.5 tiros a puerta de Benfica): cuota Unibet aprox. 1.96 (producto de piernas) · prob. 50% · ventaja -3%  
+
+## Benfica vs Sp Braga — 14/12 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 2.5 córners de Sp Braga** @ **1.38** (Unibet) · prob 66% vs casas 66% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.91 - 0.90)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 51%  
+Marcadores: 1-0 11% · 2-0 11% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Benfica ✅✅✅✅✅ | Sp Braga ❌✅✅➖✅  
+• H2H: 42 desde 2005: 24V-8E-10D · 2.9 goles/partido · +2.5 en 55%  
+• Bajas: Benfica: 1 fuera, 0 duda (Leandro Barreiro); Sp Braga: 3 fuera, 2 duda (Gabri Martinez, Carvalho, Diogo Travassos)  
+• Favorito de las casas: Benfica @ 1.47  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.6: total +9.5 58% · Benfica +5.5 61% · Sp Braga +4.5 31%  
+Tarjetas 1.9 - 2.7: total +5.5 33% · Benfica +2.5 30% · Sp Braga +2.5 52%  
+Faltas 10.9 - 14.9: total +26.5 43% · Benfica +13.5 22% · Sp Braga +13.5 61%  
+Tiros a puerta 6.0 - 3.0: total +8.5 54% · Benfica +4.5 69% · Sp Braga +3.5 35%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Benfica + Menos de 2.5 tarjetas de Benfica + Menos de 4.5 córners de Sp Braga → prob. 40%, cuota justa 2.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Benfica + Menos de 2.5 tarjetas de Benfica + Menos de 4.5 córners de Sp Braga + Más de 4.5 tiros a puerta de Benfica → prob. 29%, cuota justa 3.41  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Sp Braga + Más de 4.5 tiros a puerta de Benfica): cuota Unibet aprox. 1.96 (producto de piernas) · prob. 50% · ventaja -3%  
+
+## Benfica vs Sp Braga — 14/12 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 4.5 córners de Sp Braga** @ **1.42** (Unibet) · prob 67% vs casas 65% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.91 - 0.90)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 51%  
+Marcadores: 1-0 11% · 2-0 11% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Benfica ✅✅✅✅✅ | Sp Braga ❌✅✅➖✅  
+• H2H: 42 desde 2005: 24V-8E-10D · 2.9 goles/partido · +2.5 en 55%  
+• Bajas: Benfica: 1 fuera, 0 duda (Leandro Barreiro); Sp Braga: 3 fuera, 2 duda (Gabri Martinez, Carvalho, Diogo Travassos)  
+• Favorito de las casas: Benfica @ 1.47  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.6: total +9.5 58% · Benfica +5.5 61% · Sp Braga +4.5 31%  
+Tarjetas 1.9 - 2.7: total +5.5 33% · Benfica +2.5 30% · Sp Braga +2.5 52%  
+Faltas 10.9 - 14.9: total +26.5 43% · Benfica +13.5 22% · Sp Braga +13.5 61%  
+Tiros a puerta 6.0 - 3.0: total +8.5 54% · Benfica +4.5 69% · Sp Braga +3.5 35%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Benfica + Menos de 2.5 tarjetas de Benfica + Menos de 4.5 córners de Sp Braga → prob. 40%, cuota justa 2.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Benfica + Menos de 2.5 tarjetas de Benfica + Menos de 4.5 córners de Sp Braga + Más de 4.5 tiros a puerta de Benfica → prob. 29%, cuota justa 3.41  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Sp Braga + Más de 4.5 tiros a puerta de Benfica): cuota Unibet aprox. 1.96 (producto de piernas) · prob. 50% · ventaja -3%  
+
+## Benfica vs Sp Braga — 14/12 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 9.5 córners** @ **1.85** (Unibet) · prob 54% vs casas 50% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.91 - 0.90)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 51%  
+Marcadores: 1-0 11% · 2-0 11% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Benfica ✅✅✅✅✅ | Sp Braga ❌✅✅➖✅  
+• H2H: 42 desde 2005: 24V-8E-10D · 2.9 goles/partido · +2.5 en 55%  
+• Bajas: Benfica: 1 fuera, 0 duda (Leandro Barreiro); Sp Braga: 3 fuera, 2 duda (Gabri Martinez, Carvalho, Diogo Travassos)  
+• Favorito de las casas: Benfica @ 1.47  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.6: total +9.5 58% · Benfica +5.5 61% · Sp Braga +4.5 31%  
+Tarjetas 1.9 - 2.7: total +5.5 33% · Benfica +2.5 30% · Sp Braga +2.5 52%  
+Faltas 10.9 - 14.9: total +26.5 43% · Benfica +13.5 22% · Sp Braga +13.5 61%  
+Tiros a puerta 6.0 - 3.0: total +8.5 54% · Benfica +4.5 69% · Sp Braga +3.5 35%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Benfica + Menos de 2.5 tarjetas de Benfica + Menos de 4.5 córners de Sp Braga → prob. 40%, cuota justa 2.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Benfica + Menos de 2.5 tarjetas de Benfica + Menos de 4.5 córners de Sp Braga + Más de 4.5 tiros a puerta de Benfica → prob. 29%, cuota justa 3.41  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Sp Braga + Más de 4.5 tiros a puerta de Benfica): cuota Unibet aprox. 1.96 (producto de piernas) · prob. 50% · ventaja -3%  
+
+## Benfica vs Sp Braga — 14/12 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 11.5 córners** @ **1.32** (Unibet) · prob 67% vs casas 69% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.91 - 0.90)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 51%  
+Marcadores: 1-0 11% · 2-0 11% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Benfica ✅✅✅✅✅ | Sp Braga ❌✅✅➖✅  
+• H2H: 42 desde 2005: 24V-8E-10D · 2.9 goles/partido · +2.5 en 55%  
+• Bajas: Benfica: 1 fuera, 0 duda (Leandro Barreiro); Sp Braga: 3 fuera, 2 duda (Gabri Martinez, Carvalho, Diogo Travassos)  
+• Favorito de las casas: Benfica @ 1.47  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.6: total +9.5 58% · Benfica +5.5 61% · Sp Braga +4.5 31%  
+Tarjetas 1.9 - 2.7: total +5.5 33% · Benfica +2.5 30% · Sp Braga +2.5 52%  
+Faltas 10.9 - 14.9: total +26.5 43% · Benfica +13.5 22% · Sp Braga +13.5 61%  
+Tiros a puerta 6.0 - 3.0: total +8.5 54% · Benfica +4.5 69% · Sp Braga +3.5 35%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Benfica + Menos de 2.5 tarjetas de Benfica + Menos de 4.5 córners de Sp Braga → prob. 40%, cuota justa 2.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Benfica + Menos de 2.5 tarjetas de Benfica + Menos de 4.5 córners de Sp Braga + Más de 4.5 tiros a puerta de Benfica → prob. 29%, cuota justa 3.41  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Sp Braga + Más de 4.5 tiros a puerta de Benfica): cuota Unibet aprox. 1.96 (producto de piernas) · prob. 50% · ventaja -3%  
+
+## Benfica vs Sp Braga — 14/12 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 7.5 córners de Benfica** @ **3.15** (Unibet) · prob 33% vs casas 29% · ventaja +4%
+
+- ❌ Valor: ventaja +4% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.91 - 0.90)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 51%  
+Marcadores: 1-0 11% · 2-0 11% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Benfica ✅✅✅✅✅ | Sp Braga ❌✅✅➖✅  
+• H2H: 42 desde 2005: 24V-8E-10D · 2.9 goles/partido · +2.5 en 55%  
+• Bajas: Benfica: 1 fuera, 0 duda (Leandro Barreiro); Sp Braga: 3 fuera, 2 duda (Gabri Martinez, Carvalho, Diogo Travassos)  
+• Favorito de las casas: Benfica @ 1.47  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.6: total +9.5 58% · Benfica +5.5 61% · Sp Braga +4.5 31%  
+Tarjetas 1.9 - 2.7: total +5.5 33% · Benfica +2.5 30% · Sp Braga +2.5 52%  
+Faltas 10.9 - 14.9: total +26.5 43% · Benfica +13.5 22% · Sp Braga +13.5 61%  
+Tiros a puerta 6.0 - 3.0: total +8.5 54% · Benfica +4.5 69% · Sp Braga +3.5 35%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Benfica + Menos de 2.5 tarjetas de Benfica + Menos de 4.5 córners de Sp Braga → prob. 40%, cuota justa 2.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Benfica + Menos de 2.5 tarjetas de Benfica + Menos de 4.5 córners de Sp Braga + Más de 4.5 tiros a puerta de Benfica → prob. 29%, cuota justa 3.41  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Sp Braga + Más de 4.5 tiros a puerta de Benfica): cuota Unibet aprox. 1.96 (producto de piernas) · prob. 50% · ventaja -3%  
+
+## Benfica vs Sp Braga — 14/12 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 7.5 córners de Benfica** @ **1.29** (Unibet) · prob 67% vs casas 71% · ventaja -14%
+
+- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.91 - 0.90)  
+1 67% · X 21% · 2 12%  
+1X 88% · X2 33% · 12 79%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 51%  
+Marcadores: 1-0 11% · 2-0 11% · 1-1 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Benfica ✅✅✅✅✅ | Sp Braga ❌✅✅➖✅  
+• H2H: 42 desde 2005: 24V-8E-10D · 2.9 goles/partido · +2.5 en 55%  
+• Bajas: Benfica: 1 fuera, 0 duda (Leandro Barreiro); Sp Braga: 3 fuera, 2 duda (Gabri Martinez, Carvalho, Diogo Travassos)  
+• Favorito de las casas: Benfica @ 1.47  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.6: total +9.5 58% · Benfica +5.5 61% · Sp Braga +4.5 31%  
+Tarjetas 1.9 - 2.7: total +5.5 33% · Benfica +2.5 30% · Sp Braga +2.5 52%  
+Faltas 10.9 - 14.9: total +26.5 43% · Benfica +13.5 22% · Sp Braga +13.5 61%  
+Tiros a puerta 6.0 - 3.0: total +8.5 54% · Benfica +4.5 69% · Sp Braga +3.5 35%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Benfica + Menos de 2.5 tarjetas de Benfica + Menos de 4.5 córners de Sp Braga → prob. 40%, cuota justa 2.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Benfica + Menos de 2.5 tarjetas de Benfica + Menos de 4.5 córners de Sp Braga + Más de 4.5 tiros a puerta de Benfica → prob. 29%, cuota justa 3.41  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Sp Braga + Más de 4.5 tiros a puerta de Benfica): cuota Unibet aprox. 1.96 (producto de piernas) · prob. 50% · ventaja -3%  
 
