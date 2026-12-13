@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 13/12/2026 05:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 13/12/2026 05:31 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kyoto vs Chiba — 13/12 · 06:00
 
