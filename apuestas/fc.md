@@ -1,23 +1,58 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 13/12/2026 23:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 13/12/2026 23:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Shadow vs mixes — 13/12 · 23:31
+## nicky vs zaha — 14/12 · 00:30
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Shadow** @ **1.57** (Unibet) · prob 68% vs casas 56% · ventaja +7%
+👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Gana zaha** @ **1.31** (cuota justa (sin casa)) · prob 76% vs casas 76% · ventaja +0%
 
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 102.713 partidos)  
-Goles esperados: Shadow 3.47 · mixes 2.19  
-Ganador: Shadow 68% · empate 16% · mixes 16%  
-Total: más de 5.5 goles 50% · menos 50%  
-Hándicap Shadow: −1.5 45% · −2.5 29%  
+📊 **Escenarios** (Poisson por jugador, 102.736 partidos)  
+Goles esperados: nicky 4.04 · zaha 6.41  
+Ganador: nicky 14% · empate 10% · zaha 76%  
+Total: más de 10.5 goles 47% · menos 53%  
+Hándicap zaha: −1.5 60% · −2.5 48%  
 🔎 **Claves**  
-• Forma: Shadow ✅❌➖❌➖ | mixes ❌✅✅➖✅  
-• Partidos: Shadow 261 | mixes 516  
-• Liga: World Cup A  
-• Unibet: 1 1.57 · X 4.80 · 2 3.45 (sin margen 56%/18%/26%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.57 (+7%) · Paf España 1.57 (+7%)  
+• Forma: nicky ✅➖➖❌❌ | zaha ✅➖✅✅➖  
+• Partidos: nicky 551 | zaha 574  
+• Liga: Argentina Super League 2x6  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Stenido vs zaha — 14/12 · 00:48
+
+👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Gana zaha** @ **1.32** (cuota justa (sin casa)) · prob 76% vs casas 76% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 102.736 partidos)  
+Goles esperados: Stenido 4.28 · zaha 6.60  
+Ganador: Stenido 15% · empate 10% · zaha 76%  
+Total: más de 10.5 goles 52% · menos 48%  
+Hándicap zaha: −1.5 59% · −2.5 47%  
+🔎 **Claves**  
+• Forma: Stenido ❌❌✅➖✅ | zaha ✅➖✅✅➖  
+• Partidos: Stenido 296 | zaha 574  
+• Liga: Argentina Super League 2x6  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## zaha vs nicky — 14/12 · 01:24
+
+👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Gana zaha** @ **1.31** (cuota justa (sin casa)) · prob 76% vs casas 76% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 102.736 partidos)  
+Goles esperados: zaha 6.41 · nicky 4.04  
+Ganador: zaha 76% · empate 10% · nicky 14%  
+Total: más de 10.5 goles 47% · menos 53%  
+Hándicap zaha: −1.5 60% · −2.5 48%  
+🔎 **Claves**  
+• Forma: zaha ✅➖✅✅➖ | nicky ✅➖➖❌❌  
+• Partidos: zaha 574 | nicky 551  
+• Liga: Argentina Super League 2x6  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
