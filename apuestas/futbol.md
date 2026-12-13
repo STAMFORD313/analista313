@@ -1,745 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 13/12/2026 18:03 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Mechelen vs St. Gilloise — 13/12 · 18:30
-
-👀 candidata · 🇧🇪 Pro League · **Gana St. Gilloise** @ **1.44** (Bwin) · prob 68% vs casas 68% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.00 - 1.96)  
-1 9% · X 20% · 2 71%  
-1X 29% · X2 91% · 12 80%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 55%  
-Marcadores: 1-1 11% · 1-2 10% · 0-2 10% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Mechelen ✅✅❌❌❌ | St. Gilloise ✅✅✅✅✅  
-• H2H: 12 desde 2021: 4V-2E-6D · 2.2 goles/partido · +2.5 en 42%  
-• Bajas: Mechelen: sin bajas; St. Gilloise: sin bajas  
-• Favorito de las casas: St. Gilloise @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 4.2 - 6.2: total +10.5 47% · Mechelen +5.5 27% · St. Gilloise +4.5 68%  
-Tarjetas 2.1 - 2.3: total +4.5 44% · Mechelen +2.5 35% · St. Gilloise +2.5 40%  
-Faltas 11.0 - 12.9: total +22.5 59% · Mechelen +11.5 42% · St. Gilloise +11.5 63%  
-Tiros a puerta 3.2 - 6.6: total +9.5 50% · Mechelen +5.5 11% · St. Gilloise +4.5 75%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Mechelen + Menos de 5.5 córners de Mechelen + Menos de 2.5 tarjetas de Mechelen → prob. 42%, cuota justa 2.36 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Mechelen + Menos de 5.5 córners de Mechelen + Menos de 2.5 tarjetas de Mechelen + Más de 11.5 faltas de St. Gilloise + Más de 2.5 goles → prob. 14%, cuota justa 7.33  
-
-## PAOK vs Panathinaikos — 13/12 · 18:30
-
-👀 candidata · 🇬🇷 Super League · **PAOK +0.25 (hándicap asiático)** @ **1.80** (mejor del mercado) · prob 54% vs casas 53% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.45 - 0.87)  
-1 36% · X 31% · 2 33%  
-1X 67% · X2 64% · 12 69%  
-+1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 45%  
-Marcadores: 1-0 14% · 1-1 13% · 0-0 10% · 2-0 10%  
-🔎 **Claves**  
-• Forma: PAOK ✅➖✅❌✅ | Panathinaikos ✅✅✅✅✅  
-• H2H: 57 desde 2005: 21V-11E-25D · 2.6 goles/partido · +2.5 en 61%  
-• Bajas: PAOK: sin bajas; Panathinaikos: sin bajas  
-• Favorito de las casas: Panathinaikos @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 4.1: total +9.5 38% · PAOK +4.5 48% · Panathinaikos +4.5 38%  
-Tarjetas 2.4 - 2.8: total +5.5 42% · PAOK +2.5 44% · Panathinaikos +2.5 52%  
-Faltas 14.9 - 14.8: total +30.5 43% · PAOK +15.5 42% · Panathinaikos +15.5 42%  
-Tiros a puerta 4.5 - 3.6: total +8.5 43% · PAOK +4.5 47% · Panathinaikos +3.5 48%  
-🚀 Combinada larga: Menos de 4.5 córners de Panathinaikos + Menos de 2.5 goles + Menos de 15.5 faltas de Panathinaikos + Menos de 5.5 tarjetas + Menos de 8.5 tiros a puerta → prob. 9%, cuota justa 10.98  
-🎯 Simulada (con cuota: Menos de 4.5 córners de Panathinaikos + Menos de 2.5 goles): cuota Unibet aprox. 2.96 (producto de piernas) · prob. 36% · ventaja +8% → 1 u en la banca de simulación  
-
-## Sociedad vs Getafe — 13/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga · **Getafe +1 (hándicap asiático)** @ **1.93** (mejor del mercado) · prob 51% vs casas 50% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.35 - 0.82)  
-1 49% · X 29% · 2 22%  
-1X 78% · X2 51% · 12 71%  
-+1.5 65% · +2.5 37% · +3.5 18% · Ambos marcan 42%  
-Marcadores: 1-0 15% · 1-1 13% · 0-0 12% · 2-0 10%  
-🔎 **Claves**  
-• Forma: Sociedad ✅❌❌❌❌ | Getafe ✅❌❌➖❌  
-• H2H: 34 desde 2005: 10V-10E-14D · 2.3 goles/partido · +2.5 en 50%  
-• Bajas: Sociedad: 2 fuera, 2 duda (Igor Zubeldia, Alvaro Odriozola); Getafe: 5 fuera, 3 duda (Martin Satriano, Djene, Sebastian Boselli)  
-• Favorito de las casas: Sociedad @ 1.55  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.5: total +10.5 42% · Sociedad +5.5 58% · Getafe +4.5 29%  
-Tarjetas 2.1 - 3.1: total +4.5 59% · Sociedad +2.5 36% · Getafe +2.5 61%  
-Faltas 12.7 - 14.8: total +25.5 62% · Sociedad +12.5 50% · Getafe +12.5 70%  
-Tiros a puerta 5.6 - 2.8: total +9.5 34% · Sociedad +5.5 48% · Getafe +4.5 17%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Más de 12.5 faltas de Getafe → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Más de 12.5 faltas de Getafe + Menos de 2.5 tarjetas de Sociedad + Menos de 2.5 goles → prob. 19%, cuota justa 5.36  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Menos de 2.5 goles): cuota Unibet aprox. 3.38 (producto de piernas) · prob. 41% · ventaja +38% → 1 u en la banca de simulación  
-
-## Cordoba vs Castellon — 13/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Castellon -0 (hándicap asiático)** @ **1.85** (mejor del mercado) · prob 52% vs casas 52% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.40 - 1.48)  
-1 32% · X 29% · 2 38%  
-1X 62% · X2 68% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Cordoba ✅➖✅✅✅ | Castellon ✅✅➖✅✅  
-• H2H: 10 desde 2007: 6V-4E-0D · 2.4 goles/partido · +2.5 en 60%  
-• Bajas: Cordoba: sin bajas; Castellon: sin bajas  
-• Favorito de las casas: Castellon @ 2.40  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 4.4: total +9.5 51% · Cordoba +5.5 44% · Castellon +4.5 44%  
-Tarjetas 2.9 - 2.9: total +6.5 36% · Cordoba +2.5 56% · Castellon +3.5 32%  
-Faltas 15.7 - 12.2: total +27.5 52% · Cordoba +14.5 60% · Castellon +13.5 35%  
-Tiros a puerta 5.0 - 4.1: total +8.5 55% · Cordoba +5.5 39% · Castellon +3.5 57%  
-🧩 Crear apuesta: Menos de 3.5 tarjetas de Castellon + Menos de 13.5 faltas de Castellon + Menos de 5.5 tiros a puerta de Cordoba → prob. 30%, cuota justa 3.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 3.5 tarjetas de Castellon + Menos de 13.5 faltas de Castellon + Menos de 5.5 tiros a puerta de Cordoba + Menos de 5.5 córners de Cordoba → prob. 19%, cuota justa 5.30  
-
-## Mallorca vs Burgos — 13/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Mallorca -0.75 (hándicap asiático)** @ **1.98** (mejor del mercado) · prob 49% vs casas 49% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.54 - 0.73)  
-1 49% · X 28% · 2 22%  
-1X 78% · X2 51% · 12 72%  
-+1.5 67% · +2.5 40% · +3.5 19% · Ambos marcan 41%  
-Marcadores: 1-0 15% · 1-1 12% · 2-0 12% · 0-0 11%  
-🔎 **Claves**  
-• Forma: Mallorca ➖➖➖✅❌ | Burgos ✅❌✅❌✅  
-• H2H: sin precedentes  
-• Bajas: Mallorca: 0 fuera, 1 duda; Burgos: 1 fuera, 0 duda (Ignasi Vilarrasa)  
-• Favorito de las casas: Mallorca @ 1.71  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.6: total +9.5 54% · Mallorca +5.5 57% · Burgos +4.5 30%  
-Tarjetas 2.6 - 3.0: total +6.5 34% · Mallorca +2.5 49% · Burgos +3.5 35%  
-Faltas 13.7 - 15.8: total +27.5 62% · Mallorca +14.5 40% · Burgos +13.5 69%  
-Tiros a puerta 4.9 - 2.9: total +8.5 38% · Mallorca +5.5 37% · Burgos +3.5 33%  
-🧩 Crear apuesta: Menos de 4.5 córners de Burgos + Más de 13.5 faltas de Burgos + Menos de 3.5 tiros a puerta de Burgos → prob. 36%, cuota justa 2.80 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Burgos + Más de 13.5 faltas de Burgos + Menos de 3.5 tiros a puerta de Burgos + Menos de 6.5 tarjetas + Menos de 2.5 goles → prob. 15%, cuota justa 6.81  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Burgos + Menos de 2.5 goles): cuota Unibet aprox. 2.24 (producto de piernas) · prob. 42% · ventaja -6%  
-
-## PAOK vs Panathinaikos — 13/12 · 18:30
-
-👀 candidata · 🇬🇷 Super League · **Más de 3.5 córners de Panathinaikos** @ **1.64** (Unibet) · prob 55% vs casas 55% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.45 - 0.87)  
-1 36% · X 31% · 2 33%  
-1X 67% · X2 64% · 12 69%  
-+1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 45%  
-Marcadores: 1-0 14% · 1-1 13% · 0-0 10% · 2-0 10%  
-🔎 **Claves**  
-• Forma: PAOK ✅➖✅❌✅ | Panathinaikos ✅✅✅✅✅  
-• H2H: 57 desde 2005: 21V-11E-25D · 2.6 goles/partido · +2.5 en 61%  
-• Bajas: PAOK: sin bajas; Panathinaikos: sin bajas  
-• Favorito de las casas: Panathinaikos @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 4.1: total +9.5 38% · PAOK +4.5 48% · Panathinaikos +4.5 38%  
-Tarjetas 2.4 - 2.8: total +5.5 42% · PAOK +2.5 44% · Panathinaikos +2.5 52%  
-Faltas 14.9 - 14.8: total +30.5 43% · PAOK +15.5 42% · Panathinaikos +15.5 42%  
-Tiros a puerta 4.5 - 3.6: total +8.5 43% · PAOK +4.5 47% · Panathinaikos +3.5 48%  
-🚀 Combinada larga: Menos de 4.5 córners de Panathinaikos + Menos de 2.5 goles + Menos de 15.5 faltas de Panathinaikos + Menos de 5.5 tarjetas + Menos de 8.5 tiros a puerta → prob. 9%, cuota justa 10.98  
-🎯 Simulada (con cuota: Menos de 4.5 córners de Panathinaikos + Menos de 2.5 goles): cuota Unibet aprox. 2.96 (producto de piernas) · prob. 36% · ventaja +8% → 1 u en la banca de simulación  
-
-## PAOK vs Panathinaikos — 13/12 · 18:30
-
-👀 candidata · 🇬🇷 Super League · **Menos de 4.5 córners de Panathinaikos** @ **1.50** (Unibet) · prob 61% vs casas 60% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.45 - 0.87)  
-1 36% · X 31% · 2 33%  
-1X 67% · X2 64% · 12 69%  
-+1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 45%  
-Marcadores: 1-0 14% · 1-1 13% · 0-0 10% · 2-0 10%  
-🔎 **Claves**  
-• Forma: PAOK ✅➖✅❌✅ | Panathinaikos ✅✅✅✅✅  
-• H2H: 57 desde 2005: 21V-11E-25D · 2.6 goles/partido · +2.5 en 61%  
-• Bajas: PAOK: sin bajas; Panathinaikos: sin bajas  
-• Favorito de las casas: Panathinaikos @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 4.1: total +9.5 38% · PAOK +4.5 48% · Panathinaikos +4.5 38%  
-Tarjetas 2.4 - 2.8: total +5.5 42% · PAOK +2.5 44% · Panathinaikos +2.5 52%  
-Faltas 14.9 - 14.8: total +30.5 43% · PAOK +15.5 42% · Panathinaikos +15.5 42%  
-Tiros a puerta 4.5 - 3.6: total +8.5 43% · PAOK +4.5 47% · Panathinaikos +3.5 48%  
-🚀 Combinada larga: Menos de 4.5 córners de Panathinaikos + Menos de 2.5 goles + Menos de 15.5 faltas de Panathinaikos + Menos de 5.5 tarjetas + Menos de 8.5 tiros a puerta → prob. 9%, cuota justa 10.98  
-🎯 Simulada (con cuota: Menos de 4.5 córners de Panathinaikos + Menos de 2.5 goles): cuota Unibet aprox. 2.96 (producto de piernas) · prob. 36% · ventaja +8% → 1 u en la banca de simulación  
-
-## PAOK vs Panathinaikos — 13/12 · 18:30
-
-👀 candidata · 🇬🇷 Super League · **Más de 7.5 córners** @ **1.42** (Unibet) · prob 63% vs casas 63% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.45 - 0.87)  
-1 36% · X 31% · 2 33%  
-1X 67% · X2 64% · 12 69%  
-+1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 45%  
-Marcadores: 1-0 14% · 1-1 13% · 0-0 10% · 2-0 10%  
-🔎 **Claves**  
-• Forma: PAOK ✅➖✅❌✅ | Panathinaikos ✅✅✅✅✅  
-• H2H: 57 desde 2005: 21V-11E-25D · 2.6 goles/partido · +2.5 en 61%  
-• Bajas: PAOK: sin bajas; Panathinaikos: sin bajas  
-• Favorito de las casas: Panathinaikos @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 4.1: total +9.5 38% · PAOK +4.5 48% · Panathinaikos +4.5 38%  
-Tarjetas 2.4 - 2.8: total +5.5 42% · PAOK +2.5 44% · Panathinaikos +2.5 52%  
-Faltas 14.9 - 14.8: total +30.5 43% · PAOK +15.5 42% · Panathinaikos +15.5 42%  
-Tiros a puerta 4.5 - 3.6: total +8.5 43% · PAOK +4.5 47% · Panathinaikos +3.5 48%  
-🚀 Combinada larga: Menos de 4.5 córners de Panathinaikos + Menos de 2.5 goles + Menos de 15.5 faltas de Panathinaikos + Menos de 5.5 tarjetas + Menos de 8.5 tiros a puerta → prob. 9%, cuota justa 10.98  
-🎯 Simulada (con cuota: Menos de 4.5 córners de Panathinaikos + Menos de 2.5 goles): cuota Unibet aprox. 2.96 (producto de piernas) · prob. 36% · ventaja +8% → 1 u en la banca de simulación  
-
-## PAOK vs Panathinaikos — 13/12 · 18:30
-
-👀 candidata · 🇬🇷 Super League · **Menos de 9.5 córners** @ **1.54** (Unibet) · prob 60% vs casas 58% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.45 - 0.87)  
-1 36% · X 31% · 2 33%  
-1X 67% · X2 64% · 12 69%  
-+1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 45%  
-Marcadores: 1-0 14% · 1-1 13% · 0-0 10% · 2-0 10%  
-🔎 **Claves**  
-• Forma: PAOK ✅➖✅❌✅ | Panathinaikos ✅✅✅✅✅  
-• H2H: 57 desde 2005: 21V-11E-25D · 2.6 goles/partido · +2.5 en 61%  
-• Bajas: PAOK: sin bajas; Panathinaikos: sin bajas  
-• Favorito de las casas: Panathinaikos @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 4.1: total +9.5 38% · PAOK +4.5 48% · Panathinaikos +4.5 38%  
-Tarjetas 2.4 - 2.8: total +5.5 42% · PAOK +2.5 44% · Panathinaikos +2.5 52%  
-Faltas 14.9 - 14.8: total +30.5 43% · PAOK +15.5 42% · Panathinaikos +15.5 42%  
-Tiros a puerta 4.5 - 3.6: total +8.5 43% · PAOK +4.5 47% · Panathinaikos +3.5 48%  
-🚀 Combinada larga: Menos de 4.5 córners de Panathinaikos + Menos de 2.5 goles + Menos de 15.5 faltas de Panathinaikos + Menos de 5.5 tarjetas + Menos de 8.5 tiros a puerta → prob. 9%, cuota justa 10.98  
-🎯 Simulada (con cuota: Menos de 4.5 córners de Panathinaikos + Menos de 2.5 goles): cuota Unibet aprox. 2.96 (producto de piernas) · prob. 36% · ventaja +8% → 1 u en la banca de simulación  
-
-## PAOK vs Panathinaikos — 13/12 · 18:30
-
-👀 candidata · 🇬🇷 Super League · **Más de 4.5 córners de PAOK** @ **1.81** (Unibet) · prob 49% vs casas 50% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.45 - 0.87)  
-1 36% · X 31% · 2 33%  
-1X 67% · X2 64% · 12 69%  
-+1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 45%  
-Marcadores: 1-0 14% · 1-1 13% · 0-0 10% · 2-0 10%  
-🔎 **Claves**  
-• Forma: PAOK ✅➖✅❌✅ | Panathinaikos ✅✅✅✅✅  
-• H2H: 57 desde 2005: 21V-11E-25D · 2.6 goles/partido · +2.5 en 61%  
-• Bajas: PAOK: sin bajas; Panathinaikos: sin bajas  
-• Favorito de las casas: Panathinaikos @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 4.1: total +9.5 38% · PAOK +4.5 48% · Panathinaikos +4.5 38%  
-Tarjetas 2.4 - 2.8: total +5.5 42% · PAOK +2.5 44% · Panathinaikos +2.5 52%  
-Faltas 14.9 - 14.8: total +30.5 43% · PAOK +15.5 42% · Panathinaikos +15.5 42%  
-Tiros a puerta 4.5 - 3.6: total +8.5 43% · PAOK +4.5 47% · Panathinaikos +3.5 48%  
-🚀 Combinada larga: Menos de 4.5 córners de Panathinaikos + Menos de 2.5 goles + Menos de 15.5 faltas de Panathinaikos + Menos de 5.5 tarjetas + Menos de 8.5 tiros a puerta → prob. 9%, cuota justa 10.98  
-🎯 Simulada (con cuota: Menos de 4.5 córners de Panathinaikos + Menos de 2.5 goles): cuota Unibet aprox. 2.96 (producto de piernas) · prob. 36% · ventaja +8% → 1 u en la banca de simulación  
-
-## PAOK vs Panathinaikos — 13/12 · 18:30
-
-👀 candidata · 🇬🇷 Super League · **Menos de 4.5 córners de PAOK** @ **1.78** (Unibet) · prob 51% vs casas 50% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.45 - 0.87)  
-1 36% · X 31% · 2 33%  
-1X 67% · X2 64% · 12 69%  
-+1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 45%  
-Marcadores: 1-0 14% · 1-1 13% · 0-0 10% · 2-0 10%  
-🔎 **Claves**  
-• Forma: PAOK ✅➖✅❌✅ | Panathinaikos ✅✅✅✅✅  
-• H2H: 57 desde 2005: 21V-11E-25D · 2.6 goles/partido · +2.5 en 61%  
-• Bajas: PAOK: sin bajas; Panathinaikos: sin bajas  
-• Favorito de las casas: Panathinaikos @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 4.1: total +9.5 38% · PAOK +4.5 48% · Panathinaikos +4.5 38%  
-Tarjetas 2.4 - 2.8: total +5.5 42% · PAOK +2.5 44% · Panathinaikos +2.5 52%  
-Faltas 14.9 - 14.8: total +30.5 43% · PAOK +15.5 42% · Panathinaikos +15.5 42%  
-Tiros a puerta 4.5 - 3.6: total +8.5 43% · PAOK +4.5 47% · Panathinaikos +3.5 48%  
-🚀 Combinada larga: Menos de 4.5 córners de Panathinaikos + Menos de 2.5 goles + Menos de 15.5 faltas de Panathinaikos + Menos de 5.5 tarjetas + Menos de 8.5 tiros a puerta → prob. 9%, cuota justa 10.98  
-🎯 Simulada (con cuota: Menos de 4.5 córners de Panathinaikos + Menos de 2.5 goles): cuota Unibet aprox. 2.96 (producto de piernas) · prob. 36% · ventaja +8% → 1 u en la banca de simulación  
-
-## Sociedad vs Getafe — 13/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 7.5 córners** @ **1.25** (Unibet) · prob 75% vs casas 73% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.35 - 0.82)  
-1 49% · X 29% · 2 22%  
-1X 78% · X2 51% · 12 71%  
-+1.5 65% · +2.5 37% · +3.5 18% · Ambos marcan 42%  
-Marcadores: 1-0 15% · 1-1 13% · 0-0 12% · 2-0 10%  
-🔎 **Claves**  
-• Forma: Sociedad ✅❌❌❌❌ | Getafe ✅❌❌➖❌  
-• H2H: 34 desde 2005: 10V-10E-14D · 2.3 goles/partido · +2.5 en 50%  
-• Bajas: Sociedad: 2 fuera, 2 duda (Igor Zubeldia, Alvaro Odriozola); Getafe: 5 fuera, 3 duda (Martin Satriano, Djene, Sebastian Boselli)  
-• Favorito de las casas: Sociedad @ 1.55  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.5: total +10.5 42% · Sociedad +5.5 58% · Getafe +4.5 29%  
-Tarjetas 2.1 - 3.1: total +4.5 59% · Sociedad +2.5 36% · Getafe +2.5 61%  
-Faltas 12.7 - 14.8: total +25.5 62% · Sociedad +12.5 50% · Getafe +12.5 70%  
-Tiros a puerta 5.6 - 2.8: total +9.5 34% · Sociedad +5.5 48% · Getafe +4.5 17%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Más de 12.5 faltas de Getafe → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Más de 12.5 faltas de Getafe + Menos de 2.5 tarjetas de Sociedad + Menos de 2.5 goles → prob. 19%, cuota justa 5.36  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Menos de 2.5 goles): cuota Unibet aprox. 3.38 (producto de piernas) · prob. 41% · ventaja +38% → 1 u en la banca de simulación  
-
-## Sociedad vs Getafe — 13/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 13.5 córners** @ **1.12** (Unibet) · prob 83% vs casas 81% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.35 - 0.82)  
-1 49% · X 29% · 2 22%  
-1X 78% · X2 51% · 12 71%  
-+1.5 65% · +2.5 37% · +3.5 18% · Ambos marcan 42%  
-Marcadores: 1-0 15% · 1-1 13% · 0-0 12% · 2-0 10%  
-🔎 **Claves**  
-• Forma: Sociedad ✅❌❌❌❌ | Getafe ✅❌❌➖❌  
-• H2H: 34 desde 2005: 10V-10E-14D · 2.3 goles/partido · +2.5 en 50%  
-• Bajas: Sociedad: 2 fuera, 2 duda (Igor Zubeldia, Alvaro Odriozola); Getafe: 5 fuera, 3 duda (Martin Satriano, Djene, Sebastian Boselli)  
-• Favorito de las casas: Sociedad @ 1.55  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.5: total +10.5 42% · Sociedad +5.5 58% · Getafe +4.5 29%  
-Tarjetas 2.1 - 3.1: total +4.5 59% · Sociedad +2.5 36% · Getafe +2.5 61%  
-Faltas 12.7 - 14.8: total +25.5 62% · Sociedad +12.5 50% · Getafe +12.5 70%  
-Tiros a puerta 5.6 - 2.8: total +9.5 34% · Sociedad +5.5 48% · Getafe +4.5 17%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Más de 12.5 faltas de Getafe → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Más de 12.5 faltas de Getafe + Menos de 2.5 tarjetas de Sociedad + Menos de 2.5 goles → prob. 19%, cuota justa 5.36  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Menos de 2.5 goles): cuota Unibet aprox. 3.38 (producto de piernas) · prob. 41% · ventaja +38% → 1 u en la banca de simulación  
-
-## Sociedad vs Getafe — 13/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 5.5 córners de Sociedad** @ **1.70** (Unibet) · prob 56% vs casas 54% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.35 - 0.82)  
-1 49% · X 29% · 2 22%  
-1X 78% · X2 51% · 12 71%  
-+1.5 65% · +2.5 37% · +3.5 18% · Ambos marcan 42%  
-Marcadores: 1-0 15% · 1-1 13% · 0-0 12% · 2-0 10%  
-🔎 **Claves**  
-• Forma: Sociedad ✅❌❌❌❌ | Getafe ✅❌❌➖❌  
-• H2H: 34 desde 2005: 10V-10E-14D · 2.3 goles/partido · +2.5 en 50%  
-• Bajas: Sociedad: 2 fuera, 2 duda (Igor Zubeldia, Alvaro Odriozola); Getafe: 5 fuera, 3 duda (Martin Satriano, Djene, Sebastian Boselli)  
-• Favorito de las casas: Sociedad @ 1.55  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.5: total +10.5 42% · Sociedad +5.5 58% · Getafe +4.5 29%  
-Tarjetas 2.1 - 3.1: total +4.5 59% · Sociedad +2.5 36% · Getafe +2.5 61%  
-Faltas 12.7 - 14.8: total +25.5 62% · Sociedad +12.5 50% · Getafe +12.5 70%  
-Tiros a puerta 5.6 - 2.8: total +9.5 34% · Sociedad +5.5 48% · Getafe +4.5 17%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Más de 12.5 faltas de Getafe → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Más de 12.5 faltas de Getafe + Menos de 2.5 tarjetas de Sociedad + Menos de 2.5 goles → prob. 19%, cuota justa 5.36  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Menos de 2.5 goles): cuota Unibet aprox. 3.38 (producto de piernas) · prob. 41% · ventaja +38% → 1 u en la banca de simulación  
-
-## Sociedad vs Getafe — 13/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 10.5 córners de Sociedad** @ **1.05** (Unibet) · prob 88% vs casas 86% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.35 - 0.82)  
-1 49% · X 29% · 2 22%  
-1X 78% · X2 51% · 12 71%  
-+1.5 65% · +2.5 37% · +3.5 18% · Ambos marcan 42%  
-Marcadores: 1-0 15% · 1-1 13% · 0-0 12% · 2-0 10%  
-🔎 **Claves**  
-• Forma: Sociedad ✅❌❌❌❌ | Getafe ✅❌❌➖❌  
-• H2H: 34 desde 2005: 10V-10E-14D · 2.3 goles/partido · +2.5 en 50%  
-• Bajas: Sociedad: 2 fuera, 2 duda (Igor Zubeldia, Alvaro Odriozola); Getafe: 5 fuera, 3 duda (Martin Satriano, Djene, Sebastian Boselli)  
-• Favorito de las casas: Sociedad @ 1.55  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.5: total +10.5 42% · Sociedad +5.5 58% · Getafe +4.5 29%  
-Tarjetas 2.1 - 3.1: total +4.5 59% · Sociedad +2.5 36% · Getafe +2.5 61%  
-Faltas 12.7 - 14.8: total +25.5 62% · Sociedad +12.5 50% · Getafe +12.5 70%  
-Tiros a puerta 5.6 - 2.8: total +9.5 34% · Sociedad +5.5 48% · Getafe +4.5 17%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Más de 12.5 faltas de Getafe → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Más de 12.5 faltas de Getafe + Menos de 2.5 tarjetas de Sociedad + Menos de 2.5 goles → prob. 19%, cuota justa 5.36  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Menos de 2.5 goles): cuota Unibet aprox. 3.38 (producto de piernas) · prob. 41% · ventaja +38% → 1 u en la banca de simulación  
-
-## Sociedad vs Getafe — 13/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 1.5 córners de Getafe** @ **1.12** (Unibet) · prob 82% vs casas 81% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.35 - 0.82)  
-1 49% · X 29% · 2 22%  
-1X 78% · X2 51% · 12 71%  
-+1.5 65% · +2.5 37% · +3.5 18% · Ambos marcan 42%  
-Marcadores: 1-0 15% · 1-1 13% · 0-0 12% · 2-0 10%  
-🔎 **Claves**  
-• Forma: Sociedad ✅❌❌❌❌ | Getafe ✅❌❌➖❌  
-• H2H: 34 desde 2005: 10V-10E-14D · 2.3 goles/partido · +2.5 en 50%  
-• Bajas: Sociedad: 2 fuera, 2 duda (Igor Zubeldia, Alvaro Odriozola); Getafe: 5 fuera, 3 duda (Martin Satriano, Djene, Sebastian Boselli)  
-• Favorito de las casas: Sociedad @ 1.55  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.5: total +10.5 42% · Sociedad +5.5 58% · Getafe +4.5 29%  
-Tarjetas 2.1 - 3.1: total +4.5 59% · Sociedad +2.5 36% · Getafe +2.5 61%  
-Faltas 12.7 - 14.8: total +25.5 62% · Sociedad +12.5 50% · Getafe +12.5 70%  
-Tiros a puerta 5.6 - 2.8: total +9.5 34% · Sociedad +5.5 48% · Getafe +4.5 17%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Más de 12.5 faltas de Getafe → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Más de 12.5 faltas de Getafe + Menos de 2.5 tarjetas de Sociedad + Menos de 2.5 goles → prob. 19%, cuota justa 5.36  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Menos de 2.5 goles): cuota Unibet aprox. 3.38 (producto de piernas) · prob. 41% · ventaja +38% → 1 u en la banca de simulación  
-
-## Sociedad vs Getafe — 13/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 4.5 córners de Getafe** @ **1.38** (Unibet) · prob 69% vs casas 67% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.35 - 0.82)  
-1 49% · X 29% · 2 22%  
-1X 78% · X2 51% · 12 71%  
-+1.5 65% · +2.5 37% · +3.5 18% · Ambos marcan 42%  
-Marcadores: 1-0 15% · 1-1 13% · 0-0 12% · 2-0 10%  
-🔎 **Claves**  
-• Forma: Sociedad ✅❌❌❌❌ | Getafe ✅❌❌➖❌  
-• H2H: 34 desde 2005: 10V-10E-14D · 2.3 goles/partido · +2.5 en 50%  
-• Bajas: Sociedad: 2 fuera, 2 duda (Igor Zubeldia, Alvaro Odriozola); Getafe: 5 fuera, 3 duda (Martin Satriano, Djene, Sebastian Boselli)  
-• Favorito de las casas: Sociedad @ 1.55  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.5: total +10.5 42% · Sociedad +5.5 58% · Getafe +4.5 29%  
-Tarjetas 2.1 - 3.1: total +4.5 59% · Sociedad +2.5 36% · Getafe +2.5 61%  
-Faltas 12.7 - 14.8: total +25.5 62% · Sociedad +12.5 50% · Getafe +12.5 70%  
-Tiros a puerta 5.6 - 2.8: total +9.5 34% · Sociedad +5.5 48% · Getafe +4.5 17%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Más de 12.5 faltas de Getafe → prob. 44%, cuota justa 2.27 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Más de 12.5 faltas de Getafe + Menos de 2.5 tarjetas de Sociedad + Menos de 2.5 goles → prob. 19%, cuota justa 5.36  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Menos de 2.5 goles): cuota Unibet aprox. 3.38 (producto de piernas) · prob. 41% · ventaja +38% → 1 u en la banca de simulación  
-
-## Cordoba vs Castellon — 13/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 4.5 córners de Cordoba** @ **1.66** (Unibet) · prob 56% vs casas 55% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.40 - 1.48)  
-1 32% · X 29% · 2 38%  
-1X 62% · X2 68% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Cordoba ✅➖✅✅✅ | Castellon ✅✅➖✅✅  
-• H2H: 10 desde 2007: 6V-4E-0D · 2.4 goles/partido · +2.5 en 60%  
-• Bajas: Cordoba: sin bajas; Castellon: sin bajas  
-• Favorito de las casas: Castellon @ 2.40  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 4.4: total +9.5 51% · Cordoba +5.5 44% · Castellon +4.5 44%  
-Tarjetas 2.9 - 2.9: total +6.5 36% · Cordoba +2.5 56% · Castellon +3.5 32%  
-Faltas 15.7 - 12.2: total +27.5 52% · Cordoba +14.5 60% · Castellon +13.5 35%  
-Tiros a puerta 5.0 - 4.1: total +8.5 55% · Cordoba +5.5 39% · Castellon +3.5 57%  
-🧩 Crear apuesta: Menos de 3.5 tarjetas de Castellon + Menos de 13.5 faltas de Castellon + Menos de 5.5 tiros a puerta de Cordoba → prob. 30%, cuota justa 3.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 3.5 tarjetas de Castellon + Menos de 13.5 faltas de Castellon + Menos de 5.5 tiros a puerta de Cordoba + Menos de 5.5 córners de Cordoba → prob. 19%, cuota justa 5.30  
-
-## Cordoba vs Castellon — 13/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 6.5 córners de Cordoba** @ **1.32** (Unibet) · prob 69% vs casas 69% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.40 - 1.48)  
-1 32% · X 29% · 2 38%  
-1X 62% · X2 68% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Cordoba ✅➖✅✅✅ | Castellon ✅✅➖✅✅  
-• H2H: 10 desde 2007: 6V-4E-0D · 2.4 goles/partido · +2.5 en 60%  
-• Bajas: Cordoba: sin bajas; Castellon: sin bajas  
-• Favorito de las casas: Castellon @ 2.40  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 4.4: total +9.5 51% · Cordoba +5.5 44% · Castellon +4.5 44%  
-Tarjetas 2.9 - 2.9: total +6.5 36% · Cordoba +2.5 56% · Castellon +3.5 32%  
-Faltas 15.7 - 12.2: total +27.5 52% · Cordoba +14.5 60% · Castellon +13.5 35%  
-Tiros a puerta 5.0 - 4.1: total +8.5 55% · Cordoba +5.5 39% · Castellon +3.5 57%  
-🧩 Crear apuesta: Menos de 3.5 tarjetas de Castellon + Menos de 13.5 faltas de Castellon + Menos de 5.5 tiros a puerta de Cordoba → prob. 30%, cuota justa 3.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 3.5 tarjetas de Castellon + Menos de 13.5 faltas de Castellon + Menos de 5.5 tiros a puerta de Cordoba + Menos de 5.5 córners de Cordoba → prob. 19%, cuota justa 5.30  
-
-## Cordoba vs Castellon — 13/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 8.5 córners** @ **1.43** (Unibet) · prob 64% vs casas 64% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.40 - 1.48)  
-1 32% · X 29% · 2 38%  
-1X 62% · X2 68% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Cordoba ✅➖✅✅✅ | Castellon ✅✅➖✅✅  
-• H2H: 10 desde 2007: 6V-4E-0D · 2.4 goles/partido · +2.5 en 60%  
-• Bajas: Cordoba: sin bajas; Castellon: sin bajas  
-• Favorito de las casas: Castellon @ 2.40  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 4.4: total +9.5 51% · Cordoba +5.5 44% · Castellon +4.5 44%  
-Tarjetas 2.9 - 2.9: total +6.5 36% · Cordoba +2.5 56% · Castellon +3.5 32%  
-Faltas 15.7 - 12.2: total +27.5 52% · Cordoba +14.5 60% · Castellon +13.5 35%  
-Tiros a puerta 5.0 - 4.1: total +8.5 55% · Cordoba +5.5 39% · Castellon +3.5 57%  
-🧩 Crear apuesta: Menos de 3.5 tarjetas de Castellon + Menos de 13.5 faltas de Castellon + Menos de 5.5 tiros a puerta de Cordoba → prob. 30%, cuota justa 3.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 3.5 tarjetas de Castellon + Menos de 13.5 faltas de Castellon + Menos de 5.5 tiros a puerta de Cordoba + Menos de 5.5 córners de Cordoba → prob. 19%, cuota justa 5.30  
-
-## Cordoba vs Castellon — 13/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 10.5 córners** @ **1.62** (Unibet) · prob 58% vs casas 56% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.40 - 1.48)  
-1 32% · X 29% · 2 38%  
-1X 62% · X2 68% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Cordoba ✅➖✅✅✅ | Castellon ✅✅➖✅✅  
-• H2H: 10 desde 2007: 6V-4E-0D · 2.4 goles/partido · +2.5 en 60%  
-• Bajas: Cordoba: sin bajas; Castellon: sin bajas  
-• Favorito de las casas: Castellon @ 2.40  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 4.4: total +9.5 51% · Cordoba +5.5 44% · Castellon +4.5 44%  
-Tarjetas 2.9 - 2.9: total +6.5 36% · Cordoba +2.5 56% · Castellon +3.5 32%  
-Faltas 15.7 - 12.2: total +27.5 52% · Cordoba +14.5 60% · Castellon +13.5 35%  
-Tiros a puerta 5.0 - 4.1: total +8.5 55% · Cordoba +5.5 39% · Castellon +3.5 57%  
-🧩 Crear apuesta: Menos de 3.5 tarjetas de Castellon + Menos de 13.5 faltas de Castellon + Menos de 5.5 tiros a puerta de Cordoba → prob. 30%, cuota justa 3.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 3.5 tarjetas de Castellon + Menos de 13.5 faltas de Castellon + Menos de 5.5 tiros a puerta de Cordoba + Menos de 5.5 córners de Cordoba → prob. 19%, cuota justa 5.30  
-
-## Cordoba vs Castellon — 13/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 3.5 córners de Castellon** @ **1.40** (Unibet) · prob 62% vs casas 65% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.40 - 1.48)  
-1 32% · X 29% · 2 38%  
-1X 62% · X2 68% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Cordoba ✅➖✅✅✅ | Castellon ✅✅➖✅✅  
-• H2H: 10 desde 2007: 6V-4E-0D · 2.4 goles/partido · +2.5 en 60%  
-• Bajas: Cordoba: sin bajas; Castellon: sin bajas  
-• Favorito de las casas: Castellon @ 2.40  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 4.4: total +9.5 51% · Cordoba +5.5 44% · Castellon +4.5 44%  
-Tarjetas 2.9 - 2.9: total +6.5 36% · Cordoba +2.5 56% · Castellon +3.5 32%  
-Faltas 15.7 - 12.2: total +27.5 52% · Cordoba +14.5 60% · Castellon +13.5 35%  
-Tiros a puerta 5.0 - 4.1: total +8.5 55% · Cordoba +5.5 39% · Castellon +3.5 57%  
-🧩 Crear apuesta: Menos de 3.5 tarjetas de Castellon + Menos de 13.5 faltas de Castellon + Menos de 5.5 tiros a puerta de Cordoba → prob. 30%, cuota justa 3.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 3.5 tarjetas de Castellon + Menos de 13.5 faltas de Castellon + Menos de 5.5 tiros a puerta de Cordoba + Menos de 5.5 córners de Cordoba → prob. 19%, cuota justa 5.30  
-
-## Cordoba vs Castellon — 13/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 3.5 córners de Castellon** @ **2.60** (Unibet) · prob 38% vs casas 35% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.40 - 1.48)  
-1 32% · X 29% · 2 38%  
-1X 62% · X2 68% · 12 71%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 1-2 9% · 2-1 8% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Cordoba ✅➖✅✅✅ | Castellon ✅✅➖✅✅  
-• H2H: 10 desde 2007: 6V-4E-0D · 2.4 goles/partido · +2.5 en 60%  
-• Bajas: Cordoba: sin bajas; Castellon: sin bajas  
-• Favorito de las casas: Castellon @ 2.40  
-📐 **Estadísticas esperadas**  
-Córners 5.4 - 4.4: total +9.5 51% · Cordoba +5.5 44% · Castellon +4.5 44%  
-Tarjetas 2.9 - 2.9: total +6.5 36% · Cordoba +2.5 56% · Castellon +3.5 32%  
-Faltas 15.7 - 12.2: total +27.5 52% · Cordoba +14.5 60% · Castellon +13.5 35%  
-Tiros a puerta 5.0 - 4.1: total +8.5 55% · Cordoba +5.5 39% · Castellon +3.5 57%  
-🧩 Crear apuesta: Menos de 3.5 tarjetas de Castellon + Menos de 13.5 faltas de Castellon + Menos de 5.5 tiros a puerta de Cordoba → prob. 30%, cuota justa 3.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 3.5 tarjetas de Castellon + Menos de 13.5 faltas de Castellon + Menos de 5.5 tiros a puerta de Cordoba + Menos de 5.5 córners de Cordoba → prob. 19%, cuota justa 5.30  
-
-## Mallorca vs Burgos — 13/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 2.5 córners de Burgos** @ **1.36** (Unibet) · prob 66% vs casas 67% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.54 - 0.73)  
-1 49% · X 28% · 2 22%  
-1X 78% · X2 51% · 12 72%  
-+1.5 67% · +2.5 40% · +3.5 19% · Ambos marcan 41%  
-Marcadores: 1-0 15% · 1-1 12% · 2-0 12% · 0-0 11%  
-🔎 **Claves**  
-• Forma: Mallorca ➖➖➖✅❌ | Burgos ✅❌✅❌✅  
-• H2H: sin precedentes  
-• Bajas: Mallorca: 0 fuera, 1 duda; Burgos: 1 fuera, 0 duda (Ignasi Vilarrasa)  
-• Favorito de las casas: Mallorca @ 1.71  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.6: total +9.5 54% · Mallorca +5.5 57% · Burgos +4.5 30%  
-Tarjetas 2.6 - 3.0: total +6.5 34% · Mallorca +2.5 49% · Burgos +3.5 35%  
-Faltas 13.7 - 15.8: total +27.5 62% · Mallorca +14.5 40% · Burgos +13.5 69%  
-Tiros a puerta 4.9 - 2.9: total +8.5 38% · Mallorca +5.5 37% · Burgos +3.5 33%  
-🧩 Crear apuesta: Menos de 4.5 córners de Burgos + Más de 13.5 faltas de Burgos + Menos de 3.5 tiros a puerta de Burgos → prob. 36%, cuota justa 2.80 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Burgos + Más de 13.5 faltas de Burgos + Menos de 3.5 tiros a puerta de Burgos + Menos de 6.5 tarjetas + Menos de 2.5 goles → prob. 15%, cuota justa 6.81  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Burgos + Menos de 2.5 goles): cuota Unibet aprox. 2.24 (producto de piernas) · prob. 42% · ventaja -6%  
-
-## Mallorca vs Burgos — 13/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 4.5 córners de Burgos** @ **1.40** (Unibet) · prob 68% vs casas 65% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.54 - 0.73)  
-1 49% · X 28% · 2 22%  
-1X 78% · X2 51% · 12 72%  
-+1.5 67% · +2.5 40% · +3.5 19% · Ambos marcan 41%  
-Marcadores: 1-0 15% · 1-1 12% · 2-0 12% · 0-0 11%  
-🔎 **Claves**  
-• Forma: Mallorca ➖➖➖✅❌ | Burgos ✅❌✅❌✅  
-• H2H: sin precedentes  
-• Bajas: Mallorca: 0 fuera, 1 duda; Burgos: 1 fuera, 0 duda (Ignasi Vilarrasa)  
-• Favorito de las casas: Mallorca @ 1.71  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.6: total +9.5 54% · Mallorca +5.5 57% · Burgos +4.5 30%  
-Tarjetas 2.6 - 3.0: total +6.5 34% · Mallorca +2.5 49% · Burgos +3.5 35%  
-Faltas 13.7 - 15.8: total +27.5 62% · Mallorca +14.5 40% · Burgos +13.5 69%  
-Tiros a puerta 4.9 - 2.9: total +8.5 38% · Mallorca +5.5 37% · Burgos +3.5 33%  
-🧩 Crear apuesta: Menos de 4.5 córners de Burgos + Más de 13.5 faltas de Burgos + Menos de 3.5 tiros a puerta de Burgos → prob. 36%, cuota justa 2.80 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Burgos + Más de 13.5 faltas de Burgos + Menos de 3.5 tiros a puerta de Burgos + Menos de 6.5 tarjetas + Menos de 2.5 goles → prob. 15%, cuota justa 6.81  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Burgos + Menos de 2.5 goles): cuota Unibet aprox. 2.24 (producto de piernas) · prob. 42% · ventaja -6%  
-
-## Mallorca vs Burgos — 13/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 6.5 córners de Mallorca** @ **2.55** (Unibet) · prob 40% vs casas 35% · ventaja +2%
-
-- ❌ Valor: ventaja +2% (mín. 8% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.54 - 0.73)  
-1 49% · X 28% · 2 22%  
-1X 78% · X2 51% · 12 72%  
-+1.5 67% · +2.5 40% · +3.5 19% · Ambos marcan 41%  
-Marcadores: 1-0 15% · 1-1 12% · 2-0 12% · 0-0 11%  
-🔎 **Claves**  
-• Forma: Mallorca ➖➖➖✅❌ | Burgos ✅❌✅❌✅  
-• H2H: sin precedentes  
-• Bajas: Mallorca: 0 fuera, 1 duda; Burgos: 1 fuera, 0 duda (Ignasi Vilarrasa)  
-• Favorito de las casas: Mallorca @ 1.71  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.6: total +9.5 54% · Mallorca +5.5 57% · Burgos +4.5 30%  
-Tarjetas 2.6 - 3.0: total +6.5 34% · Mallorca +2.5 49% · Burgos +3.5 35%  
-Faltas 13.7 - 15.8: total +27.5 62% · Mallorca +14.5 40% · Burgos +13.5 69%  
-Tiros a puerta 4.9 - 2.9: total +8.5 38% · Mallorca +5.5 37% · Burgos +3.5 33%  
-🧩 Crear apuesta: Menos de 4.5 córners de Burgos + Más de 13.5 faltas de Burgos + Menos de 3.5 tiros a puerta de Burgos → prob. 36%, cuota justa 2.80 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Burgos + Más de 13.5 faltas de Burgos + Menos de 3.5 tiros a puerta de Burgos + Menos de 6.5 tarjetas + Menos de 2.5 goles → prob. 15%, cuota justa 6.81  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Burgos + Menos de 2.5 goles): cuota Unibet aprox. 2.24 (producto de piernas) · prob. 42% · ventaja -6%  
-
-## Mallorca vs Burgos — 13/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 6.5 córners de Mallorca** @ **1.40** (Unibet) · prob 60% vs casas 65% · ventaja -16%
-
-- ❌ Valor: ventaja -16% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.54 - 0.73)  
-1 49% · X 28% · 2 22%  
-1X 78% · X2 51% · 12 72%  
-+1.5 67% · +2.5 40% · +3.5 19% · Ambos marcan 41%  
-Marcadores: 1-0 15% · 1-1 12% · 2-0 12% · 0-0 11%  
-🔎 **Claves**  
-• Forma: Mallorca ➖➖➖✅❌ | Burgos ✅❌✅❌✅  
-• H2H: sin precedentes  
-• Bajas: Mallorca: 0 fuera, 1 duda; Burgos: 1 fuera, 0 duda (Ignasi Vilarrasa)  
-• Favorito de las casas: Mallorca @ 1.71  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.6: total +9.5 54% · Mallorca +5.5 57% · Burgos +4.5 30%  
-Tarjetas 2.6 - 3.0: total +6.5 34% · Mallorca +2.5 49% · Burgos +3.5 35%  
-Faltas 13.7 - 15.8: total +27.5 62% · Mallorca +14.5 40% · Burgos +13.5 69%  
-Tiros a puerta 4.9 - 2.9: total +8.5 38% · Mallorca +5.5 37% · Burgos +3.5 33%  
-🧩 Crear apuesta: Menos de 4.5 córners de Burgos + Más de 13.5 faltas de Burgos + Menos de 3.5 tiros a puerta de Burgos → prob. 36%, cuota justa 2.80 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Burgos + Más de 13.5 faltas de Burgos + Menos de 3.5 tiros a puerta de Burgos + Menos de 6.5 tarjetas + Menos de 2.5 goles → prob. 15%, cuota justa 6.81  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Burgos + Menos de 2.5 goles): cuota Unibet aprox. 2.24 (producto de piernas) · prob. 42% · ventaja -6%  
-
-## Mallorca vs Burgos — 13/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 9.5 córners** @ **1.96** (Unibet) · prob 50% vs casas 47% · ventaja -1%
-
-- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.54 - 0.73)  
-1 49% · X 28% · 2 22%  
-1X 78% · X2 51% · 12 72%  
-+1.5 67% · +2.5 40% · +3.5 19% · Ambos marcan 41%  
-Marcadores: 1-0 15% · 1-1 12% · 2-0 12% · 0-0 11%  
-🔎 **Claves**  
-• Forma: Mallorca ➖➖➖✅❌ | Burgos ✅❌✅❌✅  
-• H2H: sin precedentes  
-• Bajas: Mallorca: 0 fuera, 1 duda; Burgos: 1 fuera, 0 duda (Ignasi Vilarrasa)  
-• Favorito de las casas: Mallorca @ 1.71  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.6: total +9.5 54% · Mallorca +5.5 57% · Burgos +4.5 30%  
-Tarjetas 2.6 - 3.0: total +6.5 34% · Mallorca +2.5 49% · Burgos +3.5 35%  
-Faltas 13.7 - 15.8: total +27.5 62% · Mallorca +14.5 40% · Burgos +13.5 69%  
-Tiros a puerta 4.9 - 2.9: total +8.5 38% · Mallorca +5.5 37% · Burgos +3.5 33%  
-🧩 Crear apuesta: Menos de 4.5 córners de Burgos + Más de 13.5 faltas de Burgos + Menos de 3.5 tiros a puerta de Burgos → prob. 36%, cuota justa 2.80 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Burgos + Más de 13.5 faltas de Burgos + Menos de 3.5 tiros a puerta de Burgos + Menos de 6.5 tarjetas + Menos de 2.5 goles → prob. 15%, cuota justa 6.81  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Burgos + Menos de 2.5 goles): cuota Unibet aprox. 2.24 (producto de piernas) · prob. 42% · ventaja -6%  
-
-## Mallorca vs Burgos — 13/12 · 18:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 10.5 córners** @ **1.44** (Unibet) · prob 60% vs casas 63% · ventaja -13%
-
-- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.54 - 0.73)  
-1 49% · X 28% · 2 22%  
-1X 78% · X2 51% · 12 72%  
-+1.5 67% · +2.5 40% · +3.5 19% · Ambos marcan 41%  
-Marcadores: 1-0 15% · 1-1 12% · 2-0 12% · 0-0 11%  
-🔎 **Claves**  
-• Forma: Mallorca ➖➖➖✅❌ | Burgos ✅❌✅❌✅  
-• H2H: sin precedentes  
-• Bajas: Mallorca: 0 fuera, 1 duda; Burgos: 1 fuera, 0 duda (Ignasi Vilarrasa)  
-• Favorito de las casas: Mallorca @ 1.71  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 3.6: total +9.5 54% · Mallorca +5.5 57% · Burgos +4.5 30%  
-Tarjetas 2.6 - 3.0: total +6.5 34% · Mallorca +2.5 49% · Burgos +3.5 35%  
-Faltas 13.7 - 15.8: total +27.5 62% · Mallorca +14.5 40% · Burgos +13.5 69%  
-Tiros a puerta 4.9 - 2.9: total +8.5 38% · Mallorca +5.5 37% · Burgos +3.5 33%  
-🧩 Crear apuesta: Menos de 4.5 córners de Burgos + Más de 13.5 faltas de Burgos + Menos de 3.5 tiros a puerta de Burgos → prob. 36%, cuota justa 2.80 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Burgos + Más de 13.5 faltas de Burgos + Menos de 3.5 tiros a puerta de Burgos + Menos de 6.5 tarjetas + Menos de 2.5 goles → prob. 15%, cuota justa 6.81  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Burgos + Menos de 2.5 goles): cuota Unibet aprox. 2.24 (producto de piernas) · prob. 42% · ventaja -6%  
+Actualizado 13/12/2026 18:34 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Guimaraes vs Alverca — 13/12 · 19:00
 
@@ -2807,6 +2068,163 @@ Faltas 11.7 - 9.7: total +22.5 40% · Atalanta +11.5 50% · Genoa +11.5 28%
 Tiros a puerta 6.2 - 3.2: total +9.5 47% · Atalanta +5.5 57% · Genoa +4.5 23%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Genoa + Menos de 4.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Genoa + Menos de 4.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Genoa → prob. 34%, cuota justa 2.95  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Genoa + Menos de 4.5 tiros a puerta de Genoa + Menos de 4.5 córners de Genoa): cuota Unibet aprox. 2.90 (producto de piernas) · prob. 45% · ventaja +30% → 1 u en la banca de simulación  
+
+## Atalanta vs Genoa — 14/12 · 18:30
+
+👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners de Atalanta** @ **2.40** (Unibet) · prob 40% vs casas 38% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.73 - 0.89)  
+1 58% · X 25% · 2 17%  
+1X 83% · X2 42% · 12 75%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 1-1 12% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Atalanta ❌✅➖✅➖ | Genoa ✅❌✅❌➖  
+• H2H: 34 desde 2008: 15V-12E-7D · 2.7 goles/partido · +2.5 en 50%  
+• Bajas: Atalanta: 2 fuera, 1 duda (Marco Carnesecchi, Isak Hien); Genoa: 3 fuera, 2 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini)  
+• Favorito de las casas: Atalanta @ 1.83  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.4: total +9.5 49% · Atalanta +5.5 54% · Genoa +4.5 28%  
+Tarjetas 1.5 - 1.6: total +3.5 37% · Atalanta +1.5 43% · Genoa +2.5 22%  
+Faltas 11.7 - 9.7: total +22.5 40% · Atalanta +11.5 50% · Genoa +11.5 28%  
+Tiros a puerta 6.2 - 3.2: total +9.5 47% · Atalanta +5.5 57% · Genoa +4.5 23%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Genoa + Menos de 4.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Genoa + Menos de 4.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Genoa → prob. 34%, cuota justa 2.95  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Genoa + Menos de 4.5 tiros a puerta de Genoa + Menos de 4.5 córners de Genoa): cuota Unibet aprox. 2.90 (producto de piernas) · prob. 45% · ventaja +30% → 1 u en la banca de simulación  
+
+## Atalanta vs Genoa — 14/12 · 18:30
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 9.5 córners de Atalanta** @ **1.08** (Unibet) · prob 85% vs casas 84% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.73 - 0.89)  
+1 58% · X 25% · 2 17%  
+1X 83% · X2 42% · 12 75%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 1-1 12% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Atalanta ❌✅➖✅➖ | Genoa ✅❌✅❌➖  
+• H2H: 34 desde 2008: 15V-12E-7D · 2.7 goles/partido · +2.5 en 50%  
+• Bajas: Atalanta: 2 fuera, 1 duda (Marco Carnesecchi, Isak Hien); Genoa: 3 fuera, 2 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini)  
+• Favorito de las casas: Atalanta @ 1.83  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.4: total +9.5 49% · Atalanta +5.5 54% · Genoa +4.5 28%  
+Tarjetas 1.5 - 1.6: total +3.5 37% · Atalanta +1.5 43% · Genoa +2.5 22%  
+Faltas 11.7 - 9.7: total +22.5 40% · Atalanta +11.5 50% · Genoa +11.5 28%  
+Tiros a puerta 6.2 - 3.2: total +9.5 47% · Atalanta +5.5 57% · Genoa +4.5 23%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Genoa + Menos de 4.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Genoa + Menos de 4.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Genoa → prob. 34%, cuota justa 2.95  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Genoa + Menos de 4.5 tiros a puerta de Genoa + Menos de 4.5 córners de Genoa): cuota Unibet aprox. 2.90 (producto de piernas) · prob. 45% · ventaja +30% → 1 u en la banca de simulación  
+
+## Atalanta vs Genoa — 14/12 · 18:30
+
+👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners** @ **1.14** (Unibet) · prob 82% vs casas 80% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.73 - 0.89)  
+1 58% · X 25% · 2 17%  
+1X 83% · X2 42% · 12 75%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 1-1 12% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Atalanta ❌✅➖✅➖ | Genoa ✅❌✅❌➖  
+• H2H: 34 desde 2008: 15V-12E-7D · 2.7 goles/partido · +2.5 en 50%  
+• Bajas: Atalanta: 2 fuera, 1 duda (Marco Carnesecchi, Isak Hien); Genoa: 3 fuera, 2 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini)  
+• Favorito de las casas: Atalanta @ 1.83  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.4: total +9.5 49% · Atalanta +5.5 54% · Genoa +4.5 28%  
+Tarjetas 1.5 - 1.6: total +3.5 37% · Atalanta +1.5 43% · Genoa +2.5 22%  
+Faltas 11.7 - 9.7: total +22.5 40% · Atalanta +11.5 50% · Genoa +11.5 28%  
+Tiros a puerta 6.2 - 3.2: total +9.5 47% · Atalanta +5.5 57% · Genoa +4.5 23%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Genoa + Menos de 4.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Genoa + Menos de 4.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Genoa → prob. 34%, cuota justa 2.95  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Genoa + Menos de 4.5 tiros a puerta de Genoa + Menos de 4.5 córners de Genoa): cuota Unibet aprox. 2.90 (producto de piernas) · prob. 45% · ventaja +30% → 1 u en la banca de simulación  
+
+## Atalanta vs Genoa — 14/12 · 18:30
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 13.5 córners** @ **1.11** (Unibet) · prob 85% vs casas 82% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.73 - 0.89)  
+1 58% · X 25% · 2 17%  
+1X 83% · X2 42% · 12 75%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 1-1 12% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Atalanta ❌✅➖✅➖ | Genoa ✅❌✅❌➖  
+• H2H: 34 desde 2008: 15V-12E-7D · 2.7 goles/partido · +2.5 en 50%  
+• Bajas: Atalanta: 2 fuera, 1 duda (Marco Carnesecchi, Isak Hien); Genoa: 3 fuera, 2 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini)  
+• Favorito de las casas: Atalanta @ 1.83  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.4: total +9.5 49% · Atalanta +5.5 54% · Genoa +4.5 28%  
+Tarjetas 1.5 - 1.6: total +3.5 37% · Atalanta +1.5 43% · Genoa +2.5 22%  
+Faltas 11.7 - 9.7: total +22.5 40% · Atalanta +11.5 50% · Genoa +11.5 28%  
+Tiros a puerta 6.2 - 3.2: total +9.5 47% · Atalanta +5.5 57% · Genoa +4.5 23%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Genoa + Menos de 4.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Genoa + Menos de 4.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Genoa → prob. 34%, cuota justa 2.95  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Genoa + Menos de 4.5 tiros a puerta de Genoa + Menos de 4.5 córners de Genoa): cuota Unibet aprox. 2.90 (producto de piernas) · prob. 45% · ventaja +30% → 1 u en la banca de simulación  
+
+## Atalanta vs Genoa — 14/12 · 18:30
+
+👀 candidata · 🇮🇹 Serie A · **Más de 1.5 córners de Genoa** @ **1.11** (Unibet) · prob 82% vs casas 82% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.73 - 0.89)  
+1 58% · X 25% · 2 17%  
+1X 83% · X2 42% · 12 75%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 1-1 12% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Atalanta ❌✅➖✅➖ | Genoa ✅❌✅❌➖  
+• H2H: 34 desde 2008: 15V-12E-7D · 2.7 goles/partido · +2.5 en 50%  
+• Bajas: Atalanta: 2 fuera, 1 duda (Marco Carnesecchi, Isak Hien); Genoa: 3 fuera, 2 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini)  
+• Favorito de las casas: Atalanta @ 1.83  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.4: total +9.5 49% · Atalanta +5.5 54% · Genoa +4.5 28%  
+Tarjetas 1.5 - 1.6: total +3.5 37% · Atalanta +1.5 43% · Genoa +2.5 22%  
+Faltas 11.7 - 9.7: total +22.5 40% · Atalanta +11.5 50% · Genoa +11.5 28%  
+Tiros a puerta 6.2 - 3.2: total +9.5 47% · Atalanta +5.5 57% · Genoa +4.5 23%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Genoa + Menos de 4.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Genoa + Menos de 4.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Genoa → prob. 34%, cuota justa 2.95  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Genoa + Menos de 4.5 tiros a puerta de Genoa + Menos de 4.5 córners de Genoa): cuota Unibet aprox. 2.90 (producto de piernas) · prob. 45% · ventaja +30% → 1 u en la banca de simulación  
+
+## Atalanta vs Genoa — 14/12 · 18:30
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 3.5 córners de Genoa** @ **1.89** (Unibet) · prob 52% vs casas 49% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.73 - 0.89)  
+1 58% · X 25% · 2 17%  
+1X 83% · X2 42% · 12 75%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 1-1 12% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Atalanta ❌✅➖✅➖ | Genoa ✅❌✅❌➖  
+• H2H: 34 desde 2008: 15V-12E-7D · 2.7 goles/partido · +2.5 en 50%  
+• Bajas: Atalanta: 2 fuera, 1 duda (Marco Carnesecchi, Isak Hien); Genoa: 3 fuera, 2 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini)  
+• Favorito de las casas: Atalanta @ 1.83  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.4: total +9.5 49% · Atalanta +5.5 54% · Genoa +4.5 28%  
+Tarjetas 1.5 - 1.6: total +3.5 37% · Atalanta +1.5 43% · Genoa +2.5 22%  
+Faltas 11.7 - 9.7: total +22.5 40% · Atalanta +11.5 50% · Genoa +11.5 28%  
+Tiros a puerta 6.2 - 3.2: total +9.5 47% · Atalanta +5.5 57% · Genoa +4.5 23%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Genoa + Menos de 4.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa → prob. 46%, cuota justa 2.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Genoa + Menos de 4.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Genoa → prob. 34%, cuota justa 2.95  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Genoa + Menos de 4.5 tiros a puerta de Genoa + Menos de 4.5 córners de Genoa): cuota Unibet aprox. 2.90 (producto de piernas) · prob. 45% · ventaja +30% → 1 u en la banca de simulación  
 
 ## Piast Gliwice vs Zaglebie — 14/12 · 19:00
 
