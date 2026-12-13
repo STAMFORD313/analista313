@@ -1,23 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 13/12/2026 11:32 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 13/12/2026 12:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Gaga vs Int1liGenT — 13/12 · 11:48
+## flamez vs TikitakaMaster — 13/12 · 12:12
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Int1liGenT** @ **2.55** (Unibet) · prob 44% vs casas 34% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana TikitakaMaster** @ **1.84** (Unibet) · prob 68% vs casas 48% · ventaja +25%
 
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +25% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 102.094 partidos)  
-Goles esperados: Gaga 2.23 · Int1liGenT 2.58  
-Ganador: Gaga 38% · empate 19% · Int1liGenT 44%  
-Total: más de 4.5 goles 53% · menos 47%  
-Hándicap Int1liGenT: −1.5 29% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 102.122 partidos)  
+Goles esperados: flamez 3.61 · TikitakaMaster 5.08  
+Ganador: flamez 21% · empate 12% · TikitakaMaster 68%  
+Total: más de 8.5 goles 50% · menos 50%  
+Hándicap TikitakaMaster: −1.5 49% · −2.5 36%  
 🔎 **Claves**  
-• Forma: Gaga ➖❌✅❌❌ | Int1liGenT ❌✅✅❌❌  
-• Partidos: Gaga 1557 | Int1liGenT 578  
+• Forma: flamez ➖✅➖➖✅ | TikitakaMaster ✅❌➖✅✅  
+• Partidos: flamez 1211 | TikitakaMaster 1092  
+• Liga: Champions League A 2x6  
+• Unibet: 1 2.55 · X 4.90 · 2 1.84 (sin margen 34%/18%/48%) · ventaja +25%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.84 (+25%) · Paf España 1.84 (+25%)  
+
+## Int1liGenT vs Jokadinho — 13/12 · 12:12
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Int1liGenT** @ **1.93** (Unibet) · prob 56% vs casas 45% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 102.122 partidos)  
+Goles esperados: Int1liGenT 3.48 · Jokadinho 2.69  
+Ganador: Int1liGenT 56% · empate 16% · Jokadinho 29%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap Int1liGenT: −1.5 38% · −2.5 24%  
+🔎 **Claves**  
+• Forma: Int1liGenT ✅❌❌❌✅ | Jokadinho ➖❌✅❌➖  
+• Partidos: Int1liGenT 580 | Jokadinho 1415  
 • Liga: World Cup A  
-• Unibet: 1 1.86 · X 4.70 · 2 2.55 (sin margen 47%/19%/34%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+11%) · Paf España 2.55 (+11%)  
+• Unibet: 1 1.93 · X 5.10 · 2 2.33 (sin margen 45%/17%/38%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.93 (+7%) · Paf España 1.93 (+7%)  
 

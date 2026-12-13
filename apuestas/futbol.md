@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 13/12/2026 11:32 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 13/12/2026 12:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Korona Kielce vs Jagiellonia — 13/12 · 12:15
 
