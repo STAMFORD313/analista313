@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 14/12/2026 00:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## KravaRK vs Kholys — 14/12 · 00:20
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Kholys** @ **2.23** (Unibet) · prob 49% vs casas 39% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 102.754 partidos)  
-Goles esperados: KravaRK 2.68 · Kholys 3.01  
-Ganador: KravaRK 31% · empate 19% · Kholys 49%  
-Total: más de 5.5 goles 50% · menos 50%  
-Hándicap Kholys: −1.5 31% · −2.5 18%  
-🔎 **Claves**  
-• Forma: KravaRK ➖❌➖❌❌ | Kholys ❌✅➖❌❌  
-• Partidos: KravaRK 753 | Kholys 861  
-• Liga: World Cup A  
-• Unibet: 1 2.70 · X 2.95 · 2 2.23 (sin margen 32%/29%/39%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.23 (+10%) · Paf España 2.23 (+10%)  
+Actualizado 14/12/2026 00:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## nicky vs zaha — 14/12 · 00:30
 
