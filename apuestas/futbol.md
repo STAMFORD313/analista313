@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 13/12/2026 06:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 13/12/2026 06:32 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Avispa Fukuoka vs FC Tokyo — 13/12 · 07:00
 

@@ -1,6 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 13/12/2026 06:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 13/12/2026 06:32 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+
+## kanufriev vs spirtes — 13/12 · 06:50
+
+👀 candidata · 🎮⚽ FC 27 · MLS · **Gana kanufriev** @ **2.12** (Unibet) · prob 54% vs casas 41% · ventaja +14%
+
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 101.834 partidos)  
+Goles esperados: kanufriev 3.11 · spirtes 2.60  
+Ganador: kanufriev 54% · empate 18% · spirtes 29%  
+Total: más de 5.5 goles 51% · menos 49%  
+Hándicap kanufriev: −1.5 33% · −2.5 20%  
+🔎 **Claves**  
+• Forma: kanufriev ❌➖✅✅➖ | spirtes ✅❌➖➖❌  
+• Partidos: kanufriev 531 | spirtes 1780  
+• Liga: MLS  
+• Unibet: 1 2.12 · X 5.50 · 2 2.06 (sin margen 41%/16%/43%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.12 (+14%) · Paf España 2.12 (+14%)  
 
 ## Smetana vs spirtes — 13/12 · 07:26
 
