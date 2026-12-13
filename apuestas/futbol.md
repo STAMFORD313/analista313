@@ -1,60 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 13/12/2026 06:32 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Avispa Fukuoka vs FC Tokyo — 13/12 · 07:00
-
-👀 candidata · 🇯🇵 J1 League · **Gana FC Tokyo** @ **1.42** (Bet365) · prob 66% vs casas 66% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.91 - 1.32)  
-1 24% · X 28% · 2 48%  
-1X 52% · X2 76% · 12 72%  
-+1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 45%  
-Marcadores: 1-1 14% · 0-1 13% · 0-0 11% · 0-2 9%  
-🔎 **Claves**  
-• Forma: Avispa Fukuoka ➖❌❌❌❌ | FC Tokyo ✅✅➖➖✅  
-• H2H: 12 desde 2016: 8V-2E-2D · 2.2 goles/partido · +2.5 en 42%  
-• Bajas: Avispa Fukuoka: sin bajas; FC Tokyo: sin bajas  
-• Favorito de las casas: FC Tokyo @ 1.42  
-
-## Nagoya Grampus vs Mito — 13/12 · 07:00
-
-👀 candidata · 🇯🇵 J1 League · **Gana Nagoya Grampus** @ **1.71** (Bet365) · prob 55% vs casas 55% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.53 - 0.96)  
-1 47% · X 27% · 2 26%  
-1X 74% · X2 53% · 12 73%  
-+1.5 72% · +2.5 45% · +3.5 24% · Ambos marcan 49%  
-Marcadores: 1-1 13% · 1-0 12% · 2-0 10% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Nagoya Grampus ❌➖✅✅➖ | Mito ❌✅✅✅➖  
-• H2H: sin precedentes  
-• Bajas: Nagoya Grampus: sin bajas; Mito: sin bajas  
-• Favorito de las casas: Nagoya Grampus @ 1.71  
-
-## Urawa Reds vs Kawasaki Frontale — 13/12 · 07:00
-
-👀 candidata · 🇯🇵 J1 League · **Empate** @ **3.70** (Bet365) · prob 25% vs casas 25% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.58 - 1.32)  
-1 41% · X 27% · 2 32%  
-1X 68% · X2 59% · 12 73%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 1-2 8%  
-🔎 **Claves**  
-• Forma: Urawa Reds ➖❌➖❌➖ | Kawasaki Frontale ❌✅✅❌❌  
-• H2H: 28 desde 2012: 6V-9E-13D · 2.9 goles/partido · +2.5 en 50%  
-• Bajas: Urawa Reds: sin bajas; Kawasaki Frontale: sin bajas  
-• Favorito de las casas: Urawa Reds @ 2.33  
+Actualizado 13/12/2026 07:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kocaelispor vs Genclerbirligi — 13/12 · 11:30
 

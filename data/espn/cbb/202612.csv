@@ -514,7 +514,6 @@ id,date,event,home,away,hs,as,res
 401917566,2026-12-12T02:30Z,Prairie View A&M Panthers at San Diego Toreros,San Diego Toreros,Prairie View A&M Panthers,87,66,1.0
 401927391,2026-12-12T03:00Z,Northern Iowa Panthers at UC Irvine Anteaters,UC Irvine Anteaters,Northern Iowa Panthers,89,79,1.0
 401925883,2026-12-12T03:00Z,Montana State Bobcats at San Diego State Aztecs,San Diego State Aztecs,Montana State Bobcats,81,60,1.0
-401909498,2026-12-13T03:00Z,Gonzaga Bulldogs at Creighton Bluejays,Creighton Bluejays,Gonzaga Bulldogs,73,69,1.0
 401921888,2026-12-12T19:00Z,Penn State Nittany Lions at Illinois Fighting Illini,Illinois Fighting Illini,Penn State Nittany Lions,115,63,1.0
 401906872,2026-12-12T22:50Z,Miami Hurricanes at Texas Longhorns,Texas Longhorns,Miami Hurricanes,85,80,1.0
 401924813,2026-12-12T19:00Z,Merrimack Warriors at Michigan State Spartans,Michigan State Spartans,Merrimack Warriors,83,55,1.0
@@ -614,3 +613,4 @@ id,date,event,home,away,hs,as,res
 401920140,2026-12-13T02:30Z,Whittier Poets at Cal State Bakersfield Roadrunners,Cal State Bakersfield Roadrunners,Whittier Poets,101,70,1.0
 401920301,2026-12-13T03:00Z,North Dakota Fighting Hawks at Cal State Northridge Matadors,Cal State Northridge Matadors,North Dakota Fighting Hawks,82,72,1.0
 401911462,2026-12-13T03:00Z,Sam Houston Bearkats at Nevada Wolf Pack,Nevada Wolf Pack,Sam Houston Bearkats,79,64,1.0
+401909498,2026-12-13T03:00Z,Gonzaga Bulldogs at Creighton Bluejays,Creighton Bluejays,Gonzaga Bulldogs,73,69,1.0
