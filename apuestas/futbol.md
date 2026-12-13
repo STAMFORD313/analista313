@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 13/12/2026 04:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Yokohama F. Marinos vs V-Varen Nagasaki — 13/12 · 05:00
-
-👀 candidata · 🇯🇵 J1 League · **Gana Yokohama F. Marinos** @ **1.69** (Bet365) · prob 56% vs casas 56% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.77 - 0.75)  
-1 62% · X 23% · 2 16%  
-1X 84% · X2 38% · 12 77%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 44%  
-Marcadores: 1-0 14% · 2-0 13% · 1-1 11% · 2-1 9%  
-🔎 **Claves**  
-• Forma: Yokohama F. Marinos ➖➖✅➖➖ | V-Varen Nagasaki ➖➖❌❌➖  
-• H2H: 2 desde 2018: 2V-0E-0D · 4.0 goles/partido · +2.5 en 50%  
-• Bajas: Yokohama F. Marinos: sin bajas; V-Varen Nagasaki: sin bajas  
-• Favorito de las casas: Yokohama F. Marinos @ 1.69  
+Actualizado 13/12/2026 05:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kyoto vs Chiba — 13/12 · 06:00
 
