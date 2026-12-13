@@ -101682,3 +101682,28 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2427810,2026-12-13T01:49:00Z,264911,Volta International A,Senya,fantazer,1.0,9.0
 2427051,2026-12-13T01:40:00Z,264912,Champions League A,KravaRK,Kholys,5.0,4.0
 2427052,2026-12-13T01:40:00Z,264912,Champions League A,kirman,hrk,4.0,1.0
+2427978,2026-12-13T01:48:00Z,264874,World Cup B,Tesla,w1nkos,6.0,2.0
+2427979,2026-12-13T02:00:00Z,264874,World Cup B,Duka,w1nkos,4.0,5.0
+2427980,2026-12-13T02:00:00Z,264874,World Cup B,Maxa,Hyper,5.0,1.0
+2427981,2026-12-13T02:12:00Z,264874,World Cup B,w1nkos,Maxa,7.0,3.0
+2427982,2026-12-13T02:12:00Z,264874,World Cup B,Tesla,Duka,4.0,0.0
+2428115,2026-12-13T01:51:00Z,264926,Champions League B,mixes,Dimi,6.0,1.0
+2428116,2026-12-13T01:51:00Z,264926,Champions League B,Shadow,Mbaba,2.0,2.0
+2428117,2026-12-13T02:03:00Z,264926,Champions League B,Mbaba,mixes,5.0,2.0
+2428118,2026-12-13T02:03:00Z,264926,Champions League B,Dimi,Djape,7.0,2.0
+2428119,2026-12-13T02:15:00Z,264926,Champions League B,Mbaba,Djape,3.0,2.0
+2428120,2026-12-13T02:15:00Z,264926,Champions League B,Shadow,mixes,4.0,2.0
+2427811,2026-12-13T01:58:00Z,264911,Volta International A,fantazer,Uruchi,2.0,0.0
+2427812,2026-12-13T01:58:00Z,264911,Volta International A,Bob,Groma,2.0,3.0
+2427813,2026-12-13T02:07:00Z,264911,Volta International A,Groma,fantazer,2.0,0.0
+2427814,2026-12-13T02:07:00Z,264911,Volta International A,Uruchi,Senya,3.0,6.0
+2427815,2026-12-13T02:16:00Z,264911,Volta International A,Senya,Groma,2.0,2.0
+2427816,2026-12-13T02:16:00Z,264911,Volta International A,fantazer,Bob,6.0,2.0
+2427053,2026-12-13T01:52:00Z,264912,Champions League A,hrk,KravaRK,3.0,3.0
+2427054,2026-12-13T01:52:00Z,264912,Champions League A,Kholys,curuza,6.0,2.0
+2427055,2026-12-13T02:04:00Z,264912,Champions League A,curuza,hrk,3.0,4.0
+2427056,2026-12-13T02:04:00Z,264912,Champions League A,KravaRK,kirman,1.0,2.0
+2427057,2026-12-13T02:16:00Z,264912,Champions League A,kirman,curuza,1.0,1.0
+2427058,2026-12-13T02:16:00Z,264912,Champions League A,hrk,Kholys,4.0,4.0
+2427859,2026-12-13T01:50:00Z,264884,LaLiga 2x6,Solya,Kosta,12.0,1.0
+2427860,2026-12-13T02:08:00Z,264884,LaLiga 2x6,Solya,rostyk,6.0,5.0
