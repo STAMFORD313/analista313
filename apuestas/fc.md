@@ -1,81 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 13/12/2026 07:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 13/12/2026 07:31 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## cl1vlind vs A1ose — 13/12 · 07:09
+## Gaga vs borees — 13/12 · 07:42
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana cl1vlind** @ **2.55** (Unibet) · prob 42% vs casas 34% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Gaga** @ **3.30** (Unibet) · prob 38% vs casas 26% · ventaja +26%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +26% (mín. 15% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 101.856 partidos)  
-Goles esperados: cl1vlind 3.29 · A1ose 3.18  
-Ganador: cl1vlind 42% · empate 16% · A1ose 42%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap cl1vlind: −1.5 29% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 101.886 partidos)  
+Goles esperados: Gaga 2.30 · borees 2.42  
+Ganador: Gaga 38% · empate 19% · borees 43%  
+Total: más de 4.5 goles 51% · menos 49%  
+Hándicap borees: −1.5 25% · −2.5 13%  
 🔎 **Claves**  
-• Forma: cl1vlind ✅✅❌❌✅ | A1ose ❌✅✅✅❌  
-• Partidos: cl1vlind 1281 | A1ose 1622  
-• Liga: World Cup A  
-• Unibet: 1 2.55 · X 3.40 · 2 2.17 (sin margen 34%/26%/40%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+6%) · Paf España 2.55 (+6%)  
-
-## TikitakaMaster vs flamez — 13/12 · 07:12
-
-👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana TikitakaMaster** @ **1.98** (Unibet) · prob 55% vs casas 44% · ventaja +9%
-
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 101.856 partidos)  
-Goles esperados: TikitakaMaster 4.71 · flamez 3.59  
-Ganador: TikitakaMaster 55% · empate 13% · flamez 32%  
-Total: más de 8.5 goles 45% · menos 55%  
-Hándicap TikitakaMaster: −1.5 44% · −2.5 31%  
-🔎 **Claves**  
-• Forma: TikitakaMaster ✅➖✅✅✅ | flamez ➖➖❌➖✅  
-• Partidos: TikitakaMaster 1080 | flamez 1199  
-• Liga: Premier League 2x6  
-• Unibet: 1 1.98 · X 5.00 · 2 2.28 (sin margen 44%/17%/38%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.98 (+9%) · Paf España 1.98 (+9%)  
-
-## Smetana vs spirtes — 13/12 · 07:26
-
-👀 candidata · 🎮⚽ FC 27 · MLS · **Gana Smetana** @ **1.34** (cuota justa (sin casa)) · prob 74% vs casas 74% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 101.788 partidos)  
-Goles esperados: Smetana 4.00 · spirtes 2.34  
-Ganador: Smetana 74% · empate 12% · spirtes 13%  
-Total: más de 6.5 goles 45% · menos 55%  
-Hándicap Smetana: −1.5 52% · −2.5 36%  
-🔎 **Claves**  
-• Forma: Smetana ❌✅✅➖➖ | spirtes ✅❌➖➖❌  
-• Partidos: Smetana 1868 | spirtes 1780  
-• Liga: MLS  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## borees vs Int1liGenT — 13/12 · 07:30
-
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Int1liGenT** @ **2.90** (Unibet) · prob 36% vs casas 30% · ventaja +5%
-
-- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 101.856 partidos)  
-Goles esperados: borees 2.75 · Int1liGenT 2.94  
-Ganador: borees 47% · empate 17% · Int1liGenT 36%  
-Total: más de 5.5 goles 50% · menos 50%  
-Hándicap Int1liGenT: −1.5 29% · −2.5 16%  
-🔎 **Claves**  
-• Forma: borees ❌✅➖❌❌ | Int1liGenT ✅✅❌✅✅  
-• Partidos: borees 1348 | Int1liGenT 562  
+• Forma: Gaga ➖✅✅➖✅ | borees ➖❌❌✅❌  
+• Partidos: Gaga 1544 | borees 1350  
 • Liga: Bundesliga  
-• Unibet: 1 1.73 · X 4.50 · 2 2.90 (sin margen 50%/19%/30%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.90 (+5%) · Paf España 2.90 (+5%)  
+• Unibet: 1 3.30 · X 3.10 · 2 1.90 (sin margen 26%/28%/46%) · ventaja +26%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.30 (+26%) · Paf España 3.30 (+26%)  
 
 ## Legion vs Kril — 13/12 · 07:49
 
@@ -94,4 +38,42 @@ Hándicap Kril: −1.5 55% · −2.5 39%
 • Partidos: Legion 1944 | Kril 1654  
 • Liga: Volta FA Cup  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## spirtes vs kanufriev — 13/12 · 07:50
+
+👀 candidata · 🎮⚽ FC 27 · MLS · **Gana kanufriev** @ **2.02** (Unibet) · prob 54% vs casas 43% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 101.886 partidos)  
+Goles esperados: spirtes 2.57 · kanufriev 3.05  
+Ganador: spirtes 29% · empate 17% · kanufriev 54%  
+Total: más de 5.5 goles 49% · menos 51%  
+Hándicap kanufriev: −1.5 33% · −2.5 19%  
+🔎 **Claves**  
+• Forma: spirtes ➖➖❌➖✅ | kanufriev ✅➖➖❌➖  
+• Partidos: spirtes 1782 | kanufriev 534  
+• Liga: MLS  
+• Unibet: 1 2.16 · X 5.50 · 2 2.02 (sin margen 41%/16%/43%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.02 (+10%) · Paf España 2.02 (+10%)  
+
+## cl1vlind vs SPACE — 13/12 · 07:57
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana cl1vlind** @ **2.45** (Unibet) · prob 48% vs casas 35% · ventaja +18%
+
+- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 101.886 partidos)  
+Goles esperados: cl1vlind 2.99 · SPACE 2.72  
+Ganador: cl1vlind 48% · empate 17% · SPACE 35%  
+Total: más de 5.5 goles 51% · menos 49%  
+Hándicap cl1vlind: −1.5 30% · −2.5 17%  
+🔎 **Claves**  
+• Forma: cl1vlind ❌❌✅✅❌ | SPACE ❌✅✅❌❌  
+• Partidos: cl1vlind 1283 | SPACE 483  
+• Liga: World Cup A  
+• Unibet: 1 2.45 · X 3.50 · 2 2.18 (sin margen 35%/25%/40%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.45 (+18%) · Paf España 2.45 (+18%)  
 
