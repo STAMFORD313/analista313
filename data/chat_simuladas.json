@@ -6079,5 +6079,56 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261213060612696078",
+  "creada": "2026-12-13 06:06:12.696121+00:00",
+  "titulo": "Barrido · Combinada cuota 17.8",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-12-13 08:30:00+00:00",
+    "home": "Java United",
+    "away": "PSM Makassar",
+    "txt": "Gana Java United",
+    "odds": 1.52,
+    "p": 0.6902
+   },
+   {
+    "code": null,
+    "start": "2026-12-13 11:00:00+00:00",
+    "home": "San Clemente",
+    "away": "Tarancon",
+    "txt": "Gana Tarancon",
+    "odds": 2.75,
+    "p": 0.4004
+   },
+   {
+    "code": "NOR",
+    "start": "2026-12-13 16:00:00+00:00",
+    "home": "SK Brann",
+    "away": "Aalesund",
+    "txt": "Más de 12.5 córners",
+    "odds": 2.17,
+    "p": 0.47898139673762585
+   },
+   {
+    "src": "espn:nba",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-13 22:00:00+00:00",
+    "home": "Indiana Pacers",
+    "away": "Detroit Pistons",
+    "txt": "Gana Detroit Pistons",
+    "odds": 1.962,
+    "p": 0.53474
+   }
+  ],
+  "odds": 17.8,
+  "p": 0.07078322428999348,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
