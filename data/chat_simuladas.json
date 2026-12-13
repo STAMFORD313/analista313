@@ -6037,7 +6037,9 @@
     "away": "River Plate",
     "txt": "Menos de 6.5 tarjetas",
     "odds": 2.65,
-    "p": 0.46589848781198284
+    "p": 0.46589848781198284,
+    "ok": true,
+    "por": "hubo 3 tarjetas"
    },
    {
     "code": null,
