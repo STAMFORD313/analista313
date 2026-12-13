@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 13/12/2026 00:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 13/12/2026 01:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Cincinnati Bengals vs Kansas City Chiefs — 13/12 · 19:00
 
@@ -683,4 +683,92 @@ Hándicap JAX -6.5 · Total puntos 38.5
 • Favorito de las casas: Jacksonville Jaguars @ 1.34  
 🧩 Combinada: Gana Pittsburgh Steelers + Menos de 38.5 puntos → prob. 15%, cuota justa 6.76  
 🎯 No simulada (NFL): cuota DraftKings aprox. 6.49 (producto de piernas) · prob. 15% · ventaja -4%  
+
+## Tulsa Golden Hurricane vs Kennesaw State Owls — 15/12 · 23:30
+
+👀 candidata · 🏈 NCAA Football · **Más de 53.5 puntos** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **56.0** puntos · línea 53.5  
+Más 50% · Menos 50%  
+🔎 **Claves**  
+• Forma: Tulsa Golden Hurricane ❌✅✅✅❌ | Kennesaw State Owls ✅✅✅✅✅  
+• H2H: sin precedentes  
+• Bajas: Tulsa Golden Hurricane: sin bajas; Kennesaw State Owls: sin bajas  
+
+## Tulsa Golden Hurricane vs Kennesaw State Owls — 15/12 · 23:30
+
+👀 candidata · 🏈 NCAA Football · **Tulsa Golden Hurricane -6.5** @ **1.89** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Tulsa Golden Hurricane cubre -6.5 con prob. 50% (casas 50%)  
+🔎 **Claves**  
+• Forma: Tulsa Golden Hurricane ❌✅✅✅❌ | Kennesaw State Owls ✅✅✅✅✅  
+• H2H: sin precedentes  
+• Bajas: Tulsa Golden Hurricane: sin bajas; Kennesaw State Owls: sin bajas  
+
+## Tulsa Golden Hurricane vs Kennesaw State Owls — 15/12 · 23:30
+
+👀 candidata · 🏈 NCAA Football · **Gana Tulsa Golden Hurricane** @ **1.40** (DraftKings) · prob 68% vs casas 68% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 9.735 partidos y bajas)  
+Gana Tulsa Golden Hurricane 64% · Gana Kennesaw State Owls 36%  
+Casas: Tulsa Golden Hurricane 69% · Kennesaw State Owls 31%  
+Hándicap TLSA -6.5 · Total puntos 53.5  
+🔎 **Claves**  
+• Forma: Tulsa Golden Hurricane ❌✅✅✅❌ | Kennesaw State Owls ✅✅✅✅✅  
+• H2H: sin precedentes  
+• Bajas: Tulsa Golden Hurricane: sin bajas; Kennesaw State Owls: sin bajas  
+• Favorito de las casas: Tulsa Golden Hurricane @ 1.40  
+
+## North Texas Mean Green vs Buffalo Bulls — 16/12 · 03:00
+
+👀 candidata · 🏈 NCAA Football · **Más de 57.5 puntos** @ **1.85** (DraftKings) · prob 52% vs casas 52% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **56.0** puntos · línea 57.5  
+Más 52% · Menos 48%  
+🔎 **Claves**  
+• Forma: North Texas Mean Green ✅❌❌✅❌ | Buffalo Bulls ✅✅✅✅❌  
+• H2H: sin precedentes  
+• Bajas: North Texas Mean Green: sin bajas; Buffalo Bulls: sin bajas  
+
+## North Texas Mean Green vs Buffalo Bulls — 16/12 · 03:00
+
+👀 candidata · 🏈 NCAA Football · **North Texas Mean Green -11.5** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: North Texas Mean Green cubre -11.5 con prob. 51% (casas 51%)  
+🔎 **Claves**  
+• Forma: North Texas Mean Green ✅❌❌✅❌ | Buffalo Bulls ✅✅✅✅❌  
+• H2H: sin precedentes  
+• Bajas: North Texas Mean Green: sin bajas; Buffalo Bulls: sin bajas  
+
+## North Texas Mean Green vs Buffalo Bulls — 16/12 · 03:00
+
+👀 candidata · 🏈 NCAA Football · **Gana North Texas Mean Green** @ **1.23** (DraftKings) · prob 78% vs casas 78% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 9.735 partidos y bajas)  
+Gana North Texas Mean Green 71% · Gana Buffalo Bulls 29%  
+Casas: North Texas Mean Green 78% · Buffalo Bulls 22%  
+Hándicap UNT -11.5 · Total puntos 57.5  
+🔎 **Claves**  
+• Forma: North Texas Mean Green ✅❌❌✅❌ | Buffalo Bulls ✅✅✅✅❌  
+• H2H: sin precedentes  
+• Bajas: North Texas Mean Green: sin bajas; Buffalo Bulls: sin bajas  
+• Favorito de las casas: North Texas Mean Green @ 1.23  
 
