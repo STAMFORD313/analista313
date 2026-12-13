@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 13/12/2026 08:31 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 13/12/2026 08:38 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Int1liGenT vs borees — 13/12 · 08:40
 
@@ -58,4 +58,42 @@ Hándicap cl1vlind: −1.5 36% · −2.5 22%
 • Liga: Serie A  
 • Unibet: 1 2.04 · X 3.30 · 2 2.80 (sin margen 43%/26%/31%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.04 (+13%) · Paf España 2.04 (+13%)  
+
+## kanufriev vs spirtes — 13/12 · 09:00
+
+👀 candidata · 🎮⚽ FC 27 · MLS · **Gana kanufriev** @ **1.95** (Unibet) · prob 55% vs casas 45% · ventaja +8%
+
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 101.952 partidos)  
+Goles esperados: kanufriev 3.08 · spirtes 2.55  
+Ganador: kanufriev 55% · empate 16% · spirtes 28%  
+Total: más de 5.5 goles 49% · menos 51%  
+Hándicap kanufriev: −1.5 33% · −2.5 20%  
+🔎 **Claves**  
+• Forma: kanufriev ➖✅✅✅❌ | spirtes ❌❌❌✅✅  
+• Partidos: kanufriev 538 | spirtes 1787  
+• Liga: MLS  
+• Unibet: 1 1.95 · X 5.25 · 2 2.28 (sin margen 45%/17%/38%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.95 (+8%) · Paf España 1.95 (+8%)  
+
+## SPACE vs cl1vlind — 13/12 · 09:07
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana cl1vlind** @ **2.23** (Unibet) · prob 47% vs casas 39% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 101.952 partidos)  
+Goles esperados: SPACE 2.72 · cl1vlind 2.96  
+Ganador: SPACE 36% · empate 17% · cl1vlind 47%  
+Total: más de 5.5 goles 50% · menos 50%  
+Hándicap cl1vlind: −1.5 29% · −2.5 17%  
+🔎 **Claves**  
+• Forma: SPACE ❌➖✅➖❌ | cl1vlind ❌➖➖❌➖  
+• Partidos: SPACE 488 | cl1vlind 1287  
+• Liga: Serie A  
+• Unibet: 1 2.48 · X 3.35 · 2 2.23 (sin margen 35%/26%/39%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.23 (+6%) · Paf España 2.23 (+6%)  
 

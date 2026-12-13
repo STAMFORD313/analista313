@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 13/12/2026 08:31 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 13/12/2026 08:38 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kocaelispor vs Genclerbirligi — 13/12 · 11:30
 
