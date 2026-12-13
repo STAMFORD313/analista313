@@ -6130,5 +6130,54 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261213090619039560",
+  "creada": "2026-12-13 09:06:19.039612+00:00",
+  "titulo": "Barrido · Combinada cuota 16.4",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-12-13 09:30:00+00:00",
+    "home": "Hertha Wels",
+    "away": "St. Polten",
+    "txt": "Gana St. Polten",
+    "odds": 2.12,
+    "p": 0.5269
+   },
+   {
+    "code": null,
+    "start": "2026-12-13 15:00:00+00:00",
+    "home": "Tirsense",
+    "away": "Chaves II",
+    "txt": "Gana Tirsense",
+    "odds": 1.61,
+    "p": 0.6648
+   },
+   {
+    "code": "D1",
+    "start": "2026-12-13 18:30:00+00:00",
+    "home": "Werder Bremen",
+    "away": "Bayer Leverkusen",
+    "txt": "Menos de 3.5 tarjetas",
+    "odds": 2.55,
+    "p": 0.400925483996179
+   },
+   {
+    "code": null,
+    "start": "2026-12-13 23:00:00+00:00",
+    "home": "Colon de Santa Fe",
+    "away": "Deportivo Madryn",
+    "txt": "Gana Colon de Santa Fe",
+    "odds": 1.88,
+    "p": 0.5897
+   }
+  ],
+  "odds": 16.36,
+  "p": 0.08281595212997156,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
