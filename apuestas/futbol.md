@@ -1,384 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 13/12/2026 20:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Lyon vs Marseille — 13/12 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Marseille +0.25 (hándicap asiático)** @ **1.98** (mejor del mercado) · prob 50% vs casas 50% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.56 - 1.39)  
-1 41% · X 28% · 2 31%  
-1X 69% · X2 59% · 12 72%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 60%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Lyon ✅❌✅❌✅ | Marseille ✅✅❌✅✅  
-• H2H: 41 desde 2005: 16V-14E-11D · 3.1 goles/partido · +2.5 en 59%  
-• Bajas: Lyon: 1 fuera, 6 duda (Keito Nakamura); Marseille: 0 fuera, 2 duda  
-• Favorito de las casas: Lyon @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.9 - 4.3: total +10.5 32% · Lyon +5.5 36% · Marseille +4.5 42%  
-Tarjetas 1.8 - 2.1: total +4.5 34% · Lyon +2.5 26% · Marseille +2.5 34%  
-Faltas 12.4 - 11.7: total +24.5 45% · Lyon +12.5 47% · Marseille +12.5 39%  
-Tiros a puerta 4.8 - 4.2: total +9.5 42% · Lyon +5.5 35% · Marseille +4.5 41%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon → prob. 33%, cuota justa 3.03 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon + Menos de 12.5 faltas de Marseille + Más de 2.5 goles → prob. 10%, cuota justa 10.11  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.95 (producto de piernas) · prob. 33% · ventaja -3%  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon): cuota Unibet aprox. 2.22 (producto de piernas) · prob. 46% · ventaja +1%  
-
-## Napoli vs Milan — 13/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Gana Napoli** @ **2.30** (Betfred) · prob 42% vs casas 42% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.27 - 1.21)  
-1 42% · X 29% · 2 28%  
-1X 72% · X2 58% · 12 71%  
-+1.5 71% · +2.5 45% · +3.5 24% · Ambos marcan 51%  
-Marcadores: 1-1 14% · 1-0 10% · 0-1 10% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Napoli ❌➖✅➖❌ | Milan ✅✅✅✅✅  
-• H2H: 38 desde 2008: 16V-12E-10D · 2.7 goles/partido · +2.5 en 58%  
-• Bajas: Napoli: 2 fuera, 5 duda (Stanislav Lobotka, Antonio Vergara); Milan: 4 fuera, 5 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia)  
-• Favorito de las casas: Napoli @ 2.30  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 3.6: total +9.5 46% · Napoli +5.5 49% · Milan +4.5 31%  
-Tarjetas 1.4 - 1.9: total +3.5 43% · Napoli +1.5 42% · Milan +2.5 30%  
-Faltas 10.5 - 10.4: total +22.5 35% · Napoli +11.5 36% · Milan +11.5 35%  
-Tiros a puerta 5.3 - 3.6: total +9.5 40% · Napoli +5.5 43% · Milan +4.5 29%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Milan + Menos de 2.5 tarjetas de Milan + Menos de 4.5 córners de Milan → prob. 35%, cuota justa 2.82 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Milan + Menos de 2.5 tarjetas de Milan + Menos de 4.5 córners de Milan + Menos de 11.5 faltas de Milan → prob. 25%, cuota justa 4.03  
-🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.17 (producto de piernas) · prob. 35% · ventaja +12% → 1 u en la banca de simulación  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Milan + Menos de 4.5 córners de Milan): cuota Unibet aprox. 2.23 (producto de piernas) · prob. 52% · ventaja +16% → 1 u en la banca de simulación  
-
-## Lyon vs Marseille — 13/12 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Más de 1.5 córners de Marseille** @ **1.05** (Unibet) · prob 88% vs casas 86% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.56 - 1.39)  
-1 41% · X 28% · 2 31%  
-1X 69% · X2 59% · 12 72%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 60%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Lyon ✅❌✅❌✅ | Marseille ✅✅❌✅✅  
-• H2H: 41 desde 2005: 16V-14E-11D · 3.1 goles/partido · +2.5 en 59%  
-• Bajas: Lyon: 1 fuera, 6 duda (Keito Nakamura); Marseille: 0 fuera, 2 duda  
-• Favorito de las casas: Lyon @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.9 - 4.3: total +10.5 32% · Lyon +5.5 36% · Marseille +4.5 42%  
-Tarjetas 1.8 - 2.1: total +4.5 34% · Lyon +2.5 26% · Marseille +2.5 34%  
-Faltas 12.4 - 11.7: total +24.5 45% · Lyon +12.5 47% · Marseille +12.5 39%  
-Tiros a puerta 4.8 - 4.2: total +9.5 42% · Lyon +5.5 35% · Marseille +4.5 41%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon → prob. 33%, cuota justa 3.03 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon + Menos de 12.5 faltas de Marseille + Más de 2.5 goles → prob. 10%, cuota justa 10.11  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.95 (producto de piernas) · prob. 33% · ventaja -3%  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon): cuota Unibet aprox. 2.22 (producto de piernas) · prob. 46% · ventaja +1%  
-
-## Lyon vs Marseille — 13/12 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Menos de 6.5 córners de Marseille** @ **1.19** (Unibet) · prob 80% vs casas 78% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.56 - 1.39)  
-1 41% · X 28% · 2 31%  
-1X 69% · X2 59% · 12 72%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 60%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Lyon ✅❌✅❌✅ | Marseille ✅✅❌✅✅  
-• H2H: 41 desde 2005: 16V-14E-11D · 3.1 goles/partido · +2.5 en 59%  
-• Bajas: Lyon: 1 fuera, 6 duda (Keito Nakamura); Marseille: 0 fuera, 2 duda  
-• Favorito de las casas: Lyon @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.9 - 4.3: total +10.5 32% · Lyon +5.5 36% · Marseille +4.5 42%  
-Tarjetas 1.8 - 2.1: total +4.5 34% · Lyon +2.5 26% · Marseille +2.5 34%  
-Faltas 12.4 - 11.7: total +24.5 45% · Lyon +12.5 47% · Marseille +12.5 39%  
-Tiros a puerta 4.8 - 4.2: total +9.5 42% · Lyon +5.5 35% · Marseille +4.5 41%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon → prob. 33%, cuota justa 3.03 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon + Menos de 12.5 faltas de Marseille + Más de 2.5 goles → prob. 10%, cuota justa 10.11  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.95 (producto de piernas) · prob. 33% · ventaja -3%  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon): cuota Unibet aprox. 2.22 (producto de piernas) · prob. 46% · ventaja +1%  
-
-## Lyon vs Marseille — 13/12 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Menos de 6.5 córners de Lyon** @ **1.26** (Unibet) · prob 74% vs casas 73% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.56 - 1.39)  
-1 41% · X 28% · 2 31%  
-1X 69% · X2 59% · 12 72%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 60%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Lyon ✅❌✅❌✅ | Marseille ✅✅❌✅✅  
-• H2H: 41 desde 2005: 16V-14E-11D · 3.1 goles/partido · +2.5 en 59%  
-• Bajas: Lyon: 1 fuera, 6 duda (Keito Nakamura); Marseille: 0 fuera, 2 duda  
-• Favorito de las casas: Lyon @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.9 - 4.3: total +10.5 32% · Lyon +5.5 36% · Marseille +4.5 42%  
-Tarjetas 1.8 - 2.1: total +4.5 34% · Lyon +2.5 26% · Marseille +2.5 34%  
-Faltas 12.4 - 11.7: total +24.5 45% · Lyon +12.5 47% · Marseille +12.5 39%  
-Tiros a puerta 4.8 - 4.2: total +9.5 42% · Lyon +5.5 35% · Marseille +4.5 41%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon → prob. 33%, cuota justa 3.03 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon + Menos de 12.5 faltas de Marseille + Más de 2.5 goles → prob. 10%, cuota justa 10.11  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.95 (producto de piernas) · prob. 33% · ventaja -3%  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon): cuota Unibet aprox. 2.22 (producto de piernas) · prob. 46% · ventaja +1%  
-
-## Lyon vs Marseille — 13/12 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Más de 3.5 córners de Lyon** @ **1.42** (Unibet) · prob 66% vs casas 65% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.56 - 1.39)  
-1 41% · X 28% · 2 31%  
-1X 69% · X2 59% · 12 72%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 60%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Lyon ✅❌✅❌✅ | Marseille ✅✅❌✅✅  
-• H2H: 41 desde 2005: 16V-14E-11D · 3.1 goles/partido · +2.5 en 59%  
-• Bajas: Lyon: 1 fuera, 6 duda (Keito Nakamura); Marseille: 0 fuera, 2 duda  
-• Favorito de las casas: Lyon @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.9 - 4.3: total +10.5 32% · Lyon +5.5 36% · Marseille +4.5 42%  
-Tarjetas 1.8 - 2.1: total +4.5 34% · Lyon +2.5 26% · Marseille +2.5 34%  
-Faltas 12.4 - 11.7: total +24.5 45% · Lyon +12.5 47% · Marseille +12.5 39%  
-Tiros a puerta 4.8 - 4.2: total +9.5 42% · Lyon +5.5 35% · Marseille +4.5 41%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon → prob. 33%, cuota justa 3.03 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon + Menos de 12.5 faltas de Marseille + Más de 2.5 goles → prob. 10%, cuota justa 10.11  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.95 (producto de piernas) · prob. 33% · ventaja -3%  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon): cuota Unibet aprox. 2.22 (producto de piernas) · prob. 46% · ventaja +1%  
-
-## Lyon vs Marseille — 13/12 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Menos de 11.5 córners** @ **1.26** (Unibet) · prob 75% vs casas 73% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.56 - 1.39)  
-1 41% · X 28% · 2 31%  
-1X 69% · X2 59% · 12 72%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 60%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Lyon ✅❌✅❌✅ | Marseille ✅✅❌✅✅  
-• H2H: 41 desde 2005: 16V-14E-11D · 3.1 goles/partido · +2.5 en 59%  
-• Bajas: Lyon: 1 fuera, 6 duda (Keito Nakamura); Marseille: 0 fuera, 2 duda  
-• Favorito de las casas: Lyon @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.9 - 4.3: total +10.5 32% · Lyon +5.5 36% · Marseille +4.5 42%  
-Tarjetas 1.8 - 2.1: total +4.5 34% · Lyon +2.5 26% · Marseille +2.5 34%  
-Faltas 12.4 - 11.7: total +24.5 45% · Lyon +12.5 47% · Marseille +12.5 39%  
-Tiros a puerta 4.8 - 4.2: total +9.5 42% · Lyon +5.5 35% · Marseille +4.5 41%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon → prob. 33%, cuota justa 3.03 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon + Menos de 12.5 faltas de Marseille + Más de 2.5 goles → prob. 10%, cuota justa 10.11  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.95 (producto de piernas) · prob. 33% · ventaja -3%  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon): cuota Unibet aprox. 2.22 (producto de piernas) · prob. 46% · ventaja +1%  
-
-## Lyon vs Marseille — 13/12 · 20:45
-
-👀 candidata · 🇫🇷 Ligue 1 · **Más de 6.5 córners** @ **1.19** (Unibet) · prob 78% vs casas 78% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.56 - 1.39)  
-1 41% · X 28% · 2 31%  
-1X 69% · X2 59% · 12 72%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 60%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Lyon ✅❌✅❌✅ | Marseille ✅✅❌✅✅  
-• H2H: 41 desde 2005: 16V-14E-11D · 3.1 goles/partido · +2.5 en 59%  
-• Bajas: Lyon: 1 fuera, 6 duda (Keito Nakamura); Marseille: 0 fuera, 2 duda  
-• Favorito de las casas: Lyon @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.9 - 4.3: total +10.5 32% · Lyon +5.5 36% · Marseille +4.5 42%  
-Tarjetas 1.8 - 2.1: total +4.5 34% · Lyon +2.5 26% · Marseille +2.5 34%  
-Faltas 12.4 - 11.7: total +24.5 45% · Lyon +12.5 47% · Marseille +12.5 39%  
-Tiros a puerta 4.8 - 4.2: total +9.5 42% · Lyon +5.5 35% · Marseille +4.5 41%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon → prob. 33%, cuota justa 3.03 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon + Menos de 12.5 faltas de Marseille + Más de 2.5 goles → prob. 10%, cuota justa 10.11  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.95 (producto de piernas) · prob. 33% · ventaja -3%  
-🎯 No simulada (con cuota: Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon): cuota Unibet aprox. 2.22 (producto de piernas) · prob. 46% · ventaja +1%  
-
-## Napoli vs Milan — 13/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners de Napoli** @ **3.05** (Unibet) · prob 33% vs casas 30% · ventaja +1%
-
-- ❌ Valor: ventaja +1% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.27 - 1.21)  
-1 42% · X 29% · 2 28%  
-1X 72% · X2 58% · 12 71%  
-+1.5 71% · +2.5 45% · +3.5 24% · Ambos marcan 51%  
-Marcadores: 1-1 14% · 1-0 10% · 0-1 10% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Napoli ❌➖✅➖❌ | Milan ✅✅✅✅✅  
-• H2H: 38 desde 2008: 16V-12E-10D · 2.7 goles/partido · +2.5 en 58%  
-• Bajas: Napoli: 2 fuera, 5 duda (Stanislav Lobotka, Antonio Vergara); Milan: 4 fuera, 5 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia)  
-• Favorito de las casas: Napoli @ 2.30  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 3.6: total +9.5 46% · Napoli +5.5 49% · Milan +4.5 31%  
-Tarjetas 1.4 - 1.9: total +3.5 43% · Napoli +1.5 42% · Milan +2.5 30%  
-Faltas 10.5 - 10.4: total +22.5 35% · Napoli +11.5 36% · Milan +11.5 35%  
-Tiros a puerta 5.3 - 3.6: total +9.5 40% · Napoli +5.5 43% · Milan +4.5 29%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Milan + Menos de 2.5 tarjetas de Milan + Menos de 4.5 córners de Milan → prob. 35%, cuota justa 2.82 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Milan + Menos de 2.5 tarjetas de Milan + Menos de 4.5 córners de Milan + Menos de 11.5 faltas de Milan → prob. 25%, cuota justa 4.03  
-🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.17 (producto de piernas) · prob. 35% · ventaja +12% → 1 u en la banca de simulación  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Milan + Menos de 4.5 córners de Milan): cuota Unibet aprox. 2.23 (producto de piernas) · prob. 52% · ventaja +16% → 1 u en la banca de simulación  
-
-## Napoli vs Milan — 13/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 8.5 córners de Napoli** @ **1.08** (Unibet) · prob 84% vs casas 85% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.27 - 1.21)  
-1 42% · X 29% · 2 28%  
-1X 72% · X2 58% · 12 71%  
-+1.5 71% · +2.5 45% · +3.5 24% · Ambos marcan 51%  
-Marcadores: 1-1 14% · 1-0 10% · 0-1 10% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Napoli ❌➖✅➖❌ | Milan ✅✅✅✅✅  
-• H2H: 38 desde 2008: 16V-12E-10D · 2.7 goles/partido · +2.5 en 58%  
-• Bajas: Napoli: 2 fuera, 5 duda (Stanislav Lobotka, Antonio Vergara); Milan: 4 fuera, 5 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia)  
-• Favorito de las casas: Napoli @ 2.30  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 3.6: total +9.5 46% · Napoli +5.5 49% · Milan +4.5 31%  
-Tarjetas 1.4 - 1.9: total +3.5 43% · Napoli +1.5 42% · Milan +2.5 30%  
-Faltas 10.5 - 10.4: total +22.5 35% · Napoli +11.5 36% · Milan +11.5 35%  
-Tiros a puerta 5.3 - 3.6: total +9.5 40% · Napoli +5.5 43% · Milan +4.5 29%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Milan + Menos de 2.5 tarjetas de Milan + Menos de 4.5 córners de Milan → prob. 35%, cuota justa 2.82 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Milan + Menos de 2.5 tarjetas de Milan + Menos de 4.5 córners de Milan + Menos de 11.5 faltas de Milan → prob. 25%, cuota justa 4.03  
-🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.17 (producto de piernas) · prob. 35% · ventaja +12% → 1 u en la banca de simulación  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Milan + Menos de 4.5 córners de Milan): cuota Unibet aprox. 2.23 (producto de piernas) · prob. 52% · ventaja +16% → 1 u en la banca de simulación  
-
-## Napoli vs Milan — 13/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Más de 8.5 córners** @ **1.66** (Unibet) · prob 57% vs casas 56% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.27 - 1.21)  
-1 42% · X 29% · 2 28%  
-1X 72% · X2 58% · 12 71%  
-+1.5 71% · +2.5 45% · +3.5 24% · Ambos marcan 51%  
-Marcadores: 1-1 14% · 1-0 10% · 0-1 10% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Napoli ❌➖✅➖❌ | Milan ✅✅✅✅✅  
-• H2H: 38 desde 2008: 16V-12E-10D · 2.7 goles/partido · +2.5 en 58%  
-• Bajas: Napoli: 2 fuera, 5 duda (Stanislav Lobotka, Antonio Vergara); Milan: 4 fuera, 5 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia)  
-• Favorito de las casas: Napoli @ 2.30  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 3.6: total +9.5 46% · Napoli +5.5 49% · Milan +4.5 31%  
-Tarjetas 1.4 - 1.9: total +3.5 43% · Napoli +1.5 42% · Milan +2.5 30%  
-Faltas 10.5 - 10.4: total +22.5 35% · Napoli +11.5 36% · Milan +11.5 35%  
-Tiros a puerta 5.3 - 3.6: total +9.5 40% · Napoli +5.5 43% · Milan +4.5 29%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Milan + Menos de 2.5 tarjetas de Milan + Menos de 4.5 córners de Milan → prob. 35%, cuota justa 2.82 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Milan + Menos de 2.5 tarjetas de Milan + Menos de 4.5 córners de Milan + Menos de 11.5 faltas de Milan → prob. 25%, cuota justa 4.03  
-🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.17 (producto de piernas) · prob. 35% · ventaja +12% → 1 u en la banca de simulación  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Milan + Menos de 4.5 córners de Milan): cuota Unibet aprox. 2.23 (producto de piernas) · prob. 52% · ventaja +16% → 1 u en la banca de simulación  
-
-## Napoli vs Milan — 13/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 11.5 córners** @ **1.24** (Unibet) · prob 75% vs casas 74% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.27 - 1.21)  
-1 42% · X 29% · 2 28%  
-1X 72% · X2 58% · 12 71%  
-+1.5 71% · +2.5 45% · +3.5 24% · Ambos marcan 51%  
-Marcadores: 1-1 14% · 1-0 10% · 0-1 10% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Napoli ❌➖✅➖❌ | Milan ✅✅✅✅✅  
-• H2H: 38 desde 2008: 16V-12E-10D · 2.7 goles/partido · +2.5 en 58%  
-• Bajas: Napoli: 2 fuera, 5 duda (Stanislav Lobotka, Antonio Vergara); Milan: 4 fuera, 5 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia)  
-• Favorito de las casas: Napoli @ 2.30  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 3.6: total +9.5 46% · Napoli +5.5 49% · Milan +4.5 31%  
-Tarjetas 1.4 - 1.9: total +3.5 43% · Napoli +1.5 42% · Milan +2.5 30%  
-Faltas 10.5 - 10.4: total +22.5 35% · Napoli +11.5 36% · Milan +11.5 35%  
-Tiros a puerta 5.3 - 3.6: total +9.5 40% · Napoli +5.5 43% · Milan +4.5 29%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Milan + Menos de 2.5 tarjetas de Milan + Menos de 4.5 córners de Milan → prob. 35%, cuota justa 2.82 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Milan + Menos de 2.5 tarjetas de Milan + Menos de 4.5 córners de Milan + Menos de 11.5 faltas de Milan → prob. 25%, cuota justa 4.03  
-🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.17 (producto de piernas) · prob. 35% · ventaja +12% → 1 u en la banca de simulación  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Milan + Menos de 4.5 córners de Milan): cuota Unibet aprox. 2.23 (producto de piernas) · prob. 52% · ventaja +16% → 1 u en la banca de simulación  
-
-## Napoli vs Milan — 13/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Más de 1.5 córners de Milan** @ **1.09** (Unibet) · prob 84% vs casas 84% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.27 - 1.21)  
-1 42% · X 29% · 2 28%  
-1X 72% · X2 58% · 12 71%  
-+1.5 71% · +2.5 45% · +3.5 24% · Ambos marcan 51%  
-Marcadores: 1-1 14% · 1-0 10% · 0-1 10% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Napoli ❌➖✅➖❌ | Milan ✅✅✅✅✅  
-• H2H: 38 desde 2008: 16V-12E-10D · 2.7 goles/partido · +2.5 en 58%  
-• Bajas: Napoli: 2 fuera, 5 duda (Stanislav Lobotka, Antonio Vergara); Milan: 4 fuera, 5 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia)  
-• Favorito de las casas: Napoli @ 2.30  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 3.6: total +9.5 46% · Napoli +5.5 49% · Milan +4.5 31%  
-Tarjetas 1.4 - 1.9: total +3.5 43% · Napoli +1.5 42% · Milan +2.5 30%  
-Faltas 10.5 - 10.4: total +22.5 35% · Napoli +11.5 36% · Milan +11.5 35%  
-Tiros a puerta 5.3 - 3.6: total +9.5 40% · Napoli +5.5 43% · Milan +4.5 29%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Milan + Menos de 2.5 tarjetas de Milan + Menos de 4.5 córners de Milan → prob. 35%, cuota justa 2.82 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Milan + Menos de 2.5 tarjetas de Milan + Menos de 4.5 córners de Milan + Menos de 11.5 faltas de Milan → prob. 25%, cuota justa 4.03  
-🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.17 (producto de piernas) · prob. 35% · ventaja +12% → 1 u en la banca de simulación  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Milan + Menos de 4.5 córners de Milan): cuota Unibet aprox. 2.23 (producto de piernas) · prob. 52% · ventaja +16% → 1 u en la banca de simulación  
-
-## Napoli vs Milan — 13/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 3.5 córners de Milan** @ **1.98** (Unibet) · prob 50% vs casas 46% · ventaja -1%
-
-- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.27 - 1.21)  
-1 42% · X 29% · 2 28%  
-1X 72% · X2 58% · 12 71%  
-+1.5 71% · +2.5 45% · +3.5 24% · Ambos marcan 51%  
-Marcadores: 1-1 14% · 1-0 10% · 0-1 10% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Napoli ❌➖✅➖❌ | Milan ✅✅✅✅✅  
-• H2H: 38 desde 2008: 16V-12E-10D · 2.7 goles/partido · +2.5 en 58%  
-• Bajas: Napoli: 2 fuera, 5 duda (Stanislav Lobotka, Antonio Vergara); Milan: 4 fuera, 5 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia)  
-• Favorito de las casas: Napoli @ 2.30  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 3.6: total +9.5 46% · Napoli +5.5 49% · Milan +4.5 31%  
-Tarjetas 1.4 - 1.9: total +3.5 43% · Napoli +1.5 42% · Milan +2.5 30%  
-Faltas 10.5 - 10.4: total +22.5 35% · Napoli +11.5 36% · Milan +11.5 35%  
-Tiros a puerta 5.3 - 3.6: total +9.5 40% · Napoli +5.5 43% · Milan +4.5 29%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Milan + Menos de 2.5 tarjetas de Milan + Menos de 4.5 córners de Milan → prob. 35%, cuota justa 2.82 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Milan + Menos de 2.5 tarjetas de Milan + Menos de 4.5 córners de Milan + Menos de 11.5 faltas de Milan → prob. 25%, cuota justa 4.03  
-🎯 Simulada (crear apuesta): cuota Unibet aprox. 3.17 (producto de piernas) · prob. 35% · ventaja +12% → 1 u en la banca de simulación  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Milan + Menos de 4.5 córners de Milan): cuota Unibet aprox. 2.23 (producto de piernas) · prob. 52% · ventaja +16% → 1 u en la banca de simulación  
+Actualizado 13/12/2026 20:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Real Madrid vs Osasuna — 13/12 · 21:00
 
@@ -1347,6 +969,163 @@ Faltas 12.8 - 14.6: total +27.5 48% · Eldense +14.5 31% · Andorra +13.5 59%
 Tiros a puerta 5.5 - 3.9: total +8.5 58% · Eldense +5.5 46% · Andorra +3.5 54%  
 🧩 Crear apuesta: Menos de 14.5 faltas de Eldense + Menos de 4.5 córners de Andorra + Menos de 6.5 tarjetas → prob. 30%, cuota justa 3.35 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 14.5 faltas de Eldense + Menos de 4.5 córners de Andorra + Menos de 6.5 tarjetas + Más de 8.5 tiros a puerta + Más de 2.5 goles → prob. 12%, cuota justa 8.20  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Andorra + Más de 2.5 goles): cuota Unibet aprox. 3.16 (producto de piernas) · prob. 36% · ventaja +15% → 1 u en la banca de simulación  
+
+## Eldense vs Andorra — 14/12 · 20:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 3.5 córners de Andorra** @ **1.50** (Unibet) · prob 56% vs casas 60% · ventaja -16%
+
+- ❌ Valor: ventaja -16% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.40)  
+1 36% · X 29% · 2 35%  
+1X 65% · X2 64% · 12 71%  
++1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Eldense ❌✅❌✅➖ | Andorra ❌❌❌✅✅  
+• H2H: 2 desde 2023: 1V-0E-1D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Eldense: sin bajas; Andorra: sin bajas  
+• Favorito de las casas: Eldense @ 2.38  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.9: total +9.5 42% · Eldense +5.5 41% · Andorra +4.5 35%  
+Tarjetas 2.6 - 3.2: total +6.5 36% · Eldense +2.5 47% · Andorra +3.5 40%  
+Faltas 12.8 - 14.6: total +27.5 48% · Eldense +14.5 31% · Andorra +13.5 59%  
+Tiros a puerta 5.5 - 3.9: total +8.5 58% · Eldense +5.5 46% · Andorra +3.5 54%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Eldense + Menos de 4.5 córners de Andorra + Menos de 6.5 tarjetas → prob. 30%, cuota justa 3.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Eldense + Menos de 4.5 córners de Andorra + Menos de 6.5 tarjetas + Más de 8.5 tiros a puerta + Más de 2.5 goles → prob. 12%, cuota justa 8.20  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Andorra + Más de 2.5 goles): cuota Unibet aprox. 3.16 (producto de piernas) · prob. 36% · ventaja +15% → 1 u en la banca de simulación  
+
+## Eldense vs Andorra — 14/12 · 20:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 3.5 córners de Andorra** @ **2.30** (Unibet) · prob 44% vs casas 40% · ventaja +1%
+
+- ❌ Valor: ventaja +1% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.40)  
+1 36% · X 29% · 2 35%  
+1X 65% · X2 64% · 12 71%  
++1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Eldense ❌✅❌✅➖ | Andorra ❌❌❌✅✅  
+• H2H: 2 desde 2023: 1V-0E-1D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Eldense: sin bajas; Andorra: sin bajas  
+• Favorito de las casas: Eldense @ 2.38  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.9: total +9.5 42% · Eldense +5.5 41% · Andorra +4.5 35%  
+Tarjetas 2.6 - 3.2: total +6.5 36% · Eldense +2.5 47% · Andorra +3.5 40%  
+Faltas 12.8 - 14.6: total +27.5 48% · Eldense +14.5 31% · Andorra +13.5 59%  
+Tiros a puerta 5.5 - 3.9: total +8.5 58% · Eldense +5.5 46% · Andorra +3.5 54%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Eldense + Menos de 4.5 córners de Andorra + Menos de 6.5 tarjetas → prob. 30%, cuota justa 3.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Eldense + Menos de 4.5 córners de Andorra + Menos de 6.5 tarjetas + Más de 8.5 tiros a puerta + Más de 2.5 goles → prob. 12%, cuota justa 8.20  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Andorra + Más de 2.5 goles): cuota Unibet aprox. 3.16 (producto de piernas) · prob. 36% · ventaja +15% → 1 u en la banca de simulación  
+
+## Eldense vs Andorra — 14/12 · 20:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 4.5 córners de Eldense** @ **1.72** (Unibet) · prob 54% vs casas 53% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.40)  
+1 36% · X 29% · 2 35%  
+1X 65% · X2 64% · 12 71%  
++1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Eldense ❌✅❌✅➖ | Andorra ❌❌❌✅✅  
+• H2H: 2 desde 2023: 1V-0E-1D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Eldense: sin bajas; Andorra: sin bajas  
+• Favorito de las casas: Eldense @ 2.38  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.9: total +9.5 42% · Eldense +5.5 41% · Andorra +4.5 35%  
+Tarjetas 2.6 - 3.2: total +6.5 36% · Eldense +2.5 47% · Andorra +3.5 40%  
+Faltas 12.8 - 14.6: total +27.5 48% · Eldense +14.5 31% · Andorra +13.5 59%  
+Tiros a puerta 5.5 - 3.9: total +8.5 58% · Eldense +5.5 46% · Andorra +3.5 54%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Eldense + Menos de 4.5 córners de Andorra + Menos de 6.5 tarjetas → prob. 30%, cuota justa 3.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Eldense + Menos de 4.5 córners de Andorra + Menos de 6.5 tarjetas + Más de 8.5 tiros a puerta + Más de 2.5 goles → prob. 12%, cuota justa 8.20  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Andorra + Más de 2.5 goles): cuota Unibet aprox. 3.16 (producto de piernas) · prob. 36% · ventaja +15% → 1 u en la banca de simulación  
+
+## Eldense vs Andorra — 14/12 · 20:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 6.5 córners de Eldense** @ **1.28** (Unibet) · prob 71% vs casas 71% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.40)  
+1 36% · X 29% · 2 35%  
+1X 65% · X2 64% · 12 71%  
++1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Eldense ❌✅❌✅➖ | Andorra ❌❌❌✅✅  
+• H2H: 2 desde 2023: 1V-0E-1D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Eldense: sin bajas; Andorra: sin bajas  
+• Favorito de las casas: Eldense @ 2.38  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.9: total +9.5 42% · Eldense +5.5 41% · Andorra +4.5 35%  
+Tarjetas 2.6 - 3.2: total +6.5 36% · Eldense +2.5 47% · Andorra +3.5 40%  
+Faltas 12.8 - 14.6: total +27.5 48% · Eldense +14.5 31% · Andorra +13.5 59%  
+Tiros a puerta 5.5 - 3.9: total +8.5 58% · Eldense +5.5 46% · Andorra +3.5 54%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Eldense + Menos de 4.5 córners de Andorra + Menos de 6.5 tarjetas → prob. 30%, cuota justa 3.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Eldense + Menos de 4.5 córners de Andorra + Menos de 6.5 tarjetas + Más de 8.5 tiros a puerta + Más de 2.5 goles → prob. 12%, cuota justa 8.20  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Andorra + Más de 2.5 goles): cuota Unibet aprox. 3.16 (producto de piernas) · prob. 36% · ventaja +15% → 1 u en la banca de simulación  
+
+## Eldense vs Andorra — 14/12 · 20:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 7.5 córners** @ **1.30** (Unibet) · prob 69% vs casas 70% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.40)  
+1 36% · X 29% · 2 35%  
+1X 65% · X2 64% · 12 71%  
++1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Eldense ❌✅❌✅➖ | Andorra ❌❌❌✅✅  
+• H2H: 2 desde 2023: 1V-0E-1D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Eldense: sin bajas; Andorra: sin bajas  
+• Favorito de las casas: Eldense @ 2.38  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.9: total +9.5 42% · Eldense +5.5 41% · Andorra +4.5 35%  
+Tarjetas 2.6 - 3.2: total +6.5 36% · Eldense +2.5 47% · Andorra +3.5 40%  
+Faltas 12.8 - 14.6: total +27.5 48% · Eldense +14.5 31% · Andorra +13.5 59%  
+Tiros a puerta 5.5 - 3.9: total +8.5 58% · Eldense +5.5 46% · Andorra +3.5 54%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Eldense + Menos de 4.5 córners de Andorra + Menos de 6.5 tarjetas → prob. 30%, cuota justa 3.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Eldense + Menos de 4.5 córners de Andorra + Menos de 6.5 tarjetas + Más de 8.5 tiros a puerta + Más de 2.5 goles → prob. 12%, cuota justa 8.20  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Andorra + Más de 2.5 goles): cuota Unibet aprox. 3.16 (producto de piernas) · prob. 36% · ventaja +15% → 1 u en la banca de simulación  
+
+## Eldense vs Andorra — 14/12 · 20:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 10.5 córners** @ **1.49** (Unibet) · prob 65% vs casas 62% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.40)  
+1 36% · X 29% · 2 35%  
+1X 65% · X2 64% · 12 71%  
++1.5 79% · +2.5 56% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Eldense ❌✅❌✅➖ | Andorra ❌❌❌✅✅  
+• H2H: 2 desde 2023: 1V-0E-1D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Eldense: sin bajas; Andorra: sin bajas  
+• Favorito de las casas: Eldense @ 2.38  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.9: total +9.5 42% · Eldense +5.5 41% · Andorra +4.5 35%  
+Tarjetas 2.6 - 3.2: total +6.5 36% · Eldense +2.5 47% · Andorra +3.5 40%  
+Faltas 12.8 - 14.6: total +27.5 48% · Eldense +14.5 31% · Andorra +13.5 59%  
+Tiros a puerta 5.5 - 3.9: total +8.5 58% · Eldense +5.5 46% · Andorra +3.5 54%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Eldense + Menos de 4.5 córners de Andorra + Menos de 6.5 tarjetas → prob. 30%, cuota justa 3.35 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Eldense + Menos de 4.5 córners de Andorra + Menos de 6.5 tarjetas + Más de 8.5 tiros a puerta + Más de 2.5 goles → prob. 12%, cuota justa 8.20  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Andorra + Más de 2.5 goles): cuota Unibet aprox. 3.16 (producto de piernas) · prob. 36% · ventaja +15% → 1 u en la banca de simulación  
 
 ## Sochaux vs Montpellier — 14/12 · 20:45
 
@@ -1397,6 +1176,313 @@ Faltas 10.9 - 10.2: total +22.5 37% · Juventus +11.5 40% · Monza +11.5 32%
 Tiros a puerta 6.4 - 2.6: total +9.5 42% · Juventus +5.5 60% · Monza +4.5 14%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Monza + Menos de 4.5 córners de Monza + Menos de 11.5 faltas de Monza → prob. 46%, cuota justa 2.16 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Monza + Menos de 4.5 córners de Monza + Menos de 11.5 faltas de Monza + Menos de 2.5 tarjetas de Monza + Más de 2.5 goles → prob. 18%, cuota justa 5.52  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Monza + Menos de 4.5 córners de Monza): cuota Unibet aprox. 1.45 (producto de piernas) · prob. 70% · ventaja +2%  
+
+## Sochaux vs Montpellier — 14/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 2 · **Más de 8.5 córners** @ **1.50** (Unibet) · prob 60% vs casas 60% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.75 - 1.16)  
+1 26% · X 30% · 2 44%  
+1X 56% · X2 74% · 12 70%  
++1.5 58% · +2.5 30% · +3.5 13% · Ambos marcan 37%  
+Marcadores: 0-1 17% · 0-0 15% · 1-1 14% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Sochaux ❌❌❌❌➖ | Montpellier ✅✅❌❌➖  
+• H2H: 10 desde 2009: 0V-1E-9D · 2.3 goles/partido · +2.5 en 40%  
+• Bajas: Sochaux: sin bajas; Montpellier: sin bajas  
+• Favorito de las casas: Montpellier @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.7: total +9.5 48% · Sochaux +5.5 37% · Montpellier +4.5 47%  
+Tarjetas 1.8 - 2.1: total +4.5 36% · Sochaux +2.5 28% · Montpellier +2.5 35%  
+Faltas 15.0 - 14.9: total +29.5 51% · Sochaux +14.5 53% · Montpellier +15.5 42%  
+Tiros a puerta 3.9 - 4.4: total +8.5 45% · Sochaux +5.5 22% · Montpellier +3.5 62%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Sochaux + Menos de 2.5 tarjetas de Sochaux + Menos de 2.5 goles → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Sochaux + Menos de 2.5 tarjetas de Sochaux + Menos de 2.5 goles + Menos de 5.5 córners de Sochaux + Menos de 15.5 faltas de Montpellier → prob. 16%, cuota justa 6.23  
+
+## Sochaux vs Montpellier — 14/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 2 · **Menos de 10.5 córners** @ **1.48** (Unibet) · prob 62% vs casas 61% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.75 - 1.16)  
+1 26% · X 30% · 2 44%  
+1X 56% · X2 74% · 12 70%  
++1.5 58% · +2.5 30% · +3.5 13% · Ambos marcan 37%  
+Marcadores: 0-1 17% · 0-0 15% · 1-1 14% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Sochaux ❌❌❌❌➖ | Montpellier ✅✅❌❌➖  
+• H2H: 10 desde 2009: 0V-1E-9D · 2.3 goles/partido · +2.5 en 40%  
+• Bajas: Sochaux: sin bajas; Montpellier: sin bajas  
+• Favorito de las casas: Montpellier @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.7: total +9.5 48% · Sochaux +5.5 37% · Montpellier +4.5 47%  
+Tarjetas 1.8 - 2.1: total +4.5 36% · Sochaux +2.5 28% · Montpellier +2.5 35%  
+Faltas 15.0 - 14.9: total +29.5 51% · Sochaux +14.5 53% · Montpellier +15.5 42%  
+Tiros a puerta 3.9 - 4.4: total +8.5 45% · Sochaux +5.5 22% · Montpellier +3.5 62%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Sochaux + Menos de 2.5 tarjetas de Sochaux + Menos de 2.5 goles → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Sochaux + Menos de 2.5 tarjetas de Sochaux + Menos de 2.5 goles + Menos de 5.5 córners de Sochaux + Menos de 15.5 faltas de Montpellier → prob. 16%, cuota justa 6.23  
+
+## Sochaux vs Montpellier — 14/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 2 · **Más de 4.5 córners de Montpellier** @ **1.68** (Unibet) · prob 50% vs casas 53% · ventaja -15%
+
+- ❌ Valor: ventaja -15% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.75 - 1.16)  
+1 26% · X 30% · 2 44%  
+1X 56% · X2 74% · 12 70%  
++1.5 58% · +2.5 30% · +3.5 13% · Ambos marcan 37%  
+Marcadores: 0-1 17% · 0-0 15% · 1-1 14% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Sochaux ❌❌❌❌➖ | Montpellier ✅✅❌❌➖  
+• H2H: 10 desde 2009: 0V-1E-9D · 2.3 goles/partido · +2.5 en 40%  
+• Bajas: Sochaux: sin bajas; Montpellier: sin bajas  
+• Favorito de las casas: Montpellier @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.7: total +9.5 48% · Sochaux +5.5 37% · Montpellier +4.5 47%  
+Tarjetas 1.8 - 2.1: total +4.5 36% · Sochaux +2.5 28% · Montpellier +2.5 35%  
+Faltas 15.0 - 14.9: total +29.5 51% · Sochaux +14.5 53% · Montpellier +15.5 42%  
+Tiros a puerta 3.9 - 4.4: total +8.5 45% · Sochaux +5.5 22% · Montpellier +3.5 62%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Sochaux + Menos de 2.5 tarjetas de Sochaux + Menos de 2.5 goles → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Sochaux + Menos de 2.5 tarjetas de Sochaux + Menos de 2.5 goles + Menos de 5.5 córners de Sochaux + Menos de 15.5 faltas de Montpellier → prob. 16%, cuota justa 6.23  
+
+## Sochaux vs Montpellier — 14/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 2 · **Menos de 5.5 córners de Montpellier** @ **1.52** (Unibet) · prob 63% vs casas 59% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.75 - 1.16)  
+1 26% · X 30% · 2 44%  
+1X 56% · X2 74% · 12 70%  
++1.5 58% · +2.5 30% · +3.5 13% · Ambos marcan 37%  
+Marcadores: 0-1 17% · 0-0 15% · 1-1 14% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Sochaux ❌❌❌❌➖ | Montpellier ✅✅❌❌➖  
+• H2H: 10 desde 2009: 0V-1E-9D · 2.3 goles/partido · +2.5 en 40%  
+• Bajas: Sochaux: sin bajas; Montpellier: sin bajas  
+• Favorito de las casas: Montpellier @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.7: total +9.5 48% · Sochaux +5.5 37% · Montpellier +4.5 47%  
+Tarjetas 1.8 - 2.1: total +4.5 36% · Sochaux +2.5 28% · Montpellier +2.5 35%  
+Faltas 15.0 - 14.9: total +29.5 51% · Sochaux +14.5 53% · Montpellier +15.5 42%  
+Tiros a puerta 3.9 - 4.4: total +8.5 45% · Sochaux +5.5 22% · Montpellier +3.5 62%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Sochaux + Menos de 2.5 tarjetas de Sochaux + Menos de 2.5 goles → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Sochaux + Menos de 2.5 tarjetas de Sochaux + Menos de 2.5 goles + Menos de 5.5 córners de Sochaux + Menos de 15.5 faltas de Montpellier → prob. 16%, cuota justa 6.23  
+
+## Sochaux vs Montpellier — 14/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 2 · **Más de 4.5 córners de Sochaux** @ **1.94** (Unibet) · prob 49% vs casas 46% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.75 - 1.16)  
+1 26% · X 30% · 2 44%  
+1X 56% · X2 74% · 12 70%  
++1.5 58% · +2.5 30% · +3.5 13% · Ambos marcan 37%  
+Marcadores: 0-1 17% · 0-0 15% · 1-1 14% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Sochaux ❌❌❌❌➖ | Montpellier ✅✅❌❌➖  
+• H2H: 10 desde 2009: 0V-1E-9D · 2.3 goles/partido · +2.5 en 40%  
+• Bajas: Sochaux: sin bajas; Montpellier: sin bajas  
+• Favorito de las casas: Montpellier @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.7: total +9.5 48% · Sochaux +5.5 37% · Montpellier +4.5 47%  
+Tarjetas 1.8 - 2.1: total +4.5 36% · Sochaux +2.5 28% · Montpellier +2.5 35%  
+Faltas 15.0 - 14.9: total +29.5 51% · Sochaux +14.5 53% · Montpellier +15.5 42%  
+Tiros a puerta 3.9 - 4.4: total +8.5 45% · Sochaux +5.5 22% · Montpellier +3.5 62%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Sochaux + Menos de 2.5 tarjetas de Sochaux + Menos de 2.5 goles → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Sochaux + Menos de 2.5 tarjetas de Sochaux + Menos de 2.5 goles + Menos de 5.5 córners de Sochaux + Menos de 15.5 faltas de Montpellier → prob. 16%, cuota justa 6.23  
+
+## Sochaux vs Montpellier — 14/12 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 2 · **Menos de 4.5 córners de Sochaux** @ **1.67** (Unibet) · prob 51% vs casas 54% · ventaja -14%
+
+- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.75 - 1.16)  
+1 26% · X 30% · 2 44%  
+1X 56% · X2 74% · 12 70%  
++1.5 58% · +2.5 30% · +3.5 13% · Ambos marcan 37%  
+Marcadores: 0-1 17% · 0-0 15% · 1-1 14% · 1-0 10%  
+🔎 **Claves**  
+• Forma: Sochaux ❌❌❌❌➖ | Montpellier ✅✅❌❌➖  
+• H2H: 10 desde 2009: 0V-1E-9D · 2.3 goles/partido · +2.5 en 40%  
+• Bajas: Sochaux: sin bajas; Montpellier: sin bajas  
+• Favorito de las casas: Montpellier @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.7: total +9.5 48% · Sochaux +5.5 37% · Montpellier +4.5 47%  
+Tarjetas 1.8 - 2.1: total +4.5 36% · Sochaux +2.5 28% · Montpellier +2.5 35%  
+Faltas 15.0 - 14.9: total +29.5 51% · Sochaux +14.5 53% · Montpellier +15.5 42%  
+Tiros a puerta 3.9 - 4.4: total +8.5 45% · Sochaux +5.5 22% · Montpellier +3.5 62%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Sochaux + Menos de 2.5 tarjetas de Sochaux + Menos de 2.5 goles → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Sochaux + Menos de 2.5 tarjetas de Sochaux + Menos de 2.5 goles + Menos de 5.5 córners de Sochaux + Menos de 15.5 faltas de Montpellier → prob. 16%, cuota justa 6.23  
+
+## Juventus vs Monza — 14/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Más de 1.5 córners de Monza** @ **1.19** (Unibet) · prob 76% vs casas 77% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.29 - 0.68)  
+1 74% · X 18% · 2 9%  
+1X 91% · X2 26% · 12 82%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 45%  
+Marcadores: 2-0 13% · 1-0 11% · 3-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Juventus ✅➖✅❌✅ | Monza ❌❌✅❌✅  
+• H2H: 6 desde 2022: 4V-0E-2D · 2.2 goles/partido · +2.5 en 33%  
+• Bajas: Juventus: 6 fuera, 1 duda (Gleison Bremer, Randal Kolo Muani, Juan Cabal); Monza: 0 fuera, 2 duda  
+• Favorito de las casas: Juventus @ 1.43  
+📐 **Estadísticas esperadas**  
+Córners 7.2 - 3.0: total +9.5 56% · Juventus +5.5 65% · Monza +4.5 21%  
+Tarjetas 1.4 - 2.1: total +3.5 47% · Juventus +1.5 42% · Monza +2.5 35%  
+Faltas 10.9 - 10.2: total +22.5 37% · Juventus +11.5 40% · Monza +11.5 32%  
+Tiros a puerta 6.4 - 2.6: total +9.5 42% · Juventus +5.5 60% · Monza +4.5 14%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Monza + Menos de 4.5 córners de Monza + Menos de 11.5 faltas de Monza → prob. 46%, cuota justa 2.16 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Monza + Menos de 4.5 córners de Monza + Menos de 11.5 faltas de Monza + Menos de 2.5 tarjetas de Monza + Más de 2.5 goles → prob. 18%, cuota justa 5.52  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Monza + Menos de 4.5 córners de Monza): cuota Unibet aprox. 1.45 (producto de piernas) · prob. 70% · ventaja +2%  
+
+## Juventus vs Monza — 14/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 2.5 córners de Monza** @ **2.23** (Unibet) · prob 43% vs casas 41% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.29 - 0.68)  
+1 74% · X 18% · 2 9%  
+1X 91% · X2 26% · 12 82%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 45%  
+Marcadores: 2-0 13% · 1-0 11% · 3-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Juventus ✅➖✅❌✅ | Monza ❌❌✅❌✅  
+• H2H: 6 desde 2022: 4V-0E-2D · 2.2 goles/partido · +2.5 en 33%  
+• Bajas: Juventus: 6 fuera, 1 duda (Gleison Bremer, Randal Kolo Muani, Juan Cabal); Monza: 0 fuera, 2 duda  
+• Favorito de las casas: Juventus @ 1.43  
+📐 **Estadísticas esperadas**  
+Córners 7.2 - 3.0: total +9.5 56% · Juventus +5.5 65% · Monza +4.5 21%  
+Tarjetas 1.4 - 2.1: total +3.5 47% · Juventus +1.5 42% · Monza +2.5 35%  
+Faltas 10.9 - 10.2: total +22.5 37% · Juventus +11.5 40% · Monza +11.5 32%  
+Tiros a puerta 6.4 - 2.6: total +9.5 42% · Juventus +5.5 60% · Monza +4.5 14%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Monza + Menos de 4.5 córners de Monza + Menos de 11.5 faltas de Monza → prob. 46%, cuota justa 2.16 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Monza + Menos de 4.5 córners de Monza + Menos de 11.5 faltas de Monza + Menos de 2.5 tarjetas de Monza + Más de 2.5 goles → prob. 18%, cuota justa 5.52  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Monza + Menos de 4.5 córners de Monza): cuota Unibet aprox. 1.45 (producto de piernas) · prob. 70% · ventaja +2%  
+
+## Juventus vs Monza — 14/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners** @ **1.09** (Unibet) · prob 85% vs casas 84% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.29 - 0.68)  
+1 74% · X 18% · 2 9%  
+1X 91% · X2 26% · 12 82%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 45%  
+Marcadores: 2-0 13% · 1-0 11% · 3-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Juventus ✅➖✅❌✅ | Monza ❌❌✅❌✅  
+• H2H: 6 desde 2022: 4V-0E-2D · 2.2 goles/partido · +2.5 en 33%  
+• Bajas: Juventus: 6 fuera, 1 duda (Gleison Bremer, Randal Kolo Muani, Juan Cabal); Monza: 0 fuera, 2 duda  
+• Favorito de las casas: Juventus @ 1.43  
+📐 **Estadísticas esperadas**  
+Córners 7.2 - 3.0: total +9.5 56% · Juventus +5.5 65% · Monza +4.5 21%  
+Tarjetas 1.4 - 2.1: total +3.5 47% · Juventus +1.5 42% · Monza +2.5 35%  
+Faltas 10.9 - 10.2: total +22.5 37% · Juventus +11.5 40% · Monza +11.5 32%  
+Tiros a puerta 6.4 - 2.6: total +9.5 42% · Juventus +5.5 60% · Monza +4.5 14%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Monza + Menos de 4.5 córners de Monza + Menos de 11.5 faltas de Monza → prob. 46%, cuota justa 2.16 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Monza + Menos de 4.5 córners de Monza + Menos de 11.5 faltas de Monza + Menos de 2.5 tarjetas de Monza + Más de 2.5 goles → prob. 18%, cuota justa 5.52  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Monza + Menos de 4.5 córners de Monza): cuota Unibet aprox. 1.45 (producto de piernas) · prob. 70% · ventaja +2%  
+
+## Juventus vs Monza — 14/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 13.5 córners** @ **1.19** (Unibet) · prob 80% vs casas 78% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.29 - 0.68)  
+1 74% · X 18% · 2 9%  
+1X 91% · X2 26% · 12 82%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 45%  
+Marcadores: 2-0 13% · 1-0 11% · 3-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Juventus ✅➖✅❌✅ | Monza ❌❌✅❌✅  
+• H2H: 6 desde 2022: 4V-0E-2D · 2.2 goles/partido · +2.5 en 33%  
+• Bajas: Juventus: 6 fuera, 1 duda (Gleison Bremer, Randal Kolo Muani, Juan Cabal); Monza: 0 fuera, 2 duda  
+• Favorito de las casas: Juventus @ 1.43  
+📐 **Estadísticas esperadas**  
+Córners 7.2 - 3.0: total +9.5 56% · Juventus +5.5 65% · Monza +4.5 21%  
+Tarjetas 1.4 - 2.1: total +3.5 47% · Juventus +1.5 42% · Monza +2.5 35%  
+Faltas 10.9 - 10.2: total +22.5 37% · Juventus +11.5 40% · Monza +11.5 32%  
+Tiros a puerta 6.4 - 2.6: total +9.5 42% · Juventus +5.5 60% · Monza +4.5 14%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Monza + Menos de 4.5 córners de Monza + Menos de 11.5 faltas de Monza → prob. 46%, cuota justa 2.16 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Monza + Menos de 4.5 córners de Monza + Menos de 11.5 faltas de Monza + Menos de 2.5 tarjetas de Monza + Más de 2.5 goles → prob. 18%, cuota justa 5.52  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Monza + Menos de 4.5 córners de Monza): cuota Unibet aprox. 1.45 (producto de piernas) · prob. 70% · ventaja +2%  
+
+## Juventus vs Monza — 14/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Más de 3.5 córners de Juventus** @ **1.09** (Unibet) · prob 85% vs casas 84% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.29 - 0.68)  
+1 74% · X 18% · 2 9%  
+1X 91% · X2 26% · 12 82%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 45%  
+Marcadores: 2-0 13% · 1-0 11% · 3-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Juventus ✅➖✅❌✅ | Monza ❌❌✅❌✅  
+• H2H: 6 desde 2022: 4V-0E-2D · 2.2 goles/partido · +2.5 en 33%  
+• Bajas: Juventus: 6 fuera, 1 duda (Gleison Bremer, Randal Kolo Muani, Juan Cabal); Monza: 0 fuera, 2 duda  
+• Favorito de las casas: Juventus @ 1.43  
+📐 **Estadísticas esperadas**  
+Córners 7.2 - 3.0: total +9.5 56% · Juventus +5.5 65% · Monza +4.5 21%  
+Tarjetas 1.4 - 2.1: total +3.5 47% · Juventus +1.5 42% · Monza +2.5 35%  
+Faltas 10.9 - 10.2: total +22.5 37% · Juventus +11.5 40% · Monza +11.5 32%  
+Tiros a puerta 6.4 - 2.6: total +9.5 42% · Juventus +5.5 60% · Monza +4.5 14%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Monza + Menos de 4.5 córners de Monza + Menos de 11.5 faltas de Monza → prob. 46%, cuota justa 2.16 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Monza + Menos de 4.5 córners de Monza + Menos de 11.5 faltas de Monza + Menos de 2.5 tarjetas de Monza + Más de 2.5 goles → prob. 18%, cuota justa 5.52  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Monza + Menos de 4.5 córners de Monza): cuota Unibet aprox. 1.45 (producto de piernas) · prob. 70% · ventaja +2%  
+
+## Juventus vs Monza — 14/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 11.5 córners de Juventus** @ **1.07** (Unibet) · prob 87% vs casas 85% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.29 - 0.68)  
+1 74% · X 18% · 2 9%  
+1X 91% · X2 26% · 12 82%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 45%  
+Marcadores: 2-0 13% · 1-0 11% · 3-0 10% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Juventus ✅➖✅❌✅ | Monza ❌❌✅❌✅  
+• H2H: 6 desde 2022: 4V-0E-2D · 2.2 goles/partido · +2.5 en 33%  
+• Bajas: Juventus: 6 fuera, 1 duda (Gleison Bremer, Randal Kolo Muani, Juan Cabal); Monza: 0 fuera, 2 duda  
+• Favorito de las casas: Juventus @ 1.43  
+📐 **Estadísticas esperadas**  
+Córners 7.2 - 3.0: total +9.5 56% · Juventus +5.5 65% · Monza +4.5 21%  
+Tarjetas 1.4 - 2.1: total +3.5 47% · Juventus +1.5 42% · Monza +2.5 35%  
+Faltas 10.9 - 10.2: total +22.5 37% · Juventus +11.5 40% · Monza +11.5 32%  
+Tiros a puerta 6.4 - 2.6: total +9.5 42% · Juventus +5.5 60% · Monza +4.5 14%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Monza + Menos de 4.5 córners de Monza + Menos de 11.5 faltas de Monza → prob. 46%, cuota justa 2.16 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Monza + Menos de 4.5 córners de Monza + Menos de 11.5 faltas de Monza + Menos de 2.5 tarjetas de Monza + Más de 2.5 goles → prob. 18%, cuota justa 5.52  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Monza + Menos de 4.5 córners de Monza): cuota Unibet aprox. 1.45 (producto de piernas) · prob. 70% · ventaja +2%  
 
 ## Hull vs Tottenham — 14/12 · 21:00
 
