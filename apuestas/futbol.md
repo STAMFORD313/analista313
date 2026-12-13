@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 13/12/2026 01:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 13/12/2026 02:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Vancouver Whitecaps vs St. Louis City — 13/12 · 03:00
 
