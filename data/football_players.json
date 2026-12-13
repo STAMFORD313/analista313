@@ -2,12 +2,12 @@
  "alpha": 0.05,
  "k": 12.0,
  "sub_w": 0.25,
- "n_test": 181164,
+ "n_test": 181252,
  "stats": {
   "goles": {
    "ll": 0.272,
    "ll_media": 0.3106,
-   "ll_propia": 0.2841,
+   "ll_propia": 0.2842,
    "se_propia": 0.0004
   },
   "tiros_puerta": {
@@ -19,13 +19,13 @@
   "cards": {
    "ll": 0.4138,
    "ll_media": 0.4239,
-   "ll_propia": 0.4354,
+   "ll_propia": 0.4353,
    "se_propia": 0.0006
   },
   "asist": {
    "ll": 0.2372,
-   "ll_media": 0.2513,
-   "ll_propia": 0.2455,
+   "ll_media": 0.2514,
+   "ll_propia": 0.2456,
    "se_propia": 0.0004
   }
  }
