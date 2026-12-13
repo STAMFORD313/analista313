@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 13/12/2026 08:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 13/12/2026 08:31 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## RuBIX vs A1ose — 13/12 · 08:21
+## Int1liGenT vs borees — 13/12 · 08:40
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana RuBIX** @ **2.43** (Unibet) · prob 46% vs casas 36% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Int1liGenT** @ **3.65** (Unibet) · prob 40% vs casas 24% · ventaja +47%
 
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +47% (mín. 20% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 101.914 partidos)  
-Goles esperados: RuBIX 3.22 · A1ose 2.89  
-Ganador: RuBIX 46% · empate 16% · A1ose 37%  
-Total: más de 6.5 goles 41% · menos 59%  
-Hándicap RuBIX: −1.5 31% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 101.944 partidos)  
+Goles esperados: Int1liGenT 3.06 · borees 2.91  
+Ganador: Int1liGenT 40% · empate 17% · borees 43%  
+Total: más de 5.5 goles 55% · menos 45%  
+Hándicap Int1liGenT: −1.5 29% · −2.5 16%  
 🔎 **Claves**  
-• Forma: RuBIX ❌❌✅❌➖ | A1ose ❌✅✅❌➖  
-• Partidos: RuBIX 804 | A1ose 1626  
-• Liga: World Cup A  
-• Unibet: 1 2.43 · X 3.50 · 2 2.20 (sin margen 36%/25%/39%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.43 (+12%) · Paf España 2.43 (+12%)  
+• Forma: Int1liGenT ❌➖✅❌✅ | borees ❌➖➖✅❌  
+• Partidos: Int1liGenT 568 | borees 1354  
+• Liga: Ligue 1  
+• Unibet: 1 3.65 · X 4.80 · 2 1.53 (sin margen 24%/18%/58%) · ventaja +47%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.65 (+47%) · Paf España 3.65 (+47%)  
 
-## Edwardson vs Jekunam — 13/12 · 08:24
+## Jokadinho vs Int1liGenT — 13/12 · 08:52
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Jekunam** @ **2.43** (Unibet) · prob 44% vs casas 36% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Int1liGenT** @ **2.02** (Unibet) · prob 59% vs casas 43% · ventaja +18%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 101.914 partidos)  
-Goles esperados: Edwardson 2.19 · Jekunam 2.32  
-Ganador: Edwardson 37% · empate 19% · Jekunam 44%  
-Total: más de 4.5 goles 47% · menos 53%  
-Hándicap Jekunam: −1.5 25% · −2.5 13%  
+📊 **Escenarios** (Poisson por jugador, 101.944 partidos)  
+Goles esperados: Jokadinho 2.74 · Int1liGenT 3.57  
+Ganador: Jokadinho 26% · empate 15% · Int1liGenT 59%  
+Total: más de 6.5 goles 44% · menos 56%  
+Hándicap Int1liGenT: −1.5 39% · −2.5 25%  
 🔎 **Claves**  
-• Forma: Edwardson ✅❌❌➖✅ | Jekunam ✅✅➖✅✅  
-• Partidos: Edwardson 1768 | Jekunam 1661  
-• Liga: Europa League  
-• Unibet: 1 1.95 · X 4.60 · 2 2.43 (sin margen 45%/19%/36%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.43 (+6%) · Paf España 2.43 (+6%)  
+• Forma: Jokadinho ❌❌❌❌❌ | Int1liGenT ❌➖✅❌✅  
+• Partidos: Jokadinho 1403 | Int1liGenT 568  
+• Liga: Ligue 1  
+• Unibet: 1 2.28 · X 4.75 · 2 2.02 (sin margen 38%/18%/43%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.02 (+18%) · Paf España 2.02 (+18%)  
+
+## cl1vlind vs dor1an — 13/12 · 08:55
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana cl1vlind** @ **2.04** (Unibet) · prob 56% vs casas 43% · ventaja +13%
+
+- ✅ Valor: ventaja +13% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 101.944 partidos)  
+Goles esperados: cl1vlind 3.21 · dor1an 2.50  
+Ganador: cl1vlind 55% · empate 16% · dor1an 28%  
+Total: más de 5.5 goles 51% · menos 49%  
+Hándicap cl1vlind: −1.5 36% · −2.5 22%  
+🔎 **Claves**  
+• Forma: cl1vlind ❌➖➖❌➖ | dor1an ✅✅✅➖❌  
+• Partidos: cl1vlind 1287 | dor1an 837  
+• Liga: Serie A  
+• Unibet: 1 2.04 · X 3.30 · 2 2.80 (sin margen 43%/26%/31%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.04 (+13%) · Paf España 2.04 (+13%)  
 
