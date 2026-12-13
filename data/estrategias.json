@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-13 05:06",
+ "fecha": "2026-12-13 05:31",
  "n": 11122,
  "rentables": [
   {
@@ -482,22 +482,6 @@
    "clv": -0.037,
    "clv_se": 0.014,
    "clv_n": 38
-  },
-  {
-   "segmento": "deporte=🎮⚽ · mercado=1X2 · ventaja=5-15%",
-   "n": 2396,
-   "roi": -0.0721,
-   "se": 0.0296,
-   "roi_antigua": -0.0781,
-   "roi_nueva": -0.0651
-  },
-  {
-   "segmento": "deporte=🎮⚽ · ventaja=5-15%",
-   "n": 2396,
-   "roi": -0.0721,
-   "se": 0.0296,
-   "roi_antigua": -0.0781,
-   "roi_nueva": -0.0651
   },
   {
    "segmento": "deporte=⚽ · cuota=>2.5 · ventaja=5-15%",
