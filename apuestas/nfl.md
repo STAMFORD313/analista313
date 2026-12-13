@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 13/12/2026 21:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 13/12/2026 21:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Las Vegas Raiders vs Los Angeles Chargers — 13/12 · 22:05
 
