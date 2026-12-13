@@ -1045,9 +1045,6 @@
   "wta|2026-12-14|Lisa Pigato|Aneta Laboutkova",
   "wta|2026-12-14|Berfu Cengiz|Aneta Kucmova",
   "wta|2026-12-15|Tina Nadine Smith|Vendula Valdmannova",
-  "fc|2417478",
-  "fc|2417627",
-  "fc|2417633",
   "fc|2417158",
   "fc|2417162",
   "fc|2417161",
@@ -2047,7 +2044,10 @@
   "fc|2429678",
   "fc|2429684",
   "fc|2429855",
-  "fc|2429307"
+  "fc|2429307",
+  "fc|2428750",
+  "fc|2428749",
+  "fc|2429554"
  ],
  "signals": [
   {
@@ -2979,58 +2979,6 @@
    "logged": true
   },
   {
-   "market": "A",
-   "pick": "hotShot",
-   "odds": 2.63,
-   "book": "Unibet",
-   "implied": 0.328,
-   "edge": 0.199,
-   "sin_stake": true,
-   "p": 0.456,
-   "key": "fc|2423553",
-   "match": "DangerDim77 vs hotShot",
-   "start": "2026-12-10T21:22:00+00:00",
-   "league": "🎮⚽ FC 27 · Portugal Primera",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle DangerDim77 vs hotShot (Portugal Primera): goles esperados 2.90-2.89, 1X2 35%/20%/46%. Sin cuotas de casa.",
-   "captured": "2026-12-10T21:12",
-   "version": "dba0086",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "1-1",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "Tesla",
-   "odds": 1.82,
-   "book": "Unibet",
-   "implied": 0.479,
-   "edge": 0.081,
-   "sin_stake": true,
-   "p": 0.594,
-   "key": "fc|2424456",
-   "match": "Tesla vs w1nkos",
-   "start": "2026-12-10T21:28:00+00:00",
-   "league": "🎮⚽ FC 27 · LaLiga",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Tesla vs w1nkos (LaLiga): goles esperados 4.17-3.20, 1X2 59%/16%/25%. Sin cuotas de casa.",
-   "captured": "2026-12-10T21:12",
-   "version": "dba0086",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "2-5",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
    "market": "H",
    "pick": "k0mych",
    "odds": 2.8,
@@ -3524,7 +3472,11 @@
    "version": "ce100bc",
    "bajas": "New York Jets: 1 fuera, 24 duda (Anez Cooper); Denver Broncos: 2 fuera, 23 duda (Eyioma Uwazurike, Caleb Lohner)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "22-24",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -3545,7 +3497,11 @@
    "version": "ce100bc",
    "bajas": "New York Jets: 1 fuera, 24 duda (Anez Cooper); Denver Broncos: 2 fuera, 23 duda (Eyioma Uwazurike, Caleb Lohner)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "22-24",
+   "close_p": 0.4977,
+   "logged": true
   },
   {
    "market": "home",
@@ -3565,7 +3521,11 @@
    "version": "ce100bc",
    "bajas": "New York Jets: 1 fuera, 24 duda (Anez Cooper); Denver Broncos: 2 fuera, 23 duda (Eyioma Uwazurike, Caleb Lohner)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "22-24",
+   "close_p": 0.391,
+   "logged": true
   },
   {
    "market": "over",
@@ -3812,7 +3772,11 @@
    "version": "ce100bc",
    "bajas": "Baltimore Ravens: 3 fuera, 22 duda (Bilhal Kone, Tyler Loop, Lamar Jackson); Tampa Bay Buccaneers: 1 fuera, 24 duda (Kenny Gainwell)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "32-33",
+   "close_p": 0.5171,
+   "logged": true
   },
   {
    "market": "sph",
@@ -3833,7 +3797,11 @@
    "version": "ce100bc",
    "bajas": "Baltimore Ravens: 3 fuera, 22 duda (Bilhal Kone, Tyler Loop, Lamar Jackson); Tampa Bay Buccaneers: 1 fuera, 24 duda (Kenny Gainwell)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "32-33",
+   "close_p": 0.4907,
+   "logged": true
   },
   {
    "market": "home",
@@ -3853,7 +3821,11 @@
    "version": "ce100bc",
    "bajas": "Baltimore Ravens: 3 fuera, 22 duda (Bilhal Kone, Tyler Loop, Lamar Jackson); Tampa Bay Buccaneers: 1 fuera, 24 duda (Kenny Gainwell)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "32-33",
+   "close_p": 0.5548,
+   "logged": true
   },
   {
    "market": "over",
@@ -3933,18 +3905,6 @@
    "pick": "Más de 46.5 puntos",
    "league": "🏈 NFL",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b>: total esperado <b>45.9</b> puntos · línea 46.5",
-    "Más 51% · Menos 49%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: San Francisco 49ers ✅✅✅✅✅ | Los Angeles Rams ✅✅✅✅❌",
-    "• H2H: 21 desde 2016: 13-8",
-    "• Bajas: San Francisco 49ers: 3 fuera, 22 duda (De'Zhaun Stribling, C.J. West, Malik Mustapha); Los Angeles Rams: 2 fuera, 23 duda (Ethan Evans, Davante Adams)",
-    "",
-    "🧩 Combinada: Gana Los Angeles Rams + Menos de 46.5 puntos → prob. 16%, cuota justa 6.44",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 6.18 (producto de piernas) · prob. 16% · ventaja -4%"
-   ],
    "context": "San Francisco 49ers vs Los Angeles Rams (🏈 NFL). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 45.9 frente a línea 46.5. Forma San Francisco 49ers ✅✅✅✅✅, Los Angeles Rams ✅✅✅✅❌. H2H 21 desde 2016: 13-8. Bajas: San Francisco 49ers: 3 fuera, 22 duda (De'Zhaun Stribling, C.J. West, Malik Mustapha); Los Angeles Rams: 2 fuera, 23 duda (Ethan Evans, Davante Adams).",
    "captured": "2026-12-11T00:11",
    "version": "ce100bc",
@@ -3966,17 +3926,6 @@
    "pick": "San Francisco 49ers -5.5",
    "league": "🏈 NFL",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b>: San Francisco 49ers cubre -5.5 con prob. 51% (casas 51%)",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: San Francisco 49ers ✅✅✅✅✅ | Los Angeles Rams ✅✅✅✅❌",
-    "• H2H: 21 desde 2016: 13-8",
-    "• Bajas: San Francisco 49ers: 3 fuera, 22 duda (De'Zhaun Stribling, C.J. West, Malik Mustapha); Los Angeles Rams: 2 fuera, 23 duda (Ethan Evans, Davante Adams)",
-    "",
-    "🧩 Combinada: Gana Los Angeles Rams + Menos de 46.5 puntos → prob. 16%, cuota justa 6.44",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 6.18 (producto de piernas) · prob. 16% · ventaja -4%"
-   ],
    "context": "San Francisco 49ers vs Los Angeles Rams (🏈 NFL). Hándicap San Francisco 49ers -5.5: margen esperado desde el Elo (gana San Francisco 49ers 67%). Forma San Francisco 49ers ✅✅✅✅✅, Los Angeles Rams ✅✅✅✅❌. H2H 21 desde 2016: 13-8. Bajas: San Francisco 49ers: 3 fuera, 22 duda (De'Zhaun Stribling, C.J. West, Malik Mustapha); Los Angeles Rams: 2 fuera, 23 duda (Ethan Evans, Davante Adams).",
    "captured": "2026-12-11T00:11",
    "version": "ce100bc",
@@ -3997,21 +3946,6 @@
    "start": "2026-12-13T21:25Z",
    "league": "🏈 NFL",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b> (Elo con 3.331 partidos y bajas)",
-    "Gana San Francisco 49ers 67% · Gana Los Angeles Rams 33%",
-    "Casas: San Francisco 49ers 69% · Los Angeles Rams 31%",
-    "Hándicap SF -5.5 · Total puntos 46.5",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: San Francisco 49ers ✅✅✅✅✅ | Los Angeles Rams ✅✅✅✅❌",
-    "• H2H: 21 desde 2016: 13-8",
-    "• Bajas: San Francisco 49ers: 3 fuera, 22 duda (De'Zhaun Stribling, C.J. West, Malik Mustapha); Los Angeles Rams: 2 fuera, 23 duda (Ethan Evans, Davante Adams)",
-    "• Favorito de las casas: San Francisco 49ers @ 1.38",
-    "",
-    "🧩 Combinada: Gana Los Angeles Rams + Menos de 46.5 puntos → prob. 16%, cuota justa 6.44",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 6.18 (producto de piernas) · prob. 16% · ventaja -4%"
-   ],
    "context": "San Francisco 49ers vs Los Angeles Rams (🏈 NFL, fútbol americano). Modelo Elo con 10 años de historial ajustado por bajas: San Francisco 49ers 67%, Los Angeles Rams 33%. Cuotas DraftKings 1.383/3.15, hándicap SF -5.5, total 46.5. Forma San Francisco 49ers ✅✅✅✅✅, Los Angeles Rams ✅✅✅✅❌. H2H 21 desde 2016: 13-8. Bajas San Francisco 49ers: Mike Evans duda; Deebo Samuel Sr. duda; De'Zhaun Stribling lesionado; Ji'Ayir Brown duda; Dre Greenlaw duda; Fred Warner duda; Upton Stout duda; Siran Neal duda; C.J. West lesionado; Mac Jones duda; Brandin Cooks duda; Jacob Cowing duda; Demarcus Robinson duda; Jordan James duda; Malik Mustapha lesionado; Dominick Puni duda; Kaelon Black duda; Eddy Pineiro duda; Khalid Kareem duda; Ephesians Prysock duda; Kurtis Rourke duda; Jordan Watkins duda; Luke Farrell duda; George Kittle duda; Keenan Allen duda. Bajas Los Angeles Rams: Kyren Williams duda; Omar Speights duda; Emmanuel Forbes Jr. duda; Coleman Shelton duda; Kam Curl duda; Tutu Atwell duda; Matthew Stafford duda; Myles Garrett duda; Konata Mumpfield duda; Ethan Evans lesionado; Davante Adams lesionado; Darryl Peterson III duda; Larrell Murchison duda; Ty Simpson duda; Desjuan Johnson duda; Kamren Kinchens duda; Quentin Lake duda; Max Klare duda; CJ Daniels duda; Xavier Smith duda; Brandon McManus duda; Colby Parkinson duda; Tyler Higbee duda; Blake Corum duda; Steve Avila duda.",
    "captured": "2026-12-11T00:11",
    "version": "ce100bc",
@@ -4034,15 +3968,6 @@
    "pick": "Más de 39.5 puntos",
    "league": "🏈 NFL",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b>: total esperado <b>44.0</b> puntos · línea 39.5",
-    "Más 52% · Menos 48%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Seattle Seahawks ❌✅✅❌✅ | New York Giants ✅❌✅✅❌",
-    "• H2H: 5 desde 2017: 3-2",
-    "• Bajas: Seattle Seahawks: 3 fuera, 22 duda (Anthony Bradford, Jadarian Price, Drew Lock); New York Giants: 2 fuera, 23 duda (Tyrone Tracy Jr., Korie Black)"
-   ],
    "context": "Seattle Seahawks vs New York Giants (🏈 NFL). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 44.0 frente a línea 39.5. Forma Seattle Seahawks ❌✅✅❌✅, New York Giants ✅❌✅✅❌. H2H 5 desde 2017: 3-2. Bajas: Seattle Seahawks: 3 fuera, 22 duda (Anthony Bradford, Jadarian Price, Drew Lock); New York Giants: 2 fuera, 23 duda (Tyrone Tracy Jr., Korie Black).",
    "captured": "2026-12-11T00:11",
    "version": "ce100bc",
@@ -4064,14 +3989,6 @@
    "pick": "Seattle Seahawks -7.5",
    "league": "🏈 NFL",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b>: Seattle Seahawks cubre -7.5 con prob. 50% (casas 50%)",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Seattle Seahawks ❌✅✅❌✅ | New York Giants ✅❌✅✅❌",
-    "• H2H: 5 desde 2017: 3-2",
-    "• Bajas: Seattle Seahawks: 3 fuera, 22 duda (Anthony Bradford, Jadarian Price, Drew Lock); New York Giants: 2 fuera, 23 duda (Tyrone Tracy Jr., Korie Black)"
-   ],
    "context": "Seattle Seahawks vs New York Giants (🏈 NFL). Hándicap Seattle Seahawks -7.5: margen esperado desde el Elo (gana Seattle Seahawks 63%). Forma Seattle Seahawks ❌✅✅❌✅, New York Giants ✅❌✅✅❌. H2H 5 desde 2017: 3-2. Bajas: Seattle Seahawks: 3 fuera, 22 duda (Anthony Bradford, Jadarian Price, Drew Lock); New York Giants: 2 fuera, 23 duda (Tyrone Tracy Jr., Korie Black).",
    "captured": "2026-12-11T00:11",
    "version": "ce100bc",
@@ -4092,18 +4009,6 @@
    "start": "2026-12-13T21:25Z",
    "league": "🏈 NFL",
    "sport": "🏈",
-   "info": [
-    "📊 <b>Escenarios</b> (Elo con 3.331 partidos y bajas)",
-    "Gana Seattle Seahawks 63% · Gana New York Giants 37%",
-    "Casas: Seattle Seahawks 77% · New York Giants 23%",
-    "Hándicap SEA -7.5 · Total puntos 39.5",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Seattle Seahawks ❌✅✅❌✅ | New York Giants ✅❌✅✅❌",
-    "• H2H: 5 desde 2017: 3-2",
-    "• Bajas: Seattle Seahawks: 3 fuera, 22 duda (Anthony Bradford, Jadarian Price, Drew Lock); New York Giants: 2 fuera, 23 duda (Tyrone Tracy Jr., Korie Black)",
-    "• Favorito de las casas: Seattle Seahawks @ 1.25"
-   ],
    "context": "Seattle Seahawks vs New York Giants (🏈 NFL, fútbol americano). Modelo Elo con 10 años de historial ajustado por bajas: Seattle Seahawks 63%, New York Giants 37%. Cuotas DraftKings 1.254/4.11, hándicap SEA -7.5, total 39.5. Forma Seattle Seahawks ❌✅✅❌✅, New York Giants ✅❌✅✅❌. H2H 5 desde 2017: 3-2. Bajas Seattle Seahawks: Patrick O'Connell duda; Ernest Jones IV duda; Irv Charles duda; Jarran Reed duda; Anthony Bradford lesionado; Emanuel Wilson duda; Nehemiah Pritchett duda; Quenton Nelson duda; Jadarian Price lesionado; Tory Horton duda; Rashid Shaheed duda; Cooper Kupp duda; Abraham Lucas duda; Chase Lundt duda; AJ Barner duda; Sam Darnold duda; Jason Myers duda; Zach Charbonnet duda; Jaxon Smith-Njigba duda; Nick Mullens duda; Uchenna Nwosu duda; DeMarcus Lawrence duda; Leonard Williams duda; Rylie Mills duda; Drew Lock lesionado. Bajas New York Giants: Jermaine Eluemunor duda; Tyrone Tracy Jr. lesionado; Tavierre Thomas duda; Francis Mauigoa duda; Tyler Nubin duda; Cam Skattebo duda; Malik Nabers duda; Micah McFadden duda; Arvell Reese duda; Abdul Carter duda; Jalin Hyatt duda; Greg Desrosiers Jr. duda; Dominic Zvada duda; Theo Johnson duda; J.C. Davis duda; Jameis Winston duda; Malachi Fields duda; Darnell Mooney duda; J.J. McCarthy duda; Isaiah Likely duda; Dru Phillips duda; Colton Hood duda; Deonte Banks duda; Korie Black lesionado; Elijah Campbell duda.",
    "captured": "2026-12-11T00:11",
    "version": "ce100bc",
@@ -32938,10 +32843,6 @@
    "start": "2026-12-13T21:30:00+00:00",
    "league": "💎 Valor vs Pinnacle · Ecuador - Serie A",
    "sport": "⚽💎",
-   "info": [
-    "💎 <b>Valor contra Pinnacle</b>: Smarkets paga 1.92 y el precio justo de Pinnacle es 1.83 (ventaja +5.2%)",
-    "Backtest 2015-2026 (cuota ≤ 2.5, > 3 %): ROI +11 % ± 3 %, CLV +5 %."
-   ],
    "context": "Universidad Catolica del Ecuador vs LDU Quito (Ecuador - Serie A). Estrategia de valor: Smarkets 1.92 frente a Pinnacle justo 1.83.",
    "captured": "2026-12-13T05:31",
    "version": "73c5867",
@@ -40427,10 +40328,6 @@
    "start": "2026-12-13T21:30:00+00:00",
    "league": "💎 Valor vs Pinnacle · Ecuador - Serie A",
    "sport": "⚽💎",
-   "info": [
-    "💎 <b>Valor contra Pinnacle</b>: Smarkets paga 1.94 y el precio justo de Pinnacle es 1.71 (ventaja +13.4%)",
-    "Backtest 2015-2026 (cuota ≤ 2.5, > 3 %): ROI +11 % ± 3 %, CLV +5 %."
-   ],
    "context": "Macara vs Aucas (Ecuador - Serie A). Estrategia de valor: Smarkets 1.94 frente a Pinnacle justo 1.71.",
    "captured": "2026-12-13T20:48",
    "version": "a9f4763",
@@ -40458,23 +40355,83 @@
    "start": "2026-12-13T21:31:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 102.668 partidos)",
-    "Goles esperados: mixes 2.16 · Shadow 3.52",
-    "Ganador: mixes 17% · empate 14% · Shadow 69%",
-    "Total: más de 5.5 goles 50% · menos 50%",
-    "Hándicap Shadow: −1.5 47% · −2.5 31%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: mixes ❌❌➖❌✅ | Shadow ❌✅➖✅❌",
-    "• Partidos: mixes 513 | Shadow 258",
-    "• Liga: World Cup A",
-    "• Unibet: 1 3.40 · X 4.90 · 2 1.57 (sin margen 26%/18%/56%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.57 (+8%) · Paf España 1.57 (+8%)"
-   ],
    "context": "EA FC Esoccer Battle mixes vs Shadow (World Cup A): goles esperados 2.16-3.52, 1X2 17%/14%/69%. Sin cuotas de casa.",
    "captured": "2026-12-13T21:19",
    "version": "32db482",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "score": "2-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "A",
+   "pick": "kirman",
+   "odds": 3.1,
+   "book": "Unibet",
+   "implied": 0.282,
+   "edge": 0.435,
+   "sin_stake": true,
+   "p": 0.463,
+   "key": "fc|2428750",
+   "match": "hrk vs kirman",
+   "start": "2026-12-13T22:10:00+00:00",
+   "league": "🎮⚽ FC 27 · Portugal Primera",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 102.691 partidos)",
+    "Goles esperados: hrk 2.71 · kirman 2.89",
+    "Ganador: hrk 37% · empate 17% · kirman 46%",
+    "Total: más de 5.5 goles 49% · menos 51%",
+    "Hándicap kirman: −1.5 28% · −2.5 16%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: hrk ❌✅❌✅❌ | kirman ❌✅➖✅✅",
+    "• Partidos: hrk 1281 | kirman 1125",
+    "• Liga: Portugal Primera",
+    "• Unibet: 1 1.68 · X 4.40 · 2 3.10 (sin margen 52%/20%/28%) · ventaja +44%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 3.10 (+43%) · Paf España 3.10 (+43%)"
+   ],
+   "context": "EA FC Esoccer Battle hrk vs kirman (Portugal Primera): goles esperados 2.71-2.89, 1X2 37%/17%/46%. Sin cuotas de casa.",
+   "captured": "2026-12-13T21:48",
+   "version": "2441f69",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "Kholys",
+   "odds": 2.23,
+   "book": "Unibet",
+   "implied": 0.387,
+   "edge": 0.14,
+   "sin_stake": true,
+   "p": 0.511,
+   "key": "fc|2428749",
+   "match": "Kholys vs KravaRK",
+   "start": "2026-12-13T22:10:00+00:00",
+   "league": "🎮⚽ FC 27 · Portugal Primera",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 102.691 partidos)",
+    "Goles esperados: Kholys 3.10 · KravaRK 2.73",
+    "Ganador: Kholys 51% · empate 17% · KravaRK 32%",
+    "Total: más de 5.5 goles 53% · menos 47%",
+    "Hándicap Kholys: −1.5 31% · −2.5 18%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Kholys ✅❌➖✅❌ | KravaRK ✅➖❌❌❌",
+    "• Partidos: Kholys 855 | KravaRK 748",
+    "• Liga: Portugal Primera",
+    "• Unibet: 1 2.23 · X 3.15 · 2 2.55 (sin margen 39%/27%/34%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.23 (+14%) · Paf España 2.23 (+14%)"
+   ],
+   "context": "EA FC Esoccer Battle Kholys vs KravaRK (Portugal Primera): goles esperados 3.10-2.73, 1X2 51%/17%/32%. Sin cuotas de casa.",
+   "captured": "2026-12-13T21:48",
+   "version": "2441f69",
    "bajas": "",
    "considered": true,
    "placed": false
@@ -41106,78 +41063,6 @@
     }
    ],
    "anunciada": true
-  },
-  "nfl|2026-12-13|New York Jets|Denver Broncos": {
-   "match": "New York Jets vs Denver Broncos",
-   "start": "2026-12-13T18:00Z",
-   "combos": [
-    {
-     "kind": "nfl",
-     "p": 0.22,
-     "odds": 4.32,
-     "edge": -0.05,
-     "legs": [
-      {
-       "var": "win_home",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.414,
-       "odds": 2.32,
-       "text": "Gana New York Jets"
-      },
-      {
-       "var": "total_t",
-       "sign": 1,
-       "line": 42.5,
-       "p": 0.514,
-       "odds": 1.862,
-       "text": "Más de 42.5 puntos"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana New York Jets + Más de 42.5 puntos → prob. 22%, cuota justa 4.55",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.32 (producto de piernas) · prob. 22% · ventaja -5%"
-   ]
-  },
-  "nfl|2026-12-13|Baltimore Ravens|Tampa Bay Buccaneers": {
-   "match": "Baltimore Ravens vs Tampa Bay Buccaneers",
-   "start": "2026-12-13T18:00Z",
-   "combos": [
-    {
-     "kind": "nfl",
-     "p": 0.2315,
-     "odds": 4.09,
-     "edge": -0.053,
-     "legs": [
-      {
-       "var": "win_away",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.444,
-       "odds": 2.16,
-       "text": "Gana Tampa Bay Buccaneers"
-      },
-      {
-       "var": "total_t",
-       "sign": -1,
-       "line": 43.5,
-       "p": 0.505,
-       "odds": 1.893,
-       "text": "Menos de 43.5 puntos"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana Tampa Bay Buccaneers + Menos de 43.5 puntos → prob. 23%, cuota justa 4.32",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.09 (producto de piernas) · prob. 23% · ventaja -5%"
-   ]
   },
   "nfl|2026-12-13|Las Vegas Raiders|Los Angeles Chargers": {
    "match": "Las Vegas Raiders vs Los Angeles Chargers",
@@ -51476,7 +51361,7 @@
   "P1|2026-12-14|Benfica|Sp Braga"
  ],
  "paper_sent": "2026-12-12T23:27:16.812063+00:00",
- "sgp_res_n": 2058,
+ "sgp_res_n": 2060,
  "nba_props_ok": [
   "nba|2026-11-05|Detroit Pistons|Philadelphia 76ers",
   "nba|2026-11-05|Washington Wizards|Atlanta Hawks",

@@ -2053,7 +2053,9 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-12,Zwolle vs Excelsior,larga,4,0.1841,0,2,0.6803,,,0,,Menos de 2.5 tarjetas de Excelsior + Menos de 5.5 tiros a puerta de Excelsior + Menos de 10.5 faltas de Zwolle + Más de 2.5 goles,1010
 2026-12-12,Zwolle vs Excelsior,valor,2,0.3803,0,0,0.6574,2.15,-0.181,0,,Menos de 5.5 tiros a puerta de Excelsior + Más de 2.5 goles,0
 2026-12-13,Cincinnati Bengals vs Kansas City Chiefs,nfl,2,0.2134,1,2,0.4545,4.46,-0.048,0,,Gana Cincinnati Bengals + Más de 47.5 puntos,11
-2026-12-13,Cleveland Browns vs Atlanta Falcons,nfl,2,0.202,0,0,0.444,4.72,-0.046,0,,Gana Atlanta Falcons + Menos de 35.5 puntos,00
+2026-12-13,Cleveland Browns vs Atlanta Falcons,nfl,2,0.202,0,0,0.444,4.72,-0.046,0,,Gana Atlanta Falcons + Menos de 35.5 puntos,0
 2026-12-13,Philadelphia Eagles vs Indianapolis Colts,nfl,2,0.2114,1,2,0.4555,4.51,-0.048,0,,Gana Indianapolis Colts + Menos de 42.5 puntos,11
 2026-12-13,Washington Commanders vs Houston Texans,nfl,2,0.2165,0,1,0.46,4.39,-0.049,0,,Gana Washington Commanders + Más de 44.5 puntos,10
-2026-12-13,Carolina Panthers vs New Orleans Saints,nfl,2,0.1631,0,0,0.4075,5.87,-0.043,0,,Gana New Orleans Saints + Menos de 45.5 puntos,00
+2026-12-13,Carolina Panthers vs New Orleans Saints,nfl,2,0.1631,0,0,0.4075,5.87,-0.043,0,,Gana New Orleans Saints + Menos de 45.5 puntos,0
+2026-12-13,New York Jets vs Denver Broncos,nfl,2,0.22,0,1,0.464,4.32,-0.05,0,,Gana New York Jets + Más de 42.5 puntos,01
+2026-12-13,Baltimore Ravens vs Tampa Bay Buccaneers,nfl,2,0.2315,0,1,0.4745,4.09,-0.053,0,,Gana Tampa Bay Buccaneers + Menos de 43.5 puntos,10
