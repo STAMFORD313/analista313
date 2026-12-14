@@ -1,42 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 14/12/2026 21:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 14/12/2026 22:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## R0ge vs Kray — 14/12 · 22:10
+## Inquisitor vs R0ge — 14/12 · 22:58
 
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana R0ge** @ **3.60** (Unibet) · prob 31% vs casas 24% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana Inquisitor** @ **2.16** (Unibet) · prob 50% vs casas 40% · ventaja +8%
 
-- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 103.847 partidos)  
-Goles esperados: R0ge 2.18 · Kray 2.64  
-Ganador: R0ge 31% · empate 21% · Kray 48%  
-Total: más de 4.5 goles 53% · menos 47%  
-Hándicap Kray: −1.5 31% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 103.874 partidos)  
+Goles esperados: Inquisitor 2.27 · R0ge 1.78  
+Ganador: Inquisitor 50% · empate 23% · R0ge 27%  
+Total: más de 4.5 goles 38% · menos 62%  
+Hándicap Inquisitor: −1.5 30% · −2.5 15%  
 🔎 **Claves**  
-• Forma: R0ge ❌✅✅✅✅ | Kray ❌❌✅❌❌  
-• Partidos: R0ge 893 | Kray 1000  
+• Forma: Inquisitor ✅✅➖✅➖ | R0ge ✅✅✅✅➖  
+• Partidos: Inquisitor 999 | R0ge 894  
 • Liga: Portugal Primera  
-• Unibet: 1 3.60 · X 2.70 · 2 1.98 (sin margen 24%/32%/44%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.60 (+11%) · Paf España 3.60 (+11%)  
+• Unibet: 1 2.16 · X 3.25 · 2 2.60 (sin margen 40%/27%/33%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.16 (+8%) · Paf España 2.16 (+8%)  
 
-## Bosko vs aguuero — 14/12 · 22:14
+## rostyk vs URIST — 14/12 · 23:00
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana aguuero** @ **2.28** (Unibet) · prob 50% vs casas 38% · ventaja +15%
+👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Gana rostyk** @ **1.70** (Unibet) · prob 75% vs casas 52% · ventaja +27%
 
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +27% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 103.847 partidos)  
-Goles esperados: Bosko 4.40 · aguuero 5.04  
-Ganador: Bosko 35% · empate 15% · aguuero 50%  
-Total: más de 9.5 goles 47% · menos 53%  
-Hándicap aguuero: −1.5 39% · −2.5 27%  
+📊 **Escenarios** (Poisson por jugador, 103.874 partidos)  
+Goles esperados: rostyk 6.41 · URIST 4.29  
+Ganador: rostyk 75% · empate 10% · URIST 15%  
+Total: más de 10.5 goles 50% · menos 50%  
+Hándicap rostyk: −1.5 57% · −2.5 45%  
 🔎 **Claves**  
-• Forma: Bosko ✅❌❌❌✅ | aguuero ❌✅✅❌✅  
-• Partidos: Bosko 925 | aguuero 365  
-• Liga: Champions League B 2x6  
-• Unibet: 1 1.92 · X 5.50 · 2 2.28 (sin margen 46%/16%/38%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.28 (+15%) · Paf España 2.28 (+15%)  
+• Forma: rostyk ✅✅✅✅✅ | URIST ✅✅❌✅❌  
+• Partidos: rostyk 536 | URIST 245  
+• Liga: Argentina Super League 2x6  
+• Unibet: 1 1.70 · X 9.00 · 2 2.28 (sin margen 52%/10%/39%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.70 (+27%) · Paf España 1.70 (+27%)  
 
