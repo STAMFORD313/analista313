@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 14/12/2026 17:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 14/12/2026 17:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## llulle vs hit — 14/12 · 18:02
 
@@ -40,6 +40,25 @@ Hándicap Piljar: −1.5 47% · −2.5 34%
 • Unibet: 1 3.05 · X 5.20 · 2 1.63 (sin margen 29%/17%/54%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 1.63 (+7%) · Paf España 1.63 (+7%)  
 
+## malverz vs dani — 14/12 · 18:08
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana malverz** @ **2.55** (Unibet) · prob 42% vs casas 34% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 103.632 partidos)  
+Goles esperados: malverz 3.17 · dani 3.19  
+Ganador: malverz 42% · empate 19% · dani 40%  
+Total: más de 6.5 goles 45% · menos 55%  
+Hándicap dani: −1.5 27% · −2.5 16%  
+🔎 **Claves**  
+• Forma: malverz ✅✅✅❌❌ | dani ➖❌✅❌➖  
+• Partidos: malverz 451 | dani 298  
+• Liga: World Cup B  
+• Unibet: 1 2.55 · X 4.60 · 2 1.87 (sin margen 34%/19%/47%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.55 (+6%) · Paf España 2.55 (+6%)  
+
 ## Krkula vs lzrn — 14/12 · 18:14
 
 👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Krkula** @ **1.80** (Unibet) · prob 66% vs casas 49% · ventaja +18%
@@ -58,4 +77,23 @@ Hándicap Krkula: −1.5 50% · −2.5 36%
 • Liga: Super Lig  
 • Unibet: 1 1.80 · X 4.60 · 2 2.70 (sin margen 49%/19%/32%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 1.80 (+18%) · Paf España 1.80 (+18%)  
+
+## Noltzer vs marto1505 — 14/12 · 18:20
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Noltzer** @ **1.53** (Unibet) · prob 70% vs casas 58% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 103.632 partidos)  
+Goles esperados: Noltzer 3.86 · marto1505 2.30  
+Ganador: Noltzer 70% · empate 15% · marto1505 16%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap Noltzer: −1.5 50% · −2.5 34%  
+🔎 **Claves**  
+• Forma: Noltzer ❌❌✅✅✅ | marto1505 ➖❌❌❌➖  
+• Partidos: Noltzer 455 | marto1505 391  
+• Liga: World Cup B  
+• Unibet: 1 1.53 · X 5.50 · 2 3.35 (sin margen 58%/16%/26%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.53 (+6%) · Paf España 1.53 (+6%)  
 
