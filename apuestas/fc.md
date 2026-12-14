@@ -1,44 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 14/12/2026 05:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 14/12/2026 05:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## mixes vs Joop — 14/12 · 05:35
+## mixes vs Lunjo — 14/12 · 05:59
 
-👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Empate** @ **5.50** (Unibet) · prob 21% vs casas 16% · ventaja +15%
+👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Empate** @ **5.40** (Unibet) · prob 20% vs casas 16% · ventaja +6%
 
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +6% (mín. 9% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 102.964 partidos)  
-Goles esperados: mixes 2.61 · Joop 2.56  
-Ganador: mixes 42% · empate 21% · Joop 37%  
-Total: más de 5.5 goles 41% · menos 59%  
-Hándicap mixes: −1.5 26% · −2.5 14%  
+📊 **Escenarios** (Poisson por jugador, 102.990 partidos)  
+Goles esperados: mixes 2.75 · Lunjo 3.01  
+Ganador: mixes 35% · empate 20% · Lunjo 46%  
+Total: más de 5.5 goles 51% · menos 49%  
+Hándicap Lunjo: −1.5 30% · −2.5 17%  
 🔎 **Claves**  
-• Forma: mixes ✅❌✅❌✅ | Joop ❌✅✅❌❌  
-• Partidos: mixes 538 | Joop 474  
+• Forma: mixes ✅❌✅❌✅ | Lunjo ➖❌❌✅➖  
+• Partidos: mixes 540 | Lunjo 483  
 • Liga: Club World Cup  
-• Unibet: 1 1.80 · X 5.50 · 2 2.48 (sin margen 49%/16%/35%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.50 (+15%) · Paf España 5.50 (+15%)  
-
-## Kholys vs kirman — 14/12 · 05:38
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana kirman** @ **2.23** (Unibet) · prob 52% vs casas 39% · ventaja +15%
-
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 102.964 partidos)  
-Goles esperados: Kholys 2.79 · kirman 3.39  
-Ganador: Kholys 30% · empate 18% · kirman 52%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap kirman: −1.5 35% · −2.5 22%  
-🔎 **Claves**  
-• Forma: Kholys ✅❌➖✅✅ | kirman ✅❌✅➖❌  
-• Partidos: Kholys 879 | kirman 1148  
-• Liga: Serie A  
-• Unibet: 1 2.08 · X 4.60 · 2 2.23 (sin margen 42%/19%/39%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.23 (+15%) · Paf España 2.23 (+15%)  
+• Unibet: 1 2.33 · X 5.40 · 2 1.90 (sin margen 38%/16%/46%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.40 (+6%) · Paf España 5.40 (+6%)  
 
 ## why vs v1nniePuh — 14/12 · 06:00
 
