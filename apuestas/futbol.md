@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 14/12/2026 02:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Guadalajara Chivas vs Cruz Azul — 14/12 · 03:07
-
-👀 candidata · 🇲🇽 Liga MX · **Empate** @ **3.60** (Bet365) · prob 29% vs casas 29% · ventaja +4%
-
-- ❌ Valor: ventaja +4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.37 - 1.25)  
-1 38% · X 28% · 2 34%  
-1X 66% · X2 62% · 12 72%  
-+1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Guadalajara Chivas ❌✅➖➖❌ | Cruz Azul ✅➖❌✅✅  
-• H2H: 34 desde 2012: 7V-9E-18D · 2.2 goles/partido · +2.5 en 44%  
-• Bajas: Guadalajara Chivas: 0 fuera, 1 duda; Cruz Azul: 1 fuera, 0 duda (Cristian Jimenez)  
-• Favorito de las casas: Guadalajara Chivas @ 2.10  
+Actualizado 14/12/2026 03:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kifisia vs OFI Crete — 14/12 · 18:00
 
