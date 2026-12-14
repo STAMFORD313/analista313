@@ -1,80 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 14/12/2026 16:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 14/12/2026 16:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## llulle vs lzrn — 14/12 · 16:28
+## hit vs lzrn — 14/12 · 17:16
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana llulle** @ **2.50** (Unibet) · prob 43% vs casas 35% · ventaja +8%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana hit** @ **2.06** (Unibet) · prob 63% vs casas 42% · ventaja +29%
 
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +29% (mín. 16% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 103.522 partidos)  
-Goles esperados: llulle 2.94 · lzrn 2.77  
-Ganador: llulle 43% · empate 20% · lzrn 37%  
-Total: más de 5.5 goles 51% · menos 49%  
-Hándicap llulle: −1.5 28% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 103.580 partidos)  
+Goles esperados: hit 3.34 · lzrn 2.24  
+Ganador: hit 63% · empate 17% · lzrn 20%  
+Total: más de 5.5 goles 48% · menos 52%  
+Hándicap hit: −1.5 42% · −2.5 27%  
 🔎 **Claves**  
-• Forma: llulle ➖❌✅❌❌ | lzrn ❌❌❌❌✅  
-• Partidos: llulle 1177 | lzrn 1102  
+• Forma: hit ➖✅➖✅➖ | lzrn ✅✅❌✅❌  
+• Partidos: hit 1079 | lzrn 1106  
 • Liga: Champions League B  
-• Unibet: 1 2.50 · X 3.75 · 2 2.06 (sin margen 35%/23%/42%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.50 (+8%) · Paf España 2.50 (+8%)  
+• Unibet: 1 2.06 · X 3.20 · 2 2.80 (sin margen 42%/27%/31%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.06 (+29%) · Paf España 2.06 (+29%)  
 
-## Shinobu vs spirtes — 14/12 · 16:28
+## llulle vs chevare — 14/12 · 17:16
 
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana spirtes** @ **2.60** (Unibet) · prob 43% vs casas 34% · ventaja +13%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana chevare** @ **1.85** (Unibet) · prob 58% vs casas 47% · ventaja +7%
 
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 103.549 partidos)  
-Goles esperados: Shinobu 2.75 · spirtes 3.04  
-Ganador: Shinobu 37% · empate 20% · spirtes 43%  
-Total: más de 5.5 goles 52% · menos 48%  
-Hándicap spirtes: −1.5 30% · −2.5 17%  
-🔎 **Claves**  
-• Forma: Shinobu ✅❌❌❌✅ | spirtes ✅❌✅➖➖  
-• Partidos: Shinobu 2177 | spirtes 1814  
-• Liga: Eredivisie  
-• Unibet: 1 1.80 · X 4.90 · 2 2.60 (sin margen 49%/18%/34%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.60 (+13%) · Paf España 2.60 (+13%)  
-
-## chevare vs lzrn — 14/12 · 16:40
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana chevare** @ **1.83** (Unibet) · prob 63% vs casas 48% · ventaja +15%
-
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 103.549 partidos)  
-Goles esperados: chevare 4.16 · lzrn 2.81  
-Ganador: chevare 63% · empate 15% · lzrn 22%  
-Total: más de 6.5 goles 55% · menos 45%  
-Hándicap chevare: −1.5 47% · −2.5 32%  
+📊 **Escenarios** (Poisson por jugador, 103.580 partidos)  
+Goles esperados: llulle 2.49 · chevare 3.51  
+Ganador: llulle 25% · empate 18% · chevare 58%  
+Total: más de 6.5 goles 39% · menos 61%  
+Hándicap chevare: −1.5 42% · −2.5 27%  
 🔎 **Claves**  
-• Forma: chevare ✅✅❌✅➖ | lzrn ❌❌❌✅✅  
-• Partidos: chevare 1009 | lzrn 1103  
+• Forma: llulle ❌❌✅❌✅ | chevare ❌✅➖❌✅  
+• Partidos: llulle 1181 | chevare 1011  
 • Liga: Champions League B  
-• Unibet: 1 1.83 · X 3.80 · 2 2.95 (sin margen 48%/23%/30%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.83 (+15%) · Paf España 1.83 (+15%)  
+• Unibet: 1 2.70 · X 4.20 · 2 1.85 (sin margen 32%/21%/47%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.85 (+7%) · Paf España 1.85 (+7%)  
 
-## malverz vs marto1505 — 14/12 · 16:46
+## marto1505 vs Noltzer — 14/12 · 17:20
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana malverz** @ **1.50** (Unibet) · prob 70% vs casas 59% · ventaja +5%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Noltzer** @ **1.60** (Unibet) · prob 70% vs casas 55% · ventaja +11%
 
-- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 103.549 partidos)  
-Goles esperados: malverz 4.25 · marto1505 2.62  
-Ganador: malverz 70% · empate 14% · marto1505 16%  
-Total: más de 6.5 goles 53% · menos 47%  
-Hándicap malverz: −1.5 51% · −2.5 36%  
+📊 **Escenarios** (Poisson por jugador, 103.580 partidos)  
+Goles esperados: marto1505 2.27 · Noltzer 3.81  
+Ganador: marto1505 16% · empate 15% · Noltzer 70%  
+Total: más de 6.5 goles 41% · menos 59%  
+Hándicap Noltzer: −1.5 50% · −2.5 34%  
 🔎 **Claves**  
-• Forma: malverz ❌✅❌➖➖ | marto1505 ✅➖➖✅✅  
-• Partidos: malverz 445 | marto1505 386  
-• Liga: Serie A  
-• Unibet: 1 1.50 · X 4.70 · 2 3.95 (sin margen 59%/19%/22%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.50 (+5%) · Paf España 1.50 (+5%)  
+• Forma: marto1505 ➖➖✅✅➖ | Noltzer ✅✅❌✅❌  
+• Partidos: marto1505 387 | Noltzer 451  
+• Liga: World Cup B  
+• Unibet: 1 3.05 · X 5.50 · 2 1.60 (sin margen 29%/16%/55%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.60 (+11%) · Paf España 1.60 (+11%)  
 

@@ -103548,3 +103548,34 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2431347,2026-12-14T14:52:00Z,265115,Champions League B,llulle,hit,1.0,3.0
 2431348,2026-12-14T15:04:00Z,265115,Champions League B,hit,chevare,3.0,3.0
 2431796,2026-12-14T15:04:00Z,265115,Champions League B,Krkula,lzrn,3.0,4.0
+2431306,2026-12-14T15:18:00Z,265097,International A 2x6,trisedmice,Bosko,6.0,3.0
+2431307,2026-12-14T15:18:00Z,265097,International A 2x6,Piljar,aguuero,8.0,1.0
+2431308,2026-12-14T15:36:00Z,265097,International A 2x6,Bosko,Piljar,1.0,5.0
+2431780,2026-12-14T15:36:00Z,265097,International A 2x6,ivke,trisedmice,3.0,2.0
+2430532,2026-12-14T15:16:00Z,265137,Eredivisie,CIDCUDI,Shinobu,3.0,4.0
+2430863,2026-12-14T15:16:00Z,265137,Eredivisie,spirtes,astroboy,1.0,5.0
+2430534,2026-12-14T15:28:00Z,265137,Eredivisie,Shinobu,spirtes,1.0,1.0
+2430535,2026-12-14T15:28:00Z,265137,Eredivisie,Gazi,CIDCUDI,6.0,2.0
+2430976,2026-12-14T15:22:00Z,265081,Serie A,dani,Noltzer,1.0,3.0
+2430977,2026-12-14T15:22:00Z,265081,Serie A,malverz,SpeciAL,5.0,2.0
+2430978,2026-12-14T15:34:00Z,265081,Serie A,Noltzer,malverz,2.0,4.0
+2430979,2026-12-14T15:34:00Z,265081,Serie A,marto1505,dani,2.0,2.0
+2431822,2026-12-14T15:13:00Z,265130,Europa League,Lukapaja,pikalicaaa,0.0,4.0
+2431823,2026-12-14T15:25:00Z,265130,Europa League,Lukapaja,DEKSON,2.0,5.0
+2431115,2026-12-14T15:25:00Z,265130,Europa League,Firminho,pikalicaaa,1.0,3.0
+2431116,2026-12-14T15:37:00Z,265130,Europa League,DEKSON,Firminho,1.0,1.0
+2431824,2026-12-14T15:37:00Z,265130,Europa League,Sena,Lukapaja,4.0,4.0
+2431797,2026-12-14T15:16:00Z,265115,Champions League B,lzrn,hit,2.0,4.0
+2431351,2026-12-14T15:16:00Z,265115,Champions League B,chevare,llulle,2.0,4.0
+2431798,2026-12-14T15:28:00Z,265115,Champions League B,llulle,lzrn,2.0,5.0
+2431353,2026-12-14T15:28:00Z,265115,Champions League B,hit,Krkula,3.0,3.0
+2431354,2026-12-14T15:40:00Z,265115,Champions League B,llulle,Krkula,5.0,4.0
+2431799,2026-12-14T15:40:00Z,265115,Champions League B,chevare,lzrn,7.0,2.0
+2430606,2026-12-14T15:20:00Z,265098,Volta Premier League,Mapiston,Groma,2.0,6.0
+2430607,2026-12-14T15:20:00Z,265098,Volta Premier League,Kolesya,Stasyan,3.0,4.0
+2430608,2026-12-14T15:29:00Z,265098,Volta Premier League,Stasyan,Mapiston,2.0,1.0
+2430609,2026-12-14T15:29:00Z,265098,Volta Premier League,Groma,Sheva,1.0,2.0
+2430610,2026-12-14T15:38:00Z,265098,Volta Premier League,Sheva,Stasyan,2.0,2.0
+2430611,2026-12-14T15:38:00Z,265098,Volta Premier League,Mapiston,Kolesya,0.0,3.0
+2430612,2026-12-14T15:47:00Z,265098,Volta Premier League,Kolesya,Sheva,5.0,4.0
+2430613,2026-12-14T15:47:00Z,265098,Volta Premier League,Stasyan,Groma,2.0,4.0
