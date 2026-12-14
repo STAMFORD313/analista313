@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 14/12/2026 02:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 14/12/2026 02:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Guadalajara Chivas vs Cruz Azul — 14/12 · 03:07
 
