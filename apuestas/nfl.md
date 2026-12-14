@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 14/12/2026 00:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 14/12/2026 01:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Green Bay Packers vs Buffalo Bills — 14/12 · 02:20
 

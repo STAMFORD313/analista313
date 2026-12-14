@@ -2057,5 +2057,132 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-13,Philadelphia Eagles vs Indianapolis Colts,nfl,2,0.2114,1,2,0.4555,4.51,-0.048,0,,Gana Indianapolis Colts + Menos de 42.5 puntos,11
 2026-12-13,Washington Commanders vs Houston Texans,nfl,2,0.2165,0,1,0.46,4.39,-0.049,0,,Gana Washington Commanders + Más de 44.5 puntos,10
 2026-12-13,Carolina Panthers vs New Orleans Saints,nfl,2,0.1631,0,0,0.4075,5.87,-0.043,0,,Gana New Orleans Saints + Menos de 45.5 puntos,0
-2026-12-13,New York Jets vs Denver Broncos,nfl,2,0.22,0,1,0.464,4.32,-0.05,0,,Gana New York Jets + Más de 42.5 puntos,01
+2026-12-13,New York Jets vs Denver Broncos,nfl,2,0.22,0,1,0.464,4.32,-0.05,0,,Gana New York Jets + Más de 42.5 puntos,1
 2026-12-13,Baltimore Ravens vs Tampa Bay Buccaneers,nfl,2,0.2315,0,1,0.4745,4.09,-0.053,0,,Gana Tampa Bay Buccaneers + Menos de 43.5 puntos,10
+2026-12-13,Kocaelispor vs Genclerbirligi,corta,3,0.4752,0,2,0.7667,,,0,,Menos de 4.5 tiros a puerta de Genclerbirligi + Menos de 2.5 goles + Más de 26.5 faltas,101
+2026-12-13,Kocaelispor vs Genclerbirligi,larga,5,0.2158,0,4,0.7321,,,0,,Menos de 4.5 tiros a puerta de Genclerbirligi + Menos de 2.5 goles + Más de 26.5 faltas + Menos de 4.5 córners de Genclerbirligi + Menos de 2.5 tarjetas de Kocaelispor,10111
+2026-12-13,Kocaelispor vs Genclerbirligi,valor,2,0.5137,0,1,0.7186,2.63,0.35,1,-1.0,Menos de 2.5 goles + Menos de 4.5 córners de Genclerbirligi,1
+2026-12-13,PSV Eindhoven vs Telstar,corta,3,0.6352,1,3,0.8517,,,0,,Menos de 11.5 faltas de Telstar + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 5.5 córners de PSV Eindhoven,111
+2026-12-13,PSV Eindhoven vs Telstar,larga,5,0.356,1,5,0.802,,,0,,Menos de 11.5 faltas de Telstar + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 5.5 córners de PSV Eindhoven + Menos de 2.5 tarjetas de Telstar + Más de 2.5 goles,11111
+2026-12-13,PSV Eindhoven vs Telstar,valor,2,0.5407,1,2,0.7388,1.36,-0.266,0,,Más de 5.5 córners de PSV Eindhoven + Más de 2.5 goles,11
+2026-12-13,Lazio vs Roma,corta,3,0.3107,1,3,0.6535,,,0,,Menos de 5.5 córners de Lazio + Menos de 5.5 tiros a puerta de Lazio + Más de 11.5 faltas de Roma,111
+2026-12-13,Lazio vs Roma,larga,4,0.1736,0,3,0.6423,,,0,,Menos de 5.5 córners de Lazio + Menos de 5.5 tiros a puerta de Lazio + Más de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Roma,1110
+2026-12-13,Lazio vs Roma,valor,2,0.415,0,1,0.6378,3.73,0.55,1,-1.0,Menos de 5.5 córners de Lazio + Menos de 2.5 tarjetas de Roma,10
+2026-12-13,Anderlecht vs Charleroi,corta,3,0.3452,1,3,0.6834,,,0,,Menos de 2.5 tarjetas de Anderlecht + Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi,111
+2026-12-13,Anderlecht vs Charleroi,larga,4,0.2184,1,4,0.6649,,,0,,Menos de 2.5 tarjetas de Anderlecht + Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi + Menos de 11.5 faltas de Anderlecht,1111
+2026-12-13,Anderlecht vs Charleroi,valor,2,0.4568,1,2,0.6512,2.07,-0.055,0,,Menos de 4.5 tiros a puerta de Charleroi + Menos de 4.5 córners de Charleroi,11
+2026-12-13,Bochum vs Heidenheim,corta,3,0.2865,0,2,0.6555,,,0,,Menos de 2.5 tarjetas de Bochum + Menos de 11.5 faltas de Heidenheim + Menos de 5.5 córners de Heidenheim,110
+2026-12-13,Bochum vs Heidenheim,larga,5,0.1219,0,4,0.6197,,,0,,Menos de 2.5 tarjetas de Bochum + Menos de 11.5 faltas de Heidenheim + Menos de 5.5 córners de Heidenheim + Más de 2.5 goles + Más de 5.5 tiros a puerta de Bochum,11011
+2026-12-13,Bochum vs Heidenheim,valor,2,0.3601,0,1,0.5984,2.16,-0.222,0,,Menos de 5.5 córners de Heidenheim + Más de 2.5 goles,1
+2026-12-13,Greuther Furth vs Wolfsburg,corta,3,0.3906,1,3,0.7249,,,0,,Menos de 2.5 tarjetas de Greuther Furth + Menos de 5.5 tiros a puerta de Greuther Furth + Menos de 11.5 faltas de Greuther Furth,111
+2026-12-13,Greuther Furth vs Wolfsburg,larga,4,0.2107,0,3,0.6951,,,0,,Menos de 2.5 tarjetas de Greuther Furth + Menos de 5.5 tiros a puerta de Greuther Furth + Menos de 11.5 faltas de Greuther Furth + Más de 2.5 goles,1110
+2026-12-13,Osnabruck vs St Pauli,corta,3,0.2869,0,1,0.6475,,,0,,Menos de 2.5 tarjetas de Osnabruck + Menos de 5.5 tiros a puerta de Osnabruck + Menos de 5.5 córners de Osnabruck,10
+2026-12-13,Osnabruck vs St Pauli,larga,4,0.1759,0,2,0.6323,,,0,,Menos de 2.5 tarjetas de Osnabruck + Menos de 5.5 tiros a puerta de Osnabruck + Menos de 5.5 córners de Osnabruck + Menos de 11.5 faltas de Osnabruck,101
+2026-12-13,Ath Madrid vs Valencia,corta,3,0.549,0,2,0.8177,,,0,,Menos de 4.5 tiros a puerta de Valencia + Menos de 4.5 córners de Valencia + Menos de 25.5 faltas,110
+2026-12-13,Ath Madrid vs Valencia,larga,5,0.2091,0,3,0.7362,,,0,,Menos de 4.5 tiros a puerta de Valencia + Menos de 4.5 córners de Valencia + Menos de 25.5 faltas + Menos de 2.5 tarjetas de Ath Madrid + Más de 2.5 goles,11001
+2026-12-13,Ath Madrid vs Valencia,valor,2,0.5392,0,1,0.7356,1.72,-0.071,0,,Menos de 4.5 córners de Valencia + Menos de 2.5 tarjetas de Ath Madrid,10
+2026-12-13,Goztep vs Konyaspor,corta,3,0.4531,1,3,0.7615,,,0,,Menos de 13.5 faltas de Konyaspor + Menos de 4.5 tiros a puerta de Konyaspor + Menos de 4.5 córners de Konyaspor,111
+2026-12-13,Goztep vs Konyaspor,larga,4,0.2823,1,4,0.7216,,,0,,Menos de 13.5 faltas de Konyaspor + Menos de 4.5 tiros a puerta de Konyaspor + Menos de 4.5 córners de Konyaspor + Menos de 2.5 tarjetas de Goztep,1111
+2026-12-13,Groningen vs Feyenoord,corta,3,0.4149,0,1,0.7285,,,0,,Menos de 2.5 tarjetas de Feyenoord + Menos de 11.5 faltas de Feyenoord + Menos de 5.5 córners de Groningen,1
+2026-12-13,Groningen vs Feyenoord,larga,5,0.1603,0,2,0.6891,,,0,,Menos de 2.5 tarjetas de Feyenoord + Menos de 11.5 faltas de Feyenoord + Menos de 5.5 córners de Groningen + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Groningen,110
+2026-12-13,Groningen vs Feyenoord,valor,2,0.5249,0,1,0.7204,1.72,-0.099,0,,Menos de 2.5 tarjetas de Feyenoord + Menos de 5.5 córners de Groningen,1
+2026-12-13,Willem II vs Den Haag,corta,3,0.3612,0,2,0.7066,,,0,,Menos de 2.5 tarjetas de Den Haag + Menos de 11.5 faltas de Den Haag + Menos de 5.5 tiros a puerta de Den Haag,101
+2026-12-13,Willem II vs Den Haag,larga,4,0.2003,0,3,0.6693,,,0,,Menos de 2.5 tarjetas de Den Haag + Menos de 11.5 faltas de Den Haag + Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 córners,1011
+2026-12-13,Willem II vs Den Haag,valor,2,0.3669,1,2,0.5992,2.48,-0.088,0,,Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 córners,11
+2026-12-13,Arsenal vs Bournemouth,corta,3,0.4593,0,2,0.7595,1.99,-0.086,0,,Menos de 4.5 tiros a puerta de Bournemouth + Menos de 2.5 tarjetas de Arsenal + Menos de 4.5 córners de Bournemouth,110
+2026-12-13,Arsenal vs Bournemouth,larga,5,0.1808,0,3,0.7172,,,0,,Menos de 4.5 tiros a puerta de Bournemouth + Menos de 2.5 tarjetas de Arsenal + Menos de 4.5 córners de Bournemouth + Más de 12.5 faltas de Bournemouth + Más de 2.5 goles,11001
+2026-12-13,Arsenal vs Bournemouth,valor,2,0.4471,0,1,0.6685,2.42,0.08,1,-1.0,Menos de 4.5 córners de Bournemouth + Más de 2.5 goles,1
+2026-12-13,Brighton vs Everton,corta,3,0.4486,1,3,0.7622,,,0,,Menos de 12.5 faltas de Everton + Menos de 4.5 tiros a puerta de Everton + Menos de 2.5 tarjetas de Brighton,111
+2026-12-13,Brighton vs Everton,larga,5,0.1894,0,3,0.7042,,,0,,Menos de 12.5 faltas de Everton + Menos de 4.5 tiros a puerta de Everton + Menos de 2.5 tarjetas de Brighton + Menos de 4.5 córners de Everton + Menos de 2.5 goles,11100
+2026-12-13,Brighton vs Everton,valor,2,0.5009,0,1,0.6842,2.64,0.321,1,-1.0,Menos de 4.5 tiros a puerta de Everton + Menos de 2.5 goles,10
+2026-12-13,Sunderland vs Nott'm Forest,corta,3,0.4002,0,2,0.718,2.35,-0.06,0,,Menos de 5.5 tiros a puerta de Sunderland + Menos de 5.5 córners de Sunderland + Menos de 2.5 goles,110
+2026-12-13,Sunderland vs Nott'm Forest,larga,5,0.1316,0,4,0.669,,,0,,Menos de 5.5 tiros a puerta de Sunderland + Menos de 5.5 córners de Sunderland + Menos de 2.5 goles + Menos de 2.5 tarjetas de Sunderland + Más de 23.5 faltas,11011
+2026-12-13,Sunderland vs Nott'm Forest,valor,2,0.5688,0,1,0.7352,1.73,-0.015,0,,Menos de 5.5 tiros a puerta de Sunderland + Menos de 2.5 goles,10
+2026-12-13,Lincoln vs Norwich,corta,3,0.3167,1,3,0.6684,,,0,,Menos de 2.5 tarjetas de Norwich + Más de 3.5 tiros a puerta de Norwich + Menos de 5.5 córners de Lincoln,111
+2026-12-13,Lincoln vs Norwich,larga,5,0.1413,1,5,0.6371,,,0,,Menos de 2.5 tarjetas de Norwich + Más de 3.5 tiros a puerta de Norwich + Menos de 5.5 córners de Lincoln + Menos de 11.5 faltas de Norwich + Más de 2.5 goles,11111
+2026-12-13,Lincoln vs Norwich,valor,2,0.433,1,2,0.6208,2.2,-0.049,0,,Más de 3.5 tiros a puerta de Norwich + Más de 2.5 goles,11
+2026-12-13,Lorient vs Lille,corta,3,0.4234,0,1,0.7472,,,0,,Menos de 5.5 tiros a puerta de Lorient + Menos de 2.5 tarjetas de Lorient + Menos de 5.5 córners de Lorient,10
+2026-12-13,Lorient vs Lille,larga,4,0.2834,0,1,0.7214,,,0,,Menos de 5.5 tiros a puerta de Lorient + Menos de 2.5 tarjetas de Lorient + Menos de 5.5 córners de Lorient + Menos de 12.5 faltas de Lorient,100
+2026-12-13,Inter vs Torino,corta,3,0.4898,0,1,0.7877,1.7,-0.167,0,,Menos de 4.5 tiros a puerta de Torino + Menos de 4.5 córners de Torino + Menos de 2.5 tarjetas de Torino,1
+2026-12-13,Inter vs Torino,larga,5,0.2066,0,2,0.7275,,,0,,Menos de 4.5 tiros a puerta de Torino + Menos de 4.5 córners de Torino + Menos de 2.5 tarjetas de Torino + Menos de 11.5 faltas de Torino + Más de 2.5 goles,101
+2026-12-13,Inter vs Torino,valor,2,0.7007,0,0,0.8268,1.43,-0.0,0,,Menos de 4.5 tiros a puerta de Torino + Menos de 4.5 córners de Torino,0
+2026-12-13,Cremonese vs Carrarese,corta,3,0.4199,1,3,0.7376,,,0,,Menos de 26.5 faltas + Menos de 4.5 tiros a puerta de Carrarese + Menos de 2.5 tarjetas de Cremonese,111
+2026-12-13,Cremonese vs Carrarese,larga,5,0.1595,0,4,0.6731,,,0,,Menos de 26.5 faltas + Menos de 4.5 tiros a puerta de Carrarese + Menos de 2.5 tarjetas de Cremonese + Menos de 2.5 goles + Menos de 4.5 córners de Carrarese,11101
+2026-12-13,Cremonese vs Carrarese,valor,2,0.3291,0,1,0.5764,2.66,-0.124,0,,Menos de 2.5 goles + Menos de 4.5 córners de Carrarese,1
+2026-12-13,Sudtirol vs Verona,corta,3,0.5161,1,3,0.7979,,,0,,Menos de 5.5 tiros a puerta de Sudtirol + Menos de 13.5 faltas de Sudtirol + Menos de 5.5 córners de Sudtirol,111
+2026-12-13,Sudtirol vs Verona,larga,5,0.2179,1,5,0.7259,,,0,,Menos de 5.5 tiros a puerta de Sudtirol + Menos de 13.5 faltas de Sudtirol + Menos de 5.5 córners de Sudtirol + Menos de 2.5 tarjetas de Verona + Menos de 2.5 goles,11111
+2026-12-13,Virtus Entella vs Arezzo,corta,3,0.4849,0,1,0.7732,,,0,,Más de 26.5 faltas + Menos de 4.5 tiros a puerta de Arezzo + Menos de 4.5 córners de Arezzo,100
+2026-12-13,Virtus Entella vs Arezzo,larga,5,0.1588,0,2,0.6883,,,0,,Más de 26.5 faltas + Menos de 4.5 tiros a puerta de Arezzo + Menos de 4.5 córners de Arezzo + Menos de 2.5 tarjetas de Virtus Entella + Menos de 2.5 goles,10001
+2026-12-13,Mainz vs Freiburg,corta,3,0.3882,0,2,0.7202,,,0,,Menos de 6.5 tiros a puerta de Mainz + Menos de 2.5 tarjetas de Mainz + Menos de 6.5 córners de Mainz,101
+2026-12-13,Mainz vs Freiburg,larga,4,0.2548,0,3,0.7035,,,0,,Menos de 6.5 tiros a puerta de Mainz + Menos de 2.5 tarjetas de Mainz + Menos de 6.5 córners de Mainz + Menos de 10.5 faltas de Freiburg,1011
+2026-12-13,Mainz vs Freiburg,valor,2,0.4961,0,1,0.7067,1.79,-0.11,0,,Menos de 2.5 tarjetas de Mainz + Menos de 6.5 córners de Mainz,1
+2026-12-13,Club Brugge vs Westerlo,corta,3,0.5638,0,2,0.816,,,0,,Menos de 11.5 faltas de Club Brugge + Menos de 2.5 tarjetas de Club Brugge + Más de 5.5 tiros a puerta de Club Brugge,110
+2026-12-13,Club Brugge vs Westerlo,larga,5,0.3256,0,4,0.7803,,,0,,Menos de 11.5 faltas de Club Brugge + Menos de 2.5 tarjetas de Club Brugge + Más de 5.5 tiros a puerta de Club Brugge + Menos de 4.5 córners de Westerlo + Más de 2.5 goles,11011
+2026-12-13,Atromitos vs Olympiakos,corta,3,0.4093,0,2,0.7479,,,0,,Menos de 4.5 tiros a puerta de Atromitos + Menos de 4.5 córners de Atromitos + Menos de 15.5 faltas de Atromitos,101
+2026-12-13,Atromitos vs Olympiakos,larga,5,0.1581,0,3,0.6787,,,0,,Menos de 4.5 tiros a puerta de Atromitos + Menos de 4.5 córners de Atromitos + Menos de 15.5 faltas de Atromitos + Menos de 5.5 tarjetas + Menos de 2.5 goles,10110
+2026-12-13,La Coruna vs Ath Bilbao,corta,3,0.2996,1,3,0.6631,,,0,,Menos de 2.5 tarjetas de La Coruna + Menos de 5.5 tiros a puerta de La Coruna + Menos de 25.5 faltas,111
+2026-12-13,La Coruna vs Ath Bilbao,larga,4,0.1983,1,4,0.6513,,,0,,Menos de 2.5 tarjetas de La Coruna + Menos de 5.5 tiros a puerta de La Coruna + Menos de 25.5 faltas + Menos de 5.5 córners de La Coruna,1111
+2026-12-13,Granada vs Girona,corta,3,0.3156,0,2,0.6646,,,0,,Menos de 5.5 córners de Granada + Menos de 5.5 tiros a puerta de Granada + Menos de 6.5 tarjetas,11
+2026-12-13,Granada vs Girona,larga,4,0.1652,0,3,0.6417,,,0,,Menos de 5.5 córners de Granada + Menos de 5.5 tiros a puerta de Granada + Menos de 6.5 tarjetas + Más de 27.5 faltas,111
+2026-12-13,Casa Pia vs Nacional,corta,2,0.4601,1,2,0.6397,,,0,,Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Casa Pia,11
+2026-12-13,Casa Pia vs Nacional,larga,4,0.1468,0,2,0.6146,,,0,,Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Casa Pia + Menos de 4.5 córners de Nacional + Menos de 5.5 tarjetas,1100
+2026-12-13,Casa Pia vs Nacional,valor,2,0.3885,0,1,0.6264,2.87,0.115,1,-1.0,Menos de 2.5 goles + Menos de 4.5 córners de Nacional,10
+2026-12-13,Moreirense vs Famalicao,corta,3,0.3998,1,3,0.715,,,0,,Menos de 4.5 tiros a puerta de Moreirense + Más de 26.5 faltas + Menos de 5.5 córners de Moreirense,111
+2026-12-13,Moreirense vs Famalicao,larga,4,0.2225,0,3,0.6891,,,0,,Menos de 4.5 tiros a puerta de Moreirense + Más de 26.5 faltas + Menos de 5.5 córners de Moreirense + Menos de 5.5 tarjetas,1110
+2026-12-13,AZ Alkmaar vs Nijmegen,corta,3,0.3232,0,1,0.684,,,0,,Menos de 5.5 tiros a puerta de Nijmegen + Menos de 2.5 tarjetas de Nijmegen + Menos de 4.5 córners de Nijmegen,100
+2026-12-13,AZ Alkmaar vs Nijmegen,larga,5,0.0913,0,2,0.6416,,,0,,Menos de 5.5 tiros a puerta de Nijmegen + Menos de 2.5 tarjetas de Nijmegen + Menos de 4.5 córners de Nijmegen + Más de 2.5 goles + Más de 21.5 faltas,10001
+2026-12-13,AZ Alkmaar vs Nijmegen,valor,2,0.3619,0,0,0.5993,2.0,-0.277,0,,Menos de 4.5 córners de Nijmegen + Más de 2.5 goles,0
+2026-12-13,Fenerbahce vs Trabzonspor,corta,3,0.3548,0,2,0.7046,,,0,,Menos de 13.5 faltas de Trabzonspor + Menos de 4.5 córners de Trabzonspor + Menos de 2.5 tarjetas de Fenerbahce,101
+2026-12-13,Fenerbahce vs Trabzonspor,larga,5,0.1803,0,4,0.6799,,,0,,Menos de 13.5 faltas de Trabzonspor + Menos de 4.5 córners de Trabzonspor + Menos de 2.5 tarjetas de Fenerbahce + Más de 2.5 goles + Más de 5.5 tiros a puerta de Fenerbahce,10111
+2026-12-13,Fenerbahce vs Trabzonspor,valor,2,0.4486,0,1,0.668,2.09,-0.064,0,,Menos de 4.5 córners de Trabzonspor + Más de 2.5 goles,1
+2026-12-13,Avellino vs Empoli,corta,3,0.4369,0,2,0.7469,,,0,,Menos de 4.5 tiros a puerta de Empoli + Menos de 13.5 faltas de Avellino + Menos de 2.5 tarjetas de Avellino,11
+2026-12-13,Avellino vs Empoli,larga,5,0.1521,0,3,0.6882,,,0,,Menos de 4.5 tiros a puerta de Empoli + Menos de 13.5 faltas de Avellino + Menos de 2.5 tarjetas de Avellino + Menos de 4.5 córners de Empoli + Más de 2.5 goles,1101
+2026-12-13,Avellino vs Empoli,valor,2,0.3606,0,1,0.6001,2.63,-0.051,0,,Menos de 4.5 córners de Empoli + Más de 2.5 goles,1
+2026-12-13,Hoffenheim vs Bayern Munich,corta,3,0.5676,0,2,0.8155,,,0,,Menos de 6.5 tiros a puerta de Hoffenheim + Menos de 2.5 tarjetas de Bayern Munich + Menos de 10.5 faltas de Bayern Munich,11
+2026-12-13,Hoffenheim vs Bayern Munich,larga,5,0.3437,0,4,0.7985,,,0,,Menos de 6.5 tiros a puerta de Hoffenheim + Menos de 2.5 tarjetas de Bayern Munich + Menos de 10.5 faltas de Bayern Munich + Menos de 6.5 córners de Hoffenheim + Más de 2.5 goles,1111
+2026-12-13,Hoffenheim vs Bayern Munich,valor,2,0.6037,1,2,0.7781,1.52,-0.08,0,,Menos de 2.5 tarjetas de Bayern Munich + Más de 2.5 goles,11
+2026-12-13,Coventry vs Aston Villa,corta,3,0.3818,1,3,0.7233,,,0,,Menos de 12.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Coventry + Menos de 5.5 córners de Coventry,111
+2026-12-13,Coventry vs Aston Villa,larga,5,0.1436,1,5,0.6876,,,0,,Menos de 12.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Coventry + Menos de 5.5 córners de Coventry + Menos de 5.5 tiros a puerta de Coventry + Más de 2.5 goles,11111
+2026-12-13,Coventry vs Aston Villa,valor,2,0.4385,1,2,0.6682,2.21,-0.033,0,,Menos de 2.5 tarjetas de Coventry + Más de 2.5 goles,11
+2026-12-13,AEK vs Volos NFC,corta,3,0.4961,1,3,0.7905,,,0,,Menos de 4.5 córners de Volos NFC + Más de 4.5 tiros a puerta de AEK + Menos de 2.5 tarjetas de AEK,111
+2026-12-13,AEK vs Volos NFC,larga,5,0.1996,0,4,0.7081,,,0,,Menos de 4.5 córners de Volos NFC + Más de 4.5 tiros a puerta de AEK + Menos de 2.5 tarjetas de AEK + Más de 2.5 goles + Menos de 15.5 faltas de AEK,11110
+2026-12-13,Parma vs Fiorentina,corta,3,0.4767,1,3,0.7709,1.98,-0.056,0,,Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina,111
+2026-12-13,Parma vs Fiorentina,larga,4,0.307,1,4,0.7475,,,0,,Menos de 5.5 córners de Parma + Menos de 5.5 tiros a puerta de Parma + Menos de 2.5 tarjetas de Fiorentina + Más de 22.5 faltas,1111
+2026-12-13,Parma vs Fiorentina,valor,2,0.5639,1,2,0.7495,1.77,-0.004,0,,Menos de 5.5 córners de Parma + Menos de 2.5 tarjetas de Fiorentina,11
+2026-12-13,PAOK vs Panathinaikos,larga,5,0.0911,0,1,0.5905,,,0,,Menos de 4.5 córners de Panathinaikos + Menos de 2.5 goles + Menos de 15.5 faltas de Panathinaikos + Menos de 5.5 tarjetas + Menos de 8.5 tiros a puerta,1
+2026-12-13,PAOK vs Panathinaikos,valor,2,0.3642,0,0,0.6061,2.96,0.076,1,-1.0,Menos de 4.5 córners de Panathinaikos + Menos de 2.5 goles,0
+2026-12-13,Sociedad vs Getafe,corta,3,0.4414,1,3,0.7494,,,0,,Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Más de 12.5 faltas de Getafe,111
+2026-12-13,Sociedad vs Getafe,larga,5,0.1867,0,4,0.7033,,,0,,Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Más de 12.5 faltas de Getafe + Menos de 2.5 tarjetas de Sociedad + Menos de 2.5 goles,11101
+2026-12-13,Sociedad vs Getafe,valor,3,0.4073,1,3,0.7253,3.38,0.376,1,2.38,Menos de 4.5 tiros a puerta de Getafe + Menos de 4.5 córners de Getafe + Menos de 2.5 goles,111
+2026-12-13,Cordoba vs Castellon,corta,3,0.2971,0,2,0.6473,,,0,,Menos de 3.5 tarjetas de Castellon + Menos de 13.5 faltas de Castellon + Menos de 5.5 tiros a puerta de Cordoba,110
+2026-12-13,Cordoba vs Castellon,larga,4,0.1888,0,2,0.6262,,,0,,Menos de 3.5 tarjetas de Castellon + Menos de 13.5 faltas de Castellon + Menos de 5.5 tiros a puerta de Cordoba + Menos de 5.5 córners de Cordoba,1100
+2026-12-13,Mallorca vs Burgos,corta,3,0.357,0,1,0.6877,,,0,,Menos de 4.5 córners de Burgos + Más de 13.5 faltas de Burgos + Menos de 3.5 tiros a puerta de Burgos,10
+2026-12-13,Mallorca vs Burgos,larga,5,0.1468,0,2,0.6655,,,0,,Menos de 4.5 córners de Burgos + Más de 13.5 faltas de Burgos + Menos de 3.5 tiros a puerta de Burgos + Menos de 6.5 tarjetas + Menos de 2.5 goles,1001
+2026-12-13,Mallorca vs Burgos,valor,2,0.4202,0,1,0.652,2.24,-0.059,0,,Menos de 4.5 córners de Burgos + Menos de 2.5 goles,1
+2026-12-13,Guimaraes vs Alverca,corta,2,0.4017,0,1,0.6326,,,0,,Menos de 4.5 córners de Alverca + Menos de 2.5 tarjetas de Guimaraes,10
+2026-12-13,Guimaraes vs Alverca,larga,3,0.2484,0,1,0.608,,,0,,Menos de 4.5 córners de Alverca + Menos de 2.5 tarjetas de Guimaraes + Menos de 3.5 tiros a puerta de Alverca,100
+2026-12-13,Gent vs St Truiden,corta,3,0.3471,0,2,0.6995,,,0,,Menos de 2.5 tarjetas de Gent + Menos de 11.5 faltas de Gent + Menos de 5.5 tiros a puerta de Gent,11
+2026-12-13,Gent vs St Truiden,larga,4,0.1699,0,3,0.6684,,,0,,Menos de 2.5 tarjetas de Gent + Menos de 11.5 faltas de Gent + Menos de 5.5 tiros a puerta de Gent + Más de 2.5 goles,111
+2026-12-13,Gent vs St Truiden,valor,2,0.3175,1,2,0.6088,2.45,-0.221,0,,Menos de 5.5 tiros a puerta de Gent + Más de 2.5 goles,11
+2026-12-13,Werder Bremen vs Leverkusen,corta,3,0.445,1,3,0.7497,,,0,,Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen + Menos de 6.5 tiros a puerta de Werder Bremen,111
+2026-12-13,Werder Bremen vs Leverkusen,larga,5,0.1948,1,5,0.7161,,,0,,Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen + Menos de 6.5 tiros a puerta de Werder Bremen + Menos de 10.5 faltas de Leverkusen + Más de 2.5 goles,11111
+2026-12-13,Werder Bremen vs Leverkusen,valor,2,0.6094,1,2,0.7784,1.57,-0.046,0,,Menos de 6.5 córners de Werder Bremen + Menos de 2.5 tarjetas de Leverkusen,11
+2026-12-13,Modena vs Catanzaro,corta,3,0.4164,0,0,0.7361,,,0,,Menos de 4.5 tiros a puerta de Catanzaro + Menos de 4.5 córners de Catanzaro + Menos de 2.5 tarjetas de Modena,0
+2026-12-13,Modena vs Catanzaro,larga,4,0.2359,0,0,0.6927,,,0,,Menos de 4.5 tiros a puerta de Catanzaro + Menos de 4.5 córners de Catanzaro + Menos de 2.5 tarjetas de Modena + Menos de 13.5 faltas de Catanzaro,0
+2026-12-13,Ajax vs Cambuur,corta,3,0.3971,1,3,0.7344,,,0,,Más de 5.5 tiros a puerta de Ajax + Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur,111
+2026-12-13,Ajax vs Cambuur,larga,5,0.1427,0,4,0.6873,,,0,,Más de 5.5 tiros a puerta de Ajax + Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur + Más de 2.5 goles + Más de 21.5 faltas,11110
+2026-12-13,Ajax vs Cambuur,valor,2,0.5002,1,2,0.7122,1.7,-0.149,0,,Menos de 4.5 córners de Cambuur + Menos de 2.5 tarjetas de Cambuur,11
+2026-12-13,Lyon vs Marseille,corta,3,0.3297,0,1,0.6885,2.95,-0.027,0,,Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon,100
+2026-12-13,Lyon vs Marseille,larga,5,0.099,0,2,0.6486,,,0,,Menos de 2.5 tarjetas de Lyon + Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon + Menos de 12.5 faltas de Marseille + Más de 2.5 goles,10001
+2026-12-13,Lyon vs Marseille,valor,2,0.4564,0,0,0.664,2.22,0.012,0,,Menos de 10.5 córners + Menos de 5.5 tiros a puerta de Lyon,0
+2026-12-13,Napoli vs Milan,corta,3,0.3547,0,1,0.6998,3.17,0.124,1,-1.0,Menos de 4.5 tiros a puerta de Milan + Menos de 2.5 tarjetas de Milan + Menos de 4.5 córners de Milan,10
+2026-12-13,Napoli vs Milan,larga,4,0.2483,0,2,0.6876,,,0,,Menos de 4.5 tiros a puerta de Milan + Menos de 2.5 tarjetas de Milan + Menos de 4.5 córners de Milan + Menos de 11.5 faltas de Milan,101
+2026-12-13,Napoli vs Milan,valor,2,0.5192,0,0,0.6998,2.23,0.161,1,-1.0,Menos de 4.5 tiros a puerta de Milan + Menos de 4.5 córners de Milan,0
+2026-12-13,Real Madrid vs Osasuna,corta,3,0.6955,0,2,0.8824,,,0,,Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna,11
+2026-12-13,Real Madrid vs Osasuna,larga,5,0.3078,0,4,0.7994,,,0,,Menos de 12.5 faltas de Real Madrid + Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles,1111
+2026-12-13,Real Madrid vs Osasuna,valor,2,0.7512,1,2,0.8593,1.28,-0.041,0,,Menos de 4.5 tiros a puerta de Osasuna + Menos de 4.5 córners de Osasuna,11
+2026-12-13,Valladolid vs Tenerife,corta,3,0.2899,1,3,0.6485,,,0,,Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife,111
+2026-12-13,Valladolid vs Tenerife,larga,4,0.1702,0,3,0.6255,,,0,,Menos de 4.5 córners de Tenerife + Menos de 6.5 tarjetas + Menos de 3.5 tiros a puerta de Tenerife + Menos de 14.5 faltas de Valladolid,1110
+2026-12-13,Porto vs Estrela,corta,3,0.4783,1,3,0.7783,,,0,,Más de 4.5 tiros a puerta de Porto + Menos de 4.5 córners de Estrela + Menos de 13.5 faltas de Estrela,111
+2026-12-13,Porto vs Estrela,larga,5,0.2112,0,4,0.7172,,,0,,Más de 4.5 tiros a puerta de Porto + Menos de 4.5 córners de Estrela + Menos de 13.5 faltas de Estrela + Menos de 2.5 tarjetas de Porto + Más de 2.5 goles,11101
+2026-12-13,Las Vegas Raiders vs Los Angeles Chargers,nfl,2,0.2078,0,1,0.452,4.58,-0.048,0,,Gana Los Angeles Chargers + Menos de 43.5 puntos,10

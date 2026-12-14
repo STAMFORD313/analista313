@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 14/12/2026 00:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Kholys vs kirman — 14/12 · 01:08
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana kirman** @ **2.23** (Unibet) · prob 53% vs casas 39% · ventaja +19%
-
-- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 102.778 partidos)  
-Goles esperados: Kholys 2.78 · kirman 3.37  
-Ganador: Kholys 31% · empate 16% · kirman 53%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap kirman: −1.5 35% · −2.5 21%  
-🔎 **Claves**  
-• Forma: Kholys ➖❌❌✅❌ | kirman ❌✅✅✅➖  
-• Partidos: Kholys 863 | kirman 1132  
-• Liga: World Cup A  
-• Unibet: 1 2.12 · X 4.35 · 2 2.23 (sin margen 41%/20%/39%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.23 (+19%) · Paf España 2.23 (+19%)  
-
-## Kholys vs KravaRK — 14/12 · 01:20
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Kholys** @ **2.30** (Unibet) · prob 51% vs casas 38% · ventaja +18%
-
-- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 102.778 partidos)  
-Goles esperados: Kholys 2.98 · KravaRK 2.62  
-Ganador: Kholys 51% · empate 17% · KravaRK 32%  
-Total: más de 5.5 goles 49% · menos 51%  
-Hándicap Kholys: −1.5 31% · −2.5 18%  
-🔎 **Claves**  
-• Forma: Kholys ➖❌❌✅❌ | KravaRK ➖❌❌❌➖  
-• Partidos: Kholys 863 | KravaRK 755  
-• Liga: World Cup A  
-• Unibet: 1 2.30 · X 2.95 · 2 2.63 (sin margen 38%/29%/33%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.30 (+18%) · Paf España 2.30 (+18%)  
+Actualizado 14/12/2026 01:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## zaha vs nicky — 14/12 · 01:24
 
@@ -76,4 +38,58 @@ Hándicap Kholys: −1.5 31% · −2.5 18%
 • Liga: Champions League A  
 • Unibet: 1 2.80 · X 3.05 · 2 2.14 (sin margen 31%/28%/41%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.14 (+15%) · Paf España 2.14 (+15%)  
+
+## Stenido vs zaha — 14/12 · 02:50
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana zaha** @ **1.29** (cuota justa (sin casa)) · prob 78% vs casas 78% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 102.801 partidos)  
+Goles esperados: Stenido 4.27 · zaha 6.70  
+Ganador: Stenido 14% · empate 8% · zaha 78%  
+Total: más de 10.5 goles 53% · menos 47%  
+Hándicap zaha: −1.5 60% · −2.5 48%  
+🔎 **Claves**  
+• Forma: Stenido ➖✅❌✅✅ | zaha ➖✅✅✅❌  
+• Partidos: Stenido 299 | zaha 578  
+• Liga: LaLiga 2x6  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## fantazer vs Senya — 14/12 · 02:58
+
+👀 candidata · 🎮⚽ FC 27 · Volta International A · **Gana fantazer** @ **1.33** (cuota justa (sin casa)) · prob 75% vs casas 75% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 102.801 partidos)  
+Goles esperados: fantazer 3.88 · Senya 2.15  
+Ganador: fantazer 75% · empate 12% · Senya 13%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap fantazer: −1.5 53% · −2.5 37%  
+🔎 **Claves**  
+• Forma: fantazer ✅✅✅✅✅ | Senya ❌✅❌✅❌  
+• Partidos: fantazer 2691 | Senya 2449  
+• Liga: Volta International A  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Kostolom89 vs fantazer — 14/12 · 03:16
+
+👀 candidata · 🎮⚽ FC 27 · Volta International A · **Gana fantazer** @ **1.26** (cuota justa (sin casa)) · prob 79% vs casas 79% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 102.801 partidos)  
+Goles esperados: Kostolom89 2.14 · fantazer 4.02  
+Ganador: Kostolom89 10% · empate 10% · fantazer 79%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap fantazer: −1.5 55% · −2.5 39%  
+🔎 **Claves**  
+• Forma: Kostolom89 ✅❌❌✅✅ | fantazer ✅✅✅✅✅  
+• Partidos: Kostolom89 1298 | fantazer 2691  
+• Liga: Volta International A  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
