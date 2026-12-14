@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 14/12/2026 13:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 14/12/2026 14:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Jacksonville Jaguars vs Pittsburgh Steelers — 15/12 · 02:15
 
