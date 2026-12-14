@@ -944,9 +944,6 @@
   "cbb|2026-12-17|Boise State Broncos|Utah Valley Wolverines",
   "cbb|2026-12-17|Utah Utes|Portland Pilots",
   "cbb|2026-12-17|Oregon Ducks|Southern Jaguars",
-  "fc|2417532",
-  "fc|2417533",
-  "fc|2417392",
   "fc|2417949",
   "fc|2417182",
   "fc|2417537",
@@ -1946,7 +1943,10 @@
   "fc|2429324",
   "fc|2428787",
   "fc|2429592",
-  "fc|2429730"
+  "fc|2429730",
+  "fc|2428796",
+  "fc|2428793",
+  "fc|2428794"
  ],
  "signals": [
   {
@@ -3742,54 +3742,6 @@
    "placed": false
   },
   {
-   "market": "H",
-   "pick": "Kavviro",
-   "odds": 1.13,
-   "book": "cuota justa (sin casa)",
-   "implied": 0.881,
-   "edge": 0.0,
-   "p": 0.881,
-   "key": "fc|2424654",
-   "match": "Kavviro vs ssstasonn",
-   "start": "2026-12-11T02:51:00+00:00",
-   "league": "🎮⚽ FC 27 · Champions League B",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Kavviro vs ssstasonn (Champions League B): goles esperados 4.37-1.33, 1X2 88%/8%/4%. Sin cuotas de casa.",
-   "captured": "2026-12-11T01:13",
-   "version": "94fe56b",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "7-3",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "Solya",
-   "odds": 1.23,
-   "book": "cuota justa (sin casa)",
-   "implied": 0.814,
-   "edge": 0.0,
-   "p": 0.814,
-   "key": "fc|2424052",
-   "match": "Solya vs URIST",
-   "start": "2026-12-11T02:26:00+00:00",
-   "league": "🎮⚽ FC 27 · LaLiga 2x6",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Solya vs URIST (LaLiga 2x6): goles esperados 5.99-3.39, 1X2 81%/9%/10%. Sin cuotas de casa.",
-   "captured": "2026-12-11T01:13",
-   "version": "94fe56b",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "4-6",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
    "key": "vp|2026-12-12|Oriente Petrolero|Real Oruro",
    "market": "H",
    "pick": "Oriente Petrolero",
@@ -3808,31 +3760,6 @@
    "bajas": "",
    "considered": true,
    "placed": false
-  },
-  {
-   "market": "A",
-   "pick": "OG",
-   "odds": 3.65,
-   "book": "Unibet",
-   "implied": 0.239,
-   "edge": 0.15,
-   "sin_stake": true,
-   "p": 0.315,
-   "key": "fc|2423599",
-   "match": "hotShot vs OG",
-   "start": "2026-12-11T02:28:00+00:00",
-   "league": "🎮⚽ FC 27 · Champions League A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle hotShot vs OG (Champions League A): goles esperados 2.64-2.43, 1X2 48%/21%/32%. Sin cuotas de casa.",
-   "captured": "2026-12-11T02:13",
-   "version": "28e123a",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "4-2",
-   "result": false,
-   "close_p": null,
-   "logged": true
   },
   {
    "key": "vp|2026-12-11|Mushuc Runa|Deportivo Cuenca",
@@ -41575,7 +41502,11 @@
    "version": "b99ec2f",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "0-4",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -41663,25 +41594,16 @@
    "start": "2026-12-14T02:26:00+00:00",
    "league": "🎮⚽ FC 27 · LaLiga 2x6",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 102.823 partidos)",
-    "Goles esperados: zaha 6.69 · nicky 4.02",
-    "Ganador: zaha 80% · empate 9% · nicky 12%",
-    "Total: más de 10.5 goles 50% · menos 50%",
-    "Hándicap zaha: −1.5 63% · −2.5 51%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: zaha ✅✅✅❌✅ | nicky ❌❌❌❌❌",
-    "• Partidos: zaha 579 | nicky 556",
-    "• Liga: LaLiga 2x6",
-    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
-   ],
    "context": "EA FC Esoccer Battle zaha vs nicky (LaLiga 2x6): goles esperados 6.69-4.02, 1X2 80%/9%/12%. Sin cuotas de casa.",
    "captured": "2026-12-14T00:50",
    "version": "ebc157d",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "8-6",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -41830,27 +41752,17 @@
    "start": "2026-12-14T02:28:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 102.881 partidos)",
-    "Goles esperados: Kholys 2.72 · kirman 3.41",
-    "Ganador: Kholys 28% · empate 18% · kirman 54%",
-    "Total: más de 6.5 goles 41% · menos 59%",
-    "Hándicap kirman: −1.5 37% · −2.5 23%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Kholys ❌✅❌❌❌ | kirman ✅❌✅❌✅",
-    "• Partidos: Kholys 871 | kirman 1141",
-    "• Liga: Champions League A",
-    "• Unibet: 1 2.33 · X 4.60 · 2 2.00 (sin margen 37%/19%/44%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.00 (+7%) · Paf España 2.00 (+7%)"
-   ],
    "context": "EA FC Esoccer Battle Kholys vs kirman (Champions League A): goles esperados 2.72-3.41, 1X2 28%/18%/54%. Sin cuotas de casa.",
    "captured": "2026-12-14T02:23",
    "version": "2a2d87c",
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "3-3",
+   "result": false,
+   "close_p": null,
+   "logged": true
   }
  ],
  "bank": {
@@ -46465,7 +46377,8 @@
   "nba|2026-12-14|San Antonio Spurs|LA Clippers",
   "nba|2026-12-14|Sacramento Kings|New Orleans Pelicans",
   "nba|2026-12-15|Orlando Magic|Philadelphia 76ers",
-  "nba|2026-12-15|Memphis Grizzlies|Golden State Warriors"
+  "nba|2026-12-15|Memphis Grizzlies|Golden State Warriors",
+  "nba|2026-12-15|Charlotte Hornets|Toronto Raptors"
  ],
  "radar_date": "2026-12-13",
  "sgp_res_sent": "2026-12-14T00:20:39.365545+00:00"

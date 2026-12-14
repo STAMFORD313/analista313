@@ -102880,3 +102880,26 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2428783,2026-12-14T02:04:00Z,265008,Champions League A,curuza,hrk,1.0,2.0
 2428784,2026-12-14T02:04:00Z,265008,Champions League A,KravaRK,kirman,1.0,4.0
 2429319,2026-12-14T01:50:00Z,265033,LaLiga 2x6,Stenido,zaha,3.0,4.0
+2429589,2026-12-14T02:12:00Z,265043,World Cup B,Duka,Lumix,1.0,2.0
+2429590,2026-12-14T02:12:00Z,265043,World Cup B,Taz,Maxa,0.0,2.0
+2429591,2026-12-14T02:24:00Z,265043,World Cup B,Lumix,Taz,4.0,0.0
+2429592,2026-12-14T02:24:00Z,265043,World Cup B,Hyper,Duka,2.0,2.0
+2429593,2026-12-14T02:36:00Z,265043,World Cup B,Taz,Hyper,4.0,3.0
+2429594,2026-12-14T02:36:00Z,265043,World Cup B,Maxa,Lumix,2.0,2.0
+2429727,2026-12-14T02:15:00Z,264998,Champions League B,Shadow,Dimi,3.0,6.0
+2429728,2026-12-14T02:15:00Z,264998,Champions League B,mixes,Joop,2.0,3.0
+2429729,2026-12-14T02:27:00Z,264998,Champions League B,Dimi,mixes,3.0,3.0
+2429730,2026-12-14T02:27:00Z,264998,Champions League B,Lunjo,Shadow,2.0,4.0
+2429732,2026-12-14T02:39:00Z,264998,Champions League B,Joop,Dimi,3.0,4.0
+2429275,2026-12-14T02:16:00Z,264987,Volta International A,Groma,Senya,1.0,2.0
+2429276,2026-12-14T02:16:00Z,264987,Volta International A,Kostolom89,fantazer,0.0,4.0
+2429277,2026-12-14T02:25:00Z,264987,Volta International A,Groma,fantazer,1.0,3.0
+2429278,2026-12-14T02:25:00Z,264987,Volta International A,Andrew,Senya,4.0,1.0
+2429279,2026-12-14T02:34:00Z,264987,Volta International A,fantazer,Andrew,5.0,0.0
+2429280,2026-12-14T02:34:00Z,264987,Volta International A,Kostolom89,Groma,2.0,4.0
+2428785,2026-12-14T02:16:00Z,265008,Champions League A,kirman,curuza,3.0,4.0
+2428786,2026-12-14T02:16:00Z,265008,Champions League A,hrk,Kholys,2.0,2.0
+2428787,2026-12-14T02:28:00Z,265008,Champions League A,Kholys,kirman,3.0,3.0
+2428788,2026-12-14T02:28:00Z,265008,Champions League A,curuza,KravaRK,5.0,2.0
+2429320,2026-12-14T02:08:00Z,265033,LaLiga 2x6,Stenido,nicky,4.0,10.0
+2429321,2026-12-14T02:26:00Z,265033,LaLiga 2x6,zaha,nicky,8.0,6.0
