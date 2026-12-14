@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 14/12/2026 09:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 14/12/2026 10:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kifisia vs OFI Crete — 14/12 · 18:00
 

@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 14/12/2026 09:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 14/12/2026 10:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Bomb1to vs LaikingDast — 14/12 · 09:55
+## mko1919 vs LaikingDast — 14/12 · 10:31
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Bomb1to** @ **2.60** (Unibet) · prob 43% vs casas 33% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana LaikingDast** @ **2.08** (Unibet) · prob 54% vs casas 42% · ventaja +13%
 
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +13% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 103.194 partidos)  
-Goles esperados: Bomb1to 3.18 · LaikingDast 3.02  
-Ganador: Bomb1to 43% · empate 19% · LaikingDast 38%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap Bomb1to: −1.5 29% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 103.222 partidos)  
+Goles esperados: mko1919 2.41 · LaikingDast 3.10  
+Ganador: mko1919 27% · empate 19% · LaikingDast 54%  
+Total: más de 5.5 goles 47% · menos 53%  
+Hándicap LaikingDast: −1.5 36% · −2.5 21%  
 🔎 **Claves**  
-• Forma: Bomb1to ✅➖✅➖✅ | LaikingDast ✅➖➖✅✅  
-• Partidos: Bomb1to 1874 | LaikingDast 716  
+• Forma: mko1919 ✅➖❌❌❌ | LaikingDast ➖✅✅➖❌  
+• Partidos: mko1919 1709 | LaikingDast 718  
 • Liga: Serie A  
-• Unibet: 1 2.60 · X 2.70 · 2 2.48 (sin margen 33%/32%/35%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.60 (+12%) · Paf España 2.60 (+12%)  
+• Unibet: 1 2.95 · X 3.00 · 2 2.08 (sin margen 29%/29%/42%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.08 (+13%) · Paf España 2.08 (+13%)  
 
-## Dov1n vs Lx7ss — 14/12 · 10:04
+## berg vs dirowe — 14/12 · 10:32
 
-👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Lx7ss** @ **2.20** (Unibet) · prob 50% vs casas 40% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Gana berg** @ **2.70** (Unibet) · prob 44% vs casas 32% · ventaja +19%
 
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 103.194 partidos)  
-Goles esperados: Dov1n 3.46 · Lx7ss 3.64  
-Ganador: Dov1n 33% · empate 17% · Lx7ss 50%  
-Total: más de 7.5 goles 42% · menos 58%  
-Hándicap Lx7ss: −1.5 31% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 103.222 partidos)  
+Goles esperados: berg 3.25 · dirowe 3.26  
+Ganador: berg 44% · empate 18% · dirowe 37%  
+Total: más de 6.5 goles 47% · menos 53%  
+Hándicap dirowe: −1.5 27% · −2.5 16%  
 🔎 **Claves**  
-• Forma: Dov1n ❌❌✅✅✅ | Lx7ss ❌✅✅❌❌  
-• Partidos: Dov1n 1522 | Lx7ss 1554  
-• Liga: Ligue 1  
-• Unibet: 1 2.04 · X 5.10 · 2 2.20 (sin margen 43%/17%/40%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.20 (+10%) · Paf España 2.20 (+10%)  
+• Forma: berg ✅❌➖❌✅ | dirowe ❌✅➖❌❌  
+• Partidos: berg 1526 | dirowe 1484  
+• Liga: EFL Championship  
+• Unibet: 1 2.70 · X 4.40 · 2 1.83 (sin margen 32%/20%/48%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.70 (+19%) · Paf España 2.70 (+19%)  
 
-## d1pseN vs Bomb1to — 14/12 · 10:07
+## RuBIX vs A1ose — 14/12 · 10:46
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Bomb1to** @ **2.40** (Unibet) · prob 46% vs casas 36% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana RuBIX** @ **2.43** (Unibet) · prob 47% vs casas 36% · ventaja +14%
 
-- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 103.194 partidos)  
-Goles esperados: d1pseN 2.53 · Bomb1to 2.81  
-Ganador: d1pseN 33% · empate 20% · Bomb1to 46%  
-Total: más de 5.5 goles 44% · menos 56%  
-Hándicap Bomb1to: −1.5 29% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 103.222 partidos)  
+Goles esperados: RuBIX 3.24 · A1ose 2.80  
+Ganador: RuBIX 47% · empate 19% · A1ose 34%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap RuBIX: −1.5 33% · −2.5 20%  
 🔎 **Claves**  
-• Forma: d1pseN ❌➖➖❌❌ | Bomb1to ✅➖✅➖✅  
-• Partidos: d1pseN 559 | Bomb1to 1874  
-• Liga: Serie A  
-• Unibet: 1 2.65 · X 2.75 · 2 2.40 (sin margen 33%/31%/36%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.40 (+11%) · Paf España 2.40 (+11%)  
+• Forma: RuBIX ❌✅❌✅➖ | A1ose ❌➖❌❌❌  
+• Partidos: RuBIX 844 | A1ose 1666  
+• Liga: Champions League AFC  
+• Unibet: 1 2.43 · X 3.65 · 2 2.15 (sin margen 36%/24%/40%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.43 (+14%) · Paf España 2.43 (+14%)  
 
