@@ -102924,3 +102924,20 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2428794,2026-12-14T03:04:00Z,265008,Champions League A,kirman,KravaRK,4.0,5.0
 2429322,2026-12-14T02:44:00Z,265033,LaLiga 2x6,zaha,Stenido,8.0,7.0
 2429323,2026-12-14T03:02:00Z,265033,LaLiga 2x6,nicky,Stenido,5.0,5.0
+2428795,2026-12-14T03:16:00Z,265008,Champions League A,curuza,kirman,0.0,3.0
+2428796,2026-12-14T03:16:00Z,265008,Champions League A,Kholys,hrk,1.0,3.0
+2428797,2026-12-14T03:28:00Z,265008,Champions League A,kirman,Kholys,3.0,3.0
+2428798,2026-12-14T03:28:00Z,265008,Champions League A,KravaRK,curuza,1.0,3.0
+2429324,2026-12-14T03:20:00Z,265033,LaLiga 2x6,nicky,zaha,1.0,4.0
+2429287,2026-12-14T03:20:00Z,264988,Volta BundesLiga,fantazer,Groma,3.0,2.0
+2429288,2026-12-14T03:20:00Z,264988,Volta BundesLiga,Senya,Andrew,2.0,2.0
+2429289,2026-12-14T03:29:00Z,264988,Volta BundesLiga,Andrew,fantazer,4.0,1.0
+2429290,2026-12-14T03:29:00Z,264988,Volta BundesLiga,Groma,Kostolom89,4.0,1.0
+2429291,2026-12-14T03:38:00Z,264988,Volta BundesLiga,Kostolom89,Andrew,0.0,4.0
+2429292,2026-12-14T03:38:00Z,264988,Volta BundesLiga,fantazer,Senya,1.0,2.0
+2429597,2026-12-14T03:20:00Z,265045,Champions League B,Duka,Maxa,3.0,4.0
+2429598,2026-12-14T03:20:00Z,265045,Champions League B,Hyper,Lumix,2.0,7.0
+2429599,2026-12-14T03:32:00Z,265045,Champions League B,Lumix,Duka,1.0,4.0
+2429600,2026-12-14T03:32:00Z,265045,Champions League B,Maxa,Taz,2.0,2.0
+2429737,2026-12-14T03:35:00Z,264999,Club World Cup,Dimi,Shadow,2.0,7.0
+2429738,2026-12-14T03:35:00Z,264999,Club World Cup,Joop,mixes,2.0,4.0
