@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 14/12/2026 16:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 14/12/2026 17:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## hit vs lzrn — 14/12 · 17:16
+## llulle vs hit — 14/12 · 18:02
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana hit** @ **2.06** (Unibet) · prob 63% vs casas 42% · ventaja +29%
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana hit** @ **1.92** (Unibet) · prob 56% vs casas 45% · ventaja +8%
 
-- ✅ Valor: ventaja +29% (mín. 16% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 103.580 partidos)  
-Goles esperados: hit 3.34 · lzrn 2.24  
-Ganador: hit 63% · empate 17% · lzrn 20%  
-Total: más de 5.5 goles 48% · menos 52%  
-Hándicap hit: −1.5 42% · −2.5 27%  
+📊 **Escenarios** (Poisson por jugador, 103.608 partidos)  
+Goles esperados: llulle 2.02 · hit 2.78  
+Ganador: llulle 24% · empate 20% · hit 56%  
+Total: más de 4.5 goles 52% · menos 48%  
+Hándicap hit: −1.5 36% · −2.5 21%  
 🔎 **Claves**  
-• Forma: hit ➖✅➖✅➖ | lzrn ✅✅❌✅❌  
-• Partidos: hit 1079 | lzrn 1106  
-• Liga: Champions League B  
-• Unibet: 1 2.06 · X 3.20 · 2 2.80 (sin margen 42%/27%/31%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.06 (+29%) · Paf España 2.06 (+29%)  
+• Forma: llulle ❌✅❌✅✅ | hit ➖✅➖❌✅  
+• Partidos: llulle 1182 | hit 1081  
+• Liga: Super Lig  
+• Unibet: 1 2.70 · X 3.90 · 2 1.92 (sin margen 32%/22%/45%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.92 (+8%) · Paf España 1.92 (+8%)  
 
-## llulle vs chevare — 14/12 · 17:16
+## aguuero vs Piljar — 14/12 · 18:08
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana chevare** @ **1.85** (Unibet) · prob 58% vs casas 47% · ventaja +7%
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Piljar** @ **1.63** (Unibet) · prob 65% vs casas 54% · ventaja +7%
 
 - ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 103.580 partidos)  
-Goles esperados: llulle 2.49 · chevare 3.51  
-Ganador: llulle 25% · empate 18% · chevare 58%  
-Total: más de 6.5 goles 39% · menos 61%  
-Hándicap chevare: −1.5 42% · −2.5 27%  
+📊 **Escenarios** (Poisson por jugador, 103.608 partidos)  
+Goles esperados: aguuero 3.76 · Piljar 5.10  
+Ganador: aguuero 21% · empate 13% · Piljar 65%  
+Total: más de 8.5 goles 53% · menos 47%  
+Hándicap Piljar: −1.5 47% · −2.5 34%  
 🔎 **Claves**  
-• Forma: llulle ❌❌✅❌✅ | chevare ❌✅➖❌✅  
-• Partidos: llulle 1181 | chevare 1011  
-• Liga: Champions League B  
-• Unibet: 1 2.70 · X 4.20 · 2 1.85 (sin margen 32%/21%/47%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.85 (+7%) · Paf España 1.85 (+7%)  
+• Forma: aguuero ✅✅❌❌✅ | Piljar ✅➖✅✅✅  
+• Partidos: aguuero 354 | Piljar 883  
+• Liga: Champions League B 2x6  
+• Unibet: 1 3.05 · X 5.20 · 2 1.63 (sin margen 29%/17%/54%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.63 (+7%) · Paf España 1.63 (+7%)  
 
-## marto1505 vs Noltzer — 14/12 · 17:20
+## Krkula vs lzrn — 14/12 · 18:14
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Noltzer** @ **1.60** (Unibet) · prob 70% vs casas 55% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Krkula** @ **1.80** (Unibet) · prob 66% vs casas 49% · ventaja +18%
 
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 103.580 partidos)  
-Goles esperados: marto1505 2.27 · Noltzer 3.81  
-Ganador: marto1505 16% · empate 15% · Noltzer 70%  
-Total: más de 6.5 goles 41% · menos 59%  
-Hándicap Noltzer: −1.5 50% · −2.5 34%  
+📊 **Escenarios** (Poisson por jugador, 103.608 partidos)  
+Goles esperados: Krkula 4.44 · lzrn 2.89  
+Ganador: Krkula 66% · empate 14% · lzrn 20%  
+Total: más de 7.5 goles 45% · menos 55%  
+Hándicap Krkula: −1.5 50% · −2.5 36%  
 🔎 **Claves**  
-• Forma: marto1505 ➖➖✅✅➖ | Noltzer ✅✅❌✅❌  
-• Partidos: marto1505 387 | Noltzer 451  
-• Liga: World Cup B  
-• Unibet: 1 3.05 · X 5.50 · 2 1.60 (sin margen 29%/16%/55%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.60 (+11%) · Paf España 1.60 (+11%)  
+• Forma: Krkula ❌➖❌✅❌ | lzrn ✅❌✅❌✅  
+• Partidos: Krkula 1082 | lzrn 1107  
+• Liga: Super Lig  
+• Unibet: 1 1.80 · X 4.60 · 2 2.70 (sin margen 49%/19%/32%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.80 (+18%) · Paf España 1.80 (+18%)  
 
