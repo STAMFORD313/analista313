@@ -5901,7 +5901,9 @@
     "away": "Al Ahly",
     "txt": "Gana Al Ahly",
     "odds": 1.56,
-    "p": 0.6765
+    "p": 0.6765,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "src": "espn:nba",
@@ -5921,9 +5923,9 @@
   "odds": 6.54,
   "p": 0.18077677216500002,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "ganada",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261211220319849358",
