@@ -1,25 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 14/12/2026 01:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 14/12/2026 02:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Hyper vs Lumix — 14/12 · 02:00
+## Shadow vs Lunjo — 14/12 · 02:27
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Hyper** @ **2.60** (Unibet) · prob 40% vs casas 34% · ventaja +5%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Empate** @ **5.75** (Unibet) · prob 19% vs casas 15% · ventaja +7%
 
-- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 102.823 partidos)  
-Goles esperados: Hyper 3.31 · Lumix 3.33  
-Ganador: Hyper 40% · empate 18% · Lumix 41%  
-Total: más de 6.5 goles 50% · menos 50%  
-Hándicap Lumix: −1.5 28% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 102.845 partidos)  
+Goles esperados: Shadow 3.05 · Lunjo 2.09  
+Ganador: Shadow 60% · empate 19% · Lunjo 21%  
+Total: más de 5.5 goles 41% · menos 59%  
+Hándicap Shadow: −1.5 40% · −2.5 24%  
 🔎 **Claves**  
-• Forma: Hyper ❌❌✅❌✅ | Lumix ❌✅➖❌❌  
-• Partidos: Hyper 1079 | Lumix 1598  
-• Liga: World Cup B  
-• Unibet: 1 2.60 · X 4.10 · 2 1.94 (sin margen 34%/21%/45%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.60 (+5%) · Paf España 2.60 (+5%)  
+• Forma: Shadow ❌✅✅✅✅ | Lunjo ❌❌✅✅❌  
+• Partidos: Shadow 272 | Lunjo 471  
+• Liga: Champions League B  
+• Unibet: 1 1.42 · X 5.75 · 2 3.60 (sin margen 61%/15%/24%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.75 (+7%) · Paf España 5.75 (+7%)  
 
 ## KravaRK vs Kholys — 14/12 · 02:40
 
@@ -40,6 +40,25 @@ Hándicap Kholys: −1.5 31% · −2.5 18%
 • Unibet: 1 2.80 · X 3.05 · 2 2.14 (sin margen 31%/28%/41%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.14 (+15%) · Paf España 2.14 (+15%)  
 
+## kirman vs hrk — 14/12 · 02:40
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana kirman** @ **3.20** (Unibet) · prob 46% vs casas 28% · ventaja +47%
+
+- ❌ Valor: ventaja +47% (mín. 20% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 102.845 partidos)  
+Goles esperados: kirman 2.86 · hrk 2.58  
+Ganador: kirman 46% · empate 20% · hrk 34%  
+Total: más de 5.5 goles 46% · menos 54%  
+Hándicap kirman: −1.5 29% · −2.5 16%  
+🔎 **Claves**  
+• Forma: kirman ❌✅✅❌✅ | hrk ❌❌❌✅❌  
+• Partidos: kirman 1139 | hrk 1294  
+• Liga: Champions League A  
+• Unibet: 1 3.20 · X 4.75 · 2 1.63 (sin margen 27%/19%/54%) · ventaja +47%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.20 (+47%) · Paf España 3.20 (+47%)  
+
 ## Stenido vs zaha — 14/12 · 02:50
 
 👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana zaha** @ **1.29** (cuota justa (sin casa)) · prob 78% vs casas 78% · ventaja +0%
@@ -57,6 +76,25 @@ Hándicap zaha: −1.5 60% · −2.5 48%
 • Partidos: Stenido 299 | zaha 578  
 • Liga: LaLiga 2x6  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Kholys vs curuza — 14/12 · 02:52
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Empate** @ **5.75** (Unibet) · prob 19% vs casas 15% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 102.845 partidos)  
+Goles esperados: Kholys 3.23 · curuza 3.09  
+Ganador: Kholys 45% · empate 19% · curuza 36%  
+Total: más de 6.5 goles 45% · menos 55%  
+Hándicap Kholys: −1.5 29% · −2.5 17%  
+🔎 **Claves**  
+• Forma: Kholys ✅✅❌✅❌ | curuza ❌✅❌✅❌  
+• Partidos: Kholys 869 | curuza 1294  
+• Liga: Champions League A  
+• Unibet: 1 1.95 · X 5.75 · 2 2.20 (sin margen 45%/15%/40%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.75 (+7%) · Paf España 5.75 (+7%)  
 
 ## fantazer vs Senya — 14/12 · 02:58
 

@@ -1,56 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 14/12/2026 01:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Green Bay Packers vs Buffalo Bills — 14/12 · 02:20
-
-👀 candidata · 🏈 NFL · **Más de 50.5 puntos** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **46.4** puntos · línea 50.5  
-Más 51% · Menos 49%  
-🔎 **Claves**  
-• Forma: Green Bay Packers ✅✅❌❌✅ | Buffalo Bills ✅✅✅✅❌  
-• H2H: 3 desde 2018: 1-2  
-• Bajas: Green Bay Packers: 2 fuera, 23 duda (Collin Oliver, Jacob Monk); Buffalo Bills: 1 fuera, 24 duda (Joshua Palmer)  
-🧩 Combinada: Gana Green Bay Packers + Más de 50.5 puntos → prob. 23%, cuota justa 4.42  
-🎯 No simulada (NFL): cuota DraftKings aprox. 4.19 (producto de piernas) · prob. 23% · ventaja -5%  
-
-## Green Bay Packers vs Buffalo Bills — 14/12 · 02:20
-
-👀 candidata · 🏈 NFL · **Green Bay Packers +2.5** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Green Bay Packers cubre +2.5 con prob. 49% (casas 49%)  
-🔎 **Claves**  
-• Forma: Green Bay Packers ✅✅❌❌✅ | Buffalo Bills ✅✅✅✅❌  
-• H2H: 3 desde 2018: 1-2  
-• Bajas: Green Bay Packers: 2 fuera, 23 duda (Collin Oliver, Jacob Monk); Buffalo Bills: 1 fuera, 24 duda (Joshua Palmer)  
-🧩 Combinada: Gana Green Bay Packers + Más de 50.5 puntos → prob. 23%, cuota justa 4.42  
-🎯 No simulada (NFL): cuota DraftKings aprox. 4.19 (producto de piernas) · prob. 23% · ventaja -5%  
-
-## Green Bay Packers vs Buffalo Bills — 14/12 · 02:20
-
-👀 candidata · 🏈 NFL · **Gana Green Bay Packers** @ **2.24** (DraftKings) · prob 43% vs casas 43% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 3.331 partidos y bajas)  
-Gana Green Bay Packers 36% · Gana Buffalo Bills 64%  
-Casas: Green Bay Packers 43% · Buffalo Bills 57%  
-Hándicap BUF -2.5 · Total puntos 50.5  
-🔎 **Claves**  
-• Forma: Green Bay Packers ✅✅❌❌✅ | Buffalo Bills ✅✅✅✅❌  
-• H2H: 3 desde 2018: 1-2  
-• Bajas: Green Bay Packers: 2 fuera, 23 duda (Collin Oliver, Jacob Monk); Buffalo Bills: 1 fuera, 24 duda (Joshua Palmer)  
-• Favorito de las casas: Buffalo Bills @ 1.69  
-🧩 Combinada: Gana Green Bay Packers + Más de 50.5 puntos → prob. 23%, cuota justa 4.42  
-🎯 No simulada (NFL): cuota DraftKings aprox. 4.19 (producto de piernas) · prob. 23% · ventaja -5%  
+Actualizado 14/12/2026 02:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Jacksonville Jaguars vs Pittsburgh Steelers — 15/12 · 02:15
 
