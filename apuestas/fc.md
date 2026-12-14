@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 14/12/2026 19:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 14/12/2026 19:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## marto1505 vs Noltzer — 14/12 · 19:40
+## lzrn vs chevare — 14/12 · 20:10
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Noltzer** @ **1.53** (Unibet) · prob 69% vs casas 58% · ventaja +5%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana chevare** @ **1.73** (Unibet) · prob 64% vs casas 50% · ventaja +10%
 
-- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 103.716 partidos)  
-Goles esperados: marto1505 2.26 · Noltzer 3.80  
-Ganador: marto1505 16% · empate 15% · Noltzer 69%  
-Total: más de 6.5 goles 40% · menos 60%  
-Hándicap Noltzer: −1.5 50% · −2.5 34%  
+📊 **Escenarios** (Poisson por jugador, 103.734 partidos)  
+Goles esperados: lzrn 2.84 · chevare 4.07  
+Ganador: lzrn 21% · empate 15% · chevare 64%  
+Total: más de 6.5 goles 54% · menos 46%  
+Hándicap chevare: −1.5 45% · −2.5 31%  
 🔎 **Claves**  
-• Forma: marto1505 ❌❌➖❌✅ | Noltzer ✅✅✅✅➖  
-• Partidos: marto1505 397 | Noltzer 460  
-• Liga: Europa League  
-• Unibet: 1 3.45 · X 5.25 · 2 1.53 (sin margen 26%/17%/58%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.53 (+5%) · Paf España 1.53 (+5%)  
+• Forma: lzrn ✅❌➖✅➖ | chevare ✅✅➖➖❌  
+• Partidos: lzrn 1117 | chevare 1022  
+• Liga: Premier League  
+• Unibet: 1 3.15 · X 4.00 · 2 1.73 (sin margen 28%/22%/50%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.73 (+10%) · Paf España 1.73 (+10%)  
 
-## CIDCUDI vs Shinobu — 14/12 · 19:46
+## DEKSON vs pikalicaaa — 14/12 · 20:19
 
-👀 candidata · 🎮⚽ FC 27 · A-League · **Gana Shinobu** @ **1.85** (Unibet) · prob 57% vs casas 47% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **5.20** (Unibet) · prob 22% vs casas 17% · ventaja +14%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 103.716 partidos)  
-Goles esperados: CIDCUDI 2.52 · Shinobu 2.85  
-Ganador: CIDCUDI 24% · empate 19% · Shinobu 57%  
-Total: más de 5.5 goles 45% · menos 55%  
-Hándicap Shinobu: −1.5 30% · −2.5 17%  
-🔎 **Claves**  
-• Forma: CIDCUDI ❌✅❌❌✅ | Shinobu ❌❌✅❌❌  
-• Partidos: CIDCUDI 462 | Shinobu 2188  
-• Liga: A-League  
-• Unibet: 1 2.80 · X 4.00 · 2 1.85 (sin margen 31%/22%/47%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.85 (+6%) · Paf España 1.85 (+6%)  
-
-## pikalicaaa vs Firminho — 14/12 · 19:55
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **5.60** (Unibet) · prob 19% vs casas 16% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 103.716 partidos)  
-Goles esperados: pikalicaaa 2.58 · Firminho 3.28  
-Ganador: pikalicaaa 32% · empate 19% · Firminho 49%  
-Total: más de 5.5 goles 53% · menos 47%  
-Hándicap Firminho: −1.5 36% · −2.5 22%  
+📊 **Escenarios** (Poisson por jugador, 103.734 partidos)  
+Goles esperados: DEKSON 2.47 · pikalicaaa 2.27  
+Ganador: DEKSON 41% · empate 22% · pikalicaaa 37%  
+Total: más de 4.5 goles 51% · menos 49%  
+Hándicap DEKSON: −1.5 27% · −2.5 14%  
 🔎 **Claves**  
-• Forma: pikalicaaa ❌❌❌❌✅ | Firminho ❌✅❌➖✅  
-• Partidos: pikalicaaa 1110 | Firminho 1319  
+• Forma: DEKSON ✅❌✅✅❌ | pikalicaaa ❌❌❌✅✅  
+• Partidos: DEKSON 809 | pikalicaaa 1111  
 • Liga: Serie A  
-• Unibet: 1 2.63 · X 5.60 · 2 1.72 (sin margen 33%/16%/51%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.60 (+6%) · Paf España 5.60 (+6%)  
+• Unibet: 1 1.73 · X 5.20 · 2 2.70 (sin margen 51%/17%/32%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.20 (+14%) · Paf España 5.20 (+14%)  
+
+## llulle vs hit — 14/12 · 20:22
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana hit** @ **1.97** (Unibet) · prob 55% vs casas 44% · ventaja +9%
+
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 103.734 partidos)  
+Goles esperados: llulle 2.01 · hit 2.75  
+Ganador: llulle 24% · empate 20% · hit 55%  
+Total: más de 4.5 goles 52% · menos 48%  
+Hándicap hit: −1.5 35% · −2.5 20%  
+🔎 **Claves**  
+• Forma: llulle ❌❌❌✅➖ | hit ✅✅➖❌➖  
+• Partidos: llulle 1192 | hit 1091  
+• Liga: Premier League  
+• Unibet: 1 2.60 · X 3.85 · 2 1.97 (sin margen 33%/23%/44%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.97 (+9%) · Paf España 1.97 (+9%)  
 
