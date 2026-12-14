@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-14 05:56",
+ "fecha": "2026-12-14 17:54",
  "bo3": {
   "1": {
    "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
@@ -48,10 +48,16 @@
   }
  },
  "kambi_esports": {
+  "Esports / CS2 / Roman Imperium Cup": 13,
   "Esports / League of Legends / LEC": 8,
-  "Esports / CS2 / European Pro League": 3,
+  "Esports / CS2 / DraculaN": 6,
+  "Esports / CS2 / Svenska Cupen": 3,
   "Esports / Valorant / China National Tournament Split Omega: Pro Division": 2,
-  "Esports / Dota 2 / EPL Masters": 1,
+  "Esports / CS2 / European Pro League": 1,
+  "Esports / CS2 / ESL Challenger League APAC": 1,
+  "Esports / CS2 / ESL Challenger League EU": 1,
+  "Esports / Valorant / VCT: Americas Kick-Off LATAM Final": 1,
+  "Esports / Valorant / VCT: Americas Kick-Off LCQ": 1,
   "Esports / Valorant / Project Blender": 1
  }
 }
