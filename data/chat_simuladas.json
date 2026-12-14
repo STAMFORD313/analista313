@@ -6059,7 +6059,10 @@
     "away": "Denver Broncos",
     "txt": "Gana Denver Broncos",
     "odds": 1.633,
-    "p": 0.63414
+    "p": 0.63414,
+    "ok": true,
+    "por": "ganó Denver Broncos 24-22",
+    "clv": -0.006
    },
    {
     "src": "espn:nhl",
@@ -6110,7 +6113,9 @@
     "away": "Aalesund",
     "txt": "Más de 12.5 córners",
     "odds": 2.17,
-    "p": 0.47898139673762585
+    "p": 0.47898139673762585,
+    "ok": true,
+    "por": "hubo 15 córners"
    },
    {
     "src": "espn:nba",
@@ -6121,15 +6126,18 @@
     "away": "Detroit Pistons",
     "txt": "Gana Detroit Pistons",
     "odds": 1.962,
-    "p": 0.53474
+    "p": 0.53474,
+    "ok": false,
+    "por": "ganó Indiana Pacers 122-108",
+    "clv": 0.037
    }
   ],
   "odds": 17.8,
   "p": 0.07078322428999348,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261213090619039560",
@@ -6161,7 +6169,9 @@
     "away": "Bayer Leverkusen",
     "txt": "Menos de 3.5 tarjetas",
     "odds": 2.55,
-    "p": 0.400925483996179
+    "p": 0.400925483996179,
+    "ok": false,
+    "por": "hubo 4 tarjetas"
    },
    {
     "code": null,
@@ -6176,8 +6186,8 @@
   "odds": 16.36,
   "p": 0.08281595212997156,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  }
 ]
