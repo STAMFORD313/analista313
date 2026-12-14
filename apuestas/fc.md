@@ -1,80 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 14/12/2026 14:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 14/12/2026 15:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Lx7ss vs Int1liGenT — 14/12 · 14:58
+## spirtes vs Shinobu — 14/12 · 15:28
 
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Int1liGenT** @ **2.08** (Unibet) · prob 52% vs casas 42% · ventaja +8%
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana spirtes** @ **2.70** (Unibet) · prob 42% vs casas 32% · ventaja +12%
 
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 103.438 partidos)  
-Goles esperados: Lx7ss 3.09 · Int1liGenT 3.41  
-Ganador: Lx7ss 30% · empate 18% · Int1liGenT 52%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap Int1liGenT: −1.5 32% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 103.491 partidos)  
+Goles esperados: spirtes 3.00 · Shinobu 2.80  
+Ganador: spirtes 42% · empate 20% · Shinobu 39%  
+Total: más de 5.5 goles 52% · menos 48%  
+Hándicap spirtes: −1.5 29% · −2.5 16%  
 🔎 **Claves**  
-• Forma: Lx7ss ✅❌➖❌❌ | Int1liGenT ❌✅✅❌✅  
-• Partidos: Lx7ss 1570 | Int1liGenT 619  
-• Liga: FA Cup  
-• Unibet: 1 2.20 · X 4.80 · 2 2.08 (sin margen 40%/18%/42%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.08 (+8%) · Paf España 2.08 (+8%)  
+• Forma: spirtes ❌❌❌❌✅ | Shinobu ✅❌✅❌✅  
+• Partidos: spirtes 1810 | Shinobu 2173  
+• Liga: Eredivisie  
+• Unibet: 1 2.70 · X 5.00 · 2 1.75 (sin margen 32%/18%/50%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.70 (+13%) · Paf España 2.70 (+13%)  
 
-## Jokadinho vs riko — 14/12 · 14:58
+## A1ose vs SPACE — 14/12 · 15:28
 
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana riko** @ **1.65** (Unibet) · prob 65% vs casas 53% · ventaja +7%
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana SPACE** @ **3.25** (Unibet) · prob 34% vs casas 27% · ventaja +11%
 
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 103.491 partidos)  
+Goles esperados: A1ose 2.98 · SPACE 2.90  
+Ganador: A1ose 47% · empate 19% · SPACE 34%  
+Total: más de 5.5 goles 53% · menos 47%  
+Hándicap A1ose: −1.5 27% · −2.5 15%  
+🔎 **Claves**  
+• Forma: A1ose ✅❌➖❌❌ | SPACE ✅✅➖❌✅  
+• Partidos: A1ose 1683 | SPACE 542  
+• Liga: LaLiga  
+• Unibet: 1 1.86 · X 3.30 · 2 3.25 (sin margen 47%/26%/27%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.25 (+11%) · Paf España 3.25 (+11%)  
+
+## lzrn vs chevare — 14/12 · 15:40
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana chevare** @ **1.80** (Unibet) · prob 64% vs casas 48% · ventaja +16%
+
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 103.462 partidos)  
-Goles esperados: Jokadinho 2.10 · riko 3.41  
-Ganador: Jokadinho 18% · empate 17% · riko 65%  
-Total: más de 5.5 goles 47% · menos 53%  
-Hándicap riko: −1.5 46% · −2.5 30%  
+📊 **Escenarios** (Poisson por jugador, 103.491 partidos)  
+Goles esperados: lzrn 2.79 · chevare 4.24  
+Ganador: lzrn 21% · empate 15% · chevare 65%  
+Total: más de 7.5 goles 41% · menos 59%  
+Hándicap chevare: −1.5 49% · −2.5 34%  
 🔎 **Claves**  
-• Forma: Jokadinho ➖✅❌❌✅ | riko ❌❌✅✅➖  
-• Partidos: Jokadinho 1429 | riko 1042  
-• Liga: FA Cup  
-• Unibet: 1 2.95 · X 5.25 · 2 1.65 (sin margen 30%/17%/53%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.65 (+7%) · Paf España 1.65 (+7%)  
-
-## mko1919 vs LaikingDast — 14/12 · 15:01
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana LaikingDast** @ **1.89** (Unibet) · prob 56% vs casas 46% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 103.462 partidos)  
-Goles esperados: mko1919 2.41 · LaikingDast 3.17  
-Ganador: mko1919 25% · empate 19% · LaikingDast 57%  
-Total: más de 5.5 goles 49% · menos 51%  
-Hándicap LaikingDast: −1.5 37% · −2.5 22%  
-🔎 **Claves**  
-• Forma: mko1919 ➖➖✅❌❌ | LaikingDast ✅✅❌➖❌  
-• Partidos: mko1919 1725 | LaikingDast 734  
+• Forma: lzrn ➖❌❌❌❌ | chevare ➖❌➖✅✅  
+• Partidos: lzrn 1101 | chevare 1006  
 • Liga: Champions League B  
-• Unibet: 1 4.20 · X 2.63 · 2 1.89 (sin margen 21%/33%/46%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.89 (+7%) · Paf España 1.89 (+7%)  
-
-## pikalicaaa vs Firminho — 14/12 · 15:25
-
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Empate** @ **6.25** (Unibet) · prob 19% vs casas 14% · ventaja +17%
-
-- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 103.462 partidos)  
-Goles esperados: pikalicaaa 2.60 · Firminho 3.29  
-Ganador: pikalicaaa 30% · empate 19% · Firminho 51%  
-Total: más de 5.5 goles 54% · menos 46%  
-Hándicap Firminho: −1.5 36% · −2.5 22%  
-🔎 **Claves**  
-• Forma: pikalicaaa ❌➖❌❌✅ | Firminho ➖✅❌✅❌  
-• Partidos: pikalicaaa 1095 | Firminho 1303  
-• Liga: Europa League  
-• Unibet: 1 2.75 · X 6.25 · 2 1.64 (sin margen 32%/14%/54%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.25 (+17%) · Paf España 6.25 (+17%)  
+• Unibet: 1 3.05 · X 3.80 · 2 1.80 (sin margen 29%/23%/48%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.80 (+16%) · Paf España 1.80 (+16%)  
 
