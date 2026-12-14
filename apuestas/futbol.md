@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 14/12/2026 18:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Piast Gliwice vs Zaglebie — 14/12 · 19:00
-
-👀 candidata · 🇵🇱 Ekstraklasa · **Gana Piast Gliwice** @ **2.10** (Bet365) · prob 45% vs casas 45% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.46 - 1.11)  
-1 45% · X 27% · 2 28%  
-1X 72% · X2 55% · 12 73%  
-+1.5 73% · +2.5 48% · +3.5 26% · Ambos marcan 52%  
-Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 8%  
-🔎 **Claves**  
-• Forma: Piast Gliwice ➖➖✅✅❌ | Zaglebie ✅➖✅❌✅  
-• H2H: 31 desde 2012: 12V-10E-9D · 2.3 goles/partido · +2.5 en 39%  
-• Bajas: Piast Gliwice: sin bajas; Zaglebie: sin bajas  
-• Favorito de las casas: Piast Gliwice @ 2.10  
+Actualizado 14/12/2026 19:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Eldense vs Andorra — 14/12 · 20:30
 
