@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 14/12/2026 12:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## LaikingDast vs Bomb1to — 14/12 · 13:25
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Bomb1to** @ **2.88** (Unibet) · prob 45% vs casas 30% · ventaja +29%
-
-- ✅ Valor: ventaja +29% (mín. 16% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 103.356 partidos)  
-Goles esperados: LaikingDast 3.00 · Bomb1to 3.16  
-Ganador: LaikingDast 36% · empate 19% · Bomb1to 45%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap Bomb1to: −1.5 29% · −2.5 17%  
-🔎 **Claves**  
-• Forma: LaikingDast ➖✅✅❌✅ | Bomb1to ✅✅✅✅✅  
-• Partidos: LaikingDast 727 | Bomb1to 1885  
-• Liga: Champions League B  
-• Unibet: 1 2.38 · X 2.60 · 2 2.88 (sin margen 36%/33%/30%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.88 (+29%) · Paf España 2.88 (+29%)  
+Actualizado 14/12/2026 13:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Int1liGenT vs Paka — 14/12 · 13:34
 
@@ -58,4 +39,61 @@ Hándicap Bomb1to: −1.5 31% · −2.5 17%
 • Liga: Champions League B  
 • Unibet: 1 2.80 · X 2.40 · 2 2.60 (sin margen 31%/36%/33%) · ventaja +40%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.80 (+40%) · Paf España 2.80 (+40%)  
+
+## cl1vlind vs SPACE — 14/12 · 13:40
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana cl1vlind** @ **2.55** (Unibet) · prob 47% vs casas 34% · ventaja +19%
+
+- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 103.380 partidos)  
+Goles esperados: cl1vlind 3.11 · SPACE 2.93  
+Ganador: cl1vlind 47% · empate 19% · SPACE 34%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap cl1vlind: −1.5 29% · −2.5 17%  
+🔎 **Claves**  
+• Forma: cl1vlind ❌❌➖✅➖ | SPACE ❌➖➖✅❌  
+• Partidos: cl1vlind 1335 | SPACE 535  
+• Liga: LaLiga  
+• Unibet: 1 2.55 · X 2.90 · 2 2.38 (sin margen 34%/30%/36%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.55 (+19%) · Paf España 2.55 (+19%)  
+
+## crinner vs kamito — 14/12 · 13:42
+
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana crinner** @ **1.40** (Unibet) · prob 79% vs casas 62% · ventaja +11%
+
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 103.380 partidos)  
+Goles esperados: crinner 4.73 · kamito 2.46  
+Ganador: crinner 79% · empate 11% · kamito 10%  
+Total: más de 7.5 goles 43% · menos 57%  
+Hándicap crinner: −1.5 61% · −2.5 46%  
+🔎 **Claves**  
+• Forma: crinner ✅➖➖✅✅ | kamito ✅❌❌➖➖  
+• Partidos: crinner 1525 | kamito 1051  
+• Liga: Portugal Primera  
+• Unibet: 1 1.40 · X 6.25 · 2 3.60 (sin margen 62%/14%/24%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.40 (+11%) · Paf España 1.40 (+11%)  
+
+## mko1919 vs Bomb1to — 14/12 · 13:49
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Bomb1to** @ **2.08** (Unibet) · prob 62% vs casas 42% · ventaja +28%
+
+- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 103.380 partidos)  
+Goles esperados: mko1919 2.71 · Bomb1to 3.70  
+Ganador: mko1919 22% · empate 16% · Bomb1to 62%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap Bomb1to: −1.5 41% · −2.5 27%  
+🔎 **Claves**  
+• Forma: mko1919 ✅❌❌❌❌ | Bomb1to ✅✅✅✅❌  
+• Partidos: mko1919 1720 | Bomb1to 1886  
+• Liga: Champions League B  
+• Unibet: 1 2.63 · X 3.45 · 2 2.08 (sin margen 33%/25%/42%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.08 (+28%) · Paf España 2.08 (+28%)  
 
