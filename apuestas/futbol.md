@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 14/12/2026 19:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 14/12/2026 20:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Eldense vs Andorra — 14/12 · 20:30
 
