@@ -944,9 +944,6 @@
   "cbb|2026-12-17|Boise State Broncos|Utah Valley Wolverines",
   "cbb|2026-12-17|Utah Utes|Portland Pilots",
   "cbb|2026-12-17|Oregon Ducks|Southern Jaguars",
-  "fc|2417967",
-  "fc|2417407",
-  "fc|2417186",
   "fc|2417409",
   "fc|2417188",
   "fc|2417970",
@@ -1946,7 +1943,10 @@
   "fc|2429615",
   "fc|2428816",
   "fc|2428815",
-  "fc|2430122"
+  "fc|2430122",
+  "fc|2431250",
+  "fc|2430889",
+  "fc|2430132"
  ],
  "signals": [
   {
@@ -3792,31 +3792,6 @@
    "bajas": "",
    "considered": true,
    "placed": false
-  },
-  {
-   "market": "H",
-   "pick": "OG",
-   "odds": 3.85,
-   "book": "Unibet",
-   "implied": 0.227,
-   "edge": 0.258,
-   "sin_stake": true,
-   "p": 0.327,
-   "key": "fc|2423649",
-   "match": "OG vs hotShot",
-   "start": "2026-12-11T05:38:00+00:00",
-   "league": "🎮⚽ FC 27 · Serie A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle OG vs hotShot (Serie A): goles esperados 2.40-2.64, 1X2 33%/21%/46%. Sin cuotas de casa.",
-   "captured": "2026-12-11T05:15",
-   "version": "f7dcfa3",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "2-3",
-   "result": false,
-   "close_p": null,
-   "logged": true
   },
   {
    "market": "A",
@@ -41799,6 +41774,39 @@
    "bajas": "",
    "considered": true,
    "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "Kril",
+   "odds": 1.31,
+   "book": "cuota justa (sin casa)",
+   "implied": 0.763,
+   "edge": 0.0,
+   "p": 0.763,
+   "key": "fc|2430132",
+   "match": "Kril vs Legion",
+   "start": "2026-12-14T07:07:00+00:00",
+   "league": "🎮⚽ FC 27 · Volta FA Cup",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 103.030 partidos)",
+    "Goles esperados: Kril 4.79 · Legion 2.52",
+    "Ganador: Kril 76% · empate 12% · Legion 12%",
+    "Total: más de 7.5 goles 45% · menos 55%",
+    "Hándicap Kril: −1.5 61% · −2.5 46%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Kril ✅➖✅➖✅ | Legion ❌➖✅➖❌",
+    "• Partidos: Kril 1698 | Legion 1988",
+    "• Liga: Volta FA Cup",
+    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
+   ],
+   "context": "EA FC Esoccer Battle Kril vs Legion (Volta FA Cup): goles esperados 4.79-2.52, 1X2 76%/12%/12%. Sin cuotas de casa.",
+   "captured": "2026-12-14T05:53",
+   "version": "1617dd1",
+   "bajas": "",
+   "considered": true,
+   "placed": false
   }
  ],
  "bank": {
@@ -45975,8 +45983,8 @@
   }
  },
  "combo_sent": "2026-12-13T20:48:30.375301+00:00",
- "fc_sim_sent": "2026-12-13T23:50:26.640381+00:00",
- "fc_sim_n": 6107,
+ "fc_sim_sent": "2026-12-14T05:53:00.586363+00:00",
+ "fc_sim_n": 6141,
  "kambi_ok": [
   "D2|2026-12-11|Bielefeld|Kaiserslautern",
   "D2|2026-12-11|Magdeburg|Nurnberg",
