@@ -1,63 +1,44 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 14/12/2026 11:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 14/12/2026 12:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Bomb1to vs LaikingDast — 14/12 · 12:15
+## SPACE vs cl1vlind — 14/12 · 12:30
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Bomb1to** @ **2.75** (Unibet) · prob 45% vs casas 32% · ventaja +24%
-
-- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 103.290 partidos)  
-Goles esperados: Bomb1to 3.18 · LaikingDast 3.04  
-Ganador: Bomb1to 45% · empate 19% · LaikingDast 36%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap Bomb1to: −1.5 29% · −2.5 17%  
-🔎 **Claves**  
-• Forma: Bomb1to ❌✅❌❌✅ | LaikingDast ❌✅➖❌✅  
-• Partidos: Bomb1to 1880 | LaikingDast 722  
-• Liga: World Cup B  
-• Unibet: 1 2.75 · X 2.30 · 2 2.80 (sin margen 31%/38%/31%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.75 (+24%) · Paf España 2.75 (+24%)  
-
-## RuBIX vs cl1vlind — 14/12 · 12:18
-
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana cl1vlind** @ **2.90** (Unibet) · prob 39% vs casas 30% · ventaja +14%
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana cl1vlind** @ **2.55** (Unibet) · prob 45% vs casas 34% · ventaja +14%
 
 - ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 103.290 partidos)  
-Goles esperados: RuBIX 3.40 · cl1vlind 3.06  
-Ganador: RuBIX 42% · empate 18% · cl1vlind 39%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap RuBIX: −1.5 32% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 103.326 partidos)  
+Goles esperados: SPACE 2.91 · cl1vlind 3.12  
+Ganador: SPACE 36% · empate 19% · cl1vlind 45%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap cl1vlind: −1.5 29% · −2.5 17%  
 🔎 **Claves**  
-• Forma: RuBIX ➖➖❌❌❌ | cl1vlind ❌➖➖✅❌  
-• Partidos: RuBIX 848 | cl1vlind 1329  
+• Forma: SPACE ❌✅✅✅❌ | cl1vlind ➖✅❌✅❌  
+• Partidos: SPACE 531 | cl1vlind 1331  
 • Liga: Bundesliga  
-• Unibet: 1 1.71 · X 4.60 · 2 2.90 (sin margen 51%/19%/30%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.90 (+14%) · Paf España 2.90 (+14%)  
+• Unibet: 1 2.30 · X 3.00 · 2 2.55 (sin margen 37%/29%/34%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.55 (+14%) · Paf España 2.55 (+14%)  
 
-## Paka vs Int1liGenT — 14/12 · 12:24
+## Int1liGenT vs Dov1n — 14/12 · 12:36
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Int1liGenT** @ **2.45** (Unibet) · prob 48% vs casas 36% · ventaja +16%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Int1liGenT** @ **2.43** (Unibet) · prob 49% vs casas 36% · ventaja +19%
 
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 103.301 partidos)  
-Goles esperados: Paka 2.68 · Int1liGenT 3.05  
-Ganador: Paka 33% · empate 19% · Int1liGenT 48%  
-Total: más de 5.5 goles 51% · menos 49%  
-Hándicap Int1liGenT: −1.5 31% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 103.326 partidos)  
+Goles esperados: Int1liGenT 3.33 · Dov1n 2.84  
+Ganador: Int1liGenT 49% · empate 19% · Dov1n 32%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap Int1liGenT: −1.5 34% · −2.5 20%  
 🔎 **Claves**  
-• Forma: Paka ❌✅✅➖✅ | Int1liGenT ✅❌❌➖✅  
-• Partidos: Paka 1416 | Int1liGenT 610  
+• Forma: Int1liGenT ❌❌➖✅✅ | Dov1n ❌❌❌✅❌  
+• Partidos: Int1liGenT 611 | Dov1n 1530  
 • Liga: World Cup A  
-• Unibet: 1 2.04 · X 4.00 · 2 2.45 (sin margen 43%/22%/36%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.45 (+16%) · Paf España 2.45 (+16%)  
+• Unibet: 1 2.43 · X 4.60 · 2 1.94 (sin margen 36%/19%/45%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.43 (+19%) · Paf España 2.43 (+19%)  
 
 ## Bomb1to vs mko1919 — 14/12 · 12:39
 
@@ -96,4 +77,23 @@ Hándicap LaikingDast: −1.5 25% · −2.5 13%
 • Liga: World Cup B  
 • Unibet: 1 2.75 · X 3.10 · 2 2.14 (sin margen 32%/28%/41%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.75 (+13%) · Paf España 2.75 (+13%)  
+
+## dirowe vs Loka — 14/12 · 12:54
+
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Empate** @ **7.50** (Unibet) · prob 15% vs casas 12% · ventaja +15%
+
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 103.326 partidos)  
+Goles esperados: dirowe 2.76 · Loka 4.20  
+Ganador: dirowe 22% · empate 15% · Loka 63%  
+Total: más de 6.5 goles 54% · menos 46%  
+Hándicap Loka: −1.5 48% · −2.5 34%  
+🔎 **Claves**  
+• Forma: dirowe ➖❌✅❌➖ | Loka ❌✅✅❌✅  
+• Partidos: dirowe 1492 | Loka 1904  
+• Liga: Portugal Primera  
+• Unibet: 1 4.20 · X 7.50 · 2 1.29 (sin margen 21%/12%/68%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.50 (+15%) · Paf España 7.50 (+15%)  
 
