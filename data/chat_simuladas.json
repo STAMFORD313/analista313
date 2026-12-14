@@ -6073,15 +6073,18 @@
     "away": "Columbus Blue Jackets",
     "txt": "Gana Columbus Blue Jackets",
     "odds": 2.24,
-    "p": 0.47923904761904756
+    "p": 0.47923904761904756,
+    "ok": false,
+    "por": "ganó New York Rangers 2-1",
+    "clv": 0.04
    }
   ],
   "odds": 25.49,
   "p": 0.056932822990817325,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261213060612696078",
