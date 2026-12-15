@@ -1,61 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 15/12/2026 11:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 15/12/2026 11:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Gaga vs borees — 15/12 · 11:24
+## Edwardson vs Flewless_phoenix — 15/12 · 12:06
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana borees** @ **2.28** (Unibet) · prob 49% vs casas 38% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Edwardson** @ **4.80** (Unibet) · prob 26% vs casas 18% · ventaja +24%
 
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 104.464 partidos)  
-Goles esperados: Gaga 2.14 · borees 2.63  
-Ganador: Gaga 30% · empate 21% · borees 49%  
-Total: más de 4.5 goles 52% · menos 48%  
-Hándicap borees: −1.5 31% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 104.483 partidos)  
+Goles esperados: Edwardson 2.32 · Flewless_phoenix 3.02  
+Ganador: Edwardson 26% · empate 19% · Flewless_phoenix 55%  
+Total: más de 5.5 goles 44% · menos 56%  
+Hándicap Flewless_phoenix: −1.5 36% · −2.5 21%  
 🔎 **Claves**  
-• Forma: Gaga ➖❌➖➖✅ | borees ✅❌➖✅✅  
-• Partidos: Gaga 1587 | borees 1393  
-• Liga: World Cup A  
-• Unibet: 1 2.55 · X 3.15 · 2 2.28 (sin margen 34%/28%/38%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.28 (+12%) · Paf España 2.28 (+12%)  
-
-## MeLToSik vs Flewless_phoenix — 15/12 · 11:30
-
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana MeLToSik** @ **6.10** (Unibet) · prob 22% vs casas 14% · ventaja +37%
-
-- ❌ Valor: ventaja +37% (mín. 18% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 104.464 partidos)  
-Goles esperados: MeLToSik 2.31 · Flewless_phoenix 3.22  
-Ganador: MeLToSik 22% · empate 18% · Flewless_phoenix 60%  
-Total: más de 5.5 goles 48% · menos 52%  
-Hándicap Flewless_phoenix: −1.5 39% · −2.5 24%  
-🔎 **Claves**  
-• Forma: MeLToSik ➖❌✅❌➖ | Flewless_phoenix ✅✅❌✅✅  
-• Partidos: MeLToSik 1782 | Flewless_phoenix 269  
+• Forma: Edwardson ❌➖❌❌❌ | Flewless_phoenix ✅✅❌✅✅  
+• Partidos: Edwardson 1812 | Flewless_phoenix 269  
 • Liga: Bundesliga  
-• Unibet: 1 6.10 · X 4.60 · 2 1.29 (sin margen 14%/19%/67%) · ventaja +37%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.10 (+37%) · Paf España 6.10 (+37%)  
+• Unibet: 1 4.80 · X 5.75 · 2 1.30 (sin margen 18%/15%/67%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.80 (+24%) · Paf España 4.80 (+24%)  
 
-## Flewless_phoenix vs Jekunam — 15/12 · 11:42
+## dor1an vs cl1vlind — 15/12 · 12:15
 
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Flewless_phoenix** @ **2.06** (Unibet) · prob 54% vs casas 42% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana cl1vlind** @ **2.18** (Unibet) · prob 54% vs casas 40% · ventaja +17%
 
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +17% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 104.464 partidos)  
-Goles esperados: Flewless_phoenix 3.42 · Jekunam 2.73  
-Ganador: Flewless_phoenix 54% · empate 18% · Jekunam 28%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap Flewless_phoenix: −1.5 36% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 104.483 partidos)  
+Goles esperados: dor1an 2.92 · cl1vlind 3.51  
+Ganador: dor1an 29% · empate 18% · cl1vlind 54%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap cl1vlind: −1.5 35% · −2.5 22%  
 🔎 **Claves**  
-• Forma: Flewless_phoenix ✅✅❌✅✅ | Jekunam ➖✅✅➖➖  
-• Partidos: Flewless_phoenix 269 | Jekunam 1705  
-• Liga: Bundesliga  
-• Unibet: 1 2.06 · X 4.25 · 2 2.35 (sin margen 42%/21%/37%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.06 (+12%) · Paf España 2.06 (+12%)  
+• Forma: dor1an ✅➖❌❌✅ | cl1vlind ❌✅✅❌❌  
+• Partidos: dor1an 880 | cl1vlind 1361  
+• Liga: World Cup B  
+• Unibet: 1 2.45 · X 3.50 · 2 2.18 (sin margen 35%/25%/40%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.18 (+17%) · Paf España 2.18 (+17%)  
 
