@@ -1,60 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 15/12/2026 03:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 15/12/2026 03:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## rostyk vs Solya — 15/12 · 03:08
+## URIST vs rostyk — 15/12 · 03:44
 
-👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Empate** @ **8.50** (Unibet) · prob 14% vs casas 10% · ventaja +17%
+👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana rostyk** @ **1.81** (Unibet) · prob 70% vs casas 48% · ventaja +28%
 
-- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 104.066 partidos)  
-Goles esperados: rostyk 4.58 · Solya 5.46  
-Ganador: rostyk 32% · empate 14% · Solya 54%  
-Total: más de 10.5 goles 42% · menos 58%  
-Hándicap Solya: −1.5 42% · −2.5 30%  
-🔎 **Claves**  
-• Forma: rostyk ❌❌✅✅➖ | Solya ✅❌✅➖✅  
-• Partidos: rostyk 544 | Solya 567  
-• Liga: LaLiga 2x6  
-• Unibet: 1 2.20 · X 8.50 · 2 1.75 (sin margen 40%/10%/50%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 8.50 (+17%) · Paf España 8.50 (+17%)  
-
-## Ganger_29 vs Totti — 15/12 · 03:12
-
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Ganger_29** @ **2.35** (Unibet) · prob 45% vs casas 37% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 104.066 partidos)  
-Goles esperados: Ganger_29 2.81 · Totti 2.67  
-Ganador: Ganger_29 45% · empate 20% · Totti 35%  
-Total: más de 5.5 goles 47% · menos 53%  
-Hándicap Ganger_29: −1.5 28% · −2.5 15%  
-🔎 **Claves**  
-• Forma: Ganger_29 ✅✅✅➖❌ | Totti ➖✅✅❌❌  
-• Partidos: Ganger_29 1479 | Totti 1570  
-• Liga: World Cup B  
-• Unibet: 1 2.35 · X 3.30 · 2 2.35 (sin margen 37%/26%/37%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.35 (+6%) · Paf España 2.35 (+6%)  
-
-## tizzy vs v1zzy — 15/12 · 03:27
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.12** (cuota justa (sin casa)) · prob 89% vs casas 89% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 104.008 partidos)  
-Goles esperados: tizzy 4.62 · v1zzy 1.60  
-Ganador: tizzy 89% · empate 7% · v1zzy 4%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap tizzy: −1.5 73% · −2.5 57%  
+📊 **Escenarios** (Poisson por jugador, 104.092 partidos)  
+Goles esperados: URIST 4.58 · rostyk 6.30  
+Ganador: URIST 19% · empate 11% · rostyk 70%  
+Total: más de 10.5 goles 52% · menos 48%  
+Hándicap rostyk: −1.5 52% · −2.5 40%  
 🔎 **Claves**  
-• Forma: tizzy ➖✅✅✅✅ | v1zzy ✅❌✅❌❌  
-• Partidos: tizzy 852 | v1zzy 109  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+• Forma: URIST ✅❌❌❌❌ | rostyk ✅✅➖✅❌  
+• Partidos: URIST 254 | rostyk 546  
+• Liga: LaLiga 2x6  
+• Unibet: 1 2.10 · X 9.00 · 2 1.81 (sin margen 42%/10%/48%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.81 (+28%) · Paf España 1.81 (+28%)  
+
+## Duka vs Totti — 15/12 · 03:48
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Empate** @ **5.25** (Unibet) · prob 23% vs casas 17% · ventaja +19%
+
+- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 104.092 partidos)  
+Goles esperados: Duka 1.99 · Totti 2.37  
+Ganador: Duka 31% · empate 23% · Totti 47%  
+Total: más de 4.5 goles 44% · menos 56%  
+Hándicap Totti: −1.5 29% · −2.5 15%  
+🔎 **Claves**  
+• Forma: Duka ❌❌✅❌✅ | Totti ❌❌✅✅➖  
+• Partidos: Duka 1477 | Totti 1573  
+• Liga: World Cup B  
+• Unibet: 1 2.65 · X 5.25 · 2 1.75 (sin margen 33%/17%/50%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.25 (+19%) · Paf España 5.25 (+19%)  
+
+## Lumix vs Ganger_29 — 15/12 · 03:48
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Ganger_29** @ **2.63** (Unibet) · prob 40% vs casas 33% · ventaja +5%
+
+- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 104.092 partidos)  
+Goles esperados: Lumix 2.68 · Ganger_29 2.64  
+Ganador: Lumix 40% · empate 20% · Ganger_29 40%  
+Total: más de 5.5 goles 44% · menos 56%  
+Hándicap Lumix: −1.5 26% · −2.5 14%  
+🔎 **Claves**  
+• Forma: Lumix ❌✅❌❌✅ | Ganger_29 ✅➖❌✅➖  
+• Partidos: Lumix 1636 | Ganger_29 1481  
+• Liga: World Cup B  
+• Unibet: 1 2.05 · X 3.55 · 2 2.63 (sin margen 42%/25%/33%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.63 (+5%) · Paf España 2.63 (+5%)  
 
