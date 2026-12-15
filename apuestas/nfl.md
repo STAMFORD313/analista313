@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 15/12/2026 23:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Tulsa Golden Hurricane vs Kennesaw State Owls — 15/12 · 23:30
-
-👀 candidata · 🏈 NCAA Football · **Más de 53.5 puntos** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **56.0** puntos · línea 53.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Tulsa Golden Hurricane ❌✅✅✅❌ | Kennesaw State Owls ✅✅✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Tulsa Golden Hurricane: sin bajas; Kennesaw State Owls: sin bajas  
-
-## Tulsa Golden Hurricane vs Kennesaw State Owls — 15/12 · 23:30
-
-👀 candidata · 🏈 NCAA Football · **Tulsa Golden Hurricane -6.5** @ **1.89** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Tulsa Golden Hurricane cubre -6.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Tulsa Golden Hurricane ❌✅✅✅❌ | Kennesaw State Owls ✅✅✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Tulsa Golden Hurricane: sin bajas; Kennesaw State Owls: sin bajas  
-
-## Tulsa Golden Hurricane vs Kennesaw State Owls — 15/12 · 23:30
-
-👀 candidata · 🏈 NCAA Football · **Gana Tulsa Golden Hurricane** @ **1.40** (DraftKings) · prob 68% vs casas 68% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.735 partidos y bajas)  
-Gana Tulsa Golden Hurricane 64% · Gana Kennesaw State Owls 36%  
-Casas: Tulsa Golden Hurricane 69% · Kennesaw State Owls 31%  
-Hándicap TLSA -6.5 · Total puntos 53.5  
-🔎 **Claves**  
-• Forma: Tulsa Golden Hurricane ❌✅✅✅❌ | Kennesaw State Owls ✅✅✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Tulsa Golden Hurricane: sin bajas; Kennesaw State Owls: sin bajas  
-• Favorito de las casas: Tulsa Golden Hurricane @ 1.40  
+Actualizado 15/12/2026 23:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## North Texas Mean Green vs Buffalo Bulls — 16/12 · 03:00
 
