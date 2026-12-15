@@ -1,12 +1,12 @@
 {
  "qb_pen": 90,
  "w": 0.2,
- "n_test": 1894,
- "ll_mercado": 0.607,
- "ll_mezcla": 0.6087,
+ "n_test": 1895,
+ "ll_mercado": 0.6069,
+ "ll_mezcla": 0.6085,
  "se": 0.0009,
- "ll_elo_qb": 0.6319,
- "ll_elo": 0.6348,
+ "ll_elo_qb": 0.6318,
+ "ll_elo": 0.6347,
  "roi_0.03": [
   -0.1189,
   0.0816,
