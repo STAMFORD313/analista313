@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 15/12/2026 11:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 15/12/2026 12:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Tulsa Golden Hurricane vs Kennesaw State Owls — 15/12 · 23:30
 
