@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 15/12/2026 18:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 15/12/2026 19:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Barnsley vs Milton Keynes Dons — 15/12 · 20:45
 
