@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 15/12/2026 04:32 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## rostyk vs URIST — 15/12 · 04:38
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana rostyk** @ **1.84** (Unibet) · prob 71% vs casas 48% · ventaja +31%
-
-- ❌ Valor: ventaja +31% (mín. 16% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 104.131 partidos)  
-Goles esperados: rostyk 6.29 · URIST 4.51  
-Ganador: rostyk 71% · empate 11% · URIST 18%  
-Total: más de 10.5 goles 51% · menos 49%  
-Hándicap rostyk: −1.5 53% · −2.5 41%  
-🔎 **Claves**  
-• Forma: rostyk ➖✅❌✅✅ | URIST ❌❌❌❌❌  
-• Partidos: rostyk 548 | URIST 256  
-• Liga: LaLiga 2x6  
-• Unibet: 1 1.84 · X 9.00 · 2 2.07 (sin margen 48%/10%/42%) · ventaja +31%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.84 (+31%) · Paf España 1.84 (+31%)  
+Actualizado 15/12/2026 05:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Totti vs Duka — 15/12 · 05:08
 
@@ -39,4 +20,23 @@ Hándicap Totti: −1.5 30% · −2.5 16%
 • Liga: Champions League B  
 • Unibet: 1 1.70 · X 5.25 · 2 2.75 (sin margen 51%/17%/32%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 5.25 (+16%) · Paf España 5.25 (+16%)  
+
+## Taz vs Duka — 15/12 · 05:20
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Taz** @ **1.91** (Unibet) · prob 56% vs casas 46% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 104.151 partidos)  
+Goles esperados: Taz 3.08 · Duka 2.26  
+Ganador: Taz 56% · empate 19% · Duka 25%  
+Total: más de 5.5 goles 44% · menos 56%  
+Hándicap Taz: −1.5 38% · −2.5 23%  
+🔎 **Claves**  
+• Forma: Taz ✅❌✅✅❌ | Duka ✅❌❌❌❌  
+• Partidos: Taz 1581 | Duka 1482  
+• Liga: Champions League B  
+• Unibet: 1 1.91 · X 4.25 · 2 2.60 (sin margen 46%/21%/34%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.91 (+7%) · Paf España 1.91 (+7%)  
 

@@ -951,9 +951,6 @@
   "cbb|2026-12-18|UC Davis Aggies|Idaho State Bengals",
   "cbb|2026-12-18|Oklahoma Sooners|Jackson State Tigers",
   "cbb|2026-12-18|Oregon State Beavers|Cleveland State Vikings",
-  "fc|2419354",
-  "fc|2419635",
-  "fc|2419636",
   "fc|2419111",
   "fc|2418692",
   "fc|2419643",
@@ -1953,7 +1950,10 @@
   "fc|2431087",
   "fc|2430784",
   "fc|2431092",
-  "fc|2431090"
+  "fc|2431090",
+  "fc|2431095",
+  "fc|2430434",
+  "fc|2430433"
  ],
  "signals": [
   {
@@ -17302,31 +17302,6 @@
    "bajas": "Jacksonville Jaguars: 1 fuera, 24 duda (Matt Dickerson); Pittsburgh Steelers: 2 fuera, 23 duda (Donte Kent, DeShon Elliott)",
    "considered": true,
    "placed": false
-  },
-  {
-   "market": "A",
-   "pick": "Mbaba",
-   "odds": 1.53,
-   "book": "Unibet",
-   "implied": 0.576,
-   "edge": 0.149,
-   "sin_stake": true,
-   "p": 0.751,
-   "key": "fc|2426832",
-   "match": "mixes vs Mbaba",
-   "start": "2026-12-12T03:35:00+00:00",
-   "league": "🎮⚽ FC 27 · Club World Cup",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle mixes vs Mbaba (Club World Cup): goles esperados 2.68-4.50, 1X2 13%/12%/75%. Sin cuotas de casa.",
-   "captured": "2026-12-12T03:23",
-   "version": "163d07a",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "2-3",
-   "result": true,
-   "close_p": null,
-   "logged": true
   },
   {
    "market": "A",
@@ -39105,7 +39080,11 @@
    "version": "37375d0",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "1-1",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -39121,26 +39100,16 @@
    "start": "2026-12-15T03:38:00+00:00",
    "league": "🎮⚽ FC 27 · LaLiga 2x6",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 104.131 partidos)",
-    "Goles esperados: rostyk 6.29 · URIST 4.51",
-    "Ganador: rostyk 71% · empate 11% · URIST 18%",
-    "Total: más de 10.5 goles 51% · menos 49%",
-    "Hándicap rostyk: −1.5 53% · −2.5 41%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: rostyk ➖✅❌✅✅ | URIST ❌❌❌❌❌",
-    "• Partidos: rostyk 548 | URIST 256",
-    "• Liga: LaLiga 2x6",
-    "• Unibet: 1 1.84 · X 9.00 · 2 2.07 (sin margen 48%/10%/42%) · ventaja +31%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.84 (+31%) · Paf España 1.84 (+31%)"
-   ],
    "context": "EA FC Esoccer Battle rostyk vs URIST (LaLiga 2x6): goles esperados 6.29-4.51, 1X2 71%/11%/18%. Sin cuotas de casa.",
    "captured": "2026-12-15T03:32",
    "version": "041d38c",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "6-3",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "D",
@@ -39175,7 +39144,44 @@
    "version": "041d38c",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "anunciada": true
+  },
+  {
+   "market": "H",
+   "pick": "Taz",
+   "odds": 1.91,
+   "book": "Unibet",
+   "implied": 0.458,
+   "edge": 0.074,
+   "sin_stake": true,
+   "p": 0.562,
+   "key": "fc|2431095",
+   "match": "Taz vs Duka",
+   "start": "2026-12-15T04:20:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 104.151 partidos)",
+    "Goles esperados: Taz 3.08 · Duka 2.26",
+    "Ganador: Taz 56% · empate 19% · Duka 25%",
+    "Total: más de 5.5 goles 44% · menos 56%",
+    "Hándicap Taz: −1.5 38% · −2.5 23%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Taz ✅❌✅✅❌ | Duka ✅❌❌❌❌",
+    "• Partidos: Taz 1581 | Duka 1482",
+    "• Liga: Champions League B",
+    "• Unibet: 1 1.91 · X 4.25 · 2 2.60 (sin margen 46%/21%/34%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 1.91 (+7%) · Paf España 1.91 (+7%)"
+   ],
+   "context": "EA FC Esoccer Battle Taz vs Duka (Champions League B): goles esperados 3.08-2.26, 1X2 56%/19%/25%. Sin cuotas de casa.",
+   "captured": "2026-12-15T04:01",
+   "version": "92c0bfb",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "anunciada": true
   }
  ],
  "bank": {
@@ -39638,7 +39644,7 @@
  },
  "scoreboard_id": 156,
  "scoreboard_text": "📊 <b>MARCADOR DEL BOT</b>\n━━━━━━━━━━━━━━━\n🟩 Ganadas: <b>11</b> (37 %)\n🟥 Perdidas: <b>19</b> (63 %)\n⏳ En juego: 0\n\nÚltimas 30:\n🟥🟥🟥🟩🟥🟩🟥🟥🟥🟥🟥🟥🟥🟥🟩🟥🟥🟩🟩🟩🟩🟩🟥🟥🟥🟥🟩🟩🟥🟩\n━━━━━━━━━━━━━━━\n💵 Beneficio -17.17 $ · ROI -30.9 %\n📐 CLV medio +2.5 % (cuota cogida vs cierre)\n💰 Banca: <b>82.83 €</b> (-17.17 € desde 100 €) · libre 82.83 €{\"inline_keyboard\": [[{\"text\": \"\\ud83d\\udcc8 Ver historial completo y fallos\", \"url\": \"https://github.com/STAMFORD313/analista313/blob/main/ESTADISTICAS.md\"}], [{\"text\": \"\\u26bd F\\u00fatbol\", \"callback_data\": \"dep:futbol\"}, {\"text\": \"\\ud83c\\udfc0 NBA\\u00b7NCAA\", \"callback_data\": \"dep:nba\"}, {\"text\": \"\\ud83c\\udfc8 NFL\\u00b7NCAA\", \"callback_data\": \"dep:nfl\"}], [{\"text\": \"\\ud83c\\udfc6 Champions\\u00b7Europa\", \"callback_data\": \"dep:europa\"}, {\"text\": \"\\ud83c\\udfd2 NHL\", \"callback_data\": \"dep:nhl\"}, {\"text\": \"\\u26be MLB\", \"callback_data\": \"dep:mlb\"}], [{\"text\": \"\\ud83e\\udd4a UFC\", \"callback_data\": \"dep:ufc\"}, {\"text\": \"\\ud83c\\udfbe Tenis\", \"callback_data\": \"dep:tenis\"}, {\"text\": \"\\ud83c\\udfae CS2\", \"callback_data\": \"dep:cs2\"}], [{\"text\": \"\\ud83d\\udc09 Dota 2\", \"callback_data\": \"dep:dota2\"}, {\"text\": \"\\ud83e\\uddd9 LoL\", \"callback_data\": \"dep:lol\"}, {\"text\": \"\\ud83d\\udd2b R6 Siege\", \"callback_data\": \"dep:r6\"}], [{\"text\": \"\\ud83d\\udcf1 MLBB\", \"callback_data\": \"dep:mlbb\"}, {\"text\": \"\\ud83c\\udfae\\u26bd FC 27\", \"callback_data\": \"dep:fc\"}]]}",
- "fc_sent": "2026-12-14T23:58:18.483359+00:00",
+ "fc_sent": "2026-12-15T04:01:08.320677+00:00",
  "sgp": {
   "N1|2026-12-06|Den Haag|Excelsior": {
    "match": "Den Haag vs Excelsior",
@@ -40241,7 +40247,8 @@
   "nba|2026-12-15|Houston Rockets|New York Knicks",
   "nba|2026-12-15|Los Angeles Lakers|New Orleans Pelicans",
   "nba|2026-12-15|Utah Jazz|Minnesota Timberwolves",
-  "nba|2026-12-16|Cleveland Cavaliers|San Antonio Spurs"
+  "nba|2026-12-16|Cleveland Cavaliers|San Antonio Spurs",
+  "nba|2026-12-16|Portland Trail Blazers|Denver Nuggets"
  ],
  "radar_date": "2026-12-14",
  "sgp_res_sent": "2026-12-14T22:58:47.539164+00:00"
