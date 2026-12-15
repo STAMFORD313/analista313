@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 15/12/2026 08:32 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 15/12/2026 09:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Flewless_phoenix vs Edwardson — 15/12 · 08:36
+## Gaga vs borees — 15/12 · 09:04
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Edwardson** @ **4.10** (Unibet) · prob 27% vs casas 21% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana borees** @ **2.32** (Unibet) · prob 49% vs casas 37% · ventaja +13%
+
+- ✅ Valor: ventaja +13% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 104.355 partidos)  
+Goles esperados: Gaga 2.23 · borees 2.70  
+Ganador: Gaga 30% · empate 21% · borees 49%  
+Total: más de 4.5 goles 55% · menos 45%  
+Hándicap borees: −1.5 31% · −2.5 17%  
+🔎 **Claves**  
+• Forma: Gaga ➖✅❌✅❌ | borees ✅✅✅❌✅  
+• Partidos: Gaga 1580 | borees 1386  
+• Liga: Ligue 1  
+• Unibet: 1 2.48 · X 3.15 · 2 2.32 (sin margen 35%/28%/37%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.32 (+13%) · Paf España 2.32 (+13%)  
+
+## Int1liGenT vs Paka — 15/12 · 09:04
+
+👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Int1liGenT** @ **2.32** (Unibet) · prob 48% vs casas 38% · ventaja +12%
 
 - ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 104.328 partidos)  
-Goles esperados: Flewless_phoenix 3.04 · Edwardson 2.42  
-Ganador: Flewless_phoenix 53% · empate 19% · Edwardson 27%  
-Total: más de 5.5 goles 46% · menos 54%  
-Hándicap Flewless_phoenix: −1.5 35% · −2.5 20%  
+📊 **Escenarios** (Poisson por jugador, 104.355 partidos)  
+Goles esperados: Int1liGenT 3.30 · Paka 2.80  
+Ganador: Int1liGenT 48% · empate 19% · Paka 33%  
+Total: más de 6.5 goles 41% · menos 59%  
+Hándicap Int1liGenT: −1.5 34% · −2.5 20%  
 🔎 **Claves**  
-• Forma: Flewless_phoenix ✅✅❌✅✅ | Edwardson ✅✅❌❌❌  
-• Partidos: Flewless_phoenix 259 | Edwardson 1802  
-• Liga: Europa League  
-• Unibet: 1 1.41 · X 5.00 · 2 4.10 (sin margen 62%/17%/21%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 4.10 (+12%) · Paf España 4.10 (+12%)  
+• Forma: Int1liGenT ✅❌✅❌❌ | Paka ❌❌❌❌❌  
+• Partidos: Int1liGenT 631 | Paka 1437  
+• Liga: Ligue 1  
+• Unibet: 1 2.32 · X 4.30 · 2 2.07 (sin margen 38%/20%/42%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.32 (+12%) · Paf España 2.32 (+12%)  
 
-## MeLToSik vs Jekunam — 15/12 · 08:48
+## MeLToSik vs Flewless_phoenix — 15/12 · 09:10
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana MeLToSik** @ **3.10** (Unibet) · prob 34% vs casas 28% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana MeLToSik** @ **6.25** (Unibet) · prob 23% vs casas 14% · ventaja +44%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +44% (mín. 20% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 104.328 partidos)  
-Goles esperados: MeLToSik 2.31 · Jekunam 2.51  
-Ganador: MeLToSik 34% · empate 22% · Jekunam 44%  
-Total: más de 4.5 goles 53% · menos 47%  
-Hándicap Jekunam: −1.5 27% · −2.5 14%  
+📊 **Escenarios** (Poisson por jugador, 104.355 partidos)  
+Goles esperados: MeLToSik 2.24 · Flewless_phoenix 3.08  
+Ganador: MeLToSik 23% · empate 19% · Flewless_phoenix 58%  
+Total: más de 5.5 goles 44% · menos 56%  
+Hándicap Flewless_phoenix: −1.5 38% · −2.5 23%  
 🔎 **Claves**  
-• Forma: MeLToSik ❌❌✅❌✅ | Jekunam ❌❌✅❌❌  
-• Partidos: MeLToSik 1772 | Jekunam 1694  
-• Liga: Europa League  
-• Unibet: 1 3.10 · X 3.70 · 2 1.81 (sin margen 28%/24%/48%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.10 (+6%) · Paf España 3.10 (+6%)  
+• Forma: MeLToSik ✅❌✅➖❌ | Flewless_phoenix ❌✅✅➖✅  
+• Partidos: MeLToSik 1774 | Flewless_phoenix 261  
+• Liga: Champions League AFC  
+• Unibet: 1 6.25 · X 4.50 · 2 1.29 (sin margen 14%/19%/67%) · ventaja +44%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.25 (+44%) · Paf España 6.25 (+44%)  
 
