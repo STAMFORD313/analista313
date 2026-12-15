@@ -1,61 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 15/12/2026 21:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 15/12/2026 21:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## lzrn vs hit — 15/12 · 21:22
+## Krkula vs chevare — 15/12 · 21:58
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana hit** @ **2.00** (Unibet) · prob 61% vs casas 43% · ventaja +21%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Krkula** @ **2.48** (Unibet) · prob 48% vs casas 35% · ventaja +19%
 
-- ✅ Valor: ventaja +21% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 105.007 partidos)  
-Goles esperados: lzrn 2.21 · hit 3.30  
-Ganador: lzrn 21% · empate 18% · hit 61%  
-Total: más de 5.5 goles 47% · menos 53%  
-Hándicap hit: −1.5 42% · −2.5 27%  
+📊 **Escenarios** (Poisson por jugador, 105.036 partidos)  
+Goles esperados: Krkula 3.95 · chevare 3.56  
+Ganador: Krkula 48% · empate 17% · chevare 35%  
+Total: más de 7.5 goles 48% · menos 52%  
+Hándicap Krkula: −1.5 34% · −2.5 22%  
 🔎 **Claves**  
-• Forma: lzrn ❌✅➖❌✅ | hit ✅✅➖✅➖  
-• Partidos: lzrn 1145 | hit 1119  
+• Forma: Krkula ❌✅✅❌➖ | chevare ❌➖✅❌➖  
+• Partidos: Krkula 1120 | chevare 1052  
 • Liga: Premier League  
-• Unibet: 1 2.95 · X 3.15 · 2 2.00 (sin margen 29%/27%/43%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.00 (+21%) · Paf España 2.00 (+21%)  
+• Unibet: 1 2.48 · X 4.60 · 2 1.91 (sin margen 35%/19%/46%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.48 (+19%) · Paf España 2.48 (+19%)  
 
-## Noltzer vs malverz — 15/12 · 21:28
+## Shinobu vs ramzes — 15/12 · 22:08
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana malverz** @ **2.45** (Unibet) · prob 50% vs casas 36% · ventaja +24%
+👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana ramzes** @ **2.20** (Unibet) · prob 56% vs casas 40% · ventaja +22%
 
-- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 105.007 partidos)  
-Goles esperados: Noltzer 2.97 · malverz 3.46  
-Ganador: Noltzer 32% · empate 18% · malverz 50%  
-Total: más de 6.5 goles 46% · menos 54%  
-Hándicap malverz: −1.5 34% · −2.5 21%  
+📊 **Escenarios** (Poisson por jugador, 105.036 partidos)  
+Goles esperados: Shinobu 2.68 · ramzes 3.54  
+Ganador: Shinobu 27% · empate 18% · ramzes 56%  
+Total: más de 6.5 goles 43% · menos 57%  
+Hándicap ramzes: −1.5 39% · −2.5 25%  
 🔎 **Claves**  
-• Forma: Noltzer ❌❌✅❌✅ | malverz ✅✅✅✅➖  
-• Partidos: Noltzer 489 | malverz 487  
-• Liga: Europa League  
-• Unibet: 1 1.81 · X 5.50 · 2 2.45 (sin margen 48%/16%/36%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.45 (+24%) · Paf España 2.45 (+24%)  
-
-## Firminho vs pikalicaaa — 15/12 · 21:43
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **6.00** (Unibet) · prob 20% vs casas 15% · ventaja +18%
-
-- ✅ Valor: ventaja +18% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 105.007 partidos)  
-Goles esperados: Firminho 3.06 · pikalicaaa 2.52  
-Ganador: Firminho 48% · empate 20% · pikalicaaa 32%  
-Total: más de 5.5 goles 49% · menos 51%  
-Hándicap Firminho: −1.5 34% · −2.5 20%  
-🔎 **Claves**  
-• Forma: Firminho ✅✅✅✅❌ | pikalicaaa ✅❌❌❌❌  
-• Partidos: Firminho 1348 | pikalicaaa 1140  
-• Liga: Serie A  
-• Unibet: 1 1.83 · X 6.00 · 2 2.38 (sin margen 48%/15%/37%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.00 (+18%) · Paf España 6.00 (+18%)  
+• Forma: Shinobu ❌➖➖➖➖ | ramzes ➖✅➖✅✅  
+• Partidos: Shinobu 2224 | ramzes 1558  
+• Liga: Copa America  
+• Unibet: 1 2.07 · X 4.80 · 2 2.20 (sin margen 42%/18%/40%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.20 (+22%) · Paf España 2.20 (+22%)  
 
