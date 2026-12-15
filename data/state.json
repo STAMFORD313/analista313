@@ -963,9 +963,6 @@
   "wta|2026-12-17|Aneta Kucmova|Jenny Lim",
   "wta|2026-12-17|Joanna Garland|Ekaterine Gorgodze",
   "wta|2026-12-17|Ekaterina Alexandrova|Mia Ristic",
-  "fc|2420863",
-  "fc|2421582",
-  "fc|2421042",
   "fc|2421263",
   "fc|2421108",
   "fc|2421046",
@@ -1965,7 +1962,10 @@
   "fc|2433127",
   "fc|2431981",
   "fc|2433287",
-  "fc|2433286"
+  "fc|2433286",
+  "fc|2432730",
+  "fc|2432726",
+  "fc|2432403"
  ],
  "signals": [
   {
@@ -12742,31 +12742,6 @@
    "result": true,
    "fuente": "ESPN",
    "score": "2-1",
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "Dicca",
-   "odds": 2.0,
-   "book": "Unibet",
-   "implied": 0.436,
-   "edge": 0.133,
-   "sin_stake": true,
-   "p": 0.567,
-   "key": "fc|2428207",
-   "match": "Dicca vs lzrn",
-   "start": "2026-12-12T20:58:00+00:00",
-   "league": "🎮⚽ FC 27 · Premier League",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Dicca vs lzrn (Premier League): goles esperados 3.69-2.69, 1X2 57%/17%/26%. Sin cuotas de casa.",
-   "captured": "2026-12-12T19:27",
-   "version": "86d16a2",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "3-3",
-   "result": false,
    "close_p": null,
    "logged": true
   },
@@ -28027,7 +28002,11 @@
    "version": "fc2d2eb",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-4",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -28043,20 +28022,6 @@
    "start": "2026-12-15T21:08:00+00:00",
    "league": "🎮⚽ FC 27 · Copa America",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 105.036 partidos)",
-    "Goles esperados: Shinobu 2.68 · ramzes 3.54",
-    "Ganador: Shinobu 27% · empate 18% · ramzes 56%",
-    "Total: más de 6.5 goles 43% · menos 57%",
-    "Hándicap ramzes: −1.5 39% · −2.5 25%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Shinobu ❌➖➖➖➖ | ramzes ➖✅➖✅✅",
-    "• Partidos: Shinobu 2224 | ramzes 1558",
-    "• Liga: Copa America",
-    "• Unibet: 1 2.07 · X 4.80 · 2 2.20 (sin margen 42%/18%/40%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.20 (+22%) · Paf España 2.20 (+22%)"
-   ],
    "context": "EA FC Esoccer Battle Shinobu vs ramzes (Copa America): goles esperados 2.68-3.54, 1X2 27%/18%/56%. Sin cuotas de casa.",
    "captured": "2026-12-15T20:46",
    "version": "aa39f41",
@@ -28079,27 +28044,17 @@
    "start": "2026-12-15T20:58:00+00:00",
    "league": "🎮⚽ FC 27 · Premier League",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 105.036 partidos)",
-    "Goles esperados: Krkula 3.95 · chevare 3.56",
-    "Ganador: Krkula 48% · empate 17% · chevare 35%",
-    "Total: más de 7.5 goles 48% · menos 52%",
-    "Hándicap Krkula: −1.5 34% · −2.5 22%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Krkula ❌✅✅❌➖ | chevare ❌➖✅❌➖",
-    "• Partidos: Krkula 1120 | chevare 1052",
-    "• Liga: Premier League",
-    "• Unibet: 1 2.48 · X 4.60 · 2 1.91 (sin margen 35%/19%/46%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.48 (+19%) · Paf España 2.48 (+19%)"
-   ],
    "context": "EA FC Esoccer Battle Krkula vs chevare (Premier League): goles esperados 3.95-3.56, 1X2 48%/17%/35%. Sin cuotas de casa.",
    "captured": "2026-12-15T20:46",
    "version": "aa39f41",
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "4-1",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -28119,7 +28074,11 @@
    "captured": "2026-12-15T20:46",
    "version": "aa39f41",
    "bajas": "",
-   "considered": true
+   "considered": true,
+   "score": "2-0",
+   "result": false,
+   "close_p": null,
+   "logged": true
   }
  ],
  "bank": {
