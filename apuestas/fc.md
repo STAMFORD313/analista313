@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 15/12/2026 01:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 15/12/2026 02:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## v1zzy vs tizzy — 15/12 · 02:27
 
@@ -37,6 +37,44 @@ Hándicap tizzy: −1.5 80% · −2.5 67%
 • Partidos: tizzy 852 | kkikus 1587  
 • Liga: Champions League B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Totti vs Duka — 15/12 · 02:48
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Empate** @ **5.20** (Unibet) · prob 23% vs casas 17% · ventaja +17%
+
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 104.032 partidos)  
+Goles esperados: Totti 2.38 · Duka 1.98  
+Ganador: Totti 47% · empate 23% · Duka 31%  
+Total: más de 4.5 goles 44% · menos 56%  
+Hándicap Totti: −1.5 29% · −2.5 15%  
+🔎 **Claves**  
+• Forma: Totti ✅❌❌➖✅ | Duka ❌➖✅❌❌  
+• Partidos: Totti 1567 | Duka 1472  
+• Liga: World Cup B  
+• Unibet: 1 1.68 · X 5.20 · 2 2.85 (sin margen 52%/17%/31%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.20 (+17%) · Paf España 5.20 (+17%)  
+
+## Ganger_29 vs Lumix — 15/12 · 02:48
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Ganger_29** @ **2.75** (Unibet) · prob 39% vs casas 32% · ventaja +8%
+
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 104.032 partidos)  
+Goles esperados: Ganger_29 2.60 · Lumix 2.68  
+Ganador: Ganger_29 39% · empate 21% · Lumix 40%  
+Total: más de 5.5 goles 43% · menos 57%  
+Hándicap Lumix: −1.5 26% · −2.5 14%  
+🔎 **Claves**  
+• Forma: Ganger_29 ✅✅✅✅✅ | Lumix ❌✅➖❌❌  
+• Partidos: Ganger_29 1476 | Lumix 1630  
+• Liga: World Cup B  
+• Unibet: 1 2.75 · X 3.60 · 2 1.97 (sin margen 32%/24%/44%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.75 (+7%) · Paf España 2.75 (+7%)  
 
 ## tizzy vs v1zzy — 15/12 · 03:27
 
