@@ -1,63 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 15/12/2026 13:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## why vs TikitakaMaster — 15/12 · 13:26
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana TikitakaMaster** @ **1.32** (Unibet) · prob 81% vs casas 66% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 104.547 partidos)  
-Goles esperados: why 2.92 · TikitakaMaster 5.63  
-Ganador: why 10% · empate 9% · TikitakaMaster 81%  
-Total: más de 8.5 goles 48% · menos 52%  
-Hándicap TikitakaMaster: −1.5 66% · −2.5 52%  
-🔎 **Claves**  
-• Forma: why ✅❌❌❌❌ | TikitakaMaster ✅✅✅✅❌  
-• Partidos: why 1028 | TikitakaMaster 1114  
-• Liga: Champions League A 2x6  
-• Unibet: 1 4.40 · X 6.00 · 2 1.32 (sin margen 20%/14%/66%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.32 (+7%) · Paf España 1.32 (+7%)  
-
-## v1nn vs cl1vlind — 15/12 · 13:37
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana v1nn** @ **2.14** (Unibet) · prob 59% vs casas 41% · ventaja +26%
-
-- ✅ Valor: ventaja +26% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 104.570 partidos)  
-Goles esperados: v1nn 4.35 · cl1vlind 3.29  
-Ganador: v1nn 59% · empate 15% · cl1vlind 26%  
-Total: más de 7.5 goles 49% · menos 51%  
-Hándicap v1nn: −1.5 43% · −2.5 30%  
-🔎 **Claves**  
-• Forma: v1nn ✅❌✅➖✅ | cl1vlind ❌❌❌❌✅  
-• Partidos: v1nn 1331 | cl1vlind 1367  
-• Liga: Champions League B  
-• Unibet: 1 2.14 · X 4.20 · 2 2.25 (sin margen 41%/21%/39%) · ventaja +26%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.14 (+27%) · Paf España 2.14 (+27%)  
-
-## MeLToSik vs Flewless_phoenix — 15/12 · 13:40
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana MeLToSik** @ **5.00** (Unibet) · prob 22% vs casas 17% · ventaja +11%
-
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 104.570 partidos)  
-Goles esperados: MeLToSik 2.30 · Flewless_phoenix 3.22  
-Ganador: MeLToSik 22% · empate 18% · Flewless_phoenix 60%  
-Total: más de 5.5 goles 47% · menos 53%  
-Hándicap Flewless_phoenix: −1.5 39% · −2.5 24%  
-🔎 **Claves**  
-• Forma: MeLToSik ➖❌❌❌➖ | Flewless_phoenix ❌❌❌✅✅  
-• Partidos: MeLToSik 1789 | Flewless_phoenix 275  
-• Liga: LaLiga  
-• Unibet: 1 5.00 · X 4.80 · 2 1.34 (sin margen 17%/18%/65%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.00 (+11%) · Paf España 5.00 (+11%)  
+Actualizado 15/12/2026 13:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Flewless_phoenix vs Jekunam — 15/12 · 13:52
 
@@ -77,4 +20,61 @@ Hándicap Flewless_phoenix: −1.5 35% · −2.5 21%
 • Liga: LaLiga  
 • Unibet: 1 2.30 · X 4.50 · 2 2.04 (sin margen 38%/19%/43%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.30 (+20%) · Paf España 2.30 (+20%)  
+
+## MeLToSik vs DaVa — 15/12 · 14:04
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana DaVa** @ **1.72** (Unibet) · prob 64% vs casas 51% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 104.597 partidos)  
+Goles esperados: MeLToSik 1.80 · DaVa 2.92  
+Ganador: MeLToSik 18% · empate 19% · DaVa 64%  
+Total: más de 4.5 goles 51% · menos 49%  
+Hándicap DaVa: −1.5 42% · −2.5 25%  
+🔎 **Claves**  
+• Forma: MeLToSik ❌❌❌➖➖ | DaVa ✅✅➖✅✅  
+• Partidos: MeLToSik 1790 | DaVa 1789  
+• Liga: LaLiga  
+• Unibet: 1 3.85 · X 3.25 · 2 1.72 (sin margen 23%/27%/51%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.72 (+10%) · Paf España 1.72 (+10%)  
+
+## Jekunam vs Edwardson — 15/12 · 14:04
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Empate** @ **4.70** (Unibet) · prob 22% vs casas 19% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 104.597 partidos)  
+Goles esperados: Jekunam 2.35 · Edwardson 2.24  
+Ganador: Jekunam 42% · empate 22% · Edwardson 36%  
+Total: más de 4.5 goles 48% · menos 52%  
+Hándicap Jekunam: −1.5 25% · −2.5 13%  
+🔎 **Claves**  
+• Forma: Jekunam ✅❌❌❌➖ | Edwardson ✅❌✅✅❌  
+• Partidos: Jekunam 1713 | Edwardson 1820  
+• Liga: LaLiga  
+• Unibet: 1 2.00 · X 4.70 · 2 2.32 (sin margen 44%/19%/38%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.70 (+6%) · Paf España 4.70 (+6%)  
+
+## Edwardson vs Flewless_phoenix — 15/12 · 14:16
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Edwardson** @ **4.60** (Unibet) · prob 26% vs casas 19% · ventaja +21%
+
+- ✅ Valor: ventaja +21% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 104.597 partidos)  
+Goles esperados: Edwardson 2.34 · Flewless_phoenix 2.99  
+Ganador: Edwardson 26% · empate 19% · Flewless_phoenix 54%  
+Total: más de 5.5 goles 44% · menos 56%  
+Hándicap Flewless_phoenix: −1.5 35% · −2.5 21%  
+🔎 **Claves**  
+• Forma: Edwardson ✅❌✅✅❌ | Flewless_phoenix ❌✅✅✅❌  
+• Partidos: Edwardson 1820 | Flewless_phoenix 277  
+• Liga: LaLiga  
+• Unibet: 1 4.60 · X 5.50 · 2 1.32 (sin margen 19%/16%/65%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.60 (+21%) · Paf España 4.60 (+21%)  
 
