@@ -1,44 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 15/12/2026 16:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 15/12/2026 16:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Dicca vs lzrn — 15/12 · 16:28
+## malverz vs Han — 15/12 · 16:46
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Dicca** @ **2.15** (Unibet) · prob 59% vs casas 40% · ventaja +27%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana malverz** @ **1.96** (Unibet) · prob 56% vs casas 44% · ventaja +9%
 
-- ✅ Valor: ventaja +27% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 104.741 partidos)  
-Goles esperados: Dicca 3.80 · lzrn 2.70  
-Ganador: Dicca 59% · empate 17% · lzrn 24%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap Dicca: −1.5 43% · −2.5 29%  
+📊 **Escenarios** (Poisson por jugador, 104.769 partidos)  
+Goles esperados: malverz 3.87 · Han 3.12  
+Ganador: malverz 55% · empate 17% · Han 28%  
+Total: más de 6.5 goles 55% · menos 45%  
+Hándicap malverz: −1.5 38% · −2.5 25%  
 🔎 **Claves**  
-• Forma: Dicca ➖➖✅✅❌ | lzrn ➖❌✅❌❌  
-• Partidos: Dicca 1305 | lzrn 1127  
-• Liga: Champions League B  
-• Unibet: 1 2.15 · X 3.95 · 2 2.30 (sin margen 40%/22%/38%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.15 (+27%) · Paf España 2.15 (+27%)  
-
-## Shinobu vs ramzes — 15/12 · 16:28
-
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana ramzes** @ **2.35** (Unibet) · prob 51% vs casas 37% · ventaja +20%
-
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 104.741 partidos)  
-Goles esperados: Shinobu 2.56 · ramzes 3.19  
-Ganador: Shinobu 30% · empate 19% · ramzes 51%  
-Total: más de 5.5 goles 51% · menos 49%  
-Hándicap ramzes: −1.5 35% · −2.5 21%  
-🔎 **Claves**  
-• Forma: Shinobu ✅❌❌❌❌ | ramzes ➖✅✅✅❌  
-• Partidos: Shinobu 2204 | ramzes 1538  
-• Liga: Eredivisie  
-• Unibet: 1 1.92 · X 5.00 · 2 2.35 (sin margen 45%/17%/37%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.35 (+20%) · Paf España 2.35 (+20%)  
+• Forma: malverz ✅✅✅✅✅ | Han ➖❌❌✅✅  
+• Partidos: malverz 471 | Han 416  
+• Liga: Serie A  
+• Unibet: 1 1.96 · X 4.60 · 2 2.38 (sin margen 44%/19%/37%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.96 (+9%) · Paf España 1.96 (+9%)  
 
 ## lzrn vs hit — 15/12 · 16:52
 
