@@ -1,12 +1,12 @@
 {
  "nba": {
-  "kambi": 11,
+  "kambi": 9,
   "ejemplo_kambi": [
-   "Detroit Pistons vs Brooklyn Nets 2026-12-15 00:11:00+00:00",
-   "Charlotte Hornets vs Toronto Raptors 2026-12-15 00:11:00+00:00",
-   "Boston Celtics vs Washington Wizards 2026-12-15 00:43:00+00:00"
+   "Boston Celtics vs Washington Wizards 2026-12-15 00:43:00+00:00",
+   "Dallas Mavericks vs Milwaukee Bucks 2026-12-15 01:10:00+00:00",
+   "Chicago Bulls vs Miami Heat 2026-12-15 01:10:00+00:00"
   ],
   "buscado": "Portland Trail Blazers vs Denver Nuggets 2026-12-16T04:00Z",
-  "hora": "2026-12-15 02:26"
+  "hora": "2026-12-15 02:57"
  }
 }
