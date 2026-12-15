@@ -1,80 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 15/12/2026 12:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 15/12/2026 12:43 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## dor1an vs cl1vlind — 15/12 · 12:15
+## borees vs Jokadinho — 15/12 · 12:48
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana cl1vlind** @ **2.18** (Unibet) · prob 54% vs casas 40% · ventaja +17%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana borees** @ **2.06** (Unibet) · prob 52% vs casas 42% · ventaja +8%
 
-- ✅ Valor: ventaja +17% (mín. 13% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 104.483 partidos)  
-Goles esperados: dor1an 2.92 · cl1vlind 3.51  
-Ganador: dor1an 29% · empate 18% · cl1vlind 54%  
-Total: más de 6.5 goles 46% · menos 54%  
-Hándicap cl1vlind: −1.5 35% · −2.5 22%  
+📊 **Escenarios** (Poisson por jugador, 104.547 partidos)  
+Goles esperados: borees 3.50 · Jokadinho 2.78  
+Ganador: borees 52% · empate 18% · Jokadinho 30%  
+Total: más de 6.5 goles 44% · menos 56%  
+Hándicap borees: −1.5 37% · −2.5 23%  
 🔎 **Claves**  
-• Forma: dor1an ✅➖❌❌✅ | cl1vlind ❌✅✅❌❌  
-• Partidos: dor1an 880 | cl1vlind 1361  
-• Liga: World Cup B  
-• Unibet: 1 2.45 · X 3.50 · 2 2.18 (sin margen 35%/25%/40%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.18 (+17%) · Paf España 2.18 (+17%)  
+• Forma: borees ➖✅❌✅➖ | Jokadinho ✅✅✅❌✅  
+• Partidos: borees 1399 | Jokadinho 1453  
+• Liga: World Cup A  
+• Unibet: 1 2.06 · X 4.35 · 2 2.32 (sin margen 42%/20%/38%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.06 (+8%) · Paf España 2.06 (+8%)  
 
-## cl1vlind vs v1nn — 15/12 · 12:27
+## Flewless_phoenix vs Edwardson — 15/12 · 13:06
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana v1nn** @ **2.07** (Unibet) · prob 60% vs casas 42% · ventaja +23%
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Edwardson** @ **4.10** (Unibet) · prob 26% vs casas 21% · ventaja +8%
 
-- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 104.514 partidos)  
-Goles esperados: cl1vlind 3.31 · v1nn 4.42  
-Ganador: cl1vlind 25% · empate 15% · v1nn 60%  
-Total: más de 7.5 goles 51% · menos 49%  
-Hándicap v1nn: −1.5 44% · −2.5 30%  
+📊 **Escenarios** (Poisson por jugador, 104.547 partidos)  
+Goles esperados: Flewless_phoenix 2.95 · Edwardson 2.31  
+Ganador: Flewless_phoenix 54% · empate 20% · Edwardson 26%  
+Total: más de 5.5 goles 43% · menos 57%  
+Hándicap Flewless_phoenix: −1.5 35% · −2.5 20%  
 🔎 **Claves**  
-• Forma: cl1vlind ✅❌❌❌❌ | v1nn ✅✅✅✅✅  
-• Partidos: cl1vlind 1363 | v1nn 1327  
-• Liga: World Cup B  
-• Unibet: 1 2.30 · X 4.35 · 2 2.07 (sin margen 38%/20%/42%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.07 (+23%) · Paf España 2.07 (+23%)  
-
-## Flewless_phoenix vs MeLToSik — 15/12 · 12:30
-
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana MeLToSik** @ **5.75** (Unibet) · prob 23% vs casas 15% · ventaja +34%
-
-- ❌ Valor: ventaja +34% (mín. 17% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 104.514 partidos)  
-Goles esperados: Flewless_phoenix 3.12 · MeLToSik 2.30  
-Ganador: Flewless_phoenix 58% · empate 19% · MeLToSik 23%  
-Total: más de 5.5 goles 46% · menos 54%  
-Hándicap Flewless_phoenix: −1.5 38% · −2.5 23%  
-🔎 **Claves**  
-• Forma: Flewless_phoenix ❌✅✅❌❌ | MeLToSik ❌➖✅➖➖  
-• Partidos: Flewless_phoenix 271 | MeLToSik 1785  
+• Forma: Flewless_phoenix ❌❌❌❌✅ | Edwardson ❌➖➖✅❌  
+• Partidos: Flewless_phoenix 274 | Edwardson 1817  
 • Liga: Bundesliga  
-• Unibet: 1 1.27 · X 5.20 · 2 5.75 (sin margen 68%/17%/15%) · ventaja +34%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.75 (+34%) · Paf España 5.75 (+34%)  
+• Unibet: 1 1.38 · X 5.20 · 2 4.10 (sin margen 62%/17%/21%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.10 (+8%) · Paf España 4.10 (+8%)  
 
-## Jekunam vs Flewless_phoenix — 15/12 · 12:42
+## why vs TikitakaMaster — 15/12 · 13:26
 
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Flewless_phoenix** @ **2.25** (Unibet) · prob 53% vs casas 39% · ventaja +19%
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana TikitakaMaster** @ **1.32** (Unibet) · prob 81% vs casas 66% · ventaja +7%
 
-- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 104.514 partidos)  
-Goles esperados: Jekunam 2.73 · Flewless_phoenix 3.33  
-Ganador: Jekunam 29% · empate 18% · Flewless_phoenix 53%  
-Total: más de 6.5 goles 40% · menos 60%  
-Hándicap Flewless_phoenix: −1.5 35% · −2.5 21%  
+📊 **Escenarios** (Poisson por jugador, 104.547 partidos)  
+Goles esperados: why 2.92 · TikitakaMaster 5.63  
+Ganador: why 10% · empate 9% · TikitakaMaster 81%  
+Total: más de 8.5 goles 48% · menos 52%  
+Hándicap TikitakaMaster: −1.5 66% · −2.5 52%  
 🔎 **Claves**  
-• Forma: Jekunam ✅➖➖✅➖ | Flewless_phoenix ❌✅✅❌❌  
-• Partidos: Jekunam 1707 | Flewless_phoenix 271  
-• Liga: Bundesliga  
-• Unibet: 1 2.05 · X 4.60 · 2 2.25 (sin margen 42%/19%/39%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.25 (+19%) · Paf España 2.25 (+19%)  
+• Forma: why ✅❌❌❌❌ | TikitakaMaster ✅✅✅✅❌  
+• Partidos: why 1028 | TikitakaMaster 1114  
+• Liga: Champions League A 2x6  
+• Unibet: 1 4.40 · X 6.00 · 2 1.32 (sin margen 20%/14%/66%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.32 (+7%) · Paf España 1.32 (+7%)  
 

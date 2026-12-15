@@ -951,9 +951,6 @@
   "cbb|2026-12-18|UC Davis Aggies|Idaho State Bengals",
   "cbb|2026-12-18|Oklahoma Sooners|Jackson State Tigers",
   "cbb|2026-12-18|Oregon State Beavers|Cleveland State Vikings",
-  "fc|2420569",
-  "fc|2420051",
-  "fc|2420053",
   "fc|2420131",
   "fc|2420060",
   "fc|2420055",
@@ -1953,7 +1950,14 @@
   "fc|2432367",
   "fc|2432369",
   "fc|2432291",
-  "fc|2432372"
+  "fc|2432372",
+  "JPN|2026-12-16|Gamba Osaka|Kashiwa Reysol",
+  "JPN|2026-12-16|Kashima Antlers|Machida",
+  "POL|2026-12-16|Jagiellonia|Pogon Szczecin",
+  "POL|2026-12-17|Wisla Plock|Lech Poznan",
+  "fc|2432537",
+  "fc|2432376",
+  "fc|2432603"
  ],
  "signals": [
   {
@@ -3778,7 +3782,11 @@
    "version": "4b40335",
    "bajas": "Wieczysta Krakow: sin bajas; Radomiak Radom: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-1",
+   "clv": -0.022,
+   "logged": true
   },
   {
    "market": "A",
@@ -3798,7 +3806,11 @@
    "version": "4b40335",
    "bajas": "Tirol: sin bajas; Altach: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "0-3",
+   "clv": -0.08,
+   "logged": true
   },
   {
    "market": "A",
@@ -3818,7 +3830,11 @@
    "version": "4b40335",
    "bajas": "Motor Lublin: sin bajas; Widzew Lodz: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-3",
+   "clv": -0.009,
+   "logged": true
   },
   {
    "market": "H",
@@ -3838,7 +3854,11 @@
    "version": "4b40335",
    "bajas": "St. Gallen: sin bajas; Vaduz: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-2",
+   "clv": 0.035,
+   "logged": true
   },
   {
    "market": "A",
@@ -3858,7 +3878,11 @@
    "version": "4b40335",
    "bajas": "Zurich: sin bajas; Grasshoppers: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "clv": 0.05,
+   "logged": true
   },
   {
    "market": "H",
@@ -3878,7 +3902,11 @@
    "version": "4b40335",
    "bajas": "SK Rapid: sin bajas; Ried: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "4-0",
+   "clv": 0.033,
+   "logged": true
   },
   {
    "market": "A",
@@ -3898,7 +3926,11 @@
    "version": "4b40335",
    "bajas": "Slask Wroclaw: sin bajas; Gornik Zabrze: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-1",
+   "clv": -0.051,
+   "logged": true
   },
   {
    "market": "H",
@@ -3918,7 +3950,11 @@
    "version": "4b40335",
    "bajas": "Young Boys: sin bajas; Lausanne: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "5-1",
+   "clv": 0.007,
+   "logged": true
   },
   {
    "market": "D",
@@ -3938,7 +3974,11 @@
    "version": "4b40335",
    "bajas": "Rosario Central: sin bajas; River Plate: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "0-0",
+   "clv": 0.038,
+   "logged": true
   },
   {
    "market": "D",
@@ -3958,7 +3998,11 @@
    "version": "4b40335",
    "bajas": "New England Revolution: sin bajas; Charlotte: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-0",
+   "clv": 0.025,
+   "logged": true
   },
   {
    "market": "H",
@@ -3978,7 +4022,11 @@
    "version": "4b40335",
    "bajas": "Vancouver Whitecaps: 0 fuera, 5 duda; St. Louis City: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-0",
+   "clv": 0.007,
+   "logged": true
   },
   {
    "market": "H",
@@ -3998,7 +4046,11 @@
    "version": "4b40335",
    "bajas": "Yokohama F. Marinos: sin bajas; V-Varen Nagasaki: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-0",
+   "clv": 0.037,
+   "logged": true
   },
   {
    "market": "D",
@@ -4018,7 +4070,11 @@
    "version": "4b40335",
    "bajas": "Kyoto: sin bajas; Chiba: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-3",
+   "clv": 0.097,
+   "logged": true
   },
   {
    "market": "D",
@@ -4038,7 +4094,11 @@
    "version": "4b40335",
    "bajas": "Okayama: sin bajas; Kashiwa Reysol: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "0-0",
+   "clv": -0.003,
+   "logged": true
   },
   {
    "market": "A",
@@ -4058,7 +4118,11 @@
    "version": "4b40335",
    "bajas": "Sanfrecce Hiroshima: sin bajas; Kashima Antlers: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "3-1",
+   "clv": -0.018,
+   "logged": true
   },
   {
    "market": "A",
@@ -4078,7 +4142,11 @@
    "version": "4b40335",
    "bajas": "Avispa Fukuoka: sin bajas; FC Tokyo: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-3",
+   "clv": -0.078,
+   "logged": true
   },
   {
    "market": "H",
@@ -4098,7 +4166,11 @@
    "version": "4b40335",
    "bajas": "Nagoya Grampus: sin bajas; Mito: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-1",
+   "clv": 0.056,
+   "logged": true
   },
   {
    "market": "D",
@@ -4118,7 +4190,11 @@
    "version": "4b40335",
    "bajas": "Urawa Reds: sin bajas; Kawasaki Frontale: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-3",
+   "clv": 0.039,
+   "logged": true
   },
   {
    "market": "H",
@@ -4138,7 +4214,11 @@
    "version": "4b40335",
    "bajas": "Korona Kielce: sin bajas; Jagiellonia: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-1",
+   "clv": 0.045,
+   "logged": true
   },
   {
    "market": "A",
@@ -4158,7 +4238,11 @@
    "version": "4b40335",
    "bajas": "Luzern: sin bajas; Servette: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "4-2",
+   "clv": 0.04,
+   "logged": true
   },
   {
    "market": "A",
@@ -4178,7 +4262,11 @@
    "version": "4b40335",
    "bajas": "Grazer AK: sin bajas; Sturm Graz: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-3",
+   "clv": -0.018,
+   "logged": true
   },
   {
    "market": "H",
@@ -4198,7 +4286,11 @@
    "version": "4b40335",
    "bajas": "Salzburg: sin bajas; Wolfsberger AC: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "clv": 0.026,
+   "logged": true
   },
   {
    "market": "H",
@@ -4218,7 +4310,11 @@
    "version": "4b40335",
    "bajas": "Cracovia: sin bajas; Lech Poznan: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-4",
+   "clv": 0.091,
+   "logged": true
   },
   {
    "market": "H",
@@ -4238,7 +4334,11 @@
    "version": "4b40335",
    "bajas": "Lugano: sin bajas; Thun: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-1",
+   "clv": -0.056,
+   "logged": true
   },
   {
    "market": "H",
@@ -4258,7 +4358,11 @@
    "version": "4b40335",
    "bajas": "Sion: sin bajas; Basel: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "3-2",
+   "clv": 0.047,
+   "logged": true
   },
   {
    "market": "H",
@@ -4278,7 +4382,11 @@
    "version": "4b40335",
    "bajas": "LASK: sin bajas; Austria Vienna: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "4-1",
+   "clv": 0.036,
+   "logged": true
   },
   {
    "market": "H",
@@ -4298,7 +4406,11 @@
    "version": "4b40335",
    "bajas": "Bodo/Glimt: sin bajas; Sarpsborg 08: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-0",
+   "clv": -0.009,
+   "logged": true
   },
   {
    "market": "H",
@@ -4318,7 +4430,11 @@
    "version": "4b40335",
    "bajas": "Brann: sin bajas; Aalesund: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-2",
+   "clv": 0.034,
+   "logged": true
   },
   {
    "market": "A",
@@ -4338,7 +4454,11 @@
    "version": "4b40335",
    "bajas": "Fredrikstad: sin bajas; Molde: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "clv": -0.038,
+   "logged": true
   },
   {
    "market": "H",
@@ -4358,7 +4478,11 @@
    "version": "4b40335",
    "bajas": "Lillestrom: sin bajas; Tromso: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-3",
+   "clv": -0.039,
+   "logged": true
   },
   {
    "market": "H",
@@ -4378,7 +4502,11 @@
    "version": "4b40335",
    "bajas": "Rosenborg: sin bajas; KFUM Oslo: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "5-1",
+   "clv": 0.026,
+   "logged": true
   },
   {
    "market": "H",
@@ -4398,7 +4526,11 @@
    "version": "4b40335",
    "bajas": "Sandefjord: sin bajas; Valerenga: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "3-0",
+   "clv": -0.124,
+   "logged": true
   },
   {
    "market": "A",
@@ -4418,7 +4550,11 @@
    "version": "4b40335",
    "bajas": "Start: sin bajas; Kristiansund: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-3",
+   "clv": 0.047,
+   "logged": true
   },
   {
    "market": "H",
@@ -4438,7 +4574,11 @@
    "version": "4b40335",
    "bajas": "Viking: sin bajas; HamKam: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "3-0",
+   "clv": 0.009,
+   "logged": true
   },
   {
    "market": "H",
@@ -4458,7 +4598,11 @@
    "version": "4b40335",
    "bajas": "GKS Katowice: sin bajas; Wisla: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "5-3",
+   "clv": 0.017,
+   "logged": true
   },
   {
    "market": "H",
@@ -16762,7 +16906,11 @@
    "version": "0889929",
    "bajas": "Guadalajara Chivas: 0 fuera, 1 duda; Cruz Azul: 1 fuera, 0 duda (Cristian Jimenez)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-1",
+   "clv": 0.091,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -16856,7 +17004,11 @@
    "version": "0889929",
    "bajas": "Piast Gliwice: sin bajas; Zaglebie: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "3-1",
+   "clv": 0.117,
+   "logged": true
   },
   {
    "market": "A",
@@ -17720,31 +17872,6 @@
    "placed": false
   },
   {
-   "market": "A",
-   "pick": "cl1vlind",
-   "odds": 2.14,
-   "book": "Unibet",
-   "implied": 0.406,
-   "edge": 0.246,
-   "sin_stake": true,
-   "p": 0.582,
-   "key": "fc|2426981",
-   "match": "dor1an vs cl1vlind",
-   "start": "2026-12-12T11:30:00+00:00",
-   "league": "🎮⚽ FC 27 · Bundesliga",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle dor1an vs cl1vlind (Bundesliga): goles esperados 2.48-3.20, 1X2 24%/18%/58%. Sin cuotas de casa.",
-   "captured": "2026-12-12T11:25",
-   "version": "94d3fa1",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "3-3",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
    "market": "H",
    "pick": "imagin",
    "odds": 3.05,
@@ -17766,31 +17893,6 @@
    "placed": false,
    "score": "2-2",
    "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "v1nn",
-   "odds": 2.28,
-   "book": "Unibet",
-   "implied": 0.381,
-   "edge": 0.218,
-   "sin_stake": true,
-   "p": 0.534,
-   "key": "fc|2426983",
-   "match": "cl1vlind vs v1nn",
-   "start": "2026-12-12T11:42:00+00:00",
-   "league": "🎮⚽ FC 27 · Bundesliga",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle cl1vlind vs v1nn (Bundesliga): goles esperados 3.23-3.82, 1X2 30%/17%/53%. Sin cuotas de casa.",
-   "captured": "2026-12-12T11:25",
-   "version": "94d3fa1",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "2-4",
-   "result": true,
    "close_p": null,
    "logged": true
   },
@@ -38601,7 +38703,11 @@
    "version": "44850a3",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-1",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -38617,26 +38723,16 @@
    "start": "2026-12-15T11:15:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 104.483 partidos)",
-    "Goles esperados: dor1an 2.92 · cl1vlind 3.51",
-    "Ganador: dor1an 29% · empate 18% · cl1vlind 54%",
-    "Total: más de 6.5 goles 46% · menos 54%",
-    "Hándicap cl1vlind: −1.5 35% · −2.5 22%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: dor1an ✅➖❌❌✅ | cl1vlind ❌✅✅❌❌",
-    "• Partidos: dor1an 880 | cl1vlind 1361",
-    "• Liga: World Cup B",
-    "• Unibet: 1 2.45 · X 3.50 · 2 2.18 (sin margen 35%/25%/40%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.18 (+17%) · Paf España 2.18 (+17%)"
-   ],
    "context": "EA FC Esoccer Battle dor1an vs cl1vlind (World Cup B): goles esperados 2.92-3.51, 1X2 29%/18%/54%. Sin cuotas de casa.",
    "captured": "2026-12-15T10:42",
    "version": "44850a3",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "1-0",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -38652,26 +38748,16 @@
    "start": "2026-12-15T11:30:00+00:00",
    "league": "🎮⚽ FC 27 · Bundesliga",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 104.514 partidos)",
-    "Goles esperados: Flewless_phoenix 3.12 · MeLToSik 2.30",
-    "Ganador: Flewless_phoenix 58% · empate 19% · MeLToSik 23%",
-    "Total: más de 5.5 goles 46% · menos 54%",
-    "Hándicap Flewless_phoenix: −1.5 38% · −2.5 23%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Flewless_phoenix ❌✅✅❌❌ | MeLToSik ❌➖✅➖➖",
-    "• Partidos: Flewless_phoenix 271 | MeLToSik 1785",
-    "• Liga: Bundesliga",
-    "• Unibet: 1 1.27 · X 5.20 · 2 5.75 (sin margen 68%/17%/15%) · ventaja +34%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 5.75 (+34%) · Paf España 5.75 (+34%)"
-   ],
    "context": "EA FC Esoccer Battle Flewless_phoenix vs MeLToSik (Bundesliga): goles esperados 3.12-2.30, 1X2 58%/19%/23%. Sin cuotas de casa.",
    "captured": "2026-12-15T11:11",
    "version": "c92e22c",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "5-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -38687,26 +38773,16 @@
    "start": "2026-12-15T11:27:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 104.514 partidos)",
-    "Goles esperados: cl1vlind 3.31 · v1nn 4.42",
-    "Ganador: cl1vlind 25% · empate 15% · v1nn 60%",
-    "Total: más de 7.5 goles 51% · menos 49%",
-    "Hándicap v1nn: −1.5 44% · −2.5 30%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: cl1vlind ✅❌❌❌❌ | v1nn ✅✅✅✅✅",
-    "• Partidos: cl1vlind 1363 | v1nn 1327",
-    "• Liga: World Cup B",
-    "• Unibet: 1 2.30 · X 4.35 · 2 2.07 (sin margen 38%/20%/42%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.07 (+23%) · Paf España 2.07 (+23%)"
-   ],
    "context": "EA FC Esoccer Battle cl1vlind vs v1nn (World Cup B): goles esperados 3.31-4.42, 1X2 25%/15%/60%. Sin cuotas de casa.",
    "captured": "2026-12-15T11:11",
    "version": "c92e22c",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-4",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -38722,23 +38798,246 @@
    "start": "2026-12-15T11:42:00+00:00",
    "league": "🎮⚽ FC 27 · Bundesliga",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 104.514 partidos)",
-    "Goles esperados: Jekunam 2.73 · Flewless_phoenix 3.33",
-    "Ganador: Jekunam 29% · empate 18% · Flewless_phoenix 53%",
-    "Total: más de 6.5 goles 40% · menos 60%",
-    "Hándicap Flewless_phoenix: −1.5 35% · −2.5 21%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Jekunam ✅➖➖✅➖ | Flewless_phoenix ❌✅✅❌❌",
-    "• Partidos: Jekunam 1707 | Flewless_phoenix 271",
-    "• Liga: Bundesliga",
-    "• Unibet: 1 2.05 · X 4.60 · 2 2.25 (sin margen 42%/19%/39%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.25 (+19%) · Paf España 2.25 (+19%)"
-   ],
    "context": "EA FC Esoccer Battle Jekunam vs Flewless_phoenix (Bundesliga): goles esperados 2.73-3.33, 1X2 29%/18%/53%. Sin cuotas de casa.",
    "captured": "2026-12-15T11:11",
    "version": "c92e22c",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "odds": 1.9,
+   "book": "Bet365",
+   "p": 0.496,
+   "implied": 0.496,
+   "edge": -0.057,
+   "key": "JPN|2026-12-16|Gamba Osaka|Kashiwa Reysol",
+   "match": "Gamba Osaka vs Kashiwa Reysol",
+   "pick": "Kashiwa Reysol",
+   "start": "2026-12-16T10:00:00+00:00",
+   "league": "🇯🇵 J1 League",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 1.18 - 1.48)",
+    "1 30% · X 27% · 2 43%",
+    "1X 57% · X2 70% · 12 73%",
+    "+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 54%",
+    "Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Gamba Osaka ❌❌✅➖✅ | Kashiwa Reysol ✅❌✅✅➖",
+    "• H2H: 24 desde 2012: 7V-5E-12D · 2.9 goles/partido · +2.5 en 62%",
+    "• Bajas: Gamba Osaka: sin bajas; Kashiwa Reysol: sin bajas",
+    "• Favorito de las casas: Kashiwa Reysol @ 1.90"
+   ],
+   "context": "Gamba Osaka vs Kashiwa Reysol (🇯🇵 J1 League). Modelo Poisson con historial desde 2005 y bajas: 1 30% X 27% 2 43%, +2.5 50%, ambos marcan 54%. Forma Gamba Osaka ❌❌✅➖✅, Kashiwa Reysol ✅❌✅✅➖ (✅ victoria ➖ empate ❌ derrota). H2H 24 desde 2012: 7V-5E-12D · 2.9 goles/partido · +2.5 en 62%. Bajas Gamba Osaka: ninguna. Bajas Kashiwa Reysol: ninguna.",
+   "captured": "2026-12-15T11:43",
+   "version": "014b498",
+   "bajas": "Gamba Osaka: sin bajas; Kashiwa Reysol: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "D",
+   "odds": 3.3,
+   "book": "Bet365",
+   "p": 0.285,
+   "implied": 0.285,
+   "edge": -0.06,
+   "key": "JPN|2026-12-16|Kashima Antlers|Machida",
+   "match": "Kashima Antlers vs Machida",
+   "pick": "Empate",
+   "start": "2026-12-16T10:00:00+00:00",
+   "league": "🇯🇵 J1 League",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 1.08 - 1.31)",
+    "1 37% · X 28% · 2 35%",
+    "1X 65% · X2 63% · 12 72%",
+    "+1.5 69% · +2.5 43% · +3.5 22% · Ambos marcan 49%",
+    "Marcadores: 1-1 14% · 0-1 11% · 0-0 10% · 1-0 9%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Kashima Antlers ❌➖➖❌❌ | Machida ➖➖✅➖✅",
+    "• H2H: 4 desde 2024: 2V-0E-2D · 2.2 goles/partido · +2.5 en 50%",
+    "• Bajas: Kashima Antlers: sin bajas; Machida: sin bajas",
+    "• Favorito de las casas: Kashima Antlers @ 2.40"
+   ],
+   "context": "Kashima Antlers vs Machida (🇯🇵 J1 League). Modelo Poisson con historial desde 2005 y bajas: 1 37% X 28% 2 35%, +2.5 43%, ambos marcan 49%. Forma Kashima Antlers ❌➖➖❌❌, Machida ➖➖✅➖✅ (✅ victoria ➖ empate ❌ derrota). H2H 4 desde 2024: 2V-0E-2D · 2.2 goles/partido · +2.5 en 50%. Bajas Kashima Antlers: ninguna. Bajas Machida: ninguna.",
+   "captured": "2026-12-15T11:43",
+   "version": "014b498",
+   "bajas": "Kashima Antlers: sin bajas; Machida: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "odds": 1.95,
+   "book": "Bet365",
+   "p": 0.474,
+   "implied": 0.474,
+   "edge": -0.076,
+   "key": "POL|2026-12-16|Jagiellonia|Pogon Szczecin",
+   "match": "Jagiellonia vs Pogon Szczecin",
+   "pick": "Jagiellonia",
+   "start": "2026-12-16T19:00:00+00:00",
+   "league": "🇵🇱 Ekstraklasa",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 1.48 - 1.23)",
+    "1 45% · X 27% · 2 29%",
+    "1X 71% · X2 55% · 12 73%",
+    "+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 55%",
+    "Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Jagiellonia ✅❌✅✅❌ | Pogon Szczecin ❌❌✅❌➖",
+    "• H2H: 32 desde 2012: 12V-10E-10D · 2.6 goles/partido · +2.5 en 50%",
+    "• Bajas: Jagiellonia: sin bajas; Pogon Szczecin: sin bajas",
+    "• Favorito de las casas: Jagiellonia @ 1.95"
+   ],
+   "context": "Jagiellonia vs Pogon Szczecin (🇵🇱 Ekstraklasa). Modelo Poisson con historial desde 2005 y bajas: 1 45% X 27% 2 29%, +2.5 51%, ambos marcan 55%. Forma Jagiellonia ✅❌✅✅❌, Pogon Szczecin ❌❌✅❌➖ (✅ victoria ➖ empate ❌ derrota). H2H 32 desde 2012: 12V-10E-10D · 2.6 goles/partido · +2.5 en 50%. Bajas Jagiellonia: ninguna. Bajas Pogon Szczecin: ninguna.",
+   "captured": "2026-12-15T11:43",
+   "version": "014b498",
+   "bajas": "Jagiellonia: sin bajas; Pogon Szczecin: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "odds": 1.8,
+   "book": "Bet365",
+   "p": 0.521,
+   "implied": 0.521,
+   "edge": -0.062,
+   "key": "POL|2026-12-17|Wisla Plock|Lech Poznan",
+   "match": "Wisla Plock vs Lech Poznan",
+   "pick": "Lech Poznan",
+   "start": "2026-12-17T19:00:00+00:00",
+   "league": "🇵🇱 Ekstraklasa",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 0.85 - 1.31)",
+    "1 22% · X 28% · 2 50%",
+    "1X 50% · X2 78% · 12 72%",
+    "+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 42%",
+    "Marcadores: 0-1 15% · 1-1 13% · 0-0 12% · 0-2 10%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Wisla Plock ❌❌❌✅❌ | Lech Poznan ➖✅❌➖✅",
+    "• H2H: 17 desde 2016: 3V-4E-10D · 2.4 goles/partido · +2.5 en 53%",
+    "• Bajas: Wisla Plock: sin bajas; Lech Poznan: sin bajas",
+    "• Favorito de las casas: Lech Poznan @ 1.80"
+   ],
+   "context": "Wisla Plock vs Lech Poznan (🇵🇱 Ekstraklasa). Modelo Poisson con historial desde 2005 y bajas: 1 22% X 28% 2 50%, +2.5 37%, ambos marcan 42%. Forma Wisla Plock ❌❌❌✅❌, Lech Poznan ➖✅❌➖✅ (✅ victoria ➖ empate ❌ derrota). H2H 17 desde 2016: 3V-4E-10D · 2.4 goles/partido · +2.5 en 53%. Bajas Wisla Plock: ninguna. Bajas Lech Poznan: ninguna.",
+   "captured": "2026-12-15T11:43",
+   "version": "014b498",
+   "bajas": "Wisla Plock: sin bajas; Lech Poznan: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "borees",
+   "odds": 2.06,
+   "book": "Unibet",
+   "implied": 0.423,
+   "edge": 0.08,
+   "sin_stake": true,
+   "p": 0.524,
+   "key": "fc|2432537",
+   "match": "borees vs Jokadinho",
+   "start": "2026-12-15T11:48:00+00:00",
+   "league": "🎮⚽ FC 27 · World Cup A",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 104.547 partidos)",
+    "Goles esperados: borees 3.50 · Jokadinho 2.78",
+    "Ganador: borees 52% · empate 18% · Jokadinho 30%",
+    "Total: más de 6.5 goles 44% · menos 56%",
+    "Hándicap borees: −1.5 37% · −2.5 23%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: borees ➖✅❌✅➖ | Jokadinho ✅✅✅❌✅",
+    "• Partidos: borees 1399 | Jokadinho 1453",
+    "• Liga: World Cup A",
+    "• Unibet: 1 2.06 · X 4.35 · 2 2.32 (sin margen 42%/20%/38%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.06 (+8%) · Paf España 2.06 (+8%)"
+   ],
+   "context": "EA FC Esoccer Battle borees vs Jokadinho (World Cup A): goles esperados 3.50-2.78, 1X2 52%/18%/30%. Sin cuotas de casa.",
+   "captured": "2026-12-15T11:43",
+   "version": "014b498",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Edwardson",
+   "odds": 4.1,
+   "book": "Unibet",
+   "implied": 0.21,
+   "edge": 0.077,
+   "sin_stake": true,
+   "p": 0.263,
+   "key": "fc|2432376",
+   "match": "Flewless_phoenix vs Edwardson",
+   "start": "2026-12-15T12:06:00+00:00",
+   "league": "🎮⚽ FC 27 · Bundesliga",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 104.547 partidos)",
+    "Goles esperados: Flewless_phoenix 2.95 · Edwardson 2.31",
+    "Ganador: Flewless_phoenix 54% · empate 20% · Edwardson 26%",
+    "Total: más de 5.5 goles 43% · menos 57%",
+    "Hándicap Flewless_phoenix: −1.5 35% · −2.5 20%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Flewless_phoenix ❌❌❌❌✅ | Edwardson ❌➖➖✅❌",
+    "• Partidos: Flewless_phoenix 274 | Edwardson 1817",
+    "• Liga: Bundesliga",
+    "• Unibet: 1 1.38 · X 5.20 · 2 4.10 (sin margen 62%/17%/21%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 4.10 (+8%) · Paf España 4.10 (+8%)"
+   ],
+   "context": "EA FC Esoccer Battle Flewless_phoenix vs Edwardson (Bundesliga): goles esperados 2.95-2.31, 1X2 54%/20%/26%. Sin cuotas de casa.",
+   "captured": "2026-12-15T11:43",
+   "version": "014b498",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "TikitakaMaster",
+   "odds": 1.32,
+   "book": "Unibet",
+   "implied": 0.658,
+   "edge": 0.072,
+   "sin_stake": true,
+   "p": 0.812,
+   "key": "fc|2432603",
+   "match": "why vs TikitakaMaster",
+   "start": "2026-12-15T12:26:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League A 2x6",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 104.547 partidos)",
+    "Goles esperados: why 2.92 · TikitakaMaster 5.63",
+    "Ganador: why 10% · empate 9% · TikitakaMaster 81%",
+    "Total: más de 8.5 goles 48% · menos 52%",
+    "Hándicap TikitakaMaster: −1.5 66% · −2.5 52%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: why ✅❌❌❌❌ | TikitakaMaster ✅✅✅✅❌",
+    "• Partidos: why 1028 | TikitakaMaster 1114",
+    "• Liga: Champions League A 2x6",
+    "• Unibet: 1 4.40 · X 6.00 · 2 1.32 (sin margen 20%/14%/66%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 1.32 (+7%) · Paf España 1.32 (+7%)"
+   ],
+   "context": "EA FC Esoccer Battle why vs TikitakaMaster (Champions League A 2x6): goles esperados 2.92-5.63, 1X2 10%/9%/81%. Sin cuotas de casa.",
+   "captured": "2026-12-15T11:43",
+   "version": "014b498",
    "bajas": "",
    "considered": true,
    "placed": false
