@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 15/12/2026 15:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 15/12/2026 16:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## hit vs lzrn — 15/12 · 15:52
+## Dicca vs lzrn — 15/12 · 16:28
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana hit** @ **2.10** (Unibet) · prob 58% vs casas 41% · ventaja +22%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Dicca** @ **2.15** (Unibet) · prob 59% vs casas 40% · ventaja +27%
 
-- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +27% (mín. 15% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 104.679 partidos)  
-Goles esperados: hit 3.21 · lzrn 2.25  
-Ganador: hit 58% · empate 18% · lzrn 23%  
-Total: más de 5.5 goles 47% · menos 53%  
-Hándicap hit: −1.5 40% · −2.5 25%  
+📊 **Escenarios** (Poisson por jugador, 104.741 partidos)  
+Goles esperados: Dicca 3.80 · lzrn 2.70  
+Ganador: Dicca 59% · empate 17% · lzrn 24%  
+Total: más de 6.5 goles 47% · menos 53%  
+Hándicap Dicca: −1.5 43% · −2.5 29%  
 🔎 **Claves**  
-• Forma: hit ➖➖✅✅❌ | lzrn ➖❌➖❌✅  
-• Partidos: hit 1099 | lzrn 1125  
+• Forma: Dicca ➖➖✅✅❌ | lzrn ➖❌✅❌❌  
+• Partidos: Dicca 1305 | lzrn 1127  
 • Liga: Champions League B  
-• Unibet: 1 2.10 · X 3.20 · 2 2.75 (sin margen 41%/27%/32%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.10 (+22%) · Paf España 2.10 (+22%)  
+• Unibet: 1 2.15 · X 3.95 · 2 2.30 (sin margen 40%/22%/38%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.15 (+27%) · Paf España 2.15 (+27%)  
 
-## chevare vs Dicca — 15/12 · 15:52
+## Shinobu vs ramzes — 15/12 · 16:28
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Dicca** @ **2.65** (Unibet) · prob 41% vs casas 33% · ventaja +8%
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana ramzes** @ **2.35** (Unibet) · prob 51% vs casas 37% · ventaja +20%
 
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 104.713 partidos)  
-Goles esperados: chevare 3.30 · Dicca 3.28  
-Ganador: chevare 41% · empate 18% · Dicca 41%  
-Total: más de 6.5 goles 49% · menos 51%  
-Hándicap chevare: −1.5 28% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 104.741 partidos)  
+Goles esperados: Shinobu 2.56 · ramzes 3.19  
+Ganador: Shinobu 30% · empate 19% · ramzes 51%  
+Total: más de 5.5 goles 51% · menos 49%  
+Hándicap ramzes: −1.5 35% · −2.5 21%  
 🔎 **Claves**  
-• Forma: chevare ✅✅➖❌❌ | Dicca ❌➖➖✅✅  
-• Partidos: chevare 1030 | Dicca 1304  
+• Forma: Shinobu ✅❌❌❌❌ | ramzes ➖✅✅✅❌  
+• Partidos: Shinobu 2204 | ramzes 1538  
+• Liga: Eredivisie  
+• Unibet: 1 1.92 · X 5.00 · 2 2.35 (sin margen 45%/17%/37%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.35 (+20%) · Paf España 2.35 (+20%)  
+
+## lzrn vs hit — 15/12 · 16:52
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana hit** @ **2.12** (Unibet) · prob 60% vs casas 41% · ventaja +28%
+
+- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 104.741 partidos)  
+Goles esperados: lzrn 2.20 · hit 3.26  
+Ganador: lzrn 22% · empate 18% · hit 60%  
+Total: más de 5.5 goles 46% · menos 54%  
+Hándicap hit: −1.5 42% · −2.5 26%  
+🔎 **Claves**  
+• Forma: lzrn ➖❌✅❌❌ | hit ✅✅❌✅✅  
+• Partidos: lzrn 1127 | hit 1101  
 • Liga: Champions League B  
-• Unibet: 1 1.85 · X 4.40 · 2 2.65 (sin margen 47%/20%/33%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.65 (+8%) · Paf España 2.65 (+8%)  
-
-## pikalicaaa vs Firminho — 15/12 · 16:13
-
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Empate** @ **5.75** (Unibet) · prob 19% vs casas 15% · ventaja +11%
-
-- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 104.713 partidos)  
-Goles esperados: pikalicaaa 2.65 · Firminho 3.16  
-Ganador: pikalicaaa 33% · empate 19% · Firminho 48%  
-Total: más de 5.5 goles 52% · menos 48%  
-Hándicap Firminho: −1.5 33% · −2.5 20%  
-🔎 **Claves**  
-• Forma: pikalicaaa ❌❌➖✅➖ | Firminho ✅❌❌❌❌  
-• Partidos: pikalicaaa 1120 | Firminho 1328  
-• Liga: Europa League  
-• Unibet: 1 2.63 · X 5.75 · 2 1.72 (sin margen 33%/15%/51%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.75 (+11%) · Paf España 5.75 (+11%)  
+• Unibet: 1 2.70 · X 3.20 · 2 2.12 (sin margen 32%/27%/41%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.12 (+28%) · Paf España 2.12 (+28%)  
 
