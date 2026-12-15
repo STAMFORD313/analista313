@@ -1,23 +1,58 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 15/12/2026 00:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 15/12/2026 01:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## rostyk vs Solya — 15/12 · 01:06
+## v1zzy vs tizzy — 15/12 · 02:27
 
-👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Empate** @ **9.00** (Unibet) · prob 14% vs casas 10% · ventaja +23%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.12** (cuota justa (sin casa)) · prob 89% vs casas 89% · ventaja +0%
 
-- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 103.984 partidos)  
-Goles esperados: rostyk 4.62 · Solya 5.47  
-Ganador: rostyk 32% · empate 14% · Solya 54%  
-Total: más de 10.5 goles 43% · menos 57%  
-Hándicap Solya: −1.5 42% · −2.5 30%  
+📊 **Escenarios** (Poisson por jugador, 104.008 partidos)  
+Goles esperados: v1zzy 1.60 · tizzy 4.62  
+Ganador: v1zzy 4% · empate 7% · tizzy 89%  
+Total: más de 6.5 goles 43% · menos 57%  
+Hándicap tizzy: −1.5 73% · −2.5 57%  
 🔎 **Claves**  
-• Forma: rostyk ✅❌✅✅❌ | Solya ✅❌❌✅✅  
-• Partidos: rostyk 540 | Solya 563  
-• Liga: Argentina Super League 2x6  
-• Unibet: 1 2.48 · X 9.00 · 2 1.60 (sin margen 35%/10%/55%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 9.00 (+23%) · Paf España 9.00 (+23%)  
+• Forma: v1zzy ✅❌✅❌❌ | tizzy ➖✅✅✅✅  
+• Partidos: v1zzy 109 | tizzy 852  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## tizzy vs kkikus — 15/12 · 02:39
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.09** (cuota justa (sin casa)) · prob 92% vs casas 92% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 104.008 partidos)  
+Goles esperados: tizzy 5.53 · kkikus 1.77  
+Ganador: tizzy 92% · empate 5% · kkikus 3%  
+Total: más de 7.5 goles 44% · menos 56%  
+Hándicap tizzy: −1.5 80% · −2.5 67%  
+🔎 **Claves**  
+• Forma: tizzy ➖✅✅✅✅ | kkikus ❌✅❌❌❌  
+• Partidos: tizzy 852 | kkikus 1587  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## tizzy vs v1zzy — 15/12 · 03:27
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.12** (cuota justa (sin casa)) · prob 89% vs casas 89% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 104.008 partidos)  
+Goles esperados: tizzy 4.62 · v1zzy 1.60  
+Ganador: tizzy 89% · empate 7% · v1zzy 4%  
+Total: más de 6.5 goles 43% · menos 57%  
+Hándicap tizzy: −1.5 73% · −2.5 57%  
+🔎 **Claves**  
+• Forma: tizzy ➖✅✅✅✅ | v1zzy ✅❌✅❌❌  
+• Partidos: tizzy 852 | v1zzy 109  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
