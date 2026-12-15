@@ -1,24 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 15/12/2026 02:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## v1zzy vs tizzy — 15/12 · 02:27
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.12** (cuota justa (sin casa)) · prob 89% vs casas 89% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 104.008 partidos)  
-Goles esperados: v1zzy 1.60 · tizzy 4.62  
-Ganador: v1zzy 4% · empate 7% · tizzy 89%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap tizzy: −1.5 73% · −2.5 57%  
-🔎 **Claves**  
-• Forma: v1zzy ✅❌✅❌❌ | tizzy ➖✅✅✅✅  
-• Partidos: v1zzy 109 | tizzy 852  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+Actualizado 15/12/2026 02:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## tizzy vs kkikus — 15/12 · 02:39
 
@@ -75,6 +57,25 @@ Hándicap Lumix: −1.5 26% · −2.5 14%
 • Liga: World Cup B  
 • Unibet: 1 2.75 · X 3.60 · 2 1.97 (sin margen 32%/24%/44%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.75 (+7%) · Paf España 2.75 (+7%)  
+
+## rostyk vs URIST — 15/12 · 02:50
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana rostyk** @ **1.83** (Unibet) · prob 71% vs casas 48% · ventaja +30%
+
+- ✅ Valor: ventaja +30% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 104.051 partidos)  
+Goles esperados: rostyk 6.25 · URIST 4.46  
+Ganador: rostyk 71% · empate 11% · URIST 18%  
+Total: más de 10.5 goles 50% · menos 50%  
+Hándicap rostyk: −1.5 53% · −2.5 41%  
+🔎 **Claves**  
+• Forma: rostyk ❌❌✅✅➖ | URIST ❌❌✅❌❌  
+• Partidos: rostyk 544 | URIST 252  
+• Liga: LaLiga 2x6  
+• Unibet: 1 1.83 · X 9.00 · 2 2.08 (sin margen 48%/10%/42%) · ventaja +30%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.83 (+30%) · Paf España 1.83 (+30%)  
 
 ## tizzy vs v1zzy — 15/12 · 03:27
 
