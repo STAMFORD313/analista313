@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 15/12/2026 18:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 15/12/2026 18:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## chevare vs Krkula — 15/12 · 18:38
+## DEKSON vs pikalicaaa — 15/12 · 18:47
 
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Krkula** @ **3.00** (Unibet) · prob 46% vs casas 29% · ventaja +38%
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Empate** @ **4.75** (Unibet) · prob 22% vs casas 18% · ventaja +7%
 
-- ❌ Valor: ventaja +38% (mín. 18% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 104.846 partidos)  
-Goles esperados: chevare 3.61 · Krkula 3.88  
-Ganador: chevare 37% · empate 17% · Krkula 46%  
-Total: más de 7.5 goles 47% · menos 53%  
-Hándicap Krkula: −1.5 32% · −2.5 20%  
-🔎 **Claves**  
-• Forma: chevare ✅➖➖✅❌ | Krkula ✅✅✅➖➖  
-• Partidos: chevare 1040 | Krkula 1108  
-• Liga: Super Lig  
-• Unibet: 1 1.66 · X 4.90 · 2 3.00 (sin margen 53%/18%/29%) · ventaja +38%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.00 (+39%) · Paf España 3.00 (+39%)  
-
-## Shinobu vs kanufriev — 15/12 · 18:46
-
-👀 candidata · 🎮⚽ FC 27 · A-League · **Empate** @ **6.00** (Unibet) · prob 19% vs casas 14% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 104.846 partidos)  
-Goles esperados: Shinobu 2.36 · kanufriev 3.22  
-Ganador: Shinobu 25% · empate 19% · kanufriev 56%  
-Total: más de 5.5 goles 48% · menos 52%  
-Hándicap kanufriev: −1.5 38% · −2.5 24%  
+📊 **Escenarios** (Poisson por jugador, 104.872 partidos)  
+Goles esperados: DEKSON 2.30 · pikalicaaa 2.27  
+Ganador: DEKSON 38% · empate 23% · pikalicaaa 39%  
+Total: más de 4.5 goles 48% · menos 52%  
+Hándicap DEKSON: −1.5 24% · −2.5 12%  
 🔎 **Claves**  
-• Forma: Shinobu ➖➖❌✅✅ | kanufriev ➖❌➖❌❌  
-• Partidos: Shinobu 2211 | kanufriev 571  
-• Liga: A-League  
-• Unibet: 1 3.55 · X 6.00 · 2 1.42 (sin margen 24%/14%/61%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.00 (+12%) · Paf España 6.00 (+12%)  
+• Forma: DEKSON ❌❌❌❌➖ | pikalicaaa ✅❌✅✅✅  
+• Partidos: DEKSON 829 | pikalicaaa 1131  
+• Liga: Champions League A  
+• Unibet: 1 2.00 · X 4.75 · 2 2.32 (sin margen 44%/18%/38%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.75 (+7%) · Paf España 4.75 (+7%)  
+
+## lzrn vs hit — 15/12 · 19:02
+
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana hit** @ **1.85** (Unibet) · prob 61% vs casas 47% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 104.872 partidos)  
+Goles esperados: lzrn 2.23 · hit 3.32  
+Ganador: lzrn 22% · empate 18% · hit 61%  
+Total: más de 5.5 goles 48% · menos 52%  
+Hándicap hit: −1.5 42% · −2.5 27%  
+🔎 **Claves**  
+• Forma: lzrn ❌✅❌➖❌ | hit ➖➖➖➖➖  
+• Partidos: lzrn 1136 | hit 1111  
+• Liga: Super Lig  
+• Unibet: 1 3.25 · X 3.30 · 2 1.85 (sin margen 27%/26%/47%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.85 (+12%) · Paf España 1.85 (+12%)  
+
+## Krkula vs lzrn — 15/12 · 19:14
+
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Krkula** @ **1.60** (Unibet) · prob 69% vs casas 55% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 104.872 partidos)  
+Goles esperados: Krkula 4.62 · lzrn 2.84  
+Ganador: Krkula 69% · empate 13% · lzrn 18%  
+Total: más de 7.5 goles 47% · menos 53%  
+Hándicap Krkula: −1.5 54% · −2.5 39%  
+🔎 **Claves**  
+• Forma: Krkula ✅➖➖✅❌ | lzrn ❌✅❌➖❌  
+• Partidos: Krkula 1110 | lzrn 1136  
+• Liga: Super Lig  
+• Unibet: 1 1.60 · X 5.40 · 2 3.05 (sin margen 55%/16%/29%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.60 (+10%) · Paf España 1.60 (+10%)  
 
