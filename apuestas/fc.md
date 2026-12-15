@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 15/12/2026 10:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 15/12/2026 11:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## borees vs Gaga — 15/12 · 10:04
+## Gaga vs borees — 15/12 · 11:24
 
-👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana borees** @ **2.25** (Unibet) · prob 49% vs casas 38% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana borees** @ **2.28** (Unibet) · prob 49% vs casas 38% · ventaja +12%
 
-- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 104.406 partidos)  
-Goles esperados: borees 2.73 · Gaga 2.22  
-Ganador: borees 49% · empate 21% · Gaga 30%  
-Total: más de 4.5 goles 55% · menos 45%  
-Hándicap borees: −1.5 32% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 104.464 partidos)  
+Goles esperados: Gaga 2.14 · borees 2.63  
+Ganador: Gaga 30% · empate 21% · borees 49%  
+Total: más de 4.5 goles 52% · menos 48%  
+Hándicap borees: −1.5 31% · −2.5 17%  
 🔎 **Claves**  
-• Forma: borees ✅✅➖✅❌ | Gaga ❌✅❌➖❌  
-• Partidos: borees 1390 | Gaga 1584  
-• Liga: Ligue 1  
-• Unibet: 1 2.25 · X 3.15 · 2 2.55 (sin margen 39%/28%/34%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.25 (+11%) · Paf España 2.25 (+11%)  
+• Forma: Gaga ➖❌➖➖✅ | borees ✅❌➖✅✅  
+• Partidos: Gaga 1587 | borees 1393  
+• Liga: World Cup A  
+• Unibet: 1 2.55 · X 3.15 · 2 2.28 (sin margen 34%/28%/38%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.28 (+12%) · Paf España 2.28 (+12%)  
 
-## Flewless_phoenix vs MeLToSik — 15/12 · 10:10
+## MeLToSik vs Flewless_phoenix — 15/12 · 11:30
 
-👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana MeLToSik** @ **6.00** (Unibet) · prob 23% vs casas 14% · ventaja +36%
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana MeLToSik** @ **6.10** (Unibet) · prob 22% vs casas 14% · ventaja +37%
 
-- ❌ Valor: ventaja +36% (mín. 17% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +37% (mín. 18% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 104.406 partidos)  
-Goles esperados: Flewless_phoenix 3.08 · MeLToSik 2.21  
-Ganador: Flewless_phoenix 59% · empate 19% · MeLToSik 23%  
-Total: más de 5.5 goles 43% · menos 57%  
-Hándicap Flewless_phoenix: −1.5 38% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 104.464 partidos)  
+Goles esperados: MeLToSik 2.31 · Flewless_phoenix 3.22  
+Ganador: MeLToSik 22% · empate 18% · Flewless_phoenix 60%  
+Total: más de 5.5 goles 48% · menos 52%  
+Hándicap Flewless_phoenix: −1.5 39% · −2.5 24%  
 🔎 **Claves**  
-• Forma: Flewless_phoenix ➖✅✅➖✅ | MeLToSik ➖❌❌➖❌  
-• Partidos: Flewless_phoenix 264 | MeLToSik 1777  
-• Liga: Champions League AFC  
-• Unibet: 1 1.30 · X 4.70 · 2 6.00 (sin margen 67%/19%/15%) · ventaja +36%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.00 (+36%) · Paf España 6.00 (+36%)  
+• Forma: MeLToSik ➖❌✅❌➖ | Flewless_phoenix ✅✅❌✅✅  
+• Partidos: MeLToSik 1782 | Flewless_phoenix 269  
+• Liga: Bundesliga  
+• Unibet: 1 6.10 · X 4.60 · 2 1.29 (sin margen 14%/19%/67%) · ventaja +37%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.10 (+37%) · Paf España 6.10 (+37%)  
 
-## crinner vs Loka — 15/12 · 10:20
+## Flewless_phoenix vs Jekunam — 15/12 · 11:42
 
-👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Empate** @ **6.75** (Unibet) · prob 18% vs casas 13% · ventaja +22%
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Flewless_phoenix** @ **2.06** (Unibet) · prob 54% vs casas 42% · ventaja +12%
 
-- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 104.406 partidos)  
-Goles esperados: crinner 3.36 · Loka 3.14  
-Ganador: crinner 46% · empate 18% · Loka 36%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap crinner: −1.5 30% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 104.464 partidos)  
+Goles esperados: Flewless_phoenix 3.42 · Jekunam 2.73  
+Ganador: Flewless_phoenix 54% · empate 18% · Jekunam 28%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap Flewless_phoenix: −1.5 36% · −2.5 23%  
 🔎 **Claves**  
-• Forma: crinner ✅❌❌✅✅ | Loka ➖✅✅❌✅  
-• Partidos: crinner 1542 | Loka 1924  
-• Liga: EFL Championship  
-• Unibet: 1 2.65 · X 6.75 · 2 1.61 (sin margen 33%/13%/54%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.75 (+23%) · Paf España 6.75 (+23%)  
+• Forma: Flewless_phoenix ✅✅❌✅✅ | Jekunam ➖✅✅➖➖  
+• Partidos: Flewless_phoenix 269 | Jekunam 1705  
+• Liga: Bundesliga  
+• Unibet: 1 2.06 · X 4.25 · 2 2.35 (sin margen 42%/21%/37%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.06 (+12%) · Paf España 2.06 (+12%)  
 

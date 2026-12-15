@@ -1,5 +1,5 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 15/12/2026 10:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 15/12/2026 11:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 _No hay apuestas de valor próximas en este deporte ahora mismo._
