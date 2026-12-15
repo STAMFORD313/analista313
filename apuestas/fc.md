@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 15/12/2026 07:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 15/12/2026 07:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## borees vs Int1liGenT — 15/12 · 07:06
+## Flewless_phoenix vs DaVa — 15/12 · 07:48
 
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Int1liGenT** @ **2.70** (Unibet) · prob 43% vs casas 32% · ventaja +16%
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Flewless_phoenix** @ **4.00** (Unibet) · prob 32% vs casas 22% · ventaja +27%
 
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +27% (mín. 15% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 104.240 partidos)  
-Goles esperados: borees 2.76 · Int1liGenT 2.96  
-Ganador: borees 38% · empate 20% · Int1liGenT 43%  
-Total: más de 5.5 goles 51% · menos 49%  
-Hándicap Int1liGenT: −1.5 29% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 104.268 partidos)  
+Goles esperados: Flewless_phoenix 2.83 · DaVa 3.35  
+Ganador: Flewless_phoenix 32% · empate 18% · DaVa 50%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap DaVa: −1.5 34% · −2.5 21%  
 🔎 **Claves**  
-• Forma: borees ➖✅➖➖❌ | Int1liGenT ➖✅✅❌✅  
-• Partidos: borees 1378 | Int1liGenT 624  
-• Liga: Bundesliga  
-• Unibet: 1 1.77 · X 4.90 · 2 2.70 (sin margen 50%/18%/33%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.70 (+16%) · Paf España 2.70 (+16%)  
-
-## Paka vs Jokadinho — 15/12 · 07:06
-
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Paka** @ **2.14** (Unibet) · prob 52% vs casas 41% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 104.240 partidos)  
-Goles esperados: Paka 3.37 · Jokadinho 2.69  
-Ganador: Paka 52% · empate 18% · Jokadinho 30%  
-Total: más de 6.5 goles 40% · menos 60%  
-Hándicap Paka: −1.5 36% · −2.5 22%  
-🔎 **Claves**  
-• Forma: Paka ❌❌❌✅❌ | Jokadinho ✅❌✅✅❌  
-• Partidos: Paka 1430 | Jokadinho 1433  
-• Liga: Bundesliga  
-• Unibet: 1 2.14 · X 4.80 · 2 2.14 (sin margen 41%/18%/41%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.14 (+10%) · Paf España 2.14 (+10%)  
-
-## Flewless_phoenix vs Jekunam — 15/12 · 07:12
-
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Flewless_phoenix** @ **2.15** (Unibet) · prob 54% vs casas 41% · ventaja +16%
-
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 104.240 partidos)  
-Goles esperados: Flewless_phoenix 3.51 · Jekunam 2.82  
-Ganador: Flewless_phoenix 54% · empate 18% · Jekunam 28%  
-Total: más de 6.5 goles 45% · menos 55%  
-Hándicap Flewless_phoenix: −1.5 37% · −2.5 23%  
-🔎 **Claves**  
-• Forma: Flewless_phoenix ✅❌✅➖✅ | Jekunam ✅❌✅✅❌  
-• Partidos: Flewless_phoenix 253 | Jekunam 1689  
+• Forma: Flewless_phoenix ✅➖✅❌✅ | DaVa ✅✅❌✅✅  
+• Partidos: Flewless_phoenix 255 | DaVa 1766  
 • Liga: Europa League  
-• Unibet: 1 2.15 · X 4.60 · 2 2.16 (sin margen 41%/19%/40%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.15 (+16%) · Paf España 2.15 (+16%)  
+• Unibet: 1 4.00 · X 4.20 · 2 1.54 (sin margen 22%/21%/57%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.00 (+27%) · Paf España 4.00 (+27%)  
+
+## cl1vlind vs v1nn — 15/12 · 07:57
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana v1nn** @ **2.35** (Unibet) · prob 57% vs casas 37% · ventaja +33%
+
+- ❌ Valor: ventaja +33% (mín. 17% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 104.268 partidos)  
+Goles esperados: cl1vlind 3.22 · v1nn 4.12  
+Ganador: cl1vlind 27% · empate 16% · v1nn 57%  
+Total: más de 7.5 goles 45% · menos 55%  
+Hándicap v1nn: −1.5 41% · −2.5 27%  
+🔎 **Claves**  
+• Forma: cl1vlind ✅❌✅❌✅ | v1nn ❌✅✅✅❌  
+• Partidos: cl1vlind 1347 | v1nn 1310  
+• Liga: World Cup A  
+• Unibet: 1 2.14 · X 3.90 · 2 2.35 (sin margen 41%/22%/37%) · ventaja +33%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.35 (+33%) · Paf España 2.35 (+33%)  
+
+## Flewless_phoenix vs MeLToSik — 15/12 · 08:00
+
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana MeLToSik** @ **5.50** (Unibet) · prob 23% vs casas 16% · ventaja +28%
+
+- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 104.268 partidos)  
+Goles esperados: Flewless_phoenix 3.26 · MeLToSik 2.39  
+Ganador: Flewless_phoenix 59% · empate 18% · MeLToSik 23%  
+Total: más de 5.5 goles 50% · menos 50%  
+Hándicap Flewless_phoenix: −1.5 39% · −2.5 24%  
+🔎 **Claves**  
+• Forma: Flewless_phoenix ✅➖✅❌✅ | MeLToSik ✅❌❌✅❌  
+• Partidos: Flewless_phoenix 255 | MeLToSik 1768  
+• Liga: Europa League  
+• Unibet: 1 1.26 · X 5.75 · 2 5.50 (sin margen 69%/15%/16%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.50 (+28%) · Paf España 5.50 (+28%)  
 
