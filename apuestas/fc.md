@@ -1,63 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 15/12/2026 20:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 15/12/2026 20:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Han vs malverz — 15/12 · 20:16
+## pecata1505 vs malverz — 15/12 · 20:52
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana malverz** @ **2.07** (Unibet) · prob 57% vs casas 42% · ventaja +17%
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana malverz** @ **1.66** (Unibet) · prob 68% vs casas 53% · ventaja +13%
 
-- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 104.928 partidos)  
-Goles esperados: Han 3.10 · malverz 3.91  
-Ganador: Han 27% · empate 16% · malverz 57%  
-Total: más de 7.5 goles 40% · menos 60%  
-Hándicap malverz: −1.5 39% · −2.5 25%  
+📊 **Escenarios** (Poisson por jugador, 104.982 partidos)  
+Goles esperados: pecata1505 2.36 · malverz 3.77  
+Ganador: pecata1505 17% · empate 15% · malverz 68%  
+Total: más de 6.5 goles 41% · menos 59%  
+Hándicap malverz: −1.5 48% · −2.5 32%  
 🔎 **Claves**  
-• Forma: Han ➖➖❌✅❌ | malverz ✅✅✅✅➖  
-• Partidos: Han 426 | malverz 481  
+• Forma: pecata1505 ❌❌✅❌➖ | malverz ➖✅✅✅✅  
+• Partidos: pecata1505 353 | malverz 485  
 • Liga: Europa League  
-• Unibet: 1 2.23 · X 4.75 · 2 2.07 (sin margen 39%/18%/42%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.07 (+17%) · Paf España 2.07 (+17%)  
-
-## hit vs lzrn — 15/12 · 20:22
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana hit** @ **2.10** (Unibet) · prob 60% vs casas 41% · ventaja +26%
-
-- ✅ Valor: ventaja +26% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 104.928 partidos)  
-Goles esperados: hit 3.29 · lzrn 2.22  
-Ganador: hit 60% · empate 18% · lzrn 22%  
-Total: más de 5.5 goles 47% · menos 53%  
-Hándicap hit: −1.5 42% · −2.5 26%  
-🔎 **Claves**  
-• Forma: hit ➖❌✅❌✅ | lzrn ❌✅❌❌✅  
-• Partidos: hit 1115 | lzrn 1140  
-• Liga: Premier League  
-• Unibet: 1 2.10 · X 3.15 · 2 2.75 (sin margen 41%/27%/31%) · ventaja +26%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.10 (+26%) · Paf España 2.10 (+26%)  
-
-## pikalicaaa vs Firminho — 15/12 · 20:43
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **6.10** (Unibet) · prob 20% vs casas 14% · ventaja +20%
-
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 104.950 partidos)  
-Goles esperados: pikalicaaa 2.64 · Firminho 3.06  
-Ganador: pikalicaaa 34% · empate 20% · Firminho 46%  
-Total: más de 5.5 goles 51% · menos 49%  
-Hándicap Firminho: −1.5 32% · −2.5 19%  
-🔎 **Claves**  
-• Forma: pikalicaaa ❌✅✅➖✅ | Firminho ➖❌✅➖✅  
-• Partidos: pikalicaaa 1136 | Firminho 1344  
-• Liga: Serie A  
-• Unibet: 1 2.75 · X 6.10 · 2 1.65 (sin margen 32%/14%/53%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.10 (+20%) · Paf España 6.10 (+20%)  
+• Unibet: 1 3.10 · X 4.60 · 2 1.66 (sin margen 28%/19%/53%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.66 (+13%) · Paf España 1.66 (+13%)  
 
 ## Dicca vs lzrn — 15/12 · 20:58
 
@@ -96,4 +58,42 @@ Hándicap Krkula: −1.5 33% · −2.5 21%
 • Liga: Premier League  
 • Unibet: 1 1.94 · X 4.70 · 2 2.40 (sin margen 45%/19%/36%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.40 (+13%) · Paf España 2.40 (+13%)  
+
+## ramzes vs Shinobu — 15/12 · 21:08
+
+👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana ramzes** @ **2.10** (Unibet) · prob 55% vs casas 42% · ventaja +15%
+
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 104.982 partidos)  
+Goles esperados: ramzes 3.51 · Shinobu 2.69  
+Ganador: ramzes 55% · empate 18% · Shinobu 27%  
+Total: más de 6.5 goles 43% · menos 57%  
+Hándicap ramzes: −1.5 39% · −2.5 24%  
+🔎 **Claves**  
+• Forma: ramzes ❌✅✅✅➖ | Shinobu ✅❌❌❌❌  
+• Partidos: ramzes 1554 | Shinobu 2220  
+• Liga: Copa America  
+• Unibet: 1 2.10 · X 5.10 · 2 2.12 (sin margen 42%/17%/41%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.10 (+15%) · Paf España 2.10 (+15%)  
+
+## malverz vs Han — 15/12 · 21:16
+
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana malverz** @ **2.08** (Unibet) · prob 61% vs casas 42% · ventaja +26%
+
+- ✅ Valor: ventaja +26% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 104.982 partidos)  
+Goles esperados: malverz 4.07 · Han 3.02  
+Ganador: malverz 61% · empate 16% · Han 24%  
+Total: más de 7.5 goles 41% · menos 59%  
+Hándicap malverz: −1.5 43% · −2.5 29%  
+🔎 **Claves**  
+• Forma: malverz ➖✅✅✅✅ | Han ❌✅➖❌❌  
+• Partidos: malverz 485 | Han 430  
+• Liga: Europa League  
+• Unibet: 1 2.08 · X 4.60 · 2 2.23 (sin margen 42%/19%/39%) · ventaja +26%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.08 (+27%) · Paf España 2.08 (+27%)  
 
