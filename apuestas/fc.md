@@ -1,42 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 16/12/2026 01:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 16/12/2026 01:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Totti vs Ganger_29 — 16/12 · 01:26
+## Maxa vs Ganger_29 — 16/12 · 02:00
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Ganger_29** @ **2.18** (Unibet) · prob 51% vs casas 40% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Ganger_29** @ **2.60** (Unibet) · prob 47% vs casas 34% · ventaja +22%
 
-- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 105.179 partidos)  
-Goles esperados: Totti 2.63 · Ganger_29 3.08  
-Ganador: Totti 30% · empate 19% · Ganger_29 51%  
-Total: más de 5.5 goles 51% · menos 49%  
-Hándicap Ganger_29: −1.5 32% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 105.225 partidos)  
+Goles esperados: Maxa 2.86 · Ganger_29 3.12  
+Ganador: Maxa 34% · empate 19% · Ganger_29 47%  
+Total: más de 5.5 goles 55% · menos 45%  
+Hándicap Ganger_29: −1.5 30% · −2.5 17%  
 🔎 **Claves**  
-• Forma: Totti ❌➖➖✅➖ | Ganger_29 ✅❌➖✅➖  
-• Partidos: Totti 1594 | Ganger_29 1504  
-• Liga: Premier League  
-• Unibet: 1 2.50 · X 3.40 · 2 2.18 (sin margen 35%/26%/40%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.18 (+11%) · Paf España 2.18 (+11%)  
+• Forma: Maxa ❌❌➖❌➖ | Ganger_29 ➖➖✅❌✅  
+• Partidos: Maxa 1445 | Ganger_29 1508  
+• Liga: World Cup B  
+• Unibet: 1 1.97 · X 3.90 · 2 2.60 (sin margen 44%/22%/33%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.60 (+22%) · Paf España 2.60 (+22%)  
 
-## w1nkos vs Maxa — 16/12 · 01:26
+## Ganger_29 vs Tesla — 16/12 · 02:12
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Maxa** @ **2.65** (Unibet) · prob 41% vs casas 33% · ventaja +9%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Ganger_29** @ **3.95** (Unibet) · prob 33% vs casas 22% · ventaja +31%
 
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +31% (mín. 16% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 105.179 partidos)  
-Goles esperados: w1nkos 3.41 · Maxa 3.43  
-Ganador: w1nkos 41% · empate 18% · Maxa 41%  
-Total: más de 6.5 goles 53% · menos 47%  
-Hándicap Maxa: −1.5 28% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 105.225 partidos)  
+Goles esperados: Ganger_29 3.00 · Tesla 3.51  
+Ganador: Ganger_29 33% · empate 18% · Tesla 49%  
+Total: más de 6.5 goles 48% · menos 52%  
+Hándicap Tesla: −1.5 34% · −2.5 21%  
 🔎 **Claves**  
-• Forma: w1nkos ✅➖❌❌✅ | Maxa ❌➖✅✅❌  
-• Partidos: w1nkos 1762 | Maxa 1441  
-• Liga: Premier League  
-• Unibet: 1 1.77 · X 5.00 · 2 2.65 (sin margen 49%/18%/33%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.65 (+9%) · Paf España 2.65 (+9%)  
+• Forma: Ganger_29 ➖➖✅❌✅ | Tesla ❌❌✅❌✅  
+• Partidos: Ganger_29 1508 | Tesla 1592  
+• Liga: World Cup B  
+• Unibet: 1 3.95 · X 4.20 · 2 1.55 (sin margen 22%/21%/57%) · ventaja +31%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.95 (+31%) · Paf España 3.95 (+31%)  
 
