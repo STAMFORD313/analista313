@@ -105927,3 +105927,23 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2434808,2026-12-16T14:46:00Z,265356,Serie A,maggett0,marto1505,2.0,4.0
 2434661,2026-12-16T14:40:00Z,265315,Champions League B,chevare,lzrn,3.0,6.0
 2434662,2026-12-16T14:40:00Z,265315,Champions League B,Dicca,llulle,2.0,2.0
+2434621,2026-12-16T15:00:00Z,265351,International A 2x6,Lufy,aguuero,2.0,2.0
+2434622,2026-12-16T15:00:00Z,265351,International A 2x6,Piljar,trisedmice,5.0,3.0
+2434167,2026-12-16T14:52:00Z,265289,Volta Champions League A,Senya,Mapiston,0.0,1.0
+2434168,2026-12-16T14:52:00Z,265289,Volta Champions League A,Kolesya,Stasyan,5.0,3.0
+2434169,2026-12-16T15:01:00Z,265289,Volta Champions League A,Mapiston,Kolesya,2.0,4.0
+2434170,2026-12-16T15:01:00Z,265289,Volta Champions League A,Koss,Senya,4.0,4.0
+2434093,2026-12-16T14:52:00Z,265342,Eredivisie,Shinobu,ramzes,2.0,2.0
+2434094,2026-12-16T14:52:00Z,265342,Eredivisie,Gazi,CIDCUDI,1.0,0.0
+2434095,2026-12-16T15:04:00Z,265342,Eredivisie,ramzes,Gazi,3.0,7.0
+2434096,2026-12-16T15:04:00Z,265342,Eredivisie,spirtes,Shinobu,7.0,5.0
+2434809,2026-12-16T14:58:00Z,265356,Serie A,marto1505,pecata1505,3.0,1.0
+2434810,2026-12-16T14:58:00Z,265356,Serie A,malverz,vivienne,2.0,1.0
+2434425,2026-12-16T14:49:00Z,265307,Europa League,pikalicaaa,Sena,0.0,2.0
+2434426,2026-12-16T14:49:00Z,265307,Europa League,Firminho,Linox,1.0,4.0
+2434427,2026-12-16T15:01:00Z,265307,Europa League,Linox,pikalicaaa,2.0,3.0
+2434428,2026-12-16T15:01:00Z,265307,Europa League,Sena,DEKSON,0.0,2.0
+2434663,2026-12-16T14:52:00Z,265315,Champions League B,llulle,chevare,3.0,3.0
+2434664,2026-12-16T14:52:00Z,265315,Champions League B,lzrn,hit,3.0,2.0
+2434665,2026-12-16T15:04:00Z,265315,Champions League B,hit,llulle,0.0,2.0
+2434666,2026-12-16T15:04:00Z,265315,Champions League B,chevare,Dicca,1.0,3.0

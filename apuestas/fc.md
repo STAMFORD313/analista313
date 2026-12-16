@@ -1,42 +1,58 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 16/12/2026 16:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 16/12/2026 16:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## spirtes vs Shinobu — 16/12 · 16:04
+## vivienne vs marto1505 — 16/12 · 17:20
 
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana spirtes** @ **2.55** (Unibet) · prob 45% vs casas 34% · ventaja +15%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana vivienne** @ **1.44** (cuota justa (sin casa)) · prob 70% vs casas 70% · ventaja +0%
 
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 105.928 partidos)  
-Goles esperados: spirtes 3.26 · Shinobu 2.95  
-Ganador: spirtes 45% · empate 19% · Shinobu 36%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap spirtes: −1.5 31% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 105.948 partidos)  
+Goles esperados: vivienne 3.84 · marto1505 2.29  
+Ganador: vivienne 69% · empate 15% · marto1505 16%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap vivienne: −1.5 50% · −2.5 34%  
 🔎 **Claves**  
-• Forma: spirtes ✅➖❌✅➖ | Shinobu ✅✅➖❌✅  
-• Partidos: spirtes 1841 | Shinobu 2232  
-• Liga: Eredivisie  
-• Unibet: 1 2.55 · X 5.30 · 2 1.80 (sin margen 35%/17%/49%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+15%) · Paf España 2.55 (+15%)  
+• Forma: vivienne ❌✅❌❌❌ | marto1505 ✅❌✅✅✅  
+• Partidos: vivienne 1262 | marto1505 409  
+• Liga: World Cup B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
-## CIDCUDI vs ramzes — 16/12 · 16:16
+## marto1505 vs malverz — 16/12 · 17:32
 
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **7.00** (Unibet) · prob 15% vs casas 12% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana malverz** @ **1.39** (cuota justa (sin casa)) · prob 72% vs casas 72% · ventaja +0%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 105.928 partidos)  
-Goles esperados: CIDCUDI 2.43 · ramzes 3.88  
-Ganador: CIDCUDI 17% · empate 15% · ramzes 67%  
-Total: más de 6.5 goles 44% · menos 56%  
-Hándicap ramzes: −1.5 48% · −2.5 33%  
+📊 **Escenarios** (Poisson por jugador, 105.948 partidos)  
+Goles esperados: marto1505 2.53 · malverz 4.23  
+Ganador: marto1505 15% · empate 13% · malverz 72%  
+Total: más de 6.5 goles 51% · menos 49%  
+Hándicap malverz: −1.5 52% · −2.5 37%  
 🔎 **Claves**  
-• Forma: CIDCUDI ❌❌❌❌❌ | ramzes ❌❌❌✅➖  
-• Partidos: CIDCUDI 507 | ramzes 1565  
-• Liga: Eredivisie  
-• Unibet: 1 5.10 · X 7.00 · 2 1.23 (sin margen 17%/12%/71%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.00 (+6%) · Paf España 7.00 (+6%)  
+• Forma: marto1505 ✅❌✅✅✅ | malverz ❌❌❌❌✅  
+• Partidos: marto1505 409 | malverz 493  
+• Liga: World Cup B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## marto1505 vs vivienne — 16/12 · 18:20
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana vivienne** @ **1.44** (cuota justa (sin casa)) · prob 70% vs casas 70% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 105.948 partidos)  
+Goles esperados: marto1505 2.29 · vivienne 3.84  
+Ganador: marto1505 16% · empate 15% · vivienne 69%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap vivienne: −1.5 50% · −2.5 34%  
+🔎 **Claves**  
+• Forma: marto1505 ✅❌✅✅✅ | vivienne ❌✅❌❌❌  
+• Partidos: marto1505 409 | vivienne 1262  
+• Liga: World Cup B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
