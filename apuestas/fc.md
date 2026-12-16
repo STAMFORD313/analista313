@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 16/12/2026 20:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 16/12/2026 20:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## malverz vs vivienne — 16/12 · 20:28
+## spirtes vs Gazi — 16/12 · 20:56
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana malverz** @ **2.55** (Unibet) · prob 43% vs casas 34% · ventaja +9%
+👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana Gazi** @ **2.30** (Unibet) · prob 47% vs casas 38% · ventaja +9%
 
 - ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 106.160 partidos)  
-Goles esperados: malverz 3.12 · vivienne 3.09  
-Ganador: malverz 43% · empate 19% · vivienne 38%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap malverz: −1.5 27% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 106.185 partidos)  
+Goles esperados: spirtes 2.78 · Gazi 3.07  
+Ganador: spirtes 33% · empate 19% · Gazi 47%  
+Total: más de 5.5 goles 53% · menos 47%  
+Hándicap Gazi: −1.5 30% · −2.5 17%  
 🔎 **Claves**  
-• Forma: malverz ➖❌✅✅➖ | vivienne ➖❌✅❌❌  
-• Partidos: malverz 507 | vivienne 1277  
-• Liga: Europa League  
-• Unibet: 1 2.55 · X 4.70 · 2 1.85 (sin margen 34%/19%/47%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+9%) · Paf España 2.55 (+9%)  
-
-## ramzes vs Shinobu — 16/12 · 20:32
-
-👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana ramzes** @ **2.30** (Unibet) · prob 53% vs casas 38% · ventaja +23%
-
-- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 106.160 partidos)  
-Goles esperados: ramzes 3.36 · Shinobu 2.81  
-Ganador: ramzes 53% · empate 18% · Shinobu 28%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap ramzes: −1.5 35% · −2.5 21%  
-🔎 **Claves**  
-• Forma: ramzes ❌❌✅❌❌ | Shinobu ✅➖❌✅❌  
-• Partidos: ramzes 1580 | Shinobu 2247  
+• Forma: spirtes ✅❌✅➖✅ | Gazi ✅✅❌✅❌  
+• Partidos: spirtes 1857 | Gazi 1057  
 • Liga: Copa America  
-• Unibet: 1 2.30 · X 4.35 · 2 2.07 (sin margen 38%/20%/42%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.30 (+23%) · Paf España 2.30 (+23%)  
+• Unibet: 1 2.00 · X 4.80 · 2 2.30 (sin margen 44%/18%/38%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.30 (+9%) · Paf España 2.30 (+9%)  
 
-## CIDCUDI vs Gazi — 16/12 · 20:32
+## lzrn vs Dicca — 16/12 · 20:58
 
-👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana Gazi** @ **1.76** (Unibet) · prob 66% vs casas 50% · ventaja +16%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Dicca** @ **1.98** (Unibet) · prob 55% vs casas 44% · ventaja +9%
 
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 106.160 partidos)  
-Goles esperados: CIDCUDI 2.16 · Gazi 3.35  
-Ganador: CIDCUDI 17% · empate 17% · Gazi 66%  
-Total: más de 5.5 goles 47% · menos 53%  
-Hándicap Gazi: −1.5 44% · −2.5 28%  
+📊 **Escenarios** (Poisson por jugador, 106.185 partidos)  
+Goles esperados: lzrn 2.58 · Dicca 3.64  
+Ganador: lzrn 27% · empate 18% · Dicca 55%  
+Total: más de 6.5 goles 43% · menos 57%  
+Hándicap Dicca: −1.5 42% · −2.5 27%  
 🔎 **Claves**  
-• Forma: CIDCUDI ➖➖❌✅➖ | Gazi ❌✅✅❌✅  
-• Partidos: CIDCUDI 522 | Gazi 1056  
-• Liga: Copa America  
-• Unibet: 1 2.80 · X 4.60 · 2 1.76 (sin margen 31%/19%/50%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.76 (+16%) · Paf España 1.76 (+16%)  
+• Forma: lzrn ❌❌✅❌➖ | Dicca ➖➖❌❌✅  
+• Partidos: lzrn 1167 | Dicca 1346  
+• Liga: Premier League  
+• Unibet: 1 2.43 · X 4.30 · 2 1.98 (sin margen 36%/20%/44%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.98 (+9%) · Paf España 1.98 (+9%)  
+
+## hit vs chevare — 16/12 · 20:58
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana chevare** @ **2.80** (Unibet) · prob 38% vs casas 31% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 106.185 partidos)  
+Goles esperados: hit 2.67 · chevare 2.68  
+Ganador: hit 41% · empate 21% · chevare 38%  
+Total: más de 5.5 goles 44% · menos 56%  
+Hándicap chevare: −1.5 25% · −2.5 13%  
+🔎 **Claves**  
+• Forma: hit ✅➖❌➖❌ | chevare ➖✅✅✅❌  
+• Partidos: hit 1141 | chevare 1073  
+• Liga: Premier League  
+• Unibet: 1 2.23 · X 2.88 · 2 2.80 (sin margen 39%/30%/31%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.80 (+6%) · Paf España 2.80 (+6%)  
 
