@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 16/12/2026 19:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 16/12/2026 19:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Jagiellonia vs Pogon Szczecin — 16/12 · 20:00
 

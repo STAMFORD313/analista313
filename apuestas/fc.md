@@ -1,61 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 16/12/2026 19:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 16/12/2026 19:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## lzrn vs llulle — 16/12 · 19:26
+## Shinobu vs Gazi — 16/12 · 19:58
 
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana llulle** @ **2.55** (Unibet) · prob 44% vs casas 34% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · A-League · **Empate** @ **5.25** (Unibet) · prob 22% vs casas 17% · ventaja +14%
 
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 106.116 partidos)  
-Goles esperados: lzrn 2.75 · llulle 3.17  
-Ganador: lzrn 37% · empate 19% · llulle 44%  
-Total: más de 5.5 goles 54% · menos 46%  
-Hándicap llulle: −1.5 32% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 106.136 partidos)  
+Goles esperados: Shinobu 2.09 · Gazi 2.71  
+Ganador: Shinobu 36% · empate 22% · Gazi 42%  
+Total: más de 4.5 goles 52% · menos 48%  
+Hándicap Gazi: −1.5 33% · −2.5 19%  
 🔎 **Claves**  
-• Forma: lzrn ❌✅❌❌❌ | llulle ✅❌❌✅❌  
-• Partidos: lzrn 1163 | llulle 1214  
-• Liga: Super Lig  
-• Unibet: 1 2.10 · X 3.55 · 2 2.55 (sin margen 41%/24%/34%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+11%) · Paf España 2.55 (+11%)  
+• Forma: Shinobu ✅✅➖❌✅ | Gazi ❌❌❌✅✅  
+• Partidos: Shinobu 2246 | Gazi 1054  
+• Liga: A-League  
+• Unibet: 1 2.65 · X 5.25 · 2 1.74 (sin margen 33%/17%/50%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.25 (+14%) · Paf España 5.25 (+14%)  
 
-## Dicca vs lzrn — 16/12 · 19:38
+## DEKSON vs pikalicaaa — 16/12 · 20:07
 
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Dicca** @ **1.91** (Unibet) · prob 57% vs casas 46% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **4.70** (Unibet) · prob 22% vs casas 19% · ventaja +5%
 
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 106.116 partidos)  
-Goles esperados: Dicca 3.83 · lzrn 2.68  
-Ganador: Dicca 57% · empate 17% · lzrn 26%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap Dicca: −1.5 44% · −2.5 29%  
+📊 **Escenarios** (Poisson por jugador, 106.136 partidos)  
+Goles esperados: DEKSON 2.31 · pikalicaaa 2.32  
+Ganador: DEKSON 37% · empate 22% · pikalicaaa 40%  
+Total: más de 4.5 goles 49% · menos 51%  
+Hándicap pikalicaaa: −1.5 24% · −2.5 12%  
 🔎 **Claves**  
-• Forma: Dicca ❌➖✅✅❌ | lzrn ❌✅❌❌❌  
-• Partidos: Dicca 1341 | lzrn 1163  
-• Liga: Super Lig  
-• Unibet: 1 1.91 · X 4.35 · 2 2.55 (sin margen 46%/20%/34%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.91 (+10%) · Paf España 1.91 (+10%)  
-
-## chevare vs hit — 16/12 · 19:38
-
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana chevare** @ **3.00** (Unibet) · prob 36% vs casas 29% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 106.116 partidos)  
-Goles esperados: chevare 2.69 · hit 2.77  
-Ganador: chevare 36% · empate 20% · hit 44%  
-Total: más de 5.5 goles 47% · menos 53%  
-Hándicap hit: −1.5 27% · −2.5 14%  
-🔎 **Claves**  
-• Forma: chevare ❌➖✅✅✅ | hit ✅✅❌❌✅  
-• Partidos: chevare 1068 | hit 1136  
-• Liga: Super Lig  
-• Unibet: 1 3.00 · X 2.75 · 2 2.18 (sin margen 29%/31%/40%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.00 (+7%) · Paf España 3.00 (+7%)  
+• Forma: DEKSON ❌❌❌❌✅ | pikalicaaa ✅✅✅✅❌  
+• Partidos: DEKSON 857 | pikalicaaa 1159  
+• Liga: Serie A  
+• Unibet: 1 2.14 · X 4.70 · 2 2.15 (sin margen 41%/19%/41%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.70 (+5%) · Paf España 4.70 (+5%)  
 
