@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 16/12/2026 11:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 16/12/2026 11:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Atromitos vs AEK — 16/12 · 18:00
 
