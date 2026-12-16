@@ -105947,3 +105947,35 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2434664,2026-12-16T14:52:00Z,265315,Champions League B,lzrn,hit,3.0,2.0
 2434665,2026-12-16T15:04:00Z,265315,Champions League B,hit,llulle,0.0,2.0
 2434666,2026-12-16T15:04:00Z,265315,Champions League B,chevare,Dicca,1.0,3.0
+2434623,2026-12-16T15:18:00Z,265351,International A 2x6,aguuero,Piljar,5.0,5.0
+2434624,2026-12-16T15:18:00Z,265351,International A 2x6,ivke,Lufy,3.0,5.0
+2434625,2026-12-16T15:36:00Z,265351,International A 2x6,Piljar,ivke,6.0,5.0
+2434626,2026-12-16T15:36:00Z,265351,International A 2x6,trisedmice,aguuero,1.0,4.0
+2434097,2026-12-16T15:16:00Z,265342,Eredivisie,Gazi,spirtes,3.0,2.0
+2434098,2026-12-16T15:16:00Z,265342,Eredivisie,CIDCUDI,ramzes,5.0,5.0
+2434099,2026-12-16T15:28:00Z,265342,Eredivisie,spirtes,CIDCUDI,4.0,3.0
+2434100,2026-12-16T15:28:00Z,265342,Eredivisie,Shinobu,Gazi,1.0,6.0
+2434811,2026-12-16T15:10:00Z,265356,Serie A,marto1505,vivienne,0.0,4.0
+2434812,2026-12-16T15:10:00Z,265356,Serie A,maggett0,pecata1505,3.0,4.0
+2434813,2026-12-16T15:22:00Z,265356,Serie A,vivienne,maggett0,2.0,0.0
+2434814,2026-12-16T15:22:00Z,265356,Serie A,malverz,marto1505,4.0,2.0
+2434815,2026-12-16T15:34:00Z,265356,Serie A,maggett0,malverz,2.0,3.0
+2434816,2026-12-16T15:34:00Z,265356,Serie A,pecata1505,vivienne,2.0,2.0
+2434429,2026-12-16T15:13:00Z,265307,Europa League,DEKSON,Linox,2.0,2.0
+2434430,2026-12-16T15:13:00Z,265307,Europa League,pikalicaaa,Firminho,4.0,5.0
+2434431,2026-12-16T15:25:00Z,265307,Europa League,DEKSON,Firminho,3.0,4.0
+2434432,2026-12-16T15:25:00Z,265307,Europa League,Sena,Linox,2.0,2.0
+2434433,2026-12-16T15:37:00Z,265307,Europa League,Firminho,Sena,2.0,3.0
+2434434,2026-12-16T15:37:00Z,265307,Europa League,pikalicaaa,DEKSON,4.0,3.0
+2434667,2026-12-16T15:16:00Z,265315,Champions League B,Dicca,hit,1.0,2.0
+2434668,2026-12-16T15:16:00Z,265315,Champions League B,llulle,lzrn,6.0,4.0
+2434669,2026-12-16T15:28:00Z,265315,Champions League B,lzrn,Dicca,2.0,3.0
+2434670,2026-12-16T15:28:00Z,265315,Champions League B,hit,chevare,3.0,3.0
+2434671,2026-12-16T15:40:00Z,265315,Champions League B,lzrn,chevare,3.0,2.0
+2434672,2026-12-16T15:40:00Z,265315,Champions League B,llulle,Dicca,2.0,2.0
+2434171,2026-12-16T15:20:00Z,265291,Volta Premier League,Koss,Kolesya,3.0,3.0
+2434172,2026-12-16T15:20:00Z,265291,Volta Premier League,Mapiston,Stasyan,1.0,3.0
+2434173,2026-12-16T15:29:00Z,265291,Volta Premier League,Stasyan,Koss,5.0,3.0
+2434174,2026-12-16T15:29:00Z,265291,Volta Premier League,Kolesya,Senya,5.0,3.0
+2434175,2026-12-16T15:38:00Z,265291,Volta Premier League,Senya,Stasyan,3.0,3.0
+2434176,2026-12-16T15:38:00Z,265291,Volta Premier League,Koss,Mapiston,1.0,1.0

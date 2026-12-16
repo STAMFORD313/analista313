@@ -1,6 +1,44 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 16/12/2026 16:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 16/12/2026 16:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+
+## pikalicaaa vs Linox — 16/12 · 17:01
+
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana pikalicaaa** @ **3.35** (Unibet) · prob 36% vs casas 26% · ventaja +20%
+
+- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 105.980 partidos)  
+Goles esperados: pikalicaaa 1.92 · Linox 2.11  
+Ganador: pikalicaaa 36% · empate 24% · Linox 40%  
+Total: más de 4.5 goles 38% · menos 62%  
+Hándicap Linox: −1.5 25% · −2.5 12%  
+🔎 **Claves**  
+• Forma: pikalicaaa ❌❌✅❌✅ | Linox ❌✅❌➖➖  
+• Partidos: pikalicaaa 1148 | Linox 1226  
+• Liga: Europa League  
+• Unibet: 1 3.35 · X 3.55 · 2 1.76 (sin margen 26%/25%/49%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.35 (+20%) · Paf España 3.35 (+20%)  
+
+## Firminho vs pikalicaaa — 16/12 · 17:13
+
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Empate** @ **6.25** (Unibet) · prob 20% vs casas 14% · ventaja +23%
+
+- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 105.980 partidos)  
+Goles esperados: Firminho 3.08 · pikalicaaa 2.56  
+Ganador: Firminho 47% · empate 20% · pikalicaaa 33%  
+Total: más de 5.5 goles 49% · menos 51%  
+Hándicap Firminho: −1.5 33% · −2.5 19%  
+🔎 **Claves**  
+• Forma: Firminho ✅❌✅✅❌ | pikalicaaa ❌❌✅❌✅  
+• Partidos: Firminho 1357 | pikalicaaa 1148  
+• Liga: Europa League  
+• Unibet: 1 2.00 · X 6.25 · 2 2.10 (sin margen 44%/14%/42%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.25 (+23%) · Paf España 6.25 (+23%)  
 
 ## vivienne vs marto1505 — 16/12 · 17:20
 
