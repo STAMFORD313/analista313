@@ -1,80 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 16/12/2026 14:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 16/12/2026 15:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Gaga vs borees — 16/12 · 14:58
+## Artrom vs Jekunam — 16/12 · 15:28
 
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana borees** @ **2.25** (Unibet) · prob 48% vs casas 39% · ventaja +9%
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Jekunam** @ **1.81** (Unibet) · prob 61% vs casas 48% · ventaja +10%
 
-- ❌ Valor: ventaja +9% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 105.834 partidos)  
-Goles esperados: Gaga 2.22 · borees 2.69  
-Ganador: Gaga 30% · empate 21% · borees 49%  
-Total: más de 4.5 goles 54% · menos 46%  
-Hándicap borees: −1.5 31% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 105.888 partidos)  
+Goles esperados: Artrom 1.84 · Jekunam 2.85  
+Ganador: Artrom 20% · empate 19% · Jekunam 61%  
+Total: más de 4.5 goles 51% · menos 49%  
+Hándicap Jekunam: −1.5 40% · −2.5 24%  
 🔎 **Claves**  
-• Forma: Gaga ➖➖➖✅❌ | borees ➖➖❌✅✅  
-• Partidos: Gaga 1631 | borees 1437  
-• Liga: FA Cup  
-• Unibet: 1 2.50 · X 3.25 · 2 2.25 (sin margen 35%/27%/39%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.25 (+9%) · Paf España 2.25 (+9%)  
-
-## Paka vs Maslja — 16/12 · 14:58
-
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Maslja** @ **2.40** (Unibet) · prob 44% vs casas 36% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 105.834 partidos)  
-Goles esperados: Paka 3.02 · Maslja 3.24  
-Ganador: Paka 37% · empate 19% · Maslja 44%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap Maslja: −1.5 30% · −2.5 18%  
-🔎 **Claves**  
-• Forma: Paka ✅➖❌➖❌ | Maslja ❌✅✅❌✅  
-• Partidos: Paka 1488 | Maslja 1408  
-• Liga: FA Cup  
-• Unibet: 1 2.23 · X 3.45 · 2 2.40 (sin margen 39%/25%/36%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.40 (+6%) · Paf España 2.40 (+6%)  
-
-## Shinobu vs spirtes — 16/12 · 15:04
-
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana spirtes** @ **2.75** (Unibet) · prob 46% vs casas 32% · ventaja +27%
-
-- ✅ Valor: ventaja +27% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 105.860 partidos)  
-Goles esperados: Shinobu 2.84 · spirtes 3.23  
-Ganador: Shinobu 35% · empate 19% · spirtes 46%  
-Total: más de 6.5 goles 41% · menos 59%  
-Hándicap spirtes: −1.5 32% · −2.5 19%  
-🔎 **Claves**  
-• Forma: Shinobu ➖➖✅❌➖ | spirtes ❌✅✅➖❌  
-• Partidos: Shinobu 2227 | spirtes 1836  
-• Liga: Eredivisie  
-• Unibet: 1 1.83 · X 4.25 · 2 2.75 (sin margen 48%/21%/32%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.75 (+27%) · Paf España 2.75 (+27%)  
-
-## BlackStar98 vs Edwardson — 16/12 · 15:16
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana BlackStar98** @ **2.40** (Unibet) · prob 55% vs casas 36% · ventaja +32%
-
-- ❌ Valor: ventaja +32% (mín. 16% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 105.860 partidos)  
-Goles esperados: BlackStar98 2.39 · Edwardson 1.78  
-Ganador: BlackStar98 55% · empate 22% · Edwardson 23%  
-Total: más de 4.5 goles 41% · menos 59%  
-Hándicap BlackStar98: −1.5 32% · −2.5 17%  
-🔎 **Claves**  
-• Forma: BlackStar98 ➖✅✅✅➖ | Edwardson ❌❌✅✅❌  
-• Partidos: BlackStar98 427 | Edwardson 1856  
+• Forma: Artrom ❌➖❌✅❌ | Jekunam ❌➖➖✅➖  
+• Partidos: Artrom 936 | Jekunam 1751  
 • Liga: LaLiga  
-• Unibet: 1 2.40 · X 2.90 · 2 2.55 (sin margen 36%/30%/34%) · ventaja +32%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.40 (+31%) · Paf España 2.40 (+31%)  
+• Unibet: 1 2.90 · X 4.00 · 2 1.81 (sin margen 30%/22%/48%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.81 (+10%) · Paf España 1.81 (+10%)  
+
+## Gazi vs Shinobu — 16/12 · 15:28
+
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana Gazi** @ **2.25** (Unibet) · prob 48% vs casas 39% · ventaja +8%
+
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 105.888 partidos)  
+Goles esperados: Gazi 2.80 · Shinobu 2.30  
+Ganador: Gazi 48% · empate 21% · Shinobu 31%  
+Total: más de 5.5 goles 40% · menos 60%  
+Hándicap Gazi: −1.5 32% · −2.5 18%  
+🔎 **Claves**  
+• Forma: Gazi ❌➖✅✅✅ | Shinobu ❌➖✅✅➖  
+• Partidos: Gazi 1038 | Shinobu 2230  
+• Liga: Eredivisie  
+• Unibet: 1 2.25 · X 3.75 · 2 2.28 (sin margen 39%/23%/38%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.25 (+8%) · Paf España 2.25 (+8%)  
+
+## DEKSON vs pikalicaaa — 16/12 · 15:37
+
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Empate** @ **5.50** (Unibet) · prob 23% vs casas 16% · ventaja +24%
+
+- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 105.888 partidos)  
+Goles esperados: DEKSON 2.31 · pikalicaaa 2.26  
+Ganador: DEKSON 38% · empate 23% · pikalicaaa 39%  
+Total: más de 4.5 goles 48% · menos 52%  
+Hándicap DEKSON: −1.5 24% · −2.5 12%  
+🔎 **Claves**  
+• Forma: DEKSON ✅✅❌✅➖ | pikalicaaa ❌❌❌➖✅  
+• Partidos: DEKSON 841 | pikalicaaa 1143  
+• Liga: Europa League  
+• Unibet: 1 1.85 · X 5.50 · 2 2.40 (sin margen 47%/16%/37%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.50 (+24%) · Paf España 5.50 (+24%)  
 
