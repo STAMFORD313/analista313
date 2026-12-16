@@ -8867,3 +8867,7 @@ Point Spread - Including Overtime,Toronto Raptors,OT_ONE,1.5,1.89,2026-12-16T05:
 Point Spread - Including Overtime,San Antonio Spurs,OT_TWO,-1.5,1.91,2026-12-16T05:45:21.427770+00:00,2026-12-17T00:30Z,Toronto Raptors,San Antonio Spurs
 Moneyline - Including Overtime,Toronto Raptors,OT_ONE,,2.02,2026-12-16T05:45:21.427770+00:00,2026-12-17T00:30Z,Toronto Raptors,San Antonio Spurs
 Moneyline - Including Overtime,San Antonio Spurs,OT_TWO,,1.8,2026-12-16T05:45:21.427770+00:00,2026-12-17T00:30Z,Toronto Raptors,San Antonio Spurs
+Moneyline - Including Overtime,Orlando Magic,OT_ONE,,1.63,2026-12-16T06:45:34.963141+00:00,2026-12-17T00:00Z,Orlando Magic,Cleveland Cavaliers
+Moneyline - Including Overtime,Cleveland Cavaliers,OT_TWO,,2.3,2026-12-16T06:45:34.963141+00:00,2026-12-17T00:00Z,Orlando Magic,Cleveland Cavaliers
+Point Spread - Including Overtime,Orlando Magic,OT_ONE,-2.5,1.82,2026-12-16T06:45:34.963141+00:00,2026-12-17T00:00Z,Orlando Magic,Cleveland Cavaliers
+Point Spread - Including Overtime,Cleveland Cavaliers,OT_TWO,2.5,1.98,2026-12-16T06:45:34.963141+00:00,2026-12-17T00:00Z,Orlando Magic,Cleveland Cavaliers
