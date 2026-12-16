@@ -6194,5 +6194,47 @@
   "estado": "perdida",
   "avisada": true,
   "rev": 2
+ },
+ {
+  "id": "20261216092120614596",
+  "creada": "2026-12-16 09:21:20.614643+00:00",
+  "titulo": "Barrido · Combinada cuota 11.8",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-12-17 00:30:00+00:00",
+    "home": "Atletico Bucaramanga",
+    "away": "Independiente Santa Fe",
+    "txt": "Gana Atletico Bucaramanga",
+    "odds": 2.25,
+    "p": 0.4568
+   },
+   {
+    "src": "espn:nba",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-17 00:30:00+00:00",
+    "home": "Toronto Raptors",
+    "away": "San Antonio Spurs",
+    "txt": "Gana San Antonio Spurs",
+    "odds": 1.84,
+    "p": 0.55449
+   },
+   {
+    "code": null,
+    "start": "2026-12-17 02:00:00+00:00",
+    "home": "Alajuelense",
+    "away": "Cartagines",
+    "txt": "Empate",
+    "odds": 2.85,
+    "p": 0.4235
+   }
+  ],
+  "odds": 11.8,
+  "p": 0.107268752052,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
