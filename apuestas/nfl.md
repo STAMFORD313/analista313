@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 16/12/2026 02:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## North Texas Mean Green vs Buffalo Bulls — 16/12 · 03:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 57.5 puntos** @ **1.85** (DraftKings) · prob 52% vs casas 52% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **56.0** puntos · línea 57.5  
-Más 52% · Menos 48%  
-🔎 **Claves**  
-• Forma: North Texas Mean Green ✅❌❌✅❌ | Buffalo Bulls ✅✅✅✅❌  
-• H2H: sin precedentes  
-• Bajas: North Texas Mean Green: sin bajas; Buffalo Bulls: sin bajas  
-
-## North Texas Mean Green vs Buffalo Bulls — 16/12 · 03:00
-
-👀 candidata · 🏈 NCAA Football · **North Texas Mean Green -11.5** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: North Texas Mean Green cubre -11.5 con prob. 51% (casas 51%)  
-🔎 **Claves**  
-• Forma: North Texas Mean Green ✅❌❌✅❌ | Buffalo Bulls ✅✅✅✅❌  
-• H2H: sin precedentes  
-• Bajas: North Texas Mean Green: sin bajas; Buffalo Bulls: sin bajas  
-
-## North Texas Mean Green vs Buffalo Bulls — 16/12 · 03:00
-
-👀 candidata · 🏈 NCAA Football · **Gana North Texas Mean Green** @ **1.23** (DraftKings) · prob 78% vs casas 78% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.735 partidos y bajas)  
-Gana North Texas Mean Green 71% · Gana Buffalo Bulls 29%  
-Casas: North Texas Mean Green 78% · Buffalo Bulls 22%  
-Hándicap UNT -11.5 · Total puntos 57.5  
-🔎 **Claves**  
-• Forma: North Texas Mean Green ✅❌❌✅❌ | Buffalo Bulls ✅✅✅✅❌  
-• H2H: sin precedentes  
-• Bajas: North Texas Mean Green: sin bajas; Buffalo Bulls: sin bajas  
-• Favorito de las casas: North Texas Mean Green @ 1.23  
+Actualizado 16/12/2026 03:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Fresno State Bulldogs vs South Alabama Jaguars — 17/12 · 01:30
 
