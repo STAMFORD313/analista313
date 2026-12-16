@@ -1,42 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 16/12/2026 10:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Gamba Osaka vs Kashiwa Reysol — 16/12 · 11:00
-
-👀 candidata · 🇯🇵 J1 League · **Gana Kashiwa Reysol** @ **1.90** (Bet365) · prob 50% vs casas 50% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.18 - 1.48)  
-1 30% · X 27% · 2 43%  
-1X 57% · X2 70% · 12 73%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 54%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-2 8%  
-🔎 **Claves**  
-• Forma: Gamba Osaka ❌❌✅➖✅ | Kashiwa Reysol ✅❌✅✅➖  
-• H2H: 24 desde 2012: 7V-5E-12D · 2.9 goles/partido · +2.5 en 62%  
-• Bajas: Gamba Osaka: sin bajas; Kashiwa Reysol: sin bajas  
-• Favorito de las casas: Kashiwa Reysol @ 1.90  
-
-## Kashima Antlers vs Machida — 16/12 · 11:00
-
-👀 candidata · 🇯🇵 J1 League · **Empate** @ **3.30** (Bet365) · prob 28% vs casas 28% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.08 - 1.31)  
-1 37% · X 28% · 2 35%  
-1X 65% · X2 63% · 12 72%  
-+1.5 69% · +2.5 43% · +3.5 22% · Ambos marcan 49%  
-Marcadores: 1-1 14% · 0-1 11% · 0-0 10% · 1-0 9%  
-🔎 **Claves**  
-• Forma: Kashima Antlers ❌➖➖❌❌ | Machida ➖➖✅➖✅  
-• H2H: 4 desde 2024: 2V-0E-2D · 2.2 goles/partido · +2.5 en 50%  
-• Bajas: Kashima Antlers: sin bajas; Machida: sin bajas  
-• Favorito de las casas: Kashima Antlers @ 2.40  
+Actualizado 16/12/2026 11:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Atromitos vs AEK — 16/12 · 18:00
 
