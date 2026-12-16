@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 16/12/2026 00:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 16/12/2026 01:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## North Texas Mean Green vs Buffalo Bulls — 16/12 · 03:00
 
