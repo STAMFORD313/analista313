@@ -6,7 +6,7 @@ pierna y el porqué (lo que pasó de verdad frente a la línea).
 Piernas que entiende (las que escribe chat.py): «Más/Menos de X córners|tarjetas|goles» (totales del partido) y
 «<equipo> o empate (1X|X2)» de fútbol; y «Gana X» / «Empate» de NBA, NHL, NFL, MLB, esports y FC 27
 (multideporte.py)."""
-import json, re, subprocess, time
+import json, math, re, subprocess, time
 
 import pandas as pd
 
@@ -196,6 +196,9 @@ def settle(now=None):
                 elif now - pd.Timestamp(leg["start"]) > GIVE_UP: leg["ok"], leg["por"] = "nula", "sin resultado"; changed = True
                 continue
             g = find_game({**leg, "creada": b["creada"]}) or final_game(leg, b, now, boards)
+            if not g and now - _ts(leg.get("start") or b["creada"]) > LS_AFTER and not leg.get("jugador"):
+                g = livescore_game(leg, b)  # ligas menores que ESPN no cubre
+                if g and g.get("estado") == "void": leg["ok"], leg["por"] = "nula", "partido suspendido"; changed = True; continue
             if g:
                 ok, why = judge(leg, g)
                 if ok is not None:
@@ -214,6 +217,54 @@ def settle(now=None):
     return out
 
 
+LS_AFTER = pd.Timedelta(hours=3)  # LiveScore solo para partidos que ya deberían haber acabado
+
+
+def _ts(x):
+    t = pd.Timestamp(x)
+    return t.tz_localize("UTC") if t.tzinfo is None else t
+
+
+def livescore_game(leg, b=None):
+    import livescore
+    try: return livescore.find({**leg, "creada": (b or {}).get("creada")}, same)
+    except Exception as e: print("livescore", repr(e)[:80]); return None
+
+
+def paid_odds(b):
+    """Cuota que se cobra de verdad: las piernas nulas cuentan a 1,00 (como en una casa), no a su cuota."""
+    if b.get("estado") != "ganada": return 0.0
+    won = [l for l in b["legs"] if l.get("ok") is True]
+    if any(l.get("ok") == "nula" for l in b["legs"]) and all(l.get("odds") for l in won):
+        return round(math.prod(l["odds"] for l in won), 2)
+    return b.get("odds") or 0.0
+
+
+def estado(b):
+    res = [l.get("ok") for l in b["legs"]]
+    return "perdida" if False in res else "nula" if all(r == "nula" for r in res) else "ganada"
+
+
+def revisar_nulas():
+    """Vuelve a buscar (ESPN y LiveScore) las piernas que se dieron por nulas «sin datos del partido» y rehace el estado."""
+    bets, changed, n = load(), [], 0
+    for b in bets.values():
+        if b["estado"] == "pendiente": continue
+        touched = False
+        for leg in b["legs"]:
+            if leg.get("ok") != "nula" or leg.get("por") != "sin datos del partido" or leg.get("src") or leg.get("jugador"): continue
+            g = find_game({**leg, "creada": b["creada"]}) or livescore_game(leg, b)
+            if not g: continue
+            if g.get("estado") == "void": leg["por"] = "partido suspendido"; touched = True; continue
+            ok, why = judge(leg, g)
+            if ok is not None: leg["ok"], leg["por"] = ok, why + " (revisada)"; touched = True; n += 1
+        if touched:
+            before = b["estado"]; b["estado"] = estado(b); b["rev"] = b.get("rev", 1) + 1
+            changed.append((b["titulo"], before, b["estado"]))
+    if changed: save(bets, "simuladas: piernas nulas revisadas con LiveScore")
+    return n, changed
+
+
 def card(b):
     legs = [(f"{l['home']} – {l['away']}", (f"{l['jugador']}: " if l.get("jugador") else "") + f"{l['txt']}"
              + (f" @ {l['odds']:.2f}" if l.get("odds") else "")
@@ -224,7 +275,8 @@ def card(b):
     why = (f"\nFalló{'ron' if len(fail) > 1 else ''}: " + "; ".join(f"{l['txt']} en {l['home']} – {l['away']} ({l['por']})" for l in fail)) if fail else ""
     left = sum(l.get("ok") is None for l in b["legs"])
     if fail and left: why += f"\n(Ya no hace falta esperar a las otras {left} piernas: con una fallada la combinada está perdida.)"
-    return "\n".join([f"🧾 <b>{head}</b> · {A.esc(b['titulo'])}", *B.boleto(None, legs, b.get("odds"), b.get("stake"), res)]) + A.esc(why) + tally(b)
+    odds = paid_odds(b) if b["estado"] == "ganada" else b.get("odds")
+    return "\n".join([f"🧾 <b>{head}</b> · {A.esc(b['titulo'])}", *B.boleto(None, legs, odds, b.get("stake"), res)]) + A.esc(why) + tally(b)
 
 
 def tally(b):
@@ -233,7 +285,7 @@ def tally(b):
     done = [x for x in load().values() if x.get("titulo", "").startswith("Barrido") and x["estado"] in ("ganada", "perdida")]
     if b["id"] not in {x["id"] for x in done}: done.append(b)
     won = [x for x in done if x["estado"] == "ganada"]
-    bal = sum(x["stake"] * (x["odds"] or 0) for x in won) - sum(x["stake"] for x in done)
+    bal = sum(x["stake"] * paid_odds(x) for x in won) - sum(x["stake"] for x in done)
     return (f"\n\n📊 Barridos hasta ahora: ✅ {len(won)} ganados · ❌ {len(done) - len(won)} perdidos → "
             f"{'🟢' if bal > 0 else '🔴'} {bal:+.2f} € (1 € a cada uno)").replace(".", ",")
 

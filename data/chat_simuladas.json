@@ -853,8 +853,8 @@
     "txt": "Gana Al-Talaba",
     "odds": 2.12,
     "p": 0.4894,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "empate, acabó 2-2 (revisada)"
    },
    {
     "code": null,
@@ -864,8 +864,8 @@
     "txt": "Gana Nimes",
     "odds": 2.45,
     "p": 0.4239,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "empate, acabó 1-1 (revisada)"
    },
    {
     "src": "esports:dota2",
@@ -884,9 +884,9 @@
   "odds": 9.25,
   "p": 0.12076712621150562,
   "stake": 1.0,
-  "estado": "ganada",
+  "estado": "perdida",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261106095755752600",
@@ -1218,8 +1218,8 @@
     "txt": "Gana FC Eindhoven",
     "odds": 2.39,
     "p": 0.441,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "ganó Jong Ajax, acabó 0-3 (revisada)"
    },
    {
     "src": "espn:nba",
@@ -1239,9 +1239,9 @@
   "odds": 5.35,
   "p": 0.20392280999999998,
   "stake": 1.0,
-  "estado": "ganada",
+  "estado": "perdida",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261106202439203637",
@@ -1402,8 +1402,8 @@
     "txt": "Gana Proleter 023",
     "odds": 2.6,
     "p": 0.4444,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "empate, acabó 1-1 (revisada)"
    },
    {
     "src": "esports:cs2",
@@ -1433,9 +1433,9 @@
   "odds": 17.57,
   "p": 0.09211156829932075,
   "stake": 1.0,
-  "estado": "ganada",
+  "estado": "perdida",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261107162733746906",
@@ -1505,8 +1505,8 @@
     "txt": "Gana Real Zaragoza",
     "odds": 1.76,
     "p": 0.6137,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": true,
+    "por": "ganó Real Zaragoza, acabó 2-0 (revisada)"
    },
    {
     "code": null,
@@ -1534,9 +1534,9 @@
   "odds": 12.1,
   "p": 0.113267608007,
   "stake": 1.0,
-  "estado": "nula",
+  "estado": "ganada",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261107234615490979",
@@ -1613,8 +1613,8 @@
     "txt": "Gana Piacenza",
     "odds": 1.75,
     "p": 0.6147,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": true,
+    "por": "ganó Piacenza, acabó 0-2 (revisada)"
    },
    {
     "code": null,
@@ -1624,16 +1624,16 @@
     "txt": "Gana Solbiatese",
     "odds": 2.55,
     "p": 0.4218,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": true,
+    "por": "ganó Solbiatese, acabó 0-1 (revisada)"
    }
   ],
   "odds": 8.84,
   "p": 0.147712078062,
   "stake": 1.0,
-  "estado": "nula",
+  "estado": "ganada",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261108055501238414",
@@ -1693,8 +1693,8 @@
     "txt": "Gana Hebar",
     "odds": 1.85,
     "p": 0.5622,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": true,
+    "por": "ganó Hebar, acabó 3-1 (revisada)"
    },
    {
     "code": null,
@@ -1704,8 +1704,8 @@
     "txt": "Gana Leones Negros UDeG",
     "odds": 2.08,
     "p": 0.5051,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": true,
+    "por": "ganó Leones Negros UDeG, acabó 2-1 (revisada)"
    },
    {
     "src": "esports:cs2",
@@ -1724,9 +1724,9 @@
   "odds": 7.58,
   "p": 0.15078928454154314,
   "stake": 1.0,
-  "estado": "nula",
+  "estado": "ganada",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261108164747891515",
@@ -2030,8 +2030,8 @@
     "txt": "Gana Grimsby Town",
     "odds": 1.76,
     "p": 0.6994,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "ganó Nottingham Forest U21, acabó 0-3 (revisada)"
    },
    {
     "code": null,
@@ -2041,8 +2041,8 @@
     "txt": "Gana Reading",
     "odds": 1.92,
     "p": 0.6122,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "empate, acabó 2-2 (revisada)"
    },
    {
     "code": null,
@@ -2052,16 +2052,16 @@
     "txt": "Gana Mansfield Town",
     "odds": 2.12,
     "p": 0.5084,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "ganó Chesterfield, acabó 3-5 (revisada)"
    }
   ],
   "odds": 7.16,
   "p": 0.21768299051199996,
   "stake": 1.0,
-  "estado": "nula",
+  "estado": "perdida",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261110205031624652",
@@ -2328,8 +2328,8 @@
     "txt": "Gana Sao Bernardo",
     "odds": 1.95,
     "p": 0.5317,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "empate, acabó 2-2 (revisada)"
    },
    {
     "src": "esports:cs2",
@@ -2348,9 +2348,9 @@
   "odds": 7.08,
   "p": 0.16201951746960713,
   "stake": 1.0,
-  "estado": "ganada",
+  "estado": "perdida",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261112181758353865",
@@ -2598,8 +2598,8 @@
     "txt": "Gana Bayswater City",
     "odds": 1.98,
     "p": 0.5346,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": true,
+    "por": "ganó Bayswater City, acabó 2-1 (revisada)"
    },
    {
     "code": null,
@@ -2609,8 +2609,8 @@
     "txt": "Gana Belediye Kutahyaspor",
     "odds": 2.12,
     "p": 0.4906,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": true,
+    "por": "ganó Belediye Kutahyaspor, acabó 2-1 (revisada)"
    },
    {
     "code": null,
@@ -2620,16 +2620,16 @@
     "txt": "Gana Arsenal de Sarandi",
     "odds": 2.63,
     "p": 0.4059,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": true,
+    "por": "ganó Arsenal de Sarandi, acabó 2-3 (revisada)"
    }
   ],
   "odds": 11.04,
   "p": 0.10645732508399998,
   "stake": 1.0,
-  "estado": "nula",
+  "estado": "ganada",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261114061031515802",
@@ -2886,8 +2886,8 @@
     "txt": "Gana Sasso Marconi",
     "odds": 2.48,
     "p": 0.4718,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "empate, acabó 1-1 (revisada)"
    },
    {
     "src": "esports:cs2",
@@ -2906,9 +2906,9 @@
   "odds": 9.67,
   "p": 0.1348079549973333,
   "stake": 1.0,
-  "estado": "ganada",
+  "estado": "perdida",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261115091250391341",
@@ -2945,16 +2945,16 @@
     "txt": "Gana Ferro Carril Oeste",
     "odds": 1.71,
     "p": 0.61,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "ganó Gimnasia y Tiro, acabó 0-1 (revisada)"
    }
   ],
   "odds": 7.5,
   "p": 0.161139186,
   "stake": 1.0,
-  "estado": "nula",
+  "estado": "perdida",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261115170715425279",
@@ -3107,8 +3107,8 @@
     "txt": "Gana Congo Republic",
     "odds": 2.12,
     "p": 0.4888,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "ganó Comoros, acabó 0-1 (revisada)"
    },
    {
     "code": null,
@@ -3118,8 +3118,8 @@
     "txt": "Gana Loughborough University",
     "odds": 2.45,
     "p": 0.4316,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": true,
+    "por": "ganó Loughborough University, acabó 0-4 (revisada)"
    },
    {
     "code": null,
@@ -3129,16 +3129,16 @@
     "txt": "Gana Prescot Cables",
     "odds": 2.17,
     "p": 0.4818,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "ganó Witton Albion, acabó 1-2 (revisada)"
    }
   ],
   "odds": 11.27,
   "p": 0.101643457344,
   "stake": 1.0,
-  "estado": "nula",
+  "estado": "perdida",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261117191419115804",
@@ -3318,8 +3318,8 @@
     "txt": "Empate",
     "odds": 3.05,
     "p": 0.4081,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "ganó Al-Quwa Al-Jawiya, acabó 2-3 (revisada)"
    },
    {
     "src": "esports:cs2",
@@ -3338,9 +3338,9 @@
   "odds": 15.05,
   "p": 0.1061943367135973,
   "stake": 1.0,
-  "estado": "ganada",
+  "estado": "perdida",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261119190848087206",
@@ -3574,16 +3574,16 @@
     "txt": "Gana BVV Barendrecht",
     "odds": 1.98,
     "p": 0.5292,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "ganó Kloetinge, acabó 2-3 (revisada)"
    }
   ],
   "odds": 5.17,
   "p": 0.21389896946879997,
   "stake": 1.0,
-  "estado": "ganada",
+  "estado": "perdida",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261120222421116519",
@@ -3745,8 +3745,8 @@
     "txt": "Empate",
     "odds": 2.8,
     "p": 0.4376,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "ganó Al Naft, acabó 2-3 (revisada)"
    },
    {
     "code": null,
@@ -3756,16 +3756,16 @@
     "txt": "Gana Luton Town",
     "odds": 1.7,
     "p": 0.6249,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": true,
+    "por": "ganó Luton Town, acabó 1-2 (revisada)"
    }
   ],
   "odds": 11.04,
   "p": 0.12688369536000002,
   "stake": 1.0,
-  "estado": "nula",
+  "estado": "perdida",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261121173018295611",
@@ -3928,8 +3928,8 @@
     "txt": "Gana Prato",
     "odds": 1.89,
     "p": 0.562,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "ganó Scandicci, acabó 1-0 (revisada)"
    },
    {
     "code": null,
@@ -3939,8 +3939,8 @@
     "txt": "Gana Noah",
     "odds": 1.98,
     "p": 0.5342,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": true,
+    "por": "ganó Noah, acabó 0-1 (revisada)"
    },
    {
     "src": "esports:cs2",
@@ -3959,9 +3959,9 @@
   "odds": 7.67,
   "p": 0.16230012456650408,
   "stake": 1.0,
-  "estado": "nula",
+  "estado": "perdida",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261122162350142274",
@@ -4220,8 +4220,8 @@
     "txt": "Gana Tegevajaro Miyazaki",
     "odds": 1.83,
     "p": 0.5959,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "ganó Imabari, acabó 2-1 (revisada)"
    },
    {
     "code": null,
@@ -4231,8 +4231,8 @@
     "txt": "Gana Jubilo Iwata",
     "odds": 2.02,
     "p": 0.5405,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "ganó Montedio Yamagata, acabó 1-0 (revisada)"
    },
    {
     "code": null,
@@ -4242,16 +4242,16 @@
     "txt": "Gana Sagan Tosu",
     "odds": 1.68,
     "p": 0.6207,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": true,
+    "por": "ganó Sagan Tosu, acabó 4-0 (revisada)"
    }
   ],
   "odds": 6.21,
   "p": 0.199917507765,
   "stake": 1.0,
-  "estado": "nula",
+  "estado": "perdida",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261125111926573690",
@@ -4266,8 +4266,8 @@
     "txt": "Gana FC Seoul",
     "odds": 1.89,
     "p": 0.5552,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "ganó Persib Bandung, acabó 3-1 (revisada)"
    },
    {
     "src": "esports:cs2",
@@ -4299,9 +4299,9 @@
   "odds": 7.33,
   "p": 0.15845557687970438,
   "stake": 1.0,
-  "estado": "ganada",
+  "estado": "perdida",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261126025545429939",
@@ -4424,8 +4424,8 @@
     "txt": "Gana AEK Larnaca",
     "odds": 2.53,
     "p": 0.4098,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": true,
+    "por": "ganó AEK Larnaca, acabó 2-0 (revisada)"
    },
    {
     "code": null,
@@ -4442,9 +4442,9 @@
   "odds": 14.52,
   "p": 0.080832607416,
   "stake": 1.0,
-  "estado": "nula",
+  "estado": "ganada",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261127193722950196",
@@ -4534,8 +4534,8 @@
     "txt": "Gana Chennaiyin",
     "odds": 2.45,
     "p": 0.4533,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": true,
+    "por": "ganó Chennaiyin, acabó 2-0 (revisada)"
    },
    {
     "code": null,
@@ -4545,8 +4545,8 @@
     "txt": "Gana Coquimbo Unido",
     "odds": 1.82,
     "p": 0.5797,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": true,
+    "por": "ganó Coquimbo Unido, acabó 3-1 (revisada)"
    },
    {
     "code": null,
@@ -4563,9 +4563,9 @@
   "odds": 7.05,
   "p": 0.174458320839,
   "stake": 1.0,
-  "estado": "nula",
+  "estado": "ganada",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261128141230872042",
@@ -4725,8 +4725,8 @@
     "txt": "Gana Gifu",
     "odds": 2.33,
     "p": 0.4466,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "empate, acabó 1-1 (revisada)"
    },
    {
     "code": null,
@@ -4754,9 +4754,9 @@
   "odds": 10.75,
   "p": 0.11062398116000001,
   "stake": 1.0,
-  "estado": "nula",
+  "estado": "perdida",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261129071115816468",
@@ -4829,8 +4829,8 @@
     "txt": "Gana Viktoria Plzen",
     "odds": 1.98,
     "p": 0.5398,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "empate, acabó 0-0 (revisada)"
    },
    {
     "code": null,
@@ -4840,8 +4840,8 @@
     "txt": "Gana Tru-Juice",
     "odds": 2.55,
     "p": 0.4523,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": true,
+    "por": "ganó Tru-Juice, acabó 0-2 (revisada)"
    },
    {
     "src": "esports:cs2",
@@ -4860,9 +4860,9 @@
   "odds": 10.75,
   "p": 0.12219517118348981,
   "stake": 1.0,
-  "estado": "ganada",
+  "estado": "perdida",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261129185016581910",
@@ -4877,8 +4877,8 @@
     "txt": "Gana Jagiellonia Bialystok",
     "odds": 1.75,
     "p": 0.5906,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": true,
+    "por": "ganó Jagiellonia Bialystok, acabó 2-1 (revisada)"
    },
    {
     "code": null,
@@ -4888,8 +4888,8 @@
     "txt": "Gana Club ADA Jaen",
     "odds": 2.43,
     "p": 0.4711,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": true,
+    "por": "ganó Club ADA Jaen, acabó 1-0 (revisada)"
    },
    {
     "code": null,
@@ -4919,7 +4919,7 @@
   "stake": 1.0,
   "estado": "ganada",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261130020500610787",
@@ -4947,8 +4947,8 @@
     "txt": "Gana Hapoel Beer Sheva",
     "odds": 2.51,
     "p": 0.409,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "ganó Maccabi Netanya, acabó 4-0 (revisada)"
    },
    {
     "code": "P1",
@@ -4965,9 +4965,9 @@
   "odds": 12.8,
   "p": 0.0838103708179104,
   "stake": 1.0,
-  "estado": "ganada",
+  "estado": "perdida",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261130050543572299",
@@ -5135,8 +5135,8 @@
     "txt": "Gana Wigan Athletic",
     "odds": 2.48,
     "p": 0.4227,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "empate, acabó 1-1 (revisada)"
    },
    {
     "code": null,
@@ -5146,8 +5146,8 @@
     "txt": "Gana Stockport County",
     "odds": 1.88,
     "p": 0.5453,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": true,
+    "por": "ganó Stockport County, acabó 0-2 (revisada)"
    },
    {
     "code": null,
@@ -5157,16 +5157,16 @@
     "txt": "Gana Reading",
     "odds": 1.56,
     "p": 0.6545,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "ganó Doncaster Rovers, acabó 1-2 (revisada)"
    }
   ],
   "odds": 7.27,
   "p": 0.150861143895,
   "stake": 1.0,
-  "estado": "nula",
+  "estado": "perdida",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261202075923873543",
@@ -5331,8 +5331,8 @@
     "txt": "Gana Dinamo Zagreb",
     "odds": 2.08,
     "p": 0.4985,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": true,
+    "por": "ganó Dinamo Zagreb, acabó 1-2 (revisada)"
    },
    {
     "code": null,
@@ -5342,8 +5342,8 @@
     "txt": "Gana FC Nordsjaelland",
     "odds": 1.68,
     "p": 0.6289,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": false,
+    "por": "ganó Lyngby, acabó 4-0 (revisada)"
    },
    {
     "code": null,
@@ -5360,9 +5360,9 @@
   "odds": 8.21,
   "p": 0.13775482201,
   "stake": 1.0,
-  "estado": "nula",
+  "estado": "perdida",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261204085540922660",
@@ -5681,16 +5681,16 @@
     "txt": "Gana Marek Dupnitsa",
     "odds": 2.02,
     "p": 0.5436,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": true,
+    "por": "ganó Marek Dupnitsa, acabó 2-1 (revisada)"
    }
   ],
   "odds": 5.05,
   "p": 0.22874687999999999,
   "stake": 1.0,
-  "estado": "nula",
+  "estado": "ganada",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261206215020314298",
@@ -5719,8 +5719,8 @@
     "txt": "Gana Pakhtakor Tashkent",
     "odds": 2.6,
     "p": 0.4249,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": true,
+    "por": "ganó Pakhtakor Tashkent, acabó 3-2 (revisada)"
    }
   ],
   "odds": 5.28,
@@ -5728,7 +5728,7 @@
   "stake": 1.0,
   "estado": "ganada",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261207170029444067",
@@ -5902,8 +5902,8 @@
     "txt": "Gana Al Ahly",
     "odds": 1.56,
     "p": 0.6765,
-    "ok": "nula",
-    "por": "sin datos del partido"
+    "ok": true,
+    "por": "ganó Al Ahly, acabó 1-2 (revisada)"
    },
    {
     "src": "espn:nba",
@@ -5925,7 +5925,7 @@
   "stake": 1.0,
   "estado": "ganada",
   "avisada": true,
-  "rev": 2
+  "rev": 3
  },
  {
   "id": "20261211220319849358",

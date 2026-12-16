@@ -1713,3 +1713,10 @@ assert not _AB.push_ok("⚽ VALOR · Real Madrid") and not _AB.push_ok("🧾 Sim
 _AB.SOLO_BARRIDO = False; assert _AB.push_ok("⚽ VALOR · Real Madrid")
 _AB.SOLO_BARRIDO = _sc0
 print("ok solo Barridos al Telegram")
+
+# barridos: una pierna nula cobra a 1,00, no a su cuota
+import simulaciones as _S
+_b = {"estado": "ganada", "odds": 6.54, "legs": [{"ok": True, "odds": 2.33}, {"ok": "nula", "odds": 1.56}, {"ok": True, "odds": 1.8}]}
+assert _S.paid_odds(_b) == 4.19 and _S.paid_odds({**_b, "estado": "perdida"}) == 0.0
+assert _S.estado({"legs": [{"ok": True}, {"ok": "nula"}, {"ok": False}]}) == "perdida"
+print("ok nulas a cuota 1")
