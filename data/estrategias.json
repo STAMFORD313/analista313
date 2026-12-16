@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-16 16:25",
- "n": 12048,
+ "fecha": "2026-12-16 16:54",
+ "n": 12049,
  "rentables": [
   {
    "segmento": "mercado=total · ventaja=0-5%",
@@ -250,11 +250,11 @@
   },
   {
    "segmento": "cuota=>2.5",
-   "n": 3253,
-   "roi": -0.1002,
+   "n": 3254,
+   "roi": -0.1005,
    "se": 0.03,
    "roi_antigua": -0.1127,
-   "roi_nueva": -0.0854,
+   "roi_nueva": -0.086,
    "clv": 0.0219,
    "clv_se": 0.0068,
    "clv_n": 390
@@ -370,11 +370,11 @@
   },
   {
    "segmento": "mercado=1X2 · cuota=>2.5",
-   "n": 2799,
-   "roi": -0.0929,
+   "n": 2800,
+   "roi": -0.0932,
    "se": 0.0333,
    "roi_antigua": -0.1006,
-   "roi_nueva": -0.0838,
+   "roi_nueva": -0.0845,
    "clv": 0.0415,
    "clv_se": 0.0063,
    "clv_n": 255
@@ -430,30 +430,30 @@
   },
   {
    "segmento": "mercado=1X2",
-   "n": 5424,
-   "roi": -0.0551,
+   "n": 5425,
+   "roi": -0.0552,
    "se": 0.0196,
    "roi_antigua": -0.0763,
-   "roi_nueva": -0.0323,
+   "roi_nueva": -0.0326,
    "clv": 0.0185,
    "clv_se": 0.0027,
    "clv_n": 813
   },
   {
    "segmento": "deporte=🎮⚽ · cuota=>2.5",
-   "n": 2544,
-   "roi": -0.0833,
+   "n": 2545,
+   "roi": -0.0836,
    "se": 0.0355,
    "roi_antigua": -0.0871,
-   "roi_nueva": -0.0787
+   "roi_nueva": -0.0795
   },
   {
    "segmento": "deporte=🎮⚽ · mercado=1X2 · cuota=>2.5",
-   "n": 2544,
-   "roi": -0.0833,
+   "n": 2545,
+   "roi": -0.0836,
    "se": 0.0355,
    "roi_antigua": -0.0871,
-   "roi_nueva": -0.0787
+   "roi_nueva": -0.0795
   },
   {
    "segmento": "deporte=⚽ · cuota=>2.5 · ventaja=<0",
@@ -547,19 +547,19 @@
   },
   {
    "segmento": "deporte=🎮⚽",
-   "n": 4611,
-   "roi": -0.0505,
+   "n": 4612,
+   "roi": -0.0507,
    "se": 0.022,
    "roi_antigua": -0.0755,
-   "roi_nueva": -0.0226
+   "roi_nueva": -0.0231
   },
   {
    "segmento": "deporte=🎮⚽ · mercado=1X2",
-   "n": 4611,
-   "roi": -0.0505,
+   "n": 4612,
+   "roi": -0.0507,
    "se": 0.022,
    "roi_antigua": -0.0755,
-   "roi_nueva": -0.0226
+   "roi_nueva": -0.0231
   },
   {
    "segmento": "deporte=⚽ · mercado=corners · cuota=1.5-2",
