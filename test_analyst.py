@@ -1704,3 +1704,12 @@ for _d in ("2026-10-02T05:00:00Z", "2026-10-06T00:00:00Z", "2026-10-11T00:00:00Z
             if _a != _b: assert _hh(_a, _b, _d) == _FCC.h2h(_past, _a, _b), (_a, _b, _d)
 assert _rec("nadie", "2026-10-05") is None and _hh("ana", "nadie", "2026-10-05") is None
 print("ok historial indexado para played() rápido")
+
+# solo Barridos: al Telegram únicamente van los avisos del Barrido; el resto se queda en consola
+import analyst as _AB, importlib as _ilb
+_sc0 = _AB.SOLO_BARRIDO; _AB.SOLO_BARRIDO = True
+assert _AB.push_ok("🧾 🎉 ¡Simulada GANADA! · Barrido · Combinada cuota 6.5") and _AB.push_ok("🔎 <b>Barrido del bot</b>: …")
+assert not _AB.push_ok("⚽ VALOR · Real Madrid") and not _AB.push_ok("🧾 Simulada perdida · Mi combinada") and not _AB.push_ok(None)
+_AB.SOLO_BARRIDO = False; assert _AB.push_ok("⚽ VALOR · Real Madrid")
+_AB.SOLO_BARRIDO = _sc0
+print("ok solo Barridos al Telegram")

@@ -341,6 +341,7 @@ def update_scoreboard(state):
     if state.get("scoreboard_id") and state.get("scoreboard_text") == text + markup: return  # sin cambios
     mid = state.get("scoreboard_id")
     if not (mid and A.tg("editMessageText", message_id=mid, text=text, parse_mode="HTML", reply_markup=markup)):
+        if not A.push_ok(text): return  # solo Barridos: el marcador fijado se edita en silencio, no se manda uno nuevo
         msg = A.tg("sendMessage", text=text, parse_mode="HTML", reply_markup=markup)
         if msg:
             state["scoreboard_id"] = msg["message_id"]

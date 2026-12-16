@@ -76,7 +76,8 @@ def refresh_live(cards, now=None):
         if done or now - c["start"] > LIVE_MAX: cards.pop(mid)
         if done:  # acabado: liquidar ya y mandar el resultado con el porqué
             try:
-                for m in simulaciones.settle(): A.tg("sendMessage", text=m[:4000], parse_mode="HTML")
+                for m in simulaciones.settle():
+                    if A.push_ok(m): A.tg("sendMessage", text=m[:4000], parse_mode="HTML")
             except Exception as e: print("simuladas", repr(e))
 
 
@@ -98,7 +99,8 @@ def main():
         if time.time() - loaded > REFRESH:
             state, loaded = load_state(), time.time()
             try:  # simuladas del chat: liquidar con ESPN y avisar
-                for msg in simulaciones.settle(): A.tg("sendMessage", text=msg[:4000], parse_mode="HTML")
+                for msg in simulaciones.settle():
+                    if A.push_ok(msg): A.tg("sendMessage", text=msg[:4000], parse_mode="HTML")  # solo resultados de Barridos
             except Exception as e: print("simuladas", repr(e))
         try:
             ups = requests.get(f"{API}/getUpdates", params={"timeout": 50, "offset": offset,

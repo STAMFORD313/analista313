@@ -333,7 +333,17 @@ def tg(method, **data):
     finally: time.sleep(1)
 
 
-def send_card(text): tg("sendMessage", text=text[:4000], parse_mode="HTML", disable_web_page_preview="true")
+SOLO_BARRIDO = os.getenv("SOLO_BARRIDO", "1") != "0"  # al Telegram solo van los Barridos (las combinadas que le salen bien)
+
+
+def push_ok(text):
+    """¿Se puede mandar este aviso automático? Con SOLO_BARRIDO, solo los del Barrido (las respuestas al chat no pasan por aquí)."""
+    return not SOLO_BARRIDO or "Barrido" in (text or "")
+
+
+def send_card(text):
+    if not push_ok(text): print("[solo Barridos] no se manda:", (text or "")[:80].replace("\n", " ")); return
+    tg("sendMessage", text=text[:4000], parse_mode="HTML", disable_web_page_preview="true")
 
 
 # ---------- tareas ----------
