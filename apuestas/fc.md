@@ -1,23 +1,23 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 16/12/2026 08:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 16/12/2026 08:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## DaVa vs Artrom — 16/12 · 08:24
+## Gaga vs Maslja — 16/12 · 09:16
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Artrom** @ **7.50** (Unibet) · prob 14% vs casas 12% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Maslja** @ **2.60** (Unibet) · prob 46% vs casas 34% · ventaja +20%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 105.518 partidos)  
-Goles esperados: DaVa 2.97 · Artrom 1.63  
-Ganador: DaVa 69% · empate 17% · Artrom 14%  
-Total: más de 4.5 goles 49% · menos 51%  
-Hándicap DaVa: −1.5 46% · −2.5 28%  
+📊 **Escenarios** (Poisson por jugador, 105.546 partidos)  
+Goles esperados: Gaga 2.43 · Maslja 2.80  
+Ganador: Gaga 33% · empate 21% · Maslja 46%  
+Total: más de 5.5 goles 43% · menos 57%  
+Hándicap Maslja: −1.5 30% · −2.5 17%  
 🔎 **Claves**  
-• Forma: DaVa ✅➖➖✅✅ | Artrom ❌✅➖➖➖  
-• Partidos: DaVa 1802 | Artrom 910  
-• Liga: Europa League  
-• Unibet: 1 1.25 · X 4.50 · 2 7.50 (sin margen 69%/19%/12%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.50 (+6%) · Paf España 7.50 (+6%)  
+• Forma: Gaga ❌➖➖❌❌ | Maslja ➖➖✅✅✅  
+• Partidos: Gaga 1611 | Maslja 1388  
+• Liga: Ligue 1  
+• Unibet: 1 1.96 · X 3.95 · 2 2.60 (sin margen 44%/22%/34%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.60 (+20%) · Paf España 2.60 (+20%)  
 
