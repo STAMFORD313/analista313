@@ -2253,4 +2253,6 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-14,Benfica vs Sp Braga,corta,3,0.3974,1,3,0.725,,,0,,Menos de 13.5 faltas de Benfica + Menos de 2.5 tarjetas de Benfica + Menos de 4.5 córners de Sp Braga,111
 2026-12-14,Benfica vs Sp Braga,larga,4,0.2937,1,4,0.7162,,,0,,Menos de 13.5 faltas de Benfica + Menos de 2.5 tarjetas de Benfica + Menos de 4.5 córners de Sp Braga + Más de 4.5 tiros a puerta de Benfica,1111
 2026-12-14,Benfica vs Sp Braga,valor,2,0.497,1,2,0.6906,1.96,-0.026,0,,Menos de 4.5 córners de Sp Braga + Más de 4.5 tiros a puerta de Benfica,11
-2026-12-15,Jacksonville Jaguars vs Pittsburgh Steelers,nfl,2,0.148,0,1,0.392,6.49,-0.039,0,,Gana Pittsburgh Steelers + Menos de 38.5 puntos,01
+2026-12-15,Jacksonville Jaguars vs Pittsburgh Steelers,nfl,2,0.148,0,1,0.392,6.49,-0.039,0,,Gana Pittsburgh Steelers + Menos de 38.5 puntos,1
+2026-12-16,Atromitos vs AEK,corta,2,0.6293,0,1,0.7784,,,0,,Menos de 4.5 tiros a puerta de Atromitos + Menos de 4.5 córners de Atromitos,01
+2026-12-16,Atromitos vs AEK,larga,4,0.197,0,2,0.6838,,,0,,Menos de 4.5 tiros a puerta de Atromitos + Menos de 4.5 córners de Atromitos + Más de 15.5 faltas de AEK + Menos de 5.5 tarjetas,0101
