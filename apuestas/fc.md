@@ -1,42 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 16/12/2026 04:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 16/12/2026 04:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Maxa vs Ganger_29 — 16/12 · 04:20
+## Ganger_29 vs Totti — 16/12 · 04:56
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Ganger_29** @ **2.65** (Unibet) · prob 44% vs casas 33% · ventaja +17%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Ganger_29** @ **2.12** (Unibet) · prob 50% vs casas 41% · ventaja +6%
 
-- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 105.328 partidos)  
-Goles esperados: Maxa 2.91 · Ganger_29 3.02  
-Ganador: Maxa 37% · empate 19% · Ganger_29 44%  
-Total: más de 5.5 goles 54% · menos 46%  
+📊 **Escenarios** (Poisson por jugador, 105.346 partidos)  
+Goles esperados: Ganger_29 3.06 · Totti 2.66  
+Ganador: Ganger_29 50% · empate 19% · Totti 31%  
+Total: más de 5.5 goles 51% · menos 49%  
+Hándicap Ganger_29: −1.5 32% · −2.5 18%  
+🔎 **Claves**  
+• Forma: Ganger_29 ➖❌✅✅✅ | Totti ❌❌❌➖✅  
+• Partidos: Ganger_29 1518 | Totti 1609  
+• Liga: Champions League B  
+• Unibet: 1 2.12 · X 3.35 · 2 2.63 (sin margen 41%/26%/33%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.12 (+5%) · Paf España 2.12 (+5%)  
+
+## Ganger_29 vs Maxa — 16/12 · 05:20
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Ganger_29** @ **2.50** (Unibet) · prob 45% vs casas 35% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 105.346 partidos)  
+Goles esperados: Ganger_29 3.05 · Maxa 2.90  
+Ganador: Ganger_29 45% · empate 19% · Maxa 36%  
+Total: más de 5.5 goles 55% · menos 45%  
 Hándicap Ganger_29: −1.5 28% · −2.5 16%  
 🔎 **Claves**  
-• Forma: Maxa ❌❌❌✅✅ | Ganger_29 ❌✅➖❌✅  
-• Partidos: Maxa 1454 | Ganger_29 1516  
+• Forma: Ganger_29 ➖❌✅✅✅ | Maxa ❌❌✅✅❌  
+• Partidos: Ganger_29 1518 | Maxa 1455  
 • Liga: Champions League B  
-• Unibet: 1 1.89 · X 4.20 · 2 2.65 (sin margen 46%/21%/33%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.65 (+17%) · Paf España 2.65 (+17%)  
-
-## Ganger_29 vs Tesla — 16/12 · 04:32
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Ganger_29** @ **3.55** (Unibet) · prob 32% vs casas 25% · ventaja +13%
-
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 105.328 partidos)  
-Goles esperados: Ganger_29 2.93 · Tesla 3.54  
-Ganador: Ganger_29 32% · empate 18% · Tesla 50%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap Tesla: −1.5 36% · −2.5 22%  
-🔎 **Claves**  
-• Forma: Ganger_29 ❌✅➖❌✅ | Tesla ✅➖➖✅✅  
-• Partidos: Ganger_29 1516 | Tesla 1601  
-• Liga: Champions League B  
-• Unibet: 1 3.55 · X 4.50 · 2 1.58 (sin margen 25%/20%/56%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.55 (+13%) · Paf España 3.55 (+13%)  
+• Unibet: 1 2.50 · X 4.20 · 2 1.97 (sin margen 35%/21%/44%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.50 (+12%) · Paf España 2.50 (+12%)  
 
