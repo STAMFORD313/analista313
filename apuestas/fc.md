@@ -1,23 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 16/12/2026 12:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 16/12/2026 13:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Jekunam vs DaVa — 16/12 · 13:06
+## borees vs Maslja — 16/12 · 13:22
 
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Jekunam** @ **3.85** (Unibet) · prob 27% vs casas 23% · ventaja +5%
+👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana borees** @ **2.65** (Unibet) · prob 45% vs casas 33% · ventaja +19%
 
-- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 105.753 partidos)  
-Goles esperados: Jekunam 2.25 · DaVa 2.85  
-Ganador: Jekunam 27% · empate 20% · DaVa 53%  
-Total: más de 5.5 goles 40% · menos 60%  
-Hándicap DaVa: −1.5 34% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 105.780 partidos)  
+Goles esperados: borees 3.21 · Maslja 3.00  
+Ganador: borees 45% · empate 19% · Maslja 36%  
+Total: más de 6.5 goles 43% · menos 57%  
+Hándicap borees: −1.5 30% · −2.5 17%  
 🔎 **Claves**  
-• Forma: Jekunam ✅❌✅✅✅ | DaVa ✅✅❌➖✅  
-• Partidos: Jekunam 1741 | DaVa 1818  
-• Liga: Bundesliga  
-• Unibet: 1 3.85 · X 3.55 · 2 1.66 (sin margen 23%/25%/53%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.85 (+5%) · Paf España 3.85 (+5%)  
+• Forma: borees ❌✅✅✅➖ | Maslja ❌❌❌✅❌  
+• Partidos: borees 1433 | Maslja 1404  
+• Liga: FA Cup  
+• Unibet: 1 2.65 · X 4.10 · 2 1.89 (sin margen 33%/21%/46%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.65 (+19%) · Paf España 2.65 (+19%)  
+
+## Gaga vs Maslja — 16/12 · 13:46
+
+👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Maslja** @ **2.48** (Unibet) · prob 45% vs casas 35% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 105.780 partidos)  
+Goles esperados: Gaga 2.38 · Maslja 2.70  
+Ganador: Gaga 34% · empate 21% · Maslja 45%  
+Total: más de 5.5 goles 40% · menos 60%  
+Hándicap Maslja: −1.5 29% · −2.5 16%  
+🔎 **Claves**  
+• Forma: Gaga ✅❌➖❌➖ | Maslja ❌❌❌✅❌  
+• Partidos: Gaga 1627 | Maslja 1404  
+• Liga: FA Cup  
+• Unibet: 1 2.07 · X 3.75 · 2 2.48 (sin margen 42%/23%/35%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.48 (+12%) · Paf España 2.48 (+12%)  
 
