@@ -1,6 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 16/12/2026 21:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 16/12/2026 22:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## West Florida Argonauts vs Alabama State Hornets — 17/12 · 00:00
 
