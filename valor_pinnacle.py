@@ -9,7 +9,7 @@ CLV +3.7 %): el CLV positivo es la señal estable.
 En vivo (cada run de analista): 1X2 de Unibet (Kambi) frente a data/pinnacle/futbol.csv (pinnacle.py), partidos de las
 próximas 36 h; señal si cuota × prob. justa − 1 ≥ 3 % y cuota ≤ 2.5 (la banca solo apuesta ≥ 5 %: su EDGE). Se liquida con
 los resultados de FotMob/ESPN y su CLV con el cierre de Pinnacle (estrategias.py lo vigila)."""
-import json
+import json, re
 
 import pandas as pd
 
@@ -31,6 +31,15 @@ def fair_rows(now):
     return d[(t > now + pd.Timedelta(minutes=10)) & (t < now + pd.Timedelta(hours=HOURS))]
 
 
+# Ligas regionales y amateur: sin resultados fiables (ni ESPN ni LiveScore los tienen siempre) → el bot no apuesta en ellas.
+# Medido en los Barridos: la Tercera española daba casi la mitad de las piernas «sin datos del partido».
+REGIONAL = re.compile(r"Tercera|Regional|Copa Catalunya|Federation Cup|3rd Liga|Slovakia - 3\. Liga|Tweede Divisie|Campeonato de Portugal|"
+                      r"Northern League|Esiliiga B|Higher League|Carioca B|Gaucho Serie B|Potiguar 2|Sergipano 2| 3$", re.I)
+
+
+def regional(league): return bool(REGIONAL.search(str(league or "")))
+
+
 def candidates(now=None, uni=None, min_edge=MIN_EDGE, max_odds=MAX_ODDS):
     """Señales de valor: Unibet paga más que Pinnacle sin margen (min_edge/max_odds más laxos para piernas de combinada)."""
     import kambi
@@ -45,6 +54,7 @@ def candidates(now=None, uni=None, min_edge=MIN_EDGE, max_odds=MAX_ODDS):
         except Exception as e: print("Smarkets", repr(e)[:120])
     out, matched, edges = [], 0, []
     for r in pin.itertuples():
+        if regional(r.league): continue
         t = pd.Timestamp(r.start)
         us = [e for e in uni if abs((e["start"] - t).total_seconds()) < 2 * 3600
               and A.find_team(r.home, [e["home"]]) and A.find_team(r.away, [e["away"]])]
@@ -93,6 +103,7 @@ def candidates_ou(now=None, ou=None, min_edge=MIN_EDGE):
         ou = smarkets.football_ou(HOURS)
     out = []
     for r in d.itertuples():
+        if regional(r.league): continue
         t = pd.Timestamp(r.start)
         u = next((e for e in ou if abs((e["start"] - t).total_seconds()) < 2 * 3600
                   and A.find_team(r.home, [e["home"]]) and A.find_team(r.away, [e["away"]])), None)

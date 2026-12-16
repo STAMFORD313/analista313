@@ -1720,3 +1720,9 @@ _b = {"estado": "ganada", "odds": 6.54, "legs": [{"ok": True, "odds": 2.33}, {"o
 assert _S.paid_odds(_b) == 4.19 and _S.paid_odds({**_b, "estado": "perdida"}) == 0.0
 assert _S.estado({"legs": [{"ok": True}, {"ok": "nula"}, {"ok": False}]}) == "perdida"
 print("ok nulas a cuota 1")
+
+# sin ligas regionales: no se apuesta en partidos que no se pueden verificar
+import valor_pinnacle as _VP
+assert _VP.regional("Spain - Tercera Division") and _VP.regional("Germany - Regionalliga West") and _VP.regional("Poland - 3rd Liga")
+assert not _VP.regional("Spain - Segunda Division") and not _VP.regional("Germany - 3. Liga") and not _VP.regional("England - League 1")
+print("ok sin ligas regionales")
