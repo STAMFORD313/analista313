@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 16/12/2026 19:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Jagiellonia vs Pogon Szczecin — 16/12 · 20:00
-
-👀 candidata · 🇵🇱 Ekstraklasa · **Gana Jagiellonia** @ **1.95** (Bet365) · prob 47% vs casas 47% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.48 - 1.23)  
-1 45% · X 27% · 2 29%  
-1X 71% · X2 55% · 12 73%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Jagiellonia ✅❌✅✅❌ | Pogon Szczecin ❌❌✅❌➖  
-• H2H: 32 desde 2012: 12V-10E-10D · 2.6 goles/partido · +2.5 en 50%  
-• Bajas: Jagiellonia: sin bajas; Pogon Szczecin: sin bajas  
-• Favorito de las casas: Jagiellonia @ 1.95  
+Actualizado 16/12/2026 20:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Wisla Plock vs Lech Poznan — 17/12 · 20:00
 
