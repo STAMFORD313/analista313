@@ -6236,5 +6236,51 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261216200219423683",
+  "creada": "2026-12-16 20:02:19.423722+00:00",
+  "titulo": "Barrido · Combinada cuota 12.2",
+  "legs": [
+   {
+    "src": "espn:nba",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-17 00:00:00+00:00",
+    "home": "Indiana Pacers",
+    "away": "Golden State Warriors",
+    "txt": "Gana Golden State Warriors",
+    "odds": 2.49,
+    "p": 0.42464
+   },
+   {
+    "src": "espn:nba",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-17 00:30:00+00:00",
+    "home": "Brooklyn Nets",
+    "away": "Dallas Mavericks",
+    "txt": "Gana Brooklyn Nets",
+    "odds": 2.54,
+    "p": 0.41708999999999996
+   },
+   {
+    "src": "espn:nba",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-17 01:00:00+00:00",
+    "home": "Chicago Bulls",
+    "away": "Utah Jazz",
+    "txt": "Gana Chicago Bulls",
+    "odds": 1.926,
+    "p": 0.5492699999999999
+   }
+  ],
+  "odds": 12.18,
+  "p": 0.09728291111875198,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
