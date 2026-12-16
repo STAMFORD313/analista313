@@ -1,23 +1,23 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 17/12/2026 00:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 17/12/2026 00:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Stenido vs nicky — 17/12 · 00:30
+## Lumix vs Hyper — 17/12 · 01:02
 
-👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Gana Stenido** @ **2.30** (Unibet) · prob 46% vs casas 38% · ventaja +5%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Hyper** @ **2.40** (Unibet) · prob 45% vs casas 36% · ventaja +8%
 
-- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 106.362 partidos)  
-Goles esperados: Stenido 5.25 · nicky 4.98  
-Ganador: Stenido 46% · empate 14% · nicky 40%  
-Total: más de 10.5 goles 45% · menos 55%  
-Hándicap Stenido: −1.5 35% · −2.5 24%  
+📊 **Escenarios** (Poisson por jugador, 106.385 partidos)  
+Goles esperados: Lumix 3.25 · Hyper 3.38  
+Ganador: Lumix 37% · empate 18% · Hyper 45%  
+Total: más de 6.5 goles 49% · menos 51%  
+Hándicap Hyper: −1.5 29% · −2.5 17%  
 🔎 **Claves**  
-• Forma: Stenido ❌✅❌❌❌ | nicky ❌❌❌✅❌  
-• Partidos: Stenido 311 | nicky 567  
-• Liga: Argentina Super League 2x6  
-• Unibet: 1 2.30 · X 6.40 · 2 1.84 (sin margen 38%/14%/48%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.30 (+5%) · Paf España 2.30 (+5%)  
+• Forma: Lumix ✅✅❌✅❌ | Hyper ✅✅✅➖✅  
+• Partidos: Lumix 1658 | Hyper 1107  
+• Liga: Premier League  
+• Unibet: 1 2.02 · X 4.25 · 2 2.40 (sin margen 43%/21%/36%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.40 (+7%) · Paf España 2.40 (+7%)  
 
