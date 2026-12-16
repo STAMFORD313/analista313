@@ -105304,3 +105304,26 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2432448,2026-12-16T02:28:00Z,265240,Champions League A,OG,JKey,4.0,5.0
 2433060,2026-12-16T02:08:00Z,265261,LaLiga 2x6,k0mych,zaha,0.0,10.0
 2433061,2026-12-16T02:26:00Z,265261,LaLiga 2x6,Kosta,zaha,5.0,8.0
+2432843,2026-12-16T02:36:00Z,265250,World Cup B,w1nkos,Maxa,1.0,6.0
+2432844,2026-12-16T02:36:00Z,265250,World Cup B,Totti,Ganger_29,1.0,4.0
+2432845,2026-12-16T02:48:00Z,265250,World Cup B,Maxa,Totti,6.0,2.0
+2432846,2026-12-16T02:48:00Z,265250,World Cup B,Tesla,w1nkos,5.0,2.0
+2433203,2026-12-16T02:39:00Z,265230,Champions League B,tizzy,kkikus,7.0,2.0
+2433204,2026-12-16T02:39:00Z,265230,Champions League B,Kavviro,Simaponika,3.0,3.0
+2433205,2026-12-16T02:51:00Z,265230,Champions League B,kkikus,Kavviro,1.0,6.0
+2433206,2026-12-16T02:51:00Z,265230,Champions League B,v1zzy,tizzy,1.0,5.0
+2433207,2026-12-16T03:03:00Z,265230,Champions League B,Kavviro,v1zzy,3.0,0.0
+2433208,2026-12-16T03:03:00Z,265230,Champions League B,Simaponika,kkikus,2.0,1.0
+2433021,2026-12-16T02:43:00Z,265206,Volta International A,Sheva,Kostolom89,4.0,2.0
+2433022,2026-12-16T02:43:00Z,265206,Volta International A,Andrew,fantazer,1.0,1.0
+2433023,2026-12-16T02:52:00Z,265206,Volta International A,Kostolom89,Andrew,3.0,1.0
+2433024,2026-12-16T02:52:00Z,265206,Volta International A,Groma,Sheva,1.0,3.0
+2433025,2026-12-16T03:01:00Z,265206,Volta International A,Andrew,Groma,1.0,4.0
+2433026,2026-12-16T03:01:00Z,265206,Volta International A,fantazer,Kostolom89,4.0,1.0
+2432449,2026-12-16T02:40:00Z,265240,Champions League A,Inquisitor,JKey,2.0,4.0
+2432450,2026-12-16T02:40:00Z,265240,Champions League A,Kray,R0ge,5.0,1.0
+2432451,2026-12-16T02:52:00Z,265240,Champions League A,JKey,Kray,2.0,3.0
+2432452,2026-12-16T02:52:00Z,265240,Champions League A,OG,Inquisitor,1.0,2.0
+2432453,2026-12-16T03:04:00Z,265240,Champions League A,Kray,OG,7.0,3.0
+2432454,2026-12-16T03:04:00Z,265240,Champions League A,R0ge,JKey,2.0,3.0
+2433062,2026-12-16T02:44:00Z,265261,LaLiga 2x6,Kosta,k0mych,2.0,5.0

@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 16/12/2026 03:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 16/12/2026 04:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Fresno State Bulldogs vs South Alabama Jaguars — 17/12 · 01:30
 
