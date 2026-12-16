@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 16/12/2026 06:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 16/12/2026 07:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Gamba Osaka vs Kashiwa Reysol — 16/12 · 11:00
 

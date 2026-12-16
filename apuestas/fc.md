@@ -1,63 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 16/12/2026 06:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## DaVa vs Edwardson — 16/12 · 07:00
-
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Edwardson** @ **6.00** (Unibet) · prob 24% vs casas 14% · ventaja +41%
-
-- ❌ Valor: ventaja +41% (mín. 18% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 105.390 partidos)  
-Goles esperados: DaVa 2.60 · Edwardson 1.89  
-Ganador: DaVa 55% · empate 21% · Edwardson 23%  
-Total: más de 4.5 goles 46% · menos 54%  
-Hándicap DaVa: −1.5 34% · −2.5 19%  
-🔎 **Claves**  
-• Forma: DaVa ❌❌✅❌❌ | Edwardson ✅✅✅❌❌  
-• Partidos: DaVa 1797 | Edwardson 1828  
-• Liga: Europa League  
-• Unibet: 1 1.33 · X 4.30 · 2 6.00 (sin margen 65%/20%/14%) · ventaja +41%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.00 (+41%) · Paf España 6.00 (+41%)  
-
-## SPACE vs A1ose — 16/12 · 07:09
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana SPACE** @ **3.05** (Unibet) · prob 36% vs casas 28% · ventaja +9%
-
-- ❌ Valor: ventaja +9% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 105.412 partidos)  
-Goles esperados: SPACE 2.79 · A1ose 2.96  
-Ganador: SPACE 36% · empate 20% · A1ose 45%  
-Total: más de 5.5 goles 51% · menos 49%  
-Hándicap A1ose: −1.5 28% · −2.5 16%  
-🔎 **Claves**  
-• Forma: SPACE ✅❌➖❌➖ | A1ose ➖❌❌➖❌  
-• Partidos: SPACE 576 | A1ose 1685  
-• Liga: World Cup A  
-• Unibet: 1 3.05 · X 2.43 · 2 2.40 (sin margen 28%/36%/36%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.05 (+9%) · Paf España 3.05 (+9%)  
-
-## BlackStar98 vs Jekunam — 16/12 · 07:12
-
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Jekunam** @ **4.20** (Unibet) · prob 31% vs casas 21% · ventaja +30%
-
-- ✅ Valor: ventaja +30% (mín. 16% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 105.412 partidos)  
-Goles esperados: BlackStar98 2.57 · Jekunam 2.27  
-Ganador: BlackStar98 48% · empate 21% · Jekunam 31%  
-Total: más de 4.5 goles 53% · menos 47%  
-Hándicap BlackStar98: −1.5 28% · −2.5 15%  
-🔎 **Claves**  
-• Forma: BlackStar98 ✅❌✅✅➖ | Jekunam ✅❌✅✅✅  
-• Partidos: BlackStar98 399 | Jekunam 1721  
-• Liga: Europa League  
-• Unibet: 1 1.67 · X 3.25 · 2 4.20 (sin margen 52%/27%/21%) · ventaja +30%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 4.20 (+30%) · Paf España 4.20 (+30%)  
+Actualizado 16/12/2026 07:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Artrom vs DaVa — 16/12 · 07:24
 
@@ -115,4 +58,61 @@ Hándicap Smetana: −1.5 45% · −2.5 30%
 • Liga: MLS  
 • Unibet: 1 4.20 · X 9.50 · 2 1.24 (sin margen 21%/9%/70%) · ventaja +60%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 9.50 (+60%) · Paf España 9.50 (+60%)  
+
+## Edwardson vs BlackStar98 — 16/12 · 07:36
+
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana BlackStar98** @ **2.25** (Unibet) · prob 50% vs casas 38% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 105.459 partidos)  
+Goles esperados: Edwardson 1.92 · BlackStar98 2.29  
+Ganador: Edwardson 28% · empate 23% · BlackStar98 50%  
+Total: más de 4.5 goles 41% · menos 59%  
+Hándicap BlackStar98: −1.5 28% · −2.5 14%  
+🔎 **Claves**  
+• Forma: Edwardson ✅✅❌❌❌ | BlackStar98 ❌✅✅➖✅  
+• Partidos: Edwardson 1829 | BlackStar98 400  
+• Liga: Europa League  
+• Unibet: 1 2.63 · X 3.00 · 2 2.25 (sin margen 33%/29%/38%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.25 (+12%) · Paf España 2.25 (+12%)  
+
+## DaVa vs Jekunam — 16/12 · 07:36
+
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Jekunam** @ **4.10** (Unibet) · prob 26% vs casas 21% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 105.459 partidos)  
+Goles esperados: DaVa 2.94 · Jekunam 2.23  
+Ganador: DaVa 55% · empate 20% · Jekunam 26%  
+Total: más de 5.5 goles 41% · menos 59%  
+Hándicap DaVa: −1.5 36% · −2.5 21%  
+🔎 **Claves**  
+• Forma: DaVa ❌✅❌❌✅ | Jekunam ✅❌✅✅✅  
+• Partidos: DaVa 1798 | Jekunam 1721  
+• Liga: Europa League  
+• Unibet: 1 1.66 · X 3.40 · 2 4.10 (sin margen 53%/26%/21%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.10 (+5%) · Paf España 4.10 (+5%)  
+
+## Maslja vs borees — 16/12 · 07:42
+
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana borees** @ **2.50** (Unibet) · prob 47% vs casas 35% · ventaja +18%
+
+- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 105.459 partidos)  
+Goles esperados: Maslja 2.82 · borees 3.17  
+Ganador: Maslja 34% · empate 19% · borees 47%  
+Total: más de 5.5 goles 55% · menos 45%  
+Hándicap borees: −1.5 31% · −2.5 18%  
+🔎 **Claves**  
+• Forma: Maslja ❌❌✅❌➖ | borees ✅❌❌✅➖  
+• Partidos: Maslja 1382 | borees 1412  
+• Liga: Bundesliga  
+• Unibet: 1 1.97 · X 4.20 · 2 2.50 (sin margen 44%/21%/35%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.50 (+18%) · Paf España 2.50 (+18%)  
 
