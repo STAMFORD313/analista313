@@ -1984,7 +1984,10 @@
   "fc|2435820",
   "fc|2436419",
   "fc|2435824",
-  "fc|2436042"
+  "fc|2436042",
+  "fc|2435834",
+  "fc|2436047",
+  "fc|2436049"
  ],
  "signals": [
   {
@@ -16432,7 +16435,11 @@
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "2-1",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -16485,6 +16492,76 @@
    "result": false,
    "close_p": null,
    "logged": true
+  },
+  {
+   "market": "H",
+   "pick": "astroboy",
+   "odds": 2.0,
+   "book": "Unibet",
+   "implied": 0.436,
+   "edge": 0.157,
+   "sin_stake": true,
+   "p": 0.578,
+   "key": "fc|2435834",
+   "match": "astroboy vs spirtes",
+   "start": "2026-12-17T18:34:00+00:00",
+   "league": "🎮⚽ FC 27 · A-League",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 107.322 partidos)",
+    "Goles esperados: astroboy 3.41 · spirtes 2.54",
+    "Ganador: astroboy 58% · empate 18% · spirtes 25%",
+    "Total: más de 5.5 goles 55% · menos 45%",
+    "Hándicap astroboy: −1.5 39% · −2.5 24%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: astroboy ✅❌✅✅❌ | spirtes ✅➖✅✅➖",
+    "• Partidos: astroboy 240 | spirtes 1881",
+    "• Liga: A-League",
+    "• Unibet: 1 2.00 · X 4.20 · 2 2.45 (sin margen 44%/21%/36%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.00 (+16%) · Paf España 2.00 (+16%)"
+   ],
+   "context": "EA FC Esoccer Battle astroboy vs spirtes (A-League): goles esperados 3.41-2.54, 1X2 58%/18%/25%. Sin cuotas de casa.",
+   "captured": "2026-12-17T18:33",
+   "version": "f5b921a",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "vivienne",
+   "odds": 2.55,
+   "book": "Unibet",
+   "implied": 0.341,
+   "edge": 0.073,
+   "sin_stake": true,
+   "p": 0.421,
+   "key": "fc|2436047",
+   "match": "Bjela vs vivienne",
+   "start": "2026-12-17T18:40:00+00:00",
+   "league": "🎮⚽ FC 27 · Europa League",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 107.322 partidos)",
+    "Goles esperados: Bjela 2.59 · vivienne 2.68",
+    "Ganador: Bjela 37% · empate 21% · vivienne 42%",
+    "Total: más de 5.5 goles 43% · menos 57%",
+    "Hándicap vivienne: −1.5 26% · −2.5 14%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Bjela ❌✅❌✅✅ | vivienne ✅❌❌❌✅",
+    "• Partidos: Bjela 1286 | vivienne 1298",
+    "• Liga: Europa League",
+    "• Unibet: 1 1.89 · X 4.40 · 2 2.55 (sin margen 46%/20%/34%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.55 (+7%) · Paf España 2.55 (+7%)"
+   ],
+   "context": "EA FC Esoccer Battle Bjela vs vivienne (Europa League): goles esperados 2.59-2.68, 1X2 37%/21%/42%. Sin cuotas de casa.",
+   "captured": "2026-12-17T18:33",
+   "version": "f5b921a",
+   "bajas": "",
+   "considered": true,
+   "placed": false
   }
  ],
  "bank": {
