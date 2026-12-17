@@ -1,23 +1,23 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 17/12/2026 17:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 17/12/2026 18:03 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## vivienne vs pecata1505 — 17/12 · 17:32
+## vivienne vs Bjela — 17/12 · 18:20
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana vivienne** @ **1.87** (Unibet) · prob 57% vs casas 47% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana vivienne** @ **2.70** (Unibet) · prob 46% vs casas 32% · ventaja +23%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 107.194 partidos)  
-Goles esperados: vivienne 3.04 · pecata1505 2.27  
-Ganador: vivienne 57% · empate 19% · pecata1505 24%  
-Total: más de 5.5 goles 44% · menos 56%  
-Hándicap vivienne: −1.5 37% · −2.5 22%  
+📊 **Escenarios** (Poisson por jugador, 107.239 partidos)  
+Goles esperados: vivienne 2.73 · Bjela 2.51  
+Ganador: vivienne 46% · empate 20% · Bjela 34%  
+Total: más de 5.5 goles 43% · menos 57%  
+Hándicap vivienne: −1.5 28% · −2.5 15%  
 🔎 **Claves**  
-• Forma: vivienne ✅❌❌✅❌ | pecata1505 ❌✅❌➖❌  
-• Partidos: vivienne 1289 | pecata1505 388  
+• Forma: vivienne ✅❌❌✅✅ | Bjela ❌❌❌➖➖  
+• Partidos: vivienne 1292 | Bjela 1281  
 • Liga: World Cup B  
-• Unibet: 1 1.87 · X 4.75 · 2 2.50 (sin margen 47%/18%/35%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.87 (+6%) · Paf España 1.87 (+6%)  
+• Unibet: 1 2.70 · X 4.50 · 2 1.83 (sin margen 33%/20%/48%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.70 (+23%) · Paf España 2.70 (+23%)  
 
