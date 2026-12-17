@@ -6291,5 +6291,45 @@
   "estado": "perdida",
   "avisada": true,
   "rev": 2
+ },
+ {
+  "id": "20261217144435888782",
+  "creada": "2026-12-17 14:44:35.888828+00:00",
+  "titulo": "Barrido · Combinada cuota 5.6",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-12-17 20:00:00+00:00",
+    "home": "Pafos",
+    "away": "Hearts",
+    "txt": "Gana Hearts",
+    "odds": 2.7,
+    "p": 0.445
+   },
+   {
+    "code": null,
+    "start": "2026-12-17 20:00:00+00:00",
+    "home": "Inter Club d'Escaldes",
+    "away": "AGF",
+    "txt": "Gana AGF",
+    "odds": 1.45,
+    "p": 0.7107
+   },
+   {
+    "code": null,
+    "start": "2026-12-17 20:00:00+00:00",
+    "home": "Jablonec",
+    "away": "Iberia 1999",
+    "txt": "Gana Jablonec",
+    "odds": 1.42,
+    "p": 0.7234
+   }
+  ],
+  "odds": 5.56,
+  "p": 0.22878356910000003,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
