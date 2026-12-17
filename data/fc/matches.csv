@@ -106489,3 +106489,26 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2433818,2026-12-17T02:04:00Z,265322,Champions League A,JKey,R0ge,4.0,4.0
 2434343,2026-12-17T01:50:00Z,265347,LaLiga 2x6,Solya,nicky,4.0,4.0
 2434344,2026-12-17T02:08:00Z,265347,LaLiga 2x6,Solya,Stenido,3.0,9.0
+2434915,2026-12-17T02:24:00Z,265363,World Cup B,Hyper,Maxa,4.0,3.0
+2434916,2026-12-17T02:24:00Z,265363,World Cup B,Duka,Lumix,1.0,1.0
+2434917,2026-12-17T02:36:00Z,265363,World Cup B,Maxa,Duka,4.0,1.0
+2434918,2026-12-17T02:36:00Z,265363,World Cup B,Totti,Hyper,5.0,2.0
+2434531,2026-12-17T02:15:00Z,265312,Champions League B,tizzy,Nightxx,7.0,1.0
+2434532,2026-12-17T02:15:00Z,265312,Champions League B,goldfer,Kavviro,0.0,1.0
+2434533,2026-12-17T02:27:00Z,265312,Champions League B,Nightxx,goldfer,3.0,4.0
+2436615,2026-12-17T02:27:00Z,265312,Champions League B,Simaponika,tizzy,0.0,3.0
+2436616,2026-12-17T02:39:00Z,265312,Champions League B,goldfer,Simaponika,4.0,2.0
+2434536,2026-12-17T02:39:00Z,265312,Champions League B,Kavviro,Nightxx,2.0,2.0
+2434301,2026-12-17T02:25:00Z,265301,Volta International A,bucho55,fantazer,0.0,1.0
+2434302,2026-12-17T02:25:00Z,265301,Volta International A,Dreamer,Sheva,2.0,3.0
+2434303,2026-12-17T02:34:00Z,265301,Volta International A,fantazer,Dreamer,2.0,5.0
+2434304,2026-12-17T02:34:00Z,265301,Volta International A,pimchik,bucho55,0.0,3.0
+2434305,2026-12-17T02:43:00Z,265301,Volta International A,Dreamer,pimchik,2.0,2.0
+2434306,2026-12-17T02:43:00Z,265301,Volta International A,Sheva,fantazer,4.0,2.0
+2433819,2026-12-17T02:16:00Z,265322,Champions League A,R0ge,OG,5.0,7.0
+2433820,2026-12-17T02:16:00Z,265322,Champions League A,Kray,Inquisitor,2.0,3.0
+2433821,2026-12-17T02:28:00Z,265322,Champions League A,Inquisitor,R0ge,1.0,3.0
+2433822,2026-12-17T02:28:00Z,265322,Champions League A,OG,JKey,3.0,4.0
+2433823,2026-12-17T02:40:00Z,265322,Champions League A,Inquisitor,JKey,4.0,4.0
+2433824,2026-12-17T02:40:00Z,265322,Champions League A,Kray,R0ge,3.0,5.0
+2434345,2026-12-17T02:26:00Z,265347,LaLiga 2x6,nicky,Stenido,3.0,4.0
