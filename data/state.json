@@ -986,9 +986,6 @@
   "wta|2026-12-18|Zhang Shuai|Jenny Lim",
   "wta|2026-12-18|Joanna Garland|Jessika Ponchet",
   "wta|2026-12-18|Ekaterina Alexandrova|Alice Tubello",
-  "fc|2424456",
-  "fc|2424039",
-  "fc|2424463",
   "fc|2423560",
   "fc|2424467",
   "fc|2424466",
@@ -1988,7 +1985,10 @@
   "fc|2436384",
   "fc|2436079",
   "fc|2436082",
-  "fc|2435448"
+  "fc|2435448",
+  "fc|2436219",
+  "fc|2436085",
+  "fc|2436086"
  ],
  "signals": [
   {
@@ -6468,56 +6468,6 @@
    "bajas": "",
    "considered": true,
    "placed": false
-  },
-  {
-   "market": "H",
-   "pick": "rostyk",
-   "odds": 1.7,
-   "book": "Unibet",
-   "implied": 0.517,
-   "edge": 0.271,
-   "sin_stake": true,
-   "p": 0.748,
-   "key": "fc|2430766",
-   "match": "rostyk vs URIST",
-   "start": "2026-12-14T22:00:00+00:00",
-   "league": "🎮⚽ FC 27 · Argentina Super League 2x6",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle rostyk vs URIST (Argentina Super League 2x6): goles esperados 6.41-4.29, 1X2 75%/10%/15%. Sin cuotas de casa.",
-   "captured": "2026-12-14T21:27",
-   "version": "b9ef107",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "5-6",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "Inquisitor",
-   "odds": 2.16,
-   "book": "Unibet",
-   "implied": 0.401,
-   "edge": 0.076,
-   "sin_stake": true,
-   "p": 0.498,
-   "key": "fc|2430374",
-   "match": "Inquisitor vs R0ge",
-   "start": "2026-12-14T21:58:00+00:00",
-   "league": "🎮⚽ FC 27 · Portugal Primera",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Inquisitor vs R0ge (Portugal Primera): goles esperados 2.27-1.78, 1X2 50%/23%/27%. Sin cuotas de casa.",
-   "captured": "2026-12-14T21:27",
-   "version": "b9ef107",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "2-2",
-   "result": false,
-   "close_p": null,
-   "logged": true
   },
   {
    "market": "D",
@@ -15541,7 +15491,11 @@
    "version": "5ebf434",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "5-3",
+   "result": false,
+   "close_p": null,
+   "logged": true
   }
  ],
  "bank": {
