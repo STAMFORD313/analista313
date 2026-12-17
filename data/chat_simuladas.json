@@ -6218,7 +6218,10 @@
     "away": "San Antonio Spurs",
     "txt": "Gana San Antonio Spurs",
     "odds": 1.84,
-    "p": 0.55449
+    "p": 0.55449,
+    "ok": true,
+    "por": "ganó San Antonio Spurs 106-93",
+    "clv": 0.052
    },
    {
     "code": null,
