@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 17/12/2026 16:32 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 17/12/2026 17:03 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Sena vs Linox — 17/12 · 16:37
+## hit vs llulle — 17/12 · 17:04
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Linox** @ **2.95** (Unibet) · prob 40% vs casas 29% · ventaja +17%
-
-- ✅ Valor: ventaja +17% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 107.160 partidos)  
-Goles esperados: Sena 2.12 · Linox 2.24  
-Ganador: Sena 37% · empate 23% · Linox 40%  
-Total: más de 4.5 goles 44% · menos 56%  
-Hándicap Linox: −1.5 25% · −2.5 12%  
-🔎 **Claves**  
-• Forma: Sena ➖➖❌✅➖ | Linox ✅✅✅✅❌  
-• Partidos: Sena 1252 | Linox 1249  
-• Liga: Europa League  
-• Unibet: 1 2.02 · X 3.15 · 2 2.95 (sin margen 43%/28%/29%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.95 (+17%) · Paf España 2.95 (+17%)  
-
-## astroboy vs kanufriev — 17/12 · 16:50
-
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana astroboy** @ **2.30** (Unibet) · prob 51% vs casas 38% · ventaja +18%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana hit** @ **2.32** (Unibet) · prob 51% vs casas 37% · ventaja +18%
 
 - ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 107.160 partidos)  
-Goles esperados: astroboy 3.37 · kanufriev 2.89  
-Ganador: astroboy 51% · empate 18% · kanufriev 30%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap astroboy: −1.5 34% · −2.5 20%  
+📊 **Escenarios** (Poisson por jugador, 107.189 partidos)  
+Goles esperados: hit 2.49 · llulle 1.98  
+Ganador: hit 51% · empate 22% · llulle 27%  
+Total: más de 4.5 goles 46% · menos 54%  
+Hándicap hit: −1.5 31% · −2.5 17%  
 🔎 **Claves**  
-• Forma: astroboy ❌✅❌❌✅ | kanufriev ✅✅✅✅❌  
-• Partidos: astroboy 230 | kanufriev 623  
+• Forma: hit ➖❌✅❌❌ | llulle ➖❌❌➖❌  
+• Partidos: hit 1152 | llulle 1228  
+• Liga: Champions League B  
+• Unibet: 1 2.32 · X 3.85 · 2 2.17 (sin margen 37%/23%/40%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.32 (+18%) · Paf España 2.32 (+18%)  
+
+## Shinobu vs kanufriev — 17/12 · 17:14
+
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **7.50** (Unibet) · prob 17% vs casas 12% · ventaja +30%
+
+- ✅ Valor: ventaja +30% (mín. 16% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 107.189 partidos)  
+Goles esperados: Shinobu 2.66 · kanufriev 3.60  
+Ganador: Shinobu 26% · empate 17% · kanufriev 57%  
+Total: más de 6.5 goles 44% · menos 56%  
+Hándicap kanufriev: −1.5 40% · −2.5 26%  
+🔎 **Claves**  
+• Forma: Shinobu ❌➖❌❌➖ | kanufriev ✅✅✅❌❌  
+• Partidos: Shinobu 2263 | kanufriev 624  
 • Liga: Eredivisie  
-• Unibet: 1 2.30 · X 4.60 · 2 2.02 (sin margen 38%/19%/43%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.30 (+18%) · Paf España 2.30 (+18%)  
+• Unibet: 1 4.10 · X 7.50 · 2 1.29 (sin margen 21%/12%/67%) · ventaja +30%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.50 (+30%) · Paf España 7.50 (+30%)  
 
-## Maki vs hit — 17/12 · 16:52
+## Bjela vs vivienne — 17/12 · 17:20
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Maki** @ **3.05** (Unibet) · prob 41% vs casas 29% · ventaja +25%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana vivienne** @ **2.55** (Unibet) · prob 45% vs casas 34% · ventaja +15%
 
-- ✅ Valor: ventaja +25% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 107.160 partidos)  
-Goles esperados: Maki 3.08 · hit 3.11  
-Ganador: Maki 41% · empate 19% · hit 40%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap hit: −1.5 27% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 107.189 partidos)  
+Goles esperados: Bjela 2.52 · vivienne 2.72  
+Ganador: Bjela 34% · empate 21% · vivienne 45%  
+Total: más de 5.5 goles 43% · menos 57%  
+Hándicap vivienne: −1.5 28% · −2.5 15%  
 🔎 **Claves**  
-• Forma: Maki ✅❌✅✅✅ | hit ✅➖❌✅❌  
-• Partidos: Maki 1201 | hit 1151  
-• Liga: Champions League B  
-• Unibet: 1 3.05 · X 4.10 · 2 1.75 (sin margen 29%/21%/50%) · ventaja +25%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.05 (+25%) · Paf España 3.05 (+25%)  
+• Forma: Bjela ✅❌✅❌❌ | vivienne ✅❌❌✅❌  
+• Partidos: Bjela 1277 | vivienne 1289  
+• Liga: World Cup B  
+• Unibet: 1 1.92 · X 4.20 · 2 2.55 (sin margen 45%/21%/34%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.55 (+15%) · Paf España 2.55 (+15%)  
 

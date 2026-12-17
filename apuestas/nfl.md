@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 17/12/2026 16:32 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 17/12/2026 17:03 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Los Angeles Chargers vs San Francisco 49ers — 18/12 · 02:15
 
