@@ -983,9 +983,6 @@
   "cbb|2026-12-20|San Diego State Aztecs|BYU Cougars",
   "cbb|2026-12-20|Cal State Northridge Matadors|La Sierra Golden Eagles",
   "cbb|2026-12-20|Washington Huskies|Baylor Bears",
-  "fc|2423912",
-  "fc|2423917",
-  "fc|2423916",
   "fc|2424328",
   "fc|2423490",
   "fc|2423413",
@@ -1985,7 +1982,10 @@
   "fc|2435315",
   "fc|2436317",
   "fc|2435318",
-  "fc|2435396"
+  "fc|2435396",
+  "fc|2436809",
+  "fc|2435320",
+  "fc|2435972"
  ],
  "signals": [
   {
@@ -7887,31 +7887,6 @@
    "placed": false,
    "result": false,
    "score": "3-2",
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "crinner",
-   "odds": 3.25,
-   "book": "Unibet",
-   "implied": 0.271,
-   "edge": 0.551,
-   "sin_stake": true,
-   "p": 0.477,
-   "key": "fc|2430482",
-   "match": "Loka vs crinner",
-   "start": "2026-12-14T09:56:00+00:00",
-   "league": "🎮⚽ FC 27 · EFL Championship",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Loka vs crinner (EFL Championship): goles esperados 3.15-3.47, 1X2 34%/18%/48%. Sin cuotas de casa.",
-   "captured": "2026-12-14T09:54",
-   "version": "f2038a8",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "2-6",
-   "result": true,
    "close_p": null,
    "logged": true
   },

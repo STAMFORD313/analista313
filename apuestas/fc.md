@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 17/12/2026 10:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 17/12/2026 10:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## believer vs TikitakaMaster — 17/12 · 11:18
 
