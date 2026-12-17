@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 17/12/2026 04:05 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Stenido vs nicky — 17/12 · 04:20
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana Stenido** @ **2.25** (Unibet) · prob 47% vs casas 39% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 106.513 partidos)  
-Goles esperados: Stenido 5.22 · nicky 4.77  
-Ganador: Stenido 47% · empate 14% · nicky 39%  
-Total: más de 9.5 goles 54% · menos 46%  
-Hándicap Stenido: −1.5 37% · −2.5 25%  
-🔎 **Claves**  
-• Forma: Stenido ❌❌✅✅✅ | nicky ✅❌❌➖❌  
-• Partidos: Stenido 319 | nicky 574  
-• Liga: LaLiga 2x6  
-• Unibet: 1 2.25 · X 6.10 · 2 1.89 (sin margen 39%/14%/47%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.25 (+6%) · Paf España 2.25 (+6%)  
+Actualizado 17/12/2026 04:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Nightxx vs tizzy — 17/12 · 04:35
 
