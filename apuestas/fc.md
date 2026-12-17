@@ -1,42 +1,58 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 17/12/2026 09:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 17/12/2026 09:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## LaikingDast vs mko1919 — 17/12 · 09:31
+## kamito vs Loka — 17/12 · 10:32
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana LaikingDast** @ **1.87** (Unibet) · prob 57% vs casas 46% · ventaja +7%
+👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Gana Loka** @ **1.27** (cuota justa (sin casa)) · prob 79% vs casas 79% · ventaja +0%
 
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 106.776 partidos)  
-Goles esperados: LaikingDast 3.03 · mko1919 2.28  
-Ganador: LaikingDast 57% · empate 19% · mko1919 24%  
-Total: más de 5.5 goles 44% · menos 56%  
-Hándicap LaikingDast: −1.5 37% · −2.5 22%  
+📊 **Escenarios** (Poisson por jugador, 106.804 partidos)  
+Goles esperados: kamito 3.01 · Loka 5.27  
+Ganador: kamito 11% · empate 10% · Loka 79%  
+Total: más de 8.5 goles 45% · menos 55%  
+Hándicap Loka: −1.5 60% · −2.5 46%  
 🔎 **Claves**  
-• Forma: LaikingDast ✅✅✅❌✅ | mko1919 ✅➖❌❌✅  
-• Partidos: LaikingDast 746 | mko1919 1737  
-• Liga: Serie A  
-• Unibet: 1 1.87 · X 2.70 · 2 4.10 (sin margen 47%/32%/21%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.87 (+7%) · Paf España 1.87 (+7%)  
+• Forma: kamito ➖❌❌❌➖ | Loka ✅✅✅✅✅  
+• Partidos: kamito 1123 | Loka 1979  
+• Liga: EFL Championship  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
-## dirowe vs Loka — 17/12 · 09:36
+## believer vs TikitakaMaster — 17/12 · 11:18
 
-👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **10.00** (Unibet) · prob 16% vs casas 9% · ventaja +59%
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana TikitakaMaster** @ **1.15** (cuota justa (sin casa)) · prob 87% vs casas 87% · ventaja +0%
 
-- ❌ Valor: ventaja +59% (mín. 23% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 106.776 partidos)  
-Goles esperados: dirowe 2.43 · Loka 3.76  
-Ganador: dirowe 19% · empate 16% · Loka 65%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap Loka: −1.5 47% · −2.5 31%  
+📊 **Escenarios** (Poisson por jugador, 106.804 partidos)  
+Goles esperados: believer 3.10 · TikitakaMaster 6.16  
+Ganador: believer 6% · empate 7% · TikitakaMaster 87%  
+Total: más de 9.5 goles 45% · menos 55%  
+Hándicap TikitakaMaster: −1.5 69% · −2.5 57%  
 🔎 **Claves**  
-• Forma: dirowe ➖✅❌➖➖ | Loka ✅❌✅✅✅  
-• Partidos: dirowe 1509 | Loka 1977  
-• Liga: MLS  
-• Unibet: 1 4.90 · X 10.00 · 2 1.19 (sin margen 18%/9%/73%) · ventaja +59%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 10.00 (+59%)  
+• Forma: believer ❌❌❌❌❌ | TikitakaMaster ✅✅✅➖✅  
+• Partidos: believer 1604 | TikitakaMaster 1128  
+• Liga: Champions League A 2x6  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Loka vs kamito — 17/12 · 11:32
+
+👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Gana Loka** @ **1.27** (cuota justa (sin casa)) · prob 79% vs casas 79% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 106.804 partidos)  
+Goles esperados: Loka 5.27 · kamito 3.01  
+Ganador: Loka 79% · empate 10% · kamito 11%  
+Total: más de 8.5 goles 45% · menos 55%  
+Hándicap Loka: −1.5 60% · −2.5 46%  
+🔎 **Claves**  
+• Forma: Loka ✅✅✅✅✅ | kamito ➖❌❌❌➖  
+• Partidos: Loka 1979 | kamito 1123  
+• Liga: EFL Championship  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
