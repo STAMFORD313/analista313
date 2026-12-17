@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 17/12/2026 14:31 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 17/12/2026 15:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## astroboy vs kanufriev — 17/12 · 14:40
+## Shinobu vs kanufriev — 17/12 · 15:04
 
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana astroboy** @ **2.23** (Unibet) · prob 56% vs casas 39% · ventaja +26%
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **7.00** (Unibet) · prob 18% vs casas 12% · ventaja +28%
 
-- ✅ Valor: ventaja +26% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 107.046 partidos)  
-Goles esperados: astroboy 3.45 · kanufriev 2.70  
-Ganador: astroboy 56% · empate 18% · kanufriev 26%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap astroboy: −1.5 38% · −2.5 23%  
-🔎 **Claves**  
-• Forma: astroboy ➖✅✅✅➖ | kanufriev ❌✅➖❌❌  
-• Partidos: astroboy 223 | kanufriev 615  
-• Liga: Eredivisie  
-• Unibet: 1 2.23 · X 4.40 · 2 2.12 (sin margen 39%/20%/41%) · ventaja +26%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.23 (+26%) · Paf España 2.23 (+26%)  
-
-## Paka vs Jokadinho — 17/12 · 14:46
-
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Empate** @ **6.25** (Unibet) · prob 18% vs casas 14% · ventaja +14%
-
-- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 107.046 partidos)  
-Goles esperados: Paka 3.27 · Jokadinho 3.22  
-Ganador: Paka 40% · empate 18% · Jokadinho 42%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap Paka: −1.5 28% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 107.070 partidos)  
+Goles esperados: Shinobu 2.68 · kanufriev 3.38  
+Ganador: Shinobu 29% · empate 18% · kanufriev 52%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap kanufriev: −1.5 37% · −2.5 23%  
 🔎 **Claves**  
-• Forma: Paka ✅❌✅❌❌ | Jokadinho ❌➖✅✅❌  
-• Partidos: Paka 1504 | Jokadinho 1492  
-• Liga: FA Cup  
-• Unibet: 1 1.93 · X 6.25 · 2 2.17 (sin margen 45%/14%/40%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.25 (+15%) · Paf España 6.25 (+15%)  
+• Forma: Shinobu ➖❌✅✅✅ | kanufriev ✅➖❌❌❌  
+• Partidos: Shinobu 2255 | kanufriev 616  
+• Liga: Eredivisie  
+• Unibet: 1 3.05 · X 7.00 · 2 1.46 (sin margen 28%/12%/59%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.00 (+28%) · Paf España 7.00 (+28%)  
 
-## mko1919 vs LaikingDast — 17/12 · 15:01
+## Flewless_phoenix vs Edwardson — 17/12 · 15:16
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana mko1919** @ **4.10** (Unibet) · prob 27% vs casas 21% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Empate** @ **6.00** (Unibet) · prob 19% vs casas 14% · ventaja +13%
 
-- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 107.046 partidos)  
-Goles esperados: mko1919 2.18 · LaikingDast 2.81  
-Ganador: mko1919 27% · empate 20% · LaikingDast 53%  
-Total: más de 4.5 goles 56% · menos 44%  
-Hándicap LaikingDast: −1.5 34% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 107.070 partidos)  
+Goles esperados: Flewless_phoenix 3.13 · Edwardson 2.33  
+Ganador: Flewless_phoenix 56% · empate 19% · Edwardson 25%  
+Total: más de 5.5 goles 46% · menos 54%  
+Hándicap Flewless_phoenix: −1.5 37% · −2.5 23%  
 🔎 **Claves**  
-• Forma: mko1919 ❌➖❌➖✅ | LaikingDast ❌❌➖➖➖  
-• Partidos: mko1919 1756 | LaikingDast 765  
-• Liga: Champions League B  
-• Unibet: 1 4.10 · X 2.40 · 2 2.04 (sin margen 21%/36%/43%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 4.10 (+11%) · Paf España 4.10 (+11%)  
+• Forma: Flewless_phoenix ✅➖❌✅✅ | Edwardson ❌❌✅✅✅  
+• Partidos: Flewless_phoenix 314 | Edwardson 1889  
+• Liga: LaLiga  
+• Unibet: 1 1.35 · X 6.00 · 2 4.10 (sin margen 64%/14%/21%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.00 (+13%) · Paf España 6.00 (+13%)  
+
+## MeLToSik vs DaVa — 17/12 · 15:28
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana DaVa** @ **1.80** (Unibet) · prob 67% vs casas 48% · ventaja +21%
+
+- ✅ Valor: ventaja +21% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 107.070 partidos)  
+Goles esperados: MeLToSik 1.65 · DaVa 2.86  
+Ganador: MeLToSik 15% · empate 18% · DaVa 67%  
+Total: más de 4.5 goles 47% · menos 53%  
+Hándicap DaVa: −1.5 43% · −2.5 26%  
+🔎 **Claves**  
+• Forma: MeLToSik ❌✅❌❌❌ | DaVa ❌➖❌✅✅  
+• Partidos: MeLToSik 1827 | DaVa 1857  
+• Liga: LaLiga  
+• Unibet: 1 3.50 · X 3.25 · 2 1.80 (sin margen 25%/27%/48%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.80 (+21%) · Paf España 1.80 (+21%)  
 
