@@ -986,9 +986,6 @@
   "wta|2026-12-18|Zhang Shuai|Jenny Lim",
   "wta|2026-12-18|Joanna Garland|Jessika Ponchet",
   "wta|2026-12-18|Ekaterina Alexandrova|Alice Tubello",
-  "fc|2423569",
-  "fc|2424042",
-  "fc|2425026",
   "fc|2424473",
   "fc|2425028",
   "fc|2424044",
@@ -1988,7 +1985,10 @@
   "fc|2435699",
   "fc|2436227",
   "fc|2436092",
-  "fc|2436091"
+  "fc|2436091",
+  "fc|2435703",
+  "fc|2435461",
+  "fc|2436096"
  ],
  "signals": [
   {
@@ -6468,31 +6468,6 @@
    "bajas": "",
    "considered": true,
    "placed": false
-  },
-  {
-   "market": "D",
-   "pick": "Empate",
-   "odds": 8.5,
-   "book": "Unibet",
-   "implied": 0.103,
-   "edge": 0.19,
-   "sin_stake": true,
-   "p": 0.14,
-   "key": "fc|2430770",
-   "match": "Solya vs rostyk",
-   "start": "2026-12-14T23:12:00+00:00",
-   "league": "🎮⚽ FC 27 · Argentina Super League 2x6",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Solya vs rostyk (Argentina Super League 2x6): goles esperados 5.33-4.71, 1X2 51%/14%/35%. Sin cuotas de casa.",
-   "captured": "2026-12-14T22:58",
-   "version": "b4f9df8",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "9-2",
-   "result": false,
-   "close_p": null,
-   "logged": true
   },
   {
    "market": "H",
@@ -15393,7 +15368,11 @@
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "4-3",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "D",
@@ -15420,6 +15399,76 @@
    "result": false,
    "close_p": null,
    "logged": true
+  },
+  {
+   "market": "D",
+   "pick": "Empate",
+   "odds": 8.5,
+   "book": "Unibet",
+   "implied": 0.104,
+   "edge": 0.177,
+   "sin_stake": true,
+   "p": 0.138,
+   "key": "fc|2435703",
+   "match": "rostyk vs Solya",
+   "start": "2026-12-17T23:48:00+00:00",
+   "league": "🎮⚽ FC 27 · Argentina Super League 2x6",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 107.573 partidos)",
+    "Goles esperados: rostyk 4.63 · Solya 5.41",
+    "Ganador: rostyk 34% · empate 14% · Solya 52%",
+    "Total: más de 10.5 goles 42% · menos 58%",
+    "Hándicap Solya: −1.5 41% · −2.5 29%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: rostyk ❌➖✅❌✅ | Solya ✅➖➖✅✅",
+    "• Partidos: rostyk 555 | Solya 591",
+    "• Liga: Argentina Super League 2x6",
+    "• Unibet: 1 1.83 · X 8.50 · 2 2.12 (sin margen 48%/10%/42%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 8.50 (+18%) · Paf España 8.50 (+18%)"
+   ],
+   "context": "EA FC Esoccer Battle rostyk vs Solya (Argentina Super League 2x6): goles esperados 4.63-5.41, 1X2 34%/14%/52%. Sin cuotas de casa.",
+   "captured": "2026-12-17T23:35",
+   "version": "8a3688e",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Kray",
+   "odds": 1.9,
+   "book": "Unibet",
+   "implied": 0.459,
+   "edge": 0.052,
+   "sin_stake": true,
+   "p": 0.554,
+   "key": "fc|2435461",
+   "match": "OG vs Kray",
+   "start": "2026-12-17T23:44:00+00:00",
+   "league": "🎮⚽ FC 27 · World Cup A",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 107.573 partidos)",
+    "Goles esperados: OG 2.91 · Kray 3.77",
+    "Ganador: OG 28% · empate 17% · Kray 55%",
+    "Total: más de 6.5 goles 50% · menos 50%",
+    "Hándicap Kray: −1.5 40% · −2.5 26%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: OG ➖✅❌❌❌ | Kray ✅✅✅❌❌",
+    "• Partidos: OG 1039 | Kray 1105",
+    "• Liga: World Cup A",
+    "• Unibet: 1 2.65 · X 4.10 · 2 1.90 (sin margen 33%/21%/46%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 1.90 (+5%) · Paf España 1.90 (+5%)"
+   ],
+   "context": "EA FC Esoccer Battle OG vs Kray (World Cup A): goles esperados 2.91-3.77, 1X2 28%/17%/55%. Sin cuotas de casa.",
+   "captured": "2026-12-17T23:35",
+   "version": "8a3688e",
+   "bajas": "",
+   "considered": true,
+   "placed": false
   }
  ],
  "bank": {
@@ -16518,7 +16567,8 @@
   "nba|2026-12-19|Charlotte Hornets|Oklahoma City Thunder",
   "nba|2026-12-19|Minnesota Timberwolves|Los Angeles Lakers",
   "nba|2026-12-19|Memphis Grizzlies|Houston Rockets",
-  "nba|2026-12-19|Brooklyn Nets|Orlando Magic"
+  "nba|2026-12-19|Brooklyn Nets|Orlando Magic",
+  "nba|2026-12-19|Miami Heat|LA Clippers"
  ],
  "radar_date": "2026-12-17",
  "sgp_res_sent": "2026-12-14T22:58:47.539164+00:00"
