@@ -1,60 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 17/12/2026 11:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 17/12/2026 12:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Loka vs kamito — 17/12 · 11:32
+## Smetana vs Loka — 17/12 · 12:08
 
-👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Gana Loka** @ **1.27** (cuota justa (sin casa)) · prob 79% vs casas 79% · ventaja +0%
+👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Empate** @ **7.50** (Unibet) · prob 17% vs casas 12% · ventaja +27%
 
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 106.804 partidos)  
-Goles esperados: Loka 5.27 · kamito 3.01  
-Ganador: Loka 79% · empate 10% · kamito 11%  
-Total: más de 8.5 goles 45% · menos 55%  
-Hándicap Loka: −1.5 60% · −2.5 46%  
-🔎 **Claves**  
-• Forma: Loka ✅✅✅✅✅ | kamito ➖❌❌❌➖  
-• Partidos: Loka 1979 | kamito 1123  
-• Liga: EFL Championship  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## Smetana vs berg — 17/12 · 11:32
-
-👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Empate** @ **8.00** (Unibet) · prob 16% vs casas 11% · ventaja +32%
-
-- ❌ Valor: ventaja +32% (mín. 16% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +27% (mín. 15% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 106.876 partidos)  
-Goles esperados: Smetana 4.01 · berg 2.86  
-Ganador: Smetana 56% · empate 16% · berg 27%  
-Total: más de 6.5 goles 53% · menos 47%  
-Hándicap Smetana: −1.5 44% · −2.5 30%  
+📊 **Escenarios** (Poisson por jugador, 106.906 partidos)  
+Goles esperados: Smetana 3.64 · Loka 3.82  
+Ganador: Smetana 38% · empate 17% · Loka 45%  
+Total: más de 7.5 goles 47% · menos 53%  
+Hándicap Loka: −1.5 31% · −2.5 19%  
 🔎 **Claves**  
-• Forma: Smetana ✅✅➖✅✅ | berg ➖✅➖❌✅  
-• Partidos: Smetana 1968 | berg 1614  
+• Forma: Smetana ✅✅❌✅✅ | Loka ✅➖❌✅➖  
+• Partidos: Smetana 1971 | Loka 1986  
 • Liga: EFL Championship  
-• Unibet: 1 1.38 · X 8.00 · 2 3.30 (sin margen 63%/11%/26%) · ventaja +32%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 8.00 (+32%) · Paf España 8.00 (+32%)  
+• Unibet: 1 2.45 · X 7.50 · 2 1.68 (sin margen 36%/12%/52%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.50 (+27%) · Paf España 7.50 (+27%)  
 
-## LaikingDast vs mko1919 — 17/12 · 11:51
+## DaVa vs MeLToSik — 17/12 · 12:18
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana mko1919** @ **5.40** (Unibet) · prob 25% vs casas 16% · ventaja +34%
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana DaVa** @ **1.77** (Unibet) · prob 64% vs casas 49% · ventaja +12%
 
-- ❌ Valor: ventaja +34% (mín. 17% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 106.876 partidos)  
-Goles esperados: LaikingDast 2.86 · mko1919 2.22  
-Ganador: LaikingDast 56% · empate 20% · mko1919 25%  
-Total: más de 5.5 goles 40% · menos 60%  
-Hándicap LaikingDast: −1.5 34% · −2.5 20%  
+📊 **Escenarios** (Poisson por jugador, 106.906 partidos)  
+Goles esperados: DaVa 2.77 · MeLToSik 1.67  
+Ganador: DaVa 64% · empate 19% · MeLToSik 17%  
+Total: más de 4.5 goles 46% · menos 54%  
+Hándicap DaVa: −1.5 41% · −2.5 24%  
 🔎 **Claves**  
-• Forma: LaikingDast ✅❌❌➖✅ | mko1919 ➖❌❌✅✅  
-• Partidos: LaikingDast 754 | mko1919 1744  
+• Forma: DaVa ❌✅❌✅✅ | MeLToSik ➖❌❌❌✅  
+• Partidos: DaVa 1846 | MeLToSik 1816  
+• Liga: Bundesliga  
+• Unibet: 1 1.77 · X 3.10 · 2 3.85 (sin margen 49%/28%/23%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.77 (+13%) · Paf España 1.77 (+13%)  
+
+## mko1919 vs KraftVK — 17/12 · 12:27
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana KraftVK** @ **1.86** (Unibet) · prob 62% vs casas 47% · ventaja +16%
+
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 106.906 partidos)  
+Goles esperados: mko1919 2.55 · KraftVK 3.66  
+Ganador: mko1919 21% · empate 16% · KraftVK 62%  
+Total: más de 6.5 goles 43% · menos 57%  
+Hándicap KraftVK: −1.5 43% · −2.5 28%  
+🔎 **Claves**  
+• Forma: mko1919 ❌✅✅❌✅ | KraftVK ✅✅➖❌✅  
+• Partidos: mko1919 1746 | KraftVK 1340  
 • Liga: World Cup B  
-• Unibet: 1 1.58 · X 3.00 · 2 5.40 (sin margen 55%/29%/16%) · ventaja +34%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.40 (+34%) · Paf España 5.40 (+34%)  
+• Unibet: 1 2.60 · X 4.50 · 2 1.86 (sin margen 34%/19%/47%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.86 (+16%) · Paf España 1.86 (+16%)  
 
