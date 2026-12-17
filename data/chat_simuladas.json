@@ -6251,7 +6251,10 @@
     "away": "Golden State Warriors",
     "txt": "Gana Golden State Warriors",
     "odds": 2.49,
-    "p": 0.42464
+    "p": 0.42464,
+    "ok": false,
+    "por": "ganó Indiana Pacers 129-106",
+    "clv": -0.221
    },
    {
     "src": "espn:nba",
@@ -6279,8 +6282,8 @@
   "odds": 12.18,
   "p": 0.09728291111875198,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  }
 ]
