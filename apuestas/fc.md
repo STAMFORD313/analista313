@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 17/12/2026 03:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 17/12/2026 04:05 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Stenido vs nicky — 17/12 · 04:20
 

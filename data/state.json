@@ -983,9 +983,6 @@
   "cbb|2026-12-20|San Diego State Aztecs|BYU Cougars",
   "cbb|2026-12-20|Cal State Northridge Matadors|La Sierra Golden Eagles",
   "cbb|2026-12-20|Washington Huskies|Baylor Bears",
-  "fc|2422688",
-  "fc|2422830",
-  "fc|2424766",
   "fc|2422694",
   "fc|2422257",
   "fc|2424772",
@@ -1985,7 +1982,10 @@
   "fc|2436619",
   "fc|2434541",
   "fc|2434348",
-  "fc|2433830"
+  "fc|2433830",
+  "fc|2434923",
+  "fc|2434925",
+  "fc|2433831"
  ],
  "signals": [
   {
