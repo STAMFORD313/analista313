@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 17/12/2026 01:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Fresno State Bulldogs vs South Alabama Jaguars — 17/12 · 01:30
-
-👀 candidata · 🏈 NCAA Football · **Más de 55.5 puntos** @ **1.89** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **54.0** puntos · línea 55.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Fresno State Bulldogs ✅✅❌❌✅ | South Alabama Jaguars ❌✅✅❌❌  
-• H2H: sin precedentes  
-• Bajas: Fresno State Bulldogs: sin bajas; South Alabama Jaguars: sin bajas  
-
-## Fresno State Bulldogs vs South Alabama Jaguars — 17/12 · 01:30
-
-👀 candidata · 🏈 NCAA Football · **Fresno State Bulldogs -4** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Fresno State Bulldogs cubre -4 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Fresno State Bulldogs ✅✅❌❌✅ | South Alabama Jaguars ❌✅✅❌❌  
-• H2H: sin precedentes  
-• Bajas: Fresno State Bulldogs: sin bajas; South Alabama Jaguars: sin bajas  
-
-## Fresno State Bulldogs vs South Alabama Jaguars — 17/12 · 01:30
-
-👀 candidata · 🏈 NCAA Football · **Gana Fresno State Bulldogs** @ **1.56** (DraftKings) · prob 62% vs casas 62% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Fresno State Bulldogs 80% · Gana South Alabama Jaguars 20%  
-Casas: Fresno State Bulldogs 62% · South Alabama Jaguars 38%  
-Hándicap FRES -4 · Total puntos 55.5  
-🔎 **Claves**  
-• Forma: Fresno State Bulldogs ✅✅❌❌✅ | South Alabama Jaguars ❌✅✅❌❌  
-• H2H: sin precedentes  
-• Bajas: Fresno State Bulldogs: sin bajas; South Alabama Jaguars: sin bajas  
-• Favorito de las casas: Fresno State Bulldogs @ 1.56  
+Actualizado 17/12/2026 01:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Los Angeles Chargers vs San Francisco 49ers — 18/12 · 02:15
 
