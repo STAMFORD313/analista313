@@ -6207,7 +6207,10 @@
     "away": "Independiente Santa Fe",
     "txt": "Gana Atletico Bucaramanga",
     "odds": 2.25,
-    "p": 0.4568
+    "p": 0.4568,
+    "ok": false,
+    "por": "ganó Independiente Santa Fe, acabó 1-3",
+    "clv": -0.008
    },
    {
     "src": "espn:nba",
@@ -6236,9 +6239,9 @@
   "odds": 11.8,
   "p": 0.107268752052,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261216200219423683",
