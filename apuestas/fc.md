@@ -1,25 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 17/12/2026 17:03 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 17/12/2026 17:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## hit vs llulle — 17/12 · 17:04
+## ZORO vs DEKSON — 17/12 · 17:13
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana hit** @ **2.32** (Unibet) · prob 51% vs casas 37% · ventaja +18%
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana DEKSON** @ **2.70** (Unibet) · prob 39% vs casas 32% · ventaja +6%
 
-- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 107.189 partidos)  
-Goles esperados: hit 2.49 · llulle 1.98  
-Ganador: hit 51% · empate 22% · llulle 27%  
-Total: más de 4.5 goles 46% · menos 54%  
-Hándicap hit: −1.5 31% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 107.194 partidos)  
+Goles esperados: ZORO 2.67 · DEKSON 2.51  
+Ganador: ZORO 40% · empate 21% · DEKSON 39%  
+Total: más de 5.5 goles 42% · menos 58%  
+Hándicap ZORO: −1.5 27% · −2.5 15%  
 🔎 **Claves**  
-• Forma: hit ➖❌✅❌❌ | llulle ➖❌❌➖❌  
-• Partidos: hit 1152 | llulle 1228  
-• Liga: Champions League B  
-• Unibet: 1 2.32 · X 3.85 · 2 2.17 (sin margen 37%/23%/40%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.32 (+18%) · Paf España 2.32 (+18%)  
+• Forma: ZORO ❌❌❌❌❌ | DEKSON ✅✅✅➖❌  
+• Partidos: ZORO 1246 | DEKSON 871  
+• Liga: Europa League  
+• Unibet: 1 1.94 · X 3.80 · 2 2.70 (sin margen 45%/23%/32%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.70 (+6%) · Paf España 2.70 (+6%)  
 
 ## Shinobu vs kanufriev — 17/12 · 17:14
 
@@ -40,6 +40,25 @@ Hándicap kanufriev: −1.5 40% · −2.5 26%
 • Unibet: 1 4.10 · X 7.50 · 2 1.29 (sin margen 21%/12%/67%) · ventaja +30%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 7.50 (+30%) · Paf España 7.50 (+30%)  
 
+## llulle vs Dicca — 17/12 · 17:16
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Dicca** @ **2.18** (Unibet) · prob 51% vs casas 40% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 107.194 partidos)  
+Goles esperados: llulle 2.34 · Dicca 2.87  
+Ganador: llulle 29% · empate 20% · Dicca 51%  
+Total: más de 5.5 goles 42% · menos 58%  
+Hándicap Dicca: −1.5 33% · −2.5 19%  
+🔎 **Claves**  
+• Forma: llulle ❌❌➖❌➖ | Dicca ➖❌➖✅✅  
+• Partidos: llulle 1229 | Dicca 1357  
+• Liga: Champions League B  
+• Unibet: 1 2.25 · X 4.00 · 2 2.18 (sin margen 39%/22%/40%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.18 (+11%) · Paf España 2.18 (+11%)  
+
 ## Bjela vs vivienne — 17/12 · 17:20
 
 👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana vivienne** @ **2.55** (Unibet) · prob 45% vs casas 34% · ventaja +15%
@@ -58,4 +77,23 @@ Hándicap vivienne: −1.5 28% · −2.5 15%
 • Liga: World Cup B  
 • Unibet: 1 1.92 · X 4.20 · 2 2.55 (sin margen 45%/21%/34%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.55 (+15%) · Paf España 2.55 (+15%)  
+
+## vivienne vs pecata1505 — 17/12 · 17:32
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana vivienne** @ **1.87** (Unibet) · prob 57% vs casas 47% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 107.194 partidos)  
+Goles esperados: vivienne 3.04 · pecata1505 2.27  
+Ganador: vivienne 57% · empate 19% · pecata1505 24%  
+Total: más de 5.5 goles 44% · menos 56%  
+Hándicap vivienne: −1.5 37% · −2.5 22%  
+🔎 **Claves**  
+• Forma: vivienne ✅❌❌✅❌ | pecata1505 ❌✅❌➖❌  
+• Partidos: vivienne 1289 | pecata1505 388  
+• Liga: World Cup B  
+• Unibet: 1 1.87 · X 4.75 · 2 2.50 (sin margen 47%/18%/35%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.87 (+6%) · Paf España 1.87 (+6%)  
 
