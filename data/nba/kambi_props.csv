@@ -8899,3 +8899,7 @@ Point Spread - Including Overtime,Memphis Grizzlies,OT_ONE,3.5,1.98,2026-12-17T2
 Point Spread - Including Overtime,Houston Rockets,OT_TWO,-3.5,1.82,2026-12-17T21:31:38.831206+00:00,2026-12-19T01:00Z,Memphis Grizzlies,Houston Rockets
 Moneyline - Including Overtime,Memphis Grizzlies,OT_ONE,,2.45,2026-12-17T21:31:38.831206+00:00,2026-12-19T01:00Z,Memphis Grizzlies,Houston Rockets
 Moneyline - Including Overtime,Houston Rockets,OT_TWO,,1.55,2026-12-17T21:31:38.831206+00:00,2026-12-19T01:00Z,Memphis Grizzlies,Houston Rockets
+Moneyline - Including Overtime,Brooklyn Nets,OT_ONE,,2.25,2026-12-17T22:31:22.000647+00:00,2026-12-19T00:30Z,Brooklyn Nets,Orlando Magic
+Moneyline - Including Overtime,Orlando Magic,OT_TWO,,1.65,2026-12-17T22:31:22.000647+00:00,2026-12-19T00:30Z,Brooklyn Nets,Orlando Magic
+Point Spread - Including Overtime,Brooklyn Nets,OT_ONE,2.5,1.96,2026-12-17T22:31:22.000647+00:00,2026-12-19T00:30Z,Brooklyn Nets,Orlando Magic
+Point Spread - Including Overtime,Orlando Magic,OT_TWO,-2.5,1.85,2026-12-17T22:31:22.000647+00:00,2026-12-19T00:30Z,Brooklyn Nets,Orlando Magic
