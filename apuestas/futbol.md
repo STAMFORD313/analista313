@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 17/12/2026 04:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 17/12/2026 05:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Wisla Plock vs Lech Poznan — 17/12 · 20:00
 

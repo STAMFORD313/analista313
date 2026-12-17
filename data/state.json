@@ -1982,7 +1982,10 @@
   "fc|2433830",
   "fc|2434923",
   "fc|2434925",
-  "fc|2433831"
+  "fc|2433831",
+  "fc|2434551",
+  "fc|2434352",
+  "fc|2436623"
  ],
  "signals": [
   {
@@ -3228,7 +3231,11 @@
    "version": "2ace771",
    "bajas": "Fresno State Bulldogs: sin bajas; South Alabama Jaguars: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "38-7",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -3249,7 +3256,11 @@
    "version": "2ace771",
    "bajas": "Fresno State Bulldogs: sin bajas; South Alabama Jaguars: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "38-7",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -3269,7 +3280,11 @@
    "version": "2ace771",
    "bajas": "Fresno State Bulldogs: sin bajas; South Alabama Jaguars: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "38-7",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "over",
@@ -17078,7 +17093,11 @@
    "version": "f82686f",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "6-2",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -17150,6 +17169,41 @@
    "context": "Gent vs Brann (UEFA - Conference League). Estrategia de valor: Smarkets 1.81 frente a Pinnacle justo 1.73.",
    "captured": "2026-12-17T03:28",
    "version": "121ea0e",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "tizzy",
+   "odds": 1.29,
+   "book": "Unibet",
+   "implied": 0.673,
+   "edge": 0.052,
+   "sin_stake": true,
+   "p": 0.815,
+   "key": "fc|2434551",
+   "match": "tizzy vs Nightxx",
+   "start": "2026-12-17T04:35:00+00:00",
+   "league": "🎮⚽ FC 27 · Club World Cup",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 106.574 partidos)",
+    "Goles esperados: tizzy 5.11 · Nightxx 2.37",
+    "Ganador: tizzy 82% · empate 10% · Nightxx 9%",
+    "Total: más de 7.5 goles 47% · menos 53%",
+    "Hándicap tizzy: −1.5 67% · −2.5 53%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: tizzy ➖✅✅✅✅ | Nightxx ➖✅❌❌➖",
+    "• Partidos: tizzy 931 | Nightxx 1422",
+    "• Liga: Club World Cup",
+    "• Unibet: 1 1.29 · X 6.50 · 2 4.50 (sin margen 67%/13%/19%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 1.29 (+5%) · Paf España 1.29 (+5%)"
+   ],
+   "context": "EA FC Esoccer Battle tizzy vs Nightxx (Club World Cup): goles esperados 5.11-2.37, 1X2 82%/10%/9%. Sin cuotas de casa.",
+   "captured": "2026-12-17T04:28",
+   "version": "658b96c",
    "bajas": "",
    "considered": true,
    "placed": false
