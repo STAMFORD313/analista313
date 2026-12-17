@@ -1,23 +1,23 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 17/12/2026 07:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 17/12/2026 08:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Smetana vs berg — 17/12 · 08:02
+## LaikingDast vs KraftVK — 17/12 · 08:33
 
-👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **8.00** (Unibet) · prob 18% vs casas 11% · ventaja +44%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana LaikingDast** @ **2.88** (Unibet) · prob 39% vs casas 30% · ventaja +11%
 
-- ❌ Valor: ventaja +44% (mín. 19% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 106.695 partidos)  
-Goles esperados: Smetana 3.44 · berg 2.44  
-Ganador: Smetana 57% · empate 18% · berg 25%  
-Total: más de 5.5 goles 54% · menos 46%  
-Hándicap Smetana: −1.5 41% · −2.5 26%  
+📊 **Escenarios** (Poisson por jugador, 106.727 partidos)  
+Goles esperados: LaikingDast 2.78 · KraftVK 3.01  
+Ganador: LaikingDast 39% · empate 20% · KraftVK 42%  
+Total: más de 5.5 goles 52% · menos 48%  
+Hándicap KraftVK: −1.5 29% · −2.5 17%  
 🔎 **Claves**  
-• Forma: Smetana ❌➖✅✅❌ | berg ✅✅❌❌✅  
-• Partidos: Smetana 1955 | berg 1602  
-• Liga: MLS  
-• Unibet: 1 1.36 · X 8.00 · 2 3.40 (sin margen 64%/11%/25%) · ventaja +44%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 8.00 (+44%) · Paf España 8.00 (+44%)  
+• Forma: LaikingDast ❌➖❌✅✅ | KraftVK ✅❌✅✅❌  
+• Partidos: LaikingDast 743 | KraftVK 1328  
+• Liga: World Cup A  
+• Unibet: 1 2.88 · X 3.85 · 2 1.85 (sin margen 30%/23%/47%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.88 (+11%) · Paf España 2.88 (+11%)  
 
