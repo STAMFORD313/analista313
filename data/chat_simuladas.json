@@ -6313,7 +6313,10 @@
     "away": "AGF",
     "txt": "Gana AGF",
     "odds": 1.45,
-    "p": 0.7107
+    "p": 0.7107,
+    "ok": false,
+    "por": "empate, acabó 0-0",
+    "clv": 0.052
    },
    {
     "code": null,
@@ -6328,8 +6331,8 @@
   "odds": 5.56,
   "p": 0.22878356910000003,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  }
 ]
