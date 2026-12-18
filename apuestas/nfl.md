@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 18/12/2026 02:08 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Los Angeles Chargers vs San Francisco 49ers — 18/12 · 02:15
-
-👀 candidata · 🏈 NFL · **Más de 49.5 puntos** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **49.4** puntos · línea 49.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Los Angeles Chargers ✅❌❌❌✅ | San Francisco 49ers ✅✅✅✅✅  
-• H2H: 9 desde 2017: 4-5  
-• Bajas: Los Angeles Chargers: 5 fuera, 20 duda (Kimani Vidal, Tre' Harris, Denzel Perryman); San Francisco 49ers: 1 fuera, 24 duda (De'Zhaun Stribling)  
-
-## Los Angeles Chargers vs San Francisco 49ers — 18/12 · 02:15
-
-👀 candidata · 🏈 NFL · **Los Angeles Chargers +11.5** @ **1.89** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Los Angeles Chargers cubre +11.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Los Angeles Chargers ✅❌❌❌✅ | San Francisco 49ers ✅✅✅✅✅  
-• H2H: 9 desde 2017: 4-5  
-• Bajas: Los Angeles Chargers: 5 fuera, 20 duda (Kimani Vidal, Tre' Harris, Denzel Perryman); San Francisco 49ers: 1 fuera, 24 duda (De'Zhaun Stribling)  
-
-## Los Angeles Chargers vs San Francisco 49ers — 18/12 · 02:15
-
-👀 candidata · 🏈 NFL · **Gana San Francisco 49ers** @ **1.15** (DraftKings) · prob 84% vs casas 84% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 3.345 partidos y bajas)  
-Gana Los Angeles Chargers 15% · Gana San Francisco 49ers 85%  
-Casas: Los Angeles Chargers 16% · San Francisco 49ers 84%  
-Hándicap SF -11.5 · Total puntos 49.5  
-🔎 **Claves**  
-• Forma: Los Angeles Chargers ✅❌❌❌✅ | San Francisco 49ers ✅✅✅✅✅  
-• H2H: 9 desde 2017: 4-5  
-• Bajas: Los Angeles Chargers: 5 fuera, 20 duda (Kimani Vidal, Tre' Harris, Denzel Perryman); San Francisco 49ers: 1 fuera, 24 duda (De'Zhaun Stribling)  
-• Favorito de las casas: San Francisco 49ers @ 1.15  
+Actualizado 18/12/2026 02:38 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Florida Atlantic Owls vs UConn Huskies — 18/12 · 17:00
 

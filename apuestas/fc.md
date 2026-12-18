@@ -1,24 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 18/12/2026 02:08 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## kkikus vs goldfer — 18/12 · 02:15
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana goldfer** @ **1.26** (cuota justa (sin casa)) · prob 80% vs casas 80% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 107.595 partidos)  
-Goles esperados: kkikus 1.69 · goldfer 3.55  
-Ganador: kkikus 8% · empate 12% · goldfer 80%  
-Total: más de 5.5 goles 43% · menos 57%  
-Hándicap goldfer: −1.5 55% · −2.5 38%  
-🔎 **Claves**  
-• Forma: kkikus ✅❌✅✅➖ | goldfer ✅✅❌✅✅  
-• Partidos: kkikus 1650 | goldfer 791  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+Actualizado 18/12/2026 02:38 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## v1zzy vs goldfer — 18/12 · 02:39
 
