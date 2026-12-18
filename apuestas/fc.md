@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 18/12/2026 01:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 18/12/2026 02:08 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## kkikus vs goldfer — 18/12 · 02:15
 
