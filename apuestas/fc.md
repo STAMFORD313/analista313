@@ -1,23 +1,23 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 18/12/2026 04:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 18/12/2026 05:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## goldfer vs Simaponika — 18/12 · 04:47
+## v1zzy vs Simaponika — 18/12 · 05:23
 
-👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Gana goldfer** @ **1.65** (Unibet) · prob 69% vs casas 53% · ventaja +13%
+👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Gana Simaponika** @ **1.77** (Unibet) · prob 60% vs casas 50% · ventaja +6%
 
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +6% (mín. 9% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 107.738 partidos)  
-Goles esperados: goldfer 3.01 · Simaponika 1.84  
-Ganador: goldfer 69% · empate 17% · Simaponika 14%  
-Total: más de 4.5 goles 53% · menos 47%  
-Hándicap goldfer: −1.5 43% · −2.5 26%  
+📊 **Escenarios** (Poisson por jugador, 107.759 partidos)  
+Goles esperados: v1zzy 2.28 · Simaponika 2.98  
+Ganador: v1zzy 22% · empate 18% · Simaponika 60%  
+Total: más de 5.5 goles 43% · menos 57%  
+Hándicap Simaponika: −1.5 36% · −2.5 21%  
 🔎 **Claves**  
-• Forma: goldfer ➖✅➖✅✅ | Simaponika ➖❌➖✅✅  
-• Partidos: goldfer 803 | Simaponika 1809  
+• Forma: v1zzy ❌❌❌❌❌ | Simaponika ➖✅✅❌✅  
+• Partidos: v1zzy 185 | Simaponika 1811  
 • Liga: Club World Cup  
-• Unibet: 1 1.65 · X 4.00 · 2 3.50 (sin margen 53%/22%/25%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.65 (+13%) · Paf España 1.65 (+13%)  
+• Unibet: 1 2.70 · X 4.90 · 2 1.77 (sin margen 33%/18%/50%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.77 (+6%) · Paf España 1.77 (+6%)  
 
