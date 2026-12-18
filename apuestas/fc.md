@@ -1,61 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 18/12/2026 20:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 18/12/2026 21:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Sena vs Linox — 18/12 · 20:55
+## lzrn vs Dicca — 18/12 · 21:46
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Linox** @ **3.10** (Unibet) · prob 36% vs casas 28% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Dicca** @ **2.10** (Unibet) · prob 58% vs casas 41% · ventaja +23%
 
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 108.585 partidos)  
-Goles esperados: Sena 2.09 · Linox 2.11  
-Ganador: Sena 41% · empate 23% · Linox 36%  
-Total: más de 4.5 goles 41% · menos 59%  
-Hándicap Linox: −1.5 23% · −2.5 11%  
+📊 **Escenarios** (Poisson por jugador, 108.621 partidos)  
+Goles esperados: lzrn 2.78 · Dicca 3.72  
+Ganador: lzrn 25% · empate 17% · Dicca 59%  
+Total: más de 6.5 goles 47% · menos 53%  
+Hándicap Dicca: −1.5 41% · −2.5 26%  
 🔎 **Claves**  
-• Forma: Sena ✅➖❌✅✅ | Linox ❌✅➖✅❌  
-• Partidos: Sena 1292 | Linox 1288  
-• Liga: Serie A  
-• Unibet: 1 2.28 · X 2.55 · 2 3.10 (sin margen 38%/34%/28%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.10 (+11%) · Paf España 3.10 (+11%)  
-
-## llulle vs Dicca — 18/12 · 20:58
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Dicca** @ **2.50** (Unibet) · prob 53% vs casas 35% · ventaja +32%
-
-- ❌ Valor: ventaja +32% (mín. 16% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 108.585 partidos)  
-Goles esperados: llulle 2.46 · Dicca 2.98  
-Ganador: llulle 28% · empate 19% · Dicca 53%  
-Total: más de 5.5 goles 46% · menos 54%  
-Hándicap Dicca: −1.5 33% · −2.5 19%  
-🔎 **Claves**  
-• Forma: llulle ✅❌❌✅✅ | Dicca ✅✅➖✅❌  
-• Partidos: llulle 1266 | Dicca 1393  
+• Forma: lzrn ➖❌➖❌✅ | Dicca ❌✅✅❌➖  
+• Partidos: lzrn 1193 | Dicca 1397  
 • Liga: Premier League  
-• Unibet: 1 1.98 · X 4.10 · 2 2.50 (sin margen 44%/21%/35%) · ventaja +32%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.50 (+32%) · Paf España 2.50 (+32%)  
+• Unibet: 1 2.40 · X 3.85 · 2 2.10 (sin margen 36%/23%/41%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.10 (+23%) · Paf España 2.10 (+23%)  
 
-## dani vs Han — 18/12 · 21:04
+## Tesla vs w1nkos — 18/12 · 21:52
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana dani** @ **2.07** (Unibet) · prob 56% vs casas 42% · ventaja +17%
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Tesla** @ **1.83** (Unibet) · prob 64% vs casas 48% · ventaja +16%
 
-- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 108.585 partidos)  
-Goles esperados: dani 3.60 · Han 2.76  
-Ganador: dani 56% · empate 17% · Han 27%  
-Total: más de 6.5 goles 45% · menos 55%  
-Hándicap dani: −1.5 39% · −2.5 25%  
+📊 **Escenarios** (Poisson por jugador, 108.621 partidos)  
+Goles esperados: Tesla 4.34 · w1nkos 3.21  
+Ganador: Tesla 64% · empate 15% · w1nkos 22%  
+Total: más de 7.5 goles 48% · menos 52%  
+Hándicap Tesla: −1.5 44% · −2.5 30%  
 🔎 **Claves**  
-• Forma: dani ➖➖❌❌❌ | Han ❌❌✅✅❌  
-• Partidos: dani 331 | Han 454  
-• Liga: Europa League  
-• Unibet: 1 2.07 · X 4.90 · 2 2.18 (sin margen 42%/18%/40%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.07 (+17%) · Paf España 2.07 (+17%)  
+• Forma: Tesla ✅✅❌✅✅ | w1nkos ❌✅❌✅✅  
+• Partidos: Tesla 1641 | w1nkos 1783  
+• Liga: LaLiga  
+• Unibet: 1 1.83 · X 3.60 · 2 3.10 (sin margen 48%/24%/28%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.83 (+16%) · Paf España 1.83 (+16%)  
 

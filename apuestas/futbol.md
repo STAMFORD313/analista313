@@ -1,195 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 18/12/2026 20:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## West Brom vs Sheffield United — 18/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Más de 2.5 goles** @ **2.20** (Bet365) · prob 45% vs casas 45% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ goles» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.21 - 1.05)  
-1 42% · X 30% · 2 28%  
-1X 72% · X2 58% · 12 70%  
-+1.5 67% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: West Brom ✅✅✅➖❌ | Sheffield United ➖➖➖➖✅  
-• H2H: 16 desde 2007: 5V-5E-6D · 2.3 goles/partido · +2.5 en 38%  
-• Bajas: West Brom: 2 fuera, 4 duda (Brayann Pereira, Toby Collyer); Sheffield United: 2 fuera, 3 duda (Joe Rothwell, Ryan One)  
-• Favorito de las casas: West Brom @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 6.7 - 4.1: total +10.5 51% · West Brom +5.5 60% · Sheffield United +4.5 39%  
-Tarjetas 1.9 - 2.4: total +4.5 42% · West Brom +2.5 29% · Sheffield United +2.5 43%  
-Faltas 11.2 - 11.9: total +22.5 53% · West Brom +11.5 45% · Sheffield United +11.5 52%  
-Tiros a puerta 4.5 - 3.3: total +8.5 38% · West Brom +4.5 46% · Sheffield United +3.5 41%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de West Brom + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Sheffield United → prob. 27%, cuota justa 3.65 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de West Brom + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Sheffield United + Menos de 2.5 goles + Menos de 11.5 faltas de West Brom → prob. 11%, cuota justa 8.79  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.95 (producto de piernas) · prob. 27% · ventaja -19%  
-🎯 No simulada (con cuota: Menos de 8.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 2.32 (producto de piernas) · prob. 45% · ventaja +4%  
-
-## West Brom vs Sheffield United — 18/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Más de 12.5 córners** @ **3.70** (Unibet) · prob 27% vs casas 25% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.21 - 1.05)  
-1 42% · X 30% · 2 28%  
-1X 72% · X2 58% · 12 70%  
-+1.5 67% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: West Brom ✅✅✅➖❌ | Sheffield United ➖➖➖➖✅  
-• H2H: 16 desde 2007: 5V-5E-6D · 2.3 goles/partido · +2.5 en 38%  
-• Bajas: West Brom: 2 fuera, 4 duda (Brayann Pereira, Toby Collyer); Sheffield United: 2 fuera, 3 duda (Joe Rothwell, Ryan One)  
-• Favorito de las casas: West Brom @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 6.7 - 4.1: total +10.5 51% · West Brom +5.5 60% · Sheffield United +4.5 39%  
-Tarjetas 1.9 - 2.4: total +4.5 42% · West Brom +2.5 29% · Sheffield United +2.5 43%  
-Faltas 11.2 - 11.9: total +22.5 53% · West Brom +11.5 45% · Sheffield United +11.5 52%  
-Tiros a puerta 4.5 - 3.3: total +8.5 38% · West Brom +4.5 46% · Sheffield United +3.5 41%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de West Brom + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Sheffield United → prob. 27%, cuota justa 3.65 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de West Brom + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Sheffield United + Menos de 2.5 goles + Menos de 11.5 faltas de West Brom → prob. 11%, cuota justa 8.79  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.95 (producto de piernas) · prob. 27% · ventaja -19%  
-🎯 No simulada (con cuota: Menos de 8.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 2.32 (producto de piernas) · prob. 45% · ventaja +4%  
-
-## West Brom vs Sheffield United — 18/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Menos de 12.5 córners** @ **1.22** (Unibet) · prob 73% vs casas 75% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.21 - 1.05)  
-1 42% · X 30% · 2 28%  
-1X 72% · X2 58% · 12 70%  
-+1.5 67% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: West Brom ✅✅✅➖❌ | Sheffield United ➖➖➖➖✅  
-• H2H: 16 desde 2007: 5V-5E-6D · 2.3 goles/partido · +2.5 en 38%  
-• Bajas: West Brom: 2 fuera, 4 duda (Brayann Pereira, Toby Collyer); Sheffield United: 2 fuera, 3 duda (Joe Rothwell, Ryan One)  
-• Favorito de las casas: West Brom @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 6.7 - 4.1: total +10.5 51% · West Brom +5.5 60% · Sheffield United +4.5 39%  
-Tarjetas 1.9 - 2.4: total +4.5 42% · West Brom +2.5 29% · Sheffield United +2.5 43%  
-Faltas 11.2 - 11.9: total +22.5 53% · West Brom +11.5 45% · Sheffield United +11.5 52%  
-Tiros a puerta 4.5 - 3.3: total +8.5 38% · West Brom +4.5 46% · Sheffield United +3.5 41%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de West Brom + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Sheffield United → prob. 27%, cuota justa 3.65 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de West Brom + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Sheffield United + Menos de 2.5 goles + Menos de 11.5 faltas de West Brom → prob. 11%, cuota justa 8.79  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.95 (producto de piernas) · prob. 27% · ventaja -19%  
-🎯 No simulada (con cuota: Menos de 8.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 2.32 (producto de piernas) · prob. 45% · ventaja +4%  
-
-## West Brom vs Sheffield United — 18/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Más de 2.5 córners de Sheffield United** @ **1.28** (Unibet) · prob 72% vs casas 71% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.21 - 1.05)  
-1 42% · X 30% · 2 28%  
-1X 72% · X2 58% · 12 70%  
-+1.5 67% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: West Brom ✅✅✅➖❌ | Sheffield United ➖➖➖➖✅  
-• H2H: 16 desde 2007: 5V-5E-6D · 2.3 goles/partido · +2.5 en 38%  
-• Bajas: West Brom: 2 fuera, 4 duda (Brayann Pereira, Toby Collyer); Sheffield United: 2 fuera, 3 duda (Joe Rothwell, Ryan One)  
-• Favorito de las casas: West Brom @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 6.7 - 4.1: total +10.5 51% · West Brom +5.5 60% · Sheffield United +4.5 39%  
-Tarjetas 1.9 - 2.4: total +4.5 42% · West Brom +2.5 29% · Sheffield United +2.5 43%  
-Faltas 11.2 - 11.9: total +22.5 53% · West Brom +11.5 45% · Sheffield United +11.5 52%  
-Tiros a puerta 4.5 - 3.3: total +8.5 38% · West Brom +4.5 46% · Sheffield United +3.5 41%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de West Brom + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Sheffield United → prob. 27%, cuota justa 3.65 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de West Brom + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Sheffield United + Menos de 2.5 goles + Menos de 11.5 faltas de West Brom → prob. 11%, cuota justa 8.79  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.95 (producto de piernas) · prob. 27% · ventaja -19%  
-🎯 No simulada (con cuota: Menos de 8.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 2.32 (producto de piernas) · prob. 45% · ventaja +4%  
-
-## West Brom vs Sheffield United — 18/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Menos de 5.5 córners de Sheffield United** @ **1.30** (Unibet) · prob 73% vs casas 71% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.21 - 1.05)  
-1 42% · X 30% · 2 28%  
-1X 72% · X2 58% · 12 70%  
-+1.5 67% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: West Brom ✅✅✅➖❌ | Sheffield United ➖➖➖➖✅  
-• H2H: 16 desde 2007: 5V-5E-6D · 2.3 goles/partido · +2.5 en 38%  
-• Bajas: West Brom: 2 fuera, 4 duda (Brayann Pereira, Toby Collyer); Sheffield United: 2 fuera, 3 duda (Joe Rothwell, Ryan One)  
-• Favorito de las casas: West Brom @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 6.7 - 4.1: total +10.5 51% · West Brom +5.5 60% · Sheffield United +4.5 39%  
-Tarjetas 1.9 - 2.4: total +4.5 42% · West Brom +2.5 29% · Sheffield United +2.5 43%  
-Faltas 11.2 - 11.9: total +22.5 53% · West Brom +11.5 45% · Sheffield United +11.5 52%  
-Tiros a puerta 4.5 - 3.3: total +8.5 38% · West Brom +4.5 46% · Sheffield United +3.5 41%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de West Brom + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Sheffield United → prob. 27%, cuota justa 3.65 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de West Brom + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Sheffield United + Menos de 2.5 goles + Menos de 11.5 faltas de West Brom → prob. 11%, cuota justa 8.79  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.95 (producto de piernas) · prob. 27% · ventaja -19%  
-🎯 No simulada (con cuota: Menos de 8.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 2.32 (producto de piernas) · prob. 45% · ventaja +4%  
-
-## West Brom vs Sheffield United — 18/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Más de 7.5 córners de West Brom** @ **3.35** (Unibet) · prob 32% vs casas 27% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.21 - 1.05)  
-1 42% · X 30% · 2 28%  
-1X 72% · X2 58% · 12 70%  
-+1.5 67% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: West Brom ✅✅✅➖❌ | Sheffield United ➖➖➖➖✅  
-• H2H: 16 desde 2007: 5V-5E-6D · 2.3 goles/partido · +2.5 en 38%  
-• Bajas: West Brom: 2 fuera, 4 duda (Brayann Pereira, Toby Collyer); Sheffield United: 2 fuera, 3 duda (Joe Rothwell, Ryan One)  
-• Favorito de las casas: West Brom @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 6.7 - 4.1: total +10.5 51% · West Brom +5.5 60% · Sheffield United +4.5 39%  
-Tarjetas 1.9 - 2.4: total +4.5 42% · West Brom +2.5 29% · Sheffield United +2.5 43%  
-Faltas 11.2 - 11.9: total +22.5 53% · West Brom +11.5 45% · Sheffield United +11.5 52%  
-Tiros a puerta 4.5 - 3.3: total +8.5 38% · West Brom +4.5 46% · Sheffield United +3.5 41%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de West Brom + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Sheffield United → prob. 27%, cuota justa 3.65 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de West Brom + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Sheffield United + Menos de 2.5 goles + Menos de 11.5 faltas de West Brom → prob. 11%, cuota justa 8.79  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.95 (producto de piernas) · prob. 27% · ventaja -19%  
-🎯 No simulada (con cuota: Menos de 8.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 2.32 (producto de piernas) · prob. 45% · ventaja +4%  
-
-## West Brom vs Sheffield United — 18/12 · 21:00
-
-👀 candidata · 🏴 Championship · **Menos de 8.5 córners de West Brom** @ **1.15** (Unibet) · prob 77% vs casas 80% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.21 - 1.05)  
-1 42% · X 30% · 2 28%  
-1X 72% · X2 58% · 12 70%  
-+1.5 67% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
-Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 10%  
-🔎 **Claves**  
-• Forma: West Brom ✅✅✅➖❌ | Sheffield United ➖➖➖➖✅  
-• H2H: 16 desde 2007: 5V-5E-6D · 2.3 goles/partido · +2.5 en 38%  
-• Bajas: West Brom: 2 fuera, 4 duda (Brayann Pereira, Toby Collyer); Sheffield United: 2 fuera, 3 duda (Joe Rothwell, Ryan One)  
-• Favorito de las casas: West Brom @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 6.7 - 4.1: total +10.5 51% · West Brom +5.5 60% · Sheffield United +4.5 39%  
-Tarjetas 1.9 - 2.4: total +4.5 42% · West Brom +2.5 29% · Sheffield United +2.5 43%  
-Faltas 11.2 - 11.9: total +22.5 53% · West Brom +11.5 45% · Sheffield United +11.5 52%  
-Tiros a puerta 4.5 - 3.3: total +8.5 38% · West Brom +4.5 46% · Sheffield United +3.5 41%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de West Brom + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Sheffield United → prob. 27%, cuota justa 3.65 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de West Brom + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Sheffield United + Menos de 2.5 goles + Menos de 11.5 faltas de West Brom → prob. 11%, cuota justa 8.79  
-🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.95 (producto de piernas) · prob. 27% · ventaja -19%  
-🎯 No simulada (con cuota: Menos de 8.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 2.32 (producto de piernas) · prob. 45% · ventaja +4%  
+Actualizado 18/12/2026 21:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Vancouver Whitecaps vs New England Revolution — 19/12 · 03:00
 
@@ -9818,6 +9629,7 @@ Faltas 11.5 - 12.2: total +22.5 57% · Charleroi +11.5 47% · Genk +11.5 55%
 Tiros a puerta 5.2 - 4.1: total +9.5 45% · Charleroi +5.5 41% · Genk +4.5 39%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk → prob. 28%, cuota justa 3.60 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk + Más de 22.5 faltas + Más de 2.5 goles → prob. 7%, cuota justa 13.36  
+🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk): cuota Unibet aprox. 2.97 (producto de piernas) · prob. 40% · ventaja +19% → 1 u en la banca de simulación  
 
 ## Lommel SK vs RAAL La Louviere — 19/12 · 20:45
 
@@ -9843,6 +9655,7 @@ Faltas 10.5 - 11.8: total +22.5 47% · Lommel SK +11.5 36% · RAAL La Louviere +
 Tiros a puerta 4.9 - 3.6: total +9.5 35% · Lommel SK +5.5 37% · RAAL La Louviere +4.5 31%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK → prob. 36%, cuota justa 2.81 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK + Menos de 2.5 goles + Menos de 10.5 córners → prob. 13%, cuota justa 7.44  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 2.5 goles): cuota Unibet aprox. 3.08 (producto de piernas) · prob. 47% · ventaja +43% → 1 u en la banca de simulación  
 
 ## Roma vs Juventus — 19/12 · 20:45
 
@@ -9868,6 +9681,475 @@ Faltas 10.0 - 11.6: total +22.5 41% · Roma +11.5 31% · Juventus +11.5 49%
 Tiros a puerta 5.1 - 3.6: total +9.5 38% · Roma +5.5 41% · Juventus +4.5 30%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus → prob. 33%, cuota justa 3.02 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus + Menos de 4.5 córners de Juventus → prob. 22%, cuota justa 4.59  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Juventus + Menos de 4.5 córners de Juventus): cuota Unibet aprox. 2.60 (producto de piernas) · prob. 47% · ventaja +22% → 1 u en la banca de simulación  
+
+## Charleroi vs Genk — 19/12 · 20:45
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 9.5 córners** @ **2.08** (Unibet) · prob 48% vs casas 44% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.55 - 1.41)  
+1 43% · X 28% · 2 29%  
+1X 71% · X2 57% · 12 72%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 60%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Charleroi ✅✅➖➖❌ | Genk ❌❌✅➖❌  
+• H2H: 42 desde 2005: 15V-11E-16D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Charleroi: sin bajas; Genk: sin bajas  
+• Favorito de las casas: Charleroi @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.4: total +10.5 36% · Charleroi +5.5 41% · Genk +4.5 43%  
+Tarjetas 2.0 - 1.9: total +4.5 35% · Charleroi +2.5 33% · Genk +2.5 29%  
+Faltas 11.5 - 12.2: total +22.5 57% · Charleroi +11.5 47% · Genk +11.5 55%  
+Tiros a puerta 5.2 - 4.1: total +9.5 45% · Charleroi +5.5 41% · Genk +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk → prob. 28%, cuota justa 3.60 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk + Más de 22.5 faltas + Más de 2.5 goles → prob. 7%, cuota justa 13.36  
+🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk): cuota Unibet aprox. 2.97 (producto de piernas) · prob. 40% · ventaja +19% → 1 u en la banca de simulación  
+
+## Charleroi vs Genk — 19/12 · 20:45
+
+👀 candidata · 🇧🇪 Pro League · **Más de 8.5 córners** @ **1.38** (Unibet) · prob 63% vs casas 66% · ventaja -13%
+
+- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.55 - 1.41)  
+1 43% · X 28% · 2 29%  
+1X 71% · X2 57% · 12 72%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 60%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Charleroi ✅✅➖➖❌ | Genk ❌❌✅➖❌  
+• H2H: 42 desde 2005: 15V-11E-16D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Charleroi: sin bajas; Genk: sin bajas  
+• Favorito de las casas: Charleroi @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.4: total +10.5 36% · Charleroi +5.5 41% · Genk +4.5 43%  
+Tarjetas 2.0 - 1.9: total +4.5 35% · Charleroi +2.5 33% · Genk +2.5 29%  
+Faltas 11.5 - 12.2: total +22.5 57% · Charleroi +11.5 47% · Genk +11.5 55%  
+Tiros a puerta 5.2 - 4.1: total +9.5 45% · Charleroi +5.5 41% · Genk +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk → prob. 28%, cuota justa 3.60 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk + Más de 22.5 faltas + Más de 2.5 goles → prob. 7%, cuota justa 13.36  
+🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk): cuota Unibet aprox. 2.97 (producto de piernas) · prob. 40% · ventaja +19% → 1 u en la banca de simulación  
+
+## Charleroi vs Genk — 19/12 · 20:45
+
+👀 candidata · 🇧🇪 Pro League · **Más de 4.5 córners de Charleroi** @ **1.56** (Unibet) · prob 57% vs casas 59% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.55 - 1.41)  
+1 43% · X 28% · 2 29%  
+1X 71% · X2 57% · 12 72%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 60%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Charleroi ✅✅➖➖❌ | Genk ❌❌✅➖❌  
+• H2H: 42 desde 2005: 15V-11E-16D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Charleroi: sin bajas; Genk: sin bajas  
+• Favorito de las casas: Charleroi @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.4: total +10.5 36% · Charleroi +5.5 41% · Genk +4.5 43%  
+Tarjetas 2.0 - 1.9: total +4.5 35% · Charleroi +2.5 33% · Genk +2.5 29%  
+Faltas 11.5 - 12.2: total +22.5 57% · Charleroi +11.5 47% · Genk +11.5 55%  
+Tiros a puerta 5.2 - 4.1: total +9.5 45% · Charleroi +5.5 41% · Genk +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk → prob. 28%, cuota justa 3.60 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk + Más de 22.5 faltas + Más de 2.5 goles → prob. 7%, cuota justa 13.36  
+🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk): cuota Unibet aprox. 2.97 (producto de piernas) · prob. 40% · ventaja +19% → 1 u en la banca de simulación  
+
+## Charleroi vs Genk — 19/12 · 20:45
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 6.5 córners de Charleroi** @ **1.41** (Unibet) · prob 68% vs casas 65% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.55 - 1.41)  
+1 43% · X 28% · 2 29%  
+1X 71% · X2 57% · 12 72%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 60%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Charleroi ✅✅➖➖❌ | Genk ❌❌✅➖❌  
+• H2H: 42 desde 2005: 15V-11E-16D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Charleroi: sin bajas; Genk: sin bajas  
+• Favorito de las casas: Charleroi @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.4: total +10.5 36% · Charleroi +5.5 41% · Genk +4.5 43%  
+Tarjetas 2.0 - 1.9: total +4.5 35% · Charleroi +2.5 33% · Genk +2.5 29%  
+Faltas 11.5 - 12.2: total +22.5 57% · Charleroi +11.5 47% · Genk +11.5 55%  
+Tiros a puerta 5.2 - 4.1: total +9.5 45% · Charleroi +5.5 41% · Genk +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk → prob. 28%, cuota justa 3.60 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk + Más de 22.5 faltas + Más de 2.5 goles → prob. 7%, cuota justa 13.36  
+🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk): cuota Unibet aprox. 2.97 (producto de piernas) · prob. 40% · ventaja +19% → 1 u en la banca de simulación  
+
+## Charleroi vs Genk — 19/12 · 20:45
+
+👀 candidata · 🇧🇪 Pro League · **Más de 3.5 córners de Genk** @ **1.46** (Unibet) · prob 61% vs casas 63% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.55 - 1.41)  
+1 43% · X 28% · 2 29%  
+1X 71% · X2 57% · 12 72%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 60%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Charleroi ✅✅➖➖❌ | Genk ❌❌✅➖❌  
+• H2H: 42 desde 2005: 15V-11E-16D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Charleroi: sin bajas; Genk: sin bajas  
+• Favorito de las casas: Charleroi @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.4: total +10.5 36% · Charleroi +5.5 41% · Genk +4.5 43%  
+Tarjetas 2.0 - 1.9: total +4.5 35% · Charleroi +2.5 33% · Genk +2.5 29%  
+Faltas 11.5 - 12.2: total +22.5 57% · Charleroi +11.5 47% · Genk +11.5 55%  
+Tiros a puerta 5.2 - 4.1: total +9.5 45% · Charleroi +5.5 41% · Genk +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk → prob. 28%, cuota justa 3.60 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk + Más de 22.5 faltas + Más de 2.5 goles → prob. 7%, cuota justa 13.36  
+🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk): cuota Unibet aprox. 2.97 (producto de piernas) · prob. 40% · ventaja +19% → 1 u en la banca de simulación  
+
+## Charleroi vs Genk — 19/12 · 20:45
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 4.5 córners de Genk** @ **1.79** (Unibet) · prob 54% vs casas 51% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.55 - 1.41)  
+1 43% · X 28% · 2 29%  
+1X 71% · X2 57% · 12 72%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 60%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Charleroi ✅✅➖➖❌ | Genk ❌❌✅➖❌  
+• H2H: 42 desde 2005: 15V-11E-16D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Charleroi: sin bajas; Genk: sin bajas  
+• Favorito de las casas: Charleroi @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.4: total +10.5 36% · Charleroi +5.5 41% · Genk +4.5 43%  
+Tarjetas 2.0 - 1.9: total +4.5 35% · Charleroi +2.5 33% · Genk +2.5 29%  
+Faltas 11.5 - 12.2: total +22.5 57% · Charleroi +11.5 47% · Genk +11.5 55%  
+Tiros a puerta 5.2 - 4.1: total +9.5 45% · Charleroi +5.5 41% · Genk +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk → prob. 28%, cuota justa 3.60 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk + Más de 22.5 faltas + Más de 2.5 goles → prob. 7%, cuota justa 13.36  
+🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk): cuota Unibet aprox. 2.97 (producto de piernas) · prob. 40% · ventaja +19% → 1 u en la banca de simulación  
+
+## Lommel SK vs RAAL La Louviere — 19/12 · 20:45
+
+👀 candidata · 🇧🇪 Pro League · **Más de 3.5 córners de RAAL La Louviere** @ **1.46** (Unibet) · prob 61% vs casas 63% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 0.77)  
+1 50% · X 28% · 2 22%  
+1X 78% · X2 50% · 12 72%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 42%  
+Marcadores: 1-0 15% · 1-1 12% · 2-0 12% · 0-0 11%  
+🔎 **Claves**  
+• Forma: Lommel SK ✅➖❌❌➖ | RAAL La Louviere ❌❌❌✅➖  
+• H2H: sin precedentes  
+• Bajas: Lommel SK: sin bajas; RAAL La Louviere: sin bajas  
+• Favorito de las casas: Lommel SK @ 2.38  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.4: total +10.5 42% · Lommel SK +5.5 47% · RAAL La Louviere +4.5 43%  
+Tarjetas 1.7 - 2.3: total +4.5 36% · Lommel SK +2.5 24% · RAAL La Louviere +2.5 39%  
+Faltas 10.5 - 11.8: total +22.5 47% · Lommel SK +11.5 36% · RAAL La Louviere +11.5 51%  
+Tiros a puerta 4.9 - 3.6: total +9.5 35% · Lommel SK +5.5 37% · RAAL La Louviere +4.5 31%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK → prob. 36%, cuota justa 2.81 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK + Menos de 2.5 goles + Menos de 10.5 córners → prob. 13%, cuota justa 7.44  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 2.5 goles): cuota Unibet aprox. 3.08 (producto de piernas) · prob. 47% · ventaja +43% → 1 u en la banca de simulación  
+
+## Lommel SK vs RAAL La Louviere — 19/12 · 20:45
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 4.5 córners de RAAL La Louviere** @ **1.78** (Unibet) · prob 54% vs casas 52% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 0.77)  
+1 50% · X 28% · 2 22%  
+1X 78% · X2 50% · 12 72%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 42%  
+Marcadores: 1-0 15% · 1-1 12% · 2-0 12% · 0-0 11%  
+🔎 **Claves**  
+• Forma: Lommel SK ✅➖❌❌➖ | RAAL La Louviere ❌❌❌✅➖  
+• H2H: sin precedentes  
+• Bajas: Lommel SK: sin bajas; RAAL La Louviere: sin bajas  
+• Favorito de las casas: Lommel SK @ 2.38  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.4: total +10.5 42% · Lommel SK +5.5 47% · RAAL La Louviere +4.5 43%  
+Tarjetas 1.7 - 2.3: total +4.5 36% · Lommel SK +2.5 24% · RAAL La Louviere +2.5 39%  
+Faltas 10.5 - 11.8: total +22.5 47% · Lommel SK +11.5 36% · RAAL La Louviere +11.5 51%  
+Tiros a puerta 4.9 - 3.6: total +9.5 35% · Lommel SK +5.5 37% · RAAL La Louviere +4.5 31%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK → prob. 36%, cuota justa 2.81 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK + Menos de 2.5 goles + Menos de 10.5 córners → prob. 13%, cuota justa 7.44  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 2.5 goles): cuota Unibet aprox. 3.08 (producto de piernas) · prob. 47% · ventaja +43% → 1 u en la banca de simulación  
+
+## Lommel SK vs RAAL La Louviere — 19/12 · 20:45
+
+👀 candidata · 🇧🇪 Pro League · **Más de 5.5 córners de Lommel SK** @ **2.23** (Unibet) · prob 44% vs casas 41% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 0.77)  
+1 50% · X 28% · 2 22%  
+1X 78% · X2 50% · 12 72%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 42%  
+Marcadores: 1-0 15% · 1-1 12% · 2-0 12% · 0-0 11%  
+🔎 **Claves**  
+• Forma: Lommel SK ✅➖❌❌➖ | RAAL La Louviere ❌❌❌✅➖  
+• H2H: sin precedentes  
+• Bajas: Lommel SK: sin bajas; RAAL La Louviere: sin bajas  
+• Favorito de las casas: Lommel SK @ 2.38  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.4: total +10.5 42% · Lommel SK +5.5 47% · RAAL La Louviere +4.5 43%  
+Tarjetas 1.7 - 2.3: total +4.5 36% · Lommel SK +2.5 24% · RAAL La Louviere +2.5 39%  
+Faltas 10.5 - 11.8: total +22.5 47% · Lommel SK +11.5 36% · RAAL La Louviere +11.5 51%  
+Tiros a puerta 4.9 - 3.6: total +9.5 35% · Lommel SK +5.5 37% · RAAL La Louviere +4.5 31%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK → prob. 36%, cuota justa 2.81 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK + Menos de 2.5 goles + Menos de 10.5 córners → prob. 13%, cuota justa 7.44  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 2.5 goles): cuota Unibet aprox. 3.08 (producto de piernas) · prob. 47% · ventaja +43% → 1 u en la banca de simulación  
+
+## Lommel SK vs RAAL La Louviere — 19/12 · 20:45
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 6.5 córners de Lommel SK** @ **1.32** (Unibet) · prob 68% vs casas 69% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 0.77)  
+1 50% · X 28% · 2 22%  
+1X 78% · X2 50% · 12 72%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 42%  
+Marcadores: 1-0 15% · 1-1 12% · 2-0 12% · 0-0 11%  
+🔎 **Claves**  
+• Forma: Lommel SK ✅➖❌❌➖ | RAAL La Louviere ❌❌❌✅➖  
+• H2H: sin precedentes  
+• Bajas: Lommel SK: sin bajas; RAAL La Louviere: sin bajas  
+• Favorito de las casas: Lommel SK @ 2.38  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.4: total +10.5 42% · Lommel SK +5.5 47% · RAAL La Louviere +4.5 43%  
+Tarjetas 1.7 - 2.3: total +4.5 36% · Lommel SK +2.5 24% · RAAL La Louviere +2.5 39%  
+Faltas 10.5 - 11.8: total +22.5 47% · Lommel SK +11.5 36% · RAAL La Louviere +11.5 51%  
+Tiros a puerta 4.9 - 3.6: total +9.5 35% · Lommel SK +5.5 37% · RAAL La Louviere +4.5 31%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK → prob. 36%, cuota justa 2.81 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK + Menos de 2.5 goles + Menos de 10.5 córners → prob. 13%, cuota justa 7.44  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 2.5 goles): cuota Unibet aprox. 3.08 (producto de piernas) · prob. 47% · ventaja +43% → 1 u en la banca de simulación  
+
+## Lommel SK vs RAAL La Louviere — 19/12 · 20:45
+
+👀 candidata · 🇧🇪 Pro League · **Más de 7.5 córners** @ **1.27** (Unibet) · prob 74% vs casas 72% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 0.77)  
+1 50% · X 28% · 2 22%  
+1X 78% · X2 50% · 12 72%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 42%  
+Marcadores: 1-0 15% · 1-1 12% · 2-0 12% · 0-0 11%  
+🔎 **Claves**  
+• Forma: Lommel SK ✅➖❌❌➖ | RAAL La Louviere ❌❌❌✅➖  
+• H2H: sin precedentes  
+• Bajas: Lommel SK: sin bajas; RAAL La Louviere: sin bajas  
+• Favorito de las casas: Lommel SK @ 2.38  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.4: total +10.5 42% · Lommel SK +5.5 47% · RAAL La Louviere +4.5 43%  
+Tarjetas 1.7 - 2.3: total +4.5 36% · Lommel SK +2.5 24% · RAAL La Louviere +2.5 39%  
+Faltas 10.5 - 11.8: total +22.5 47% · Lommel SK +11.5 36% · RAAL La Louviere +11.5 51%  
+Tiros a puerta 4.9 - 3.6: total +9.5 35% · Lommel SK +5.5 37% · RAAL La Louviere +4.5 31%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK → prob. 36%, cuota justa 2.81 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK + Menos de 2.5 goles + Menos de 10.5 córners → prob. 13%, cuota justa 7.44  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 2.5 goles): cuota Unibet aprox. 3.08 (producto de piernas) · prob. 47% · ventaja +43% → 1 u en la banca de simulación  
+
+## Lommel SK vs RAAL La Louviere — 19/12 · 20:45
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 12.5 córners** @ **1.21** (Unibet) · prob 77% vs casas 76% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.51 - 0.77)  
+1 50% · X 28% · 2 22%  
+1X 78% · X2 50% · 12 72%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 42%  
+Marcadores: 1-0 15% · 1-1 12% · 2-0 12% · 0-0 11%  
+🔎 **Claves**  
+• Forma: Lommel SK ✅➖❌❌➖ | RAAL La Louviere ❌❌❌✅➖  
+• H2H: sin precedentes  
+• Bajas: Lommel SK: sin bajas; RAAL La Louviere: sin bajas  
+• Favorito de las casas: Lommel SK @ 2.38  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.4: total +10.5 42% · Lommel SK +5.5 47% · RAAL La Louviere +4.5 43%  
+Tarjetas 1.7 - 2.3: total +4.5 36% · Lommel SK +2.5 24% · RAAL La Louviere +2.5 39%  
+Faltas 10.5 - 11.8: total +22.5 47% · Lommel SK +11.5 36% · RAAL La Louviere +11.5 51%  
+Tiros a puerta 4.9 - 3.6: total +9.5 35% · Lommel SK +5.5 37% · RAAL La Louviere +4.5 31%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK → prob. 36%, cuota justa 2.81 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK + Menos de 2.5 goles + Menos de 10.5 córners → prob. 13%, cuota justa 7.44  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 2.5 goles): cuota Unibet aprox. 3.08 (producto de piernas) · prob. 47% · ventaja +43% → 1 u en la banca de simulación  
+
+## Roma vs Juventus — 19/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Más de 1.5 córners de Juventus** @ **1.05** (Unibet) · prob 87% vs casas 86% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.65 - 0.91)  
+1 52% · X 27% · 2 21%  
+1X 79% · X2 48% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 49%  
+Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Roma ✅✅✅❌❌ | Juventus ➖✅❌✅❌  
+• H2H: 40 desde 2005: 7V-12E-21D · 2.6 goles/partido · +2.5 en 42%  
+• Bajas: Roma: 5 fuera, 4 duda (Wesley, Wesley, Gianluca Mancini); Juventus: 5 fuera, 1 duda (Gleison Bremer, Randal Kolo Muani, Juan Cabal)  
+• Favorito de las casas: Roma @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 4.0: total +9.5 54% · Roma +5.5 52% · Juventus +4.5 37%  
+Tarjetas 1.7 - 2.0: total +3.5 49% · Roma +1.5 50% · Juventus +2.5 31%  
+Faltas 10.0 - 11.6: total +22.5 41% · Roma +11.5 31% · Juventus +11.5 49%  
+Tiros a puerta 5.1 - 3.6: total +9.5 38% · Roma +5.5 41% · Juventus +4.5 30%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus → prob. 33%, cuota justa 3.02 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus + Menos de 4.5 córners de Juventus → prob. 22%, cuota justa 4.59  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Juventus + Menos de 4.5 córners de Juventus): cuota Unibet aprox. 2.60 (producto de piernas) · prob. 47% · ventaja +22% → 1 u en la banca de simulación  
+
+## Roma vs Juventus — 19/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 3.5 córners de Juventus** @ **2.35** (Unibet) · prob 43% vs casas 39% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.65 - 0.91)  
+1 52% · X 27% · 2 21%  
+1X 79% · X2 48% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 49%  
+Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Roma ✅✅✅❌❌ | Juventus ➖✅❌✅❌  
+• H2H: 40 desde 2005: 7V-12E-21D · 2.6 goles/partido · +2.5 en 42%  
+• Bajas: Roma: 5 fuera, 4 duda (Wesley, Wesley, Gianluca Mancini); Juventus: 5 fuera, 1 duda (Gleison Bremer, Randal Kolo Muani, Juan Cabal)  
+• Favorito de las casas: Roma @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 4.0: total +9.5 54% · Roma +5.5 52% · Juventus +4.5 37%  
+Tarjetas 1.7 - 2.0: total +3.5 49% · Roma +1.5 50% · Juventus +2.5 31%  
+Faltas 10.0 - 11.6: total +22.5 41% · Roma +11.5 31% · Juventus +11.5 49%  
+Tiros a puerta 5.1 - 3.6: total +9.5 38% · Roma +5.5 41% · Juventus +4.5 30%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus → prob. 33%, cuota justa 3.02 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus + Menos de 4.5 córners de Juventus → prob. 22%, cuota justa 4.59  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Juventus + Menos de 4.5 córners de Juventus): cuota Unibet aprox. 2.60 (producto de piernas) · prob. 47% · ventaja +22% → 1 u en la banca de simulación  
+
+## Roma vs Juventus — 19/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners de Roma** @ **2.55** (Unibet) · prob 38% vs casas 36% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.65 - 0.91)  
+1 52% · X 27% · 2 21%  
+1X 79% · X2 48% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 49%  
+Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Roma ✅✅✅❌❌ | Juventus ➖✅❌✅❌  
+• H2H: 40 desde 2005: 7V-12E-21D · 2.6 goles/partido · +2.5 en 42%  
+• Bajas: Roma: 5 fuera, 4 duda (Wesley, Wesley, Gianluca Mancini); Juventus: 5 fuera, 1 duda (Gleison Bremer, Randal Kolo Muani, Juan Cabal)  
+• Favorito de las casas: Roma @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 4.0: total +9.5 54% · Roma +5.5 52% · Juventus +4.5 37%  
+Tarjetas 1.7 - 2.0: total +3.5 49% · Roma +1.5 50% · Juventus +2.5 31%  
+Faltas 10.0 - 11.6: total +22.5 41% · Roma +11.5 31% · Juventus +11.5 49%  
+Tiros a puerta 5.1 - 3.6: total +9.5 38% · Roma +5.5 41% · Juventus +4.5 30%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus → prob. 33%, cuota justa 3.02 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus + Menos de 4.5 córners de Juventus → prob. 22%, cuota justa 4.59  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Juventus + Menos de 4.5 córners de Juventus): cuota Unibet aprox. 2.60 (producto de piernas) · prob. 47% · ventaja +22% → 1 u en la banca de simulación  
+
+## Roma vs Juventus — 19/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 8.5 córners de Roma** @ **1.14** (Unibet) · prob 80% vs casas 80% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.65 - 0.91)  
+1 52% · X 27% · 2 21%  
+1X 79% · X2 48% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 49%  
+Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Roma ✅✅✅❌❌ | Juventus ➖✅❌✅❌  
+• H2H: 40 desde 2005: 7V-12E-21D · 2.6 goles/partido · +2.5 en 42%  
+• Bajas: Roma: 5 fuera, 4 duda (Wesley, Wesley, Gianluca Mancini); Juventus: 5 fuera, 1 duda (Gleison Bremer, Randal Kolo Muani, Juan Cabal)  
+• Favorito de las casas: Roma @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 4.0: total +9.5 54% · Roma +5.5 52% · Juventus +4.5 37%  
+Tarjetas 1.7 - 2.0: total +3.5 49% · Roma +1.5 50% · Juventus +2.5 31%  
+Faltas 10.0 - 11.6: total +22.5 41% · Roma +11.5 31% · Juventus +11.5 49%  
+Tiros a puerta 5.1 - 3.6: total +9.5 38% · Roma +5.5 41% · Juventus +4.5 30%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus → prob. 33%, cuota justa 3.02 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus + Menos de 4.5 córners de Juventus → prob. 22%, cuota justa 4.59  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Juventus + Menos de 4.5 córners de Juventus): cuota Unibet aprox. 2.60 (producto de piernas) · prob. 47% · ventaja +22% → 1 u en la banca de simulación  
+
+## Roma vs Juventus — 19/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners** @ **1.10** (Unibet) · prob 84% vs casas 83% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.65 - 0.91)  
+1 52% · X 27% · 2 21%  
+1X 79% · X2 48% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 49%  
+Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Roma ✅✅✅❌❌ | Juventus ➖✅❌✅❌  
+• H2H: 40 desde 2005: 7V-12E-21D · 2.6 goles/partido · +2.5 en 42%  
+• Bajas: Roma: 5 fuera, 4 duda (Wesley, Wesley, Gianluca Mancini); Juventus: 5 fuera, 1 duda (Gleison Bremer, Randal Kolo Muani, Juan Cabal)  
+• Favorito de las casas: Roma @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 4.0: total +9.5 54% · Roma +5.5 52% · Juventus +4.5 37%  
+Tarjetas 1.7 - 2.0: total +3.5 49% · Roma +1.5 50% · Juventus +2.5 31%  
+Faltas 10.0 - 11.6: total +22.5 41% · Roma +11.5 31% · Juventus +11.5 49%  
+Tiros a puerta 5.1 - 3.6: total +9.5 38% · Roma +5.5 41% · Juventus +4.5 30%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus → prob. 33%, cuota justa 3.02 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus + Menos de 4.5 córners de Juventus → prob. 22%, cuota justa 4.59  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Juventus + Menos de 4.5 córners de Juventus): cuota Unibet aprox. 2.60 (producto de piernas) · prob. 47% · ventaja +22% → 1 u en la banca de simulación  
+
+## Roma vs Juventus — 19/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 14.5 córners** @ **1.09** (Unibet) · prob 87% vs casas 85% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.65 - 0.91)  
+1 52% · X 27% · 2 21%  
+1X 79% · X2 48% · 12 73%  
++1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 49%  
+Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Roma ✅✅✅❌❌ | Juventus ➖✅❌✅❌  
+• H2H: 40 desde 2005: 7V-12E-21D · 2.6 goles/partido · +2.5 en 42%  
+• Bajas: Roma: 5 fuera, 4 duda (Wesley, Wesley, Gianluca Mancini); Juventus: 5 fuera, 1 duda (Gleison Bremer, Randal Kolo Muani, Juan Cabal)  
+• Favorito de las casas: Roma @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 4.0: total +9.5 54% · Roma +5.5 52% · Juventus +4.5 37%  
+Tarjetas 1.7 - 2.0: total +3.5 49% · Roma +1.5 50% · Juventus +2.5 31%  
+Faltas 10.0 - 11.6: total +22.5 41% · Roma +11.5 31% · Juventus +11.5 49%  
+Tiros a puerta 5.1 - 3.6: total +9.5 38% · Roma +5.5 41% · Juventus +4.5 30%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus → prob. 33%, cuota justa 3.02 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus + Menos de 4.5 córners de Juventus → prob. 22%, cuota justa 4.59  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Juventus + Menos de 4.5 córners de Juventus): cuota Unibet aprox. 2.60 (producto de piernas) · prob. 47% · ventaja +22% → 1 u en la banca de simulación  
 
 ## Utrecht vs Heerenveen — 19/12 · 21:00
 
@@ -9893,6 +10175,7 @@ Faltas 13.3 - 10.2: total +21.5 64% · Utrecht +10.5 76% · Heerenveen +11.5 34%
 Tiros a puerta 5.4 - 5.3: total +10.5 50% · Utrecht +5.5 44% · Heerenveen +5.5 44%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Heerenveen + Más de 10.5 faltas de Utrecht → prob. 60%, cuota justa 1.68 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Heerenveen + Más de 10.5 faltas de Utrecht + Más de 2.5 goles + Menos de 5.5 córners de Utrecht + Menos de 5.5 tiros a puerta de Heerenveen → prob. 9%, cuota justa 10.76  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Utrecht + Menos de 5.5 tiros a puerta de Heerenveen): cuota Unibet aprox. 2.79 (producto de piernas) · prob. 30% · ventaja -15%  
 
 ## Barcelona vs Sociedad — 19/12 · 21:00
 
@@ -9918,6 +10201,7 @@ Faltas 9.0 - 10.8: total +25.5 12% · Barcelona +12.5 13% · Sociedad +12.5 29%
 Tiros a puerta 9.0 - 2.9: total +9.5 73% · Barcelona +5.5 85% · Sociedad +4.5 18%  
 🧩 Crear apuesta: Menos de 25.5 faltas + Más de 5.5 tiros a puerta de Barcelona + Menos de 2.5 tarjetas de Barcelona → prob. 60%, cuota justa 1.67 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 25.5 faltas + Más de 5.5 tiros a puerta de Barcelona + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 córners de Sociedad + Más de 2.5 goles → prob. 32%, cuota justa 3.14  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 córners de Sociedad): cuota Unibet aprox. 1.38 (producto de piernas) · prob. 56% · ventaja -22%  
 
 ## Almeria vs Valladolid — 19/12 · 21:00
 
@@ -9943,6 +10227,475 @@ Faltas 14.1 - 14.0: total +27.5 53% · Almeria +14.5 44% · Valladolid +13.5 53%
 Tiros a puerta 5.6 - 4.0: total +8.5 61% · Almeria +5.5 47% · Valladolid +4.5 37%  
 🧩 Crear apuesta: Menos de 6.5 tarjetas + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Valladolid → prob. 23%, cuota justa 4.30 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 6.5 tarjetas + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Valladolid + Menos de 5.5 córners de Almeria + Menos de 14.5 faltas de Almeria → prob. 8%, cuota justa 13.06  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Almeria): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 38% · ventaja -0%  
+
+## Utrecht vs Heerenveen — 19/12 · 21:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 4.5 córners de Utrecht** @ **1.62** (Unibet) · prob 57% vs casas 57% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.76 - 1.28)  
+1 32% · X 29% · 2 39%  
+1X 61% · X2 68% · 12 71%  
++1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 60%  
+Marcadores: 1-1 11% · 2-1 9% · 1-0 8% · 2-0 7%  
+🔎 **Claves**  
+• Forma: Utrecht ❌❌✅❌✅ | Heerenveen ✅✅✅✅✅  
+• H2H: 41 desde 2005: 19V-12E-10D · 3.0 goles/partido · +2.5 en 59%  
+• Bajas: Utrecht: 3 fuera, 0 duda (Victor Jensen, Noah Ohio, Miliano Jonathans); Heerenveen: 0 fuera, 2 duda  
+• Favorito de las casas: Heerenveen @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 4.8: total +10.5 44% · Utrecht +5.5 43% · Heerenveen +4.5 50%  
+Tarjetas 1.5 - 1.6: total +3.5 37% · Utrecht +1.5 45% · Heerenveen +2.5 20%  
+Faltas 13.3 - 10.2: total +21.5 64% · Utrecht +10.5 76% · Heerenveen +11.5 34%  
+Tiros a puerta 5.4 - 5.3: total +10.5 50% · Utrecht +5.5 44% · Heerenveen +5.5 44%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Heerenveen + Más de 10.5 faltas de Utrecht → prob. 60%, cuota justa 1.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Heerenveen + Más de 10.5 faltas de Utrecht + Más de 2.5 goles + Menos de 5.5 córners de Utrecht + Menos de 5.5 tiros a puerta de Heerenveen → prob. 9%, cuota justa 10.76  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Utrecht + Menos de 5.5 tiros a puerta de Heerenveen): cuota Unibet aprox. 2.79 (producto de piernas) · prob. 30% · ventaja -15%  
+
+## Utrecht vs Heerenveen — 19/12 · 21:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 7.5 córners de Utrecht** @ **1.19** (Unibet) · prob 78% vs casas 77% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.76 - 1.28)  
+1 32% · X 29% · 2 39%  
+1X 61% · X2 68% · 12 71%  
++1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 60%  
+Marcadores: 1-1 11% · 2-1 9% · 1-0 8% · 2-0 7%  
+🔎 **Claves**  
+• Forma: Utrecht ❌❌✅❌✅ | Heerenveen ✅✅✅✅✅  
+• H2H: 41 desde 2005: 19V-12E-10D · 3.0 goles/partido · +2.5 en 59%  
+• Bajas: Utrecht: 3 fuera, 0 duda (Victor Jensen, Noah Ohio, Miliano Jonathans); Heerenveen: 0 fuera, 2 duda  
+• Favorito de las casas: Heerenveen @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 4.8: total +10.5 44% · Utrecht +5.5 43% · Heerenveen +4.5 50%  
+Tarjetas 1.5 - 1.6: total +3.5 37% · Utrecht +1.5 45% · Heerenveen +2.5 20%  
+Faltas 13.3 - 10.2: total +21.5 64% · Utrecht +10.5 76% · Heerenveen +11.5 34%  
+Tiros a puerta 5.4 - 5.3: total +10.5 50% · Utrecht +5.5 44% · Heerenveen +5.5 44%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Heerenveen + Más de 10.5 faltas de Utrecht → prob. 60%, cuota justa 1.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Heerenveen + Más de 10.5 faltas de Utrecht + Más de 2.5 goles + Menos de 5.5 córners de Utrecht + Menos de 5.5 tiros a puerta de Heerenveen → prob. 9%, cuota justa 10.76  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Utrecht + Menos de 5.5 tiros a puerta de Heerenveen): cuota Unibet aprox. 2.79 (producto de piernas) · prob. 30% · ventaja -15%  
+
+## Utrecht vs Heerenveen — 19/12 · 21:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 2.5 córners de Heerenveen** @ **1.14** (Unibet) · prob 80% vs casas 80% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.76 - 1.28)  
+1 32% · X 29% · 2 39%  
+1X 61% · X2 68% · 12 71%  
++1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 60%  
+Marcadores: 1-1 11% · 2-1 9% · 1-0 8% · 2-0 7%  
+🔎 **Claves**  
+• Forma: Utrecht ❌❌✅❌✅ | Heerenveen ✅✅✅✅✅  
+• H2H: 41 desde 2005: 19V-12E-10D · 3.0 goles/partido · +2.5 en 59%  
+• Bajas: Utrecht: 3 fuera, 0 duda (Victor Jensen, Noah Ohio, Miliano Jonathans); Heerenveen: 0 fuera, 2 duda  
+• Favorito de las casas: Heerenveen @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 4.8: total +10.5 44% · Utrecht +5.5 43% · Heerenveen +4.5 50%  
+Tarjetas 1.5 - 1.6: total +3.5 37% · Utrecht +1.5 45% · Heerenveen +2.5 20%  
+Faltas 13.3 - 10.2: total +21.5 64% · Utrecht +10.5 76% · Heerenveen +11.5 34%  
+Tiros a puerta 5.4 - 5.3: total +10.5 50% · Utrecht +5.5 44% · Heerenveen +5.5 44%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Heerenveen + Más de 10.5 faltas de Utrecht → prob. 60%, cuota justa 1.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Heerenveen + Más de 10.5 faltas de Utrecht + Más de 2.5 goles + Menos de 5.5 córners de Utrecht + Menos de 5.5 tiros a puerta de Heerenveen → prob. 9%, cuota justa 10.76  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Utrecht + Menos de 5.5 tiros a puerta de Heerenveen): cuota Unibet aprox. 2.79 (producto de piernas) · prob. 30% · ventaja -15%  
+
+## Utrecht vs Heerenveen — 19/12 · 21:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 5.5 córners de Heerenveen** @ **1.53** (Unibet) · prob 62% vs casas 60% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.76 - 1.28)  
+1 32% · X 29% · 2 39%  
+1X 61% · X2 68% · 12 71%  
++1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 60%  
+Marcadores: 1-1 11% · 2-1 9% · 1-0 8% · 2-0 7%  
+🔎 **Claves**  
+• Forma: Utrecht ❌❌✅❌✅ | Heerenveen ✅✅✅✅✅  
+• H2H: 41 desde 2005: 19V-12E-10D · 3.0 goles/partido · +2.5 en 59%  
+• Bajas: Utrecht: 3 fuera, 0 duda (Victor Jensen, Noah Ohio, Miliano Jonathans); Heerenveen: 0 fuera, 2 duda  
+• Favorito de las casas: Heerenveen @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 4.8: total +10.5 44% · Utrecht +5.5 43% · Heerenveen +4.5 50%  
+Tarjetas 1.5 - 1.6: total +3.5 37% · Utrecht +1.5 45% · Heerenveen +2.5 20%  
+Faltas 13.3 - 10.2: total +21.5 64% · Utrecht +10.5 76% · Heerenveen +11.5 34%  
+Tiros a puerta 5.4 - 5.3: total +10.5 50% · Utrecht +5.5 44% · Heerenveen +5.5 44%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Heerenveen + Más de 10.5 faltas de Utrecht → prob. 60%, cuota justa 1.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Heerenveen + Más de 10.5 faltas de Utrecht + Más de 2.5 goles + Menos de 5.5 córners de Utrecht + Menos de 5.5 tiros a puerta de Heerenveen → prob. 9%, cuota justa 10.76  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Utrecht + Menos de 5.5 tiros a puerta de Heerenveen): cuota Unibet aprox. 2.79 (producto de piernas) · prob. 30% · ventaja -15%  
+
+## Utrecht vs Heerenveen — 19/12 · 21:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 7.5 córners** @ **1.19** (Unibet) · prob 78% vs casas 77% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.76 - 1.28)  
+1 32% · X 29% · 2 39%  
+1X 61% · X2 68% · 12 71%  
++1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 60%  
+Marcadores: 1-1 11% · 2-1 9% · 1-0 8% · 2-0 7%  
+🔎 **Claves**  
+• Forma: Utrecht ❌❌✅❌✅ | Heerenveen ✅✅✅✅✅  
+• H2H: 41 desde 2005: 19V-12E-10D · 3.0 goles/partido · +2.5 en 59%  
+• Bajas: Utrecht: 3 fuera, 0 duda (Victor Jensen, Noah Ohio, Miliano Jonathans); Heerenveen: 0 fuera, 2 duda  
+• Favorito de las casas: Heerenveen @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 4.8: total +10.5 44% · Utrecht +5.5 43% · Heerenveen +4.5 50%  
+Tarjetas 1.5 - 1.6: total +3.5 37% · Utrecht +1.5 45% · Heerenveen +2.5 20%  
+Faltas 13.3 - 10.2: total +21.5 64% · Utrecht +10.5 76% · Heerenveen +11.5 34%  
+Tiros a puerta 5.4 - 5.3: total +10.5 50% · Utrecht +5.5 44% · Heerenveen +5.5 44%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Heerenveen + Más de 10.5 faltas de Utrecht → prob. 60%, cuota justa 1.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Heerenveen + Más de 10.5 faltas de Utrecht + Más de 2.5 goles + Menos de 5.5 córners de Utrecht + Menos de 5.5 tiros a puerta de Heerenveen → prob. 9%, cuota justa 10.76  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Utrecht + Menos de 5.5 tiros a puerta de Heerenveen): cuota Unibet aprox. 2.79 (producto de piernas) · prob. 30% · ventaja -15%  
+
+## Utrecht vs Heerenveen — 19/12 · 21:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 12.5 córners** @ **1.28** (Unibet) · prob 74% vs casas 72% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.76 - 1.28)  
+1 32% · X 29% · 2 39%  
+1X 61% · X2 68% · 12 71%  
++1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 60%  
+Marcadores: 1-1 11% · 2-1 9% · 1-0 8% · 2-0 7%  
+🔎 **Claves**  
+• Forma: Utrecht ❌❌✅❌✅ | Heerenveen ✅✅✅✅✅  
+• H2H: 41 desde 2005: 19V-12E-10D · 3.0 goles/partido · +2.5 en 59%  
+• Bajas: Utrecht: 3 fuera, 0 duda (Victor Jensen, Noah Ohio, Miliano Jonathans); Heerenveen: 0 fuera, 2 duda  
+• Favorito de las casas: Heerenveen @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 4.8: total +10.5 44% · Utrecht +5.5 43% · Heerenveen +4.5 50%  
+Tarjetas 1.5 - 1.6: total +3.5 37% · Utrecht +1.5 45% · Heerenveen +2.5 20%  
+Faltas 13.3 - 10.2: total +21.5 64% · Utrecht +10.5 76% · Heerenveen +11.5 34%  
+Tiros a puerta 5.4 - 5.3: total +10.5 50% · Utrecht +5.5 44% · Heerenveen +5.5 44%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Heerenveen + Más de 10.5 faltas de Utrecht → prob. 60%, cuota justa 1.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Heerenveen + Más de 10.5 faltas de Utrecht + Más de 2.5 goles + Menos de 5.5 córners de Utrecht + Menos de 5.5 tiros a puerta de Heerenveen → prob. 9%, cuota justa 10.76  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Utrecht + Menos de 5.5 tiros a puerta de Heerenveen): cuota Unibet aprox. 2.79 (producto de piernas) · prob. 30% · ventaja -15%  
+
+## Barcelona vs Sociedad — 19/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 4.5 córners de Barcelona** @ **1.16** (Unibet) · prob 81% vs casas 80% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.55 - 0.94)  
+1 83% · X 12% · 2 5%  
+1X 95% · X2 17% · 12 88%  
++1.5 87% · +2.5 68% · +3.5 46% · Ambos marcan 56%  
+Marcadores: 2-0 10% · 2-1 9% · 3-0 8% · 3-1 8%  
+🔎 **Claves**  
+• Forma: Barcelona ✅✅✅✅✅ | Sociedad ❌❌❌❌✅  
+• H2H: 36 desde 2005: 25V-3E-8D · 3.2 goles/partido · +2.5 en 64%  
+• Bajas: Barcelona: 2 fuera, 4 duda (Lamine Yamal, Roony Bardghji); Sociedad: 2 fuera, 1 duda (Igor Zubeldia, Alvaro Odriozola)  
+• Favorito de las casas: Barcelona @ 1.14  
+📐 **Estadísticas esperadas**  
+Córners 7.9 - 3.4: total +10.5 57% · Barcelona +5.5 72% · Sociedad +4.5 27%  
+Tarjetas 1.7 - 2.6: total +4.5 41% · Barcelona +2.5 23% · Sociedad +2.5 47%  
+Faltas 9.0 - 10.8: total +25.5 12% · Barcelona +12.5 13% · Sociedad +12.5 29%  
+Tiros a puerta 9.0 - 2.9: total +9.5 73% · Barcelona +5.5 85% · Sociedad +4.5 18%  
+🧩 Crear apuesta: Menos de 25.5 faltas + Más de 5.5 tiros a puerta de Barcelona + Menos de 2.5 tarjetas de Barcelona → prob. 60%, cuota justa 1.67 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 25.5 faltas + Más de 5.5 tiros a puerta de Barcelona + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 córners de Sociedad + Más de 2.5 goles → prob. 32%, cuota justa 3.14  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 córners de Sociedad): cuota Unibet aprox. 1.38 (producto de piernas) · prob. 56% · ventaja -22%  
+
+## Barcelona vs Sociedad — 19/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 12.5 córners de Barcelona** @ **1.06** (Unibet) · prob 87% vs casas 86% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.55 - 0.94)  
+1 83% · X 12% · 2 5%  
+1X 95% · X2 17% · 12 88%  
++1.5 87% · +2.5 68% · +3.5 46% · Ambos marcan 56%  
+Marcadores: 2-0 10% · 2-1 9% · 3-0 8% · 3-1 8%  
+🔎 **Claves**  
+• Forma: Barcelona ✅✅✅✅✅ | Sociedad ❌❌❌❌✅  
+• H2H: 36 desde 2005: 25V-3E-8D · 3.2 goles/partido · +2.5 en 64%  
+• Bajas: Barcelona: 2 fuera, 4 duda (Lamine Yamal, Roony Bardghji); Sociedad: 2 fuera, 1 duda (Igor Zubeldia, Alvaro Odriozola)  
+• Favorito de las casas: Barcelona @ 1.14  
+📐 **Estadísticas esperadas**  
+Córners 7.9 - 3.4: total +10.5 57% · Barcelona +5.5 72% · Sociedad +4.5 27%  
+Tarjetas 1.7 - 2.6: total +4.5 41% · Barcelona +2.5 23% · Sociedad +2.5 47%  
+Faltas 9.0 - 10.8: total +25.5 12% · Barcelona +12.5 13% · Sociedad +12.5 29%  
+Tiros a puerta 9.0 - 2.9: total +9.5 73% · Barcelona +5.5 85% · Sociedad +4.5 18%  
+🧩 Crear apuesta: Menos de 25.5 faltas + Más de 5.5 tiros a puerta de Barcelona + Menos de 2.5 tarjetas de Barcelona → prob. 60%, cuota justa 1.67 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 25.5 faltas + Más de 5.5 tiros a puerta de Barcelona + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 córners de Sociedad + Más de 2.5 goles → prob. 32%, cuota justa 3.14  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 córners de Sociedad): cuota Unibet aprox. 1.38 (producto de piernas) · prob. 56% · ventaja -22%  
+
+## Barcelona vs Sociedad — 19/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 11.5 córners** @ **2.23** (Unibet) · prob 44% vs casas 41% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.55 - 0.94)  
+1 83% · X 12% · 2 5%  
+1X 95% · X2 17% · 12 88%  
++1.5 87% · +2.5 68% · +3.5 46% · Ambos marcan 56%  
+Marcadores: 2-0 10% · 2-1 9% · 3-0 8% · 3-1 8%  
+🔎 **Claves**  
+• Forma: Barcelona ✅✅✅✅✅ | Sociedad ❌❌❌❌✅  
+• H2H: 36 desde 2005: 25V-3E-8D · 3.2 goles/partido · +2.5 en 64%  
+• Bajas: Barcelona: 2 fuera, 4 duda (Lamine Yamal, Roony Bardghji); Sociedad: 2 fuera, 1 duda (Igor Zubeldia, Alvaro Odriozola)  
+• Favorito de las casas: Barcelona @ 1.14  
+📐 **Estadísticas esperadas**  
+Córners 7.9 - 3.4: total +10.5 57% · Barcelona +5.5 72% · Sociedad +4.5 27%  
+Tarjetas 1.7 - 2.6: total +4.5 41% · Barcelona +2.5 23% · Sociedad +2.5 47%  
+Faltas 9.0 - 10.8: total +25.5 12% · Barcelona +12.5 13% · Sociedad +12.5 29%  
+Tiros a puerta 9.0 - 2.9: total +9.5 73% · Barcelona +5.5 85% · Sociedad +4.5 18%  
+🧩 Crear apuesta: Menos de 25.5 faltas + Más de 5.5 tiros a puerta de Barcelona + Menos de 2.5 tarjetas de Barcelona → prob. 60%, cuota justa 1.67 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 25.5 faltas + Más de 5.5 tiros a puerta de Barcelona + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 córners de Sociedad + Más de 2.5 goles → prob. 32%, cuota justa 3.14  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 córners de Sociedad): cuota Unibet aprox. 1.38 (producto de piernas) · prob. 56% · ventaja -22%  
+
+## Barcelona vs Sociedad — 19/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 14.5 córners** @ **1.13** (Unibet) · prob 81% vs casas 81% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.55 - 0.94)  
+1 83% · X 12% · 2 5%  
+1X 95% · X2 17% · 12 88%  
++1.5 87% · +2.5 68% · +3.5 46% · Ambos marcan 56%  
+Marcadores: 2-0 10% · 2-1 9% · 3-0 8% · 3-1 8%  
+🔎 **Claves**  
+• Forma: Barcelona ✅✅✅✅✅ | Sociedad ❌❌❌❌✅  
+• H2H: 36 desde 2005: 25V-3E-8D · 3.2 goles/partido · +2.5 en 64%  
+• Bajas: Barcelona: 2 fuera, 4 duda (Lamine Yamal, Roony Bardghji); Sociedad: 2 fuera, 1 duda (Igor Zubeldia, Alvaro Odriozola)  
+• Favorito de las casas: Barcelona @ 1.14  
+📐 **Estadísticas esperadas**  
+Córners 7.9 - 3.4: total +10.5 57% · Barcelona +5.5 72% · Sociedad +4.5 27%  
+Tarjetas 1.7 - 2.6: total +4.5 41% · Barcelona +2.5 23% · Sociedad +2.5 47%  
+Faltas 9.0 - 10.8: total +25.5 12% · Barcelona +12.5 13% · Sociedad +12.5 29%  
+Tiros a puerta 9.0 - 2.9: total +9.5 73% · Barcelona +5.5 85% · Sociedad +4.5 18%  
+🧩 Crear apuesta: Menos de 25.5 faltas + Más de 5.5 tiros a puerta de Barcelona + Menos de 2.5 tarjetas de Barcelona → prob. 60%, cuota justa 1.67 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 25.5 faltas + Más de 5.5 tiros a puerta de Barcelona + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 córners de Sociedad + Más de 2.5 goles → prob. 32%, cuota justa 3.14  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 córners de Sociedad): cuota Unibet aprox. 1.38 (producto de piernas) · prob. 56% · ventaja -22%  
+
+## Barcelona vs Sociedad — 19/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 3.5 córners de Sociedad** @ **2.45** (Unibet) · prob 40% vs casas 38% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.55 - 0.94)  
+1 83% · X 12% · 2 5%  
+1X 95% · X2 17% · 12 88%  
++1.5 87% · +2.5 68% · +3.5 46% · Ambos marcan 56%  
+Marcadores: 2-0 10% · 2-1 9% · 3-0 8% · 3-1 8%  
+🔎 **Claves**  
+• Forma: Barcelona ✅✅✅✅✅ | Sociedad ❌❌❌❌✅  
+• H2H: 36 desde 2005: 25V-3E-8D · 3.2 goles/partido · +2.5 en 64%  
+• Bajas: Barcelona: 2 fuera, 4 duda (Lamine Yamal, Roony Bardghji); Sociedad: 2 fuera, 1 duda (Igor Zubeldia, Alvaro Odriozola)  
+• Favorito de las casas: Barcelona @ 1.14  
+📐 **Estadísticas esperadas**  
+Córners 7.9 - 3.4: total +10.5 57% · Barcelona +5.5 72% · Sociedad +4.5 27%  
+Tarjetas 1.7 - 2.6: total +4.5 41% · Barcelona +2.5 23% · Sociedad +2.5 47%  
+Faltas 9.0 - 10.8: total +25.5 12% · Barcelona +12.5 13% · Sociedad +12.5 29%  
+Tiros a puerta 9.0 - 2.9: total +9.5 73% · Barcelona +5.5 85% · Sociedad +4.5 18%  
+🧩 Crear apuesta: Menos de 25.5 faltas + Más de 5.5 tiros a puerta de Barcelona + Menos de 2.5 tarjetas de Barcelona → prob. 60%, cuota justa 1.67 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 25.5 faltas + Más de 5.5 tiros a puerta de Barcelona + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 córners de Sociedad + Más de 2.5 goles → prob. 32%, cuota justa 3.14  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 córners de Sociedad): cuota Unibet aprox. 1.38 (producto de piernas) · prob. 56% · ventaja -22%  
+
+## Barcelona vs Sociedad — 19/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 5.5 córners de Sociedad** @ **1.07** (Unibet) · prob 85% vs casas 85% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.55 - 0.94)  
+1 83% · X 12% · 2 5%  
+1X 95% · X2 17% · 12 88%  
++1.5 87% · +2.5 68% · +3.5 46% · Ambos marcan 56%  
+Marcadores: 2-0 10% · 2-1 9% · 3-0 8% · 3-1 8%  
+🔎 **Claves**  
+• Forma: Barcelona ✅✅✅✅✅ | Sociedad ❌❌❌❌✅  
+• H2H: 36 desde 2005: 25V-3E-8D · 3.2 goles/partido · +2.5 en 64%  
+• Bajas: Barcelona: 2 fuera, 4 duda (Lamine Yamal, Roony Bardghji); Sociedad: 2 fuera, 1 duda (Igor Zubeldia, Alvaro Odriozola)  
+• Favorito de las casas: Barcelona @ 1.14  
+📐 **Estadísticas esperadas**  
+Córners 7.9 - 3.4: total +10.5 57% · Barcelona +5.5 72% · Sociedad +4.5 27%  
+Tarjetas 1.7 - 2.6: total +4.5 41% · Barcelona +2.5 23% · Sociedad +2.5 47%  
+Faltas 9.0 - 10.8: total +25.5 12% · Barcelona +12.5 13% · Sociedad +12.5 29%  
+Tiros a puerta 9.0 - 2.9: total +9.5 73% · Barcelona +5.5 85% · Sociedad +4.5 18%  
+🧩 Crear apuesta: Menos de 25.5 faltas + Más de 5.5 tiros a puerta de Barcelona + Menos de 2.5 tarjetas de Barcelona → prob. 60%, cuota justa 1.67 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 25.5 faltas + Más de 5.5 tiros a puerta de Barcelona + Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 córners de Sociedad + Más de 2.5 goles → prob. 32%, cuota justa 3.14  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Barcelona + Menos de 4.5 córners de Sociedad): cuota Unibet aprox. 1.38 (producto de piernas) · prob. 56% · ventaja -22%  
+
+## Almeria vs Valladolid — 19/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 7.5 córners** @ **1.34** (Unibet) · prob 70% vs casas 68% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.24 - 1.02)  
+1 58% · X 24% · 2 18%  
+1X 82% · X2 42% · 12 76%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 58%  
+Marcadores: 2-1 10% · 2-0 10% · 1-1 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Almeria ✅✅✅❌➖ | Valladolid ❌➖✅❌✅  
+• H2H: 26 desde 2005: 7V-11E-8D · 2.2 goles/partido · +2.5 en 35%  
+• Bajas: Almeria: sin bajas; Valladolid: 1 fuera, 0 duda (Guille Bueno)  
+• Favorito de las casas: Almeria @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.3: total +9.5 46% · Almeria +5.5 40% · Valladolid +4.5 41%  
+Tarjetas 2.3 - 3.2: total +6.5 32% · Almeria +2.5 40% · Valladolid +3.5 40%  
+Faltas 14.1 - 14.0: total +27.5 53% · Almeria +14.5 44% · Valladolid +13.5 53%  
+Tiros a puerta 5.6 - 4.0: total +8.5 61% · Almeria +5.5 47% · Valladolid +4.5 37%  
+🧩 Crear apuesta: Menos de 6.5 tarjetas + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Valladolid → prob. 23%, cuota justa 4.30 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tarjetas + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Valladolid + Menos de 5.5 córners de Almeria + Menos de 14.5 faltas de Almeria → prob. 8%, cuota justa 13.06  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Almeria): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 38% · ventaja -0%  
+
+## Almeria vs Valladolid — 19/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 10.5 córners** @ **1.47** (Unibet) · prob 64% vs casas 62% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.24 - 1.02)  
+1 58% · X 24% · 2 18%  
+1X 82% · X2 42% · 12 76%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 58%  
+Marcadores: 2-1 10% · 2-0 10% · 1-1 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Almeria ✅✅✅❌➖ | Valladolid ❌➖✅❌✅  
+• H2H: 26 desde 2005: 7V-11E-8D · 2.2 goles/partido · +2.5 en 35%  
+• Bajas: Almeria: sin bajas; Valladolid: 1 fuera, 0 duda (Guille Bueno)  
+• Favorito de las casas: Almeria @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.3: total +9.5 46% · Almeria +5.5 40% · Valladolid +4.5 41%  
+Tarjetas 2.3 - 3.2: total +6.5 32% · Almeria +2.5 40% · Valladolid +3.5 40%  
+Faltas 14.1 - 14.0: total +27.5 53% · Almeria +14.5 44% · Valladolid +13.5 53%  
+Tiros a puerta 5.6 - 4.0: total +8.5 61% · Almeria +5.5 47% · Valladolid +4.5 37%  
+🧩 Crear apuesta: Menos de 6.5 tarjetas + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Valladolid → prob. 23%, cuota justa 4.30 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tarjetas + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Valladolid + Menos de 5.5 córners de Almeria + Menos de 14.5 faltas de Almeria → prob. 8%, cuota justa 13.06  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Almeria): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 38% · ventaja -0%  
+
+## Almeria vs Valladolid — 19/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 3.5 córners de Valladolid** @ **1.65** (Unibet) · prob 56% vs casas 55% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.24 - 1.02)  
+1 58% · X 24% · 2 18%  
+1X 82% · X2 42% · 12 76%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 58%  
+Marcadores: 2-1 10% · 2-0 10% · 1-1 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Almeria ✅✅✅❌➖ | Valladolid ❌➖✅❌✅  
+• H2H: 26 desde 2005: 7V-11E-8D · 2.2 goles/partido · +2.5 en 35%  
+• Bajas: Almeria: sin bajas; Valladolid: 1 fuera, 0 duda (Guille Bueno)  
+• Favorito de las casas: Almeria @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.3: total +9.5 46% · Almeria +5.5 40% · Valladolid +4.5 41%  
+Tarjetas 2.3 - 3.2: total +6.5 32% · Almeria +2.5 40% · Valladolid +3.5 40%  
+Faltas 14.1 - 14.0: total +27.5 53% · Almeria +14.5 44% · Valladolid +13.5 53%  
+Tiros a puerta 5.6 - 4.0: total +8.5 61% · Almeria +5.5 47% · Valladolid +4.5 37%  
+🧩 Crear apuesta: Menos de 6.5 tarjetas + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Valladolid → prob. 23%, cuota justa 4.30 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tarjetas + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Valladolid + Menos de 5.5 córners de Almeria + Menos de 14.5 faltas de Almeria → prob. 8%, cuota justa 13.06  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Almeria): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 38% · ventaja -0%  
+
+## Almeria vs Valladolid — 19/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 4.5 córners de Valladolid** @ **1.52** (Unibet) · prob 59% vs casas 60% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.24 - 1.02)  
+1 58% · X 24% · 2 18%  
+1X 82% · X2 42% · 12 76%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 58%  
+Marcadores: 2-1 10% · 2-0 10% · 1-1 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Almeria ✅✅✅❌➖ | Valladolid ❌➖✅❌✅  
+• H2H: 26 desde 2005: 7V-11E-8D · 2.2 goles/partido · +2.5 en 35%  
+• Bajas: Almeria: sin bajas; Valladolid: 1 fuera, 0 duda (Guille Bueno)  
+• Favorito de las casas: Almeria @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.3: total +9.5 46% · Almeria +5.5 40% · Valladolid +4.5 41%  
+Tarjetas 2.3 - 3.2: total +6.5 32% · Almeria +2.5 40% · Valladolid +3.5 40%  
+Faltas 14.1 - 14.0: total +27.5 53% · Almeria +14.5 44% · Valladolid +13.5 53%  
+Tiros a puerta 5.6 - 4.0: total +8.5 61% · Almeria +5.5 47% · Valladolid +4.5 37%  
+🧩 Crear apuesta: Menos de 6.5 tarjetas + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Valladolid → prob. 23%, cuota justa 4.30 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tarjetas + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Valladolid + Menos de 5.5 córners de Almeria + Menos de 14.5 faltas de Almeria → prob. 8%, cuota justa 13.06  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Almeria): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 38% · ventaja -0%  
+
+## Almeria vs Valladolid — 19/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 4.5 córners de Almeria** @ **1.62** (Unibet) · prob 56% vs casas 56% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.24 - 1.02)  
+1 58% · X 24% · 2 18%  
+1X 82% · X2 42% · 12 76%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 58%  
+Marcadores: 2-1 10% · 2-0 10% · 1-1 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Almeria ✅✅✅❌➖ | Valladolid ❌➖✅❌✅  
+• H2H: 26 desde 2005: 7V-11E-8D · 2.2 goles/partido · +2.5 en 35%  
+• Bajas: Almeria: sin bajas; Valladolid: 1 fuera, 0 duda (Guille Bueno)  
+• Favorito de las casas: Almeria @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.3: total +9.5 46% · Almeria +5.5 40% · Valladolid +4.5 41%  
+Tarjetas 2.3 - 3.2: total +6.5 32% · Almeria +2.5 40% · Valladolid +3.5 40%  
+Faltas 14.1 - 14.0: total +27.5 53% · Almeria +14.5 44% · Valladolid +13.5 53%  
+Tiros a puerta 5.6 - 4.0: total +8.5 61% · Almeria +5.5 47% · Valladolid +4.5 37%  
+🧩 Crear apuesta: Menos de 6.5 tarjetas + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Valladolid → prob. 23%, cuota justa 4.30 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tarjetas + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Valladolid + Menos de 5.5 córners de Almeria + Menos de 14.5 faltas de Almeria → prob. 8%, cuota justa 13.06  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Almeria): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 38% · ventaja -0%  
+
+## Almeria vs Valladolid — 19/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 5.5 córners de Almeria** @ **1.60** (Unibet) · prob 58% vs casas 57% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.24 - 1.02)  
+1 58% · X 24% · 2 18%  
+1X 82% · X2 42% · 12 76%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 58%  
+Marcadores: 2-1 10% · 2-0 10% · 1-1 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Almeria ✅✅✅❌➖ | Valladolid ❌➖✅❌✅  
+• H2H: 26 desde 2005: 7V-11E-8D · 2.2 goles/partido · +2.5 en 35%  
+• Bajas: Almeria: sin bajas; Valladolid: 1 fuera, 0 duda (Guille Bueno)  
+• Favorito de las casas: Almeria @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.3: total +9.5 46% · Almeria +5.5 40% · Valladolid +4.5 41%  
+Tarjetas 2.3 - 3.2: total +6.5 32% · Almeria +2.5 40% · Valladolid +3.5 40%  
+Faltas 14.1 - 14.0: total +27.5 53% · Almeria +14.5 44% · Valladolid +13.5 53%  
+Tiros a puerta 5.6 - 4.0: total +8.5 61% · Almeria +5.5 47% · Valladolid +4.5 37%  
+🧩 Crear apuesta: Menos de 6.5 tarjetas + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Valladolid → prob. 23%, cuota justa 4.30 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tarjetas + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Valladolid + Menos de 5.5 córners de Almeria + Menos de 14.5 faltas de Almeria → prob. 8%, cuota justa 13.06  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Almeria): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 38% · ventaja -0%  
 
 ## Arouca vs Casa Pia — 19/12 · 21:30
 
