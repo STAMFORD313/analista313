@@ -6381,5 +6381,58 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261218195026531497",
+  "creada": "2026-12-18 19:50:26.531539+00:00",
+  "titulo": "Barrido · Combinada cuota 22.1",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-12-18 20:15:00+00:00",
+    "home": "Academica",
+    "away": "AVS",
+    "txt": "Gana Academica",
+    "odds": 1.93,
+    "p": 0.5372
+   },
+   {
+    "code": "E1",
+    "start": "2026-12-19 12:30:00+00:00",
+    "home": "Bristol City",
+    "away": "Cardiff City",
+    "txt": "Menos de 3.5 tarjetas",
+    "odds": 2.43,
+    "p": 0.4323612881142992
+   },
+   {
+    "src": "espn:nfl",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-20 18:00:00+00:00",
+    "home": "Houston Texans",
+    "away": "Jacksonville Jaguars",
+    "txt": "Gana Jacksonville Jaguars",
+    "odds": 2.71,
+    "p": 0.44358
+   },
+   {
+    "src": "espn:nfl",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-20 18:00:00+00:00",
+    "home": "Pittsburgh Steelers",
+    "away": "Baltimore Ravens",
+    "txt": "Gana Pittsburgh Steelers",
+    "odds": 1.735,
+    "p": 0.60013
+   }
+  ],
+  "odds": 22.05,
+  "p": 0.06183012150535292,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
