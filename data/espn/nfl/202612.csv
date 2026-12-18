@@ -1,5 +1,4 @@
 id,date,event,home,away,hs,as,res
-401873124,2026-12-18T01:15Z,San Francisco 49ers at Los Angeles Chargers,Los Angeles Chargers,San Francisco 49ers,21,31,0.0
 401873096,2026-12-04T01:15Z,Kansas City Chiefs at Los Angeles Rams,Los Angeles Rams,Kansas City Chiefs,10,17,0.0
 401873098,2026-12-06T18:00Z,Detroit Lions at Atlanta Falcons,Atlanta Falcons,Detroit Lions,12,20,0.0
 401873100,2026-12-06T18:00Z,Jacksonville Jaguars at Chicago Bears,Chicago Bears,Jacksonville Jaguars,27,9,1.0
@@ -29,3 +28,4 @@ id,date,event,home,away,hs,as,res
 401873121,2026-12-13T21:25Z,New York Giants at Seattle Seahawks,Seattle Seahawks,New York Giants,38,10,1.0
 401873122,2026-12-14T01:20Z,Buffalo Bills at Green Bay Packers,Green Bay Packers,Buffalo Bills,37,40,0.0
 401873123,2026-12-15T01:15Z,Pittsburgh Steelers at Jacksonville Jaguars,Jacksonville Jaguars,Pittsburgh Steelers,27,9,1.0
+401873124,2026-12-18T01:15Z,San Francisco 49ers at Los Angeles Chargers,Los Angeles Chargers,San Francisco 49ers,21,31,0.0
