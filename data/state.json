@@ -1120,9 +1120,6 @@
   "SP2|2026-12-20|Castellon|Granada",
   "P1|2026-12-20|Santa Clara|Guimaraes",
   "wta|2026-12-19|Ekaterina Alexandrova|Zhang Shuai",
-  "fc|2425973",
-  "fc|2425978",
-  "fc|2425314",
   "fc|2425313",
   "fc|2425318",
   "fc|2425320",
@@ -2122,7 +2119,10 @@
   "fc|2437973",
   "fc|2437353",
   "fc|2438318",
-  "fc|2437350"
+  "fc|2437350",
+  "fc|2437141",
+  "fc|2437979",
+  "fc|2438189"
  ],
  "signals": [
   {
@@ -6804,58 +6804,6 @@
    "placed": false,
    "result": true,
    "score": "0-3",
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "ramzes",
-   "odds": 2.2,
-   "book": "Unibet",
-   "implied": 0.397,
-   "edge": 0.222,
-   "sin_stake": true,
-   "p": 0.555,
-   "key": "fc|2431981",
-   "match": "Shinobu vs ramzes",
-   "start": "2026-12-15T21:08:00+00:00",
-   "league": "🎮⚽ FC 27 · Copa America",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Shinobu vs ramzes (Copa America): goles esperados 2.68-3.54, 1X2 27%/18%/56%. Sin cuotas de casa.",
-   "captured": "2026-12-15T20:46",
-   "version": "aa39f41",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "4-4",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "Krkula",
-   "odds": 2.48,
-   "book": "Unibet",
-   "implied": 0.352,
-   "edge": 0.192,
-   "sin_stake": true,
-   "p": 0.48,
-   "key": "fc|2433287",
-   "match": "Krkula vs chevare",
-   "start": "2026-12-15T20:58:00+00:00",
-   "league": "🎮⚽ FC 27 · Premier League",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Krkula vs chevare (Premier League): goles esperados 3.95-3.56, 1X2 48%/17%/35%. Sin cuotas de casa.",
-   "captured": "2026-12-15T20:46",
-   "version": "aa39f41",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "4-1",
-   "result": true,
    "close_p": null,
    "logged": true
   },
@@ -37398,7 +37346,11 @@
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "5-1",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -37438,27 +37390,17 @@
    "start": "2026-12-18T20:52:00+00:00",
    "league": "🎮⚽ FC 27 · LaLiga",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 108.621 partidos)",
-    "Goles esperados: Tesla 4.34 · w1nkos 3.21",
-    "Ganador: Tesla 64% · empate 15% · w1nkos 22%",
-    "Total: más de 7.5 goles 48% · menos 52%",
-    "Hándicap Tesla: −1.5 44% · −2.5 30%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Tesla ✅✅❌✅✅ | w1nkos ❌✅❌✅✅",
-    "• Partidos: Tesla 1641 | w1nkos 1783",
-    "• Liga: LaLiga",
-    "• Unibet: 1 1.83 · X 3.60 · 2 3.10 (sin margen 48%/24%/28%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.83 (+16%) · Paf España 1.83 (+16%)"
-   ],
    "context": "EA FC Esoccer Battle Tesla vs w1nkos (LaLiga): goles esperados 4.34-3.21, 1X2 64%/15%/22%. Sin cuotas de casa.",
    "captured": "2026-12-18T20:28",
    "version": "f7596de",
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "6-3",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -37726,20 +37668,6 @@
    "start": "2026-12-18T21:08:00+00:00",
    "league": "🎮⚽ FC 27 · Copa America",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 108.639 partidos)",
-    "Goles esperados: astroboy 3.84 · Shinobu 2.43",
-    "Ganador: astroboy 58% · empate 17% · Shinobu 25%",
-    "Total: más de 6.5 goles 44% · menos 56%",
-    "Hándicap astroboy: −1.5 48% · −2.5 32%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: astroboy ✅✅❌✅✅ | Shinobu ✅✅✅✅✅",
-    "• Partidos: astroboy 277 | Shinobu 2308",
-    "• Liga: Copa America",
-    "• Unibet: 1 1.98 · X 4.75 · 2 2.32 (sin margen 44%/18%/38%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.98 (+15%) · Paf España 1.98 (+15%)"
-   ],
    "context": "EA FC Esoccer Battle astroboy vs Shinobu (Copa America): goles esperados 3.84-2.43, 1X2 58%/17%/25%. Sin cuotas de casa.",
    "captured": "2026-12-18T20:46",
    "version": "59d2b2f",
@@ -37761,26 +37689,16 @@
    "start": "2026-12-18T20:58:00+00:00",
    "league": "🎮⚽ FC 27 · Premier League",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 108.639 partidos)",
-    "Goles esperados: Dicca 2.99 · llulle 2.46",
-    "Ganador: Dicca 53% · empate 19% · llulle 28%",
-    "Total: más de 5.5 goles 46% · menos 54%",
-    "Hándicap Dicca: −1.5 33% · −2.5 19%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Dicca ❌✅✅❌➖ | llulle ✅❌✅❌✅",
-    "• Partidos: Dicca 1397 | llulle 1270",
-    "• Liga: Premier League",
-    "• Unibet: 1 2.16 · X 4.10 · 2 2.28 (sin margen 40%/21%/38%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.16 (+14%) · Paf España 2.16 (+14%)"
-   ],
    "context": "EA FC Esoccer Battle Dicca vs llulle (Premier League): goles esperados 2.99-2.46, 1X2 53%/19%/28%. Sin cuotas de casa.",
    "captured": "2026-12-18T20:46",
    "version": "59d2b2f",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "5-0",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -37796,23 +37714,48 @@
    "start": "2026-12-18T20:56:00+00:00",
    "league": "🎮⚽ FC 27 · Copa America",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 108.639 partidos)",
-    "Goles esperados: Shinobu 3.47 · CIDCUDI 2.67",
-    "Ganador: Shinobu 59% · empate 17% · CIDCUDI 24%",
-    "Total: más de 6.5 goles 42% · menos 58%",
-    "Hándicap Shinobu: −1.5 38% · −2.5 24%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Shinobu ✅✅✅✅✅ | CIDCUDI ➖❌❌❌❌",
-    "• Partidos: Shinobu 2308 | CIDCUDI 555",
-    "• Liga: Copa America",
-    "• Unibet: 1 1.90 · X 3.80 · 2 2.80 (sin margen 46%/23%/31%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.90 (+12%) · Paf España 1.90 (+12%)"
-   ],
    "context": "EA FC Esoccer Battle Shinobu vs CIDCUDI (Copa America): goles esperados 3.47-2.67, 1X2 59%/17%/24%. Sin cuotas de casa.",
    "captured": "2026-12-18T20:46",
    "version": "59d2b2f",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "score": "2-1",
+   "result": true,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "A",
+   "pick": "Skif",
+   "odds": 2.75,
+   "book": "Unibet",
+   "implied": 0.317,
+   "edge": 0.106,
+   "sin_stake": true,
+   "p": 0.402,
+   "key": "fc|2437141",
+   "match": "KravaRK vs Skif",
+   "start": "2026-12-18T21:46:00+00:00",
+   "league": "🎮⚽ FC 27 · Portugal Primera",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 108.667 partidos)",
+    "Goles esperados: KravaRK 2.82 · Skif 2.96",
+    "Ganador: KravaRK 40% · empate 19% · Skif 40%",
+    "Total: más de 5.5 goles 52% · menos 48%",
+    "Hándicap Skif: −1.5 28% · −2.5 16%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: KravaRK ✅❌➖✅❌ | Skif ➖❌✅❌✅",
+    "• Partidos: KravaRK 777 | Skif 987",
+    "• Liga: Portugal Primera",
+    "• Unibet: 1 1.80 · X 4.40 · 2 2.75 (sin margen 48%/20%/32%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.75 (+11%) · Paf España 2.75 (+11%)"
+   ],
+   "context": "EA FC Esoccer Battle KravaRK vs Skif (Portugal Primera): goles esperados 2.82-2.96, 1X2 40%/19%/40%. Sin cuotas de casa.",
+   "captured": "2026-12-18T21:15",
+   "version": "f900df0",
    "bajas": "",
    "considered": true,
    "placed": false
@@ -43631,7 +43574,8 @@
      "line": 4.5,
      "text": "Menos de 4.5 tiros a puerta de Ein Frankfurt"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "D1|2026-12-19|Mainz|FC Koln": {
    "match": "Mainz vs FC Koln",
@@ -43767,7 +43711,8 @@
      "line": 4.5,
      "text": "Menos de 4.5 córners de FC Koln"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "B1|2026-12-19|Beveren|Mechelen": {
    "match": "Beveren vs Mechelen",
@@ -44039,7 +43984,8 @@
      "line": 2.5,
      "text": "Menos de 2.5 goles"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "E0|2026-12-19|Leeds|Fulham": {
    "match": "Leeds vs Fulham",
@@ -44191,7 +44137,8 @@
      "line": 2.5,
      "text": "Menos de 2.5 goles"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "E0|2026-12-19|Man City|Hull": {
    "match": "Man City vs Hull",
@@ -44477,7 +44424,8 @@
      "line": 4.5,
      "text": "Menos de 4.5 córners de Stoke"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "E1|2026-12-19|Derby|Lincoln": {
    "match": "Derby vs Lincoln",
@@ -44629,7 +44577,8 @@
      "line": 4.5,
      "text": "Menos de 4.5 córners de Lincoln"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "E1|2026-12-19|Middlesbrough|Portsmouth": {
    "match": "Middlesbrough vs Portsmouth",
@@ -54926,7 +54875,7 @@
    ]
   }
  },
- "combo_sent": "2026-12-18T17:47:17.806467+00:00",
+ "combo_sent": "2026-12-18T21:15:32.687304+00:00",
  "fc_sim_sent": "2026-12-18T20:28:05.527926+00:00",
  "fc_sim_n": 6796,
  "kambi_ok": [
