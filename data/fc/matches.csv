@@ -107697,3 +107697,29 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2435484,2026-12-18T02:16:00Z,265427,Champions League A,Kray,Inquisitor,5.0,2.0
 2435709,2026-12-18T01:50:00Z,265431,LaLiga 2x6,rostyk,Solya,4.0,7.0
 2435710,2026-12-18T02:08:00Z,265431,LaLiga 2x6,rostyk,Kosta,10.0,4.0
+2436121,2026-12-18T02:24:00Z,265451,World Cup B,Hyper,Maxa,3.0,5.0
+2436122,2026-12-18T02:24:00Z,265451,World Cup B,Tesla,Lumix,5.0,1.0
+2436123,2026-12-18T02:36:00Z,265451,World Cup B,Maxa,Tesla,3.0,4.0
+2436124,2026-12-18T02:36:00Z,265451,World Cup B,Taz,Hyper,5.0,1.0
+2436125,2026-12-18T02:48:00Z,265451,World Cup B,Tesla,Taz,5.0,1.0
+2436126,2026-12-18T02:48:00Z,265451,World Cup B,Lumix,Maxa,3.0,2.0
+2436259,2026-12-18T02:27:00Z,265417,Champions League B,Simaponika,goldfer,2.0,2.0
+2436260,2026-12-18T02:27:00Z,265417,Champions League B,v1zzy,Nightxx,4.0,5.0
+2436261,2026-12-18T02:39:00Z,265417,Champions League B,goldfer,v1zzy,6.0,0.0
+2436262,2026-12-18T02:39:00Z,265417,Champions League B,kkikus,Simaponika,2.0,6.0
+2436263,2026-12-18T02:51:00Z,265417,Champions League B,v1zzy,kkikus,2.0,5.0
+2436264,2026-12-18T02:51:00Z,265417,Champions League B,Nightxx,goldfer,1.0,3.0
+2435669,2026-12-18T02:34:00Z,265406,Volta International A,fantazer,Kostolom89,3.0,4.0
+2435670,2026-12-18T02:34:00Z,265406,Volta International A,pimchik,Groma,1.0,0.0
+2435671,2026-12-18T02:43:00Z,265406,Volta International A,Kostolom89,pimchik,3.0,6.0
+2435672,2026-12-18T02:43:00Z,265406,Volta International A,Andrew,fantazer,3.0,6.0
+2435673,2026-12-18T02:52:00Z,265406,Volta International A,pimchik,Andrew,2.0,4.0
+2435674,2026-12-18T02:52:00Z,265406,Volta International A,Groma,Kostolom89,5.0,2.0
+2435485,2026-12-18T02:28:00Z,265427,Champions League A,Inquisitor,R0ge,1.0,2.0
+2435486,2026-12-18T02:28:00Z,265427,Champions League A,OG,JKey,5.0,6.0
+2435487,2026-12-18T02:40:00Z,265427,Champions League A,Inquisitor,JKey,1.0,1.0
+2435488,2026-12-18T02:40:00Z,265427,Champions League A,Kray,R0ge,1.0,3.0
+2435489,2026-12-18T02:52:00Z,265427,Champions League A,JKey,Kray,3.0,1.0
+2435490,2026-12-18T02:52:00Z,265427,Champions League A,OG,Inquisitor,3.0,3.0
+2435711,2026-12-18T02:26:00Z,265431,LaLiga 2x6,Solya,Kosta,7.0,4.0
+2435712,2026-12-18T02:44:00Z,265431,LaLiga 2x6,Solya,rostyk,3.0,4.0
