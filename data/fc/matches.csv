@@ -108343,3 +108343,31 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2438261,2026-12-18T14:40:00Z,265527,Champions League B,Dicca,chevare,5.0,4.0
 2438262,2026-12-18T14:52:00Z,265527,Champions League B,chevare,Krkula,1.0,3.0
 2438263,2026-12-18T14:52:00Z,265527,Champions League B,llulle,lzrn,2.0,3.0
+2438060,2026-12-18T15:00:00Z,265560,International A 2x6,ivke,trisedmice,3.0,4.0
+2438061,2026-12-18T15:00:00Z,265560,International A 2x6,Bosko,steeffant,4.0,4.0
+2438062,2026-12-18T15:18:00Z,265560,International A 2x6,trisedmice,Bosko,1.0,1.0
+2438063,2026-12-18T15:18:00Z,265560,International A 2x6,Lufy,ivke,7.0,2.0
+2437298,2026-12-18T15:04:00Z,265541,Eredivisie,Ghost,Shinobu,2.0,5.0
+2437299,2026-12-18T15:04:00Z,265541,Eredivisie,CIDCUDI,astroboy,2.0,6.0
+2437300,2026-12-18T15:16:00Z,265541,Eredivisie,Shinobu,CIDCUDI,1.0,4.0
+2437301,2026-12-18T15:16:00Z,265541,Eredivisie,kobak.jk,Ghost,4.0,3.0
+2437302,2026-12-18T15:28:00Z,265541,Eredivisie,CIDCUDI,kobak.jk,3.0,1.0
+2437303,2026-12-18T15:28:00Z,265541,Eredivisie,astroboy,Shinobu,1.0,2.0
+2437920,2026-12-18T15:10:00Z,265565,Serie A,Noltzer,Bjela,0.0,3.0
+2437921,2026-12-18T15:10:00Z,265565,Serie A,dani,maggett0,2.0,5.0
+2437922,2026-12-18T15:22:00Z,265565,Serie A,Bjela,dani,2.0,1.0
+2437923,2026-12-18T15:22:00Z,265565,Serie A,Han,Noltzer,5.0,5.0
+2438108,2026-12-18T15:13:00Z,265519,Europa League,Lukapaja,Linox,3.0,3.0
+2438109,2026-12-18T15:13:00Z,265519,Europa League,ZORO,Firminho,3.0,2.0
+2438110,2026-12-18T15:25:00Z,265519,Europa League,Lukapaja,Firminho,4.0,3.0
+2438111,2026-12-18T15:25:00Z,265519,Europa League,Sena,Linox,2.0,2.0
+2438264,2026-12-18T15:04:00Z,265527,Champions League B,lzrn,chevare,4.0,4.0
+2438265,2026-12-18T15:04:00Z,265527,Champions League B,Krkula,Dicca,2.0,2.0
+2438266,2026-12-18T15:16:00Z,265527,Champions League B,Dicca,lzrn,4.0,5.0
+2438267,2026-12-18T15:16:00Z,265527,Champions League B,chevare,llulle,5.0,3.0
+2438268,2026-12-18T15:28:00Z,265527,Champions League B,llulle,Dicca,2.0,3.0
+2438269,2026-12-18T15:28:00Z,265527,Champions League B,lzrn,Krkula,4.0,5.0
+2437442,2026-12-18T15:20:00Z,265503,Volta Premier League,Dreamer,Bob,2.0,2.0
+2437443,2026-12-18T15:20:00Z,265503,Volta Premier League,Stasyan,Sheva,3.0,2.0
+2437444,2026-12-18T15:29:00Z,265503,Volta Premier League,Sheva,Dreamer,5.0,6.0
+2437445,2026-12-18T15:29:00Z,265503,Volta Premier League,Bob,Mapiston,3.0,1.0

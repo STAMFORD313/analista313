@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 18/12/2026 16:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 18/12/2026 16:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Amedspor vs Goztep — 18/12 · 18:00
 
@@ -8001,6 +8001,7 @@ Faltas 13.6 - 14.1: total +25.5 63% · Valencia +12.5 59% · Espanol +12.5 64%
 Tiros a puerta 4.7 - 3.3: total +9.5 30% · Valencia +5.5 34% · Espanol +4.5 25%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Más de 4.5 tarjetas → prob. 34%, cuota justa 2.95 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Más de 4.5 tarjetas + Menos de 4.5 córners de Espanol + Menos de 2.5 goles → prob. 15%, cuota justa 6.81  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Espanol + Menos de 4.5 córners de Espanol + Menos de 2.5 goles): cuota Unibet aprox. 3.84 (producto de piernas) · prob. 32% · ventaja +21% → 1 u en la banca de simulación  
 
 ## Ceuta vs Eibar — 19/12 · 16:15
 
@@ -8026,6 +8027,319 @@ Faltas 13.4 - 13.7: total +27.5 46% · Ceuta +14.5 37% · Eibar +13.5 50%
 Tiros a puerta 4.5 - 4.3: total +8.5 51% · Ceuta +5.5 30% · Eibar +4.5 43%  
 🧩 Crear apuesta: Menos de 3.5 tarjetas de Eibar + Menos de 5.5 tiros a puerta de Ceuta + Menos de 4.5 córners de Eibar → prob. 31%, cuota justa 3.19 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 3.5 tarjetas de Eibar + Menos de 5.5 tiros a puerta de Ceuta + Menos de 4.5 córners de Eibar + Menos de 14.5 faltas de Ceuta + Menos de 2.5 goles → prob. 14%, cuota justa 7.40  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Eibar + Menos de 2.5 goles): cuota Unibet aprox. 3.37 (producto de piernas) · prob. 39% · ventaja +32% → 1 u en la banca de simulación  
+
+## Valencia vs Espanol — 19/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 7.5 córners** @ **1.29** (Unibet) · prob 72% vs casas 71% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 1.11)  
+1 42% · X 29% · 2 29%  
+1X 71% · X2 58% · 12 71%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Valencia ❌✅➖✅➖ | Espanol ➖✅➖➖➖  
+• H2H: 38 desde 2005: 19V-11E-8D · 2.9 goles/partido · +2.5 en 63%  
+• Bajas: Valencia: 2 fuera, 3 duda (Hugo Duro, Sergi Canos); Espanol: 3 fuera, 1 duda (Omar El Hilali, Pol Lozano, Kike Garcia)  
+• Favorito de las casas: Valencia @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.0: total +10.5 38% · Valencia +5.5 48% · Espanol +4.5 37%  
+Tarjetas 2.5 - 3.0: total +4.5 63% · Valencia +2.5 46% · Espanol +2.5 58%  
+Faltas 13.6 - 14.1: total +25.5 63% · Valencia +12.5 59% · Espanol +12.5 64%  
+Tiros a puerta 4.7 - 3.3: total +9.5 30% · Valencia +5.5 34% · Espanol +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Más de 4.5 tarjetas → prob. 34%, cuota justa 2.95 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Más de 4.5 tarjetas + Menos de 4.5 córners de Espanol + Menos de 2.5 goles → prob. 15%, cuota justa 6.81  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Espanol + Menos de 4.5 córners de Espanol + Menos de 2.5 goles): cuota Unibet aprox. 3.84 (producto de piernas) · prob. 32% · ventaja +21% → 1 u en la banca de simulación  
+
+## Valencia vs Espanol — 19/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 13.5 córners** @ **1.10** (Unibet) · prob 85% vs casas 83% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 1.11)  
+1 42% · X 29% · 2 29%  
+1X 71% · X2 58% · 12 71%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Valencia ❌✅➖✅➖ | Espanol ➖✅➖➖➖  
+• H2H: 38 desde 2005: 19V-11E-8D · 2.9 goles/partido · +2.5 en 63%  
+• Bajas: Valencia: 2 fuera, 3 duda (Hugo Duro, Sergi Canos); Espanol: 3 fuera, 1 duda (Omar El Hilali, Pol Lozano, Kike Garcia)  
+• Favorito de las casas: Valencia @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.0: total +10.5 38% · Valencia +5.5 48% · Espanol +4.5 37%  
+Tarjetas 2.5 - 3.0: total +4.5 63% · Valencia +2.5 46% · Espanol +2.5 58%  
+Faltas 13.6 - 14.1: total +25.5 63% · Valencia +12.5 59% · Espanol +12.5 64%  
+Tiros a puerta 4.7 - 3.3: total +9.5 30% · Valencia +5.5 34% · Espanol +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Más de 4.5 tarjetas → prob. 34%, cuota justa 2.95 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Más de 4.5 tarjetas + Menos de 4.5 córners de Espanol + Menos de 2.5 goles → prob. 15%, cuota justa 6.81  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Espanol + Menos de 4.5 córners de Espanol + Menos de 2.5 goles): cuota Unibet aprox. 3.84 (producto de piernas) · prob. 32% · ventaja +21% → 1 u en la banca de simulación  
+
+## Valencia vs Espanol — 19/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 1.5 córners de Espanol** @ **1.05** (Unibet) · prob 87% vs casas 86% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 1.11)  
+1 42% · X 29% · 2 29%  
+1X 71% · X2 58% · 12 71%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Valencia ❌✅➖✅➖ | Espanol ➖✅➖➖➖  
+• H2H: 38 desde 2005: 19V-11E-8D · 2.9 goles/partido · +2.5 en 63%  
+• Bajas: Valencia: 2 fuera, 3 duda (Hugo Duro, Sergi Canos); Espanol: 3 fuera, 1 duda (Omar El Hilali, Pol Lozano, Kike Garcia)  
+• Favorito de las casas: Valencia @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.0: total +10.5 38% · Valencia +5.5 48% · Espanol +4.5 37%  
+Tarjetas 2.5 - 3.0: total +4.5 63% · Valencia +2.5 46% · Espanol +2.5 58%  
+Faltas 13.6 - 14.1: total +25.5 63% · Valencia +12.5 59% · Espanol +12.5 64%  
+Tiros a puerta 4.7 - 3.3: total +9.5 30% · Valencia +5.5 34% · Espanol +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Más de 4.5 tarjetas → prob. 34%, cuota justa 2.95 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Más de 4.5 tarjetas + Menos de 4.5 córners de Espanol + Menos de 2.5 goles → prob. 15%, cuota justa 6.81  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Espanol + Menos de 4.5 córners de Espanol + Menos de 2.5 goles): cuota Unibet aprox. 3.84 (producto de piernas) · prob. 32% · ventaja +21% → 1 u en la banca de simulación  
+
+## Valencia vs Espanol — 19/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 3.5 córners de Espanol** @ **2.35** (Unibet) · prob 43% vs casas 39% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 1.11)  
+1 42% · X 29% · 2 29%  
+1X 71% · X2 58% · 12 71%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Valencia ❌✅➖✅➖ | Espanol ➖✅➖➖➖  
+• H2H: 38 desde 2005: 19V-11E-8D · 2.9 goles/partido · +2.5 en 63%  
+• Bajas: Valencia: 2 fuera, 3 duda (Hugo Duro, Sergi Canos); Espanol: 3 fuera, 1 duda (Omar El Hilali, Pol Lozano, Kike Garcia)  
+• Favorito de las casas: Valencia @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.0: total +10.5 38% · Valencia +5.5 48% · Espanol +4.5 37%  
+Tarjetas 2.5 - 3.0: total +4.5 63% · Valencia +2.5 46% · Espanol +2.5 58%  
+Faltas 13.6 - 14.1: total +25.5 63% · Valencia +12.5 59% · Espanol +12.5 64%  
+Tiros a puerta 4.7 - 3.3: total +9.5 30% · Valencia +5.5 34% · Espanol +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Más de 4.5 tarjetas → prob. 34%, cuota justa 2.95 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Más de 4.5 tarjetas + Menos de 4.5 córners de Espanol + Menos de 2.5 goles → prob. 15%, cuota justa 6.81  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Espanol + Menos de 4.5 córners de Espanol + Menos de 2.5 goles): cuota Unibet aprox. 3.84 (producto de piernas) · prob. 32% · ventaja +21% → 1 u en la banca de simulación  
+
+## Valencia vs Espanol — 19/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 6.5 córners de Valencia** @ **3.05** (Unibet) · prob 33% vs casas 30% · ventaja -0%
+
+- ❌ Valor: ventaja -0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 1.11)  
+1 42% · X 29% · 2 29%  
+1X 71% · X2 58% · 12 71%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Valencia ❌✅➖✅➖ | Espanol ➖✅➖➖➖  
+• H2H: 38 desde 2005: 19V-11E-8D · 2.9 goles/partido · +2.5 en 63%  
+• Bajas: Valencia: 2 fuera, 3 duda (Hugo Duro, Sergi Canos); Espanol: 3 fuera, 1 duda (Omar El Hilali, Pol Lozano, Kike Garcia)  
+• Favorito de las casas: Valencia @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.0: total +10.5 38% · Valencia +5.5 48% · Espanol +4.5 37%  
+Tarjetas 2.5 - 3.0: total +4.5 63% · Valencia +2.5 46% · Espanol +2.5 58%  
+Faltas 13.6 - 14.1: total +25.5 63% · Valencia +12.5 59% · Espanol +12.5 64%  
+Tiros a puerta 4.7 - 3.3: total +9.5 30% · Valencia +5.5 34% · Espanol +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Más de 4.5 tarjetas → prob. 34%, cuota justa 2.95 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Más de 4.5 tarjetas + Menos de 4.5 córners de Espanol + Menos de 2.5 goles → prob. 15%, cuota justa 6.81  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Espanol + Menos de 4.5 córners de Espanol + Menos de 2.5 goles): cuota Unibet aprox. 3.84 (producto de piernas) · prob. 32% · ventaja +21% → 1 u en la banca de simulación  
+
+## Valencia vs Espanol — 19/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 8.5 córners de Valencia** @ **1.08** (Unibet) · prob 84% vs casas 84% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.23 - 1.11)  
+1 42% · X 29% · 2 29%  
+1X 71% · X2 58% · 12 71%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 48%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Valencia ❌✅➖✅➖ | Espanol ➖✅➖➖➖  
+• H2H: 38 desde 2005: 19V-11E-8D · 2.9 goles/partido · +2.5 en 63%  
+• Bajas: Valencia: 2 fuera, 3 duda (Hugo Duro, Sergi Canos); Espanol: 3 fuera, 1 duda (Omar El Hilali, Pol Lozano, Kike Garcia)  
+• Favorito de las casas: Valencia @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.0: total +10.5 38% · Valencia +5.5 48% · Espanol +4.5 37%  
+Tarjetas 2.5 - 3.0: total +4.5 63% · Valencia +2.5 46% · Espanol +2.5 58%  
+Faltas 13.6 - 14.1: total +25.5 63% · Valencia +12.5 59% · Espanol +12.5 64%  
+Tiros a puerta 4.7 - 3.3: total +9.5 30% · Valencia +5.5 34% · Espanol +4.5 25%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Más de 4.5 tarjetas → prob. 34%, cuota justa 2.95 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Espanol + Más de 12.5 faltas de Espanol + Más de 4.5 tarjetas + Menos de 4.5 córners de Espanol + Menos de 2.5 goles → prob. 15%, cuota justa 6.81  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Espanol + Menos de 4.5 córners de Espanol + Menos de 2.5 goles): cuota Unibet aprox. 3.84 (producto de piernas) · prob. 32% · ventaja +21% → 1 u en la banca de simulación  
+
+## Ceuta vs Eibar — 19/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 3.5 córners de Eibar** @ **1.47** (Unibet) · prob 57% vs casas 62% · ventaja -16%
+
+- ❌ Valor: ventaja -16% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 1.18)  
+1 22% · X 30% · 2 48%  
+1X 52% · X2 78% · 12 70%  
++1.5 65% · +2.5 38% · +3.5 18% · Ambos marcan 45%  
+Marcadores: 1-1 14% · 0-1 13% · 0-0 12% · 1-0 11%  
+🔎 **Claves**  
+• Forma: Ceuta ❌❌❌➖➖ | Eibar ❌✅➖❌➖  
+• H2H: 2 desde 2025: 1V-0E-1D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: Ceuta: sin bajas; Eibar: 0 fuera, 2 duda  
+• Favorito de las casas: Eibar @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.0: total +9.5 50% · Ceuta +5.5 49% · Eibar +4.5 37%  
+Tarjetas 2.9 - 2.6: total +6.5 31% · Ceuta +2.5 55% · Eibar +3.5 25%  
+Faltas 13.4 - 13.7: total +27.5 46% · Ceuta +14.5 37% · Eibar +13.5 50%  
+Tiros a puerta 4.5 - 4.3: total +8.5 51% · Ceuta +5.5 30% · Eibar +4.5 43%  
+🧩 Crear apuesta: Menos de 3.5 tarjetas de Eibar + Menos de 5.5 tiros a puerta de Ceuta + Menos de 4.5 córners de Eibar → prob. 31%, cuota justa 3.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 3.5 tarjetas de Eibar + Menos de 5.5 tiros a puerta de Ceuta + Menos de 4.5 córners de Eibar + Menos de 14.5 faltas de Ceuta + Menos de 2.5 goles → prob. 14%, cuota justa 7.40  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Eibar + Menos de 2.5 goles): cuota Unibet aprox. 3.37 (producto de piernas) · prob. 39% · ventaja +32% → 1 u en la banca de simulación  
+
+## Ceuta vs Eibar — 19/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 3.5 córners de Eibar** @ **2.38** (Unibet) · prob 42% vs casas 38% · ventaja +1%
+
+- ❌ Valor: ventaja +1% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 1.18)  
+1 22% · X 30% · 2 48%  
+1X 52% · X2 78% · 12 70%  
++1.5 65% · +2.5 38% · +3.5 18% · Ambos marcan 45%  
+Marcadores: 1-1 14% · 0-1 13% · 0-0 12% · 1-0 11%  
+🔎 **Claves**  
+• Forma: Ceuta ❌❌❌➖➖ | Eibar ❌✅➖❌➖  
+• H2H: 2 desde 2025: 1V-0E-1D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: Ceuta: sin bajas; Eibar: 0 fuera, 2 duda  
+• Favorito de las casas: Eibar @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.0: total +9.5 50% · Ceuta +5.5 49% · Eibar +4.5 37%  
+Tarjetas 2.9 - 2.6: total +6.5 31% · Ceuta +2.5 55% · Eibar +3.5 25%  
+Faltas 13.4 - 13.7: total +27.5 46% · Ceuta +14.5 37% · Eibar +13.5 50%  
+Tiros a puerta 4.5 - 4.3: total +8.5 51% · Ceuta +5.5 30% · Eibar +4.5 43%  
+🧩 Crear apuesta: Menos de 3.5 tarjetas de Eibar + Menos de 5.5 tiros a puerta de Ceuta + Menos de 4.5 córners de Eibar → prob. 31%, cuota justa 3.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 3.5 tarjetas de Eibar + Menos de 5.5 tiros a puerta de Ceuta + Menos de 4.5 córners de Eibar + Menos de 14.5 faltas de Ceuta + Menos de 2.5 goles → prob. 14%, cuota justa 7.40  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Eibar + Menos de 2.5 goles): cuota Unibet aprox. 3.37 (producto de piernas) · prob. 39% · ventaja +32% → 1 u en la banca de simulación  
+
+## Ceuta vs Eibar — 19/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 8.5 córners** @ **1.57** (Unibet) · prob 60% vs casas 58% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 1.18)  
+1 22% · X 30% · 2 48%  
+1X 52% · X2 78% · 12 70%  
++1.5 65% · +2.5 38% · +3.5 18% · Ambos marcan 45%  
+Marcadores: 1-1 14% · 0-1 13% · 0-0 12% · 1-0 11%  
+🔎 **Claves**  
+• Forma: Ceuta ❌❌❌➖➖ | Eibar ❌✅➖❌➖  
+• H2H: 2 desde 2025: 1V-0E-1D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: Ceuta: sin bajas; Eibar: 0 fuera, 2 duda  
+• Favorito de las casas: Eibar @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.0: total +9.5 50% · Ceuta +5.5 49% · Eibar +4.5 37%  
+Tarjetas 2.9 - 2.6: total +6.5 31% · Ceuta +2.5 55% · Eibar +3.5 25%  
+Faltas 13.4 - 13.7: total +27.5 46% · Ceuta +14.5 37% · Eibar +13.5 50%  
+Tiros a puerta 4.5 - 4.3: total +8.5 51% · Ceuta +5.5 30% · Eibar +4.5 43%  
+🧩 Crear apuesta: Menos de 3.5 tarjetas de Eibar + Menos de 5.5 tiros a puerta de Ceuta + Menos de 4.5 córners de Eibar → prob. 31%, cuota justa 3.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 3.5 tarjetas de Eibar + Menos de 5.5 tiros a puerta de Ceuta + Menos de 4.5 córners de Eibar + Menos de 14.5 faltas de Ceuta + Menos de 2.5 goles → prob. 14%, cuota justa 7.40  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Eibar + Menos de 2.5 goles): cuota Unibet aprox. 3.37 (producto de piernas) · prob. 39% · ventaja +32% → 1 u en la banca de simulación  
+
+## Ceuta vs Eibar — 19/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 10.5 córners** @ **1.46** (Unibet) · prob 62% vs casas 63% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 1.18)  
+1 22% · X 30% · 2 48%  
+1X 52% · X2 78% · 12 70%  
++1.5 65% · +2.5 38% · +3.5 18% · Ambos marcan 45%  
+Marcadores: 1-1 14% · 0-1 13% · 0-0 12% · 1-0 11%  
+🔎 **Claves**  
+• Forma: Ceuta ❌❌❌➖➖ | Eibar ❌✅➖❌➖  
+• H2H: 2 desde 2025: 1V-0E-1D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: Ceuta: sin bajas; Eibar: 0 fuera, 2 duda  
+• Favorito de las casas: Eibar @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.0: total +9.5 50% · Ceuta +5.5 49% · Eibar +4.5 37%  
+Tarjetas 2.9 - 2.6: total +6.5 31% · Ceuta +2.5 55% · Eibar +3.5 25%  
+Faltas 13.4 - 13.7: total +27.5 46% · Ceuta +14.5 37% · Eibar +13.5 50%  
+Tiros a puerta 4.5 - 4.3: total +8.5 51% · Ceuta +5.5 30% · Eibar +4.5 43%  
+🧩 Crear apuesta: Menos de 3.5 tarjetas de Eibar + Menos de 5.5 tiros a puerta de Ceuta + Menos de 4.5 córners de Eibar → prob. 31%, cuota justa 3.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 3.5 tarjetas de Eibar + Menos de 5.5 tiros a puerta de Ceuta + Menos de 4.5 córners de Eibar + Menos de 14.5 faltas de Ceuta + Menos de 2.5 goles → prob. 14%, cuota justa 7.40  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Eibar + Menos de 2.5 goles): cuota Unibet aprox. 3.37 (producto de piernas) · prob. 39% · ventaja +32% → 1 u en la banca de simulación  
+
+## Ceuta vs Eibar — 19/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 5.5 córners de Ceuta** @ **2.43** (Unibet) · prob 43% vs casas 37% · ventaja +5%
+
+- ❌ Valor: ventaja +5% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 1.18)  
+1 22% · X 30% · 2 48%  
+1X 52% · X2 78% · 12 70%  
++1.5 65% · +2.5 38% · +3.5 18% · Ambos marcan 45%  
+Marcadores: 1-1 14% · 0-1 13% · 0-0 12% · 1-0 11%  
+🔎 **Claves**  
+• Forma: Ceuta ❌❌❌➖➖ | Eibar ❌✅➖❌➖  
+• H2H: 2 desde 2025: 1V-0E-1D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: Ceuta: sin bajas; Eibar: 0 fuera, 2 duda  
+• Favorito de las casas: Eibar @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.0: total +9.5 50% · Ceuta +5.5 49% · Eibar +4.5 37%  
+Tarjetas 2.9 - 2.6: total +6.5 31% · Ceuta +2.5 55% · Eibar +3.5 25%  
+Faltas 13.4 - 13.7: total +27.5 46% · Ceuta +14.5 37% · Eibar +13.5 50%  
+Tiros a puerta 4.5 - 4.3: total +8.5 51% · Ceuta +5.5 30% · Eibar +4.5 43%  
+🧩 Crear apuesta: Menos de 3.5 tarjetas de Eibar + Menos de 5.5 tiros a puerta de Ceuta + Menos de 4.5 córners de Eibar → prob. 31%, cuota justa 3.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 3.5 tarjetas de Eibar + Menos de 5.5 tiros a puerta de Ceuta + Menos de 4.5 córners de Eibar + Menos de 14.5 faltas de Ceuta + Menos de 2.5 goles → prob. 14%, cuota justa 7.40  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Eibar + Menos de 2.5 goles): cuota Unibet aprox. 3.37 (producto de piernas) · prob. 39% · ventaja +32% → 1 u en la banca de simulación  
+
+## Ceuta vs Eibar — 19/12 · 16:15
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 5.5 córners de Ceuta** @ **1.45** (Unibet) · prob 57% vs casas 63% · ventaja -18%
+
+- ❌ Valor: ventaja -18% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 1.18)  
+1 22% · X 30% · 2 48%  
+1X 52% · X2 78% · 12 70%  
++1.5 65% · +2.5 38% · +3.5 18% · Ambos marcan 45%  
+Marcadores: 1-1 14% · 0-1 13% · 0-0 12% · 1-0 11%  
+🔎 **Claves**  
+• Forma: Ceuta ❌❌❌➖➖ | Eibar ❌✅➖❌➖  
+• H2H: 2 desde 2025: 1V-0E-1D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: Ceuta: sin bajas; Eibar: 0 fuera, 2 duda  
+• Favorito de las casas: Eibar @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.0: total +9.5 50% · Ceuta +5.5 49% · Eibar +4.5 37%  
+Tarjetas 2.9 - 2.6: total +6.5 31% · Ceuta +2.5 55% · Eibar +3.5 25%  
+Faltas 13.4 - 13.7: total +27.5 46% · Ceuta +14.5 37% · Eibar +13.5 50%  
+Tiros a puerta 4.5 - 4.3: total +8.5 51% · Ceuta +5.5 30% · Eibar +4.5 43%  
+🧩 Crear apuesta: Menos de 3.5 tarjetas de Eibar + Menos de 5.5 tiros a puerta de Ceuta + Menos de 4.5 córners de Eibar → prob. 31%, cuota justa 3.19 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 3.5 tarjetas de Eibar + Menos de 5.5 tiros a puerta de Ceuta + Menos de 4.5 córners de Eibar + Menos de 14.5 faltas de Ceuta + Menos de 2.5 goles → prob. 14%, cuota justa 7.40  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Eibar + Menos de 2.5 goles): cuota Unibet aprox. 3.37 (producto de piernas) · prob. 39% · ventaja +32% → 1 u en la banca de simulación  
 
 ## Excelsior vs AZ Alkmaar — 19/12 · 16:30
 
@@ -8033,6 +8347,156 @@ Tiros a puerta 4.5 - 4.3: total +8.5 51% · Ceuta +5.5 30% · Eibar +4.5 43%
 
 - ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.98 - 1.82)  
+1 21% · X 25% · 2 53%  
+1X 47% · X2 79% · 12 75%  
++1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 53%  
+Marcadores: 1-1 11% · 0-1 11% · 0-2 10% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Excelsior ❌❌✅✅✅ | AZ Alkmaar ✅✅➖❌❌  
+• H2H: 24 desde 2006: 5V-9E-10D · 3.3 goles/partido · +2.5 en 62%  
+• Bajas: Excelsior: 0 fuera, 3 duda; AZ Alkmaar: 2 fuera, 6 duda (Leeroy Echteld, Stije Resink)  
+• Favorito de las casas: AZ Alkmaar @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 4.4 - 5.8: total +10.5 43% · Excelsior +5.5 29% · AZ Alkmaar +4.5 63%  
+Tarjetas 1.6 - 1.5: total +3.5 38% · Excelsior +1.5 48% · AZ Alkmaar +2.5 20%  
+Faltas 10.3 - 8.8: total +21.5 29% · Excelsior +10.5 46% · AZ Alkmaar +11.5 18%  
+Tiros a puerta 3.6 - 5.9: total +10.5 36% · Excelsior +5.5 16% · AZ Alkmaar +5.5 53%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar → prob. 57%, cuota justa 1.75 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar + Menos de 5.5 córners de Excelsior → prob. 43%, cuota justa 2.35  
+
+## Excelsior vs AZ Alkmaar — 19/12 · 16:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 12.5 córners** @ **1.16** (Unibet) · prob 78% vs casas 79% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.98 - 1.82)  
+1 21% · X 25% · 2 53%  
+1X 47% · X2 79% · 12 75%  
++1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 53%  
+Marcadores: 1-1 11% · 0-1 11% · 0-2 10% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Excelsior ❌❌✅✅✅ | AZ Alkmaar ✅✅➖❌❌  
+• H2H: 24 desde 2006: 5V-9E-10D · 3.3 goles/partido · +2.5 en 62%  
+• Bajas: Excelsior: 0 fuera, 3 duda; AZ Alkmaar: 2 fuera, 6 duda (Leeroy Echteld, Stije Resink)  
+• Favorito de las casas: AZ Alkmaar @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 4.4 - 5.8: total +10.5 43% · Excelsior +5.5 29% · AZ Alkmaar +4.5 63%  
+Tarjetas 1.6 - 1.5: total +3.5 38% · Excelsior +1.5 48% · AZ Alkmaar +2.5 20%  
+Faltas 10.3 - 8.8: total +21.5 29% · Excelsior +10.5 46% · AZ Alkmaar +11.5 18%  
+Tiros a puerta 3.6 - 5.9: total +10.5 36% · Excelsior +5.5 16% · AZ Alkmaar +5.5 53%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar → prob. 57%, cuota justa 1.75 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar + Menos de 5.5 córners de Excelsior → prob. 43%, cuota justa 2.35  
+
+## Excelsior vs AZ Alkmaar — 19/12 · 16:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 10.5 córners** @ **2.55** (Unibet) · prob 40% vs casas 36% · ventaja +1%
+
+- ❌ Valor: ventaja +1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.98 - 1.82)  
+1 21% · X 25% · 2 53%  
+1X 47% · X2 79% · 12 75%  
++1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 53%  
+Marcadores: 1-1 11% · 0-1 11% · 0-2 10% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Excelsior ❌❌✅✅✅ | AZ Alkmaar ✅✅➖❌❌  
+• H2H: 24 desde 2006: 5V-9E-10D · 3.3 goles/partido · +2.5 en 62%  
+• Bajas: Excelsior: 0 fuera, 3 duda; AZ Alkmaar: 2 fuera, 6 duda (Leeroy Echteld, Stije Resink)  
+• Favorito de las casas: AZ Alkmaar @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 4.4 - 5.8: total +10.5 43% · Excelsior +5.5 29% · AZ Alkmaar +4.5 63%  
+Tarjetas 1.6 - 1.5: total +3.5 38% · Excelsior +1.5 48% · AZ Alkmaar +2.5 20%  
+Faltas 10.3 - 8.8: total +21.5 29% · Excelsior +10.5 46% · AZ Alkmaar +11.5 18%  
+Tiros a puerta 3.6 - 5.9: total +10.5 36% · Excelsior +5.5 16% · AZ Alkmaar +5.5 53%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar → prob. 57%, cuota justa 1.75 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar + Menos de 5.5 córners de Excelsior → prob. 43%, cuota justa 2.35  
+
+## Excelsior vs AZ Alkmaar — 19/12 · 16:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 3.5 córners de AZ Alkmaar** @ **1.24** (Unibet) · prob 75% vs casas 74% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.98 - 1.82)  
+1 21% · X 25% · 2 53%  
+1X 47% · X2 79% · 12 75%  
++1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 53%  
+Marcadores: 1-1 11% · 0-1 11% · 0-2 10% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Excelsior ❌❌✅✅✅ | AZ Alkmaar ✅✅➖❌❌  
+• H2H: 24 desde 2006: 5V-9E-10D · 3.3 goles/partido · +2.5 en 62%  
+• Bajas: Excelsior: 0 fuera, 3 duda; AZ Alkmaar: 2 fuera, 6 duda (Leeroy Echteld, Stije Resink)  
+• Favorito de las casas: AZ Alkmaar @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 4.4 - 5.8: total +10.5 43% · Excelsior +5.5 29% · AZ Alkmaar +4.5 63%  
+Tarjetas 1.6 - 1.5: total +3.5 38% · Excelsior +1.5 48% · AZ Alkmaar +2.5 20%  
+Faltas 10.3 - 8.8: total +21.5 29% · Excelsior +10.5 46% · AZ Alkmaar +11.5 18%  
+Tiros a puerta 3.6 - 5.9: total +10.5 36% · Excelsior +5.5 16% · AZ Alkmaar +5.5 53%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar → prob. 57%, cuota justa 1.75 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar + Menos de 5.5 córners de Excelsior → prob. 43%, cuota justa 2.35  
+
+## Excelsior vs AZ Alkmaar — 19/12 · 16:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 8.5 córners de AZ Alkmaar** @ **1.15** (Unibet) · prob 81% vs casas 80% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.98 - 1.82)  
+1 21% · X 25% · 2 53%  
+1X 47% · X2 79% · 12 75%  
++1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 53%  
+Marcadores: 1-1 11% · 0-1 11% · 0-2 10% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Excelsior ❌❌✅✅✅ | AZ Alkmaar ✅✅➖❌❌  
+• H2H: 24 desde 2006: 5V-9E-10D · 3.3 goles/partido · +2.5 en 62%  
+• Bajas: Excelsior: 0 fuera, 3 duda; AZ Alkmaar: 2 fuera, 6 duda (Leeroy Echteld, Stije Resink)  
+• Favorito de las casas: AZ Alkmaar @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 4.4 - 5.8: total +10.5 43% · Excelsior +5.5 29% · AZ Alkmaar +4.5 63%  
+Tarjetas 1.6 - 1.5: total +3.5 38% · Excelsior +1.5 48% · AZ Alkmaar +2.5 20%  
+Faltas 10.3 - 8.8: total +21.5 29% · Excelsior +10.5 46% · AZ Alkmaar +11.5 18%  
+Tiros a puerta 3.6 - 5.9: total +10.5 36% · Excelsior +5.5 16% · AZ Alkmaar +5.5 53%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar → prob. 57%, cuota justa 1.75 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar + Menos de 5.5 córners de Excelsior → prob. 43%, cuota justa 2.35  
+
+## Excelsior vs AZ Alkmaar — 19/12 · 16:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 5.5 córners de Excelsior** @ **4.30** (Unibet) · prob 25% vs casas 21% · ventaja +8%
+
+- ❌ Valor: ventaja +8% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.98 - 1.82)  
+1 21% · X 25% · 2 53%  
+1X 47% · X2 79% · 12 75%  
++1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 53%  
+Marcadores: 1-1 11% · 0-1 11% · 0-2 10% · 1-2 10%  
+🔎 **Claves**  
+• Forma: Excelsior ❌❌✅✅✅ | AZ Alkmaar ✅✅➖❌❌  
+• H2H: 24 desde 2006: 5V-9E-10D · 3.3 goles/partido · +2.5 en 62%  
+• Bajas: Excelsior: 0 fuera, 3 duda; AZ Alkmaar: 2 fuera, 6 duda (Leeroy Echteld, Stije Resink)  
+• Favorito de las casas: AZ Alkmaar @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 4.4 - 5.8: total +10.5 43% · Excelsior +5.5 29% · AZ Alkmaar +4.5 63%  
+Tarjetas 1.6 - 1.5: total +3.5 38% · Excelsior +1.5 48% · AZ Alkmaar +2.5 20%  
+Faltas 10.3 - 8.8: total +21.5 29% · Excelsior +10.5 46% · AZ Alkmaar +11.5 18%  
+Tiros a puerta 3.6 - 5.9: total +10.5 36% · Excelsior +5.5 16% · AZ Alkmaar +5.5 53%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar → prob. 57%, cuota justa 1.75 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar + Menos de 5.5 córners de Excelsior → prob. 43%, cuota justa 2.35  
+
+## Excelsior vs AZ Alkmaar — 19/12 · 16:30
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 5.5 córners de Excelsior** @ **1.16** (Unibet) · prob 75% vs casas 79% · ventaja -13%
+
+- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 0.98 - 1.82)  
 1 21% · X 25% · 2 53%  
