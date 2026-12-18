@@ -6347,7 +6347,10 @@
     "away": "Al-Faisaly",
     "txt": "Gana Al-Taawoun",
     "odds": 2.14,
-    "p": 0.479
+    "p": 0.479,
+    "ok": true,
+    "por": "ganó Al-Taawoun, acabó 2-0",
+    "clv": -0.028
    },
    {
     "src": "espn:nhl",
