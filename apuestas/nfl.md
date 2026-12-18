@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 18/12/2026 18:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 18/12/2026 19:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Alabama Crimson Tide vs Cincinnati Bearcats — 18/12 · 20:30
 

@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 18/12/2026 18:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 18/12/2026 19:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Telstar vs Willem II — 18/12 · 20:00
 
@@ -9636,6 +9636,177 @@ Faltas 10.4 - 11.4: total +21.5 51% · For Sittard +10.5 47% · Sparta Rotterdam
 Tiros a puerta 4.7 - 5.2: total +10.5 41% · For Sittard +5.5 34% · Sparta Rotterdam +5.5 41%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Sparta Rotterdam + Menos de 5.5 tiros a puerta de For Sittard → prob. 50%, cuota justa 2.01 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Sparta Rotterdam + Menos de 5.5 tiros a puerta de For Sittard + Más de 4.5 córners de Sparta Rotterdam + Más de 2.5 goles → prob. 14%, cuota justa 6.93  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 50% · ventaja -6%  
+🎯 No simulada (larga): cuota Unibet aprox. 4.82 (producto de piernas) · prob. 14% · ventaja -30%  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Sparta Rotterdam + Menos de 5.5 tiros a puerta de For Sittard): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 50% · ventaja -6%  
+
+## For Sittard vs Sparta Rotterdam — 19/12 · 18:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 7.5 córners de For Sittard** @ **1.18** (Unibet) · prob 78% vs casas 78% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.44 - 1.45)  
+1 44% · X 27% · 2 29%  
+1X 71% · X2 56% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 1-2 8% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: For Sittard ➖✅❌➖❌ | Sparta Rotterdam ✅❌❌➖❌  
+• H2H: 14 desde 2019: 2V-6E-6D · 2.4 goles/partido · +2.5 en 50%  
+• Bajas: For Sittard: 0 fuera, 1 duda; Sparta Rotterdam: 1 fuera, 3 duda (Bruno Martins Indi)  
+• Favorito de las casas: For Sittard @ 2.63  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 5.3: total +10.5 51% · For Sittard +5.5 45% · Sparta Rotterdam +4.5 57%  
+Tarjetas 1.5 - 1.8: total +3.5 40% · For Sittard +1.5 44% · Sparta Rotterdam +2.5 26%  
+Faltas 10.4 - 11.4: total +21.5 51% · For Sittard +10.5 47% · Sparta Rotterdam +11.5 47%  
+Tiros a puerta 4.7 - 5.2: total +10.5 41% · For Sittard +5.5 34% · Sparta Rotterdam +5.5 41%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Sparta Rotterdam + Menos de 5.5 tiros a puerta de For Sittard → prob. 50%, cuota justa 2.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Sparta Rotterdam + Menos de 5.5 tiros a puerta de For Sittard + Más de 4.5 córners de Sparta Rotterdam + Más de 2.5 goles → prob. 14%, cuota justa 6.93  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 50% · ventaja -6%  
+🎯 No simulada (larga): cuota Unibet aprox. 4.82 (producto de piernas) · prob. 14% · ventaja -30%  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Sparta Rotterdam + Menos de 5.5 tiros a puerta de For Sittard): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 50% · ventaja -6%  
+
+## For Sittard vs Sparta Rotterdam — 19/12 · 18:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 5.5 córners de For Sittard** @ **2.20** (Unibet) · prob 43% vs casas 42% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.44 - 1.45)  
+1 44% · X 27% · 2 29%  
+1X 71% · X2 56% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 1-2 8% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: For Sittard ➖✅❌➖❌ | Sparta Rotterdam ✅❌❌➖❌  
+• H2H: 14 desde 2019: 2V-6E-6D · 2.4 goles/partido · +2.5 en 50%  
+• Bajas: For Sittard: 0 fuera, 1 duda; Sparta Rotterdam: 1 fuera, 3 duda (Bruno Martins Indi)  
+• Favorito de las casas: For Sittard @ 2.63  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 5.3: total +10.5 51% · For Sittard +5.5 45% · Sparta Rotterdam +4.5 57%  
+Tarjetas 1.5 - 1.8: total +3.5 40% · For Sittard +1.5 44% · Sparta Rotterdam +2.5 26%  
+Faltas 10.4 - 11.4: total +21.5 51% · For Sittard +10.5 47% · Sparta Rotterdam +11.5 47%  
+Tiros a puerta 4.7 - 5.2: total +10.5 41% · For Sittard +5.5 34% · Sparta Rotterdam +5.5 41%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Sparta Rotterdam + Menos de 5.5 tiros a puerta de For Sittard → prob. 50%, cuota justa 2.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Sparta Rotterdam + Menos de 5.5 tiros a puerta de For Sittard + Más de 4.5 córners de Sparta Rotterdam + Más de 2.5 goles → prob. 14%, cuota justa 6.93  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 50% · ventaja -6%  
+🎯 No simulada (larga): cuota Unibet aprox. 4.82 (producto de piernas) · prob. 14% · ventaja -30%  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Sparta Rotterdam + Menos de 5.5 tiros a puerta de For Sittard): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 50% · ventaja -6%  
+
+## For Sittard vs Sparta Rotterdam — 19/12 · 18:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 3.5 córners de Sparta Rotterdam** @ **1.30** (Unibet) · prob 71% vs casas 70% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.44 - 1.45)  
+1 44% · X 27% · 2 29%  
+1X 71% · X2 56% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 1-2 8% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: For Sittard ➖✅❌➖❌ | Sparta Rotterdam ✅❌❌➖❌  
+• H2H: 14 desde 2019: 2V-6E-6D · 2.4 goles/partido · +2.5 en 50%  
+• Bajas: For Sittard: 0 fuera, 1 duda; Sparta Rotterdam: 1 fuera, 3 duda (Bruno Martins Indi)  
+• Favorito de las casas: For Sittard @ 2.63  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 5.3: total +10.5 51% · For Sittard +5.5 45% · Sparta Rotterdam +4.5 57%  
+Tarjetas 1.5 - 1.8: total +3.5 40% · For Sittard +1.5 44% · Sparta Rotterdam +2.5 26%  
+Faltas 10.4 - 11.4: total +21.5 51% · For Sittard +10.5 47% · Sparta Rotterdam +11.5 47%  
+Tiros a puerta 4.7 - 5.2: total +10.5 41% · For Sittard +5.5 34% · Sparta Rotterdam +5.5 41%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Sparta Rotterdam + Menos de 5.5 tiros a puerta de For Sittard → prob. 50%, cuota justa 2.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Sparta Rotterdam + Menos de 5.5 tiros a puerta de For Sittard + Más de 4.5 córners de Sparta Rotterdam + Más de 2.5 goles → prob. 14%, cuota justa 6.93  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 50% · ventaja -6%  
+🎯 No simulada (larga): cuota Unibet aprox. 4.82 (producto de piernas) · prob. 14% · ventaja -30%  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Sparta Rotterdam + Menos de 5.5 tiros a puerta de For Sittard): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 50% · ventaja -6%  
+
+## For Sittard vs Sparta Rotterdam — 19/12 · 18:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 7.5 córners de Sparta Rotterdam** @ **1.20** (Unibet) · prob 78% vs casas 76% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.44 - 1.45)  
+1 44% · X 27% · 2 29%  
+1X 71% · X2 56% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 1-2 8% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: For Sittard ➖✅❌➖❌ | Sparta Rotterdam ✅❌❌➖❌  
+• H2H: 14 desde 2019: 2V-6E-6D · 2.4 goles/partido · +2.5 en 50%  
+• Bajas: For Sittard: 0 fuera, 1 duda; Sparta Rotterdam: 1 fuera, 3 duda (Bruno Martins Indi)  
+• Favorito de las casas: For Sittard @ 2.63  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 5.3: total +10.5 51% · For Sittard +5.5 45% · Sparta Rotterdam +4.5 57%  
+Tarjetas 1.5 - 1.8: total +3.5 40% · For Sittard +1.5 44% · Sparta Rotterdam +2.5 26%  
+Faltas 10.4 - 11.4: total +21.5 51% · For Sittard +10.5 47% · Sparta Rotterdam +11.5 47%  
+Tiros a puerta 4.7 - 5.2: total +10.5 41% · For Sittard +5.5 34% · Sparta Rotterdam +5.5 41%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Sparta Rotterdam + Menos de 5.5 tiros a puerta de For Sittard → prob. 50%, cuota justa 2.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Sparta Rotterdam + Menos de 5.5 tiros a puerta de For Sittard + Más de 4.5 córners de Sparta Rotterdam + Más de 2.5 goles → prob. 14%, cuota justa 6.93  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 50% · ventaja -6%  
+🎯 No simulada (larga): cuota Unibet aprox. 4.82 (producto de piernas) · prob. 14% · ventaja -30%  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Sparta Rotterdam + Menos de 5.5 tiros a puerta de For Sittard): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 50% · ventaja -6%  
+
+## For Sittard vs Sparta Rotterdam — 19/12 · 18:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 13.5 córners** @ **1.19** (Unibet) · prob 78% vs casas 77% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.44 - 1.45)  
+1 44% · X 27% · 2 29%  
+1X 71% · X2 56% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 1-2 8% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: For Sittard ➖✅❌➖❌ | Sparta Rotterdam ✅❌❌➖❌  
+• H2H: 14 desde 2019: 2V-6E-6D · 2.4 goles/partido · +2.5 en 50%  
+• Bajas: For Sittard: 0 fuera, 1 duda; Sparta Rotterdam: 1 fuera, 3 duda (Bruno Martins Indi)  
+• Favorito de las casas: For Sittard @ 2.63  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 5.3: total +10.5 51% · For Sittard +5.5 45% · Sparta Rotterdam +4.5 57%  
+Tarjetas 1.5 - 1.8: total +3.5 40% · For Sittard +1.5 44% · Sparta Rotterdam +2.5 26%  
+Faltas 10.4 - 11.4: total +21.5 51% · For Sittard +10.5 47% · Sparta Rotterdam +11.5 47%  
+Tiros a puerta 4.7 - 5.2: total +10.5 41% · For Sittard +5.5 34% · Sparta Rotterdam +5.5 41%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Sparta Rotterdam + Menos de 5.5 tiros a puerta de For Sittard → prob. 50%, cuota justa 2.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Sparta Rotterdam + Menos de 5.5 tiros a puerta de For Sittard + Más de 4.5 córners de Sparta Rotterdam + Más de 2.5 goles → prob. 14%, cuota justa 6.93  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 50% · ventaja -6%  
+🎯 No simulada (larga): cuota Unibet aprox. 4.82 (producto de piernas) · prob. 14% · ventaja -30%  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Sparta Rotterdam + Menos de 5.5 tiros a puerta de For Sittard): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 50% · ventaja -6%  
+
+## For Sittard vs Sparta Rotterdam — 19/12 · 18:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 8.5 córners** @ **1.32** (Unibet) · prob 71% vs casas 70% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.44 - 1.45)  
+1 44% · X 27% · 2 29%  
+1X 71% · X2 56% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 1-2 8% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: For Sittard ➖✅❌➖❌ | Sparta Rotterdam ✅❌❌➖❌  
+• H2H: 14 desde 2019: 2V-6E-6D · 2.4 goles/partido · +2.5 en 50%  
+• Bajas: For Sittard: 0 fuera, 1 duda; Sparta Rotterdam: 1 fuera, 3 duda (Bruno Martins Indi)  
+• Favorito de las casas: For Sittard @ 2.63  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 5.3: total +10.5 51% · For Sittard +5.5 45% · Sparta Rotterdam +4.5 57%  
+Tarjetas 1.5 - 1.8: total +3.5 40% · For Sittard +1.5 44% · Sparta Rotterdam +2.5 26%  
+Faltas 10.4 - 11.4: total +21.5 51% · For Sittard +10.5 47% · Sparta Rotterdam +11.5 47%  
+Tiros a puerta 4.7 - 5.2: total +10.5 41% · For Sittard +5.5 34% · Sparta Rotterdam +5.5 41%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Sparta Rotterdam + Menos de 5.5 tiros a puerta de For Sittard → prob. 50%, cuota justa 2.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Sparta Rotterdam + Menos de 5.5 tiros a puerta de For Sittard + Más de 4.5 córners de Sparta Rotterdam + Más de 2.5 goles → prob. 14%, cuota justa 6.93  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 50% · ventaja -6%  
+🎯 No simulada (larga): cuota Unibet aprox. 4.82 (producto de piernas) · prob. 14% · ventaja -30%  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Sparta Rotterdam + Menos de 5.5 tiros a puerta de For Sittard): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 50% · ventaja -6%  
 
 ## Kifisia vs Atromitos — 19/12 · 19:00
 
@@ -9685,6 +9856,307 @@ Faltas 13.6 - 14.0: total +26.5 56% · Alverca +13.5 49% · Gil Vicente +13.5 53
 Tiros a puerta 3.9 - 3.6: total +8.5 34% · Alverca +4.5 35% · Gil Vicente +3.5 48%  
 🧩 Crear apuesta: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas → prob. 27%, cuota justa 3.68 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas + Menos de 2.5 goles + Más de 26.5 faltas → prob. 10%, cuota justa 10.20  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Gil Vicente + Menos de 2.5 goles): cuota Unibet aprox. 2.79 (producto de piernas) · prob. 38% · ventaja +5%  
+
+## Kifisia vs Atromitos — 19/12 · 19:00
+
+👀 candidata · 🇬🇷 Super League · **Más de 4.5 córners de Kifisia** @ **1.77** (Unibet) · prob 53% vs casas 51% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.16 - 1.44)  
+1 46% · X 28% · 2 27%  
+1X 73% · X2 54% · 12 72%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Kifisia ✅❌➖✅➖ | Atromitos ➖❌❌❌❌  
+• H2H: 8 desde 2023: 4V-1E-3D · 2.4 goles/partido · +2.5 en 75%  
+• Bajas: Kifisia: sin bajas; Atromitos: sin bajas  
+• Favorito de las casas: Kifisia @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.6: total +9.5 38% · Kifisia +4.5 55% · Atromitos +4.5 30%  
+Tarjetas 2.7 - 3.1: total +5.5 50% · Kifisia +2.5 50% · Atromitos +2.5 59%  
+Faltas 15.8 - 15.9: total +30.5 56% · Kifisia +15.5 51% · Atromitos +15.5 51%  
+Tiros a puerta 4.9 - 3.3: total +8.5 44% · Kifisia +4.5 53% · Atromitos +3.5 43%  
+🚀 Combinada larga: Menos de 4.5 córners de Atromitos + Más de 2.5 tarjetas de Atromitos + Menos de 3.5 tiros a puerta de Atromitos + Más de 30.5 faltas → prob. 18%, cuota justa 5.67  
+
+## Kifisia vs Atromitos — 19/12 · 19:00
+
+👀 candidata · 🇬🇷 Super League · **Menos de 5.5 córners de Kifisia** @ **1.45** (Unibet) · prob 61% vs casas 62% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.16 - 1.44)  
+1 46% · X 28% · 2 27%  
+1X 73% · X2 54% · 12 72%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Kifisia ✅❌➖✅➖ | Atromitos ➖❌❌❌❌  
+• H2H: 8 desde 2023: 4V-1E-3D · 2.4 goles/partido · +2.5 en 75%  
+• Bajas: Kifisia: sin bajas; Atromitos: sin bajas  
+• Favorito de las casas: Kifisia @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.6: total +9.5 38% · Kifisia +4.5 55% · Atromitos +4.5 30%  
+Tarjetas 2.7 - 3.1: total +5.5 50% · Kifisia +2.5 50% · Atromitos +2.5 59%  
+Faltas 15.8 - 15.9: total +30.5 56% · Kifisia +15.5 51% · Atromitos +15.5 51%  
+Tiros a puerta 4.9 - 3.3: total +8.5 44% · Kifisia +4.5 53% · Atromitos +3.5 43%  
+🚀 Combinada larga: Menos de 4.5 córners de Atromitos + Más de 2.5 tarjetas de Atromitos + Menos de 3.5 tiros a puerta de Atromitos + Más de 30.5 faltas → prob. 18%, cuota justa 5.67  
+
+## Kifisia vs Atromitos — 19/12 · 19:00
+
+👀 candidata · 🇬🇷 Super League · **Más de 3.5 córners de Atromitos** @ **1.67** (Unibet) · prob 50% vs casas 54% · ventaja -16%
+
+- ❌ Valor: ventaja -16% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.16 - 1.44)  
+1 46% · X 28% · 2 27%  
+1X 73% · X2 54% · 12 72%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Kifisia ✅❌➖✅➖ | Atromitos ➖❌❌❌❌  
+• H2H: 8 desde 2023: 4V-1E-3D · 2.4 goles/partido · +2.5 en 75%  
+• Bajas: Kifisia: sin bajas; Atromitos: sin bajas  
+• Favorito de las casas: Kifisia @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.6: total +9.5 38% · Kifisia +4.5 55% · Atromitos +4.5 30%  
+Tarjetas 2.7 - 3.1: total +5.5 50% · Kifisia +2.5 50% · Atromitos +2.5 59%  
+Faltas 15.8 - 15.9: total +30.5 56% · Kifisia +15.5 51% · Atromitos +15.5 51%  
+Tiros a puerta 4.9 - 3.3: total +8.5 44% · Kifisia +4.5 53% · Atromitos +3.5 43%  
+🚀 Combinada larga: Menos de 4.5 córners de Atromitos + Más de 2.5 tarjetas de Atromitos + Menos de 3.5 tiros a puerta de Atromitos + Más de 30.5 faltas → prob. 18%, cuota justa 5.67  
+
+## Kifisia vs Atromitos — 19/12 · 19:00
+
+👀 candidata · 🇬🇷 Super League · **Menos de 3.5 córners de Atromitos** @ **1.94** (Unibet) · prob 50% vs casas 46% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.16 - 1.44)  
+1 46% · X 28% · 2 27%  
+1X 73% · X2 54% · 12 72%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Kifisia ✅❌➖✅➖ | Atromitos ➖❌❌❌❌  
+• H2H: 8 desde 2023: 4V-1E-3D · 2.4 goles/partido · +2.5 en 75%  
+• Bajas: Kifisia: sin bajas; Atromitos: sin bajas  
+• Favorito de las casas: Kifisia @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.6: total +9.5 38% · Kifisia +4.5 55% · Atromitos +4.5 30%  
+Tarjetas 2.7 - 3.1: total +5.5 50% · Kifisia +2.5 50% · Atromitos +2.5 59%  
+Faltas 15.8 - 15.9: total +30.5 56% · Kifisia +15.5 51% · Atromitos +15.5 51%  
+Tiros a puerta 4.9 - 3.3: total +8.5 44% · Kifisia +4.5 53% · Atromitos +3.5 43%  
+🚀 Combinada larga: Menos de 4.5 córners de Atromitos + Más de 2.5 tarjetas de Atromitos + Menos de 3.5 tiros a puerta de Atromitos + Más de 30.5 faltas → prob. 18%, cuota justa 5.67  
+
+## Kifisia vs Atromitos — 19/12 · 19:00
+
+👀 candidata · 🇬🇷 Super League · **Más de 8.5 córners** @ **1.70** (Unibet) · prob 52% vs casas 53% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.16 - 1.44)  
+1 46% · X 28% · 2 27%  
+1X 73% · X2 54% · 12 72%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Kifisia ✅❌➖✅➖ | Atromitos ➖❌❌❌❌  
+• H2H: 8 desde 2023: 4V-1E-3D · 2.4 goles/partido · +2.5 en 75%  
+• Bajas: Kifisia: sin bajas; Atromitos: sin bajas  
+• Favorito de las casas: Kifisia @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.6: total +9.5 38% · Kifisia +4.5 55% · Atromitos +4.5 30%  
+Tarjetas 2.7 - 3.1: total +5.5 50% · Kifisia +2.5 50% · Atromitos +2.5 59%  
+Faltas 15.8 - 15.9: total +30.5 56% · Kifisia +15.5 51% · Atromitos +15.5 51%  
+Tiros a puerta 4.9 - 3.3: total +8.5 44% · Kifisia +4.5 53% · Atromitos +3.5 43%  
+🚀 Combinada larga: Menos de 4.5 córners de Atromitos + Más de 2.5 tarjetas de Atromitos + Menos de 3.5 tiros a puerta de Atromitos + Más de 30.5 faltas → prob. 18%, cuota justa 5.67  
+
+## Kifisia vs Atromitos — 19/12 · 19:00
+
+👀 candidata · 🇬🇷 Super League · **Menos de 10.5 córners** @ **1.33** (Unibet) · prob 70% vs casas 67% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.16 - 1.44)  
+1 46% · X 28% · 2 27%  
+1X 73% · X2 54% · 12 72%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 53%  
+Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-0 8%  
+🔎 **Claves**  
+• Forma: Kifisia ✅❌➖✅➖ | Atromitos ➖❌❌❌❌  
+• H2H: 8 desde 2023: 4V-1E-3D · 2.4 goles/partido · +2.5 en 75%  
+• Bajas: Kifisia: sin bajas; Atromitos: sin bajas  
+• Favorito de las casas: Kifisia @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 3.6: total +9.5 38% · Kifisia +4.5 55% · Atromitos +4.5 30%  
+Tarjetas 2.7 - 3.1: total +5.5 50% · Kifisia +2.5 50% · Atromitos +2.5 59%  
+Faltas 15.8 - 15.9: total +30.5 56% · Kifisia +15.5 51% · Atromitos +15.5 51%  
+Tiros a puerta 4.9 - 3.3: total +8.5 44% · Kifisia +4.5 53% · Atromitos +3.5 43%  
+🚀 Combinada larga: Menos de 4.5 córners de Atromitos + Más de 2.5 tarjetas de Atromitos + Menos de 3.5 tiros a puerta de Atromitos + Más de 30.5 faltas → prob. 18%, cuota justa 5.67  
+
+## Alverca vs Gil Vicente — 19/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 3.5 córners de Alverca** @ **1.38** (Unibet) · prob 66% vs casas 66% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.26 - 1.11)  
+1 41% · X 30% · 2 29%  
+1X 71% · X2 59% · 12 70%  
++1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 49%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Alverca ❌➖✅✅❌ | Gil Vicente ➖✅✅❌❌  
+• H2H: 2 desde 2025: 0V-1E-1D · 4.0 goles/partido · +2.5 en 100%  
+• Bajas: Alverca: 1 fuera, 2 duda (Sabit Abdulai); Gil Vicente: 1 fuera, 2 duda (Ricardo Esgaio)  
+• Favorito de las casas: Alverca @ 2.63  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 3.8: total +9.5 38% · Alverca +5.5 37% · Gil Vicente +4.5 34%  
+Tarjetas 2.3 - 2.6: total +5.5 37% · Alverca +2.5 41% · Gil Vicente +2.5 47%  
+Faltas 13.6 - 14.0: total +26.5 56% · Alverca +13.5 49% · Gil Vicente +13.5 53%  
+Tiros a puerta 3.9 - 3.6: total +8.5 34% · Alverca +4.5 35% · Gil Vicente +3.5 48%  
+🧩 Crear apuesta: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas → prob. 27%, cuota justa 3.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas + Menos de 2.5 goles + Más de 26.5 faltas → prob. 10%, cuota justa 10.20  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Gil Vicente + Menos de 2.5 goles): cuota Unibet aprox. 2.79 (producto de piernas) · prob. 38% · ventaja +5%  
+
+## Alverca vs Gil Vicente — 19/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 5.5 córners de Alverca** @ **1.52** (Unibet) · prob 62% vs casas 60% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.26 - 1.11)  
+1 41% · X 30% · 2 29%  
+1X 71% · X2 59% · 12 70%  
++1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 49%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Alverca ❌➖✅✅❌ | Gil Vicente ➖✅✅❌❌  
+• H2H: 2 desde 2025: 0V-1E-1D · 4.0 goles/partido · +2.5 en 100%  
+• Bajas: Alverca: 1 fuera, 2 duda (Sabit Abdulai); Gil Vicente: 1 fuera, 2 duda (Ricardo Esgaio)  
+• Favorito de las casas: Alverca @ 2.63  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 3.8: total +9.5 38% · Alverca +5.5 37% · Gil Vicente +4.5 34%  
+Tarjetas 2.3 - 2.6: total +5.5 37% · Alverca +2.5 41% · Gil Vicente +2.5 47%  
+Faltas 13.6 - 14.0: total +26.5 56% · Alverca +13.5 49% · Gil Vicente +13.5 53%  
+Tiros a puerta 3.9 - 3.6: total +8.5 34% · Alverca +4.5 35% · Gil Vicente +3.5 48%  
+🧩 Crear apuesta: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas → prob. 27%, cuota justa 3.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas + Menos de 2.5 goles + Más de 26.5 faltas → prob. 10%, cuota justa 10.20  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Gil Vicente + Menos de 2.5 goles): cuota Unibet aprox. 2.79 (producto de piernas) · prob. 38% · ventaja +5%  
+
+## Alverca vs Gil Vicente — 19/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 7.5 córners** @ **1.33** (Unibet) · prob 66% vs casas 69% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.26 - 1.11)  
+1 41% · X 30% · 2 29%  
+1X 71% · X2 59% · 12 70%  
++1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 49%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Alverca ❌➖✅✅❌ | Gil Vicente ➖✅✅❌❌  
+• H2H: 2 desde 2025: 0V-1E-1D · 4.0 goles/partido · +2.5 en 100%  
+• Bajas: Alverca: 1 fuera, 2 duda (Sabit Abdulai); Gil Vicente: 1 fuera, 2 duda (Ricardo Esgaio)  
+• Favorito de las casas: Alverca @ 2.63  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 3.8: total +9.5 38% · Alverca +5.5 37% · Gil Vicente +4.5 34%  
+Tarjetas 2.3 - 2.6: total +5.5 37% · Alverca +2.5 41% · Gil Vicente +2.5 47%  
+Faltas 13.6 - 14.0: total +26.5 56% · Alverca +13.5 49% · Gil Vicente +13.5 53%  
+Tiros a puerta 3.9 - 3.6: total +8.5 34% · Alverca +4.5 35% · Gil Vicente +3.5 48%  
+🧩 Crear apuesta: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas → prob. 27%, cuota justa 3.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas + Menos de 2.5 goles + Más de 26.5 faltas → prob. 10%, cuota justa 10.20  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Gil Vicente + Menos de 2.5 goles): cuota Unibet aprox. 2.79 (producto de piernas) · prob. 38% · ventaja +5%  
+
+## Alverca vs Gil Vicente — 19/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 8.5 córners** @ **2.20** (Unibet) · prob 46% vs casas 42% · ventaja +1%
+
+- ❌ Valor: ventaja +1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.26 - 1.11)  
+1 41% · X 30% · 2 29%  
+1X 71% · X2 59% · 12 70%  
++1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 49%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Alverca ❌➖✅✅❌ | Gil Vicente ➖✅✅❌❌  
+• H2H: 2 desde 2025: 0V-1E-1D · 4.0 goles/partido · +2.5 en 100%  
+• Bajas: Alverca: 1 fuera, 2 duda (Sabit Abdulai); Gil Vicente: 1 fuera, 2 duda (Ricardo Esgaio)  
+• Favorito de las casas: Alverca @ 2.63  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 3.8: total +9.5 38% · Alverca +5.5 37% · Gil Vicente +4.5 34%  
+Tarjetas 2.3 - 2.6: total +5.5 37% · Alverca +2.5 41% · Gil Vicente +2.5 47%  
+Faltas 13.6 - 14.0: total +26.5 56% · Alverca +13.5 49% · Gil Vicente +13.5 53%  
+Tiros a puerta 3.9 - 3.6: total +8.5 34% · Alverca +4.5 35% · Gil Vicente +3.5 48%  
+🧩 Crear apuesta: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas → prob. 27%, cuota justa 3.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas + Menos de 2.5 goles + Más de 26.5 faltas → prob. 10%, cuota justa 10.20  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Gil Vicente + Menos de 2.5 goles): cuota Unibet aprox. 2.79 (producto de piernas) · prob. 38% · ventaja +5%  
+
+## Alverca vs Gil Vicente — 19/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 3.5 córners de Gil Vicente** @ **1.54** (Unibet) · prob 55% vs casas 59% · ventaja -15%
+
+- ❌ Valor: ventaja -15% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.26 - 1.11)  
+1 41% · X 30% · 2 29%  
+1X 71% · X2 59% · 12 70%  
++1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 49%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Alverca ❌➖✅✅❌ | Gil Vicente ➖✅✅❌❌  
+• H2H: 2 desde 2025: 0V-1E-1D · 4.0 goles/partido · +2.5 en 100%  
+• Bajas: Alverca: 1 fuera, 2 duda (Sabit Abdulai); Gil Vicente: 1 fuera, 2 duda (Ricardo Esgaio)  
+• Favorito de las casas: Alverca @ 2.63  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 3.8: total +9.5 38% · Alverca +5.5 37% · Gil Vicente +4.5 34%  
+Tarjetas 2.3 - 2.6: total +5.5 37% · Alverca +2.5 41% · Gil Vicente +2.5 47%  
+Faltas 13.6 - 14.0: total +26.5 56% · Alverca +13.5 49% · Gil Vicente +13.5 53%  
+Tiros a puerta 3.9 - 3.6: total +8.5 34% · Alverca +4.5 35% · Gil Vicente +3.5 48%  
+🧩 Crear apuesta: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas → prob. 27%, cuota justa 3.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas + Menos de 2.5 goles + Más de 26.5 faltas → prob. 10%, cuota justa 10.20  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Gil Vicente + Menos de 2.5 goles): cuota Unibet aprox. 2.79 (producto de piernas) · prob. 38% · ventaja +5%  
+
+## Alverca vs Gil Vicente — 19/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 3.5 córners de Gil Vicente** @ **2.25** (Unibet) · prob 45% vs casas 41% · ventaja +1%
+
+- ❌ Valor: ventaja +1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.26 - 1.11)  
+1 41% · X 30% · 2 29%  
+1X 71% · X2 59% · 12 70%  
++1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 49%  
+Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Alverca ❌➖✅✅❌ | Gil Vicente ➖✅✅❌❌  
+• H2H: 2 desde 2025: 0V-1E-1D · 4.0 goles/partido · +2.5 en 100%  
+• Bajas: Alverca: 1 fuera, 2 duda (Sabit Abdulai); Gil Vicente: 1 fuera, 2 duda (Ricardo Esgaio)  
+• Favorito de las casas: Alverca @ 2.63  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 3.8: total +9.5 38% · Alverca +5.5 37% · Gil Vicente +4.5 34%  
+Tarjetas 2.3 - 2.6: total +5.5 37% · Alverca +2.5 41% · Gil Vicente +2.5 47%  
+Faltas 13.6 - 14.0: total +26.5 56% · Alverca +13.5 49% · Gil Vicente +13.5 53%  
+Tiros a puerta 3.9 - 3.6: total +8.5 34% · Alverca +4.5 35% · Gil Vicente +3.5 48%  
+🧩 Crear apuesta: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas → prob. 27%, cuota justa 3.68 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas + Menos de 2.5 goles + Más de 26.5 faltas → prob. 10%, cuota justa 10.20  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Gil Vicente + Menos de 2.5 goles): cuota Unibet aprox. 2.79 (producto de piernas) · prob. 38% · ventaja +5%  
 
 ## Ascoli vs Modena — 19/12 · 19:30
 
