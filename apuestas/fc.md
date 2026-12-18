@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 19/12/2026 00:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 19/12/2026 00:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## hrk vs Skif — 19/12 · 00:20
+## w1nkos vs Tesla — 19/12 · 01:02
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana hrk** @ **1.88** (Unibet) · prob 56% vs casas 46% · ventaja +5%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Tesla** @ **1.82** (Unibet) · prob 63% vs casas 48% · ventaja +15%
 
-- ❌ Valor: ventaja +5% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 108.763 partidos)  
-Goles esperados: hrk 3.19 · Skif 2.60  
-Ganador: hrk 56% · empate 18% · Skif 26%  
-Total: más de 5.5 goles 52% · menos 48%  
-Hándicap hrk: −1.5 35% · −2.5 21%  
+📊 **Escenarios** (Poisson por jugador, 108.783 partidos)  
+Goles esperados: w1nkos 3.22 · Tesla 4.32  
+Ganador: w1nkos 22% · empate 15% · Tesla 63%  
+Total: más de 7.5 goles 48% · menos 52%  
+Hándicap Tesla: −1.5 44% · −2.5 30%  
 🔎 **Claves**  
-• Forma: hrk ➖✅❌❌❌ | Skif ❌❌❌✅❌  
-• Partidos: hrk 1318 | Skif 995  
+• Forma: w1nkos ✅➖❌✅❌ | Tesla ✅✅✅✅✅  
+• Partidos: w1nkos 1794 | Tesla 1652  
+• Liga: Premier League  
+• Unibet: 1 3.05 · X 3.70 · 2 1.82 (sin margen 29%/24%/48%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.82 (+15%) · Paf España 1.82 (+15%)  
+
+## kirman vs hrk — 19/12 · 01:08
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana kirman** @ **3.10** (Unibet) · prob 45% vs casas 28% · ventaja +40%
+
+- ❌ Valor: ventaja +40% (mín. 18% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 108.783 partidos)  
+Goles esperados: kirman 2.84 · hrk 2.53  
+Ganador: kirman 45% · empate 20% · hrk 35%  
+Total: más de 5.5 goles 45% · menos 55%  
+Hándicap kirman: −1.5 30% · −2.5 17%  
+🔎 **Claves**  
+• Forma: kirman ✅➖❌✅❌ | hrk ❌❌❌❌➖  
+• Partidos: kirman 1164 | hrk 1320  
 • Liga: World Cup A  
-• Unibet: 1 1.88 · X 3.65 · 2 2.88 (sin margen 46%/24%/30%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.88 (+5%) · Paf España 1.88 (+5%)  
+• Unibet: 1 3.10 · X 4.50 · 2 1.68 (sin margen 28%/19%/52%) · ventaja +40%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.10 (+40%) · Paf España 3.10 (+40%)  
 
-## k0mych vs rostyk — 19/12 · 00:30
+## Skif vs curuza — 19/12 · 01:08
 
-👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Gana rostyk** @ **1.40** (Unibet) · prob 78% vs casas 62% · ventaja +9%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Skif** @ **3.60** (Unibet) · prob 33% vs casas 24% · ventaja +20%
 
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 108.763 partidos)  
-Goles esperados: k0mych 3.89 · rostyk 6.19  
-Ganador: k0mych 13% · empate 9% · rostyk 78%  
-Total: más de 10.5 goles 43% · menos 57%  
-Hándicap rostyk: −1.5 59% · −2.5 47%  
+📊 **Escenarios** (Poisson por jugador, 108.783 partidos)  
+Goles esperados: Skif 3.01 · curuza 3.27  
+Ganador: Skif 33% · empate 18% · curuza 49%  
+Total: más de 6.5 goles 44% · menos 56%  
+Hándicap curuza: −1.5 31% · −2.5 18%  
 🔎 **Claves**  
-• Forma: k0mych ➖❌❌❌❌ | rostyk ✅➖❌✅➖  
-• Partidos: k0mych 580 | rostyk 569  
-• Liga: Argentina Super League 2x6  
-• Unibet: 1 3.25 · X 8.00 · 2 1.40 (sin margen 27%/11%/62%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.40 (+9%) · Paf España 1.40 (+9%)  
-
-## kirman vs KravaRK — 19/12 · 00:44
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana kirman** @ **1.74** (Unibet) · prob 62% vs casas 50% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 108.763 partidos)  
-Goles esperados: kirman 3.31 · KravaRK 2.28  
-Ganador: kirman 62% · empate 17% · KravaRK 21%  
-Total: más de 5.5 goles 49% · menos 51%  
-Hándicap kirman: −1.5 41% · −2.5 26%  
-🔎 **Claves**  
-• Forma: kirman ➖✅➖❌✅ | KravaRK ❌❌✅➖❌  
-• Partidos: kirman 1163 | KravaRK 785  
+• Forma: Skif ❌✅❌✅✅ | curuza ✅✅✅✅❌  
+• Partidos: Skif 997 | curuza 1319  
 • Liga: World Cup A  
-• Unibet: 1 1.74 · X 4.70 · 2 2.85 (sin margen 50%/19%/31%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.74 (+7%) · Paf España 1.74 (+7%)  
+• Unibet: 1 3.60 · X 4.00 · 2 1.63 (sin margen 24%/22%/54%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.60 (+20%) · Paf España 3.60 (+20%)  
 
