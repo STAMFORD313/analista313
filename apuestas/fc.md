@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 18/12/2026 11:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Lx7ss vs Maslja — 18/12 · 12:12
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Lx7ss** @ **2.45** (Unibet) · prob 51% vs casas 36% · ventaja +24%
-
-- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 108.090 partidos)  
-Goles esperados: Lx7ss 3.78 · Maslja 3.35  
-Ganador: Lx7ss 51% · empate 17% · Maslja 33%  
-Total: más de 7.5 goles 42% · menos 58%  
-Hándicap Lx7ss: −1.5 34% · −2.5 21%  
-🔎 **Claves**  
-• Forma: Lx7ss ➖✅✅❌➖ | Maslja ➖✅❌✅✅  
-• Partidos: Lx7ss 1624 | Maslja 1431  
-• Liga: World Cup A  
-• Unibet: 1 2.45 · X 5.60 · 2 1.81 (sin margen 36%/16%/48%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.45 (+24%) · Paf España 2.45 (+24%)  
-
-## flamez vs Frantsuz — 18/12 · 12:12
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana flamez** @ **2.30** (Unibet) · prob 48% vs casas 38% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 108.090 partidos)  
-Goles esperados: flamez 4.29 · Frantsuz 4.20  
-Ganador: flamez 49% · empate 15% · Frantsuz 36%  
-Total: más de 8.5 goles 48% · menos 52%  
-Hándicap flamez: −1.5 31% · −2.5 20%  
-🔎 **Claves**  
-• Forma: flamez ✅✅✅✅✅ | Frantsuz ✅➖✅❌❌  
-• Partidos: flamez 1250 | Frantsuz 1137  
-• Liga: Champions League A 2x6  
-• Unibet: 1 2.30 · X 5.10 · 2 1.95 (sin margen 38%/17%/45%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.30 (+12%) · Paf España 2.30 (+12%)  
+Actualizado 18/12/2026 12:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Uncle vs Wboy — 18/12 · 12:15
 
@@ -58,4 +20,61 @@ Hándicap Uncle: −1.5 28% · −2.5 16%
 • Liga: World Cup B  
 • Unibet: 1 1.82 · X 3.60 · 2 3.15 (sin margen 48%/24%/28%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 3.15 (+10%) · Paf España 3.15 (+10%)  
+
+## Edwardson vs Revange — 18/12 · 12:30
+
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Edwardson** @ **3.80** (Unibet) · prob 36% vs casas 23% · ventaja +37%
+
+- ❌ Valor: ventaja +37% (mín. 17% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 108.120 partidos)  
+Goles esperados: Edwardson 2.33 · Revange 2.44  
+Ganador: Edwardson 36% · empate 22% · Revange 42%  
+Total: más de 4.5 goles 52% · menos 48%  
+Hándicap Revange: −1.5 25% · −2.5 13%  
+🔎 **Claves**  
+• Forma: Edwardson ❌✅✅➖✅ | Revange ❌❌➖❌➖  
+• Partidos: Edwardson 1911 | Revange 789  
+• Liga: Bundesliga  
+• Unibet: 1 3.80 · X 3.45 · 2 1.68 (sin margen 23%/25%/52%) · ventaja +37%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.80 (+37%) · Paf España 3.80 (+37%)  
+
+## Uncle vs mko1919 — 18/12 · 12:39
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana mko1919** @ **6.00** (Unibet) · prob 24% vs casas 14% · ventaja +42%
+
+- ❌ Valor: ventaja +42% (mín. 19% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 108.120 partidos)  
+Goles esperados: Uncle 2.88 · mko1919 2.10  
+Ganador: Uncle 57% · empate 19% · mko1919 24%  
+Total: más de 4.5 goles 55% · menos 45%  
+Hándicap Uncle: −1.5 37% · −2.5 21%  
+🔎 **Claves**  
+• Forma: Uncle ➖✅➖❌➖ | mko1919 ✅➖❌✅❌  
+• Partidos: Uncle 1173 | mko1919 1779  
+• Liga: World Cup B  
+• Unibet: 1 1.55 · X 2.95 · 2 6.00 (sin margen 56%/29%/14%) · ventaja +42%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.00 (+42%) · Paf España 6.00 (+42%)  
+
+## Wboy vs Bomb1to — 18/12 · 12:39
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Wboy** @ **3.50** (Unibet) · prob 38% vs casas 25% · ventaja +31%
+
+- ❌ Valor: ventaja +31% (mín. 16% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 108.120 partidos)  
+Goles esperados: Wboy 3.64 · Bomb1to 3.68  
+Ganador: Wboy 37% · empate 17% · Bomb1to 46%  
+Total: más de 7.5 goles 45% · menos 55%  
+Hándicap Bomb1to: −1.5 29% · −2.5 18%  
+🔎 **Claves**  
+• Forma: Wboy ❌✅❌➖✅ | Bomb1to ❌➖❌➖➖  
+• Partidos: Wboy 1658 | Bomb1to 1945  
+• Liga: World Cup B  
+• Unibet: 1 3.50 · X 4.80 · 2 1.56 (sin margen 25%/18%/56%) · ventaja +31%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.50 (+31%) · Paf España 3.50 (+31%)  
 
