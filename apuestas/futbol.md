@@ -1,570 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 18/12/2026 20:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Bayern Munich vs Werder Bremen — 18/12 · 20:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Gana Bayern Munich** @ **1.34** (Bwin) · prob 73% vs casas 73% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 3.06 - 1.00)  
-1 79% · X 14% · 2 8%  
-1X 92% · X2 21% · 12 86%  
-+1.5 92% · +2.5 77% · +3.5 58% · Ambos marcan 61%  
-Marcadores: 3-1 8% · 3-0 8% · 2-1 8% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Bayern Munich ✅➖➖✅❌ | Werder Bremen ❌✅➖❌❌  
-• H2H: 40 desde 2005: 30V-6E-4D · 3.7 goles/partido · +2.5 en 70%  
-• Bajas: Bayern Munich: 3 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Werder Bremen: 4 fuera, 3 duda (Marco Friedl, Felix Agu, Keke Topp)  
-• Favorito de las casas: Bayern Munich @ 1.34  
-📐 **Estadísticas esperadas**  
-Córners 8.3 - 3.0: total +10.5 56% · Bayern Munich +5.5 75% · Werder Bremen +4.5 20%  
-Tarjetas 1.4 - 1.9: total +4.5 24% · Bayern Munich +2.5 16% · Werder Bremen +2.5 29%  
-Faltas 8.4 - 7.8: total +21.5 11% · Bayern Munich +10.5 23% · Werder Bremen +10.5 17%  
-Tiros a puerta 9.1 - 3.5: total +10.5 69% · Bayern Munich +6.5 76% · Werder Bremen +4.5 28%  
-🧩 Crear apuesta: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 córners de Werder Bremen → prob. 61%, cuota justa 1.65 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 córners de Werder Bremen + Más de 2.5 goles + Más de 6.5 tiros a puerta de Bayern Munich → prob. 39%, cuota justa 2.55  
-🎯 Simulada (con cuota: Más de 2.5 goles + Más de 6.5 tiros a puerta de Bayern Munich): cuota Unibet aprox. 1.82 (producto de piernas) · prob. 62% · ventaja +13% → 1 u en la banca de simulación  
-
-## Bayern Munich vs Werder Bremen — 18/12 · 20:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Más de 9.5 córners de Bayern Munich** @ **3.10** (Unibet) · prob 32% vs casas 30% · ventaja -1%
-
-- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 3.06 - 1.00)  
-1 79% · X 14% · 2 8%  
-1X 92% · X2 21% · 12 86%  
-+1.5 92% · +2.5 77% · +3.5 58% · Ambos marcan 61%  
-Marcadores: 3-1 8% · 3-0 8% · 2-1 8% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Bayern Munich ✅➖➖✅❌ | Werder Bremen ❌✅➖❌❌  
-• H2H: 40 desde 2005: 30V-6E-4D · 3.7 goles/partido · +2.5 en 70%  
-• Bajas: Bayern Munich: 3 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Werder Bremen: 4 fuera, 3 duda (Marco Friedl, Felix Agu, Keke Topp)  
-• Favorito de las casas: Bayern Munich @ 1.34  
-📐 **Estadísticas esperadas**  
-Córners 8.3 - 3.0: total +10.5 56% · Bayern Munich +5.5 75% · Werder Bremen +4.5 20%  
-Tarjetas 1.4 - 1.9: total +4.5 24% · Bayern Munich +2.5 16% · Werder Bremen +2.5 29%  
-Faltas 8.4 - 7.8: total +21.5 11% · Bayern Munich +10.5 23% · Werder Bremen +10.5 17%  
-Tiros a puerta 9.1 - 3.5: total +10.5 69% · Bayern Munich +6.5 76% · Werder Bremen +4.5 28%  
-🧩 Crear apuesta: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 córners de Werder Bremen → prob. 61%, cuota justa 1.65 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 córners de Werder Bremen + Más de 2.5 goles + Más de 6.5 tiros a puerta de Bayern Munich → prob. 39%, cuota justa 2.55  
-🎯 Simulada (con cuota: Más de 2.5 goles + Más de 6.5 tiros a puerta de Bayern Munich): cuota Unibet aprox. 1.82 (producto de piernas) · prob. 62% · ventaja +13% → 1 u en la banca de simulación  
-
-## Bayern Munich vs Werder Bremen — 18/12 · 20:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Menos de 12.5 córners de Bayern Munich** @ **1.05** (Unibet) · prob 86% vs casas 86% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 3.06 - 1.00)  
-1 79% · X 14% · 2 8%  
-1X 92% · X2 21% · 12 86%  
-+1.5 92% · +2.5 77% · +3.5 58% · Ambos marcan 61%  
-Marcadores: 3-1 8% · 3-0 8% · 2-1 8% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Bayern Munich ✅➖➖✅❌ | Werder Bremen ❌✅➖❌❌  
-• H2H: 40 desde 2005: 30V-6E-4D · 3.7 goles/partido · +2.5 en 70%  
-• Bajas: Bayern Munich: 3 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Werder Bremen: 4 fuera, 3 duda (Marco Friedl, Felix Agu, Keke Topp)  
-• Favorito de las casas: Bayern Munich @ 1.34  
-📐 **Estadísticas esperadas**  
-Córners 8.3 - 3.0: total +10.5 56% · Bayern Munich +5.5 75% · Werder Bremen +4.5 20%  
-Tarjetas 1.4 - 1.9: total +4.5 24% · Bayern Munich +2.5 16% · Werder Bremen +2.5 29%  
-Faltas 8.4 - 7.8: total +21.5 11% · Bayern Munich +10.5 23% · Werder Bremen +10.5 17%  
-Tiros a puerta 9.1 - 3.5: total +10.5 69% · Bayern Munich +6.5 76% · Werder Bremen +4.5 28%  
-🧩 Crear apuesta: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 córners de Werder Bremen → prob. 61%, cuota justa 1.65 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 córners de Werder Bremen + Más de 2.5 goles + Más de 6.5 tiros a puerta de Bayern Munich → prob. 39%, cuota justa 2.55  
-🎯 Simulada (con cuota: Más de 2.5 goles + Más de 6.5 tiros a puerta de Bayern Munich): cuota Unibet aprox. 1.82 (producto de piernas) · prob. 62% · ventaja +13% → 1 u en la banca de simulación  
-
-## Bayern Munich vs Werder Bremen — 18/12 · 20:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Más de 10.5 córners** @ **1.89** (Unibet) · prob 52% vs casas 49% · ventaja -1%
-
-- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 3.06 - 1.00)  
-1 79% · X 14% · 2 8%  
-1X 92% · X2 21% · 12 86%  
-+1.5 92% · +2.5 77% · +3.5 58% · Ambos marcan 61%  
-Marcadores: 3-1 8% · 3-0 8% · 2-1 8% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Bayern Munich ✅➖➖✅❌ | Werder Bremen ❌✅➖❌❌  
-• H2H: 40 desde 2005: 30V-6E-4D · 3.7 goles/partido · +2.5 en 70%  
-• Bajas: Bayern Munich: 3 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Werder Bremen: 4 fuera, 3 duda (Marco Friedl, Felix Agu, Keke Topp)  
-• Favorito de las casas: Bayern Munich @ 1.34  
-📐 **Estadísticas esperadas**  
-Córners 8.3 - 3.0: total +10.5 56% · Bayern Munich +5.5 75% · Werder Bremen +4.5 20%  
-Tarjetas 1.4 - 1.9: total +4.5 24% · Bayern Munich +2.5 16% · Werder Bremen +2.5 29%  
-Faltas 8.4 - 7.8: total +21.5 11% · Bayern Munich +10.5 23% · Werder Bremen +10.5 17%  
-Tiros a puerta 9.1 - 3.5: total +10.5 69% · Bayern Munich +6.5 76% · Werder Bremen +4.5 28%  
-🧩 Crear apuesta: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 córners de Werder Bremen → prob. 61%, cuota justa 1.65 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 córners de Werder Bremen + Más de 2.5 goles + Más de 6.5 tiros a puerta de Bayern Munich → prob. 39%, cuota justa 2.55  
-🎯 Simulada (con cuota: Más de 2.5 goles + Más de 6.5 tiros a puerta de Bayern Munich): cuota Unibet aprox. 1.82 (producto de piernas) · prob. 62% · ventaja +13% → 1 u en la banca de simulación  
-
-## Bayern Munich vs Werder Bremen — 18/12 · 20:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Menos de 14.5 córners** @ **1.11** (Unibet) · prob 82% vs casas 82% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 3.06 - 1.00)  
-1 79% · X 14% · 2 8%  
-1X 92% · X2 21% · 12 86%  
-+1.5 92% · +2.5 77% · +3.5 58% · Ambos marcan 61%  
-Marcadores: 3-1 8% · 3-0 8% · 2-1 8% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Bayern Munich ✅➖➖✅❌ | Werder Bremen ❌✅➖❌❌  
-• H2H: 40 desde 2005: 30V-6E-4D · 3.7 goles/partido · +2.5 en 70%  
-• Bajas: Bayern Munich: 3 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Werder Bremen: 4 fuera, 3 duda (Marco Friedl, Felix Agu, Keke Topp)  
-• Favorito de las casas: Bayern Munich @ 1.34  
-📐 **Estadísticas esperadas**  
-Córners 8.3 - 3.0: total +10.5 56% · Bayern Munich +5.5 75% · Werder Bremen +4.5 20%  
-Tarjetas 1.4 - 1.9: total +4.5 24% · Bayern Munich +2.5 16% · Werder Bremen +2.5 29%  
-Faltas 8.4 - 7.8: total +21.5 11% · Bayern Munich +10.5 23% · Werder Bremen +10.5 17%  
-Tiros a puerta 9.1 - 3.5: total +10.5 69% · Bayern Munich +6.5 76% · Werder Bremen +4.5 28%  
-🧩 Crear apuesta: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 córners de Werder Bremen → prob. 61%, cuota justa 1.65 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 córners de Werder Bremen + Más de 2.5 goles + Más de 6.5 tiros a puerta de Bayern Munich → prob. 39%, cuota justa 2.55  
-🎯 Simulada (con cuota: Más de 2.5 goles + Más de 6.5 tiros a puerta de Bayern Munich): cuota Unibet aprox. 1.82 (producto de piernas) · prob. 62% · ventaja +13% → 1 u en la banca de simulación  
-
-## Bayern Munich vs Werder Bremen — 18/12 · 20:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Más de 1.5 córners de Werder Bremen** @ **1.26** (Unibet) · prob 74% vs casas 72% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 3.06 - 1.00)  
-1 79% · X 14% · 2 8%  
-1X 92% · X2 21% · 12 86%  
-+1.5 92% · +2.5 77% · +3.5 58% · Ambos marcan 61%  
-Marcadores: 3-1 8% · 3-0 8% · 2-1 8% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Bayern Munich ✅➖➖✅❌ | Werder Bremen ❌✅➖❌❌  
-• H2H: 40 desde 2005: 30V-6E-4D · 3.7 goles/partido · +2.5 en 70%  
-• Bajas: Bayern Munich: 3 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Werder Bremen: 4 fuera, 3 duda (Marco Friedl, Felix Agu, Keke Topp)  
-• Favorito de las casas: Bayern Munich @ 1.34  
-📐 **Estadísticas esperadas**  
-Córners 8.3 - 3.0: total +10.5 56% · Bayern Munich +5.5 75% · Werder Bremen +4.5 20%  
-Tarjetas 1.4 - 1.9: total +4.5 24% · Bayern Munich +2.5 16% · Werder Bremen +2.5 29%  
-Faltas 8.4 - 7.8: total +21.5 11% · Bayern Munich +10.5 23% · Werder Bremen +10.5 17%  
-Tiros a puerta 9.1 - 3.5: total +10.5 69% · Bayern Munich +6.5 76% · Werder Bremen +4.5 28%  
-🧩 Crear apuesta: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 córners de Werder Bremen → prob. 61%, cuota justa 1.65 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 córners de Werder Bremen + Más de 2.5 goles + Más de 6.5 tiros a puerta de Bayern Munich → prob. 39%, cuota justa 2.55  
-🎯 Simulada (con cuota: Más de 2.5 goles + Más de 6.5 tiros a puerta de Bayern Munich): cuota Unibet aprox. 1.82 (producto de piernas) · prob. 62% · ventaja +13% → 1 u en la banca de simulación  
-
-## Bayern Munich vs Werder Bremen — 18/12 · 20:30
-
-👀 candidata · 🇩🇪 Bundesliga · **Menos de 5.5 córners de Werder Bremen** @ **1.05** (Unibet) · prob 88% vs casas 86% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 3.06 - 1.00)  
-1 79% · X 14% · 2 8%  
-1X 92% · X2 21% · 12 86%  
-+1.5 92% · +2.5 77% · +3.5 58% · Ambos marcan 61%  
-Marcadores: 3-1 8% · 3-0 8% · 2-1 8% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Bayern Munich ✅➖➖✅❌ | Werder Bremen ❌✅➖❌❌  
-• H2H: 40 desde 2005: 30V-6E-4D · 3.7 goles/partido · +2.5 en 70%  
-• Bajas: Bayern Munich: 3 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Werder Bremen: 4 fuera, 3 duda (Marco Friedl, Felix Agu, Keke Topp)  
-• Favorito de las casas: Bayern Munich @ 1.34  
-📐 **Estadísticas esperadas**  
-Córners 8.3 - 3.0: total +10.5 56% · Bayern Munich +5.5 75% · Werder Bremen +4.5 20%  
-Tarjetas 1.4 - 1.9: total +4.5 24% · Bayern Munich +2.5 16% · Werder Bremen +2.5 29%  
-Faltas 8.4 - 7.8: total +21.5 11% · Bayern Munich +10.5 23% · Werder Bremen +10.5 17%  
-Tiros a puerta 9.1 - 3.5: total +10.5 69% · Bayern Munich +6.5 76% · Werder Bremen +4.5 28%  
-🧩 Crear apuesta: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 córners de Werder Bremen → prob. 61%, cuota justa 1.65 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 21.5 faltas + Menos de 2.5 tarjetas de Bayern Munich + Menos de 4.5 córners de Werder Bremen + Más de 2.5 goles + Más de 6.5 tiros a puerta de Bayern Munich → prob. 39%, cuota justa 2.55  
-🎯 Simulada (con cuota: Más de 2.5 goles + Más de 6.5 tiros a puerta de Bayern Munich): cuota Unibet aprox. 1.82 (producto de piernas) · prob. 62% · ventaja +13% → 1 u en la banca de simulación  
-
-## Verona vs Cremonese — 18/12 · 20:30
-
-👀 candidata · 🇮🇹 Serie B · **Cremonese +0.5 (hándicap asiático)** @ **1.98** (mejor del mercado) · prob 49% vs casas 48% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.42 - 1.29)  
-1 45% · X 29% · 2 27%  
-1X 73% · X2 55% · 12 71%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Verona ❌➖➖✅❌ | Cremonese ❌✅➖➖➖  
-• H2H: 8 desde 2005: 3V-5E-0D · 1.4 goles/partido · +2.5 en 0%  
-• Bajas: Verona: 1 fuera, 2 duda (Cheikh Niasse); Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti)  
-• Favorito de las casas: Verona @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.0: total +9.5 52% · Verona +5.5 50% · Cremonese +4.5 37%  
-Tarjetas 2.3 - 2.5: total +4.5 51% · Verona +2.5 40% · Cremonese +2.5 46%  
-Faltas 13.2 - 11.6: total +26.5 37% · Verona +13.5 45% · Cremonese +13.5 29%  
-Tiros a puerta 5.7 - 3.6: total +9.5 45% · Verona +5.5 50% · Cremonese +4.5 30%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Cremonese + Menos de 4.5 tiros a puerta de Cremonese + Menos de 4.5 córners de Cremonese → prob. 33%, cuota justa 3.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Cremonese + Menos de 4.5 tiros a puerta de Cremonese + Menos de 4.5 córners de Cremonese + Menos de 2.5 tarjetas de Verona → prob. 21%, cuota justa 4.85  
-
-## Verona vs Cremonese — 18/12 · 20:30
-
-👀 candidata · 🇮🇹 Serie B · **Más de 5.5 córners de Verona** @ **1.95** (Unibet) · prob 48% vs casas 46% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.42 - 1.29)  
-1 45% · X 29% · 2 27%  
-1X 73% · X2 55% · 12 71%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Verona ❌➖➖✅❌ | Cremonese ❌✅➖➖➖  
-• H2H: 8 desde 2005: 3V-5E-0D · 1.4 goles/partido · +2.5 en 0%  
-• Bajas: Verona: 1 fuera, 2 duda (Cheikh Niasse); Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti)  
-• Favorito de las casas: Verona @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.0: total +9.5 52% · Verona +5.5 50% · Cremonese +4.5 37%  
-Tarjetas 2.3 - 2.5: total +4.5 51% · Verona +2.5 40% · Cremonese +2.5 46%  
-Faltas 13.2 - 11.6: total +26.5 37% · Verona +13.5 45% · Cremonese +13.5 29%  
-Tiros a puerta 5.7 - 3.6: total +9.5 45% · Verona +5.5 50% · Cremonese +4.5 30%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Cremonese + Menos de 4.5 tiros a puerta de Cremonese + Menos de 4.5 córners de Cremonese → prob. 33%, cuota justa 3.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Cremonese + Menos de 4.5 tiros a puerta de Cremonese + Menos de 4.5 córners de Cremonese + Menos de 2.5 tarjetas de Verona → prob. 21%, cuota justa 4.85  
-
-## Verona vs Cremonese — 18/12 · 20:30
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 5.5 córners de Verona** @ **1.66** (Unibet) · prob 52% vs casas 54% · ventaja -14%
-
-- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.42 - 1.29)  
-1 45% · X 29% · 2 27%  
-1X 73% · X2 55% · 12 71%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Verona ❌➖➖✅❌ | Cremonese ❌✅➖➖➖  
-• H2H: 8 desde 2005: 3V-5E-0D · 1.4 goles/partido · +2.5 en 0%  
-• Bajas: Verona: 1 fuera, 2 duda (Cheikh Niasse); Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti)  
-• Favorito de las casas: Verona @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.0: total +9.5 52% · Verona +5.5 50% · Cremonese +4.5 37%  
-Tarjetas 2.3 - 2.5: total +4.5 51% · Verona +2.5 40% · Cremonese +2.5 46%  
-Faltas 13.2 - 11.6: total +26.5 37% · Verona +13.5 45% · Cremonese +13.5 29%  
-Tiros a puerta 5.7 - 3.6: total +9.5 45% · Verona +5.5 50% · Cremonese +4.5 30%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Cremonese + Menos de 4.5 tiros a puerta de Cremonese + Menos de 4.5 córners de Cremonese → prob. 33%, cuota justa 3.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Cremonese + Menos de 4.5 tiros a puerta de Cremonese + Menos de 4.5 córners de Cremonese + Menos de 2.5 tarjetas de Verona → prob. 21%, cuota justa 4.85  
-
-## Verona vs Cremonese — 18/12 · 20:30
-
-👀 candidata · 🇮🇹 Serie B · **Más de 3.5 córners de Cremonese** @ **1.68** (Unibet) · prob 53% vs casas 54% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.42 - 1.29)  
-1 45% · X 29% · 2 27%  
-1X 73% · X2 55% · 12 71%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Verona ❌➖➖✅❌ | Cremonese ❌✅➖➖➖  
-• H2H: 8 desde 2005: 3V-5E-0D · 1.4 goles/partido · +2.5 en 0%  
-• Bajas: Verona: 1 fuera, 2 duda (Cheikh Niasse); Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti)  
-• Favorito de las casas: Verona @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.0: total +9.5 52% · Verona +5.5 50% · Cremonese +4.5 37%  
-Tarjetas 2.3 - 2.5: total +4.5 51% · Verona +2.5 40% · Cremonese +2.5 46%  
-Faltas 13.2 - 11.6: total +26.5 37% · Verona +13.5 45% · Cremonese +13.5 29%  
-Tiros a puerta 5.7 - 3.6: total +9.5 45% · Verona +5.5 50% · Cremonese +4.5 30%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Cremonese + Menos de 4.5 tiros a puerta de Cremonese + Menos de 4.5 córners de Cremonese → prob. 33%, cuota justa 3.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Cremonese + Menos de 4.5 tiros a puerta de Cremonese + Menos de 4.5 córners de Cremonese + Menos de 2.5 tarjetas de Verona → prob. 21%, cuota justa 4.85  
-
-## Verona vs Cremonese — 18/12 · 20:30
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Cremonese** @ **1.48** (Unibet) · prob 62% vs casas 61% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.42 - 1.29)  
-1 45% · X 29% · 2 27%  
-1X 73% · X2 55% · 12 71%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Verona ❌➖➖✅❌ | Cremonese ❌✅➖➖➖  
-• H2H: 8 desde 2005: 3V-5E-0D · 1.4 goles/partido · +2.5 en 0%  
-• Bajas: Verona: 1 fuera, 2 duda (Cheikh Niasse); Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti)  
-• Favorito de las casas: Verona @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.0: total +9.5 52% · Verona +5.5 50% · Cremonese +4.5 37%  
-Tarjetas 2.3 - 2.5: total +4.5 51% · Verona +2.5 40% · Cremonese +2.5 46%  
-Faltas 13.2 - 11.6: total +26.5 37% · Verona +13.5 45% · Cremonese +13.5 29%  
-Tiros a puerta 5.7 - 3.6: total +9.5 45% · Verona +5.5 50% · Cremonese +4.5 30%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Cremonese + Menos de 4.5 tiros a puerta de Cremonese + Menos de 4.5 córners de Cremonese → prob. 33%, cuota justa 3.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Cremonese + Menos de 4.5 tiros a puerta de Cremonese + Menos de 4.5 córners de Cremonese + Menos de 2.5 tarjetas de Verona → prob. 21%, cuota justa 4.85  
-
-## Verona vs Cremonese — 18/12 · 20:30
-
-👀 candidata · 🇮🇹 Serie B · **Más de 8.5 córners** @ **1.52** (Unibet) · prob 61% vs casas 59% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.42 - 1.29)  
-1 45% · X 29% · 2 27%  
-1X 73% · X2 55% · 12 71%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Verona ❌➖➖✅❌ | Cremonese ❌✅➖➖➖  
-• H2H: 8 desde 2005: 3V-5E-0D · 1.4 goles/partido · +2.5 en 0%  
-• Bajas: Verona: 1 fuera, 2 duda (Cheikh Niasse); Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti)  
-• Favorito de las casas: Verona @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.0: total +9.5 52% · Verona +5.5 50% · Cremonese +4.5 37%  
-Tarjetas 2.3 - 2.5: total +4.5 51% · Verona +2.5 40% · Cremonese +2.5 46%  
-Faltas 13.2 - 11.6: total +26.5 37% · Verona +13.5 45% · Cremonese +13.5 29%  
-Tiros a puerta 5.7 - 3.6: total +9.5 45% · Verona +5.5 50% · Cremonese +4.5 30%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Cremonese + Menos de 4.5 tiros a puerta de Cremonese + Menos de 4.5 córners de Cremonese → prob. 33%, cuota justa 3.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Cremonese + Menos de 4.5 tiros a puerta de Cremonese + Menos de 4.5 córners de Cremonese + Menos de 2.5 tarjetas de Verona → prob. 21%, cuota justa 4.85  
-
-## Verona vs Cremonese — 18/12 · 20:30
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 10.5 córners** @ **1.47** (Unibet) · prob 60% vs casas 61% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.42 - 1.29)  
-1 45% · X 29% · 2 27%  
-1X 73% · X2 55% · 12 71%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 56%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Verona ❌➖➖✅❌ | Cremonese ❌✅➖➖➖  
-• H2H: 8 desde 2005: 3V-5E-0D · 1.4 goles/partido · +2.5 en 0%  
-• Bajas: Verona: 1 fuera, 2 duda (Cheikh Niasse); Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti)  
-• Favorito de las casas: Verona @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 4.0: total +9.5 52% · Verona +5.5 50% · Cremonese +4.5 37%  
-Tarjetas 2.3 - 2.5: total +4.5 51% · Verona +2.5 40% · Cremonese +2.5 46%  
-Faltas 13.2 - 11.6: total +26.5 37% · Verona +13.5 45% · Cremonese +13.5 29%  
-Tiros a puerta 5.7 - 3.6: total +9.5 45% · Verona +5.5 50% · Cremonese +4.5 30%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Cremonese + Menos de 4.5 tiros a puerta de Cremonese + Menos de 4.5 córners de Cremonese → prob. 33%, cuota justa 3.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Cremonese + Menos de 4.5 tiros a puerta de Cremonese + Menos de 4.5 córners de Cremonese + Menos de 2.5 tarjetas de Verona → prob. 21%, cuota justa 4.85  
-
-## Antwerp vs Oud-Heverlee Leuven — 18/12 · 20:45
-
-👀 candidata · 🇧🇪 Pro League · **Antwerp +0 (hándicap asiático)** @ **1.90** (mejor del mercado) · prob 51% vs casas 50% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 1.07)  
-1 39% · X 29% · 2 32%  
-1X 68% · X2 61% · 12 71%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 54%  
-Marcadores: 1-1 12% · 1-0 10% · 2-1 10% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Antwerp ❌➖➖❌➖ | Oud-Heverlee Leuven ✅✅❌➖✅  
-• H2H: 14 desde 2020: 6V-5E-3D · 2.8 goles/partido · +2.5 en 43%  
-• Bajas: Antwerp: sin bajas; Oud-Heverlee Leuven: sin bajas  
-• Favorito de las casas: Antwerp @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 6.0 - 4.4: total +10.5 46% · Antwerp +5.5 51% · Oud-Heverlee Leuven +4.5 44%  
-Tarjetas 1.9 - 2.4: total +4.5 43% · Antwerp +2.5 30% · Oud-Heverlee Leuven +2.5 44%  
-Faltas 12.9 - 12.3: total +22.5 67% · Antwerp +11.5 62% · Oud-Heverlee Leuven +11.5 56%  
-Tiros a puerta 4.9 - 4.5: total +9.5 45% · Antwerp +5.5 36% · Oud-Heverlee Leuven +4.5 45%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Antwerp + Más de 22.5 faltas + Menos de 5.5 tiros a puerta de Antwerp → prob. 28%, cuota justa 3.54 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Antwerp + Más de 22.5 faltas + Menos de 5.5 tiros a puerta de Antwerp + Menos de 4.5 córners de Oud-Heverlee Leuven → prob. 15%, cuota justa 6.56  
-
-## Lecce vs Inter — 18/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Gana Inter** @ **1.30** (Bwin) · prob 76% vs casas 76% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.67 - 2.36)  
-1 10% · X 17% · 2 72%  
-1X 28% · X2 90% · 12 83%  
-+1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 45%  
-Marcadores: 0-2 13% · 0-1 11% · 0-3 11% · 1-2 9%  
-🔎 **Claves**  
-• Forma: Lecce ➖❌❌✅❌ | Inter ✅➖✅➖➖  
-• H2H: 18 desde 2005: 1V-2E-15D · 2.4 goles/partido · +2.5 en 39%  
-• Bajas: Lecce: 2 fuera, 2 duda (Santiago Pierotti, Filip Marchwinski); Inter: 1 fuera, 3 duda (Hakan Calhanoglu)  
-• Favorito de las casas: Inter @ 1.30  
-📐 **Estadísticas esperadas**  
-Córners 3.7 - 6.0: total +9.5 50% · Lecce +5.5 20% · Inter +4.5 65%  
-Tarjetas 2.0 - 1.6: total +3.5 49% · Lecce +1.5 60% · Inter +2.5 22%  
-Faltas 12.1 - 11.3: total +22.5 55% · Lecce +11.5 54% · Inter +11.5 46%  
-Tiros a puerta 3.4 - 6.4: total +9.5 51% · Lecce +5.5 14% · Inter +4.5 74%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce + Menos de 2.5 tarjetas de Inter → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce + Menos de 2.5 tarjetas de Inter + Más de 2.5 goles + Más de 22.5 faltas → prob. 16%, cuota justa 6.25  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Lecce + Menos de 2.5 tarjetas de Inter): cuota Unibet aprox. 1.24 (producto de piernas) · prob. 63% · ventaja -22%  
-
-## Lecce vs Inter — 18/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners** @ **1.13** (Unibet) · prob 82% vs casas 81% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.67 - 2.36)  
-1 10% · X 17% · 2 72%  
-1X 28% · X2 90% · 12 83%  
-+1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 45%  
-Marcadores: 0-2 13% · 0-1 11% · 0-3 11% · 1-2 9%  
-🔎 **Claves**  
-• Forma: Lecce ➖❌❌✅❌ | Inter ✅➖✅➖➖  
-• H2H: 18 desde 2005: 1V-2E-15D · 2.4 goles/partido · +2.5 en 39%  
-• Bajas: Lecce: 2 fuera, 2 duda (Santiago Pierotti, Filip Marchwinski); Inter: 1 fuera, 3 duda (Hakan Calhanoglu)  
-• Favorito de las casas: Inter @ 1.30  
-📐 **Estadísticas esperadas**  
-Córners 3.7 - 6.0: total +9.5 50% · Lecce +5.5 20% · Inter +4.5 65%  
-Tarjetas 2.0 - 1.6: total +3.5 49% · Lecce +1.5 60% · Inter +2.5 22%  
-Faltas 12.1 - 11.3: total +22.5 55% · Lecce +11.5 54% · Inter +11.5 46%  
-Tiros a puerta 3.4 - 6.4: total +9.5 51% · Lecce +5.5 14% · Inter +4.5 74%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce + Menos de 2.5 tarjetas de Inter → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce + Menos de 2.5 tarjetas de Inter + Más de 2.5 goles + Más de 22.5 faltas → prob. 16%, cuota justa 6.25  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Lecce + Menos de 2.5 tarjetas de Inter): cuota Unibet aprox. 1.24 (producto de piernas) · prob. 63% · ventaja -22%  
-
-## Lecce vs Inter — 18/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 11.5 córners** @ **1.36** (Unibet) · prob 70% vs casas 68% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.67 - 2.36)  
-1 10% · X 17% · 2 72%  
-1X 28% · X2 90% · 12 83%  
-+1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 45%  
-Marcadores: 0-2 13% · 0-1 11% · 0-3 11% · 1-2 9%  
-🔎 **Claves**  
-• Forma: Lecce ➖❌❌✅❌ | Inter ✅➖✅➖➖  
-• H2H: 18 desde 2005: 1V-2E-15D · 2.4 goles/partido · +2.5 en 39%  
-• Bajas: Lecce: 2 fuera, 2 duda (Santiago Pierotti, Filip Marchwinski); Inter: 1 fuera, 3 duda (Hakan Calhanoglu)  
-• Favorito de las casas: Inter @ 1.30  
-📐 **Estadísticas esperadas**  
-Córners 3.7 - 6.0: total +9.5 50% · Lecce +5.5 20% · Inter +4.5 65%  
-Tarjetas 2.0 - 1.6: total +3.5 49% · Lecce +1.5 60% · Inter +2.5 22%  
-Faltas 12.1 - 11.3: total +22.5 55% · Lecce +11.5 54% · Inter +11.5 46%  
-Tiros a puerta 3.4 - 6.4: total +9.5 51% · Lecce +5.5 14% · Inter +4.5 74%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce + Menos de 2.5 tarjetas de Inter → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce + Menos de 2.5 tarjetas de Inter + Más de 2.5 goles + Más de 22.5 faltas → prob. 16%, cuota justa 6.25  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Lecce + Menos de 2.5 tarjetas de Inter): cuota Unibet aprox. 1.24 (producto de piernas) · prob. 63% · ventaja -22%  
-
-## Lecce vs Inter — 18/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Más de 3.5 córners de Lecce** @ **2.06** (Unibet) · prob 47% vs casas 45% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.67 - 2.36)  
-1 10% · X 17% · 2 72%  
-1X 28% · X2 90% · 12 83%  
-+1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 45%  
-Marcadores: 0-2 13% · 0-1 11% · 0-3 11% · 1-2 9%  
-🔎 **Claves**  
-• Forma: Lecce ➖❌❌✅❌ | Inter ✅➖✅➖➖  
-• H2H: 18 desde 2005: 1V-2E-15D · 2.4 goles/partido · +2.5 en 39%  
-• Bajas: Lecce: 2 fuera, 2 duda (Santiago Pierotti, Filip Marchwinski); Inter: 1 fuera, 3 duda (Hakan Calhanoglu)  
-• Favorito de las casas: Inter @ 1.30  
-📐 **Estadísticas esperadas**  
-Córners 3.7 - 6.0: total +9.5 50% · Lecce +5.5 20% · Inter +4.5 65%  
-Tarjetas 2.0 - 1.6: total +3.5 49% · Lecce +1.5 60% · Inter +2.5 22%  
-Faltas 12.1 - 11.3: total +22.5 55% · Lecce +11.5 54% · Inter +11.5 46%  
-Tiros a puerta 3.4 - 6.4: total +9.5 51% · Lecce +5.5 14% · Inter +4.5 74%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce + Menos de 2.5 tarjetas de Inter → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce + Menos de 2.5 tarjetas de Inter + Más de 2.5 goles + Más de 22.5 faltas → prob. 16%, cuota justa 6.25  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Lecce + Menos de 2.5 tarjetas de Inter): cuota Unibet aprox. 1.24 (producto de piernas) · prob. 63% · ventaja -22%  
-
-## Lecce vs Inter — 18/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 6.5 córners de Lecce** @ **1.05** (Unibet) · prob 88% vs casas 87% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.67 - 2.36)  
-1 10% · X 17% · 2 72%  
-1X 28% · X2 90% · 12 83%  
-+1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 45%  
-Marcadores: 0-2 13% · 0-1 11% · 0-3 11% · 1-2 9%  
-🔎 **Claves**  
-• Forma: Lecce ➖❌❌✅❌ | Inter ✅➖✅➖➖  
-• H2H: 18 desde 2005: 1V-2E-15D · 2.4 goles/partido · +2.5 en 39%  
-• Bajas: Lecce: 2 fuera, 2 duda (Santiago Pierotti, Filip Marchwinski); Inter: 1 fuera, 3 duda (Hakan Calhanoglu)  
-• Favorito de las casas: Inter @ 1.30  
-📐 **Estadísticas esperadas**  
-Córners 3.7 - 6.0: total +9.5 50% · Lecce +5.5 20% · Inter +4.5 65%  
-Tarjetas 2.0 - 1.6: total +3.5 49% · Lecce +1.5 60% · Inter +2.5 22%  
-Faltas 12.1 - 11.3: total +22.5 55% · Lecce +11.5 54% · Inter +11.5 46%  
-Tiros a puerta 3.4 - 6.4: total +9.5 51% · Lecce +5.5 14% · Inter +4.5 74%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce + Menos de 2.5 tarjetas de Inter → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce + Menos de 2.5 tarjetas de Inter + Más de 2.5 goles + Más de 22.5 faltas → prob. 16%, cuota justa 6.25  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Lecce + Menos de 2.5 tarjetas de Inter): cuota Unibet aprox. 1.24 (producto de piernas) · prob. 63% · ventaja -22%  
-
-## Lecce vs Inter — 18/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Más de 3.5 córners de Inter** @ **1.16** (Unibet) · prob 79% vs casas 80% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.67 - 2.36)  
-1 10% · X 17% · 2 72%  
-1X 28% · X2 90% · 12 83%  
-+1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 45%  
-Marcadores: 0-2 13% · 0-1 11% · 0-3 11% · 1-2 9%  
-🔎 **Claves**  
-• Forma: Lecce ➖❌❌✅❌ | Inter ✅➖✅➖➖  
-• H2H: 18 desde 2005: 1V-2E-15D · 2.4 goles/partido · +2.5 en 39%  
-• Bajas: Lecce: 2 fuera, 2 duda (Santiago Pierotti, Filip Marchwinski); Inter: 1 fuera, 3 duda (Hakan Calhanoglu)  
-• Favorito de las casas: Inter @ 1.30  
-📐 **Estadísticas esperadas**  
-Córners 3.7 - 6.0: total +9.5 50% · Lecce +5.5 20% · Inter +4.5 65%  
-Tarjetas 2.0 - 1.6: total +3.5 49% · Lecce +1.5 60% · Inter +2.5 22%  
-Faltas 12.1 - 11.3: total +22.5 55% · Lecce +11.5 54% · Inter +11.5 46%  
-Tiros a puerta 3.4 - 6.4: total +9.5 51% · Lecce +5.5 14% · Inter +4.5 74%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce + Menos de 2.5 tarjetas de Inter → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce + Menos de 2.5 tarjetas de Inter + Más de 2.5 goles + Más de 22.5 faltas → prob. 16%, cuota justa 6.25  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Lecce + Menos de 2.5 tarjetas de Inter): cuota Unibet aprox. 1.24 (producto de piernas) · prob. 63% · ventaja -22%  
-
-## Lecce vs Inter — 18/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 5.5 córners de Inter** @ **2.16** (Unibet) · prob 46% vs casas 43% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.67 - 2.36)  
-1 10% · X 17% · 2 72%  
-1X 28% · X2 90% · 12 83%  
-+1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 45%  
-Marcadores: 0-2 13% · 0-1 11% · 0-3 11% · 1-2 9%  
-🔎 **Claves**  
-• Forma: Lecce ➖❌❌✅❌ | Inter ✅➖✅➖➖  
-• H2H: 18 desde 2005: 1V-2E-15D · 2.4 goles/partido · +2.5 en 39%  
-• Bajas: Lecce: 2 fuera, 2 duda (Santiago Pierotti, Filip Marchwinski); Inter: 1 fuera, 3 duda (Hakan Calhanoglu)  
-• Favorito de las casas: Inter @ 1.30  
-📐 **Estadísticas esperadas**  
-Córners 3.7 - 6.0: total +9.5 50% · Lecce +5.5 20% · Inter +4.5 65%  
-Tarjetas 2.0 - 1.6: total +3.5 49% · Lecce +1.5 60% · Inter +2.5 22%  
-Faltas 12.1 - 11.3: total +22.5 55% · Lecce +11.5 54% · Inter +11.5 46%  
-Tiros a puerta 3.4 - 6.4: total +9.5 51% · Lecce +5.5 14% · Inter +4.5 74%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce + Menos de 2.5 tarjetas de Inter → prob. 56%, cuota justa 1.79 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Lecce + Menos de 5.5 córners de Lecce + Menos de 2.5 tarjetas de Inter + Más de 2.5 goles + Más de 22.5 faltas → prob. 16%, cuota justa 6.25  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Lecce + Menos de 2.5 tarjetas de Inter): cuota Unibet aprox. 1.24 (producto de piernas) · prob. 63% · ventaja -22%  
+Actualizado 18/12/2026 20:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## West Brom vs Sheffield United — 18/12 · 21:00
 
@@ -10200,6 +9636,163 @@ Faltas 12.7 - 9.6: total +22.5 46% · Bochum +11.5 60% · Magdeburg +11.5 27%
 Tiros a puerta 6.0 - 4.4: total +10.5 46% · Bochum +5.5 53% · Magdeburg +4.5 44%  
 🧩 Crear apuesta: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Magdeburg → prob. 11%, cuota justa 9.13  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Magdeburg + Más de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 42% · ventaja -2%  
+
+## Bochum vs Magdeburg — 19/12 · 20:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Más de 3.5 córners de Magdeburg** @ **1.41** (Unibet) · prob 63% vs casas 65% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.60 - 1.50)  
+1 41% · X 28% · 2 31%  
+1X 69% · X2 59% · 12 72%  
++1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Bochum ✅❌✅✅✅ | Magdeburg ✅✅✅✅➖  
+• H2H: 4 desde 2018: 2V-1E-1D · 3.2 goles/partido · +2.5 en 50%  
+• Bajas: Bochum: 0 fuera, 1 duda; Magdeburg: 0 fuera, 3 duda  
+• Favorito de las casas: Bochum @ 2.37  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.5: total +10.5 45% · Bochum +5.5 49% · Magdeburg +5.5 31%  
+Tarjetas 2.0 - 2.2: total +4.5 40% · Bochum +2.5 32% · Magdeburg +2.5 37%  
+Faltas 12.7 - 9.6: total +22.5 46% · Bochum +11.5 60% · Magdeburg +11.5 27%  
+Tiros a puerta 6.0 - 4.4: total +10.5 46% · Bochum +5.5 53% · Magdeburg +4.5 44%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Magdeburg → prob. 11%, cuota justa 9.13  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Magdeburg + Más de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 42% · ventaja -2%  
+
+## Bochum vs Magdeburg — 19/12 · 20:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 4.5 córners de Magdeburg** @ **1.88** (Unibet) · prob 52% vs casas 49% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.60 - 1.50)  
+1 41% · X 28% · 2 31%  
+1X 69% · X2 59% · 12 72%  
++1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Bochum ✅❌✅✅✅ | Magdeburg ✅✅✅✅➖  
+• H2H: 4 desde 2018: 2V-1E-1D · 3.2 goles/partido · +2.5 en 50%  
+• Bajas: Bochum: 0 fuera, 1 duda; Magdeburg: 0 fuera, 3 duda  
+• Favorito de las casas: Bochum @ 2.37  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.5: total +10.5 45% · Bochum +5.5 49% · Magdeburg +5.5 31%  
+Tarjetas 2.0 - 2.2: total +4.5 40% · Bochum +2.5 32% · Magdeburg +2.5 37%  
+Faltas 12.7 - 9.6: total +22.5 46% · Bochum +11.5 60% · Magdeburg +11.5 27%  
+Tiros a puerta 6.0 - 4.4: total +10.5 46% · Bochum +5.5 53% · Magdeburg +4.5 44%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Magdeburg → prob. 11%, cuota justa 9.13  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Magdeburg + Más de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 42% · ventaja -2%  
+
+## Bochum vs Magdeburg — 19/12 · 20:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Más de 5.5 córners de Bochum** @ **2.12** (Unibet) · prob 46% vs casas 43% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.60 - 1.50)  
+1 41% · X 28% · 2 31%  
+1X 69% · X2 59% · 12 72%  
++1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Bochum ✅❌✅✅✅ | Magdeburg ✅✅✅✅➖  
+• H2H: 4 desde 2018: 2V-1E-1D · 3.2 goles/partido · +2.5 en 50%  
+• Bajas: Bochum: 0 fuera, 1 duda; Magdeburg: 0 fuera, 3 duda  
+• Favorito de las casas: Bochum @ 2.37  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.5: total +10.5 45% · Bochum +5.5 49% · Magdeburg +5.5 31%  
+Tarjetas 2.0 - 2.2: total +4.5 40% · Bochum +2.5 32% · Magdeburg +2.5 37%  
+Faltas 12.7 - 9.6: total +22.5 46% · Bochum +11.5 60% · Magdeburg +11.5 27%  
+Tiros a puerta 6.0 - 4.4: total +10.5 46% · Bochum +5.5 53% · Magdeburg +4.5 44%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Magdeburg → prob. 11%, cuota justa 9.13  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Magdeburg + Más de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 42% · ventaja -2%  
+
+## Bochum vs Magdeburg — 19/12 · 20:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 6.5 córners de Bochum** @ **1.35** (Unibet) · prob 66% vs casas 68% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.60 - 1.50)  
+1 41% · X 28% · 2 31%  
+1X 69% · X2 59% · 12 72%  
++1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Bochum ✅❌✅✅✅ | Magdeburg ✅✅✅✅➖  
+• H2H: 4 desde 2018: 2V-1E-1D · 3.2 goles/partido · +2.5 en 50%  
+• Bajas: Bochum: 0 fuera, 1 duda; Magdeburg: 0 fuera, 3 duda  
+• Favorito de las casas: Bochum @ 2.37  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.5: total +10.5 45% · Bochum +5.5 49% · Magdeburg +5.5 31%  
+Tarjetas 2.0 - 2.2: total +4.5 40% · Bochum +2.5 32% · Magdeburg +2.5 37%  
+Faltas 12.7 - 9.6: total +22.5 46% · Bochum +11.5 60% · Magdeburg +11.5 27%  
+Tiros a puerta 6.0 - 4.4: total +10.5 46% · Bochum +5.5 53% · Magdeburg +4.5 44%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Magdeburg → prob. 11%, cuota justa 9.13  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Magdeburg + Más de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 42% · ventaja -2%  
+
+## Bochum vs Magdeburg — 19/12 · 20:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Más de 8.5 córners** @ **1.40** (Unibet) · prob 67% vs casas 65% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.60 - 1.50)  
+1 41% · X 28% · 2 31%  
+1X 69% · X2 59% · 12 72%  
++1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Bochum ✅❌✅✅✅ | Magdeburg ✅✅✅✅➖  
+• H2H: 4 desde 2018: 2V-1E-1D · 3.2 goles/partido · +2.5 en 50%  
+• Bajas: Bochum: 0 fuera, 1 duda; Magdeburg: 0 fuera, 3 duda  
+• Favorito de las casas: Bochum @ 2.37  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.5: total +10.5 45% · Bochum +5.5 49% · Magdeburg +5.5 31%  
+Tarjetas 2.0 - 2.2: total +4.5 40% · Bochum +2.5 32% · Magdeburg +2.5 37%  
+Faltas 12.7 - 9.6: total +22.5 46% · Bochum +11.5 60% · Magdeburg +11.5 27%  
+Tiros a puerta 6.0 - 4.4: total +10.5 46% · Bochum +5.5 53% · Magdeburg +4.5 44%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Magdeburg → prob. 11%, cuota justa 9.13  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Magdeburg + Más de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 42% · ventaja -2%  
+
+## Bochum vs Magdeburg — 19/12 · 20:30
+
+👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 11.5 córners** @ **1.42** (Unibet) · prob 65% vs casas 64% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.60 - 1.50)  
+1 41% · X 28% · 2 31%  
+1X 69% · X2 59% · 12 72%  
++1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Bochum ✅❌✅✅✅ | Magdeburg ✅✅✅✅➖  
+• H2H: 4 desde 2018: 2V-1E-1D · 3.2 goles/partido · +2.5 en 50%  
+• Bajas: Bochum: 0 fuera, 1 duda; Magdeburg: 0 fuera, 3 duda  
+• Favorito de las casas: Bochum @ 2.37  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.5: total +10.5 45% · Bochum +5.5 49% · Magdeburg +5.5 31%  
+Tarjetas 2.0 - 2.2: total +4.5 40% · Bochum +2.5 32% · Magdeburg +2.5 37%  
+Faltas 12.7 - 9.6: total +22.5 46% · Bochum +11.5 60% · Magdeburg +11.5 27%  
+Tiros a puerta 6.0 - 4.4: total +10.5 46% · Bochum +5.5 53% · Magdeburg +4.5 44%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Magdeburg → prob. 11%, cuota justa 9.13  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Magdeburg + Más de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 42% · ventaja -2%  
 
 ## Charleroi vs Genk — 19/12 · 20:45
 

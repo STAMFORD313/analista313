@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 18/12/2026 20:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Alabama Crimson Tide vs Cincinnati Bearcats — 18/12 · 20:30
-
-👀 candidata · 🏈 NCAA Football · **Más de 54.5 puntos** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **57.6** puntos · línea 54.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Alabama Crimson Tide ✅✅❌❌✅ | Cincinnati Bearcats ✅❌❌✅❌  
-• H2H: 1 desde 2021: 1-0  
-• Bajas: Alabama Crimson Tide: sin bajas; Cincinnati Bearcats: sin bajas  
-
-## Alabama Crimson Tide vs Cincinnati Bearcats — 18/12 · 20:30
-
-👀 candidata · 🏈 NCAA Football · **Alabama Crimson Tide -13.5** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Alabama Crimson Tide cubre -13.5 con prob. 51% (casas 51%)  
-🔎 **Claves**  
-• Forma: Alabama Crimson Tide ✅✅❌❌✅ | Cincinnati Bearcats ✅❌❌✅❌  
-• H2H: 1 desde 2021: 1-0  
-• Bajas: Alabama Crimson Tide: sin bajas; Cincinnati Bearcats: sin bajas  
-
-## Alabama Crimson Tide vs Cincinnati Bearcats — 18/12 · 20:30
-
-👀 candidata · 🏈 NCAA Football · **Gana Alabama Crimson Tide** @ **1.18** (DraftKings) · prob 81% vs casas 81% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Alabama Crimson Tide 88% · Gana Cincinnati Bearcats 12%  
-Casas: Alabama Crimson Tide 81% · Cincinnati Bearcats 19%  
-Hándicap ALA -13.5 · Total puntos 54.5  
-🔎 **Claves**  
-• Forma: Alabama Crimson Tide ✅✅❌❌✅ | Cincinnati Bearcats ✅❌❌✅❌  
-• H2H: 1 desde 2021: 1-0  
-• Bajas: Alabama Crimson Tide: sin bajas; Cincinnati Bearcats: sin bajas  
-• Favorito de las casas: Alabama Crimson Tide @ 1.18  
+Actualizado 18/12/2026 20:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## BYU Cougars vs Indiana Hoosiers — 19/12 · 02:00
 

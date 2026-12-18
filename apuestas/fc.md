@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 18/12/2026 20:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 18/12/2026 20:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## chevare vs Krkula — 18/12 · 20:22
+## Sena vs Linox — 18/12 · 20:55
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Krkula** @ **2.14** (Unibet) · prob 56% vs casas 41% · ventaja +20%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Linox** @ **3.10** (Unibet) · prob 36% vs casas 28% · ventaja +11%
 
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 108.553 partidos)  
-Goles esperados: chevare 3.18 · Krkula 3.83  
-Ganador: chevare 28% · empate 16% · Krkula 56%  
-Total: más de 7.5 goles 40% · menos 60%  
-Hándicap Krkula: −1.5 37% · −2.5 24%  
+📊 **Escenarios** (Poisson por jugador, 108.585 partidos)  
+Goles esperados: Sena 2.09 · Linox 2.11  
+Ganador: Sena 41% · empate 23% · Linox 36%  
+Total: más de 4.5 goles 41% · menos 59%  
+Hándicap Linox: −1.5 23% · −2.5 11%  
 🔎 **Claves**  
-• Forma: chevare ➖❌✅❌✅ | Krkula ❌❌❌❌➖  
-• Partidos: chevare 1118 | Krkula 1139  
-• Liga: Premier League  
-• Unibet: 1 2.25 · X 4.20 · 2 2.14 (sin margen 39%/21%/41%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.14 (+20%) · Paf España 2.14 (+20%)  
+• Forma: Sena ✅➖❌✅✅ | Linox ❌✅➖✅❌  
+• Partidos: Sena 1292 | Linox 1288  
+• Liga: Serie A  
+• Unibet: 1 2.28 · X 2.55 · 2 3.10 (sin margen 38%/34%/28%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.10 (+11%) · Paf España 3.10 (+11%)  
 
-## llulle vs lzrn — 18/12 · 20:22
+## llulle vs Dicca — 18/12 · 20:58
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana llulle** @ **2.48** (Unibet) · prob 43% vs casas 35% · ventaja +7%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Dicca** @ **2.50** (Unibet) · prob 53% vs casas 35% · ventaja +32%
 
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +32% (mín. 16% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 108.553 partidos)  
-Goles esperados: llulle 2.96 · lzrn 2.71  
-Ganador: llulle 43% · empate 20% · lzrn 37%  
-Total: más de 5.5 goles 50% · menos 50%  
-Hándicap llulle: −1.5 29% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 108.585 partidos)  
+Goles esperados: llulle 2.46 · Dicca 2.98  
+Ganador: llulle 28% · empate 19% · Dicca 53%  
+Total: más de 5.5 goles 46% · menos 54%  
+Hándicap Dicca: −1.5 33% · −2.5 19%  
 🔎 **Claves**  
-• Forma: llulle ❌✅✅❌❌ | lzrn ✅❌✅➖➖  
-• Partidos: llulle 1264 | lzrn 1189  
+• Forma: llulle ✅❌❌✅✅ | Dicca ✅✅➖✅❌  
+• Partidos: llulle 1266 | Dicca 1393  
 • Liga: Premier League  
-• Unibet: 1 2.48 · X 3.65 · 2 2.12 (sin margen 35%/24%/41%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.48 (+7%) · Paf España 2.48 (+7%)  
+• Unibet: 1 1.98 · X 4.10 · 2 2.50 (sin margen 44%/21%/35%) · ventaja +32%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.50 (+32%) · Paf España 2.50 (+32%)  
 
-## Dicca vs lzrn — 18/12 · 20:46
+## dani vs Han — 18/12 · 21:04
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Dicca** @ **1.82** (Unibet) · prob 60% vs casas 48% · ventaja +8%
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana dani** @ **2.07** (Unibet) · prob 56% vs casas 42% · ventaja +17%
 
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 108.553 partidos)  
-Goles esperados: Dicca 3.75 · lzrn 2.75  
-Ganador: Dicca 59% · empate 16% · lzrn 24%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap Dicca: −1.5 42% · −2.5 27%  
+📊 **Escenarios** (Poisson por jugador, 108.585 partidos)  
+Goles esperados: dani 3.60 · Han 2.76  
+Ganador: dani 56% · empate 17% · Han 27%  
+Total: más de 6.5 goles 45% · menos 55%  
+Hándicap dani: −1.5 39% · −2.5 25%  
 🔎 **Claves**  
-• Forma: Dicca ✅✅✅➖✅ | lzrn ✅❌✅➖➖  
-• Partidos: Dicca 1392 | lzrn 1189  
-• Liga: Premier League  
-• Unibet: 1 1.82 · X 4.30 · 2 2.75 (sin margen 48%/20%/32%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.82 (+8%) · Paf España 1.82 (+8%)  
+• Forma: dani ➖➖❌❌❌ | Han ❌❌✅✅❌  
+• Partidos: dani 331 | Han 454  
+• Liga: Europa League  
+• Unibet: 1 2.07 · X 4.90 · 2 2.18 (sin margen 42%/18%/40%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.07 (+17%) · Paf España 2.07 (+17%)  
 
