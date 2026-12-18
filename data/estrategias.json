@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-18 09:14",
- "n": 12200,
+ "fecha": "2026-12-18 09:42",
+ "n": 12201,
  "rentables": [
   {
    "segmento": "mercado=total · ventaja=0-5%",
@@ -266,11 +266,11 @@
   },
   {
    "segmento": "cuota=>2.5",
-   "n": 3331,
-   "roi": -0.1004,
+   "n": 3332,
+   "roi": -0.1007,
    "se": 0.0297,
    "roi_antigua": -0.1138,
-   "roi_nueva": -0.0849,
+   "roi_nueva": -0.0855,
    "clv": 0.0219,
    "clv_se": 0.0068,
    "clv_n": 390
@@ -375,11 +375,11 @@
   },
   {
    "segmento": "mercado=1X2 · cuota=>2.5",
-   "n": 2877,
-   "roi": -0.0933,
+   "n": 2878,
+   "roi": -0.0936,
    "se": 0.0328,
    "roi_antigua": -0.1002,
-   "roi_nueva": -0.0854,
+   "roi_nueva": -0.0861,
    "clv": 0.0415,
    "clv_se": 0.0063,
    "clv_n": 255
@@ -446,30 +446,30 @@
   },
   {
    "segmento": "mercado=1X2",
-   "n": 5564,
-   "roi": -0.0538,
+   "n": 5565,
+   "roi": -0.054,
    "se": 0.0193,
    "roi_antigua": -0.0744,
-   "roi_nueva": -0.0325,
+   "roi_nueva": -0.0328,
    "clv": 0.0176,
    "clv_se": 0.0029,
    "clv_n": 814
   },
   {
    "segmento": "deporte=🎮⚽ · cuota=>2.5",
-   "n": 2622,
-   "roi": -0.084,
+   "n": 2623,
+   "roi": -0.0843,
    "se": 0.035,
    "roi_antigua": -0.0868,
-   "roi_nueva": -0.0807
+   "roi_nueva": -0.0815
   },
   {
    "segmento": "deporte=🎮⚽ · mercado=1X2 · cuota=>2.5",
-   "n": 2622,
-   "roi": -0.084,
+   "n": 2623,
+   "roi": -0.0843,
    "se": 0.035,
    "roi_antigua": -0.0868,
-   "roi_nueva": -0.0807
+   "roi_nueva": -0.0815
   },
   {
    "segmento": "mercado=corners · cuota=1.5-2 · ventaja=<0",
@@ -579,19 +579,19 @@
   },
   {
    "segmento": "deporte=🎮⚽",
-   "n": 4750,
-   "roi": -0.0493,
+   "n": 4751,
+   "roi": -0.0495,
    "se": 0.0217,
    "roi_antigua": -0.0736,
-   "roi_nueva": -0.0234
+   "roi_nueva": -0.0238
   },
   {
    "segmento": "deporte=🎮⚽ · mercado=1X2",
-   "n": 4750,
-   "roi": -0.0493,
+   "n": 4751,
+   "roi": -0.0495,
    "se": 0.0217,
    "roi_antigua": -0.0736,
-   "roi_nueva": -0.0234
+   "roi_nueva": -0.0238
   },
   {
    "segmento": "mercado=1X2 · cuota=2-2.5 · ventaja=5-15%",
