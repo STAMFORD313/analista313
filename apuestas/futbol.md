@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 18/12/2026 19:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 18/12/2026 19:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Telstar vs Willem II — 18/12 · 20:00
 
@@ -10182,6 +10182,163 @@ Faltas 11.0 - 14.4: total +26.5 40% · Ascoli +13.5 22% · Modena +13.5 57%
 Tiros a puerta 4.4 - 4.3: total +9.5 38% · Ascoli +5.5 30% · Modena +4.5 43%  
 🧩 Crear apuesta: Menos de 13.5 faltas de Ascoli + Menos de 5.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli → prob. 35%, cuota justa 2.87 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 13.5 faltas de Ascoli + Menos de 5.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli + Menos de 2.5 goles + Menos de 5.5 córners de Ascoli → prob. 14%, cuota justa 6.91  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 5.5 córners de Ascoli): cuota Unibet aprox. 3.01 (producto de piernas) · prob. 35% · ventaja +6% → 1 u en la banca de simulación  
+
+## Ascoli vs Modena — 19/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Más de 8.5 córners** @ **1.48** (Unibet) · prob 63% vs casas 61% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.19 - 1.07)  
+1 31% · X 31% · 2 38%  
+1X 62% · X2 69% · 12 69%  
++1.5 67% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
+Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 11%  
+🔎 **Claves**  
+• Forma: Ascoli ❌✅➖➖➖ | Modena ➖✅✅❌✅  
+• H2H: 18 desde 2008: 4V-5E-9D · 2.2 goles/partido · +2.5 en 44%  
+• Bajas: Ascoli: sin bajas; Modena: 0 fuera, 2 duda  
+• Favorito de las casas: Modena @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.8: total +9.5 53% · Ascoli +5.5 41% · Modena +4.5 49%  
+Tarjetas 2.2 - 2.2: total +4.5 45% · Ascoli +2.5 38% · Modena +2.5 39%  
+Faltas 11.0 - 14.4: total +26.5 40% · Ascoli +13.5 22% · Modena +13.5 57%  
+Tiros a puerta 4.4 - 4.3: total +9.5 38% · Ascoli +5.5 30% · Modena +4.5 43%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Ascoli + Menos de 5.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli → prob. 35%, cuota justa 2.87 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Ascoli + Menos de 5.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli + Menos de 2.5 goles + Menos de 5.5 córners de Ascoli → prob. 14%, cuota justa 6.91  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 5.5 córners de Ascoli): cuota Unibet aprox. 3.01 (producto de piernas) · prob. 35% · ventaja +6% → 1 u en la banca de simulación  
+
+## Ascoli vs Modena — 19/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 10.5 córners** @ **1.50** (Unibet) · prob 59% vs casas 60% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.19 - 1.07)  
+1 31% · X 31% · 2 38%  
+1X 62% · X2 69% · 12 69%  
++1.5 67% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
+Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 11%  
+🔎 **Claves**  
+• Forma: Ascoli ❌✅➖➖➖ | Modena ➖✅✅❌✅  
+• H2H: 18 desde 2008: 4V-5E-9D · 2.2 goles/partido · +2.5 en 44%  
+• Bajas: Ascoli: sin bajas; Modena: 0 fuera, 2 duda  
+• Favorito de las casas: Modena @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.8: total +9.5 53% · Ascoli +5.5 41% · Modena +4.5 49%  
+Tarjetas 2.2 - 2.2: total +4.5 45% · Ascoli +2.5 38% · Modena +2.5 39%  
+Faltas 11.0 - 14.4: total +26.5 40% · Ascoli +13.5 22% · Modena +13.5 57%  
+Tiros a puerta 4.4 - 4.3: total +9.5 38% · Ascoli +5.5 30% · Modena +4.5 43%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Ascoli + Menos de 5.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli → prob. 35%, cuota justa 2.87 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Ascoli + Menos de 5.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli + Menos de 2.5 goles + Menos de 5.5 córners de Ascoli → prob. 14%, cuota justa 6.91  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 5.5 córners de Ascoli): cuota Unibet aprox. 3.01 (producto de piernas) · prob. 35% · ventaja +6% → 1 u en la banca de simulación  
+
+## Ascoli vs Modena — 19/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Modena** @ **1.81** (Unibet) · prob 50% vs casas 50% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.19 - 1.07)  
+1 31% · X 31% · 2 38%  
+1X 62% · X2 69% · 12 69%  
++1.5 67% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
+Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 11%  
+🔎 **Claves**  
+• Forma: Ascoli ❌✅➖➖➖ | Modena ➖✅✅❌✅  
+• H2H: 18 desde 2008: 4V-5E-9D · 2.2 goles/partido · +2.5 en 44%  
+• Bajas: Ascoli: sin bajas; Modena: 0 fuera, 2 duda  
+• Favorito de las casas: Modena @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.8: total +9.5 53% · Ascoli +5.5 41% · Modena +4.5 49%  
+Tarjetas 2.2 - 2.2: total +4.5 45% · Ascoli +2.5 38% · Modena +2.5 39%  
+Faltas 11.0 - 14.4: total +26.5 40% · Ascoli +13.5 22% · Modena +13.5 57%  
+Tiros a puerta 4.4 - 4.3: total +9.5 38% · Ascoli +5.5 30% · Modena +4.5 43%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Ascoli + Menos de 5.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli → prob. 35%, cuota justa 2.87 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Ascoli + Menos de 5.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli + Menos de 2.5 goles + Menos de 5.5 córners de Ascoli → prob. 14%, cuota justa 6.91  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 5.5 córners de Ascoli): cuota Unibet aprox. 3.01 (producto de piernas) · prob. 35% · ventaja +6% → 1 u en la banca de simulación  
+
+## Ascoli vs Modena — 19/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Modena** @ **1.78** (Unibet) · prob 50% vs casas 50% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.19 - 1.07)  
+1 31% · X 31% · 2 38%  
+1X 62% · X2 69% · 12 69%  
++1.5 67% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
+Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 11%  
+🔎 **Claves**  
+• Forma: Ascoli ❌✅➖➖➖ | Modena ➖✅✅❌✅  
+• H2H: 18 desde 2008: 4V-5E-9D · 2.2 goles/partido · +2.5 en 44%  
+• Bajas: Ascoli: sin bajas; Modena: 0 fuera, 2 duda  
+• Favorito de las casas: Modena @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.8: total +9.5 53% · Ascoli +5.5 41% · Modena +4.5 49%  
+Tarjetas 2.2 - 2.2: total +4.5 45% · Ascoli +2.5 38% · Modena +2.5 39%  
+Faltas 11.0 - 14.4: total +26.5 40% · Ascoli +13.5 22% · Modena +13.5 57%  
+Tiros a puerta 4.4 - 4.3: total +9.5 38% · Ascoli +5.5 30% · Modena +4.5 43%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Ascoli + Menos de 5.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli → prob. 35%, cuota justa 2.87 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Ascoli + Menos de 5.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli + Menos de 2.5 goles + Menos de 5.5 córners de Ascoli → prob. 14%, cuota justa 6.91  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 5.5 córners de Ascoli): cuota Unibet aprox. 3.01 (producto de piernas) · prob. 35% · ventaja +6% → 1 u en la banca de simulación  
+
+## Ascoli vs Modena — 19/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Ascoli** @ **1.75** (Unibet) · prob 53% vs casas 51% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.19 - 1.07)  
+1 31% · X 31% · 2 38%  
+1X 62% · X2 69% · 12 69%  
++1.5 67% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
+Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 11%  
+🔎 **Claves**  
+• Forma: Ascoli ❌✅➖➖➖ | Modena ➖✅✅❌✅  
+• H2H: 18 desde 2008: 4V-5E-9D · 2.2 goles/partido · +2.5 en 44%  
+• Bajas: Ascoli: sin bajas; Modena: 0 fuera, 2 duda  
+• Favorito de las casas: Modena @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.8: total +9.5 53% · Ascoli +5.5 41% · Modena +4.5 49%  
+Tarjetas 2.2 - 2.2: total +4.5 45% · Ascoli +2.5 38% · Modena +2.5 39%  
+Faltas 11.0 - 14.4: total +26.5 40% · Ascoli +13.5 22% · Modena +13.5 57%  
+Tiros a puerta 4.4 - 4.3: total +9.5 38% · Ascoli +5.5 30% · Modena +4.5 43%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Ascoli + Menos de 5.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli → prob. 35%, cuota justa 2.87 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Ascoli + Menos de 5.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli + Menos de 2.5 goles + Menos de 5.5 córners de Ascoli → prob. 14%, cuota justa 6.91  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 5.5 córners de Ascoli): cuota Unibet aprox. 3.01 (producto de piernas) · prob. 35% · ventaja +6% → 1 u en la banca de simulación  
+
+## Ascoli vs Modena — 19/12 · 19:30
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 5.5 córners de Ascoli** @ **1.47** (Unibet) · prob 60% vs casas 61% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.19 - 1.07)  
+1 31% · X 31% · 2 38%  
+1X 62% · X2 69% · 12 69%  
++1.5 67% · +2.5 39% · +3.5 19% · Ambos marcan 46%  
+Marcadores: 1-1 14% · 1-0 12% · 0-0 11% · 0-1 11%  
+🔎 **Claves**  
+• Forma: Ascoli ❌✅➖➖➖ | Modena ➖✅✅❌✅  
+• H2H: 18 desde 2008: 4V-5E-9D · 2.2 goles/partido · +2.5 en 44%  
+• Bajas: Ascoli: sin bajas; Modena: 0 fuera, 2 duda  
+• Favorito de las casas: Modena @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.8: total +9.5 53% · Ascoli +5.5 41% · Modena +4.5 49%  
+Tarjetas 2.2 - 2.2: total +4.5 45% · Ascoli +2.5 38% · Modena +2.5 39%  
+Faltas 11.0 - 14.4: total +26.5 40% · Ascoli +13.5 22% · Modena +13.5 57%  
+Tiros a puerta 4.4 - 4.3: total +9.5 38% · Ascoli +5.5 30% · Modena +4.5 43%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Ascoli + Menos de 5.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli → prob. 35%, cuota justa 2.87 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Ascoli + Menos de 5.5 tiros a puerta de Ascoli + Menos de 2.5 tarjetas de Ascoli + Menos de 2.5 goles + Menos de 5.5 córners de Ascoli → prob. 14%, cuota justa 6.91  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 5.5 córners de Ascoli): cuota Unibet aprox. 3.01 (producto de piernas) · prob. 35% · ventaja +6% → 1 u en la banca de simulación  
 
 ## Basel vs Zurich — 19/12 · 20:30
 
