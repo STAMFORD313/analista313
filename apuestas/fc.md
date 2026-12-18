@@ -1,63 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 18/12/2026 10:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Wboy vs Bomb1to — 18/12 · 10:19
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Wboy** @ **3.20** (Unibet) · prob 37% vs casas 27% · ventaja +18%
-
-- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 107.987 partidos)  
-Goles esperados: Wboy 3.63 · Bomb1to 3.83  
-Ganador: Wboy 37% · empate 17% · Bomb1to 47%  
-Total: más de 7.5 goles 47% · menos 53%  
-Hándicap Bomb1to: −1.5 31% · −2.5 20%  
-🔎 **Claves**  
-• Forma: Wboy ❌✅❌✅✅ | Bomb1to ✅✅❌✅❌  
-• Partidos: Wboy 1649 | Bomb1to 1937  
-• Liga: Serie A  
-• Unibet: 1 3.20 · X 4.00 · 2 1.71 (sin margen 27%/22%/51%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.20 (+18%) · Paf España 3.20 (+18%)  
-
-## Int1liGenT vs Paka — 18/12 · 10:28
-
-👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Paka** @ **2.70** (Unibet) · prob 43% vs casas 32% · ventaja +15%
-
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 108.017 partidos)  
-Goles esperados: Int1liGenT 3.10 · Paka 3.05  
-Ganador: Int1liGenT 39% · empate 19% · Paka 43%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap Int1liGenT: −1.5 28% · −2.5 16%  
-🔎 **Claves**  
-• Forma: Int1liGenT ❌❌❌❌❌ | Paka ❌✅✅❌❌  
-• Partidos: Int1liGenT 668 | Paka 1522  
-• Liga: Ligue 1  
-• Unibet: 1 1.79 · X 4.75 · 2 2.70 (sin margen 49%/18%/33%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.70 (+15%) · Paf España 2.70 (+15%)  
-
-## mko1919 vs Wboy — 18/12 · 10:31
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Wboy** @ **1.87** (Unibet) · prob 59% vs casas 46% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 108.017 partidos)  
-Goles esperados: mko1919 2.74 · Wboy 3.71  
-Ganador: mko1919 24% · empate 17% · Wboy 59%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap Wboy: −1.5 41% · −2.5 27%  
-🔎 **Claves**  
-• Forma: mko1919 ❌❌➖❌❌ | Wboy ✅✅✅✅➖  
-• Partidos: mko1919 1772 | Wboy 1652  
-• Liga: Serie A  
-• Unibet: 1 2.55 · X 4.50 · 2 1.87 (sin margen 34%/19%/47%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.87 (+10%) · Paf España 1.87 (+10%)  
+Actualizado 18/12/2026 10:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Bomb1to vs mko1919 — 18/12 · 10:43
 
@@ -77,4 +20,61 @@ Hándicap Bomb1to: −1.5 41% · −2.5 26%
 • Liga: Serie A  
 • Unibet: 1 2.06 · X 3.10 · 2 2.90 (sin margen 42%/28%/30%) · ventaja +26%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.06 (+26%) · Paf España 2.06 (+26%)  
+
+## Lx7ss vs Paka — 18/12 · 11:00
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Lx7ss** @ **2.35** (Unibet) · prob 47% vs casas 37% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 108.042 partidos)  
+Goles esperados: Lx7ss 3.54 · Paka 3.18  
+Ganador: Lx7ss 47% · empate 18% · Paka 35%  
+Total: más de 6.5 goles 51% · menos 49%  
+Hándicap Lx7ss: −1.5 32% · −2.5 20%  
+🔎 **Claves**  
+• Forma: Lx7ss ✅➖✅✅➖ | Paka ✅✅❌❌❌  
+• Partidos: Lx7ss 1620 | Paka 1523  
+• Liga: World Cup A  
+• Unibet: 1 2.35 · X 4.50 · 2 2.00 (sin margen 37%/19%/44%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.35 (+10%) · Paf España 2.35 (+10%)  
+
+## Maslja vs Lx7ss — 18/12 · 11:12
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Lx7ss** @ **2.45** (Unibet) · prob 48% vs casas 36% · ventaja +18%
+
+- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 108.042 partidos)  
+Goles esperados: Maslja 3.35 · Lx7ss 3.74  
+Ganador: Maslja 35% · empate 17% · Lx7ss 48%  
+Total: más de 7.5 goles 41% · menos 59%  
+Hándicap Lx7ss: −1.5 33% · −2.5 21%  
+🔎 **Claves**  
+• Forma: Maslja ❌✅❌➖✅ | Lx7ss ✅➖✅✅➖  
+• Partidos: Maslja 1428 | Lx7ss 1620  
+• Liga: World Cup A  
+• Unibet: 1 1.89 · X 4.80 · 2 2.45 (sin margen 46%/18%/36%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.45 (+18%) · Paf España 2.45 (+18%)  
+
+## borees vs Maslja — 18/12 · 11:24
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana borees** @ **2.60** (Unibet) · prob 49% vs casas 33% · ventaja +27%
+
+- ✅ Valor: ventaja +27% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 108.042 partidos)  
+Goles esperados: borees 3.38 · Maslja 2.97  
+Ganador: borees 49% · empate 18% · Maslja 33%  
+Total: más de 6.5 goles 45% · menos 55%  
+Hándicap borees: −1.5 33% · −2.5 20%  
+🔎 **Claves**  
+• Forma: borees ✅➖✅➖✅ | Maslja ❌✅❌➖✅  
+• Partidos: borees 1488 | Maslja 1428  
+• Liga: World Cup A  
+• Unibet: 1 2.60 · X 4.00 · 2 1.93 (sin margen 33%/22%/45%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.60 (+27%) · Paf España 2.60 (+27%)  
 
