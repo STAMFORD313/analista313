@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 18/12/2026 18:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 18/12/2026 18:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Cottbus vs Holstein Kiel — 18/12 · 18:30
 
@@ -8726,6 +8726,163 @@ Faltas 10.2 - 11.0: total +22.5 38% · Milan +11.5 33% · Como +11.5 42%
 Tiros a puerta 4.6 - 4.1: total +9.5 37% · Milan +5.5 31% · Como +4.5 39%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan → prob. 33%, cuota justa 3.00 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan + Menos de 5.5 córners de Milan → prob. 23%, cuota justa 4.27  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Milan + Menos de 5.5 córners de Milan): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 49% · ventaja -16%  
+
+## Milan vs Como — 19/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Más de 1.5 córners de Como** @ **1.06** (Unibet) · prob 88% vs casas 86% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.29 - 1.20)  
+1 38% · X 29% · 2 33%  
+1X 67% · X2 62% · 12 71%  
++1.5 72% · +2.5 45% · +3.5 24% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Milan ✅✅✅✅➖ | Como ❌✅✅❌✅  
+• H2H: 4 desde 2025: 3V-1E-0D · 3.0 goles/partido · +2.5 en 75%  
+• Bajas: Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Como: 2 fuera, 2 duda (Jesus Rodriguez, Edoardo Goldaniga)  
+• Favorito de las casas: Milan @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 4.3: total +9.5 42% · Milan +5.5 34% · Como +4.5 43%  
+Tarjetas 1.7 - 1.9: total +3.5 47% · Milan +1.5 50% · Como +2.5 29%  
+Faltas 10.2 - 11.0: total +22.5 38% · Milan +11.5 33% · Como +11.5 42%  
+Tiros a puerta 4.6 - 4.1: total +9.5 37% · Milan +5.5 31% · Como +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan → prob. 33%, cuota justa 3.00 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan + Menos de 5.5 córners de Milan → prob. 23%, cuota justa 4.27  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Milan + Menos de 5.5 córners de Milan): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 49% · ventaja -16%  
+
+## Milan vs Como — 19/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 5.5 córners de Como** @ **1.33** (Unibet) · prob 70% vs casas 69% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.29 - 1.20)  
+1 38% · X 29% · 2 33%  
+1X 67% · X2 62% · 12 71%  
++1.5 72% · +2.5 45% · +3.5 24% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Milan ✅✅✅✅➖ | Como ❌✅✅❌✅  
+• H2H: 4 desde 2025: 3V-1E-0D · 3.0 goles/partido · +2.5 en 75%  
+• Bajas: Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Como: 2 fuera, 2 duda (Jesus Rodriguez, Edoardo Goldaniga)  
+• Favorito de las casas: Milan @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 4.3: total +9.5 42% · Milan +5.5 34% · Como +4.5 43%  
+Tarjetas 1.7 - 1.9: total +3.5 47% · Milan +1.5 50% · Como +2.5 29%  
+Faltas 10.2 - 11.0: total +22.5 38% · Milan +11.5 33% · Como +11.5 42%  
+Tiros a puerta 4.6 - 4.1: total +9.5 37% · Milan +5.5 31% · Como +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan → prob. 33%, cuota justa 3.00 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan + Menos de 5.5 córners de Milan → prob. 23%, cuota justa 4.27  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Milan + Menos de 5.5 córners de Milan): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 49% · ventaja -16%  
+
+## Milan vs Como — 19/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Más de 7.5 córners** @ **1.45** (Unibet) · prob 65% vs casas 63% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.29 - 1.20)  
+1 38% · X 29% · 2 33%  
+1X 67% · X2 62% · 12 71%  
++1.5 72% · +2.5 45% · +3.5 24% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Milan ✅✅✅✅➖ | Como ❌✅✅❌✅  
+• H2H: 4 desde 2025: 3V-1E-0D · 3.0 goles/partido · +2.5 en 75%  
+• Bajas: Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Como: 2 fuera, 2 duda (Jesus Rodriguez, Edoardo Goldaniga)  
+• Favorito de las casas: Milan @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 4.3: total +9.5 42% · Milan +5.5 34% · Como +4.5 43%  
+Tarjetas 1.7 - 1.9: total +3.5 47% · Milan +1.5 50% · Como +2.5 29%  
+Faltas 10.2 - 11.0: total +22.5 38% · Milan +11.5 33% · Como +11.5 42%  
+Tiros a puerta 4.6 - 4.1: total +9.5 37% · Milan +5.5 31% · Como +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan → prob. 33%, cuota justa 3.00 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan + Menos de 5.5 córners de Milan → prob. 23%, cuota justa 4.27  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Milan + Menos de 5.5 córners de Milan): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 49% · ventaja -16%  
+
+## Milan vs Como — 19/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 11.5 córners** @ **1.19** (Unibet) · prob 78% vs casas 77% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.29 - 1.20)  
+1 38% · X 29% · 2 33%  
+1X 67% · X2 62% · 12 71%  
++1.5 72% · +2.5 45% · +3.5 24% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Milan ✅✅✅✅➖ | Como ❌✅✅❌✅  
+• H2H: 4 desde 2025: 3V-1E-0D · 3.0 goles/partido · +2.5 en 75%  
+• Bajas: Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Como: 2 fuera, 2 duda (Jesus Rodriguez, Edoardo Goldaniga)  
+• Favorito de las casas: Milan @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 4.3: total +9.5 42% · Milan +5.5 34% · Como +4.5 43%  
+Tarjetas 1.7 - 1.9: total +3.5 47% · Milan +1.5 50% · Como +2.5 29%  
+Faltas 10.2 - 11.0: total +22.5 38% · Milan +11.5 33% · Como +11.5 42%  
+Tiros a puerta 4.6 - 4.1: total +9.5 37% · Milan +5.5 31% · Como +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan → prob. 33%, cuota justa 3.00 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan + Menos de 5.5 córners de Milan → prob. 23%, cuota justa 4.27  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Milan + Menos de 5.5 córners de Milan): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 49% · ventaja -16%  
+
+## Milan vs Como — 19/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Más de 4.5 córners de Milan** @ **2.07** (Unibet) · prob 46% vs casas 44% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.29 - 1.20)  
+1 38% · X 29% · 2 33%  
+1X 67% · X2 62% · 12 71%  
++1.5 72% · +2.5 45% · +3.5 24% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Milan ✅✅✅✅➖ | Como ❌✅✅❌✅  
+• H2H: 4 desde 2025: 3V-1E-0D · 3.0 goles/partido · +2.5 en 75%  
+• Bajas: Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Como: 2 fuera, 2 duda (Jesus Rodriguez, Edoardo Goldaniga)  
+• Favorito de las casas: Milan @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 4.3: total +9.5 42% · Milan +5.5 34% · Como +4.5 43%  
+Tarjetas 1.7 - 1.9: total +3.5 47% · Milan +1.5 50% · Como +2.5 29%  
+Faltas 10.2 - 11.0: total +22.5 38% · Milan +11.5 33% · Como +11.5 42%  
+Tiros a puerta 4.6 - 4.1: total +9.5 37% · Milan +5.5 31% · Como +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan → prob. 33%, cuota justa 3.00 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan + Menos de 5.5 córners de Milan → prob. 23%, cuota justa 4.27  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Milan + Menos de 5.5 córners de Milan): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 49% · ventaja -16%  
+
+## Milan vs Como — 19/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 6.5 córners de Milan** @ **1.19** (Unibet) · prob 77% vs casas 78% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.29 - 1.20)  
+1 38% · X 29% · 2 33%  
+1X 67% · X2 62% · 12 71%  
++1.5 72% · +2.5 45% · +3.5 24% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Milan ✅✅✅✅➖ | Como ❌✅✅❌✅  
+• H2H: 4 desde 2025: 3V-1E-0D · 3.0 goles/partido · +2.5 en 75%  
+• Bajas: Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Como: 2 fuera, 2 duda (Jesus Rodriguez, Edoardo Goldaniga)  
+• Favorito de las casas: Milan @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 4.7 - 4.3: total +9.5 42% · Milan +5.5 34% · Como +4.5 43%  
+Tarjetas 1.7 - 1.9: total +3.5 47% · Milan +1.5 50% · Como +2.5 29%  
+Faltas 10.2 - 11.0: total +22.5 38% · Milan +11.5 33% · Como +11.5 42%  
+Tiros a puerta 4.6 - 4.1: total +9.5 37% · Milan +5.5 31% · Como +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan → prob. 33%, cuota justa 3.00 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan + Menos de 5.5 córners de Milan → prob. 23%, cuota justa 4.27  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Milan + Menos de 5.5 córners de Milan): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 49% · ventaja -16%  
 
 ## Cercle Brugge vs Waregem — 19/12 · 18:15
 
