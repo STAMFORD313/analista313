@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 18/12/2026 18:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 18/12/2026 18:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Dicca vs lzrn — 18/12 · 18:26
+## Sena vs ZORO — 18/12 · 18:59
 
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Dicca** @ **2.06** (Unibet) · prob 59% vs casas 42% · ventaja +22%
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Empate** @ **5.40** (Unibet) · prob 20% vs casas 16% · ventaja +11%
 
-- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 108.477 partidos)  
+Goles esperados: Sena 2.53 · ZORO 2.67  
+Ganador: Sena 35% · empate 21% · ZORO 44%  
+Total: más de 5.5 goles 42% · menos 58%  
+Hándicap ZORO: −1.5 27% · −2.5 14%  
+🔎 **Claves**  
+• Forma: Sena ✅➖❌✅❌ | ZORO ➖✅❌✅✅  
+• Partidos: Sena 1284 | ZORO 1276  
+• Liga: Champions League A  
+• Unibet: 1 2.38 · X 5.40 · 2 1.86 (sin margen 37%/16%/47%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.40 (+11%) · Paf España 5.40 (+11%)  
+
+## Krkula vs chevare — 18/12 · 19:02
+
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Krkula** @ **2.20** (Unibet) · prob 54% vs casas 40% · ventaja +18%
+
+- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 108.439 partidos)  
-Goles esperados: Dicca 3.82 · lzrn 2.74  
-Ganador: Dicca 59% · empate 16% · lzrn 24%  
-Total: más de 6.5 goles 48% · menos 52%  
-Hándicap Dicca: −1.5 43% · −2.5 28%  
+📊 **Escenarios** (Poisson por jugador, 108.477 partidos)  
+Goles esperados: Krkula 3.92 · chevare 3.14  
+Ganador: Krkula 54% · empate 17% · chevare 30%  
+Total: más de 7.5 goles 41% · menos 59%  
+Hándicap Krkula: −1.5 39% · −2.5 25%  
 🔎 **Claves**  
-• Forma: Dicca ✅➖✅✅✅ | lzrn ❌✅➖❌❌  
-• Partidos: Dicca 1384 | lzrn 1181  
+• Forma: Krkula ❌✅✅➖✅ | chevare ❌✅➖➖➖  
+• Partidos: Krkula 1134 | chevare 1114  
 • Liga: Super Lig  
-• Unibet: 1 2.06 · X 3.80 · 2 2.48 (sin margen 42%/23%/35%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.06 (+22%) · Paf España 2.06 (+22%)  
+• Unibet: 1 2.20 · X 4.20 · 2 2.20 (sin margen 40%/21%/40%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.20 (+18%) · Paf España 2.20 (+18%)  
 
-## dani vs Han — 18/12 · 18:44
+## lzrn vs llulle — 18/12 · 19:02
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana dani** @ **2.20** (Unibet) · prob 56% vs casas 40% · ventaja +22%
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana llulle** @ **2.48** (Unibet) · prob 46% vs casas 35% · ventaja +13%
 
-- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +13% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 108.449 partidos)  
-Goles esperados: dani 3.49 · Han 2.66  
-Ganador: dani 56% · empate 18% · Han 27%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap dani: −1.5 39% · −2.5 24%  
+📊 **Escenarios** (Poisson por jugador, 108.477 partidos)  
+Goles esperados: lzrn 2.67 · llulle 3.00  
+Ganador: lzrn 35% · empate 19% · llulle 46%  
+Total: más de 5.5 goles 50% · menos 50%  
+Hándicap llulle: −1.5 31% · −2.5 18%  
 🔎 **Claves**  
-• Forma: dani ❌❌❌➖❌ | Han ❌❌✅➖❌  
-• Partidos: dani 323 | Han 445  
-• Liga: World Cup B  
-• Unibet: 1 2.20 · X 5.50 · 2 1.98 (sin margen 40%/16%/44%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.20 (+22%) · Paf España 2.20 (+22%)  
+• Forma: lzrn ❌❌❌➖✅ | llulle ✅❌❌✅➖  
+• Partidos: lzrn 1184 | llulle 1259  
+• Liga: Super Lig  
+• Unibet: 1 2.10 · X 3.70 · 2 2.48 (sin margen 41%/24%/35%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.48 (+13%) · Paf España 2.48 (+13%)  
 

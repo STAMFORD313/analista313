@@ -1,545 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 18/12/2026 18:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Cottbus vs Holstein Kiel — 18/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Cottbus +0.75 (hándicap asiático)** @ **1.90** (mejor del mercado) · prob 51% vs casas 51% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.40 - 1.67)  
-1 25% · X 27% · 2 48%  
-1X 52% · X2 75% · 12 73%  
-+1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Cottbus ➖❌❌✅❌ | Holstein Kiel ❌❌✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Cottbus: 0 fuera, 2 duda; Holstein Kiel: 0 fuera, 1 duda  
-• Favorito de las casas: Holstein Kiel @ 1.75  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 5.7: total +10.5 51% · Cottbus +5.5 40% · Holstein Kiel +5.5 48%  
-Tarjetas 2.1 - 2.5: total +4.5 47% · Cottbus +2.5 35% · Holstein Kiel +2.5 45%  
-Faltas 9.9 - 14.4: total +22.5 61% · Cottbus +11.5 29% · Holstein Kiel +11.5 75%  
-Tiros a puerta 4.6 - 4.7: total +10.5 34% · Cottbus +5.5 32% · Holstein Kiel +4.5 50%  
-🧩 Crear apuesta: Más de 11.5 faltas de Holstein Kiel + Menos de 5.5 tiros a puerta de Cottbus + Menos de 2.5 tarjetas de Cottbus → prob. 32%, cuota justa 3.08 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 11.5 faltas de Holstein Kiel + Menos de 5.5 tiros a puerta de Cottbus + Menos de 2.5 tarjetas de Cottbus + Menos de 5.5 córners de Cottbus + Más de 2.5 goles → prob. 11%, cuota justa 9.12  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Cottbus + Más de 2.5 goles): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 36% · ventaja -18%  
-
-## Cottbus vs Holstein Kiel — 18/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 4.5 córners de Holstein Kiel** @ **1.54** (Unibet) · prob 61% vs casas 60% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.40 - 1.67)  
-1 25% · X 27% · 2 48%  
-1X 52% · X2 75% · 12 73%  
-+1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Cottbus ➖❌❌✅❌ | Holstein Kiel ❌❌✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Cottbus: 0 fuera, 2 duda; Holstein Kiel: 0 fuera, 1 duda  
-• Favorito de las casas: Holstein Kiel @ 1.75  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 5.7: total +10.5 51% · Cottbus +5.5 40% · Holstein Kiel +5.5 48%  
-Tarjetas 2.1 - 2.5: total +4.5 47% · Cottbus +2.5 35% · Holstein Kiel +2.5 45%  
-Faltas 9.9 - 14.4: total +22.5 61% · Cottbus +11.5 29% · Holstein Kiel +11.5 75%  
-Tiros a puerta 4.6 - 4.7: total +10.5 34% · Cottbus +5.5 32% · Holstein Kiel +4.5 50%  
-🧩 Crear apuesta: Más de 11.5 faltas de Holstein Kiel + Menos de 5.5 tiros a puerta de Cottbus + Menos de 2.5 tarjetas de Cottbus → prob. 32%, cuota justa 3.08 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 11.5 faltas de Holstein Kiel + Menos de 5.5 tiros a puerta de Cottbus + Menos de 2.5 tarjetas de Cottbus + Menos de 5.5 córners de Cottbus + Más de 2.5 goles → prob. 11%, cuota justa 9.12  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Cottbus + Más de 2.5 goles): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 36% · ventaja -18%  
-
-## Cottbus vs Holstein Kiel — 18/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 6.5 córners de Holstein Kiel** @ **1.42** (Unibet) · prob 65% vs casas 65% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.40 - 1.67)  
-1 25% · X 27% · 2 48%  
-1X 52% · X2 75% · 12 73%  
-+1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Cottbus ➖❌❌✅❌ | Holstein Kiel ❌❌✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Cottbus: 0 fuera, 2 duda; Holstein Kiel: 0 fuera, 1 duda  
-• Favorito de las casas: Holstein Kiel @ 1.75  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 5.7: total +10.5 51% · Cottbus +5.5 40% · Holstein Kiel +5.5 48%  
-Tarjetas 2.1 - 2.5: total +4.5 47% · Cottbus +2.5 35% · Holstein Kiel +2.5 45%  
-Faltas 9.9 - 14.4: total +22.5 61% · Cottbus +11.5 29% · Holstein Kiel +11.5 75%  
-Tiros a puerta 4.6 - 4.7: total +10.5 34% · Cottbus +5.5 32% · Holstein Kiel +4.5 50%  
-🧩 Crear apuesta: Más de 11.5 faltas de Holstein Kiel + Menos de 5.5 tiros a puerta de Cottbus + Menos de 2.5 tarjetas de Cottbus → prob. 32%, cuota justa 3.08 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 11.5 faltas de Holstein Kiel + Menos de 5.5 tiros a puerta de Cottbus + Menos de 2.5 tarjetas de Cottbus + Menos de 5.5 córners de Cottbus + Más de 2.5 goles → prob. 11%, cuota justa 9.12  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Cottbus + Más de 2.5 goles): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 36% · ventaja -18%  
-
-## Cottbus vs Holstein Kiel — 18/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 8.5 córners** @ **1.32** (Unibet) · prob 71% vs casas 69% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.40 - 1.67)  
-1 25% · X 27% · 2 48%  
-1X 52% · X2 75% · 12 73%  
-+1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Cottbus ➖❌❌✅❌ | Holstein Kiel ❌❌✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Cottbus: 0 fuera, 2 duda; Holstein Kiel: 0 fuera, 1 duda  
-• Favorito de las casas: Holstein Kiel @ 1.75  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 5.7: total +10.5 51% · Cottbus +5.5 40% · Holstein Kiel +5.5 48%  
-Tarjetas 2.1 - 2.5: total +4.5 47% · Cottbus +2.5 35% · Holstein Kiel +2.5 45%  
-Faltas 9.9 - 14.4: total +22.5 61% · Cottbus +11.5 29% · Holstein Kiel +11.5 75%  
-Tiros a puerta 4.6 - 4.7: total +10.5 34% · Cottbus +5.5 32% · Holstein Kiel +4.5 50%  
-🧩 Crear apuesta: Más de 11.5 faltas de Holstein Kiel + Menos de 5.5 tiros a puerta de Cottbus + Menos de 2.5 tarjetas de Cottbus → prob. 32%, cuota justa 3.08 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 11.5 faltas de Holstein Kiel + Menos de 5.5 tiros a puerta de Cottbus + Menos de 2.5 tarjetas de Cottbus + Menos de 5.5 córners de Cottbus + Más de 2.5 goles → prob. 11%, cuota justa 9.12  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Cottbus + Más de 2.5 goles): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 36% · ventaja -18%  
-
-## Cottbus vs Holstein Kiel — 18/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 12.5 córners** @ **1.33** (Unibet) · prob 69% vs casas 69% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.40 - 1.67)  
-1 25% · X 27% · 2 48%  
-1X 52% · X2 75% · 12 73%  
-+1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Cottbus ➖❌❌✅❌ | Holstein Kiel ❌❌✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Cottbus: 0 fuera, 2 duda; Holstein Kiel: 0 fuera, 1 duda  
-• Favorito de las casas: Holstein Kiel @ 1.75  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 5.7: total +10.5 51% · Cottbus +5.5 40% · Holstein Kiel +5.5 48%  
-Tarjetas 2.1 - 2.5: total +4.5 47% · Cottbus +2.5 35% · Holstein Kiel +2.5 45%  
-Faltas 9.9 - 14.4: total +22.5 61% · Cottbus +11.5 29% · Holstein Kiel +11.5 75%  
-Tiros a puerta 4.6 - 4.7: total +10.5 34% · Cottbus +5.5 32% · Holstein Kiel +4.5 50%  
-🧩 Crear apuesta: Más de 11.5 faltas de Holstein Kiel + Menos de 5.5 tiros a puerta de Cottbus + Menos de 2.5 tarjetas de Cottbus → prob. 32%, cuota justa 3.08 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 11.5 faltas de Holstein Kiel + Menos de 5.5 tiros a puerta de Cottbus + Menos de 2.5 tarjetas de Cottbus + Menos de 5.5 córners de Cottbus + Más de 2.5 goles → prob. 11%, cuota justa 9.12  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Cottbus + Más de 2.5 goles): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 36% · ventaja -18%  
-
-## Cottbus vs Holstein Kiel — 18/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 4.5 córners de Cottbus** @ **1.73** (Unibet) · prob 54% vs casas 53% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.40 - 1.67)  
-1 25% · X 27% · 2 48%  
-1X 52% · X2 75% · 12 73%  
-+1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Cottbus ➖❌❌✅❌ | Holstein Kiel ❌❌✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Cottbus: 0 fuera, 2 duda; Holstein Kiel: 0 fuera, 1 duda  
-• Favorito de las casas: Holstein Kiel @ 1.75  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 5.7: total +10.5 51% · Cottbus +5.5 40% · Holstein Kiel +5.5 48%  
-Tarjetas 2.1 - 2.5: total +4.5 47% · Cottbus +2.5 35% · Holstein Kiel +2.5 45%  
-Faltas 9.9 - 14.4: total +22.5 61% · Cottbus +11.5 29% · Holstein Kiel +11.5 75%  
-Tiros a puerta 4.6 - 4.7: total +10.5 34% · Cottbus +5.5 32% · Holstein Kiel +4.5 50%  
-🧩 Crear apuesta: Más de 11.5 faltas de Holstein Kiel + Menos de 5.5 tiros a puerta de Cottbus + Menos de 2.5 tarjetas de Cottbus → prob. 32%, cuota justa 3.08 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 11.5 faltas de Holstein Kiel + Menos de 5.5 tiros a puerta de Cottbus + Menos de 2.5 tarjetas de Cottbus + Menos de 5.5 córners de Cottbus + Más de 2.5 goles → prob. 11%, cuota justa 9.12  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Cottbus + Más de 2.5 goles): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 36% · ventaja -18%  
-
-## Cottbus vs Holstein Kiel — 18/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 6.5 córners de Cottbus** @ **1.30** (Unibet) · prob 71% vs casas 70% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.40 - 1.67)  
-1 25% · X 27% · 2 48%  
-1X 52% · X2 75% · 12 73%  
-+1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Cottbus ➖❌❌✅❌ | Holstein Kiel ❌❌✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Cottbus: 0 fuera, 2 duda; Holstein Kiel: 0 fuera, 1 duda  
-• Favorito de las casas: Holstein Kiel @ 1.75  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 5.7: total +10.5 51% · Cottbus +5.5 40% · Holstein Kiel +5.5 48%  
-Tarjetas 2.1 - 2.5: total +4.5 47% · Cottbus +2.5 35% · Holstein Kiel +2.5 45%  
-Faltas 9.9 - 14.4: total +22.5 61% · Cottbus +11.5 29% · Holstein Kiel +11.5 75%  
-Tiros a puerta 4.6 - 4.7: total +10.5 34% · Cottbus +5.5 32% · Holstein Kiel +4.5 50%  
-🧩 Crear apuesta: Más de 11.5 faltas de Holstein Kiel + Menos de 5.5 tiros a puerta de Cottbus + Menos de 2.5 tarjetas de Cottbus → prob. 32%, cuota justa 3.08 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 11.5 faltas de Holstein Kiel + Menos de 5.5 tiros a puerta de Cottbus + Menos de 2.5 tarjetas de Cottbus + Menos de 5.5 córners de Cottbus + Más de 2.5 goles → prob. 11%, cuota justa 9.12  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Cottbus + Más de 2.5 goles): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 36% · ventaja -18%  
-
-## Nurnberg vs Osnabruck — 18/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Osnabruck +0.5 (hándicap asiático)** @ **2.03** (mejor del mercado) · prob 48% vs casas 48% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.60 - 1.08)  
-1 58% · X 25% · 2 17%  
-1X 83% · X2 42% · 12 75%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 53%  
-Marcadores: 1-1 12% · 1-0 10% · 2-1 9% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Nurnberg ✅❌❌❌➖ | Osnabruck ❌➖❌❌➖  
-• H2H: 8 desde 2008: 5V-3E-0D · 2.8 goles/partido · +2.5 en 38%  
-• Bajas: Nurnberg: 2 fuera, 2 duda (Rafael Lubach, Mohamed Ali Zoma); Osnabruck: 0 fuera, 1 duda  
-• Favorito de las casas: Nurnberg @ 1.83  
-📐 **Estadísticas esperadas**  
-Córners 6.8 - 4.2: total +10.5 53% · Nurnberg +5.5 61% · Osnabruck +5.5 27%  
-Tarjetas 1.9 - 2.4: total +4.5 43% · Nurnberg +2.5 31% · Osnabruck +2.5 43%  
-Faltas 8.8 - 11.4: total +22.5 31% · Nurnberg +11.5 19% · Osnabruck +11.5 47%  
-Tiros a puerta 6.2 - 3.7: total +10.5 40% · Nurnberg +5.5 56% · Osnabruck +4.5 32%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Nurnberg + Menos de 5.5 córners de Osnabruck + Menos de 2.5 tarjetas de Nurnberg → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Nurnberg + Menos de 5.5 córners de Osnabruck + Menos de 2.5 tarjetas de Nurnberg + Menos de 4.5 tiros a puerta de Osnabruck → prob. 31%, cuota justa 3.25  
-
-## Nurnberg vs Osnabruck — 18/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 9.5 córners** @ **1.61** (Unibet) · prob 61% vs casas 57% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.60 - 1.08)  
-1 58% · X 25% · 2 17%  
-1X 83% · X2 42% · 12 75%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 53%  
-Marcadores: 1-1 12% · 1-0 10% · 2-1 9% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Nurnberg ✅❌❌❌➖ | Osnabruck ❌➖❌❌➖  
-• H2H: 8 desde 2008: 5V-3E-0D · 2.8 goles/partido · +2.5 en 38%  
-• Bajas: Nurnberg: 2 fuera, 2 duda (Rafael Lubach, Mohamed Ali Zoma); Osnabruck: 0 fuera, 1 duda  
-• Favorito de las casas: Nurnberg @ 1.83  
-📐 **Estadísticas esperadas**  
-Córners 6.8 - 4.2: total +10.5 53% · Nurnberg +5.5 61% · Osnabruck +5.5 27%  
-Tarjetas 1.9 - 2.4: total +4.5 43% · Nurnberg +2.5 31% · Osnabruck +2.5 43%  
-Faltas 8.8 - 11.4: total +22.5 31% · Nurnberg +11.5 19% · Osnabruck +11.5 47%  
-Tiros a puerta 6.2 - 3.7: total +10.5 40% · Nurnberg +5.5 56% · Osnabruck +4.5 32%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Nurnberg + Menos de 5.5 córners de Osnabruck + Menos de 2.5 tarjetas de Nurnberg → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Nurnberg + Menos de 5.5 córners de Osnabruck + Menos de 2.5 tarjetas de Nurnberg + Menos de 4.5 tiros a puerta de Osnabruck → prob. 31%, cuota justa 3.25  
-
-## Nurnberg vs Osnabruck — 18/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 12.5 córners** @ **1.30** (Unibet) · prob 69% vs casas 71% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.60 - 1.08)  
-1 58% · X 25% · 2 17%  
-1X 83% · X2 42% · 12 75%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 53%  
-Marcadores: 1-1 12% · 1-0 10% · 2-1 9% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Nurnberg ✅❌❌❌➖ | Osnabruck ❌➖❌❌➖  
-• H2H: 8 desde 2008: 5V-3E-0D · 2.8 goles/partido · +2.5 en 38%  
-• Bajas: Nurnberg: 2 fuera, 2 duda (Rafael Lubach, Mohamed Ali Zoma); Osnabruck: 0 fuera, 1 duda  
-• Favorito de las casas: Nurnberg @ 1.83  
-📐 **Estadísticas esperadas**  
-Córners 6.8 - 4.2: total +10.5 53% · Nurnberg +5.5 61% · Osnabruck +5.5 27%  
-Tarjetas 1.9 - 2.4: total +4.5 43% · Nurnberg +2.5 31% · Osnabruck +2.5 43%  
-Faltas 8.8 - 11.4: total +22.5 31% · Nurnberg +11.5 19% · Osnabruck +11.5 47%  
-Tiros a puerta 6.2 - 3.7: total +10.5 40% · Nurnberg +5.5 56% · Osnabruck +4.5 32%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Nurnberg + Menos de 5.5 córners de Osnabruck + Menos de 2.5 tarjetas de Nurnberg → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Nurnberg + Menos de 5.5 córners de Osnabruck + Menos de 2.5 tarjetas de Nurnberg + Menos de 4.5 tiros a puerta de Osnabruck → prob. 31%, cuota justa 3.25  
-
-## Nurnberg vs Osnabruck — 18/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 6.5 córners de Nurnberg** @ **2.15** (Unibet) · prob 46% vs casas 43% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.60 - 1.08)  
-1 58% · X 25% · 2 17%  
-1X 83% · X2 42% · 12 75%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 53%  
-Marcadores: 1-1 12% · 1-0 10% · 2-1 9% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Nurnberg ✅❌❌❌➖ | Osnabruck ❌➖❌❌➖  
-• H2H: 8 desde 2008: 5V-3E-0D · 2.8 goles/partido · +2.5 en 38%  
-• Bajas: Nurnberg: 2 fuera, 2 duda (Rafael Lubach, Mohamed Ali Zoma); Osnabruck: 0 fuera, 1 duda  
-• Favorito de las casas: Nurnberg @ 1.83  
-📐 **Estadísticas esperadas**  
-Córners 6.8 - 4.2: total +10.5 53% · Nurnberg +5.5 61% · Osnabruck +5.5 27%  
-Tarjetas 1.9 - 2.4: total +4.5 43% · Nurnberg +2.5 31% · Osnabruck +2.5 43%  
-Faltas 8.8 - 11.4: total +22.5 31% · Nurnberg +11.5 19% · Osnabruck +11.5 47%  
-Tiros a puerta 6.2 - 3.7: total +10.5 40% · Nurnberg +5.5 56% · Osnabruck +4.5 32%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Nurnberg + Menos de 5.5 córners de Osnabruck + Menos de 2.5 tarjetas de Nurnberg → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Nurnberg + Menos de 5.5 córners de Osnabruck + Menos de 2.5 tarjetas de Nurnberg + Menos de 4.5 tiros a puerta de Osnabruck → prob. 31%, cuota justa 3.25  
-
-## Nurnberg vs Osnabruck — 18/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 7.5 córners de Nurnberg** @ **1.37** (Unibet) · prob 65% vs casas 67% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.60 - 1.08)  
-1 58% · X 25% · 2 17%  
-1X 83% · X2 42% · 12 75%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 53%  
-Marcadores: 1-1 12% · 1-0 10% · 2-1 9% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Nurnberg ✅❌❌❌➖ | Osnabruck ❌➖❌❌➖  
-• H2H: 8 desde 2008: 5V-3E-0D · 2.8 goles/partido · +2.5 en 38%  
-• Bajas: Nurnberg: 2 fuera, 2 duda (Rafael Lubach, Mohamed Ali Zoma); Osnabruck: 0 fuera, 1 duda  
-• Favorito de las casas: Nurnberg @ 1.83  
-📐 **Estadísticas esperadas**  
-Córners 6.8 - 4.2: total +10.5 53% · Nurnberg +5.5 61% · Osnabruck +5.5 27%  
-Tarjetas 1.9 - 2.4: total +4.5 43% · Nurnberg +2.5 31% · Osnabruck +2.5 43%  
-Faltas 8.8 - 11.4: total +22.5 31% · Nurnberg +11.5 19% · Osnabruck +11.5 47%  
-Tiros a puerta 6.2 - 3.7: total +10.5 40% · Nurnberg +5.5 56% · Osnabruck +4.5 32%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Nurnberg + Menos de 5.5 córners de Osnabruck + Menos de 2.5 tarjetas de Nurnberg → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Nurnberg + Menos de 5.5 córners de Osnabruck + Menos de 2.5 tarjetas de Nurnberg + Menos de 4.5 tiros a puerta de Osnabruck → prob. 31%, cuota justa 3.25  
-
-## Nurnberg vs Osnabruck — 18/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 3.5 córners de Osnabruck** @ **1.64** (Unibet) · prob 57% vs casas 56% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.60 - 1.08)  
-1 58% · X 25% · 2 17%  
-1X 83% · X2 42% · 12 75%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 53%  
-Marcadores: 1-1 12% · 1-0 10% · 2-1 9% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Nurnberg ✅❌❌❌➖ | Osnabruck ❌➖❌❌➖  
-• H2H: 8 desde 2008: 5V-3E-0D · 2.8 goles/partido · +2.5 en 38%  
-• Bajas: Nurnberg: 2 fuera, 2 duda (Rafael Lubach, Mohamed Ali Zoma); Osnabruck: 0 fuera, 1 duda  
-• Favorito de las casas: Nurnberg @ 1.83  
-📐 **Estadísticas esperadas**  
-Córners 6.8 - 4.2: total +10.5 53% · Nurnberg +5.5 61% · Osnabruck +5.5 27%  
-Tarjetas 1.9 - 2.4: total +4.5 43% · Nurnberg +2.5 31% · Osnabruck +2.5 43%  
-Faltas 8.8 - 11.4: total +22.5 31% · Nurnberg +11.5 19% · Osnabruck +11.5 47%  
-Tiros a puerta 6.2 - 3.7: total +10.5 40% · Nurnberg +5.5 56% · Osnabruck +4.5 32%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Nurnberg + Menos de 5.5 córners de Osnabruck + Menos de 2.5 tarjetas de Nurnberg → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Nurnberg + Menos de 5.5 córners de Osnabruck + Menos de 2.5 tarjetas de Nurnberg + Menos de 4.5 tiros a puerta de Osnabruck → prob. 31%, cuota justa 3.25  
-
-## Nurnberg vs Osnabruck — 18/12 · 18:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 5.5 córners de Osnabruck** @ **1.30** (Unibet) · prob 72% vs casas 70% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.60 - 1.08)  
-1 58% · X 25% · 2 17%  
-1X 83% · X2 42% · 12 75%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 53%  
-Marcadores: 1-1 12% · 1-0 10% · 2-1 9% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Nurnberg ✅❌❌❌➖ | Osnabruck ❌➖❌❌➖  
-• H2H: 8 desde 2008: 5V-3E-0D · 2.8 goles/partido · +2.5 en 38%  
-• Bajas: Nurnberg: 2 fuera, 2 duda (Rafael Lubach, Mohamed Ali Zoma); Osnabruck: 0 fuera, 1 duda  
-• Favorito de las casas: Nurnberg @ 1.83  
-📐 **Estadísticas esperadas**  
-Córners 6.8 - 4.2: total +10.5 53% · Nurnberg +5.5 61% · Osnabruck +5.5 27%  
-Tarjetas 1.9 - 2.4: total +4.5 43% · Nurnberg +2.5 31% · Osnabruck +2.5 43%  
-Faltas 8.8 - 11.4: total +22.5 31% · Nurnberg +11.5 19% · Osnabruck +11.5 47%  
-Tiros a puerta 6.2 - 3.7: total +10.5 40% · Nurnberg +5.5 56% · Osnabruck +4.5 32%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Nurnberg + Menos de 5.5 córners de Osnabruck + Menos de 2.5 tarjetas de Nurnberg → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Nurnberg + Menos de 5.5 córners de Osnabruck + Menos de 2.5 tarjetas de Nurnberg + Menos de 4.5 tiros a puerta de Osnabruck → prob. 31%, cuota justa 3.25  
-
-## Frosinone vs Lazio — 18/12 · 18:30
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 2.5 goles** @ **3.20** (Bet365) · prob 31% vs casas 31% · ventaja -1%
-
-- ❌ Valor: ventaja -1% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ goles» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.54 - 1.56)  
-1 35% · X 29% · 2 36%  
-1X 64% · X2 65% · 12 71%  
-+1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 1-2 8% · 2-1 8% · 0-1 6%  
-🔎 **Claves**  
-• Forma: Frosinone ❌❌✅➖✅ | Lazio ➖✅✅➖✅  
-• H2H: 6 desde 2015: 0V-1E-5D · 2.2 goles/partido · +2.5 en 33%  
-• Bajas: Frosinone: 1 fuera, 0 duda (Ilario Monterisi); Lazio: 4 fuera, 0 duda (Kenneth Taylor, Nuno Tavares, Nicolo Rovella)  
-• Favorito de las casas: Lazio @ 2.10  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 5.0: total +9.5 57% · Frosinone +5.5 43% · Lazio +4.5 53%  
-Tarjetas 1.9 - 1.8: total +3.5 51% · Frosinone +1.5 57% · Lazio +2.5 28%  
-Faltas 14.6 - 10.6: total +22.5 68% · Frosinone +11.5 77% · Lazio +11.5 38%  
-Tiros a puerta 5.4 - 5.1: total +9.5 59% · Frosinone +5.5 44% · Lazio +4.5 56%  
-🧩 Crear apuesta: Más de 11.5 faltas de Frosinone + Menos de 2.5 tarjetas de Lazio → prob. 55%, cuota justa 1.83 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 11.5 faltas de Frosinone + Menos de 2.5 tarjetas de Lazio + Más de 2.5 goles + Más de 9.5 tiros a puerta + Más de 9.5 córners → prob. 13%, cuota justa 7.77  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Lazio + Más de 2.5 goles): cuota Unibet aprox. 2.00 (producto de piernas) · prob. 43% · ventaja -14%  
-
-## Frosinone vs Lazio — 18/12 · 18:30
-
-👀 candidata · 🇮🇹 Serie A · **Más de 7.5 córners** @ **1.09** (Unibet) · prob 81% vs casas 84% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.54 - 1.56)  
-1 35% · X 29% · 2 36%  
-1X 64% · X2 65% · 12 71%  
-+1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 1-2 8% · 2-1 8% · 0-1 6%  
-🔎 **Claves**  
-• Forma: Frosinone ❌❌✅➖✅ | Lazio ➖✅✅➖✅  
-• H2H: 6 desde 2015: 0V-1E-5D · 2.2 goles/partido · +2.5 en 33%  
-• Bajas: Frosinone: 1 fuera, 0 duda (Ilario Monterisi); Lazio: 4 fuera, 0 duda (Kenneth Taylor, Nuno Tavares, Nicolo Rovella)  
-• Favorito de las casas: Lazio @ 2.10  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 5.0: total +9.5 57% · Frosinone +5.5 43% · Lazio +4.5 53%  
-Tarjetas 1.9 - 1.8: total +3.5 51% · Frosinone +1.5 57% · Lazio +2.5 28%  
-Faltas 14.6 - 10.6: total +22.5 68% · Frosinone +11.5 77% · Lazio +11.5 38%  
-Tiros a puerta 5.4 - 5.1: total +9.5 59% · Frosinone +5.5 44% · Lazio +4.5 56%  
-🧩 Crear apuesta: Más de 11.5 faltas de Frosinone + Menos de 2.5 tarjetas de Lazio → prob. 55%, cuota justa 1.83 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 11.5 faltas de Frosinone + Menos de 2.5 tarjetas de Lazio + Más de 2.5 goles + Más de 9.5 tiros a puerta + Más de 9.5 córners → prob. 13%, cuota justa 7.77  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Lazio + Más de 2.5 goles): cuota Unibet aprox. 2.00 (producto de piernas) · prob. 43% · ventaja -14%  
-
-## Frosinone vs Lazio — 18/12 · 18:30
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 9.5 córners** @ **2.88** (Unibet) · prob 37% vs casas 32% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.54 - 1.56)  
-1 35% · X 29% · 2 36%  
-1X 64% · X2 65% · 12 71%  
-+1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 1-2 8% · 2-1 8% · 0-1 6%  
-🔎 **Claves**  
-• Forma: Frosinone ❌❌✅➖✅ | Lazio ➖✅✅➖✅  
-• H2H: 6 desde 2015: 0V-1E-5D · 2.2 goles/partido · +2.5 en 33%  
-• Bajas: Frosinone: 1 fuera, 0 duda (Ilario Monterisi); Lazio: 4 fuera, 0 duda (Kenneth Taylor, Nuno Tavares, Nicolo Rovella)  
-• Favorito de las casas: Lazio @ 2.10  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 5.0: total +9.5 57% · Frosinone +5.5 43% · Lazio +4.5 53%  
-Tarjetas 1.9 - 1.8: total +3.5 51% · Frosinone +1.5 57% · Lazio +2.5 28%  
-Faltas 14.6 - 10.6: total +22.5 68% · Frosinone +11.5 77% · Lazio +11.5 38%  
-Tiros a puerta 5.4 - 5.1: total +9.5 59% · Frosinone +5.5 44% · Lazio +4.5 56%  
-🧩 Crear apuesta: Más de 11.5 faltas de Frosinone + Menos de 2.5 tarjetas de Lazio → prob. 55%, cuota justa 1.83 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 11.5 faltas de Frosinone + Menos de 2.5 tarjetas de Lazio + Más de 2.5 goles + Más de 9.5 tiros a puerta + Más de 9.5 córners → prob. 13%, cuota justa 7.77  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Lazio + Más de 2.5 goles): cuota Unibet aprox. 2.00 (producto de piernas) · prob. 43% · ventaja -14%  
-
-## Frosinone vs Lazio — 18/12 · 18:30
-
-👀 candidata · 🇮🇹 Serie A · **Más de 2.5 córners de Lazio** @ **1.11** (Unibet) · prob 82% vs casas 82% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.54 - 1.56)  
-1 35% · X 29% · 2 36%  
-1X 64% · X2 65% · 12 71%  
-+1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 1-2 8% · 2-1 8% · 0-1 6%  
-🔎 **Claves**  
-• Forma: Frosinone ❌❌✅➖✅ | Lazio ➖✅✅➖✅  
-• H2H: 6 desde 2015: 0V-1E-5D · 2.2 goles/partido · +2.5 en 33%  
-• Bajas: Frosinone: 1 fuera, 0 duda (Ilario Monterisi); Lazio: 4 fuera, 0 duda (Kenneth Taylor, Nuno Tavares, Nicolo Rovella)  
-• Favorito de las casas: Lazio @ 2.10  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 5.0: total +9.5 57% · Frosinone +5.5 43% · Lazio +4.5 53%  
-Tarjetas 1.9 - 1.8: total +3.5 51% · Frosinone +1.5 57% · Lazio +2.5 28%  
-Faltas 14.6 - 10.6: total +22.5 68% · Frosinone +11.5 77% · Lazio +11.5 38%  
-Tiros a puerta 5.4 - 5.1: total +9.5 59% · Frosinone +5.5 44% · Lazio +4.5 56%  
-🧩 Crear apuesta: Más de 11.5 faltas de Frosinone + Menos de 2.5 tarjetas de Lazio → prob. 55%, cuota justa 1.83 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 11.5 faltas de Frosinone + Menos de 2.5 tarjetas de Lazio + Más de 2.5 goles + Más de 9.5 tiros a puerta + Más de 9.5 córners → prob. 13%, cuota justa 7.77  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Lazio + Más de 2.5 goles): cuota Unibet aprox. 2.00 (producto de piernas) · prob. 43% · ventaja -14%  
-
-## Frosinone vs Lazio — 18/12 · 18:30
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 4.5 córners de Lazio** @ **2.14** (Unibet) · prob 45% vs casas 43% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.54 - 1.56)  
-1 35% · X 29% · 2 36%  
-1X 64% · X2 65% · 12 71%  
-+1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 1-2 8% · 2-1 8% · 0-1 6%  
-🔎 **Claves**  
-• Forma: Frosinone ❌❌✅➖✅ | Lazio ➖✅✅➖✅  
-• H2H: 6 desde 2015: 0V-1E-5D · 2.2 goles/partido · +2.5 en 33%  
-• Bajas: Frosinone: 1 fuera, 0 duda (Ilario Monterisi); Lazio: 4 fuera, 0 duda (Kenneth Taylor, Nuno Tavares, Nicolo Rovella)  
-• Favorito de las casas: Lazio @ 2.10  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 5.0: total +9.5 57% · Frosinone +5.5 43% · Lazio +4.5 53%  
-Tarjetas 1.9 - 1.8: total +3.5 51% · Frosinone +1.5 57% · Lazio +2.5 28%  
-Faltas 14.6 - 10.6: total +22.5 68% · Frosinone +11.5 77% · Lazio +11.5 38%  
-Tiros a puerta 5.4 - 5.1: total +9.5 59% · Frosinone +5.5 44% · Lazio +4.5 56%  
-🧩 Crear apuesta: Más de 11.5 faltas de Frosinone + Menos de 2.5 tarjetas de Lazio → prob. 55%, cuota justa 1.83 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 11.5 faltas de Frosinone + Menos de 2.5 tarjetas de Lazio + Más de 2.5 goles + Más de 9.5 tiros a puerta + Más de 9.5 córners → prob. 13%, cuota justa 7.77  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Lazio + Más de 2.5 goles): cuota Unibet aprox. 2.00 (producto de piernas) · prob. 43% · ventaja -14%  
-
-## Frosinone vs Lazio — 18/12 · 18:30
-
-👀 candidata · 🇮🇹 Serie A · **Más de 2.5 córners de Frosinone** @ **1.05** (Unibet) · prob 86% vs casas 86% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.54 - 1.56)  
-1 35% · X 29% · 2 36%  
-1X 64% · X2 65% · 12 71%  
-+1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 1-2 8% · 2-1 8% · 0-1 6%  
-🔎 **Claves**  
-• Forma: Frosinone ❌❌✅➖✅ | Lazio ➖✅✅➖✅  
-• H2H: 6 desde 2015: 0V-1E-5D · 2.2 goles/partido · +2.5 en 33%  
-• Bajas: Frosinone: 1 fuera, 0 duda (Ilario Monterisi); Lazio: 4 fuera, 0 duda (Kenneth Taylor, Nuno Tavares, Nicolo Rovella)  
-• Favorito de las casas: Lazio @ 2.10  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 5.0: total +9.5 57% · Frosinone +5.5 43% · Lazio +4.5 53%  
-Tarjetas 1.9 - 1.8: total +3.5 51% · Frosinone +1.5 57% · Lazio +2.5 28%  
-Faltas 14.6 - 10.6: total +22.5 68% · Frosinone +11.5 77% · Lazio +11.5 38%  
-Tiros a puerta 5.4 - 5.1: total +9.5 59% · Frosinone +5.5 44% · Lazio +4.5 56%  
-🧩 Crear apuesta: Más de 11.5 faltas de Frosinone + Menos de 2.5 tarjetas de Lazio → prob. 55%, cuota justa 1.83 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 11.5 faltas de Frosinone + Menos de 2.5 tarjetas de Lazio + Más de 2.5 goles + Más de 9.5 tiros a puerta + Más de 9.5 córners → prob. 13%, cuota justa 7.77  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Lazio + Más de 2.5 goles): cuota Unibet aprox. 2.00 (producto de piernas) · prob. 43% · ventaja -14%  
-
-## Frosinone vs Lazio — 18/12 · 18:30
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 4.5 córners de Frosinone** @ **2.75** (Unibet) · prob 38% vs casas 33% · ventaja +5%
-
-- ❌ Valor: ventaja +5% (mín. 8% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.54 - 1.56)  
-1 35% · X 29% · 2 36%  
-1X 64% · X2 65% · 12 71%  
-+1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 1-2 8% · 2-1 8% · 0-1 6%  
-🔎 **Claves**  
-• Forma: Frosinone ❌❌✅➖✅ | Lazio ➖✅✅➖✅  
-• H2H: 6 desde 2015: 0V-1E-5D · 2.2 goles/partido · +2.5 en 33%  
-• Bajas: Frosinone: 1 fuera, 0 duda (Ilario Monterisi); Lazio: 4 fuera, 0 duda (Kenneth Taylor, Nuno Tavares, Nicolo Rovella)  
-• Favorito de las casas: Lazio @ 2.10  
-📐 **Estadísticas esperadas**  
-Córners 5.3 - 5.0: total +9.5 57% · Frosinone +5.5 43% · Lazio +4.5 53%  
-Tarjetas 1.9 - 1.8: total +3.5 51% · Frosinone +1.5 57% · Lazio +2.5 28%  
-Faltas 14.6 - 10.6: total +22.5 68% · Frosinone +11.5 77% · Lazio +11.5 38%  
-Tiros a puerta 5.4 - 5.1: total +9.5 59% · Frosinone +5.5 44% · Lazio +4.5 56%  
-🧩 Crear apuesta: Más de 11.5 faltas de Frosinone + Menos de 2.5 tarjetas de Lazio → prob. 55%, cuota justa 1.83 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 11.5 faltas de Frosinone + Menos de 2.5 tarjetas de Lazio + Más de 2.5 goles + Más de 9.5 tiros a puerta + Más de 9.5 córners → prob. 13%, cuota justa 7.77  
-🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Lazio + Más de 2.5 goles): cuota Unibet aprox. 2.00 (producto de piernas) · prob. 43% · ventaja -14%  
+Actualizado 18/12/2026 18:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Telstar vs Willem II — 18/12 · 20:00
 
@@ -8908,6 +8369,163 @@ Faltas 11.5 - 12.1: total +22.5 56% · Cercle Brugge +11.5 47% · Waregem +11.5 
 Tiros a puerta 5.3 - 4.3: total +9.5 49% · Cercle Brugge +5.5 44% · Waregem +4.5 43%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Waregem + Más de 22.5 faltas → prob. 8%, cuota justa 12.67  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 10.5 córners): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 36% · ventaja +4%  
+
+## Cercle Brugge vs Waregem — 19/12 · 18:15
+
+👀 candidata · 🇧🇪 Pro League · **Más de 4.5 córners de Cercle Brugge** @ **1.55** (Unibet) · prob 60% vs casas 59% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 1.47)  
+1 39% · X 28% · 2 33%  
+1X 67% · X2 61% · 12 72%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Cercle Brugge ✅✅✅✅❌ | Waregem ❌❌➖✅✅  
+• H2H: 34 desde 2005: 12V-8E-14D · 3.3 goles/partido · +2.5 en 65%  
+• Bajas: Cercle Brugge: sin bajas; Waregem: sin bajas  
+• Favorito de las casas: Cercle Brugge @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.2: total +10.5 40% · Cercle Brugge +5.5 48% · Waregem +4.5 41%  
+Tarjetas 1.7 - 2.2: total +4.5 36% · Cercle Brugge +2.5 25% · Waregem +2.5 38%  
+Faltas 11.5 - 12.1: total +22.5 56% · Cercle Brugge +11.5 47% · Waregem +11.5 54%  
+Tiros a puerta 5.3 - 4.3: total +9.5 49% · Cercle Brugge +5.5 44% · Waregem +4.5 43%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Waregem + Más de 22.5 faltas → prob. 8%, cuota justa 12.67  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 10.5 córners): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 36% · ventaja +4%  
+
+## Cercle Brugge vs Waregem — 19/12 · 18:15
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 7.5 córners de Cercle Brugge** @ **1.24** (Unibet) · prob 75% vs casas 74% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 1.47)  
+1 39% · X 28% · 2 33%  
+1X 67% · X2 61% · 12 72%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Cercle Brugge ✅✅✅✅❌ | Waregem ❌❌➖✅✅  
+• H2H: 34 desde 2005: 12V-8E-14D · 3.3 goles/partido · +2.5 en 65%  
+• Bajas: Cercle Brugge: sin bajas; Waregem: sin bajas  
+• Favorito de las casas: Cercle Brugge @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.2: total +10.5 40% · Cercle Brugge +5.5 48% · Waregem +4.5 41%  
+Tarjetas 1.7 - 2.2: total +4.5 36% · Cercle Brugge +2.5 25% · Waregem +2.5 38%  
+Faltas 11.5 - 12.1: total +22.5 56% · Cercle Brugge +11.5 47% · Waregem +11.5 54%  
+Tiros a puerta 5.3 - 4.3: total +9.5 49% · Cercle Brugge +5.5 44% · Waregem +4.5 43%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Waregem + Más de 22.5 faltas → prob. 8%, cuota justa 12.67  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 10.5 córners): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 36% · ventaja +4%  
+
+## Cercle Brugge vs Waregem — 19/12 · 18:15
+
+👀 candidata · 🇧🇪 Pro League · **Más de 3.5 córners de Waregem** @ **1.48** (Unibet) · prob 60% vs casas 62% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 1.47)  
+1 39% · X 28% · 2 33%  
+1X 67% · X2 61% · 12 72%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Cercle Brugge ✅✅✅✅❌ | Waregem ❌❌➖✅✅  
+• H2H: 34 desde 2005: 12V-8E-14D · 3.3 goles/partido · +2.5 en 65%  
+• Bajas: Cercle Brugge: sin bajas; Waregem: sin bajas  
+• Favorito de las casas: Cercle Brugge @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.2: total +10.5 40% · Cercle Brugge +5.5 48% · Waregem +4.5 41%  
+Tarjetas 1.7 - 2.2: total +4.5 36% · Cercle Brugge +2.5 25% · Waregem +2.5 38%  
+Faltas 11.5 - 12.1: total +22.5 56% · Cercle Brugge +11.5 47% · Waregem +11.5 54%  
+Tiros a puerta 5.3 - 4.3: total +9.5 49% · Cercle Brugge +5.5 44% · Waregem +4.5 43%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Waregem + Más de 22.5 faltas → prob. 8%, cuota justa 12.67  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 10.5 córners): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 36% · ventaja +4%  
+
+## Cercle Brugge vs Waregem — 19/12 · 18:15
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 3.5 córners de Waregem** @ **2.43** (Unibet) · prob 40% vs casas 38% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 1.47)  
+1 39% · X 28% · 2 33%  
+1X 67% · X2 61% · 12 72%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Cercle Brugge ✅✅✅✅❌ | Waregem ❌❌➖✅✅  
+• H2H: 34 desde 2005: 12V-8E-14D · 3.3 goles/partido · +2.5 en 65%  
+• Bajas: Cercle Brugge: sin bajas; Waregem: sin bajas  
+• Favorito de las casas: Cercle Brugge @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.2: total +10.5 40% · Cercle Brugge +5.5 48% · Waregem +4.5 41%  
+Tarjetas 1.7 - 2.2: total +4.5 36% · Cercle Brugge +2.5 25% · Waregem +2.5 38%  
+Faltas 11.5 - 12.1: total +22.5 56% · Cercle Brugge +11.5 47% · Waregem +11.5 54%  
+Tiros a puerta 5.3 - 4.3: total +9.5 49% · Cercle Brugge +5.5 44% · Waregem +4.5 43%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Waregem + Más de 22.5 faltas → prob. 8%, cuota justa 12.67  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 10.5 córners): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 36% · ventaja +4%  
+
+## Cercle Brugge vs Waregem — 19/12 · 18:15
+
+👀 candidata · 🇧🇪 Pro League · **Más de 8.5 córners** @ **1.38** (Unibet) · prob 65% vs casas 66% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 1.47)  
+1 39% · X 28% · 2 33%  
+1X 67% · X2 61% · 12 72%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Cercle Brugge ✅✅✅✅❌ | Waregem ❌❌➖✅✅  
+• H2H: 34 desde 2005: 12V-8E-14D · 3.3 goles/partido · +2.5 en 65%  
+• Bajas: Cercle Brugge: sin bajas; Waregem: sin bajas  
+• Favorito de las casas: Cercle Brugge @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.2: total +10.5 40% · Cercle Brugge +5.5 48% · Waregem +4.5 41%  
+Tarjetas 1.7 - 2.2: total +4.5 36% · Cercle Brugge +2.5 25% · Waregem +2.5 38%  
+Faltas 11.5 - 12.1: total +22.5 56% · Cercle Brugge +11.5 47% · Waregem +11.5 54%  
+Tiros a puerta 5.3 - 4.3: total +9.5 49% · Cercle Brugge +5.5 44% · Waregem +4.5 43%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Waregem + Más de 22.5 faltas → prob. 8%, cuota justa 12.67  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 10.5 córners): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 36% · ventaja +4%  
+
+## Cercle Brugge vs Waregem — 19/12 · 18:15
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 12.5 córners** @ **1.27** (Unibet) · prob 76% vs casas 72% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 1.47)  
+1 39% · X 28% · 2 33%  
+1X 67% · X2 61% · 12 72%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Cercle Brugge ✅✅✅✅❌ | Waregem ❌❌➖✅✅  
+• H2H: 34 desde 2005: 12V-8E-14D · 3.3 goles/partido · +2.5 en 65%  
+• Bajas: Cercle Brugge: sin bajas; Waregem: sin bajas  
+• Favorito de las casas: Cercle Brugge @ 2.35  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.2: total +10.5 40% · Cercle Brugge +5.5 48% · Waregem +4.5 41%  
+Tarjetas 1.7 - 2.2: total +4.5 36% · Cercle Brugge +2.5 25% · Waregem +2.5 38%  
+Faltas 11.5 - 12.1: total +22.5 56% · Cercle Brugge +11.5 47% · Waregem +11.5 54%  
+Tiros a puerta 5.3 - 4.3: total +9.5 49% · Cercle Brugge +5.5 44% · Waregem +4.5 43%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Waregem + Más de 22.5 faltas → prob. 8%, cuota justa 12.67  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 10.5 córners): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 36% · ventaja +4%  
 
 ## RB Leipzig vs Dortmund — 19/12 · 18:30
 
@@ -8933,6 +8551,7 @@ Faltas 9.7 - 10.8: total +21.5 41% · RB Leipzig +10.5 38% · Dortmund +10.5 52%
 Tiros a puerta 6.2 - 4.2: total +10.5 47% · RB Leipzig +6.5 43% · Dortmund +4.5 40%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig → prob. 51%, cuota justa 1.95 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Dortmund + Menos de 4.5 córners de Dortmund → prob. 10%, cuota justa 9.65  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Dortmund + Menos de 4.5 córners de Dortmund): cuota Unibet aprox. 3.45 (producto de piernas) · prob. 39% · ventaja +35% → 1 u en la banca de simulación  
 
 ## Liverpool vs Tottenham — 19/12 · 18:30
 
@@ -8958,6 +8577,7 @@ Faltas 12.9 - 11.2: total +23.5 53% · Liverpool +11.5 63% · Tottenham +11.5 44
 Tiros a puerta 5.5 - 3.5: total +9.5 41% · Liverpool +5.5 46% · Tottenham +4.5 28%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Tottenham + Menos de 2.5 tarjetas de Liverpool + Más de 11.5 faltas de Liverpool → prob. 30%, cuota justa 3.30 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Tottenham + Menos de 2.5 tarjetas de Liverpool + Más de 11.5 faltas de Liverpool + Más de 5.5 córners de Liverpool → prob. 18%, cuota justa 5.59  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Liverpool + Más de 5.5 córners de Liverpool): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 42% · ventaja +11% → 1 u en la banca de simulación  
 
 ## Asteras Tripolis vs PAOK — 19/12 · 18:30
 
@@ -9008,6 +8628,7 @@ Faltas 15.0 - 11.9: total +25.5 58% · Osasuna +12.5 71% · Villarreal +12.5 41%
 Tiros a puerta 4.3 - 3.8: total +9.5 30% · Osasuna +5.5 27% · Villarreal +4.5 33%  
 🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Osasuna + Más de 12.5 faltas de Osasuna + Menos de 10.5 córners → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 5.5 tiros a puerta de Osasuna + Más de 12.5 faltas de Osasuna + Menos de 10.5 córners + Más de 4.5 tarjetas → prob. 23%, cuota justa 4.34  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Osasuna + Menos de 10.5 córners): cuota Unibet aprox. 1.98 (producto de piernas) · prob. 50% · ventaja -1%  
 
 ## Burgos vs Girona — 19/12 · 18:30
 
@@ -9033,6 +8654,7 @@ Faltas 15.9 - 12.7: total +27.5 56% · Burgos +14.5 61% · Girona +13.5 39%
 Tiros a puerta 4.7 - 3.4: total +8.5 42% · Burgos +5.5 34% · Girona +4.5 26%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Girona + Menos de 3.5 tarjetas de Girona + Menos de 2.5 goles → prob. 36%, cuota justa 2.76 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Girona + Menos de 3.5 tarjetas de Girona + Menos de 2.5 goles + Menos de 4.5 córners de Girona + Más de 14.5 faltas de Burgos → prob. 14%, cuota justa 6.99  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Girona): cuota Unibet aprox. 2.84 (producto de piernas) · prob. 40% · ventaja +14% → 1 u en la banca de simulación  
 
 ## Sociedad B vs Cordoba — 19/12 · 18:30
 
@@ -9058,6 +8680,937 @@ Faltas 16.4 - 14.7: total +27.5 71% · Sociedad B +14.5 65% · Cordoba +13.5 60%
 Tiros a puerta 4.5 - 4.8: total +8.5 58% · Sociedad B +5.5 31% · Cordoba +4.5 52%  
 🧩 Crear apuesta: Más de 27.5 faltas + Menos de 5.5 tiros a puerta de Sociedad B + Más de 2.5 goles → prob. 28%, cuota justa 3.51 (solo vale si la casa paga más)  
 🚀 Combinada larga: Más de 27.5 faltas + Menos de 5.5 tiros a puerta de Sociedad B + Más de 2.5 goles + Menos de 5.5 córners de Sociedad B + Menos de 3.5 tarjetas de Cordoba → prob. 12%, cuota justa 8.24  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Sociedad B): cuota Unibet aprox. 2.13 (producto de piernas) · prob. 41% · ventaja -13%  
+
+## RB Leipzig vs Dortmund — 19/12 · 18:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 6.5 córners de RB Leipzig** @ **2.75** (Unibet) · prob 36% vs casas 33% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.82 - 1.26)  
+1 37% · X 29% · 2 34%  
+1X 66% · X2 63% · 12 71%  
++1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 61%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 8% · 2-0 8%  
+🔎 **Claves**  
+• Forma: RB Leipzig ✅✅➖❌❌ | Dortmund ✅✅❌✅✅  
+• H2H: 20 desde 2016: 8V-4E-8D · 3.4 goles/partido · +2.5 en 65%  
+• Bajas: RB Leipzig: 2 fuera, 5 duda (Lukas Klostermann, Marc Guiu); Dortmund: 4 fuera, 5 duda (Felix Nmecha, Gregor Kobel, G. Konstantelias)  
+• Favorito de las casas: RB Leipzig @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 4.2: total +10.5 44% · RB Leipzig +5.5 51% · Dortmund +4.5 41%  
+Tarjetas 1.6 - 1.9: total +4.5 29% · RB Leipzig +2.5 21% · Dortmund +2.5 31%  
+Faltas 9.7 - 10.8: total +21.5 41% · RB Leipzig +10.5 38% · Dortmund +10.5 52%  
+Tiros a puerta 6.2 - 4.2: total +10.5 47% · RB Leipzig +6.5 43% · Dortmund +4.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig → prob. 51%, cuota justa 1.95 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Dortmund + Menos de 4.5 córners de Dortmund → prob. 10%, cuota justa 9.65  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Dortmund + Menos de 4.5 córners de Dortmund): cuota Unibet aprox. 3.45 (producto de piernas) · prob. 39% · ventaja +35% → 1 u en la banca de simulación  
+
+## RB Leipzig vs Dortmund — 19/12 · 18:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 8.5 córners de RB Leipzig** @ **1.11** (Unibet) · prob 82% vs casas 82% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.82 - 1.26)  
+1 37% · X 29% · 2 34%  
+1X 66% · X2 63% · 12 71%  
++1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 61%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 8% · 2-0 8%  
+🔎 **Claves**  
+• Forma: RB Leipzig ✅✅➖❌❌ | Dortmund ✅✅❌✅✅  
+• H2H: 20 desde 2016: 8V-4E-8D · 3.4 goles/partido · +2.5 en 65%  
+• Bajas: RB Leipzig: 2 fuera, 5 duda (Lukas Klostermann, Marc Guiu); Dortmund: 4 fuera, 5 duda (Felix Nmecha, Gregor Kobel, G. Konstantelias)  
+• Favorito de las casas: RB Leipzig @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 4.2: total +10.5 44% · RB Leipzig +5.5 51% · Dortmund +4.5 41%  
+Tarjetas 1.6 - 1.9: total +4.5 29% · RB Leipzig +2.5 21% · Dortmund +2.5 31%  
+Faltas 9.7 - 10.8: total +21.5 41% · RB Leipzig +10.5 38% · Dortmund +10.5 52%  
+Tiros a puerta 6.2 - 4.2: total +10.5 47% · RB Leipzig +6.5 43% · Dortmund +4.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig → prob. 51%, cuota justa 1.95 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Dortmund + Menos de 4.5 córners de Dortmund → prob. 10%, cuota justa 9.65  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Dortmund + Menos de 4.5 córners de Dortmund): cuota Unibet aprox. 3.45 (producto de piernas) · prob. 39% · ventaja +35% → 1 u en la banca de simulación  
+
+## RB Leipzig vs Dortmund — 19/12 · 18:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 13.5 córners** @ **1.14** (Unibet) · prob 82% vs casas 80% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.82 - 1.26)  
+1 37% · X 29% · 2 34%  
+1X 66% · X2 63% · 12 71%  
++1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 61%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 8% · 2-0 8%  
+🔎 **Claves**  
+• Forma: RB Leipzig ✅✅➖❌❌ | Dortmund ✅✅❌✅✅  
+• H2H: 20 desde 2016: 8V-4E-8D · 3.4 goles/partido · +2.5 en 65%  
+• Bajas: RB Leipzig: 2 fuera, 5 duda (Lukas Klostermann, Marc Guiu); Dortmund: 4 fuera, 5 duda (Felix Nmecha, Gregor Kobel, G. Konstantelias)  
+• Favorito de las casas: RB Leipzig @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 4.2: total +10.5 44% · RB Leipzig +5.5 51% · Dortmund +4.5 41%  
+Tarjetas 1.6 - 1.9: total +4.5 29% · RB Leipzig +2.5 21% · Dortmund +2.5 31%  
+Faltas 9.7 - 10.8: total +21.5 41% · RB Leipzig +10.5 38% · Dortmund +10.5 52%  
+Tiros a puerta 6.2 - 4.2: total +10.5 47% · RB Leipzig +6.5 43% · Dortmund +4.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig → prob. 51%, cuota justa 1.95 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Dortmund + Menos de 4.5 córners de Dortmund → prob. 10%, cuota justa 9.65  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Dortmund + Menos de 4.5 córners de Dortmund): cuota Unibet aprox. 3.45 (producto de piernas) · prob. 39% · ventaja +35% → 1 u en la banca de simulación  
+
+## RB Leipzig vs Dortmund — 19/12 · 18:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 7.5 córners** @ **1.22** (Unibet) · prob 76% vs casas 75% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.82 - 1.26)  
+1 37% · X 29% · 2 34%  
+1X 66% · X2 63% · 12 71%  
++1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 61%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 8% · 2-0 8%  
+🔎 **Claves**  
+• Forma: RB Leipzig ✅✅➖❌❌ | Dortmund ✅✅❌✅✅  
+• H2H: 20 desde 2016: 8V-4E-8D · 3.4 goles/partido · +2.5 en 65%  
+• Bajas: RB Leipzig: 2 fuera, 5 duda (Lukas Klostermann, Marc Guiu); Dortmund: 4 fuera, 5 duda (Felix Nmecha, Gregor Kobel, G. Konstantelias)  
+• Favorito de las casas: RB Leipzig @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 4.2: total +10.5 44% · RB Leipzig +5.5 51% · Dortmund +4.5 41%  
+Tarjetas 1.6 - 1.9: total +4.5 29% · RB Leipzig +2.5 21% · Dortmund +2.5 31%  
+Faltas 9.7 - 10.8: total +21.5 41% · RB Leipzig +10.5 38% · Dortmund +10.5 52%  
+Tiros a puerta 6.2 - 4.2: total +10.5 47% · RB Leipzig +6.5 43% · Dortmund +4.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig → prob. 51%, cuota justa 1.95 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Dortmund + Menos de 4.5 córners de Dortmund → prob. 10%, cuota justa 9.65  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Dortmund + Menos de 4.5 córners de Dortmund): cuota Unibet aprox. 3.45 (producto de piernas) · prob. 39% · ventaja +35% → 1 u en la banca de simulación  
+
+## RB Leipzig vs Dortmund — 19/12 · 18:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 2.5 córners de Dortmund** @ **1.18** (Unibet) · prob 76% vs casas 77% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.82 - 1.26)  
+1 37% · X 29% · 2 34%  
+1X 66% · X2 63% · 12 71%  
++1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 61%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 8% · 2-0 8%  
+🔎 **Claves**  
+• Forma: RB Leipzig ✅✅➖❌❌ | Dortmund ✅✅❌✅✅  
+• H2H: 20 desde 2016: 8V-4E-8D · 3.4 goles/partido · +2.5 en 65%  
+• Bajas: RB Leipzig: 2 fuera, 5 duda (Lukas Klostermann, Marc Guiu); Dortmund: 4 fuera, 5 duda (Felix Nmecha, Gregor Kobel, G. Konstantelias)  
+• Favorito de las casas: RB Leipzig @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 4.2: total +10.5 44% · RB Leipzig +5.5 51% · Dortmund +4.5 41%  
+Tarjetas 1.6 - 1.9: total +4.5 29% · RB Leipzig +2.5 21% · Dortmund +2.5 31%  
+Faltas 9.7 - 10.8: total +21.5 41% · RB Leipzig +10.5 38% · Dortmund +10.5 52%  
+Tiros a puerta 6.2 - 4.2: total +10.5 47% · RB Leipzig +6.5 43% · Dortmund +4.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig → prob. 51%, cuota justa 1.95 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Dortmund + Menos de 4.5 córners de Dortmund → prob. 10%, cuota justa 9.65  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Dortmund + Menos de 4.5 córners de Dortmund): cuota Unibet aprox. 3.45 (producto de piernas) · prob. 39% · ventaja +35% → 1 u en la banca de simulación  
+
+## RB Leipzig vs Dortmund — 19/12 · 18:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 3.5 córners de Dortmund** @ **2.48** (Unibet) · prob 40% vs casas 37% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.82 - 1.26)  
+1 37% · X 29% · 2 34%  
+1X 66% · X2 63% · 12 71%  
++1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 61%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 8% · 2-0 8%  
+🔎 **Claves**  
+• Forma: RB Leipzig ✅✅➖❌❌ | Dortmund ✅✅❌✅✅  
+• H2H: 20 desde 2016: 8V-4E-8D · 3.4 goles/partido · +2.5 en 65%  
+• Bajas: RB Leipzig: 2 fuera, 5 duda (Lukas Klostermann, Marc Guiu); Dortmund: 4 fuera, 5 duda (Felix Nmecha, Gregor Kobel, G. Konstantelias)  
+• Favorito de las casas: RB Leipzig @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 4.2: total +10.5 44% · RB Leipzig +5.5 51% · Dortmund +4.5 41%  
+Tarjetas 1.6 - 1.9: total +4.5 29% · RB Leipzig +2.5 21% · Dortmund +2.5 31%  
+Faltas 9.7 - 10.8: total +21.5 41% · RB Leipzig +10.5 38% · Dortmund +10.5 52%  
+Tiros a puerta 6.2 - 4.2: total +10.5 47% · RB Leipzig +6.5 43% · Dortmund +4.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig → prob. 51%, cuota justa 1.95 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de RB Leipzig + Menos de 10.5 faltas de RB Leipzig + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Dortmund + Menos de 4.5 córners de Dortmund → prob. 10%, cuota justa 9.65  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Dortmund + Menos de 4.5 córners de Dortmund): cuota Unibet aprox. 3.45 (producto de piernas) · prob. 39% · ventaja +35% → 1 u en la banca de simulación  
+
+## Liverpool vs Tottenham — 19/12 · 18:30
+
+👀 candidata · 🏴 Premier League · **Más de 11.5 córners** @ **2.43** (Unibet) · prob 40% vs casas 38% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.67 - 1.00)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 52%  
+Marcadores: 1-1 12% · 1-0 11% · 2-1 10% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Liverpool ✅➖✅❌➖ | Tottenham ✅✅➖➖❌  
+• H2H: 42 desde 2005: 24V-10E-8D · 3.2 goles/partido · +2.5 en 67%  
+• Bajas: Liverpool: 6 fuera, 1 duda (Alexis Mac Allister, Bradley Barcola, Ryan Gravenberch); Tottenham: 3 fuera, 3 duda (Savio, Wilson Odobert, Xavi Simons)  
+• Favorito de las casas: Liverpool @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 4.4: total +10.5 54% · Liverpool +5.5 60% · Tottenham +4.5 43%  
+Tarjetas 1.9 - 2.3: total +4.5 40% · Liverpool +2.5 30% · Tottenham +2.5 39%  
+Faltas 12.9 - 11.2: total +23.5 53% · Liverpool +11.5 63% · Tottenham +11.5 44%  
+Tiros a puerta 5.5 - 3.5: total +9.5 41% · Liverpool +5.5 46% · Tottenham +4.5 28%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Tottenham + Menos de 2.5 tarjetas de Liverpool + Más de 11.5 faltas de Liverpool → prob. 30%, cuota justa 3.30 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Tottenham + Menos de 2.5 tarjetas de Liverpool + Más de 11.5 faltas de Liverpool + Más de 5.5 córners de Liverpool → prob. 18%, cuota justa 5.59  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Liverpool + Más de 5.5 córners de Liverpool): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 42% · ventaja +11% → 1 u en la banca de simulación  
+
+## Liverpool vs Tottenham — 19/12 · 18:30
+
+👀 candidata · 🏴 Premier League · **Menos de 14.5 córners** @ **1.10** (Unibet) · prob 83% vs casas 83% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.67 - 1.00)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 52%  
+Marcadores: 1-1 12% · 1-0 11% · 2-1 10% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Liverpool ✅➖✅❌➖ | Tottenham ✅✅➖➖❌  
+• H2H: 42 desde 2005: 24V-10E-8D · 3.2 goles/partido · +2.5 en 67%  
+• Bajas: Liverpool: 6 fuera, 1 duda (Alexis Mac Allister, Bradley Barcola, Ryan Gravenberch); Tottenham: 3 fuera, 3 duda (Savio, Wilson Odobert, Xavi Simons)  
+• Favorito de las casas: Liverpool @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 4.4: total +10.5 54% · Liverpool +5.5 60% · Tottenham +4.5 43%  
+Tarjetas 1.9 - 2.3: total +4.5 40% · Liverpool +2.5 30% · Tottenham +2.5 39%  
+Faltas 12.9 - 11.2: total +23.5 53% · Liverpool +11.5 63% · Tottenham +11.5 44%  
+Tiros a puerta 5.5 - 3.5: total +9.5 41% · Liverpool +5.5 46% · Tottenham +4.5 28%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Tottenham + Menos de 2.5 tarjetas de Liverpool + Más de 11.5 faltas de Liverpool → prob. 30%, cuota justa 3.30 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Tottenham + Menos de 2.5 tarjetas de Liverpool + Más de 11.5 faltas de Liverpool + Más de 5.5 córners de Liverpool → prob. 18%, cuota justa 5.59  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Liverpool + Más de 5.5 córners de Liverpool): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 42% · ventaja +11% → 1 u en la banca de simulación  
+
+## Liverpool vs Tottenham — 19/12 · 18:30
+
+👀 candidata · 🏴 Premier League · **Más de 6.5 córners de Liverpool** @ **2.20** (Unibet) · prob 44% vs casas 42% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.67 - 1.00)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 52%  
+Marcadores: 1-1 12% · 1-0 11% · 2-1 10% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Liverpool ✅➖✅❌➖ | Tottenham ✅✅➖➖❌  
+• H2H: 42 desde 2005: 24V-10E-8D · 3.2 goles/partido · +2.5 en 67%  
+• Bajas: Liverpool: 6 fuera, 1 duda (Alexis Mac Allister, Bradley Barcola, Ryan Gravenberch); Tottenham: 3 fuera, 3 duda (Savio, Wilson Odobert, Xavi Simons)  
+• Favorito de las casas: Liverpool @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 4.4: total +10.5 54% · Liverpool +5.5 60% · Tottenham +4.5 43%  
+Tarjetas 1.9 - 2.3: total +4.5 40% · Liverpool +2.5 30% · Tottenham +2.5 39%  
+Faltas 12.9 - 11.2: total +23.5 53% · Liverpool +11.5 63% · Tottenham +11.5 44%  
+Tiros a puerta 5.5 - 3.5: total +9.5 41% · Liverpool +5.5 46% · Tottenham +4.5 28%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Tottenham + Menos de 2.5 tarjetas de Liverpool + Más de 11.5 faltas de Liverpool → prob. 30%, cuota justa 3.30 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Tottenham + Menos de 2.5 tarjetas de Liverpool + Más de 11.5 faltas de Liverpool + Más de 5.5 córners de Liverpool → prob. 18%, cuota justa 5.59  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Liverpool + Más de 5.5 córners de Liverpool): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 42% · ventaja +11% → 1 u en la banca de simulación  
+
+## Liverpool vs Tottenham — 19/12 · 18:30
+
+👀 candidata · 🏴 Premier League · **Menos de 9.5 córners de Liverpool** @ **1.10** (Unibet) · prob 82% vs casas 83% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.67 - 1.00)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 52%  
+Marcadores: 1-1 12% · 1-0 11% · 2-1 10% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Liverpool ✅➖✅❌➖ | Tottenham ✅✅➖➖❌  
+• H2H: 42 desde 2005: 24V-10E-8D · 3.2 goles/partido · +2.5 en 67%  
+• Bajas: Liverpool: 6 fuera, 1 duda (Alexis Mac Allister, Bradley Barcola, Ryan Gravenberch); Tottenham: 3 fuera, 3 duda (Savio, Wilson Odobert, Xavi Simons)  
+• Favorito de las casas: Liverpool @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 4.4: total +10.5 54% · Liverpool +5.5 60% · Tottenham +4.5 43%  
+Tarjetas 1.9 - 2.3: total +4.5 40% · Liverpool +2.5 30% · Tottenham +2.5 39%  
+Faltas 12.9 - 11.2: total +23.5 53% · Liverpool +11.5 63% · Tottenham +11.5 44%  
+Tiros a puerta 5.5 - 3.5: total +9.5 41% · Liverpool +5.5 46% · Tottenham +4.5 28%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Tottenham + Menos de 2.5 tarjetas de Liverpool + Más de 11.5 faltas de Liverpool → prob. 30%, cuota justa 3.30 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Tottenham + Menos de 2.5 tarjetas de Liverpool + Más de 11.5 faltas de Liverpool + Más de 5.5 córners de Liverpool → prob. 18%, cuota justa 5.59  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Liverpool + Más de 5.5 córners de Liverpool): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 42% · ventaja +11% → 1 u en la banca de simulación  
+
+## Liverpool vs Tottenham — 19/12 · 18:30
+
+👀 candidata · 🏴 Premier League · **Más de 2.5 córners de Tottenham** @ **1.26** (Unibet) · prob 75% vs casas 73% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.67 - 1.00)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 52%  
+Marcadores: 1-1 12% · 1-0 11% · 2-1 10% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Liverpool ✅➖✅❌➖ | Tottenham ✅✅➖➖❌  
+• H2H: 42 desde 2005: 24V-10E-8D · 3.2 goles/partido · +2.5 en 67%  
+• Bajas: Liverpool: 6 fuera, 1 duda (Alexis Mac Allister, Bradley Barcola, Ryan Gravenberch); Tottenham: 3 fuera, 3 duda (Savio, Wilson Odobert, Xavi Simons)  
+• Favorito de las casas: Liverpool @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 4.4: total +10.5 54% · Liverpool +5.5 60% · Tottenham +4.5 43%  
+Tarjetas 1.9 - 2.3: total +4.5 40% · Liverpool +2.5 30% · Tottenham +2.5 39%  
+Faltas 12.9 - 11.2: total +23.5 53% · Liverpool +11.5 63% · Tottenham +11.5 44%  
+Tiros a puerta 5.5 - 3.5: total +9.5 41% · Liverpool +5.5 46% · Tottenham +4.5 28%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Tottenham + Menos de 2.5 tarjetas de Liverpool + Más de 11.5 faltas de Liverpool → prob. 30%, cuota justa 3.30 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Tottenham + Menos de 2.5 tarjetas de Liverpool + Más de 11.5 faltas de Liverpool + Más de 5.5 córners de Liverpool → prob. 18%, cuota justa 5.59  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Liverpool + Más de 5.5 córners de Liverpool): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 42% · ventaja +11% → 1 u en la banca de simulación  
+
+## Liverpool vs Tottenham — 19/12 · 18:30
+
+👀 candidata · 🏴 Premier League · **Menos de 7.5 córners de Tottenham** @ **1.07** (Unibet) · prob 87% vs casas 85% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.67 - 1.00)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 52%  
+Marcadores: 1-1 12% · 1-0 11% · 2-1 10% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Liverpool ✅➖✅❌➖ | Tottenham ✅✅➖➖❌  
+• H2H: 42 desde 2005: 24V-10E-8D · 3.2 goles/partido · +2.5 en 67%  
+• Bajas: Liverpool: 6 fuera, 1 duda (Alexis Mac Allister, Bradley Barcola, Ryan Gravenberch); Tottenham: 3 fuera, 3 duda (Savio, Wilson Odobert, Xavi Simons)  
+• Favorito de las casas: Liverpool @ 1.85  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 4.4: total +10.5 54% · Liverpool +5.5 60% · Tottenham +4.5 43%  
+Tarjetas 1.9 - 2.3: total +4.5 40% · Liverpool +2.5 30% · Tottenham +2.5 39%  
+Faltas 12.9 - 11.2: total +23.5 53% · Liverpool +11.5 63% · Tottenham +11.5 44%  
+Tiros a puerta 5.5 - 3.5: total +9.5 41% · Liverpool +5.5 46% · Tottenham +4.5 28%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Tottenham + Menos de 2.5 tarjetas de Liverpool + Más de 11.5 faltas de Liverpool → prob. 30%, cuota justa 3.30 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Tottenham + Menos de 2.5 tarjetas de Liverpool + Más de 11.5 faltas de Liverpool + Más de 5.5 córners de Liverpool → prob. 18%, cuota justa 5.59  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Liverpool + Más de 5.5 córners de Liverpool): cuota Unibet aprox. 2.62 (producto de piernas) · prob. 42% · ventaja +11% → 1 u en la banca de simulación  
+
+## Asteras Tripolis vs PAOK — 19/12 · 18:30
+
+👀 candidata · 🇬🇷 Super League · **Más de 5.5 córners de PAOK** @ **1.83** (Unibet) · prob 43% vs casas 49% · ventaja -21%
+
+- ❌ Valor: ventaja -21% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.06 - 1.88)  
+1 15% · X 24% · 2 62%  
+1X 38% · X2 85% · 12 76%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 56%  
+Marcadores: 1-1 11% · 1-2 10% · 0-1 9% · 0-2 9%  
+🔎 **Claves**  
+• Forma: Asteras Tripolis ➖❌➖❌➖ | PAOK ➖✅❌✅❌  
+• H2H: 41 desde 2007: 11V-8E-22D · 2.6 goles/partido · +2.5 en 49%  
+• Bajas: Asteras Tripolis: sin bajas; PAOK: sin bajas  
+• Favorito de las casas: PAOK @ 1.58  
+📐 **Estadísticas esperadas**  
+Córners 3.9 - 5.0: total +9.5 40% · Asteras Tripolis +4.5 36% · PAOK +4.5 52%  
+Tarjetas 2.8 - 2.4: total +5.5 42% · Asteras Tripolis +2.5 53% · PAOK +2.5 44%  
+Faltas 14.9 - 13.5: total +30.5 35% · Asteras Tripolis +15.5 42% · PAOK +15.5 29%  
+Tiros a puerta 3.4 - 4.8: total +8.5 43% · Asteras Tripolis +4.5 26% · PAOK +3.5 68%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Asteras Tripolis + Menos de 15.5 faltas de PAOK + Menos de 4.5 córners de Asteras Tripolis → prob. 36%, cuota justa 2.81 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Asteras Tripolis + Menos de 15.5 faltas de PAOK + Menos de 4.5 córners de Asteras Tripolis + Menos de 5.5 tarjetas + Más de 2.5 goles → prob. 12%, cuota justa 8.40  
+
+## Asteras Tripolis vs PAOK — 19/12 · 18:30
+
+👀 candidata · 🇬🇷 Super League · **Menos de 5.5 córners de PAOK** @ **1.76** (Unibet) · prob 57% vs casas 51% · ventaja -0%
+
+- ❌ Valor: ventaja -0% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.06 - 1.88)  
+1 15% · X 24% · 2 62%  
+1X 38% · X2 85% · 12 76%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 56%  
+Marcadores: 1-1 11% · 1-2 10% · 0-1 9% · 0-2 9%  
+🔎 **Claves**  
+• Forma: Asteras Tripolis ➖❌➖❌➖ | PAOK ➖✅❌✅❌  
+• H2H: 41 desde 2007: 11V-8E-22D · 2.6 goles/partido · +2.5 en 49%  
+• Bajas: Asteras Tripolis: sin bajas; PAOK: sin bajas  
+• Favorito de las casas: PAOK @ 1.58  
+📐 **Estadísticas esperadas**  
+Córners 3.9 - 5.0: total +9.5 40% · Asteras Tripolis +4.5 36% · PAOK +4.5 52%  
+Tarjetas 2.8 - 2.4: total +5.5 42% · Asteras Tripolis +2.5 53% · PAOK +2.5 44%  
+Faltas 14.9 - 13.5: total +30.5 35% · Asteras Tripolis +15.5 42% · PAOK +15.5 29%  
+Tiros a puerta 3.4 - 4.8: total +8.5 43% · Asteras Tripolis +4.5 26% · PAOK +3.5 68%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Asteras Tripolis + Menos de 15.5 faltas de PAOK + Menos de 4.5 córners de Asteras Tripolis → prob. 36%, cuota justa 2.81 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Asteras Tripolis + Menos de 15.5 faltas de PAOK + Menos de 4.5 córners de Asteras Tripolis + Menos de 5.5 tarjetas + Más de 2.5 goles → prob. 12%, cuota justa 8.40  
+
+## Asteras Tripolis vs PAOK — 19/12 · 18:30
+
+👀 candidata · 🇬🇷 Super League · **Más de 8.5 córners** @ **1.58** (Unibet) · prob 54% vs casas 57% · ventaja -14%
+
+- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.06 - 1.88)  
+1 15% · X 24% · 2 62%  
+1X 38% · X2 85% · 12 76%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 56%  
+Marcadores: 1-1 11% · 1-2 10% · 0-1 9% · 0-2 9%  
+🔎 **Claves**  
+• Forma: Asteras Tripolis ➖❌➖❌➖ | PAOK ➖✅❌✅❌  
+• H2H: 41 desde 2007: 11V-8E-22D · 2.6 goles/partido · +2.5 en 49%  
+• Bajas: Asteras Tripolis: sin bajas; PAOK: sin bajas  
+• Favorito de las casas: PAOK @ 1.58  
+📐 **Estadísticas esperadas**  
+Córners 3.9 - 5.0: total +9.5 40% · Asteras Tripolis +4.5 36% · PAOK +4.5 52%  
+Tarjetas 2.8 - 2.4: total +5.5 42% · Asteras Tripolis +2.5 53% · PAOK +2.5 44%  
+Faltas 14.9 - 13.5: total +30.5 35% · Asteras Tripolis +15.5 42% · PAOK +15.5 29%  
+Tiros a puerta 3.4 - 4.8: total +8.5 43% · Asteras Tripolis +4.5 26% · PAOK +3.5 68%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Asteras Tripolis + Menos de 15.5 faltas de PAOK + Menos de 4.5 córners de Asteras Tripolis → prob. 36%, cuota justa 2.81 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Asteras Tripolis + Menos de 15.5 faltas de PAOK + Menos de 4.5 córners de Asteras Tripolis + Menos de 5.5 tarjetas + Más de 2.5 goles → prob. 12%, cuota justa 8.40  
+
+## Asteras Tripolis vs PAOK — 19/12 · 18:30
+
+👀 candidata · 🇬🇷 Super League · **Menos de 10.5 córners** @ **1.41** (Unibet) · prob 68% vs casas 64% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.06 - 1.88)  
+1 15% · X 24% · 2 62%  
+1X 38% · X2 85% · 12 76%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 56%  
+Marcadores: 1-1 11% · 1-2 10% · 0-1 9% · 0-2 9%  
+🔎 **Claves**  
+• Forma: Asteras Tripolis ➖❌➖❌➖ | PAOK ➖✅❌✅❌  
+• H2H: 41 desde 2007: 11V-8E-22D · 2.6 goles/partido · +2.5 en 49%  
+• Bajas: Asteras Tripolis: sin bajas; PAOK: sin bajas  
+• Favorito de las casas: PAOK @ 1.58  
+📐 **Estadísticas esperadas**  
+Córners 3.9 - 5.0: total +9.5 40% · Asteras Tripolis +4.5 36% · PAOK +4.5 52%  
+Tarjetas 2.8 - 2.4: total +5.5 42% · Asteras Tripolis +2.5 53% · PAOK +2.5 44%  
+Faltas 14.9 - 13.5: total +30.5 35% · Asteras Tripolis +15.5 42% · PAOK +15.5 29%  
+Tiros a puerta 3.4 - 4.8: total +8.5 43% · Asteras Tripolis +4.5 26% · PAOK +3.5 68%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Asteras Tripolis + Menos de 15.5 faltas de PAOK + Menos de 4.5 córners de Asteras Tripolis → prob. 36%, cuota justa 2.81 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Asteras Tripolis + Menos de 15.5 faltas de PAOK + Menos de 4.5 córners de Asteras Tripolis + Menos de 5.5 tarjetas + Más de 2.5 goles → prob. 12%, cuota justa 8.40  
+
+## Asteras Tripolis vs PAOK — 19/12 · 18:30
+
+👀 candidata · 🇬🇷 Super League · **Más de 3.5 córners de Asteras Tripolis** @ **1.95** (Unibet) · prob 49% vs casas 46% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.06 - 1.88)  
+1 15% · X 24% · 2 62%  
+1X 38% · X2 85% · 12 76%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 56%  
+Marcadores: 1-1 11% · 1-2 10% · 0-1 9% · 0-2 9%  
+🔎 **Claves**  
+• Forma: Asteras Tripolis ➖❌➖❌➖ | PAOK ➖✅❌✅❌  
+• H2H: 41 desde 2007: 11V-8E-22D · 2.6 goles/partido · +2.5 en 49%  
+• Bajas: Asteras Tripolis: sin bajas; PAOK: sin bajas  
+• Favorito de las casas: PAOK @ 1.58  
+📐 **Estadísticas esperadas**  
+Córners 3.9 - 5.0: total +9.5 40% · Asteras Tripolis +4.5 36% · PAOK +4.5 52%  
+Tarjetas 2.8 - 2.4: total +5.5 42% · Asteras Tripolis +2.5 53% · PAOK +2.5 44%  
+Faltas 14.9 - 13.5: total +30.5 35% · Asteras Tripolis +15.5 42% · PAOK +15.5 29%  
+Tiros a puerta 3.4 - 4.8: total +8.5 43% · Asteras Tripolis +4.5 26% · PAOK +3.5 68%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Asteras Tripolis + Menos de 15.5 faltas de PAOK + Menos de 4.5 córners de Asteras Tripolis → prob. 36%, cuota justa 2.81 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Asteras Tripolis + Menos de 15.5 faltas de PAOK + Menos de 4.5 córners de Asteras Tripolis + Menos de 5.5 tarjetas + Más de 2.5 goles → prob. 12%, cuota justa 8.40  
+
+## Asteras Tripolis vs PAOK — 19/12 · 18:30
+
+👀 candidata · 🇬🇷 Super League · **Menos de 3.5 córners de Asteras Tripolis** @ **1.67** (Unibet) · prob 51% vs casas 54% · ventaja -15%
+
+- ❌ Valor: ventaja -15% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.06 - 1.88)  
+1 15% · X 24% · 2 62%  
+1X 38% · X2 85% · 12 76%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 56%  
+Marcadores: 1-1 11% · 1-2 10% · 0-1 9% · 0-2 9%  
+🔎 **Claves**  
+• Forma: Asteras Tripolis ➖❌➖❌➖ | PAOK ➖✅❌✅❌  
+• H2H: 41 desde 2007: 11V-8E-22D · 2.6 goles/partido · +2.5 en 49%  
+• Bajas: Asteras Tripolis: sin bajas; PAOK: sin bajas  
+• Favorito de las casas: PAOK @ 1.58  
+📐 **Estadísticas esperadas**  
+Córners 3.9 - 5.0: total +9.5 40% · Asteras Tripolis +4.5 36% · PAOK +4.5 52%  
+Tarjetas 2.8 - 2.4: total +5.5 42% · Asteras Tripolis +2.5 53% · PAOK +2.5 44%  
+Faltas 14.9 - 13.5: total +30.5 35% · Asteras Tripolis +15.5 42% · PAOK +15.5 29%  
+Tiros a puerta 3.4 - 4.8: total +8.5 43% · Asteras Tripolis +4.5 26% · PAOK +3.5 68%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Asteras Tripolis + Menos de 15.5 faltas de PAOK + Menos de 4.5 córners de Asteras Tripolis → prob. 36%, cuota justa 2.81 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Asteras Tripolis + Menos de 15.5 faltas de PAOK + Menos de 4.5 córners de Asteras Tripolis + Menos de 5.5 tarjetas + Más de 2.5 goles → prob. 12%, cuota justa 8.40  
+
+## Osasuna vs Villarreal — 19/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 6.5 córners** @ **1.11** (Unibet) · prob 81% vs casas 82% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.21 - 1.29)  
+1 23% · X 29% · 2 47%  
+1X 53% · X2 77% · 12 71%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 0-1 10% · 1-0 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Osasuna ➖✅➖✅❌ | Villarreal ✅❌✅✅✅  
+• H2H: 32 desde 2005: 10V-8E-14D · 3.2 goles/partido · +2.5 en 69%  
+• Bajas: Osasuna: 1 fuera, 3 duda (Iker Munoz); Villarreal: 0 fuera, 4 duda  
+• Favorito de las casas: Villarreal @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.4: total +10.5 34% · Osasuna +5.5 37% · Villarreal +4.5 44%  
+Tarjetas 2.6 - 2.6: total +4.5 58% · Osasuna +2.5 49% · Villarreal +2.5 47%  
+Faltas 15.0 - 11.9: total +25.5 58% · Osasuna +12.5 71% · Villarreal +12.5 41%  
+Tiros a puerta 4.3 - 3.8: total +9.5 30% · Osasuna +5.5 27% · Villarreal +4.5 33%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Osasuna + Más de 12.5 faltas de Osasuna + Menos de 10.5 córners → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Osasuna + Más de 12.5 faltas de Osasuna + Menos de 10.5 córners + Más de 4.5 tarjetas → prob. 23%, cuota justa 4.34  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Osasuna + Menos de 10.5 córners): cuota Unibet aprox. 1.98 (producto de piernas) · prob. 50% · ventaja -1%  
+
+## Osasuna vs Villarreal — 19/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 8.5 córners** @ **2.63** (Unibet) · prob 39% vs casas 35% · ventaja +2%
+
+- ❌ Valor: ventaja +2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.21 - 1.29)  
+1 23% · X 29% · 2 47%  
+1X 53% · X2 77% · 12 71%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 0-1 10% · 1-0 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Osasuna ➖✅➖✅❌ | Villarreal ✅❌✅✅✅  
+• H2H: 32 desde 2005: 10V-8E-14D · 3.2 goles/partido · +2.5 en 69%  
+• Bajas: Osasuna: 1 fuera, 3 duda (Iker Munoz); Villarreal: 0 fuera, 4 duda  
+• Favorito de las casas: Villarreal @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.4: total +10.5 34% · Osasuna +5.5 37% · Villarreal +4.5 44%  
+Tarjetas 2.6 - 2.6: total +4.5 58% · Osasuna +2.5 49% · Villarreal +2.5 47%  
+Faltas 15.0 - 11.9: total +25.5 58% · Osasuna +12.5 71% · Villarreal +12.5 41%  
+Tiros a puerta 4.3 - 3.8: total +9.5 30% · Osasuna +5.5 27% · Villarreal +4.5 33%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Osasuna + Más de 12.5 faltas de Osasuna + Menos de 10.5 córners → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Osasuna + Más de 12.5 faltas de Osasuna + Menos de 10.5 córners + Más de 4.5 tarjetas → prob. 23%, cuota justa 4.34  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Osasuna + Menos de 10.5 córners): cuota Unibet aprox. 1.98 (producto de piernas) · prob. 50% · ventaja -1%  
+
+## Osasuna vs Villarreal — 19/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 2.5 córners de Villarreal** @ **1.12** (Unibet) · prob 79% vs casas 82% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.21 - 1.29)  
+1 23% · X 29% · 2 47%  
+1X 53% · X2 77% · 12 71%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 0-1 10% · 1-0 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Osasuna ➖✅➖✅❌ | Villarreal ✅❌✅✅✅  
+• H2H: 32 desde 2005: 10V-8E-14D · 3.2 goles/partido · +2.5 en 69%  
+• Bajas: Osasuna: 1 fuera, 3 duda (Iker Munoz); Villarreal: 0 fuera, 4 duda  
+• Favorito de las casas: Villarreal @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.4: total +10.5 34% · Osasuna +5.5 37% · Villarreal +4.5 44%  
+Tarjetas 2.6 - 2.6: total +4.5 58% · Osasuna +2.5 49% · Villarreal +2.5 47%  
+Faltas 15.0 - 11.9: total +25.5 58% · Osasuna +12.5 71% · Villarreal +12.5 41%  
+Tiros a puerta 4.3 - 3.8: total +9.5 30% · Osasuna +5.5 27% · Villarreal +4.5 33%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Osasuna + Más de 12.5 faltas de Osasuna + Menos de 10.5 córners → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Osasuna + Más de 12.5 faltas de Osasuna + Menos de 10.5 córners + Más de 4.5 tarjetas → prob. 23%, cuota justa 4.34  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Osasuna + Menos de 10.5 córners): cuota Unibet aprox. 1.98 (producto de piernas) · prob. 50% · ventaja -1%  
+
+## Osasuna vs Villarreal — 19/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 3.5 córners de Villarreal** @ **3.05** (Unibet) · prob 35% vs casas 30% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.21 - 1.29)  
+1 23% · X 29% · 2 47%  
+1X 53% · X2 77% · 12 71%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 0-1 10% · 1-0 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Osasuna ➖✅➖✅❌ | Villarreal ✅❌✅✅✅  
+• H2H: 32 desde 2005: 10V-8E-14D · 3.2 goles/partido · +2.5 en 69%  
+• Bajas: Osasuna: 1 fuera, 3 duda (Iker Munoz); Villarreal: 0 fuera, 4 duda  
+• Favorito de las casas: Villarreal @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.4: total +10.5 34% · Osasuna +5.5 37% · Villarreal +4.5 44%  
+Tarjetas 2.6 - 2.6: total +4.5 58% · Osasuna +2.5 49% · Villarreal +2.5 47%  
+Faltas 15.0 - 11.9: total +25.5 58% · Osasuna +12.5 71% · Villarreal +12.5 41%  
+Tiros a puerta 4.3 - 3.8: total +9.5 30% · Osasuna +5.5 27% · Villarreal +4.5 33%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Osasuna + Más de 12.5 faltas de Osasuna + Menos de 10.5 córners → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Osasuna + Más de 12.5 faltas de Osasuna + Menos de 10.5 córners + Más de 4.5 tarjetas → prob. 23%, cuota justa 4.34  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Osasuna + Menos de 10.5 córners): cuota Unibet aprox. 1.98 (producto de piernas) · prob. 50% · ventaja -1%  
+
+## Osasuna vs Villarreal — 19/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 2.5 córners de Osasuna** @ **1.18** (Unibet) · prob 79% vs casas 77% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.21 - 1.29)  
+1 23% · X 29% · 2 47%  
+1X 53% · X2 77% · 12 71%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 0-1 10% · 1-0 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Osasuna ➖✅➖✅❌ | Villarreal ✅❌✅✅✅  
+• H2H: 32 desde 2005: 10V-8E-14D · 3.2 goles/partido · +2.5 en 69%  
+• Bajas: Osasuna: 1 fuera, 3 duda (Iker Munoz); Villarreal: 0 fuera, 4 duda  
+• Favorito de las casas: Villarreal @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.4: total +10.5 34% · Osasuna +5.5 37% · Villarreal +4.5 44%  
+Tarjetas 2.6 - 2.6: total +4.5 58% · Osasuna +2.5 49% · Villarreal +2.5 47%  
+Faltas 15.0 - 11.9: total +25.5 58% · Osasuna +12.5 71% · Villarreal +12.5 41%  
+Tiros a puerta 4.3 - 3.8: total +9.5 30% · Osasuna +5.5 27% · Villarreal +4.5 33%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Osasuna + Más de 12.5 faltas de Osasuna + Menos de 10.5 córners → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Osasuna + Más de 12.5 faltas de Osasuna + Menos de 10.5 córners + Más de 4.5 tarjetas → prob. 23%, cuota justa 4.34  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Osasuna + Menos de 10.5 córners): cuota Unibet aprox. 1.98 (producto de piernas) · prob. 50% · ventaja -1%  
+
+## Osasuna vs Villarreal — 19/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 8.5 córners de Osasuna** @ **1.05** (Unibet) · prob 88% vs casas 86% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.21 - 1.29)  
+1 23% · X 29% · 2 47%  
+1X 53% · X2 77% · 12 71%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 0-1 10% · 1-0 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Osasuna ➖✅➖✅❌ | Villarreal ✅❌✅✅✅  
+• H2H: 32 desde 2005: 10V-8E-14D · 3.2 goles/partido · +2.5 en 69%  
+• Bajas: Osasuna: 1 fuera, 3 duda (Iker Munoz); Villarreal: 0 fuera, 4 duda  
+• Favorito de las casas: Villarreal @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.4: total +10.5 34% · Osasuna +5.5 37% · Villarreal +4.5 44%  
+Tarjetas 2.6 - 2.6: total +4.5 58% · Osasuna +2.5 49% · Villarreal +2.5 47%  
+Faltas 15.0 - 11.9: total +25.5 58% · Osasuna +12.5 71% · Villarreal +12.5 41%  
+Tiros a puerta 4.3 - 3.8: total +9.5 30% · Osasuna +5.5 27% · Villarreal +4.5 33%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Osasuna + Más de 12.5 faltas de Osasuna + Menos de 10.5 córners → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Osasuna + Más de 12.5 faltas de Osasuna + Menos de 10.5 córners + Más de 4.5 tarjetas → prob. 23%, cuota justa 4.34  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Osasuna + Menos de 10.5 córners): cuota Unibet aprox. 1.98 (producto de piernas) · prob. 50% · ventaja -1%  
+
+## Burgos vs Girona — 19/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 7.5 córners** @ **1.45** (Unibet) · prob 66% vs casas 63% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.19 - 0.92)  
+1 40% · X 31% · 2 29%  
+1X 71% · X2 60% · 12 69%  
++1.5 63% · +2.5 35% · +3.5 16% · Ambos marcan 43%  
+Marcadores: 1-1 14% · 1-0 14% · 0-0 13% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Burgos ❌✅❌✅❌ | Girona ✅✅❌✅➖  
+• H2H: 2 desde 2021: 0V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: Burgos: sin bajas; Girona: sin bajas  
+• Favorito de las casas: Girona @ 2.45  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.0: total +9.5 43% · Burgos +5.5 39% · Girona +4.5 38%  
+Tarjetas 2.9 - 2.8: total +6.5 35% · Burgos +2.5 56% · Girona +3.5 31%  
+Faltas 15.9 - 12.7: total +27.5 56% · Burgos +14.5 61% · Girona +13.5 39%  
+Tiros a puerta 4.7 - 3.4: total +8.5 42% · Burgos +5.5 34% · Girona +4.5 26%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Girona + Menos de 3.5 tarjetas de Girona + Menos de 2.5 goles → prob. 36%, cuota justa 2.76 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Girona + Menos de 3.5 tarjetas de Girona + Menos de 2.5 goles + Menos de 4.5 córners de Girona + Más de 14.5 faltas de Burgos → prob. 14%, cuota justa 6.99  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Girona): cuota Unibet aprox. 2.84 (producto de piernas) · prob. 40% · ventaja +14% → 1 u en la banca de simulación  
+
+## Burgos vs Girona — 19/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 10.5 córners** @ **1.33** (Unibet) · prob 68% vs casas 68% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.19 - 0.92)  
+1 40% · X 31% · 2 29%  
+1X 71% · X2 60% · 12 69%  
++1.5 63% · +2.5 35% · +3.5 16% · Ambos marcan 43%  
+Marcadores: 1-1 14% · 1-0 14% · 0-0 13% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Burgos ❌✅❌✅❌ | Girona ✅✅❌✅➖  
+• H2H: 2 desde 2021: 0V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: Burgos: sin bajas; Girona: sin bajas  
+• Favorito de las casas: Girona @ 2.45  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.0: total +9.5 43% · Burgos +5.5 39% · Girona +4.5 38%  
+Tarjetas 2.9 - 2.8: total +6.5 35% · Burgos +2.5 56% · Girona +3.5 31%  
+Faltas 15.9 - 12.7: total +27.5 56% · Burgos +14.5 61% · Girona +13.5 39%  
+Tiros a puerta 4.7 - 3.4: total +8.5 42% · Burgos +5.5 34% · Girona +4.5 26%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Girona + Menos de 3.5 tarjetas de Girona + Menos de 2.5 goles → prob. 36%, cuota justa 2.76 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Girona + Menos de 3.5 tarjetas de Girona + Menos de 2.5 goles + Menos de 4.5 córners de Girona + Más de 14.5 faltas de Burgos → prob. 14%, cuota justa 6.99  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Girona): cuota Unibet aprox. 2.84 (producto de piernas) · prob. 40% · ventaja +14% → 1 u en la banca de simulación  
+
+## Burgos vs Girona — 19/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 3.5 córners de Girona** @ **1.52** (Unibet) · prob 57% vs casas 60% · ventaja -14%
+
+- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.19 - 0.92)  
+1 40% · X 31% · 2 29%  
+1X 71% · X2 60% · 12 69%  
++1.5 63% · +2.5 35% · +3.5 16% · Ambos marcan 43%  
+Marcadores: 1-1 14% · 1-0 14% · 0-0 13% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Burgos ❌✅❌✅❌ | Girona ✅✅❌✅➖  
+• H2H: 2 desde 2021: 0V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: Burgos: sin bajas; Girona: sin bajas  
+• Favorito de las casas: Girona @ 2.45  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.0: total +9.5 43% · Burgos +5.5 39% · Girona +4.5 38%  
+Tarjetas 2.9 - 2.8: total +6.5 35% · Burgos +2.5 56% · Girona +3.5 31%  
+Faltas 15.9 - 12.7: total +27.5 56% · Burgos +14.5 61% · Girona +13.5 39%  
+Tiros a puerta 4.7 - 3.4: total +8.5 42% · Burgos +5.5 34% · Girona +4.5 26%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Girona + Menos de 3.5 tarjetas de Girona + Menos de 2.5 goles → prob. 36%, cuota justa 2.76 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Girona + Menos de 3.5 tarjetas de Girona + Menos de 2.5 goles + Menos de 4.5 córners de Girona + Más de 14.5 faltas de Burgos → prob. 14%, cuota justa 6.99  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Girona): cuota Unibet aprox. 2.84 (producto de piernas) · prob. 40% · ventaja +14% → 1 u en la banca de simulación  
+
+## Burgos vs Girona — 19/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 4.5 córners de Girona** @ **1.65** (Unibet) · prob 59% vs casas 55% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.19 - 0.92)  
+1 40% · X 31% · 2 29%  
+1X 71% · X2 60% · 12 69%  
++1.5 63% · +2.5 35% · +3.5 16% · Ambos marcan 43%  
+Marcadores: 1-1 14% · 1-0 14% · 0-0 13% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Burgos ❌✅❌✅❌ | Girona ✅✅❌✅➖  
+• H2H: 2 desde 2021: 0V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: Burgos: sin bajas; Girona: sin bajas  
+• Favorito de las casas: Girona @ 2.45  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.0: total +9.5 43% · Burgos +5.5 39% · Girona +4.5 38%  
+Tarjetas 2.9 - 2.8: total +6.5 35% · Burgos +2.5 56% · Girona +3.5 31%  
+Faltas 15.9 - 12.7: total +27.5 56% · Burgos +14.5 61% · Girona +13.5 39%  
+Tiros a puerta 4.7 - 3.4: total +8.5 42% · Burgos +5.5 34% · Girona +4.5 26%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Girona + Menos de 3.5 tarjetas de Girona + Menos de 2.5 goles → prob. 36%, cuota justa 2.76 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Girona + Menos de 3.5 tarjetas de Girona + Menos de 2.5 goles + Menos de 4.5 córners de Girona + Más de 14.5 faltas de Burgos → prob. 14%, cuota justa 6.99  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Girona): cuota Unibet aprox. 2.84 (producto de piernas) · prob. 40% · ventaja +14% → 1 u en la banca de simulación  
+
+## Burgos vs Girona — 19/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 5.5 córners de Burgos** @ **2.80** (Unibet) · prob 36% vs casas 32% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.19 - 0.92)  
+1 40% · X 31% · 2 29%  
+1X 71% · X2 60% · 12 69%  
++1.5 63% · +2.5 35% · +3.5 16% · Ambos marcan 43%  
+Marcadores: 1-1 14% · 1-0 14% · 0-0 13% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Burgos ❌✅❌✅❌ | Girona ✅✅❌✅➖  
+• H2H: 2 desde 2021: 0V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: Burgos: sin bajas; Girona: sin bajas  
+• Favorito de las casas: Girona @ 2.45  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.0: total +9.5 43% · Burgos +5.5 39% · Girona +4.5 38%  
+Tarjetas 2.9 - 2.8: total +6.5 35% · Burgos +2.5 56% · Girona +3.5 31%  
+Faltas 15.9 - 12.7: total +27.5 56% · Burgos +14.5 61% · Girona +13.5 39%  
+Tiros a puerta 4.7 - 3.4: total +8.5 42% · Burgos +5.5 34% · Girona +4.5 26%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Girona + Menos de 3.5 tarjetas de Girona + Menos de 2.5 goles → prob. 36%, cuota justa 2.76 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Girona + Menos de 3.5 tarjetas de Girona + Menos de 2.5 goles + Menos de 4.5 córners de Girona + Más de 14.5 faltas de Burgos → prob. 14%, cuota justa 6.99  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Girona): cuota Unibet aprox. 2.84 (producto de piernas) · prob. 40% · ventaja +14% → 1 u en la banca de simulación  
+
+## Burgos vs Girona — 19/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 5.5 córners de Burgos** @ **1.34** (Unibet) · prob 64% vs casas 68% · ventaja -14%
+
+- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.19 - 0.92)  
+1 40% · X 31% · 2 29%  
+1X 71% · X2 60% · 12 69%  
++1.5 63% · +2.5 35% · +3.5 16% · Ambos marcan 43%  
+Marcadores: 1-1 14% · 1-0 14% · 0-0 13% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Burgos ❌✅❌✅❌ | Girona ✅✅❌✅➖  
+• H2H: 2 desde 2021: 0V-1E-1D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: Burgos: sin bajas; Girona: sin bajas  
+• Favorito de las casas: Girona @ 2.45  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.0: total +9.5 43% · Burgos +5.5 39% · Girona +4.5 38%  
+Tarjetas 2.9 - 2.8: total +6.5 35% · Burgos +2.5 56% · Girona +3.5 31%  
+Faltas 15.9 - 12.7: total +27.5 56% · Burgos +14.5 61% · Girona +13.5 39%  
+Tiros a puerta 4.7 - 3.4: total +8.5 42% · Burgos +5.5 34% · Girona +4.5 26%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Girona + Menos de 3.5 tarjetas de Girona + Menos de 2.5 goles → prob. 36%, cuota justa 2.76 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Girona + Menos de 3.5 tarjetas de Girona + Menos de 2.5 goles + Menos de 4.5 córners de Girona + Más de 14.5 faltas de Burgos → prob. 14%, cuota justa 6.99  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 4.5 córners de Girona): cuota Unibet aprox. 2.84 (producto de piernas) · prob. 40% · ventaja +14% → 1 u en la banca de simulación  
+
+## Sociedad B vs Cordoba — 19/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 3.5 córners de Sociedad B** @ **1.40** (Unibet) · prob 66% vs casas 65% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.52 - 1.79)  
+1 26% · X 27% · 2 47%  
+1X 53% · X2 74% · 12 73%  
++1.5 85% · +2.5 64% · +3.5 42% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 1-2 9% · 2-1 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Sociedad B ➖❌❌✅❌ | Cordoba ➖✅✅✅❌  
+• H2H: 2 desde 2025: 1V-1E-0D · 2.0 goles/partido · +2.5 en 0%  
+• Bajas: Sociedad B: sin bajas; Cordoba: 1 fuera, 0 duda (Adilson)  
+• Favorito de las casas: Cordoba @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 5.1: total +9.5 53% · Sociedad B +5.5 37% · Cordoba +4.5 54%  
+Tarjetas 2.9 - 3.1: total +6.5 40% · Sociedad B +2.5 57% · Cordoba +3.5 37%  
+Faltas 16.4 - 14.7: total +27.5 71% · Sociedad B +14.5 65% · Cordoba +13.5 60%  
+Tiros a puerta 4.5 - 4.8: total +8.5 58% · Sociedad B +5.5 31% · Cordoba +4.5 52%  
+🧩 Crear apuesta: Más de 27.5 faltas + Menos de 5.5 tiros a puerta de Sociedad B + Más de 2.5 goles → prob. 28%, cuota justa 3.51 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 27.5 faltas + Menos de 5.5 tiros a puerta de Sociedad B + Más de 2.5 goles + Menos de 5.5 córners de Sociedad B + Menos de 3.5 tarjetas de Cordoba → prob. 12%, cuota justa 8.24  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Sociedad B): cuota Unibet aprox. 2.13 (producto de piernas) · prob. 41% · ventaja -13%  
+
+## Sociedad B vs Cordoba — 19/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 5.5 córners de Sociedad B** @ **1.46** (Unibet) · prob 63% vs casas 62% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.52 - 1.79)  
+1 26% · X 27% · 2 47%  
+1X 53% · X2 74% · 12 73%  
++1.5 85% · +2.5 64% · +3.5 42% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 1-2 9% · 2-1 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Sociedad B ➖❌❌✅❌ | Cordoba ➖✅✅✅❌  
+• H2H: 2 desde 2025: 1V-1E-0D · 2.0 goles/partido · +2.5 en 0%  
+• Bajas: Sociedad B: sin bajas; Cordoba: 1 fuera, 0 duda (Adilson)  
+• Favorito de las casas: Cordoba @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 5.1: total +9.5 53% · Sociedad B +5.5 37% · Cordoba +4.5 54%  
+Tarjetas 2.9 - 3.1: total +6.5 40% · Sociedad B +2.5 57% · Cordoba +3.5 37%  
+Faltas 16.4 - 14.7: total +27.5 71% · Sociedad B +14.5 65% · Cordoba +13.5 60%  
+Tiros a puerta 4.5 - 4.8: total +8.5 58% · Sociedad B +5.5 31% · Cordoba +4.5 52%  
+🧩 Crear apuesta: Más de 27.5 faltas + Menos de 5.5 tiros a puerta de Sociedad B + Más de 2.5 goles → prob. 28%, cuota justa 3.51 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 27.5 faltas + Menos de 5.5 tiros a puerta de Sociedad B + Más de 2.5 goles + Menos de 5.5 córners de Sociedad B + Menos de 3.5 tarjetas de Cordoba → prob. 12%, cuota justa 8.24  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Sociedad B): cuota Unibet aprox. 2.13 (producto de piernas) · prob. 41% · ventaja -13%  
+
+## Sociedad B vs Cordoba — 19/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 4.5 córners de Cordoba** @ **1.57** (Unibet) · prob 56% vs casas 58% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.52 - 1.79)  
+1 26% · X 27% · 2 47%  
+1X 53% · X2 74% · 12 73%  
++1.5 85% · +2.5 64% · +3.5 42% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 1-2 9% · 2-1 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Sociedad B ➖❌❌✅❌ | Cordoba ➖✅✅✅❌  
+• H2H: 2 desde 2025: 1V-1E-0D · 2.0 goles/partido · +2.5 en 0%  
+• Bajas: Sociedad B: sin bajas; Cordoba: 1 fuera, 0 duda (Adilson)  
+• Favorito de las casas: Cordoba @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 5.1: total +9.5 53% · Sociedad B +5.5 37% · Cordoba +4.5 54%  
+Tarjetas 2.9 - 3.1: total +6.5 40% · Sociedad B +2.5 57% · Cordoba +3.5 37%  
+Faltas 16.4 - 14.7: total +27.5 71% · Sociedad B +14.5 65% · Cordoba +13.5 60%  
+Tiros a puerta 4.5 - 4.8: total +8.5 58% · Sociedad B +5.5 31% · Cordoba +4.5 52%  
+🧩 Crear apuesta: Más de 27.5 faltas + Menos de 5.5 tiros a puerta de Sociedad B + Más de 2.5 goles → prob. 28%, cuota justa 3.51 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 27.5 faltas + Menos de 5.5 tiros a puerta de Sociedad B + Más de 2.5 goles + Menos de 5.5 córners de Sociedad B + Menos de 3.5 tarjetas de Cordoba → prob. 12%, cuota justa 8.24  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Sociedad B): cuota Unibet aprox. 2.13 (producto de piernas) · prob. 41% · ventaja -13%  
+
+## Sociedad B vs Cordoba — 19/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 4.5 córners de Cordoba** @ **2.17** (Unibet) · prob 44% vs casas 42% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.52 - 1.79)  
+1 26% · X 27% · 2 47%  
+1X 53% · X2 74% · 12 73%  
++1.5 85% · +2.5 64% · +3.5 42% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 1-2 9% · 2-1 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Sociedad B ➖❌❌✅❌ | Cordoba ➖✅✅✅❌  
+• H2H: 2 desde 2025: 1V-1E-0D · 2.0 goles/partido · +2.5 en 0%  
+• Bajas: Sociedad B: sin bajas; Cordoba: 1 fuera, 0 duda (Adilson)  
+• Favorito de las casas: Cordoba @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 5.1: total +9.5 53% · Sociedad B +5.5 37% · Cordoba +4.5 54%  
+Tarjetas 2.9 - 3.1: total +6.5 40% · Sociedad B +2.5 57% · Cordoba +3.5 37%  
+Faltas 16.4 - 14.7: total +27.5 71% · Sociedad B +14.5 65% · Cordoba +13.5 60%  
+Tiros a puerta 4.5 - 4.8: total +8.5 58% · Sociedad B +5.5 31% · Cordoba +4.5 52%  
+🧩 Crear apuesta: Más de 27.5 faltas + Menos de 5.5 tiros a puerta de Sociedad B + Más de 2.5 goles → prob. 28%, cuota justa 3.51 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 27.5 faltas + Menos de 5.5 tiros a puerta de Sociedad B + Más de 2.5 goles + Menos de 5.5 córners de Sociedad B + Menos de 3.5 tarjetas de Cordoba → prob. 12%, cuota justa 8.24  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Sociedad B): cuota Unibet aprox. 2.13 (producto de piernas) · prob. 41% · ventaja -13%  
+
+## Sociedad B vs Cordoba — 19/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 8.5 córners** @ **1.36** (Unibet) · prob 66% vs casas 67% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.52 - 1.79)  
+1 26% · X 27% · 2 47%  
+1X 53% · X2 74% · 12 73%  
++1.5 85% · +2.5 64% · +3.5 42% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 1-2 9% · 2-1 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Sociedad B ➖❌❌✅❌ | Cordoba ➖✅✅✅❌  
+• H2H: 2 desde 2025: 1V-1E-0D · 2.0 goles/partido · +2.5 en 0%  
+• Bajas: Sociedad B: sin bajas; Cordoba: 1 fuera, 0 duda (Adilson)  
+• Favorito de las casas: Cordoba @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 5.1: total +9.5 53% · Sociedad B +5.5 37% · Cordoba +4.5 54%  
+Tarjetas 2.9 - 3.1: total +6.5 40% · Sociedad B +2.5 57% · Cordoba +3.5 37%  
+Faltas 16.4 - 14.7: total +27.5 71% · Sociedad B +14.5 65% · Cordoba +13.5 60%  
+Tiros a puerta 4.5 - 4.8: total +8.5 58% · Sociedad B +5.5 31% · Cordoba +4.5 52%  
+🧩 Crear apuesta: Más de 27.5 faltas + Menos de 5.5 tiros a puerta de Sociedad B + Más de 2.5 goles → prob. 28%, cuota justa 3.51 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 27.5 faltas + Menos de 5.5 tiros a puerta de Sociedad B + Más de 2.5 goles + Menos de 5.5 córners de Sociedad B + Menos de 3.5 tarjetas de Cordoba → prob. 12%, cuota justa 8.24  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Sociedad B): cuota Unibet aprox. 2.13 (producto de piernas) · prob. 41% · ventaja -13%  
+
+## Sociedad B vs Cordoba — 19/12 · 18:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 11.5 córners** @ **1.45** (Unibet) · prob 66% vs casas 63% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.52 - 1.79)  
+1 26% · X 27% · 2 47%  
+1X 53% · X2 74% · 12 73%  
++1.5 85% · +2.5 64% · +3.5 42% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 1-2 9% · 2-1 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Sociedad B ➖❌❌✅❌ | Cordoba ➖✅✅✅❌  
+• H2H: 2 desde 2025: 1V-1E-0D · 2.0 goles/partido · +2.5 en 0%  
+• Bajas: Sociedad B: sin bajas; Cordoba: 1 fuera, 0 duda (Adilson)  
+• Favorito de las casas: Cordoba @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 5.1: total +9.5 53% · Sociedad B +5.5 37% · Cordoba +4.5 54%  
+Tarjetas 2.9 - 3.1: total +6.5 40% · Sociedad B +2.5 57% · Cordoba +3.5 37%  
+Faltas 16.4 - 14.7: total +27.5 71% · Sociedad B +14.5 65% · Cordoba +13.5 60%  
+Tiros a puerta 4.5 - 4.8: total +8.5 58% · Sociedad B +5.5 31% · Cordoba +4.5 52%  
+🧩 Crear apuesta: Más de 27.5 faltas + Menos de 5.5 tiros a puerta de Sociedad B + Más de 2.5 goles → prob. 28%, cuota justa 3.51 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 27.5 faltas + Menos de 5.5 tiros a puerta de Sociedad B + Más de 2.5 goles + Menos de 5.5 córners de Sociedad B + Menos de 3.5 tarjetas de Cordoba → prob. 12%, cuota justa 8.24  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Sociedad B): cuota Unibet aprox. 2.13 (producto de piernas) · prob. 41% · ventaja -13%  
 
 ## For Sittard vs Sparta Rotterdam — 19/12 · 18:45
 

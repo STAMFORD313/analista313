@@ -108448,3 +108448,31 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2438283,2026-12-18T17:02:00Z,265528,Super Lig,llulle,lzrn,3.0,1.0
 2438070,2026-12-18T16:50:00Z,265562,Champions League B 2x6,trisedmice,ivke,3.0,2.0
 2438071,2026-12-18T16:50:00Z,265562,Champions League B 2x6,steeffant,Bosko,3.0,3.0
+2437938,2026-12-18T17:08:00Z,265566,World Cup B,Noltzer,maggett0,5.0,4.0
+2437939,2026-12-18T17:08:00Z,265566,World Cup B,Han,Bjela,3.0,5.0
+2437940,2026-12-18T17:20:00Z,265566,World Cup B,Noltzer,Bjela,2.0,1.0
+2437941,2026-12-18T17:20:00Z,265566,World Cup B,dani,maggett0,4.0,2.0
+2437942,2026-12-18T17:32:00Z,265566,World Cup B,Bjela,dani,1.0,2.0
+2437943,2026-12-18T17:32:00Z,265566,World Cup B,Han,Noltzer,2.0,3.0
+2438126,2026-12-18T17:11:00Z,265520,Champions League A,Linox,ZORO,1.0,2.0
+2438127,2026-12-18T17:11:00Z,265520,Champions League A,Sena,Lukapaja,2.0,3.0
+2438128,2026-12-18T17:23:00Z,265520,Champions League A,Lukapaja,Linox,2.0,1.0
+2438129,2026-12-18T17:23:00Z,265520,Champions League A,ZORO,Firminho,3.0,1.0
+2438284,2026-12-18T17:14:00Z,265528,Super Lig,lzrn,chevare,3.0,3.0
+2438285,2026-12-18T17:14:00Z,265528,Super Lig,Krkula,Dicca,4.0,3.0
+2438286,2026-12-18T17:26:00Z,265528,Super Lig,Dicca,lzrn,3.0,4.0
+2438287,2026-12-18T17:26:00Z,265528,Super Lig,chevare,llulle,3.0,3.0
+2438072,2026-12-18T17:08:00Z,265562,Champions League B 2x6,Bosko,trisedmice,2.0,10.0
+2438073,2026-12-18T17:08:00Z,265562,Champions League B 2x6,ivke,Lufy,5.0,1.0
+2438074,2026-12-18T17:26:00Z,265562,Champions League B 2x6,Lufy,Bosko,1.0,5.0
+2438075,2026-12-18T17:26:00Z,265562,Champions League B 2x6,trisedmice,steeffant,7.0,4.0
+2437468,2026-12-18T17:10:00Z,265506,Volta International A,Dreamer,Bob,2.0,7.0
+2437469,2026-12-18T17:10:00Z,265506,Volta International A,Stasyan,Sheva,1.0,3.0
+2437470,2026-12-18T17:19:00Z,265506,Volta International A,Sheva,Dreamer,4.0,2.0
+2437471,2026-12-18T17:19:00Z,265506,Volta International A,Bob,Mapiston,1.0,1.0
+2437472,2026-12-18T17:28:00Z,265506,Volta International A,Mapiston,Sheva,2.0,2.0
+2437473,2026-12-18T17:28:00Z,265506,Volta International A,Dreamer,Stasyan,3.0,0.0
+2437314,2026-12-18T17:10:00Z,265537,A-League,astroboy,kobak.jk,6.0,1.0
+2437315,2026-12-18T17:10:00Z,265537,A-League,CIDCUDI,Ghost,1.0,3.0
+2437316,2026-12-18T17:22:00Z,265537,A-League,Ghost,astroboy,1.0,2.0
+2437317,2026-12-18T17:22:00Z,265537,A-League,kobak.jk,Shinobu,1.0,1.0
