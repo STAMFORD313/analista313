@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 18/12/2026 15:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## dani vs Noltzer — 18/12 · 15:46
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana dani** @ **2.32** (Unibet) · prob 48% vs casas 38% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 108.314 partidos)  
-Goles esperados: dani 2.94 · Noltzer 2.63  
-Ganador: dani 48% · empate 19% · Noltzer 33%  
-Total: más de 5.5 goles 48% · menos 52%  
-Hándicap dani: −1.5 30% · −2.5 17%  
-🔎 **Claves**  
-• Forma: dani ✅➖✅✅➖ | Noltzer ❌➖✅✅➖  
-• Partidos: dani 313 | Noltzer 494  
-• Liga: Serie A  
-• Unibet: 1 2.32 · X 4.40 · 2 2.05 (sin margen 38%/20%/43%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.32 (+10%) · Paf España 2.32 (+10%)  
-
-## ZORO vs Sena — 18/12 · 15:49
-
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Empate** @ **5.50** (Unibet) · prob 20% vs casas 16% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 108.314 partidos)  
-Goles esperados: ZORO 2.74 · Sena 2.58  
-Ganador: ZORO 41% · empate 20% · Sena 39%  
-Total: más de 5.5 goles 44% · menos 56%  
-Hándicap ZORO: −1.5 27% · −2.5 15%  
-🔎 **Claves**  
-• Forma: ZORO ✅✅✅✅❌ | Sena ❌➖❌❌❌  
-• Partidos: ZORO 1264 | Sena 1273  
-• Liga: Europa League  
-• Unibet: 1 1.83 · X 5.50 · 2 2.43 (sin margen 48%/16%/36%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.50 (+12%) · Paf España 5.50 (+12%)  
+Actualizado 18/12/2026 16:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Dicca vs lzrn — 18/12 · 16:16
 
@@ -58,4 +20,61 @@ Hándicap Dicca: −1.5 43% · −2.5 28%
 • Liga: Champions League B  
 • Unibet: 1 2.12 · X 4.10 · 2 2.30 (sin margen 41%/21%/38%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.12 (+19%) · Paf España 2.12 (+19%)  
+
+## Shinobu vs CIDCUDI — 18/12 · 16:16
+
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **6.10** (Unibet) · prob 19% vs casas 14% · ventaja +16%
+
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 108.344 partidos)  
+Goles esperados: Shinobu 3.07 · CIDCUDI 2.59  
+Ganador: Shinobu 50% · empate 19% · CIDCUDI 31%  
+Total: más de 5.5 goles 50% · menos 50%  
+Hándicap Shinobu: −1.5 33% · −2.5 19%  
+🔎 **Claves**  
+• Forma: Shinobu ➖✅✅❌➖ | CIDCUDI ✅❌❌✅✅  
+• Partidos: Shinobu 2288 | CIDCUDI 535  
+• Liga: Eredivisie  
+• Unibet: 1 1.60 · X 6.10 · 2 2.80 (sin margen 55%/14%/31%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.10 (+16%) · Paf España 6.10 (+16%)  
+
+## Lufy vs ivke — 18/12 · 16:18
+
+👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Lufy** @ **6.00** (Unibet) · prob 27% vs casas 14% · ventaja +62%
+
+- ❌ Valor: ventaja +62% (mín. 24% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 108.344 partidos)  
+Goles esperados: Lufy 3.25 · ivke 4.11  
+Ganador: Lufy 27% · empate 16% · ivke 57%  
+Total: más de 7.5 goles 45% · menos 55%  
+Hándicap ivke: −1.5 40% · −2.5 27%  
+🔎 **Claves**  
+• Forma: Lufy ❌❌✅❌✅ | ivke ✅➖✅✅✅  
+• Partidos: Lufy 1281 | ivke 164  
+• Liga: International A 2x6  
+• Unibet: 1 6.00 · X 6.75 · 2 1.19 (sin margen 14%/13%/73%) · ventaja +62%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.00 (+62%) · Paf España 6.00 (+62%)  
+
+## llulle vs Dicca — 18/12 · 16:28
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Dicca** @ **2.23** (Unibet) · prob 49% vs casas 39% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 108.344 partidos)  
+Goles esperados: llulle 2.45 · Dicca 2.95  
+Ganador: llulle 31% · empate 20% · Dicca 49%  
+Total: más de 5.5 goles 45% · menos 55%  
+Hándicap Dicca: −1.5 33% · −2.5 19%  
+🔎 **Claves**  
+• Forma: llulle ➖❌❌➖❌ | Dicca ❌✅✅✅✅  
+• Partidos: llulle 1250 | Dicca 1377  
+• Liga: Champions League B  
+• Unibet: 1 2.25 · X 3.90 · 2 2.23 (sin margen 39%/22%/39%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.23 (+10%) · Paf España 2.23 (+10%)  
 

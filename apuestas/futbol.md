@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 18/12/2026 15:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 18/12/2026 16:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Amedspor vs Goztep — 18/12 · 18:00
 
@@ -5749,6 +5749,7 @@ Faltas 10.9 - 9.9: total +22.5 35% · Beveren +11.5 41% · Mechelen +11.5 30%
 Tiros a puerta 5.6 - 3.7: total +9.5 44% · Beveren +5.5 48% · Mechelen +4.5 31%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Beveren + Menos de 11.5 faltas de Mechelen + Menos de 4.5 tiros a puerta de Mechelen → prob. 37%, cuota justa 2.74 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Beveren + Menos de 11.5 faltas de Mechelen + Menos de 4.5 tiros a puerta de Mechelen + Más de 5.5 córners de Beveren → prob. 21%, cuota justa 4.74  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Mechelen + Más de 5.5 córners de Beveren): cuota Unibet aprox. 2.40 (producto de piernas) · prob. 39% · ventaja -5%  
 
 ## Bournemouth vs Coventry — 19/12 · 16:00
 
@@ -5774,6 +5775,7 @@ Faltas 11.8 - 11.4: total +23.5 46% · Bournemouth +11.5 51% · Coventry +11.5 4
 Tiros a puerta 6.3 - 2.9: total +9.5 43% · Bournemouth +5.5 58% · Coventry +4.5 17%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Coventry + Menos de 2.5 tarjetas de Bournemouth + Menos de 4.5 córners de Coventry → prob. 49%, cuota justa 2.03 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Coventry + Menos de 2.5 tarjetas de Bournemouth + Menos de 4.5 córners de Coventry + Menos de 2.5 goles → prob. 29%, cuota justa 3.41  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Bournemouth + Menos de 2.5 goles): cuota Unibet aprox. 3.12 (producto de piernas) · prob. 44% · ventaja +37% → 1 u en la banca de simulación  
 
 ## Leeds vs Fulham — 19/12 · 16:00
 
@@ -5799,6 +5801,7 @@ Faltas 9.8 - 11.3: total +23.5 30% · Leeds +11.5 29% · Fulham +11.5 46%
 Tiros a puerta 4.5 - 3.5: total +9.5 29% · Leeds +5.5 30% · Fulham +4.5 28%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Leeds + Menos de 4.5 tiros a puerta de Fulham + Menos de 11.5 faltas de Leeds → prob. 45%, cuota justa 2.24 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Leeds + Menos de 4.5 tiros a puerta de Fulham + Menos de 11.5 faltas de Leeds + Menos de 4.5 córners de Fulham + Menos de 2.5 goles → prob. 19%, cuota justa 5.24  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Leeds + Menos de 2.5 goles): cuota Unibet aprox. 2.17 (producto de piernas) · prob. 51% · ventaja +11% → 1 u en la banca de simulación  
 
 ## Man City vs Hull — 19/12 · 16:00
 
@@ -5849,6 +5852,7 @@ Faltas 10.2 - 11.7: total +22.5 43% · Burnley +11.5 33% · Stoke +11.5 50%
 Tiros a puerta 4.6 - 3.2: total +8.5 38% · Burnley +4.5 47% · Stoke +3.5 40%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 2.5 goles → prob. 33%, cuota justa 3.01 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Stoke → prob. 13%, cuota justa 7.48  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Stoke): cuota Unibet aprox. 5.18 (producto de piernas) · prob. 27% · ventaja +40% → 1 u en la banca de simulación  
 
 ## Derby vs Lincoln — 19/12 · 16:00
 
@@ -5874,6 +5878,7 @@ Faltas 11.3 - 10.8: total +22.5 45% · Derby +11.5 45% · Lincoln +11.5 39%
 Tiros a puerta 4.4 - 3.4: total +8.5 38% · Derby +4.5 44% · Lincoln +3.5 44%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Derby + Menos de 8.5 tiros a puerta + Menos de 11.5 faltas de Lincoln → prob. 24%, cuota justa 4.24 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Derby + Menos de 8.5 tiros a puerta + Menos de 11.5 faltas de Lincoln + Menos de 2.5 goles + Menos de 4.5 córners de Lincoln → prob. 9%, cuota justa 10.66  
+🎯 Simulada (con cuota: Menos de 8.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 2.85 (producto de piernas) · prob. 44% · ventaja +26% → 1 u en la banca de simulación  
 
 ## Middlesbrough vs Portsmouth — 19/12 · 16:00
 
@@ -5899,6 +5904,7 @@ Faltas 10.6 - 11.8: total +22.5 47% · Middlesbrough +11.5 38% · Portsmouth +11
 Tiros a puerta 5.8 - 2.3: total +8.5 41% · Middlesbrough +4.5 65% · Portsmouth +3.5 20%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Middlesbrough + Menos de 3.5 tiros a puerta de Portsmouth + Menos de 4.5 córners de Portsmouth → prob. 47%, cuota justa 2.12 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Middlesbrough + Menos de 3.5 tiros a puerta de Portsmouth + Menos de 4.5 córners de Portsmouth + Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 goles → prob. 19%, cuota justa 5.35  
+🎯 Simulada (con cuota: Menos de 3.5 tiros a puerta de Portsmouth + Menos de 4.5 córners de Portsmouth + Menos de 2.5 goles): cuota Unibet aprox. 4.12 (producto de piernas) · prob. 36% · ventaja +49% → 1 u en la banca de simulación  
 
 ## Norwich vs Wolves — 19/12 · 16:00
 
@@ -5923,6 +5929,7 @@ Tarjetas 1.9 - 1.8: total +4.5 32% · Norwich +2.5 29% · Wolves +2.5 28%
 Faltas 11.9 - 11.1: total +22.5 52% · Norwich +11.5 52% · Wolves +11.5 43%  
 Tiros a puerta 4.3 - 4.2: total +8.5 48% · Norwich +4.5 43% · Wolves +3.5 59%  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Wolves + Más de 3.5 tiros a puerta de Wolves + Menos de 5.5 córners de Norwich + Menos de 11.5 faltas de Wolves → prob. 17%, cuota justa 5.75  
+🎯 No simulada (con cuota: Más de 3.5 tiros a puerta de Wolves + Menos de 5.5 córners de Norwich): cuota Unibet aprox. 2.16 (producto de piernas) · prob. 36% · ventaja -22%  
 
 ## Southampton vs Blackburn — 19/12 · 16:00
 
@@ -5948,6 +5955,7 @@ Faltas 8.7 - 13.0: total +22.5 42% · Southampton +11.5 18% · Blackburn +11.5 6
 Tiros a puerta 5.6 - 3.0: total +8.5 48% · Southampton +4.5 63% · Blackburn +3.5 35%  
 🧩 Crear apuesta: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Menos de 4.5 córners de Blackburn → prob. 42%, cuota justa 2.36 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Menos de 4.5 córners de Blackburn + Menos de 3.5 tiros a puerta de Blackburn → prob. 30%, cuota justa 3.38  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Blackburn + Menos de 3.5 tiros a puerta de Blackburn): cuota Unibet aprox. 2.53 (producto de piernas) · prob. 46% · ventaja +16% → 1 u en la banca de simulación  
 
 ## Wrexham vs QPR — 19/12 · 16:00
 
@@ -6023,6 +6031,7 @@ Faltas 10.0 - 11.1: total +24.5 24% · Dundee United +12.5 22% · Kilmarnock +12
 Tiros a puerta 5.9 - 4.2: total +9.5 53% · Dundee United +5.5 52% · Kilmarnock +4.5 40%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Dundee United + Menos de 12.5 faltas de Dundee United + Menos de 5.5 córners de Kilmarnock → prob. 40%, cuota justa 2.49 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Dundee United + Menos de 12.5 faltas de Dundee United + Menos de 5.5 córners de Kilmarnock + Menos de 4.5 tiros a puerta de Kilmarnock → prob. 26%, cuota justa 3.82  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Kilmarnock + Menos de 4.5 tiros a puerta de Kilmarnock): cuota Unibet aprox. 2.41 (producto de piernas) · prob. 41% · ventaja -1%  
 
 ## Hibernian vs St Johnstone — 19/12 · 16:00
 
@@ -6048,6 +6057,7 @@ Faltas 11.2 - 10.9: total +24.5 31% · Hibernian +12.5 34% · St Johnstone +12.5
 Tiros a puerta 5.2 - 3.5: total +9.5 37% · Hibernian +5.5 41% · St Johnstone +4.5 28%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Hibernian + Menos de 4.5 tiros a puerta de St Johnstone + Menos de 12.5 faltas de St Johnstone → prob. 40%, cuota justa 2.53 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Hibernian + Menos de 4.5 tiros a puerta de St Johnstone + Menos de 12.5 faltas de St Johnstone + Menos de 5.5 córners de St Johnstone + Más de 2.5 goles → prob. 15%, cuota justa 6.85  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de St Johnstone + Menos de 5.5 córners de St Johnstone): cuota Unibet aprox. 1.83 (producto de piernas) · prob. 53% · ventaja -4%  
 
 ## Motherwell vs Dundee — 19/12 · 16:00
 
@@ -6073,6 +6083,7 @@ Faltas 12.4 - 11.0: total +24.5 40% · Motherwell +12.5 46% · Dundee +12.5 31%
 Tiros a puerta 5.5 - 3.3: total +9.5 39% · Motherwell +5.5 46% · Dundee +4.5 25%  
 🧩 Crear apuesta: Menos de 5.5 córners de Dundee + Menos de 4.5 tiros a puerta de Dundee + Menos de 2.5 tarjetas de Motherwell → prob. 44%, cuota justa 2.29 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 5.5 córners de Dundee + Menos de 4.5 tiros a puerta de Dundee + Menos de 2.5 tarjetas de Motherwell + Menos de 12.5 faltas de Dundee → prob. 30%, cuota justa 3.34  
+🎯 Simulada (con cuota: Menos de 5.5 córners de Dundee + Menos de 4.5 tiros a puerta de Dundee): cuota Unibet aprox. 1.97 (producto de piernas) · prob. 60% · ventaja +18% → 1 u en la banca de simulación  
 
 ## St Mirren vs Falkirk — 19/12 · 16:00
 
@@ -6098,6 +6109,1873 @@ Faltas 12.3 - 13.7: total +24.5 59% · St Mirren +12.5 45% · Falkirk +12.5 60%
 Tiros a puerta 4.8 - 3.9: total +9.5 38% · St Mirren +5.5 35% · Falkirk +4.5 36%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de St Mirren + Menos de 5.5 córners de Falkirk + Menos de 5.5 tiros a puerta de St Mirren → prob. 28%, cuota justa 3.63 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de St Mirren + Menos de 5.5 córners de Falkirk + Menos de 5.5 tiros a puerta de St Mirren + Menos de 2.5 goles + Más de 12.5 faltas de Falkirk → prob. 12%, cuota justa 8.46  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de St Mirren + Menos de 2.5 goles): cuota Unibet aprox. 3.00 (producto de piernas) · prob. 44% · ventaja +32% → 1 u en la banca de simulación  
+
+## Beveren vs Mechelen — 19/12 · 16:00
+
+👀 candidata · 🇧🇪 Pro League · **Más de 8.5 córners** @ **1.30** (Unibet) · prob 72% vs casas 70% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.80 - 0.87)  
+1 48% · X 29% · 2 23%  
+1X 77% · X2 52% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 1-1 11% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Beveren ❌❌✅➖✅ | Mechelen ✅❌❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Beveren: sin bajas; Mechelen: sin bajas  
+• Favorito de las casas: Beveren @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.6: total +10.5 52% · Beveren +5.5 55% · Mechelen +4.5 47%  
+Tarjetas 1.7 - 2.1: total +4.5 34% · Beveren +2.5 25% · Mechelen +2.5 35%  
+Faltas 10.9 - 9.9: total +22.5 35% · Beveren +11.5 41% · Mechelen +11.5 30%  
+Tiros a puerta 5.6 - 3.7: total +9.5 44% · Beveren +5.5 48% · Mechelen +4.5 31%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Beveren + Menos de 11.5 faltas de Mechelen + Menos de 4.5 tiros a puerta de Mechelen → prob. 37%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Beveren + Menos de 11.5 faltas de Mechelen + Menos de 4.5 tiros a puerta de Mechelen + Más de 5.5 córners de Beveren → prob. 21%, cuota justa 4.74  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Mechelen + Más de 5.5 córners de Beveren): cuota Unibet aprox. 2.40 (producto de piernas) · prob. 39% · ventaja -5%  
+
+## Beveren vs Mechelen — 19/12 · 16:00
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 13.5 córners** @ **1.22** (Unibet) · prob 76% vs casas 75% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.80 - 0.87)  
+1 48% · X 29% · 2 23%  
+1X 77% · X2 52% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 1-1 11% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Beveren ❌❌✅➖✅ | Mechelen ✅❌❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Beveren: sin bajas; Mechelen: sin bajas  
+• Favorito de las casas: Beveren @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.6: total +10.5 52% · Beveren +5.5 55% · Mechelen +4.5 47%  
+Tarjetas 1.7 - 2.1: total +4.5 34% · Beveren +2.5 25% · Mechelen +2.5 35%  
+Faltas 10.9 - 9.9: total +22.5 35% · Beveren +11.5 41% · Mechelen +11.5 30%  
+Tiros a puerta 5.6 - 3.7: total +9.5 44% · Beveren +5.5 48% · Mechelen +4.5 31%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Beveren + Menos de 11.5 faltas de Mechelen + Menos de 4.5 tiros a puerta de Mechelen → prob. 37%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Beveren + Menos de 11.5 faltas de Mechelen + Menos de 4.5 tiros a puerta de Mechelen + Más de 5.5 córners de Beveren → prob. 21%, cuota justa 4.74  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Mechelen + Más de 5.5 córners de Beveren): cuota Unibet aprox. 2.40 (producto de piernas) · prob. 39% · ventaja -5%  
+
+## Beveren vs Mechelen — 19/12 · 16:00
+
+👀 candidata · 🇧🇪 Pro League · **Más de 4.5 córners de Beveren** @ **1.42** (Unibet) · prob 66% vs casas 65% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.80 - 0.87)  
+1 48% · X 29% · 2 23%  
+1X 77% · X2 52% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 1-1 11% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Beveren ❌❌✅➖✅ | Mechelen ✅❌❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Beveren: sin bajas; Mechelen: sin bajas  
+• Favorito de las casas: Beveren @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.6: total +10.5 52% · Beveren +5.5 55% · Mechelen +4.5 47%  
+Tarjetas 1.7 - 2.1: total +4.5 34% · Beveren +2.5 25% · Mechelen +2.5 35%  
+Faltas 10.9 - 9.9: total +22.5 35% · Beveren +11.5 41% · Mechelen +11.5 30%  
+Tiros a puerta 5.6 - 3.7: total +9.5 44% · Beveren +5.5 48% · Mechelen +4.5 31%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Beveren + Menos de 11.5 faltas de Mechelen + Menos de 4.5 tiros a puerta de Mechelen → prob. 37%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Beveren + Menos de 11.5 faltas de Mechelen + Menos de 4.5 tiros a puerta de Mechelen + Más de 5.5 córners de Beveren → prob. 21%, cuota justa 4.74  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Mechelen + Más de 5.5 córners de Beveren): cuota Unibet aprox. 2.40 (producto de piernas) · prob. 39% · ventaja -5%  
+
+## Beveren vs Mechelen — 19/12 · 16:00
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 7.5 córners de Beveren** @ **1.34** (Unibet) · prob 69% vs casas 68% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.80 - 0.87)  
+1 48% · X 29% · 2 23%  
+1X 77% · X2 52% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 1-1 11% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Beveren ❌❌✅➖✅ | Mechelen ✅❌❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Beveren: sin bajas; Mechelen: sin bajas  
+• Favorito de las casas: Beveren @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.6: total +10.5 52% · Beveren +5.5 55% · Mechelen +4.5 47%  
+Tarjetas 1.7 - 2.1: total +4.5 34% · Beveren +2.5 25% · Mechelen +2.5 35%  
+Faltas 10.9 - 9.9: total +22.5 35% · Beveren +11.5 41% · Mechelen +11.5 30%  
+Tiros a puerta 5.6 - 3.7: total +9.5 44% · Beveren +5.5 48% · Mechelen +4.5 31%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Beveren + Menos de 11.5 faltas de Mechelen + Menos de 4.5 tiros a puerta de Mechelen → prob. 37%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Beveren + Menos de 11.5 faltas de Mechelen + Menos de 4.5 tiros a puerta de Mechelen + Más de 5.5 córners de Beveren → prob. 21%, cuota justa 4.74  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Mechelen + Más de 5.5 córners de Beveren): cuota Unibet aprox. 2.40 (producto de piernas) · prob. 39% · ventaja -5%  
+
+## Beveren vs Mechelen — 19/12 · 16:00
+
+👀 candidata · 🇧🇪 Pro League · **Más de 3.5 córners de Mechelen** @ **1.48** (Unibet) · prob 63% vs casas 62% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.80 - 0.87)  
+1 48% · X 29% · 2 23%  
+1X 77% · X2 52% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 1-1 11% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Beveren ❌❌✅➖✅ | Mechelen ✅❌❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Beveren: sin bajas; Mechelen: sin bajas  
+• Favorito de las casas: Beveren @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.6: total +10.5 52% · Beveren +5.5 55% · Mechelen +4.5 47%  
+Tarjetas 1.7 - 2.1: total +4.5 34% · Beveren +2.5 25% · Mechelen +2.5 35%  
+Faltas 10.9 - 9.9: total +22.5 35% · Beveren +11.5 41% · Mechelen +11.5 30%  
+Tiros a puerta 5.6 - 3.7: total +9.5 44% · Beveren +5.5 48% · Mechelen +4.5 31%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Beveren + Menos de 11.5 faltas de Mechelen + Menos de 4.5 tiros a puerta de Mechelen → prob. 37%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Beveren + Menos de 11.5 faltas de Mechelen + Menos de 4.5 tiros a puerta de Mechelen + Más de 5.5 córners de Beveren → prob. 21%, cuota justa 4.74  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Mechelen + Más de 5.5 córners de Beveren): cuota Unibet aprox. 2.40 (producto de piernas) · prob. 39% · ventaja -5%  
+
+## Beveren vs Mechelen — 19/12 · 16:00
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 5.5 córners de Mechelen** @ **1.42** (Unibet) · prob 66% vs casas 65% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.80 - 0.87)  
+1 48% · X 29% · 2 23%  
+1X 77% · X2 52% · 12 71%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 49%  
+Marcadores: 1-0 12% · 1-1 11% · 2-0 11% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Beveren ❌❌✅➖✅ | Mechelen ✅❌❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Beveren: sin bajas; Mechelen: sin bajas  
+• Favorito de las casas: Beveren @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.6: total +10.5 52% · Beveren +5.5 55% · Mechelen +4.5 47%  
+Tarjetas 1.7 - 2.1: total +4.5 34% · Beveren +2.5 25% · Mechelen +2.5 35%  
+Faltas 10.9 - 9.9: total +22.5 35% · Beveren +11.5 41% · Mechelen +11.5 30%  
+Tiros a puerta 5.6 - 3.7: total +9.5 44% · Beveren +5.5 48% · Mechelen +4.5 31%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Beveren + Menos de 11.5 faltas de Mechelen + Menos de 4.5 tiros a puerta de Mechelen → prob. 37%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Beveren + Menos de 11.5 faltas de Mechelen + Menos de 4.5 tiros a puerta de Mechelen + Más de 5.5 córners de Beveren → prob. 21%, cuota justa 4.74  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de Mechelen + Más de 5.5 córners de Beveren): cuota Unibet aprox. 2.40 (producto de piernas) · prob. 39% · ventaja -5%  
+
+## Bournemouth vs Coventry — 19/12 · 16:00
+
+👀 candidata · 🏴 Premier League · **Más de 1.5 córners de Coventry** @ **1.16** (Unibet) · prob 80% vs casas 79% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.71 - 0.73)  
+1 67% · X 22% · 2 11%  
+1X 89% · X2 33% · 12 78%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 43%  
+Marcadores: 1-0 14% · 2-0 13% · 1-1 11% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Bournemouth ✅✅➖❌❌ | Coventry ✅❌✅❌❌  
+• H2H: 4 desde 2020: 3V-1E-0D · 4.0 goles/partido · +2.5 en 100%  
+• Bajas: Bournemouth: 2 fuera, 3 duda (Alex Toth, Juanlu Sanchez); Coventry: 4 fuera, 0 duda (Taiwo Awoniyi, Haji Wright, Luke Woolfenden)  
+• Favorito de las casas: Bournemouth @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 6.9 - 3.4: total +10.5 46% · Bournemouth +5.5 63% · Coventry +4.5 27%  
+Tarjetas 1.6 - 2.1: total +4.5 32% · Bournemouth +2.5 22% · Coventry +2.5 35%  
+Faltas 11.8 - 11.4: total +23.5 46% · Bournemouth +11.5 51% · Coventry +11.5 47%  
+Tiros a puerta 6.3 - 2.9: total +9.5 43% · Bournemouth +5.5 58% · Coventry +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Coventry + Menos de 2.5 tarjetas de Bournemouth + Menos de 4.5 córners de Coventry → prob. 49%, cuota justa 2.03 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Coventry + Menos de 2.5 tarjetas de Bournemouth + Menos de 4.5 córners de Coventry + Menos de 2.5 goles → prob. 29%, cuota justa 3.41  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Bournemouth + Menos de 2.5 goles): cuota Unibet aprox. 3.12 (producto de piernas) · prob. 44% · ventaja +37% → 1 u en la banca de simulación  
+
+## Bournemouth vs Coventry — 19/12 · 16:00
+
+👀 candidata · 🏴 Premier League · **Menos de 6.5 córners de Coventry** @ **1.05** (Unibet) · prob 89% vs casas 87% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.71 - 0.73)  
+1 67% · X 22% · 2 11%  
+1X 89% · X2 33% · 12 78%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 43%  
+Marcadores: 1-0 14% · 2-0 13% · 1-1 11% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Bournemouth ✅✅➖❌❌ | Coventry ✅❌✅❌❌  
+• H2H: 4 desde 2020: 3V-1E-0D · 4.0 goles/partido · +2.5 en 100%  
+• Bajas: Bournemouth: 2 fuera, 3 duda (Alex Toth, Juanlu Sanchez); Coventry: 4 fuera, 0 duda (Taiwo Awoniyi, Haji Wright, Luke Woolfenden)  
+• Favorito de las casas: Bournemouth @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 6.9 - 3.4: total +10.5 46% · Bournemouth +5.5 63% · Coventry +4.5 27%  
+Tarjetas 1.6 - 2.1: total +4.5 32% · Bournemouth +2.5 22% · Coventry +2.5 35%  
+Faltas 11.8 - 11.4: total +23.5 46% · Bournemouth +11.5 51% · Coventry +11.5 47%  
+Tiros a puerta 6.3 - 2.9: total +9.5 43% · Bournemouth +5.5 58% · Coventry +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Coventry + Menos de 2.5 tarjetas de Bournemouth + Menos de 4.5 córners de Coventry → prob. 49%, cuota justa 2.03 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Coventry + Menos de 2.5 tarjetas de Bournemouth + Menos de 4.5 córners de Coventry + Menos de 2.5 goles → prob. 29%, cuota justa 3.41  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Bournemouth + Menos de 2.5 goles): cuota Unibet aprox. 3.12 (producto de piernas) · prob. 44% · ventaja +37% → 1 u en la banca de simulación  
+
+## Bournemouth vs Coventry — 19/12 · 16:00
+
+👀 candidata · 🏴 Premier League · **Más de 9.5 córners** @ **1.72** (Unibet) · prob 55% vs casas 54% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.71 - 0.73)  
+1 67% · X 22% · 2 11%  
+1X 89% · X2 33% · 12 78%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 43%  
+Marcadores: 1-0 14% · 2-0 13% · 1-1 11% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Bournemouth ✅✅➖❌❌ | Coventry ✅❌✅❌❌  
+• H2H: 4 desde 2020: 3V-1E-0D · 4.0 goles/partido · +2.5 en 100%  
+• Bajas: Bournemouth: 2 fuera, 3 duda (Alex Toth, Juanlu Sanchez); Coventry: 4 fuera, 0 duda (Taiwo Awoniyi, Haji Wright, Luke Woolfenden)  
+• Favorito de las casas: Bournemouth @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 6.9 - 3.4: total +10.5 46% · Bournemouth +5.5 63% · Coventry +4.5 27%  
+Tarjetas 1.6 - 2.1: total +4.5 32% · Bournemouth +2.5 22% · Coventry +2.5 35%  
+Faltas 11.8 - 11.4: total +23.5 46% · Bournemouth +11.5 51% · Coventry +11.5 47%  
+Tiros a puerta 6.3 - 2.9: total +9.5 43% · Bournemouth +5.5 58% · Coventry +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Coventry + Menos de 2.5 tarjetas de Bournemouth + Menos de 4.5 córners de Coventry → prob. 49%, cuota justa 2.03 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Coventry + Menos de 2.5 tarjetas de Bournemouth + Menos de 4.5 córners de Coventry + Menos de 2.5 goles → prob. 29%, cuota justa 3.41  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Bournemouth + Menos de 2.5 goles): cuota Unibet aprox. 3.12 (producto de piernas) · prob. 44% · ventaja +37% → 1 u en la banca de simulación  
+
+## Bournemouth vs Coventry — 19/12 · 16:00
+
+👀 candidata · 🏴 Premier League · **Menos de 12.5 córners** @ **1.24** (Unibet) · prob 74% vs casas 74% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.71 - 0.73)  
+1 67% · X 22% · 2 11%  
+1X 89% · X2 33% · 12 78%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 43%  
+Marcadores: 1-0 14% · 2-0 13% · 1-1 11% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Bournemouth ✅✅➖❌❌ | Coventry ✅❌✅❌❌  
+• H2H: 4 desde 2020: 3V-1E-0D · 4.0 goles/partido · +2.5 en 100%  
+• Bajas: Bournemouth: 2 fuera, 3 duda (Alex Toth, Juanlu Sanchez); Coventry: 4 fuera, 0 duda (Taiwo Awoniyi, Haji Wright, Luke Woolfenden)  
+• Favorito de las casas: Bournemouth @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 6.9 - 3.4: total +10.5 46% · Bournemouth +5.5 63% · Coventry +4.5 27%  
+Tarjetas 1.6 - 2.1: total +4.5 32% · Bournemouth +2.5 22% · Coventry +2.5 35%  
+Faltas 11.8 - 11.4: total +23.5 46% · Bournemouth +11.5 51% · Coventry +11.5 47%  
+Tiros a puerta 6.3 - 2.9: total +9.5 43% · Bournemouth +5.5 58% · Coventry +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Coventry + Menos de 2.5 tarjetas de Bournemouth + Menos de 4.5 córners de Coventry → prob. 49%, cuota justa 2.03 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Coventry + Menos de 2.5 tarjetas de Bournemouth + Menos de 4.5 córners de Coventry + Menos de 2.5 goles → prob. 29%, cuota justa 3.41  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Bournemouth + Menos de 2.5 goles): cuota Unibet aprox. 3.12 (producto de piernas) · prob. 44% · ventaja +37% → 1 u en la banca de simulación  
+
+## Bournemouth vs Coventry — 19/12 · 16:00
+
+👀 candidata · 🏴 Premier League · **Más de 6.5 córners de Bournemouth** @ **1.95** (Unibet) · prob 49% vs casas 47% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.71 - 0.73)  
+1 67% · X 22% · 2 11%  
+1X 89% · X2 33% · 12 78%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 43%  
+Marcadores: 1-0 14% · 2-0 13% · 1-1 11% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Bournemouth ✅✅➖❌❌ | Coventry ✅❌✅❌❌  
+• H2H: 4 desde 2020: 3V-1E-0D · 4.0 goles/partido · +2.5 en 100%  
+• Bajas: Bournemouth: 2 fuera, 3 duda (Alex Toth, Juanlu Sanchez); Coventry: 4 fuera, 0 duda (Taiwo Awoniyi, Haji Wright, Luke Woolfenden)  
+• Favorito de las casas: Bournemouth @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 6.9 - 3.4: total +10.5 46% · Bournemouth +5.5 63% · Coventry +4.5 27%  
+Tarjetas 1.6 - 2.1: total +4.5 32% · Bournemouth +2.5 22% · Coventry +2.5 35%  
+Faltas 11.8 - 11.4: total +23.5 46% · Bournemouth +11.5 51% · Coventry +11.5 47%  
+Tiros a puerta 6.3 - 2.9: total +9.5 43% · Bournemouth +5.5 58% · Coventry +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Coventry + Menos de 2.5 tarjetas de Bournemouth + Menos de 4.5 córners de Coventry → prob. 49%, cuota justa 2.03 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Coventry + Menos de 2.5 tarjetas de Bournemouth + Menos de 4.5 córners de Coventry + Menos de 2.5 goles → prob. 29%, cuota justa 3.41  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Bournemouth + Menos de 2.5 goles): cuota Unibet aprox. 3.12 (producto de piernas) · prob. 44% · ventaja +37% → 1 u en la banca de simulación  
+
+## Bournemouth vs Coventry — 19/12 · 16:00
+
+👀 candidata · 🏴 Premier League · **Menos de 10.5 córners de Bournemouth** @ **1.08** (Unibet) · prob 85% vs casas 84% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.71 - 0.73)  
+1 67% · X 22% · 2 11%  
+1X 89% · X2 33% · 12 78%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 43%  
+Marcadores: 1-0 14% · 2-0 13% · 1-1 11% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Bournemouth ✅✅➖❌❌ | Coventry ✅❌✅❌❌  
+• H2H: 4 desde 2020: 3V-1E-0D · 4.0 goles/partido · +2.5 en 100%  
+• Bajas: Bournemouth: 2 fuera, 3 duda (Alex Toth, Juanlu Sanchez); Coventry: 4 fuera, 0 duda (Taiwo Awoniyi, Haji Wright, Luke Woolfenden)  
+• Favorito de las casas: Bournemouth @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 6.9 - 3.4: total +10.5 46% · Bournemouth +5.5 63% · Coventry +4.5 27%  
+Tarjetas 1.6 - 2.1: total +4.5 32% · Bournemouth +2.5 22% · Coventry +2.5 35%  
+Faltas 11.8 - 11.4: total +23.5 46% · Bournemouth +11.5 51% · Coventry +11.5 47%  
+Tiros a puerta 6.3 - 2.9: total +9.5 43% · Bournemouth +5.5 58% · Coventry +4.5 17%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Coventry + Menos de 2.5 tarjetas de Bournemouth + Menos de 4.5 córners de Coventry → prob. 49%, cuota justa 2.03 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Coventry + Menos de 2.5 tarjetas de Bournemouth + Menos de 4.5 córners de Coventry + Menos de 2.5 goles → prob. 29%, cuota justa 3.41  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Bournemouth + Menos de 2.5 goles): cuota Unibet aprox. 3.12 (producto de piernas) · prob. 44% · ventaja +37% → 1 u en la banca de simulación  
+
+## Leeds vs Fulham — 19/12 · 16:00
+
+👀 candidata · 🏴 Premier League · **Más de 2.5 córners de Fulham** @ **1.32** (Unibet) · prob 71% vs casas 70% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.34 - 0.91)  
+1 45% · X 29% · 2 25%  
+1X 75% · X2 55% · 12 71%  
++1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 45%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Leeds ✅✅❌✅➖ | Fulham ➖❌➖➖❌  
+• H2H: 16 desde 2014: 5V-5E-6D · 2.5 goles/partido · +2.5 en 44%  
+• Bajas: Leeds: 3 fuera, 0 duda (Noah Okafor, Brenden Aaronson, Mateo Joseph); Fulham: 6 fuera, 0 duda (Calvin Bassey, Joshua King, Oscar Bobb)  
+• Favorito de las casas: Leeds @ 1.82  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.1: total +10.5 41% · Leeds +5.5 49% · Fulham +4.5 39%  
+Tarjetas 1.4 - 2.3: total +4.5 32% · Leeds +2.5 16% · Fulham +2.5 41%  
+Faltas 9.8 - 11.3: total +23.5 30% · Leeds +11.5 29% · Fulham +11.5 46%  
+Tiros a puerta 4.5 - 3.5: total +9.5 29% · Leeds +5.5 30% · Fulham +4.5 28%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Leeds + Menos de 4.5 tiros a puerta de Fulham + Menos de 11.5 faltas de Leeds → prob. 45%, cuota justa 2.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Leeds + Menos de 4.5 tiros a puerta de Fulham + Menos de 11.5 faltas de Leeds + Menos de 4.5 córners de Fulham + Menos de 2.5 goles → prob. 19%, cuota justa 5.24  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Leeds + Menos de 2.5 goles): cuota Unibet aprox. 2.17 (producto de piernas) · prob. 51% · ventaja +11% → 1 u en la banca de simulación  
+
+## Leeds vs Fulham — 19/12 · 16:00
+
+👀 candidata · 🏴 Premier League · **Menos de 7.5 córners de Fulham** @ **1.06** (Unibet) · prob 89% vs casas 87% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.34 - 0.91)  
+1 45% · X 29% · 2 25%  
+1X 75% · X2 55% · 12 71%  
++1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 45%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Leeds ✅✅❌✅➖ | Fulham ➖❌➖➖❌  
+• H2H: 16 desde 2014: 5V-5E-6D · 2.5 goles/partido · +2.5 en 44%  
+• Bajas: Leeds: 3 fuera, 0 duda (Noah Okafor, Brenden Aaronson, Mateo Joseph); Fulham: 6 fuera, 0 duda (Calvin Bassey, Joshua King, Oscar Bobb)  
+• Favorito de las casas: Leeds @ 1.82  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.1: total +10.5 41% · Leeds +5.5 49% · Fulham +4.5 39%  
+Tarjetas 1.4 - 2.3: total +4.5 32% · Leeds +2.5 16% · Fulham +2.5 41%  
+Faltas 9.8 - 11.3: total +23.5 30% · Leeds +11.5 29% · Fulham +11.5 46%  
+Tiros a puerta 4.5 - 3.5: total +9.5 29% · Leeds +5.5 30% · Fulham +4.5 28%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Leeds + Menos de 4.5 tiros a puerta de Fulham + Menos de 11.5 faltas de Leeds → prob. 45%, cuota justa 2.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Leeds + Menos de 4.5 tiros a puerta de Fulham + Menos de 11.5 faltas de Leeds + Menos de 4.5 córners de Fulham + Menos de 2.5 goles → prob. 19%, cuota justa 5.24  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Leeds + Menos de 2.5 goles): cuota Unibet aprox. 2.17 (producto de piernas) · prob. 51% · ventaja +11% → 1 u en la banca de simulación  
+
+## Leeds vs Fulham — 19/12 · 16:00
+
+👀 candidata · 🏴 Premier League · **Más de 3.5 córners de Leeds** @ **1.21** (Unibet) · prob 76% vs casas 76% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.34 - 0.91)  
+1 45% · X 29% · 2 25%  
+1X 75% · X2 55% · 12 71%  
++1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 45%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Leeds ✅✅❌✅➖ | Fulham ➖❌➖➖❌  
+• H2H: 16 desde 2014: 5V-5E-6D · 2.5 goles/partido · +2.5 en 44%  
+• Bajas: Leeds: 3 fuera, 0 duda (Noah Okafor, Brenden Aaronson, Mateo Joseph); Fulham: 6 fuera, 0 duda (Calvin Bassey, Joshua King, Oscar Bobb)  
+• Favorito de las casas: Leeds @ 1.82  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.1: total +10.5 41% · Leeds +5.5 49% · Fulham +4.5 39%  
+Tarjetas 1.4 - 2.3: total +4.5 32% · Leeds +2.5 16% · Fulham +2.5 41%  
+Faltas 9.8 - 11.3: total +23.5 30% · Leeds +11.5 29% · Fulham +11.5 46%  
+Tiros a puerta 4.5 - 3.5: total +9.5 29% · Leeds +5.5 30% · Fulham +4.5 28%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Leeds + Menos de 4.5 tiros a puerta de Fulham + Menos de 11.5 faltas de Leeds → prob. 45%, cuota justa 2.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Leeds + Menos de 4.5 tiros a puerta de Fulham + Menos de 11.5 faltas de Leeds + Menos de 4.5 córners de Fulham + Menos de 2.5 goles → prob. 19%, cuota justa 5.24  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Leeds + Menos de 2.5 goles): cuota Unibet aprox. 2.17 (producto de piernas) · prob. 51% · ventaja +11% → 1 u en la banca de simulación  
+
+## Leeds vs Fulham — 19/12 · 16:00
+
+👀 candidata · 🏴 Premier League · **Menos de 7.5 córners de Leeds** @ **1.30** (Unibet) · prob 72% vs casas 71% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.34 - 0.91)  
+1 45% · X 29% · 2 25%  
+1X 75% · X2 55% · 12 71%  
++1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 45%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Leeds ✅✅❌✅➖ | Fulham ➖❌➖➖❌  
+• H2H: 16 desde 2014: 5V-5E-6D · 2.5 goles/partido · +2.5 en 44%  
+• Bajas: Leeds: 3 fuera, 0 duda (Noah Okafor, Brenden Aaronson, Mateo Joseph); Fulham: 6 fuera, 0 duda (Calvin Bassey, Joshua King, Oscar Bobb)  
+• Favorito de las casas: Leeds @ 1.82  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.1: total +10.5 41% · Leeds +5.5 49% · Fulham +4.5 39%  
+Tarjetas 1.4 - 2.3: total +4.5 32% · Leeds +2.5 16% · Fulham +2.5 41%  
+Faltas 9.8 - 11.3: total +23.5 30% · Leeds +11.5 29% · Fulham +11.5 46%  
+Tiros a puerta 4.5 - 3.5: total +9.5 29% · Leeds +5.5 30% · Fulham +4.5 28%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Leeds + Menos de 4.5 tiros a puerta de Fulham + Menos de 11.5 faltas de Leeds → prob. 45%, cuota justa 2.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Leeds + Menos de 4.5 tiros a puerta de Fulham + Menos de 11.5 faltas de Leeds + Menos de 4.5 córners de Fulham + Menos de 2.5 goles → prob. 19%, cuota justa 5.24  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Leeds + Menos de 2.5 goles): cuota Unibet aprox. 2.17 (producto de piernas) · prob. 51% · ventaja +11% → 1 u en la banca de simulación  
+
+## Leeds vs Fulham — 19/12 · 16:00
+
+👀 candidata · 🏴 Premier League · **Más de 6.5 córners** @ **1.12** (Unibet) · prob 83% vs casas 81% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.34 - 0.91)  
+1 45% · X 29% · 2 25%  
+1X 75% · X2 55% · 12 71%  
++1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 45%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Leeds ✅✅❌✅➖ | Fulham ➖❌➖➖❌  
+• H2H: 16 desde 2014: 5V-5E-6D · 2.5 goles/partido · +2.5 en 44%  
+• Bajas: Leeds: 3 fuera, 0 duda (Noah Okafor, Brenden Aaronson, Mateo Joseph); Fulham: 6 fuera, 0 duda (Calvin Bassey, Joshua King, Oscar Bobb)  
+• Favorito de las casas: Leeds @ 1.82  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.1: total +10.5 41% · Leeds +5.5 49% · Fulham +4.5 39%  
+Tarjetas 1.4 - 2.3: total +4.5 32% · Leeds +2.5 16% · Fulham +2.5 41%  
+Faltas 9.8 - 11.3: total +23.5 30% · Leeds +11.5 29% · Fulham +11.5 46%  
+Tiros a puerta 4.5 - 3.5: total +9.5 29% · Leeds +5.5 30% · Fulham +4.5 28%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Leeds + Menos de 4.5 tiros a puerta de Fulham + Menos de 11.5 faltas de Leeds → prob. 45%, cuota justa 2.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Leeds + Menos de 4.5 tiros a puerta de Fulham + Menos de 11.5 faltas de Leeds + Menos de 4.5 córners de Fulham + Menos de 2.5 goles → prob. 19%, cuota justa 5.24  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Leeds + Menos de 2.5 goles): cuota Unibet aprox. 2.17 (producto de piernas) · prob. 51% · ventaja +11% → 1 u en la banca de simulación  
+
+## Leeds vs Fulham — 19/12 · 16:00
+
+👀 candidata · 🏴 Premier League · **Menos de 13.5 córners** @ **1.12** (Unibet) · prob 84% vs casas 82% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.34 - 0.91)  
+1 45% · X 29% · 2 25%  
+1X 75% · X2 55% · 12 71%  
++1.5 66% · +2.5 39% · +3.5 19% · Ambos marcan 45%  
+Marcadores: 1-0 14% · 1-1 13% · 0-0 11% · 2-0 10%  
+🔎 **Claves**  
+• Forma: Leeds ✅✅❌✅➖ | Fulham ➖❌➖➖❌  
+• H2H: 16 desde 2014: 5V-5E-6D · 2.5 goles/partido · +2.5 en 44%  
+• Bajas: Leeds: 3 fuera, 0 duda (Noah Okafor, Brenden Aaronson, Mateo Joseph); Fulham: 6 fuera, 0 duda (Calvin Bassey, Joshua King, Oscar Bobb)  
+• Favorito de las casas: Leeds @ 1.82  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.1: total +10.5 41% · Leeds +5.5 49% · Fulham +4.5 39%  
+Tarjetas 1.4 - 2.3: total +4.5 32% · Leeds +2.5 16% · Fulham +2.5 41%  
+Faltas 9.8 - 11.3: total +23.5 30% · Leeds +11.5 29% · Fulham +11.5 46%  
+Tiros a puerta 4.5 - 3.5: total +9.5 29% · Leeds +5.5 30% · Fulham +4.5 28%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Leeds + Menos de 4.5 tiros a puerta de Fulham + Menos de 11.5 faltas de Leeds → prob. 45%, cuota justa 2.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Leeds + Menos de 4.5 tiros a puerta de Fulham + Menos de 11.5 faltas de Leeds + Menos de 4.5 córners de Fulham + Menos de 2.5 goles → prob. 19%, cuota justa 5.24  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Leeds + Menos de 2.5 goles): cuota Unibet aprox. 2.17 (producto de piernas) · prob. 51% · ventaja +11% → 1 u en la banca de simulación  
+
+## Burnley vs Stoke — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Más de 6.5 córners de Burnley** @ **3.10** (Unibet) · prob 34% vs casas 30% · ventaja +5%
+
+- ❌ Valor: ventaja +5% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 0.74)  
+1 45% · X 30% · 2 24%  
+1X 76% · X2 55% · 12 70%  
++1.5 62% · +2.5 34% · +3.5 16% · Ambos marcan 39%  
+Marcadores: 1-0 16% · 0-0 13% · 1-1 13% · 2-0 11%  
+🔎 **Claves**  
+• Forma: Burnley ❌✅➖➖❌ | Stoke ✅❌✅❌✅  
+• H2H: 18 desde 2005: 7V-7E-4D · 1.3 goles/partido · +2.5 en 6%  
+• Bajas: Burnley: 1 fuera, 6 duda (Hannibal Mejbri); Stoke: 2 fuera, 3 duda (Djibril Soumare, Milan Smit)  
+• Favorito de las casas: Burnley @ 2.55  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 4.4: total +10.5 45% · Burnley +5.5 51% · Stoke +4.5 43%  
+Tarjetas 1.9 - 2.2: total +4.5 39% · Burnley +2.5 30% · Stoke +2.5 37%  
+Faltas 10.2 - 11.7: total +22.5 43% · Burnley +11.5 33% · Stoke +11.5 50%  
+Tiros a puerta 4.6 - 3.2: total +8.5 38% · Burnley +4.5 47% · Stoke +3.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 2.5 goles → prob. 33%, cuota justa 3.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Stoke → prob. 13%, cuota justa 7.48  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Stoke): cuota Unibet aprox. 5.18 (producto de piernas) · prob. 27% · ventaja +40% → 1 u en la banca de simulación  
+
+## Burnley vs Stoke — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Menos de 6.5 córners de Burnley** @ **1.30** (Unibet) · prob 66% vs casas 70% · ventaja -14%
+
+- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 0.74)  
+1 45% · X 30% · 2 24%  
+1X 76% · X2 55% · 12 70%  
++1.5 62% · +2.5 34% · +3.5 16% · Ambos marcan 39%  
+Marcadores: 1-0 16% · 0-0 13% · 1-1 13% · 2-0 11%  
+🔎 **Claves**  
+• Forma: Burnley ❌✅➖➖❌ | Stoke ✅❌✅❌✅  
+• H2H: 18 desde 2005: 7V-7E-4D · 1.3 goles/partido · +2.5 en 6%  
+• Bajas: Burnley: 1 fuera, 6 duda (Hannibal Mejbri); Stoke: 2 fuera, 3 duda (Djibril Soumare, Milan Smit)  
+• Favorito de las casas: Burnley @ 2.55  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 4.4: total +10.5 45% · Burnley +5.5 51% · Stoke +4.5 43%  
+Tarjetas 1.9 - 2.2: total +4.5 39% · Burnley +2.5 30% · Stoke +2.5 37%  
+Faltas 10.2 - 11.7: total +22.5 43% · Burnley +11.5 33% · Stoke +11.5 50%  
+Tiros a puerta 4.6 - 3.2: total +8.5 38% · Burnley +4.5 47% · Stoke +3.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 2.5 goles → prob. 33%, cuota justa 3.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Stoke → prob. 13%, cuota justa 7.48  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Stoke): cuota Unibet aprox. 5.18 (producto de piernas) · prob. 27% · ventaja +40% → 1 u en la banca de simulación  
+
+## Burnley vs Stoke — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Más de 9.5 córners** @ **1.80** (Unibet) · prob 54% vs casas 51% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 0.74)  
+1 45% · X 30% · 2 24%  
+1X 76% · X2 55% · 12 70%  
++1.5 62% · +2.5 34% · +3.5 16% · Ambos marcan 39%  
+Marcadores: 1-0 16% · 0-0 13% · 1-1 13% · 2-0 11%  
+🔎 **Claves**  
+• Forma: Burnley ❌✅➖➖❌ | Stoke ✅❌✅❌✅  
+• H2H: 18 desde 2005: 7V-7E-4D · 1.3 goles/partido · +2.5 en 6%  
+• Bajas: Burnley: 1 fuera, 6 duda (Hannibal Mejbri); Stoke: 2 fuera, 3 duda (Djibril Soumare, Milan Smit)  
+• Favorito de las casas: Burnley @ 2.55  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 4.4: total +10.5 45% · Burnley +5.5 51% · Stoke +4.5 43%  
+Tarjetas 1.9 - 2.2: total +4.5 39% · Burnley +2.5 30% · Stoke +2.5 37%  
+Faltas 10.2 - 11.7: total +22.5 43% · Burnley +11.5 33% · Stoke +11.5 50%  
+Tiros a puerta 4.6 - 3.2: total +8.5 38% · Burnley +4.5 47% · Stoke +3.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 2.5 goles → prob. 33%, cuota justa 3.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Stoke → prob. 13%, cuota justa 7.48  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Stoke): cuota Unibet aprox. 5.18 (producto de piernas) · prob. 27% · ventaja +40% → 1 u en la banca de simulación  
+
+## Burnley vs Stoke — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Menos de 11.5 córners** @ **1.34** (Unibet) · prob 67% vs casas 68% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 0.74)  
+1 45% · X 30% · 2 24%  
+1X 76% · X2 55% · 12 70%  
++1.5 62% · +2.5 34% · +3.5 16% · Ambos marcan 39%  
+Marcadores: 1-0 16% · 0-0 13% · 1-1 13% · 2-0 11%  
+🔎 **Claves**  
+• Forma: Burnley ❌✅➖➖❌ | Stoke ✅❌✅❌✅  
+• H2H: 18 desde 2005: 7V-7E-4D · 1.3 goles/partido · +2.5 en 6%  
+• Bajas: Burnley: 1 fuera, 6 duda (Hannibal Mejbri); Stoke: 2 fuera, 3 duda (Djibril Soumare, Milan Smit)  
+• Favorito de las casas: Burnley @ 2.55  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 4.4: total +10.5 45% · Burnley +5.5 51% · Stoke +4.5 43%  
+Tarjetas 1.9 - 2.2: total +4.5 39% · Burnley +2.5 30% · Stoke +2.5 37%  
+Faltas 10.2 - 11.7: total +22.5 43% · Burnley +11.5 33% · Stoke +11.5 50%  
+Tiros a puerta 4.6 - 3.2: total +8.5 38% · Burnley +4.5 47% · Stoke +3.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 2.5 goles → prob. 33%, cuota justa 3.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Stoke → prob. 13%, cuota justa 7.48  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Stoke): cuota Unibet aprox. 5.18 (producto de piernas) · prob. 27% · ventaja +40% → 1 u en la banca de simulación  
+
+## Burnley vs Stoke — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Más de 3.5 córners de Stoke** @ **1.46** (Unibet) · prob 61% vs casas 63% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 0.74)  
+1 45% · X 30% · 2 24%  
+1X 76% · X2 55% · 12 70%  
++1.5 62% · +2.5 34% · +3.5 16% · Ambos marcan 39%  
+Marcadores: 1-0 16% · 0-0 13% · 1-1 13% · 2-0 11%  
+🔎 **Claves**  
+• Forma: Burnley ❌✅➖➖❌ | Stoke ✅❌✅❌✅  
+• H2H: 18 desde 2005: 7V-7E-4D · 1.3 goles/partido · +2.5 en 6%  
+• Bajas: Burnley: 1 fuera, 6 duda (Hannibal Mejbri); Stoke: 2 fuera, 3 duda (Djibril Soumare, Milan Smit)  
+• Favorito de las casas: Burnley @ 2.55  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 4.4: total +10.5 45% · Burnley +5.5 51% · Stoke +4.5 43%  
+Tarjetas 1.9 - 2.2: total +4.5 39% · Burnley +2.5 30% · Stoke +2.5 37%  
+Faltas 10.2 - 11.7: total +22.5 43% · Burnley +11.5 33% · Stoke +11.5 50%  
+Tiros a puerta 4.6 - 3.2: total +8.5 38% · Burnley +4.5 47% · Stoke +3.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 2.5 goles → prob. 33%, cuota justa 3.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Stoke → prob. 13%, cuota justa 7.48  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Stoke): cuota Unibet aprox. 5.18 (producto de piernas) · prob. 27% · ventaja +40% → 1 u en la banca de simulación  
+
+## Burnley vs Stoke — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Menos de 4.5 córners de Stoke** @ **1.79** (Unibet) · prob 54% vs casas 51% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 0.74)  
+1 45% · X 30% · 2 24%  
+1X 76% · X2 55% · 12 70%  
++1.5 62% · +2.5 34% · +3.5 16% · Ambos marcan 39%  
+Marcadores: 1-0 16% · 0-0 13% · 1-1 13% · 2-0 11%  
+🔎 **Claves**  
+• Forma: Burnley ❌✅➖➖❌ | Stoke ✅❌✅❌✅  
+• H2H: 18 desde 2005: 7V-7E-4D · 1.3 goles/partido · +2.5 en 6%  
+• Bajas: Burnley: 1 fuera, 6 duda (Hannibal Mejbri); Stoke: 2 fuera, 3 duda (Djibril Soumare, Milan Smit)  
+• Favorito de las casas: Burnley @ 2.55  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 4.4: total +10.5 45% · Burnley +5.5 51% · Stoke +4.5 43%  
+Tarjetas 1.9 - 2.2: total +4.5 39% · Burnley +2.5 30% · Stoke +2.5 37%  
+Faltas 10.2 - 11.7: total +22.5 43% · Burnley +11.5 33% · Stoke +11.5 50%  
+Tiros a puerta 4.6 - 3.2: total +8.5 38% · Burnley +4.5 47% · Stoke +3.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 2.5 goles → prob. 33%, cuota justa 3.01 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Burnley + Menos de 11.5 faltas de Burnley + Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Stoke → prob. 13%, cuota justa 7.48  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Menos de 8.5 tiros a puerta + Menos de 4.5 córners de Stoke): cuota Unibet aprox. 5.18 (producto de piernas) · prob. 27% · ventaja +40% → 1 u en la banca de simulación  
+
+## Derby vs Lincoln — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Más de 6.5 córners de Derby** @ **2.55** (Unibet) · prob 39% vs casas 36% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 0.95)  
+1 43% · X 30% · 2 27%  
+1X 73% · X2 57% · 12 70%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 46%  
+Marcadores: 1-1 13% · 1-0 13% · 0-0 11% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Derby ❌➖➖✅✅ | Lincoln ❌➖❌✅➖  
+• H2H: sin precedentes  
+• Bajas: Derby: 1 fuera, 4 duda (Derry Murkin); Lincoln: 1 fuera, 1 duda (Tendayi Darikwa)  
+• Favorito de las casas: Derby @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.4: total +10.5 50% · Derby +5.5 55% · Lincoln +4.5 43%  
+Tarjetas 2.1 - 2.2: total +4.5 43% · Derby +2.5 36% · Lincoln +2.5 38%  
+Faltas 11.3 - 10.8: total +22.5 45% · Derby +11.5 45% · Lincoln +11.5 39%  
+Tiros a puerta 4.4 - 3.4: total +8.5 38% · Derby +4.5 44% · Lincoln +3.5 44%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Derby + Menos de 8.5 tiros a puerta + Menos de 11.5 faltas de Lincoln → prob. 24%, cuota justa 4.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Derby + Menos de 8.5 tiros a puerta + Menos de 11.5 faltas de Lincoln + Menos de 2.5 goles + Menos de 4.5 córners de Lincoln → prob. 9%, cuota justa 10.66  
+🎯 Simulada (con cuota: Menos de 8.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 2.85 (producto de piernas) · prob. 44% · ventaja +26% → 1 u en la banca de simulación  
+
+## Derby vs Lincoln — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Menos de 7.5 córners de Derby** @ **1.24** (Unibet) · prob 71% vs casas 74% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 0.95)  
+1 43% · X 30% · 2 27%  
+1X 73% · X2 57% · 12 70%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 46%  
+Marcadores: 1-1 13% · 1-0 13% · 0-0 11% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Derby ❌➖➖✅✅ | Lincoln ❌➖❌✅➖  
+• H2H: sin precedentes  
+• Bajas: Derby: 1 fuera, 4 duda (Derry Murkin); Lincoln: 1 fuera, 1 duda (Tendayi Darikwa)  
+• Favorito de las casas: Derby @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.4: total +10.5 50% · Derby +5.5 55% · Lincoln +4.5 43%  
+Tarjetas 2.1 - 2.2: total +4.5 43% · Derby +2.5 36% · Lincoln +2.5 38%  
+Faltas 11.3 - 10.8: total +22.5 45% · Derby +11.5 45% · Lincoln +11.5 39%  
+Tiros a puerta 4.4 - 3.4: total +8.5 38% · Derby +4.5 44% · Lincoln +3.5 44%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Derby + Menos de 8.5 tiros a puerta + Menos de 11.5 faltas de Lincoln → prob. 24%, cuota justa 4.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Derby + Menos de 8.5 tiros a puerta + Menos de 11.5 faltas de Lincoln + Menos de 2.5 goles + Menos de 4.5 córners de Lincoln → prob. 9%, cuota justa 10.66  
+🎯 Simulada (con cuota: Menos de 8.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 2.85 (producto de piernas) · prob. 44% · ventaja +26% → 1 u en la banca de simulación  
+
+## Derby vs Lincoln — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Más de 10.5 córners** @ **2.15** (Unibet) · prob 46% vs casas 43% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 0.95)  
+1 43% · X 30% · 2 27%  
+1X 73% · X2 57% · 12 70%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 46%  
+Marcadores: 1-1 13% · 1-0 13% · 0-0 11% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Derby ❌➖➖✅✅ | Lincoln ❌➖❌✅➖  
+• H2H: sin precedentes  
+• Bajas: Derby: 1 fuera, 4 duda (Derry Murkin); Lincoln: 1 fuera, 1 duda (Tendayi Darikwa)  
+• Favorito de las casas: Derby @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.4: total +10.5 50% · Derby +5.5 55% · Lincoln +4.5 43%  
+Tarjetas 2.1 - 2.2: total +4.5 43% · Derby +2.5 36% · Lincoln +2.5 38%  
+Faltas 11.3 - 10.8: total +22.5 45% · Derby +11.5 45% · Lincoln +11.5 39%  
+Tiros a puerta 4.4 - 3.4: total +8.5 38% · Derby +4.5 44% · Lincoln +3.5 44%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Derby + Menos de 8.5 tiros a puerta + Menos de 11.5 faltas de Lincoln → prob. 24%, cuota justa 4.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Derby + Menos de 8.5 tiros a puerta + Menos de 11.5 faltas de Lincoln + Menos de 2.5 goles + Menos de 4.5 córners de Lincoln → prob. 9%, cuota justa 10.66  
+🎯 Simulada (con cuota: Menos de 8.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 2.85 (producto de piernas) · prob. 44% · ventaja +26% → 1 u en la banca de simulación  
+
+## Derby vs Lincoln — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Menos de 12.5 córners** @ **1.23** (Unibet) · prob 73% vs casas 74% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 0.95)  
+1 43% · X 30% · 2 27%  
+1X 73% · X2 57% · 12 70%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 46%  
+Marcadores: 1-1 13% · 1-0 13% · 0-0 11% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Derby ❌➖➖✅✅ | Lincoln ❌➖❌✅➖  
+• H2H: sin precedentes  
+• Bajas: Derby: 1 fuera, 4 duda (Derry Murkin); Lincoln: 1 fuera, 1 duda (Tendayi Darikwa)  
+• Favorito de las casas: Derby @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.4: total +10.5 50% · Derby +5.5 55% · Lincoln +4.5 43%  
+Tarjetas 2.1 - 2.2: total +4.5 43% · Derby +2.5 36% · Lincoln +2.5 38%  
+Faltas 11.3 - 10.8: total +22.5 45% · Derby +11.5 45% · Lincoln +11.5 39%  
+Tiros a puerta 4.4 - 3.4: total +8.5 38% · Derby +4.5 44% · Lincoln +3.5 44%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Derby + Menos de 8.5 tiros a puerta + Menos de 11.5 faltas de Lincoln → prob. 24%, cuota justa 4.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Derby + Menos de 8.5 tiros a puerta + Menos de 11.5 faltas de Lincoln + Menos de 2.5 goles + Menos de 4.5 córners de Lincoln → prob. 9%, cuota justa 10.66  
+🎯 Simulada (con cuota: Menos de 8.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 2.85 (producto de piernas) · prob. 44% · ventaja +26% → 1 u en la banca de simulación  
+
+## Derby vs Lincoln — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Más de 3.5 córners de Lincoln** @ **1.58** (Unibet) · prob 59% vs casas 58% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 0.95)  
+1 43% · X 30% · 2 27%  
+1X 73% · X2 57% · 12 70%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 46%  
+Marcadores: 1-1 13% · 1-0 13% · 0-0 11% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Derby ❌➖➖✅✅ | Lincoln ❌➖❌✅➖  
+• H2H: sin precedentes  
+• Bajas: Derby: 1 fuera, 4 duda (Derry Murkin); Lincoln: 1 fuera, 1 duda (Tendayi Darikwa)  
+• Favorito de las casas: Derby @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.4: total +10.5 50% · Derby +5.5 55% · Lincoln +4.5 43%  
+Tarjetas 2.1 - 2.2: total +4.5 43% · Derby +2.5 36% · Lincoln +2.5 38%  
+Faltas 11.3 - 10.8: total +22.5 45% · Derby +11.5 45% · Lincoln +11.5 39%  
+Tiros a puerta 4.4 - 3.4: total +8.5 38% · Derby +4.5 44% · Lincoln +3.5 44%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Derby + Menos de 8.5 tiros a puerta + Menos de 11.5 faltas de Lincoln → prob. 24%, cuota justa 4.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Derby + Menos de 8.5 tiros a puerta + Menos de 11.5 faltas de Lincoln + Menos de 2.5 goles + Menos de 4.5 córners de Lincoln → prob. 9%, cuota justa 10.66  
+🎯 Simulada (con cuota: Menos de 8.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 2.85 (producto de piernas) · prob. 44% · ventaja +26% → 1 u en la banca de simulación  
+
+## Derby vs Lincoln — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Menos de 5.5 córners de Lincoln** @ **1.34** (Unibet) · prob 70% vs casas 68% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.36 - 0.95)  
+1 43% · X 30% · 2 27%  
+1X 73% · X2 57% · 12 70%  
++1.5 68% · +2.5 41% · +3.5 20% · Ambos marcan 46%  
+Marcadores: 1-1 13% · 1-0 13% · 0-0 11% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Derby ❌➖➖✅✅ | Lincoln ❌➖❌✅➖  
+• H2H: sin precedentes  
+• Bajas: Derby: 1 fuera, 4 duda (Derry Murkin); Lincoln: 1 fuera, 1 duda (Tendayi Darikwa)  
+• Favorito de las casas: Derby @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 4.4: total +10.5 50% · Derby +5.5 55% · Lincoln +4.5 43%  
+Tarjetas 2.1 - 2.2: total +4.5 43% · Derby +2.5 36% · Lincoln +2.5 38%  
+Faltas 11.3 - 10.8: total +22.5 45% · Derby +11.5 45% · Lincoln +11.5 39%  
+Tiros a puerta 4.4 - 3.4: total +8.5 38% · Derby +4.5 44% · Lincoln +3.5 44%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Derby + Menos de 8.5 tiros a puerta + Menos de 11.5 faltas de Lincoln → prob. 24%, cuota justa 4.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Derby + Menos de 8.5 tiros a puerta + Menos de 11.5 faltas de Lincoln + Menos de 2.5 goles + Menos de 4.5 córners de Lincoln → prob. 9%, cuota justa 10.66  
+🎯 Simulada (con cuota: Menos de 8.5 tiros a puerta + Menos de 2.5 goles): cuota Unibet aprox. 2.85 (producto de piernas) · prob. 44% · ventaja +26% → 1 u en la banca de simulación  
+
+## Middlesbrough vs Portsmouth — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Más de 8.5 córners** @ **1.33** (Unibet) · prob 72% vs casas 69% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.59 - 0.78)  
+1 62% · X 24% · 2 14%  
+1X 86% · X2 38% · 12 76%  
++1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 44%  
+Marcadores: 1-0 14% · 1-1 12% · 2-0 12% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Middlesbrough ✅❌➖✅✅ | Portsmouth ✅❌❌✅❌  
+• H2H: 16 desde 2005: 3V-7E-6D · 2.2 goles/partido · +2.5 en 44%  
+• Bajas: Middlesbrough: 1 fuera, 4 duda (Will Lankshear); Portsmouth: 5 fuera, 4 duda (Marko Milovanovic, Josh Murphy, Colby Bishop)  
+• Favorito de las casas: Middlesbrough @ 1.44  
+📐 **Estadísticas esperadas**  
+Córners 7.4 - 3.5: total +10.5 52% · Middlesbrough +5.5 67% · Portsmouth +4.5 29%  
+Tarjetas 1.5 - 2.1: total +4.5 30% · Middlesbrough +2.5 20% · Portsmouth +2.5 35%  
+Faltas 10.6 - 11.8: total +22.5 47% · Middlesbrough +11.5 38% · Portsmouth +11.5 51%  
+Tiros a puerta 5.8 - 2.3: total +8.5 41% · Middlesbrough +4.5 65% · Portsmouth +3.5 20%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Middlesbrough + Menos de 3.5 tiros a puerta de Portsmouth + Menos de 4.5 córners de Portsmouth → prob. 47%, cuota justa 2.12 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Middlesbrough + Menos de 3.5 tiros a puerta de Portsmouth + Menos de 4.5 córners de Portsmouth + Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 goles → prob. 19%, cuota justa 5.35  
+🎯 Simulada (con cuota: Menos de 3.5 tiros a puerta de Portsmouth + Menos de 4.5 córners de Portsmouth + Menos de 2.5 goles): cuota Unibet aprox. 4.12 (producto de piernas) · prob. 36% · ventaja +49% → 1 u en la banca de simulación  
+
+## Middlesbrough vs Portsmouth — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Menos de 12.5 córners** @ **1.34** (Unibet) · prob 69% vs casas 68% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.59 - 0.78)  
+1 62% · X 24% · 2 14%  
+1X 86% · X2 38% · 12 76%  
++1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 44%  
+Marcadores: 1-0 14% · 1-1 12% · 2-0 12% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Middlesbrough ✅❌➖✅✅ | Portsmouth ✅❌❌✅❌  
+• H2H: 16 desde 2005: 3V-7E-6D · 2.2 goles/partido · +2.5 en 44%  
+• Bajas: Middlesbrough: 1 fuera, 4 duda (Will Lankshear); Portsmouth: 5 fuera, 4 duda (Marko Milovanovic, Josh Murphy, Colby Bishop)  
+• Favorito de las casas: Middlesbrough @ 1.44  
+📐 **Estadísticas esperadas**  
+Córners 7.4 - 3.5: total +10.5 52% · Middlesbrough +5.5 67% · Portsmouth +4.5 29%  
+Tarjetas 1.5 - 2.1: total +4.5 30% · Middlesbrough +2.5 20% · Portsmouth +2.5 35%  
+Faltas 10.6 - 11.8: total +22.5 47% · Middlesbrough +11.5 38% · Portsmouth +11.5 51%  
+Tiros a puerta 5.8 - 2.3: total +8.5 41% · Middlesbrough +4.5 65% · Portsmouth +3.5 20%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Middlesbrough + Menos de 3.5 tiros a puerta de Portsmouth + Menos de 4.5 córners de Portsmouth → prob. 47%, cuota justa 2.12 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Middlesbrough + Menos de 3.5 tiros a puerta de Portsmouth + Menos de 4.5 córners de Portsmouth + Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 goles → prob. 19%, cuota justa 5.35  
+🎯 Simulada (con cuota: Menos de 3.5 tiros a puerta de Portsmouth + Menos de 4.5 córners de Portsmouth + Menos de 2.5 goles): cuota Unibet aprox. 4.12 (producto de piernas) · prob. 36% · ventaja +49% → 1 u en la banca de simulación  
+
+## Middlesbrough vs Portsmouth — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Más de 6.5 córners de Middlesbrough** @ **1.80** (Unibet) · prob 53% vs casas 51% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.59 - 0.78)  
+1 62% · X 24% · 2 14%  
+1X 86% · X2 38% · 12 76%  
++1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 44%  
+Marcadores: 1-0 14% · 1-1 12% · 2-0 12% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Middlesbrough ✅❌➖✅✅ | Portsmouth ✅❌❌✅❌  
+• H2H: 16 desde 2005: 3V-7E-6D · 2.2 goles/partido · +2.5 en 44%  
+• Bajas: Middlesbrough: 1 fuera, 4 duda (Will Lankshear); Portsmouth: 5 fuera, 4 duda (Marko Milovanovic, Josh Murphy, Colby Bishop)  
+• Favorito de las casas: Middlesbrough @ 1.44  
+📐 **Estadísticas esperadas**  
+Córners 7.4 - 3.5: total +10.5 52% · Middlesbrough +5.5 67% · Portsmouth +4.5 29%  
+Tarjetas 1.5 - 2.1: total +4.5 30% · Middlesbrough +2.5 20% · Portsmouth +2.5 35%  
+Faltas 10.6 - 11.8: total +22.5 47% · Middlesbrough +11.5 38% · Portsmouth +11.5 51%  
+Tiros a puerta 5.8 - 2.3: total +8.5 41% · Middlesbrough +4.5 65% · Portsmouth +3.5 20%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Middlesbrough + Menos de 3.5 tiros a puerta de Portsmouth + Menos de 4.5 córners de Portsmouth → prob. 47%, cuota justa 2.12 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Middlesbrough + Menos de 3.5 tiros a puerta de Portsmouth + Menos de 4.5 córners de Portsmouth + Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 goles → prob. 19%, cuota justa 5.35  
+🎯 Simulada (con cuota: Menos de 3.5 tiros a puerta de Portsmouth + Menos de 4.5 córners de Portsmouth + Menos de 2.5 goles): cuota Unibet aprox. 4.12 (producto de piernas) · prob. 36% · ventaja +49% → 1 u en la banca de simulación  
+
+## Middlesbrough vs Portsmouth — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Menos de 8.5 córners de Middlesbrough** @ **1.34** (Unibet) · prob 67% vs casas 68% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.59 - 0.78)  
+1 62% · X 24% · 2 14%  
+1X 86% · X2 38% · 12 76%  
++1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 44%  
+Marcadores: 1-0 14% · 1-1 12% · 2-0 12% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Middlesbrough ✅❌➖✅✅ | Portsmouth ✅❌❌✅❌  
+• H2H: 16 desde 2005: 3V-7E-6D · 2.2 goles/partido · +2.5 en 44%  
+• Bajas: Middlesbrough: 1 fuera, 4 duda (Will Lankshear); Portsmouth: 5 fuera, 4 duda (Marko Milovanovic, Josh Murphy, Colby Bishop)  
+• Favorito de las casas: Middlesbrough @ 1.44  
+📐 **Estadísticas esperadas**  
+Córners 7.4 - 3.5: total +10.5 52% · Middlesbrough +5.5 67% · Portsmouth +4.5 29%  
+Tarjetas 1.5 - 2.1: total +4.5 30% · Middlesbrough +2.5 20% · Portsmouth +2.5 35%  
+Faltas 10.6 - 11.8: total +22.5 47% · Middlesbrough +11.5 38% · Portsmouth +11.5 51%  
+Tiros a puerta 5.8 - 2.3: total +8.5 41% · Middlesbrough +4.5 65% · Portsmouth +3.5 20%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Middlesbrough + Menos de 3.5 tiros a puerta de Portsmouth + Menos de 4.5 córners de Portsmouth → prob. 47%, cuota justa 2.12 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Middlesbrough + Menos de 3.5 tiros a puerta de Portsmouth + Menos de 4.5 córners de Portsmouth + Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 goles → prob. 19%, cuota justa 5.35  
+🎯 Simulada (con cuota: Menos de 3.5 tiros a puerta de Portsmouth + Menos de 4.5 córners de Portsmouth + Menos de 2.5 goles): cuota Unibet aprox. 4.12 (producto de piernas) · prob. 36% · ventaja +49% → 1 u en la banca de simulación  
+
+## Middlesbrough vs Portsmouth — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Más de 2.5 córners de Portsmouth** @ **1.41** (Unibet) · prob 65% vs casas 65% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.59 - 0.78)  
+1 62% · X 24% · 2 14%  
+1X 86% · X2 38% · 12 76%  
++1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 44%  
+Marcadores: 1-0 14% · 1-1 12% · 2-0 12% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Middlesbrough ✅❌➖✅✅ | Portsmouth ✅❌❌✅❌  
+• H2H: 16 desde 2005: 3V-7E-6D · 2.2 goles/partido · +2.5 en 44%  
+• Bajas: Middlesbrough: 1 fuera, 4 duda (Will Lankshear); Portsmouth: 5 fuera, 4 duda (Marko Milovanovic, Josh Murphy, Colby Bishop)  
+• Favorito de las casas: Middlesbrough @ 1.44  
+📐 **Estadísticas esperadas**  
+Córners 7.4 - 3.5: total +10.5 52% · Middlesbrough +5.5 67% · Portsmouth +4.5 29%  
+Tarjetas 1.5 - 2.1: total +4.5 30% · Middlesbrough +2.5 20% · Portsmouth +2.5 35%  
+Faltas 10.6 - 11.8: total +22.5 47% · Middlesbrough +11.5 38% · Portsmouth +11.5 51%  
+Tiros a puerta 5.8 - 2.3: total +8.5 41% · Middlesbrough +4.5 65% · Portsmouth +3.5 20%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Middlesbrough + Menos de 3.5 tiros a puerta de Portsmouth + Menos de 4.5 córners de Portsmouth → prob. 47%, cuota justa 2.12 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Middlesbrough + Menos de 3.5 tiros a puerta de Portsmouth + Menos de 4.5 córners de Portsmouth + Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 goles → prob. 19%, cuota justa 5.35  
+🎯 Simulada (con cuota: Menos de 3.5 tiros a puerta de Portsmouth + Menos de 4.5 córners de Portsmouth + Menos de 2.5 goles): cuota Unibet aprox. 4.12 (producto de piernas) · prob. 36% · ventaja +49% → 1 u en la banca de simulación  
+
+## Middlesbrough vs Portsmouth — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Menos de 4.5 córners de Portsmouth** @ **1.40** (Unibet) · prob 68% vs casas 65% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.59 - 0.78)  
+1 62% · X 24% · 2 14%  
+1X 86% · X2 38% · 12 76%  
++1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 44%  
+Marcadores: 1-0 14% · 1-1 12% · 2-0 12% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Middlesbrough ✅❌➖✅✅ | Portsmouth ✅❌❌✅❌  
+• H2H: 16 desde 2005: 3V-7E-6D · 2.2 goles/partido · +2.5 en 44%  
+• Bajas: Middlesbrough: 1 fuera, 4 duda (Will Lankshear); Portsmouth: 5 fuera, 4 duda (Marko Milovanovic, Josh Murphy, Colby Bishop)  
+• Favorito de las casas: Middlesbrough @ 1.44  
+📐 **Estadísticas esperadas**  
+Córners 7.4 - 3.5: total +10.5 52% · Middlesbrough +5.5 67% · Portsmouth +4.5 29%  
+Tarjetas 1.5 - 2.1: total +4.5 30% · Middlesbrough +2.5 20% · Portsmouth +2.5 35%  
+Faltas 10.6 - 11.8: total +22.5 47% · Middlesbrough +11.5 38% · Portsmouth +11.5 51%  
+Tiros a puerta 5.8 - 2.3: total +8.5 41% · Middlesbrough +4.5 65% · Portsmouth +3.5 20%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Middlesbrough + Menos de 3.5 tiros a puerta de Portsmouth + Menos de 4.5 córners de Portsmouth → prob. 47%, cuota justa 2.12 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Middlesbrough + Menos de 3.5 tiros a puerta de Portsmouth + Menos de 4.5 córners de Portsmouth + Menos de 11.5 faltas de Middlesbrough + Menos de 2.5 goles → prob. 19%, cuota justa 5.35  
+🎯 Simulada (con cuota: Menos de 3.5 tiros a puerta de Portsmouth + Menos de 4.5 córners de Portsmouth + Menos de 2.5 goles): cuota Unibet aprox. 4.12 (producto de piernas) · prob. 36% · ventaja +49% → 1 u en la banca de simulación  
+
+## Norwich vs Wolves — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Más de 11.5 córners** @ **3.10** (Unibet) · prob 32% vs casas 30% · ventaja -0%
+
+- ❌ Valor: ventaja -0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.26 - 1.45)  
+1 32% · X 29% · 2 39%  
+1X 61% · X2 68% · 12 71%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Norwich ➖➖➖➖➖ | Wolves ✅➖✅✅➖  
+• H2H: 20 desde 2005: 5V-7E-8D · 2.9 goles/partido · +2.5 en 55%  
+• Bajas: Norwich: 3 fuera, 5 duda (Ruairi McConville, Mohamed Toure, Gabriel Forsyth); Wolves: sin bajas  
+• Favorito de las casas: Wolves @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.1: total +10.5 46% · Norwich +5.5 41% · Wolves +4.5 54%  
+Tarjetas 1.9 - 1.8: total +4.5 32% · Norwich +2.5 29% · Wolves +2.5 28%  
+Faltas 11.9 - 11.1: total +22.5 52% · Norwich +11.5 52% · Wolves +11.5 43%  
+Tiros a puerta 4.3 - 4.2: total +8.5 48% · Norwich +4.5 43% · Wolves +3.5 59%  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Wolves + Más de 3.5 tiros a puerta de Wolves + Menos de 5.5 córners de Norwich + Menos de 11.5 faltas de Wolves → prob. 17%, cuota justa 5.75  
+🎯 No simulada (con cuota: Más de 3.5 tiros a puerta de Wolves + Menos de 5.5 córners de Norwich): cuota Unibet aprox. 2.16 (producto de piernas) · prob. 36% · ventaja -22%  
+
+## Norwich vs Wolves — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Menos de 11.5 córners** @ **1.30** (Unibet) · prob 68% vs casas 70% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.26 - 1.45)  
+1 32% · X 29% · 2 39%  
+1X 61% · X2 68% · 12 71%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Norwich ➖➖➖➖➖ | Wolves ✅➖✅✅➖  
+• H2H: 20 desde 2005: 5V-7E-8D · 2.9 goles/partido · +2.5 en 55%  
+• Bajas: Norwich: 3 fuera, 5 duda (Ruairi McConville, Mohamed Toure, Gabriel Forsyth); Wolves: sin bajas  
+• Favorito de las casas: Wolves @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.1: total +10.5 46% · Norwich +5.5 41% · Wolves +4.5 54%  
+Tarjetas 1.9 - 1.8: total +4.5 32% · Norwich +2.5 29% · Wolves +2.5 28%  
+Faltas 11.9 - 11.1: total +22.5 52% · Norwich +11.5 52% · Wolves +11.5 43%  
+Tiros a puerta 4.3 - 4.2: total +8.5 48% · Norwich +4.5 43% · Wolves +3.5 59%  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Wolves + Más de 3.5 tiros a puerta de Wolves + Menos de 5.5 córners de Norwich + Menos de 11.5 faltas de Wolves → prob. 17%, cuota justa 5.75  
+🎯 No simulada (con cuota: Más de 3.5 tiros a puerta de Wolves + Menos de 5.5 córners de Norwich): cuota Unibet aprox. 2.16 (producto de piernas) · prob. 36% · ventaja -22%  
+
+## Norwich vs Wolves — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Más de 3.5 córners de Norwich** @ **1.41** (Unibet) · prob 68% vs casas 65% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.26 - 1.45)  
+1 32% · X 29% · 2 39%  
+1X 61% · X2 68% · 12 71%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Norwich ➖➖➖➖➖ | Wolves ✅➖✅✅➖  
+• H2H: 20 desde 2005: 5V-7E-8D · 2.9 goles/partido · +2.5 en 55%  
+• Bajas: Norwich: 3 fuera, 5 duda (Ruairi McConville, Mohamed Toure, Gabriel Forsyth); Wolves: sin bajas  
+• Favorito de las casas: Wolves @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.1: total +10.5 46% · Norwich +5.5 41% · Wolves +4.5 54%  
+Tarjetas 1.9 - 1.8: total +4.5 32% · Norwich +2.5 29% · Wolves +2.5 28%  
+Faltas 11.9 - 11.1: total +22.5 52% · Norwich +11.5 52% · Wolves +11.5 43%  
+Tiros a puerta 4.3 - 4.2: total +8.5 48% · Norwich +4.5 43% · Wolves +3.5 59%  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Wolves + Más de 3.5 tiros a puerta de Wolves + Menos de 5.5 córners de Norwich + Menos de 11.5 faltas de Wolves → prob. 17%, cuota justa 5.75  
+🎯 No simulada (con cuota: Más de 3.5 tiros a puerta de Wolves + Menos de 5.5 córners de Norwich): cuota Unibet aprox. 2.16 (producto de piernas) · prob. 36% · ventaja -22%  
+
+## Norwich vs Wolves — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Menos de 6.5 córners de Norwich** @ **1.27** (Unibet) · prob 72% vs casas 72% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.26 - 1.45)  
+1 32% · X 29% · 2 39%  
+1X 61% · X2 68% · 12 71%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Norwich ➖➖➖➖➖ | Wolves ✅➖✅✅➖  
+• H2H: 20 desde 2005: 5V-7E-8D · 2.9 goles/partido · +2.5 en 55%  
+• Bajas: Norwich: 3 fuera, 5 duda (Ruairi McConville, Mohamed Toure, Gabriel Forsyth); Wolves: sin bajas  
+• Favorito de las casas: Wolves @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.1: total +10.5 46% · Norwich +5.5 41% · Wolves +4.5 54%  
+Tarjetas 1.9 - 1.8: total +4.5 32% · Norwich +2.5 29% · Wolves +2.5 28%  
+Faltas 11.9 - 11.1: total +22.5 52% · Norwich +11.5 52% · Wolves +11.5 43%  
+Tiros a puerta 4.3 - 4.2: total +8.5 48% · Norwich +4.5 43% · Wolves +3.5 59%  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Wolves + Más de 3.5 tiros a puerta de Wolves + Menos de 5.5 córners de Norwich + Menos de 11.5 faltas de Wolves → prob. 17%, cuota justa 5.75  
+🎯 No simulada (con cuota: Más de 3.5 tiros a puerta de Wolves + Menos de 5.5 córners de Norwich): cuota Unibet aprox. 2.16 (producto de piernas) · prob. 36% · ventaja -22%  
+
+## Norwich vs Wolves — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Más de 5.5 córners de Wolves** @ **2.60** (Unibet) · prob 38% vs casas 35% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.26 - 1.45)  
+1 32% · X 29% · 2 39%  
+1X 61% · X2 68% · 12 71%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Norwich ➖➖➖➖➖ | Wolves ✅➖✅✅➖  
+• H2H: 20 desde 2005: 5V-7E-8D · 2.9 goles/partido · +2.5 en 55%  
+• Bajas: Norwich: 3 fuera, 5 duda (Ruairi McConville, Mohamed Toure, Gabriel Forsyth); Wolves: sin bajas  
+• Favorito de las casas: Wolves @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.1: total +10.5 46% · Norwich +5.5 41% · Wolves +4.5 54%  
+Tarjetas 1.9 - 1.8: total +4.5 32% · Norwich +2.5 29% · Wolves +2.5 28%  
+Faltas 11.9 - 11.1: total +22.5 52% · Norwich +11.5 52% · Wolves +11.5 43%  
+Tiros a puerta 4.3 - 4.2: total +8.5 48% · Norwich +4.5 43% · Wolves +3.5 59%  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Wolves + Más de 3.5 tiros a puerta de Wolves + Menos de 5.5 córners de Norwich + Menos de 11.5 faltas de Wolves → prob. 17%, cuota justa 5.75  
+🎯 No simulada (con cuota: Más de 3.5 tiros a puerta de Wolves + Menos de 5.5 córners de Norwich): cuota Unibet aprox. 2.16 (producto de piernas) · prob. 36% · ventaja -22%  
+
+## Norwich vs Wolves — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Menos de 5.5 córners de Wolves** @ **1.42** (Unibet) · prob 62% vs casas 65% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.26 - 1.45)  
+1 32% · X 29% · 2 39%  
+1X 61% · X2 68% · 12 71%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Norwich ➖➖➖➖➖ | Wolves ✅➖✅✅➖  
+• H2H: 20 desde 2005: 5V-7E-8D · 2.9 goles/partido · +2.5 en 55%  
+• Bajas: Norwich: 3 fuera, 5 duda (Ruairi McConville, Mohamed Toure, Gabriel Forsyth); Wolves: sin bajas  
+• Favorito de las casas: Wolves @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.1: total +10.5 46% · Norwich +5.5 41% · Wolves +4.5 54%  
+Tarjetas 1.9 - 1.8: total +4.5 32% · Norwich +2.5 29% · Wolves +2.5 28%  
+Faltas 11.9 - 11.1: total +22.5 52% · Norwich +11.5 52% · Wolves +11.5 43%  
+Tiros a puerta 4.3 - 4.2: total +8.5 48% · Norwich +4.5 43% · Wolves +3.5 59%  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Wolves + Más de 3.5 tiros a puerta de Wolves + Menos de 5.5 córners de Norwich + Menos de 11.5 faltas de Wolves → prob. 17%, cuota justa 5.75  
+🎯 No simulada (con cuota: Más de 3.5 tiros a puerta de Wolves + Menos de 5.5 córners de Norwich): cuota Unibet aprox. 2.16 (producto de piernas) · prob. 36% · ventaja -22%  
+
+## Southampton vs Blackburn — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Más de 8.5 córners** @ **1.28** (Unibet) · prob 73% vs casas 71% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.01 - 0.80)  
+1 56% · X 25% · 2 19%  
+1X 81% · X2 44% · 12 75%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 48%  
+Marcadores: 2-0 12% · 1-0 12% · 1-1 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Southampton ➖✅❌➖❌ | Blackburn ✅✅❌➖❌  
+• H2H: 4 desde 2023: 2V-1E-1D · 2.5 goles/partido · +2.5 en 75%  
+• Bajas: Southampton: 1 fuera, 0 duda (Flynn Downes); Blackburn: 3 fuera, 6 duda (Hayden Carter, Balazs Toth, Lewis Miller)  
+• Favorito de las casas: Southampton @ 1.65  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 3.9: total +10.5 53% · Southampton +5.5 65% · Blackburn +4.5 35%  
+Tarjetas 1.7 - 2.5: total +4.5 40% · Southampton +2.5 24% · Blackburn +2.5 45%  
+Faltas 8.7 - 13.0: total +22.5 42% · Southampton +11.5 18% · Blackburn +11.5 64%  
+Tiros a puerta 5.6 - 3.0: total +8.5 48% · Southampton +4.5 63% · Blackburn +3.5 35%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Menos de 4.5 córners de Blackburn → prob. 42%, cuota justa 2.36 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Menos de 4.5 córners de Blackburn + Menos de 3.5 tiros a puerta de Blackburn → prob. 30%, cuota justa 3.38  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Blackburn + Menos de 3.5 tiros a puerta de Blackburn): cuota Unibet aprox. 2.53 (producto de piernas) · prob. 46% · ventaja +16% → 1 u en la banca de simulación  
+
+## Southampton vs Blackburn — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Menos de 13.5 córners** @ **1.24** (Unibet) · prob 75% vs casas 74% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.01 - 0.80)  
+1 56% · X 25% · 2 19%  
+1X 81% · X2 44% · 12 75%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 48%  
+Marcadores: 2-0 12% · 1-0 12% · 1-1 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Southampton ➖✅❌➖❌ | Blackburn ✅✅❌➖❌  
+• H2H: 4 desde 2023: 2V-1E-1D · 2.5 goles/partido · +2.5 en 75%  
+• Bajas: Southampton: 1 fuera, 0 duda (Flynn Downes); Blackburn: 3 fuera, 6 duda (Hayden Carter, Balazs Toth, Lewis Miller)  
+• Favorito de las casas: Southampton @ 1.65  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 3.9: total +10.5 53% · Southampton +5.5 65% · Blackburn +4.5 35%  
+Tarjetas 1.7 - 2.5: total +4.5 40% · Southampton +2.5 24% · Blackburn +2.5 45%  
+Faltas 8.7 - 13.0: total +22.5 42% · Southampton +11.5 18% · Blackburn +11.5 64%  
+Tiros a puerta 5.6 - 3.0: total +8.5 48% · Southampton +4.5 63% · Blackburn +3.5 35%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Menos de 4.5 córners de Blackburn → prob. 42%, cuota justa 2.36 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Menos de 4.5 córners de Blackburn + Menos de 3.5 tiros a puerta de Blackburn → prob. 30%, cuota justa 3.38  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Blackburn + Menos de 3.5 tiros a puerta de Blackburn): cuota Unibet aprox. 2.53 (producto de piernas) · prob. 46% · ventaja +16% → 1 u en la banca de simulación  
+
+## Southampton vs Blackburn — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Más de 2.5 córners de Blackburn** @ **1.29** (Unibet) · prob 70% vs casas 71% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.01 - 0.80)  
+1 56% · X 25% · 2 19%  
+1X 81% · X2 44% · 12 75%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 48%  
+Marcadores: 2-0 12% · 1-0 12% · 1-1 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Southampton ➖✅❌➖❌ | Blackburn ✅✅❌➖❌  
+• H2H: 4 desde 2023: 2V-1E-1D · 2.5 goles/partido · +2.5 en 75%  
+• Bajas: Southampton: 1 fuera, 0 duda (Flynn Downes); Blackburn: 3 fuera, 6 duda (Hayden Carter, Balazs Toth, Lewis Miller)  
+• Favorito de las casas: Southampton @ 1.65  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 3.9: total +10.5 53% · Southampton +5.5 65% · Blackburn +4.5 35%  
+Tarjetas 1.7 - 2.5: total +4.5 40% · Southampton +2.5 24% · Blackburn +2.5 45%  
+Faltas 8.7 - 13.0: total +22.5 42% · Southampton +11.5 18% · Blackburn +11.5 64%  
+Tiros a puerta 5.6 - 3.0: total +8.5 48% · Southampton +4.5 63% · Blackburn +3.5 35%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Menos de 4.5 córners de Blackburn → prob. 42%, cuota justa 2.36 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Menos de 4.5 córners de Blackburn + Menos de 3.5 tiros a puerta de Blackburn → prob. 30%, cuota justa 3.38  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Blackburn + Menos de 3.5 tiros a puerta de Blackburn): cuota Unibet aprox. 2.53 (producto de piernas) · prob. 46% · ventaja +16% → 1 u en la banca de simulación  
+
+## Southampton vs Blackburn — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Menos de 4.5 córners de Blackburn** @ **1.57** (Unibet) · prob 62% vs casas 58% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.01 - 0.80)  
+1 56% · X 25% · 2 19%  
+1X 81% · X2 44% · 12 75%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 48%  
+Marcadores: 2-0 12% · 1-0 12% · 1-1 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Southampton ➖✅❌➖❌ | Blackburn ✅✅❌➖❌  
+• H2H: 4 desde 2023: 2V-1E-1D · 2.5 goles/partido · +2.5 en 75%  
+• Bajas: Southampton: 1 fuera, 0 duda (Flynn Downes); Blackburn: 3 fuera, 6 duda (Hayden Carter, Balazs Toth, Lewis Miller)  
+• Favorito de las casas: Southampton @ 1.65  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 3.9: total +10.5 53% · Southampton +5.5 65% · Blackburn +4.5 35%  
+Tarjetas 1.7 - 2.5: total +4.5 40% · Southampton +2.5 24% · Blackburn +2.5 45%  
+Faltas 8.7 - 13.0: total +22.5 42% · Southampton +11.5 18% · Blackburn +11.5 64%  
+Tiros a puerta 5.6 - 3.0: total +8.5 48% · Southampton +4.5 63% · Blackburn +3.5 35%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Menos de 4.5 córners de Blackburn → prob. 42%, cuota justa 2.36 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Menos de 4.5 córners de Blackburn + Menos de 3.5 tiros a puerta de Blackburn → prob. 30%, cuota justa 3.38  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Blackburn + Menos de 3.5 tiros a puerta de Blackburn): cuota Unibet aprox. 2.53 (producto de piernas) · prob. 46% · ventaja +16% → 1 u en la banca de simulación  
+
+## Southampton vs Blackburn — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Más de 6.5 córners de Southampton** @ **1.90** (Unibet) · prob 50% vs casas 48% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.01 - 0.80)  
+1 56% · X 25% · 2 19%  
+1X 81% · X2 44% · 12 75%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 48%  
+Marcadores: 2-0 12% · 1-0 12% · 1-1 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Southampton ➖✅❌➖❌ | Blackburn ✅✅❌➖❌  
+• H2H: 4 desde 2023: 2V-1E-1D · 2.5 goles/partido · +2.5 en 75%  
+• Bajas: Southampton: 1 fuera, 0 duda (Flynn Downes); Blackburn: 3 fuera, 6 duda (Hayden Carter, Balazs Toth, Lewis Miller)  
+• Favorito de las casas: Southampton @ 1.65  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 3.9: total +10.5 53% · Southampton +5.5 65% · Blackburn +4.5 35%  
+Tarjetas 1.7 - 2.5: total +4.5 40% · Southampton +2.5 24% · Blackburn +2.5 45%  
+Faltas 8.7 - 13.0: total +22.5 42% · Southampton +11.5 18% · Blackburn +11.5 64%  
+Tiros a puerta 5.6 - 3.0: total +8.5 48% · Southampton +4.5 63% · Blackburn +3.5 35%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Menos de 4.5 córners de Blackburn → prob. 42%, cuota justa 2.36 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Menos de 4.5 córners de Blackburn + Menos de 3.5 tiros a puerta de Blackburn → prob. 30%, cuota justa 3.38  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Blackburn + Menos de 3.5 tiros a puerta de Blackburn): cuota Unibet aprox. 2.53 (producto de piernas) · prob. 46% · ventaja +16% → 1 u en la banca de simulación  
+
+## Southampton vs Blackburn — 19/12 · 16:00
+
+👀 candidata · 🏴 Championship · **Menos de 8.5 córners de Southampton** @ **1.30** (Unibet) · prob 70% vs casas 70% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.01 - 0.80)  
+1 56% · X 25% · 2 19%  
+1X 81% · X2 44% · 12 75%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 48%  
+Marcadores: 2-0 12% · 1-0 12% · 1-1 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Southampton ➖✅❌➖❌ | Blackburn ✅✅❌➖❌  
+• H2H: 4 desde 2023: 2V-1E-1D · 2.5 goles/partido · +2.5 en 75%  
+• Bajas: Southampton: 1 fuera, 0 duda (Flynn Downes); Blackburn: 3 fuera, 6 duda (Hayden Carter, Balazs Toth, Lewis Miller)  
+• Favorito de las casas: Southampton @ 1.65  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 3.9: total +10.5 53% · Southampton +5.5 65% · Blackburn +4.5 35%  
+Tarjetas 1.7 - 2.5: total +4.5 40% · Southampton +2.5 24% · Blackburn +2.5 45%  
+Faltas 8.7 - 13.0: total +22.5 42% · Southampton +11.5 18% · Blackburn +11.5 64%  
+Tiros a puerta 5.6 - 3.0: total +8.5 48% · Southampton +4.5 63% · Blackburn +3.5 35%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Menos de 4.5 córners de Blackburn → prob. 42%, cuota justa 2.36 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Southampton + Menos de 2.5 tarjetas de Southampton + Menos de 4.5 córners de Blackburn + Menos de 3.5 tiros a puerta de Blackburn → prob. 30%, cuota justa 3.38  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Blackburn + Menos de 3.5 tiros a puerta de Blackburn): cuota Unibet aprox. 2.53 (producto de piernas) · prob. 46% · ventaja +16% → 1 u en la banca de simulación  
+
+## Dundee United vs Kilmarnock — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Más de 7.5 córners de Dundee United** @ **2.65** (Unibet) · prob 37% vs casas 35% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.41 - 1.21)  
+1 43% · X 29% · 2 29%  
+1X 71% · X2 57% · 12 71%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Dundee United ✅❌❌✅❌ | Kilmarnock ❌✅❌✅✅  
+• H2H: 51 desde 2005: 17V-18E-16D · 2.9 goles/partido · +2.5 en 49%  
+• Bajas: Dundee United: 1 fuera, 2 duda (Neil Farrugia); Kilmarnock: 0 fuera, 1 duda  
+• Favorito de las casas: Dundee United @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 4.9: total +11.5 53% · Dundee United +6.5 52% · Kilmarnock +5.5 37%  
+Tarjetas 1.6 - 2.1: total +4.5 31% · Dundee United +2.5 21% · Kilmarnock +2.5 35%  
+Faltas 10.0 - 11.1: total +24.5 24% · Dundee United +12.5 22% · Kilmarnock +12.5 33%  
+Tiros a puerta 5.9 - 4.2: total +9.5 53% · Dundee United +5.5 52% · Kilmarnock +4.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Dundee United + Menos de 12.5 faltas de Dundee United + Menos de 5.5 córners de Kilmarnock → prob. 40%, cuota justa 2.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Dundee United + Menos de 12.5 faltas de Dundee United + Menos de 5.5 córners de Kilmarnock + Menos de 4.5 tiros a puerta de Kilmarnock → prob. 26%, cuota justa 3.82  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Kilmarnock + Menos de 4.5 tiros a puerta de Kilmarnock): cuota Unibet aprox. 2.41 (producto de piernas) · prob. 41% · ventaja -1%  
+
+## Dundee United vs Kilmarnock — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Menos de 7.5 córners de Dundee United** @ **1.40** (Unibet) · prob 63% vs casas 65% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.41 - 1.21)  
+1 43% · X 29% · 2 29%  
+1X 71% · X2 57% · 12 71%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Dundee United ✅❌❌✅❌ | Kilmarnock ❌✅❌✅✅  
+• H2H: 51 desde 2005: 17V-18E-16D · 2.9 goles/partido · +2.5 en 49%  
+• Bajas: Dundee United: 1 fuera, 2 duda (Neil Farrugia); Kilmarnock: 0 fuera, 1 duda  
+• Favorito de las casas: Dundee United @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 4.9: total +11.5 53% · Dundee United +6.5 52% · Kilmarnock +5.5 37%  
+Tarjetas 1.6 - 2.1: total +4.5 31% · Dundee United +2.5 21% · Kilmarnock +2.5 35%  
+Faltas 10.0 - 11.1: total +24.5 24% · Dundee United +12.5 22% · Kilmarnock +12.5 33%  
+Tiros a puerta 5.9 - 4.2: total +9.5 53% · Dundee United +5.5 52% · Kilmarnock +4.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Dundee United + Menos de 12.5 faltas de Dundee United + Menos de 5.5 córners de Kilmarnock → prob. 40%, cuota justa 2.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Dundee United + Menos de 12.5 faltas de Dundee United + Menos de 5.5 córners de Kilmarnock + Menos de 4.5 tiros a puerta de Kilmarnock → prob. 26%, cuota justa 3.82  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Kilmarnock + Menos de 4.5 tiros a puerta de Kilmarnock): cuota Unibet aprox. 2.41 (producto de piernas) · prob. 41% · ventaja -1%  
+
+## Dundee United vs Kilmarnock — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Más de 12.5 córners** @ **2.65** (Unibet) · prob 38% vs casas 35% · ventaja +2%
+
+- ❌ Valor: ventaja +2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.41 - 1.21)  
+1 43% · X 29% · 2 29%  
+1X 71% · X2 57% · 12 71%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Dundee United ✅❌❌✅❌ | Kilmarnock ❌✅❌✅✅  
+• H2H: 51 desde 2005: 17V-18E-16D · 2.9 goles/partido · +2.5 en 49%  
+• Bajas: Dundee United: 1 fuera, 2 duda (Neil Farrugia); Kilmarnock: 0 fuera, 1 duda  
+• Favorito de las casas: Dundee United @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 4.9: total +11.5 53% · Dundee United +6.5 52% · Kilmarnock +5.5 37%  
+Tarjetas 1.6 - 2.1: total +4.5 31% · Dundee United +2.5 21% · Kilmarnock +2.5 35%  
+Faltas 10.0 - 11.1: total +24.5 24% · Dundee United +12.5 22% · Kilmarnock +12.5 33%  
+Tiros a puerta 5.9 - 4.2: total +9.5 53% · Dundee United +5.5 52% · Kilmarnock +4.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Dundee United + Menos de 12.5 faltas de Dundee United + Menos de 5.5 córners de Kilmarnock → prob. 40%, cuota justa 2.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Dundee United + Menos de 12.5 faltas de Dundee United + Menos de 5.5 córners de Kilmarnock + Menos de 4.5 tiros a puerta de Kilmarnock → prob. 26%, cuota justa 3.82  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Kilmarnock + Menos de 4.5 tiros a puerta de Kilmarnock): cuota Unibet aprox. 2.41 (producto de piernas) · prob. 41% · ventaja -1%  
+
+## Dundee United vs Kilmarnock — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Menos de 13.5 córners** @ **1.26** (Unibet) · prob 70% vs casas 73% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.41 - 1.21)  
+1 43% · X 29% · 2 29%  
+1X 71% · X2 57% · 12 71%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Dundee United ✅❌❌✅❌ | Kilmarnock ❌✅❌✅✅  
+• H2H: 51 desde 2005: 17V-18E-16D · 2.9 goles/partido · +2.5 en 49%  
+• Bajas: Dundee United: 1 fuera, 2 duda (Neil Farrugia); Kilmarnock: 0 fuera, 1 duda  
+• Favorito de las casas: Dundee United @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 4.9: total +11.5 53% · Dundee United +6.5 52% · Kilmarnock +5.5 37%  
+Tarjetas 1.6 - 2.1: total +4.5 31% · Dundee United +2.5 21% · Kilmarnock +2.5 35%  
+Faltas 10.0 - 11.1: total +24.5 24% · Dundee United +12.5 22% · Kilmarnock +12.5 33%  
+Tiros a puerta 5.9 - 4.2: total +9.5 53% · Dundee United +5.5 52% · Kilmarnock +4.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Dundee United + Menos de 12.5 faltas de Dundee United + Menos de 5.5 córners de Kilmarnock → prob. 40%, cuota justa 2.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Dundee United + Menos de 12.5 faltas de Dundee United + Menos de 5.5 córners de Kilmarnock + Menos de 4.5 tiros a puerta de Kilmarnock → prob. 26%, cuota justa 3.82  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Kilmarnock + Menos de 4.5 tiros a puerta de Kilmarnock): cuota Unibet aprox. 2.41 (producto de piernas) · prob. 41% · ventaja -1%  
+
+## Dundee United vs Kilmarnock — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Más de 3.5 córners de Kilmarnock** @ **1.48** (Unibet) · prob 65% vs casas 62% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.41 - 1.21)  
+1 43% · X 29% · 2 29%  
+1X 71% · X2 57% · 12 71%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Dundee United ✅❌❌✅❌ | Kilmarnock ❌✅❌✅✅  
+• H2H: 51 desde 2005: 17V-18E-16D · 2.9 goles/partido · +2.5 en 49%  
+• Bajas: Dundee United: 1 fuera, 2 duda (Neil Farrugia); Kilmarnock: 0 fuera, 1 duda  
+• Favorito de las casas: Dundee United @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 4.9: total +11.5 53% · Dundee United +6.5 52% · Kilmarnock +5.5 37%  
+Tarjetas 1.6 - 2.1: total +4.5 31% · Dundee United +2.5 21% · Kilmarnock +2.5 35%  
+Faltas 10.0 - 11.1: total +24.5 24% · Dundee United +12.5 22% · Kilmarnock +12.5 33%  
+Tiros a puerta 5.9 - 4.2: total +9.5 53% · Dundee United +5.5 52% · Kilmarnock +4.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Dundee United + Menos de 12.5 faltas de Dundee United + Menos de 5.5 córners de Kilmarnock → prob. 40%, cuota justa 2.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Dundee United + Menos de 12.5 faltas de Dundee United + Menos de 5.5 córners de Kilmarnock + Menos de 4.5 tiros a puerta de Kilmarnock → prob. 26%, cuota justa 3.82  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Kilmarnock + Menos de 4.5 tiros a puerta de Kilmarnock): cuota Unibet aprox. 2.41 (producto de piernas) · prob. 41% · ventaja -1%  
+
+## Dundee United vs Kilmarnock — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Menos de 5.5 córners de Kilmarnock** @ **1.42** (Unibet) · prob 64% vs casas 65% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.41 - 1.21)  
+1 43% · X 29% · 2 29%  
+1X 71% · X2 57% · 12 71%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 1-0 10% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Dundee United ✅❌❌✅❌ | Kilmarnock ❌✅❌✅✅  
+• H2H: 51 desde 2005: 17V-18E-16D · 2.9 goles/partido · +2.5 en 49%  
+• Bajas: Dundee United: 1 fuera, 2 duda (Neil Farrugia); Kilmarnock: 0 fuera, 1 duda  
+• Favorito de las casas: Dundee United @ 1.95  
+📐 **Estadísticas esperadas**  
+Córners 7.0 - 4.9: total +11.5 53% · Dundee United +6.5 52% · Kilmarnock +5.5 37%  
+Tarjetas 1.6 - 2.1: total +4.5 31% · Dundee United +2.5 21% · Kilmarnock +2.5 35%  
+Faltas 10.0 - 11.1: total +24.5 24% · Dundee United +12.5 22% · Kilmarnock +12.5 33%  
+Tiros a puerta 5.9 - 4.2: total +9.5 53% · Dundee United +5.5 52% · Kilmarnock +4.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Dundee United + Menos de 12.5 faltas de Dundee United + Menos de 5.5 córners de Kilmarnock → prob. 40%, cuota justa 2.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Dundee United + Menos de 12.5 faltas de Dundee United + Menos de 5.5 córners de Kilmarnock + Menos de 4.5 tiros a puerta de Kilmarnock → prob. 26%, cuota justa 3.82  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Kilmarnock + Menos de 4.5 tiros a puerta de Kilmarnock): cuota Unibet aprox. 2.41 (producto de piernas) · prob. 41% · ventaja -1%  
+
+## Hibernian vs St Johnstone — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Más de 7.5 córners de Hibernian** @ **2.75** (Unibet) · prob 36% vs casas 33% · ventaja -0%
+
+- ❌ Valor: ventaja -0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.74 - 1.15)  
+1 56% · X 25% · 2 19%  
+1X 81% · X2 44% · 12 75%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Hibernian ❌✅❌✅❌ | St Johnstone ✅❌✅❌❌  
+• H2H: 43 desde 2009: 16V-12E-15D · 2.5 goles/partido · +2.5 en 47%  
+• Bajas: Hibernian: 0 fuera, 1 duda; St Johnstone: 0 fuera, 1 duda  
+• Favorito de las casas: Hibernian @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.9 - 4.5: total +11.5 47% · Hibernian +6.5 51% · St Johnstone +5.5 31%  
+Tarjetas 1.6 - 2.1: total +4.5 32% · Hibernian +2.5 21% · St Johnstone +2.5 36%  
+Faltas 11.2 - 10.9: total +24.5 31% · Hibernian +12.5 34% · St Johnstone +12.5 31%  
+Tiros a puerta 5.2 - 3.5: total +9.5 37% · Hibernian +5.5 41% · St Johnstone +4.5 28%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Hibernian + Menos de 4.5 tiros a puerta de St Johnstone + Menos de 12.5 faltas de St Johnstone → prob. 40%, cuota justa 2.53 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Hibernian + Menos de 4.5 tiros a puerta de St Johnstone + Menos de 12.5 faltas de St Johnstone + Menos de 5.5 córners de St Johnstone + Más de 2.5 goles → prob. 15%, cuota justa 6.85  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de St Johnstone + Menos de 5.5 córners de St Johnstone): cuota Unibet aprox. 1.83 (producto de piernas) · prob. 53% · ventaja -4%  
+
+## Hibernian vs St Johnstone — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Menos de 7.5 córners de Hibernian** @ **1.38** (Unibet) · prob 64% vs casas 67% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.74 - 1.15)  
+1 56% · X 25% · 2 19%  
+1X 81% · X2 44% · 12 75%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Hibernian ❌✅❌✅❌ | St Johnstone ✅❌✅❌❌  
+• H2H: 43 desde 2009: 16V-12E-15D · 2.5 goles/partido · +2.5 en 47%  
+• Bajas: Hibernian: 0 fuera, 1 duda; St Johnstone: 0 fuera, 1 duda  
+• Favorito de las casas: Hibernian @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.9 - 4.5: total +11.5 47% · Hibernian +6.5 51% · St Johnstone +5.5 31%  
+Tarjetas 1.6 - 2.1: total +4.5 32% · Hibernian +2.5 21% · St Johnstone +2.5 36%  
+Faltas 11.2 - 10.9: total +24.5 31% · Hibernian +12.5 34% · St Johnstone +12.5 31%  
+Tiros a puerta 5.2 - 3.5: total +9.5 37% · Hibernian +5.5 41% · St Johnstone +4.5 28%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Hibernian + Menos de 4.5 tiros a puerta de St Johnstone + Menos de 12.5 faltas de St Johnstone → prob. 40%, cuota justa 2.53 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Hibernian + Menos de 4.5 tiros a puerta de St Johnstone + Menos de 12.5 faltas de St Johnstone + Menos de 5.5 córners de St Johnstone + Más de 2.5 goles → prob. 15%, cuota justa 6.85  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de St Johnstone + Menos de 5.5 córners de St Johnstone): cuota Unibet aprox. 1.83 (producto de piernas) · prob. 53% · ventaja -4%  
+
+## Hibernian vs St Johnstone — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Más de 3.5 córners de St Johnstone** @ **1.48** (Unibet) · prob 62% vs casas 62% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.74 - 1.15)  
+1 56% · X 25% · 2 19%  
+1X 81% · X2 44% · 12 75%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Hibernian ❌✅❌✅❌ | St Johnstone ✅❌✅❌❌  
+• H2H: 43 desde 2009: 16V-12E-15D · 2.5 goles/partido · +2.5 en 47%  
+• Bajas: Hibernian: 0 fuera, 1 duda; St Johnstone: 0 fuera, 1 duda  
+• Favorito de las casas: Hibernian @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.9 - 4.5: total +11.5 47% · Hibernian +6.5 51% · St Johnstone +5.5 31%  
+Tarjetas 1.6 - 2.1: total +4.5 32% · Hibernian +2.5 21% · St Johnstone +2.5 36%  
+Faltas 11.2 - 10.9: total +24.5 31% · Hibernian +12.5 34% · St Johnstone +12.5 31%  
+Tiros a puerta 5.2 - 3.5: total +9.5 37% · Hibernian +5.5 41% · St Johnstone +4.5 28%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Hibernian + Menos de 4.5 tiros a puerta de St Johnstone + Menos de 12.5 faltas de St Johnstone → prob. 40%, cuota justa 2.53 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Hibernian + Menos de 4.5 tiros a puerta de St Johnstone + Menos de 12.5 faltas de St Johnstone + Menos de 5.5 córners de St Johnstone + Más de 2.5 goles → prob. 15%, cuota justa 6.85  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de St Johnstone + Menos de 5.5 córners de St Johnstone): cuota Unibet aprox. 1.83 (producto de piernas) · prob. 53% · ventaja -4%  
+
+## Hibernian vs St Johnstone — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Menos de 5.5 córners de St Johnstone** @ **1.41** (Unibet) · prob 67% vs casas 65% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.74 - 1.15)  
+1 56% · X 25% · 2 19%  
+1X 81% · X2 44% · 12 75%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Hibernian ❌✅❌✅❌ | St Johnstone ✅❌✅❌❌  
+• H2H: 43 desde 2009: 16V-12E-15D · 2.5 goles/partido · +2.5 en 47%  
+• Bajas: Hibernian: 0 fuera, 1 duda; St Johnstone: 0 fuera, 1 duda  
+• Favorito de las casas: Hibernian @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.9 - 4.5: total +11.5 47% · Hibernian +6.5 51% · St Johnstone +5.5 31%  
+Tarjetas 1.6 - 2.1: total +4.5 32% · Hibernian +2.5 21% · St Johnstone +2.5 36%  
+Faltas 11.2 - 10.9: total +24.5 31% · Hibernian +12.5 34% · St Johnstone +12.5 31%  
+Tiros a puerta 5.2 - 3.5: total +9.5 37% · Hibernian +5.5 41% · St Johnstone +4.5 28%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Hibernian + Menos de 4.5 tiros a puerta de St Johnstone + Menos de 12.5 faltas de St Johnstone → prob. 40%, cuota justa 2.53 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Hibernian + Menos de 4.5 tiros a puerta de St Johnstone + Menos de 12.5 faltas de St Johnstone + Menos de 5.5 córners de St Johnstone + Más de 2.5 goles → prob. 15%, cuota justa 6.85  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de St Johnstone + Menos de 5.5 córners de St Johnstone): cuota Unibet aprox. 1.83 (producto de piernas) · prob. 53% · ventaja -4%  
+
+## Hibernian vs St Johnstone — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Más de 10.5 córners** @ **1.77** (Unibet) · prob 55% vs casas 52% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.74 - 1.15)  
+1 56% · X 25% · 2 19%  
+1X 81% · X2 44% · 12 75%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Hibernian ❌✅❌✅❌ | St Johnstone ✅❌✅❌❌  
+• H2H: 43 desde 2009: 16V-12E-15D · 2.5 goles/partido · +2.5 en 47%  
+• Bajas: Hibernian: 0 fuera, 1 duda; St Johnstone: 0 fuera, 1 duda  
+• Favorito de las casas: Hibernian @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.9 - 4.5: total +11.5 47% · Hibernian +6.5 51% · St Johnstone +5.5 31%  
+Tarjetas 1.6 - 2.1: total +4.5 32% · Hibernian +2.5 21% · St Johnstone +2.5 36%  
+Faltas 11.2 - 10.9: total +24.5 31% · Hibernian +12.5 34% · St Johnstone +12.5 31%  
+Tiros a puerta 5.2 - 3.5: total +9.5 37% · Hibernian +5.5 41% · St Johnstone +4.5 28%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Hibernian + Menos de 4.5 tiros a puerta de St Johnstone + Menos de 12.5 faltas de St Johnstone → prob. 40%, cuota justa 2.53 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Hibernian + Menos de 4.5 tiros a puerta de St Johnstone + Menos de 12.5 faltas de St Johnstone + Menos de 5.5 córners de St Johnstone + Más de 2.5 goles → prob. 15%, cuota justa 6.85  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de St Johnstone + Menos de 5.5 córners de St Johnstone): cuota Unibet aprox. 1.83 (producto de piernas) · prob. 53% · ventaja -4%  
+
+## Hibernian vs St Johnstone — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Menos de 13.5 córners** @ **1.23** (Unibet) · prob 74% vs casas 74% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.74 - 1.15)  
+1 56% · X 25% · 2 19%  
+1X 81% · X2 44% · 12 75%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Hibernian ❌✅❌✅❌ | St Johnstone ✅❌✅❌❌  
+• H2H: 43 desde 2009: 16V-12E-15D · 2.5 goles/partido · +2.5 en 47%  
+• Bajas: Hibernian: 0 fuera, 1 duda; St Johnstone: 0 fuera, 1 duda  
+• Favorito de las casas: Hibernian @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 6.9 - 4.5: total +11.5 47% · Hibernian +6.5 51% · St Johnstone +5.5 31%  
+Tarjetas 1.6 - 2.1: total +4.5 32% · Hibernian +2.5 21% · St Johnstone +2.5 36%  
+Faltas 11.2 - 10.9: total +24.5 31% · Hibernian +12.5 34% · St Johnstone +12.5 31%  
+Tiros a puerta 5.2 - 3.5: total +9.5 37% · Hibernian +5.5 41% · St Johnstone +4.5 28%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Hibernian + Menos de 4.5 tiros a puerta de St Johnstone + Menos de 12.5 faltas de St Johnstone → prob. 40%, cuota justa 2.53 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Hibernian + Menos de 4.5 tiros a puerta de St Johnstone + Menos de 12.5 faltas de St Johnstone + Menos de 5.5 córners de St Johnstone + Más de 2.5 goles → prob. 15%, cuota justa 6.85  
+🎯 No simulada (con cuota: Menos de 4.5 tiros a puerta de St Johnstone + Menos de 5.5 córners de St Johnstone): cuota Unibet aprox. 1.83 (producto de piernas) · prob. 53% · ventaja -4%  
+
+## Motherwell vs Dundee — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Más de 3.5 córners de Dundee** @ **1.55** (Unibet) · prob 56% vs casas 59% · ventaja -13%
+
+- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.66 - 0.93)  
+1 54% · X 26% · 2 20%  
+1X 80% · X2 46% · 12 74%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 50%  
+Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Motherwell ❌✅➖❌❌ | Dundee ❌❌❌✅❌  
+• H2H: 35 desde 2012: 15V-8E-12D · 2.9 goles/partido · +2.5 en 57%  
+• Bajas: Motherwell: 2 fuera, 1 duda (Ibrahim Said, Stephen O'Donnell); Dundee: 2 fuera, 2 duda (Owen Bevan, Bradley Halliday)  
+• Favorito de las casas: Motherwell @ 1.82  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.9: total +11.5 30% · Motherwell +6.5 38% · Dundee +5.5 23%  
+Tarjetas 1.8 - 2.2: total +4.5 39% · Motherwell +2.5 28% · Dundee +2.5 39%  
+Faltas 12.4 - 11.0: total +24.5 40% · Motherwell +12.5 46% · Dundee +12.5 31%  
+Tiros a puerta 5.5 - 3.3: total +9.5 39% · Motherwell +5.5 46% · Dundee +4.5 25%  
+🧩 Crear apuesta: Menos de 5.5 córners de Dundee + Menos de 4.5 tiros a puerta de Dundee + Menos de 2.5 tarjetas de Motherwell → prob. 44%, cuota justa 2.29 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Dundee + Menos de 4.5 tiros a puerta de Dundee + Menos de 2.5 tarjetas de Motherwell + Menos de 12.5 faltas de Dundee → prob. 30%, cuota justa 3.34  
+🎯 Simulada (con cuota: Menos de 5.5 córners de Dundee + Menos de 4.5 tiros a puerta de Dundee): cuota Unibet aprox. 1.97 (producto de piernas) · prob. 60% · ventaja +18% → 1 u en la banca de simulación  
+
+## Motherwell vs Dundee — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Menos de 3.5 córners de Dundee** @ **2.25** (Unibet) · prob 44% vs casas 41% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.66 - 0.93)  
+1 54% · X 26% · 2 20%  
+1X 80% · X2 46% · 12 74%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 50%  
+Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Motherwell ❌✅➖❌❌ | Dundee ❌❌❌✅❌  
+• H2H: 35 desde 2012: 15V-8E-12D · 2.9 goles/partido · +2.5 en 57%  
+• Bajas: Motherwell: 2 fuera, 1 duda (Ibrahim Said, Stephen O'Donnell); Dundee: 2 fuera, 2 duda (Owen Bevan, Bradley Halliday)  
+• Favorito de las casas: Motherwell @ 1.82  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.9: total +11.5 30% · Motherwell +6.5 38% · Dundee +5.5 23%  
+Tarjetas 1.8 - 2.2: total +4.5 39% · Motherwell +2.5 28% · Dundee +2.5 39%  
+Faltas 12.4 - 11.0: total +24.5 40% · Motherwell +12.5 46% · Dundee +12.5 31%  
+Tiros a puerta 5.5 - 3.3: total +9.5 39% · Motherwell +5.5 46% · Dundee +4.5 25%  
+🧩 Crear apuesta: Menos de 5.5 córners de Dundee + Menos de 4.5 tiros a puerta de Dundee + Menos de 2.5 tarjetas de Motherwell → prob. 44%, cuota justa 2.29 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Dundee + Menos de 4.5 tiros a puerta de Dundee + Menos de 2.5 tarjetas de Motherwell + Menos de 12.5 faltas de Dundee → prob. 30%, cuota justa 3.34  
+🎯 Simulada (con cuota: Menos de 5.5 córners de Dundee + Menos de 4.5 tiros a puerta de Dundee): cuota Unibet aprox. 1.97 (producto de piernas) · prob. 60% · ventaja +18% → 1 u en la banca de simulación  
+
+## Motherwell vs Dundee — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Más de 8.5 córners** @ **1.40** (Unibet) · prob 65% vs casas 65% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.66 - 0.93)  
+1 54% · X 26% · 2 20%  
+1X 80% · X2 46% · 12 74%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 50%  
+Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Motherwell ❌✅➖❌❌ | Dundee ❌❌❌✅❌  
+• H2H: 35 desde 2012: 15V-8E-12D · 2.9 goles/partido · +2.5 en 57%  
+• Bajas: Motherwell: 2 fuera, 1 duda (Ibrahim Said, Stephen O'Donnell); Dundee: 2 fuera, 2 duda (Owen Bevan, Bradley Halliday)  
+• Favorito de las casas: Motherwell @ 1.82  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.9: total +11.5 30% · Motherwell +6.5 38% · Dundee +5.5 23%  
+Tarjetas 1.8 - 2.2: total +4.5 39% · Motherwell +2.5 28% · Dundee +2.5 39%  
+Faltas 12.4 - 11.0: total +24.5 40% · Motherwell +12.5 46% · Dundee +12.5 31%  
+Tiros a puerta 5.5 - 3.3: total +9.5 39% · Motherwell +5.5 46% · Dundee +4.5 25%  
+🧩 Crear apuesta: Menos de 5.5 córners de Dundee + Menos de 4.5 tiros a puerta de Dundee + Menos de 2.5 tarjetas de Motherwell → prob. 44%, cuota justa 2.29 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Dundee + Menos de 4.5 tiros a puerta de Dundee + Menos de 2.5 tarjetas de Motherwell + Menos de 12.5 faltas de Dundee → prob. 30%, cuota justa 3.34  
+🎯 Simulada (con cuota: Menos de 5.5 córners de Dundee + Menos de 4.5 tiros a puerta de Dundee): cuota Unibet aprox. 1.97 (producto de piernas) · prob. 60% · ventaja +18% → 1 u en la banca de simulación  
+
+## Motherwell vs Dundee — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Menos de 12.5 córners** @ **1.27** (Unibet) · prob 76% vs casas 72% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.66 - 0.93)  
+1 54% · X 26% · 2 20%  
+1X 80% · X2 46% · 12 74%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 50%  
+Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Motherwell ❌✅➖❌❌ | Dundee ❌❌❌✅❌  
+• H2H: 35 desde 2012: 15V-8E-12D · 2.9 goles/partido · +2.5 en 57%  
+• Bajas: Motherwell: 2 fuera, 1 duda (Ibrahim Said, Stephen O'Donnell); Dundee: 2 fuera, 2 duda (Owen Bevan, Bradley Halliday)  
+• Favorito de las casas: Motherwell @ 1.82  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.9: total +11.5 30% · Motherwell +6.5 38% · Dundee +5.5 23%  
+Tarjetas 1.8 - 2.2: total +4.5 39% · Motherwell +2.5 28% · Dundee +2.5 39%  
+Faltas 12.4 - 11.0: total +24.5 40% · Motherwell +12.5 46% · Dundee +12.5 31%  
+Tiros a puerta 5.5 - 3.3: total +9.5 39% · Motherwell +5.5 46% · Dundee +4.5 25%  
+🧩 Crear apuesta: Menos de 5.5 córners de Dundee + Menos de 4.5 tiros a puerta de Dundee + Menos de 2.5 tarjetas de Motherwell → prob. 44%, cuota justa 2.29 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Dundee + Menos de 4.5 tiros a puerta de Dundee + Menos de 2.5 tarjetas de Motherwell + Menos de 12.5 faltas de Dundee → prob. 30%, cuota justa 3.34  
+🎯 Simulada (con cuota: Menos de 5.5 córners de Dundee + Menos de 4.5 tiros a puerta de Dundee): cuota Unibet aprox. 1.97 (producto de piernas) · prob. 60% · ventaja +18% → 1 u en la banca de simulación  
+
+## Motherwell vs Dundee — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Más de 4.5 córners de Motherwell** @ **1.49** (Unibet) · prob 63% vs casas 62% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.66 - 0.93)  
+1 54% · X 26% · 2 20%  
+1X 80% · X2 46% · 12 74%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 50%  
+Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Motherwell ❌✅➖❌❌ | Dundee ❌❌❌✅❌  
+• H2H: 35 desde 2012: 15V-8E-12D · 2.9 goles/partido · +2.5 en 57%  
+• Bajas: Motherwell: 2 fuera, 1 duda (Ibrahim Said, Stephen O'Donnell); Dundee: 2 fuera, 2 duda (Owen Bevan, Bradley Halliday)  
+• Favorito de las casas: Motherwell @ 1.82  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.9: total +11.5 30% · Motherwell +6.5 38% · Dundee +5.5 23%  
+Tarjetas 1.8 - 2.2: total +4.5 39% · Motherwell +2.5 28% · Dundee +2.5 39%  
+Faltas 12.4 - 11.0: total +24.5 40% · Motherwell +12.5 46% · Dundee +12.5 31%  
+Tiros a puerta 5.5 - 3.3: total +9.5 39% · Motherwell +5.5 46% · Dundee +4.5 25%  
+🧩 Crear apuesta: Menos de 5.5 córners de Dundee + Menos de 4.5 tiros a puerta de Dundee + Menos de 2.5 tarjetas de Motherwell → prob. 44%, cuota justa 2.29 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Dundee + Menos de 4.5 tiros a puerta de Dundee + Menos de 2.5 tarjetas de Motherwell + Menos de 12.5 faltas de Dundee → prob. 30%, cuota justa 3.34  
+🎯 Simulada (con cuota: Menos de 5.5 córners de Dundee + Menos de 4.5 tiros a puerta de Dundee): cuota Unibet aprox. 1.97 (producto de piernas) · prob. 60% · ventaja +18% → 1 u en la banca de simulación  
+
+## Motherwell vs Dundee — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Menos de 7.5 córners de Motherwell** @ **1.28** (Unibet) · prob 72% vs casas 72% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.66 - 0.93)  
+1 54% · X 26% · 2 20%  
+1X 80% · X2 46% · 12 74%  
++1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 50%  
+Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Motherwell ❌✅➖❌❌ | Dundee ❌❌❌✅❌  
+• H2H: 35 desde 2012: 15V-8E-12D · 2.9 goles/partido · +2.5 en 57%  
+• Bajas: Motherwell: 2 fuera, 1 duda (Ibrahim Said, Stephen O'Donnell); Dundee: 2 fuera, 2 duda (Owen Bevan, Bradley Halliday)  
+• Favorito de las casas: Motherwell @ 1.82  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.9: total +11.5 30% · Motherwell +6.5 38% · Dundee +5.5 23%  
+Tarjetas 1.8 - 2.2: total +4.5 39% · Motherwell +2.5 28% · Dundee +2.5 39%  
+Faltas 12.4 - 11.0: total +24.5 40% · Motherwell +12.5 46% · Dundee +12.5 31%  
+Tiros a puerta 5.5 - 3.3: total +9.5 39% · Motherwell +5.5 46% · Dundee +4.5 25%  
+🧩 Crear apuesta: Menos de 5.5 córners de Dundee + Menos de 4.5 tiros a puerta de Dundee + Menos de 2.5 tarjetas de Motherwell → prob. 44%, cuota justa 2.29 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Dundee + Menos de 4.5 tiros a puerta de Dundee + Menos de 2.5 tarjetas de Motherwell + Menos de 12.5 faltas de Dundee → prob. 30%, cuota justa 3.34  
+🎯 Simulada (con cuota: Menos de 5.5 córners de Dundee + Menos de 4.5 tiros a puerta de Dundee): cuota Unibet aprox. 1.97 (producto de piernas) · prob. 60% · ventaja +18% → 1 u en la banca de simulación  
+
+## St Mirren vs Falkirk — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Más de 3.5 córners de Falkirk** @ **1.37** (Unibet) · prob 65% vs casas 67% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.06 - 1.22)  
+1 33% · X 30% · 2 36%  
+1X 64% · X2 67% · 12 70%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 47%  
+Marcadores: 1-1 14% · 0-1 12% · 0-0 11% · 1-0 10%  
+🔎 **Claves**  
+• Forma: St Mirren ❌❌✅❌✅ | Falkirk ✅❌➖❌➖  
+• H2H: 20 desde 2006: 10V-5E-5D · 2.5 goles/partido · +2.5 en 40%  
+• Bajas: St Mirren: 2 fuera, 0 duda (Keanu Baccus, Jonah Ayunga); Falkirk: 5 fuera, 0 duda (Scott Bain, Liam Henderson, Finley Barbrook)  
+• Favorito de las casas: St Mirren @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.7: total +11.5 34% · St Mirren +6.5 35% · Falkirk +5.5 33%  
+Tarjetas 2.0 - 2.3: total +4.5 41% · St Mirren +2.5 31% · Falkirk +2.5 40%  
+Faltas 12.3 - 13.7: total +24.5 59% · St Mirren +12.5 45% · Falkirk +12.5 60%  
+Tiros a puerta 4.8 - 3.9: total +9.5 38% · St Mirren +5.5 35% · Falkirk +4.5 36%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de St Mirren + Menos de 5.5 córners de Falkirk + Menos de 5.5 tiros a puerta de St Mirren → prob. 28%, cuota justa 3.63 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de St Mirren + Menos de 5.5 córners de Falkirk + Menos de 5.5 tiros a puerta de St Mirren + Menos de 2.5 goles + Más de 12.5 faltas de Falkirk → prob. 12%, cuota justa 8.46  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de St Mirren + Menos de 2.5 goles): cuota Unibet aprox. 3.00 (producto de piernas) · prob. 44% · ventaja +32% → 1 u en la banca de simulación  
+
+## St Mirren vs Falkirk — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Menos de 4.5 córners de Falkirk** @ **1.97** (Unibet) · prob 50% vs casas 47% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.06 - 1.22)  
+1 33% · X 30% · 2 36%  
+1X 64% · X2 67% · 12 70%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 47%  
+Marcadores: 1-1 14% · 0-1 12% · 0-0 11% · 1-0 10%  
+🔎 **Claves**  
+• Forma: St Mirren ❌❌✅❌✅ | Falkirk ✅❌➖❌➖  
+• H2H: 20 desde 2006: 10V-5E-5D · 2.5 goles/partido · +2.5 en 40%  
+• Bajas: St Mirren: 2 fuera, 0 duda (Keanu Baccus, Jonah Ayunga); Falkirk: 5 fuera, 0 duda (Scott Bain, Liam Henderson, Finley Barbrook)  
+• Favorito de las casas: St Mirren @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.7: total +11.5 34% · St Mirren +6.5 35% · Falkirk +5.5 33%  
+Tarjetas 2.0 - 2.3: total +4.5 41% · St Mirren +2.5 31% · Falkirk +2.5 40%  
+Faltas 12.3 - 13.7: total +24.5 59% · St Mirren +12.5 45% · Falkirk +12.5 60%  
+Tiros a puerta 4.8 - 3.9: total +9.5 38% · St Mirren +5.5 35% · Falkirk +4.5 36%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de St Mirren + Menos de 5.5 córners de Falkirk + Menos de 5.5 tiros a puerta de St Mirren → prob. 28%, cuota justa 3.63 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de St Mirren + Menos de 5.5 córners de Falkirk + Menos de 5.5 tiros a puerta de St Mirren + Menos de 2.5 goles + Más de 12.5 faltas de Falkirk → prob. 12%, cuota justa 8.46  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de St Mirren + Menos de 2.5 goles): cuota Unibet aprox. 3.00 (producto de piernas) · prob. 44% · ventaja +32% → 1 u en la banca de simulación  
+
+## St Mirren vs Falkirk — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Más de 8.5 córners** @ **1.35** (Unibet) · prob 68% vs casas 68% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.06 - 1.22)  
+1 33% · X 30% · 2 36%  
+1X 64% · X2 67% · 12 70%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 47%  
+Marcadores: 1-1 14% · 0-1 12% · 0-0 11% · 1-0 10%  
+🔎 **Claves**  
+• Forma: St Mirren ❌❌✅❌✅ | Falkirk ✅❌➖❌➖  
+• H2H: 20 desde 2006: 10V-5E-5D · 2.5 goles/partido · +2.5 en 40%  
+• Bajas: St Mirren: 2 fuera, 0 duda (Keanu Baccus, Jonah Ayunga); Falkirk: 5 fuera, 0 duda (Scott Bain, Liam Henderson, Finley Barbrook)  
+• Favorito de las casas: St Mirren @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.7: total +11.5 34% · St Mirren +6.5 35% · Falkirk +5.5 33%  
+Tarjetas 2.0 - 2.3: total +4.5 41% · St Mirren +2.5 31% · Falkirk +2.5 40%  
+Faltas 12.3 - 13.7: total +24.5 59% · St Mirren +12.5 45% · Falkirk +12.5 60%  
+Tiros a puerta 4.8 - 3.9: total +9.5 38% · St Mirren +5.5 35% · Falkirk +4.5 36%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de St Mirren + Menos de 5.5 córners de Falkirk + Menos de 5.5 tiros a puerta de St Mirren → prob. 28%, cuota justa 3.63 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de St Mirren + Menos de 5.5 córners de Falkirk + Menos de 5.5 tiros a puerta de St Mirren + Menos de 2.5 goles + Más de 12.5 faltas de Falkirk → prob. 12%, cuota justa 8.46  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de St Mirren + Menos de 2.5 goles): cuota Unibet aprox. 3.00 (producto de piernas) · prob. 44% · ventaja +32% → 1 u en la banca de simulación  
+
+## St Mirren vs Falkirk — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Menos de 11.5 córners** @ **1.49** (Unibet) · prob 64% vs casas 62% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.06 - 1.22)  
+1 33% · X 30% · 2 36%  
+1X 64% · X2 67% · 12 70%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 47%  
+Marcadores: 1-1 14% · 0-1 12% · 0-0 11% · 1-0 10%  
+🔎 **Claves**  
+• Forma: St Mirren ❌❌✅❌✅ | Falkirk ✅❌➖❌➖  
+• H2H: 20 desde 2006: 10V-5E-5D · 2.5 goles/partido · +2.5 en 40%  
+• Bajas: St Mirren: 2 fuera, 0 duda (Keanu Baccus, Jonah Ayunga); Falkirk: 5 fuera, 0 duda (Scott Bain, Liam Henderson, Finley Barbrook)  
+• Favorito de las casas: St Mirren @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.7: total +11.5 34% · St Mirren +6.5 35% · Falkirk +5.5 33%  
+Tarjetas 2.0 - 2.3: total +4.5 41% · St Mirren +2.5 31% · Falkirk +2.5 40%  
+Faltas 12.3 - 13.7: total +24.5 59% · St Mirren +12.5 45% · Falkirk +12.5 60%  
+Tiros a puerta 4.8 - 3.9: total +9.5 38% · St Mirren +5.5 35% · Falkirk +4.5 36%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de St Mirren + Menos de 5.5 córners de Falkirk + Menos de 5.5 tiros a puerta de St Mirren → prob. 28%, cuota justa 3.63 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de St Mirren + Menos de 5.5 córners de Falkirk + Menos de 5.5 tiros a puerta de St Mirren + Menos de 2.5 goles + Más de 12.5 faltas de Falkirk → prob. 12%, cuota justa 8.46  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de St Mirren + Menos de 2.5 goles): cuota Unibet aprox. 3.00 (producto de piernas) · prob. 44% · ventaja +32% → 1 u en la banca de simulación  
+
+## St Mirren vs Falkirk — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Más de 4.5 córners de St Mirren** @ **1.60** (Unibet) · prob 59% vs casas 57% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.06 - 1.22)  
+1 33% · X 30% · 2 36%  
+1X 64% · X2 67% · 12 70%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 47%  
+Marcadores: 1-1 14% · 0-1 12% · 0-0 11% · 1-0 10%  
+🔎 **Claves**  
+• Forma: St Mirren ❌❌✅❌✅ | Falkirk ✅❌➖❌➖  
+• H2H: 20 desde 2006: 10V-5E-5D · 2.5 goles/partido · +2.5 en 40%  
+• Bajas: St Mirren: 2 fuera, 0 duda (Keanu Baccus, Jonah Ayunga); Falkirk: 5 fuera, 0 duda (Scott Bain, Liam Henderson, Finley Barbrook)  
+• Favorito de las casas: St Mirren @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.7: total +11.5 34% · St Mirren +6.5 35% · Falkirk +5.5 33%  
+Tarjetas 2.0 - 2.3: total +4.5 41% · St Mirren +2.5 31% · Falkirk +2.5 40%  
+Faltas 12.3 - 13.7: total +24.5 59% · St Mirren +12.5 45% · Falkirk +12.5 60%  
+Tiros a puerta 4.8 - 3.9: total +9.5 38% · St Mirren +5.5 35% · Falkirk +4.5 36%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de St Mirren + Menos de 5.5 córners de Falkirk + Menos de 5.5 tiros a puerta de St Mirren → prob. 28%, cuota justa 3.63 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de St Mirren + Menos de 5.5 córners de Falkirk + Menos de 5.5 tiros a puerta de St Mirren + Menos de 2.5 goles + Más de 12.5 faltas de Falkirk → prob. 12%, cuota justa 8.46  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de St Mirren + Menos de 2.5 goles): cuota Unibet aprox. 3.00 (producto de piernas) · prob. 44% · ventaja +32% → 1 u en la banca de simulación  
+
+## St Mirren vs Falkirk — 19/12 · 16:00
+
+👀 candidata · 🏴 Premiership escocesa · **Menos de 6.5 córners de St Mirren** @ **1.37** (Unibet) · prob 66% vs casas 67% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.06 - 1.22)  
+1 33% · X 30% · 2 36%  
+1X 64% · X2 67% · 12 70%  
++1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 47%  
+Marcadores: 1-1 14% · 0-1 12% · 0-0 11% · 1-0 10%  
+🔎 **Claves**  
+• Forma: St Mirren ❌❌✅❌✅ | Falkirk ✅❌➖❌➖  
+• H2H: 20 desde 2006: 10V-5E-5D · 2.5 goles/partido · +2.5 en 40%  
+• Bajas: St Mirren: 2 fuera, 0 duda (Keanu Baccus, Jonah Ayunga); Falkirk: 5 fuera, 0 duda (Scott Bain, Liam Henderson, Finley Barbrook)  
+• Favorito de las casas: St Mirren @ 2.20  
+📐 **Estadísticas esperadas**  
+Córners 5.7 - 4.7: total +11.5 34% · St Mirren +6.5 35% · Falkirk +5.5 33%  
+Tarjetas 2.0 - 2.3: total +4.5 41% · St Mirren +2.5 31% · Falkirk +2.5 40%  
+Faltas 12.3 - 13.7: total +24.5 59% · St Mirren +12.5 45% · Falkirk +12.5 60%  
+Tiros a puerta 4.8 - 3.9: total +9.5 38% · St Mirren +5.5 35% · Falkirk +4.5 36%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de St Mirren + Menos de 5.5 córners de Falkirk + Menos de 5.5 tiros a puerta de St Mirren → prob. 28%, cuota justa 3.63 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de St Mirren + Menos de 5.5 córners de Falkirk + Menos de 5.5 tiros a puerta de St Mirren + Menos de 2.5 goles + Más de 12.5 faltas de Falkirk → prob. 12%, cuota justa 8.46  
+🎯 Simulada (con cuota: Menos de 5.5 tiros a puerta de St Mirren + Menos de 2.5 goles): cuota Unibet aprox. 3.00 (producto de piernas) · prob. 44% · ventaja +32% → 1 u en la banca de simulación  
 
 ## Valencia vs Espanol — 19/12 · 16:15
 
