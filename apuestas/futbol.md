@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 18/12/2026 16:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 18/12/2026 17:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Amedspor vs Goztep — 18/12 · 18:00
 
@@ -8522,6 +8522,156 @@ Tiros a puerta 3.6 - 5.9: total +10.5 36% · Excelsior +5.5 16% · AZ Alkmaar +5
 
 - ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.62 - 0.85)  
+1 83% · X 12% · 2 5%  
+1X 95% · X2 17% · 12 88%  
++1.5 86% · +2.5 67% · +3.5 46% · Ambos marcan 53%  
+Marcadores: 2-0 11% · 3-0 9% · 2-1 9% · 3-1 8%  
+🔎 **Claves**  
+• Forma: Galatasaray ✅✅➖✅✅ | Alanyaspor ❌❌❌➖❌  
+• H2H: 20 desde 2016: 14V-3E-3D · 3.2 goles/partido · +2.5 en 60%  
+• Bajas: Galatasaray: 1 fuera, 1 duda (Davinson Sanchez); Alanyaspor: 4 fuera, 0 duda (Nuno Lima, Nuno Lima, Meschack Elia)  
+• Favorito de las casas: Galatasaray @ 1.21  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 2.8: total +9.5 53% · Galatasaray +5.5 65% · Alanyaspor +4.5 18%  
+Tarjetas 1.9 - 2.7: total +4.5 48% · Galatasaray +2.5 31% · Alanyaspor +2.5 50%  
+Faltas 13.3 - 11.7: total +26.5 38% · Galatasaray +13.5 46% · Alanyaspor +13.5 30%  
+Tiros a puerta 7.8 - 2.8: total +9.5 60% · Galatasaray +5.5 75% · Alanyaspor +4.5 16%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor → prob. 49%, cuota justa 2.04 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 23%, cuota justa 4.37  
+
+## Galatasaray vs Alanyaspor — 19/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 8.5 córners** @ **1.48** (Unibet) · prob 63% vs casas 62% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.62 - 0.85)  
+1 83% · X 12% · 2 5%  
+1X 95% · X2 17% · 12 88%  
++1.5 86% · +2.5 67% · +3.5 46% · Ambos marcan 53%  
+Marcadores: 2-0 11% · 3-0 9% · 2-1 9% · 3-1 8%  
+🔎 **Claves**  
+• Forma: Galatasaray ✅✅➖✅✅ | Alanyaspor ❌❌❌➖❌  
+• H2H: 20 desde 2016: 14V-3E-3D · 3.2 goles/partido · +2.5 en 60%  
+• Bajas: Galatasaray: 1 fuera, 1 duda (Davinson Sanchez); Alanyaspor: 4 fuera, 0 duda (Nuno Lima, Nuno Lima, Meschack Elia)  
+• Favorito de las casas: Galatasaray @ 1.21  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 2.8: total +9.5 53% · Galatasaray +5.5 65% · Alanyaspor +4.5 18%  
+Tarjetas 1.9 - 2.7: total +4.5 48% · Galatasaray +2.5 31% · Alanyaspor +2.5 50%  
+Faltas 13.3 - 11.7: total +26.5 38% · Galatasaray +13.5 46% · Alanyaspor +13.5 30%  
+Tiros a puerta 7.8 - 2.8: total +9.5 60% · Galatasaray +5.5 75% · Alanyaspor +4.5 16%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor → prob. 49%, cuota justa 2.04 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 23%, cuota justa 4.37  
+
+## Galatasaray vs Alanyaspor — 19/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 11.5 córners** @ **1.36** (Unibet) · prob 68% vs casas 67% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.62 - 0.85)  
+1 83% · X 12% · 2 5%  
+1X 95% · X2 17% · 12 88%  
++1.5 86% · +2.5 67% · +3.5 46% · Ambos marcan 53%  
+Marcadores: 2-0 11% · 3-0 9% · 2-1 9% · 3-1 8%  
+🔎 **Claves**  
+• Forma: Galatasaray ✅✅➖✅✅ | Alanyaspor ❌❌❌➖❌  
+• H2H: 20 desde 2016: 14V-3E-3D · 3.2 goles/partido · +2.5 en 60%  
+• Bajas: Galatasaray: 1 fuera, 1 duda (Davinson Sanchez); Alanyaspor: 4 fuera, 0 duda (Nuno Lima, Nuno Lima, Meschack Elia)  
+• Favorito de las casas: Galatasaray @ 1.21  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 2.8: total +9.5 53% · Galatasaray +5.5 65% · Alanyaspor +4.5 18%  
+Tarjetas 1.9 - 2.7: total +4.5 48% · Galatasaray +2.5 31% · Alanyaspor +2.5 50%  
+Faltas 13.3 - 11.7: total +26.5 38% · Galatasaray +13.5 46% · Alanyaspor +13.5 30%  
+Tiros a puerta 7.8 - 2.8: total +9.5 60% · Galatasaray +5.5 75% · Alanyaspor +4.5 16%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor → prob. 49%, cuota justa 2.04 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 23%, cuota justa 4.37  
+
+## Galatasaray vs Alanyaspor — 19/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 2.5 córners de Alanyaspor** @ **1.68** (Unibet) · prob 53% vs casas 54% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.62 - 0.85)  
+1 83% · X 12% · 2 5%  
+1X 95% · X2 17% · 12 88%  
++1.5 86% · +2.5 67% · +3.5 46% · Ambos marcan 53%  
+Marcadores: 2-0 11% · 3-0 9% · 2-1 9% · 3-1 8%  
+🔎 **Claves**  
+• Forma: Galatasaray ✅✅➖✅✅ | Alanyaspor ❌❌❌➖❌  
+• H2H: 20 desde 2016: 14V-3E-3D · 3.2 goles/partido · +2.5 en 60%  
+• Bajas: Galatasaray: 1 fuera, 1 duda (Davinson Sanchez); Alanyaspor: 4 fuera, 0 duda (Nuno Lima, Nuno Lima, Meschack Elia)  
+• Favorito de las casas: Galatasaray @ 1.21  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 2.8: total +9.5 53% · Galatasaray +5.5 65% · Alanyaspor +4.5 18%  
+Tarjetas 1.9 - 2.7: total +4.5 48% · Galatasaray +2.5 31% · Alanyaspor +2.5 50%  
+Faltas 13.3 - 11.7: total +26.5 38% · Galatasaray +13.5 46% · Alanyaspor +13.5 30%  
+Tiros a puerta 7.8 - 2.8: total +9.5 60% · Galatasaray +5.5 75% · Alanyaspor +4.5 16%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor → prob. 49%, cuota justa 2.04 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 23%, cuota justa 4.37  
+
+## Galatasaray vs Alanyaspor — 19/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 3.5 córners de Alanyaspor** @ **1.46** (Unibet) · prob 66% vs casas 63% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.62 - 0.85)  
+1 83% · X 12% · 2 5%  
+1X 95% · X2 17% · 12 88%  
++1.5 86% · +2.5 67% · +3.5 46% · Ambos marcan 53%  
+Marcadores: 2-0 11% · 3-0 9% · 2-1 9% · 3-1 8%  
+🔎 **Claves**  
+• Forma: Galatasaray ✅✅➖✅✅ | Alanyaspor ❌❌❌➖❌  
+• H2H: 20 desde 2016: 14V-3E-3D · 3.2 goles/partido · +2.5 en 60%  
+• Bajas: Galatasaray: 1 fuera, 1 duda (Davinson Sanchez); Alanyaspor: 4 fuera, 0 duda (Nuno Lima, Nuno Lima, Meschack Elia)  
+• Favorito de las casas: Galatasaray @ 1.21  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 2.8: total +9.5 53% · Galatasaray +5.5 65% · Alanyaspor +4.5 18%  
+Tarjetas 1.9 - 2.7: total +4.5 48% · Galatasaray +2.5 31% · Alanyaspor +2.5 50%  
+Faltas 13.3 - 11.7: total +26.5 38% · Galatasaray +13.5 46% · Alanyaspor +13.5 30%  
+Tiros a puerta 7.8 - 2.8: total +9.5 60% · Galatasaray +5.5 75% · Alanyaspor +4.5 16%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor → prob. 49%, cuota justa 2.04 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 23%, cuota justa 4.37  
+
+## Galatasaray vs Alanyaspor — 19/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 6.5 córners de Galatasaray** @ **1.83** (Unibet) · prob 52% vs casas 50% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.62 - 0.85)  
+1 83% · X 12% · 2 5%  
+1X 95% · X2 17% · 12 88%  
++1.5 86% · +2.5 67% · +3.5 46% · Ambos marcan 53%  
+Marcadores: 2-0 11% · 3-0 9% · 2-1 9% · 3-1 8%  
+🔎 **Claves**  
+• Forma: Galatasaray ✅✅➖✅✅ | Alanyaspor ❌❌❌➖❌  
+• H2H: 20 desde 2016: 14V-3E-3D · 3.2 goles/partido · +2.5 en 60%  
+• Bajas: Galatasaray: 1 fuera, 1 duda (Davinson Sanchez); Alanyaspor: 4 fuera, 0 duda (Nuno Lima, Nuno Lima, Meschack Elia)  
+• Favorito de las casas: Galatasaray @ 1.21  
+📐 **Estadísticas esperadas**  
+Córners 7.1 - 2.8: total +9.5 53% · Galatasaray +5.5 65% · Alanyaspor +4.5 18%  
+Tarjetas 1.9 - 2.7: total +4.5 48% · Galatasaray +2.5 31% · Alanyaspor +2.5 50%  
+Faltas 13.3 - 11.7: total +26.5 38% · Galatasaray +13.5 46% · Alanyaspor +13.5 30%  
+Tiros a puerta 7.8 - 2.8: total +9.5 60% · Galatasaray +5.5 75% · Alanyaspor +4.5 16%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor → prob. 49%, cuota justa 2.04 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 23%, cuota justa 4.37  
+
+## Galatasaray vs Alanyaspor — 19/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 8.5 córners de Galatasaray** @ **1.32** (Unibet) · prob 69% vs casas 70% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 2.62 - 0.85)  
 1 83% · X 12% · 2 5%  

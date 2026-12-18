@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 18/12/2026 16:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Florida Atlantic Owls vs UConn Huskies — 18/12 · 17:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 65.5 puntos** @ **1.93** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **64.9** puntos · línea 65.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Florida Atlantic Owls ✅✅❌✅❌ | UConn Huskies ❌❌✅✅❌  
-• H2H: 2 desde 2024: 0-2  
-• Bajas: Florida Atlantic Owls: sin bajas; UConn Huskies: sin bajas  
-
-## Florida Atlantic Owls vs UConn Huskies — 18/12 · 17:00
-
-👀 candidata · 🏈 NCAA Football · **Florida Atlantic Owls +3** @ **1.85** (DraftKings) · prob 52% vs casas 52% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Florida Atlantic Owls cubre +3 con prob. 52% (casas 52%)  
-🔎 **Claves**  
-• Forma: Florida Atlantic Owls ✅✅❌✅❌ | UConn Huskies ❌❌✅✅❌  
-• H2H: 2 desde 2024: 0-2  
-• Bajas: Florida Atlantic Owls: sin bajas; UConn Huskies: sin bajas  
-
-## Florida Atlantic Owls vs UConn Huskies — 18/12 · 17:00
-
-👀 candidata · 🏈 NCAA Football · **Gana Florida Atlantic Owls** @ **2.24** (DraftKings) · prob 43% vs casas 43% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Florida Atlantic Owls 44% · Gana UConn Huskies 56%  
-Casas: Florida Atlantic Owls 43% · UConn Huskies 57%  
-Hándicap CONN -3 · Total puntos 65.5  
-🔎 **Claves**  
-• Forma: Florida Atlantic Owls ✅✅❌✅❌ | UConn Huskies ❌❌✅✅❌  
-• H2H: 2 desde 2024: 0-2  
-• Bajas: Florida Atlantic Owls: sin bajas; UConn Huskies: sin bajas  
-• Favorito de las casas: UConn Huskies @ 1.68  
+Actualizado 18/12/2026 17:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Alabama Crimson Tide vs Cincinnati Bearcats — 18/12 · 20:30
 
