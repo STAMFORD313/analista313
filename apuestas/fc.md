@@ -1,62 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 18/12/2026 09:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Legion vs Kril — 18/12 · 09:48
-
-👀 candidata · 🎮⚽ FC 27 · Volta World Cup B · **Gana Kril** @ **1.30** (cuota justa (sin casa)) · prob 77% vs casas 77% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 107.910 partidos)  
-Goles esperados: Legion 2.25 · Kril 4.51  
-Ganador: Legion 12% · empate 12% · Kril 77%  
-Total: más de 6.5 goles 51% · menos 49%  
-Hándicap Kril: −1.5 61% · −2.5 45%  
-🔎 **Claves**  
-• Forma: Legion ➖✅➖❌✅ | Kril ➖✅✅✅❌  
-• Partidos: Legion 2035 | Kril 1864  
-• Liga: Volta World Cup B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## Uncle vs Wboy — 18/12 · 09:55
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Wboy** @ **3.25** (Unibet) · prob 38% vs casas 27% · ventaja +23%
-
-- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 107.987 partidos)  
-Goles esperados: Uncle 3.11 · Wboy 3.05  
-Ganador: Uncle 43% · empate 19% · Wboy 38%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap Uncle: −1.5 28% · −2.5 16%  
-🔎 **Claves**  
-• Forma: Uncle ✅✅❌❌➖ | Wboy ❌✅❌✅✅  
-• Partidos: Uncle 1164 | Wboy 1649  
-• Liga: Serie A  
-• Unibet: 1 1.71 · X 3.95 · 2 3.25 (sin margen 51%/22%/27%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.25 (+23%) · Paf España 3.25 (+23%)  
-
-## Maslja vs borees — 18/12 · 10:04
-
-👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana borees** @ **2.45** (Unibet) · prob 47% vs casas 35% · ventaja +15%
-
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 107.987 partidos)  
-Goles esperados: Maslja 3.15 · borees 3.57  
-Ganador: Maslja 35% · empate 18% · borees 47%  
-Total: más de 6.5 goles 51% · menos 49%  
-Hándicap borees: −1.5 33% · −2.5 21%  
-🔎 **Claves**  
-• Forma: Maslja ✅✅❌❌❌ | borees ❌✅✅✅✅  
-• Partidos: Maslja 1424 | borees 1484  
-• Liga: Ligue 1  
-• Unibet: 1 2.02 · X 4.00 · 2 2.45 (sin margen 43%/22%/35%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.45 (+15%) · Paf España 2.45 (+15%)  
+Actualizado 18/12/2026 10:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Wboy vs Bomb1to — 18/12 · 10:19
 
@@ -76,4 +20,61 @@ Hándicap Bomb1to: −1.5 31% · −2.5 20%
 • Liga: Serie A  
 • Unibet: 1 3.20 · X 4.00 · 2 1.71 (sin margen 27%/22%/51%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 3.20 (+18%) · Paf España 3.20 (+18%)  
+
+## Int1liGenT vs Paka — 18/12 · 10:28
+
+👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Paka** @ **2.70** (Unibet) · prob 43% vs casas 32% · ventaja +15%
+
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 108.017 partidos)  
+Goles esperados: Int1liGenT 3.10 · Paka 3.05  
+Ganador: Int1liGenT 39% · empate 19% · Paka 43%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap Int1liGenT: −1.5 28% · −2.5 16%  
+🔎 **Claves**  
+• Forma: Int1liGenT ❌❌❌❌❌ | Paka ❌✅✅❌❌  
+• Partidos: Int1liGenT 668 | Paka 1522  
+• Liga: Ligue 1  
+• Unibet: 1 1.79 · X 4.75 · 2 2.70 (sin margen 49%/18%/33%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.70 (+15%) · Paf España 2.70 (+15%)  
+
+## mko1919 vs Wboy — 18/12 · 10:31
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Wboy** @ **1.87** (Unibet) · prob 59% vs casas 46% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 108.017 partidos)  
+Goles esperados: mko1919 2.74 · Wboy 3.71  
+Ganador: mko1919 24% · empate 17% · Wboy 59%  
+Total: más de 6.5 goles 47% · menos 53%  
+Hándicap Wboy: −1.5 41% · −2.5 27%  
+🔎 **Claves**  
+• Forma: mko1919 ❌❌➖❌❌ | Wboy ✅✅✅✅➖  
+• Partidos: mko1919 1772 | Wboy 1652  
+• Liga: Serie A  
+• Unibet: 1 2.55 · X 4.50 · 2 1.87 (sin margen 34%/19%/47%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.87 (+10%) · Paf España 1.87 (+10%)  
+
+## Bomb1to vs mko1919 — 18/12 · 10:43
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Bomb1to** @ **2.06** (Unibet) · prob 61% vs casas 42% · ventaja +26%
+
+- ✅ Valor: ventaja +26% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 108.017 partidos)  
+Goles esperados: Bomb1to 3.52 · mko1919 2.51  
+Ganador: Bomb1to 61% · empate 17% · mko1919 22%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap Bomb1to: −1.5 41% · −2.5 26%  
+🔎 **Claves**  
+• Forma: Bomb1to ❌✅❌✅✅ | mko1919 ❌❌➖❌❌  
+• Partidos: Bomb1to 1939 | mko1919 1772  
+• Liga: Serie A  
+• Unibet: 1 2.06 · X 3.10 · 2 2.90 (sin margen 42%/28%/30%) · ventaja +26%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.06 (+26%) · Paf España 2.06 (+26%)  
 
