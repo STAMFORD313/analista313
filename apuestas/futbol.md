@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 18/12/2026 21:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 18/12/2026 21:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Vancouver Whitecaps vs New England Revolution — 19/12 · 03:00
 
@@ -10703,6 +10703,156 @@ Tiros a puerta 5.6 - 4.0: total +8.5 61% · Almeria +5.5 47% · Valladolid +4.5 
 
 - ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.43 - 1.10)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Arouca ✅❌➖❌➖ | Casa Pia ❌➖➖➖❌  
+• H2H: 8 desde 2022: 1V-2E-5D · 1.9 goles/partido · +2.5 en 25%  
+• Bajas: Arouca: 2 fuera, 2 duda (Jose Fontan, Miguel Puche); Casa Pia: 0 fuera, 2 duda  
+• Favorito de las casas: Arouca @ 1.87  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.0: total +9.5 51% · Arouca +5.5 49% · Casa Pia +4.5 38%  
+Tarjetas 2.6 - 2.7: total +5.5 44% · Arouca +2.5 49% · Casa Pia +2.5 51%  
+Faltas 13.1 - 12.4: total +26.5 41% · Arouca +13.5 44% · Casa Pia +13.5 36%  
+Tiros a puerta 5.0 - 3.2: total +8.5 43% · Arouca +4.5 54% · Casa Pia +3.5 40%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia → prob. 39%, cuota justa 2.56 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia + Menos de 3.5 tiros a puerta de Casa Pia + Menos de 5.5 tarjetas → prob. 16%, cuota justa 6.45  
+
+## Arouca vs Casa Pia — 19/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 6.5 córners de Arouca** @ **2.80** (Unibet) · prob 34% vs casas 33% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.43 - 1.10)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Arouca ✅❌➖❌➖ | Casa Pia ❌➖➖➖❌  
+• H2H: 8 desde 2022: 1V-2E-5D · 1.9 goles/partido · +2.5 en 25%  
+• Bajas: Arouca: 2 fuera, 2 duda (Jose Fontan, Miguel Puche); Casa Pia: 0 fuera, 2 duda  
+• Favorito de las casas: Arouca @ 1.87  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.0: total +9.5 51% · Arouca +5.5 49% · Casa Pia +4.5 38%  
+Tarjetas 2.6 - 2.7: total +5.5 44% · Arouca +2.5 49% · Casa Pia +2.5 51%  
+Faltas 13.1 - 12.4: total +26.5 41% · Arouca +13.5 44% · Casa Pia +13.5 36%  
+Tiros a puerta 5.0 - 3.2: total +8.5 43% · Arouca +4.5 54% · Casa Pia +3.5 40%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia → prob. 39%, cuota justa 2.56 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia + Menos de 3.5 tiros a puerta de Casa Pia + Menos de 5.5 tarjetas → prob. 16%, cuota justa 6.45  
+
+## Arouca vs Casa Pia — 19/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 6.5 córners de Arouca** @ **1.37** (Unibet) · prob 66% vs casas 67% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.43 - 1.10)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Arouca ✅❌➖❌➖ | Casa Pia ❌➖➖➖❌  
+• H2H: 8 desde 2022: 1V-2E-5D · 1.9 goles/partido · +2.5 en 25%  
+• Bajas: Arouca: 2 fuera, 2 duda (Jose Fontan, Miguel Puche); Casa Pia: 0 fuera, 2 duda  
+• Favorito de las casas: Arouca @ 1.87  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.0: total +9.5 51% · Arouca +5.5 49% · Casa Pia +4.5 38%  
+Tarjetas 2.6 - 2.7: total +5.5 44% · Arouca +2.5 49% · Casa Pia +2.5 51%  
+Faltas 13.1 - 12.4: total +26.5 41% · Arouca +13.5 44% · Casa Pia +13.5 36%  
+Tiros a puerta 5.0 - 3.2: total +8.5 43% · Arouca +4.5 54% · Casa Pia +3.5 40%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia → prob. 39%, cuota justa 2.56 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia + Menos de 3.5 tiros a puerta de Casa Pia + Menos de 5.5 tarjetas → prob. 16%, cuota justa 6.45  
+
+## Arouca vs Casa Pia — 19/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 8.5 córners** @ **1.54** (Unibet) · prob 61% vs casas 59% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.43 - 1.10)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Arouca ✅❌➖❌➖ | Casa Pia ❌➖➖➖❌  
+• H2H: 8 desde 2022: 1V-2E-5D · 1.9 goles/partido · +2.5 en 25%  
+• Bajas: Arouca: 2 fuera, 2 duda (Jose Fontan, Miguel Puche); Casa Pia: 0 fuera, 2 duda  
+• Favorito de las casas: Arouca @ 1.87  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.0: total +9.5 51% · Arouca +5.5 49% · Casa Pia +4.5 38%  
+Tarjetas 2.6 - 2.7: total +5.5 44% · Arouca +2.5 49% · Casa Pia +2.5 51%  
+Faltas 13.1 - 12.4: total +26.5 41% · Arouca +13.5 44% · Casa Pia +13.5 36%  
+Tiros a puerta 5.0 - 3.2: total +8.5 43% · Arouca +4.5 54% · Casa Pia +3.5 40%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia → prob. 39%, cuota justa 2.56 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia + Menos de 3.5 tiros a puerta de Casa Pia + Menos de 5.5 tarjetas → prob. 16%, cuota justa 6.45  
+
+## Arouca vs Casa Pia — 19/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 11.5 córners** @ **1.30** (Unibet) · prob 71% vs casas 70% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.43 - 1.10)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Arouca ✅❌➖❌➖ | Casa Pia ❌➖➖➖❌  
+• H2H: 8 desde 2022: 1V-2E-5D · 1.9 goles/partido · +2.5 en 25%  
+• Bajas: Arouca: 2 fuera, 2 duda (Jose Fontan, Miguel Puche); Casa Pia: 0 fuera, 2 duda  
+• Favorito de las casas: Arouca @ 1.87  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.0: total +9.5 51% · Arouca +5.5 49% · Casa Pia +4.5 38%  
+Tarjetas 2.6 - 2.7: total +5.5 44% · Arouca +2.5 49% · Casa Pia +2.5 51%  
+Faltas 13.1 - 12.4: total +26.5 41% · Arouca +13.5 44% · Casa Pia +13.5 36%  
+Tiros a puerta 5.0 - 3.2: total +8.5 43% · Arouca +4.5 54% · Casa Pia +3.5 40%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia → prob. 39%, cuota justa 2.56 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia + Menos de 3.5 tiros a puerta de Casa Pia + Menos de 5.5 tarjetas → prob. 16%, cuota justa 6.45  
+
+## Arouca vs Casa Pia — 19/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 3.5 córners de Casa Pia** @ **1.65** (Unibet) · prob 55% vs casas 56% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.43 - 1.10)  
+1 53% · X 27% · 2 20%  
+1X 80% · X2 47% · 12 73%  
++1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Arouca ✅❌➖❌➖ | Casa Pia ❌➖➖➖❌  
+• H2H: 8 desde 2022: 1V-2E-5D · 1.9 goles/partido · +2.5 en 25%  
+• Bajas: Arouca: 2 fuera, 2 duda (Jose Fontan, Miguel Puche); Casa Pia: 0 fuera, 2 duda  
+• Favorito de las casas: Arouca @ 1.87  
+📐 **Estadísticas esperadas**  
+Córners 5.8 - 4.0: total +9.5 51% · Arouca +5.5 49% · Casa Pia +4.5 38%  
+Tarjetas 2.6 - 2.7: total +5.5 44% · Arouca +2.5 49% · Casa Pia +2.5 51%  
+Faltas 13.1 - 12.4: total +26.5 41% · Arouca +13.5 44% · Casa Pia +13.5 36%  
+Tiros a puerta 5.0 - 3.2: total +8.5 43% · Arouca +4.5 54% · Casa Pia +3.5 40%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia → prob. 39%, cuota justa 2.56 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia + Menos de 3.5 tiros a puerta de Casa Pia + Menos de 5.5 tarjetas → prob. 16%, cuota justa 6.45  
+
+## Arouca vs Casa Pia — 19/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 4.5 córners de Casa Pia** @ **1.56** (Unibet) · prob 61% vs casas 59% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.43 - 1.10)  
 1 53% · X 27% · 2 20%  
