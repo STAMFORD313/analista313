@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 18/12/2026 08:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 18/12/2026 09:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Florida Atlantic Owls vs UConn Huskies — 18/12 · 17:00
 
