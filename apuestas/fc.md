@@ -1,80 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 18/12/2026 14:43 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 18/12/2026 15:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Uncle vs mko1919 — 18/12 · 14:49
+## CIDCUDI vs Shinobu — 18/12 · 15:16
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana mko1919** @ **6.40** (Unibet) · prob 25% vs casas 14% · ventaja +61%
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **5.50** (Unibet) · prob 19% vs casas 16% · ventaja +6%
 
-- ❌ Valor: ventaja +61% (mín. 24% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 108.228 partidos)  
-Goles esperados: Uncle 2.92 · mko1919 2.15  
-Ganador: Uncle 55% · empate 19% · mko1919 25%  
-Total: más de 5.5 goles 40% · menos 60%  
-Hándicap Uncle: −1.5 36% · −2.5 21%  
-🔎 **Claves**  
-• Forma: Uncle ✅❌✅❌❌ | mko1919 ❌❌❌❌✅  
-• Partidos: Uncle 1180 | mko1919 1786  
-• Liga: Champions League B  
-• Unibet: 1 1.43 · X 3.35 · 2 6.40 (sin margen 61%/26%/14%) · ventaja +61%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.40 (+61%) · Paf España 6.40 (+61%)  
-
-## Wboy vs Bomb1to — 18/12 · 14:49
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Wboy** @ **3.25** (Unibet) · prob 37% vs casas 27% · ventaja +19%
-
-- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 108.255 partidos)  
-Goles esperados: Wboy 3.67 · Bomb1to 3.69  
-Ganador: Wboy 37% · empate 17% · Bomb1to 47%  
-Total: más de 7.5 goles 45% · menos 55%  
-Hándicap Bomb1to: −1.5 29% · −2.5 18%  
-🔎 **Claves**  
-• Forma: Wboy ❌➖✅✅❌ | Bomb1to ✅✅➖✅➖  
-• Partidos: Wboy 1668 | Bomb1to 1955  
-• Liga: Champions League B  
-• Unibet: 1 3.25 · X 4.10 · 2 1.68 (sin margen 27%/21%/52%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.25 (+19%) · Paf España 3.25 (+19%)  
-
-## MeLToSik vs Edwardson — 18/12 · 14:52
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga · **Empate** @ **4.80** (Unibet) · prob 23% vs casas 18% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +6% (mín. 9% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 108.255 partidos)  
-Goles esperados: MeLToSik 2.03 · Edwardson 2.16  
-Ganador: MeLToSik 38% · empate 23% · Edwardson 38%  
-Total: más de 4.5 goles 41% · menos 59%  
-Hándicap Edwardson: −1.5 24% · −2.5 12%  
+📊 **Escenarios** (Poisson por jugador, 108.284 partidos)  
+Goles esperados: CIDCUDI 2.61 · Shinobu 3.03  
+Ganador: CIDCUDI 32% · empate 19% · Shinobu 49%  
+Total: más de 5.5 goles 49% · menos 51%  
+Hándicap Shinobu: −1.5 32% · −2.5 19%  
 🔎 **Claves**  
-• Forma: MeLToSik ➖❌➖✅✅ | Edwardson ❌✅➖❌❌  
-• Partidos: MeLToSik 1858 | Edwardson 1920  
-• Liga: LaLiga  
-• Unibet: 1 1.98 · X 4.80 · 2 2.32 (sin margen 44%/18%/38%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 4.80 (+12%) · Paf España 4.80 (+12%)  
+• Forma: CIDCUDI ✅❌❌➖✅ | Shinobu ❌❌✅➖➖  
+• Partidos: CIDCUDI 531 | Shinobu 2284  
+• Liga: Eredivisie  
+• Unibet: 1 2.48 · X 5.50 · 2 1.81 (sin margen 35%/16%/49%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.50 (+6%) · Paf España 5.50 (+6%)  
 
-## Int1liGenT vs Paka — 18/12 · 14:58
+## MeLToSik vs DaVa — 18/12 · 15:28
 
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Paka** @ **2.65** (Unibet) · prob 45% vs casas 33% · ventaja +19%
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana MeLToSik** @ **6.10** (Unibet) · prob 20% vs casas 14% · ventaja +20%
 
-- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 108.255 partidos)  
-Goles esperados: Int1liGenT 3.01 · Paka 3.01  
-Ganador: Int1liGenT 36% · empate 19% · Paka 45%  
-Total: más de 6.5 goles 40% · menos 60%  
-Hándicap Int1liGenT: −1.5 27% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 108.284 partidos)  
+Goles esperados: MeLToSik 1.71 · DaVa 2.72  
+Ganador: MeLToSik 20% · empate 20% · DaVa 61%  
+Total: más de 4.5 goles 45% · menos 55%  
+Hándicap DaVa: −1.5 40% · −2.5 23%  
 🔎 **Claves**  
-• Forma: Int1liGenT ✅✅❌❌❌ | Paka ❌❌✅❌➖  
-• Partidos: Int1liGenT 684 | Paka 1538  
-• Liga: FA Cup  
-• Unibet: 1 1.84 · X 4.40 · 2 2.65 (sin margen 47%/20%/33%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.65 (+19%) · Paf España 2.65 (+19%)  
+• Forma: MeLToSik ➖✅✅❌❌ | DaVa ✅✅❌❌➖  
+• Partidos: MeLToSik 1860 | DaVa 1890  
+• Liga: LaLiga  
+• Unibet: 1 6.10 · X 3.75 · 2 1.38 (sin margen 14%/23%/63%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.10 (+20%) · Paf España 6.10 (+20%)  
+
+## Han vs dani — 18/12 · 15:34
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana dani** @ **1.91** (Unibet) · prob 57% vs casas 46% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 108.284 partidos)  
+Goles esperados: Han 2.69 · dani 3.49  
+Ganador: Han 25% · empate 17% · dani 57%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap dani: −1.5 38% · −2.5 24%  
+🔎 **Claves**  
+• Forma: Han ❌❌❌✅❌ | dani ❌✅✅➖✅  
+• Partidos: Han 434 | dani 311  
+• Liga: Serie A  
+• Unibet: 1 2.55 · X 4.40 · 2 1.91 (sin margen 34%/20%/46%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.91 (+10%) · Paf España 1.91 (+10%)  
 
