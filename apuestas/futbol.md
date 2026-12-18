@@ -1,5 +1,5 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 18/12/2026 12:33 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 18/12/2026 12:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 _No hay apuestas de valor próximas en este deporte ahora mismo._

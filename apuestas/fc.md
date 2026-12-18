@@ -1,63 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 18/12/2026 12:33 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Paka vs Maslja — 18/12 · 12:36
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Paka** @ **2.55** (Unibet) · prob 47% vs casas 34% · ventaja +20%
-
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 108.139 partidos)  
-Goles esperados: Paka 3.32 · Maslja 3.11  
-Ganador: Paka 47% · empate 18% · Maslja 35%  
-Total: más de 6.5 goles 46% · menos 54%  
-Hándicap Paka: −1.5 30% · −2.5 18%  
-🔎 **Claves**  
-• Forma: Paka ✅✅✅✅❌ | Maslja ✅✅❌❌✅  
-• Partidos: Paka 1530 | Maslja 1434  
-• Liga: World Cup A  
-• Unibet: 1 2.55 · X 3.85 · 2 2.02 (sin margen 34%/23%/43%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+20%) · Paf España 2.55 (+20%)  
-
-## Uncle vs mko1919 — 18/12 · 12:39
-
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana mko1919** @ **6.00** (Unibet) · prob 24% vs casas 14% · ventaja +42%
-
-- ❌ Valor: ventaja +42% (mín. 19% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 108.120 partidos)  
-Goles esperados: Uncle 2.88 · mko1919 2.10  
-Ganador: Uncle 57% · empate 19% · mko1919 24%  
-Total: más de 4.5 goles 55% · menos 45%  
-Hándicap Uncle: −1.5 37% · −2.5 21%  
-🔎 **Claves**  
-• Forma: Uncle ➖✅➖❌➖ | mko1919 ✅➖❌✅❌  
-• Partidos: Uncle 1173 | mko1919 1779  
-• Liga: World Cup B  
-• Unibet: 1 1.55 · X 2.95 · 2 6.00 (sin margen 56%/29%/14%) · ventaja +42%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.00 (+42%) · Paf España 6.00 (+42%)  
-
-## Wboy vs Bomb1to — 18/12 · 12:39
-
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Wboy** @ **3.50** (Unibet) · prob 38% vs casas 25% · ventaja +31%
-
-- ❌ Valor: ventaja +31% (mín. 16% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 108.120 partidos)  
-Goles esperados: Wboy 3.64 · Bomb1to 3.68  
-Ganador: Wboy 37% · empate 17% · Bomb1to 46%  
-Total: más de 7.5 goles 45% · menos 55%  
-Hándicap Bomb1to: −1.5 29% · −2.5 18%  
-🔎 **Claves**  
-• Forma: Wboy ❌✅❌➖✅ | Bomb1to ❌➖❌➖➖  
-• Partidos: Wboy 1658 | Bomb1to 1945  
-• Liga: World Cup B  
-• Unibet: 1 3.50 · X 4.80 · 2 1.56 (sin margen 25%/18%/56%) · ventaja +31%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.50 (+31%) · Paf España 3.50 (+31%)  
+Actualizado 18/12/2026 12:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Int1liGenT vs Paka — 18/12 · 12:48
 
@@ -78,6 +21,25 @@ Hándicap Paka: −1.5 28% · −2.5 16%
 • Unibet: 1 1.86 · X 4.60 · 2 2.60 (sin margen 47%/19%/34%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.60 (+16%) · Paf España 2.60 (+16%)  
 
+## Revange vs MeLToSik — 18/12 · 12:54
+
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Empate** @ **5.10** (Unibet) · prob 21% vs casas 17% · ventaja +9%
+
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 108.145 partidos)  
+Goles esperados: Revange 2.50 · MeLToSik 2.17  
+Ganador: Revange 49% · empate 21% · MeLToSik 30%  
+Total: más de 4.5 goles 50% · menos 50%  
+Hándicap Revange: −1.5 29% · −2.5 15%  
+🔎 **Claves**  
+• Forma: Revange ➖❌➖❌➖ | MeLToSik ✅✅➖➖❌  
+• Partidos: Revange 791 | MeLToSik 1850  
+• Liga: Bundesliga  
+• Unibet: 1 1.63 · X 5.10 · 2 3.05 (sin margen 54%/17%/29%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.10 (+9%) · Paf España 5.10 (+9%)  
+
 ## Int1liGenT vs Maslja — 18/12 · 13:10
 
 👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Int1liGenT** @ **2.85** (Unibet) · prob 44% vs casas 31% · ventaja +24%
@@ -96,4 +58,42 @@ Hándicap Int1liGenT: −1.5 28% · −2.5 16%
 • Liga: FA Cup  
 • Unibet: 1 2.85 · X 5.10 · 2 1.70 (sin margen 31%/17%/52%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.85 (+24%) · Paf España 2.85 (+24%)  
+
+## Maslja vs Lx7ss — 18/12 · 13:22
+
+👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Lx7ss** @ **2.60** (Unibet) · prob 52% vs casas 34% · ventaja +35%
+
+- ❌ Valor: ventaja +35% (mín. 17% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 108.145 partidos)  
+Goles esperados: Maslja 3.39 · Lx7ss 3.75  
+Ganador: Maslja 31% · empate 17% · Lx7ss 52%  
+Total: más de 7.5 goles 42% · menos 58%  
+Hándicap Lx7ss: −1.5 33% · −2.5 21%  
+🔎 **Claves**  
+• Forma: Maslja ✅❌❌✅❌ | Lx7ss ➖❌❌❌❌  
+• Partidos: Maslja 1435 | Lx7ss 1628  
+• Liga: FA Cup  
+• Unibet: 1 1.74 · X 5.75 · 2 2.60 (sin margen 51%/15%/34%) · ventaja +35%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.60 (+35%) · Paf España 2.60 (+35%)  
+
+## Frantsuz vs imagin — 18/12 · 13:26
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana imagin** @ **2.80** (Unibet) · prob 39% vs casas 32% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 108.145 partidos)  
+Goles esperados: Frantsuz 5.00 · imagin 4.72  
+Ganador: Frantsuz 46% · empate 14% · imagin 39%  
+Total: más de 9.5 goles 51% · menos 49%  
+Hándicap Frantsuz: −1.5 34% · −2.5 23%  
+🔎 **Claves**  
+• Forma: Frantsuz ❌❌❌❌❌ | imagin ➖✅❌✅✅  
+• Partidos: Frantsuz 1140 | imagin 735  
+• Liga: Champions League A 2x6  
+• Unibet: 1 1.66 · X 5.75 · 2 2.80 (sin margen 53%/15%/32%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.80 (+10%) · Paf España 2.80 (+10%)  
 
