@@ -6394,7 +6394,10 @@
     "away": "AVS",
     "txt": "Gana Academica",
     "odds": 1.93,
-    "p": 0.5372
+    "p": 0.5372,
+    "ok": false,
+    "por": "empate, acabó 0-0",
+    "clv": -0.034
    },
    {
     "code": "E1",
@@ -6431,8 +6434,8 @@
   "odds": 22.05,
   "p": 0.06183012150535292,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  }
 ]
