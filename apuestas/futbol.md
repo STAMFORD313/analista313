@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 18/12/2026 17:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 18/12/2026 17:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Amedspor vs Goztep — 18/12 · 18:00
 
@@ -8697,6 +8697,156 @@ Tiros a puerta 7.8 - 2.8: total +9.5 60% · Galatasaray +5.5 75% · Alanyaspor +
 
 - ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.08)  
+1 34% · X 30% · 2 36%  
+1X 64% · X2 66% · 12 70%  
++1.5 73% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Empoli ❌➖➖❌❌ | Sampdoria ✅❌❌✅✅  
+• H2H: 22 desde 2005: 5V-6E-11D · 2.2 goles/partido · +2.5 en 32%  
+• Bajas: Empoli: sin bajas; Sampdoria: 0 fuera, 5 duda  
+• Favorito de las casas: Sampdoria @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.7: total +9.5 47% · Empoli +5.5 35% · Sampdoria +4.5 48%  
+Tarjetas 2.1 - 2.2: total +4.5 42% · Empoli +2.5 34% · Sampdoria +2.5 38%  
+Faltas 13.7 - 15.0: total +26.5 63% · Empoli +13.5 50% · Sampdoria +13.5 63%  
+Tiros a puerta 4.1 - 3.9: total +9.5 29% · Empoli +5.5 25% · Sampdoria +4.5 35%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli + Más de 26.5 faltas → prob. 20%, cuota justa 4.93  
+
+## Empoli vs Sampdoria — 19/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Más de 8.5 córners** @ **1.45** (Unibet) · prob 60% vs casas 62% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.08)  
+1 34% · X 30% · 2 36%  
+1X 64% · X2 66% · 12 70%  
++1.5 73% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Empoli ❌➖➖❌❌ | Sampdoria ✅❌❌✅✅  
+• H2H: 22 desde 2005: 5V-6E-11D · 2.2 goles/partido · +2.5 en 32%  
+• Bajas: Empoli: sin bajas; Sampdoria: 0 fuera, 5 duda  
+• Favorito de las casas: Sampdoria @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.7: total +9.5 47% · Empoli +5.5 35% · Sampdoria +4.5 48%  
+Tarjetas 2.1 - 2.2: total +4.5 42% · Empoli +2.5 34% · Sampdoria +2.5 38%  
+Faltas 13.7 - 15.0: total +26.5 63% · Empoli +13.5 50% · Sampdoria +13.5 63%  
+Tiros a puerta 4.1 - 3.9: total +9.5 29% · Empoli +5.5 25% · Sampdoria +4.5 35%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli + Más de 26.5 faltas → prob. 20%, cuota justa 4.93  
+
+## Empoli vs Sampdoria — 19/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 10.5 córners** @ **1.54** (Unibet) · prob 62% vs casas 58% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.08)  
+1 34% · X 30% · 2 36%  
+1X 64% · X2 66% · 12 70%  
++1.5 73% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Empoli ❌➖➖❌❌ | Sampdoria ✅❌❌✅✅  
+• H2H: 22 desde 2005: 5V-6E-11D · 2.2 goles/partido · +2.5 en 32%  
+• Bajas: Empoli: sin bajas; Sampdoria: 0 fuera, 5 duda  
+• Favorito de las casas: Sampdoria @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.7: total +9.5 47% · Empoli +5.5 35% · Sampdoria +4.5 48%  
+Tarjetas 2.1 - 2.2: total +4.5 42% · Empoli +2.5 34% · Sampdoria +2.5 38%  
+Faltas 13.7 - 15.0: total +26.5 63% · Empoli +13.5 50% · Sampdoria +13.5 63%  
+Tiros a puerta 4.1 - 3.9: total +9.5 29% · Empoli +5.5 25% · Sampdoria +4.5 35%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli + Más de 26.5 faltas → prob. 20%, cuota justa 4.93  
+
+## Empoli vs Sampdoria — 19/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Sampdoria** @ **1.76** (Unibet) · prob 50% vs casas 51% · ventaja -13%
+
+- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.08)  
+1 34% · X 30% · 2 36%  
+1X 64% · X2 66% · 12 70%  
++1.5 73% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Empoli ❌➖➖❌❌ | Sampdoria ✅❌❌✅✅  
+• H2H: 22 desde 2005: 5V-6E-11D · 2.2 goles/partido · +2.5 en 32%  
+• Bajas: Empoli: sin bajas; Sampdoria: 0 fuera, 5 duda  
+• Favorito de las casas: Sampdoria @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.7: total +9.5 47% · Empoli +5.5 35% · Sampdoria +4.5 48%  
+Tarjetas 2.1 - 2.2: total +4.5 42% · Empoli +2.5 34% · Sampdoria +2.5 38%  
+Faltas 13.7 - 15.0: total +26.5 63% · Empoli +13.5 50% · Sampdoria +13.5 63%  
+Tiros a puerta 4.1 - 3.9: total +9.5 29% · Empoli +5.5 25% · Sampdoria +4.5 35%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli + Más de 26.5 faltas → prob. 20%, cuota justa 4.93  
+
+## Empoli vs Sampdoria — 19/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Sampdoria** @ **1.83** (Unibet) · prob 50% vs casas 49% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.08)  
+1 34% · X 30% · 2 36%  
+1X 64% · X2 66% · 12 70%  
++1.5 73% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Empoli ❌➖➖❌❌ | Sampdoria ✅❌❌✅✅  
+• H2H: 22 desde 2005: 5V-6E-11D · 2.2 goles/partido · +2.5 en 32%  
+• Bajas: Empoli: sin bajas; Sampdoria: 0 fuera, 5 duda  
+• Favorito de las casas: Sampdoria @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.7: total +9.5 47% · Empoli +5.5 35% · Sampdoria +4.5 48%  
+Tarjetas 2.1 - 2.2: total +4.5 42% · Empoli +2.5 34% · Sampdoria +2.5 38%  
+Faltas 13.7 - 15.0: total +26.5 63% · Empoli +13.5 50% · Sampdoria +13.5 63%  
+Tiros a puerta 4.1 - 3.9: total +9.5 29% · Empoli +5.5 25% · Sampdoria +4.5 35%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli + Más de 26.5 faltas → prob. 20%, cuota justa 4.93  
+
+## Empoli vs Sampdoria — 19/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Empoli** @ **1.76** (Unibet) · prob 50% vs casas 51% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.08)  
+1 34% · X 30% · 2 36%  
+1X 64% · X2 66% · 12 70%  
++1.5 73% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Empoli ❌➖➖❌❌ | Sampdoria ✅❌❌✅✅  
+• H2H: 22 desde 2005: 5V-6E-11D · 2.2 goles/partido · +2.5 en 32%  
+• Bajas: Empoli: sin bajas; Sampdoria: 0 fuera, 5 duda  
+• Favorito de las casas: Sampdoria @ 2.15  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.7: total +9.5 47% · Empoli +5.5 35% · Sampdoria +4.5 48%  
+Tarjetas 2.1 - 2.2: total +4.5 42% · Empoli +2.5 34% · Sampdoria +2.5 38%  
+Faltas 13.7 - 15.0: total +26.5 63% · Empoli +13.5 50% · Sampdoria +13.5 63%  
+Tiros a puerta 4.1 - 3.9: total +9.5 29% · Empoli +5.5 25% · Sampdoria +4.5 35%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli + Más de 26.5 faltas → prob. 20%, cuota justa 4.93  
+
+## Empoli vs Sampdoria — 19/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Empoli** @ **1.83** (Unibet) · prob 50% vs casas 49% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.45 - 1.08)  
 1 34% · X 30% · 2 36%  
