@@ -1120,9 +1120,6 @@
   "SP2|2026-12-20|Castellon|Granada",
   "P1|2026-12-20|Santa Clara|Guimaraes",
   "wta|2026-12-19|Ekaterina Alexandrova|Zhang Shuai",
-  "fc|2425313",
-  "fc|2425318",
-  "fc|2425320",
   "fc|2425986",
   "fc|2425322",
   "fc|2425323",
@@ -2122,7 +2119,10 @@
   "fc|2437350",
   "fc|2437141",
   "fc|2437979",
-  "fc|2438189"
+  "fc|2438189",
+  "fc|2437981",
+  "fc|2437138",
+  "fc|2437980"
  ],
  "signals": [
   {
@@ -37673,7 +37673,11 @@
    "version": "59d2b2f",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-1",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",

@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 18/12/2026 22:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 18/12/2026 22:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Vancouver Whitecaps vs New England Revolution — 19/12 · 03:00
 

@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 18/12/2026 22:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 18/12/2026 22:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## KravaRK vs Skif — 18/12 · 22:46
 
