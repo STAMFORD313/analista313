@@ -6334,5 +6334,49 @@
   "estado": "perdida",
   "avisada": true,
   "rev": 2
+ },
+ {
+  "id": "20261218080850357295",
+  "creada": "2026-12-18 08:08:50.357349+00:00",
+  "titulo": "Barrido · Combinada cuota 10.2",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-12-18 14:45:00+00:00",
+    "home": "Al-Taawoun",
+    "away": "Al-Faisaly",
+    "txt": "Gana Al-Taawoun",
+    "odds": 2.14,
+    "p": 0.479
+   },
+   {
+    "src": "espn:nhl",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-19 00:00:00+00:00",
+    "home": "Pittsburgh Penguins",
+    "away": "Seattle Kraken",
+    "txt": "Gana Seattle Kraken",
+    "odds": 2.54,
+    "p": 0.4153771916010498
+   },
+   {
+    "src": "espn:nba",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-19 00:30:00+00:00",
+    "home": "Detroit Pistons",
+    "away": "Cleveland Cavaliers",
+    "txt": "Gana Detroit Pistons",
+    "odds": 1.87,
+    "p": 0.54679
+   }
+  ],
+  "odds": 10.16,
+  "p": 0.10879244131126271,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
