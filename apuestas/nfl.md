@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 18/12/2026 22:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 18/12/2026 22:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## BYU Cougars vs Indiana Hoosiers — 19/12 · 02:00
 
