@@ -1,63 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 18/12/2026 13:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Maslja vs Lx7ss — 18/12 · 13:22
-
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Lx7ss** @ **2.60** (Unibet) · prob 52% vs casas 34% · ventaja +35%
-
-- ❌ Valor: ventaja +35% (mín. 17% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 108.145 partidos)  
-Goles esperados: Maslja 3.39 · Lx7ss 3.75  
-Ganador: Maslja 31% · empate 17% · Lx7ss 52%  
-Total: más de 7.5 goles 42% · menos 58%  
-Hándicap Lx7ss: −1.5 33% · −2.5 21%  
-🔎 **Claves**  
-• Forma: Maslja ✅❌❌✅❌ | Lx7ss ➖❌❌❌❌  
-• Partidos: Maslja 1435 | Lx7ss 1628  
-• Liga: FA Cup  
-• Unibet: 1 1.74 · X 5.75 · 2 2.60 (sin margen 51%/15%/34%) · ventaja +35%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.60 (+35%) · Paf España 2.60 (+35%)  
-
-## Frantsuz vs imagin — 18/12 · 13:26
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana imagin** @ **2.80** (Unibet) · prob 39% vs casas 32% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 108.145 partidos)  
-Goles esperados: Frantsuz 5.00 · imagin 4.72  
-Ganador: Frantsuz 46% · empate 14% · imagin 39%  
-Total: más de 9.5 goles 51% · menos 49%  
-Hándicap Frantsuz: −1.5 34% · −2.5 23%  
-🔎 **Claves**  
-• Forma: Frantsuz ❌❌❌❌❌ | imagin ➖✅❌✅✅  
-• Partidos: Frantsuz 1140 | imagin 735  
-• Liga: Champions League A 2x6  
-• Unibet: 1 1.66 · X 5.75 · 2 2.80 (sin margen 53%/15%/32%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.80 (+10%) · Paf España 2.80 (+10%)  
-
-## borees vs Maslja — 18/12 · 13:34
-
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana borees** @ **2.75** (Unibet) · prob 53% vs casas 32% · ventaja +45%
-
-- ❌ Valor: ventaja +45% (mín. 19% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 108.173 partidos)  
-Goles esperados: borees 3.38 · Maslja 2.94  
-Ganador: borees 53% · empate 18% · Maslja 29%  
-Total: más de 6.5 goles 44% · menos 56%  
-Hándicap borees: −1.5 33% · −2.5 20%  
-🔎 **Claves**  
-• Forma: borees ✅✅✅✅✅ | Maslja ❌❌✅❌➖  
-• Partidos: borees 1497 | Maslja 1436  
-• Liga: FA Cup  
-• Unibet: 1 2.75 · X 4.30 · 2 1.82 (sin margen 32%/20%/48%) · ventaja +45%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.75 (+45%) · Paf España 2.75 (+45%)  
+Actualizado 18/12/2026 13:43 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Maslja vs Paka — 18/12 · 13:46
 
@@ -96,4 +39,61 @@ Hándicap Wboy: −1.5 29% · −2.5 18%
 • Liga: Champions League B  
 • Unibet: 1 1.66 · X 3.95 · 2 3.50 (sin margen 53%/22%/25%) · ventaja +32%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 3.50 (+32%) · Paf España 3.50 (+32%)  
+
+## mko1919 vs Uncle — 18/12 · 13:49
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana mko1919** @ **4.50** (Unibet) · prob 25% vs casas 19% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 108.197 partidos)  
+Goles esperados: mko1919 2.15 · Uncle 2.94  
+Ganador: mko1919 25% · empate 19% · Uncle 56%  
+Total: más de 5.5 goles 40% · menos 60%  
+Hándicap Uncle: −1.5 37% · −2.5 22%  
+🔎 **Claves**  
+• Forma: mko1919 ✅❌❌❌❌ | Uncle ❌➖✅❌✅  
+• Partidos: mko1919 1784 | Uncle 1178  
+• Liga: Champions League B  
+• Unibet: 1 4.50 · X 2.95 · 2 1.72 (sin margen 19%/30%/51%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.50 (+12%) · Paf España 4.50 (+12%)  
+
+## Frantsuz vs flamez — 18/12 · 14:02
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana flamez** @ **2.25** (Unibet) · prob 52% vs casas 39% · ventaja +16%
+
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 108.197 partidos)  
+Goles esperados: Frantsuz 4.24 · flamez 4.52  
+Ganador: Frantsuz 34% · empate 15% · flamez 51%  
+Total: más de 8.5 goles 51% · menos 49%  
+Hándicap flamez: −1.5 34% · −2.5 22%  
+🔎 **Claves**  
+• Forma: Frantsuz ❌❌❌❌✅ | flamez ✅✅✅➖✅  
+• Partidos: Frantsuz 1141 | flamez 1254  
+• Liga: Champions League A 2x6  
+• Unibet: 1 2.00 · X 5.00 · 2 2.25 (sin margen 44%/17%/39%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.25 (+16%) · Paf España 2.25 (+16%)  
+
+## Maslja vs Int1liGenT — 18/12 · 14:10
+
+👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Int1liGenT** @ **2.95** (Unibet) · prob 46% vs casas 30% · ventaja +36%
+
+- ❌ Valor: ventaja +36% (mín. 17% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 108.197 partidos)  
+Goles esperados: Maslja 3.07 · Int1liGenT 3.29  
+Ganador: Maslja 36% · empate 18% · Int1liGenT 46%  
+Total: más de 6.5 goles 45% · menos 55%  
+Hándicap Int1liGenT: −1.5 30% · −2.5 18%  
+🔎 **Claves**  
+• Forma: Maslja ✅❌➖❌✅ | Int1liGenT ✅✅❌✅✅  
+• Partidos: Maslja 1438 | Int1liGenT 680  
+• Liga: FA Cup  
+• Unibet: 1 1.64 · X 5.40 · 2 2.95 (sin margen 54%/16%/30%) · ventaja +36%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.95 (+36%) · Paf España 2.95 (+36%)  
 
