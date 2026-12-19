@@ -1,42 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 06:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Avispa Fukuoka vs Shimizu S-Pulse — 19/12 · 06:30
-
-👀 candidata · 🇯🇵 J1 League · **Empate** @ **3.20** (Bet365) · prob 30% vs casas 30% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.21 - 0.99)  
-1 40% · X 29% · 2 31%  
-1X 69% · X2 60% · 12 71%  
-+1.5 65% · +2.5 38% · +3.5 18% · Ambos marcan 45%  
-Marcadores: 1-1 14% · 1-0 13% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Avispa Fukuoka ❌❌❌❌❌ | Shimizu S-Pulse ➖❌✅➖✅  
-• H2H: 7 desde 2021: 1V-2E-4D · 3.0 goles/partido · +2.5 en 71%  
-• Bajas: Avispa Fukuoka: sin bajas; Shimizu S-Pulse: sin bajas  
-• Favorito de las casas: Avispa Fukuoka @ 2.40  
-
-## V-Varen Nagasaki vs Urawa Reds — 19/12 · 06:30
-
-👀 candidata · 🇯🇵 J1 League · **Gana Urawa Reds** @ **1.71** (Bet365) · prob 54% vs casas 54% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 1.20)  
-1 39% · X 28% · 2 33%  
-1X 67% · X2 61% · 12 72%  
-+1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 57%  
-Marcadores: 1-1 12% · 2-1 9% · 1-0 9% · 2-0 8%  
-🔎 **Claves**  
-• Forma: V-Varen Nagasaki ➖❌❌➖❌ | Urawa Reds ❌➖❌➖❌  
-• H2H: 3 desde 2018: 0V-2E-1D · 1.0 goles/partido · +2.5 en 0%  
-• Bajas: V-Varen Nagasaki: sin bajas; Urawa Reds: sin bajas  
-• Favorito de las casas: Urawa Reds @ 1.71  
+Actualizado 19/12/2026 06:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kashima Antlers vs Verdy — 19/12 · 07:00
 
