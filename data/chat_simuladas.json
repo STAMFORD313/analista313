@@ -6575,5 +6575,49 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261219080203423927",
+  "creada": "2026-12-19 08:02:03.423968+00:00",
+  "titulo": "Barrido · Combinada cuota 14.4",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-12-19 23:00:00+00:00",
+    "home": "Once Caldas",
+    "away": "America de Cali",
+    "txt": "Gana Once Caldas",
+    "odds": 2.32,
+    "p": 0.4619
+   },
+   {
+    "src": "espn:nba",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-19 23:00:00+00:00",
+    "home": "Charlotte Hornets",
+    "away": "Portland Trail Blazers",
+    "txt": "Gana Charlotte Hornets",
+    "odds": 2.5,
+    "p": 0.41589999999999994
+   },
+   {
+    "src": "espn:nba",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-20 02:00:00+00:00",
+    "home": "Denver Nuggets",
+    "away": "Los Angeles Lakers",
+    "txt": "Gana Los Angeles Lakers",
+    "odds": 2.49,
+    "p": 0.45266
+   }
+  ],
+  "odds": 14.44,
+  "p": 0.08695789169859998,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
