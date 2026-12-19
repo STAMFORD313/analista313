@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 08:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 19/12/2026 08:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Konyaspor vs Eyupspor — 19/12 · 11:30
 

@@ -1,82 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 19/12/2026 08:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Edwardson vs Jekunam — 19/12 · 08:24
-
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Jekunam** @ **2.40** (Unibet) · prob 45% vs casas 36% · ventaja +8%
-
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 109.094 partidos)  
-Goles esperados: Edwardson 2.26 · Jekunam 2.54  
-Ganador: Edwardson 34% · empate 21% · Jekunam 45%  
-Total: más de 4.5 goles 52% · menos 48%  
-Hándicap Jekunam: −1.5 28% · −2.5 15%  
-🔎 **Claves**  
-• Forma: Edwardson ➖❌✅✅❌ | Jekunam ➖✅✅❌❌  
-• Partidos: Edwardson 1928 | Jekunam 1756  
-• Liga: Europa League  
-• Unibet: 1 2.14 · X 3.75 · 2 2.40 (sin margen 41%/23%/36%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.40 (+8%) · Paf España 2.40 (+8%)  
-
-## Frantsuz vs flamez — 19/12 · 08:24
-
-👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana flamez** @ **2.08** (Unibet) · prob 52% vs casas 42% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 109.122 partidos)  
-Goles esperados: Frantsuz 3.95 · flamez 4.55  
-Ganador: Frantsuz 33% · empate 15% · flamez 52%  
-Total: más de 8.5 goles 48% · menos 52%  
-Hándicap flamez: −1.5 37% · −2.5 25%  
-🔎 **Claves**  
-• Forma: Frantsuz ✅❌❌✅➖ | flamez ✅❌✅✅➖  
-• Partidos: Frantsuz 1150 | flamez 1262  
-• Liga: Premier League 2x6  
-• Unibet: 1 2.14 · X 5.20 · 2 2.08 (sin margen 41%/17%/42%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.08 (+7%) · Paf España 2.08 (+7%)  
-
-## cl1vlind vs v1nn — 19/12 · 08:33
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana v1nn** @ **2.12** (Unibet) · prob 59% vs casas 41% · ventaja +25%
-
-- ✅ Valor: ventaja +25% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 109.094 partidos)  
-Goles esperados: cl1vlind 3.13 · v1nn 4.08  
-Ganador: cl1vlind 26% · empate 16% · v1nn 59%  
-Total: más de 7.5 goles 43% · menos 57%  
-Hándicap v1nn: −1.5 41% · −2.5 28%  
-🔎 **Claves**  
-• Forma: cl1vlind ✅✅✅❌❌ | v1nn ✅✅❌✅✅  
-• Partidos: cl1vlind 1380 | v1nn 1375  
-• Liga: World Cup A  
-• Unibet: 1 2.28 · X 4.25 · 2 2.12 (sin margen 38%/21%/41%) · ventaja +25%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.08 (+22%) · Paf España 2.08 (+22%)  
-
-## MeLToSik vs Jekunam — 19/12 · 08:48
-
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Jekunam** @ **2.18** (Unibet) · prob 51% vs casas 40% · ventaja +11%
-
-- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 109.122 partidos)  
-Goles esperados: MeLToSik 2.11 · Jekunam 2.66  
-Ganador: MeLToSik 28% · empate 21% · Jekunam 51%  
-Total: más de 4.5 goles 52% · menos 48%  
-Hándicap Jekunam: −1.5 32% · −2.5 18%  
-🔎 **Claves**  
-• Forma: MeLToSik ❌❌➖➖❌ | Jekunam ✅✅❌❌➖  
-• Partidos: MeLToSik 1867 | Jekunam 1757  
-• Liga: Europa League  
-• Unibet: 1 2.48 · X 3.45 · 2 2.18 (sin margen 35%/25%/40%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.18 (+11%) · Paf España 2.18 (+11%)  
+Actualizado 19/12/2026 08:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## borees vs Maslja — 19/12 · 09:04
 
@@ -96,4 +20,61 @@ Hándicap borees: −1.5 33% · −2.5 20%
 • Liga: Ligue 1  
 • Unibet: 1 2.33 · X 4.00 · 2 2.12 (sin margen 37%/22%/41%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.33 (+24%) · Paf España 2.33 (+24%)  
+
+## Jokadinho vs Maslja — 19/12 · 09:28
+
+👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Jokadinho** @ **2.80** (Unibet) · prob 47% vs casas 31% · ventaja +31%
+
+- ❌ Valor: ventaja +31% (mín. 16% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 109.150 partidos)  
+Goles esperados: Jokadinho 3.59 · Maslja 3.56  
+Ganador: Jokadinho 47% · empate 17% · Maslja 36%  
+Total: más de 7.5 goles 42% · menos 58%  
+Hándicap Jokadinho: −1.5 29% · −2.5 17%  
+🔎 **Claves**  
+• Forma: Jokadinho ✅✅✅✅➖ | Maslja ❌✅✅❌➖  
+• Partidos: Jokadinho 1503 | Maslja 1452  
+• Liga: Ligue 1  
+• Unibet: 1 2.80 · X 5.40 · 2 1.68 (sin margen 31%/16%/52%) · ventaja +31%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.80 (+31%) · Paf España 2.80 (+31%)  
+
+## A1ose vs v1nn — 19/12 · 09:31
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana v1nn** @ **1.90** (Unibet) · prob 57% vs casas 46% · ventaja +8%
+
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 109.150 partidos)  
+Goles esperados: A1ose 3.06 · v1nn 4.03  
+Ganador: A1ose 27% · empate 16% · v1nn 57%  
+Total: más de 7.5 goles 41% · menos 59%  
+Hándicap v1nn: −1.5 41% · −2.5 28%  
+🔎 **Claves**  
+• Forma: A1ose ✅➖❌❌✅ | v1nn ✅✅✅✅✅  
+• Partidos: A1ose 1725 | v1nn 1379  
+• Liga: Serie A  
+• Unibet: 1 2.75 · X 3.90 · 2 1.90 (sin margen 32%/22%/46%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.90 (+8%) · Paf España 1.90 (+8%)  
+
+## MeLToSik vs DaVa — 19/12 · 09:34
+
+👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana DaVa** @ **1.70** (Unibet) · prob 64% vs casas 52% · ventaja +9%
+
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 109.150 partidos)  
+Goles esperados: MeLToSik 1.60 · DaVa 2.67  
+Ganador: MeLToSik 17% · empate 19% · DaVa 64%  
+Total: más de 4.5 goles 42% · menos 58%  
+Hándicap DaVa: −1.5 41% · −2.5 23%  
+🔎 **Claves**  
+• Forma: MeLToSik ➖➖❌✅❌ | DaVa ✅➖✅✅✅  
+• Partidos: MeLToSik 1869 | DaVa 1900  
+• Liga: Champions League AFC  
+• Unibet: 1 4.00 · X 3.30 · 2 1.70 (sin margen 22%/27%/52%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.70 (+9%) · Paf España 1.70 (+9%)  
 
