@@ -6361,7 +6361,10 @@
     "away": "Seattle Kraken",
     "txt": "Gana Seattle Kraken",
     "odds": 2.54,
-    "p": 0.4153771916010498
+    "p": 0.4153771916010498,
+    "ok": false,
+    "por": "ganó Pittsburgh Penguins 5-4",
+    "clv": -0.022
    },
    {
     "src": "espn:nba",
@@ -6372,15 +6375,18 @@
     "away": "Cleveland Cavaliers",
     "txt": "Gana Detroit Pistons",
     "odds": 1.87,
-    "p": 0.54679
+    "p": 0.54679,
+    "ok": true,
+    "por": "ganó Detroit Pistons 118-109",
+    "clv": -0.065
    }
   ],
   "odds": 10.16,
   "p": 0.10879244131126271,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261218195026531497",
@@ -6452,7 +6458,10 @@
     "away": "Golden State Warriors",
     "txt": "Gana Toronto Raptors",
     "odds": 2.29,
-    "p": 0.45528
+    "p": 0.45528,
+    "ok": true,
+    "por": "ganó Toronto Raptors 115-112",
+    "clv": -0.045
    },
    {
     "code": "E1",
