@@ -1,22 +1,23 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 19/12/2026 03:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 19/12/2026 03:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## rostyk vs k0mych — 19/12 · 03:26
+## Lumix vs Tesla — 19/12 · 04:20
 
-👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana rostyk** @ **1.27** (cuota justa (sin casa)) · prob 79% vs casas 79% · ventaja +0%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Tesla** @ **2.02** (Unibet) · prob 57% vs casas 43% · ventaja +16%
 
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 108.828 partidos)  
-Goles esperados: rostyk 6.06 · k0mych 3.76  
-Ganador: rostyk 79% · empate 9% · k0mych 12%  
-Total: más de 9.5 goles 52% · menos 48%  
-Hándicap rostyk: −1.5 60% · −2.5 47%  
+📊 **Escenarios** (Poisson por jugador, 108.910 partidos)  
+Goles esperados: Lumix 2.52 · Tesla 3.47  
+Ganador: Lumix 25% · empate 17% · Tesla 57%  
+Total: más de 5.5 goles 55% · menos 45%  
+Hándicap Tesla: −1.5 40% · −2.5 26%  
 🔎 **Claves**  
-• Forma: rostyk ✅➖✅❌✅ | k0mych ❌❌❌❌❌  
-• Partidos: rostyk 572 | k0mych 584  
-• Liga: LaLiga 2x6  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+• Forma: Lumix ✅❌❌✅❌ | Tesla ✅✅✅➖✅  
+• Partidos: Lumix 1733 | Tesla 1664  
+• Liga: Champions League B  
+• Unibet: 1 2.38 · X 4.30 · 2 2.02 (sin margen 37%/20%/43%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.02 (+15%) · Paf España 2.02 (+15%)  
 

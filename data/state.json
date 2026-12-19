@@ -2136,7 +2136,10 @@
   "fc|2438220",
   "fc|2438013",
   "fc|2438012",
-  "fc|2438334"
+  "fc|2438334",
+  "fc|2438030",
+  "fc|2437188",
+  "fc|2437191"
  ],
  "signals": [
   {
@@ -38163,7 +38166,11 @@
    "version": "8d705c9",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "10-3",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -38207,7 +38214,11 @@
    "version": "8d705c9",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "5-1",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "key": "vp|2026-12-19|FC Lahti|KTP",
@@ -38322,22 +38333,48 @@
    "start": "2026-12-19T02:26:00+00:00",
    "league": "🎮⚽ FC 27 · LaLiga 2x6",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 108.828 partidos)",
-    "Goles esperados: rostyk 6.06 · k0mych 3.76",
-    "Ganador: rostyk 79% · empate 9% · k0mych 12%",
-    "Total: más de 9.5 goles 52% · menos 48%",
-    "Hándicap rostyk: −1.5 60% · −2.5 47%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: rostyk ✅➖✅❌✅ | k0mych ❌❌❌❌❌",
-    "• Partidos: rostyk 572 | k0mych 584",
-    "• Liga: LaLiga 2x6",
-    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
-   ],
    "context": "EA FC Esoccer Battle rostyk vs k0mych (LaLiga 2x6): goles esperados 6.06-3.76, 1X2 79%/9%/12%. Sin cuotas de casa.",
    "captured": "2026-12-19T00:48",
    "version": "812ec0d",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "score": "4-3",
+   "result": true,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "A",
+   "pick": "Tesla",
+   "odds": 2.02,
+   "book": "Unibet",
+   "implied": 0.431,
+   "edge": 0.155,
+   "sin_stake": true,
+   "p": 0.572,
+   "key": "fc|2438030",
+   "match": "Lumix vs Tesla",
+   "start": "2026-12-19T03:20:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 108.910 partidos)",
+    "Goles esperados: Lumix 2.52 · Tesla 3.47",
+    "Ganador: Lumix 25% · empate 17% · Tesla 57%",
+    "Total: más de 5.5 goles 55% · menos 45%",
+    "Hándicap Tesla: −1.5 40% · −2.5 26%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Lumix ✅❌❌✅❌ | Tesla ✅✅✅➖✅",
+    "• Partidos: Lumix 1733 | Tesla 1664",
+    "• Liga: Champions League B",
+    "• Unibet: 1 2.38 · X 4.30 · 2 2.02 (sin margen 37%/20%/43%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.02 (+15%) · Paf España 2.02 (+15%)"
+   ],
+   "context": "EA FC Esoccer Battle Lumix vs Tesla (Champions League B): goles esperados 2.52-3.47, 1X2 25%/17%/57%. Sin cuotas de casa.",
+   "captured": "2026-12-19T02:51",
+   "version": "64f972f",
    "bajas": "",
    "considered": true,
    "placed": false
@@ -54946,8 +54983,8 @@
   }
  },
  "combo_sent": "2026-12-19T00:19:16.563552+00:00",
- "fc_sim_sent": "2026-12-18T20:28:05.527926+00:00",
- "fc_sim_n": 6796,
+ "fc_sim_sent": "2026-12-19T02:51:19.828932+00:00",
+ "fc_sim_n": 6832,
  "kambi_ok": [
   "G1|2026-12-16|Atromitos|AEK",
   "T1|2026-12-18|Kasimpasa|Fenerbahce",
