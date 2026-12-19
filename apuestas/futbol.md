@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 19:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 19/12/2026 20:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Basel vs Zurich — 19/12 · 20:30
 
@@ -8573,6 +8573,163 @@ Faltas 9.0 - 7.5: total +21.5 12% · PSV Eindhoven +10.5 30% · Zwolle +11.5 9%
 Tiros a puerta 9.4 - 3.4: total +10.5 71% · PSV Eindhoven +5.5 87% · Zwolle +5.5 15%  
 🧩 Crear apuesta: Menos de 11.5 faltas de Zwolle + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 2.5 goles → prob. 67%, cuota justa 1.49 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 11.5 faltas de Zwolle + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 2.5 goles + Más de 5.5 córners de PSV Eindhoven + Menos de 2.5 tarjetas de Zwolle → prob. 41%, cuota justa 2.46  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 2.5 tarjetas de Zwolle): cuota Unibet aprox. 1.50 (producto de piernas) · prob. 62% · ventaja -7%  
+
+## PSV Eindhoven vs Zwolle — 20/12 · 20:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 9.5 córners de PSV Eindhoven** @ **2.70** (Unibet) · prob 36% vs casas 34% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 3.49 - 0.94)  
+1 87% · X 9% · 2 4%  
+1X 96% · X2 13% · 12 91%  
++1.5 94% · +2.5 82% · +3.5 64% · Ambos marcan 59%  
+Marcadores: 3-0 8% · 3-1 8% · 4-0 7% · 2-0 7%  
+🔎 **Claves**  
+• Forma: PSV Eindhoven ✅✅✅✅✅ | Zwolle ➖✅➖➖❌  
+• H2H: 26 desde 2012: 22V-1E-3D · 4.2 goles/partido · +2.5 en 92%  
+• Bajas: PSV Eindhoven: 2 fuera, 5 duda (Ivan Perisic, Jerdy Schouten); Zwolle: 0 fuera, 2 duda  
+• Favorito de las casas: PSV Eindhoven @ 1.15  
+📐 **Estadísticas esperadas**  
+Córners 8.6 - 3.2: total +10.5 62% · PSV Eindhoven +5.5 77% · Zwolle +4.5 24%  
+Tarjetas 1.0 - 1.7: total +3.5 29% · PSV Eindhoven +1.5 27% · Zwolle +2.5 24%  
+Faltas 9.0 - 7.5: total +21.5 12% · PSV Eindhoven +10.5 30% · Zwolle +11.5 9%  
+Tiros a puerta 9.4 - 3.4: total +10.5 71% · PSV Eindhoven +5.5 87% · Zwolle +5.5 15%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Zwolle + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 2.5 goles → prob. 67%, cuota justa 1.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Zwolle + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 2.5 goles + Más de 5.5 córners de PSV Eindhoven + Menos de 2.5 tarjetas de Zwolle → prob. 41%, cuota justa 2.46  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 2.5 tarjetas de Zwolle): cuota Unibet aprox. 1.50 (producto de piernas) · prob. 62% · ventaja -7%  
+
+## PSV Eindhoven vs Zwolle — 20/12 · 20:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 11.5 córners de PSV Eindhoven** @ **1.15** (Unibet) · prob 79% vs casas 79% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 3.49 - 0.94)  
+1 87% · X 9% · 2 4%  
+1X 96% · X2 13% · 12 91%  
++1.5 94% · +2.5 82% · +3.5 64% · Ambos marcan 59%  
+Marcadores: 3-0 8% · 3-1 8% · 4-0 7% · 2-0 7%  
+🔎 **Claves**  
+• Forma: PSV Eindhoven ✅✅✅✅✅ | Zwolle ➖✅➖➖❌  
+• H2H: 26 desde 2012: 22V-1E-3D · 4.2 goles/partido · +2.5 en 92%  
+• Bajas: PSV Eindhoven: 2 fuera, 5 duda (Ivan Perisic, Jerdy Schouten); Zwolle: 0 fuera, 2 duda  
+• Favorito de las casas: PSV Eindhoven @ 1.15  
+📐 **Estadísticas esperadas**  
+Córners 8.6 - 3.2: total +10.5 62% · PSV Eindhoven +5.5 77% · Zwolle +4.5 24%  
+Tarjetas 1.0 - 1.7: total +3.5 29% · PSV Eindhoven +1.5 27% · Zwolle +2.5 24%  
+Faltas 9.0 - 7.5: total +21.5 12% · PSV Eindhoven +10.5 30% · Zwolle +11.5 9%  
+Tiros a puerta 9.4 - 3.4: total +10.5 71% · PSV Eindhoven +5.5 87% · Zwolle +5.5 15%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Zwolle + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 2.5 goles → prob. 67%, cuota justa 1.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Zwolle + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 2.5 goles + Más de 5.5 córners de PSV Eindhoven + Menos de 2.5 tarjetas de Zwolle → prob. 41%, cuota justa 2.46  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 2.5 tarjetas de Zwolle): cuota Unibet aprox. 1.50 (producto de piernas) · prob. 62% · ventaja -7%  
+
+## PSV Eindhoven vs Zwolle — 20/12 · 20:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 4.5 córners de Zwolle** @ **1.18** (Unibet) · prob 77% vs casas 77% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 3.49 - 0.94)  
+1 87% · X 9% · 2 4%  
+1X 96% · X2 13% · 12 91%  
++1.5 94% · +2.5 82% · +3.5 64% · Ambos marcan 59%  
+Marcadores: 3-0 8% · 3-1 8% · 4-0 7% · 2-0 7%  
+🔎 **Claves**  
+• Forma: PSV Eindhoven ✅✅✅✅✅ | Zwolle ➖✅➖➖❌  
+• H2H: 26 desde 2012: 22V-1E-3D · 4.2 goles/partido · +2.5 en 92%  
+• Bajas: PSV Eindhoven: 2 fuera, 5 duda (Ivan Perisic, Jerdy Schouten); Zwolle: 0 fuera, 2 duda  
+• Favorito de las casas: PSV Eindhoven @ 1.15  
+📐 **Estadísticas esperadas**  
+Córners 8.6 - 3.2: total +10.5 62% · PSV Eindhoven +5.5 77% · Zwolle +4.5 24%  
+Tarjetas 1.0 - 1.7: total +3.5 29% · PSV Eindhoven +1.5 27% · Zwolle +2.5 24%  
+Faltas 9.0 - 7.5: total +21.5 12% · PSV Eindhoven +10.5 30% · Zwolle +11.5 9%  
+Tiros a puerta 9.4 - 3.4: total +10.5 71% · PSV Eindhoven +5.5 87% · Zwolle +5.5 15%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Zwolle + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 2.5 goles → prob. 67%, cuota justa 1.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Zwolle + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 2.5 goles + Más de 5.5 córners de PSV Eindhoven + Menos de 2.5 tarjetas de Zwolle → prob. 41%, cuota justa 2.46  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 2.5 tarjetas de Zwolle): cuota Unibet aprox. 1.50 (producto de piernas) · prob. 62% · ventaja -7%  
+
+## PSV Eindhoven vs Zwolle — 20/12 · 20:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 3.5 córners de Zwolle** @ **2.60** (Unibet) · prob 37% vs casas 36% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 3.49 - 0.94)  
+1 87% · X 9% · 2 4%  
+1X 96% · X2 13% · 12 91%  
++1.5 94% · +2.5 82% · +3.5 64% · Ambos marcan 59%  
+Marcadores: 3-0 8% · 3-1 8% · 4-0 7% · 2-0 7%  
+🔎 **Claves**  
+• Forma: PSV Eindhoven ✅✅✅✅✅ | Zwolle ➖✅➖➖❌  
+• H2H: 26 desde 2012: 22V-1E-3D · 4.2 goles/partido · +2.5 en 92%  
+• Bajas: PSV Eindhoven: 2 fuera, 5 duda (Ivan Perisic, Jerdy Schouten); Zwolle: 0 fuera, 2 duda  
+• Favorito de las casas: PSV Eindhoven @ 1.15  
+📐 **Estadísticas esperadas**  
+Córners 8.6 - 3.2: total +10.5 62% · PSV Eindhoven +5.5 77% · Zwolle +4.5 24%  
+Tarjetas 1.0 - 1.7: total +3.5 29% · PSV Eindhoven +1.5 27% · Zwolle +2.5 24%  
+Faltas 9.0 - 7.5: total +21.5 12% · PSV Eindhoven +10.5 30% · Zwolle +11.5 9%  
+Tiros a puerta 9.4 - 3.4: total +10.5 71% · PSV Eindhoven +5.5 87% · Zwolle +5.5 15%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Zwolle + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 2.5 goles → prob. 67%, cuota justa 1.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Zwolle + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 2.5 goles + Más de 5.5 córners de PSV Eindhoven + Menos de 2.5 tarjetas de Zwolle → prob. 41%, cuota justa 2.46  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 2.5 tarjetas de Zwolle): cuota Unibet aprox. 1.50 (producto de piernas) · prob. 62% · ventaja -7%  
+
+## PSV Eindhoven vs Zwolle — 20/12 · 20:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 14.5 córners** @ **1.17** (Unibet) · prob 78% vs casas 78% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 3.49 - 0.94)  
+1 87% · X 9% · 2 4%  
+1X 96% · X2 13% · 12 91%  
++1.5 94% · +2.5 82% · +3.5 64% · Ambos marcan 59%  
+Marcadores: 3-0 8% · 3-1 8% · 4-0 7% · 2-0 7%  
+🔎 **Claves**  
+• Forma: PSV Eindhoven ✅✅✅✅✅ | Zwolle ➖✅➖➖❌  
+• H2H: 26 desde 2012: 22V-1E-3D · 4.2 goles/partido · +2.5 en 92%  
+• Bajas: PSV Eindhoven: 2 fuera, 5 duda (Ivan Perisic, Jerdy Schouten); Zwolle: 0 fuera, 2 duda  
+• Favorito de las casas: PSV Eindhoven @ 1.15  
+📐 **Estadísticas esperadas**  
+Córners 8.6 - 3.2: total +10.5 62% · PSV Eindhoven +5.5 77% · Zwolle +4.5 24%  
+Tarjetas 1.0 - 1.7: total +3.5 29% · PSV Eindhoven +1.5 27% · Zwolle +2.5 24%  
+Faltas 9.0 - 7.5: total +21.5 12% · PSV Eindhoven +10.5 30% · Zwolle +11.5 9%  
+Tiros a puerta 9.4 - 3.4: total +10.5 71% · PSV Eindhoven +5.5 87% · Zwolle +5.5 15%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Zwolle + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 2.5 goles → prob. 67%, cuota justa 1.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Zwolle + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 2.5 goles + Más de 5.5 córners de PSV Eindhoven + Menos de 2.5 tarjetas de Zwolle → prob. 41%, cuota justa 2.46  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 2.5 tarjetas de Zwolle): cuota Unibet aprox. 1.50 (producto de piernas) · prob. 62% · ventaja -7%  
+
+## PSV Eindhoven vs Zwolle — 20/12 · 20:00
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 11.5 córners** @ **2.05** (Unibet) · prob 48% vs casas 45% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 3.49 - 0.94)  
+1 87% · X 9% · 2 4%  
+1X 96% · X2 13% · 12 91%  
++1.5 94% · +2.5 82% · +3.5 64% · Ambos marcan 59%  
+Marcadores: 3-0 8% · 3-1 8% · 4-0 7% · 2-0 7%  
+🔎 **Claves**  
+• Forma: PSV Eindhoven ✅✅✅✅✅ | Zwolle ➖✅➖➖❌  
+• H2H: 26 desde 2012: 22V-1E-3D · 4.2 goles/partido · +2.5 en 92%  
+• Bajas: PSV Eindhoven: 2 fuera, 5 duda (Ivan Perisic, Jerdy Schouten); Zwolle: 0 fuera, 2 duda  
+• Favorito de las casas: PSV Eindhoven @ 1.15  
+📐 **Estadísticas esperadas**  
+Córners 8.6 - 3.2: total +10.5 62% · PSV Eindhoven +5.5 77% · Zwolle +4.5 24%  
+Tarjetas 1.0 - 1.7: total +3.5 29% · PSV Eindhoven +1.5 27% · Zwolle +2.5 24%  
+Faltas 9.0 - 7.5: total +21.5 12% · PSV Eindhoven +10.5 30% · Zwolle +11.5 9%  
+Tiros a puerta 9.4 - 3.4: total +10.5 71% · PSV Eindhoven +5.5 87% · Zwolle +5.5 15%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Zwolle + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 2.5 goles → prob. 67%, cuota justa 1.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Zwolle + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 2.5 goles + Más de 5.5 córners de PSV Eindhoven + Menos de 2.5 tarjetas de Zwolle → prob. 41%, cuota justa 2.46  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 2.5 tarjetas de Zwolle): cuota Unibet aprox. 1.50 (producto de piernas) · prob. 62% · ventaja -7%  
 
 ## Atalanta vs Napoli — 20/12 · 20:45
 
