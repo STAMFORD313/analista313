@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 12:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 19/12/2026 12:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Karlsruhe vs Dresden — 19/12 · 13:00
 
@@ -10887,6 +10887,163 @@ Faltas 14.3 - 14.7: total +22.5 86% · Fiorentina +11.5 75% · Bologna +11.5 77%
 Tiros a puerta 4.7 - 4.2: total +9.5 40% · Fiorentina +5.5 34% · Bologna +4.5 40%  
 🧩 Crear apuesta: Más de 22.5 faltas + Menos de 5.5 tiros a puerta de Fiorentina + Menos de 4.5 córners de Bologna → prob. 35%, cuota justa 2.82 (solo vale si la casa paga más)  
 🚀 Combinada larga: Más de 22.5 faltas + Menos de 5.5 tiros a puerta de Fiorentina + Menos de 4.5 córners de Bologna + Menos de 2.5 tarjetas de Bologna → prob. 21%, cuota justa 4.70  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Bologna + Menos de 2.5 tarjetas de Bologna): cuota Unibet aprox. 2.72 (producto de piernas) · prob. 39% · ventaja +6% → 1 u en la banca de simulación  
+
+## Fiorentina vs Bologna — 20/12 · 12:30
+
+👀 candidata · 🇮🇹 Serie A · **Más de 5.5 córners de Fiorentina** @ **2.38** (Unibet) · prob 41% vs casas 39% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 1.29)  
+1 35% · X 30% · 2 35%  
+1X 65% · X2 65% · 12 70%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 1-0 9% · 0-1 9% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Fiorentina ➖❌❌✅❌ | Bologna ✅➖➖✅❌  
+• H2H: 34 desde 2008: 17V-10E-7D · 2.4 goles/partido · +2.5 en 47%  
+• Bajas: Fiorentina: 3 fuera, 3 duda (Giovanni Fabbian, Luca Ranieri, Fabiano Parisi); Bologna: 3 fuera, 2 duda (Tommaso Pobega, Emil Holm, Thijs Dallinga)  
+• Favorito de las casas: Fiorentina @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 3.9: total +9.5 46% · Fiorentina +5.5 44% · Bologna +4.5 36%  
+Tarjetas 1.8 - 2.2: total +3.5 55% · Fiorentina +1.5 53% · Bologna +2.5 37%  
+Faltas 14.3 - 14.7: total +22.5 86% · Fiorentina +11.5 75% · Bologna +11.5 77%  
+Tiros a puerta 4.7 - 4.2: total +9.5 40% · Fiorentina +5.5 34% · Bologna +4.5 40%  
+🧩 Crear apuesta: Más de 22.5 faltas + Menos de 5.5 tiros a puerta de Fiorentina + Menos de 4.5 córners de Bologna → prob. 35%, cuota justa 2.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 22.5 faltas + Menos de 5.5 tiros a puerta de Fiorentina + Menos de 4.5 córners de Bologna + Menos de 2.5 tarjetas de Bologna → prob. 21%, cuota justa 4.70  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Bologna + Menos de 2.5 tarjetas de Bologna): cuota Unibet aprox. 2.72 (producto de piernas) · prob. 39% · ventaja +6% → 1 u en la banca de simulación  
+
+## Fiorentina vs Bologna — 20/12 · 12:30
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 8.5 córners de Fiorentina** @ **1.08** (Unibet) · prob 86% vs casas 85% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 1.29)  
+1 35% · X 30% · 2 35%  
+1X 65% · X2 65% · 12 70%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 1-0 9% · 0-1 9% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Fiorentina ➖❌❌✅❌ | Bologna ✅➖➖✅❌  
+• H2H: 34 desde 2008: 17V-10E-7D · 2.4 goles/partido · +2.5 en 47%  
+• Bajas: Fiorentina: 3 fuera, 3 duda (Giovanni Fabbian, Luca Ranieri, Fabiano Parisi); Bologna: 3 fuera, 2 duda (Tommaso Pobega, Emil Holm, Thijs Dallinga)  
+• Favorito de las casas: Fiorentina @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 3.9: total +9.5 46% · Fiorentina +5.5 44% · Bologna +4.5 36%  
+Tarjetas 1.8 - 2.2: total +3.5 55% · Fiorentina +1.5 53% · Bologna +2.5 37%  
+Faltas 14.3 - 14.7: total +22.5 86% · Fiorentina +11.5 75% · Bologna +11.5 77%  
+Tiros a puerta 4.7 - 4.2: total +9.5 40% · Fiorentina +5.5 34% · Bologna +4.5 40%  
+🧩 Crear apuesta: Más de 22.5 faltas + Menos de 5.5 tiros a puerta de Fiorentina + Menos de 4.5 córners de Bologna → prob. 35%, cuota justa 2.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 22.5 faltas + Menos de 5.5 tiros a puerta de Fiorentina + Menos de 4.5 córners de Bologna + Menos de 2.5 tarjetas de Bologna → prob. 21%, cuota justa 4.70  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Bologna + Menos de 2.5 tarjetas de Bologna): cuota Unibet aprox. 2.72 (producto de piernas) · prob. 39% · ventaja +6% → 1 u en la banca de simulación  
+
+## Fiorentina vs Bologna — 20/12 · 12:30
+
+👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners** @ **1.15** (Unibet) · prob 80% vs casas 79% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 1.29)  
+1 35% · X 30% · 2 35%  
+1X 65% · X2 65% · 12 70%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 1-0 9% · 0-1 9% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Fiorentina ➖❌❌✅❌ | Bologna ✅➖➖✅❌  
+• H2H: 34 desde 2008: 17V-10E-7D · 2.4 goles/partido · +2.5 en 47%  
+• Bajas: Fiorentina: 3 fuera, 3 duda (Giovanni Fabbian, Luca Ranieri, Fabiano Parisi); Bologna: 3 fuera, 2 duda (Tommaso Pobega, Emil Holm, Thijs Dallinga)  
+• Favorito de las casas: Fiorentina @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 3.9: total +9.5 46% · Fiorentina +5.5 44% · Bologna +4.5 36%  
+Tarjetas 1.8 - 2.2: total +3.5 55% · Fiorentina +1.5 53% · Bologna +2.5 37%  
+Faltas 14.3 - 14.7: total +22.5 86% · Fiorentina +11.5 75% · Bologna +11.5 77%  
+Tiros a puerta 4.7 - 4.2: total +9.5 40% · Fiorentina +5.5 34% · Bologna +4.5 40%  
+🧩 Crear apuesta: Más de 22.5 faltas + Menos de 5.5 tiros a puerta de Fiorentina + Menos de 4.5 córners de Bologna → prob. 35%, cuota justa 2.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 22.5 faltas + Menos de 5.5 tiros a puerta de Fiorentina + Menos de 4.5 córners de Bologna + Menos de 2.5 tarjetas de Bologna → prob. 21%, cuota justa 4.70  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Bologna + Menos de 2.5 tarjetas de Bologna): cuota Unibet aprox. 2.72 (producto de piernas) · prob. 39% · ventaja +6% → 1 u en la banca de simulación  
+
+## Fiorentina vs Bologna — 20/12 · 12:30
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 11.5 córners** @ **1.30** (Unibet) · prob 73% vs casas 71% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 1.29)  
+1 35% · X 30% · 2 35%  
+1X 65% · X2 65% · 12 70%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 1-0 9% · 0-1 9% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Fiorentina ➖❌❌✅❌ | Bologna ✅➖➖✅❌  
+• H2H: 34 desde 2008: 17V-10E-7D · 2.4 goles/partido · +2.5 en 47%  
+• Bajas: Fiorentina: 3 fuera, 3 duda (Giovanni Fabbian, Luca Ranieri, Fabiano Parisi); Bologna: 3 fuera, 2 duda (Tommaso Pobega, Emil Holm, Thijs Dallinga)  
+• Favorito de las casas: Fiorentina @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 3.9: total +9.5 46% · Fiorentina +5.5 44% · Bologna +4.5 36%  
+Tarjetas 1.8 - 2.2: total +3.5 55% · Fiorentina +1.5 53% · Bologna +2.5 37%  
+Faltas 14.3 - 14.7: total +22.5 86% · Fiorentina +11.5 75% · Bologna +11.5 77%  
+Tiros a puerta 4.7 - 4.2: total +9.5 40% · Fiorentina +5.5 34% · Bologna +4.5 40%  
+🧩 Crear apuesta: Más de 22.5 faltas + Menos de 5.5 tiros a puerta de Fiorentina + Menos de 4.5 córners de Bologna → prob. 35%, cuota justa 2.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 22.5 faltas + Menos de 5.5 tiros a puerta de Fiorentina + Menos de 4.5 córners de Bologna + Menos de 2.5 tarjetas de Bologna → prob. 21%, cuota justa 4.70  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Bologna + Menos de 2.5 tarjetas de Bologna): cuota Unibet aprox. 2.72 (producto de piernas) · prob. 39% · ventaja +6% → 1 u en la banca de simulación  
+
+## Fiorentina vs Bologna — 20/12 · 12:30
+
+👀 candidata · 🇮🇹 Serie A · **Más de 1.5 córners de Bologna** @ **1.05** (Unibet) · prob 87% vs casas 87% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 1.29)  
+1 35% · X 30% · 2 35%  
+1X 65% · X2 65% · 12 70%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 1-0 9% · 0-1 9% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Fiorentina ➖❌❌✅❌ | Bologna ✅➖➖✅❌  
+• H2H: 34 desde 2008: 17V-10E-7D · 2.4 goles/partido · +2.5 en 47%  
+• Bajas: Fiorentina: 3 fuera, 3 duda (Giovanni Fabbian, Luca Ranieri, Fabiano Parisi); Bologna: 3 fuera, 2 duda (Tommaso Pobega, Emil Holm, Thijs Dallinga)  
+• Favorito de las casas: Fiorentina @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 3.9: total +9.5 46% · Fiorentina +5.5 44% · Bologna +4.5 36%  
+Tarjetas 1.8 - 2.2: total +3.5 55% · Fiorentina +1.5 53% · Bologna +2.5 37%  
+Faltas 14.3 - 14.7: total +22.5 86% · Fiorentina +11.5 75% · Bologna +11.5 77%  
+Tiros a puerta 4.7 - 4.2: total +9.5 40% · Fiorentina +5.5 34% · Bologna +4.5 40%  
+🧩 Crear apuesta: Más de 22.5 faltas + Menos de 5.5 tiros a puerta de Fiorentina + Menos de 4.5 córners de Bologna → prob. 35%, cuota justa 2.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 22.5 faltas + Menos de 5.5 tiros a puerta de Fiorentina + Menos de 4.5 córners de Bologna + Menos de 2.5 tarjetas de Bologna → prob. 21%, cuota justa 4.70  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Bologna + Menos de 2.5 tarjetas de Bologna): cuota Unibet aprox. 2.72 (producto de piernas) · prob. 39% · ventaja +6% → 1 u en la banca de simulación  
+
+## Fiorentina vs Bologna — 20/12 · 12:30
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 3.5 córners de Bologna** @ **2.40** (Unibet) · prob 43% vs casas 38% · ventaja +3%
+
+- ❌ Valor: ventaja +3% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 1.29)  
+1 35% · X 30% · 2 35%  
+1X 65% · X2 65% · 12 70%  
++1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 54%  
+Marcadores: 1-1 13% · 1-0 9% · 0-1 9% · 2-1 8%  
+🔎 **Claves**  
+• Forma: Fiorentina ➖❌❌✅❌ | Bologna ✅➖➖✅❌  
+• H2H: 34 desde 2008: 17V-10E-7D · 2.4 goles/partido · +2.5 en 47%  
+• Bajas: Fiorentina: 3 fuera, 3 duda (Giovanni Fabbian, Luca Ranieri, Fabiano Parisi); Bologna: 3 fuera, 2 duda (Tommaso Pobega, Emil Holm, Thijs Dallinga)  
+• Favorito de las casas: Fiorentina @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 3.9: total +9.5 46% · Fiorentina +5.5 44% · Bologna +4.5 36%  
+Tarjetas 1.8 - 2.2: total +3.5 55% · Fiorentina +1.5 53% · Bologna +2.5 37%  
+Faltas 14.3 - 14.7: total +22.5 86% · Fiorentina +11.5 75% · Bologna +11.5 77%  
+Tiros a puerta 4.7 - 4.2: total +9.5 40% · Fiorentina +5.5 34% · Bologna +4.5 40%  
+🧩 Crear apuesta: Más de 22.5 faltas + Menos de 5.5 tiros a puerta de Fiorentina + Menos de 4.5 córners de Bologna → prob. 35%, cuota justa 2.82 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 22.5 faltas + Menos de 5.5 tiros a puerta de Fiorentina + Menos de 4.5 córners de Bologna + Menos de 2.5 tarjetas de Bologna → prob. 21%, cuota justa 4.70  
+🎯 Simulada (con cuota: Menos de 4.5 córners de Bologna + Menos de 2.5 tarjetas de Bologna): cuota Unibet aprox. 2.72 (producto de piernas) · prob. 39% · ventaja +6% → 1 u en la banca de simulación  
 
 ## Aberdeen vs Celtic — 20/12 · 13:00
 
