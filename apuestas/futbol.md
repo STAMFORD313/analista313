@@ -1,238 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 13:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Sevilla vs Santander — 19/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga · **Gana Sevilla** @ **1.55** (Bwin) · prob 63% vs casas 63% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.85 - 1.20)  
-1 51% · X 27% · 2 22%  
-1X 78% · X2 49% · 12 73%  
-+1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 59%  
-Marcadores: 1-1 11% · 2-1 10% · 1-0 8% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Sevilla ➖➖✅✅➖ | Santander ✅✅✅❌➖  
-• H2H: 14 desde 2005: 6V-5E-3D · 2.9 goles/partido · +2.5 en 57%  
-• Bajas: Sevilla: 1 fuera, 5 duda (Isaac Romero); Santander: 4 fuera, 2 duda (Pablo Ramon, Alvaro Mantilla, Maguette Gueye)  
-• Favorito de las casas: Sevilla @ 1.55  
-📐 **Estadísticas esperadas**  
-Córners 6.4 - 3.4: total +10.5 38% · Sevilla +5.5 56% · Santander +4.5 26%  
-Tarjetas 2.4 - 2.5: total +4.5 53% · Sevilla +2.5 42% · Santander +2.5 46%  
-Faltas 14.1 - 10.9: total +25.5 45% · Sevilla +12.5 64% · Santander +12.5 31%  
-Tiros a puerta 6.2 - 3.4: total +9.5 48% · Sevilla +5.5 56% · Santander +4.5 27%  
-🧩 Crear apuesta: Menos de 4.5 córners de Santander + Menos de 4.5 tiros a puerta de Santander + Menos de 12.5 faltas de Santander → prob. 38%, cuota justa 2.62 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Santander + Menos de 4.5 tiros a puerta de Santander + Menos de 12.5 faltas de Santander + Más de 2.5 goles + Menos de 2.5 tarjetas de Sevilla → prob. 13%, cuota justa 7.94  
-
-## Sabadell vs Las Palmas — 19/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Las Palmas +0.5 (hándicap asiático)** @ **1.90** (mejor del mercado) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.21 - 0.92)  
-1 35% · X 32% · 2 34%  
-1X 66% · X2 65% · 12 68%  
-+1.5 64% · +2.5 36% · +3.5 17% · Ambos marcan 43%  
-Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Sabadell ❌➖➖➖➖ | Las Palmas ❌✅✅❌➖  
-• H2H: 10 desde 2012: 2V-3E-5D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Sabadell: sin bajas; Las Palmas: sin bajas  
-• Favorito de las casas: Sabadell @ 1.90  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 3.6: total +9.5 45% · Sabadell +5.5 48% · Las Palmas +4.5 31%  
-Tarjetas 2.6 - 2.9: total +6.5 31% · Sabadell +2.5 47% · Las Palmas +3.5 32%  
-Faltas 17.3 - 10.6: total +27.5 51% · Sabadell +14.5 72% · Las Palmas +13.5 20%  
-Tiros a puerta 4.9 - 3.3: total +8.5 43% · Sabadell +5.5 36% · Las Palmas +4.5 25%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 tiros a puerta de Las Palmas + Menos de 6.5 tarjetas → prob. 44%, cuota justa 2.30 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 tiros a puerta de Las Palmas + Menos de 6.5 tarjetas + Menos de 4.5 córners de Las Palmas + Menos de 2.5 goles → prob. 21%, cuota justa 4.69  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Las Palmas + Menos de 2.5 goles): cuota Unibet aprox. 2.28 (producto de piernas) · prob. 44% · ventaja +0%  
-
-## Sabadell vs Las Palmas — 19/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 8.5 córners** @ **1.71** (Unibet) · prob 56% vs casas 54% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.21 - 0.92)  
-1 35% · X 32% · 2 34%  
-1X 66% · X2 65% · 12 68%  
-+1.5 64% · +2.5 36% · +3.5 17% · Ambos marcan 43%  
-Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Sabadell ❌➖➖➖➖ | Las Palmas ❌✅✅❌➖  
-• H2H: 10 desde 2012: 2V-3E-5D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Sabadell: sin bajas; Las Palmas: sin bajas  
-• Favorito de las casas: Sabadell @ 1.90  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 3.6: total +9.5 45% · Sabadell +5.5 48% · Las Palmas +4.5 31%  
-Tarjetas 2.6 - 2.9: total +6.5 31% · Sabadell +2.5 47% · Las Palmas +3.5 32%  
-Faltas 17.3 - 10.6: total +27.5 51% · Sabadell +14.5 72% · Las Palmas +13.5 20%  
-Tiros a puerta 4.9 - 3.3: total +8.5 43% · Sabadell +5.5 36% · Las Palmas +4.5 25%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 tiros a puerta de Las Palmas + Menos de 6.5 tarjetas → prob. 44%, cuota justa 2.30 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 tiros a puerta de Las Palmas + Menos de 6.5 tarjetas + Menos de 4.5 córners de Las Palmas + Menos de 2.5 goles → prob. 21%, cuota justa 4.69  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Las Palmas + Menos de 2.5 goles): cuota Unibet aprox. 2.28 (producto de piernas) · prob. 44% · ventaja +0%  
-
-## Sabadell vs Las Palmas — 19/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 10.5 córners** @ **1.35** (Unibet) · prob 67% vs casas 68% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.21 - 0.92)  
-1 35% · X 32% · 2 34%  
-1X 66% · X2 65% · 12 68%  
-+1.5 64% · +2.5 36% · +3.5 17% · Ambos marcan 43%  
-Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Sabadell ❌➖➖➖➖ | Las Palmas ❌✅✅❌➖  
-• H2H: 10 desde 2012: 2V-3E-5D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Sabadell: sin bajas; Las Palmas: sin bajas  
-• Favorito de las casas: Sabadell @ 1.90  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 3.6: total +9.5 45% · Sabadell +5.5 48% · Las Palmas +4.5 31%  
-Tarjetas 2.6 - 2.9: total +6.5 31% · Sabadell +2.5 47% · Las Palmas +3.5 32%  
-Faltas 17.3 - 10.6: total +27.5 51% · Sabadell +14.5 72% · Las Palmas +13.5 20%  
-Tiros a puerta 4.9 - 3.3: total +8.5 43% · Sabadell +5.5 36% · Las Palmas +4.5 25%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 tiros a puerta de Las Palmas + Menos de 6.5 tarjetas → prob. 44%, cuota justa 2.30 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 tiros a puerta de Las Palmas + Menos de 6.5 tarjetas + Menos de 4.5 córners de Las Palmas + Menos de 2.5 goles → prob. 21%, cuota justa 4.69  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Las Palmas + Menos de 2.5 goles): cuota Unibet aprox. 2.28 (producto de piernas) · prob. 44% · ventaja +0%  
-
-## Sabadell vs Las Palmas — 19/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 2.5 córners de Las Palmas** @ **1.44** (Unibet) · prob 64% vs casas 63% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.21 - 0.92)  
-1 35% · X 32% · 2 34%  
-1X 66% · X2 65% · 12 68%  
-+1.5 64% · +2.5 36% · +3.5 17% · Ambos marcan 43%  
-Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Sabadell ❌➖➖➖➖ | Las Palmas ❌✅✅❌➖  
-• H2H: 10 desde 2012: 2V-3E-5D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Sabadell: sin bajas; Las Palmas: sin bajas  
-• Favorito de las casas: Sabadell @ 1.90  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 3.6: total +9.5 45% · Sabadell +5.5 48% · Las Palmas +4.5 31%  
-Tarjetas 2.6 - 2.9: total +6.5 31% · Sabadell +2.5 47% · Las Palmas +3.5 32%  
-Faltas 17.3 - 10.6: total +27.5 51% · Sabadell +14.5 72% · Las Palmas +13.5 20%  
-Tiros a puerta 4.9 - 3.3: total +8.5 43% · Sabadell +5.5 36% · Las Palmas +4.5 25%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 tiros a puerta de Las Palmas + Menos de 6.5 tarjetas → prob. 44%, cuota justa 2.30 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 tiros a puerta de Las Palmas + Menos de 6.5 tarjetas + Menos de 4.5 córners de Las Palmas + Menos de 2.5 goles → prob. 21%, cuota justa 4.69  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Las Palmas + Menos de 2.5 goles): cuota Unibet aprox. 2.28 (producto de piernas) · prob. 44% · ventaja +0%  
-
-## Sabadell vs Las Palmas — 19/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 4.5 córners de Las Palmas** @ **1.32** (Unibet) · prob 69% vs casas 69% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.21 - 0.92)  
-1 35% · X 32% · 2 34%  
-1X 66% · X2 65% · 12 68%  
-+1.5 64% · +2.5 36% · +3.5 17% · Ambos marcan 43%  
-Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Sabadell ❌➖➖➖➖ | Las Palmas ❌✅✅❌➖  
-• H2H: 10 desde 2012: 2V-3E-5D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Sabadell: sin bajas; Las Palmas: sin bajas  
-• Favorito de las casas: Sabadell @ 1.90  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 3.6: total +9.5 45% · Sabadell +5.5 48% · Las Palmas +4.5 31%  
-Tarjetas 2.6 - 2.9: total +6.5 31% · Sabadell +2.5 47% · Las Palmas +3.5 32%  
-Faltas 17.3 - 10.6: total +27.5 51% · Sabadell +14.5 72% · Las Palmas +13.5 20%  
-Tiros a puerta 4.9 - 3.3: total +8.5 43% · Sabadell +5.5 36% · Las Palmas +4.5 25%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 tiros a puerta de Las Palmas + Menos de 6.5 tarjetas → prob. 44%, cuota justa 2.30 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 tiros a puerta de Las Palmas + Menos de 6.5 tarjetas + Menos de 4.5 córners de Las Palmas + Menos de 2.5 goles → prob. 21%, cuota justa 4.69  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Las Palmas + Menos de 2.5 goles): cuota Unibet aprox. 2.28 (producto de piernas) · prob. 44% · ventaja +0%  
-
-## Sabadell vs Las Palmas — 19/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 4.5 córners de Sabadell** @ **1.56** (Unibet) · prob 60% vs casas 58% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.21 - 0.92)  
-1 35% · X 32% · 2 34%  
-1X 66% · X2 65% · 12 68%  
-+1.5 64% · +2.5 36% · +3.5 17% · Ambos marcan 43%  
-Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Sabadell ❌➖➖➖➖ | Las Palmas ❌✅✅❌➖  
-• H2H: 10 desde 2012: 2V-3E-5D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Sabadell: sin bajas; Las Palmas: sin bajas  
-• Favorito de las casas: Sabadell @ 1.90  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 3.6: total +9.5 45% · Sabadell +5.5 48% · Las Palmas +4.5 31%  
-Tarjetas 2.6 - 2.9: total +6.5 31% · Sabadell +2.5 47% · Las Palmas +3.5 32%  
-Faltas 17.3 - 10.6: total +27.5 51% · Sabadell +14.5 72% · Las Palmas +13.5 20%  
-Tiros a puerta 4.9 - 3.3: total +8.5 43% · Sabadell +5.5 36% · Las Palmas +4.5 25%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 tiros a puerta de Las Palmas + Menos de 6.5 tarjetas → prob. 44%, cuota justa 2.30 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 tiros a puerta de Las Palmas + Menos de 6.5 tarjetas + Menos de 4.5 córners de Las Palmas + Menos de 2.5 goles → prob. 21%, cuota justa 4.69  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Las Palmas + Menos de 2.5 goles): cuota Unibet aprox. 2.28 (producto de piernas) · prob. 44% · ventaja +0%  
-
-## Sabadell vs Las Palmas — 19/12 · 14:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 6.5 córners de Sabadell** @ **1.37** (Unibet) · prob 65% vs casas 66% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.21 - 0.92)  
-1 35% · X 32% · 2 34%  
-1X 66% · X2 65% · 12 68%  
-+1.5 64% · +2.5 36% · +3.5 17% · Ambos marcan 43%  
-Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Sabadell ❌➖➖➖➖ | Las Palmas ❌✅✅❌➖  
-• H2H: 10 desde 2012: 2V-3E-5D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: Sabadell: sin bajas; Las Palmas: sin bajas  
-• Favorito de las casas: Sabadell @ 1.90  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 3.6: total +9.5 45% · Sabadell +5.5 48% · Las Palmas +4.5 31%  
-Tarjetas 2.6 - 2.9: total +6.5 31% · Sabadell +2.5 47% · Las Palmas +3.5 32%  
-Faltas 17.3 - 10.6: total +27.5 51% · Sabadell +14.5 72% · Las Palmas +13.5 20%  
-Tiros a puerta 4.9 - 3.3: total +8.5 43% · Sabadell +5.5 36% · Las Palmas +4.5 25%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 tiros a puerta de Las Palmas + Menos de 6.5 tarjetas → prob. 44%, cuota justa 2.30 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Las Palmas + Menos de 4.5 tiros a puerta de Las Palmas + Menos de 6.5 tarjetas + Menos de 4.5 córners de Las Palmas + Menos de 2.5 goles → prob. 21%, cuota justa 4.69  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Las Palmas + Menos de 2.5 goles): cuota Unibet aprox. 2.28 (producto de piernas) · prob. 44% · ventaja +0%  
-
-## Buyuksehyr vs Erzurumspor — 19/12 · 14:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Buyuksehyr -1 (hándicap asiático)** @ **2.00** (mejor del mercado) · prob 48% vs casas 48% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.23 - 0.83)  
-1 69% · X 20% · 2 11%  
-1X 89% · X2 31% · 12 80%  
-+1.5 81% · +2.5 59% · +3.5 37% · Ambos marcan 51%  
-Marcadores: 2-0 12% · 1-0 10% · 2-1 10% · 1-1 9%  
-🔎 **Claves**  
-• Forma: Buyuksehyr ✅✅✅➖❌ | Erzurumspor ❌❌❌➖❌  
-• H2H: sin precedentes  
-• Bajas: Buyuksehyr: sin bajas; Erzurumspor: 1 fuera, 1 duda (Mustafa Yumlu)  
-• Favorito de las casas: Buyuksehyr @ 1.57  
-📐 **Estadísticas esperadas**  
-Córners 6.2 - 3.4: total +9.5 49% · Buyuksehyr +5.5 54% · Erzurumspor +4.5 28%  
-Tarjetas 1.9 - 2.2: total +4.5 39% · Buyuksehyr +2.5 30% · Erzurumspor +2.5 39%  
-Faltas 12.1 - 11.3: total +26.5 27% · Buyuksehyr +13.5 34% · Erzurumspor +13.5 25%  
-Tiros a puerta 6.5 - 3.2: total +9.5 50% · Buyuksehyr +5.5 60% · Erzurumspor +4.5 24%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Erzurumspor + Menos de 13.5 faltas de Erzurumspor + Menos de 4.5 córners de Erzurumspor → prob. 42%, cuota justa 2.36 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Erzurumspor + Menos de 13.5 faltas de Erzurumspor + Menos de 4.5 córners de Erzurumspor + Menos de 2.5 tarjetas de Buyuksehyr + Más de 2.5 goles → prob. 17%, cuota justa 5.85  
+Actualizado 19/12/2026 14:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Sassuolo vs Parma — 19/12 · 15:00
 
@@ -10345,6 +10113,8 @@ Faltas 12.4 - 12.4: total +25.5 43% · Vallecano +12.5 47% · Malaga +12.5 47%
 Tiros a puerta 6.3 - 3.0: total +9.5 45% · Vallecano +5.5 58% · Malaga +4.5 19%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 tarjetas de Vallecano → prob. 36%, cuota justa 2.78 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 tarjetas de Vallecano + Menos de 2.5 goles + Menos de 25.5 faltas → prob. 13%, cuota justa 7.65  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.82 (producto de piernas) · prob. 36% · ventaja +2%  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles): cuota Unibet aprox. 4.24 (producto de piernas) · prob. 34% · ventaja +46% → 1 u en la banca de simulación  
 
 ## Albacete vs Mallorca — 20/12 · 14:00
 
@@ -10370,6 +10140,7 @@ Faltas 11.7 - 12.4: total +27.5 25% · Albacete +14.5 21% · Mallorca +13.5 37%
 Tiros a puerta 4.4 - 3.5: total +8.5 39% · Albacete +5.5 29% · Mallorca +4.5 27%  
 🧩 Crear apuesta: Menos de 14.5 faltas de Albacete + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Mallorca → prob. 46%, cuota justa 2.20 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 14.5 faltas de Albacete + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Mallorca + Menos de 6.5 tarjetas + Más de 9.5 córners → prob. 20%, cuota justa 5.05  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Más de 9.5 córners): cuota Unibet aprox. 2.72 (producto de piernas) · prob. 44% · ventaja +19% → 1 u en la banca de simulación  
 
 ## Samsunspor vs Gaziantep — 20/12 · 14:00
 
@@ -10395,6 +10166,324 @@ Faltas 15.6 - 12.8: total +26.5 62% · Samsunspor +13.5 68% · Gaziantep +13.5 4
 Tiros a puerta 5.1 - 3.5: total +9.5 36% · Samsunspor +5.5 40% · Gaziantep +4.5 28%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Gaziantep + Menos de 4.5 córners de Gaziantep + Más de 13.5 faltas de Samsunspor → prob. 36%, cuota justa 2.76 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Gaziantep + Menos de 4.5 córners de Gaziantep + Más de 13.5 faltas de Samsunspor + Menos de 2.5 tarjetas de Samsunspor → prob. 22%, cuota justa 4.46  
+
+## Vallecano vs Malaga — 20/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 6.5 córners de Vallecano** @ **2.02** (Unibet) · prob 47% vs casas 46% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.59 - 0.81)  
+1 64% · X 24% · 2 13%  
+1X 87% · X2 36% · 12 76%  
++1.5 70% · +2.5 43% · +3.5 22% · Ambos marcan 45%  
+Marcadores: 1-0 14% · 1-1 12% · 2-0 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Vallecano ❌❌✅✅❌ | Malaga ❌❌❌❌❌  
+• H2H: 14 desde 2011: 5V-3E-6D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: Vallecano: 5 fuera, 2 duda (Pedro Diaz, Unai Lopez, Unai Lopez); Malaga: 3 fuera, 3 duda (Carlos Puga, Rafita, Julen Lobete)  
+• Favorito de las casas: Vallecano @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.8: total +10.5 47% · Vallecano +5.5 60% · Malaga +4.5 33%  
+Tarjetas 2.2 - 2.3: total +4.5 45% · Vallecano +2.5 37% · Malaga +2.5 39%  
+Faltas 12.4 - 12.4: total +25.5 43% · Vallecano +12.5 47% · Malaga +12.5 47%  
+Tiros a puerta 6.3 - 3.0: total +9.5 45% · Vallecano +5.5 58% · Malaga +4.5 19%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 tarjetas de Vallecano → prob. 36%, cuota justa 2.78 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 tarjetas de Vallecano + Menos de 2.5 goles + Menos de 25.5 faltas → prob. 13%, cuota justa 7.65  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.82 (producto de piernas) · prob. 36% · ventaja +2%  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles): cuota Unibet aprox. 4.24 (producto de piernas) · prob. 34% · ventaja +46% → 1 u en la banca de simulación  
+
+## Vallecano vs Malaga — 20/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 10.5 córners de Vallecano** @ **1.09** (Unibet) · prob 86% vs casas 85% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.59 - 0.81)  
+1 64% · X 24% · 2 13%  
+1X 87% · X2 36% · 12 76%  
++1.5 70% · +2.5 43% · +3.5 22% · Ambos marcan 45%  
+Marcadores: 1-0 14% · 1-1 12% · 2-0 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Vallecano ❌❌✅✅❌ | Malaga ❌❌❌❌❌  
+• H2H: 14 desde 2011: 5V-3E-6D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: Vallecano: 5 fuera, 2 duda (Pedro Diaz, Unai Lopez, Unai Lopez); Malaga: 3 fuera, 3 duda (Carlos Puga, Rafita, Julen Lobete)  
+• Favorito de las casas: Vallecano @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.8: total +10.5 47% · Vallecano +5.5 60% · Malaga +4.5 33%  
+Tarjetas 2.2 - 2.3: total +4.5 45% · Vallecano +2.5 37% · Malaga +2.5 39%  
+Faltas 12.4 - 12.4: total +25.5 43% · Vallecano +12.5 47% · Malaga +12.5 47%  
+Tiros a puerta 6.3 - 3.0: total +9.5 45% · Vallecano +5.5 58% · Malaga +4.5 19%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 tarjetas de Vallecano → prob. 36%, cuota justa 2.78 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 tarjetas de Vallecano + Menos de 2.5 goles + Menos de 25.5 faltas → prob. 13%, cuota justa 7.65  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.82 (producto de piernas) · prob. 36% · ventaja +2%  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles): cuota Unibet aprox. 4.24 (producto de piernas) · prob. 34% · ventaja +46% → 1 u en la banca de simulación  
+
+## Vallecano vs Malaga — 20/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 7.5 córners** @ **1.19** (Unibet) · prob 79% vs casas 78% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.59 - 0.81)  
+1 64% · X 24% · 2 13%  
+1X 87% · X2 36% · 12 76%  
++1.5 70% · +2.5 43% · +3.5 22% · Ambos marcan 45%  
+Marcadores: 1-0 14% · 1-1 12% · 2-0 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Vallecano ❌❌✅✅❌ | Malaga ❌❌❌❌❌  
+• H2H: 14 desde 2011: 5V-3E-6D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: Vallecano: 5 fuera, 2 duda (Pedro Diaz, Unai Lopez, Unai Lopez); Malaga: 3 fuera, 3 duda (Carlos Puga, Rafita, Julen Lobete)  
+• Favorito de las casas: Vallecano @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.8: total +10.5 47% · Vallecano +5.5 60% · Malaga +4.5 33%  
+Tarjetas 2.2 - 2.3: total +4.5 45% · Vallecano +2.5 37% · Malaga +2.5 39%  
+Faltas 12.4 - 12.4: total +25.5 43% · Vallecano +12.5 47% · Malaga +12.5 47%  
+Tiros a puerta 6.3 - 3.0: total +9.5 45% · Vallecano +5.5 58% · Malaga +4.5 19%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 tarjetas de Vallecano → prob. 36%, cuota justa 2.78 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 tarjetas de Vallecano + Menos de 2.5 goles + Menos de 25.5 faltas → prob. 13%, cuota justa 7.65  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.82 (producto de piernas) · prob. 36% · ventaja +2%  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles): cuota Unibet aprox. 4.24 (producto de piernas) · prob. 34% · ventaja +46% → 1 u en la banca de simulación  
+
+## Vallecano vs Malaga — 20/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 12.5 córners** @ **1.32** (Unibet) · prob 72% vs casas 70% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.59 - 0.81)  
+1 64% · X 24% · 2 13%  
+1X 87% · X2 36% · 12 76%  
++1.5 70% · +2.5 43% · +3.5 22% · Ambos marcan 45%  
+Marcadores: 1-0 14% · 1-1 12% · 2-0 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Vallecano ❌❌✅✅❌ | Malaga ❌❌❌❌❌  
+• H2H: 14 desde 2011: 5V-3E-6D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: Vallecano: 5 fuera, 2 duda (Pedro Diaz, Unai Lopez, Unai Lopez); Malaga: 3 fuera, 3 duda (Carlos Puga, Rafita, Julen Lobete)  
+• Favorito de las casas: Vallecano @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.8: total +10.5 47% · Vallecano +5.5 60% · Malaga +4.5 33%  
+Tarjetas 2.2 - 2.3: total +4.5 45% · Vallecano +2.5 37% · Malaga +2.5 39%  
+Faltas 12.4 - 12.4: total +25.5 43% · Vallecano +12.5 47% · Malaga +12.5 47%  
+Tiros a puerta 6.3 - 3.0: total +9.5 45% · Vallecano +5.5 58% · Malaga +4.5 19%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 tarjetas de Vallecano → prob. 36%, cuota justa 2.78 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 tarjetas de Vallecano + Menos de 2.5 goles + Menos de 25.5 faltas → prob. 13%, cuota justa 7.65  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.82 (producto de piernas) · prob. 36% · ventaja +2%  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles): cuota Unibet aprox. 4.24 (producto de piernas) · prob. 34% · ventaja +46% → 1 u en la banca de simulación  
+
+## Vallecano vs Malaga — 20/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 1.5 córners de Malaga** @ **1.09** (Unibet) · prob 84% vs casas 84% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.59 - 0.81)  
+1 64% · X 24% · 2 13%  
+1X 87% · X2 36% · 12 76%  
++1.5 70% · +2.5 43% · +3.5 22% · Ambos marcan 45%  
+Marcadores: 1-0 14% · 1-1 12% · 2-0 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Vallecano ❌❌✅✅❌ | Malaga ❌❌❌❌❌  
+• H2H: 14 desde 2011: 5V-3E-6D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: Vallecano: 5 fuera, 2 duda (Pedro Diaz, Unai Lopez, Unai Lopez); Malaga: 3 fuera, 3 duda (Carlos Puga, Rafita, Julen Lobete)  
+• Favorito de las casas: Vallecano @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.8: total +10.5 47% · Vallecano +5.5 60% · Malaga +4.5 33%  
+Tarjetas 2.2 - 2.3: total +4.5 45% · Vallecano +2.5 37% · Malaga +2.5 39%  
+Faltas 12.4 - 12.4: total +25.5 43% · Vallecano +12.5 47% · Malaga +12.5 47%  
+Tiros a puerta 6.3 - 3.0: total +9.5 45% · Vallecano +5.5 58% · Malaga +4.5 19%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 tarjetas de Vallecano → prob. 36%, cuota justa 2.78 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 tarjetas de Vallecano + Menos de 2.5 goles + Menos de 25.5 faltas → prob. 13%, cuota justa 7.65  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.82 (producto de piernas) · prob. 36% · ventaja +2%  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles): cuota Unibet aprox. 4.24 (producto de piernas) · prob. 34% · ventaja +46% → 1 u en la banca de simulación  
+
+## Vallecano vs Malaga — 20/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 3.5 córners de Malaga** @ **2.02** (Unibet) · prob 48% vs casas 46% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.59 - 0.81)  
+1 64% · X 24% · 2 13%  
+1X 87% · X2 36% · 12 76%  
++1.5 70% · +2.5 43% · +3.5 22% · Ambos marcan 45%  
+Marcadores: 1-0 14% · 1-1 12% · 2-0 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Vallecano ❌❌✅✅❌ | Malaga ❌❌❌❌❌  
+• H2H: 14 desde 2011: 5V-3E-6D · 3.1 goles/partido · +2.5 en 57%  
+• Bajas: Vallecano: 5 fuera, 2 duda (Pedro Diaz, Unai Lopez, Unai Lopez); Malaga: 3 fuera, 3 duda (Carlos Puga, Rafita, Julen Lobete)  
+• Favorito de las casas: Vallecano @ 1.60  
+📐 **Estadísticas esperadas**  
+Córners 6.7 - 3.8: total +10.5 47% · Vallecano +5.5 60% · Malaga +4.5 33%  
+Tarjetas 2.2 - 2.3: total +4.5 45% · Vallecano +2.5 37% · Malaga +2.5 39%  
+Faltas 12.4 - 12.4: total +25.5 43% · Vallecano +12.5 47% · Malaga +12.5 47%  
+Tiros a puerta 6.3 - 3.0: total +9.5 45% · Vallecano +5.5 58% · Malaga +4.5 19%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 tarjetas de Vallecano → prob. 36%, cuota justa 2.78 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 tarjetas de Vallecano + Menos de 2.5 goles + Menos de 25.5 faltas → prob. 13%, cuota justa 7.65  
+🎯 No simulada (crear apuesta): cuota Unibet aprox. 2.82 (producto de piernas) · prob. 36% · ventaja +2%  
+🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Malaga + Menos de 4.5 córners de Malaga + Menos de 2.5 goles): cuota Unibet aprox. 4.24 (producto de piernas) · prob. 34% · ventaja +46% → 1 u en la banca de simulación  
+
+## Albacete vs Mallorca — 20/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 4.5 córners de Albacete** @ **1.55** (Unibet) · prob 60% vs casas 59% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.92 - 0.81)  
+1 33% · X 34% · 2 33%  
+1X 67% · X2 67% · 12 66%  
++1.5 52% · +2.5 25% · +3.5 10% · Ambos marcan 34%  
+Marcadores: 0-0 18% · 1-0 16% · 1-1 14% · 0-1 14%  
+🔎 **Claves**  
+• Forma: Albacete ✅❌✅➖➖ | Mallorca ➖➖✅❌✅  
+• H2H: 8 desde 2015: 4V-1E-3D · 2.2 goles/partido · +2.5 en 25%  
+• Bajas: Albacete: 0 fuera, 1 duda; Mallorca: 0 fuera, 1 duda  
+• Favorito de las casas: Albacete @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.8: total +9.5 58% · Albacete +5.5 47% · Mallorca +4.5 49%  
+Tarjetas 2.3 - 3.0: total +6.5 29% · Albacete +2.5 40% · Mallorca +3.5 35%  
+Faltas 11.7 - 12.4: total +27.5 25% · Albacete +14.5 21% · Mallorca +13.5 37%  
+Tiros a puerta 4.4 - 3.5: total +8.5 39% · Albacete +5.5 29% · Mallorca +4.5 27%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Albacete + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Mallorca → prob. 46%, cuota justa 2.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Albacete + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Mallorca + Menos de 6.5 tarjetas + Más de 9.5 córners → prob. 20%, cuota justa 5.05  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Más de 9.5 córners): cuota Unibet aprox. 2.72 (producto de piernas) · prob. 44% · ventaja +19% → 1 u en la banca de simulación  
+
+## Albacete vs Mallorca — 20/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 6.5 córners de Albacete** @ **1.38** (Unibet) · prob 66% vs casas 66% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.92 - 0.81)  
+1 33% · X 34% · 2 33%  
+1X 67% · X2 67% · 12 66%  
++1.5 52% · +2.5 25% · +3.5 10% · Ambos marcan 34%  
+Marcadores: 0-0 18% · 1-0 16% · 1-1 14% · 0-1 14%  
+🔎 **Claves**  
+• Forma: Albacete ✅❌✅➖➖ | Mallorca ➖➖✅❌✅  
+• H2H: 8 desde 2015: 4V-1E-3D · 2.2 goles/partido · +2.5 en 25%  
+• Bajas: Albacete: 0 fuera, 1 duda; Mallorca: 0 fuera, 1 duda  
+• Favorito de las casas: Albacete @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.8: total +9.5 58% · Albacete +5.5 47% · Mallorca +4.5 49%  
+Tarjetas 2.3 - 3.0: total +6.5 29% · Albacete +2.5 40% · Mallorca +3.5 35%  
+Faltas 11.7 - 12.4: total +27.5 25% · Albacete +14.5 21% · Mallorca +13.5 37%  
+Tiros a puerta 4.4 - 3.5: total +8.5 39% · Albacete +5.5 29% · Mallorca +4.5 27%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Albacete + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Mallorca → prob. 46%, cuota justa 2.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Albacete + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Mallorca + Menos de 6.5 tarjetas + Más de 9.5 córners → prob. 20%, cuota justa 5.05  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Más de 9.5 córners): cuota Unibet aprox. 2.72 (producto de piernas) · prob. 44% · ventaja +19% → 1 u en la banca de simulación  
+
+## Albacete vs Mallorca — 20/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 8.5 córners** @ **1.35** (Unibet) · prob 69% vs casas 68% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.92 - 0.81)  
+1 33% · X 34% · 2 33%  
+1X 67% · X2 67% · 12 66%  
++1.5 52% · +2.5 25% · +3.5 10% · Ambos marcan 34%  
+Marcadores: 0-0 18% · 1-0 16% · 1-1 14% · 0-1 14%  
+🔎 **Claves**  
+• Forma: Albacete ✅❌✅➖➖ | Mallorca ➖➖✅❌✅  
+• H2H: 8 desde 2015: 4V-1E-3D · 2.2 goles/partido · +2.5 en 25%  
+• Bajas: Albacete: 0 fuera, 1 duda; Mallorca: 0 fuera, 1 duda  
+• Favorito de las casas: Albacete @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.8: total +9.5 58% · Albacete +5.5 47% · Mallorca +4.5 49%  
+Tarjetas 2.3 - 3.0: total +6.5 29% · Albacete +2.5 40% · Mallorca +3.5 35%  
+Faltas 11.7 - 12.4: total +27.5 25% · Albacete +14.5 21% · Mallorca +13.5 37%  
+Tiros a puerta 4.4 - 3.5: total +8.5 39% · Albacete +5.5 29% · Mallorca +4.5 27%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Albacete + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Mallorca → prob. 46%, cuota justa 2.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Albacete + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Mallorca + Menos de 6.5 tarjetas + Más de 9.5 córners → prob. 20%, cuota justa 5.05  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Más de 9.5 córners): cuota Unibet aprox. 2.72 (producto de piernas) · prob. 44% · ventaja +19% → 1 u en la banca de simulación  
+
+## Albacete vs Mallorca — 20/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 12.5 córners** @ **1.30** (Unibet) · prob 72% vs casas 70% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.92 - 0.81)  
+1 33% · X 34% · 2 33%  
+1X 67% · X2 67% · 12 66%  
++1.5 52% · +2.5 25% · +3.5 10% · Ambos marcan 34%  
+Marcadores: 0-0 18% · 1-0 16% · 1-1 14% · 0-1 14%  
+🔎 **Claves**  
+• Forma: Albacete ✅❌✅➖➖ | Mallorca ➖➖✅❌✅  
+• H2H: 8 desde 2015: 4V-1E-3D · 2.2 goles/partido · +2.5 en 25%  
+• Bajas: Albacete: 0 fuera, 1 duda; Mallorca: 0 fuera, 1 duda  
+• Favorito de las casas: Albacete @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.8: total +9.5 58% · Albacete +5.5 47% · Mallorca +4.5 49%  
+Tarjetas 2.3 - 3.0: total +6.5 29% · Albacete +2.5 40% · Mallorca +3.5 35%  
+Faltas 11.7 - 12.4: total +27.5 25% · Albacete +14.5 21% · Mallorca +13.5 37%  
+Tiros a puerta 4.4 - 3.5: total +8.5 39% · Albacete +5.5 29% · Mallorca +4.5 27%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Albacete + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Mallorca → prob. 46%, cuota justa 2.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Albacete + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Mallorca + Menos de 6.5 tarjetas + Más de 9.5 córners → prob. 20%, cuota justa 5.05  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Más de 9.5 córners): cuota Unibet aprox. 2.72 (producto de piernas) · prob. 44% · ventaja +19% → 1 u en la banca de simulación  
+
+## Albacete vs Mallorca — 20/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 3.5 córners de Mallorca** @ **1.38** (Unibet) · prob 65% vs casas 66% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.92 - 0.81)  
+1 33% · X 34% · 2 33%  
+1X 67% · X2 67% · 12 66%  
++1.5 52% · +2.5 25% · +3.5 10% · Ambos marcan 34%  
+Marcadores: 0-0 18% · 1-0 16% · 1-1 14% · 0-1 14%  
+🔎 **Claves**  
+• Forma: Albacete ✅❌✅➖➖ | Mallorca ➖➖✅❌✅  
+• H2H: 8 desde 2015: 4V-1E-3D · 2.2 goles/partido · +2.5 en 25%  
+• Bajas: Albacete: 0 fuera, 1 duda; Mallorca: 0 fuera, 1 duda  
+• Favorito de las casas: Albacete @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.8: total +9.5 58% · Albacete +5.5 47% · Mallorca +4.5 49%  
+Tarjetas 2.3 - 3.0: total +6.5 29% · Albacete +2.5 40% · Mallorca +3.5 35%  
+Faltas 11.7 - 12.4: total +27.5 25% · Albacete +14.5 21% · Mallorca +13.5 37%  
+Tiros a puerta 4.4 - 3.5: total +8.5 39% · Albacete +5.5 29% · Mallorca +4.5 27%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Albacete + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Mallorca → prob. 46%, cuota justa 2.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Albacete + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Mallorca + Menos de 6.5 tarjetas + Más de 9.5 córners → prob. 20%, cuota justa 5.05  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Más de 9.5 córners): cuota Unibet aprox. 2.72 (producto de piernas) · prob. 44% · ventaja +19% → 1 u en la banca de simulación  
+
+## Albacete vs Mallorca — 20/12 · 14:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 4.5 córners de Mallorca** @ **1.88** (Unibet) · prob 50% vs casas 48% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.92 - 0.81)  
+1 33% · X 34% · 2 33%  
+1X 67% · X2 67% · 12 66%  
++1.5 52% · +2.5 25% · +3.5 10% · Ambos marcan 34%  
+Marcadores: 0-0 18% · 1-0 16% · 1-1 14% · 0-1 14%  
+🔎 **Claves**  
+• Forma: Albacete ✅❌✅➖➖ | Mallorca ➖➖✅❌✅  
+• H2H: 8 desde 2015: 4V-1E-3D · 2.2 goles/partido · +2.5 en 25%  
+• Bajas: Albacete: 0 fuera, 1 duda; Mallorca: 0 fuera, 1 duda  
+• Favorito de las casas: Albacete @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 4.8: total +9.5 58% · Albacete +5.5 47% · Mallorca +4.5 49%  
+Tarjetas 2.3 - 3.0: total +6.5 29% · Albacete +2.5 40% · Mallorca +3.5 35%  
+Faltas 11.7 - 12.4: total +27.5 25% · Albacete +14.5 21% · Mallorca +13.5 37%  
+Tiros a puerta 4.4 - 3.5: total +8.5 39% · Albacete +5.5 29% · Mallorca +4.5 27%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Albacete + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Mallorca → prob. 46%, cuota justa 2.20 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Albacete + Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Mallorca + Menos de 6.5 tarjetas + Más de 9.5 córners → prob. 20%, cuota justa 5.05  
+🎯 Simulada (con cuota: Menos de 2.5 goles + Más de 9.5 córners): cuota Unibet aprox. 2.72 (producto de piernas) · prob. 44% · ventaja +19% → 1 u en la banca de simulación  
 
 ## Cambuur vs Groningen — 20/12 · 14:30
 
