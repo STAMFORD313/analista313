@@ -6541,5 +6541,36 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261219050204076204",
+  "creada": "2026-12-19 05:02:04.076252+00:00",
+  "titulo": "Barrido · Combinada cuota 5.5",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-12-19 13:00:00+00:00",
+    "home": "Kitara",
+    "away": "Vipers",
+    "txt": "Gana Vipers",
+    "odds": 2.38,
+    "p": 0.4288
+   },
+   {
+    "code": null,
+    "start": "2026-12-19 15:00:00+00:00",
+    "home": "Fakenham Town",
+    "away": "Redbridge",
+    "txt": "Gana Redbridge",
+    "odds": 2.31,
+    "p": 0.5163
+   }
+  ],
+  "odds": 5.5,
+  "p": 0.22138944,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
