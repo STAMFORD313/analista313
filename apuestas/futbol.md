@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 17:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 19/12/2026 17:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Grasshoppers vs Luzern — 19/12 · 18:00
 
@@ -9063,6 +9063,7 @@ Faltas 10.3 - 11.9: total +21.5 54% · Union Berlin +10.5 45% · Hoffenheim +10.
 Tiros a puerta 4.4 - 4.6: total +10.5 30% · Union Berlin +6.5 17% · Hoffenheim +4.5 47%  
 🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Union Berlin + Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 6.5 tiros a puerta de Union Berlin + Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin + Más de 10.5 faltas de Hoffenheim + Más de 2.5 goles → prob. 13%, cuota justa 7.42  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 48% · ventaja -9%  
 
 ## Arsenal vs Man United — 20/12 · 17:30
 
@@ -9095,6 +9096,312 @@ Tiros a puerta 6.5 - 3.1: total +9.5 48% · Arsenal +5.5 61% · Man United +4.5 
 
 - ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.72 - 1.16)  
+1 47% · X 27% · 2 26%  
+1X 74% · X2 53% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: OFI Crete ➖❌✅✅➖ | Kalamata ➖❌➖✅✅  
+• H2H: 1 desde 2026: 0V-0E-1D · 7.0 goles/partido · +2.5 en 100%  
+• Bajas: OFI Crete: sin bajas; Kalamata: sin bajas  
+• Favorito de las casas: OFI Crete @ 1.77  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.7: total +9.5 44% · OFI Crete +4.5 60% · Kalamata +4.5 31%  
+Tarjetas 2.3 - 3.1: total +5.5 44% · OFI Crete +2.5 40% · Kalamata +2.5 59%  
+Faltas 14.3 - 15.4: total +30.5 43% · OFI Crete +15.5 37% · Kalamata +15.5 47%  
+Tiros a puerta 4.5 - 3.7: total +8.5 43% · OFI Crete +4.5 46% · Kalamata +3.5 49%  
+🧩 Crear apuesta: Menos de 4.5 córners de Kalamata + Menos de 15.5 faltas de OFI Crete + Menos de 2.5 tarjetas de OFI Crete → prob. 29%, cuota justa 3.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Kalamata + Menos de 15.5 faltas de OFI Crete + Menos de 2.5 tarjetas de OFI Crete + Menos de 8.5 tiros a puerta + Más de 2.5 goles → prob. 7%, cuota justa 14.85  
+
+## Union Berlin vs Hoffenheim — 20/12 · 17:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 10.5 córners** @ **1.64** (Unibet) · prob 59% vs casas 56% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.57)  
+1 24% · X 28% · 2 48%  
+1X 52% · X2 76% · 12 72%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Union Berlin ❌❌❌❌❌ | Hoffenheim ✅❌❌➖✅  
+• H2H: 14 desde 2019: 6V-2E-6D · 3.5 goles/partido · +2.5 en 71%  
+• Bajas: Union Berlin: 4 fuera, 5 duda (Derrick Koehn, Derrick Koehn, Stanley N'Soki); Hoffenheim: 3 fuera, 3 duda (Wouter Burger, Ozan Kabak, Valentin Gendrey)  
+• Favorito de las casas: Hoffenheim @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.2: total +10.5 39% · Union Berlin +5.5 32% · Hoffenheim +4.5 55%  
+Tarjetas 2.1 - 1.9: total +4.5 38% · Union Berlin +2.5 36% · Hoffenheim +2.5 30%  
+Faltas 10.3 - 11.9: total +21.5 54% · Union Berlin +10.5 45% · Hoffenheim +10.5 63%  
+Tiros a puerta 4.4 - 4.6: total +10.5 30% · Union Berlin +6.5 17% · Hoffenheim +4.5 47%  
+🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Union Berlin + Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tiros a puerta de Union Berlin + Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin + Más de 10.5 faltas de Hoffenheim + Más de 2.5 goles → prob. 13%, cuota justa 7.42  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 48% · ventaja -9%  
+
+## Union Berlin vs Hoffenheim — 20/12 · 17:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 7.5 córners** @ **1.23** (Unibet) · prob 74% vs casas 74% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.57)  
+1 24% · X 28% · 2 48%  
+1X 52% · X2 76% · 12 72%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Union Berlin ❌❌❌❌❌ | Hoffenheim ✅❌❌➖✅  
+• H2H: 14 desde 2019: 6V-2E-6D · 3.5 goles/partido · +2.5 en 71%  
+• Bajas: Union Berlin: 4 fuera, 5 duda (Derrick Koehn, Derrick Koehn, Stanley N'Soki); Hoffenheim: 3 fuera, 3 duda (Wouter Burger, Ozan Kabak, Valentin Gendrey)  
+• Favorito de las casas: Hoffenheim @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.2: total +10.5 39% · Union Berlin +5.5 32% · Hoffenheim +4.5 55%  
+Tarjetas 2.1 - 1.9: total +4.5 38% · Union Berlin +2.5 36% · Hoffenheim +2.5 30%  
+Faltas 10.3 - 11.9: total +21.5 54% · Union Berlin +10.5 45% · Hoffenheim +10.5 63%  
+Tiros a puerta 4.4 - 4.6: total +10.5 30% · Union Berlin +6.5 17% · Hoffenheim +4.5 47%  
+🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Union Berlin + Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tiros a puerta de Union Berlin + Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin + Más de 10.5 faltas de Hoffenheim + Más de 2.5 goles → prob. 13%, cuota justa 7.42  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 48% · ventaja -9%  
+
+## Union Berlin vs Hoffenheim — 20/12 · 17:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 3.5 córners de Hoffenheim** @ **1.24** (Unibet) · prob 72% vs casas 74% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.57)  
+1 24% · X 28% · 2 48%  
+1X 52% · X2 76% · 12 72%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Union Berlin ❌❌❌❌❌ | Hoffenheim ✅❌❌➖✅  
+• H2H: 14 desde 2019: 6V-2E-6D · 3.5 goles/partido · +2.5 en 71%  
+• Bajas: Union Berlin: 4 fuera, 5 duda (Derrick Koehn, Derrick Koehn, Stanley N'Soki); Hoffenheim: 3 fuera, 3 duda (Wouter Burger, Ozan Kabak, Valentin Gendrey)  
+• Favorito de las casas: Hoffenheim @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.2: total +10.5 39% · Union Berlin +5.5 32% · Hoffenheim +4.5 55%  
+Tarjetas 2.1 - 1.9: total +4.5 38% · Union Berlin +2.5 36% · Hoffenheim +2.5 30%  
+Faltas 10.3 - 11.9: total +21.5 54% · Union Berlin +10.5 45% · Hoffenheim +10.5 63%  
+Tiros a puerta 4.4 - 4.6: total +10.5 30% · Union Berlin +6.5 17% · Hoffenheim +4.5 47%  
+🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Union Berlin + Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tiros a puerta de Union Berlin + Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin + Más de 10.5 faltas de Hoffenheim + Más de 2.5 goles → prob. 13%, cuota justa 7.42  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 48% · ventaja -9%  
+
+## Union Berlin vs Hoffenheim — 20/12 · 17:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 4.5 córners de Hoffenheim** @ **2.32** (Unibet) · prob 42% vs casas 40% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.57)  
+1 24% · X 28% · 2 48%  
+1X 52% · X2 76% · 12 72%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Union Berlin ❌❌❌❌❌ | Hoffenheim ✅❌❌➖✅  
+• H2H: 14 desde 2019: 6V-2E-6D · 3.5 goles/partido · +2.5 en 71%  
+• Bajas: Union Berlin: 4 fuera, 5 duda (Derrick Koehn, Derrick Koehn, Stanley N'Soki); Hoffenheim: 3 fuera, 3 duda (Wouter Burger, Ozan Kabak, Valentin Gendrey)  
+• Favorito de las casas: Hoffenheim @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.2: total +10.5 39% · Union Berlin +5.5 32% · Hoffenheim +4.5 55%  
+Tarjetas 2.1 - 1.9: total +4.5 38% · Union Berlin +2.5 36% · Hoffenheim +2.5 30%  
+Faltas 10.3 - 11.9: total +21.5 54% · Union Berlin +10.5 45% · Hoffenheim +10.5 63%  
+Tiros a puerta 4.4 - 4.6: total +10.5 30% · Union Berlin +6.5 17% · Hoffenheim +4.5 47%  
+🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Union Berlin + Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tiros a puerta de Union Berlin + Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin + Más de 10.5 faltas de Hoffenheim + Más de 2.5 goles → prob. 13%, cuota justa 7.42  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 48% · ventaja -9%  
+
+## Union Berlin vs Hoffenheim — 20/12 · 17:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Más de 3.5 córners de Union Berlin** @ **1.54** (Unibet) · prob 61% vs casas 60% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.57)  
+1 24% · X 28% · 2 48%  
+1X 52% · X2 76% · 12 72%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Union Berlin ❌❌❌❌❌ | Hoffenheim ✅❌❌➖✅  
+• H2H: 14 desde 2019: 6V-2E-6D · 3.5 goles/partido · +2.5 en 71%  
+• Bajas: Union Berlin: 4 fuera, 5 duda (Derrick Koehn, Derrick Koehn, Stanley N'Soki); Hoffenheim: 3 fuera, 3 duda (Wouter Burger, Ozan Kabak, Valentin Gendrey)  
+• Favorito de las casas: Hoffenheim @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.2: total +10.5 39% · Union Berlin +5.5 32% · Hoffenheim +4.5 55%  
+Tarjetas 2.1 - 1.9: total +4.5 38% · Union Berlin +2.5 36% · Hoffenheim +2.5 30%  
+Faltas 10.3 - 11.9: total +21.5 54% · Union Berlin +10.5 45% · Hoffenheim +10.5 63%  
+Tiros a puerta 4.4 - 4.6: total +10.5 30% · Union Berlin +6.5 17% · Hoffenheim +4.5 47%  
+🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Union Berlin + Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tiros a puerta de Union Berlin + Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin + Más de 10.5 faltas de Hoffenheim + Más de 2.5 goles → prob. 13%, cuota justa 7.42  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 48% · ventaja -9%  
+
+## Union Berlin vs Hoffenheim — 20/12 · 17:30
+
+👀 candidata · 🇩🇪 Bundesliga · **Menos de 6.5 córners de Union Berlin** @ **1.18** (Unibet) · prob 78% vs casas 77% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.57)  
+1 24% · X 28% · 2 48%  
+1X 52% · X2 76% · 12 72%  
++1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 62%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
+🔎 **Claves**  
+• Forma: Union Berlin ❌❌❌❌❌ | Hoffenheim ✅❌❌➖✅  
+• H2H: 14 desde 2019: 6V-2E-6D · 3.5 goles/partido · +2.5 en 71%  
+• Bajas: Union Berlin: 4 fuera, 5 duda (Derrick Koehn, Derrick Koehn, Stanley N'Soki); Hoffenheim: 3 fuera, 3 duda (Wouter Burger, Ozan Kabak, Valentin Gendrey)  
+• Favorito de las casas: Hoffenheim @ 1.80  
+📐 **Estadísticas esperadas**  
+Córners 4.6 - 5.2: total +10.5 39% · Union Berlin +5.5 32% · Hoffenheim +4.5 55%  
+Tarjetas 2.1 - 1.9: total +4.5 38% · Union Berlin +2.5 36% · Hoffenheim +2.5 30%  
+Faltas 10.3 - 11.9: total +21.5 54% · Union Berlin +10.5 45% · Hoffenheim +10.5 63%  
+Tiros a puerta 4.4 - 4.6: total +10.5 30% · Union Berlin +6.5 17% · Hoffenheim +4.5 47%  
+🧩 Crear apuesta: Menos de 6.5 tiros a puerta de Union Berlin + Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin → prob. 42%, cuota justa 2.38 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 tiros a puerta de Union Berlin + Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin + Más de 10.5 faltas de Hoffenheim + Más de 2.5 goles → prob. 13%, cuota justa 7.42  
+🎯 No simulada (con cuota: Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin): cuota Unibet aprox. 1.89 (producto de piernas) · prob. 48% · ventaja -9%  
+
+## OFI Crete vs Kalamata — 20/12 · 17:30
+
+👀 candidata · 🇬🇷 Super League · **Más de 8.5 córners** @ **1.88** (Unibet) · prob 52% vs casas 48% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.72 - 1.16)  
+1 47% · X 27% · 2 26%  
+1X 74% · X2 53% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: OFI Crete ➖❌✅✅➖ | Kalamata ➖❌➖✅✅  
+• H2H: 1 desde 2026: 0V-0E-1D · 7.0 goles/partido · +2.5 en 100%  
+• Bajas: OFI Crete: sin bajas; Kalamata: sin bajas  
+• Favorito de las casas: OFI Crete @ 1.77  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.7: total +9.5 44% · OFI Crete +4.5 60% · Kalamata +4.5 31%  
+Tarjetas 2.3 - 3.1: total +5.5 44% · OFI Crete +2.5 40% · Kalamata +2.5 59%  
+Faltas 14.3 - 15.4: total +30.5 43% · OFI Crete +15.5 37% · Kalamata +15.5 47%  
+Tiros a puerta 4.5 - 3.7: total +8.5 43% · OFI Crete +4.5 46% · Kalamata +3.5 49%  
+🧩 Crear apuesta: Menos de 4.5 córners de Kalamata + Menos de 15.5 faltas de OFI Crete + Menos de 2.5 tarjetas de OFI Crete → prob. 29%, cuota justa 3.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Kalamata + Menos de 15.5 faltas de OFI Crete + Menos de 2.5 tarjetas de OFI Crete + Menos de 8.5 tiros a puerta + Más de 2.5 goles → prob. 7%, cuota justa 14.85  
+
+## OFI Crete vs Kalamata — 20/12 · 17:30
+
+👀 candidata · 🇬🇷 Super League · **Menos de 9.5 córners** @ **1.43** (Unibet) · prob 59% vs casas 63% · ventaja -15%
+
+- ❌ Valor: ventaja -15% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.72 - 1.16)  
+1 47% · X 27% · 2 26%  
+1X 74% · X2 53% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: OFI Crete ➖❌✅✅➖ | Kalamata ➖❌➖✅✅  
+• H2H: 1 desde 2026: 0V-0E-1D · 7.0 goles/partido · +2.5 en 100%  
+• Bajas: OFI Crete: sin bajas; Kalamata: sin bajas  
+• Favorito de las casas: OFI Crete @ 1.77  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.7: total +9.5 44% · OFI Crete +4.5 60% · Kalamata +4.5 31%  
+Tarjetas 2.3 - 3.1: total +5.5 44% · OFI Crete +2.5 40% · Kalamata +2.5 59%  
+Faltas 14.3 - 15.4: total +30.5 43% · OFI Crete +15.5 37% · Kalamata +15.5 47%  
+Tiros a puerta 4.5 - 3.7: total +8.5 43% · OFI Crete +4.5 46% · Kalamata +3.5 49%  
+🧩 Crear apuesta: Menos de 4.5 córners de Kalamata + Menos de 15.5 faltas de OFI Crete + Menos de 2.5 tarjetas de OFI Crete → prob. 29%, cuota justa 3.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Kalamata + Menos de 15.5 faltas de OFI Crete + Menos de 2.5 tarjetas de OFI Crete + Menos de 8.5 tiros a puerta + Más de 2.5 goles → prob. 7%, cuota justa 14.85  
+
+## OFI Crete vs Kalamata — 20/12 · 17:30
+
+👀 candidata · 🇬🇷 Super League · **Más de 5.5 córners de OFI Crete** @ **2.43** (Unibet) · prob 42% vs casas 37% · ventaja +1%
+
+- ❌ Valor: ventaja +1% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.72 - 1.16)  
+1 47% · X 27% · 2 26%  
+1X 74% · X2 53% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: OFI Crete ➖❌✅✅➖ | Kalamata ➖❌➖✅✅  
+• H2H: 1 desde 2026: 0V-0E-1D · 7.0 goles/partido · +2.5 en 100%  
+• Bajas: OFI Crete: sin bajas; Kalamata: sin bajas  
+• Favorito de las casas: OFI Crete @ 1.77  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.7: total +9.5 44% · OFI Crete +4.5 60% · Kalamata +4.5 31%  
+Tarjetas 2.3 - 3.1: total +5.5 44% · OFI Crete +2.5 40% · Kalamata +2.5 59%  
+Faltas 14.3 - 15.4: total +30.5 43% · OFI Crete +15.5 37% · Kalamata +15.5 47%  
+Tiros a puerta 4.5 - 3.7: total +8.5 43% · OFI Crete +4.5 46% · Kalamata +3.5 49%  
+🧩 Crear apuesta: Menos de 4.5 córners de Kalamata + Menos de 15.5 faltas de OFI Crete + Menos de 2.5 tarjetas de OFI Crete → prob. 29%, cuota justa 3.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Kalamata + Menos de 15.5 faltas de OFI Crete + Menos de 2.5 tarjetas de OFI Crete + Menos de 8.5 tiros a puerta + Más de 2.5 goles → prob. 7%, cuota justa 14.85  
+
+## OFI Crete vs Kalamata — 20/12 · 17:30
+
+👀 candidata · 🇬🇷 Super League · **Menos de 5.5 córners de OFI Crete** @ **1.42** (Unibet) · prob 58% vs casas 63% · ventaja -17%
+
+- ❌ Valor: ventaja -17% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.72 - 1.16)  
+1 47% · X 27% · 2 26%  
+1X 74% · X2 53% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: OFI Crete ➖❌✅✅➖ | Kalamata ➖❌➖✅✅  
+• H2H: 1 desde 2026: 0V-0E-1D · 7.0 goles/partido · +2.5 en 100%  
+• Bajas: OFI Crete: sin bajas; Kalamata: sin bajas  
+• Favorito de las casas: OFI Crete @ 1.77  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.7: total +9.5 44% · OFI Crete +4.5 60% · Kalamata +4.5 31%  
+Tarjetas 2.3 - 3.1: total +5.5 44% · OFI Crete +2.5 40% · Kalamata +2.5 59%  
+Faltas 14.3 - 15.4: total +30.5 43% · OFI Crete +15.5 37% · Kalamata +15.5 47%  
+Tiros a puerta 4.5 - 3.7: total +8.5 43% · OFI Crete +4.5 46% · Kalamata +3.5 49%  
+🧩 Crear apuesta: Menos de 4.5 córners de Kalamata + Menos de 15.5 faltas de OFI Crete + Menos de 2.5 tarjetas de OFI Crete → prob. 29%, cuota justa 3.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Kalamata + Menos de 15.5 faltas de OFI Crete + Menos de 2.5 tarjetas de OFI Crete + Menos de 8.5 tiros a puerta + Más de 2.5 goles → prob. 7%, cuota justa 14.85  
+
+## OFI Crete vs Kalamata — 20/12 · 17:30
+
+👀 candidata · 🇬🇷 Super League · **Más de 3.5 córners de Kalamata** @ **1.85** (Unibet) · prob 48% vs casas 48% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.72 - 1.16)  
+1 47% · X 27% · 2 26%  
+1X 74% · X2 53% · 12 73%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 57%  
+Marcadores: 1-1 12% · 2-1 10% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: OFI Crete ➖❌✅✅➖ | Kalamata ➖❌➖✅✅  
+• H2H: 1 desde 2026: 0V-0E-1D · 7.0 goles/partido · +2.5 en 100%  
+• Bajas: OFI Crete: sin bajas; Kalamata: sin bajas  
+• Favorito de las casas: OFI Crete @ 1.77  
+📐 **Estadísticas esperadas**  
+Córners 5.6 - 3.7: total +9.5 44% · OFI Crete +4.5 60% · Kalamata +4.5 31%  
+Tarjetas 2.3 - 3.1: total +5.5 44% · OFI Crete +2.5 40% · Kalamata +2.5 59%  
+Faltas 14.3 - 15.4: total +30.5 43% · OFI Crete +15.5 37% · Kalamata +15.5 47%  
+Tiros a puerta 4.5 - 3.7: total +8.5 43% · OFI Crete +4.5 46% · Kalamata +3.5 49%  
+🧩 Crear apuesta: Menos de 4.5 córners de Kalamata + Menos de 15.5 faltas de OFI Crete + Menos de 2.5 tarjetas de OFI Crete → prob. 29%, cuota justa 3.49 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Kalamata + Menos de 15.5 faltas de OFI Crete + Menos de 2.5 tarjetas de OFI Crete + Menos de 8.5 tiros a puerta + Más de 2.5 goles → prob. 7%, cuota justa 14.85  
+
+## OFI Crete vs Kalamata — 20/12 · 17:30
+
+👀 candidata · 🇬🇷 Super League · **Menos de 3.5 córners de Kalamata** @ **1.74** (Unibet) · prob 52% vs casas 52% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.72 - 1.16)  
 1 47% · X 27% · 2 26%  
