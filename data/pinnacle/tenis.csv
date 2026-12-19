@@ -11907,22 +11907,25 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1642371501,2026-12-19 18:00:00+00:00,ATP Challenger La Paz - SF,Juan Pablo Ficovich,Bruno Fernandez,moneyline,,1.2571,4.2,,,,2026-12-19 17:55:22.078085+00:00
 1642371501,2026-12-19 18:00:00+00:00,ATP Challenger La Paz - SF,Juan Pablo Ficovich,Bruno Fernandez,spread,-1.5,1.8621,2.01,,,,2026-12-19 17:55:22.078085+00:00
 1642371501,2026-12-19 18:00:00+00:00,ATP Challenger La Paz - SF,Juan Pablo Ficovich,Bruno Fernandez,total,2.5,,,,2.59,1.5435,2026-12-19 17:55:22.078085+00:00
-1642429245,2026-12-20 04:00:00+00:00,ATP Challenger Nonthaburi - Final,Hiroki Moriya,Marat Sharipov,moneyline,,4.64,1.2155,,,,2026-12-19 20:26:32.950118+00:00
-1642429245,2026-12-20 04:00:00+00:00,ATP Challenger Nonthaburi - Final,Hiroki Moriya,Marat Sharipov,spread,1.5,2.29,1.6623,,,,2026-12-19 20:26:32.950118+00:00
-1642429245,2026-12-20 04:00:00+00:00,ATP Challenger Nonthaburi - Final,Hiroki Moriya,Marat Sharipov,total,2.5,,,,3.06,1.4065,2026-12-19 20:26:32.950118+00:00
-1642401405,2026-12-20 02:00:00+00:00,ITF Men Singapore - Final,Vignesh Gogineni,Maximilian Marterer,moneyline,,3.38,1.3145,,,,2026-12-19 20:26:32.950118+00:00
-1642401405,2026-12-20 02:00:00+00:00,ITF Men Singapore - Final,Vignesh Gogineni,Maximilian Marterer,spread,1.5,2.09,1.7299,,,,2026-12-19 20:26:32.950118+00:00
-1642401405,2026-12-20 02:00:00+00:00,ITF Men Singapore - Final,Vignesh Gogineni,Maximilian Marterer,total,2.5,,,,3.18,1.346,2026-12-19 20:26:32.950118+00:00
-1642455931,2026-12-20 09:00:00+00:00,ATP Challenger Guanzate - Final,Svyatoslav Gulin,Giorgio Tabacco,moneyline,,1.8621,1.9901,,,,2026-12-19 20:26:32.950118+00:00
-1642455931,2026-12-20 09:00:00+00:00,ATP Challenger Guanzate - Final,Svyatoslav Gulin,Giorgio Tabacco,spread,-1.5,2.85,1.4545,,,,2026-12-19 20:26:32.950118+00:00
-1642455931,2026-12-20 09:00:00+00:00,ATP Challenger Guanzate - Final,Svyatoslav Gulin,Giorgio Tabacco,total,2.5,,,,2.49,1.5682,2026-12-19 20:26:32.950118+00:00
-1642371497,2026-12-20 09:00:00+00:00,WTA 125k Limoges - Doubles,Aneta Kucmova / Aneta Laboutkova,Madeleine Brooks / Lara Salden,moneyline,,1.6494,2.13,,,,2026-12-19 20:26:32.950118+00:00
-1642449837,2026-12-20 14:00:00+00:00,ITF Men Santiago - Final,Jeremy Gschwendtner,Bastian Malla,moneyline,,4.12,1.2141,,,,2026-12-19 20:26:32.950118+00:00
-1642449837,2026-12-20 14:00:00+00:00,ITF Men Santiago - Final,Jeremy Gschwendtner,Bastian Malla,spread,1.5,2.39,1.5435,,,,2026-12-19 20:26:32.950118+00:00
-1642449837,2026-12-20 14:00:00+00:00,ITF Men Santiago - Final,Jeremy Gschwendtner,Bastian Malla,total,2.5,,,,3.46,1.2857,2026-12-19 20:26:32.950118+00:00
-1642416619,2026-12-19 23:00:00+00:00,ITF Men Tauranga - Final,Isaac Becroft,Chen Dong,moneyline,,1.1859,4.9,,,,2026-12-19 20:26:32.950118+00:00
-1642416619,2026-12-19 23:00:00+00:00,ITF Men Tauranga - Final,Isaac Becroft,Chen Dong,spread,-1.5,1.5587,2.46,,,,2026-12-19 20:26:32.950118+00:00
-1642416619,2026-12-19 23:00:00+00:00,ITF Men Tauranga - Final,Isaac Becroft,Chen Dong,total,2.5,,,,3.27,1.3472,2026-12-19 20:26:32.950118+00:00
-1642435074,2026-12-20 09:00:00+00:00,ITF Men Monastir - Final,Lorenzo Carboni,Cesar Bouchelaghem,moneyline,,2.0,1.7692,,,,2026-12-19 20:26:32.950118+00:00
-1642435074,2026-12-20 09:00:00+00:00,ITF Men Monastir - Final,Lorenzo Carboni,Cesar Bouchelaghem,spread,1.5,1.4587,2.63,,,,2026-12-19 20:26:32.950118+00:00
-1642435074,2026-12-20 09:00:00+00:00,ITF Men Monastir - Final,Lorenzo Carboni,Cesar Bouchelaghem,total,2.5,,,,2.64,1.4545,2026-12-19 20:26:32.950118+00:00
+1642460917,2026-12-20 14:00:00+00:00,ATP Challenger La Paz - Final,Mateus Alves,Juan Pablo Ficovich,moneyline,,1.9346,1.9174,,,,2026-12-19 20:56:07.743975+00:00
+1642460917,2026-12-20 14:00:00+00:00,ATP Challenger La Paz - Final,Mateus Alves,Juan Pablo Ficovich,spread,1.5,1.3058,3.66,,,,2026-12-19 20:56:07.743975+00:00
+1642460917,2026-12-20 14:00:00+00:00,ATP Challenger La Paz - Final,Mateus Alves,Juan Pablo Ficovich,total,2.5,,,,1.9524,1.9009,2026-12-19 20:56:07.743975+00:00
+1642416619,2026-12-19 23:00:00+00:00,ITF Men Tauranga - Final,Isaac Becroft,Chen Dong,moneyline,,1.1859,4.9,,,,2026-12-19 20:56:07.743975+00:00
+1642416619,2026-12-19 23:00:00+00:00,ITF Men Tauranga - Final,Isaac Becroft,Chen Dong,spread,-1.5,1.5587,2.46,,,,2026-12-19 20:56:07.743975+00:00
+1642416619,2026-12-19 23:00:00+00:00,ITF Men Tauranga - Final,Isaac Becroft,Chen Dong,total,2.5,,,,3.27,1.3472,2026-12-19 20:56:07.743975+00:00
+1642429245,2026-12-20 04:00:00+00:00,ATP Challenger Nonthaburi - Final,Hiroki Moriya,Marat Sharipov,moneyline,,4.64,1.2155,,,,2026-12-19 20:56:07.743975+00:00
+1642429245,2026-12-20 04:00:00+00:00,ATP Challenger Nonthaburi - Final,Hiroki Moriya,Marat Sharipov,spread,1.5,2.29,1.6623,,,,2026-12-19 20:56:07.743975+00:00
+1642429245,2026-12-20 04:00:00+00:00,ATP Challenger Nonthaburi - Final,Hiroki Moriya,Marat Sharipov,total,2.5,,,,3.06,1.4065,2026-12-19 20:56:07.743975+00:00
+1642435074,2026-12-20 09:00:00+00:00,ITF Men Monastir - Final,Lorenzo Carboni,Cesar Bouchelaghem,moneyline,,2.0,1.7692,,,,2026-12-19 20:56:07.743975+00:00
+1642435074,2026-12-20 09:00:00+00:00,ITF Men Monastir - Final,Lorenzo Carboni,Cesar Bouchelaghem,spread,1.5,1.4587,2.63,,,,2026-12-19 20:56:07.743975+00:00
+1642435074,2026-12-20 09:00:00+00:00,ITF Men Monastir - Final,Lorenzo Carboni,Cesar Bouchelaghem,total,2.5,,,,2.64,1.4545,2026-12-19 20:56:07.743975+00:00
+1642455931,2026-12-20 09:00:00+00:00,ATP Challenger Guanzate - Final,Svyatoslav Gulin,Giorgio Tabacco,moneyline,,1.8621,1.9901,,,,2026-12-19 20:56:07.743975+00:00
+1642455931,2026-12-20 09:00:00+00:00,ATP Challenger Guanzate - Final,Svyatoslav Gulin,Giorgio Tabacco,spread,-1.5,2.85,1.4545,,,,2026-12-19 20:56:07.743975+00:00
+1642455931,2026-12-20 09:00:00+00:00,ATP Challenger Guanzate - Final,Svyatoslav Gulin,Giorgio Tabacco,total,2.5,,,,2.49,1.5682,2026-12-19 20:56:07.743975+00:00
+1642371497,2026-12-20 09:00:00+00:00,WTA 125k Limoges - Doubles,Aneta Kucmova / Aneta Laboutkova,Madeleine Brooks / Lara Salden,moneyline,,1.6494,2.13,,,,2026-12-19 20:56:07.743975+00:00
+1642401405,2026-12-20 02:00:00+00:00,ITF Men Singapore - Final,Vignesh Gogineni,Maximilian Marterer,moneyline,,3.38,1.3145,,,,2026-12-19 20:56:07.743975+00:00
+1642401405,2026-12-20 02:00:00+00:00,ITF Men Singapore - Final,Vignesh Gogineni,Maximilian Marterer,spread,1.5,2.09,1.7299,,,,2026-12-19 20:56:07.743975+00:00
+1642401405,2026-12-20 02:00:00+00:00,ITF Men Singapore - Final,Vignesh Gogineni,Maximilian Marterer,total,2.5,,,,3.18,1.346,2026-12-19 20:56:07.743975+00:00
+1642449837,2026-12-20 14:00:00+00:00,ITF Men Santiago - Final,Jeremy Gschwendtner,Bastian Malla,moneyline,,4.12,1.2141,,,,2026-12-19 20:56:07.743975+00:00
+1642449837,2026-12-20 14:00:00+00:00,ITF Men Santiago - Final,Jeremy Gschwendtner,Bastian Malla,spread,1.5,2.39,1.5435,,,,2026-12-19 20:56:07.743975+00:00
+1642449837,2026-12-20 14:00:00+00:00,ITF Men Santiago - Final,Jeremy Gschwendtner,Bastian Malla,total,2.5,,,,3.46,1.2857,2026-12-19 20:56:07.743975+00:00
