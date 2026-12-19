@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 19/12/2026 14:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 19/12/2026 15:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Tennessee Volunteers vs Iowa Hawkeyes — 19/12 · 18:00
 
