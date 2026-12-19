@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 19/12/2026 07:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 19/12/2026 07:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Jekunam vs Edwardson — 19/12 · 07:24
+## Maslja vs borees — 19/12 · 07:54
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Jekunam** @ **2.48** (Unibet) · prob 48% vs casas 35% · ventaja +18%
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana borees** @ **2.28** (Unibet) · prob 50% vs casas 38% · ventaja +14%
 
-- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 109.062 partidos)  
-Goles esperados: Jekunam 2.62 · Edwardson 2.22  
-Ganador: Jekunam 47% · empate 21% · Edwardson 32%  
-Total: más de 4.5 goles 53% · menos 47%  
-Hándicap Jekunam: −1.5 30% · −2.5 16%  
-🔎 **Claves**  
-• Forma: Jekunam ➖✅➖➖✅ | Edwardson ➖✅➖➖❌  
-• Partidos: Jekunam 1753 | Edwardson 1925  
-• Liga: Europa League  
-• Unibet: 1 2.48 · X 3.65 · 2 2.12 (sin margen 35%/24%/41%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.48 (+18%) · Paf España 2.48 (+18%)  
-
-## dor1an vs cl1vlind — 19/12 · 07:45
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana cl1vlind** @ **2.00** (Unibet) · prob 55% vs casas 44% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 109.062 partidos)  
-Goles esperados: dor1an 2.68 · cl1vlind 3.40  
-Ganador: dor1an 27% · empate 18% · cl1vlind 55%  
+📊 **Escenarios** (Poisson por jugador, 109.094 partidos)  
+Goles esperados: Maslja 2.80 · borees 3.31  
+Ganador: Maslja 32% · empate 18% · borees 50%  
 Total: más de 6.5 goles 41% · menos 59%  
-Hándicap cl1vlind: −1.5 37% · −2.5 23%  
+Hándicap borees: −1.5 34% · −2.5 20%  
 🔎 **Claves**  
-• Forma: dor1an ❌❌✅❌❌ | cl1vlind ✅➖✅✅✅  
-• Partidos: dor1an 929 | cl1vlind 1378  
-• Liga: World Cup A  
-• Unibet: 1 2.60 · X 3.80 · 2 2.00 (sin margen 34%/23%/44%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.00 (+10%) · Paf España 2.00 (+10%)  
+• Forma: Maslja ✅❌❌❌✅ | borees ✅✅✅➖❌  
+• Partidos: Maslja 1449 | borees 1510  
+• Liga: Bundesliga  
+• Unibet: 1 2.06 · X 4.50 · 2 2.28 (sin margen 42%/19%/38%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.28 (+14%) · Paf España 2.28 (+14%)  
 
-## Grellz vs Frantsuz — 19/12 · 07:48
+## Edwardson vs Jekunam — 19/12 · 08:24
 
-👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana Grellz** @ **4.35** (Unibet) · prob 31% vs casas 20% · ventaja +36%
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Jekunam** @ **2.40** (Unibet) · prob 45% vs casas 36% · ventaja +8%
 
-- ❌ Valor: ventaja +36% (mín. 18% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 109.062 partidos)  
-Goles esperados: Grellz 3.71 · Frantsuz 4.34  
-Ganador: Grellz 31% · empate 15% · Frantsuz 53%  
-Total: más de 8.5 goles 41% · menos 59%  
-Hándicap Frantsuz: −1.5 38% · −2.5 25%  
+📊 **Escenarios** (Poisson por jugador, 109.094 partidos)  
+Goles esperados: Edwardson 2.26 · Jekunam 2.54  
+Ganador: Edwardson 34% · empate 21% · Jekunam 45%  
+Total: más de 4.5 goles 52% · menos 48%  
+Hándicap Jekunam: −1.5 28% · −2.5 15%  
 🔎 **Claves**  
-• Forma: Grellz ✅❌❌✅❌ | Frantsuz ✅❌❌✅❌  
-• Partidos: Grellz 1492 | Frantsuz 1147  
-• Liga: Premier League 2x6  
-• Unibet: 1 4.35 · X 7.00 · 2 1.28 (sin margen 20%/12%/68%) · ventaja +36%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 4.35 (+37%) · Paf España 4.35 (+37%)  
+• Forma: Edwardson ➖❌✅✅❌ | Jekunam ➖✅✅❌❌  
+• Partidos: Edwardson 1928 | Jekunam 1756  
+• Liga: Europa League  
+• Unibet: 1 2.14 · X 3.75 · 2 2.40 (sin margen 41%/23%/36%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.40 (+8%) · Paf España 2.40 (+8%)  
+
+## cl1vlind vs v1nn — 19/12 · 08:33
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana v1nn** @ **2.12** (Unibet) · prob 59% vs casas 41% · ventaja +25%
+
+- ✅ Valor: ventaja +25% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 109.094 partidos)  
+Goles esperados: cl1vlind 3.13 · v1nn 4.08  
+Ganador: cl1vlind 26% · empate 16% · v1nn 59%  
+Total: más de 7.5 goles 43% · menos 57%  
+Hándicap v1nn: −1.5 41% · −2.5 28%  
+🔎 **Claves**  
+• Forma: cl1vlind ✅✅✅❌❌ | v1nn ✅✅❌✅✅  
+• Partidos: cl1vlind 1380 | v1nn 1375  
+• Liga: World Cup A  
+• Unibet: 1 2.28 · X 4.25 · 2 2.12 (sin margen 38%/21%/41%) · ventaja +25%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.08 (+22%) · Paf España 2.08 (+22%)  
 
