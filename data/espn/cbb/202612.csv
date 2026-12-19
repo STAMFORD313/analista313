@@ -784,8 +784,6 @@ id,date,event,home,away,hs,as,res
 401911528,2026-12-18T02:00Z,Idaho State Bengals at UC Davis Aggies,UC Davis Aggies,Idaho State Bengals,83,58,1.0
 401906812,2026-12-18T02:00Z,Jackson State Tigers at Oklahoma Sooners,Oklahoma Sooners,Jackson State Tigers,100,58,1.0
 401921172,2026-12-18T02:30Z,Cleveland State Vikings at Oregon State Beavers,Oregon State Beavers,Cleveland State Vikings,107,76,1.0
-401917577,2026-12-19T03:00Z,Iona Gaels at Saint Mary's Gaels,Saint Mary's Gaels,Iona Gaels,83,75,1.0
-401911477,2026-12-19T03:00Z,San José State Spartans at Stanford Cardinal,Stanford Cardinal,San José State Spartans,61,55,1.0
 401920419,2026-12-19T01:00Z,High Point Panthers at LSU Tigers,LSU Tigers,High Point Panthers,113,74,1.0
 401911353,2026-12-18T23:00Z,Grand Canyon Lopes at Florida Gators,Florida Gators,Grand Canyon Lopes,92,88,1.0
 401921828,2026-12-18T22:00Z,Southern Indiana Screaming Eagles at Vanderbilt Commodores,Vanderbilt Commodores,Southern Indiana Screaming Eagles,93,66,1.0
@@ -823,3 +821,5 @@ id,date,event,home,away,hs,as,res
 401922267,2026-12-19T02:00Z,Northwest Indian RedHawks at Idaho Vandals,Idaho Vandals,Northwest Indian RedHawks,104,52,1.0
 401922035,2026-12-19T02:00Z,Pepperdine Waves at Montana Grizzlies,Montana Grizzlies,Pepperdine Waves,64,71,0.0
 401909780,2026-12-19T02:30Z,Missouri State Bears at Iowa State Cyclones,Iowa State Cyclones,Missouri State Bears,69,55,1.0
+401917577,2026-12-19T03:00Z,Iona Gaels at Saint Mary's Gaels,Saint Mary's Gaels,Iona Gaels,83,75,1.0
+401911477,2026-12-19T03:00Z,San José State Spartans at Stanford Cardinal,Stanford Cardinal,San José State Spartans,61,55,1.0

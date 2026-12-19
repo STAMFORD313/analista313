@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 19/12/2026 06:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 19/12/2026 06:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Skif vs KravaRK — 19/12 · 06:26
 
@@ -39,4 +39,23 @@ Hándicap borees: −1.5 35% · −2.5 21%
 • Liga: Bundesliga  
 • Unibet: 1 2.08 · X 4.40 · 2 2.28 (sin margen 42%/20%/38%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.08 (+11%) · Paf España 2.08 (+11%)  
+
+## curuza vs Skif — 19/12 · 06:38
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Skif** @ **3.05** (Unibet) · prob 37% vs casas 29% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 109.019 partidos)  
+Goles esperados: curuza 3.25 · Skif 3.07  
+Ganador: curuza 45% · empate 18% · Skif 37%  
+Total: más de 6.5 goles 45% · menos 55%  
+Hándicap curuza: −1.5 29% · −2.5 17%  
+🔎 **Claves**  
+• Forma: curuza ➖➖❌✅✅ | Skif ✅❌❌❌❌  
+• Partidos: curuza 1339 | Skif 1017  
+• Liga: Serie A  
+• Unibet: 1 1.79 · X 3.85 · 2 3.05 (sin margen 49%/23%/29%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.05 (+12%) · Paf España 3.05 (+12%)  
 
