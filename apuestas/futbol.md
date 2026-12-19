@@ -1,356 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 18:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Kifisia vs Atromitos — 19/12 · 19:00
-
-👀 candidata · 🇬🇷 Super League · **Atromitos +0.25 (hándicap asiático)** @ **1.95** (mejor del mercado) · prob 50% vs casas 50% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.16 - 1.44)  
-1 46% · X 28% · 2 27%  
-1X 73% · X2 54% · 12 72%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-0 8%  
-🔎 **Claves**  
-• Forma: Kifisia ✅❌➖✅➖ | Atromitos ➖❌❌❌❌  
-• H2H: 8 desde 2023: 4V-1E-3D · 2.4 goles/partido · +2.5 en 75%  
-• Bajas: Kifisia: sin bajas; Atromitos: sin bajas  
-• Favorito de las casas: Kifisia @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 3.6: total +9.5 38% · Kifisia +4.5 55% · Atromitos +4.5 30%  
-Tarjetas 2.7 - 3.1: total +5.5 50% · Kifisia +2.5 50% · Atromitos +2.5 59%  
-Faltas 15.8 - 15.9: total +30.5 56% · Kifisia +15.5 51% · Atromitos +15.5 51%  
-Tiros a puerta 4.9 - 3.3: total +8.5 44% · Kifisia +4.5 53% · Atromitos +3.5 43%  
-🚀 Combinada larga: Menos de 4.5 córners de Atromitos + Más de 2.5 tarjetas de Atromitos + Menos de 3.5 tiros a puerta de Atromitos + Más de 30.5 faltas → prob. 18%, cuota justa 5.67  
-
-## Alverca vs Gil Vicente — 19/12 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Gana Alverca** @ **2.63** (Paddy Power) · prob 37% vs casas 37% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.26 - 1.11)  
-1 41% · X 30% · 2 29%  
-1X 71% · X2 59% · 12 70%  
-+1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 49%  
-Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Alverca ❌➖✅✅❌ | Gil Vicente ➖✅✅❌❌  
-• H2H: 2 desde 2025: 0V-1E-1D · 4.0 goles/partido · +2.5 en 100%  
-• Bajas: Alverca: 1 fuera, 2 duda (Sabit Abdulai); Gil Vicente: 1 fuera, 2 duda (Ricardo Esgaio)  
-• Favorito de las casas: Alverca @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 4.9 - 3.8: total +9.5 38% · Alverca +5.5 37% · Gil Vicente +4.5 34%  
-Tarjetas 2.3 - 2.6: total +5.5 37% · Alverca +2.5 41% · Gil Vicente +2.5 47%  
-Faltas 13.6 - 14.0: total +26.5 56% · Alverca +13.5 49% · Gil Vicente +13.5 53%  
-Tiros a puerta 3.9 - 3.6: total +8.5 34% · Alverca +4.5 35% · Gil Vicente +3.5 48%  
-🧩 Crear apuesta: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas → prob. 27%, cuota justa 3.68 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas + Menos de 2.5 goles + Más de 26.5 faltas → prob. 10%, cuota justa 10.20  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Gil Vicente + Menos de 2.5 goles): cuota Unibet aprox. 2.79 (producto de piernas) · prob. 38% · ventaja +5%  
-
-## Kifisia vs Atromitos — 19/12 · 19:00
-
-👀 candidata · 🇬🇷 Super League · **Más de 4.5 córners de Kifisia** @ **1.77** (Unibet) · prob 53% vs casas 51% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.16 - 1.44)  
-1 46% · X 28% · 2 27%  
-1X 73% · X2 54% · 12 72%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-0 8%  
-🔎 **Claves**  
-• Forma: Kifisia ✅❌➖✅➖ | Atromitos ➖❌❌❌❌  
-• H2H: 8 desde 2023: 4V-1E-3D · 2.4 goles/partido · +2.5 en 75%  
-• Bajas: Kifisia: sin bajas; Atromitos: sin bajas  
-• Favorito de las casas: Kifisia @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 3.6: total +9.5 38% · Kifisia +4.5 55% · Atromitos +4.5 30%  
-Tarjetas 2.7 - 3.1: total +5.5 50% · Kifisia +2.5 50% · Atromitos +2.5 59%  
-Faltas 15.8 - 15.9: total +30.5 56% · Kifisia +15.5 51% · Atromitos +15.5 51%  
-Tiros a puerta 4.9 - 3.3: total +8.5 44% · Kifisia +4.5 53% · Atromitos +3.5 43%  
-🚀 Combinada larga: Menos de 4.5 córners de Atromitos + Más de 2.5 tarjetas de Atromitos + Menos de 3.5 tiros a puerta de Atromitos + Más de 30.5 faltas → prob. 18%, cuota justa 5.67  
-
-## Kifisia vs Atromitos — 19/12 · 19:00
-
-👀 candidata · 🇬🇷 Super League · **Menos de 5.5 córners de Kifisia** @ **1.45** (Unibet) · prob 61% vs casas 62% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.16 - 1.44)  
-1 46% · X 28% · 2 27%  
-1X 73% · X2 54% · 12 72%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-0 8%  
-🔎 **Claves**  
-• Forma: Kifisia ✅❌➖✅➖ | Atromitos ➖❌❌❌❌  
-• H2H: 8 desde 2023: 4V-1E-3D · 2.4 goles/partido · +2.5 en 75%  
-• Bajas: Kifisia: sin bajas; Atromitos: sin bajas  
-• Favorito de las casas: Kifisia @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 3.6: total +9.5 38% · Kifisia +4.5 55% · Atromitos +4.5 30%  
-Tarjetas 2.7 - 3.1: total +5.5 50% · Kifisia +2.5 50% · Atromitos +2.5 59%  
-Faltas 15.8 - 15.9: total +30.5 56% · Kifisia +15.5 51% · Atromitos +15.5 51%  
-Tiros a puerta 4.9 - 3.3: total +8.5 44% · Kifisia +4.5 53% · Atromitos +3.5 43%  
-🚀 Combinada larga: Menos de 4.5 córners de Atromitos + Más de 2.5 tarjetas de Atromitos + Menos de 3.5 tiros a puerta de Atromitos + Más de 30.5 faltas → prob. 18%, cuota justa 5.67  
-
-## Kifisia vs Atromitos — 19/12 · 19:00
-
-👀 candidata · 🇬🇷 Super League · **Más de 3.5 córners de Atromitos** @ **1.67** (Unibet) · prob 50% vs casas 54% · ventaja -16%
-
-- ❌ Valor: ventaja -16% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.16 - 1.44)  
-1 46% · X 28% · 2 27%  
-1X 73% · X2 54% · 12 72%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-0 8%  
-🔎 **Claves**  
-• Forma: Kifisia ✅❌➖✅➖ | Atromitos ➖❌❌❌❌  
-• H2H: 8 desde 2023: 4V-1E-3D · 2.4 goles/partido · +2.5 en 75%  
-• Bajas: Kifisia: sin bajas; Atromitos: sin bajas  
-• Favorito de las casas: Kifisia @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 3.6: total +9.5 38% · Kifisia +4.5 55% · Atromitos +4.5 30%  
-Tarjetas 2.7 - 3.1: total +5.5 50% · Kifisia +2.5 50% · Atromitos +2.5 59%  
-Faltas 15.8 - 15.9: total +30.5 56% · Kifisia +15.5 51% · Atromitos +15.5 51%  
-Tiros a puerta 4.9 - 3.3: total +8.5 44% · Kifisia +4.5 53% · Atromitos +3.5 43%  
-🚀 Combinada larga: Menos de 4.5 córners de Atromitos + Más de 2.5 tarjetas de Atromitos + Menos de 3.5 tiros a puerta de Atromitos + Más de 30.5 faltas → prob. 18%, cuota justa 5.67  
-
-## Kifisia vs Atromitos — 19/12 · 19:00
-
-👀 candidata · 🇬🇷 Super League · **Menos de 3.5 córners de Atromitos** @ **1.94** (Unibet) · prob 50% vs casas 46% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.16 - 1.44)  
-1 46% · X 28% · 2 27%  
-1X 73% · X2 54% · 12 72%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-0 8%  
-🔎 **Claves**  
-• Forma: Kifisia ✅❌➖✅➖ | Atromitos ➖❌❌❌❌  
-• H2H: 8 desde 2023: 4V-1E-3D · 2.4 goles/partido · +2.5 en 75%  
-• Bajas: Kifisia: sin bajas; Atromitos: sin bajas  
-• Favorito de las casas: Kifisia @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 3.6: total +9.5 38% · Kifisia +4.5 55% · Atromitos +4.5 30%  
-Tarjetas 2.7 - 3.1: total +5.5 50% · Kifisia +2.5 50% · Atromitos +2.5 59%  
-Faltas 15.8 - 15.9: total +30.5 56% · Kifisia +15.5 51% · Atromitos +15.5 51%  
-Tiros a puerta 4.9 - 3.3: total +8.5 44% · Kifisia +4.5 53% · Atromitos +3.5 43%  
-🚀 Combinada larga: Menos de 4.5 córners de Atromitos + Más de 2.5 tarjetas de Atromitos + Menos de 3.5 tiros a puerta de Atromitos + Más de 30.5 faltas → prob. 18%, cuota justa 5.67  
-
-## Kifisia vs Atromitos — 19/12 · 19:00
-
-👀 candidata · 🇬🇷 Super League · **Más de 8.5 córners** @ **1.70** (Unibet) · prob 52% vs casas 53% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.16 - 1.44)  
-1 46% · X 28% · 2 27%  
-1X 73% · X2 54% · 12 72%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-0 8%  
-🔎 **Claves**  
-• Forma: Kifisia ✅❌➖✅➖ | Atromitos ➖❌❌❌❌  
-• H2H: 8 desde 2023: 4V-1E-3D · 2.4 goles/partido · +2.5 en 75%  
-• Bajas: Kifisia: sin bajas; Atromitos: sin bajas  
-• Favorito de las casas: Kifisia @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 3.6: total +9.5 38% · Kifisia +4.5 55% · Atromitos +4.5 30%  
-Tarjetas 2.7 - 3.1: total +5.5 50% · Kifisia +2.5 50% · Atromitos +2.5 59%  
-Faltas 15.8 - 15.9: total +30.5 56% · Kifisia +15.5 51% · Atromitos +15.5 51%  
-Tiros a puerta 4.9 - 3.3: total +8.5 44% · Kifisia +4.5 53% · Atromitos +3.5 43%  
-🚀 Combinada larga: Menos de 4.5 córners de Atromitos + Más de 2.5 tarjetas de Atromitos + Menos de 3.5 tiros a puerta de Atromitos + Más de 30.5 faltas → prob. 18%, cuota justa 5.67  
-
-## Kifisia vs Atromitos — 19/12 · 19:00
-
-👀 candidata · 🇬🇷 Super League · **Menos de 10.5 córners** @ **1.33** (Unibet) · prob 70% vs casas 67% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.16 - 1.44)  
-1 46% · X 28% · 2 27%  
-1X 73% · X2 54% · 12 72%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 53%  
-Marcadores: 1-1 13% · 0-1 10% · 1-2 9% · 0-0 8%  
-🔎 **Claves**  
-• Forma: Kifisia ✅❌➖✅➖ | Atromitos ➖❌❌❌❌  
-• H2H: 8 desde 2023: 4V-1E-3D · 2.4 goles/partido · +2.5 en 75%  
-• Bajas: Kifisia: sin bajas; Atromitos: sin bajas  
-• Favorito de las casas: Kifisia @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 3.6: total +9.5 38% · Kifisia +4.5 55% · Atromitos +4.5 30%  
-Tarjetas 2.7 - 3.1: total +5.5 50% · Kifisia +2.5 50% · Atromitos +2.5 59%  
-Faltas 15.8 - 15.9: total +30.5 56% · Kifisia +15.5 51% · Atromitos +15.5 51%  
-Tiros a puerta 4.9 - 3.3: total +8.5 44% · Kifisia +4.5 53% · Atromitos +3.5 43%  
-🚀 Combinada larga: Menos de 4.5 córners de Atromitos + Más de 2.5 tarjetas de Atromitos + Menos de 3.5 tiros a puerta de Atromitos + Más de 30.5 faltas → prob. 18%, cuota justa 5.67  
-
-## Alverca vs Gil Vicente — 19/12 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 3.5 córners de Alverca** @ **1.38** (Unibet) · prob 66% vs casas 66% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.26 - 1.11)  
-1 41% · X 30% · 2 29%  
-1X 71% · X2 59% · 12 70%  
-+1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 49%  
-Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Alverca ❌➖✅✅❌ | Gil Vicente ➖✅✅❌❌  
-• H2H: 2 desde 2025: 0V-1E-1D · 4.0 goles/partido · +2.5 en 100%  
-• Bajas: Alverca: 1 fuera, 2 duda (Sabit Abdulai); Gil Vicente: 1 fuera, 2 duda (Ricardo Esgaio)  
-• Favorito de las casas: Alverca @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 4.9 - 3.8: total +9.5 38% · Alverca +5.5 37% · Gil Vicente +4.5 34%  
-Tarjetas 2.3 - 2.6: total +5.5 37% · Alverca +2.5 41% · Gil Vicente +2.5 47%  
-Faltas 13.6 - 14.0: total +26.5 56% · Alverca +13.5 49% · Gil Vicente +13.5 53%  
-Tiros a puerta 3.9 - 3.6: total +8.5 34% · Alverca +4.5 35% · Gil Vicente +3.5 48%  
-🧩 Crear apuesta: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas → prob. 27%, cuota justa 3.68 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas + Menos de 2.5 goles + Más de 26.5 faltas → prob. 10%, cuota justa 10.20  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Gil Vicente + Menos de 2.5 goles): cuota Unibet aprox. 2.79 (producto de piernas) · prob. 38% · ventaja +5%  
-
-## Alverca vs Gil Vicente — 19/12 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 5.5 córners de Alverca** @ **1.52** (Unibet) · prob 62% vs casas 60% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.26 - 1.11)  
-1 41% · X 30% · 2 29%  
-1X 71% · X2 59% · 12 70%  
-+1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 49%  
-Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Alverca ❌➖✅✅❌ | Gil Vicente ➖✅✅❌❌  
-• H2H: 2 desde 2025: 0V-1E-1D · 4.0 goles/partido · +2.5 en 100%  
-• Bajas: Alverca: 1 fuera, 2 duda (Sabit Abdulai); Gil Vicente: 1 fuera, 2 duda (Ricardo Esgaio)  
-• Favorito de las casas: Alverca @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 4.9 - 3.8: total +9.5 38% · Alverca +5.5 37% · Gil Vicente +4.5 34%  
-Tarjetas 2.3 - 2.6: total +5.5 37% · Alverca +2.5 41% · Gil Vicente +2.5 47%  
-Faltas 13.6 - 14.0: total +26.5 56% · Alverca +13.5 49% · Gil Vicente +13.5 53%  
-Tiros a puerta 3.9 - 3.6: total +8.5 34% · Alverca +4.5 35% · Gil Vicente +3.5 48%  
-🧩 Crear apuesta: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas → prob. 27%, cuota justa 3.68 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas + Menos de 2.5 goles + Más de 26.5 faltas → prob. 10%, cuota justa 10.20  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Gil Vicente + Menos de 2.5 goles): cuota Unibet aprox. 2.79 (producto de piernas) · prob. 38% · ventaja +5%  
-
-## Alverca vs Gil Vicente — 19/12 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 7.5 córners** @ **1.33** (Unibet) · prob 66% vs casas 69% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.26 - 1.11)  
-1 41% · X 30% · 2 29%  
-1X 71% · X2 59% · 12 70%  
-+1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 49%  
-Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Alverca ❌➖✅✅❌ | Gil Vicente ➖✅✅❌❌  
-• H2H: 2 desde 2025: 0V-1E-1D · 4.0 goles/partido · +2.5 en 100%  
-• Bajas: Alverca: 1 fuera, 2 duda (Sabit Abdulai); Gil Vicente: 1 fuera, 2 duda (Ricardo Esgaio)  
-• Favorito de las casas: Alverca @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 4.9 - 3.8: total +9.5 38% · Alverca +5.5 37% · Gil Vicente +4.5 34%  
-Tarjetas 2.3 - 2.6: total +5.5 37% · Alverca +2.5 41% · Gil Vicente +2.5 47%  
-Faltas 13.6 - 14.0: total +26.5 56% · Alverca +13.5 49% · Gil Vicente +13.5 53%  
-Tiros a puerta 3.9 - 3.6: total +8.5 34% · Alverca +4.5 35% · Gil Vicente +3.5 48%  
-🧩 Crear apuesta: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas → prob. 27%, cuota justa 3.68 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas + Menos de 2.5 goles + Más de 26.5 faltas → prob. 10%, cuota justa 10.20  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Gil Vicente + Menos de 2.5 goles): cuota Unibet aprox. 2.79 (producto de piernas) · prob. 38% · ventaja +5%  
-
-## Alverca vs Gil Vicente — 19/12 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 8.5 córners** @ **2.20** (Unibet) · prob 46% vs casas 42% · ventaja +1%
-
-- ❌ Valor: ventaja +1% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.26 - 1.11)  
-1 41% · X 30% · 2 29%  
-1X 71% · X2 59% · 12 70%  
-+1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 49%  
-Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Alverca ❌➖✅✅❌ | Gil Vicente ➖✅✅❌❌  
-• H2H: 2 desde 2025: 0V-1E-1D · 4.0 goles/partido · +2.5 en 100%  
-• Bajas: Alverca: 1 fuera, 2 duda (Sabit Abdulai); Gil Vicente: 1 fuera, 2 duda (Ricardo Esgaio)  
-• Favorito de las casas: Alverca @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 4.9 - 3.8: total +9.5 38% · Alverca +5.5 37% · Gil Vicente +4.5 34%  
-Tarjetas 2.3 - 2.6: total +5.5 37% · Alverca +2.5 41% · Gil Vicente +2.5 47%  
-Faltas 13.6 - 14.0: total +26.5 56% · Alverca +13.5 49% · Gil Vicente +13.5 53%  
-Tiros a puerta 3.9 - 3.6: total +8.5 34% · Alverca +4.5 35% · Gil Vicente +3.5 48%  
-🧩 Crear apuesta: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas → prob. 27%, cuota justa 3.68 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas + Menos de 2.5 goles + Más de 26.5 faltas → prob. 10%, cuota justa 10.20  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Gil Vicente + Menos de 2.5 goles): cuota Unibet aprox. 2.79 (producto de piernas) · prob. 38% · ventaja +5%  
-
-## Alverca vs Gil Vicente — 19/12 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 3.5 córners de Gil Vicente** @ **1.54** (Unibet) · prob 55% vs casas 59% · ventaja -15%
-
-- ❌ Valor: ventaja -15% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.26 - 1.11)  
-1 41% · X 30% · 2 29%  
-1X 71% · X2 59% · 12 70%  
-+1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 49%  
-Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Alverca ❌➖✅✅❌ | Gil Vicente ➖✅✅❌❌  
-• H2H: 2 desde 2025: 0V-1E-1D · 4.0 goles/partido · +2.5 en 100%  
-• Bajas: Alverca: 1 fuera, 2 duda (Sabit Abdulai); Gil Vicente: 1 fuera, 2 duda (Ricardo Esgaio)  
-• Favorito de las casas: Alverca @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 4.9 - 3.8: total +9.5 38% · Alverca +5.5 37% · Gil Vicente +4.5 34%  
-Tarjetas 2.3 - 2.6: total +5.5 37% · Alverca +2.5 41% · Gil Vicente +2.5 47%  
-Faltas 13.6 - 14.0: total +26.5 56% · Alverca +13.5 49% · Gil Vicente +13.5 53%  
-Tiros a puerta 3.9 - 3.6: total +8.5 34% · Alverca +4.5 35% · Gil Vicente +3.5 48%  
-🧩 Crear apuesta: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas → prob. 27%, cuota justa 3.68 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas + Menos de 2.5 goles + Más de 26.5 faltas → prob. 10%, cuota justa 10.20  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Gil Vicente + Menos de 2.5 goles): cuota Unibet aprox. 2.79 (producto de piernas) · prob. 38% · ventaja +5%  
-
-## Alverca vs Gil Vicente — 19/12 · 19:00
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 3.5 córners de Gil Vicente** @ **2.25** (Unibet) · prob 45% vs casas 41% · ventaja +1%
-
-- ❌ Valor: ventaja +1% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.26 - 1.11)  
-1 41% · X 30% · 2 29%  
-1X 71% · X2 59% · 12 70%  
-+1.5 69% · +2.5 42% · +3.5 22% · Ambos marcan 49%  
-Marcadores: 1-1 14% · 1-0 11% · 0-0 10% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Alverca ❌➖✅✅❌ | Gil Vicente ➖✅✅❌❌  
-• H2H: 2 desde 2025: 0V-1E-1D · 4.0 goles/partido · +2.5 en 100%  
-• Bajas: Alverca: 1 fuera, 2 duda (Sabit Abdulai); Gil Vicente: 1 fuera, 2 duda (Ricardo Esgaio)  
-• Favorito de las casas: Alverca @ 2.63  
-📐 **Estadísticas esperadas**  
-Córners 4.9 - 3.8: total +9.5 38% · Alverca +5.5 37% · Gil Vicente +4.5 34%  
-Tarjetas 2.3 - 2.6: total +5.5 37% · Alverca +2.5 41% · Gil Vicente +2.5 47%  
-Faltas 13.6 - 14.0: total +26.5 56% · Alverca +13.5 49% · Gil Vicente +13.5 53%  
-Tiros a puerta 3.9 - 3.6: total +8.5 34% · Alverca +4.5 35% · Gil Vicente +3.5 48%  
-🧩 Crear apuesta: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas → prob. 27%, cuota justa 3.68 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Gil Vicente + Menos de 8.5 tiros a puerta + Menos de 5.5 tarjetas + Menos de 2.5 goles + Más de 26.5 faltas → prob. 10%, cuota justa 10.20  
-🎯 No simulada (con cuota: Menos de 4.5 córners de Gil Vicente + Menos de 2.5 goles): cuota Unibet aprox. 2.79 (producto de piernas) · prob. 38% · ventaja +5%  
+Actualizado 19/12/2026 19:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Ascoli vs Modena — 19/12 · 19:30
 
@@ -8716,6 +8366,163 @@ Faltas 12.5 - 13.9: total +26.5 47% · Estrela +13.5 37% · Maritimo +13.5 52%
 Tiros a puerta 4.5 - 3.5: total +8.5 40% · Estrela +4.5 45% · Maritimo +3.5 45%  
 🧩 Crear apuesta: Menos de 5.5 tarjetas + Menos de 13.5 faltas de Estrela + Menos de 5.5 córners de Estrela → prob. 26%, cuota justa 3.87 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 5.5 tarjetas + Menos de 13.5 faltas de Estrela + Menos de 5.5 córners de Estrela + Menos de 8.5 tiros a puerta + Más de 2.5 goles → prob. 7%, cuota justa 14.03  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Estrela + Más de 2.5 goles): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 35% · ventaja -3%  
+
+## Estrela vs Maritimo — 20/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 9.5 córners** @ **2.28** (Unibet) · prob 44% vs casas 40% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.71 - 1.26)  
+1 47% · X 27% · 2 25%  
+1X 75% · X2 53% · 12 73%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 2-0 7%  
+🔎 **Claves**  
+• Forma: Estrela ❌❌➖✅❌ | Maritimo ❌❌❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Estrela: 0 fuera, 2 duda; Maritimo: 1 fuera, 0 duda (Igor Juliao)  
+• Favorito de las casas: Estrela @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.4: total +9.5 48% · Estrela +5.5 39% · Maritimo +4.5 44%  
+Tarjetas 2.3 - 2.5: total +5.5 36% · Estrela +2.5 41% · Maritimo +2.5 46%  
+Faltas 12.5 - 13.9: total +26.5 47% · Estrela +13.5 37% · Maritimo +13.5 52%  
+Tiros a puerta 4.5 - 3.5: total +8.5 40% · Estrela +4.5 45% · Maritimo +3.5 45%  
+🧩 Crear apuesta: Menos de 5.5 tarjetas + Menos de 13.5 faltas de Estrela + Menos de 5.5 córners de Estrela → prob. 26%, cuota justa 3.87 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tarjetas + Menos de 13.5 faltas de Estrela + Menos de 5.5 córners de Estrela + Menos de 8.5 tiros a puerta + Más de 2.5 goles → prob. 7%, cuota justa 14.03  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Estrela + Más de 2.5 goles): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 35% · ventaja -3%  
+
+## Estrela vs Maritimo — 20/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 10.5 córners** @ **1.32** (Unibet) · prob 67% vs casas 69% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.71 - 1.26)  
+1 47% · X 27% · 2 25%  
+1X 75% · X2 53% · 12 73%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 2-0 7%  
+🔎 **Claves**  
+• Forma: Estrela ❌❌➖✅❌ | Maritimo ❌❌❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Estrela: 0 fuera, 2 duda; Maritimo: 1 fuera, 0 duda (Igor Juliao)  
+• Favorito de las casas: Estrela @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.4: total +9.5 48% · Estrela +5.5 39% · Maritimo +4.5 44%  
+Tarjetas 2.3 - 2.5: total +5.5 36% · Estrela +2.5 41% · Maritimo +2.5 46%  
+Faltas 12.5 - 13.9: total +26.5 47% · Estrela +13.5 37% · Maritimo +13.5 52%  
+Tiros a puerta 4.5 - 3.5: total +8.5 40% · Estrela +4.5 45% · Maritimo +3.5 45%  
+🧩 Crear apuesta: Menos de 5.5 tarjetas + Menos de 13.5 faltas de Estrela + Menos de 5.5 córners de Estrela → prob. 26%, cuota justa 3.87 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tarjetas + Menos de 13.5 faltas de Estrela + Menos de 5.5 córners de Estrela + Menos de 8.5 tiros a puerta + Más de 2.5 goles → prob. 7%, cuota justa 14.03  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Estrela + Más de 2.5 goles): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 35% · ventaja -3%  
+
+## Estrela vs Maritimo — 20/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 4.5 córners de Estrela** @ **1.86** (Unibet) · prob 52% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.71 - 1.26)  
+1 47% · X 27% · 2 25%  
+1X 75% · X2 53% · 12 73%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 2-0 7%  
+🔎 **Claves**  
+• Forma: Estrela ❌❌➖✅❌ | Maritimo ❌❌❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Estrela: 0 fuera, 2 duda; Maritimo: 1 fuera, 0 duda (Igor Juliao)  
+• Favorito de las casas: Estrela @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.4: total +9.5 48% · Estrela +5.5 39% · Maritimo +4.5 44%  
+Tarjetas 2.3 - 2.5: total +5.5 36% · Estrela +2.5 41% · Maritimo +2.5 46%  
+Faltas 12.5 - 13.9: total +26.5 47% · Estrela +13.5 37% · Maritimo +13.5 52%  
+Tiros a puerta 4.5 - 3.5: total +8.5 40% · Estrela +4.5 45% · Maritimo +3.5 45%  
+🧩 Crear apuesta: Menos de 5.5 tarjetas + Menos de 13.5 faltas de Estrela + Menos de 5.5 córners de Estrela → prob. 26%, cuota justa 3.87 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tarjetas + Menos de 13.5 faltas de Estrela + Menos de 5.5 córners de Estrela + Menos de 8.5 tiros a puerta + Más de 2.5 goles → prob. 7%, cuota justa 14.03  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Estrela + Más de 2.5 goles): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 35% · ventaja -3%  
+
+## Estrela vs Maritimo — 20/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 5.5 córners de Estrela** @ **1.45** (Unibet) · prob 62% vs casas 63% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.71 - 1.26)  
+1 47% · X 27% · 2 25%  
+1X 75% · X2 53% · 12 73%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 2-0 7%  
+🔎 **Claves**  
+• Forma: Estrela ❌❌➖✅❌ | Maritimo ❌❌❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Estrela: 0 fuera, 2 duda; Maritimo: 1 fuera, 0 duda (Igor Juliao)  
+• Favorito de las casas: Estrela @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.4: total +9.5 48% · Estrela +5.5 39% · Maritimo +4.5 44%  
+Tarjetas 2.3 - 2.5: total +5.5 36% · Estrela +2.5 41% · Maritimo +2.5 46%  
+Faltas 12.5 - 13.9: total +26.5 47% · Estrela +13.5 37% · Maritimo +13.5 52%  
+Tiros a puerta 4.5 - 3.5: total +8.5 40% · Estrela +4.5 45% · Maritimo +3.5 45%  
+🧩 Crear apuesta: Menos de 5.5 tarjetas + Menos de 13.5 faltas de Estrela + Menos de 5.5 córners de Estrela → prob. 26%, cuota justa 3.87 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tarjetas + Menos de 13.5 faltas de Estrela + Menos de 5.5 córners de Estrela + Menos de 8.5 tiros a puerta + Más de 2.5 goles → prob. 7%, cuota justa 14.03  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Estrela + Más de 2.5 goles): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 35% · ventaja -3%  
+
+## Estrela vs Maritimo — 20/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 4.5 córners de Maritimo** @ **2.35** (Unibet) · prob 42% vs casas 39% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.71 - 1.26)  
+1 47% · X 27% · 2 25%  
+1X 75% · X2 53% · 12 73%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 2-0 7%  
+🔎 **Claves**  
+• Forma: Estrela ❌❌➖✅❌ | Maritimo ❌❌❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Estrela: 0 fuera, 2 duda; Maritimo: 1 fuera, 0 duda (Igor Juliao)  
+• Favorito de las casas: Estrela @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.4: total +9.5 48% · Estrela +5.5 39% · Maritimo +4.5 44%  
+Tarjetas 2.3 - 2.5: total +5.5 36% · Estrela +2.5 41% · Maritimo +2.5 46%  
+Faltas 12.5 - 13.9: total +26.5 47% · Estrela +13.5 37% · Maritimo +13.5 52%  
+Tiros a puerta 4.5 - 3.5: total +8.5 40% · Estrela +4.5 45% · Maritimo +3.5 45%  
+🧩 Crear apuesta: Menos de 5.5 tarjetas + Menos de 13.5 faltas de Estrela + Menos de 5.5 córners de Estrela → prob. 26%, cuota justa 3.87 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tarjetas + Menos de 13.5 faltas de Estrela + Menos de 5.5 córners de Estrela + Menos de 8.5 tiros a puerta + Más de 2.5 goles → prob. 7%, cuota justa 14.03  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Estrela + Más de 2.5 goles): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 35% · ventaja -3%  
+
+## Estrela vs Maritimo — 20/12 · 19:00
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 4.5 córners de Maritimo** @ **1.50** (Unibet) · prob 58% vs casas 61% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.71 - 1.26)  
+1 47% · X 27% · 2 25%  
+1X 75% · X2 53% · 12 73%  
++1.5 80% · +2.5 57% · +3.5 35% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 2-0 7%  
+🔎 **Claves**  
+• Forma: Estrela ❌❌➖✅❌ | Maritimo ❌❌❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Estrela: 0 fuera, 2 duda; Maritimo: 1 fuera, 0 duda (Igor Juliao)  
+• Favorito de las casas: Estrela @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.4: total +9.5 48% · Estrela +5.5 39% · Maritimo +4.5 44%  
+Tarjetas 2.3 - 2.5: total +5.5 36% · Estrela +2.5 41% · Maritimo +2.5 46%  
+Faltas 12.5 - 13.9: total +26.5 47% · Estrela +13.5 37% · Maritimo +13.5 52%  
+Tiros a puerta 4.5 - 3.5: total +8.5 40% · Estrela +4.5 45% · Maritimo +3.5 45%  
+🧩 Crear apuesta: Menos de 5.5 tarjetas + Menos de 13.5 faltas de Estrela + Menos de 5.5 córners de Estrela → prob. 26%, cuota justa 3.87 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tarjetas + Menos de 13.5 faltas de Estrela + Menos de 5.5 córners de Estrela + Menos de 8.5 tiros a puerta + Más de 2.5 goles → prob. 7%, cuota justa 14.03  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Estrela + Más de 2.5 goles): cuota Unibet aprox. 2.77 (producto de piernas) · prob. 35% · ventaja -3%  
 
 ## Westerlo vs Gent — 20/12 · 19:15
 
@@ -8741,6 +8548,163 @@ Faltas 10.0 - 10.3: total +22.5 31% · Westerlo +11.5 31% · Gent +11.5 34%
 Tiros a puerta 5.1 - 4.8: total +9.5 51% · Westerlo +5.5 40% · Gent +4.5 50%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Westerlo + Menos de 11.5 faltas de Westerlo + Más de 2.5 goles → prob. 38%, cuota justa 2.65 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Westerlo + Menos de 11.5 faltas de Westerlo + Más de 2.5 goles + Menos de 5.5 córners de Westerlo + Menos de 5.5 tiros a puerta de Westerlo → prob. 13%, cuota justa 7.79  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Westerlo): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 40% · ventaja -8%  
+
+## Westerlo vs Gent — 20/12 · 19:15
+
+👀 candidata · 🇧🇪 Pro League · **Más de 9.5 córners** @ **1.87** (Unibet) · prob 52% vs casas 49% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 1.74)  
+1 36% · X 28% · 2 37%  
+1X 63% · X2 64% · 12 72%  
++1.5 86% · +2.5 66% · +3.5 44% · Ambos marcan 67%  
+Marcadores: 1-1 10% · 1-2 8% · 2-1 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Westerlo ❌❌❌❌❌ | Gent ❌✅❌❌➖  
+• H2H: 30 desde 2005: 4V-11E-15D · 3.0 goles/partido · +2.5 en 53%  
+• Bajas: Westerlo: sin bajas; Gent: sin bajas  
+• Favorito de las casas: Gent @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 5.0: total +10.5 43% · Westerlo +5.5 40% · Gent +4.5 53%  
+Tarjetas 1.6 - 2.0: total +4.5 29% · Westerlo +2.5 21% · Gent +2.5 31%  
+Faltas 10.0 - 10.3: total +22.5 31% · Westerlo +11.5 31% · Gent +11.5 34%  
+Tiros a puerta 5.1 - 4.8: total +9.5 51% · Westerlo +5.5 40% · Gent +4.5 50%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Westerlo + Menos de 11.5 faltas de Westerlo + Más de 2.5 goles → prob. 38%, cuota justa 2.65 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Westerlo + Menos de 11.5 faltas de Westerlo + Más de 2.5 goles + Menos de 5.5 córners de Westerlo + Menos de 5.5 tiros a puerta de Westerlo → prob. 13%, cuota justa 7.79  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Westerlo): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 40% · ventaja -8%  
+
+## Westerlo vs Gent — 20/12 · 19:15
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 11.5 córners** @ **1.30** (Unibet) · prob 69% vs casas 70% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 1.74)  
+1 36% · X 28% · 2 37%  
+1X 63% · X2 64% · 12 72%  
++1.5 86% · +2.5 66% · +3.5 44% · Ambos marcan 67%  
+Marcadores: 1-1 10% · 1-2 8% · 2-1 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Westerlo ❌❌❌❌❌ | Gent ❌✅❌❌➖  
+• H2H: 30 desde 2005: 4V-11E-15D · 3.0 goles/partido · +2.5 en 53%  
+• Bajas: Westerlo: sin bajas; Gent: sin bajas  
+• Favorito de las casas: Gent @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 5.0: total +10.5 43% · Westerlo +5.5 40% · Gent +4.5 53%  
+Tarjetas 1.6 - 2.0: total +4.5 29% · Westerlo +2.5 21% · Gent +2.5 31%  
+Faltas 10.0 - 10.3: total +22.5 31% · Westerlo +11.5 31% · Gent +11.5 34%  
+Tiros a puerta 5.1 - 4.8: total +9.5 51% · Westerlo +5.5 40% · Gent +4.5 50%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Westerlo + Menos de 11.5 faltas de Westerlo + Más de 2.5 goles → prob. 38%, cuota justa 2.65 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Westerlo + Menos de 11.5 faltas de Westerlo + Más de 2.5 goles + Menos de 5.5 córners de Westerlo + Menos de 5.5 tiros a puerta de Westerlo → prob. 13%, cuota justa 7.79  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Westerlo): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 40% · ventaja -8%  
+
+## Westerlo vs Gent — 20/12 · 19:15
+
+👀 candidata · 🇧🇪 Pro League · **Más de 3.5 córners de Gent** @ **1.37** (Unibet) · prob 67% vs casas 67% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 1.74)  
+1 36% · X 28% · 2 37%  
+1X 63% · X2 64% · 12 72%  
++1.5 86% · +2.5 66% · +3.5 44% · Ambos marcan 67%  
+Marcadores: 1-1 10% · 1-2 8% · 2-1 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Westerlo ❌❌❌❌❌ | Gent ❌✅❌❌➖  
+• H2H: 30 desde 2005: 4V-11E-15D · 3.0 goles/partido · +2.5 en 53%  
+• Bajas: Westerlo: sin bajas; Gent: sin bajas  
+• Favorito de las casas: Gent @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 5.0: total +10.5 43% · Westerlo +5.5 40% · Gent +4.5 53%  
+Tarjetas 1.6 - 2.0: total +4.5 29% · Westerlo +2.5 21% · Gent +2.5 31%  
+Faltas 10.0 - 10.3: total +22.5 31% · Westerlo +11.5 31% · Gent +11.5 34%  
+Tiros a puerta 5.1 - 4.8: total +9.5 51% · Westerlo +5.5 40% · Gent +4.5 50%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Westerlo + Menos de 11.5 faltas de Westerlo + Más de 2.5 goles → prob. 38%, cuota justa 2.65 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Westerlo + Menos de 11.5 faltas de Westerlo + Más de 2.5 goles + Menos de 5.5 córners de Westerlo + Menos de 5.5 tiros a puerta de Westerlo → prob. 13%, cuota justa 7.79  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Westerlo): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 40% · ventaja -8%  
+
+## Westerlo vs Gent — 20/12 · 19:15
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 6.5 córners de Gent** @ **1.30** (Unibet) · prob 72% vs casas 71% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 1.74)  
+1 36% · X 28% · 2 37%  
+1X 63% · X2 64% · 12 72%  
++1.5 86% · +2.5 66% · +3.5 44% · Ambos marcan 67%  
+Marcadores: 1-1 10% · 1-2 8% · 2-1 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Westerlo ❌❌❌❌❌ | Gent ❌✅❌❌➖  
+• H2H: 30 desde 2005: 4V-11E-15D · 3.0 goles/partido · +2.5 en 53%  
+• Bajas: Westerlo: sin bajas; Gent: sin bajas  
+• Favorito de las casas: Gent @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 5.0: total +10.5 43% · Westerlo +5.5 40% · Gent +4.5 53%  
+Tarjetas 1.6 - 2.0: total +4.5 29% · Westerlo +2.5 21% · Gent +2.5 31%  
+Faltas 10.0 - 10.3: total +22.5 31% · Westerlo +11.5 31% · Gent +11.5 34%  
+Tiros a puerta 5.1 - 4.8: total +9.5 51% · Westerlo +5.5 40% · Gent +4.5 50%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Westerlo + Menos de 11.5 faltas de Westerlo + Más de 2.5 goles → prob. 38%, cuota justa 2.65 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Westerlo + Menos de 11.5 faltas de Westerlo + Más de 2.5 goles + Menos de 5.5 córners de Westerlo + Menos de 5.5 tiros a puerta de Westerlo → prob. 13%, cuota justa 7.79  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Westerlo): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 40% · ventaja -8%  
+
+## Westerlo vs Gent — 20/12 · 19:15
+
+👀 candidata · 🇧🇪 Pro League · **Más de 4.5 córners de Westerlo** @ **1.98** (Unibet) · prob 50% vs casas 46% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 1.74)  
+1 36% · X 28% · 2 37%  
+1X 63% · X2 64% · 12 72%  
++1.5 86% · +2.5 66% · +3.5 44% · Ambos marcan 67%  
+Marcadores: 1-1 10% · 1-2 8% · 2-1 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Westerlo ❌❌❌❌❌ | Gent ❌✅❌❌➖  
+• H2H: 30 desde 2005: 4V-11E-15D · 3.0 goles/partido · +2.5 en 53%  
+• Bajas: Westerlo: sin bajas; Gent: sin bajas  
+• Favorito de las casas: Gent @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 5.0: total +10.5 43% · Westerlo +5.5 40% · Gent +4.5 53%  
+Tarjetas 1.6 - 2.0: total +4.5 29% · Westerlo +2.5 21% · Gent +2.5 31%  
+Faltas 10.0 - 10.3: total +22.5 31% · Westerlo +11.5 31% · Gent +11.5 34%  
+Tiros a puerta 5.1 - 4.8: total +9.5 51% · Westerlo +5.5 40% · Gent +4.5 50%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Westerlo + Menos de 11.5 faltas de Westerlo + Más de 2.5 goles → prob. 38%, cuota justa 2.65 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Westerlo + Menos de 11.5 faltas de Westerlo + Más de 2.5 goles + Menos de 5.5 córners de Westerlo + Menos de 5.5 tiros a puerta de Westerlo → prob. 13%, cuota justa 7.79  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Westerlo): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 40% · ventaja -8%  
+
+## Westerlo vs Gent — 20/12 · 19:15
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 5.5 córners de Westerlo** @ **1.38** (Unibet) · prob 63% vs casas 66% · ventaja -13%
+
+- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.64 - 1.74)  
+1 36% · X 28% · 2 37%  
+1X 63% · X2 64% · 12 72%  
++1.5 86% · +2.5 66% · +3.5 44% · Ambos marcan 67%  
+Marcadores: 1-1 10% · 1-2 8% · 2-1 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Westerlo ❌❌❌❌❌ | Gent ❌✅❌❌➖  
+• H2H: 30 desde 2005: 4V-11E-15D · 3.0 goles/partido · +2.5 en 53%  
+• Bajas: Westerlo: sin bajas; Gent: sin bajas  
+• Favorito de las casas: Gent @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 5.0: total +10.5 43% · Westerlo +5.5 40% · Gent +4.5 53%  
+Tarjetas 1.6 - 2.0: total +4.5 29% · Westerlo +2.5 21% · Gent +2.5 31%  
+Faltas 10.0 - 10.3: total +22.5 31% · Westerlo +11.5 31% · Gent +11.5 34%  
+Tiros a puerta 5.1 - 4.8: total +9.5 51% · Westerlo +5.5 40% · Gent +4.5 50%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Westerlo + Menos de 11.5 faltas de Westerlo + Más de 2.5 goles → prob. 38%, cuota justa 2.65 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Westerlo + Menos de 11.5 faltas de Westerlo + Más de 2.5 goles + Menos de 5.5 córners de Westerlo + Menos de 5.5 tiros a puerta de Westerlo → prob. 13%, cuota justa 7.79  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Westerlo): cuota Unibet aprox. 2.29 (producto de piernas) · prob. 40% · ventaja -8%  
 
 ## Schalke 04 vs M'gladbach — 20/12 · 19:30
 
