@@ -1,42 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 07:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Gamba Osaka vs Machida — 19/12 · 08:00
-
-👀 candidata · 🇯🇵 J1 League · **Empate** @ **3.40** (Bet365) · prob 27% vs casas 27% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.91 - 1.61)  
-1 30% · X 26% · 2 44%  
-1X 56% · X2 70% · 12 74%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 48%  
-Marcadores: 1-1 12% · 0-1 12% · 0-2 10% · 1-2 9%  
-🔎 **Claves**  
-• Forma: Gamba Osaka ❌✅➖✅✅ | Machida ➖✅➖✅❌  
-• H2H: 5 desde 2024: 0V-2E-3D · 2.2 goles/partido · +2.5 en 40%  
-• Bajas: Gamba Osaka: sin bajas; Machida: sin bajas  
-• Favorito de las casas: Machida @ 2.00  
-
-## Kawasaki Frontale vs Kashiwa Reysol — 19/12 · 08:00
-
-👀 candidata · 🇯🇵 J1 League · **Gana Kawasaki Frontale** @ **3.00** (Bet365) · prob 31% vs casas 31% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.70 - 1.60)  
-1 38% · X 27% · 2 36%  
-1X 64% · X2 62% · 12 73%  
-+1.5 85% · +2.5 64% · +3.5 42% · Ambos marcan 66%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Kawasaki Frontale ✅✅❌❌✅ | Kashiwa Reysol ❌✅✅➖❌  
-• H2H: 27 desde 2012: 11V-8E-8D · 3.1 goles/partido · +2.5 en 56%  
-• Bajas: Kawasaki Frontale: sin bajas; Kashiwa Reysol: sin bajas  
-• Favorito de las casas: Kashiwa Reysol @ 2.05  
+Actualizado 19/12/2026 08:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Konyaspor vs Eyupspor — 19/12 · 11:30
 
