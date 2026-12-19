@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 11:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 19/12/2026 12:07 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Karlsruhe vs Dresden — 19/12 · 13:00
 
