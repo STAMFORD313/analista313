@@ -223,6 +223,16 @@ def merge_log(old, new):
     return c.drop(columns=["seen0", "odds0", "p_casa0"]).drop_duplicates(KEY, keep="last").merge(first, on=KEY, how="left")
 
 
+LOG_DAYS = 30  # GitHub rechaza ficheros de más de 100 MB: el registro de cuotas guarda solo los últimos 30 días (~60 MB)
+
+
+def trim_log(c, days=LOG_DAYS):
+    """Quita del registro las cuotas vistas hace más de `days` días (las filas sin fecha legible se quedan)."""
+    if c.empty or "seen" not in c: return c
+    s = pd.to_datetime(c["seen"], utc=True, errors="coerce", format="mixed")
+    return c[~(s < s.max() - pd.Timedelta(days=days))].reset_index(drop=True)
+
+
 def past_index(h, n_rec=30, n_h2h=8):
     """recent()/h2h() «antes de la fecha d» sin filtrar el historial entero por partido (con 71 000 partidos y ~6 000
     con cuota, played() pasaba de 2 min por run): índices por jugador y por pareja ordenados por fecha + búsqueda binaria."""
@@ -349,7 +359,7 @@ def candidates(hours=3, push=True):
     if log:
         try:
             old = pd.read_csv(LOG) if LOG.exists() else pd.DataFrame()
-            merge_log(old, pd.DataFrame(log)).to_csv(LOG, index=False)
+            trim_log(merge_log(old, pd.DataFrame(log))).to_csv(LOG, index=False)
             if push: import simulaciones; simulaciones.push("datos: cuotas FC 27 de LeoVegas", LOG)  # para que aprenda con ellas
         except OSError as ex: print("odds_leo", ex)
     print(f"combinada FC 27: {len(games)} partidos, {priced} con cuotas de {BOOK}, {len(cands)} piernas")

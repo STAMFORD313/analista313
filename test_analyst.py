@@ -1726,3 +1726,9 @@ import valor_pinnacle as _VP
 assert _VP.regional("Spain - Tercera Division") and _VP.regional("Germany - Regionalliga West") and _VP.regional("Poland - 3rd Liga")
 assert not _VP.regional("Spain - Segunda Division") and not _VP.regional("Germany - 3. Liga") and not _VP.regional("England - League 1")
 print("ok sin ligas regionales")
+
+# registro de cuotas FC: solo los últimos LOG_DAYS días, para no pasar de los 100 MB de GitHub
+import fc_combo as _FCT
+_tl = pd.DataFrame({"seen": ["2026-10-01T00:00:00+00:00", "2026-12-18T00:00:00+00:00", "2026-12-19T00:00:00+00:00", None], "id": [1, 2, 3, 4]})
+assert _FCT.trim_log(_tl).id.tolist() == [2, 3, 4] and _FCT.trim_log(pd.DataFrame()).empty
+print("ok registro FC recortado a 30 días")
