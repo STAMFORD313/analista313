@@ -7,7 +7,7 @@
   "goles": {
    "ll": 0.2717,
    "ll_media": 0.311,
-   "ll_propia": 0.2846,
+   "ll_propia": 0.2845,
    "se_propia": 0.0004
   },
   "tiros_puerta": {
@@ -17,9 +17,9 @@
    "se_propia": 0.0007
   },
   "cards": {
-   "ll": 0.414,
+   "ll": 0.4139,
    "ll_media": 0.4246,
-   "ll_propia": 0.4362,
+   "ll_propia": 0.4361,
    "se_propia": 0.0005
   },
   "asist": {
