@@ -1,181 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 17:04 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Empoli vs Sampdoria — 19/12 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Empoli +0.25 (hándicap asiático)** @ **1.95** (mejor del mercado) · prob 50% vs casas 49% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.45 - 1.08)  
-1 34% · X 30% · 2 36%  
-1X 64% · X2 66% · 12 70%  
-+1.5 73% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Empoli ❌➖➖❌❌ | Sampdoria ✅❌❌✅✅  
-• H2H: 22 desde 2005: 5V-6E-11D · 2.2 goles/partido · +2.5 en 32%  
-• Bajas: Empoli: sin bajas; Sampdoria: 0 fuera, 5 duda  
-• Favorito de las casas: Sampdoria @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.7: total +9.5 47% · Empoli +5.5 35% · Sampdoria +4.5 48%  
-Tarjetas 2.1 - 2.2: total +4.5 42% · Empoli +2.5 34% · Sampdoria +2.5 38%  
-Faltas 13.7 - 15.0: total +26.5 63% · Empoli +13.5 50% · Sampdoria +13.5 63%  
-Tiros a puerta 4.1 - 3.9: total +9.5 29% · Empoli +5.5 25% · Sampdoria +4.5 35%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli + Más de 26.5 faltas → prob. 20%, cuota justa 4.93  
-
-## Empoli vs Sampdoria — 19/12 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Más de 8.5 córners** @ **1.45** (Unibet) · prob 60% vs casas 62% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.45 - 1.08)  
-1 34% · X 30% · 2 36%  
-1X 64% · X2 66% · 12 70%  
-+1.5 73% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Empoli ❌➖➖❌❌ | Sampdoria ✅❌❌✅✅  
-• H2H: 22 desde 2005: 5V-6E-11D · 2.2 goles/partido · +2.5 en 32%  
-• Bajas: Empoli: sin bajas; Sampdoria: 0 fuera, 5 duda  
-• Favorito de las casas: Sampdoria @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.7: total +9.5 47% · Empoli +5.5 35% · Sampdoria +4.5 48%  
-Tarjetas 2.1 - 2.2: total +4.5 42% · Empoli +2.5 34% · Sampdoria +2.5 38%  
-Faltas 13.7 - 15.0: total +26.5 63% · Empoli +13.5 50% · Sampdoria +13.5 63%  
-Tiros a puerta 4.1 - 3.9: total +9.5 29% · Empoli +5.5 25% · Sampdoria +4.5 35%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli + Más de 26.5 faltas → prob. 20%, cuota justa 4.93  
-
-## Empoli vs Sampdoria — 19/12 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 10.5 córners** @ **1.54** (Unibet) · prob 62% vs casas 58% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.45 - 1.08)  
-1 34% · X 30% · 2 36%  
-1X 64% · X2 66% · 12 70%  
-+1.5 73% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Empoli ❌➖➖❌❌ | Sampdoria ✅❌❌✅✅  
-• H2H: 22 desde 2005: 5V-6E-11D · 2.2 goles/partido · +2.5 en 32%  
-• Bajas: Empoli: sin bajas; Sampdoria: 0 fuera, 5 duda  
-• Favorito de las casas: Sampdoria @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.7: total +9.5 47% · Empoli +5.5 35% · Sampdoria +4.5 48%  
-Tarjetas 2.1 - 2.2: total +4.5 42% · Empoli +2.5 34% · Sampdoria +2.5 38%  
-Faltas 13.7 - 15.0: total +26.5 63% · Empoli +13.5 50% · Sampdoria +13.5 63%  
-Tiros a puerta 4.1 - 3.9: total +9.5 29% · Empoli +5.5 25% · Sampdoria +4.5 35%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli + Más de 26.5 faltas → prob. 20%, cuota justa 4.93  
-
-## Empoli vs Sampdoria — 19/12 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Sampdoria** @ **1.76** (Unibet) · prob 50% vs casas 51% · ventaja -13%
-
-- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.45 - 1.08)  
-1 34% · X 30% · 2 36%  
-1X 64% · X2 66% · 12 70%  
-+1.5 73% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Empoli ❌➖➖❌❌ | Sampdoria ✅❌❌✅✅  
-• H2H: 22 desde 2005: 5V-6E-11D · 2.2 goles/partido · +2.5 en 32%  
-• Bajas: Empoli: sin bajas; Sampdoria: 0 fuera, 5 duda  
-• Favorito de las casas: Sampdoria @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.7: total +9.5 47% · Empoli +5.5 35% · Sampdoria +4.5 48%  
-Tarjetas 2.1 - 2.2: total +4.5 42% · Empoli +2.5 34% · Sampdoria +2.5 38%  
-Faltas 13.7 - 15.0: total +26.5 63% · Empoli +13.5 50% · Sampdoria +13.5 63%  
-Tiros a puerta 4.1 - 3.9: total +9.5 29% · Empoli +5.5 25% · Sampdoria +4.5 35%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli + Más de 26.5 faltas → prob. 20%, cuota justa 4.93  
-
-## Empoli vs Sampdoria — 19/12 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Sampdoria** @ **1.83** (Unibet) · prob 50% vs casas 49% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.45 - 1.08)  
-1 34% · X 30% · 2 36%  
-1X 64% · X2 66% · 12 70%  
-+1.5 73% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Empoli ❌➖➖❌❌ | Sampdoria ✅❌❌✅✅  
-• H2H: 22 desde 2005: 5V-6E-11D · 2.2 goles/partido · +2.5 en 32%  
-• Bajas: Empoli: sin bajas; Sampdoria: 0 fuera, 5 duda  
-• Favorito de las casas: Sampdoria @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.7: total +9.5 47% · Empoli +5.5 35% · Sampdoria +4.5 48%  
-Tarjetas 2.1 - 2.2: total +4.5 42% · Empoli +2.5 34% · Sampdoria +2.5 38%  
-Faltas 13.7 - 15.0: total +26.5 63% · Empoli +13.5 50% · Sampdoria +13.5 63%  
-Tiros a puerta 4.1 - 3.9: total +9.5 29% · Empoli +5.5 25% · Sampdoria +4.5 35%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli + Más de 26.5 faltas → prob. 20%, cuota justa 4.93  
-
-## Empoli vs Sampdoria — 19/12 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Más de 4.5 córners de Empoli** @ **1.76** (Unibet) · prob 50% vs casas 51% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.45 - 1.08)  
-1 34% · X 30% · 2 36%  
-1X 64% · X2 66% · 12 70%  
-+1.5 73% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Empoli ❌➖➖❌❌ | Sampdoria ✅❌❌✅✅  
-• H2H: 22 desde 2005: 5V-6E-11D · 2.2 goles/partido · +2.5 en 32%  
-• Bajas: Empoli: sin bajas; Sampdoria: 0 fuera, 5 duda  
-• Favorito de las casas: Sampdoria @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.7: total +9.5 47% · Empoli +5.5 35% · Sampdoria +4.5 48%  
-Tarjetas 2.1 - 2.2: total +4.5 42% · Empoli +2.5 34% · Sampdoria +2.5 38%  
-Faltas 13.7 - 15.0: total +26.5 63% · Empoli +13.5 50% · Sampdoria +13.5 63%  
-Tiros a puerta 4.1 - 3.9: total +9.5 29% · Empoli +5.5 25% · Sampdoria +4.5 35%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli + Más de 26.5 faltas → prob. 20%, cuota justa 4.93  
-
-## Empoli vs Sampdoria — 19/12 · 17:15
-
-👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Empoli** @ **1.83** (Unibet) · prob 50% vs casas 49% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.45 - 1.08)  
-1 34% · X 30% · 2 36%  
-1X 64% · X2 66% · 12 70%  
-+1.5 73% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Empoli ❌➖➖❌❌ | Sampdoria ✅❌❌✅✅  
-• H2H: 22 desde 2005: 5V-6E-11D · 2.2 goles/partido · +2.5 en 32%  
-• Bajas: Empoli: sin bajas; Sampdoria: 0 fuera, 5 duda  
-• Favorito de las casas: Sampdoria @ 2.15  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.7: total +9.5 47% · Empoli +5.5 35% · Sampdoria +4.5 48%  
-Tarjetas 2.1 - 2.2: total +4.5 42% · Empoli +2.5 34% · Sampdoria +2.5 38%  
-Faltas 13.7 - 15.0: total +26.5 63% · Empoli +13.5 50% · Sampdoria +13.5 63%  
-Tiros a puerta 4.1 - 3.9: total +9.5 29% · Empoli +5.5 25% · Sampdoria +4.5 35%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli → prob. 34%, cuota justa 2.97 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Empoli + Menos de 2.5 tarjetas de Empoli + Menos de 5.5 córners de Empoli + Más de 26.5 faltas → prob. 20%, cuota justa 4.93  
+Actualizado 19/12/2026 17:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Grasshoppers vs Luzern — 19/12 · 18:00
 
@@ -9045,6 +8870,156 @@ Tiros a puerta 7.7 - 3.2: total +9.5 63% · Besiktas +5.5 74% · Rizespor +4.5 2
 
 - ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.90 - 0.61)  
+1 74% · X 18% · 2 8%  
+1X 92% · X2 26% · 12 82%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 39%  
+Marcadores: 1-0 15% · 2-0 15% · 1-1 10% · 3-0 9%  
+🔎 **Claves**  
+• Forma: Palermo ✅✅➖➖✅ | Virtus Entella ✅❌➖❌❌  
+• H2H: 4 desde 2017: 3V-1E-0D · 2.5 goles/partido · +2.5 en 50%  
+• Bajas: Palermo: 1 fuera, 5 duda (D. Toerset Johnsen); Virtus Entella: 1 fuera, 0 duda (Leonardo Benedetti)  
+• Favorito de las casas: Palermo @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.5: total +9.5 46% · Palermo +5.5 50% · Virtus Entella +4.5 29%  
+Tarjetas 1.7 - 2.4: total +4.5 39% · Palermo +2.5 25% · Virtus Entella +2.5 42%  
+Faltas 12.2 - 12.5: total +26.5 35% · Palermo +13.5 34% · Virtus Entella +13.5 38%  
+Tiros a puerta 5.9 - 3.0: total +9.5 40% · Palermo +5.5 52% · Virtus Entella +4.5 19%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Virtus Entella + Menos de 2.5 tarjetas de Palermo + Menos de 4.5 córners de Virtus Entella → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Virtus Entella + Menos de 2.5 tarjetas de Palermo + Menos de 4.5 córners de Virtus Entella + Menos de 13.5 faltas de Palermo → prob. 31%, cuota justa 3.22  
+
+## Palermo vs Virtus Entella — 20/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Más de 3.5 córners de Virtus Entella** @ **1.82** (Unibet) · prob 47% vs casas 49% · ventaja -14%
+
+- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.90 - 0.61)  
+1 74% · X 18% · 2 8%  
+1X 92% · X2 26% · 12 82%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 39%  
+Marcadores: 1-0 15% · 2-0 15% · 1-1 10% · 3-0 9%  
+🔎 **Claves**  
+• Forma: Palermo ✅✅➖➖✅ | Virtus Entella ✅❌➖❌❌  
+• H2H: 4 desde 2017: 3V-1E-0D · 2.5 goles/partido · +2.5 en 50%  
+• Bajas: Palermo: 1 fuera, 5 duda (D. Toerset Johnsen); Virtus Entella: 1 fuera, 0 duda (Leonardo Benedetti)  
+• Favorito de las casas: Palermo @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.5: total +9.5 46% · Palermo +5.5 50% · Virtus Entella +4.5 29%  
+Tarjetas 1.7 - 2.4: total +4.5 39% · Palermo +2.5 25% · Virtus Entella +2.5 42%  
+Faltas 12.2 - 12.5: total +26.5 35% · Palermo +13.5 34% · Virtus Entella +13.5 38%  
+Tiros a puerta 5.9 - 3.0: total +9.5 40% · Palermo +5.5 52% · Virtus Entella +4.5 19%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Virtus Entella + Menos de 2.5 tarjetas de Palermo + Menos de 4.5 córners de Virtus Entella → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Virtus Entella + Menos de 2.5 tarjetas de Palermo + Menos de 4.5 córners de Virtus Entella + Menos de 13.5 faltas de Palermo → prob. 31%, cuota justa 3.22  
+
+## Palermo vs Virtus Entella — 20/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 4.5 córners de Virtus Entella** @ **1.38** (Unibet) · prob 68% vs casas 65% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.90 - 0.61)  
+1 74% · X 18% · 2 8%  
+1X 92% · X2 26% · 12 82%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 39%  
+Marcadores: 1-0 15% · 2-0 15% · 1-1 10% · 3-0 9%  
+🔎 **Claves**  
+• Forma: Palermo ✅✅➖➖✅ | Virtus Entella ✅❌➖❌❌  
+• H2H: 4 desde 2017: 3V-1E-0D · 2.5 goles/partido · +2.5 en 50%  
+• Bajas: Palermo: 1 fuera, 5 duda (D. Toerset Johnsen); Virtus Entella: 1 fuera, 0 duda (Leonardo Benedetti)  
+• Favorito de las casas: Palermo @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.5: total +9.5 46% · Palermo +5.5 50% · Virtus Entella +4.5 29%  
+Tarjetas 1.7 - 2.4: total +4.5 39% · Palermo +2.5 25% · Virtus Entella +2.5 42%  
+Faltas 12.2 - 12.5: total +26.5 35% · Palermo +13.5 34% · Virtus Entella +13.5 38%  
+Tiros a puerta 5.9 - 3.0: total +9.5 40% · Palermo +5.5 52% · Virtus Entella +4.5 19%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Virtus Entella + Menos de 2.5 tarjetas de Palermo + Menos de 4.5 córners de Virtus Entella → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Virtus Entella + Menos de 2.5 tarjetas de Palermo + Menos de 4.5 córners de Virtus Entella + Menos de 13.5 faltas de Palermo → prob. 31%, cuota justa 3.22  
+
+## Palermo vs Virtus Entella — 20/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Más de 8.5 córners** @ **1.65** (Unibet) · prob 56% vs casas 54% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.90 - 0.61)  
+1 74% · X 18% · 2 8%  
+1X 92% · X2 26% · 12 82%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 39%  
+Marcadores: 1-0 15% · 2-0 15% · 1-1 10% · 3-0 9%  
+🔎 **Claves**  
+• Forma: Palermo ✅✅➖➖✅ | Virtus Entella ✅❌➖❌❌  
+• H2H: 4 desde 2017: 3V-1E-0D · 2.5 goles/partido · +2.5 en 50%  
+• Bajas: Palermo: 1 fuera, 5 duda (D. Toerset Johnsen); Virtus Entella: 1 fuera, 0 duda (Leonardo Benedetti)  
+• Favorito de las casas: Palermo @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.5: total +9.5 46% · Palermo +5.5 50% · Virtus Entella +4.5 29%  
+Tarjetas 1.7 - 2.4: total +4.5 39% · Palermo +2.5 25% · Virtus Entella +2.5 42%  
+Faltas 12.2 - 12.5: total +26.5 35% · Palermo +13.5 34% · Virtus Entella +13.5 38%  
+Tiros a puerta 5.9 - 3.0: total +9.5 40% · Palermo +5.5 52% · Virtus Entella +4.5 19%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Virtus Entella + Menos de 2.5 tarjetas de Palermo + Menos de 4.5 córners de Virtus Entella → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Virtus Entella + Menos de 2.5 tarjetas de Palermo + Menos de 4.5 córners de Virtus Entella + Menos de 13.5 faltas de Palermo → prob. 31%, cuota justa 3.22  
+
+## Palermo vs Virtus Entella — 20/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 10.5 córners** @ **1.37** (Unibet) · prob 66% vs casas 66% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.90 - 0.61)  
+1 74% · X 18% · 2 8%  
+1X 92% · X2 26% · 12 82%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 39%  
+Marcadores: 1-0 15% · 2-0 15% · 1-1 10% · 3-0 9%  
+🔎 **Claves**  
+• Forma: Palermo ✅✅➖➖✅ | Virtus Entella ✅❌➖❌❌  
+• H2H: 4 desde 2017: 3V-1E-0D · 2.5 goles/partido · +2.5 en 50%  
+• Bajas: Palermo: 1 fuera, 5 duda (D. Toerset Johnsen); Virtus Entella: 1 fuera, 0 duda (Leonardo Benedetti)  
+• Favorito de las casas: Palermo @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.5: total +9.5 46% · Palermo +5.5 50% · Virtus Entella +4.5 29%  
+Tarjetas 1.7 - 2.4: total +4.5 39% · Palermo +2.5 25% · Virtus Entella +2.5 42%  
+Faltas 12.2 - 12.5: total +26.5 35% · Palermo +13.5 34% · Virtus Entella +13.5 38%  
+Tiros a puerta 5.9 - 3.0: total +9.5 40% · Palermo +5.5 52% · Virtus Entella +4.5 19%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Virtus Entella + Menos de 2.5 tarjetas de Palermo + Menos de 4.5 córners de Virtus Entella → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Virtus Entella + Menos de 2.5 tarjetas de Palermo + Menos de 4.5 córners de Virtus Entella + Menos de 13.5 faltas de Palermo → prob. 31%, cuota justa 3.22  
+
+## Palermo vs Virtus Entella — 20/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Más de 5.5 córners de Palermo** @ **2.02** (Unibet) · prob 47% vs casas 44% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.90 - 0.61)  
+1 74% · X 18% · 2 8%  
+1X 92% · X2 26% · 12 82%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 39%  
+Marcadores: 1-0 15% · 2-0 15% · 1-1 10% · 3-0 9%  
+🔎 **Claves**  
+• Forma: Palermo ✅✅➖➖✅ | Virtus Entella ✅❌➖❌❌  
+• H2H: 4 desde 2017: 3V-1E-0D · 2.5 goles/partido · +2.5 en 50%  
+• Bajas: Palermo: 1 fuera, 5 duda (D. Toerset Johnsen); Virtus Entella: 1 fuera, 0 duda (Leonardo Benedetti)  
+• Favorito de las casas: Palermo @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 5.9 - 3.5: total +9.5 46% · Palermo +5.5 50% · Virtus Entella +4.5 29%  
+Tarjetas 1.7 - 2.4: total +4.5 39% · Palermo +2.5 25% · Virtus Entella +2.5 42%  
+Faltas 12.2 - 12.5: total +26.5 35% · Palermo +13.5 34% · Virtus Entella +13.5 38%  
+Tiros a puerta 5.9 - 3.0: total +9.5 40% · Palermo +5.5 52% · Virtus Entella +4.5 19%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Virtus Entella + Menos de 2.5 tarjetas de Palermo + Menos de 4.5 córners de Virtus Entella → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Virtus Entella + Menos de 2.5 tarjetas de Palermo + Menos de 4.5 córners de Virtus Entella + Menos de 13.5 faltas de Palermo → prob. 31%, cuota justa 3.22  
+
+## Palermo vs Virtus Entella — 20/12 · 17:15
+
+👀 candidata · 🇮🇹 Serie B · **Menos de 6.5 córners de Palermo** @ **1.34** (Unibet) · prob 65% vs casas 67% · ventaja -13%
+
+- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.90 - 0.61)  
 1 74% · X 18% · 2 8%  
