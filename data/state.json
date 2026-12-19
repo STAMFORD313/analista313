@@ -1137,9 +1137,6 @@
   "cbb|2026-12-22|Arizona Wildcats|Northern Illinois Huskies",
   "cbb|2026-12-22|Illinois State Redbirds|Belmont Bruins",
   "cbb|2026-12-22|Montana Grizzlies|Providence (MT) Argonauts",
-  "fc|2427091",
-  "fc|2425387",
-  "fc|2426850",
   "fc|2426851",
   "fc|2426853",
   "fc|2426931",
@@ -2139,7 +2136,10 @@
   "fc|2439312",
   "fc|2438871",
   "fc|2439159",
-  "fc|2438714"
+  "fc|2438714",
+  "fc|2439318",
+  "fc|2438636",
+  "fc|2438712"
  ],
  "signals": [
   {

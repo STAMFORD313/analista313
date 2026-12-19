@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 06:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 19/12/2026 06:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kashima Antlers vs Verdy — 19/12 · 07:00
 
