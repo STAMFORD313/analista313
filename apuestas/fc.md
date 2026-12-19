@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 19/12/2026 21:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 19/12/2026 22:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## hrk vs Skif — 19/12 · 22:10
+## KravaRK vs Skif — 19/12 · 22:46
 
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana Skif** @ **3.70** (Unibet) · prob 29% vs casas 24% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 109.849 partidos)  
-Goles esperados: hrk 3.24 · Skif 2.74  
-Ganador: hrk 53% · empate 18% · Skif 29%  
-Total: más de 5.5 goles 55% · menos 45%  
-Hándicap hrk: −1.5 33% · −2.5 20%  
-🔎 **Claves**  
-• Forma: hrk ✅✅❌➖✅ | Skif ❌❌❌❌❌  
-• Partidos: hrk 1342 | Skif 1019  
-• Liga: Portugal Primera  
-• Unibet: 1 1.60 · X 4.10 · 2 3.70 (sin margen 55%/21%/24%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.70 (+7%) · Paf España 3.70 (+7%)  
-
-## tizzy vs Nightxx — 19/12 · 22:19
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana tizzy** @ **1.43** (Unibet) · prob 80% vs casas 60% · ventaja +14%
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana Skif** @ **2.60** (Unibet) · prob 44% vs casas 33% · ventaja +14%
 
 - ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 109.849 partidos)  
-Goles esperados: tizzy 4.69 · Nightxx 2.19  
-Ganador: tizzy 80% · empate 10% · Nightxx 10%  
-Total: más de 6.5 goles 53% · menos 47%  
-Hándicap tizzy: −1.5 64% · −2.5 49%  
-🔎 **Claves**  
-• Forma: tizzy ➖✅❌❌➖ | Nightxx ✅✅✅✅✅  
-• Partidos: tizzy 936 | Nightxx 1459  
-• Liga: World Cup A  
-• Unibet: 1 1.43 · X 5.60 · 2 3.60 (sin margen 61%/15%/24%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.43 (+14%) · Paf España 1.43 (+14%)  
-
-## Ganger_29 vs Totti — 19/12 · 22:28
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Ganger_29** @ **2.18** (Unibet) · prob 54% vs casas 40% · ventaja +17%
-
-- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 109.849 partidos)  
-Goles esperados: Ganger_29 3.23 · Totti 2.57  
-Ganador: Ganger_29 54% · empate 18% · Totti 28%  
-Total: más de 5.5 goles 52% · menos 48%  
-Hándicap Ganger_29: −1.5 36% · −2.5 22%  
+📊 **Escenarios** (Poisson por jugador, 109.875 partidos)  
+Goles esperados: KravaRK 2.89 · Skif 3.13  
+Ganador: KravaRK 38% · empate 19% · Skif 44%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap Skif: −1.5 30% · −2.5 17%  
 🔎 **Claves**  
-• Forma: Ganger_29 ❌➖➖✅✅ | Totti ✅➖❌✅❌  
-• Partidos: Ganger_29 1524 | Totti 1648  
-• Liga: LaLiga  
-• Unibet: 1 2.18 · X 3.75 · 2 2.35 (sin margen 40%/23%/37%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.18 (+17%) · Paf España 2.18 (+17%)  
+• Forma: KravaRK ❌✅✅✅✅ | Skif ❌❌❌❌➖  
+• Partidos: KravaRK 810 | Skif 1020  
+• Liga: Portugal Primera  
+• Unibet: 1 1.96 · X 3.90 · 2 2.60 (sin margen 44%/22%/33%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.60 (+14%) · Paf España 2.60 (+14%)  
+
+## Skif vs curuza — 19/12 · 22:58
+
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana Skif** @ **3.35** (Unibet) · prob 36% vs casas 26% · ventaja +19%
+
+- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 109.875 partidos)  
+Goles esperados: Skif 3.26 · curuza 3.45  
+Ganador: Skif 36% · empate 17% · curuza 47%  
+Total: más de 6.5 goles 51% · menos 49%  
+Hándicap curuza: −1.5 30% · −2.5 18%  
+🔎 **Claves**  
+• Forma: Skif ❌❌❌❌➖ | curuza ✅➖❌✅❌  
+• Partidos: Skif 1020 | curuza 1343  
+• Liga: Portugal Primera  
+• Unibet: 1 3.35 · X 5.00 · 2 1.57 (sin margen 26%/18%/56%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.35 (+19%) · Paf España 3.35 (+19%)  
+
+## Kosta vs nicky — 19/12 · 23:18
+
+👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Gana nicky** @ **1.91** (Unibet) · prob 59% vs casas 46% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 109.875 partidos)  
+Goles esperados: Kosta 4.44 · nicky 5.38  
+Ganador: Kosta 28% · empate 13% · nicky 59%  
+Total: más de 9.5 goles 52% · menos 48%  
+Hándicap nicky: −1.5 42% · −2.5 30%  
+🔎 **Claves**  
+• Forma: Kosta ❌❌❌❌❌ | nicky ✅➖❌✅➖  
+• Partidos: Kosta 513 | nicky 579  
+• Liga: Argentina Super League 2x6  
+• Unibet: 1 2.38 · X 5.00 · 2 1.91 (sin margen 37%/17%/46%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.91 (+12%) · Paf España 1.91 (+12%)  
 
