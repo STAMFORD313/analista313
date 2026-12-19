@@ -1,61 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 19/12/2026 04:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 19/12/2026 06:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Duka vs w1nkos — 19/12 · 04:56
+## Skif vs KravaRK — 19/12 · 06:26
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana w1nkos** @ **1.89** (Unibet) · prob 59% vs casas 46% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Skif** @ **2.30** (Unibet) · prob 46% vs casas 38% · ventaja +7%
 
-- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 108.949 partidos)  
-Goles esperados: Duka 2.29 · w1nkos 3.22  
-Ganador: Duka 23% · empate 18% · w1nkos 59%  
-Total: más de 5.5 goles 47% · menos 53%  
-Hándicap w1nkos: −1.5 40% · −2.5 24%  
-🔎 **Claves**  
-• Forma: Duka ❌✅❌➖❌ | w1nkos ➖✅✅✅➖  
-• Partidos: Duka 1545 | w1nkos 1808  
-• Liga: Champions League B  
-• Unibet: 1 2.55 · X 4.50 · 2 1.89 (sin margen 34%/19%/46%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.89 (+11%) · Paf España 1.89 (+11%)  
-
-## rostyk vs k0mych — 19/12 · 05:14
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana rostyk** @ **1.67** (Unibet) · prob 76% vs casas 53% · ventaja +27%
-
-- ✅ Valor: ventaja +27% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 108.949 partidos)  
-Goles esperados: rostyk 5.86 · k0mych 3.73  
-Ganador: rostyk 76% · empate 10% · k0mych 14%  
-Total: más de 9.5 goles 49% · menos 51%  
-Hándicap rostyk: −1.5 58% · −2.5 45%  
-🔎 **Claves**  
-• Forma: rostyk ✅❌✅✅❌ | k0mych ❌❌❌✅✅  
-• Partidos: rostyk 578 | k0mych 590  
-• Liga: LaLiga 2x6  
-• Unibet: 1 1.67 · X 7.00 · 2 2.55 (sin margen 53%/13%/35%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.67 (+27%) · Paf España 1.67 (+27%)  
-
-## Tesla vs Lumix — 19/12 · 05:20
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Tesla** @ **2.08** (Unibet) · prob 56% vs casas 42% · ventaja +18%
-
-- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 108.949 partidos)  
-Goles esperados: Tesla 3.43 · Lumix 2.55  
-Ganador: Tesla 57% · empate 18% · Lumix 26%  
-Total: más de 5.5 goles 55% · menos 45%  
-Hándicap Tesla: −1.5 39% · −2.5 25%  
+📊 **Escenarios** (Poisson por jugador, 109.011 partidos)  
+Goles esperados: Skif 3.00 · KravaRK 2.70  
+Ganador: Skif 46% · empate 19% · KravaRK 34%  
+Total: más de 5.5 goles 51% · menos 49%  
+Hándicap Skif: −1.5 30% · −2.5 17%  
 🔎 **Claves**  
-• Forma: Tesla ➖✅➖➖➖ | Lumix ✅❌❌➖✅  
-• Partidos: Tesla 1667 | Lumix 1736  
-• Liga: Champions League B  
-• Unibet: 1 2.08 · X 4.10 · 2 2.35 (sin margen 42%/21%/37%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.08 (+18%) · Paf España 2.08 (+18%)  
+• Forma: Skif ✅❌❌❌❌ | KravaRK ❌✅✅❌✅  
+• Partidos: Skif 1017 | KravaRK 807  
+• Liga: Serie A  
+• Unibet: 1 2.30 · X 4.10 · 2 2.14 (sin margen 38%/21%/41%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.30 (+7%) · Paf España 2.30 (+7%)  
+
+## borees vs Jokadinho — 19/12 · 06:30
+
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana borees** @ **2.08** (Unibet) · prob 53% vs casas 42% · ventaja +11%
+
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 109.011 partidos)  
+Goles esperados: borees 3.40 · Jokadinho 2.85  
+Ganador: borees 53% · empate 18% · Jokadinho 29%  
+Total: más de 6.5 goles 43% · menos 57%  
+Hándicap borees: −1.5 35% · −2.5 21%  
+🔎 **Claves**  
+• Forma: borees ➖➖✅✅✅ | Jokadinho ✅❌❌✅✅  
+• Partidos: borees 1505 | Jokadinho 1495  
+• Liga: Bundesliga  
+• Unibet: 1 2.08 · X 4.40 · 2 2.28 (sin margen 42%/20%/38%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.08 (+11%) · Paf España 2.08 (+11%)  
 
