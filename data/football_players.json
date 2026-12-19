@@ -2,10 +2,10 @@
  "alpha": 0.02,
  "k": 12.0,
  "sub_w": 0.25,
- "n_test": 181832,
+ "n_test": 181854,
  "stats": {
   "goles": {
-   "ll": 0.2717,
+   "ll": 0.2716,
    "ll_media": 0.3109,
    "ll_propia": 0.2845,
    "se_propia": 0.0004
