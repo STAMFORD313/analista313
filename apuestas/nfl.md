@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 19/12/2026 22:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Philadelphia Eagles vs Seattle Seahawks — 19/12 · 23:00
-
-👀 candidata · 🏈 NFL · **Más de 39.5 puntos** @ **1.94** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **40.1** puntos · línea 39.5  
-Más 49% · Menos 51%  
-🔎 **Claves**  
-• Forma: Philadelphia Eagles ❌✅✅❌❌ | Seattle Seahawks ✅✅❌✅✅  
-• H2H: 6 desde 2016: 0-6  
-• Bajas: Philadelphia Eagles: 2 fuera, 23 duda (Jalyx Hunt, Jonathan Greenard); Seattle Seahawks: 3 fuera, 22 duda (Ty Okada, Anthony Bradford, Jadarian Price)  
-
-## Philadelphia Eagles vs Seattle Seahawks — 19/12 · 23:00
-
-👀 candidata · 🏈 NFL · **Philadelphia Eagles +11.5** @ **1.90** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Philadelphia Eagles cubre +11.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Philadelphia Eagles ❌✅✅❌❌ | Seattle Seahawks ✅✅❌✅✅  
-• H2H: 6 desde 2016: 0-6  
-• Bajas: Philadelphia Eagles: 2 fuera, 23 duda (Jalyx Hunt, Jonathan Greenard); Seattle Seahawks: 3 fuera, 22 duda (Ty Okada, Anthony Bradford, Jadarian Price)  
-
-## Philadelphia Eagles vs Seattle Seahawks — 19/12 · 23:00
-
-👀 candidata · 🏈 NFL · **Gana Seattle Seahawks** @ **1.16** (DraftKings) · prob 83% vs casas 83% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 3.346 partidos y bajas)  
-Gana Philadelphia Eagles 20% · Gana Seattle Seahawks 80%  
-Casas: Philadelphia Eagles 17% · Seattle Seahawks 83%  
-Hándicap SEA -11.5 · Total puntos 39.5  
-🔎 **Claves**  
-• Forma: Philadelphia Eagles ❌✅✅❌❌ | Seattle Seahawks ✅✅❌✅✅  
-• H2H: 6 desde 2016: 0-6  
-• Bajas: Philadelphia Eagles: 2 fuera, 23 duda (Jalyx Hunt, Jonathan Greenard); Seattle Seahawks: 3 fuera, 22 duda (Ty Okada, Anthony Bradford, Jadarian Price)  
-• Favorito de las casas: Seattle Seahawks @ 1.16  
+Actualizado 19/12/2026 23:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Miami Hurricanes vs Texas Tech Red Raiders — 20/12 · 01:30
 
