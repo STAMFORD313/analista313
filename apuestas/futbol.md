@@ -1,752 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 20:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Basel vs Zurich — 19/12 · 20:30
-
-👀 candidata · 🇨🇭 Super League · **Gana Zurich** @ **3.10** (Bet365) · prob 30% vs casas 30% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.63 - 1.13)  
-1 46% · X 27% · 2 27%  
-1X 73% · X2 54% · 12 73%  
-+1.5 77% · +2.5 52% · +3.5 30% · Ambos marcan 55%  
-Marcadores: 1-1 12% · 1-0 10% · 2-1 10% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Basel ➖❌❌➖❌ | Zurich ➖➖➖➖➖  
-• H2H: 50 desde 2012: 26V-13E-11D · 3.2 goles/partido · +2.5 en 64%  
-• Bajas: Basel: sin bajas; Zurich: sin bajas  
-• Favorito de las casas: Basel @ 2.05  
-
-## Bochum vs Magdeburg — 19/12 · 20:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Magdeburg +0.25 (hándicap asiático)** @ **1.80** (mejor del mercado) · prob 53% vs casas 53% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.60 - 1.50)  
-1 41% · X 28% · 2 31%  
-1X 69% · X2 59% · 12 72%  
-+1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Bochum ✅❌✅✅✅ | Magdeburg ✅✅✅✅➖  
-• H2H: 4 desde 2018: 2V-1E-1D · 3.2 goles/partido · +2.5 en 50%  
-• Bajas: Bochum: 0 fuera, 1 duda; Magdeburg: 0 fuera, 3 duda  
-• Favorito de las casas: Bochum @ 2.37  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 4.5: total +10.5 45% · Bochum +5.5 49% · Magdeburg +5.5 31%  
-Tarjetas 2.0 - 2.2: total +4.5 40% · Bochum +2.5 32% · Magdeburg +2.5 37%  
-Faltas 12.7 - 9.6: total +22.5 46% · Bochum +11.5 60% · Magdeburg +11.5 27%  
-Tiros a puerta 6.0 - 4.4: total +10.5 46% · Bochum +5.5 53% · Magdeburg +4.5 44%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Magdeburg → prob. 11%, cuota justa 9.13  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Magdeburg + Más de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 42% · ventaja -2%  
-
-## Bochum vs Magdeburg — 19/12 · 20:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 3.5 córners de Magdeburg** @ **1.41** (Unibet) · prob 63% vs casas 65% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.60 - 1.50)  
-1 41% · X 28% · 2 31%  
-1X 69% · X2 59% · 12 72%  
-+1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Bochum ✅❌✅✅✅ | Magdeburg ✅✅✅✅➖  
-• H2H: 4 desde 2018: 2V-1E-1D · 3.2 goles/partido · +2.5 en 50%  
-• Bajas: Bochum: 0 fuera, 1 duda; Magdeburg: 0 fuera, 3 duda  
-• Favorito de las casas: Bochum @ 2.37  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 4.5: total +10.5 45% · Bochum +5.5 49% · Magdeburg +5.5 31%  
-Tarjetas 2.0 - 2.2: total +4.5 40% · Bochum +2.5 32% · Magdeburg +2.5 37%  
-Faltas 12.7 - 9.6: total +22.5 46% · Bochum +11.5 60% · Magdeburg +11.5 27%  
-Tiros a puerta 6.0 - 4.4: total +10.5 46% · Bochum +5.5 53% · Magdeburg +4.5 44%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Magdeburg → prob. 11%, cuota justa 9.13  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Magdeburg + Más de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 42% · ventaja -2%  
-
-## Bochum vs Magdeburg — 19/12 · 20:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 4.5 córners de Magdeburg** @ **1.88** (Unibet) · prob 52% vs casas 49% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.60 - 1.50)  
-1 41% · X 28% · 2 31%  
-1X 69% · X2 59% · 12 72%  
-+1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Bochum ✅❌✅✅✅ | Magdeburg ✅✅✅✅➖  
-• H2H: 4 desde 2018: 2V-1E-1D · 3.2 goles/partido · +2.5 en 50%  
-• Bajas: Bochum: 0 fuera, 1 duda; Magdeburg: 0 fuera, 3 duda  
-• Favorito de las casas: Bochum @ 2.37  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 4.5: total +10.5 45% · Bochum +5.5 49% · Magdeburg +5.5 31%  
-Tarjetas 2.0 - 2.2: total +4.5 40% · Bochum +2.5 32% · Magdeburg +2.5 37%  
-Faltas 12.7 - 9.6: total +22.5 46% · Bochum +11.5 60% · Magdeburg +11.5 27%  
-Tiros a puerta 6.0 - 4.4: total +10.5 46% · Bochum +5.5 53% · Magdeburg +4.5 44%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Magdeburg → prob. 11%, cuota justa 9.13  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Magdeburg + Más de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 42% · ventaja -2%  
-
-## Bochum vs Magdeburg — 19/12 · 20:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 5.5 córners de Bochum** @ **2.12** (Unibet) · prob 46% vs casas 43% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.60 - 1.50)  
-1 41% · X 28% · 2 31%  
-1X 69% · X2 59% · 12 72%  
-+1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Bochum ✅❌✅✅✅ | Magdeburg ✅✅✅✅➖  
-• H2H: 4 desde 2018: 2V-1E-1D · 3.2 goles/partido · +2.5 en 50%  
-• Bajas: Bochum: 0 fuera, 1 duda; Magdeburg: 0 fuera, 3 duda  
-• Favorito de las casas: Bochum @ 2.37  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 4.5: total +10.5 45% · Bochum +5.5 49% · Magdeburg +5.5 31%  
-Tarjetas 2.0 - 2.2: total +4.5 40% · Bochum +2.5 32% · Magdeburg +2.5 37%  
-Faltas 12.7 - 9.6: total +22.5 46% · Bochum +11.5 60% · Magdeburg +11.5 27%  
-Tiros a puerta 6.0 - 4.4: total +10.5 46% · Bochum +5.5 53% · Magdeburg +4.5 44%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Magdeburg → prob. 11%, cuota justa 9.13  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Magdeburg + Más de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 42% · ventaja -2%  
-
-## Bochum vs Magdeburg — 19/12 · 20:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 6.5 córners de Bochum** @ **1.35** (Unibet) · prob 66% vs casas 68% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.60 - 1.50)  
-1 41% · X 28% · 2 31%  
-1X 69% · X2 59% · 12 72%  
-+1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Bochum ✅❌✅✅✅ | Magdeburg ✅✅✅✅➖  
-• H2H: 4 desde 2018: 2V-1E-1D · 3.2 goles/partido · +2.5 en 50%  
-• Bajas: Bochum: 0 fuera, 1 duda; Magdeburg: 0 fuera, 3 duda  
-• Favorito de las casas: Bochum @ 2.37  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 4.5: total +10.5 45% · Bochum +5.5 49% · Magdeburg +5.5 31%  
-Tarjetas 2.0 - 2.2: total +4.5 40% · Bochum +2.5 32% · Magdeburg +2.5 37%  
-Faltas 12.7 - 9.6: total +22.5 46% · Bochum +11.5 60% · Magdeburg +11.5 27%  
-Tiros a puerta 6.0 - 4.4: total +10.5 46% · Bochum +5.5 53% · Magdeburg +4.5 44%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Magdeburg → prob. 11%, cuota justa 9.13  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Magdeburg + Más de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 42% · ventaja -2%  
-
-## Bochum vs Magdeburg — 19/12 · 20:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 8.5 córners** @ **1.40** (Unibet) · prob 67% vs casas 65% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.60 - 1.50)  
-1 41% · X 28% · 2 31%  
-1X 69% · X2 59% · 12 72%  
-+1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Bochum ✅❌✅✅✅ | Magdeburg ✅✅✅✅➖  
-• H2H: 4 desde 2018: 2V-1E-1D · 3.2 goles/partido · +2.5 en 50%  
-• Bajas: Bochum: 0 fuera, 1 duda; Magdeburg: 0 fuera, 3 duda  
-• Favorito de las casas: Bochum @ 2.37  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 4.5: total +10.5 45% · Bochum +5.5 49% · Magdeburg +5.5 31%  
-Tarjetas 2.0 - 2.2: total +4.5 40% · Bochum +2.5 32% · Magdeburg +2.5 37%  
-Faltas 12.7 - 9.6: total +22.5 46% · Bochum +11.5 60% · Magdeburg +11.5 27%  
-Tiros a puerta 6.0 - 4.4: total +10.5 46% · Bochum +5.5 53% · Magdeburg +4.5 44%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Magdeburg → prob. 11%, cuota justa 9.13  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Magdeburg + Más de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 42% · ventaja -2%  
-
-## Bochum vs Magdeburg — 19/12 · 20:30
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 11.5 córners** @ **1.42** (Unibet) · prob 65% vs casas 64% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.60 - 1.50)  
-1 41% · X 28% · 2 31%  
-1X 69% · X2 59% · 12 72%  
-+1.5 82% · +2.5 60% · +3.5 37% · Ambos marcan 62%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Bochum ✅❌✅✅✅ | Magdeburg ✅✅✅✅➖  
-• H2H: 4 desde 2018: 2V-1E-1D · 3.2 goles/partido · +2.5 en 50%  
-• Bajas: Bochum: 0 fuera, 1 duda; Magdeburg: 0 fuera, 3 duda  
-• Favorito de las casas: Bochum @ 2.37  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 4.5: total +10.5 45% · Bochum +5.5 49% · Magdeburg +5.5 31%  
-Tarjetas 2.0 - 2.2: total +4.5 40% · Bochum +2.5 32% · Magdeburg +2.5 37%  
-Faltas 12.7 - 9.6: total +22.5 46% · Bochum +11.5 60% · Magdeburg +11.5 27%  
-Tiros a puerta 6.0 - 4.4: total +10.5 46% · Bochum +5.5 53% · Magdeburg +4.5 44%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum → prob. 35%, cuota justa 2.85 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Magdeburg + Menos de 5.5 córners de Magdeburg + Menos de 2.5 tarjetas de Bochum + Más de 2.5 goles + Menos de 4.5 tiros a puerta de Magdeburg → prob. 11%, cuota justa 9.13  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Magdeburg + Más de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 42% · ventaja -2%  
-
-## Charleroi vs Genk — 19/12 · 20:45
-
-👀 candidata · 🇧🇪 Pro League · **Más de 2.5 goles** @ **1.70** (Bet365) · prob 56% vs casas 56% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ goles» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.55 - 1.41)  
-1 43% · X 28% · 2 29%  
-1X 71% · X2 57% · 12 72%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 60%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Charleroi ✅✅➖➖❌ | Genk ❌❌✅➖❌  
-• H2H: 42 desde 2005: 15V-11E-16D · 2.6 goles/partido · +2.5 en 50%  
-• Bajas: Charleroi: sin bajas; Genk: sin bajas  
-• Favorito de las casas: Charleroi @ 2.30  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.4: total +10.5 36% · Charleroi +5.5 41% · Genk +4.5 43%  
-Tarjetas 2.0 - 1.9: total +4.5 35% · Charleroi +2.5 33% · Genk +2.5 29%  
-Faltas 11.5 - 12.2: total +22.5 57% · Charleroi +11.5 47% · Genk +11.5 55%  
-Tiros a puerta 5.2 - 4.1: total +9.5 45% · Charleroi +5.5 41% · Genk +4.5 39%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk → prob. 28%, cuota justa 3.60 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk + Más de 22.5 faltas + Más de 2.5 goles → prob. 7%, cuota justa 13.36  
-🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk): cuota Unibet aprox. 2.97 (producto de piernas) · prob. 40% · ventaja +19% → 1 u en la banca de simulación  
-
-## Lommel SK vs RAAL La Louviere — 19/12 · 20:45
-
-👀 candidata · 🇧🇪 Pro League · **Más de 2.5 goles** @ **1.85** (Bet365) · prob 52% vs casas 52% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ goles» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.51 - 0.77)  
-1 50% · X 28% · 2 22%  
-1X 78% · X2 50% · 12 72%  
-+1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 42%  
-Marcadores: 1-0 15% · 1-1 12% · 2-0 12% · 0-0 11%  
-🔎 **Claves**  
-• Forma: Lommel SK ✅➖❌❌➖ | RAAL La Louviere ❌❌❌✅➖  
-• H2H: sin precedentes  
-• Bajas: Lommel SK: sin bajas; RAAL La Louviere: sin bajas  
-• Favorito de las casas: Lommel SK @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 4.4: total +10.5 42% · Lommel SK +5.5 47% · RAAL La Louviere +4.5 43%  
-Tarjetas 1.7 - 2.3: total +4.5 36% · Lommel SK +2.5 24% · RAAL La Louviere +2.5 39%  
-Faltas 10.5 - 11.8: total +22.5 47% · Lommel SK +11.5 36% · RAAL La Louviere +11.5 51%  
-Tiros a puerta 4.9 - 3.6: total +9.5 35% · Lommel SK +5.5 37% · RAAL La Louviere +4.5 31%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK → prob. 36%, cuota justa 2.81 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK + Menos de 2.5 goles + Menos de 10.5 córners → prob. 13%, cuota justa 7.44  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 2.5 goles): cuota Unibet aprox. 3.08 (producto de piernas) · prob. 47% · ventaja +43% → 1 u en la banca de simulación  
-
-## Roma vs Juventus — 19/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Gana Roma** @ **1.95** (Betfred) · prob 50% vs casas 50% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 0.91)  
-1 52% · X 27% · 2 21%  
-1X 79% · X2 48% · 12 73%  
-+1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 49%  
-Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Roma ✅✅✅❌❌ | Juventus ➖✅❌✅❌  
-• H2H: 40 desde 2005: 7V-12E-21D · 2.6 goles/partido · +2.5 en 42%  
-• Bajas: Roma: 5 fuera, 4 duda (Wesley, Wesley, Gianluca Mancini); Juventus: 5 fuera, 1 duda (Gleison Bremer, Randal Kolo Muani, Juan Cabal)  
-• Favorito de las casas: Roma @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 6.0 - 4.0: total +9.5 54% · Roma +5.5 52% · Juventus +4.5 37%  
-Tarjetas 1.7 - 2.0: total +3.5 49% · Roma +1.5 50% · Juventus +2.5 31%  
-Faltas 10.0 - 11.6: total +22.5 41% · Roma +11.5 31% · Juventus +11.5 49%  
-Tiros a puerta 5.1 - 3.6: total +9.5 38% · Roma +5.5 41% · Juventus +4.5 30%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus → prob. 33%, cuota justa 3.02 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus + Menos de 4.5 córners de Juventus → prob. 22%, cuota justa 4.59  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Juventus + Menos de 4.5 córners de Juventus): cuota Unibet aprox. 2.60 (producto de piernas) · prob. 47% · ventaja +22% → 1 u en la banca de simulación  
-
-## Charleroi vs Genk — 19/12 · 20:45
-
-👀 candidata · 🇧🇪 Pro League · **Menos de 9.5 córners** @ **2.08** (Unibet) · prob 48% vs casas 44% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.55 - 1.41)  
-1 43% · X 28% · 2 29%  
-1X 71% · X2 57% · 12 72%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 60%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Charleroi ✅✅➖➖❌ | Genk ❌❌✅➖❌  
-• H2H: 42 desde 2005: 15V-11E-16D · 2.6 goles/partido · +2.5 en 50%  
-• Bajas: Charleroi: sin bajas; Genk: sin bajas  
-• Favorito de las casas: Charleroi @ 2.30  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.4: total +10.5 36% · Charleroi +5.5 41% · Genk +4.5 43%  
-Tarjetas 2.0 - 1.9: total +4.5 35% · Charleroi +2.5 33% · Genk +2.5 29%  
-Faltas 11.5 - 12.2: total +22.5 57% · Charleroi +11.5 47% · Genk +11.5 55%  
-Tiros a puerta 5.2 - 4.1: total +9.5 45% · Charleroi +5.5 41% · Genk +4.5 39%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk → prob. 28%, cuota justa 3.60 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk + Más de 22.5 faltas + Más de 2.5 goles → prob. 7%, cuota justa 13.36  
-🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk): cuota Unibet aprox. 2.97 (producto de piernas) · prob. 40% · ventaja +19% → 1 u en la banca de simulación  
-
-## Charleroi vs Genk — 19/12 · 20:45
-
-👀 candidata · 🇧🇪 Pro League · **Más de 8.5 córners** @ **1.38** (Unibet) · prob 63% vs casas 66% · ventaja -13%
-
-- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.55 - 1.41)  
-1 43% · X 28% · 2 29%  
-1X 71% · X2 57% · 12 72%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 60%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Charleroi ✅✅➖➖❌ | Genk ❌❌✅➖❌  
-• H2H: 42 desde 2005: 15V-11E-16D · 2.6 goles/partido · +2.5 en 50%  
-• Bajas: Charleroi: sin bajas; Genk: sin bajas  
-• Favorito de las casas: Charleroi @ 2.30  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.4: total +10.5 36% · Charleroi +5.5 41% · Genk +4.5 43%  
-Tarjetas 2.0 - 1.9: total +4.5 35% · Charleroi +2.5 33% · Genk +2.5 29%  
-Faltas 11.5 - 12.2: total +22.5 57% · Charleroi +11.5 47% · Genk +11.5 55%  
-Tiros a puerta 5.2 - 4.1: total +9.5 45% · Charleroi +5.5 41% · Genk +4.5 39%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk → prob. 28%, cuota justa 3.60 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk + Más de 22.5 faltas + Más de 2.5 goles → prob. 7%, cuota justa 13.36  
-🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk): cuota Unibet aprox. 2.97 (producto de piernas) · prob. 40% · ventaja +19% → 1 u en la banca de simulación  
-
-## Charleroi vs Genk — 19/12 · 20:45
-
-👀 candidata · 🇧🇪 Pro League · **Más de 4.5 córners de Charleroi** @ **1.56** (Unibet) · prob 57% vs casas 59% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.55 - 1.41)  
-1 43% · X 28% · 2 29%  
-1X 71% · X2 57% · 12 72%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 60%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Charleroi ✅✅➖➖❌ | Genk ❌❌✅➖❌  
-• H2H: 42 desde 2005: 15V-11E-16D · 2.6 goles/partido · +2.5 en 50%  
-• Bajas: Charleroi: sin bajas; Genk: sin bajas  
-• Favorito de las casas: Charleroi @ 2.30  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.4: total +10.5 36% · Charleroi +5.5 41% · Genk +4.5 43%  
-Tarjetas 2.0 - 1.9: total +4.5 35% · Charleroi +2.5 33% · Genk +2.5 29%  
-Faltas 11.5 - 12.2: total +22.5 57% · Charleroi +11.5 47% · Genk +11.5 55%  
-Tiros a puerta 5.2 - 4.1: total +9.5 45% · Charleroi +5.5 41% · Genk +4.5 39%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk → prob. 28%, cuota justa 3.60 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk + Más de 22.5 faltas + Más de 2.5 goles → prob. 7%, cuota justa 13.36  
-🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk): cuota Unibet aprox. 2.97 (producto de piernas) · prob. 40% · ventaja +19% → 1 u en la banca de simulación  
-
-## Charleroi vs Genk — 19/12 · 20:45
-
-👀 candidata · 🇧🇪 Pro League · **Menos de 6.5 córners de Charleroi** @ **1.41** (Unibet) · prob 68% vs casas 65% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.55 - 1.41)  
-1 43% · X 28% · 2 29%  
-1X 71% · X2 57% · 12 72%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 60%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Charleroi ✅✅➖➖❌ | Genk ❌❌✅➖❌  
-• H2H: 42 desde 2005: 15V-11E-16D · 2.6 goles/partido · +2.5 en 50%  
-• Bajas: Charleroi: sin bajas; Genk: sin bajas  
-• Favorito de las casas: Charleroi @ 2.30  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.4: total +10.5 36% · Charleroi +5.5 41% · Genk +4.5 43%  
-Tarjetas 2.0 - 1.9: total +4.5 35% · Charleroi +2.5 33% · Genk +2.5 29%  
-Faltas 11.5 - 12.2: total +22.5 57% · Charleroi +11.5 47% · Genk +11.5 55%  
-Tiros a puerta 5.2 - 4.1: total +9.5 45% · Charleroi +5.5 41% · Genk +4.5 39%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk → prob. 28%, cuota justa 3.60 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk + Más de 22.5 faltas + Más de 2.5 goles → prob. 7%, cuota justa 13.36  
-🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk): cuota Unibet aprox. 2.97 (producto de piernas) · prob. 40% · ventaja +19% → 1 u en la banca de simulación  
-
-## Charleroi vs Genk — 19/12 · 20:45
-
-👀 candidata · 🇧🇪 Pro League · **Más de 3.5 córners de Genk** @ **1.46** (Unibet) · prob 61% vs casas 63% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.55 - 1.41)  
-1 43% · X 28% · 2 29%  
-1X 71% · X2 57% · 12 72%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 60%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Charleroi ✅✅➖➖❌ | Genk ❌❌✅➖❌  
-• H2H: 42 desde 2005: 15V-11E-16D · 2.6 goles/partido · +2.5 en 50%  
-• Bajas: Charleroi: sin bajas; Genk: sin bajas  
-• Favorito de las casas: Charleroi @ 2.30  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.4: total +10.5 36% · Charleroi +5.5 41% · Genk +4.5 43%  
-Tarjetas 2.0 - 1.9: total +4.5 35% · Charleroi +2.5 33% · Genk +2.5 29%  
-Faltas 11.5 - 12.2: total +22.5 57% · Charleroi +11.5 47% · Genk +11.5 55%  
-Tiros a puerta 5.2 - 4.1: total +9.5 45% · Charleroi +5.5 41% · Genk +4.5 39%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk → prob. 28%, cuota justa 3.60 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk + Más de 22.5 faltas + Más de 2.5 goles → prob. 7%, cuota justa 13.36  
-🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk): cuota Unibet aprox. 2.97 (producto de piernas) · prob. 40% · ventaja +19% → 1 u en la banca de simulación  
-
-## Charleroi vs Genk — 19/12 · 20:45
-
-👀 candidata · 🇧🇪 Pro League · **Menos de 4.5 córners de Genk** @ **1.79** (Unibet) · prob 54% vs casas 51% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.55 - 1.41)  
-1 43% · X 28% · 2 29%  
-1X 71% · X2 57% · 12 72%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 60%  
-Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Charleroi ✅✅➖➖❌ | Genk ❌❌✅➖❌  
-• H2H: 42 desde 2005: 15V-11E-16D · 2.6 goles/partido · +2.5 en 50%  
-• Bajas: Charleroi: sin bajas; Genk: sin bajas  
-• Favorito de las casas: Charleroi @ 2.30  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.4: total +10.5 36% · Charleroi +5.5 41% · Genk +4.5 43%  
-Tarjetas 2.0 - 1.9: total +4.5 35% · Charleroi +2.5 33% · Genk +2.5 29%  
-Faltas 11.5 - 12.2: total +22.5 57% · Charleroi +11.5 47% · Genk +11.5 55%  
-Tiros a puerta 5.2 - 4.1: total +9.5 45% · Charleroi +5.5 41% · Genk +4.5 39%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk → prob. 28%, cuota justa 3.60 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Genk + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk + Más de 22.5 faltas + Más de 2.5 goles → prob. 7%, cuota justa 13.36  
-🎯 Simulada (con cuota: Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Genk): cuota Unibet aprox. 2.97 (producto de piernas) · prob. 40% · ventaja +19% → 1 u en la banca de simulación  
-
-## Lommel SK vs RAAL La Louviere — 19/12 · 20:45
-
-👀 candidata · 🇧🇪 Pro League · **Más de 3.5 córners de RAAL La Louviere** @ **1.46** (Unibet) · prob 61% vs casas 63% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.51 - 0.77)  
-1 50% · X 28% · 2 22%  
-1X 78% · X2 50% · 12 72%  
-+1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 42%  
-Marcadores: 1-0 15% · 1-1 12% · 2-0 12% · 0-0 11%  
-🔎 **Claves**  
-• Forma: Lommel SK ✅➖❌❌➖ | RAAL La Louviere ❌❌❌✅➖  
-• H2H: sin precedentes  
-• Bajas: Lommel SK: sin bajas; RAAL La Louviere: sin bajas  
-• Favorito de las casas: Lommel SK @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 4.4: total +10.5 42% · Lommel SK +5.5 47% · RAAL La Louviere +4.5 43%  
-Tarjetas 1.7 - 2.3: total +4.5 36% · Lommel SK +2.5 24% · RAAL La Louviere +2.5 39%  
-Faltas 10.5 - 11.8: total +22.5 47% · Lommel SK +11.5 36% · RAAL La Louviere +11.5 51%  
-Tiros a puerta 4.9 - 3.6: total +9.5 35% · Lommel SK +5.5 37% · RAAL La Louviere +4.5 31%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK → prob. 36%, cuota justa 2.81 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK + Menos de 2.5 goles + Menos de 10.5 córners → prob. 13%, cuota justa 7.44  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 2.5 goles): cuota Unibet aprox. 3.08 (producto de piernas) · prob. 47% · ventaja +43% → 1 u en la banca de simulación  
-
-## Lommel SK vs RAAL La Louviere — 19/12 · 20:45
-
-👀 candidata · 🇧🇪 Pro League · **Menos de 4.5 córners de RAAL La Louviere** @ **1.78** (Unibet) · prob 54% vs casas 52% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.51 - 0.77)  
-1 50% · X 28% · 2 22%  
-1X 78% · X2 50% · 12 72%  
-+1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 42%  
-Marcadores: 1-0 15% · 1-1 12% · 2-0 12% · 0-0 11%  
-🔎 **Claves**  
-• Forma: Lommel SK ✅➖❌❌➖ | RAAL La Louviere ❌❌❌✅➖  
-• H2H: sin precedentes  
-• Bajas: Lommel SK: sin bajas; RAAL La Louviere: sin bajas  
-• Favorito de las casas: Lommel SK @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 4.4: total +10.5 42% · Lommel SK +5.5 47% · RAAL La Louviere +4.5 43%  
-Tarjetas 1.7 - 2.3: total +4.5 36% · Lommel SK +2.5 24% · RAAL La Louviere +2.5 39%  
-Faltas 10.5 - 11.8: total +22.5 47% · Lommel SK +11.5 36% · RAAL La Louviere +11.5 51%  
-Tiros a puerta 4.9 - 3.6: total +9.5 35% · Lommel SK +5.5 37% · RAAL La Louviere +4.5 31%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK → prob. 36%, cuota justa 2.81 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK + Menos de 2.5 goles + Menos de 10.5 córners → prob. 13%, cuota justa 7.44  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 2.5 goles): cuota Unibet aprox. 3.08 (producto de piernas) · prob. 47% · ventaja +43% → 1 u en la banca de simulación  
-
-## Lommel SK vs RAAL La Louviere — 19/12 · 20:45
-
-👀 candidata · 🇧🇪 Pro League · **Más de 5.5 córners de Lommel SK** @ **2.23** (Unibet) · prob 44% vs casas 41% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.51 - 0.77)  
-1 50% · X 28% · 2 22%  
-1X 78% · X2 50% · 12 72%  
-+1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 42%  
-Marcadores: 1-0 15% · 1-1 12% · 2-0 12% · 0-0 11%  
-🔎 **Claves**  
-• Forma: Lommel SK ✅➖❌❌➖ | RAAL La Louviere ❌❌❌✅➖  
-• H2H: sin precedentes  
-• Bajas: Lommel SK: sin bajas; RAAL La Louviere: sin bajas  
-• Favorito de las casas: Lommel SK @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 4.4: total +10.5 42% · Lommel SK +5.5 47% · RAAL La Louviere +4.5 43%  
-Tarjetas 1.7 - 2.3: total +4.5 36% · Lommel SK +2.5 24% · RAAL La Louviere +2.5 39%  
-Faltas 10.5 - 11.8: total +22.5 47% · Lommel SK +11.5 36% · RAAL La Louviere +11.5 51%  
-Tiros a puerta 4.9 - 3.6: total +9.5 35% · Lommel SK +5.5 37% · RAAL La Louviere +4.5 31%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK → prob. 36%, cuota justa 2.81 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK + Menos de 2.5 goles + Menos de 10.5 córners → prob. 13%, cuota justa 7.44  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 2.5 goles): cuota Unibet aprox. 3.08 (producto de piernas) · prob. 47% · ventaja +43% → 1 u en la banca de simulación  
-
-## Lommel SK vs RAAL La Louviere — 19/12 · 20:45
-
-👀 candidata · 🇧🇪 Pro League · **Menos de 6.5 córners de Lommel SK** @ **1.32** (Unibet) · prob 68% vs casas 69% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.51 - 0.77)  
-1 50% · X 28% · 2 22%  
-1X 78% · X2 50% · 12 72%  
-+1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 42%  
-Marcadores: 1-0 15% · 1-1 12% · 2-0 12% · 0-0 11%  
-🔎 **Claves**  
-• Forma: Lommel SK ✅➖❌❌➖ | RAAL La Louviere ❌❌❌✅➖  
-• H2H: sin precedentes  
-• Bajas: Lommel SK: sin bajas; RAAL La Louviere: sin bajas  
-• Favorito de las casas: Lommel SK @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 4.4: total +10.5 42% · Lommel SK +5.5 47% · RAAL La Louviere +4.5 43%  
-Tarjetas 1.7 - 2.3: total +4.5 36% · Lommel SK +2.5 24% · RAAL La Louviere +2.5 39%  
-Faltas 10.5 - 11.8: total +22.5 47% · Lommel SK +11.5 36% · RAAL La Louviere +11.5 51%  
-Tiros a puerta 4.9 - 3.6: total +9.5 35% · Lommel SK +5.5 37% · RAAL La Louviere +4.5 31%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK → prob. 36%, cuota justa 2.81 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK + Menos de 2.5 goles + Menos de 10.5 córners → prob. 13%, cuota justa 7.44  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 2.5 goles): cuota Unibet aprox. 3.08 (producto de piernas) · prob. 47% · ventaja +43% → 1 u en la banca de simulación  
-
-## Lommel SK vs RAAL La Louviere — 19/12 · 20:45
-
-👀 candidata · 🇧🇪 Pro League · **Más de 7.5 córners** @ **1.27** (Unibet) · prob 74% vs casas 72% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.51 - 0.77)  
-1 50% · X 28% · 2 22%  
-1X 78% · X2 50% · 12 72%  
-+1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 42%  
-Marcadores: 1-0 15% · 1-1 12% · 2-0 12% · 0-0 11%  
-🔎 **Claves**  
-• Forma: Lommel SK ✅➖❌❌➖ | RAAL La Louviere ❌❌❌✅➖  
-• H2H: sin precedentes  
-• Bajas: Lommel SK: sin bajas; RAAL La Louviere: sin bajas  
-• Favorito de las casas: Lommel SK @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 4.4: total +10.5 42% · Lommel SK +5.5 47% · RAAL La Louviere +4.5 43%  
-Tarjetas 1.7 - 2.3: total +4.5 36% · Lommel SK +2.5 24% · RAAL La Louviere +2.5 39%  
-Faltas 10.5 - 11.8: total +22.5 47% · Lommel SK +11.5 36% · RAAL La Louviere +11.5 51%  
-Tiros a puerta 4.9 - 3.6: total +9.5 35% · Lommel SK +5.5 37% · RAAL La Louviere +4.5 31%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK → prob. 36%, cuota justa 2.81 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK + Menos de 2.5 goles + Menos de 10.5 córners → prob. 13%, cuota justa 7.44  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 2.5 goles): cuota Unibet aprox. 3.08 (producto de piernas) · prob. 47% · ventaja +43% → 1 u en la banca de simulación  
-
-## Lommel SK vs RAAL La Louviere — 19/12 · 20:45
-
-👀 candidata · 🇧🇪 Pro League · **Menos de 12.5 córners** @ **1.21** (Unibet) · prob 77% vs casas 76% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.51 - 0.77)  
-1 50% · X 28% · 2 22%  
-1X 78% · X2 50% · 12 72%  
-+1.5 67% · +2.5 40% · +3.5 20% · Ambos marcan 42%  
-Marcadores: 1-0 15% · 1-1 12% · 2-0 12% · 0-0 11%  
-🔎 **Claves**  
-• Forma: Lommel SK ✅➖❌❌➖ | RAAL La Louviere ❌❌❌✅➖  
-• H2H: sin precedentes  
-• Bajas: Lommel SK: sin bajas; RAAL La Louviere: sin bajas  
-• Favorito de las casas: Lommel SK @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 5.6 - 4.4: total +10.5 42% · Lommel SK +5.5 47% · RAAL La Louviere +4.5 43%  
-Tarjetas 1.7 - 2.3: total +4.5 36% · Lommel SK +2.5 24% · RAAL La Louviere +2.5 39%  
-Faltas 10.5 - 11.8: total +22.5 47% · Lommel SK +11.5 36% · RAAL La Louviere +11.5 51%  
-Tiros a puerta 4.9 - 3.6: total +9.5 35% · Lommel SK +5.5 37% · RAAL La Louviere +4.5 31%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK → prob. 36%, cuota justa 2.81 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Lommel SK + Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 11.5 faltas de Lommel SK + Menos de 2.5 goles + Menos de 10.5 córners → prob. 13%, cuota justa 7.44  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de RAAL La Louviere + Menos de 2.5 goles): cuota Unibet aprox. 3.08 (producto de piernas) · prob. 47% · ventaja +43% → 1 u en la banca de simulación  
-
-## Roma vs Juventus — 19/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Más de 1.5 córners de Juventus** @ **1.05** (Unibet) · prob 87% vs casas 86% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 0.91)  
-1 52% · X 27% · 2 21%  
-1X 79% · X2 48% · 12 73%  
-+1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 49%  
-Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Roma ✅✅✅❌❌ | Juventus ➖✅❌✅❌  
-• H2H: 40 desde 2005: 7V-12E-21D · 2.6 goles/partido · +2.5 en 42%  
-• Bajas: Roma: 5 fuera, 4 duda (Wesley, Wesley, Gianluca Mancini); Juventus: 5 fuera, 1 duda (Gleison Bremer, Randal Kolo Muani, Juan Cabal)  
-• Favorito de las casas: Roma @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 6.0 - 4.0: total +9.5 54% · Roma +5.5 52% · Juventus +4.5 37%  
-Tarjetas 1.7 - 2.0: total +3.5 49% · Roma +1.5 50% · Juventus +2.5 31%  
-Faltas 10.0 - 11.6: total +22.5 41% · Roma +11.5 31% · Juventus +11.5 49%  
-Tiros a puerta 5.1 - 3.6: total +9.5 38% · Roma +5.5 41% · Juventus +4.5 30%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus → prob. 33%, cuota justa 3.02 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus + Menos de 4.5 córners de Juventus → prob. 22%, cuota justa 4.59  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Juventus + Menos de 4.5 córners de Juventus): cuota Unibet aprox. 2.60 (producto de piernas) · prob. 47% · ventaja +22% → 1 u en la banca de simulación  
-
-## Roma vs Juventus — 19/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 3.5 córners de Juventus** @ **2.35** (Unibet) · prob 43% vs casas 39% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 0.91)  
-1 52% · X 27% · 2 21%  
-1X 79% · X2 48% · 12 73%  
-+1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 49%  
-Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Roma ✅✅✅❌❌ | Juventus ➖✅❌✅❌  
-• H2H: 40 desde 2005: 7V-12E-21D · 2.6 goles/partido · +2.5 en 42%  
-• Bajas: Roma: 5 fuera, 4 duda (Wesley, Wesley, Gianluca Mancini); Juventus: 5 fuera, 1 duda (Gleison Bremer, Randal Kolo Muani, Juan Cabal)  
-• Favorito de las casas: Roma @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 6.0 - 4.0: total +9.5 54% · Roma +5.5 52% · Juventus +4.5 37%  
-Tarjetas 1.7 - 2.0: total +3.5 49% · Roma +1.5 50% · Juventus +2.5 31%  
-Faltas 10.0 - 11.6: total +22.5 41% · Roma +11.5 31% · Juventus +11.5 49%  
-Tiros a puerta 5.1 - 3.6: total +9.5 38% · Roma +5.5 41% · Juventus +4.5 30%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus → prob. 33%, cuota justa 3.02 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus + Menos de 4.5 córners de Juventus → prob. 22%, cuota justa 4.59  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Juventus + Menos de 4.5 córners de Juventus): cuota Unibet aprox. 2.60 (producto de piernas) · prob. 47% · ventaja +22% → 1 u en la banca de simulación  
-
-## Roma vs Juventus — 19/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners de Roma** @ **2.55** (Unibet) · prob 38% vs casas 36% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 0.91)  
-1 52% · X 27% · 2 21%  
-1X 79% · X2 48% · 12 73%  
-+1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 49%  
-Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Roma ✅✅✅❌❌ | Juventus ➖✅❌✅❌  
-• H2H: 40 desde 2005: 7V-12E-21D · 2.6 goles/partido · +2.5 en 42%  
-• Bajas: Roma: 5 fuera, 4 duda (Wesley, Wesley, Gianluca Mancini); Juventus: 5 fuera, 1 duda (Gleison Bremer, Randal Kolo Muani, Juan Cabal)  
-• Favorito de las casas: Roma @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 6.0 - 4.0: total +9.5 54% · Roma +5.5 52% · Juventus +4.5 37%  
-Tarjetas 1.7 - 2.0: total +3.5 49% · Roma +1.5 50% · Juventus +2.5 31%  
-Faltas 10.0 - 11.6: total +22.5 41% · Roma +11.5 31% · Juventus +11.5 49%  
-Tiros a puerta 5.1 - 3.6: total +9.5 38% · Roma +5.5 41% · Juventus +4.5 30%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus → prob. 33%, cuota justa 3.02 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus + Menos de 4.5 córners de Juventus → prob. 22%, cuota justa 4.59  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Juventus + Menos de 4.5 córners de Juventus): cuota Unibet aprox. 2.60 (producto de piernas) · prob. 47% · ventaja +22% → 1 u en la banca de simulación  
-
-## Roma vs Juventus — 19/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 8.5 córners de Roma** @ **1.14** (Unibet) · prob 80% vs casas 80% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 0.91)  
-1 52% · X 27% · 2 21%  
-1X 79% · X2 48% · 12 73%  
-+1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 49%  
-Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Roma ✅✅✅❌❌ | Juventus ➖✅❌✅❌  
-• H2H: 40 desde 2005: 7V-12E-21D · 2.6 goles/partido · +2.5 en 42%  
-• Bajas: Roma: 5 fuera, 4 duda (Wesley, Wesley, Gianluca Mancini); Juventus: 5 fuera, 1 duda (Gleison Bremer, Randal Kolo Muani, Juan Cabal)  
-• Favorito de las casas: Roma @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 6.0 - 4.0: total +9.5 54% · Roma +5.5 52% · Juventus +4.5 37%  
-Tarjetas 1.7 - 2.0: total +3.5 49% · Roma +1.5 50% · Juventus +2.5 31%  
-Faltas 10.0 - 11.6: total +22.5 41% · Roma +11.5 31% · Juventus +11.5 49%  
-Tiros a puerta 5.1 - 3.6: total +9.5 38% · Roma +5.5 41% · Juventus +4.5 30%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus → prob. 33%, cuota justa 3.02 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus + Menos de 4.5 córners de Juventus → prob. 22%, cuota justa 4.59  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Juventus + Menos de 4.5 córners de Juventus): cuota Unibet aprox. 2.60 (producto de piernas) · prob. 47% · ventaja +22% → 1 u en la banca de simulación  
-
-## Roma vs Juventus — 19/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners** @ **1.10** (Unibet) · prob 84% vs casas 83% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 0.91)  
-1 52% · X 27% · 2 21%  
-1X 79% · X2 48% · 12 73%  
-+1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 49%  
-Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Roma ✅✅✅❌❌ | Juventus ➖✅❌✅❌  
-• H2H: 40 desde 2005: 7V-12E-21D · 2.6 goles/partido · +2.5 en 42%  
-• Bajas: Roma: 5 fuera, 4 duda (Wesley, Wesley, Gianluca Mancini); Juventus: 5 fuera, 1 duda (Gleison Bremer, Randal Kolo Muani, Juan Cabal)  
-• Favorito de las casas: Roma @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 6.0 - 4.0: total +9.5 54% · Roma +5.5 52% · Juventus +4.5 37%  
-Tarjetas 1.7 - 2.0: total +3.5 49% · Roma +1.5 50% · Juventus +2.5 31%  
-Faltas 10.0 - 11.6: total +22.5 41% · Roma +11.5 31% · Juventus +11.5 49%  
-Tiros a puerta 5.1 - 3.6: total +9.5 38% · Roma +5.5 41% · Juventus +4.5 30%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus → prob. 33%, cuota justa 3.02 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus + Menos de 4.5 córners de Juventus → prob. 22%, cuota justa 4.59  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Juventus + Menos de 4.5 córners de Juventus): cuota Unibet aprox. 2.60 (producto de piernas) · prob. 47% · ventaja +22% → 1 u en la banca de simulación  
-
-## Roma vs Juventus — 19/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 14.5 córners** @ **1.09** (Unibet) · prob 87% vs casas 85% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.65 - 0.91)  
-1 52% · X 27% · 2 21%  
-1X 79% · X2 48% · 12 73%  
-+1.5 73% · +2.5 47% · +3.5 26% · Ambos marcan 49%  
-Marcadores: 1-1 12% · 1-0 12% · 2-0 10% · 2-1 10%  
-🔎 **Claves**  
-• Forma: Roma ✅✅✅❌❌ | Juventus ➖✅❌✅❌  
-• H2H: 40 desde 2005: 7V-12E-21D · 2.6 goles/partido · +2.5 en 42%  
-• Bajas: Roma: 5 fuera, 4 duda (Wesley, Wesley, Gianluca Mancini); Juventus: 5 fuera, 1 duda (Gleison Bremer, Randal Kolo Muani, Juan Cabal)  
-• Favorito de las casas: Roma @ 1.95  
-📐 **Estadísticas esperadas**  
-Córners 6.0 - 4.0: total +9.5 54% · Roma +5.5 52% · Juventus +4.5 37%  
-Tarjetas 1.7 - 2.0: total +3.5 49% · Roma +1.5 50% · Juventus +2.5 31%  
-Faltas 10.0 - 11.6: total +22.5 41% · Roma +11.5 31% · Juventus +11.5 49%  
-Tiros a puerta 5.1 - 3.6: total +9.5 38% · Roma +5.5 41% · Juventus +4.5 30%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus → prob. 33%, cuota justa 3.02 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Juventus + Menos de 11.5 faltas de Roma + Menos de 2.5 tarjetas de Juventus + Menos de 4.5 córners de Juventus → prob. 22%, cuota justa 4.59  
-🎯 Simulada (con cuota: Menos de 4.5 tiros a puerta de Juventus + Menos de 4.5 córners de Juventus): cuota Unibet aprox. 2.60 (producto de piernas) · prob. 47% · ventaja +22% → 1 u en la banca de simulación  
+Actualizado 19/12/2026 20:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Utrecht vs Heerenveen — 19/12 · 21:00
 
@@ -8755,6 +8009,163 @@ Faltas 10.1 - 9.0: total +22.5 23% · Atalanta +11.5 32% · Napoli +11.5 21%
 Tiros a puerta 5.0 - 4.7: total +9.5 49% · Atalanta +5.5 38% · Napoli +4.5 49%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta → prob. 29%, cuota justa 3.51  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta): cuota Unibet aprox. 3.26 (producto de piernas) · prob. 35% · ventaja +15% → 1 u en la banca de simulación  
+
+## Atalanta vs Napoli — 20/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Más de 2.5 córners de Atalanta** @ **1.13** (Unibet) · prob 81% vs casas 81% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.42)  
+1 35% · X 29% · 2 37%  
+1X 63% · X2 65% · 12 71%  
++1.5 76% · +2.5 51% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Atalanta ✅➖✅➖✅ | Napoli ➖✅➖❌➖  
+• H2H: 36 desde 2007: 14V-5E-17D · 3.1 goles/partido · +2.5 en 61%  
+• Bajas: Atalanta: 2 fuera, 1 duda (Marco Carnesecchi, Isak Hien); Napoli: 3 fuera, 4 duda (Antonio Vergara, Alex Meret, A. Buongiorno)  
+• Favorito de las casas: Atalanta @ 2.55  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.4: total +9.5 46% · Atalanta +5.5 38% · Napoli +4.5 44%  
+Tarjetas 1.5 - 1.5: total +3.5 36% · Atalanta +1.5 45% · Napoli +2.5 19%  
+Faltas 10.1 - 9.0: total +22.5 23% · Atalanta +11.5 32% · Napoli +11.5 21%  
+Tiros a puerta 5.0 - 4.7: total +9.5 49% · Atalanta +5.5 38% · Napoli +4.5 49%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta → prob. 29%, cuota justa 3.51  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta): cuota Unibet aprox. 3.26 (producto de piernas) · prob. 35% · ventaja +15% → 1 u en la banca de simulación  
+
+## Atalanta vs Napoli — 20/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 5.5 córners de Atalanta** @ **1.58** (Unibet) · prob 60% vs casas 58% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.42)  
+1 35% · X 29% · 2 37%  
+1X 63% · X2 65% · 12 71%  
++1.5 76% · +2.5 51% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Atalanta ✅➖✅➖✅ | Napoli ➖✅➖❌➖  
+• H2H: 36 desde 2007: 14V-5E-17D · 3.1 goles/partido · +2.5 en 61%  
+• Bajas: Atalanta: 2 fuera, 1 duda (Marco Carnesecchi, Isak Hien); Napoli: 3 fuera, 4 duda (Antonio Vergara, Alex Meret, A. Buongiorno)  
+• Favorito de las casas: Atalanta @ 2.55  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.4: total +9.5 46% · Atalanta +5.5 38% · Napoli +4.5 44%  
+Tarjetas 1.5 - 1.5: total +3.5 36% · Atalanta +1.5 45% · Napoli +2.5 19%  
+Faltas 10.1 - 9.0: total +22.5 23% · Atalanta +11.5 32% · Napoli +11.5 21%  
+Tiros a puerta 5.0 - 4.7: total +9.5 49% · Atalanta +5.5 38% · Napoli +4.5 49%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta → prob. 29%, cuota justa 3.51  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta): cuota Unibet aprox. 3.26 (producto de piernas) · prob. 35% · ventaja +15% → 1 u en la banca de simulación  
+
+## Atalanta vs Napoli — 20/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners** @ **1.09** (Unibet) · prob 82% vs casas 84% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.42)  
+1 35% · X 29% · 2 37%  
+1X 63% · X2 65% · 12 71%  
++1.5 76% · +2.5 51% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Atalanta ✅➖✅➖✅ | Napoli ➖✅➖❌➖  
+• H2H: 36 desde 2007: 14V-5E-17D · 3.1 goles/partido · +2.5 en 61%  
+• Bajas: Atalanta: 2 fuera, 1 duda (Marco Carnesecchi, Isak Hien); Napoli: 3 fuera, 4 duda (Antonio Vergara, Alex Meret, A. Buongiorno)  
+• Favorito de las casas: Atalanta @ 2.55  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.4: total +9.5 46% · Atalanta +5.5 38% · Napoli +4.5 44%  
+Tarjetas 1.5 - 1.5: total +3.5 36% · Atalanta +1.5 45% · Napoli +2.5 19%  
+Faltas 10.1 - 9.0: total +22.5 23% · Atalanta +11.5 32% · Napoli +11.5 21%  
+Tiros a puerta 5.0 - 4.7: total +9.5 49% · Atalanta +5.5 38% · Napoli +4.5 49%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta → prob. 29%, cuota justa 3.51  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta): cuota Unibet aprox. 3.26 (producto de piernas) · prob. 35% · ventaja +15% → 1 u en la banca de simulación  
+
+## Atalanta vs Napoli — 20/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 8.5 córners** @ **2.75** (Unibet) · prob 38% vs casas 33% · ventaja +3%
+
+- ❌ Valor: ventaja +3% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.42)  
+1 35% · X 29% · 2 37%  
+1X 63% · X2 65% · 12 71%  
++1.5 76% · +2.5 51% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Atalanta ✅➖✅➖✅ | Napoli ➖✅➖❌➖  
+• H2H: 36 desde 2007: 14V-5E-17D · 3.1 goles/partido · +2.5 en 61%  
+• Bajas: Atalanta: 2 fuera, 1 duda (Marco Carnesecchi, Isak Hien); Napoli: 3 fuera, 4 duda (Antonio Vergara, Alex Meret, A. Buongiorno)  
+• Favorito de las casas: Atalanta @ 2.55  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.4: total +9.5 46% · Atalanta +5.5 38% · Napoli +4.5 44%  
+Tarjetas 1.5 - 1.5: total +3.5 36% · Atalanta +1.5 45% · Napoli +2.5 19%  
+Faltas 10.1 - 9.0: total +22.5 23% · Atalanta +11.5 32% · Napoli +11.5 21%  
+Tiros a puerta 5.0 - 4.7: total +9.5 49% · Atalanta +5.5 38% · Napoli +4.5 49%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta → prob. 29%, cuota justa 3.51  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta): cuota Unibet aprox. 3.26 (producto de piernas) · prob. 35% · ventaja +15% → 1 u en la banca de simulación  
+
+## Atalanta vs Napoli — 20/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Más de 2.5 córners de Napoli** @ **1.14** (Unibet) · prob 78% vs casas 80% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.42)  
+1 35% · X 29% · 2 37%  
+1X 63% · X2 65% · 12 71%  
++1.5 76% · +2.5 51% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Atalanta ✅➖✅➖✅ | Napoli ➖✅➖❌➖  
+• H2H: 36 desde 2007: 14V-5E-17D · 3.1 goles/partido · +2.5 en 61%  
+• Bajas: Atalanta: 2 fuera, 1 duda (Marco Carnesecchi, Isak Hien); Napoli: 3 fuera, 4 duda (Antonio Vergara, Alex Meret, A. Buongiorno)  
+• Favorito de las casas: Atalanta @ 2.55  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.4: total +9.5 46% · Atalanta +5.5 38% · Napoli +4.5 44%  
+Tarjetas 1.5 - 1.5: total +3.5 36% · Atalanta +1.5 45% · Napoli +2.5 19%  
+Faltas 10.1 - 9.0: total +22.5 23% · Atalanta +11.5 32% · Napoli +11.5 21%  
+Tiros a puerta 5.0 - 4.7: total +9.5 49% · Atalanta +5.5 38% · Napoli +4.5 49%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta → prob. 29%, cuota justa 3.51  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta): cuota Unibet aprox. 3.26 (producto de piernas) · prob. 35% · ventaja +15% → 1 u en la banca de simulación  
+
+## Atalanta vs Napoli — 20/12 · 20:45
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 3.5 córners de Napoli** @ **2.80** (Unibet) · prob 36% vs casas 33% · ventaja +2%
+
+- ❌ Valor: ventaja +2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.28 - 1.42)  
+1 35% · X 29% · 2 37%  
+1X 63% · X2 65% · 12 71%  
++1.5 76% · +2.5 51% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Atalanta ✅➖✅➖✅ | Napoli ➖✅➖❌➖  
+• H2H: 36 desde 2007: 14V-5E-17D · 3.1 goles/partido · +2.5 en 61%  
+• Bajas: Atalanta: 2 fuera, 1 duda (Marco Carnesecchi, Isak Hien); Napoli: 3 fuera, 4 duda (Antonio Vergara, Alex Meret, A. Buongiorno)  
+• Favorito de las casas: Atalanta @ 2.55  
+📐 **Estadísticas esperadas**  
+Córners 5.0 - 4.4: total +9.5 46% · Atalanta +5.5 38% · Napoli +4.5 44%  
+Tarjetas 1.5 - 1.5: total +3.5 36% · Atalanta +1.5 45% · Napoli +2.5 19%  
+Faltas 10.1 - 9.0: total +22.5 23% · Atalanta +11.5 32% · Napoli +11.5 21%  
+Tiros a puerta 5.0 - 4.7: total +9.5 49% · Atalanta +5.5 38% · Napoli +4.5 49%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta → prob. 29%, cuota justa 3.51  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta): cuota Unibet aprox. 3.26 (producto de piernas) · prob. 35% · ventaja +15% → 1 u en la banca de simulación  
 
 ## La Coruna vs Real Madrid — 20/12 · 21:00
 

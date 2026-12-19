@@ -1,44 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 19/12/2026 20:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 19/12/2026 20:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Krkula vs Dicca — 19/12 · 20:34
+## Shinobu vs CIDCUDI — 19/12 · 20:56
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Krkula** @ **2.07** (Unibet) · prob 54% vs casas 42% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana Shinobu** @ **1.91** (Unibet) · prob 58% vs casas 46% · ventaja +11%
 
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 109.765 partidos)  
-Goles esperados: Krkula 3.60 · Dicca 2.90  
-Ganador: Krkula 54% · empate 17% · Dicca 29%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap Krkula: −1.5 37% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 109.790 partidos)  
+Goles esperados: Shinobu 3.63 · CIDCUDI 2.77  
+Ganador: Shinobu 58% · empate 17% · CIDCUDI 25%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap Shinobu: −1.5 39% · −2.5 25%  
 🔎 **Claves**  
-• Forma: Krkula ➖✅✅➖✅ | Dicca ✅❌➖❌✅  
-• Partidos: Krkula 1164 | Dicca 1417  
-• Liga: Premier League  
-• Unibet: 1 2.07 · X 5.00 · 2 2.17 (sin margen 42%/17%/40%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.07 (+12%) · Paf España 2.07 (+12%)  
-
-## Sena vs ZORO — 19/12 · 20:55
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **5.40** (Unibet) · prob 20% vs casas 16% · ventaja +8%
-
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 109.765 partidos)  
-Goles esperados: Sena 2.48 · ZORO 2.82  
-Ganador: Sena 35% · empate 20% · ZORO 46%  
-Total: más de 5.5 goles 44% · menos 56%  
-Hándicap ZORO: −1.5 30% · −2.5 17%  
-🔎 **Claves**  
-• Forma: Sena ❌❌❌❌✅ | ZORO ✅✅❌❌✅  
-• Partidos: Sena 1314 | ZORO 1305  
-• Liga: Serie A  
-• Unibet: 1 2.14 · X 5.40 · 2 2.05 (sin margen 41%/16%/43%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.40 (+8%) · Paf España 5.40 (+8%)  
+• Forma: Shinobu ✅❌➖❌✅ | CIDCUDI ➖➖❌✅❌  
+• Partidos: Shinobu 2333 | CIDCUDI 580  
+• Liga: Copa America  
+• Unibet: 1 1.91 · X 4.50 · 2 2.50 (sin margen 46%/19%/35%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.91 (+11%) · Paf España 1.91 (+11%)  
 
 ## lzrn vs Krkula — 19/12 · 20:58
 
@@ -58,4 +39,42 @@ Hándicap Krkula: −1.5 49% · −2.5 34%
 • Liga: Premier League  
 • Unibet: 1 2.80 · X 5.10 · 2 1.70 (sin margen 31%/17%/52%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 1.70 (+12%) · Paf España 1.70 (+12%)  
+
+## lzrn vs Maki — 19/12 · 21:22
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Maki** @ **1.86** (Unibet) · prob 65% vs casas 47% · ventaja +20%
+
+- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 109.790 partidos)  
+Goles esperados: lzrn 3.19 · Maki 4.63  
+Ganador: lzrn 21% · empate 14% · Maki 65%  
+Total: más de 7.5 goles 52% · menos 48%  
+Hándicap Maki: −1.5 49% · −2.5 35%  
+🔎 **Claves**  
+• Forma: lzrn ✅➖➖❌✅ | Maki ➖✅✅❌✅  
+• Partidos: lzrn 1215 | Maki 1240  
+• Liga: Premier League  
+• Unibet: 1 2.65 · X 4.30 · 2 1.86 (sin margen 33%/20%/47%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.86 (+20%) · Paf España 1.86 (+20%)  
+
+## Krkula vs llulle — 19/12 · 21:22
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Krkula** @ **1.67** (Unibet) · prob 63% vs casas 52% · ventaja +5%
+
+- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 109.790 partidos)  
+Goles esperados: Krkula 3.52 · llulle 2.35  
+Ganador: Krkula 63% · empate 16% · llulle 20%  
+Total: más de 5.5 goles 53% · menos 47%  
+Hándicap Krkula: −1.5 44% · −2.5 28%  
+🔎 **Claves**  
+• Forma: Krkula ✅➖✅➖❌ | llulle ❌❌❌➖❌  
+• Partidos: Krkula 1166 | llulle 1291  
+• Liga: Premier League  
+• Unibet: 1 1.67 · X 4.80 · 2 3.00 (sin margen 53%/18%/29%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.67 (+5%) · Paf España 1.67 (+5%)  
 
