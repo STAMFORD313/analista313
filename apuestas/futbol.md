@@ -1,406 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 17:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Grasshoppers vs Luzern — 19/12 · 18:00
-
-👀 candidata · 🇨🇭 Super League · **Gana Luzern** @ **1.71** (Bet365) · prob 54% vs casas 54% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.54 - 1.72)  
-1 31% · X 27% · 2 42%  
-1X 58% · X2 69% · 12 73%  
-+1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 65%  
-Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Grasshoppers ➖❌✅❌➖ | Luzern ❌✅➖➖✅  
-• H2H: 48 desde 2012: 12V-15E-21D · 3.1 goles/partido · +2.5 en 50%  
-• Bajas: Grasshoppers: sin bajas; Luzern: sin bajas  
-• Favorito de las casas: Luzern @ 1.71  
-
-## Lausanne vs St. Gallen — 19/12 · 18:00
-
-👀 candidata · 🇨🇭 Super League · **Gana Lausanne** @ **3.00** (Bet365) · prob 32% vs casas 32% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.46 - 1.73)  
-1 29% · X 26% · 2 45%  
-1X 55% · X2 71% · 12 74%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 64%  
-Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 0-1 7%  
-🔎 **Claves**  
-• Forma: Lausanne ➖➖➖➖❌ | St. Gallen ✅➖❌✅❌  
-• H2H: 34 desde 2012: 7V-5E-22D · 3.1 goles/partido · +2.5 en 62%  
-• Bajas: Lausanne: sin bajas; St. Gallen: sin bajas  
-• Favorito de las casas: St. Gallen @ 2.10  
-
-## Milan vs Como — 19/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Gana Milan** @ **2.60** (Betfred) · prob 38% vs casas 38% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.29 - 1.20)  
-1 38% · X 29% · 2 33%  
-1X 67% · X2 62% · 12 71%  
-+1.5 72% · +2.5 45% · +3.5 24% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Milan ✅✅✅✅➖ | Como ❌✅✅❌✅  
-• H2H: 4 desde 2025: 3V-1E-0D · 3.0 goles/partido · +2.5 en 75%  
-• Bajas: Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Como: 2 fuera, 2 duda (Jesus Rodriguez, Edoardo Goldaniga)  
-• Favorito de las casas: Milan @ 2.60  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 4.3: total +9.5 42% · Milan +5.5 34% · Como +4.5 43%  
-Tarjetas 1.7 - 1.9: total +3.5 47% · Milan +1.5 50% · Como +2.5 29%  
-Faltas 10.2 - 11.0: total +22.5 38% · Milan +11.5 33% · Como +11.5 42%  
-Tiros a puerta 4.6 - 4.1: total +9.5 37% · Milan +5.5 31% · Como +4.5 39%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan → prob. 33%, cuota justa 3.00 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan + Menos de 5.5 córners de Milan → prob. 23%, cuota justa 4.27  
-🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Milan + Menos de 5.5 córners de Milan): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 49% · ventaja -16%  
-
-## Milan vs Como — 19/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Más de 1.5 córners de Como** @ **1.06** (Unibet) · prob 88% vs casas 86% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.29 - 1.20)  
-1 38% · X 29% · 2 33%  
-1X 67% · X2 62% · 12 71%  
-+1.5 72% · +2.5 45% · +3.5 24% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Milan ✅✅✅✅➖ | Como ❌✅✅❌✅  
-• H2H: 4 desde 2025: 3V-1E-0D · 3.0 goles/partido · +2.5 en 75%  
-• Bajas: Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Como: 2 fuera, 2 duda (Jesus Rodriguez, Edoardo Goldaniga)  
-• Favorito de las casas: Milan @ 2.60  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 4.3: total +9.5 42% · Milan +5.5 34% · Como +4.5 43%  
-Tarjetas 1.7 - 1.9: total +3.5 47% · Milan +1.5 50% · Como +2.5 29%  
-Faltas 10.2 - 11.0: total +22.5 38% · Milan +11.5 33% · Como +11.5 42%  
-Tiros a puerta 4.6 - 4.1: total +9.5 37% · Milan +5.5 31% · Como +4.5 39%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan → prob. 33%, cuota justa 3.00 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan + Menos de 5.5 córners de Milan → prob. 23%, cuota justa 4.27  
-🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Milan + Menos de 5.5 córners de Milan): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 49% · ventaja -16%  
-
-## Milan vs Como — 19/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 5.5 córners de Como** @ **1.33** (Unibet) · prob 70% vs casas 69% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.29 - 1.20)  
-1 38% · X 29% · 2 33%  
-1X 67% · X2 62% · 12 71%  
-+1.5 72% · +2.5 45% · +3.5 24% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Milan ✅✅✅✅➖ | Como ❌✅✅❌✅  
-• H2H: 4 desde 2025: 3V-1E-0D · 3.0 goles/partido · +2.5 en 75%  
-• Bajas: Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Como: 2 fuera, 2 duda (Jesus Rodriguez, Edoardo Goldaniga)  
-• Favorito de las casas: Milan @ 2.60  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 4.3: total +9.5 42% · Milan +5.5 34% · Como +4.5 43%  
-Tarjetas 1.7 - 1.9: total +3.5 47% · Milan +1.5 50% · Como +2.5 29%  
-Faltas 10.2 - 11.0: total +22.5 38% · Milan +11.5 33% · Como +11.5 42%  
-Tiros a puerta 4.6 - 4.1: total +9.5 37% · Milan +5.5 31% · Como +4.5 39%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan → prob. 33%, cuota justa 3.00 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan + Menos de 5.5 córners de Milan → prob. 23%, cuota justa 4.27  
-🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Milan + Menos de 5.5 córners de Milan): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 49% · ventaja -16%  
-
-## Milan vs Como — 19/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Más de 7.5 córners** @ **1.45** (Unibet) · prob 65% vs casas 63% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.29 - 1.20)  
-1 38% · X 29% · 2 33%  
-1X 67% · X2 62% · 12 71%  
-+1.5 72% · +2.5 45% · +3.5 24% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Milan ✅✅✅✅➖ | Como ❌✅✅❌✅  
-• H2H: 4 desde 2025: 3V-1E-0D · 3.0 goles/partido · +2.5 en 75%  
-• Bajas: Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Como: 2 fuera, 2 duda (Jesus Rodriguez, Edoardo Goldaniga)  
-• Favorito de las casas: Milan @ 2.60  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 4.3: total +9.5 42% · Milan +5.5 34% · Como +4.5 43%  
-Tarjetas 1.7 - 1.9: total +3.5 47% · Milan +1.5 50% · Como +2.5 29%  
-Faltas 10.2 - 11.0: total +22.5 38% · Milan +11.5 33% · Como +11.5 42%  
-Tiros a puerta 4.6 - 4.1: total +9.5 37% · Milan +5.5 31% · Como +4.5 39%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan → prob. 33%, cuota justa 3.00 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan + Menos de 5.5 córners de Milan → prob. 23%, cuota justa 4.27  
-🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Milan + Menos de 5.5 córners de Milan): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 49% · ventaja -16%  
-
-## Milan vs Como — 19/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 11.5 córners** @ **1.19** (Unibet) · prob 78% vs casas 77% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.29 - 1.20)  
-1 38% · X 29% · 2 33%  
-1X 67% · X2 62% · 12 71%  
-+1.5 72% · +2.5 45% · +3.5 24% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Milan ✅✅✅✅➖ | Como ❌✅✅❌✅  
-• H2H: 4 desde 2025: 3V-1E-0D · 3.0 goles/partido · +2.5 en 75%  
-• Bajas: Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Como: 2 fuera, 2 duda (Jesus Rodriguez, Edoardo Goldaniga)  
-• Favorito de las casas: Milan @ 2.60  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 4.3: total +9.5 42% · Milan +5.5 34% · Como +4.5 43%  
-Tarjetas 1.7 - 1.9: total +3.5 47% · Milan +1.5 50% · Como +2.5 29%  
-Faltas 10.2 - 11.0: total +22.5 38% · Milan +11.5 33% · Como +11.5 42%  
-Tiros a puerta 4.6 - 4.1: total +9.5 37% · Milan +5.5 31% · Como +4.5 39%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan → prob. 33%, cuota justa 3.00 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan + Menos de 5.5 córners de Milan → prob. 23%, cuota justa 4.27  
-🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Milan + Menos de 5.5 córners de Milan): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 49% · ventaja -16%  
-
-## Milan vs Como — 19/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Más de 4.5 córners de Milan** @ **2.07** (Unibet) · prob 46% vs casas 44% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.29 - 1.20)  
-1 38% · X 29% · 2 33%  
-1X 67% · X2 62% · 12 71%  
-+1.5 72% · +2.5 45% · +3.5 24% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Milan ✅✅✅✅➖ | Como ❌✅✅❌✅  
-• H2H: 4 desde 2025: 3V-1E-0D · 3.0 goles/partido · +2.5 en 75%  
-• Bajas: Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Como: 2 fuera, 2 duda (Jesus Rodriguez, Edoardo Goldaniga)  
-• Favorito de las casas: Milan @ 2.60  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 4.3: total +9.5 42% · Milan +5.5 34% · Como +4.5 43%  
-Tarjetas 1.7 - 1.9: total +3.5 47% · Milan +1.5 50% · Como +2.5 29%  
-Faltas 10.2 - 11.0: total +22.5 38% · Milan +11.5 33% · Como +11.5 42%  
-Tiros a puerta 4.6 - 4.1: total +9.5 37% · Milan +5.5 31% · Como +4.5 39%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan → prob. 33%, cuota justa 3.00 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan + Menos de 5.5 córners de Milan → prob. 23%, cuota justa 4.27  
-🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Milan + Menos de 5.5 córners de Milan): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 49% · ventaja -16%  
-
-## Milan vs Como — 19/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 6.5 córners de Milan** @ **1.19** (Unibet) · prob 77% vs casas 78% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.29 - 1.20)  
-1 38% · X 29% · 2 33%  
-1X 67% · X2 62% · 12 71%  
-+1.5 72% · +2.5 45% · +3.5 24% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 10% · 0-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Milan ✅✅✅✅➖ | Como ❌✅✅❌✅  
-• H2H: 4 desde 2025: 3V-1E-0D · 3.0 goles/partido · +2.5 en 75%  
-• Bajas: Milan: 4 fuera, 6 duda (Samuel Chukwueze, Alexis Saelemaekers, Matteo Gabbia); Como: 2 fuera, 2 duda (Jesus Rodriguez, Edoardo Goldaniga)  
-• Favorito de las casas: Milan @ 2.60  
-📐 **Estadísticas esperadas**  
-Córners 4.7 - 4.3: total +9.5 42% · Milan +5.5 34% · Como +4.5 43%  
-Tarjetas 1.7 - 1.9: total +3.5 47% · Milan +1.5 50% · Como +2.5 29%  
-Faltas 10.2 - 11.0: total +22.5 38% · Milan +11.5 33% · Como +11.5 42%  
-Tiros a puerta 4.6 - 4.1: total +9.5 37% · Milan +5.5 31% · Como +4.5 39%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan → prob. 33%, cuota justa 3.00 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Como + Menos de 5.5 tiros a puerta de Milan + Menos de 11.5 faltas de Milan + Menos de 5.5 córners de Milan → prob. 23%, cuota justa 4.27  
-🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Milan + Menos de 5.5 córners de Milan): cuota Unibet aprox. 1.72 (producto de piernas) · prob. 49% · ventaja -16%  
-
-## Cercle Brugge vs Waregem — 19/12 · 18:15
-
-👀 candidata · 🇧🇪 Pro League · **Gana Cercle Brugge** @ **2.35** (Bwin) · prob 41% vs casas 41% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.64 - 1.47)  
-1 39% · X 28% · 2 33%  
-1X 67% · X2 61% · 12 72%  
-+1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Cercle Brugge ✅✅✅✅❌ | Waregem ❌❌➖✅✅  
-• H2H: 34 desde 2005: 12V-8E-14D · 3.3 goles/partido · +2.5 en 65%  
-• Bajas: Cercle Brugge: sin bajas; Waregem: sin bajas  
-• Favorito de las casas: Cercle Brugge @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 4.2: total +10.5 40% · Cercle Brugge +5.5 48% · Waregem +4.5 41%  
-Tarjetas 1.7 - 2.2: total +4.5 36% · Cercle Brugge +2.5 25% · Waregem +2.5 38%  
-Faltas 11.5 - 12.1: total +22.5 56% · Cercle Brugge +11.5 47% · Waregem +11.5 54%  
-Tiros a puerta 5.3 - 4.3: total +9.5 49% · Cercle Brugge +5.5 44% · Waregem +4.5 43%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Waregem + Más de 22.5 faltas → prob. 8%, cuota justa 12.67  
-🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 10.5 córners): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 36% · ventaja +4%  
-
-## Cercle Brugge vs Waregem — 19/12 · 18:15
-
-👀 candidata · 🇧🇪 Pro League · **Más de 4.5 córners de Cercle Brugge** @ **1.55** (Unibet) · prob 60% vs casas 59% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.64 - 1.47)  
-1 39% · X 28% · 2 33%  
-1X 67% · X2 61% · 12 72%  
-+1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Cercle Brugge ✅✅✅✅❌ | Waregem ❌❌➖✅✅  
-• H2H: 34 desde 2005: 12V-8E-14D · 3.3 goles/partido · +2.5 en 65%  
-• Bajas: Cercle Brugge: sin bajas; Waregem: sin bajas  
-• Favorito de las casas: Cercle Brugge @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 4.2: total +10.5 40% · Cercle Brugge +5.5 48% · Waregem +4.5 41%  
-Tarjetas 1.7 - 2.2: total +4.5 36% · Cercle Brugge +2.5 25% · Waregem +2.5 38%  
-Faltas 11.5 - 12.1: total +22.5 56% · Cercle Brugge +11.5 47% · Waregem +11.5 54%  
-Tiros a puerta 5.3 - 4.3: total +9.5 49% · Cercle Brugge +5.5 44% · Waregem +4.5 43%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Waregem + Más de 22.5 faltas → prob. 8%, cuota justa 12.67  
-🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 10.5 córners): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 36% · ventaja +4%  
-
-## Cercle Brugge vs Waregem — 19/12 · 18:15
-
-👀 candidata · 🇧🇪 Pro League · **Menos de 7.5 córners de Cercle Brugge** @ **1.24** (Unibet) · prob 75% vs casas 74% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.64 - 1.47)  
-1 39% · X 28% · 2 33%  
-1X 67% · X2 61% · 12 72%  
-+1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Cercle Brugge ✅✅✅✅❌ | Waregem ❌❌➖✅✅  
-• H2H: 34 desde 2005: 12V-8E-14D · 3.3 goles/partido · +2.5 en 65%  
-• Bajas: Cercle Brugge: sin bajas; Waregem: sin bajas  
-• Favorito de las casas: Cercle Brugge @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 4.2: total +10.5 40% · Cercle Brugge +5.5 48% · Waregem +4.5 41%  
-Tarjetas 1.7 - 2.2: total +4.5 36% · Cercle Brugge +2.5 25% · Waregem +2.5 38%  
-Faltas 11.5 - 12.1: total +22.5 56% · Cercle Brugge +11.5 47% · Waregem +11.5 54%  
-Tiros a puerta 5.3 - 4.3: total +9.5 49% · Cercle Brugge +5.5 44% · Waregem +4.5 43%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Waregem + Más de 22.5 faltas → prob. 8%, cuota justa 12.67  
-🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 10.5 córners): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 36% · ventaja +4%  
-
-## Cercle Brugge vs Waregem — 19/12 · 18:15
-
-👀 candidata · 🇧🇪 Pro League · **Más de 3.5 córners de Waregem** @ **1.48** (Unibet) · prob 60% vs casas 62% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.64 - 1.47)  
-1 39% · X 28% · 2 33%  
-1X 67% · X2 61% · 12 72%  
-+1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Cercle Brugge ✅✅✅✅❌ | Waregem ❌❌➖✅✅  
-• H2H: 34 desde 2005: 12V-8E-14D · 3.3 goles/partido · +2.5 en 65%  
-• Bajas: Cercle Brugge: sin bajas; Waregem: sin bajas  
-• Favorito de las casas: Cercle Brugge @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 4.2: total +10.5 40% · Cercle Brugge +5.5 48% · Waregem +4.5 41%  
-Tarjetas 1.7 - 2.2: total +4.5 36% · Cercle Brugge +2.5 25% · Waregem +2.5 38%  
-Faltas 11.5 - 12.1: total +22.5 56% · Cercle Brugge +11.5 47% · Waregem +11.5 54%  
-Tiros a puerta 5.3 - 4.3: total +9.5 49% · Cercle Brugge +5.5 44% · Waregem +4.5 43%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Waregem + Más de 22.5 faltas → prob. 8%, cuota justa 12.67  
-🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 10.5 córners): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 36% · ventaja +4%  
-
-## Cercle Brugge vs Waregem — 19/12 · 18:15
-
-👀 candidata · 🇧🇪 Pro League · **Menos de 3.5 córners de Waregem** @ **2.43** (Unibet) · prob 40% vs casas 38% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.64 - 1.47)  
-1 39% · X 28% · 2 33%  
-1X 67% · X2 61% · 12 72%  
-+1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Cercle Brugge ✅✅✅✅❌ | Waregem ❌❌➖✅✅  
-• H2H: 34 desde 2005: 12V-8E-14D · 3.3 goles/partido · +2.5 en 65%  
-• Bajas: Cercle Brugge: sin bajas; Waregem: sin bajas  
-• Favorito de las casas: Cercle Brugge @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 4.2: total +10.5 40% · Cercle Brugge +5.5 48% · Waregem +4.5 41%  
-Tarjetas 1.7 - 2.2: total +4.5 36% · Cercle Brugge +2.5 25% · Waregem +2.5 38%  
-Faltas 11.5 - 12.1: total +22.5 56% · Cercle Brugge +11.5 47% · Waregem +11.5 54%  
-Tiros a puerta 5.3 - 4.3: total +9.5 49% · Cercle Brugge +5.5 44% · Waregem +4.5 43%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Waregem + Más de 22.5 faltas → prob. 8%, cuota justa 12.67  
-🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 10.5 córners): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 36% · ventaja +4%  
-
-## Cercle Brugge vs Waregem — 19/12 · 18:15
-
-👀 candidata · 🇧🇪 Pro League · **Más de 8.5 córners** @ **1.38** (Unibet) · prob 65% vs casas 66% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.64 - 1.47)  
-1 39% · X 28% · 2 33%  
-1X 67% · X2 61% · 12 72%  
-+1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Cercle Brugge ✅✅✅✅❌ | Waregem ❌❌➖✅✅  
-• H2H: 34 desde 2005: 12V-8E-14D · 3.3 goles/partido · +2.5 en 65%  
-• Bajas: Cercle Brugge: sin bajas; Waregem: sin bajas  
-• Favorito de las casas: Cercle Brugge @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 4.2: total +10.5 40% · Cercle Brugge +5.5 48% · Waregem +4.5 41%  
-Tarjetas 1.7 - 2.2: total +4.5 36% · Cercle Brugge +2.5 25% · Waregem +2.5 38%  
-Faltas 11.5 - 12.1: total +22.5 56% · Cercle Brugge +11.5 47% · Waregem +11.5 54%  
-Tiros a puerta 5.3 - 4.3: total +9.5 49% · Cercle Brugge +5.5 44% · Waregem +4.5 43%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Waregem + Más de 22.5 faltas → prob. 8%, cuota justa 12.67  
-🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 10.5 córners): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 36% · ventaja +4%  
-
-## Cercle Brugge vs Waregem — 19/12 · 18:15
-
-👀 candidata · 🇧🇪 Pro League · **Menos de 12.5 córners** @ **1.27** (Unibet) · prob 76% vs casas 72% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.64 - 1.47)  
-1 39% · X 28% · 2 33%  
-1X 67% · X2 61% · 12 72%  
-+1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Cercle Brugge ✅✅✅✅❌ | Waregem ❌❌➖✅✅  
-• H2H: 34 desde 2005: 12V-8E-14D · 3.3 goles/partido · +2.5 en 65%  
-• Bajas: Cercle Brugge: sin bajas; Waregem: sin bajas  
-• Favorito de las casas: Cercle Brugge @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.7 - 4.2: total +10.5 40% · Cercle Brugge +5.5 48% · Waregem +4.5 41%  
-Tarjetas 1.7 - 2.2: total +4.5 36% · Cercle Brugge +2.5 25% · Waregem +2.5 38%  
-Faltas 11.5 - 12.1: total +22.5 56% · Cercle Brugge +11.5 47% · Waregem +11.5 54%  
-Tiros a puerta 5.3 - 4.3: total +9.5 49% · Cercle Brugge +5.5 44% · Waregem +4.5 43%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles → prob. 45%, cuota justa 2.22 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Cercle Brugge + Más de 2.5 goles + Menos de 10.5 córners + Menos de 4.5 tiros a puerta de Waregem + Más de 22.5 faltas → prob. 8%, cuota justa 12.67  
-🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 10.5 córners): cuota Unibet aprox. 2.87 (producto de piernas) · prob. 36% · ventaja +4%  
+Actualizado 19/12/2026 18:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## RB Leipzig vs Dortmund — 19/12 · 18:30
 
@@ -9445,6 +9045,163 @@ Faltas 10.3 - 12.3: total +22.5 49% · Genoa +11.5 34% · Udinese +11.5 56%
 Tiros a puerta 4.3 - 3.5: total +9.5 27% · Genoa +5.5 27% · Udinese +4.5 29%  
 🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese → prob. 28%, cuota justa 3.57 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese + Menos de 2.5 tarjetas de Udinese + Menos de 2.5 goles → prob. 11%, cuota justa 9.10  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Genoa + Menos de 2.5 goles): cuota Unibet aprox. 2.02 (producto de piernas) · prob. 45% · ventaja -8%  
+
+## Genoa vs Udinese — 20/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners** @ **1.17** (Unibet) · prob 79% vs casas 78% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.29 - 1.17)  
+1 46% · X 28% · 2 26%  
+1X 74% · X2 54% · 12 72%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 51%  
+Marcadores: 1-1 14% · 1-0 10% · 0-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Genoa ❌✅❌➖❌ | Udinese ❌➖✅❌❌  
+• H2H: 36 desde 2007: 13V-12E-11D · 2.7 goles/partido · +2.5 en 42%  
+• Bajas: Genoa: 3 fuera, 1 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Udinese: 8 fuera, 1 duda (Hassane Kamara, Keinan Davis, Jakub Piotrowski)  
+• Favorito de las casas: Genoa @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.0: total +9.5 45% · Genoa +5.5 42% · Udinese +4.5 37%  
+Tarjetas 1.6 - 2.2: total +3.5 51% · Genoa +1.5 46% · Udinese +2.5 38%  
+Faltas 10.3 - 12.3: total +22.5 49% · Genoa +11.5 34% · Udinese +11.5 56%  
+Tiros a puerta 4.3 - 3.5: total +9.5 27% · Genoa +5.5 27% · Udinese +4.5 29%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese → prob. 28%, cuota justa 3.57 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese + Menos de 2.5 tarjetas de Udinese + Menos de 2.5 goles → prob. 11%, cuota justa 9.10  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Genoa + Menos de 2.5 goles): cuota Unibet aprox. 2.02 (producto de piernas) · prob. 45% · ventaja -8%  
+
+## Genoa vs Udinese — 20/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 12.5 córners** @ **1.16** (Unibet) · prob 82% vs casas 80% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.29 - 1.17)  
+1 46% · X 28% · 2 26%  
+1X 74% · X2 54% · 12 72%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 51%  
+Marcadores: 1-1 14% · 1-0 10% · 0-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Genoa ❌✅❌➖❌ | Udinese ❌➖✅❌❌  
+• H2H: 36 desde 2007: 13V-12E-11D · 2.7 goles/partido · +2.5 en 42%  
+• Bajas: Genoa: 3 fuera, 1 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Udinese: 8 fuera, 1 duda (Hassane Kamara, Keinan Davis, Jakub Piotrowski)  
+• Favorito de las casas: Genoa @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.0: total +9.5 45% · Genoa +5.5 42% · Udinese +4.5 37%  
+Tarjetas 1.6 - 2.2: total +3.5 51% · Genoa +1.5 46% · Udinese +2.5 38%  
+Faltas 10.3 - 12.3: total +22.5 49% · Genoa +11.5 34% · Udinese +11.5 56%  
+Tiros a puerta 4.3 - 3.5: total +9.5 27% · Genoa +5.5 27% · Udinese +4.5 29%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese → prob. 28%, cuota justa 3.57 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese + Menos de 2.5 tarjetas de Udinese + Menos de 2.5 goles → prob. 11%, cuota justa 9.10  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Genoa + Menos de 2.5 goles): cuota Unibet aprox. 2.02 (producto de piernas) · prob. 45% · ventaja -8%  
+
+## Genoa vs Udinese — 20/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Más de 1.5 córners de Udinese** @ **1.07** (Unibet) · prob 86% vs casas 85% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.29 - 1.17)  
+1 46% · X 28% · 2 26%  
+1X 74% · X2 54% · 12 72%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 51%  
+Marcadores: 1-1 14% · 1-0 10% · 0-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Genoa ❌✅❌➖❌ | Udinese ❌➖✅❌❌  
+• H2H: 36 desde 2007: 13V-12E-11D · 2.7 goles/partido · +2.5 en 42%  
+• Bajas: Genoa: 3 fuera, 1 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Udinese: 8 fuera, 1 duda (Hassane Kamara, Keinan Davis, Jakub Piotrowski)  
+• Favorito de las casas: Genoa @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.0: total +9.5 45% · Genoa +5.5 42% · Udinese +4.5 37%  
+Tarjetas 1.6 - 2.2: total +3.5 51% · Genoa +1.5 46% · Udinese +2.5 38%  
+Faltas 10.3 - 12.3: total +22.5 49% · Genoa +11.5 34% · Udinese +11.5 56%  
+Tiros a puerta 4.3 - 3.5: total +9.5 27% · Genoa +5.5 27% · Udinese +4.5 29%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese → prob. 28%, cuota justa 3.57 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese + Menos de 2.5 tarjetas de Udinese + Menos de 2.5 goles → prob. 11%, cuota justa 9.10  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Genoa + Menos de 2.5 goles): cuota Unibet aprox. 2.02 (producto de piernas) · prob. 45% · ventaja -8%  
+
+## Genoa vs Udinese — 20/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 4.5 córners de Udinese** @ **1.58** (Unibet) · prob 60% vs casas 58% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.29 - 1.17)  
+1 46% · X 28% · 2 26%  
+1X 74% · X2 54% · 12 72%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 51%  
+Marcadores: 1-1 14% · 1-0 10% · 0-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Genoa ❌✅❌➖❌ | Udinese ❌➖✅❌❌  
+• H2H: 36 desde 2007: 13V-12E-11D · 2.7 goles/partido · +2.5 en 42%  
+• Bajas: Genoa: 3 fuera, 1 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Udinese: 8 fuera, 1 duda (Hassane Kamara, Keinan Davis, Jakub Piotrowski)  
+• Favorito de las casas: Genoa @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.0: total +9.5 45% · Genoa +5.5 42% · Udinese +4.5 37%  
+Tarjetas 1.6 - 2.2: total +3.5 51% · Genoa +1.5 46% · Udinese +2.5 38%  
+Faltas 10.3 - 12.3: total +22.5 49% · Genoa +11.5 34% · Udinese +11.5 56%  
+Tiros a puerta 4.3 - 3.5: total +9.5 27% · Genoa +5.5 27% · Udinese +4.5 29%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese → prob. 28%, cuota justa 3.57 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese + Menos de 2.5 tarjetas de Udinese + Menos de 2.5 goles → prob. 11%, cuota justa 9.10  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Genoa + Menos de 2.5 goles): cuota Unibet aprox. 2.02 (producto de piernas) · prob. 45% · ventaja -8%  
+
+## Genoa vs Udinese — 20/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Más de 4.5 córners de Genoa** @ **1.71** (Unibet) · prob 55% vs casas 54% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.29 - 1.17)  
+1 46% · X 28% · 2 26%  
+1X 74% · X2 54% · 12 72%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 51%  
+Marcadores: 1-1 14% · 1-0 10% · 0-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Genoa ❌✅❌➖❌ | Udinese ❌➖✅❌❌  
+• H2H: 36 desde 2007: 13V-12E-11D · 2.7 goles/partido · +2.5 en 42%  
+• Bajas: Genoa: 3 fuera, 1 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Udinese: 8 fuera, 1 duda (Hassane Kamara, Keinan Davis, Jakub Piotrowski)  
+• Favorito de las casas: Genoa @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.0: total +9.5 45% · Genoa +5.5 42% · Udinese +4.5 37%  
+Tarjetas 1.6 - 2.2: total +3.5 51% · Genoa +1.5 46% · Udinese +2.5 38%  
+Faltas 10.3 - 12.3: total +22.5 49% · Genoa +11.5 34% · Udinese +11.5 56%  
+Tiros a puerta 4.3 - 3.5: total +9.5 27% · Genoa +5.5 27% · Udinese +4.5 29%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese → prob. 28%, cuota justa 3.57 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese + Menos de 2.5 tarjetas de Udinese + Menos de 2.5 goles → prob. 11%, cuota justa 9.10  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Genoa + Menos de 2.5 goles): cuota Unibet aprox. 2.02 (producto de piernas) · prob. 45% · ventaja -8%  
+
+## Genoa vs Udinese — 20/12 · 18:00
+
+👀 candidata · 🇮🇹 Serie A · **Menos de 8.5 córners de Genoa** @ **1.09** (Unibet) · prob 86% vs casas 85% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.29 - 1.17)  
+1 46% · X 28% · 2 26%  
+1X 74% · X2 54% · 12 72%  
++1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 51%  
+Marcadores: 1-1 14% · 1-0 10% · 0-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Genoa ❌✅❌➖❌ | Udinese ❌➖✅❌❌  
+• H2H: 36 desde 2007: 13V-12E-11D · 2.7 goles/partido · +2.5 en 42%  
+• Bajas: Genoa: 3 fuera, 1 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Udinese: 8 fuera, 1 duda (Hassane Kamara, Keinan Davis, Jakub Piotrowski)  
+• Favorito de las casas: Genoa @ 2.30  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.0: total +9.5 45% · Genoa +5.5 42% · Udinese +4.5 37%  
+Tarjetas 1.6 - 2.2: total +3.5 51% · Genoa +1.5 46% · Udinese +2.5 38%  
+Faltas 10.3 - 12.3: total +22.5 49% · Genoa +11.5 34% · Udinese +11.5 56%  
+Tiros a puerta 4.3 - 3.5: total +9.5 27% · Genoa +5.5 27% · Udinese +4.5 29%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese → prob. 28%, cuota justa 3.57 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese + Menos de 2.5 tarjetas de Udinese + Menos de 2.5 goles → prob. 11%, cuota justa 9.10  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Genoa + Menos de 2.5 goles): cuota Unibet aprox. 2.02 (producto de piernas) · prob. 45% · ventaja -8%  
 
 ## St. Gilloise vs Club Brugge — 20/12 · 18:30
 

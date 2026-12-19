@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 19/12/2026 17:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Tennessee Volunteers vs Iowa Hawkeyes — 19/12 · 18:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 36.5 puntos** @ **1.83** (DraftKings) · prob 52% vs casas 52% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **48.1** puntos · línea 36.5  
-Más 52% · Menos 48%  
-🔎 **Claves**  
-• Forma: Tennessee Volunteers ❌✅✅✅❌ | Iowa Hawkeyes ✅❌✅❌✅  
-• H2H: 1 desde 2024: 1-0  
-• Bajas: Tennessee Volunteers: sin bajas; Iowa Hawkeyes: sin bajas  
-
-## Tennessee Volunteers vs Iowa Hawkeyes — 19/12 · 18:00
-
-👀 candidata · 🏈 NCAA Football · **Tennessee Volunteers -4** @ **1.89** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Tennessee Volunteers cubre -4 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Tennessee Volunteers ❌✅✅✅❌ | Iowa Hawkeyes ✅❌✅❌✅  
-• H2H: 1 desde 2024: 1-0  
-• Bajas: Tennessee Volunteers: sin bajas; Iowa Hawkeyes: sin bajas  
-
-## Tennessee Volunteers vs Iowa Hawkeyes — 19/12 · 18:00
-
-👀 candidata · 🏈 NCAA Football · **Gana Tennessee Volunteers** @ **1.50** (DraftKings) · prob 64% vs casas 64% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Tennessee Volunteers 52% · Gana Iowa Hawkeyes 48%  
-Casas: Tennessee Volunteers 64% · Iowa Hawkeyes 36%  
-Hándicap TENN -4 · Total puntos 36.5  
-🔎 **Claves**  
-• Forma: Tennessee Volunteers ❌✅✅✅❌ | Iowa Hawkeyes ✅❌✅❌✅  
-• H2H: 1 desde 2024: 1-0  
-• Bajas: Tennessee Volunteers: sin bajas; Iowa Hawkeyes: sin bajas  
-• Favorito de las casas: Tennessee Volunteers @ 1.50  
+Actualizado 19/12/2026 18:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Texas Longhorns vs Boise State Broncos — 19/12 · 21:30
 
