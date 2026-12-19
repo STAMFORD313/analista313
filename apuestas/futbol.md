@@ -1,552 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 12:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Karlsruhe vs Dresden — 19/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Karlsruhe +0 (hándicap asiático)** @ **1.98** (mejor del mercado) · prob 49% vs casas 48% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.03 - 1.40)  
-1 37% · X 28% · 2 35%  
-1X 65% · X2 63% · 12 72%  
-+1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 66%  
-Marcadores: 1-1 10% · 2-1 9% · 2-0 7% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Karlsruhe ❌➖❌❌❌ | Dresden ✅➖✅➖✅  
-• H2H: 14 desde 2005: 4V-5E-5D · 4.1 goles/partido · +2.5 en 79%  
-• Bajas: Karlsruhe: 0 fuera, 1 duda; Dresden: 0 fuera, 3 duda  
-• Favorito de las casas: Dresden @ 2.45  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 5.0: total +10.5 48% · Karlsruhe +5.5 45% · Dresden +5.5 39%  
-Tarjetas 1.9 - 2.0: total +4.5 34% · Karlsruhe +2.5 28% · Dresden +2.5 32%  
-Faltas 11.2 - 9.5: total +22.5 34% · Karlsruhe +11.5 45% · Dresden +11.5 25%  
-Tiros a puerta 5.2 - 4.6: total +10.5 40% · Karlsruhe +5.5 41% · Dresden +4.5 48%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Dresden + Menos de 2.5 tarjetas de Karlsruhe + Más de 2.5 goles → prob. 37%, cuota justa 2.73 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Dresden + Menos de 2.5 tarjetas de Karlsruhe + Más de 2.5 goles + Menos de 5.5 córners de Dresden + Menos de 10.5 tiros a puerta → prob. 11%, cuota justa 9.00  
-🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Dresden): cuota Unibet aprox. 2.39 (producto de piernas) · prob. 41% · ventaja -2%  
-
-## Karlsruhe vs Dresden — 19/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 8.5 córners** @ **1.36** (Unibet) · prob 69% vs casas 67% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.03 - 1.40)  
-1 37% · X 28% · 2 35%  
-1X 65% · X2 63% · 12 72%  
-+1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 66%  
-Marcadores: 1-1 10% · 2-1 9% · 2-0 7% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Karlsruhe ❌➖❌❌❌ | Dresden ✅➖✅➖✅  
-• H2H: 14 desde 2005: 4V-5E-5D · 4.1 goles/partido · +2.5 en 79%  
-• Bajas: Karlsruhe: 0 fuera, 1 duda; Dresden: 0 fuera, 3 duda  
-• Favorito de las casas: Dresden @ 2.45  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 5.0: total +10.5 48% · Karlsruhe +5.5 45% · Dresden +5.5 39%  
-Tarjetas 1.9 - 2.0: total +4.5 34% · Karlsruhe +2.5 28% · Dresden +2.5 32%  
-Faltas 11.2 - 9.5: total +22.5 34% · Karlsruhe +11.5 45% · Dresden +11.5 25%  
-Tiros a puerta 5.2 - 4.6: total +10.5 40% · Karlsruhe +5.5 41% · Dresden +4.5 48%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Dresden + Menos de 2.5 tarjetas de Karlsruhe + Más de 2.5 goles → prob. 37%, cuota justa 2.73 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Dresden + Menos de 2.5 tarjetas de Karlsruhe + Más de 2.5 goles + Menos de 5.5 córners de Dresden + Menos de 10.5 tiros a puerta → prob. 11%, cuota justa 9.00  
-🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Dresden): cuota Unibet aprox. 2.39 (producto de piernas) · prob. 41% · ventaja -2%  
-
-## Karlsruhe vs Dresden — 19/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 12.5 córners** @ **1.29** (Unibet) · prob 72% vs casas 71% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.03 - 1.40)  
-1 37% · X 28% · 2 35%  
-1X 65% · X2 63% · 12 72%  
-+1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 66%  
-Marcadores: 1-1 10% · 2-1 9% · 2-0 7% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Karlsruhe ❌➖❌❌❌ | Dresden ✅➖✅➖✅  
-• H2H: 14 desde 2005: 4V-5E-5D · 4.1 goles/partido · +2.5 en 79%  
-• Bajas: Karlsruhe: 0 fuera, 1 duda; Dresden: 0 fuera, 3 duda  
-• Favorito de las casas: Dresden @ 2.45  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 5.0: total +10.5 48% · Karlsruhe +5.5 45% · Dresden +5.5 39%  
-Tarjetas 1.9 - 2.0: total +4.5 34% · Karlsruhe +2.5 28% · Dresden +2.5 32%  
-Faltas 11.2 - 9.5: total +22.5 34% · Karlsruhe +11.5 45% · Dresden +11.5 25%  
-Tiros a puerta 5.2 - 4.6: total +10.5 40% · Karlsruhe +5.5 41% · Dresden +4.5 48%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Dresden + Menos de 2.5 tarjetas de Karlsruhe + Más de 2.5 goles → prob. 37%, cuota justa 2.73 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Dresden + Menos de 2.5 tarjetas de Karlsruhe + Más de 2.5 goles + Menos de 5.5 córners de Dresden + Menos de 10.5 tiros a puerta → prob. 11%, cuota justa 9.00  
-🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Dresden): cuota Unibet aprox. 2.39 (producto de piernas) · prob. 41% · ventaja -2%  
-
-## Karlsruhe vs Dresden — 19/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 4.5 córners de Karlsruhe** @ **1.64** (Unibet) · prob 57% vs casas 56% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.03 - 1.40)  
-1 37% · X 28% · 2 35%  
-1X 65% · X2 63% · 12 72%  
-+1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 66%  
-Marcadores: 1-1 10% · 2-1 9% · 2-0 7% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Karlsruhe ❌➖❌❌❌ | Dresden ✅➖✅➖✅  
-• H2H: 14 desde 2005: 4V-5E-5D · 4.1 goles/partido · +2.5 en 79%  
-• Bajas: Karlsruhe: 0 fuera, 1 duda; Dresden: 0 fuera, 3 duda  
-• Favorito de las casas: Dresden @ 2.45  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 5.0: total +10.5 48% · Karlsruhe +5.5 45% · Dresden +5.5 39%  
-Tarjetas 1.9 - 2.0: total +4.5 34% · Karlsruhe +2.5 28% · Dresden +2.5 32%  
-Faltas 11.2 - 9.5: total +22.5 34% · Karlsruhe +11.5 45% · Dresden +11.5 25%  
-Tiros a puerta 5.2 - 4.6: total +10.5 40% · Karlsruhe +5.5 41% · Dresden +4.5 48%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Dresden + Menos de 2.5 tarjetas de Karlsruhe + Más de 2.5 goles → prob. 37%, cuota justa 2.73 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Dresden + Menos de 2.5 tarjetas de Karlsruhe + Más de 2.5 goles + Menos de 5.5 córners de Dresden + Menos de 10.5 tiros a puerta → prob. 11%, cuota justa 9.00  
-🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Dresden): cuota Unibet aprox. 2.39 (producto de piernas) · prob. 41% · ventaja -2%  
-
-## Karlsruhe vs Dresden — 19/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 6.5 córners de Karlsruhe** @ **1.35** (Unibet) · prob 68% vs casas 68% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.03 - 1.40)  
-1 37% · X 28% · 2 35%  
-1X 65% · X2 63% · 12 72%  
-+1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 66%  
-Marcadores: 1-1 10% · 2-1 9% · 2-0 7% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Karlsruhe ❌➖❌❌❌ | Dresden ✅➖✅➖✅  
-• H2H: 14 desde 2005: 4V-5E-5D · 4.1 goles/partido · +2.5 en 79%  
-• Bajas: Karlsruhe: 0 fuera, 1 duda; Dresden: 0 fuera, 3 duda  
-• Favorito de las casas: Dresden @ 2.45  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 5.0: total +10.5 48% · Karlsruhe +5.5 45% · Dresden +5.5 39%  
-Tarjetas 1.9 - 2.0: total +4.5 34% · Karlsruhe +2.5 28% · Dresden +2.5 32%  
-Faltas 11.2 - 9.5: total +22.5 34% · Karlsruhe +11.5 45% · Dresden +11.5 25%  
-Tiros a puerta 5.2 - 4.6: total +10.5 40% · Karlsruhe +5.5 41% · Dresden +4.5 48%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Dresden + Menos de 2.5 tarjetas de Karlsruhe + Más de 2.5 goles → prob. 37%, cuota justa 2.73 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Dresden + Menos de 2.5 tarjetas de Karlsruhe + Más de 2.5 goles + Menos de 5.5 córners de Dresden + Menos de 10.5 tiros a puerta → prob. 11%, cuota justa 9.00  
-🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Dresden): cuota Unibet aprox. 2.39 (producto de piernas) · prob. 41% · ventaja -2%  
-
-## Karlsruhe vs Dresden — 19/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 4.5 córners de Dresden** @ **1.68** (Unibet) · prob 54% vs casas 54% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.03 - 1.40)  
-1 37% · X 28% · 2 35%  
-1X 65% · X2 63% · 12 72%  
-+1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 66%  
-Marcadores: 1-1 10% · 2-1 9% · 2-0 7% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Karlsruhe ❌➖❌❌❌ | Dresden ✅➖✅➖✅  
-• H2H: 14 desde 2005: 4V-5E-5D · 4.1 goles/partido · +2.5 en 79%  
-• Bajas: Karlsruhe: 0 fuera, 1 duda; Dresden: 0 fuera, 3 duda  
-• Favorito de las casas: Dresden @ 2.45  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 5.0: total +10.5 48% · Karlsruhe +5.5 45% · Dresden +5.5 39%  
-Tarjetas 1.9 - 2.0: total +4.5 34% · Karlsruhe +2.5 28% · Dresden +2.5 32%  
-Faltas 11.2 - 9.5: total +22.5 34% · Karlsruhe +11.5 45% · Dresden +11.5 25%  
-Tiros a puerta 5.2 - 4.6: total +10.5 40% · Karlsruhe +5.5 41% · Dresden +4.5 48%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Dresden + Menos de 2.5 tarjetas de Karlsruhe + Más de 2.5 goles → prob. 37%, cuota justa 2.73 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Dresden + Menos de 2.5 tarjetas de Karlsruhe + Más de 2.5 goles + Menos de 5.5 córners de Dresden + Menos de 10.5 tiros a puerta → prob. 11%, cuota justa 9.00  
-🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Dresden): cuota Unibet aprox. 2.39 (producto de piernas) · prob. 41% · ventaja -2%  
-
-## Karlsruhe vs Dresden — 19/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 6.5 córners de Dresden** @ **1.32** (Unibet) · prob 71% vs casas 69% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.03 - 1.40)  
-1 37% · X 28% · 2 35%  
-1X 65% · X2 63% · 12 72%  
-+1.5 86% · +2.5 67% · +3.5 45% · Ambos marcan 66%  
-Marcadores: 1-1 10% · 2-1 9% · 2-0 7% · 2-2 7%  
-🔎 **Claves**  
-• Forma: Karlsruhe ❌➖❌❌❌ | Dresden ✅➖✅➖✅  
-• H2H: 14 desde 2005: 4V-5E-5D · 4.1 goles/partido · +2.5 en 79%  
-• Bajas: Karlsruhe: 0 fuera, 1 duda; Dresden: 0 fuera, 3 duda  
-• Favorito de las casas: Dresden @ 2.45  
-📐 **Estadísticas esperadas**  
-Córners 5.5 - 5.0: total +10.5 48% · Karlsruhe +5.5 45% · Dresden +5.5 39%  
-Tarjetas 1.9 - 2.0: total +4.5 34% · Karlsruhe +2.5 28% · Dresden +2.5 32%  
-Faltas 11.2 - 9.5: total +22.5 34% · Karlsruhe +11.5 45% · Dresden +11.5 25%  
-Tiros a puerta 5.2 - 4.6: total +10.5 40% · Karlsruhe +5.5 41% · Dresden +4.5 48%  
-🧩 Crear apuesta: Menos de 11.5 faltas de Dresden + Menos de 2.5 tarjetas de Karlsruhe + Más de 2.5 goles → prob. 37%, cuota justa 2.73 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 11.5 faltas de Dresden + Menos de 2.5 tarjetas de Karlsruhe + Más de 2.5 goles + Menos de 5.5 córners de Dresden + Menos de 10.5 tiros a puerta → prob. 11%, cuota justa 9.00  
-🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Dresden): cuota Unibet aprox. 2.39 (producto de piernas) · prob. 41% · ventaja -2%  
-
-## St Pauli vs Hertha — 19/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Hertha -0.25 (hándicap asiático)** @ **2.08** (mejor del mercado) · prob 46% vs casas 46% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.60 - 1.51)  
-1 30% · X 28% · 2 42%  
-1X 58% · X2 70% · 12 72%  
-+1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: St Pauli ❌✅❌✅➖ | Hertha ✅✅✅➖➖  
-• H2H: 4 desde 2012: 2V-0E-2D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: St Pauli: 1 fuera, 0 duda (Arkadiusz Pyrka); Hertha: 1 fuera, 0 duda (Linus Gechter)  
-• Favorito de las casas: Hertha @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 5.0: total +10.5 52% · St Pauli +5.5 50% · Hertha +5.5 38%  
-Tarjetas 2.1 - 2.5: total +4.5 48% · St Pauli +2.5 36% · Hertha +2.5 45%  
-Faltas 11.6 - 11.2: total +22.5 50% · St Pauli +11.5 48% · Hertha +11.5 45%  
-Tiros a puerta 5.5 - 5.2: total +10.5 50% · St Pauli +5.5 47% · Hertha +4.5 57%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de St Pauli + Menos de 5.5 córners de Hertha + Más de 2.5 goles → prob. 24%, cuota justa 4.17 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de St Pauli + Menos de 5.5 córners de Hertha + Más de 2.5 goles + Más de 4.5 tiros a puerta de Hertha + Menos de 11.5 faltas de Hertha → prob. 9%, cuota justa 11.71  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Hertha + Más de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 37% · ventaja -12%  
-
-## St Pauli vs Hertha — 19/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 6.5 córners de St Pauli** @ **3.10** (Unibet) · prob 33% vs casas 30% · ventaja +3%
-
-- ❌ Valor: ventaja +3% (mín. 8% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.60 - 1.51)  
-1 30% · X 28% · 2 42%  
-1X 58% · X2 70% · 12 72%  
-+1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: St Pauli ❌✅❌✅➖ | Hertha ✅✅✅➖➖  
-• H2H: 4 desde 2012: 2V-0E-2D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: St Pauli: 1 fuera, 0 duda (Arkadiusz Pyrka); Hertha: 1 fuera, 0 duda (Linus Gechter)  
-• Favorito de las casas: Hertha @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 5.0: total +10.5 52% · St Pauli +5.5 50% · Hertha +5.5 38%  
-Tarjetas 2.1 - 2.5: total +4.5 48% · St Pauli +2.5 36% · Hertha +2.5 45%  
-Faltas 11.6 - 11.2: total +22.5 50% · St Pauli +11.5 48% · Hertha +11.5 45%  
-Tiros a puerta 5.5 - 5.2: total +10.5 50% · St Pauli +5.5 47% · Hertha +4.5 57%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de St Pauli + Menos de 5.5 córners de Hertha + Más de 2.5 goles → prob. 24%, cuota justa 4.17 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de St Pauli + Menos de 5.5 córners de Hertha + Más de 2.5 goles + Más de 4.5 tiros a puerta de Hertha + Menos de 11.5 faltas de Hertha → prob. 9%, cuota justa 11.71  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Hertha + Más de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 37% · ventaja -12%  
-
-## St Pauli vs Hertha — 19/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 6.5 córners de St Pauli** @ **1.30** (Unibet) · prob 67% vs casas 70% · ventaja -13%
-
-- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.60 - 1.51)  
-1 30% · X 28% · 2 42%  
-1X 58% · X2 70% · 12 72%  
-+1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: St Pauli ❌✅❌✅➖ | Hertha ✅✅✅➖➖  
-• H2H: 4 desde 2012: 2V-0E-2D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: St Pauli: 1 fuera, 0 duda (Arkadiusz Pyrka); Hertha: 1 fuera, 0 duda (Linus Gechter)  
-• Favorito de las casas: Hertha @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 5.0: total +10.5 52% · St Pauli +5.5 50% · Hertha +5.5 38%  
-Tarjetas 2.1 - 2.5: total +4.5 48% · St Pauli +2.5 36% · Hertha +2.5 45%  
-Faltas 11.6 - 11.2: total +22.5 50% · St Pauli +11.5 48% · Hertha +11.5 45%  
-Tiros a puerta 5.5 - 5.2: total +10.5 50% · St Pauli +5.5 47% · Hertha +4.5 57%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de St Pauli + Menos de 5.5 córners de Hertha + Más de 2.5 goles → prob. 24%, cuota justa 4.17 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de St Pauli + Menos de 5.5 córners de Hertha + Más de 2.5 goles + Más de 4.5 tiros a puerta de Hertha + Menos de 11.5 faltas de Hertha → prob. 9%, cuota justa 11.71  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Hertha + Más de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 37% · ventaja -12%  
-
-## St Pauli vs Hertha — 19/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 11.5 córners** @ **2.65** (Unibet) · prob 38% vs casas 35% · ventaja -0%
-
-- ❌ Valor: ventaja -0% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.60 - 1.51)  
-1 30% · X 28% · 2 42%  
-1X 58% · X2 70% · 12 72%  
-+1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: St Pauli ❌✅❌✅➖ | Hertha ✅✅✅➖➖  
-• H2H: 4 desde 2012: 2V-0E-2D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: St Pauli: 1 fuera, 0 duda (Arkadiusz Pyrka); Hertha: 1 fuera, 0 duda (Linus Gechter)  
-• Favorito de las casas: Hertha @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 5.0: total +10.5 52% · St Pauli +5.5 50% · Hertha +5.5 38%  
-Tarjetas 2.1 - 2.5: total +4.5 48% · St Pauli +2.5 36% · Hertha +2.5 45%  
-Faltas 11.6 - 11.2: total +22.5 50% · St Pauli +11.5 48% · Hertha +11.5 45%  
-Tiros a puerta 5.5 - 5.2: total +10.5 50% · St Pauli +5.5 47% · Hertha +4.5 57%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de St Pauli + Menos de 5.5 córners de Hertha + Más de 2.5 goles → prob. 24%, cuota justa 4.17 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de St Pauli + Menos de 5.5 córners de Hertha + Más de 2.5 goles + Más de 4.5 tiros a puerta de Hertha + Menos de 11.5 faltas de Hertha → prob. 9%, cuota justa 11.71  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Hertha + Más de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 37% · ventaja -12%  
-
-## St Pauli vs Hertha — 19/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 11.5 córners** @ **1.40** (Unibet) · prob 62% vs casas 65% · ventaja -13%
-
-- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.60 - 1.51)  
-1 30% · X 28% · 2 42%  
-1X 58% · X2 70% · 12 72%  
-+1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: St Pauli ❌✅❌✅➖ | Hertha ✅✅✅➖➖  
-• H2H: 4 desde 2012: 2V-0E-2D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: St Pauli: 1 fuera, 0 duda (Arkadiusz Pyrka); Hertha: 1 fuera, 0 duda (Linus Gechter)  
-• Favorito de las casas: Hertha @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 5.0: total +10.5 52% · St Pauli +5.5 50% · Hertha +5.5 38%  
-Tarjetas 2.1 - 2.5: total +4.5 48% · St Pauli +2.5 36% · Hertha +2.5 45%  
-Faltas 11.6 - 11.2: total +22.5 50% · St Pauli +11.5 48% · Hertha +11.5 45%  
-Tiros a puerta 5.5 - 5.2: total +10.5 50% · St Pauli +5.5 47% · Hertha +4.5 57%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de St Pauli + Menos de 5.5 córners de Hertha + Más de 2.5 goles → prob. 24%, cuota justa 4.17 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de St Pauli + Menos de 5.5 córners de Hertha + Más de 2.5 goles + Más de 4.5 tiros a puerta de Hertha + Menos de 11.5 faltas de Hertha → prob. 9%, cuota justa 11.71  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Hertha + Más de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 37% · ventaja -12%  
-
-## St Pauli vs Hertha — 19/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 3.5 córners de Hertha** @ **1.38** (Unibet) · prob 67% vs casas 66% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.60 - 1.51)  
-1 30% · X 28% · 2 42%  
-1X 58% · X2 70% · 12 72%  
-+1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: St Pauli ❌✅❌✅➖ | Hertha ✅✅✅➖➖  
-• H2H: 4 desde 2012: 2V-0E-2D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: St Pauli: 1 fuera, 0 duda (Arkadiusz Pyrka); Hertha: 1 fuera, 0 duda (Linus Gechter)  
-• Favorito de las casas: Hertha @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 5.0: total +10.5 52% · St Pauli +5.5 50% · Hertha +5.5 38%  
-Tarjetas 2.1 - 2.5: total +4.5 48% · St Pauli +2.5 36% · Hertha +2.5 45%  
-Faltas 11.6 - 11.2: total +22.5 50% · St Pauli +11.5 48% · Hertha +11.5 45%  
-Tiros a puerta 5.5 - 5.2: total +10.5 50% · St Pauli +5.5 47% · Hertha +4.5 57%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de St Pauli + Menos de 5.5 córners de Hertha + Más de 2.5 goles → prob. 24%, cuota justa 4.17 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de St Pauli + Menos de 5.5 córners de Hertha + Más de 2.5 goles + Más de 4.5 tiros a puerta de Hertha + Menos de 11.5 faltas de Hertha → prob. 9%, cuota justa 11.71  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Hertha + Más de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 37% · ventaja -12%  
-
-## St Pauli vs Hertha — 19/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 5.5 córners de Hertha** @ **1.52** (Unibet) · prob 61% vs casas 60% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.60 - 1.51)  
-1 30% · X 28% · 2 42%  
-1X 58% · X2 70% · 12 72%  
-+1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 63%  
-Marcadores: 1-1 11% · 2-1 9% · 1-2 8% · 1-0 7%  
-🔎 **Claves**  
-• Forma: St Pauli ❌✅❌✅➖ | Hertha ✅✅✅➖➖  
-• H2H: 4 desde 2012: 2V-0E-2D · 2.8 goles/partido · +2.5 en 50%  
-• Bajas: St Pauli: 1 fuera, 0 duda (Arkadiusz Pyrka); Hertha: 1 fuera, 0 duda (Linus Gechter)  
-• Favorito de las casas: Hertha @ 2.35  
-📐 **Estadísticas esperadas**  
-Córners 5.9 - 5.0: total +10.5 52% · St Pauli +5.5 50% · Hertha +5.5 38%  
-Tarjetas 2.1 - 2.5: total +4.5 48% · St Pauli +2.5 36% · Hertha +2.5 45%  
-Faltas 11.6 - 11.2: total +22.5 50% · St Pauli +11.5 48% · Hertha +11.5 45%  
-Tiros a puerta 5.5 - 5.2: total +10.5 50% · St Pauli +5.5 47% · Hertha +4.5 57%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de St Pauli + Menos de 5.5 córners de Hertha + Más de 2.5 goles → prob. 24%, cuota justa 4.17 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de St Pauli + Menos de 5.5 córners de Hertha + Más de 2.5 goles + Más de 4.5 tiros a puerta de Hertha + Menos de 11.5 faltas de Hertha → prob. 9%, cuota justa 11.71  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Hertha + Más de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 37% · ventaja -12%  
-
-## Wolfsburg vs Bielefeld — 19/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Gana Wolfsburg** @ **1.85** (Bwin) · prob 52% vs casas 52% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.04 - 1.14)  
-1 59% · X 24% · 2 17%  
-1X 83% · X2 41% · 12 76%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 60%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Wolfsburg ❌✅➖❌✅ | Bielefeld ✅❌➖➖➖  
-• H2H: 12 desde 2005: 7V-3E-2D · 2.8 goles/partido · +2.5 en 67%  
-• Bajas: Wolfsburg: 2 fuera, 2 duda (Aster Vranckx, Kamil Grabara); Bielefeld: sin bajas  
-• Favorito de las casas: Wolfsburg @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 4.6: total +10.5 55% · Wolfsburg +5.5 58% · Bielefeld +5.5 32%  
-Tarjetas 2.1 - 2.2: total +4.5 42% · Wolfsburg +2.5 34% · Bielefeld +2.5 37%  
-Faltas 12.9 - 10.9: total +22.5 58% · Wolfsburg +11.5 63% · Bielefeld +11.5 41%  
-Tiros a puerta 6.2 - 3.7: total +10.5 40% · Wolfsburg +5.5 56% · Bielefeld +4.5 32%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Bielefeld + Menos de 5.5 córners de Bielefeld + Menos de 2.5 tarjetas de Wolfsburg → prob. 33%, cuota justa 3.05 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Bielefeld + Menos de 5.5 córners de Bielefeld + Menos de 2.5 tarjetas de Wolfsburg + Más de 11.5 faltas de Wolfsburg + Más de 2.5 goles → prob. 11%, cuota justa 9.30  
-🎯 Simulada (con cuota: Menos de 5.5 córners de Bielefeld + Más de 2.5 goles): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 42% · ventaja +5% → 1 u en la banca de simulación  
-
-## Wolfsburg vs Bielefeld — 19/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 3.5 córners de Bielefeld** @ **1.40** (Unibet) · prob 64% vs casas 65% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.04 - 1.14)  
-1 59% · X 24% · 2 17%  
-1X 83% · X2 41% · 12 76%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 60%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Wolfsburg ❌✅➖❌✅ | Bielefeld ✅❌➖➖➖  
-• H2H: 12 desde 2005: 7V-3E-2D · 2.8 goles/partido · +2.5 en 67%  
-• Bajas: Wolfsburg: 2 fuera, 2 duda (Aster Vranckx, Kamil Grabara); Bielefeld: sin bajas  
-• Favorito de las casas: Wolfsburg @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 4.6: total +10.5 55% · Wolfsburg +5.5 58% · Bielefeld +5.5 32%  
-Tarjetas 2.1 - 2.2: total +4.5 42% · Wolfsburg +2.5 34% · Bielefeld +2.5 37%  
-Faltas 12.9 - 10.9: total +22.5 58% · Wolfsburg +11.5 63% · Bielefeld +11.5 41%  
-Tiros a puerta 6.2 - 3.7: total +10.5 40% · Wolfsburg +5.5 56% · Bielefeld +4.5 32%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Bielefeld + Menos de 5.5 córners de Bielefeld + Menos de 2.5 tarjetas de Wolfsburg → prob. 33%, cuota justa 3.05 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Bielefeld + Menos de 5.5 córners de Bielefeld + Menos de 2.5 tarjetas de Wolfsburg + Más de 11.5 faltas de Wolfsburg + Más de 2.5 goles → prob. 11%, cuota justa 9.30  
-🎯 Simulada (con cuota: Menos de 5.5 córners de Bielefeld + Más de 2.5 goles): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 42% · ventaja +5% → 1 u en la banca de simulación  
-
-## Wolfsburg vs Bielefeld — 19/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 5.5 córners de Bielefeld** @ **1.50** (Unibet) · prob 64% vs casas 61% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.04 - 1.14)  
-1 59% · X 24% · 2 17%  
-1X 83% · X2 41% · 12 76%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 60%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Wolfsburg ❌✅➖❌✅ | Bielefeld ✅❌➖➖➖  
-• H2H: 12 desde 2005: 7V-3E-2D · 2.8 goles/partido · +2.5 en 67%  
-• Bajas: Wolfsburg: 2 fuera, 2 duda (Aster Vranckx, Kamil Grabara); Bielefeld: sin bajas  
-• Favorito de las casas: Wolfsburg @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 4.6: total +10.5 55% · Wolfsburg +5.5 58% · Bielefeld +5.5 32%  
-Tarjetas 2.1 - 2.2: total +4.5 42% · Wolfsburg +2.5 34% · Bielefeld +2.5 37%  
-Faltas 12.9 - 10.9: total +22.5 58% · Wolfsburg +11.5 63% · Bielefeld +11.5 41%  
-Tiros a puerta 6.2 - 3.7: total +10.5 40% · Wolfsburg +5.5 56% · Bielefeld +4.5 32%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Bielefeld + Menos de 5.5 córners de Bielefeld + Menos de 2.5 tarjetas de Wolfsburg → prob. 33%, cuota justa 3.05 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Bielefeld + Menos de 5.5 córners de Bielefeld + Menos de 2.5 tarjetas de Wolfsburg + Más de 11.5 faltas de Wolfsburg + Más de 2.5 goles → prob. 11%, cuota justa 9.30  
-🎯 Simulada (con cuota: Menos de 5.5 córners de Bielefeld + Más de 2.5 goles): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 42% · ventaja +5% → 1 u en la banca de simulación  
-
-## Wolfsburg vs Bielefeld — 19/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 9.5 córners** @ **1.50** (Unibet) · prob 64% vs casas 61% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.04 - 1.14)  
-1 59% · X 24% · 2 17%  
-1X 83% · X2 41% · 12 76%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 60%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Wolfsburg ❌✅➖❌✅ | Bielefeld ✅❌➖➖➖  
-• H2H: 12 desde 2005: 7V-3E-2D · 2.8 goles/partido · +2.5 en 67%  
-• Bajas: Wolfsburg: 2 fuera, 2 duda (Aster Vranckx, Kamil Grabara); Bielefeld: sin bajas  
-• Favorito de las casas: Wolfsburg @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 4.6: total +10.5 55% · Wolfsburg +5.5 58% · Bielefeld +5.5 32%  
-Tarjetas 2.1 - 2.2: total +4.5 42% · Wolfsburg +2.5 34% · Bielefeld +2.5 37%  
-Faltas 12.9 - 10.9: total +22.5 58% · Wolfsburg +11.5 63% · Bielefeld +11.5 41%  
-Tiros a puerta 6.2 - 3.7: total +10.5 40% · Wolfsburg +5.5 56% · Bielefeld +4.5 32%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Bielefeld + Menos de 5.5 córners de Bielefeld + Menos de 2.5 tarjetas de Wolfsburg → prob. 33%, cuota justa 3.05 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Bielefeld + Menos de 5.5 córners de Bielefeld + Menos de 2.5 tarjetas de Wolfsburg + Más de 11.5 faltas de Wolfsburg + Más de 2.5 goles → prob. 11%, cuota justa 9.30  
-🎯 Simulada (con cuota: Menos de 5.5 córners de Bielefeld + Más de 2.5 goles): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 42% · ventaja +5% → 1 u en la banca de simulación  
-
-## Wolfsburg vs Bielefeld — 19/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 12.5 córners** @ **1.37** (Unibet) · prob 67% vs casas 67% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.04 - 1.14)  
-1 59% · X 24% · 2 17%  
-1X 83% · X2 41% · 12 76%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 60%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Wolfsburg ❌✅➖❌✅ | Bielefeld ✅❌➖➖➖  
-• H2H: 12 desde 2005: 7V-3E-2D · 2.8 goles/partido · +2.5 en 67%  
-• Bajas: Wolfsburg: 2 fuera, 2 duda (Aster Vranckx, Kamil Grabara); Bielefeld: sin bajas  
-• Favorito de las casas: Wolfsburg @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 4.6: total +10.5 55% · Wolfsburg +5.5 58% · Bielefeld +5.5 32%  
-Tarjetas 2.1 - 2.2: total +4.5 42% · Wolfsburg +2.5 34% · Bielefeld +2.5 37%  
-Faltas 12.9 - 10.9: total +22.5 58% · Wolfsburg +11.5 63% · Bielefeld +11.5 41%  
-Tiros a puerta 6.2 - 3.7: total +10.5 40% · Wolfsburg +5.5 56% · Bielefeld +4.5 32%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Bielefeld + Menos de 5.5 córners de Bielefeld + Menos de 2.5 tarjetas de Wolfsburg → prob. 33%, cuota justa 3.05 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Bielefeld + Menos de 5.5 córners de Bielefeld + Menos de 2.5 tarjetas de Wolfsburg + Más de 11.5 faltas de Wolfsburg + Más de 2.5 goles → prob. 11%, cuota justa 9.30  
-🎯 Simulada (con cuota: Menos de 5.5 córners de Bielefeld + Más de 2.5 goles): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 42% · ventaja +5% → 1 u en la banca de simulación  
-
-## Wolfsburg vs Bielefeld — 19/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Más de 6.5 córners de Wolfsburg** @ **2.35** (Unibet) · prob 42% vs casas 39% · ventaja -0%
-
-- ❌ Valor: ventaja -0% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.04 - 1.14)  
-1 59% · X 24% · 2 17%  
-1X 83% · X2 41% · 12 76%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 60%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Wolfsburg ❌✅➖❌✅ | Bielefeld ✅❌➖➖➖  
-• H2H: 12 desde 2005: 7V-3E-2D · 2.8 goles/partido · +2.5 en 67%  
-• Bajas: Wolfsburg: 2 fuera, 2 duda (Aster Vranckx, Kamil Grabara); Bielefeld: sin bajas  
-• Favorito de las casas: Wolfsburg @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 4.6: total +10.5 55% · Wolfsburg +5.5 58% · Bielefeld +5.5 32%  
-Tarjetas 2.1 - 2.2: total +4.5 42% · Wolfsburg +2.5 34% · Bielefeld +2.5 37%  
-Faltas 12.9 - 10.9: total +22.5 58% · Wolfsburg +11.5 63% · Bielefeld +11.5 41%  
-Tiros a puerta 6.2 - 3.7: total +10.5 40% · Wolfsburg +5.5 56% · Bielefeld +4.5 32%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Bielefeld + Menos de 5.5 córners de Bielefeld + Menos de 2.5 tarjetas de Wolfsburg → prob. 33%, cuota justa 3.05 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Bielefeld + Menos de 5.5 córners de Bielefeld + Menos de 2.5 tarjetas de Wolfsburg + Más de 11.5 faltas de Wolfsburg + Más de 2.5 goles → prob. 11%, cuota justa 9.30  
-🎯 Simulada (con cuota: Menos de 5.5 córners de Bielefeld + Más de 2.5 goles): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 42% · ventaja +5% → 1 u en la banca de simulación  
-
-## Wolfsburg vs Bielefeld — 19/12 · 13:00
-
-👀 candidata · 🇩🇪 2. Bundesliga · **Menos de 7.5 córners de Wolfsburg** @ **1.30** (Unibet) · prob 68% vs casas 70% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.04 - 1.14)  
-1 59% · X 24% · 2 17%  
-1X 83% · X2 41% · 12 76%  
-+1.5 83% · +2.5 62% · +3.5 39% · Ambos marcan 60%  
-Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Wolfsburg ❌✅➖❌✅ | Bielefeld ✅❌➖➖➖  
-• H2H: 12 desde 2005: 7V-3E-2D · 2.8 goles/partido · +2.5 en 67%  
-• Bajas: Wolfsburg: 2 fuera, 2 duda (Aster Vranckx, Kamil Grabara); Bielefeld: sin bajas  
-• Favorito de las casas: Wolfsburg @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 6.5 - 4.6: total +10.5 55% · Wolfsburg +5.5 58% · Bielefeld +5.5 32%  
-Tarjetas 2.1 - 2.2: total +4.5 42% · Wolfsburg +2.5 34% · Bielefeld +2.5 37%  
-Faltas 12.9 - 10.9: total +22.5 58% · Wolfsburg +11.5 63% · Bielefeld +11.5 41%  
-Tiros a puerta 6.2 - 3.7: total +10.5 40% · Wolfsburg +5.5 56% · Bielefeld +4.5 32%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Bielefeld + Menos de 5.5 córners de Bielefeld + Menos de 2.5 tarjetas de Wolfsburg → prob. 33%, cuota justa 3.05 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Bielefeld + Menos de 5.5 córners de Bielefeld + Menos de 2.5 tarjetas de Wolfsburg + Más de 11.5 faltas de Wolfsburg + Más de 2.5 goles → prob. 11%, cuota justa 9.30  
-🎯 Simulada (con cuota: Menos de 5.5 córners de Bielefeld + Más de 2.5 goles): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 42% · ventaja +5% → 1 u en la banca de simulación  
+Actualizado 19/12/2026 13:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Brentford vs Newcastle — 19/12 · 13:30
 
@@ -11051,6 +10505,156 @@ Tiros a puerta 4.7 - 4.2: total +9.5 40% · Fiorentina +5.5 34% · Bologna +4.5 
 
 - ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 1.80)  
+1 12% · X 22% · 2 67%  
+1X 33% · X2 88% · 12 78%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 54%  
+Marcadores: 1-1 12% · 0-1 10% · 1-2 10% · 0-2 10%  
+🔎 **Claves**  
+• Forma: Aberdeen ❌✅❌❌➖ | Celtic ✅✅❌✅✅  
+• H2H: 77 desde 2005: 5V-8E-64D · 3.3 goles/partido · +2.5 en 66%  
+• Bajas: Aberdeen: 2 fuera, 1 duda (Connor Ronan, Kristers Tobers); Celtic: 1 fuera, 4 duda (Callum Osmand)  
+• Favorito de las casas: Celtic @ 1.48  
+📐 **Estadísticas esperadas**  
+Córners 4.2 - 7.1: total +11.5 45% · Aberdeen +6.5 16% · Celtic +5.5 65%  
+Tarjetas 2.0 - 2.1: total +4.5 38% · Aberdeen +2.5 32% · Celtic +2.5 34%  
+Faltas 12.0 - 11.7: total +24.5 42% · Aberdeen +12.5 42% · Celtic +12.5 39%  
+Tiros a puerta 3.8 - 6.7: total +9.5 58% · Aberdeen +5.5 19% · Celtic +4.5 76%  
+🧩 Crear apuesta: Menos de 6.5 córners de Aberdeen + Menos de 5.5 tiros a puerta de Aberdeen + Menos de 2.5 tarjetas de Aberdeen → prob. 46%, cuota justa 2.16 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 córners de Aberdeen + Menos de 5.5 tiros a puerta de Aberdeen + Menos de 2.5 tarjetas de Aberdeen + Menos de 12.5 faltas de Celtic → prob. 29%, cuota justa 3.48  
+
+## Aberdeen vs Celtic — 20/12 · 13:00
+
+👀 candidata · 🏴 Premiership escocesa · **Más de 2.5 córners de Aberdeen** @ **1.33** (Unibet) · prob 71% vs casas 69% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 1.80)  
+1 12% · X 22% · 2 67%  
+1X 33% · X2 88% · 12 78%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 54%  
+Marcadores: 1-1 12% · 0-1 10% · 1-2 10% · 0-2 10%  
+🔎 **Claves**  
+• Forma: Aberdeen ❌✅❌❌➖ | Celtic ✅✅❌✅✅  
+• H2H: 77 desde 2005: 5V-8E-64D · 3.3 goles/partido · +2.5 en 66%  
+• Bajas: Aberdeen: 2 fuera, 1 duda (Connor Ronan, Kristers Tobers); Celtic: 1 fuera, 4 duda (Callum Osmand)  
+• Favorito de las casas: Celtic @ 1.48  
+📐 **Estadísticas esperadas**  
+Córners 4.2 - 7.1: total +11.5 45% · Aberdeen +6.5 16% · Celtic +5.5 65%  
+Tarjetas 2.0 - 2.1: total +4.5 38% · Aberdeen +2.5 32% · Celtic +2.5 34%  
+Faltas 12.0 - 11.7: total +24.5 42% · Aberdeen +12.5 42% · Celtic +12.5 39%  
+Tiros a puerta 3.8 - 6.7: total +9.5 58% · Aberdeen +5.5 19% · Celtic +4.5 76%  
+🧩 Crear apuesta: Menos de 6.5 córners de Aberdeen + Menos de 5.5 tiros a puerta de Aberdeen + Menos de 2.5 tarjetas de Aberdeen → prob. 46%, cuota justa 2.16 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 córners de Aberdeen + Menos de 5.5 tiros a puerta de Aberdeen + Menos de 2.5 tarjetas de Aberdeen + Menos de 12.5 faltas de Celtic → prob. 29%, cuota justa 3.48  
+
+## Aberdeen vs Celtic — 20/12 · 13:00
+
+👀 candidata · 🏴 Premiership escocesa · **Menos de 5.5 córners de Aberdeen** @ **1.26** (Unibet) · prob 73% vs casas 73% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 1.80)  
+1 12% · X 22% · 2 67%  
+1X 33% · X2 88% · 12 78%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 54%  
+Marcadores: 1-1 12% · 0-1 10% · 1-2 10% · 0-2 10%  
+🔎 **Claves**  
+• Forma: Aberdeen ❌✅❌❌➖ | Celtic ✅✅❌✅✅  
+• H2H: 77 desde 2005: 5V-8E-64D · 3.3 goles/partido · +2.5 en 66%  
+• Bajas: Aberdeen: 2 fuera, 1 duda (Connor Ronan, Kristers Tobers); Celtic: 1 fuera, 4 duda (Callum Osmand)  
+• Favorito de las casas: Celtic @ 1.48  
+📐 **Estadísticas esperadas**  
+Córners 4.2 - 7.1: total +11.5 45% · Aberdeen +6.5 16% · Celtic +5.5 65%  
+Tarjetas 2.0 - 2.1: total +4.5 38% · Aberdeen +2.5 32% · Celtic +2.5 34%  
+Faltas 12.0 - 11.7: total +24.5 42% · Aberdeen +12.5 42% · Celtic +12.5 39%  
+Tiros a puerta 3.8 - 6.7: total +9.5 58% · Aberdeen +5.5 19% · Celtic +4.5 76%  
+🧩 Crear apuesta: Menos de 6.5 córners de Aberdeen + Menos de 5.5 tiros a puerta de Aberdeen + Menos de 2.5 tarjetas de Aberdeen → prob. 46%, cuota justa 2.16 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 córners de Aberdeen + Menos de 5.5 tiros a puerta de Aberdeen + Menos de 2.5 tarjetas de Aberdeen + Menos de 12.5 faltas de Celtic → prob. 29%, cuota justa 3.48  
+
+## Aberdeen vs Celtic — 20/12 · 13:00
+
+👀 candidata · 🏴 Premiership escocesa · **Más de 5.5 córners de Celtic** @ **1.45** (Unibet) · prob 64% vs casas 63% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 1.80)  
+1 12% · X 22% · 2 67%  
+1X 33% · X2 88% · 12 78%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 54%  
+Marcadores: 1-1 12% · 0-1 10% · 1-2 10% · 0-2 10%  
+🔎 **Claves**  
+• Forma: Aberdeen ❌✅❌❌➖ | Celtic ✅✅❌✅✅  
+• H2H: 77 desde 2005: 5V-8E-64D · 3.3 goles/partido · +2.5 en 66%  
+• Bajas: Aberdeen: 2 fuera, 1 duda (Connor Ronan, Kristers Tobers); Celtic: 1 fuera, 4 duda (Callum Osmand)  
+• Favorito de las casas: Celtic @ 1.48  
+📐 **Estadísticas esperadas**  
+Córners 4.2 - 7.1: total +11.5 45% · Aberdeen +6.5 16% · Celtic +5.5 65%  
+Tarjetas 2.0 - 2.1: total +4.5 38% · Aberdeen +2.5 32% · Celtic +2.5 34%  
+Faltas 12.0 - 11.7: total +24.5 42% · Aberdeen +12.5 42% · Celtic +12.5 39%  
+Tiros a puerta 3.8 - 6.7: total +9.5 58% · Aberdeen +5.5 19% · Celtic +4.5 76%  
+🧩 Crear apuesta: Menos de 6.5 córners de Aberdeen + Menos de 5.5 tiros a puerta de Aberdeen + Menos de 2.5 tarjetas de Aberdeen → prob. 46%, cuota justa 2.16 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 córners de Aberdeen + Menos de 5.5 tiros a puerta de Aberdeen + Menos de 2.5 tarjetas de Aberdeen + Menos de 12.5 faltas de Celtic → prob. 29%, cuota justa 3.48  
+
+## Aberdeen vs Celtic — 20/12 · 13:00
+
+👀 candidata · 🏴 Premiership escocesa · **Menos de 8.5 córners de Celtic** @ **1.35** (Unibet) · prob 68% vs casas 68% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 1.80)  
+1 12% · X 22% · 2 67%  
+1X 33% · X2 88% · 12 78%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 54%  
+Marcadores: 1-1 12% · 0-1 10% · 1-2 10% · 0-2 10%  
+🔎 **Claves**  
+• Forma: Aberdeen ❌✅❌❌➖ | Celtic ✅✅❌✅✅  
+• H2H: 77 desde 2005: 5V-8E-64D · 3.3 goles/partido · +2.5 en 66%  
+• Bajas: Aberdeen: 2 fuera, 1 duda (Connor Ronan, Kristers Tobers); Celtic: 1 fuera, 4 duda (Callum Osmand)  
+• Favorito de las casas: Celtic @ 1.48  
+📐 **Estadísticas esperadas**  
+Córners 4.2 - 7.1: total +11.5 45% · Aberdeen +6.5 16% · Celtic +5.5 65%  
+Tarjetas 2.0 - 2.1: total +4.5 38% · Aberdeen +2.5 32% · Celtic +2.5 34%  
+Faltas 12.0 - 11.7: total +24.5 42% · Aberdeen +12.5 42% · Celtic +12.5 39%  
+Tiros a puerta 3.8 - 6.7: total +9.5 58% · Aberdeen +5.5 19% · Celtic +4.5 76%  
+🧩 Crear apuesta: Menos de 6.5 córners de Aberdeen + Menos de 5.5 tiros a puerta de Aberdeen + Menos de 2.5 tarjetas de Aberdeen → prob. 46%, cuota justa 2.16 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 córners de Aberdeen + Menos de 5.5 tiros a puerta de Aberdeen + Menos de 2.5 tarjetas de Aberdeen + Menos de 12.5 faltas de Celtic → prob. 29%, cuota justa 3.48  
+
+## Aberdeen vs Celtic — 20/12 · 13:00
+
+👀 candidata · 🏴 Premiership escocesa · **Más de 8.5 córners** @ **1.27** (Unibet) · prob 75% vs casas 72% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 1.80)  
+1 12% · X 22% · 2 67%  
+1X 33% · X2 88% · 12 78%  
++1.5 78% · +2.5 53% · +3.5 31% · Ambos marcan 54%  
+Marcadores: 1-1 12% · 0-1 10% · 1-2 10% · 0-2 10%  
+🔎 **Claves**  
+• Forma: Aberdeen ❌✅❌❌➖ | Celtic ✅✅❌✅✅  
+• H2H: 77 desde 2005: 5V-8E-64D · 3.3 goles/partido · +2.5 en 66%  
+• Bajas: Aberdeen: 2 fuera, 1 duda (Connor Ronan, Kristers Tobers); Celtic: 1 fuera, 4 duda (Callum Osmand)  
+• Favorito de las casas: Celtic @ 1.48  
+📐 **Estadísticas esperadas**  
+Córners 4.2 - 7.1: total +11.5 45% · Aberdeen +6.5 16% · Celtic +5.5 65%  
+Tarjetas 2.0 - 2.1: total +4.5 38% · Aberdeen +2.5 32% · Celtic +2.5 34%  
+Faltas 12.0 - 11.7: total +24.5 42% · Aberdeen +12.5 42% · Celtic +12.5 39%  
+Tiros a puerta 3.8 - 6.7: total +9.5 58% · Aberdeen +5.5 19% · Celtic +4.5 76%  
+🧩 Crear apuesta: Menos de 6.5 córners de Aberdeen + Menos de 5.5 tiros a puerta de Aberdeen + Menos de 2.5 tarjetas de Aberdeen → prob. 46%, cuota justa 2.16 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 6.5 córners de Aberdeen + Menos de 5.5 tiros a puerta de Aberdeen + Menos de 2.5 tarjetas de Aberdeen + Menos de 12.5 faltas de Celtic → prob. 29%, cuota justa 3.48  
+
+## Aberdeen vs Celtic — 20/12 · 13:00
+
+👀 candidata · 🏴 Premiership escocesa · **Menos de 13.5 córners** @ **1.26** (Unibet) · prob 73% vs casas 73% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.01 - 1.80)  
 1 12% · X 22% · 2 67%  
