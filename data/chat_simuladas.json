@@ -6514,7 +6514,10 @@
     "away": "Cerezo Osaka",
     "txt": "Gana JEF United Chiba",
     "odds": 2.6,
-    "p": 0.4045
+    "p": 0.4045,
+    "ok": true,
+    "por": "ganó JEF United Chiba, acabó 1-0",
+    "clv": 0.168
    },
    {
     "code": null,
