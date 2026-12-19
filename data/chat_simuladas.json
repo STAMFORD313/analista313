@@ -6470,7 +6470,9 @@
     "away": "Cardiff City",
     "txt": "Menos de 3.5 tarjetas",
     "odds": 2.43,
-    "p": 0.43242385218842194
+    "p": 0.43242385218842194,
+    "ok": false,
+    "por": "hubo 4 tarjetas"
    },
    {
     "src": "espn:nfl",
@@ -6498,9 +6500,9 @@
   "odds": 26.19,
   "p": 0.0525189908812432,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261219024307715198",
