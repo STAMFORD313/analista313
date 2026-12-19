@@ -108909,3 +108909,24 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2437183,2026-12-19T02:28:00Z,265534,Champions League A,kirman,hrk,4.0,2.0
 2438333,2026-12-19T02:08:00Z,265577,LaLiga 2x6,zaha,k0mych,10.0,3.0
 2438334,2026-12-19T02:26:00Z,265577,LaLiga 2x6,rostyk,k0mych,4.0,3.0
+2438028,2026-12-19T02:48:00Z,265572,World Cup B,Duka,Tesla,2.0,2.0
+2438029,2026-12-19T02:48:00Z,265572,World Cup B,Lumix,w1nkos,2.0,3.0
+2438234,2026-12-19T02:39:00Z,265524,Champions League B,Kavviro,Simaponika,3.0,3.0
+2438235,2026-12-19T02:39:00Z,265524,Champions League B,kkikus,goldfer,2.0,2.0
+2438236,2026-12-19T02:51:00Z,265524,Champions League B,Simaponika,kkikus,4.0,7.0
+2438237,2026-12-19T02:51:00Z,265524,Champions League B,v1zzy,Kavviro,1.0,1.0
+2438238,2026-12-19T03:03:00Z,265524,Champions League B,kkikus,v1zzy,5.0,2.0
+2438239,2026-12-19T03:03:00Z,265524,Champions League B,goldfer,Simaponika,2.0,2.0
+2437582,2026-12-19T02:43:00Z,265513,Volta International A,bucho55,Koss,3.0,3.0
+2437583,2026-12-19T02:43:00Z,265513,Volta International A,Gula14,fantazer,1.0,3.0
+2437584,2026-12-19T02:52:00Z,265513,Volta International A,Koss,Gula14,6.0,6.0
+2437585,2026-12-19T02:52:00Z,265513,Volta International A,Uruchi,bucho55,2.0,3.0
+2437586,2026-12-19T03:01:00Z,265513,Volta International A,Gula14,Uruchi,0.0,3.0
+2437587,2026-12-19T03:01:00Z,265513,Volta International A,fantazer,Koss,3.0,2.0
+2437184,2026-12-19T02:40:00Z,265534,Champions League A,Skif,hrk,3.0,4.0
+2437185,2026-12-19T02:40:00Z,265534,Champions League A,KravaRK,curuza,2.0,3.0
+2437186,2026-12-19T02:52:00Z,265534,Champions League A,hrk,KravaRK,4.0,2.0
+2437187,2026-12-19T02:52:00Z,265534,Champions League A,kirman,Skif,6.0,2.0
+2437188,2026-12-19T03:04:00Z,265534,Champions League A,KravaRK,kirman,3.0,5.0
+2437189,2026-12-19T03:04:00Z,265534,Champions League A,curuza,hrk,2.0,2.0
+2438335,2026-12-19T02:44:00Z,265577,LaLiga 2x6,rostyk,zaha,4.0,3.0
