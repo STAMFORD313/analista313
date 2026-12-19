@@ -6571,7 +6571,9 @@
     "away": "Redbridge",
     "txt": "Gana Redbridge",
     "odds": 2.31,
-    "p": 0.5163
+    "p": 0.5163,
+    "ok": "nula",
+    "por": "partido suspendido"
    }
   ],
   "odds": 5.5,
