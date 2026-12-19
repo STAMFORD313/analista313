@@ -12,7 +12,7 @@
   },
   "tiros_puerta": {
    "ll": 0.4732,
-   "ll_media": 0.5621,
+   "ll_media": 0.562,
    "ll_propia": 0.5175,
    "se_propia": 0.0007
   },
@@ -23,9 +23,9 @@
    "se_propia": 0.0005
   },
   "asist": {
-   "ll": 0.2375,
-   "ll_media": 0.2515,
-   "ll_propia": 0.2457,
+   "ll": 0.2374,
+   "ll_media": 0.2514,
+   "ll_propia": 0.2456,
    "se_propia": 0.0003
   }
  }
