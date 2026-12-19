@@ -1,181 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 21:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Arouca vs Casa Pia — 19/12 · 21:30
-
-👀 candidata · 🇵🇹 Primeira Liga · **Casa Pia +0.5 (hándicap asiático)** @ **1.98** (mejor del mercado) · prob 49% vs casas 49% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 1.10)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Arouca ✅❌➖❌➖ | Casa Pia ❌➖➖➖❌  
-• H2H: 8 desde 2022: 1V-2E-5D · 1.9 goles/partido · +2.5 en 25%  
-• Bajas: Arouca: 2 fuera, 2 duda (Jose Fontan, Miguel Puche); Casa Pia: 0 fuera, 2 duda  
-• Favorito de las casas: Arouca @ 1.87  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 4.0: total +9.5 51% · Arouca +5.5 49% · Casa Pia +4.5 38%  
-Tarjetas 2.6 - 2.7: total +5.5 44% · Arouca +2.5 49% · Casa Pia +2.5 51%  
-Faltas 13.1 - 12.4: total +26.5 41% · Arouca +13.5 44% · Casa Pia +13.5 36%  
-Tiros a puerta 5.0 - 3.2: total +8.5 43% · Arouca +4.5 54% · Casa Pia +3.5 40%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia → prob. 39%, cuota justa 2.56 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia + Menos de 3.5 tiros a puerta de Casa Pia + Menos de 5.5 tarjetas → prob. 16%, cuota justa 6.45  
-
-## Arouca vs Casa Pia — 19/12 · 21:30
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 6.5 córners de Arouca** @ **2.80** (Unibet) · prob 34% vs casas 33% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 1.10)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Arouca ✅❌➖❌➖ | Casa Pia ❌➖➖➖❌  
-• H2H: 8 desde 2022: 1V-2E-5D · 1.9 goles/partido · +2.5 en 25%  
-• Bajas: Arouca: 2 fuera, 2 duda (Jose Fontan, Miguel Puche); Casa Pia: 0 fuera, 2 duda  
-• Favorito de las casas: Arouca @ 1.87  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 4.0: total +9.5 51% · Arouca +5.5 49% · Casa Pia +4.5 38%  
-Tarjetas 2.6 - 2.7: total +5.5 44% · Arouca +2.5 49% · Casa Pia +2.5 51%  
-Faltas 13.1 - 12.4: total +26.5 41% · Arouca +13.5 44% · Casa Pia +13.5 36%  
-Tiros a puerta 5.0 - 3.2: total +8.5 43% · Arouca +4.5 54% · Casa Pia +3.5 40%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia → prob. 39%, cuota justa 2.56 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia + Menos de 3.5 tiros a puerta de Casa Pia + Menos de 5.5 tarjetas → prob. 16%, cuota justa 6.45  
-
-## Arouca vs Casa Pia — 19/12 · 21:30
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 6.5 córners de Arouca** @ **1.37** (Unibet) · prob 66% vs casas 67% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 1.10)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Arouca ✅❌➖❌➖ | Casa Pia ❌➖➖➖❌  
-• H2H: 8 desde 2022: 1V-2E-5D · 1.9 goles/partido · +2.5 en 25%  
-• Bajas: Arouca: 2 fuera, 2 duda (Jose Fontan, Miguel Puche); Casa Pia: 0 fuera, 2 duda  
-• Favorito de las casas: Arouca @ 1.87  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 4.0: total +9.5 51% · Arouca +5.5 49% · Casa Pia +4.5 38%  
-Tarjetas 2.6 - 2.7: total +5.5 44% · Arouca +2.5 49% · Casa Pia +2.5 51%  
-Faltas 13.1 - 12.4: total +26.5 41% · Arouca +13.5 44% · Casa Pia +13.5 36%  
-Tiros a puerta 5.0 - 3.2: total +8.5 43% · Arouca +4.5 54% · Casa Pia +3.5 40%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia → prob. 39%, cuota justa 2.56 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia + Menos de 3.5 tiros a puerta de Casa Pia + Menos de 5.5 tarjetas → prob. 16%, cuota justa 6.45  
-
-## Arouca vs Casa Pia — 19/12 · 21:30
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 8.5 córners** @ **1.54** (Unibet) · prob 61% vs casas 59% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 1.10)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Arouca ✅❌➖❌➖ | Casa Pia ❌➖➖➖❌  
-• H2H: 8 desde 2022: 1V-2E-5D · 1.9 goles/partido · +2.5 en 25%  
-• Bajas: Arouca: 2 fuera, 2 duda (Jose Fontan, Miguel Puche); Casa Pia: 0 fuera, 2 duda  
-• Favorito de las casas: Arouca @ 1.87  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 4.0: total +9.5 51% · Arouca +5.5 49% · Casa Pia +4.5 38%  
-Tarjetas 2.6 - 2.7: total +5.5 44% · Arouca +2.5 49% · Casa Pia +2.5 51%  
-Faltas 13.1 - 12.4: total +26.5 41% · Arouca +13.5 44% · Casa Pia +13.5 36%  
-Tiros a puerta 5.0 - 3.2: total +8.5 43% · Arouca +4.5 54% · Casa Pia +3.5 40%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia → prob. 39%, cuota justa 2.56 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia + Menos de 3.5 tiros a puerta de Casa Pia + Menos de 5.5 tarjetas → prob. 16%, cuota justa 6.45  
-
-## Arouca vs Casa Pia — 19/12 · 21:30
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 11.5 córners** @ **1.30** (Unibet) · prob 71% vs casas 70% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 1.10)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Arouca ✅❌➖❌➖ | Casa Pia ❌➖➖➖❌  
-• H2H: 8 desde 2022: 1V-2E-5D · 1.9 goles/partido · +2.5 en 25%  
-• Bajas: Arouca: 2 fuera, 2 duda (Jose Fontan, Miguel Puche); Casa Pia: 0 fuera, 2 duda  
-• Favorito de las casas: Arouca @ 1.87  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 4.0: total +9.5 51% · Arouca +5.5 49% · Casa Pia +4.5 38%  
-Tarjetas 2.6 - 2.7: total +5.5 44% · Arouca +2.5 49% · Casa Pia +2.5 51%  
-Faltas 13.1 - 12.4: total +26.5 41% · Arouca +13.5 44% · Casa Pia +13.5 36%  
-Tiros a puerta 5.0 - 3.2: total +8.5 43% · Arouca +4.5 54% · Casa Pia +3.5 40%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia → prob. 39%, cuota justa 2.56 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia + Menos de 3.5 tiros a puerta de Casa Pia + Menos de 5.5 tarjetas → prob. 16%, cuota justa 6.45  
-
-## Arouca vs Casa Pia — 19/12 · 21:30
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 3.5 córners de Casa Pia** @ **1.65** (Unibet) · prob 55% vs casas 56% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 1.10)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Arouca ✅❌➖❌➖ | Casa Pia ❌➖➖➖❌  
-• H2H: 8 desde 2022: 1V-2E-5D · 1.9 goles/partido · +2.5 en 25%  
-• Bajas: Arouca: 2 fuera, 2 duda (Jose Fontan, Miguel Puche); Casa Pia: 0 fuera, 2 duda  
-• Favorito de las casas: Arouca @ 1.87  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 4.0: total +9.5 51% · Arouca +5.5 49% · Casa Pia +4.5 38%  
-Tarjetas 2.6 - 2.7: total +5.5 44% · Arouca +2.5 49% · Casa Pia +2.5 51%  
-Faltas 13.1 - 12.4: total +26.5 41% · Arouca +13.5 44% · Casa Pia +13.5 36%  
-Tiros a puerta 5.0 - 3.2: total +8.5 43% · Arouca +4.5 54% · Casa Pia +3.5 40%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia → prob. 39%, cuota justa 2.56 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia + Menos de 3.5 tiros a puerta de Casa Pia + Menos de 5.5 tarjetas → prob. 16%, cuota justa 6.45  
-
-## Arouca vs Casa Pia — 19/12 · 21:30
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 4.5 córners de Casa Pia** @ **1.56** (Unibet) · prob 61% vs casas 59% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 1.10)  
-1 53% · X 27% · 2 20%  
-1X 80% · X2 47% · 12 73%  
-+1.5 72% · +2.5 46% · +3.5 25% · Ambos marcan 51%  
-Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Arouca ✅❌➖❌➖ | Casa Pia ❌➖➖➖❌  
-• H2H: 8 desde 2022: 1V-2E-5D · 1.9 goles/partido · +2.5 en 25%  
-• Bajas: Arouca: 2 fuera, 2 duda (Jose Fontan, Miguel Puche); Casa Pia: 0 fuera, 2 duda  
-• Favorito de las casas: Arouca @ 1.87  
-📐 **Estadísticas esperadas**  
-Córners 5.8 - 4.0: total +9.5 51% · Arouca +5.5 49% · Casa Pia +4.5 38%  
-Tarjetas 2.6 - 2.7: total +5.5 44% · Arouca +2.5 49% · Casa Pia +2.5 51%  
-Faltas 13.1 - 12.4: total +26.5 41% · Arouca +13.5 44% · Casa Pia +13.5 36%  
-Tiros a puerta 5.0 - 3.2: total +8.5 43% · Arouca +4.5 54% · Casa Pia +3.5 40%  
-🧩 Crear apuesta: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia → prob. 39%, cuota justa 2.56 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia + Menos de 3.5 tiros a puerta de Casa Pia + Menos de 5.5 tarjetas → prob. 16%, cuota justa 6.45  
+Actualizado 19/12/2026 21:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Genclerbirligi vs Corum — 20/12 · 11:30
 
@@ -8002,6 +7827,163 @@ Faltas 15.6 - 16.5: total +26.5 81% · Santa Clara +13.5 68% · Guimaraes +13.5 
 Tiros a puerta 3.9 - 3.3: total +8.5 30% · Santa Clara +4.5 35% · Guimaraes +3.5 41%  
 🧩 Crear apuesta: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara → prob. 39%, cuota justa 2.55 (solo vale si la casa paga más)  
 🚀 Combinada larga: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles + Más de 2.5 tarjetas de Guimaraes → prob. 16%, cuota justa 6.22  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 41% · ventaja -4%  
+
+## Santa Clara vs Guimaraes — 20/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 7.5 córners** @ **1.33** (Unibet) · prob 70% vs casas 69% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 0.93)  
+1 42% · X 30% · 2 28%  
+1X 72% · X2 58% · 12 70%  
++1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
+Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Santa Clara ✅❌✅➖❌ | Guimaraes ➖❌➖➖✅  
+• H2H: 14 desde 2018: 4V-2E-8D · 2.1 goles/partido · +2.5 en 29%  
+• Bajas: Santa Clara: 4 fuera, 1 duda (Pedro Pacheco, Lucas Franca, Matheus Nunes); Guimaraes: sin bajas  
+• Favorito de las casas: Santa Clara @ 2.38  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.7: total +9.5 47% · Santa Clara +5.5 35% · Guimaraes +4.5 49%  
+Tarjetas 2.9 - 2.9: total +5.5 51% · Santa Clara +2.5 55% · Guimaraes +2.5 56%  
+Faltas 15.6 - 16.5: total +26.5 81% · Santa Clara +13.5 68% · Guimaraes +13.5 74%  
+Tiros a puerta 3.9 - 3.3: total +8.5 30% · Santa Clara +4.5 35% · Guimaraes +3.5 41%  
+🧩 Crear apuesta: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara → prob. 39%, cuota justa 2.55 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles + Más de 2.5 tarjetas de Guimaraes → prob. 16%, cuota justa 6.22  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 41% · ventaja -4%  
+
+## Santa Clara vs Guimaraes — 20/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 10.5 córners** @ **1.47** (Unibet) · prob 63% vs casas 62% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 0.93)  
+1 42% · X 30% · 2 28%  
+1X 72% · X2 58% · 12 70%  
++1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
+Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Santa Clara ✅❌✅➖❌ | Guimaraes ➖❌➖➖✅  
+• H2H: 14 desde 2018: 4V-2E-8D · 2.1 goles/partido · +2.5 en 29%  
+• Bajas: Santa Clara: 4 fuera, 1 duda (Pedro Pacheco, Lucas Franca, Matheus Nunes); Guimaraes: sin bajas  
+• Favorito de las casas: Santa Clara @ 2.38  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.7: total +9.5 47% · Santa Clara +5.5 35% · Guimaraes +4.5 49%  
+Tarjetas 2.9 - 2.9: total +5.5 51% · Santa Clara +2.5 55% · Guimaraes +2.5 56%  
+Faltas 15.6 - 16.5: total +26.5 81% · Santa Clara +13.5 68% · Guimaraes +13.5 74%  
+Tiros a puerta 3.9 - 3.3: total +8.5 30% · Santa Clara +4.5 35% · Guimaraes +3.5 41%  
+🧩 Crear apuesta: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara → prob. 39%, cuota justa 2.55 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles + Más de 2.5 tarjetas de Guimaraes → prob. 16%, cuota justa 6.22  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 41% · ventaja -4%  
+
+## Santa Clara vs Guimaraes — 20/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 3.5 córners de Santa Clara** @ **1.50** (Unibet) · prob 63% vs casas 61% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 0.93)  
+1 42% · X 30% · 2 28%  
+1X 72% · X2 58% · 12 70%  
++1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
+Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Santa Clara ✅❌✅➖❌ | Guimaraes ➖❌➖➖✅  
+• H2H: 14 desde 2018: 4V-2E-8D · 2.1 goles/partido · +2.5 en 29%  
+• Bajas: Santa Clara: 4 fuera, 1 duda (Pedro Pacheco, Lucas Franca, Matheus Nunes); Guimaraes: sin bajas  
+• Favorito de las casas: Santa Clara @ 2.38  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.7: total +9.5 47% · Santa Clara +5.5 35% · Guimaraes +4.5 49%  
+Tarjetas 2.9 - 2.9: total +5.5 51% · Santa Clara +2.5 55% · Guimaraes +2.5 56%  
+Faltas 15.6 - 16.5: total +26.5 81% · Santa Clara +13.5 68% · Guimaraes +13.5 74%  
+Tiros a puerta 3.9 - 3.3: total +8.5 30% · Santa Clara +4.5 35% · Guimaraes +3.5 41%  
+🧩 Crear apuesta: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara → prob. 39%, cuota justa 2.55 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles + Más de 2.5 tarjetas de Guimaraes → prob. 16%, cuota justa 6.22  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 41% · ventaja -4%  
+
+## Santa Clara vs Guimaraes — 20/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 5.5 córners de Santa Clara** @ **1.40** (Unibet) · prob 66% vs casas 66% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 0.93)  
+1 42% · X 30% · 2 28%  
+1X 72% · X2 58% · 12 70%  
++1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
+Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Santa Clara ✅❌✅➖❌ | Guimaraes ➖❌➖➖✅  
+• H2H: 14 desde 2018: 4V-2E-8D · 2.1 goles/partido · +2.5 en 29%  
+• Bajas: Santa Clara: 4 fuera, 1 duda (Pedro Pacheco, Lucas Franca, Matheus Nunes); Guimaraes: sin bajas  
+• Favorito de las casas: Santa Clara @ 2.38  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.7: total +9.5 47% · Santa Clara +5.5 35% · Guimaraes +4.5 49%  
+Tarjetas 2.9 - 2.9: total +5.5 51% · Santa Clara +2.5 55% · Guimaraes +2.5 56%  
+Faltas 15.6 - 16.5: total +26.5 81% · Santa Clara +13.5 68% · Guimaraes +13.5 74%  
+Tiros a puerta 3.9 - 3.3: total +8.5 30% · Santa Clara +4.5 35% · Guimaraes +3.5 41%  
+🧩 Crear apuesta: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara → prob. 39%, cuota justa 2.55 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles + Más de 2.5 tarjetas de Guimaraes → prob. 16%, cuota justa 6.22  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 41% · ventaja -4%  
+
+## Santa Clara vs Guimaraes — 20/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 3.5 córners de Guimaraes** @ **1.41** (Unibet) · prob 65% vs casas 65% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 0.93)  
+1 42% · X 30% · 2 28%  
+1X 72% · X2 58% · 12 70%  
++1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
+Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Santa Clara ✅❌✅➖❌ | Guimaraes ➖❌➖➖✅  
+• H2H: 14 desde 2018: 4V-2E-8D · 2.1 goles/partido · +2.5 en 29%  
+• Bajas: Santa Clara: 4 fuera, 1 duda (Pedro Pacheco, Lucas Franca, Matheus Nunes); Guimaraes: sin bajas  
+• Favorito de las casas: Santa Clara @ 2.38  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.7: total +9.5 47% · Santa Clara +5.5 35% · Guimaraes +4.5 49%  
+Tarjetas 2.9 - 2.9: total +5.5 51% · Santa Clara +2.5 55% · Guimaraes +2.5 56%  
+Faltas 15.6 - 16.5: total +26.5 81% · Santa Clara +13.5 68% · Guimaraes +13.5 74%  
+Tiros a puerta 3.9 - 3.3: total +8.5 30% · Santa Clara +4.5 35% · Guimaraes +3.5 41%  
+🧩 Crear apuesta: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara → prob. 39%, cuota justa 2.55 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles + Más de 2.5 tarjetas de Guimaraes → prob. 16%, cuota justa 6.22  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 41% · ventaja -4%  
+
+## Santa Clara vs Guimaraes — 20/12 · 21:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 5.5 córners de Guimaraes** @ **1.49** (Unibet) · prob 64% vs casas 62% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.24 - 0.93)  
+1 42% · X 30% · 2 28%  
+1X 72% · X2 58% · 12 70%  
++1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
+Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
+🔎 **Claves**  
+• Forma: Santa Clara ✅❌✅➖❌ | Guimaraes ➖❌➖➖✅  
+• H2H: 14 desde 2018: 4V-2E-8D · 2.1 goles/partido · +2.5 en 29%  
+• Bajas: Santa Clara: 4 fuera, 1 duda (Pedro Pacheco, Lucas Franca, Matheus Nunes); Guimaraes: sin bajas  
+• Favorito de las casas: Santa Clara @ 2.38  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.7: total +9.5 47% · Santa Clara +5.5 35% · Guimaraes +4.5 49%  
+Tarjetas 2.9 - 2.9: total +5.5 51% · Santa Clara +2.5 55% · Guimaraes +2.5 56%  
+Faltas 15.6 - 16.5: total +26.5 81% · Santa Clara +13.5 68% · Guimaraes +13.5 74%  
+Tiros a puerta 3.9 - 3.3: total +8.5 30% · Santa Clara +4.5 35% · Guimaraes +3.5 41%  
+🧩 Crear apuesta: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara → prob. 39%, cuota justa 2.55 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles + Más de 2.5 tarjetas de Guimaraes → prob. 16%, cuota justa 6.22  
+🎯 No simulada (con cuota: Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 41% · ventaja -4%  
 
 ## Trabzonspor vs Kocaelispor — 21/12 · 18:00
 

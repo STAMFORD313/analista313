@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 19/12/2026 21:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 19/12/2026 21:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Firminho vs Sena — 19/12 · 21:31
+## hrk vs Skif — 19/12 · 22:10
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Sena** @ **2.95** (Unibet) · prob 37% vs casas 30% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana Skif** @ **3.70** (Unibet) · prob 29% vs casas 24% · ventaja +7%
 
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 109.817 partidos)  
-Goles esperados: Firminho 3.10 · Sena 2.90  
-Ganador: Firminho 44% · empate 19% · Sena 37%  
-Total: más de 6.5 goles 39% · menos 61%  
-Hándicap Firminho: −1.5 29% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 109.849 partidos)  
+Goles esperados: hrk 3.24 · Skif 2.74  
+Ganador: hrk 53% · empate 18% · Skif 29%  
+Total: más de 5.5 goles 55% · menos 45%  
+Hándicap hrk: −1.5 33% · −2.5 20%  
 🔎 **Claves**  
-• Forma: Firminho ❌❌❌✅❌ | Sena ✅✅✅✅✅  
-• Partidos: Firminho 1421 | Sena 1318  
-• Liga: Serie A  
-• Unibet: 1 1.64 · X 5.20 · 2 2.95 (sin margen 53%/17%/30%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.95 (+10%) · Paf España 2.95 (+10%)  
+• Forma: hrk ✅✅❌➖✅ | Skif ❌❌❌❌❌  
+• Partidos: hrk 1342 | Skif 1019  
+• Liga: Portugal Primera  
+• Unibet: 1 1.60 · X 4.10 · 2 3.70 (sin margen 55%/21%/24%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.70 (+7%) · Paf España 3.70 (+7%)  
 
-## Dicca vs Krkula — 19/12 · 21:34
+## tizzy vs Nightxx — 19/12 · 22:19
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Krkula** @ **1.97** (Unibet) · prob 53% vs casas 44% · ventaja +5%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana tizzy** @ **1.43** (Unibet) · prob 80% vs casas 60% · ventaja +14%
 
-- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 109.796 partidos)  
-Goles esperados: Dicca 2.89 · Krkula 3.55  
-Ganador: Dicca 29% · empate 17% · Krkula 53%  
-Total: más de 6.5 goles 46% · menos 54%  
-Hándicap Krkula: −1.5 36% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 109.849 partidos)  
+Goles esperados: tizzy 4.69 · Nightxx 2.19  
+Ganador: tizzy 80% · empate 10% · Nightxx 10%  
+Total: más de 6.5 goles 53% · menos 47%  
+Hándicap tizzy: −1.5 64% · −2.5 49%  
 🔎 **Claves**  
-• Forma: Dicca ➖❌✅✅❌ | Krkula ✅➖✅➖❌  
-• Partidos: Dicca 1419 | Krkula 1166  
-• Liga: Premier League  
-• Unibet: 1 2.35 · X 4.70 · 2 1.97 (sin margen 37%/19%/44%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.97 (+5%) · Paf España 1.97 (+5%)  
+• Forma: tizzy ➖✅❌❌➖ | Nightxx ✅✅✅✅✅  
+• Partidos: tizzy 936 | Nightxx 1459  
+• Liga: World Cup A  
+• Unibet: 1 1.43 · X 5.60 · 2 3.60 (sin margen 61%/15%/24%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.43 (+14%) · Paf España 1.43 (+14%)  
+
+## Ganger_29 vs Totti — 19/12 · 22:28
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Ganger_29** @ **2.18** (Unibet) · prob 54% vs casas 40% · ventaja +17%
+
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 109.849 partidos)  
+Goles esperados: Ganger_29 3.23 · Totti 2.57  
+Ganador: Ganger_29 54% · empate 18% · Totti 28%  
+Total: más de 5.5 goles 52% · menos 48%  
+Hándicap Ganger_29: −1.5 36% · −2.5 22%  
+🔎 **Claves**  
+• Forma: Ganger_29 ❌➖➖✅✅ | Totti ✅➖❌✅❌  
+• Partidos: Ganger_29 1524 | Totti 1648  
+• Liga: LaLiga  
+• Unibet: 1 2.18 · X 3.75 · 2 2.35 (sin margen 40%/23%/37%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.18 (+17%) · Paf España 2.18 (+17%)  
 

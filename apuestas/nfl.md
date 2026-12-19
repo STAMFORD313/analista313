@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 19/12/2026 21:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Texas Longhorns vs Boise State Broncos — 19/12 · 21:30
-
-👀 candidata · 🏈 NCAA Football · **Más de 51.5 puntos** @ **1.93** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **49.8** puntos · línea 51.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Texas Longhorns ✅❌❌✅✅ | Boise State Broncos ✅✅✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Texas Longhorns: sin bajas; Boise State Broncos: sin bajas  
-
-## Texas Longhorns vs Boise State Broncos — 19/12 · 21:30
-
-👀 candidata · 🏈 NCAA Football · **Texas Longhorns -20.5** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Texas Longhorns cubre -20.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Texas Longhorns ✅❌❌✅✅ | Boise State Broncos ✅✅✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Texas Longhorns: sin bajas; Boise State Broncos: sin bajas  
-
-## Texas Longhorns vs Boise State Broncos — 19/12 · 21:30
-
-👀 candidata · 🏈 NCAA Football · **Gana Texas Longhorns** @ **1.07** (DraftKings) · prob 90% vs casas 90% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Texas Longhorns 83% · Gana Boise State Broncos 17%  
-Casas: Texas Longhorns 90% · Boise State Broncos 10%  
-Hándicap TEX -20.5 · Total puntos 51.5  
-🔎 **Claves**  
-• Forma: Texas Longhorns ✅❌❌✅✅ | Boise State Broncos ✅✅✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Texas Longhorns: sin bajas; Boise State Broncos: sin bajas  
-• Favorito de las casas: Texas Longhorns @ 1.07  
+Actualizado 19/12/2026 21:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Philadelphia Eagles vs Seattle Seahawks — 19/12 · 23:00
 
