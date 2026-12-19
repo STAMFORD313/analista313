@@ -1,181 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 16:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Excelsior vs AZ Alkmaar — 19/12 · 16:30
-
-👀 candidata · 🇳🇱 Eredivisie · **Gana AZ Alkmaar** @ **1.80** (Bet365) · prob 54% vs casas 54% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.98 - 1.82)  
-1 21% · X 25% · 2 53%  
-1X 47% · X2 79% · 12 75%  
-+1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 53%  
-Marcadores: 1-1 11% · 0-1 11% · 0-2 10% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Excelsior ❌❌✅✅✅ | AZ Alkmaar ✅✅➖❌❌  
-• H2H: 24 desde 2006: 5V-9E-10D · 3.3 goles/partido · +2.5 en 62%  
-• Bajas: Excelsior: 0 fuera, 3 duda; AZ Alkmaar: 2 fuera, 6 duda (Leeroy Echteld, Stije Resink)  
-• Favorito de las casas: AZ Alkmaar @ 1.80  
-📐 **Estadísticas esperadas**  
-Córners 4.4 - 5.8: total +10.5 43% · Excelsior +5.5 29% · AZ Alkmaar +4.5 63%  
-Tarjetas 1.6 - 1.5: total +3.5 38% · Excelsior +1.5 48% · AZ Alkmaar +2.5 20%  
-Faltas 10.3 - 8.8: total +21.5 29% · Excelsior +10.5 46% · AZ Alkmaar +11.5 18%  
-Tiros a puerta 3.6 - 5.9: total +10.5 36% · Excelsior +5.5 16% · AZ Alkmaar +5.5 53%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar → prob. 57%, cuota justa 1.75 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar + Menos de 5.5 córners de Excelsior → prob. 43%, cuota justa 2.35  
-
-## Excelsior vs AZ Alkmaar — 19/12 · 16:30
-
-👀 candidata · 🇳🇱 Eredivisie · **Menos de 12.5 córners** @ **1.16** (Unibet) · prob 78% vs casas 79% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.98 - 1.82)  
-1 21% · X 25% · 2 53%  
-1X 47% · X2 79% · 12 75%  
-+1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 53%  
-Marcadores: 1-1 11% · 0-1 11% · 0-2 10% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Excelsior ❌❌✅✅✅ | AZ Alkmaar ✅✅➖❌❌  
-• H2H: 24 desde 2006: 5V-9E-10D · 3.3 goles/partido · +2.5 en 62%  
-• Bajas: Excelsior: 0 fuera, 3 duda; AZ Alkmaar: 2 fuera, 6 duda (Leeroy Echteld, Stije Resink)  
-• Favorito de las casas: AZ Alkmaar @ 1.80  
-📐 **Estadísticas esperadas**  
-Córners 4.4 - 5.8: total +10.5 43% · Excelsior +5.5 29% · AZ Alkmaar +4.5 63%  
-Tarjetas 1.6 - 1.5: total +3.5 38% · Excelsior +1.5 48% · AZ Alkmaar +2.5 20%  
-Faltas 10.3 - 8.8: total +21.5 29% · Excelsior +10.5 46% · AZ Alkmaar +11.5 18%  
-Tiros a puerta 3.6 - 5.9: total +10.5 36% · Excelsior +5.5 16% · AZ Alkmaar +5.5 53%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar → prob. 57%, cuota justa 1.75 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar + Menos de 5.5 córners de Excelsior → prob. 43%, cuota justa 2.35  
-
-## Excelsior vs AZ Alkmaar — 19/12 · 16:30
-
-👀 candidata · 🇳🇱 Eredivisie · **Más de 10.5 córners** @ **2.55** (Unibet) · prob 40% vs casas 36% · ventaja +1%
-
-- ❌ Valor: ventaja +1% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.98 - 1.82)  
-1 21% · X 25% · 2 53%  
-1X 47% · X2 79% · 12 75%  
-+1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 53%  
-Marcadores: 1-1 11% · 0-1 11% · 0-2 10% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Excelsior ❌❌✅✅✅ | AZ Alkmaar ✅✅➖❌❌  
-• H2H: 24 desde 2006: 5V-9E-10D · 3.3 goles/partido · +2.5 en 62%  
-• Bajas: Excelsior: 0 fuera, 3 duda; AZ Alkmaar: 2 fuera, 6 duda (Leeroy Echteld, Stije Resink)  
-• Favorito de las casas: AZ Alkmaar @ 1.80  
-📐 **Estadísticas esperadas**  
-Córners 4.4 - 5.8: total +10.5 43% · Excelsior +5.5 29% · AZ Alkmaar +4.5 63%  
-Tarjetas 1.6 - 1.5: total +3.5 38% · Excelsior +1.5 48% · AZ Alkmaar +2.5 20%  
-Faltas 10.3 - 8.8: total +21.5 29% · Excelsior +10.5 46% · AZ Alkmaar +11.5 18%  
-Tiros a puerta 3.6 - 5.9: total +10.5 36% · Excelsior +5.5 16% · AZ Alkmaar +5.5 53%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar → prob. 57%, cuota justa 1.75 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar + Menos de 5.5 córners de Excelsior → prob. 43%, cuota justa 2.35  
-
-## Excelsior vs AZ Alkmaar — 19/12 · 16:30
-
-👀 candidata · 🇳🇱 Eredivisie · **Más de 3.5 córners de AZ Alkmaar** @ **1.24** (Unibet) · prob 75% vs casas 74% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.98 - 1.82)  
-1 21% · X 25% · 2 53%  
-1X 47% · X2 79% · 12 75%  
-+1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 53%  
-Marcadores: 1-1 11% · 0-1 11% · 0-2 10% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Excelsior ❌❌✅✅✅ | AZ Alkmaar ✅✅➖❌❌  
-• H2H: 24 desde 2006: 5V-9E-10D · 3.3 goles/partido · +2.5 en 62%  
-• Bajas: Excelsior: 0 fuera, 3 duda; AZ Alkmaar: 2 fuera, 6 duda (Leeroy Echteld, Stije Resink)  
-• Favorito de las casas: AZ Alkmaar @ 1.80  
-📐 **Estadísticas esperadas**  
-Córners 4.4 - 5.8: total +10.5 43% · Excelsior +5.5 29% · AZ Alkmaar +4.5 63%  
-Tarjetas 1.6 - 1.5: total +3.5 38% · Excelsior +1.5 48% · AZ Alkmaar +2.5 20%  
-Faltas 10.3 - 8.8: total +21.5 29% · Excelsior +10.5 46% · AZ Alkmaar +11.5 18%  
-Tiros a puerta 3.6 - 5.9: total +10.5 36% · Excelsior +5.5 16% · AZ Alkmaar +5.5 53%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar → prob. 57%, cuota justa 1.75 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar + Menos de 5.5 córners de Excelsior → prob. 43%, cuota justa 2.35  
-
-## Excelsior vs AZ Alkmaar — 19/12 · 16:30
-
-👀 candidata · 🇳🇱 Eredivisie · **Menos de 8.5 córners de AZ Alkmaar** @ **1.15** (Unibet) · prob 81% vs casas 80% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.98 - 1.82)  
-1 21% · X 25% · 2 53%  
-1X 47% · X2 79% · 12 75%  
-+1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 53%  
-Marcadores: 1-1 11% · 0-1 11% · 0-2 10% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Excelsior ❌❌✅✅✅ | AZ Alkmaar ✅✅➖❌❌  
-• H2H: 24 desde 2006: 5V-9E-10D · 3.3 goles/partido · +2.5 en 62%  
-• Bajas: Excelsior: 0 fuera, 3 duda; AZ Alkmaar: 2 fuera, 6 duda (Leeroy Echteld, Stije Resink)  
-• Favorito de las casas: AZ Alkmaar @ 1.80  
-📐 **Estadísticas esperadas**  
-Córners 4.4 - 5.8: total +10.5 43% · Excelsior +5.5 29% · AZ Alkmaar +4.5 63%  
-Tarjetas 1.6 - 1.5: total +3.5 38% · Excelsior +1.5 48% · AZ Alkmaar +2.5 20%  
-Faltas 10.3 - 8.8: total +21.5 29% · Excelsior +10.5 46% · AZ Alkmaar +11.5 18%  
-Tiros a puerta 3.6 - 5.9: total +10.5 36% · Excelsior +5.5 16% · AZ Alkmaar +5.5 53%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar → prob. 57%, cuota justa 1.75 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar + Menos de 5.5 córners de Excelsior → prob. 43%, cuota justa 2.35  
-
-## Excelsior vs AZ Alkmaar — 19/12 · 16:30
-
-👀 candidata · 🇳🇱 Eredivisie · **Más de 5.5 córners de Excelsior** @ **4.30** (Unibet) · prob 25% vs casas 21% · ventaja +8%
-
-- ❌ Valor: ventaja +8% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.98 - 1.82)  
-1 21% · X 25% · 2 53%  
-1X 47% · X2 79% · 12 75%  
-+1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 53%  
-Marcadores: 1-1 11% · 0-1 11% · 0-2 10% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Excelsior ❌❌✅✅✅ | AZ Alkmaar ✅✅➖❌❌  
-• H2H: 24 desde 2006: 5V-9E-10D · 3.3 goles/partido · +2.5 en 62%  
-• Bajas: Excelsior: 0 fuera, 3 duda; AZ Alkmaar: 2 fuera, 6 duda (Leeroy Echteld, Stije Resink)  
-• Favorito de las casas: AZ Alkmaar @ 1.80  
-📐 **Estadísticas esperadas**  
-Córners 4.4 - 5.8: total +10.5 43% · Excelsior +5.5 29% · AZ Alkmaar +4.5 63%  
-Tarjetas 1.6 - 1.5: total +3.5 38% · Excelsior +1.5 48% · AZ Alkmaar +2.5 20%  
-Faltas 10.3 - 8.8: total +21.5 29% · Excelsior +10.5 46% · AZ Alkmaar +11.5 18%  
-Tiros a puerta 3.6 - 5.9: total +10.5 36% · Excelsior +5.5 16% · AZ Alkmaar +5.5 53%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar → prob. 57%, cuota justa 1.75 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar + Menos de 5.5 córners de Excelsior → prob. 43%, cuota justa 2.35  
-
-## Excelsior vs AZ Alkmaar — 19/12 · 16:30
-
-👀 candidata · 🇳🇱 Eredivisie · **Menos de 5.5 córners de Excelsior** @ **1.16** (Unibet) · prob 75% vs casas 79% · ventaja -13%
-
-- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.98 - 1.82)  
-1 21% · X 25% · 2 53%  
-1X 47% · X2 79% · 12 75%  
-+1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 53%  
-Marcadores: 1-1 11% · 0-1 11% · 0-2 10% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Excelsior ❌❌✅✅✅ | AZ Alkmaar ✅✅➖❌❌  
-• H2H: 24 desde 2006: 5V-9E-10D · 3.3 goles/partido · +2.5 en 62%  
-• Bajas: Excelsior: 0 fuera, 3 duda; AZ Alkmaar: 2 fuera, 6 duda (Leeroy Echteld, Stije Resink)  
-• Favorito de las casas: AZ Alkmaar @ 1.80  
-📐 **Estadísticas esperadas**  
-Córners 4.4 - 5.8: total +10.5 43% · Excelsior +5.5 29% · AZ Alkmaar +4.5 63%  
-Tarjetas 1.6 - 1.5: total +3.5 38% · Excelsior +1.5 48% · AZ Alkmaar +2.5 20%  
-Faltas 10.3 - 8.8: total +21.5 29% · Excelsior +10.5 46% · AZ Alkmaar +11.5 18%  
-Tiros a puerta 3.6 - 5.9: total +10.5 36% · Excelsior +5.5 16% · AZ Alkmaar +5.5 53%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar → prob. 57%, cuota justa 1.75 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Excelsior + Menos de 11.5 faltas de AZ Alkmaar + Menos de 2.5 tarjetas de AZ Alkmaar + Menos de 5.5 córners de Excelsior → prob. 43%, cuota justa 2.35  
+Actualizado 19/12/2026 16:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Galatasaray vs Alanyaspor — 19/12 · 17:00
 
@@ -8725,6 +8550,306 @@ Tiros a puerta 4.4 - 3.8: total +8.5 44% · Nacional +4.5 45% · Moreirense +3.5
 🧩 Crear apuesta: Menos de 5.5 córners de Nacional + Menos de 13.5 faltas de Moreirense → prob. 39%, cuota justa 2.59 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 5.5 córners de Nacional + Menos de 13.5 faltas de Moreirense + Menos de 5.5 tarjetas + Menos de 8.5 tiros a puerta → prob. 14%, cuota justa 7.30  
 
+## Panathinaikos vs Iraklis — 20/12 · 16:30
+
+👀 candidata · 🇬🇷 Super League · **Más de 2.5 córners de Iraklis** @ **1.88** (Unibet) · prob 49% vs casas 48% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.29 - 0.66)  
+1 83% · X 13% · 2 5%  
+1X 95% · X2 17% · 12 87%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 44%  
+Marcadores: 2-0 14% · 1-0 12% · 3-0 11% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Panathinaikos ✅✅✅✅✅ | Iraklis ❌❌✅❌❌  
+• H2H: 17 desde 2005: 10V-5E-2D · 2.4 goles/partido · +2.5 en 41%  
+• Bajas: Panathinaikos: sin bajas; Iraklis: sin bajas  
+• Favorito de las casas: Panathinaikos @ 1.18  
+📐 **Estadísticas esperadas**  
+Córners 7.2 - 2.8: total +9.5 54% · Panathinaikos +4.5 77% · Iraklis +4.5 17%  
+Tarjetas 1.8 - 3.1: total +5.5 37% · Panathinaikos +2.5 26% · Iraklis +2.5 61%  
+Faltas 14.3 - 14.7: total +30.5 39% · Panathinaikos +15.5 36% · Iraklis +15.5 41%  
+Tiros a puerta 7.2 - 2.4: total +8.5 60% · Panathinaikos +4.5 81% · Iraklis +3.5 22%  
+🧩 Crear apuesta: Menos de 4.5 córners de Iraklis + Más de 4.5 tiros a puerta de Panathinaikos + Menos de 2.5 tarjetas de Panathinaikos → prob. 51%, cuota justa 1.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Iraklis + Más de 4.5 tiros a puerta de Panathinaikos + Menos de 2.5 tarjetas de Panathinaikos + Menos de 15.5 faltas de Panathinaikos + Más de 2.5 goles → prob. 21%, cuota justa 4.71  
+
+## Panathinaikos vs Iraklis — 20/12 · 16:30
+
+👀 candidata · 🇬🇷 Super League · **Menos de 2.5 córners de Iraklis** @ **1.71** (Unibet) · prob 51% vs casas 52% · ventaja -13%
+
+- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.29 - 0.66)  
+1 83% · X 13% · 2 5%  
+1X 95% · X2 17% · 12 87%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 44%  
+Marcadores: 2-0 14% · 1-0 12% · 3-0 11% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Panathinaikos ✅✅✅✅✅ | Iraklis ❌❌✅❌❌  
+• H2H: 17 desde 2005: 10V-5E-2D · 2.4 goles/partido · +2.5 en 41%  
+• Bajas: Panathinaikos: sin bajas; Iraklis: sin bajas  
+• Favorito de las casas: Panathinaikos @ 1.18  
+📐 **Estadísticas esperadas**  
+Córners 7.2 - 2.8: total +9.5 54% · Panathinaikos +4.5 77% · Iraklis +4.5 17%  
+Tarjetas 1.8 - 3.1: total +5.5 37% · Panathinaikos +2.5 26% · Iraklis +2.5 61%  
+Faltas 14.3 - 14.7: total +30.5 39% · Panathinaikos +15.5 36% · Iraklis +15.5 41%  
+Tiros a puerta 7.2 - 2.4: total +8.5 60% · Panathinaikos +4.5 81% · Iraklis +3.5 22%  
+🧩 Crear apuesta: Menos de 4.5 córners de Iraklis + Más de 4.5 tiros a puerta de Panathinaikos + Menos de 2.5 tarjetas de Panathinaikos → prob. 51%, cuota justa 1.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Iraklis + Más de 4.5 tiros a puerta de Panathinaikos + Menos de 2.5 tarjetas de Panathinaikos + Menos de 15.5 faltas de Panathinaikos + Más de 2.5 goles → prob. 21%, cuota justa 4.71  
+
+## Panathinaikos vs Iraklis — 20/12 · 16:30
+
+👀 candidata · 🇬🇷 Super League · **Más de 6.5 córners de Panathinaikos** @ **1.95** (Unibet) · prob 50% vs casas 46% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.29 - 0.66)  
+1 83% · X 13% · 2 5%  
+1X 95% · X2 17% · 12 87%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 44%  
+Marcadores: 2-0 14% · 1-0 12% · 3-0 11% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Panathinaikos ✅✅✅✅✅ | Iraklis ❌❌✅❌❌  
+• H2H: 17 desde 2005: 10V-5E-2D · 2.4 goles/partido · +2.5 en 41%  
+• Bajas: Panathinaikos: sin bajas; Iraklis: sin bajas  
+• Favorito de las casas: Panathinaikos @ 1.18  
+📐 **Estadísticas esperadas**  
+Córners 7.2 - 2.8: total +9.5 54% · Panathinaikos +4.5 77% · Iraklis +4.5 17%  
+Tarjetas 1.8 - 3.1: total +5.5 37% · Panathinaikos +2.5 26% · Iraklis +2.5 61%  
+Faltas 14.3 - 14.7: total +30.5 39% · Panathinaikos +15.5 36% · Iraklis +15.5 41%  
+Tiros a puerta 7.2 - 2.4: total +8.5 60% · Panathinaikos +4.5 81% · Iraklis +3.5 22%  
+🧩 Crear apuesta: Menos de 4.5 córners de Iraklis + Más de 4.5 tiros a puerta de Panathinaikos + Menos de 2.5 tarjetas de Panathinaikos → prob. 51%, cuota justa 1.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Iraklis + Más de 4.5 tiros a puerta de Panathinaikos + Menos de 2.5 tarjetas de Panathinaikos + Menos de 15.5 faltas de Panathinaikos + Más de 2.5 goles → prob. 21%, cuota justa 4.71  
+
+## Panathinaikos vs Iraklis — 20/12 · 16:30
+
+👀 candidata · 🇬🇷 Super League · **Menos de 6.5 córners de Panathinaikos** @ **1.66** (Unibet) · prob 50% vs casas 54% · ventaja -17%
+
+- ❌ Valor: ventaja -17% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.29 - 0.66)  
+1 83% · X 13% · 2 5%  
+1X 95% · X2 17% · 12 87%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 44%  
+Marcadores: 2-0 14% · 1-0 12% · 3-0 11% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Panathinaikos ✅✅✅✅✅ | Iraklis ❌❌✅❌❌  
+• H2H: 17 desde 2005: 10V-5E-2D · 2.4 goles/partido · +2.5 en 41%  
+• Bajas: Panathinaikos: sin bajas; Iraklis: sin bajas  
+• Favorito de las casas: Panathinaikos @ 1.18  
+📐 **Estadísticas esperadas**  
+Córners 7.2 - 2.8: total +9.5 54% · Panathinaikos +4.5 77% · Iraklis +4.5 17%  
+Tarjetas 1.8 - 3.1: total +5.5 37% · Panathinaikos +2.5 26% · Iraklis +2.5 61%  
+Faltas 14.3 - 14.7: total +30.5 39% · Panathinaikos +15.5 36% · Iraklis +15.5 41%  
+Tiros a puerta 7.2 - 2.4: total +8.5 60% · Panathinaikos +4.5 81% · Iraklis +3.5 22%  
+🧩 Crear apuesta: Menos de 4.5 córners de Iraklis + Más de 4.5 tiros a puerta de Panathinaikos + Menos de 2.5 tarjetas de Panathinaikos → prob. 51%, cuota justa 1.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Iraklis + Más de 4.5 tiros a puerta de Panathinaikos + Menos de 2.5 tarjetas de Panathinaikos + Menos de 15.5 faltas de Panathinaikos + Más de 2.5 goles → prob. 21%, cuota justa 4.71  
+
+## Panathinaikos vs Iraklis — 20/12 · 16:30
+
+👀 candidata · 🇬🇷 Super League · **Más de 10.5 córners** @ **2.60** (Unibet) · prob 38% vs casas 34% · ventaja -0%
+
+- ❌ Valor: ventaja -0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.29 - 0.66)  
+1 83% · X 13% · 2 5%  
+1X 95% · X2 17% · 12 87%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 44%  
+Marcadores: 2-0 14% · 1-0 12% · 3-0 11% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Panathinaikos ✅✅✅✅✅ | Iraklis ❌❌✅❌❌  
+• H2H: 17 desde 2005: 10V-5E-2D · 2.4 goles/partido · +2.5 en 41%  
+• Bajas: Panathinaikos: sin bajas; Iraklis: sin bajas  
+• Favorito de las casas: Panathinaikos @ 1.18  
+📐 **Estadísticas esperadas**  
+Córners 7.2 - 2.8: total +9.5 54% · Panathinaikos +4.5 77% · Iraklis +4.5 17%  
+Tarjetas 1.8 - 3.1: total +5.5 37% · Panathinaikos +2.5 26% · Iraklis +2.5 61%  
+Faltas 14.3 - 14.7: total +30.5 39% · Panathinaikos +15.5 36% · Iraklis +15.5 41%  
+Tiros a puerta 7.2 - 2.4: total +8.5 60% · Panathinaikos +4.5 81% · Iraklis +3.5 22%  
+🧩 Crear apuesta: Menos de 4.5 córners de Iraklis + Más de 4.5 tiros a puerta de Panathinaikos + Menos de 2.5 tarjetas de Panathinaikos → prob. 51%, cuota justa 1.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Iraklis + Más de 4.5 tiros a puerta de Panathinaikos + Menos de 2.5 tarjetas de Panathinaikos + Menos de 15.5 faltas de Panathinaikos + Más de 2.5 goles → prob. 21%, cuota justa 4.71  
+
+## Panathinaikos vs Iraklis — 20/12 · 16:30
+
+👀 candidata · 🇬🇷 Super League · **Menos de 10.5 córners** @ **1.37** (Unibet) · prob 62% vs casas 66% · ventaja -16%
+
+- ❌ Valor: ventaja -16% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.29 - 0.66)  
+1 83% · X 13% · 2 5%  
+1X 95% · X2 17% · 12 87%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 44%  
+Marcadores: 2-0 14% · 1-0 12% · 3-0 11% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Panathinaikos ✅✅✅✅✅ | Iraklis ❌❌✅❌❌  
+• H2H: 17 desde 2005: 10V-5E-2D · 2.4 goles/partido · +2.5 en 41%  
+• Bajas: Panathinaikos: sin bajas; Iraklis: sin bajas  
+• Favorito de las casas: Panathinaikos @ 1.18  
+📐 **Estadísticas esperadas**  
+Córners 7.2 - 2.8: total +9.5 54% · Panathinaikos +4.5 77% · Iraklis +4.5 17%  
+Tarjetas 1.8 - 3.1: total +5.5 37% · Panathinaikos +2.5 26% · Iraklis +2.5 61%  
+Faltas 14.3 - 14.7: total +30.5 39% · Panathinaikos +15.5 36% · Iraklis +15.5 41%  
+Tiros a puerta 7.2 - 2.4: total +8.5 60% · Panathinaikos +4.5 81% · Iraklis +3.5 22%  
+🧩 Crear apuesta: Menos de 4.5 córners de Iraklis + Más de 4.5 tiros a puerta de Panathinaikos + Menos de 2.5 tarjetas de Panathinaikos → prob. 51%, cuota justa 1.97 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Iraklis + Más de 4.5 tiros a puerta de Panathinaikos + Menos de 2.5 tarjetas de Panathinaikos + Menos de 15.5 faltas de Panathinaikos + Más de 2.5 goles → prob. 21%, cuota justa 4.71  
+
+## Nacional vs Moreirense — 20/12 · 16:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 7.5 córners** @ **1.41** (Unibet) · prob 66% vs casas 65% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.40 - 1.30)  
+1 38% · X 29% · 2 33%  
+1X 67% · X2 62% · 12 71%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Nacional ❌✅✅❌✅ | Moreirense ✅❌❌❌➖  
+• H2H: 16 desde 2012: 3V-3E-10D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Nacional: 2 fuera, 0 duda (Leonardo Santos, Filipe Soares); Moreirense: 0 fuera, 3 duda  
+• Favorito de las casas: Nacional @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.2: total +9.5 41% · Nacional +5.5 36% · Moreirense +4.5 40%  
+Tarjetas 2.6 - 2.7: total +5.5 43% · Nacional +2.5 47% · Moreirense +2.5 52%  
+Faltas 13.7 - 12.7: total +26.5 48% · Nacional +13.5 50% · Moreirense +13.5 40%  
+Tiros a puerta 4.4 - 3.8: total +8.5 44% · Nacional +4.5 45% · Moreirense +3.5 52%  
+🧩 Crear apuesta: Menos de 5.5 córners de Nacional + Menos de 13.5 faltas de Moreirense → prob. 39%, cuota justa 2.59 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Nacional + Menos de 13.5 faltas de Moreirense + Menos de 5.5 tarjetas + Menos de 8.5 tiros a puerta → prob. 14%, cuota justa 7.30  
+
+## Nacional vs Moreirense — 20/12 · 16:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 10.5 córners** @ **1.38** (Unibet) · prob 68% vs casas 66% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.40 - 1.30)  
+1 38% · X 29% · 2 33%  
+1X 67% · X2 62% · 12 71%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Nacional ❌✅✅❌✅ | Moreirense ✅❌❌❌➖  
+• H2H: 16 desde 2012: 3V-3E-10D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Nacional: 2 fuera, 0 duda (Leonardo Santos, Filipe Soares); Moreirense: 0 fuera, 3 duda  
+• Favorito de las casas: Nacional @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.2: total +9.5 41% · Nacional +5.5 36% · Moreirense +4.5 40%  
+Tarjetas 2.6 - 2.7: total +5.5 43% · Nacional +2.5 47% · Moreirense +2.5 52%  
+Faltas 13.7 - 12.7: total +26.5 48% · Nacional +13.5 50% · Moreirense +13.5 40%  
+Tiros a puerta 4.4 - 3.8: total +8.5 44% · Nacional +4.5 45% · Moreirense +3.5 52%  
+🧩 Crear apuesta: Menos de 5.5 córners de Nacional + Menos de 13.5 faltas de Moreirense → prob. 39%, cuota justa 2.59 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Nacional + Menos de 13.5 faltas de Moreirense + Menos de 5.5 tarjetas + Menos de 8.5 tiros a puerta → prob. 14%, cuota justa 7.30  
+
+## Nacional vs Moreirense — 20/12 · 16:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 3.5 córners de Moreirense** @ **1.66** (Unibet) · prob 56% vs casas 55% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.40 - 1.30)  
+1 38% · X 29% · 2 33%  
+1X 67% · X2 62% · 12 71%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Nacional ❌✅✅❌✅ | Moreirense ✅❌❌❌➖  
+• H2H: 16 desde 2012: 3V-3E-10D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Nacional: 2 fuera, 0 duda (Leonardo Santos, Filipe Soares); Moreirense: 0 fuera, 3 duda  
+• Favorito de las casas: Nacional @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.2: total +9.5 41% · Nacional +5.5 36% · Moreirense +4.5 40%  
+Tarjetas 2.6 - 2.7: total +5.5 43% · Nacional +2.5 47% · Moreirense +2.5 52%  
+Faltas 13.7 - 12.7: total +26.5 48% · Nacional +13.5 50% · Moreirense +13.5 40%  
+Tiros a puerta 4.4 - 3.8: total +8.5 44% · Nacional +4.5 45% · Moreirense +3.5 52%  
+🧩 Crear apuesta: Menos de 5.5 córners de Nacional + Menos de 13.5 faltas de Moreirense → prob. 39%, cuota justa 2.59 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Nacional + Menos de 13.5 faltas de Moreirense + Menos de 5.5 tarjetas + Menos de 8.5 tiros a puerta → prob. 14%, cuota justa 7.30  
+
+## Nacional vs Moreirense — 20/12 · 16:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 5.5 córners de Moreirense** @ **1.28** (Unibet) · prob 73% vs casas 71% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.40 - 1.30)  
+1 38% · X 29% · 2 33%  
+1X 67% · X2 62% · 12 71%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Nacional ❌✅✅❌✅ | Moreirense ✅❌❌❌➖  
+• H2H: 16 desde 2012: 3V-3E-10D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Nacional: 2 fuera, 0 duda (Leonardo Santos, Filipe Soares); Moreirense: 0 fuera, 3 duda  
+• Favorito de las casas: Nacional @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.2: total +9.5 41% · Nacional +5.5 36% · Moreirense +4.5 40%  
+Tarjetas 2.6 - 2.7: total +5.5 43% · Nacional +2.5 47% · Moreirense +2.5 52%  
+Faltas 13.7 - 12.7: total +26.5 48% · Nacional +13.5 50% · Moreirense +13.5 40%  
+Tiros a puerta 4.4 - 3.8: total +8.5 44% · Nacional +4.5 45% · Moreirense +3.5 52%  
+🧩 Crear apuesta: Menos de 5.5 córners de Nacional + Menos de 13.5 faltas de Moreirense → prob. 39%, cuota justa 2.59 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Nacional + Menos de 13.5 faltas de Moreirense + Menos de 5.5 tarjetas + Menos de 8.5 tiros a puerta → prob. 14%, cuota justa 7.30  
+
+## Nacional vs Moreirense — 20/12 · 16:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 3.5 córners de Nacional** @ **1.41** (Unibet) · prob 65% vs casas 65% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.40 - 1.30)  
+1 38% · X 29% · 2 33%  
+1X 67% · X2 62% · 12 71%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Nacional ❌✅✅❌✅ | Moreirense ✅❌❌❌➖  
+• H2H: 16 desde 2012: 3V-3E-10D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Nacional: 2 fuera, 0 duda (Leonardo Santos, Filipe Soares); Moreirense: 0 fuera, 3 duda  
+• Favorito de las casas: Nacional @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.2: total +9.5 41% · Nacional +5.5 36% · Moreirense +4.5 40%  
+Tarjetas 2.6 - 2.7: total +5.5 43% · Nacional +2.5 47% · Moreirense +2.5 52%  
+Faltas 13.7 - 12.7: total +26.5 48% · Nacional +13.5 50% · Moreirense +13.5 40%  
+Tiros a puerta 4.4 - 3.8: total +8.5 44% · Nacional +4.5 45% · Moreirense +3.5 52%  
+🧩 Crear apuesta: Menos de 5.5 córners de Nacional + Menos de 13.5 faltas de Moreirense → prob. 39%, cuota justa 2.59 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Nacional + Menos de 13.5 faltas de Moreirense + Menos de 5.5 tarjetas + Menos de 8.5 tiros a puerta → prob. 14%, cuota justa 7.30  
+
+## Nacional vs Moreirense — 20/12 · 16:30
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 5.5 córners de Nacional** @ **1.48** (Unibet) · prob 63% vs casas 62% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.40 - 1.30)  
+1 38% · X 29% · 2 33%  
+1X 67% · X2 62% · 12 71%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Nacional ❌✅✅❌✅ | Moreirense ✅❌❌❌➖  
+• H2H: 16 desde 2012: 3V-3E-10D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Nacional: 2 fuera, 0 duda (Leonardo Santos, Filipe Soares); Moreirense: 0 fuera, 3 duda  
+• Favorito de las casas: Nacional @ 2.60  
+📐 **Estadísticas esperadas**  
+Córners 4.8 - 4.2: total +9.5 41% · Nacional +5.5 36% · Moreirense +4.5 40%  
+Tarjetas 2.6 - 2.7: total +5.5 43% · Nacional +2.5 47% · Moreirense +2.5 52%  
+Faltas 13.7 - 12.7: total +26.5 48% · Nacional +13.5 50% · Moreirense +13.5 40%  
+Tiros a puerta 4.4 - 3.8: total +8.5 44% · Nacional +4.5 45% · Moreirense +3.5 52%  
+🧩 Crear apuesta: Menos de 5.5 córners de Nacional + Menos de 13.5 faltas de Moreirense → prob. 39%, cuota justa 2.59 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 córners de Nacional + Menos de 13.5 faltas de Moreirense + Menos de 5.5 tarjetas + Menos de 8.5 tiros a puerta → prob. 14%, cuota justa 7.30  
+
 ## Go Ahead Eagles vs Ajax — 20/12 · 16:45
 
 👀 candidata · 🇳🇱 Eredivisie · **Go Ahead Eagles +1 (hándicap asiático)** @ **1.87** (mejor del mercado) · prob 52% vs casas 52% · ventaja -2%
@@ -8749,6 +8874,163 @@ Faltas 9.0 - 10.5: total +21.5 33% · Go Ahead Eagles +10.5 30% · Ajax +11.5 36
 Tiros a puerta 5.0 - 5.9: total +10.5 52% · Go Ahead Eagles +5.5 38% · Ajax +5.5 53%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Ajax + Menos de 10.5 faltas de Go Ahead Eagles + Más de 2.5 goles → prob. 36%, cuota justa 2.74 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Ajax + Menos de 10.5 faltas de Go Ahead Eagles + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Menos de 5.5 córners de Go Ahead Eagles → prob. 13%, cuota justa 7.64  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Go Ahead Eagles + Menos de 5.5 córners de Go Ahead Eagles): cuota Unibet aprox. 1.86 (producto de piernas) · prob. 41% · ventaja -24%  
+
+## Go Ahead Eagles vs Ajax — 20/12 · 16:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 3.5 córners de Ajax** @ **1.16** (Unibet) · prob 76% vs casas 79% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.89)  
+1 20% · X 26% · 2 53%  
+1X 47% · X2 80% · 12 74%  
++1.5 86% · +2.5 66% · +3.5 44% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 1-2 9% · 2-1 7% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Go Ahead Eagles ✅❌❌✅❌ | Ajax ➖✅➖✅✅  
+• H2H: 16 desde 2013: 1V-7E-8D · 2.8 goles/partido · +2.5 en 56%  
+• Bajas: Go Ahead Eagles: 1 fuera, 3 duda (Pim Saathof); Ajax: 1 fuera, 6 duda (Anton Gaaei)  
+• Favorito de las casas: Ajax @ 1.62  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.4: total +10.5 48% · Go Ahead Eagles +5.5 41% · Ajax +4.5 58%  
+Tarjetas 1.3 - 1.6: total +3.5 35% · Go Ahead Eagles +1.5 39% · Ajax +2.5 22%  
+Faltas 9.0 - 10.5: total +21.5 33% · Go Ahead Eagles +10.5 30% · Ajax +11.5 36%  
+Tiros a puerta 5.0 - 5.9: total +10.5 52% · Go Ahead Eagles +5.5 38% · Ajax +5.5 53%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Ajax + Menos de 10.5 faltas de Go Ahead Eagles + Más de 2.5 goles → prob. 36%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Ajax + Menos de 10.5 faltas de Go Ahead Eagles + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Menos de 5.5 córners de Go Ahead Eagles → prob. 13%, cuota justa 7.64  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Go Ahead Eagles + Menos de 5.5 córners de Go Ahead Eagles): cuota Unibet aprox. 1.86 (producto de piernas) · prob. 41% · ventaja -24%  
+
+## Go Ahead Eagles vs Ajax — 20/12 · 16:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 4.5 córners de Ajax** @ **2.85** (Unibet) · prob 37% vs casas 32% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.89)  
+1 20% · X 26% · 2 53%  
+1X 47% · X2 80% · 12 74%  
++1.5 86% · +2.5 66% · +3.5 44% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 1-2 9% · 2-1 7% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Go Ahead Eagles ✅❌❌✅❌ | Ajax ➖✅➖✅✅  
+• H2H: 16 desde 2013: 1V-7E-8D · 2.8 goles/partido · +2.5 en 56%  
+• Bajas: Go Ahead Eagles: 1 fuera, 3 duda (Pim Saathof); Ajax: 1 fuera, 6 duda (Anton Gaaei)  
+• Favorito de las casas: Ajax @ 1.62  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.4: total +10.5 48% · Go Ahead Eagles +5.5 41% · Ajax +4.5 58%  
+Tarjetas 1.3 - 1.6: total +3.5 35% · Go Ahead Eagles +1.5 39% · Ajax +2.5 22%  
+Faltas 9.0 - 10.5: total +21.5 33% · Go Ahead Eagles +10.5 30% · Ajax +11.5 36%  
+Tiros a puerta 5.0 - 5.9: total +10.5 52% · Go Ahead Eagles +5.5 38% · Ajax +5.5 53%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Ajax + Menos de 10.5 faltas de Go Ahead Eagles + Más de 2.5 goles → prob. 36%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Ajax + Menos de 10.5 faltas de Go Ahead Eagles + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Menos de 5.5 córners de Go Ahead Eagles → prob. 13%, cuota justa 7.64  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Go Ahead Eagles + Menos de 5.5 córners de Go Ahead Eagles): cuota Unibet aprox. 1.86 (producto de piernas) · prob. 41% · ventaja -24%  
+
+## Go Ahead Eagles vs Ajax — 20/12 · 16:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 5.5 córners de Go Ahead Eagles** @ **2.85** (Unibet) · prob 36% vs casas 32% · ventaja +4%
+
+- ❌ Valor: ventaja +4% (mín. 8% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.89)  
+1 20% · X 26% · 2 53%  
+1X 47% · X2 80% · 12 74%  
++1.5 86% · +2.5 66% · +3.5 44% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 1-2 9% · 2-1 7% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Go Ahead Eagles ✅❌❌✅❌ | Ajax ➖✅➖✅✅  
+• H2H: 16 desde 2013: 1V-7E-8D · 2.8 goles/partido · +2.5 en 56%  
+• Bajas: Go Ahead Eagles: 1 fuera, 3 duda (Pim Saathof); Ajax: 1 fuera, 6 duda (Anton Gaaei)  
+• Favorito de las casas: Ajax @ 1.62  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.4: total +10.5 48% · Go Ahead Eagles +5.5 41% · Ajax +4.5 58%  
+Tarjetas 1.3 - 1.6: total +3.5 35% · Go Ahead Eagles +1.5 39% · Ajax +2.5 22%  
+Faltas 9.0 - 10.5: total +21.5 33% · Go Ahead Eagles +10.5 30% · Ajax +11.5 36%  
+Tiros a puerta 5.0 - 5.9: total +10.5 52% · Go Ahead Eagles +5.5 38% · Ajax +5.5 53%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Ajax + Menos de 10.5 faltas de Go Ahead Eagles + Más de 2.5 goles → prob. 36%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Ajax + Menos de 10.5 faltas de Go Ahead Eagles + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Menos de 5.5 córners de Go Ahead Eagles → prob. 13%, cuota justa 7.64  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Go Ahead Eagles + Menos de 5.5 córners de Go Ahead Eagles): cuota Unibet aprox. 1.86 (producto de piernas) · prob. 41% · ventaja -24%  
+
+## Go Ahead Eagles vs Ajax — 20/12 · 16:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 6.5 córners de Go Ahead Eagles** @ **1.18** (Unibet) · prob 74% vs casas 77% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.89)  
+1 20% · X 26% · 2 53%  
+1X 47% · X2 80% · 12 74%  
++1.5 86% · +2.5 66% · +3.5 44% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 1-2 9% · 2-1 7% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Go Ahead Eagles ✅❌❌✅❌ | Ajax ➖✅➖✅✅  
+• H2H: 16 desde 2013: 1V-7E-8D · 2.8 goles/partido · +2.5 en 56%  
+• Bajas: Go Ahead Eagles: 1 fuera, 3 duda (Pim Saathof); Ajax: 1 fuera, 6 duda (Anton Gaaei)  
+• Favorito de las casas: Ajax @ 1.62  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.4: total +10.5 48% · Go Ahead Eagles +5.5 41% · Ajax +4.5 58%  
+Tarjetas 1.3 - 1.6: total +3.5 35% · Go Ahead Eagles +1.5 39% · Ajax +2.5 22%  
+Faltas 9.0 - 10.5: total +21.5 33% · Go Ahead Eagles +10.5 30% · Ajax +11.5 36%  
+Tiros a puerta 5.0 - 5.9: total +10.5 52% · Go Ahead Eagles +5.5 38% · Ajax +5.5 53%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Ajax + Menos de 10.5 faltas de Go Ahead Eagles + Más de 2.5 goles → prob. 36%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Ajax + Menos de 10.5 faltas de Go Ahead Eagles + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Menos de 5.5 córners de Go Ahead Eagles → prob. 13%, cuota justa 7.64  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Go Ahead Eagles + Menos de 5.5 córners de Go Ahead Eagles): cuota Unibet aprox. 1.86 (producto de piernas) · prob. 41% · ventaja -24%  
+
+## Go Ahead Eagles vs Ajax — 20/12 · 16:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 8.5 córners** @ **1.30** (Unibet) · prob 71% vs casas 71% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.89)  
+1 20% · X 26% · 2 53%  
+1X 47% · X2 80% · 12 74%  
++1.5 86% · +2.5 66% · +3.5 44% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 1-2 9% · 2-1 7% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Go Ahead Eagles ✅❌❌✅❌ | Ajax ➖✅➖✅✅  
+• H2H: 16 desde 2013: 1V-7E-8D · 2.8 goles/partido · +2.5 en 56%  
+• Bajas: Go Ahead Eagles: 1 fuera, 3 duda (Pim Saathof); Ajax: 1 fuera, 6 duda (Anton Gaaei)  
+• Favorito de las casas: Ajax @ 1.62  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.4: total +10.5 48% · Go Ahead Eagles +5.5 41% · Ajax +4.5 58%  
+Tarjetas 1.3 - 1.6: total +3.5 35% · Go Ahead Eagles +1.5 39% · Ajax +2.5 22%  
+Faltas 9.0 - 10.5: total +21.5 33% · Go Ahead Eagles +10.5 30% · Ajax +11.5 36%  
+Tiros a puerta 5.0 - 5.9: total +10.5 52% · Go Ahead Eagles +5.5 38% · Ajax +5.5 53%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Ajax + Menos de 10.5 faltas de Go Ahead Eagles + Más de 2.5 goles → prob. 36%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Ajax + Menos de 10.5 faltas de Go Ahead Eagles + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Menos de 5.5 córners de Go Ahead Eagles → prob. 13%, cuota justa 7.64  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Go Ahead Eagles + Menos de 5.5 córners de Go Ahead Eagles): cuota Unibet aprox. 1.86 (producto de piernas) · prob. 41% · ventaja -24%  
+
+## Go Ahead Eagles vs Ajax — 20/12 · 16:45
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 12.5 córners** @ **1.35** (Unibet) · prob 70% vs casas 68% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.50 - 1.89)  
+1 20% · X 26% · 2 53%  
+1X 47% · X2 80% · 12 74%  
++1.5 86% · +2.5 66% · +3.5 44% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 1-2 9% · 2-1 7% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Go Ahead Eagles ✅❌❌✅❌ | Ajax ➖✅➖✅✅  
+• H2H: 16 desde 2013: 1V-7E-8D · 2.8 goles/partido · +2.5 en 56%  
+• Bajas: Go Ahead Eagles: 1 fuera, 3 duda (Pim Saathof); Ajax: 1 fuera, 6 duda (Anton Gaaei)  
+• Favorito de las casas: Ajax @ 1.62  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 5.4: total +10.5 48% · Go Ahead Eagles +5.5 41% · Ajax +4.5 58%  
+Tarjetas 1.3 - 1.6: total +3.5 35% · Go Ahead Eagles +1.5 39% · Ajax +2.5 22%  
+Faltas 9.0 - 10.5: total +21.5 33% · Go Ahead Eagles +10.5 30% · Ajax +11.5 36%  
+Tiros a puerta 5.0 - 5.9: total +10.5 52% · Go Ahead Eagles +5.5 38% · Ajax +5.5 53%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Ajax + Menos de 10.5 faltas de Go Ahead Eagles + Más de 2.5 goles → prob. 36%, cuota justa 2.74 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Ajax + Menos de 10.5 faltas de Go Ahead Eagles + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Menos de 5.5 córners de Go Ahead Eagles → prob. 13%, cuota justa 7.64  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Go Ahead Eagles + Menos de 5.5 córners de Go Ahead Eagles): cuota Unibet aprox. 1.86 (producto de piernas) · prob. 41% · ventaja -24%  
 
 ## Besiktas vs Rizespor — 20/12 · 17:00
 
