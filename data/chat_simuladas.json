@@ -6639,7 +6639,10 @@
     "away": "Genk",
     "txt": "Gana Charleroi",
     "odds": 2.53,
-    "p": 0.4148
+    "p": 0.4148,
+    "ok": false,
+    "por": "ganó Genk, acabó 2-3",
+    "clv": -0.01
    },
    {
     "code": null,
@@ -6665,8 +6668,8 @@
   "odds": 13.34,
   "p": 0.10084457860519999,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  }
 ]
