@@ -1137,9 +1137,6 @@
   "cbb|2026-12-22|Arizona Wildcats|Northern Illinois Huskies",
   "cbb|2026-12-22|Illinois State Redbirds|Belmont Bruins",
   "cbb|2026-12-22|Montana Grizzlies|Providence (MT) Argonauts",
-  "fc|2426018",
-  "fc|2426800",
-  "fc|2425355",
   "fc|2426020",
   "fc|2425358",
   "fc|2425361",
@@ -2139,7 +2136,10 @@
   "fc|2438230",
   "fc|2438010",
   "fc|2438011",
-  "fc|2438220"
+  "fc|2438220",
+  "fc|2438013",
+  "fc|2438012",
+  "fc|2438334"
  ],
  "signals": [
   {
@@ -38618,6 +38618,39 @@
    "bajas": "",
    "considered": true,
    "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "rostyk",
+   "odds": 1.27,
+   "book": "cuota justa (sin casa)",
+   "implied": 0.787,
+   "edge": 0.0,
+   "p": 0.787,
+   "key": "fc|2438334",
+   "match": "rostyk vs k0mych",
+   "start": "2026-12-19T02:26:00+00:00",
+   "league": "🎮⚽ FC 27 · LaLiga 2x6",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 108.828 partidos)",
+    "Goles esperados: rostyk 6.06 · k0mych 3.76",
+    "Ganador: rostyk 79% · empate 9% · k0mych 12%",
+    "Total: más de 9.5 goles 52% · menos 48%",
+    "Hándicap rostyk: −1.5 60% · −2.5 47%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: rostyk ✅➖✅❌✅ | k0mych ❌❌❌❌❌",
+    "• Partidos: rostyk 572 | k0mych 584",
+    "• Liga: LaLiga 2x6",
+    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
+   ],
+   "context": "EA FC Esoccer Battle rostyk vs k0mych (LaLiga 2x6): goles esperados 6.06-3.76, 1X2 79%/9%/12%. Sin cuotas de casa.",
+   "captured": "2026-12-19T00:48",
+   "version": "812ec0d",
+   "bajas": "",
+   "considered": true,
+   "placed": false
   }
  ],
  "bank": {
@@ -55295,7 +55328,7 @@
   "SP2|2026-12-19|Almeria|Valladolid",
   "P1|2026-12-19|Arouca|Casa Pia"
  ],
- "paper_sent": "2026-12-18T00:37:19.802368+00:00",
+ "paper_sent": "2026-12-19T00:48:06.653290+00:00",
  "sgp_res_n": 2281,
  "nba_props_ok": [
   "nba|2026-11-05|New York Knicks|Chicago Bulls",
