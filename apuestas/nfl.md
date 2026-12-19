@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 19/12/2026 22:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 19/12/2026 22:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Philadelphia Eagles vs Seattle Seahawks — 19/12 · 23:00
 
