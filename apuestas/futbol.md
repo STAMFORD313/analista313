@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 04:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 19/12/2026 04:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Chiba vs Cerezo Osaka — 19/12 · 05:00
 
