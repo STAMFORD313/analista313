@@ -1,42 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 06:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Kashima Antlers vs Verdy — 19/12 · 07:00
-
-👀 candidata · 🇯🇵 J1 League · **Gana Kashima Antlers** @ **1.56** (Bet365) · prob 60% vs casas 60% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.49 - 0.64)  
-1 61% · X 23% · 2 15%  
-1X 85% · X2 39% · 12 77%  
-+1.5 63% · +2.5 36% · +3.5 17% · Ambos marcan 37%  
-Marcadores: 1-0 17% · 2-0 13% · 0-0 13% · 1-1 12%  
-🔎 **Claves**  
-• Forma: Kashima Antlers ➖➖❌❌✅ | Verdy ➖❌❌✅❌  
-• H2H: 5 desde 2024: 3V-1E-1D · 3.2 goles/partido · +2.5 en 60%  
-• Bajas: Kashima Antlers: sin bajas; Verdy: sin bajas  
-• Favorito de las casas: Kashima Antlers @ 1.56  
-
-## Vissel Kobe vs Yokohama F. Marinos — 19/12 · 07:00
-
-👀 candidata · 🇯🇵 J1 League · **Gana Yokohama F. Marinos** @ **3.60** (Bet365) · prob 26% vs casas 26% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.50 - 1.09)  
-1 46% · X 27% · 2 27%  
-1X 73% · X2 54% · 12 73%  
-+1.5 74% · +2.5 48% · +3.5 26% · Ambos marcan 52%  
-Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Vissel Kobe ➖❌✅✅❌ | Yokohama F. Marinos ➖✅➖➖✅  
-• H2H: 27 desde 2012: 6V-4E-17D · 2.8 goles/partido · +2.5 en 52%  
-• Bajas: Vissel Kobe: sin bajas; Yokohama F. Marinos: sin bajas  
-• Favorito de las casas: Vissel Kobe @ 1.86  
+Actualizado 19/12/2026 07:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Gamba Osaka vs Machida — 19/12 · 08:00
 
