@@ -1,181 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 16:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Galatasaray vs Alanyaspor — 19/12 · 17:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Gana Galatasaray** @ **1.21** (Bwin) · prob 81% vs casas 81% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.62 - 0.85)  
-1 83% · X 12% · 2 5%  
-1X 95% · X2 17% · 12 88%  
-+1.5 86% · +2.5 67% · +3.5 46% · Ambos marcan 53%  
-Marcadores: 2-0 11% · 3-0 9% · 2-1 9% · 3-1 8%  
-🔎 **Claves**  
-• Forma: Galatasaray ✅✅➖✅✅ | Alanyaspor ❌❌❌➖❌  
-• H2H: 20 desde 2016: 14V-3E-3D · 3.2 goles/partido · +2.5 en 60%  
-• Bajas: Galatasaray: 1 fuera, 1 duda (Davinson Sanchez); Alanyaspor: 4 fuera, 0 duda (Nuno Lima, Nuno Lima, Meschack Elia)  
-• Favorito de las casas: Galatasaray @ 1.21  
-📐 **Estadísticas esperadas**  
-Córners 7.1 - 2.8: total +9.5 53% · Galatasaray +5.5 65% · Alanyaspor +4.5 18%  
-Tarjetas 1.9 - 2.7: total +4.5 48% · Galatasaray +2.5 31% · Alanyaspor +2.5 50%  
-Faltas 13.3 - 11.7: total +26.5 38% · Galatasaray +13.5 46% · Alanyaspor +13.5 30%  
-Tiros a puerta 7.8 - 2.8: total +9.5 60% · Galatasaray +5.5 75% · Alanyaspor +4.5 16%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor → prob. 49%, cuota justa 2.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 23%, cuota justa 4.37  
-
-## Galatasaray vs Alanyaspor — 19/12 · 17:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Más de 8.5 córners** @ **1.48** (Unibet) · prob 63% vs casas 62% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.62 - 0.85)  
-1 83% · X 12% · 2 5%  
-1X 95% · X2 17% · 12 88%  
-+1.5 86% · +2.5 67% · +3.5 46% · Ambos marcan 53%  
-Marcadores: 2-0 11% · 3-0 9% · 2-1 9% · 3-1 8%  
-🔎 **Claves**  
-• Forma: Galatasaray ✅✅➖✅✅ | Alanyaspor ❌❌❌➖❌  
-• H2H: 20 desde 2016: 14V-3E-3D · 3.2 goles/partido · +2.5 en 60%  
-• Bajas: Galatasaray: 1 fuera, 1 duda (Davinson Sanchez); Alanyaspor: 4 fuera, 0 duda (Nuno Lima, Nuno Lima, Meschack Elia)  
-• Favorito de las casas: Galatasaray @ 1.21  
-📐 **Estadísticas esperadas**  
-Córners 7.1 - 2.8: total +9.5 53% · Galatasaray +5.5 65% · Alanyaspor +4.5 18%  
-Tarjetas 1.9 - 2.7: total +4.5 48% · Galatasaray +2.5 31% · Alanyaspor +2.5 50%  
-Faltas 13.3 - 11.7: total +26.5 38% · Galatasaray +13.5 46% · Alanyaspor +13.5 30%  
-Tiros a puerta 7.8 - 2.8: total +9.5 60% · Galatasaray +5.5 75% · Alanyaspor +4.5 16%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor → prob. 49%, cuota justa 2.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 23%, cuota justa 4.37  
-
-## Galatasaray vs Alanyaspor — 19/12 · 17:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Menos de 11.5 córners** @ **1.36** (Unibet) · prob 68% vs casas 67% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.62 - 0.85)  
-1 83% · X 12% · 2 5%  
-1X 95% · X2 17% · 12 88%  
-+1.5 86% · +2.5 67% · +3.5 46% · Ambos marcan 53%  
-Marcadores: 2-0 11% · 3-0 9% · 2-1 9% · 3-1 8%  
-🔎 **Claves**  
-• Forma: Galatasaray ✅✅➖✅✅ | Alanyaspor ❌❌❌➖❌  
-• H2H: 20 desde 2016: 14V-3E-3D · 3.2 goles/partido · +2.5 en 60%  
-• Bajas: Galatasaray: 1 fuera, 1 duda (Davinson Sanchez); Alanyaspor: 4 fuera, 0 duda (Nuno Lima, Nuno Lima, Meschack Elia)  
-• Favorito de las casas: Galatasaray @ 1.21  
-📐 **Estadísticas esperadas**  
-Córners 7.1 - 2.8: total +9.5 53% · Galatasaray +5.5 65% · Alanyaspor +4.5 18%  
-Tarjetas 1.9 - 2.7: total +4.5 48% · Galatasaray +2.5 31% · Alanyaspor +2.5 50%  
-Faltas 13.3 - 11.7: total +26.5 38% · Galatasaray +13.5 46% · Alanyaspor +13.5 30%  
-Tiros a puerta 7.8 - 2.8: total +9.5 60% · Galatasaray +5.5 75% · Alanyaspor +4.5 16%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor → prob. 49%, cuota justa 2.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 23%, cuota justa 4.37  
-
-## Galatasaray vs Alanyaspor — 19/12 · 17:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Más de 2.5 córners de Alanyaspor** @ **1.68** (Unibet) · prob 53% vs casas 54% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.62 - 0.85)  
-1 83% · X 12% · 2 5%  
-1X 95% · X2 17% · 12 88%  
-+1.5 86% · +2.5 67% · +3.5 46% · Ambos marcan 53%  
-Marcadores: 2-0 11% · 3-0 9% · 2-1 9% · 3-1 8%  
-🔎 **Claves**  
-• Forma: Galatasaray ✅✅➖✅✅ | Alanyaspor ❌❌❌➖❌  
-• H2H: 20 desde 2016: 14V-3E-3D · 3.2 goles/partido · +2.5 en 60%  
-• Bajas: Galatasaray: 1 fuera, 1 duda (Davinson Sanchez); Alanyaspor: 4 fuera, 0 duda (Nuno Lima, Nuno Lima, Meschack Elia)  
-• Favorito de las casas: Galatasaray @ 1.21  
-📐 **Estadísticas esperadas**  
-Córners 7.1 - 2.8: total +9.5 53% · Galatasaray +5.5 65% · Alanyaspor +4.5 18%  
-Tarjetas 1.9 - 2.7: total +4.5 48% · Galatasaray +2.5 31% · Alanyaspor +2.5 50%  
-Faltas 13.3 - 11.7: total +26.5 38% · Galatasaray +13.5 46% · Alanyaspor +13.5 30%  
-Tiros a puerta 7.8 - 2.8: total +9.5 60% · Galatasaray +5.5 75% · Alanyaspor +4.5 16%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor → prob. 49%, cuota justa 2.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 23%, cuota justa 4.37  
-
-## Galatasaray vs Alanyaspor — 19/12 · 17:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Menos de 3.5 córners de Alanyaspor** @ **1.46** (Unibet) · prob 66% vs casas 63% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.62 - 0.85)  
-1 83% · X 12% · 2 5%  
-1X 95% · X2 17% · 12 88%  
-+1.5 86% · +2.5 67% · +3.5 46% · Ambos marcan 53%  
-Marcadores: 2-0 11% · 3-0 9% · 2-1 9% · 3-1 8%  
-🔎 **Claves**  
-• Forma: Galatasaray ✅✅➖✅✅ | Alanyaspor ❌❌❌➖❌  
-• H2H: 20 desde 2016: 14V-3E-3D · 3.2 goles/partido · +2.5 en 60%  
-• Bajas: Galatasaray: 1 fuera, 1 duda (Davinson Sanchez); Alanyaspor: 4 fuera, 0 duda (Nuno Lima, Nuno Lima, Meschack Elia)  
-• Favorito de las casas: Galatasaray @ 1.21  
-📐 **Estadísticas esperadas**  
-Córners 7.1 - 2.8: total +9.5 53% · Galatasaray +5.5 65% · Alanyaspor +4.5 18%  
-Tarjetas 1.9 - 2.7: total +4.5 48% · Galatasaray +2.5 31% · Alanyaspor +2.5 50%  
-Faltas 13.3 - 11.7: total +26.5 38% · Galatasaray +13.5 46% · Alanyaspor +13.5 30%  
-Tiros a puerta 7.8 - 2.8: total +9.5 60% · Galatasaray +5.5 75% · Alanyaspor +4.5 16%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor → prob. 49%, cuota justa 2.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 23%, cuota justa 4.37  
-
-## Galatasaray vs Alanyaspor — 19/12 · 17:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Más de 6.5 córners de Galatasaray** @ **1.83** (Unibet) · prob 52% vs casas 50% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.62 - 0.85)  
-1 83% · X 12% · 2 5%  
-1X 95% · X2 17% · 12 88%  
-+1.5 86% · +2.5 67% · +3.5 46% · Ambos marcan 53%  
-Marcadores: 2-0 11% · 3-0 9% · 2-1 9% · 3-1 8%  
-🔎 **Claves**  
-• Forma: Galatasaray ✅✅➖✅✅ | Alanyaspor ❌❌❌➖❌  
-• H2H: 20 desde 2016: 14V-3E-3D · 3.2 goles/partido · +2.5 en 60%  
-• Bajas: Galatasaray: 1 fuera, 1 duda (Davinson Sanchez); Alanyaspor: 4 fuera, 0 duda (Nuno Lima, Nuno Lima, Meschack Elia)  
-• Favorito de las casas: Galatasaray @ 1.21  
-📐 **Estadísticas esperadas**  
-Córners 7.1 - 2.8: total +9.5 53% · Galatasaray +5.5 65% · Alanyaspor +4.5 18%  
-Tarjetas 1.9 - 2.7: total +4.5 48% · Galatasaray +2.5 31% · Alanyaspor +2.5 50%  
-Faltas 13.3 - 11.7: total +26.5 38% · Galatasaray +13.5 46% · Alanyaspor +13.5 30%  
-Tiros a puerta 7.8 - 2.8: total +9.5 60% · Galatasaray +5.5 75% · Alanyaspor +4.5 16%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor → prob. 49%, cuota justa 2.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 23%, cuota justa 4.37  
-
-## Galatasaray vs Alanyaspor — 19/12 · 17:00
-
-👀 candidata · 🇹🇷 Süper Lig · **Menos de 8.5 córners de Galatasaray** @ **1.32** (Unibet) · prob 69% vs casas 70% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.62 - 0.85)  
-1 83% · X 12% · 2 5%  
-1X 95% · X2 17% · 12 88%  
-+1.5 86% · +2.5 67% · +3.5 46% · Ambos marcan 53%  
-Marcadores: 2-0 11% · 3-0 9% · 2-1 9% · 3-1 8%  
-🔎 **Claves**  
-• Forma: Galatasaray ✅✅➖✅✅ | Alanyaspor ❌❌❌➖❌  
-• H2H: 20 desde 2016: 14V-3E-3D · 3.2 goles/partido · +2.5 en 60%  
-• Bajas: Galatasaray: 1 fuera, 1 duda (Davinson Sanchez); Alanyaspor: 4 fuera, 0 duda (Nuno Lima, Nuno Lima, Meschack Elia)  
-• Favorito de las casas: Galatasaray @ 1.21  
-📐 **Estadísticas esperadas**  
-Córners 7.1 - 2.8: total +9.5 53% · Galatasaray +5.5 65% · Alanyaspor +4.5 18%  
-Tarjetas 1.9 - 2.7: total +4.5 48% · Galatasaray +2.5 31% · Alanyaspor +2.5 50%  
-Faltas 13.3 - 11.7: total +26.5 38% · Galatasaray +13.5 46% · Alanyaspor +13.5 30%  
-Tiros a puerta 7.8 - 2.8: total +9.5 60% · Galatasaray +5.5 75% · Alanyaspor +4.5 16%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor → prob. 49%, cuota justa 2.04 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Alanyaspor + Menos de 4.5 córners de Alanyaspor + Menos de 13.5 faltas de Alanyaspor + Menos de 2.5 tarjetas de Galatasaray + Más de 2.5 goles → prob. 23%, cuota justa 4.37  
+Actualizado 19/12/2026 17:04 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Empoli vs Sampdoria — 19/12 · 17:15
 
@@ -9056,6 +8881,163 @@ Faltas 12.9 - 12.7: total +26.5 42% · Besiktas +13.5 42% · Rizespor +13.5 40%
 Tiros a puerta 7.7 - 3.2: total +9.5 63% · Besiktas +5.5 74% · Rizespor +4.5 22%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Rizespor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Rizespor → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Rizespor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Rizespor + Más de 2.5 goles + Menos de 13.5 faltas de Rizespor → prob. 15%, cuota justa 6.55  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Rizespor + Más de 2.5 goles): cuota Unibet aprox. 1.68 (producto de piernas) · prob. 45% · ventaja -25%  
+
+## Besiktas vs Rizespor — 20/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 5.5 córners de Besiktas** @ **1.47** (Unibet) · prob 61% vs casas 62% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.08 - 1.05)  
+1 64% · X 22% · 2 14%  
+1X 86% · X2 36% · 12 78%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 57%  
+Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Besiktas ✅✅➖✅✅ | Rizespor ✅✅✅❌✅  
+• H2H: 28 desde 2005: 17V-8E-3D · 2.9 goles/partido · +2.5 en 54%  
+• Bajas: Besiktas: 2 fuera, 0 duda (Emmanuel Agbadou, Leandro Trossard); Rizespor: 0 fuera, 4 duda  
+• Favorito de las casas: Besiktas @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 6.6 - 3.4: total +9.5 53% · Besiktas +5.5 59% · Rizespor +4.5 27%  
+Tarjetas 1.8 - 2.8: total +4.5 48% · Besiktas +2.5 26% · Rizespor +2.5 54%  
+Faltas 12.9 - 12.7: total +26.5 42% · Besiktas +13.5 42% · Rizespor +13.5 40%  
+Tiros a puerta 7.7 - 3.2: total +9.5 63% · Besiktas +5.5 74% · Rizespor +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Rizespor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Rizespor → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Rizespor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Rizespor + Más de 2.5 goles + Menos de 13.5 faltas de Rizespor → prob. 15%, cuota justa 6.55  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Rizespor + Más de 2.5 goles): cuota Unibet aprox. 1.68 (producto de piernas) · prob. 45% · ventaja -25%  
+
+## Besiktas vs Rizespor — 20/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 7.5 córners de Besiktas** @ **1.56** (Unibet) · prob 62% vs casas 59% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.08 - 1.05)  
+1 64% · X 22% · 2 14%  
+1X 86% · X2 36% · 12 78%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 57%  
+Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Besiktas ✅✅➖✅✅ | Rizespor ✅✅✅❌✅  
+• H2H: 28 desde 2005: 17V-8E-3D · 2.9 goles/partido · +2.5 en 54%  
+• Bajas: Besiktas: 2 fuera, 0 duda (Emmanuel Agbadou, Leandro Trossard); Rizespor: 0 fuera, 4 duda  
+• Favorito de las casas: Besiktas @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 6.6 - 3.4: total +9.5 53% · Besiktas +5.5 59% · Rizespor +4.5 27%  
+Tarjetas 1.8 - 2.8: total +4.5 48% · Besiktas +2.5 26% · Rizespor +2.5 54%  
+Faltas 12.9 - 12.7: total +26.5 42% · Besiktas +13.5 42% · Rizespor +13.5 40%  
+Tiros a puerta 7.7 - 3.2: total +9.5 63% · Besiktas +5.5 74% · Rizespor +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Rizespor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Rizespor → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Rizespor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Rizespor + Más de 2.5 goles + Menos de 13.5 faltas de Rizespor → prob. 15%, cuota justa 6.55  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Rizespor + Más de 2.5 goles): cuota Unibet aprox. 1.68 (producto de piernas) · prob. 45% · ventaja -25%  
+
+## Besiktas vs Rizespor — 20/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 3.5 córners de Rizespor** @ **2.28** (Unibet) · prob 42% vs casas 40% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.08 - 1.05)  
+1 64% · X 22% · 2 14%  
+1X 86% · X2 36% · 12 78%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 57%  
+Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Besiktas ✅✅➖✅✅ | Rizespor ✅✅✅❌✅  
+• H2H: 28 desde 2005: 17V-8E-3D · 2.9 goles/partido · +2.5 en 54%  
+• Bajas: Besiktas: 2 fuera, 0 duda (Emmanuel Agbadou, Leandro Trossard); Rizespor: 0 fuera, 4 duda  
+• Favorito de las casas: Besiktas @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 6.6 - 3.4: total +9.5 53% · Besiktas +5.5 59% · Rizespor +4.5 27%  
+Tarjetas 1.8 - 2.8: total +4.5 48% · Besiktas +2.5 26% · Rizespor +2.5 54%  
+Faltas 12.9 - 12.7: total +26.5 42% · Besiktas +13.5 42% · Rizespor +13.5 40%  
+Tiros a puerta 7.7 - 3.2: total +9.5 63% · Besiktas +5.5 74% · Rizespor +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Rizespor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Rizespor → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Rizespor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Rizespor + Más de 2.5 goles + Menos de 13.5 faltas de Rizespor → prob. 15%, cuota justa 6.55  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Rizespor + Más de 2.5 goles): cuota Unibet aprox. 1.68 (producto de piernas) · prob. 45% · ventaja -25%  
+
+## Besiktas vs Rizespor — 20/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 4.5 córners de Rizespor** @ **1.25** (Unibet) · prob 73% vs casas 73% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.08 - 1.05)  
+1 64% · X 22% · 2 14%  
+1X 86% · X2 36% · 12 78%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 57%  
+Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Besiktas ✅✅➖✅✅ | Rizespor ✅✅✅❌✅  
+• H2H: 28 desde 2005: 17V-8E-3D · 2.9 goles/partido · +2.5 en 54%  
+• Bajas: Besiktas: 2 fuera, 0 duda (Emmanuel Agbadou, Leandro Trossard); Rizespor: 0 fuera, 4 duda  
+• Favorito de las casas: Besiktas @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 6.6 - 3.4: total +9.5 53% · Besiktas +5.5 59% · Rizespor +4.5 27%  
+Tarjetas 1.8 - 2.8: total +4.5 48% · Besiktas +2.5 26% · Rizespor +2.5 54%  
+Faltas 12.9 - 12.7: total +26.5 42% · Besiktas +13.5 42% · Rizespor +13.5 40%  
+Tiros a puerta 7.7 - 3.2: total +9.5 63% · Besiktas +5.5 74% · Rizespor +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Rizespor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Rizespor → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Rizespor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Rizespor + Más de 2.5 goles + Menos de 13.5 faltas de Rizespor → prob. 15%, cuota justa 6.55  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Rizespor + Más de 2.5 goles): cuota Unibet aprox. 1.68 (producto de piernas) · prob. 45% · ventaja -25%  
+
+## Besiktas vs Rizespor — 20/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 8.5 córners** @ **1.42** (Unibet) · prob 65% vs casas 65% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.08 - 1.05)  
+1 64% · X 22% · 2 14%  
+1X 86% · X2 36% · 12 78%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 57%  
+Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Besiktas ✅✅➖✅✅ | Rizespor ✅✅✅❌✅  
+• H2H: 28 desde 2005: 17V-8E-3D · 2.9 goles/partido · +2.5 en 54%  
+• Bajas: Besiktas: 2 fuera, 0 duda (Emmanuel Agbadou, Leandro Trossard); Rizespor: 0 fuera, 4 duda  
+• Favorito de las casas: Besiktas @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 6.6 - 3.4: total +9.5 53% · Besiktas +5.5 59% · Rizespor +4.5 27%  
+Tarjetas 1.8 - 2.8: total +4.5 48% · Besiktas +2.5 26% · Rizespor +2.5 54%  
+Faltas 12.9 - 12.7: total +26.5 42% · Besiktas +13.5 42% · Rizespor +13.5 40%  
+Tiros a puerta 7.7 - 3.2: total +9.5 63% · Besiktas +5.5 74% · Rizespor +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Rizespor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Rizespor → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Rizespor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Rizespor + Más de 2.5 goles + Menos de 13.5 faltas de Rizespor → prob. 15%, cuota justa 6.55  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Rizespor + Más de 2.5 goles): cuota Unibet aprox. 1.68 (producto de piernas) · prob. 45% · ventaja -25%  
+
+## Besiktas vs Rizespor — 20/12 · 17:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 11.5 córners** @ **1.42** (Unibet) · prob 67% vs casas 65% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.08 - 1.05)  
+1 64% · X 22% · 2 14%  
+1X 86% · X2 36% · 12 78%  
++1.5 82% · +2.5 60% · +3.5 38% · Ambos marcan 57%  
+Marcadores: 1-1 10% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Besiktas ✅✅➖✅✅ | Rizespor ✅✅✅❌✅  
+• H2H: 28 desde 2005: 17V-8E-3D · 2.9 goles/partido · +2.5 en 54%  
+• Bajas: Besiktas: 2 fuera, 0 duda (Emmanuel Agbadou, Leandro Trossard); Rizespor: 0 fuera, 4 duda  
+• Favorito de las casas: Besiktas @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 6.6 - 3.4: total +9.5 53% · Besiktas +5.5 59% · Rizespor +4.5 27%  
+Tarjetas 1.8 - 2.8: total +4.5 48% · Besiktas +2.5 26% · Rizespor +2.5 54%  
+Faltas 12.9 - 12.7: total +26.5 42% · Besiktas +13.5 42% · Rizespor +13.5 40%  
+Tiros a puerta 7.7 - 3.2: total +9.5 63% · Besiktas +5.5 74% · Rizespor +4.5 22%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Rizespor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Rizespor → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Rizespor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Rizespor + Más de 2.5 goles + Menos de 13.5 faltas de Rizespor → prob. 15%, cuota justa 6.55  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Rizespor + Más de 2.5 goles): cuota Unibet aprox. 1.68 (producto de piernas) · prob. 45% · ventaja -25%  
 
 ## Palermo vs Virtus Entella — 20/12 · 17:15
 

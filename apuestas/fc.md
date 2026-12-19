@@ -1,24 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 19/12/2026 16:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## CIDCUDI vs berg — 19/12 · 17:02
-
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana berg** @ **1.33** (cuota justa (sin casa)) · prob 75% vs casas 75% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 109.526 partidos)  
-Goles esperados: CIDCUDI 2.32 · berg 4.20  
-Ganador: CIDCUDI 12% · empate 12% · berg 75%  
-Total: más de 6.5 goles 48% · menos 52%  
-Hándicap berg: −1.5 55% · −2.5 39%  
-🔎 **Claves**  
-• Forma: CIDCUDI ✅❌➖❌✅ | berg ✅✅✅✅✅  
-• Partidos: CIDCUDI 563 | berg 1630  
-• Liga: Eredivisie  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+Actualizado 19/12/2026 17:04 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Lukapaja vs DEKSON — 19/12 · 17:13
 
