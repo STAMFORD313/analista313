@@ -6537,7 +6537,10 @@
     "away": "Terengganu FA",
     "txt": "Gana Terengganu FA",
     "odds": 2.48,
-    "p": 0.4305
+    "p": 0.4305,
+    "ok": true,
+    "por": "ganó Terengganu FA, acabó 1-2",
+    "clv": 0.11
    }
   ],
   "odds": 12.06,
