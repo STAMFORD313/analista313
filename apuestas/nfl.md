@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 19/12/2026 01:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## BYU Cougars vs Indiana Hoosiers — 19/12 · 02:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 43.5 puntos** @ **1.85** (DraftKings) · prob 52% vs casas 52% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **47.5** puntos · línea 43.5  
-Más 52% · Menos 48%  
-🔎 **Claves**  
-• Forma: BYU Cougars ✅✅✅❌✅ | Indiana Hoosiers ✅✅❌✅✅  
-• H2H: sin precedentes  
-• Bajas: BYU Cougars: sin bajas; Indiana Hoosiers: sin bajas  
-
-## BYU Cougars vs Indiana Hoosiers — 19/12 · 02:00
-
-👀 candidata · 🏈 NCAA Football · **BYU Cougars -1.5** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: BYU Cougars cubre -1.5 con prob. 51% (casas 51%)  
-🔎 **Claves**  
-• Forma: BYU Cougars ✅✅✅❌✅ | Indiana Hoosiers ✅✅❌✅✅  
-• H2H: sin precedentes  
-• Bajas: BYU Cougars: sin bajas; Indiana Hoosiers: sin bajas  
-
-## BYU Cougars vs Indiana Hoosiers — 19/12 · 02:00
-
-👀 candidata · 🏈 NCAA Football · **Gana BYU Cougars** @ **1.80** (DraftKings) · prob 53% vs casas 53% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana BYU Cougars 23% · Gana Indiana Hoosiers 77%  
-Casas: BYU Cougars 53% · Indiana Hoosiers 47%  
-Hándicap BYU -1.5 · Total puntos 43.5  
-🔎 **Claves**  
-• Forma: BYU Cougars ✅✅✅❌✅ | Indiana Hoosiers ✅✅❌✅✅  
-• H2H: sin precedentes  
-• Bajas: BYU Cougars: sin bajas; Indiana Hoosiers: sin bajas  
-• Favorito de las casas: BYU Cougars @ 1.80  
+Actualizado 19/12/2026 02:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Tennessee Volunteers vs Iowa Hawkeyes — 19/12 · 18:00
 
