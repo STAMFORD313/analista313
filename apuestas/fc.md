@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 19/12/2026 14:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 19/12/2026 14:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Jekunam vs MeLToSik — 19/12 · 14:28
+## Maslja vs Jokadinho — 19/12 · 14:58
 
-👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Jekunam** @ **2.16** (Unibet) · prob 52% vs casas 40% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Jokadinho** @ **2.75** (Unibet) · prob 46% vs casas 32% · ventaja +26%
 
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +26% (mín. 15% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 109.441 partidos)  
-Goles esperados: Jekunam 2.71 · MeLToSik 2.15  
-Ganador: Jekunam 52% · empate 20% · MeLToSik 28%  
-Total: más de 4.5 goles 54% · menos 46%  
-Hándicap Jekunam: −1.5 33% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 109.467 partidos)  
+Goles esperados: Maslja 3.34 · Jokadinho 3.64  
+Ganador: Maslja 37% · empate 17% · Jokadinho 46%  
+Total: más de 6.5 goles 55% · menos 45%  
+Hándicap Jokadinho: −1.5 32% · −2.5 20%  
 🔎 **Claves**  
-• Forma: Jekunam ❌➖❌➖➖ | MeLToSik ❌✅➖➖➖  
-• Partidos: Jekunam 1779 | MeLToSik 1889  
-• Liga: LaLiga  
-• Unibet: 1 2.16 · X 3.40 · 2 2.55 (sin margen 40%/26%/34%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.16 (+12%) · Paf España 2.16 (+12%)  
-
-## Maslja vs borees — 19/12 · 14:34
-
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana borees** @ **2.65** (Unibet) · prob 46% vs casas 33% · ventaja +23%
-
-- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 109.441 partidos)  
-Goles esperados: Maslja 3.05 · borees 3.36  
-Ganador: Maslja 36% · empate 18% · borees 47%  
-Total: más de 6.5 goles 46% · menos 54%  
-Hándicap borees: −1.5 31% · −2.5 19%  
-🔎 **Claves**  
-• Forma: Maslja ➖✅✅❌❌ | borees ❌➖❌❌✅  
-• Partidos: Maslja 1472 | borees 1533  
+• Forma: Maslja ✅❌❌✅➖ | Jokadinho ✅✅✅✅➖  
+• Partidos: Maslja 1474 | Jokadinho 1525  
 • Liga: FA Cup  
-• Unibet: 1 1.90 · X 4.10 · 2 2.65 (sin margen 46%/21%/33%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.65 (+23%) · Paf España 2.65 (+23%)  
+• Unibet: 1 1.68 · X 5.60 · 2 2.75 (sin margen 52%/16%/32%) · ventaja +26%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.75 (+26%) · Paf España 2.75 (+26%)  
+
+## v1nn vs A1ose — 19/12 · 15:01
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana v1nn** @ **1.82** (Unibet) · prob 63% vs casas 48% · ventaja +14%
+
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 109.467 partidos)  
+Goles esperados: v1nn 4.44 · A1ose 3.18  
+Ganador: v1nn 63% · empate 14% · A1ose 23%  
+Total: más de 7.5 goles 49% · menos 51%  
+Hándicap v1nn: −1.5 46% · −2.5 32%  
+🔎 **Claves**  
+• Forma: v1nn ✅❌✅❌❌ | A1ose ✅➖❌✅➖  
+• Partidos: v1nn 1400 | A1ose 1746  
+• Liga: Champions League B  
+• Unibet: 1 1.82 · X 4.30 · 2 2.75 (sin margen 48%/20%/32%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.82 (+15%) · Paf España 1.82 (+15%)  
+
+## gwozd vs SDI — 19/12 · 15:04
+
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana SDI** @ **1.97** (Unibet) · prob 65% vs casas 44% · ventaja +28%
+
+- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 109.467 partidos)  
+Goles esperados: gwozd 3.56 · SDI 5.03  
+Ganador: gwozd 22% · empate 13% · SDI 65%  
+Total: más de 8.5 goles 49% · menos 51%  
+Hándicap SDI: −1.5 49% · −2.5 36%  
+🔎 **Claves**  
+• Forma: gwozd ➖❌✅❌❌ | SDI ❌✅❌❌❌  
+• Partidos: gwozd 405 | SDI 1092  
+• Liga: Eredivisie  
+• Unibet: 1 2.38 · X 4.70 · 2 1.97 (sin margen 37%/19%/45%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.97 (+28%) · Paf España 1.97 (+28%)  
 
