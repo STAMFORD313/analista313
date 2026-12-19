@@ -1,181 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 11:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Konyaspor vs Eyupspor — 19/12 · 11:30
-
-👀 candidata · 🇹🇷 Süper Lig · **Gana Konyaspor** @ **1.33** (Bwin) · prob 73% vs casas 73% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 0.73)  
-1 61% · X 25% · 2 14%  
-1X 86% · X2 39% · 12 75%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 40%  
-Marcadores: 1-0 16% · 1-1 13% · 0-0 12% · 2-0 12%  
-🔎 **Claves**  
-• Forma: Konyaspor ❌❌✅✅❌ | Eyupspor ❌❌❌➖❌  
-• H2H: 4 desde 2024: 2V-1E-1D · 3.2 goles/partido · +2.5 en 75%  
-• Bajas: Konyaspor: 3 fuera, 1 duda (Melih Ibrahimoglu, Adil Demirbag, Arif Bosluk); Eyupspor: 1 fuera, 1 duda (Lenny Pintor)  
-• Favorito de las casas: Konyaspor @ 1.33  
-📐 **Estadísticas esperadas**  
-Córners 6.6 - 3.3: total +9.5 52% · Konyaspor +5.5 59% · Eyupspor +4.5 25%  
-Tarjetas 1.8 - 2.5: total +4.5 44% · Konyaspor +2.5 28% · Eyupspor +2.5 47%  
-Faltas 13.1 - 10.2: total +26.5 26% · Konyaspor +13.5 44% · Eyupspor +13.5 16%  
-Tiros a puerta 5.5 - 2.7: total +9.5 31% · Konyaspor +5.5 46% · Eyupspor +4.5 14%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 4.5 córners de Eyupspor → prob. 55%, cuota justa 1.81 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 4.5 córners de Eyupspor + Menos de 2.5 tarjetas de Konyaspor + Menos de 2.5 goles → prob. 27%, cuota justa 3.71  
-
-## Konyaspor vs Eyupspor — 19/12 · 11:30
-
-👀 candidata · 🇹🇷 Süper Lig · **Más de 6.5 córners de Konyaspor** @ **2.25** (Unibet) · prob 44% vs casas 41% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 0.73)  
-1 61% · X 25% · 2 14%  
-1X 86% · X2 39% · 12 75%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 40%  
-Marcadores: 1-0 16% · 1-1 13% · 0-0 12% · 2-0 12%  
-🔎 **Claves**  
-• Forma: Konyaspor ❌❌✅✅❌ | Eyupspor ❌❌❌➖❌  
-• H2H: 4 desde 2024: 2V-1E-1D · 3.2 goles/partido · +2.5 en 75%  
-• Bajas: Konyaspor: 3 fuera, 1 duda (Melih Ibrahimoglu, Adil Demirbag, Arif Bosluk); Eyupspor: 1 fuera, 1 duda (Lenny Pintor)  
-• Favorito de las casas: Konyaspor @ 1.33  
-📐 **Estadísticas esperadas**  
-Córners 6.6 - 3.3: total +9.5 52% · Konyaspor +5.5 59% · Eyupspor +4.5 25%  
-Tarjetas 1.8 - 2.5: total +4.5 44% · Konyaspor +2.5 28% · Eyupspor +2.5 47%  
-Faltas 13.1 - 10.2: total +26.5 26% · Konyaspor +13.5 44% · Eyupspor +13.5 16%  
-Tiros a puerta 5.5 - 2.7: total +9.5 31% · Konyaspor +5.5 46% · Eyupspor +4.5 14%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 4.5 córners de Eyupspor → prob. 55%, cuota justa 1.81 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 4.5 córners de Eyupspor + Menos de 2.5 tarjetas de Konyaspor + Menos de 2.5 goles → prob. 27%, cuota justa 3.71  
-
-## Konyaspor vs Eyupspor — 19/12 · 11:30
-
-👀 candidata · 🇹🇷 Süper Lig · **Menos de 7.5 córners de Konyaspor** @ **1.33** (Unibet) · prob 67% vs casas 69% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 0.73)  
-1 61% · X 25% · 2 14%  
-1X 86% · X2 39% · 12 75%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 40%  
-Marcadores: 1-0 16% · 1-1 13% · 0-0 12% · 2-0 12%  
-🔎 **Claves**  
-• Forma: Konyaspor ❌❌✅✅❌ | Eyupspor ❌❌❌➖❌  
-• H2H: 4 desde 2024: 2V-1E-1D · 3.2 goles/partido · +2.5 en 75%  
-• Bajas: Konyaspor: 3 fuera, 1 duda (Melih Ibrahimoglu, Adil Demirbag, Arif Bosluk); Eyupspor: 1 fuera, 1 duda (Lenny Pintor)  
-• Favorito de las casas: Konyaspor @ 1.33  
-📐 **Estadísticas esperadas**  
-Córners 6.6 - 3.3: total +9.5 52% · Konyaspor +5.5 59% · Eyupspor +4.5 25%  
-Tarjetas 1.8 - 2.5: total +4.5 44% · Konyaspor +2.5 28% · Eyupspor +2.5 47%  
-Faltas 13.1 - 10.2: total +26.5 26% · Konyaspor +13.5 44% · Eyupspor +13.5 16%  
-Tiros a puerta 5.5 - 2.7: total +9.5 31% · Konyaspor +5.5 46% · Eyupspor +4.5 14%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 4.5 córners de Eyupspor → prob. 55%, cuota justa 1.81 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 4.5 córners de Eyupspor + Menos de 2.5 tarjetas de Konyaspor + Menos de 2.5 goles → prob. 27%, cuota justa 3.71  
-
-## Konyaspor vs Eyupspor — 19/12 · 11:30
-
-👀 candidata · 🇹🇷 Süper Lig · **Más de 9.5 córners** @ **2.04** (Unibet) · prob 48% vs casas 45% · ventaja -1%
-
-- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 0.73)  
-1 61% · X 25% · 2 14%  
-1X 86% · X2 39% · 12 75%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 40%  
-Marcadores: 1-0 16% · 1-1 13% · 0-0 12% · 2-0 12%  
-🔎 **Claves**  
-• Forma: Konyaspor ❌❌✅✅❌ | Eyupspor ❌❌❌➖❌  
-• H2H: 4 desde 2024: 2V-1E-1D · 3.2 goles/partido · +2.5 en 75%  
-• Bajas: Konyaspor: 3 fuera, 1 duda (Melih Ibrahimoglu, Adil Demirbag, Arif Bosluk); Eyupspor: 1 fuera, 1 duda (Lenny Pintor)  
-• Favorito de las casas: Konyaspor @ 1.33  
-📐 **Estadísticas esperadas**  
-Córners 6.6 - 3.3: total +9.5 52% · Konyaspor +5.5 59% · Eyupspor +4.5 25%  
-Tarjetas 1.8 - 2.5: total +4.5 44% · Konyaspor +2.5 28% · Eyupspor +2.5 47%  
-Faltas 13.1 - 10.2: total +26.5 26% · Konyaspor +13.5 44% · Eyupspor +13.5 16%  
-Tiros a puerta 5.5 - 2.7: total +9.5 31% · Konyaspor +5.5 46% · Eyupspor +4.5 14%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 4.5 córners de Eyupspor → prob. 55%, cuota justa 1.81 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 4.5 córners de Eyupspor + Menos de 2.5 tarjetas de Konyaspor + Menos de 2.5 goles → prob. 27%, cuota justa 3.71  
-
-## Konyaspor vs Eyupspor — 19/12 · 11:30
-
-👀 candidata · 🇹🇷 Süper Lig · **Menos de 10.5 córners** @ **1.42** (Unibet) · prob 62% vs casas 65% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 0.73)  
-1 61% · X 25% · 2 14%  
-1X 86% · X2 39% · 12 75%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 40%  
-Marcadores: 1-0 16% · 1-1 13% · 0-0 12% · 2-0 12%  
-🔎 **Claves**  
-• Forma: Konyaspor ❌❌✅✅❌ | Eyupspor ❌❌❌➖❌  
-• H2H: 4 desde 2024: 2V-1E-1D · 3.2 goles/partido · +2.5 en 75%  
-• Bajas: Konyaspor: 3 fuera, 1 duda (Melih Ibrahimoglu, Adil Demirbag, Arif Bosluk); Eyupspor: 1 fuera, 1 duda (Lenny Pintor)  
-• Favorito de las casas: Konyaspor @ 1.33  
-📐 **Estadísticas esperadas**  
-Córners 6.6 - 3.3: total +9.5 52% · Konyaspor +5.5 59% · Eyupspor +4.5 25%  
-Tarjetas 1.8 - 2.5: total +4.5 44% · Konyaspor +2.5 28% · Eyupspor +2.5 47%  
-Faltas 13.1 - 10.2: total +26.5 26% · Konyaspor +13.5 44% · Eyupspor +13.5 16%  
-Tiros a puerta 5.5 - 2.7: total +9.5 31% · Konyaspor +5.5 46% · Eyupspor +4.5 14%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 4.5 córners de Eyupspor → prob. 55%, cuota justa 1.81 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 4.5 córners de Eyupspor + Menos de 2.5 tarjetas de Konyaspor + Menos de 2.5 goles → prob. 27%, cuota justa 3.71  
-
-## Konyaspor vs Eyupspor — 19/12 · 11:30
-
-👀 candidata · 🇹🇷 Süper Lig · **Más de 2.5 córners de Eyupspor** @ **1.60** (Unibet) · prob 58% vs casas 57% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 0.73)  
-1 61% · X 25% · 2 14%  
-1X 86% · X2 39% · 12 75%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 40%  
-Marcadores: 1-0 16% · 1-1 13% · 0-0 12% · 2-0 12%  
-🔎 **Claves**  
-• Forma: Konyaspor ❌❌✅✅❌ | Eyupspor ❌❌❌➖❌  
-• H2H: 4 desde 2024: 2V-1E-1D · 3.2 goles/partido · +2.5 en 75%  
-• Bajas: Konyaspor: 3 fuera, 1 duda (Melih Ibrahimoglu, Adil Demirbag, Arif Bosluk); Eyupspor: 1 fuera, 1 duda (Lenny Pintor)  
-• Favorito de las casas: Konyaspor @ 1.33  
-📐 **Estadísticas esperadas**  
-Córners 6.6 - 3.3: total +9.5 52% · Konyaspor +5.5 59% · Eyupspor +4.5 25%  
-Tarjetas 1.8 - 2.5: total +4.5 44% · Konyaspor +2.5 28% · Eyupspor +2.5 47%  
-Faltas 13.1 - 10.2: total +26.5 26% · Konyaspor +13.5 44% · Eyupspor +13.5 16%  
-Tiros a puerta 5.5 - 2.7: total +9.5 31% · Konyaspor +5.5 46% · Eyupspor +4.5 14%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 4.5 córners de Eyupspor → prob. 55%, cuota justa 1.81 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 4.5 córners de Eyupspor + Menos de 2.5 tarjetas de Konyaspor + Menos de 2.5 goles → prob. 27%, cuota justa 3.71  
-
-## Konyaspor vs Eyupspor — 19/12 · 11:30
-
-👀 candidata · 🇹🇷 Süper Lig · **Menos de 3.5 córners de Eyupspor** @ **1.53** (Unibet) · prob 60% vs casas 60% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.43 - 0.73)  
-1 61% · X 25% · 2 14%  
-1X 86% · X2 39% · 12 75%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 40%  
-Marcadores: 1-0 16% · 1-1 13% · 0-0 12% · 2-0 12%  
-🔎 **Claves**  
-• Forma: Konyaspor ❌❌✅✅❌ | Eyupspor ❌❌❌➖❌  
-• H2H: 4 desde 2024: 2V-1E-1D · 3.2 goles/partido · +2.5 en 75%  
-• Bajas: Konyaspor: 3 fuera, 1 duda (Melih Ibrahimoglu, Adil Demirbag, Arif Bosluk); Eyupspor: 1 fuera, 1 duda (Lenny Pintor)  
-• Favorito de las casas: Konyaspor @ 1.33  
-📐 **Estadísticas esperadas**  
-Córners 6.6 - 3.3: total +9.5 52% · Konyaspor +5.5 59% · Eyupspor +4.5 25%  
-Tarjetas 1.8 - 2.5: total +4.5 44% · Konyaspor +2.5 28% · Eyupspor +2.5 47%  
-Faltas 13.1 - 10.2: total +26.5 26% · Konyaspor +13.5 44% · Eyupspor +13.5 16%  
-Tiros a puerta 5.5 - 2.7: total +9.5 31% · Konyaspor +5.5 46% · Eyupspor +4.5 14%  
-🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 4.5 córners de Eyupspor → prob. 55%, cuota justa 1.81 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 tiros a puerta de Eyupspor + Menos de 13.5 faltas de Eyupspor + Menos de 4.5 córners de Eyupspor + Menos de 2.5 tarjetas de Konyaspor + Menos de 2.5 goles → prob. 27%, cuota justa 3.71  
+Actualizado 19/12/2026 11:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Karlsruhe vs Dresden — 19/12 · 13:00
 
@@ -10698,6 +10523,163 @@ Faltas 12.6 - 11.8: total +26.5 33% · Genclerbirligi +13.5 39% · Corum +13.5 3
 Tiros a puerta 4.6 - 4.2: total +9.5 39% · Genclerbirligi +5.5 32% · Corum +4.5 40%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Genclerbirligi + Menos de 13.5 faltas de Corum + Menos de 5.5 tiros a puerta de Genclerbirligi → prob. 33%, cuota justa 3.05 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Genclerbirligi + Menos de 13.5 faltas de Corum + Menos de 5.5 tiros a puerta de Genclerbirligi + Más de 2.5 goles + Menos de 5.5 córners de Genclerbirligi → prob. 12%, cuota justa 8.04  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Genclerbirligi): cuota Unibet aprox. 2.58 (producto de piernas) · prob. 38% · ventaja -2%  
+
+## Genclerbirligi vs Corum — 20/12 · 11:30
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 7.5 córners** @ **1.30** (Unibet) · prob 72% vs casas 70% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.86 - 1.47)  
+1 40% · X 28% · 2 33%  
+1X 67% · X2 60% · 12 72%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 2-1 9% · 1-2 7% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Genclerbirligi ❌✅❌➖❌ | Corum ❌❌❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Genclerbirligi: 3 fuera, 1 duda (Ogulcan Ulgun, Dimitrios Goutas, Kevin Rodrigues); Corum: 2 fuera, 3 duda (Jesus Ramirez, Berat Ozdemir)  
+• Favorito de las casas: Corum @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.4: total +9.5 49% · Genclerbirligi +5.5 42% · Corum +4.5 43%  
+Tarjetas 1.9 - 2.5: total +4.5 44% · Genclerbirligi +2.5 29% · Corum +2.5 45%  
+Faltas 12.6 - 11.8: total +26.5 33% · Genclerbirligi +13.5 39% · Corum +13.5 30%  
+Tiros a puerta 4.6 - 4.2: total +9.5 39% · Genclerbirligi +5.5 32% · Corum +4.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Genclerbirligi + Menos de 13.5 faltas de Corum + Menos de 5.5 tiros a puerta de Genclerbirligi → prob. 33%, cuota justa 3.05 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Genclerbirligi + Menos de 13.5 faltas de Corum + Menos de 5.5 tiros a puerta de Genclerbirligi + Más de 2.5 goles + Menos de 5.5 córners de Genclerbirligi → prob. 12%, cuota justa 8.04  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Genclerbirligi): cuota Unibet aprox. 2.58 (producto de piernas) · prob. 38% · ventaja -2%  
+
+## Genclerbirligi vs Corum — 20/12 · 11:30
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 11.5 córners** @ **1.30** (Unibet) · prob 72% vs casas 70% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.86 - 1.47)  
+1 40% · X 28% · 2 33%  
+1X 67% · X2 60% · 12 72%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 2-1 9% · 1-2 7% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Genclerbirligi ❌✅❌➖❌ | Corum ❌❌❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Genclerbirligi: 3 fuera, 1 duda (Ogulcan Ulgun, Dimitrios Goutas, Kevin Rodrigues); Corum: 2 fuera, 3 duda (Jesus Ramirez, Berat Ozdemir)  
+• Favorito de las casas: Corum @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.4: total +9.5 49% · Genclerbirligi +5.5 42% · Corum +4.5 43%  
+Tarjetas 1.9 - 2.5: total +4.5 44% · Genclerbirligi +2.5 29% · Corum +2.5 45%  
+Faltas 12.6 - 11.8: total +26.5 33% · Genclerbirligi +13.5 39% · Corum +13.5 30%  
+Tiros a puerta 4.6 - 4.2: total +9.5 39% · Genclerbirligi +5.5 32% · Corum +4.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Genclerbirligi + Menos de 13.5 faltas de Corum + Menos de 5.5 tiros a puerta de Genclerbirligi → prob. 33%, cuota justa 3.05 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Genclerbirligi + Menos de 13.5 faltas de Corum + Menos de 5.5 tiros a puerta de Genclerbirligi + Más de 2.5 goles + Menos de 5.5 córners de Genclerbirligi → prob. 12%, cuota justa 8.04  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Genclerbirligi): cuota Unibet aprox. 2.58 (producto de piernas) · prob. 38% · ventaja -2%  
+
+## Genclerbirligi vs Corum — 20/12 · 11:30
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 4.5 córners de Genclerbirligi** @ **1.93** (Unibet) · prob 52% vs casas 48% · ventaja -0%
+
+- ❌ Valor: ventaja -0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.86 - 1.47)  
+1 40% · X 28% · 2 33%  
+1X 67% · X2 60% · 12 72%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 2-1 9% · 1-2 7% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Genclerbirligi ❌✅❌➖❌ | Corum ❌❌❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Genclerbirligi: 3 fuera, 1 duda (Ogulcan Ulgun, Dimitrios Goutas, Kevin Rodrigues); Corum: 2 fuera, 3 duda (Jesus Ramirez, Berat Ozdemir)  
+• Favorito de las casas: Corum @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.4: total +9.5 49% · Genclerbirligi +5.5 42% · Corum +4.5 43%  
+Tarjetas 1.9 - 2.5: total +4.5 44% · Genclerbirligi +2.5 29% · Corum +2.5 45%  
+Faltas 12.6 - 11.8: total +26.5 33% · Genclerbirligi +13.5 39% · Corum +13.5 30%  
+Tiros a puerta 4.6 - 4.2: total +9.5 39% · Genclerbirligi +5.5 32% · Corum +4.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Genclerbirligi + Menos de 13.5 faltas de Corum + Menos de 5.5 tiros a puerta de Genclerbirligi → prob. 33%, cuota justa 3.05 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Genclerbirligi + Menos de 13.5 faltas de Corum + Menos de 5.5 tiros a puerta de Genclerbirligi + Más de 2.5 goles + Menos de 5.5 córners de Genclerbirligi → prob. 12%, cuota justa 8.04  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Genclerbirligi): cuota Unibet aprox. 2.58 (producto de piernas) · prob. 38% · ventaja -2%  
+
+## Genclerbirligi vs Corum — 20/12 · 11:30
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 5.5 córners de Genclerbirligi** @ **1.41** (Unibet) · prob 62% vs casas 65% · ventaja -13%
+
+- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.86 - 1.47)  
+1 40% · X 28% · 2 33%  
+1X 67% · X2 60% · 12 72%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 2-1 9% · 1-2 7% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Genclerbirligi ❌✅❌➖❌ | Corum ❌❌❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Genclerbirligi: 3 fuera, 1 duda (Ogulcan Ulgun, Dimitrios Goutas, Kevin Rodrigues); Corum: 2 fuera, 3 duda (Jesus Ramirez, Berat Ozdemir)  
+• Favorito de las casas: Corum @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.4: total +9.5 49% · Genclerbirligi +5.5 42% · Corum +4.5 43%  
+Tarjetas 1.9 - 2.5: total +4.5 44% · Genclerbirligi +2.5 29% · Corum +2.5 45%  
+Faltas 12.6 - 11.8: total +26.5 33% · Genclerbirligi +13.5 39% · Corum +13.5 30%  
+Tiros a puerta 4.6 - 4.2: total +9.5 39% · Genclerbirligi +5.5 32% · Corum +4.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Genclerbirligi + Menos de 13.5 faltas de Corum + Menos de 5.5 tiros a puerta de Genclerbirligi → prob. 33%, cuota justa 3.05 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Genclerbirligi + Menos de 13.5 faltas de Corum + Menos de 5.5 tiros a puerta de Genclerbirligi + Más de 2.5 goles + Menos de 5.5 córners de Genclerbirligi → prob. 12%, cuota justa 8.04  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Genclerbirligi): cuota Unibet aprox. 2.58 (producto de piernas) · prob. 38% · ventaja -2%  
+
+## Genclerbirligi vs Corum — 20/12 · 11:30
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 3.5 córners de Corum** @ **1.40** (Unibet) · prob 62% vs casas 65% · ventaja -13%
+
+- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.86 - 1.47)  
+1 40% · X 28% · 2 33%  
+1X 67% · X2 60% · 12 72%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 2-1 9% · 1-2 7% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Genclerbirligi ❌✅❌➖❌ | Corum ❌❌❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Genclerbirligi: 3 fuera, 1 duda (Ogulcan Ulgun, Dimitrios Goutas, Kevin Rodrigues); Corum: 2 fuera, 3 duda (Jesus Ramirez, Berat Ozdemir)  
+• Favorito de las casas: Corum @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.4: total +9.5 49% · Genclerbirligi +5.5 42% · Corum +4.5 43%  
+Tarjetas 1.9 - 2.5: total +4.5 44% · Genclerbirligi +2.5 29% · Corum +2.5 45%  
+Faltas 12.6 - 11.8: total +26.5 33% · Genclerbirligi +13.5 39% · Corum +13.5 30%  
+Tiros a puerta 4.6 - 4.2: total +9.5 39% · Genclerbirligi +5.5 32% · Corum +4.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Genclerbirligi + Menos de 13.5 faltas de Corum + Menos de 5.5 tiros a puerta de Genclerbirligi → prob. 33%, cuota justa 3.05 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Genclerbirligi + Menos de 13.5 faltas de Corum + Menos de 5.5 tiros a puerta de Genclerbirligi + Más de 2.5 goles + Menos de 5.5 córners de Genclerbirligi → prob. 12%, cuota justa 8.04  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Genclerbirligi): cuota Unibet aprox. 2.58 (producto de piernas) · prob. 38% · ventaja -2%  
+
+## Genclerbirligi vs Corum — 20/12 · 11:30
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 4.5 córners de Corum** @ **1.90** (Unibet) · prob 53% vs casas 48% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.86 - 1.47)  
+1 40% · X 28% · 2 33%  
+1X 67% · X2 60% · 12 72%  
++1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 66%  
+Marcadores: 1-1 10% · 2-1 9% · 1-2 7% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Genclerbirligi ❌✅❌➖❌ | Corum ❌❌❌❌❌  
+• H2H: sin precedentes  
+• Bajas: Genclerbirligi: 3 fuera, 1 duda (Ogulcan Ulgun, Dimitrios Goutas, Kevin Rodrigues); Corum: 2 fuera, 3 duda (Jesus Ramirez, Berat Ozdemir)  
+• Favorito de las casas: Corum @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.2 - 4.4: total +9.5 49% · Genclerbirligi +5.5 42% · Corum +4.5 43%  
+Tarjetas 1.9 - 2.5: total +4.5 44% · Genclerbirligi +2.5 29% · Corum +2.5 45%  
+Faltas 12.6 - 11.8: total +26.5 33% · Genclerbirligi +13.5 39% · Corum +13.5 30%  
+Tiros a puerta 4.6 - 4.2: total +9.5 39% · Genclerbirligi +5.5 32% · Corum +4.5 40%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Genclerbirligi + Menos de 13.5 faltas de Corum + Menos de 5.5 tiros a puerta de Genclerbirligi → prob. 33%, cuota justa 3.05 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Genclerbirligi + Menos de 13.5 faltas de Corum + Menos de 5.5 tiros a puerta de Genclerbirligi + Más de 2.5 goles + Menos de 5.5 córners de Genclerbirligi → prob. 12%, cuota justa 8.04  
+🎯 No simulada (con cuota: Más de 2.5 goles + Menos de 5.5 córners de Genclerbirligi): cuota Unibet aprox. 2.58 (producto de piernas) · prob. 38% · ventaja -2%  
 
 ## Nijmegen vs Den Haag — 20/12 · 12:15
 
