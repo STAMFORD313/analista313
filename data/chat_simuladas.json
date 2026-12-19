@@ -6492,5 +6492,45 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261219024307715198",
+  "creada": "2026-12-19 02:43:07.715245+00:00",
+  "titulo": "Barrido · Combinada cuota 12.1",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-12-19 04:00:00+00:00",
+    "home": "JEF United Chiba",
+    "away": "Cerezo Osaka",
+    "txt": "Gana JEF United Chiba",
+    "odds": 2.6,
+    "p": 0.4045
+   },
+   {
+    "code": null,
+    "start": "2026-12-19 12:00:00+00:00",
+    "home": "FC Lahti",
+    "away": "KTP",
+    "txt": "Gana FC Lahti",
+    "odds": 1.87,
+    "p": 0.5546
+   },
+   {
+    "code": null,
+    "start": "2026-12-19 12:15:00+00:00",
+    "home": "Kuala Lumpur",
+    "away": "Terengganu FA",
+    "txt": "Gana Terengganu FA",
+    "odds": 2.48,
+    "p": 0.4305
+   }
+  ],
+  "odds": 12.06,
+  "p": 0.09657651885000001,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
