@@ -6626,5 +6626,47 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261219191457050807",
+  "creada": "2026-12-19 19:14:57.050848+00:00",
+  "titulo": "Barrido · Combinada cuota 13.3",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-12-19 19:45:00+00:00",
+    "home": "Charleroi",
+    "away": "Genk",
+    "txt": "Gana Charleroi",
+    "odds": 2.53,
+    "p": 0.4148
+   },
+   {
+    "code": null,
+    "start": "2026-12-19 20:00:00+00:00",
+    "home": "Almeria",
+    "away": "Real Valladolid",
+    "txt": "Gana Almeria",
+    "odds": 1.96,
+    "p": 0.5527
+   },
+   {
+    "src": "espn:nfl",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-20 18:00:00+00:00",
+    "home": "Houston Texans",
+    "away": "Jacksonville Jaguars",
+    "txt": "Gana Jacksonville Jaguars",
+    "odds": 2.69,
+    "p": 0.43987
+   }
+  ],
+  "odds": 13.34,
+  "p": 0.10084457860519999,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
