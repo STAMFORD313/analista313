@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 12:07 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 19/12/2026 12:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Karlsruhe vs Dresden — 19/12 · 13:00
 
@@ -10705,6 +10705,163 @@ Faltas 8.7 - 11.7: total +21.5 39% · Nijmegen +10.5 26% · Den Haag +11.5 50%
 Tiros a puerta 7.0 - 3.8: total +10.5 51% · Nijmegen +5.5 66% · Den Haag +5.5 20%  
 🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 faltas de Nijmegen + Menos de 4.5 córners de Den Haag → prob. 43%, cuota justa 2.32 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 faltas de Nijmegen + Menos de 4.5 córners de Den Haag + Menos de 2.5 tarjetas de Den Haag + Más de 2.5 goles → prob. 15%, cuota justa 6.76  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Den Haag + Menos de 2.5 tarjetas de Den Haag): cuota Unibet aprox. 1.90 (producto de piernas) · prob. 45% · ventaja -15%  
+
+## Nijmegen vs Den Haag — 20/12 · 12:15
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 11.5 córners** @ **2.40** (Unibet) · prob 41% vs casas 38% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.93 - 1.08)  
+1 68% · X 21% · 2 12%  
+1X 88% · X2 32% · 12 79%  
++1.5 81% · +2.5 58% · +3.5 36% · Ambos marcan 57%  
+Marcadores: 1-1 11% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Nijmegen ✅❌❌✅✅ | Den Haag ❌✅❌❌➖  
+• H2H: 20 desde 2005: 9V-5E-6D · 2.7 goles/partido · +2.5 en 40%  
+• Bajas: Nijmegen: 1 fuera, 6 duda (Emre Mor); Den Haag: sin bajas  
+• Favorito de las casas: Nijmegen @ 1.49  
+📐 **Estadísticas esperadas**  
+Córners 7.7 - 3.5: total +10.5 55% · Nijmegen +5.5 70% · Den Haag +4.5 29%  
+Tarjetas 1.3 - 2.1: total +3.5 45% · Nijmegen +1.5 38% · Den Haag +2.5 36%  
+Faltas 8.7 - 11.7: total +21.5 39% · Nijmegen +10.5 26% · Den Haag +11.5 50%  
+Tiros a puerta 7.0 - 3.8: total +10.5 51% · Nijmegen +5.5 66% · Den Haag +5.5 20%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 faltas de Nijmegen + Menos de 4.5 córners de Den Haag → prob. 43%, cuota justa 2.32 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 faltas de Nijmegen + Menos de 4.5 córners de Den Haag + Menos de 2.5 tarjetas de Den Haag + Más de 2.5 goles → prob. 15%, cuota justa 6.76  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Den Haag + Menos de 2.5 tarjetas de Den Haag): cuota Unibet aprox. 1.90 (producto de piernas) · prob. 45% · ventaja -15%  
+
+## Nijmegen vs Den Haag — 20/12 · 12:15
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 13.5 córners** @ **1.18** (Unibet) · prob 76% vs casas 77% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.93 - 1.08)  
+1 68% · X 21% · 2 12%  
+1X 88% · X2 32% · 12 79%  
++1.5 81% · +2.5 58% · +3.5 36% · Ambos marcan 57%  
+Marcadores: 1-1 11% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Nijmegen ✅❌❌✅✅ | Den Haag ❌✅❌❌➖  
+• H2H: 20 desde 2005: 9V-5E-6D · 2.7 goles/partido · +2.5 en 40%  
+• Bajas: Nijmegen: 1 fuera, 6 duda (Emre Mor); Den Haag: sin bajas  
+• Favorito de las casas: Nijmegen @ 1.49  
+📐 **Estadísticas esperadas**  
+Córners 7.7 - 3.5: total +10.5 55% · Nijmegen +5.5 70% · Den Haag +4.5 29%  
+Tarjetas 1.3 - 2.1: total +3.5 45% · Nijmegen +1.5 38% · Den Haag +2.5 36%  
+Faltas 8.7 - 11.7: total +21.5 39% · Nijmegen +10.5 26% · Den Haag +11.5 50%  
+Tiros a puerta 7.0 - 3.8: total +10.5 51% · Nijmegen +5.5 66% · Den Haag +5.5 20%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 faltas de Nijmegen + Menos de 4.5 córners de Den Haag → prob. 43%, cuota justa 2.32 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 faltas de Nijmegen + Menos de 4.5 córners de Den Haag + Menos de 2.5 tarjetas de Den Haag + Más de 2.5 goles → prob. 15%, cuota justa 6.76  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Den Haag + Menos de 2.5 tarjetas de Den Haag): cuota Unibet aprox. 1.90 (producto de piernas) · prob. 45% · ventaja -15%  
+
+## Nijmegen vs Den Haag — 20/12 · 12:15
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 8.5 córners de Nijmegen** @ **2.90** (Unibet) · prob 34% vs casas 32% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.93 - 1.08)  
+1 68% · X 21% · 2 12%  
+1X 88% · X2 32% · 12 79%  
++1.5 81% · +2.5 58% · +3.5 36% · Ambos marcan 57%  
+Marcadores: 1-1 11% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Nijmegen ✅❌❌✅✅ | Den Haag ❌✅❌❌➖  
+• H2H: 20 desde 2005: 9V-5E-6D · 2.7 goles/partido · +2.5 en 40%  
+• Bajas: Nijmegen: 1 fuera, 6 duda (Emre Mor); Den Haag: sin bajas  
+• Favorito de las casas: Nijmegen @ 1.49  
+📐 **Estadísticas esperadas**  
+Córners 7.7 - 3.5: total +10.5 55% · Nijmegen +5.5 70% · Den Haag +4.5 29%  
+Tarjetas 1.3 - 2.1: total +3.5 45% · Nijmegen +1.5 38% · Den Haag +2.5 36%  
+Faltas 8.7 - 11.7: total +21.5 39% · Nijmegen +10.5 26% · Den Haag +11.5 50%  
+Tiros a puerta 7.0 - 3.8: total +10.5 51% · Nijmegen +5.5 66% · Den Haag +5.5 20%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 faltas de Nijmegen + Menos de 4.5 córners de Den Haag → prob. 43%, cuota justa 2.32 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 faltas de Nijmegen + Menos de 4.5 córners de Den Haag + Menos de 2.5 tarjetas de Den Haag + Más de 2.5 goles → prob. 15%, cuota justa 6.76  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Den Haag + Menos de 2.5 tarjetas de Den Haag): cuota Unibet aprox. 1.90 (producto de piernas) · prob. 45% · ventaja -15%  
+
+## Nijmegen vs Den Haag — 20/12 · 12:15
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 10.5 córners de Nijmegen** @ **1.12** (Unibet) · prob 81% vs casas 82% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.93 - 1.08)  
+1 68% · X 21% · 2 12%  
+1X 88% · X2 32% · 12 79%  
++1.5 81% · +2.5 58% · +3.5 36% · Ambos marcan 57%  
+Marcadores: 1-1 11% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Nijmegen ✅❌❌✅✅ | Den Haag ❌✅❌❌➖  
+• H2H: 20 desde 2005: 9V-5E-6D · 2.7 goles/partido · +2.5 en 40%  
+• Bajas: Nijmegen: 1 fuera, 6 duda (Emre Mor); Den Haag: sin bajas  
+• Favorito de las casas: Nijmegen @ 1.49  
+📐 **Estadísticas esperadas**  
+Córners 7.7 - 3.5: total +10.5 55% · Nijmegen +5.5 70% · Den Haag +4.5 29%  
+Tarjetas 1.3 - 2.1: total +3.5 45% · Nijmegen +1.5 38% · Den Haag +2.5 36%  
+Faltas 8.7 - 11.7: total +21.5 39% · Nijmegen +10.5 26% · Den Haag +11.5 50%  
+Tiros a puerta 7.0 - 3.8: total +10.5 51% · Nijmegen +5.5 66% · Den Haag +5.5 20%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 faltas de Nijmegen + Menos de 4.5 córners de Den Haag → prob. 43%, cuota justa 2.32 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 faltas de Nijmegen + Menos de 4.5 córners de Den Haag + Menos de 2.5 tarjetas de Den Haag + Más de 2.5 goles → prob. 15%, cuota justa 6.76  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Den Haag + Menos de 2.5 tarjetas de Den Haag): cuota Unibet aprox. 1.90 (producto de piernas) · prob. 45% · ventaja -15%  
+
+## Nijmegen vs Den Haag — 20/12 · 12:15
+
+👀 candidata · 🇳🇱 Eredivisie · **Más de 1.5 córners de Den Haag** @ **1.15** (Unibet) · prob 81% vs casas 79% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.93 - 1.08)  
+1 68% · X 21% · 2 12%  
+1X 88% · X2 32% · 12 79%  
++1.5 81% · +2.5 58% · +3.5 36% · Ambos marcan 57%  
+Marcadores: 1-1 11% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Nijmegen ✅❌❌✅✅ | Den Haag ❌✅❌❌➖  
+• H2H: 20 desde 2005: 9V-5E-6D · 2.7 goles/partido · +2.5 en 40%  
+• Bajas: Nijmegen: 1 fuera, 6 duda (Emre Mor); Den Haag: sin bajas  
+• Favorito de las casas: Nijmegen @ 1.49  
+📐 **Estadísticas esperadas**  
+Córners 7.7 - 3.5: total +10.5 55% · Nijmegen +5.5 70% · Den Haag +4.5 29%  
+Tarjetas 1.3 - 2.1: total +3.5 45% · Nijmegen +1.5 38% · Den Haag +2.5 36%  
+Faltas 8.7 - 11.7: total +21.5 39% · Nijmegen +10.5 26% · Den Haag +11.5 50%  
+Tiros a puerta 7.0 - 3.8: total +10.5 51% · Nijmegen +5.5 66% · Den Haag +5.5 20%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 faltas de Nijmegen + Menos de 4.5 córners de Den Haag → prob. 43%, cuota justa 2.32 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 faltas de Nijmegen + Menos de 4.5 córners de Den Haag + Menos de 2.5 tarjetas de Den Haag + Más de 2.5 goles → prob. 15%, cuota justa 6.76  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Den Haag + Menos de 2.5 tarjetas de Den Haag): cuota Unibet aprox. 1.90 (producto de piernas) · prob. 45% · ventaja -15%  
+
+## Nijmegen vs Den Haag — 20/12 · 12:15
+
+👀 candidata · 🇳🇱 Eredivisie · **Menos de 5.5 córners de Den Haag** @ **1.15** (Unibet) · prob 81% vs casas 80% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.93 - 1.08)  
+1 68% · X 21% · 2 12%  
+1X 88% · X2 32% · 12 79%  
++1.5 81% · +2.5 58% · +3.5 36% · Ambos marcan 57%  
+Marcadores: 1-1 11% · 2-1 10% · 2-0 9% · 1-0 9%  
+🔎 **Claves**  
+• Forma: Nijmegen ✅❌❌✅✅ | Den Haag ❌✅❌❌➖  
+• H2H: 20 desde 2005: 9V-5E-6D · 2.7 goles/partido · +2.5 en 40%  
+• Bajas: Nijmegen: 1 fuera, 6 duda (Emre Mor); Den Haag: sin bajas  
+• Favorito de las casas: Nijmegen @ 1.49  
+📐 **Estadísticas esperadas**  
+Córners 7.7 - 3.5: total +10.5 55% · Nijmegen +5.5 70% · Den Haag +4.5 29%  
+Tarjetas 1.3 - 2.1: total +3.5 45% · Nijmegen +1.5 38% · Den Haag +2.5 36%  
+Faltas 8.7 - 11.7: total +21.5 39% · Nijmegen +10.5 26% · Den Haag +11.5 50%  
+Tiros a puerta 7.0 - 3.8: total +10.5 51% · Nijmegen +5.5 66% · Den Haag +5.5 20%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 faltas de Nijmegen + Menos de 4.5 córners de Den Haag → prob. 43%, cuota justa 2.32 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 faltas de Nijmegen + Menos de 4.5 córners de Den Haag + Menos de 2.5 tarjetas de Den Haag + Más de 2.5 goles → prob. 15%, cuota justa 6.76  
+🎯 No simulada (con cuota: Menos de 4.5 córners de Den Haag + Menos de 2.5 tarjetas de Den Haag): cuota Unibet aprox. 1.90 (producto de piernas) · prob. 45% · ventaja -15%  
 
 ## Fiorentina vs Bologna — 20/12 · 12:30
 
