@@ -12715,3 +12715,59 @@ fecha,deporte,mercado,p,implied,odds,edge,gano,retorno,clv,apostada,ia,ia_aposta
 2026-12-18,🎮⚽,A,0.528,0.431,2.02,0.067,1,2.02,,0,,,2026-12-18T22:48,ab85964,,Unibet
 2026-12-18,🎮⚽,A,0.778,0.623,1.4,0.089,1,1.4,,0,,,2026-12-18T23:17,0eaa3ed,,Unibet
 2026-12-18,🎮⚽,H,0.56,0.461,1.88,0.052,0,0.0,,0,,,2026-12-18T23:17,0eaa3ed,,Unibet
+2026-12-18,⚽,corners_h_o,0.67,0.639,1.44,-0.036,1,1.44,,0,,,2026-12-18T14:15,13bf686,"Kasimpasa: 2 fuera, 1 duda (Claudio Winck, Kerem Demirbay); Fenerbahce: 0 fuera, 1 duda",Unibet
+2026-12-18,⚽,corners_h_u,0.657,0.667,1.37,-0.101,0,0.0,,0,,,2026-12-18T14:15,13bf686,"Kasimpasa: 2 fuera, 1 duda (Claudio Winck, Kerem Demirbay); Fenerbahce: 0 fuera, 1 duda",Unibet
+2026-12-18,⚽,corners_a_o,0.542,0.579,1.58,-0.143,1,1.58,,0,,,2026-12-18T14:15,13bf686,"Kasimpasa: 2 fuera, 1 duda (Claudio Winck, Kerem Demirbay); Fenerbahce: 0 fuera, 1 duda",Unibet
+2026-12-18,⚽,corners_a_u,0.458,0.421,2.17,-0.006,0,0.0,,0,,,2026-12-18T14:15,13bf686,"Kasimpasa: 2 fuera, 1 duda (Claudio Winck, Kerem Demirbay); Fenerbahce: 0 fuera, 1 duda",Unibet
+2026-12-18,⚽,corners_t_o,0.639,0.647,1.42,-0.092,1,1.42,,0,,,2026-12-18T14:15,13bf686,"Kasimpasa: 2 fuera, 1 duda (Claudio Winck, Kerem Demirbay); Fenerbahce: 0 fuera, 1 duda",Unibet
+2026-12-18,⚽,corners_t_u,0.68,0.651,1.41,-0.041,0,0.0,,0,,,2026-12-18T14:15,13bf686,"Kasimpasa: 2 fuera, 1 duda (Claudio Winck, Kerem Demirbay); Fenerbahce: 0 fuera, 1 duda",Unibet
+2026-12-18,⚽,corners_a_o,0.606,0.597,1.54,-0.066,1,1.54,,0,,,2026-12-18T14:15,13bf686,"Cottbus: 0 fuera, 2 duda; Holstein Kiel: 0 fuera, 1 duda",Unibet
+2026-12-18,⚽,corners_a_u,0.648,0.647,1.42,-0.079,1,1.42,,0,,,2026-12-18T14:15,13bf686,"Cottbus: 0 fuera, 2 duda; Holstein Kiel: 0 fuera, 1 duda",Unibet
+2026-12-18,⚽,corners_t_o,0.714,0.694,1.32,-0.057,1,1.32,,0,,,2026-12-18T14:15,13bf686,"Cottbus: 0 fuera, 2 duda; Holstein Kiel: 0 fuera, 1 duda",Unibet
+2026-12-18,⚽,corners_t_u,0.694,0.689,1.33,-0.078,1,1.33,,0,,,2026-12-18T14:15,13bf686,"Cottbus: 0 fuera, 2 duda; Holstein Kiel: 0 fuera, 1 duda",Unibet
+2026-12-18,⚽,corners_h_o,0.538,0.53,1.73,-0.069,0,0.0,,0,,,2026-12-18T14:15,13bf686,"Cottbus: 0 fuera, 2 duda; Holstein Kiel: 0 fuera, 1 duda",Unibet
+2026-12-18,⚽,corners_h_u,0.711,0.705,1.3,-0.075,1,1.3,,0,,,2026-12-18T14:15,13bf686,"Cottbus: 0 fuera, 2 duda; Holstein Kiel: 0 fuera, 1 duda",Unibet
+2026-12-18,⚽,corners_t_o,0.608,0.571,1.61,-0.02,1,1.61,,0,,,2026-12-18T14:15,13bf686,"Nurnberg: 2 fuera, 2 duda (Rafael Lubach, Mohamed Ali Zoma); Osnabruck: 0 fuera, 1 duda",Unibet
+2026-12-18,⚽,corners_t_u,0.693,0.708,1.3,-0.099,1,1.3,,0,,,2026-12-18T14:15,13bf686,"Nurnberg: 2 fuera, 2 duda (Rafael Lubach, Mohamed Ali Zoma); Osnabruck: 0 fuera, 1 duda",Unibet
+2026-12-18,⚽,corners_h_o,0.457,0.427,2.15,-0.018,0,0.0,,0,,,2026-12-18T14:15,13bf686,"Nurnberg: 2 fuera, 2 duda (Rafael Lubach, Mohamed Ali Zoma); Osnabruck: 0 fuera, 1 duda",Unibet
+2026-12-18,⚽,corners_h_u,0.65,0.671,1.37,-0.11,1,1.37,,0,,,2026-12-18T14:15,13bf686,"Nurnberg: 2 fuera, 2 duda (Rafael Lubach, Mohamed Ali Zoma); Osnabruck: 0 fuera, 1 duda",Unibet
+2026-12-18,⚽,corners_a_o,0.566,0.559,1.64,-0.071,1,1.64,,0,,,2026-12-18T14:15,13bf686,"Nurnberg: 2 fuera, 2 duda (Rafael Lubach, Mohamed Ali Zoma); Osnabruck: 0 fuera, 1 duda",Unibet
+2026-12-18,⚽,corners_a_u,0.716,0.705,1.3,-0.069,1,1.3,,0,,,2026-12-18T14:15,13bf686,"Nurnberg: 2 fuera, 2 duda (Rafael Lubach, Mohamed Ali Zoma); Osnabruck: 0 fuera, 1 duda",Unibet
+2026-12-18,⚽,corners_t_o,0.814,0.837,1.09,-0.113,1,1.09,,0,,,2026-12-18T14:15,13bf686,"Frosinone: 1 fuera, 0 duda (Ilario Monterisi); Lazio: 4 fuera, 0 duda (Kenneth Taylor, Nuno Tavares, Nicolo Rovella)",Unibet
+2026-12-18,⚽,corners_t_u,0.373,0.319,2.88,0.074,1,2.88,,0,,,2026-12-18T14:15,13bf686,"Frosinone: 1 fuera, 0 duda (Ilario Monterisi); Lazio: 4 fuera, 0 duda (Kenneth Taylor, Nuno Tavares, Nicolo Rovella)",Unibet
+2026-12-18,⚽,corners_a_o,0.821,0.821,1.11,-0.089,1,1.11,,0,,,2026-12-18T14:15,13bf686,"Frosinone: 1 fuera, 0 duda (Ilario Monterisi); Lazio: 4 fuera, 0 duda (Kenneth Taylor, Nuno Tavares, Nicolo Rovella)",Unibet
+2026-12-18,⚽,corners_a_u,0.452,0.431,2.14,-0.032,1,2.14,,0,,,2026-12-18T14:15,13bf686,"Frosinone: 1 fuera, 0 duda (Ilario Monterisi); Lazio: 4 fuera, 0 duda (Kenneth Taylor, Nuno Tavares, Nicolo Rovella)",Unibet
+2026-12-18,⚽,corners_h_o,0.856,0.865,1.05,-0.101,1,1.05,,0,,,2026-12-18T14:15,13bf686,"Frosinone: 1 fuera, 0 duda (Ilario Monterisi); Lazio: 4 fuera, 0 duda (Kenneth Taylor, Nuno Tavares, Nicolo Rovella)",Unibet
+2026-12-18,⚽,corners_h_u,0.381,0.334,2.75,0.049,0,0.0,,0,,,2026-12-18T14:15,13bf686,"Frosinone: 1 fuera, 0 duda (Ilario Monterisi); Lazio: 4 fuera, 0 duda (Kenneth Taylor, Nuno Tavares, Nicolo Rovella)",Unibet
+2026-12-18,⚽,corners_a_o,0.676,0.688,1.34,-0.095,0,0.0,,0,,,2026-12-18T14:15,13bf686,"Telstar: 0 fuera, 2 duda; Willem II: 1 fuera, 2 duda (Amine Lachkar)",Unibet
+2026-12-18,⚽,corners_a_u,0.658,0.628,1.47,-0.033,1,1.47,,0,,,2026-12-18T14:15,13bf686,"Telstar: 0 fuera, 2 duda; Willem II: 1 fuera, 2 duda (Amine Lachkar)",Unibet
+2026-12-18,⚽,corners_h_o,0.469,0.435,2.12,-0.005,0,0.0,,0,,,2026-12-18T14:15,13bf686,"Telstar: 0 fuera, 2 duda; Willem II: 1 fuera, 2 duda (Amine Lachkar)",Unibet
+2026-12-18,⚽,corners_h_u,0.804,0.817,1.12,-0.099,1,1.12,,0,,,2026-12-18T14:15,13bf686,"Telstar: 0 fuera, 2 duda; Willem II: 1 fuera, 2 duda (Amine Lachkar)",Unibet
+2026-12-18,⚽,corners_t_o,0.685,0.659,1.4,-0.041,0,0.0,,0,,,2026-12-18T14:15,13bf686,"Telstar: 0 fuera, 2 duda; Willem II: 1 fuera, 2 duda (Amine Lachkar)",Unibet
+2026-12-18,⚽,corners_t_u,0.799,0.793,1.15,-0.082,1,1.15,,0,,,2026-12-18T14:15,13bf686,"Telstar: 0 fuera, 2 duda; Willem II: 1 fuera, 2 duda (Amine Lachkar)",Unibet
+2026-12-18,⚽,corners_h_o,0.318,0.295,3.1,-0.013,0,0.0,,0,,,2026-12-18T14:15,13bf686,"Bayern Munich: 3 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Werder Bremen: 4 fuera, 3 duda (Marco Friedl, Felix Agu, Keke Topp)",Unibet
+2026-12-18,⚽,corners_h_u,0.863,0.865,1.05,-0.094,1,1.05,,0,,,2026-12-18T14:15,13bf686,"Bayern Munich: 3 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Werder Bremen: 4 fuera, 3 duda (Marco Friedl, Felix Agu, Keke Topp)",Unibet
+2026-12-18,⚽,corners_t_o,0.524,0.486,1.89,-0.009,0,0.0,,0,,,2026-12-18T14:15,13bf686,"Bayern Munich: 3 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Werder Bremen: 4 fuera, 3 duda (Marco Friedl, Felix Agu, Keke Topp)",Unibet
+2026-12-18,⚽,corners_t_u,0.819,0.821,1.11,-0.09,1,1.11,,0,,,2026-12-18T14:15,13bf686,"Bayern Munich: 3 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Werder Bremen: 4 fuera, 3 duda (Marco Friedl, Felix Agu, Keke Topp)",Unibet
+2026-12-18,⚽,corners_a_o,0.74,0.724,1.26,-0.067,0,0.0,,0,,,2026-12-18T14:15,13bf686,"Bayern Munich: 3 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Werder Bremen: 4 fuera, 3 duda (Marco Friedl, Felix Agu, Keke Topp)",Unibet
+2026-12-18,⚽,corners_a_u,0.878,0.861,1.05,-0.078,1,1.05,,0,,,2026-12-18T14:15,13bf686,"Bayern Munich: 3 fuera, 5 duda (Joshua Kimmich, Harry Kane, Manuel Neuer); Werder Bremen: 4 fuera, 3 duda (Marco Friedl, Felix Agu, Keke Topp)",Unibet
+2026-12-18,⚽,corners_h_o,0.482,0.46,1.95,-0.061,1,1.95,,0,,,2026-12-18T14:15,13bf686,"Verona: 1 fuera, 2 duda (Cheikh Niasse); Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti)",Unibet
+2026-12-18,⚽,corners_h_u,0.518,0.54,1.66,-0.14,0,0.0,,0,,,2026-12-18T14:15,13bf686,"Verona: 1 fuera, 2 duda (Cheikh Niasse); Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti)",Unibet
+2026-12-18,⚽,corners_a_o,0.533,0.535,1.68,-0.104,1,1.68,,0,,,2026-12-18T14:15,13bf686,"Verona: 1 fuera, 2 duda (Cheikh Niasse); Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti)",Unibet
+2026-12-18,⚽,corners_a_u,0.62,0.606,1.48,-0.082,1,1.48,,0,,,2026-12-18T14:15,13bf686,"Verona: 1 fuera, 2 duda (Cheikh Niasse); Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti)",Unibet
+2026-12-18,⚽,corners_t_o,0.614,0.589,1.52,-0.067,1,1.52,,0,,,2026-12-18T14:15,13bf686,"Verona: 1 fuera, 2 duda (Cheikh Niasse); Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti)",Unibet
+2026-12-18,⚽,corners_t_u,0.604,0.61,1.47,-0.112,0,0.0,,0,,,2026-12-18T14:15,13bf686,"Verona: 1 fuera, 2 duda (Cheikh Niasse); Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti)",Unibet
+2026-12-18,⚽,corners_t_o,0.822,0.809,1.13,-0.071,1,1.13,,0,,,2026-12-18T14:15,13bf686,"Lecce: 2 fuera, 2 duda (Santiago Pierotti, Filip Marchwinski); Inter: 1 fuera, 3 duda (Hakan Calhanoglu)",Unibet
+2026-12-18,⚽,corners_t_u,0.698,0.677,1.36,-0.051,1,1.36,,0,,,2026-12-18T14:15,13bf686,"Lecce: 2 fuera, 2 duda (Santiago Pierotti, Filip Marchwinski); Inter: 1 fuera, 3 duda (Hakan Calhanoglu)",Unibet
+2026-12-18,⚽,corners_h_o,0.469,0.446,2.06,-0.034,1,2.06,,0,,,2026-12-18T14:15,13bf686,"Lecce: 2 fuera, 2 duda (Santiago Pierotti, Filip Marchwinski); Inter: 1 fuera, 3 duda (Hakan Calhanoglu)",Unibet
+2026-12-18,⚽,corners_h_u,0.876,0.87,1.05,-0.08,0,0.0,,0,,,2026-12-18T14:15,13bf686,"Lecce: 2 fuera, 2 duda (Santiago Pierotti, Filip Marchwinski); Inter: 1 fuera, 3 duda (Hakan Calhanoglu)",Unibet
+2026-12-18,⚽,corners_a_o,0.788,0.795,1.16,-0.086,0,0.0,,0,,,2026-12-18T14:15,13bf686,"Lecce: 2 fuera, 2 duda (Santiago Pierotti, Filip Marchwinski); Inter: 1 fuera, 3 duda (Hakan Calhanoglu)",Unibet
+2026-12-18,⚽,corners_a_u,0.456,0.427,2.16,-0.015,1,2.16,,0,,,2026-12-18T14:15,13bf686,"Lecce: 2 fuera, 2 duda (Santiago Pierotti, Filip Marchwinski); Inter: 1 fuera, 3 duda (Hakan Calhanoglu)",Unibet
+2026-12-18,⚽,corners_t_o,0.272,0.248,3.7,0.005,0,0.0,,0,,,2026-12-18T14:15,13bf686,"West Brom: 2 fuera, 4 duda (Brayann Pereira, Toby Collyer); Sheffield United: 2 fuera, 3 duda (Joe Rothwell, Ryan One)",Unibet
+2026-12-18,⚽,corners_t_u,0.728,0.752,1.22,-0.111,1,1.22,,0,,,2026-12-18T14:15,13bf686,"West Brom: 2 fuera, 4 duda (Brayann Pereira, Toby Collyer); Sheffield United: 2 fuera, 3 duda (Joe Rothwell, Ryan One)",Unibet
+2026-12-18,⚽,corners_a_o,0.72,0.714,1.28,-0.078,0,0.0,,0,,,2026-12-18T14:15,13bf686,"West Brom: 2 fuera, 4 duda (Brayann Pereira, Toby Collyer); Sheffield United: 2 fuera, 3 duda (Joe Rothwell, Ryan One)",Unibet
+2026-12-18,⚽,corners_a_u,0.728,0.708,1.3,-0.054,1,1.3,,0,,,2026-12-18T14:15,13bf686,"West Brom: 2 fuera, 4 duda (Brayann Pereira, Toby Collyer); Sheffield United: 2 fuera, 3 duda (Joe Rothwell, Ryan One)",Unibet
+2026-12-18,⚽,corners_h_o,0.317,0.273,3.35,0.06,0,0.0,,0,,,2026-12-18T14:15,13bf686,"West Brom: 2 fuera, 4 duda (Brayann Pereira, Toby Collyer); Sheffield United: 2 fuera, 3 duda (Joe Rothwell, Ryan One)",Unibet
+2026-12-18,⚽,corners_h_u,0.767,0.796,1.15,-0.118,1,1.15,,0,,,2026-12-18T14:15,13bf686,"West Brom: 2 fuera, 4 duda (Brayann Pereira, Toby Collyer); Sheffield United: 2 fuera, 3 duda (Joe Rothwell, Ryan One)",Unibet
+2026-12-18,🎮⚽,H,0.617,0.505,1.74,0.073,1,1.74,,0,,,2026-12-18T23:17,0eaa3ed,,Unibet
+2026-12-19,🎮⚽,A,0.63,0.479,1.82,0.146,0,0.0,,0,,,2026-12-18T23:46,15b0b45,,Unibet

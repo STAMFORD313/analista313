@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 00:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 19/12/2026 01:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Vancouver Whitecaps vs New England Revolution — 19/12 · 03:00
 
@@ -12124,4 +12124,154 @@ Faltas 15.6 - 16.5: total +26.5 81% · Santa Clara +13.5 68% · Guimaraes +13.5 
 Tiros a puerta 3.9 - 3.3: total +8.5 30% · Santa Clara +4.5 35% · Guimaraes +3.5 41%  
 🧩 Crear apuesta: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara → prob. 39%, cuota justa 2.55 (solo vale si la casa paga más)  
 🚀 Combinada larga: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles + Más de 2.5 tarjetas de Guimaraes → prob. 16%, cuota justa 6.22  
+
+## Trabzonspor vs Kocaelispor — 21/12 · 18:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Gana Trabzonspor** @ **1.46** (Bwin) · prob 66% vs casas 66% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.61 - 0.71)  
+1 60% · X 25% · 2 15%  
+1X 85% · X2 40% · 12 75%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 41%  
+Marcadores: 1-0 15% · 2-0 13% · 1-1 12% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Trabzonspor ✅✅✅✅❌ | Kocaelispor ✅➖✅➖✅  
+• H2H: 4 desde 2008: 4V-0E-0D · 2.8 goles/partido · +2.5 en 75%  
+• Bajas: Trabzonspor: 3 fuera, 4 duda (Fabinho, Muhammed Cham, Batista Mendy); Kocaelispor: 2 fuera, 2 duda (Dan Agyei, Tayfur Bingol)  
+• Favorito de las casas: Trabzonspor @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.5: total +9.5 49% · Trabzonspor +5.5 53% · Kocaelispor +4.5 29%  
+Tarjetas 1.8 - 2.6: total +4.5 44% · Trabzonspor +2.5 26% · Kocaelispor +2.5 49%  
+Faltas 12.3 - 14.3: total +26.5 49% · Trabzonspor +13.5 35% · Kocaelispor +13.5 55%  
+Tiros a puerta 6.0 - 3.6: total +9.5 48% · Trabzonspor +5.5 53% · Kocaelispor +4.5 30%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Trabzonspor + Menos de 4.5 córners de Kocaelispor + Menos de 4.5 tiros a puerta de Kocaelispor → prob. 40%, cuota justa 2.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Trabzonspor + Menos de 4.5 córners de Kocaelispor + Menos de 4.5 tiros a puerta de Kocaelispor + Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 goles → prob. 17%, cuota justa 5.82  
+
+## Rio Ave vs Benfica — 21/12 · 19:45
+
+👀 candidata · 🇵🇹 Primeira Liga · **Gana Benfica** @ **1.14** (Bwin) · prob 86% vs casas 86% · ventaja -1%
+
+- ❌ Valor: ventaja -1% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.80 - 2.84)  
+1 7% · X 13% · 2 80%  
+1X 20% · X2 93% · 12 87%  
++1.5 88% · +2.5 70% · +3.5 49% · Ambos marcan 52%  
+Marcadores: 0-2 11% · 0-3 10% · 1-2 8% · 1-3 8%  
+🔎 **Claves**  
+• Forma: Rio Ave ❌❌➖➖✅ | Benfica ✅✅✅✅✅  
+• H2H: 36 desde 2005: 1V-6E-29D · 3.2 goles/partido · +2.5 en 56%  
+• Bajas: Rio Ave: 3 fuera, 3 duda (Francisco Petrasso, Giorgos Liavas, Ryan Guilherme); Benfica: 2 fuera, 0 duda (Tomas Araujo, Leandro Barreiro)  
+• Favorito de las casas: Benfica @ 1.14  
+📐 **Estadísticas esperadas**  
+Córners 3.1 - 7.7: total +9.5 62% · Rio Ave +5.5 12% · Benfica +4.5 80%  
+Tarjetas 2.9 - 1.8: total +5.5 35% · Rio Ave +2.5 56% · Benfica +2.5 28%  
+Faltas 13.7 - 11.5: total +26.5 39% · Rio Ave +13.5 50% · Benfica +13.5 28%  
+Tiros a puerta 3.0 - 6.9: total +8.5 65% · Rio Ave +4.5 20% · Benfica +3.5 88%  
+🧩 Crear apuesta: Más de 3.5 tiros a puerta de Benfica + Menos de 5.5 córners de Rio Ave + Menos de 13.5 faltas de Benfica → prob. 57%, cuota justa 1.76 (solo vale si la casa paga más)  
+🚀 Combinada larga: Más de 3.5 tiros a puerta de Benfica + Menos de 5.5 córners de Rio Ave + Menos de 13.5 faltas de Benfica + Menos de 2.5 tarjetas de Benfica + Más de 2.5 goles → prob. 33%, cuota justa 3.05  
+
+## Celta B vs Eldense — 21/12 · 20:30
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 2.5 goles** @ **1.90** (Bet365) · prob 51% vs casas 51% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ goles» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.59 - 1.13)  
+1 41% · X 29% · 2 30%  
+1X 70% · X2 59% · 12 71%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 54%  
+Marcadores: 1-1 12% · 1-0 10% · 2-1 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Celta B ❌➖➖❌➖ | Eldense ✅❌✅➖❌  
+• H2H: sin precedentes  
+• Bajas: Celta B: sin bajas; Eldense: sin bajas  
+• Favorito de las casas: Celta B @ 2.65  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.4: total +9.5 47% · Celta B +5.5 39% · Eldense +4.5 43%  
+Tarjetas 2.7 - 3.2: total +6.5 38% · Celta B +2.5 51% · Eldense +3.5 40%  
+Faltas 12.8 - 13.5: total +27.5 40% · Celta B +14.5 31% · Eldense +13.5 48%  
+Tiros a puerta 4.9 - 3.7: total +8.5 47% · Celta B +5.5 36% · Eldense +4.5 31%  
+🧩 Crear apuesta: Menos de 14.5 faltas de Celta B + Menos de 4.5 tiros a puerta de Eldense + Menos de 6.5 tarjetas → prob. 31%, cuota justa 3.24 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 14.5 faltas de Celta B + Menos de 4.5 tiros a puerta de Eldense + Menos de 6.5 tarjetas + Menos de 5.5 córners de Celta B → prob. 18%, cuota justa 5.60  
+
+## Chelsea vs Aston Villa — 21/12 · 21:00
+
+👀 candidata · 🏴 Premier League · **Gana Chelsea** @ **2.00** (Betfred) · prob 48% vs casas 48% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.65 - 1.38)  
+1 38% · X 29% · 2 33%  
+1X 67% · X2 62% · 12 71%  
++1.5 81% · +2.5 58% · +3.5 36% · Ambos marcan 61%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Chelsea ❌❌✅✅➖ | Aston Villa ➖➖✅➖✅  
+• H2H: 36 desde 2005: 19V-8E-9D · 3.2 goles/partido · +2.5 en 64%  
+• Bajas: Chelsea: 6 fuera, 4 duda (Joao Pedro, Jorrel Hato, Reece James); Aston Villa: 2 fuera, 2 duda (Matteo Ruggeri, Amadou Onana)  
+• Favorito de las casas: Chelsea @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 4.2: total +10.5 46% · Chelsea +5.5 53% · Aston Villa +4.5 41%  
+Tarjetas 2.0 - 2.6: total +4.5 49% · Chelsea +2.5 33% · Aston Villa +2.5 49%  
+Faltas 10.7 - 11.5: total +23.5 39% · Chelsea +11.5 39% · Aston Villa +11.5 48%  
+Tiros a puerta 6.0 - 4.1: total +9.5 54% · Chelsea +5.5 53% · Aston Villa +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Chelsea + Menos de 23.5 faltas + Menos de 4.5 tiros a puerta de Aston Villa → prob. 27%, cuota justa 3.70 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Chelsea + Menos de 23.5 faltas + Menos de 4.5 tiros a puerta de Aston Villa + Menos de 4.5 córners de Aston Villa + Más de 2.5 goles → prob. 9%, cuota justa 11.05  
+
+## Ath Bilbao vs Betis — 21/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Betis +0.5 (hándicap asiático)** @ **1.93** (mejor del mercado) · prob 50% vs casas 50% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.41 - 1.06)  
+1 40% · X 30% · 2 30%  
+1X 70% · X2 60% · 12 70%  
++1.5 71% · +2.5 45% · +3.5 24% · Ambos marcan 50%  
+Marcadores: 1-1 13% · 1-0 11% · 0-0 9% · 2-1 9%  
+🔎 **Claves**  
+• Forma: Ath Bilbao ➖❌✅➖➖ | Betis ✅➖❌✅➖  
+• H2H: 36 desde 2005: 18V-8E-10D · 2.7 goles/partido · +2.5 en 53%  
+• Bajas: Ath Bilbao: 4 fuera, 2 duda (Yuri Berchiche, Benat Gerenabarrena, Gorka Guruzeta); Betis: 1 fuera, 6 duda (Facundo Bernal)  
+• Favorito de las casas: Ath Bilbao @ 1.93  
+📐 **Estadísticas esperadas**  
+Córners 6.6 - 3.9: total +10.5 47% · Ath Bilbao +5.5 59% · Betis +4.5 35%  
+Tarjetas 2.2 - 2.2: total +4.5 44% · Ath Bilbao +2.5 37% · Betis +2.5 38%  
+Faltas 13.1 - 9.6: total +25.5 28% · Ath Bilbao +12.5 54% · Betis +12.5 18%  
+Tiros a puerta 5.5 - 3.6: total +9.5 43% · Ath Bilbao +5.5 47% · Betis +4.5 30%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Betis + Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis → prob. 39%, cuota justa 2.56 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Betis + Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis + Menos de 2.5 tarjetas de Ath Bilbao + Menos de 2.5 goles → prob. 15%, cuota justa 6.54  
+
+## Famalicao vs Porto — 21/12 · 21:45
+
+👀 candidata · 🇵🇹 Primeira Liga · **Gana Porto** @ **1.46** (Bwin) · prob 67% vs casas 67% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.86 - 1.50)  
+1 15% · X 26% · 2 59%  
+1X 41% · X2 85% · 12 74%  
++1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 45%  
+Marcadores: 0-1 14% · 1-1 13% · 0-2 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Famalicao ❌✅❌✅➖ | Porto ✅✅✅➖✅  
+• H2H: 14 desde 2019: 1V-3E-10D · 3.6 goles/partido · +2.5 en 86%  
+• Bajas: Famalicao: 1 fuera, 2 duda (Otar Mamageishvili); Porto: 2 fuera, 2 duda (Nehuen Perez, Dominik Prpic)  
+• Favorito de las casas: Porto @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 3.7 - 6.1: total +9.5 52% · Famalicao +5.5 20% · Porto +4.5 67%  
+Tarjetas 2.6 - 2.4: total +5.5 38% · Famalicao +2.5 48% · Porto +2.5 43%  
+Faltas 12.7 - 15.7: total +26.5 61% · Famalicao +13.5 39% · Porto +13.5 68%  
+Tiros a puerta 3.0 - 5.1: total +8.5 42% · Famalicao +4.5 19% · Porto +3.5 72%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Famalicao + Menos de 5.5 córners de Famalicao + Más de 13.5 faltas de Porto → prob. 46%, cuota justa 2.16 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Famalicao + Menos de 5.5 córners de Famalicao + Más de 13.5 faltas de Porto + Menos de 5.5 tarjetas + Menos de 2.5 goles → prob. 17%, cuota justa 6.02  
 
