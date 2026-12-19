@@ -1,24 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 02:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Vancouver Whitecaps vs New England Revolution — 19/12 · 03:00
-
-👀 candidata · 🇺🇸 MLS · **Gana Vancouver Whitecaps** @ **1.49** (Bet365) · prob 64% vs casas 64% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 2.22 - 1.13)  
-1 58% · X 22% · 2 19%  
-1X 81% · X2 42% · 12 78%  
-+1.5 85% · +2.5 65% · +3.5 43% · Ambos marcan 61%  
-Marcadores: 2-1 10% · 1-1 9% · 2-0 9% · 1-0 7%  
-🔎 **Claves**  
-• Forma: Vancouver Whitecaps ✅✅✅✅✅ | New England Revolution ✅❌✅✅✅  
-• H2H: 10 desde 2012: 2V-3E-5D · 3.4 goles/partido · +2.5 en 70%  
-• Bajas: Vancouver Whitecaps: 0 fuera, 4 duda; New England Revolution: sin bajas  
-• Favorito de las casas: Vancouver Whitecaps @ 1.49  
+Actualizado 19/12/2026 03:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Chiba vs Cerezo Osaka — 19/12 · 05:00
 
