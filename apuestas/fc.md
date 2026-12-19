@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 19/12/2026 02:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 19/12/2026 02:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kavviro vs v1zzy — 19/12 · 02:51
 
