@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 19/12/2026 20:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 19/12/2026 21:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Texas Longhorns vs Boise State Broncos — 19/12 · 21:30
 
