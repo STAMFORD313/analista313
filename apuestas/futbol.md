@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 19/12/2026 21:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 19/12/2026 21:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Arouca vs Casa Pia — 19/12 · 21:30
 
@@ -7645,6 +7645,7 @@ Faltas 14.0 - 9.0: total +25.5 30% · La Coruna +12.5 63% · Real Madrid +12.5 1
 Tiros a puerta 3.6 - 6.9: total +9.5 59% · La Coruna +5.5 17% · Real Madrid +4.5 78%  
 🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna → prob. 56%, cuota justa 1.78 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 22%, cuota justa 4.47  
+🎯 No simulada (con cuota: Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 54% · ventaja -20%  
 
 ## Castellon vs Granada — 20/12 · 21:00
 
@@ -7652,6 +7653,312 @@ Tiros a puerta 3.6 - 6.9: total +9.5 59% · La Coruna +5.5 17% · Real Madrid +4
 
 - ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.84 - 1.06)  
+1 64% · X 23% · 2 14%  
+1X 86% · X2 36% · 12 77%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 55%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Castellon ✅➖✅✅✅ | Granada ➖✅➖❌➖  
+• H2H: 4 desde 2024: 1V-1E-2D · 3.2 goles/partido · +2.5 en 75%  
+• Bajas: Castellon: sin bajas; Granada: 0 fuera, 1 duda  
+• Favorito de las casas: Castellon @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 2.9: total +9.5 43% · Castellon +5.5 56% · Granada +4.5 18%  
+Tarjetas 2.3 - 3.1: total +6.5 30% · Castellon +2.5 41% · Granada +3.5 37%  
+Faltas 14.5 - 13.8: total +27.5 54% · Castellon +14.5 48% · Granada +13.5 51%  
+Tiros a puerta 5.9 - 3.0: total +8.5 53% · Castellon +5.5 52% · Granada +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas → prob. 47%, cuota justa 2.14 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas + Más de 2.5 goles → prob. 24%, cuota justa 4.20  
+
+## La Coruna vs Real Madrid — 20/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 7.5 córners** @ **1.19** (Unibet) · prob 79% vs casas 78% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.91 - 2.04)  
+1 9% · X 19% · 2 71%  
+1X 29% · X2 91% · 12 81%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 52%  
+Marcadores: 0-2 11% · 1-1 10% · 0-1 10% · 1-2 10%  
+🔎 **Claves**  
+• Forma: La Coruna ➖❌❌✅➖ | Real Madrid ✅❌✅➖✅  
+• H2H: 22 desde 2005: 4V-1E-17D · 4.1 goles/partido · +2.5 en 73%  
+• Bajas: La Coruna: 0 fuera, 2 duda; Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio)  
+• Favorito de las casas: Real Madrid @ 1.25  
+📐 **Estadísticas esperadas**  
+Córners 4.0 - 6.6: total +10.5 49% · La Coruna +5.5 24% · Real Madrid +4.5 71%  
+Tarjetas 2.6 - 1.9: total +4.5 46% · La Coruna +2.5 48% · Real Madrid +2.5 30%  
+Faltas 14.0 - 9.0: total +25.5 30% · La Coruna +12.5 63% · Real Madrid +12.5 13%  
+Tiros a puerta 3.6 - 6.9: total +9.5 59% · La Coruna +5.5 17% · Real Madrid +4.5 78%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna → prob. 56%, cuota justa 1.78 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 22%, cuota justa 4.47  
+🎯 No simulada (con cuota: Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 54% · ventaja -20%  
+
+## La Coruna vs Real Madrid — 20/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 14.5 córners** @ **1.10** (Unibet) · prob 85% vs casas 83% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.91 - 2.04)  
+1 9% · X 19% · 2 71%  
+1X 29% · X2 91% · 12 81%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 52%  
+Marcadores: 0-2 11% · 1-1 10% · 0-1 10% · 1-2 10%  
+🔎 **Claves**  
+• Forma: La Coruna ➖❌❌✅➖ | Real Madrid ✅❌✅➖✅  
+• H2H: 22 desde 2005: 4V-1E-17D · 4.1 goles/partido · +2.5 en 73%  
+• Bajas: La Coruna: 0 fuera, 2 duda; Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio)  
+• Favorito de las casas: Real Madrid @ 1.25  
+📐 **Estadísticas esperadas**  
+Córners 4.0 - 6.6: total +10.5 49% · La Coruna +5.5 24% · Real Madrid +4.5 71%  
+Tarjetas 2.6 - 1.9: total +4.5 46% · La Coruna +2.5 48% · Real Madrid +2.5 30%  
+Faltas 14.0 - 9.0: total +25.5 30% · La Coruna +12.5 63% · Real Madrid +12.5 13%  
+Tiros a puerta 3.6 - 6.9: total +9.5 59% · La Coruna +5.5 17% · Real Madrid +4.5 78%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna → prob. 56%, cuota justa 1.78 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 22%, cuota justa 4.47  
+🎯 No simulada (con cuota: Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 54% · ventaja -20%  
+
+## La Coruna vs Real Madrid — 20/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 4.5 córners de La Coruna** @ **2.90** (Unibet) · prob 35% vs casas 32% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.91 - 2.04)  
+1 9% · X 19% · 2 71%  
+1X 29% · X2 91% · 12 81%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 52%  
+Marcadores: 0-2 11% · 1-1 10% · 0-1 10% · 1-2 10%  
+🔎 **Claves**  
+• Forma: La Coruna ➖❌❌✅➖ | Real Madrid ✅❌✅➖✅  
+• H2H: 22 desde 2005: 4V-1E-17D · 4.1 goles/partido · +2.5 en 73%  
+• Bajas: La Coruna: 0 fuera, 2 duda; Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio)  
+• Favorito de las casas: Real Madrid @ 1.25  
+📐 **Estadísticas esperadas**  
+Córners 4.0 - 6.6: total +10.5 49% · La Coruna +5.5 24% · Real Madrid +4.5 71%  
+Tarjetas 2.6 - 1.9: total +4.5 46% · La Coruna +2.5 48% · Real Madrid +2.5 30%  
+Faltas 14.0 - 9.0: total +25.5 30% · La Coruna +12.5 63% · Real Madrid +12.5 13%  
+Tiros a puerta 3.6 - 6.9: total +9.5 59% · La Coruna +5.5 17% · Real Madrid +4.5 78%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna → prob. 56%, cuota justa 1.78 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 22%, cuota justa 4.47  
+🎯 No simulada (con cuota: Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 54% · ventaja -20%  
+
+## La Coruna vs Real Madrid — 20/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 6.5 córners de La Coruna** @ **1.06** (Unibet) · prob 86% vs casas 86% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.91 - 2.04)  
+1 9% · X 19% · 2 71%  
+1X 29% · X2 91% · 12 81%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 52%  
+Marcadores: 0-2 11% · 1-1 10% · 0-1 10% · 1-2 10%  
+🔎 **Claves**  
+• Forma: La Coruna ➖❌❌✅➖ | Real Madrid ✅❌✅➖✅  
+• H2H: 22 desde 2005: 4V-1E-17D · 4.1 goles/partido · +2.5 en 73%  
+• Bajas: La Coruna: 0 fuera, 2 duda; Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio)  
+• Favorito de las casas: Real Madrid @ 1.25  
+📐 **Estadísticas esperadas**  
+Córners 4.0 - 6.6: total +10.5 49% · La Coruna +5.5 24% · Real Madrid +4.5 71%  
+Tarjetas 2.6 - 1.9: total +4.5 46% · La Coruna +2.5 48% · Real Madrid +2.5 30%  
+Faltas 14.0 - 9.0: total +25.5 30% · La Coruna +12.5 63% · Real Madrid +12.5 13%  
+Tiros a puerta 3.6 - 6.9: total +9.5 59% · La Coruna +5.5 17% · Real Madrid +4.5 78%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna → prob. 56%, cuota justa 1.78 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 22%, cuota justa 4.47  
+🎯 No simulada (con cuota: Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 54% · ventaja -20%  
+
+## La Coruna vs Real Madrid — 20/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Más de 3.5 córners de Real Madrid** @ **1.09** (Unibet) · prob 83% vs casas 84% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.91 - 2.04)  
+1 9% · X 19% · 2 71%  
+1X 29% · X2 91% · 12 81%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 52%  
+Marcadores: 0-2 11% · 1-1 10% · 0-1 10% · 1-2 10%  
+🔎 **Claves**  
+• Forma: La Coruna ➖❌❌✅➖ | Real Madrid ✅❌✅➖✅  
+• H2H: 22 desde 2005: 4V-1E-17D · 4.1 goles/partido · +2.5 en 73%  
+• Bajas: La Coruna: 0 fuera, 2 duda; Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio)  
+• Favorito de las casas: Real Madrid @ 1.25  
+📐 **Estadísticas esperadas**  
+Córners 4.0 - 6.6: total +10.5 49% · La Coruna +5.5 24% · Real Madrid +4.5 71%  
+Tarjetas 2.6 - 1.9: total +4.5 46% · La Coruna +2.5 48% · Real Madrid +2.5 30%  
+Faltas 14.0 - 9.0: total +25.5 30% · La Coruna +12.5 63% · Real Madrid +12.5 13%  
+Tiros a puerta 3.6 - 6.9: total +9.5 59% · La Coruna +5.5 17% · Real Madrid +4.5 78%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna → prob. 56%, cuota justa 1.78 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 22%, cuota justa 4.47  
+🎯 No simulada (con cuota: Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 54% · ventaja -20%  
+
+## La Coruna vs Real Madrid — 20/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Menos de 5.5 córners de Real Madrid** @ **2.48** (Unibet) · prob 39% vs casas 37% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.91 - 2.04)  
+1 9% · X 19% · 2 71%  
+1X 29% · X2 91% · 12 81%  
++1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 52%  
+Marcadores: 0-2 11% · 1-1 10% · 0-1 10% · 1-2 10%  
+🔎 **Claves**  
+• Forma: La Coruna ➖❌❌✅➖ | Real Madrid ✅❌✅➖✅  
+• H2H: 22 desde 2005: 4V-1E-17D · 4.1 goles/partido · +2.5 en 73%  
+• Bajas: La Coruna: 0 fuera, 2 duda; Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio)  
+• Favorito de las casas: Real Madrid @ 1.25  
+📐 **Estadísticas esperadas**  
+Córners 4.0 - 6.6: total +10.5 49% · La Coruna +5.5 24% · Real Madrid +4.5 71%  
+Tarjetas 2.6 - 1.9: total +4.5 46% · La Coruna +2.5 48% · Real Madrid +2.5 30%  
+Faltas 14.0 - 9.0: total +25.5 30% · La Coruna +12.5 63% · Real Madrid +12.5 13%  
+Tiros a puerta 3.6 - 6.9: total +9.5 59% · La Coruna +5.5 17% · Real Madrid +4.5 78%  
+🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna → prob. 56%, cuota justa 1.78 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 22%, cuota justa 4.47  
+🎯 No simulada (con cuota: Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 54% · ventaja -20%  
+
+## Castellon vs Granada — 20/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 2.5 córners de Granada** @ **1.56** (Unibet) · prob 55% vs casas 58% · ventaja -14%
+
+- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.84 - 1.06)  
+1 64% · X 23% · 2 14%  
+1X 86% · X2 36% · 12 77%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 55%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Castellon ✅➖✅✅✅ | Granada ➖✅➖❌➖  
+• H2H: 4 desde 2024: 1V-1E-2D · 3.2 goles/partido · +2.5 en 75%  
+• Bajas: Castellon: sin bajas; Granada: 0 fuera, 1 duda  
+• Favorito de las casas: Castellon @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 2.9: total +9.5 43% · Castellon +5.5 56% · Granada +4.5 18%  
+Tarjetas 2.3 - 3.1: total +6.5 30% · Castellon +2.5 41% · Granada +3.5 37%  
+Faltas 14.5 - 13.8: total +27.5 54% · Castellon +14.5 48% · Granada +13.5 51%  
+Tiros a puerta 5.9 - 3.0: total +8.5 53% · Castellon +5.5 52% · Granada +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas → prob. 47%, cuota justa 2.14 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas + Más de 2.5 goles → prob. 24%, cuota justa 4.20  
+
+## Castellon vs Granada — 20/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 2.5 córners de Granada** @ **2.18** (Unibet) · prob 45% vs casas 42% · ventaja -2%
+
+- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.84 - 1.06)  
+1 64% · X 23% · 2 14%  
+1X 86% · X2 36% · 12 77%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 55%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Castellon ✅➖✅✅✅ | Granada ➖✅➖❌➖  
+• H2H: 4 desde 2024: 1V-1E-2D · 3.2 goles/partido · +2.5 en 75%  
+• Bajas: Castellon: sin bajas; Granada: 0 fuera, 1 duda  
+• Favorito de las casas: Castellon @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 2.9: total +9.5 43% · Castellon +5.5 56% · Granada +4.5 18%  
+Tarjetas 2.3 - 3.1: total +6.5 30% · Castellon +2.5 41% · Granada +3.5 37%  
+Faltas 14.5 - 13.8: total +27.5 54% · Castellon +14.5 48% · Granada +13.5 51%  
+Tiros a puerta 5.9 - 3.0: total +8.5 53% · Castellon +5.5 52% · Granada +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas → prob. 47%, cuota justa 2.14 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas + Más de 2.5 goles → prob. 24%, cuota justa 4.20  
+
+## Castellon vs Granada — 20/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 5.5 córners de Castellon** @ **1.63** (Unibet) · prob 56% vs casas 56% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.84 - 1.06)  
+1 64% · X 23% · 2 14%  
+1X 86% · X2 36% · 12 77%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 55%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Castellon ✅➖✅✅✅ | Granada ➖✅➖❌➖  
+• H2H: 4 desde 2024: 1V-1E-2D · 3.2 goles/partido · +2.5 en 75%  
+• Bajas: Castellon: sin bajas; Granada: 0 fuera, 1 duda  
+• Favorito de las casas: Castellon @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 2.9: total +9.5 43% · Castellon +5.5 56% · Granada +4.5 18%  
+Tarjetas 2.3 - 3.1: total +6.5 30% · Castellon +2.5 41% · Granada +3.5 37%  
+Faltas 14.5 - 13.8: total +27.5 54% · Castellon +14.5 48% · Granada +13.5 51%  
+Tiros a puerta 5.9 - 3.0: total +8.5 53% · Castellon +5.5 52% · Granada +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas → prob. 47%, cuota justa 2.14 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas + Más de 2.5 goles → prob. 24%, cuota justa 4.20  
+
+## Castellon vs Granada — 20/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 7.5 córners de Castellon** @ **1.37** (Unibet) · prob 67% vs casas 66% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.84 - 1.06)  
+1 64% · X 23% · 2 14%  
+1X 86% · X2 36% · 12 77%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 55%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Castellon ✅➖✅✅✅ | Granada ➖✅➖❌➖  
+• H2H: 4 desde 2024: 1V-1E-2D · 3.2 goles/partido · +2.5 en 75%  
+• Bajas: Castellon: sin bajas; Granada: 0 fuera, 1 duda  
+• Favorito de las casas: Castellon @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 2.9: total +9.5 43% · Castellon +5.5 56% · Granada +4.5 18%  
+Tarjetas 2.3 - 3.1: total +6.5 30% · Castellon +2.5 41% · Granada +3.5 37%  
+Faltas 14.5 - 13.8: total +27.5 54% · Castellon +14.5 48% · Granada +13.5 51%  
+Tiros a puerta 5.9 - 3.0: total +8.5 53% · Castellon +5.5 52% · Granada +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas → prob. 47%, cuota justa 2.14 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas + Más de 2.5 goles → prob. 24%, cuota justa 4.20  
+
+## Castellon vs Granada — 20/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Más de 7.5 córners** @ **1.33** (Unibet) · prob 68% vs casas 69% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.84 - 1.06)  
+1 64% · X 23% · 2 14%  
+1X 86% · X2 36% · 12 77%  
++1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 55%  
+Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Castellon ✅➖✅✅✅ | Granada ➖✅➖❌➖  
+• H2H: 4 desde 2024: 1V-1E-2D · 3.2 goles/partido · +2.5 en 75%  
+• Bajas: Castellon: sin bajas; Granada: 0 fuera, 1 duda  
+• Favorito de las casas: Castellon @ 1.40  
+📐 **Estadísticas esperadas**  
+Córners 6.3 - 2.9: total +9.5 43% · Castellon +5.5 56% · Granada +4.5 18%  
+Tarjetas 2.3 - 3.1: total +6.5 30% · Castellon +2.5 41% · Granada +3.5 37%  
+Faltas 14.5 - 13.8: total +27.5 54% · Castellon +14.5 48% · Granada +13.5 51%  
+Tiros a puerta 5.9 - 3.0: total +8.5 53% · Castellon +5.5 52% · Granada +4.5 20%  
+🧩 Crear apuesta: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas → prob. 47%, cuota justa 2.14 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas + Más de 2.5 goles → prob. 24%, cuota justa 4.20  
+
+## Castellon vs Granada — 20/12 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 9.5 córners** @ **1.79** (Unibet) · prob 54% vs casas 51% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.84 - 1.06)  
 1 64% · X 23% · 2 14%  
