@@ -1,6 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 20/12/2026 22:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 20/12/2026 22:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+
+## Nightxx vs tizzy — 20/12 · 22:31
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana tizzy** @ **1.37** (Unibet) · prob 78% vs casas 63% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 111.051 partidos)  
+Goles esperados: Nightxx 2.13 · tizzy 4.43  
+Ganador: Nightxx 10% · empate 11% · tizzy 78%  
+Total: más de 6.5 goles 48% · menos 52%  
+Hándicap tizzy: −1.5 62% · −2.5 46%  
+🔎 **Claves**  
+• Forma: Nightxx ✅❌✅❌✅ | tizzy ✅✅✅➖✅  
+• Partidos: Nightxx 1489 | tizzy 966  
+• Liga: World Cup A  
+• Unibet: 1 3.65 · X 6.75 · 2 1.37 (sin margen 24%/13%/63%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.37 (+7%) · Paf España 1.37 (+7%)  
 
 ## hrk vs curuza — 20/12 · 22:34
 
@@ -58,4 +77,23 @@ Hándicap tizzy: −1.5 79% · −2.5 65%
 • Liga: World Cup A  
 • Unibet: 1 1.19 · X 5.60 · 2 8.00 (sin margen 73%/16%/11%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 1.19 (+10%) · Paf España 1.19 (+10%)  
+
+## curuza vs kirman — 20/12 · 22:46
+
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana curuza** @ **3.10** (Unibet) · prob 34% vs casas 28% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 111.051 partidos)  
+Goles esperados: curuza 3.13 · kirman 3.59  
+Ganador: curuza 34% · empate 17% · kirman 48%  
+Total: más de 6.5 goles 51% · menos 49%  
+Hándicap kirman: −1.5 34% · −2.5 21%  
+🔎 **Claves**  
+• Forma: curuza ✅✅➖❌✅ | kirman ✅➖✅✅❌  
+• Partidos: curuza 1374 | kirman 1219  
+• Liga: Portugal Primera  
+• Unibet: 1 3.10 · X 5.10 · 2 1.62 (sin margen 28%/17%/54%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.10 (+6%) · Paf España 3.10 (+6%)  
 

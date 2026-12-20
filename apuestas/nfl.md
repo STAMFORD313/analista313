@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 20/12/2026 22:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 20/12/2026 22:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Las Vegas Raiders vs Denver Broncos — 20/12 · 22:25
 
