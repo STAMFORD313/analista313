@@ -2441,3 +2441,5 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-20,Washington Commanders vs Atlanta Falcons,nfl,2,0.1652,0,1,0.4095,5.79,-0.043,0,,Gana Atlanta Falcons + Menos de 41.5 puntos,10
 2026-12-20,Tennessee Titans vs Indianapolis Colts,nfl,2,0.2436,0,1,0.486,3.88,-0.054,0,,Gana Tennessee Titans + Más de 48.5 puntos,10
 2026-12-20,Carolina Panthers vs Cincinnati Bengals,nfl,2,0.2001,1,2,0.4455,4.77,-0.047,0,,Gana Carolina Panthers + Más de 55.5 puntos,11
+2026-12-20,Tampa Bay Buccaneers vs New Orleans Saints,nfl,2,0.1354,0,1,0.377,7.11,-0.038,0,,Gana New Orleans Saints + Menos de 42.5 puntos,10
+2026-12-20,Houston Texans vs Jacksonville Jaguars,nfl,2,0.2041,1,2,0.447,4.66,-0.049,0,,Gana Jacksonville Jaguars + Menos de 41.5 puntos,11
