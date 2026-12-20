@@ -1051,9 +1051,6 @@
   "cbb|2026-12-23|Sacramento State Hornets|Pacific Tigers",
   "cbb|2026-12-23|Seattle U Redhawks|UC Davis Aggies",
   "cbb|2026-12-23|Hawai'i Rainbow Warriors|Alabama State Hornets",
-  "fc|2429272",
-  "fc|2429578",
-  "fc|2429577",
   "fc|2429321",
   "fc|2428780",
   "fc|2429720",
@@ -2053,7 +2050,10 @@
   "fc|2441419",
   "fc|2440959",
   "fc|2440478",
-  "fc|2441184"
+  "fc|2441184",
+  "fc|2441423",
+  "fc|2441186",
+  "fc|2440962"
  ],
  "signals": [
   {
@@ -37297,7 +37297,11 @@
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "2-3",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "D",
@@ -37319,7 +37323,11 @@
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "4-7",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -37341,7 +37349,11 @@
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "0-1",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -37357,20 +37369,6 @@
    "start": "2026-12-20T22:22:00+00:00",
    "league": "🎮⚽ FC 27 · Portugal Primera",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 111.094 partidos)",
-    "Goles esperados: hrk 3.06 · KravaRK 2.63",
-    "Ganador: hrk 51% · empate 19% · KravaRK 31%",
-    "Total: más de 5.5 goles 50% · menos 50%",
-    "Hándicap hrk: −1.5 32% · −2.5 19%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: hrk ➖✅❌✅✅ | KravaRK ✅❌✅✅✅",
-    "• Partidos: hrk 1377 | KravaRK 845",
-    "• Liga: Portugal Primera",
-    "• Unibet: 1 1.63 · X 4.00 · 2 3.60 (sin margen 54%/22%/24%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 3.60 (+10%) · Paf España 3.60 (+10%)"
-   ],
    "context": "EA FC Esoccer Battle hrk vs KravaRK (Portugal Primera): goles esperados 3.06-2.63, 1X2 51%/19%/31%. Sin cuotas de casa.",
    "captured": "2026-12-20T22:12",
    "version": "31e1042",
