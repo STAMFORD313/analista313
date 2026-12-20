@@ -1,7 +1,7 @@
 fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,valor,mas
 2026-11-05,Ausar Thompson,asistencias,4.5,2.07,1.67,0.4465,0.2951,3.56,3.0,0
 2026-11-05,Ausar Thompson,puntos,10.5,1.97,1.74,0.469,0.3063,8.66,11.0,1
-2026-11-05,Ausar Thompson,puntos+asistencias,15.5,2.1,1.67,0.443,0.2485,12.22,14.0,0
+2026-11-05,Ausar Thompson,puntos+asistencias,15.5,2.1,1.67,0.443,0.2486,12.22,14.0,0
 2026-11-05,Ausar Thompson,puntos+rebotes,16.5,1.86,1.86,0.5,0.3315,14.5,28.0,1
 2026-11-05,Ausar Thompson,puntos+rebotes+asistencias,21.5,1.96,1.75,0.4717,0.2695,18.06,31.0,1
 2026-11-05,Ausar Thompson,rebotes,6.5,2.07,1.67,0.4465,0.3706,5.84,17.0,1
@@ -19,25 +19,25 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-11-05,Duncan Robinson,puntos+asistencias,16.5,1.98,1.74,0.4677,0.4702,17.0,29.0,1
 2026-11-05,Duncan Robinson,puntos+rebotes,16.5,1.97,1.76,0.4718,0.4869,17.32,28.0,1
 2026-11-05,Duncan Robinson,puntos+rebotes+asistencias,18.5,1.92,1.79,0.4825,0.5152,19.78,30.0,1
-2026-11-05,Duncan Robinson,rebotes,2.5,2.3,1.54,0.401,0.5037,2.78,1.0,0
+2026-11-05,Duncan Robinson,rebotes,2.5,2.3,1.54,0.401,0.5038,2.78,1.0,0
 2026-11-05,Duncan Robinson,rebotes+asistencias,4.5,2.05,1.72,0.4562,0.5789,5.24,3.0,0
 2026-11-05,Duncan Robinson,triples,3.5,2.12,1.64,0.4362,0.3988,3.25,7.0,1
-2026-11-05,Jaylen Brown,asistencias,3.5,1.93,1.77,0.4784,0.5896,4.3,1.0,0
+2026-11-05,Jaylen Brown,asistencias,3.5,1.93,1.77,0.4784,0.5895,4.3,1.0,0
 2026-11-05,Jaylen Brown,puntos,19.5,1.86,1.84,0.4973,0.5962,24.22,30.0,1
 2026-11-05,Jaylen Brown,puntos+asistencias,22.5,1.77,1.96,0.5255,0.645,28.52,31.0,1
 2026-11-05,Jaylen Brown,puntos+rebotes,25.5,1.81,1.91,0.5134,0.6157,30.65,37.0,1
 2026-11-05,Jaylen Brown,puntos+rebotes+asistencias,28.5,1.72,2.0,0.5376,0.6592,34.96,38.0,1
-2026-11-05,Jaylen Brown,rebotes,5.5,1.6,2.2,0.5789,0.5731,6.43,7.0,1
+2026-11-05,Jaylen Brown,rebotes,5.5,1.6,2.2,0.5789,0.5732,6.43,7.0,1
 2026-11-05,Jaylen Brown,rebotes+asistencias,9.5,1.82,1.92,0.5134,0.5921,10.74,8.0,0
 2026-11-05,Jaylen Brown,triples,1.5,2.48,1.48,0.3737,0.5569,1.96,3.0,1
-2026-11-05,Joel Embiid,asistencias,3.5,1.76,1.95,0.5256,0.6137,4.46,2.0,0
+2026-11-05,Joel Embiid,asistencias,3.5,1.76,1.95,0.5256,0.6136,4.46,2.0,0
 2026-11-05,Joel Embiid,puntos,18.5,1.8,1.9,0.5135,0.5918,22.86,26.0,1
 2026-11-05,Joel Embiid,puntos+asistencias,23.5,2.0,1.74,0.4652,0.5778,27.32,28.0,1
 2026-11-05,Joel Embiid,puntos+rebotes,27.5,1.95,1.78,0.4772,0.5567,30.67,41.0,1
 2026-11-05,Joel Embiid,puntos+rebotes+asistencias,31.5,1.95,1.76,0.4744,0.5753,35.13,43.0,1
 2026-11-05,Joel Embiid,rebotes,7.5,1.73,1.98,0.5337,0.489,7.81,15.0,1
-2026-11-05,Joel Embiid,rebotes+asistencias,11.5,1.82,1.93,0.5147,0.5374,12.27,17.0,1
-2026-11-05,Joel Embiid,triples,0.5,1.44,2.6,0.6436,0.6476,1.11,0.0,0
+2026-11-05,Joel Embiid,rebotes+asistencias,11.5,1.82,1.93,0.5147,0.5375,12.27,17.0,1
+2026-11-05,Joel Embiid,triples,0.5,1.44,2.6,0.6436,0.6475,1.11,0.0,0
 2026-11-05,John Collins,puntos,11.5,1.78,1.92,0.5189,0.3855,10.7,16.0,1
 2026-11-05,John Collins,puntos+rebotes,18.5,1.98,1.76,0.4706,0.3232,16.1,17.0,0
 2026-11-05,John Collins,rebotes,5.5,1.71,2.02,0.5416,0.4399,5.41,1.0,0
@@ -71,7 +71,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-11-05,VJ Edgecombe,puntos+rebotes,16.5,1.91,1.81,0.4866,0.6412,20.27,17.0,1
 2026-11-05,VJ Edgecombe,puntos+rebotes+asistencias,18.5,1.78,1.93,0.5202,0.7158,23.89,20.0,1
 2026-11-05,VJ Edgecombe,rebotes,5.5,1.9,1.8,0.4865,0.5203,6.0,6.0,1
-2026-11-05,VJ Edgecombe,rebotes+asistencias,7.5,1.71,2.06,0.5464,0.6951,9.62,9.0,1
+2026-11-05,VJ Edgecombe,rebotes+asistencias,7.5,1.71,2.06,0.5464,0.6952,9.62,9.0,1
 2026-11-05,VJ Edgecombe,triples,1.5,2.16,1.61,0.4271,0.476,1.66,1.0,0
 2026-11-05,Ajay Mitchell,asistencias,3.5,1.58,2.23,0.5853,0.4958,3.75,4.0,1
 2026-11-05,Ajay Mitchell,puntos,19.5,1.91,1.79,0.4838,0.228,14.45,23.0,1
@@ -103,7 +103,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-11-05,Isaiah Hartenstein,puntos+rebotes,21.5,1.89,1.83,0.4919,0.2676,17.88,15.0,0
 2026-11-05,Isaiah Hartenstein,puntos+rebotes+asistencias,24.5,1.82,1.88,0.5081,0.2696,20.72,19.0,0
 2026-11-05,Isaiah Hartenstein,rebotes,10.5,1.8,1.9,0.5135,0.3061,8.84,12.0,1
-2026-11-05,Isaiah Hartenstein,rebotes+asistencias,14.5,2.02,1.74,0.4628,0.2438,11.68,16.0,1
+2026-11-05,Isaiah Hartenstein,rebotes+asistencias,14.5,2.02,1.74,0.4628,0.2437,11.68,16.0,1
 2026-11-05,James Harden,asistencias,6.5,2.02,1.71,0.4584,0.3239,5.49,6.0,0
 2026-11-05,James Harden,puntos,17.5,1.89,1.81,0.4892,0.4403,17.59,19.0,1
 2026-11-05,James Harden,puntos+asistencias,24.5,1.98,1.76,0.4706,0.3947,23.08,25.0,1
@@ -140,7 +140,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-11-05,Tyrese Proctor,puntos+asistencias,5.5,1.95,1.78,0.4772,0.7498,8.65,11.0,1
 2026-11-05,Tyrese Proctor,puntos+rebotes,5.5,2.0,1.74,0.4652,0.7668,8.87,12.0,1
 2026-11-05,Tyrese Proctor,puntos+rebotes+asistencias,7.5,1.95,1.76,0.4744,0.7528,10.87,12.0,1
-2026-11-05,Tyrese Proctor,rebotes,1.5,1.72,2.0,0.5376,0.6238,2.22,1.0,0
+2026-11-05,Tyrese Proctor,rebotes,1.5,1.72,2.0,0.5376,0.6239,2.22,1.0,0
 2026-11-05,Tyrese Proctor,rebotes+asistencias,3.5,1.78,1.96,0.5241,0.5914,4.23,1.0,0
 2026-11-05,Tyrese Proctor,triples,0.5,2.17,1.62,0.4274,0.6359,1.07,2.0,1
 2026-11-05,Alperen Sengun,asistencias,5.5,1.61,2.16,0.5729,0.572,6.38,10.0,1
@@ -178,7 +178,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-11-05,Jabari Smith Jr.,puntos+asistencias,16.5,1.84,1.88,0.5054,0.5285,18.33,13.0,0
 2026-11-05,Jabari Smith Jr.,puntos+rebotes,21.5,1.94,1.79,0.4799,0.5174,22.97,15.0,0
 2026-11-05,Jabari Smith Jr.,puntos+rebotes+asistencias,23.5,1.97,1.74,0.469,0.5236,25.05,17.0,0
-2026-11-05,Jabari Smith Jr.,rebotes,6.5,2.12,1.64,0.4362,0.4804,6.71,4.0,0
+2026-11-05,Jabari Smith Jr.,rebotes,6.5,2.12,1.64,0.4362,0.4805,6.71,4.0,0
 2026-11-05,Jabari Smith Jr.,rebotes+asistencias,7.5,1.75,2.0,0.5333,0.6076,8.79,6.0,0
 2026-11-05,Jabari Smith Jr.,triples,2.5,2.15,1.62,0.4297,0.4617,2.6,2.0,0
 2026-11-05,Jaden McDaniels,asistencias,2.5,1.68,2.05,0.5496,0.5224,2.85,4.0,1
@@ -189,7 +189,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-11-05,Jaden McDaniels,rebotes,5.5,2.0,1.72,0.4624,0.4224,5.28,8.0,1
 2026-11-05,Jaden McDaniels,rebotes+asistencias,8.5,2.02,1.74,0.4628,0.422,8.13,12.0,1
 2026-11-05,Jaden McDaniels,triples,1.5,2.16,1.62,0.4286,0.4292,1.5,0.0,0
-2026-11-05,Jonathan Kuminga,asistencias,2.5,2.25,1.57,0.411,0.4614,2.57,5.0,1
+2026-11-05,Jonathan Kuminga,asistencias,2.5,2.25,1.57,0.411,0.4613,2.57,5.0,1
 2026-11-05,Jonathan Kuminga,puntos,14.5,1.84,1.86,0.5027,0.4266,14.3,16.0,1
 2026-11-05,Jonathan Kuminga,puntos+asistencias,17.5,2.02,1.73,0.4613,0.4153,16.88,21.0,1
 2026-11-05,Jonathan Kuminga,puntos+rebotes,20.5,1.94,1.79,0.4799,0.4203,19.81,24.0,1
@@ -204,7 +204,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-11-05,Kevin Durant,puntos+rebotes+asistencias,31.5,1.88,1.82,0.4919,0.4146,30.3,28.0,0
 2026-11-05,Kevin Durant,rebotes,5.5,1.95,1.76,0.4744,0.3615,4.86,5.0,0
 2026-11-05,Kevin Durant,rebotes+asistencias,8.5,1.75,2.0,0.5333,0.5104,8.89,7.0,0
-2026-11-05,Kevin Durant,triples,1.5,1.73,1.98,0.5337,0.5185,1.81,2.0,1
+2026-11-05,Kevin Durant,triples,1.5,1.73,1.98,0.5337,0.5184,1.81,2.0,1
 2026-11-05,LaMelo Ball,asistencias,6.5,1.89,1.81,0.4892,0.392,6.0,6.0,0
 2026-11-05,LaMelo Ball,puntos,18.5,1.75,1.96,0.5283,0.4139,17.94,20.0,1
 2026-11-05,LaMelo Ball,puntos+asistencias,25.5,1.81,1.91,0.5134,0.3915,23.94,26.0,1
@@ -245,21 +245,21 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-11-12,Damian Lillard,rebotes,3.5,1.8,1.9,0.5135,0.4298,3.4,3.0,0
 2026-11-12,Damian Lillard,rebotes+asistencias,8.5,2.1,1.67,0.443,0.3989,7.94,6.0,0
 2026-11-12,Damian Lillard,triples,2.5,1.66,2.08,0.5561,0.4478,2.53,2.0,0
-2026-11-12,Deni Avdija,asistencias,5.5,1.74,1.97,0.531,0.5215,5.98,6.0,1
+2026-11-12,Deni Avdija,asistencias,5.5,1.74,1.97,0.531,0.5214,5.98,6.0,1
 2026-11-12,Deni Avdija,puntos,21.5,1.77,1.94,0.5229,0.4596,22.16,28.0,1
 2026-11-12,Deni Avdija,puntos+asistencias,27.5,1.78,1.95,0.5228,0.4711,28.14,34.0,1
 2026-11-12,Deni Avdija,puntos+rebotes,29.5,1.92,1.81,0.4853,0.4146,28.42,31.0,1
 2026-11-12,Deni Avdija,puntos+rebotes+asistencias,34.5,1.77,1.94,0.5229,0.4548,34.4,37.0,1
 2026-11-12,Deni Avdija,rebotes,7.5,2.17,1.62,0.4274,0.3112,6.26,3.0,0
 2026-11-12,Deni Avdija,rebotes+asistencias,12.5,1.77,1.96,0.5255,0.4448,12.24,9.0,0
-2026-11-12,Deni Avdija,triples,1.5,1.68,2.07,0.552,0.4679,1.63,4.0,1
+2026-11-12,Deni Avdija,triples,1.5,1.68,2.07,0.552,0.4678,1.63,4.0,1
 2026-11-12,Donovan Clingan,asistencias,1.5,1.58,2.23,0.5853,0.5597,1.94,2.0,1
 2026-11-12,Donovan Clingan,puntos,10.5,1.85,1.85,0.5,0.4585,10.84,5.0,0
 2026-11-12,Donovan Clingan,puntos+asistencias,12.5,1.85,1.88,0.504,0.4635,12.79,7.0,0
 2026-11-12,Donovan Clingan,puntos+rebotes,22.5,1.96,1.78,0.4759,0.3702,20.71,17.0,0
 2026-11-12,Donovan Clingan,puntos+rebotes+asistencias,24.5,1.93,1.78,0.4798,0.372,22.66,19.0,0
 2026-11-12,Donovan Clingan,rebotes,11.5,1.98,1.73,0.4663,0.3195,9.87,12.0,1
-2026-11-12,Donovan Clingan,rebotes+asistencias,13.5,1.96,1.78,0.4759,0.327,11.81,14.0,1
+2026-11-12,Donovan Clingan,rebotes+asistencias,13.5,1.96,1.78,0.4759,0.3269,11.81,14.0,1
 2026-11-12,Isaiah Hartenstein,asistencias,3.5,1.64,2.12,0.5638,0.3978,3.23,6.0,1
 2026-11-12,Isaiah Hartenstein,puntos,8.5,1.89,1.81,0.4892,0.3897,7.94,20.0,1
 2026-11-12,Isaiah Hartenstein,puntos+asistencias,12.5,1.83,1.9,0.5094,0.3546,11.17,26.0,1
@@ -269,7 +269,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-11-12,Isaiah Hartenstein,rebotes+asistencias,14.5,1.85,1.88,0.504,0.2693,12.03,17.0,1
 2026-11-12,Jared McCain,puntos,12.5,1.87,1.83,0.4946,0.5277,14.21,10.0,0
 2026-11-12,Jared McCain,puntos+rebotes,16.5,2.04,1.71,0.456,0.5066,17.66,16.0,0
-2026-11-12,Jared McCain,rebotes,3.5,2.28,1.55,0.4047,0.4375,3.44,6.0,1
+2026-11-12,Jared McCain,rebotes,3.5,2.28,1.55,0.4047,0.4376,3.44,6.0,1
 2026-11-12,Jared McCain,triples,1.5,1.54,2.32,0.601,0.6323,2.29,2.0,1
 2026-11-12,Jrue Holiday,asistencias,4.5,2.1,1.66,0.4415,0.4085,4.23,5.0,1
 2026-11-12,Jrue Holiday,puntos,12.5,1.78,1.93,0.5202,0.4595,12.91,19.0,1
@@ -341,7 +341,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-11-18,Deni Avdija,puntos+rebotes+asistencias,36.5,1.9,1.8,0.4865,0.4357,35.79,39.0,1
 2026-11-18,Deni Avdija,rebotes,6.5,1.94,1.77,0.4771,0.4235,6.25,8.0,1
 2026-11-18,Deni Avdija,rebotes+asistencias,12.5,1.96,1.78,0.4759,0.4481,12.28,12.0,0
-2026-11-18,Deni Avdija,triples,1.5,1.63,2.15,0.5688,0.5282,1.85,3.0,1
+2026-11-18,Deni Avdija,triples,1.5,1.63,2.15,0.5688,0.5281,1.85,3.0,1
 2026-11-18,Donovan Clingan,asistencias,1.5,1.58,2.25,0.5875,0.556,1.93,5.0,1
 2026-11-18,Donovan Clingan,puntos,2.5,2.0,1.74,0.4652,0.9573,10.75,12.0,1
 2026-11-18,Donovan Clingan,puntos,10.5,1.81,1.89,0.5108,0.4522,10.75,12.0,1
@@ -349,7 +349,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-11-18,Donovan Clingan,puntos+rebotes,22.5,1.91,1.81,0.4866,0.3726,20.76,24.0,1
 2026-11-18,Donovan Clingan,puntos+rebotes+asistencias,24.5,1.89,1.81,0.4892,0.3736,22.69,29.0,1
 2026-11-18,Donovan Clingan,rebotes,11.5,1.95,1.76,0.4744,0.3319,10.01,12.0,1
-2026-11-18,Donovan Clingan,rebotes+asistencias,13.5,1.93,1.79,0.4812,0.3377,11.94,17.0,1
+2026-11-18,Donovan Clingan,rebotes+asistencias,13.5,1.93,1.79,0.4812,0.3376,11.94,17.0,1
 2026-11-18,Donovan Clingan,triples,0.5,1.44,2.6,0.6436,0.6148,1.01,0.0,0
 2026-11-18,Jaden McDaniels,asistencias,3.5,2.23,1.58,0.4147,0.3891,3.19,4.0,1
 2026-11-18,Jaden McDaniels,puntos,4.5,2.02,1.72,0.4599,0.9565,16.49,22.0,1
@@ -360,7 +360,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-11-18,Jaden McDaniels,rebotes,5.5,2.02,1.7,0.457,0.4793,5.69,5.0,0
 2026-11-18,Jaden McDaniels,rebotes+asistencias,8.5,1.87,1.85,0.4973,0.5078,8.88,9.0,1
 2026-11-18,Jaden McDaniels,triples,1.5,2.3,1.55,0.4026,0.3957,1.39,2.0,1
-2026-11-18,Jonathan Kuminga,asistencias,2.5,2.08,1.67,0.4453,0.5056,2.77,1.0,0
+2026-11-18,Jonathan Kuminga,asistencias,2.5,2.08,1.67,0.4453,0.5055,2.77,1.0,0
 2026-11-18,Jonathan Kuminga,puntos,3.5,2.08,1.68,0.4468,0.9584,13.81,13.0,1
 2026-11-18,Jonathan Kuminga,puntos,12.5,1.84,1.86,0.5027,0.5073,13.81,13.0,1
 2026-11-18,Jonathan Kuminga,puntos+asistencias,15.5,1.97,1.76,0.4718,0.503,16.58,14.0,0
@@ -385,7 +385,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-11-18,LaMelo Ball,puntos+rebotes+asistencias,31.5,1.86,1.84,0.4973,0.3516,28.55,29.0,0
 2026-11-18,LaMelo Ball,rebotes,4.5,2.07,1.67,0.4465,0.407,4.23,9.0,1
 2026-11-18,LaMelo Ball,rebotes+asistencias,10.5,1.84,1.89,0.5067,0.4345,10.18,11.0,1
-2026-11-18,LaMelo Ball,triples,3.5,1.88,1.82,0.4919,0.4429,3.49,3.0,0
+2026-11-18,LaMelo Ball,triples,3.5,1.88,1.82,0.4919,0.4428,3.49,3.0,0
 2026-11-18,Robert Williams III,puntos,6.5,2.02,1.7,0.457,0.4514,6.67,6.0,0
 2026-11-18,Robert Williams III,puntos+rebotes,13.5,2.02,1.73,0.4613,0.4012,12.73,14.0,1
 2026-11-18,Robert Williams III,rebotes,6.5,2.02,1.71,0.4584,0.3981,6.05,8.0,1
@@ -411,13 +411,13 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-11-18,Sidy Cissoko,puntos+rebotes,10.5,1.97,1.77,0.4733,0.5225,11.38,11.0,1
 2026-11-18,Sidy Cissoko,puntos+rebotes+asistencias,12.5,2.0,1.73,0.4638,0.5375,13.53,12.0,0
 2026-11-18,Sidy Cissoko,rebotes,3.5,2.23,1.58,0.4147,0.4523,3.52,5.0,1
-2026-11-18,Sidy Cissoko,rebotes+asistencias,4.5,1.71,2.04,0.544,0.6399,5.67,6.0,1
+2026-11-18,Sidy Cissoko,rebotes+asistencias,4.5,1.71,2.04,0.544,0.64,5.67,6.0,1
 2026-11-18,Sidy Cissoko,triples,1.5,2.65,1.42,0.3489,0.3446,1.24,2.0,1
 2026-11-18,Terrence Shannon Jr.,puntos,10.5,1.82,1.88,0.5081,0.5785,12.91,12.0,1
 2026-11-18,Terrence Shannon Jr.,puntos+rebotes,14.5,2.05,1.71,0.4548,0.5369,16.1,13.0,0
-2026-11-18,Terrence Shannon Jr.,rebotes,2.5,1.67,2.07,0.5535,0.587,3.19,1.0,0
+2026-11-18,Terrence Shannon Jr.,rebotes,2.5,1.67,2.07,0.5535,0.5871,3.19,1.0,0
 2026-11-18,Terrence Shannon Jr.,triples,1.5,2.4,1.5,0.3846,0.376,1.33,1.0,0
-2026-11-18,Toumani Camara,asistencias,1.5,1.93,1.77,0.4784,0.5052,1.74,1.0,0
+2026-11-18,Toumani Camara,asistencias,1.5,1.93,1.77,0.4784,0.5051,1.74,1.0,0
 2026-11-18,Toumani Camara,puntos,3.5,2.25,1.58,0.4125,0.9418,12.23,10.0,1
 2026-11-18,Toumani Camara,puntos,11.5,1.88,1.83,0.4933,0.4796,12.23,10.0,0
 2026-11-18,Toumani Camara,puntos+asistencias,13.5,1.96,1.78,0.4759,0.4711,13.97,11.0,0
@@ -438,13 +438,13 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-11-28,Bam Adebayo,puntos+rebotes,26.5,1.98,1.75,0.4692,0.5277,28.49,32.0,1
 2026-11-28,Bam Adebayo,puntos+rebotes+asistencias,29.5,1.98,1.76,0.4706,0.5573,32.2,32.0,1
 2026-11-28,Bam Adebayo,rebotes,7.5,1.74,2.0,0.5348,0.5946,8.85,7.0,0
-2026-11-28,Bam Adebayo,rebotes+asistencias,11.5,2.1,1.67,0.443,0.5605,12.57,7.0,0
+2026-11-28,Bam Adebayo,rebotes+asistencias,11.5,2.1,1.67,0.443,0.5606,12.57,7.0,0
 2026-11-28,Bam Adebayo,triples,1.5,2.65,1.43,0.3505,0.3485,1.25,1.0,0
 2026-11-28,Bobby Portis,puntos,5.5,1.82,1.91,0.5121,0.712,8.78,9.0,1
-2026-11-28,Bobby Portis,puntos+rebotes,10.5,1.93,1.79,0.4812,0.6689,13.46,11.0,1
+2026-11-28,Bobby Portis,puntos+rebotes,10.5,1.93,1.79,0.4812,0.669,13.46,11.0,1
 2026-11-28,Bobby Portis,rebotes,4.5,2.08,1.68,0.4468,0.4788,4.68,2.0,0
 2026-11-28,Bobby Portis,triples,0.5,1.47,2.55,0.6343,0.7055,1.31,1.0,1
-2026-11-28,Davion Mitchell,asistencias,7.5,1.82,1.91,0.5121,0.5101,7.97,9.0,1
+2026-11-28,Davion Mitchell,asistencias,7.5,1.82,1.91,0.5121,0.51,7.97,9.0,1
 2026-11-28,Davion Mitchell,puntos,13.5,1.87,1.85,0.4973,0.5682,16.24,12.0,0
 2026-11-28,Davion Mitchell,puntos+asistencias,21.5,1.89,1.84,0.4933,0.5735,24.2,21.0,0
 2026-11-28,Davion Mitchell,puntos+rebotes,17.5,2.08,1.68,0.4468,0.5387,19.5,13.0,0
@@ -457,8 +457,8 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-11-28,Giannis Antetokounmpo,puntos+asistencias,32.5,1.78,1.95,0.5228,0.4741,33.47,25.0,0
 2026-11-28,Giannis Antetokounmpo,puntos+rebotes,38.5,1.74,2.0,0.5348,0.4792,39.44,45.0,1
 2026-11-28,Giannis Antetokounmpo,puntos+rebotes+asistencias,43.5,1.7,2.06,0.5479,0.5032,45.16,48.0,1
-2026-11-28,Giannis Antetokounmpo,rebotes,11.5,1.88,1.85,0.496,0.4726,11.69,23.0,1
-2026-11-28,Giannis Antetokounmpo,rebotes+asistencias,16.5,1.78,1.95,0.5228,0.5317,17.4,26.0,1
+2026-11-28,Giannis Antetokounmpo,rebotes,11.5,1.88,1.85,0.496,0.4727,11.69,23.0,1
+2026-11-28,Giannis Antetokounmpo,rebotes+asistencias,16.5,1.78,1.95,0.5228,0.5318,17.4,26.0,1
 2026-11-28,Jalen Brunson,asistencias,6.5,1.98,1.76,0.4706,0.3896,5.98,8.0,1
 2026-11-28,Jalen Brunson,puntos,28.5,1.94,1.8,0.4813,0.3503,25.43,27.0,0
 2026-11-28,Jalen Brunson,puntos+asistencias,34.5,1.85,1.87,0.5027,0.3621,31.42,35.0,1
@@ -466,22 +466,22 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-11-28,Jalen Brunson,puntos+rebotes+asistencias,37.5,1.82,1.9,0.5108,0.3797,34.88,38.0,1
 2026-11-28,Jalen Brunson,rebotes+asistencias,9.5,1.88,1.85,0.496,0.4603,9.44,11.0,1
 2026-11-28,Jalen Brunson,triples,2.5,1.72,2.02,0.5401,0.4758,2.66,2.0,0
-2026-11-28,Josh Hart,asistencias,4.5,1.92,1.81,0.4853,0.4792,4.66,8.0,1
+2026-11-28,Josh Hart,asistencias,4.5,1.92,1.81,0.4853,0.4791,4.66,8.0,1
 2026-11-28,Josh Hart,puntos,9.5,1.8,1.94,0.5187,0.434,9.48,6.0,0
 2026-11-28,Josh Hart,puntos+asistencias,14.5,1.87,1.85,0.4973,0.4311,14.14,14.0,0
 2026-11-28,Josh Hart,puntos+rebotes,18.5,1.94,1.79,0.4799,0.3638,16.86,15.0,0
 2026-11-28,Josh Hart,rebotes,8.5,2.07,1.7,0.4509,0.3386,7.39,9.0,1
 2026-11-28,Josh Hart,rebotes+asistencias,12.5,1.81,1.92,0.5147,0.427,12.05,17.0,1
 2026-11-28,Josh Hart,triples,1.5,2.3,1.57,0.4057,0.3794,1.34,1.0,0
-2026-11-28,Karl-Anthony Towns,asistencias,3.5,1.63,2.17,0.5711,0.6254,4.54,4.0,1
+2026-11-28,Karl-Anthony Towns,asistencias,3.5,1.63,2.17,0.5711,0.6253,4.54,4.0,1
 2026-11-28,Karl-Anthony Towns,puntos,21.5,1.79,1.95,0.5214,0.3716,19.71,19.0,0
 2026-11-28,Karl-Anthony Towns,puntos+asistencias,26.5,1.92,1.81,0.4853,0.3682,24.25,23.0,0
 2026-11-28,Karl-Anthony Towns,puntos+rebotes,34.5,1.83,1.9,0.5094,0.3817,32.19,29.0,0
 2026-11-28,Karl-Anthony Towns,puntos+rebotes+asistencias,39.5,1.94,1.8,0.4813,0.3736,36.73,33.0,0
-2026-11-28,Karl-Anthony Towns,rebotes,12.5,1.91,1.82,0.4879,0.4564,12.49,10.0,0
+2026-11-28,Karl-Anthony Towns,rebotes,12.5,1.91,1.82,0.4879,0.4565,12.49,10.0,0
 2026-11-28,Karl-Anthony Towns,rebotes+asistencias,16.5,1.87,1.86,0.4987,0.5034,17.03,14.0,0
 2026-11-28,Karl-Anthony Towns,triples,1.5,1.64,2.16,0.5684,0.5349,1.87,1.0,0
-2026-11-28,Klay Thompson,asistencias,1.5,1.77,1.96,0.5255,0.6082,2.14,7.0,1
+2026-11-28,Klay Thompson,asistencias,1.5,1.77,1.96,0.5255,0.6081,2.14,7.0,1
 2026-11-28,Klay Thompson,puntos,11.5,1.82,1.91,0.5121,0.5741,14.01,6.0,0
 2026-11-28,Klay Thompson,puntos+asistencias,14.5,2.08,1.68,0.4468,0.5312,16.15,13.0,0
 2026-11-28,Klay Thompson,puntos+rebotes,14.5,1.96,1.78,0.4759,0.5241,16.02,8.0,0
@@ -495,9 +495,9 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-11-28,Landry Shamet,puntos+rebotes,15.5,1.93,1.79,0.4812,0.4053,14.76,20.0,1
 2026-11-28,Landry Shamet,puntos+rebotes+asistencias,17.5,1.97,1.77,0.4733,0.4076,16.68,23.0,1
 2026-11-28,Landry Shamet,rebotes,1.5,1.55,2.35,0.6026,0.625,2.23,7.0,1
-2026-11-28,Landry Shamet,rebotes+asistencias,3.5,1.74,2.0,0.5348,0.5769,4.15,10.0,1
+2026-11-28,Landry Shamet,rebotes+asistencias,3.5,1.74,2.0,0.5348,0.577,4.15,10.0,1
 2026-11-28,Landry Shamet,triples,2.5,1.72,2.04,0.5426,0.4646,2.61,1.0,0
-2026-11-28,Mikal Bridges,asistencias,2.5,2.15,1.64,0.4327,0.4711,2.62,2.0,0
+2026-11-28,Mikal Bridges,asistencias,2.5,2.15,1.64,0.4327,0.471,2.62,2.0,0
 2026-11-28,Mikal Bridges,puntos,12.5,1.93,1.8,0.4826,0.3533,11.1,16.0,1
 2026-11-28,Mikal Bridges,puntos+asistencias,14.5,1.83,1.9,0.5094,0.4013,13.72,18.0,1
 2026-11-28,Mikal Bridges,puntos+rebotes,16.5,2.04,1.71,0.456,0.3641,14.97,22.0,1
@@ -505,19 +505,19 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-11-28,Mikal Bridges,rebotes,3.5,2.04,1.72,0.4574,0.5127,3.86,6.0,1
 2026-11-28,Mikal Bridges,rebotes+asistencias,5.5,1.78,1.95,0.5228,0.6001,6.48,8.0,1
 2026-11-28,Mikal Bridges,triples,1.5,1.82,1.92,0.5134,0.3615,1.29,2.0,1
-2026-11-28,Pelle Larsson,asistencias,2.5,1.64,2.15,0.5673,0.5953,3.22,3.0,1
+2026-11-28,Pelle Larsson,asistencias,2.5,1.64,2.15,0.5673,0.5952,3.22,3.0,1
 2026-11-28,Pelle Larsson,puntos,9.5,1.92,1.81,0.4853,0.5853,11.84,11.0,1
 2026-11-28,Pelle Larsson,puntos+asistencias,12.5,1.9,1.82,0.4892,0.6032,15.06,14.0,1
 2026-11-28,Pelle Larsson,puntos+rebotes,12.5,1.9,1.83,0.4906,0.6212,15.36,12.0,0
 2026-11-28,Pelle Larsson,puntos+rebotes+asistencias,15.5,1.89,1.84,0.4933,0.6333,18.57,15.0,0
-2026-11-28,Pelle Larsson,rebotes,2.5,1.65,2.15,0.5658,0.6435,3.52,1.0,0
+2026-11-28,Pelle Larsson,rebotes,2.5,1.65,2.15,0.5658,0.6436,3.52,1.0,0
 2026-11-28,Pelle Larsson,rebotes+asistencias,5.5,1.71,2.05,0.5452,0.6344,6.74,4.0,0
-2026-11-28,Pelle Larsson,triples,0.5,1.5,2.45,0.6203,0.6543,1.13,1.0,1
+2026-11-28,Pelle Larsson,triples,0.5,1.5,2.45,0.6203,0.6542,1.13,1.0,1
 2026-12-05,Aaron Wiggins,asistencias,1.5,1.57,2.28,0.5922,0.6147,2.17,3.0,1
 2026-12-05,Aaron Wiggins,puntos,10.5,1.88,1.85,0.496,0.5483,12.34,18.0,1
 2026-12-05,Aaron Wiggins,puntos+asistencias,13.5,2.08,1.68,0.4468,0.5039,14.51,21.0,1
 2026-12-05,Aaron Wiggins,puntos+rebotes,14.5,2.04,1.71,0.456,0.5081,15.55,25.0,1
-2026-12-05,Aaron Wiggins,puntos+rebotes+asistencias,16.5,2.0,1.75,0.4667,0.522,17.72,28.0,1
+2026-12-05,Aaron Wiggins,puntos+rebotes+asistencias,16.5,2.0,1.75,0.4667,0.5221,17.72,28.0,1
 2026-12-05,Aaron Wiggins,rebotes,3.5,2.3,1.57,0.4057,0.3918,3.2,7.0,1
 2026-12-05,Aaron Wiggins,rebotes+asistencias,5.5,2.1,1.67,0.443,0.4419,5.37,10.0,1
 2026-12-05,Aaron Wiggins,triples,2.5,2.45,1.5,0.3797,0.3912,2.29,2.0,0
@@ -531,7 +531,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-05,Jalen Johnson,asistencias,7.5,2.05,1.71,0.4548,0.2878,6.08,6.0,0
 2026-12-05,Jalen Johnson,puntos,23.5,1.89,1.84,0.4933,0.3388,20.61,23.0,0
 2026-12-05,Jalen Johnson,puntos+asistencias,31.5,1.98,1.76,0.4706,0.2968,26.69,29.0,0
-2026-12-05,Jalen Johnson,puntos+rebotes,34.5,1.95,1.78,0.4772,0.3083,29.84,32.0,0
+2026-12-05,Jalen Johnson,puntos+rebotes,34.5,1.95,1.78,0.4772,0.3082,29.84,32.0,0
 2026-12-05,Jalen Johnson,puntos+rebotes+asistencias,41.5,1.9,1.83,0.4906,0.2928,35.92,38.0,0
 2026-12-05,Jalen Johnson,rebotes,10.5,1.98,1.76,0.4706,0.3423,9.23,9.0,0
 2026-12-05,Jalen Johnson,rebotes+asistencias,17.5,1.84,1.89,0.5067,0.3107,15.31,15.0,0
@@ -551,7 +551,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-05,Kingston Flemings,puntos+rebotes+asistencias,13.5,1.83,1.9,0.5094,0.6131,15.64,19.0,1
 2026-12-05,Kingston Flemings,rebotes,2.5,1.71,2.05,0.5452,0.5797,3.16,6.0,1
 2026-12-05,Kingston Flemings,rebotes+asistencias,6.5,1.91,1.82,0.4879,0.5653,7.27,15.0,1
-2026-12-05,Kingston Flemings,triples,0.5,1.91,1.82,0.4879,0.5108,0.74,0.0,0
+2026-12-05,Kingston Flemings,triples,0.5,1.91,1.82,0.4879,0.5107,0.74,0.0,0
 2026-12-05,LeBron James,asistencias,7.5,2.0,1.75,0.4667,0.367,6.73,4.0,0
 2026-12-05,LeBron James,puntos,17.5,1.92,1.81,0.4853,0.4855,18.69,28.0,1
 2026-12-05,LeBron James,puntos+asistencias,25.5,2.0,1.74,0.4652,0.4494,25.42,32.0,1
@@ -562,8 +562,8 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-05,LeBron James,triples,1.5,2.1,1.68,0.4444,0.41,1.44,5.0,1
 2026-12-05,Luguentz Dort,puntos,9.5,1.78,1.95,0.5228,0.4805,10.14,3.0,0
 2026-12-05,Luguentz Dort,puntos+rebotes,13.5,1.92,1.81,0.4853,0.4608,13.65,3.0,0
-2026-12-05,Luguentz Dort,rebotes,3.5,2.15,1.64,0.4327,0.4507,3.51,0.0,0
-2026-12-05,Luguentz Dort,triples,1.5,1.86,1.86,0.5,0.4956,1.73,1.0,0
+2026-12-05,Luguentz Dort,rebotes,3.5,2.15,1.64,0.4327,0.4508,3.51,0.0,0
+2026-12-05,Luguentz Dort,triples,1.5,1.86,1.86,0.5,0.4955,1.73,1.0,0
 2026-12-05,Nickeil Alexander-Walker,asistencias,2.5,1.9,1.82,0.4892,0.5541,3.01,2.0,0
 2026-12-05,Nickeil Alexander-Walker,puntos,22.5,1.93,1.8,0.4826,0.308,18.89,21.0,0
 2026-12-05,Nickeil Alexander-Walker,puntos+asistencias,25.5,1.98,1.76,0.4706,0.3168,21.9,23.0,0
@@ -603,7 +603,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-05,Cooper Flagg,puntos+rebotes+asistencias,38.5,1.92,1.81,0.4853,0.4409,37.92,53.0,1
 2026-12-05,Cooper Flagg,rebotes,6.5,1.73,2.02,0.5387,0.5053,6.92,7.0,1
 2026-12-05,Cooper Flagg,rebotes+asistencias,13.5,1.87,1.85,0.4973,0.4516,13.3,15.0,1
-2026-12-05,Cooper Flagg,triples,1.5,1.84,1.89,0.5067,0.4425,1.54,2.0,1
+2026-12-05,Cooper Flagg,triples,1.5,1.84,1.89,0.5067,0.4424,1.54,2.0,1
 2026-12-05,Daniel Gafford,puntos,7.5,1.92,1.81,0.4853,0.6243,10.04,32.0,1
 2026-12-05,Daniel Gafford,puntos+rebotes,14.5,1.93,1.8,0.4826,0.5672,16.25,43.0,1
 2026-12-05,Daniel Gafford,rebotes,6.5,1.8,1.94,0.5187,0.4189,6.22,11.0,1
@@ -619,7 +619,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-05,Devin Vassell,puntos+asistencias,13.5,1.86,1.87,0.5013,0.5757,15.74,9.0,0
 2026-12-05,Devin Vassell,puntos+rebotes,14.5,1.85,1.88,0.504,0.5946,17.07,9.0,0
 2026-12-05,Devin Vassell,puntos+rebotes+asistencias,17.5,1.83,1.9,0.5094,0.5984,20.12,11.0,0
-2026-12-05,Devin Vassell,rebotes,3.5,1.68,2.08,0.5532,0.5963,4.38,2.0,0
+2026-12-05,Devin Vassell,rebotes,3.5,1.68,2.08,0.5532,0.5964,4.38,2.0,0
 2026-12-05,Devin Vassell,rebotes+asistencias,6.5,1.71,2.05,0.5452,0.5838,7.43,4.0,0
 2026-12-05,Devin Vassell,triples,1.5,1.78,1.96,0.5241,0.5885,2.09,1.0,0
 2026-12-05,Dylan Harper,asistencias,4.5,2.06,1.7,0.4521,0.3701,4.0,4.0,0
@@ -635,19 +635,19 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-05,Kyrie Irving,puntos+asistencias,28.5,2.04,1.71,0.456,0.3438,25.37,24.0,0
 2026-12-05,Kyrie Irving,puntos+rebotes,27.5,2.02,1.72,0.4599,0.3655,25.08,20.0,0
 2026-12-05,Kyrie Irving,puntos+rebotes+asistencias,31.5,1.87,1.86,0.4987,0.3901,29.58,28.0,0
-2026-12-05,Kyrie Irving,rebotes,3.5,1.73,2.02,0.5387,0.5705,4.21,4.0,1
+2026-12-05,Kyrie Irving,rebotes,3.5,1.73,2.02,0.5387,0.5706,4.21,4.0,1
 2026-12-05,Kyrie Irving,rebotes+asistencias,8.5,1.81,1.92,0.5147,0.4903,8.71,12.0,1
 2026-12-05,Kyrie Irving,triples,3.5,2.3,1.56,0.4041,0.2796,2.63,2.0,0
 2026-12-05,P.J. Washington,puntos,11.5,1.89,1.84,0.4933,0.5296,13.13,18.0,1
 2026-12-05,P.J. Washington,puntos+rebotes,18.5,2.04,1.71,0.456,0.5074,19.52,26.0,1
 2026-12-05,P.J. Washington,rebotes,6.5,2.14,1.65,0.4354,0.4409,6.39,8.0,1
 2026-12-05,P.J. Washington,triples,1.5,1.68,2.07,0.552,0.5257,1.84,4.0,1
-2026-12-05,Stephon Castle,asistencias,5.5,1.79,1.94,0.5201,0.6483,7.04,4.0,0
+2026-12-05,Stephon Castle,asistencias,5.5,1.79,1.94,0.5201,0.6482,7.04,4.0,0
 2026-12-05,Stephon Castle,puntos,16.5,1.87,1.85,0.4973,0.5396,18.99,14.0,0
 2026-12-05,Stephon Castle,puntos+asistencias,22.5,1.88,1.85,0.496,0.5911,26.03,18.0,0
 2026-12-05,Stephon Castle,puntos+rebotes,22.5,1.95,1.78,0.4772,0.5424,24.84,23.0,1
 2026-12-05,Stephon Castle,puntos+rebotes+asistencias,28.5,1.97,1.77,0.4733,0.587,31.88,27.0,0
-2026-12-05,Stephon Castle,rebotes,5.5,2.02,1.73,0.4613,0.5005,5.85,9.0,1
+2026-12-05,Stephon Castle,rebotes,5.5,2.02,1.73,0.4613,0.5006,5.85,9.0,1
 2026-12-05,Stephon Castle,rebotes+asistencias,11.5,2.02,1.73,0.4613,0.5951,12.9,13.0,1
 2026-12-05,Stephon Castle,triples,1.5,1.56,2.3,0.5959,0.6395,2.32,3.0,1
 2026-12-05,Victor Wembanyama,asistencias,2.5,1.6,2.23,0.5822,0.611,3.3,2.0,0
@@ -690,7 +690,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-06,Duncan Robinson,puntos+asistencias,13.5,1.97,1.77,0.4733,0.5795,16.0,13.0,0
 2026-12-06,Duncan Robinson,puntos+rebotes,13.5,1.97,1.77,0.4733,0.5928,16.24,11.0,0
 2026-12-06,Duncan Robinson,puntos+rebotes+asistencias,15.5,1.96,1.78,0.4759,0.6037,18.4,14.0,0
-2026-12-06,Duncan Robinson,rebotes,1.5,1.63,2.17,0.5711,0.6608,2.4,1.0,0
+2026-12-06,Duncan Robinson,rebotes,1.5,1.63,2.17,0.5711,0.6609,2.4,1.0,0
 2026-12-06,Duncan Robinson,rebotes+asistencias,3.5,1.72,2.04,0.5426,0.6452,4.56,4.0,1
 2026-12-06,Duncan Robinson,triples,2.5,2.06,1.7,0.4521,0.5472,3.01,1.0,0
 2026-12-06,Jayson Tatum,asistencias,6.5,1.84,1.89,0.5067,0.4447,6.41,6.0,0
@@ -698,19 +698,19 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-06,Jayson Tatum,puntos+asistencias,32.5,1.88,1.85,0.496,0.4057,31.03,33.0,1
 2026-12-06,Jayson Tatum,puntos+rebotes,33.5,1.86,1.86,0.5,0.4328,32.86,33.0,0
 2026-12-06,Jayson Tatum,puntos+rebotes+asistencias,40.5,1.89,1.84,0.4933,0.4237,39.27,39.0,0
-2026-12-06,Jayson Tatum,rebotes,7.5,1.81,1.93,0.516,0.5351,8.25,6.0,0
+2026-12-06,Jayson Tatum,rebotes,7.5,1.81,1.93,0.516,0.5352,8.25,6.0,0
 2026-12-06,Jayson Tatum,rebotes+asistencias,14.5,1.9,1.83,0.4906,0.4812,14.65,12.0,0
 2026-12-06,Jayson Tatum,triples,2.5,1.68,2.1,0.5556,0.495,2.75,4.0,1
 2026-12-06,John Collins,puntos,10.5,1.84,1.89,0.5067,0.5499,12.37,14.0,1
 2026-12-06,John Collins,puntos+rebotes,16.5,2.0,1.74,0.4652,0.5149,17.62,17.0,1
 2026-12-06,John Collins,rebotes,5.5,2.18,1.63,0.4278,0.418,5.25,3.0,0
-2026-12-06,John Collins,triples,0.5,1.42,2.7,0.6553,0.7336,1.42,2.0,1
+2026-12-06,John Collins,triples,0.5,1.42,2.7,0.6553,0.7335,1.42,2.0,1
 2026-12-06,Neemias Queta,asistencias,1.5,1.55,2.33,0.6005,0.5396,1.87,2.0,1
 2026-12-06,Neemias Queta,puntos,8.5,1.81,1.92,0.5147,0.6153,11.14,10.0,1
 2026-12-06,Neemias Queta,puntos+asistencias,11.5,1.98,1.75,0.4692,0.5415,13.01,12.0,1
 2026-12-06,Neemias Queta,puntos+rebotes,15.5,1.85,1.88,0.504,0.6532,18.93,16.0,1
 2026-12-06,Neemias Queta,puntos+rebotes+asistencias,17.5,1.83,1.9,0.5094,0.6445,20.79,18.0,1
-2026-12-06,Neemias Queta,rebotes,6.5,1.92,1.81,0.4853,0.5993,7.78,6.0,0
+2026-12-06,Neemias Queta,rebotes,6.5,1.92,1.81,0.4853,0.5994,7.78,6.0,0
 2026-12-06,Neemias Queta,rebotes+asistencias,8.5,1.87,1.86,0.4987,0.5811,9.65,8.0,0
 2026-12-06,Paul George,asistencias,3.5,2.15,1.65,0.4342,0.4797,3.66,3.0,0
 2026-12-06,Paul George,puntos,16.5,1.83,1.9,0.5094,0.4607,17.05,16.0,0
@@ -727,15 +727,15 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-06,Payton Pritchard,puntos+rebotes+asistencias,19.5,1.9,1.83,0.4906,0.5415,21.16,29.0,1
 2026-12-06,Payton Pritchard,rebotes,2.5,1.7,2.06,0.5479,0.5881,3.2,1.0,0
 2026-12-06,Payton Pritchard,rebotes+asistencias,6.5,1.79,1.94,0.5201,0.6032,7.58,6.0,0
-2026-12-06,Payton Pritchard,triples,2.5,2.18,1.63,0.4278,0.4158,2.39,1.0,0
+2026-12-06,Payton Pritchard,triples,2.5,2.18,1.63,0.4278,0.4157,2.39,1.0,0
 2026-12-06,Cam Spencer,asistencias,4.5,1.68,2.1,0.5556,0.6499,5.89,7.0,1
 2026-12-06,Cam Spencer,puntos,12.5,1.88,1.85,0.496,0.4751,13.2,24.0,1
 2026-12-06,Cam Spencer,puntos+asistencias,17.5,1.84,1.89,0.5067,0.537,19.09,31.0,1
 2026-12-06,Cam Spencer,puntos+rebotes,16.5,2.05,1.71,0.4548,0.4496,16.52,29.0,1
 2026-12-06,Cam Spencer,puntos+rebotes+asistencias,21.5,1.98,1.76,0.4706,0.5059,22.41,36.0,1
-2026-12-06,Cam Spencer,rebotes,3.5,2.28,1.57,0.4078,0.4152,3.33,5.0,1
+2026-12-06,Cam Spencer,rebotes,3.5,2.28,1.57,0.4078,0.4153,3.33,5.0,1
 2026-12-06,Cam Spencer,rebotes+asistencias,8.5,2.05,1.71,0.4548,0.5463,9.22,12.0,1
-2026-12-06,Cam Spencer,triples,1.5,1.81,1.93,0.516,0.5624,1.98,5.0,1
+2026-12-06,Cam Spencer,triples,1.5,1.81,1.93,0.516,0.5623,1.98,5.0,1
 2026-12-06,Cedric Coward,asistencias,3.5,1.88,1.85,0.496,0.4188,3.34,2.0,0
 2026-12-06,Cedric Coward,puntos,16.5,1.82,1.91,0.5121,0.4262,16.27,9.0,0
 2026-12-06,Cedric Coward,puntos+asistencias,20.5,1.87,1.86,0.4987,0.4082,19.61,11.0,0
@@ -743,7 +743,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-06,Cedric Coward,puntos+rebotes+asistencias,28.5,1.94,1.79,0.4799,0.3952,26.9,19.0,0
 2026-12-06,Cedric Coward,rebotes,7.5,1.98,1.76,0.4706,0.4317,7.29,8.0,1
 2026-12-06,Cedric Coward,rebotes+asistencias,11.5,2.07,1.68,0.448,0.3833,10.63,10.0,0
-2026-12-06,Cedric Coward,triples,1.5,1.56,2.3,0.5959,0.5926,2.11,1.0,0
+2026-12-06,Cedric Coward,triples,1.5,1.56,2.3,0.5959,0.5925,2.11,1.0,0
 2026-12-06,Deni Avdija,asistencias,5.5,2.06,1.7,0.4521,0.4923,5.77,5.0,0
 2026-12-06,Deni Avdija,puntos,25.5,1.82,1.91,0.5121,0.3471,22.64,23.0,0
 2026-12-06,Deni Avdija,puntos+asistencias,31.5,1.9,1.83,0.4906,0.3535,28.41,28.0,0
@@ -752,12 +752,12 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-06,Deni Avdija,rebotes,7.5,2.1,1.68,0.4444,0.3784,6.83,9.0,1
 2026-12-06,Deni Avdija,rebotes+asistencias,12.5,1.88,1.85,0.496,0.477,12.6,14.0,1
 2026-12-06,Deni Avdija,triples,1.5,1.68,2.1,0.5556,0.5381,1.89,4.0,1
-2026-12-06,Donovan Clingan,asistencias,1.5,1.56,2.32,0.5979,0.688,2.52,2.0,1
+2026-12-06,Donovan Clingan,asistencias,1.5,1.56,2.32,0.5979,0.6879,2.52,2.0,1
 2026-12-06,Donovan Clingan,puntos,10.5,1.77,1.96,0.5255,0.571,12.76,12.0,1
 2026-12-06,Donovan Clingan,puntos+asistencias,13.5,2.0,1.74,0.4652,0.5475,15.28,14.0,1
-2026-12-06,Donovan Clingan,puntos+rebotes,22.5,1.9,1.83,0.4906,0.5742,24.89,18.0,0
-2026-12-06,Donovan Clingan,puntos+rebotes+asistencias,24.5,1.87,1.85,0.4973,0.5991,27.41,20.0,0
-2026-12-06,Donovan Clingan,rebotes,11.5,2.0,1.75,0.4667,0.5074,12.13,6.0,0
+2026-12-06,Donovan Clingan,puntos+rebotes,22.5,1.9,1.83,0.4906,0.5743,24.89,18.0,0
+2026-12-06,Donovan Clingan,puntos+rebotes+asistencias,24.5,1.87,1.85,0.4973,0.5992,27.41,20.0,0
+2026-12-06,Donovan Clingan,rebotes,11.5,2.0,1.75,0.4667,0.5075,12.13,6.0,0
 2026-12-06,Donovan Clingan,rebotes+asistencias,13.5,1.96,1.78,0.4759,0.5505,14.65,8.0,0
 2026-12-06,Isaiah Stewart,puntos,9.5,1.95,1.79,0.4786,0.4196,9.28,13.0,1
 2026-12-06,Isaiah Stewart,puntos+rebotes,14.5,2.0,1.73,0.4638,0.3653,13.15,20.0,1
@@ -774,7 +774,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-06,Jaylen Wells,puntos,10.5,1.85,1.87,0.5027,0.482,11.22,9.0,0
 2026-12-06,Jaylen Wells,puntos+rebotes,14.5,2.02,1.73,0.4613,0.4433,14.4,15.0,1
 2026-12-06,Jaylen Wells,rebotes,3.5,2.2,1.62,0.4241,0.3883,3.19,6.0,1
-2026-12-06,Jaylen Wells,triples,1.5,1.78,1.96,0.5241,0.5473,1.92,2.0,1
+2026-12-06,Jaylen Wells,triples,1.5,1.78,1.96,0.5241,0.5472,1.92,2.0,1
 2026-12-06,Kris Murray,puntos,6.5,1.84,1.89,0.5067,0.4563,6.72,9.0,1
 2026-12-06,Kris Murray,puntos+rebotes,11.5,1.97,1.77,0.4733,0.3733,10.49,16.0,1
 2026-12-06,Kris Murray,rebotes,4.5,2.02,1.73,0.4613,0.331,3.77,7.0,1
@@ -785,12 +785,12 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-06,Toumani Camara,puntos+rebotes,17.5,2.04,1.71,0.456,0.5026,18.49,11.0,0
 2026-12-06,Toumani Camara,rebotes,4.5,1.88,1.85,0.496,0.5219,4.97,6.0,1
 2026-12-06,Toumani Camara,triples,2.5,2.23,1.61,0.4193,0.4663,2.62,1.0,0
-2026-12-06,Ty Jerome,asistencias,4.5,1.9,1.83,0.4906,0.5145,4.89,3.0,0
+2026-12-06,Ty Jerome,asistencias,4.5,1.9,1.83,0.4906,0.5144,4.89,3.0,0
 2026-12-06,Ty Jerome,puntos,21.5,1.9,1.83,0.4906,0.3776,19.86,15.0,0
 2026-12-06,Ty Jerome,puntos+asistencias,26.5,1.95,1.78,0.4772,0.3867,24.76,18.0,0
 2026-12-06,Ty Jerome,puntos+rebotes,24.5,1.85,1.87,0.5027,0.4015,23.28,18.0,0
 2026-12-06,Ty Jerome,puntos+rebotes+asistencias,29.5,1.89,1.84,0.4933,0.4075,28.17,21.0,0
-2026-12-06,Ty Jerome,rebotes,3.5,2.18,1.63,0.4278,0.4321,3.42,3.0,0
+2026-12-06,Ty Jerome,rebotes,3.5,2.18,1.63,0.4278,0.4322,3.42,3.0,0
 2026-12-06,Ty Jerome,rebotes+asistencias,7.5,1.77,1.97,0.5267,0.563,8.31,6.0,0
 2026-12-06,Ty Jerome,triples,2.5,1.98,1.76,0.4706,0.4082,2.36,1.0,0
 2026-12-06,Zach Edey,puntos,7.5,1.91,1.82,0.4879,0.4991,8.26,9.0,1
@@ -801,10 +801,10 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-09,Aaron Wiggins,puntos+asistencias,16.5,2.05,1.71,0.4548,0.393,15.48,18.0,1
 2026-12-09,Aaron Wiggins,puntos+rebotes,17.5,1.91,1.82,0.4879,0.409,16.72,16.0,0
 2026-12-09,Aaron Wiggins,puntos+rebotes+asistencias,19.5,1.87,1.86,0.4987,0.431,19.03,18.0,0
-2026-12-09,Aaron Wiggins,rebotes,3.5,1.8,1.93,0.5174,0.4568,3.55,0.0,0
-2026-12-09,Aaron Wiggins,rebotes+asistencias,5.5,1.74,2.0,0.5348,0.5145,5.86,2.0,0
+2026-12-09,Aaron Wiggins,rebotes,3.5,1.8,1.93,0.5174,0.4569,3.55,0.0,0
+2026-12-09,Aaron Wiggins,rebotes+asistencias,5.5,1.74,2.0,0.5348,0.5146,5.86,2.0,0
 2026-12-09,Aaron Wiggins,triples,2.5,1.93,1.8,0.4826,0.41,2.37,4.0,1
-2026-12-09,Derrick White,asistencias,4.5,2.06,1.7,0.4521,0.454,4.51,5.0,1
+2026-12-09,Derrick White,asistencias,4.5,2.06,1.7,0.4521,0.4539,4.51,5.0,1
 2026-12-09,Derrick White,puntos,13.5,1.89,1.84,0.4933,0.4019,12.87,16.0,1
 2026-12-09,Derrick White,puntos+asistencias,18.5,2.0,1.74,0.4652,0.3938,17.37,21.0,1
 2026-12-09,Derrick White,puntos+rebotes,17.5,1.86,1.87,0.5013,0.3972,16.49,17.0,0
@@ -832,7 +832,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-09,Jayson Tatum,puntos+asistencias,33.5,1.85,1.88,0.504,0.3863,31.33,36.0,1
 2026-12-09,Jayson Tatum,puntos+rebotes,35.5,1.93,1.8,0.4826,0.3827,33.09,43.0,1
 2026-12-09,Jayson Tatum,puntos+rebotes+asistencias,42.5,1.9,1.83,0.4906,0.376,39.52,46.0,1
-2026-12-09,Jayson Tatum,rebotes,8.5,1.93,1.81,0.484,0.4245,8.2,10.0,1
+2026-12-09,Jayson Tatum,rebotes,8.5,1.93,1.81,0.484,0.4246,8.2,10.0,1
 2026-12-09,Jayson Tatum,rebotes+asistencias,15.5,1.85,1.87,0.5027,0.3999,14.63,13.0,0
 2026-12-09,Jayson Tatum,triples,2.5,1.77,1.97,0.5267,0.5111,2.83,7.0,1
 2026-12-09,Jordan Walsh,puntos,4.5,1.85,1.88,0.504,0.5356,5.35,2.0,0
@@ -881,14 +881,14 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-09,Payton Pritchard,rebotes,3.5,2.12,1.66,0.4392,0.3888,3.19,2.0,0
 2026-12-09,Payton Pritchard,rebotes+asistencias,7.5,1.78,1.95,0.5228,0.4902,7.7,7.0,0
 2026-12-09,Payton Pritchard,triples,2.5,2.05,1.71,0.4548,0.4143,2.39,2.0,0
-2026-12-09,Cam Spencer,asistencias,4.5,1.72,2.04,0.5426,0.676,6.11,6.0,1
+2026-12-09,Cam Spencer,asistencias,4.5,1.72,2.04,0.5426,0.6759,6.11,6.0,1
 2026-12-09,Cam Spencer,puntos,12.5,1.78,1.95,0.5228,0.525,14.16,15.0,1
 2026-12-09,Cam Spencer,puntos+asistencias,18.5,1.98,1.76,0.4706,0.5414,20.27,21.0,1
 2026-12-09,Cam Spencer,puntos+rebotes,16.5,1.95,1.79,0.4786,0.5081,17.68,21.0,1
 2026-12-09,Cam Spencer,puntos+rebotes+asistencias,21.5,1.92,1.81,0.4853,0.5698,23.79,27.0,1
 2026-12-09,Cam Spencer,rebotes,3.5,2.3,1.56,0.4041,0.4521,3.52,6.0,1
 2026-12-09,Cam Spencer,rebotes+asistencias,8.5,2.1,1.67,0.443,0.5907,9.64,12.0,1
-2026-12-09,Cam Spencer,triples,1.5,1.71,2.05,0.5452,0.6124,2.19,1.0,0
+2026-12-09,Cam Spencer,triples,1.5,1.71,2.05,0.5452,0.6123,2.19,1.0,0
 2026-12-09,Cedric Coward,asistencias,2.5,1.58,2.25,0.5875,0.6004,3.25,4.0,1
 2026-12-09,Cedric Coward,puntos,15.5,1.87,1.86,0.4987,0.4494,15.77,17.0,1
 2026-12-09,Cedric Coward,puntos+asistencias,19.5,2.02,1.73,0.4613,0.4254,19.02,21.0,1
@@ -909,9 +909,9 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-09,Devin Vassell,puntos+asistencias,14.5,2.06,1.7,0.4521,0.5019,15.45,21.0,1
 2026-12-09,Devin Vassell,puntos+rebotes,15.5,2.04,1.71,0.456,0.5194,16.73,19.0,1
 2026-12-09,Devin Vassell,puntos+rebotes+asistencias,18.5,2.05,1.7,0.4533,0.5241,19.73,24.0,1
-2026-12-09,Devin Vassell,rebotes,3.5,1.74,2.0,0.5348,0.5808,4.28,3.0,0
+2026-12-09,Devin Vassell,rebotes,3.5,1.74,2.0,0.5348,0.5809,4.28,3.0,0
 2026-12-09,Devin Vassell,rebotes+asistencias,6.5,1.83,1.9,0.5094,0.5659,7.28,8.0,1
-2026-12-09,Devin Vassell,triples,1.5,1.68,2.08,0.5532,0.5767,2.04,3.0,1
+2026-12-09,Devin Vassell,triples,1.5,1.68,2.08,0.5532,0.5766,2.04,3.0,1
 2026-12-09,Dylan Harper,asistencias,4.5,2.15,1.65,0.4342,0.3921,4.13,0.0,0
 2026-12-09,Dylan Harper,puntos,17.5,1.73,2.02,0.5387,0.4921,18.86,5.0,0
 2026-12-09,Dylan Harper,puntos+asistencias,22.5,1.83,1.89,0.5081,0.4667,22.99,5.0,0
@@ -953,26 +953,26 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-09,Stephon Castle,triples,1.5,1.5,2.48,0.6231,0.6479,2.36,2.0,1
 2026-12-09,Taylor Hendricks,puntos,7.5,1.85,1.88,0.504,0.6039,9.71,10.0,1
 2026-12-09,Taylor Hendricks,puntos+rebotes,12.5,2.05,1.71,0.4548,0.5472,13.9,17.0,1
-2026-12-09,Taylor Hendricks,rebotes,3.5,1.71,2.05,0.5452,0.566,4.18,7.0,1
+2026-12-09,Taylor Hendricks,rebotes,3.5,1.71,2.05,0.5452,0.5661,4.18,7.0,1
 2026-12-09,Victor Wembanyama,asistencias,3.5,2.32,1.56,0.4021,0.41,3.29,1.0,0
 2026-12-09,Victor Wembanyama,puntos,29.5,1.87,1.86,0.4987,0.4542,30.16,35.0,1
 2026-12-09,Victor Wembanyama,puntos+asistencias,33.5,1.97,1.77,0.4733,0.442,33.46,36.0,1
 2026-12-09,Victor Wembanyama,puntos+rebotes,42.5,1.91,1.82,0.4879,0.4417,42.02,49.0,1
-2026-12-09,Victor Wembanyama,puntos+rebotes+asistencias,45.5,1.88,1.85,0.496,0.4521,45.32,50.0,1
+2026-12-09,Victor Wembanyama,puntos+rebotes+asistencias,45.5,1.88,1.85,0.496,0.4522,45.32,50.0,1
 2026-12-09,Victor Wembanyama,rebotes,12.5,1.95,1.79,0.4786,0.4078,11.86,14.0,1
 2026-12-09,Victor Wembanyama,rebotes+asistencias,15.5,1.88,1.85,0.496,0.4398,15.15,15.0,0
 2026-12-09,Victor Wembanyama,triples,2.5,2.3,1.56,0.4041,0.3566,2.14,4.0,1
 2026-12-09,Zach Edey,puntos,7.5,1.79,1.95,0.5214,0.5206,8.54,5.0,0
 2026-12-09,Zach Edey,puntos+rebotes,15.5,2.02,1.73,0.4613,0.4394,15.2,16.0,1
 2026-12-09,Zach Edey,rebotes,6.5,1.77,1.97,0.5267,0.4748,6.67,11.0,1
-2026-12-12,De'Aaron Fox,asistencias,5.5,1.8,1.93,0.5174,0.4879,5.74,5.0,0
+2026-12-12,De'Aaron Fox,asistencias,5.5,1.8,1.93,0.5174,0.4878,5.74,5.0,0
 2026-12-12,De'Aaron Fox,puntos,12.5,1.87,1.85,0.4973,0.5075,13.81,3.0,0
 2026-12-12,De'Aaron Fox,puntos+asistencias,18.5,1.91,1.82,0.4879,0.506,19.55,8.0,0
 2026-12-12,De'Aaron Fox,puntos+rebotes,15.5,1.79,1.94,0.5201,0.5796,17.98,8.0,0
 2026-12-12,De'Aaron Fox,puntos+rebotes+asistencias,21.5,1.83,1.9,0.5094,0.5681,23.71,13.0,0
-2026-12-12,De'Aaron Fox,rebotes,3.5,2.12,1.67,0.4406,0.5631,4.16,5.0,1
+2026-12-12,De'Aaron Fox,rebotes,3.5,2.12,1.67,0.4406,0.5632,4.16,5.0,1
 2026-12-12,De'Aaron Fox,rebotes+asistencias,8.5,1.67,2.1,0.557,0.6181,9.9,10.0,1
-2026-12-12,De'Aaron Fox,triples,1.5,2.55,1.47,0.3657,0.3142,1.15,1.0,0
+2026-12-12,De'Aaron Fox,triples,1.5,2.55,1.47,0.3657,0.3141,1.15,1.0,0
 2026-12-12,Derrick White,asistencias,4.5,2.0,1.73,0.4638,0.4635,4.57,2.0,0
 2026-12-12,Derrick White,puntos,12.5,1.95,1.78,0.4772,0.4715,13.13,19.0,1
 2026-12-12,Derrick White,puntos+asistencias,16.5,1.83,1.9,0.5094,0.5152,17.7,21.0,1
@@ -980,7 +980,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-12,Derrick White,puntos+rebotes+asistencias,20.5,1.95,1.79,0.4786,0.4968,21.25,25.0,1
 2026-12-12,Derrick White,rebotes,3.5,2.12,1.66,0.4392,0.4572,3.55,4.0,1
 2026-12-12,Derrick White,rebotes+asistencias,7.5,1.82,1.91,0.5121,0.5406,8.12,6.0,0
-2026-12-12,Derrick White,triples,1.5,1.53,2.38,0.6087,0.5662,2.0,4.0,1
+2026-12-12,Derrick White,triples,1.5,1.53,2.38,0.6087,0.5661,2.0,4.0,1
 2026-12-12,Devin Vassell,asistencias,2.5,2.08,1.68,0.4468,0.5821,3.15,3.0,1
 2026-12-12,Devin Vassell,puntos,11.5,1.91,1.82,0.4879,0.5127,12.82,13.0,1
 2026-12-12,Devin Vassell,puntos+asistencias,14.5,2.02,1.73,0.4613,0.5299,15.97,16.0,1
@@ -994,7 +994,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-12,Dylan Harper,puntos+asistencias,22.5,1.86,1.87,0.5013,0.3249,19.53,18.0,0
 2026-12-12,Dylan Harper,puntos+rebotes,23.5,1.92,1.81,0.4853,0.3272,20.51,15.0,0
 2026-12-12,Dylan Harper,puntos+rebotes+asistencias,27.5,1.88,1.85,0.496,0.3164,23.98,22.0,0
-2026-12-12,Dylan Harper,rebotes,4.5,1.84,1.89,0.5067,0.4431,4.45,4.0,0
+2026-12-12,Dylan Harper,rebotes,4.5,1.84,1.89,0.5067,0.4432,4.45,4.0,0
 2026-12-12,Dylan Harper,rebotes+asistencias,8.5,1.79,1.95,0.5214,0.3969,7.92,11.0,1
 2026-12-12,Dylan Harper,triples,1.5,2.4,1.52,0.3878,0.3019,1.11,0.0,0
 2026-12-12,Jayson Tatum,asistencias,6.5,2.04,1.72,0.4574,0.4303,6.3,7.0,1
@@ -1002,10 +1002,10 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-12,Jayson Tatum,puntos+asistencias,30.5,1.85,1.88,0.504,0.485,31.71,21.0,0
 2026-12-12,Jayson Tatum,puntos+rebotes,32.5,1.97,1.77,0.4733,0.488,33.74,32.0,0
 2026-12-12,Jayson Tatum,puntos+rebotes+asistencias,38.5,1.89,1.84,0.4933,0.5029,40.03,39.0,1
-2026-12-12,Jayson Tatum,rebotes,7.5,1.92,1.81,0.4853,0.5434,8.33,18.0,1
+2026-12-12,Jayson Tatum,rebotes,7.5,1.92,1.81,0.4853,0.5435,8.33,18.0,1
 2026-12-12,Jayson Tatum,rebotes+asistencias,13.5,1.78,1.95,0.5228,0.5611,14.62,25.0,1
 2026-12-12,Jayson Tatum,triples,2.5,1.98,1.75,0.4692,0.5535,3.04,0.0,0
-2026-12-12,Neemias Queta,asistencias,1.5,1.63,2.17,0.5711,0.5509,1.91,3.0,1
+2026-12-12,Neemias Queta,asistencias,1.5,1.63,2.17,0.5711,0.5508,1.91,3.0,1
 2026-12-12,Neemias Queta,puntos,9.5,1.91,1.82,0.4879,0.5251,10.82,7.0,0
 2026-12-12,Neemias Queta,puntos+asistencias,11.5,1.94,1.79,0.4799,0.5253,12.73,10.0,0
 2026-12-12,Neemias Queta,puntos+rebotes,16.5,1.93,1.8,0.4826,0.5637,18.32,12.0,0
@@ -1020,7 +1020,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-12,Paul George,rebotes,4.5,1.66,2.12,0.5608,0.543,5.11,6.0,1
 2026-12-12,Paul George,rebotes+asistencias,8.5,1.97,1.77,0.4733,0.5034,8.83,11.0,1
 2026-12-12,Paul George,triples,2.5,1.93,1.8,0.4826,0.4806,2.68,4.0,1
-2026-12-12,Payton Pritchard,asistencias,3.5,1.67,2.1,0.557,0.6366,4.62,2.0,0
+2026-12-12,Payton Pritchard,asistencias,3.5,1.67,2.1,0.557,0.6365,4.62,2.0,0
 2026-12-12,Payton Pritchard,puntos,12.5,1.92,1.81,0.4853,0.5609,14.9,7.0,0
 2026-12-12,Payton Pritchard,puntos+asistencias,16.5,1.89,1.84,0.4933,0.5991,19.52,9.0,0
 2026-12-12,Payton Pritchard,puntos+rebotes,15.5,1.86,1.87,0.5013,0.5772,18.11,8.0,0
@@ -1066,13 +1066,13 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-19,Derik Queen,puntos+rebotes,18.5,1.96,1.78,0.4759,0.4314,18.04,9.0,0
 2026-12-19,Derik Queen,puntos+rebotes+asistencias,20.5,1.86,1.87,0.5013,0.4493,20.28,11.0,0
 2026-12-19,Derik Queen,rebotes,6.5,2.0,1.75,0.4667,0.4881,6.78,5.0,0
-2026-12-19,Derik Queen,rebotes+asistencias,8.5,1.78,1.96,0.5241,0.5199,9.02,7.0,0
+2026-12-19,Derik Queen,rebotes+asistencias,8.5,1.78,1.96,0.5241,0.52,9.02,7.0,0
 2026-12-19,Domantas Sabonis,asistencias,3.5,1.8,1.94,0.5187,0.4882,3.71,3.0,0
 2026-12-19,Domantas Sabonis,puntos,13.5,1.93,1.8,0.4826,0.3724,12.34,22.0,1
 2026-12-19,Domantas Sabonis,puntos+asistencias,17.5,1.96,1.77,0.4745,0.3732,16.05,25.0,1
 2026-12-19,Domantas Sabonis,puntos+rebotes,24.5,1.87,1.86,0.4987,0.3658,22.48,41.0,1
 2026-12-19,Domantas Sabonis,puntos+rebotes+asistencias,28.5,1.9,1.83,0.4906,0.3609,26.18,44.0,1
-2026-12-19,Domantas Sabonis,rebotes,11.5,2.04,1.72,0.4574,0.3425,10.14,19.0,1
+2026-12-19,Domantas Sabonis,rebotes,11.5,2.04,1.72,0.4574,0.3424,10.14,19.0,1
 2026-12-19,Domantas Sabonis,rebotes+asistencias,14.5,1.77,1.96,0.5255,0.4143,13.84,22.0,1
 2026-12-19,Herbert Jones,asistencias,1.5,1.66,2.12,0.5608,0.5557,1.93,0.0,0
 2026-12-19,Herbert Jones,puntos,5.5,1.82,1.91,0.5121,0.5746,6.9,3.0,0
@@ -1087,7 +1087,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-19,Jalen Green,puntos+asistencias,19.5,1.95,1.78,0.4772,0.3984,18.43,27.0,1
 2026-12-19,Jalen Green,puntos+rebotes,19.5,1.95,1.78,0.4772,0.4336,19.17,28.0,1
 2026-12-19,Jalen Green,puntos+rebotes+asistencias,22.5,1.83,1.9,0.5094,0.4465,22.3,32.0,1
-2026-12-19,Jalen Green,rebotes,3.5,1.88,1.85,0.496,0.5146,3.87,5.0,1
+2026-12-19,Jalen Green,rebotes,3.5,1.88,1.85,0.496,0.5147,3.87,5.0,1
 2026-12-19,Jalen Green,rebotes+asistencias,7.5,2.1,1.67,0.443,0.4007,7.0,9.0,1
 2026-12-19,Jalen Green,triples,1.5,1.82,1.91,0.5121,0.4653,1.62,2.0,1
 2026-12-19,Jeremiah Fears,asistencias,4.5,1.68,2.07,0.552,0.5136,4.89,5.0,1
@@ -1112,7 +1112,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-19,Michael Porter Jr.,puntos+rebotes+asistencias,28.5,1.87,1.86,0.4987,0.5092,30.07,33.0,1
 2026-12-19,Michael Porter Jr.,rebotes,6.5,1.96,1.77,0.4745,0.4871,6.77,6.0,0
 2026-12-19,Michael Porter Jr.,rebotes+asistencias,8.5,1.88,1.85,0.496,0.5134,8.96,9.0,1
-2026-12-19,Michael Porter Jr.,triples,2.5,1.66,2.12,0.5608,0.6002,3.3,4.0,1
+2026-12-19,Michael Porter Jr.,triples,2.5,1.66,2.12,0.5608,0.6001,3.3,4.0,1
 2026-12-19,Precious Achiuwa,puntos,9.5,1.94,1.79,0.4799,0.4261,9.37,21.0,1
 2026-12-19,Precious Achiuwa,puntos+rebotes,14.5,1.84,1.89,0.5067,0.4731,14.76,32.0,1
 2026-12-19,Precious Achiuwa,rebotes,5.5,1.97,1.77,0.4733,0.4384,5.4,11.0,1
@@ -1121,7 +1121,7 @@ fecha,jugador,stat,linea,cuota_mas,cuota_menos,p_casa_mas,p_modelo_mas,esperado,
 2026-12-19,Saddiq Bey,puntos+asistencias,12.5,1.85,1.88,0.504,0.5971,15.15,18.0,1
 2026-12-19,Saddiq Bey,puntos+rebotes,14.5,1.93,1.79,0.4812,0.5949,17.11,19.0,1
 2026-12-19,Saddiq Bey,puntos+rebotes+asistencias,16.5,1.93,1.8,0.4826,0.6095,19.35,21.0,1
-2026-12-19,Saddiq Bey,rebotes,3.5,2.0,1.74,0.4652,0.5694,4.2,3.0,0
+2026-12-19,Saddiq Bey,rebotes,3.5,2.0,1.74,0.4652,0.5695,4.2,3.0,0
 2026-12-19,Saddiq Bey,rebotes+asistencias,5.5,1.98,1.76,0.4706,0.5947,6.45,5.0,0
 2026-12-19,Saddiq Bey,triples,1.5,1.94,1.8,0.4813,0.5193,1.81,2.0,1
 2026-12-19,Yves Missi,puntos,5.5,1.86,1.87,0.5013,0.4543,5.69,9.0,1
