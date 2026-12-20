@@ -6703,7 +6703,10 @@
     "away": "Baltimore Ravens",
     "txt": "Gana Pittsburgh Steelers",
     "odds": 1.709,
-    "p": 0.6013900000000001
+    "p": 0.6013900000000001,
+    "ok": false,
+    "por": "empate 13-13",
+    "clv": -0.025
    },
    {
     "code": null,
@@ -6718,9 +6721,9 @@
   "odds": 6.79,
   "p": 0.19465197166263,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261220045158605152",
