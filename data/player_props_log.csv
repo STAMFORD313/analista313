@@ -58391,6 +58391,27 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-20,Darmstadt vs Greuther Furth,Dennis Srbeny,To Score,0.5,2.9,0.3448,0.1417,1,0.0,0
 2026-12-20,Darmstadt vs Greuther Furth,Ole Pohlmann,To Score,0.5,4.2,0.2381,0.0859,1,0.0,0
 2026-12-20,Darmstadt vs Greuther Furth,Aleksandar Vukotic,To Score,0.5,6.5,0.1538,0.0938,1,0.0,0
+2026-12-20,Hannover vs Kaiserslautern,Maurice Neubauer,To Score,0.5,7.5,0.1333,0.0813,1,1.0,1
+2026-12-20,Hannover vs Kaiserslautern,Waniss Taibi,To score at least 2 goals,1.5,20.0,0.05,0.0052,1,0.0,0
+2026-12-20,Hannover vs Kaiserslautern,Mário Sauer,To score at least 2 goals,1.5,21.0,0.0476,0.0108,1,1.0,0
+2026-12-20,Hannover vs Kaiserslautern,Maxwell Gyamfi,To Score,0.5,7.0,0.1429,0.0104,1,0.0,0
+2026-12-20,Hannover vs Kaiserslautern,Alex Murphy,To Score,0.5,10.5,0.0952,0.0257,0,0.0,0
+2026-12-20,Hannover vs Kaiserslautern,Fabian Kunze,To Score,0.5,5.25,0.1905,0.0349,1,0.0,0
+2026-12-20,Hannover vs Kaiserslautern,Paul Joly,To Score,0.5,8.5,0.1176,0.0903,1,0.0,0
+2026-12-20,Hannover vs Kaiserslautern,Marcel Hartel,To Score,0.5,2.7,0.3704,0.2236,1,1.0,1
+2026-12-20,Hannover vs Kaiserslautern,Milos Lukovic,To Score,0.5,3.05,0.3279,0.0457,0,0.0,0
+2026-12-20,Hannover vs Kaiserslautern,Ime Okon,To Score,0.5,8.5,0.1176,0.0327,0,0.0,0
+2026-12-20,Hannover vs Kaiserslautern,Jacob Rasmussen,To Score,0.5,8.0,0.125,0.0222,1,0.0,0
+2026-12-20,Hannover vs Kaiserslautern,Jean Hugonet,To Score,0.5,5.3,0.1887,0.0808,1,0.0,0
+2026-12-20,Hannover vs Kaiserslautern,Milos Lukovic,To score at least 2 goals,1.5,14.0,0.0714,0.0011,0,0.0,0
+2026-12-20,Hannover vs Kaiserslautern,Jan Elvedi,To Score,0.5,8.5,0.1176,0.0285,1,0.0,0
+2026-12-20,Hannover vs Kaiserslautern,Mika Haas,To Score,0.5,8.0,0.125,0.0568,1,0.0,0
+2026-12-20,Hannover vs Kaiserslautern,Waniss Taibi,To Score,0.5,3.65,0.274,0.1007,1,0.0,0
+2026-12-20,Hannover vs Kaiserslautern,Mário Sauer,To Score,0.5,3.75,0.2667,0.1435,1,1.0,1
+2026-12-20,Hannover vs Kaiserslautern,Marcel Hartel,To score at least 2 goals,1.5,10.5,0.0952,0.0271,1,1.0,0
+2026-12-20,Hannover vs Kaiserslautern,Marlon Ritter,To Score,0.5,3.55,0.2817,0.0695,0,0.0,0
+2026-12-20,Hannover vs Kaiserslautern,Marlon Ritter,To score at least 2 goals,1.5,19.0,0.0526,0.0025,0,0.0,0
+2026-12-20,Hannover vs Kaiserslautern,Boris Tomiak,To Score,0.5,4.35,0.2299,0.0627,1,0.0,0
 2026-12-20,Heidenheim vs Braunschweig,Max Marie,To Score,0.5,4.1,0.2439,0.0803,1,0.0,0
 2026-12-20,Heidenheim vs Braunschweig,Kevin Ehlers,To Score,0.5,10.0,0.1,0.0503,1,1.0,1
 2026-12-20,Heidenheim vs Braunschweig,Budu Zivzivadze,To score at least 3 goals,2.5,18.0,0.0556,0.0091,1,0.0,0
@@ -58405,6 +58426,164 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-20,Heidenheim vs Braunschweig,Patrick Mainka,To Score,0.5,5.6,0.1786,0.0661,1,0.0,0
 2026-12-20,Heidenheim vs Braunschweig,Yann Sturm,To Score,0.5,3.15,0.3175,0.2295,1,0.0,0
 2026-12-20,Heidenheim vs Braunschweig,Yann Sturm,To score at least 2 goals,1.5,14.0,0.0714,0.0286,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Unai López,Player's shots on target,0.5,2.6,0.3846,0.278,1,1.0,1
+2026-12-20,Vallecano vs Malaga,Adrià Pedrosa,To Get a Card,0.5,4.2,0.2381,0.162,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Mujaid Sadick,To Score,0.5,9.0,0.1111,0.0257,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Jorge de Frutos,To give an assist,0.5,3.8,0.2632,0.0715,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Pathé Ciss,Player's shots on target,0.5,2.9,0.3448,0.1705,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Giorgi Tsitaishvili,To Get a Card,0.5,4.2,0.2381,0.0386,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Randy Nteka,To score at least 2 goals,1.5,10.0,0.1,0.0009,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Einar Galilea,To Score,0.5,14.0,0.0714,0.017,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Unai López,To Get a Card,0.5,3.2,0.3125,0.2417,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Adrián Niño,To Score,0.5,3.7,0.2703,0.3562,1,2.0,1
+2026-12-20,Vallecano vs Malaga,Andrei Ratiu,Player's shots on target,0.5,3.5,0.2857,0.1882,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Jozhua Vertrouwd,Player's shots on target,0.5,3.4,0.2941,0.0457,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Isi Palazón,To give an assist,0.5,4.1,0.2439,0.0965,1,1.0,1
+2026-12-20,Vallecano vs Malaga,Andrei Ratiu,To give an assist,0.5,4.0,0.25,0.1007,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Sergio Camello,To score at least 3 goals,2.5,25.0,0.04,0.0036,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Sergio Camello,To Score,0.5,2.1,0.4762,0.259,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Álvaro García,Player's shots on target,0.5,1.46,0.6849,0.4489,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Pathé Ciss,To score at least 2 goals,1.5,61.0,0.0164,0.0017,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Jens Cajuste,To Get a Card,0.5,2.6,0.3846,0.0252,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Jozhua Vertrouwd,To Get a Card,0.5,3.2,0.3125,0.0218,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Iván Balliu,To Score,0.5,8.5,0.1176,0.0138,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Gnangoro Bouare Samake,To Score,0.5,5.0,0.2,0.0259,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Andrei Ratiu,To Get a Card,0.5,3.3,0.303,0.1506,1,1.0,1
+2026-12-20,Vallecano vs Malaga,Izan Merino,To Get a Card,0.5,2.9,0.3448,0.0315,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Mujaid Sadick,To Get a Card,0.5,3.0,0.3333,0.1104,1,1.0,1
+2026-12-20,Vallecano vs Malaga,David Larrubia,To Get a Card,0.5,4.1,0.2439,0.1323,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Isi Palazón,To Score,0.5,4.0,0.25,0.0888,1,0.0,0
+2026-12-20,Vallecano vs Malaga,David Larrubia,Player's shots on target,0.5,2.05,0.4878,0.4727,1,1.0,1
+2026-12-20,Vallecano vs Malaga,Izan Merino,Player's shots on target,0.5,5.0,0.2,0.049,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Izan Merino,To give an assist,0.5,18.0,0.0556,0.0101,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Mujaid Sadick,Player's shots on target,0.5,3.8,0.2632,0.0758,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Joaquín Muñoz,Player's shots on target,1.5,9.5,0.1053,0.0859,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Jozhua Vertrouwd,To give an assist,0.5,8.5,0.1176,0.0117,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Álvaro García,Player's shots on target,1.5,3.3,0.303,0.1205,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Marash Kumbulla,To give an assist,0.5,8.0,0.125,0.0057,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Jens Cajuste,To give an assist,0.5,9.5,0.1053,0.0202,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Pathé Ciss,To give an assist,0.5,8.0,0.125,0.0288,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Iván Balliu,To score at least 2 goals,1.5,91.0,0.011,0.0001,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Andrei Ratiu,To score at least 2 goals,1.5,81.0,0.0123,0.0006,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Adrián Niño,Player's shots on target,2.5,8.5,0.1176,0.1094,1,2.0,0
+2026-12-20,Vallecano vs Malaga,Adrián Niño,To give an assist,0.5,13.0,0.0769,0.0729,1,0.0,0
+2026-12-20,Vallecano vs Malaga,David Larrubia,To give an assist,0.5,8.5,0.1176,0.074,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Óscar Valentín,To give an assist,0.5,11.0,0.0909,0.0247,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Mujaid Sadick,To give an assist,0.5,11.5,0.087,0.0092,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Iván Balliu,To give an assist,0.5,10.5,0.0952,0.0072,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Jozhua Vertrouwd,To score at least 2 goals,1.5,76.0,0.0132,0.0001,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Jens Cajuste,Player's shots on target,0.5,4.8,0.2083,0.0627,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Jorge de Frutos,Player's shots on target,2.5,5.5,0.1818,0.0362,1,2.0,0
+2026-12-20,Vallecano vs Malaga,Pablo Martínez,To score at least 2 goals,1.5,81.0,0.0123,0.0036,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Izan Merino,To score at least 2 goals,1.5,161.0,0.0062,0.0001,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Adrià Pedrosa,To score at least 2 goals,1.5,81.0,0.0123,0.0012,1,1.0,0
+2026-12-20,Vallecano vs Malaga,Mujaid Sadick,To score at least 2 goals,1.5,91.0,0.011,0.0003,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Juan Cruz,Player's shots on target,1.5,9.5,0.1053,0.006,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Giorgi Tsitaishvili,Player's shots on target,1.5,5.2,0.1923,0.0056,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Einar Galilea,Player's shots on target,0.5,5.0,0.2,0.0508,0,0.0,0
+2026-12-20,Vallecano vs Malaga,David Larrubia,Player's shots on target,1.5,6.0,0.1667,0.1352,1,1.0,0
+2026-12-20,Vallecano vs Malaga,Marash Kumbulla,To score at least 2 goals,1.5,76.0,0.0132,0.0002,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Ángel Recio,Player's shots on target,0.5,5.75,0.1739,0.0854,1,1.0,1
+2026-12-20,Vallecano vs Malaga,Einar Galilea,To give an assist,0.5,19.0,0.0526,0.0065,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Randy Nteka,Player's shots on target,2.5,5.5,0.1818,0.0003,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Sergio Camello,Player's shots on target,2.5,3.4,0.2941,0.0422,1,2.0,0
+2026-12-20,Vallecano vs Malaga,Isi Palazón,Player's shots on target,1.5,4.2,0.2381,0.0988,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Giorgi Tsitaishvili,To give an assist,0.5,4.2,0.2381,0.017,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Jens Cajuste,To score at least 2 goals,1.5,151.0,0.0066,0.0003,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Óscar Valentín,To score at least 2 goals,1.5,81.0,0.0123,0.0008,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Gnangoro Bouare Samake,Player's shots on target,1.5,6.75,0.1481,0.0045,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Randy Nteka,To give an assist,0.5,4.7,0.2128,0.0084,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Randy Nteka,To Get a Card,0.5,4.0,0.25,0.0592,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Gnangoro Bouare Samake,To score at least 2 goals,1.5,36.0,0.0278,0.0003,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Unai López,To give an assist,0.5,5.5,0.1818,0.1173,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Jens Cajuste,To Score,0.5,12.0,0.0833,0.0252,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Jozhua Vertrouwd,To Score,0.5,7.5,0.1333,0.0168,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Pathé Ciss,To Get a Card,0.5,2.9,0.3448,0.3258,1,1.0,1
+2026-12-20,Vallecano vs Malaga,Pablo Martínez,Player's shots on target,0.5,3.4,0.2941,0.2661,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Gnangoro Bouare Samake,Player's shots on target,0.5,2.23,0.4484,0.0938,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Joaquín Muñoz,To give an assist,0.5,5.2,0.1923,0.1304,1,1.0,1
+2026-12-20,Vallecano vs Malaga,Sergio Camello,Player's shots on target,1.5,1.82,0.5495,0.1777,1,2.0,1
+2026-12-20,Vallecano vs Malaga,Óscar Valentín,To Get a Card,0.5,3.4,0.2941,0.1466,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Isi Palazón,Player's shots on target,0.5,1.68,0.5952,0.4101,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Giorgi Tsitaishvili,Player's shots on target,0.5,1.89,0.5291,0.1043,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Jorge de Frutos,Player's shots on target,0.5,1.28,0.7812,0.5117,1,2.0,1
+2026-12-20,Vallecano vs Malaga,Unai López,To Score,0.5,5.6,0.1786,0.06,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Juan Cruz,To Score,0.5,6.1,0.1639,0.0285,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Óscar Valentín,Player's shots on target,0.5,3.5,0.2857,0.1475,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Einar Galilea,To Get a Card,0.5,2.6,0.3846,0.0479,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Pablo Martínez,To give an assist,0.5,6.5,0.1538,0.1444,1,0.0,0
+2026-12-20,Vallecano vs Malaga,David Larrubia,To score at least 2 goals,1.5,41.0,0.0244,0.012,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Adrià Pedrosa,Player's shots on target,0.5,3.8,0.2632,0.1857,1,2.0,1
+2026-12-20,Vallecano vs Malaga,Ángel Recio,To Score,0.5,15.0,0.0667,0.0135,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Pablo Martínez,To Score,0.5,9.0,0.1111,0.0831,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Randy Nteka,Player's shots on target,0.5,1.29,0.7752,0.119,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Jorge de Frutos,To Score,0.5,2.75,0.3636,0.2027,1,1.0,1
+2026-12-20,Vallecano vs Malaga,Adrián Niño,Player's shots on target,0.5,1.52,0.6579,0.6827,1,2.0,1
+2026-12-20,Vallecano vs Malaga,Álvaro García,To score at least 2 goals,1.5,17.0,0.0588,0.0122,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Juan Cruz,To score at least 2 goals,1.5,56.0,0.0179,0.0004,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Joaquín Muñoz,To Get a Card,0.5,3.4,0.2941,0.1168,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Álvaro García,To Get a Card,0.5,3.4,0.2941,0.1232,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Adrián Niño,To Get a Card,0.5,5.0,0.2,0.0747,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Isi Palazón,To score at least 2 goals,1.5,25.0,0.04,0.0041,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Sergio Camello,To score at least 2 goals,1.5,6.5,0.1538,0.0369,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Juan Cruz,Player's shots on target,0.5,2.6,0.3846,0.1073,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Jorge de Frutos,To Get a Card,0.5,6.0,0.1667,0.1184,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Marash Kumbulla,To Get a Card,0.5,3.4,0.2941,0.0453,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Adrián Niño,Player's shots on target,1.5,3.5,0.2857,0.3185,1,2.0,1
+2026-12-20,Vallecano vs Malaga,Pathé Ciss,To Score,0.5,6.5,0.1538,0.0581,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Álvaro García,To give an assist,0.5,3.7,0.2703,0.1343,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Isi Palazón,To Get a Card,0.5,3.8,0.2632,0.2042,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Sergio Camello,To Get a Card,0.5,4.3,0.2326,0.2104,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Randy Nteka,To Score,0.5,2.75,0.3636,0.0426,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Randy Nteka,To score at least 3 goals,2.5,46.0,0.0217,0.0,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Randy Nteka,Player's shots on target,1.5,2.6,0.3846,0.0074,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Adrián Niño,To score at least 2 goals,1.5,19.0,0.0526,0.0727,1,2.0,1
+2026-12-20,Vallecano vs Malaga,Unai López,To score at least 2 goals,1.5,51.0,0.0196,0.0018,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Marash Kumbulla,Player's shots on target,0.5,3.5,0.2857,0.0506,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Pablo Martínez,To Get a Card,0.5,2.7,0.3704,0.0956,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Giorgi Tsitaishvili,To score at least 2 goals,1.5,25.0,0.04,0.0005,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Adrià Pedrosa,To give an assist,0.5,6.5,0.1538,0.0575,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Juan Cruz,To Get a Card,0.5,3.1,0.3226,0.0292,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Adrià Pedrosa,To Score,0.5,8.5,0.1176,0.0491,1,1.0,1
+2026-12-20,Vallecano vs Malaga,Sergio Camello,To give an assist,0.5,4.5,0.2222,0.0914,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Ángel Recio,To Get a Card,0.5,2.5,0.4,0.1033,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Sergio Camello,Player's shots on target,0.5,1.1,0.9091,0.5334,1,2.0,1
+2026-12-20,Vallecano vs Malaga,Marash Kumbulla,To Score,0.5,7.5,0.1333,0.0217,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Joaquín Muñoz,To score at least 2 goals,1.5,67.0,0.0149,0.009,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Joaquín Muñoz,To Score,0.5,7.0,0.1429,0.1315,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Andrei Ratiu,To Score,0.5,8.5,0.1176,0.0337,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Gnangoro Bouare Samake,To Get a Card,0.5,3.3,0.303,0.0568,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Gnangoro Bouare Samake,To give an assist,0.5,4.7,0.2128,0.0239,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Óscar Valentín,To Score,0.5,7.5,0.1333,0.0402,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Jorge de Frutos,To score at least 2 goals,1.5,10.0,0.1,0.0221,1,1.0,0
+2026-12-20,Vallecano vs Malaga,Joaquín Muñoz,Player's shots on target,0.5,2.65,0.3774,0.3847,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Iván Balliu,To Get a Card,0.5,4.5,0.2222,0.032,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Jorge de Frutos,Player's shots on target,1.5,2.6,0.3846,0.1617,1,2.0,1
+2026-12-20,Vallecano vs Malaga,Giorgi Tsitaishvili,To Score,0.5,4.0,0.25,0.0322,0,0.0,0
+2026-12-20,Vallecano vs Malaga,David Larrubia,To Score,0.5,5.4,0.1852,0.151,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Iván Balliu,Player's shots on target,0.5,3.7,0.2703,0.0408,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Álvaro García,To Score,0.5,3.4,0.2941,0.1523,1,0.0,0
+2026-12-20,Vallecano vs Malaga,Jorge de Frutos,To score at least 3 goals,2.5,41.0,0.0244,0.0016,1,1.0,0
+2026-12-20,Vallecano vs Malaga,Izan Merino,To Score,0.5,13.0,0.0769,0.0107,0,0.0,0
+2026-12-20,Vallecano vs Malaga,Juan Cruz,To give an assist,0.5,6.5,0.1538,0.0257,0,0.0,0
+2026-12-20,Albacete vs Mallorca,Pablo Torre,To Score,0.5,4.0,0.25,0.1445,1,0.0,0
+2026-12-20,Albacete vs Mallorca,Josep Cerdà,To Score,0.5,3.8,0.2632,0.1963,1,1.0,1
+2026-12-20,Albacete vs Mallorca,Zito Luvumbo,To Score,0.5,4.0,0.25,0.0731,1,0.0,0
+2026-12-20,Albacete vs Mallorca,Toni Lato,To Score,0.5,10.5,0.0952,0.0143,0,0.0,0
+2026-12-20,Albacete vs Mallorca,Sergi Darder,To Score,0.5,6.1,0.1639,0.0873,1,0.0,0
+2026-12-20,Albacete vs Mallorca,Carlos Neva,To Score,0.5,8.5,0.1176,0.0128,1,0.0,0
+2026-12-20,Albacete vs Mallorca,Pablo Torre,To score at least 2 goals,1.5,23.0,0.0435,0.011,1,0.0,0
+2026-12-20,Albacete vs Mallorca,Adrián Liso,To Score,0.5,4.35,0.2299,0.0236,0,0.0,0
+2026-12-20,Albacete vs Mallorca,Arnau Puigmal,To Score,0.5,6.25,0.16,0.0275,0,0.0,0
+2026-12-20,Albacete vs Mallorca,Josep Cerdà,To score at least 2 goals,1.5,21.0,0.0476,0.0207,1,1.0,0
+2026-12-20,Albacete vs Mallorca,Alberto Moreno,To Score,0.5,11.0,0.0909,0.0491,1,0.0,0
+2026-12-20,Albacete vs Mallorca,José Corpas,To score at least 2 goals,1.5,21.0,0.0476,0.0007,0,0.0,0
+2026-12-20,Albacete vs Mallorca,Agus Medina,To Score,0.5,3.65,0.274,0.0351,0,1.0,1
+2026-12-20,Albacete vs Mallorca,José Corpas,To Score,0.5,3.75,0.2667,0.0363,0,0.0,0
+2026-12-20,Albacete vs Mallorca,Álex Sala,To Score,0.5,6.4,0.1562,0.0968,1,0.0,0
+2026-12-20,Albacete vs Mallorca,Lluis López,To Score,0.5,9.5,0.1053,0.0345,1,0.0,0
+2026-12-20,Albacete vs Mallorca,Martin Valjent,To Score,0.5,10.5,0.0952,0.0408,1,0.0,0
+2026-12-20,Tenerife vs Oviedo,Juan Cruz,To Score,0.5,12.5,0.08,0.0285,0,0.0,0
 2026-12-20,La Coruna vs Real Madrid,Adama Traore,To give an assist,0.5,7.5,0.1333,0.1106,1,1.0,1
 2026-12-20,La Coruna vs Real Madrid,Adama Traore,To Score,0.5,8.5,0.1176,0.1444,1,0.0,0
 2026-12-20,La Coruna vs Real Madrid,Adama Traore,To score at least 2 goals,1.5,81.0,0.0123,0.011,1,0.0,0
