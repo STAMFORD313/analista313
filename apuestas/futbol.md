@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 20/12/2026 15:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 20/12/2026 15:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## St Truiden vs Kortrijk — 20/12 · 16:00
 

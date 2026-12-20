@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 20/12/2026 15:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## kanufriev vs Shinobu — 20/12 · 15:40
-
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **8.50** (Unibet) · prob 17% vs casas 10% · ventaja +48%
-
-- ❌ Valor: ventaja +48% (mín. 20% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 110.694 partidos)  
-Goles esperados: kanufriev 3.48 · Shinobu 2.92  
-Ganador: kanufriev 53% · empate 17% · Shinobu 30%  
-Total: más de 6.5 goles 46% · menos 54%  
-Hándicap kanufriev: −1.5 35% · −2.5 21%  
-🔎 **Claves**  
-• Forma: kanufriev ❌✅✅✅❌ | Shinobu ✅✅❌✅✅  
-• Partidos: kanufriev 702 | Shinobu 2342  
-• Liga: Eredivisie  
-• Unibet: 1 1.33 · X 8.50 · 2 3.55 (sin margen 65%/10%/24%) · ventaja +48%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 8.50 (+48%) · Paf España 8.50 (+48%)  
+Actualizado 20/12/2026 15:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## ZORO vs Firminho — 20/12 · 15:49
 
