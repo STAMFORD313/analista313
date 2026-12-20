@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 20/12/2026 10:07 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 20/12/2026 10:36 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## SPACE vs cl1vlind — 20/12 · 10:10
+## v1nn vs A1ose — 20/12 · 10:46
 
-👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana cl1vlind** @ **2.63** (Unibet) · prob 46% vs casas 33% · ventaja +20%
+👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana v1nn** @ **1.85** (Unibet) · prob 58% vs casas 47% · ventaja +8%
 
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 110.400 partidos)  
-Goles esperados: SPACE 2.72 · cl1vlind 2.98  
-Ganador: SPACE 35% · empate 19% · cl1vlind 46%  
-Total: más de 5.5 goles 50% · menos 50%  
-Hándicap cl1vlind: −1.5 29% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 110.430 partidos)  
+Goles esperados: v1nn 3.93 · A1ose 2.98  
+Ganador: v1nn 58% · empate 16% · A1ose 26%  
+Total: más de 6.5 goles 54% · menos 46%  
+Hándicap v1nn: −1.5 41% · −2.5 27%  
 🔎 **Claves**  
-• Forma: SPACE ✅✅❌✅✅ | cl1vlind ❌✅✅✅✅  
-• Partidos: SPACE 619 | cl1vlind 1419  
+• Forma: v1nn ❌❌✅✅❌ | A1ose ➖❌❌✅❌  
+• Partidos: v1nn 1416 | A1ose 1762  
 • Liga: Champions League AFC  
-• Unibet: 1 2.20 · X 3.15 · 2 2.63 (sin margen 39%/28%/33%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.63 (+20%) · Paf España 2.63 (+20%)  
+• Unibet: 1 1.85 · X 4.30 · 2 2.70 (sin margen 47%/20%/32%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.85 (+8%) · Paf España 1.85 (+8%)  
 
-## Maslja vs Jokadinho — 20/12 · 10:16
+## cl1vlind vs v1nn — 20/12 · 10:58
 
-👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Jokadinho** @ **2.85** (Unibet) · prob 40% vs casas 31% · ventaja +13%
+👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana v1nn** @ **2.18** (Unibet) · prob 59% vs casas 40% · ventaja +29%
 
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +29% (mín. 16% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 110.400 partidos)  
-Goles esperados: Maslja 3.43 · Jokadinho 3.34  
-Ganador: Maslja 43% · empate 18% · Jokadinho 40%  
-Total: más de 6.5 goles 51% · menos 49%  
-Hándicap Maslja: −1.5 29% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 110.430 partidos)  
+Goles esperados: cl1vlind 3.11 · v1nn 4.14  
+Ganador: cl1vlind 25% · empate 15% · v1nn 59%  
+Total: más de 7.5 goles 44% · menos 56%  
+Hándicap v1nn: −1.5 43% · −2.5 29%  
 🔎 **Claves**  
-• Forma: Maslja ❌✅➖❌✅ | Jokadinho ❌❌❌➖❌  
-• Partidos: Maslja 1490 | Jokadinho 1541  
-• Liga: Ligue 1  
-• Unibet: 1 1.77 · X 4.40 · 2 2.85 (sin margen 49%/20%/31%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.85 (+13%) · Paf España 2.85 (+13%)  
+• Forma: cl1vlind ✅✅❌✅✅ | v1nn ❌❌✅✅❌  
+• Partidos: cl1vlind 1422 | v1nn 1416  
+• Liga: Champions League AFC  
+• Unibet: 1 2.33 · X 3.75 · 2 2.18 (sin margen 37%/23%/40%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.18 (+29%) · Paf España 2.18 (+29%)  
 
-## mko1919 vs LaikingDast — 20/12 · 10:31
+## A1ose vs SPACE — 20/12 · 10:58
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana LaikingDast** @ **2.12** (Unibet) · prob 57% vs casas 41% · ventaja +22%
+👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana A1ose** @ **2.40** (Unibet) · prob 46% vs casas 36% · ventaja +12%
 
-- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 110.400 partidos)  
-Goles esperados: mko1919 2.12 · LaikingDast 2.88  
-Ganador: mko1919 24% · empate 19% · LaikingDast 57%  
-Total: más de 5.5 goles 38% · menos 62%  
-Hándicap LaikingDast: −1.5 36% · −2.5 21%  
+📊 **Escenarios** (Poisson por jugador, 110.430 partidos)  
+Goles esperados: A1ose 2.92 · SPACE 2.62  
+Ganador: A1ose 46% · empate 19% · SPACE 34%  
+Total: más de 5.5 goles 48% · menos 52%  
+Hándicap A1ose: −1.5 30% · −2.5 17%  
 🔎 **Claves**  
-• Forma: mko1919 ✅✅❌❌✅ | LaikingDast ✅❌✅✅❌  
-• Partidos: mko1919 1804 | LaikingDast 781  
-• Liga: Serie A  
-• Unibet: 1 4.10 · X 2.28 · 2 2.12 (sin margen 21%/38%/41%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.12 (+22%) · Paf España 2.12 (+22%)  
+• Forma: A1ose ➖❌❌✅❌ | SPACE ✅✅❌❌✅  
+• Partidos: A1ose 1762 | SPACE 622  
+• Liga: Champions League AFC  
+• Unibet: 1 2.40 · X 2.40 · 2 3.10 (sin margen 36%/36%/28%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.40 (+11%) · Paf España 2.40 (+11%)  
 
