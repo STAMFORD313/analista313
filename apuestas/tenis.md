@@ -1,5 +1,5 @@
 # 🎾 Tenis · apuestas de valor
 
-Actualizado 20/12/2026 04:03 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 20/12/2026 04:32 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 _No hay apuestas de valor próximas en este deporte ahora mismo._
