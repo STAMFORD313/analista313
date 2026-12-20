@@ -60693,8 +60693,300 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-20,PSV Eindhoven vs Zwolle,Ricardo Pepi,To give an assist,0.5,2.6,0.3846,0.1025,1,0.0,0
 2026-12-20,PSV Eindhoven vs Zwolle,Paul Wanner,To score at least 3 goals,2.5,61.0,0.0164,0.0001,1,0.0,0
 2026-12-20,PSV Eindhoven vs Zwolle,Younes Namli,To Score,0.5,5.0,0.2,0.113,1,0.0,0
-2026-12-20,La Coruna vs Real Madrid,Adama Traore,To give an assist,0.5,7.5,0.1333,0.1106,1,1.0,1
-2026-12-20,La Coruna vs Real Madrid,Adama Traore,To Score,0.5,8.5,0.1176,0.1444,1,0.0,0
-2026-12-20,La Coruna vs Real Madrid,Adama Traore,To score at least 2 goals,1.5,81.0,0.0123,0.011,1,0.0,0
-2026-12-20,La Coruna vs Real Madrid,Adama Traore,Player's shots on target,0.5,3.4,0.2941,0.3769,1,0.0,0
-2026-12-20,La Coruna vs Real Madrid,Adama Traore,To Get a Card,0.5,3.6,0.2778,0.1991,1,1.0,1
+2026-12-20,Atalanta vs Napoli,Scott McTominay,To Get a Card,0.5,3.6,0.2778,0.0898,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Frank Anguissa,To Get a Card,0.5,4.4,0.2273,0.0335,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Billy Gilmour,To give an assist,0.5,7.0,0.1429,0.0562,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Mario Pasalic,Player's shots on target,0.5,2.35,0.4255,0.3482,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Mario Pasalic,To Score,0.5,5.3,0.1887,0.1199,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Frank Anguissa,To Score,0.5,4.4,0.2273,0.0338,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Gianluca Scamacca,To score at least 3 goals,2.5,51.0,0.0196,0.0001,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Davide Zappacosta,To Get a Card,0.5,3.6,0.2778,0.1192,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Raoul Bellanova,To Get a Card,0.5,3.8,0.2632,0.1144,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Rasmus Højlund,To Score,0.5,2.6,0.3846,0.2432,1,1.0,1
+2026-12-20,Atalanta vs Napoli,Mathías Olivera,To Get a Card,0.5,4.2,0.2381,0.1249,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Nicola Zalewski,To Score,0.5,4.5,0.2222,0.0737,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Billy Gilmour,To Score,0.5,9.5,0.1053,0.0573,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Nicola Zalewski,To give an assist,0.5,5.1,0.1961,0.2164,1,1.0,1
+2026-12-20,Atalanta vs Napoli,Thomas Kristensen,To Score,0.5,9.5,0.1053,0.0538,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Davide Zappacosta,To give an assist,0.5,6.0,0.1667,0.0779,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Eljif Elmas,To Get a Card,0.5,4.2,0.2381,0.1261,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Billy Gilmour,Player's shots on target,0.5,4.2,0.2381,0.2589,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Rasmus Højlund,To Get a Card,0.5,4.3,0.2326,0.0675,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Sead Kolasinac,Player's shots on target,0.5,4.3,0.2326,0.0356,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Charles De Ketelaere,To Score,0.5,3.7,0.2703,0.1658,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Giorgio Scalvini,Player's shots on target,0.5,3.7,0.2703,0.1185,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Nikola Krstovic,To score at least 2 goals,1.5,9.0,0.1111,0.0623,1,1.0,0
+2026-12-20,Atalanta vs Napoli,Nikola Krstovic,To score at least 3 goals,2.5,36.0,0.0278,0.0081,1,1.0,0
+2026-12-20,Atalanta vs Napoli,Lorenzo Bernasconi,To give an assist,0.5,6.5,0.1538,0.0178,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Franck Kessie,To score at least 2 goals,1.5,35.0,0.0286,0.0197,1,1.0,0
+2026-12-20,Atalanta vs Napoli,Gianluca Scamacca,Player's shots on target,0.5,1.36,0.7353,0.1836,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Billy Gilmour,To Get a Card,0.5,4.1,0.2439,0.1378,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Leonardo Spinazzola,Player's shots on target,0.5,4.2,0.2381,0.0628,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Gianluca Scamacca,To score at least 2 goals,1.5,10.5,0.0952,0.0041,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Leonardo Spinazzola,To Score,0.5,9.5,0.1053,0.0196,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Rasmus Højlund,Player's shots on target,0.5,1.36,0.7353,0.5391,1,2.0,1
+2026-12-20,Atalanta vs Napoli,Raoul Bellanova,To Score,0.5,10.0,0.1,0.0148,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Leonardo Spinazzola,To Get a Card,0.5,4.2,0.2381,0.0165,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Nikola Krstovic,Player's shots on target,2.5,5.2,0.1923,0.1289,1,1.0,0
+2026-12-20,Atalanta vs Napoli,Davide Zappacosta,To score at least 2 goals,1.5,46.0,0.0217,0.0025,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Giovanni Di Lorenzo,To score at least 2 goals,1.5,81.0,0.0123,0.0015,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Lorenzo Bernasconi,To score at least 2 goals,1.5,101.0,0.0099,0.0001,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Raoul Bellanova,To give an assist,0.5,8.0,0.125,0.1165,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Mathías Olivera,To give an assist,0.5,11.0,0.0909,0.0427,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Giorgio Scalvini,To give an assist,0.5,7.5,0.1333,0.0382,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Eljif Elmas,Player's shots on target,1.5,5.5,0.1818,0.0765,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Scott McTominay,Player's shots on target,2.5,8.5,0.1176,0.0689,1,1.0,0
+2026-12-20,Atalanta vs Napoli,Gianluca Scamacca,Player's shots on target,2.5,5.4,0.1852,0.0012,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Giovanni Di Lorenzo,Player's shots on target,0.5,3.9,0.2564,0.2127,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Nicola Zalewski,Player's shots on target,1.5,6.0,0.1667,0.0778,1,1.0,0
+2026-12-20,Atalanta vs Napoli,Mario Pasalic,Player's shots on target,1.5,7.5,0.1333,0.0692,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Frank Anguissa,Player's shots on target,1.5,6.5,0.1538,0.0035,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Thomas Kristensen,To give an assist,0.5,8.5,0.1176,0.0143,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Gianluca Scamacca,To give an assist,0.5,3.9,0.2564,0.0191,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Costantino Favasuli,Player's shots on target,1.5,6.75,0.1481,0.0513,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Noa Lang,Player's shots on target,0.5,1.85,0.5405,0.5208,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Leonardo Spinazzola,To score at least 2 goals,1.5,101.0,0.0099,0.0002,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Giovanni Di Lorenzo,To give an assist,0.5,8.5,0.1176,0.0746,1,1.0,1
+2026-12-20,Atalanta vs Napoli,Charles De Ketelaere,To score at least 2 goals,1.5,20.0,0.05,0.0146,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Lorenzo Bernasconi,Player's shots on target,0.5,3.8,0.2632,0.053,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Nikola Krstovic,Player's shots on target,0.5,1.34,0.7463,0.7101,1,1.0,1
+2026-12-20,Atalanta vs Napoli,Scott McTominay,Player's shots on target,0.5,1.57,0.6369,0.6077,1,1.0,1
+2026-12-20,Atalanta vs Napoli,Eljif Elmas,Player's shots on target,0.5,2.0,0.5,0.3648,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Leonardo Spinazzola,To give an assist,0.5,6.25,0.16,0.0259,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Billy Gilmour,To score at least 2 goals,1.5,91.0,0.011,0.0017,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Mathías Olivera,To score at least 2 goals,1.5,111.0,0.009,0.0001,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Sead Kolasinac,To score at least 2 goals,1.5,101.0,0.0099,0.0001,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Noa Lang,To score at least 3 goals,2.5,131.0,0.0076,0.0008,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Raoul Bellanova,To score at least 2 goals,1.5,101.0,0.0099,0.0001,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Charles De Ketelaere,Player's shots on target,1.5,3.9,0.2564,0.1245,1,1.0,0
+2026-12-20,Atalanta vs Napoli,Thomas Kristensen,To score at least 2 goals,1.5,121.0,0.0083,0.0015,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Matteo Politano,Player's shots on target,1.5,6.0,0.1667,0.0988,1,1.0,0
+2026-12-20,Atalanta vs Napoli,Sead Kolasinac,To give an assist,0.5,10.5,0.0952,0.0091,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Franck Kessie,Player's shots on target,0.5,2.2,0.4545,0.4006,1,1.0,1
+2026-12-20,Atalanta vs Napoli,Eljif Elmas,To Score,0.5,4.5,0.2222,0.1523,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Nikola Krstovic,To Score,0.5,2.55,0.3922,0.3316,1,1.0,1
+2026-12-20,Atalanta vs Napoli,Frank Anguissa,Player's shots on target,0.5,2.18,0.4587,0.0824,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Scott McTominay,To score at least 3 goals,2.5,81.0,0.0123,0.0045,1,1.0,0
+2026-12-20,Atalanta vs Napoli,Nikola Krstovic,To Get a Card,0.5,4.5,0.2222,0.126,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Sead Kolasinac,To Get a Card,0.5,4.1,0.2439,0.0358,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Davide Zappacosta,Player's shots on target,0.5,2.65,0.3774,0.2445,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Noa Lang,To give an assist,0.5,4.5,0.2222,0.1769,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Mario Pasalic,To Get a Card,0.5,4.0,0.25,0.0851,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Rasmus Højlund,Player's shots on target,1.5,2.55,0.3922,0.1821,1,2.0,1
+2026-12-20,Atalanta vs Napoli,Matteo Politano,To Score,0.5,4.2,0.2381,0.1165,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Costantino Favasuli,To score at least 2 goals,1.5,36.0,0.0278,0.0016,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Eljif Elmas,To give an assist,0.5,5.3,0.1887,0.0982,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Frank Anguissa,To give an assist,0.5,8.0,0.125,0.0157,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Scott McTominay,To score at least 2 goals,1.5,16.0,0.0625,0.0426,1,1.0,0
+2026-12-20,Atalanta vs Napoli,Nicola Zalewski,To score at least 2 goals,1.5,30.0,0.0333,0.0028,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Matteo Politano,Player's shots on target,0.5,2.1,0.4762,0.4103,1,1.0,1
+2026-12-20,Atalanta vs Napoli,Rasmus Højlund,Player's shots on target,2.5,5.3,0.1887,0.0438,1,2.0,0
+2026-12-20,Atalanta vs Napoli,Thomas Kristensen,Player's shots on target,0.5,3.9,0.2564,0.136,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Charles De Ketelaere,Player's shots on target,0.5,1.7,0.5882,0.4556,1,1.0,1
+2026-12-20,Atalanta vs Napoli,Scott McTominay,Player's shots on target,1.5,3.4,0.2941,0.2406,1,1.0,0
+2026-12-20,Atalanta vs Napoli,Costantino Favasuli,Player's shots on target,0.5,2.25,0.4444,0.3026,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Giorgio Scalvini,To Get a Card,0.5,3.5,0.2857,0.1479,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Franck Kessie,To Get a Card,0.5,3.9,0.2564,0.1762,1,1.0,1
+2026-12-20,Atalanta vs Napoli,Nikola Krstovic,Player's shots on target,1.5,2.5,0.4,0.3511,1,1.0,0
+2026-12-20,Atalanta vs Napoli,Gianluca Scamacca,To Score,0.5,2.7,0.3704,0.0889,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Nikola Krstovic,To give an assist,0.5,4.0,0.25,0.1186,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Raoul Bellanova,Player's shots on target,0.5,4.0,0.25,0.1462,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Davide Zappacosta,To Score,0.5,6.0,0.1667,0.0704,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Lorenzo Bernasconi,To Score,0.5,9.5,0.1053,0.0132,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Giovanni Di Lorenzo,To Score,0.5,9.0,0.1111,0.0542,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Franck Kessie,To Score,0.5,4.9,0.2041,0.1919,1,1.0,1
+2026-12-20,Atalanta vs Napoli,Mario Pasalic,To score at least 2 goals,1.5,41.0,0.0244,0.0075,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Charles De Ketelaere,To give an assist,0.5,4.2,0.2381,0.184,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Giorgio Scalvini,To Score,0.5,9.0,0.1111,0.048,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Giorgio Scalvini,To score at least 2 goals,1.5,101.0,0.0099,0.0012,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Rasmus Højlund,To give an assist,0.5,4.5,0.2222,0.0697,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Gianluca Scamacca,To Get a Card,0.5,4.0,0.25,0.0229,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Scott McTominay,To Score,0.5,3.35,0.2985,0.2774,1,1.0,1
+2026-12-20,Atalanta vs Napoli,Rasmus Højlund,To score at least 3 goals,2.5,41.0,0.0244,0.0029,1,1.0,0
+2026-12-20,Atalanta vs Napoli,Charles De Ketelaere,To Get a Card,0.5,4.8,0.2083,0.0917,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Franck Kessie,To give an assist,0.5,6.25,0.16,0.0555,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Rasmus Højlund,To score at least 2 goals,1.5,9.5,0.1053,0.0323,1,1.0,0
+2026-12-20,Atalanta vs Napoli,Costantino Favasuli,To Get a Card,0.5,4.8,0.2083,0.139,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Mario Pasalic,To give an assist,0.5,6.0,0.1667,0.1039,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Lorenzo Bernasconi,To Get a Card,0.5,4.0,0.25,0.0251,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Matteo Politano,To Get a Card,0.5,4.6,0.2174,0.1049,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Matteo Politano,To score at least 2 goals,1.5,25.0,0.04,0.0071,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Frank Anguissa,To score at least 2 goals,1.5,26.0,0.0385,0.0006,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Mathías Olivera,Player's shots on target,0.5,4.5,0.2222,0.136,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Gianluca Scamacca,Player's shots on target,1.5,2.55,0.3922,0.018,0,0.0,0
+2026-12-20,Atalanta vs Napoli,Giovanni Di Lorenzo,To Get a Card,0.5,3.6,0.2778,0.1319,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Nicola Zalewski,Player's shots on target,0.5,2.08,0.4808,0.3676,1,1.0,1
+2026-12-20,Atalanta vs Napoli,Costantino Favasuli,To Score,0.5,5.1,0.1961,0.0553,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Nicola Zalewski,To Get a Card,0.5,4.1,0.2439,0.109,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Costantino Favasuli,To give an assist,0.5,5.5,0.1818,0.123,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Noa Lang,To Score,0.5,3.9,0.2564,0.1595,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Noa Lang,To Get a Card,0.5,3.9,0.2564,0.1338,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Matteo Politano,To give an assist,0.5,5.0,0.2,0.1433,1,1.0,1
+2026-12-20,Atalanta vs Napoli,Thomas Kristensen,To Get a Card,0.5,3.8,0.2632,0.1655,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Eljif Elmas,To score at least 2 goals,1.5,30.0,0.0333,0.0122,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Noa Lang,Player's shots on target,1.5,4.7,0.2128,0.1683,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Noa Lang,To score at least 2 goals,1.5,23.0,0.0435,0.0135,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Scott McTominay,To give an assist,0.5,4.7,0.2128,0.0622,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Mathías Olivera,To Score,0.5,9.5,0.1053,0.0133,1,0.0,0
+2026-12-20,Atalanta vs Napoli,Sead Kolasinac,To Score,0.5,10.0,0.1,0.0115,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Angeliño,To Get a Card,0.5,3.9,0.2564,0.0276,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Brahim Díaz,To Score,0.5,3.0,0.3333,0.0311,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Adrià Altimira,To Get a Card,0.5,3.2,0.3125,0.1776,1,1.0,1
+2026-12-20,La Coruna vs Real Madrid,Yan Diomande,To score at least 2 goals,1.5,9.0,0.1111,0.0323,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Eduardo Camavinga,To Get a Card,0.5,4.0,0.25,0.2098,1,1.0,1
+2026-12-20,La Coruna vs Real Madrid,Ibrahima Konaté,Player's shots on target,0.5,3.7,0.2703,0.1029,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,David Mella,To give an assist,0.5,8.0,0.125,0.0693,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Federico Valverde,To give an assist,0.5,3.7,0.2703,0.1513,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Eduardo Camavinga,To Score,0.5,7.5,0.1333,0.0735,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Adama Traore,To give an assist,0.5,7.5,0.1333,0.0326,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Marc Cucurella,Player's shots on target,0.5,3.7,0.2703,0.1401,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Brahim Díaz,To Get a Card,0.5,5.2,0.1923,0.0209,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Lorenzo Amatucci,To Score,0.5,15.0,0.0667,0.0361,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Yan Diomande,To score at least 3 goals,2.5,41.0,0.0244,0.0029,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Bil Nsongo,To Get a Card,0.5,3.6,0.2778,0.1012,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Diego Villares,Player's shots on target,0.5,3.5,0.2857,0.2123,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Yan Diomande,To Get a Card,0.5,4.3,0.2326,0.1014,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Eduardo Camavinga,Player's shots on target,0.5,3.6,0.2778,0.2018,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Antonio Rüdiger,To score at least 2 goals,1.5,71.0,0.0141,0.0032,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Diego Villares,To Get a Card,0.5,3.3,0.303,0.1316,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Jude Bellingham,To Get a Card,0.5,3.8,0.2632,0.1589,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Pierre-Emerick Aubameyang,To give an assist,0.5,7.5,0.1333,0.1651,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Jude Bellingham,Player's shots on target,0.5,1.33,0.7519,0.5399,1,2.0,1
+2026-12-20,La Coruna vs Real Madrid,Ximo Navarro,To Get a Card,0.5,3.2,0.3125,0.0447,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Diego Villares,To Score,0.5,8.5,0.1176,0.093,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Adama Traore,To Score,0.5,8.5,0.1176,0.0247,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Marc Cucurella,To Score,0.5,8.0,0.125,0.0379,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Yeremay Hernández,To score at least 2 goals,1.5,35.0,0.0286,0.0019,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Lucas Noubi,To Get a Card,0.5,2.8,0.3571,0.1452,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Ibrahima Konaté,To Score,0.5,8.5,0.1176,0.0266,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Arda Guler,To give an assist,0.5,2.65,0.3774,0.2769,1,1.0,1
+2026-12-20,La Coruna vs Real Madrid,Yan Diomande,To give an assist,0.5,3.1,0.3226,0.2208,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Riki Rodriguez,To Score,0.5,10.0,0.1,0.0116,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Pierre-Emerick Aubameyang,To score at least 3 goals,2.5,101.0,0.0099,0.0102,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Ibrahima Konaté,To score at least 2 goals,1.5,76.0,0.0132,0.0004,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Diego Villares,To give an assist,0.5,10.5,0.0952,0.0325,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Lucas Noubi,Player's shots on target,0.5,5.5,0.1818,0.0802,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Adrià Altimira,Player's shots on target,0.5,5.3,0.1887,0.078,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Ximo Navarro,Player's shots on target,0.5,5.2,0.1923,0.0565,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Giacomo Quagliata,To give an assist,0.5,13.0,0.0769,0.0433,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Yeremay Hernández,Player's shots on target,1.5,5.75,0.1739,0.0198,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Kylian Mbappé,Player's shots on target,4.5,5.5,0.1818,0.0544,1,4.0,0
+2026-12-20,La Coruna vs Real Madrid,Brahim Díaz,Player's shots on target,1.5,3.9,0.2564,0.0071,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Riki Rodriguez,To give an assist,0.5,9.5,0.1053,0.0154,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Ibrahima Konaté,To give an assist,0.5,9.0,0.1111,0.0142,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Federico Valverde,Player's shots on target,1.5,9.0,0.1111,0.0737,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Vinicius Junior,Player's shots on target,3.5,9.5,0.1053,0.0002,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Luismi Cruz,To give an assist,0.5,6.5,0.1538,0.051,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Marc Casadó,To give an assist,0.5,14.0,0.0714,0.0206,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Pierre-Emerick Aubameyang,Player's shots on target,2.5,9.0,0.1111,0.1196,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Yan Diomande,Player's shots on target,2.5,6.0,0.1667,0.0202,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Diego Villares,To score at least 2 goals,1.5,101.0,0.0099,0.0045,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Vinicius Junior,Player's shots on target,2.5,4.1,0.2439,0.0026,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Brahim Díaz,To score at least 3 goals,2.5,51.0,0.0196,0.0,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Lorenzo Amatucci,Player's shots on target,0.5,5.5,0.1818,0.1734,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Giacomo Quagliata,Player's shots on target,0.5,5.3,0.1887,0.1975,1,3.0,1
+2026-12-20,La Coruna vs Real Madrid,Adama Traore,To score at least 2 goals,1.5,81.0,0.0123,0.0003,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Jude Bellingham,Player's shots on target,2.5,6.0,0.1667,0.0441,1,2.0,0
+2026-12-20,La Coruna vs Real Madrid,Arda Guler,To score at least 3 goals,2.5,81.0,0.0123,0.0013,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Lorenzo Amatucci,To give an assist,0.5,11.0,0.0909,0.0706,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Adrià Altimira,To give an assist,0.5,13.0,0.0769,0.0798,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Arda Guler,Player's shots on target,2.5,6.5,0.1538,0.0362,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Lucas Noubi,To give an assist,0.5,16.0,0.0625,0.012,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Antonio Rüdiger,To give an assist,0.5,9.5,0.1053,0.0145,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Angeliño,To give an assist,0.5,14.0,0.0714,0.0128,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Marc Casadó,Player's shots on target,0.5,6.5,0.1538,0.0395,0,1.0,1
+2026-12-20,La Coruna vs Real Madrid,Angeliño,Player's shots on target,0.5,5.5,0.1818,0.0601,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Brahim Díaz,To give an assist,0.5,3.6,0.2778,0.0557,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Jude Bellingham,To give an assist,0.5,3.2,0.3125,0.2049,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Federico Valverde,To Get a Card,0.5,5.0,0.2,0.0798,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Jude Bellingham,To score at least 3 goals,2.5,46.0,0.0217,0.0029,1,1.0,0
+2026-12-20,La Coruna vs Real Madrid,Kylian Mbappé,To score at least 3 goals,2.5,10.0,0.1,0.0444,1,2.0,0
+2026-12-20,La Coruna vs Real Madrid,Yan Diomande,Player's shots on target,1.5,2.8,0.3571,0.1118,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Bil Nsongo,To give an assist,0.5,7.5,0.1333,0.0452,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Pierre-Emerick Aubameyang,To Get a Card,0.5,5.0,0.2,0.0785,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Eduardo Camavinga,To give an assist,0.5,5.8,0.1724,0.092,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Lucas Noubi,To Score,0.5,14.0,0.0714,0.0265,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Lorenzo Amatucci,To Get a Card,0.5,3.3,0.303,0.1652,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Jude Bellingham,To Score,0.5,2.75,0.3636,0.2436,1,1.0,1
+2026-12-20,La Coruna vs Real Madrid,Arda Guler,To Get a Card,0.5,4.8,0.2083,0.0786,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Luismi Cruz,To Score,0.5,7.0,0.1429,0.0241,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Antonio Rüdiger,To Get a Card,0.5,5.0,0.2,0.1277,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Yeremay Hernández,To give an assist,0.5,6.75,0.1481,0.0424,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Marc Cucurella,To give an assist,0.5,6.5,0.1538,0.0646,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Marc Cucurella,To score at least 2 goals,1.5,81.0,0.0123,0.0007,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Antonio Rüdiger,To Score,0.5,7.5,0.1333,0.0784,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Vinicius Junior,To score at least 2 goals,1.5,5.75,0.1739,0.0037,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Kylian Mbappé,Player's shots on target,1.5,1.24,0.8065,0.599,1,4.0,1
+2026-12-20,La Coruna vs Real Madrid,Riki Rodriguez,To Get a Card,0.5,3.4,0.2941,0.0274,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Kylian Mbappé,To score at least 2 goals,1.5,3.6,0.2778,0.1835,1,2.0,1
+2026-12-20,La Coruna vs Real Madrid,Pierre-Emerick Aubameyang,To score at least 2 goals,1.5,20.0,0.05,0.0725,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Jude Bellingham,Player's shots on target,1.5,2.8,0.3571,0.1827,1,2.0,1
+2026-12-20,La Coruna vs Real Madrid,Giacomo Quagliata,To Get a Card,0.5,3.2,0.3125,0.1987,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Kylian Mbappé,Player's shots on target,3.5,3.2,0.3125,0.1463,1,4.0,1
+2026-12-20,La Coruna vs Real Madrid,Giacomo Quagliata,To Score,0.5,13.0,0.0769,0.0563,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Kylian Mbappé,To Get a Card,0.5,4.1,0.2439,0.118,1,1.0,1
+2026-12-20,La Coruna vs Real Madrid,Luismi Cruz,To score at least 2 goals,1.5,61.0,0.0164,0.0003,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Marc Casadó,To Get a Card,0.5,3.4,0.2941,0.0267,0,1.0,1
+2026-12-20,La Coruna vs Real Madrid,Adama Traore,Player's shots on target,0.5,3.4,0.2941,0.0894,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Ximo Navarro,To Score,0.5,14.0,0.0714,0.0186,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Arda Guler,To Score,0.5,3.4,0.2941,0.1871,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Kylian Mbappé,To give an assist,0.5,4.3,0.2326,0.138,1,1.0,1
+2026-12-20,La Coruna vs Real Madrid,Federico Valverde,To Score,0.5,5.2,0.1923,0.1466,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Riki Rodriguez,Player's shots on target,0.5,3.9,0.2564,0.0581,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Yeremay Hernández,To Get a Card,0.5,3.6,0.2778,0.0404,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Vinicius Junior,To Score,0.5,2.0,0.5,0.0843,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Jude Bellingham,To score at least 2 goals,1.5,10.5,0.0952,0.0324,1,1.0,0
+2026-12-20,La Coruna vs Real Madrid,Antonio Rüdiger,Player's shots on target,0.5,3.5,0.2857,0.1562,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Luismi Cruz,Player's shots on target,0.5,2.95,0.339,0.0794,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Bil Nsongo,To Score,0.5,4.5,0.2222,0.2272,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Kylian Mbappé,To Score,0.5,1.52,0.6579,0.5409,1,2.0,1
+2026-12-20,La Coruna vs Real Madrid,Kylian Mbappé,Player's shots on target,2.5,1.92,0.5208,0.3284,1,4.0,1
+2026-12-20,La Coruna vs Real Madrid,Bil Nsongo,Player's shots on target,0.5,1.83,0.5464,0.5081,1,2.0,1
+2026-12-20,La Coruna vs Real Madrid,Ibrahima Konaté,To Get a Card,0.5,4.2,0.2381,0.1815,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Yeremay Hernández,Player's shots on target,0.5,2.02,0.495,0.192,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Marc Cucurella,To Get a Card,0.5,3.8,0.2632,0.1827,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,David Mella,To Score,0.5,7.5,0.1333,0.1246,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Vinicius Junior,To Get a Card,0.5,3.3,0.303,0.0497,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Arda Guler,Player's shots on target,1.5,2.8,0.3571,0.1616,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Federico Valverde,Player's shots on target,0.5,2.55,0.3922,0.3584,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Vinicius Junior,Player's shots on target,0.5,1.17,0.8547,0.2347,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Pierre-Emerick Aubameyang,To Score,0.5,3.7,0.2703,0.3558,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Bil Nsongo,To score at least 2 goals,1.5,30.0,0.0333,0.028,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Vinicius Junior,Player's shots on target,1.5,2.12,0.4717,0.03,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Marc Casadó,To Score,0.5,17.0,0.0588,0.0147,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Bil Nsongo,Player's shots on target,1.5,4.8,0.2083,0.1591,1,2.0,1
+2026-12-20,La Coruna vs Real Madrid,Luismi Cruz,To Get a Card,0.5,3.8,0.2632,0.0383,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Yan Diomande,To Score,0.5,2.6,0.3846,0.2433,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Arda Guler,To score at least 2 goals,1.5,16.0,0.0625,0.0187,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Vinicius Junior,To score at least 3 goals,2.5,20.0,0.05,0.0001,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,David Mella,To Get a Card,0.5,4.0,0.25,0.0958,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Pierre-Emerick Aubameyang,Player's shots on target,1.5,3.5,0.2857,0.3358,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Pierre-Emerick Aubameyang,Player's shots on target,0.5,1.53,0.6536,0.6975,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Angeliño,To Score,0.5,14.0,0.0714,0.0205,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Federico Valverde,To score at least 2 goals,1.5,36.0,0.0278,0.0113,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Eduardo Camavinga,To score at least 2 goals,1.5,81.0,0.0123,0.0028,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Brahim Díaz,To score at least 2 goals,1.5,12.0,0.0833,0.0005,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,David Mella,To score at least 2 goals,1.5,71.0,0.0141,0.0081,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Yeremay Hernández,To Score,0.5,5.0,0.2,0.0602,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,David Mella,Player's shots on target,0.5,2.85,0.3509,0.4139,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Brahim Díaz,Player's shots on target,0.5,1.64,0.6098,0.1166,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Yan Diomande,Player's shots on target,0.5,1.33,0.7519,0.434,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Adrià Altimira,To Score,0.5,15.0,0.0667,0.0224,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Arda Guler,Player's shots on target,0.5,1.35,0.7407,0.5116,1,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Adama Traore,To Get a Card,0.5,3.6,0.2778,0.0382,0,0.0,0
+2026-12-20,La Coruna vs Real Madrid,Vinicius Junior,To give an assist,0.5,2.9,0.3448,0.0415,0,0.0,0
+2026-12-20,Castellon vs Granada,Alejandro Marqués,To Score,0.5,4.35,0.2299,0.0664,0,0.0,0
+2026-12-20,Castellon vs Granada,Álvaro Martín,To score at least 2 goals,1.5,14.0,0.0714,0.0002,0,0.0,0
+2026-12-20,Castellon vs Granada,Rubén Alcaraz,To Score,0.5,6.1,0.1639,0.096,1,0.0,0
+2026-12-20,Castellon vs Granada,Pablo Santiago,To score at least 2 goals,1.5,19.0,0.0526,0.0078,1,0.0,0
+2026-12-20,Castellon vs Granada,Adam Jakobsen,To Score,0.5,2.88,0.3472,0.2143,1,0.0,0
+2026-12-20,Castellon vs Granada,Sergio López,To Score,0.5,12.5,0.08,0.0225,1,0.0,0
+2026-12-20,Castellon vs Granada,Pablo Santiago,To Score,0.5,3.45,0.2899,0.1222,1,0.0,0
+2026-12-20,Castellon vs Granada,Benedikt Gimber,To Score,0.5,14.0,0.0714,0.0114,0,0.0,0
+2026-12-20,Castellon vs Granada,Adam Jakobsen,To score at least 2 goals,1.5,11.5,0.087,0.0248,1,0.0,0
+2026-12-20,Castellon vs Granada,José Arnaiz,To Score,0.5,4.75,0.2105,0.1882,1,0.0,0
+2026-12-20,Castellon vs Granada,Israel Suero,To score at least 2 goals,1.5,8.0,0.125,0.06,1,1.0,0
+2026-12-20,Castellon vs Granada,Baïla Diallo,To Score,0.5,11.0,0.0909,0.0088,1,0.0,0
+2026-12-20,Castellon vs Granada,Álvaro Martín,To Score,0.5,3.1,0.3226,0.0212,0,0.0,0
+2026-12-20,Castellon vs Granada,Jérémy Mellot,To Score,0.5,7.0,0.1429,0.0101,1,0.0,0
+2026-12-20,Castellon vs Granada,Israel Suero,To Score,0.5,2.43,0.4115,0.3258,1,1.0,1
