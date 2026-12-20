@@ -774,14 +774,14 @@ def match_combo(D, kh, ka, target, hours=72, by_team=False, shooters=None):
     return "\n".join(out)
 
 
-def long_combo(D, target, hours=48, sports=None, only_stats=False, value_only=False, exclude=()):
+def long_combo(D, target, hours=48, sports=None, only_stats=False, value_only=False, exclude=(), veto=()):
     """Combinada de cuota alta (p. ej. 80) con cuotas REALES de Unibet (Kambi): de cada partido de las próximas 48 h, la
     línea de córners o tarjetas totales con más ventaja (prob. del modelo × cuota − 1 ≥ 0); se añaden, de más a menos
     ventaja, hasta que el producto de cuotas llega a `target`. Entre partidos distintos la casa paga el producto exacto."""
     import kambi
     from concurrent.futures import ThreadPoolExecutor
     matches = []
-    for code, evs in (upcoming(DAY_LEAGUES, hours) if sports is None or "futbol" in sports else {}).items():
+    for code, evs in (upcoming(DAY_LEAGUES, hours) if (sports is None or "futbol" in sports) and "futbol" not in veto else {}).items():
         for t, home, away, _ in evs:
             kh, ka = tkey("futbol", home, D), tkey("futbol", away, D)
             if kh and ka: matches.append((t, home, away, kh, ka, code))
@@ -810,7 +810,7 @@ def long_combo(D, target, hours=48, sports=None, only_stats=False, value_only=Fa
             loc = t.tz_convert(TZ); m = f"{A.esc(home)} – {A.esc(away)} · {DIAS[loc.dayofweek]} {loc:%H:%M}"
             meta[m] = (code, str(t), home, away)
             cands.append((m, t, *best))
-    if not only_stats and (sports is None or "futbol" in sports):  # 1X2 de Unibet frente al precio justo de Pinnacle
+    if not only_stats and (sports is None or "futbol" in sports) and "futbol" not in veto:  # 1X2 de Unibet frente al precio justo de Pinnacle
         try:
             import valor_pinnacle
             for v in valor_pinnacle.candidates(min_edge=-0.02, max_odds=4.0):
@@ -822,7 +822,7 @@ def long_combo(D, target, hours=48, sports=None, only_stats=False, value_only=Fa
                 cands.append((m, tt, v["edge"], v["p"], v["odds"], txt)); priced += 1
         except Exception as ex: print("combinada: 1X2 Pinnacle", repr(ex)[:120])
     for l in ([] if only_stats else other_legs(hours, sports)):  # ganador en NBA/NHL/esports/FC 27 con la cuota guardada por el bot
-        if not l["odds"]: continue
+        if not l["odds"] or leg_sport(l) in veto: continue
         import multideporte
         pm = multideporte.pinnacle_fair(l) or min(0.99, 1 / l["odds"] / 1.05)  # Pinnacle sin margen; si no, la casa − ~5 %
         q = W_LONG * l["p"] + (1 - W_LONG) * pm
@@ -987,6 +987,27 @@ def analyze_slip(slip, D=None):
 
 
 SWEEP_TARGET, SWEEP_MIN_ODDS, SWEEP_MIN_EV = 16.0, 5.0, 0.05  # solo piernas con ventaja: cuota ≥ 5 (no se rellena con malas)
+SWEEP_VETO_N = 20  # piernas con CLV necesarias antes de vetar un deporte en el Barrido
+
+
+def leg_sport(l):
+    """Clave de deporte de una pierna: nba, nhl, cs2… (src «espn:nba»); sin src es fútbol."""
+    return (l.get("src") or "futbol").split(":")[-1]
+
+
+def sweep_veto(bets=None, min_n=SWEEP_VETO_N):
+    """Deportes que el Barrido deja de usar: sus piernas van claramente contra el mercado (CLV medio + 2 errores
+    estándar < 0 con ≥ min_n piernas medidas). El CLV compara la cuota cogida con la de cierre: es una prueba fuera
+    de muestra de si hay ventaja, mucho más rápida que esperar a los resultados."""
+    import statistics as st
+    if bets is None:
+        import simulaciones; bets = simulaciones.load().values()
+    g = {}
+    for b in bets:
+        if not str(b.get("titulo", "")).startswith("Barrido"): continue
+        for l in b.get("legs", []):
+            if isinstance(l.get("clv"), (int, float)): g.setdefault(leg_sport(l), []).append(l["clv"])
+    return {s for s, v in g.items() if len(v) >= min_n and st.mean(v) + 2 * st.pstdev(v) / len(v) ** 0.5 < 0}
 
 
 def fc_table(days=None):
@@ -1049,7 +1070,9 @@ def sweep():
         import simulaciones
         used = {(norm(l["home"])[:6], norm(l["away"])[:6]) for b in simulaciones.load().values()
                 if b["estado"] == "pendiente" and b["titulo"].startswith("Barrido") for l in b["legs"]}
-        text = long_combo(db(), SWEEP_TARGET, value_only=True, exclude=used)
+        veto = sweep_veto(simulaciones.load().values())
+        if veto: print("Barrido: sin", ", ".join(sorted(veto)), "(CLV negativo)")
+        text = long_combo(db(), SWEEP_TARGET, value_only=True, exclude=used, veto=veto)
         u = _CTX.get("ultima")
         if not u or u is keep or not u.get("odds") or u["odds"] < SWEEP_MIN_ODDS: return None
         if any(l.get("p") is None or l["p"] * (l.get("odds") or 0) - 1 < LONG_EDGE for l in u["legs"]): return None

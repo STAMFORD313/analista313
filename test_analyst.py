@@ -1732,3 +1732,12 @@ import fc_combo as _FCT
 _tl = pd.DataFrame({"seen": ["2026-10-01T00:00:00+00:00", "2026-12-18T00:00:00+00:00", "2026-12-19T00:00:00+00:00", None], "id": [1, 2, 3, 4]})
 assert _FCT.trim_log(_tl).id.tolist() == [2, 3, 4] and _FCT.trim_log(pd.DataFrame()).empty
 print("ok registro FC recortado a 30 días")
+
+# Barrido: deja fuera los deportes cuyas piernas van claramente contra el cierre (CLV + 2 EE < 0, ≥ 20 piernas)
+import chat as _CV
+_bv = [{"titulo": "Barrido · x", "legs": [{"src": "espn:nba", "clv": -0.05 + 0.01 * (i % 3)} for i in range(21)]
+        + [{"src": "espn:nhl", "clv": -0.05}] * 5 + [{"clv": 0.02 + 0.01 * (i % 2)} for i in range(25)]},
+       {"titulo": "Mi combinada", "legs": [{"src": "esports:cs2", "clv": -0.2}] * 30}]
+assert _CV.sweep_veto(_bv) == {"nba"}  # NHL: pocas piernas; fútbol: CLV positivo; CS2: no es Barrido
+assert _CV.leg_sport({"src": "esports:cs2"}) == "cs2" and _CV.leg_sport({}) == "futbol"
+print("ok Barrido sin deportes con CLV negativo")
