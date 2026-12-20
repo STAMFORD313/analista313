@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 20/12/2026 20:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 20/12/2026 20:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Atalanta vs Napoli — 20/12 · 20:45
 
