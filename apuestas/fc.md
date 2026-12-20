@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 20/12/2026 11:06 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 20/12/2026 11:36 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Maslja vs Dov1n — 20/12 · 11:12
+## SPACE vs v1nn — 20/12 · 11:42
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Maslja** @ **2.45** (Unibet) · prob 52% vs casas 36% · ventaja +27%
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana v1nn** @ **1.71** (Unibet) · prob 63% vs casas 52% · ventaja +8%
 
-- ✅ Valor: ventaja +27% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 110.452 partidos)  
-Goles esperados: Maslja 3.64 · Dov1n 3.02  
-Ganador: Maslja 52% · empate 17% · Dov1n 31%  
-Total: más de 6.5 goles 50% · menos 50%  
-Hándicap Maslja: −1.5 36% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 110.472 partidos)  
+Goles esperados: SPACE 2.58 · v1nn 3.79  
+Ganador: SPACE 21% · empate 16% · v1nn 63%  
+Total: más de 6.5 goles 45% · menos 55%  
+Hándicap v1nn: −1.5 45% · −2.5 30%  
 🔎 **Claves**  
-• Forma: Maslja ➖❌✅❌❌ | Dov1n ✅❌❌✅❌  
-• Partidos: Maslja 1492 | Dov1n 1581  
-• Liga: World Cup A  
-• Unibet: 1 2.45 · X 4.60 · 2 1.92 (sin margen 36%/19%/45%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.45 (+27%) · Paf España 2.45 (+27%)  
-
-## cl1vlind vs SPACE — 20/12 · 11:30
-
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana cl1vlind** @ **2.60** (Unibet) · prob 47% vs casas 33% · ventaja +22%
-
-- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 110.452 partidos)  
-Goles esperados: cl1vlind 3.13 · SPACE 2.82  
-Ganador: cl1vlind 47% · empate 19% · SPACE 34%  
-Total: más de 5.5 goles 55% · menos 45%  
-Hándicap cl1vlind: −1.5 31% · −2.5 18%  
-🔎 **Claves**  
-• Forma: cl1vlind ✅❌✅✅✅ | SPACE ✅❌❌✅✅  
-• Partidos: cl1vlind 1423 | SPACE 623  
+• Forma: SPACE ❌❌✅✅❌ | v1nn ✅❌✅✅➖  
+• Partidos: SPACE 624 | v1nn 1419  
 • Liga: Bundesliga  
-• Unibet: 1 2.60 · X 2.80 · 2 2.40 (sin margen 33%/31%/36%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.60 (+22%) · Paf España 2.60 (+22%)  
+• Unibet: 1 2.65 · X 5.75 · 2 1.71 (sin margen 33%/15%/51%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.71 (+8%) · Paf España 1.71 (+8%)  
 
-## Paka vs Dov1n — 20/12 · 11:36
+## LaikingDast vs mko1919 — 20/12 · 11:51
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Paka** @ **2.10** (Unibet) · prob 53% vs casas 41% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana LaikingDast** @ **2.02** (Unibet) · prob 58% vs casas 43% · ventaja +17%
 
-- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 110.452 partidos)  
-Goles esperados: Paka 3.54 · Dov1n 2.86  
-Ganador: Paka 53% · empate 17% · Dov1n 30%  
-Total: más de 6.5 goles 46% · menos 54%  
-Hándicap Paka: −1.5 37% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 110.472 partidos)  
+Goles esperados: LaikingDast 2.87 · mko1919 2.08  
+Ganador: LaikingDast 58% · empate 19% · mko1919 23%  
+Total: más de 4.5 goles 55% · menos 45%  
+Hándicap LaikingDast: −1.5 37% · −2.5 21%  
 🔎 **Claves**  
-• Forma: Paka ➖➖➖❌✅ | Dov1n ✅❌❌✅❌  
-• Partidos: Paka 1556 | Dov1n 1581  
-• Liga: World Cup A  
-• Unibet: 1 2.10 · X 4.20 · 2 2.30 (sin margen 41%/21%/38%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.10 (+11%) · Paf España 2.10 (+11%)  
+• Forma: LaikingDast ❌❌✅✅➖ | mko1919 ✅✅❌❌❌  
+• Partidos: LaikingDast 786 | mko1919 1808  
+• Liga: World Cup B  
+• Unibet: 1 2.02 · X 2.43 · 2 4.10 (sin margen 43%/36%/21%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.02 (+17%) · Paf España 2.02 (+17%)  
+
+## A1ose vs v1nn — 20/12 · 12:06
+
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana v1nn** @ **1.86** (Unibet) · prob 59% vs casas 47% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 110.472 partidos)  
+Goles esperados: A1ose 2.98 · v1nn 4.00  
+Ganador: A1ose 25% · empate 16% · v1nn 59%  
+Total: más de 6.5 goles 55% · menos 45%  
+Hándicap v1nn: −1.5 42% · −2.5 28%  
+🔎 **Claves**  
+• Forma: A1ose ✅❌❌❌✅ | v1nn ✅❌✅✅➖  
+• Partidos: A1ose 1765 | v1nn 1419  
+• Liga: Bundesliga  
+• Unibet: 1 2.70 · X 4.20 · 2 1.86 (sin margen 32%/21%/47%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.86 (+10%) · Paf España 1.86 (+10%)  
 
