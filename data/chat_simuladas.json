@@ -6606,7 +6606,10 @@
     "away": "Portland Trail Blazers",
     "txt": "Gana Charlotte Hornets",
     "odds": 2.5,
-    "p": 0.41589999999999994
+    "p": 0.41589999999999994,
+    "ok": false,
+    "por": "ganó Portland Trail Blazers 119-108",
+    "clv": -0.032
    },
    {
     "src": "espn:nba",
@@ -6623,9 +6626,9 @@
   "odds": 14.44,
   "p": 0.08695789169859998,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261219191457050807",
