@@ -253897,3 +253897,4 @@ match_id,start_time,duration,league,series_id,series_type,radiant_id,radiant,dir
 9155469185,2026-12-19T19:41:47+00:00,2722,1win Streamers League #4,1180545.0,1.0,10088088.0,stariy_bog Team,10185617.0,Gorgc Team,38.0,32.0,True
 9155562261,2026-12-19T20:24:56+00:00,2781,EPL Masters 2026 ,1180556.0,1.0,9928636.0,Team Lynx,10282069.0,CyberHero,41.0,31.0,True
 9156054049,2026-12-20T03:04:13+00:00,2446,IESF World Esports Championship 2026,1180628.0,1.0,9409280.0,Indonesia,10370507.0,Belarus,25.0,18.0,True
+9156164432,2026-12-20T04:20:02+00:00,2828,IESF World Esports Championship 2026,1180628.0,1.0,10370507.0,Belarus,9409280.0,Indonesia,22.0,32.0,False
