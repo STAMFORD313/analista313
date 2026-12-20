@@ -1051,9 +1051,6 @@
   "cbb|2026-12-23|Sacramento State Hornets|Pacific Tigers",
   "cbb|2026-12-23|Seattle U Redhawks|UC Davis Aggies",
   "cbb|2026-12-23|Hawai'i Rainbow Warriors|Alabama State Hornets",
-  "fc|2428779",
-  "fc|2429276",
-  "fc|2429319",
   "fc|2429272",
   "fc|2429578",
   "fc|2429577",
@@ -2053,7 +2050,10 @@
   "fc|2441176",
   "fc|2441181",
   "fc|2440477",
-  "fc|2441419"
+  "fc|2441419",
+  "fc|2440959",
+  "fc|2440478",
+  "fc|2441184"
  ],
  "signals": [
   {
@@ -6734,7 +6734,11 @@
    "version": "f4adae8",
    "bajas": "Pittsburgh Steelers: 3 fuera, 22 duda (Mason McCormick, Travis Homer, Donte Kent); Baltimore Ravens: 2 fuera, 23 duda (Tyler Loop, Lamar Jackson)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "13-13",
+   "close_p": 0.5069,
+   "logged": true
   },
   {
    "market": "sph",
@@ -6755,7 +6759,11 @@
    "version": "f4adae8",
    "bajas": "Pittsburgh Steelers: 3 fuera, 22 duda (Mason McCormick, Travis Homer, Donte Kent); Baltimore Ravens: 2 fuera, 23 duda (Tyler Loop, Lamar Jackson)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "13-13",
+   "close_p": 0.5116,
+   "logged": true
   },
   {
    "market": "home",
@@ -6775,7 +6783,9 @@
    "version": "f4adae8",
    "bajas": "Pittsburgh Steelers: 3 fuera, 22 duda (Mason McCormick, Travis Homer, Donte Kent); Baltimore Ravens: 2 fuera, 23 duda (Tyler Loop, Lamar Jackson)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": "nula",
+   "score": "13-13"
   },
   {
    "market": "over",
@@ -37159,7 +37169,11 @@
    "version": "1b8defd",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "4-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -37175,27 +37189,17 @@
    "start": "2026-12-20T21:43:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 111.045 partidos)",
-    "Goles esperados: tizzy 4.87 · v1zzy 1.36",
-    "Ganador: tizzy 93% · empate 5% · v1zzy 2%",
-    "Total: más de 6.5 goles 43% · menos 57%",
-    "Hándicap tizzy: −1.5 79% · −2.5 65%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: tizzy ✅✅✅➖✅ | v1zzy ❌✅❌✅✅",
-    "• Partidos: tizzy 966 | v1zzy 225",
-    "• Liga: World Cup A",
-    "• Unibet: 1 1.19 · X 5.60 · 2 8.00 (sin margen 73%/16%/11%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.19 (+10%) · Paf España 1.19 (+10%)"
-   ],
    "context": "EA FC Esoccer Battle tizzy vs v1zzy (World Cup A): goles esperados 4.87-1.36, 1X2 93%/5%/2%. Sin cuotas de casa.",
    "captured": "2026-12-20T21:12",
    "version": "1b8defd",
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "3-1",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -37216,7 +37220,11 @@
    "version": "1b8defd",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "1-5",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -37237,7 +37245,11 @@
    "version": "676c908",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-6",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -37253,27 +37265,17 @@
    "start": "2026-12-20T21:46:00+00:00",
    "league": "🎮⚽ FC 27 · Portugal Primera",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 111.051 partidos)",
-    "Goles esperados: curuza 3.13 · kirman 3.59",
-    "Ganador: curuza 34% · empate 17% · kirman 48%",
-    "Total: más de 6.5 goles 51% · menos 49%",
-    "Hándicap kirman: −1.5 34% · −2.5 21%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: curuza ✅✅➖❌✅ | kirman ✅➖✅✅❌",
-    "• Partidos: curuza 1374 | kirman 1219",
-    "• Liga: Portugal Primera",
-    "• Unibet: 1 3.10 · X 5.10 · 2 1.62 (sin margen 28%/17%/54%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 3.10 (+6%) · Paf España 3.10 (+6%)"
-   ],
    "context": "EA FC Esoccer Battle curuza vs kirman (Portugal Primera): goles esperados 3.13-3.59, 1X2 34%/17%/48%. Sin cuotas de casa.",
    "captured": "2026-12-20T21:18",
    "version": "676c908",
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "2-3",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -37289,20 +37291,6 @@
    "start": "2026-12-20T22:04:00+00:00",
    "league": "🎮⚽ FC 27 · LaLiga",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 111.070 partidos)",
-    "Goles esperados: Tesla 4.04 · w1nkos 3.09",
-    "Ganador: Tesla 61% · empate 15% · w1nkos 24%",
-    "Total: más de 7.5 goles 42% · menos 58%",
-    "Hándicap Tesla: −1.5 41% · −2.5 28%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Tesla ✅➖✅❌❌ | w1nkos ❌❌✅❌❌",
-    "• Partidos: Tesla 1677 | w1nkos 1851",
-    "• Liga: LaLiga",
-    "• Unibet: 1 1.81 · X 3.75 · 2 3.00 (sin margen 48%/23%/29%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.81 (+10%) · Paf España 1.81 (+10%)"
-   ],
    "context": "EA FC Esoccer Battle Tesla vs w1nkos (LaLiga): goles esperados 4.04-3.09, 1X2 61%/15%/24%. Sin cuotas de casa.",
    "captured": "2026-12-20T21:42",
    "version": "d442769",
@@ -37325,20 +37313,6 @@
    "start": "2026-12-20T22:00:00+00:00",
    "league": "🎮⚽ FC 27 · Argentina Super League 2x6",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 111.070 partidos)",
-    "Goles esperados: Kosta 4.55 · Stenido 5.62",
-    "Ganador: Kosta 26% · empate 13% · Stenido 61%",
-    "Total: más de 10.5 goles 44% · menos 56%",
-    "Hándicap Stenido: −1.5 44% · −2.5 32%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Kosta ❌✅❌❌❌ | Stenido ✅➖➖❌❌",
-    "• Partidos: Kosta 528 | Stenido 323",
-    "• Liga: Argentina Super League 2x6",
-    "• Unibet: 1 3.60 · X 8.50 · 2 1.33 (sin margen 24%/10%/66%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 8.50 (+9%) · Paf España 8.50 (+9%)"
-   ],
    "context": "EA FC Esoccer Battle Kosta vs Stenido (Argentina Super League 2x6): goles esperados 4.55-5.62, 1X2 26%/13%/61%. Sin cuotas de casa.",
    "captured": "2026-12-20T21:42",
    "version": "d442769",
@@ -37361,20 +37335,6 @@
    "start": "2026-12-20T22:07:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 111.070 partidos)",
-    "Goles esperados: v1zzy 2.11 · Simaponika 3.05",
-    "Ganador: v1zzy 20% · empate 18% · Simaponika 62%",
-    "Total: más de 5.5 goles 41% · menos 59%",
-    "Hándicap Simaponika: −1.5 39% · −2.5 24%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: v1zzy ❌✅✅➖❌ | Simaponika ❌❌❌➖✅",
-    "• Partidos: v1zzy 227 | Simaponika 1880",
-    "• Liga: World Cup A",
-    "• Unibet: 1 2.75 · X 5.30 · 2 1.71 (sin margen 32%/17%/51%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.71 (+6%) · Paf España 1.71 (+6%)"
-   ],
    "context": "EA FC Esoccer Battle v1zzy vs Simaponika (World Cup A): goles esperados 2.11-3.05, 1X2 20%/18%/62%. Sin cuotas de casa.",
    "captured": "2026-12-20T21:42",
    "version": "d442769",
@@ -37382,6 +37342,41 @@
    "considered": true,
    "placed": false,
    "anunciada": true
+  },
+  {
+   "market": "A",
+   "pick": "KravaRK",
+   "odds": 3.6,
+   "book": "Unibet",
+   "implied": 0.243,
+   "edge": 0.101,
+   "sin_stake": true,
+   "p": 0.306,
+   "key": "fc|2440959",
+   "match": "hrk vs KravaRK",
+   "start": "2026-12-20T22:22:00+00:00",
+   "league": "🎮⚽ FC 27 · Portugal Primera",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 111.094 partidos)",
+    "Goles esperados: hrk 3.06 · KravaRK 2.63",
+    "Ganador: hrk 51% · empate 19% · KravaRK 31%",
+    "Total: más de 5.5 goles 50% · menos 50%",
+    "Hándicap hrk: −1.5 32% · −2.5 19%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: hrk ➖✅❌✅✅ | KravaRK ✅❌✅✅✅",
+    "• Partidos: hrk 1377 | KravaRK 845",
+    "• Liga: Portugal Primera",
+    "• Unibet: 1 1.63 · X 4.00 · 2 3.60 (sin margen 54%/22%/24%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 3.60 (+10%) · Paf España 3.60 (+10%)"
+   ],
+   "context": "EA FC Esoccer Battle hrk vs KravaRK (Portugal Primera): goles esperados 3.06-2.63, 1X2 51%/19%/31%. Sin cuotas de casa.",
+   "captured": "2026-12-20T22:12",
+   "version": "31e1042",
+   "bajas": "",
+   "considered": true,
+   "placed": false
   }
  ],
  "bank": {
@@ -38125,42 +38120,6 @@
      "line": 4.5,
      "text": "Menos de 4.5 córners de Notts County"
     }
-   ]
-  },
-  "nfl|2026-12-20|Pittsburgh Steelers|Baltimore Ravens": {
-   "match": "Pittsburgh Steelers vs Baltimore Ravens",
-   "start": "2026-12-20T18:00Z",
-   "combos": [
-    {
-     "kind": "nfl",
-     "p": 0.2254,
-     "odds": 4.22,
-     "edge": -0.05,
-     "legs": [
-      {
-       "var": "win_away",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.445,
-       "odds": 2.16,
-       "text": "Gana Baltimore Ravens"
-      },
-      {
-       "var": "total_t",
-       "sign": -1,
-       "line": 39.5,
-       "p": 0.49,
-       "odds": 1.952,
-       "text": "Menos de 39.5 puntos"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana Baltimore Ravens + Menos de 39.5 puntos → prob. 23%, cuota justa 4.44",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.22 (producto de piernas) · prob. 23% · ventaja -5%"
    ]
   },
   "nfl|2026-12-20|Arizona Cardinals|New York Jets": {
