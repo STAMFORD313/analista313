@@ -1,188 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 20/12/2026 17:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Genoa vs Udinese — 20/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Gana Udinese** @ **3.50** (Bet365) · prob 28% vs casas 28% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.29 - 1.17)  
-1 46% · X 28% · 2 26%  
-1X 74% · X2 54% · 12 72%  
-+1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 51%  
-Marcadores: 1-1 14% · 1-0 10% · 0-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Genoa ❌✅❌➖❌ | Udinese ❌➖✅❌❌  
-• H2H: 36 desde 2007: 13V-12E-11D · 2.7 goles/partido · +2.5 en 42%  
-• Bajas: Genoa: 3 fuera, 1 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Udinese: 8 fuera, 1 duda (Hassane Kamara, Keinan Davis, Jakub Piotrowski)  
-• Favorito de las casas: Genoa @ 2.30  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.0: total +9.5 45% · Genoa +5.5 42% · Udinese +4.5 37%  
-Tarjetas 1.6 - 2.2: total +3.5 51% · Genoa +1.5 46% · Udinese +2.5 38%  
-Faltas 10.3 - 12.3: total +22.5 49% · Genoa +11.5 34% · Udinese +11.5 56%  
-Tiros a puerta 4.3 - 3.5: total +9.5 27% · Genoa +5.5 27% · Udinese +4.5 29%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese → prob. 28%, cuota justa 3.57 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese + Menos de 2.5 tarjetas de Udinese + Menos de 2.5 goles → prob. 11%, cuota justa 9.10  
-🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Genoa + Menos de 2.5 goles): cuota Unibet aprox. 2.02 (producto de piernas) · prob. 45% · ventaja -8%  
-
-## Genoa vs Udinese — 20/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners** @ **1.17** (Unibet) · prob 79% vs casas 78% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.29 - 1.17)  
-1 46% · X 28% · 2 26%  
-1X 74% · X2 54% · 12 72%  
-+1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 51%  
-Marcadores: 1-1 14% · 1-0 10% · 0-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Genoa ❌✅❌➖❌ | Udinese ❌➖✅❌❌  
-• H2H: 36 desde 2007: 13V-12E-11D · 2.7 goles/partido · +2.5 en 42%  
-• Bajas: Genoa: 3 fuera, 1 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Udinese: 8 fuera, 1 duda (Hassane Kamara, Keinan Davis, Jakub Piotrowski)  
-• Favorito de las casas: Genoa @ 2.30  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.0: total +9.5 45% · Genoa +5.5 42% · Udinese +4.5 37%  
-Tarjetas 1.6 - 2.2: total +3.5 51% · Genoa +1.5 46% · Udinese +2.5 38%  
-Faltas 10.3 - 12.3: total +22.5 49% · Genoa +11.5 34% · Udinese +11.5 56%  
-Tiros a puerta 4.3 - 3.5: total +9.5 27% · Genoa +5.5 27% · Udinese +4.5 29%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese → prob. 28%, cuota justa 3.57 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese + Menos de 2.5 tarjetas de Udinese + Menos de 2.5 goles → prob. 11%, cuota justa 9.10  
-🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Genoa + Menos de 2.5 goles): cuota Unibet aprox. 2.02 (producto de piernas) · prob. 45% · ventaja -8%  
-
-## Genoa vs Udinese — 20/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 12.5 córners** @ **1.16** (Unibet) · prob 82% vs casas 80% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.29 - 1.17)  
-1 46% · X 28% · 2 26%  
-1X 74% · X2 54% · 12 72%  
-+1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 51%  
-Marcadores: 1-1 14% · 1-0 10% · 0-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Genoa ❌✅❌➖❌ | Udinese ❌➖✅❌❌  
-• H2H: 36 desde 2007: 13V-12E-11D · 2.7 goles/partido · +2.5 en 42%  
-• Bajas: Genoa: 3 fuera, 1 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Udinese: 8 fuera, 1 duda (Hassane Kamara, Keinan Davis, Jakub Piotrowski)  
-• Favorito de las casas: Genoa @ 2.30  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.0: total +9.5 45% · Genoa +5.5 42% · Udinese +4.5 37%  
-Tarjetas 1.6 - 2.2: total +3.5 51% · Genoa +1.5 46% · Udinese +2.5 38%  
-Faltas 10.3 - 12.3: total +22.5 49% · Genoa +11.5 34% · Udinese +11.5 56%  
-Tiros a puerta 4.3 - 3.5: total +9.5 27% · Genoa +5.5 27% · Udinese +4.5 29%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese → prob. 28%, cuota justa 3.57 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese + Menos de 2.5 tarjetas de Udinese + Menos de 2.5 goles → prob. 11%, cuota justa 9.10  
-🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Genoa + Menos de 2.5 goles): cuota Unibet aprox. 2.02 (producto de piernas) · prob. 45% · ventaja -8%  
-
-## Genoa vs Udinese — 20/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Más de 1.5 córners de Udinese** @ **1.07** (Unibet) · prob 86% vs casas 85% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.29 - 1.17)  
-1 46% · X 28% · 2 26%  
-1X 74% · X2 54% · 12 72%  
-+1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 51%  
-Marcadores: 1-1 14% · 1-0 10% · 0-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Genoa ❌✅❌➖❌ | Udinese ❌➖✅❌❌  
-• H2H: 36 desde 2007: 13V-12E-11D · 2.7 goles/partido · +2.5 en 42%  
-• Bajas: Genoa: 3 fuera, 1 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Udinese: 8 fuera, 1 duda (Hassane Kamara, Keinan Davis, Jakub Piotrowski)  
-• Favorito de las casas: Genoa @ 2.30  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.0: total +9.5 45% · Genoa +5.5 42% · Udinese +4.5 37%  
-Tarjetas 1.6 - 2.2: total +3.5 51% · Genoa +1.5 46% · Udinese +2.5 38%  
-Faltas 10.3 - 12.3: total +22.5 49% · Genoa +11.5 34% · Udinese +11.5 56%  
-Tiros a puerta 4.3 - 3.5: total +9.5 27% · Genoa +5.5 27% · Udinese +4.5 29%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese → prob. 28%, cuota justa 3.57 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese + Menos de 2.5 tarjetas de Udinese + Menos de 2.5 goles → prob. 11%, cuota justa 9.10  
-🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Genoa + Menos de 2.5 goles): cuota Unibet aprox. 2.02 (producto de piernas) · prob. 45% · ventaja -8%  
-
-## Genoa vs Udinese — 20/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 4.5 córners de Udinese** @ **1.58** (Unibet) · prob 60% vs casas 58% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.29 - 1.17)  
-1 46% · X 28% · 2 26%  
-1X 74% · X2 54% · 12 72%  
-+1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 51%  
-Marcadores: 1-1 14% · 1-0 10% · 0-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Genoa ❌✅❌➖❌ | Udinese ❌➖✅❌❌  
-• H2H: 36 desde 2007: 13V-12E-11D · 2.7 goles/partido · +2.5 en 42%  
-• Bajas: Genoa: 3 fuera, 1 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Udinese: 8 fuera, 1 duda (Hassane Kamara, Keinan Davis, Jakub Piotrowski)  
-• Favorito de las casas: Genoa @ 2.30  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.0: total +9.5 45% · Genoa +5.5 42% · Udinese +4.5 37%  
-Tarjetas 1.6 - 2.2: total +3.5 51% · Genoa +1.5 46% · Udinese +2.5 38%  
-Faltas 10.3 - 12.3: total +22.5 49% · Genoa +11.5 34% · Udinese +11.5 56%  
-Tiros a puerta 4.3 - 3.5: total +9.5 27% · Genoa +5.5 27% · Udinese +4.5 29%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese → prob. 28%, cuota justa 3.57 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese + Menos de 2.5 tarjetas de Udinese + Menos de 2.5 goles → prob. 11%, cuota justa 9.10  
-🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Genoa + Menos de 2.5 goles): cuota Unibet aprox. 2.02 (producto de piernas) · prob. 45% · ventaja -8%  
-
-## Genoa vs Udinese — 20/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Más de 4.5 córners de Genoa** @ **1.71** (Unibet) · prob 55% vs casas 54% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.29 - 1.17)  
-1 46% · X 28% · 2 26%  
-1X 74% · X2 54% · 12 72%  
-+1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 51%  
-Marcadores: 1-1 14% · 1-0 10% · 0-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Genoa ❌✅❌➖❌ | Udinese ❌➖✅❌❌  
-• H2H: 36 desde 2007: 13V-12E-11D · 2.7 goles/partido · +2.5 en 42%  
-• Bajas: Genoa: 3 fuera, 1 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Udinese: 8 fuera, 1 duda (Hassane Kamara, Keinan Davis, Jakub Piotrowski)  
-• Favorito de las casas: Genoa @ 2.30  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.0: total +9.5 45% · Genoa +5.5 42% · Udinese +4.5 37%  
-Tarjetas 1.6 - 2.2: total +3.5 51% · Genoa +1.5 46% · Udinese +2.5 38%  
-Faltas 10.3 - 12.3: total +22.5 49% · Genoa +11.5 34% · Udinese +11.5 56%  
-Tiros a puerta 4.3 - 3.5: total +9.5 27% · Genoa +5.5 27% · Udinese +4.5 29%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese → prob. 28%, cuota justa 3.57 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese + Menos de 2.5 tarjetas de Udinese + Menos de 2.5 goles → prob. 11%, cuota justa 9.10  
-🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Genoa + Menos de 2.5 goles): cuota Unibet aprox. 2.02 (producto de piernas) · prob. 45% · ventaja -8%  
-
-## Genoa vs Udinese — 20/12 · 18:00
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 8.5 córners de Genoa** @ **1.09** (Unibet) · prob 86% vs casas 85% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.29 - 1.17)  
-1 46% · X 28% · 2 26%  
-1X 74% · X2 54% · 12 72%  
-+1.5 71% · +2.5 44% · +3.5 23% · Ambos marcan 51%  
-Marcadores: 1-1 14% · 1-0 10% · 0-1 9% · 0-0 9%  
-🔎 **Claves**  
-• Forma: Genoa ❌✅❌➖❌ | Udinese ❌➖✅❌❌  
-• H2H: 36 desde 2007: 13V-12E-11D · 2.7 goles/partido · +2.5 en 42%  
-• Bajas: Genoa: 3 fuera, 1 duda (Vitinha, Lorenzo Colombo, Joi Xheto Nuredini); Udinese: 8 fuera, 1 duda (Hassane Kamara, Keinan Davis, Jakub Piotrowski)  
-• Favorito de las casas: Genoa @ 2.30  
-📐 **Estadísticas esperadas**  
-Córners 5.2 - 4.0: total +9.5 45% · Genoa +5.5 42% · Udinese +4.5 37%  
-Tarjetas 1.6 - 2.2: total +3.5 51% · Genoa +1.5 46% · Udinese +2.5 38%  
-Faltas 10.3 - 12.3: total +22.5 49% · Genoa +11.5 34% · Udinese +11.5 56%  
-Tiros a puerta 4.3 - 3.5: total +9.5 27% · Genoa +5.5 27% · Udinese +4.5 29%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese → prob. 28%, cuota justa 3.57 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese + Menos de 2.5 tarjetas de Udinese + Menos de 2.5 goles → prob. 11%, cuota justa 9.10  
-🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Genoa + Menos de 2.5 goles): cuota Unibet aprox. 2.02 (producto de piernas) · prob. 45% · ventaja -8%  
+Actualizado 20/12/2026 18:06 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## St. Gilloise vs Club Brugge — 20/12 · 18:30
 
@@ -2252,6 +2070,156 @@ Tiros a puerta 3.9 - 3.3: total +8.5 30% · Santa Clara +4.5 35% · Guimaraes +3
 
 - ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.61 - 0.71)  
+1 60% · X 25% · 2 15%  
+1X 85% · X2 40% · 12 75%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 41%  
+Marcadores: 1-0 15% · 2-0 13% · 1-1 12% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Trabzonspor ✅✅✅✅❌ | Kocaelispor ✅➖✅➖✅  
+• H2H: 4 desde 2008: 4V-0E-0D · 2.8 goles/partido · +2.5 en 75%  
+• Bajas: Trabzonspor: 3 fuera, 4 duda (Fabinho, Muhammed Cham, Batista Mendy); Kocaelispor: 2 fuera, 2 duda (Dan Agyei, Tayfur Bingol)  
+• Favorito de las casas: Trabzonspor @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.5: total +9.5 49% · Trabzonspor +5.5 53% · Kocaelispor +4.5 29%  
+Tarjetas 1.8 - 2.6: total +4.5 44% · Trabzonspor +2.5 26% · Kocaelispor +2.5 49%  
+Faltas 12.3 - 14.3: total +26.5 49% · Trabzonspor +13.5 35% · Kocaelispor +13.5 55%  
+Tiros a puerta 6.0 - 3.6: total +9.5 48% · Trabzonspor +5.5 53% · Kocaelispor +4.5 30%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Trabzonspor + Menos de 4.5 córners de Kocaelispor + Menos de 4.5 tiros a puerta de Kocaelispor → prob. 40%, cuota justa 2.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Trabzonspor + Menos de 4.5 córners de Kocaelispor + Menos de 4.5 tiros a puerta de Kocaelispor + Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 goles → prob. 17%, cuota justa 5.82  
+
+## Trabzonspor vs Kocaelispor — 21/12 · 18:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 2.5 córners de Kocaelispor** @ **1.54** (Unibet) · prob 62% vs casas 60% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.61 - 0.71)  
+1 60% · X 25% · 2 15%  
+1X 85% · X2 40% · 12 75%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 41%  
+Marcadores: 1-0 15% · 2-0 13% · 1-1 12% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Trabzonspor ✅✅✅✅❌ | Kocaelispor ✅➖✅➖✅  
+• H2H: 4 desde 2008: 4V-0E-0D · 2.8 goles/partido · +2.5 en 75%  
+• Bajas: Trabzonspor: 3 fuera, 4 duda (Fabinho, Muhammed Cham, Batista Mendy); Kocaelispor: 2 fuera, 2 duda (Dan Agyei, Tayfur Bingol)  
+• Favorito de las casas: Trabzonspor @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.5: total +9.5 49% · Trabzonspor +5.5 53% · Kocaelispor +4.5 29%  
+Tarjetas 1.8 - 2.6: total +4.5 44% · Trabzonspor +2.5 26% · Kocaelispor +2.5 49%  
+Faltas 12.3 - 14.3: total +26.5 49% · Trabzonspor +13.5 35% · Kocaelispor +13.5 55%  
+Tiros a puerta 6.0 - 3.6: total +9.5 48% · Trabzonspor +5.5 53% · Kocaelispor +4.5 30%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Trabzonspor + Menos de 4.5 córners de Kocaelispor + Menos de 4.5 tiros a puerta de Kocaelispor → prob. 40%, cuota justa 2.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Trabzonspor + Menos de 4.5 córners de Kocaelispor + Menos de 4.5 tiros a puerta de Kocaelispor + Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 goles → prob. 17%, cuota justa 5.82  
+
+## Trabzonspor vs Kocaelispor — 21/12 · 18:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 3.5 córners de Kocaelispor** @ **1.58** (Unibet) · prob 56% vs casas 58% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.61 - 0.71)  
+1 60% · X 25% · 2 15%  
+1X 85% · X2 40% · 12 75%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 41%  
+Marcadores: 1-0 15% · 2-0 13% · 1-1 12% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Trabzonspor ✅✅✅✅❌ | Kocaelispor ✅➖✅➖✅  
+• H2H: 4 desde 2008: 4V-0E-0D · 2.8 goles/partido · +2.5 en 75%  
+• Bajas: Trabzonspor: 3 fuera, 4 duda (Fabinho, Muhammed Cham, Batista Mendy); Kocaelispor: 2 fuera, 2 duda (Dan Agyei, Tayfur Bingol)  
+• Favorito de las casas: Trabzonspor @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.5: total +9.5 49% · Trabzonspor +5.5 53% · Kocaelispor +4.5 29%  
+Tarjetas 1.8 - 2.6: total +4.5 44% · Trabzonspor +2.5 26% · Kocaelispor +2.5 49%  
+Faltas 12.3 - 14.3: total +26.5 49% · Trabzonspor +13.5 35% · Kocaelispor +13.5 55%  
+Tiros a puerta 6.0 - 3.6: total +9.5 48% · Trabzonspor +5.5 53% · Kocaelispor +4.5 30%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Trabzonspor + Menos de 4.5 córners de Kocaelispor + Menos de 4.5 tiros a puerta de Kocaelispor → prob. 40%, cuota justa 2.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Trabzonspor + Menos de 4.5 córners de Kocaelispor + Menos de 4.5 tiros a puerta de Kocaelispor + Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 goles → prob. 17%, cuota justa 5.82  
+
+## Trabzonspor vs Kocaelispor — 21/12 · 18:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 7.5 córners** @ **1.36** (Unibet) · prob 70% vs casas 67% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.61 - 0.71)  
+1 60% · X 25% · 2 15%  
+1X 85% · X2 40% · 12 75%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 41%  
+Marcadores: 1-0 15% · 2-0 13% · 1-1 12% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Trabzonspor ✅✅✅✅❌ | Kocaelispor ✅➖✅➖✅  
+• H2H: 4 desde 2008: 4V-0E-0D · 2.8 goles/partido · +2.5 en 75%  
+• Bajas: Trabzonspor: 3 fuera, 4 duda (Fabinho, Muhammed Cham, Batista Mendy); Kocaelispor: 2 fuera, 2 duda (Dan Agyei, Tayfur Bingol)  
+• Favorito de las casas: Trabzonspor @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.5: total +9.5 49% · Trabzonspor +5.5 53% · Kocaelispor +4.5 29%  
+Tarjetas 1.8 - 2.6: total +4.5 44% · Trabzonspor +2.5 26% · Kocaelispor +2.5 49%  
+Faltas 12.3 - 14.3: total +26.5 49% · Trabzonspor +13.5 35% · Kocaelispor +13.5 55%  
+Tiros a puerta 6.0 - 3.6: total +9.5 48% · Trabzonspor +5.5 53% · Kocaelispor +4.5 30%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Trabzonspor + Menos de 4.5 córners de Kocaelispor + Menos de 4.5 tiros a puerta de Kocaelispor → prob. 40%, cuota justa 2.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Trabzonspor + Menos de 4.5 córners de Kocaelispor + Menos de 4.5 tiros a puerta de Kocaelispor + Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 goles → prob. 17%, cuota justa 5.82  
+
+## Trabzonspor vs Kocaelispor — 21/12 · 18:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 10.5 córners** @ **1.43** (Unibet) · prob 63% vs casas 64% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.61 - 0.71)  
+1 60% · X 25% · 2 15%  
+1X 85% · X2 40% · 12 75%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 41%  
+Marcadores: 1-0 15% · 2-0 13% · 1-1 12% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Trabzonspor ✅✅✅✅❌ | Kocaelispor ✅➖✅➖✅  
+• H2H: 4 desde 2008: 4V-0E-0D · 2.8 goles/partido · +2.5 en 75%  
+• Bajas: Trabzonspor: 3 fuera, 4 duda (Fabinho, Muhammed Cham, Batista Mendy); Kocaelispor: 2 fuera, 2 duda (Dan Agyei, Tayfur Bingol)  
+• Favorito de las casas: Trabzonspor @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.5: total +9.5 49% · Trabzonspor +5.5 53% · Kocaelispor +4.5 29%  
+Tarjetas 1.8 - 2.6: total +4.5 44% · Trabzonspor +2.5 26% · Kocaelispor +2.5 49%  
+Faltas 12.3 - 14.3: total +26.5 49% · Trabzonspor +13.5 35% · Kocaelispor +13.5 55%  
+Tiros a puerta 6.0 - 3.6: total +9.5 48% · Trabzonspor +5.5 53% · Kocaelispor +4.5 30%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Trabzonspor + Menos de 4.5 córners de Kocaelispor + Menos de 4.5 tiros a puerta de Kocaelispor → prob. 40%, cuota justa 2.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Trabzonspor + Menos de 4.5 córners de Kocaelispor + Menos de 4.5 tiros a puerta de Kocaelispor + Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 goles → prob. 17%, cuota justa 5.82  
+
+## Trabzonspor vs Kocaelispor — 21/12 · 18:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Más de 4.5 córners de Trabzonspor** @ **1.43** (Unibet) · prob 65% vs casas 64% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.61 - 0.71)  
+1 60% · X 25% · 2 15%  
+1X 85% · X2 40% · 12 75%  
++1.5 68% · +2.5 41% · +3.5 21% · Ambos marcan 41%  
+Marcadores: 1-0 15% · 2-0 13% · 1-1 12% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Trabzonspor ✅✅✅✅❌ | Kocaelispor ✅➖✅➖✅  
+• H2H: 4 desde 2008: 4V-0E-0D · 2.8 goles/partido · +2.5 en 75%  
+• Bajas: Trabzonspor: 3 fuera, 4 duda (Fabinho, Muhammed Cham, Batista Mendy); Kocaelispor: 2 fuera, 2 duda (Dan Agyei, Tayfur Bingol)  
+• Favorito de las casas: Trabzonspor @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 3.5: total +9.5 49% · Trabzonspor +5.5 53% · Kocaelispor +4.5 29%  
+Tarjetas 1.8 - 2.6: total +4.5 44% · Trabzonspor +2.5 26% · Kocaelispor +2.5 49%  
+Faltas 12.3 - 14.3: total +26.5 49% · Trabzonspor +13.5 35% · Kocaelispor +13.5 55%  
+Tiros a puerta 6.0 - 3.6: total +9.5 48% · Trabzonspor +5.5 53% · Kocaelispor +4.5 30%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Trabzonspor + Menos de 4.5 córners de Kocaelispor + Menos de 4.5 tiros a puerta de Kocaelispor → prob. 40%, cuota justa 2.52 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Trabzonspor + Menos de 4.5 córners de Kocaelispor + Menos de 4.5 tiros a puerta de Kocaelispor + Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 goles → prob. 17%, cuota justa 5.82  
+
+## Trabzonspor vs Kocaelispor — 21/12 · 18:00
+
+👀 candidata · 🇹🇷 Süper Lig · **Menos de 7.5 córners de Trabzonspor** @ **1.32** (Unibet) · prob 70% vs casas 69% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.61 - 0.71)  
 1 60% · X 25% · 2 15%  
