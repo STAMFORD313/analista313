@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 20/12/2026 16:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 20/12/2026 17:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Shinobu vs kanufriev — 20/12 · 16:50
+## ZORO vs Lukapaja — 20/12 · 17:13
 
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **8.00** (Unibet) · prob 18% vs casas 11% · ventaja +41%
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Empate** @ **5.75** (Unibet) · prob 19% vs casas 15% · ventaja +11%
 
-- ❌ Valor: ventaja +41% (mín. 18% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 110.756 partidos)  
-Goles esperados: Shinobu 2.95 · kanufriev 3.43  
-Ganador: Shinobu 31% · empate 18% · kanufriev 51%  
-Total: más de 6.5 goles 45% · menos 55%  
-Hándicap kanufriev: −1.5 34% · −2.5 21%  
+📊 **Escenarios** (Poisson por jugador, 110.779 partidos)  
+Goles esperados: ZORO 2.94 · Lukapaja 2.53  
+Ganador: ZORO 49% · empate 19% · Lukapaja 31%  
+Total: más de 5.5 goles 47% · menos 53%  
+Hándicap ZORO: −1.5 31% · −2.5 18%  
 🔎 **Claves**  
-• Forma: Shinobu ✅✅✅➖✅ | kanufriev ❌✅❌✅❌  
-• Partidos: Shinobu 2346 | kanufriev 706  
-• Liga: Eredivisie  
-• Unibet: 1 3.10 · X 8.00 · 2 1.43 (sin margen 28%/11%/61%) · ventaja +41%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 8.00 (+41%) · Paf España 8.00 (+41%)  
+• Forma: ZORO ❌❌❌✅❌ | Lukapaja ✅❌✅✅✅  
+• Partidos: ZORO 1319 | Lukapaja 508  
+• Liga: Europa League  
+• Unibet: 1 1.52 · X 5.75 · 2 3.15 (sin margen 57%/15%/28%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.75 (+11%) · Paf España 5.75 (+11%)  
 
-## steeffant vs aguuero — 20/12 · 16:54
+## Maki vs lzrn — 20/12 · 17:16
 
-👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana steeffant** @ **2.06** (Unibet) · prob 58% vs casas 42% · ventaja +19%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Maki** @ **1.85** (Unibet) · prob 61% vs casas 47% · ventaja +13%
 
-- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 110.779 partidos)  
+Goles esperados: Maki 4.56 · lzrn 3.35  
+Ganador: Maki 61% · empate 14% · lzrn 25%  
+Total: más de 7.5 goles 53% · menos 47%  
+Hándicap Maki: −1.5 45% · −2.5 32%  
+🔎 **Claves**  
+• Forma: Maki ✅❌✅✅✅ | lzrn ✅✅❌➖✅  
+• Partidos: Maki 1251 | lzrn 1226  
+• Liga: Champions League B  
+• Unibet: 1 1.85 · X 5.40 · 2 2.40 (sin margen 47%/16%/36%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.85 (+13%) · Paf España 1.85 (+13%)  
+
+## SpeciAL vs dani — 20/12 · 17:20
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana SpeciAL** @ **3.00** (Unibet) · prob 41% vs casas 29% · ventaja +24%
+
+- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 110.756 partidos)  
-Goles esperados: steeffant 5.23 · aguuero 4.22  
-Ganador: steeffant 58% · empate 14% · aguuero 28%  
-Total: más de 9.5 goles 47% · menos 53%  
-Hándicap steeffant: −1.5 43% · −2.5 31%  
+📊 **Escenarios** (Poisson por jugador, 110.779 partidos)  
+Goles esperados: SpeciAL 3.01 · dani 2.84  
+Ganador: SpeciAL 41% · empate 19% · dani 40%  
+Total: más de 5.5 goles 53% · menos 47%  
+Hándicap SpeciAL: −1.5 29% · −2.5 16%  
 🔎 **Claves**  
-• Forma: steeffant ➖➖✅➖➖ | aguuero ❌➖➖❌❌  
-• Partidos: steeffant 1330 | aguuero 433  
-• Liga: International A 2x6  
-• Unibet: 1 2.06 · X 5.00 · 2 2.18 (sin margen 42%/17%/40%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.06 (+19%) · Paf España 2.06 (+19%)  
-
-## DEKSON vs Linox — 20/12 · 17:01
-
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Empate** @ **4.75** (Unibet) · prob 23% vs casas 18% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 110.756 partidos)  
-Goles esperados: DEKSON 1.92 · Linox 2.14  
-Ganador: DEKSON 33% · empate 23% · Linox 43%  
-Total: más de 4.5 goles 38% · menos 62%  
-Hándicap Linox: −1.5 25% · −2.5 12%  
-🔎 **Claves**  
-• Forma: DEKSON ➖✅❌❌✅ | Linox ➖❌❌✅➖  
-• Partidos: DEKSON 918 | Linox 1298  
-• Liga: Europa League  
-• Unibet: 1 2.48 · X 4.75 · 2 1.89 (sin margen 35%/18%/46%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 4.75 (+11%) · Paf España 4.75 (+11%)  
+• Forma: SpeciAL ✅➖❌✅❌ | dani ❌✅✅➖❌  
+• Partidos: SpeciAL 1394 | dani 343  
+• Liga: World Cup B  
+• Unibet: 1 3.00 · X 6.00 · 2 1.58 (sin margen 29%/15%/56%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.00 (+24%) · Paf España 3.00 (+24%)  
 
