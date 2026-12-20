@@ -1,56 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 20/12/2026 02:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Buffalo Bills vs Chicago Bears — 20/12 · 02:20
-
-👀 candidata · 🏈 NFL · **Más de 56.5 puntos** @ **1.85** (DraftKings) · prob 52% vs casas 52% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **53.8** puntos · línea 56.5  
-Más 52% · Menos 48%  
-🔎 **Claves**  
-• Forma: Buffalo Bills ✅✅✅❌✅ | Chicago Bears ✅✅✅✅✅  
-• H2H: 7 desde 2018: 4-3  
-• Bajas: Buffalo Bills: 2 fuera, 23 duda (Joshua Palmer, Dee Alford); Chicago Bears: 5 fuera, 20 duda (Cole Kmet, Hayden Large, Stephen Carlson)  
-🧩 Combinada: Gana Chicago Bears + Menos de 56.5 puntos → prob. 21%, cuota justa 4.69  
-🎯 No simulada (NFL): cuota DraftKings aprox. 4.47 (producto de piernas) · prob. 21% · ventaja -5%  
-
-## Buffalo Bills vs Chicago Bears — 20/12 · 02:20
-
-👀 candidata · 🏈 NFL · **Buffalo Bills -3** @ **1.99** (DraftKings) · prob 48% vs casas 48% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Buffalo Bills cubre -3 con prob. 48% (casas 48%)  
-🔎 **Claves**  
-• Forma: Buffalo Bills ✅✅✅❌✅ | Chicago Bears ✅✅✅✅✅  
-• H2H: 7 desde 2018: 4-3  
-• Bajas: Buffalo Bills: 2 fuera, 23 duda (Joshua Palmer, Dee Alford); Chicago Bears: 5 fuera, 20 duda (Cole Kmet, Hayden Large, Stephen Carlson)  
-🧩 Combinada: Gana Chicago Bears + Menos de 56.5 puntos → prob. 21%, cuota justa 4.69  
-🎯 No simulada (NFL): cuota DraftKings aprox. 4.47 (producto de piernas) · prob. 21% · ventaja -5%  
-
-## Buffalo Bills vs Chicago Bears — 20/12 · 02:20
-
-👀 candidata · 🏈 NFL · **Gana Buffalo Bills** @ **1.67** (DraftKings) · prob 57% vs casas 57% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 3.346 partidos y bajas)  
-Gana Buffalo Bills 58% · Gana Chicago Bears 42%  
-Casas: Buffalo Bills 57% · Chicago Bears 43%  
-Hándicap BUF -3 · Total puntos 56.5  
-🔎 **Claves**  
-• Forma: Buffalo Bills ✅✅✅❌✅ | Chicago Bears ✅✅✅✅✅  
-• H2H: 7 desde 2018: 4-3  
-• Bajas: Buffalo Bills: 2 fuera, 23 duda (Joshua Palmer, Dee Alford); Chicago Bears: 5 fuera, 20 duda (Cole Kmet, Hayden Large, Stephen Carlson)  
-• Favorito de las casas: Buffalo Bills @ 1.67  
-🧩 Combinada: Gana Chicago Bears + Menos de 56.5 puntos → prob. 21%, cuota justa 4.69  
-🎯 No simulada (NFL): cuota DraftKings aprox. 4.47 (producto de piernas) · prob. 21% · ventaja -5%  
+Actualizado 20/12/2026 02:32 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Green Bay Packers vs Miami Dolphins — 20/12 · 19:00
 
