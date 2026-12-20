@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 20/12/2026 06:03 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 20/12/2026 06:34 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Genclerbirligi vs Corum — 20/12 · 11:30
 

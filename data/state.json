@@ -1051,9 +1051,6 @@
   "cbb|2026-12-23|Sacramento State Hornets|Pacific Tigers",
   "cbb|2026-12-23|Seattle U Redhawks|UC Davis Aggies",
   "cbb|2026-12-23|Hawai'i Rainbow Warriors|Alabama State Hornets",
-  "fc|2429407",
-  "fc|2429410",
-  "fc|2428591",
   "fc|2428829",
   "fc|2428832",
   "fc|2428595",
@@ -2053,7 +2050,10 @@
   "fc|2439526",
   "fc|2438870",
   "fc|2441029",
-  "fc|2439147"
+  "fc|2439147",
+  "fc|2441031",
+  "fc|2440500",
+  "fc|2441032"
  ],
  "signals": [
   {
@@ -3205,7 +3205,11 @@
    "version": "2ace771",
    "bajas": "Miami Hurricanes: sin bajas; Texas Tech Red Raiders: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "35-33",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -3226,7 +3230,11 @@
    "version": "2ace771",
    "bajas": "Miami Hurricanes: sin bajas; Texas Tech Red Raiders: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "35-33",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -3246,7 +3254,11 @@
    "version": "2ace771",
    "bajas": "Miami Hurricanes: sin bajas; Texas Tech Red Raiders: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "35-33",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "over",
@@ -42742,7 +42754,8 @@
    "version": "2e37663",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "anunciada": true
   },
   {
    "market": "D",
@@ -42758,26 +42771,76 @@
    "start": "2026-12-20T05:11:00+00:00",
    "league": "🎮⚽ FC 27 · Club World Cup",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 110.189 partidos)",
-    "Goles esperados: goldfer 2.89 · Nightxx 2.21",
-    "Ganador: goldfer 56% · empate 19% · Nightxx 25%",
-    "Total: más de 5.5 goles 40% · menos 60%",
-    "Hándicap goldfer: −1.5 35% · −2.5 20%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: goldfer ❌❌❌✅➖ | Nightxx ➖✅➖✅✅",
-    "• Partidos: goldfer 869 | Nightxx 1485",
-    "• Liga: Club World Cup",
-    "• Unibet: 1 1.66 · X 5.60 · 2 2.80 (sin margen 53%/16%/31%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 5.60 (+7%) · Paf España 5.60 (+7%)"
-   ],
    "context": "EA FC Esoccer Battle goldfer vs Nightxx (Club World Cup): goles esperados 2.89-2.21, 1X2 56%/19%/25%. Sin cuotas de casa.",
    "captured": "2026-12-20T05:03",
    "version": "2e37663",
    "bajas": "",
    "considered": true,
+   "placed": false,
+   "score": "3-4",
+   "result": false,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "key": "vp|2026-12-20|Thun|Sion",
+   "market": "A",
+   "pick": "Sion",
+   "odds": 2.02,
+   "book": "Smarkets",
+   "p": 0.5119,
+   "implied": 0.5119,
+   "edge": 0.0335,
+   "match": "Thun vs Sion",
+   "start": "2026-12-20T15:30:00+00:00",
+   "league": "💎 Valor vs Pinnacle · Switzerland - Super League",
+   "sport": "⚽💎",
+   "info": [
+    "💎 <b>Valor contra Pinnacle</b>: Smarkets paga 2.02 y el precio justo de Pinnacle es 1.95 (ventaja +3.4%)",
+    "Backtest 2015-2026 (cuota ≤ 2.5, > 3 %): ROI +11 % ± 3 %, CLV +5 %."
+   ],
+   "context": "Thun vs Sion (Switzerland - Super League). Estrategia de valor: Smarkets 2.02 frente a Pinnacle justo 1.95.",
+   "captured": "2026-12-20T05:34",
+   "version": "80234cd",
+   "bajas": "",
+   "considered": true,
    "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Jokadinho",
+   "odds": 2.08,
+   "book": "Unibet",
+   "implied": 0.42,
+   "edge": 0.125,
+   "sin_stake": true,
+   "p": 0.541,
+   "key": "fc|2441031",
+   "match": "Dov1n vs Jokadinho",
+   "start": "2026-12-20T05:54:00+00:00",
+   "league": "🎮⚽ FC 27 · Bundesliga",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 110.207 partidos)",
+    "Goles esperados: Dov1n 3.09 · Jokadinho 3.81",
+    "Ganador: Dov1n 29% · empate 17% · Jokadinho 54%",
+    "Total: más de 6.5 goles 54% · menos 46%",
+    "Hándicap Jokadinho: −1.5 38% · −2.5 24%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Dov1n ❌➖➖❌➖ | Jokadinho ✅✅➖✅✅",
+    "• Partidos: Dov1n 1565 | Jokadinho 1527",
+    "• Liga: Bundesliga",
+    "• Unibet: 1 2.18 · X 4.90 · 2 2.08 (sin margen 40%/18%/42%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.08 (+12%) · Paf España 2.08 (+12%)"
+   ],
+   "context": "EA FC Esoccer Battle Dov1n vs Jokadinho (Bundesliga): goles esperados 3.09-3.81, 1X2 29%/17%/54%. Sin cuotas de casa.",
+   "captured": "2026-12-20T05:34",
+   "version": "80234cd",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "anunciada": true
   }
  ],
  "bank": {
@@ -43240,7 +43303,7 @@
  },
  "scoreboard_id": 156,
  "scoreboard_text": "📊 <b>MARCADOR DEL BOT</b>\n━━━━━━━━━━━━━━━\n🟩 Ganadas: <b>11</b> (37 %)\n🟥 Perdidas: <b>19</b> (63 %)\n⏳ En juego: 0\n\nÚltimas 30:\n🟥🟥🟥🟩🟥🟩🟥🟥🟥🟥🟥🟥🟥🟥🟩🟥🟥🟩🟩🟩🟩🟩🟥🟥🟥🟥🟩🟩🟥🟩\n━━━━━━━━━━━━━━━\n💵 Beneficio -17.17 $ · ROI -30.9 %\n📐 CLV medio +2.5 % (cuota cogida vs cierre)\n💰 Banca: <b>82.83 €</b> (-17.17 € desde 100 €) · libre 82.83 €{\"inline_keyboard\": [[{\"text\": \"\\ud83d\\udcc8 Ver historial completo y fallos\", \"url\": \"https://github.com/STAMFORD313/analista313/blob/main/ESTADISTICAS.md\"}], [{\"text\": \"\\u26bd F\\u00fatbol\", \"callback_data\": \"dep:futbol\"}, {\"text\": \"\\ud83c\\udfc0 NBA\\u00b7NCAA\", \"callback_data\": \"dep:nba\"}, {\"text\": \"\\ud83c\\udfc8 NFL\\u00b7NCAA\", \"callback_data\": \"dep:nfl\"}], [{\"text\": \"\\ud83c\\udfc6 Champions\\u00b7Europa\", \"callback_data\": \"dep:europa\"}, {\"text\": \"\\ud83c\\udfd2 NHL\", \"callback_data\": \"dep:nhl\"}, {\"text\": \"\\u26be MLB\", \"callback_data\": \"dep:mlb\"}], [{\"text\": \"\\ud83e\\udd4a UFC\", \"callback_data\": \"dep:ufc\"}, {\"text\": \"\\ud83c\\udfbe Tenis\", \"callback_data\": \"dep:tenis\"}, {\"text\": \"\\ud83c\\udfae CS2\", \"callback_data\": \"dep:cs2\"}], [{\"text\": \"\\ud83d\\udc09 Dota 2\", \"callback_data\": \"dep:dota2\"}, {\"text\": \"\\ud83e\\uddd9 LoL\", \"callback_data\": \"dep:lol\"}, {\"text\": \"\\ud83d\\udd2b R6 Siege\", \"callback_data\": \"dep:r6\"}], [{\"text\": \"\\ud83d\\udcf1 MLBB\", \"callback_data\": \"dep:mlbb\"}, {\"text\": \"\\ud83c\\udfae\\u26bd FC 27\", \"callback_data\": \"dep:fc\"}]]}",
- "fc_sent": "2026-12-20T01:32:47.414115+00:00",
+ "fc_sent": "2026-12-20T05:34:35.803776+00:00",
  "sgp": {
   "E1|2026-12-15|Barnsley|Milton Keynes Dons": {
    "match": "Barnsley vs Milton Keynes Dons",

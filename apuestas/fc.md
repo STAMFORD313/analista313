@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 20/12/2026 06:03 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## goldfer vs Nightxx — 20/12 · 06:11
-
-👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Empate** @ **5.60** (Unibet) · prob 19% vs casas 16% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 110.189 partidos)  
-Goles esperados: goldfer 2.89 · Nightxx 2.21  
-Ganador: goldfer 56% · empate 19% · Nightxx 25%  
-Total: más de 5.5 goles 40% · menos 60%  
-Hándicap goldfer: −1.5 35% · −2.5 20%  
-🔎 **Claves**  
-• Forma: goldfer ❌❌❌✅➖ | Nightxx ➖✅➖✅✅  
-• Partidos: goldfer 869 | Nightxx 1485  
-• Liga: Club World Cup  
-• Unibet: 1 1.66 · X 5.60 · 2 2.80 (sin margen 53%/16%/31%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.60 (+7%) · Paf España 5.60 (+7%)  
+Actualizado 20/12/2026 06:34 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## hrk vs kirman — 20/12 · 06:38
 
@@ -58,4 +39,23 @@ Hándicap Jokadinho: −1.5 33% · −2.5 21%
 • Liga: Bundesliga  
 • Unibet: 1 2.40 · X 4.50 · 2 1.97 (sin margen 36%/19%/44%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.40 (+14%) · Paf España 2.40 (+14%)  
+
+## Dov1n vs Jokadinho — 20/12 · 06:54
+
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Jokadinho** @ **2.08** (Unibet) · prob 54% vs casas 42% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 110.207 partidos)  
+Goles esperados: Dov1n 3.09 · Jokadinho 3.81  
+Ganador: Dov1n 29% · empate 17% · Jokadinho 54%  
+Total: más de 6.5 goles 54% · menos 46%  
+Hándicap Jokadinho: −1.5 38% · −2.5 24%  
+🔎 **Claves**  
+• Forma: Dov1n ❌➖➖❌➖ | Jokadinho ✅✅➖✅✅  
+• Partidos: Dov1n 1565 | Jokadinho 1527  
+• Liga: Bundesliga  
+• Unibet: 1 2.18 · X 4.90 · 2 2.08 (sin margen 40%/18%/42%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.08 (+12%) · Paf España 2.08 (+12%)  
 
