@@ -6718,5 +6718,49 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261220045158605152",
+  "creada": "2026-12-20 04:51:58.605203+00:00",
+  "titulo": "Barrido · Combinada cuota 11.3",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-12-20 14:00:00+00:00",
+    "home": "Monastir",
+    "away": "Polisportiva Ossese",
+    "txt": "Gana Monastir",
+    "odds": 2.3,
+    "p": 0.4455
+   },
+   {
+    "src": "espn:nba",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-21 00:00:00+00:00",
+    "home": "Atlanta Hawks",
+    "away": "Oklahoma City Thunder",
+    "txt": "Gana Atlanta Hawks",
+    "odds": 2.03,
+    "p": 0.5093072249589491
+   },
+   {
+    "src": "espn:nba",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-21 03:00:00+00:00",
+    "home": "LA Clippers",
+    "away": "Indiana Pacers",
+    "txt": "Gana LA Clippers",
+    "odds": 2.43,
+    "p": 0.4326584224965706
+   }
+  ],
+  "odds": 11.35,
+  "p": 0.09816862496025441,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
