@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 20/12/2026 18:06 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 20/12/2026 18:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## St. Gilloise vs Club Brugge — 20/12 · 18:30
 
