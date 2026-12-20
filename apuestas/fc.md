@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 20/12/2026 01:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Totti vs Ganger_29 — 20/12 · 01:38
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Ganger_29** @ **2.25** (Unibet) · prob 50% vs casas 39% · ventaja +11%
-
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 109.985 partidos)  
-Goles esperados: Totti 2.67 · Ganger_29 3.11  
-Ganador: Totti 32% · empate 19% · Ganger_29 50%  
-Total: más de 5.5 goles 52% · menos 48%  
-Hándicap Ganger_29: −1.5 32% · −2.5 19%  
-🔎 **Claves**  
-• Forma: Totti ✅➖➖❌❌ | Ganger_29 ❌❌➖✅✅  
-• Partidos: Totti 1659 | Ganger_29 1536  
-• Liga: Premier League  
-• Unibet: 1 2.25 · X 3.85 · 2 2.25 (sin margen 39%/23%/39%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.25 (+11%) · Paf España 2.25 (+11%)  
+Actualizado 20/12/2026 02:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## tizzy vs kkikus — 20/12 · 02:15
 

@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 20/12/2026 01:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Miami Hurricanes vs Texas Tech Red Raiders — 20/12 · 01:30
-
-👀 candidata · 🏈 NCAA Football · **Más de 64.5 puntos** @ **1.93** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **56.8** puntos · línea 64.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Miami Hurricanes ✅✅✅✅✅ | Texas Tech Red Raiders ✅✅✅❌✅  
-• H2H: sin precedentes  
-• Bajas: Miami Hurricanes: sin bajas; Texas Tech Red Raiders: sin bajas  
-
-## Miami Hurricanes vs Texas Tech Red Raiders — 20/12 · 01:30
-
-👀 candidata · 🏈 NCAA Football · **Miami Hurricanes -7** @ **1.89** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Miami Hurricanes cubre -7 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Miami Hurricanes ✅✅✅✅✅ | Texas Tech Red Raiders ✅✅✅❌✅  
-• H2H: sin precedentes  
-• Bajas: Miami Hurricanes: sin bajas; Texas Tech Red Raiders: sin bajas  
-
-## Miami Hurricanes vs Texas Tech Red Raiders — 20/12 · 01:30
-
-👀 candidata · 🏈 NCAA Football · **Gana Miami Hurricanes** @ **1.38** (DraftKings) · prob 70% vs casas 70% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Miami Hurricanes 79% · Gana Texas Tech Red Raiders 21%  
-Casas: Miami Hurricanes 70% · Texas Tech Red Raiders 30%  
-Hándicap MIA -7 · Total puntos 64.5  
-🔎 **Claves**  
-• Forma: Miami Hurricanes ✅✅✅✅✅ | Texas Tech Red Raiders ✅✅✅❌✅  
-• H2H: sin precedentes  
-• Bajas: Miami Hurricanes: sin bajas; Texas Tech Red Raiders: sin bajas  
-• Favorito de las casas: Miami Hurricanes @ 1.38  
+Actualizado 20/12/2026 02:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Buffalo Bills vs Chicago Bears — 20/12 · 02:20
 
