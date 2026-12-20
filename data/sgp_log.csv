@@ -2436,4 +2436,6 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-19,Almeria vs Valladolid,valor,2,0.3798,0,1,0.6142,2.62,-0.003,0,,Más de 2.5 goles + Menos de 5.5 córners de Almeria,10
 2026-12-19,Arouca vs Casa Pia,corta,2,0.3907,1,2,0.6317,,,0,,Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia,11
 2026-12-19,Arouca vs Casa Pia,larga,4,0.1552,0,3,0.606,,,0,,Menos de 13.5 faltas de Casa Pia + Menos de 4.5 córners de Casa Pia + Menos de 3.5 tiros a puerta de Casa Pia + Menos de 5.5 tarjetas,1101
-2026-12-20,Buffalo Bills vs Chicago Bears,nfl,2,0.213,0,0,0.4545,4.47,-0.047,0,,Gana Chicago Bears + Menos de 56.5 puntos,00
+2026-12-20,Buffalo Bills vs Chicago Bears,nfl,2,0.213,0,0,0.4545,4.47,-0.047,0,,Gana Chicago Bears + Menos de 56.5 puntos,0
+2026-12-20,New York Giants vs Cleveland Browns,nfl,2,0.2221,0,1,0.4655,4.28,-0.049,0,,Gana Cleveland Browns + Menos de 41.5 puntos,01
+2026-12-20,Washington Commanders vs Atlanta Falcons,nfl,2,0.1652,0,1,0.4095,5.79,-0.043,0,,Gana Atlanta Falcons + Menos de 41.5 puntos,10

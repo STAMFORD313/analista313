@@ -1,80 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 20/12/2026 21:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 20/12/2026 22:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## llulle vs Animal — 20/12 · 21:10
+## hrk vs curuza — 20/12 · 22:34
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Animal** @ **1.84** (Unibet) · prob 61% vs casas 48% · ventaja +13%
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana curuza** @ **3.10** (Unibet) · prob 37% vs casas 28% · ventaja +15%
 
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 111.045 partidos)  
+Goles esperados: hrk 3.32 · curuza 3.00  
+Ganador: hrk 45% · empate 18% · curuza 37%  
+Total: más de 6.5 goles 45% · menos 55%  
+Hándicap hrk: −1.5 31% · −2.5 19%  
+🔎 **Claves**  
+• Forma: hrk ❌✅✅➖✅ | curuza ✅✅➖❌✅  
+• Partidos: hrk 1374 | curuza 1374  
+• Liga: Portugal Primera  
+• Unibet: 1 1.73 · X 4.10 · 2 3.10 (sin margen 51%/21%/28%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.10 (+15%) · Paf España 3.10 (+15%)  
+
+## Tesla vs Lumix — 20/12 · 22:40
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Tesla** @ **1.84** (Unibet) · prob 59% vs casas 48% · ventaja +9%
+
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 110.955 partidos)  
-Goles esperados: llulle 2.48 · Animal 3.55  
-Ganador: llulle 22% · empate 17% · Animal 61%  
-Total: más de 6.5 goles 40% · menos 60%  
-Hándicap Animal: −1.5 42% · −2.5 27%  
-🔎 **Claves**  
-• Forma: llulle ✅✅➖❌❌ | Animal ❌➖➖✅✅  
-• Partidos: llulle 1314 | Animal 1216  
-• Liga: Premier League  
-• Unibet: 1 3.05 · X 3.65 · 2 1.84 (sin margen 29%/24%/47%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.84 (+13%) · Paf España 1.84 (+13%)  
-
-## DEKSON vs Linox — 20/12 · 21:31
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **4.80** (Unibet) · prob 23% vs casas 18% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 110.987 partidos)  
-Goles esperados: DEKSON 1.94 · Linox 2.16  
-Ganador: DEKSON 35% · empate 23% · Linox 42%  
-Total: más de 4.5 goles 39% · menos 61%  
-Hándicap Linox: −1.5 25% · −2.5 12%  
-🔎 **Claves**  
-• Forma: DEKSON ➖➖✅❌❌ | Linox ❌✅❌❌✅  
-• Partidos: DEKSON 934 | Linox 1314  
-• Liga: Serie A  
-• Unibet: 1 2.30 · X 4.80 · 2 2.00 (sin margen 38%/18%/44%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 4.80 (+11%) · Paf España 4.80 (+11%)  
-
-## lzrn vs Animal — 20/12 · 21:34
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Animal** @ **1.77** (Unibet) · prob 65% vs casas 49% · ventaja +16%
-
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 110.987 partidos)  
-Goles esperados: lzrn 3.14 · Animal 4.39  
-Ganador: lzrn 21% · empate 14% · Animal 65%  
-Total: más de 7.5 goles 48% · menos 52%  
-Hándicap Animal: −1.5 46% · −2.5 32%  
-🔎 **Claves**  
-• Forma: lzrn ➖➖➖❌❌ | Animal ➖➖✅✅✅  
-• Partidos: lzrn 1240 | Animal 1217  
-• Liga: Premier League  
-• Unibet: 1 2.80 · X 4.40 · 2 1.77 (sin margen 31%/20%/49%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.77 (+16%) · Paf España 1.77 (+16%)  
-
-## Lumix vs Tesla — 20/12 · 21:40
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Tesla** @ **1.93** (Unibet) · prob 59% vs casas 45% · ventaja +14%
-
-- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 110.987 partidos)  
-Goles esperados: Lumix 2.53 · Tesla 3.35  
-Ganador: Lumix 24% · empate 17% · Tesla 59%  
-Total: más de 5.5 goles 53% · menos 47%  
+📊 **Escenarios** (Poisson por jugador, 111.045 partidos)  
+Goles esperados: Tesla 3.36 · Lumix 2.55  
+Ganador: Tesla 59% · empate 17% · Lumix 24%  
+Total: más de 5.5 goles 54% · menos 46%  
 Hándicap Tesla: −1.5 38% · −2.5 24%  
 🔎 **Claves**  
-• Forma: Lumix ❌❌✅✅➖ | Tesla ✅✅➖✅✅  
-• Partidos: Lumix 1742 | Tesla 1673  
+• Forma: Tesla ➖✅✅➖✅ | Lumix ❌✅✅➖➖  
+• Partidos: Tesla 1675 | Lumix 1743  
 • Liga: LaLiga  
-• Unibet: 1 2.55 · X 4.25 · 2 1.93 (sin margen 34%/21%/45%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.93 (+14%) · Paf España 1.93 (+14%)  
+• Unibet: 1 1.84 · X 4.20 · 2 2.75 (sin margen 47%/21%/32%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.84 (+9%) · Paf España 1.84 (+9%)  
+
+## tizzy vs v1zzy — 20/12 · 22:43
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana tizzy** @ **1.19** (Unibet) · prob 93% vs casas 74% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 111.045 partidos)  
+Goles esperados: tizzy 4.87 · v1zzy 1.36  
+Ganador: tizzy 93% · empate 5% · v1zzy 2%  
+Total: más de 6.5 goles 43% · menos 57%  
+Hándicap tizzy: −1.5 79% · −2.5 65%  
+🔎 **Claves**  
+• Forma: tizzy ✅✅✅➖✅ | v1zzy ❌✅❌✅✅  
+• Partidos: tizzy 966 | v1zzy 225  
+• Liga: World Cup A  
+• Unibet: 1 1.19 · X 5.60 · 2 8.00 (sin margen 73%/16%/11%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.19 (+10%) · Paf España 1.19 (+10%)  
 

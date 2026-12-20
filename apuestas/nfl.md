@@ -1,56 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 20/12/2026 21:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Arizona Cardinals vs New York Jets — 20/12 · 22:05
-
-👀 candidata · 🏈 NFL · **Más de 43.5 puntos** @ **1.98** (DraftKings) · prob 48% vs casas 48% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **46.5** puntos · línea 43.5  
-Más 48% · Menos 52%  
-🔎 **Claves**  
-• Forma: Arizona Cardinals ❌❌❌❌✅ | New York Jets ❌❌✅✅❌  
-• H2H: 2 desde 2020: 2-0  
-• Bajas: Arizona Cardinals: 1 fuera, 24 duda (Jeremiyah Love); New York Jets: 4 fuera, 21 duda (Tyler Baron, Max Mitchell, Blake Freeland)  
-🧩 Combinada: Gana Arizona Cardinals + Más de 43.5 puntos → prob. 16%, cuota justa 6.10  
-🎯 No simulada (NFL): cuota DraftKings aprox. 5.86 (producto de piernas) · prob. 16% · ventaja -4%  
-
-## Arizona Cardinals vs New York Jets — 20/12 · 22:05
-
-👀 candidata · 🏈 NFL · **Arizona Cardinals +5.5** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Arizona Cardinals cubre +5.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Arizona Cardinals ❌❌❌❌✅ | New York Jets ❌❌✅✅❌  
-• H2H: 2 desde 2020: 2-0  
-• Bajas: Arizona Cardinals: 1 fuera, 24 duda (Jeremiyah Love); New York Jets: 4 fuera, 21 duda (Tyler Baron, Max Mitchell, Blake Freeland)  
-🧩 Combinada: Gana Arizona Cardinals + Más de 43.5 puntos → prob. 16%, cuota justa 6.10  
-🎯 No simulada (NFL): cuota DraftKings aprox. 5.86 (producto de piernas) · prob. 16% · ventaja -4%  
-
-## Arizona Cardinals vs New York Jets — 20/12 · 22:05
-
-👀 candidata · 🏈 NFL · **Gana Arizona Cardinals** @ **2.96** (DraftKings) · prob 32% vs casas 32% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 3.346 partidos y bajas)  
-Gana Arizona Cardinals 49% · Gana New York Jets 51%  
-Casas: Arizona Cardinals 32% · New York Jets 68%  
-Hándicap NYJ -5.5 · Total puntos 43.5  
-🔎 **Claves**  
-• Forma: Arizona Cardinals ❌❌❌❌✅ | New York Jets ❌❌✅✅❌  
-• H2H: 2 desde 2020: 2-0  
-• Bajas: Arizona Cardinals: 1 fuera, 24 duda (Jeremiyah Love); New York Jets: 4 fuera, 21 duda (Tyler Baron, Max Mitchell, Blake Freeland)  
-• Favorito de las casas: New York Jets @ 1.42  
-🧩 Combinada: Gana Arizona Cardinals + Más de 43.5 puntos → prob. 16%, cuota justa 6.10  
-🎯 No simulada (NFL): cuota DraftKings aprox. 5.86 (producto de piernas) · prob. 16% · ventaja -4%  
+Actualizado 20/12/2026 22:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Las Vegas Raiders vs Denver Broncos — 20/12 · 22:25
 

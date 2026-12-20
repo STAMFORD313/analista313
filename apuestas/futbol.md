@@ -1,188 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 20/12/2026 21:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Santa Clara vs Guimaraes — 20/12 · 21:30
-
-👀 candidata · 🇵🇹 Primeira Liga · **Santa Clara -0.25 (hándicap asiático)** @ **2.10** (mejor del mercado) · prob 47% vs casas 46% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.24 - 0.93)  
-1 42% · X 30% · 2 28%  
-1X 72% · X2 58% · 12 70%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
-Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Santa Clara ✅❌✅➖❌ | Guimaraes ➖❌➖➖✅  
-• H2H: 14 desde 2018: 4V-2E-8D · 2.1 goles/partido · +2.5 en 29%  
-• Bajas: Santa Clara: 4 fuera, 1 duda (Pedro Pacheco, Lucas Franca, Matheus Nunes); Guimaraes: sin bajas  
-• Favorito de las casas: Santa Clara @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.7: total +9.5 47% · Santa Clara +5.5 35% · Guimaraes +4.5 49%  
-Tarjetas 2.9 - 2.9: total +5.5 51% · Santa Clara +2.5 55% · Guimaraes +2.5 56%  
-Faltas 15.6 - 16.5: total +26.5 81% · Santa Clara +13.5 68% · Guimaraes +13.5 74%  
-Tiros a puerta 3.9 - 3.3: total +8.5 30% · Santa Clara +4.5 35% · Guimaraes +3.5 41%  
-🧩 Crear apuesta: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara → prob. 39%, cuota justa 2.55 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles + Más de 2.5 tarjetas de Guimaraes → prob. 16%, cuota justa 6.22  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 41% · ventaja -4%  
-
-## Santa Clara vs Guimaraes — 20/12 · 21:30
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 7.5 córners** @ **1.33** (Unibet) · prob 70% vs casas 69% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.24 - 0.93)  
-1 42% · X 30% · 2 28%  
-1X 72% · X2 58% · 12 70%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
-Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Santa Clara ✅❌✅➖❌ | Guimaraes ➖❌➖➖✅  
-• H2H: 14 desde 2018: 4V-2E-8D · 2.1 goles/partido · +2.5 en 29%  
-• Bajas: Santa Clara: 4 fuera, 1 duda (Pedro Pacheco, Lucas Franca, Matheus Nunes); Guimaraes: sin bajas  
-• Favorito de las casas: Santa Clara @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.7: total +9.5 47% · Santa Clara +5.5 35% · Guimaraes +4.5 49%  
-Tarjetas 2.9 - 2.9: total +5.5 51% · Santa Clara +2.5 55% · Guimaraes +2.5 56%  
-Faltas 15.6 - 16.5: total +26.5 81% · Santa Clara +13.5 68% · Guimaraes +13.5 74%  
-Tiros a puerta 3.9 - 3.3: total +8.5 30% · Santa Clara +4.5 35% · Guimaraes +3.5 41%  
-🧩 Crear apuesta: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara → prob. 39%, cuota justa 2.55 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles + Más de 2.5 tarjetas de Guimaraes → prob. 16%, cuota justa 6.22  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 41% · ventaja -4%  
-
-## Santa Clara vs Guimaraes — 20/12 · 21:30
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 10.5 córners** @ **1.47** (Unibet) · prob 63% vs casas 62% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.24 - 0.93)  
-1 42% · X 30% · 2 28%  
-1X 72% · X2 58% · 12 70%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
-Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Santa Clara ✅❌✅➖❌ | Guimaraes ➖❌➖➖✅  
-• H2H: 14 desde 2018: 4V-2E-8D · 2.1 goles/partido · +2.5 en 29%  
-• Bajas: Santa Clara: 4 fuera, 1 duda (Pedro Pacheco, Lucas Franca, Matheus Nunes); Guimaraes: sin bajas  
-• Favorito de las casas: Santa Clara @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.7: total +9.5 47% · Santa Clara +5.5 35% · Guimaraes +4.5 49%  
-Tarjetas 2.9 - 2.9: total +5.5 51% · Santa Clara +2.5 55% · Guimaraes +2.5 56%  
-Faltas 15.6 - 16.5: total +26.5 81% · Santa Clara +13.5 68% · Guimaraes +13.5 74%  
-Tiros a puerta 3.9 - 3.3: total +8.5 30% · Santa Clara +4.5 35% · Guimaraes +3.5 41%  
-🧩 Crear apuesta: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara → prob. 39%, cuota justa 2.55 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles + Más de 2.5 tarjetas de Guimaraes → prob. 16%, cuota justa 6.22  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 41% · ventaja -4%  
-
-## Santa Clara vs Guimaraes — 20/12 · 21:30
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 3.5 córners de Santa Clara** @ **1.50** (Unibet) · prob 63% vs casas 61% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.24 - 0.93)  
-1 42% · X 30% · 2 28%  
-1X 72% · X2 58% · 12 70%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
-Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Santa Clara ✅❌✅➖❌ | Guimaraes ➖❌➖➖✅  
-• H2H: 14 desde 2018: 4V-2E-8D · 2.1 goles/partido · +2.5 en 29%  
-• Bajas: Santa Clara: 4 fuera, 1 duda (Pedro Pacheco, Lucas Franca, Matheus Nunes); Guimaraes: sin bajas  
-• Favorito de las casas: Santa Clara @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.7: total +9.5 47% · Santa Clara +5.5 35% · Guimaraes +4.5 49%  
-Tarjetas 2.9 - 2.9: total +5.5 51% · Santa Clara +2.5 55% · Guimaraes +2.5 56%  
-Faltas 15.6 - 16.5: total +26.5 81% · Santa Clara +13.5 68% · Guimaraes +13.5 74%  
-Tiros a puerta 3.9 - 3.3: total +8.5 30% · Santa Clara +4.5 35% · Guimaraes +3.5 41%  
-🧩 Crear apuesta: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara → prob. 39%, cuota justa 2.55 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles + Más de 2.5 tarjetas de Guimaraes → prob. 16%, cuota justa 6.22  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 41% · ventaja -4%  
-
-## Santa Clara vs Guimaraes — 20/12 · 21:30
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 5.5 córners de Santa Clara** @ **1.40** (Unibet) · prob 66% vs casas 66% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.24 - 0.93)  
-1 42% · X 30% · 2 28%  
-1X 72% · X2 58% · 12 70%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
-Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Santa Clara ✅❌✅➖❌ | Guimaraes ➖❌➖➖✅  
-• H2H: 14 desde 2018: 4V-2E-8D · 2.1 goles/partido · +2.5 en 29%  
-• Bajas: Santa Clara: 4 fuera, 1 duda (Pedro Pacheco, Lucas Franca, Matheus Nunes); Guimaraes: sin bajas  
-• Favorito de las casas: Santa Clara @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.7: total +9.5 47% · Santa Clara +5.5 35% · Guimaraes +4.5 49%  
-Tarjetas 2.9 - 2.9: total +5.5 51% · Santa Clara +2.5 55% · Guimaraes +2.5 56%  
-Faltas 15.6 - 16.5: total +26.5 81% · Santa Clara +13.5 68% · Guimaraes +13.5 74%  
-Tiros a puerta 3.9 - 3.3: total +8.5 30% · Santa Clara +4.5 35% · Guimaraes +3.5 41%  
-🧩 Crear apuesta: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara → prob. 39%, cuota justa 2.55 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles + Más de 2.5 tarjetas de Guimaraes → prob. 16%, cuota justa 6.22  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 41% · ventaja -4%  
-
-## Santa Clara vs Guimaraes — 20/12 · 21:30
-
-👀 candidata · 🇵🇹 Primeira Liga · **Más de 3.5 córners de Guimaraes** @ **1.41** (Unibet) · prob 65% vs casas 65% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.24 - 0.93)  
-1 42% · X 30% · 2 28%  
-1X 72% · X2 58% · 12 70%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
-Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Santa Clara ✅❌✅➖❌ | Guimaraes ➖❌➖➖✅  
-• H2H: 14 desde 2018: 4V-2E-8D · 2.1 goles/partido · +2.5 en 29%  
-• Bajas: Santa Clara: 4 fuera, 1 duda (Pedro Pacheco, Lucas Franca, Matheus Nunes); Guimaraes: sin bajas  
-• Favorito de las casas: Santa Clara @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.7: total +9.5 47% · Santa Clara +5.5 35% · Guimaraes +4.5 49%  
-Tarjetas 2.9 - 2.9: total +5.5 51% · Santa Clara +2.5 55% · Guimaraes +2.5 56%  
-Faltas 15.6 - 16.5: total +26.5 81% · Santa Clara +13.5 68% · Guimaraes +13.5 74%  
-Tiros a puerta 3.9 - 3.3: total +8.5 30% · Santa Clara +4.5 35% · Guimaraes +3.5 41%  
-🧩 Crear apuesta: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara → prob. 39%, cuota justa 2.55 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles + Más de 2.5 tarjetas de Guimaraes → prob. 16%, cuota justa 6.22  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 41% · ventaja -4%  
-
-## Santa Clara vs Guimaraes — 20/12 · 21:30
-
-👀 candidata · 🇵🇹 Primeira Liga · **Menos de 5.5 córners de Guimaraes** @ **1.49** (Unibet) · prob 64% vs casas 62% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.24 - 0.93)  
-1 42% · X 30% · 2 28%  
-1X 72% · X2 58% · 12 70%  
-+1.5 64% · +2.5 37% · +3.5 17% · Ambos marcan 44%  
-Marcadores: 1-1 14% · 1-0 14% · 0-0 12% · 0-1 10%  
-🔎 **Claves**  
-• Forma: Santa Clara ✅❌✅➖❌ | Guimaraes ➖❌➖➖✅  
-• H2H: 14 desde 2018: 4V-2E-8D · 2.1 goles/partido · +2.5 en 29%  
-• Bajas: Santa Clara: 4 fuera, 1 duda (Pedro Pacheco, Lucas Franca, Matheus Nunes); Guimaraes: sin bajas  
-• Favorito de las casas: Santa Clara @ 2.38  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 4.7: total +9.5 47% · Santa Clara +5.5 35% · Guimaraes +4.5 49%  
-Tarjetas 2.9 - 2.9: total +5.5 51% · Santa Clara +2.5 55% · Guimaraes +2.5 56%  
-Faltas 15.6 - 16.5: total +26.5 81% · Santa Clara +13.5 68% · Guimaraes +13.5 74%  
-Tiros a puerta 3.9 - 3.3: total +8.5 30% · Santa Clara +4.5 35% · Guimaraes +3.5 41%  
-🧩 Crear apuesta: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara → prob. 39%, cuota justa 2.55 (solo vale si la casa paga más)  
-🚀 Combinada larga: Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles + Más de 2.5 tarjetas de Guimaraes → prob. 16%, cuota justa 6.22  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles): cuota Unibet aprox. 2.34 (producto de piernas) · prob. 41% · ventaja -4%  
+Actualizado 20/12/2026 22:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Trabzonspor vs Kocaelispor — 21/12 · 18:00
 
@@ -772,6 +590,156 @@ Tiros a puerta 6.0 - 4.1: total +9.5 54% · Chelsea +5.5 53% · Aston Villa +4.5
 
 - ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.86 - 1.50)  
+1 15% · X 26% · 2 59%  
+1X 41% · X2 85% · 12 74%  
++1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 45%  
+Marcadores: 0-1 14% · 1-1 13% · 0-2 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Famalicao ❌✅❌✅➖ | Porto ✅✅✅➖✅  
+• H2H: 14 desde 2019: 1V-3E-10D · 3.6 goles/partido · +2.5 en 86%  
+• Bajas: Famalicao: 1 fuera, 2 duda (Otar Mamageishvili); Porto: 2 fuera, 2 duda (Nehuen Perez, Dominik Prpic)  
+• Favorito de las casas: Porto @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 3.7 - 6.1: total +9.5 52% · Famalicao +5.5 20% · Porto +4.5 67%  
+Tarjetas 2.6 - 2.4: total +5.5 38% · Famalicao +2.5 48% · Porto +2.5 43%  
+Faltas 12.7 - 15.7: total +26.5 61% · Famalicao +13.5 39% · Porto +13.5 68%  
+Tiros a puerta 3.0 - 5.1: total +8.5 42% · Famalicao +4.5 19% · Porto +3.5 72%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Famalicao + Menos de 5.5 córners de Famalicao + Más de 13.5 faltas de Porto → prob. 46%, cuota justa 2.16 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Famalicao + Menos de 5.5 córners de Famalicao + Más de 13.5 faltas de Porto + Menos de 5.5 tarjetas + Menos de 2.5 goles → prob. 17%, cuota justa 6.02  
+
+## Famalicao vs Porto — 21/12 · 21:45
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 2.5 córners de Famalicao** @ **1.50** (Unibet) · prob 64% vs casas 61% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.86 - 1.50)  
+1 15% · X 26% · 2 59%  
+1X 41% · X2 85% · 12 74%  
++1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 45%  
+Marcadores: 0-1 14% · 1-1 13% · 0-2 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Famalicao ❌✅❌✅➖ | Porto ✅✅✅➖✅  
+• H2H: 14 desde 2019: 1V-3E-10D · 3.6 goles/partido · +2.5 en 86%  
+• Bajas: Famalicao: 1 fuera, 2 duda (Otar Mamageishvili); Porto: 2 fuera, 2 duda (Nehuen Perez, Dominik Prpic)  
+• Favorito de las casas: Porto @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 3.7 - 6.1: total +9.5 52% · Famalicao +5.5 20% · Porto +4.5 67%  
+Tarjetas 2.6 - 2.4: total +5.5 38% · Famalicao +2.5 48% · Porto +2.5 43%  
+Faltas 12.7 - 15.7: total +26.5 61% · Famalicao +13.5 39% · Porto +13.5 68%  
+Tiros a puerta 3.0 - 5.1: total +8.5 42% · Famalicao +4.5 19% · Porto +3.5 72%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Famalicao + Menos de 5.5 córners de Famalicao + Más de 13.5 faltas de Porto → prob. 46%, cuota justa 2.16 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Famalicao + Menos de 5.5 córners de Famalicao + Más de 13.5 faltas de Porto + Menos de 5.5 tarjetas + Menos de 2.5 goles → prob. 17%, cuota justa 6.02  
+
+## Famalicao vs Porto — 21/12 · 21:45
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 4.5 córners de Famalicao** @ **1.32** (Unibet) · prob 68% vs casas 69% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.86 - 1.50)  
+1 15% · X 26% · 2 59%  
+1X 41% · X2 85% · 12 74%  
++1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 45%  
+Marcadores: 0-1 14% · 1-1 13% · 0-2 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Famalicao ❌✅❌✅➖ | Porto ✅✅✅➖✅  
+• H2H: 14 desde 2019: 1V-3E-10D · 3.6 goles/partido · +2.5 en 86%  
+• Bajas: Famalicao: 1 fuera, 2 duda (Otar Mamageishvili); Porto: 2 fuera, 2 duda (Nehuen Perez, Dominik Prpic)  
+• Favorito de las casas: Porto @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 3.7 - 6.1: total +9.5 52% · Famalicao +5.5 20% · Porto +4.5 67%  
+Tarjetas 2.6 - 2.4: total +5.5 38% · Famalicao +2.5 48% · Porto +2.5 43%  
+Faltas 12.7 - 15.7: total +26.5 61% · Famalicao +13.5 39% · Porto +13.5 68%  
+Tiros a puerta 3.0 - 5.1: total +8.5 42% · Famalicao +4.5 19% · Porto +3.5 72%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Famalicao + Menos de 5.5 córners de Famalicao + Más de 13.5 faltas de Porto → prob. 46%, cuota justa 2.16 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Famalicao + Menos de 5.5 córners de Famalicao + Más de 13.5 faltas de Porto + Menos de 5.5 tarjetas + Menos de 2.5 goles → prob. 17%, cuota justa 6.02  
+
+## Famalicao vs Porto — 21/12 · 21:45
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 7.5 córners** @ **1.32** (Unibet) · prob 72% vs casas 69% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.86 - 1.50)  
+1 15% · X 26% · 2 59%  
+1X 41% · X2 85% · 12 74%  
++1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 45%  
+Marcadores: 0-1 14% · 1-1 13% · 0-2 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Famalicao ❌✅❌✅➖ | Porto ✅✅✅➖✅  
+• H2H: 14 desde 2019: 1V-3E-10D · 3.6 goles/partido · +2.5 en 86%  
+• Bajas: Famalicao: 1 fuera, 2 duda (Otar Mamageishvili); Porto: 2 fuera, 2 duda (Nehuen Perez, Dominik Prpic)  
+• Favorito de las casas: Porto @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 3.7 - 6.1: total +9.5 52% · Famalicao +5.5 20% · Porto +4.5 67%  
+Tarjetas 2.6 - 2.4: total +5.5 38% · Famalicao +2.5 48% · Porto +2.5 43%  
+Faltas 12.7 - 15.7: total +26.5 61% · Famalicao +13.5 39% · Porto +13.5 68%  
+Tiros a puerta 3.0 - 5.1: total +8.5 42% · Famalicao +4.5 19% · Porto +3.5 72%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Famalicao + Menos de 5.5 córners de Famalicao + Más de 13.5 faltas de Porto → prob. 46%, cuota justa 2.16 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Famalicao + Menos de 5.5 córners de Famalicao + Más de 13.5 faltas de Porto + Menos de 5.5 tarjetas + Menos de 2.5 goles → prob. 17%, cuota justa 6.02  
+
+## Famalicao vs Porto — 21/12 · 21:45
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 10.5 córners** @ **1.48** (Unibet) · prob 61% vs casas 62% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.86 - 1.50)  
+1 15% · X 26% · 2 59%  
+1X 41% · X2 85% · 12 74%  
++1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 45%  
+Marcadores: 0-1 14% · 1-1 13% · 0-2 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Famalicao ❌✅❌✅➖ | Porto ✅✅✅➖✅  
+• H2H: 14 desde 2019: 1V-3E-10D · 3.6 goles/partido · +2.5 en 86%  
+• Bajas: Famalicao: 1 fuera, 2 duda (Otar Mamageishvili); Porto: 2 fuera, 2 duda (Nehuen Perez, Dominik Prpic)  
+• Favorito de las casas: Porto @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 3.7 - 6.1: total +9.5 52% · Famalicao +5.5 20% · Porto +4.5 67%  
+Tarjetas 2.6 - 2.4: total +5.5 38% · Famalicao +2.5 48% · Porto +2.5 43%  
+Faltas 12.7 - 15.7: total +26.5 61% · Famalicao +13.5 39% · Porto +13.5 68%  
+Tiros a puerta 3.0 - 5.1: total +8.5 42% · Famalicao +4.5 19% · Porto +3.5 72%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Famalicao + Menos de 5.5 córners de Famalicao + Más de 13.5 faltas de Porto → prob. 46%, cuota justa 2.16 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Famalicao + Menos de 5.5 córners de Famalicao + Más de 13.5 faltas de Porto + Menos de 5.5 tarjetas + Menos de 2.5 goles → prob. 17%, cuota justa 6.02  
+
+## Famalicao vs Porto — 21/12 · 21:45
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 4.5 córners de Porto** @ **1.40** (Unibet) · prob 66% vs casas 65% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 0.86 - 1.50)  
+1 15% · X 26% · 2 59%  
+1X 41% · X2 85% · 12 74%  
++1.5 69% · +2.5 42% · +3.5 21% · Ambos marcan 45%  
+Marcadores: 0-1 14% · 1-1 13% · 0-2 11% · 0-0 10%  
+🔎 **Claves**  
+• Forma: Famalicao ❌✅❌✅➖ | Porto ✅✅✅➖✅  
+• H2H: 14 desde 2019: 1V-3E-10D · 3.6 goles/partido · +2.5 en 86%  
+• Bajas: Famalicao: 1 fuera, 2 duda (Otar Mamageishvili); Porto: 2 fuera, 2 duda (Nehuen Perez, Dominik Prpic)  
+• Favorito de las casas: Porto @ 1.46  
+📐 **Estadísticas esperadas**  
+Córners 3.7 - 6.1: total +9.5 52% · Famalicao +5.5 20% · Porto +4.5 67%  
+Tarjetas 2.6 - 2.4: total +5.5 38% · Famalicao +2.5 48% · Porto +2.5 43%  
+Faltas 12.7 - 15.7: total +26.5 61% · Famalicao +13.5 39% · Porto +13.5 68%  
+Tiros a puerta 3.0 - 5.1: total +8.5 42% · Famalicao +4.5 19% · Porto +3.5 72%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Famalicao + Menos de 5.5 córners de Famalicao + Más de 13.5 faltas de Porto → prob. 46%, cuota justa 2.16 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Famalicao + Menos de 5.5 córners de Famalicao + Más de 13.5 faltas de Porto + Menos de 5.5 tarjetas + Menos de 2.5 goles → prob. 17%, cuota justa 6.02  
+
+## Famalicao vs Porto — 21/12 · 21:45
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 6.5 córners de Porto** @ **1.57** (Unibet) · prob 59% vs casas 58% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 0.86 - 1.50)  
 1 15% · X 26% · 2 59%  
