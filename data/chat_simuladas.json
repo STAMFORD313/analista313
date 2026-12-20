@@ -6689,7 +6689,10 @@
     "away": "Jacksonville Jaguars",
     "txt": "Gana Jacksonville Jaguars",
     "odds": 2.76,
-    "p": 0.43959000000000004
+    "p": 0.43959000000000004,
+    "ok": true,
+    "por": "ganó Jacksonville Jaguars 16-10",
+    "clv": -0.044
    },
    {
     "src": "espn:nfl",
