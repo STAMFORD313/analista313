@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 20/12/2026 15:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 20/12/2026 16:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## ZORO vs Firminho — 20/12 · 15:49
+## dani vs SpeciAL — 20/12 · 16:10
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Empate** @ **5.75** (Unibet) · prob 18% vs casas 15% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana SpeciAL** @ **3.10** (Unibet) · prob 43% vs casas 28% · ventaja +34%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +34% (mín. 17% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 110.726 partidos)  
+Goles esperados: dani 2.86 · SpeciAL 3.16  
+Ganador: dani 38% · empate 19% · SpeciAL 43%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap SpeciAL: −1.5 31% · −2.5 18%  
+🔎 **Claves**  
+• Forma: dani ❌❌❌✅❌ | SpeciAL ❌✅✅❌✅  
+• Partidos: dani 339 | SpeciAL 1390  
+• Liga: Serie A  
+• Unibet: 1 1.62 · X 5.00 · 2 3.10 (sin margen 54%/18%/28%) · ventaja +34%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.10 (+34%) · Paf España 3.10 (+34%)  
+
+## vivienne vs Bjela — 20/12 · 16:10
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **5.60** (Unibet) · prob 20% vs casas 16% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 110.694 partidos)  
-Goles esperados: ZORO 3.10 · Firminho 3.08  
-Ganador: ZORO 41% · empate 18% · Firminho 41%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap ZORO: −1.5 27% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 110.726 partidos)  
+Goles esperados: vivienne 2.54 · Bjela 2.78  
+Ganador: vivienne 35% · empate 20% · Bjela 45%  
+Total: más de 5.5 goles 44% · menos 56%  
+Hándicap Bjela: −1.5 29% · −2.5 16%  
 🔎 **Claves**  
-• Forma: ZORO ✅❌✅✅❌ | Firminho ❌✅❌✅✅  
-• Partidos: ZORO 1312 | Firminho 1423  
-• Liga: Europa League  
-• Unibet: 1 2.25 · X 5.75 · 2 1.92 (sin margen 39%/15%/46%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.75 (+6%) · Paf España 5.75 (+6%)  
+• Forma: vivienne ❌➖❌❌✅ | Bjela ❌✅✅✅✅  
+• Partidos: vivienne 1309 | Bjela 1343  
+• Liga: Serie A  
+• Unibet: 1 2.23 · X 5.60 · 2 1.96 (sin margen 39%/16%/45%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.60 (+12%) · Paf España 5.60 (+12%)  
 
-## Animal vs lzrn — 20/12 · 16:04
+## lzrn vs Maki — 20/12 · 16:16
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Animal** @ **1.89** (Unibet) · prob 62% vs casas 46% · ventaja +18%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Maki** @ **1.87** (Unibet) · prob 62% vs casas 47% · ventaja +17%
 
-- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 110.694 partidos)  
-Goles esperados: Animal 4.23 · lzrn 3.02  
-Ganador: Animal 62% · empate 15% · lzrn 23%  
-Total: más de 7.5 goles 44% · menos 56%  
-Hándicap Animal: −1.5 45% · −2.5 31%  
+📊 **Escenarios** (Poisson por jugador, 110.726 partidos)  
+Goles esperados: lzrn 3.29 · Maki 4.56  
+Ganador: lzrn 23% · empate 14% · Maki 62%  
+Total: más de 7.5 goles 53% · menos 47%  
+Hándicap Maki: −1.5 46% · −2.5 32%  
 🔎 **Claves**  
-• Forma: Animal ❌✅➖➖❌ | lzrn ❌✅❌✅❌  
-• Partidos: Animal 1198 | lzrn 1221  
+• Forma: lzrn ✅❌✅❌✅ | Maki ❌❌❌✅✅  
+• Partidos: lzrn 1222 | Maki 1247  
 • Liga: Champions League B  
-• Unibet: 1 1.89 · X 4.25 · 2 2.60 (sin margen 46%/20%/33%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.89 (+18%) · Paf España 1.89 (+18%)  
+• Unibet: 1 2.50 · X 4.75 · 2 1.87 (sin margen 35%/18%/47%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.87 (+17%) · Paf España 1.87 (+17%)  
 
