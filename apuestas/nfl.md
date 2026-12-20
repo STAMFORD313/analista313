@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 20/12/2026 04:32 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 20/12/2026 05:04 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Green Bay Packers vs Miami Dolphins — 20/12 · 19:00
 
