@@ -1051,9 +1051,6 @@
   "cbb|2026-12-23|Sacramento State Hornets|Pacific Tigers",
   "cbb|2026-12-23|Seattle U Redhawks|UC Davis Aggies",
   "cbb|2026-12-23|Hawai'i Rainbow Warriors|Alabama State Hornets",
-  "fc|2427067",
-  "fc|2427072",
-  "fc|2427071",
   "fc|2428130",
   "fc|2427074",
   "fc|2427073",
@@ -2053,7 +2050,10 @@
   "fc|2438836",
   "fc|2438840",
   "fc|2439126",
-  "fc|2439508"
+  "fc|2439508",
+  "fc|2439510",
+  "fc|2439509",
+  "fc|2439125"
  ],
  "signals": [
   {
@@ -6362,30 +6362,6 @@
    "bajas": "Buffalo Bills: 2 fuera, 23 duda (Joshua Palmer, Dee Alford); Chicago Bears: 5 fuera, 20 duda (Cole Kmet, Hayden Large, Stephen Carlson)",
    "considered": true,
    "placed": false
-  },
-  {
-   "market": "H",
-   "pick": "tizzy",
-   "odds": 1.27,
-   "book": "cuota justa (sin casa)",
-   "implied": 0.788,
-   "edge": 0.0,
-   "p": 0.788,
-   "key": "fc|2434531",
-   "match": "tizzy vs Nightxx",
-   "start": "2026-12-17T02:15:00+00:00",
-   "league": "🎮⚽ FC 27 · Champions League B",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle tizzy vs Nightxx (Champions League B): goles esperados 4.72-2.28, 1X2 79%/11%/10%. Sin cuotas de casa.",
-   "captured": "2026-12-17T00:26",
-   "version": "eaf4b0c",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "7-1",
-   "result": true,
-   "close_p": null,
-   "logged": true
   },
   {
    "market": "H",
@@ -42329,25 +42305,16 @@
    "start": "2026-12-20T02:15:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 110.009 partidos)",
-    "Goles esperados: kkikus 1.60 · tizzy 5.24",
-    "Ganador: kkikus 3% · empate 5% · tizzy 92%",
-    "Total: más de 6.5 goles 52% · menos 48%",
-    "Hándicap tizzy: −1.5 79% · −2.5 66%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: kkikus ❌❌➖❌❌ | tizzy ✅✅✅✅➖",
-    "• Partidos: kkikus 1716 | tizzy 950",
-    "• Liga: Champions League B",
-    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
-   ],
    "context": "EA FC Esoccer Battle kkikus vs tizzy (Champions League B): goles esperados 1.60-5.24, 1X2 3%/5%/92%. Sin cuotas de casa.",
    "captured": "2026-12-20T00:29",
    "version": "7ae6041",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -42437,20 +42404,6 @@
    "start": "2026-12-20T02:28:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 110.074 partidos)",
-    "Goles esperados: kirman 2.93 · hrk 2.81",
-    "Ganador: kirman 42% · empate 19% · hrk 39%",
-    "Total: más de 5.5 goles 51% · menos 49%",
-    "Hándicap kirman: −1.5 28% · −2.5 16%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: kirman ✅✅✅➖❌ | hrk ❌✅➖➖✅",
-    "• Partidos: kirman 1204 | hrk 1360",
-    "• Liga: Champions League A",
-    "• Unibet: 1 1.70 · X 4.20 · 2 3.20 (sin margen 52%/21%/27%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 3.20 (+24%) · Paf España 3.20 (+24%)"
-   ],
    "context": "EA FC Esoccer Battle kirman vs hrk (Champions League A): goles esperados 2.93-2.81, 1X2 42%/19%/39%. Sin cuotas de casa.",
    "captured": "2026-12-20T02:07",
    "version": "3d3e521",
@@ -52312,8 +52265,6 @@
  "paper_sent": "2026-12-20T01:01:13.410251+00:00",
  "sgp_res_n": 2437,
  "nba_props_ok": [
-  "nba|2026-11-05|Sacramento Kings|Los Angeles Lakers",
-  "nba|2026-11-05|LA Clippers|Miami Heat",
   "nba|2026-11-06|Phoenix Suns|Orlando Magic",
   "nba|2026-11-06|Golden State Warriors|Miami Heat",
   "nba|2026-11-07|Cleveland Cavaliers|Philadelphia 76ers",
@@ -52611,7 +52562,9 @@
   "nba|2026-12-20|Toronto Raptors|Houston Rockets",
   "nba|2026-12-20|Memphis Grizzlies|Phoenix Suns",
   "nba|2026-12-20|Cleveland Cavaliers|Utah Jazz",
-  "nba|2026-12-20|Miami Heat|Sacramento Kings"
+  "nba|2026-12-20|Miami Heat|Sacramento Kings",
+  "nba|2026-12-20|Brooklyn Nets|Washington Wizards",
+  "nba|2026-12-21|New Orleans Pelicans|San Antonio Spurs"
  ],
  "radar_date": "2026-12-19",
  "sgp_res_sent": "2026-12-20T00:29:13.845790+00:00"

@@ -110073,3 +110073,20 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2438833,2026-12-20T01:52:00Z,265637,Champions League A,KravaRK,hrk,3.0,4.0
 2438834,2026-12-20T01:52:00Z,265637,Champions League A,Skif,kirman,4.0,0.0
 2439763,2026-12-20T01:50:00Z,265668,LaLiga 2x6,Kosta,zaha,4.0,5.0
+2439501,2026-12-20T02:00:00Z,265661,World Cup B,w1nkos,Totti,2.0,3.0
+2439502,2026-12-20T02:00:00Z,265661,World Cup B,Maxa,Pavlinho19,4.0,1.0
+2439503,2026-12-20T02:12:00Z,265661,World Cup B,Totti,Maxa,2.0,2.0
+2439504,2026-12-20T02:12:00Z,265661,World Cup B,Ganger_29,w1nkos,5.0,3.0
+2439119,2026-12-20T02:03:00Z,265627,Champions League B,kkikus,Nightxx,0.0,4.0
+2439120,2026-12-20T02:03:00Z,265627,Champions League B,goldfer,tizzy,0.0,0.0
+2439121,2026-12-20T02:15:00Z,265627,Champions League B,kkikus,tizzy,2.0,2.0
+2439122,2026-12-20T02:15:00Z,265627,Champions League B,Simaponika,Nightxx,2.0,2.0
+2439677,2026-12-20T02:07:00Z,265616,Volta International A,Uruchi,Sheva,2.0,1.0
+2439678,2026-12-20T02:07:00Z,265616,Volta International A,bucho55,Bob,5.0,4.0
+2439679,2026-12-20T02:16:00Z,265616,Volta International A,Bob,Uruchi,1.0,2.0
+2439680,2026-12-20T02:16:00Z,265616,Volta International A,Sheva,fantazer,1.0,4.0
+2438835,2026-12-20T02:04:00Z,265637,Champions League A,kirman,KravaRK,2.0,4.0
+2438836,2026-12-20T02:04:00Z,265637,Champions League A,hrk,curuza,3.0,4.0
+2438837,2026-12-20T02:16:00Z,265637,Champions League A,curuza,kirman,2.0,3.0
+2438838,2026-12-20T02:16:00Z,265637,Champions League A,KravaRK,Skif,3.0,6.0
+2439764,2026-12-20T02:08:00Z,265668,LaLiga 2x6,Kosta,nicky,6.0,2.0

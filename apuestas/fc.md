@@ -1,43 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 20/12/2026 03:07 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## kkikus vs tizzy — 20/12 · 03:15
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.08** (cuota justa (sin casa)) · prob 92% vs casas 92% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 110.009 partidos)  
-Goles esperados: kkikus 1.60 · tizzy 5.24  
-Ganador: kkikus 3% · empate 5% · tizzy 92%  
-Total: más de 6.5 goles 52% · menos 48%  
-Hándicap tizzy: −1.5 79% · −2.5 66%  
-🔎 **Claves**  
-• Forma: kkikus ❌❌➖❌❌ | tizzy ✅✅✅✅➖  
-• Partidos: kkikus 1716 | tizzy 950  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## kirman vs hrk — 20/12 · 03:28
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana hrk** @ **3.20** (Unibet) · prob 39% vs casas 27% · ventaja +24%
-
-- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 110.074 partidos)  
-Goles esperados: kirman 2.93 · hrk 2.81  
-Ganador: kirman 42% · empate 19% · hrk 39%  
-Total: más de 5.5 goles 51% · menos 49%  
-Hándicap kirman: −1.5 28% · −2.5 16%  
-🔎 **Claves**  
-• Forma: kirman ✅✅✅➖❌ | hrk ❌✅➖➖✅  
-• Partidos: kirman 1204 | hrk 1360  
-• Liga: Champions League A  
-• Unibet: 1 1.70 · X 4.20 · 2 3.20 (sin margen 52%/21%/27%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.20 (+24%) · Paf España 3.20 (+24%)  
+Actualizado 20/12/2026 03:33 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## w1nkos vs Maxa — 20/12 · 03:36
 
