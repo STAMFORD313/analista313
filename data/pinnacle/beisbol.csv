@@ -593,12 +593,12 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1642170269,2026-12-20 00:00:00+00:00,Mexican Pacific League,Venados de Mazatlan,Tomateros de Culiacan,moneyline,,2.5,1.4785,,,,2026-12-19 23:27:40.024038+00:00
 1642170269,2026-12-20 00:00:00+00:00,Mexican Pacific League,Venados de Mazatlan,Tomateros de Culiacan,spread,1.5,1.9615,1.7874,,,,2026-12-19 23:27:40.024038+00:00
 1642170269,2026-12-20 00:00:00+00:00,Mexican Pacific League,Venados de Mazatlan,Tomateros de Culiacan,total,9.5,,,,1.9174,1.8264,2026-12-19 23:27:40.024038+00:00
-1642177271,2026-12-20 01:00:00+00:00,Mexican Pacific League,Mayos de Navojoa,Caneros De Los Mochis,moneyline,,2.55,1.4608,,,,2026-12-20 00:28:15.371035+00:00
-1642177271,2026-12-20 01:00:00+00:00,Mexican Pacific League,Mayos de Navojoa,Caneros De Los Mochis,spread,1.5,2.02,1.7407,,,,2026-12-20 00:28:15.371035+00:00
-1642177271,2026-12-20 01:00:00+00:00,Mexican Pacific League,Mayos de Navojoa,Caneros De Los Mochis,total,9.5,,,,1.8621,1.8772,2026-12-20 00:28:15.371035+00:00
 1642177272,2026-12-20 01:00:00+00:00,Mexican Pacific League,Jaguares de Nayarit,Yaquis de Obregon,moneyline,,1.9901,1.7634,,,,2026-12-20 00:28:15.371035+00:00
 1642177272,2026-12-20 01:00:00+00:00,Mexican Pacific League,Jaguares de Nayarit,Yaquis de Obregon,spread,1.5,1.6711,2.12,,,,2026-12-20 00:28:15.371035+00:00
 1642177272,2026-12-20 01:00:00+00:00,Mexican Pacific League,Jaguares de Nayarit,Yaquis de Obregon,total,10.5,,,,1.8475,1.8929,2026-12-20 00:28:15.371035+00:00
-1642177280,2026-12-20 02:00:00+00:00,Mexican Pacific League,Aguilas de Mexicali,Algodonerose Guasave,moneyline,,1.8333,1.9091,,,,2026-12-20 00:28:15.371035+00:00
-1642177280,2026-12-20 02:00:00+00:00,Mexican Pacific League,Aguilas de Mexicali,Algodonerose Guasave,spread,-1.5,2.6,1.4444,,,,2026-12-20 00:28:15.371035+00:00
-1642177280,2026-12-20 02:00:00+00:00,Mexican Pacific League,Aguilas de Mexicali,Algodonerose Guasave,total,9.5,,,,1.8929,1.8475,2026-12-20 00:28:15.371035+00:00
+1642177271,2026-12-20 01:00:00+00:00,Mexican Pacific League,Mayos de Navojoa,Caneros De Los Mochis,moneyline,,2.55,1.4608,,,,2026-12-20 00:59:19.208078+00:00
+1642177271,2026-12-20 01:00:00+00:00,Mexican Pacific League,Mayos de Navojoa,Caneros De Los Mochis,spread,1.5,2.02,1.7407,,,,2026-12-20 00:59:19.208078+00:00
+1642177271,2026-12-20 01:00:00+00:00,Mexican Pacific League,Mayos de Navojoa,Caneros De Los Mochis,total,9.5,,,,1.8621,1.8772,2026-12-20 00:59:19.208078+00:00
+1642177280,2026-12-20 02:00:00+00:00,Mexican Pacific League,Aguilas de Mexicali,Algodonerose Guasave,moneyline,,1.8333,1.9091,,,,2026-12-20 00:59:19.208078+00:00
+1642177280,2026-12-20 02:00:00+00:00,Mexican Pacific League,Aguilas de Mexicali,Algodonerose Guasave,spread,-1.5,2.6,1.4444,,,,2026-12-20 00:59:19.208078+00:00
+1642177280,2026-12-20 02:00:00+00:00,Mexican Pacific League,Aguilas de Mexicali,Algodonerose Guasave,total,9.5,,,,1.8929,1.8475,2026-12-20 00:59:19.208078+00:00
