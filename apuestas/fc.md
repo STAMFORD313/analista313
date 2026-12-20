@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 20/12/2026 23:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 21/12/2026 00:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## reddevil vs tizzy — 21/12 · 00:17
 
