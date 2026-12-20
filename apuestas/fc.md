@@ -1,63 +1,63 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 20/12/2026 19:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 20/12/2026 19:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## SpeciAL vs dani — 20/12 · 19:40
+## Animal vs llulle — 20/12 · 20:10
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana SpeciAL** @ **2.95** (Unibet) · prob 39% vs casas 30% · ventaja +16%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Animal** @ **1.87** (Unibet) · prob 60% vs casas 46% · ventaja +12%
 
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 110.909 partidos)  
-Goles esperados: SpeciAL 3.03 · dani 2.98  
-Ganador: SpeciAL 39% · empate 19% · dani 42%  
-Total: más de 6.5 goles 40% · menos 60%  
-Hándicap SpeciAL: −1.5 27% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 110.919 partidos)  
+Goles esperados: Animal 3.45 · llulle 2.48  
+Ganador: Animal 60% · empate 17% · llulle 23%  
+Total: más de 5.5 goles 54% · menos 46%  
+Hándicap Animal: −1.5 41% · −2.5 26%  
 🔎 **Claves**  
-• Forma: SpeciAL ❌✅➖❌❌ | dani ✅❌❌✅➖  
-• Partidos: SpeciAL 1403 | dani 351  
-• Liga: Europa League  
-• Unibet: 1 2.95 · X 5.50 · 2 1.63 (sin margen 30%/16%/54%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.95 (+16%) · Paf España 2.95 (+16%)  
+• Forma: Animal ❌✅❌➖➖ | llulle ❌❌✅✅➖  
+• Partidos: Animal 1214 | llulle 1312  
+• Liga: Premier League  
+• Unibet: 1 1.87 · X 3.60 · 2 2.95 (sin margen 46%/24%/29%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.87 (+11%) · Paf España 1.87 (+11%)  
 
-## Bjela vs vivienne — 20/12 · 19:40
+## Shinobu vs kanufriev — 20/12 · 20:20
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Empate** @ **5.40** (Unibet) · prob 20% vs casas 16% · ventaja +8%
+👀 candidata · 🎮⚽ FC 27 · Copa America · **Empate** @ **6.50** (Unibet) · prob 18% vs casas 14% · ventaja +14%
 
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +14% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 110.909 partidos)  
-Goles esperados: Bjela 2.75 · vivienne 2.52  
-Ganador: Bjela 46% · empate 20% · vivienne 34%  
-Total: más de 5.5 goles 43% · menos 57%  
-Hándicap Bjela: −1.5 28% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 110.919 partidos)  
+Goles esperados: Shinobu 2.96 · kanufriev 3.47  
+Ganador: Shinobu 31% · empate 17% · kanufriev 52%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap kanufriev: −1.5 34% · −2.5 21%  
 🔎 **Claves**  
-• Forma: Bjela ➖✅✅➖❌ | vivienne ✅❌✅➖✅  
-• Partidos: Bjela 1356 | vivienne 1322  
-• Liga: Europa League  
-• Unibet: 1 1.93 · X 5.40 · 2 2.28 (sin margen 45%/16%/38%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.40 (+8%) · Paf España 5.40 (+8%)  
+• Forma: Shinobu ✅✅✅❌✅ | kanufriev ✅➖✅❌✅  
+• Partidos: Shinobu 2358 | kanufriev 717  
+• Liga: Copa America  
+• Unibet: 1 2.95 · X 6.50 · 2 1.56 (sin margen 30%/14%/57%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.50 (+14%) · Paf España 6.50 (+14%)  
 
-## ivke vs aguuero — 20/12 · 19:48
+## Linox vs DEKSON — 20/12 · 20:31
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana ivke** @ **2.02** (Unibet) · prob 54% vs casas 44% · ventaja +9%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **5.00** (Unibet) · prob 23% vs casas 18% · ventaja +16%
 
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 110.909 partidos)  
-Goles esperados: ivke 4.30 · aguuero 3.58  
-Ganador: ivke 54% · empate 15% · aguuero 31%  
-Total: más de 7.5 goles 53% · menos 47%  
-Hándicap ivke: −1.5 39% · −2.5 26%  
+📊 **Escenarios** (Poisson por jugador, 110.919 partidos)  
+Goles esperados: Linox 2.16 · DEKSON 1.95  
+Ganador: Linox 43% · empate 23% · DEKSON 34%  
+Total: más de 4.5 goles 39% · menos 61%  
+Hándicap Linox: −1.5 25% · −2.5 12%  
 🔎 **Claves**  
-• Forma: ivke ➖❌✅✅✅ | aguuero ❌❌❌❌✅  
-• Partidos: ivke 192 | aguuero 439  
-• Liga: Champions League B 2x6  
-• Unibet: 1 2.02 · X 6.00 · 2 2.10 (sin margen 44%/15%/42%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.02 (+9%) · Paf España 2.02 (+9%)  
+• Forma: Linox ❌➖❌✅✅ | DEKSON ✅➖❌❌❌  
+• Partidos: Linox 1309 | DEKSON 929  
+• Liga: Serie A  
+• Unibet: 1 1.89 · X 5.00 · 2 2.43 (sin margen 46%/18%/36%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.00 (+16%) · Paf España 5.00 (+16%)  
 
 ## kobak.jk vs astroboy — 20/12 · 20:44
 

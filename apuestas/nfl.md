@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 20/12/2026 19:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 20/12/2026 19:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Arizona Cardinals vs New York Jets — 20/12 · 22:05
 
