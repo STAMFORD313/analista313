@@ -6731,7 +6731,10 @@
     "away": "Polisportiva Ossese",
     "txt": "Gana Monastir",
     "odds": 2.3,
-    "p": 0.4455
+    "p": 0.4455,
+    "ok": true,
+    "por": "ganó Monastir, acabó 2-0",
+    "clv": -0.028
    },
    {
     "src": "espn:nba",
