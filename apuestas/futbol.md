@@ -1,545 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 20/12/2026 20:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Atalanta vs Napoli — 20/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Gana Atalanta** @ **2.55** (Bet365) · prob 38% vs casas 38% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.42)  
-1 35% · X 29% · 2 37%  
-1X 63% · X2 65% · 12 71%  
-+1.5 76% · +2.5 51% · +3.5 28% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Atalanta ✅➖✅➖✅ | Napoli ➖✅➖❌➖  
-• H2H: 36 desde 2007: 14V-5E-17D · 3.1 goles/partido · +2.5 en 61%  
-• Bajas: Atalanta: 2 fuera, 1 duda (Marco Carnesecchi, Isak Hien); Napoli: 3 fuera, 4 duda (Antonio Vergara, Alex Meret, A. Buongiorno)  
-• Favorito de las casas: Atalanta @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 4.4: total +9.5 46% · Atalanta +5.5 38% · Napoli +4.5 44%  
-Tarjetas 1.5 - 1.5: total +3.5 36% · Atalanta +1.5 45% · Napoli +2.5 19%  
-Faltas 10.1 - 9.0: total +22.5 23% · Atalanta +11.5 32% · Napoli +11.5 21%  
-Tiros a puerta 5.0 - 4.7: total +9.5 49% · Atalanta +5.5 38% · Napoli +4.5 49%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta → prob. 29%, cuota justa 3.51  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta): cuota Unibet aprox. 3.26 (producto de piernas) · prob. 35% · ventaja +15% → 1 u en la banca de simulación  
-
-## Atalanta vs Napoli — 20/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Más de 2.5 córners de Atalanta** @ **1.13** (Unibet) · prob 81% vs casas 81% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.42)  
-1 35% · X 29% · 2 37%  
-1X 63% · X2 65% · 12 71%  
-+1.5 76% · +2.5 51% · +3.5 28% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Atalanta ✅➖✅➖✅ | Napoli ➖✅➖❌➖  
-• H2H: 36 desde 2007: 14V-5E-17D · 3.1 goles/partido · +2.5 en 61%  
-• Bajas: Atalanta: 2 fuera, 1 duda (Marco Carnesecchi, Isak Hien); Napoli: 3 fuera, 4 duda (Antonio Vergara, Alex Meret, A. Buongiorno)  
-• Favorito de las casas: Atalanta @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 4.4: total +9.5 46% · Atalanta +5.5 38% · Napoli +4.5 44%  
-Tarjetas 1.5 - 1.5: total +3.5 36% · Atalanta +1.5 45% · Napoli +2.5 19%  
-Faltas 10.1 - 9.0: total +22.5 23% · Atalanta +11.5 32% · Napoli +11.5 21%  
-Tiros a puerta 5.0 - 4.7: total +9.5 49% · Atalanta +5.5 38% · Napoli +4.5 49%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta → prob. 29%, cuota justa 3.51  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta): cuota Unibet aprox. 3.26 (producto de piernas) · prob. 35% · ventaja +15% → 1 u en la banca de simulación  
-
-## Atalanta vs Napoli — 20/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 5.5 córners de Atalanta** @ **1.58** (Unibet) · prob 60% vs casas 58% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.42)  
-1 35% · X 29% · 2 37%  
-1X 63% · X2 65% · 12 71%  
-+1.5 76% · +2.5 51% · +3.5 28% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Atalanta ✅➖✅➖✅ | Napoli ➖✅➖❌➖  
-• H2H: 36 desde 2007: 14V-5E-17D · 3.1 goles/partido · +2.5 en 61%  
-• Bajas: Atalanta: 2 fuera, 1 duda (Marco Carnesecchi, Isak Hien); Napoli: 3 fuera, 4 duda (Antonio Vergara, Alex Meret, A. Buongiorno)  
-• Favorito de las casas: Atalanta @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 4.4: total +9.5 46% · Atalanta +5.5 38% · Napoli +4.5 44%  
-Tarjetas 1.5 - 1.5: total +3.5 36% · Atalanta +1.5 45% · Napoli +2.5 19%  
-Faltas 10.1 - 9.0: total +22.5 23% · Atalanta +11.5 32% · Napoli +11.5 21%  
-Tiros a puerta 5.0 - 4.7: total +9.5 49% · Atalanta +5.5 38% · Napoli +4.5 49%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta → prob. 29%, cuota justa 3.51  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta): cuota Unibet aprox. 3.26 (producto de piernas) · prob. 35% · ventaja +15% → 1 u en la banca de simulación  
-
-## Atalanta vs Napoli — 20/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Más de 6.5 córners** @ **1.09** (Unibet) · prob 82% vs casas 84% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.42)  
-1 35% · X 29% · 2 37%  
-1X 63% · X2 65% · 12 71%  
-+1.5 76% · +2.5 51% · +3.5 28% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Atalanta ✅➖✅➖✅ | Napoli ➖✅➖❌➖  
-• H2H: 36 desde 2007: 14V-5E-17D · 3.1 goles/partido · +2.5 en 61%  
-• Bajas: Atalanta: 2 fuera, 1 duda (Marco Carnesecchi, Isak Hien); Napoli: 3 fuera, 4 duda (Antonio Vergara, Alex Meret, A. Buongiorno)  
-• Favorito de las casas: Atalanta @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 4.4: total +9.5 46% · Atalanta +5.5 38% · Napoli +4.5 44%  
-Tarjetas 1.5 - 1.5: total +3.5 36% · Atalanta +1.5 45% · Napoli +2.5 19%  
-Faltas 10.1 - 9.0: total +22.5 23% · Atalanta +11.5 32% · Napoli +11.5 21%  
-Tiros a puerta 5.0 - 4.7: total +9.5 49% · Atalanta +5.5 38% · Napoli +4.5 49%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta → prob. 29%, cuota justa 3.51  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta): cuota Unibet aprox. 3.26 (producto de piernas) · prob. 35% · ventaja +15% → 1 u en la banca de simulación  
-
-## Atalanta vs Napoli — 20/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 8.5 córners** @ **2.75** (Unibet) · prob 38% vs casas 33% · ventaja +3%
-
-- ❌ Valor: ventaja +3% (mín. 8% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.42)  
-1 35% · X 29% · 2 37%  
-1X 63% · X2 65% · 12 71%  
-+1.5 76% · +2.5 51% · +3.5 28% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Atalanta ✅➖✅➖✅ | Napoli ➖✅➖❌➖  
-• H2H: 36 desde 2007: 14V-5E-17D · 3.1 goles/partido · +2.5 en 61%  
-• Bajas: Atalanta: 2 fuera, 1 duda (Marco Carnesecchi, Isak Hien); Napoli: 3 fuera, 4 duda (Antonio Vergara, Alex Meret, A. Buongiorno)  
-• Favorito de las casas: Atalanta @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 4.4: total +9.5 46% · Atalanta +5.5 38% · Napoli +4.5 44%  
-Tarjetas 1.5 - 1.5: total +3.5 36% · Atalanta +1.5 45% · Napoli +2.5 19%  
-Faltas 10.1 - 9.0: total +22.5 23% · Atalanta +11.5 32% · Napoli +11.5 21%  
-Tiros a puerta 5.0 - 4.7: total +9.5 49% · Atalanta +5.5 38% · Napoli +4.5 49%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta → prob. 29%, cuota justa 3.51  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta): cuota Unibet aprox. 3.26 (producto de piernas) · prob. 35% · ventaja +15% → 1 u en la banca de simulación  
-
-## Atalanta vs Napoli — 20/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Más de 2.5 córners de Napoli** @ **1.14** (Unibet) · prob 78% vs casas 80% · ventaja -11%
-
-- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.42)  
-1 35% · X 29% · 2 37%  
-1X 63% · X2 65% · 12 71%  
-+1.5 76% · +2.5 51% · +3.5 28% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Atalanta ✅➖✅➖✅ | Napoli ➖✅➖❌➖  
-• H2H: 36 desde 2007: 14V-5E-17D · 3.1 goles/partido · +2.5 en 61%  
-• Bajas: Atalanta: 2 fuera, 1 duda (Marco Carnesecchi, Isak Hien); Napoli: 3 fuera, 4 duda (Antonio Vergara, Alex Meret, A. Buongiorno)  
-• Favorito de las casas: Atalanta @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 4.4: total +9.5 46% · Atalanta +5.5 38% · Napoli +4.5 44%  
-Tarjetas 1.5 - 1.5: total +3.5 36% · Atalanta +1.5 45% · Napoli +2.5 19%  
-Faltas 10.1 - 9.0: total +22.5 23% · Atalanta +11.5 32% · Napoli +11.5 21%  
-Tiros a puerta 5.0 - 4.7: total +9.5 49% · Atalanta +5.5 38% · Napoli +4.5 49%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta → prob. 29%, cuota justa 3.51  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta): cuota Unibet aprox. 3.26 (producto de piernas) · prob. 35% · ventaja +15% → 1 u en la banca de simulación  
-
-## Atalanta vs Napoli — 20/12 · 20:45
-
-👀 candidata · 🇮🇹 Serie A · **Menos de 3.5 córners de Napoli** @ **2.80** (Unibet) · prob 36% vs casas 33% · ventaja +2%
-
-- ❌ Valor: ventaja +2% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.28 - 1.42)  
-1 35% · X 29% · 2 37%  
-1X 63% · X2 65% · 12 71%  
-+1.5 76% · +2.5 51% · +3.5 28% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 0-1 9% · 1-2 9% · 1-0 8%  
-🔎 **Claves**  
-• Forma: Atalanta ✅➖✅➖✅ | Napoli ➖✅➖❌➖  
-• H2H: 36 desde 2007: 14V-5E-17D · 3.1 goles/partido · +2.5 en 61%  
-• Bajas: Atalanta: 2 fuera, 1 duda (Marco Carnesecchi, Isak Hien); Napoli: 3 fuera, 4 duda (Antonio Vergara, Alex Meret, A. Buongiorno)  
-• Favorito de las casas: Atalanta @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 5.0 - 4.4: total +9.5 46% · Atalanta +5.5 38% · Napoli +4.5 44%  
-Tarjetas 1.5 - 1.5: total +3.5 36% · Atalanta +1.5 45% · Napoli +2.5 19%  
-Faltas 10.1 - 9.0: total +22.5 23% · Atalanta +11.5 32% · Napoli +11.5 21%  
-Tiros a puerta 5.0 - 4.7: total +9.5 49% · Atalanta +5.5 38% · Napoli +4.5 49%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta → prob. 42%, cuota justa 2.37 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta → prob. 29%, cuota justa 3.51  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta): cuota Unibet aprox. 3.26 (producto de piernas) · prob. 35% · ventaja +15% → 1 u en la banca de simulación  
-
-## La Coruna vs Real Madrid — 20/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Gana Real Madrid** @ **1.25** (Bwin) · prob 79% vs casas 79% · ventaja -1%
-
-- ❌ Valor: ventaja -1% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.91 - 2.04)  
-1 9% · X 19% · 2 71%  
-1X 29% · X2 91% · 12 81%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 52%  
-Marcadores: 0-2 11% · 1-1 10% · 0-1 10% · 1-2 10%  
-🔎 **Claves**  
-• Forma: La Coruna ➖❌❌✅➖ | Real Madrid ✅❌✅➖✅  
-• H2H: 22 desde 2005: 4V-1E-17D · 4.1 goles/partido · +2.5 en 73%  
-• Bajas: La Coruna: 0 fuera, 2 duda; Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio)  
-• Favorito de las casas: Real Madrid @ 1.25  
-📐 **Estadísticas esperadas**  
-Córners 4.0 - 6.6: total +10.5 49% · La Coruna +5.5 24% · Real Madrid +4.5 71%  
-Tarjetas 2.6 - 1.9: total +4.5 46% · La Coruna +2.5 48% · Real Madrid +2.5 30%  
-Faltas 14.0 - 9.0: total +25.5 30% · La Coruna +12.5 63% · Real Madrid +12.5 13%  
-Tiros a puerta 3.6 - 6.9: total +9.5 59% · La Coruna +5.5 17% · Real Madrid +4.5 78%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna → prob. 56%, cuota justa 1.78 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 22%, cuota justa 4.47  
-🎯 No simulada (con cuota: Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 54% · ventaja -20%  
-
-## Castellon vs Granada — 20/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Gana Castellon** @ **1.40** (Bwin) · prob 69% vs casas 69% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.84 - 1.06)  
-1 64% · X 23% · 2 14%  
-1X 86% · X2 36% · 12 77%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 55%  
-Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Castellon ✅➖✅✅✅ | Granada ➖✅➖❌➖  
-• H2H: 4 desde 2024: 1V-1E-2D · 3.2 goles/partido · +2.5 en 75%  
-• Bajas: Castellon: sin bajas; Granada: 0 fuera, 1 duda  
-• Favorito de las casas: Castellon @ 1.40  
-📐 **Estadísticas esperadas**  
-Córners 6.3 - 2.9: total +9.5 43% · Castellon +5.5 56% · Granada +4.5 18%  
-Tarjetas 2.3 - 3.1: total +6.5 30% · Castellon +2.5 41% · Granada +3.5 37%  
-Faltas 14.5 - 13.8: total +27.5 54% · Castellon +14.5 48% · Granada +13.5 51%  
-Tiros a puerta 5.9 - 3.0: total +8.5 53% · Castellon +5.5 52% · Granada +4.5 20%  
-🧩 Crear apuesta: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas → prob. 47%, cuota justa 2.14 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas + Más de 2.5 goles → prob. 24%, cuota justa 4.20  
-
-## La Coruna vs Real Madrid — 20/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 7.5 córners** @ **1.19** (Unibet) · prob 79% vs casas 78% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.91 - 2.04)  
-1 9% · X 19% · 2 71%  
-1X 29% · X2 91% · 12 81%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 52%  
-Marcadores: 0-2 11% · 1-1 10% · 0-1 10% · 1-2 10%  
-🔎 **Claves**  
-• Forma: La Coruna ➖❌❌✅➖ | Real Madrid ✅❌✅➖✅  
-• H2H: 22 desde 2005: 4V-1E-17D · 4.1 goles/partido · +2.5 en 73%  
-• Bajas: La Coruna: 0 fuera, 2 duda; Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio)  
-• Favorito de las casas: Real Madrid @ 1.25  
-📐 **Estadísticas esperadas**  
-Córners 4.0 - 6.6: total +10.5 49% · La Coruna +5.5 24% · Real Madrid +4.5 71%  
-Tarjetas 2.6 - 1.9: total +4.5 46% · La Coruna +2.5 48% · Real Madrid +2.5 30%  
-Faltas 14.0 - 9.0: total +25.5 30% · La Coruna +12.5 63% · Real Madrid +12.5 13%  
-Tiros a puerta 3.6 - 6.9: total +9.5 59% · La Coruna +5.5 17% · Real Madrid +4.5 78%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna → prob. 56%, cuota justa 1.78 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 22%, cuota justa 4.47  
-🎯 No simulada (con cuota: Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 54% · ventaja -20%  
-
-## La Coruna vs Real Madrid — 20/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 14.5 córners** @ **1.10** (Unibet) · prob 85% vs casas 83% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.91 - 2.04)  
-1 9% · X 19% · 2 71%  
-1X 29% · X2 91% · 12 81%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 52%  
-Marcadores: 0-2 11% · 1-1 10% · 0-1 10% · 1-2 10%  
-🔎 **Claves**  
-• Forma: La Coruna ➖❌❌✅➖ | Real Madrid ✅❌✅➖✅  
-• H2H: 22 desde 2005: 4V-1E-17D · 4.1 goles/partido · +2.5 en 73%  
-• Bajas: La Coruna: 0 fuera, 2 duda; Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio)  
-• Favorito de las casas: Real Madrid @ 1.25  
-📐 **Estadísticas esperadas**  
-Córners 4.0 - 6.6: total +10.5 49% · La Coruna +5.5 24% · Real Madrid +4.5 71%  
-Tarjetas 2.6 - 1.9: total +4.5 46% · La Coruna +2.5 48% · Real Madrid +2.5 30%  
-Faltas 14.0 - 9.0: total +25.5 30% · La Coruna +12.5 63% · Real Madrid +12.5 13%  
-Tiros a puerta 3.6 - 6.9: total +9.5 59% · La Coruna +5.5 17% · Real Madrid +4.5 78%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna → prob. 56%, cuota justa 1.78 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 22%, cuota justa 4.47  
-🎯 No simulada (con cuota: Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 54% · ventaja -20%  
-
-## La Coruna vs Real Madrid — 20/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 4.5 córners de La Coruna** @ **2.90** (Unibet) · prob 35% vs casas 32% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.91 - 2.04)  
-1 9% · X 19% · 2 71%  
-1X 29% · X2 91% · 12 81%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 52%  
-Marcadores: 0-2 11% · 1-1 10% · 0-1 10% · 1-2 10%  
-🔎 **Claves**  
-• Forma: La Coruna ➖❌❌✅➖ | Real Madrid ✅❌✅➖✅  
-• H2H: 22 desde 2005: 4V-1E-17D · 4.1 goles/partido · +2.5 en 73%  
-• Bajas: La Coruna: 0 fuera, 2 duda; Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio)  
-• Favorito de las casas: Real Madrid @ 1.25  
-📐 **Estadísticas esperadas**  
-Córners 4.0 - 6.6: total +10.5 49% · La Coruna +5.5 24% · Real Madrid +4.5 71%  
-Tarjetas 2.6 - 1.9: total +4.5 46% · La Coruna +2.5 48% · Real Madrid +2.5 30%  
-Faltas 14.0 - 9.0: total +25.5 30% · La Coruna +12.5 63% · Real Madrid +12.5 13%  
-Tiros a puerta 3.6 - 6.9: total +9.5 59% · La Coruna +5.5 17% · Real Madrid +4.5 78%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna → prob. 56%, cuota justa 1.78 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 22%, cuota justa 4.47  
-🎯 No simulada (con cuota: Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 54% · ventaja -20%  
-
-## La Coruna vs Real Madrid — 20/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 6.5 córners de La Coruna** @ **1.06** (Unibet) · prob 86% vs casas 86% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.91 - 2.04)  
-1 9% · X 19% · 2 71%  
-1X 29% · X2 91% · 12 81%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 52%  
-Marcadores: 0-2 11% · 1-1 10% · 0-1 10% · 1-2 10%  
-🔎 **Claves**  
-• Forma: La Coruna ➖❌❌✅➖ | Real Madrid ✅❌✅➖✅  
-• H2H: 22 desde 2005: 4V-1E-17D · 4.1 goles/partido · +2.5 en 73%  
-• Bajas: La Coruna: 0 fuera, 2 duda; Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio)  
-• Favorito de las casas: Real Madrid @ 1.25  
-📐 **Estadísticas esperadas**  
-Córners 4.0 - 6.6: total +10.5 49% · La Coruna +5.5 24% · Real Madrid +4.5 71%  
-Tarjetas 2.6 - 1.9: total +4.5 46% · La Coruna +2.5 48% · Real Madrid +2.5 30%  
-Faltas 14.0 - 9.0: total +25.5 30% · La Coruna +12.5 63% · Real Madrid +12.5 13%  
-Tiros a puerta 3.6 - 6.9: total +9.5 59% · La Coruna +5.5 17% · Real Madrid +4.5 78%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna → prob. 56%, cuota justa 1.78 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 22%, cuota justa 4.47  
-🎯 No simulada (con cuota: Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 54% · ventaja -20%  
-
-## La Coruna vs Real Madrid — 20/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Más de 3.5 córners de Real Madrid** @ **1.09** (Unibet) · prob 83% vs casas 84% · ventaja -10%
-
-- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.91 - 2.04)  
-1 9% · X 19% · 2 71%  
-1X 29% · X2 91% · 12 81%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 52%  
-Marcadores: 0-2 11% · 1-1 10% · 0-1 10% · 1-2 10%  
-🔎 **Claves**  
-• Forma: La Coruna ➖❌❌✅➖ | Real Madrid ✅❌✅➖✅  
-• H2H: 22 desde 2005: 4V-1E-17D · 4.1 goles/partido · +2.5 en 73%  
-• Bajas: La Coruna: 0 fuera, 2 duda; Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio)  
-• Favorito de las casas: Real Madrid @ 1.25  
-📐 **Estadísticas esperadas**  
-Córners 4.0 - 6.6: total +10.5 49% · La Coruna +5.5 24% · Real Madrid +4.5 71%  
-Tarjetas 2.6 - 1.9: total +4.5 46% · La Coruna +2.5 48% · Real Madrid +2.5 30%  
-Faltas 14.0 - 9.0: total +25.5 30% · La Coruna +12.5 63% · Real Madrid +12.5 13%  
-Tiros a puerta 3.6 - 6.9: total +9.5 59% · La Coruna +5.5 17% · Real Madrid +4.5 78%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna → prob. 56%, cuota justa 1.78 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 22%, cuota justa 4.47  
-🎯 No simulada (con cuota: Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 54% · ventaja -20%  
-
-## La Coruna vs Real Madrid — 20/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga · **Menos de 5.5 córners de Real Madrid** @ **2.48** (Unibet) · prob 39% vs casas 37% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.91 - 2.04)  
-1 9% · X 19% · 2 71%  
-1X 29% · X2 91% · 12 81%  
-+1.5 80% · +2.5 57% · +3.5 34% · Ambos marcan 52%  
-Marcadores: 0-2 11% · 1-1 10% · 0-1 10% · 1-2 10%  
-🔎 **Claves**  
-• Forma: La Coruna ➖❌❌✅➖ | Real Madrid ✅❌✅➖✅  
-• H2H: 22 desde 2005: 4V-1E-17D · 4.1 goles/partido · +2.5 en 73%  
-• Bajas: La Coruna: 0 fuera, 2 duda; Real Madrid: 3 fuera, 0 duda (Aurelien Tchouameni, Rodrygo, Raul Asencio)  
-• Favorito de las casas: Real Madrid @ 1.25  
-📐 **Estadísticas esperadas**  
-Córners 4.0 - 6.6: total +10.5 49% · La Coruna +5.5 24% · Real Madrid +4.5 71%  
-Tarjetas 2.6 - 1.9: total +4.5 46% · La Coruna +2.5 48% · Real Madrid +2.5 30%  
-Faltas 14.0 - 9.0: total +25.5 30% · La Coruna +12.5 63% · Real Madrid +12.5 13%  
-Tiros a puerta 3.6 - 6.9: total +9.5 59% · La Coruna +5.5 17% · Real Madrid +4.5 78%  
-🧩 Crear apuesta: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna → prob. 56%, cuota justa 1.78 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 12.5 faltas de Real Madrid + Menos de 5.5 tiros a puerta de La Coruna + Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid + Más de 2.5 goles → prob. 22%, cuota justa 4.47  
-🎯 No simulada (con cuota: Menos de 5.5 córners de La Coruna + Menos de 2.5 tarjetas de Real Madrid): cuota Unibet aprox. 1.48 (producto de piernas) · prob. 54% · ventaja -20%  
-
-## Castellon vs Granada — 20/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 2.5 córners de Granada** @ **1.56** (Unibet) · prob 55% vs casas 58% · ventaja -14%
-
-- ❌ Valor: ventaja -14% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.84 - 1.06)  
-1 64% · X 23% · 2 14%  
-1X 86% · X2 36% · 12 77%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 55%  
-Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Castellon ✅➖✅✅✅ | Granada ➖✅➖❌➖  
-• H2H: 4 desde 2024: 1V-1E-2D · 3.2 goles/partido · +2.5 en 75%  
-• Bajas: Castellon: sin bajas; Granada: 0 fuera, 1 duda  
-• Favorito de las casas: Castellon @ 1.40  
-📐 **Estadísticas esperadas**  
-Córners 6.3 - 2.9: total +9.5 43% · Castellon +5.5 56% · Granada +4.5 18%  
-Tarjetas 2.3 - 3.1: total +6.5 30% · Castellon +2.5 41% · Granada +3.5 37%  
-Faltas 14.5 - 13.8: total +27.5 54% · Castellon +14.5 48% · Granada +13.5 51%  
-Tiros a puerta 5.9 - 3.0: total +8.5 53% · Castellon +5.5 52% · Granada +4.5 20%  
-🧩 Crear apuesta: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas → prob. 47%, cuota justa 2.14 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas + Más de 2.5 goles → prob. 24%, cuota justa 4.20  
-
-## Castellon vs Granada — 20/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 2.5 córners de Granada** @ **2.18** (Unibet) · prob 45% vs casas 42% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.84 - 1.06)  
-1 64% · X 23% · 2 14%  
-1X 86% · X2 36% · 12 77%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 55%  
-Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Castellon ✅➖✅✅✅ | Granada ➖✅➖❌➖  
-• H2H: 4 desde 2024: 1V-1E-2D · 3.2 goles/partido · +2.5 en 75%  
-• Bajas: Castellon: sin bajas; Granada: 0 fuera, 1 duda  
-• Favorito de las casas: Castellon @ 1.40  
-📐 **Estadísticas esperadas**  
-Córners 6.3 - 2.9: total +9.5 43% · Castellon +5.5 56% · Granada +4.5 18%  
-Tarjetas 2.3 - 3.1: total +6.5 30% · Castellon +2.5 41% · Granada +3.5 37%  
-Faltas 14.5 - 13.8: total +27.5 54% · Castellon +14.5 48% · Granada +13.5 51%  
-Tiros a puerta 5.9 - 3.0: total +8.5 53% · Castellon +5.5 52% · Granada +4.5 20%  
-🧩 Crear apuesta: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas → prob. 47%, cuota justa 2.14 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas + Más de 2.5 goles → prob. 24%, cuota justa 4.20  
-
-## Castellon vs Granada — 20/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 5.5 córners de Castellon** @ **1.63** (Unibet) · prob 56% vs casas 56% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.84 - 1.06)  
-1 64% · X 23% · 2 14%  
-1X 86% · X2 36% · 12 77%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 55%  
-Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Castellon ✅➖✅✅✅ | Granada ➖✅➖❌➖  
-• H2H: 4 desde 2024: 1V-1E-2D · 3.2 goles/partido · +2.5 en 75%  
-• Bajas: Castellon: sin bajas; Granada: 0 fuera, 1 duda  
-• Favorito de las casas: Castellon @ 1.40  
-📐 **Estadísticas esperadas**  
-Córners 6.3 - 2.9: total +9.5 43% · Castellon +5.5 56% · Granada +4.5 18%  
-Tarjetas 2.3 - 3.1: total +6.5 30% · Castellon +2.5 41% · Granada +3.5 37%  
-Faltas 14.5 - 13.8: total +27.5 54% · Castellon +14.5 48% · Granada +13.5 51%  
-Tiros a puerta 5.9 - 3.0: total +8.5 53% · Castellon +5.5 52% · Granada +4.5 20%  
-🧩 Crear apuesta: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas → prob. 47%, cuota justa 2.14 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas + Más de 2.5 goles → prob. 24%, cuota justa 4.20  
-
-## Castellon vs Granada — 20/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 7.5 córners de Castellon** @ **1.37** (Unibet) · prob 67% vs casas 66% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.84 - 1.06)  
-1 64% · X 23% · 2 14%  
-1X 86% · X2 36% · 12 77%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 55%  
-Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Castellon ✅➖✅✅✅ | Granada ➖✅➖❌➖  
-• H2H: 4 desde 2024: 1V-1E-2D · 3.2 goles/partido · +2.5 en 75%  
-• Bajas: Castellon: sin bajas; Granada: 0 fuera, 1 duda  
-• Favorito de las casas: Castellon @ 1.40  
-📐 **Estadísticas esperadas**  
-Córners 6.3 - 2.9: total +9.5 43% · Castellon +5.5 56% · Granada +4.5 18%  
-Tarjetas 2.3 - 3.1: total +6.5 30% · Castellon +2.5 41% · Granada +3.5 37%  
-Faltas 14.5 - 13.8: total +27.5 54% · Castellon +14.5 48% · Granada +13.5 51%  
-Tiros a puerta 5.9 - 3.0: total +8.5 53% · Castellon +5.5 52% · Granada +4.5 20%  
-🧩 Crear apuesta: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas → prob. 47%, cuota justa 2.14 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas + Más de 2.5 goles → prob. 24%, cuota justa 4.20  
-
-## Castellon vs Granada — 20/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 7.5 córners** @ **1.33** (Unibet) · prob 68% vs casas 69% · ventaja -9%
-
-- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.84 - 1.06)  
-1 64% · X 23% · 2 14%  
-1X 86% · X2 36% · 12 77%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 55%  
-Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Castellon ✅➖✅✅✅ | Granada ➖✅➖❌➖  
-• H2H: 4 desde 2024: 1V-1E-2D · 3.2 goles/partido · +2.5 en 75%  
-• Bajas: Castellon: sin bajas; Granada: 0 fuera, 1 duda  
-• Favorito de las casas: Castellon @ 1.40  
-📐 **Estadísticas esperadas**  
-Córners 6.3 - 2.9: total +9.5 43% · Castellon +5.5 56% · Granada +4.5 18%  
-Tarjetas 2.3 - 3.1: total +6.5 30% · Castellon +2.5 41% · Granada +3.5 37%  
-Faltas 14.5 - 13.8: total +27.5 54% · Castellon +14.5 48% · Granada +13.5 51%  
-Tiros a puerta 5.9 - 3.0: total +8.5 53% · Castellon +5.5 52% · Granada +4.5 20%  
-🧩 Crear apuesta: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas → prob. 47%, cuota justa 2.14 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas + Más de 2.5 goles → prob. 24%, cuota justa 4.20  
-
-## Castellon vs Granada — 20/12 · 21:00
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Menos de 9.5 córners** @ **1.79** (Unibet) · prob 54% vs casas 51% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.84 - 1.06)  
-1 64% · X 23% · 2 14%  
-1X 86% · X2 36% · 12 77%  
-+1.5 79% · +2.5 55% · +3.5 33% · Ambos marcan 55%  
-Marcadores: 1-1 11% · 2-1 10% · 1-0 10% · 2-0 9%  
-🔎 **Claves**  
-• Forma: Castellon ✅➖✅✅✅ | Granada ➖✅➖❌➖  
-• H2H: 4 desde 2024: 1V-1E-2D · 3.2 goles/partido · +2.5 en 75%  
-• Bajas: Castellon: sin bajas; Granada: 0 fuera, 1 duda  
-• Favorito de las casas: Castellon @ 1.40  
-📐 **Estadísticas esperadas**  
-Córners 6.3 - 2.9: total +9.5 43% · Castellon +5.5 56% · Granada +4.5 18%  
-Tarjetas 2.3 - 3.1: total +6.5 30% · Castellon +2.5 41% · Granada +3.5 37%  
-Faltas 14.5 - 13.8: total +27.5 54% · Castellon +14.5 48% · Granada +13.5 51%  
-Tiros a puerta 5.9 - 3.0: total +8.5 53% · Castellon +5.5 52% · Granada +4.5 20%  
-🧩 Crear apuesta: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas → prob. 47%, cuota justa 2.14 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas + Más de 2.5 goles → prob. 24%, cuota justa 4.20  
+Actualizado 20/12/2026 21:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Santa Clara vs Guimaraes — 20/12 · 21:30
 
@@ -1122,6 +583,7 @@ Faltas 10.7 - 11.5: total +23.5 39% · Chelsea +11.5 39% · Aston Villa +11.5 48
 Tiros a puerta 6.0 - 4.1: total +9.5 54% · Chelsea +5.5 53% · Aston Villa +4.5 39%  
 🧩 Crear apuesta: Menos de 2.5 tarjetas de Chelsea + Menos de 23.5 faltas + Menos de 4.5 tiros a puerta de Aston Villa → prob. 27%, cuota justa 3.70 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 2.5 tarjetas de Chelsea + Menos de 23.5 faltas + Menos de 4.5 tiros a puerta de Aston Villa + Menos de 4.5 córners de Aston Villa + Más de 2.5 goles → prob. 9%, cuota justa 11.05  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 tiros a puerta de Aston Villa + Menos de 4.5 córners de Aston Villa): cuota Unibet aprox. 3.89 (producto de piernas) · prob. 27% · ventaja +7% → 1 u en la banca de simulación  
 
 ## Ath Bilbao vs Betis — 21/12 · 21:00
 
@@ -1147,6 +609,162 @@ Faltas 13.1 - 9.6: total +25.5 28% · Ath Bilbao +12.5 54% · Betis +12.5 18%
 Tiros a puerta 5.5 - 3.6: total +9.5 43% · Ath Bilbao +5.5 47% · Betis +4.5 30%  
 🧩 Crear apuesta: Menos de 12.5 faltas de Betis + Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis → prob. 39%, cuota justa 2.56 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 12.5 faltas de Betis + Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis + Menos de 2.5 tarjetas de Ath Bilbao + Menos de 2.5 goles → prob. 15%, cuota justa 6.54  
+
+## Chelsea vs Aston Villa — 21/12 · 21:00
+
+👀 candidata · 🏴 Premier League · **Más de 1.5 córners de Aston Villa** @ **1.06** (Unibet) · prob 87% vs casas 86% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.65 - 1.38)  
+1 38% · X 29% · 2 33%  
+1X 67% · X2 62% · 12 71%  
++1.5 81% · +2.5 58% · +3.5 36% · Ambos marcan 61%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Chelsea ❌❌✅✅➖ | Aston Villa ➖➖✅➖✅  
+• H2H: 36 desde 2005: 19V-8E-9D · 3.2 goles/partido · +2.5 en 64%  
+• Bajas: Chelsea: 6 fuera, 4 duda (Joao Pedro, Jorrel Hato, Reece James); Aston Villa: 2 fuera, 2 duda (Matteo Ruggeri, Amadou Onana)  
+• Favorito de las casas: Chelsea @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 4.2: total +10.5 46% · Chelsea +5.5 53% · Aston Villa +4.5 41%  
+Tarjetas 2.0 - 2.6: total +4.5 49% · Chelsea +2.5 33% · Aston Villa +2.5 49%  
+Faltas 10.7 - 11.5: total +23.5 39% · Chelsea +11.5 39% · Aston Villa +11.5 48%  
+Tiros a puerta 6.0 - 4.1: total +9.5 54% · Chelsea +5.5 53% · Aston Villa +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Chelsea + Menos de 23.5 faltas + Menos de 4.5 tiros a puerta de Aston Villa → prob. 27%, cuota justa 3.70 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Chelsea + Menos de 23.5 faltas + Menos de 4.5 tiros a puerta de Aston Villa + Menos de 4.5 córners de Aston Villa + Más de 2.5 goles → prob. 9%, cuota justa 11.05  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 tiros a puerta de Aston Villa + Menos de 4.5 córners de Aston Villa): cuota Unibet aprox. 3.89 (producto de piernas) · prob. 27% · ventaja +7% → 1 u en la banca de simulación  
+
+## Chelsea vs Aston Villa — 21/12 · 21:00
+
+👀 candidata · 🏴 Premier League · **Menos de 7.5 córners de Aston Villa** @ **1.08** (Unibet) · prob 88% vs casas 85% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.65 - 1.38)  
+1 38% · X 29% · 2 33%  
+1X 67% · X2 62% · 12 71%  
++1.5 81% · +2.5 58% · +3.5 36% · Ambos marcan 61%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Chelsea ❌❌✅✅➖ | Aston Villa ➖➖✅➖✅  
+• H2H: 36 desde 2005: 19V-8E-9D · 3.2 goles/partido · +2.5 en 64%  
+• Bajas: Chelsea: 6 fuera, 4 duda (Joao Pedro, Jorrel Hato, Reece James); Aston Villa: 2 fuera, 2 duda (Matteo Ruggeri, Amadou Onana)  
+• Favorito de las casas: Chelsea @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 4.2: total +10.5 46% · Chelsea +5.5 53% · Aston Villa +4.5 41%  
+Tarjetas 2.0 - 2.6: total +4.5 49% · Chelsea +2.5 33% · Aston Villa +2.5 49%  
+Faltas 10.7 - 11.5: total +23.5 39% · Chelsea +11.5 39% · Aston Villa +11.5 48%  
+Tiros a puerta 6.0 - 4.1: total +9.5 54% · Chelsea +5.5 53% · Aston Villa +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Chelsea + Menos de 23.5 faltas + Menos de 4.5 tiros a puerta de Aston Villa → prob. 27%, cuota justa 3.70 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Chelsea + Menos de 23.5 faltas + Menos de 4.5 tiros a puerta de Aston Villa + Menos de 4.5 córners de Aston Villa + Más de 2.5 goles → prob. 9%, cuota justa 11.05  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 tiros a puerta de Aston Villa + Menos de 4.5 córners de Aston Villa): cuota Unibet aprox. 3.89 (producto de piernas) · prob. 27% · ventaja +7% → 1 u en la banca de simulación  
+
+## Chelsea vs Aston Villa — 21/12 · 21:00
+
+👀 candidata · 🏴 Premier League · **Más de 5.5 córners de Chelsea** @ **1.89** (Unibet) · prob 51% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.65 - 1.38)  
+1 38% · X 29% · 2 33%  
+1X 67% · X2 62% · 12 71%  
++1.5 81% · +2.5 58% · +3.5 36% · Ambos marcan 61%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Chelsea ❌❌✅✅➖ | Aston Villa ➖➖✅➖✅  
+• H2H: 36 desde 2005: 19V-8E-9D · 3.2 goles/partido · +2.5 en 64%  
+• Bajas: Chelsea: 6 fuera, 4 duda (Joao Pedro, Jorrel Hato, Reece James); Aston Villa: 2 fuera, 2 duda (Matteo Ruggeri, Amadou Onana)  
+• Favorito de las casas: Chelsea @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 4.2: total +10.5 46% · Chelsea +5.5 53% · Aston Villa +4.5 41%  
+Tarjetas 2.0 - 2.6: total +4.5 49% · Chelsea +2.5 33% · Aston Villa +2.5 49%  
+Faltas 10.7 - 11.5: total +23.5 39% · Chelsea +11.5 39% · Aston Villa +11.5 48%  
+Tiros a puerta 6.0 - 4.1: total +9.5 54% · Chelsea +5.5 53% · Aston Villa +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Chelsea + Menos de 23.5 faltas + Menos de 4.5 tiros a puerta de Aston Villa → prob. 27%, cuota justa 3.70 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Chelsea + Menos de 23.5 faltas + Menos de 4.5 tiros a puerta de Aston Villa + Menos de 4.5 córners de Aston Villa + Más de 2.5 goles → prob. 9%, cuota justa 11.05  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 tiros a puerta de Aston Villa + Menos de 4.5 córners de Aston Villa): cuota Unibet aprox. 3.89 (producto de piernas) · prob. 27% · ventaja +7% → 1 u en la banca de simulación  
+
+## Chelsea vs Aston Villa — 21/12 · 21:00
+
+👀 candidata · 🏴 Premier League · **Menos de 8.5 córners de Chelsea** @ **1.16** (Unibet) · prob 79% vs casas 80% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.65 - 1.38)  
+1 38% · X 29% · 2 33%  
+1X 67% · X2 62% · 12 71%  
++1.5 81% · +2.5 58% · +3.5 36% · Ambos marcan 61%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Chelsea ❌❌✅✅➖ | Aston Villa ➖➖✅➖✅  
+• H2H: 36 desde 2005: 19V-8E-9D · 3.2 goles/partido · +2.5 en 64%  
+• Bajas: Chelsea: 6 fuera, 4 duda (Joao Pedro, Jorrel Hato, Reece James); Aston Villa: 2 fuera, 2 duda (Matteo Ruggeri, Amadou Onana)  
+• Favorito de las casas: Chelsea @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 4.2: total +10.5 46% · Chelsea +5.5 53% · Aston Villa +4.5 41%  
+Tarjetas 2.0 - 2.6: total +4.5 49% · Chelsea +2.5 33% · Aston Villa +2.5 49%  
+Faltas 10.7 - 11.5: total +23.5 39% · Chelsea +11.5 39% · Aston Villa +11.5 48%  
+Tiros a puerta 6.0 - 4.1: total +9.5 54% · Chelsea +5.5 53% · Aston Villa +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Chelsea + Menos de 23.5 faltas + Menos de 4.5 tiros a puerta de Aston Villa → prob. 27%, cuota justa 3.70 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Chelsea + Menos de 23.5 faltas + Menos de 4.5 tiros a puerta de Aston Villa + Menos de 4.5 córners de Aston Villa + Más de 2.5 goles → prob. 9%, cuota justa 11.05  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 tiros a puerta de Aston Villa + Menos de 4.5 córners de Aston Villa): cuota Unibet aprox. 3.89 (producto de piernas) · prob. 27% · ventaja +7% → 1 u en la banca de simulación  
+
+## Chelsea vs Aston Villa — 21/12 · 21:00
+
+👀 candidata · 🏴 Premier League · **Más de 9.5 córners** @ **1.70** (Unibet) · prob 56% vs casas 54% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.65 - 1.38)  
+1 38% · X 29% · 2 33%  
+1X 67% · X2 62% · 12 71%  
++1.5 81% · +2.5 58% · +3.5 36% · Ambos marcan 61%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Chelsea ❌❌✅✅➖ | Aston Villa ➖➖✅➖✅  
+• H2H: 36 desde 2005: 19V-8E-9D · 3.2 goles/partido · +2.5 en 64%  
+• Bajas: Chelsea: 6 fuera, 4 duda (Joao Pedro, Jorrel Hato, Reece James); Aston Villa: 2 fuera, 2 duda (Matteo Ruggeri, Amadou Onana)  
+• Favorito de las casas: Chelsea @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 4.2: total +10.5 46% · Chelsea +5.5 53% · Aston Villa +4.5 41%  
+Tarjetas 2.0 - 2.6: total +4.5 49% · Chelsea +2.5 33% · Aston Villa +2.5 49%  
+Faltas 10.7 - 11.5: total +23.5 39% · Chelsea +11.5 39% · Aston Villa +11.5 48%  
+Tiros a puerta 6.0 - 4.1: total +9.5 54% · Chelsea +5.5 53% · Aston Villa +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Chelsea + Menos de 23.5 faltas + Menos de 4.5 tiros a puerta de Aston Villa → prob. 27%, cuota justa 3.70 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Chelsea + Menos de 23.5 faltas + Menos de 4.5 tiros a puerta de Aston Villa + Menos de 4.5 córners de Aston Villa + Más de 2.5 goles → prob. 9%, cuota justa 11.05  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 tiros a puerta de Aston Villa + Menos de 4.5 córners de Aston Villa): cuota Unibet aprox. 3.89 (producto de piernas) · prob. 27% · ventaja +7% → 1 u en la banca de simulación  
+
+## Chelsea vs Aston Villa — 21/12 · 21:00
+
+👀 candidata · 🏴 Premier League · **Menos de 13.5 córners** @ **1.13** (Unibet) · prob 82% vs casas 81% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.65 - 1.38)  
+1 38% · X 29% · 2 33%  
+1X 67% · X2 62% · 12 71%  
++1.5 81% · +2.5 58% · +3.5 36% · Ambos marcan 61%  
+Marcadores: 1-1 12% · 2-1 9% · 1-2 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Chelsea ❌❌✅✅➖ | Aston Villa ➖➖✅➖✅  
+• H2H: 36 desde 2005: 19V-8E-9D · 3.2 goles/partido · +2.5 en 64%  
+• Bajas: Chelsea: 6 fuera, 4 duda (Joao Pedro, Jorrel Hato, Reece James); Aston Villa: 2 fuera, 2 duda (Matteo Ruggeri, Amadou Onana)  
+• Favorito de las casas: Chelsea @ 2.00  
+📐 **Estadísticas esperadas**  
+Córners 6.1 - 4.2: total +10.5 46% · Chelsea +5.5 53% · Aston Villa +4.5 41%  
+Tarjetas 2.0 - 2.6: total +4.5 49% · Chelsea +2.5 33% · Aston Villa +2.5 49%  
+Faltas 10.7 - 11.5: total +23.5 39% · Chelsea +11.5 39% · Aston Villa +11.5 48%  
+Tiros a puerta 6.0 - 4.1: total +9.5 54% · Chelsea +5.5 53% · Aston Villa +4.5 39%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de Chelsea + Menos de 23.5 faltas + Menos de 4.5 tiros a puerta de Aston Villa → prob. 27%, cuota justa 3.70 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de Chelsea + Menos de 23.5 faltas + Menos de 4.5 tiros a puerta de Aston Villa + Menos de 4.5 córners de Aston Villa + Más de 2.5 goles → prob. 9%, cuota justa 11.05  
+🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 tiros a puerta de Aston Villa + Menos de 4.5 córners de Aston Villa): cuota Unibet aprox. 3.89 (producto de piernas) · prob. 27% · ventaja +7% → 1 u en la banca de simulación  
 
 ## Famalicao vs Porto — 21/12 · 21:45
 
