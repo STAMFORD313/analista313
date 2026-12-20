@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 20/12/2026 07:04 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 20/12/2026 07:34 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Jokadinho vs Maslja — 20/12 · 07:06
+## v1nn vs cl1vlind — 20/12 · 07:48
 
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Jokadinho** @ **2.50** (Unibet) · prob 47% vs casas 35% · ventaja +17%
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana v1nn** @ **1.90** (Unibet) · prob 66% vs casas 46% · ventaja +25%
+
+- ✅ Valor: ventaja +25% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 110.262 partidos)  
+Goles esperados: v1nn 4.64 · cl1vlind 3.14  
+Ganador: v1nn 66% · empate 14% · cl1vlind 21%  
+Total: más de 7.5 goles 52% · menos 48%  
+Hándicap v1nn: −1.5 49% · −2.5 35%  
+🔎 **Claves**  
+• Forma: v1nn ❌➖❌✅❌ | cl1vlind ✅❌❌➖✅  
+• Partidos: v1nn 1404 | cl1vlind 1410  
+• Liga: Europa League  
+• Unibet: 1 1.90 · X 3.45 · 2 3.00 (sin margen 46%/25%/29%) · ventaja +25%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.90 (+25%) · Paf España 1.90 (+25%)  
+
+## mko1919 vs KraftVK — 20/12 · 07:57
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana KraftVK** @ **1.85** (Unibet) · prob 65% vs casas 47% · ventaja +21%
+
+- ✅ Valor: ventaja +21% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 110.262 partidos)  
+Goles esperados: mko1919 2.42 · KraftVK 3.75  
+Ganador: mko1919 19% · empate 15% · KraftVK 65%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap KraftVK: −1.5 47% · −2.5 31%  
+🔎 **Claves**  
+• Forma: mko1919 ❌❌❌❌✅ | KraftVK ➖➖✅❌✅  
+• Partidos: mko1919 1794 | KraftVK 1388  
+• Liga: World Cup A  
+• Unibet: 1 2.50 · X 5.00 · 2 1.85 (sin margen 35%/18%/47%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.85 (+21%) · Paf España 1.85 (+21%)  
+
+## Maslja vs Jokadinho — 20/12 · 08:06
+
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Jokadinho** @ **2.63** (Unibet) · prob 44% vs casas 33% · ventaja +17%
 
 - ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 110.233 partidos)  
-Goles esperados: Jokadinho 3.63 · Maslja 3.30  
-Ganador: Jokadinho 47% · empate 17% · Maslja 36%  
-Total: más de 6.5 goles 54% · menos 46%  
-Hándicap Jokadinho: −1.5 32% · −2.5 20%  
+📊 **Escenarios** (Poisson por jugador, 110.262 partidos)  
+Goles esperados: Maslja 3.28 · Jokadinho 3.49  
+Ganador: Maslja 38% · empate 17% · Jokadinho 45%  
+Total: más de 6.5 goles 52% · menos 48%  
+Hándicap Jokadinho: −1.5 31% · −2.5 18%  
 🔎 **Claves**  
-• Forma: Jokadinho ➖✅✅✅✅ | Maslja ➖✅❌❌✅  
-• Partidos: Jokadinho 1529 | Maslja 1478  
+• Forma: Maslja ❌❌✅✅✅ | Jokadinho ✅✅✅❌❌  
+• Partidos: Maslja 1480 | Jokadinho 1531  
 • Liga: Bundesliga  
-• Unibet: 1 2.50 · X 4.70 · 2 1.87 (sin margen 35%/19%/47%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.50 (+17%) · Paf España 2.50 (+17%)  
-
-## Loka vs crinner — 20/12 · 07:14
-
-👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **5.50** (Unibet) · prob 20% vs casas 16% · ventaja +11%
-
-- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 110.233 partidos)  
-Goles esperados: Loka 2.72 · crinner 2.52  
-Ganador: Loka 44% · empate 20% · crinner 36%  
-Total: más de 5.5 goles 43% · menos 57%  
-Hándicap Loka: −1.5 28% · −2.5 15%  
-🔎 **Claves**  
-• Forma: Loka ✅✅✅✅❌ | crinner ❌❌✅❌❌  
-• Partidos: Loka 2052 | crinner 1587  
-• Liga: MLS  
-• Unibet: 1 1.89 · X 5.50 · 2 2.33 (sin margen 46%/16%/38%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.50 (+11%) · Paf España 5.50 (+11%)  
-
-## LaikingDast vs mko1919 — 20/12 · 07:21
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana LaikingDast** @ **1.96** (Unibet) · prob 58% vs casas 44% · ventaja +14%
-
-- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 110.233 partidos)  
-Goles esperados: LaikingDast 2.87 · mko1919 2.05  
-Ganador: LaikingDast 58% · empate 19% · mko1919 23%  
-Total: más de 4.5 goles 55% · menos 45%  
-Hándicap LaikingDast: −1.5 37% · −2.5 22%  
-🔎 **Claves**  
-• Forma: LaikingDast ❌❌➖✅➖ | mko1919 ❌❌❌❌❌  
-• Partidos: LaikingDast 770 | mko1919 1792  
-• Liga: World Cup A  
-• Unibet: 1 1.96 · X 2.55 · 2 4.00 (sin margen 44%/34%/22%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.96 (+14%) · Paf España 1.96 (+14%)  
+• Unibet: 1 1.79 · X 4.90 · 2 2.63 (sin margen 49%/18%/33%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.63 (+17%) · Paf España 2.63 (+17%)  
 
