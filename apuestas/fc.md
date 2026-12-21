@@ -1,60 +1,44 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 21/12/2026 03:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 21/12/2026 04:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## tizzy vs Nightxx — 21/12 · 03:51
+## nicky vs Stenido — 21/12 · 04:20
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.29** (cuota justa (sin casa)) · prob 78% vs casas 78% · ventaja +0%
+👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Empate** @ **7.50** (Unibet) · prob 14% vs casas 12% · ventaja +6%
 
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +6% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 111.241 partidos)  
-Goles esperados: tizzy 4.43 · Nightxx 2.18  
-Ganador: tizzy 78% · empate 11% · Nightxx 11%  
-Total: más de 6.5 goles 49% · menos 51%  
-Hándicap tizzy: −1.5 61% · −2.5 45%  
+📊 **Escenarios** (Poisson por jugador, 111.307 partidos)  
+Goles esperados: nicky 5.01 · Stenido 5.11  
+Ganador: nicky 43% · empate 14% · Stenido 43%  
+Total: más de 10.5 goles 43% · menos 57%  
+Hándicap Stenido: −1.5 33% · −2.5 22%  
 🔎 **Claves**  
-• Forma: tizzy ✅✅✅✅✅ | Nightxx ✅❌❌✅✅  
-• Partidos: tizzy 983 | Nightxx 1505  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+• Forma: nicky ❌❌✅➖✅ | Stenido ✅❌✅❌❌  
+• Partidos: nicky 603 | Stenido 334  
+• Liga: LaLiga 2x6  
+• Unibet: 1 2.00 · X 7.50 · 2 2.00 (sin margen 44%/12%/44%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.50 (+6%) · Paf España 7.50 (+6%)  
 
-## v1zzy vs tizzy — 21/12 · 04:03
+## hrk vs kirman — 21/12 · 04:28
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.10** (cuota justa (sin casa)) · prob 91% vs casas 91% · ventaja +0%
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana kirman** @ **2.80** (Unibet) · prob 42% vs casas 31% · ventaja +17%
 
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 111.227 partidos)  
-Goles esperados: v1zzy 1.43 · tizzy 4.81  
-Ganador: v1zzy 3% · empate 6% · tizzy 91%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap tizzy: −1.5 77% · −2.5 63%  
+📊 **Escenarios** (Poisson por jugador, 111.307 partidos)  
+Goles esperados: hrk 2.90 · kirman 2.96  
+Ganador: hrk 39% · empate 19% · kirman 42%  
+Total: más de 5.5 goles 53% · menos 47%  
+Hándicap kirman: −1.5 27% · −2.5 15%  
 🔎 **Claves**  
-• Forma: v1zzy ❌➖❌✅❌ | tizzy ✅✅✅✅✅  
-• Partidos: v1zzy 240 | tizzy 982  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## Nightxx vs reddevil — 21/12 · 04:03
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Nightxx** @ **1.17** (cuota justa (sin casa)) · prob 86% vs casas 86% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 111.227 partidos)  
-Goles esperados: Nightxx 5.66 · reddevil 2.64  
-Ganador: Nightxx 86% · empate 8% · reddevil 7%  
-Total: más de 8.5 goles 45% · menos 55%  
-Hándicap Nightxx: −1.5 70% · −2.5 56%  
-🔎 **Claves**  
-• Forma: Nightxx ✅✅❌❌✅ | reddevil ❌➖❌❌❌  
-• Partidos: Nightxx 1504 | reddevil 437  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+• Forma: hrk ✅✅❌✅✅ | kirman ➖✅❌✅✅  
+• Partidos: hrk 1396 | kirman 1240  
+• Liga: Champions League A  
+• Unibet: 1 1.71 · X 5.00 · 2 2.80 (sin margen 51%/18%/31%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.80 (+17%) · Paf España 2.80 (+17%)  
 
 ## reddevil vs tizzy — 21/12 · 04:47
 
