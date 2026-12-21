@@ -893,9 +893,7 @@
   "cbb|2026-12-22|UTEP Miners|Kent State Golden Flashes",
   "cbb|2026-12-22|Omaha Mavericks|Howard Bison",
   "cbb|2026-12-21|Tulsa Golden Hurricane|San Francisco Dons",
-  "fc|2431058",
-  "fc|2431208",
-  "fc|2431207",
+  "cbb|2026-12-21|Santa Clara Broncos|Boise State Broncos",
   "fc|2431217",
   "fc|2431072",
   "fc|2431065",
@@ -1893,10 +1891,12 @@
   "fc|2442042",
   "fc|2442269",
   "fc|2442043",
-  "cbb|2026-12-21|Santa Clara Broncos|Boise State Broncos",
   "fc|2442273",
   "fc|2442960",
-  "fc|2442049"
+  "fc|2442049",
+  "fc|2442276",
+  "fc|2442272",
+  "fc|2442275"
  ],
  "signals": [
   {
@@ -6845,7 +6845,11 @@
    "version": "cd2afcc",
    "bajas": "Vancouver Whitecaps: 0 fuera, 4 duda; New England Revolution: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-0",
+   "clv": 0.028,
+   "logged": true
   },
   {
    "market": "H",
@@ -6865,7 +6869,11 @@
    "version": "cd2afcc",
    "bajas": "Chiba: sin bajas; Cerezo Osaka: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-0",
+   "clv": 0.174,
+   "logged": true
   },
   {
    "market": "D",
@@ -6885,7 +6893,11 @@
    "version": "cd2afcc",
    "bajas": "Kyoto: sin bajas; Okayama: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "5-1",
+   "clv": 0.086,
+   "logged": true
   },
   {
    "market": "A",
@@ -6905,7 +6917,11 @@
    "version": "cd2afcc",
    "bajas": "Mito: sin bajas; FC Tokyo: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-0",
+   "clv": -0.041,
+   "logged": true
   },
   {
    "market": "H",
@@ -6925,7 +6941,11 @@
    "version": "cd2afcc",
    "bajas": "Nagoya Grampus: sin bajas; Sanfrecce Hiroshima: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-4",
+   "clv": -0.138,
+   "logged": true
   },
   {
    "market": "D",
@@ -6945,7 +6965,11 @@
    "version": "cd2afcc",
    "bajas": "Avispa Fukuoka: sin bajas; Shimizu S-Pulse: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-1",
+   "clv": 0.077,
+   "logged": true
   },
   {
    "market": "A",
@@ -6965,7 +6989,11 @@
    "version": "cd2afcc",
    "bajas": "V-Varen Nagasaki: sin bajas; Urawa Reds: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-1",
+   "clv": -0.028,
+   "logged": true
   },
   {
    "market": "H",
@@ -6985,7 +7013,11 @@
    "version": "cd2afcc",
    "bajas": "Kashima Antlers: sin bajas; Verdy: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-1",
+   "clv": -0.031,
+   "logged": true
   },
   {
    "market": "A",
@@ -7005,7 +7037,11 @@
    "version": "cd2afcc",
    "bajas": "Vissel Kobe: sin bajas; Yokohama F. Marinos: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-1",
+   "clv": 0.176,
+   "logged": true
   },
   {
    "market": "D",
@@ -7025,7 +7061,11 @@
    "version": "cd2afcc",
    "bajas": "Gamba Osaka: sin bajas; Machida: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-0",
+   "clv": 0.09,
+   "logged": true
   },
   {
    "market": "H",
@@ -7045,7 +7085,11 @@
    "version": "cd2afcc",
    "bajas": "Kawasaki Frontale: sin bajas; Kashiwa Reysol: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "4-0",
+   "clv": 0.095,
+   "logged": true
   },
   {
    "market": "A",
@@ -7065,7 +7109,11 @@
    "version": "cd2afcc",
    "bajas": "Grasshoppers: sin bajas; Luzern: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "3-2",
+   "clv": 0.103,
+   "logged": true
   },
   {
    "market": "H",
@@ -7085,7 +7133,11 @@
    "version": "cd2afcc",
    "bajas": "Lausanne: sin bajas; St. Gallen: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "clv": 0.053,
+   "logged": true
   },
   {
    "market": "A",
@@ -7125,7 +7177,11 @@
    "version": "cd2afcc",
    "bajas": "Vaduz: sin bajas; Lugano: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "clv": 0.143,
+   "logged": true
   },
   {
    "market": "A",
@@ -7145,7 +7201,11 @@
    "version": "cd2afcc",
    "bajas": "Servette: sin bajas; Young Boys: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-2",
+   "clv": 0.1,
+   "logged": true
   },
   {
    "market": "H",
@@ -7165,7 +7225,11 @@
    "version": "cd2afcc",
    "bajas": "Thun: sin bajas; Sion: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-1",
+   "clv": 0.062,
+   "logged": true
   },
   {
    "market": "H",
@@ -18477,56 +18541,6 @@
    "logged": true
   },
   {
-   "market": "H",
-   "pick": "rostyk",
-   "odds": 1.42,
-   "book": "Unibet",
-   "implied": 0.61,
-   "edge": 0.106,
-   "sin_stake": true,
-   "p": 0.779,
-   "key": "fc|2438322",
-   "match": "rostyk vs k0mych",
-   "start": "2026-12-18T22:36:00+00:00",
-   "league": "🎮⚽ FC 27 · Argentina Super League 2x6",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle rostyk vs k0mych (Argentina Super League 2x6): goles esperados 6.19-3.86, 1X2 78%/9%/13%. Sin cuotas de casa.",
-   "captured": "2026-12-18T22:17",
-   "version": "443a9c2",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "6-4",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "kirman",
-   "odds": 1.73,
-   "book": "Unibet",
-   "implied": 0.507,
-   "edge": 0.088,
-   "sin_stake": true,
-   "p": 0.629,
-   "key": "fc|2437148",
-   "match": "KravaRK vs kirman",
-   "start": "2026-12-18T22:34:00+00:00",
-   "league": "🎮⚽ FC 27 · Portugal Primera",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle KravaRK vs kirman (Portugal Primera): goles esperados 2.32-3.38, 1X2 20%/17%/63%. Sin cuotas de casa.",
-   "captured": "2026-12-18T22:17",
-   "version": "443a9c2",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "3-3",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
    "market": "A",
    "pick": "Skif",
    "odds": 3.45,
@@ -18572,31 +18586,6 @@
    "considered": true,
    "placed": false,
    "score": "4-1",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "Tesla",
-   "odds": 2.02,
-   "book": "Unibet",
-   "implied": 0.431,
-   "edge": 0.067,
-   "sin_stake": true,
-   "p": 0.528,
-   "key": "fc|2437990",
-   "match": "Lumix vs Tesla",
-   "start": "2026-12-18T22:50:00+00:00",
-   "league": "🎮⚽ FC 27 · Premier League",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Lumix vs Tesla (Premier League): goles esperados 2.55-3.26, 1X2 29%/18%/53%. Sin cuotas de casa.",
-   "captured": "2026-12-18T22:48",
-   "version": "ab85964",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "4-6",
    "result": true,
    "close_p": null,
    "logged": true
@@ -35211,7 +35200,11 @@
    "version": "0d02c2a",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "1-4",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -35227,26 +35220,16 @@
    "start": "2026-12-21T22:28:00+00:00",
    "league": "🎮⚽ FC 27 · LaLiga",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 112.286 partidos)",
-    "Goles esperados: Hyper 2.89 · Lumix 3.43",
-    "Ganador: Hyper 32% · empate 18% · Lumix 50%",
-    "Total: más de 6.5 goles 44% · menos 56%",
-    "Hándicap Lumix: −1.5 34% · −2.5 21%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Hyper ✅➖✅➖✅ | Lumix ❌❌❌✅➖",
-    "• Partidos: Hyper 1164 | Lumix 1778",
-    "• Liga: LaLiga",
-    "• Unibet: 1 2.28 · X 4.10 · 2 2.14 (sin margen 38%/21%/41%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.14 (+7%) · Paf España 2.14 (+7%)"
-   ],
    "context": "EA FC Esoccer Battle Hyper vs Lumix (LaLiga): goles esperados 2.89-3.43, 1X2 32%/18%/50%. Sin cuotas de casa.",
    "captured": "2026-12-21T21:57",
    "version": "0d02c2a",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-3",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "over",
@@ -35263,15 +35246,6 @@
    "pick": "Más de 168.5 puntos",
    "league": "🏀 NCAA Basketball",
    "sport": "🏀",
-   "info": [
-    "📊 <b>Escenarios</b>: total esperado <b>160.5</b> puntos · línea 168.5",
-    "Más 49% · Menos 51%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Santa Clara Broncos ✅✅❌❌❌ | Boise State Broncos ✅✅❌✅✅",
-    "• H2H: 2 desde 2021: 1-1",
-    "• Bajas: Santa Clara Broncos: sin bajas; Boise State Broncos: sin bajas"
-   ],
    "context": "Santa Clara Broncos vs Boise State Broncos (🏀 NCAA Basketball). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 160.5 frente a línea 168.5. Forma Santa Clara Broncos ✅✅❌❌❌, Boise State Broncos ✅✅❌✅✅. H2H 2 desde 2021: 1-1. Bajas: Santa Clara Broncos: sin bajas; Boise State Broncos: sin bajas.",
    "captured": "2026-12-21T22:26",
    "version": "1206768",
@@ -35293,14 +35267,6 @@
    "pick": "Santa Clara Broncos +4.5",
    "league": "🏀 NCAA Basketball",
    "sport": "🏀",
-   "info": [
-    "📊 <b>Escenarios</b>: Santa Clara Broncos cubre +4.5 con prob. 51% (casas 51%)",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Santa Clara Broncos ✅✅❌❌❌ | Boise State Broncos ✅✅❌✅✅",
-    "• H2H: 2 desde 2021: 1-1",
-    "• Bajas: Santa Clara Broncos: sin bajas; Boise State Broncos: sin bajas"
-   ],
    "context": "Santa Clara Broncos vs Boise State Broncos (🏀 NCAA Basketball). Hándicap Santa Clara Broncos +4.5: margen esperado desde el Elo (gana Santa Clara Broncos 65%). Forma Santa Clara Broncos ✅✅❌❌❌, Boise State Broncos ✅✅❌✅✅. H2H 2 desde 2021: 1-1. Bajas: Santa Clara Broncos: sin bajas; Boise State Broncos: sin bajas.",
    "captured": "2026-12-21T22:26",
    "version": "1206768",
@@ -35321,18 +35287,6 @@
    "start": "2026-12-21T22:30Z",
    "league": "🏀 NCAA Basketball",
    "sport": "🏀",
-   "info": [
-    "📊 <b>Escenarios</b> (Elo con 63.462 partidos y bajas)",
-    "Gana Santa Clara Broncos 65% · Gana Boise State Broncos 35%",
-    "Casas: Santa Clara Broncos 38% · Boise State Broncos 62%",
-    "Hándicap BOIS -4.5 · Total puntos 168.5",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Santa Clara Broncos ✅✅❌❌❌ | Boise State Broncos ✅✅❌✅✅",
-    "• H2H: 2 desde 2021: 1-1",
-    "• Bajas: Santa Clara Broncos: sin bajas; Boise State Broncos: sin bajas",
-    "• Favorito de las casas: Boise State Broncos @ 1.53"
-   ],
    "context": "Santa Clara Broncos vs Boise State Broncos (🏀 NCAA Basketball, baloncesto). Modelo Elo con 10 años de historial ajustado por bajas: Santa Clara Broncos 65%, Boise State Broncos 35%. Cuotas DraftKings 2.54/1.535, hándicap BOIS -4.5, total 168.5. Forma Santa Clara Broncos ✅✅❌❌❌, Boise State Broncos ✅✅❌✅✅. H2H 2 desde 2021: 1-1. Bajas Santa Clara Broncos: ninguna. Bajas Boise State Broncos: ninguna.",
    "captured": "2026-12-21T22:26",
    "version": "1206768",
@@ -35389,26 +35343,16 @@
    "start": "2026-12-21T22:36:00+00:00",
    "league": "🎮⚽ FC 27 · Argentina Super League 2x6",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 112.305 partidos)",
-    "Goles esperados: nicky 4.60 · URIST 4.62",
-    "Ganador: nicky 42% · empate 15% · URIST 43%",
-    "Total: más de 9.5 goles 44% · menos 56%",
-    "Hándicap URIST: −1.5 31% · −2.5 20%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: nicky ✅❌❌✅❌ | URIST ❌❌❌❌✅",
-    "• Partidos: nicky 608 | URIST 260",
-    "• Liga: Argentina Super League 2x6",
-    "• Unibet: 1 2.15 · X 7.50 · 2 1.85 (sin margen 41%/12%/47%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 7.50 (+11%) · Paf España 7.50 (+11%)"
-   ],
    "context": "EA FC Esoccer Battle nicky vs URIST (Argentina Super League 2x6): goles esperados 4.60-4.62, 1X2 42%/15%/43%. Sin cuotas de casa.",
    "captured": "2026-12-21T22:26",
    "version": "1206768",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "5-5",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
