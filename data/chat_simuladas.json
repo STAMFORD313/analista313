@@ -6751,7 +6751,10 @@
     "away": "Oklahoma City Thunder",
     "txt": "Gana Atlanta Hawks",
     "odds": 2.03,
-    "p": 0.5093072249589491
+    "p": 0.5093072249589491,
+    "ok": false,
+    "por": "ganó Oklahoma City Thunder 120-110",
+    "clv": 0.01
    },
    {
     "src": "espn:nba",
@@ -6768,8 +6771,8 @@
   "odds": 11.35,
   "p": 0.09816862496025441,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  }
 ]
