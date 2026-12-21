@@ -1,31 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 21/12/2026 20:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Celta B vs Eldense — 21/12 · 20:30
-
-👀 candidata · 🇪🇸 LaLiga 2 · **Más de 2.5 goles** @ **1.90** (Bet365) · prob 51% vs casas 51% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ goles» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.59 - 1.13)  
-1 41% · X 29% · 2 30%  
-1X 70% · X2 59% · 12 71%  
-+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 54%  
-Marcadores: 1-1 12% · 1-0 10% · 2-1 9% · 2-0 8%  
-🔎 **Claves**  
-• Forma: Celta B ❌➖➖❌➖ | Eldense ✅❌✅➖❌  
-• H2H: sin precedentes  
-• Bajas: Celta B: sin bajas; Eldense: sin bajas  
-• Favorito de las casas: Celta B @ 2.65  
-📐 **Estadísticas esperadas**  
-Córners 5.1 - 4.4: total +9.5 47% · Celta B +5.5 39% · Eldense +4.5 43%  
-Tarjetas 2.7 - 3.2: total +6.5 38% · Celta B +2.5 51% · Eldense +3.5 40%  
-Faltas 12.8 - 13.5: total +27.5 40% · Celta B +14.5 31% · Eldense +13.5 48%  
-Tiros a puerta 4.9 - 3.7: total +8.5 47% · Celta B +5.5 36% · Eldense +4.5 31%  
-🧩 Crear apuesta: Menos de 14.5 faltas de Celta B + Menos de 4.5 tiros a puerta de Eldense + Menos de 6.5 tarjetas → prob. 31%, cuota justa 3.24 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 14.5 faltas de Celta B + Menos de 4.5 tiros a puerta de Eldense + Menos de 6.5 tarjetas + Menos de 5.5 córners de Celta B → prob. 18%, cuota justa 5.60  
+Actualizado 21/12/2026 20:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Chelsea vs Aston Villa — 21/12 · 21:00
 

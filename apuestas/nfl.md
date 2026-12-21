@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 21/12/2026 20:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Texas State Bobcats vs Western Michigan Broncos — 21/12 · 20:30
-
-👀 candidata · 🏈 NCAA Football · **Más de 56.5 puntos** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **56.3** puntos · línea 56.5  
-Más 49% · Menos 51%  
-🔎 **Claves**  
-• Forma: Texas State Bobcats ✅❌✅✅❌ | Western Michigan Broncos ✅✅✅❌✅  
-• H2H: sin precedentes  
-• Bajas: Texas State Bobcats: sin bajas; Western Michigan Broncos: sin bajas  
-
-## Texas State Bobcats vs Western Michigan Broncos — 21/12 · 20:30
-
-👀 candidata · 🏈 NCAA Football · **Texas State Bobcats -12.5** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Texas State Bobcats cubre -12.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Texas State Bobcats ✅❌✅✅❌ | Western Michigan Broncos ✅✅✅❌✅  
-• H2H: sin precedentes  
-• Bajas: Texas State Bobcats: sin bajas; Western Michigan Broncos: sin bajas  
-
-## Texas State Bobcats vs Western Michigan Broncos — 21/12 · 20:30
-
-👀 candidata · 🏈 NCAA Football · **Gana Texas State Bobcats** @ **1.24** (DraftKings) · prob 78% vs casas 78% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Texas State Bobcats 63% · Gana Western Michigan Broncos 37%  
-Casas: Texas State Bobcats 78% · Western Michigan Broncos 22%  
-Hándicap TXST -12.5 · Total puntos 56.5  
-🔎 **Claves**  
-• Forma: Texas State Bobcats ✅❌✅✅❌ | Western Michigan Broncos ✅✅✅❌✅  
-• H2H: sin precedentes  
-• Bajas: Texas State Bobcats: sin bajas; Western Michigan Broncos: sin bajas  
-• Favorito de las casas: Texas State Bobcats @ 1.24  
+Actualizado 21/12/2026 20:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kansas City Chiefs vs New England Patriots — 22/12 · 02:15
 
