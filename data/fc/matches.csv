@@ -111901,3 +111901,32 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2442331,2026-12-21T14:25:00Z,265830,Europa League,ZORO,Sena,5.0,2.0
 2442332,2026-12-21T14:37:00Z,265830,Europa League,Sena,DEKSON,5.0,3.0
 2442333,2026-12-21T14:37:00Z,265830,Europa League,Lukapaja,Firminho,2.0,3.0
+2442528,2026-12-21T14:42:00Z,265860,International A 2x6,aguuero,Piljar,6.0,5.0
+2442529,2026-12-21T14:42:00Z,265860,International A 2x6,trisedmice,ivke,3.0,6.0
+2442530,2026-12-21T15:00:00Z,265860,International A 2x6,aguuero,ivke,5.0,2.0
+2442531,2026-12-21T15:00:00Z,265860,International A 2x6,Bosko,Piljar,2.0,3.0
+2442792,2026-12-21T14:43:00Z,265813,Volta Champions League A,bucho55,Groma,3.0,2.0
+2442793,2026-12-21T14:43:00Z,265813,Volta Champions League A,Stasyan,Mapiston,2.0,2.0
+2442794,2026-12-21T14:52:00Z,265813,Volta Champions League A,Groma,Stasyan,5.0,4.0
+2442795,2026-12-21T14:52:00Z,265813,Volta Champions League A,Gula14,bucho55,2.0,4.0
+2442796,2026-12-21T15:01:00Z,265813,Volta Champions League A,Stasyan,Gula14,4.0,3.0
+2442797,2026-12-21T15:01:00Z,265813,Volta Champions League A,Mapiston,Groma,4.0,5.0
+2443061,2026-12-21T14:40:00Z,265884,Eredivisie,SDI,kanufriev,0.0,3.0
+2443062,2026-12-21T14:52:00Z,265884,Eredivisie,dirowe,SDI,5.0,3.0
+2443063,2026-12-21T14:52:00Z,265884,Eredivisie,Shinobu,ramzes,5.0,4.0
+2443064,2026-12-21T15:04:00Z,265884,Eredivisie,SDI,Shinobu,4.0,2.0
+2443065,2026-12-21T15:04:00Z,265884,Eredivisie,kanufriev,dirowe,2.0,4.0
+2442196,2026-12-21T14:46:00Z,265848,Serie A,vladikujo,lolik,3.0,1.0
+2442197,2026-12-21T14:46:00Z,265848,Serie A,Kris,Phantom,3.0,1.0
+2442198,2026-12-21T14:58:00Z,265848,Serie A,Phantom,vladikujo,3.0,3.0
+2442199,2026-12-21T14:58:00Z,265848,Serie A,lolik,Rusekow,5.0,1.0
+2442334,2026-12-21T14:49:00Z,265830,Europa League,Firminho,Sena,5.0,2.0
+2442335,2026-12-21T14:49:00Z,265830,Europa League,DEKSON,ZORO,3.0,1.0
+2442336,2026-12-21T15:01:00Z,265830,Europa League,ZORO,Firminho,6.0,4.0
+2442337,2026-12-21T15:01:00Z,265830,Europa League,Sena,Lukapaja,4.0,4.0
+2442570,2026-12-21T14:40:00Z,265838,Champions League B,llulle,Krkula,3.0,1.0
+2442571,2026-12-21T14:40:00Z,265838,Champions League B,Dicca,Maki,4.0,3.0
+2442572,2026-12-21T14:52:00Z,265838,Champions League B,Maki,llulle,5.0,5.0
+2442573,2026-12-21T14:52:00Z,265838,Champions League B,Krkula,Animal,4.0,1.0
+2442574,2026-12-21T15:04:00Z,265838,Champions League B,Animal,Maki,7.0,4.0
+2442575,2026-12-21T15:04:00Z,265838,Champions League B,llulle,Dicca,3.0,2.0
