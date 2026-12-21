@@ -1,60 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 21/12/2026 02:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Nightxx vs tizzy — 21/12 · 02:51
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.29** (cuota justa (sin casa)) · prob 77% vs casas 77% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 111.239 partidos)  
-Goles esperados: Nightxx 2.18 · tizzy 4.39  
-Ganador: Nightxx 11% · empate 12% · tizzy 77%  
-Total: más de 6.5 goles 48% · menos 52%  
-Hándicap tizzy: −1.5 60% · −2.5 44%  
-🔎 **Claves**  
-• Forma: Nightxx ✅❌❌✅✅ | tizzy ✅✅✅✅✅  
-• Partidos: Nightxx 1505 | tizzy 982  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## tizzy vs v1zzy — 21/12 · 03:03
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.10** (cuota justa (sin casa)) · prob 91% vs casas 91% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 111.180 partidos)  
-Goles esperados: tizzy 4.70 · v1zzy 1.38  
-Ganador: tizzy 91% · empate 6% · v1zzy 3%  
-Total: más de 6.5 goles 41% · menos 59%  
-Hándicap tizzy: −1.5 77% · −2.5 62%  
-🔎 **Claves**  
-• Forma: tizzy ✅✅✅✅✅ | v1zzy ❌✅✅❌❌  
-• Partidos: tizzy 978 | v1zzy 236  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## reddevil vs Nightxx — 21/12 · 03:03
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Nightxx** @ **1.17** (cuota justa (sin casa)) · prob 86% vs casas 86% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 111.180 partidos)  
-Goles esperados: reddevil 2.58 · Nightxx 5.54  
-Ganador: reddevil 7% · empate 8% · Nightxx 86%  
-Total: más de 8.5 goles 42% · menos 58%  
-Hándicap Nightxx: −1.5 69% · −2.5 56%  
-🔎 **Claves**  
-• Forma: reddevil ❌❌❌❌❌ | Nightxx ✅❌✅❌✅  
-• Partidos: reddevil 433 | Nightxx 1500  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+Actualizado 21/12/2026 03:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## tizzy vs reddevil — 21/12 · 03:27
 
