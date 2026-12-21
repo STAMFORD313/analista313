@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 21/12/2026 00:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 21/12/2026 01:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Minnesota Vikings vs Detroit Lions — 21/12 · 02:20
 
