@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 21/12/2026 18:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 21/12/2026 19:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Rio Ave vs Benfica — 21/12 · 19:45
 

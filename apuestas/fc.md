@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 21/12/2026 18:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Animal vs Krkula — 21/12 · 19:02
-
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Krkula** @ **2.50** (Unibet) · prob 45% vs casas 35% · ventaja +14%
-
-- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 112.066 partidos)  
-Goles esperados: Animal 3.85 · Krkula 4.06  
-Ganador: Animal 38% · empate 16% · Krkula 45%  
-Total: más de 7.5 goles 53% · menos 47%  
-Hándicap Krkula: −1.5 32% · −2.5 20%  
-🔎 **Claves**  
-• Forma: Animal ➖❌❌✅❌ | Krkula ✅✅✅✅❌  
-• Partidos: Animal 1234 | Krkula 1207  
-• Liga: Super Lig  
-• Unibet: 1 1.92 · X 4.40 · 2 2.50 (sin margen 45%/20%/35%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.50 (+14%) · Paf España 2.50 (+14%)  
+Actualizado 21/12/2026 19:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## ramzes vs dirowe — 21/12 · 19:10
 
