@@ -1,40 +1,22 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 21/12/2026 02:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 21/12/2026 02:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## reddevil vs tizzy — 21/12 · 02:27
+## Nightxx vs tizzy — 21/12 · 02:51
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.03** (cuota justa (sin casa)) · prob 97% vs casas 97% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 111.180 partidos)  
-Goles esperados: reddevil 1.59 · tizzy 6.78  
-Ganador: reddevil 1% · empate 2% · tizzy 97%  
-Total: más de 8.5 goles 46% · menos 54%  
-Hándicap tizzy: −1.5 90% · −2.5 82%  
-🔎 **Claves**  
-• Forma: reddevil ❌❌❌❌❌ | tizzy ✅✅✅✅✅  
-• Partidos: reddevil 433 | tizzy 978  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## tizzy vs Simaponika — 21/12 · 02:39
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.22** (cuota justa (sin casa)) · prob 82% vs casas 82% · ventaja +0%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.29** (cuota justa (sin casa)) · prob 77% vs casas 77% · ventaja +0%
 
 - ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 111.204 partidos)  
-Goles esperados: tizzy 4.04 · Simaponika 1.67  
-Ganador: tizzy 82% · empate 11% · Simaponika 7%  
-Total: más de 5.5 goles 51% · menos 49%  
-Hándicap tizzy: −1.5 64% · −2.5 46%  
+📊 **Escenarios** (Poisson por jugador, 111.239 partidos)  
+Goles esperados: Nightxx 2.18 · tizzy 4.39  
+Ganador: Nightxx 11% · empate 12% · tizzy 77%  
+Total: más de 6.5 goles 48% · menos 52%  
+Hándicap tizzy: −1.5 60% · −2.5 44%  
 🔎 **Claves**  
-• Forma: tizzy ✅✅✅✅✅ | Simaponika ❌✅❌✅❌  
-• Partidos: tizzy 980 | Simaponika 1892  
+• Forma: Nightxx ✅❌❌✅✅ | tizzy ✅✅✅✅✅  
+• Partidos: Nightxx 1505 | tizzy 982  
 • Liga: Champions League B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 

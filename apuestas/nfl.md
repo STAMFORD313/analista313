@@ -1,56 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 21/12/2026 02:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Minnesota Vikings vs Detroit Lions — 21/12 · 02:20
-
-👀 candidata · 🏈 NFL · **Más de 44.5 puntos** @ **1.88** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **41.4** puntos · línea 44.5  
-Más 51% · Menos 49%  
-🔎 **Claves**  
-• Forma: Minnesota Vikings ✅❌✅✅✅ | Detroit Lions ✅✅❌✅✅  
-• H2H: 21 desde 2016: 11-10  
-• Bajas: Minnesota Vikings: 3 fuera, 22 duda (Gavin Bartholomew, Andrew Van Ginkel, Josh Oliver); Detroit Lions: 7 fuera, 18 duda (Thomas Harper, Giovanni Manu, Devin Cochran)  
-🧩 Combinada: Gana Detroit Lions + Menos de 44.5 puntos → prob. 18%, cuota justa 5.70  
-🎯 No simulada (NFL): cuota DraftKings aprox. 5.45 (producto de piernas) · prob. 18% · ventaja -4%  
-
-## Minnesota Vikings vs Detroit Lions — 21/12 · 02:20
-
-👀 candidata · 🏈 NFL · **Minnesota Vikings -4.5** @ **1.98** (DraftKings) · prob 48% vs casas 48% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Minnesota Vikings cubre -4.5 con prob. 48% (casas 48%)  
-🔎 **Claves**  
-• Forma: Minnesota Vikings ✅❌✅✅✅ | Detroit Lions ✅✅❌✅✅  
-• H2H: 21 desde 2016: 11-10  
-• Bajas: Minnesota Vikings: 3 fuera, 22 duda (Gavin Bartholomew, Andrew Van Ginkel, Josh Oliver); Detroit Lions: 7 fuera, 18 duda (Thomas Harper, Giovanni Manu, Devin Cochran)  
-🧩 Combinada: Gana Detroit Lions + Menos de 44.5 puntos → prob. 18%, cuota justa 5.70  
-🎯 No simulada (NFL): cuota DraftKings aprox. 5.45 (producto de piernas) · prob. 18% · ventaja -4%  
-
-## Minnesota Vikings vs Detroit Lions — 21/12 · 02:20
-
-👀 candidata · 🏈 NFL · **Gana Minnesota Vikings** @ **1.47** (DraftKings) · prob 66% vs casas 66% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 3.346 partidos y bajas)  
-Gana Minnesota Vikings 52% · Gana Detroit Lions 48%  
-Casas: Minnesota Vikings 66% · Detroit Lions 34%  
-Hándicap MIN -4.5 · Total puntos 44.5  
-🔎 **Claves**  
-• Forma: Minnesota Vikings ✅❌✅✅✅ | Detroit Lions ✅✅❌✅✅  
-• H2H: 21 desde 2016: 11-10  
-• Bajas: Minnesota Vikings: 3 fuera, 22 duda (Gavin Bartholomew, Andrew Van Ginkel, Josh Oliver); Detroit Lions: 7 fuera, 18 duda (Thomas Harper, Giovanni Manu, Devin Cochran)  
-• Favorito de las casas: Minnesota Vikings @ 1.47  
-🧩 Combinada: Gana Detroit Lions + Menos de 44.5 puntos → prob. 18%, cuota justa 5.70  
-🎯 No simulada (NFL): cuota DraftKings aprox. 5.45 (producto de piernas) · prob. 18% · ventaja -4%  
+Actualizado 21/12/2026 02:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Middle Tennessee Blue Raiders vs App State Mountaineers — 21/12 · 17:00
 
