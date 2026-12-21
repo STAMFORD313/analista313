@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 21/12/2026 02:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 21/12/2026 02:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Nightxx vs tizzy — 21/12 · 02:51
 
@@ -92,6 +92,24 @@ Hándicap tizzy: −1.5 64% · −2.5 46%
 • Liga: Champions League B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
+## tizzy vs Nightxx — 21/12 · 03:51
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.29** (cuota justa (sin casa)) · prob 78% vs casas 78% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 111.241 partidos)  
+Goles esperados: tizzy 4.43 · Nightxx 2.18  
+Ganador: tizzy 78% · empate 11% · Nightxx 11%  
+Total: más de 6.5 goles 49% · menos 51%  
+Hándicap tizzy: −1.5 61% · −2.5 45%  
+🔎 **Claves**  
+• Forma: tizzy ✅✅✅✅✅ | Nightxx ✅❌❌✅✅  
+• Partidos: tizzy 983 | Nightxx 1505  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
 ## v1zzy vs tizzy — 21/12 · 04:03
 
 👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.10** (cuota justa (sin casa)) · prob 91% vs casas 91% · ventaja +0%
@@ -126,5 +144,23 @@ Hándicap Nightxx: −1.5 70% · −2.5 56%
 • Forma: Nightxx ✅✅❌❌✅ | reddevil ❌➖❌❌❌  
 • Partidos: Nightxx 1504 | reddevil 437  
 • Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## reddevil vs tizzy — 21/12 · 04:47
+
+👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Gana tizzy** @ **1.02** (cuota justa (sin casa)) · prob 98% vs casas 98% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 111.241 partidos)  
+Goles esperados: reddevil 1.62 · tizzy 7.20  
+Ganador: reddevil 1% · empate 2% · tizzy 98%  
+Total: más de 8.5 goles 51% · menos 49%  
+Hándicap tizzy: −1.5 92% · −2.5 85%  
+🔎 **Claves**  
+• Forma: reddevil ❌❌❌❌❌ | tizzy ✅✅✅✅✅  
+• Partidos: reddevil 439 | tizzy 983  
+• Liga: Club World Cup  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
