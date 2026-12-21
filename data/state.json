@@ -889,9 +889,6 @@
   "cbb|2026-12-24|Dayton Flyers|SE Louisiana Lions",
   "cbb|2026-12-24|Seton Hall Pirates|St. John's Red Storm",
   "cbb|2026-12-24|Arizona State Sun Devils|Idaho Vandals",
-  "fc|2429740",
-  "fc|2431245",
-  "fc|2428807",
   "fc|2429748",
   "fc|2429751",
   "fc|2428812",
@@ -1891,7 +1888,10 @@
   "fc|2441455",
   "fc|2441460",
   "fc|2441461",
-  "fc|2441451"
+  "fc|2441451",
+  "fc|2441448",
+  "fc|2441466",
+  "fc|2441465"
  ],
  "signals": [
   {
@@ -38682,6 +38682,72 @@
    "bajas": "",
    "considered": true,
    "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "tizzy",
+   "odds": 1.1,
+   "book": "cuota justa (sin casa)",
+   "implied": 0.912,
+   "edge": 0.0,
+   "p": 0.912,
+   "key": "fc|2441466",
+   "match": "v1zzy vs tizzy",
+   "start": "2026-12-21T03:03:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 111.227 partidos)",
+    "Goles esperados: v1zzy 1.43 · tizzy 4.81",
+    "Ganador: v1zzy 3% · empate 6% · tizzy 91%",
+    "Total: más de 6.5 goles 43% · menos 57%",
+    "Hándicap tizzy: −1.5 77% · −2.5 63%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: v1zzy ❌➖❌✅❌ | tizzy ✅✅✅✅✅",
+    "• Partidos: v1zzy 240 | tizzy 982",
+    "• Liga: Champions League B",
+    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
+   ],
+   "context": "EA FC Esoccer Battle v1zzy vs tizzy (Champions League B): goles esperados 1.43-4.81, 1X2 3%/6%/91%. Sin cuotas de casa.",
+   "captured": "2026-12-21T01:12",
+   "version": "0110fa5",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "Nightxx",
+   "odds": 1.17,
+   "book": "cuota justa (sin casa)",
+   "implied": 0.856,
+   "edge": 0.0,
+   "p": 0.856,
+   "key": "fc|2441465",
+   "match": "Nightxx vs reddevil",
+   "start": "2026-12-21T03:03:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 111.227 partidos)",
+    "Goles esperados: Nightxx 5.66 · reddevil 2.64",
+    "Ganador: Nightxx 86% · empate 8% · reddevil 7%",
+    "Total: más de 8.5 goles 45% · menos 55%",
+    "Hándicap Nightxx: −1.5 70% · −2.5 56%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Nightxx ✅✅❌❌✅ | reddevil ❌➖❌❌❌",
+    "• Partidos: Nightxx 1504 | reddevil 437",
+    "• Liga: Champions League B",
+    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
+   ],
+   "context": "EA FC Esoccer Battle Nightxx vs reddevil (Champions League B): goles esperados 5.66-2.64, 1X2 86%/8%/7%. Sin cuotas de casa.",
+   "captured": "2026-12-21T01:12",
+   "version": "0110fa5",
+   "bajas": "",
+   "considered": true,
+   "placed": false
   }
  ],
  "bank": {
@@ -42038,10 +42104,9 @@
   "E0|2026-12-21|Chelsea|Aston Villa",
   "P1|2026-12-21|Famalicao|Porto"
  ],
- "paper_sent": "2026-12-20T01:01:13.410251+00:00",
+ "paper_sent": "2026-12-21T01:12:42.479699+00:00",
  "sgp_res_n": 2562,
  "nba_props_ok": [
-  "nba|2026-11-07|New Orleans Pelicans|Minnesota Timberwolves",
   "nba|2026-11-07|Sacramento Kings|San Antonio Spurs",
   "nba|2026-11-07|Los Angeles Lakers|Portland Trail Blazers",
   "nba|2026-11-07|Dallas Mavericks|Utah Jazz",
@@ -42340,7 +42405,8 @@
   "nba|2026-12-21|Boston Celtics|Detroit Pistons",
   "nba|2026-12-21|LA Clippers|Indiana Pacers",
   "nba|2026-12-21|Atlanta Hawks|Oklahoma City Thunder",
-  "nba|2026-12-21|Milwaukee Bucks|Golden State Warriors"
+  "nba|2026-12-21|Milwaukee Bucks|Golden State Warriors",
+  "nba|2026-12-22|Charlotte Hornets|Philadelphia 76ers"
  ],
  "radar_date": "2026-12-20",
  "sgp_res_sent": "2026-12-21T00:12:37.872227+00:00"

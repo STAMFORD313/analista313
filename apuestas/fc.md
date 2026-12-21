@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 21/12/2026 01:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 21/12/2026 02:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## reddevil vs tizzy — 21/12 · 02:27
 
@@ -107,6 +107,42 @@ Hándicap tizzy: −1.5 64% · −2.5 46%
 🔎 **Claves**  
 • Forma: Simaponika ❌✅❌✅❌ | tizzy ✅✅✅✅✅  
 • Partidos: Simaponika 1892 | tizzy 980  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## v1zzy vs tizzy — 21/12 · 04:03
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.10** (cuota justa (sin casa)) · prob 91% vs casas 91% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 111.227 partidos)  
+Goles esperados: v1zzy 1.43 · tizzy 4.81  
+Ganador: v1zzy 3% · empate 6% · tizzy 91%  
+Total: más de 6.5 goles 43% · menos 57%  
+Hándicap tizzy: −1.5 77% · −2.5 63%  
+🔎 **Claves**  
+• Forma: v1zzy ❌➖❌✅❌ | tizzy ✅✅✅✅✅  
+• Partidos: v1zzy 240 | tizzy 982  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Nightxx vs reddevil — 21/12 · 04:03
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Nightxx** @ **1.17** (cuota justa (sin casa)) · prob 86% vs casas 86% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 111.227 partidos)  
+Goles esperados: Nightxx 5.66 · reddevil 2.64  
+Ganador: Nightxx 86% · empate 8% · reddevil 7%  
+Total: más de 8.5 goles 45% · menos 55%  
+Hándicap Nightxx: −1.5 70% · −2.5 56%  
+🔎 **Claves**  
+• Forma: Nightxx ✅✅❌❌✅ | reddevil ❌➖❌❌❌  
+• Partidos: Nightxx 1504 | reddevil 437  
 • Liga: Champions League B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
