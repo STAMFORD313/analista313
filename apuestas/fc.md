@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 21/12/2026 12:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 21/12/2026 12:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## kamito vs Loka — 21/12 · 12:54
 
