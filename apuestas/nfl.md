@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 21/12/2026 16:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Middle Tennessee Blue Raiders vs App State Mountaineers — 21/12 · 17:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 52.5 puntos** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **57.4** puntos · línea 52.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Middle Tennessee Blue Raiders ❌❌✅✅❌ | App State Mountaineers ❌❌✅✅❌  
-• H2H: sin precedentes  
-• Bajas: Middle Tennessee Blue Raiders: sin bajas; App State Mountaineers: sin bajas  
-
-## Middle Tennessee Blue Raiders vs App State Mountaineers — 21/12 · 17:00
-
-👀 candidata · 🏈 NCAA Football · **Middle Tennessee Blue Raiders +4** @ **1.93** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Middle Tennessee Blue Raiders cubre +4 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Middle Tennessee Blue Raiders ❌❌✅✅❌ | App State Mountaineers ❌❌✅✅❌  
-• H2H: sin precedentes  
-• Bajas: Middle Tennessee Blue Raiders: sin bajas; App State Mountaineers: sin bajas  
-
-## Middle Tennessee Blue Raiders vs App State Mountaineers — 21/12 · 17:00
-
-👀 candidata · 🏈 NCAA Football · **Gana Middle Tennessee Blue Raiders** @ **2.60** (DraftKings) · prob 37% vs casas 37% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Middle Tennessee Blue Raiders 32% · Gana App State Mountaineers 68%  
-Casas: Middle Tennessee Blue Raiders 37% · App State Mountaineers 63%  
-Hándicap APP -4 · Total puntos 52.5  
-🔎 **Claves**  
-• Forma: Middle Tennessee Blue Raiders ❌❌✅✅❌ | App State Mountaineers ❌❌✅✅❌  
-• H2H: sin precedentes  
-• Bajas: Middle Tennessee Blue Raiders: sin bajas; App State Mountaineers: sin bajas  
-• Favorito de las casas: App State Mountaineers @ 1.52  
+Actualizado 21/12/2026 17:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Texas State Bobcats vs Western Michigan Broncos — 21/12 · 20:30
 
