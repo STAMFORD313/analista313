@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 21/12/2026 19:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 21/12/2026 20:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Celta B vs Eldense — 21/12 · 20:30
 
