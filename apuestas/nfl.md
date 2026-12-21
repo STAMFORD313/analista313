@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 21/12/2026 18:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 21/12/2026 18:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Texas State Bobcats vs Western Michigan Broncos — 21/12 · 20:30
 
