@@ -1,25 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 21/12/2026 08:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 21/12/2026 09:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## dor1an vs cl1vlind — 21/12 · 08:55
+## A1ose vs cl1vlind — 21/12 · 09:19
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana cl1vlind** @ **2.00** (Unibet) · prob 59% vs casas 44% · ventaja +18%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana cl1vlind** @ **2.88** (Unibet) · prob 38% vs casas 30% · ventaja +11%
 
-- ✅ Valor: ventaja +18% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 111.527 partidos)  
-Goles esperados: dor1an 2.68 · cl1vlind 3.68  
-Ganador: dor1an 24% · empate 17% · cl1vlind 59%  
-Total: más de 6.5 goles 45% · menos 55%  
-Hándicap cl1vlind: −1.5 42% · −2.5 27%  
+📊 **Escenarios** (Poisson por jugador, 111.539 partidos)  
+Goles esperados: A1ose 3.44 · cl1vlind 3.31  
+Ganador: A1ose 44% · empate 18% · cl1vlind 39%  
+Total: más de 6.5 goles 51% · menos 49%  
+Hándicap A1ose: −1.5 29% · −2.5 18%  
 🔎 **Claves**  
-• Forma: dor1an ❌➖❌❌❌ | cl1vlind ➖➖❌❌➖  
-• Partidos: dor1an 999 | cl1vlind 1448  
+• Forma: A1ose ❌❌✅✅✅ | cl1vlind ➖➖❌❌➖  
+• Partidos: A1ose 1789 | cl1vlind 1448  
 • Liga: Serie A  
-• Unibet: 1 2.70 · X 3.75 · 2 2.00 (sin margen 33%/23%/44%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.00 (+18%) · Paf España 2.00 (+18%)  
+• Unibet: 1 2.14 · X 3.10 · 2 2.88 (sin margen 41%/28%/31%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.88 (+11%) · Paf España 2.88 (+11%)  
 
 ## dor1an vs A1ose — 21/12 · 09:31
 

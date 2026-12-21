@@ -892,9 +892,6 @@
   "cbb|2026-12-22|Howard Bison|Omaha Mavericks",
   "cbb|2026-12-22|UTEP Miners|Kent State Golden Flashes",
   "cbb|2026-12-22|Omaha Mavericks|Howard Bison",
-  "fc|2430261",
-  "fc|2430940",
-  "fc|2430501",
   "fc|2430336",
   "fc|2430268",
   "fc|2430267",
@@ -1894,7 +1891,10 @@
   "fc|2441888",
   "fc|2441891",
   "fc|2441969",
-  "fc|2441896"
+  "fc|2441896",
+  "fc|2441894",
+  "fc|2441892",
+  "fc|2442139"
  ],
  "signals": [
   {
@@ -38579,7 +38579,11 @@
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "3-3",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -38627,7 +38631,11 @@
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "5-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -38669,20 +38677,6 @@
    "start": "2026-12-21T07:55:00+00:00",
    "league": "🎮⚽ FC 27 · Serie A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 111.527 partidos)",
-    "Goles esperados: dor1an 2.68 · cl1vlind 3.68",
-    "Ganador: dor1an 24% · empate 17% · cl1vlind 59%",
-    "Total: más de 6.5 goles 45% · menos 55%",
-    "Hándicap cl1vlind: −1.5 42% · −2.5 27%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: dor1an ❌➖❌❌❌ | cl1vlind ➖➖❌❌➖",
-    "• Partidos: dor1an 999 | cl1vlind 1448",
-    "• Liga: Serie A",
-    "• Unibet: 1 2.70 · X 3.75 · 2 2.00 (sin margen 33%/23%/44%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.00 (+18%) · Paf España 2.00 (+18%)"
-   ],
    "context": "EA FC Esoccer Battle dor1an vs cl1vlind (Serie A): goles esperados 2.68-3.68, 1X2 24%/17%/59%. Sin cuotas de casa.",
    "captured": "2026-12-21T07:49",
    "version": "5d4f178",
@@ -38708,7 +38702,11 @@
    "captured": "2026-12-21T07:49",
    "version": "5d4f178",
    "bajas": "",
-   "considered": true
+   "considered": true,
+   "score": "4-2",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -38741,6 +38739,41 @@
    "context": "EA FC Esoccer Battle dor1an vs A1ose (Serie A): goles esperados 2.55-3.64, 1X2 23%/17%/61%. Sin cuotas de casa.",
    "captured": "2026-12-21T07:49",
    "version": "5d4f178",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "cl1vlind",
+   "odds": 2.88,
+   "book": "Unibet",
+   "implied": 0.305,
+   "edge": 0.109,
+   "sin_stake": true,
+   "p": 0.385,
+   "key": "fc|2441894",
+   "match": "A1ose vs cl1vlind",
+   "start": "2026-12-21T08:19:00+00:00",
+   "league": "🎮⚽ FC 27 · Serie A",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 111.539 partidos)",
+    "Goles esperados: A1ose 3.44 · cl1vlind 3.31",
+    "Ganador: A1ose 44% · empate 18% · cl1vlind 39%",
+    "Total: más de 6.5 goles 51% · menos 49%",
+    "Hándicap A1ose: −1.5 29% · −2.5 18%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: A1ose ❌❌✅✅✅ | cl1vlind ➖➖❌❌➖",
+    "• Partidos: A1ose 1789 | cl1vlind 1448",
+    "• Liga: Serie A",
+    "• Unibet: 1 2.14 · X 3.10 · 2 2.88 (sin margen 41%/28%/31%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.88 (+11%) · Paf España 2.88 (+11%)"
+   ],
+   "context": "EA FC Esoccer Battle A1ose vs cl1vlind (Serie A): goles esperados 3.44-3.31, 1X2 44%/18%/39%. Sin cuotas de casa.",
+   "captured": "2026-12-21T08:01",
+   "version": "0f75af8",
    "bajas": "",
    "considered": true,
    "placed": false
