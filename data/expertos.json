@@ -1,6 +1,6 @@
 {
  "datos_futbol_jugadores": {
-  "ultima": "2026-12-21T15:47:19.715536+00:00",
+  "ultima": "2026-12-21T16:17:59.062503+00:00",
   "ok": true,
   "segundos": 110,
   "salida": "ESPN fútbol: 0 partidos nuevos",
@@ -21,21 +21,21 @@
   "tarea": "Disciplinas nuevas de bo3.gg y esports con cuota en Unibet"
  },
  "props_futbol": {
-  "ultima": "2026-12-21T15:47:19.715536+00:00",
+  "ultima": "2026-12-21T16:17:59.062503+00:00",
   "ok": true,
-  "segundos": 334,
+  "segundos": 402,
   "salida": "  To score at least 3 goals (1484): real 1% · casa 3% · modelo 0% · con ventaja 5: ROI -100%",
   "tarea": "Props de jugador de fútbol: backtest y liquidación de las cuotas de Unibet"
  },
  "props_nba": {
-  "ultima": "2026-12-21T15:47:19.715536+00:00",
+  "ultima": "2026-12-21T16:17:59.062503+00:00",
   "ok": true,
   "segundos": 4,
   "salida": "  triples (130): log-loss modelo 0.661 vs casa 0.669 · con ventaja 41: ROI +12%",
   "tarea": "Props de jugador NBA: liquida las cuotas de Unibet y mide el modelo contra la casa"
  },
  "estrategias": {
-  "ultima": "2026-12-21T15:47:19.715536+00:00",
+  "ultima": "2026-12-21T16:17:59.062503+00:00",
   "ok": true,
   "segundos": 2,
   "salida": "  {'segmento': 'mercado=ganador · cuota=>2.5', 'n': 207, 'roi': -0.2738, 'se': 0.0921, 'roi_antigua': -0.2849, 'roi_nueva': -0.2382, 'clv': -0.0272, 'clv_se': 0.0165, 'clv_n': 123}",
@@ -56,10 +56,10 @@
   "tarea": "Elo por mapa/serie de CS2, Dota 2, LoL, R6 y MLBB"
  },
  "entrena_fc27": {
-  "ultima": "2026-12-21T15:47:19.715536+00:00",
+  "ultima": "2026-12-21T16:17:59.062503+00:00",
   "ok": true,
-  "segundos": 316,
-  "salida": "  jugador por tipo de liga: w=+0.729, log-loss 0.9812 → 0.9809 (-0.0003 ± 0.0002)",
+  "segundos": 297,
+  "salida": "  jugador por tipo de liga: w=+0.730, log-loss 0.9813 → 0.9810 (-0.0003 ± 0.0002)",
   "tarea": "Modelo y recalibración de FC 27"
  },
  "entrena_props": {
@@ -98,30 +98,30 @@
   "tarea": "NFL con nflverse (cuotas de cierre y QB desde 1999): ¿bate Elo + QB a la casa?"
  },
  "datos_pinnacle": {
-  "ultima": "2026-12-21T15:47:19.715536+00:00",
+  "ultima": "2026-12-21T16:17:59.062503+00:00",
   "ok": true,
   "segundos": 3,
-  "salida": "Pinnacle: 1109 mercados",
+  "salida": "Pinnacle: 1115 mercados",
   "tarea": "Pinnacle: cuotas de cierre de la casa más afinada (fútbol, NBA, NHL, esports, NFL, tenis)"
  },
  "datos_futbol_faltas": {
-  "ultima": "2026-12-21T15:47:19.715536+00:00",
+  "ultima": "2026-12-21T16:17:59.062503+00:00",
   "ok": true,
   "segundos": 5,
   "salida": "ESPN fútbol: 0 partidos rellenados con faltas recibidas",
   "tarea": "ESPN fútbol: rellena las faltas recibidas por jugador de los partidos ya guardados"
  },
  "datos_opendota": {
-  "ultima": "2026-12-21T15:47:19.715536+00:00",
+  "ultima": "2026-12-21T16:17:59.062503+00:00",
   "ok": true,
   "segundos": 4,
   "salida": "  d = pd.read_csv(OD_FILE) if OD_FILE.exists() else pd.DataFrame(columns=OD_COLS)",
   "tarea": "OpenDota: partidas profesionales de Dota 2 (nuevas e historial)"
  },
  "datos_fotmob": {
-  "ultima": "2026-12-21T15:47:19.715536+00:00",
+  "ultima": "2026-12-21T16:17:59.062503+00:00",
   "ok": true,
-  "segundos": 4,
+  "segundos": 3,
   "salida": "FotMob: 0 partidos nuevos, 42303 guardados",
   "tarea": "FotMob: estadísticas por partido con xG, ocasiones, tiros y físico (~30 ligas, nuevas e historial)"
  },
