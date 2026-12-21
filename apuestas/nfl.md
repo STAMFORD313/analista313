@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 21/12/2026 08:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 21/12/2026 08:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Middle Tennessee Blue Raiders vs App State Mountaineers — 21/12 · 17:00
 

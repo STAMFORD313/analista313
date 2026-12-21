@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 21/12/2026 08:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 21/12/2026 08:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Trabzonspor vs Kocaelispor — 21/12 · 18:00
 
