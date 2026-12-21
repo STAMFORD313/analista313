@@ -1,42 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 21/12/2026 03:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## tizzy vs reddevil — 21/12 · 03:27
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.03** (cuota justa (sin casa)) · prob 97% vs casas 97% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 111.204 partidos)  
-Goles esperados: tizzy 6.82 · reddevil 1.60  
-Ganador: tizzy 97% · empate 2% · reddevil 1%  
-Total: más de 8.5 goles 46% · menos 54%  
-Hándicap tizzy: −1.5 90% · −2.5 82%  
-🔎 **Claves**  
-• Forma: tizzy ✅✅✅✅✅ | reddevil ❌❌❌➖❌  
-• Partidos: tizzy 980 | reddevil 435  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## Simaponika vs tizzy — 21/12 · 03:39
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.22** (cuota justa (sin casa)) · prob 82% vs casas 82% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 111.204 partidos)  
-Goles esperados: Simaponika 1.67 · tizzy 4.04  
-Ganador: Simaponika 7% · empate 11% · tizzy 82%  
-Total: más de 5.5 goles 51% · menos 49%  
-Hándicap tizzy: −1.5 64% · −2.5 46%  
-🔎 **Claves**  
-• Forma: Simaponika ❌✅❌✅❌ | tizzy ✅✅✅✅✅  
-• Partidos: Simaponika 1892 | tizzy 980  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+Actualizado 21/12/2026 03:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## tizzy vs Nightxx — 21/12 · 03:51
 
@@ -107,6 +71,24 @@ Hándicap tizzy: −1.5 92% · −2.5 85%
 🔎 **Claves**  
 • Forma: reddevil ❌❌❌❌❌ | tizzy ✅✅✅✅✅  
 • Partidos: reddevil 439 | tizzy 983  
+• Liga: Club World Cup  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## tizzy vs v1zzy — 21/12 · 05:23
+
+👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Gana tizzy** @ **1.10** (cuota justa (sin casa)) · prob 91% vs casas 91% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 111.288 partidos)  
+Goles esperados: tizzy 4.93 · v1zzy 1.49  
+Ganador: tizzy 91% · empate 6% · v1zzy 3%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap tizzy: −1.5 78% · −2.5 63%  
+🔎 **Claves**  
+• Forma: tizzy ✅❌✅✅✅ | v1zzy ❌❌❌✅➖  
+• Partidos: tizzy 987 | v1zzy 246  
 • Liga: Club World Cup  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 

@@ -1888,7 +1888,10 @@
   "fc|2441453",
   "fc|2440489",
   "fc|2441470",
-  "fc|2441463"
+  "fc|2441463",
+  "fc|2441226",
+  "fc|2441225",
+  "fc|2441476"
  ],
  "signals": [
   {
@@ -6982,30 +6985,6 @@
    "bajas": "Minnesota Vikings: 3 fuera, 22 duda (Gavin Bartholomew, Andrew Van Ginkel, Josh Oliver); Detroit Lions: 7 fuera, 18 duda (Thomas Harper, Giovanni Manu, Devin Cochran)",
    "considered": true,
    "placed": false
-  },
-  {
-   "market": "H",
-   "pick": "Solya",
-   "odds": 1.16,
-   "book": "cuota justa (sin casa)",
-   "implied": 0.865,
-   "edge": 0.0,
-   "p": 0.865,
-   "key": "fc|2435711",
-   "match": "Solya vs Kosta",
-   "start": "2026-12-18T02:26:00+00:00",
-   "league": "🎮⚽ FC 27 · LaLiga 2x6",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Solya vs Kosta (LaLiga 2x6): goles esperados 6.84-3.55, 1X2 86%/7%/7%. Sin cuotas de casa.",
-   "captured": "2026-12-18T00:37",
-   "version": "8f358b9",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "7-4",
-   "result": true,
-   "close_p": null,
-   "logged": true
   },
   {
    "key": "vp|2026-12-18|Sydney FC|Perth Glory",
@@ -38339,7 +38318,11 @@
    "version": "682eccb",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "5-1",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -38359,7 +38342,11 @@
    "version": "682eccb",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "5-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -38374,25 +38361,16 @@
    "start": "2026-12-21T02:27:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 111.204 partidos)",
-    "Goles esperados: tizzy 6.82 · reddevil 1.60",
-    "Ganador: tizzy 97% · empate 2% · reddevil 1%",
-    "Total: más de 8.5 goles 46% · menos 54%",
-    "Hándicap tizzy: −1.5 90% · −2.5 82%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: tizzy ✅✅✅✅✅ | reddevil ❌❌❌➖❌",
-    "• Partidos: tizzy 980 | reddevil 435",
-    "• Liga: Champions League B",
-    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
-   ],
    "context": "EA FC Esoccer Battle tizzy vs reddevil (Champions League B): goles esperados 6.82-1.60, 1X2 97%/2%/1%. Sin cuotas de casa.",
    "captured": "2026-12-21T00:44",
    "version": "0829db8",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "7-2",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -38407,19 +38385,6 @@
    "start": "2026-12-21T02:39:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 111.204 partidos)",
-    "Goles esperados: Simaponika 1.67 · tizzy 4.04",
-    "Ganador: Simaponika 7% · empate 11% · tizzy 82%",
-    "Total: más de 5.5 goles 51% · menos 49%",
-    "Hándicap tizzy: −1.5 64% · −2.5 46%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Simaponika ❌✅❌✅❌ | tizzy ✅✅✅✅✅",
-    "• Partidos: Simaponika 1892 | tizzy 980",
-    "• Liga: Champions League B",
-    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
-   ],
    "context": "EA FC Esoccer Battle Simaponika vs tizzy (Champions League B): goles esperados 1.67-4.04, 1X2 7%/11%/82%. Sin cuotas de casa.",
    "captured": "2026-12-21T00:44",
    "version": "0829db8",
@@ -38603,6 +38568,39 @@
    "context": "EA FC Esoccer Battle tizzy vs Nightxx (Champions League B): goles esperados 4.43-2.18, 1X2 78%/11%/11%. Sin cuotas de casa.",
    "captured": "2026-12-21T01:49",
    "version": "d8aeca0",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "tizzy",
+   "odds": 1.1,
+   "book": "cuota justa (sin casa)",
+   "implied": 0.911,
+   "edge": 0.0,
+   "p": 0.911,
+   "key": "fc|2441476",
+   "match": "tizzy vs v1zzy",
+   "start": "2026-12-21T04:23:00+00:00",
+   "league": "🎮⚽ FC 27 · Club World Cup",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 111.288 partidos)",
+    "Goles esperados: tizzy 4.93 · v1zzy 1.49",
+    "Ganador: tizzy 91% · empate 6% · v1zzy 3%",
+    "Total: más de 6.5 goles 46% · menos 54%",
+    "Hándicap tizzy: −1.5 78% · −2.5 63%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: tizzy ✅❌✅✅✅ | v1zzy ❌❌❌✅➖",
+    "• Partidos: tizzy 987 | v1zzy 246",
+    "• Liga: Club World Cup",
+    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
+   ],
+   "context": "EA FC Esoccer Battle tizzy vs v1zzy (Club World Cup): goles esperados 4.93-1.49, 1X2 91%/6%/3%. Sin cuotas de casa.",
+   "captured": "2026-12-21T02:47",
+   "version": "e80c885",
    "bajas": "",
    "considered": true,
    "placed": false
@@ -41965,7 +41963,6 @@
  "paper_sent": "2026-12-21T01:12:42.479699+00:00",
  "sgp_res_n": 2562,
  "nba_props_ok": [
-  "nba|2026-11-07|Sacramento Kings|San Antonio Spurs",
   "nba|2026-11-07|Los Angeles Lakers|Portland Trail Blazers",
   "nba|2026-11-07|Dallas Mavericks|Utah Jazz",
   "nba|2026-11-07|Memphis Grizzlies|Oklahoma City Thunder",
@@ -42264,7 +42261,8 @@
   "nba|2026-12-21|LA Clippers|Indiana Pacers",
   "nba|2026-12-21|Atlanta Hawks|Oklahoma City Thunder",
   "nba|2026-12-21|Milwaukee Bucks|Golden State Warriors",
-  "nba|2026-12-22|Charlotte Hornets|Philadelphia 76ers"
+  "nba|2026-12-22|Charlotte Hornets|Philadelphia 76ers",
+  "nba|2026-12-22|Cleveland Cavaliers|New York Knicks"
  ],
  "radar_date": "2026-12-20",
  "sgp_res_sent": "2026-12-21T00:12:37.872227+00:00"
