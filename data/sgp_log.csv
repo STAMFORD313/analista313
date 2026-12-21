@@ -2443,15 +2443,15 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-20,Carolina Panthers vs Cincinnati Bengals,nfl,2,0.2001,1,2,0.4455,4.77,-0.047,0,,Gana Carolina Panthers + Más de 55.5 puntos,11
 2026-12-20,Tampa Bay Buccaneers vs New Orleans Saints,nfl,2,0.1354,0,1,0.377,7.11,-0.038,0,,Gana New Orleans Saints + Menos de 42.5 puntos,10
 2026-12-20,Houston Texans vs Jacksonville Jaguars,nfl,2,0.2041,1,2,0.447,4.66,-0.049,0,,Gana Jacksonville Jaguars + Menos de 41.5 puntos,11
-2026-12-20,Genclerbirligi vs Corum,corta,3,0.3278,0,0,0.6944,,,0,,Menos de 2.5 tarjetas de Genclerbirligi + Menos de 13.5 faltas de Corum + Menos de 5.5 tiros a puerta de Genclerbirligi,000
-2026-12-20,Genclerbirligi vs Corum,larga,5,0.1244,0,2,0.6628,,,0,,Menos de 2.5 tarjetas de Genclerbirligi + Menos de 13.5 faltas de Corum + Menos de 5.5 tiros a puerta de Genclerbirligi + Más de 2.5 goles + Menos de 5.5 córners de Genclerbirligi,00011
+2026-12-20,Genclerbirligi vs Corum,corta,3,0.3278,0,0,0.6944,,,0,,Menos de 2.5 tarjetas de Genclerbirligi + Menos de 13.5 faltas de Corum + Menos de 5.5 tiros a puerta de Genclerbirligi,0
+2026-12-20,Genclerbirligi vs Corum,larga,5,0.1244,0,2,0.6628,,,0,,Menos de 2.5 tarjetas de Genclerbirligi + Menos de 13.5 faltas de Corum + Menos de 5.5 tiros a puerta de Genclerbirligi + Más de 2.5 goles + Menos de 5.5 córners de Genclerbirligi,11
 2026-12-20,Genclerbirligi vs Corum,valor,2,0.3806,1,2,0.6153,2.58,-0.018,0,,Más de 2.5 goles + Menos de 5.5 córners de Genclerbirligi,11
 2026-12-20,Nijmegen vs Den Haag,corta,3,0.4307,0,2,0.7495,,,0,,Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 faltas de Nijmegen + Menos de 4.5 córners de Den Haag,101
 2026-12-20,Nijmegen vs Den Haag,larga,5,0.1479,0,4,0.693,,,0,,Menos de 5.5 tiros a puerta de Den Haag + Menos de 10.5 faltas de Nijmegen + Menos de 4.5 córners de Den Haag + Menos de 2.5 tarjetas de Den Haag + Más de 2.5 goles,10111
 2026-12-20,Nijmegen vs Den Haag,valor,2,0.4474,1,2,0.6761,1.9,-0.149,0,,Menos de 4.5 córners de Den Haag + Menos de 2.5 tarjetas de Den Haag,11
 2026-12-20,Fiorentina vs Bologna,corta,3,0.3545,0,1,0.7214,,,0,,Más de 22.5 faltas + Menos de 5.5 tiros a puerta de Fiorentina + Menos de 4.5 córners de Bologna,100
 2026-12-20,Fiorentina vs Bologna,larga,4,0.2129,0,1,0.6975,,,0,,Más de 22.5 faltas + Menos de 5.5 tiros a puerta de Fiorentina + Menos de 4.5 córners de Bologna + Menos de 2.5 tarjetas de Bologna,1000
-2026-12-20,Fiorentina vs Bologna,valor,2,0.3911,0,0,0.6327,2.72,0.062,1,-1.0,Menos de 4.5 córners de Bologna + Menos de 2.5 tarjetas de Bologna,00
+2026-12-20,Fiorentina vs Bologna,valor,2,0.3911,0,0,0.6327,2.72,0.062,1,-1.0,Menos de 4.5 córners de Bologna + Menos de 2.5 tarjetas de Bologna,0
 2026-12-20,Aberdeen vs Celtic,corta,3,0.463,1,3,0.7745,,,0,,Menos de 6.5 córners de Aberdeen + Menos de 5.5 tiros a puerta de Aberdeen + Menos de 2.5 tarjetas de Aberdeen,111
 2026-12-20,Aberdeen vs Celtic,larga,4,0.287,1,4,0.7337,,,0,,Menos de 6.5 córners de Aberdeen + Menos de 5.5 tiros a puerta de Aberdeen + Menos de 2.5 tarjetas de Aberdeen + Menos de 12.5 faltas de Celtic,1111
 2026-12-20,Standard vs Anderlecht,corta,3,0.3531,1,3,0.7079,,,0,,Más de 11.5 faltas de Anderlecht + Menos de 2.5 tarjetas de Standard + Menos de 2.5 goles,111
@@ -2478,7 +2478,7 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-20,Cambuur vs Groningen,valor,2,0.4795,0,1,0.6931,2.2,0.053,1,-1.0,Más de 2.5 goles + Menos de 10.5 córners,10
 2026-12-20,Feyenoord vs Twente,corta,3,0.4139,0,2,0.7488,,,0,,Menos de 2.5 tarjetas de Twente + Menos de 10.5 faltas de Feyenoord + Menos de 5.5 tiros a puerta de Twente,110
 2026-12-20,Feyenoord vs Twente,larga,5,0.1337,0,4,0.6806,,,0,,Menos de 2.5 tarjetas de Twente + Menos de 10.5 faltas de Feyenoord + Menos de 5.5 tiros a puerta de Twente + Menos de 4.5 córners de Twente + Más de 2.5 goles,11011
-2026-12-20,Feyenoord vs Twente,valor,2,0.4353,0,1,0.6365,2.43,0.058,1,-1.0,Menos de 5.5 tiros a puerta de Twente + Menos de 4.5 córners de Twente,01
+2026-12-20,Feyenoord vs Twente,valor,2,0.4353,0,1,0.6365,2.43,0.058,1,-1.0,Menos de 5.5 tiros a puerta de Twente + Menos de 4.5 córners de Twente,1
 2026-12-20,Brighton vs Ipswich,corta,3,0.4908,1,3,0.7821,1.77,-0.131,0,,Menos de 4.5 tiros a puerta de Ipswich + Menos de 4.5 córners de Ipswich + Menos de 2.5 tarjetas de Brighton,111
 2026-12-20,Brighton vs Ipswich,larga,5,0.1751,1,5,0.7051,,,0,,Menos de 4.5 tiros a puerta de Ipswich + Menos de 4.5 córners de Ipswich + Menos de 2.5 tarjetas de Brighton + Más de 2.5 goles + Menos de 11.5 faltas de Brighton,11111
 2026-12-20,Brighton vs Ipswich,valor,2,0.6382,1,2,0.8,1.44,-0.079,0,,Menos de 4.5 tiros a puerta de Ipswich + Menos de 2.5 tarjetas de Brighton,11
@@ -2488,14 +2488,14 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-20,Sunderland vs Crystal Palace,corta,3,0.4336,0,2,0.7499,,,0,,Menos de 5.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Sunderland + Menos de 11.5 faltas de Sunderland,110
 2026-12-20,Sunderland vs Crystal Palace,larga,5,0.1995,0,3,0.7126,,,0,,Menos de 5.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Sunderland + Menos de 11.5 faltas de Sunderland + Menos de 10.5 córners + Menos de 2.5 goles,11010
 2026-12-20,Sunderland vs Crystal Palace,valor,3,0.4098,0,2,0.7282,3.52,0.443,1,-1.0,Menos de 5.5 tiros a puerta de Sunderland + Menos de 2.5 tarjetas de Sunderland + Menos de 2.5 goles,110
-2026-12-20,Torino vs Cagliari,corta,3,0.365,0,1,0.7075,2.82,0.029,0,,Menos de 4.5 tiros a puerta de Cagliari + Menos de 2.5 tarjetas de Cagliari + Menos de 4.5 córners de Cagliari,010
-2026-12-20,Torino vs Cagliari,larga,5,0.1381,0,2,0.6607,,,0,,Menos de 4.5 tiros a puerta de Cagliari + Menos de 2.5 tarjetas de Cagliari + Menos de 4.5 córners de Cagliari + Menos de 11.5 faltas de Torino + Menos de 2.5 goles,01001
-2026-12-20,Torino vs Cagliari,valor,3,0.3328,0,1,0.6648,3.35,0.113,1,-1.0,Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari + Menos de 2.5 goles,001
+2026-12-20,Torino vs Cagliari,corta,3,0.365,0,1,0.7075,2.82,0.029,0,,Menos de 4.5 tiros a puerta de Cagliari + Menos de 2.5 tarjetas de Cagliari + Menos de 4.5 córners de Cagliari,10
+2026-12-20,Torino vs Cagliari,larga,5,0.1381,0,2,0.6607,,,0,,Menos de 4.5 tiros a puerta de Cagliari + Menos de 2.5 tarjetas de Cagliari + Menos de 4.5 córners de Cagliari + Menos de 11.5 faltas de Torino + Menos de 2.5 goles,1001
+2026-12-20,Torino vs Cagliari,valor,3,0.3328,0,1,0.6648,3.35,0.113,1,-1.0,Menos de 4.5 tiros a puerta de Cagliari + Menos de 4.5 córners de Cagliari + Menos de 2.5 goles,1
 2026-12-20,Venezia vs Monza,corta,3,0.3429,1,3,0.6865,,,0,,Menos de 2.5 tarjetas de Monza + Menos de 22.5 faltas + Menos de 5.5 tiros a puerta de Venezia,111
 2026-12-20,Venezia vs Monza,larga,4,0.1979,1,4,0.6737,,,0,,Menos de 2.5 tarjetas de Monza + Menos de 22.5 faltas + Menos de 5.5 tiros a puerta de Venezia + Menos de 4.5 córners de Monza,1111
 2026-12-20,Venezia vs Monza,valor,2,0.4461,1,2,0.6752,2.22,-0.011,0,,Menos de 2.5 tarjetas de Monza + Menos de 4.5 córners de Monza,11
-2026-12-20,Catanzaro vs Arezzo,corta,3,0.4179,0,2,0.7295,,,0,,Más de 26.5 faltas + Menos de 4.5 tiros a puerta de Arezzo + Menos de 4.5 córners de Arezzo,011
-2026-12-20,Catanzaro vs Arezzo,larga,5,0.1351,0,3,0.6804,,,0,,Más de 26.5 faltas + Menos de 4.5 tiros a puerta de Arezzo + Menos de 4.5 córners de Arezzo + Menos de 2.5 tarjetas de Catanzaro + Más de 2.5 goles,01110
+2026-12-20,Catanzaro vs Arezzo,corta,3,0.4179,0,2,0.7295,,,0,,Más de 26.5 faltas + Menos de 4.5 tiros a puerta de Arezzo + Menos de 4.5 córners de Arezzo,11
+2026-12-20,Catanzaro vs Arezzo,larga,5,0.1351,0,3,0.6804,,,0,,Más de 26.5 faltas + Menos de 4.5 tiros a puerta de Arezzo + Menos de 4.5 córners de Arezzo + Menos de 2.5 tarjetas de Catanzaro + Más de 2.5 goles,1110
 2026-12-20,Catanzaro vs Arezzo,valor,2,0.3908,0,1,0.6233,3.13,0.224,1,-1.0,Menos de 4.5 córners de Arezzo + Más de 2.5 goles,10
 2026-12-20,Freiburg vs Stuttgart,corta,3,0.3298,0,2,0.6918,2.92,-0.037,0,,Menos de 2.5 tarjetas de Freiburg + Más de 2.5 goles + Menos de 10.5 córners,110
 2026-12-20,Freiburg vs Stuttgart,larga,5,0.1143,0,2,0.6582,,,0,,Menos de 2.5 tarjetas de Freiburg + Más de 2.5 goles + Menos de 10.5 córners + Más de 10.5 faltas de Stuttgart + Menos de 6.5 tiros a puerta de Freiburg,11000
@@ -2507,16 +2507,16 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-20,Olympiakos vs Panetolikos,larga,4,0.4295,1,4,0.8006,,,0,,Menos de 4.5 córners de Panetolikos + Menos de 3.5 tiros a puerta de Panetolikos + Menos de 2.5 tarjetas de Olympiakos + Menos de 30.5 faltas,1111
 2026-12-20,Celta vs Ath Madrid,corta,3,0.4459,0,1,0.7595,,,0,,Menos de 5.5 tiros a puerta de Celta + Menos de 12.5 faltas de Celta + Menos de 5.5 córners de Celta,100
 2026-12-20,Celta vs Ath Madrid,larga,4,0.3209,0,2,0.7423,,,0,,Menos de 5.5 tiros a puerta de Celta + Menos de 12.5 faltas de Celta + Menos de 5.5 córners de Celta + Menos de 2.5 tarjetas de Celta,1001
-2026-12-20,Celta vs Ath Madrid,valor,2,0.5106,0,1,0.717,1.86,-0.052,0,,Menos de 5.5 córners de Celta + Menos de 2.5 tarjetas de Celta,01
+2026-12-20,Celta vs Ath Madrid,valor,2,0.5106,0,1,0.717,1.86,-0.052,0,,Menos de 5.5 córners de Celta + Menos de 2.5 tarjetas de Celta,1
 2026-12-20,Tenerife vs Oviedo,corta,3,0.3744,1,3,0.6999,,,0,,Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Oviedo + Más de 27.5 faltas,111
 2026-12-20,Tenerife vs Oviedo,larga,5,0.1228,1,5,0.6587,,,0,,Menos de 2.5 goles + Menos de 4.5 tiros a puerta de Oviedo + Más de 27.5 faltas + Menos de 4.5 córners de Oviedo + Menos de 6.5 tarjetas,11111
 2026-12-20,Tenerife vs Oviedo,valor,2,0.4518,1,2,0.678,2.5,0.128,1,1.5,Menos de 2.5 goles + Menos de 4.5 córners de Oviedo,11
 2026-12-20,Panathinaikos vs Iraklis,corta,3,0.5072,1,3,0.7894,,,0,,Menos de 4.5 córners de Iraklis + Más de 4.5 tiros a puerta de Panathinaikos + Menos de 2.5 tarjetas de Panathinaikos,111
 2026-12-20,Panathinaikos vs Iraklis,larga,5,0.2124,1,5,0.7139,,,0,,Menos de 4.5 córners de Iraklis + Más de 4.5 tiros a puerta de Panathinaikos + Menos de 2.5 tarjetas de Panathinaikos + Menos de 15.5 faltas de Panathinaikos + Más de 2.5 goles,11111
-2026-12-20,Nacional vs Moreirense,corta,2,0.3864,0,1,0.624,,,0,,Menos de 5.5 córners de Nacional + Menos de 13.5 faltas de Moreirense,01
-2026-12-20,Nacional vs Moreirense,larga,4,0.137,0,3,0.5936,,,0,,Menos de 5.5 córners de Nacional + Menos de 13.5 faltas de Moreirense + Menos de 5.5 tarjetas + Menos de 8.5 tiros a puerta,0111
-2026-12-20,Go Ahead Eagles vs Ajax,corta,3,0.3648,0,0,0.7115,,,0,,Menos de 2.5 tarjetas de Ajax + Menos de 10.5 faltas de Go Ahead Eagles + Más de 2.5 goles,000
-2026-12-20,Go Ahead Eagles vs Ajax,larga,5,0.1309,0,1,0.6689,,,0,,Menos de 2.5 tarjetas de Ajax + Menos de 10.5 faltas de Go Ahead Eagles + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Menos de 5.5 córners de Go Ahead Eagles,00010
+2026-12-20,Nacional vs Moreirense,corta,2,0.3864,0,1,0.624,,,0,,Menos de 5.5 córners de Nacional + Menos de 13.5 faltas de Moreirense,1
+2026-12-20,Nacional vs Moreirense,larga,4,0.137,0,3,0.5936,,,0,,Menos de 5.5 córners de Nacional + Menos de 13.5 faltas de Moreirense + Menos de 5.5 tarjetas + Menos de 8.5 tiros a puerta,111
+2026-12-20,Go Ahead Eagles vs Ajax,corta,3,0.3648,0,0,0.7115,,,0,,Menos de 2.5 tarjetas de Ajax + Menos de 10.5 faltas de Go Ahead Eagles + Más de 2.5 goles,0
+2026-12-20,Go Ahead Eagles vs Ajax,larga,5,0.1309,0,1,0.6689,,,0,,Menos de 2.5 tarjetas de Ajax + Menos de 10.5 faltas de Go Ahead Eagles + Más de 2.5 goles + Menos de 5.5 tiros a puerta de Go Ahead Eagles + Menos de 5.5 córners de Go Ahead Eagles,10
 2026-12-20,Go Ahead Eagles vs Ajax,valor,2,0.4053,0,1,0.6049,1.86,-0.245,0,,Menos de 5.5 tiros a puerta de Go Ahead Eagles + Menos de 5.5 córners de Go Ahead Eagles,10
 2026-12-20,Besiktas vs Rizespor,corta,3,0.443,1,3,0.7494,,,0,,Menos de 4.5 tiros a puerta de Rizespor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Rizespor,111
 2026-12-20,Besiktas vs Rizespor,larga,5,0.1526,1,5,0.691,,,0,,Menos de 4.5 tiros a puerta de Rizespor + Menos de 2.5 tarjetas de Besiktas + Menos de 4.5 córners de Rizespor + Más de 2.5 goles + Menos de 13.5 faltas de Rizespor,11111
@@ -2526,13 +2526,13 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-20,Union Berlin vs Hoffenheim,corta,3,0.4204,1,3,0.736,,,0,,Menos de 6.5 tiros a puerta de Union Berlin + Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin,111
 2026-12-20,Union Berlin vs Hoffenheim,larga,5,0.1348,0,4,0.6869,,,0,,Menos de 6.5 tiros a puerta de Union Berlin + Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin + Más de 10.5 faltas de Hoffenheim + Más de 2.5 goles,11101
 2026-12-20,Union Berlin vs Hoffenheim,valor,2,0.481,1,2,0.6878,1.89,-0.091,0,,Menos de 2.5 tarjetas de Hoffenheim + Menos de 5.5 córners de Union Berlin,11
-2026-12-20,OFI Crete vs Kalamata,corta,3,0.2862,0,1,0.64,,,0,,Menos de 4.5 córners de Kalamata + Menos de 15.5 faltas de OFI Crete + Menos de 2.5 tarjetas de OFI Crete,001
-2026-12-20,OFI Crete vs Kalamata,larga,5,0.0673,0,2,0.6077,,,0,,Menos de 4.5 córners de Kalamata + Menos de 15.5 faltas de OFI Crete + Menos de 2.5 tarjetas de OFI Crete + Menos de 8.5 tiros a puerta + Más de 2.5 goles,00110
+2026-12-20,OFI Crete vs Kalamata,corta,3,0.2862,0,1,0.64,,,0,,Menos de 4.5 córners de Kalamata + Menos de 15.5 faltas de OFI Crete + Menos de 2.5 tarjetas de OFI Crete,1
+2026-12-20,OFI Crete vs Kalamata,larga,5,0.0673,0,2,0.6077,,,0,,Menos de 4.5 córners de Kalamata + Menos de 15.5 faltas de OFI Crete + Menos de 2.5 tarjetas de OFI Crete + Menos de 8.5 tiros a puerta + Más de 2.5 goles,110
 2026-12-20,Genoa vs Udinese,corta,3,0.2802,0,2,0.6728,,,0,,Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese,101
 2026-12-20,Genoa vs Udinese,larga,5,0.1099,0,4,0.6386,,,0,,Menos de 5.5 tiros a puerta de Genoa + Menos de 11.5 faltas de Genoa + Menos de 4.5 córners de Udinese + Menos de 2.5 tarjetas de Udinese + Menos de 2.5 goles,10111
 2026-12-20,Genoa vs Udinese,valor,2,0.4545,1,2,0.6445,2.02,-0.081,0,,Menos de 5.5 tiros a puerta de Genoa + Menos de 2.5 goles,11
-2026-12-20,Aris vs AEK,corta,3,0.2562,0,2,0.6597,,,0,,Menos de 15.5 faltas de Aris + Más de 3.5 tiros a puerta de AEK + Menos de 2.5 goles,011
-2026-12-20,Aris vs AEK,larga,4,0.155,0,2,0.6465,,,0,,Menos de 15.5 faltas de Aris + Más de 3.5 tiros a puerta de AEK + Menos de 2.5 goles + Menos de 4.5 córners de Aris,0110
+2026-12-20,Aris vs AEK,corta,3,0.2562,0,2,0.6597,,,0,,Menos de 15.5 faltas de Aris + Más de 3.5 tiros a puerta de AEK + Menos de 2.5 goles,11
+2026-12-20,Aris vs AEK,larga,4,0.155,0,2,0.6465,,,0,,Menos de 15.5 faltas de Aris + Más de 3.5 tiros a puerta de AEK + Menos de 2.5 goles + Menos de 4.5 córners de Aris,110
 2026-12-20,Alaves vs Elche,corta,3,0.4155,1,3,0.7318,,,0,,Menos de 4.5 tiros a puerta de Elche + Más de 12.5 faltas de Alaves + Menos de 4.5 córners de Elche,111
 2026-12-20,Alaves vs Elche,larga,4,0.2413,0,3,0.7011,,,0,,Menos de 4.5 tiros a puerta de Elche + Más de 12.5 faltas de Alaves + Menos de 4.5 córners de Elche + Menos de 2.5 tarjetas de Alaves,1110
 2026-12-20,Alaves vs Elche,valor,3,0.331,0,2,0.6804,3.24,0.074,1,-1.0,Menos de 4.5 tiros a puerta de Elche + Menos de 4.5 córners de Elche + Menos de 2.5 tarjetas de Alaves,110
@@ -2543,13 +2543,13 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-20,Andorra vs Cadiz,larga,4,0.3208,1,4,0.7429,,,0,,Menos de 4.5 tiros a puerta de Cadiz + Menos de 4.5 córners de Cadiz + Menos de 6.5 tarjetas + Menos de 13.5 faltas de Cadiz,1111
 2026-12-20,Estrela vs Maritimo,corta,3,0.2586,0,1,0.6258,,,0,,Menos de 5.5 tarjetas + Menos de 13.5 faltas de Estrela + Menos de 5.5 córners de Estrela,100
 2026-12-20,Estrela vs Maritimo,larga,5,0.0713,0,1,0.6095,,,0,,Menos de 5.5 tarjetas + Menos de 13.5 faltas de Estrela + Menos de 5.5 córners de Estrela + Menos de 8.5 tiros a puerta + Más de 2.5 goles,10000
-2026-12-20,Estrela vs Maritimo,valor,2,0.3494,0,0,0.5888,2.77,-0.032,0,,Menos de 5.5 córners de Estrela + Más de 2.5 goles,00
+2026-12-20,Estrela vs Maritimo,valor,2,0.3494,0,0,0.5888,2.77,-0.032,0,,Menos de 5.5 córners de Estrela + Más de 2.5 goles,0
 2026-12-20,Westerlo vs Gent,corta,3,0.3776,0,2,0.7121,,,0,,Menos de 2.5 tarjetas de Westerlo + Menos de 11.5 faltas de Westerlo + Más de 2.5 goles,101
 2026-12-20,Westerlo vs Gent,larga,5,0.1283,0,3,0.6692,,,0,,Menos de 2.5 tarjetas de Westerlo + Menos de 11.5 faltas de Westerlo + Más de 2.5 goles + Menos de 5.5 córners de Westerlo + Menos de 5.5 tiros a puerta de Westerlo,10110
 2026-12-20,Westerlo vs Gent,valor,2,0.3999,1,2,0.6306,2.29,-0.084,0,,Más de 2.5 goles + Menos de 5.5 córners de Westerlo,11
 2026-12-20,PSV Eindhoven vs Zwolle,corta,3,0.6724,0,1,0.8656,,,0,,Menos de 11.5 faltas de Zwolle + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 2.5 goles,100
 2026-12-20,PSV Eindhoven vs Zwolle,larga,5,0.4067,0,3,0.8254,,,0,,Menos de 11.5 faltas de Zwolle + Más de 5.5 tiros a puerta de PSV Eindhoven + Más de 2.5 goles + Más de 5.5 córners de PSV Eindhoven + Menos de 2.5 tarjetas de Zwolle,10011
-2026-12-20,PSV Eindhoven vs Zwolle,valor,2,0.6188,0,1,0.7883,1.5,-0.073,0,,Más de 2.5 goles + Menos de 2.5 tarjetas de Zwolle,01
+2026-12-20,PSV Eindhoven vs Zwolle,valor,2,0.6188,0,1,0.7883,1.5,-0.073,0,,Más de 2.5 goles + Menos de 2.5 tarjetas de Zwolle,1
 2026-12-20,Atalanta vs Napoli,corta,3,0.4212,1,3,0.7415,,,0,,Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta,111
 2026-12-20,Atalanta vs Napoli,larga,4,0.285,1,4,0.7108,,,0,,Menos de 2.5 tarjetas de Napoli + Menos de 11.5 faltas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta,1111
 2026-12-20,Atalanta vs Napoli,valor,3,0.3513,1,3,0.6842,3.26,0.146,1,2.26,Menos de 2.5 tarjetas de Napoli + Menos de 5.5 córners de Atalanta + Menos de 5.5 tiros a puerta de Atalanta,111
@@ -2560,4 +2560,7 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-20,Castellon vs Granada,larga,4,0.2381,0,2,0.7173,,,0,,Menos de 4.5 córners de Granada + Menos de 4.5 tiros a puerta de Granada + Menos de 6.5 tarjetas + Más de 2.5 goles,1010
 2026-12-20,Santa Clara vs Guimaraes,corta,3,0.3919,0,2,0.7219,,,0,,Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara,110
 2026-12-20,Santa Clara vs Guimaraes,larga,5,0.1609,0,4,0.6704,,,0,,Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles + Más de 2.5 tarjetas de Guimaraes,11011
-2026-12-20,Santa Clara vs Guimaraes,valor,2,0.4101,0,1,0.6427,2.34,-0.041,0,,Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles,01
+2026-12-20,Santa Clara vs Guimaraes,valor,2,0.4101,0,1,0.6427,2.34,-0.041,0,,Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles,1
+2026-12-20,Arizona Cardinals vs New York Jets,nfl,2,0.164,0,1,0.4045,5.86,-0.039,0,,Gana Arizona Cardinals + Más de 43.5 puntos,01
+2026-12-20,Las Vegas Raiders vs Denver Broncos,nfl,2,0.143,0,1,0.385,6.72,-0.039,0,,Gana Las Vegas Raiders + Más de 45.5 puntos,01
+2026-12-20,Los Angeles Rams vs Dallas Cowboys,nfl,2,0.1877,0,0,0.43,5.09,-0.045,0,,Gana Dallas Cowboys + Menos de 51.5 puntos,00

@@ -1,24 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 21/12/2026 01:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## tizzy vs reddevil — 21/12 · 01:17
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana tizzy** @ **1.03** (cuota justa (sin casa)) · prob 97% vs casas 97% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 111.116 partidos)  
-Goles esperados: tizzy 6.99 · reddevil 1.61  
-Ganador: tizzy 97% · empate 2% · reddevil 1%  
-Total: más de 8.5 goles 48% · menos 52%  
-Hándicap tizzy: −1.5 91% · −2.5 83%  
-🔎 **Claves**  
-• Forma: tizzy ❌✅✅✅✅ | reddevil ➖➖❌✅❌  
-• Partidos: tizzy 972 | reddevil 427  
-• Liga: Serie A  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+Actualizado 21/12/2026 01:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## reddevil vs tizzy — 21/12 · 02:27
 
@@ -35,6 +17,24 @@ Hándicap tizzy: −1.5 90% · −2.5 82%
 🔎 **Claves**  
 • Forma: reddevil ❌❌❌❌❌ | tizzy ✅✅✅✅✅  
 • Partidos: reddevil 433 | tizzy 978  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## tizzy vs Simaponika — 21/12 · 02:39
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.22** (cuota justa (sin casa)) · prob 82% vs casas 82% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 111.204 partidos)  
+Goles esperados: tizzy 4.04 · Simaponika 1.67  
+Ganador: tizzy 82% · empate 11% · Simaponika 7%  
+Total: más de 5.5 goles 51% · menos 49%  
+Hándicap tizzy: −1.5 64% · −2.5 46%  
+🔎 **Claves**  
+• Forma: tizzy ✅✅✅✅✅ | Simaponika ❌✅❌✅❌  
+• Partidos: tizzy 980 | Simaponika 1892  
 • Liga: Champions League B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
@@ -71,6 +71,42 @@ Hándicap Nightxx: −1.5 69% · −2.5 56%
 🔎 **Claves**  
 • Forma: reddevil ❌❌❌❌❌ | Nightxx ✅❌✅❌✅  
 • Partidos: reddevil 433 | Nightxx 1500  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## tizzy vs reddevil — 21/12 · 03:27
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.03** (cuota justa (sin casa)) · prob 97% vs casas 97% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 111.204 partidos)  
+Goles esperados: tizzy 6.82 · reddevil 1.60  
+Ganador: tizzy 97% · empate 2% · reddevil 1%  
+Total: más de 8.5 goles 46% · menos 54%  
+Hándicap tizzy: −1.5 90% · −2.5 82%  
+🔎 **Claves**  
+• Forma: tizzy ✅✅✅✅✅ | reddevil ❌❌❌➖❌  
+• Partidos: tizzy 980 | reddevil 435  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Simaponika vs tizzy — 21/12 · 03:39
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana tizzy** @ **1.22** (cuota justa (sin casa)) · prob 82% vs casas 82% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 111.204 partidos)  
+Goles esperados: Simaponika 1.67 · tizzy 4.04  
+Ganador: Simaponika 7% · empate 11% · tizzy 82%  
+Total: más de 5.5 goles 51% · menos 49%  
+Hándicap tizzy: −1.5 64% · −2.5 46%  
+🔎 **Claves**  
+• Forma: Simaponika ❌✅❌✅❌ | tizzy ✅✅✅✅✅  
+• Partidos: Simaponika 1892 | tizzy 980  
 • Liga: Champions League B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
