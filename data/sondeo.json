@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-20 22:39",
+ "fecha": "2026-12-21 10:54",
  "bo3": {
   "1": {
    "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
@@ -49,7 +49,12 @@
  },
  "kambi_esports": {
   "Esports / League of Legends / LEC": 8,
+  "Esports / Dota 2 / EPL Masters": 4,
+  "Esports / CS2 / MySkill LG UltraGear": 4,
+  "Esports / CS2 / Streamers Battle": 3,
   "Esports / CS2 / European Pro League": 2,
-  "Esports / Dota 2 / EPL Masters": 1
+  "Esports / CS2 / United21": 2,
+  "Esports / CS2 / CyberClash": 2,
+  "Esports / CS2 / VOID Autumn Cup": 1
  }
 }
