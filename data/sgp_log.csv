@@ -2561,6 +2561,7 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-20,Santa Clara vs Guimaraes,corta,3,0.3919,0,2,0.7219,,,0,,Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara,110
 2026-12-20,Santa Clara vs Guimaraes,larga,5,0.1609,0,4,0.6704,,,0,,Más de 26.5 faltas + Menos de 8.5 tiros a puerta + Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles + Más de 2.5 tarjetas de Guimaraes,11011
 2026-12-20,Santa Clara vs Guimaraes,valor,2,0.4101,0,1,0.6427,2.34,-0.041,0,,Menos de 5.5 córners de Santa Clara + Menos de 2.5 goles,1
-2026-12-20,Arizona Cardinals vs New York Jets,nfl,2,0.164,0,1,0.4045,5.86,-0.039,0,,Gana Arizona Cardinals + Más de 43.5 puntos,01
-2026-12-20,Las Vegas Raiders vs Denver Broncos,nfl,2,0.143,0,1,0.385,6.72,-0.039,0,,Gana Las Vegas Raiders + Más de 45.5 puntos,01
-2026-12-20,Los Angeles Rams vs Dallas Cowboys,nfl,2,0.1877,0,0,0.43,5.09,-0.045,0,,Gana Dallas Cowboys + Menos de 51.5 puntos,00
+2026-12-20,Arizona Cardinals vs New York Jets,nfl,2,0.164,0,1,0.4045,5.86,-0.039,0,,Gana Arizona Cardinals + Más de 43.5 puntos,1
+2026-12-20,Las Vegas Raiders vs Denver Broncos,nfl,2,0.143,0,1,0.385,6.72,-0.039,0,,Gana Las Vegas Raiders + Más de 45.5 puntos,1
+2026-12-20,Los Angeles Rams vs Dallas Cowboys,nfl,2,0.1877,0,0,0.43,5.09,-0.045,0,,Gana Dallas Cowboys + Menos de 51.5 puntos,0
+2026-12-21,Minnesota Vikings vs Detroit Lions,nfl,2,0.1754,0,1,0.417,5.45,-0.045,0,,Gana Detroit Lions + Menos de 44.5 puntos,10
