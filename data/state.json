@@ -889,9 +889,6 @@
   "cbb|2026-12-24|Dayton Flyers|SE Louisiana Lions",
   "cbb|2026-12-24|Seton Hall Pirates|St. John's Red Storm",
   "cbb|2026-12-24|Arizona State Sun Devils|Idaho Vandals",
-  "fc|2430230",
-  "fc|2430232",
-  "fc|2430471",
   "fc|2430311",
   "fc|2430237",
   "fc|2430238",
@@ -1891,7 +1888,12 @@
   "fc|2441242",
   "fc|2441243",
   "fc|2441244",
-  "fc|2442470"
+  "fc|2442470",
+  "cbb|2026-12-22|Howard Bison|Omaha Mavericks",
+  "cbb|2026-12-22|UTEP Miners|Kent State Golden Flashes",
+  "fc|2442472",
+  "fc|2441486",
+  "fc|2441024"
  ],
  "signals": [
   {
@@ -7045,31 +7047,6 @@
    "considered": true,
    "placed": false,
    "score": "4-0",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "imagin",
-   "odds": 2.7,
-   "book": "Unibet",
-   "implied": 0.322,
-   "edge": 0.099,
-   "sin_stake": true,
-   "p": 0.407,
-   "key": "fc|2437782",
-   "match": "imagin vs flamez",
-   "start": "2026-12-18T05:18:00+00:00",
-   "league": "🎮⚽ FC 27 · Premier League 2x6",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle imagin vs flamez (Premier League 2x6): goles esperados 4.74-4.88, 1X2 41%/15%/45%. Sin cuotas de casa.",
-   "captured": "2026-12-18T05:11",
-   "version": "de15fe6",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "3-2",
    "result": true,
    "close_p": null,
    "logged": true
@@ -38676,7 +38653,11 @@
    "version": "e9e4f6e",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "1-2",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -38697,7 +38678,11 @@
    "version": "e9e4f6e",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "4-3",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -38718,7 +38703,11 @@
    "version": "e9e4f6e",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-2",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -38734,26 +38723,16 @@
    "start": "2026-12-21T04:56:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 111.370 partidos)",
-    "Goles esperados: w1nkos 2.93 · Lumix 3.36",
-    "Ganador: w1nkos 34% · empate 18% · Lumix 48%",
-    "Total: más de 6.5 goles 44% · menos 56%",
-    "Hándicap Lumix: −1.5 33% · −2.5 20%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: w1nkos ✅➖➖✅✅ | Lumix ➖✅➖➖❌",
-    "• Partidos: w1nkos 1876 | Lumix 1771",
-    "• Liga: Champions League B",
-    "• Unibet: 1 2.00 · X 4.60 · 2 2.33 (sin margen 44%/19%/37%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.33 (+12%) · Paf España 2.33 (+12%)"
-   ],
    "context": "EA FC Esoccer Battle w1nkos vs Lumix (Champions League B): goles esperados 2.93-3.36, 1X2 34%/18%/48%. Sin cuotas de casa.",
    "captured": "2026-12-21T04:47",
    "version": "16c0990",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-3",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -38769,26 +38748,16 @@
    "start": "2026-12-21T04:56:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 111.370 partidos)",
-    "Goles esperados: Pavlinho19 2.83 · Tesla 3.32",
-    "Ganador: Pavlinho19 33% · empate 18% · Tesla 49%",
-    "Total: más de 6.5 goles 42% · menos 58%",
-    "Hándicap Tesla: −1.5 34% · −2.5 20%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Pavlinho19 ❌❌➖❌❌ | Tesla ✅➖✅✅❌",
-    "• Partidos: Pavlinho19 1539 | Tesla 1703",
-    "• Liga: Champions League B",
-    "• Unibet: 1 2.28 · X 4.10 · 2 2.15 (sin margen 38%/21%/41%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.15 (+5%) · Paf España 2.15 (+5%)"
-   ],
    "context": "EA FC Esoccer Battle Pavlinho19 vs Tesla (Champions League B): goles esperados 2.83-3.32, 1X2 33%/18%/49%. Sin cuotas de casa.",
    "captured": "2026-12-21T04:47",
    "version": "16c0990",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "4-0",
+   "result": false,
+   "close_p": null,
+   "logged": true
   }
  ],
  "bank": {

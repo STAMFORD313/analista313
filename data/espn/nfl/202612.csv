@@ -1,16 +1,4 @@
 id,date,event,home,away,hs,as,res
-401873133,2026-12-20T18:00Z,Miami Dolphins at Green Bay Packers,Green Bay Packers,Miami Dolphins,28,7,1.0
-401873131,2026-12-20T18:00Z,Indianapolis Colts at Tennessee Titans,Tennessee Titans,Indianapolis Colts,20,14,1.0
-401873130,2026-12-20T18:00Z,Cleveland Browns at New York Giants,New York Giants,Cleveland Browns,21,13,1.0
-401873128,2026-12-20T18:00Z,Baltimore Ravens at Pittsburgh Steelers,Pittsburgh Steelers,Baltimore Ravens,13,13,0.5
-401873134,2026-12-20T18:00Z,New Orleans Saints at Tampa Bay Buccaneers,Tampa Bay Buccaneers,New Orleans Saints,20,32,0.0
-401873127,2026-12-20T18:00Z,Atlanta Falcons at Washington Commanders,Washington Commanders,Atlanta Falcons,21,22,0.0
-401873129,2026-12-20T18:00Z,Cincinnati Bengals at Carolina Panthers,Carolina Panthers,Cincinnati Bengals,45,20,1.0
-401873132,2026-12-20T18:00Z,Jacksonville Jaguars at Houston Texans,Houston Texans,Jacksonville Jaguars,10,16,0.0
-401873135,2026-12-20T21:05Z,New York Jets at Arizona Cardinals,Arizona Cardinals,New York Jets,14,35,0.0
-401873137,2026-12-20T21:25Z,Denver Broncos at Las Vegas Raiders,Las Vegas Raiders,Denver Broncos,30,31,0.0
-401873136,2026-12-20T21:25Z,Dallas Cowboys at Los Angeles Rams,Los Angeles Rams,Dallas Cowboys,30,23,1.0
-401873138,2026-12-21T01:20Z,Detroit Lions at Minnesota Vikings,Minnesota Vikings,Detroit Lions,24,27,0.0
 401873096,2026-12-04T01:15Z,Kansas City Chiefs at Los Angeles Rams,Los Angeles Rams,Kansas City Chiefs,10,17,0.0
 401873098,2026-12-06T18:00Z,Detroit Lions at Atlanta Falcons,Atlanta Falcons,Detroit Lions,12,20,0.0
 401873100,2026-12-06T18:00Z,Jacksonville Jaguars at Chicago Bears,Chicago Bears,Jacksonville Jaguars,27,9,1.0
@@ -43,3 +31,15 @@ id,date,event,home,away,hs,as,res
 401873124,2026-12-18T01:15Z,San Francisco 49ers at Los Angeles Chargers,Los Angeles Chargers,San Francisco 49ers,21,31,0.0
 401873125,2026-12-19T22:00Z,Seattle Seahawks at Philadelphia Eagles,Philadelphia Eagles,Seattle Seahawks,17,25,0.0
 401873126,2026-12-20T01:20Z,Chicago Bears at Buffalo Bills,Buffalo Bills,Chicago Bears,34,28,1.0
+401873133,2026-12-20T18:00Z,Miami Dolphins at Green Bay Packers,Green Bay Packers,Miami Dolphins,28,7,1.0
+401873131,2026-12-20T18:00Z,Indianapolis Colts at Tennessee Titans,Tennessee Titans,Indianapolis Colts,20,14,1.0
+401873130,2026-12-20T18:00Z,Cleveland Browns at New York Giants,New York Giants,Cleveland Browns,21,13,1.0
+401873128,2026-12-20T18:00Z,Baltimore Ravens at Pittsburgh Steelers,Pittsburgh Steelers,Baltimore Ravens,13,13,0.5
+401873134,2026-12-20T18:00Z,New Orleans Saints at Tampa Bay Buccaneers,Tampa Bay Buccaneers,New Orleans Saints,20,32,0.0
+401873127,2026-12-20T18:00Z,Atlanta Falcons at Washington Commanders,Washington Commanders,Atlanta Falcons,21,22,0.0
+401873129,2026-12-20T18:00Z,Cincinnati Bengals at Carolina Panthers,Carolina Panthers,Cincinnati Bengals,45,20,1.0
+401873132,2026-12-20T18:00Z,Jacksonville Jaguars at Houston Texans,Houston Texans,Jacksonville Jaguars,10,16,0.0
+401873135,2026-12-20T21:05Z,New York Jets at Arizona Cardinals,Arizona Cardinals,New York Jets,14,35,0.0
+401873137,2026-12-20T21:25Z,Denver Broncos at Las Vegas Raiders,Las Vegas Raiders,Denver Broncos,30,31,0.0
+401873136,2026-12-20T21:25Z,Dallas Cowboys at Los Angeles Rams,Los Angeles Rams,Dallas Cowboys,30,23,1.0
+401873138,2026-12-21T01:20Z,Detroit Lions at Minnesota Vikings,Minnesota Vikings,Detroit Lions,24,27,0.0
