@@ -2565,3 +2565,46 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-20,Las Vegas Raiders vs Denver Broncos,nfl,2,0.143,0,1,0.385,6.72,-0.039,0,,Gana Las Vegas Raiders + Más de 45.5 puntos,1
 2026-12-20,Los Angeles Rams vs Dallas Cowboys,nfl,2,0.1877,0,0,0.43,5.09,-0.045,0,,Gana Dallas Cowboys + Menos de 51.5 puntos,0
 2026-12-21,Minnesota Vikings vs Detroit Lions,nfl,2,0.1754,0,1,0.417,5.45,-0.045,0,,Gana Detroit Lions + Menos de 44.5 puntos,10
+2026-12-18,Amedspor vs Goztep,corta,3,0.2937,0,2,0.6529,,,0,,Menos de 13.5 faltas de Amedspor + Menos de 4.5 tiros a puerta de Goztep + Menos de 4.5 córners de Goztep,101
+2026-12-18,Amedspor vs Goztep,larga,4,0.1557,0,2,0.6299,,,0,,Menos de 13.5 faltas de Amedspor + Menos de 4.5 tiros a puerta de Goztep + Menos de 4.5 córners de Goztep + Más de 4.5 tarjetas,1010
+2026-12-18,Antwerp vs Oud-Heverlee Leuven,corta,3,0.2821,0,2,0.6709,,,0,,Menos de 2.5 tarjetas de Antwerp + Más de 22.5 faltas + Menos de 5.5 tiros a puerta de Antwerp,011
+2026-12-18,Antwerp vs Oud-Heverlee Leuven,larga,4,0.1525,0,2,0.6429,,,0,,Menos de 2.5 tarjetas de Antwerp + Más de 22.5 faltas + Menos de 5.5 tiros a puerta de Antwerp + Menos de 4.5 córners de Oud-Heverlee Leuven,0110
+2026-12-19,Sevilla vs Santander,corta,3,0.3822,1,3,0.721,,,0,,Menos de 4.5 córners de Santander + Menos de 4.5 tiros a puerta de Santander + Menos de 12.5 faltas de Santander,111
+2026-12-19,Sevilla vs Santander,larga,5,0.1259,1,5,0.6653,,,0,,Menos de 4.5 córners de Santander + Menos de 4.5 tiros a puerta de Santander + Menos de 12.5 faltas de Santander + Más de 2.5 goles + Menos de 2.5 tarjetas de Sevilla,11111
+2026-12-19,Buyuksehyr vs Erzurumspor,corta,3,0.4231,1,3,0.7452,,,0,,Menos de 4.5 tiros a puerta de Erzurumspor + Menos de 13.5 faltas de Erzurumspor + Menos de 4.5 córners de Erzurumspor,111
+2026-12-19,Buyuksehyr vs Erzurumspor,larga,5,0.171,0,3,0.7064,,,0,,Menos de 4.5 tiros a puerta de Erzurumspor + Menos de 13.5 faltas de Erzurumspor + Menos de 4.5 córners de Erzurumspor + Menos de 2.5 tarjetas de Buyuksehyr + Más de 2.5 goles,11100
+2026-12-19,Mainz vs FC Koln,corta,3,0.3706,1,3,0.7163,,,0,,Menos de 21.5 faltas + Menos de 2.5 tarjetas de Mainz + Menos de 6.5 tiros a puerta de Mainz,111
+2026-12-19,Mainz vs FC Koln,larga,4,0.2318,1,4,0.7033,,,0,,Menos de 21.5 faltas + Menos de 2.5 tarjetas de Mainz + Menos de 6.5 tiros a puerta de Mainz + Menos de 4.5 córners de FC Koln,1111
+2026-12-19,Mainz vs FC Koln,valor,2,0.4619,1,2,0.6779,2.4,0.107,1,1.4,Menos de 2.5 tarjetas de Mainz + Menos de 4.5 córners de FC Koln,11
+2026-12-19,Man City vs Hull,corta,3,0.6068,1,3,0.8407,,,0,,Menos de 2.5 tarjetas de Man City + Menos de 4.5 tiros a puerta de Hull + Menos de 11.5 faltas de Man City,111
+2026-12-19,Man City vs Hull,larga,5,0.2518,1,5,0.7688,,,0,,Menos de 2.5 tarjetas de Man City + Menos de 4.5 tiros a puerta de Hull + Menos de 11.5 faltas de Man City + Menos de 4.5 córners de Hull + Más de 2.5 goles,11111
+2026-12-19,Norwich vs Wolves,larga,4,0.1738,0,3,0.6179,,,0,,Menos de 2.5 tarjetas de Wolves + Más de 3.5 tiros a puerta de Wolves + Menos de 5.5 córners de Norwich + Menos de 11.5 faltas de Wolves,1110
+2026-12-19,Norwich vs Wolves,valor,2,0.3609,1,2,0.5888,2.16,-0.221,0,,Más de 3.5 tiros a puerta de Wolves + Menos de 5.5 córners de Norwich,11
+2026-12-19,Wrexham vs QPR,corta,3,0.3807,1,3,0.7225,,,0,,Menos de 2.5 tarjetas de Wrexham + Menos de 22.5 faltas + Menos de 8.5 tiros a puerta,111
+2026-12-19,Wrexham vs QPR,larga,4,0.215,1,4,0.6833,,,0,,Menos de 2.5 tarjetas de Wrexham + Menos de 22.5 faltas + Menos de 8.5 tiros a puerta + Menos de 10.5 córners,1111
+2026-12-19,Sociedad B vs Cordoba,corta,3,0.2846,1,3,0.6792,,,0,,Más de 27.5 faltas + Menos de 5.5 tiros a puerta de Sociedad B + Más de 2.5 goles,111
+2026-12-19,Sociedad B vs Cordoba,larga,5,0.1213,1,5,0.6603,,,0,,Más de 27.5 faltas + Menos de 5.5 tiros a puerta de Sociedad B + Más de 2.5 goles + Menos de 5.5 córners de Sociedad B + Menos de 3.5 tarjetas de Cordoba,11111
+2026-12-19,Sociedad B vs Cordoba,valor,2,0.4098,1,2,0.638,2.13,-0.126,0,,Más de 2.5 goles + Menos de 5.5 córners de Sociedad B,11
+2026-12-20,Rangers vs Hearts,corta,3,0.4388,1,3,0.7474,2.67,0.172,1,1.67,Menos de 5.5 córners de Hearts + Menos de 2.5 tarjetas de Rangers + Menos de 4.5 tiros a puerta de Hearts,111
+2026-12-20,Rangers vs Hearts,larga,5,0.1329,0,4,0.6791,,,0,,Menos de 5.5 córners de Hearts + Menos de 2.5 tarjetas de Rangers + Menos de 4.5 tiros a puerta de Hearts + Menos de 12.5 faltas de Hearts + Más de 2.5 goles,11101
+2026-12-20,Rangers vs Hearts,valor,3,0.4388,1,3,0.7474,2.67,0.173,1,1.67,Menos de 5.5 córners de Hearts + Menos de 2.5 tarjetas de Rangers + Menos de 4.5 tiros a puerta de Hearts,111
+2026-12-20,Arsenal vs Man United,corta,3,0.4969,0,1,0.7808,,,0,,Menos de 2.5 tarjetas de Arsenal + Menos de 4.5 tiros a puerta de Man United + Menos de 4.5 córners de Man United,100
+2026-12-20,Arsenal vs Man United,larga,4,0.3465,0,2,0.7553,,,0,,Menos de 2.5 tarjetas de Arsenal + Menos de 4.5 tiros a puerta de Man United + Menos de 4.5 córners de Man United + Menos de 11.5 faltas de Arsenal,1001
+2026-12-20,St. Gilloise vs Club Brugge,corta,3,0.3398,1,3,0.6948,,,0,,Menos de 11.5 faltas de Club Brugge + Menos de 2.5 tarjetas de St. Gilloise + Menos de 4.5 tiros a puerta de Club Brugge,111
+2026-12-20,Sp Gijon vs Leganes,corta,3,0.3272,1,3,0.683,,,0,,Menos de 4.5 tiros a puerta de Leganes + Menos de 4.5 córners de Leganes + Menos de 6.5 tarjetas,111
+2026-12-20,Sp Gijon vs Leganes,larga,5,0.1392,0,3,0.6544,,,0,,Menos de 4.5 tiros a puerta de Leganes + Menos de 4.5 córners de Leganes + Menos de 6.5 tarjetas + Menos de 14.5 faltas de Sp Gijon + Menos de 2.5 goles,11100
+2026-12-20,Schalke 04 vs M'gladbach,corta,3,0.377,1,3,0.7272,,,0,,Menos de 2.5 tarjetas de Schalke 04 + Más de 10.5 faltas de M'gladbach + Menos de 6.5 tiros a puerta de Schalke 04,111
+2026-12-20,Schalke 04 vs M'gladbach,larga,5,0.1653,0,3,0.678,,,0,,Menos de 2.5 tarjetas de Schalke 04 + Más de 10.5 faltas de M'gladbach + Menos de 6.5 tiros a puerta de Schalke 04 + Menos de 10.5 córners + Menos de 2.5 goles,11100
+2026-12-21,Trabzonspor vs Kocaelispor,corta,3,0.3962,1,3,0.718,,,0,,Menos de 2.5 tarjetas de Trabzonspor + Menos de 4.5 córners de Kocaelispor + Menos de 4.5 tiros a puerta de Kocaelispor,111
+2026-12-21,Trabzonspor vs Kocaelispor,larga,5,0.1717,0,4,0.678,,,0,,Menos de 2.5 tarjetas de Trabzonspor + Menos de 4.5 córners de Kocaelispor + Menos de 4.5 tiros a puerta de Kocaelispor + Menos de 13.5 faltas de Trabzonspor + Menos de 2.5 goles,11101
+2026-12-21,Rio Ave vs Benfica,corta,3,0.5687,1,3,0.829,,,0,,Más de 3.5 tiros a puerta de Benfica + Menos de 5.5 córners de Rio Ave + Menos de 13.5 faltas de Benfica,111
+2026-12-21,Rio Ave vs Benfica,larga,5,0.3277,1,5,0.7821,,,0,,Más de 3.5 tiros a puerta de Benfica + Menos de 5.5 córners de Rio Ave + Menos de 13.5 faltas de Benfica + Menos de 2.5 tarjetas de Benfica + Más de 2.5 goles,11111
+2026-12-21,Celta B vs Eldense,corta,3,0.3091,1,3,0.6663,,,0,,Menos de 14.5 faltas de Celta B + Menos de 4.5 tiros a puerta de Eldense + Menos de 6.5 tarjetas,111
+2026-12-21,Celta B vs Eldense,larga,4,0.1784,1,4,0.6513,,,0,,Menos de 14.5 faltas de Celta B + Menos de 4.5 tiros a puerta de Eldense + Menos de 6.5 tarjetas + Menos de 5.5 córners de Celta B,1111
+2026-12-21,Chelsea vs Aston Villa,corta,3,0.2702,0,2,0.6334,,,0,,Menos de 2.5 tarjetas de Chelsea + Menos de 23.5 faltas + Menos de 4.5 tiros a puerta de Aston Villa,101
+2026-12-21,Chelsea vs Aston Villa,larga,5,0.0905,0,3,0.6156,,,0,,Menos de 2.5 tarjetas de Chelsea + Menos de 23.5 faltas + Menos de 4.5 tiros a puerta de Aston Villa + Menos de 4.5 córners de Aston Villa + Más de 2.5 goles,10110
+2026-12-21,Chelsea vs Aston Villa,valor,3,0.274,1,3,0.6266,3.89,0.067,1,2.89,Menos de 2.5 tarjetas de Chelsea + Menos de 4.5 tiros a puerta de Aston Villa + Menos de 4.5 córners de Aston Villa,111
+2026-12-21,Ath Bilbao vs Betis,corta,3,0.39,1,3,0.7228,,,0,,Menos de 12.5 faltas de Betis + Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis,111
+2026-12-21,Ath Bilbao vs Betis,larga,5,0.1529,0,4,0.669,,,0,,Menos de 12.5 faltas de Betis + Menos de 4.5 tiros a puerta de Betis + Menos de 4.5 córners de Betis + Menos de 2.5 tarjetas de Ath Bilbao + Menos de 2.5 goles,11110
+2026-12-21,Famalicao vs Porto,corta,3,0.4626,1,3,0.7633,,,0,,Menos de 4.5 tiros a puerta de Famalicao + Menos de 5.5 córners de Famalicao + Más de 13.5 faltas de Porto,111
+2026-12-21,Famalicao vs Porto,larga,5,0.1661,0,3,0.6975,,,0,,Menos de 4.5 tiros a puerta de Famalicao + Menos de 5.5 córners de Famalicao + Más de 13.5 faltas de Porto + Menos de 5.5 tarjetas + Menos de 2.5 goles,11100
