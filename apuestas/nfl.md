@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 22/12/2026 01:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Kansas City Chiefs vs New England Patriots — 22/12 · 02:15
-
-👀 candidata · 🏈 NFL · **Más de 37.5 puntos** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **40.5** puntos · línea 37.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Kansas City Chiefs ✅✅❌✅❌ | New England Patriots ❌❌✅✅❌  
-• H2H: 6 desde 2017: 4-2  
-• Bajas: Kansas City Chiefs: 2 fuera, 23 duda (Melvin Smith Jr., L'Jarius Sneed); New England Patriots: 4 fuera, 21 duda (TreVeyon Henderson, A.J. Brown, Harold Landry III)  
-
-## Kansas City Chiefs vs New England Patriots — 22/12 · 02:15
-
-👀 candidata · 🏈 NFL · **Kansas City Chiefs -10.5** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Kansas City Chiefs cubre -10.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Kansas City Chiefs ✅✅❌✅❌ | New England Patriots ❌❌✅✅❌  
-• H2H: 6 desde 2017: 4-2  
-• Bajas: Kansas City Chiefs: 2 fuera, 23 duda (Melvin Smith Jr., L'Jarius Sneed); New England Patriots: 4 fuera, 21 duda (TreVeyon Henderson, A.J. Brown, Harold Landry III)  
-
-## Kansas City Chiefs vs New England Patriots — 22/12 · 02:15
-
-👀 candidata · 🏈 NFL · **Gana Kansas City Chiefs** @ **1.17** (DraftKings) · prob 82% vs casas 82% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 3.347 partidos y bajas)  
-Gana Kansas City Chiefs 60% · Gana New England Patriots 40%  
-Casas: Kansas City Chiefs 82% · New England Patriots 18%  
-Hándicap KC -10.5 · Total puntos 37.5  
-🔎 **Claves**  
-• Forma: Kansas City Chiefs ✅✅❌✅❌ | New England Patriots ❌❌✅✅❌  
-• H2H: 6 desde 2017: 4-2  
-• Bajas: Kansas City Chiefs: 2 fuera, 23 duda (Melvin Smith Jr., L'Jarius Sneed); New England Patriots: 4 fuera, 21 duda (TreVeyon Henderson, A.J. Brown, Harold Landry III)  
-• Favorito de las casas: Kansas City Chiefs @ 1.17  
+Actualizado 22/12/2026 02:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Miami (OH) RedHawks vs Delaware Blue Hens — 22/12 · 19:30
 
