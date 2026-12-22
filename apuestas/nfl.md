@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 22/12/2026 21:40 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 22/12/2026 21:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Georgia Southern Eagles vs Toledo Rockets — 22/12 · 23:00
 
