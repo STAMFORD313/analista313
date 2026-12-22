@@ -126,4 +126,6 @@ id,date,event,home,away,hs,as,res
 401910161,2026-12-22T00:00Z,Sacramento Kings at Orlando Magic,Orlando Magic,Sacramento Kings,136,103,1.0
 401910162,2026-12-22T00:30Z,Portland Trail Blazers at Brooklyn Nets,Brooklyn Nets,Portland Trail Blazers,112,95,1.0
 401910163,2026-12-22T00:30Z,Chicago Bulls at Miami Heat,Miami Heat,Chicago Bulls,128,122,1.0
+401910164,2026-12-22T01:00Z,Phoenix Suns at Minnesota Timberwolves,Minnesota Timberwolves,Phoenix Suns,113,119,0.0
+401910165,2026-12-22T01:00Z,Memphis Grizzlies at New Orleans Pelicans,New Orleans Pelicans,Memphis Grizzlies,90,102,0.0
 401910166,2026-12-22T01:00Z,Milwaukee Bucks at San Antonio Spurs,San Antonio Spurs,Milwaukee Bucks,118,103,1.0
