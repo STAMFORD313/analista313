@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 22/12/2026 17:07 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 22/12/2026 17:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Sp Braga vs Academico Viseu — 22/12 · 19:45
 
