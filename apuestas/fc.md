@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 22/12/2026 21:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Duka vs Hyper — 22/12 · 22:04
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Hyper** @ **1.82** (Unibet) · prob 61% vs casas 48% · ventaja +11%
-
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 113.431 partidos)  
-Goles esperados: Duka 2.18 · Hyper 3.16  
-Ganador: Duka 21% · empate 18% · Hyper 61%  
-Total: más de 5.5 goles 44% · menos 56%  
-Hándicap Hyper: −1.5 40% · −2.5 25%  
-🔎 **Claves**  
-• Forma: Duka ➖❌❌❌❌ | Hyper ➖❌✅➖✅  
-• Partidos: Duka 1553 | Hyper 1192  
-• Liga: LaLiga  
-• Unibet: 1 2.80 · X 4.20 · 2 1.82 (sin margen 31%/21%/48%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.82 (+11%) · Paf España 1.82 (+11%)  
+Actualizado 22/12/2026 22:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## steeffant vs trisedmice — 22/12 · 22:14
 
