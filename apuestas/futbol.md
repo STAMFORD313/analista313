@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 22/12/2026 20:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 22/12/2026 21:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Sp Lisbon vs Estoril — 22/12 · 21:45
 
