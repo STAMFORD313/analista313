@@ -1,42 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 22/12/2026 22:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 22/12/2026 22:40 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## steeffant vs trisedmice — 22/12 · 22:14
+## R0ge vs DangerDim77 — 22/12 · 22:46
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana steeffant** @ **2.70** (Unibet) · prob 41% vs casas 32% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Empate** @ **5.80** (Unibet) · prob 19% vs casas 15% · ventaja +9%
 
-- ❌ Valor: ventaja +10% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 113.431 partidos)  
-Goles esperados: steeffant 3.84 · trisedmice 3.76  
-Ganador: steeffant 41% · empate 16% · trisedmice 43%  
-Total: más de 7.5 goles 49% · menos 51%  
-Hándicap steeffant: −1.5 30% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 113.467 partidos)  
+Goles esperados: R0ge 3.03 · DangerDim77 2.93  
+Ganador: R0ge 42% · empate 19% · DangerDim77 40%  
+Total: más de 5.5 goles 55% · menos 45%  
+Hándicap R0ge: −1.5 28% · −2.5 16%  
 🔎 **Claves**  
-• Forma: steeffant ✅❌✅❌➖ | trisedmice ➖❌❌✅❌  
-• Partidos: steeffant 1362 | trisedmice 510  
-• Liga: Champions League B 2x6  
-• Unibet: 1 2.70 · X 5.50 · 2 1.70 (sin margen 32%/16%/52%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.70 (+10%) · Paf España 2.70 (+10%)  
+• Forma: R0ge ✅✅✅✅✅ | DangerDim77 ❌❌❌❌❌  
+• Partidos: R0ge 1055 | DangerDim77 1022  
+• Liga: Portugal Primera  
+• Unibet: 1 2.02 · X 5.80 · 2 2.12 (sin margen 43%/15%/41%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.80 (+9%) · Paf España 5.80 (+9%)  
 
-## aguuero vs Piljar — 22/12 · 22:32
+## Duka vs Taz — 22/12 · 22:52
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana aguuero** @ **3.25** (Unibet) · prob 37% vs casas 27% · ventaja +20%
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Taz** @ **1.92** (Unibet) · prob 58% vs casas 45% · ventaja +12%
 
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 113.431 partidos)  
-Goles esperados: aguuero 4.31 · Piljar 4.50  
-Ganador: aguuero 37% · empate 15% · Piljar 48%  
-Total: más de 8.5 goles 52% · menos 48%  
-Hándicap Piljar: −1.5 33% · −2.5 21%  
+📊 **Escenarios** (Poisson por jugador, 113.467 partidos)  
+Goles esperados: Duka 2.26 · Taz 3.15  
+Ganador: Duka 24% · empate 18% · Taz 58%  
+Total: más de 5.5 goles 46% · menos 54%  
+Hándicap Taz: −1.5 39% · −2.5 24%  
 🔎 **Claves**  
-• Forma: aguuero ➖✅❌✅✅ | Piljar ❌✅❌❌➖  
-• Partidos: aguuero 484 | Piljar 1014  
-• Liga: Champions League B 2x6  
-• Unibet: 1 3.25 · X 5.75 · 2 1.49 (sin margen 27%/15%/58%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.25 (+20%) · Paf España 3.25 (+20%)  
+• Forma: Duka ❌❌❌❌❌ | Taz ✅❌✅❌✅  
+• Partidos: Duka 1555 | Taz 1686  
+• Liga: LaLiga  
+• Unibet: 1 2.55 · X 4.20 · 2 1.92 (sin margen 34%/21%/45%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.92 (+12%) · Paf España 1.92 (+12%)  
 
