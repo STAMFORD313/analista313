@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 22/12/2026 03:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 22/12/2026 03:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Miami (OH) RedHawks vs Delaware Blue Hens — 22/12 · 19:30
 
