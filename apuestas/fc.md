@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 22/12/2026 03:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## RossFCDK vs hotShot — 22/12 · 04:28
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana hotShot** @ **2.38** (Unibet) · prob 48% vs casas 36% · ventaja +15%
-
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 112.497 partidos)  
-Goles esperados: RossFCDK 2.19 · hotShot 2.54  
-Ganador: RossFCDK 31% · empate 21% · hotShot 48%  
-Total: más de 4.5 goles 51% · menos 49%  
-Hándicap hotShot: −1.5 29% · −2.5 16%  
-🔎 **Claves**  
-• Forma: RossFCDK ❌❌➖❌✅ | hotShot ✅❌➖✅✅  
-• Partidos: RossFCDK 924 | hotShot 985  
-• Liga: Champions League A  
-• Unibet: 1 2.75 · X 2.70 · 2 2.38 (sin margen 32%/32%/36%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.38 (+15%) · Paf España 2.38 (+15%)  
+Actualizado 22/12/2026 04:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Taz vs Lumix — 22/12 · 04:32
 
