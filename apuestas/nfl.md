@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 22/12/2026 19:08 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Miami (OH) RedHawks vs Delaware Blue Hens — 22/12 · 19:30
-
-👀 candidata · 🏈 NCAA Football · **Más de 55.5 puntos** @ **1.89** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **52.3** puntos · línea 55.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Miami (OH) RedHawks ✅❌✅✅✅ | Delaware Blue Hens ❌❌❌✅✅  
-• H2H: sin precedentes  
-• Bajas: Miami (OH) RedHawks: sin bajas; Delaware Blue Hens: sin bajas  
-
-## Miami (OH) RedHawks vs Delaware Blue Hens — 22/12 · 19:30
-
-👀 candidata · 🏈 NCAA Football · **Miami (OH) RedHawks +3** @ **1.85** (DraftKings) · prob 52% vs casas 52% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Miami (OH) RedHawks cubre +3 con prob. 52% (casas 52%)  
-🔎 **Claves**  
-• Forma: Miami (OH) RedHawks ✅❌✅✅✅ | Delaware Blue Hens ❌❌❌✅✅  
-• H2H: sin precedentes  
-• Bajas: Miami (OH) RedHawks: sin bajas; Delaware Blue Hens: sin bajas  
-
-## Miami (OH) RedHawks vs Delaware Blue Hens — 22/12 · 19:30
-
-👀 candidata · 🏈 NCAA Football · **Gana Miami (OH) RedHawks** @ **2.20** (DraftKings) · prob 44% vs casas 44% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Miami (OH) RedHawks 58% · Gana Delaware Blue Hens 42%  
-Casas: Miami (OH) RedHawks 44% · Delaware Blue Hens 56%  
-Hándicap DEL -3 · Total puntos 55.5  
-🔎 **Claves**  
-• Forma: Miami (OH) RedHawks ✅❌✅✅✅ | Delaware Blue Hens ❌❌❌✅✅  
-• H2H: sin precedentes  
-• Bajas: Miami (OH) RedHawks: sin bajas; Delaware Blue Hens: sin bajas  
-• Favorito de las casas: Delaware Blue Hens @ 1.70  
+Actualizado 22/12/2026 19:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Georgia Southern Eagles vs Toledo Rockets — 22/12 · 23:00
 
