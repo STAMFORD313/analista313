@@ -19091,7 +19091,11 @@
    "version": "8d705c9",
    "bajas": "Kansas City Chiefs: 2 fuera, 23 duda (Melvin Smith Jr., L'Jarius Sneed); New England Patriots: 4 fuera, 21 duda (TreVeyon Henderson, A.J. Brown, Harold Landry III)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "20-23",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -19112,7 +19116,11 @@
    "version": "8d705c9",
    "bajas": "Kansas City Chiefs: 2 fuera, 23 duda (Melvin Smith Jr., L'Jarius Sneed); New England Patriots: 4 fuera, 21 duda (TreVeyon Henderson, A.J. Brown, Harold Landry III)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "20-23",
+   "close_p": 0.5046,
+   "logged": true
   },
   {
    "market": "home",
@@ -19132,7 +19140,11 @@
    "version": "8d705c9",
    "bajas": "Kansas City Chiefs: 2 fuera, 23 duda (Melvin Smith Jr., L'Jarius Sneed); New England Patriots: 4 fuera, 21 duda (TreVeyon Henderson, A.J. Brown, Harold Landry III)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "20-23",
+   "close_p": 0.8235,
+   "logged": true
   },
   {
    "key": "vp|2026-12-19|FC Lahti|KTP",
@@ -19153,56 +19165,6 @@
    "bajas": "",
    "considered": true,
    "placed": false
-  },
-  {
-   "market": "H",
-   "pick": "rostyk",
-   "odds": 1.67,
-   "book": "Unibet",
-   "implied": 0.528,
-   "edge": 0.272,
-   "sin_stake": true,
-   "p": 0.761,
-   "key": "fc|2438340",
-   "match": "rostyk vs k0mych",
-   "start": "2026-12-19T04:14:00+00:00",
-   "league": "🎮⚽ FC 27 · LaLiga 2x6",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle rostyk vs k0mych (LaLiga 2x6): goles esperados 5.86-3.73, 1X2 76%/10%/14%. Sin cuotas de casa.",
-   "captured": "2026-12-19T03:52",
-   "version": "38130fe",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "4-2",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "Tesla",
-   "odds": 2.08,
-   "book": "Unibet",
-   "implied": 0.418,
-   "edge": 0.176,
-   "sin_stake": true,
-   "p": 0.565,
-   "key": "fc|2438040",
-   "match": "Tesla vs Lumix",
-   "start": "2026-12-19T04:20:00+00:00",
-   "league": "🎮⚽ FC 27 · Champions League B",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Tesla vs Lumix (Champions League B): goles esperados 3.43-2.55, 1X2 57%/18%/26%. Sin cuotas de casa.",
-   "captured": "2026-12-19T03:52",
-   "version": "38130fe",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "5-4",
-   "result": true,
-   "close_p": null,
-   "logged": true
   },
   {
    "key": "vp|2026-12-19|Fakenham Town|Redbridge",
@@ -36889,7 +36851,6 @@
  "paper_sent": "2026-12-22T01:29:24.066733+00:00",
  "sgp_res_n": 2609,
  "nba_props_ok": [
-  "nba|2026-11-08|Atlanta Hawks|Brooklyn Nets",
   "nba|2026-11-08|Oklahoma City Thunder|Washington Wizards",
   "nba|2026-11-08|Cleveland Cavaliers|New York Knicks",
   "nba|2026-11-08|Portland Trail Blazers|San Antonio Spurs",
@@ -37188,7 +37149,8 @@
   "nba|2026-12-22|Orlando Magic|Sacramento Kings",
   "nba|2026-12-22|San Antonio Spurs|Milwaukee Bucks",
   "nba|2026-12-22|Los Angeles Lakers|Indiana Pacers",
-  "nba|2026-12-22|LA Clippers|Denver Nuggets"
+  "nba|2026-12-22|LA Clippers|Denver Nuggets",
+  "nba|2026-12-23|Washington Wizards|Toronto Raptors"
  ],
  "radar_date": "2026-12-21",
  "sgp_res_sent": "2026-12-21T23:27:00.996659+00:00"
