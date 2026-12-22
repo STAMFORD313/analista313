@@ -1741,3 +1741,12 @@ _bv = [{"titulo": "Barrido · x", "legs": [{"src": "espn:nba", "clv": -0.05 + 0.
 assert _CV.sweep_veto(_bv) == {"nba"}  # NHL: pocas piernas; fútbol: CLV positivo; CS2: no es Barrido
 assert _CV.leg_sport({"src": "esports:cs2"}) == "cs2" and _CV.leg_sport({}) == "futbol"
 print("ok Barrido sin deportes con CLV negativo")
+
+# Barrido: motivo legible de por qué no sale (para el log)
+import chat as _CR
+assert _CR.sweep_reject(None).startswith("menos de 2")
+assert _CR.sweep_reject({"odds": 3.1, "p": 0.4, "legs": [{}, {}]}).startswith("cuota 3.10")
+assert _CR.sweep_reject({"odds": 6.0, "p": 0.2, "legs": [{"p": 0.5, "odds": 2.0}]}) == "alguna pierna sin ventaja"
+assert _CR.sweep_reject({"odds": 6.0, "p": 0.17, "legs": [{"p": 0.55, "odds": 2.0}]}).startswith("ventaja de la combinada")
+assert _CR.sweep_reject({"odds": 6.0, "p": 0.2, "legs": [{"p": 0.55, "odds": 2.0}]}) is None
+print("ok motivo del Barrido")

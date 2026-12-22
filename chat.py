@@ -1062,6 +1062,16 @@ def fc_table(days=None):
     return "\n".join(out)
 
 
+def sweep_reject(u):
+    """Por qué no sale el Barrido (None si sale): para ver en el log qué condición lo frena."""
+    if not u or not u.get("odds"): return "menos de 2 piernas con ventaja"
+    if u["odds"] < SWEEP_MIN_ODDS: return f"cuota {u['odds']:.2f} < {SWEEP_MIN_ODDS:g} ({len(u.get('legs', []))} piernas)"
+    if any(l.get("p") is None or l["p"] * (l.get("odds") or 0) - 1 < LONG_EDGE for l in u["legs"]): return "alguna pierna sin ventaja"
+    ev = (u.get("p") or 0) * u["odds"] - 1
+    if ev < SWEEP_MIN_EV: return f"ventaja de la combinada {ev:+.1%} < {SWEEP_MIN_EV:.0%}"
+    return None
+
+
 def sweep():
     """Barrido automático (menu.py cada pocas horas): combinada con cabeza a cuota ~16 con TODAS las piernas con ventaja;
     si la hay y no es repetida, se apunta como simulada y se devuelve el mensaje para Telegram; si no, None."""
@@ -1074,9 +1084,8 @@ def sweep():
         if veto: print("Barrido: sin", ", ".join(sorted(veto)), "(CLV negativo)")
         text = long_combo(db(), SWEEP_TARGET, value_only=True, exclude=used, veto=veto)
         u = _CTX.get("ultima")
-        if not u or u is keep or not u.get("odds") or u["odds"] < SWEEP_MIN_ODDS: return None
-        if any(l.get("p") is None or l["p"] * (l.get("odds") or 0) - 1 < LONG_EDGE for l in u["legs"]): return None
-        if (u["p"] or 0) * u["odds"] - 1 < SWEEP_MIN_EV: return None
+        why = sweep_reject(None if u is keep else u)
+        if why: print("Barrido: no sale —", why); return None
         import simulaciones
         b = simulaciones.record({**u, "titulo": f"Barrido · {u['titulo']}"})
         if b.get("duplicada"): return None
