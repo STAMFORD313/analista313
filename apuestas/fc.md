@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 22/12/2026 19:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 22/12/2026 20:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Dicca vs chevare — 22/12 · 20:22
 
