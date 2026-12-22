@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 22/12/2026 23:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 23/12/2026 00:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Washington Huskies vs Arizona State Sun Devils — 23/12 · 02:30
 
