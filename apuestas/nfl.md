@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 22/12/2026 01:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 22/12/2026 01:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kansas City Chiefs vs New England Patriots — 22/12 · 02:15
 

@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 22/12/2026 01:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Hyper vs Lumix — 22/12 · 01:38
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Lumix** @ **2.08** (Unibet) · prob 52% vs casas 42% · ventaja +8%
-
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 112.368 partidos)  
-Goles esperados: Hyper 2.83 · Lumix 3.44  
-Ganador: Hyper 30% · empate 18% · Lumix 52%  
-Total: más de 6.5 goles 44% · menos 56%  
-Hándicap Lumix: −1.5 36% · −2.5 22%  
-🔎 **Claves**  
-• Forma: Hyper ❌➖✅❌➖ | Lumix ✅❌✅✅➖  
-• Partidos: Hyper 1171 | Lumix 1786  
-• Liga: Premier League  
-• Unibet: 1 2.45 · X 3.80 · 2 2.08 (sin margen 35%/23%/42%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.08 (+8%) · Paf España 2.08 (+8%)  
+Actualizado 22/12/2026 01:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Taz vs Lumix — 22/12 · 02:12
 
