@@ -1857,7 +1857,10 @@
   "fc|2442107",
   "fc|2443522",
   "fc|2443882",
-  "fc|2443524"
+  "fc|2443524",
+  "fc|2443818",
+  "fc|2443894",
+  "fc|2443896"
  ],
  "signals": [
   {
@@ -35560,6 +35563,78 @@
    "result": false,
    "close_p": null,
    "logged": true
+  },
+  {
+   "market": "H",
+   "pick": "KraftVK",
+   "odds": 2.63,
+   "book": "Unibet",
+   "implied": 0.33,
+   "edge": 0.211,
+   "sin_stake": true,
+   "p": 0.46,
+   "key": "fc|2443818",
+   "match": "KraftVK vs Uncle",
+   "start": "2026-12-22T07:21:00+00:00",
+   "league": "🎮⚽ FC 27 · World Cup A",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 112.691 partidos)",
+    "Goles esperados: KraftVK 3.07 · Uncle 2.74",
+    "Ganador: KraftVK 46% · empate 19% · Uncle 35%",
+    "Total: más de 5.5 goles 52% · menos 48%",
+    "Hándicap KraftVK: −1.5 31% · −2.5 18%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: KraftVK ✅✅✅❌✅ | Uncle ❌✅❌✅✅",
+    "• Partidos: KraftVK 1423 | Uncle 1191",
+    "• Liga: World Cup A",
+    "• Unibet: 1 2.63 · X 3.25 · 2 2.16 (sin margen 33%/27%/40%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.63 (+21%) · Paf España 2.63 (+21%)"
+   ],
+   "context": "EA FC Esoccer Battle KraftVK vs Uncle (World Cup A): goles esperados 3.07-2.74, 1X2 46%/19%/35%. Sin cuotas de casa.",
+   "captured": "2026-12-22T07:11",
+   "version": "e6ffb52",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "anunciada": true
+  },
+  {
+   "market": "A",
+   "pick": "RuBIX",
+   "odds": 2.4,
+   "book": "Unibet",
+   "implied": 0.361,
+   "edge": 0.078,
+   "sin_stake": true,
+   "p": 0.449,
+   "key": "fc|2443894",
+   "match": "A1ose vs RuBIX",
+   "start": "2026-12-22T07:12:00+00:00",
+   "league": "🎮⚽ FC 27 · Europa League",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 112.691 partidos)",
+    "Goles esperados: A1ose 3.08 · RuBIX 3.36",
+    "Ganador: A1ose 37% · empate 18% · RuBIX 45%",
+    "Total: más de 6.5 goles 46% · menos 54%",
+    "Hándicap RuBIX: −1.5 31% · −2.5 19%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: A1ose ➖✅❌❌❌ | RuBIX ✅✅❌❌✅",
+    "• Partidos: A1ose 1817 | RuBIX 996",
+    "• Liga: Europa League",
+    "• Unibet: 1 2.23 · X 3.45 · 2 2.40 (sin margen 39%/25%/36%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.40 (+8%) · Paf España 2.40 (+8%)"
+   ],
+   "context": "EA FC Esoccer Battle A1ose vs RuBIX (Europa League): goles esperados 3.08-3.36, 1X2 37%/18%/45%. Sin cuotas de casa.",
+   "captured": "2026-12-22T07:11",
+   "version": "e6ffb52",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "anunciada": true
   }
  ],
  "bank": {
@@ -36022,7 +36097,7 @@
  },
  "scoreboard_id": 156,
  "scoreboard_text": "📊 <b>MARCADOR DEL BOT</b>\n━━━━━━━━━━━━━━━\n🟩 Ganadas: <b>11</b> (37 %)\n🟥 Perdidas: <b>19</b> (63 %)\n⏳ En juego: 0\n\nÚltimas 30:\n🟥🟥🟥🟩🟥🟩🟥🟥🟥🟥🟥🟥🟥🟥🟩🟥🟥🟩🟩🟩🟩🟩🟥🟥🟥🟥🟩🟩🟥🟩\n━━━━━━━━━━━━━━━\n💵 Beneficio -17.17 $ · ROI -30.9 %\n📐 CLV medio +2.5 % (cuota cogida vs cierre)\n💰 Banca: <b>82.83 €</b> (-17.17 € desde 100 €) · libre 82.83 €{\"inline_keyboard\": [[{\"text\": \"\\ud83d\\udcc8 Ver historial completo y fallos\", \"url\": \"https://github.com/STAMFORD313/analista313/blob/main/ESTADISTICAS.md\"}], [{\"text\": \"\\u26bd F\\u00fatbol\", \"callback_data\": \"dep:futbol\"}, {\"text\": \"\\ud83c\\udfc0 NBA\\u00b7NCAA\", \"callback_data\": \"dep:nba\"}, {\"text\": \"\\ud83c\\udfc8 NFL\\u00b7NCAA\", \"callback_data\": \"dep:nfl\"}], [{\"text\": \"\\ud83c\\udfc6 Champions\\u00b7Europa\", \"callback_data\": \"dep:europa\"}, {\"text\": \"\\ud83c\\udfd2 NHL\", \"callback_data\": \"dep:nhl\"}, {\"text\": \"\\u26be MLB\", \"callback_data\": \"dep:mlb\"}], [{\"text\": \"\\ud83e\\udd4a UFC\", \"callback_data\": \"dep:ufc\"}, {\"text\": \"\\ud83c\\udfbe Tenis\", \"callback_data\": \"dep:tenis\"}, {\"text\": \"\\ud83c\\udfae CS2\", \"callback_data\": \"dep:cs2\"}], [{\"text\": \"\\ud83d\\udc09 Dota 2\", \"callback_data\": \"dep:dota2\"}, {\"text\": \"\\ud83e\\uddd9 LoL\", \"callback_data\": \"dep:lol\"}, {\"text\": \"\\ud83d\\udd2b R6 Siege\", \"callback_data\": \"dep:r6\"}], [{\"text\": \"\\ud83d\\udcf1 MLBB\", \"callback_data\": \"dep:mlbb\"}, {\"text\": \"\\ud83c\\udfae\\u26bd FC 27\", \"callback_data\": \"dep:fc\"}]]}",
- "fc_sent": "2026-12-22T01:59:28.660928+00:00",
+ "fc_sent": "2026-12-22T07:11:01.451317+00:00",
  "sgp": {
   "E1|2026-12-15|Barnsley|Milton Keynes Dons": {
    "match": "Barnsley vs Milton Keynes Dons",
