@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 22/12/2026 22:40 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Georgia Southern Eagles vs Toledo Rockets — 22/12 · 23:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 51.5 puntos** @ **1.98** (DraftKings) · prob 48% vs casas 48% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **49.6** puntos · línea 51.5  
-Más 48% · Menos 52%  
-🔎 **Claves**  
-• Forma: Georgia Southern Eagles ❌✅❌✅✅ | Toledo Rockets ✅✅❌✅✅  
-• H2H: sin precedentes  
-• Bajas: Georgia Southern Eagles: sin bajas; Toledo Rockets: sin bajas  
-
-## Georgia Southern Eagles vs Toledo Rockets — 22/12 · 23:00
-
-👀 candidata · 🏈 NCAA Football · **Georgia Southern Eagles -7.5** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Georgia Southern Eagles cubre -7.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Georgia Southern Eagles ❌✅❌✅✅ | Toledo Rockets ✅✅❌✅✅  
-• H2H: sin precedentes  
-• Bajas: Georgia Southern Eagles: sin bajas; Toledo Rockets: sin bajas  
-
-## Georgia Southern Eagles vs Toledo Rockets — 22/12 · 23:00
-
-👀 candidata · 🏈 NCAA Football · **Gana Georgia Southern Eagles** @ **1.34** (DraftKings) · prob 72% vs casas 72% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Georgia Southern Eagles 57% · Gana Toledo Rockets 43%  
-Casas: Georgia Southern Eagles 72% · Toledo Rockets 28%  
-Hándicap GASO -7.5 · Total puntos 51.5  
-🔎 **Claves**  
-• Forma: Georgia Southern Eagles ❌✅❌✅✅ | Toledo Rockets ✅✅❌✅✅  
-• H2H: sin precedentes  
-• Bajas: Georgia Southern Eagles: sin bajas; Toledo Rockets: sin bajas  
-• Favorito de las casas: Georgia Southern Eagles @ 1.34  
+Actualizado 22/12/2026 23:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Washington Huskies vs Arizona State Sun Devils — 23/12 · 02:30
 
