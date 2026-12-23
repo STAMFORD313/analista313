@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 23/12/2026 08:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Wboy vs LaikingDast — 23/12 · 08:55
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Wboy** @ **2.70** (Unibet) · prob 41% vs casas 32% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 113.915 partidos)  
-Goles esperados: Wboy 3.33 · LaikingDast 3.17  
-Ganador: Wboy 41% · empate 18% · LaikingDast 41%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap Wboy: −1.5 29% · −2.5 17%  
-🔎 **Claves**  
-• Forma: Wboy ➖❌❌❌✅ | LaikingDast ✅✅➖❌❌  
-• Partidos: Wboy 1711 | LaikingDast 809  
-• Liga: Serie A  
-• Unibet: 1 2.70 · X 3.65 · 2 1.98 (sin margen 32%/24%/44%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.70 (+12%) · Paf España 2.70 (+12%)  
+Actualizado 23/12/2026 08:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## RuBIX vs v1nn — 23/12 · 09:22
 
