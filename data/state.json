@@ -25412,9 +25412,6 @@
  "paper_sent": "2026-12-22T01:29:24.066733+00:00",
  "sgp_res_n": 2611,
  "nba_props_ok": [
-  "nba|2026-11-09|Sacramento Kings|Miami Heat",
-  "nba|2026-11-09|Dallas Mavericks|Brooklyn Nets",
-  "nba|2026-11-10|Houston Rockets|Denver Nuggets",
   "nba|2026-11-10|Phoenix Suns|San Antonio Spurs",
   "nba|2026-11-10|Detroit Pistons|Washington Wizards",
   "nba|2026-11-10|Charlotte Hornets|Cleveland Cavaliers",
@@ -25711,7 +25708,10 @@
   "nba|2026-12-24|Boston Celtics|Portland Trail Blazers",
   "nba|2026-12-24|Brooklyn Nets|San Antonio Spurs",
   "nba|2026-12-24|Phoenix Suns|Indiana Pacers",
-  "nba|2026-12-24|Los Angeles Lakers|Denver Nuggets"
+  "nba|2026-12-24|Los Angeles Lakers|Denver Nuggets",
+  "nba|2026-12-24|Miami Heat|Chicago Bulls",
+  "nba|2026-12-24|New York Knicks|Utah Jazz",
+  "nba|2026-12-24|Milwaukee Bucks|Minnesota Timberwolves"
  ],
  "radar_date": "2026-12-22",
  "sgp_res_sent": "2026-12-21T23:27:00.996659+00:00"
