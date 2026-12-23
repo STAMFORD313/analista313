@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 23/12/2026 00:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 23/12/2026 01:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Washington Huskies vs Arizona State Sun Devils — 23/12 · 02:30
 
@@ -359,6 +359,156 @@ Hándicap HOU -7 · Total puntos 36.5
 • Favorito de las casas: Houston Texans @ 1.29  
 🧩 Combinada: Gana Philadelphia Eagles + Más de 36.5 puntos → prob. 14%, cuota justa 7.32  
 🎯 No simulada (NFL): cuota DraftKings aprox. 7.09 (producto de piernas) · prob. 14% · ventaja -3%  
+
+## Chicago Bears vs Green Bay Packers — 25/12 · 19:00
+
+👀 candidata · 🏈 NFL · **Más de 48.5 puntos** @ **1.89** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **42.7** puntos · línea 48.5  
+Más 50% · Menos 50%  
+🔎 **Claves**  
+• Forma: Chicago Bears ✅✅✅✅❌ | Green Bay Packers ❌❌✅❌✅  
+• H2H: 21 desde 2016: 4-17  
+• Bajas: Chicago Bears: 3 fuera, 22 duda (Zavier Scott, Ozzy Trapilo, Coby Bryant); Green Bay Packers: 5 fuera, 20 duda (Karl Brooks, Collin Oliver, Warren Brinson)  
+🧩 Combinada: Gana Green Bay Packers + Menos de 48.5 puntos → prob. 19%, cuota justa 5.16  
+🎯 No simulada (NFL): cuota DraftKings aprox. 4.88 (producto de piernas) · prob. 19% · ventaja -6%  
+
+## Chicago Bears vs Green Bay Packers — 25/12 · 19:00
+
+👀 candidata · 🏈 NFL · **Chicago Bears -3.5** @ **1.94** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Chicago Bears cubre -3.5 con prob. 50% (casas 50%)  
+🔎 **Claves**  
+• Forma: Chicago Bears ✅✅✅✅❌ | Green Bay Packers ❌❌✅❌✅  
+• H2H: 21 desde 2016: 4-17  
+• Bajas: Chicago Bears: 3 fuera, 22 duda (Zavier Scott, Ozzy Trapilo, Coby Bryant); Green Bay Packers: 5 fuera, 20 duda (Karl Brooks, Collin Oliver, Warren Brinson)  
+🧩 Combinada: Gana Green Bay Packers + Menos de 48.5 puntos → prob. 19%, cuota justa 5.16  
+🎯 No simulada (NFL): cuota DraftKings aprox. 4.88 (producto de piernas) · prob. 19% · ventaja -6%  
+
+## Chicago Bears vs Green Bay Packers — 25/12 · 19:00
+
+👀 candidata · 🏈 NFL · **Gana Chicago Bears** @ **1.55** (DraftKings) · prob 62% vs casas 62% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 3.362 partidos y bajas)  
+Gana Chicago Bears 69% · Gana Green Bay Packers 31%  
+Casas: Chicago Bears 62% · Green Bay Packers 38%  
+Hándicap CHI -3.5 · Total puntos 48.5  
+🔎 **Claves**  
+• Forma: Chicago Bears ✅✅✅✅❌ | Green Bay Packers ❌❌✅❌✅  
+• H2H: 21 desde 2016: 4-17  
+• Bajas: Chicago Bears: 3 fuera, 22 duda (Zavier Scott, Ozzy Trapilo, Coby Bryant); Green Bay Packers: 5 fuera, 20 duda (Karl Brooks, Collin Oliver, Warren Brinson)  
+• Favorito de las casas: Chicago Bears @ 1.55  
+🧩 Combinada: Gana Green Bay Packers + Menos de 48.5 puntos → prob. 19%, cuota justa 5.16  
+🎯 No simulada (NFL): cuota DraftKings aprox. 4.88 (producto de piernas) · prob. 19% · ventaja -6%  
+
+## Denver Broncos vs Buffalo Bills — 25/12 · 22:30
+
+👀 candidata · 🏈 NFL · **Más de 52.5 puntos** @ **1.93** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **47.6** puntos · línea 52.5  
+Más 50% · Menos 50%  
+🔎 **Claves**  
+• Forma: Denver Broncos ✅❌✅✅✅ | Buffalo Bills ✅✅❌✅✅  
+• H2H: 7 desde 2017: 2-5  
+• Bajas: Denver Broncos: 1 fuera, 24 duda (Caleb Lohner); Buffalo Bills: 2 fuera, 23 duda (Joshua Palmer, Dee Alford)  
+🧩 Combinada: Gana Denver Broncos + Más de 52.5 puntos → prob. 19%, cuota justa 5.18  
+🎯 No simulada (NFL): cuota DraftKings aprox. 4.89 (producto de piernas) · prob. 19% · ventaja -6%  
+
+## Denver Broncos vs Buffalo Bills — 25/12 · 22:30
+
+👀 candidata · 🏈 NFL · **Denver Broncos +3** @ **1.96** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Denver Broncos cubre +3 con prob. 49% (casas 49%)  
+🔎 **Claves**  
+• Forma: Denver Broncos ✅❌✅✅✅ | Buffalo Bills ✅✅❌✅✅  
+• H2H: 7 desde 2017: 2-5  
+• Bajas: Denver Broncos: 1 fuera, 24 duda (Caleb Lohner); Buffalo Bills: 2 fuera, 23 duda (Joshua Palmer, Dee Alford)  
+🧩 Combinada: Gana Denver Broncos + Más de 52.5 puntos → prob. 19%, cuota justa 5.18  
+🎯 No simulada (NFL): cuota DraftKings aprox. 4.89 (producto de piernas) · prob. 19% · ventaja -6%  
+
+## Denver Broncos vs Buffalo Bills — 25/12 · 22:30
+
+👀 candidata · 🏈 NFL · **Gana Denver Broncos** @ **2.54** (DraftKings) · prob 38% vs casas 38% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 3.362 partidos y bajas)  
+Gana Denver Broncos 39% · Gana Buffalo Bills 61%  
+Casas: Denver Broncos 38% · Buffalo Bills 62%  
+Hándicap BUF -3 · Total puntos 52.5  
+🔎 **Claves**  
+• Forma: Denver Broncos ✅❌✅✅✅ | Buffalo Bills ✅✅❌✅✅  
+• H2H: 7 desde 2017: 2-5  
+• Bajas: Denver Broncos: 1 fuera, 24 duda (Caleb Lohner); Buffalo Bills: 2 fuera, 23 duda (Joshua Palmer, Dee Alford)  
+• Favorito de las casas: Buffalo Bills @ 1.55  
+🧩 Combinada: Gana Denver Broncos + Más de 52.5 puntos → prob. 19%, cuota justa 5.18  
+🎯 No simulada (NFL): cuota DraftKings aprox. 4.89 (producto de piernas) · prob. 19% · ventaja -6%  
+
+## Seattle Seahawks vs Los Angeles Rams — 26/12 · 02:15
+
+👀 candidata · 🏈 NFL · **Más de 40.5 puntos** @ **1.89** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **44.5** puntos · línea 40.5  
+Más 51% · Menos 49%  
+🔎 **Claves**  
+• Forma: Seattle Seahawks ✅❌✅✅✅ | Los Angeles Rams ✅✅❌❌✅  
+• H2H: 21 desde 2016: 9-12  
+• Bajas: Seattle Seahawks: 3 fuera, 22 duda (Julian Neal, George Holani, Ty Okada); Los Angeles Rams: 3 fuera, 22 duda (Davante Adams, Warren McClendon Jr., Puka Nacua)  
+🧩 Combinada: Gana Los Angeles Rams + Menos de 40.5 puntos → prob. 19%, cuota justa 5.37  
+🎯 No simulada (NFL): cuota DraftKings aprox. 5.07 (producto de piernas) · prob. 19% · ventaja -6%  
+
+## Seattle Seahawks vs Los Angeles Rams — 26/12 · 02:15
+
+👀 candidata · 🏈 NFL · **Seattle Seahawks -3.5** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Seattle Seahawks cubre -3.5 con prob. 50% (casas 50%)  
+🔎 **Claves**  
+• Forma: Seattle Seahawks ✅❌✅✅✅ | Los Angeles Rams ✅✅❌❌✅  
+• H2H: 21 desde 2016: 9-12  
+• Bajas: Seattle Seahawks: 3 fuera, 22 duda (Julian Neal, George Holani, Ty Okada); Los Angeles Rams: 3 fuera, 22 duda (Davante Adams, Warren McClendon Jr., Puka Nacua)  
+🧩 Combinada: Gana Los Angeles Rams + Menos de 40.5 puntos → prob. 19%, cuota justa 5.37  
+🎯 No simulada (NFL): cuota DraftKings aprox. 5.07 (producto de piernas) · prob. 19% · ventaja -6%  
+
+## Seattle Seahawks vs Los Angeles Rams — 26/12 · 02:15
+
+👀 candidata · 🏈 NFL · **Gana Seattle Seahawks** @ **1.52** (DraftKings) · prob 63% vs casas 63% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 3.362 partidos y bajas)  
+Gana Seattle Seahawks 57% · Gana Los Angeles Rams 43%  
+Casas: Seattle Seahawks 63% · Los Angeles Rams 37%  
+Hándicap SEA -3.5 · Total puntos 40.5  
+🔎 **Claves**  
+• Forma: Seattle Seahawks ✅❌✅✅✅ | Los Angeles Rams ✅✅❌❌✅  
+• H2H: 21 desde 2016: 9-12  
+• Bajas: Seattle Seahawks: 3 fuera, 22 duda (Julian Neal, George Holani, Ty Okada); Los Angeles Rams: 3 fuera, 22 duda (Davante Adams, Warren McClendon Jr., Puka Nacua)  
+• Favorito de las casas: Seattle Seahawks @ 1.52  
+🧩 Combinada: Gana Los Angeles Rams + Menos de 40.5 puntos → prob. 19%, cuota justa 5.37  
+🎯 No simulada (NFL): cuota DraftKings aprox. 5.07 (producto de piernas) · prob. 19% · ventaja -6%  
 
 ## Northwestern Wildcats vs Virginia Cavaliers — 26/12 · 18:00
 

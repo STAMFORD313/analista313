@@ -1,6 +1,6 @@
 # Estadísticas del bot
 
-Actualizado: 23/12/2026 00:41
+Actualizado: 23/12/2026 01:11
 
 **Ganadas 11 / perdidas 19** (37 % acierto) · beneficio -17.17 $ · ROI -30.9 % · banca 82.83 $
 
@@ -31,9 +31,9 @@ Si el bot está bien calibrado, el acierto real se parece a la prob. media. Brie
 |---|---|---|---|---|---|---|
 | 0%-40% | 2859 | 28% | 22% | 0.171 | 0.168 | -13.5 % |
 | 40%-55% | 4846 | 48% | 45% | 0.246 | 0.244 | -4.3 % |
-| 55%-70% | 3634 | 62% | 60% | 0.238 | 0.239 | -4.2 % |
-| 70%-100% | 2223 | 78% | 80% | 0.159 | 0.162 | -2.6 % |
-| Total | 13562 | 53% | 50% | 0.214 | 0.213 | -5.9 % |
+| 55%-70% | 3636 | 62% | 60% | 0.238 | 0.239 | -4.1 % |
+| 70%-100% | 2227 | 78% | 80% | 0.159 | 0.162 | -2.7 % |
+| Total | 13568 | 53% | 50% | 0.214 | 0.213 | -5.9 % |
 
 ### Por deporte y mercado (cada modelo se evalúa por separado)
 
@@ -42,7 +42,7 @@ Si el bot está bien calibrado, el acierto real se parece a la prob. media. Brie
 | ? | ganador | 2 | 42% | 50% | 0.237 | 0.227 | +27.0 % |
 | nba | ganador | 1 | 63% | 100% | 0.138 | 0.162 | +67.6 % |
 | nfl | ganador | 3 | 44% | 33% | 0.147 | 0.133 | -35.8 % |
-| ⚽ | corners | 4992 | 63% | 64% | 0.214 | 0.214 | -5.7 % |
+| ⚽ | corners | 4998 | 63% | 64% | 0.214 | 0.214 | -5.7 % |
 | ⚽ | ganador | 745 | 49% | 48% | 0.206 | 0.205 | -7.5 % |
 | ⚽ | goles/totales | 115 | 50% | 41% | 0.225 | 0.224 | -24.9 % |
 | ⚽ | hándicap | 363 | 50% | 52% | 0.249 | 0.250 | +1.1 % |
