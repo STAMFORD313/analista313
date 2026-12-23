@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 23/12/2026 19:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## ramzes vs kobak.jk — 23/12 · 19:34
-
-👀 candidata · 🎮⚽ FC 27 · A-League · **Gana ramzes** @ **1.52** (Unibet) · prob 72% vs casas 58% · ventaja +9%
-
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 114.483 partidos)  
-Goles esperados: ramzes 4.09 · kobak.jk 2.34  
-Ganador: ramzes 72% · empate 14% · kobak.jk 15%  
-Total: más de 6.5 goles 46% · menos 54%  
-Hándicap ramzes: −1.5 53% · −2.5 37%  
-🔎 **Claves**  
-• Forma: ramzes ✅❌✅✅✅ | kobak.jk ❌✅❌❌❌  
-• Partidos: ramzes 1632 | kobak.jk 519  
-• Liga: A-League  
-• Unibet: 1 1.52 · X 5.40 · 2 3.45 (sin margen 58%/16%/26%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.52 (+9%) · Paf España 1.52 (+9%)  
-
-## ivke vs steeffant — 23/12 · 19:48
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana ivke** @ **2.65** (Unibet) · prob 41% vs casas 33% · ventaja +9%
-
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 114.483 partidos)  
-Goles esperados: ivke 3.80 · steeffant 3.87  
-Ganador: ivke 41% · empate 16% · steeffant 42%  
-Total: más de 7.5 goles 50% · menos 50%  
-Hándicap steeffant: −1.5 30% · −2.5 19%  
-🔎 **Claves**  
-• Forma: ivke ❌➖✅❌✅ | steeffant ❌❌❌✅❌  
-• Partidos: ivke 232 | steeffant 1376  
-• Liga: Champions League B 2x6  
-• Unibet: 1 2.65 · X 4.75 · 2 1.80 (sin margen 33%/18%/49%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.65 (+9%) · Paf España 2.65 (+9%)  
+Actualizado 23/12/2026 19:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## steeffant vs Lufy — 23/12 · 20:06
 
@@ -58,4 +20,23 @@ Hándicap steeffant: −1.5 43% · −2.5 31%
 • Liga: Champions League B 2x6  
 • Unibet: 1 1.32 · X 6.25 · 2 4.25 (sin margen 66%/14%/20%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 4.25 (+11%) · Paf España 4.25 (+11%)  
+
+## Krkula vs chevare — 23/12 · 20:10
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Krkula** @ **2.18** (Unibet) · prob 54% vs casas 40% · ventaja +18%
+
+- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 114.506 partidos)  
+Goles esperados: Krkula 3.97 · chevare 3.16  
+Ganador: Krkula 54% · empate 16% · chevare 30%  
+Total: más de 7.5 goles 42% · menos 58%  
+Hándicap Krkula: −1.5 39% · −2.5 26%  
+🔎 **Claves**  
+• Forma: Krkula ✅✅➖➖✅ | chevare ✅❌➖❌❌  
+• Partidos: Krkula 1235 | chevare 1166  
+• Liga: Premier League  
+• Unibet: 1 2.18 · X 4.20 · 2 2.20 (sin margen 40%/21%/39%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.18 (+18%) · Paf España 2.18 (+18%)  
 
