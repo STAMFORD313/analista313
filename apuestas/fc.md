@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 23/12/2026 18:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 23/12/2026 19:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Lufy vs ivke — 23/12 · 19:02
+## ramzes vs kobak.jk — 23/12 · 19:34
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Lufy** @ **4.40** (Unibet) · prob 27% vs casas 20% · ventaja +20%
+👀 candidata · 🎮⚽ FC 27 · A-League · **Gana ramzes** @ **1.52** (Unibet) · prob 72% vs casas 58% · ventaja +9%
 
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 114.483 partidos)  
+Goles esperados: ramzes 4.09 · kobak.jk 2.34  
+Ganador: ramzes 72% · empate 14% · kobak.jk 15%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap ramzes: −1.5 53% · −2.5 37%  
+🔎 **Claves**  
+• Forma: ramzes ✅❌✅✅✅ | kobak.jk ❌✅❌❌❌  
+• Partidos: ramzes 1632 | kobak.jk 519  
+• Liga: A-League  
+• Unibet: 1 1.52 · X 5.40 · 2 3.45 (sin margen 58%/16%/26%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.52 (+9%) · Paf España 1.52 (+9%)  
+
+## ivke vs steeffant — 23/12 · 19:48
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana ivke** @ **2.65** (Unibet) · prob 41% vs casas 33% · ventaja +9%
+
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 114.455 partidos)  
-Goles esperados: Lufy 3.56 · ivke 4.29  
-Ganador: Lufy 27% · empate 15% · ivke 58%  
-Total: más de 7.5 goles 52% · menos 48%  
-Hándicap ivke: −1.5 39% · −2.5 26%  
+📊 **Escenarios** (Poisson por jugador, 114.483 partidos)  
+Goles esperados: ivke 3.80 · steeffant 3.87  
+Ganador: ivke 41% · empate 16% · steeffant 42%  
+Total: más de 7.5 goles 50% · menos 50%  
+Hándicap steeffant: −1.5 30% · −2.5 19%  
 🔎 **Claves**  
-• Forma: Lufy ➖❌✅✅❌ | ivke ❌❌➖✅❌  
-• Partidos: Lufy 1347 | ivke 231  
+• Forma: ivke ❌➖✅❌✅ | steeffant ❌❌❌✅❌  
+• Partidos: ivke 232 | steeffant 1376  
 • Liga: Champions League B 2x6  
-• Unibet: 1 4.40 · X 7.00 · 2 1.28 (sin margen 20%/12%/68%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 4.40 (+20%) · Paf España 4.40 (+20%)  
+• Unibet: 1 2.65 · X 4.75 · 2 1.80 (sin margen 33%/18%/49%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.65 (+9%) · Paf España 2.65 (+9%)  
 
-## chevare vs lzrn — 23/12 · 19:14
+## steeffant vs Lufy — 23/12 · 20:06
 
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana lzrn** @ **3.15** (Unibet) · prob 37% vs casas 28% · ventaja +18%
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Lufy** @ **4.25** (Unibet) · prob 26% vs casas 20% · ventaja +11%
 
-- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 114.455 partidos)  
-Goles esperados: chevare 3.51 · lzrn 3.29  
-Ganador: chevare 45% · empate 17% · lzrn 37%  
-Total: más de 6.5 goles 52% · menos 48%  
-Hándicap chevare: −1.5 31% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 114.483 partidos)  
+Goles esperados: steeffant 5.25 · Lufy 4.22  
+Ganador: steeffant 60% · empate 13% · Lufy 26%  
+Total: más de 9.5 goles 47% · menos 53%  
+Hándicap steeffant: −1.5 43% · −2.5 31%  
 🔎 **Claves**  
-• Forma: chevare ✅✅✅❌✅ | lzrn ❌✅✅✅✅  
-• Partidos: chevare 1162 | lzrn 1281  
-• Liga: Super Lig  
-• Unibet: 1 1.80 · X 3.60 · 2 3.15 (sin margen 48%/24%/28%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.15 (+18%) · Paf España 3.15 (+18%)  
+• Forma: steeffant ❌❌❌✅❌ | Lufy ✅✅❌❌❌  
+• Partidos: steeffant 1376 | Lufy 1349  
+• Liga: Champions League B 2x6  
+• Unibet: 1 1.32 · X 6.25 · 2 4.25 (sin margen 66%/14%/20%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.25 (+11%) · Paf España 4.25 (+11%)  
 
