@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 23/12/2026 02:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Washington Huskies vs Arizona State Sun Devils — 23/12 · 02:30
-
-👀 candidata · 🏈 NCAA Football · **Más de 49.5 puntos** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **53.4** puntos · línea 49.5  
-Más 51% · Menos 49%  
-🔎 **Claves**  
-• Forma: Washington Huskies ❌❌❌✅✅ | Arizona State Sun Devils ❌✅❌✅❌  
-• H2H: 6 desde 2016: 3-3  
-• Bajas: Washington Huskies: sin bajas; Arizona State Sun Devils: sin bajas  
-
-## Washington Huskies vs Arizona State Sun Devils — 23/12 · 02:30
-
-👀 candidata · 🏈 NCAA Football · **Washington Huskies -5.5** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Washington Huskies cubre -5.5 con prob. 49% (casas 49%)  
-🔎 **Claves**  
-• Forma: Washington Huskies ❌❌❌✅✅ | Arizona State Sun Devils ❌✅❌✅❌  
-• H2H: 6 desde 2016: 3-3  
-• Bajas: Washington Huskies: sin bajas; Arizona State Sun Devils: sin bajas  
-
-## Washington Huskies vs Arizona State Sun Devils — 23/12 · 02:30
-
-👀 candidata · 🏈 NCAA Football · **Gana Washington Huskies** @ **1.46** (DraftKings) · prob 66% vs casas 66% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Washington Huskies 75% · Gana Arizona State Sun Devils 25%  
-Casas: Washington Huskies 66% · Arizona State Sun Devils 34%  
-Hándicap WASH -5.5 · Total puntos 49.5  
-🔎 **Claves**  
-• Forma: Washington Huskies ❌❌❌✅✅ | Arizona State Sun Devils ❌✅❌✅❌  
-• H2H: 6 desde 2016: 3-3  
-• Bajas: Washington Huskies: sin bajas; Arizona State Sun Devils: sin bajas  
-• Favorito de las casas: Washington Huskies @ 1.46  
+Actualizado 23/12/2026 02:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Jacksonville State Gamecocks vs Louisiana Ragin' Cajuns — 23/12 · 20:00
 
