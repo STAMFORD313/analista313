@@ -6528,7 +6528,9 @@
     "away": "KTP",
     "txt": "Gana FC Lahti",
     "odds": 1.87,
-    "p": 0.5546
+    "p": 0.5546,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "code": null,
@@ -6546,9 +6548,9 @@
   "odds": 12.06,
   "p": 0.09657651885000001,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "ganada",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261219050204076204",
@@ -6562,7 +6564,9 @@
     "away": "Vipers",
     "txt": "Gana Vipers",
     "odds": 2.38,
-    "p": 0.4288
+    "p": 0.4288,
+    "ok": "nula",
+    "por": "sin datos del partido"
    },
    {
     "code": null,
@@ -6579,9 +6583,9 @@
   "odds": 5.5,
   "p": 0.22138944,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "nula",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261219080203423927",
