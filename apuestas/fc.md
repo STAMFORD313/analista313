@@ -1,42 +1,23 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 23/12/2026 11:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 23/12/2026 11:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## LaikingDast vs mko1919 — 23/12 · 11:27
+## Lx7ss vs Gaga — 23/12 · 12:00
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana LaikingDast** @ **1.83** (Unibet) · prob 58% vs casas 48% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Lx7ss** @ **2.35** (Unibet) · prob 50% vs casas 37% · ventaja +17%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +17% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 114.039 partidos)  
-Goles esperados: LaikingDast 2.97 · mko1919 2.14  
-Ganador: LaikingDast 58% · empate 19% · mko1919 23%  
-Total: más de 5.5 goles 40% · menos 60%  
-Hándicap LaikingDast: −1.5 37% · −2.5 22%  
+📊 **Escenarios** (Poisson por jugador, 114.063 partidos)  
+Goles esperados: Lx7ss 3.34 · Gaga 2.75  
+Ganador: Lx7ss 50% · empate 18% · Gaga 32%  
+Total: más de 6.5 goles 41% · menos 59%  
+Hándicap Lx7ss: −1.5 35% · −2.5 21%  
 🔎 **Claves**  
-• Forma: LaikingDast ✅✅✅➖❌ | mko1919 ❌❌❌➖❌  
-• Partidos: LaikingDast 817 | mko1919 1872  
-• Liga: World Cup B  
-• Unibet: 1 1.83 · X 3.10 · 2 3.55 (sin margen 47%/28%/24%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.83 (+6%) · Paf España 1.83 (+6%)  
-
-## dor1an vs cl1vlind — 23/12 · 11:30
-
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana cl1vlind** @ **1.72** (Unibet) · prob 62% vs casas 51% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 114.039 partidos)  
-Goles esperados: dor1an 2.55 · cl1vlind 3.69  
-Ganador: dor1an 22% · empate 16% · cl1vlind 62%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap cl1vlind: −1.5 44% · −2.5 29%  
-🔎 **Claves**  
-• Forma: dor1an ❌❌✅➖❌ | cl1vlind ➖✅✅❌➖  
-• Partidos: dor1an 1039 | cl1vlind 1520  
-• Liga: Bundesliga  
-• Unibet: 1 3.35 · X 3.80 · 2 1.72 (sin margen 26%/23%/51%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.72 (+7%) · Paf España 1.72 (+7%)  
+• Forma: Lx7ss ➖❌➖✅✅ | Gaga ❌❌✅➖❌  
+• Partidos: Lx7ss 1753 | Gaga 1669  
+• Liga: World Cup A  
+• Unibet: 1 2.35 · X 3.85 · 2 2.15 (sin margen 37%/23%/40%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.35 (+17%) · Paf España 2.35 (+17%)  
 
