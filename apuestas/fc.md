@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 23/12/2026 22:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 23/12/2026 22:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## hotShot vs RossFCDK — 23/12 · 22:58
 
@@ -58,4 +58,23 @@ Hándicap Pavlinho19: −1.5 38% · −2.5 24%
 • Liga: LaLiga  
 • Unibet: 1 2.60 · X 4.00 · 2 1.94 (sin margen 33%/22%/45%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 1.94 (+7%) · Paf España 1.94 (+7%)  
+
+## Pavlinho19 vs Maxa — 23/12 · 23:16
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Pavlinho19** @ **2.23** (Unibet) · prob 48% vs casas 39% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 114.662 partidos)  
+Goles esperados: Pavlinho19 2.97 · Maxa 2.55  
+Ganador: Pavlinho19 48% · empate 19% · Maxa 33%  
+Total: más de 5.5 goles 47% · menos 53%  
+Hándicap Pavlinho19: −1.5 32% · −2.5 18%  
+🔎 **Claves**  
+• Forma: Pavlinho19 ✅❌✅✅➖ | Maxa ❌✅❌❌➖  
+• Partidos: Pavlinho19 1577 | Maxa 1594  
+• Liga: LaLiga  
+• Unibet: 1 2.23 · X 4.10 · 2 2.18 (sin margen 39%/21%/40%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.23 (+7%) · Paf España 2.23 (+7%)  
 

@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 23/12/2026 22:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 23/12/2026 22:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Air Force Falcons vs UTSA Roadrunners — 23/12 · 23:30
 
