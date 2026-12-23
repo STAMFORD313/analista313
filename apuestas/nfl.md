@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 23/12/2026 08:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 23/12/2026 09:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Jacksonville State Gamecocks vs Louisiana Ragin' Cajuns — 23/12 · 20:00
 
