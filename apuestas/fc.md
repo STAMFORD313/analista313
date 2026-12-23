@@ -1,80 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 23/12/2026 18:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 23/12/2026 18:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## CIDCUDI vs kobak.jk — 23/12 · 18:22
+## Lufy vs ivke — 23/12 · 19:02
 
-👀 candidata · 🎮⚽ FC 27 · A-League · **Gana CIDCUDI** @ **1.87** (Unibet) · prob 62% vs casas 47% · ventaja +16%
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Lufy** @ **4.40** (Unibet) · prob 27% vs casas 20% · ventaja +20%
 
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 114.401 partidos)  
-Goles esperados: CIDCUDI 3.16 · kobak.jk 2.61  
-Ganador: CIDCUDI 62% · empate 17% · kobak.jk 21%  
-Total: más de 5.5 goles 52% · menos 48%  
-Hándicap CIDCUDI: −1.5 34% · −2.5 20%  
-🔎 **Claves**  
-• Forma: CIDCUDI ❌✅❌✅❌ | kobak.jk ❌➖❌❌❌  
-• Partidos: CIDCUDI 653 | kobak.jk 514  
-• Liga: A-League  
-• Unibet: 1 1.87 · X 4.60 · 2 2.55 (sin margen 47%/19%/34%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.87 (+16%) · Paf España 1.87 (+16%)  
-
-## ramzes vs SDI — 23/12 · 18:22
-
-👀 candidata · 🎮⚽ FC 27 · A-League · **Empate** @ **6.50** (Unibet) · prob 17% vs casas 14% · ventaja +11%
-
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 114.401 partidos)  
-Goles esperados: ramzes 3.61 · SDI 3.13  
-Ganador: ramzes 52% · empate 17% · SDI 31%  
-Total: más de 6.5 goles 51% · menos 49%  
-Hándicap ramzes: −1.5 34% · −2.5 21%  
-🔎 **Claves**  
-• Forma: ramzes ✅❌✅✅✅ | SDI ✅➖✅❌❌  
-• Partidos: ramzes 1628 | SDI 1186  
-• Liga: A-League  
-• Unibet: 1 1.80 · X 6.50 · 2 2.35 (sin margen 49%/14%/37%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.50 (+11%) · Paf España 6.50 (+11%)  
-
-## SDI vs Shinobu — 23/12 · 18:34
-
-👀 candidata · 🎮⚽ FC 27 · A-League · **Gana Shinobu** @ **2.35** (Unibet) · prob 47% vs casas 37% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 114.420 partidos)  
-Goles esperados: SDI 2.91 · Shinobu 3.14  
-Ganador: SDI 35% · empate 18% · Shinobu 47%  
-Total: más de 6.5 goles 40% · menos 60%  
-Hándicap Shinobu: −1.5 30% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 114.455 partidos)  
+Goles esperados: Lufy 3.56 · ivke 4.29  
+Ganador: Lufy 27% · empate 15% · ivke 58%  
+Total: más de 7.5 goles 52% · menos 48%  
+Hándicap ivke: −1.5 39% · −2.5 26%  
 🔎 **Claves**  
-• Forma: SDI ➖✅❌❌✅ | Shinobu ❌✅✅✅✅  
-• Partidos: SDI 1187 | Shinobu 2435  
-• Liga: A-League  
-• Unibet: 1 1.93 · X 5.00 · 2 2.35 (sin margen 45%/17%/37%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.35 (+10%) · Paf España 2.35 (+10%)  
+• Forma: Lufy ➖❌✅✅❌ | ivke ❌❌➖✅❌  
+• Partidos: Lufy 1347 | ivke 231  
+• Liga: Champions League B 2x6  
+• Unibet: 1 4.40 · X 7.00 · 2 1.28 (sin margen 20%/12%/68%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.40 (+20%) · Paf España 4.40 (+20%)  
 
-## kobak.jk vs ramzes — 23/12 · 18:34
+## chevare vs lzrn — 23/12 · 19:14
 
-👀 candidata · 🎮⚽ FC 27 · A-League · **Gana ramzes** @ **1.50** (Unibet) · prob 70% vs casas 58% · ventaja +5%
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana lzrn** @ **3.15** (Unibet) · prob 37% vs casas 28% · ventaja +18%
 
-- ❌ Valor: ventaja +5% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 114.420 partidos)  
-Goles esperados: kobak.jk 2.32 · ramzes 3.94  
-Ganador: kobak.jk 16% · empate 14% · ramzes 70%  
-Total: más de 6.5 goles 44% · menos 56%  
-Hándicap ramzes: −1.5 51% · −2.5 35%  
+📊 **Escenarios** (Poisson por jugador, 114.455 partidos)  
+Goles esperados: chevare 3.51 · lzrn 3.29  
+Ganador: chevare 45% · empate 17% · lzrn 37%  
+Total: más de 6.5 goles 52% · menos 48%  
+Hándicap chevare: −1.5 31% · −2.5 19%  
 🔎 **Claves**  
-• Forma: kobak.jk ➖❌❌❌❌ | ramzes ✅❌✅✅✅  
-• Partidos: kobak.jk 515 | ramzes 1628  
-• Liga: A-League  
-• Unibet: 1 3.20 · X 5.80 · 2 1.50 (sin margen 27%/15%/58%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.50 (+5%) · Paf España 1.50 (+5%)  
+• Forma: chevare ✅✅✅❌✅ | lzrn ❌✅✅✅✅  
+• Partidos: chevare 1162 | lzrn 1281  
+• Liga: Super Lig  
+• Unibet: 1 1.80 · X 3.60 · 2 3.15 (sin margen 48%/24%/28%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.15 (+18%) · Paf España 3.15 (+18%)  
 
