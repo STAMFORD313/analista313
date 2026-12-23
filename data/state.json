@@ -2894,7 +2894,11 @@
    "version": "2ace771",
    "bajas": "Washington Huskies: sin bajas; Arizona State Sun Devils: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "41-23",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -2915,7 +2919,11 @@
    "version": "2ace771",
    "bajas": "Washington Huskies: sin bajas; Arizona State Sun Devils: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "41-23",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -2935,7 +2943,11 @@
    "version": "2ace771",
    "bajas": "Washington Huskies: sin bajas; Arizona State Sun Devils: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "41-23",
+   "close_p": 0.7631,
+   "logged": true
   },
   {
    "market": "over",
@@ -14586,31 +14598,6 @@
    "anunciada": true,
    "score": "6-3",
    "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "D",
-   "pick": "Empate",
-   "odds": 5.6,
-   "book": "Unibet",
-   "implied": 0.157,
-   "edge": 0.069,
-   "sin_stake": true,
-   "p": 0.191,
-   "key": "fc|2439147",
-   "match": "goldfer vs Nightxx",
-   "start": "2026-12-20T05:11:00+00:00",
-   "league": "🎮⚽ FC 27 · Club World Cup",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle goldfer vs Nightxx (Club World Cup): goles esperados 2.89-2.21, 1X2 56%/19%/25%. Sin cuotas de casa.",
-   "captured": "2026-12-20T05:03",
-   "version": "2e37663",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "3-4",
-   "result": false,
    "close_p": null,
    "logged": true
   },
