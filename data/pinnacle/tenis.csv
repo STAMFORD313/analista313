@@ -12013,22 +12013,22 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1642528337,2026-12-23 12:30:00+00:00,ITF Men Monastir 2 - R1,Tim Ritzer,Volodymyr Iakubenko,moneyline,,21.34,1.02,,,,2026-12-23 11:45:08.415321+00:00
 1642513763,2026-12-23 12:30:00+00:00,ITF Men Monastir 2 - R1,Ruslan Serazhetdinov,Samir Hamza Reguig,moneyline,,12.49,1.046,,,,2026-12-23 11:45:08.415321+00:00
 1642515942,2026-12-23 12:30:00+00:00,ITF Men Monastir 2 - R1,Petr Nesterov,Yannis Batsabaken,moneyline,,1.0541,11.22,,,,2026-12-23 11:45:08.415321+00:00
-1642536303,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Manas Dhamne,Ryotaro Taguchi,moneyline,,1.3484,3.08,,,,2026-12-23 15:17:16.175547+00:00
-1642536303,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Manas Dhamne,Ryotaro Taguchi,spread,-1.5,1.8065,1.9524,,,,2026-12-23 15:17:16.175547+00:00
-1642536303,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Manas Dhamne,Ryotaro Taguchi,total,2.5,,,,2.87,1.3937,2026-12-23 15:17:16.175547+00:00
-1642536304,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Riku Takahata,Oleg Prihodko,moneyline,,6.62,1.0984,,,,2026-12-23 15:17:16.175547+00:00
-1642532004,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Filip Peliwo,Mukund Sasikumar,moneyline,,1.7299,2.05,,,,2026-12-23 15:17:16.175547+00:00
-1642532004,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Filip Peliwo,Mukund Sasikumar,spread,-1.5,2.68,1.4425,,,,2026-12-23 15:17:16.175547+00:00
-1642532004,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Filip Peliwo,Mukund Sasikumar,total,2.5,,,,2.43,1.5319,2026-12-23 15:17:16.175547+00:00
-1642535617,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Yu Tanaka,Robert Strombachs,moneyline,,4.63,1.177,,,,2026-12-23 15:17:16.175547+00:00
-1642535617,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Yu Tanaka,Robert Strombachs,spread,1.5,2.46,1.5181,,,,2026-12-23 15:17:16.175547+00:00
-1642535617,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Yu Tanaka,Robert Strombachs,total,2.5,,,,3.29,1.3115,2026-12-23 15:17:16.175547+00:00
-1642536302,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Kriish Tyagi,Muhamad Rifqi Fitriadi,moneyline,,2.34,1.565,,,,2026-12-23 15:17:16.175547+00:00
-1642536302,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Kriish Tyagi,Muhamad Rifqi Fitriadi,spread,1.5,1.5682,2.34,,,,2026-12-23 15:17:16.175547+00:00
-1642536302,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Kriish Tyagi,Muhamad Rifqi Fitriadi,total,2.5,,,,2.53,1.4926,2026-12-23 15:17:16.175547+00:00
-1642535618,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Aaron Funk,Thijs Boogaard,moneyline,,4.42,1.1912,,,,2026-12-23 15:17:16.175547+00:00
-1642535618,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Aaron Funk,Thijs Boogaard,spread,1.5,2.33,1.5714,,,,2026-12-23 15:17:16.175547+00:00
-1642535618,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Aaron Funk,Thijs Boogaard,total,2.5,,,,3.11,1.3425,2026-12-23 15:17:16.175547+00:00
-1642532003,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Sam Ryan Ziegann,Ryuki Matsuda,moneyline,,3.38,1.2985,,,,2026-12-23 15:17:16.175547+00:00
-1642532003,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Sam Ryan Ziegann,Ryuki Matsuda,spread,1.5,1.9709,1.7937,,,,2026-12-23 15:17:16.175547+00:00
-1642532003,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Sam Ryan Ziegann,Ryuki Matsuda,total,2.5,,,,2.79,1.4149,2026-12-23 15:17:16.175547+00:00
+1642535617,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Yu Tanaka,Robert Strombachs,moneyline,,4.63,1.177,,,,2026-12-23 15:47:08.054317+00:00
+1642535617,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Yu Tanaka,Robert Strombachs,spread,1.5,2.46,1.5181,,,,2026-12-23 15:47:08.054317+00:00
+1642535617,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Yu Tanaka,Robert Strombachs,total,2.5,,,,3.29,1.3115,2026-12-23 15:47:08.054317+00:00
+1642536304,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Riku Takahata,Oleg Prihodko,moneyline,,6.62,1.0984,,,,2026-12-23 15:47:08.054317+00:00
+1642536302,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Kriish Tyagi,Muhamad Rifqi Fitriadi,moneyline,,2.34,1.565,,,,2026-12-23 15:47:08.054317+00:00
+1642536302,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Kriish Tyagi,Muhamad Rifqi Fitriadi,spread,1.5,1.5682,2.34,,,,2026-12-23 15:47:08.054317+00:00
+1642536302,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Kriish Tyagi,Muhamad Rifqi Fitriadi,total,2.5,,,,2.53,1.4926,2026-12-23 15:47:08.054317+00:00
+1642532004,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Filip Peliwo,Mukund Sasikumar,moneyline,,1.7299,2.05,,,,2026-12-23 15:47:08.054317+00:00
+1642532004,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Filip Peliwo,Mukund Sasikumar,spread,-1.5,2.68,1.4425,,,,2026-12-23 15:47:08.054317+00:00
+1642532004,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Filip Peliwo,Mukund Sasikumar,total,2.5,,,,2.43,1.5319,2026-12-23 15:47:08.054317+00:00
+1642535618,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Aaron Funk,Thijs Boogaard,moneyline,,4.42,1.1912,,,,2026-12-23 15:47:08.054317+00:00
+1642535618,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Aaron Funk,Thijs Boogaard,spread,1.5,2.33,1.5714,,,,2026-12-23 15:47:08.054317+00:00
+1642535618,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Aaron Funk,Thijs Boogaard,total,2.5,,,,3.11,1.3425,2026-12-23 15:47:08.054317+00:00
+1642536303,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Manas Dhamne,Ryotaro Taguchi,moneyline,,1.3484,3.08,,,,2026-12-23 15:47:08.054317+00:00
+1642536303,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Manas Dhamne,Ryotaro Taguchi,spread,-1.5,1.8065,1.9524,,,,2026-12-23 15:47:08.054317+00:00
+1642536303,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Manas Dhamne,Ryotaro Taguchi,total,2.5,,,,2.87,1.3937,2026-12-23 15:47:08.054317+00:00
+1642532003,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Sam Ryan Ziegann,Ryuki Matsuda,moneyline,,3.38,1.2985,,,,2026-12-23 15:47:08.054317+00:00
+1642532003,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Sam Ryan Ziegann,Ryuki Matsuda,spread,1.5,1.9709,1.7937,,,,2026-12-23 15:47:08.054317+00:00
+1642532003,2026-12-24 03:00:00+00:00,ITF Men Bali - R16,Sam Ryan Ziegann,Ryuki Matsuda,total,2.5,,,,2.79,1.4149,2026-12-23 15:47:08.054317+00:00
