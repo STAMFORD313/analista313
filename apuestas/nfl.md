@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 23/12/2026 19:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Jacksonville State Gamecocks vs Louisiana Ragin' Cajuns — 23/12 · 20:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 50.5 puntos** @ **1.89** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **54.4** puntos · línea 50.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Jacksonville State Gamecocks ✅✅✅✅✅ | Louisiana Ragin' Cajuns ✅✅❌✅❌  
-• H2H: 1 desde 2023: 1-0  
-• Bajas: Jacksonville State Gamecocks: sin bajas; Louisiana Ragin' Cajuns: sin bajas  
-
-## Jacksonville State Gamecocks vs Louisiana Ragin' Cajuns — 23/12 · 20:00
-
-👀 candidata · 🏈 NCAA Football · **Jacksonville State Gamecocks +2.5** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Jacksonville State Gamecocks cubre +2.5 con prob. 49% (casas 49%)  
-🔎 **Claves**  
-• Forma: Jacksonville State Gamecocks ✅✅✅✅✅ | Louisiana Ragin' Cajuns ✅✅❌✅❌  
-• H2H: 1 desde 2023: 1-0  
-• Bajas: Jacksonville State Gamecocks: sin bajas; Louisiana Ragin' Cajuns: sin bajas  
-
-## Jacksonville State Gamecocks vs Louisiana Ragin' Cajuns — 23/12 · 20:00
-
-👀 candidata · 🏈 NCAA Football · **Gana Jacksonville State Gamecocks** @ **2.14** (DraftKings) · prob 45% vs casas 45% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Jacksonville State Gamecocks 68% · Gana Louisiana Ragin' Cajuns 32%  
-Casas: Jacksonville State Gamecocks 45% · Louisiana Ragin' Cajuns 55%  
-Hándicap UL -2.5 · Total puntos 50.5  
-🔎 **Claves**  
-• Forma: Jacksonville State Gamecocks ✅✅✅✅✅ | Louisiana Ragin' Cajuns ✅✅❌✅❌  
-• H2H: 1 desde 2023: 1-0  
-• Bajas: Jacksonville State Gamecocks: sin bajas; Louisiana Ragin' Cajuns: sin bajas  
-• Favorito de las casas: Louisiana Ragin' Cajuns @ 1.74  
+Actualizado 23/12/2026 20:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Air Force Falcons vs UTSA Roadrunners — 23/12 · 23:30
 
