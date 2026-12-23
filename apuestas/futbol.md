@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 23/12/2026 13:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 23/12/2026 13:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Olympiakos vs AEK — 23/12 · 19:00
 
