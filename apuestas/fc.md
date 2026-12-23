@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 23/12/2026 21:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 23/12/2026 21:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## kobak.jk vs CIDCUDI — 23/12 · 21:32
+## Krkula vs llulle — 23/12 · 21:58
 
-👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana CIDCUDI** @ **2.07** (Unibet) · prob 54% vs casas 42% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Krkula** @ **1.92** (Unibet) · prob 60% vs casas 45% · ventaja +15%
 
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 114.582 partidos)  
-Goles esperados: kobak.jk 2.76 · CIDCUDI 3.48  
-Ganador: kobak.jk 29% · empate 17% · CIDCUDI 54%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap CIDCUDI: −1.5 37% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 114.604 partidos)  
+Goles esperados: Krkula 3.39 · llulle 2.38  
+Ganador: Krkula 60% · empate 17% · llulle 23%  
+Total: más de 5.5 goles 52% · menos 48%  
+Hándicap Krkula: −1.5 41% · −2.5 26%  
 🔎 **Claves**  
-• Forma: kobak.jk ➖➖❌❌✅ | CIDCUDI ✅❌➖✅❌  
-• Partidos: kobak.jk 527 | CIDCUDI 666  
-• Liga: Copa America  
-• Unibet: 1 2.23 · X 4.70 · 2 2.07 (sin margen 39%/19%/42%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.07 (+11%) · Paf España 2.07 (+11%)  
-
-## chevare vs lzrn — 23/12 · 21:34
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana lzrn** @ **3.20** (Unibet) · prob 38% vs casas 27% · ventaja +20%
-
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 114.582 partidos)  
-Goles esperados: chevare 3.41 · lzrn 3.22  
-Ganador: chevare 45% · empate 18% · lzrn 38%  
-Total: más de 6.5 goles 49% · menos 51%  
-Hándicap chevare: −1.5 30% · −2.5 18%  
-🔎 **Claves**  
-• Forma: chevare ❌❌✅✅✅ | lzrn ❌❌❌❌✅  
-• Partidos: chevare 1170 | lzrn 1289  
+• Forma: Krkula ❌✅✅❌✅ | llulle ✅❌❌✅✅  
+• Partidos: Krkula 1241 | llulle 1366  
 • Liga: Premier League  
-• Unibet: 1 1.74 · X 3.90 · 2 3.20 (sin margen 50%/22%/27%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.20 (+20%) · Paf España 3.20 (+20%)  
+• Unibet: 1 1.92 · X 4.40 · 2 2.50 (sin margen 45%/20%/35%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.92 (+15%) · Paf España 1.92 (+15%)  
 
-## steeffant vs ivke — 23/12 · 21:38
+## steeffant vs Piljar — 23/12 · 22:14
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana ivke** @ **2.75** (Unibet) · prob 41% vs casas 32% · ventaja +13%
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Piljar** @ **2.43** (Unibet) · prob 50% vs casas 36% · ventaja +21%
 
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +21% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 114.582 partidos)  
-Goles esperados: steeffant 4.03 · ivke 3.92  
-Ganador: steeffant 43% · empate 16% · ivke 41%  
-Total: más de 7.5 goles 54% · menos 46%  
-Hándicap steeffant: −1.5 31% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 114.604 partidos)  
+Goles esperados: steeffant 4.20 · Piljar 4.71  
+Ganador: steeffant 35% · empate 15% · Piljar 50%  
+Total: más de 8.5 goles 53% · menos 47%  
+Hándicap Piljar: −1.5 37% · −2.5 25%  
 🔎 **Claves**  
-• Forma: steeffant ❌❌❌✅✅ | ivke ✅❌✅❌✅  
-• Partidos: steeffant 1380 | ivke 236  
+• Forma: steeffant ❌❌✅✅✅ | Piljar ✅➖❌✅✅  
+• Partidos: steeffant 1381 | Piljar 1033  
 • Liga: Champions League B 2x6  
-• Unibet: 1 1.78 · X 4.50 · 2 2.75 (sin margen 49%/19%/32%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.75 (+13%) · Paf España 2.75 (+13%)  
+• Unibet: 1 1.88 · X 5.00 · 2 2.43 (sin margen 47%/17%/36%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.43 (+21%) · Paf España 2.43 (+21%)  
+
+## aguuero vs Lufy — 23/12 · 22:14
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana aguuero** @ **1.79** (Unibet) · prob 62% vs casas 49% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 114.604 partidos)  
+Goles esperados: aguuero 5.66 · Lufy 4.36  
+Ganador: aguuero 62% · empate 13% · Lufy 25%  
+Total: más de 10.5 goles 42% · menos 58%  
+Hándicap aguuero: −1.5 47% · −2.5 35%  
+🔎 **Claves**  
+• Forma: aguuero ✅✅✅❌❌ | Lufy ❌➖❌❌❌  
+• Partidos: aguuero 504 | Lufy 1353  
+• Liga: Champions League B 2x6  
+• Unibet: 1 1.79 · X 5.10 · 2 2.60 (sin margen 49%/17%/34%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.79 (+12%) · Paf España 1.79 (+12%)  
 
