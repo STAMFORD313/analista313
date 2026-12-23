@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 23/12/2026 23:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Air Force Falcons vs UTSA Roadrunners — 23/12 · 23:30
-
-👀 candidata · 🏈 NCAA Football · **Más de 53.5 puntos** @ **1.93** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **51.3** puntos · línea 53.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Air Force Falcons ✅✅✅❌✅ | UTSA Roadrunners ✅✅✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Air Force Falcons: sin bajas; UTSA Roadrunners: sin bajas  
-
-## Air Force Falcons vs UTSA Roadrunners — 23/12 · 23:30
-
-👀 candidata · 🏈 NCAA Football · **Air Force Falcons -7.5** @ **1.89** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Air Force Falcons cubre -7.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Air Force Falcons ✅✅✅❌✅ | UTSA Roadrunners ✅✅✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Air Force Falcons: sin bajas; UTSA Roadrunners: sin bajas  
-
-## Air Force Falcons vs UTSA Roadrunners — 23/12 · 23:30
-
-👀 candidata · 🏈 NCAA Football · **Gana Air Force Falcons** @ **1.33** (DraftKings) · prob 72% vs casas 72% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Air Force Falcons 26% · Gana UTSA Roadrunners 74%  
-Casas: Air Force Falcons 72% · UTSA Roadrunners 28%  
-Hándicap AF -7.5 · Total puntos 53.5  
-🔎 **Claves**  
-• Forma: Air Force Falcons ✅✅✅❌✅ | UTSA Roadrunners ✅✅✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Air Force Falcons: sin bajas; UTSA Roadrunners: sin bajas  
-• Favorito de las casas: Air Force Falcons @ 1.33  
+Actualizado 23/12/2026 23:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Oregon State Beavers vs Stanford Cardinal — 24/12 · 01:30
 
