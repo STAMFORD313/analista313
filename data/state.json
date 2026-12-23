@@ -2819,7 +2819,11 @@
    "version": "2ace771",
    "bajas": "Georgia Southern Eagles: sin bajas; Toledo Rockets: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "21-13",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -2840,7 +2844,11 @@
    "version": "2ace771",
    "bajas": "Georgia Southern Eagles: sin bajas; Toledo Rockets: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "21-13",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -2860,7 +2868,11 @@
    "version": "2ace771",
    "bajas": "Georgia Southern Eagles: sin bajas; Toledo Rockets: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "21-13",
+   "close_p": 0.8069,
+   "logged": true
   },
   {
    "market": "over",
@@ -14447,30 +14459,6 @@
    "placed": false,
    "score": "2-2",
    "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "zaha",
-   "odds": 1.1,
-   "book": "cuota justa (sin casa)",
-   "implied": 0.91,
-   "edge": 0.0,
-   "p": 0.91,
-   "key": "fc|2439763",
-   "match": "Kosta vs zaha",
-   "start": "2026-12-20T01:50:00+00:00",
-   "league": "🎮⚽ FC 27 · LaLiga 2x6",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Kosta vs zaha (LaLiga 2x6): goles esperados 3.59-7.77, 1X2 4%/5%/91%. Sin cuotas de casa.",
-   "captured": "2026-12-20T00:29",
-   "version": "7ae6041",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "4-5",
-   "result": true,
    "close_p": null,
    "logged": true
   },
