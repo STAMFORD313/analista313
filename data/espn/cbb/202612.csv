@@ -1016,7 +1016,7 @@ id,date,event,home,away,hs,as,res
 401922036,2026-12-22T02:00Z,Providence (MT) Argonauts at Montana Grizzlies,Montana Grizzlies,Providence (MT) Argonauts,97,52,1.0
 401932059,2026-12-22T02:30Z,Kent State Golden Flashes at UTEP Miners,UTEP Miners,Kent State Golden Flashes,61,65,0.0
 401918985,2026-12-21T21:00Z,Virginia Lynchburg Dragons at East Carolina Pirates,East Carolina Pirates,Virginia Lynchburg Dragons,0,0,0.5
-401920127,2026-12-23T03:00Z,Cal Poly Mustangs at UNLV Rebels,UNLV Rebels,Cal Poly Mustangs,92,89,1.0
+401926775,2026-12-23T03:00Z,Western Michigan Broncos at USC Trojans,USC Trojans,Western Michigan Broncos,82,62,1.0
 401921813,2026-12-22T23:00Z,Louisiana Ragin' Cajuns at LSU Tigers,LSU Tigers,Louisiana Ragin' Cajuns,83,66,1.0
 401925759,2026-12-22T23:00Z,Oakland Golden Grizzlies at Michigan State Spartans,Michigan State Spartans,Oakland Golden Grizzlies,100,57,1.0
 401926139,2026-12-22T21:00Z,UC Riverside Highlanders at UCLA Bruins,UCLA Bruins,UC Riverside Highlanders,82,50,1.0
@@ -1097,6 +1097,8 @@ id,date,event,home,away,hs,as,res
 401921762,2026-12-23T02:00Z,Southern Utah Thunderbirds at Utah Utes,Utah Utes,Southern Utah Thunderbirds,68,58,1.0
 401921745,2026-12-23T02:00Z,La Salle Explorers at BYU Cougars,BYU Cougars,La Salle Explorers,78,49,1.0
 401917585,2026-12-23T02:00Z,Harvard Crimson at Saint Mary's Gaels,Saint Mary's Gaels,Harvard Crimson,87,72,1.0
+401920725,2026-12-23T03:00Z,Washington State Cougars at Eastern Washington Eagles,Eastern Washington Eagles,Washington State Cougars,59,65,0.0
 401920303,2026-12-23T03:00Z,North Dakota State Bison at Cal State Northridge Matadors,Cal State Northridge Matadors,North Dakota State Bison,90,74,1.0
+401920127,2026-12-23T03:00Z,Cal Poly Mustangs at UNLV Rebels,UNLV Rebels,Cal Poly Mustangs,92,89,1.0
 401917586,2026-12-23T03:00Z,Pacific Tigers at Sacramento State Hornets,Sacramento State Hornets,Pacific Tigers,75,83,0.0
 401911529,2026-12-23T03:00Z,UC Davis Aggies at Seattle U Redhawks,Seattle U Redhawks,UC Davis Aggies,85,71,1.0
