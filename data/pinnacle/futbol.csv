@@ -43502,329 +43502,345 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1642277615,2026-12-23 08:30:00+00:00,Indonesia - Super League,Madura United,Persita Tangerang,total,2.5,,,,1.8547,1.9804,2026-12-23 08:12:41.738042+00:00
 1642531976,2026-12-23 09:30:00+00:00,Myanmar - Cup,University FC,Manaw FC,spread,-2.5,1.7874,1.8403,,,,2026-12-23 08:42:56.043617+00:00
 1642531976,2026-12-23 09:30:00+00:00,Myanmar - Cup,University FC,Manaw FC,total,4.75,,,,1.7874,1.8403,2026-12-23 08:42:56.043617+00:00
-1642504570,2026-12-23 16:00:00+00:00,Saudi Arabia - Super Cup,Al-Ahli,Al-Nassr,moneyline,,2.84,2.33,3.8,,,2026-12-23 09:13:35.715612+00:00
-1642504570,2026-12-23 16:00:00+00:00,Saudi Arabia - Super Cup,Al-Ahli,Al-Nassr,spread,0.25,1.8197,2.04,,,,2026-12-23 09:13:35.715612+00:00
-1642504570,2026-12-23 16:00:00+00:00,Saudi Arabia - Super Cup,Al-Ahli,Al-Nassr,total,3.0,,,,1.8403,2.0,2026-12-23 09:13:35.715612+00:00
-1642282863,2026-12-23 11:00:00+00:00,Cambodia - Cup,Boeung Ket,Lion King FC,spread,-4.0,1.7194,1.8475,,,,2026-12-23 09:13:35.715612+00:00
-1642282863,2026-12-23 11:00:00+00:00,Cambodia - Cup,Boeung Ket,Lion King FC,total,5.5,,,,1.7937,1.7692,2026-12-23 09:13:35.715612+00:00
-1642313443,2026-12-23 19:45:00+00:00,Scotland - League Two,Elgin City,Forfar Athletic,moneyline,,1.5319,5.02,4.3,,,2026-12-23 09:13:35.715612+00:00
-1642313443,2026-12-23 19:45:00+00:00,Scotland - League Two,Elgin City,Forfar Athletic,spread,-1.0,1.8621,1.9259,,,,2026-12-23 09:13:35.715612+00:00
-1642313443,2026-12-23 19:45:00+00:00,Scotland - League Two,Elgin City,Forfar Athletic,total,2.75,,,,1.7812,2.02,2026-12-23 09:13:35.715612+00:00
-1642306928,2026-12-23 18:00:00+00:00,Morocco - Botola Pro,Maghreb Fes,Moghreb Tetouan,moneyline,,1.3367,9.24,4.41,,,2026-12-23 09:13:35.715612+00:00
-1642306928,2026-12-23 18:00:00+00:00,Morocco - Botola Pro,Maghreb Fes,Moghreb Tetouan,spread,-1.25,1.8065,1.9901,,,,2026-12-23 09:13:35.715612+00:00
-1642306928,2026-12-23 18:00:00+00:00,Morocco - Botola Pro,Maghreb Fes,Moghreb Tetouan,total,2.25,,,,1.8696,1.9174,2026-12-23 09:13:35.715612+00:00
-1642324212,2026-12-24 15:35:00+00:00,UAE - Pro League,Sharjah FC,Al Ain,moneyline,,3.87,1.813,3.92,,,2026-12-23 09:13:35.715612+00:00
-1642324212,2026-12-24 15:35:00+00:00,UAE - Pro League,Sharjah FC,Al Ain,spread,0.5,2.0,1.8197,,,,2026-12-23 09:13:35.715612+00:00
-1642324212,2026-12-24 15:35:00+00:00,UAE - Pro League,Sharjah FC,Al Ain,total,2.75,,,,1.8065,2.01,2026-12-23 09:13:35.715612+00:00
-1642282949,2026-12-23 13:00:00+00:00,Tunisia - League 1,AS Marsa,Club Africain,moneyline,,3.77,2.43,2.54,,,2026-12-23 09:13:35.715612+00:00
-1642282949,2026-12-23 13:00:00+00:00,Tunisia - League 1,AS Marsa,Club Africain,spread,0.25,1.813,1.9804,,,,2026-12-23 09:13:35.715612+00:00
-1642282949,2026-12-23 13:00:00+00:00,Tunisia - League 1,AS Marsa,Club Africain,total,1.5,,,,1.7692,2.04,2026-12-23 09:13:35.715612+00:00
-1642354385,2026-12-24 18:00:00+00:00,Morocco - Botola Pro,Raja Casablanca,Wydad AC,moneyline,,2.87,2.57,2.88,,,2026-12-23 09:13:35.715612+00:00
-1642354385,2026-12-24 18:00:00+00:00,Morocco - Botola Pro,Raja Casablanca,Wydad AC,spread,0.0,2.01,1.7937,,,,2026-12-23 09:13:35.715612+00:00
-1642354385,2026-12-24 18:00:00+00:00,Morocco - Botola Pro,Raja Casablanca,Wydad AC,total,2.0,,,,1.8547,1.9346,2026-12-23 09:13:35.715612+00:00
-1642282986,2026-12-23 16:00:00+00:00,Turkey - Cup,Alanyaspor,1461 Trabzon,moneyline,,1.2404,10.28,6.08,,,2026-12-23 09:13:35.715612+00:00
-1642282986,2026-12-23 16:00:00+00:00,Turkey - Cup,Alanyaspor,1461 Trabzon,spread,-1.75,1.8696,1.9524,,,,2026-12-23 09:13:35.715612+00:00
-1642282986,2026-12-23 16:00:00+00:00,Turkey - Cup,Alanyaspor,1461 Trabzon,total,3.25,,,,1.9709,1.8547,2026-12-23 09:13:35.715612+00:00
-1642282962,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Cascada,Levels FC,moneyline,,3.74,1.9009,3.21,,,2026-12-23 09:13:35.715612+00:00
-1642282962,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Cascada,Levels FC,spread,0.5,1.8264,1.885,,,,2026-12-23 09:13:35.715612+00:00
-1642282962,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Cascada,Levels FC,total,2.25,,,,1.813,1.9009,2026-12-23 09:13:35.715612+00:00
-1642486188,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,ASF Bobo Dioulasso,AS Maya,moneyline,,2.05,3.38,3.12,,,2026-12-23 09:13:35.715612+00:00
-1642486188,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,ASF Bobo Dioulasso,AS Maya,spread,-0.25,1.7692,1.9804,,,,2026-12-23 09:13:35.715612+00:00
-1642486188,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,ASF Bobo Dioulasso,AS Maya,total,2.25,,,,1.9259,1.8197,2026-12-23 09:13:35.715612+00:00
-1641837534,2026-12-23 18:00:00+00:00,Greece - Super League,Olympiakos,AEK Athens,moneyline,,1.9009,4.21,3.65,,,2026-12-23 09:13:35.715612+00:00
-1641837534,2026-12-23 18:00:00+00:00,Greece - Super League,Olympiakos,AEK Athens,spread,-0.5,1.9009,1.9804,,,,2026-12-23 09:13:35.715612+00:00
-1641837534,2026-12-23 18:00:00+00:00,Greece - Super League,Olympiakos,AEK Athens,total,2.5,,,,1.9709,1.9009,2026-12-23 09:13:35.715612+00:00
-1642322573,2026-12-24 12:00:00+00:00,Thailand - League 1,Lamphun Warriors,Ratchaburi,moneyline,,3.67,1.8929,3.69,,,2026-12-23 09:13:35.715612+00:00
-1642322573,2026-12-24 12:00:00+00:00,Thailand - League 1,Lamphun Warriors,Ratchaburi,spread,0.5,1.9259,1.8929,,,,2026-12-23 09:13:35.715612+00:00
-1642322573,2026-12-24 12:00:00+00:00,Thailand - League 1,Lamphun Warriors,Ratchaburi,total,2.75,,,,1.8547,1.9434,2026-12-23 09:13:35.715612+00:00
-1642362326,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Porto El Sokhna,Al Nasr Arish SC,moneyline,,1.5917,5.17,3.52,,,2026-12-23 09:13:35.715612+00:00
-1642362326,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Porto El Sokhna,Al Nasr Arish SC,spread,-0.75,1.7519,1.9709,,,,2026-12-23 09:13:35.715612+00:00
-1642362326,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Porto El Sokhna,Al Nasr Arish SC,total,2.25,,,,1.8475,1.8621,2026-12-23 09:13:35.715612+00:00
-1642313516,2026-12-23 19:45:00+00:00,Scotland - League One,Alloa Athletic,East Fife,moneyline,,1.9524,3.63,3.37,,,2026-12-23 09:13:35.715612+00:00
-1642313516,2026-12-23 19:45:00+00:00,Scotland - League One,Alloa Athletic,East Fife,spread,-0.5,1.9524,1.8403,,,,2026-12-23 09:13:35.715612+00:00
-1642313516,2026-12-23 19:45:00+00:00,Scotland - League One,Alloa Athletic,East Fife,total,2.5,,,,1.9434,1.8475,2026-12-23 09:13:35.715612+00:00
-1642401395,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Nabrouh,Samanod,moneyline,,1.7299,4.34,3.37,,,2026-12-23 09:13:35.715612+00:00
-1642401395,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Nabrouh,Samanod,spread,-0.75,1.9259,1.7874,,,,2026-12-23 09:13:35.715612+00:00
-1642401395,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Nabrouh,Samanod,total,2.25,,,,1.813,1.9009,2026-12-23 09:13:35.715612+00:00
-1642313438,2026-12-23 19:30:00+00:00,Scotland - Championship,Arbroath,Inverness CT,moneyline,,4.14,1.885,3.65,,,2026-12-23 09:13:35.715612+00:00
-1642313438,2026-12-23 19:30:00+00:00,Scotland - Championship,Arbroath,Inverness CT,spread,0.5,1.9709,1.885,,,,2026-12-23 09:13:35.715612+00:00
-1642313438,2026-12-23 19:30:00+00:00,Scotland - Championship,Arbroath,Inverness CT,total,2.5,,,,1.813,2.03,2026-12-23 09:13:35.715612+00:00
-1642494614,2026-12-23 13:00:00+00:00,Rwanda - Premier League,Al-Hilal Omdurman,Gicumbi,spread,-1.75,1.8264,1.8696,,,,2026-12-23 09:13:35.715612+00:00
-1642494614,2026-12-23 13:00:00+00:00,Rwanda - Premier League,Al-Hilal Omdurman,Gicumbi,total,2.75,,,,1.8547,1.8403,2026-12-23 09:13:35.715612+00:00
-1642515883,2026-12-23 11:00:00+00:00,Iraq - Premier Division,Al Ramadi,Kadhimiya,spread,-0.25,1.8547,1.8547,,,,2026-12-23 09:13:35.715612+00:00
-1642515883,2026-12-23 11:00:00+00:00,Iraq - Premier Division,Al Ramadi,Kadhimiya,total,2.0,,,,1.885,1.8264,2026-12-23 09:13:35.715612+00:00
-1641886315,2026-12-23 15:00:00+00:00,Greece - Cup,Kifisia,Kalamata,moneyline,,2.11,3.42,3.44,,,2026-12-23 09:13:35.715612+00:00
-1641886315,2026-12-23 15:00:00+00:00,Greece - Cup,Kifisia,Kalamata,spread,-0.25,1.8333,2.03,,,,2026-12-23 09:13:35.715612+00:00
-1641886315,2026-12-23 15:00:00+00:00,Greece - Cup,Kifisia,Kalamata,total,2.5,,,,1.9091,1.9434,2026-12-23 09:13:35.715612+00:00
-1642282966,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Al Qanater Al Khayreyah,Ittihad El-Shorta,moneyline,,2.23,3.1,3.0,,,2026-12-23 09:13:35.715612+00:00
-1642282966,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Al Qanater Al Khayreyah,Ittihad El-Shorta,spread,-0.25,1.9009,1.813,,,,2026-12-23 09:13:35.715612+00:00
-1642282966,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Al Qanater Al Khayreyah,Ittihad El-Shorta,total,2.25,,,,1.9009,1.8065,2026-12-23 09:13:35.715612+00:00
-1642282833,2026-12-23 12:00:00+00:00,Indonesia - Super League,Persib Bandung,Bhayangkara,moneyline,,1.5025,6.16,4.48,,,2026-12-23 09:13:35.715612+00:00
-1642282833,2026-12-23 12:00:00+00:00,Indonesia - Super League,Persib Bandung,Bhayangkara,spread,-1.0,1.8264,2.04,,,,2026-12-23 09:13:35.715612+00:00
-1642282833,2026-12-23 12:00:00+00:00,Indonesia - Super League,Persib Bandung,Bhayangkara,total,3.0,,,,2.03,1.8197,2026-12-23 09:13:35.715612+00:00
-1642313444,2026-12-23 19:45:00+00:00,Scotland - League Two,Stranraer,Annan Athletic,moneyline,,1.4505,5.85,4.45,,,2026-12-23 09:13:35.715612+00:00
-1642313444,2026-12-23 19:45:00+00:00,Scotland - League Two,Stranraer,Annan Athletic,spread,-1.25,1.9901,1.8065,,,,2026-12-23 09:13:35.715612+00:00
-1642313444,2026-12-23 19:45:00+00:00,Scotland - League Two,Stranraer,Annan Athletic,total,2.75,,,,1.8197,1.9709,2026-12-23 09:13:35.715612+00:00
-1642326978,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,Ismaily,Team FC Cairo,moneyline,,2.25,3.59,2.77,,,2026-12-23 09:13:35.715612+00:00
-1642326978,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,Ismaily,Team FC Cairo,spread,-0.25,1.8929,1.8929,,,,2026-12-23 09:13:35.715612+00:00
-1642326978,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,Ismaily,Team FC Cairo,total,1.75,,,,1.9434,1.8403,2026-12-23 09:13:35.715612+00:00
-1642318289,2026-12-24 08:30:00+00:00,Indonesia - Super League,Borneo Samarinda,Arema FC,moneyline,,1.5102,6.16,4.31,,,2026-12-23 09:13:35.715612+00:00
-1642318289,2026-12-24 08:30:00+00:00,Indonesia - Super League,Borneo Samarinda,Arema FC,spread,-1.0,1.8264,2.02,,,,2026-12-23 09:13:35.715612+00:00
-1642318289,2026-12-24 08:30:00+00:00,Indonesia - Super League,Borneo Samarinda,Arema FC,total,2.75,,,,1.8547,1.9709,2026-12-23 09:13:35.715612+00:00
-1642271804,2026-12-23 18:00:00+00:00,Egypt - Premier League,Smouha,Pyramids FC,moneyline,,7.3,1.5618,3.68,,,2026-12-23 09:13:35.715612+00:00
-1642271804,2026-12-23 18:00:00+00:00,Egypt - Premier League,Smouha,Pyramids FC,spread,1.0,1.8264,2.04,,,,2026-12-23 09:13:35.715612+00:00
-1642271804,2026-12-23 18:00:00+00:00,Egypt - Premier League,Smouha,Pyramids FC,total,2.0,,,,1.7874,2.07,2026-12-23 09:13:35.715612+00:00
-1642352296,2026-12-23 13:30:00+00:00,Italy - Eccellenza,Ferentino,ASD Polisportiva Gaeta 1931,spread,-0.5,2.01,1.7519,,,,2026-12-23 09:13:35.715612+00:00
-1642352296,2026-12-23 13:30:00+00:00,Italy - Eccellenza,Ferentino,ASD Polisportiva Gaeta 1931,total,2.25,,,,1.7634,1.9901,2026-12-23 09:13:35.715612+00:00
-1642313453,2026-12-24 15:00:00+00:00,Egypt - Premier League,Al Ittihad Al Sakandary,ZED,moneyline,,3.52,2.56,2.61,,,2026-12-23 09:13:35.715612+00:00
-1642313453,2026-12-24 15:00:00+00:00,Egypt - Premier League,Al Ittihad Al Sakandary,ZED,spread,0.25,1.7519,2.1,,,,2026-12-23 09:13:35.715612+00:00
-1642313453,2026-12-24 15:00:00+00:00,Egypt - Premier League,Al Ittihad Al Sakandary,ZED,total,2.0,,,,1.9615,1.8475,2026-12-23 09:13:35.715612+00:00
-1642324276,2026-12-23 10:15:00+00:00,Italy - Eccellenza,Ottavia,SSD Campus Eur 1960,spread,0.0,1.8264,1.9174,,,,2026-12-23 09:13:35.715612+00:00
-1642324276,2026-12-23 10:15:00+00:00,Italy - Eccellenza,Ottavia,SSD Campus Eur 1960,total,2.5,,,,1.9709,1.7752,2026-12-23 09:13:35.715612+00:00
-1642449842,2026-12-23 14:30:00+00:00,Cameroon - Elite One,Union Abong-Mbang,Gazelle FA de Garoua,spread,0.75,1.9901,1.7634,,,,2026-12-23 09:13:35.715612+00:00
-1642449842,2026-12-23 14:30:00+00:00,Cameroon - Elite One,Union Abong-Mbang,Gazelle FA de Garoua,total,3.0,,,,1.9174,1.8264,2026-12-23 09:13:35.715612+00:00
-1642282846,2026-12-23 13:00:00+00:00,Turkey - Cup,Erzurumspor,Antalyaspor,moneyline,,1.2481,9.09,6.65,,,2026-12-23 09:13:35.715612+00:00
-1642282846,2026-12-23 13:00:00+00:00,Turkey - Cup,Erzurumspor,Antalyaspor,spread,-1.75,1.813,2.04,,,,2026-12-23 09:13:35.715612+00:00
-1642282846,2026-12-23 13:00:00+00:00,Turkey - Cup,Erzurumspor,Antalyaspor,total,3.75,,,,1.9174,1.9174,2026-12-23 09:13:35.715612+00:00
-1642282950,2026-12-23 13:00:00+00:00,Zambia - Super League,Nkana,Konkola Blades,moneyline,,1.9174,4.42,2.8,,,2026-12-23 09:13:35.715612+00:00
-1642282950,2026-12-23 13:00:00+00:00,Zambia - Super League,Nkana,Konkola Blades,spread,-0.5,1.9009,1.813,,,,2026-12-23 09:13:35.715612+00:00
-1642282950,2026-12-23 13:00:00+00:00,Zambia - Super League,Nkana,Konkola Blades,total,1.75,,,,1.7752,1.9434,2026-12-23 09:13:35.715612+00:00
-1642282964,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Ra Sporting Club,Diamond,moneyline,,2.12,3.37,2.97,,,2026-12-23 09:13:35.715612+00:00
-1642282964,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Ra Sporting Club,Diamond,spread,-0.25,1.8065,1.9091,,,,2026-12-23 09:13:35.715612+00:00
-1642282964,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Ra Sporting Club,Diamond,total,2.0,,,,1.7246,2.0,2026-12-23 09:13:35.715612+00:00
-1642333452,2026-12-24 13:00:00+00:00,Tunisia - League 1,Olympique de Beja,CS Sfaxien,moneyline,,3.99,2.0,2.99,,,2026-12-23 09:13:35.715612+00:00
-1642333452,2026-12-24 13:00:00+00:00,Tunisia - League 1,Olympique de Beja,CS Sfaxien,spread,0.5,1.8,2.0,,,,2026-12-23 09:13:35.715612+00:00
-1642333452,2026-12-24 13:00:00+00:00,Tunisia - League 1,Olympique de Beja,CS Sfaxien,total,2.0,,,,1.9901,1.8065,2026-12-23 09:13:35.715612+00:00
-1642455924,2026-12-23 12:15:00+00:00,Lebanon - Premier League,Al Riyadi Abassiya,Al Ansar,moneyline,,8.09,1.2786,5.04,,,2026-12-23 09:13:35.715612+00:00
-1642455924,2026-12-23 12:15:00+00:00,Lebanon - Premier League,Al Riyadi Abassiya,Al Ansar,spread,1.5,1.8929,1.8197,,,,2026-12-23 09:13:35.715612+00:00
-1642455924,2026-12-23 12:15:00+00:00,Lebanon - Premier League,Al Riyadi Abassiya,Al Ansar,total,2.75,,,,1.7576,1.9615,2026-12-23 09:13:35.715612+00:00
-1642333439,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,Tanta,Kahraba Ismailia,moneyline,,4.34,2.02,2.78,,,2026-12-23 09:13:35.715612+00:00
-1642333439,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,Tanta,Kahraba Ismailia,spread,0.5,1.7812,2.02,,,,2026-12-23 09:13:35.715612+00:00
-1642333439,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,Tanta,Kahraba Ismailia,total,1.75,,,,1.8403,1.9524,2026-12-23 09:13:35.715612+00:00
-1642313525,2026-12-23 20:00:00+00:00,Morocco - Botola Pro,FAR Rabat,Amal Tiznit,moneyline,,1.2874,9.45,5.0,,,2026-12-23 09:13:35.715612+00:00
-1642313525,2026-12-23 20:00:00+00:00,Morocco - Botola Pro,FAR Rabat,Amal Tiznit,spread,-1.5,1.9259,1.8547,,,,2026-12-23 09:13:35.715612+00:00
-1642313525,2026-12-23 20:00:00+00:00,Morocco - Botola Pro,FAR Rabat,Amal Tiznit,total,2.5,,,,1.8475,1.9346,2026-12-23 09:13:35.715612+00:00
-1642280291,2026-12-23 12:20:00+00:00,Saudi Arabia - Division 1,Al-Najma,Al-Saqer,moneyline,,1.6061,5.3,3.85,,,2026-12-23 09:13:35.715612+00:00
-1642280291,2026-12-23 12:20:00+00:00,Saudi Arabia - Division 1,Al-Najma,Al-Saqer,spread,-0.75,1.7752,2.06,,,,2026-12-23 09:13:35.715612+00:00
-1642280291,2026-12-23 12:20:00+00:00,Saudi Arabia - Division 1,Al-Najma,Al-Saqer,total,2.5,,,,1.9901,1.8197,2026-12-23 09:13:35.715612+00:00
-1642318194,2026-12-23 19:45:00+00:00,Scotland - Championship,Ayr United,Greenock Morton,moneyline,,1.7299,4.99,3.7,,,2026-12-23 09:13:35.715612+00:00
-1642318194,2026-12-23 19:45:00+00:00,Scotland - Championship,Ayr United,Greenock Morton,spread,-0.75,1.9434,1.9091,,,,2026-12-23 09:13:35.715612+00:00
-1642318194,2026-12-23 19:45:00+00:00,Scotland - Championship,Ayr United,Greenock Morton,total,2.5,,,,1.885,1.9524,2026-12-23 09:13:35.715612+00:00
-1642277547,2026-12-23 12:00:00+00:00,Thailand - League 1,Uthai Thani,Buriram United,moneyline,,5.59,1.5181,4.27,,,2026-12-23 09:13:35.715612+00:00
-1642277547,2026-12-23 12:00:00+00:00,Thailand - League 1,Uthai Thani,Buriram United,spread,1.0,1.9709,1.8547,,,,2026-12-23 09:13:35.715612+00:00
-1642277547,2026-12-23 12:00:00+00:00,Thailand - League 1,Uthai Thani,Buriram United,total,3.0,,,,1.9615,1.8403,2026-12-23 09:13:35.715612+00:00
-1642282860,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Mustaqbal Sport,Alo Egypt,moneyline,,3.03,2.31,2.93,,,2026-12-23 09:13:35.715612+00:00
-1642282860,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Mustaqbal Sport,Alo Egypt,spread,0.25,1.7576,1.9615,,,,2026-12-23 09:13:35.715612+00:00
-1642282860,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Mustaqbal Sport,Alo Egypt,total,2.25,,,,2.0,1.7353,2026-12-23 09:13:35.715612+00:00
-1642282944,2026-12-23 12:15:00+00:00,Malaysia - Super League,Johor Darul Ta'zim,Selangor,moneyline,,1.1709,12.09,7.04,,,2026-12-23 09:13:35.715612+00:00
-1642282944,2026-12-23 12:15:00+00:00,Malaysia - Super League,Johor Darul Ta'zim,Selangor,spread,-2.0,1.8333,1.9091,,,,2026-12-23 09:13:35.715612+00:00
-1642282944,2026-12-23 12:15:00+00:00,Malaysia - Super League,Johor Darul Ta'zim,Selangor,total,3.5,,,,1.8264,1.9174,2026-12-23 09:13:35.715612+00:00
-1642494601,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,Real du Faso,Sporting Cascades,moneyline,,2.3,3.18,2.82,,,2026-12-23 09:13:35.715612+00:00
-1642494601,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,Real du Faso,Sporting Cascades,spread,-0.25,1.9524,1.7937,,,,2026-12-23 09:13:35.715612+00:00
-1642494601,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,Real du Faso,Sporting Cascades,total,2.0,,,,1.9174,1.8197,2026-12-23 09:13:35.715612+00:00
-1642313373,2026-12-23 16:30:00+00:00,Bahrain - 2nd Division,Busaiteen,Umm Al Hassam,moneyline,,3.31,2.01,3.49,,,2026-12-23 09:13:35.715612+00:00
-1642313373,2026-12-23 16:30:00+00:00,Bahrain - 2nd Division,Busaiteen,Umm Al Hassam,spread,0.5,1.7692,2.0,,,,2026-12-23 09:13:35.715612+00:00
-1642313373,2026-12-23 16:30:00+00:00,Bahrain - 2nd Division,Busaiteen,Umm Al Hassam,total,2.75,,,,1.8696,1.885,2026-12-23 09:13:35.715612+00:00
-1642313388,2026-12-23 12:30:00+00:00,Albania - Superliga,Partizani Tirana,AF Elbasani,spread,-0.5,1.9804,1.7407,,,,2026-12-23 09:13:35.715612+00:00
-1642313388,2026-12-23 12:30:00+00:00,Albania - Superliga,Partizani Tirana,AF Elbasani,total,2.25,,,,1.9346,1.7874,2026-12-23 09:13:35.715612+00:00
-1642354415,2026-12-25 12:50:00+00:00,UAE - Pro League,Al Jazira,Al Dhafra,moneyline,,1.1992,10.71,6.81,,,2026-12-23 09:13:35.715612+00:00
-1642354415,2026-12-25 12:50:00+00:00,UAE - Pro League,Al Jazira,Al Dhafra,spread,-1.75,1.813,1.9804,,,,2026-12-23 09:13:35.715612+00:00
-1642354415,2026-12-25 12:50:00+00:00,UAE - Pro League,Al Jazira,Al Dhafra,total,3.25,,,,1.9615,1.813,2026-12-23 09:13:35.715612+00:00
-1642494602,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,Majestic FC,ASFA Yennenga,moneyline,,3.15,2.4,2.7,,,2026-12-23 09:13:35.715612+00:00
-1642494602,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,Majestic FC,ASFA Yennenga,spread,0.25,1.7353,2.03,,,,2026-12-23 09:13:35.715612+00:00
-1642494602,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,Majestic FC,ASFA Yennenga,total,1.75,,,,1.7937,1.9524,2026-12-23 09:13:35.715612+00:00
-1642265649,2026-12-23 15:00:00+00:00,Egypt - Premier League,Al Masry,El Gounah,moneyline,,1.625,6.47,3.59,,,2026-12-23 09:13:35.715612+00:00
-1642265649,2026-12-23 15:00:00+00:00,Egypt - Premier League,Al Masry,El Gounah,spread,-0.75,1.8197,2.05,,,,2026-12-23 09:13:35.715612+00:00
-1642265649,2026-12-23 15:00:00+00:00,Egypt - Premier League,Al Masry,El Gounah,total,2.25,,,,2.06,1.7937,2026-12-23 09:13:35.715612+00:00
-1642530018,2026-12-23 18:30:00+00:00,Club Friendlies,Sergipe,Coruripe,moneyline,,1.625,4.92,3.48,,,2026-12-23 09:13:35.715612+00:00
-1642530018,2026-12-23 18:30:00+00:00,Club Friendlies,Sergipe,Coruripe,spread,-0.75,1.8,1.9174,,,,2026-12-23 09:13:35.715612+00:00
-1642530018,2026-12-23 18:30:00+00:00,Club Friendlies,Sergipe,Coruripe,total,2.25,,,,1.8333,1.8772,2026-12-23 09:13:35.715612+00:00
-1642324304,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,El-Entag El-Harby,FC Masar,moneyline,,3.96,2.02,2.96,,,2026-12-23 09:13:35.715612+00:00
-1642324304,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,El-Entag El-Harby,FC Masar,spread,0.5,1.7812,2.02,,,,2026-12-23 09:13:35.715612+00:00
-1642324304,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,El-Entag El-Harby,FC Masar,total,2.0,,,,1.9259,1.8621,2026-12-23 09:13:35.715612+00:00
-1642306862,2026-12-23 13:00:00+00:00,Ethiopia - Premier League,Sidama Bunna,Ethiopian Medhin,moneyline,,2.09,4.07,2.78,,,2026-12-23 09:13:35.715612+00:00
-1642306862,2026-12-23 13:00:00+00:00,Ethiopia - Premier League,Sidama Bunna,Ethiopian Medhin,spread,-0.25,1.7353,2.03,,,,2026-12-23 09:13:35.715612+00:00
-1642306862,2026-12-23 13:00:00+00:00,Ethiopia - Premier League,Sidama Bunna,Ethiopian Medhin,total,1.75,,,,1.8547,1.885,2026-12-23 09:13:35.715612+00:00
-1641901380,2026-12-23 17:00:00+00:00,Greece - Cup,PAOK,Larissa,moneyline,,1.1135,15.44,8.55,,,2026-12-23 09:13:35.715612+00:00
-1641901380,2026-12-23 17:00:00+00:00,Greece - Cup,PAOK,Larissa,spread,-2.25,1.9259,1.8475,,,,2026-12-23 09:13:35.715612+00:00
-1641901380,2026-12-23 17:00:00+00:00,Greece - Cup,PAOK,Larissa,total,3.25,,,,1.885,1.885,2026-12-23 09:13:35.715612+00:00
-1642275754,2026-12-23 11:00:00+00:00,Thailand - League 1,Rasisalai United,Prachuap,moneyline,,6.22,1.5025,4.34,,,2026-12-23 09:13:35.715612+00:00
-1642275754,2026-12-23 11:00:00+00:00,Thailand - League 1,Rasisalai United,Prachuap,spread,1.25,1.8197,2.04,,,,2026-12-23 09:13:35.715612+00:00
-1642275754,2026-12-23 11:00:00+00:00,Thailand - League 1,Rasisalai United,Prachuap,total,3.0,,,,1.885,1.9524,2026-12-23 09:13:35.715612+00:00
-1642327015,2026-12-24 17:30:00+00:00,Turkey - Cup,Besiktas,Eskisehirspor,moneyline,,1.0733,16.04,11.65,,,2026-12-23 09:13:35.715612+00:00
-1642327015,2026-12-24 17:30:00+00:00,Turkey - Cup,Besiktas,Eskisehirspor,spread,-2.75,1.8696,1.885,,,,2026-12-23 09:13:35.715612+00:00
-1642327015,2026-12-24 17:30:00+00:00,Turkey - Cup,Besiktas,Eskisehirspor,total,4.25,,,,1.9709,1.7937,2026-12-23 09:13:35.715612+00:00
-1642318203,2026-12-24 18:00:00+00:00,Egypt - Premier League,Petrojet,Modern Sport,moneyline,,2.89,2.76,2.85,,,2026-12-23 09:13:35.715612+00:00
-1642318203,2026-12-24 18:00:00+00:00,Egypt - Premier League,Petrojet,Modern Sport,spread,0.0,1.9524,1.8696,,,,2026-12-23 09:13:35.715612+00:00
-1642318203,2026-12-24 18:00:00+00:00,Egypt - Premier League,Petrojet,Modern Sport,total,2.0,,,,1.8197,1.9901,2026-12-23 09:13:35.715612+00:00
 1642505188,2026-12-23 09:30:00+00:00,India - Delhi Premier League,Indian Air Force,Garhwal Diamond,spread,0.0,1.9804,1.7692,,,,2026-12-23 09:13:35.715612+00:00
 1642505188,2026-12-23 09:30:00+00:00,India - Delhi Premier League,Indian Air Force,Garhwal Diamond,total,3.0,,,,1.8197,1.9174,2026-12-23 09:13:35.715612+00:00
 1642280250,2026-12-23 09:30:00+00:00,Japan - Cup,Machida Zelvia,Kashiwa Reysol,moneyline,,3.05,2.47,3.3,,,2026-12-23 09:13:35.715612+00:00
 1642280250,2026-12-23 09:30:00+00:00,Japan - Cup,Machida Zelvia,Kashiwa Reysol,spread,0.25,1.7937,2.12,,,,2026-12-23 09:13:35.715612+00:00
 1642280250,2026-12-23 09:30:00+00:00,Japan - Cup,Machida Zelvia,Kashiwa Reysol,total,2.25,,,,1.8547,2.03,2026-12-23 09:13:35.715612+00:00
-1642282945,2026-12-23 12:25:00+00:00,Saudi Arabia - Division 1,Al-Jabalain,Al-Adalah,moneyline,,1.5208,5.88,4.11,,,2026-12-23 09:13:35.715612+00:00
-1642282945,2026-12-23 12:25:00+00:00,Saudi Arabia - Division 1,Al-Jabalain,Al-Adalah,spread,-1.0,1.8696,1.9524,,,,2026-12-23 09:13:35.715612+00:00
-1642282945,2026-12-23 12:25:00+00:00,Saudi Arabia - Division 1,Al-Jabalain,Al-Adalah,total,2.75,,,,1.9346,1.8696,2026-12-23 09:13:35.715612+00:00
-1642271839,2026-12-23 12:50:00+00:00,UAE - Pro League,Al Ittihad Kalba,Bani Yas,moneyline,,2.26,3.07,3.6,,,2026-12-23 09:13:35.715612+00:00
-1642271839,2026-12-23 12:50:00+00:00,UAE - Pro League,Al Ittihad Kalba,Bani Yas,spread,-0.25,1.9709,1.885,,,,2026-12-23 09:13:35.715612+00:00
-1642271839,2026-12-23 12:50:00+00:00,UAE - Pro League,Al Ittihad Kalba,Bani Yas,total,2.5,,,,1.8475,1.9901,2026-12-23 09:13:35.715612+00:00
-1642280260,2026-12-23 10:00:00+00:00,Japan - Cup,Yokohama FC,Yokohama F. Marinos,moneyline,,3.0,2.37,3.56,,,2026-12-23 09:13:35.715612+00:00
-1642280260,2026-12-23 10:00:00+00:00,Japan - Cup,Yokohama FC,Yokohama F. Marinos,spread,0.25,1.8403,2.06,,,,2026-12-23 09:13:35.715612+00:00
-1642280260,2026-12-23 10:00:00+00:00,Japan - Cup,Yokohama FC,Yokohama F. Marinos,total,2.75,,,,1.9901,1.885,2026-12-23 09:13:35.715612+00:00
-1642282952,2026-12-23 13:00:00+00:00,Uganda - Premier League,Ntugasaze,UPDF,moneyline,,3.78,1.8929,3.19,,,2026-12-23 09:13:35.715612+00:00
-1642282952,2026-12-23 13:00:00+00:00,Uganda - Premier League,Ntugasaze,UPDF,spread,0.5,1.8475,1.8929,,,,2026-12-23 09:13:35.715612+00:00
-1642282952,2026-12-23 13:00:00+00:00,Uganda - Premier League,Ntugasaze,UPDF,total,2.25,,,,1.8065,1.9434,2026-12-23 09:13:35.715612+00:00
-1642318227,2026-12-24 00:00:00+00:00,Jamaica - Premier League,Waterhouse,Humble Lions,spread,-3.0,1.813,1.9804,,,,2026-12-23 09:13:35.715612+00:00
-1642318227,2026-12-24 00:00:00+00:00,Jamaica - Premier League,Waterhouse,Humble Lions,total,3.75,,,,1.8929,1.8929,2026-12-23 09:13:35.715612+00:00
-1642416652,2026-12-23 13:30:00+00:00,Italy - Eccellenza,Astrea,Maccarese,spread,0.25,1.7407,2.02,,,,2026-12-23 09:13:35.715612+00:00
-1642416652,2026-12-23 13:30:00+00:00,Italy - Eccellenza,Astrea,Maccarese,total,2.75,,,,1.9174,1.8264,2026-12-23 09:13:35.715612+00:00
-1642306877,2026-12-23 14:00:00+00:00,Turkey - Cup,Karagumruk,Caykur Rizespor,moneyline,,5.28,1.4739,5.29,,,2026-12-23 09:13:35.715612+00:00
-1642306877,2026-12-23 14:00:00+00:00,Turkey - Cup,Karagumruk,Caykur Rizespor,spread,1.25,1.8929,1.9615,,,,2026-12-23 09:13:35.715612+00:00
-1642306877,2026-12-23 14:00:00+00:00,Turkey - Cup,Karagumruk,Caykur Rizespor,total,3.25,,,,2.0,1.8547,2026-12-23 09:13:35.715612+00:00
 1642282904,2026-12-23 09:30:00+00:00,Japan - Cup,Sanfrecce Hiroshima,Gamba Osaka,moneyline,,1.5882,5.64,4.27,,,2026-12-23 09:13:35.715612+00:00
 1642282904,2026-12-23 09:30:00+00:00,Japan - Cup,Sanfrecce Hiroshima,Gamba Osaka,spread,-1.0,1.9709,1.9174,,,,2026-12-23 09:13:35.715612+00:00
 1642282904,2026-12-23 09:30:00+00:00,Japan - Cup,Sanfrecce Hiroshima,Gamba Osaka,total,3.0,,,,2.05,1.8333,2026-12-23 09:13:35.715612+00:00
-1642269527,2026-12-23 18:00:00+00:00,Egypt - Premier League,Zamalek,Talaea El Gaish,moneyline,,1.9259,5.09,3.02,,,2026-12-23 09:13:35.715612+00:00
-1642269527,2026-12-23 18:00:00+00:00,Egypt - Premier League,Zamalek,Talaea El Gaish,spread,-0.5,1.9259,1.9259,,,,2026-12-23 09:13:35.715612+00:00
-1642269527,2026-12-23 18:00:00+00:00,Egypt - Premier League,Zamalek,Talaea El Gaish,total,2.0,,,,1.8333,2.01,2026-12-23 09:13:35.715612+00:00
-1642354416,2026-12-25 15:35:00+00:00,UAE - Pro League,Shabab Al Ahli,Al Wahda,moneyline,,2.06,3.15,3.88,,,2026-12-23 09:13:35.715612+00:00
-1642354416,2026-12-25 15:35:00+00:00,UAE - Pro League,Shabab Al Ahli,Al Wahda,spread,-0.25,1.813,2.0,,,,2026-12-23 09:13:35.715612+00:00
-1642354416,2026-12-25 15:35:00+00:00,UAE - Pro League,Shabab Al Ahli,Al Wahda,total,2.75,,,,1.8621,1.9259,2026-12-23 09:13:35.715612+00:00
-1642280264,2026-12-23 10:00:00+00:00,Turkey - Cup,Bandirmaspor,Genclerbirligi,moneyline,,6.79,1.4464,4.59,,,2026-12-23 09:13:35.715612+00:00
-1642280264,2026-12-23 10:00:00+00:00,Turkey - Cup,Bandirmaspor,Genclerbirligi,spread,1.25,1.9009,1.9524,,,,2026-12-23 09:13:35.715612+00:00
-1642280264,2026-12-23 10:00:00+00:00,Turkey - Cup,Bandirmaspor,Genclerbirligi,total,2.75,,,,1.9524,1.9009,2026-12-23 09:13:35.715612+00:00
-1642324303,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,Haras El Hodood,Maleyet Kafr El Zayiat,moneyline,,2.16,4.11,2.64,,,2026-12-23 09:13:35.715612+00:00
-1642324303,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,Haras El Hodood,Maleyet Kafr El Zayiat,spread,-0.25,1.8,2.0,,,,2026-12-23 09:13:35.715612+00:00
-1642324303,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,Haras El Hodood,Maleyet Kafr El Zayiat,total,1.5,,,,1.7692,2.03,2026-12-23 09:13:35.715612+00:00
-1642306874,2026-12-23 11:00:00+00:00,Cambodia - Cup,Angkor Tiger,Siem Reap United,spread,-3.0,1.9091,1.7246,,,,2026-12-23 09:13:35.715612+00:00
-1642306874,2026-12-23 11:00:00+00:00,Cambodia - Cup,Angkor Tiger,Siem Reap United,total,4.5,,,,1.813,1.813,2026-12-23 09:13:35.715612+00:00
-1642322636,2026-12-24 10:00:00+00:00,Turkey - Cup,Gaziantep,Balikesirspor,moneyline,,1.1626,10.84,7.51,,,2026-12-23 09:13:35.715612+00:00
-1642322636,2026-12-24 10:00:00+00:00,Turkey - Cup,Gaziantep,Balikesirspor,spread,-2.0,1.813,1.9615,,,,2026-12-23 09:13:35.715612+00:00
-1642322636,2026-12-24 10:00:00+00:00,Turkey - Cup,Gaziantep,Balikesirspor,total,3.5,,,,1.9434,1.8264,2026-12-23 09:13:35.715612+00:00
-1642333465,2026-12-24 14:00:00+00:00,Turkey - Cup,Goztepe,Corum Belediyespor,moneyline,,1.8547,3.54,3.9,,,2026-12-23 09:13:35.715612+00:00
-1642333465,2026-12-24 14:00:00+00:00,Turkey - Cup,Goztepe,Corum Belediyespor,spread,-0.5,1.8547,1.9524,,,,2026-12-23 09:13:35.715612+00:00
-1642333465,2026-12-24 14:00:00+00:00,Turkey - Cup,Goztepe,Corum Belediyespor,total,2.75,,,,1.8,2.01,2026-12-23 09:13:35.715612+00:00
-1642282951,2026-12-23 13:00:00+00:00,Malaysia - Super League,Terengganu FA,Kuching City,moneyline,,2.91,2.14,3.65,,,2026-12-23 09:13:35.715612+00:00
-1642282951,2026-12-23 13:00:00+00:00,Malaysia - Super League,Terengganu FA,Kuching City,spread,0.25,1.8929,1.8929,,,,2026-12-23 09:13:35.715612+00:00
-1642282951,2026-12-23 13:00:00+00:00,Malaysia - Super League,Terengganu FA,Kuching City,total,2.75,,,,1.9524,1.8403,2026-12-23 09:13:35.715612+00:00
-1642280259,2026-12-23 10:00:00+00:00,Japan - Cup,Shimizu S-Pulse,Kashima Antlers,moneyline,,4.83,1.7299,3.93,,,2026-12-23 09:13:35.715612+00:00
-1642280259,2026-12-23 10:00:00+00:00,Japan - Cup,Shimizu S-Pulse,Kashima Antlers,spread,0.75,1.9524,1.9346,,,,2026-12-23 09:13:35.715612+00:00
-1642280259,2026-12-23 10:00:00+00:00,Japan - Cup,Shimizu S-Pulse,Kashima Antlers,total,2.5,,,,1.8772,1.9901,2026-12-23 09:13:35.715612+00:00
-1642282840,2026-12-23 13:00:00+00:00,Uganda - Premier League,Lugazi,Kataka FC,moneyline,,1.7937,4.12,3.27,,,2026-12-23 09:13:35.715612+00:00
-1642282840,2026-12-23 13:00:00+00:00,Uganda - Premier League,Lugazi,Kataka FC,spread,-0.5,1.7937,1.9524,,,,2026-12-23 09:13:35.715612+00:00
-1642282840,2026-12-23 13:00:00+00:00,Uganda - Premier League,Lugazi,Kataka FC,total,2.25,,,,1.8475,1.885,2026-12-23 09:13:35.715612+00:00
-1642282862,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Nogoom FC,Gomhoryet Shebin,moneyline,,2.02,3.46,3.1,,,2026-12-23 09:13:35.715612+00:00
-1642282862,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Nogoom FC,Gomhoryet Shebin,spread,-0.25,1.7353,1.9901,,,,2026-12-23 09:13:35.715612+00:00
-1642282862,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Nogoom FC,Gomhoryet Shebin,total,2.25,,,,1.8197,1.885,2026-12-23 09:13:35.715612+00:00
-1642282841,2026-12-23 13:00:00+00:00,Zambia - Super League,Red Arrows,Roan United,moneyline,,1.5102,6.34,3.5,,,2026-12-23 09:13:35.715612+00:00
-1642282841,2026-12-23 13:00:00+00:00,Zambia - Super League,Red Arrows,Roan United,spread,-1.0,1.8475,1.8621,,,,2026-12-23 09:13:35.715612+00:00
-1642282841,2026-12-23 13:00:00+00:00,Zambia - Super League,Red Arrows,Roan United,total,2.25,,,,1.9346,1.7812,2026-12-23 09:13:35.715612+00:00
-1642313392,2026-12-23 17:30:00+00:00,Turkey - Cup,Galatasaray,Mus Spor,moneyline,,1.0721,16.17,11.77,,,2026-12-23 09:13:35.715612+00:00
-1642313392,2026-12-23 17:30:00+00:00,Turkey - Cup,Galatasaray,Mus Spor,spread,-2.75,1.8197,1.9434,,,,2026-12-23 09:13:35.715612+00:00
-1642313392,2026-12-23 17:30:00+00:00,Turkey - Cup,Galatasaray,Mus Spor,total,4.25,,,,1.885,1.8696,2026-12-23 09:13:35.715612+00:00
-1642282975,2026-12-23 14:35:00+00:00,Saudi Arabia - Division 1,Hajer Club,Damac,moneyline,,3.75,2.08,3.08,,,2026-12-23 09:13:35.715612+00:00
-1642282975,2026-12-23 14:35:00+00:00,Saudi Arabia - Division 1,Hajer Club,Damac,spread,0.25,2.06,1.7812,,,,2026-12-23 09:13:35.715612+00:00
-1642282975,2026-12-23 14:35:00+00:00,Saudi Arabia - Division 1,Hajer Club,Damac,total,2.25,,,,1.8403,1.9615,2026-12-23 09:13:35.715612+00:00
-1642324214,2026-12-24 12:50:00+00:00,UAE - Pro League,Al-Nasr Dubai,Khor Fakkan Club,moneyline,,1.5348,5.08,4.55,,,2026-12-23 09:13:35.715612+00:00
-1642324214,2026-12-24 12:50:00+00:00,UAE - Pro League,Al-Nasr Dubai,Khor Fakkan Club,spread,-1.0,1.885,1.9346,,,,2026-12-23 09:13:35.715612+00:00
-1642324214,2026-12-24 12:50:00+00:00,UAE - Pro League,Al-Nasr Dubai,Khor Fakkan Club,total,3.25,,,,2.0,1.8065,2026-12-23 09:13:35.715612+00:00
-1642401408,2026-12-26 08:30:00+00:00,Indonesia - Super League,Java United,Dewa United,moneyline,,3.47,2.02,3.6,,,2026-12-23 09:13:35.715612+00:00
-1642401408,2026-12-26 08:30:00+00:00,Indonesia - Super League,Java United,Dewa United,spread,0.5,1.8,2.02,,,,2026-12-23 09:13:35.715612+00:00
-1642401408,2026-12-26 08:30:00+00:00,Indonesia - Super League,Java United,Dewa United,total,2.75,,,,1.8475,1.9346,2026-12-23 09:13:35.715612+00:00
-1642313360,2026-12-23 14:30:00+00:00,Cameroon - Elite One,Colombe,Canon Yaounde,spread,-1.0,1.9259,1.813,,,,2026-12-23 09:13:35.715612+00:00
-1642313360,2026-12-23 14:30:00+00:00,Cameroon - Elite One,Colombe,Canon Yaounde,total,2.25,,,,1.9009,1.8403,2026-12-23 09:13:35.715612+00:00
-1642313517,2026-12-23 19:45:00+00:00,Scotland - League One,Ross County,Montrose,moneyline,,1.1037,15.81,9.14,,,2026-12-23 09:13:35.715612+00:00
-1642313517,2026-12-23 19:45:00+00:00,Scotland - League One,Ross County,Montrose,spread,-2.5,1.9174,1.8547,,,,2026-12-23 09:13:35.715612+00:00
-1642313517,2026-12-23 19:45:00+00:00,Scotland - League One,Ross County,Montrose,total,3.75,,,,1.9524,1.8264,2026-12-23 09:13:35.715612+00:00
-1642495669,2026-12-23 13:30:00+00:00,Italy - Eccellenza,Boys Caivanese,Marianella,spread,-1.0,1.9804,1.7692,,,,2026-12-23 09:13:35.715612+00:00
-1642495669,2026-12-23 13:30:00+00:00,Italy - Eccellenza,Boys Caivanese,Marianella,total,2.75,,,,1.9524,1.7937,2026-12-23 09:13:35.715612+00:00
 1642345083,2026-12-23 09:30:00+00:00,Myanmar - Cup,VUE Nay Pyi Taw FC,Myawady,spread,1.0,1.813,1.9346,,,,2026-12-23 09:13:35.715612+00:00
 1642345083,2026-12-23 09:30:00+00:00,Myanmar - Cup,VUE Nay Pyi Taw FC,Myawady,total,3.75,,,,1.8772,1.8621,2026-12-23 09:13:35.715612+00:00
-1642324259,2026-12-23 13:30:00+00:00,Italy - Eccellenza,Salaria,Roma City,spread,0.25,2.0,1.7519,,,,2026-12-23 09:13:35.715612+00:00
-1642324259,2026-12-23 13:30:00+00:00,Italy - Eccellenza,Salaria,Roma City,total,2.5,,,,1.9804,1.7692,2026-12-23 09:13:35.715612+00:00
-1642326943,2026-12-23 13:30:00+00:00,Italy - Eccellenza,Santa Maria La Carita,ASD Real Grazzanise,spread,0.75,1.9524,1.7937,,,,2026-12-23 09:13:35.715612+00:00
-1642326943,2026-12-23 13:30:00+00:00,Italy - Eccellenza,Santa Maria La Carita,ASD Real Grazzanise,total,2.75,,,,1.9804,1.7752,2026-12-23 09:13:35.715612+00:00
-1642318199,2026-12-23 20:00:00+00:00,Jamaica - Premier League,Portmore United,Cavalier,moneyline,,1.7092,4.54,3.57,,,2026-12-23 09:13:35.715612+00:00
-1642318199,2026-12-23 20:00:00+00:00,Jamaica - Premier League,Portmore United,Cavalier,spread,-0.75,1.9091,1.8475,,,,2026-12-23 09:13:35.715612+00:00
-1642318199,2026-12-23 20:00:00+00:00,Jamaica - Premier League,Portmore United,Cavalier,total,2.5,,,,1.8403,1.9091,2026-12-23 09:13:35.715612+00:00
-1642277546,2026-12-23 11:30:00+00:00,Thailand - League 1,Sukhothai,BG Pathum United,moneyline,,3.06,2.12,3.66,,,2026-12-23 09:13:35.715612+00:00
-1642277546,2026-12-23 11:30:00+00:00,Thailand - League 1,Sukhothai,BG Pathum United,spread,0.25,1.9524,1.8696,,,,2026-12-23 09:13:35.715612+00:00
-1642277546,2026-12-23 11:30:00+00:00,Thailand - League 1,Sukhothai,BG Pathum United,total,2.5,,,,1.8403,1.9709,2026-12-23 09:13:35.715612+00:00
-1641886316,2026-12-23 13:00:00+00:00,Greece - Cup,Aris Thessaloniki,Niki Volou,moneyline,,1.1145,19.67,7.68,,,2026-12-23 09:13:35.715612+00:00
-1641886316,2026-12-23 13:00:00+00:00,Greece - Cup,Aris Thessaloniki,Niki Volou,spread,-2.0,1.8197,1.9615,,,,2026-12-23 09:13:35.715612+00:00
-1641886316,2026-12-23 13:00:00+00:00,Greece - Cup,Aris Thessaloniki,Niki Volou,total,2.75,,,,1.8475,1.9259,2026-12-23 09:13:35.715612+00:00
-1642345156,2026-12-23 18:30:00+00:00,Club Friendlies,Botafogo PB,Quinho,moneyline,,1.5291,5.05,3.93,,,2026-12-23 09:13:35.715612+00:00
-1642345156,2026-12-23 18:30:00+00:00,Club Friendlies,Botafogo PB,Quinho,spread,-1.0,1.8696,1.8403,,,,2026-12-23 09:13:35.715612+00:00
-1642345156,2026-12-23 18:30:00+00:00,Club Friendlies,Botafogo PB,Quinho,total,2.75,,,,1.8696,1.8403,2026-12-23 09:13:35.715612+00:00
-1642306900,2026-12-23 16:00:00+00:00,Morocco - Botola Pro,RS Berkane,Wydad Temara,moneyline,,1.4975,6.55,3.79,,,2026-12-23 09:13:35.715612+00:00
-1642306900,2026-12-23 16:00:00+00:00,Morocco - Botola Pro,RS Berkane,Wydad Temara,spread,-1.0,1.9009,1.885,,,,2026-12-23 09:13:35.715612+00:00
-1642306900,2026-12-23 16:00:00+00:00,Morocco - Botola Pro,RS Berkane,Wydad Temara,total,2.0,,,,1.7752,2.03,2026-12-23 09:13:35.715612+00:00
-1642282953,2026-12-23 13:00:00+00:00,Jordan - Pro League,Al Salt,Doqarah,moneyline,,1.9091,4.27,3.06,,,2026-12-23 09:13:35.715612+00:00
-1642282953,2026-12-23 13:00:00+00:00,Jordan - Pro League,Al Salt,Doqarah,spread,-0.5,1.8929,1.8621,,,,2026-12-23 09:13:35.715612+00:00
-1642282953,2026-12-23 13:00:00+00:00,Jordan - Pro League,Al Salt,Doqarah,total,2.25,,,,1.9346,1.8264,2026-12-23 09:13:35.715612+00:00
-1642282834,2026-12-23 12:00:00+00:00,Turkey - Cup,Sivasspor,Samsunspor,moneyline,,28.35,1.088,8.07,,,2026-12-23 09:13:35.715612+00:00
-1642282834,2026-12-23 12:00:00+00:00,Turkey - Cup,Sivasspor,Samsunspor,spread,2.75,1.8772,1.8772,,,,2026-12-23 09:13:35.715612+00:00
-1642282834,2026-12-23 12:00:00+00:00,Turkey - Cup,Sivasspor,Samsunspor,total,3.75,,,,1.9434,1.813,2026-12-23 09:13:35.715612+00:00
-1642313456,2026-12-23 16:00:00+00:00,Jordan - Pro League,Al Hussein,Shabab Al Ordon,moneyline,,1.2433,10.15,5.6,,,2026-12-23 09:13:35.715612+00:00
-1642313456,2026-12-23 16:00:00+00:00,Jordan - Pro League,Al Hussein,Shabab Al Ordon,spread,-1.75,1.9346,1.813,,,,2026-12-23 09:13:35.715612+00:00
-1642313456,2026-12-23 16:00:00+00:00,Jordan - Pro League,Al Hussein,Shabab Al Ordon,total,2.75,,,,1.7812,1.9709,2026-12-23 09:13:35.715612+00:00
-1642179520,2026-12-26 08:40:00+00:00,Australia - A League,Western Sydney Wanderers,Newcastle Jets,moneyline,,1.6579,4.37,4.54,,,2026-12-23 09:13:35.715612+00:00
-1642179520,2026-12-26 08:40:00+00:00,Australia - A League,Western Sydney Wanderers,Newcastle Jets,spread,-1.0,2.05,1.8197,,,,2026-12-23 09:13:35.715612+00:00
-1642179520,2026-12-26 08:40:00+00:00,Australia - A League,Western Sydney Wanderers,Newcastle Jets,total,3.5,,,,1.8264,2.01,2026-12-23 09:13:35.715612+00:00
-1642333489,2026-12-24 16:00:00+00:00,Turkey - Cup,Trabzonspor,Sebat Spor Kulubu,moneyline,,1.1972,9.2,6.95,,,2026-12-23 09:13:35.715612+00:00
-1642333489,2026-12-24 16:00:00+00:00,Turkey - Cup,Trabzonspor,Sebat Spor Kulubu,spread,-2.0,1.8333,1.9434,,,,2026-12-23 09:13:35.715612+00:00
-1642333489,2026-12-24 16:00:00+00:00,Turkey - Cup,Trabzonspor,Sebat Spor Kulubu,total,4.0,,,,1.9615,1.8197,2026-12-23 09:13:35.715612+00:00
-1642326977,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,La Viena,Baladiyyat Al Mehalla,moneyline,,3.0,2.75,2.58,,,2026-12-23 09:13:35.715612+00:00
-1642326977,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,La Viena,Baladiyyat Al Mehalla,spread,0.0,1.9804,1.813,,,,2026-12-23 09:13:35.715612+00:00
-1642326977,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,La Viena,Baladiyyat Al Mehalla,total,1.75,,,,1.9174,1.8696,2026-12-23 09:13:35.715612+00:00
-1642322575,2026-12-24 11:00:00+00:00,Thailand - League 1,Pattani FC,Chonburi,moneyline,,3.41,1.9709,3.71,,,2026-12-23 09:13:35.715612+00:00
-1642322575,2026-12-24 11:00:00+00:00,Thailand - League 1,Pattani FC,Chonburi,spread,0.5,1.8547,1.9709,,,,2026-12-23 09:13:35.715612+00:00
-1642322575,2026-12-24 11:00:00+00:00,Thailand - League 1,Pattani FC,Chonburi,total,2.75,,,,1.8621,1.9434,2026-12-23 09:13:35.715612+00:00
-1642530007,2026-12-24 02:00:00+00:00,Costa Rica - Primera Division,Alajuelense,Cartagines,moneyline,,2.25,3.78,2.94,,,2026-12-23 09:13:35.715612+00:00
-1642530007,2026-12-24 02:00:00+00:00,Costa Rica - Primera Division,Alajuelense,Cartagines,spread,-0.25,1.885,1.9524,,,,2026-12-23 09:13:35.715612+00:00
-1642530007,2026-12-24 02:00:00+00:00,Costa Rica - Primera Division,Alajuelense,Cartagines,total,2.5,,,,2.02,1.813,2026-12-23 09:13:35.715612+00:00
-1642345104,2026-12-24 18:00:00+00:00,Egypt - Premier League,Ceramica Cleopatra,Al Ahly,moneyline,,5.06,1.7143,3.51,,,2026-12-23 09:13:35.715612+00:00
-1642345104,2026-12-24 18:00:00+00:00,Egypt - Premier League,Ceramica Cleopatra,Al Ahly,spread,0.75,1.8696,1.9524,,,,2026-12-23 09:13:35.715612+00:00
-1642345104,2026-12-24 18:00:00+00:00,Egypt - Premier League,Ceramica Cleopatra,Al Ahly,total,2.5,,,,1.9901,1.813,2026-12-23 09:13:35.715612+00:00
-1642282947,2026-12-23 12:30:00+00:00,Albania - 1st Division,Korabi Peshkopi,Kukesi,spread,0.0,1.9434,1.7752,,,,2026-12-23 09:13:35.715612+00:00
-1642282947,2026-12-23 12:30:00+00:00,Albania - 1st Division,Korabi Peshkopi,Kukesi,total,2.75,,,,1.9434,1.7752,2026-12-23 09:13:35.715612+00:00
-1642333424,2026-12-24 12:00:00+00:00,Turkey - Cup,Keciorengucu,Kocaelispor,moneyline,,3.65,1.8333,3.85,,,2026-12-23 09:13:35.715612+00:00
-1642333424,2026-12-24 12:00:00+00:00,Turkey - Cup,Keciorengucu,Kocaelispor,spread,0.5,1.9709,1.8333,,,,2026-12-23 09:13:35.715612+00:00
-1642333424,2026-12-24 12:00:00+00:00,Turkey - Cup,Keciorengucu,Kocaelispor,total,3.0,,,,2.01,1.8,2026-12-23 09:13:35.715612+00:00
-1642244377,2026-12-23 20:15:00+00:00,Portugal - Liga 2,Tondela,Benfica II,moneyline,,1.9524,3.7,3.77,,,2026-12-23 09:13:35.715612+00:00
-1642244377,2026-12-23 20:15:00+00:00,Portugal - Liga 2,Tondela,Benfica II,spread,-0.5,1.9615,1.8929,,,,2026-12-23 09:13:35.715612+00:00
-1642244377,2026-12-23 20:15:00+00:00,Portugal - Liga 2,Tondela,Benfica II,total,2.5,,,,1.8333,2.01,2026-12-23 09:13:35.715612+00:00
-1642416639,2026-12-26 08:30:00+00:00,Indonesia - Super League,Bali United Pusam,Persebaya Surabaya,moneyline,,1.6452,4.82,3.98,,,2026-12-23 09:13:35.715612+00:00
-1642416639,2026-12-26 08:30:00+00:00,Indonesia - Super League,Bali United Pusam,Persebaya Surabaya,spread,-0.75,1.8264,1.9804,,,,2026-12-23 09:13:35.715612+00:00
-1642416639,2026-12-26 08:30:00+00:00,Indonesia - Super League,Bali United Pusam,Persebaya Surabaya,total,3.0,,,,1.9901,1.8,2026-12-23 09:13:35.715612+00:00
-1642306860,2026-12-23 13:00:00+00:00,Uganda - Premier League,Kigezi HomeBoyz,Blacks Power FC,moneyline,,2.6,2.63,2.95,,,2026-12-23 09:13:35.715612+00:00
-1642306860,2026-12-23 13:00:00+00:00,Uganda - Premier League,Kigezi HomeBoyz,Blacks Power FC,spread,0.0,1.8403,1.8696,,,,2026-12-23 09:13:35.715612+00:00
-1642306860,2026-12-23 13:00:00+00:00,Uganda - Premier League,Kigezi HomeBoyz,Blacks Power FC,total,2.25,,,,1.8772,1.8333,2026-12-23 09:13:35.715612+00:00
-1642275755,2026-12-23 15:35:00+00:00,UAE - Pro League,Ajman,Al Wasl,moneyline,,5.47,1.4739,5.28,,,2026-12-23 09:13:35.715612+00:00
-1642275755,2026-12-23 15:35:00+00:00,UAE - Pro League,Ajman,Al Wasl,spread,1.25,1.8772,1.9804,,,,2026-12-23 09:13:35.715612+00:00
-1642275755,2026-12-23 15:35:00+00:00,UAE - Pro League,Ajman,Al Wasl,total,3.5,,,,1.9434,1.8929,2026-12-23 09:13:35.715612+00:00
-1642282946,2026-12-23 12:30:00+00:00,Albania - Superliga,Laci,Skenderbeu Korce,spread,-0.25,1.8772,1.8333,,,,2026-12-23 09:13:35.715612+00:00
-1642282946,2026-12-23 12:30:00+00:00,Albania - Superliga,Laci,Skenderbeu Korce,total,2.0,,,,1.9434,1.7752,2026-12-23 09:13:35.715612+00:00
-1642240341,2026-12-23 18:00:00+00:00,Portugal - Liga 2,Portimonense,Lusitania Lourosa,moneyline,,2.45,3.25,3.04,,,2026-12-23 09:13:35.715612+00:00
-1642240341,2026-12-23 18:00:00+00:00,Portugal - Liga 2,Portimonense,Lusitania Lourosa,spread,-0.25,2.07,1.8,,,,2026-12-23 09:13:35.715612+00:00
-1642240341,2026-12-23 18:00:00+00:00,Portugal - Liga 2,Portimonense,Lusitania Lourosa,total,2.25,,,,1.9009,1.9346,2026-12-23 09:13:35.715612+00:00
-1642513703,2026-12-23 11:00:00+00:00,Iraq - Premier Division,Peshmerga Sulaymaniya,Al Hashd Al Shade,spread,-0.75,1.8929,1.8197,,,,2026-12-23 09:13:35.715612+00:00
-1642513703,2026-12-23 11:00:00+00:00,Iraq - Premier Division,Peshmerga Sulaymaniya,Al Hashd Al Shade,total,2.25,,,,2.01,1.7246,2026-12-23 09:13:35.715612+00:00
-1642271840,2026-12-23 12:50:00+00:00,UAE - Pro League,Hatta,Dubai United,moneyline,,3.33,2.09,3.75,,,2026-12-23 09:13:35.715612+00:00
-1642271840,2026-12-23 12:50:00+00:00,UAE - Pro League,Hatta,Dubai United,spread,0.25,2.04,1.8264,,,,2026-12-23 09:13:35.715612+00:00
-1642271840,2026-12-23 12:50:00+00:00,UAE - Pro League,Hatta,Dubai United,total,2.75,,,,1.885,1.9524,2026-12-23 09:13:35.715612+00:00
-1642306875,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,El-Obour SC,Gezira SC,moneyline,,1.6061,5.16,3.46,,,2026-12-23 09:13:35.715612+00:00
-1642306875,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,El-Obour SC,Gezira SC,spread,-0.75,1.7752,1.9434,,,,2026-12-23 09:13:35.715612+00:00
-1642306875,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,El-Obour SC,Gezira SC,total,2.25,,,,1.9091,1.8,2026-12-23 09:13:35.715612+00:00
-1642324267,2026-12-23 18:30:00+00:00,Spain - Regional Leagues,Sestao River,Indautxu,moneyline,,1.7576,3.92,3.55,,,2026-12-23 09:13:35.715612+00:00
-1642324267,2026-12-23 18:30:00+00:00,Spain - Regional Leagues,Sestao River,Indautxu,spread,-0.75,1.9804,1.7692,,,,2026-12-23 09:13:35.715612+00:00
-1642324267,2026-12-23 18:30:00+00:00,Spain - Regional Leagues,Sestao River,Indautxu,total,2.5,,,,1.7812,1.9615,2026-12-23 09:13:35.715612+00:00
-1642362325,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Rabat & Lights SC,Amer Village,moneyline,,2.64,2.77,2.74,,,2026-12-23 09:13:35.715612+00:00
-1642362325,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Rabat & Lights SC,Amer Village,spread,0.0,1.8065,1.9091,,,,2026-12-23 09:13:35.715612+00:00
-1642362325,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Rabat & Lights SC,Amer Village,total,2.0,,,,1.9434,1.7752,2026-12-23 09:13:35.715612+00:00
-1641969945,2026-12-23 15:00:00+00:00,Greece - Cup,OFI Crete,Asteras Tripolis,moneyline,,2.16,3.55,3.19,,,2026-12-23 09:13:35.715612+00:00
-1641969945,2026-12-23 15:00:00+00:00,Greece - Cup,OFI Crete,Asteras Tripolis,spread,-0.25,1.8547,2.0,,,,2026-12-23 09:13:35.715612+00:00
-1641969945,2026-12-23 15:00:00+00:00,Greece - Cup,OFI Crete,Asteras Tripolis,total,2.25,,,,2.07,1.8,2026-12-23 09:13:35.715612+00:00
-1642313364,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,USFA,Rahimo,moneyline,,3.29,2.33,2.69,,,2026-12-23 09:13:35.715612+00:00
-1642313364,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,USFA,Rahimo,spread,0.25,1.7874,1.9615,,,,2026-12-23 09:13:35.715612+00:00
-1642313364,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,USFA,Rahimo,total,1.75,,,,1.8475,1.8929,2026-12-23 09:13:35.715612+00:00
+1641886315,2026-12-23 15:00:00+00:00,Greece - Cup,Kifisia,Kalamata,moneyline,,2.11,3.42,3.44,,,2026-12-23 09:43:54.120564+00:00
+1641886315,2026-12-23 15:00:00+00:00,Greece - Cup,Kifisia,Kalamata,spread,-0.25,1.8333,2.03,,,,2026-12-23 09:43:54.120564+00:00
+1641886315,2026-12-23 15:00:00+00:00,Greece - Cup,Kifisia,Kalamata,total,2.5,,,,1.9091,1.9434,2026-12-23 09:43:54.120564+00:00
+1642282975,2026-12-23 14:35:00+00:00,Saudi Arabia - Division 1,Hajer Club,Damac,moneyline,,3.75,2.08,3.08,,,2026-12-23 09:43:54.120564+00:00
+1642282975,2026-12-23 14:35:00+00:00,Saudi Arabia - Division 1,Hajer Club,Damac,spread,0.25,2.06,1.7812,,,,2026-12-23 09:43:54.120564+00:00
+1642282975,2026-12-23 14:35:00+00:00,Saudi Arabia - Division 1,Hajer Club,Damac,total,2.25,,,,1.8403,1.9615,2026-12-23 09:43:54.120564+00:00
+1642327015,2026-12-24 17:30:00+00:00,Turkey - Cup,Besiktas,Eskisehirspor,moneyline,,1.0733,16.04,11.65,,,2026-12-23 09:43:54.120564+00:00
+1642327015,2026-12-24 17:30:00+00:00,Turkey - Cup,Besiktas,Eskisehirspor,spread,-2.75,1.8696,1.885,,,,2026-12-23 09:43:54.120564+00:00
+1642327015,2026-12-24 17:30:00+00:00,Turkey - Cup,Besiktas,Eskisehirspor,total,4.25,,,,1.9709,1.7937,2026-12-23 09:43:54.120564+00:00
+1642282986,2026-12-23 16:00:00+00:00,Turkey - Cup,Alanyaspor,1461 Trabzon,moneyline,,1.2404,10.28,6.08,,,2026-12-23 09:43:54.120564+00:00
+1642282986,2026-12-23 16:00:00+00:00,Turkey - Cup,Alanyaspor,1461 Trabzon,spread,-1.75,1.8696,1.9524,,,,2026-12-23 09:43:54.120564+00:00
+1642282986,2026-12-23 16:00:00+00:00,Turkey - Cup,Alanyaspor,1461 Trabzon,total,3.25,,,,1.9709,1.8547,2026-12-23 09:43:54.120564+00:00
+1642313438,2026-12-23 19:30:00+00:00,Scotland - Championship,Arbroath,Inverness CT,moneyline,,4.14,1.885,3.65,,,2026-12-23 09:43:54.120564+00:00
+1642313438,2026-12-23 19:30:00+00:00,Scotland - Championship,Arbroath,Inverness CT,spread,0.5,1.9709,1.885,,,,2026-12-23 09:43:54.120564+00:00
+1642313438,2026-12-23 19:30:00+00:00,Scotland - Championship,Arbroath,Inverness CT,total,2.5,,,,1.813,2.03,2026-12-23 09:43:54.120564+00:00
+1641837534,2026-12-23 18:00:00+00:00,Greece - Super League,Olympiakos,AEK Athens,moneyline,,1.9009,4.2,3.64,,,2026-12-23 09:43:54.120564+00:00
+1641837534,2026-12-23 18:00:00+00:00,Greece - Super League,Olympiakos,AEK Athens,spread,-0.5,1.9091,1.9804,,,,2026-12-23 09:43:54.120564+00:00
+1641837534,2026-12-23 18:00:00+00:00,Greece - Super League,Olympiakos,AEK Athens,total,2.5,,,,1.9804,1.8929,2026-12-23 09:43:54.120564+00:00
+1642277546,2026-12-23 11:30:00+00:00,Thailand - League 1,Sukhothai,BG Pathum United,moneyline,,3.38,1.9901,3.65,,,2026-12-23 09:43:54.120564+00:00
+1642277546,2026-12-23 11:30:00+00:00,Thailand - League 1,Sukhothai,BG Pathum United,spread,0.5,1.8333,1.9901,,,,2026-12-23 09:43:54.120564+00:00
+1642277546,2026-12-23 11:30:00+00:00,Thailand - League 1,Sukhothai,BG Pathum United,total,2.5,,,,1.8333,1.9709,2026-12-23 09:43:54.120564+00:00
+1642306928,2026-12-23 18:00:00+00:00,Morocco - Botola Pro,Maghreb Fes,Moghreb Tetouan,moneyline,,1.3367,9.24,4.41,,,2026-12-23 09:43:54.120564+00:00
+1642306928,2026-12-23 18:00:00+00:00,Morocco - Botola Pro,Maghreb Fes,Moghreb Tetouan,spread,-1.25,1.8065,1.9901,,,,2026-12-23 09:43:54.120564+00:00
+1642306928,2026-12-23 18:00:00+00:00,Morocco - Botola Pro,Maghreb Fes,Moghreb Tetouan,total,2.25,,,,1.8696,1.9174,2026-12-23 09:43:54.120564+00:00
+1642282860,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Mustaqbal Sport,Alo Egypt,moneyline,,3.03,2.31,2.93,,,2026-12-23 09:43:54.120564+00:00
+1642282860,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Mustaqbal Sport,Alo Egypt,spread,0.25,1.7576,1.9615,,,,2026-12-23 09:43:54.120564+00:00
+1642282860,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Mustaqbal Sport,Alo Egypt,total,2.25,,,,2.0,1.7353,2026-12-23 09:43:54.120564+00:00
+1642271804,2026-12-23 18:00:00+00:00,Egypt - Premier League,Smouha,Pyramids FC,moneyline,,7.37,1.5495,3.72,,,2026-12-23 09:43:54.120564+00:00
+1642271804,2026-12-23 18:00:00+00:00,Egypt - Premier League,Smouha,Pyramids FC,spread,1.0,1.8403,2.02,,,,2026-12-23 09:43:54.120564+00:00
+1642271804,2026-12-23 18:00:00+00:00,Egypt - Premier League,Smouha,Pyramids FC,total,2.0,,,,1.7812,2.08,2026-12-23 09:43:54.120564+00:00
+1642282953,2026-12-23 13:00:00+00:00,Jordan - Pro League,Al Salt,Doqarah,moneyline,,1.9091,4.27,3.06,,,2026-12-23 09:43:54.120564+00:00
+1642282953,2026-12-23 13:00:00+00:00,Jordan - Pro League,Al Salt,Doqarah,spread,-0.5,1.8929,1.8621,,,,2026-12-23 09:43:54.120564+00:00
+1642282953,2026-12-23 13:00:00+00:00,Jordan - Pro League,Al Salt,Doqarah,total,2.25,,,,1.9346,1.8264,2026-12-23 09:43:54.120564+00:00
+1642313373,2026-12-23 16:30:00+00:00,Bahrain - 2nd Division,Busaiteen,Umm Al Hassam,moneyline,,3.31,2.01,3.49,,,2026-12-23 09:43:54.120564+00:00
+1642313373,2026-12-23 16:30:00+00:00,Bahrain - 2nd Division,Busaiteen,Umm Al Hassam,spread,0.5,1.7692,2.0,,,,2026-12-23 09:43:54.120564+00:00
+1642313373,2026-12-23 16:30:00+00:00,Bahrain - 2nd Division,Busaiteen,Umm Al Hassam,total,2.75,,,,1.8696,1.885,2026-12-23 09:43:54.120564+00:00
+1642313450,2026-12-23 20:00:00+00:00,Scotland - Highland League,Strathspey Thistle,Banks O´Dee,moneyline,,2.54,2.21,3.85,,,2026-12-23 09:43:54.120564+00:00
+1642313450,2026-12-23 20:00:00+00:00,Scotland - Highland League,Strathspey Thistle,Banks O´Dee,spread,0.25,1.7692,1.9804,,,,2026-12-23 09:43:54.120564+00:00
+1642313450,2026-12-23 20:00:00+00:00,Scotland - Highland League,Strathspey Thistle,Banks O´Dee,total,3.25,,,,1.8264,1.9174,2026-12-23 09:43:54.120564+00:00
+1642282944,2026-12-23 12:15:00+00:00,Malaysia - Super League,Johor Darul Ta'zim,Selangor,moneyline,,1.1718,12.05,7.02,,,2026-12-23 09:43:54.120564+00:00
+1642282944,2026-12-23 12:15:00+00:00,Malaysia - Super League,Johor Darul Ta'zim,Selangor,spread,-2.0,1.8403,1.9009,,,,2026-12-23 09:43:54.120564+00:00
+1642282944,2026-12-23 12:15:00+00:00,Malaysia - Super League,Johor Darul Ta'zim,Selangor,total,3.5,,,,1.8403,1.9009,2026-12-23 09:43:54.120564+00:00
+1642306877,2026-12-23 14:00:00+00:00,Turkey - Cup,Karagumruk,Caykur Rizespor,moneyline,,5.34,1.4651,5.33,,,2026-12-23 09:43:54.120564+00:00
+1642306877,2026-12-23 14:00:00+00:00,Turkey - Cup,Karagumruk,Caykur Rizespor,spread,1.25,1.8929,1.9615,,,,2026-12-23 09:43:54.120564+00:00
+1642306877,2026-12-23 14:00:00+00:00,Turkey - Cup,Karagumruk,Caykur Rizespor,total,3.25,,,,2.05,1.8197,2026-12-23 09:43:54.120564+00:00
+1642354385,2026-12-24 18:00:00+00:00,Morocco - Botola Pro,Raja Casablanca,Wydad AC,moneyline,,2.87,2.57,2.88,,,2026-12-23 09:43:54.120564+00:00
+1642354385,2026-12-24 18:00:00+00:00,Morocco - Botola Pro,Raja Casablanca,Wydad AC,spread,0.0,2.01,1.7937,,,,2026-12-23 09:43:54.120564+00:00
+1642354385,2026-12-24 18:00:00+00:00,Morocco - Botola Pro,Raja Casablanca,Wydad AC,total,2.0,,,,1.8547,1.9346,2026-12-23 09:43:54.120564+00:00
+1642271840,2026-12-23 12:50:00+00:00,UAE - Pro League,Hatta,Dubai United,moneyline,,3.33,2.09,3.75,,,2026-12-23 09:43:54.120564+00:00
+1642271840,2026-12-23 12:50:00+00:00,UAE - Pro League,Hatta,Dubai United,spread,0.25,2.04,1.8264,,,,2026-12-23 09:43:54.120564+00:00
+1642271840,2026-12-23 12:50:00+00:00,UAE - Pro League,Hatta,Dubai United,total,2.75,,,,1.885,1.9524,2026-12-23 09:43:54.120564+00:00
+1642313443,2026-12-23 19:45:00+00:00,Scotland - League Two,Elgin City,Forfar Athletic,moneyline,,1.5236,5.08,4.32,,,2026-12-23 09:43:54.120564+00:00
+1642313443,2026-12-23 19:45:00+00:00,Scotland - League Two,Elgin City,Forfar Athletic,spread,-1.0,1.8547,1.9346,,,,2026-12-23 09:43:54.120564+00:00
+1642313443,2026-12-23 19:45:00+00:00,Scotland - League Two,Elgin City,Forfar Athletic,total,2.75,,,,1.7812,2.02,2026-12-23 09:43:54.120564+00:00
+1642333452,2026-12-24 13:00:00+00:00,Tunisia - League 1,Olympique de Beja,CS Sfaxien,moneyline,,3.99,2.0,2.99,,,2026-12-23 09:43:54.120564+00:00
+1642333452,2026-12-24 13:00:00+00:00,Tunisia - League 1,Olympique de Beja,CS Sfaxien,spread,0.5,1.8,2.0,,,,2026-12-23 09:43:54.120564+00:00
+1642333452,2026-12-24 13:00:00+00:00,Tunisia - League 1,Olympique de Beja,CS Sfaxien,total,2.0,,,,1.9901,1.8065,2026-12-23 09:43:54.120564+00:00
+1642313517,2026-12-23 19:45:00+00:00,Scotland - League One,Ross County,Montrose,moneyline,,1.1037,15.81,9.14,,,2026-12-23 09:43:54.120564+00:00
+1642313517,2026-12-23 19:45:00+00:00,Scotland - League One,Ross County,Montrose,spread,-2.5,1.9174,1.8547,,,,2026-12-23 09:43:54.120564+00:00
+1642313517,2026-12-23 19:45:00+00:00,Scotland - League One,Ross County,Montrose,total,3.75,,,,1.9524,1.8264,2026-12-23 09:43:54.120564+00:00
+1642322575,2026-12-24 11:00:00+00:00,Thailand - League 1,Pattani FC,Chonburi,moneyline,,3.41,1.9709,3.71,,,2026-12-23 09:43:54.120564+00:00
+1642322575,2026-12-24 11:00:00+00:00,Thailand - League 1,Pattani FC,Chonburi,spread,0.5,1.8547,1.9709,,,,2026-12-23 09:43:54.120564+00:00
+1642322575,2026-12-24 11:00:00+00:00,Thailand - League 1,Pattani FC,Chonburi,total,2.75,,,,1.8621,1.9434,2026-12-23 09:43:54.120564+00:00
+1641969945,2026-12-23 15:00:00+00:00,Greece - Cup,OFI Crete,Asteras Tripolis,moneyline,,2.16,3.55,3.2,,,2026-12-23 09:43:54.120564+00:00
+1641969945,2026-12-23 15:00:00+00:00,Greece - Cup,OFI Crete,Asteras Tripolis,spread,-0.25,1.8475,2.01,,,,2026-12-23 09:43:54.120564+00:00
+1641969945,2026-12-23 15:00:00+00:00,Greece - Cup,OFI Crete,Asteras Tripolis,total,2.25,,,,2.05,1.8197,2026-12-23 09:43:54.120564+00:00
+1642333489,2026-12-24 16:00:00+00:00,Turkey - Cup,Trabzonspor,Sebat Spor Kulubu,moneyline,,1.1972,9.2,6.95,,,2026-12-23 09:43:54.120564+00:00
+1642333489,2026-12-24 16:00:00+00:00,Turkey - Cup,Trabzonspor,Sebat Spor Kulubu,spread,-2.0,1.8333,1.9434,,,,2026-12-23 09:43:54.120564+00:00
+1642333489,2026-12-24 16:00:00+00:00,Turkey - Cup,Trabzonspor,Sebat Spor Kulubu,total,4.0,,,,1.9615,1.8197,2026-12-23 09:43:54.120564+00:00
+1642318198,2026-12-23 20:00:00+00:00,Jamaica - Premier League,Tivoli Gardens,Treasure Beach,moneyline,,1.2857,7.73,5.66,,,2026-12-23 09:43:54.120564+00:00
+1642318198,2026-12-23 20:00:00+00:00,Jamaica - Premier League,Tivoli Gardens,Treasure Beach,spread,-1.75,1.8333,1.9524,,,,2026-12-23 09:43:54.120564+00:00
+1642318198,2026-12-23 20:00:00+00:00,Jamaica - Premier League,Tivoli Gardens,Treasure Beach,total,3.75,,,,1.9615,1.8333,2026-12-23 09:43:54.120564+00:00
+1642282952,2026-12-23 13:00:00+00:00,Uganda - Premier League,Ntugasaze,UPDF,moneyline,,3.78,1.8929,3.19,,,2026-12-23 09:43:54.120564+00:00
+1642282952,2026-12-23 13:00:00+00:00,Uganda - Premier League,Ntugasaze,UPDF,spread,0.5,1.8333,1.8772,,,,2026-12-23 09:43:54.120564+00:00
+1642282952,2026-12-23 13:00:00+00:00,Uganda - Premier League,Ntugasaze,UPDF,total,2.25,,,,1.7874,1.9259,2026-12-23 09:43:54.120564+00:00
+1642362325,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Rabat & Lights SC,Amer Village,moneyline,,2.64,2.77,2.74,,,2026-12-23 09:43:54.120564+00:00
+1642362325,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Rabat & Lights SC,Amer Village,spread,0.0,1.8065,1.9091,,,,2026-12-23 09:43:54.120564+00:00
+1642362325,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Rabat & Lights SC,Amer Village,total,2.0,,,,1.9434,1.7752,2026-12-23 09:43:54.120564+00:00
+1642313360,2026-12-23 14:30:00+00:00,Cameroon - Elite One,Colombe,Canon Yaounde,spread,-1.0,1.9259,1.813,,,,2026-12-23 09:43:54.120564+00:00
+1642313360,2026-12-23 14:30:00+00:00,Cameroon - Elite One,Colombe,Canon Yaounde,total,2.25,,,,1.9009,1.8403,2026-12-23 09:43:54.120564+00:00
+1642282947,2026-12-23 12:30:00+00:00,Albania - 1st Division,Korabi Peshkopi,Kukesi,spread,0.0,1.9434,1.7752,,,,2026-12-23 09:43:54.120564+00:00
+1642282947,2026-12-23 12:30:00+00:00,Albania - 1st Division,Korabi Peshkopi,Kukesi,total,2.75,,,,1.8197,1.8929,2026-12-23 09:43:54.120564+00:00
+1642282962,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Cascada,Levels FC,moneyline,,3.74,1.9009,3.21,,,2026-12-23 09:43:54.120564+00:00
+1642282962,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Cascada,Levels FC,spread,0.5,1.8264,1.885,,,,2026-12-23 09:43:54.120564+00:00
+1642282962,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Cascada,Levels FC,total,2.25,,,,1.813,1.9009,2026-12-23 09:43:54.120564+00:00
+1642313444,2026-12-23 19:45:00+00:00,Scotland - League Two,Stranraer,Annan Athletic,moneyline,,1.4505,5.85,4.45,,,2026-12-23 09:43:54.120564+00:00
+1642313444,2026-12-23 19:45:00+00:00,Scotland - League Two,Stranraer,Annan Athletic,spread,-1.25,1.9901,1.8065,,,,2026-12-23 09:43:54.120564+00:00
+1642313444,2026-12-23 19:45:00+00:00,Scotland - League Two,Stranraer,Annan Athletic,total,2.75,,,,1.8197,1.9709,2026-12-23 09:43:54.120564+00:00
+1642504570,2026-12-23 16:00:00+00:00,Saudi Arabia - Super Cup,Al-Ahli,Al-Nassr,moneyline,,2.84,2.33,3.8,,,2026-12-23 09:43:54.120564+00:00
+1642504570,2026-12-23 16:00:00+00:00,Saudi Arabia - Super Cup,Al-Ahli,Al-Nassr,spread,0.25,1.8197,2.04,,,,2026-12-23 09:43:54.120564+00:00
+1642504570,2026-12-23 16:00:00+00:00,Saudi Arabia - Super Cup,Al-Ahli,Al-Nassr,total,3.0,,,,1.8403,2.0,2026-12-23 09:43:54.120564+00:00
+1642494614,2026-12-23 13:00:00+00:00,Rwanda - Premier League,Al-Hilal Omdurman,Gicumbi,spread,-1.75,1.8264,1.8696,,,,2026-12-23 09:43:54.120564+00:00
+1642494614,2026-12-23 13:00:00+00:00,Rwanda - Premier League,Al-Hilal Omdurman,Gicumbi,total,2.75,,,,1.8547,1.8403,2026-12-23 09:43:54.120564+00:00
+1642313516,2026-12-23 19:45:00+00:00,Scotland - League One,Alloa Athletic,East Fife,moneyline,,1.9524,3.63,3.37,,,2026-12-23 09:43:54.120564+00:00
+1642313516,2026-12-23 19:45:00+00:00,Scotland - League One,Alloa Athletic,East Fife,spread,-0.5,1.9524,1.8403,,,,2026-12-23 09:43:54.120564+00:00
+1642313516,2026-12-23 19:45:00+00:00,Scotland - League One,Alloa Athletic,East Fife,total,2.5,,,,1.9434,1.8475,2026-12-23 09:43:54.120564+00:00
+1642280264,2026-12-23 10:00:00+00:00,Turkey - Cup,Bandirmaspor,Genclerbirligi,moneyline,,5.96,1.495,4.54,,,2026-12-23 09:43:54.120564+00:00
+1642280264,2026-12-23 10:00:00+00:00,Turkey - Cup,Bandirmaspor,Genclerbirligi,spread,1.25,1.8,2.07,,,,2026-12-23 09:43:54.120564+00:00
+1642280264,2026-12-23 10:00:00+00:00,Turkey - Cup,Bandirmaspor,Genclerbirligi,total,2.75,,,,1.9901,1.8696,2026-12-23 09:43:54.120564+00:00
+1642333465,2026-12-24 14:00:00+00:00,Turkey - Cup,Goztepe,Corum Belediyespor,moneyline,,1.8547,3.54,3.9,,,2026-12-23 09:43:54.120564+00:00
+1642333465,2026-12-24 14:00:00+00:00,Turkey - Cup,Goztepe,Corum Belediyespor,spread,-0.5,1.8547,1.9524,,,,2026-12-23 09:43:54.120564+00:00
+1642333465,2026-12-24 14:00:00+00:00,Turkey - Cup,Goztepe,Corum Belediyespor,total,2.75,,,,1.8,2.01,2026-12-23 09:43:54.120564+00:00
+1642515883,2026-12-23 11:00:00+00:00,Iraq - Premier Division,Al Ramadi,Kadhimiya,spread,-0.25,1.8696,1.8696,,,,2026-12-23 09:43:54.120564+00:00
+1642515883,2026-12-23 11:00:00+00:00,Iraq - Premier Division,Al Ramadi,Kadhimiya,total,2.0,,,,1.9009,1.8403,2026-12-23 09:43:54.120564+00:00
+1642240341,2026-12-23 18:00:00+00:00,Portugal - Liga 2,Portimonense,Lusitania Lourosa,moneyline,,2.45,3.25,3.04,,,2026-12-23 09:43:54.120564+00:00
+1642240341,2026-12-23 18:00:00+00:00,Portugal - Liga 2,Portimonense,Lusitania Lourosa,spread,-0.25,2.07,1.8,,,,2026-12-23 09:43:54.120564+00:00
+1642240341,2026-12-23 18:00:00+00:00,Portugal - Liga 2,Portimonense,Lusitania Lourosa,total,2.25,,,,1.9009,1.9346,2026-12-23 09:43:54.120564+00:00
+1642318289,2026-12-24 08:30:00+00:00,Indonesia - Super League,Borneo Samarinda,Arema FC,moneyline,,1.5102,6.16,4.31,,,2026-12-23 09:43:54.120564+00:00
+1642318289,2026-12-24 08:30:00+00:00,Indonesia - Super League,Borneo Samarinda,Arema FC,spread,-1.0,1.8264,2.02,,,,2026-12-23 09:43:54.120564+00:00
+1642318289,2026-12-24 08:30:00+00:00,Indonesia - Super League,Borneo Samarinda,Arema FC,total,2.75,,,,1.8547,1.9709,2026-12-23 09:43:54.120564+00:00
+1642244377,2026-12-23 20:15:00+00:00,Portugal - Liga 2,Tondela,Benfica II,moneyline,,1.9615,3.71,3.73,,,2026-12-23 09:43:54.120564+00:00
+1642244377,2026-12-23 20:15:00+00:00,Portugal - Liga 2,Tondela,Benfica II,spread,-0.5,1.9615,1.885,,,,2026-12-23 09:43:54.120564+00:00
+1642244377,2026-12-23 20:15:00+00:00,Portugal - Liga 2,Tondela,Benfica II,total,2.5,,,,1.8333,2.01,2026-12-23 09:43:54.120564+00:00
+1642324304,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,El-Entag El-Harby,FC Masar,moneyline,,3.96,2.02,2.96,,,2026-12-23 09:43:54.120564+00:00
+1642324304,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,El-Entag El-Harby,FC Masar,spread,0.5,1.7812,2.02,,,,2026-12-23 09:43:54.120564+00:00
+1642324304,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,El-Entag El-Harby,FC Masar,total,2.0,,,,1.9259,1.8621,2026-12-23 09:43:54.120564+00:00
+1642306862,2026-12-23 13:00:00+00:00,Ethiopia - Premier League,Sidama Bunna,Ethiopian Medhin,moneyline,,2.09,4.07,2.78,,,2026-12-23 09:43:54.120564+00:00
+1642306862,2026-12-23 13:00:00+00:00,Ethiopia - Premier League,Sidama Bunna,Ethiopian Medhin,spread,-0.25,1.7407,2.03,,,,2026-12-23 09:43:54.120564+00:00
+1642306862,2026-12-23 13:00:00+00:00,Ethiopia - Premier League,Sidama Bunna,Ethiopian Medhin,total,1.75,,,,1.8621,1.8929,2026-12-23 09:43:54.120564+00:00
+1642282950,2026-12-23 13:00:00+00:00,Zambia - Super League,Nkana,Konkola Blades,moneyline,,1.9174,4.42,2.8,,,2026-12-23 09:43:54.120564+00:00
+1642282950,2026-12-23 13:00:00+00:00,Zambia - Super League,Nkana,Konkola Blades,spread,-0.5,1.9009,1.813,,,,2026-12-23 09:43:54.120564+00:00
+1642282950,2026-12-23 13:00:00+00:00,Zambia - Super League,Nkana,Konkola Blades,total,1.75,,,,1.7752,1.9434,2026-12-23 09:43:54.120564+00:00
+1642324212,2026-12-24 15:35:00+00:00,UAE - Pro League,Sharjah FC,Al Ain,moneyline,,3.87,1.813,3.92,,,2026-12-23 09:43:54.120564+00:00
+1642324212,2026-12-24 15:35:00+00:00,UAE - Pro League,Sharjah FC,Al Ain,spread,0.5,2.0,1.8197,,,,2026-12-23 09:43:54.120564+00:00
+1642324212,2026-12-24 15:35:00+00:00,UAE - Pro League,Sharjah FC,Al Ain,total,2.75,,,,1.8065,2.01,2026-12-23 09:43:54.120564+00:00
+1642494601,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,Real du Faso,Sporting Cascades,moneyline,,2.3,3.18,2.82,,,2026-12-23 09:43:54.120564+00:00
+1642494601,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,Real du Faso,Sporting Cascades,spread,-0.25,1.9524,1.7937,,,,2026-12-23 09:43:54.120564+00:00
+1642494601,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,Real du Faso,Sporting Cascades,total,2.0,,,,1.9174,1.8197,2026-12-23 09:43:54.120564+00:00
+1642345104,2026-12-24 18:00:00+00:00,Egypt - Premier League,Ceramica Cleopatra,Al Ahly,moneyline,,5.06,1.7143,3.51,,,2026-12-23 09:43:54.120564+00:00
+1642345104,2026-12-24 18:00:00+00:00,Egypt - Premier League,Ceramica Cleopatra,Al Ahly,spread,0.75,1.8696,1.9524,,,,2026-12-23 09:43:54.120564+00:00
+1642345104,2026-12-24 18:00:00+00:00,Egypt - Premier League,Ceramica Cleopatra,Al Ahly,total,2.5,,,,1.9901,1.813,2026-12-23 09:43:54.120564+00:00
+1642324303,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,Haras El Hodood,Maleyet Kafr El Zayiat,moneyline,,2.16,4.11,2.64,,,2026-12-23 09:43:54.120564+00:00
+1642324303,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,Haras El Hodood,Maleyet Kafr El Zayiat,spread,-0.25,1.8,2.0,,,,2026-12-23 09:43:54.120564+00:00
+1642324303,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,Haras El Hodood,Maleyet Kafr El Zayiat,total,1.5,,,,1.7692,2.03,2026-12-23 09:43:54.120564+00:00
+1642313449,2026-12-23 20:00:00+00:00,Scotland - Highland League,Huntly,Formartine United,moneyline,,3.69,1.7874,3.64,,,2026-12-23 09:43:54.120564+00:00
+1642313449,2026-12-23 20:00:00+00:00,Scotland - Highland League,Huntly,Formartine United,spread,0.5,1.9615,1.7874,,,,2026-12-23 09:43:54.120564+00:00
+1642313449,2026-12-23 20:00:00+00:00,Scotland - Highland League,Huntly,Formartine United,total,3.0,,,,1.9434,1.8,2026-12-23 09:43:54.120564+00:00
+1642277547,2026-12-23 12:00:00+00:00,Thailand - League 1,Uthai Thani,Buriram United,moneyline,,5.43,1.5405,4.21,,,2026-12-23 09:43:54.120564+00:00
+1642277547,2026-12-23 12:00:00+00:00,Thailand - League 1,Uthai Thani,Buriram United,spread,1.0,1.9259,1.8929,,,,2026-12-23 09:43:54.120564+00:00
+1642277547,2026-12-23 12:00:00+00:00,Thailand - League 1,Uthai Thani,Buriram United,total,3.0,,,,1.9804,1.8264,2026-12-23 09:43:54.120564+00:00
+1642269527,2026-12-23 18:00:00+00:00,Egypt - Premier League,Zamalek,Talaea El Gaish,moneyline,,1.9009,5.17,3.04,,,2026-12-23 09:43:54.120564+00:00
+1642269527,2026-12-23 18:00:00+00:00,Egypt - Premier League,Zamalek,Talaea El Gaish,spread,-0.5,1.9091,1.9434,,,,2026-12-23 09:43:54.120564+00:00
+1642269527,2026-12-23 18:00:00+00:00,Egypt - Premier League,Zamalek,Talaea El Gaish,total,2.0,,,,1.8264,2.02,2026-12-23 09:43:54.120564+00:00
+1642282966,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Al Qanater Al Khayreyah,Ittihad El-Shorta,moneyline,,2.23,3.1,3.0,,,2026-12-23 09:43:54.120564+00:00
+1642282966,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Al Qanater Al Khayreyah,Ittihad El-Shorta,spread,-0.25,1.9009,1.813,,,,2026-12-23 09:43:54.120564+00:00
+1642282966,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Al Qanater Al Khayreyah,Ittihad El-Shorta,total,2.25,,,,1.9009,1.8065,2026-12-23 09:43:54.120564+00:00
+1642333424,2026-12-24 12:00:00+00:00,Turkey - Cup,Keciorengucu,Kocaelispor,moneyline,,3.65,1.8333,3.85,,,2026-12-23 09:43:54.120564+00:00
+1642333424,2026-12-24 12:00:00+00:00,Turkey - Cup,Keciorengucu,Kocaelispor,spread,0.5,1.9709,1.8333,,,,2026-12-23 09:43:54.120564+00:00
+1642333424,2026-12-24 12:00:00+00:00,Turkey - Cup,Keciorengucu,Kocaelispor,total,3.0,,,,2.01,1.8,2026-12-23 09:43:54.120564+00:00
+1642354415,2026-12-25 12:50:00+00:00,UAE - Pro League,Al Jazira,Al Dhafra,moneyline,,1.1992,10.71,6.81,,,2026-12-23 09:43:54.120564+00:00
+1642354415,2026-12-25 12:50:00+00:00,UAE - Pro League,Al Jazira,Al Dhafra,spread,-1.75,1.813,1.9804,,,,2026-12-23 09:43:54.120564+00:00
+1642354415,2026-12-25 12:50:00+00:00,UAE - Pro League,Al Jazira,Al Dhafra,total,3.25,,,,1.9615,1.813,2026-12-23 09:43:54.120564+00:00
+1642345156,2026-12-23 18:30:00+00:00,Club Friendlies,Botafogo PB,Quinho,moneyline,,1.5291,5.05,3.93,,,2026-12-23 09:43:54.120564+00:00
+1642345156,2026-12-23 18:30:00+00:00,Club Friendlies,Botafogo PB,Quinho,spread,-1.0,1.8696,1.8403,,,,2026-12-23 09:43:54.120564+00:00
+1642345156,2026-12-23 18:30:00+00:00,Club Friendlies,Botafogo PB,Quinho,total,2.75,,,,1.8696,1.8403,2026-12-23 09:43:54.120564+00:00
+1642455924,2026-12-23 12:15:00+00:00,Lebanon - Premier League,Al Riyadi Abassiya,Al Ansar,moneyline,,8.09,1.2786,5.04,,,2026-12-23 09:43:54.120564+00:00
+1642455924,2026-12-23 12:15:00+00:00,Lebanon - Premier League,Al Riyadi Abassiya,Al Ansar,spread,1.5,1.8929,1.8197,,,,2026-12-23 09:43:54.120564+00:00
+1642455924,2026-12-23 12:15:00+00:00,Lebanon - Premier League,Al Riyadi Abassiya,Al Ansar,total,2.75,,,,1.7576,1.9615,2026-12-23 09:43:54.120564+00:00
+1642275754,2026-12-23 11:00:00+00:00,Thailand - League 1,Rasisalai United,Prachuap,moneyline,,5.7,1.5587,4.16,,,2026-12-23 09:43:54.120564+00:00
+1642275754,2026-12-23 11:00:00+00:00,Thailand - League 1,Rasisalai United,Prachuap,spread,1.0,1.9615,1.8929,,,,2026-12-23 09:43:54.120564+00:00
+1642275754,2026-12-23 11:00:00+00:00,Thailand - League 1,Rasisalai United,Prachuap,total,3.0,,,,1.9259,1.9091,2026-12-23 09:43:54.120564+00:00
+1642352296,2026-12-23 13:30:00+00:00,Italy - Eccellenza,Ferentino,ASD Polisportiva Gaeta 1931,spread,-0.5,1.9901,1.7407,,,,2026-12-23 09:43:54.120564+00:00
+1642352296,2026-12-23 13:30:00+00:00,Italy - Eccellenza,Ferentino,ASD Polisportiva Gaeta 1931,total,2.25,,,,1.7519,1.9709,2026-12-23 09:43:54.120564+00:00
+1642318203,2026-12-24 18:00:00+00:00,Egypt - Premier League,Petrojet,Modern Sport,moneyline,,2.89,2.76,2.85,,,2026-12-23 09:43:54.120564+00:00
+1642318203,2026-12-24 18:00:00+00:00,Egypt - Premier League,Petrojet,Modern Sport,spread,0.0,1.9524,1.8696,,,,2026-12-23 09:43:54.120564+00:00
+1642318203,2026-12-24 18:00:00+00:00,Egypt - Premier League,Petrojet,Modern Sport,total,2.0,,,,1.8197,1.9901,2026-12-23 09:43:54.120564+00:00
+1642486188,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,ASF Bobo Dioulasso,AS Maya,moneyline,,2.05,3.38,3.12,,,2026-12-23 09:43:54.120564+00:00
+1642486188,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,ASF Bobo Dioulasso,AS Maya,spread,-0.25,1.7692,1.9804,,,,2026-12-23 09:43:54.120564+00:00
+1642486188,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,ASF Bobo Dioulasso,AS Maya,total,2.25,,,,1.9259,1.8197,2026-12-23 09:43:54.120564+00:00
+1642280291,2026-12-23 12:20:00+00:00,Saudi Arabia - Division 1,Al-Najma,Al-Saqer,moneyline,,1.6061,5.3,3.85,,,2026-12-23 09:43:54.120564+00:00
+1642280291,2026-12-23 12:20:00+00:00,Saudi Arabia - Division 1,Al-Najma,Al-Saqer,spread,-0.75,1.7752,2.06,,,,2026-12-23 09:43:54.120564+00:00
+1642280291,2026-12-23 12:20:00+00:00,Saudi Arabia - Division 1,Al-Najma,Al-Saqer,total,2.5,,,,1.9901,1.8197,2026-12-23 09:43:54.120564+00:00
+1642401408,2026-12-26 08:30:00+00:00,Indonesia - Super League,Java United,Dewa United,moneyline,,3.47,2.02,3.6,,,2026-12-23 09:43:54.120564+00:00
+1642401408,2026-12-26 08:30:00+00:00,Indonesia - Super League,Java United,Dewa United,spread,0.5,1.8,2.02,,,,2026-12-23 09:43:54.120564+00:00
+1642401408,2026-12-26 08:30:00+00:00,Indonesia - Super League,Java United,Dewa United,total,2.75,,,,1.8475,1.9346,2026-12-23 09:43:54.120564+00:00
+1642313453,2026-12-24 15:00:00+00:00,Egypt - Premier League,Al Ittihad Al Sakandary,ZED,moneyline,,3.52,2.56,2.61,,,2026-12-23 09:43:54.120564+00:00
+1642313453,2026-12-24 15:00:00+00:00,Egypt - Premier League,Al Ittihad Al Sakandary,ZED,spread,0.25,1.7519,2.1,,,,2026-12-23 09:43:54.120564+00:00
+1642313453,2026-12-24 15:00:00+00:00,Egypt - Premier League,Al Ittihad Al Sakandary,ZED,total,2.0,,,,1.9615,1.8475,2026-12-23 09:43:54.120564+00:00
+1642275755,2026-12-23 15:35:00+00:00,UAE - Pro League,Ajman,Al Wasl,moneyline,,5.47,1.4739,5.28,,,2026-12-23 09:43:54.120564+00:00
+1642275755,2026-12-23 15:35:00+00:00,UAE - Pro League,Ajman,Al Wasl,spread,1.25,1.8772,1.9804,,,,2026-12-23 09:43:54.120564+00:00
+1642275755,2026-12-23 15:35:00+00:00,UAE - Pro League,Ajman,Al Wasl,total,3.5,,,,1.9434,1.8929,2026-12-23 09:43:54.120564+00:00
+1641901380,2026-12-23 17:00:00+00:00,Greece - Cup,PAOK,Larissa,moneyline,,1.1135,15.44,8.55,,,2026-12-23 09:43:54.120564+00:00
+1641901380,2026-12-23 17:00:00+00:00,Greece - Cup,PAOK,Larissa,spread,-2.25,1.9259,1.8475,,,,2026-12-23 09:43:54.120564+00:00
+1641901380,2026-12-23 17:00:00+00:00,Greece - Cup,PAOK,Larissa,total,3.25,,,,1.885,1.885,2026-12-23 09:43:54.120564+00:00
+1642324214,2026-12-24 12:50:00+00:00,UAE - Pro League,Al-Nasr Dubai,Khor Fakkan Club,moneyline,,1.5348,5.08,4.55,,,2026-12-23 09:43:54.120564+00:00
+1642324214,2026-12-24 12:50:00+00:00,UAE - Pro League,Al-Nasr Dubai,Khor Fakkan Club,spread,-1.0,1.885,1.9346,,,,2026-12-23 09:43:54.120564+00:00
+1642324214,2026-12-24 12:50:00+00:00,UAE - Pro League,Al-Nasr Dubai,Khor Fakkan Club,total,3.25,,,,2.0,1.8065,2026-12-23 09:43:54.120564+00:00
+1642449842,2026-12-23 14:30:00+00:00,Cameroon - Elite One,Union Abong-Mbang,Gazelle FA de Garoua,spread,0.75,1.9901,1.7634,,,,2026-12-23 09:43:54.120564+00:00
+1642449842,2026-12-23 14:30:00+00:00,Cameroon - Elite One,Union Abong-Mbang,Gazelle FA de Garoua,total,3.0,,,,1.9174,1.8264,2026-12-23 09:43:54.120564+00:00
+1642514828,2026-12-23 15:30:00+00:00,Senegal - League Cup,Niarry Tally,Teranga SC,spread,-0.25,2.04,1.7246,,,,2026-12-23 09:43:54.120564+00:00
+1642514828,2026-12-23 15:30:00+00:00,Senegal - League Cup,Niarry Tally,Teranga SC,total,1.75,,,,1.7407,2.02,2026-12-23 09:43:54.120564+00:00
+1642179520,2026-12-26 08:40:00+00:00,Australia - A League,Western Sydney Wanderers,Newcastle Jets,moneyline,,1.6579,4.37,4.54,,,2026-12-23 09:43:54.120564+00:00
+1642179520,2026-12-26 08:40:00+00:00,Australia - A League,Western Sydney Wanderers,Newcastle Jets,spread,-1.0,2.05,1.8197,,,,2026-12-23 09:43:54.120564+00:00
+1642179520,2026-12-26 08:40:00+00:00,Australia - A League,Western Sydney Wanderers,Newcastle Jets,total,3.5,,,,1.8264,2.01,2026-12-23 09:43:54.120564+00:00
+1642282862,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Nogoom FC,Gomhoryet Shebin,moneyline,,2.02,3.46,3.1,,,2026-12-23 09:43:54.120564+00:00
+1642282862,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Nogoom FC,Gomhoryet Shebin,spread,-0.25,1.7353,1.9901,,,,2026-12-23 09:43:54.120564+00:00
+1642282862,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Nogoom FC,Gomhoryet Shebin,total,2.25,,,,1.8197,1.885,2026-12-23 09:43:54.120564+00:00
+1642306875,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,El-Obour SC,Gezira SC,moneyline,,1.6061,5.16,3.46,,,2026-12-23 09:43:54.120564+00:00
+1642306875,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,El-Obour SC,Gezira SC,spread,-0.75,1.7752,1.9434,,,,2026-12-23 09:43:54.120564+00:00
+1642306875,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,El-Obour SC,Gezira SC,total,2.25,,,,1.9091,1.8,2026-12-23 09:43:54.120564+00:00
+1642494602,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,Majestic FC,ASFA Yennenga,moneyline,,3.15,2.4,2.7,,,2026-12-23 09:43:54.120564+00:00
+1642494602,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,Majestic FC,ASFA Yennenga,spread,0.25,1.7353,2.03,,,,2026-12-23 09:43:54.120564+00:00
+1642494602,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,Majestic FC,ASFA Yennenga,total,1.75,,,,1.7937,1.9524,2026-12-23 09:43:54.120564+00:00
+1642318194,2026-12-23 19:45:00+00:00,Scotland - Championship,Ayr United,Greenock Morton,moneyline,,1.7299,4.99,3.7,,,2026-12-23 09:43:54.120564+00:00
+1642318194,2026-12-23 19:45:00+00:00,Scotland - Championship,Ayr United,Greenock Morton,spread,-0.75,1.9434,1.9091,,,,2026-12-23 09:43:54.120564+00:00
+1642318194,2026-12-23 19:45:00+00:00,Scotland - Championship,Ayr United,Greenock Morton,total,2.5,,,,1.885,1.9524,2026-12-23 09:43:54.120564+00:00
+1642282840,2026-12-23 13:00:00+00:00,Uganda - Premier League,Lugazi,Kataka FC,moneyline,,1.7937,4.12,3.27,,,2026-12-23 09:43:54.120564+00:00
+1642282840,2026-12-23 13:00:00+00:00,Uganda - Premier League,Lugazi,Kataka FC,spread,-0.5,1.7812,1.9346,,,,2026-12-23 09:43:54.120564+00:00
+1642282840,2026-12-23 13:00:00+00:00,Uganda - Premier League,Lugazi,Kataka FC,total,2.25,,,,1.8333,1.8772,2026-12-23 09:43:54.120564+00:00
+1642313361,2026-12-23 15:00:00+00:00,Angola - Girabola,Wiliete,Petro de Luanda,spread,0.25,1.7752,1.9709,,,,2026-12-23 09:43:54.120564+00:00
+1642313361,2026-12-23 15:00:00+00:00,Angola - Girabola,Wiliete,Petro de Luanda,total,1.75,,,,1.8333,1.9091,2026-12-23 09:43:54.120564+00:00
+1642333439,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,Tanta,Kahraba Ismailia,moneyline,,4.34,2.02,2.78,,,2026-12-23 09:43:54.120564+00:00
+1642333439,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,Tanta,Kahraba Ismailia,spread,0.5,1.7812,2.02,,,,2026-12-23 09:43:54.120564+00:00
+1642333439,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,Tanta,Kahraba Ismailia,total,1.75,,,,1.8403,1.9524,2026-12-23 09:43:54.120564+00:00
+1642362326,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Porto El Sokhna,Al Nasr Arish SC,moneyline,,1.5917,5.17,3.52,,,2026-12-23 09:43:54.120564+00:00
+1642362326,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Porto El Sokhna,Al Nasr Arish SC,spread,-0.75,1.7519,1.9709,,,,2026-12-23 09:43:54.120564+00:00
+1642362326,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Porto El Sokhna,Al Nasr Arish SC,total,2.25,,,,1.8475,1.8621,2026-12-23 09:43:54.120564+00:00
+1642306874,2026-12-23 11:00:00+00:00,Cambodia - Cup,Angkor Tiger,Siem Reap United,spread,-3.0,1.9091,1.7246,,,,2026-12-23 09:43:54.120564+00:00
+1642306874,2026-12-23 11:00:00+00:00,Cambodia - Cup,Angkor Tiger,Siem Reap United,total,4.5,,,,1.813,1.813,2026-12-23 09:43:54.120564+00:00
+1642324276,2026-12-23 10:15:00+00:00,Italy - Eccellenza,Ottavia,SSD Campus Eur 1960,spread,0.0,1.8264,1.9174,,,,2026-12-23 09:43:54.120564+00:00
+1642324276,2026-12-23 10:15:00+00:00,Italy - Eccellenza,Ottavia,SSD Campus Eur 1960,total,2.5,,,,1.9709,1.7752,2026-12-23 09:43:54.120564+00:00
+1642282964,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Ra Sporting Club,Diamond,moneyline,,2.12,3.37,2.97,,,2026-12-23 09:43:54.120564+00:00
+1642282964,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Ra Sporting Club,Diamond,spread,-0.25,1.8065,1.9091,,,,2026-12-23 09:43:54.120564+00:00
+1642282964,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Ra Sporting Club,Diamond,total,2.0,,,,1.7246,2.0,2026-12-23 09:43:54.120564+00:00
+1642326977,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,La Viena,Baladiyyat Al Mehalla,moneyline,,3.0,2.75,2.58,,,2026-12-23 09:43:54.120564+00:00
+1642326977,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,La Viena,Baladiyyat Al Mehalla,spread,0.0,1.9804,1.813,,,,2026-12-23 09:43:54.120564+00:00
+1642326977,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,La Viena,Baladiyyat Al Mehalla,total,1.75,,,,1.9174,1.8696,2026-12-23 09:43:54.120564+00:00
+1641886316,2026-12-23 13:00:00+00:00,Greece - Cup,Aris Thessaloniki,Niki Volou,moneyline,,1.117,19.36,7.59,,,2026-12-23 09:43:54.120564+00:00
+1641886316,2026-12-23 13:00:00+00:00,Greece - Cup,Aris Thessaloniki,Niki Volou,spread,-2.0,1.8333,1.9346,,,,2026-12-23 09:43:54.120564+00:00
+1641886316,2026-12-23 13:00:00+00:00,Greece - Cup,Aris Thessaloniki,Niki Volou,total,2.75,,,,1.8547,1.9091,2026-12-23 09:43:54.120564+00:00
+1642282841,2026-12-23 13:00:00+00:00,Zambia - Super League,Red Arrows,Roan United,moneyline,,1.5102,6.34,3.5,,,2026-12-23 09:43:54.120564+00:00
+1642282841,2026-12-23 13:00:00+00:00,Zambia - Super League,Red Arrows,Roan United,spread,-1.0,1.8475,1.8621,,,,2026-12-23 09:43:54.120564+00:00
+1642282841,2026-12-23 13:00:00+00:00,Zambia - Super League,Red Arrows,Roan United,total,2.25,,,,1.9346,1.7812,2026-12-23 09:43:54.120564+00:00
+1642326943,2026-12-23 13:30:00+00:00,Italy - Eccellenza,Santa Maria La Carita,ASD Real Grazzanise,spread,0.75,1.9434,1.7752,,,,2026-12-23 09:43:54.120564+00:00
+1642326943,2026-12-23 13:30:00+00:00,Italy - Eccellenza,Santa Maria La Carita,ASD Real Grazzanise,total,2.75,,,,1.9615,1.7634,2026-12-23 09:43:54.120564+00:00
+1642282834,2026-12-23 12:00:00+00:00,Turkey - Cup,Sivasspor,Samsunspor,moneyline,,28.25,1.0886,8.04,,,2026-12-23 09:43:54.120564+00:00
+1642282834,2026-12-23 12:00:00+00:00,Turkey - Cup,Sivasspor,Samsunspor,spread,2.75,1.8696,1.885,,,,2026-12-23 09:43:54.120564+00:00
+1642282834,2026-12-23 12:00:00+00:00,Turkey - Cup,Sivasspor,Samsunspor,total,3.75,,,,1.9524,1.813,2026-12-23 09:43:54.120564+00:00
+1642324259,2026-12-23 13:30:00+00:00,Italy - Eccellenza,Salaria,Roma City,spread,0.25,1.9901,1.7407,,,,2026-12-23 09:43:54.120564+00:00
+1642324259,2026-12-23 13:30:00+00:00,Italy - Eccellenza,Salaria,Roma City,total,2.5,,,,1.9615,1.7576,2026-12-23 09:43:54.120564+00:00
+1642322636,2026-12-24 10:00:00+00:00,Turkey - Cup,Gaziantep,Balikesirspor,moneyline,,1.1626,10.84,7.51,,,2026-12-23 09:43:54.120564+00:00
+1642322636,2026-12-24 10:00:00+00:00,Turkey - Cup,Gaziantep,Balikesirspor,spread,-2.0,1.813,1.9615,,,,2026-12-23 09:43:54.120564+00:00
+1642322636,2026-12-24 10:00:00+00:00,Turkey - Cup,Gaziantep,Balikesirspor,total,3.5,,,,1.9434,1.8264,2026-12-23 09:43:54.120564+00:00
+1642513703,2026-12-23 11:00:00+00:00,Iraq - Premier Division,Peshmerga Sulaymaniya,Al Hashd Al Shade,spread,-0.75,1.9091,1.8333,,,,2026-12-23 09:43:54.120564+00:00
+1642513703,2026-12-23 11:00:00+00:00,Iraq - Premier Division,Peshmerga Sulaymaniya,Al Hashd Al Shade,total,2.25,,,,2.02,1.7407,2026-12-23 09:43:54.120564+00:00
+1642401395,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Nabrouh,Samanod,moneyline,,1.7299,4.34,3.37,,,2026-12-23 09:43:54.120564+00:00
+1642401395,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Nabrouh,Samanod,spread,-0.75,1.9259,1.7874,,,,2026-12-23 09:43:54.120564+00:00
+1642401395,2026-12-23 12:30:00+00:00,Egypt - 2nd Division B,Nabrouh,Samanod,total,2.25,,,,1.813,1.9009,2026-12-23 09:43:54.120564+00:00
+1642271839,2026-12-23 12:50:00+00:00,UAE - Pro League,Al Ittihad Kalba,Bani Yas,moneyline,,2.26,3.07,3.6,,,2026-12-23 09:43:54.120564+00:00
+1642271839,2026-12-23 12:50:00+00:00,UAE - Pro League,Al Ittihad Kalba,Bani Yas,spread,-0.25,1.9709,1.885,,,,2026-12-23 09:43:54.120564+00:00
+1642271839,2026-12-23 12:50:00+00:00,UAE - Pro League,Al Ittihad Kalba,Bani Yas,total,2.5,,,,1.8475,1.9901,2026-12-23 09:43:54.120564+00:00
+1642326978,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,Ismaily,Team FC Cairo,moneyline,,2.25,3.59,2.77,,,2026-12-23 09:43:54.120564+00:00
+1642326978,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,Ismaily,Team FC Cairo,spread,-0.25,1.8929,1.8929,,,,2026-12-23 09:43:54.120564+00:00
+1642326978,2026-12-24 12:30:00+00:00,Egypt - 2nd Division A,Ismaily,Team FC Cairo,total,1.75,,,,1.9434,1.8403,2026-12-23 09:43:54.120564+00:00
+1642322573,2026-12-24 12:00:00+00:00,Thailand - League 1,Lamphun Warriors,Ratchaburi,moneyline,,3.67,1.8929,3.69,,,2026-12-23 09:43:54.120564+00:00
+1642322573,2026-12-24 12:00:00+00:00,Thailand - League 1,Lamphun Warriors,Ratchaburi,spread,0.5,1.9259,1.8929,,,,2026-12-23 09:43:54.120564+00:00
+1642322573,2026-12-24 12:00:00+00:00,Thailand - League 1,Lamphun Warriors,Ratchaburi,total,2.75,,,,1.8547,1.9434,2026-12-23 09:43:54.120564+00:00
+1642416639,2026-12-26 08:30:00+00:00,Indonesia - Super League,Bali United Pusam,Persebaya Surabaya,moneyline,,1.6452,4.82,3.98,,,2026-12-23 09:43:54.120564+00:00
+1642416639,2026-12-26 08:30:00+00:00,Indonesia - Super League,Bali United Pusam,Persebaya Surabaya,spread,-0.75,1.8264,1.9804,,,,2026-12-23 09:43:54.120564+00:00
+1642416639,2026-12-26 08:30:00+00:00,Indonesia - Super League,Bali United Pusam,Persebaya Surabaya,total,3.0,,,,1.9901,1.8,2026-12-23 09:43:54.120564+00:00
+1642530018,2026-12-23 18:30:00+00:00,Club Friendlies,Sergipe,Coruripe,moneyline,,1.625,4.92,3.48,,,2026-12-23 09:43:54.120564+00:00
+1642530018,2026-12-23 18:30:00+00:00,Club Friendlies,Sergipe,Coruripe,spread,-0.75,1.8,1.9174,,,,2026-12-23 09:43:54.120564+00:00
+1642530018,2026-12-23 18:30:00+00:00,Club Friendlies,Sergipe,Coruripe,total,2.25,,,,1.8333,1.8772,2026-12-23 09:43:54.120564+00:00
+1642318227,2026-12-24 00:00:00+00:00,Jamaica - Premier League,Waterhouse,Humble Lions,spread,-3.0,1.813,1.9804,,,,2026-12-23 09:43:54.120564+00:00
+1642318227,2026-12-24 00:00:00+00:00,Jamaica - Premier League,Waterhouse,Humble Lions,total,3.75,,,,1.8929,1.8929,2026-12-23 09:43:54.120564+00:00
+1642282833,2026-12-23 12:00:00+00:00,Indonesia - Super League,Persib Bandung,Bhayangkara,moneyline,,1.5025,6.16,4.48,,,2026-12-23 09:43:54.120564+00:00
+1642282833,2026-12-23 12:00:00+00:00,Indonesia - Super League,Persib Bandung,Bhayangkara,spread,-1.0,1.8264,2.04,,,,2026-12-23 09:43:54.120564+00:00
+1642282833,2026-12-23 12:00:00+00:00,Indonesia - Super League,Persib Bandung,Bhayangkara,total,3.0,,,,2.03,1.8197,2026-12-23 09:43:54.120564+00:00
+1642280260,2026-12-23 10:00:00+00:00,Japan - Cup,Yokohama FC,Yokohama F. Marinos,moneyline,,2.95,2.41,3.55,,,2026-12-23 09:43:54.120564+00:00
+1642280260,2026-12-23 10:00:00+00:00,Japan - Cup,Yokohama FC,Yokohama F. Marinos,spread,0.25,1.813,2.09,,,,2026-12-23 09:43:54.120564+00:00
+1642280260,2026-12-23 10:00:00+00:00,Japan - Cup,Yokohama FC,Yokohama F. Marinos,total,2.5,,,,1.8333,2.05,2026-12-23 09:43:54.120564+00:00
+1642282846,2026-12-23 13:00:00+00:00,Turkey - Cup,Erzurumspor,Antalyaspor,moneyline,,1.2222,9.6,7.22,,,2026-12-23 09:43:54.120564+00:00
+1642282846,2026-12-23 13:00:00+00:00,Turkey - Cup,Erzurumspor,Antalyaspor,spread,-2.0,1.8621,1.9804,,,,2026-12-23 09:43:54.120564+00:00
+1642282846,2026-12-23 13:00:00+00:00,Turkey - Cup,Erzurumspor,Antalyaspor,total,4.25,,,,2.0,1.8475,2026-12-23 09:43:54.120564+00:00
+1642313392,2026-12-23 17:30:00+00:00,Turkey - Cup,Galatasaray,Mus Spor,moneyline,,1.0721,16.17,11.77,,,2026-12-23 09:43:54.120564+00:00
+1642313392,2026-12-23 17:30:00+00:00,Turkey - Cup,Galatasaray,Mus Spor,spread,-2.75,1.8197,1.9434,,,,2026-12-23 09:43:54.120564+00:00
+1642313392,2026-12-23 17:30:00+00:00,Turkey - Cup,Galatasaray,Mus Spor,total,4.25,,,,1.885,1.8696,2026-12-23 09:43:54.120564+00:00
+1642306860,2026-12-23 13:00:00+00:00,Uganda - Premier League,Kigezi HomeBoyz,Blacks Power FC,moneyline,,2.6,2.63,2.95,,,2026-12-23 09:43:54.120564+00:00
+1642306860,2026-12-23 13:00:00+00:00,Uganda - Premier League,Kigezi HomeBoyz,Blacks Power FC,spread,0.0,1.8403,1.8696,,,,2026-12-23 09:43:54.120564+00:00
+1642306860,2026-12-23 13:00:00+00:00,Uganda - Premier League,Kigezi HomeBoyz,Blacks Power FC,total,2.25,,,,1.8772,1.8333,2026-12-23 09:43:54.120564+00:00
+1642282946,2026-12-23 12:30:00+00:00,Albania - Superliga,Laci,Skenderbeu Korce,spread,-0.25,1.8772,1.8333,,,,2026-12-23 09:43:54.120564+00:00
+1642282946,2026-12-23 12:30:00+00:00,Albania - Superliga,Laci,Skenderbeu Korce,total,2.0,,,,1.9434,1.7752,2026-12-23 09:43:54.120564+00:00
+1642282949,2026-12-23 13:00:00+00:00,Tunisia - League 1,AS Marsa,Club Africain,moneyline,,3.77,2.43,2.54,,,2026-12-23 09:43:54.120564+00:00
+1642282949,2026-12-23 13:00:00+00:00,Tunisia - League 1,AS Marsa,Club Africain,spread,0.25,1.813,1.9804,,,,2026-12-23 09:43:54.120564+00:00
+1642282949,2026-12-23 13:00:00+00:00,Tunisia - League 1,AS Marsa,Club Africain,total,1.5,,,,1.7692,2.04,2026-12-23 09:43:54.120564+00:00
+1642324267,2026-12-23 18:30:00+00:00,Spain - Regional Leagues,Sestao River,Indautxu,moneyline,,1.7576,3.92,3.55,,,2026-12-23 09:43:54.120564+00:00
+1642324267,2026-12-23 18:30:00+00:00,Spain - Regional Leagues,Sestao River,Indautxu,spread,-0.75,1.9804,1.7692,,,,2026-12-23 09:43:54.120564+00:00
+1642324267,2026-12-23 18:30:00+00:00,Spain - Regional Leagues,Sestao River,Indautxu,total,2.5,,,,1.7812,1.9615,2026-12-23 09:43:54.120564+00:00
+1642313364,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,USFA,Rahimo,moneyline,,3.29,2.33,2.69,,,2026-12-23 09:43:54.120564+00:00
+1642313364,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,USFA,Rahimo,spread,0.25,1.7874,1.9615,,,,2026-12-23 09:43:54.120564+00:00
+1642313364,2026-12-23 15:30:00+00:00,Burkina Faso - Ligue 1,USFA,Rahimo,total,1.75,,,,1.8475,1.8929,2026-12-23 09:43:54.120564+00:00
+1642282863,2026-12-23 11:00:00+00:00,Cambodia - Cup,Boeung Ket,Lion King FC,spread,-4.0,1.7937,1.7937,,,,2026-12-23 09:43:54.120564+00:00
+1642282863,2026-12-23 11:00:00+00:00,Cambodia - Cup,Boeung Ket,Lion King FC,total,5.5,,,,1.8621,1.7353,2026-12-23 09:43:54.120564+00:00
+1642354416,2026-12-25 15:35:00+00:00,UAE - Pro League,Shabab Al Ahli,Al Wahda,moneyline,,2.06,3.15,3.88,,,2026-12-23 09:43:54.120564+00:00
+1642354416,2026-12-25 15:35:00+00:00,UAE - Pro League,Shabab Al Ahli,Al Wahda,spread,-0.25,1.813,2.0,,,,2026-12-23 09:43:54.120564+00:00
+1642354416,2026-12-25 15:35:00+00:00,UAE - Pro League,Shabab Al Ahli,Al Wahda,total,2.75,,,,1.8621,1.9259,2026-12-23 09:43:54.120564+00:00
+1642495669,2026-12-23 13:30:00+00:00,Italy - Eccellenza,Boys Caivanese,Marianella,spread,-1.0,1.9804,1.7692,,,,2026-12-23 09:43:54.120564+00:00
+1642495669,2026-12-23 13:30:00+00:00,Italy - Eccellenza,Boys Caivanese,Marianella,total,2.75,,,,1.9524,1.7937,2026-12-23 09:43:54.120564+00:00
+1642265649,2026-12-23 15:00:00+00:00,Egypt - Premier League,Al Masry,El Gounah,moneyline,,1.6211,6.5,3.6,,,2026-12-23 09:43:54.120564+00:00
+1642265649,2026-12-23 15:00:00+00:00,Egypt - Premier League,Al Masry,El Gounah,spread,-0.75,1.813,2.05,,,,2026-12-23 09:43:54.120564+00:00
+1642265649,2026-12-23 15:00:00+00:00,Egypt - Premier League,Al Masry,El Gounah,total,2.25,,,,2.06,1.8,2026-12-23 09:43:54.120564+00:00
+1642318193,2026-12-23 19:45:00+00:00,Scotland - Lowland League,Gala Fairydean Rovers,Tranent,moneyline,,8.07,1.2506,5.55,,,2026-12-23 09:43:54.120564+00:00
+1642318193,2026-12-23 19:45:00+00:00,Scotland - Lowland League,Gala Fairydean Rovers,Tranent,spread,1.75,1.8621,1.8772,,,,2026-12-23 09:43:54.120564+00:00
+1642318193,2026-12-23 19:45:00+00:00,Scotland - Lowland League,Gala Fairydean Rovers,Tranent,total,3.5,,,,1.9259,1.8197,2026-12-23 09:43:54.120564+00:00
+1642318199,2026-12-23 20:00:00+00:00,Jamaica - Premier League,Portmore United,Cavalier,moneyline,,1.7092,4.54,3.57,,,2026-12-23 09:43:54.120564+00:00
+1642318199,2026-12-23 20:00:00+00:00,Jamaica - Premier League,Portmore United,Cavalier,spread,-0.75,1.9091,1.8475,,,,2026-12-23 09:43:54.120564+00:00
+1642318199,2026-12-23 20:00:00+00:00,Jamaica - Premier League,Portmore United,Cavalier,total,2.5,,,,1.8403,1.9091,2026-12-23 09:43:54.120564+00:00
+1642313388,2026-12-23 12:30:00+00:00,Albania - Superliga,Partizani Tirana,AF Elbasani,spread,-0.5,1.9804,1.7407,,,,2026-12-23 09:43:54.120564+00:00
+1642313388,2026-12-23 12:30:00+00:00,Albania - Superliga,Partizani Tirana,AF Elbasani,total,2.25,,,,1.9346,1.7874,2026-12-23 09:43:54.120564+00:00
+1642280259,2026-12-23 10:00:00+00:00,Japan - Cup,Shimizu S-Pulse,Kashima Antlers,moneyline,,4.46,1.8333,3.71,,,2026-12-23 09:43:54.120564+00:00
+1642280259,2026-12-23 10:00:00+00:00,Japan - Cup,Shimizu S-Pulse,Kashima Antlers,spread,0.5,2.06,1.8403,,,,2026-12-23 09:43:54.120564+00:00
+1642280259,2026-12-23 10:00:00+00:00,Japan - Cup,Shimizu S-Pulse,Kashima Antlers,total,2.5,,,,1.8929,1.9804,2026-12-23 09:43:54.120564+00:00
+1642313525,2026-12-23 20:00:00+00:00,Morocco - Botola Pro,FAR Rabat,Amal Tiznit,moneyline,,1.2874,9.45,5.0,,,2026-12-23 09:43:54.120564+00:00
+1642313525,2026-12-23 20:00:00+00:00,Morocco - Botola Pro,FAR Rabat,Amal Tiznit,spread,-1.5,1.9259,1.8547,,,,2026-12-23 09:43:54.120564+00:00
+1642313525,2026-12-23 20:00:00+00:00,Morocco - Botola Pro,FAR Rabat,Amal Tiznit,total,2.5,,,,1.8475,1.9346,2026-12-23 09:43:54.120564+00:00
+1642530007,2026-12-24 02:00:00+00:00,Costa Rica - Primera Division,Alajuelense,Cartagines,moneyline,,2.25,3.78,2.94,,,2026-12-23 09:43:54.120564+00:00
+1642530007,2026-12-24 02:00:00+00:00,Costa Rica - Primera Division,Alajuelense,Cartagines,spread,-0.25,1.885,1.9524,,,,2026-12-23 09:43:54.120564+00:00
+1642530007,2026-12-24 02:00:00+00:00,Costa Rica - Primera Division,Alajuelense,Cartagines,total,2.5,,,,2.02,1.813,2026-12-23 09:43:54.120564+00:00
+1642282945,2026-12-23 12:25:00+00:00,Saudi Arabia - Division 1,Al-Jabalain,Al-Adalah,moneyline,,1.5208,5.88,4.11,,,2026-12-23 09:43:54.120564+00:00
+1642282945,2026-12-23 12:25:00+00:00,Saudi Arabia - Division 1,Al-Jabalain,Al-Adalah,spread,-1.0,1.8696,1.9524,,,,2026-12-23 09:43:54.120564+00:00
+1642282945,2026-12-23 12:25:00+00:00,Saudi Arabia - Division 1,Al-Jabalain,Al-Adalah,total,2.75,,,,1.9346,1.8696,2026-12-23 09:43:54.120564+00:00
+1642313456,2026-12-23 16:00:00+00:00,Jordan - Pro League,Al Hussein,Shabab Al Ordon,moneyline,,1.2433,10.15,5.6,,,2026-12-23 09:43:54.120564+00:00
+1642313456,2026-12-23 16:00:00+00:00,Jordan - Pro League,Al Hussein,Shabab Al Ordon,spread,-1.75,1.9346,1.813,,,,2026-12-23 09:43:54.120564+00:00
+1642313456,2026-12-23 16:00:00+00:00,Jordan - Pro League,Al Hussein,Shabab Al Ordon,total,2.75,,,,1.7812,1.9709,2026-12-23 09:43:54.120564+00:00
+1642306900,2026-12-23 16:00:00+00:00,Morocco - Botola Pro,RS Berkane,Wydad Temara,moneyline,,1.4975,6.55,3.79,,,2026-12-23 09:43:54.120564+00:00
+1642306900,2026-12-23 16:00:00+00:00,Morocco - Botola Pro,RS Berkane,Wydad Temara,spread,-1.0,1.9009,1.885,,,,2026-12-23 09:43:54.120564+00:00
+1642306900,2026-12-23 16:00:00+00:00,Morocco - Botola Pro,RS Berkane,Wydad Temara,total,2.0,,,,1.7752,2.03,2026-12-23 09:43:54.120564+00:00
+1642416652,2026-12-23 13:30:00+00:00,Italy - Eccellenza,Astrea,Maccarese,spread,0.25,1.7407,2.02,,,,2026-12-23 09:43:54.120564+00:00
+1642416652,2026-12-23 13:30:00+00:00,Italy - Eccellenza,Astrea,Maccarese,total,2.75,,,,1.9174,1.8264,2026-12-23 09:43:54.120564+00:00
+1642282951,2026-12-23 13:00:00+00:00,Malaysia - Super League,Terengganu FA,Kuching City,moneyline,,2.76,2.24,3.62,,,2026-12-23 09:43:54.120564+00:00
+1642282951,2026-12-23 13:00:00+00:00,Malaysia - Super League,Terengganu FA,Kuching City,spread,0.25,1.8,1.9615,,,,2026-12-23 09:43:54.120564+00:00
+1642282951,2026-12-23 13:00:00+00:00,Malaysia - Super League,Terengganu FA,Kuching City,total,2.75,,,,1.9346,1.8264,2026-12-23 09:43:54.120564+00:00
