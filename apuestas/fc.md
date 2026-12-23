@@ -1,44 +1,63 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 23/12/2026 20:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 23/12/2026 20:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## lzrn vs chevare — 23/12 · 20:34
+## lzrn vs Dicca — 23/12 · 20:58
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana lzrn** @ **3.20** (Unibet) · prob 39% vs casas 27% · ventaja +24%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Dicca** @ **2.65** (Unibet) · prob 43% vs casas 33% · ventaja +13%
 
-- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 114.528 partidos)  
-Goles esperados: lzrn 3.31 · chevare 3.43  
-Ganador: lzrn 39% · empate 18% · chevare 44%  
-Total: más de 6.5 goles 51% · menos 49%  
-Hándicap chevare: −1.5 29% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 114.551 partidos)  
+Goles esperados: lzrn 3.02 · Dicca 3.19  
+Ganador: lzrn 39% · empate 18% · Dicca 43%  
+Total: más de 6.5 goles 43% · menos 57%  
+Hándicap Dicca: −1.5 29% · −2.5 17%  
 🔎 **Claves**  
-• Forma: lzrn ✅✅✅➖❌ | chevare ✅❌➖❌❌  
-• Partidos: lzrn 1285 | chevare 1166  
+• Forma: lzrn ✅✅➖❌❌ | Dicca ➖➖✅❌❌  
+• Partidos: lzrn 1286 | Dicca 1490  
 • Liga: Premier League  
-• Unibet: 1 3.20 · X 3.80 · 2 1.76 (sin margen 27%/23%/50%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.20 (+24%) · Paf España 3.20 (+24%)  
+• Unibet: 1 1.88 · X 4.20 · 2 2.65 (sin margen 46%/21%/33%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.65 (+13%) · Paf España 2.65 (+13%)  
 
-## ivke vs Lufy — 23/12 · 20:42
+## DEKSON vs ZORO — 23/12 · 21:07
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Lufy** @ **4.35** (Unibet) · prob 27% vs casas 20% · ventaja +18%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana ZORO** @ **2.25** (Unibet) · prob 50% vs casas 39% · ventaja +13%
 
-- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 114.528 partidos)  
-Goles esperados: ivke 4.41 · Lufy 3.65  
-Ganador: ivke 58% · empate 15% · Lufy 27%  
-Total: más de 8.5 goles 42% · menos 58%  
-Hándicap ivke: −1.5 39% · −2.5 26%  
+📊 **Escenarios** (Poisson por jugador, 114.551 partidos)  
+Goles esperados: DEKSON 2.38 · ZORO 2.89  
+Ganador: DEKSON 30% · empate 20% · ZORO 50%  
+Total: más de 5.5 goles 43% · menos 57%  
+Hándicap ZORO: −1.5 33% · −2.5 19%  
 🔎 **Claves**  
-• Forma: ivke ✅❌✅❌✅ | Lufy ✅❌❌❌➖  
-• Partidos: ivke 234 | Lufy 1350  
-• Liga: Champions League B 2x6  
-• Unibet: 1 1.33 · X 5.80 · 2 4.35 (sin margen 65%/15%/20%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 4.35 (+18%) · Paf España 4.35 (+18%)  
+• Forma: DEKSON ✅✅❌✅✅ | ZORO ❌✅❌✅✅  
+• Partidos: DEKSON 1004 | ZORO 1379  
+• Liga: Serie A  
+• Unibet: 1 2.08 · X 4.50 · 2 2.25 (sin margen 42%/19%/39%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.25 (+13%) · Paf España 2.25 (+13%)  
+
+## chevare vs Krkula — 23/12 · 21:10
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Krkula** @ **2.38** (Unibet) · prob 54% vs casas 37% · ventaja +28%
+
+- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 114.551 partidos)  
+Goles esperados: chevare 3.12 · Krkula 3.89  
+Ganador: chevare 30% · empate 16% · Krkula 54%  
+Total: más de 7.5 goles 40% · menos 60%  
+Hándicap Krkula: −1.5 39% · −2.5 25%  
+🔎 **Claves**  
+• Forma: chevare ➖❌❌❌✅ | Krkula ✅➖➖✅✅  
+• Partidos: chevare 1168 | Krkula 1236  
+• Liga: Premier League  
+• Unibet: 1 2.10 · X 4.00 · 2 2.38 (sin margen 42%/22%/37%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.38 (+28%) · Paf España 2.38 (+28%)  
 
 ## ivke vs Piljar — 23/12 · 21:20
 
