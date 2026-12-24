@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 24/12/2026 23:03 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 24/12/2026 23:35 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Club Brugge vs Charleroi — 26/12 · 13:30
 
