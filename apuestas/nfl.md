@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 24/12/2026 02:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 24/12/2026 02:31 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## New Mexico Lobos vs Liberty Flames — 24/12 · 03:00
 

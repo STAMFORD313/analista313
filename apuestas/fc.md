@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 24/12/2026 02:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Pavlinho19 vs w1nkos — 24/12 · 02:24
-
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Pavlinho19** @ **2.02** (Unibet) · prob 55% vs casas 43% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 114.792 partidos)  
-Goles esperados: Pavlinho19 3.41 · w1nkos 2.67  
-Ganador: Pavlinho19 55% · empate 18% · w1nkos 28%  
-Total: más de 6.5 goles 41% · menos 59%  
-Hándicap Pavlinho19: −1.5 37% · −2.5 23%  
-🔎 **Claves**  
-• Forma: Pavlinho19 ❌❌➖❌✅ | w1nkos ✅❌✅➖❌  
-• Partidos: Pavlinho19 1589 | w1nkos 1895  
-• Liga: World Cup B  
-• Unibet: 1 2.02 · X 4.20 · 2 2.40 (sin margen 43%/21%/36%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.02 (+10%) · Paf España 2.02 (+10%)  
+Actualizado 24/12/2026 02:31 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## goldfer vs Simaponika — 24/12 · 02:39
 

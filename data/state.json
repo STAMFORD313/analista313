@@ -763,9 +763,6 @@
   "nhl|2026-12-27|Calgary Flames|Vancouver Canucks",
   "nhl|2026-12-27|Los Angeles Kings|Utah Mammoth",
   "nhl|2026-12-27|San Jose Sharks|Vegas Golden Knights",
-  "fc|2433722",
-  "fc|2433730",
-  "fc|2434760",
   "fc|2433729",
   "fc|2434764",
   "fc|2433732",
@@ -1765,7 +1762,10 @@
   "fc|2445853",
   "fc|2445857",
   "fc|2446239",
-  "fc|2446487"
+  "fc|2446487",
+  "fc|2448455",
+  "fc|2446240",
+  "fc|2446242"
  ],
  "signals": [
   {
@@ -6032,30 +6032,6 @@
    "placed": false,
    "result": false,
    "score": "3-4",
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "tizzy",
-   "odds": 1.03,
-   "book": "cuota justa (sin casa)",
-   "implied": 0.968,
-   "edge": 0.0,
-   "p": 0.968,
-   "key": "fc|2441450",
-   "match": "reddevil vs tizzy",
-   "start": "2026-12-21T01:27:00+00:00",
-   "league": "🎮⚽ FC 27 · Champions League B",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle reddevil vs tizzy (Champions League B): goles esperados 1.59-6.78, 1X2 1%/2%/97%. Sin cuotas de casa.",
-   "captured": "2026-12-21T00:12",
-   "version": "682eccb",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "1-9",
-   "result": true,
    "close_p": null,
    "logged": true
   },
@@ -14457,20 +14433,6 @@
    "start": "2026-12-24T01:24:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 114.792 partidos)",
-    "Goles esperados: Pavlinho19 3.41 · w1nkos 2.67",
-    "Ganador: Pavlinho19 55% · empate 18% · w1nkos 28%",
-    "Total: más de 6.5 goles 41% · menos 59%",
-    "Hándicap Pavlinho19: −1.5 37% · −2.5 23%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Pavlinho19 ❌❌➖❌✅ | w1nkos ✅❌✅➖❌",
-    "• Partidos: Pavlinho19 1589 | w1nkos 1895",
-    "• Liga: World Cup B",
-    "• Unibet: 1 2.02 · X 4.20 · 2 2.40 (sin margen 43%/21%/36%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.02 (+10%) · Paf España 2.02 (+10%)"
-   ],
    "context": "EA FC Esoccer Battle Pavlinho19 vs w1nkos (World Cup B): goles esperados 3.41-2.67, 1X2 55%/18%/28%. Sin cuotas de casa.",
    "captured": "2026-12-24T00:52",
    "version": "0c0cee7",
@@ -16292,7 +16254,7 @@
   "P1|2026-12-22|Sp Lisbon|Estoril",
   "G1|2026-12-23|Olympiakos|AEK"
  ],
- "paper_sent": "2026-12-23T01:30:12.221934+00:00",
+ "paper_sent": "2026-12-24T01:31:05.332159+00:00",
  "sgp_res_n": 2613,
  "nba_props_ok": [
   "nba|2026-11-10|Golden State Warriors|New Orleans Pelicans",
