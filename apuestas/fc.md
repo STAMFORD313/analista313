@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 24/12/2026 08:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 24/12/2026 08:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## d1pseN vs Bomb1to — 24/12 · 08:33
+## Uncle vs d1pseN — 24/12 · 09:07
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana d1pseN** @ **3.30** (Unibet) · prob 34% vs casas 26% · ventaja +14%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Uncle** @ **2.80** (Unibet) · prob 41% vs casas 31% · ventaja +14%
 
 - ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 115.082 partidos)  
-Goles esperados: d1pseN 2.59 · Bomb1to 2.85  
-Ganador: d1pseN 34% · empate 20% · Bomb1to 46%  
-Total: más de 5.5 goles 46% · menos 54%  
-Hándicap Bomb1to: −1.5 29% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 115.106 partidos)  
+Goles esperados: Uncle 2.36 · d1pseN 2.22  
+Ganador: Uncle 41% · empate 22% · d1pseN 38%  
+Total: más de 4.5 goles 48% · menos 52%  
+Hándicap Uncle: −1.5 25% · −2.5 13%  
 🔎 **Claves**  
-• Forma: d1pseN ❌➖❌➖✅ | Bomb1to ➖✅➖✅❌  
-• Partidos: d1pseN 619 | Bomb1to 1996  
-• Liga: World Cup A  
-• Unibet: 1 3.30 · X 2.90 · 2 1.98 (sin margen 26%/30%/44%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.30 (+14%) · Paf España 3.30 (+14%)  
+• Forma: Uncle ❌❌➖✅❌ | d1pseN ➖❌➖✅❌  
+• Partidos: Uncle 1225 | d1pseN 620  
+• Liga: Serie A  
+• Unibet: 1 2.80 · X 2.80 · 2 2.28 (sin margen 31%/31%/38%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.80 (+14%) · Paf España 2.80 (+14%)  
 
-## TikitakaMaster vs believer — 24/12 · 08:42
+## Int1liGenT vs Lx7ss — 24/12 · 09:16
 
-👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana TikitakaMaster** @ **1.24** (Unibet) · prob 87% vs casas 70% · ventaja +8%
+👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Lx7ss** @ **2.38** (Unibet) · prob 46% vs casas 37% · ventaja +10%
 
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 115.082 partidos)  
-Goles esperados: TikitakaMaster 6.10 · believer 2.86  
-Ganador: TikitakaMaster 87% · empate 7% · believer 6%  
-Total: más de 8.5 goles 54% · menos 46%  
-Hándicap TikitakaMaster: −1.5 72% · −2.5 59%  
+📊 **Escenarios** (Poisson por jugador, 115.106 partidos)  
+Goles esperados: Int1liGenT 3.49 · Lx7ss 3.49  
+Ganador: Int1liGenT 37% · empate 17% · Lx7ss 46%  
+Total: más de 6.5 goles 55% · menos 45%  
+Hándicap Lx7ss: −1.5 28% · −2.5 17%  
 🔎 **Claves**  
-• Forma: TikitakaMaster ✅✅✅➖✅ | believer ✅➖❌❌❌  
-• Partidos: TikitakaMaster 1223 | believer 1681  
-• Liga: Premier League 2x6  
-• Unibet: 1 1.24 · X 5.60 · 2 6.00 (sin margen 70%/16%/14%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.24 (+8%) · Paf España 1.24 (+8%)  
+• Forma: Int1liGenT ✅✅❌❌❌ | Lx7ss ❌❌✅✅❌  
+• Partidos: Int1liGenT 760 | Lx7ss 1775  
+• Liga: Ligue 1  
+• Unibet: 1 2.06 · X 4.10 · 2 2.38 (sin margen 42%/21%/37%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.38 (+10%) · Paf España 2.38 (+10%)  
+
+## Bomb1to vs Uncle — 24/12 · 09:19
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Uncle** @ **3.40** (Unibet) · prob 38% vs casas 26% · ventaja +31%
+
+- ❌ Valor: ventaja +31% (mín. 16% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 115.106 partidos)  
+Goles esperados: Bomb1to 3.00 · Uncle 2.91  
+Ganador: Bomb1to 43% · empate 19% · Uncle 39%  
+Total: más de 5.5 goles 54% · menos 46%  
+Hándicap Bomb1to: −1.5 28% · −2.5 16%  
+🔎 **Claves**  
+• Forma: Bomb1to ➖✅❌❌✅ | Uncle ❌❌➖✅❌  
+• Partidos: Bomb1to 1998 | Uncle 1225  
+• Liga: Serie A  
+• Unibet: 1 1.88 · X 3.10 · 2 3.40 (sin margen 46%/28%/26%) · ventaja +31%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.40 (+31%) · Paf España 3.40 (+31%)  
 
