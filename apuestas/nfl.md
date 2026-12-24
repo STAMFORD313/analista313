@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 24/12/2026 01:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Oregon State Beavers vs Stanford Cardinal — 24/12 · 01:30
-
-👀 candidata · 🏈 NCAA Football · **Más de 65.5 puntos** @ **1.85** (DraftKings) · prob 52% vs casas 52% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **58.3** puntos · línea 65.5  
-Más 52% · Menos 48%  
-🔎 **Claves**  
-• Forma: Oregon State Beavers ✅✅✅✅❌ | Stanford Cardinal ❌❌✅✅❌  
-• H2H: 8 desde 2016: 3-5  
-• Bajas: Oregon State Beavers: sin bajas; Stanford Cardinal: sin bajas  
-
-## Oregon State Beavers vs Stanford Cardinal — 24/12 · 01:30
-
-👀 candidata · 🏈 NCAA Football · **Oregon State Beavers -2.5** @ **1.93** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Oregon State Beavers cubre -2.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Oregon State Beavers ✅✅✅✅❌ | Stanford Cardinal ❌❌✅✅❌  
-• H2H: 8 desde 2016: 3-5  
-• Bajas: Oregon State Beavers: sin bajas; Stanford Cardinal: sin bajas  
-
-## Oregon State Beavers vs Stanford Cardinal — 24/12 · 01:30
-
-👀 candidata · 🏈 NCAA Football · **Gana Oregon State Beavers** @ **1.77** (DraftKings) · prob 54% vs casas 54% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Oregon State Beavers 54% · Gana Stanford Cardinal 46%  
-Casas: Oregon State Beavers 54% · Stanford Cardinal 46%  
-Hándicap ORST -2.5 · Total puntos 65.5  
-🔎 **Claves**  
-• Forma: Oregon State Beavers ✅✅✅✅❌ | Stanford Cardinal ❌❌✅✅❌  
-• H2H: 8 desde 2016: 3-5  
-• Bajas: Oregon State Beavers: sin bajas; Stanford Cardinal: sin bajas  
-• Favorito de las casas: Oregon State Beavers @ 1.77  
+Actualizado 24/12/2026 01:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## New Mexico Lobos vs Liberty Flames — 24/12 · 03:00
 
