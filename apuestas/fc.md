@@ -1,6 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 24/12/2026 08:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 24/12/2026 09:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+
+## riko vs Int1liGenT — 24/12 · 09:04
+
+👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana riko** @ **2.04** (Unibet) · prob 53% vs casas 43% · ventaja +9%
+
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 115.112 partidos)  
+Goles esperados: riko 2.74 · Int1liGenT 2.32  
+Ganador: riko 53% · empate 20% · Int1liGenT 27%  
+Total: más de 5.5 goles 39% · menos 61%  
+Hándicap riko: −1.5 31% · −2.5 17%  
+🔎 **Claves**  
+• Forma: riko ❌✅✅❌✅ | Int1liGenT ✅✅❌❌❌  
+• Partidos: riko 1197 | Int1liGenT 760  
+• Liga: Ligue 1  
+• Unibet: 1 2.04 · X 4.40 · 2 2.33 (sin margen 43%/20%/37%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.04 (+9%) · Paf España 2.04 (+9%)  
 
 ## Uncle vs d1pseN — 24/12 · 09:07
 
@@ -58,4 +77,23 @@ Hándicap Bomb1to: −1.5 28% · −2.5 16%
 • Liga: Serie A  
 • Unibet: 1 1.88 · X 3.10 · 2 3.40 (sin margen 46%/28%/26%) · ventaja +31%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 3.40 (+31%) · Paf España 3.40 (+31%)  
+
+## MeLToSik vs DaVa — 24/12 · 09:22
+
+👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana DaVa** @ **1.72** (Unibet) · prob 63% vs casas 51% · ventaja +8%
+
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 115.112 partidos)  
+Goles esperados: MeLToSik 1.45 · DaVa 2.54  
+Ganador: MeLToSik 17% · empate 20% · DaVa 63%  
+Total: más de 3.5 goles 56% · menos 44%  
+Hándicap DaVa: −1.5 40% · −2.5 23%  
+🔎 **Claves**  
+• Forma: MeLToSik ➖❌❌➖❌ | DaVa ✅➖✅➖➖  
+• Partidos: MeLToSik 1966 | DaVa 1965  
+• Liga: Champions League AFC  
+• Unibet: 1 4.20 · X 3.10 · 2 1.72 (sin margen 21%/28%/51%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.72 (+8%) · Paf España 1.72 (+8%)  
 
