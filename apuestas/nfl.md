@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 24/12/2026 02:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## New Mexico Lobos vs Liberty Flames — 24/12 · 03:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 41.5 puntos** @ **1.89** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **50.4** puntos · línea 41.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: New Mexico Lobos ✅✅✅✅✅ | Liberty Flames ✅✅✅✅✅  
-• H2H: 2 desde 2018: 0-2  
-• Bajas: New Mexico Lobos: sin bajas; Liberty Flames: sin bajas  
-
-## New Mexico Lobos vs Liberty Flames — 24/12 · 03:00
-
-👀 candidata · 🏈 NCAA Football · **New Mexico Lobos +3** @ **1.93** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: New Mexico Lobos cubre +3 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: New Mexico Lobos ✅✅✅✅✅ | Liberty Flames ✅✅✅✅✅  
-• H2H: 2 desde 2018: 0-2  
-• Bajas: New Mexico Lobos: sin bajas; Liberty Flames: sin bajas  
-
-## New Mexico Lobos vs Liberty Flames — 24/12 · 03:00
-
-👀 candidata · 🏈 NCAA Football · **Gana New Mexico Lobos** @ **2.30** (DraftKings) · prob 42% vs casas 42% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana New Mexico Lobos 71% · Gana Liberty Flames 29%  
-Casas: New Mexico Lobos 42% · Liberty Flames 58%  
-Hándicap LIB -3 · Total puntos 41.5  
-🔎 **Claves**  
-• Forma: New Mexico Lobos ✅✅✅✅✅ | Liberty Flames ✅✅✅✅✅  
-• H2H: 2 desde 2018: 0-2  
-• Bajas: New Mexico Lobos: sin bajas; Liberty Flames: sin bajas  
-• Favorito de las casas: Liberty Flames @ 1.65  
+Actualizado 24/12/2026 03:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Tulane Green Wave vs Wyoming Cowboys — 24/12 · 20:30
 
