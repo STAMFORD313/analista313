@@ -793,9 +793,6 @@
   "B1|2026-12-26|RAAL La Louviere|Beveren",
   "B1|2026-12-26|Standard|St. Gilloise",
   "E0|2026-12-26|Newcastle|Man City",
-  "fc|2435723",
-  "fc|2435941",
-  "fc|2436298",
   "fc|2435288",
   "fc|2435731",
   "fc|2435732",
@@ -1795,7 +1792,10 @@
   "fc|2448003",
   "fc|2447203",
   "fc|2447412",
-  "fc|2448175"
+  "fc|2448175",
+  "fc|2448011",
+  "fc|2448010",
+  "fc|2447834"
  ],
  "signals": [
   {
@@ -5172,32 +5172,6 @@
     "modelo": null
    },
    "placed": false
-  },
-  {
-   "market": "D",
-   "pick": "Empate",
-   "odds": 6.1,
-   "book": "Unibet",
-   "implied": 0.144,
-   "edge": 0.132,
-   "sin_stake": true,
-   "p": 0.186,
-   "key": "fc|2442569",
-   "match": "trisedmice vs ivke",
-   "start": "2026-12-21T21:32:00+00:00",
-   "league": "🎮⚽ FC 27 · Champions League B 2x6",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle trisedmice vs ivke (Champions League B 2x6): goles esperados 3.18-2.85, 1X2 47%/19%/34%. Sin cuotas de casa.",
-   "captured": "2026-12-21T21:27",
-   "version": "3b7a142",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "3-0",
-   "result": false,
-   "close_p": null,
-   "logged": true
   },
   {
    "market": "A",
@@ -21985,7 +21959,11 @@
    "version": "a89abd2",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-6",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -22056,7 +22034,11 @@
    "version": "0a8a759",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-1",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "D",
@@ -22077,7 +22059,11 @@
    "version": "0a8a759",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-1",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -22093,26 +22079,16 @@
    "start": "2026-12-24T21:16:00+00:00",
    "league": "🎮⚽ FC 27 · LaLiga",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 115.803 partidos)",
-    "Goles esperados: Totti 2.48 · Maxa 3.18",
-    "Ganador: Totti 28% · empate 18% · Maxa 53%",
-    "Total: más de 5.5 goles 50% · menos 50%",
-    "Hándicap Maxa: −1.5 36% · −2.5 22%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Totti ❌➖✅✅✅ | Maxa ✅✅❌❌✅",
-    "• Partidos: Totti 1712 | Maxa 1623",
-    "• Liga: LaLiga",
-    "• Unibet: 1 2.48 · X 4.10 · 2 1.98 (sin margen 35%/21%/44%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.98 (+5%) · Paf España 1.98 (+5%)"
-   ],
    "context": "EA FC Esoccer Battle Totti vs Maxa (LaLiga): goles esperados 2.48-3.18, 1X2 28%/18%/53%. Sin cuotas de casa.",
    "captured": "2026-12-24T20:55",
    "version": "0a8a759",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -22145,6 +22121,76 @@
    "context": "EA FC Esoccer Battle hotShot vs RossFCDK (Portugal Primera): goles esperados 2.23-2.11, 1X2 43%/22%/34%. Sin cuotas de casa.",
    "captured": "2026-12-24T21:04",
    "version": "b5a7a9c",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "borees",
+   "odds": 2.38,
+   "book": "Unibet",
+   "implied": 0.368,
+   "edge": 0.202,
+   "sin_stake": true,
+   "p": 0.505,
+   "key": "fc|2448011",
+   "match": "borees vs w1nkos",
+   "start": "2026-12-24T22:04:00+00:00",
+   "league": "🎮⚽ FC 27 · LaLiga",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 115.839 partidos)",
+    "Goles esperados: borees 3.56 · w1nkos 2.94",
+    "Ganador: borees 51% · empate 17% · w1nkos 32%",
+    "Total: más de 6.5 goles 47% · menos 53%",
+    "Hándicap borees: −1.5 36% · −2.5 22%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: borees ❌✅❌✅➖ | w1nkos ❌❌❌✅❌",
+    "• Partidos: borees 1572 | w1nkos 1914",
+    "• Liga: LaLiga",
+    "• Unibet: 1 2.38 · X 4.90 · 2 1.93 (sin margen 37%/18%/45%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.38 (+20%) · Paf España 2.38 (+20%)"
+   ],
+   "context": "EA FC Esoccer Battle borees vs w1nkos (LaLiga): goles esperados 3.56-2.94, 1X2 51%/17%/32%. Sin cuotas de casa.",
+   "captured": "2026-12-24T21:33",
+   "version": "c82b2dc",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Pavlinho19",
+   "odds": 1.86,
+   "book": "Unibet",
+   "implied": 0.468,
+   "edge": 0.127,
+   "sin_stake": true,
+   "p": 0.606,
+   "key": "fc|2448010",
+   "match": "Totti vs Pavlinho19",
+   "start": "2026-12-24T22:04:00+00:00",
+   "league": "🎮⚽ FC 27 · LaLiga",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 115.839 partidos)",
+    "Goles esperados: Totti 2.19 · Pavlinho19 3.23",
+    "Ganador: Totti 22% · empate 18% · Pavlinho19 61%",
+    "Total: más de 5.5 goles 46% · menos 54%",
+    "Hándicap Pavlinho19: −1.5 41% · −2.5 26%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Totti ✅✅❌❌➖ | Pavlinho19 ✅✅✅✅➖",
+    "• Partidos: Totti 1715 | Pavlinho19 1608",
+    "• Liga: LaLiga",
+    "• Unibet: 1 3.00 · X 3.60 · 2 1.86 (sin margen 29%/24%/47%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 1.86 (+13%) · Paf España 1.86 (+13%)"
+   ],
+   "context": "EA FC Esoccer Battle Totti vs Pavlinho19 (LaLiga): goles esperados 2.19-3.23, 1X2 22%/18%/61%. Sin cuotas de casa.",
+   "captured": "2026-12-24T21:33",
+   "version": "c82b2dc",
    "bajas": "",
    "considered": true,
    "placed": false
