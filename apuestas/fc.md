@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 24/12/2026 20:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Gaga vs SpeciAL — 24/12 · 20:04
-
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana SpeciAL** @ **2.25** (Unibet) · prob 54% vs casas 39% · ventaja +22%
-
-- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 115.695 partidos)  
-Goles esperados: Gaga 2.44 · SpeciAL 3.22  
-Ganador: Gaga 28% · empate 18% · SpeciAL 54%  
-Total: más de 5.5 goles 50% · menos 50%  
-Hándicap SpeciAL: −1.5 37% · −2.5 23%  
-🔎 **Claves**  
-• Forma: Gaga ❌✅❌➖✅ | SpeciAL ❌✅✅✅✅  
-• Partidos: Gaga 1700 | SpeciAL 1428  
-• Liga: Europa League  
-• Unibet: 1 2.12 · X 4.25 · 2 2.25 (sin margen 41%/20%/39%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.25 (+22%) · Paf España 2.25 (+22%)  
-
-## chevare vs Animal — 24/12 · 20:10
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Animal** @ **2.45** (Unibet) · prob 51% vs casas 36% · ventaja +24%
-
-- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 115.695 partidos)  
-Goles esperados: chevare 3.34 · Animal 3.83  
-Ganador: chevare 33% · empate 17% · Animal 51%  
-Total: más de 7.5 goles 43% · menos 57%  
-Hándicap Animal: −1.5 35% · −2.5 22%  
-🔎 **Claves**  
-• Forma: chevare ✅➖✅➖❌ | Animal ➖➖✅❌➖  
-• Partidos: chevare 1190 | Animal 1286  
-• Liga: Premier League  
-• Unibet: 1 1.95 · X 4.40 · 2 2.45 (sin margen 45%/20%/36%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.45 (+24%) · Paf España 2.45 (+24%)  
+Actualizado 24/12/2026 20:34 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Krkula vs Animal — 24/12 · 20:46
 
@@ -58,4 +20,61 @@ Hándicap Krkula: −1.5 33% · −2.5 21%
 • Liga: Premier League  
 • Unibet: 1 2.55 · X 4.60 · 2 1.87 (sin margen 34%/19%/47%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.55 (+17%) · Paf España 2.55 (+17%)  
+
+## Gaga vs vivienne — 24/12 · 20:52
+
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana vivienne** @ **2.38** (Unibet) · prob 48% vs casas 37% · ventaja +14%
+
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 115.725 partidos)  
+Goles esperados: Gaga 2.23 · vivienne 2.67  
+Ganador: Gaga 31% · empate 20% · vivienne 48%  
+Total: más de 4.5 goles 54% · menos 46%  
+Hándicap vivienne: −1.5 31% · −2.5 17%  
+🔎 **Claves**  
+• Forma: Gaga ❌➖✅❌➖ | vivienne ❌❌✅✅❌  
+• Partidos: Gaga 1702 | vivienne 1350  
+• Liga: Europa League  
+• Unibet: 1 2.02 · X 4.30 · 2 2.38 (sin margen 43%/20%/37%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.38 (+14%) · Paf España 2.38 (+14%)  
+
+## Lukapaja vs Firminho — 24/12 · 20:55
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Firminho** @ **2.12** (Unibet) · prob 55% vs casas 41% · ventaja +17%
+
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 115.725 partidos)  
+Goles esperados: Lukapaja 3.01 · Firminho 3.80  
+Ganador: Lukapaja 28% · empate 17% · Firminho 55%  
+Total: más de 6.5 goles 52% · menos 48%  
+Hándicap Firminho: −1.5 39% · −2.5 25%  
+🔎 **Claves**  
+• Forma: Lukapaja ❌❌❌❌❌ | Firminho ❌❌✅➖✅  
+• Partidos: Lukapaja 592 | Firminho 1514  
+• Liga: Serie A  
+• Unibet: 1 2.05 · X 5.60 · 2 2.12 (sin margen 43%/16%/41%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.12 (+17%) · Paf España 2.12 (+17%)  
+
+## SpeciAL vs Gaga — 24/12 · 21:04
+
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana SpeciAL** @ **2.45** (Unibet) · prob 54% vs casas 36% · ventaja +33%
+
+- ❌ Valor: ventaja +33% (mín. 16% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 115.725 partidos)  
+Goles esperados: SpeciAL 3.19 · Gaga 2.41  
+Ganador: SpeciAL 54% · empate 18% · Gaga 27%  
+Total: más de 5.5 goles 49% · menos 51%  
+Hándicap SpeciAL: −1.5 37% · −2.5 23%  
+🔎 **Claves**  
+• Forma: SpeciAL ✅✅✅➖✅ | Gaga ❌➖✅❌➖  
+• Partidos: SpeciAL 1430 | Gaga 1702  
+• Liga: Europa League  
+• Unibet: 1 2.45 · X 4.60 · 2 1.93 (sin margen 36%/19%/45%) · ventaja +33%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.45 (+33%) · Paf España 2.45 (+33%)  
 

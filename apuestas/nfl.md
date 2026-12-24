@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 24/12/2026 20:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Tulane Green Wave vs Wyoming Cowboys — 24/12 · 20:30
-
-👀 candidata · 🏈 NCAA Football · **Más de 45.5 puntos** @ **1.93** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **42.3** puntos · línea 45.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Tulane Green Wave ✅❌✅❌✅ | Wyoming Cowboys ✅❌✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Tulane Green Wave: sin bajas; Wyoming Cowboys: sin bajas  
-
-## Tulane Green Wave vs Wyoming Cowboys — 24/12 · 20:30
-
-👀 candidata · 🏈 NCAA Football · **Tulane Green Wave +2.5** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Tulane Green Wave cubre +2.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Tulane Green Wave ✅❌✅❌✅ | Wyoming Cowboys ✅❌✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Tulane Green Wave: sin bajas; Wyoming Cowboys: sin bajas  
-
-## Tulane Green Wave vs Wyoming Cowboys — 24/12 · 20:30
-
-👀 candidata · 🏈 NCAA Football · **Gana Tulane Green Wave** @ **2.14** (DraftKings) · prob 45% vs casas 45% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Tulane Green Wave 81% · Gana Wyoming Cowboys 19%  
-Casas: Tulane Green Wave 45% · Wyoming Cowboys 55%  
-Hándicap WYO -2.5 · Total puntos 45.5  
-🔎 **Claves**  
-• Forma: Tulane Green Wave ✅❌✅❌✅ | Wyoming Cowboys ✅❌✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Tulane Green Wave: sin bajas; Wyoming Cowboys: sin bajas  
-• Favorito de las casas: Wyoming Cowboys @ 1.74  
+Actualizado 24/12/2026 20:34 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## UNLV Rebels vs San Diego State Aztecs — 25/12 · 01:00
 
