@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 24/12/2026 09:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 24/12/2026 09:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Lx7ss vs Duka — 24/12 · 09:28
+## d1pseN vs Uncle — 24/12 · 10:07
 
-👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Lx7ss** @ **2.50** (Unibet) · prob 49% vs casas 35% · ventaja +22%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Uncle** @ **2.85** (Unibet) · prob 42% vs casas 30% · ventaja +21%
 
-- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +21% (mín. 14% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 115.128 partidos)  
-Goles esperados: Lx7ss 3.04 · Duka 2.58  
-Ganador: Lx7ss 49% · empate 19% · Duka 32%  
-Total: más de 5.5 goles 49% · menos 51%  
-Hándicap Lx7ss: −1.5 32% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 115.156 partidos)  
+Goles esperados: d1pseN 2.21 · Uncle 2.37  
+Ganador: d1pseN 36% · empate 22% · Uncle 42%  
+Total: más de 4.5 goles 48% · menos 52%  
+Hándicap Uncle: −1.5 26% · −2.5 13%  
 🔎 **Claves**  
-• Forma: Lx7ss ❌✅✅❌❌ | Duka ✅✅❌✅✅  
-• Partidos: Lx7ss 1776 | Duka 1594  
-• Liga: Ligue 1  
-• Unibet: 1 2.50 · X 4.10 · 2 1.97 (sin margen 35%/21%/44%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.50 (+22%) · Paf España 2.50 (+22%)  
-
-## riko vs malverz — 24/12 · 09:28
-
-👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana malverz** @ **3.25** (Unibet) · prob 34% vs casas 27% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 115.128 partidos)  
-Goles esperados: riko 2.80 · malverz 2.57  
-Ganador: riko 46% · empate 20% · malverz 34%  
-Total: más de 5.5 goles 45% · menos 55%  
-Hándicap riko: −1.5 29% · −2.5 16%  
-🔎 **Claves**  
-• Forma: riko ✅❌✅✅➖ | malverz ❌❌✅✅❌  
-• Partidos: riko 1199 | malverz 546  
-• Liga: Ligue 1  
-• Unibet: 1 1.61 · X 4.80 · 2 3.25 (sin margen 55%/18%/27%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.25 (+12%) · Paf España 3.25 (+12%)  
-
-## Uncle vs KraftVK — 24/12 · 09:31
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana KraftVK** @ **2.60** (Unibet) · prob 49% vs casas 33% · ventaja +28%
-
-- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 115.128 partidos)  
-Goles esperados: Uncle 2.70 · KraftVK 3.20  
-Ganador: Uncle 32% · empate 19% · KraftVK 49%  
-Total: más de 5.5 goles 54% · menos 46%  
-Hándicap KraftVK: −1.5 33% · −2.5 20%  
-🔎 **Claves**  
-• Forma: Uncle ➖✅❌➖➖ | KraftVK ❌✅➖✅✅  
-• Partidos: Uncle 1227 | KraftVK 1460  
+• Forma: d1pseN ❌❌➖➖✅ | Uncle ❌➖➖➖✅  
+• Partidos: d1pseN 624 | Uncle 1229  
 • Liga: Serie A  
-• Unibet: 1 2.38 · X 2.88 · 2 2.60 (sin margen 36%/30%/33%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.60 (+28%) · Paf España 2.60 (+28%)  
+• Unibet: 1 2.23 · X 2.80 · 2 2.85 (sin margen 39%/31%/30%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.85 (+21%) · Paf España 2.85 (+21%)  
+
+## why vs believer — 24/12 · 10:14
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana why** @ **1.95** (Unibet) · prob 60% vs casas 45% · ventaja +17%
+
+- ✅ Valor: ventaja +17% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 115.156 partidos)  
+Goles esperados: why 4.83 · believer 3.89  
+Ganador: why 60% · empate 14% · believer 26%  
+Total: más de 8.5 goles 51% · menos 49%  
+Hándicap why: −1.5 42% · −2.5 29%  
+🔎 **Claves**  
+• Forma: why ❌✅➖❌❌ | believer ❌➖❌❌➖  
+• Partidos: why 1102 | believer 1685  
+• Liga: Champions League A 2x6  
+• Unibet: 1 1.95 · X 4.90 · 2 2.33 (sin margen 45%/18%/37%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.95 (+17%) · Paf España 1.95 (+17%)  
+
+## Uncle vs Bomb1to — 24/12 · 10:19
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Uncle** @ **3.70** (Unibet) · prob 40% vs casas 24% · ventaja +46%
+
+- ❌ Valor: ventaja +46% (mín. 20% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 115.156 partidos)  
+Goles esperados: Uncle 2.99 · Bomb1to 2.98  
+Ganador: Uncle 40% · empate 19% · Bomb1to 42%  
+Total: más de 5.5 goles 55% · menos 45%  
+Hándicap Uncle: −1.5 27% · −2.5 15%  
+🔎 **Claves**  
+• Forma: Uncle ❌➖➖➖✅ | Bomb1to ✅❌➖❌❌  
+• Partidos: Uncle 1229 | Bomb1to 2002  
+• Liga: Serie A  
+• Unibet: 1 3.70 · X 3.25 · 2 1.76 (sin margen 24%/27%/50%) · ventaja +46%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.70 (+47%) · Paf España 3.70 (+47%)  
 
