@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 24/12/2026 00:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 24/12/2026 01:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Oregon State Beavers vs Stanford Cardinal — 24/12 · 01:30
 
@@ -510,6 +510,56 @@ Hándicap UNC -6.5 · Total puntos 47.5
 • Bajas: North Carolina Tar Heels: sin bajas; Illinois Fighting Illini: sin bajas  
 • Favorito de las casas: North Carolina Tar Heels @ 1.40  
 
+## Indianapolis Colts vs Cincinnati Bengals — 26/12 · 22:30
+
+👀 candidata · 🏈 NFL · **Más de 53.5 puntos** @ **1.84** (DraftKings) · prob 52% vs casas 52% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **50.3** puntos · línea 53.5  
+Más 52% · Menos 48%  
+🔎 **Claves**  
+• Forma: Indianapolis Colts ✅❌❌✅❌ | Cincinnati Bengals ❌✅❌✅❌  
+• H2H: 9 desde 2017: 6-3  
+• Bajas: Indianapolis Colts: 5 fuera, 20 duda (Akeem Davis-Gaither, CJ Allen, Grover Stewart); Cincinnati Bengals: 3 fuera, 22 duda (Cedric Johnson, Swayze Bozeman, Oren Burks)  
+🧩 Combinada: Gana Indianapolis Colts + Más de 53.5 puntos → prob. 14%, cuota justa 7.18  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.83 (producto de piernas) · prob. 14% · ventaja -5%  
+
+## Indianapolis Colts vs Cincinnati Bengals — 26/12 · 22:30
+
+👀 candidata · 🏈 NFL · **Indianapolis Colts +7** @ **1.92** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Indianapolis Colts cubre +7 con prob. 50% (casas 50%)  
+🔎 **Claves**  
+• Forma: Indianapolis Colts ✅❌❌✅❌ | Cincinnati Bengals ❌✅❌✅❌  
+• H2H: 9 desde 2017: 6-3  
+• Bajas: Indianapolis Colts: 5 fuera, 20 duda (Akeem Davis-Gaither, CJ Allen, Grover Stewart); Cincinnati Bengals: 3 fuera, 22 duda (Cedric Johnson, Swayze Bozeman, Oren Burks)  
+🧩 Combinada: Gana Indianapolis Colts + Más de 53.5 puntos → prob. 14%, cuota justa 7.18  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.83 (producto de piernas) · prob. 14% · ventaja -5%  
+
+## Indianapolis Colts vs Cincinnati Bengals — 26/12 · 22:30
+
+👀 candidata · 🏈 NFL · **Gana Indianapolis Colts** @ **3.71** (DraftKings) · prob 26% vs casas 26% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 3.362 partidos y bajas)  
+Gana Indianapolis Colts 26% · Gana Cincinnati Bengals 74%  
+Casas: Indianapolis Colts 26% · Cincinnati Bengals 74%  
+Hándicap CIN -7 · Total puntos 53.5  
+🔎 **Claves**  
+• Forma: Indianapolis Colts ✅❌❌✅❌ | Cincinnati Bengals ❌✅❌✅❌  
+• H2H: 9 desde 2017: 6-3  
+• Bajas: Indianapolis Colts: 5 fuera, 20 duda (Akeem Davis-Gaither, CJ Allen, Grover Stewart); Cincinnati Bengals: 3 fuera, 22 duda (Cedric Johnson, Swayze Bozeman, Oren Burks)  
+• Favorito de las casas: Cincinnati Bengals @ 1.30  
+🧩 Combinada: Gana Indianapolis Colts + Más de 53.5 puntos → prob. 14%, cuota justa 7.18  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.83 (producto de piernas) · prob. 14% · ventaja -5%  
+
 ## Central Michigan Chippewas vs Marshall Thundering Herd — 26/12 · 23:30
 
 👀 candidata · 🏈 NCAA Football · **Más de 48.5 puntos** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
@@ -597,6 +647,56 @@ Hándicap UCF -3.5 · Total puntos 41.5
 • H2H: sin precedentes  
 • Bajas: UCF Knights: sin bajas; Minnesota Golden Gophers: sin bajas  
 • Favorito de las casas: UCF Knights @ 1.59  
+
+## Minnesota Vikings vs Washington Commanders — 27/12 · 02:00
+
+👀 candidata · 🏈 NFL · **Más de 42.5 puntos** @ **1.92** (DraftKings) · prob 50% vs casas 50% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **41.7** puntos · línea 42.5  
+Más 50% · Menos 50%  
+🔎 **Claves**  
+• Forma: Minnesota Vikings ❌✅✅✅❌ | Washington Commanders ✅✅❌✅❌  
+• H2H: 3 desde 2019: 3-0  
+• Bajas: Minnesota Vikings: 2 fuera, 23 duda (Josh Oliver, Gavin Bartholomew); Washington Commanders: 1 fuera, 24 duda (Drew Stevens)  
+🧩 Combinada: Gana Washington Commanders + Menos de 42.5 puntos → prob. 14%, cuota justa 7.16  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.79 (producto de piernas) · prob. 14% · ventaja -5%  
+
+## Minnesota Vikings vs Washington Commanders — 27/12 · 02:00
+
+👀 candidata · 🏈 NFL · **Minnesota Vikings -7** @ **1.92** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Minnesota Vikings cubre -7 con prob. 50% (casas 50%)  
+🔎 **Claves**  
+• Forma: Minnesota Vikings ❌✅✅✅❌ | Washington Commanders ✅✅❌✅❌  
+• H2H: 3 desde 2019: 3-0  
+• Bajas: Minnesota Vikings: 2 fuera, 23 duda (Josh Oliver, Gavin Bartholomew); Washington Commanders: 1 fuera, 24 duda (Drew Stevens)  
+🧩 Combinada: Gana Washington Commanders + Menos de 42.5 puntos → prob. 14%, cuota justa 7.16  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.79 (producto de piernas) · prob. 14% · ventaja -5%  
+
+## Minnesota Vikings vs Washington Commanders — 27/12 · 02:00
+
+👀 candidata · 🏈 NFL · **Gana Minnesota Vikings** @ **1.31** (DraftKings) · prob 73% vs casas 73% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 3.362 partidos y bajas)  
+Gana Minnesota Vikings 73% · Gana Washington Commanders 27%  
+Casas: Minnesota Vikings 73% · Washington Commanders 27%  
+Hándicap MIN -7 · Total puntos 42.5  
+🔎 **Claves**  
+• Forma: Minnesota Vikings ❌✅✅✅❌ | Washington Commanders ✅✅❌✅❌  
+• H2H: 3 desde 2019: 3-0  
+• Bajas: Minnesota Vikings: 2 fuera, 23 duda (Josh Oliver, Gavin Bartholomew); Washington Commanders: 1 fuera, 24 duda (Drew Stevens)  
+• Favorito de las casas: Minnesota Vikings @ 1.31  
+🧩 Combinada: Gana Washington Commanders + Menos de 42.5 puntos → prob. 14%, cuota justa 7.16  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.79 (producto de piernas) · prob. 14% · ventaja -5%  
 
 ## Virginia Tech Hokies vs Army Black Knights — 28/12 · 20:00
 
