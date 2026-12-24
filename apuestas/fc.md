@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 24/12/2026 19:32 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 24/12/2026 20:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Gaga vs maggett0 — 24/12 · 19:40
+## Gaga vs SpeciAL — 24/12 · 20:04
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana maggett0** @ **2.48** (Unibet) · prob 47% vs casas 35% · ventaja +17%
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana SpeciAL** @ **2.25** (Unibet) · prob 54% vs casas 39% · ventaja +22%
 
-- ✅ Valor: ventaja +17% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 115.675 partidos)  
-Goles esperados: Gaga 2.34 · maggett0 2.79  
-Ganador: Gaga 33% · empate 20% · maggett0 47%  
-Total: más de 5.5 goles 41% · menos 59%  
-Hándicap maggett0: −1.5 31% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 115.695 partidos)  
+Goles esperados: Gaga 2.44 · SpeciAL 3.22  
+Ganador: Gaga 28% · empate 18% · SpeciAL 54%  
+Total: más de 5.5 goles 50% · menos 50%  
+Hándicap SpeciAL: −1.5 37% · −2.5 23%  
 🔎 **Claves**  
-• Forma: Gaga ❌❌✅❌➖ | maggett0 ✅✅✅✅❌  
-• Partidos: Gaga 1699 | maggett0 1538  
+• Forma: Gaga ❌✅❌➖✅ | SpeciAL ❌✅✅✅✅  
+• Partidos: Gaga 1700 | SpeciAL 1428  
 • Liga: Europa League  
-• Unibet: 1 1.97 · X 4.20 · 2 2.48 (sin margen 44%/21%/35%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.48 (+17%) · Paf España 2.48 (+17%)  
+• Unibet: 1 2.12 · X 4.25 · 2 2.25 (sin margen 41%/20%/39%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.25 (+22%) · Paf España 2.25 (+22%)  
 
-## ramzes vs SDI — 24/12 · 19:46
+## chevare vs Animal — 24/12 · 20:10
 
-👀 candidata · 🎮⚽ FC 27 · A-League · **Empate** @ **7.50** (Unibet) · prob 17% vs casas 12% · ventaja +24%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Animal** @ **2.45** (Unibet) · prob 51% vs casas 36% · ventaja +24%
 
 - ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 115.675 partidos)  
-Goles esperados: ramzes 3.79 · SDI 3.15  
-Ganador: ramzes 54% · empate 17% · SDI 30%  
-Total: más de 6.5 goles 54% · menos 46%  
-Hándicap ramzes: −1.5 37% · −2.5 23%  
-🔎 **Claves**  
-• Forma: ramzes ✅✅❌✅✅ | SDI ✅✅❌✅✅  
-• Partidos: ramzes 1660 | SDI 1220  
-• Liga: A-League  
-• Unibet: 1 1.47 · X 7.50 · 2 2.95 (sin margen 59%/12%/29%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.50 (+24%) · Paf España 7.50 (+24%)  
-
-## vivienne vs Gaga — 24/12 · 19:52
-
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana vivienne** @ **2.40** (Unibet) · prob 47% vs casas 36% · ventaja +13%
-
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 115.675 partidos)  
-Goles esperados: vivienne 2.69 · Gaga 2.26  
-Ganador: vivienne 47% · empate 20% · Gaga 32%  
-Total: más de 4.5 goles 55% · menos 45%  
-Hándicap vivienne: −1.5 31% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 115.695 partidos)  
+Goles esperados: chevare 3.34 · Animal 3.83  
+Ganador: chevare 33% · empate 17% · Animal 51%  
+Total: más de 7.5 goles 43% · menos 57%  
+Hándicap Animal: −1.5 35% · −2.5 22%  
 🔎 **Claves**  
-• Forma: vivienne ✅✅❌✅❌ | Gaga ❌❌✅❌➖  
-• Partidos: vivienne 1346 | Gaga 1699  
-• Liga: Europa League  
-• Unibet: 1 2.40 · X 4.70 · 2 1.94 (sin margen 36%/19%/45%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.40 (+13%) · Paf España 2.40 (+13%)  
+• Forma: chevare ✅➖✅➖❌ | Animal ➖➖✅❌➖  
+• Partidos: chevare 1190 | Animal 1286  
+• Liga: Premier League  
+• Unibet: 1 1.95 · X 4.40 · 2 2.45 (sin margen 45%/20%/36%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.45 (+24%) · Paf España 2.45 (+24%)  
+
+## Krkula vs Animal — 24/12 · 20:46
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Krkula** @ **2.55** (Unibet) · prob 46% vs casas 34% · ventaja +17%
+
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 115.695 partidos)  
+Goles esperados: Krkula 3.93 · Animal 3.60  
+Ganador: Krkula 46% · empate 16% · Animal 38%  
+Total: más de 7.5 goles 48% · menos 52%  
+Hándicap Krkula: −1.5 33% · −2.5 21%  
+🔎 **Claves**  
+• Forma: Krkula ❌✅❌✅✅ | Animal ➖➖✅❌➖  
+• Partidos: Krkula 1259 | Animal 1286  
+• Liga: Premier League  
+• Unibet: 1 2.55 · X 4.60 · 2 1.87 (sin margen 34%/19%/47%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.55 (+17%) · Paf España 2.55 (+17%)  
 
