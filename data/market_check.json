@@ -1,20 +1,20 @@
 {
  "nba": {
   "ganador": {
-   "n": 1462,
-   "ll_modelo": 0.614,
-   "ll_mercado": 0.5829,
+   "n": 1477,
+   "ll_modelo": 0.615,
+   "ll_mercado": 0.5834,
    "w_opt": 0.0,
-   "ll_2a_mitad_w_opt": 0.5534,
-   "ll_2a_mitad_mercado": 0.5534,
+   "ll_2a_mitad_w_opt": 0.5569,
+   "ll_2a_mitad_mercado": 0.5569,
    "modelo_menos_mercado_2a": [
-    0.042,
-    0.0081
+    0.0415,
+    0.008
    ],
    "roi_bot_w05": [
-    -0.0608,
-    0.0657,
-    425
+    -0.0612,
+    0.0652,
+    430
    ],
    "roi_2a_mitad_w_opt": [
     0.0,
@@ -23,20 +23,20 @@
    ]
   },
   "hándicap": {
-   "n": 1462,
-   "ll_modelo": 0.7243,
+   "n": 1477,
+   "ll_modelo": 0.7246,
    "ll_mercado": 0.6927,
    "w_opt": 0.0,
    "ll_2a_mitad_w_opt": 0.6929,
    "ll_2a_mitad_mercado": 0.6929,
    "modelo_menos_mercado_2a": [
-    0.0363,
-    0.0094
+    0.036,
+    0.0093
    ],
    "roi_bot_w05": [
-    -0.0798,
-    0.0424,
-    509
+    -0.0814,
+    0.0422,
+    512
    ],
    "roi_2a_mitad_w_opt": [
     0.0,
@@ -45,20 +45,20 @@
    ]
   },
   "totales": {
-   "n": 1461,
-   "ll_modelo": 0.7203,
+   "n": 1476,
+   "ll_modelo": 0.72,
    "ll_mercado": 0.6927,
    "w_opt": 0.0,
    "ll_2a_mitad_w_opt": 0.6922,
    "ll_2a_mitad_mercado": 0.6922,
    "modelo_menos_mercado_2a": [
-    0.0269,
-    0.0092
+    0.0268,
+    0.0091
    ],
    "roi_bot_w05": [
-    -0.0567,
-    0.0397,
-    579
+    -0.0566,
+    0.0395,
+    585
    ],
    "roi_2a_mitad_w_opt": [
     0.0,
@@ -252,19 +252,19 @@
   },
   "hándicap": {
    "n": 620,
-   "ll_modelo": 0.7753,
+   "ll_modelo": 0.7763,
    "ll_mercado": 0.692,
    "w_opt": 0.0,
    "ll_2a_mitad_w_opt": 0.6905,
    "ll_2a_mitad_mercado": 0.6905,
    "modelo_menos_mercado_2a": [
-    0.0497,
-    0.0182
+    0.0506,
+    0.0184
    ],
    "roi_bot_w05": [
-    -0.0943,
-    0.0531,
-    314
+    -0.0965,
+    0.0525,
+    321
    ],
    "roi_2a_mitad_w_opt": [
     0.0,
@@ -330,9 +330,9 @@
     0.0142
    ],
    "roi_bot_w05": [
-    -0.0734,
+    -0.0716,
     0.0427,
-    501
+    500
    ],
    "roi_2a_mitad_w_opt": [
     0.0,

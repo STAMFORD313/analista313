@@ -1,12 +1,12 @@
 {
  "nba": {
-  "rho": 0.0232,
-  "sd_margin": 14.6,
-  "sd_total": 19.14,
-  "n_test": 1396,
-  "ll_indep": 1.32794,
-  "ll_copula": 1.32813,
-  "se": 0.00038
+  "rho": 0.0266,
+  "sd_margin": 14.62,
+  "sd_total": 19.15,
+  "n_test": 1398,
+  "ll_indep": 1.32793,
+  "ll_copula": 1.32825,
+  "se": 0.00043
  },
  "nfl": {
   "rho": 0.0347,
