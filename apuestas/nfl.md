@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 24/12/2026 04:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 24/12/2026 04:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Tulane Green Wave vs Wyoming Cowboys — 24/12 · 20:30
 
