@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 24/12/2026 20:34 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 24/12/2026 21:03 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Club Brugge vs Charleroi — 26/12 · 13:30
 
@@ -4608,6 +4608,156 @@ Faltas 10.8 - 12.6: total +22.5 54% · Standard +11.5 39% · St. Gilloise +11.5 
 Tiros a puerta 3.2 - 6.0: total +9.5 44% · Standard +5.5 12% · St. Gilloise +4.5 68%  
 🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Standard + Menos de 5.5 córners de Standard + Menos de 2.5 tarjetas de Standard → prob. 43%, cuota justa 2.34 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 5.5 tiros a puerta de Standard + Menos de 5.5 córners de Standard + Menos de 2.5 tarjetas de Standard + Menos de 2.5 goles + Menos de 11.5 faltas de Standard → prob. 18%, cuota justa 5.53  
+
+## RAAL La Louviere vs Beveren — 26/12 · 20:45
+
+👀 candidata · 🇧🇪 Pro League · **Más de 3.5 córners de RAAL La Louviere** @ **1.53** (Unibet) · prob 63% vs casas 60% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.74 - 0.99)  
+1 45% · X 28% · 2 27%  
+1X 73% · X2 55% · 12 72%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 52%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: RAAL La Louviere ❌❌✅➖➖ | Beveren ❌✅➖✅➖  
+• H2H: sin precedentes  
+• Bajas: RAAL La Louviere: sin bajas; Beveren: sin bajas  
+• Favorito de las casas: Beveren @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.5: total +10.5 35% · RAAL La Louviere +5.5 37% · Beveren +4.5 46%  
+Tarjetas 1.8 - 2.2: total +3.5 56% · RAAL La Louviere +2.5 28% · Beveren +2.5 38%  
+Faltas 10.5 - 11.3: total +22.5 43% · RAAL La Louviere +11.5 36% · Beveren +11.5 46%  
+Tiros a puerta 5.0 - 4.3: total +9.5 44% · RAAL La Louviere +5.5 38% · Beveren +4.5 42%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 11.5 faltas de RAAL La Louviere → prob. 31%, cuota justa 3.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 11.5 faltas de RAAL La Louviere + Menos de 5.5 tiros a puerta de RAAL La Louviere → prob. 19%, cuota justa 5.13  
+
+## RAAL La Louviere vs Beveren — 26/12 · 20:45
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 5.5 córners de RAAL La Louviere** @ **1.38** (Unibet) · prob 65% vs casas 67% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.74 - 0.99)  
+1 45% · X 28% · 2 27%  
+1X 73% · X2 55% · 12 72%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 52%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: RAAL La Louviere ❌❌✅➖➖ | Beveren ❌✅➖✅➖  
+• H2H: sin precedentes  
+• Bajas: RAAL La Louviere: sin bajas; Beveren: sin bajas  
+• Favorito de las casas: Beveren @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.5: total +10.5 35% · RAAL La Louviere +5.5 37% · Beveren +4.5 46%  
+Tarjetas 1.8 - 2.2: total +3.5 56% · RAAL La Louviere +2.5 28% · Beveren +2.5 38%  
+Faltas 10.5 - 11.3: total +22.5 43% · RAAL La Louviere +11.5 36% · Beveren +11.5 46%  
+Tiros a puerta 5.0 - 4.3: total +9.5 44% · RAAL La Louviere +5.5 38% · Beveren +4.5 42%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 11.5 faltas de RAAL La Louviere → prob. 31%, cuota justa 3.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 11.5 faltas de RAAL La Louviere + Menos de 5.5 tiros a puerta de RAAL La Louviere → prob. 19%, cuota justa 5.13  
+
+## RAAL La Louviere vs Beveren — 26/12 · 20:45
+
+👀 candidata · 🇧🇪 Pro League · **Más de 3.5 córners de Beveren** @ **1.40** (Unibet) · prob 64% vs casas 65% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.74 - 0.99)  
+1 45% · X 28% · 2 27%  
+1X 73% · X2 55% · 12 72%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 52%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: RAAL La Louviere ❌❌✅➖➖ | Beveren ❌✅➖✅➖  
+• H2H: sin precedentes  
+• Bajas: RAAL La Louviere: sin bajas; Beveren: sin bajas  
+• Favorito de las casas: Beveren @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.5: total +10.5 35% · RAAL La Louviere +5.5 37% · Beveren +4.5 46%  
+Tarjetas 1.8 - 2.2: total +3.5 56% · RAAL La Louviere +2.5 28% · Beveren +2.5 38%  
+Faltas 10.5 - 11.3: total +22.5 43% · RAAL La Louviere +11.5 36% · Beveren +11.5 46%  
+Tiros a puerta 5.0 - 4.3: total +9.5 44% · RAAL La Louviere +5.5 38% · Beveren +4.5 42%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 11.5 faltas de RAAL La Louviere → prob. 31%, cuota justa 3.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 11.5 faltas de RAAL La Louviere + Menos de 5.5 tiros a puerta de RAAL La Louviere → prob. 19%, cuota justa 5.13  
+
+## RAAL La Louviere vs Beveren — 26/12 · 20:45
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 4.5 córners de Beveren** @ **1.89** (Unibet) · prob 52% vs casas 49% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.74 - 0.99)  
+1 45% · X 28% · 2 27%  
+1X 73% · X2 55% · 12 72%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 52%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: RAAL La Louviere ❌❌✅➖➖ | Beveren ❌✅➖✅➖  
+• H2H: sin precedentes  
+• Bajas: RAAL La Louviere: sin bajas; Beveren: sin bajas  
+• Favorito de las casas: Beveren @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.5: total +10.5 35% · RAAL La Louviere +5.5 37% · Beveren +4.5 46%  
+Tarjetas 1.8 - 2.2: total +3.5 56% · RAAL La Louviere +2.5 28% · Beveren +2.5 38%  
+Faltas 10.5 - 11.3: total +22.5 43% · RAAL La Louviere +11.5 36% · Beveren +11.5 46%  
+Tiros a puerta 5.0 - 4.3: total +9.5 44% · RAAL La Louviere +5.5 38% · Beveren +4.5 42%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 11.5 faltas de RAAL La Louviere → prob. 31%, cuota justa 3.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 11.5 faltas de RAAL La Louviere + Menos de 5.5 tiros a puerta de RAAL La Louviere → prob. 19%, cuota justa 5.13  
+
+## RAAL La Louviere vs Beveren — 26/12 · 20:45
+
+👀 candidata · 🇧🇪 Pro League · **Más de 7.5 córners** @ **1.34** (Unibet) · prob 70% vs casas 68% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.74 - 0.99)  
+1 45% · X 28% · 2 27%  
+1X 73% · X2 55% · 12 72%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 52%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: RAAL La Louviere ❌❌✅➖➖ | Beveren ❌✅➖✅➖  
+• H2H: sin precedentes  
+• Bajas: RAAL La Louviere: sin bajas; Beveren: sin bajas  
+• Favorito de las casas: Beveren @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.5: total +10.5 35% · RAAL La Louviere +5.5 37% · Beveren +4.5 46%  
+Tarjetas 1.8 - 2.2: total +3.5 56% · RAAL La Louviere +2.5 28% · Beveren +2.5 38%  
+Faltas 10.5 - 11.3: total +22.5 43% · RAAL La Louviere +11.5 36% · Beveren +11.5 46%  
+Tiros a puerta 5.0 - 4.3: total +9.5 44% · RAAL La Louviere +5.5 38% · Beveren +4.5 42%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 11.5 faltas de RAAL La Louviere → prob. 31%, cuota justa 3.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 11.5 faltas de RAAL La Louviere + Menos de 5.5 tiros a puerta de RAAL La Louviere → prob. 19%, cuota justa 5.13  
+
+## RAAL La Louviere vs Beveren — 26/12 · 20:45
+
+👀 candidata · 🇧🇪 Pro League · **Menos de 10.5 córners** @ **1.47** (Unibet) · prob 64% vs casas 62% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.74 - 0.99)  
+1 45% · X 28% · 2 27%  
+1X 73% · X2 55% · 12 72%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 52%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: RAAL La Louviere ❌❌✅➖➖ | Beveren ❌✅➖✅➖  
+• H2H: sin precedentes  
+• Bajas: RAAL La Louviere: sin bajas; Beveren: sin bajas  
+• Favorito de las casas: Beveren @ 2.40  
+📐 **Estadísticas esperadas**  
+Córners 4.9 - 4.5: total +10.5 35% · RAAL La Louviere +5.5 37% · Beveren +4.5 46%  
+Tarjetas 1.8 - 2.2: total +3.5 56% · RAAL La Louviere +2.5 28% · Beveren +2.5 38%  
+Faltas 10.5 - 11.3: total +22.5 43% · RAAL La Louviere +11.5 36% · Beveren +11.5 46%  
+Tiros a puerta 5.0 - 4.3: total +9.5 44% · RAAL La Louviere +5.5 38% · Beveren +4.5 42%  
+🧩 Crear apuesta: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 11.5 faltas de RAAL La Louviere → prob. 31%, cuota justa 3.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 2.5 tarjetas de RAAL La Louviere + Menos de 10.5 córners + Menos de 11.5 faltas de RAAL La Louviere + Menos de 5.5 tiros a puerta de RAAL La Louviere → prob. 19%, cuota justa 5.13  
 
 ## Newcastle vs Man City — 26/12 · 21:00
 
