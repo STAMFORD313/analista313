@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 24/12/2026 23:35 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 25/12/2026 00:04 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## UNLV Rebels vs San Diego State Aztecs — 25/12 · 01:00
 
