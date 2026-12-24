@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 24/12/2026 03:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 24/12/2026 04:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## w1nkos vs Taz — 24/12 · 04:32
 
@@ -58,4 +58,42 @@ Hándicap Maxa: −1.5 33% · −2.5 21%
 • Liga: Champions League B  
 • Unibet: 1 1.86 · X 5.20 · 2 2.43 (sin margen 47%/17%/36%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.43 (+15%) · Paf España 2.43 (+15%)  
+
+## DangerDim77 vs R0ge — 24/12 · 04:50
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **5.50** (Unibet) · prob 19% vs casas 16% · ventaja +5%
+
+- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 114.885 partidos)  
+Goles esperados: DangerDim77 2.85 · R0ge 2.91  
+Ganador: DangerDim77 38% · empate 19% · R0ge 43%  
+Total: más de 5.5 goles 51% · menos 49%  
+Hándicap R0ge: −1.5 27% · −2.5 15%  
+🔎 **Claves**  
+• Forma: DangerDim77 ✅➖➖✅❌ | R0ge ❌➖❌✅✅  
+• Partidos: DangerDim77 1066 | R0ge 1105  
+• Liga: Serie A  
+• Unibet: 1 1.81 · X 5.50 · 2 2.45 (sin margen 48%/16%/36%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.50 (+5%) · Paf España 5.50 (+5%)  
+
+## Maxa vs Pavlinho19 — 24/12 · 04:56
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Pavlinho19** @ **2.28** (Unibet) · prob 49% vs casas 38% · ventaja +13%
+
+- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 114.885 partidos)  
+Goles esperados: Maxa 2.59 · Pavlinho19 2.97  
+Ganador: Maxa 31% · empate 19% · Pavlinho19 49%  
+Total: más de 5.5 goles 48% · menos 52%  
+Hándicap Pavlinho19: −1.5 31% · −2.5 18%  
+🔎 **Claves**  
+• Forma: Maxa ✅✅❌❌✅ | Pavlinho19 ✅✅✅✅✅  
+• Partidos: Maxa 1614 | Pavlinho19 1597  
+• Liga: Champions League B  
+• Unibet: 1 2.08 · X 4.35 · 2 2.28 (sin margen 42%/20%/38%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.28 (+13%) · Paf España 2.28 (+13%)  
 
