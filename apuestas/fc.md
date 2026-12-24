@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 24/12/2026 03:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 24/12/2026 03:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Simaponika vs goldfer — 24/12 · 03:39
+## w1nkos vs Taz — 24/12 · 04:32
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana goldfer** @ **1.95** (Unibet) · prob 63% vs casas 45% · ventaja +23%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Taz** @ **2.55** (Unibet) · prob 42% vs casas 34% · ventaja +7%
 
-- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 114.845 partidos)  
-Goles esperados: Simaponika 1.69 · goldfer 2.68  
-Ganador: Simaponika 18% · empate 19% · goldfer 63%  
-Total: más de 4.5 goles 44% · menos 56%  
-Hándicap goldfer: −1.5 39% · −2.5 23%  
-🔎 **Claves**  
-• Forma: Simaponika ✅✅✅➖✅ | goldfer ✅✅➖✅✅  
-• Partidos: Simaponika 1929 | goldfer 892  
-• Liga: Champions League B  
-• Unibet: 1 2.40 · X 4.60 · 2 1.95 (sin margen 36%/19%/45%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.95 (+23%) · Paf España 1.95 (+23%)  
-
-## DangerDim77 vs RossFCDK — 24/12 · 03:40
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana RossFCDK** @ **2.80** (Unibet) · prob 39% vs casas 31% · ventaja +9%
-
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 114.845 partidos)  
-Goles esperados: DangerDim77 3.19 · RossFCDK 3.10  
-Ganador: DangerDim77 43% · empate 18% · RossFCDK 39%  
-Total: más de 6.5 goles 44% · menos 56%  
-Hándicap DangerDim77: −1.5 28% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 114.869 partidos)  
+Goles esperados: w1nkos 3.75 · Taz 3.82  
+Ganador: w1nkos 42% · empate 16% · Taz 42%  
+Total: más de 7.5 goles 48% · menos 52%  
+Hándicap Taz: −1.5 30% · −2.5 18%  
 🔎 **Claves**  
-• Forma: DangerDim77 ➖❌✅➖✅ | RossFCDK ➖❌✅➖✅  
-• Partidos: DangerDim77 1062 | RossFCDK 982  
-• Liga: Champions League A  
-• Unibet: 1 1.78 · X 4.40 · 2 2.80 (sin margen 49%/20%/31%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.80 (+9%) · Paf España 2.80 (+9%)  
+• Forma: w1nkos ✅❌✅❌❌ | Taz ✅❌✅❌✅  
+• Partidos: w1nkos 1903 | Taz 1737  
+• Liga: Champions League B  
+• Unibet: 1 1.80 · X 5.10 · 2 2.55 (sin margen 49%/17%/34%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.55 (+7%) · Paf España 2.55 (+7%)  
 
-## goldfer vs tizzy — 24/12 · 03:51
+## tizzy vs Simaponika — 24/12 · 04:35
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Empate** @ **5.60** (Unibet) · prob 21% vs casas 16% · ventaja +20%
+👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Empate** @ **9.50** (Unibet) · prob 13% vs casas 9% · ventaja +23%
 
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 114.845 partidos)  
-Goles esperados: goldfer 1.87 · tizzy 2.52  
-Ganador: goldfer 29% · empate 21% · tizzy 50%  
-Total: más de 4.5 goles 45% · menos 55%  
-Hándicap tizzy: −1.5 33% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 114.869 partidos)  
+Goles esperados: tizzy 3.62 · Simaponika 1.67  
+Ganador: tizzy 77% · empate 13% · Simaponika 10%  
+Total: más de 5.5 goles 43% · menos 57%  
+Hándicap tizzy: −1.5 57% · −2.5 39%  
 🔎 **Claves**  
-• Forma: goldfer ✅✅➖✅✅ | tizzy ➖❌✅❌✅  
-• Partidos: goldfer 892 | tizzy 1083  
+• Forma: tizzy ✅❌✅✅✅ | Simaponika ➖✅❌✅❌  
+• Partidos: tizzy 1085 | Simaponika 1932  
+• Liga: Club World Cup  
+• Unibet: 1 1.08 · X 9.50 · 2 9.00 (sin margen 81%/9%/10%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 9.50 (+23%) · Paf España 9.50 (+23%)  
+
+## Taz vs Maxa — 24/12 · 04:44
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Maxa** @ **2.43** (Unibet) · prob 47% vs casas 36% · ventaja +15%
+
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 114.869 partidos)  
+Goles esperados: Taz 3.22 · Maxa 3.63  
+Ganador: Taz 36% · empate 17% · Maxa 47%  
+Total: más de 6.5 goles 53% · menos 47%  
+Hándicap Maxa: −1.5 33% · −2.5 21%  
+🔎 **Claves**  
+• Forma: Taz ✅❌✅❌✅ | Maxa ✅✅✅❌❌  
+• Partidos: Taz 1737 | Maxa 1613  
 • Liga: Champions League B  
-• Unibet: 1 2.90 · X 5.60 · 2 1.63 (sin margen 30%/16%/54%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.60 (+20%) · Paf España 5.60 (+20%)  
+• Unibet: 1 1.86 · X 5.20 · 2 2.43 (sin margen 47%/17%/36%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.43 (+15%) · Paf España 2.43 (+15%)  
 
