@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 24/12/2026 04:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Maxa vs Pavlinho19 — 24/12 · 04:56
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Pavlinho19** @ **2.28** (Unibet) · prob 49% vs casas 38% · ventaja +13%
-
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 114.885 partidos)  
-Goles esperados: Maxa 2.59 · Pavlinho19 2.97  
-Ganador: Maxa 31% · empate 19% · Pavlinho19 49%  
-Total: más de 5.5 goles 48% · menos 52%  
-Hándicap Pavlinho19: −1.5 31% · −2.5 18%  
-🔎 **Claves**  
-• Forma: Maxa ✅✅❌❌✅ | Pavlinho19 ✅✅✅✅✅  
-• Partidos: Maxa 1614 | Pavlinho19 1597  
-• Liga: Champions League B  
-• Unibet: 1 2.08 · X 4.35 · 2 2.28 (sin margen 42%/20%/38%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.28 (+13%) · Paf España 2.28 (+13%)  
-
-## tizzy vs goldfer — 24/12 · 05:11
-
-👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Empate** @ **5.50** (Unibet) · prob 21% vs casas 16% · ventaja +16%
-
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 114.905 partidos)  
-Goles esperados: tizzy 2.59 · goldfer 1.84  
-Ganador: tizzy 52% · empate 21% · goldfer 27%  
-Total: más de 4.5 goles 45% · menos 55%  
-Hándicap tizzy: −1.5 35% · −2.5 19%  
-🔎 **Claves**  
-• Forma: tizzy ✅✅✅➖✅ | goldfer ✅✅✅❌✅  
-• Partidos: tizzy 1088 | goldfer 896  
-• Liga: Club World Cup  
-• Unibet: 1 1.50 · X 5.50 · 2 3.45 (sin margen 59%/16%/25%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.50 (+16%) · Paf España 5.50 (+16%)  
+Actualizado 24/12/2026 05:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Taz vs w1nkos — 24/12 · 05:32
 
@@ -58,4 +20,42 @@ Hándicap Taz: −1.5 30% · −2.5 19%
 • Liga: Champions League B  
 • Unibet: 1 2.70 · X 5.40 · 2 1.71 (sin margen 32%/16%/51%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.70 (+13%) · Paf España 2.70 (+13%)  
+
+## Maxa vs Taz — 24/12 · 05:44
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Maxa** @ **2.30** (Unibet) · prob 47% vs casas 38% · ventaja +8%
+
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 114.928 partidos)  
+Goles esperados: Maxa 3.66 · Taz 3.28  
+Ganador: Maxa 47% · empate 17% · Taz 36%  
+Total: más de 6.5 goles 54% · menos 46%  
+Hándicap Maxa: −1.5 33% · −2.5 21%  
+🔎 **Claves**  
+• Forma: Maxa ✅✅➖➖❌ | Taz ❌✅❌➖✅  
+• Partidos: Maxa 1618 | Taz 1742  
+• Liga: Champions League B  
+• Unibet: 1 2.30 · X 4.40 · 2 2.07 (sin margen 38%/20%/42%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.30 (+8%) · Paf España 2.30 (+8%)  
+
+## w1nkos vs Pavlinho19 — 24/12 · 05:44
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Pavlinho19** @ **1.87** (Unibet) · prob 56% vs casas 47% · ventaja +5%
+
+- ❌ Valor: ventaja +5% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 114.928 partidos)  
+Goles esperados: w1nkos 2.70 · Pavlinho19 3.55  
+Ganador: w1nkos 27% · empate 17% · Pavlinho19 56%  
+Total: más de 6.5 goles 44% · menos 56%  
+Hándicap Pavlinho19: −1.5 39% · −2.5 25%  
+🔎 **Claves**  
+• Forma: w1nkos ❌❌✅➖➖ | Pavlinho19 ✅✅➖➖❌  
+• Partidos: w1nkos 1907 | Pavlinho19 1601  
+• Liga: Champions League B  
+• Unibet: 1 2.75 · X 4.00 · 2 1.87 (sin margen 32%/22%/47%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.87 (+5%) · Paf España 1.87 (+5%)  
 
