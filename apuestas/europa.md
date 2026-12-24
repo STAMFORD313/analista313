@@ -1,5 +1,5 @@
 # 🏆 Champions·Europa · apuestas de valor
 
-Actualizado 24/12/2026 21:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 24/12/2026 22:04 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 _No hay apuestas de valor próximas en este deporte ahora mismo._
