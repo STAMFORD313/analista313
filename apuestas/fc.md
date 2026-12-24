@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 24/12/2026 11:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 24/12/2026 12:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Bomb1to vs d1pseN — 24/12 · 12:03
+## Uncle vs Bomb1to — 24/12 · 12:39
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Bomb1to** @ **2.48** (Unibet) · prob 46% vs casas 35% · ventaja +13%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Uncle** @ **3.45** (Unibet) · prob 39% vs casas 25% · ventaja +34%
 
-- ✅ Valor: ventaja +13% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +34% (mín. 17% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 115.260 partidos)  
-Goles esperados: Bomb1to 2.93 · d1pseN 2.71  
-Ganador: Bomb1to 46% · empate 19% · d1pseN 35%  
-Total: más de 5.5 goles 49% · menos 51%  
-Hándicap Bomb1to: −1.5 29% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 115.288 partidos)  
+Goles esperados: Uncle 3.05 · Bomb1to 3.10  
+Ganador: Uncle 39% · empate 18% · Bomb1to 43%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap Bomb1to: −1.5 27% · −2.5 16%  
 🔎 **Claves**  
-• Forma: Bomb1to ✅❌✅➖✅ | d1pseN ❌❌✅➖➖  
-• Partidos: Bomb1to 2008 | d1pseN 631  
+• Forma: Uncle ✅➖❌❌❌ | Bomb1to ✅➖✅➖➖  
+• Partidos: Uncle 1238 | Bomb1to 2010  
 • Liga: World Cup B  
-• Unibet: 1 2.48 · X 2.95 · 2 2.45 (sin margen 35%/29%/35%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.48 (+13%) · Paf España 2.48 (+13%)  
+• Unibet: 1 3.45 · X 3.15 · 2 1.85 (sin margen 25%/28%/47%) · ventaja +34%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.45 (+33%) · Paf España 3.45 (+33%)  
 
-## TikitakaMaster vs believer — 24/12 · 12:12
+## DaVa vs MeLToSik — 24/12 · 12:42
 
-👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana TikitakaMaster** @ **1.23** (Unibet) · prob 87% vs casas 70% · ventaja +7%
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana DaVa** @ **1.71** (Unibet) · prob 65% vs casas 51% · ventaja +11%
 
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 115.260 partidos)  
-Goles esperados: TikitakaMaster 6.37 · believer 3.03  
-Ganador: TikitakaMaster 87% · empate 7% · believer 6%  
-Total: más de 9.5 goles 46% · menos 54%  
-Hándicap TikitakaMaster: −1.5 72% · −2.5 60%  
+📊 **Escenarios** (Poisson por jugador, 115.288 partidos)  
+Goles esperados: DaVa 2.58 · MeLToSik 1.46  
+Ganador: DaVa 65% · empate 19% · MeLToSik 16%  
+Total: más de 4.5 goles 38% · menos 62%  
+Hándicap DaVa: −1.5 41% · −2.5 24%  
 🔎 **Claves**  
-• Forma: TikitakaMaster ❌❌➖❌✅ | believer ➖➖➖❌❌  
-• Partidos: TikitakaMaster 1231 | believer 1689  
-• Liga: Champions League A 2x6  
-• Unibet: 1 1.23 · X 6.25 · 2 5.50 (sin margen 70%/14%/16%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.23 (+7%) · Paf España 1.23 (+7%)  
+• Forma: DaVa ✅➖➖✅✅ | MeLToSik ➖✅❌➖❌  
+• Partidos: DaVa 1976 | MeLToSik 1978  
+• Liga: Bundesliga  
+• Unibet: 1 1.71 · X 3.20 · 2 4.10 (sin margen 51%/27%/21%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.71 (+11%) · Paf España 1.71 (+11%)  
 
-## riko vs Lx7ss — 24/12 · 12:12
+## Duka vs Lx7ss — 24/12 · 12:48
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana riko** @ **1.96** (Unibet) · prob 54% vs casas 45% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Lx7ss** @ **2.80** (Unibet) · prob 41% vs casas 31% · ventaja +14%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 115.260 partidos)  
-Goles esperados: riko 3.37 · Lx7ss 2.63  
-Ganador: riko 54% · empate 18% · Lx7ss 28%  
-Total: más de 5.5 goles 55% · menos 45%  
-Hándicap riko: −1.5 37% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 115.288 partidos)  
+Goles esperados: Duka 2.71 · Lx7ss 2.83  
+Ganador: Duka 40% · empate 20% · Lx7ss 41%  
+Total: más de 5.5 goles 48% · menos 52%  
+Hándicap Lx7ss: −1.5 27% · −2.5 15%  
 🔎 **Claves**  
-• Forma: riko ✅✅✅❌✅ | Lx7ss ✅❌➖❌✅  
-• Partidos: riko 1208 | Lx7ss 1785  
+• Forma: Duka ✅❌❌✅❌ | Lx7ss ❌✅❌❌❌  
+• Partidos: Duka 1605 | Lx7ss 1788  
 • Liga: World Cup A  
-• Unibet: 1 1.96 · X 5.00 · 2 2.30 (sin margen 45%/17%/38%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.96 (+6%) · Paf España 1.96 (+6%)  
+• Unibet: 1 1.84 · X 4.10 · 2 2.80 (sin margen 47%/21%/31%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.80 (+14%) · Paf España 2.80 (+14%)  
 
