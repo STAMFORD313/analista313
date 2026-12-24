@@ -14155,3 +14155,17 @@ fecha,deporte,mercado,p,implied,odds,edge,gano,retorno,clv,apostada,ia,ia_aposta
 2026-12-24,🎮⚽,H,0.467,0.356,2.43,0.135,1,2.43,,0,,,2026-12-24T09:27,91c9bee,,Unibet
 2026-12-24,🎮⚽,A,0.882,0.686,1.26,0.111,0,0.0,,0,,,2026-12-24T09:27,91c9bee,,Unibet
 2026-12-24,🎮⚽,A,0.509,0.388,2.23,0.135,0,0.0,,0,,,2026-12-24T09:57,30ba94a,,Unibet
+2026-12-22,⚽,H,0.665,0.665,1.46,-0.029,1,1.46,0.021,0,,,2026-12-22T09:33,def28a0,"Sp Braga: 1 fuera, 3 duda (Carvalho); Academico Viseu: 1 fuera, 0 duda (Luis Silva)",Bwin
+2026-12-22,⚽,H,0.822,0.822,1.2,-0.014,1,1.2,0.017,0,,,2026-12-22T09:33,def28a0,"Sp Lisbon: sin bajas; Estoril: 4 fuera, 0 duda (Pedro Carvalho, Antef Tsoungui, Fabricio Garcia)",Bwin
+2026-12-22,⚽,corners_t_o,0.664,0.651,1.41,-0.064,1,1.41,,0,,,2026-12-22T09:33,def28a0,"Sp Lisbon: sin bajas; Estoril: 4 fuera, 0 duda (Pedro Carvalho, Antef Tsoungui, Fabricio Garcia)",Unibet
+2026-12-22,⚽,corners_t_u,0.74,0.722,1.27,-0.06,1,1.27,,0,,,2026-12-22T09:33,def28a0,"Sp Lisbon: sin bajas; Estoril: 4 fuera, 0 duda (Pedro Carvalho, Antef Tsoungui, Fabricio Garcia)",Unibet
+2026-12-22,⚽,corners_h_o,0.669,0.671,1.37,-0.083,1,1.37,,0,,,2026-12-22T09:33,def28a0,"Sp Lisbon: sin bajas; Estoril: 4 fuera, 0 duda (Pedro Carvalho, Antef Tsoungui, Fabricio Garcia)",Unibet
+2026-12-22,⚽,corners_h_u,0.735,0.717,1.28,-0.059,1,1.28,,0,,,2026-12-22T09:33,def28a0,"Sp Lisbon: sin bajas; Estoril: 4 fuera, 0 duda (Pedro Carvalho, Antef Tsoungui, Fabricio Garcia)",Unibet
+2026-12-22,⚽,corners_a_o,0.513,0.499,1.84,-0.056,1,1.84,,0,,,2026-12-22T09:33,def28a0,"Sp Lisbon: sin bajas; Estoril: 4 fuera, 0 duda (Pedro Carvalho, Antef Tsoungui, Fabricio Garcia)",Unibet
+2026-12-22,⚽,corners_a_u,0.671,0.673,1.36,-0.087,0,0.0,,0,,,2026-12-22T09:33,def28a0,"Sp Lisbon: sin bajas; Estoril: 4 fuera, 0 duda (Pedro Carvalho, Antef Tsoungui, Fabricio Garcia)",Unibet
+2026-12-23,⚽,AHA,0.491,0.489,1.98,-0.028,1,1.98,,0,,,2026-12-22T09:33,def28a0,Olympiakos: sin bajas; AEK: sin bajas,mejor del mercado
+2026-12-24,🎮⚽,H,0.428,0.32,2.7,0.156,0,0.0,,0,,,2026-12-24T09:57,30ba94a,,Unibet
+2026-12-24,🎮⚽,H,0.498,0.396,2.2,0.095,0,0.0,,0,,,2026-12-24T09:57,30ba94a,,Unibet
+2026-12-24,🎮⚽,A,0.398,0.232,3.75,0.491,0,0.0,,0,,,2026-12-24T10:27,721ecc1,,Unibet
+2026-12-24,🎮⚽,A,0.645,0.481,1.81,0.168,1,1.81,,0,,,2026-12-24T10:27,721ecc1,,Unibet
+2026-12-24,🎮⚽,D,0.171,0.135,6.5,0.11,0,0.0,,0,,,2026-12-24T10:27,721ecc1,,Unibet
