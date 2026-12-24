@@ -793,9 +793,6 @@
   "B1|2026-12-26|RAAL La Louviere|Beveren",
   "B1|2026-12-26|Standard|St. Gilloise",
   "E0|2026-12-26|Newcastle|Man City",
-  "fc|2433787",
-  "fc|2434882",
-  "fc|2434881",
   "fc|2434334",
   "fc|2434501",
   "fc|2434884",
@@ -1795,7 +1792,10 @@
   "fc|2448184",
   "fc|2447951",
   "fc|2448141",
-  "fc|2447950"
+  "fc|2447950",
+  "fc|2447365",
+  "fc|2448191",
+  "fc|2448349"
  ],
  "signals": [
   {
@@ -16190,23 +16190,48 @@
    "start": "2026-12-24T15:34:00+00:00",
    "league": "🎮⚽ FC 27 · Serie A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 115.513 partidos)",
-    "Goles esperados: SpeciAL 3.21 · Gaga 2.44",
-    "Ganador: SpeciAL 53% · empate 18% · Gaga 28%",
-    "Total: más de 5.5 goles 50% · menos 50%",
-    "Hándicap SpeciAL: −1.5 37% · −2.5 23%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: SpeciAL ➖➖✅✅✅ | Gaga ❌❌➖✅✅",
-    "• Partidos: SpeciAL 1416 | Gaga 1688",
-    "• Liga: Serie A",
-    "• Unibet: 1 2.10 · X 4.25 · 2 2.28 (sin margen 41%/20%/38%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.10 (+12%) · Paf España 2.10 (+12%)"
-   ],
    "context": "EA FC Esoccer Battle SpeciAL vs Gaga (Serie A): goles esperados 3.21-2.44, 1X2 53%/18%/28%. Sin cuotas de casa.",
    "captured": "2026-12-24T15:30",
    "version": "0bd920a",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "score": "6-3",
+   "result": true,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "A",
+   "pick": "CIDCUDI",
+   "odds": 3.5,
+   "book": "Unibet",
+   "implied": 0.247,
+   "edge": 0.092,
+   "sin_stake": true,
+   "p": 0.312,
+   "key": "fc|2447365",
+   "match": "SDI vs CIDCUDI",
+   "start": "2026-12-24T15:50:00+00:00",
+   "league": "🎮⚽ FC 27 · Eredivisie",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 115.526 partidos)",
+    "Goles esperados: SDI 3.87 · CIDCUDI 3.34",
+    "Ganador: SDI 52% · empate 16% · CIDCUDI 31%",
+    "Total: más de 7.5 goles 43% · menos 57%",
+    "Hándicap SDI: −1.5 35% · −2.5 23%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: SDI ❌✅✅❌✅ | CIDCUDI ✅❌❌❌✅",
+    "• Partidos: SDI 1211 | CIDCUDI 678",
+    "• Liga: Eredivisie",
+    "• Unibet: 1 1.41 · X 6.25 · 2 3.50 (sin margen 61%/14%/25%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 3.50 (+9%) · Paf España 3.50 (+9%)"
+   ],
+   "context": "EA FC Esoccer Battle SDI vs CIDCUDI (Eredivisie): goles esperados 3.87-3.34, 1X2 52%/16%/31%. Sin cuotas de casa.",
+   "captured": "2026-12-24T15:45",
+   "version": "4fe4cf2",
    "bajas": "",
    "considered": true,
    "placed": false
@@ -21181,7 +21206,6 @@
  "paper_sent": "2026-12-24T01:31:05.332159+00:00",
  "sgp_res_n": 2615,
  "nba_props_ok": [
-  "nba|2026-11-11|Sacramento Kings|Orlando Magic",
   "nba|2026-11-11|Portland Trail Blazers|Oklahoma City Thunder",
   "nba|2026-11-11|Phoenix Suns|LA Clippers",
   "nba|2026-11-12|Portland Trail Blazers|Oklahoma City Thunder",
@@ -21480,7 +21504,8 @@
   "nba|2026-12-25|New York Knicks|San Antonio Spurs",
   "nba|2026-12-25|Boston Celtics|Miami Heat",
   "nba|2026-12-25|Los Angeles Lakers|Philadelphia 76ers",
-  "nba|2026-12-26|Minnesota Timberwolves|Oklahoma City Thunder"
+  "nba|2026-12-26|Minnesota Timberwolves|Oklahoma City Thunder",
+  "nba|2026-12-26|Golden State Warriors|Denver Nuggets"
  ],
  "radar_date": "2026-12-24",
  "sgp_res_sent": "2026-12-21T23:27:00.996659+00:00"
