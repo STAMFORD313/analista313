@@ -793,9 +793,6 @@
   "B1|2026-12-26|RAAL La Louviere|Beveren",
   "B1|2026-12-26|Standard|St. Gilloise",
   "E0|2026-12-26|Newcastle|Man City",
-  "fc|2435288",
-  "fc|2435731",
-  "fc|2435732",
   "fc|2435291",
   "fc|2435295",
   "fc|2435374",
@@ -1795,7 +1792,10 @@
   "fc|2448175",
   "fc|2448011",
   "fc|2448010",
-  "fc|2447834"
+  "fc|2447834",
+  "fc|2448013",
+  "fc|2448015",
+  "fc|2450151"
  ],
  "signals": [
   {
@@ -22104,20 +22104,6 @@
    "start": "2026-12-24T21:58:00+00:00",
    "league": "🎮⚽ FC 27 · Portugal Primera",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 115.808 partidos)",
-    "Goles esperados: hotShot 2.23 · RossFCDK 2.11",
-    "Ganador: hotShot 43% · empate 22% · RossFCDK 34%",
-    "Total: más de 4.5 goles 44% · menos 56%",
-    "Hándicap hotShot: −1.5 25% · −2.5 12%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: hotShot ❌➖➖➖➖ | RossFCDK ❌✅➖❌➖",
-    "• Partidos: hotShot 1037 | RossFCDK 997",
-    "• Liga: Portugal Primera",
-    "• Unibet: 1 2.17 · X 2.65 · 2 3.15 (sin margen 40%/33%/27%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 3.15 (+8%) · Paf España 3.15 (+8%)"
-   ],
    "context": "EA FC Esoccer Battle hotShot vs RossFCDK (Portugal Primera): goles esperados 2.23-2.11, 1X2 43%/22%/34%. Sin cuotas de casa.",
    "captured": "2026-12-24T21:04",
    "version": "b5a7a9c",
@@ -27700,8 +27686,8 @@
   }
  },
  "combo_sent": "2026-12-24T19:34:02.009112+00:00",
- "fc_sim_sent": "2026-12-24T16:00:52.968289+00:00",
- "fc_sim_n": 7529,
+ "fc_sim_sent": "2026-12-24T22:03:26.421031+00:00",
+ "fc_sim_n": 7566,
  "kambi_ok": [
   "T1|2026-12-21|Trabzonspor|Kocaelispor",
   "P1|2026-12-21|Rio Ave|Benfica",

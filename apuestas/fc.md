@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 24/12/2026 22:33 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## hotShot vs RossFCDK — 24/12 · 22:58
-
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana RossFCDK** @ **3.15** (Unibet) · prob 34% vs casas 28% · ventaja +8%
-
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 115.808 partidos)  
-Goles esperados: hotShot 2.23 · RossFCDK 2.11  
-Ganador: hotShot 43% · empate 22% · RossFCDK 34%  
-Total: más de 4.5 goles 44% · menos 56%  
-Hándicap hotShot: −1.5 25% · −2.5 12%  
-🔎 **Claves**  
-• Forma: hotShot ❌➖➖➖➖ | RossFCDK ❌✅➖❌➖  
-• Partidos: hotShot 1037 | RossFCDK 997  
-• Liga: Portugal Primera  
-• Unibet: 1 2.17 · X 2.65 · 2 3.15 (sin margen 40%/33%/27%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.15 (+8%) · Paf España 3.15 (+8%)  
+Actualizado 24/12/2026 23:03 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## borees vs w1nkos — 24/12 · 23:04
 
