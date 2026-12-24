@@ -1,6 +1,6 @@
 # Estadísticas del bot
 
-Actualizado: 24/12/2026 06:26
+Actualizado: 24/12/2026 06:56
 
 **Ganadas 11 / perdidas 19** (37 % acierto) · beneficio -17.17 $ · ROI -30.9 % · banca 82.83 $
 
@@ -30,10 +30,10 @@ Si el bot está bien calibrado, el acierto real se parece a la prob. media. Brie
 | Prob. bot | Señales | Prob. media | Acierto real | Brier bot | Brier casas | ROI a 1 u. |
 |---|---|---|---|---|---|---|
 | 0%-40% | 2890 | 28% | 22% | 0.171 | 0.168 | -13.7 % |
-| 40%-55% | 4895 | 48% | 45% | 0.246 | 0.244 | -4.4 % |
+| 40%-55% | 4898 | 48% | 45% | 0.246 | 0.244 | -4.4 % |
 | 55%-70% | 3658 | 62% | 60% | 0.238 | 0.239 | -4.1 % |
 | 70%-100% | 2233 | 78% | 80% | 0.159 | 0.162 | -2.5 % |
-| Total | 13676 | 53% | 50% | 0.214 | 0.213 | -6.0 % |
+| Total | 13679 | 53% | 50% | 0.214 | 0.213 | -6.0 % |
 
 ### Por deporte y mercado (cada modelo se evalúa por separado)
 
@@ -55,9 +55,9 @@ Si el bot está bien calibrado, el acierto real se parece a la prob. media. Brie
 | 🏀 | goles/totales | 72 | 50% | 54% | 0.249 | 0.250 | +3.6 % |
 | 🏀 | hándicap | 69 | 50% | 46% | 0.249 | 0.249 | -11.3 % |
 | 🏆 | ganador | 108 | 55% | 49% | 0.237 | 0.227 | -15.2 % |
-| 🏈 | ganador | 391 | 61% | 60% | 0.189 | 0.189 | -6.6 % |
-| 🏈 | goles/totales | 335 | 50% | 51% | 0.251 | 0.250 | -3.0 % |
-| 🏈 | hándicap | 380 | 50% | 49% | 0.250 | 0.249 | -6.1 % |
+| 🏈 | ganador | 392 | 61% | 60% | 0.190 | 0.189 | -6.2 % |
+| 🏈 | goles/totales | 336 | 50% | 51% | 0.251 | 0.250 | -2.7 % |
+| 🏈 | hándicap | 381 | 50% | 49% | 0.250 | 0.249 | -5.8 % |
 | 🏒 | ganador | 6 | 51% | 50% | 0.258 | 0.267 | +0.1 % |
 | 🏒 | goles/totales | 6 | 54% | 83% | 0.200 | 0.217 | +50.6 % |
 | 🐉 | ganador | 54 | 58% | 54% | 0.196 | 0.203 | -7.7 % |
