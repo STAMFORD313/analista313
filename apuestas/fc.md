@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 24/12/2026 05:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 24/12/2026 06:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## KraftVK vs Bomb1to — 24/12 · 06:57
 
@@ -58,4 +58,61 @@ Hándicap crinner: −1.5 45% · −2.5 29%
 • Liga: MLS  
 • Unibet: 1 4.50 · X 7.00 · 2 1.27 (sin margen 19%/12%/68%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 7.00 (+15%) · Paf España 7.00 (+15%)  
+
+## Bomb1to vs Uncle — 24/12 · 07:09
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Uncle** @ **3.50** (Unibet) · prob 40% vs casas 25% · ventaja +39%
+
+- ❌ Valor: ventaja +39% (mín. 18% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 114.972 partidos)  
+Goles esperados: Bomb1to 3.03 · Uncle 3.05  
+Ganador: Bomb1to 42% · empate 19% · Uncle 40%  
+Total: más de 6.5 goles 41% · menos 59%  
+Hándicap Uncle: −1.5 27% · −2.5 15%  
+🔎 **Claves**  
+• Forma: Bomb1to ✅✅❌➖❌ | Uncle ➖❌❌❌❌  
+• Partidos: Bomb1to 1990 | Uncle 1217  
+• Liga: World Cup A  
+• Unibet: 1 2.02 · X 2.70 · 2 3.50 (sin margen 43%/32%/25%) · ventaja +39%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.50 (+39%) · Paf España 3.50 (+39%)  
+
+## crinner vs Loka — 24/12 · 07:14
+
+👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **7.00** (Unibet) · prob 18% vs casas 12% · ventaja +28%
+
+- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 114.972 partidos)  
+Goles esperados: crinner 2.56 · Loka 3.24  
+Ganador: crinner 29% · empate 18% · Loka 53%  
+Total: más de 5.5 goles 52% · menos 48%  
+Hándicap Loka: −1.5 36% · −2.5 22%  
+🔎 **Claves**  
+• Forma: crinner ❌➖✅➖✅ | Loka ✅➖✅✅❌  
+• Partidos: crinner 1642 | Loka 2164  
+• Liga: MLS  
+• Unibet: 1 2.75 · X 7.00 · 2 1.56 (sin margen 32%/12%/56%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.00 (+28%) · Paf España 7.00 (+28%)  
+
+## Bomb1to vs d1pseN — 24/12 · 07:33
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana d1pseN** @ **3.55** (Unibet) · prob 36% vs casas 24% · ventaja +26%
+
+- ✅ Valor: ventaja +26% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 114.972 partidos)  
+Goles esperados: Bomb1to 2.93 · d1pseN 2.72  
+Ganador: Bomb1to 45% · empate 19% · d1pseN 36%  
+Total: más de 5.5 goles 50% · menos 50%  
+Hándicap Bomb1to: −1.5 29% · −2.5 16%  
+🔎 **Claves**  
+• Forma: Bomb1to ✅✅❌➖❌ | d1pseN ➖✅❌✅❌  
+• Partidos: Bomb1to 1990 | d1pseN 612  
+• Liga: World Cup A  
+• Unibet: 1 1.85 · X 3.05 · 2 3.55 (sin margen 47%/29%/24%) · ventaja +26%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.55 (+26%) · Paf España 3.55 (+26%)  
 

@@ -1,7 +1,4 @@
 id,date,event,home,away,hs,as,res
-401874412,2026-12-23T19:00Z,Louisiana Ragin' Cajuns at Jacksonville State Gamecocks,Jacksonville State Gamecocks,Louisiana Ragin' Cajuns,25,31,0.0
-401874413,2026-12-23T22:30Z,UTSA Roadrunners at Air Force Falcons,Air Force Falcons,UTSA Roadrunners,31,7,1.0
-401915245,2026-12-24T00:30Z,Stanford Cardinal at Oregon State Beavers,Oregon State Beavers,Stanford Cardinal,35,50,0.0
 401874403,2026-12-15T22:30Z,Kennesaw State Owls at Tulsa Golden Hurricane,Tulsa Golden Hurricane,Kennesaw State Owls,29,23,1.0
 401874404,2026-12-16T02:00Z,Buffalo Bulls at North Texas Mean Green,North Texas Mean Green,Buffalo Bulls,44,35,1.0
 401932016,2026-12-17T00:30Z,South Alabama Jaguars at Fresno State Bulldogs,Fresno State Bulldogs,South Alabama Jaguars,38,7,1.0
@@ -16,3 +13,6 @@ id,date,event,home,away,hs,as,res
 401874411,2026-12-23T01:40Z,Arizona State Sun Devils at Washington Huskies,Washington Huskies,Arizona State Sun Devils,41,23,1.0
 401874409,2026-12-22T18:30Z,Delaware Blue Hens at Miami (OH) RedHawks,Miami (OH) RedHawks,Delaware Blue Hens,28,9,1.0
 401874410,2026-12-22T22:00Z,Toledo Rockets at Georgia Southern Eagles,Georgia Southern Eagles,Toledo Rockets,21,13,1.0
+401874412,2026-12-23T19:00Z,Louisiana Ragin' Cajuns at Jacksonville State Gamecocks,Jacksonville State Gamecocks,Louisiana Ragin' Cajuns,25,31,0.0
+401874413,2026-12-23T22:30Z,UTSA Roadrunners at Air Force Falcons,Air Force Falcons,UTSA Roadrunners,31,7,1.0
+401915245,2026-12-24T00:30Z,Stanford Cardinal at Oregon State Beavers,Oregon State Beavers,Stanford Cardinal,35,50,0.0

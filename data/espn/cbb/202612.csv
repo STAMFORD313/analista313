@@ -1016,12 +1016,12 @@ id,date,event,home,away,hs,as,res
 401922036,2026-12-22T02:00Z,Providence (MT) Argonauts at Montana Grizzlies,Montana Grizzlies,Providence (MT) Argonauts,97,52,1.0
 401932059,2026-12-22T02:30Z,Kent State Golden Flashes at UTEP Miners,UTEP Miners,Kent State Golden Flashes,61,65,0.0
 401918985,2026-12-21T21:00Z,Virginia Lynchburg Dragons at East Carolina Pirates,East Carolina Pirates,Virginia Lynchburg Dragons,0,0,0.5
-401926775,2026-12-23T03:00Z,Western Michigan Broncos at USC Trojans,USC Trojans,Western Michigan Broncos,82,62,1.0
 401921813,2026-12-22T23:00Z,Louisiana Ragin' Cajuns at LSU Tigers,LSU Tigers,Louisiana Ragin' Cajuns,83,66,1.0
 401925759,2026-12-22T23:00Z,Oakland Golden Grizzlies at Michigan State Spartans,Michigan State Spartans,Oakland Golden Grizzlies,100,57,1.0
 401926139,2026-12-22T21:00Z,UC Riverside Highlanders at UCLA Bruins,UCLA Bruins,UC Riverside Highlanders,82,50,1.0
 401909794,2026-12-22T23:00Z,Indiana State Sycamores at Kansas Jayhawks,Kansas Jayhawks,Indiana State Sycamores,91,61,1.0
 401916295,2026-12-23T00:00Z,Fairleigh Dickinson Knights at Indiana Hoosiers,Indiana Hoosiers,Fairleigh Dickinson Knights,92,61,1.0
+401926775,2026-12-23T03:00Z,Western Michigan Broncos at USC Trojans,USC Trojans,Western Michigan Broncos,82,62,1.0
 401929376,2026-12-22T21:00Z,Southern Miss Golden Eagles at Ole Miss Rebels,Ole Miss Rebels,Southern Miss Golden Eagles,85,56,1.0
 401921807,2026-12-22T18:00Z,Sacred Heart Pioneers at Kentucky Wildcats,Kentucky Wildcats,Sacred Heart Pioneers,91,66,1.0
 401926156,2026-12-22T17:00Z,Saint Mary of the Woods Pomeroys at Southeast Missouri State Redhawks,Southeast Missouri State Redhawks,Saint Mary of the Woods Pomeroys,87,65,1.0
@@ -1102,3 +1102,14 @@ id,date,event,home,away,hs,as,res
 401920127,2026-12-23T03:00Z,Cal Poly Mustangs at UNLV Rebels,UNLV Rebels,Cal Poly Mustangs,92,89,1.0
 401917586,2026-12-23T03:00Z,Pacific Tigers at Sacramento State Hornets,Sacramento State Hornets,Pacific Tigers,75,83,0.0
 401911529,2026-12-23T03:00Z,UC Davis Aggies at Seattle U Redhawks,Seattle U Redhawks,UC Davis Aggies,85,71,1.0
+401925666,2026-12-23T04:59Z,Alabama State Hornets at Hawai'i Rainbow Warriors,Hawai'i Rainbow Warriors,Alabama State Hornets,79,67,1.0
+401920577,2026-12-24T01:00Z,St. John's Red Storm at Seton Hall Pirates,Seton Hall Pirates,St. John's Red Storm,68,75,0.0
+401920578,2026-12-23T20:00Z,Georgetown Hoyas at UConn Huskies,UConn Huskies,Georgetown Hoyas,87,63,1.0
+401920874,2026-12-23T18:00Z,NJIT Highlanders at Wagner Seahawks,Wagner Seahawks,NJIT Highlanders,71,69,1.0
+401928827,2026-12-23T19:00Z,Ohio Bobcats at Robert Morris Colonials,Robert Morris Colonials,Ohio Bobcats,74,92,0.0
+401929173,2026-12-23T20:30Z,New Mexico Lobos at Boise State Broncos,Boise State Broncos,New Mexico Lobos,61,73,0.0
+401920576,2026-12-23T23:00Z,Marquette Golden Eagles at Butler Bulldogs,Butler Bulldogs,Marquette Golden Eagles,77,80,0.0
+401917589,2026-12-23T23:00Z,Santa Clara Broncos at Oregon State Beavers,Oregon State Beavers,Santa Clara Broncos,85,100,0.0
+401920863,2026-12-24T00:00Z,WVU Tech Golden Bears at Marshall Thundering Herd,Marshall Thundering Herd,WVU Tech Golden Bears,105,60,1.0
+401911194,2026-12-24T00:00Z,SE Louisiana Lions at Dayton Flyers,Dayton Flyers,SE Louisiana Lions,71,54,1.0
+401921738,2026-12-24T01:00Z,Idaho Vandals at Arizona State Sun Devils,Arizona State Sun Devils,Idaho Vandals,72,60,1.0
