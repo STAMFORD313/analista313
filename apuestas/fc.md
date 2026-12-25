@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 25/12/2026 09:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## flamez vs why — 25/12 · 09:20
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana flamez** @ **1.70** (Unibet) · prob 63% vs casas 51% · ventaja +8%
-
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 116.313 partidos)  
-Goles esperados: flamez 4.92 · why 3.69  
-Ganador: flamez 63% · empate 14% · why 23%  
-Total: más de 8.5 goles 49% · menos 51%  
-Hándicap flamez: −1.5 46% · −2.5 33%  
-🔎 **Claves**  
-• Forma: flamez ➖➖➖✅❌ | why ❌➖✅❌✅  
-• Partidos: flamez 1323 | why 1120  
-• Liga: Champions League A 2x6  
-• Unibet: 1 1.70 · X 4.70 · 2 2.90 (sin margen 51%/19%/30%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.70 (+8%) · Paf España 1.70 (+8%)  
-
-## imagin vs flamez — 25/12 · 09:38
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana imagin** @ **3.20** (Unibet) · prob 34% vs casas 27% · ventaja +9%
-
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 116.308 partidos)  
-Goles esperados: imagin 4.64 · flamez 5.00  
-Ganador: imagin 34% · empate 14% · flamez 52%  
-Total: más de 9.5 goles 49% · menos 51%  
-Hándicap flamez: −1.5 35% · −2.5 24%  
-🔎 **Claves**  
-• Forma: imagin ✅❌➖✅✅ | flamez ➖➖➖✅❌  
-• Partidos: imagin 807 | flamez 1323  
-• Liga: Champions League A 2x6  
-• Unibet: 1 3.20 · X 6.40 · 2 1.46 (sin margen 27%/14%/59%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.20 (+9%) · Paf España 3.20 (+9%)  
+Actualizado 25/12/2026 09:40 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Loka vs berg — 25/12 · 09:48
 
@@ -58,4 +20,42 @@ Hándicap Loka: −1.5 47% · −2.5 31%
 • Liga: MLS  
 • Unibet: 1 1.40 · X 7.00 · 2 3.35 (sin margen 62%/12%/26%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 7.00 (+8%) · Paf España 7.00 (+8%)  
+
+## Rodja vs Paka — 25/12 · 09:52
+
+👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Paka** @ **2.65** (Unibet) · prob 42% vs casas 33% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 116.333 partidos)  
+Goles esperados: Rodja 2.96 · Paka 3.06  
+Ganador: Rodja 39% · empate 19% · Paka 42%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap Paka: −1.5 28% · −2.5 16%  
+🔎 **Claves**  
+• Forma: Rodja ✅✅✅✅❌ | Paka ❌✅❌❌➖  
+• Partidos: Rodja 1464 | Paka 1585  
+• Liga: Ligue 1  
+• Unibet: 1 1.92 · X 3.95 · 2 2.65 (sin margen 45%/22%/33%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.65 (+12%) · Paf España 2.65 (+12%)  
+
+## Uncle vs Bomb1to — 25/12 · 09:55
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Uncle** @ **2.80** (Unibet) · prob 38% vs casas 31% · ventaja +8%
+
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 116.333 partidos)  
+Goles esperados: Uncle 3.00 · Bomb1to 3.05  
+Ganador: Uncle 38% · empate 19% · Bomb1to 43%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap Bomb1to: −1.5 27% · −2.5 15%  
+🔎 **Claves**  
+• Forma: Uncle ➖❌➖❌✅ | Bomb1to ❌✅❌➖✅  
+• Partidos: Uncle 1260 | Bomb1to 2032  
+• Liga: Serie A  
+• Unibet: 1 2.80 · X 2.60 · 2 2.43 (sin margen 31%/33%/36%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.80 (+8%) · Paf España 2.80 (+8%)  
 
