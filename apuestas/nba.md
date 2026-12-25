@@ -1,6 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 25/12/2026 21:45 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 25/12/2026 21:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Los Angeles Lakers vs Philadelphia 76ers — 25/12 · 23:00
 
