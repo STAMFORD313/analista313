@@ -1,6 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 25/12/2026 19:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 25/12/2026 19:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Boston Celtics vs Miami Heat — 25/12 · 20:30
 
