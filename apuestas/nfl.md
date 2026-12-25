@@ -1,56 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 25/12/2026 22:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Denver Broncos vs Buffalo Bills — 25/12 · 22:30
-
-👀 candidata · 🏈 NFL · **Más de 52.5 puntos** @ **1.93** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **47.6** puntos · línea 52.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Denver Broncos ✅❌✅✅✅ | Buffalo Bills ✅✅❌✅✅  
-• H2H: 7 desde 2017: 2-5  
-• Bajas: Denver Broncos: 1 fuera, 24 duda (Caleb Lohner); Buffalo Bills: 2 fuera, 23 duda (Joshua Palmer, Dee Alford)  
-🧩 Combinada: Gana Denver Broncos + Más de 52.5 puntos → prob. 19%, cuota justa 5.18  
-🎯 No simulada (NFL): cuota DraftKings aprox. 4.89 (producto de piernas) · prob. 19% · ventaja -6%  
-
-## Denver Broncos vs Buffalo Bills — 25/12 · 22:30
-
-👀 candidata · 🏈 NFL · **Denver Broncos +3** @ **1.96** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Denver Broncos cubre +3 con prob. 49% (casas 49%)  
-🔎 **Claves**  
-• Forma: Denver Broncos ✅❌✅✅✅ | Buffalo Bills ✅✅❌✅✅  
-• H2H: 7 desde 2017: 2-5  
-• Bajas: Denver Broncos: 1 fuera, 24 duda (Caleb Lohner); Buffalo Bills: 2 fuera, 23 duda (Joshua Palmer, Dee Alford)  
-🧩 Combinada: Gana Denver Broncos + Más de 52.5 puntos → prob. 19%, cuota justa 5.18  
-🎯 No simulada (NFL): cuota DraftKings aprox. 4.89 (producto de piernas) · prob. 19% · ventaja -6%  
-
-## Denver Broncos vs Buffalo Bills — 25/12 · 22:30
-
-👀 candidata · 🏈 NFL · **Gana Denver Broncos** @ **2.54** (DraftKings) · prob 38% vs casas 38% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 3.362 partidos y bajas)  
-Gana Denver Broncos 39% · Gana Buffalo Bills 61%  
-Casas: Denver Broncos 38% · Buffalo Bills 62%  
-Hándicap BUF -3 · Total puntos 52.5  
-🔎 **Claves**  
-• Forma: Denver Broncos ✅❌✅✅✅ | Buffalo Bills ✅✅❌✅✅  
-• H2H: 7 desde 2017: 2-5  
-• Bajas: Denver Broncos: 1 fuera, 24 duda (Caleb Lohner); Buffalo Bills: 2 fuera, 23 duda (Joshua Palmer, Dee Alford)  
-• Favorito de las casas: Buffalo Bills @ 1.55  
-🧩 Combinada: Gana Denver Broncos + Más de 52.5 puntos → prob. 19%, cuota justa 5.18  
-🎯 No simulada (NFL): cuota DraftKings aprox. 4.89 (producto de piernas) · prob. 19% · ventaja -6%  
+Actualizado 25/12/2026 22:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Seattle Seahawks vs Los Angeles Rams — 26/12 · 02:15
 
