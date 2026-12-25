@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 25/12/2026 01:35 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 25/12/2026 02:05 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Philadelphia Eagles vs Houston Texans — 25/12 · 02:15
 

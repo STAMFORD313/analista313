@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 25/12/2026 01:35 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## w1nkos vs Maxa — 25/12 · 02:00
-
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Maxa** @ **2.10** (Unibet) · prob 50% vs casas 42% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 115.965 partidos)  
-Goles esperados: w1nkos 3.12 · Maxa 3.70  
-Ganador: w1nkos 33% · empate 17% · Maxa 50%  
-Total: más de 6.5 goles 52% · menos 48%  
-Hándicap Maxa: −1.5 36% · −2.5 23%  
-🔎 **Claves**  
-• Forma: w1nkos ❌✅❌❌✅ | Maxa ➖❌❌✅✅  
-• Partidos: w1nkos 1926 | Maxa 1636  
-• Liga: World Cup B  
-• Unibet: 1 2.18 · X 4.70 · 2 2.10 (sin margen 40%/19%/41%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.10 (+6%) · Paf España 2.10 (+6%)  
+Actualizado 25/12/2026 02:05 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## v1zzy vs tizzy — 25/12 · 02:15
 
@@ -38,6 +19,63 @@ Hándicap tizzy: −1.5 76% · −2.5 60%
 • Partidos: v1zzy 333 | tizzy 1108  
 • Liga: Champions League B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## w1nkos vs borees — 25/12 · 02:24
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana borees** @ **2.35** (Unibet) · prob 47% vs casas 37% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 115.987 partidos)  
+Goles esperados: w1nkos 3.27 · borees 3.66  
+Ganador: w1nkos 36% · empate 17% · borees 47%  
+Total: más de 6.5 goles 54% · menos 46%  
+Hándicap borees: −1.5 33% · −2.5 21%  
+🔎 **Claves**  
+• Forma: w1nkos ✅❌❌✅✅ | borees ✅❌❌➖❌  
+• Partidos: w1nkos 1927 | borees 1585  
+• Liga: World Cup B  
+• Unibet: 1 1.93 · X 5.00 · 2 2.35 (sin margen 45%/17%/37%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.35 (+10%) · Paf España 2.35 (+10%)  
+
+## v1zzy vs Simaponika — 25/12 · 02:27
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Empate** @ **6.25** (Unibet) · prob 18% vs casas 14% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 115.987 partidos)  
+Goles esperados: v1zzy 2.08 · Simaponika 3.12  
+Ganador: v1zzy 20% · empate 18% · Simaponika 62%  
+Total: más de 5.5 goles 42% · menos 58%  
+Hándicap Simaponika: −1.5 41% · −2.5 25%  
+🔎 **Claves**  
+• Forma: v1zzy ❌❌➖✅❌ | Simaponika ✅✅➖❌✅  
+• Partidos: v1zzy 338 | Simaponika 1959  
+• Liga: Champions League B  
+• Unibet: 1 3.10 · X 6.25 · 2 1.50 (sin margen 28%/14%/58%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.25 (+10%) · Paf España 6.25 (+10%)  
+
+## Totti vs Maxa — 25/12 · 02:36
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Maxa** @ **1.98** (Unibet) · prob 53% vs casas 44% · ventaja +5%
+
+- ❌ Valor: ventaja +5% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 115.987 partidos)  
+Goles esperados: Totti 2.58 · Maxa 3.28  
+Ganador: Totti 29% · empate 18% · Maxa 53%  
+Total: más de 5.5 goles 53% · menos 47%  
+Hándicap Maxa: −1.5 36% · −2.5 22%  
+🔎 **Claves**  
+• Forma: Totti ✅✅✅❌➖ | Maxa ❌✅✅➖✅  
+• Partidos: Totti 1727 | Maxa 1638  
+• Liga: World Cup B  
+• Unibet: 1 2.55 · X 4.00 · 2 1.98 (sin margen 34%/22%/44%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.98 (+5%) · Paf España 1.98 (+5%)  
 
 ## tizzy vs Simaponika — 25/12 · 02:39
 
