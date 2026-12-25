@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 25/12/2026 16:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 25/12/2026 16:43 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Dicca vs lzrn — 25/12 · 16:28
+## Gaga vs SpeciAL — 25/12 · 16:46
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Dicca** @ **2.38** (Unibet) · prob 44% vs casas 37% · ventaja +5%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana SpeciAL** @ **2.05** (Unibet) · prob 57% vs casas 43% · ventaja +17%
 
-- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 116.689 partidos)  
-Goles esperados: Dicca 3.21 · lzrn 2.93  
-Ganador: Dicca 44% · empate 18% · lzrn 37%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap Dicca: −1.5 31% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 116.717 partidos)  
+Goles esperados: Gaga 2.36 · SpeciAL 3.28  
+Ganador: Gaga 25% · empate 18% · SpeciAL 57%  
+Total: más de 5.5 goles 50% · menos 50%  
+Hándicap SpeciAL: −1.5 40% · −2.5 24%  
 🔎 **Claves**  
-• Forma: Dicca ➖❌✅✅➖ | lzrn ❌➖❌❌❌  
-• Partidos: Dicca 1498 | lzrn 1294  
-• Liga: Champions League B  
-• Unibet: 1 2.38 · X 4.70 · 2 1.96 (sin margen 37%/19%/45%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.38 (+5%) · Paf España 2.38 (+5%)  
+• Forma: Gaga ✅✅❌❌❌ | SpeciAL ✅❌✅✅✅  
+• Partidos: Gaga 1712 | SpeciAL 1440  
+• Liga: Serie A  
+• Unibet: 1 2.20 · X 5.00 · 2 2.05 (sin margen 40%/18%/43%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.05 (+17%) · Paf España 2.05 (+17%)  
 
-## Bosko vs Lufy — 25/12 · 16:36
+## SDI vs Shinobu — 25/12 · 17:02
 
-👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Bosko** @ **2.45** (Unibet) · prob 45% vs casas 36% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **6.75** (Unibet) · prob 18% vs casas 13% · ventaja +18%
 
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 116.717 partidos)  
+Goles esperados: SDI 3.07 · Shinobu 3.49  
+Ganador: SDI 32% · empate 17% · Shinobu 50%  
+Total: más de 6.5 goles 48% · menos 52%  
+Hándicap Shinobu: −1.5 33% · −2.5 20%  
+🔎 **Claves**  
+• Forma: SDI ❌✅❌✅✅ | Shinobu ✅❌✅✅❌  
+• Partidos: SDI 1239 | Shinobu 2487  
+• Liga: Eredivisie  
+• Unibet: 1 1.84 · X 6.75 · 2 2.23 (sin margen 48%/13%/39%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.75 (+18%) · Paf España 6.75 (+18%)  
+
+## pikalicaaa vs ZORO — 25/12 · 17:13
+
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana pikalicaaa** @ **4.00** (Unibet) · prob 30% vs casas 22% · ventaja +19%
+
+- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 116.689 partidos)  
-Goles esperados: Bosko 4.72 · Lufy 4.55  
-Ganador: Bosko 45% · empate 15% · Lufy 40%  
-Total: más de 9.5 goles 45% · menos 55%  
-Hándicap Bosko: −1.5 33% · −2.5 22%  
+📊 **Escenarios** (Poisson por jugador, 116.717 partidos)  
+Goles esperados: pikalicaaa 2.50 · ZORO 3.09  
+Ganador: pikalicaaa 30% · empate 19% · ZORO 51%  
+Total: más de 5.5 goles 49% · menos 51%  
+Hándicap ZORO: −1.5 34% · −2.5 20%  
 🔎 **Claves**  
-• Forma: Bosko ❌❌❌✅➖ | Lufy ✅❌❌❌❌  
-• Partidos: Bosko 1050 | Lufy 1361  
-• Liga: International A 2x6  
-• Unibet: 1 2.45 · X 4.80 · 2 1.89 (sin margen 36%/18%/46%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.45 (+11%) · Paf España 2.45 (+11%)  
-
-## Maki vs lzrn — 25/12 · 16:40
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Maki** @ **1.98** (Unibet) · prob 55% vs casas 44% · ventaja +9%
-
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 116.689 partidos)  
-Goles esperados: Maki 4.45 · lzrn 3.57  
-Ganador: Maki 55% · empate 15% · lzrn 30%  
-Total: más de 8.5 goles 41% · menos 59%  
-Hándicap Maki: −1.5 41% · −2.5 28%  
-🔎 **Claves**  
-• Forma: Maki ✅❌✅✅❌ | lzrn ❌➖❌❌❌  
-• Partidos: Maki 1343 | lzrn 1294  
-• Liga: Champions League B  
-• Unibet: 1 1.98 · X 5.20 · 2 2.25 (sin margen 44%/17%/39%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.98 (+9%) · Paf España 1.98 (+9%)  
+• Forma: pikalicaaa ➖✅✅✅❌ | ZORO ❌➖❌❌✅  
+• Partidos: pikalicaaa 1218 | ZORO 1413  
+• Liga: Europa League  
+• Unibet: 1 4.00 · X 5.60 · 2 1.37 (sin margen 22%/15%/63%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.00 (+19%) · Paf España 4.00 (+19%)  
 
