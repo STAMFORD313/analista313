@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 25/12/2026 09:40 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 25/12/2026 10:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Loka vs berg — 25/12 · 09:48
+## berg vs crinner — 25/12 · 10:20
 
-👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **7.00** (Unibet) · prob 16% vs casas 12% · ventaja +8%
+👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Empate** @ **6.25** (Unibet) · prob 18% vs casas 14% · ventaja +10%
 
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 116.308 partidos)  
-Goles esperados: Loka 3.82 · berg 2.48  
-Ganador: Loka 65% · empate 15% · berg 20%  
+📊 **Escenarios** (Poisson por jugador, 116.361 partidos)  
+Goles esperados: berg 2.68 · crinner 3.41  
+Ganador: berg 28% · empate 18% · crinner 55%  
+Total: más de 6.5 goles 41% · menos 59%  
+Hándicap crinner: −1.5 37% · −2.5 23%  
+🔎 **Claves**  
+• Forma: berg ✅✅✅❌➖ | crinner ❌❌❌✅❌  
+• Partidos: berg 1750 | crinner 1682  
+• Liga: EFL Championship  
+• Unibet: 1 3.80 · X 6.25 · 2 1.37 (sin margen 23%/14%/63%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.25 (+10%) · Paf España 6.25 (+10%)  
+
+## crinner vs Smetana — 25/12 · 10:32
+
+👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Empate** @ **6.75** (Unibet) · prob 18% vs casas 13% · ventaja +23%
+
+- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 116.361 partidos)  
+Goles esperados: crinner 3.22 · Smetana 3.05  
+Ganador: crinner 44% · empate 18% · Smetana 38%  
 Total: más de 6.5 goles 44% · menos 56%  
-Hándicap Loka: −1.5 47% · −2.5 31%  
+Hándicap crinner: −1.5 29% · −2.5 17%  
 🔎 **Claves**  
-• Forma: Loka ✅✅❌✅❌ | berg ❌❌✅❌✅  
-• Partidos: Loka 2200 | berg 1746  
-• Liga: MLS  
-• Unibet: 1 1.40 · X 7.00 · 2 3.35 (sin margen 62%/12%/26%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.00 (+8%) · Paf España 7.00 (+8%)  
+• Forma: crinner ❌❌❌✅❌ | Smetana ❌❌✅❌✅  
+• Partidos: crinner 1682 | Smetana 2132  
+• Liga: EFL Championship  
+• Unibet: 1 1.96 · X 6.75 · 2 2.10 (sin margen 45%/13%/42%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.75 (+23%) · Paf España 6.75 (+23%)  
 
-## Rodja vs Paka — 25/12 · 09:52
+## Bomb1to vs KraftVK — 25/12 · 10:43
 
-👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Paka** @ **2.65** (Unibet) · prob 42% vs casas 33% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Bomb1to** @ **3.00** (Unibet) · prob 42% vs casas 29% · ventaja +26%
 
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +26% (mín. 15% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 116.333 partidos)  
-Goles esperados: Rodja 2.96 · Paka 3.06  
-Ganador: Rodja 39% · empate 19% · Paka 42%  
-Total: más de 6.5 goles 40% · menos 60%  
-Hándicap Paka: −1.5 28% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 116.361 partidos)  
+Goles esperados: Bomb1to 3.55 · KraftVK 3.59  
+Ganador: Bomb1to 42% · empate 17% · KraftVK 41%  
+Total: más de 7.5 goles 42% · menos 58%  
+Hándicap KraftVK: −1.5 29% · −2.5 17%  
 🔎 **Claves**  
-• Forma: Rodja ✅✅✅✅❌ | Paka ❌✅❌❌➖  
-• Partidos: Rodja 1464 | Paka 1585  
-• Liga: Ligue 1  
-• Unibet: 1 1.92 · X 3.95 · 2 2.65 (sin margen 45%/22%/33%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.65 (+12%) · Paf España 2.65 (+12%)  
-
-## Uncle vs Bomb1to — 25/12 · 09:55
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Uncle** @ **2.80** (Unibet) · prob 38% vs casas 31% · ventaja +8%
-
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 116.333 partidos)  
-Goles esperados: Uncle 3.00 · Bomb1to 3.05  
-Ganador: Uncle 38% · empate 19% · Bomb1to 43%  
-Total: más de 6.5 goles 40% · menos 60%  
-Hándicap Bomb1to: −1.5 27% · −2.5 15%  
-🔎 **Claves**  
-• Forma: Uncle ➖❌➖❌✅ | Bomb1to ❌✅❌➖✅  
-• Partidos: Uncle 1260 | Bomb1to 2032  
+• Forma: Bomb1to ➖✅➖✅➖ | KraftVK ✅❌➖❌❌  
+• Partidos: Bomb1to 2035 | KraftVK 1495  
 • Liga: Serie A  
-• Unibet: 1 2.80 · X 2.60 · 2 2.43 (sin margen 31%/33%/36%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.80 (+8%) · Paf España 2.80 (+8%)  
+• Unibet: 1 3.00 · X 3.30 · 2 1.94 (sin margen 29%/26%/45%) · ventaja +26%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.00 (+26%) · Paf España 3.00 (+26%)  
 
