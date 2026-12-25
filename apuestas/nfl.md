@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 25/12/2026 23:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 26/12/2026 00:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Seattle Seahawks vs Los Angeles Rams — 26/12 · 02:15
 

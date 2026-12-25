@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 25/12/2026 23:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 26/12/2026 00:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Maxa vs Ganger_29 — 25/12 · 23:50
+## Totti vs Ganger_29 — 26/12 · 00:26
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Maxa** @ **1.94** (Unibet) · prob 55% vs casas 45% · ventaja +7%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Totti** @ **2.80** (Unibet) · prob 40% vs casas 31% · ventaja +11%
 
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 117.086 partidos)  
-Goles esperados: Maxa 3.45 · Ganger_29 2.60  
-Ganador: Maxa 55% · empate 18% · Ganger_29 27%  
-Total: más de 6.5 goles 40% · menos 60%  
-Hándicap Maxa: −1.5 39% · −2.5 25%  
-🔎 **Claves**  
-• Forma: Maxa ✅➖✅✅➖ | Ganger_29 ❌➖✅✅➖  
-• Partidos: Maxa 1662 | Ganger_29 1628  
-• Liga: Premier League  
-• Unibet: 1 1.94 · X 4.00 · 2 2.60 (sin margen 45%/22%/33%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.94 (+7%) · Paf España 1.94 (+7%)  
-
-## Totti vs Maxa — 26/12 · 00:02
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Maxa** @ **2.02** (Unibet) · prob 55% vs casas 43% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 117.086 partidos)  
-Goles esperados: Totti 2.58 · Maxa 3.40  
-Ganador: Totti 27% · empate 18% · Maxa 55%  
-Total: más de 5.5 goles 55% · menos 45%  
-Hándicap Maxa: −1.5 38% · −2.5 24%  
+📊 **Escenarios** (Poisson por jugador, 117.107 partidos)  
+Goles esperados: Totti 3.14 · Ganger_29 3.11  
+Ganador: Totti 39% · empate 18% · Ganger_29 42%  
+Total: más de 6.5 goles 43% · menos 57%  
+Hándicap Totti: −1.5 27% · −2.5 16%  
 🔎 **Claves**  
-• Forma: Totti ❌❌❌❌❌ | Maxa ✅➖✅✅➖  
-• Partidos: Totti 1751 | Maxa 1662  
+• Forma: Totti ❌❌❌✅❌ | Ganger_29 ✅✅➖✅➖  
+• Partidos: Totti 1753 | Ganger_29 1630  
 • Liga: Premier League  
-• Unibet: 1 2.48 · X 3.95 · 2 2.02 (sin margen 35%/22%/43%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.02 (+12%) · Paf España 2.02 (+12%)  
+• Unibet: 1 2.80 · X 3.30 · 2 2.05 (sin margen 31%/26%/42%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.80 (+11%) · Paf España 2.80 (+11%)  
 
-## Kosta vs nicky — 26/12 · 00:12
+## v1zzy vs Nightxx — 26/12 · 00:29
 
-👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Gana nicky** @ **2.04** (Unibet) · prob 58% vs casas 43% · ventaja +18%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **8.00** (Unibet) · prob 14% vs casas 11% · ventaja +10%
 
-- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 117.107 partidos)  
+Goles esperados: v1zzy 2.33 · Nightxx 3.83  
+Ganador: v1zzy 14% · empate 14% · Nightxx 72%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap Nightxx: −1.5 49% · −2.5 33%  
+🔎 **Claves**  
+• Forma: v1zzy ➖✅➖✅❌ | Nightxx ➖➖❌❌✅  
+• Partidos: v1zzy 365 | Nightxx 1589  
+• Liga: Serie A  
+• Unibet: 1 6.75 · X 8.00 · 2 1.14 (sin margen 13%/11%/76%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 8.00 (+10%) · Paf España 8.00 (+10%)  
+
+## KravaRK vs hrk — 26/12 · 00:32
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana KravaRK** @ **3.70** (Unibet) · prob 31% vs casas 24% · ventaja +16%
+
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 117.086 partidos)  
-Goles esperados: Kosta 4.04 · nicky 4.94  
-Ganador: Kosta 28% · empate 14% · nicky 58%  
-Total: más de 8.5 goles 54% · menos 46%  
-Hándicap nicky: −1.5 42% · −2.5 29%  
+📊 **Escenarios** (Poisson por jugador, 117.107 partidos)  
+Goles esperados: KravaRK 2.65 · hrk 3.00  
+Ganador: KravaRK 31% · empate 19% · hrk 50%  
+Total: más de 5.5 goles 50% · menos 50%  
+Hándicap hrk: −1.5 31% · −2.5 18%  
 🔎 **Claves**  
-• Forma: Kosta ❌❌✅❌❌ | nicky ➖❌✅✅✅  
-• Partidos: Kosta 559 | nicky 639  
-• Liga: Argentina Super League 2x6  
-• Unibet: 1 2.14 · X 5.50 · 2 2.04 (sin margen 41%/16%/43%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.04 (+18%) · Paf España 2.04 (+18%)  
+• Forma: KravaRK ❌❌✅❌✅ | hrk ✅❌❌✅❌  
+• Partidos: KravaRK 881 | hrk 1414  
+• Liga: World Cup A  
+• Unibet: 1 3.70 · X 3.80 · 2 1.65 (sin margen 24%/23%/53%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.70 (+16%) · Paf España 3.70 (+16%)  
 
