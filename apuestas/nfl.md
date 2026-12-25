@@ -1,56 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 25/12/2026 02:05 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Philadelphia Eagles vs Houston Texans — 25/12 · 02:15
-
-👀 candidata · 🏈 NFL · **Más de 36.5 puntos** @ **1.86** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **40.3** puntos · línea 36.5  
-Más 51% · Menos 49%  
-🔎 **Claves**  
-• Forma: Philadelphia Eagles ✅✅❌❌❌ | Houston Texans ✅✅❌❌❌  
-• H2H: 2 desde 2018: 2-0  
-• Bajas: Philadelphia Eagles: 4 fuera, 21 duda (Riq Woolen, Kelee Ringo, Dallas Goedert); Houston Texans: 6 fuera, 19 duda (Dominique Robinson, Marlin Klein, Ed Ingram)  
-🧩 Combinada: Gana Philadelphia Eagles + Más de 36.5 puntos → prob. 14%, cuota justa 7.32  
-🎯 No simulada (NFL): cuota DraftKings aprox. 7.09 (producto de piernas) · prob. 14% · ventaja -3%  
-
-## Philadelphia Eagles vs Houston Texans — 25/12 · 02:15
-
-👀 candidata · 🏈 NFL · **Philadelphia Eagles +7** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Philadelphia Eagles cubre +7 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Philadelphia Eagles ✅✅❌❌❌ | Houston Texans ✅✅❌❌❌  
-• H2H: 2 desde 2018: 2-0  
-• Bajas: Philadelphia Eagles: 4 fuera, 21 duda (Riq Woolen, Kelee Ringo, Dallas Goedert); Houston Texans: 6 fuera, 19 duda (Dominique Robinson, Marlin Klein, Ed Ingram)  
-🧩 Combinada: Gana Philadelphia Eagles + Más de 36.5 puntos → prob. 14%, cuota justa 7.32  
-🎯 No simulada (NFL): cuota DraftKings aprox. 7.09 (producto de piernas) · prob. 14% · ventaja -3%  
-
-## Philadelphia Eagles vs Houston Texans — 25/12 · 02:15
-
-👀 candidata · 🏈 NFL · **Gana Philadelphia Eagles** @ **3.81** (DraftKings) · prob 25% vs casas 25% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 3.361 partidos y bajas)  
-Gana Philadelphia Eagles 34% · Gana Houston Texans 66%  
-Casas: Philadelphia Eagles 25% · Houston Texans 75%  
-Hándicap HOU -7 · Total puntos 36.5  
-🔎 **Claves**  
-• Forma: Philadelphia Eagles ✅✅❌❌❌ | Houston Texans ✅✅❌❌❌  
-• H2H: 2 desde 2018: 2-0  
-• Bajas: Philadelphia Eagles: 4 fuera, 21 duda (Riq Woolen, Kelee Ringo, Dallas Goedert); Houston Texans: 6 fuera, 19 duda (Dominique Robinson, Marlin Klein, Ed Ingram)  
-• Favorito de las casas: Houston Texans @ 1.29  
-🧩 Combinada: Gana Philadelphia Eagles + Más de 36.5 puntos → prob. 14%, cuota justa 7.32  
-🎯 No simulada (NFL): cuota DraftKings aprox. 7.09 (producto de piernas) · prob. 14% · ventaja -3%  
+Actualizado 25/12/2026 02:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Chicago Bears vs Green Bay Packers — 25/12 · 19:00
 
