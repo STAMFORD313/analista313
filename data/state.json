@@ -775,9 +775,6 @@
   "cbb|2026-12-27|Saint Louis Billikens|Missouri Baptist Spartans",
   "cbb|2026-12-27|Sam Houston Bearkats|Our Lady of the Lake Saints",
   "cbb|2026-12-27|George Mason Patriots|McDaniel Green Terror",
-  "fc|2437792",
-  "fc|2436988",
-  "fc|2437066",
   "fc|2436909",
   "fc|2436996",
   "fc|2437850",
@@ -1777,7 +1774,10 @@
   "fc|2450042",
   "fc|2449327",
   "fc|2449326",
-  "fc|2449324"
+  "fc|2449324",
+  "fc|2449965",
+  "fc|2449330",
+  "fc|2449964"
  ],
  "signals": [
   {
@@ -5406,32 +5406,6 @@
    "logged": true
   },
   {
-   "market": "A",
-   "pick": "SDI",
-   "odds": 2.8,
-   "book": "Unibet",
-   "implied": 0.313,
-   "edge": 0.142,
-   "sin_stake": true,
-   "p": 0.408,
-   "key": "fc|2443648",
-   "match": "Shinobu vs SDI",
-   "start": "2026-12-22T19:56:00+00:00",
-   "league": "🎮⚽ FC 27 · Copa America",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Shinobu vs SDI (Copa America): goles esperados 3.53-3.60, 1X2 42%/17%/41%. Sin cuotas de casa.",
-   "captured": "2026-12-22T19:39",
-   "version": "f69d3be",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "2-5",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
    "market": "H",
    "pick": "astroboy",
    "odds": 1.94,
@@ -5826,7 +5800,11 @@
    "version": "5dce9d5",
    "bajas": "New York Knicks: 4 fuera, 1 duda (Miles McBride, Landry Shamet, Mohamed Diawara); San Antonio Spurs: 3 fuera, 1 duda (Jayden Quaintance, De'Aaron Fox, Keldon Johnson)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "91-93",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -5847,7 +5825,11 @@
    "version": "5dce9d5",
    "bajas": "New York Knicks: 4 fuera, 1 duda (Miles McBride, Landry Shamet, Mohamed Diawara); San Antonio Spurs: 3 fuera, 1 duda (Jayden Quaintance, De'Aaron Fox, Keldon Johnson)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "91-93",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -5867,7 +5849,11 @@
    "version": "5dce9d5",
    "bajas": "New York Knicks: 4 fuera, 1 duda (Miles McBride, Landry Shamet, Mohamed Diawara); San Antonio Spurs: 3 fuera, 1 duda (Jayden Quaintance, De'Aaron Fox, Keldon Johnson)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "91-93",
+   "close_p": 0.374,
+   "logged": true
   },
   {
    "market": "over",
@@ -28945,26 +28931,16 @@
    "start": "2026-12-25T19:58:00+00:00",
    "league": "🎮⚽ FC 27 · Premier League",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 116.931 partidos)",
-    "Goles esperados: Krkula 4.15 · Animal 3.84",
-    "Ganador: Krkula 45% · empate 16% · Animal 39%",
-    "Total: más de 7.5 goles 55% · menos 45%",
-    "Hándicap Krkula: −1.5 33% · −2.5 22%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Krkula ✅✅✅❌❌ | Animal ✅❌➖✅❌",
-    "• Partidos: Krkula 1285 | Animal 1312",
-    "• Liga: Premier League",
-    "• Unibet: 1 2.60 · X 4.70 · 2 1.84 (sin margen 34%/19%/48%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.60 (+18%) · Paf España 2.60 (+18%)"
-   ],
    "context": "EA FC Esoccer Battle Krkula vs Animal (Premier League): goles esperados 4.15-3.84, 1X2 45%/16%/39%. Sin cuotas de casa.",
    "captured": "2026-12-25T19:45",
    "version": "28c94f8",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "7-5",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -28980,23 +28956,118 @@
    "start": "2026-12-25T19:58:00+00:00",
    "league": "🎮⚽ FC 27 · Premier League",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 116.931 partidos)",
-    "Goles esperados: Dicca 3.49 · lzrn 3.07",
-    "Ganador: Dicca 47% · empate 18% · lzrn 36%",
-    "Total: más de 6.5 goles 48% · menos 52%",
-    "Hándicap Dicca: −1.5 33% · −2.5 20%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Dicca ✅✅❌➖✅ | lzrn ❌❌✅➖✅",
-    "• Partidos: Dicca 1514 | lzrn 1311",
-    "• Liga: Premier League",
-    "• Unibet: 1 2.40 · X 4.00 · 2 2.06 (sin margen 36%/22%/42%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.40 (+12%) · Paf España 2.40 (+12%)"
-   ],
    "context": "EA FC Esoccer Battle Dicca vs lzrn (Premier League): goles esperados 3.49-3.07, 1X2 47%/18%/36%. Sin cuotas de casa.",
    "captured": "2026-12-25T19:45",
    "version": "28c94f8",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "score": "5-5",
+   "result": false,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "D",
+   "pick": "Empate",
+   "odds": 8.0,
+   "book": "Unibet",
+   "implied": 0.109,
+   "edge": 0.298,
+   "sin_stake": true,
+   "p": 0.162,
+   "key": "fc|2449965",
+   "match": "SDI vs CIDCUDI",
+   "start": "2026-12-25T20:20:00+00:00",
+   "league": "🎮⚽ FC 27 · Copa America",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 116.957 partidos)",
+    "Goles esperados: SDI 3.91 · CIDCUDI 3.22",
+    "Ganador: SDI 55% · empate 16% · CIDCUDI 28%",
+    "Total: más de 7.5 goles 42% · menos 58%",
+    "Hándicap SDI: −1.5 37% · −2.5 24%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: SDI ❌✅❌➖❌ | CIDCUDI ✅❌❌❌❌",
+    "• Partidos: SDI 1255 | CIDCUDI 721",
+    "• Liga: Copa America",
+    "• Unibet: 1 1.33 · X 8.00 · 2 3.70 (sin margen 66%/11%/24%) · ventaja +30%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 8.00 (+30%) · Paf España 8.00 (+30%)"
+   ],
+   "context": "EA FC Esoccer Battle SDI vs CIDCUDI (Copa America): goles esperados 3.91-3.22, 1X2 55%/16%/28%. Sin cuotas de casa.",
+   "captured": "2026-12-25T20:15",
+   "version": "d1cdd8d",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "Animal",
+   "odds": 2.25,
+   "book": "Unibet",
+   "implied": 0.387,
+   "edge": 0.139,
+   "sin_stake": true,
+   "p": 0.506,
+   "key": "fc|2449330",
+   "match": "Animal vs Maki",
+   "start": "2026-12-25T20:22:00+00:00",
+   "league": "🎮⚽ FC 27 · Premier League",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 116.957 partidos)",
+    "Goles esperados: Animal 4.78 · Maki 4.33",
+    "Ganador: Animal 51% · empate 15% · Maki 35%",
+    "Total: más de 9.5 goles 43% · menos 57%",
+    "Hándicap Animal: −1.5 36% · −2.5 24%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Animal ❌➖✅❌❌ | Maki ❌➖❌✅❌",
+    "• Partidos: Animal 1313 | Maki 1361",
+    "• Liga: Premier League",
+    "• Unibet: 1 2.25 · X 4.10 · 2 2.17 (sin margen 39%/21%/40%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.25 (+14%) · Paf España 2.25 (+14%)"
+   ],
+   "context": "EA FC Esoccer Battle Animal vs Maki (Premier League): goles esperados 4.78-4.33, 1X2 51%/15%/35%. Sin cuotas de casa.",
+   "captured": "2026-12-25T20:15",
+   "version": "d1cdd8d",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "D",
+   "pick": "Empate",
+   "odds": 6.25,
+   "book": "Unibet",
+   "implied": 0.141,
+   "edge": 0.124,
+   "sin_stake": true,
+   "p": 0.18,
+   "key": "fc|2449964",
+   "match": "astroboy vs Shinobu",
+   "start": "2026-12-25T20:20:00+00:00",
+   "league": "🎮⚽ FC 27 · Copa America",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 116.957 partidos)",
+    "Goles esperados: astroboy 3.19 · Shinobu 2.24",
+    "Ganador: astroboy 59% · empate 18% · Shinobu 23%",
+    "Total: más de 5.5 goles 46% · menos 54%",
+    "Hándicap astroboy: −1.5 40% · −2.5 25%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: astroboy ✅✅❌✅✅ | Shinobu ✅✅✅✅✅",
+    "• Partidos: astroboy 358 | Shinobu 2502",
+    "• Liga: Copa America",
+    "• Unibet: 1 1.70 · X 6.25 · 2 2.60 (sin margen 52%/14%/34%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 6.25 (+12%) · Paf España 6.25 (+12%)"
+   ],
+   "context": "EA FC Esoccer Battle astroboy vs Shinobu (Copa America): goles esperados 3.19-2.24, 1X2 59%/18%/23%. Sin cuotas de casa.",
+   "captured": "2026-12-25T20:15",
+   "version": "d1cdd8d",
    "bajas": "",
    "considered": true,
    "placed": false
@@ -29743,42 +29814,6 @@
      "line": 4.5,
      "text": "Menos de 4.5 córners de Notts County"
     }
-   ]
-  },
-  "nba|2026-12-25|New York Knicks|San Antonio Spurs": {
-   "match": "New York Knicks vs San Antonio Spurs",
-   "start": "2026-12-25T17:00Z",
-   "combos": [
-    {
-     "kind": "nba",
-     "p": 0.214,
-     "odds": 4.36,
-     "edge": -0.068,
-     "legs": [
-      {
-       "var": "win_home",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.412,
-       "odds": 2.33,
-       "text": "Gana New York Knicks"
-      },
-      {
-       "var": "total_t",
-       "sign": 1,
-       "line": 214.5,
-       "p": 0.51,
-       "odds": 1.87,
-       "text": "Más de 214.5 puntos"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana New York Knicks + Más de 214.5 puntos → prob. 21%, cuota justa 4.67",
-    "🎯 No simulada (NBA): cuota DraftKings aprox. 4.36 (producto de piernas) · prob. 21% · ventaja -7%"
    ]
   },
   "nba|2026-12-25|Boston Celtics|Miami Heat": {
@@ -37301,7 +37336,7 @@
   "E0|2026-12-27|Crystal Palace|Arsenal"
  ],
  "paper_sent": "2026-12-25T01:36:40.153284+00:00",
- "sgp_res_n": 2616,
+ "sgp_res_n": 2617,
  "nba_props_ok": [
   "nba|2026-11-11|Portland Trail Blazers|Oklahoma City Thunder",
   "nba|2026-11-11|Phoenix Suns|LA Clippers",
