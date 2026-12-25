@@ -1,25 +1,44 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 25/12/2026 16:43 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 25/12/2026 16:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Gaga vs SpeciAL — 25/12 · 16:46
+## pikalicaaa vs Firminho — 25/12 · 16:49
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana SpeciAL** @ **2.05** (Unibet) · prob 57% vs casas 43% · ventaja +17%
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Empate** @ **6.50** (Unibet) · prob 18% vs casas 13% · ventaja +14%
 
-- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 116.717 partidos)  
-Goles esperados: Gaga 2.36 · SpeciAL 3.28  
-Ganador: Gaga 25% · empate 18% · SpeciAL 57%  
-Total: más de 5.5 goles 50% · menos 50%  
-Hándicap SpeciAL: −1.5 40% · −2.5 24%  
+📊 **Escenarios** (Poisson por jugador, 116.722 partidos)  
+Goles esperados: pikalicaaa 2.86 · Firminho 3.53  
+Ganador: pikalicaaa 31% · empate 18% · Firminho 52%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap Firminho: −1.5 37% · −2.5 23%  
 🔎 **Claves**  
-• Forma: Gaga ✅✅❌❌❌ | SpeciAL ✅❌✅✅✅  
-• Partidos: Gaga 1712 | SpeciAL 1440  
-• Liga: Serie A  
-• Unibet: 1 2.20 · X 5.00 · 2 2.05 (sin margen 40%/18%/43%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.05 (+17%) · Paf España 2.05 (+17%)  
+• Forma: pikalicaaa ➖✅✅✅❌ | Firminho ✅❌❌❌❌  
+• Partidos: pikalicaaa 1218 | Firminho 1525  
+• Liga: Europa League  
+• Unibet: 1 3.25 · X 6.50 · 2 1.45 (sin margen 27%/13%/60%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.50 (+14%) · Paf España 6.50 (+14%)  
+
+## CIDCUDI vs SDI — 25/12 · 16:50
+
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **6.75** (Unibet) · prob 16% vs casas 13% · ventaja +11%
+
+- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 116.722 partidos)  
+Goles esperados: CIDCUDI 3.30 · SDI 3.86  
+Ganador: CIDCUDI 30% · empate 16% · SDI 53%  
+Total: más de 7.5 goles 42% · menos 58%  
+Hándicap SDI: −1.5 36% · −2.5 23%  
+🔎 **Claves**  
+• Forma: CIDCUDI ➖❌❌❌✅ | SDI ❌✅❌✅✅  
+• Partidos: CIDCUDI 706 | SDI 1239  
+• Liga: Eredivisie  
+• Unibet: 1 3.55 · X 6.75 · 2 1.38 (sin margen 24%/13%/63%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.75 (+11%) · Paf España 6.75 (+11%)  
 
 ## SDI vs Shinobu — 25/12 · 17:02
 
@@ -58,4 +77,23 @@ Hándicap ZORO: −1.5 34% · −2.5 20%
 • Liga: Europa League  
 • Unibet: 1 4.00 · X 5.60 · 2 1.37 (sin margen 22%/15%/63%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 4.00 (+19%) · Paf España 4.00 (+19%)  
+
+## SpeciAL vs Noltzer — 25/12 · 17:20
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Empate** @ **6.00** (Unibet) · prob 18% vs casas 15% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 116.722 partidos)  
+Goles esperados: SpeciAL 3.19 · Noltzer 2.77  
+Ganador: SpeciAL 50% · empate 18% · Noltzer 31%  
+Total: más de 5.5 goles 55% · menos 45%  
+Hándicap SpeciAL: −1.5 32% · −2.5 19%  
+🔎 **Claves**  
+• Forma: SpeciAL ❌✅✅✅❌ | Noltzer ❌➖❌✅❌  
+• Partidos: SpeciAL 1441 | Noltzer 545  
+• Liga: World Cup B  
+• Unibet: 1 1.73 · X 6.00 · 2 2.55 (sin margen 51%/15%/34%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.00 (+10%) · Paf España 6.00 (+10%)  
 
