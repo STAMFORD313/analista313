@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 25/12/2026 06:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 25/12/2026 07:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Chicago Bears vs Green Bay Packers — 25/12 · 19:00
 
