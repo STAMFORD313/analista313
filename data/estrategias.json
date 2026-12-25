@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-25 02:41",
- "n": 13792,
+ "fecha": "2026-12-25 03:09",
+ "n": 13793,
  "rentables": [
   {
    "segmento": "deporte=🎮⚽ · cuota=≤1.5",
@@ -358,41 +358,41 @@
   },
   {
    "segmento": "ventaja=5-15%",
-   "n": 3328,
-   "roi": -0.0858,
+   "n": 3329,
+   "roi": -0.0861,
    "se": 0.024,
    "roi_antigua": -0.093,
-   "roi_nueva": -0.0776,
+   "roi_nueva": -0.0782,
    "clv": -0.0164,
    "clv_se": 0.0085,
    "clv_n": 104
   },
   {
    "segmento": "mercado=1X2 · ventaja=5-15%",
-   "n": 3151,
-   "roi": -0.0864,
+   "n": 3152,
+   "roi": -0.0867,
    "se": 0.0249,
    "roi_antigua": -0.0876,
-   "roi_nueva": -0.0851,
+   "roi_nueva": -0.0857,
    "clv": -0.0169,
    "clv_se": 0.0072,
    "clv_n": 73
   },
   {
    "segmento": "deporte=🎮⚽ · mercado=1X2 · ventaja=5-15%",
-   "n": 3078,
-   "roi": -0.0852,
+   "n": 3079,
+   "roi": -0.0855,
    "se": 0.0253,
    "roi_antigua": -0.0835,
-   "roi_nueva": -0.087
+   "roi_nueva": -0.0876
   },
   {
    "segmento": "deporte=🎮⚽ · ventaja=5-15%",
-   "n": 3078,
-   "roi": -0.0852,
+   "n": 3079,
+   "roi": -0.0855,
    "se": 0.0253,
    "roi_antigua": -0.0835,
-   "roi_nueva": -0.087
+   "roi_nueva": -0.0876
   },
   {
    "segmento": "deporte=⚽ · mercado=corners",
@@ -434,11 +434,11 @@
   },
   {
    "segmento": "mercado=1X2",
-   "n": 6276,
-   "roi": -0.066,
+   "n": 6277,
+   "roi": -0.0661,
    "se": 0.0179,
    "roi_antigua": -0.0607,
-   "roi_nueva": -0.0714,
+   "roi_nueva": -0.0717,
    "clv": 0.0187,
    "clv_se": 0.0027,
    "clv_n": 901
@@ -456,19 +456,19 @@
   },
   {
    "segmento": "deporte=🎮⚽",
-   "n": 5375,
-   "roi": -0.0633,
+   "n": 5376,
+   "roi": -0.0635,
    "se": 0.02,
    "roi_antigua": -0.0549,
-   "roi_nueva": -0.0723
+   "roi_nueva": -0.0727
   },
   {
    "segmento": "deporte=🎮⚽ · mercado=1X2",
-   "n": 5375,
-   "roi": -0.0633,
+   "n": 5376,
+   "roi": -0.0635,
    "se": 0.02,
    "roi_antigua": -0.0549,
-   "roi_nueva": -0.0723
+   "roi_nueva": -0.0727
   },
   {
    "segmento": "mercado=corners · cuota=1.5-2 · ventaja=<0",
