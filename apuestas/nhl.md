@@ -1,6 +1,6 @@
 # 🏒 NHL · apuestas de valor
 
-Actualizado 26/12/2026 00:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 26/12/2026 00:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Florida Panthers vs Tampa Bay Lightning — 27/12 · 00:00
 
