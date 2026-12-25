@@ -1,6 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 25/12/2026 23:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 25/12/2026 23:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Minnesota Timberwolves vs Oklahoma City Thunder — 26/12 · 02:00
 

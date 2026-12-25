@@ -1,99 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 25/12/2026 23:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 25/12/2026 23:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Ganger_29 vs Totti — 25/12 · 23:16
+## Maxa vs Ganger_29 — 25/12 · 23:50
 
-👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Totti** @ **2.60** (Unibet) · prob 42% vs casas 33% · ventaja +9%
-
-- ❌ Valor: ventaja +9% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 117.041 partidos)  
-Goles esperados: Ganger_29 2.85 · Totti 3.04  
-Ganador: Ganger_29 39% · empate 19% · Totti 42%  
-Total: más de 5.5 goles 54% · menos 46%  
-Hándicap Totti: −1.5 29% · −2.5 16%  
-🔎 **Claves**  
-• Forma: Ganger_29 ➖❌❌✅❌ | Totti ❌✅➖❌❌  
-• Partidos: Ganger_29 1624 | Totti 1747  
-• Liga: LaLiga  
-• Unibet: 1 2.25 · X 3.10 · 2 2.60 (sin margen 39%/28%/33%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.60 (+9%) · Paf España 2.60 (+9%)  
-
-## nicky vs Kosta — 25/12 · 23:18
-
-👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Gana nicky** @ **2.18** (Unibet) · prob 55% vs casas 40% · ventaja +21%
-
-- ✅ Valor: ventaja +21% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 117.041 partidos)  
-Goles esperados: nicky 4.79 · Kosta 4.07  
-Ganador: nicky 55% · empate 15% · Kosta 30%  
-Total: más de 8.5 goles 53% · menos 47%  
-Hándicap nicky: −1.5 39% · −2.5 27%  
-🔎 **Claves**  
-• Forma: nicky ✅❌➖❌✅ | Kosta ❌❌❌✅❌  
-• Partidos: nicky 637 | Kosta 558  
-• Liga: Argentina Super League 2x6  
-• Unibet: 1 2.18 · X 5.60 · 2 1.98 (sin margen 40%/16%/44%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.18 (+21%) · Paf España 2.18 (+21%)  
-
-## Nightxx vs v1zzy — 25/12 · 23:19
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Empate** @ **8.00** (Unibet) · prob 13% vs casas 11% · ventaja +7%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Maxa** @ **1.94** (Unibet) · prob 55% vs casas 45% · ventaja +7%
 
 - ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 117.061 partidos)  
-Goles esperados: Nightxx 3.81 · v1zzy 2.24  
-Ganador: Nightxx 74% · empate 13% · v1zzy 13%  
+📊 **Escenarios** (Poisson por jugador, 117.086 partidos)  
+Goles esperados: Maxa 3.45 · Ganger_29 2.60  
+Ganador: Maxa 55% · empate 18% · Ganger_29 27%  
 Total: más de 6.5 goles 40% · menos 60%  
-Hándicap Nightxx: −1.5 50% · −2.5 34%  
+Hándicap Maxa: −1.5 39% · −2.5 25%  
 🔎 **Claves**  
-• Forma: Nightxx ❌✅❌✅➖ | v1zzy ❌❌❌➖➖  
-• Partidos: Nightxx 1585 | v1zzy 361  
-• Liga: World Cup A  
-• Unibet: 1 1.16 · X 8.00 · 2 6.40 (sin margen 75%/11%/14%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 8.00 (+7%) · Paf España 8.00 (+7%)  
+• Forma: Maxa ✅➖✅✅➖ | Ganger_29 ❌➖✅✅➖  
+• Partidos: Maxa 1662 | Ganger_29 1628  
+• Liga: Premier League  
+• Unibet: 1 1.94 · X 4.00 · 2 2.60 (sin margen 45%/22%/33%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.94 (+7%) · Paf España 1.94 (+7%)  
 
-## hrk vs KravaRK — 25/12 · 23:22
+## Totti vs Maxa — 26/12 · 00:02
 
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana hrk** @ **2.06** (Unibet) · prob 51% vs casas 42% · ventaja +5%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Maxa** @ **2.02** (Unibet) · prob 55% vs casas 43% · ventaja +12%
 
-- ❌ Valor: ventaja +5% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 117.061 partidos)  
-Goles esperados: hrk 3.01 · KravaRK 2.59  
-Ganador: hrk 51% · empate 19% · KravaRK 30%  
-Total: más de 5.5 goles 49% · menos 51%  
-Hándicap hrk: −1.5 32% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 117.086 partidos)  
+Goles esperados: Totti 2.58 · Maxa 3.40  
+Ganador: Totti 27% · empate 18% · Maxa 55%  
+Total: más de 5.5 goles 55% · menos 45%  
+Hándicap Maxa: −1.5 38% · −2.5 24%  
 🔎 **Claves**  
-• Forma: hrk ❌✅✅✅✅ | KravaRK ❌✅❌✅❌  
-• Partidos: hrk 1410 | KravaRK 877  
-• Liga: Portugal Primera  
-• Unibet: 1 2.06 · X 4.00 · 2 2.40 (sin margen 42%/22%/36%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.06 (+5%) · Paf España 2.06 (+5%)  
+• Forma: Totti ❌❌❌❌❌ | Maxa ✅➖✅✅➖  
+• Partidos: Totti 1751 | Maxa 1662  
+• Liga: Premier League  
+• Unibet: 1 2.48 · X 3.95 · 2 2.02 (sin margen 35%/22%/43%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.02 (+12%) · Paf España 2.02 (+12%)  
 
-## goldfer vs Simaponika — 25/12 · 23:31
+## Kosta vs nicky — 26/12 · 00:12
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Empate** @ **5.80** (Unibet) · prob 18% vs casas 15% · ventaja +5%
+👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Gana nicky** @ **2.04** (Unibet) · prob 58% vs casas 43% · ventaja +18%
 
-- ❌ Valor: ventaja +5% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 117.061 partidos)  
-Goles esperados: goldfer 2.81 · Simaponika 1.73  
-Ganador: goldfer 65% · empate 18% · Simaponika 17%  
-Total: más de 4.5 goles 48% · menos 52%  
-Hándicap goldfer: −1.5 41% · −2.5 24%  
+📊 **Escenarios** (Poisson por jugador, 117.086 partidos)  
+Goles esperados: Kosta 4.04 · nicky 4.94  
+Ganador: Kosta 28% · empate 14% · nicky 58%  
+Total: más de 8.5 goles 54% · menos 46%  
+Hándicap nicky: −1.5 42% · −2.5 29%  
 🔎 **Claves**  
-• Forma: goldfer ✅❌❌❌➖ | Simaponika ✅✅✅✅➖  
-• Partidos: goldfer 909 | Simaponika 1982  
-• Liga: World Cup A  
-• Unibet: 1 1.38 · X 5.80 · 2 3.85 (sin margen 63%/15%/22%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.80 (+5%) · Paf España 5.80 (+5%)  
+• Forma: Kosta ❌❌✅❌❌ | nicky ➖❌✅✅✅  
+• Partidos: Kosta 559 | nicky 639  
+• Liga: Argentina Super League 2x6  
+• Unibet: 1 2.14 · X 5.50 · 2 2.04 (sin margen 41%/16%/43%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.04 (+18%) · Paf España 2.04 (+18%)  
 
