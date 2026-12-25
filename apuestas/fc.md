@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 25/12/2026 21:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 25/12/2026 22:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## lzrn vs Dicca — 25/12 · 21:58
+## Skif vs kirman — 25/12 · 22:22
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Dicca** @ **2.38** (Unibet) · prob 46% vs casas 37% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana Skif** @ **4.20** (Unibet) · prob 27% vs casas 21% · ventaja +14%
 
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 116.985 partidos)  
-Goles esperados: lzrn 3.08 · Dicca 3.48  
-Ganador: lzrn 36% · empate 18% · Dicca 46%  
-Total: más de 6.5 goles 48% · menos 52%  
-Hándicap Dicca: −1.5 33% · −2.5 20%  
+📊 **Escenarios** (Poisson por jugador, 117.015 partidos)  
+Goles esperados: Skif 2.68 · kirman 3.32  
+Ganador: Skif 27% · empate 18% · kirman 55%  
+Total: más de 5.5 goles 55% · menos 45%  
+Hándicap kirman: −1.5 36% · −2.5 22%  
 🔎 **Claves**  
-• Forma: lzrn ✅❌➖✅❌ | Dicca ✅✅➖❌❌  
-• Partidos: lzrn 1315 | Dicca 1518  
-• Liga: Premier League  
-• Unibet: 1 2.06 · X 4.10 · 2 2.38 (sin margen 42%/21%/37%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.38 (+10%) · Paf España 2.38 (+10%)  
-
-## Animal vs Krkula — 25/12 · 21:58
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Krkula** @ **2.32** (Unibet) · prob 46% vs casas 38% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 116.997 partidos)  
-Goles esperados: Animal 3.81 · Krkula 4.13  
-Ganador: Animal 38% · empate 16% · Krkula 46%  
-Total: más de 7.5 goles 54% · menos 46%  
-Hándicap Krkula: −1.5 33% · −2.5 21%  
-🔎 **Claves**  
-• Forma: Animal ❌❌✅❌✅ | Krkula ❌✅✅✅❌  
-• Partidos: Animal 1316 | Krkula 1289  
-• Liga: Premier League  
-• Unibet: 1 2.02 · X 4.60 · 2 2.32 (sin margen 43%/19%/38%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.32 (+6%) · Paf España 2.32 (+6%)  
-
-## hrk vs Skif — 25/12 · 22:10
-
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana Skif** @ **4.00** (Unibet) · prob 27% vs casas 22% · ventaja +9%
-
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 116.997 partidos)  
-Goles esperados: hrk 3.19 · Skif 2.64  
-Ganador: hrk 55% · empate 18% · Skif 27%  
-Total: más de 5.5 goles 53% · menos 47%  
-Hándicap hrk: −1.5 34% · −2.5 20%  
-🔎 **Claves**  
-• Forma: hrk ✅➖➖➖❌ | Skif ✅➖❌✅➖  
-• Partidos: hrk 1406 | Skif 1083  
+• Forma: Skif ✅➖❌✅➖ | kirman ❌✅✅➖✅  
+• Partidos: Skif 1083 | kirman 1251  
 • Liga: Portugal Primera  
-• Unibet: 1 1.52 · X 4.40 · 2 4.00 (sin margen 58%/20%/22%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 4.00 (+9%) · Paf España 4.00 (+9%)  
+• Unibet: 1 4.20 · X 5.30 · 2 1.38 (sin margen 21%/16%/63%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.20 (+14%) · Paf España 4.20 (+14%)  
+
+## Lufy vs trisedmice — 25/12 · 22:32
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana trisedmice** @ **1.40** (Unibet) · prob 75% vs casas 62% · ventaja +5%
+
+- ❌ Valor: ventaja +5% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 117.015 partidos)  
+Goles esperados: Lufy 3.35 · trisedmice 5.46  
+Ganador: Lufy 14% · empate 11% · trisedmice 75%  
+Total: más de 8.5 goles 52% · menos 48%  
+Hándicap trisedmice: −1.5 58% · −2.5 44%  
+🔎 **Claves**  
+• Forma: Lufy ➖❌✅✅❌ | trisedmice ✅❌✅✅➖  
+• Partidos: Lufy 1375 | trisedmice 550  
+• Liga: Champions League B 2x6  
+• Unibet: 1 3.55 · X 6.50 · 2 1.40 (sin margen 24%/13%/62%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.40 (+5%) · Paf España 1.40 (+5%)  
+
+## kirman vs KravaRK — 25/12 · 22:34
+
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Empate** @ **5.60** (Unibet) · prob 19% vs casas 16% · ventaja +5%
+
+- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 117.015 partidos)  
+Goles esperados: kirman 3.05 · KravaRK 2.60  
+Ganador: kirman 51% · empate 19% · KravaRK 31%  
+Total: más de 5.5 goles 50% · menos 50%  
+Hándicap kirman: −1.5 32% · −2.5 19%  
+🔎 **Claves**  
+• Forma: kirman ❌✅✅➖✅ | KravaRK ➖➖➖❌❌  
+• Partidos: kirman 1251 | KravaRK 873  
+• Liga: Portugal Primera  
+• Unibet: 1 1.68 · X 5.60 · 2 2.75 (sin margen 52%/16%/32%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.60 (+5%) · Paf España 5.60 (+5%)  
 
