@@ -1,25 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 25/12/2026 09:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 25/12/2026 09:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Jokadinho vs Paka — 25/12 · 09:16
+## flamez vs why — 25/12 · 09:20
 
-👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Paka** @ **2.28** (Unibet) · prob 48% vs casas 38% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana flamez** @ **1.70** (Unibet) · prob 63% vs casas 51% · ventaja +8%
 
-- ❌ Valor: ventaja +10% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 116.308 partidos)  
-Goles esperados: Jokadinho 3.15 · Paka 3.63  
-Ganador: Jokadinho 35% · empate 17% · Paka 48%  
-Total: más de 6.5 goles 52% · menos 48%  
-Hándicap Paka: −1.5 34% · −2.5 21%  
+📊 **Escenarios** (Poisson por jugador, 116.313 partidos)  
+Goles esperados: flamez 4.92 · why 3.69  
+Ganador: flamez 63% · empate 14% · why 23%  
+Total: más de 8.5 goles 49% · menos 51%  
+Hándicap flamez: −1.5 46% · −2.5 33%  
 🔎 **Claves**  
-• Forma: Jokadinho ✅❌✅❌➖ | Paka ➖❌❌✅❌  
-• Partidos: Jokadinho 1617 | Paka 1583  
-• Liga: Ligue 1  
-• Unibet: 1 2.00 · X 5.00 · 2 2.28 (sin margen 44%/18%/39%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.28 (+10%) · Paf España 2.28 (+10%)  
+• Forma: flamez ➖➖➖✅❌ | why ❌➖✅❌✅  
+• Partidos: flamez 1323 | why 1120  
+• Liga: Champions League A 2x6  
+• Unibet: 1 1.70 · X 4.70 · 2 2.90 (sin margen 51%/19%/30%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.70 (+8%) · Paf España 1.70 (+8%)  
 
 ## imagin vs flamez — 25/12 · 09:38
 
