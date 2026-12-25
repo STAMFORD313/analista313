@@ -775,9 +775,6 @@
   "cbb|2026-12-27|Saint Louis Billikens|Missouri Baptist Spartans",
   "cbb|2026-12-27|Sam Houston Bearkats|Our Lady of the Lake Saints",
   "cbb|2026-12-27|George Mason Patriots|McDaniel Green Terror",
-  "fc|2435999",
-  "fc|2435790",
-  "fc|2436822",
   "fc|2435353",
   "fc|2435793",
   "fc|2435436",
@@ -1777,7 +1774,10 @@
   "fc|2450181",
   "fc|2450187",
   "fc|2448066",
-  "fc|2447854"
+  "fc|2447854",
+  "fc|2447263",
+  "fc|2448071",
+  "fc|2449178"
  ],
  "signals": [
   {
@@ -5095,7 +5095,11 @@
    "version": "051fa0f",
    "bajas": "Philadelphia Eagles: 4 fuera, 21 duda (Riq Woolen, Kelee Ringo, Dallas Goedert); Houston Texans: 6 fuera, 19 duda (Dominique Robinson, Marlin Klein, Ed Ingram)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "13-17",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -5116,7 +5120,11 @@
    "version": "051fa0f",
    "bajas": "Philadelphia Eagles: 4 fuera, 21 duda (Riq Woolen, Kelee Ringo, Dallas Goedert); Houston Texans: 6 fuera, 19 duda (Dominique Robinson, Marlin Klein, Ed Ingram)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "13-17",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -5136,7 +5144,11 @@
    "version": "051fa0f",
    "bajas": "Philadelphia Eagles: 4 fuera, 21 duda (Riq Woolen, Kelee Ringo, Dallas Goedert); Houston Texans: 6 fuera, 19 duda (Dominique Robinson, Marlin Klein, Ed Ingram)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "13-17",
+   "close_p": 0.2867,
+   "logged": true
   },
   {
    "market": "A",
@@ -27821,7 +27833,11 @@
    "version": "efb7c10",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "5-6",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "D",
@@ -27862,20 +27878,6 @@
    "start": "2026-12-25T04:35:00+00:00",
    "league": "🎮⚽ FC 27 · Club World Cup",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 116.104 partidos)",
-    "Goles esperados: tizzy 4.05 · Nightxx 2.41",
-    "Ganador: tizzy 69% · empate 14% · Nightxx 17%",
-    "Total: más de 6.5 goles 47% · menos 53%",
-    "Hándicap tizzy: −1.5 52% · −2.5 36%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: tizzy ❌❌✅✅➖ | Nightxx ✅✅➖✅➖",
-    "• Partidos: tizzy 1124 | Nightxx 1573",
-    "• Liga: Club World Cup",
-    "• Unibet: 1 1.33 · X 7.50 · 2 3.75 (sin margen 65%/12%/23%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 7.50 (+7%) · Paf España 7.50 (+7%)"
-   ],
    "context": "EA FC Esoccer Battle tizzy vs Nightxx (Club World Cup): goles esperados 4.05-2.41, 1X2 69%/14%/17%. Sin cuotas de casa.",
    "captured": "2026-12-25T04:07",
    "version": "dcf9c1d",
@@ -27897,26 +27899,36 @@
    "start": "2026-12-25T04:20:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 116.104 partidos)",
-    "Goles esperados: Maxa 3.76 · w1nkos 3.11",
-    "Ganador: Maxa 52% · empate 17% · w1nkos 31%",
-    "Total: más de 6.5 goles 53% · menos 47%",
-    "Hándicap Maxa: −1.5 37% · −2.5 23%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Maxa ✅✅✅✅✅ | w1nkos ✅➖❌❌✅",
-    "• Partidos: Maxa 1648 | w1nkos 1938",
-    "• Liga: Champions League B",
-    "• Unibet: 1 2.05 · X 4.40 · 2 2.32 (sin margen 43%/20%/38%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.05 (+6%) · Paf España 2.05 (+6%)"
-   ],
    "context": "EA FC Esoccer Battle Maxa vs w1nkos (Champions League B): goles esperados 3.76-3.11, 1X2 52%/17%/31%. Sin cuotas de casa.",
    "captured": "2026-12-25T04:07",
    "version": "dcf9c1d",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "6-2",
+   "result": true,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "H",
+   "pick": "hotShot",
+   "odds": 2.43,
+   "book": "Unibet",
+   "implied": 0.355,
+   "edge": 0.05,
+   "sin_stake": true,
+   "p": 0.432,
+   "key": "fc|2447263",
+   "match": "hotShot vs RossFCDK",
+   "start": "2026-12-25T04:38:00+00:00",
+   "league": "🎮⚽ FC 27 · Serie A",
+   "sport": "🎮⚽",
+   "context": "EA FC Esoccer Battle hotShot vs RossFCDK (Serie A): goles esperados 2.20-2.09, 1X2 43%/22%/34%. Sin cuotas de casa.",
+   "captured": "2026-12-25T04:38",
+   "version": "c3ef1e3",
+   "bajas": "",
+   "considered": true
   }
  ],
  "bank": {
@@ -28660,42 +28672,6 @@
      "line": 4.5,
      "text": "Menos de 4.5 córners de Notts County"
     }
-   ]
-  },
-  "nfl|2026-12-25|Philadelphia Eagles|Houston Texans": {
-   "match": "Philadelphia Eagles vs Houston Texans",
-   "start": "2026-12-25T01:15Z",
-   "combos": [
-    {
-     "kind": "nfl",
-     "p": 0.1366,
-     "odds": 7.09,
-     "edge": -0.031,
-     "legs": [
-      {
-       "var": "win_home",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.252,
-       "odds": 3.81,
-       "text": "Gana Philadelphia Eagles"
-      },
-      {
-       "var": "total_t",
-       "sign": 1,
-       "line": 36.5,
-       "p": 0.514,
-       "odds": 1.862,
-       "text": "Más de 36.5 puntos"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana Philadelphia Eagles + Más de 36.5 puntos → prob. 14%, cuota justa 7.32",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 7.09 (producto de piernas) · prob. 14% · ventaja -3%"
    ]
   },
   "nba|2026-12-25|New York Knicks|San Antonio Spurs": {
@@ -36254,7 +36230,7 @@
   "E0|2026-12-27|Crystal Palace|Arsenal"
  ],
  "paper_sent": "2026-12-25T01:36:40.153284+00:00",
- "sgp_res_n": 2615,
+ "sgp_res_n": 2616,
  "nba_props_ok": [
   "nba|2026-11-11|Portland Trail Blazers|Oklahoma City Thunder",
   "nba|2026-11-11|Phoenix Suns|LA Clippers",
