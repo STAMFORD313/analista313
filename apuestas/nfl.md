@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 25/12/2026 20:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 25/12/2026 20:45 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Denver Broncos vs Buffalo Bills — 25/12 · 22:30
 

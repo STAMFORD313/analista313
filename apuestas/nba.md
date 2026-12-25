@@ -1,65 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 25/12/2026 20:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Boston Celtics vs Miami Heat — 25/12 · 20:30
-
-👀 candidata · 🏀 NBA · **Más de 226.5 puntos** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏀 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **227.0** puntos · línea 226.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Boston Celtics ✅✅✅✅✅ | Miami Heat ✅❌✅✅✅  
-• H2H: 62 desde 2016: 38-23  
-• Bajas: Boston Celtics: 0 fuera, 1 duda; Miami Heat: sin bajas  
-🧩 Combinada: Gana Miami Heat + Menos de 226.5 puntos → prob. 17%, cuota justa 5.93  
-🎯 No simulada (NBA): cuota DraftKings aprox. 5.56 (producto de piernas) · prob. 17% · ventaja -6%  
-
-## Boston Celtics vs Miami Heat — 25/12 · 20:30
-
-👀 candidata · 🏀 NBA · **Boston Celtics -6.5** @ **1.89** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏀 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Boston Celtics cubre -6.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Boston Celtics ✅✅✅✅✅ | Miami Heat ✅❌✅✅✅  
-• H2H: 62 desde 2016: 38-23  
-• Bajas: Boston Celtics: 0 fuera, 1 duda; Miami Heat: sin bajas  
-🧩 Combinada: Gana Miami Heat + Menos de 226.5 puntos → prob. 17%, cuota justa 5.93  
-🎯 No simulada (NBA): cuota DraftKings aprox. 5.56 (producto de piernas) · prob. 17% · ventaja -6%  
-
-## Boston Celtics vs Miami Heat — 25/12 · 20:30
-
-👀 candidata · 🏀 NBA · **Gana Boston Celtics** @ **1.43** (DraftKings) · prob 67% vs casas 67% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏀 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 14.037 partidos y bajas)  
-Gana Boston Celtics 70% · Gana Miami Heat 30%  
-Casas: Boston Celtics 67% · Miami Heat 33%  
-Hándicap BOS -6.5 · Total puntos 226.5  
-🔎 **Claves**  
-• Forma: Boston Celtics ✅✅✅✅✅ | Miami Heat ✅❌✅✅✅  
-• H2H: 62 desde 2016: 38-23  
-• Bajas: Boston Celtics: 0 fuera, 1 duda; Miami Heat: sin bajas  
-• Favorito de las casas: Boston Celtics @ 1.43  
-🏀 **Props esperados** (pts · reb · ast · triples; rango 80 %; mejor que la media de sus 10 últimos: log-loss puntos 0.6872→0.661; solo referencia)  
-Jayson Tatum (Celtics, 36 min): 26.3 (11-44) pts · 8.4 (4-14) reb · 6.7 (3-11) ast · 3.2 (1-6) 3p  
-Derrick White (Celtics, 32 min): 14.7 (6-25) pts · 3.7 (1-7) reb · 4.8 (2-8) ast · 2.3 (0-5) 3p  
-Payton Pritchard (Celtics, 30 min): 14.6 (6-25) pts · 3.1 (1-6) reb · 4.6 (2-8) ast · 2.3 (0-5) 3p  
-Paul George (Celtics, 30 min): 16.6 (7-28) pts · 4.7 (2-8) reb · 3.6 (1-6) ast · 2.7 (1-5) 3p  
-Bam Adebayo (Heat, 35 min): 21.1 (9-36) pts · 9.3 (4-15) reb · 3.6 (1-6) ast · 1.5 (0-3) 3p  
-Davion Mitchell (Heat, 34 min): 14.2 (5-25) pts · 3.0 (1-6) reb · 8.1 (4-13) ast · 1.8 (0-4) 3p  
-Giannis Antetokounmpo (Heat, 32 min): 26.3 (11-44) pts · 11.8 (6-18) reb · 5.5 (2-9) ast · 0.5 (0-2) 3p  
-Pelle Larsson (Heat, 29 min): 11.9 (4-21) pts · 3.5 (1-6) reb · 3.2 (1-6) ast · 1.1 (0-3) 3p  
-🧩 Combinada: Gana Miami Heat + Menos de 226.5 puntos → prob. 17%, cuota justa 5.93  
-🎯 No simulada (NBA): cuota DraftKings aprox. 5.56 (producto de piernas) · prob. 17% · ventaja -6%  
+Actualizado 25/12/2026 20:45 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Los Angeles Lakers vs Philadelphia 76ers — 25/12 · 23:00
 
