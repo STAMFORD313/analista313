@@ -1,65 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 25/12/2026 17:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## New York Knicks vs San Antonio Spurs — 25/12 · 18:00
-
-👀 candidata · 🏀 NBA · **Más de 214.5 puntos** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏀 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **220.8** puntos · línea 214.5  
-Más 51% · Menos 49%  
-🔎 **Claves**  
-• Forma: New York Knicks ❌✅✅❌❌ | San Antonio Spurs ✅✅❌✅✅  
-• H2H: 27 desde 2017: 14-12  
-• Bajas: New York Knicks: 4 fuera, 1 duda (Miles McBride, Landry Shamet, Mohamed Diawara); San Antonio Spurs: 3 fuera, 1 duda (Jayden Quaintance, De'Aaron Fox, Keldon Johnson)  
-🧩 Combinada: Gana New York Knicks + Más de 214.5 puntos → prob. 21%, cuota justa 4.67  
-🎯 No simulada (NBA): cuota DraftKings aprox. 4.36 (producto de piernas) · prob. 21% · ventaja -7%  
-
-## New York Knicks vs San Antonio Spurs — 25/12 · 18:00
-
-👀 candidata · 🏀 NBA · **New York Knicks +3.5** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏀 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: New York Knicks cubre +3.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: New York Knicks ❌✅✅❌❌ | San Antonio Spurs ✅✅❌✅✅  
-• H2H: 27 desde 2017: 14-12  
-• Bajas: New York Knicks: 4 fuera, 1 duda (Miles McBride, Landry Shamet, Mohamed Diawara); San Antonio Spurs: 3 fuera, 1 duda (Jayden Quaintance, De'Aaron Fox, Keldon Johnson)  
-🧩 Combinada: Gana New York Knicks + Más de 214.5 puntos → prob. 21%, cuota justa 4.67  
-🎯 No simulada (NBA): cuota DraftKings aprox. 4.36 (producto de piernas) · prob. 21% · ventaja -7%  
-
-## New York Knicks vs San Antonio Spurs — 25/12 · 18:00
-
-👀 candidata · 🏀 NBA · **Gana New York Knicks** @ **2.33** (DraftKings) · prob 41% vs casas 41% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏀 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 14.037 partidos y bajas)  
-Gana New York Knicks 39% · Gana San Antonio Spurs 61%  
-Casas: New York Knicks 41% · San Antonio Spurs 59%  
-Hándicap SA -3.5 · Total puntos 214.5  
-🔎 **Claves**  
-• Forma: New York Knicks ❌✅✅❌❌ | San Antonio Spurs ✅✅❌✅✅  
-• H2H: 27 desde 2017: 14-12  
-• Bajas: New York Knicks: 4 fuera, 1 duda (Miles McBride, Landry Shamet, Mohamed Diawara); San Antonio Spurs: 3 fuera, 1 duda (Jayden Quaintance, De'Aaron Fox, Keldon Johnson)  
-• Favorito de las casas: San Antonio Spurs @ 1.63  
-🏀 **Props esperados** (pts · reb · ast · triples; rango 80 %; mejor que la media de sus 10 últimos: log-loss puntos 0.6872→0.661; solo referencia)  
-Jalen Brunson (Knicks, 37 min): 25.5 (11-43) pts · 3.3 (1-6) reb · 6.4 (3-11) ast · 2.3 (0-5) 3p  
-Mikal Bridges (Knicks, 35 min): 14.4 (6-25) pts · 4.2 (1-7) reb · 3.4 (1-6) ast · 2.0 (0-4) 3p  
-Karl-Anthony Towns (Knicks, 34 min): 20.5 (8-35) pts · 12.5 (6-19) reb · 4.3 (1-7) ast · 1.7 (0-4) 3p  
-OG Anunoby (Knicks, 33 min): 16.7 (7-29) pts · 5.7 (2-10) reb · 2.1 (0-4) ast · 2.2 (0-4) 3p  
-Victor Wembanyama (Spurs, 34 min): 31.0 (13-52) pts · 12.4 (6-19) reb · 3.2 (1-6) ast · 2.2 (0-4) 3p  
-Stephon Castle (Spurs, 33 min): 18.3 (7-31) pts · 5.5 (2-9) reb · 7.1 (3-12) ast · 2.2 (0-4) 3p  
-Devin Vassell (Spurs, 33 min): 12.7 (5-22) pts · 4.1 (1-7) reb · 2.9 (1-5) ast · 2.0 (0-4) 3p  
-Julian Champagnie (Spurs, 32 min): 11.9 (4-21) pts · 5.6 (2-9) reb · 1.9 (0-4) ast · 2.7 (1-5) 3p  
-🧩 Combinada: Gana New York Knicks + Más de 214.5 puntos → prob. 21%, cuota justa 4.67  
-🎯 No simulada (NBA): cuota DraftKings aprox. 4.36 (producto de piernas) · prob. 21% · ventaja -7%  
+Actualizado 25/12/2026 18:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Boston Celtics vs Miami Heat — 25/12 · 20:30
 
