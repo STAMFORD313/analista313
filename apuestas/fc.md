@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 25/12/2026 08:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 25/12/2026 09:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## DaVa vs Jekunam — 25/12 · 08:48
+## Jokadinho vs Paka — 25/12 · 09:16
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana DaVa** @ **1.95** (Unibet) · prob 59% vs casas 44% · ventaja +15%
+👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Paka** @ **2.28** (Unibet) · prob 48% vs casas 38% · ventaja +10%
 
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 116.284 partidos)  
-Goles esperados: DaVa 2.90 · Jekunam 2.02  
-Ganador: DaVa 59% · empate 19% · Jekunam 22%  
-Total: más de 4.5 goles 55% · menos 45%  
-Hándicap DaVa: −1.5 38% · −2.5 22%  
-🔎 **Claves**  
-• Forma: DaVa ✅✅✅✅❌ | Jekunam ✅❌❌➖✅  
-• Partidos: DaVa 1996 | Jekunam 1855  
-• Liga: Europa League  
-• Unibet: 1 1.95 · X 2.90 · 2 3.40 (sin margen 45%/30%/26%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.95 (+15%) · Paf España 1.95 (+15%)  
-
-## Bomb1to vs Uncle — 25/12 · 08:55
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Uncle** @ **2.95** (Unibet) · prob 39% vs casas 29% · ventaja +15%
-
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +10% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 116.284 partidos)  
-Goles esperados: Bomb1to 3.02 · Uncle 2.99  
-Ganador: Bomb1to 42% · empate 19% · Uncle 39%  
-Total: más de 6.5 goles 39% · menos 61%  
-Hándicap Bomb1to: −1.5 27% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 116.308 partidos)  
+Goles esperados: Jokadinho 3.15 · Paka 3.63  
+Ganador: Jokadinho 35% · empate 17% · Paka 48%  
+Total: más de 6.5 goles 52% · menos 48%  
+Hándicap Paka: −1.5 34% · −2.5 21%  
 🔎 **Claves**  
-• Forma: Bomb1to ❌✅➖❌✅ | Uncle ✅➖✅➖❌  
-• Partidos: Bomb1to 2029 | Uncle 1257  
-• Liga: Serie A  
-• Unibet: 1 2.30 · X 2.60 · 2 2.95 (sin margen 38%/33%/29%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.95 (+15%) · Paf España 2.95 (+15%)  
-
-## Maslja vs Duka — 25/12 · 09:04
-
-👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Maslja** @ **2.40** (Unibet) · prob 47% vs casas 36% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 116.284 partidos)  
-Goles esperados: Maslja 2.80 · Duka 2.37  
-Ganador: Maslja 47% · empate 20% · Duka 33%  
-Total: más de 5.5 goles 41% · menos 59%  
-Hándicap Maslja: −1.5 31% · −2.5 18%  
-🔎 **Claves**  
-• Forma: Maslja ➖✅❌➖❌ | Duka ➖❌➖✅✅  
-• Partidos: Maslja 1508 | Duka 1624  
+• Forma: Jokadinho ✅❌✅❌➖ | Paka ➖❌❌✅❌  
+• Partidos: Jokadinho 1617 | Paka 1583  
 • Liga: Ligue 1  
-• Unibet: 1 2.40 · X 3.85 · 2 2.12 (sin margen 36%/23%/41%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.40 (+12%) · Paf España 2.40 (+12%)  
+• Unibet: 1 2.00 · X 5.00 · 2 2.28 (sin margen 44%/18%/39%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.28 (+10%) · Paf España 2.28 (+10%)  
+
+## imagin vs flamez — 25/12 · 09:38
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana imagin** @ **3.20** (Unibet) · prob 34% vs casas 27% · ventaja +9%
+
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 116.308 partidos)  
+Goles esperados: imagin 4.64 · flamez 5.00  
+Ganador: imagin 34% · empate 14% · flamez 52%  
+Total: más de 9.5 goles 49% · menos 51%  
+Hándicap flamez: −1.5 35% · −2.5 24%  
+🔎 **Claves**  
+• Forma: imagin ✅❌➖✅✅ | flamez ➖➖➖✅❌  
+• Partidos: imagin 807 | flamez 1323  
+• Liga: Champions League A 2x6  
+• Unibet: 1 3.20 · X 6.40 · 2 1.46 (sin margen 27%/14%/59%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.20 (+9%) · Paf España 3.20 (+9%)  
+
+## Loka vs berg — 25/12 · 09:48
+
+👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **7.00** (Unibet) · prob 16% vs casas 12% · ventaja +8%
+
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 116.308 partidos)  
+Goles esperados: Loka 3.82 · berg 2.48  
+Ganador: Loka 65% · empate 15% · berg 20%  
+Total: más de 6.5 goles 44% · menos 56%  
+Hándicap Loka: −1.5 47% · −2.5 31%  
+🔎 **Claves**  
+• Forma: Loka ✅✅❌✅❌ | berg ❌❌✅❌✅  
+• Partidos: Loka 2200 | berg 1746  
+• Liga: MLS  
+• Unibet: 1 1.40 · X 7.00 · 2 3.35 (sin margen 62%/12%/26%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.00 (+8%) · Paf España 7.00 (+8%)  
 
