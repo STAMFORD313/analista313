@@ -2616,4 +2616,5 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-22,Sp Lisbon vs Estoril,larga,5,0.288,0,4,0.7735,,,0,,Menos de 4.5 tiros a puerta de Estoril + Menos de 4.5 córners de Estoril + Más de 2.5 goles + Menos de 26.5 faltas + Menos de 2.5 tarjetas de Sp Lisbon,10111
 2026-12-25,Philadelphia Eagles vs Houston Texans,nfl,2,0.1366,0,0,0.383,7.09,-0.031,0,,Gana Philadelphia Eagles + Más de 36.5 puntos,0
 2026-12-25,New York Knicks vs San Antonio Spurs,nba,2,0.214,0,0,0.461,4.36,-0.068,0,,Gana New York Knicks + Más de 214.5 puntos,0
-2026-12-25,Chicago Bears vs Green Bay Packers,nfl,2,0.1939,0,1,0.438,4.88,-0.055,0,,Gana Green Bay Packers + Menos de 48.5 puntos,01
+2026-12-25,Chicago Bears vs Green Bay Packers,nfl,2,0.1939,0,1,0.438,4.88,-0.055,0,,Gana Green Bay Packers + Menos de 48.5 puntos,1
+2026-12-25,Boston Celtics vs Miami Heat,nba,2,0.1686,0,1,0.415,5.56,-0.063,0,,Gana Miami Heat + Menos de 226.5 puntos,01

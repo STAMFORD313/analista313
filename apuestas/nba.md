@@ -1,65 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 25/12/2026 22:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Los Angeles Lakers vs Philadelphia 76ers — 25/12 · 23:00
-
-👀 candidata · 🏀 NBA · **Más de 226.5 puntos** @ **1.88** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏀 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **225.7** puntos · línea 226.5  
-Más 51% · Menos 49%  
-🔎 **Claves**  
-• Forma: Los Angeles Lakers ✅✅✅✅✅ | Philadelphia 76ers ❌❌❌✅❌  
-• H2H: 20 desde 2016: 7-13  
-• Bajas: Los Angeles Lakers: 0 fuera, 1 duda; Philadelphia 76ers: 3 fuera, 1 duda (LeBron James, Joel Embiid, Ariel Hukporti)  
-🧩 Combinada: Gana Philadelphia 76ers + Menos de 226.5 puntos → prob. 14%, cuota justa 7.20  
-🎯 No simulada (NBA): cuota DraftKings aprox. 6.76 (producto de piernas) · prob. 14% · ventaja -6%  
-
-## Los Angeles Lakers vs Philadelphia 76ers — 25/12 · 23:00
-
-👀 candidata · 🏀 NBA · **Los Angeles Lakers -7.5** @ **1.89** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏀 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Los Angeles Lakers cubre -7.5 con prob. 51% (casas 51%)  
-🔎 **Claves**  
-• Forma: Los Angeles Lakers ✅✅✅✅✅ | Philadelphia 76ers ❌❌❌✅❌  
-• H2H: 20 desde 2016: 7-13  
-• Bajas: Los Angeles Lakers: 0 fuera, 1 duda; Philadelphia 76ers: 3 fuera, 1 duda (LeBron James, Joel Embiid, Ariel Hukporti)  
-🧩 Combinada: Gana Philadelphia 76ers + Menos de 226.5 puntos → prob. 14%, cuota justa 7.20  
-🎯 No simulada (NBA): cuota DraftKings aprox. 6.76 (producto de piernas) · prob. 14% · ventaja -6%  
-
-## Los Angeles Lakers vs Philadelphia 76ers — 25/12 · 23:00
-
-👀 candidata · 🏀 NBA · **Gana Los Angeles Lakers** @ **1.33** (DraftKings) · prob 72% vs casas 72% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏀 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 14.037 partidos y bajas)  
-Gana Los Angeles Lakers 76% · Gana Philadelphia 76ers 24%  
-Casas: Los Angeles Lakers 72% · Philadelphia 76ers 28%  
-Hándicap LAL -7.5 · Total puntos 226.5  
-🔎 **Claves**  
-• Forma: Los Angeles Lakers ✅✅✅✅✅ | Philadelphia 76ers ❌❌❌✅❌  
-• H2H: 20 desde 2016: 7-13  
-• Bajas: Los Angeles Lakers: 0 fuera, 1 duda; Philadelphia 76ers: 3 fuera, 1 duda (LeBron James, Joel Embiid, Ariel Hukporti)  
-• Favorito de las casas: Los Angeles Lakers @ 1.33  
-🏀 **Props esperados** (pts · reb · ast · triples; rango 80 %; mejor que la media de sus 10 últimos: log-loss puntos 0.6872→0.661; solo referencia)  
-Austin Reaves (Lakers, 37 min): 25.0 (10-42) pts · 4.7 (2-8) reb · 5.5 (2-9) ast · 2.6 (0-5) 3p  
-Luka Doncic (Lakers, 36 min): 34.4 (15-58) pts · 6.7 (3-11) reb · 7.6 (3-12) ast · 4.5 (1-8) 3p  
-Walker Kessler (Lakers, 33 min): 12.6 (5-22) pts · 11.5 (6-18) reb · 2.4 (0-5) ast · 0.3 (0-1) 3p  
-Jake LaRavia (Lakers, 30 min): 8.9 (3-16) pts · 4.9 (2-8) reb · 2.4 (0-5) ast · 1.2 (0-3) 3p  
-VJ Edgecombe (76ers, 36 min): 14.5 (6-25) pts · 5.7 (2-10) reb · 4.7 (2-8) ast · 1.7 (0-4) 3p  
-Tyrese Maxey (76ers, 34 min): 22.7 (9-38) pts · 3.5 (1-6) reb · 5.0 (2-8) ast · 2.0 (0-4) 3p  
-Jaylen Brown (76ers, 29 min): 19.8 (8-34) pts · 5.2 (2-9) reb · 3.3 (1-6) ast · 1.6 (0-3) 3p  
-Dean Wade (76ers, 25 min): 5.5 (2-10) pts · 4.5 (2-8) reb · 1.7 (0-4) ast · 1.1 (0-3) 3p  
-🧩 Combinada: Gana Philadelphia 76ers + Menos de 226.5 puntos → prob. 14%, cuota justa 7.20  
-🎯 No simulada (NBA): cuota DraftKings aprox. 6.76 (producto de piernas) · prob. 14% · ventaja -6%  
+Actualizado 25/12/2026 23:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Minnesota Timberwolves vs Oklahoma City Thunder — 26/12 · 02:00
 
