@@ -9,13 +9,13 @@
   "se": 0.00043
  },
  "nfl": {
-  "rho": 0.0347,
-  "sd_margin": 14.02,
+  "rho": 0.0275,
+  "sd_margin": 14.09,
   "sd_total": 13.1,
-  "n_test": 316,
-  "ll_indep": 1.35339,
-  "ll_copula": 1.35439,
-  "se": 0.00122
+  "n_test": 315,
+  "ll_indep": 1.34921,
+  "ll_copula": 1.3498,
+  "se": 0.00096
  },
  "nhl": {
   "rho": 0.0595,

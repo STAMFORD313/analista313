@@ -252,19 +252,19 @@
   },
   "hándicap": {
    "n": 620,
-   "ll_modelo": 0.7763,
+   "ll_modelo": 0.7769,
    "ll_mercado": 0.692,
    "w_opt": 0.0,
    "ll_2a_mitad_w_opt": 0.6905,
    "ll_2a_mitad_mercado": 0.6905,
    "modelo_menos_mercado_2a": [
-    0.0506,
+    0.0511,
     0.0184
    ],
    "roi_bot_w05": [
-    -0.0965,
-    0.0525,
-    321
+    -0.1112,
+    0.0526,
+    320
    ],
    "roi_2a_mitad_w_opt": [
     0.0,
@@ -274,7 +274,7 @@
   },
   "totales": {
    "n": 620,
-   "ll_modelo": 0.7254,
+   "ll_modelo": 0.7255,
    "ll_mercado": 0.6947,
    "w_opt": 0.0,
    "ll_2a_mitad_w_opt": 0.6953,
@@ -320,17 +320,17 @@
   },
   "hándicap": {
    "n": 948,
-   "ll_modelo": 0.7493,
+   "ll_modelo": 0.7491,
    "ll_mercado": 0.6933,
    "w_opt": 0.1,
    "ll_2a_mitad_w_opt": 0.6955,
    "ll_2a_mitad_mercado": 0.6924,
    "modelo_menos_mercado_2a": [
-    0.0715,
-    0.0142
+    0.0713,
+    0.0141
    ],
    "roi_bot_w05": [
-    -0.0716,
+    -0.0753,
     0.0427,
     500
    ],
