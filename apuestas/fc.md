@@ -1,63 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 25/12/2026 14:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## KraftVK vs Bomb1to — 25/12 · 14:13
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Bomb1to** @ **2.60** (Unibet) · prob 44% vs casas 33% · ventaja +14%
-
-- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 116.545 partidos)  
-Goles esperados: KraftVK 3.46 · Bomb1to 3.54  
-Ganador: KraftVK 39% · empate 17% · Bomb1to 44%  
-Total: más de 7.5 goles 40% · menos 60%  
-Hándicap Bomb1to: −1.5 29% · −2.5 18%  
-🔎 **Claves**  
-• Forma: KraftVK ❌✅❌❌➖ | Bomb1to ✅❌➖✅✅  
-• Partidos: KraftVK 1507 | Bomb1to 2047  
-• Liga: Champions League B  
-• Unibet: 1 2.23 · X 3.10 · 2 2.60 (sin margen 39%/28%/33%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.60 (+13%) · Paf España 2.60 (+13%)  
-
-## Rodja vs Paka — 25/12 · 14:22
-
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Paka** @ **2.75** (Unibet) · prob 41% vs casas 32% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 116.574 partidos)  
-Goles esperados: Rodja 2.84 · Paka 2.86  
-Ganador: Rodja 40% · empate 19% · Paka 41%  
-Total: más de 5.5 goles 51% · menos 49%  
-Hándicap Paka: −1.5 26% · −2.5 14%  
-🔎 **Claves**  
-• Forma: Rodja ✅➖✅➖❌ | Paka ✅❌➖❌➖  
-• Partidos: Rodja 1480 | Paka 1601  
-• Liga: FA Cup  
-• Unibet: 1 2.08 · X 3.25 · 2 2.75 (sin margen 42%/27%/32%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.75 (+12%) · Paf España 2.75 (+12%)  
-
-## Uncle vs Bomb1to — 25/12 · 14:25
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Bomb1to** @ **2.70** (Unibet) · prob 44% vs casas 32% · ventaja +20%
-
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 116.574 partidos)  
-Goles esperados: Uncle 2.87 · Bomb1to 3.03  
-Ganador: Uncle 37% · empate 19% · Bomb1to 45%  
-Total: más de 5.5 goles 54% · menos 46%  
-Hándicap Bomb1to: −1.5 28% · −2.5 16%  
-🔎 **Claves**  
-• Forma: Uncle ✅✅❌✅✅ | Bomb1to ➖✅✅➖✅  
-• Partidos: Uncle 1276 | Bomb1to 2049  
-• Liga: Champions League B  
-• Unibet: 1 2.80 · X 2.35 · 2 2.70 (sin margen 31%/37%/32%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.70 (+20%) · Paf España 2.70 (+20%)  
+Actualizado 25/12/2026 14:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Rodja vs Duka — 25/12 · 14:46
 
@@ -77,4 +20,61 @@ Hándicap Rodja: −1.5 29% · −2.5 15%
 • Liga: FA Cup  
 • Unibet: 1 2.60 · X 2.88 · 2 2.38 (sin margen 33%/30%/36%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.60 (+23%) · Paf España 2.60 (+23%)  
+
+## SDI vs Shinobu — 25/12 · 14:52
+
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana Shinobu** @ **2.63** (Unibet) · prob 52% vs casas 33% · ventaja +37%
+
+- ❌ Valor: ventaja +37% (mín. 17% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 116.599 partidos)  
+Goles esperados: SDI 3.18 · Shinobu 3.73  
+Ganador: SDI 31% · empate 17% · Shinobu 52%  
+Total: más de 6.5 goles 54% · menos 46%  
+Hándicap Shinobu: −1.5 35% · −2.5 22%  
+🔎 **Claves**  
+• Forma: SDI ✅❌➖❌❌ | Shinobu ❌✅➖✅✅  
+• Partidos: SDI 1231 | Shinobu 2479  
+• Liga: Eredivisie  
+• Unibet: 1 1.81 · X 4.75 · 2 2.63 (sin margen 48%/18%/33%) · ventaja +37%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.63 (+37%) · Paf España 2.63 (+37%)  
+
+## KraftVK vs Uncle — 25/12 · 15:01
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Uncle** @ **3.20** (Unibet) · prob 40% vs casas 27% · ventaja +29%
+
+- ✅ Valor: ventaja +29% (mín. 16% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 116.599 partidos)  
+Goles esperados: KraftVK 2.83 · Uncle 2.84  
+Ganador: KraftVK 40% · empate 19% · Uncle 40%  
+Total: más de 5.5 goles 50% · menos 50%  
+Hándicap Uncle: −1.5 26% · −2.5 14%  
+🔎 **Claves**  
+• Forma: KraftVK ➖✅❌➖❌ | Uncle ❌✅✅✅✅  
+• Partidos: KraftVK 1511 | Uncle 1278  
+• Liga: Champions League B  
+• Unibet: 1 1.93 · X 3.15 · 2 3.20 (sin margen 45%/28%/27%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.20 (+29%) · Paf España 3.20 (+29%)  
+
+## ivke vs Lufy — 25/12 · 15:24
+
+👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Lufy** @ **4.20** (Unibet) · prob 27% vs casas 21% · ventaja +14%
+
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 116.599 partidos)  
+Goles esperados: ivke 4.87 · Lufy 4.05  
+Ganador: ivke 59% · empate 14% · Lufy 27%  
+Total: más de 8.5 goles 53% · menos 47%  
+Hándicap ivke: −1.5 41% · −2.5 28%  
+🔎 **Claves**  
+• Forma: ivke ❌❌✅✅❌ | Lufy ❌❌✅➖✅  
+• Partidos: ivke 260 | Lufy 1357  
+• Liga: International A 2x6  
+• Unibet: 1 1.33 · X 6.10 · 2 4.20 (sin margen 65%/14%/21%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.20 (+14%) · Paf España 4.20 (+14%)  
 
