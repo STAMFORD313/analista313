@@ -1,6 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 25/12/2026 15:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 25/12/2026 15:43 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## New York Knicks vs San Antonio Spurs — 25/12 · 18:00
 
