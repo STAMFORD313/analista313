@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 25/12/2026 12:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 25/12/2026 12:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Uncle vs Bomb1to — 25/12 · 12:15
+## flamez vs why — 25/12 · 12:50
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Uncle** @ **2.95** (Unibet) · prob 38% vs casas 29% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana flamez** @ **1.68** (Unibet) · prob 65% vs casas 52% · ventaja +8%
 
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 116.494 partidos)  
+Goles esperados: flamez 4.81 · why 3.49  
+Ganador: flamez 65% · empate 14% · why 22%  
+Total: más de 8.5 goles 45% · menos 55%  
+Hándicap flamez: −1.5 47% · −2.5 33%  
+🔎 **Claves**  
+• Forma: flamez ✅✅❌✅✅ | why ❌❌✅➖❌  
+• Partidos: flamez 1331 | why 1128  
+• Liga: Champions League A 2x6  
+• Unibet: 1 1.68 · X 4.90 · 2 2.95 (sin margen 52%/18%/30%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.68 (+8%) · Paf España 1.68 (+8%)  
+
+## why vs believer — 25/12 · 13:08
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana why** @ **1.94** (Unibet) · prob 58% vs casas 45% · ventaja +13%
+
+- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 116.494 partidos)  
+Goles esperados: why 4.76 · believer 4.01  
+Ganador: why 58% · empate 14% · believer 27%  
+Total: más de 8.5 goles 51% · menos 49%  
+Hándicap why: −1.5 40% · −2.5 27%  
+🔎 **Claves**  
+• Forma: why ❌❌✅➖❌ | believer ❌❌❌❌❌  
+• Partidos: why 1128 | believer 1711  
+• Liga: Champions League A 2x6  
+• Unibet: 1 1.94 · X 4.50 · 2 2.45 (sin margen 45%/19%/36%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.94 (+13%) · Paf España 1.94 (+13%)  
+
+## Maslja vs Paka — 25/12 · 13:10
+
+👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Maslja** @ **2.90** (Unibet) · prob 38% vs casas 30% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 116.465 partidos)  
-Goles esperados: Uncle 2.90 · Bomb1to 2.98  
-Ganador: Uncle 38% · empate 19% · Bomb1to 43%  
-Total: más de 5.5 goles 54% · menos 46%  
-Hándicap Bomb1to: −1.5 27% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 116.494 partidos)  
+Goles esperados: Maslja 3.08 · Paka 3.19  
+Ganador: Maslja 38% · empate 18% · Paka 44%  
+Total: más de 6.5 goles 44% · menos 56%  
+Hándicap Paka: −1.5 28% · −2.5 16%  
 🔎 **Claves**  
-• Forma: Uncle ➖➖✅➖❌ | Bomb1to ❌➖➖✅✅  
-• Partidos: Uncle 1269 | Bomb1to 2041  
-• Liga: World Cup B  
-• Unibet: 1 2.95 · X 2.60 · 2 2.33 (sin margen 29%/33%/37%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.95 (+12%) · Paf España 2.95 (+12%)  
-
-## Duka vs Maslja — 25/12 · 12:24
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Maslja** @ **2.75** (Unibet) · prob 45% vs casas 32% · ventaja +24%
-
-- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 116.465 partidos)  
-Goles esperados: Duka 2.36 · Maslja 2.71  
-Ganador: Duka 35% · empate 20% · Maslja 45%  
-Total: más de 5.5 goles 40% · menos 60%  
-Hándicap Maslja: −1.5 30% · −2.5 16%  
-🔎 **Claves**  
-• Forma: Duka ➖❌➖➖✅ | Maslja ❌✅✅❌✅  
-• Partidos: Duka 1637 | Maslja 1521  
-• Liga: World Cup A  
-• Unibet: 1 1.94 · X 3.70 · 2 2.75 (sin margen 45%/24%/32%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.75 (+24%) · Paf España 2.75 (+24%)  
+• Forma: Maslja ✅❌✅✅➖ | Paka ➖✅➖❌✅  
+• Partidos: Maslja 1523 | Paka 1595  
+• Liga: FA Cup  
+• Unibet: 1 2.90 · X 3.50 · 2 1.92 (sin margen 30%/25%/45%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.90 (+10%) · Paf España 2.90 (+10%)  
 
