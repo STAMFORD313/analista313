@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 26/12/2026 16:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 26/12/2026 16:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Avellino vs Juve Stabia — 26/12 · 17:15
 
