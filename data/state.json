@@ -768,9 +768,6 @@
   "cbb|2026-12-29|Idaho State Bengals|Northwest Indian RedHawks",
   "cbb|2026-12-29|UC Davis Aggies|Pacific Union Pioneers",
   "cbb|2026-12-29|Washington Huskies|Cornell Big Red",
-  "fc|2437290",
-  "fc|2438266",
-  "fc|2438104",
   "fc|2437917",
   "fc|2438063",
   "fc|2437300",
@@ -1770,7 +1767,10 @@
   "fc|2449150",
   "fc|2449990",
   "fc|2448970",
-  "fc|2449155"
+  "fc|2449155",
+  "fc|2451890",
+  "fc|2449991",
+  "fc|2450118"
  ],
  "signals": [
   {
@@ -29176,26 +29176,56 @@
    "start": "2026-12-26T03:02:00+00:00",
    "league": "🎮⚽ FC 27 · LaLiga 2x6",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 117.254 partidos)",
-    "Goles esperados: Kosta 3.92 · nicky 5.63",
-    "Ganador: Kosta 20% · empate 12% · nicky 68%",
-    "Total: más de 9.5 goles 48% · menos 52%",
-    "Hándicap nicky: −1.5 52% · −2.5 39%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Kosta ❌❌❌❌❌ | nicky ✅➖✅✅✅",
-    "• Partidos: Kosta 568 | nicky 647",
-    "• Liga: LaLiga 2x6",
-    "• Unibet: 1 5.50 · X 7.00 · 2 1.21 (sin margen 16%/12%/72%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 5.50 (+8%) · Paf España 5.50 (+8%)"
-   ],
    "context": "EA FC Esoccer Battle Kosta vs nicky (LaLiga 2x6): goles esperados 3.92-5.63, 1X2 20%/12%/68%. Sin cuotas de casa.",
    "captured": "2026-12-26T02:48",
    "version": "d2aeb28",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "4-6",
+   "result": false,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "H",
+   "pick": "Pavlinho19",
+   "odds": 2.1,
+   "book": "Unibet",
+   "implied": 0.413,
+   "edge": 0.149,
+   "sin_stake": true,
+   "p": 0.547,
+   "key": "fc|2451890",
+   "match": "Pavlinho19 vs Totti",
+   "start": "2026-12-26T03:20:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "context": "EA FC Esoccer Battle Pavlinho19 vs Totti (Champions League B): goles esperados 3.10-2.41, 1X2 55%/19%/27%. Sin cuotas de casa.",
+   "captured": "2026-12-26T03:20",
+   "version": "253f8e2",
+   "bajas": "",
+   "considered": true
+  },
+  {
+   "market": "A",
+   "pick": "zaha",
+   "odds": 1.12,
+   "book": "Unibet",
+   "implied": 0.781,
+   "edge": 0.058,
+   "sin_stake": true,
+   "p": 0.945,
+   "key": "fc|2449991",
+   "match": "Kosta vs zaha",
+   "start": "2026-12-26T03:20:00+00:00",
+   "league": "🎮⚽ FC 27 · LaLiga 2x6",
+   "sport": "🎮⚽",
+   "context": "EA FC Esoccer Battle Kosta vs zaha (LaLiga 2x6): goles esperados 3.30-8.37, 1X2 2%/3%/94%. Sin cuotas de casa.",
+   "captured": "2026-12-26T03:20",
+   "version": "253f8e2",
+   "bajas": "",
+   "considered": true
   }
  ],
  "bank": {
@@ -37399,8 +37429,6 @@
  "paper_sent": "2026-12-26T01:48:14.752175+00:00",
  "sgp_res_n": 2621,
  "nba_props_ok": [
-  "nba|2026-11-12|Chicago Bulls|San Antonio Spurs",
-  "nba|2026-11-12|Memphis Grizzlies|Denver Nuggets",
   "nba|2026-11-12|Houston Rockets|Golden State Warriors",
   "nba|2026-11-12|New York Knicks|Cleveland Cavaliers",
   "nba|2026-11-12|Toronto Raptors|Boston Celtics",
@@ -37698,7 +37726,9 @@
   "nba|2026-12-26|Atlanta Hawks|Charlotte Hornets",
   "nba|2026-12-26|Utah Jazz|Indiana Pacers",
   "nba|2026-12-26|Brooklyn Nets|New Orleans Pelicans",
-  "nba|2026-12-27|Orlando Magic|Toronto Raptors"
+  "nba|2026-12-27|Orlando Magic|Toronto Raptors",
+  "nba|2026-12-27|Dallas Mavericks|Phoenix Suns",
+  "nba|2026-12-27|LA Clippers|Memphis Grizzlies"
  ],
  "radar_date": "2026-12-25",
  "sgp_res_sent": "2026-12-21T23:27:00.996659+00:00"
