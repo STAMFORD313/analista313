@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 26/12/2026 17:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 26/12/2026 17:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Oud-Heverlee Leuven vs Westerlo — 26/12 · 18:15
 
