@@ -1,6 +1,6 @@
 # 🏒 NHL · apuestas de valor
 
-Actualizado 27/12/2026 00:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 27/12/2026 00:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Boston Bruins vs New York Islanders — 27/12 · 01:00
 

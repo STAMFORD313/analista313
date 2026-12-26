@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 27/12/2026 00:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 27/12/2026 00:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Modena vs Palermo — 27/12 · 12:30
 

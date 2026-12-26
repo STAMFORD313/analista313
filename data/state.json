@@ -768,9 +768,6 @@
   "cbb|2026-12-29|Idaho State Bengals|Northwest Indian RedHawks",
   "cbb|2026-12-29|UC Davis Aggies|Pacific Union Pioneers",
   "cbb|2026-12-29|Washington Huskies|Cornell Big Red",
-  "fc|2438694",
-  "fc|2439379",
-  "fc|2438776",
   "fc|2438777",
   "fc|2439386",
   "fc|2438780",
@@ -1770,7 +1767,10 @@
   "fc|2450923",
   "fc|2451061",
   "fc|2450698",
-  "fc|2450925"
+  "fc|2450925",
+  "fc|2450706",
+  "fc|2452946",
+  "fc|2451611"
  ],
  "signals": [
   {
@@ -2997,7 +2997,11 @@
    "version": "2ace771",
    "bajas": "North Carolina Tar Heels: sin bajas; Illinois Fighting Illini: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "14-35",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -3018,7 +3022,11 @@
    "version": "2ace771",
    "bajas": "North Carolina Tar Heels: sin bajas; Illinois Fighting Illini: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "14-35",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -3038,7 +3046,11 @@
    "version": "2ace771",
    "bajas": "North Carolina Tar Heels: sin bajas; Illinois Fighting Illini: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "14-35",
+   "close_p": 0.7437,
+   "logged": true
   },
   {
    "market": "over",
@@ -5291,31 +5303,6 @@
    "bajas": "",
    "considered": true,
    "placed": false
-  },
-  {
-   "market": "D",
-   "pick": "Empate",
-   "odds": 5.5,
-   "book": "Unibet",
-   "implied": 0.157,
-   "edge": 0.171,
-   "sin_stake": true,
-   "p": 0.213,
-   "key": "fc|2445837",
-   "match": "tizzy vs goldfer",
-   "start": "2026-12-23T23:41:00+00:00",
-   "league": "🎮⚽ FC 27 · Serie A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle tizzy vs goldfer (Serie A): goles esperados 2.53-1.75, 1X2 53%/21%/26%. Sin cuotas de casa.",
-   "captured": "2026-12-23T23:22",
-   "version": "3c0bfaa",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "3-3",
-   "result": true,
-   "close_p": null,
-   "logged": true
   },
   {
    "market": "A",
@@ -25494,7 +25481,11 @@
    "version": "8ab8605",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "D",
@@ -25510,23 +25501,48 @@
    "start": "2026-12-26T23:29:00+00:00",
    "league": "🎮⚽ FC 27 · Serie A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 118.311 partidos)",
-    "Goles esperados: goldfer 2.82 · Nightxx 2.23",
-    "Ganador: goldfer 55% · empate 19% · Nightxx 26%",
-    "Total: más de 5.5 goles 39% · menos 61%",
-    "Hándicap goldfer: −1.5 33% · −2.5 19%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: goldfer ✅✅❌✅✅ | Nightxx ✅✅✅✅✅",
-    "• Partidos: goldfer 945 | Nightxx 1621",
-    "• Liga: Serie A",
-    "• Unibet: 1 1.60 · X 5.50 · 2 3.05 (sin margen 55%/16%/29%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 5.50 (+7%) · Paf España 5.50 (+7%)"
-   ],
    "context": "EA FC Esoccer Battle goldfer vs Nightxx (Serie A): goles esperados 2.82-2.23, 1X2 55%/19%/26%. Sin cuotas de casa.",
    "captured": "2026-12-26T23:28",
    "version": "3069242",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "score": "4-1",
+   "result": false,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "A",
+   "pick": "hrk",
+   "odds": 1.9,
+   "book": "Unibet",
+   "implied": 0.457,
+   "edge": 0.079,
+   "sin_stake": true,
+   "p": 0.568,
+   "key": "fc|2450706",
+   "match": "Skif vs hrk",
+   "start": "2026-12-27T00:20:00+00:00",
+   "league": "🎮⚽ FC 27 · World Cup A",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 118.334 partidos)",
+    "Goles esperados: Skif 2.66 · hrk 3.34",
+    "Ganador: Skif 26% · empate 18% · hrk 57%",
+    "Total: más de 5.5 goles 55% · menos 45%",
+    "Hándicap hrk: −1.5 36% · −2.5 22%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Skif ✅❌➖➖➖ | hrk ➖✅➖✅✅",
+    "• Partidos: Skif 1125 | hrk 1449",
+    "• Liga: World Cup A",
+    "• Unibet: 1 2.95 · X 3.50 · 2 1.90 (sin margen 29%/25%/46%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 1.90 (+8%) · Paf España 1.90 (+8%)"
+   ],
+   "context": "EA FC Esoccer Battle Skif vs hrk (World Cup A): goles esperados 2.66-3.34, 1X2 26%/18%/57%. Sin cuotas de casa.",
+   "captured": "2026-12-26T23:59",
+   "version": "95afb9a",
    "bajas": "",
    "considered": true,
    "placed": false
