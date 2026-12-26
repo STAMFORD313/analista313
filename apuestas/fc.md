@@ -1,63 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 26/12/2026 14:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 26/12/2026 14:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## SPACE vs v1nn — 26/12 · 14:37
+## A1ose vs dor1an — 26/12 · 15:01
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana v1nn** @ **1.67** (Unibet) · prob 64% vs casas 53% · ventaja +7%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana A1ose** @ **1.68** (Unibet) · prob 65% vs casas 52% · ventaja +8%
 
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 117.784 partidos)  
-Goles esperados: SPACE 2.75 · v1nn 4.04  
-Ganador: SPACE 21% · empate 15% · v1nn 64%  
-Total: más de 6.5 goles 52% · menos 48%  
-Hándicap v1nn: −1.5 46% · −2.5 31%  
+📊 **Escenarios** (Poisson por jugador, 117.810 partidos)  
+Goles esperados: A1ose 3.69 · dor1an 2.50  
+Ganador: A1ose 65% · empate 16% · dor1an 20%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap A1ose: −1.5 44% · −2.5 29%  
 🔎 **Claves**  
-• Forma: SPACE ➖✅❌❌➖ | v1nn ✅➖✅➖✅  
-• Partidos: SPACE 763 | v1nn 1527  
+• Forma: A1ose ➖➖➖➖❌ | dor1an ➖➖➖❌❌  
+• Partidos: A1ose 1874 | dor1an 1084  
 • Liga: Champions League B  
-• Unibet: 1 2.80 · X 5.50 · 2 1.67 (sin margen 31%/16%/53%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.67 (+7%) · Paf España 1.67 (+7%)  
-
-## Lufy vs ivke — 26/12 · 14:48
-
-👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Empate** @ **8.00** (Unibet) · prob 13% vs casas 11% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 117.784 partidos)  
-Goles esperados: Lufy 4.10 · ivke 5.18  
-Ganador: Lufy 24% · empate 13% · ivke 63%  
-Total: más de 9.5 goles 45% · menos 55%  
-Hándicap ivke: −1.5 44% · −2.5 32%  
-🔎 **Claves**  
-• Forma: Lufy ✅✅❌✅❌ | ivke ➖✅➖❌✅  
-• Partidos: Lufy 1377 | ivke 280  
-• Liga: International A 2x6  
-• Unibet: 1 3.55 · X 8.00 · 2 1.34 (sin margen 24%/11%/65%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 8.00 (+6%) · Paf España 8.00 (+6%)  
-
-## Jekunam vs Bomb1to — 26/12 · 14:52
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Bomb1to** @ **2.63** (Unibet) · prob 41% vs casas 33% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 117.784 partidos)  
-Goles esperados: Jekunam 2.99 · Bomb1to 2.98  
-Ganador: Jekunam 40% · empate 19% · Bomb1to 41%  
-Total: más de 5.5 goles 55% · menos 45%  
-Hándicap Jekunam: −1.5 27% · −2.5 15%  
-🔎 **Claves**  
-• Forma: Jekunam ➖➖❌✅❌ | Bomb1to ➖❌✅❌❌  
-• Partidos: Jekunam 1907 | Bomb1to 2080  
-• Liga: LaLiga  
-• Unibet: 1 2.17 · X 3.20 · 2 2.63 (sin margen 40%/27%/33%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.63 (+7%) · Paf España 2.63 (+7%)  
+• Unibet: 1 1.68 · X 4.75 · 2 3.00 (sin margen 52%/18%/29%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.68 (+9%) · Paf España 1.68 (+9%)  
 
 ## ivke vs trisedmice — 26/12 · 15:06
 
@@ -77,4 +39,23 @@ Hándicap trisedmice: −1.5 42% · −2.5 28%
 • Liga: International A 2x6  
 • Unibet: 1 2.45 · X 5.40 · 2 1.82 (sin margen 36%/16%/48%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 1.82 (+8%) · Paf España 1.82 (+8%)  
+
+## Bosko vs ivke — 26/12 · 15:42
+
+👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Bosko** @ **3.75** (Unibet) · prob 28% vs casas 23% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 117.810 partidos)  
+Goles esperados: Bosko 3.57 · ivke 4.29  
+Ganador: Bosko 28% · empate 15% · ivke 56%  
+Total: más de 7.5 goles 53% · menos 47%  
+Hándicap ivke: −1.5 39% · −2.5 26%  
+🔎 **Claves**  
+• Forma: Bosko ✅❌❌✅➖ | ivke ✅➖❌✅➖  
+• Partidos: Bosko 1066 | ivke 281  
+• Liga: International A 2x6  
+• Unibet: 1 3.75 · X 6.25 · 2 1.38 (sin margen 23%/14%/63%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.75 (+6%) · Paf España 3.75 (+6%)  
 
