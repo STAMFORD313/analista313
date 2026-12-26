@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 26/12/2026 17:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Northwestern Wildcats vs Virginia Cavaliers — 26/12 · 18:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 42.5 puntos** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **47.0** puntos · línea 42.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Northwestern Wildcats ✅✅✅✅❌ | Virginia Cavaliers ❌✅❌❌❌  
-• H2H: sin precedentes  
-• Bajas: Northwestern Wildcats: sin bajas; Virginia Cavaliers: 0 fuera, 1 duda  
-
-## Northwestern Wildcats vs Virginia Cavaliers — 26/12 · 18:00
-
-👀 candidata · 🏈 NCAA Football · **Northwestern Wildcats -1.5** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Northwestern Wildcats cubre -1.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Northwestern Wildcats ✅✅✅✅❌ | Virginia Cavaliers ❌✅❌❌❌  
-• H2H: sin precedentes  
-• Bajas: Northwestern Wildcats: sin bajas; Virginia Cavaliers: 0 fuera, 1 duda  
-
-## Northwestern Wildcats vs Virginia Cavaliers — 26/12 · 18:00
-
-👀 candidata · 🏈 NCAA Football · **Gana Northwestern Wildcats** @ **1.83** (DraftKings) · prob 52% vs casas 52% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Northwestern Wildcats 79% · Gana Virginia Cavaliers 21%  
-Casas: Northwestern Wildcats 52% · Virginia Cavaliers 48%  
-Hándicap NU -1.5 · Total puntos 42.5  
-🔎 **Claves**  
-• Forma: Northwestern Wildcats ✅✅✅✅❌ | Virginia Cavaliers ❌✅❌❌❌  
-• H2H: sin precedentes  
-• Bajas: Northwestern Wildcats: sin bajas; Virginia Cavaliers: 0 fuera, 1 duda  
-• Favorito de las casas: Northwestern Wildcats @ 1.83  
+Actualizado 26/12/2026 18:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Pittsburgh Panthers vs James Madison Dukes — 26/12 · 20:00
 

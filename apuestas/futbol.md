@@ -1,30 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 26/12/2026 17:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Oud-Heverlee Leuven vs Westerlo — 26/12 · 18:15
-
-👀 candidata · 🇧🇪 Pro League · **Gana Oud-Heverlee Leuven** @ **1.98** (Bwin) · prob 49% vs casas 49% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.39 - 1.29)  
-1 44% · X 29% · 2 27%  
-1X 73% · X2 56% · 12 71%  
-+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
-Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
-🔎 **Claves**  
-• Forma: Oud-Heverlee Leuven ✅❌➖✅❌ | Westerlo ❌❌❌❌✅  
-• H2H: 18 desde 2011: 5V-6E-7D · 2.8 goles/partido · +2.5 en 44%  
-• Bajas: Oud-Heverlee Leuven: sin bajas; Westerlo: sin bajas  
-• Favorito de las casas: Oud-Heverlee Leuven @ 1.98  
-📐 **Estadísticas esperadas**  
-Córners 6.2 - 4.7: total +10.5 52% · Oud-Heverlee Leuven +5.5 54% · Westerlo +4.5 48%  
-Tarjetas 1.9 - 2.1: total +3.5 55% · Oud-Heverlee Leuven +2.5 30% · Westerlo +2.5 34%  
-Faltas 12.1 - 11.9: total +22.5 59% · Oud-Heverlee Leuven +11.5 54% · Westerlo +11.5 52%  
-Tiros a puerta 5.2 - 4.4: total +9.5 48% · Oud-Heverlee Leuven +5.5 41% · Westerlo +4.5 44%  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Oud-Heverlee Leuven + Menos de 5.5 tiros a puerta de Oud-Heverlee Leuven + Más de 22.5 faltas → prob. 23%, cuota justa 4.39  
+Actualizado 26/12/2026 18:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Hull vs Liverpool — 26/12 · 18:30
 
