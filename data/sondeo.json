@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-25 14:25",
+ "fecha": "2026-12-26 02:47",
  "bo3": {
   "1": {
    "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
@@ -50,8 +50,8 @@
  "kambi_esports": {
   "Esports / League of Legends / LEC": 8,
   "Esports / Dota 2 / EPL Masters": 3,
-  "Esports / CS2 / CyberClash": 2,
-  "Esports / CS2 / VOID Autumn Cup": 1,
-  "Esports / Dota 2 / ESL Challenger China": 1
+  "Esports / CS2 / VOID Autumn Cup": 2,
+  "Esports / Dota 2 / ESL Challenger China": 1,
+  "Esports / CS2 / CyberClash": 1
  }
 }
