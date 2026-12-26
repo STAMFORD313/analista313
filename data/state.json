@@ -768,9 +768,6 @@
   "cbb|2026-12-29|Idaho State Bengals|Northwest Indian RedHawks",
   "cbb|2026-12-29|UC Davis Aggies|Pacific Union Pioneers",
   "cbb|2026-12-29|Washington Huskies|Cornell Big Red",
-  "fc|2437042",
-  "fc|2437908",
-  "fc|2437049",
   "fc|2437126",
   "fc|2437133",
   "fc|2437914",
@@ -1770,7 +1767,10 @@
   "fc|2449143",
   "fc|2448960",
   "fc|2448963",
-  "fc|2449145"
+  "fc|2449145",
+  "fc|2450110",
+  "fc|2448967",
+  "fc|2449150"
  ],
  "signals": [
   {
@@ -28954,25 +28954,16 @@
    "start": "2026-12-26T02:03:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 117.150 partidos)",
-    "Goles esperados: Kavviro 3.65 · v1zzy 1.40",
-    "Ganador: Kavviro 83% · empate 11% · v1zzy 6%",
-    "Total: más de 5.5 goles 39% · menos 61%",
-    "Hándicap Kavviro: −1.5 62% · −2.5 44%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Kavviro ❌➖✅✅✅ | v1zzy ❌✅➖❌❌",
-    "• Partidos: Kavviro 1641 | v1zzy 369",
-    "• Liga: Champions League B",
-    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
-   ],
    "context": "EA FC Esoccer Battle Kavviro vs v1zzy (Champions League B): goles esperados 3.65-1.40, 1X2 83%/11%/6%. Sin cuotas de casa.",
    "captured": "2026-12-26T00:18",
    "version": "50fe86d",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -28987,25 +28978,16 @@
    "start": "2026-12-26T01:50:00+00:00",
    "league": "🎮⚽ FC 27 · LaLiga 2x6",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 117.150 partidos)",
-    "Goles esperados: nicky 3.37 · zaha 6.31",
-    "Ganador: nicky 9% · empate 8% · zaha 83%",
-    "Total: más de 9.5 goles 50% · menos 50%",
-    "Hándicap zaha: −1.5 67% · −2.5 55%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: nicky ✅✅❌✅➖ | zaha ❌✅✅✅➖",
-    "• Partidos: nicky 642 | zaha 681",
-    "• Liga: LaLiga 2x6",
-    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
-   ],
    "context": "EA FC Esoccer Battle nicky vs zaha (LaLiga 2x6): goles esperados 3.37-6.31, 1X2 9%/8%/83%. Sin cuotas de casa.",
    "captured": "2026-12-26T00:18",
    "version": "50fe86d",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "7-6",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -29128,26 +29110,16 @@
    "start": "2026-12-26T01:52:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 117.208 partidos)",
-    "Goles esperados: KravaRK 2.75 · hrk 3.14",
-    "Ganador: KravaRK 31% · empate 18% · hrk 51%",
-    "Total: más de 5.5 goles 54% · menos 46%",
-    "Hándicap hrk: −1.5 32% · −2.5 19%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: KravaRK ❌❌✅❌❌ | hrk ❌✅❌❌❌",
-    "• Partidos: KravaRK 889 | hrk 1422",
-    "• Liga: Champions League A",
-    "• Unibet: 1 2.25 · X 3.75 · 2 2.28 (sin margen 39%/23%/38%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.28 (+15%) · Paf España 2.28 (+15%)"
-   ],
    "context": "EA FC Esoccer Battle KravaRK vs hrk (Champions League A): goles esperados 2.75-3.14, 1X2 31%/18%/51%. Sin cuotas de casa.",
    "captured": "2026-12-26T01:48",
    "version": "b910a37",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-3",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -29163,26 +29135,16 @@
    "start": "2026-12-26T02:04:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 117.208 partidos)",
-    "Goles esperados: hrk 3.17 · Kholys 3.16",
-    "Ganador: hrk 43% · empate 18% · Kholys 39%",
-    "Total: más de 6.5 goles 45% · menos 55%",
-    "Hándicap hrk: −1.5 27% · −2.5 16%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: hrk ❌✅❌❌❌ | Kholys ✅✅✅✅✅",
-    "• Partidos: hrk 1422 | Kholys 901",
-    "• Liga: Champions League A",
-    "• Unibet: 1 1.91 · X 3.70 · 2 2.80 (sin margen 45%/23%/31%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.80 (+10%) · Paf España 2.80 (+10%)"
-   ],
    "context": "EA FC Esoccer Battle hrk vs Kholys (Champions League A): goles esperados 3.17-3.16, 1X2 43%/18%/39%. Sin cuotas de casa.",
    "captured": "2026-12-26T01:48",
    "version": "b910a37",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "5-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -29198,26 +29160,16 @@
    "start": "2026-12-26T01:51:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 117.208 partidos)",
-    "Goles esperados: Simaponika 1.70 · goldfer 2.78",
-    "Ganador: Simaponika 17% · empate 18% · goldfer 65%",
-    "Total: más de 4.5 goles 46% · menos 54%",
-    "Hándicap goldfer: −1.5 41% · −2.5 24%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Simaponika ✅❌✅✅❌ | goldfer ❌❌✅✅➖",
-    "• Partidos: Simaponika 1995 | goldfer 922",
-    "• Liga: Champions League B",
-    "• Unibet: 1 2.95 · X 4.80 · 2 1.68 (sin margen 30%/18%/52%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.68 (+9%) · Paf España 1.68 (+9%)"
-   ],
    "context": "EA FC Esoccer Battle Simaponika vs goldfer (Champions League B): goles esperados 1.70-2.78, 1X2 17%/18%/65%. Sin cuotas de casa.",
    "captured": "2026-12-26T01:48",
    "version": "b910a37",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "1-1",
+   "result": false,
+   "close_p": null,
+   "logged": true
   }
  ],
  "bank": {
@@ -37421,10 +37373,6 @@
  "paper_sent": "2026-12-26T01:48:14.752175+00:00",
  "sgp_res_n": 2621,
  "nba_props_ok": [
-  "nba|2026-11-11|Portland Trail Blazers|Oklahoma City Thunder",
-  "nba|2026-11-11|Phoenix Suns|LA Clippers",
-  "nba|2026-11-12|Portland Trail Blazers|Oklahoma City Thunder",
-  "nba|2026-11-12|Indiana Pacers|Washington Wizards",
   "nba|2026-11-12|New Orleans Pelicans|Brooklyn Nets",
   "nba|2026-11-12|Chicago Bulls|San Antonio Spurs",
   "nba|2026-11-12|Memphis Grizzlies|Denver Nuggets",
@@ -37720,7 +37668,11 @@
   "nba|2026-12-25|Boston Celtics|Miami Heat",
   "nba|2026-12-25|Los Angeles Lakers|Philadelphia 76ers",
   "nba|2026-12-26|Minnesota Timberwolves|Oklahoma City Thunder",
-  "nba|2026-12-26|Golden State Warriors|Denver Nuggets"
+  "nba|2026-12-26|Golden State Warriors|Denver Nuggets",
+  "nba|2026-12-26|Washington Wizards|Portland Trail Blazers",
+  "nba|2026-12-26|Atlanta Hawks|Charlotte Hornets",
+  "nba|2026-12-26|Utah Jazz|Indiana Pacers",
+  "nba|2026-12-26|Brooklyn Nets|New Orleans Pelicans"
  ],
  "radar_date": "2026-12-25",
  "sgp_res_sent": "2026-12-21T23:27:00.996659+00:00"
