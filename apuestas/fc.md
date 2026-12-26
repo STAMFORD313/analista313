@@ -1,6 +1,44 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 26/12/2026 19:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 26/12/2026 20:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+
+## trisedmice vs ivke — 26/12 · 20:06
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana trisedmice** @ **1.73** (Unibet) · prob 61% vs casas 51% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 118.086 partidos)  
+Goles esperados: trisedmice 4.17 · ivke 3.07  
+Ganador: trisedmice 61% · empate 15% · ivke 24%  
+Total: más de 7.5 goles 44% · menos 56%  
+Hándicap trisedmice: −1.5 44% · −2.5 29%  
+🔎 **Claves**  
+• Forma: trisedmice ➖➖✅✅✅ | ivke ✅✅➖✅❌  
+• Partidos: trisedmice 564 | ivke 293  
+• Liga: Champions League B 2x6  
+• Unibet: 1 1.73 · X 5.30 · 2 2.70 (sin margen 51%/17%/33%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.73 (+6%) · Paf España 1.73 (+6%)  
+
+## Krkula vs chevare — 26/12 · 20:10
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Krkula** @ **2.08** (Unibet) · prob 52% vs casas 42% · ventaja +8%
+
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 118.086 partidos)  
+Goles esperados: Krkula 3.91 · chevare 3.23  
+Ganador: Krkula 52% · empate 17% · chevare 31%  
+Total: más de 7.5 goles 42% · menos 58%  
+Hándicap Krkula: −1.5 38% · −2.5 24%  
+🔎 **Claves**  
+• Forma: Krkula ✅❌✅❌✅ | chevare ➖✅✅✅✅  
+• Partidos: Krkula 1307 | chevare 1213  
+• Liga: Premier League  
+• Unibet: 1 2.08 · X 4.35 · 2 2.28 (sin margen 42%/20%/38%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.08 (+8%) · Paf España 2.08 (+8%)  
 
 ## DEKSON vs pikalicaaa — 26/12 · 20:31
 

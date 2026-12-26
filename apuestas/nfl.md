@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 26/12/2026 19:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Pittsburgh Panthers vs James Madison Dukes — 26/12 · 20:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 51.5 puntos** @ **1.93** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **53.6** puntos · línea 51.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Pittsburgh Panthers ✅❌❌❌✅ | James Madison Dukes ✅✅✅❌❌  
-• H2H: sin precedentes  
-• Bajas: Pittsburgh Panthers: sin bajas; James Madison Dukes: sin bajas  
-
-## Pittsburgh Panthers vs James Madison Dukes — 26/12 · 20:00
-
-👀 candidata · 🏈 NCAA Football · **Pittsburgh Panthers +3.5** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Pittsburgh Panthers cubre +3.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Pittsburgh Panthers ✅❌❌❌✅ | James Madison Dukes ✅✅✅❌❌  
-• H2H: sin precedentes  
-• Bajas: Pittsburgh Panthers: sin bajas; James Madison Dukes: sin bajas  
-
-## Pittsburgh Panthers vs James Madison Dukes — 26/12 · 20:00
-
-👀 candidata · 🏈 NCAA Football · **Gana Pittsburgh Panthers** @ **2.50** (DraftKings) · prob 38% vs casas 38% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Pittsburgh Panthers 37% · Gana James Madison Dukes 63%  
-Casas: Pittsburgh Panthers 38% · James Madison Dukes 62%  
-Hándicap JMU -3.5 · Total puntos 51.5  
-🔎 **Claves**  
-• Forma: Pittsburgh Panthers ✅❌❌❌✅ | James Madison Dukes ✅✅✅❌❌  
-• H2H: sin precedentes  
-• Bajas: Pittsburgh Panthers: sin bajas; James Madison Dukes: sin bajas  
-• Favorito de las casas: James Madison Dukes @ 1.56  
+Actualizado 26/12/2026 20:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## North Carolina Tar Heels vs Illinois Fighting Illini — 26/12 · 21:30
 
