@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 26/12/2026 11:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 26/12/2026 11:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Northwestern Wildcats vs Virginia Cavaliers — 26/12 · 18:00
 
