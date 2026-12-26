@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 26/12/2026 20:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 26/12/2026 21:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## North Carolina Tar Heels vs Illinois Fighting Illini — 26/12 · 21:30
 

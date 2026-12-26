@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 26/12/2026 20:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 26/12/2026 21:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## llulle vs Animal — 26/12 · 21:10
+## pikalicaaa vs DEKSON — 26/12 · 21:31
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Animal** @ **2.15** (Unibet) · prob 60% vs casas 40% · ventaja +29%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **5.20** (Unibet) · prob 21% vs casas 17% · ventaja +9%
 
-- ✅ Valor: ventaja +29% (mín. 15% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 118.166 partidos)  
+Goles esperados: pikalicaaa 2.53 · DEKSON 2.39  
+Ganador: pikalicaaa 42% · empate 21% · DEKSON 37%  
+Total: más de 4.5 goles 55% · menos 45%  
+Hándicap pikalicaaa: −1.5 26% · −2.5 14%  
+🔎 **Claves**  
+• Forma: pikalicaaa ✅❌✅✅➖ | DEKSON ➖❌❌❌❌  
+• Partidos: pikalicaaa 1258 | DEKSON 1030  
+• Liga: Serie A  
+• Unibet: 1 2.55 · X 5.20 · 2 1.81 (sin margen 34%/17%/49%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.20 (+9%) · Paf España 5.20 (+9%)  
+
+## DEKSON vs Sena — 26/12 · 21:43
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Sena** @ **2.18** (Unibet) · prob 51% vs casas 40% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 118.138 partidos)  
-Goles esperados: llulle 2.52 · Animal 3.47  
-Ganador: llulle 23% · empate 17% · Animal 60%  
-Total: más de 5.5 goles 55% · menos 45%  
-Hándicap Animal: −1.5 40% · −2.5 26%  
+📊 **Escenarios** (Poisson por jugador, 118.166 partidos)  
+Goles esperados: DEKSON 2.35 · Sena 2.85  
+Ganador: DEKSON 30% · empate 20% · Sena 51%  
+Total: más de 5.5 goles 42% · menos 58%  
+Hándicap Sena: −1.5 32% · −2.5 18%  
 🔎 **Claves**  
-• Forma: llulle ✅❌❌❌❌ | Animal ✅➖❌✅❌  
-• Partidos: llulle 1410 | Animal 1335  
-• Liga: Premier League  
-• Unibet: 1 2.35 · X 3.80 · 2 2.15 (sin margen 37%/23%/40%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.15 (+29%) · Paf España 2.15 (+29%)  
+• Forma: DEKSON ➖❌❌❌❌ | Sena ❌❌✅➖➖  
+• Partidos: DEKSON 1030 | Sena 1389  
+• Liga: Serie A  
+• Unibet: 1 2.12 · X 4.60 · 2 2.18 (sin margen 41%/19%/40%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.18 (+10%) · Paf España 2.18 (+10%)  
 
-## chevare vs Krkula — 26/12 · 21:10
+## ivke vs trisedmice — 26/12 · 21:56
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Krkula** @ **2.06** (Unibet) · prob 53% vs casas 42% · ventaja +8%
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana trisedmice** @ **1.89** (Unibet) · prob 62% vs casas 46% · ventaja +17%
 
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 118.138 partidos)  
-Goles esperados: chevare 3.14 · Krkula 3.87  
-Ganador: chevare 31% · empate 17% · Krkula 53%  
-Total: más de 7.5 goles 40% · menos 60%  
-Hándicap Krkula: −1.5 38% · −2.5 25%  
+📊 **Escenarios** (Poisson por jugador, 118.166 partidos)  
+Goles esperados: ivke 3.03 · trisedmice 4.15  
+Ganador: ivke 23% · empate 15% · trisedmice 62%  
+Total: más de 7.5 goles 43% · menos 57%  
+Hándicap trisedmice: −1.5 44% · −2.5 30%  
 🔎 **Claves**  
-• Forma: chevare ✅✅✅❌✅ | Krkula ❌✅✅✅✅  
-• Partidos: chevare 1215 | Krkula 1310  
-• Liga: Premier League  
-• Unibet: 1 2.30 · X 4.40 · 2 2.06 (sin margen 38%/20%/42%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.06 (+8%) · Paf España 2.06 (+8%)  
+• Forma: ivke ✅❌❌❌✅ | trisedmice ✅✅✅✅✅  
+• Partidos: ivke 296 | trisedmice 567  
+• Liga: Champions League B 2x6  
+• Unibet: 1 2.40 · X 5.10 · 2 1.89 (sin margen 36%/17%/46%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.89 (+17%) · Paf España 1.89 (+17%)  
 

@@ -1,31 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 26/12/2026 20:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Newcastle vs Man City — 26/12 · 21:00
-
-👀 candidata · 🏴 Premier League · **Newcastle +0.5 (hándicap asiático)** @ **2.00** (mejor del mercado) · prob 48% vs casas 48% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.21 - 1.81)  
-1 25% · X 27% · 2 48%  
-1X 52% · X2 75% · 12 73%  
-+1.5 81% · +2.5 58% · +3.5 36% · Ambos marcan 59%  
-Marcadores: 1-1 11% · 1-2 10% · 0-1 8% · 0-2 8%  
-🔎 **Claves**  
-• Forma: Newcastle ✅✅❌✅✅ | Man City ➖✅➖➖✅  
-• H2H: 38 desde 2005: 3V-6E-29D · 3.3 goles/partido · +2.5 en 66%  
-• Bajas: Newcastle: 3 fuera, 3 duda (Yoane Wissa, Valentino Livramento, Ewen Jaouen); Man City: 2 fuera, 0 duda (Mateo Kovacic, Mateo Kovacic)  
-• Favorito de las casas: Man City @ 1.85  
-📐 **Estadísticas esperadas**  
-Córners 4.8 - 5.7: total +10.5 48% · Newcastle +5.5 36% · Man City +4.5 62%  
-Tarjetas 2.3 - 2.3: total +4.5 49% · Newcastle +2.5 41% · Man City +2.5 42%  
-Faltas 14.1 - 11.4: total +23.5 62% · Newcastle +11.5 73% · Man City +11.5 46%  
-Tiros a puerta 3.8 - 5.5: total +9.5 45% · Newcastle +5.5 20% · Man City +4.5 62%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Newcastle + Más de 11.5 faltas de Newcastle + Menos de 5.5 córners de Newcastle → prob. 41%, cuota justa 2.43 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Newcastle + Más de 11.5 faltas de Newcastle + Menos de 5.5 córners de Newcastle + Menos de 2.5 tarjetas de Newcastle + Más de 2.5 goles → prob. 12%, cuota justa 8.50  
+Actualizado 26/12/2026 21:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Modena vs Palermo — 27/12 · 12:30
 
