@@ -6820,5 +6820,51 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261226192344648547",
+  "creada": "2026-12-26 19:23:44.648593+00:00",
+  "titulo": "Barrido · Combinada cuota 6.4",
+  "legs": [
+   {
+    "src": "espn:nhl",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-27 00:00:00+00:00",
+    "home": "Montreal Canadiens",
+    "away": "Toronto Maple Leafs",
+    "txt": "Gana Montreal Canadiens",
+    "odds": 1.645,
+    "p": 0.6257
+   },
+   {
+    "src": "espn:nfl",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-27 21:25:00+00:00",
+    "home": "Kansas City Chiefs",
+    "away": "San Francisco 49ers",
+    "txt": "Gana San Francisco 49ers",
+    "odds": 1.654,
+    "p": 0.6191899999999999
+   },
+   {
+    "src": "espn:nhl",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-27 23:00:00+00:00",
+    "home": "Columbus Blue Jackets",
+    "away": "Edmonton Oilers",
+    "txt": "Gana Columbus Blue Jackets",
+    "odds": 2.36,
+    "p": 0.4325458757062146
+   }
+  ],
+  "odds": 6.42,
+  "p": 0.16758003014312683,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
