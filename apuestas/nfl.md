@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 26/12/2026 21:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## North Carolina Tar Heels vs Illinois Fighting Illini — 26/12 · 21:30
-
-👀 candidata · 🏈 NCAA Football · **Más de 47.5 puntos** @ **1.85** (DraftKings) · prob 52% vs casas 52% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **58.4** puntos · línea 47.5  
-Más 52% · Menos 48%  
-🔎 **Claves**  
-• Forma: North Carolina Tar Heels ❌✅✅❌❌ | Illinois Fighting Illini ❌❌✅✅✅  
-• H2H: sin precedentes  
-• Bajas: North Carolina Tar Heels: sin bajas; Illinois Fighting Illini: sin bajas  
-
-## North Carolina Tar Heels vs Illinois Fighting Illini — 26/12 · 21:30
-
-👀 candidata · 🏈 NCAA Football · **North Carolina Tar Heels -6.5** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: North Carolina Tar Heels cubre -6.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: North Carolina Tar Heels ❌✅✅❌❌ | Illinois Fighting Illini ❌❌✅✅✅  
-• H2H: sin precedentes  
-• Bajas: North Carolina Tar Heels: sin bajas; Illinois Fighting Illini: sin bajas  
-
-## North Carolina Tar Heels vs Illinois Fighting Illini — 26/12 · 21:30
-
-👀 candidata · 🏈 NCAA Football · **Gana North Carolina Tar Heels** @ **1.40** (DraftKings) · prob 68% vs casas 68% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana North Carolina Tar Heels 36% · Gana Illinois Fighting Illini 64%  
-Casas: North Carolina Tar Heels 69% · Illinois Fighting Illini 31%  
-Hándicap UNC -6.5 · Total puntos 47.5  
-🔎 **Claves**  
-• Forma: North Carolina Tar Heels ❌✅✅❌❌ | Illinois Fighting Illini ❌❌✅✅✅  
-• H2H: sin precedentes  
-• Bajas: North Carolina Tar Heels: sin bajas; Illinois Fighting Illini: sin bajas  
-• Favorito de las casas: North Carolina Tar Heels @ 1.40  
+Actualizado 26/12/2026 21:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Indianapolis Colts vs Cincinnati Bengals — 26/12 · 22:30
 

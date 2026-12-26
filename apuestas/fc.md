@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 26/12/2026 21:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 26/12/2026 21:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## pikalicaaa vs DEKSON — 26/12 · 21:31
+## hrk vs Skif — 26/12 · 22:10
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **5.20** (Unibet) · prob 21% vs casas 17% · ventaja +9%
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana Skif** @ **4.00** (Unibet) · prob 26% vs casas 22% · ventaja +6%
 
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 118.166 partidos)  
-Goles esperados: pikalicaaa 2.53 · DEKSON 2.39  
-Ganador: pikalicaaa 42% · empate 21% · DEKSON 37%  
-Total: más de 4.5 goles 55% · menos 45%  
-Hándicap pikalicaaa: −1.5 26% · −2.5 14%  
-🔎 **Claves**  
-• Forma: pikalicaaa ✅❌✅✅➖ | DEKSON ➖❌❌❌❌  
-• Partidos: pikalicaaa 1258 | DEKSON 1030  
-• Liga: Serie A  
-• Unibet: 1 2.55 · X 5.20 · 2 1.81 (sin margen 34%/17%/49%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.20 (+9%) · Paf España 5.20 (+9%)  
-
-## DEKSON vs Sena — 26/12 · 21:43
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Sena** @ **2.18** (Unibet) · prob 51% vs casas 40% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 118.166 partidos)  
-Goles esperados: DEKSON 2.35 · Sena 2.85  
-Ganador: DEKSON 30% · empate 20% · Sena 51%  
-Total: más de 5.5 goles 42% · menos 58%  
-Hándicap Sena: −1.5 32% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 118.197 partidos)  
+Goles esperados: hrk 3.48 · Skif 2.83  
+Ganador: hrk 56% · empate 17% · Skif 26%  
+Total: más de 6.5 goles 44% · menos 56%  
+Hándicap hrk: −1.5 36% · −2.5 22%  
 🔎 **Claves**  
-• Forma: DEKSON ➖❌❌❌❌ | Sena ❌❌✅➖➖  
-• Partidos: DEKSON 1030 | Sena 1389  
-• Liga: Serie A  
-• Unibet: 1 2.12 · X 4.60 · 2 2.18 (sin margen 41%/19%/40%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.18 (+10%) · Paf España 2.18 (+10%)  
+• Forma: hrk ❌❌✅✅✅ | Skif ➖✅➖❌✅  
+• Partidos: hrk 1438 | Skif 1115  
+• Liga: Portugal Primera  
+• Unibet: 1 1.61 · X 3.70 · 2 4.00 (sin margen 54%/24%/22%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.00 (+6%) · Paf España 4.00 (+6%)  
 
-## ivke vs trisedmice — 26/12 · 21:56
+## steeffant vs trisedmice — 26/12 · 22:32
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana trisedmice** @ **1.89** (Unibet) · prob 62% vs casas 46% · ventaja +17%
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana trisedmice** @ **2.20** (Unibet) · prob 62% vs casas 40% · ventaja +37%
 
-- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +37% (mín. 17% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 118.197 partidos)  
+Goles esperados: steeffant 3.40 · trisedmice 4.62  
+Ganador: steeffant 23% · empate 14% · trisedmice 62%  
+Total: más de 8.5 goles 41% · menos 59%  
+Hándicap trisedmice: −1.5 46% · −2.5 32%  
+🔎 **Claves**  
+• Forma: steeffant ✅✅❌❌✅ | trisedmice ✅✅✅✅✅  
+• Partidos: steeffant 1422 | trisedmice 568  
+• Liga: Champions League B 2x6  
+• Unibet: 1 1.95 · X 5.75 · 2 2.20 (sin margen 45%/15%/40%) · ventaja +37%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.20 (+37%) · Paf España 2.20 (+37%)  
+
+## Simaponika vs goldfer — 26/12 · 22:43
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana goldfer** @ **1.66** (Unibet) · prob 64% vs casas 53% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 118.166 partidos)  
-Goles esperados: ivke 3.03 · trisedmice 4.15  
-Ganador: ivke 23% · empate 15% · trisedmice 62%  
-Total: más de 7.5 goles 43% · menos 57%  
-Hándicap trisedmice: −1.5 44% · −2.5 30%  
+📊 **Escenarios** (Poisson por jugador, 118.197 partidos)  
+Goles esperados: Simaponika 1.74 · goldfer 2.78  
+Ganador: Simaponika 17% · empate 18% · goldfer 64%  
+Total: más de 4.5 goles 47% · menos 53%  
+Hándicap goldfer: −1.5 40% · −2.5 24%  
 🔎 **Claves**  
-• Forma: ivke ✅❌❌❌✅ | trisedmice ✅✅✅✅✅  
-• Partidos: ivke 296 | trisedmice 567  
-• Liga: Champions League B 2x6  
-• Unibet: 1 2.40 · X 5.10 · 2 1.89 (sin margen 36%/17%/46%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.89 (+17%) · Paf España 1.89 (+17%)  
+• Forma: Simaponika ➖✅✅➖✅ | goldfer ✅➖✅❌✅  
+• Partidos: Simaponika 2009 | goldfer 936  
+• Liga: World Cup A  
+• Unibet: 1 3.10 · X 4.70 · 2 1.66 (sin margen 28%/19%/53%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.66 (+7%) · Paf España 1.66 (+7%)  
 
