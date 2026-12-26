@@ -1,6 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 26/12/2026 01:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 26/12/2026 01:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+
+## Maxa vs Ganger_29 — 26/12 · 02:00
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Maxa** @ **1.86** (Unibet) · prob 56% vs casas 47% · ventaja +5%
+
+- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 117.172 partidos)  
+Goles esperados: Maxa 3.32 · Ganger_29 2.47  
+Ganador: Maxa 57% · empate 18% · Ganger_29 26%  
+Total: más de 5.5 goles 52% · menos 48%  
+Hándicap Maxa: −1.5 39% · −2.5 24%  
+🔎 **Claves**  
+• Forma: Maxa ✅❌➖✅✅ | Ganger_29 ❌❌➖✅❌  
+• Partidos: Maxa 1669 | Ganger_29 1635  
+• Liga: World Cup B  
+• Unibet: 1 1.86 · X 3.80 · 2 2.90 (sin margen 47%/23%/30%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.86 (+5%) · Paf España 1.86 (+5%)  
 
 ## v1zzy vs goldfer — 26/12 · 02:15
 
@@ -54,5 +73,23 @@ Hándicap Kavviro: −1.5 62% · −2.5 44%
 • Forma: Kavviro ❌➖✅✅✅ | v1zzy ❌✅➖❌❌  
 • Partidos: Kavviro 1641 | v1zzy 369  
 • Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## zaha vs Kosta — 26/12 · 03:26
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana zaha** @ **1.08** (cuota justa (sin casa)) · prob 93% vs casas 93% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 117.172 partidos)  
+Goles esperados: zaha 7.89 · Kosta 3.21  
+Ganador: zaha 93% · empate 4% · Kosta 3%  
+Total: más de 11.5 goles 42% · menos 58%  
+Hándicap zaha: −1.5 82% · −2.5 73%  
+🔎 **Claves**  
+• Forma: zaha ✅✅✅➖✅ | Kosta ❌❌❌❌❌  
+• Partidos: zaha 682 | Kosta 564  
+• Liga: LaLiga 2x6  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
