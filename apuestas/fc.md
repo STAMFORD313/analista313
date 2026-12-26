@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 26/12/2026 11:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 26/12/2026 12:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Artrom vs Jekunam — 26/12 · 12:06
+## berg vs Smetana — 26/12 · 12:30
 
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Jekunam** @ **1.89** (Unibet) · prob 56% vs casas 46% · ventaja +5%
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Empate** @ **7.00** (Unibet) · prob 16% vs casas 12% · ventaja +10%
 
-- ❌ Valor: ventaja +5% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 117.646 partidos)  
-Goles esperados: Artrom 1.74 · Jekunam 2.51  
-Ganador: Artrom 23% · empate 21% · Jekunam 56%  
-Total: más de 4.5 goles 42% · menos 58%  
-Hándicap Jekunam: −1.5 35% · −2.5 19%  
-🔎 **Claves**  
-• Forma: Artrom ❌❌✅➖✅ | Jekunam ➖✅❌➖✅  
-• Partidos: Artrom 1082 | Jekunam 1898  
-• Liga: Bundesliga  
-• Unibet: 1 2.95 · X 3.55 · 2 1.89 (sin margen 29%/24%/46%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.89 (+5%) · Paf España 1.89 (+5%)  
-
-## kanufriev vs Smetana — 26/12 · 12:08
-
-👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Empate** @ **8.00** (Unibet) · prob 15% vs casas 11% · ventaja +18%
-
-- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 117.646 partidos)  
-Goles esperados: kanufriev 2.75 · Smetana 4.14  
-Ganador: kanufriev 20% · empate 15% · Smetana 66%  
-Total: más de 6.5 goles 53% · menos 47%  
-Hándicap Smetana: −1.5 48% · −2.5 33%  
+📊 **Escenarios** (Poisson por jugador, 117.675 partidos)  
+Goles esperados: berg 2.93 · Smetana 4.09  
+Ganador: berg 25% · empate 16% · Smetana 59%  
+Total: más de 7.5 goles 41% · menos 59%  
+Hándicap Smetana: −1.5 44% · −2.5 30%  
 🔎 **Claves**  
-• Forma: kanufriev ❌✅❌➖✅ | Smetana ❌❌➖✅❌  
-• Partidos: kanufriev 884 | Smetana 2166  
-• Liga: EFL Championship  
-• Unibet: 1 5.20 · X 8.00 · 2 1.20 (sin margen 17%/11%/72%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 8.00 (+18%) · Paf España 8.00 (+18%)  
+• Forma: berg ❌❌❌✅❌ | Smetana ➖✅❌✅❌  
+• Partidos: berg 1785 | Smetana 2168  
+• Liga: Portugal Primera  
+• Unibet: 1 4.10 · X 7.00 · 2 1.30 (sin margen 21%/12%/67%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.00 (+10%) · Paf España 7.00 (+10%)  
+
+## A1ose vs dor1an — 26/12 · 12:51
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana A1ose** @ **1.68** (Unibet) · prob 65% vs casas 52% · ventaja +9%
+
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 117.675 partidos)  
+Goles esperados: A1ose 3.56 · dor1an 2.43  
+Ganador: A1ose 65% · empate 16% · dor1an 19%  
+Total: más de 5.5 goles 55% · menos 45%  
+Hándicap A1ose: −1.5 43% · −2.5 28%  
+🔎 **Claves**  
+• Forma: A1ose ❌❌✅❌➖ | dor1an ❌➖➖✅❌  
+• Partidos: A1ose 1865 | dor1an 1075  
+• Liga: World Cup B  
+• Unibet: 1 1.68 · X 4.90 · 2 2.95 (sin margen 52%/18%/30%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.68 (+9%) · Paf España 1.68 (+9%)  
+
+## berg vs kanufriev — 26/12 · 12:54
+
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Empate** @ **6.00** (Unibet) · prob 18% vs casas 15% · ventaja +8%
+
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 117.675 partidos)  
+Goles esperados: berg 3.37 · kanufriev 3.12  
+Ganador: berg 45% · empate 18% · kanufriev 37%  
+Total: más de 6.5 goles 47% · menos 53%  
+Hándicap berg: −1.5 31% · −2.5 18%  
+🔎 **Claves**  
+• Forma: berg ❌❌❌✅❌ | kanufriev ➖✅❌❌✅  
+• Partidos: berg 1785 | kanufriev 887  
+• Liga: Portugal Primera  
+• Unibet: 1 2.10 · X 6.00 · 2 2.02 (sin margen 42%/15%/44%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.00 (+8%) · Paf España 6.00 (+8%)  
 
