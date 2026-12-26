@@ -768,9 +768,6 @@
   "cbb|2026-12-29|Idaho State Bengals|Northwest Indian RedHawks",
   "cbb|2026-12-29|UC Davis Aggies|Pacific Union Pioneers",
   "cbb|2026-12-29|Washington Huskies|Cornell Big Red",
-  "fc|2438284",
-  "fc|2437944",
-  "fc|2438075",
   "fc|2437943",
   "fc|2438292",
   "fc|2438293",
@@ -1770,7 +1767,10 @@
   "fc|2450758",
   "fc|2450763",
   "fc|2451122",
-  "fc|2450519"
+  "fc|2450519",
+  "fc|2451633",
+  "fc|2450601",
+  "fc|2450600"
  ],
  "signals": [
   {
@@ -5394,7 +5394,11 @@
    "version": "5dce9d5",
    "bajas": "Golden State Warriors: 7 fuera, 2 duda (Al Horford, Draymond Green, Stephen Curry); Denver Nuggets: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "108-116",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -5415,7 +5419,11 @@
    "version": "5dce9d5",
    "bajas": "Golden State Warriors: 7 fuera, 2 duda (Al Horford, Draymond Green, Stephen Curry); Denver Nuggets: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "108-116",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -5435,7 +5443,11 @@
    "version": "5dce9d5",
    "bajas": "Golden State Warriors: 7 fuera, 2 duda (Al Horford, Draymond Green, Stephen Curry); Denver Nuggets: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "108-116",
+   "close_p": 0.4135,
+   "logged": true
   },
   {
    "market": "over",
@@ -5660,32 +5672,6 @@
    "result": true,
    "score": "20-13",
    "close_p": 0.6495,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "cl1vlind",
-   "odds": 1.67,
-   "book": "Unibet",
-   "implied": 0.524,
-   "edge": 0.104,
-   "sin_stake": true,
-   "p": 0.661,
-   "key": "fc|2445452",
-   "match": "dor1an vs cl1vlind",
-   "start": "2026-12-23T06:00:00+00:00",
-   "league": "🎮⚽ FC 27 · Europa League",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle dor1an vs cl1vlind (Europa League): goles esperados 2.55-3.95, 1X2 19%/15%/66%. Sin cuotas de casa.",
-   "captured": "2026-12-23T05:44",
-   "version": "70e252f",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "3-4",
-   "result": true,
-   "close_p": null,
    "logged": true
   },
   {
@@ -29256,7 +29242,11 @@
    "version": "fced954",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-5",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -29272,23 +29262,118 @@
    "start": "2026-12-26T06:06:00+00:00",
    "league": "🎮⚽ FC 27 · Bundesliga",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 117.380 partidos)",
-    "Goles esperados: malverz 3.49 · Jokadinho 2.86",
-    "Ganador: malverz 50% · empate 18% · Jokadinho 32%",
-    "Total: más de 6.5 goles 45% · menos 55%",
-    "Hándicap malverz: −1.5 36% · −2.5 22%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: malverz ❌❌✅❌✅ | Jokadinho ❌❌❌✅❌",
-    "• Partidos: malverz 567 | Jokadinho 1640",
-    "• Liga: Bundesliga",
-    "• Unibet: 1 2.30 · X 4.30 · 2 2.08 (sin margen 38%/20%/42%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.30 (+15%) · Paf España 2.30 (+15%)"
-   ],
    "context": "EA FC Esoccer Battle malverz vs Jokadinho (Bundesliga): goles esperados 3.49-2.86, 1X2 50%/18%/32%. Sin cuotas de casa.",
    "captured": "2026-12-26T05:51",
    "version": "cf69684",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "score": "4-4",
+   "result": false,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "D",
+   "pick": "Empate",
+   "odds": 7.0,
+   "book": "Unibet",
+   "implied": 0.124,
+   "edge": 0.214,
+   "sin_stake": true,
+   "p": 0.173,
+   "key": "fc|2451633",
+   "match": "dirowe vs Smetana",
+   "start": "2026-12-26T06:26:00+00:00",
+   "league": "🎮⚽ FC 27 · MLS",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 117.405 partidos)",
+    "Goles esperados: dirowe 2.72 · Smetana 3.51",
+    "Ganador: dirowe 28% · empate 17% · Smetana 55%",
+    "Total: más de 6.5 goles 43% · menos 57%",
+    "Hándicap Smetana: −1.5 38% · −2.5 24%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: dirowe ❌❌✅❌✅ | Smetana ✅❌✅✅❌",
+    "• Partidos: dirowe 1641 | Smetana 2149",
+    "• Liga: MLS",
+    "• Unibet: 1 3.00 · X 7.00 · 2 1.48 (sin margen 29%/12%/59%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 7.00 (+21%) · Paf España 7.00 (+21%)"
+   ],
+   "context": "EA FC Esoccer Battle dirowe vs Smetana (MLS): goles esperados 2.72-3.51, 1X2 28%/17%/55%. Sin cuotas de casa.",
+   "captured": "2026-12-26T06:21",
+   "version": "33aef8d",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Artrom",
+   "odds": 8.5,
+   "book": "Unibet",
+   "implied": 0.102,
+   "edge": 0.169,
+   "sin_stake": true,
+   "p": 0.138,
+   "key": "fc|2450601",
+   "match": "DaVa vs Artrom",
+   "start": "2026-12-26T06:24:00+00:00",
+   "league": "🎮⚽ FC 27 · Europa League",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 117.405 partidos)",
+    "Goles esperados: DaVa 3.03 · Artrom 1.64",
+    "Ganador: DaVa 70% · empate 16% · Artrom 14%",
+    "Total: más de 4.5 goles 50% · menos 50%",
+    "Hándicap DaVa: −1.5 47% · −2.5 29%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: DaVa ✅✅✅✅➖ | Artrom ✅❌❌➖❌",
+    "• Partidos: DaVa 2022 | Artrom 1066",
+    "• Liga: Europa League",
+    "• Unibet: 1 1.20 · X 5.00 · 2 8.50 (sin margen 72%/17%/10%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 8.50 (+17%) · Paf España 8.50 (+17%)"
+   ],
+   "context": "EA FC Esoccer Battle DaVa vs Artrom (Europa League): goles esperados 3.03-1.64, 1X2 70%/16%/14%. Sin cuotas de casa.",
+   "captured": "2026-12-26T06:21",
+   "version": "33aef8d",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "Jekunam",
+   "odds": 2.6,
+   "book": "Unibet",
+   "implied": 0.334,
+   "edge": 0.088,
+   "sin_stake": true,
+   "p": 0.418,
+   "key": "fc|2450600",
+   "match": "Jekunam vs Edwardson",
+   "start": "2026-12-26T06:24:00+00:00",
+   "league": "🎮⚽ FC 27 · Europa League",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 117.405 partidos)",
+    "Goles esperados: Jekunam 2.41 · Edwardson 2.33",
+    "Ganador: Jekunam 42% · empate 21% · Edwardson 37%",
+    "Total: más de 4.5 goles 51% · menos 49%",
+    "Hándicap Jekunam: −1.5 25% · −2.5 13%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Jekunam ✅❌✅✅❌ | Edwardson ✅✅❌✅✅",
+    "• Partidos: Jekunam 1881 | Edwardson 2021",
+    "• Liga: Europa League",
+    "• Unibet: 1 2.60 · X 3.95 · 2 1.95 (sin margen 33%/22%/45%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.60 (+9%) · Paf España 2.60 (+9%)"
+   ],
+   "context": "EA FC Esoccer Battle Jekunam vs Edwardson (Europa League): goles esperados 2.41-2.33, 1X2 42%/21%/37%. Sin cuotas de casa.",
+   "captured": "2026-12-26T06:21",
+   "version": "33aef8d",
    "bajas": "",
    "considered": true,
    "placed": false
@@ -29756,42 +29841,6 @@
  "scoreboard_text": "📊 <b>MARCADOR DEL BOT</b>\n━━━━━━━━━━━━━━━\n🟩 Ganadas: <b>11</b> (37 %)\n🟥 Perdidas: <b>19</b> (63 %)\n⏳ En juego: 0\n\nÚltimas 30:\n🟥🟥🟥🟩🟥🟩🟥🟥🟥🟥🟥🟥🟥🟥🟩🟥🟥🟩🟩🟩🟩🟩🟥🟥🟥🟥🟩🟩🟥🟩\n━━━━━━━━━━━━━━━\n💵 Beneficio -17.17 $ · ROI -30.9 %\n📐 CLV medio +2.5 % (cuota cogida vs cierre)\n💰 Banca: <b>82.83 €</b> (-17.17 € desde 100 €) · libre 82.83 €{\"inline_keyboard\": [[{\"text\": \"\\ud83d\\udcc8 Ver historial completo y fallos\", \"url\": \"https://github.com/STAMFORD313/analista313/blob/main/ESTADISTICAS.md\"}], [{\"text\": \"\\u26bd F\\u00fatbol\", \"callback_data\": \"dep:futbol\"}, {\"text\": \"\\ud83c\\udfc0 NBA\\u00b7NCAA\", \"callback_data\": \"dep:nba\"}, {\"text\": \"\\ud83c\\udfc8 NFL\\u00b7NCAA\", \"callback_data\": \"dep:nfl\"}], [{\"text\": \"\\ud83c\\udfc6 Champions\\u00b7Europa\", \"callback_data\": \"dep:europa\"}, {\"text\": \"\\ud83c\\udfd2 NHL\", \"callback_data\": \"dep:nhl\"}, {\"text\": \"\\u26be MLB\", \"callback_data\": \"dep:mlb\"}], [{\"text\": \"\\ud83e\\udd4a UFC\", \"callback_data\": \"dep:ufc\"}, {\"text\": \"\\ud83c\\udfbe Tenis\", \"callback_data\": \"dep:tenis\"}, {\"text\": \"\\ud83c\\udfae CS2\", \"callback_data\": \"dep:cs2\"}], [{\"text\": \"\\ud83d\\udc09 Dota 2\", \"callback_data\": \"dep:dota2\"}, {\"text\": \"\\ud83e\\uddd9 LoL\", \"callback_data\": \"dep:lol\"}, {\"text\": \"\\ud83d\\udd2b R6 Siege\", \"callback_data\": \"dep:r6\"}], [{\"text\": \"\\ud83d\\udcf1 MLBB\", \"callback_data\": \"dep:mlbb\"}, {\"text\": \"\\ud83c\\udfae\\u26bd FC 27\", \"callback_data\": \"dep:fc\"}]]}",
  "fc_sent": "2026-12-26T04:20:51.935725+00:00",
  "sgp": {
-  "nba|2026-12-26|Golden State Warriors|Denver Nuggets": {
-   "match": "Golden State Warriors vs Denver Nuggets",
-   "start": "2026-12-26T03:30Z",
-   "combos": [
-    {
-     "kind": "nba",
-     "p": 0.2426,
-     "odds": 3.85,
-     "edge": -0.067,
-     "legs": [
-      {
-       "var": "win_home",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.488,
-       "odds": 1.971,
-       "text": "Gana Golden State Warriors"
-      },
-      {
-       "var": "total_t",
-       "sign": 1,
-       "line": 235.5,
-       "p": 0.489,
-       "odds": 1.952,
-       "text": "Más de 235.5 puntos"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana Golden State Warriors + Más de 235.5 puntos → prob. 24%, cuota justa 4.12",
-    "🎯 No simulada (NBA): cuota DraftKings aprox. 3.85 (producto de piernas) · prob. 24% · ventaja -7%"
-   ]
-  },
   "nfl|2026-12-26|Indianapolis Colts|Cincinnati Bengals": {
    "match": "Indianapolis Colts vs Cincinnati Bengals",
    "start": "2026-12-26T21:30Z",
@@ -37421,7 +37470,7 @@
   "E0|2026-12-27|Crystal Palace|Arsenal"
  ],
  "paper_sent": "2026-12-26T01:48:14.752175+00:00",
- "sgp_res_n": 2623,
+ "sgp_res_n": 2624,
  "nba_props_ok": [
   "nba|2026-11-12|New York Knicks|Cleveland Cavaliers",
   "nba|2026-11-12|Toronto Raptors|Boston Celtics",
