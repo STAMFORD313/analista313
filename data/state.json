@@ -768,9 +768,6 @@
   "cbb|2026-12-29|Idaho State Bengals|Northwest Indian RedHawks",
   "cbb|2026-12-29|UC Davis Aggies|Pacific Union Pioneers",
   "cbb|2026-12-29|Washington Huskies|Cornell Big Red",
-  "fc|2438114",
-  "fc|2438278",
-  "fc|2438279",
   "fc|2438276",
   "fc|2438282",
   "fc|2438281",
@@ -1770,7 +1767,10 @@
   "fc|2448978",
   "fc|2450128",
   "fc|2449166",
-  "fc|2450129"
+  "fc|2450129",
+  "fc|2450133",
+  "fc|2451896",
+  "fc|2449173"
  ],
  "signals": [
   {
@@ -29225,27 +29225,17 @@
    "start": "2026-12-26T04:32:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 117.315 partidos)",
-    "Goles esperados: Maxa 3.22 · Totti 2.50",
-    "Ganador: Maxa 54% · empate 18% · Totti 28%",
-    "Total: más de 5.5 goles 51% · menos 49%",
-    "Hándicap Maxa: −1.5 36% · −2.5 22%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Maxa ➖✅❌❌❌ | Totti ❌➖✅❌❌",
-    "• Partidos: Maxa 1682 | Totti 1771",
-    "• Liga: Champions League B",
-    "• Unibet: 1 2.04 · X 4.00 · 2 2.43 (sin margen 43%/22%/36%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.04 (+10%) · Paf España 2.04 (+10%)"
-   ],
    "context": "EA FC Esoccer Battle Maxa vs Totti (Champions League B): goles esperados 3.22-2.50, 1X2 54%/18%/28%. Sin cuotas de casa.",
    "captured": "2026-12-26T04:20",
    "version": "7394395",
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "4-1",
+   "result": true,
+   "close_p": null,
+   "logged": true
   }
  ],
  "bank": {
@@ -37377,7 +37367,6 @@
  "paper_sent": "2026-12-26T01:48:14.752175+00:00",
  "sgp_res_n": 2623,
  "nba_props_ok": [
-  "nba|2026-11-12|Houston Rockets|Golden State Warriors",
   "nba|2026-11-12|New York Knicks|Cleveland Cavaliers",
   "nba|2026-11-12|Toronto Raptors|Boston Celtics",
   "nba|2026-11-12|Milwaukee Bucks|Los Angeles Lakers",
@@ -37676,7 +37665,8 @@
   "nba|2026-12-26|Brooklyn Nets|New Orleans Pelicans",
   "nba|2026-12-27|Orlando Magic|Toronto Raptors",
   "nba|2026-12-27|Dallas Mavericks|Phoenix Suns",
-  "nba|2026-12-27|LA Clippers|Memphis Grizzlies"
+  "nba|2026-12-27|LA Clippers|Memphis Grizzlies",
+  "nba|2026-12-27|Chicago Bulls|Detroit Pistons"
  ],
  "radar_date": "2026-12-25",
  "sgp_res_sent": "2026-12-21T23:27:00.996659+00:00"
