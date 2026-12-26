@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 26/12/2026 23:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## hrk vs kirman — 26/12 · 23:58
-
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana kirman** @ **2.95** (Unibet) · prob 42% vs casas 30% · ventaja +24%
-
-- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 118.271 partidos)  
-Goles esperados: hrk 2.67 · kirman 3.10  
-Ganador: hrk 39% · empate 19% · kirman 42%  
-Total: más de 5.5 goles 52% · menos 48%  
-Hándicap kirman: −1.5 32% · −2.5 19%  
-🔎 **Claves**  
-• Forma: hrk ✅❌✅❌✅ | kirman ❌✅✅✅✅  
-• Partidos: hrk 1443 | kirman 1287  
-• Liga: Portugal Primera  
-• Unibet: 1 1.68 · X 4.90 · 2 2.95 (sin margen 52%/18%/30%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.95 (+24%) · Paf España 2.95 (+24%)  
+Actualizado 26/12/2026 23:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## k0mych vs Kosta — 27/12 · 00:12
 

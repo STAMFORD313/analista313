@@ -768,9 +768,6 @@
   "cbb|2026-12-29|Idaho State Bengals|Northwest Indian RedHawks",
   "cbb|2026-12-29|UC Davis Aggies|Pacific Union Pioneers",
   "cbb|2026-12-29|Washington Huskies|Cornell Big Red",
-  "fc|2438686",
-  "fc|2438767",
-  "fc|2438690",
   "fc|2439194",
   "fc|2439376",
   "fc|2438696",
@@ -1770,7 +1767,10 @@
   "fc|2450915",
   "fc|2451608",
   "fc|2452941",
-  "fc|2450696"
+  "fc|2450696",
+  "fc|2450919",
+  "fc|2450918",
+  "fc|2450923"
  ],
  "signals": [
   {
@@ -5315,32 +5315,6 @@
    "anunciada": true,
    "score": "2-1",
    "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "RossFCDK",
-   "odds": 3.1,
-   "book": "Unibet",
-   "implied": 0.28,
-   "edge": 0.054,
-   "sin_stake": true,
-   "p": 0.34,
-   "key": "fc|2445550",
-   "match": "RossFCDK vs hotShot",
-   "start": "2026-12-23T22:58:00+00:00",
-   "league": "🎮⚽ FC 27 · Portugal Primera",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle RossFCDK vs hotShot (Portugal Primera): goles esperados 2.07-2.22, 1X2 34%/22%/44%. Sin cuotas de casa.",
-   "captured": "2026-12-23T22:51",
-   "version": "b2abf76",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "2-2",
-   "result": false,
    "close_p": null,
    "logged": true
   },
@@ -25468,20 +25442,6 @@
    "start": "2026-12-26T22:58:00+00:00",
    "league": "🎮⚽ FC 27 · Portugal Primera",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 118.271 partidos)",
-    "Goles esperados: hrk 2.67 · kirman 3.10",
-    "Ganador: hrk 39% · empate 19% · kirman 42%",
-    "Total: más de 5.5 goles 52% · menos 48%",
-    "Hándicap kirman: −1.5 32% · −2.5 19%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: hrk ✅❌✅❌✅ | kirman ❌✅✅✅✅",
-    "• Partidos: hrk 1443 | kirman 1287",
-    "• Liga: Portugal Primera",
-    "• Unibet: 1 1.68 · X 4.90 · 2 2.95 (sin margen 52%/18%/30%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.95 (+24%) · Paf España 2.95 (+24%)"
-   ],
    "context": "EA FC Esoccer Battle hrk vs kirman (Portugal Primera): goles esperados 2.67-3.10, 1X2 39%/19%/42%. Sin cuotas de casa.",
    "captured": "2026-12-26T22:27",
    "version": "fa194e8",
@@ -25508,7 +25468,11 @@
    "version": "fa194e8",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "4-4",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",

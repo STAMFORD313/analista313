@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 26/12/2026 23:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 26/12/2026 23:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## UCF Knights vs Minnesota Golden Gophers — 27/12 · 01:30
 
