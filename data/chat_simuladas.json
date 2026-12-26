@@ -6778,5 +6778,47 @@
   "estado": "perdida",
   "avisada": true,
   "rev": 2
+ },
+ {
+  "id": "20261226084437087457",
+  "creada": "2026-12-26 08:44:37.087495+00:00",
+  "titulo": "Barrido · Combinada cuota 8.2",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-12-26 12:45:00+00:00",
+    "home": "Al-Dhaid",
+    "away": "Al Bataeh",
+    "txt": "Gana Al Bataeh",
+    "odds": 2.02,
+    "p": 0.5066
+   },
+   {
+    "code": null,
+    "start": "2026-12-26 15:00:00+00:00",
+    "home": "MK Dons",
+    "away": "Leyton Orient",
+    "txt": "Gana MK Dons",
+    "odds": 1.78,
+    "p": 0.5766
+   },
+   {
+    "src": "espn:nfl",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-27 18:00:00+00:00",
+    "home": "New York Jets",
+    "away": "New England Patriots",
+    "txt": "Gana New England Patriots",
+    "odds": 2.28,
+    "p": 0.48717999999999995
+   }
+  ],
+  "odds": 8.2,
+  "p": 0.1423079867208,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
