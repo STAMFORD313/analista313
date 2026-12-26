@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 26/12/2026 18:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 26/12/2026 18:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Pittsburgh Panthers vs James Madison Dukes — 26/12 · 20:00
 
