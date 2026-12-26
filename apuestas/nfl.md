@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 26/12/2026 23:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Central Michigan Chippewas vs Marshall Thundering Herd — 26/12 · 23:30
-
-👀 candidata · 🏈 NCAA Football · **Más de 48.5 puntos** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **49.9** puntos · línea 48.5  
-Más 51% · Menos 49%  
-🔎 **Claves**  
-• Forma: Central Michigan Chippewas ❌✅❌❌❌ | Marshall Thundering Herd ✅❌❌✅✅  
-• H2H: sin precedentes  
-• Bajas: Central Michigan Chippewas: sin bajas; Marshall Thundering Herd: sin bajas  
-
-## Central Michigan Chippewas vs Marshall Thundering Herd — 26/12 · 23:30
-
-👀 candidata · 🏈 NCAA Football · **Central Michigan Chippewas +3** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Central Michigan Chippewas cubre +3 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Central Michigan Chippewas ❌✅❌❌❌ | Marshall Thundering Herd ✅❌❌✅✅  
-• H2H: sin precedentes  
-• Bajas: Central Michigan Chippewas: sin bajas; Marshall Thundering Herd: sin bajas  
-
-## Central Michigan Chippewas vs Marshall Thundering Herd — 26/12 · 23:30
-
-👀 candidata · 🏈 NCAA Football · **Gana Central Michigan Chippewas** @ **2.30** (DraftKings) · prob 42% vs casas 42% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Central Michigan Chippewas 30% · Gana Marshall Thundering Herd 70%  
-Casas: Central Michigan Chippewas 42% · Marshall Thundering Herd 58%  
-Hándicap MRSH -3 · Total puntos 48.5  
-🔎 **Claves**  
-• Forma: Central Michigan Chippewas ❌✅❌❌❌ | Marshall Thundering Herd ✅❌❌✅✅  
-• H2H: sin precedentes  
-• Bajas: Central Michigan Chippewas: sin bajas; Marshall Thundering Herd: sin bajas  
-• Favorito de las casas: Marshall Thundering Herd @ 1.65  
+Actualizado 26/12/2026 23:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## UCF Knights vs Minnesota Golden Gophers — 27/12 · 01:30
 
