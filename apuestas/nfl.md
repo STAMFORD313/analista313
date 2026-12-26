@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 26/12/2026 00:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 26/12/2026 01:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Seattle Seahawks vs Los Angeles Rams — 26/12 · 02:15
 
@@ -909,6 +909,56 @@ Hándicap ARIZ -4.5 · Total puntos 51.5
 • H2H: sin precedentes  
 • Bajas: Arizona Wildcats: sin bajas; Duke Blue Devils: sin bajas  
 • Favorito de las casas: Arizona Wildcats @ 1.49  
+
+## Detroit Lions vs New York Giants — 29/12 · 02:15
+
+👀 candidata · 🏈 NFL · **Más de 50.5 puntos** @ **1.96** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **50.2** puntos · línea 50.5  
+Más 49% · Menos 51%  
+🔎 **Claves**  
+• Forma: Detroit Lions ✅❌✅✅✅ | New York Giants ✅✅❌❌✅  
+• H2H: 8 desde 2016: 5-3  
+• Bajas: Detroit Lions: 6 fuera, 19 duda (Cade Mays, Blake Miller, Giovanni Manu); New York Giants: 1 fuera, 24 duda (Jaxson Dart)  
+🧩 Combinada: Gana New York Giants + Menos de 50.5 puntos → prob. 16%, cuota justa 6.43  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.05 (producto de piernas) · prob. 16% · ventaja -6%  
+
+## Detroit Lions vs New York Giants — 29/12 · 02:15
+
+👀 candidata · 🏈 NFL · **Detroit Lions -6** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Detroit Lions cubre -6 con prob. 50% (casas 50%)  
+🔎 **Claves**  
+• Forma: Detroit Lions ✅❌✅✅✅ | New York Giants ✅✅❌❌✅  
+• H2H: 8 desde 2016: 5-3  
+• Bajas: Detroit Lions: 6 fuera, 19 duda (Cade Mays, Blake Miller, Giovanni Manu); New York Giants: 1 fuera, 24 duda (Jaxson Dart)  
+🧩 Combinada: Gana New York Giants + Menos de 50.5 puntos → prob. 16%, cuota justa 6.43  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.05 (producto de piernas) · prob. 16% · ventaja -6%  
+
+## Detroit Lions vs New York Giants — 29/12 · 02:15
+
+👀 candidata · 🏈 NFL · **Gana Detroit Lions** @ **1.36** (DraftKings) · prob 70% vs casas 70% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 3.364 partidos y bajas)  
+Gana Detroit Lions 68% · Gana New York Giants 32%  
+Casas: Detroit Lions 70% · New York Giants 30%  
+Hándicap DET -6 · Total puntos 50.5  
+🔎 **Claves**  
+• Forma: Detroit Lions ✅❌✅✅✅ | New York Giants ✅✅❌❌✅  
+• H2H: 8 desde 2016: 5-3  
+• Bajas: Detroit Lions: 6 fuera, 19 duda (Cade Mays, Blake Miller, Giovanni Manu); New York Giants: 1 fuera, 24 duda (Jaxson Dart)  
+• Favorito de las casas: Detroit Lions @ 1.36  
+🧩 Combinada: Gana New York Giants + Menos de 50.5 puntos → prob. 16%, cuota justa 6.43  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.05 (producto de piernas) · prob. 16% · ventaja -6%  
 
 ## South Carolina Gamecocks vs East Carolina Pirates — 29/12 · 20:00
 
