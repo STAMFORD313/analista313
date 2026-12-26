@@ -1,41 +1,6 @@
 # 🏒 NHL · apuestas de valor
 
-Actualizado 26/12/2026 23:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Florida Panthers vs Tampa Bay Lightning — 27/12 · 00:00
-
-👀 candidata · 🏒 NHL · **Más de 5.5 goles** @ **1.80** (DraftKings) · prob 53% vs casas 53% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏒 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **6.4** goles · línea 5.5  
-Más 53% · Menos 47%  
-🔎 **Claves**  
-• Forma: Florida Panthers ✅❌❌✅❌ | Tampa Bay Lightning ❌✅✅❌❌  
-• H2H: 88 desde 2016: 40-48  
-• Bajas: Florida Panthers: 1 fuera, 0 duda (Jonah Gadjovich); Tampa Bay Lightning: 5 fuera, 0 duda (Brandon Hagel, Yanni Gourde, Emil Lilleberg)  
-🧩 Combinada: Gana Tampa Bay Lightning + Menos de 5.5 goles → prob. 23%, cuota justa 4.38  
-🎯 No simulada (NHL): cuota DraftKings aprox. 4.20 (producto de piernas) · prob. 23% · ventaja -4%  
-
-## Florida Panthers vs Tampa Bay Lightning — 27/12 · 00:00
-
-👀 candidata · 🏒 NHL · **Gana Florida Panthers** @ **1.80** (DraftKings) · prob 53% vs casas 53% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏒 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 14.966 partidos y bajas)  
-Gana Florida Panthers 57% · Gana Tampa Bay Lightning 43%  
-Casas: Florida Panthers 53% · Tampa Bay Lightning 47%  
-Hándicap FLA -125 · Total puntos 5.5  
-🔎 **Claves**  
-• Forma: Florida Panthers ✅❌❌✅❌ | Tampa Bay Lightning ❌✅✅❌❌  
-• H2H: 88 desde 2016: 40-48  
-• Bajas: Florida Panthers: 1 fuera, 0 duda (Jonah Gadjovich); Tampa Bay Lightning: 5 fuera, 0 duda (Brandon Hagel, Yanni Gourde, Emil Lilleberg)  
-• Favorito de las casas: Florida Panthers @ 1.80  
-🧩 Combinada: Gana Tampa Bay Lightning + Menos de 5.5 goles → prob. 23%, cuota justa 4.38  
-🎯 No simulada (NHL): cuota DraftKings aprox. 4.20 (producto de piernas) · prob. 23% · ventaja -4%  
+Actualizado 27/12/2026 00:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Boston Bruins vs New York Islanders — 27/12 · 01:00
 
