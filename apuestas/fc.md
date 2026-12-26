@@ -1,80 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 26/12/2026 18:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 26/12/2026 19:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## kobak.jk vs Shinobu — 26/12 · 18:58
+## Animal vs chevare — 26/12 · 19:38
 
-👀 candidata · 🎮⚽ FC 27 · A-League · **Empate** @ **7.50** (Unibet) · prob 16% vs casas 12% · ventaja +20%
-
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 118.033 partidos)  
-Goles esperados: kobak.jk 1.92 · Shinobu 3.33  
-Ganador: kobak.jk 16% · empate 16% · Shinobu 68%  
-Total: más de 5.5 goles 43% · menos 57%  
-Hándicap Shinobu: −1.5 47% · −2.5 31%  
-🔎 **Claves**  
-• Forma: kobak.jk ➖❌➖❌❌ | Shinobu ➖➖❌✅❌  
-• Partidos: kobak.jk 545 | Shinobu 2522  
-• Liga: A-League  
-• Unibet: 1 4.60 · X 7.50 · 2 1.25 (sin margen 19%/12%/70%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.50 (+20%) · Paf España 7.50 (+20%)  
-
-## steeffant vs trisedmice — 26/12 · 19:02
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana trisedmice** @ **1.90** (Unibet) · prob 59% vs casas 46% · ventaja +13%
-
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 118.004 partidos)  
-Goles esperados: steeffant 3.67 · trisedmice 4.69  
-Ganador: steeffant 26% · empate 14% · trisedmice 59%  
-Total: más de 8.5 goles 46% · menos 54%  
-Hándicap trisedmice: −1.5 43% · −2.5 30%  
-🔎 **Claves**  
-• Forma: steeffant ❌❌❌❌✅ | trisedmice ✅✅✅✅➖  
-• Partidos: steeffant 1414 | trisedmice 560  
-• Liga: Champions League B 2x6  
-• Unibet: 1 2.23 · X 6.10 · 2 1.90 (sin margen 39%/14%/46%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.90 (+13%) · Paf España 1.90 (+13%)  
-
-## pikalicaaa vs DEKSON — 26/12 · 19:11
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A · **Empate** @ **5.30** (Unibet) · prob 21% vs casas 16% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 118.033 partidos)  
-Goles esperados: pikalicaaa 2.52 · DEKSON 2.46  
-Ganador: pikalicaaa 40% · empate 21% · DEKSON 39%  
-Total: más de 4.5 goles 56% · menos 44%  
-Hándicap pikalicaaa: −1.5 25% · −2.5 13%  
-🔎 **Claves**  
-• Forma: pikalicaaa ➖✅❌❌✅ | DEKSON ➖➖✅❌➖  
-• Partidos: pikalicaaa 1249 | DEKSON 1022  
-• Liga: Champions League A  
-• Unibet: 1 2.30 · X 5.30 · 2 1.92 (sin margen 38%/16%/46%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.30 (+10%) · Paf España 5.30 (+10%)  
-
-## llulle vs Dicca — 26/12 · 19:14
-
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Dicca** @ **2.35** (Unibet) · prob 48% vs casas 37% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Animal** @ **2.08** (Unibet) · prob 54% vs casas 42% · ventaja +12%
 
 - ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 118.033 partidos)  
-Goles esperados: llulle 2.31 · Dicca 2.74  
-Ganador: llulle 32% · empate 20% · Dicca 48%  
-Total: más de 5.5 goles 39% · menos 61%  
-Hándicap Dicca: −1.5 31% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 118.064 partidos)  
+Goles esperados: Animal 4.07 · chevare 3.40  
+Ganador: Animal 54% · empate 16% · chevare 30%  
+Total: más de 7.5 goles 47% · menos 53%  
+Hándicap Animal: −1.5 38% · −2.5 25%  
 🔎 **Claves**  
-• Forma: llulle ✅❌✅✅❌ | Dicca ✅❌❌✅❌  
-• Partidos: llulle 1403 | Dicca 1532  
+• Forma: Animal ✅❌➖✅✅ | chevare ✅✅➖✅✅  
+• Partidos: Animal 1331 | chevare 1211  
 • Liga: Super Lig  
-• Unibet: 1 2.02 · X 4.40 · 2 2.35 (sin margen 43%/20%/37%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.35 (+12%) · Paf España 2.35 (+12%)  
+• Unibet: 1 2.08 · X 3.65 · 2 2.50 (sin margen 42%/24%/35%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.08 (+12%) · Paf España 2.08 (+12%)  
+
+## SpeciAL vs maggett0 — 26/12 · 19:40
+
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana SpeciAL** @ **2.33** (Unibet) · prob 48% vs casas 38% · ventaja +13%
+
+- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 118.064 partidos)  
+Goles esperados: SpeciAL 3.27 · maggett0 2.89  
+Ganador: SpeciAL 49% · empate 18% · maggett0 33%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap SpeciAL: −1.5 32% · −2.5 19%  
+🔎 **Claves**  
+• Forma: SpeciAL ✅➖✅✅❌ | maggett0 ➖➖❌✅✅  
+• Partidos: SpeciAL 1475 | maggett0 1562  
+• Liga: Europa League  
+• Unibet: 1 2.33 · X 4.90 · 2 1.96 (sin margen 38%/18%/45%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.33 (+13%) · Paf España 2.33 (+13%)  
+
+## astroboy vs Shinobu — 26/12 · 19:46
+
+👀 candidata · 🎮⚽ FC 27 · A-League · **Empate** @ **6.75** (Unibet) · prob 18% vs casas 13% · ventaja +22%
+
+- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 118.064 partidos)  
+Goles esperados: astroboy 3.02 · Shinobu 1.88  
+Ganador: astroboy 62% · empate 18% · Shinobu 20%  
+Total: más de 4.5 goles 54% · menos 46%  
+Hándicap astroboy: −1.5 43% · −2.5 26%  
+🔎 **Claves**  
+• Forma: astroboy ✅✅✅✅✅ | Shinobu ❌✅❌✅❌  
+• Partidos: astroboy 379 | Shinobu 2524  
+• Liga: A-League  
+• Unibet: 1 1.38 · X 6.75 · 2 3.60 (sin margen 63%/13%/24%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.75 (+22%) · Paf España 6.75 (+22%)  
 

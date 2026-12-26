@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 26/12/2026 18:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 26/12/2026 19:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## RAAL La Louviere vs Beveren — 26/12 · 20:45
 
