@@ -1,63 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 26/12/2026 08:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## RuBIX vs A1ose — 26/12 · 09:07
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana RuBIX** @ **2.32** (Unibet) · prob 48% vs casas 38% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 117.468 partidos)  
-Goles esperados: RuBIX 3.57 · A1ose 3.13  
-Ganador: RuBIX 48% · empate 17% · A1ose 34%  
-Total: más de 6.5 goles 50% · menos 50%  
-Hándicap RuBIX: −1.5 34% · −2.5 21%  
-🔎 **Claves**  
-• Forma: RuBIX ❌❌✅✅✅ | A1ose ➖✅✅❌❌  
-• Partidos: RuBIX 1062 | A1ose 1851  
-• Liga: Serie A  
-• Unibet: 1 2.32 · X 4.30 · 2 2.07 (sin margen 38%/20%/42%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.32 (+12%) · Paf España 2.32 (+12%)  
-
-## Smetana vs Loka — 26/12 · 09:12
-
-👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **7.00** (Unibet) · prob 17% vs casas 12% · ventaja +18%
-
-- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 117.468 partidos)  
-Goles esperados: Smetana 3.08 · Loka 3.56  
-Ganador: Smetana 29% · empate 17% · Loka 55%  
-Total: más de 6.5 goles 50% · menos 50%  
-Hándicap Loka: −1.5 34% · −2.5 21%  
-🔎 **Claves**  
-• Forma: Smetana ❌❌✅➖❌ | Loka ✅➖✅✅✅  
-• Partidos: Smetana 2153 | Loka 2225  
-• Liga: MLS  
-• Unibet: 1 2.80 · X 7.00 · 2 1.54 (sin margen 31%/12%/56%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.00 (+18%) · Paf España 7.00 (+18%)  
-
-## SPACE vs dor1an — 26/12 · 09:19
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **6.10** (Unibet) · prob 18% vs casas 14% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 117.491 partidos)  
-Goles esperados: SPACE 3.23 · dor1an 2.61  
-Ganador: SPACE 54% · empate 18% · dor1an 28%  
-Total: más de 5.5 goles 53% · menos 47%  
-Hándicap SPACE: −1.5 35% · −2.5 21%  
-🔎 **Claves**  
-• Forma: SPACE ❌❌➖➖❌ | dor1an ❌➖➖➖➖  
-• Partidos: SPACE 744 | dor1an 1063  
-• Liga: Serie A  
-• Unibet: 1 1.53 · X 6.10 · 2 3.00 (sin margen 57%/14%/29%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.10 (+11%) · Paf España 6.10 (+11%)  
+Actualizado 26/12/2026 09:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Bomb1to vs Jekunam — 26/12 · 09:22
 
@@ -96,4 +39,61 @@ Hándicap berg: −1.5 32% · −2.5 18%
 • Liga: MLS  
 • Unibet: 1 1.98 · X 6.40 · 2 2.10 (sin margen 44%/14%/42%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 6.40 (+21%) · Paf España 6.40 (+21%)  
+
+## Loka vs dirowe — 26/12 · 09:24
+
+👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **7.50** (Unibet) · prob 16% vs casas 12% · ventaja +16%
+
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 117.515 partidos)  
+Goles esperados: Loka 3.91 · dirowe 2.62  
+Ganador: Loka 64% · empate 15% · dirowe 21%  
+Total: más de 6.5 goles 48% · menos 52%  
+Hándicap Loka: −1.5 46% · −2.5 31%  
+🔎 **Claves**  
+• Forma: Loka ✅✅✅✅❌ | dirowe ➖❌❌❌✅  
+• Partidos: Loka 2228 | dirowe 1648  
+• Liga: MLS  
+• Unibet: 1 1.20 · X 7.50 · 2 5.40 (sin margen 72%/12%/16%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.50 (+16%) · Paf España 7.50 (+16%)  
+
+## dirowe vs Smetana — 26/12 · 09:36
+
+👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **6.75** (Unibet) · prob 17% vs casas 13% · ventaja +16%
+
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 117.515 partidos)  
+Goles esperados: dirowe 2.77 · Smetana 3.60  
+Ganador: dirowe 28% · empate 17% · Smetana 55%  
+Total: más de 6.5 goles 45% · menos 55%  
+Hándicap Smetana: −1.5 39% · −2.5 25%  
+🔎 **Claves**  
+• Forma: dirowe ➖❌❌❌✅ | Smetana ❌✅✅➖❌  
+• Partidos: dirowe 1648 | Smetana 2157  
+• Liga: MLS  
+• Unibet: 1 3.15 · X 6.75 · 2 1.46 (sin margen 28%/13%/60%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.75 (+15%) · Paf España 6.75 (+15%)  
+
+## Frantsuz vs Grellz — 26/12 · 09:38
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana Grellz** @ **8.00** (Unibet) · prob 15% vs casas 11% · ventaja +18%
+
+- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 117.515 partidos)  
+Goles esperados: Frantsuz 4.75 · Grellz 3.08  
+Ganador: Frantsuz 73% · empate 12% · Grellz 15%  
+Total: más de 7.5 goles 52% · menos 48%  
+Hándicap Frantsuz: −1.5 52% · −2.5 38%  
+🔎 **Claves**  
+• Forma: Frantsuz ❌❌✅➖❌ | Grellz ❌❌❌❌❌  
+• Partidos: Frantsuz 1232 | Grellz 1577  
+• Liga: Champions League A 2x6  
+• Unibet: 1 1.15 · X 6.40 · 2 8.00 (sin margen 76%/14%/11%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 8.00 (+18%) · Paf España 8.00 (+18%)  
 
