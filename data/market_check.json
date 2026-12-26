@@ -1,14 +1,14 @@
 {
  "nba": {
   "ganador": {
-   "n": 1477,
-   "ll_modelo": 0.615,
-   "ll_mercado": 0.5834,
+   "n": 1480,
+   "ll_modelo": 0.6151,
+   "ll_mercado": 0.5835,
    "w_opt": 0.0,
-   "ll_2a_mitad_w_opt": 0.5569,
-   "ll_2a_mitad_mercado": 0.5569,
+   "ll_2a_mitad_w_opt": 0.558,
+   "ll_2a_mitad_mercado": 0.558,
    "modelo_menos_mercado_2a": [
-    0.0415,
+    0.0412,
     0.008
    ],
    "roi_bot_w05": [
@@ -23,14 +23,14 @@
    ]
   },
   "hándicap": {
-   "n": 1477,
-   "ll_modelo": 0.7246,
-   "ll_mercado": 0.6927,
+   "n": 1480,
+   "ll_modelo": 0.7247,
+   "ll_mercado": 0.6928,
    "w_opt": 0.0,
-   "ll_2a_mitad_w_opt": 0.6929,
-   "ll_2a_mitad_mercado": 0.6929,
+   "ll_2a_mitad_w_opt": 0.693,
+   "ll_2a_mitad_mercado": 0.693,
    "modelo_menos_mercado_2a": [
-    0.036,
+    0.0357,
     0.0093
    ],
    "roi_bot_w05": [
@@ -45,8 +45,8 @@
    ]
   },
   "totales": {
-   "n": 1476,
-   "ll_modelo": 0.72,
+   "n": 1479,
+   "ll_modelo": 0.7201,
    "ll_mercado": 0.6927,
    "w_opt": 0.0,
    "ll_2a_mitad_w_opt": 0.6922,
@@ -56,9 +56,9 @@
     0.0091
    ],
    "roi_bot_w05": [
-    -0.0566,
-    0.0395,
-    585
+    -0.0582,
+    0.0394,
+    586
    ],
    "roi_2a_mitad_w_opt": [
     0.0,
@@ -252,41 +252,19 @@
   },
   "hándicap": {
    "n": 620,
-   "ll_modelo": 0.7769,
+   "ll_modelo": 0.7768,
    "ll_mercado": 0.692,
    "w_opt": 0.0,
    "ll_2a_mitad_w_opt": 0.6905,
    "ll_2a_mitad_mercado": 0.6905,
    "modelo_menos_mercado_2a": [
-    0.0511,
+    0.051,
     0.0184
    ],
    "roi_bot_w05": [
-    -0.1112,
-    0.0526,
-    320
-   ],
-   "roi_2a_mitad_w_opt": [
-    0.0,
-    1.0,
-    0
-   ]
-  },
-  "totales": {
-   "n": 620,
-   "ll_modelo": 0.7255,
-   "ll_mercado": 0.6947,
-   "w_opt": 0.0,
-   "ll_2a_mitad_w_opt": 0.6953,
-   "ll_2a_mitad_mercado": 0.6953,
-   "modelo_menos_mercado_2a": [
-    0.0352,
-    0.0147
-   ],
-   "roi_bot_w05": [
-    -0.0364,
-    0.0652,
-    217
+    -0.1081,
+    0.0525,
+    321
    ],
    "roi_2a_mitad_w_opt": [
     0.0,
