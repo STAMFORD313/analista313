@@ -6800,7 +6800,10 @@
     "away": "Leyton Orient",
     "txt": "Gana MK Dons",
     "odds": 1.78,
-    "p": 0.5766
+    "p": 0.5766,
+    "ok": true,
+    "por": "ganó MK Dons, acabó 3-1",
+    "clv": -0.086
    },
    {
     "src": "espn:nfl",
