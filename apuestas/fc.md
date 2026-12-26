@@ -1,82 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 26/12/2026 22:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## steeffant vs trisedmice — 26/12 · 22:32
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana trisedmice** @ **2.20** (Unibet) · prob 62% vs casas 40% · ventaja +37%
-
-- ❌ Valor: ventaja +37% (mín. 17% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 118.197 partidos)  
-Goles esperados: steeffant 3.40 · trisedmice 4.62  
-Ganador: steeffant 23% · empate 14% · trisedmice 62%  
-Total: más de 8.5 goles 41% · menos 59%  
-Hándicap trisedmice: −1.5 46% · −2.5 32%  
-🔎 **Claves**  
-• Forma: steeffant ✅✅❌❌✅ | trisedmice ✅✅✅✅✅  
-• Partidos: steeffant 1422 | trisedmice 568  
-• Liga: Champions League B 2x6  
-• Unibet: 1 1.95 · X 5.75 · 2 2.20 (sin margen 45%/15%/40%) · ventaja +37%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.20 (+37%) · Paf España 2.20 (+37%)  
-
-## Tesla vs Maxa — 26/12 · 22:40
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Maxa** @ **2.95** (Unibet) · prob 39% vs casas 30% · ventaja +15%
-
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 118.224 partidos)  
-Goles esperados: Tesla 3.13 · Maxa 3.11  
-Ganador: Tesla 43% · empate 18% · Maxa 39%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap Tesla: −1.5 27% · −2.5 16%  
-🔎 **Claves**  
-• Forma: Tesla ➖✅✅❌➖ | Maxa ✅❌❌❌❌  
-• Partidos: Tesla 1772 | Maxa 1689  
-• Liga: LaLiga  
-• Unibet: 1 1.71 · X 4.60 · 2 2.95 (sin margen 51%/19%/30%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.95 (+15%) · Paf España 2.95 (+15%)  
-
-## Simaponika vs goldfer — 26/12 · 22:43
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana goldfer** @ **1.66** (Unibet) · prob 64% vs casas 53% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 118.197 partidos)  
-Goles esperados: Simaponika 1.74 · goldfer 2.78  
-Ganador: Simaponika 17% · empate 18% · goldfer 64%  
-Total: más de 4.5 goles 47% · menos 53%  
-Hándicap goldfer: −1.5 40% · −2.5 24%  
-🔎 **Claves**  
-• Forma: Simaponika ➖✅✅➖✅ | goldfer ✅➖✅❌✅  
-• Partidos: Simaponika 2009 | goldfer 936  
-• Liga: World Cup A  
-• Unibet: 1 3.10 · X 4.70 · 2 1.66 (sin margen 28%/19%/53%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.66 (+7%) · Paf España 1.66 (+7%)  
-
-## Skif vs Kholys — 26/12 · 22:58
-
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana Skif** @ **3.65** (Unibet) · prob 30% vs casas 24% · ventaja +8%
-
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 118.224 partidos)  
-Goles esperados: Skif 2.97 · Kholys 3.44  
-Ganador: Skif 30% · empate 17% · Kholys 53%  
-Total: más de 6.5 goles 46% · menos 54%  
-Hándicap Kholys: −1.5 34% · −2.5 21%  
-🔎 **Claves**  
-• Forma: Skif ✅➖❌✅❌ | Kholys ✅❌✅❌❌  
-• Partidos: Skif 1116 | Kholys 918  
-• Liga: Portugal Primera  
-• Unibet: 1 3.65 · X 4.40 · 2 1.57 (sin margen 24%/20%/56%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.65 (+8%) · Paf España 3.65 (+8%)  
+Actualizado 26/12/2026 22:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Taz vs Maxa — 26/12 · 23:04
 
@@ -96,4 +20,42 @@ Hándicap Maxa: −1.5 33% · −2.5 20%
 • Liga: LaLiga  
 • Unibet: 1 2.00 · X 4.50 · 2 2.38 (sin margen 44%/19%/37%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.38 (+12%) · Paf España 2.38 (+12%)  
+
+## Kosta vs k0mych — 26/12 · 23:18
+
+👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Gana k0mych** @ **1.90** (Unibet) · prob 59% vs casas 46% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 118.250 partidos)  
+Goles esperados: Kosta 4.16 · k0mych 5.25  
+Ganador: Kosta 27% · empate 14% · k0mych 59%  
+Total: más de 9.5 goles 47% · menos 53%  
+Hándicap k0mych: −1.5 44% · −2.5 32%  
+🔎 **Claves**  
+• Forma: Kosta ❌❌❌❌❌ | k0mych ✅❌❌❌✅  
+• Partidos: Kosta 572 | k0mych 607  
+• Liga: Argentina Super League 2x6  
+• Unibet: 1 2.18 · X 6.75 · 2 1.90 (sin margen 40%/13%/46%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.90 (+12%) · Paf España 1.90 (+12%)  
+
+## hrk vs KravaRK — 26/12 · 23:22
+
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana KravaRK** @ **3.70** (Unibet) · prob 32% vs casas 24% · ventaja +19%
+
+- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 118.250 partidos)  
+Goles esperados: hrk 3.07 · KravaRK 2.78  
+Ganador: hrk 49% · empate 19% · KravaRK 32%  
+Total: más de 5.5 goles 53% · menos 47%  
+Hándicap hrk: −1.5 30% · −2.5 18%  
+🔎 **Claves**  
+• Forma: hrk ✅✅✅❌✅ | KravaRK ✅✅✅❌✅  
+• Partidos: hrk 1441 | KravaRK 909  
+• Liga: Portugal Primera  
+• Unibet: 1 1.65 · X 3.75 · 2 3.70 (sin margen 53%/23%/24%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.70 (+19%) · Paf España 3.70 (+19%)  
 

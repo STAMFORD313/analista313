@@ -1,56 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 26/12/2026 22:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Indianapolis Colts vs Cincinnati Bengals — 26/12 · 22:30
-
-👀 candidata · 🏈 NFL · **Más de 53.5 puntos** @ **1.84** (DraftKings) · prob 52% vs casas 52% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **50.3** puntos · línea 53.5  
-Más 52% · Menos 48%  
-🔎 **Claves**  
-• Forma: Indianapolis Colts ✅❌❌✅❌ | Cincinnati Bengals ❌✅❌✅❌  
-• H2H: 9 desde 2017: 6-3  
-• Bajas: Indianapolis Colts: 5 fuera, 20 duda (Akeem Davis-Gaither, CJ Allen, Grover Stewart); Cincinnati Bengals: 3 fuera, 22 duda (Cedric Johnson, Swayze Bozeman, Oren Burks)  
-🧩 Combinada: Gana Indianapolis Colts + Más de 53.5 puntos → prob. 14%, cuota justa 7.18  
-🎯 No simulada (NFL): cuota DraftKings aprox. 6.83 (producto de piernas) · prob. 14% · ventaja -5%  
-
-## Indianapolis Colts vs Cincinnati Bengals — 26/12 · 22:30
-
-👀 candidata · 🏈 NFL · **Indianapolis Colts +7** @ **1.92** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Indianapolis Colts cubre +7 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Indianapolis Colts ✅❌❌✅❌ | Cincinnati Bengals ❌✅❌✅❌  
-• H2H: 9 desde 2017: 6-3  
-• Bajas: Indianapolis Colts: 5 fuera, 20 duda (Akeem Davis-Gaither, CJ Allen, Grover Stewart); Cincinnati Bengals: 3 fuera, 22 duda (Cedric Johnson, Swayze Bozeman, Oren Burks)  
-🧩 Combinada: Gana Indianapolis Colts + Más de 53.5 puntos → prob. 14%, cuota justa 7.18  
-🎯 No simulada (NFL): cuota DraftKings aprox. 6.83 (producto de piernas) · prob. 14% · ventaja -5%  
-
-## Indianapolis Colts vs Cincinnati Bengals — 26/12 · 22:30
-
-👀 candidata · 🏈 NFL · **Gana Indianapolis Colts** @ **3.71** (DraftKings) · prob 26% vs casas 26% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 3.362 partidos y bajas)  
-Gana Indianapolis Colts 26% · Gana Cincinnati Bengals 74%  
-Casas: Indianapolis Colts 26% · Cincinnati Bengals 74%  
-Hándicap CIN -7 · Total puntos 53.5  
-🔎 **Claves**  
-• Forma: Indianapolis Colts ✅❌❌✅❌ | Cincinnati Bengals ❌✅❌✅❌  
-• H2H: 9 desde 2017: 6-3  
-• Bajas: Indianapolis Colts: 5 fuera, 20 duda (Akeem Davis-Gaither, CJ Allen, Grover Stewart); Cincinnati Bengals: 3 fuera, 22 duda (Cedric Johnson, Swayze Bozeman, Oren Burks)  
-• Favorito de las casas: Cincinnati Bengals @ 1.30  
-🧩 Combinada: Gana Indianapolis Colts + Más de 53.5 puntos → prob. 14%, cuota justa 7.18  
-🎯 No simulada (NFL): cuota DraftKings aprox. 6.83 (producto de piernas) · prob. 14% · ventaja -5%  
+Actualizado 26/12/2026 22:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Central Michigan Chippewas vs Marshall Thundering Herd — 26/12 · 23:30
 
