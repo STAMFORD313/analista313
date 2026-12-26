@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 26/12/2026 21:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 26/12/2026 22:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Indianapolis Colts vs Cincinnati Bengals — 26/12 · 22:30
 
