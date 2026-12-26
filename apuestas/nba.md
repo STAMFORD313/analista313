@@ -1,6 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 26/12/2026 02:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 26/12/2026 02:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Golden State Warriors vs Denver Nuggets — 26/12 · 04:30
 
