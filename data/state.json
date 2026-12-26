@@ -768,9 +768,6 @@
   "cbb|2026-12-29|Idaho State Bengals|Northwest Indian RedHawks",
   "cbb|2026-12-29|UC Davis Aggies|Pacific Union Pioneers",
   "cbb|2026-12-29|Washington Huskies|Cornell Big Red",
-  "fc|2438276",
-  "fc|2438282",
-  "fc|2438281",
   "fc|2437937",
   "fc|2438286",
   "fc|2438073",
@@ -1770,7 +1767,10 @@
   "fc|2450129",
   "fc|2450133",
   "fc|2451896",
-  "fc|2449173"
+  "fc|2449173",
+  "fc|2450516",
+  "fc|2450756",
+  "fc|2450758"
  ],
  "signals": [
   {
@@ -29236,6 +29236,41 @@
    "result": true,
    "close_p": null,
    "logged": true
+  },
+  {
+   "market": "A",
+   "pick": "RuBIX",
+   "odds": 2.06,
+   "book": "Unibet",
+   "implied": 0.423,
+   "edge": 0.163,
+   "sin_stake": true,
+   "p": 0.565,
+   "key": "fc|2450516",
+   "match": "SPACE vs RuBIX",
+   "start": "2026-12-26T05:45:00+00:00",
+   "league": "🎮⚽ FC 27 · World Cup A",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 117.360 partidos)",
+    "Goles esperados: SPACE 2.72 · RuBIX 3.59",
+    "Ganador: SPACE 26% · empate 17% · RuBIX 56%",
+    "Total: más de 6.5 goles 44% · menos 56%",
+    "Hándicap RuBIX: −1.5 39% · −2.5 25%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: SPACE ✅✅➖❌❌ | RuBIX ✅❌❌❌✅",
+    "• Partidos: SPACE 736 | RuBIX 1056",
+    "• Liga: World Cup A",
+    "• Unibet: 1 2.48 · X 3.85 · 2 2.06 (sin margen 35%/23%/42%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.06 (+16%) · Paf España 2.06 (+16%)"
+   ],
+   "context": "EA FC Esoccer Battle SPACE vs RuBIX (World Cup A): goles esperados 2.72-3.59, 1X2 26%/17%/56%. Sin cuotas de casa.",
+   "captured": "2026-12-26T05:20",
+   "version": "fced954",
+   "bajas": "",
+   "considered": true,
+   "placed": false
   }
  ],
  "bank": {
