@@ -2619,3 +2619,4 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-25,Chicago Bears vs Green Bay Packers,nfl,2,0.1939,0,1,0.438,4.88,-0.055,0,,Gana Green Bay Packers + Menos de 48.5 puntos,1
 2026-12-25,Boston Celtics vs Miami Heat,nba,2,0.1686,0,1,0.415,5.56,-0.063,0,,Gana Miami Heat + Menos de 226.5 puntos,1
 2026-12-25,Los Angeles Lakers vs Philadelphia 76ers,nba,2,0.1388,0,1,0.3835,6.76,-0.061,0,,Gana Philadelphia 76ers + Menos de 226.5 puntos,10
+2026-12-25,Denver Broncos vs Buffalo Bills,nfl,2,0.1931,0,0,0.4375,4.89,-0.055,0,,Gana Denver Broncos + Más de 52.5 puntos,00

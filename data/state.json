@@ -768,9 +768,6 @@
   "cbb|2026-12-29|Idaho State Bengals|Northwest Indian RedHawks",
   "cbb|2026-12-29|UC Davis Aggies|Pacific Union Pioneers",
   "cbb|2026-12-29|Washington Huskies|Cornell Big Red",
-  "fc|2437109",
-  "fc|2437894",
-  "fc|2437039",
   "fc|2437897",
   "fc|2437901",
   "fc|2437829",
@@ -1770,7 +1767,10 @@
   "fc|2449138",
   "fc|2450096",
   "fc|2451882",
-  "fc|2449988"
+  "fc|2449988",
+  "fc|2451883",
+  "fc|2450100",
+  "fc|2450103"
  ],
  "signals": [
   {
@@ -5389,18 +5389,6 @@
    "pick": "Más de 226.5 puntos",
    "league": "🏀 NBA",
    "sport": "🏀",
-   "info": [
-    "📊 <b>Escenarios</b>: total esperado <b>223.0</b> puntos · línea 226.5",
-    "Más 50% · Menos 50%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Minnesota Timberwolves ✅✅❌❌❌ | Oklahoma City Thunder ✅✅✅❌✅",
-    "• H2H: 46 desde 2016: 24-22",
-    "• Bajas: Minnesota Timberwolves: 3 fuera, 2 duda (Anthony Edwards, Donte DiVincenzo, Joan Beringer); Oklahoma City Thunder: 7 fuera, 0 duda (Jaylin Williams, Alex Caruso, Ajay Mitchell)",
-    "",
-    "🧩 Combinada: Gana Oklahoma City Thunder + Menos de 226.5 puntos → prob. 21%, cuota justa 4.84",
-    "🎯 No simulada (NBA): cuota DraftKings aprox. 4.52 (producto de piernas) · prob. 21% · ventaja -7%"
-   ],
    "context": "Minnesota Timberwolves vs Oklahoma City Thunder (🏀 NBA). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 223.0 frente a línea 226.5. Forma Minnesota Timberwolves ✅✅❌❌❌, Oklahoma City Thunder ✅✅✅❌✅. H2H 46 desde 2016: 24-22. Bajas: Minnesota Timberwolves: 3 fuera, 2 duda (Anthony Edwards, Donte DiVincenzo, Joan Beringer); Oklahoma City Thunder: 7 fuera, 0 duda (Jaylin Williams, Alex Caruso, Ajay Mitchell).",
    "captured": "2026-12-23T00:11",
    "version": "5dce9d5",
@@ -5422,17 +5410,6 @@
    "pick": "Minnesota Timberwolves -3.5",
    "league": "🏀 NBA",
    "sport": "🏀",
-   "info": [
-    "📊 <b>Escenarios</b>: Minnesota Timberwolves cubre -3.5 con prob. 51% (casas 51%)",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Minnesota Timberwolves ✅✅❌❌❌ | Oklahoma City Thunder ✅✅✅❌✅",
-    "• H2H: 46 desde 2016: 24-22",
-    "• Bajas: Minnesota Timberwolves: 3 fuera, 2 duda (Anthony Edwards, Donte DiVincenzo, Joan Beringer); Oklahoma City Thunder: 7 fuera, 0 duda (Jaylin Williams, Alex Caruso, Ajay Mitchell)",
-    "",
-    "🧩 Combinada: Gana Oklahoma City Thunder + Menos de 226.5 puntos → prob. 21%, cuota justa 4.84",
-    "🎯 No simulada (NBA): cuota DraftKings aprox. 4.52 (producto de piernas) · prob. 21% · ventaja -7%"
-   ],
    "context": "Minnesota Timberwolves vs Oklahoma City Thunder (🏀 NBA). Hándicap Minnesota Timberwolves -3.5: margen esperado desde el Elo (gana Minnesota Timberwolves 61%). Forma Minnesota Timberwolves ✅✅❌❌❌, Oklahoma City Thunder ✅✅✅❌✅. H2H 46 desde 2016: 24-22. Bajas: Minnesota Timberwolves: 3 fuera, 2 duda (Anthony Edwards, Donte DiVincenzo, Joan Beringer); Oklahoma City Thunder: 7 fuera, 0 duda (Jaylin Williams, Alex Caruso, Ajay Mitchell).",
    "captured": "2026-12-23T00:11",
    "version": "5dce9d5",
@@ -5453,31 +5430,6 @@
    "start": "2026-12-26T01:00Z",
    "league": "🏀 NBA",
    "sport": "🏀",
-   "info": [
-    "📊 <b>Escenarios</b> (Elo con 14.037 partidos y bajas)",
-    "Gana Minnesota Timberwolves 61% · Gana Oklahoma City Thunder 39%",
-    "Casas: Minnesota Timberwolves 60% · Oklahoma City Thunder 40%",
-    "Hándicap MIN -3.5 · Total puntos 226.5",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Minnesota Timberwolves ✅✅❌❌❌ | Oklahoma City Thunder ✅✅✅❌✅",
-    "• H2H: 46 desde 2016: 24-22",
-    "• Bajas: Minnesota Timberwolves: 3 fuera, 2 duda (Anthony Edwards, Donte DiVincenzo, Joan Beringer); Oklahoma City Thunder: 7 fuera, 0 duda (Jaylin Williams, Alex Caruso, Ajay Mitchell)",
-    "• Favorito de las casas: Minnesota Timberwolves @ 1.61",
-    "",
-    "🏀 <b>Props esperados</b> (pts · reb · ast · triples; rango 80 %; mejor que la media de sus 10 últimos: log-loss puntos 0.6872→0.661; solo referencia)",
-    "Jaden McDaniels (Timberwolves, 35 min): 17.7 (7-30) pts · 6.6 (3-11) reb · 3.9 (1-7) ast · 1.6 (0-4) 3p",
-    "Ayo Dosunmu (Timberwolves, 34 min): 18.4 (7-31) pts · 4.5 (2-8) reb · 3.7 (1-7) ast · 2.1 (0-4) 3p",
-    "Jonathan Kuminga (Timberwolves, 33 min): 15.6 (6-27) pts · 5.6 (2-10) reb · 2.6 (1-5) ast · 1.7 (0-4) 3p",
-    "Rudy Gobert (Timberwolves, 33 min): 10.2 (4-18) pts · 10.1 (5-16) reb · 2.4 (0-5) ast · 0.1 (0-1) 3p",
-    "Shai Gilgeous-Alexander (Thunder, 35 min): 29.5 (12-49) pts · 4.2 (1-7) reb · 5.9 (2-10) ast · 2.0 (0-4) 3p",
-    "Jared McCain (Thunder, 30 min): 16.3 (6-28) pts · 3.0 (1-6) reb · 2.0 (0-4) ast · 2.6 (0-5) 3p",
-    "Isaiah Hartenstein (Thunder, 29 min): 9.3 (3-16) pts · 11.0 (5-17) reb · 3.7 (1-7) ast · 0.2 (0-1) 3p",
-    "Aday Mara (Thunder, 27 min): 12.9 (5-22) pts · 8.4 (4-14) reb · 2.4 (0-5) ast · 0.2 (0-1) 3p",
-    "",
-    "🧩 Combinada: Gana Oklahoma City Thunder + Menos de 226.5 puntos → prob. 21%, cuota justa 4.84",
-    "🎯 No simulada (NBA): cuota DraftKings aprox. 4.52 (producto de piernas) · prob. 21% · ventaja -7%"
-   ],
    "context": "Minnesota Timberwolves vs Oklahoma City Thunder (🏀 NBA, baloncesto). Modelo Elo con 10 años de historial ajustado por bajas: Minnesota Timberwolves 61%, Oklahoma City Thunder 39%. Cuotas DraftKings 1.613/2.37, hándicap MIN -3.5, total 226.5. Forma Minnesota Timberwolves ✅✅❌❌❌, Oklahoma City Thunder ✅✅✅❌✅. H2H 46 desde 2016: 24-22. Bajas Minnesota Timberwolves: Terrence Shannon Jr. duda; Bones Hyland duda; Anthony Edwards lesionado; Donte DiVincenzo lesionado; Joan Beringer lesionado. Bajas Oklahoma City Thunder: Jaylin Williams lesionado; Alex Caruso lesionado; Ajay Mitchell lesionado; Jalen Williams lesionado; Thomas Sorber lesionado; Cason Wallace lesionado; Chet Holmgren lesionado.",
    "captured": "2026-12-23T00:11",
    "version": "5dce9d5",
@@ -5691,7 +5643,11 @@
    "version": "5dce9d5",
    "bajas": "Denver Broncos: 1 fuera, 24 duda (Caleb Lohner); Buffalo Bills: 2 fuera, 23 duda (Joshua Palmer, Dee Alford)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "20-24",
+   "close_p": 0.5171,
+   "logged": true
   },
   {
    "market": "sph",
@@ -5712,7 +5668,11 @@
    "version": "5dce9d5",
    "bajas": "Denver Broncos: 1 fuera, 24 duda (Caleb Lohner); Buffalo Bills: 2 fuera, 23 duda (Joshua Palmer, Dee Alford)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "20-24",
+   "close_p": 0.5023,
+   "logged": true
   },
   {
    "market": "home",
@@ -5732,7 +5692,11 @@
    "version": "5dce9d5",
    "bajas": "Denver Broncos: 1 fuera, 24 duda (Caleb Lohner); Buffalo Bills: 2 fuera, 23 duda (Joshua Palmer, Dee Alford)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "20-24",
+   "close_p": 0.3946,
+   "logged": true
   },
   {
    "market": "over",
@@ -29203,26 +29167,16 @@
    "start": "2026-12-26T01:00:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 117.172 partidos)",
-    "Goles esperados: Maxa 3.32 · Ganger_29 2.47",
-    "Ganador: Maxa 57% · empate 18% · Ganger_29 26%",
-    "Total: más de 5.5 goles 52% · menos 48%",
-    "Hándicap Maxa: −1.5 39% · −2.5 24%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Maxa ✅❌➖✅✅ | Ganger_29 ❌❌➖✅❌",
-    "• Partidos: Maxa 1669 | Ganger_29 1635",
-    "• Liga: World Cup B",
-    "• Unibet: 1 1.86 · X 3.80 · 2 2.90 (sin margen 47%/23%/30%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.86 (+5%) · Paf España 1.86 (+5%)"
-   ],
    "context": "EA FC Esoccer Battle Maxa vs Ganger_29 (World Cup B): goles esperados 3.32-2.47, 1X2 57%/18%/26%. Sin cuotas de casa.",
    "captured": "2026-12-26T00:48",
    "version": "2ef5edb",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "0-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -29253,6 +29207,41 @@
    "context": "EA FC Esoccer Battle zaha vs Kosta (LaLiga 2x6): goles esperados 7.89-3.21, 1X2 93%/4%/3%. Sin cuotas de casa.",
    "captured": "2026-12-26T00:48",
    "version": "2ef5edb",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Pavlinho19",
+   "odds": 2.8,
+   "book": "Unibet",
+   "implied": 0.314,
+   "edge": 0.106,
+   "sin_stake": true,
+   "p": 0.395,
+   "key": "fc|2451883",
+   "match": "Maxa vs Pavlinho19",
+   "start": "2026-12-26T01:24:00+00:00",
+   "league": "🎮⚽ FC 27 · World Cup B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 117.191 partidos)",
+    "Goles esperados: Maxa 2.64 · Pavlinho19 2.61",
+    "Ganador: Maxa 40% · empate 20% · Pavlinho19 39%",
+    "Total: más de 5.5 goles 43% · menos 57%",
+    "Hándicap Maxa: −1.5 25% · −2.5 13%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Maxa ➖✅✅✅❌ | Pavlinho19 ➖❌❌✅✅",
+    "• Partidos: Maxa 1671 | Pavlinho19 1654",
+    "• Liga: World Cup B",
+    "• Unibet: 1 1.75 · X 4.75 · 2 2.80 (sin margen 50%/18%/31%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.80 (+11%) · Paf España 2.80 (+11%)"
+   ],
+   "context": "EA FC Esoccer Battle Maxa vs Pavlinho19 (World Cup B): goles esperados 2.64-2.61, 1X2 40%/20%/39%. Sin cuotas de casa.",
+   "captured": "2026-12-26T01:13",
+   "version": "93f9b9b",
    "bajas": "",
    "considered": true,
    "placed": false
@@ -29790,42 +29779,6 @@
    "lines": [
     "🧩 Combinada: Gana Golden State Warriors + Más de 235.5 puntos → prob. 24%, cuota justa 4.12",
     "🎯 No simulada (NBA): cuota DraftKings aprox. 3.85 (producto de piernas) · prob. 24% · ventaja -7%"
-   ]
-  },
-  "nfl|2026-12-25|Denver Broncos|Buffalo Bills": {
-   "match": "Denver Broncos vs Buffalo Bills",
-   "start": "2026-12-25T21:30Z",
-   "combos": [
-    {
-     "kind": "nfl",
-     "p": 0.1931,
-     "odds": 4.89,
-     "edge": -0.055,
-     "legs": [
-      {
-       "var": "win_home",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.378,
-       "odds": 2.54,
-       "text": "Gana Denver Broncos"
-      },
-      {
-       "var": "total_t",
-       "sign": 1,
-       "line": 52.5,
-       "p": 0.497,
-       "odds": 1.926,
-       "text": "Más de 52.5 puntos"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana Denver Broncos + Más de 52.5 puntos → prob. 19%, cuota justa 5.18",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.89 (producto de piernas) · prob. 19% · ventaja -6%"
    ]
   },
   "nfl|2026-12-26|Seattle Seahawks|Los Angeles Rams": {
@@ -37493,7 +37446,7 @@
   "E0|2026-12-27|Crystal Palace|Arsenal"
  ],
  "paper_sent": "2026-12-25T01:36:40.153284+00:00",
- "sgp_res_n": 2620,
+ "sgp_res_n": 2621,
  "nba_props_ok": [
   "nba|2026-11-11|Portland Trail Blazers|Oklahoma City Thunder",
   "nba|2026-11-11|Phoenix Suns|LA Clippers",

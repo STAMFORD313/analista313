@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 26/12/2026 01:48 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Maxa vs Ganger_29 — 26/12 · 02:00
-
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Maxa** @ **1.86** (Unibet) · prob 56% vs casas 47% · ventaja +5%
-
-- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 117.172 partidos)  
-Goles esperados: Maxa 3.32 · Ganger_29 2.47  
-Ganador: Maxa 57% · empate 18% · Ganger_29 26%  
-Total: más de 5.5 goles 52% · menos 48%  
-Hándicap Maxa: −1.5 39% · −2.5 24%  
-🔎 **Claves**  
-• Forma: Maxa ✅❌➖✅✅ | Ganger_29 ❌❌➖✅❌  
-• Partidos: Maxa 1669 | Ganger_29 1635  
-• Liga: World Cup B  
-• Unibet: 1 1.86 · X 3.80 · 2 2.90 (sin margen 47%/23%/30%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.86 (+5%) · Paf España 1.86 (+5%)  
+Actualizado 26/12/2026 02:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## v1zzy vs goldfer — 26/12 · 02:15
 
@@ -38,6 +19,25 @@ Hándicap goldfer: −1.5 51% · −2.5 32%
 • Partidos: v1zzy 369 | goldfer 917  
 • Liga: Champions League B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Maxa vs Pavlinho19 — 26/12 · 02:24
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Pavlinho19** @ **2.80** (Unibet) · prob 40% vs casas 31% · ventaja +11%
+
+- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 117.191 partidos)  
+Goles esperados: Maxa 2.64 · Pavlinho19 2.61  
+Ganador: Maxa 40% · empate 20% · Pavlinho19 39%  
+Total: más de 5.5 goles 43% · menos 57%  
+Hándicap Maxa: −1.5 25% · −2.5 13%  
+🔎 **Claves**  
+• Forma: Maxa ➖✅✅✅❌ | Pavlinho19 ➖❌❌✅✅  
+• Partidos: Maxa 1671 | Pavlinho19 1654  
+• Liga: World Cup B  
+• Unibet: 1 1.75 · X 4.75 · 2 2.80 (sin margen 50%/18%/31%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.80 (+11%) · Paf España 2.80 (+11%)  
 
 ## nicky vs zaha — 26/12 · 02:50
 
