@@ -1,56 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 26/12/2026 02:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Seattle Seahawks vs Los Angeles Rams — 26/12 · 02:15
-
-👀 candidata · 🏈 NFL · **Más de 40.5 puntos** @ **1.89** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **44.5** puntos · línea 40.5  
-Más 51% · Menos 49%  
-🔎 **Claves**  
-• Forma: Seattle Seahawks ✅❌✅✅✅ | Los Angeles Rams ✅✅❌❌✅  
-• H2H: 21 desde 2016: 9-12  
-• Bajas: Seattle Seahawks: 3 fuera, 22 duda (Julian Neal, George Holani, Ty Okada); Los Angeles Rams: 3 fuera, 22 duda (Davante Adams, Warren McClendon Jr., Puka Nacua)  
-🧩 Combinada: Gana Los Angeles Rams + Menos de 40.5 puntos → prob. 19%, cuota justa 5.37  
-🎯 No simulada (NFL): cuota DraftKings aprox. 5.07 (producto de piernas) · prob. 19% · ventaja -6%  
-
-## Seattle Seahawks vs Los Angeles Rams — 26/12 · 02:15
-
-👀 candidata · 🏈 NFL · **Seattle Seahawks -3.5** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Seattle Seahawks cubre -3.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Seattle Seahawks ✅❌✅✅✅ | Los Angeles Rams ✅✅❌❌✅  
-• H2H: 21 desde 2016: 9-12  
-• Bajas: Seattle Seahawks: 3 fuera, 22 duda (Julian Neal, George Holani, Ty Okada); Los Angeles Rams: 3 fuera, 22 duda (Davante Adams, Warren McClendon Jr., Puka Nacua)  
-🧩 Combinada: Gana Los Angeles Rams + Menos de 40.5 puntos → prob. 19%, cuota justa 5.37  
-🎯 No simulada (NFL): cuota DraftKings aprox. 5.07 (producto de piernas) · prob. 19% · ventaja -6%  
-
-## Seattle Seahawks vs Los Angeles Rams — 26/12 · 02:15
-
-👀 candidata · 🏈 NFL · **Gana Seattle Seahawks** @ **1.52** (DraftKings) · prob 63% vs casas 63% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 3.362 partidos y bajas)  
-Gana Seattle Seahawks 57% · Gana Los Angeles Rams 43%  
-Casas: Seattle Seahawks 63% · Los Angeles Rams 37%  
-Hándicap SEA -3.5 · Total puntos 40.5  
-🔎 **Claves**  
-• Forma: Seattle Seahawks ✅❌✅✅✅ | Los Angeles Rams ✅✅❌❌✅  
-• H2H: 21 desde 2016: 9-12  
-• Bajas: Seattle Seahawks: 3 fuera, 22 duda (Julian Neal, George Holani, Ty Okada); Los Angeles Rams: 3 fuera, 22 duda (Davante Adams, Warren McClendon Jr., Puka Nacua)  
-• Favorito de las casas: Seattle Seahawks @ 1.52  
-🧩 Combinada: Gana Los Angeles Rams + Menos de 40.5 puntos → prob. 19%, cuota justa 5.37  
-🎯 No simulada (NFL): cuota DraftKings aprox. 5.07 (producto de piernas) · prob. 19% · ventaja -6%  
+Actualizado 26/12/2026 02:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Northwestern Wildcats vs Virginia Cavaliers — 26/12 · 18:00
 

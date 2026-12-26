@@ -1,24 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 26/12/2026 02:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## v1zzy vs goldfer — 26/12 · 02:15
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana goldfer** @ **1.30** (cuota justa (sin casa)) · prob 77% vs casas 77% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 117.150 partidos)  
-Goles esperados: v1zzy 1.46 · goldfer 3.06  
-Ganador: v1zzy 9% · empate 14% · goldfer 77%  
-Total: más de 4.5 goles 47% · menos 53%  
-Hándicap goldfer: −1.5 51% · −2.5 32%  
-🔎 **Claves**  
-• Forma: v1zzy ❌✅➖❌❌ | goldfer ✅➖✅➖✅  
-• Partidos: v1zzy 369 | goldfer 917  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+Actualizado 26/12/2026 02:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Maxa vs Pavlinho19 — 26/12 · 02:24
 
