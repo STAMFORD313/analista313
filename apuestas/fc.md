@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 26/12/2026 22:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 26/12/2026 23:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Taz vs Maxa — 26/12 · 23:04
+## Maxa vs Ganger_29 — 26/12 · 23:28
 
-👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Maxa** @ **2.38** (Unibet) · prob 47% vs casas 37% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Maxa** @ **1.93** (Unibet) · prob 55% vs casas 45% · ventaja +7%
 
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 118.224 partidos)  
-Goles esperados: Taz 3.07 · Maxa 3.49  
-Ganador: Taz 35% · empate 18% · Maxa 47%  
-Total: más de 6.5 goles 48% · menos 52%  
-Hándicap Maxa: −1.5 33% · −2.5 20%  
-🔎 **Claves**  
-• Forma: Taz ❌❌✅✅❌ | Maxa ✅❌❌❌❌  
-• Partidos: Taz 1749 | Maxa 1689  
-• Liga: LaLiga  
-• Unibet: 1 2.00 · X 4.50 · 2 2.38 (sin margen 44%/19%/37%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.38 (+12%) · Paf España 2.38 (+12%)  
-
-## Kosta vs k0mych — 26/12 · 23:18
-
-👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Gana k0mych** @ **1.90** (Unibet) · prob 59% vs casas 46% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 118.250 partidos)  
-Goles esperados: Kosta 4.16 · k0mych 5.25  
-Ganador: Kosta 27% · empate 14% · k0mych 59%  
-Total: más de 9.5 goles 47% · menos 53%  
-Hándicap k0mych: −1.5 44% · −2.5 32%  
+📊 **Escenarios** (Poisson por jugador, 118.271 partidos)  
+Goles esperados: Maxa 3.21 · Ganger_29 2.53  
+Ganador: Maxa 55% · empate 18% · Ganger_29 26%  
+Total: más de 5.5 goles 51% · menos 49%  
+Hándicap Maxa: −1.5 36% · −2.5 22%  
 🔎 **Claves**  
-• Forma: Kosta ❌❌❌❌❌ | k0mych ✅❌❌❌✅  
-• Partidos: Kosta 572 | k0mych 607  
-• Liga: Argentina Super League 2x6  
-• Unibet: 1 2.18 · X 6.75 · 2 1.90 (sin margen 40%/13%/46%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.90 (+12%) · Paf España 1.90 (+12%)  
+• Forma: Maxa ❌✅✅✅❌ | Ganger_29 ✅❌❌❌✅  
+• Partidos: Maxa 1693 | Ganger_29 1659  
+• Liga: LaLiga  
+• Unibet: 1 1.93 · X 3.90 · 2 2.65 (sin margen 45%/22%/33%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.93 (+7%) · Paf España 1.93 (+7%)  
 
-## hrk vs KravaRK — 26/12 · 23:22
+## kirman vs Kholys — 26/12 · 23:46
 
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana KravaRK** @ **3.70** (Unibet) · prob 32% vs casas 24% · ventaja +19%
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana kirman** @ **2.12** (Unibet) · prob 51% vs casas 41% · ventaja +8%
 
-- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 118.250 partidos)  
-Goles esperados: hrk 3.07 · KravaRK 2.78  
-Ganador: hrk 49% · empate 19% · KravaRK 32%  
-Total: más de 5.5 goles 53% · menos 47%  
-Hándicap hrk: −1.5 30% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 118.271 partidos)  
+Goles esperados: kirman 3.30 · Kholys 2.61  
+Ganador: kirman 51% · empate 18% · Kholys 31%  
+Total: más de 5.5 goles 54% · menos 46%  
+Hándicap kirman: −1.5 36% · −2.5 22%  
 🔎 **Claves**  
-• Forma: hrk ✅✅✅❌✅ | KravaRK ✅✅✅❌✅  
-• Partidos: hrk 1441 | KravaRK 909  
+• Forma: kirman ❌✅✅✅✅ | Kholys ❌❌❌❌✅  
+• Partidos: kirman 1287 | Kholys 922  
 • Liga: Portugal Primera  
-• Unibet: 1 1.65 · X 3.75 · 2 3.70 (sin margen 53%/23%/24%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.70 (+19%) · Paf España 3.70 (+19%)  
+• Unibet: 1 2.12 · X 4.30 · 2 2.25 (sin margen 41%/20%/39%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.12 (+7%) · Paf España 2.12 (+7%)  
+
+## hrk vs kirman — 26/12 · 23:58
+
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana kirman** @ **2.95** (Unibet) · prob 42% vs casas 30% · ventaja +24%
+
+- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 118.271 partidos)  
+Goles esperados: hrk 2.67 · kirman 3.10  
+Ganador: hrk 39% · empate 19% · kirman 42%  
+Total: más de 5.5 goles 52% · menos 48%  
+Hándicap kirman: −1.5 32% · −2.5 19%  
+🔎 **Claves**  
+• Forma: hrk ✅❌✅❌✅ | kirman ❌✅✅✅✅  
+• Partidos: hrk 1443 | kirman 1287  
+• Liga: Portugal Primera  
+• Unibet: 1 1.68 · X 4.90 · 2 2.95 (sin margen 52%/18%/30%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.95 (+24%) · Paf España 2.95 (+24%)  
 
