@@ -768,9 +768,6 @@
   "cbb|2026-12-29|Idaho State Bengals|Northwest Indian RedHawks",
   "cbb|2026-12-29|UC Davis Aggies|Pacific Union Pioneers",
   "cbb|2026-12-29|Washington Huskies|Cornell Big Red",
-  "fc|2438334",
-  "fc|2438030",
-  "fc|2437188",
   "fc|2437191",
   "fc|2438338",
   "fc|2438243",
@@ -1770,7 +1767,10 @@
   "fc|2450976",
   "fc|2450675",
   "fc|2451174",
-  "fc|2450979"
+  "fc|2450979",
+  "fc|2451217",
+  "fc|2451216",
+  "fc|2450842"
  ],
  "signals": [
   {
@@ -29089,7 +29089,11 @@
    "version": "6ffab09",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-5",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -29349,6 +29353,41 @@
    "context": "Fulham vs Brighton: menos de 2.5 goles, valor contra Pinnacle.",
    "captured": "2026-12-26T14:17",
    "version": "98f71a5",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "Animal",
+   "odds": 1.85,
+   "book": "Unibet",
+   "implied": 0.471,
+   "edge": 0.063,
+   "sin_stake": true,
+   "p": 0.575,
+   "key": "fc|2451217",
+   "match": "Animal vs llulle",
+   "start": "2026-12-26T14:40:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 117.842 partidos)",
+    "Goles esperados: Animal 3.38 · llulle 2.55",
+    "Ganador: Animal 57% · empate 18% · llulle 25%",
+    "Total: más de 5.5 goles 54% · menos 46%",
+    "Hándicap Animal: −1.5 38% · −2.5 24%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Animal ❌✅❌✅➖ | llulle ❌❌✅➖❌",
+    "• Partidos: Animal 1317 | llulle 1391",
+    "• Liga: Champions League B",
+    "• Unibet: 1 1.85 · X 3.80 · 2 2.90 (sin margen 47%/23%/30%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 1.85 (+6%) · Paf España 1.85 (+6%)"
+   ],
+   "context": "EA FC Esoccer Battle Animal vs llulle (Champions League B): goles esperados 3.38-2.55, 1X2 57%/18%/25%. Sin cuotas de casa.",
+   "captured": "2026-12-26T14:25",
+   "version": "d984bf2",
    "bajas": "",
    "considered": true,
    "placed": false

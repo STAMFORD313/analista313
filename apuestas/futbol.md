@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 26/12/2026 15:18 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 26/12/2026 15:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kortrijk vs Cercle Brugge — 26/12 · 16:00
 
