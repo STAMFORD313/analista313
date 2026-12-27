@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 27/12/2026 03:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Simaponika vs goldfer — 27/12 · 03:03
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana goldfer** @ **1.65** (Unibet) · prob 68% vs casas 53% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 118.416 partidos)  
-Goles esperados: Simaponika 1.71 · goldfer 2.94  
-Ganador: Simaponika 15% · empate 17% · goldfer 68%  
-Total: más de 4.5 goles 50% · menos 50%  
-Hándicap goldfer: −1.5 44% · −2.5 27%  
-🔎 **Claves**  
-• Forma: Simaponika ❌✅❌✅❌ | goldfer ✅✅✅✅✅  
-• Partidos: Simaponika 2027 | goldfer 955  
-• Liga: Champions League B  
-• Unibet: 1 3.15 · X 4.60 · 2 1.65 (sin margen 28%/19%/53%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.65 (+12%) · Paf España 1.65 (+12%)  
+Actualizado 27/12/2026 03:06 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## reddevil vs goldfer — 27/12 · 03:15
 
