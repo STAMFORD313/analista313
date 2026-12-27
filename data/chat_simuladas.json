@@ -6814,15 +6814,18 @@
     "away": "New England Patriots",
     "txt": "Gana New England Patriots",
     "odds": 2.28,
-    "p": 0.48717999999999995
+    "p": 0.48717999999999995,
+    "ok": false,
+    "por": "ganó New York Jets 34-0",
+    "clv": -0.006
    }
   ],
   "odds": 8.2,
   "p": 0.1423079867208,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261226192344648547",
