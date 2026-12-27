@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 27/12/2026 13:05 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Rodja vs riko — 27/12 · 13:10
-
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana riko** @ **1.96** (Unibet) · prob 57% vs casas 44% · ventaja +13%
-
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 118.886 partidos)  
-Goles esperados: Rodja 2.17 · riko 2.76  
-Ganador: Rodja 23% · empate 19% · riko 57%  
-Total: más de 4.5 goles 55% · menos 45%  
-Hándicap riko: −1.5 33% · −2.5 19%  
-🔎 **Claves**  
-• Forma: Rodja ➖➖❌➖❌ | riko ✅✅✅✅❌  
-• Partidos: Rodja 1507 | riko 1274  
-• Liga: FA Cup  
-• Unibet: 1 2.50 · X 4.20 · 2 1.96 (sin margen 35%/21%/44%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.96 (+13%) · Paf España 1.96 (+13%)  
-
-## v1nn vs A1ose — 27/12 · 13:18
-
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana v1nn** @ **1.85** (Unibet) · prob 58% vs casas 47% · ventaja +8%
-
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 118.908 partidos)  
-Goles esperados: v1nn 3.94 · A1ose 2.99  
-Ganador: v1nn 58% · empate 16% · A1ose 26%  
-Total: más de 6.5 goles 54% · menos 46%  
-Hándicap v1nn: −1.5 41% · −2.5 27%  
-🔎 **Claves**  
-• Forma: v1nn ✅✅✅❌❌ | A1ose ➖❌❌❌❌  
-• Partidos: v1nn 1553 | A1ose 1898  
-• Liga: Bundesliga  
-• Unibet: 1 1.85 · X 3.90 · 2 2.88 (sin margen 47%/22%/30%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.85 (+8%) · Paf España 1.85 (+8%)  
+Actualizado 27/12/2026 13:36 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## KraftVK vs mko1919 — 27/12 · 13:37
 
@@ -77,4 +39,61 @@ Hándicap cl1vlind: −1.5 44% · −2.5 29%
 • Liga: LaLiga  
 • Unibet: 1 2.75 · X 4.75 · 2 1.76 (sin margen 32%/18%/50%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 1.76 (+12%) · Paf España 1.76 (+12%)  
+
+## mko1919 vs Bomb1to — 27/12 · 13:49
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Bomb1to** @ **1.67** (Unibet) · prob 66% vs casas 52% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 118.938 partidos)  
+Goles esperados: mko1919 2.50 · Bomb1to 3.92  
+Ganador: mko1919 19% · empate 15% · Bomb1to 66%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap Bomb1to: −1.5 48% · −2.5 33%  
+🔎 **Claves**  
+• Forma: mko1919 ❌✅➖✅❌ | Bomb1to ✅➖➖➖❌  
+• Partidos: mko1919 1912 | Bomb1to 2111  
+• Liga: Champions League B  
+• Unibet: 1 3.55 · X 3.80 · 2 1.67 (sin margen 25%/23%/52%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.67 (+10%) · Paf España 1.67 (+10%)  
+
+## RuBIX vs A1ose — 27/12 · 13:52
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana RuBIX** @ **2.18** (Unibet) · prob 49% vs casas 40% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 118.938 partidos)  
+Goles esperados: RuBIX 3.52 · A1ose 3.02  
+Ganador: RuBIX 49% · empate 17% · A1ose 34%  
+Total: más de 6.5 goles 48% · menos 52%  
+Hándicap RuBIX: −1.5 34% · −2.5 21%  
+🔎 **Claves**  
+• Forma: RuBIX ❌✅✅➖❌ | A1ose ❌❌❌✅✅  
+• Partidos: RuBIX 1112 | A1ose 1901  
+• Liga: LaLiga  
+• Unibet: 1 2.18 · X 3.70 · 2 2.38 (sin margen 40%/24%/37%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.18 (+7%) · Paf España 2.18 (+7%)  
+
+## A1ose vs cl1vlind — 27/12 · 14:04
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana cl1vlind** @ **2.40** (Unibet) · prob 44% vs casas 36% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 118.938 partidos)  
+Goles esperados: A1ose 3.09 · cl1vlind 3.30  
+Ganador: A1ose 38% · empate 18% · cl1vlind 44%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap cl1vlind: −1.5 30% · −2.5 18%  
+🔎 **Claves**  
+• Forma: A1ose ❌❌❌✅✅ | cl1vlind ✅❌✅✅➖  
+• Partidos: A1ose 1901 | cl1vlind 1560  
+• Liga: LaLiga  
+• Unibet: 1 2.30 · X 3.30 · 2 2.40 (sin margen 38%/26%/36%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.40 (+5%) · Paf España 2.40 (+5%)  
 
