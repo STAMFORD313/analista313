@@ -654,9 +654,6 @@
   "cbb|2026-12-30|Nevada Wolf Pack|South Dakota State Jackrabbits",
   "cbb|2026-12-30|Utah Utes|Air Force Falcons",
   "cbb|2026-12-30|Alabama Crimson Tide|Samford Bulldogs",
-  "fc|2438707",
-  "fc|2439015",
-  "fc|2439018",
   "fc|2439013",
   "fc|2438960",
   "fc|2438970",
@@ -1656,7 +1653,10 @@
   "fc|2451616",
   "fc|2452948",
   "fc|2450936",
-  "fc|2450939"
+  "fc|2450939",
+  "fc|2450716",
+  "fc|2452950",
+  "fc|2450945"
  ],
  "signals": [
   {
@@ -5766,31 +5766,6 @@
    "bajas": "San Jose Sharks: 3 fuera, 2 duda (Yaroslav Askarov, Igor Chernyshov, Quentin Musty); Vegas Golden Knights: 1 fuera, 2 duda (Brett Howden)",
    "considered": true,
    "placed": false
-  },
-  {
-   "market": "H",
-   "pick": "Pavlinho19",
-   "odds": 2.02,
-   "book": "Unibet",
-   "implied": 0.431,
-   "edge": 0.105,
-   "sin_stake": true,
-   "p": 0.547,
-   "key": "fc|2446235",
-   "match": "Pavlinho19 vs w1nkos",
-   "start": "2026-12-24T01:24:00+00:00",
-   "league": "🎮⚽ FC 27 · World Cup B",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Pavlinho19 vs w1nkos (World Cup B): goles esperados 3.41-2.67, 1X2 55%/18%/28%. Sin cuotas de casa.",
-   "captured": "2026-12-24T00:52",
-   "version": "0c0cee7",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "2-3",
-   "result": false,
-   "close_p": null,
-   "logged": true
   },
   {
    "market": "H",
@@ -26147,25 +26122,16 @@
    "start": "2026-12-27T01:15:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 118.358 partidos)",
-    "Goles esperados: goldfer 4.48 · reddevil 1.61",
-    "Ganador: goldfer 88% · empate 7% · reddevil 4%",
-    "Total: más de 6.5 goles 41% · menos 59%",
-    "Hándicap goldfer: −1.5 71% · −2.5 55%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: goldfer ✅✅✅✅✅ | reddevil ✅❌❌❌❌",
-    "• Partidos: goldfer 950 | reddevil 532",
-    "• Liga: Champions League B",
-    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
-   ],
    "context": "EA FC Esoccer Battle goldfer vs reddevil (Champions League B): goles esperados 4.48-1.61, 1X2 88%/7%/4%. Sin cuotas de casa.",
    "captured": "2026-12-27T00:29",
    "version": "1745972",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "5-2",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -26199,6 +26165,78 @@
    "bajas": "",
    "considered": true,
    "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "hrk",
+   "odds": 1.91,
+   "book": "Unibet",
+   "implied": 0.454,
+   "edge": 0.099,
+   "sin_stake": true,
+   "p": 0.575,
+   "key": "fc|2450716",
+   "match": "hrk vs Skif",
+   "start": "2026-12-27T01:40:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League A",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 118.399 partidos)",
+    "Goles esperados: hrk 3.47 · Skif 2.75",
+    "Ganador: hrk 58% · empate 17% · Skif 25%",
+    "Total: más de 6.5 goles 43% · menos 57%",
+    "Hándicap hrk: −1.5 37% · −2.5 23%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: hrk ❌✅❌➖➖ | Skif ➖❌➖❌➖",
+    "• Partidos: hrk 1454 | Skif 1131",
+    "• Liga: Champions League A",
+    "• Unibet: 1 1.91 · X 3.50 · 2 2.90 (sin margen 45%/25%/30%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 1.91 (+10%) · Paf España 1.91 (+10%)"
+   ],
+   "context": "EA FC Esoccer Battle hrk vs Skif (Champions League A): goles esperados 3.47-2.75, 1X2 58%/17%/25%. Sin cuotas de casa.",
+   "captured": "2026-12-27T01:30",
+   "version": "c8eba2b",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "anunciada": true
+  },
+  {
+   "market": "H",
+   "pick": "Taz",
+   "odds": 2.33,
+   "book": "Unibet",
+   "implied": 0.375,
+   "edge": 0.055,
+   "sin_stake": true,
+   "p": 0.453,
+   "key": "fc|2452950",
+   "match": "Taz vs Ganger_29",
+   "start": "2026-12-27T01:36:00+00:00",
+   "league": "🎮⚽ FC 27 · World Cup B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 118.399 partidos)",
+    "Goles esperados: Taz 3.40 · Ganger_29 3.06",
+    "Ganador: Taz 45% · empate 18% · Ganger_29 37%",
+    "Total: más de 6.5 goles 47% · menos 53%",
+    "Hándicap Taz: −1.5 32% · −2.5 19%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Taz ❌✅✅➖❌ | Ganger_29 ❌✅❌❌➖",
+    "• Partidos: Taz 1763 | Ganger_29 1669",
+    "• Liga: World Cup B",
+    "• Unibet: 1 2.33 · X 4.90 · 2 1.96 (sin margen 38%/18%/45%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.33 (+5%) · Paf España 2.33 (+5%)"
+   ],
+   "context": "EA FC Esoccer Battle Taz vs Ganger_29 (World Cup B): goles esperados 3.40-3.06, 1X2 45%/18%/37%. Sin cuotas de casa.",
+   "captured": "2026-12-27T01:30",
+   "version": "c8eba2b",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "anunciada": true
   }
  ],
  "bank": {
@@ -26661,7 +26699,7 @@
  },
  "scoreboard_id": 156,
  "scoreboard_text": "📊 <b>MARCADOR DEL BOT</b>\n━━━━━━━━━━━━━━━\n🟩 Ganadas: <b>11</b> (37 %)\n🟥 Perdidas: <b>19</b> (63 %)\n⏳ En juego: 0\n\nÚltimas 30:\n🟥🟥🟥🟩🟥🟩🟥🟥🟥🟥🟥🟥🟥🟥🟩🟥🟥🟩🟩🟩🟩🟩🟥🟥🟥🟥🟩🟩🟥🟩\n━━━━━━━━━━━━━━━\n💵 Beneficio -17.17 $ · ROI -30.9 %\n📐 CLV medio +2.5 % (cuota cogida vs cierre)\n💰 Banca: <b>82.83 €</b> (-17.17 € desde 100 €) · libre 82.83 €{\"inline_keyboard\": [[{\"text\": \"\\ud83d\\udcc8 Ver historial completo y fallos\", \"url\": \"https://github.com/STAMFORD313/analista313/blob/main/ESTADISTICAS.md\"}], [{\"text\": \"\\u26bd F\\u00fatbol\", \"callback_data\": \"dep:futbol\"}, {\"text\": \"\\ud83c\\udfc0 NBA\\u00b7NCAA\", \"callback_data\": \"dep:nba\"}, {\"text\": \"\\ud83c\\udfc8 NFL\\u00b7NCAA\", \"callback_data\": \"dep:nfl\"}], [{\"text\": \"\\ud83c\\udfc6 Champions\\u00b7Europa\", \"callback_data\": \"dep:europa\"}, {\"text\": \"\\ud83c\\udfd2 NHL\", \"callback_data\": \"dep:nhl\"}, {\"text\": \"\\u26be MLB\", \"callback_data\": \"dep:mlb\"}], [{\"text\": \"\\ud83e\\udd4a UFC\", \"callback_data\": \"dep:ufc\"}, {\"text\": \"\\ud83c\\udfbe Tenis\", \"callback_data\": \"dep:tenis\"}, {\"text\": \"\\ud83c\\udfae CS2\", \"callback_data\": \"dep:cs2\"}], [{\"text\": \"\\ud83d\\udc09 Dota 2\", \"callback_data\": \"dep:dota2\"}, {\"text\": \"\\ud83e\\uddd9 LoL\", \"callback_data\": \"dep:lol\"}, {\"text\": \"\\ud83d\\udd2b R6 Siege\", \"callback_data\": \"dep:r6\"}], [{\"text\": \"\\ud83d\\udcf1 MLBB\", \"callback_data\": \"dep:mlbb\"}, {\"text\": \"\\ud83c\\udfae\\u26bd FC 27\", \"callback_data\": \"dep:fc\"}]]}",
- "fc_sent": "2026-12-26T20:27:30.316234+00:00",
+ "fc_sent": "2026-12-27T01:30:32.232439+00:00",
  "sgp": {
   "nfl|2026-12-27|Minnesota Vikings|Washington Commanders": {
    "match": "Minnesota Vikings vs Washington Commanders",
@@ -30845,8 +30883,6 @@
  "paper_sent": "2026-12-26T01:48:14.752175+00:00",
  "sgp_res_n": 2691,
  "nba_props_ok": [
-  "nba|2026-11-12|Milwaukee Bucks|Los Angeles Lakers",
-  "nba|2026-11-12|Utah Jazz|Orlando Magic",
   "nba|2026-11-13|Minnesota Timberwolves|Dallas Mavericks",
   "nba|2026-11-13|Washington Wizards|Detroit Pistons",
   "nba|2026-11-13|Phoenix Suns|Charlotte Hornets",
@@ -31144,7 +31180,9 @@
   "nba|2026-12-27|LA Clippers|Memphis Grizzlies",
   "nba|2026-12-27|Chicago Bulls|Detroit Pistons",
   "nba|2026-12-27|Houston Rockets|Oklahoma City Thunder",
-  "nba|2026-12-27|Cleveland Cavaliers|Washington Wizards"
+  "nba|2026-12-27|Cleveland Cavaliers|Washington Wizards",
+  "nba|2026-12-27|Miami Heat|Charlotte Hornets",
+  "nba|2026-12-27|New York Knicks|Brooklyn Nets"
  ],
  "radar_date": "2026-12-26",
  "sgp_res_sent": "2026-12-27T00:29:34.503753+00:00"
