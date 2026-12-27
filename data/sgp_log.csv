@@ -2700,6 +2700,10 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-27,Montreal Canadiens vs Toronto Maple Leafs,nhl,2,0.2093,0,1,0.456,4.6,-0.038,0,,Gana Toronto Maple Leafs + Menos de 6.5 goles,1
 2026-12-27,Washington Capitals vs Columbus Blue Jackets,nhl,2,0.2101,0,0,0.455,4.57,-0.039,0,,Gana Columbus Blue Jackets + Menos de 6.5 goles,0
 2026-12-27,Minnesota Vikings vs Washington Commanders,nfl,2,0.1396,1,2,0.3855,6.79,-0.053,0,,Gana Washington Commanders + Menos de 42.5 puntos,11
-2026-12-27,Calgary Flames vs Vancouver Canucks,nhl,2,0.2053,0,1,0.4475,4.68,-0.04,0,,Gana Vancouver Canucks + Menos de 6.5 goles,01
+2026-12-27,Calgary Flames vs Vancouver Canucks,nhl,2,0.2053,0,1,0.4475,4.68,-0.04,0,,Gana Vancouver Canucks + Menos de 6.5 goles,1
 2026-12-27,Los Angeles Kings vs Utah Mammoth,nhl,2,0.2383,0,1,0.4785,4.0,-0.046,0,,Gana Los Angeles Kings + Más de 6.5 goles,10
 2026-12-27,San Jose Sharks vs Vegas Golden Knights,nhl,2,0.2092,1,2,0.45,4.58,-0.042,0,,Gana San Jose Sharks + Más de 6.5 goles,11
+2026-12-27,Atlanta Falcons vs Tampa Bay Buccaneers,nfl,2,0.2204,0,0,0.466,4.28,-0.056,0,,Gana Atlanta Falcons + Más de 42.5 puntos,00
+2026-12-27,Miami Dolphins vs Los Angeles Chargers,nfl,2,0.1766,0,0,0.42,5.37,-0.052,0,,Gana Miami Dolphins + Más de 42.5 puntos,00
+2026-12-27,New Orleans Saints vs Arizona Cardinals,nfl,2,0.1492,0,0,0.3945,6.36,-0.051,0,,Gana Arizona Cardinals + Menos de 44.5 puntos,00
+2026-12-27,New York Jets vs New England Patriots,nfl,2,0.2243,0,1,0.47,4.19,-0.06,0,,Gana New England Patriots + Menos de 41.5 puntos,01

@@ -1,56 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 27/12/2026 21:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Las Vegas Raiders vs Tennessee Titans — 27/12 · 22:05
-
-👀 candidata · 🏈 NFL · **Más de 51.5 puntos** @ **1.85** (DraftKings) · prob 52% vs casas 52% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **47.2** puntos · línea 51.5  
-Más 52% · Menos 48%  
-🔎 **Claves**  
-• Forma: Las Vegas Raiders ❌❌✅❌❌ | Tennessee Titans ❌❌✅❌✅  
-• H2H: 2 desde 2022: 1-1  
-• Bajas: Las Vegas Raiders: 0 fuera, 25 duda; Tennessee Titans: 4 fuera, 21 duda (Jackson Slater, Wan'Dale Robinson, Tommy Townsend)  
-🧩 Combinada: Gana Tennessee Titans + Menos de 51.5 puntos → prob. 21%, cuota justa 4.82  
-🎯 No simulada (NFL): cuota DraftKings aprox. 4.55 (producto de piernas) · prob. 21% · ventaja -6%  
-
-## Las Vegas Raiders vs Tennessee Titans — 27/12 · 22:05
-
-👀 candidata · 🏈 NFL · **Las Vegas Raiders -3** @ **1.96** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Las Vegas Raiders cubre -3 con prob. 49% (casas 49%)  
-🔎 **Claves**  
-• Forma: Las Vegas Raiders ❌❌✅❌❌ | Tennessee Titans ❌❌✅❌✅  
-• H2H: 2 desde 2022: 1-1  
-• Bajas: Las Vegas Raiders: 0 fuera, 25 duda; Tennessee Titans: 4 fuera, 21 duda (Jackson Slater, Wan'Dale Robinson, Tommy Townsend)  
-🧩 Combinada: Gana Tennessee Titans + Menos de 51.5 puntos → prob. 21%, cuota justa 4.82  
-🎯 No simulada (NFL): cuota DraftKings aprox. 4.55 (producto de piernas) · prob. 21% · ventaja -6%  
-
-## Las Vegas Raiders vs Tennessee Titans — 27/12 · 22:05
-
-👀 candidata · 🏈 NFL · **Gana Las Vegas Raiders** @ **1.65** (DraftKings) · prob 58% vs casas 58% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 3.362 partidos y bajas)  
-Gana Las Vegas Raiders 53% · Gana Tennessee Titans 47%  
-Casas: Las Vegas Raiders 58% · Tennessee Titans 42%  
-Hándicap LV -3 · Total puntos 51.5  
-🔎 **Claves**  
-• Forma: Las Vegas Raiders ❌❌✅❌❌ | Tennessee Titans ❌❌✅❌✅  
-• H2H: 2 desde 2022: 1-1  
-• Bajas: Las Vegas Raiders: 0 fuera, 25 duda; Tennessee Titans: 4 fuera, 21 duda (Jackson Slater, Wan'Dale Robinson, Tommy Townsend)  
-• Favorito de las casas: Las Vegas Raiders @ 1.65  
-🧩 Combinada: Gana Tennessee Titans + Menos de 51.5 puntos → prob. 21%, cuota justa 4.82  
-🎯 No simulada (NFL): cuota DraftKings aprox. 4.55 (producto de piernas) · prob. 21% · ventaja -6%  
+Actualizado 27/12/2026 22:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kansas City Chiefs vs San Francisco 49ers — 27/12 · 22:25
 
