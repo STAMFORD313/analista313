@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 27/12/2026 16:38 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 27/12/2026 17:08 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Cesena vs Pisa — 27/12 · 17:15
 
