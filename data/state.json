@@ -654,9 +654,6 @@
   "cbb|2026-12-30|Nevada Wolf Pack|South Dakota State Jackrabbits",
   "cbb|2026-12-30|Utah Utes|Air Force Falcons",
   "cbb|2026-12-30|Alabama Crimson Tide|Samford Bulldogs",
-  "fc|2439270",
-  "fc|2439265",
-  "fc|2439266",
   "fc|2439269",
   "fc|2439415",
   "fc|2439413",
@@ -1656,7 +1653,10 @@
   "fc|2450948",
   "fc|2450726",
   "fc|2450728",
-  "fc|2450955"
+  "fc|2450955",
+  "fc|2450733",
+  "fc|2451620",
+  "fc|2451095"
  ],
  "signals": [
   {
@@ -5189,7 +5189,11 @@
    "version": "7ff2ad2",
    "bajas": "Boston Bruins: 3 fuera, 1 duda (Hampus Lindholm, Nikita Zadorov, Elias Lindholm); New York Islanders: 6 fuera, 1 duda (Bo Horvat, Mitchell Chaffee, Ryan Pulock)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "5-2",
+   "close_p": 0.4862,
+   "logged": true
   },
   {
    "market": "home",
@@ -5209,7 +5213,11 @@
    "version": "7ff2ad2",
    "bajas": "Boston Bruins: 3 fuera, 1 duda (Hampus Lindholm, Nikita Zadorov, Elias Lindholm); New York Islanders: 6 fuera, 1 duda (Bo Horvat, Mitchell Chaffee, Ryan Pulock)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "5-2",
+   "close_p": 0.55,
+   "logged": true
   },
   {
    "market": "over",
@@ -5231,7 +5239,11 @@
    "version": "7ff2ad2",
    "bajas": "Buffalo Sabres: 4 fuera, 2 duda (Jason Zucker, Mattias Samuelsson, Noah Ostlund); New Jersey Devils: 2 fuera, 0 duda (Brett Pesce, Johnathan Kovacevic)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "5-1",
+   "close_p": 0.5138,
+   "logged": true
   },
   {
    "market": "home",
@@ -5251,7 +5263,11 @@
    "version": "7ff2ad2",
    "bajas": "Buffalo Sabres: 4 fuera, 2 duda (Jason Zucker, Mattias Samuelsson, Noah Ostlund); New Jersey Devils: 2 fuera, 0 duda (Brett Pesce, Johnathan Kovacevic)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "5-1",
+   "close_p": 0.4139,
+   "logged": true
   },
   {
    "market": "over",
@@ -5315,7 +5331,11 @@
    "version": "7ff2ad2",
    "bajas": "Carolina Hurricanes: sin bajas; Pittsburgh Penguins: 6 fuera, 2 duda (Rickard Rakell, Blake Lizotte, Owen Pickering)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "8-2",
+   "close_p": 0.4908,
+   "logged": true
   },
   {
    "market": "home",
@@ -5335,7 +5355,11 @@
    "version": "7ff2ad2",
    "bajas": "Carolina Hurricanes: sin bajas; Pittsburgh Penguins: 6 fuera, 2 duda (Rickard Rakell, Blake Lizotte, Owen Pickering)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "8-2",
+   "close_p": 0.7551,
+   "logged": true
   },
   {
    "market": "over",
@@ -5357,7 +5381,11 @@
    "version": "7ff2ad2",
    "bajas": "Nashville Predators: sin bajas; Detroit Red Wings: 2 fuera, 1 duda (Sam Montembeault, Mason Appleton)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "3-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -5377,7 +5405,11 @@
    "version": "7ff2ad2",
    "bajas": "Nashville Predators: sin bajas; Detroit Red Wings: 2 fuera, 1 duda (Sam Montembeault, Mason Appleton)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "3-1",
+   "close_p": 0.5348,
+   "logged": true
   },
   {
    "market": "over",
@@ -5399,7 +5431,11 @@
    "version": "7ff2ad2",
    "bajas": "Minnesota Wild: 1 fuera, 0 duda (Yakov Trenin); Winnipeg Jets: 3 fuera, 2 duda (Tyrel Bauer, Dylan DeMelo, Nick Bjugstad)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -5419,7 +5455,11 @@
    "version": "7ff2ad2",
    "bajas": "Minnesota Wild: 1 fuera, 0 duda (Yakov Trenin); Winnipeg Jets: 3 fuera, 2 duda (Tyrel Bauer, Dylan DeMelo, Nick Bjugstad)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-3",
+   "close_p": 0.6849,
+   "logged": true
   },
   {
    "market": "over",
@@ -5478,18 +5518,6 @@
    "pick": "Más de 6.5 goles",
    "league": "🏒 NHL",
    "sport": "🏒",
-   "info": [
-    "📊 <b>Escenarios</b>: total esperado <b>6.3</b> goles · línea 6.5",
-    "Más 49% · Menos 51%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Calgary Flames ❌❌❌❌❌ | Vancouver Canucks ✅❌❌❌✅",
-    "• H2H: 66 desde 2016: 35-28",
-    "• Bajas: Calgary Flames: 2 fuera, 1 duda (Brennan Othmann, Kevin Bahl); Vancouver Canucks: 7 fuera, 0 duda (Elias Pettersson, Jake DeBrusk, Zeev Buium)",
-    "",
-    "🧩 Combinada: Gana Vancouver Canucks + Menos de 6.5 goles → prob. 21%, cuota justa 4.87",
-    "🎯 No simulada (NHL): cuota DraftKings aprox. 4.68 (producto de piernas) · prob. 21% · ventaja -4%"
-   ],
    "context": "Calgary Flames vs Vancouver Canucks (🏒 NHL). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 6.3 frente a línea 6.5. Forma Calgary Flames ❌❌❌❌❌, Vancouver Canucks ✅❌❌❌✅. H2H 66 desde 2016: 35-28. Bajas: Calgary Flames: 2 fuera, 1 duda (Brennan Othmann, Kevin Bahl); Vancouver Canucks: 7 fuera, 0 duda (Elias Pettersson, Jake DeBrusk, Zeev Buium).",
    "captured": "2026-12-24T00:22",
    "version": "7ff2ad2",
@@ -5510,21 +5538,6 @@
    "start": "2026-12-27T03:00Z",
    "league": "🏒 NHL",
    "sport": "🏒",
-   "info": [
-    "📊 <b>Escenarios</b> (Elo con 14.966 partidos y bajas)",
-    "Gana Calgary Flames 66% · Gana Vancouver Canucks 34%",
-    "Casas: Calgary Flames 62% · Vancouver Canucks 38%",
-    "Hándicap CGY -180 · Total puntos 6.5",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Calgary Flames ❌❌❌❌❌ | Vancouver Canucks ✅❌❌❌✅",
-    "• H2H: 66 desde 2016: 35-28",
-    "• Bajas: Calgary Flames: 2 fuera, 1 duda (Brennan Othmann, Kevin Bahl); Vancouver Canucks: 7 fuera, 0 duda (Elias Pettersson, Jake DeBrusk, Zeev Buium)",
-    "• Favorito de las casas: Calgary Flames @ 1.56",
-    "",
-    "🧩 Combinada: Gana Vancouver Canucks + Menos de 6.5 goles → prob. 21%, cuota justa 4.87",
-    "🎯 No simulada (NHL): cuota DraftKings aprox. 4.68 (producto de piernas) · prob. 21% · ventaja -4%"
-   ],
    "context": "Calgary Flames vs Vancouver Canucks (🏒 NHL, hockey hielo). Modelo Elo con 10 años de historial ajustado por bajas: Calgary Flames 66%, Vancouver Canucks 34%. Cuotas DraftKings 1.556/2.5, hándicap CGY -180, total 6.5. Forma Calgary Flames ❌❌❌❌❌, Vancouver Canucks ✅❌❌❌✅. H2H 66 desde 2016: 35-28. Bajas Calgary Flames: Zayne Parekh duda; Brennan Othmann lesionado; Kevin Bahl lesionado. Bajas Vancouver Canucks: Elias Pettersson lesionado; Jake DeBrusk lesionado; Zeev Buium lesionado; Filip Chytil lesionado; Guillaume Brisebois lesionado; Mackenzie MacEachern lesionado; Thatcher Demko lesionado.",
    "captured": "2026-12-24T00:22",
    "version": "7ff2ad2",
@@ -5547,18 +5560,6 @@
    "pick": "Más de 6.5 goles",
    "league": "🏒 NHL",
    "sport": "🏒",
-   "info": [
-    "📊 <b>Escenarios</b>: total esperado <b>6.4</b> goles · línea 6.5",
-    "Más 47% · Menos 53%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Los Angeles Kings ❌✅❌❌✅ | Utah Mammoth ✅❌✅❌❌",
-    "• H2H: 7 desde 2025: 3-4",
-    "• Bajas: Los Angeles Kings: 1 fuera, 1 duda (Darcy Kuemper); Utah Mammoth: 2 fuera, 0 duda (Michael Carcone, Maveric Lamoureux)",
-    "",
-    "🧩 Combinada: Gana Los Angeles Kings + Más de 6.5 goles → prob. 24%, cuota justa 4.20",
-    "🎯 No simulada (NHL): cuota DraftKings aprox. 4.00 (producto de piernas) · prob. 24% · ventaja -5%"
-   ],
    "context": "Los Angeles Kings vs Utah Mammoth (🏒 NHL). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 6.4 frente a línea 6.5. Forma Los Angeles Kings ❌✅❌❌✅, Utah Mammoth ✅❌✅❌❌. H2H 7 desde 2025: 3-4. Bajas: Los Angeles Kings: 1 fuera, 1 duda (Darcy Kuemper); Utah Mammoth: 2 fuera, 0 duda (Michael Carcone, Maveric Lamoureux).",
    "captured": "2026-12-24T00:22",
    "version": "7ff2ad2",
@@ -5579,21 +5580,6 @@
    "start": "2026-12-27T03:00Z",
    "league": "🏒 NHL",
    "sport": "🏒",
-   "info": [
-    "📊 <b>Escenarios</b> (Elo con 14.966 partidos y bajas)",
-    "Gana Los Angeles Kings 51% · Gana Utah Mammoth 49%",
-    "Casas: Los Angeles Kings 49% · Utah Mammoth 51%",
-    "Hándicap UTAH -115 · Total puntos 6.5",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Los Angeles Kings ❌✅❌❌✅ | Utah Mammoth ✅❌✅❌❌",
-    "• H2H: 7 desde 2025: 3-4",
-    "• Bajas: Los Angeles Kings: 1 fuera, 1 duda (Darcy Kuemper); Utah Mammoth: 2 fuera, 0 duda (Michael Carcone, Maveric Lamoureux)",
-    "• Favorito de las casas: Utah Mammoth @ 1.87",
-    "",
-    "🧩 Combinada: Gana Los Angeles Kings + Más de 6.5 goles → prob. 24%, cuota justa 4.20",
-    "🎯 No simulada (NHL): cuota DraftKings aprox. 4.00 (producto de piernas) · prob. 24% · ventaja -5%"
-   ],
    "context": "Los Angeles Kings vs Utah Mammoth (🏒 NHL, hockey hielo). Modelo Elo con 10 años de historial ajustado por bajas: Los Angeles Kings 51%, Utah Mammoth 49%. Cuotas DraftKings 1.952/1.87, hándicap UTAH -115, total 6.5. Forma Los Angeles Kings ❌✅❌❌✅, Utah Mammoth ✅❌✅❌❌. H2H 7 desde 2025: 3-4. Bajas Los Angeles Kings: Kevin Fiala duda; Darcy Kuemper lesionado. Bajas Utah Mammoth: Michael Carcone lesionado; Maveric Lamoureux lesionado.",
    "captured": "2026-12-24T00:22",
    "version": "7ff2ad2",
@@ -5616,18 +5602,6 @@
    "pick": "Más de 6.5 goles",
    "league": "🏒 NHL",
    "sport": "🏒",
-   "info": [
-    "📊 <b>Escenarios</b>: total esperado <b>6.1</b> goles · línea 6.5",
-    "Más 50% · Menos 50%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: San Jose Sharks ✅✅✅✅✅ | Vegas Golden Knights ❌❌❌✅❌",
-    "• H2H: 74 desde 2017: 26-45",
-    "• Bajas: San Jose Sharks: 3 fuera, 2 duda (Yaroslav Askarov, Igor Chernyshov, Quentin Musty); Vegas Golden Knights: 1 fuera, 2 duda (Brett Howden)",
-    "",
-    "🧩 Combinada: Gana San Jose Sharks + Más de 6.5 goles → prob. 21%, cuota justa 4.78",
-    "🎯 No simulada (NHL): cuota DraftKings aprox. 4.58 (producto de piernas) · prob. 21% · ventaja -4%"
-   ],
    "context": "San Jose Sharks vs Vegas Golden Knights (🏒 NHL). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 6.1 frente a línea 6.5. Forma San Jose Sharks ✅✅✅✅✅, Vegas Golden Knights ❌❌❌✅❌. H2H 74 desde 2017: 26-45. Bajas: San Jose Sharks: 3 fuera, 2 duda (Yaroslav Askarov, Igor Chernyshov, Quentin Musty); Vegas Golden Knights: 1 fuera, 2 duda (Brett Howden).",
    "captured": "2026-12-24T00:22",
    "version": "7ff2ad2",
@@ -5648,102 +5622,12 @@
    "start": "2026-12-27T03:00Z",
    "league": "🏒 NHL",
    "sport": "🏒",
-   "info": [
-    "📊 <b>Escenarios</b> (Elo con 14.966 partidos y bajas)",
-    "Gana San Jose Sharks 40% · Gana Vegas Golden Knights 60%",
-    "Casas: San Jose Sharks 40% · Vegas Golden Knights 60%",
-    "Hándicap VGK -166 · Total puntos 6.5",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: San Jose Sharks ✅✅✅✅✅ | Vegas Golden Knights ❌❌❌✅❌",
-    "• H2H: 74 desde 2017: 26-45",
-    "• Bajas: San Jose Sharks: 3 fuera, 2 duda (Yaroslav Askarov, Igor Chernyshov, Quentin Musty); Vegas Golden Knights: 1 fuera, 2 duda (Brett Howden)",
-    "• Favorito de las casas: Vegas Golden Knights @ 1.60",
-    "",
-    "🧩 Combinada: Gana San Jose Sharks + Más de 6.5 goles → prob. 21%, cuota justa 4.78",
-    "🎯 No simulada (NHL): cuota DraftKings aprox. 4.58 (producto de piernas) · prob. 21% · ventaja -4%"
-   ],
    "context": "San Jose Sharks vs Vegas Golden Knights (🏒 NHL, hockey hielo). Modelo Elo con 10 años de historial ajustado por bajas: San Jose Sharks 40%, Vegas Golden Knights 60%. Cuotas DraftKings 2.4/1.602, hándicap VGK -166, total 6.5. Forma San Jose Sharks ✅✅✅✅✅, Vegas Golden Knights ❌❌❌✅❌. H2H 74 desde 2017: 26-45. Bajas San Jose Sharks: Ivar Stenberg duda; Michael Misa duda; Yaroslav Askarov lesionado; Igor Chernyshov lesionado; Quentin Musty lesionado. Bajas Vegas Golden Knights: Rasmus Andersson duda; Victor Olofsson duda; Brett Howden lesionado.",
    "captured": "2026-12-24T00:22",
    "version": "7ff2ad2",
    "bajas": "San Jose Sharks: 3 fuera, 2 duda (Yaroslav Askarov, Igor Chernyshov, Quentin Musty); Vegas Golden Knights: 1 fuera, 2 duda (Brett Howden)",
    "considered": true,
    "placed": false
-  },
-  {
-   "market": "A",
-   "pick": "goldfer",
-   "odds": 1.95,
-   "book": "Unibet",
-   "implied": 0.447,
-   "edge": 0.227,
-   "sin_stake": true,
-   "p": 0.629,
-   "key": "fc|2445865",
-   "match": "Simaponika vs goldfer",
-   "start": "2026-12-24T02:39:00+00:00",
-   "league": "🎮⚽ FC 27 · Champions League B",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Simaponika vs goldfer (Champions League B): goles esperados 1.69-2.68, 1X2 18%/19%/63%. Sin cuotas de casa.",
-   "captured": "2026-12-24T02:23",
-   "version": "0e4515c",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "1-2",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "D",
-   "pick": "Empate",
-   "odds": 5.6,
-   "book": "Unibet",
-   "implied": 0.157,
-   "edge": 0.201,
-   "sin_stake": true,
-   "p": 0.214,
-   "key": "fc|2445867",
-   "match": "goldfer vs tizzy",
-   "start": "2026-12-24T02:51:00+00:00",
-   "league": "🎮⚽ FC 27 · Champions League B",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle goldfer vs tizzy (Champions League B): goles esperados 1.87-2.52, 1X2 29%/21%/50%. Sin cuotas de casa.",
-   "captured": "2026-12-24T02:23",
-   "version": "0e4515c",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "0-7",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "RossFCDK",
-   "odds": 2.8,
-   "book": "Unibet",
-   "implied": 0.312,
-   "edge": 0.092,
-   "sin_stake": true,
-   "p": 0.39,
-   "key": "fc|2445581",
-   "match": "DangerDim77 vs RossFCDK",
-   "start": "2026-12-24T02:40:00+00:00",
-   "league": "🎮⚽ FC 27 · Champions League A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle DangerDim77 vs RossFCDK (Champions League A): goles esperados 3.19-3.10, 1X2 43%/18%/39%. Sin cuotas de casa.",
-   "captured": "2026-12-24T02:23",
-   "version": "0e4515c",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "4-4",
-   "result": false,
-   "close_p": null,
-   "logged": true
   },
   {
    "market": "D",
@@ -26047,7 +25931,11 @@
    "version": "0f4478d",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "1-3",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -26063,26 +25951,16 @@
    "start": "2026-12-27T02:40:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 118.440 partidos)",
-    "Goles esperados: Skif 2.80 · hrk 3.46",
-    "Ganador: Skif 26% · empate 17% · hrk 57%",
-    "Total: más de 6.5 goles 44% · menos 56%",
-    "Hándicap hrk: −1.5 36% · −2.5 23%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Skif ❌➖❌✅❌ | hrk ➖➖✅➖❌",
-    "• Partidos: Skif 1134 | hrk 1457",
-    "• Liga: Champions League A",
-    "• Unibet: 1 2.85 · X 3.75 · 2 1.89 (sin margen 31%/23%/46%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.89 (+7%) · Paf España 1.89 (+7%)"
-   ],
    "context": "EA FC Esoccer Battle Skif vs hrk (Champions League A): goles esperados 2.80-3.46, 1X2 26%/17%/57%. Sin cuotas de casa.",
    "captured": "2026-12-27T02:30",
    "version": "f915487",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-4",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -26098,20 +25976,6 @@
    "start": "2026-12-27T02:52:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 118.440 partidos)",
-    "Goles esperados: hrk 3.14 · KravaRK 2.83",
-    "Ganador: hrk 49% · empate 18% · KravaRK 32%",
-    "Total: más de 5.5 goles 55% · menos 45%",
-    "Hándicap hrk: −1.5 31% · −2.5 18%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: hrk ➖➖✅➖❌ | KravaRK ✅✅➖❌✅",
-    "• Partidos: hrk 1457 | KravaRK 925",
-    "• Liga: Champions League A",
-    "• Unibet: 1 1.60 · X 4.80 · 2 3.30 (sin margen 55%/18%/27%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 3.30 (+6%) · Paf España 3.30 (+6%)"
-   ],
    "context": "EA FC Esoccer Battle hrk vs KravaRK (Champions League A): goles esperados 3.14-2.83, 1X2 49%/18%/32%. Sin cuotas de casa.",
    "captured": "2026-12-27T02:30",
    "version": "f915487",
@@ -26618,78 +26482,6 @@
     "🎯 No simulada (NFL): cuota DraftKings aprox. 6.79 (producto de piernas) · prob. 14% · ventaja -5%"
    ]
   },
-  "nhl|2026-12-27|Boston Bruins|New York Islanders": {
-   "match": "Boston Bruins vs New York Islanders",
-   "start": "2026-12-27T00:00Z",
-   "combos": [
-    {
-     "kind": "nhl",
-     "p": 0.2635,
-     "odds": 3.63,
-     "edge": -0.044,
-     "legs": [
-      {
-       "var": "win_away",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.468,
-       "odds": 2.05,
-       "text": "Gana New York Islanders"
-      },
-      {
-       "var": "total_t",
-       "sign": -1,
-       "line": 6.5,
-       "p": 0.543,
-       "odds": 1.769,
-       "text": "Menos de 6.5 goles"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana New York Islanders + Menos de 6.5 goles → prob. 26%, cuota justa 3.80",
-    "🎯 No simulada (NHL): cuota DraftKings aprox. 3.63 (producto de piernas) · prob. 26% · ventaja -4%"
-   ]
-  },
-  "nhl|2026-12-27|Buffalo Sabres|New Jersey Devils": {
-   "match": "Buffalo Sabres vs New Jersey Devils",
-   "start": "2026-12-27T00:00Z",
-   "combos": [
-    {
-     "kind": "nhl",
-     "p": 0.2256,
-     "odds": 4.24,
-     "edge": -0.044,
-     "legs": [
-      {
-       "var": "win_home",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.436,
-       "odds": 2.2,
-       "text": "Gana Buffalo Sabres"
-      },
-      {
-       "var": "total_t",
-       "sign": 1,
-       "line": 6.5,
-       "p": 0.496,
-       "odds": 1.926,
-       "text": "Más de 6.5 goles"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana Buffalo Sabres + Más de 6.5 goles → prob. 23%, cuota justa 4.43",
-    "🎯 No simulada (NHL): cuota DraftKings aprox. 4.24 (producto de piernas) · prob. 23% · ventaja -4%"
-   ]
-  },
   "nhl|2026-12-27|Montreal Canadiens|Toronto Maple Leafs": {
    "match": "Montreal Canadiens vs Toronto Maple Leafs",
    "start": "2026-12-27T00:00Z",
@@ -26724,114 +26516,6 @@
    "lines": [
     "🧩 Combinada: Gana Toronto Maple Leafs + Menos de 6.5 goles → prob. 21%, cuota justa 4.78",
     "🎯 No simulada (NHL): cuota DraftKings aprox. 4.60 (producto de piernas) · prob. 21% · ventaja -4%"
-   ]
-  },
-  "nhl|2026-12-27|Carolina Hurricanes|Pittsburgh Penguins": {
-   "match": "Carolina Hurricanes vs Pittsburgh Penguins",
-   "start": "2026-12-27T00:00Z",
-   "combos": [
-    {
-     "kind": "nhl",
-     "p": 0.1368,
-     "odds": 7.13,
-     "edge": -0.025,
-     "legs": [
-      {
-       "var": "win_away",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.267,
-       "odds": 3.6,
-       "text": "Gana Pittsburgh Penguins"
-      },
-      {
-       "var": "total_t",
-       "sign": -1,
-       "line": 6.5,
-       "p": 0.483,
-       "odds": 1.98,
-       "text": "Menos de 6.5 goles"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana Pittsburgh Penguins + Menos de 6.5 goles → prob. 14%, cuota justa 7.31",
-    "🎯 No simulada (NHL): cuota DraftKings aprox. 7.13 (producto de piernas) · prob. 14% · ventaja -2%"
-   ]
-  },
-  "nhl|2026-12-27|Nashville Predators|Detroit Red Wings": {
-   "match": "Nashville Predators vs Detroit Red Wings",
-   "start": "2026-12-27T00:00Z",
-   "combos": [
-    {
-     "kind": "nhl",
-     "p": 0.1919,
-     "odds": 5.05,
-     "edge": -0.031,
-     "legs": [
-      {
-       "var": "win_away",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.407,
-       "odds": 2.36,
-       "text": "Gana Detroit Red Wings"
-      },
-      {
-       "var": "total_t",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.449,
-       "odds": 2.14,
-       "text": "Menos de 5.5 goles"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana Detroit Red Wings + Menos de 5.5 goles → prob. 19%, cuota justa 5.21",
-    "🎯 No simulada (NHL): cuota DraftKings aprox. 5.05 (producto de piernas) · prob. 19% · ventaja -3%"
-   ]
-  },
-  "nhl|2026-12-27|Minnesota Wild|Winnipeg Jets": {
-   "match": "Minnesota Wild vs Winnipeg Jets",
-   "start": "2026-12-27T00:00Z",
-   "combos": [
-    {
-     "kind": "nhl",
-     "p": 0.206,
-     "odds": 4.67,
-     "edge": -0.038,
-     "legs": [
-      {
-       "var": "win_away",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.363,
-       "odds": 2.64,
-       "text": "Gana Winnipeg Jets"
-      },
-      {
-       "var": "total_t",
-       "sign": -1,
-       "line": 6.5,
-       "p": 0.543,
-       "odds": 1.769,
-       "text": "Menos de 6.5 goles"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana Winnipeg Jets + Menos de 6.5 goles → prob. 21%, cuota justa 4.85",
-    "🎯 No simulada (NHL): cuota DraftKings aprox. 4.67 (producto de piernas) · prob. 21% · ventaja -4%"
    ]
   },
   "nhl|2026-12-27|Washington Capitals|Columbus Blue Jackets": {
@@ -30728,8 +30412,6 @@
  "paper_sent": "2026-12-27T02:00:38.790894+00:00",
  "sgp_res_n": 2691,
  "nba_props_ok": [
-  "nba|2026-11-13|Philadelphia 76ers|Toronto Raptors",
-  "nba|2026-11-14|Indiana Pacers|New York Knicks",
   "nba|2026-11-14|Orlando Magic|Milwaukee Bucks",
   "nba|2026-11-14|Miami Heat|Cleveland Cavaliers",
   "nba|2026-11-14|New Orleans Pelicans|Memphis Grizzlies",
@@ -31027,7 +30709,9 @@
   "nba|2026-12-27|New York Knicks|Brooklyn Nets",
   "nba|2026-12-27|Orlando Magic|Milwaukee Bucks",
   "nba|2026-12-27|Sacramento Kings|Utah Jazz",
-  "nba|2026-12-28|Golden State Warriors|Minnesota Timberwolves"
+  "nba|2026-12-28|Golden State Warriors|Minnesota Timberwolves",
+  "nba|2026-12-28|Detroit Pistons|Portland Trail Blazers",
+  "nba|2026-12-28|San Antonio Spurs|Atlanta Hawks"
  ],
  "radar_date": "2026-12-26",
  "sgp_res_sent": "2026-12-27T00:29:34.503753+00:00"

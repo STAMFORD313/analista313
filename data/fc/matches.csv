@@ -118439,3 +118439,25 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2450722,2026-12-27T02:16:00Z,266370,Champions League A,Kholys,kirman,3.0,3.0
 2450723,2026-12-27T02:16:00Z,266370,Champions League A,KravaRK,Skif,3.0,2.0
 2451617,2026-12-27T02:08:00Z,266404,LaLiga 2x6,Kosta,k0mych,4.0,4.0
+2450950,2026-12-27T02:24:00Z,266380,World Cup B,w1nkos,Ganger_29,1.0,3.0
+2452953,2026-12-27T02:24:00Z,266380,World Cup B,Taz,Maxa,6.0,4.0
+2452954,2026-12-27T02:36:00Z,266380,World Cup B,Ganger_29,Taz,3.0,4.0
+2450953,2026-12-27T02:36:00Z,266380,World Cup B,Tesla,w1nkos,4.0,1.0
+2452955,2026-12-27T02:48:00Z,266380,World Cup B,Taz,Tesla,6.0,4.0
+2450955,2026-12-27T02:48:00Z,266380,World Cup B,Maxa,Ganger_29,2.0,3.0
+2451088,2026-12-27T02:27:00Z,266360,Champions League B,goldfer,kkikus,5.0,3.0
+2451089,2026-12-27T02:27:00Z,266360,Champions League B,Simaponika,reddevil,3.0,2.0
+2451090,2026-12-27T02:39:00Z,266360,Champions League B,kkikus,Simaponika,2.0,5.0
+2451091,2026-12-27T02:39:00Z,266360,Champions League B,Nightxx,goldfer,5.0,3.0
+2451574,2026-12-27T02:25:00Z,266349,Volta International A,Bob,Uruchi,5.0,2.0
+2451575,2026-12-27T02:25:00Z,266349,Volta International A,Andrew,fantazer,4.0,6.0
+2451576,2026-12-27T02:34:00Z,266349,Volta International A,Uruchi,Andrew,3.0,3.0
+2451577,2026-12-27T02:34:00Z,266349,Volta International A,Groma,Bob,0.0,3.0
+2451578,2026-12-27T02:43:00Z,266349,Volta International A,Andrew,Groma,1.0,4.0
+2451579,2026-12-27T02:43:00Z,266349,Volta International A,fantazer,Uruchi,3.0,2.0
+2450724,2026-12-27T02:28:00Z,266370,Champions League A,Skif,Kholys,1.0,2.0
+2450725,2026-12-27T02:28:00Z,266370,Champions League A,kirman,hrk,3.0,3.0
+2450726,2026-12-27T02:40:00Z,266370,Champions League A,Skif,hrk,3.0,4.0
+2450727,2026-12-27T02:40:00Z,266370,Champions League A,KravaRK,Kholys,3.0,0.0
+2451618,2026-12-27T02:26:00Z,266404,LaLiga 2x6,Solya,k0mych,4.0,3.0
+2451619,2026-12-27T02:44:00Z,266404,LaLiga 2x6,Solya,Kosta,5.0,2.0
