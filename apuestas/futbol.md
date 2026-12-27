@@ -1,188 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 27/12/2026 19:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Crystal Palace vs Arsenal — 27/12 · 20:00
-
-👀 candidata · 🏴 Premier League · **Crystal Palace +1.25 (hándicap asiático)** @ **1.98** (mejor del mercado) · prob 50% vs casas 50% · ventaja -1%
-
-- ❌ Valor: ventaja -1% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.78 - 1.83)  
-1 11% · X 21% · 2 68%  
-1X 32% · X2 89% · 12 79%  
-+1.5 74% · +2.5 48% · +3.5 27% · Ambos marcan 46%  
-Marcadores: 0-1 13% · 0-2 12% · 1-1 11% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Crystal Palace ❌❌➖✅➖ | Arsenal ➖➖➖✅✅  
-• H2H: 26 desde 2013: 3V-7E-16D · 3.2 goles/partido · +2.5 en 65%  
-• Bajas: Crystal Palace: 6 fuera, 4 duda (Tyrick Mitchell, Quinten Timber, Jean-Philippe Mateta); Arsenal: 1 fuera, 0 duda (Bukayo Saka)  
-• Favorito de las casas: Arsenal @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 3.7 - 6.0: total +10.5 38% · Crystal Palace +5.5 19% · Arsenal +4.5 66%  
-Tarjetas 2.1 - 2.0: total +4.5 39% · Crystal Palace +2.5 36% · Arsenal +2.5 31%  
-Faltas 11.7 - 10.2: total +23.5 36% · Crystal Palace +11.5 50% · Arsenal +11.5 33%  
-Tiros a puerta 3.0 - 5.5: total +9.5 35% · Crystal Palace +5.5 10% · Arsenal +4.5 61%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Crystal Palace + Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal → prob. 52%, cuota justa 1.93 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Crystal Palace + Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal + Menos de 11.5 faltas de Arsenal → prob. 38%, cuota justa 2.65  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal): cuota Unibet aprox. 1.49 (producto de piernas) · prob. 56% · ventaja -16%  
-
-## Crystal Palace vs Arsenal — 27/12 · 20:00
-
-👀 candidata · 🏴 Premier League · **Más de 7.5 córners** @ **1.27** (Unibet) · prob 73% vs casas 72% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.78 - 1.83)  
-1 11% · X 21% · 2 68%  
-1X 32% · X2 89% · 12 79%  
-+1.5 74% · +2.5 48% · +3.5 27% · Ambos marcan 46%  
-Marcadores: 0-1 13% · 0-2 12% · 1-1 11% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Crystal Palace ❌❌➖✅➖ | Arsenal ➖➖➖✅✅  
-• H2H: 26 desde 2013: 3V-7E-16D · 3.2 goles/partido · +2.5 en 65%  
-• Bajas: Crystal Palace: 6 fuera, 4 duda (Tyrick Mitchell, Quinten Timber, Jean-Philippe Mateta); Arsenal: 1 fuera, 0 duda (Bukayo Saka)  
-• Favorito de las casas: Arsenal @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 3.7 - 6.0: total +10.5 38% · Crystal Palace +5.5 19% · Arsenal +4.5 66%  
-Tarjetas 2.1 - 2.0: total +4.5 39% · Crystal Palace +2.5 36% · Arsenal +2.5 31%  
-Faltas 11.7 - 10.2: total +23.5 36% · Crystal Palace +11.5 50% · Arsenal +11.5 33%  
-Tiros a puerta 3.0 - 5.5: total +9.5 35% · Crystal Palace +5.5 10% · Arsenal +4.5 61%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Crystal Palace + Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal → prob. 52%, cuota justa 1.93 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Crystal Palace + Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal + Menos de 11.5 faltas de Arsenal → prob. 38%, cuota justa 2.65  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal): cuota Unibet aprox. 1.49 (producto de piernas) · prob. 56% · ventaja -16%  
-
-## Crystal Palace vs Arsenal — 27/12 · 20:00
-
-👀 candidata · 🏴 Premier League · **Menos de 10.5 córners** @ **1.57** (Unibet) · prob 60% vs casas 59% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.78 - 1.83)  
-1 11% · X 21% · 2 68%  
-1X 32% · X2 89% · 12 79%  
-+1.5 74% · +2.5 48% · +3.5 27% · Ambos marcan 46%  
-Marcadores: 0-1 13% · 0-2 12% · 1-1 11% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Crystal Palace ❌❌➖✅➖ | Arsenal ➖➖➖✅✅  
-• H2H: 26 desde 2013: 3V-7E-16D · 3.2 goles/partido · +2.5 en 65%  
-• Bajas: Crystal Palace: 6 fuera, 4 duda (Tyrick Mitchell, Quinten Timber, Jean-Philippe Mateta); Arsenal: 1 fuera, 0 duda (Bukayo Saka)  
-• Favorito de las casas: Arsenal @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 3.7 - 6.0: total +10.5 38% · Crystal Palace +5.5 19% · Arsenal +4.5 66%  
-Tarjetas 2.1 - 2.0: total +4.5 39% · Crystal Palace +2.5 36% · Arsenal +2.5 31%  
-Faltas 11.7 - 10.2: total +23.5 36% · Crystal Palace +11.5 50% · Arsenal +11.5 33%  
-Tiros a puerta 3.0 - 5.5: total +9.5 35% · Crystal Palace +5.5 10% · Arsenal +4.5 61%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Crystal Palace + Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal → prob. 52%, cuota justa 1.93 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Crystal Palace + Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal + Menos de 11.5 faltas de Arsenal → prob. 38%, cuota justa 2.65  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal): cuota Unibet aprox. 1.49 (producto de piernas) · prob. 56% · ventaja -16%  
-
-## Crystal Palace vs Arsenal — 27/12 · 20:00
-
-👀 candidata · 🏴 Premier League · **Más de 1.5 córners de Crystal Palace** @ **1.13** (Unibet) · prob 82% vs casas 81% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.78 - 1.83)  
-1 11% · X 21% · 2 68%  
-1X 32% · X2 89% · 12 79%  
-+1.5 74% · +2.5 48% · +3.5 27% · Ambos marcan 46%  
-Marcadores: 0-1 13% · 0-2 12% · 1-1 11% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Crystal Palace ❌❌➖✅➖ | Arsenal ➖➖➖✅✅  
-• H2H: 26 desde 2013: 3V-7E-16D · 3.2 goles/partido · +2.5 en 65%  
-• Bajas: Crystal Palace: 6 fuera, 4 duda (Tyrick Mitchell, Quinten Timber, Jean-Philippe Mateta); Arsenal: 1 fuera, 0 duda (Bukayo Saka)  
-• Favorito de las casas: Arsenal @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 3.7 - 6.0: total +10.5 38% · Crystal Palace +5.5 19% · Arsenal +4.5 66%  
-Tarjetas 2.1 - 2.0: total +4.5 39% · Crystal Palace +2.5 36% · Arsenal +2.5 31%  
-Faltas 11.7 - 10.2: total +23.5 36% · Crystal Palace +11.5 50% · Arsenal +11.5 33%  
-Tiros a puerta 3.0 - 5.5: total +9.5 35% · Crystal Palace +5.5 10% · Arsenal +4.5 61%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Crystal Palace + Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal → prob. 52%, cuota justa 1.93 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Crystal Palace + Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal + Menos de 11.5 faltas de Arsenal → prob. 38%, cuota justa 2.65  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal): cuota Unibet aprox. 1.49 (producto de piernas) · prob. 56% · ventaja -16%  
-
-## Crystal Palace vs Arsenal — 27/12 · 20:00
-
-👀 candidata · 🏴 Premier League · **Menos de 6.5 córners de Crystal Palace** @ **1.08** (Unibet) · prob 87% vs casas 85% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.78 - 1.83)  
-1 11% · X 21% · 2 68%  
-1X 32% · X2 89% · 12 79%  
-+1.5 74% · +2.5 48% · +3.5 27% · Ambos marcan 46%  
-Marcadores: 0-1 13% · 0-2 12% · 1-1 11% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Crystal Palace ❌❌➖✅➖ | Arsenal ➖➖➖✅✅  
-• H2H: 26 desde 2013: 3V-7E-16D · 3.2 goles/partido · +2.5 en 65%  
-• Bajas: Crystal Palace: 6 fuera, 4 duda (Tyrick Mitchell, Quinten Timber, Jean-Philippe Mateta); Arsenal: 1 fuera, 0 duda (Bukayo Saka)  
-• Favorito de las casas: Arsenal @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 3.7 - 6.0: total +10.5 38% · Crystal Palace +5.5 19% · Arsenal +4.5 66%  
-Tarjetas 2.1 - 2.0: total +4.5 39% · Crystal Palace +2.5 36% · Arsenal +2.5 31%  
-Faltas 11.7 - 10.2: total +23.5 36% · Crystal Palace +11.5 50% · Arsenal +11.5 33%  
-Tiros a puerta 3.0 - 5.5: total +9.5 35% · Crystal Palace +5.5 10% · Arsenal +4.5 61%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Crystal Palace + Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal → prob. 52%, cuota justa 1.93 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Crystal Palace + Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal + Menos de 11.5 faltas de Arsenal → prob. 38%, cuota justa 2.65  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal): cuota Unibet aprox. 1.49 (producto de piernas) · prob. 56% · ventaja -16%  
-
-## Crystal Palace vs Arsenal — 27/12 · 20:00
-
-👀 candidata · 🏴 Premier League · **Más de 3.5 córners de Arsenal** @ **1.19** (Unibet) · prob 78% vs casas 78% · ventaja -7%
-
-- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.78 - 1.83)  
-1 11% · X 21% · 2 68%  
-1X 32% · X2 89% · 12 79%  
-+1.5 74% · +2.5 48% · +3.5 27% · Ambos marcan 46%  
-Marcadores: 0-1 13% · 0-2 12% · 1-1 11% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Crystal Palace ❌❌➖✅➖ | Arsenal ➖➖➖✅✅  
-• H2H: 26 desde 2013: 3V-7E-16D · 3.2 goles/partido · +2.5 en 65%  
-• Bajas: Crystal Palace: 6 fuera, 4 duda (Tyrick Mitchell, Quinten Timber, Jean-Philippe Mateta); Arsenal: 1 fuera, 0 duda (Bukayo Saka)  
-• Favorito de las casas: Arsenal @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 3.7 - 6.0: total +10.5 38% · Crystal Palace +5.5 19% · Arsenal +4.5 66%  
-Tarjetas 2.1 - 2.0: total +4.5 39% · Crystal Palace +2.5 36% · Arsenal +2.5 31%  
-Faltas 11.7 - 10.2: total +23.5 36% · Crystal Palace +11.5 50% · Arsenal +11.5 33%  
-Tiros a puerta 3.0 - 5.5: total +9.5 35% · Crystal Palace +5.5 10% · Arsenal +4.5 61%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Crystal Palace + Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal → prob. 52%, cuota justa 1.93 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Crystal Palace + Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal + Menos de 11.5 faltas de Arsenal → prob. 38%, cuota justa 2.65  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal): cuota Unibet aprox. 1.49 (producto de piernas) · prob. 56% · ventaja -16%  
-
-## Crystal Palace vs Arsenal — 27/12 · 20:00
-
-👀 candidata · 🏴 Premier League · **Menos de 8.5 córners de Arsenal** @ **1.20** (Unibet) · prob 78% vs casas 76% · ventaja -6%
-
-- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.78 - 1.83)  
-1 11% · X 21% · 2 68%  
-1X 32% · X2 89% · 12 79%  
-+1.5 74% · +2.5 48% · +3.5 27% · Ambos marcan 46%  
-Marcadores: 0-1 13% · 0-2 12% · 1-1 11% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Crystal Palace ❌❌➖✅➖ | Arsenal ➖➖➖✅✅  
-• H2H: 26 desde 2013: 3V-7E-16D · 3.2 goles/partido · +2.5 en 65%  
-• Bajas: Crystal Palace: 6 fuera, 4 duda (Tyrick Mitchell, Quinten Timber, Jean-Philippe Mateta); Arsenal: 1 fuera, 0 duda (Bukayo Saka)  
-• Favorito de las casas: Arsenal @ 1.44  
-📐 **Estadísticas esperadas**  
-Córners 3.7 - 6.0: total +10.5 38% · Crystal Palace +5.5 19% · Arsenal +4.5 66%  
-Tarjetas 2.1 - 2.0: total +4.5 39% · Crystal Palace +2.5 36% · Arsenal +2.5 31%  
-Faltas 11.7 - 10.2: total +23.5 36% · Crystal Palace +11.5 50% · Arsenal +11.5 33%  
-Tiros a puerta 3.0 - 5.5: total +9.5 35% · Crystal Palace +5.5 10% · Arsenal +4.5 61%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Crystal Palace + Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal → prob. 52%, cuota justa 1.93 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Crystal Palace + Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal + Menos de 11.5 faltas de Arsenal → prob. 38%, cuota justa 2.65  
-🎯 No simulada (con cuota: Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal): cuota Unibet aprox. 1.49 (producto de piernas) · prob. 56% · ventaja -16%  
+Actualizado 27/12/2026 20:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Maritimo vs Sp Braga — 28/12 · 19:00
 
@@ -365,6 +183,156 @@ Tiros a puerta 3.5 - 5.0: total +8.5 47% · Maritimo +4.5 28% · Sp Braga +4.5 5
 
 - ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.09)  
+1 44% · X 29% · 2 27%  
+1X 73% · X2 56% · 12 71%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Gil Vicente ✅✅❌❌✅ | Arouca ❌➖❌➖➖  
+• H2H: 14 desde 2013: 0V-7E-7D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Gil Vicente: 2 fuera, 2 duda (Ricardo Esgaio, Ricardo Esgaio); Arouca: 2 fuera, 1 duda (Jose Fontan, Miguel Puche)  
+• Favorito de las casas: Gil Vicente @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 3.6: total +9.5 41% · Gil Vicente +5.5 43% · Arouca +4.5 31%  
+Tarjetas 2.2 - 2.5: total +5.5 33% · Gil Vicente +2.5 37% · Arouca +2.5 46%  
+Faltas 12.0 - 13.8: total +26.5 44% · Gil Vicente +13.5 33% · Arouca +13.5 51%  
+Tiros a puerta 4.7 - 3.2: total +8.5 39% · Gil Vicente +4.5 49% · Arouca +4.5 23%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Arouca + Menos de 4.5 córners de Arouca + Menos de 13.5 faltas de Gil Vicente → prob. 37%, cuota justa 2.71 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Arouca + Menos de 4.5 córners de Arouca + Menos de 13.5 faltas de Gil Vicente + Menos de 5.5 tarjetas → prob. 26%, cuota justa 3.82  
+
+## Gil Vicente vs Arouca — 28/12 · 19:45
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 7.5 córners** @ **1.36** (Unibet) · prob 67% vs casas 67% · ventaja -9%
+
+- ❌ Valor: ventaja -9% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.09)  
+1 44% · X 29% · 2 27%  
+1X 73% · X2 56% · 12 71%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Gil Vicente ✅✅❌❌✅ | Arouca ❌➖❌➖➖  
+• H2H: 14 desde 2013: 0V-7E-7D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Gil Vicente: 2 fuera, 2 duda (Ricardo Esgaio, Ricardo Esgaio); Arouca: 2 fuera, 1 duda (Jose Fontan, Miguel Puche)  
+• Favorito de las casas: Gil Vicente @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 3.6: total +9.5 41% · Gil Vicente +5.5 43% · Arouca +4.5 31%  
+Tarjetas 2.2 - 2.5: total +5.5 33% · Gil Vicente +2.5 37% · Arouca +2.5 46%  
+Faltas 12.0 - 13.8: total +26.5 44% · Gil Vicente +13.5 33% · Arouca +13.5 51%  
+Tiros a puerta 4.7 - 3.2: total +8.5 39% · Gil Vicente +4.5 49% · Arouca +4.5 23%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Arouca + Menos de 4.5 córners de Arouca + Menos de 13.5 faltas de Gil Vicente → prob. 37%, cuota justa 2.71 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Arouca + Menos de 4.5 córners de Arouca + Menos de 13.5 faltas de Gil Vicente + Menos de 5.5 tarjetas → prob. 26%, cuota justa 3.82  
+
+## Gil Vicente vs Arouca — 28/12 · 19:45
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 9.5 córners** @ **1.70** (Unibet) · prob 56% vs casas 54% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.09)  
+1 44% · X 29% · 2 27%  
+1X 73% · X2 56% · 12 71%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Gil Vicente ✅✅❌❌✅ | Arouca ❌➖❌➖➖  
+• H2H: 14 desde 2013: 0V-7E-7D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Gil Vicente: 2 fuera, 2 duda (Ricardo Esgaio, Ricardo Esgaio); Arouca: 2 fuera, 1 duda (Jose Fontan, Miguel Puche)  
+• Favorito de las casas: Gil Vicente @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 3.6: total +9.5 41% · Gil Vicente +5.5 43% · Arouca +4.5 31%  
+Tarjetas 2.2 - 2.5: total +5.5 33% · Gil Vicente +2.5 37% · Arouca +2.5 46%  
+Faltas 12.0 - 13.8: total +26.5 44% · Gil Vicente +13.5 33% · Arouca +13.5 51%  
+Tiros a puerta 4.7 - 3.2: total +8.5 39% · Gil Vicente +4.5 49% · Arouca +4.5 23%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Arouca + Menos de 4.5 córners de Arouca + Menos de 13.5 faltas de Gil Vicente → prob. 37%, cuota justa 2.71 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Arouca + Menos de 4.5 córners de Arouca + Menos de 13.5 faltas de Gil Vicente + Menos de 5.5 tarjetas → prob. 26%, cuota justa 3.82  
+
+## Gil Vicente vs Arouca — 28/12 · 19:45
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 4.5 córners de Gil Vicente** @ **1.60** (Unibet) · prob 57% vs casas 57% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.09)  
+1 44% · X 29% · 2 27%  
+1X 73% · X2 56% · 12 71%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Gil Vicente ✅✅❌❌✅ | Arouca ❌➖❌➖➖  
+• H2H: 14 desde 2013: 0V-7E-7D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Gil Vicente: 2 fuera, 2 duda (Ricardo Esgaio, Ricardo Esgaio); Arouca: 2 fuera, 1 duda (Jose Fontan, Miguel Puche)  
+• Favorito de las casas: Gil Vicente @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 3.6: total +9.5 41% · Gil Vicente +5.5 43% · Arouca +4.5 31%  
+Tarjetas 2.2 - 2.5: total +5.5 33% · Gil Vicente +2.5 37% · Arouca +2.5 46%  
+Faltas 12.0 - 13.8: total +26.5 44% · Gil Vicente +13.5 33% · Arouca +13.5 51%  
+Tiros a puerta 4.7 - 3.2: total +8.5 39% · Gil Vicente +4.5 49% · Arouca +4.5 23%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Arouca + Menos de 4.5 córners de Arouca + Menos de 13.5 faltas de Gil Vicente → prob. 37%, cuota justa 2.71 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Arouca + Menos de 4.5 córners de Arouca + Menos de 13.5 faltas de Gil Vicente + Menos de 5.5 tarjetas → prob. 26%, cuota justa 3.82  
+
+## Gil Vicente vs Arouca — 28/12 · 19:45
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 6.5 córners de Gil Vicente** @ **1.37** (Unibet) · prob 68% vs casas 67% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.09)  
+1 44% · X 29% · 2 27%  
+1X 73% · X2 56% · 12 71%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Gil Vicente ✅✅❌❌✅ | Arouca ❌➖❌➖➖  
+• H2H: 14 desde 2013: 0V-7E-7D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Gil Vicente: 2 fuera, 2 duda (Ricardo Esgaio, Ricardo Esgaio); Arouca: 2 fuera, 1 duda (Jose Fontan, Miguel Puche)  
+• Favorito de las casas: Gil Vicente @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 3.6: total +9.5 41% · Gil Vicente +5.5 43% · Arouca +4.5 31%  
+Tarjetas 2.2 - 2.5: total +5.5 33% · Gil Vicente +2.5 37% · Arouca +2.5 46%  
+Faltas 12.0 - 13.8: total +26.5 44% · Gil Vicente +13.5 33% · Arouca +13.5 51%  
+Tiros a puerta 4.7 - 3.2: total +8.5 39% · Gil Vicente +4.5 49% · Arouca +4.5 23%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Arouca + Menos de 4.5 córners de Arouca + Menos de 13.5 faltas de Gil Vicente → prob. 37%, cuota justa 2.71 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Arouca + Menos de 4.5 córners de Arouca + Menos de 13.5 faltas de Gil Vicente + Menos de 5.5 tarjetas → prob. 26%, cuota justa 3.82  
+
+## Gil Vicente vs Arouca — 28/12 · 19:45
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 3.5 córners de Arouca** @ **1.77** (Unibet) · prob 50% vs casas 52% · ventaja -12%
+
+- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.45 - 1.09)  
+1 44% · X 29% · 2 27%  
+1X 73% · X2 56% · 12 71%  
++1.5 73% · +2.5 47% · +3.5 25% · Ambos marcan 51%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 0-0 9%  
+🔎 **Claves**  
+• Forma: Gil Vicente ✅✅❌❌✅ | Arouca ❌➖❌➖➖  
+• H2H: 14 desde 2013: 0V-7E-7D · 2.6 goles/partido · +2.5 en 50%  
+• Bajas: Gil Vicente: 2 fuera, 2 duda (Ricardo Esgaio, Ricardo Esgaio); Arouca: 2 fuera, 1 duda (Jose Fontan, Miguel Puche)  
+• Favorito de las casas: Gil Vicente @ 2.05  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 3.6: total +9.5 41% · Gil Vicente +5.5 43% · Arouca +4.5 31%  
+Tarjetas 2.2 - 2.5: total +5.5 33% · Gil Vicente +2.5 37% · Arouca +2.5 46%  
+Faltas 12.0 - 13.8: total +26.5 44% · Gil Vicente +13.5 33% · Arouca +13.5 51%  
+Tiros a puerta 4.7 - 3.2: total +8.5 39% · Gil Vicente +4.5 49% · Arouca +4.5 23%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Arouca + Menos de 4.5 córners de Arouca + Menos de 13.5 faltas de Gil Vicente → prob. 37%, cuota justa 2.71 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Arouca + Menos de 4.5 córners de Arouca + Menos de 13.5 faltas de Gil Vicente + Menos de 5.5 tarjetas → prob. 26%, cuota justa 3.82  
+
+## Gil Vicente vs Arouca — 28/12 · 19:45
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 4.5 córners de Arouca** @ **1.46** (Unibet) · prob 66% vs casas 63% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.45 - 1.09)  
 1 44% · X 29% · 2 27%  
