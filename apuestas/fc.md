@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 27/12/2026 11:34 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 27/12/2026 12:05 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## cl1vlind vs v1nn — 27/12 · 11:42
+## mko1919 vs KraftVK — 27/12 · 12:27
 
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana v1nn** @ **2.14** (Unibet) · prob 55% vs casas 41% · ventaja +18%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana KraftVK** @ **1.87** (Unibet) · prob 61% vs casas 47% · ventaja +15%
 
-- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 118.826 partidos)  
-Goles esperados: cl1vlind 3.12 · v1nn 4.01  
-Ganador: cl1vlind 29% · empate 16% · v1nn 55%  
-Total: más de 7.5 goles 42% · menos 58%  
-Hándicap v1nn: −1.5 41% · −2.5 27%  
+📊 **Escenarios** (Poisson por jugador, 118.856 partidos)  
+Goles esperados: mko1919 2.45 · KraftVK 3.53  
+Ganador: mko1919 22% · empate 17% · KraftVK 61%  
+Total: más de 5.5 goles 55% · menos 45%  
+Hándicap KraftVK: −1.5 42% · −2.5 27%  
 🔎 **Claves**  
-• Forma: cl1vlind ✅✅❌❌➖ | v1nn ➖➖✅✅✅  
-• Partidos: cl1vlind 1552 | v1nn 1547  
+• Forma: mko1919 ❌❌❌❌➖ | KraftVK ✅✅❌✅➖  
+• Partidos: mko1919 1907 | KraftVK 1533  
+• Liga: World Cup B  
+• Unibet: 1 2.63 · X 4.35 · 2 1.87 (sin margen 33%/20%/47%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.87 (+15%) · Paf España 1.87 (+15%)  
+
+## cl1vlind vs dor1an — 27/12 · 12:30
+
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana cl1vlind** @ **1.81** (Unibet) · prob 64% vs casas 48% · ventaja +15%
+
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 118.856 partidos)  
+Goles esperados: cl1vlind 3.53 · dor1an 2.38  
+Ganador: cl1vlind 64% · empate 16% · dor1an 20%  
+Total: más de 5.5 goles 54% · menos 46%  
+Hándicap cl1vlind: −1.5 44% · −2.5 28%  
+🔎 **Claves**  
+• Forma: cl1vlind ❌❌➖✅❌ | dor1an ❌❌✅❌❌  
+• Partidos: cl1vlind 1554 | dor1an 1104  
 • Liga: Bundesliga  
-• Unibet: 1 2.28 · X 4.10 · 2 2.14 (sin margen 38%/21%/41%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.14 (+18%) · Paf España 2.14 (+18%)  
+• Unibet: 1 1.81 · X 3.75 · 2 3.05 (sin margen 48%/23%/29%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.81 (+15%) · Paf España 1.81 (+15%)  
 
-## dirowe vs Smetana — 27/12 · 11:44
+## v1nn vs cl1vlind — 27/12 · 12:42
 
-👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Empate** @ **6.50** (Unibet) · prob 17% vs casas 13% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana v1nn** @ **2.04** (Unibet) · prob 57% vs casas 43% · ventaja +16%
 
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 118.826 partidos)  
-Goles esperados: dirowe 3.12 · Smetana 3.74  
-Ganador: dirowe 33% · empate 17% · Smetana 51%  
-Total: más de 6.5 goles 53% · menos 47%  
-Hándicap Smetana: −1.5 36% · −2.5 23%  
-🔎 **Claves**  
-• Forma: dirowe ✅❌❌✅❌ | Smetana ➖❌✅❌❌  
-• Partidos: dirowe 1684 | Smetana 2192  
-• Liga: EFL Championship  
-• Unibet: 1 3.35 · X 6.50 · 2 1.43 (sin margen 26%/13%/61%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.50 (+10%) · Paf España 6.50 (+10%)  
-
-## riko vs Int1liGenT — 27/12 · 11:48
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana riko** @ **2.28** (Unibet) · prob 57% vs casas 38% · ventaja +30%
-
-- ❌ Valor: ventaja +30% (mín. 16% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 118.826 partidos)  
-Goles esperados: riko 2.88 · Int1liGenT 2.08  
-Ganador: riko 57% · empate 19% · Int1liGenT 24%  
-Total: más de 4.5 goles 55% · menos 45%  
-Hándicap riko: −1.5 37% · −2.5 21%  
+📊 **Escenarios** (Poisson por jugador, 118.856 partidos)  
+Goles esperados: v1nn 3.95 · cl1vlind 3.07  
+Ganador: v1nn 57% · empate 16% · cl1vlind 27%  
+Total: más de 7.5 goles 40% · menos 60%  
+Hándicap v1nn: −1.5 40% · −2.5 26%  
 🔎 **Claves**  
-• Forma: riko ✅❌✅✅✅ | Int1liGenT ❌✅✅❌❌  
-• Partidos: riko 1270 | Int1liGenT 800  
-• Liga: World Cup A  
-• Unibet: 1 2.28 · X 4.10 · 2 2.16 (sin margen 38%/21%/40%) · ventaja +30%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.28 (+30%) · Paf España 2.28 (+30%)  
+• Forma: v1nn ✅✅✅➖✅ | cl1vlind ❌❌➖✅❌  
+• Partidos: v1nn 1549 | cl1vlind 1554  
+• Liga: Bundesliga  
+• Unibet: 1 2.04 · X 4.10 · 2 2.43 (sin margen 43%/21%/36%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.04 (+16%) · Paf España 2.04 (+16%)  
 
