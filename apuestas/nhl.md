@@ -1,6 +1,6 @@
 # 🏒 NHL · apuestas de valor
 
-Actualizado 27/12/2026 03:06 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 27/12/2026 03:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Calgary Flames vs Vancouver Canucks — 27/12 · 04:00
 
