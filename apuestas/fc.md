@@ -1,6 +1,44 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 27/12/2026 20:40 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 27/12/2026 21:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+
+## Bosko vs Piljar — 27/12 · 21:20
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Piljar** @ **1.71** (Unibet) · prob 63% vs casas 51% · ventaja +8%
+
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.351 partidos)  
+Goles esperados: Bosko 3.28 · Piljar 4.57  
+Ganador: Bosko 23% · empate 14% · Piljar 63%  
+Total: más de 7.5 goles 53% · menos 47%  
+Hándicap Piljar: −1.5 46% · −2.5 33%  
+🔎 **Claves**  
+• Forma: Bosko ➖❌❌✅❌ | Piljar ✅✅❌✅❌  
+• Partidos: Bosko 1102 | Piljar 1072  
+• Liga: Champions League B 2x6  
+• Unibet: 1 2.75 · X 5.10 · 2 1.71 (sin margen 32%/17%/51%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.71 (+8%) · Paf España 1.71 (+8%)  
+
+## DEKSON vs Linox — 27/12 · 21:31
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Linox** @ **2.23** (Unibet) · prob 51% vs casas 39% · ventaja +14%
+
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.351 partidos)  
+Goles esperados: DEKSON 2.00 · Linox 2.59  
+Ganador: DEKSON 28% · empate 21% · Linox 51%  
+Total: más de 4.5 goles 48% · menos 52%  
+Hándicap Linox: −1.5 33% · −2.5 18%  
+🔎 **Claves**  
+• Forma: DEKSON ❌✅➖❌❌ | Linox ✅✅➖➖❌  
+• Partidos: DEKSON 1054 | Linox 1409  
+• Liga: Serie A  
+• Unibet: 1 2.23 · X 3.95 · 2 2.23 (sin margen 39%/22%/39%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.23 (+14%) · Paf España 2.23 (+14%)  
 
 ## Kostolom89 vs Sheva — 27/12 · 22:15
 
