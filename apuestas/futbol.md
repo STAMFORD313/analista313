@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 27/12/2026 17:38 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 27/12/2026 18:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Gent vs Antwerp — 27/12 · 18:30
 
