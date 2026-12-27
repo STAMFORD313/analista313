@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 27/12/2026 15:07 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 27/12/2026 15:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Genk vs Lommel SK — 27/12 · 16:00
 

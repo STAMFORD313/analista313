@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 27/12/2026 15:07 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 27/12/2026 15:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Atlanta Falcons vs Tampa Bay Buccaneers — 27/12 · 19:00
 
