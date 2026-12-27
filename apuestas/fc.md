@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 27/12/2026 23:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 27/12/2026 23:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## kirman vs Skif — 27/12 · 23:22
+## kirman vs Kholys — 27/12 · 23:46
 
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana kirman** @ **1.74** (Unibet) · prob 62% vs casas 50% · ventaja +8%
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana kirman** @ **2.10** (Unibet) · prob 57% vs casas 41% · ventaja +20%
 
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 119.458 partidos)  
-Goles esperados: kirman 3.47 · Skif 2.44  
-Ganador: kirman 62% · empate 17% · Skif 22%  
-Total: más de 5.5 goles 54% · menos 46%  
-Hándicap kirman: −1.5 42% · −2.5 27%  
+📊 **Escenarios** (Poisson por jugador, 119.480 partidos)  
+Goles esperados: kirman 3.39 · Kholys 2.44  
+Ganador: kirman 57% · empate 17% · Kholys 25%  
+Total: más de 5.5 goles 53% · menos 47%  
+Hándicap kirman: −1.5 40% · −2.5 25%  
 🔎 **Claves**  
-• Forma: kirman ❌✅❌✅❌ | Skif ✅❌❌❌✅  
-• Partidos: kirman 1319 | Skif 1151  
+• Forma: kirman ✅❌✅❌✅ | Kholys ❌✅❌❌➖  
+• Partidos: kirman 1320 | Kholys 954  
 • Liga: Portugal Primera  
-• Unibet: 1 1.74 · X 3.90 · 2 3.20 (sin margen 50%/22%/27%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.74 (+7%) · Paf España 1.74 (+7%)  
+• Unibet: 1 2.10 · X 4.10 · 2 2.32 (sin margen 41%/21%/37%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.10 (+20%) · Paf España 2.10 (+20%)  
 
-## zaha vs Solya — 27/12 · 23:36
+## Tesla vs w1nkos — 28/12 · 00:02
 
-👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Gana zaha** @ **1.85** (Unibet) · prob 60% vs casas 47% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Tesla** @ **2.00** (Unibet) · prob 58% vs casas 43% · ventaja +15%
 
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 119.458 partidos)  
-Goles esperados: zaha 5.25 · Solya 4.09  
-Ganador: zaha 60% · empate 13% · Solya 27%  
-Total: más de 9.5 goles 46% · menos 54%  
-Hándicap zaha: −1.5 45% · −2.5 33%  
+📊 **Escenarios** (Poisson por jugador, 119.480 partidos)  
+Goles esperados: Tesla 4.18 · w1nkos 3.27  
+Ganador: Tesla 58% · empate 15% · w1nkos 27%  
+Total: más de 7.5 goles 47% · menos 53%  
+Hándicap Tesla: −1.5 41% · −2.5 27%  
 🔎 **Claves**  
-• Forma: zaha ✅✅✅✅✅ | Solya ✅❌✅✅✅  
-• Partidos: zaha 691 | Solya 632  
-• Liga: Argentina Super League 2x6  
-• Unibet: 1 1.85 · X 5.30 · 2 2.43 (sin margen 47%/17%/36%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.85 (+10%) · Paf España 1.85 (+10%)  
+• Forma: Tesla ✅✅➖➖➖ | w1nkos ❌➖✅❌❌  
+• Partidos: Tesla 1809 | w1nkos 1983  
+• Liga: Premier League  
+• Unibet: 1 2.00 · X 3.35 · 2 2.80 (sin margen 43%/26%/31%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.00 (+15%) · Paf España 2.00 (+15%)  
+
+## w1nkos vs Maxa — 28/12 · 00:14
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Maxa** @ **2.20** (Unibet) · prob 51% vs casas 40% · ventaja +13%
+
+- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.480 partidos)  
+Goles esperados: w1nkos 3.07 · Maxa 3.71  
+Ganador: w1nkos 32% · empate 17% · Maxa 51%  
+Total: más de 6.5 goles 52% · menos 48%  
+Hándicap Maxa: −1.5 37% · −2.5 23%  
+🔎 **Claves**  
+• Forma: w1nkos ❌➖✅❌❌ | Maxa ✅✅✅❌➖  
+• Partidos: w1nkos 1983 | Maxa 1726  
+• Liga: Premier League  
+• Unibet: 1 2.14 · X 4.50 · 2 2.20 (sin margen 41%/19%/40%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.20 (+13%) · Paf España 2.20 (+13%)  
 

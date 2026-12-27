@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 27/12/2026 23:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 27/12/2026 23:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Maritimo vs Sp Braga — 28/12 · 19:00
 
