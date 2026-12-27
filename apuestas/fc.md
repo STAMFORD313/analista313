@@ -1,25 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 27/12/2026 21:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 27/12/2026 21:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Shinobu vs kanufriev — 27/12 · 21:44
+## Tesla vs w1nkos — 27/12 · 21:52
 
-👀 candidata · 🎮⚽ FC 27 · Copa America · **Empate** @ **6.75** (Unibet) · prob 19% vs casas 13% · ventaja +30%
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Tesla** @ **1.87** (Unibet) · prob 57% vs casas 46% · ventaja +7%
 
-- ❌ Valor: ventaja +30% (mín. 16% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 119.378 partidos)  
-Goles esperados: Shinobu 2.64 · kanufriev 2.87  
-Ganador: Shinobu 34% · empate 19% · kanufriev 46%  
-Total: más de 5.5 goles 47% · menos 53%  
-Hándicap kanufriev: −1.5 29% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 119.384 partidos)  
+Goles esperados: Tesla 4.04 · w1nkos 3.18  
+Ganador: Tesla 57% · empate 16% · w1nkos 27%  
+Total: más de 7.5 goles 43% · menos 57%  
+Hándicap Tesla: −1.5 40% · −2.5 27%  
 🔎 **Claves**  
-• Forma: Shinobu ➖❌➖➖❌ | kanufriev ❌❌➖➖❌  
-• Partidos: Shinobu 2560 | kanufriev 919  
-• Liga: Copa America  
-• Unibet: 1 3.50 · X 6.75 · 2 1.40 (sin margen 25%/13%/62%) · ventaja +30%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.75 (+30%) · Paf España 6.75 (+30%)  
+• Forma: Tesla ➖✅➖✅✅ | w1nkos ✅✅✅❌❌  
+• Partidos: Tesla 1801 | w1nkos 1975  
+• Liga: LaLiga  
+• Unibet: 1 1.87 · X 3.70 · 2 2.90 (sin margen 47%/24%/30%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.87 (+7%) · Paf España 1.87 (+7%)  
 
 ## goldfer vs Simaponika — 27/12 · 21:55
 
@@ -39,6 +39,44 @@ Hándicap goldfer: −1.5 44% · −2.5 27%
 • Liga: World Cup A  
 • Unibet: 1 1.62 · X 4.60 · 2 3.30 (sin margen 54%/19%/27%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 1.62 (+10%) · Paf España 1.62 (+10%)  
+
+## Bosko vs Lufy — 27/12 · 21:56
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Bosko** @ **2.33** (Unibet) · prob 46% vs casas 37% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.384 partidos)  
+Goles esperados: Bosko 4.43 · Lufy 4.21  
+Ganador: Bosko 46% · empate 15% · Lufy 39%  
+Total: más de 8.5 goles 50% · menos 50%  
+Hándicap Bosko: −1.5 33% · −2.5 22%  
+🔎 **Claves**  
+• Forma: Bosko ❌❌✅❌✅ | Lufy ➖❌❌✅❌  
+• Partidos: Bosko 1103 | Lufy 1414  
+• Liga: Champions League B 2x6  
+• Unibet: 1 2.33 · X 4.40 · 2 2.04 (sin margen 37%/20%/43%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.33 (+7%) · Paf España 2.33 (+7%)  
+
+## hrk vs Skif — 27/12 · 22:10
+
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana Skif** @ **3.90** (Unibet) · prob 28% vs casas 23% · ventaja +9%
+
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.384 partidos)  
+Goles esperados: hrk 3.30 · Skif 2.78  
+Ganador: hrk 54% · empate 18% · Skif 28%  
+Total: más de 6.5 goles 41% · menos 59%  
+Hándicap hrk: −1.5 34% · −2.5 20%  
+🔎 **Claves**  
+• Forma: hrk ➖❌➖✅✅ | Skif ✅✅✅✅✅  
+• Partidos: hrk 1470 | Skif 1147  
+• Liga: Portugal Primera  
+• Unibet: 1 1.56 · X 4.20 · 2 3.90 (sin margen 56%/21%/23%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.90 (+9%) · Paf España 3.90 (+9%)  
 
 ## steeffant vs Piljar — 27/12 · 22:14
 
