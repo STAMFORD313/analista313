@@ -6838,7 +6838,10 @@
     "away": "Toronto Maple Leafs",
     "txt": "Gana Montreal Canadiens",
     "odds": 1.645,
-    "p": 0.6257
+    "p": 0.6257,
+    "ok": true,
+    "por": "ganó Montreal Canadiens 3-2",
+    "clv": -0.089
    },
    {
     "src": "espn:nfl",
