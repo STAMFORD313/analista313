@@ -1,41 +1,6 @@
 # 🏒 NHL · apuestas de valor
 
-Actualizado 27/12/2026 01:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Washington Capitals vs Columbus Blue Jackets — 27/12 · 02:00
-
-👀 candidata · 🏒 NHL · **Más de 6.5 goles** @ **2.05** (DraftKings) · prob 47% vs casas 47% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏒 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **6.1** goles · línea 6.5  
-Más 47% · Menos 53%  
-🔎 **Claves**  
-• Forma: Washington Capitals ✅✅❌❌✅ | Columbus Blue Jackets ❌✅✅✅✅  
-• H2H: 50 desde 2016: 32-17  
-• Bajas: Washington Capitals: 2 fuera, 0 duda (Boone Jenner, Jakob Chychrun); Columbus Blue Jackets: 0 fuera, 2 duda  
-🧩 Combinada: Gana Columbus Blue Jackets + Menos de 6.5 goles → prob. 21%, cuota justa 4.76  
-🎯 No simulada (NHL): cuota DraftKings aprox. 4.57 (producto de piernas) · prob. 21% · ventaja -4%  
-
-## Washington Capitals vs Columbus Blue Jackets — 27/12 · 02:00
-
-👀 candidata · 🏒 NHL · **Gana Washington Capitals** @ **1.54** (DraftKings) · prob 62% vs casas 62% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏒 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 14.966 partidos y bajas)  
-Gana Washington Capitals 56% · Gana Columbus Blue Jackets 44%  
-Casas: Washington Capitals 62% · Columbus Blue Jackets 38%  
-Hándicap WSH -185 · Total puntos 6.5  
-🔎 **Claves**  
-• Forma: Washington Capitals ✅✅❌❌✅ | Columbus Blue Jackets ❌✅✅✅✅  
-• H2H: 50 desde 2016: 32-17  
-• Bajas: Washington Capitals: 2 fuera, 0 duda (Boone Jenner, Jakob Chychrun); Columbus Blue Jackets: 0 fuera, 2 duda  
-• Favorito de las casas: Washington Capitals @ 1.54  
-🧩 Combinada: Gana Columbus Blue Jackets + Menos de 6.5 goles → prob. 21%, cuota justa 4.76  
-🎯 No simulada (NHL): cuota DraftKings aprox. 4.57 (producto de piernas) · prob. 21% · ventaja -4%  
+Actualizado 27/12/2026 02:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Calgary Flames vs Vancouver Canucks — 27/12 · 04:00
 
