@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 27/12/2026 06:32 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 27/12/2026 07:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## hrk vs kirman — 27/12 · 06:38
+## Lx7ss vs riko — 27/12 · 07:06
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana kirman** @ **2.85** (Unibet) · prob 50% vs casas 31% · ventaja +42%
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana riko** @ **1.84** (Unibet) · prob 65% vs casas 48% · ventaja +20%
 
-- ❌ Valor: ventaja +42% (mín. 18% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 118.566 partidos)  
-Goles esperados: hrk 2.69 · kirman 3.27  
-Ganador: hrk 32% · empate 18% · kirman 50%  
-Total: más de 5.5 goles 55% · menos 45%  
-Hándicap kirman: −1.5 35% · −2.5 21%  
+📊 **Escenarios** (Poisson por jugador, 118.589 partidos)  
+Goles esperados: Lx7ss 2.23 · riko 3.46  
+Ganador: Lx7ss 19% · empate 16% · riko 65%  
+Total: más de 5.5 goles 50% · menos 50%  
+Hándicap riko: −1.5 45% · −2.5 29%  
 🔎 **Claves**  
-• Forma: hrk ❌➖❌➖✅ | kirman ❌✅➖❌✅  
-• Partidos: hrk 1469 | kirman 1313  
-• Liga: Serie A  
-• Unibet: 1 1.70 · X 5.00 · 2 2.85 (sin margen 52%/18%/31%) · ventaja +42%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.85 (+41%) · Paf España 2.85 (+41%)  
-
-## Kholys vs Skif — 27/12 · 06:38
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Skif** @ **3.15** (Unibet) · prob 35% vs casas 28% · ventaja +9%
-
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 118.566 partidos)  
-Goles esperados: Kholys 3.09 · Skif 2.98  
-Ganador: Kholys 47% · empate 19% · Skif 35%  
-Total: más de 6.5 goles 40% · menos 60%  
-Hándicap Kholys: −1.5 28% · −2.5 16%  
-🔎 **Claves**  
-• Forma: Kholys ✅❌❌❌❌ | Skif ❌❌✅✅✅  
-• Partidos: Kholys 947 | Skif 1145  
-• Liga: Serie A  
-• Unibet: 1 1.63 · X 4.80 · 2 3.15 (sin margen 54%/18%/28%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.15 (+9%) · Paf España 3.15 (+9%)  
-
-## Lx7ss vs Rodja — 27/12 · 06:42
-
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Rodja** @ **2.33** (Unibet) · prob 53% vs casas 37% · ventaja +24%
-
-- ✅ Valor: ventaja +24% (mín. 14% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 118.566 partidos)  
-Goles esperados: Lx7ss 2.75 · Rodja 3.52  
-Ganador: Lx7ss 29% · empate 18% · Rodja 53%  
-Total: más de 6.5 goles 44% · menos 56%  
-Hándicap Rodja: −1.5 38% · −2.5 24%  
-🔎 **Claves**  
-• Forma: Lx7ss ❌❌❌❌❌ | Rodja ❌✅✅✅➖  
-• Partidos: Lx7ss 1829 | Rodja 1484  
+• Forma: Lx7ss ❌❌❌✅➖ | riko ✅❌✅✅➖  
+• Partidos: Lx7ss 1831 | riko 1254  
 • Liga: Bundesliga  
-• Unibet: 1 2.04 · X 4.40 · 2 2.33 (sin margen 43%/20%/37%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.33 (+24%) · Paf España 2.33 (+24%)  
+• Unibet: 1 2.75 · X 4.20 · 2 1.84 (sin margen 32%/21%/47%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.84 (+20%) · Paf España 1.84 (+20%)  
+
+## A1ose vs cl1vlind — 27/12 · 07:24
+
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana A1ose** @ **2.65** (Unibet) · prob 44% vs casas 33% · ventaja +15%
+
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 118.589 partidos)  
+Goles esperados: A1ose 3.43 · cl1vlind 3.38  
+Ganador: A1ose 43% · empate 18% · cl1vlind 39%  
+Total: más de 6.5 goles 52% · menos 48%  
+Hándicap A1ose: −1.5 29% · −2.5 17%  
+🔎 **Claves**  
+• Forma: A1ose ➖❌❌✅❌ | cl1vlind ❌✅➖❌✅  
+• Partidos: A1ose 1877 | cl1vlind 1536  
+• Liga: Europa League  
+• Unibet: 1 2.65 · X 2.85 · 2 2.33 (sin margen 33%/30%/37%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.65 (+15%) · Paf España 2.65 (+15%)  
+
+## flamez vs v1nniePuh — 27/12 · 07:30
+
+👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana flamez** @ **2.25** (Unibet) · prob 49% vs casas 39% · ventaja +11%
+
+- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 118.589 partidos)  
+Goles esperados: flamez 4.56 · v1nniePuh 4.36  
+Ganador: flamez 49% · empate 15% · v1nniePuh 36%  
+Total: más de 8.5 goles 53% · menos 47%  
+Hándicap flamez: −1.5 33% · −2.5 22%  
+🔎 **Claves**  
+• Forma: flamez ✅✅❌✅✅ | v1nniePuh ➖➖✅✅✅  
+• Partidos: flamez 1338 | v1nniePuh 1237  
+• Liga: Premier League 2x6  
+• Unibet: 1 2.25 · X 5.80 · 2 1.90 (sin margen 39%/15%/46%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.25 (+11%) · Paf España 2.25 (+11%)  
 

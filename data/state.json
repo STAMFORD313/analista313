@@ -654,9 +654,6 @@
   "cbb|2026-12-30|Nevada Wolf Pack|South Dakota State Jackrabbits",
   "cbb|2026-12-30|Utah Utes|Air Force Falcons",
   "cbb|2026-12-30|Alabama Crimson Tide|Samford Bulldogs",
-  "fc|2439233",
-  "fc|2439294",
-  "fc|2439292",
   "fc|2439059",
   "fc|2439300",
   "fc|2439296",
@@ -1656,7 +1653,10 @@
   "fc|2452963",
   "fc|2450755",
   "fc|2452890",
-  "fc|2450754"
+  "fc|2450754",
+  "fc|2452895",
+  "fc|2452314",
+  "fc|2452799"
  ],
  "signals": [
   {
@@ -5563,7 +5563,11 @@
    "version": "7ff2ad2",
    "bajas": "Calgary Flames: 2 fuera, 1 duda (Brennan Othmann, Kevin Bahl); Vancouver Canucks: 7 fuera, 0 duda (Elias Pettersson, Jake DeBrusk, Zeev Buium)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-1",
+   "close_p": 0.5046,
+   "logged": true
   },
   {
    "market": "home",
@@ -5583,7 +5587,11 @@
    "version": "7ff2ad2",
    "bajas": "Calgary Flames: 2 fuera, 1 duda (Brennan Othmann, Kevin Bahl); Vancouver Canucks: 7 fuera, 0 duda (Elias Pettersson, Jake DeBrusk, Zeev Buium)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-1",
+   "close_p": 0.6114,
+   "logged": true
   },
   {
    "market": "over",
@@ -5605,7 +5613,11 @@
    "version": "7ff2ad2",
    "bajas": "Los Angeles Kings: 1 fuera, 1 duda (Darcy Kuemper); Utah Mammoth: 2 fuera, 0 duda (Michael Carcone, Maveric Lamoureux)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "4-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -5625,7 +5637,11 @@
    "version": "7ff2ad2",
    "bajas": "Los Angeles Kings: 1 fuera, 1 duda (Darcy Kuemper); Utah Mammoth: 2 fuera, 0 duda (Michael Carcone, Maveric Lamoureux)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "4-0",
+   "close_p": 0.4804,
+   "logged": true
   },
   {
    "market": "over",
@@ -5647,7 +5663,11 @@
    "version": "7ff2ad2",
    "bajas": "San Jose Sharks: 3 fuera, 2 duda (Yaroslav Askarov, Igor Chernyshov, Quentin Musty); Vegas Golden Knights: 1 fuera, 2 duda (Brett Howden)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "4-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -5667,31 +5687,10 @@
    "version": "7ff2ad2",
    "bajas": "San Jose Sharks: 3 fuera, 2 duda (Yaroslav Askarov, Igor Chernyshov, Quentin Musty); Vegas Golden Knights: 1 fuera, 2 duda (Brett Howden)",
    "considered": true,
-   "placed": false
-  },
-  {
-   "market": "H",
-   "pick": "KraftVK",
-   "odds": 2.5,
-   "book": "Unibet",
-   "implied": 0.347,
-   "edge": 0.223,
-   "sin_stake": true,
-   "p": 0.489,
-   "key": "fc|2447037",
-   "match": "KraftVK vs Bomb1to",
-   "start": "2026-12-24T05:57:00+00:00",
-   "league": "🎮⚽ FC 27 · World Cup A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle KraftVK vs Bomb1to (World Cup A): goles esperados 3.86-3.41, 1X2 49%/17%/34%. Sin cuotas de casa.",
-   "captured": "2026-12-24T04:56",
-   "version": "cfa4a1b",
-   "bajas": "",
-   "considered": true,
    "placed": false,
-   "score": "3-4",
-   "result": false,
-   "close_p": null,
+   "result": true,
+   "score": "4-3",
+   "close_p": 0.3982,
    "logged": true
   },
   {
@@ -26032,26 +26031,16 @@
    "start": "2026-12-27T05:38:00+00:00",
    "league": "🎮⚽ FC 27 · Serie A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 118.566 partidos)",
-    "Goles esperados: hrk 2.69 · kirman 3.27",
-    "Ganador: hrk 32% · empate 18% · kirman 50%",
-    "Total: más de 5.5 goles 55% · menos 45%",
-    "Hándicap kirman: −1.5 35% · −2.5 21%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: hrk ❌➖❌➖✅ | kirman ❌✅➖❌✅",
-    "• Partidos: hrk 1469 | kirman 1313",
-    "• Liga: Serie A",
-    "• Unibet: 1 1.70 · X 5.00 · 2 2.85 (sin margen 52%/18%/31%) · ventaja +42%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.85 (+41%) · Paf España 2.85 (+41%)"
-   ],
    "context": "EA FC Esoccer Battle hrk vs kirman (Serie A): goles esperados 2.69-3.27, 1X2 32%/18%/50%. Sin cuotas de casa.",
    "captured": "2026-12-27T05:32",
    "version": "e7b83ef",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "4-3",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -26067,27 +26056,17 @@
    "start": "2026-12-27T05:42:00+00:00",
    "league": "🎮⚽ FC 27 · Bundesliga",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 118.566 partidos)",
-    "Goles esperados: Lx7ss 2.75 · Rodja 3.52",
-    "Ganador: Lx7ss 29% · empate 18% · Rodja 53%",
-    "Total: más de 6.5 goles 44% · menos 56%",
-    "Hándicap Rodja: −1.5 38% · −2.5 24%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Lx7ss ❌❌❌❌❌ | Rodja ❌✅✅✅➖",
-    "• Partidos: Lx7ss 1829 | Rodja 1484",
-    "• Liga: Bundesliga",
-    "• Unibet: 1 2.04 · X 4.40 · 2 2.33 (sin margen 43%/20%/37%) · ventaja +24%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.33 (+24%) · Paf España 2.33 (+24%)"
-   ],
    "context": "EA FC Esoccer Battle Lx7ss vs Rodja (Bundesliga): goles esperados 2.75-3.52, 1X2 29%/18%/53%. Sin cuotas de casa.",
    "captured": "2026-12-27T05:32",
    "version": "e7b83ef",
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "4-4",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -26103,27 +26082,122 @@
    "start": "2026-12-27T05:38:00+00:00",
    "league": "🎮⚽ FC 27 · Serie A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 118.566 partidos)",
-    "Goles esperados: Kholys 3.09 · Skif 2.98",
-    "Ganador: Kholys 47% · empate 19% · Skif 35%",
-    "Total: más de 6.5 goles 40% · menos 60%",
-    "Hándicap Kholys: −1.5 28% · −2.5 16%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Kholys ✅❌❌❌❌ | Skif ❌❌✅✅✅",
-    "• Partidos: Kholys 947 | Skif 1145",
-    "• Liga: Serie A",
-    "• Unibet: 1 1.63 · X 4.80 · 2 3.15 (sin margen 54%/18%/28%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 3.15 (+9%) · Paf España 3.15 (+9%)"
-   ],
    "context": "EA FC Esoccer Battle Kholys vs Skif (Serie A): goles esperados 3.09-2.98, 1X2 47%/19%/35%. Sin cuotas de casa.",
    "captured": "2026-12-27T05:32",
    "version": "e7b83ef",
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "2-4",
+   "result": true,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "A",
+   "pick": "riko",
+   "odds": 1.84,
+   "book": "Unibet",
+   "implied": 0.475,
+   "edge": 0.196,
+   "sin_stake": true,
+   "p": 0.65,
+   "key": "fc|2452895",
+   "match": "Lx7ss vs riko",
+   "start": "2026-12-27T06:06:00+00:00",
+   "league": "🎮⚽ FC 27 · Bundesliga",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 118.589 partidos)",
+    "Goles esperados: Lx7ss 2.23 · riko 3.46",
+    "Ganador: Lx7ss 19% · empate 16% · riko 65%",
+    "Total: más de 5.5 goles 50% · menos 50%",
+    "Hándicap riko: −1.5 45% · −2.5 29%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Lx7ss ❌❌❌✅➖ | riko ✅❌✅✅➖",
+    "• Partidos: Lx7ss 1831 | riko 1254",
+    "• Liga: Bundesliga",
+    "• Unibet: 1 2.75 · X 4.20 · 2 1.84 (sin margen 32%/21%/47%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 1.84 (+20%) · Paf España 1.84 (+20%)"
+   ],
+   "context": "EA FC Esoccer Battle Lx7ss vs riko (Bundesliga): goles esperados 2.23-3.46, 1X2 19%/16%/65%. Sin cuotas de casa.",
+   "captured": "2026-12-27T06:01",
+   "version": "5878d10",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "A1ose",
+   "odds": 2.65,
+   "book": "Unibet",
+   "implied": 0.326,
+   "edge": 0.152,
+   "sin_stake": true,
+   "p": 0.435,
+   "key": "fc|2452314",
+   "match": "A1ose vs cl1vlind",
+   "start": "2026-12-27T06:24:00+00:00",
+   "league": "🎮⚽ FC 27 · Europa League",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 118.589 partidos)",
+    "Goles esperados: A1ose 3.43 · cl1vlind 3.38",
+    "Ganador: A1ose 43% · empate 18% · cl1vlind 39%",
+    "Total: más de 6.5 goles 52% · menos 48%",
+    "Hándicap A1ose: −1.5 29% · −2.5 17%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: A1ose ➖❌❌✅❌ | cl1vlind ❌✅➖❌✅",
+    "• Partidos: A1ose 1877 | cl1vlind 1536",
+    "• Liga: Europa League",
+    "• Unibet: 1 2.65 · X 2.85 · 2 2.33 (sin margen 33%/30%/37%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.65 (+15%) · Paf España 2.65 (+15%)"
+   ],
+   "context": "EA FC Esoccer Battle A1ose vs cl1vlind (Europa League): goles esperados 3.43-3.38, 1X2 43%/18%/39%. Sin cuotas de casa.",
+   "captured": "2026-12-27T06:01",
+   "version": "5878d10",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "flamez",
+   "odds": 2.25,
+   "book": "Unibet",
+   "implied": 0.389,
+   "edge": 0.106,
+   "sin_stake": true,
+   "p": 0.491,
+   "key": "fc|2452799",
+   "match": "flamez vs v1nniePuh",
+   "start": "2026-12-27T06:30:00+00:00",
+   "league": "🎮⚽ FC 27 · Premier League 2x6",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 118.589 partidos)",
+    "Goles esperados: flamez 4.56 · v1nniePuh 4.36",
+    "Ganador: flamez 49% · empate 15% · v1nniePuh 36%",
+    "Total: más de 8.5 goles 53% · menos 47%",
+    "Hándicap flamez: −1.5 33% · −2.5 22%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: flamez ✅✅❌✅✅ | v1nniePuh ➖➖✅✅✅",
+    "• Partidos: flamez 1338 | v1nniePuh 1237",
+    "• Liga: Premier League 2x6",
+    "• Unibet: 1 2.25 · X 5.80 · 2 1.90 (sin margen 39%/15%/46%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.25 (+11%) · Paf España 2.25 (+11%)"
+   ],
+   "context": "EA FC Esoccer Battle flamez vs v1nniePuh (Premier League 2x6): goles esperados 4.56-4.36, 1X2 49%/15%/36%. Sin cuotas de casa.",
+   "captured": "2026-12-27T06:01",
+   "version": "5878d10",
+   "bajas": "",
+   "considered": true,
+   "placed": false
   }
  ],
  "bank": {
@@ -26588,114 +26662,6 @@
  "scoreboard_text": "📊 <b>MARCADOR DEL BOT</b>\n━━━━━━━━━━━━━━━\n🟩 Ganadas: <b>11</b> (37 %)\n🟥 Perdidas: <b>19</b> (63 %)\n⏳ En juego: 0\n\nÚltimas 30:\n🟥🟥🟥🟩🟥🟩🟥🟥🟥🟥🟥🟥🟥🟥🟩🟥🟥🟩🟩🟩🟩🟩🟥🟥🟥🟥🟩🟩🟥🟩\n━━━━━━━━━━━━━━━\n💵 Beneficio -17.17 $ · ROI -30.9 %\n📐 CLV medio +2.5 % (cuota cogida vs cierre)\n💰 Banca: <b>82.83 €</b> (-17.17 € desde 100 €) · libre 82.83 €{\"inline_keyboard\": [[{\"text\": \"\\ud83d\\udcc8 Ver historial completo y fallos\", \"url\": \"https://github.com/STAMFORD313/analista313/blob/main/ESTADISTICAS.md\"}], [{\"text\": \"\\u26bd F\\u00fatbol\", \"callback_data\": \"dep:futbol\"}, {\"text\": \"\\ud83c\\udfc0 NBA\\u00b7NCAA\", \"callback_data\": \"dep:nba\"}, {\"text\": \"\\ud83c\\udfc8 NFL\\u00b7NCAA\", \"callback_data\": \"dep:nfl\"}], [{\"text\": \"\\ud83c\\udfc6 Champions\\u00b7Europa\", \"callback_data\": \"dep:europa\"}, {\"text\": \"\\ud83c\\udfd2 NHL\", \"callback_data\": \"dep:nhl\"}, {\"text\": \"\\u26be MLB\", \"callback_data\": \"dep:mlb\"}], [{\"text\": \"\\ud83e\\udd4a UFC\", \"callback_data\": \"dep:ufc\"}, {\"text\": \"\\ud83c\\udfbe Tenis\", \"callback_data\": \"dep:tenis\"}, {\"text\": \"\\ud83c\\udfae CS2\", \"callback_data\": \"dep:cs2\"}], [{\"text\": \"\\ud83d\\udc09 Dota 2\", \"callback_data\": \"dep:dota2\"}, {\"text\": \"\\ud83e\\uddd9 LoL\", \"callback_data\": \"dep:lol\"}, {\"text\": \"\\ud83d\\udd2b R6 Siege\", \"callback_data\": \"dep:r6\"}], [{\"text\": \"\\ud83d\\udcf1 MLBB\", \"callback_data\": \"dep:mlbb\"}, {\"text\": \"\\ud83c\\udfae\\u26bd FC 27\", \"callback_data\": \"dep:fc\"}]]}",
  "fc_sent": "2026-12-27T05:32:00.419643+00:00",
  "sgp": {
-  "nhl|2026-12-27|Calgary Flames|Vancouver Canucks": {
-   "match": "Calgary Flames vs Vancouver Canucks",
-   "start": "2026-12-27T03:00Z",
-   "combos": [
-    {
-     "kind": "nhl",
-     "p": 0.2053,
-     "odds": 4.68,
-     "edge": -0.04,
-     "legs": [
-      {
-       "var": "win_away",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.384,
-       "odds": 2.5,
-       "text": "Gana Vancouver Canucks"
-      },
-      {
-       "var": "total_t",
-       "sign": -1,
-       "line": 6.5,
-       "p": 0.511,
-       "odds": 1.87,
-       "text": "Menos de 6.5 goles"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana Vancouver Canucks + Menos de 6.5 goles → prob. 21%, cuota justa 4.87",
-    "🎯 No simulada (NHL): cuota DraftKings aprox. 4.68 (producto de piernas) · prob. 21% · ventaja -4%"
-   ]
-  },
-  "nhl|2026-12-27|Los Angeles Kings|Utah Mammoth": {
-   "match": "Los Angeles Kings vs Utah Mammoth",
-   "start": "2026-12-27T03:00Z",
-   "combos": [
-    {
-     "kind": "nhl",
-     "p": 0.2383,
-     "odds": 4.0,
-     "edge": -0.046,
-     "legs": [
-      {
-       "var": "win_home",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.489,
-       "odds": 1.952,
-       "text": "Gana Los Angeles Kings"
-      },
-      {
-       "var": "total_t",
-       "sign": 1,
-       "line": 6.5,
-       "p": 0.468,
-       "odds": 2.05,
-       "text": "Más de 6.5 goles"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana Los Angeles Kings + Más de 6.5 goles → prob. 24%, cuota justa 4.20",
-    "🎯 No simulada (NHL): cuota DraftKings aprox. 4.00 (producto de piernas) · prob. 24% · ventaja -5%"
-   ]
-  },
-  "nhl|2026-12-27|San Jose Sharks|Vegas Golden Knights": {
-   "match": "San Jose Sharks vs Vegas Golden Knights",
-   "start": "2026-12-27T03:00Z",
-   "combos": [
-    {
-     "kind": "nhl",
-     "p": 0.2092,
-     "odds": 4.58,
-     "edge": -0.042,
-     "legs": [
-      {
-       "var": "win_home",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.4,
-       "odds": 2.4,
-       "text": "Gana San Jose Sharks"
-      },
-      {
-       "var": "total_t",
-       "sign": 1,
-       "line": 6.5,
-       "p": 0.5,
-       "odds": 1.909,
-       "text": "Más de 6.5 goles"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana San Jose Sharks + Más de 6.5 goles → prob. 21%, cuota justa 4.78",
-    "🎯 No simulada (NHL): cuota DraftKings aprox. 4.58 (producto de piernas) · prob. 21% · ventaja -4%"
-   ]
-  },
   "E1|2026-12-26|QPR|Bristol City": {
    "match": "QPR vs Bristol City",
    "start": "2026-12-26T15:00:00+00:00",
