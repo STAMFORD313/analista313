@@ -1,56 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 27/12/2026 22:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Kansas City Chiefs vs San Francisco 49ers — 27/12 · 22:25
-
-👀 candidata · 🏈 NFL · **Más de 47.5 puntos** @ **1.99** (DraftKings) · prob 48% vs casas 48% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **45.0** puntos · línea 47.5  
-Más 48% · Menos 52%  
-🔎 **Claves**  
-• Forma: Kansas City Chiefs ✅❌✅❌❌ | San Francisco 49ers ✅✅✅✅✅  
-• H2H: 8 desde 2017: 6-2  
-• Bajas: Kansas City Chiefs: 1 fuera, 24 duda (Melvin Smith Jr.); San Francisco 49ers: 2 fuera, 23 duda (Isaac Guerendo, De'Zhaun Stribling)  
-🧩 Combinada: Gana Kansas City Chiefs + Más de 47.5 puntos → prob. 19%, cuota justa 5.26  
-🎯 No simulada (NFL): cuota DraftKings aprox. 4.96 (producto de piernas) · prob. 19% · ventaja -6%  
-
-## Kansas City Chiefs vs San Francisco 49ers — 27/12 · 22:25
-
-👀 candidata · 🏈 NFL · **Kansas City Chiefs +3** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Kansas City Chiefs cubre +3 con prob. 49% (casas 49%)  
-🔎 **Claves**  
-• Forma: Kansas City Chiefs ✅❌✅❌❌ | San Francisco 49ers ✅✅✅✅✅  
-• H2H: 8 desde 2017: 6-2  
-• Bajas: Kansas City Chiefs: 1 fuera, 24 duda (Melvin Smith Jr.); San Francisco 49ers: 2 fuera, 23 duda (Isaac Guerendo, De'Zhaun Stribling)  
-🧩 Combinada: Gana Kansas City Chiefs + Más de 47.5 puntos → prob. 19%, cuota justa 5.26  
-🎯 No simulada (NFL): cuota DraftKings aprox. 4.96 (producto de piernas) · prob. 19% · ventaja -6%  
-
-## Kansas City Chiefs vs San Francisco 49ers — 27/12 · 22:25
-
-👀 candidata · 🏈 NFL · **Gana Kansas City Chiefs** @ **2.49** (DraftKings) · prob 38% vs casas 38% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 3.362 partidos y bajas)  
-Gana Kansas City Chiefs 31% · Gana San Francisco 49ers 69%  
-Casas: Kansas City Chiefs 39% · San Francisco 49ers 61%  
-Hándicap SF -3 · Total puntos 47.5  
-🔎 **Claves**  
-• Forma: Kansas City Chiefs ✅❌✅❌❌ | San Francisco 49ers ✅✅✅✅✅  
-• H2H: 8 desde 2017: 6-2  
-• Bajas: Kansas City Chiefs: 1 fuera, 24 duda (Melvin Smith Jr.); San Francisco 49ers: 2 fuera, 23 duda (Isaac Guerendo, De'Zhaun Stribling)  
-• Favorito de las casas: San Francisco 49ers @ 1.56  
-🧩 Combinada: Gana Kansas City Chiefs + Más de 47.5 puntos → prob. 19%, cuota justa 5.26  
-🎯 No simulada (NFL): cuota DraftKings aprox. 4.96 (producto de piernas) · prob. 19% · ventaja -6%  
+Actualizado 27/12/2026 22:40 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Dallas Cowboys vs Jacksonville Jaguars — 28/12 · 02:20
 
