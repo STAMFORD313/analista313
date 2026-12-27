@@ -654,9 +654,6 @@
   "cbb|2026-12-30|Nevada Wolf Pack|South Dakota State Jackrabbits",
   "cbb|2026-12-30|Utah Utes|Air Force Falcons",
   "cbb|2026-12-30|Alabama Crimson Tide|Samford Bulldogs",
-  "fc|2438805",
-  "fc|2439096",
-  "fc|2439092",
   "fc|2439095",
   "fc|2438815",
   "fc|2439097",
@@ -1656,7 +1653,10 @@
   "fc|2453107",
   "fc|2452505",
   "fc|2452351",
-  "fc|2452273"
+  "fc|2452273",
+  "fc|2453762",
+  "fc|2452272",
+  "fc|2452509"
  ],
  "signals": [
   {
@@ -5691,31 +5691,6 @@
    "result": true,
    "score": "4-3",
    "close_p": 0.3982,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "d1pseN",
-   "odds": 3.25,
-   "book": "Unibet",
-   "implied": 0.267,
-   "edge": 0.168,
-   "sin_stake": true,
-   "p": 0.359,
-   "key": "fc|2447073",
-   "match": "d1pseN vs Bomb1to",
-   "start": "2026-12-24T09:43:00+00:00",
-   "league": "🎮⚽ FC 27 · Serie A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle d1pseN vs Bomb1to (Serie A): goles esperados 2.68-2.86, 1X2 36%/19%/45%. Sin cuotas de casa.",
-   "captured": "2026-12-24T09:27",
-   "version": "91c9bee",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "3-4",
-   "result": false,
-   "close_p": null,
    "logged": true
   },
   {
@@ -25992,7 +25967,11 @@
    "version": "ead5c30",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-3",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -26013,7 +25992,11 @@
    "version": "ead5c30",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "4-3",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -26034,7 +26017,11 @@
    "version": "ead5c30",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-4",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -26050,27 +26037,17 @@
    "start": "2026-12-27T09:44:00+00:00",
    "league": "🎮⚽ FC 27 · EFL Championship",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 118.784 partidos)",
-    "Goles esperados: Smetana 3.79 · dirowe 3.13",
-    "Ganador: Smetana 52% · empate 17% · dirowe 31%",
-    "Total: más de 6.5 goles 54% · menos 46%",
-    "Hándicap Smetana: −1.5 37% · −2.5 24%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Smetana ❌✅✅➖➖ | dirowe ✅❌❌❌✅",
-    "• Partidos: Smetana 2188 | dirowe 1680",
-    "• Liga: EFL Championship",
-    "• Unibet: 1 1.40 · X 5.75 · 2 3.75 (sin margen 62%/15%/23%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 3.75 (+16%) · Paf España 3.75 (+16%)"
-   ],
    "context": "EA FC Esoccer Battle Smetana vs dirowe (EFL Championship): goles esperados 3.79-3.13, 1X2 52%/17%/31%. Sin cuotas de casa.",
    "captured": "2026-12-27T09:34",
    "version": "e0f74cc",
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "3-1",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",

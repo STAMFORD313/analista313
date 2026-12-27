@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 27/12/2026 10:34 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Smetana vs dirowe — 27/12 · 10:44
-
-👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Gana dirowe** @ **3.75** (Unibet) · prob 31% vs casas 23% · ventaja +16%
-
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 118.784 partidos)  
-Goles esperados: Smetana 3.79 · dirowe 3.13  
-Ganador: Smetana 52% · empate 17% · dirowe 31%  
-Total: más de 6.5 goles 54% · menos 46%  
-Hándicap Smetana: −1.5 37% · −2.5 24%  
-🔎 **Claves**  
-• Forma: Smetana ❌✅✅➖➖ | dirowe ✅❌❌❌✅  
-• Partidos: Smetana 2188 | dirowe 1680  
-• Liga: EFL Championship  
-• Unibet: 1 1.40 · X 5.75 · 2 3.75 (sin margen 62%/15%/23%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.75 (+16%) · Paf España 3.75 (+16%)  
+Actualizado 27/12/2026 11:04 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## KraftVK vs mko1919 — 27/12 · 11:27
 
