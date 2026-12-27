@@ -6872,5 +6872,51 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20261227170423058778",
+  "creada": "2026-12-27 17:04:23.058819+00:00",
+  "titulo": "Barrido · Combinada cuota 9.9",
+  "legs": [
+   {
+    "src": "espn:nfl",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-27 18:00:00+00:00",
+    "home": "Pittsburgh Steelers",
+    "away": "Carolina Panthers",
+    "txt": "Gana Pittsburgh Steelers",
+    "odds": 2.46,
+    "p": 0.42404
+   },
+   {
+    "src": "espn:nfl",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-27 18:00:00+00:00",
+    "home": "Baltimore Ravens",
+    "away": "Cleveland Browns",
+    "txt": "Gana Cleveland Browns",
+    "odds": 2.32,
+    "p": 0.44053
+   },
+   {
+    "src": "espn:nhl",
+    "side": "H",
+    "code": null,
+    "start": "2026-12-27 22:00:00+00:00",
+    "home": "St. Louis Blues",
+    "away": "New York Rangers",
+    "txt": "Gana St. Louis Blues",
+    "odds": 1.741,
+    "p": 0.58937
+   }
+  ],
+  "odds": 9.94,
+  "p": 0.11009569583304397,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
