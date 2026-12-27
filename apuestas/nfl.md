@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 27/12/2026 20:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 27/12/2026 20:40 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Las Vegas Raiders vs Tennessee Titans — 27/12 · 22:05
 
