@@ -2698,4 +2698,5 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-27,Nashville Predators vs Detroit Red Wings,nhl,2,0.1919,0,1,0.428,5.05,-0.031,0,,Gana Detroit Red Wings + Menos de 5.5 goles,1
 2026-12-27,Minnesota Wild vs Winnipeg Jets,nhl,2,0.206,1,2,0.453,4.67,-0.038,0,,Gana Winnipeg Jets + Menos de 6.5 goles,11
 2026-12-27,Montreal Canadiens vs Toronto Maple Leafs,nhl,2,0.2093,0,1,0.456,4.6,-0.038,0,,Gana Toronto Maple Leafs + Menos de 6.5 goles,1
-2026-12-27,Washington Capitals vs Columbus Blue Jackets,nhl,2,0.2101,0,0,0.455,4.57,-0.039,0,,Gana Columbus Blue Jackets + Menos de 6.5 goles,00
+2026-12-27,Washington Capitals vs Columbus Blue Jackets,nhl,2,0.2101,0,0,0.455,4.57,-0.039,0,,Gana Columbus Blue Jackets + Menos de 6.5 goles,0
+2026-12-27,Minnesota Vikings vs Washington Commanders,nfl,2,0.1396,1,2,0.3855,6.79,-0.053,0,,Gana Washington Commanders + Menos de 42.5 puntos,11
