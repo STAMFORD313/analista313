@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 27/12/2026 23:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## kirman vs Kholys — 27/12 · 23:46
-
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana kirman** @ **2.10** (Unibet) · prob 57% vs casas 41% · ventaja +20%
-
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 119.480 partidos)  
-Goles esperados: kirman 3.39 · Kholys 2.44  
-Ganador: kirman 57% · empate 17% · Kholys 25%  
-Total: más de 5.5 goles 53% · menos 47%  
-Hándicap kirman: −1.5 40% · −2.5 25%  
-🔎 **Claves**  
-• Forma: kirman ✅❌✅❌✅ | Kholys ❌✅❌❌➖  
-• Partidos: kirman 1320 | Kholys 954  
-• Liga: Portugal Primera  
-• Unibet: 1 2.10 · X 4.10 · 2 2.32 (sin margen 41%/21%/37%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.10 (+20%) · Paf España 2.10 (+20%)  
-
-## Tesla vs w1nkos — 28/12 · 00:02
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Tesla** @ **2.00** (Unibet) · prob 58% vs casas 43% · ventaja +15%
-
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 119.480 partidos)  
-Goles esperados: Tesla 4.18 · w1nkos 3.27  
-Ganador: Tesla 58% · empate 15% · w1nkos 27%  
-Total: más de 7.5 goles 47% · menos 53%  
-Hándicap Tesla: −1.5 41% · −2.5 27%  
-🔎 **Claves**  
-• Forma: Tesla ✅✅➖➖➖ | w1nkos ❌➖✅❌❌  
-• Partidos: Tesla 1809 | w1nkos 1983  
-• Liga: Premier League  
-• Unibet: 1 2.00 · X 3.35 · 2 2.80 (sin margen 43%/26%/31%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.00 (+15%) · Paf España 2.00 (+15%)  
+Actualizado 28/12/2026 00:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## w1nkos vs Maxa — 28/12 · 00:14
 
@@ -58,4 +20,61 @@ Hándicap Maxa: −1.5 37% · −2.5 23%
 • Liga: Premier League  
 • Unibet: 1 2.14 · X 4.50 · 2 2.20 (sin margen 41%/19%/40%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.20 (+13%) · Paf España 2.20 (+13%)  
+
+## Simaponika vs v1zzy — 28/12 · 00:17
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **5.75** (Unibet) · prob 19% vs casas 15% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.500 partidos)  
+Goles esperados: Simaponika 2.90 · v1zzy 2.50  
+Ganador: Simaponika 50% · empate 19% · v1zzy 30%  
+Total: más de 5.5 goles 45% · menos 55%  
+Hándicap Simaponika: −1.5 31% · −2.5 18%  
+🔎 **Claves**  
+• Forma: Simaponika ❌❌❌✅✅ | v1zzy ✅✅✅❌❌  
+• Partidos: Simaponika 2049 | v1zzy 396  
+• Liga: Serie A  
+• Unibet: 1 1.66 · X 5.75 · 2 2.80 (sin margen 53%/15%/32%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.75 (+10%) · Paf España 5.75 (+10%)  
+
+## Kholys vs KravaRK — 28/12 · 00:20
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana KravaRK** @ **2.50** (Unibet) · prob 42% vs casas 35% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.500 partidos)  
+Goles esperados: Kholys 2.69 · KravaRK 2.94  
+Ganador: Kholys 38% · empate 19% · KravaRK 42%  
+Total: más de 5.5 goles 49% · menos 51%  
+Hándicap KravaRK: −1.5 29% · −2.5 17%  
+🔎 **Claves**  
+• Forma: Kholys ❌➖❌✅❌ | KravaRK ✅➖✅➖❌  
+• Partidos: Kholys 957 | KravaRK 945  
+• Liga: World Cup A  
+• Unibet: 1 1.91 · X 4.50 · 2 2.50 (sin margen 46%/19%/35%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.50 (+6%) · Paf España 2.50 (+6%)  
+
+## Solya vs zaha — 28/12 · 00:30
+
+👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Gana zaha** @ **1.80** (Unibet) · prob 60% vs casas 49% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.500 partidos)  
+Goles esperados: Solya 4.07 · zaha 5.22  
+Ganador: Solya 27% · empate 14% · zaha 60%  
+Total: más de 9.5 goles 45% · menos 55%  
+Hándicap zaha: −1.5 45% · −2.5 32%  
+🔎 **Claves**  
+• Forma: Solya ✅✅✅✅❌ | zaha ✅✅❌✅✅  
+• Partidos: Solya 634 | zaha 694  
+• Liga: Argentina Super League 2x6  
+• Unibet: 1 2.35 · X 6.50 · 2 1.80 (sin margen 37%/14%/49%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.80 (+7%) · Paf España 1.80 (+7%)  
 
