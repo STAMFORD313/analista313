@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 27/12/2026 09:33 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 27/12/2026 09:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## berg vs Loka — 27/12 · 09:36
+## mko1919 vs KraftVK — 27/12 · 10:07
 
-👀 candidata · 🎮⚽ FC 27 · MLS · **Gana Loka** @ **1.50** (Unibet) · prob 73% vs casas 58% · ventaja +9%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana KraftVK** @ **1.96** (Unibet) · prob 61% vs casas 44% · ventaja +20%
 
-- ❌ Valor: ventaja +9% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 118.722 partidos)  
-Goles esperados: berg 2.38 · Loka 4.30  
-Ganador: berg 14% · empate 13% · Loka 73%  
-Total: más de 6.5 goles 50% · menos 50%  
-Hándicap Loka: −1.5 56% · −2.5 40%  
+📊 **Escenarios** (Poisson por jugador, 118.742 partidos)  
+Goles esperados: mko1919 2.49 · KraftVK 3.55  
+Ganador: mko1919 22% · empate 17% · KraftVK 61%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap KraftVK: −1.5 42% · −2.5 27%  
 🔎 **Claves**  
-• Forma: berg ❌❌❌❌❌ | Loka ✅✅✅✅✅  
-• Partidos: berg 1801 | Loka 2258  
-• Liga: MLS  
-• Unibet: 1 3.25 · X 5.60 · 2 1.50 (sin margen 27%/15%/58%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.50 (+9%) · Paf España 1.50 (+9%)  
+• Forma: mko1919 ❌❌➖✅❌ | KraftVK ✅❌❌➖❌  
+• Partidos: mko1919 1899 | KraftVK 1525  
+• Liga: Serie A  
+• Unibet: 1 2.50 · X 4.20 · 2 1.96 (sin margen 35%/21%/44%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.96 (+20%) · Paf España 1.96 (+20%)  
 
-## Loka vs dirowe — 27/12 · 09:48
+## riko vs Lx7ss — 27/12 · 10:16
 
-👀 candidata · 🎮⚽ FC 27 · MLS · **Gana dirowe** @ **5.75** (Unibet) · prob 21% vs casas 15% · ventaja +21%
+👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana riko** @ **1.82** (Unibet) · prob 64% vs casas 48% · ventaja +16%
 
-- ✅ Valor: ventaja +21% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 118.722 partidos)  
-Goles esperados: Loka 3.80 · dirowe 2.55  
-Ganador: Loka 63% · empate 16% · dirowe 21%  
-Total: más de 6.5 goles 45% · menos 55%  
-Hándicap Loka: −1.5 45% · −2.5 30%  
+📊 **Escenarios** (Poisson por jugador, 118.742 partidos)  
+Goles esperados: riko 3.80 · Lx7ss 2.39  
+Ganador: riko 64% · empate 16% · Lx7ss 20%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap riko: −1.5 48% · −2.5 32%  
 🔎 **Claves**  
-• Forma: Loka ✅✅✅✅✅ | dirowe ✅❌❌❌✅  
-• Partidos: Loka 2258 | dirowe 1676  
-• Liga: MLS  
-• Unibet: 1 1.22 · X 6.25 · 2 5.75 (sin margen 71%/14%/15%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.75 (+21%) · Paf España 5.75 (+21%)  
-
-## Rodja vs Lx7ss — 27/12 · 09:52
-
-👀 candidata · 🎮⚽ FC 27 · Ligue 1 · **Gana Rodja** @ **2.10** (Unibet) · prob 56% vs casas 42% · ventaja +19%
-
-- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 118.722 partidos)  
-Goles esperados: Rodja 3.90 · Lx7ss 2.95  
-Ganador: Rodja 57% · empate 16% · Lx7ss 27%  
-Total: más de 6.5 goles 53% · menos 47%  
-Hándicap Rodja: −1.5 41% · −2.5 27%  
-🔎 **Claves**  
-• Forma: Rodja ✅✅❌✅❌ | Lx7ss ➖❌❌❌✅  
-• Partidos: Rodja 1495 | Lx7ss 1841  
+• Forma: riko ✅✅❌✅❌ | Lx7ss ❌❌❌✅✅  
+• Partidos: riko 1265 | Lx7ss 1842  
 • Liga: Ligue 1  
-• Unibet: 1 2.10 · X 5.10 · 2 2.14 (sin margen 42%/17%/41%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.10 (+19%) · Paf España 2.10 (+19%)  
+• Unibet: 1 1.82 · X 4.60 · 2 2.65 (sin margen 48%/19%/33%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.82 (+16%) · Paf España 1.82 (+16%)  
+
+## v1nn vs cl1vlind — 27/12 · 10:22
+
+👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana v1nn** @ **2.04** (Unibet) · prob 57% vs casas 43% · ventaja +16%
+
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 118.742 partidos)  
+Goles esperados: v1nn 3.87 · cl1vlind 3.02  
+Ganador: v1nn 57% · empate 16% · cl1vlind 27%  
+Total: más de 6.5 goles 53% · menos 47%  
+Hándicap v1nn: −1.5 40% · −2.5 26%  
+🔎 **Claves**  
+• Forma: v1nn ✅✅➖✅✅ | cl1vlind ✅➖✅❌➖  
+• Partidos: v1nn 1542 | cl1vlind 1547  
+• Liga: Champions League AFC  
+• Unibet: 1 2.04 · X 4.00 · 2 2.45 (sin margen 43%/22%/36%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.04 (+16%) · Paf España 2.04 (+16%)  
 
