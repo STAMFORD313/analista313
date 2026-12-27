@@ -2793,3 +2793,6 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1642628571,2026-12-27 13:30:00+00:00,Dota 2 - EPL Masters,Yellow Submarine,Rise,moneyline,,1.5,2.67,,,,2026-12-27 13:05:36.761319+00:00
 1642628571,2026-12-27 13:30:00+00:00,Dota 2 - EPL Masters,Yellow Submarine,Rise,spread,-1.5,2.6,1.5208,,,,2026-12-27 13:05:36.761319+00:00
 1642628571,2026-12-27 13:30:00+00:00,Dota 2 - EPL Masters,Yellow Submarine,Rise,total,2.5,,,,1.9709,1.8065,2026-12-27 13:05:36.761319+00:00
+1642655845,2026-12-27 16:30:00+00:00,CS2 - CyberClash,Young27,LUNTIKI,moneyline,,2.37,1.5587,,,,2026-12-27 16:19:46.717971+00:00
+1642655845,2026-12-27 16:30:00+00:00,CS2 - CyberClash,Young27,LUNTIKI,spread,1.5,1.4505,2.65,,,,2026-12-27 16:19:46.717971+00:00
+1642655845,2026-12-27 16:30:00+00:00,CS2 - CyberClash,Young27,LUNTIKI,total,2.5,,,,2.03,1.7576,2026-12-27 16:19:46.717971+00:00
