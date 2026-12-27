@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 27/12/2026 13:36 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 27/12/2026 14:06 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Coventry vs Chelsea — 27/12 · 15:00
 
