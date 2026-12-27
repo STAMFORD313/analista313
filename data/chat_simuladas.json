@@ -6890,7 +6890,10 @@
     "away": "Carolina Panthers",
     "txt": "Gana Pittsburgh Steelers",
     "odds": 2.46,
-    "p": 0.42404
+    "p": 0.42404,
+    "ok": false,
+    "por": "ganó Carolina Panthers 16-6",
+    "clv": -0.068
    },
    {
     "src": "espn:nfl",
@@ -6901,7 +6904,10 @@
     "away": "Cleveland Browns",
     "txt": "Gana Cleveland Browns",
     "odds": 2.32,
-    "p": 0.44053
+    "p": 0.44053,
+    "ok": false,
+    "por": "ganó Baltimore Ravens 23-20",
+    "clv": -0.037
    },
    {
     "src": "espn:nhl",
@@ -6918,8 +6924,8 @@
   "odds": 9.94,
   "p": 0.11009569583304397,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  }
 ]
