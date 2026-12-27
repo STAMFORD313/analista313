@@ -654,9 +654,6 @@
   "cbb|2026-12-30|Nevada Wolf Pack|South Dakota State Jackrabbits",
   "cbb|2026-12-30|Utah Utes|Air Force Falcons",
   "cbb|2026-12-30|Alabama Crimson Tide|Samford Bulldogs",
-  "fc|2439526",
-  "fc|2438870",
-  "fc|2441029",
   "fc|2439147",
   "fc|2441031",
   "fc|2440500",
@@ -1656,7 +1653,10 @@
   "fc|2453533",
   "fc|2453315",
   "fc|2453538",
-  "fc|2453312"
+  "fc|2453312",
+  "fc|2453537",
+  "fc|2453536",
+  "fc|2453539"
  ],
  "signals": [
   {
@@ -24212,7 +24212,11 @@
    "version": "88a3300",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "5-6",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -24303,7 +24307,11 @@
    "version": "4df7023",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "4-3",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",

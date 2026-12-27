@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 27/12/2026 17:08 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 27/12/2026 17:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## kanufriev vs Shinobu — 27/12 · 17:14
 
