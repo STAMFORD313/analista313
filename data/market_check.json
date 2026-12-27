@@ -1,20 +1,20 @@
 {
  "nba": {
   "ganador": {
-   "n": 1480,
-   "ll_modelo": 0.6151,
-   "ll_mercado": 0.5835,
+   "n": 1488,
+   "ll_modelo": 0.6154,
+   "ll_mercado": 0.584,
    "w_opt": 0.0,
-   "ll_2a_mitad_w_opt": 0.558,
-   "ll_2a_mitad_mercado": 0.558,
+   "ll_2a_mitad_w_opt": 0.5606,
+   "ll_2a_mitad_mercado": 0.5606,
    "modelo_menos_mercado_2a": [
-    0.0412,
+    0.0406,
     0.008
    ],
    "roi_bot_w05": [
-    -0.0612,
-    0.0652,
-    430
+    -0.0634,
+    0.0651,
+    431
    ],
    "roi_2a_mitad_w_opt": [
     0.0,
@@ -23,20 +23,20 @@
    ]
   },
   "hándicap": {
-   "n": 1480,
+   "n": 1488,
    "ll_modelo": 0.7247,
    "ll_mercado": 0.6928,
    "w_opt": 0.0,
    "ll_2a_mitad_w_opt": 0.693,
    "ll_2a_mitad_mercado": 0.693,
    "modelo_menos_mercado_2a": [
-    0.0357,
+    0.0358,
     0.0093
    ],
    "roi_bot_w05": [
-    -0.0814,
+    -0.0832,
     0.0422,
-    512
+    513
    ],
    "roi_2a_mitad_w_opt": [
     0.0,
@@ -45,20 +45,20 @@
    ]
   },
   "totales": {
-   "n": 1479,
-   "ll_modelo": 0.7201,
+   "n": 1487,
+   "ll_modelo": 0.7199,
    "ll_mercado": 0.6927,
    "w_opt": 0.0,
-   "ll_2a_mitad_w_opt": 0.6922,
-   "ll_2a_mitad_mercado": 0.6922,
+   "ll_2a_mitad_w_opt": 0.6921,
+   "ll_2a_mitad_mercado": 0.6921,
    "modelo_menos_mercado_2a": [
-    0.0268,
+    0.0275,
     0.0091
    ],
    "roi_bot_w05": [
-    -0.0582,
-    0.0394,
-    586
+    -0.0532,
+    0.0393,
+    591
    ],
    "roi_2a_mitad_w_opt": [
     0.0,
@@ -69,20 +69,20 @@
  },
  "nhl": {
   "ganador": {
-   "n": 1519,
-   "ll_modelo": 0.6801,
+   "n": 1530,
+   "ll_modelo": 0.6796,
    "ll_mercado": 0.6724,
    "w_opt": 0.0,
-   "ll_2a_mitad_w_opt": 0.6598,
-   "ll_2a_mitad_mercado": 0.6598,
+   "ll_2a_mitad_w_opt": 0.6592,
+   "ll_2a_mitad_mercado": 0.6592,
    "modelo_menos_mercado_2a": [
-    0.0099,
-    0.0039
+    0.009,
+    0.0038
    ],
    "roi_bot_w05": [
-    -0.114,
-    0.0941,
-    177
+    -0.1043,
+    0.0933,
+    181
    ],
    "roi_2a_mitad_w_opt": [
     0.0,
@@ -91,20 +91,20 @@
    ]
   },
   "totales": {
-   "n": 1516,
+   "n": 1527,
    "ll_modelo": 0.7032,
-   "ll_mercado": 0.6891,
+   "ll_mercado": 0.689,
    "w_opt": 0.0,
-   "ll_2a_mitad_w_opt": 0.6881,
-   "ll_2a_mitad_mercado": 0.6881,
+   "ll_2a_mitad_w_opt": 0.6879,
+   "ll_2a_mitad_mercado": 0.6879,
    "modelo_menos_mercado_2a": [
-    0.02,
+    0.0202,
     0.0046
    ],
    "roi_bot_w05": [
-    -0.1679,
-    0.0801,
-    139
+    -0.1738,
+    0.0798,
+    140
    ],
    "roi_2a_mitad_w_opt": [
     0.0,

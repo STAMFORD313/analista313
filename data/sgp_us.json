@@ -1,29 +1,29 @@
 {
  "nba": {
-  "rho": 0.0286,
-  "sd_margin": 14.66,
-  "sd_total": 19.16,
-  "n_test": 1398,
-  "ll_indep": 1.32811,
-  "ll_copula": 1.32851,
+  "rho": 0.0281,
+  "sd_margin": 14.69,
+  "sd_total": 19.12,
+  "n_test": 1396,
+  "ll_indep": 1.32742,
+  "ll_copula": 1.32788,
   "se": 0.00046
  },
  "nfl": {
-  "rho": 0.0177,
-  "sd_margin": 13.97,
-  "sd_total": 13.1,
-  "n_test": 316,
-  "ll_indep": 1.34919,
-  "ll_copula": 1.34955,
-  "se": 0.00062
+  "rho": 0.0189,
+  "sd_margin": 13.95,
+  "sd_total": 13.09,
+  "n_test": 317,
+  "ll_indep": 1.34967,
+  "ll_copula": 1.35007,
+  "se": 0.00066
  },
  "nhl": {
-  "rho": 0.0595,
-  "sd_margin": 2.57,
-  "sd_total": 2.3,
-  "n_test": 1487,
-  "ll_indep": 1.36704,
-  "ll_copula": 1.3664,
-  "se": 0.00097
+  "rho": 0.0589,
+  "sd_margin": 2.56,
+  "sd_total": 2.31,
+  "n_test": 1483,
+  "ll_indep": 1.36558,
+  "ll_copula": 1.36505,
+  "se": 0.00096
  }
 }
