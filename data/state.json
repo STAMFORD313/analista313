@@ -654,9 +654,6 @@
   "cbb|2026-12-30|Nevada Wolf Pack|South Dakota State Jackrabbits",
   "cbb|2026-12-30|Utah Utes|Air Force Falcons",
   "cbb|2026-12-30|Alabama Crimson Tide|Samford Bulldogs",
-  "fc|2439269",
-  "fc|2439415",
-  "fc|2439413",
   "fc|2439035",
   "fc|2439274",
   "fc|2439036",
@@ -1656,7 +1653,10 @@
   "fc|2450955",
   "fc|2450733",
   "fc|2451620",
-  "fc|2451095"
+  "fc|2451095",
+  "fc|2450960",
+  "fc|2452957",
+  "fc|2451622"
  ],
  "signals": [
   {
@@ -5289,7 +5289,11 @@
    "version": "7ff2ad2",
    "bajas": "Montreal Canadiens: 1 fuera, 1 duda (Kaiden Guhle); Toronto Maple Leafs: 6 fuera, 0 duda (Chris Tanev, Miles Wood, Marshall Rifai)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "3-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -5309,7 +5313,11 @@
    "version": "7ff2ad2",
    "bajas": "Montreal Canadiens: 1 fuera, 1 duda (Kaiden Guhle); Toronto Maple Leafs: 6 fuera, 0 duda (Chris Tanev, Miles Wood, Marshall Rifai)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "3-2",
+   "close_p": 0.554,
+   "logged": true
   },
   {
    "market": "over",
@@ -25981,6 +25989,80 @@
    "version": "f915487",
    "bajas": "",
    "considered": true,
+   "placed": false,
+   "score": "4-3",
+   "result": false,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "A",
+   "pick": "w1nkos",
+   "odds": 2.65,
+   "book": "Unibet",
+   "implied": 0.33,
+   "edge": 0.104,
+   "sin_stake": true,
+   "p": 0.417,
+   "key": "fc|2450960",
+   "match": "Ganger_29 vs w1nkos",
+   "start": "2026-12-27T03:44:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 118.479 partidos)",
+    "Goles esperados: Ganger_29 3.28 · w1nkos 3.41",
+    "Ganador: Ganger_29 41% · empate 18% · w1nkos 42%",
+    "Total: más de 6.5 goles 50% · menos 50%",
+    "Hándicap w1nkos: −1.5 29% · −2.5 17%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Ganger_29 ❌❌✅❌✅ | w1nkos ➖❌❌❌❌",
+    "• Partidos: Ganger_29 1676 | w1nkos 1967",
+    "• Liga: Champions League B",
+    "• Unibet: 1 1.82 · X 4.60 · 2 2.65 (sin margen 48%/19%/33%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.65 (+10%) · Paf España 2.65 (+10%)"
+   ],
+   "context": "EA FC Esoccer Battle Ganger_29 vs w1nkos (Champions League B): goles esperados 3.28-3.41, 1X2 41%/18%/42%. Sin cuotas de casa.",
+   "captured": "2026-12-27T03:30",
+   "version": "88739f6",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "Maxa",
+   "odds": 2.23,
+   "book": "Unibet",
+   "implied": 0.392,
+   "edge": 0.057,
+   "sin_stake": true,
+   "p": 0.474,
+   "key": "fc|2452957",
+   "match": "Maxa vs Taz",
+   "start": "2026-12-27T03:44:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 118.479 partidos)",
+    "Goles esperados: Maxa 3.60 · Taz 3.17",
+    "Ganador: Maxa 47% · empate 17% · Taz 35%",
+    "Total: más de 6.5 goles 52% · menos 48%",
+    "Hándicap Maxa: −1.5 34% · −2.5 21%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Maxa ✅➖✅❌❌ | Taz ✅✅✅✅✅",
+    "• Partidos: Maxa 1710 | Taz 1770",
+    "• Liga: Champions League B",
+    "• Unibet: 1 2.23 · X 4.35 · 2 2.15 (sin margen 39%/20%/41%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.23 (+6%) · Paf España 2.23 (+6%)"
+   ],
+   "context": "EA FC Esoccer Battle Maxa vs Taz (Champions League B): goles esperados 3.60-3.17, 1X2 47%/17%/35%. Sin cuotas de casa.",
+   "captured": "2026-12-27T03:30",
+   "version": "88739f6",
+   "bajas": "",
+   "considered": true,
    "placed": false
   }
  ],
@@ -26480,42 +26562,6 @@
    "lines": [
     "🧩 Combinada: Gana Washington Commanders + Menos de 42.5 puntos → prob. 14%, cuota justa 7.16",
     "🎯 No simulada (NFL): cuota DraftKings aprox. 6.79 (producto de piernas) · prob. 14% · ventaja -5%"
-   ]
-  },
-  "nhl|2026-12-27|Montreal Canadiens|Toronto Maple Leafs": {
-   "match": "Montreal Canadiens vs Toronto Maple Leafs",
-   "start": "2026-12-27T00:00Z",
-   "combos": [
-    {
-     "kind": "nhl",
-     "p": 0.2093,
-     "odds": 4.6,
-     "edge": -0.038,
-     "legs": [
-      {
-       "var": "win_away",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.369,
-       "odds": 2.6,
-       "text": "Gana Toronto Maple Leafs"
-      },
-      {
-       "var": "total_t",
-       "sign": -1,
-       "line": 6.5,
-       "p": 0.543,
-       "odds": 1.769,
-       "text": "Menos de 6.5 goles"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana Toronto Maple Leafs + Menos de 6.5 goles → prob. 21%, cuota justa 4.78",
-    "🎯 No simulada (NHL): cuota DraftKings aprox. 4.60 (producto de piernas) · prob. 21% · ventaja -4%"
    ]
   },
   "nhl|2026-12-27|Washington Capitals|Columbus Blue Jackets": {
@@ -30412,9 +30458,6 @@
  "paper_sent": "2026-12-27T02:00:38.790894+00:00",
  "sgp_res_n": 2691,
  "nba_props_ok": [
-  "nba|2026-11-14|Orlando Magic|Milwaukee Bucks",
-  "nba|2026-11-14|Miami Heat|Cleveland Cavaliers",
-  "nba|2026-11-14|New Orleans Pelicans|Memphis Grizzlies",
   "nba|2026-11-14|Houston Rockets|Utah Jazz",
   "nba|2026-11-14|Chicago Bulls|Atlanta Hawks",
   "nba|2026-11-14|San Antonio Spurs|Golden State Warriors",
@@ -30711,7 +30754,10 @@
   "nba|2026-12-27|Sacramento Kings|Utah Jazz",
   "nba|2026-12-28|Golden State Warriors|Minnesota Timberwolves",
   "nba|2026-12-28|Detroit Pistons|Portland Trail Blazers",
-  "nba|2026-12-28|San Antonio Spurs|Atlanta Hawks"
+  "nba|2026-12-28|San Antonio Spurs|Atlanta Hawks",
+  "nba|2026-12-28|Denver Nuggets|Indiana Pacers",
+  "nba|2026-12-28|LA Clippers|Philadelphia 76ers",
+  "nba|2026-12-28|Los Angeles Lakers|Memphis Grizzlies"
  ],
  "radar_date": "2026-12-26",
  "sgp_res_sent": "2026-12-27T00:29:34.503753+00:00"
