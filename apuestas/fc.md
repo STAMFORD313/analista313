@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 28/12/2026 22:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## trisedmice vs Lufy — 28/12 · 22:14
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana trisedmice** @ **1.50** (Unibet) · prob 77% vs casas 59% · ventaja +16%
-
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 120.593 partidos)  
-Goles esperados: trisedmice 5.23 · Lufy 2.99  
-Ganador: trisedmice 77% · empate 11% · Lufy 12%  
-Total: más de 8.5 goles 44% · menos 56%  
-Hándicap trisedmice: −1.5 60% · −2.5 46%  
-🔎 **Claves**  
-• Forma: trisedmice ✅✅✅✅✅ | Lufy ❌❌❌✅✅  
-• Partidos: trisedmice 588 | Lufy 1434  
-• Liga: Champions League B 2x6  
-• Unibet: 1 1.50 · X 6.10 · 2 3.30 (sin margen 59%/14%/27%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.50 (+15%) · Paf España 1.50 (+15%)  
-
-## Lufy vs ivke — 28/12 · 22:32
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Lufy** @ **3.95** (Unibet) · prob 30% vs casas 22% · ventaja +16%
-
-- ✅ Valor: ventaja +16% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 120.593 partidos)  
-Goles esperados: Lufy 3.83 · ivke 4.45  
-Ganador: Lufy 29% · empate 15% · ivke 56%  
-Total: más de 8.5 goles 45% · menos 55%  
-Hándicap ivke: −1.5 38% · −2.5 25%  
-🔎 **Claves**  
-• Forma: Lufy ❌❌❌✅✅ | ivke ❌❌❌❌➖  
-• Partidos: Lufy 1434 | ivke 318  
-• Liga: Champions League B 2x6  
-• Unibet: 1 3.95 · X 7.00 · 2 1.32 (sin margen 22%/12%/66%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.95 (+16%) · Paf España 3.95 (+16%)  
+Actualizado 28/12/2026 22:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## OG vs hotShot — 28/12 · 22:58
 
@@ -58,4 +20,42 @@ Hándicap hotShot: −1.5 29% · −2.5 16%
 • Liga: Portugal Primera  
 • Unibet: 1 3.75 · X 2.65 · 2 1.97 (sin margen 23%/33%/44%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 3.75 (+21%) · Paf España 3.75 (+21%)  
+
+## Stenido vs URIST — 28/12 · 23:00
+
+👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Gana URIST** @ **2.70** (Unibet) · prob 42% vs casas 33% · ventaja +15%
+
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 120.639 partidos)  
+Goles esperados: Stenido 5.01 · URIST 5.16  
+Ganador: Stenido 43% · empate 14% · URIST 42%  
+Total: más de 10.5 goles 44% · menos 56%  
+Hándicap URIST: −1.5 33% · −2.5 23%  
+🔎 **Claves**  
+• Forma: Stenido ❌❌➖❌❌ | URIST ✅❌✅❌❌  
+• Partidos: Stenido 367 | URIST 274  
+• Liga: Argentina Super League 2x6  
+• Unibet: 1 1.66 · X 6.25 · 2 2.70 (sin margen 53%/14%/33%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.70 (+15%) · Paf España 2.70 (+15%)  
+
+## Simaponika vs goldfer — 28/12 · 23:07
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana goldfer** @ **1.55** (Unibet) · prob 69% vs casas 56% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 120.639 partidos)  
+Goles esperados: Simaponika 1.72 · goldfer 3.03  
+Ganador: Simaponika 15% · empate 17% · goldfer 69%  
+Total: más de 4.5 goles 51% · menos 49%  
+Hándicap goldfer: −1.5 45% · −2.5 28%  
+🔎 **Claves**  
+• Forma: Simaponika ❌✅✅✅❌ | goldfer ✅➖✅✅✅  
+• Partidos: Simaponika 2076 | goldfer 1004  
+• Liga: World Cup A  
+• Unibet: 1 3.35 · X 4.80 · 2 1.55 (sin margen 26%/18%/56%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.55 (+6%) · Paf España 1.55 (+6%)  
 
