@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 28/12/2026 01:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 28/12/2026 01:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## v1zzy vs goldfer — 28/12 · 02:39
 
@@ -35,6 +35,24 @@ Hándicap Sheva: −1.5 56% · −2.5 40%
 🔎 **Claves**  
 • Forma: Sheva ✅✅✅➖✅ | Kostolom89 ➖❌❌❌✅  
 • Partidos: Sheva 2888 | Kostolom89 1530  
+• Liga: Volta International A  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Andrew vs Sheva — 28/12 · 02:49
+
+👀 candidata · 🎮⚽ FC 27 · Volta International A · **Gana Sheva** @ **1.34** (cuota justa (sin casa)) · prob 75% vs casas 75% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.567 partidos)  
+Goles esperados: Andrew 1.69 · Sheva 3.33  
+Ganador: Andrew 11% · empate 14% · Sheva 75%  
+Total: más de 5.5 goles 39% · menos 61%  
+Hándicap Sheva: −1.5 51% · −2.5 34%  
+🔎 **Claves**  
+• Forma: Andrew ✅❌➖✅❌ | Sheva ✅✅➖✅✅  
+• Partidos: Andrew 2068 | Sheva 2889  
 • Liga: Volta International A  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
@@ -108,5 +126,41 @@ Hándicap Solya: −1.5 60% · −2.5 46%
 • Forma: k0mych ✅❌❌✅❌ | Solya ✅✅❌❌✅  
 • Partidos: k0mych 626 | Solya 636  
 • Liga: LaLiga 2x6  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Kostolom89 vs Sheva — 28/12 · 03:25
+
+👀 candidata · 🎮⚽ FC 27 · Volta International A · **Gana Sheva** @ **1.27** (cuota justa (sin casa)) · prob 79% vs casas 79% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.567 partidos)  
+Goles esperados: Kostolom89 2.07 · Sheva 3.98  
+Ganador: Kostolom89 9% · empate 12% · Sheva 79%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap Sheva: −1.5 56% · −2.5 40%  
+🔎 **Claves**  
+• Forma: Kostolom89 ❌❌✅✅❌ | Sheva ✅✅➖✅✅  
+• Partidos: Kostolom89 1532 | Sheva 2889  
+• Liga: Volta International A  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## goldfer vs v1zzy — 28/12 · 03:39
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana goldfer** @ **1.30** (cuota justa (sin casa)) · prob 77% vs casas 77% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.567 partidos)  
+Goles esperados: goldfer 3.08 · v1zzy 1.53  
+Ganador: goldfer 77% · empate 14% · v1zzy 9%  
+Total: más de 4.5 goles 49% · menos 51%  
+Hándicap goldfer: −1.5 50% · −2.5 32%  
+🔎 **Claves**  
+• Forma: goldfer ➖✅✅✅✅ | v1zzy ➖✅✅✅❌  
+• Partidos: goldfer 982 | v1zzy 403  
+• Liga: Champions League B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 

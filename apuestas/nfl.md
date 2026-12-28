@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 28/12/2026 01:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 28/12/2026 01:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Dallas Cowboys vs Jacksonville Jaguars — 28/12 · 02:20
 
