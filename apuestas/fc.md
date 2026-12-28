@@ -1,6 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 28/12/2026 01:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 28/12/2026 02:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+
+## Simaponika vs v1zzy — 28/12 · 02:27
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Empate** @ **5.75** (Unibet) · prob 19% vs casas 15% · ventaja +11%
+
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.590 partidos)  
+Goles esperados: Simaponika 2.84 · v1zzy 2.59  
+Ganador: Simaponika 48% · empate 19% · v1zzy 33%  
+Total: más de 5.5 goles 46% · menos 54%  
+Hándicap Simaponika: −1.5 29% · −2.5 16%  
+🔎 **Claves**  
+• Forma: Simaponika ✅❌❌✅➖ | v1zzy ✅✅✅❌✅  
+• Partidos: Simaponika 2057 | v1zzy 404  
+• Liga: Champions League B  
+• Unibet: 1 1.67 · X 5.75 · 2 2.75 (sin margen 53%/15%/32%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.75 (+11%) · Paf España 5.75 (+11%)  
 
 ## v1zzy vs goldfer — 28/12 · 02:39
 
