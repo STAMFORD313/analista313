@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 28/12/2026 23:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## URIST vs nicky — 28/12 · 23:36
-
-👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Empate** @ **7.00** (Unibet) · prob 15% vs casas 12% · ventaja +5%
-
-- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 120.658 partidos)  
-Goles esperados: URIST 4.28 · nicky 4.58  
-Ganador: URIST 38% · empate 15% · nicky 47%  
-Total: más de 8.5 goles 53% · menos 47%  
-Hándicap nicky: −1.5 34% · −2.5 23%  
-🔎 **Claves**  
-• Forma: URIST ✅❌✅❌❌ | nicky ❌✅❌✅❌  
-• Partidos: URIST 274 | nicky 652  
-• Liga: Argentina Super League 2x6  
-• Unibet: 1 2.08 · X 7.00 · 2 1.93 (sin margen 42%/13%/45%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.00 (+5%) · Paf España 7.00 (+5%)  
+Actualizado 28/12/2026 23:43 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## URIST vs Stenido — 28/12 · 23:54
 
