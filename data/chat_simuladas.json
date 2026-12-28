@@ -6855,7 +6855,10 @@
     "away": "San Francisco 49ers",
     "txt": "Gana San Francisco 49ers",
     "odds": 1.654,
-    "p": 0.6191899999999999
+    "p": 0.6191899999999999,
+    "ok": false,
+    "por": "ganó Kansas City Chiefs 20-9",
+    "clv": -0.121
    },
    {
     "src": "espn:nhl",
@@ -6872,9 +6875,9 @@
   "odds": 6.42,
   "p": 0.16758003014312683,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20261227170423058778",
