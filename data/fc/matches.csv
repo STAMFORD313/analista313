@@ -119674,3 +119674,16 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2452445,2026-12-28T03:04:00Z,266489,Champions League A,Kholys,hrk,1.0,4.0
 2453373,2026-12-28T02:44:00Z,266518,LaLiga 2x6,zaha,k0mych,10.0,4.0
 2453374,2026-12-28T03:02:00Z,266518,LaLiga 2x6,Solya,k0mych,3.0,3.0
+2452446,2026-12-28T03:16:00Z,266489,Champions League A,kirman,Kholys,3.0,3.0
+2452447,2026-12-28T03:16:00Z,266489,Champions League A,Skif,KravaRK,2.0,2.0
+2452448,2026-12-28T03:28:00Z,266489,Champions League A,Kholys,Skif,3.0,2.0
+2452449,2026-12-28T03:28:00Z,266489,Champions League A,hrk,kirman,4.0,2.0
+2453375,2026-12-28T03:20:00Z,266518,LaLiga 2x6,Solya,zaha,5.0,7.0
+2452768,2026-12-28T03:20:00Z,266469,Volta BundesLiga,Sheva,Kostolom89,4.0,1.0
+2452769,2026-12-28T03:20:00Z,266469,Volta BundesLiga,fantazer,Andrew,4.0,1.0
+2452770,2026-12-28T03:29:00Z,266469,Volta BundesLiga,Andrew,Sheva,2.0,5.0
+2452771,2026-12-28T03:29:00Z,266469,Volta BundesLiga,Kostolom89,Groma,2.0,3.0
+2453268,2026-12-28T03:20:00Z,266515,Champions League B,Totti,Tesla,2.0,3.0
+2455266,2026-12-28T03:20:00Z,266515,Champions League B,Ganger_29,Maxa,3.0,2.0
+2453270,2026-12-28T03:32:00Z,266515,Champions League B,Maxa,Totti,6.0,3.0
+2453271,2026-12-28T03:32:00Z,266515,Champions League B,Tesla,w1nkos,5.0,2.0
