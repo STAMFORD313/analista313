@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 28/12/2026 16:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 28/12/2026 17:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## CIDCUDI vs Shinobu — 28/12 · 17:02
+## ramzes vs Shinobu — 28/12 · 17:26
 
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana Shinobu** @ **1.97** (Unibet) · prob 60% vs casas 44% · ventaja +19%
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana ramzes** @ **3.15** (Unibet) · prob 43% vs casas 28% · ventaja +37%
 
-- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 120.326 partidos)  
-Goles esperados: CIDCUDI 2.28 · Shinobu 3.32  
-Ganador: CIDCUDI 22% · empate 17% · Shinobu 60%  
-Total: más de 5.5 goles 49% · menos 51%  
-Hándicap Shinobu: −1.5 41% · −2.5 26%  
-🔎 **Claves**  
-• Forma: CIDCUDI ✅❌❌❌❌ | Shinobu ❌✅✅✅➖  
-• Partidos: CIDCUDI 790 | Shinobu 2571  
-• Liga: Eredivisie  
-• Unibet: 1 2.30 · X 4.90 · 2 1.97 (sin margen 38%/18%/44%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.97 (+19%) · Paf España 1.97 (+19%)  
-
-## Animal vs hit — 28/12 · 17:04
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Animal** @ **3.00** (Unibet) · prob 45% vs casas 29% · ventaja +35%
-
-- ❌ Valor: ventaja +35% (mín. 17% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +37% (mín. 17% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 120.326 partidos)  
-Goles esperados: Animal 2.90 · hit 2.73  
-Ganador: Animal 45% · empate 19% · hit 36%  
-Total: más de 5.5 goles 49% · menos 51%  
-Hándicap Animal: −1.5 28% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 120.352 partidos)  
+Goles esperados: ramzes 2.85 · Shinobu 2.64  
+Ganador: ramzes 43% · empate 19% · Shinobu 37%  
+Total: más de 5.5 goles 47% · menos 53%  
+Hándicap ramzes: −1.5 28% · −2.5 16%  
 🔎 **Claves**  
-• Forma: Animal ❌✅➖✅✅ | hit ❌❌➖❌✅  
-• Partidos: Animal 1346 | hit 1175  
-• Liga: Champions League B  
-• Unibet: 1 3.00 · X 3.10 · 2 2.02 (sin margen 29%/28%/43%) · ventaja +35%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.00 (+35%) · Paf España 3.00 (+35%)  
+• Forma: ramzes ✅❌❌✅➖ | Shinobu ✅✅✅➖✅  
+• Partidos: ramzes 1709 | Shinobu 2572  
+• Liga: Eredivisie  
+• Unibet: 1 3.15 · X 4.90 · 2 1.63 (sin margen 28%/18%/54%) · ventaja +37%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.15 (+37%) · Paf España 3.15 (+37%)  
 
-## kanufriev vs ramzes — 28/12 · 17:14
+## Shinobu vs kanufriev — 28/12 · 17:38
 
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana ramzes** @ **3.05** (Unibet) · prob 39% vs casas 28% · ventaja +19%
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **7.00** (Unibet) · prob 20% vs casas 12% · ventaja +41%
 
-- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +41% (mín. 18% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 120.352 partidos)  
+Goles esperados: Shinobu 2.48 · kanufriev 2.66  
+Ganador: Shinobu 35% · empate 20% · kanufriev 45%  
+Total: más de 5.5 goles 41% · menos 59%  
+Hándicap kanufriev: −1.5 27% · −2.5 15%  
+🔎 **Claves**  
+• Forma: Shinobu ✅✅✅➖✅ | kanufriev ✅✅➖✅❌  
+• Partidos: Shinobu 2572 | kanufriev 933  
+• Liga: Eredivisie  
+• Unibet: 1 3.35 · X 7.00 · 2 1.40 (sin margen 26%/12%/62%) · ventaja +41%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.00 (+41%) · Paf España 7.00 (+41%)  
+
+## Animal vs chevare — 28/12 · 18:02
+
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Animal** @ **2.38** (Unibet) · prob 50% vs casas 36% · ventaja +18%
+
+- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 120.326 partidos)  
-Goles esperados: kanufriev 3.08 · ramzes 3.08  
-Ganador: kanufriev 43% · empate 18% · ramzes 39%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap ramzes: −1.5 27% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 120.352 partidos)  
+Goles esperados: Animal 3.73 · chevare 3.36  
+Ganador: Animal 49% · empate 17% · chevare 34%  
+Total: más de 7.5 goles 41% · menos 59%  
+Hándicap Animal: −1.5 33% · −2.5 21%  
 🔎 **Claves**  
-• Forma: kanufriev ✅✅✅✅➖ | ramzes ❌✅❌❌✅  
-• Partidos: kanufriev 931 | ramzes 1708  
-• Liga: Eredivisie  
-• Unibet: 1 1.50 · X 6.25 · 2 3.05 (sin margen 58%/14%/28%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.05 (+19%) · Paf España 3.05 (+19%)  
+• Forma: Animal ➖✅✅✅❌ | chevare ❌❌✅❌❌  
+• Partidos: Animal 1348 | chevare 1252  
+• Liga: Super Lig  
+• Unibet: 1 2.38 · X 3.60 · 2 2.20 (sin margen 36%/24%/39%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.38 (+18%) · Paf España 2.38 (+18%)  
 
