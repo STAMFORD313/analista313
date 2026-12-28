@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 28/12/2026 17:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## ramzes vs Shinobu — 28/12 · 17:26
-
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana ramzes** @ **3.15** (Unibet) · prob 43% vs casas 28% · ventaja +37%
-
-- ❌ Valor: ventaja +37% (mín. 17% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 120.352 partidos)  
-Goles esperados: ramzes 2.85 · Shinobu 2.64  
-Ganador: ramzes 43% · empate 19% · Shinobu 37%  
-Total: más de 5.5 goles 47% · menos 53%  
-Hándicap ramzes: −1.5 28% · −2.5 16%  
-🔎 **Claves**  
-• Forma: ramzes ✅❌❌✅➖ | Shinobu ✅✅✅➖✅  
-• Partidos: ramzes 1709 | Shinobu 2572  
-• Liga: Eredivisie  
-• Unibet: 1 3.15 · X 4.90 · 2 1.63 (sin margen 28%/18%/54%) · ventaja +37%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.15 (+37%) · Paf España 3.15 (+37%)  
-
-## Shinobu vs kanufriev — 28/12 · 17:38
-
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **7.00** (Unibet) · prob 20% vs casas 12% · ventaja +41%
-
-- ❌ Valor: ventaja +41% (mín. 18% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 120.352 partidos)  
-Goles esperados: Shinobu 2.48 · kanufriev 2.66  
-Ganador: Shinobu 35% · empate 20% · kanufriev 45%  
-Total: más de 5.5 goles 41% · menos 59%  
-Hándicap kanufriev: −1.5 27% · −2.5 15%  
-🔎 **Claves**  
-• Forma: Shinobu ✅✅✅➖✅ | kanufriev ✅✅➖✅❌  
-• Partidos: Shinobu 2572 | kanufriev 933  
-• Liga: Eredivisie  
-• Unibet: 1 3.35 · X 7.00 · 2 1.40 (sin margen 26%/12%/62%) · ventaja +41%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.00 (+41%) · Paf España 7.00 (+41%)  
+Actualizado 28/12/2026 17:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Animal vs chevare — 28/12 · 18:02
 
@@ -58,4 +20,61 @@ Hándicap Animal: −1.5 33% · −2.5 21%
 • Liga: Super Lig  
 • Unibet: 1 2.38 · X 3.60 · 2 2.20 (sin margen 36%/24%/39%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.38 (+18%) · Paf España 2.38 (+18%)  
+
+## pecata1505 vs SpeciAL — 28/12 · 18:08
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Empate** @ **6.00** (Unibet) · prob 18% vs casas 14% · ventaja +9%
+
+- ❌ Valor: ventaja +9% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 120.380 partidos)  
+Goles esperados: pecata1505 2.34 · SpeciAL 3.11  
+Ganador: pecata1505 25% · empate 18% · SpeciAL 57%  
+Total: más de 5.5 goles 46% · menos 54%  
+Hándicap SpeciAL: −1.5 37% · −2.5 22%  
+🔎 **Claves**  
+• Forma: pecata1505 ✅➖✅❌❌ | SpeciAL ✅❌❌❌❌  
+• Partidos: pecata1505 439 | SpeciAL 1516  
+• Liga: World Cup B  
+• Unibet: 1 3.35 · X 6.00 · 2 1.45 (sin margen 26%/14%/60%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.00 (+9%) · Paf España 6.00 (+9%)  
+
+## aguuero vs Lufy — 28/12 · 18:08
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana aguuero** @ **1.68** (Unibet) · prob 65% vs casas 52% · ventaja +9%
+
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 120.380 partidos)  
+Goles esperados: aguuero 5.94 · Lufy 4.42  
+Ganador: aguuero 65% · empate 12% · Lufy 23%  
+Total: más de 10.5 goles 46% · menos 54%  
+Hándicap aguuero: −1.5 50% · −2.5 37%  
+🔎 **Claves**  
+• Forma: aguuero ❌✅➖❌✅ | Lufy ❌➖✅❌✅  
+• Partidos: aguuero 555 | Lufy 1425  
+• Liga: Champions League B 2x6  
+• Unibet: 1 1.68 · X 5.40 · 2 2.80 (sin margen 52%/16%/31%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.68 (+9%) · Paf España 1.68 (+9%)  
+
+## SDI vs kanufriev — 28/12 · 18:22
+
+👀 candidata · 🎮⚽ FC 27 · A-League · **Gana SDI** @ **4.35** (Unibet) · prob 31% vs casas 20% · ventaja +36%
+
+- ❌ Valor: ventaja +36% (mín. 17% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 120.380 partidos)  
+Goles esperados: SDI 2.96 · kanufriev 3.36  
+Ganador: SDI 31% · empate 18% · kanufriev 51%  
+Total: más de 6.5 goles 44% · menos 56%  
+Hándicap kanufriev: −1.5 33% · −2.5 20%  
+🔎 **Claves**  
+• Forma: SDI ✅➖✅✅✅ | kanufriev ➖✅❌❌➖  
+• Partidos: SDI 1271 | kanufriev 935  
+• Liga: A-League  
+• Unibet: 1 4.35 · X 5.40 · 2 1.35 (sin margen 20%/16%/64%) · ventaja +36%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.35 (+36%) · Paf España 4.35 (+36%)  
 
