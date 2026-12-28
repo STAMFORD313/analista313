@@ -1,6 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 28/12/2026 21:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 28/12/2026 21:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Clemson Tigers vs Virginia Cavaliers — 29/12 · 18:00
 
