@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 28/12/2026 20:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 28/12/2026 20:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Arizona Wildcats vs Duke Blue Devils — 28/12 · 23:00
 
