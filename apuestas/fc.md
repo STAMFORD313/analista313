@@ -1,6 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 28/12/2026 01:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 28/12/2026 01:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+
+## v1zzy vs goldfer — 28/12 · 02:39
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana goldfer** @ **1.30** (cuota justa (sin casa)) · prob 77% vs casas 77% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.551 partidos)  
+Goles esperados: v1zzy 1.50 · goldfer 3.06  
+Ganador: v1zzy 9% · empate 14% · goldfer 77%  
+Total: más de 4.5 goles 48% · menos 52%  
+Hándicap goldfer: −1.5 50% · −2.5 32%  
+🔎 **Claves**  
+• Forma: v1zzy ✅❌➖✅✅ | goldfer ✅➖✅✅✅  
+• Partidos: v1zzy 401 | goldfer 981  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Sheva vs Kostolom89 — 28/12 · 02:40
+
+👀 candidata · 🎮⚽ FC 27 · Volta International A · **Gana Sheva** @ **1.26** (cuota justa (sin casa)) · prob 79% vs casas 79% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.551 partidos)  
+Goles esperados: Sheva 3.99 · Kostolom89 2.07  
+Ganador: Sheva 79% · empate 11% · Kostolom89 9%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap Sheva: −1.5 56% · −2.5 40%  
+🔎 **Claves**  
+• Forma: Sheva ✅✅✅➖✅ | Kostolom89 ➖❌❌❌✅  
+• Partidos: Sheva 2888 | Kostolom89 1530  
+• Liga: Volta International A  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
 ## k0mych vs zaha — 28/12 · 02:50
 
@@ -54,5 +90,23 @@ Hándicap goldfer: −1.5 62% · −2.5 44%
 • Forma: kkikus ❌❌✅❌❌ | goldfer ✅✅➖✅✅  
 • Partidos: kkikus 1873 | goldfer 980  
 • Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## k0mych vs Solya — 28/12 · 03:08
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana Solya** @ **1.31** (cuota justa (sin casa)) · prob 76% vs casas 76% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.551 partidos)  
+Goles esperados: k0mych 3.28 · Solya 5.53  
+Ganador: k0mych 13% · empate 10% · Solya 76%  
+Total: más de 8.5 goles 52% · menos 48%  
+Hándicap Solya: −1.5 60% · −2.5 46%  
+🔎 **Claves**  
+• Forma: k0mych ✅❌❌✅❌ | Solya ✅✅❌❌✅  
+• Partidos: k0mych 626 | Solya 636  
+• Liga: LaLiga 2x6  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 

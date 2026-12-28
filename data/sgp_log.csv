@@ -2751,4 +2751,5 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-27,Crystal Palace vs Arsenal,corta,3,0.5182,0,2,0.7989,,,0,,Menos de 5.5 tiros a puerta de Crystal Palace + Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal,110
 2026-12-27,Crystal Palace vs Arsenal,larga,4,0.3768,0,2,0.7667,,,0,,Menos de 5.5 tiros a puerta de Crystal Palace + Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal + Menos de 11.5 faltas de Arsenal,1100
 2026-12-27,Crystal Palace vs Arsenal,valor,2,0.5623,0,1,0.7483,1.49,-0.164,0,,Menos de 5.5 córners de Crystal Palace + Menos de 2.5 tarjetas de Arsenal,10
-2026-12-27,Las Vegas Raiders vs Tennessee Titans,nfl,2,0.2073,0,1,0.4505,4.55,-0.056,0,,Gana Tennessee Titans + Menos de 51.5 puntos,01
+2026-12-27,Las Vegas Raiders vs Tennessee Titans,nfl,2,0.2073,0,1,0.4505,4.55,-0.056,0,,Gana Tennessee Titans + Menos de 51.5 puntos,1
+2026-12-27,Kansas City Chiefs vs San Francisco 49ers,nfl,2,0.1901,0,1,0.4325,4.96,-0.058,0,,Gana Kansas City Chiefs + Más de 47.5 puntos,10
