@@ -12241,3 +12241,11 @@ Point Spread - Including Overtime,Denver Nuggets,OT_ONE,-6.5,1.95,2026-12-28T05:
 Point Spread - Including Overtime,Minnesota Timberwolves,OT_TWO,6.5,1.86,2026-12-28T05:13:55.732987+00:00,2026-12-29T03:30Z,Denver Nuggets,Minnesota Timberwolves
 Moneyline - Including Overtime,Denver Nuggets,OT_ONE,,1.42,2026-12-28T05:13:55.732987+00:00,2026-12-29T03:30Z,Denver Nuggets,Minnesota Timberwolves
 Moneyline - Including Overtime,Minnesota Timberwolves,OT_TWO,,2.88,2026-12-28T05:13:55.732987+00:00,2026-12-29T03:30Z,Denver Nuggets,Minnesota Timberwolves
+Moneyline - Including Overtime,Atlanta Hawks,OT_ONE,,1.52,2026-12-28T23:12:13.001563+00:00,2026-12-30T00:00Z,Atlanta Hawks,Chicago Bulls
+Moneyline - Including Overtime,Chicago Bulls,OT_TWO,,2.55,2026-12-28T23:12:13.001563+00:00,2026-12-30T00:00Z,Atlanta Hawks,Chicago Bulls
+Point Spread - Including Overtime,Atlanta Hawks,OT_ONE,-4.5,1.89,2026-12-28T23:12:13.001563+00:00,2026-12-30T00:00Z,Atlanta Hawks,Chicago Bulls
+Point Spread - Including Overtime,Chicago Bulls,OT_TWO,4.5,1.91,2026-12-28T23:12:13.001563+00:00,2026-12-30T00:00Z,Atlanta Hawks,Chicago Bulls
+Moneyline - Including Overtime,Dallas Mavericks,OT_ONE,,2.04,2026-12-28T23:12:13.001563+00:00,2026-12-30T01:00Z,Dallas Mavericks,Miami Heat
+Moneyline - Including Overtime,Miami Heat,OT_TWO,,1.78,2026-12-28T23:12:13.001563+00:00,2026-12-30T01:00Z,Dallas Mavericks,Miami Heat
+Point Spread - Including Overtime,Dallas Mavericks,OT_ONE,1.5,1.91,2026-12-28T23:12:13.001563+00:00,2026-12-30T01:00Z,Dallas Mavericks,Miami Heat
+Point Spread - Including Overtime,Miami Heat,OT_TWO,-1.5,1.9,2026-12-28T23:12:13.001563+00:00,2026-12-30T01:00Z,Dallas Mavericks,Miami Heat
