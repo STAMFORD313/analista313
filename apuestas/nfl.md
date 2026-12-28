@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 28/12/2026 00:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 28/12/2026 01:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Dallas Cowboys vs Jacksonville Jaguars — 28/12 · 02:20
 
@@ -409,6 +409,36 @@ Hándicap UK -3 · Total puntos 46.5
 • H2H: 1 desde 2019: 1-0  
 • Bajas: Kentucky Wildcats: sin bajas; Penn State Nittany Lions: sin bajas  
 • Favorito de las casas: Kentucky Wildcats @ 1.68  
+
+## Utah Utes vs Miami Hurricanes — 31/12 · 01:30
+
+👀 candidata · 🏈 NCAA Football · **Utah Utes +1.5** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Utah Utes cubre +1.5 con prob. 51% (casas 51%)  
+🔎 **Claves**  
+• Forma: Utah Utes ✅✅✅✅✅ | Miami Hurricanes ✅✅✅✅✅  
+• H2H: sin precedentes  
+• Bajas: Utah Utes: sin bajas; Miami Hurricanes: sin bajas  
+
+## Utah Utes vs Miami Hurricanes — 31/12 · 01:30
+
+👀 candidata · 🏈 NCAA Football · **Gana Utah Utes** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 9.480 partidos y bajas)  
+Gana Utah Utes 42% · Gana Miami Hurricanes 58%  
+Casas: Utah Utes 49% · Miami Hurricanes 51%  
+Hándicap MIA -1.5 · Total puntos 59.5  
+🔎 **Claves**  
+• Forma: Utah Utes ✅✅✅✅✅ | Miami Hurricanes ✅✅✅✅✅  
+• H2H: sin precedentes  
+• Bajas: Utah Utes: sin bajas; Miami Hurricanes: sin bajas  
+• Favorito de las casas: Miami Hurricanes @ 1.87  
 
 ## Nebraska Cornhuskers vs Florida Gators — 31/12 · 18:00
 
