@@ -588,9 +588,6 @@
   "cbb|2026-12-31|SIU Edwardsville Cougars|Lindenwood Lions",
   "cbb|2026-12-31|Memphis Tigers|East Carolina Pirates",
   "cbb|2026-12-31|Oregon State Beavers|Western Oregon Wolves",
-  "fc|2443044",
-  "fc|2441936",
-  "fc|2442518",
   "fc|2442013",
   "fc|2443257",
   "fc|2441942",
@@ -1590,7 +1587,10 @@
   "fc|2455470",
   "fc|2454326",
   "fc|2456960",
-  "fc|2456956"
+  "fc|2456956",
+  "fc|2454084",
+  "fc|2454673",
+  "fc|2454085"
  ],
  "signals": [
   {
@@ -4999,7 +4999,11 @@
    "version": "c947582",
    "bajas": "Club Brugge: sin bajas; Charleroi: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "clv": 0.076,
+   "logged": true
   },
   {
    "market": "O25",
@@ -5019,7 +5023,11 @@
    "version": "c947582",
    "bajas": "Aston Villa: 4 fuera, 0 duda (V. Nilsson Lindeloef, Joao Gomes, Leon Goretzka); Leeds: 4 fuera, 0 duda (Ethan Ampadu, Noah Okafor, Brenden Aaronson)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-0",
+   "clv": 0.098,
+   "logged": true
   },
   {
    "market": "H",
@@ -5039,7 +5047,11 @@
    "version": "c947582",
    "bajas": "Bolton: sin bajas; Burnley: 2 fuera, 5 duda (Reo Hatate, Hannibal Mejbri)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-1",
+   "clv": 0.036,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -5060,7 +5072,12 @@
    "version": "c947582",
    "bajas": "Sheffield United: 0 fuera, 4 duda; Middlesbrough: 2 fuera, 2 duda (Tommy Conway, Will Lankshear)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 1.95,
+   "result": true,
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHA",
@@ -5081,7 +5098,12 @@
    "version": "c947582",
    "bajas": "Kortrijk: sin bajas; Cercle Brugge: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 2.0,
+   "result": true,
+   "score": "0-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -5101,7 +5123,11 @@
    "version": "c947582",
    "bajas": "Everton: 2 fuera, 0 duda (James Garner, Christian Noergaard); Sunderland: 6 fuera, 4 duda (Enzo Le Fee, Granit Xhaka, Brian Brobbey)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-2",
+   "clv": 0.073,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -5122,7 +5148,12 @@
    "version": "c947582",
    "bajas": "Fulham: 7 fuera, 0 duda (Shea Charles, Antonee Robinson, Joshua King); Brighton: 6 fuera, 0 duda (Lewis Dunk, M. Junior Yalcouye, Zadok Yohanna)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 0.0,
+   "result": false,
+   "score": "0-4",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -5143,7 +5174,12 @@
    "version": "c947582",
    "bajas": "Ipswich: 1 fuera, 3 duda (Exequiel Palacios); Brentford: 7 fuera, 2 duda (Caoimhin Kelleher, Aaron Hickey, Callum Wilson)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 2.0,
+   "result": true,
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -5164,7 +5200,12 @@
    "version": "c947582",
    "bajas": "Tottenham: 4 fuera, 0 duda (Savio, Tosin Adarabioyo, Wilson Odobert); Bournemouth: 3 fuera, 2 duda (Alex Toth, Juanlu Sanchez, Julian Araujo)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 1.98,
+   "result": true,
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -5184,7 +5225,11 @@
    "version": "c947582",
    "bajas": "Blackburn: 4 fuera, 5 duda (Hayden Carter, Gady Beyuku, Balazs Toth); Birmingham: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-2",
+   "clv": 0.091,
+   "logged": true
   },
   {
    "market": "O25",
@@ -5204,7 +5249,11 @@
    "version": "c947582",
    "bajas": "Cardiff: 0 fuera, 4 duda; Millwall: 0 fuera, 4 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-1",
+   "clv": 0.128,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -5225,7 +5274,12 @@
    "version": "c947582",
    "bajas": "Charlton: 1 fuera, 3 duda (Zach Mitchell); Southampton: 2 fuera, 1 duda (Flynn Downes, Welington)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 1.95,
+   "result": true,
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -5246,7 +5300,12 @@
    "version": "c947582",
    "bajas": "Lincoln: 1 fuera, 1 duda (Tendayi Darikwa); West Brom: 2 fuera, 4 duda (Brayann Pereira, Toby Collyer)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 1.9,
+   "result": true,
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "O25",
@@ -5266,7 +5325,11 @@
    "version": "c947582",
    "bajas": "Portsmouth: 1 fuera, 7 duda (Mark Kosznovszky); Watford: 2 fuera, 1 duda (Marc Bola, Jeremy Ngakia)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "4-4",
+   "clv": 0.0,
+   "logged": true
   },
   {
    "market": "H",
@@ -5286,7 +5349,11 @@
    "version": "c947582",
    "bajas": "Preston: 0 fuera, 3 duda; Derby: 0 fuera, 4 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-1",
+   "clv": 0.047,
+   "logged": true
   },
   {
    "market": "AHA",
@@ -5307,7 +5374,12 @@
    "version": "c947582",
    "bajas": "QPR: 3 fuera, 3 duda (Kwame Poku, Dennis Cirkin, Jake Clarke-Salter); Bristol City: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 1.98,
+   "result": true,
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "O25",
@@ -5327,7 +5399,11 @@
    "version": "c947582",
    "bajas": "Stoke: 0 fuera, 3 duda; Wrexham: 1 fuera, 3 duda (Callum O'Hare)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-2",
+   "clv": 0.119,
+   "logged": true
   },
   {
    "market": "AHA",
@@ -5348,7 +5424,12 @@
    "version": "c947582",
    "bajas": "West Ham: 0 fuera, 5 duda; Norwich: 2 fuera, 5 duda (Mohamed Toure, Gabriel Forsyth)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 1.93,
+   "result": true,
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -5369,7 +5450,12 @@
    "version": "c947582",
    "bajas": "Wolves: sin bajas; Swansea: 3 fuera, 4 duda (Jay Fulton, Adam Idah, Moussa Kounfolo Yeo)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 0.0,
+   "result": false,
+   "score": "2-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -5389,7 +5475,11 @@
    "version": "c947582",
    "bajas": "Celtic: 0 fuera, 5 duda; Motherwell: 1 fuera, 2 duda (Ibrahim Said)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-1",
+   "clv": 0.025,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -5410,7 +5500,12 @@
    "version": "c947582",
    "bajas": "Dundee: 1 fuera, 3 duda (Owen Bevan); St Mirren: 1 fuera, 1 duda (Jonah Ayunga)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 1.9,
+   "result": true,
+   "score": "3-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHA",
@@ -5431,7 +5526,12 @@
    "version": "c947582",
    "bajas": "Falkirk: 1 fuera, 3 duda (Finley Barbrook); Dundee United: 1 fuera, 1 duda (Neil Farrugia)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 1.9,
+   "result": true,
+   "score": "0-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHA",
@@ -5452,7 +5552,12 @@
    "version": "c947582",
    "bajas": "St Johnstone: sin bajas; Aberdeen: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 1.8,
+   "result": true,
+   "score": "2-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "O25",
@@ -5472,7 +5577,11 @@
    "version": "c947582",
    "bajas": "Avellino: sin bajas; Juve Stabia: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "6-0",
+   "clv": 0.04,
+   "logged": true
   },
   {
    "market": "H",
@@ -5492,7 +5601,11 @@
    "version": "c947582",
    "bajas": "Oud-Heverlee Leuven: sin bajas; Westerlo: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-0",
+   "clv": -0.01,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -5513,7 +5626,12 @@
    "version": "c947582",
    "bajas": "Hull: 7 fuera, 2 duda (Lewie Coyle, Oli McBurnie, Elliot Stroud); Liverpool: 5 fuera, 2 duda (Ryan Gravenberch, Wataru Endo, Hugo Ekitike)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 1.98,
+   "result": true,
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -5534,7 +5652,12 @@
    "version": "c947582",
    "bajas": "Kilmarnock: 0 fuera, 1 duda; Rangers: 2 fuera, 2 duda (Daniel Neil, Youssef Chermiti)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 0.0,
+   "result": false,
+   "score": "1-4",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -5555,7 +5678,12 @@
    "version": "c947582",
    "bajas": "RAAL La Louviere: sin bajas; Beveren: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 0.0,
+   "result": false,
+   "score": "0-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -5575,7 +5703,11 @@
    "version": "c947582",
    "bajas": "Standard: sin bajas; St. Gilloise: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "0-3",
+   "clv": 0.055,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -5596,7 +5728,12 @@
    "version": "c947582",
    "bajas": "Newcastle: 3 fuera, 3 duda (Yoane Wissa, Valentino Livramento, Ewen Jaouen); Man City: 2 fuera, 0 duda (Mateo Kovacic, Mateo Kovacic)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 0.0,
+   "result": false,
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -8269,7 +8406,11 @@
    "version": "fb96e11",
    "bajas": "Wolves: sin bajas; Swansea: 3 fuera, 4 duda (Jay Fulton, Adam Idah, Moussa Kounfolo Yeo)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -8290,7 +8431,11 @@
    "version": "fb96e11",
    "bajas": "Wolves: sin bajas; Swansea: 3 fuera, 4 duda (Jay Fulton, Adam Idah, Moussa Kounfolo Yeo)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -8311,7 +8456,11 @@
    "version": "fb96e11",
    "bajas": "Wolves: sin bajas; Swansea: 3 fuera, 4 duda (Jay Fulton, Adam Idah, Moussa Kounfolo Yeo)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -8332,7 +8481,11 @@
    "version": "fb96e11",
    "bajas": "Wolves: sin bajas; Swansea: 3 fuera, 4 duda (Jay Fulton, Adam Idah, Moussa Kounfolo Yeo)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -8353,7 +8506,11 @@
    "version": "fb96e11",
    "bajas": "Wolves: sin bajas; Swansea: 3 fuera, 4 duda (Jay Fulton, Adam Idah, Moussa Kounfolo Yeo)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -8374,7 +8531,11 @@
    "version": "fb96e11",
    "bajas": "Wolves: sin bajas; Swansea: 3 fuera, 4 duda (Jay Fulton, Adam Idah, Moussa Kounfolo Yeo)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -9642,7 +9803,11 @@
    "version": "db52a81",
    "bajas": "Modena: 0 fuera, 2 duda; Palermo: 1 fuera, 5 duda (D. Toerset Johnsen)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-1",
+   "clv": 0.086,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -9818,7 +9983,11 @@
    "version": "db52a81",
    "bajas": "Hearts: 2 fuera, 3 duda (James Wilson, Stephen Kingsley); Hibernian: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-0",
+   "clv": 0.033,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -9839,7 +10008,11 @@
    "version": "db52a81",
    "bajas": "Hearts: 2 fuera, 3 duda (James Wilson, Stephen Kingsley); Hibernian: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -9860,7 +10033,11 @@
    "version": "db52a81",
    "bajas": "Hearts: 2 fuera, 3 duda (James Wilson, Stephen Kingsley); Hibernian: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -9881,7 +10058,11 @@
    "version": "db52a81",
    "bajas": "Hearts: 2 fuera, 3 duda (James Wilson, Stephen Kingsley); Hibernian: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -9902,7 +10083,11 @@
    "version": "db52a81",
    "bajas": "Hearts: 2 fuera, 3 duda (James Wilson, Stephen Kingsley); Hibernian: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -9923,7 +10108,11 @@
    "version": "db52a81",
    "bajas": "Hearts: 2 fuera, 3 duda (James Wilson, Stephen Kingsley); Hibernian: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -9944,7 +10133,11 @@
    "version": "db52a81",
    "bajas": "Hearts: 2 fuera, 3 duda (James Wilson, Stephen Kingsley); Hibernian: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -9964,7 +10157,11 @@
    "version": "db52a81",
    "bajas": "Anderlecht: sin bajas; St Truiden: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-2",
+   "clv": -0.01,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -10140,7 +10337,11 @@
    "version": "db52a81",
    "bajas": "Coventry: 4 fuera, 1 duda (Taiwo Awoniyi, Haji Wright, Miguel Angel Brau); Chelsea: 6 fuera, 2 duda (Levi Colwill, Jorrel Hato, Emanuel Emegha)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-3",
+   "clv": 0.071,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -10317,7 +10518,12 @@
    "version": "db52a81",
    "bajas": "Arezzo: sin bajas; Vicenza: 1 fuera, 2 duda (Mattia Valoti)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 1.45,
+   "result": true,
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -10494,7 +10700,12 @@
    "version": "db52a81",
    "bajas": "Catanzaro: sin bajas; Empoli: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 2.03,
+   "result": true,
+   "score": "0-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -10671,7 +10882,12 @@
    "version": "db52a81",
    "bajas": "Cremonese: 2 fuera, 0 duda (Marco Nasti, Matteo Bianchetti); Ascoli: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 1.8,
+   "result": true,
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -10848,7 +11064,10 @@
    "version": "db52a81",
    "bajas": "Mantova: sin bajas; Padova: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 1.0,
+   "result": "nula",
+   "score": "1-0"
   },
   {
    "market": "corners_h_o",
@@ -11024,7 +11243,11 @@
    "version": "db52a81",
    "bajas": "Sudtirol: 1 fuera, 2 duda (Alessio Cragno); Carrarese: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-3",
+   "clv": 0.111,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -11200,7 +11423,11 @@
    "version": "db52a81",
    "bajas": "Virtus Entella: 1 fuera, 0 duda (Leonardo Benedetti); Benevento: 1 fuera, 0 duda (Mattia Maita)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-0",
+   "clv": 0.268,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -11376,7 +11603,11 @@
    "version": "db52a81",
    "bajas": "Genk: sin bajas; Lommel SK: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-1",
+   "clv": 0.069,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -11553,7 +11784,12 @@
    "version": "db52a81",
    "bajas": "Santa Clara: 4 fuera, 1 duda (Pedro Pacheco, Lucas Franca, Matheus Nunes); Estrela: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 0.0,
+   "result": false,
+   "score": "4-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -11729,7 +11965,11 @@
    "version": "db52a81",
    "bajas": "Cesena: 1 fuera, 0 duda (Jonathan Klinsmann); Pisa: 1 fuera, 2 duda (Henrik Meister)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-0",
+   "clv": 0.308,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -11905,7 +12145,11 @@
    "version": "db52a81",
    "bajas": "Man United: 5 fuera, 2 duda (Lisandro Martinez, Leny Yoro, Carlos Baleba); Nott'm Forest: 6 fuera, 1 duda (Murillo, Chris Wood, James McAtee)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "2-0",
+   "clv": 0.011,
+   "logged": true
   },
   {
    "market": "AHA",
@@ -11926,7 +12170,12 @@
    "version": "db52a81",
    "bajas": "Gent: sin bajas; Antwerp: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 0.0,
+   "result": false,
+   "score": "3-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -12102,7 +12351,11 @@
    "version": "db52a81",
    "bajas": "Mechelen: sin bajas; Waregem: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "2-1",
+   "clv": -0.011,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -12279,7 +12532,12 @@
    "version": "db52a81",
    "bajas": "Sampdoria: 1 fuera, 6 duda (Stefan Gartenmann); Verona: 1 fuera, 2 duda (Cheikh Niasse)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 0.0,
+   "result": false,
+   "score": "2-3",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -12456,7 +12714,12 @@
    "version": "db52a81",
    "bajas": "Crystal Palace: 6 fuera, 4 duda (Tyrick Mitchell, Quinten Timber, Jean-Philippe Mateta); Arsenal: 1 fuera, 0 duda (Bukayo Saka)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 1.98,
+   "result": true,
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -13288,84 +13551,6 @@
    "logged": true
   },
   {
-   "market": "H",
-   "pick": "KravaRK",
-   "odds": 3.7,
-   "book": "Unibet",
-   "implied": 0.237,
-   "edge": 0.158,
-   "sin_stake": true,
-   "p": 0.313,
-   "key": "fc|2448940",
-   "match": "KravaRK vs hrk",
-   "start": "2026-12-25T23:32:00+00:00",
-   "league": "🎮⚽ FC 27 · World Cup A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle KravaRK vs hrk (World Cup A): goles esperados 2.65-3.00, 1X2 31%/19%/50%. Sin cuotas de casa.",
-   "captured": "2026-12-25T23:17",
-   "version": "f970401",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "2-4",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "Totti",
-   "odds": 2.8,
-   "book": "Unibet",
-   "implied": 0.311,
-   "edge": 0.106,
-   "sin_stake": true,
-   "p": 0.395,
-   "key": "fc|2450083",
-   "match": "Totti vs Ganger_29",
-   "start": "2026-12-25T23:26:00+00:00",
-   "league": "🎮⚽ FC 27 · Premier League",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Totti vs Ganger_29 (Premier League): goles esperados 3.14-3.11, 1X2 39%/18%/42%. Sin cuotas de casa.",
-   "captured": "2026-12-25T23:17",
-   "version": "f970401",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "4-2",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "D",
-   "pick": "Empate",
-   "odds": 8.0,
-   "book": "Unibet",
-   "implied": 0.109,
-   "edge": 0.098,
-   "sin_stake": true,
-   "p": 0.137,
-   "key": "fc|2449123",
-   "match": "v1zzy vs Nightxx",
-   "start": "2026-12-25T23:29:00+00:00",
-   "league": "🎮⚽ FC 27 · Serie A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle v1zzy vs Nightxx (Serie A): goles esperados 2.33-3.83, 1X2 14%/14%/72%. Sin cuotas de casa.",
-   "captured": "2026-12-25T23:17",
-   "version": "f970401",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "anunciada": true,
-   "score": "2-2",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
    "market": "AHH",
    "line": 0.75,
    "odds": 2.0,
@@ -13384,7 +13569,12 @@
    "version": "50fe86d",
    "bajas": "Maritimo: 1 fuera, 0 duda (Ibrahim Alani); Sp Braga: 1 fuera, 3 duda (Carvalho)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 0.0,
+   "result": false,
+   "score": "0-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHA",
@@ -13405,7 +13595,12 @@
    "version": "50fe86d",
    "bajas": "Gil Vicente: 2 fuera, 2 duda (Ricardo Esgaio, Ricardo Esgaio); Arouca: 2 fuera, 1 duda (Jose Fontan, Miguel Puche)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "factor": 1.8,
+   "result": true,
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "U25",
@@ -13425,7 +13620,11 @@
    "version": "50fe86d",
    "bajas": "Porto: 2 fuera, 1 duda (Nehuen Perez, Dominik Prpic); Nacional: 1 fuera, 0 duda (Leonardo Santos)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "3-1",
+   "clv": 0.145,
+   "logged": true
   },
   {
    "market": "over",
@@ -19086,7 +19285,11 @@
    "version": "ca1eced",
    "bajas": "Maritimo: 1 fuera, 0 duda (Ibrahim Alani); Sp Braga: 1 fuera, 3 duda (Carvalho)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -19107,7 +19310,11 @@
    "version": "ca1eced",
    "bajas": "Maritimo: 1 fuera, 0 duda (Ibrahim Alani); Sp Braga: 1 fuera, 3 duda (Carvalho)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "0-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -19128,7 +19335,11 @@
    "version": "ca1eced",
    "bajas": "Maritimo: 1 fuera, 0 duda (Ibrahim Alani); Sp Braga: 1 fuera, 3 duda (Carvalho)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -19149,7 +19360,11 @@
    "version": "ca1eced",
    "bajas": "Maritimo: 1 fuera, 0 duda (Ibrahim Alani); Sp Braga: 1 fuera, 3 duda (Carvalho)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "0-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -19170,7 +19385,11 @@
    "version": "ca1eced",
    "bajas": "Maritimo: 1 fuera, 0 duda (Ibrahim Alani); Sp Braga: 1 fuera, 3 duda (Carvalho)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "0-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -19191,7 +19410,11 @@
    "version": "ca1eced",
    "bajas": "Maritimo: 1 fuera, 0 duda (Ibrahim Alani); Sp Braga: 1 fuera, 3 duda (Carvalho)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "0-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -19238,7 +19461,11 @@
    "version": "778f775",
    "bajas": "Gil Vicente: 2 fuera, 2 duda (Ricardo Esgaio, Ricardo Esgaio); Arouca: 2 fuera, 1 duda (Jose Fontan, Miguel Puche)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -19259,7 +19486,11 @@
    "version": "778f775",
    "bajas": "Gil Vicente: 2 fuera, 2 duda (Ricardo Esgaio, Ricardo Esgaio); Arouca: 2 fuera, 1 duda (Jose Fontan, Miguel Puche)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -19280,7 +19511,11 @@
    "version": "778f775",
    "bajas": "Gil Vicente: 2 fuera, 2 duda (Ricardo Esgaio, Ricardo Esgaio); Arouca: 2 fuera, 1 duda (Jose Fontan, Miguel Puche)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -19301,7 +19536,11 @@
    "version": "778f775",
    "bajas": "Gil Vicente: 2 fuera, 2 duda (Ricardo Esgaio, Ricardo Esgaio); Arouca: 2 fuera, 1 duda (Jose Fontan, Miguel Puche)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -19322,7 +19561,11 @@
    "version": "778f775",
    "bajas": "Gil Vicente: 2 fuera, 2 duda (Ricardo Esgaio, Ricardo Esgaio); Arouca: 2 fuera, 1 duda (Jose Fontan, Miguel Puche)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -19343,7 +19586,11 @@
    "version": "778f775",
    "bajas": "Gil Vicente: 2 fuera, 2 duda (Ricardo Esgaio, Ricardo Esgaio); Arouca: 2 fuera, 1 duda (Jose Fontan, Miguel Puche)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -19706,7 +19953,11 @@
    "version": "e3a7dce",
    "bajas": "Porto: 2 fuera, 1 duda (Nehuen Perez, Dominik Prpic); Nacional: 1 fuera, 0 duda (Leonardo Santos)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "3-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -19727,7 +19978,11 @@
    "version": "e3a7dce",
    "bajas": "Porto: 2 fuera, 1 duda (Nehuen Perez, Dominik Prpic); Nacional: 1 fuera, 0 duda (Leonardo Santos)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "3-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -19748,7 +20003,11 @@
    "version": "e3a7dce",
    "bajas": "Porto: 2 fuera, 1 duda (Nehuen Perez, Dominik Prpic); Nacional: 1 fuera, 0 duda (Leonardo Santos)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "3-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -19769,7 +20028,11 @@
    "version": "e3a7dce",
    "bajas": "Porto: 2 fuera, 1 duda (Nehuen Perez, Dominik Prpic); Nacional: 1 fuera, 0 duda (Leonardo Santos)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "3-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -19790,7 +20053,11 @@
    "version": "e3a7dce",
    "bajas": "Porto: 2 fuera, 1 duda (Nehuen Perez, Dominik Prpic); Nacional: 1 fuera, 0 duda (Leonardo Santos)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "3-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -19811,7 +20078,11 @@
    "version": "e3a7dce",
    "bajas": "Porto: 2 fuera, 1 duda (Nehuen Perez, Dominik Prpic); Nacional: 1 fuera, 0 duda (Leonardo Santos)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "3-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -23321,26 +23592,16 @@
    "start": "2026-12-28T23:29:00+00:00",
    "league": "🎮⚽ FC 27 · Serie A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 120.704 partidos)",
-    "Goles esperados: Simaponika 1.70 · goldfer 3.07",
-    "Ganador: Simaponika 14% · empate 16% · goldfer 70%",
-    "Total: más de 4.5 goles 52% · menos 48%",
-    "Hándicap goldfer: −1.5 46% · −2.5 29%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Simaponika ❌❌✅❌✅ | goldfer ✅✅✅✅❌",
-    "• Partidos: Simaponika 2082 | goldfer 1009",
-    "• Liga: Serie A",
-    "• Unibet: 1 3.60 · X 5.00 · 2 1.52 (sin margen 24%/18%/58%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.52 (+6%) · Paf España 1.52 (+6%)"
-   ],
    "context": "EA FC Esoccer Battle Simaponika vs goldfer (Serie A): goles esperados 1.70-3.07, 1X2 14%/16%/70%. Sin cuotas de casa.",
    "captured": "2026-12-28T23:13",
    "version": "a6129a2",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "1-6",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "D",
@@ -23356,26 +23617,36 @@
    "start": "2026-12-28T23:17:00+00:00",
    "league": "🎮⚽ FC 27 · Serie A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 120.704 partidos)",
-    "Goles esperados: Simaponika 2.90 · v1zzy 2.58",
-    "Ganador: Simaponika 49% · empate 19% · v1zzy 32%",
-    "Total: más de 5.5 goles 47% · menos 53%",
-    "Hándicap Simaponika: −1.5 30% · −2.5 17%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Simaponika ❌❌✅❌✅ | v1zzy ✅❌❌✅❌",
-    "• Partidos: Simaponika 2082 | v1zzy 429",
-    "• Liga: Serie A",
-    "• Unibet: 1 1.65 · X 5.50 · 2 2.88 (sin margen 53%/16%/31%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 5.50 (+6%) · Paf España 5.50 (+6%)"
-   ],
    "context": "EA FC Esoccer Battle Simaponika vs v1zzy (Serie A): goles esperados 2.90-2.58, 1X2 49%/19%/32%. Sin cuotas de casa.",
    "captured": "2026-12-28T23:13",
    "version": "a6129a2",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "4-0",
+   "result": false,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "A",
+   "pick": "Inquisitor",
+   "odds": 2.65,
+   "book": "Unibet",
+   "implied": 0.329,
+   "edge": 0.052,
+   "sin_stake": true,
+   "p": 0.397,
+   "key": "fc|2454084",
+   "match": "Kray vs Inquisitor",
+   "start": "2026-12-28T23:44:00+00:00",
+   "league": "🎮⚽ FC 27 · World Cup A",
+   "sport": "🎮⚽",
+   "context": "EA FC Esoccer Battle Kray vs Inquisitor (World Cup A): goles esperados 2.74-2.61, 1X2 40%/20%/40%. Sin cuotas de casa.",
+   "captured": "2026-12-28T23:44",
+   "version": "86f74a7",
+   "bajas": "",
+   "considered": true
   }
  ],
  "bank": {
@@ -23840,1154 +24111,6 @@
  "scoreboard_text": "📊 <b>MARCADOR DEL BOT</b>\n━━━━━━━━━━━━━━━\n🟩 Ganadas: <b>11</b> (37 %)\n🟥 Perdidas: <b>19</b> (63 %)\n⏳ En juego: 0\n\nÚltimas 30:\n🟥🟥🟥🟩🟥🟩🟥🟥🟥🟥🟥🟥🟥🟥🟩🟥🟥🟩🟩🟩🟩🟩🟥🟥🟥🟥🟩🟩🟥🟩\n━━━━━━━━━━━━━━━\n💵 Beneficio -17.17 $ · ROI -30.9 %\n📐 CLV medio +2.5 % (cuota cogida vs cierre)\n💰 Banca: <b>82.83 €</b> (-17.17 € desde 100 €) · libre 82.83 €{\"inline_keyboard\": [[{\"text\": \"\\ud83d\\udcc8 Ver historial completo y fallos\", \"url\": \"https://github.com/STAMFORD313/analista313/blob/main/ESTADISTICAS.md\"}], [{\"text\": \"\\u26bd F\\u00fatbol\", \"callback_data\": \"dep:futbol\"}, {\"text\": \"\\ud83c\\udfc0 NBA\\u00b7NCAA\", \"callback_data\": \"dep:nba\"}, {\"text\": \"\\ud83c\\udfc8 NFL\\u00b7NCAA\", \"callback_data\": \"dep:nfl\"}], [{\"text\": \"\\ud83c\\udfc6 Champions\\u00b7Europa\", \"callback_data\": \"dep:europa\"}, {\"text\": \"\\ud83c\\udfd2 NHL\", \"callback_data\": \"dep:nhl\"}, {\"text\": \"\\u26be MLB\", \"callback_data\": \"dep:mlb\"}], [{\"text\": \"\\ud83e\\udd4a UFC\", \"callback_data\": \"dep:ufc\"}, {\"text\": \"\\ud83c\\udfbe Tenis\", \"callback_data\": \"dep:tenis\"}, {\"text\": \"\\ud83c\\udfae CS2\", \"callback_data\": \"dep:cs2\"}], [{\"text\": \"\\ud83d\\udc09 Dota 2\", \"callback_data\": \"dep:dota2\"}, {\"text\": \"\\ud83e\\uddd9 LoL\", \"callback_data\": \"dep:lol\"}, {\"text\": \"\\ud83d\\udd2b R6 Siege\", \"callback_data\": \"dep:r6\"}], [{\"text\": \"\\ud83d\\udcf1 MLBB\", \"callback_data\": \"dep:mlbb\"}, {\"text\": \"\\ud83c\\udfae\\u26bd FC 27\", \"callback_data\": \"dep:fc\"}]]}",
  "fc_sent": "2026-12-28T19:53:43.499256+00:00",
  "sgp": {
-  "E1|2026-12-26|QPR|Bristol City": {
-   "match": "QPR vs Bristol City",
-   "start": "2026-12-26T15:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7747,
-       "text": "Menos de 2.5 tarjetas de QPR",
-       "odds": null
-      },
-      {
-       "var": "fouls_t",
-       "sign": -1,
-       "line": 22.5,
-       "p": 0.7462,
-       "text": "Menos de 22.5 faltas",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.665,
-       "text": "Menos de 4.5 córners de Bristol City",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.2451,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7747,
-       "text": "Menos de 2.5 tarjetas de QPR",
-       "odds": null
-      },
-      {
-       "var": "fouls_t",
-       "sign": -1,
-       "line": 22.5,
-       "p": 0.7462,
-       "text": "Menos de 22.5 faltas",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.665,
-       "text": "Menos de 4.5 córners de Bristol City",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": 1,
-       "line": 4.5,
-       "p": 0.5509,
-       "text": "Más de 4.5 tiros a puerta de QPR",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": false,
-   "pool": [
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7746504604539224,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de QPR"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_t",
-     "sign": -1,
-     "p": 0.7462265376742031,
-     "line": 22.5,
-     "text": "Menos de 22.5 faltas"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.6649840926496009,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Bristol City"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": 1,
-     "p": 0.5509234156552715,
-     "line": 4.5,
-     "text": "Más de 4.5 tiros a puerta de QPR"
-    }
-   ]
-  },
-  "E1|2026-12-26|Wolves|Swansea": {
-   "match": "Wolves vs Swansea",
-   "start": "2026-12-26T15:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.3387,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6991,
-       "text": "Menos de 2.5 tarjetas de Wolves",
-       "odds": null
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.6896,
-       "text": "Menos de 11.5 faltas de Swansea",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": 1,
-       "line": 5.5,
-       "p": 0.6773,
-       "text": "Más de 5.5 córners de Wolves",
-       "odds": 1.6
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.2557,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6991,
-       "text": "Menos de 2.5 tarjetas de Wolves",
-       "odds": null
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.6896,
-       "text": "Menos de 11.5 faltas de Swansea",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": 1,
-       "line": 5.5,
-       "p": 0.6773,
-       "text": "Más de 5.5 córners de Wolves",
-       "odds": 1.6
-      },
-      {
-       "var": "sot_h",
-       "sign": 1,
-       "line": 4.5,
-       "p": 0.6767,
-       "text": "Más de 4.5 tiros a puerta de Wolves",
-       "odds": 1.34
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.4935,
-     "legs": [
-      {
-       "stat": "corners",
-       "var": "corners_h",
-       "sign": 1,
-       "p": 0.6773479941551699,
-       "line": 5.5,
-       "text": "Más de 5.5 córners de Wolves",
-       "odds": 1.6
-      },
-      {
-       "stat": "sot",
-       "var": "sot_h",
-       "sign": 1,
-       "p": 0.676699900440392,
-       "line": 4.5,
-       "text": "Más de 4.5 tiros a puerta de Wolves",
-       "odds": 1.34
-      }
-     ],
-     "odds": 2.14,
-     "edge": 0.058,
-     "sim": true
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.6990940696207388,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Wolves"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_a",
-     "sign": -1,
-     "p": 0.6895703431825231,
-     "line": 11.5,
-     "text": "Menos de 11.5 faltas de Swansea"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_h",
-     "sign": 1,
-     "p": 0.6773479941551699,
-     "line": 5.5,
-     "text": "Más de 5.5 córners de Wolves"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": 1,
-     "p": 0.676699900440392,
-     "line": 4.5,
-     "text": "Más de 4.5 tiros a puerta de Wolves"
-    }
-   ],
-   "anunciada": true
-  },
-  "B1|2026-12-26|Oud-Heverlee Leuven|Westerlo": {
-   "match": "Oud-Heverlee Leuven vs Westerlo",
-   "start": "2026-12-26T17:15:00+00:00",
-   "combos": [
-    {
-     "kind": "larga",
-     "p": 0.2278,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7042,
-       "text": "Menos de 2.5 tarjetas de Oud-Heverlee Leuven",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.5916,
-       "text": "Menos de 5.5 tiros a puerta de Oud-Heverlee Leuven",
-       "odds": null
-      },
-      {
-       "var": "fouls_t",
-       "sign": 1,
-       "line": 22.5,
-       "p": 0.5904,
-       "text": "Más de 22.5 faltas",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": false,
-   "pool": [
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7042057844904515,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Oud-Heverlee Leuven"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": -1,
-     "p": 0.5915960437916978,
-     "line": 5.5,
-     "text": "Menos de 5.5 tiros a puerta de Oud-Heverlee Leuven"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_t",
-     "sign": 1,
-     "p": 0.590435049508975,
-     "line": 22.5,
-     "text": "Más de 22.5 faltas"
-    }
-   ]
-  },
-  "B1|2026-12-26|Standard|St. Gilloise": {
-   "match": "Standard vs St. Gilloise",
-   "start": "2026-12-26T19:45:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4265,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.8759,
-       "text": "Menos de 5.5 tiros a puerta de Standard",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7092,
-       "text": "Menos de 5.5 córners de Standard",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6754,
-       "text": "Menos de 2.5 tarjetas de Standard",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1808,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.8759,
-       "text": "Menos de 5.5 tiros a puerta de Standard",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7092,
-       "text": "Menos de 5.5 córners de Standard",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6754,
-       "text": "Menos de 2.5 tarjetas de Standard",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.641,
-       "text": "Menos de 2.5 goles",
-       "odds": 2.22
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.6054,
-       "text": "Menos de 11.5 faltas de Standard",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": false,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": -1,
-     "p": 0.8759075744822002,
-     "line": 5.5,
-     "text": "Menos de 5.5 tiros a puerta de Standard"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_h",
-     "sign": -1,
-     "p": 0.7092358093271071,
-     "line": 5.5,
-     "text": "Menos de 5.5 córners de Standard"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.6753580524509899,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Standard"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": -1,
-     "p": 0.6409548536098149,
-     "line": 2.5,
-     "text": "Menos de 2.5 goles"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.605369204036199,
-     "line": 11.5,
-     "text": "Menos de 11.5 faltas de Standard"
-    }
-   ]
-  },
-  "E0|2026-12-26|Newcastle|Man City": {
-   "match": "Newcastle vs Man City",
-   "start": "2026-12-26T20:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4107,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.801,
-       "text": "Menos de 5.5 tiros a puerta de Newcastle",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": 1,
-       "line": 11.5,
-       "p": 0.7311,
-       "text": "Más de 11.5 faltas de Newcastle",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6424,
-       "text": "Menos de 5.5 córners de Newcastle",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1177,
-     "legs": [
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.801,
-       "text": "Menos de 5.5 tiros a puerta de Newcastle",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": 1,
-       "line": 11.5,
-       "p": 0.7311,
-       "text": "Más de 11.5 faltas de Newcastle",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6424,
-       "text": "Menos de 5.5 córners de Newcastle",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.593,
-       "text": "Menos de 2.5 tarjetas de Newcastle",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.5803,
-       "text": "Más de 2.5 goles",
-       "odds": 1.51
-      }
-     ]
-    }
-   ],
-   "priced": false,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": -1,
-     "p": 0.8009546244927156,
-     "line": 5.5,
-     "text": "Menos de 5.5 tiros a puerta de Newcastle"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": 1,
-     "p": 0.7310962567291798,
-     "line": 11.5,
-     "text": "Más de 11.5 faltas de Newcastle"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_h",
-     "sign": -1,
-     "p": 0.6423658598245868,
-     "line": 5.5,
-     "text": "Menos de 5.5 córners de Newcastle"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.593045736442089,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Newcastle"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": 1,
-     "p": 0.5802597790655665,
-     "line": 2.5,
-     "text": "Más de 2.5 goles"
-    }
-   ]
-  },
-  "SC0|2026-12-27|Hearts|Hibernian": {
-   "match": "Hearts vs Hibernian",
-   "start": "2026-12-27T12:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.5301,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.8383,
-       "text": "Menos de 4.5 tiros a puerta de Hibernian",
-       "odds": 1.28
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7956,
-       "text": "Menos de 2.5 tarjetas de Hearts",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.766,
-       "text": "Menos de 5.5 córners de Hibernian",
-       "odds": 1.24
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.3749,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.8383,
-       "text": "Menos de 4.5 tiros a puerta de Hibernian",
-       "odds": 1.28
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7956,
-       "text": "Menos de 2.5 tarjetas de Hearts",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.766,
-       "text": "Menos de 5.5 córners de Hibernian",
-       "odds": 1.24
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 12.5,
-       "p": 0.6824,
-       "text": "Menos de 12.5 faltas de Hearts",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.6616,
-     "legs": [
-      {
-       "stat": "sot",
-       "var": "sot_a",
-       "sign": -1,
-       "p": 0.8382876145194016,
-       "line": 4.5,
-       "text": "Menos de 4.5 tiros a puerta de Hibernian",
-       "odds": 1.28
-      },
-      {
-       "stat": "corners",
-       "var": "corners_a",
-       "sign": -1,
-       "p": 0.765976070776189,
-       "line": 5.5,
-       "text": "Menos de 5.5 córners de Hibernian",
-       "odds": 1.24
-      }
-     ],
-     "odds": 1.59,
-     "edge": 0.05,
-     "sim": true
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.8382876145194016,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Hibernian"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7956340223789161,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Hearts"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.765976070776189,
-     "line": 5.5,
-     "text": "Menos de 5.5 córners de Hibernian"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.6824399190090117,
-     "line": 12.5,
-     "text": "Menos de 12.5 faltas de Hearts"
-    }
-   ],
-   "anunciada": true
-  },
-  "E0|2026-12-27|Man United|Nott'm Forest": {
-   "match": "Man United vs Nott'm Forest",
-   "start": "2026-12-27T16:30:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.3252,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7015,
-       "text": "Menos de 2.5 tarjetas de Man United",
-       "odds": null
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6733,
-       "text": "Menos de 4.5 tiros a puerta de Nott'm Forest",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6282,
-       "text": "Menos de 4.5 córners de Nott'm Forest",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1058,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7015,
-       "text": "Menos de 2.5 tarjetas de Man United",
-       "odds": null
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6733,
-       "text": "Menos de 4.5 tiros a puerta de Nott'm Forest",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6282,
-       "text": "Menos de 4.5 córners de Nott'm Forest",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.6224,
-       "text": "Más de 2.5 goles",
-       "odds": 1.61
-      },
-      {
-       "var": "fouls_a",
-       "sign": 1,
-       "line": 11.5,
-       "p": 0.58,
-       "text": "Más de 11.5 faltas de Nott'm Forest",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": false,
-   "pool": [
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7014937370006975,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Man United"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.6732914941366561,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Nott'm Forest"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.6281800767347696,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Nott'm Forest"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": 1,
-     "p": 0.6224362026763717,
-     "line": 2.5,
-     "text": "Más de 2.5 goles"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_a",
-     "sign": 1,
-     "p": 0.5800274803814573,
-     "line": 11.5,
-     "text": "Más de 11.5 faltas de Nott'm Forest"
-    }
-   ]
-  },
-  "P1|2026-12-28|Maritimo|Sp Braga": {
-   "match": "Maritimo vs Sp Braga",
-   "start": "2026-12-28T18:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.3968,
-     "legs": [
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7539,
-       "text": "Menos de 5.5 córners de Maritimo",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.72,
-       "text": "Menos de 4.5 tiros a puerta de Maritimo",
-       "odds": null
-      },
-      {
-       "var": "fouls_t",
-       "sign": 1,
-       "line": 26.5,
-       "p": 0.6688,
-       "text": "Más de 26.5 faltas",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1936,
-     "legs": [
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.7539,
-       "text": "Menos de 5.5 córners de Maritimo",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.72,
-       "text": "Menos de 4.5 tiros a puerta de Maritimo",
-       "odds": null
-      },
-      {
-       "var": "fouls_t",
-       "sign": 1,
-       "line": 26.5,
-       "p": 0.6688,
-       "text": "Más de 26.5 faltas",
-       "odds": null
-      },
-      {
-       "var": "cards_t",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.5578,
-       "text": "Menos de 5.5 tarjetas",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "corners",
-     "var": "corners_h",
-     "sign": -1,
-     "p": 0.7538690094020544,
-     "line": 5.5,
-     "text": "Menos de 5.5 córners de Maritimo"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": -1,
-     "p": 0.7200211922530508,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Maritimo"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_t",
-     "sign": 1,
-     "p": 0.6687794336450639,
-     "line": 26.5,
-     "text": "Más de 26.5 faltas"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_t",
-     "sign": -1,
-     "p": 0.557844894179639,
-     "line": 5.5,
-     "text": "Menos de 5.5 tarjetas"
-    }
-   ]
-  },
-  "P1|2026-12-28|Gil Vicente|Arouca": {
-   "match": "Gil Vicente vs Arouca",
-   "start": "2026-12-28T18:45:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.3693,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7687,
-       "text": "Menos de 4.5 tiros a puerta de Arouca",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.691,
-       "text": "Menos de 4.5 córners de Arouca",
-       "odds": 1.46
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 13.5,
-       "p": 0.6748,
-       "text": "Menos de 13.5 faltas de Gil Vicente",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.2619,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7687,
-       "text": "Menos de 4.5 tiros a puerta de Arouca",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.691,
-       "text": "Menos de 4.5 córners de Arouca",
-       "odds": 1.46
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 13.5,
-       "p": 0.6748,
-       "text": "Menos de 13.5 faltas de Gil Vicente",
-       "odds": null
-      },
-      {
-       "var": "cards_t",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6679,
-       "text": "Menos de 5.5 tarjetas",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.7686733629316711,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Arouca"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.6910338100587289,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Arouca"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.6748388315047248,
-     "line": 13.5,
-     "text": "Menos de 13.5 faltas de Gil Vicente"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_t",
-     "sign": -1,
-     "p": 0.6678537773235413,
-     "line": 5.5,
-     "text": "Menos de 5.5 tarjetas"
-    }
-   ]
-  },
-  "P1|2026-12-28|Porto|Nacional": {
-   "match": "Porto vs Nacional",
-   "start": "2026-12-28T20:45:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.5306,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.9001,
-       "text": "Menos de 4.5 tiros a puerta de Nacional",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.8161,
-       "text": "Menos de 4.5 córners de Nacional",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7049,
-       "text": "Menos de 2.5 tarjetas de Porto",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.3461,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.9001,
-       "text": "Menos de 4.5 tiros a puerta de Nacional",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.8161,
-       "text": "Menos de 4.5 córners de Nacional",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7049,
-       "text": "Menos de 2.5 tarjetas de Porto",
-       "odds": null
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 13.5,
-       "p": 0.6447,
-       "text": "Menos de 13.5 faltas de Nacional",
-       "odds": null
-      }
-     ]
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.9001123984233768,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Nacional"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.8160560600944506,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Nacional"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7049172323102177,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Porto"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_a",
-     "sign": -1,
-     "p": 0.6447093168017162,
-     "line": 13.5,
-     "text": "Menos de 13.5 faltas de Nacional"
-    }
-   ]
-  },
   "nfl|2026-12-29|Detroit Lions|New York Giants": {
    "match": "Detroit Lions vs New York Giants",
    "start": "2026-12-29T01:15Z",
@@ -25077,7 +24200,7 @@
   "P1|2026-12-28|Porto|Nacional"
  ],
  "paper_sent": "2026-12-28T02:13:17.617143+00:00",
- "sgp_res_n": 2755,
+ "sgp_res_n": 2776,
  "nba_props_ok": [
   "nba|2026-11-15|New Orleans Pelicans|Denver Nuggets",
   "nba|2026-11-15|Cleveland Cavaliers|Dallas Mavericks",
@@ -25381,5 +24504,5 @@
   "nba|2026-12-30|Dallas Mavericks|Miami Heat"
  ],
  "radar_date": "2026-12-28",
- "sgp_res_sent": "2026-12-28T00:12:54.714904+00:00"
+ "sgp_res_sent": "2026-12-28T23:44:01.495699+00:00"
 }
