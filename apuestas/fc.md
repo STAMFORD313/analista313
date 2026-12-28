@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 28/12/2026 15:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 28/12/2026 15:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Shinobu vs kanufriev — 28/12 · 15:28
+## kanufriev vs SDI — 28/12 · 15:52
 
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **7.00** (Unibet) · prob 20% vs casas 12% · ventaja +39%
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana SDI** @ **4.00** (Unibet) · prob 30% vs casas 22% · ventaja +19%
 
-- ❌ Valor: ventaja +39% (mín. 18% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 120.236 partidos)  
-Goles esperados: Shinobu 2.55 · kanufriev 2.71  
-Ganador: Shinobu 35% · empate 20% · kanufriev 45%  
-Total: más de 5.5 goles 43% · menos 57%  
-Hándicap kanufriev: −1.5 27% · −2.5 15%  
-🔎 **Claves**  
-• Forma: Shinobu ✅✅❌✅✅ | kanufriev ✅➖➖✅➖  
-• Partidos: Shinobu 2565 | kanufriev 926  
-• Liga: Eredivisie  
-• Unibet: 1 3.10 · X 7.00 · 2 1.45 (sin margen 28%/12%/60%) · ventaja +39%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.00 (+39%) · Paf España 7.00 (+39%)  
-
-## ZORO vs Sena — 28/12 · 15:37
-
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Empate** @ **6.00** (Unibet) · prob 19% vs casas 15% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 120.236 partidos)  
-Goles esperados: ZORO 3.04 · Sena 2.92  
-Ganador: ZORO 41% · empate 19% · Sena 40%  
-Total: más de 5.5 goles 55% · menos 45%  
-Hándicap ZORO: −1.5 28% · −2.5 16%  
-🔎 **Claves**  
-• Forma: ZORO ❌➖❌✅✅ | Sena ✅➖➖✅❌  
-• Partidos: ZORO 1432 | Sena 1391  
-• Liga: Europa League  
-• Unibet: 1 2.12 · X 6.00 · 2 2.00 (sin margen 41%/15%/44%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.00 (+12%) · Paf España 6.00 (+12%)  
-
-## chevare vs llulle — 28/12 · 15:40
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana chevare** @ **2.23** (Unibet) · prob 50% vs casas 39% · ventaja +11%
-
-- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 120.236 partidos)  
-Goles esperados: chevare 2.88 · llulle 2.43  
-Ganador: chevare 50% · empate 19% · llulle 31%  
-Total: más de 5.5 goles 44% · menos 56%  
-Hándicap chevare: −1.5 32% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 120.264 partidos)  
+Goles esperados: kanufriev 3.78 · SDI 3.22  
+Ganador: kanufriev 54% · empate 16% · SDI 30%  
+Total: más de 6.5 goles 55% · menos 45%  
+Hándicap kanufriev: −1.5 36% · −2.5 23%  
 🔎 **Claves**  
-• Forma: chevare ✅❌❌✅➖ | llulle ✅❌➖❌❌  
-• Partidos: chevare 1245 | llulle 1439  
-• Liga: Champions League B  
-• Unibet: 1 2.23 · X 4.35 · 2 2.12 (sin margen 39%/20%/41%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.23 (+11%) · Paf España 2.23 (+11%)  
+• Forma: kanufriev ➖➖✅➖✅ | SDI ❌✅❌❌❌  
+• Partidos: kanufriev 927 | SDI 1263  
+• Liga: Eredivisie  
+• Unibet: 1 1.38 · X 5.50 · 2 4.00 (sin margen 63%/16%/22%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.00 (+19%) · Paf España 4.00 (+19%)  
+
+## Shinobu vs CIDCUDI — 28/12 · 15:52
+
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana Shinobu** @ **1.93** (Unibet) · prob 60% vs casas 45% · ventaja +16%
+
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 120.264 partidos)  
+Goles esperados: Shinobu 3.26 · CIDCUDI 2.35  
+Ganador: Shinobu 60% · empate 17% · CIDCUDI 23%  
+Total: más de 5.5 goles 49% · menos 51%  
+Hándicap Shinobu: −1.5 39% · −2.5 24%  
+🔎 **Claves**  
+• Forma: Shinobu ❌✅✅✅❌ | CIDCUDI ➖➖❌✅✅  
+• Partidos: Shinobu 2567 | CIDCUDI 786  
+• Liga: Eredivisie  
+• Unibet: 1 1.93 · X 5.25 · 2 2.30 (sin margen 45%/17%/38%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.93 (+16%) · Paf España 1.93 (+16%)  
+
+## Bjela vs Gaga — 28/12 · 15:58
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Bjela** @ **2.40** (Unibet) · prob 48% vs casas 36% · ventaja +16%
+
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 120.264 partidos)  
+Goles esperados: Bjela 2.62 · Gaga 2.11  
+Ganador: Bjela 49% · empate 21% · Gaga 31%  
+Total: más de 4.5 goles 51% · menos 49%  
+Hándicap Bjela: −1.5 32% · −2.5 17%  
+🔎 **Claves**  
+• Forma: Bjela ❌✅✅❌✅ | Gaga ✅❌✅✅➖  
+• Partidos: Bjela 1390 | Gaga 1734  
+• Liga: Serie A  
+• Unibet: 1 2.40 · X 3.60 · 2 2.18 (sin margen 36%/24%/40%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.40 (+16%) · Paf España 2.40 (+16%)  
 
