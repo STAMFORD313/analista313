@@ -1,24 +1,63 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 28/12/2026 03:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 28/12/2026 04:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## reddevil vs goldfer — 28/12 · 03:51
+## hrk vs kirman — 28/12 · 04:28
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana goldfer** @ **1.11** (cuota justa (sin casa)) · prob 90% vs casas 90% · ventaja +0%
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana kirman** @ **2.80** (Unibet) · prob 48% vs casas 31% · ventaja +33%
 
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +33% (mín. 16% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.675 partidos)  
+Goles esperados: hrk 2.69 · kirman 3.16  
+Ganador: hrk 34% · empate 19% · kirman 48%  
+Total: más de 5.5 goles 53% · menos 47%  
+Hándicap kirman: −1.5 33% · −2.5 19%  
+🔎 **Claves**  
+• Forma: hrk ➖❌❌➖✅ | kirman ✅❌✅✅✅  
+• Partidos: hrk 1493 | kirman 1337  
+• Liga: Champions League A  
+• Unibet: 1 1.70 · X 5.10 · 2 2.80 (sin margen 52%/17%/31%) · ventaja +33%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.80 (+33%) · Paf España 2.80 (+33%)  
+
+## Tesla vs w1nkos — 28/12 · 04:32
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Tesla** @ **1.89** (Unibet) · prob 61% vs casas 46% · ventaja +14%
+
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 119.625 partidos)  
-Goles esperados: reddevil 1.59 · goldfer 4.69  
-Ganador: reddevil 4% · empate 7% · goldfer 90%  
-Total: más de 6.5 goles 44% · menos 56%  
-Hándicap goldfer: −1.5 74% · −2.5 58%  
+📊 **Escenarios** (Poisson por jugador, 119.675 partidos)  
+Goles esperados: Tesla 4.30 · w1nkos 3.19  
+Ganador: Tesla 61% · empate 15% · w1nkos 25%  
+Total: más de 7.5 goles 47% · menos 53%  
+Hándicap Tesla: −1.5 44% · −2.5 30%  
 🔎 **Claves**  
-• Forma: reddevil ❌❌➖✅➖ | goldfer ✅✅✅✅➖  
-• Partidos: reddevil 569 | goldfer 987  
+• Forma: Tesla ✅✅❌✅✅ | w1nkos ❌✅❌➖❌  
+• Partidos: Tesla 1825 | w1nkos 1999  
 • Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+• Unibet: 1 1.89 · X 4.20 · 2 2.63 (sin margen 46%/21%/33%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.89 (+14%) · Paf España 1.89 (+14%)  
+
+## Maxa vs Totti — 28/12 · 04:32
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Maxa** @ **2.06** (Unibet) · prob 51% vs casas 42% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.675 partidos)  
+Goles esperados: Maxa 3.17 · Totti 2.61  
+Ganador: Maxa 51% · empate 18% · Totti 30%  
+Total: más de 5.5 goles 52% · menos 48%  
+Hándicap Maxa: −1.5 34% · −2.5 20%  
+🔎 **Claves**  
+• Forma: Maxa ✅✅➖✅❌ | Totti ✅❌➖✅✅  
+• Partidos: Maxa 1742 | Totti 1799  
+• Liga: Champions League B  
+• Unibet: 1 2.06 · X 4.80 · 2 2.23 (sin margen 43%/18%/39%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.06 (+6%) · Paf España 2.06 (+6%)  
 
 ## k0mych vs zaha — 28/12 · 04:38
 
