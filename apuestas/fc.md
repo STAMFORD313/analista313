@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 28/12/2026 21:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## goldfer vs v1zzy — 28/12 · 21:55
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Empate** @ **7.50** (Unibet) · prob 15% vs casas 12% · ventaja +11%
-
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 120.566 partidos)  
-Goles esperados: goldfer 3.01 · v1zzy 1.54  
-Ganador: goldfer 75% · empate 15% · v1zzy 10%  
-Total: más de 4.5 goles 48% · menos 52%  
-Hándicap goldfer: −1.5 48% · −2.5 30%  
-🔎 **Claves**  
-• Forma: goldfer ✅❌➖✅✅ | v1zzy ❌❌❌➖✅  
-• Partidos: goldfer 1000 | v1zzy 420  
-• Liga: World Cup A  
-• Unibet: 1 1.17 · X 7.50 · 2 6.25 (sin margen 74%/12%/14%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.50 (+11%) · Paf España 7.50 (+11%)  
-
-## kanufriev vs Shinobu — 28/12 · 22:08
-
-👀 candidata · 🎮⚽ FC 27 · Copa America · **Empate** @ **7.00** (Unibet) · prob 19% vs casas 12% · ventaja +36%
-
-- ❌ Valor: ventaja +36% (mín. 17% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 120.593 partidos)  
-Goles esperados: kanufriev 2.88 · Shinobu 2.45  
-Ganador: kanufriev 50% · empate 19% · Shinobu 31%  
-Total: más de 5.5 goles 44% · menos 56%  
-Hándicap kanufriev: −1.5 31% · −2.5 18%  
-🔎 **Claves**  
-• Forma: kanufriev ❌❌✅➖➖ | Shinobu ✅❌❌❌✅  
-• Partidos: kanufriev 949 | Shinobu 2588  
-• Liga: Copa America  
-• Unibet: 1 1.43 · X 7.00 · 2 3.25 (sin margen 61%/12%/27%) · ventaja +36%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.00 (+36%) · Paf España 7.00 (+36%)  
+Actualizado 28/12/2026 22:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## trisedmice vs Lufy — 28/12 · 22:14
 
@@ -77,4 +39,23 @@ Hándicap ivke: −1.5 38% · −2.5 25%
 • Liga: Champions League B 2x6  
 • Unibet: 1 3.95 · X 7.00 · 2 1.32 (sin margen 22%/12%/66%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 3.95 (+16%) · Paf España 3.95 (+16%)  
+
+## OG vs hotShot — 28/12 · 22:58
+
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana OG** @ **3.75** (Unibet) · prob 32% vs casas 23% · ventaja +20%
+
+- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 120.612 partidos)  
+Goles esperados: OG 2.44 · hotShot 2.71  
+Ganador: OG 32% · empate 20% · hotShot 48%  
+Total: más de 5.5 goles 41% · menos 59%  
+Hándicap hotShot: −1.5 29% · −2.5 16%  
+🔎 **Claves**  
+• Forma: OG ❌❌➖❌❌ | hotShot ➖❌❌✅✅  
+• Partidos: OG 1063 | hotShot 1069  
+• Liga: Portugal Primera  
+• Unibet: 1 3.75 · X 2.65 · 2 1.97 (sin margen 23%/33%/44%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.75 (+21%) · Paf España 3.75 (+21%)  
 
