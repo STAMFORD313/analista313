@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 28/12/2026 05:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 28/12/2026 06:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## v1zzy vs Simaponika — 28/12 · 05:47
+## believer vs Grellz — 28/12 · 06:18
 
-👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Empate** @ **6.00** (Unibet) · prob 19% vs casas 15% · ventaja +14%
+👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana Grellz** @ **2.35** (Unibet) · prob 48% vs casas 38% · ventaja +12%
 
-- ✅ Valor: ventaja +14% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.756 partidos)  
+Goles esperados: believer 4.02 · Grellz 4.30  
+Ganador: believer 37% · empate 15% · Grellz 48%  
+Total: más de 8.5 goles 45% · menos 55%  
+Hándicap Grellz: −1.5 33% · −2.5 22%  
+🔎 **Claves**  
+• Forma: believer ❌❌❌❌➖ | Grellz ➖❌❌❌❌  
+• Partidos: believer 1716 | Grellz 1610  
+• Liga: Premier League 2x6  
+• Unibet: 1 1.83 · X 6.10 · 2 2.35 (sin margen 48%/14%/37%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.35 (+12%) · Paf España 2.35 (+12%)  
+
+## Skif vs KravaRK — 28/12 · 06:26
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana KravaRK** @ **2.32** (Unibet) · prob 50% vs casas 37% · ventaja +15%
+
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.756 partidos)  
+Goles esperados: Skif 2.63 · KravaRK 3.10  
+Ganador: Skif 32% · empate 19% · KravaRK 50%  
+Total: más de 5.5 goles 51% · menos 49%  
+Hándicap KravaRK: −1.5 33% · −2.5 19%  
+🔎 **Claves**  
+• Forma: Skif ✅❌❌❌➖ | KravaRK ➖❌✅❌➖  
+• Partidos: Skif 1177 | KravaRK 967  
+• Liga: Serie A  
+• Unibet: 1 2.18 · X 3.80 · 2 2.32 (sin margen 40%/23%/37%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.32 (+15%) · Paf España 2.32 (+15%)  
+
+## Smetana vs Loka — 28/12 · 06:50
+
+👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **6.75** (Unibet) · prob 16% vs casas 13% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 119.733 partidos)  
-Goles esperados: v1zzy 2.65 · Simaponika 2.94  
-Ganador: v1zzy 32% · empate 19% · Simaponika 49%  
-Total: más de 5.5 goles 49% · menos 51%  
-Hándicap Simaponika: −1.5 30% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 119.756 partidos)  
+Goles esperados: Smetana 2.84 · Loka 3.80  
+Ganador: Smetana 26% · empate 16% · Loka 58%  
+Total: más de 6.5 goles 49% · menos 51%  
+Hándicap Loka: −1.5 41% · −2.5 27%  
 🔎 **Claves**  
-• Forma: v1zzy ✅❌✅❌❌ | Simaponika ✅❌❌✅✅  
-• Partidos: v1zzy 416 | Simaponika 2069  
-• Liga: Club World Cup  
-• Unibet: 1 2.63 · X 6.00 · 2 1.70 (sin margen 33%/15%/52%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.00 (+14%) · Paf España 6.00 (+14%)  
-
-## goldfer vs v1zzy — 28/12 · 05:59
-
-👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Empate** @ **7.50** (Unibet) · prob 14% vs casas 12% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 119.733 partidos)  
-Goles esperados: goldfer 3.11 · v1zzy 1.56  
-Ganador: goldfer 76% · empate 14% · v1zzy 10%  
-Total: más de 4.5 goles 50% · menos 50%  
-Hándicap goldfer: −1.5 50% · −2.5 32%  
-🔎 **Claves**  
-• Forma: goldfer ✅✅✅✅✅ | v1zzy ✅❌✅❌❌  
-• Partidos: goldfer 996 | v1zzy 416  
-• Liga: Club World Cup  
-• Unibet: 1 1.17 · X 7.50 · 2 6.25 (sin margen 74%/12%/14%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.50 (+6%) · Paf España 7.50 (+6%)  
+• Forma: Smetana ❌❌➖✅❌ | Loka ✅✅✅✅✅  
+• Partidos: Smetana 2203 | Loka 2276  
+• Liga: MLS  
+• Unibet: 1 3.00 · X 6.75 · 2 1.50 (sin margen 29%/13%/58%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.75 (+10%) · Paf España 6.75 (+10%)  
 
