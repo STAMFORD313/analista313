@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 28/12/2026 12:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 28/12/2026 13:20 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## KraftVK vs Wboy — 28/12 · 12:51
+## Bomb1to vs KraftVK — 28/12 · 13:25
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana KraftVK** @ **2.18** (Unibet) · prob 51% vs casas 40% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana KraftVK** @ **2.65** (Unibet) · prob 43% vs casas 33% · ventaja +14%
 
-- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 120.098 partidos)  
-Goles esperados: KraftVK 3.77 · Wboy 3.26  
-Ganador: KraftVK 51% · empate 17% · Wboy 33%  
-Total: más de 7.5 goles 41% · menos 59%  
-Hándicap KraftVK: −1.5 35% · −2.5 22%  
+📊 **Escenarios** (Poisson por jugador, 120.126 partidos)  
+Goles esperados: Bomb1to 3.38 · KraftVK 3.58  
+Ganador: Bomb1to 40% · empate 17% · KraftVK 43%  
+Total: más de 6.5 goles 54% · menos 46%  
+Hándicap KraftVK: −1.5 31% · −2.5 19%  
 🔎 **Claves**  
-• Forma: KraftVK ❌✅❌✅➖ | Wboy ✅❌❌❌❌  
-• Partidos: KraftVK 1568 | Wboy 1821  
-• Liga: World Cup B  
-• Unibet: 1 2.18 · X 3.40 · 2 2.48 (sin margen 40%/25%/35%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.18 (+11%) · Paf España 2.18 (+11%)  
+• Forma: Bomb1to ✅❌✅✅❌ | KraftVK ❌✅➖✅❌  
+• Partidos: Bomb1to 2142 | KraftVK 1570  
+• Liga: Champions League B  
+• Unibet: 1 2.17 · X 3.15 · 2 2.65 (sin margen 40%/27%/33%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.65 (+14%) · Paf España 2.65 (+14%)  
 
-## Bomb1to vs mko1919 — 28/12 · 13:03
+## cl1vlind vs dor1an — 28/12 · 13:40
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Bomb1to** @ **1.57** (Unibet) · prob 67% vs casas 56% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana cl1vlind** @ **1.85** (Unibet) · prob 60% vs casas 47% · ventaja +10%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 120.098 partidos)  
-Goles esperados: Bomb1to 3.96 · mko1919 2.57  
-Ganador: Bomb1to 67% · empate 15% · mko1919 18%  
-Total: más de 6.5 goles 48% · menos 52%  
-Hándicap Bomb1to: −1.5 48% · −2.5 32%  
+📊 **Escenarios** (Poisson por jugador, 120.126 partidos)  
+Goles esperados: cl1vlind 3.42 · dor1an 2.49  
+Ganador: cl1vlind 60% · empate 17% · dor1an 23%  
+Total: más de 5.5 goles 54% · menos 46%  
+Hándicap cl1vlind: −1.5 40% · −2.5 25%  
 🔎 **Claves**  
-• Forma: Bomb1to ❌✅✅❌✅ | mko1919 ✅✅➖❌➖  
-• Partidos: Bomb1to 2140 | mko1919 1941  
-• Liga: World Cup B  
-• Unibet: 1 1.57 · X 3.85 · 2 4.10 (sin margen 56%/23%/21%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.57 (+6%) · Paf España 1.57 (+6%)  
+• Forma: cl1vlind ❌➖➖➖❌ | dor1an ➖✅➖❌✅  
+• Partidos: cl1vlind 1591 | dor1an 1142  
+• Liga: LaLiga  
+• Unibet: 1 1.85 · X 3.70 · 2 2.95 (sin margen 47%/24%/29%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.85 (+10%) · Paf España 1.85 (+10%)  
+
+## kamito vs crinner — 28/12 · 13:42
+
+👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana crinner** @ **1.58** (Unibet) · prob 72% vs casas 56% · ventaja +14%
+
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 120.126 partidos)  
+Goles esperados: kamito 2.62 · crinner 4.47  
+Ganador: kamito 15% · empate 13% · crinner 72%  
+Total: más de 7.5 goles 41% · menos 59%  
+Hándicap crinner: −1.5 55% · −2.5 39%  
+🔎 **Claves**  
+• Forma: kamito ❌✅❌✅➖ | crinner ➖❌✅✅✅  
+• Partidos: kamito 1303 | crinner 1748  
+• Liga: Portugal Primera  
+• Unibet: 1 2.95 · X 6.10 · 2 1.58 (sin margen 30%/14%/56%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.58 (+14%) · Paf España 1.58 (+14%)  
 
