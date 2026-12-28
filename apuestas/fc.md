@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 28/12/2026 09:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 28/12/2026 10:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## kamito vs dirowe — 28/12 · 09:48
+## Wboy vs mko1919 — 28/12 · 10:19
 
-👀 candidata · 🎮⚽ FC 27 · MLS · **Gana dirowe** @ **2.00** (Unibet) · prob 56% vs casas 44% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Wboy** @ **1.73** (Unibet) · prob 64% vs casas 50% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.968 partidos)  
+Goles esperados: Wboy 3.95 · mko1919 2.71  
+Ganador: Wboy 64% · empate 15% · mko1919 21%  
+Total: más de 6.5 goles 50% · menos 50%  
+Hándicap Wboy: −1.5 45% · −2.5 31%  
+🔎 **Claves**  
+• Forma: Wboy ➖❌✅✅❌ | mko1919 ➖✅❌❌❌  
+• Partidos: Wboy 1812 | mko1919 1932  
+• Liga: Serie A  
+• Unibet: 1 1.73 · X 4.25 · 2 3.00 (sin margen 50%/21%/29%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.73 (+10%) · Paf España 1.73 (+10%)  
+
+## crinner vs kamito — 28/12 · 10:32
+
+👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Gana crinner** @ **1.46** (Unibet) · prob 75% vs casas 60% · ventaja +9%
+
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.968 partidos)  
+Goles esperados: crinner 4.90 · kamito 2.82  
+Ganador: crinner 75% · empate 12% · kamito 14%  
+Total: más de 7.5 goles 51% · menos 49%  
+Hándicap crinner: −1.5 58% · −2.5 43%  
+🔎 **Claves**  
+• Forma: crinner ❌✅✅❌❌ | kamito ➖❌✅➖❌  
+• Partidos: crinner 1737 | kamito 1292  
+• Liga: EFL Championship  
+• Unibet: 1 1.46 · X 6.40 · 2 3.25 (sin margen 60%/14%/27%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.46 (+9%) · Paf España 1.46 (+9%)  
+
+## Bomb1to vs mko1919 — 28/12 · 10:43
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Bomb1to** @ **1.60** (Unibet) · prob 70% vs casas 55% · ventaja +11%
 
 - ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 119.941 partidos)  
-Goles esperados: kamito 3.19 · dirowe 3.90  
-Ganador: kamito 28% · empate 16% · dirowe 56%  
-Total: más de 7.5 goles 41% · menos 59%  
-Hándicap dirowe: −1.5 38% · −2.5 25%  
+📊 **Escenarios** (Poisson por jugador, 119.968 partidos)  
+Goles esperados: Bomb1to 4.11 · mko1919 2.54  
+Ganador: Bomb1to 70% · empate 14% · mko1919 17%  
+Total: más de 6.5 goles 50% · menos 50%  
+Hándicap Bomb1to: −1.5 50% · −2.5 35%  
 🔎 **Claves**  
-• Forma: kamito ❌❌➖❌✅ | dirowe ➖➖❌✅✅  
-• Partidos: kamito 1290 | dirowe 1706  
-• Liga: MLS  
-• Unibet: 1 2.40 · X 4.35 · 2 2.00 (sin margen 36%/20%/44%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.00 (+11%) · Paf España 2.00 (+11%)  
-
-## SPACE vs cl1vlind — 28/12 · 09:58
-
-👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana cl1vlind** @ **2.17** (Unibet) · prob 53% vs casas 40% · ventaja +15%
-
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 119.941 partidos)  
-Goles esperados: SPACE 2.52 · cl1vlind 3.18  
-Ganador: SPACE 29% · empate 18% · cl1vlind 53%  
-Total: más de 5.5 goles 50% · menos 50%  
-Hándicap cl1vlind: −1.5 36% · −2.5 21%  
-🔎 **Claves**  
-• Forma: SPACE ❌❌❌➖❌ | cl1vlind ✅✅✅❌✅  
-• Partidos: SPACE 778 | cl1vlind 1579  
-• Liga: Champions League AFC  
-• Unibet: 1 2.75 · X 3.00 · 2 2.17 (sin margen 31%/29%/40%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.17 (+15%) · Paf España 2.17 (+15%)  
-
-## Bomb1to vs Wboy — 28/12 · 10:07
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Wboy** @ **3.40** (Unibet) · prob 34% vs casas 26% · ventaja +16%
-
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 119.941 partidos)  
-Goles esperados: Bomb1to 3.99 · Wboy 3.76  
-Ganador: Bomb1to 50% · empate 16% · Wboy 34%  
-Total: más de 7.5 goles 51% · menos 49%  
-Hándicap Bomb1to: −1.5 32% · −2.5 20%  
-🔎 **Claves**  
-• Forma: Bomb1to ✅➖❌✅✅ | Wboy ❌➖❌✅✅  
-• Partidos: Bomb1to 2129 | Wboy 1811  
+• Forma: Bomb1to ❌✅✅✅✅ | mko1919 ➖✅❌❌❌  
+• Partidos: Bomb1to 2131 | mko1919 1932  
 • Liga: Serie A  
-• Unibet: 1 1.71 · X 3.80 · 2 3.40 (sin margen 51%/23%/26%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.40 (+16%) · Paf España 3.40 (+16%)  
+• Unibet: 1 1.60 · X 3.55 · 2 4.35 (sin margen 55%/25%/20%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.60 (+11%) · Paf España 1.60 (+11%)  
 
