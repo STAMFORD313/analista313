@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 28/12/2026 08:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 28/12/2026 09:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## cl1vlind vs SPACE — 28/12 · 08:48
+## dirowe vs Smetana — 28/12 · 09:24
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana cl1vlind** @ **2.12** (Unibet) · prob 53% vs casas 41% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **6.50** (Unibet) · prob 18% vs casas 13% · ventaja +16%
 
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.914 partidos)  
+Goles esperados: dirowe 2.68 · Smetana 3.49  
+Ganador: dirowe 32% · empate 18% · Smetana 50%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap Smetana: −1.5 38% · −2.5 24%  
+🔎 **Claves**  
+• Forma: dirowe ➖➖➖➖❌ | Smetana ❌➖✅✅❌  
+• Partidos: dirowe 1704 | Smetana 2212  
+• Liga: MLS  
+• Unibet: 1 2.90 · X 6.50 · 2 1.53 (sin margen 30%/13%/57%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.50 (+16%) · Paf España 6.50 (+16%)  
+
+## Loka vs crinner — 28/12 · 09:36
+
+👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **6.50** (Unibet) · prob 18% vs casas 14% · ventaja +16%
+
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.914 partidos)  
+Goles esperados: Loka 3.26 · crinner 2.78  
+Ganador: Loka 53% · empate 18% · crinner 29%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap Loka: −1.5 33% · −2.5 20%  
+🔎 **Claves**  
+• Forma: Loka ✅➖✅✅✅ | crinner ➖❌❌❌✅  
+• Partidos: Loka 2285 | crinner 1734  
+• Liga: MLS  
+• Unibet: 1 1.65 · X 6.50 · 2 2.65 (sin margen 53%/14%/33%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.50 (+16%) · Paf España 6.50 (+16%)  
+
+## believer vs Grellz — 28/12 · 09:38
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana Grellz** @ **2.40** (Unibet) · prob 48% vs casas 36% · ventaja +16%
+
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 119.890 partidos)  
-Goles esperados: cl1vlind 3.52 · SPACE 2.85  
-Ganador: cl1vlind 53% · empate 17% · SPACE 30%  
-Total: más de 6.5 goles 45% · menos 55%  
-Hándicap cl1vlind: −1.5 37% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 119.914 partidos)  
+Goles esperados: believer 4.04 · Grellz 4.34  
+Ganador: believer 36% · empate 15% · Grellz 48%  
+Total: más de 8.5 goles 46% · menos 54%  
+Hándicap Grellz: −1.5 33% · −2.5 22%  
 🔎 **Claves**  
-• Forma: cl1vlind ❌❌➖✅✅ | SPACE ❌➖✅❌❌  
-• Partidos: cl1vlind 1575 | SPACE 774  
-• Liga: Europa League  
-• Unibet: 1 2.12 · X 3.00 · 2 2.85 (sin margen 41%/29%/30%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.12 (+12%) · Paf España 2.12 (+12%)  
-
-## Bomb1to vs KraftVK — 28/12 · 08:55
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana KraftVK** @ **2.55** (Unibet) · prob 42% vs casas 34% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 119.890 partidos)  
-Goles esperados: Bomb1to 3.48 · KraftVK 3.60  
-Ganador: Bomb1to 41% · empate 17% · KraftVK 42%  
-Total: más de 7.5 goles 41% · menos 59%  
-Hándicap KraftVK: −1.5 30% · −2.5 18%  
-🔎 **Claves**  
-• Forma: Bomb1to ✅❌✅✅➖ | KraftVK ✅✅✅✅✅  
-• Partidos: Bomb1to 2126 | KraftVK 1554  
-• Liga: Serie A  
-• Unibet: 1 2.23 · X 3.20 · 2 2.55 (sin margen 39%/27%/34%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+7%) · Paf España 2.55 (+7%)  
+• Forma: believer ❌❌✅❌❌ | Grellz ❌❌❌❌❌  
+• Partidos: believer 1723 | Grellz 1617  
+• Liga: Champions League A 2x6  
+• Unibet: 1 1.84 · X 5.50 · 2 2.40 (sin margen 48%/16%/36%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.40 (+16%) · Paf España 2.40 (+16%)  
 
