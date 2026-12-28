@@ -416,6 +416,8 @@ print("ok historial de combinadas")
 _wf = (Path(__file__).parent / ".github/workflows/reloj.yml").read_text()
 assert "gh workflow run analista.yml" in _wf and "gh workflow run reloj.yml" in _wf and "cancel-in-progress: true" in _wf
 assert "actions: write" in _wf and "workflow_dispatch" in (Path(__file__).parent / ".github/workflows/analista.yml").read_text()
+assert "gh workflow run menu.yml" in _wf and "-w menu.yml" in _wf and "workflow_dispatch" in (Path(__file__).parent / ".github/workflows/menu.yml").read_text()
+_m = _wf.index("gh workflow run menu.yml"); assert _wf.index('= "0" ]') < _m < _wf.index("gh workflow run reloj.yml")  # solo si no hay menú vivo, antes de relanzarse
 print("ok reloj")
 
 # FC 27 con cuotas reales de Unibet (kambi.esoccer_events / esoccer.market_report); sin stake hasta demostrar ROI

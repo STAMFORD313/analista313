@@ -38,4 +38,10 @@ jobs:
           r() { for i in 1 2 3 4 5; do "$@" && return 0; echo "reintento $i: $*"; sleep $((i*20)); done; return 1; }
           r gh workflow run analista.yml -R "${{ github.repository }}" --ref main || echo "::warning::no se pudo lanzar analista"
           r gh workflow run datos_espn.yml -R "${{ github.repository }}" --ref main || true   # bot «nutrición»: datos y estrategias sin parar
+          # menú (Telegram + Barridos): su cron también falla (hueco de 9 h el 28-12); si no hay ninguno vivo, se relanza.
+          # Solo si no hay ninguno: lanzar otro cancelaría al que escucha (cancel-in-progress del grupo menu).
+          m=$(gh run list -R "${{ github.repository }}" -w menu.yml -L 10 --json status \
+              -q '[.[] | select(.status != "completed")] | length' || echo 1)
+          echo "menús vivos: $m"
+          if [ "${m:-1}" = "0" ]; then r gh workflow run menu.yml -R "${{ github.repository }}" --ref main || true; fi
           r gh workflow run reloj.yml -R "${{ github.repository }}" --ref main   # el último: el reloj nuevo cancela a este

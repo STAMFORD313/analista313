@@ -247,3 +247,4 @@
 - 2026-12-19: el registro de cuotas FC 27 (data/fc/odds_leo.csv) llegó a 100 MB y GitHub rechazaba el push del analista (2 runs en rojo). Ahora guarda solo los últimos 30 días (trim_log, ~60 MB); test añadido.
 - 2026-12-20: Barrido deja fuera los deportes cuyas piernas van claramente contra el cierre (CLV medio + 2 EE < 0 con ≥ 20 piernas; sweep_veto). Hoy sale NBA: CLV −5,7 % ± 1,5 % en 29 piernas y 45 % de acierto frente al 54 % esperado. Barridos con paid_odds: 25 ✅ / 96 ❌, −17,08 €. Test añadido.
 - 2026-12-22: el Barrido escribe en el log por qué no sale (sweep_reject: pocas piernas con ventaja, cuota < 5, pierna sin ventaja o ventaja total < 5 %). Lleva ~47 h sin salir tras quitar la NBA; con esto se verá qué condición lo frena antes de tocar umbrales. Test añadido.
+- 2026-12-28: el reloj relanza el menú (Telegram + Barridos) si no hay ninguno vivo; su cron falló y dejó 9 h sin escucha ni Barridos (11:39–20:42 UTC). Test en «ok reloj».
