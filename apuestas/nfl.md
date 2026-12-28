@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 28/12/2026 05:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 28/12/2026 05:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Virginia Tech Hokies vs Army Black Knights — 28/12 · 20:00
 
