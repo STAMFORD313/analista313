@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 28/12/2026 20:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 28/12/2026 21:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Firminho vs DEKSON — 28/12 · 20:55
+## steeffant vs ivke — 28/12 · 21:38
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Firminho** @ **2.06** (Unibet) · prob 54% vs casas 42% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana steeffant** @ **2.65** (Unibet) · prob 43% vs casas 33% · ventaja +14%
 
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 120.536 partidos)  
-Goles esperados: Firminho 3.53 · DEKSON 2.83  
-Ganador: Firminho 54% · empate 17% · DEKSON 29%  
-Total: más de 6.5 goles 45% · menos 55%  
-Hándicap Firminho: −1.5 37% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 120.566 partidos)  
+Goles esperados: steeffant 4.09 · ivke 3.98  
+Ganador: steeffant 43% · empate 16% · ivke 41%  
+Total: más de 8.5 goles 42% · menos 58%  
+Hándicap steeffant: −1.5 31% · −2.5 20%  
 🔎 **Claves**  
-• Forma: Firminho ✅✅❌✅✅ | DEKSON ✅✅❌❌✅  
-• Partidos: Firminho 1587 | DEKSON 1076  
+• Forma: steeffant ❌❌✅✅✅ | ivke ➖❌❌❌❌  
+• Partidos: steeffant 1460 | ivke 316  
+• Liga: Champions League B 2x6  
+• Unibet: 1 2.65 · X 4.60 · 2 1.81 (sin margen 33%/19%/48%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.65 (+15%) · Paf España 2.65 (+15%)  
+
+## Linox vs Sena — 28/12 · 21:43
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Linox** @ **2.75** (Unibet) · prob 40% vs casas 31% · ventaja +11%
+
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 120.566 partidos)  
+Goles esperados: Linox 2.40 · Sena 2.30  
+Ganador: Linox 41% · empate 21% · Sena 38%  
+Total: más de 4.5 goles 50% · menos 50%  
+Hándicap Linox: −1.5 25% · −2.5 13%  
+🔎 **Claves**  
+• Forma: Linox ✅✅✅❌❌ | Sena ✅❌❌❌❌  
+• Partidos: Linox 1434 | Sena 1412  
 • Liga: Serie A  
-• Unibet: 1 2.06 · X 5.00 · 2 2.17 (sin margen 42%/17%/40%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.06 (+12%) · Paf España 2.06 (+12%)  
+• Unibet: 1 2.75 · X 3.00 · 2 2.17 (sin margen 31%/29%/40%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.75 (+11%) · Paf España 2.75 (+11%)  
 
-## hit vs chevare — 28/12 · 20:58
+## goldfer vs v1zzy — 28/12 · 21:55
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana hit** @ **2.85** (Unibet) · prob 44% vs casas 30% · ventaja +26%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Empate** @ **7.50** (Unibet) · prob 15% vs casas 12% · ventaja +11%
 
-- ✅ Valor: ventaja +26% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 120.536 partidos)  
-Goles esperados: hit 2.65 · chevare 2.49  
-Ganador: hit 44% · empate 20% · chevare 36%  
-Total: más de 5.5 goles 41% · menos 59%  
-Hándicap hit: −1.5 27% · −2.5 14%  
+📊 **Escenarios** (Poisson por jugador, 120.566 partidos)  
+Goles esperados: goldfer 3.01 · v1zzy 1.54  
+Ganador: goldfer 75% · empate 15% · v1zzy 10%  
+Total: más de 4.5 goles 48% · menos 52%  
+Hándicap goldfer: −1.5 48% · −2.5 30%  
 🔎 **Claves**  
-• Forma: hit ❌❌✅➖✅ | chevare ❌❌✅✅✅  
-• Partidos: hit 1189 | chevare 1264  
-• Liga: Premier League  
-• Unibet: 1 2.85 · X 2.95 · 2 2.16 (sin margen 30%/29%/40%) · ventaja +26%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.85 (+26%) · Paf España 2.85 (+26%)  
-
-## llulle vs chevare — 28/12 · 21:10
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana chevare** @ **2.40** (Unibet) · prob 48% vs casas 36% · ventaja +16%
-
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 120.536 partidos)  
-Goles esperados: llulle 2.41 · chevare 2.80  
-Ganador: llulle 32% · empate 20% · chevare 48%  
-Total: más de 5.5 goles 42% · menos 58%  
-Hándicap chevare: −1.5 31% · −2.5 17%  
-🔎 **Claves**  
-• Forma: llulle ❌❌✅❌➖ | chevare ❌❌✅✅✅  
-• Partidos: llulle 1457 | chevare 1264  
-• Liga: Premier League  
-• Unibet: 1 2.05 · X 4.10 · 2 2.40 (sin margen 42%/21%/36%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.40 (+16%) · Paf España 2.40 (+16%)  
+• Forma: goldfer ✅❌➖✅✅ | v1zzy ❌❌❌➖✅  
+• Partidos: goldfer 1000 | v1zzy 420  
+• Liga: World Cup A  
+• Unibet: 1 1.17 · X 7.50 · 2 6.25 (sin margen 74%/12%/14%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.50 (+11%) · Paf España 7.50 (+11%)  
 
