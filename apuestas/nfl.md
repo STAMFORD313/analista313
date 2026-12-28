@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 28/12/2026 19:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Virginia Tech Hokies vs Army Black Knights — 28/12 · 20:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 50.5 puntos** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **53.4** puntos · línea 50.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Virginia Tech Hokies ✅❌❌✅✅ | Army Black Knights ❌✅✅✅❌  
-• H2H: sin precedentes  
-• Bajas: Virginia Tech Hokies: sin bajas; Army Black Knights: sin bajas  
-
-## Virginia Tech Hokies vs Army Black Knights — 28/12 · 20:00
-
-👀 candidata · 🏈 NCAA Football · **Virginia Tech Hokies -3.5** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Virginia Tech Hokies cubre -3.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Virginia Tech Hokies ✅❌❌✅✅ | Army Black Knights ❌✅✅✅❌  
-• H2H: sin precedentes  
-• Bajas: Virginia Tech Hokies: sin bajas; Army Black Knights: sin bajas  
-
-## Virginia Tech Hokies vs Army Black Knights — 28/12 · 20:00
-
-👀 candidata · 🏈 NCAA Football · **Gana Virginia Tech Hokies** @ **1.65** (DraftKings) · prob 58% vs casas 58% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Virginia Tech Hokies 62% · Gana Army Black Knights 38%  
-Casas: Virginia Tech Hokies 58% · Army Black Knights 42%  
-Hándicap VT -3.5 · Total puntos 50.5  
-🔎 **Claves**  
-• Forma: Virginia Tech Hokies ✅❌❌✅✅ | Army Black Knights ❌✅✅✅❌  
-• H2H: sin precedentes  
-• Bajas: Virginia Tech Hokies: sin bajas; Army Black Knights: sin bajas  
-• Favorito de las casas: Virginia Tech Hokies @ 1.65  
+Actualizado 28/12/2026 20:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Arizona Wildcats vs Duke Blue Devils — 28/12 · 23:00
 

@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 28/12/2026 19:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 28/12/2026 20:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Porto vs Nacional — 28/12 · 21:45
 
