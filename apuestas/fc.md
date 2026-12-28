@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 28/12/2026 09:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 28/12/2026 09:47 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## dirowe vs Smetana — 28/12 · 09:24
+## kamito vs dirowe — 28/12 · 09:48
 
-👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **6.50** (Unibet) · prob 18% vs casas 13% · ventaja +16%
+👀 candidata · 🎮⚽ FC 27 · MLS · **Gana dirowe** @ **2.00** (Unibet) · prob 56% vs casas 44% · ventaja +11%
 
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 119.914 partidos)  
-Goles esperados: dirowe 2.68 · Smetana 3.49  
-Ganador: dirowe 32% · empate 18% · Smetana 50%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap Smetana: −1.5 38% · −2.5 24%  
+📊 **Escenarios** (Poisson por jugador, 119.941 partidos)  
+Goles esperados: kamito 3.19 · dirowe 3.90  
+Ganador: kamito 28% · empate 16% · dirowe 56%  
+Total: más de 7.5 goles 41% · menos 59%  
+Hándicap dirowe: −1.5 38% · −2.5 25%  
 🔎 **Claves**  
-• Forma: dirowe ➖➖➖➖❌ | Smetana ❌➖✅✅❌  
-• Partidos: dirowe 1704 | Smetana 2212  
+• Forma: kamito ❌❌➖❌✅ | dirowe ➖➖❌✅✅  
+• Partidos: kamito 1290 | dirowe 1706  
 • Liga: MLS  
-• Unibet: 1 2.90 · X 6.50 · 2 1.53 (sin margen 30%/13%/57%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.50 (+16%) · Paf España 6.50 (+16%)  
+• Unibet: 1 2.40 · X 4.35 · 2 2.00 (sin margen 36%/20%/44%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.00 (+11%) · Paf España 2.00 (+11%)  
 
-## Loka vs crinner — 28/12 · 09:36
+## SPACE vs cl1vlind — 28/12 · 09:58
 
-👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **6.50** (Unibet) · prob 18% vs casas 14% · ventaja +16%
+👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana cl1vlind** @ **2.17** (Unibet) · prob 53% vs casas 40% · ventaja +15%
 
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 119.914 partidos)  
-Goles esperados: Loka 3.26 · crinner 2.78  
-Ganador: Loka 53% · empate 18% · crinner 29%  
-Total: más de 6.5 goles 40% · menos 60%  
-Hándicap Loka: −1.5 33% · −2.5 20%  
+📊 **Escenarios** (Poisson por jugador, 119.941 partidos)  
+Goles esperados: SPACE 2.52 · cl1vlind 3.18  
+Ganador: SPACE 29% · empate 18% · cl1vlind 53%  
+Total: más de 5.5 goles 50% · menos 50%  
+Hándicap cl1vlind: −1.5 36% · −2.5 21%  
 🔎 **Claves**  
-• Forma: Loka ✅➖✅✅✅ | crinner ➖❌❌❌✅  
-• Partidos: Loka 2285 | crinner 1734  
-• Liga: MLS  
-• Unibet: 1 1.65 · X 6.50 · 2 2.65 (sin margen 53%/14%/33%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.50 (+16%) · Paf España 6.50 (+16%)  
+• Forma: SPACE ❌❌❌➖❌ | cl1vlind ✅✅✅❌✅  
+• Partidos: SPACE 778 | cl1vlind 1579  
+• Liga: Champions League AFC  
+• Unibet: 1 2.75 · X 3.00 · 2 2.17 (sin margen 31%/29%/40%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.17 (+15%) · Paf España 2.17 (+15%)  
 
-## believer vs Grellz — 28/12 · 09:38
+## Bomb1to vs Wboy — 28/12 · 10:07
 
-👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana Grellz** @ **2.40** (Unibet) · prob 48% vs casas 36% · ventaja +16%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Wboy** @ **3.40** (Unibet) · prob 34% vs casas 26% · ventaja +16%
 
 - ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 119.914 partidos)  
-Goles esperados: believer 4.04 · Grellz 4.34  
-Ganador: believer 36% · empate 15% · Grellz 48%  
-Total: más de 8.5 goles 46% · menos 54%  
-Hándicap Grellz: −1.5 33% · −2.5 22%  
+📊 **Escenarios** (Poisson por jugador, 119.941 partidos)  
+Goles esperados: Bomb1to 3.99 · Wboy 3.76  
+Ganador: Bomb1to 50% · empate 16% · Wboy 34%  
+Total: más de 7.5 goles 51% · menos 49%  
+Hándicap Bomb1to: −1.5 32% · −2.5 20%  
 🔎 **Claves**  
-• Forma: believer ❌❌✅❌❌ | Grellz ❌❌❌❌❌  
-• Partidos: believer 1723 | Grellz 1617  
-• Liga: Champions League A 2x6  
-• Unibet: 1 1.84 · X 5.50 · 2 2.40 (sin margen 48%/16%/36%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.40 (+16%) · Paf España 2.40 (+16%)  
+• Forma: Bomb1to ✅➖❌✅✅ | Wboy ❌➖❌✅✅  
+• Partidos: Bomb1to 2129 | Wboy 1811  
+• Liga: Serie A  
+• Unibet: 1 1.71 · X 3.80 · 2 3.40 (sin margen 51%/23%/26%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.40 (+16%) · Paf España 3.40 (+16%)  
 
