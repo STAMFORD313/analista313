@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 28/12/2026 22:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Arizona Wildcats vs Duke Blue Devils — 28/12 · 23:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 51.5 puntos** @ **1.93** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **51.6** puntos · línea 51.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Arizona Wildcats ✅✅✅✅❌ | Duke Blue Devils ✅❌❌✅✅  
-• H2H: sin precedentes  
-• Bajas: Arizona Wildcats: sin bajas; Duke Blue Devils: sin bajas  
-
-## Arizona Wildcats vs Duke Blue Devils — 28/12 · 23:00
-
-👀 candidata · 🏈 NCAA Football · **Arizona Wildcats -4.5** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Arizona Wildcats cubre -4.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Arizona Wildcats ✅✅✅✅❌ | Duke Blue Devils ✅❌❌✅✅  
-• H2H: sin precedentes  
-• Bajas: Arizona Wildcats: sin bajas; Duke Blue Devils: sin bajas  
-
-## Arizona Wildcats vs Duke Blue Devils — 28/12 · 23:00
-
-👀 candidata · 🏈 NCAA Football · **Gana Arizona Wildcats** @ **1.49** (DraftKings) · prob 64% vs casas 64% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Arizona Wildcats 64% · Gana Duke Blue Devils 36%  
-Casas: Arizona Wildcats 64% · Duke Blue Devils 36%  
-Hándicap ARIZ -4.5 · Total puntos 51.5  
-🔎 **Claves**  
-• Forma: Arizona Wildcats ✅✅✅✅❌ | Duke Blue Devils ✅❌❌✅✅  
-• H2H: sin precedentes  
-• Bajas: Arizona Wildcats: sin bajas; Duke Blue Devils: sin bajas  
-• Favorito de las casas: Arizona Wildcats @ 1.49  
+Actualizado 28/12/2026 23:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Detroit Lions vs New York Giants — 29/12 · 02:15
 
