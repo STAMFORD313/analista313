@@ -1,56 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 28/12/2026 02:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Dallas Cowboys vs Jacksonville Jaguars — 28/12 · 02:20
-
-👀 candidata · 🏈 NFL · **Más de 54.5 puntos** @ **1.86** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **54.0** puntos · línea 54.5  
-Más 51% · Menos 49%  
-🔎 **Claves**  
-• Forma: Dallas Cowboys ❌✅❌❌❌ | Jacksonville Jaguars ❌✅❌✅✅  
-• H2H: 4 desde 2018: 1-3  
-• Bajas: Dallas Cowboys: 4 fuera, 21 duda (Tyler Goodson, DaRon Bland, Jake Ferguson); Jacksonville Jaguars: 2 fuera, 23 duda (Zach Durfee, Cole Van Lanen)  
-🧩 Combinada: Gana Dallas Cowboys + Más de 54.5 puntos → prob. 19%, cuota justa 5.34  
-🎯 No simulada (NFL): cuota DraftKings aprox. 5.05 (producto de piernas) · prob. 19% · ventaja -6%  
-
-## Dallas Cowboys vs Jacksonville Jaguars — 28/12 · 02:20
-
-👀 candidata · 🏈 NFL · **Dallas Cowboys +3.5** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Dallas Cowboys cubre +3.5 con prob. 49% (casas 49%)  
-🔎 **Claves**  
-• Forma: Dallas Cowboys ❌✅❌❌❌ | Jacksonville Jaguars ❌✅❌✅✅  
-• H2H: 4 desde 2018: 1-3  
-• Bajas: Dallas Cowboys: 4 fuera, 21 duda (Tyler Goodson, DaRon Bland, Jake Ferguson); Jacksonville Jaguars: 2 fuera, 23 duda (Zach Durfee, Cole Van Lanen)  
-🧩 Combinada: Gana Dallas Cowboys + Más de 54.5 puntos → prob. 19%, cuota justa 5.34  
-🎯 No simulada (NFL): cuota DraftKings aprox. 5.05 (producto de piernas) · prob. 19% · ventaja -6%  
-
-## Dallas Cowboys vs Jacksonville Jaguars — 28/12 · 02:20
-
-👀 candidata · 🏈 NFL · **Gana Dallas Cowboys** @ **2.71** (DraftKings) · prob 36% vs casas 36% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 3.362 partidos y bajas)  
-Gana Dallas Cowboys 28% · Gana Jacksonville Jaguars 72%  
-Casas: Dallas Cowboys 35% · Jacksonville Jaguars 65%  
-Hándicap JAX -3.5 · Total puntos 54.5  
-🔎 **Claves**  
-• Forma: Dallas Cowboys ❌✅❌❌❌ | Jacksonville Jaguars ❌✅❌✅✅  
-• H2H: 4 desde 2018: 1-3  
-• Bajas: Dallas Cowboys: 4 fuera, 21 duda (Tyler Goodson, DaRon Bland, Jake Ferguson); Jacksonville Jaguars: 2 fuera, 23 duda (Zach Durfee, Cole Van Lanen)  
-• Favorito de las casas: Jacksonville Jaguars @ 1.49  
-🧩 Combinada: Gana Dallas Cowboys + Más de 54.5 puntos → prob. 19%, cuota justa 5.34  
-🎯 No simulada (NFL): cuota DraftKings aprox. 5.05 (producto de piernas) · prob. 19% · ventaja -6%  
+Actualizado 28/12/2026 02:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Virginia Tech Hokies vs Army Black Knights — 28/12 · 20:00
 
