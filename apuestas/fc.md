@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 28/12/2026 07:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 28/12/2026 08:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## mko1919 vs KraftVK — 28/12 · 07:57
+## Jokadinho vs malverz — 28/12 · 08:18
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana KraftVK** @ **1.68** (Unibet) · prob 66% vs casas 52% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana malverz** @ **2.55** (Unibet) · prob 46% vs casas 34% · ventaja +17%
 
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 119.831 partidos)  
-Goles esperados: mko1919 2.36 · KraftVK 3.73  
-Ganador: mko1919 19% · empate 15% · KraftVK 66%  
-Total: más de 6.5 goles 41% · menos 59%  
-Hándicap KraftVK: −1.5 47% · −2.5 31%  
+📊 **Escenarios** (Poisson por jugador, 119.860 partidos)  
+Goles esperados: Jokadinho 2.96 · malverz 3.38  
+Ganador: Jokadinho 36% · empate 18% · malverz 46%  
+Total: más de 6.5 goles 45% · menos 55%  
+Hándicap malverz: −1.5 33% · −2.5 20%  
 🔎 **Claves**  
-• Forma: mko1919 ❌❌❌➖❌ | KraftVK ✅❌✅✅✅  
-• Partidos: mko1919 1924 | KraftVK 1550  
-• Liga: World Cup A  
-• Unibet: 1 3.15 · X 4.35 · 2 1.68 (sin margen 28%/20%/52%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.68 (+10%) · Paf España 1.68 (+10%)  
+• Forma: Jokadinho ➖❌✅❌✅ | malverz ➖✅❌✅✅  
+• Partidos: Jokadinho 1676 | malverz 605  
+• Liga: Bundesliga  
+• Unibet: 1 1.86 · X 4.60 · 2 2.55 (sin margen 47%/19%/34%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.55 (+17%) · Paf España 2.55 (+17%)  
 
-## Smetana vs dirowe — 28/12 · 08:14
+## crinner vs Loka — 28/12 · 08:26
 
-👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **7.00** (Unibet) · prob 17% vs casas 12% · ventaja +21%
+👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **6.75** (Unibet) · prob 18% vs casas 13% · ventaja +23%
 
-- ✅ Valor: ventaja +21% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 119.838 partidos)  
-Goles esperados: Smetana 3.51 · dirowe 2.68  
-Ganador: Smetana 55% · empate 17% · dirowe 27%  
-Total: más de 6.5 goles 42% · menos 58%  
-Hándicap Smetana: −1.5 39% · −2.5 24%  
+📊 **Escenarios** (Poisson por jugador, 119.860 partidos)  
+Goles esperados: crinner 2.81 · Loka 3.21  
+Ganador: crinner 33% · empate 18% · Loka 48%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap Loka: −1.5 32% · −2.5 19%  
 🔎 **Claves**  
-• Forma: Smetana ❌❌✅✅➖ | dirowe ❌❌❌❌❌  
-• Partidos: Smetana 2207 | dirowe 1699  
+• Forma: crinner ✅✅➖➖❌ | Loka ✅✅❌✅➖  
+• Partidos: crinner 1731 | Loka 2282  
 • Liga: MLS  
-• Unibet: 1 1.52 · X 7.00 · 2 2.90 (sin margen 57%/12%/30%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.00 (+21%) · Paf España 7.00 (+21%)  
+• Unibet: 1 2.45 · X 6.75 · 2 1.70 (sin margen 36%/13%/51%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.75 (+23%) · Paf España 6.75 (+23%)  
+
+## Bomb1to vs mko1919 — 28/12 · 08:33
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Bomb1to** @ **1.62** (Unibet) · prob 69% vs casas 54% · ventaja +11%
+
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 119.860 partidos)  
+Goles esperados: Bomb1to 4.03 · mko1919 2.54  
+Ganador: Bomb1to 69% · empate 14% · mko1919 17%  
+Total: más de 6.5 goles 48% · menos 52%  
+Hándicap Bomb1to: −1.5 49% · −2.5 34%  
+🔎 **Claves**  
+• Forma: Bomb1to ❌❌✅❌✅ | mko1919 ❌❌➖❌❌  
+• Partidos: Bomb1to 2124 | mko1919 1925  
+• Liga: World Cup A  
+• Unibet: 1 1.62 · X 3.45 · 2 4.35 (sin margen 54%/25%/20%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.62 (+11%) · Paf España 1.62 (+11%)  
 
