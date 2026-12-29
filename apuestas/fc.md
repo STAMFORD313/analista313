@@ -1,6 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/12/2026 01:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/12/2026 01:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+
+## borees vs Taz — 29/12 · 02:24
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana borees** @ **3.15** (Unibet) · prob 35% vs casas 28% · ventaja +11%
+
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 120.771 partidos)  
+Goles esperados: borees 3.20 · Taz 3.56  
+Ganador: borees 35% · empate 17% · Taz 47%  
+Total: más de 6.5 goles 51% · menos 49%  
+Hándicap Taz: −1.5 33% · −2.5 20%  
+🔎 **Claves**  
+• Forma: borees ❌❌✅❌➖ | Taz ❌❌✅✅➖  
+• Partidos: borees 1617 | Taz 1794  
+• Liga: World Cup B  
+• Unibet: 1 3.15 · X 4.60 · 2 1.66 (sin margen 28%/19%/53%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.15 (+11%) · Paf España 3.15 (+11%)  
 
 ## kkikus vs goldfer — 29/12 · 02:27
 
