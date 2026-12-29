@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/12/2026 20:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/12/2026 21:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Animal vs hit — 29/12 · 20:34
+## llulle vs hit — 29/12 · 21:22
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Animal** @ **3.35** (Unibet) · prob 40% vs casas 26% · ventaja +35%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana hit** @ **2.23** (Unibet) · prob 48% vs casas 39% · ventaja +8%
 
-- ❌ Valor: ventaja +35% (mín. 17% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 121.681 partidos)  
-Goles esperados: Animal 3.00 · hit 3.00  
-Ganador: Animal 40% · empate 19% · hit 41%  
-Total: más de 6.5 goles 39% · menos 61%  
-Hándicap Animal: −1.5 26% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 121.738 partidos)  
+Goles esperados: llulle 2.00 · hit 2.45  
+Ganador: llulle 30% · empate 22% · hit 48%  
+Total: más de 4.5 goles 46% · menos 54%  
+Hándicap hit: −1.5 30% · −2.5 16%  
 🔎 **Claves**  
-• Forma: Animal ❌➖➖➖➖ | hit ❌✅❌➖➖  
-• Partidos: Animal 1381 | hit 1211  
+• Forma: llulle ✅➖❌➖❌ | hit ➖❌➖➖✅  
+• Partidos: llulle 1482 | hit 1215  
 • Liga: Premier League  
-• Unibet: 1 3.35 · X 3.00 · 2 1.92 (sin margen 26%/29%/45%) · ventaja +35%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.35 (+35%) · Paf España 3.35 (+35%)  
+• Unibet: 1 2.30 · X 3.75 · 2 2.23 (sin margen 38%/23%/39%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.23 (+8%) · Paf España 2.23 (+8%)  
 
-## ramzes vs kanufriev — 29/12 · 20:44
+## Bjela vs SpeciAL — 29/12 · 21:28
 
-👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana kanufriev** @ **2.95** (Unibet) · prob 41% vs casas 30% · ventaja +20%
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Bjela** @ **2.43** (Unibet) · prob 45% vs casas 36% · ventaja +10%
 
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 121.708 partidos)  
-Goles esperados: ramzes 3.15 · kanufriev 3.08  
-Ganador: ramzes 41% · empate 18% · kanufriev 41%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap ramzes: −1.5 28% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 121.738 partidos)  
+Goles esperados: Bjela 2.93 · SpeciAL 2.64  
+Ganador: Bjela 45% · empate 20% · SpeciAL 35%  
+Total: más de 5.5 goles 48% · menos 52%  
+Hándicap Bjela: −1.5 30% · −2.5 17%  
 🔎 **Claves**  
-• Forma: ramzes ✅➖❌✅✅ | kanufriev ✅➖✅✅✅  
-• Partidos: ramzes 1749 | kanufriev 971  
-• Liga: Copa America  
-• Unibet: 1 1.70 · X 4.80 · 2 2.95 (sin margen 52%/18%/30%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.95 (+20%) · Paf España 2.95 (+20%)  
+• Forma: Bjela ❌➖✅✅✅ | SpeciAL ❌✅➖➖❌  
+• Partidos: Bjela 1433 | SpeciAL 1551  
+• Liga: Europa League  
+• Unibet: 1 2.43 · X 4.25 · 2 2.00 (sin margen 36%/21%/44%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.43 (+10%) · Paf España 2.43 (+10%)  
 
-## Maki vs Animal — 29/12 · 20:46
+## hit vs Animal — 29/12 · 21:34
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Animal** @ **2.25** (Unibet) · prob 51% vs casas 39% · ventaja +14%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Animal** @ **3.30** (Unibet) · prob 40% vs casas 26% · ventaja +32%
 
-- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +32% (mín. 16% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 121.708 partidos)  
-Goles esperados: Maki 4.12 · Animal 4.56  
-Ganador: Maki 34% · empate 15% · Animal 51%  
-Total: más de 8.5 goles 50% · menos 50%  
-Hándicap Animal: −1.5 36% · −2.5 24%  
+📊 **Escenarios** (Poisson por jugador, 121.738 partidos)  
+Goles esperados: hit 2.94 · Animal 2.92  
+Ganador: hit 41% · empate 19% · Animal 40%  
+Total: más de 5.5 goles 53% · menos 47%  
+Hándicap hit: −1.5 26% · −2.5 15%  
 🔎 **Claves**  
-• Forma: Maki ❌❌➖❌✅ | Animal ❌➖➖➖➖  
-• Partidos: Maki 1406 | Animal 1381  
+• Forma: hit ➖❌➖➖✅ | Animal ➖➖✅➖❌  
+• Partidos: hit 1215 | Animal 1384  
 • Liga: Premier League  
-• Unibet: 1 2.14 · X 4.25 · 2 2.25 (sin margen 41%/21%/39%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.25 (+14%) · Paf España 2.25 (+14%)  
+• Unibet: 1 1.98 · X 2.95 · 2 3.30 (sin margen 44%/30%/26%) · ventaja +32%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.30 (+32%) · Paf España 3.30 (+32%)  
 

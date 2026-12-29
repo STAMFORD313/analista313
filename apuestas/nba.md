@@ -1,6 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 29/12/2026 20:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/12/2026 21:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Florida State Seminoles vs Syracuse Orange — 30/12 · 00:00
 
