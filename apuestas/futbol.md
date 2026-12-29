@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/12/2026 19:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/12/2026 19:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Casa Pia vs Famalicao — 29/12 · 19:45
 
