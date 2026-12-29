@@ -6943,7 +6943,10 @@
     "away": "Wellington Phoenix",
     "txt": "Gana Melbourne Victory",
     "odds": 2.55,
-    "p": 0.4042
+    "p": 0.4042,
+    "ok": false,
+    "por": "ganó Wellington Phoenix, acabó 1-2",
+    "clv": 0.061
    },
    {
     "src": "espn:nhl",
@@ -6960,8 +6963,8 @@
   "odds": 6.02,
   "p": 0.18140496,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  }
 ]
