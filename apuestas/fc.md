@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/12/2026 20:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Maki vs hit — 29/12 · 20:10
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana hit** @ **2.20** (Unibet) · prob 48% vs casas 40% · ventaja +5%
-
-- ❌ Valor: ventaja +5% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 121.660 partidos)  
-Goles esperados: Maki 3.09 · hit 3.44  
-Ganador: Maki 34% · empate 18% · hit 48%  
-Total: más de 6.5 goles 48% · menos 52%  
-Hándicap hit: −1.5 32% · −2.5 19%  
-🔎 **Claves**  
-• Forma: Maki ✅➖✅❌❌ | hit ❌❌✅❌➖  
-• Partidos: Maki 1403 | hit 1210  
-• Liga: Premier League  
-• Unibet: 1 2.35 · X 3.70 · 2 2.20 (sin margen 37%/23%/40%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.20 (+5%) · Paf España 2.20 (+5%)  
-
-## kanufriev vs berg — 29/12 · 20:20
-
-👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana berg** @ **2.18** (Unibet) · prob 50% vs casas 40% · ventaja +9%
-
-- ❌ Valor: ventaja +9% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 121.681 partidos)  
-Goles esperados: kanufriev 3.03 · berg 3.61  
-Ganador: kanufriev 33% · empate 17% · berg 50%  
-Total: más de 6.5 goles 50% · menos 50%  
-Hándicap berg: −1.5 35% · −2.5 22%  
-🔎 **Claves**  
-• Forma: kanufriev ✅✅➖✅✅ | berg ✅➖➖✅✅  
-• Partidos: kanufriev 970 | berg 1839  
-• Liga: Copa America  
-• Unibet: 1 2.15 · X 4.50 · 2 2.18 (sin margen 41%/19%/40%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.18 (+9%) · Paf España 2.18 (+9%)  
+Actualizado 29/12/2026 20:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Animal vs hit — 29/12 · 20:34
 
@@ -58,4 +20,42 @@ Hándicap Animal: −1.5 26% · −2.5 15%
 • Liga: Premier League  
 • Unibet: 1 3.35 · X 3.00 · 2 1.92 (sin margen 26%/29%/45%) · ventaja +35%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 3.35 (+35%) · Paf España 3.35 (+35%)  
+
+## ramzes vs kanufriev — 29/12 · 20:44
+
+👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana kanufriev** @ **2.95** (Unibet) · prob 41% vs casas 30% · ventaja +20%
+
+- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 121.708 partidos)  
+Goles esperados: ramzes 3.15 · kanufriev 3.08  
+Ganador: ramzes 41% · empate 18% · kanufriev 41%  
+Total: más de 6.5 goles 43% · menos 57%  
+Hándicap ramzes: −1.5 28% · −2.5 16%  
+🔎 **Claves**  
+• Forma: ramzes ✅➖❌✅✅ | kanufriev ✅➖✅✅✅  
+• Partidos: ramzes 1749 | kanufriev 971  
+• Liga: Copa America  
+• Unibet: 1 1.70 · X 4.80 · 2 2.95 (sin margen 52%/18%/30%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.95 (+20%) · Paf España 2.95 (+20%)  
+
+## Maki vs Animal — 29/12 · 20:46
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Animal** @ **2.25** (Unibet) · prob 51% vs casas 39% · ventaja +14%
+
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 121.708 partidos)  
+Goles esperados: Maki 4.12 · Animal 4.56  
+Ganador: Maki 34% · empate 15% · Animal 51%  
+Total: más de 8.5 goles 50% · menos 50%  
+Hándicap Animal: −1.5 36% · −2.5 24%  
+🔎 **Claves**  
+• Forma: Maki ❌❌➖❌✅ | Animal ❌➖➖➖➖  
+• Partidos: Maki 1406 | Animal 1381  
+• Liga: Premier League  
+• Unibet: 1 2.14 · X 4.25 · 2 2.25 (sin margen 41%/21%/39%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.25 (+14%) · Paf España 2.25 (+14%)  
 
