@@ -1752,3 +1752,8 @@ assert _CR.sweep_reject({"odds": 6.0, "p": 0.2, "legs": [{"p": 0.5, "odds": 2.0}
 assert _CR.sweep_reject({"odds": 6.0, "p": 0.17, "legs": [{"p": 0.55, "odds": 2.0}]}).startswith("ventaja de la combinada")
 assert _CR.sweep_reject({"odds": 6.0, "p": 0.2, "legs": [{"p": 0.55, "odds": 2.0}]}) is None
 print("ok motivo del Barrido")
+import chat as _chs
+_su = {"odds": 6.02, "p": 0.2, "legs": [{}, {}]}
+assert _chs.sweep_sale(_su) == "Barrido: sale — cuota 6.02, 2 piernas, ventaja +20.4%"
+assert _chs.sweep_sale(_su, True).startswith("Barrido: ya enviado antes")
+print("ok Barrido que sale queda en el log")

@@ -1062,6 +1062,12 @@ def fc_table(days=None):
     return "\n".join(out)
 
 
+def sweep_sale(u, dup=False):
+    """Línea de log cuando el Barrido sí sale (antes solo se veía el motivo de los que no salían)."""
+    ev = (u.get("p") or 0) * (u.get("odds") or 0) - 1
+    return (f"Barrido: {'ya enviado antes' if dup else 'sale'} — cuota {u['odds']:.2f}, "
+            f"{len(u.get('legs', []))} piernas, ventaja {ev:+.1%}")
+
 def sweep_reject(u):
     """Por qué no sale el Barrido (None si sale): para ver en el log qué condición lo frena."""
     if not u or not u.get("odds"): return "menos de 2 piernas con ventaja"
@@ -1088,6 +1094,7 @@ def sweep():
         if why: print("Barrido: no sale —", why); return None
         import simulaciones
         b = simulaciones.record({**u, "titulo": f"Barrido · {u['titulo']}"})
+        print(sweep_sale(u, b.get("duplicada")))
         if b.get("duplicada"): return None
         return "🔎 <b>Barrido del bot</b>: he encontrado una combinada buena\n" + text + "\n🧾 La simulo con 1 € y te digo cómo acaba."
     finally:
