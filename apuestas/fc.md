@@ -1,44 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/12/2026 08:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/12/2026 08:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## crinner vs Loka — 29/12 · 08:26
+## Loka vs Smetana — 29/12 · 09:00
 
-👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **6.00** (Unibet) · prob 19% vs casas 15% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **6.75** (Unibet) · prob 17% vs casas 13% · ventaja +17%
 
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 121.063 partidos)  
-Goles esperados: crinner 2.71 · Loka 3.10  
-Ganador: crinner 33% · empate 19% · Loka 48%  
-Total: más de 5.5 goles 52% · menos 48%  
-Hándicap Loka: −1.5 32% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 121.090 partidos)  
+Goles esperados: Loka 3.64 · Smetana 2.91  
+Ganador: Loka 50% · empate 17% · Smetana 32%  
+Total: más de 6.5 goles 48% · menos 52%  
+Hándicap Loka: −1.5 38% · −2.5 24%  
 🔎 **Claves**  
-• Forma: crinner ✅❌➖❌❌ | Loka ❌✅➖✅❌  
-• Partidos: crinner 1758 | Loka 2309  
+• Forma: Loka ✅❌❌✅✅ | Smetana ❌✅❌❌✅  
+• Partidos: Loka 2312 | Smetana 2239  
 • Liga: MLS  
-• Unibet: 1 2.50 · X 6.00 · 2 1.75 (sin margen 35%/15%/50%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.00 (+12%) · Paf España 6.00 (+12%)  
-
-## cl1vlind vs RuBIX — 29/12 · 08:33
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana RuBIX** @ **2.08** (Unibet) · prob 51% vs casas 42% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 121.063 partidos)  
-Goles esperados: cl1vlind 3.03 · RuBIX 3.61  
-Ganador: cl1vlind 32% · empate 17% · RuBIX 51%  
-Total: más de 6.5 goles 50% · menos 50%  
-Hándicap RuBIX: −1.5 36% · −2.5 22%  
-🔎 **Claves**  
-• Forma: cl1vlind ➖❌➖✅➖ | RuBIX ❌❌✅✅✅  
-• Partidos: cl1vlind 1607 | RuBIX 1126  
-• Liga: World Cup A  
-• Unibet: 1 2.35 · X 4.10 · 2 2.08 (sin margen 37%/21%/42%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.08 (+7%) · Paf España 2.08 (+7%)  
+• Unibet: 1 1.60 · X 6.75 · 2 2.65 (sin margen 54%/13%/33%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.75 (+17%) · Paf España 6.75 (+17%)  
 
 ## Dov1n vs Lx7ss — 29/12 · 09:04
 
@@ -58,4 +39,42 @@ Hándicap Dov1n: −1.5 40% · −2.5 26%
 • Liga: Ligue 1  
 • Unibet: 1 1.96 · X 4.90 · 2 2.33 (sin margen 45%/18%/38%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 1.96 (+8%) · Paf España 1.96 (+8%)  
+
+## SPACE vs cl1vlind — 29/12 · 09:07
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana cl1vlind** @ **2.20** (Unibet) · prob 49% vs casas 40% · ventaja +8%
+
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 121.090 partidos)  
+Goles esperados: SPACE 2.80 · cl1vlind 3.19  
+Ganador: SPACE 33% · empate 18% · cl1vlind 49%  
+Total: más de 5.5 goles 55% · menos 45%  
+Hándicap cl1vlind: −1.5 32% · −2.5 19%  
+🔎 **Claves**  
+• Forma: SPACE ✅✅❌❌➖ | cl1vlind ❌➖✅➖✅  
+• Partidos: SPACE 808 | cl1vlind 1608  
+• Liga: Serie A  
+• Unibet: 1 2.55 · X 3.30 · 2 2.20 (sin margen 34%/26%/40%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.20 (+8%) · Paf España 2.20 (+8%)  
+
+## A1ose vs RuBIX — 29/12 · 09:31
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana RuBIX** @ **2.38** (Unibet) · prob 48% vs casas 37% · ventaja +13%
+
+- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 121.090 partidos)  
+Goles esperados: A1ose 3.15 · RuBIX 3.56  
+Ganador: A1ose 35% · empate 17% · RuBIX 47%  
+Total: más de 6.5 goles 51% · menos 49%  
+Hándicap RuBIX: −1.5 33% · −2.5 20%  
+🔎 **Claves**  
+• Forma: A1ose ✅❌➖✅✅ | RuBIX ✅✅✅❌❌  
+• Partidos: A1ose 1949 | RuBIX 1128  
+• Liga: Serie A  
+• Unibet: 1 2.12 · X 3.90 · 2 2.38 (sin margen 41%/22%/37%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.38 (+13%) · Paf España 2.38 (+13%)  
 
