@@ -1,33 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 29/12/2026 17:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Clemson Tigers vs Virginia Cavaliers — 29/12 · 18:00
-
-👀 candidata · 🏀 NCAA Basketball · **Más de 140.5 puntos** @ **1.94** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏀 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **142.4** puntos · línea 140.5  
-Más 49% · Menos 51%  
-🔎 **Claves**  
-• Forma: Clemson Tigers ✅❌✅❌✅ | Virginia Cavaliers ✅❌✅✅✅  
-• H2H: 12 desde 2017: 2-10  
-• Bajas: Clemson Tigers: sin bajas; Virginia Cavaliers: sin bajas  
-
-## Clemson Tigers vs Virginia Cavaliers — 29/12 · 18:00
-
-👀 candidata · 🏀 NCAA Basketball · **Clemson Tigers +10.5** @ **1.92** (DraftKings) · prob 50% vs casas 50% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏀 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Clemson Tigers cubre +10.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Clemson Tigers ✅❌✅❌✅ | Virginia Cavaliers ✅❌✅✅✅  
-• H2H: 12 desde 2017: 2-10  
-• Bajas: Clemson Tigers: sin bajas; Virginia Cavaliers: sin bajas  
+Actualizado 29/12/2026 18:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Florida State Seminoles vs Syracuse Orange — 30/12 · 00:00
 

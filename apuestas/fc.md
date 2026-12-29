@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/12/2026 17:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/12/2026 18:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## hit vs llulle — 29/12 · 18:02
 
@@ -58,4 +58,23 @@ Hándicap Animal: −1.5 27% · −2.5 15%
 • Liga: Super Lig  
 • Unibet: 1 2.75 · X 2.90 · 2 2.25 (sin margen 32%/30%/39%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.75 (+12%) · Paf España 2.75 (+12%)  
+
+## Maki vs Animal — 29/12 · 18:26
+
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Animal** @ **2.10** (Unibet) · prob 51% vs casas 42% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 121.577 partidos)  
+Goles esperados: Maki 4.11 · Animal 4.55  
+Ganador: Maki 34% · empate 15% · Animal 51%  
+Total: más de 8.5 goles 50% · menos 50%  
+Hándicap Animal: −1.5 36% · −2.5 24%  
+🔎 **Claves**  
+• Forma: Maki ✅➖❌❌✅ | Animal ✅❌✅✅✅  
+• Partidos: Maki 1397 | Animal 1373  
+• Liga: Super Lig  
+• Unibet: 1 2.28 · X 4.30 · 2 2.10 (sin margen 38%/20%/42%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.10 (+6%) · Paf España 2.10 (+6%)  
 
