@@ -1,23 +1,23 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/12/2026 05:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/12/2026 05:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## URIST vs Stenido — 29/12 · 05:32
+## TikitakaMaster vs flamez — 29/12 · 06:00
 
-👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana URIST** @ **2.60** (Unibet) · prob 47% vs casas 34% · ventaja +22%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana TikitakaMaster** @ **1.88** (Unibet) · prob 59% vs casas 47% · ventaja +11%
 
-- ✅ Valor: ventaja +22% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 120.914 partidos)  
-Goles esperados: URIST 5.21 · Stenido 4.79  
-Ganador: URIST 47% · empate 14% · Stenido 39%  
-Total: más de 10.5 goles 42% · menos 58%  
-Hándicap URIST: −1.5 36% · −2.5 25%  
+📊 **Escenarios** (Poisson por jugador, 120.934 partidos)  
+Goles esperados: TikitakaMaster 4.28 · flamez 3.18  
+Ganador: TikitakaMaster 59% · empate 15% · flamez 26%  
+Total: más de 7.5 goles 47% · menos 53%  
+Hándicap TikitakaMaster: −1.5 44% · −2.5 30%  
 🔎 **Claves**  
-• Forma: URIST ✅❌❌✅✅ | Stenido ❌✅❌❌❌  
-• Partidos: URIST 287 | Stenido 381  
-• Liga: LaLiga 2x6  
-• Unibet: 1 2.60 · X 6.00 · 2 1.71 (sin margen 34%/15%/51%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.60 (+22%) · Paf España 2.60 (+22%)  
+• Forma: TikitakaMaster ✅❌❌✅✅ | flamez ✅❌❌✅✅  
+• Partidos: TikitakaMaster 1278 | flamez 1355  
+• Liga: Premier League  
+• Unibet: 1 1.88 · X 5.10 · 2 2.43 (sin margen 47%/17%/36%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.88 (+11%) · Paf España 1.88 (+11%)  
 

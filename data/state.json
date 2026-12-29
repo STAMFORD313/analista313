@@ -596,9 +596,6 @@
   "cbb|2027-01-01|California Baptist Lancers|UC Santa Barbara Gauchos",
   "cbb|2027-01-01|Idaho Vandals|Utah Tech Trailblazers",
   "cbb|2026-12-31|Alabama State Hornets|Talladega Tornadoes",
-  "fc|2442371",
-  "fc|2442559",
-  "fc|2442377",
   "fc|2443103",
   "fc|2443106",
   "fc|2443108",
@@ -1598,7 +1595,10 @@
   "fc|2455089",
   "fc|2454341",
   "fc|2454713",
-  "fc|2454126"
+  "fc|2454126",
+  "fc|2456797",
+  "fc|2454133",
+  "fc|2456796"
  ],
  "signals": [
   {
@@ -13441,7 +13441,11 @@
    "version": "50fe86d",
    "bajas": "Detroit Lions: 6 fuera, 19 duda (Cade Mays, Blake Miller, Giovanni Manu); New York Giants: 1 fuera, 24 duda (Jaxson Dart)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "17-10",
+   "close_p": 0.5069,
+   "logged": true
   },
   {
    "market": "sph",
@@ -13462,7 +13466,11 @@
    "version": "50fe86d",
    "bajas": "Detroit Lions: 6 fuera, 19 duda (Cade Mays, Blake Miller, Giovanni Manu); New York Giants: 1 fuera, 24 duda (Jaxson Dart)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "17-10",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -13482,32 +13490,10 @@
    "version": "50fe86d",
    "bajas": "Detroit Lions: 6 fuera, 19 duda (Cade Mays, Blake Miller, Giovanni Manu); New York Giants: 1 fuera, 24 duda (Jaxson Dart)",
    "considered": true,
-   "placed": false
-  },
-  {
-   "market": "H",
-   "pick": "Maxa",
-   "odds": 2.04,
-   "book": "Unibet",
-   "implied": 0.426,
-   "edge": 0.096,
-   "sin_stake": true,
-   "p": 0.537,
-   "key": "fc|2450128",
-   "match": "Maxa vs Totti",
-   "start": "2026-12-26T04:32:00+00:00",
-   "league": "🎮⚽ FC 27 · Champions League B",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Maxa vs Totti (Champions League B): goles esperados 3.22-2.50, 1X2 54%/18%/28%. Sin cuotas de casa.",
-   "captured": "2026-12-26T04:20",
-   "version": "7394395",
-   "bajas": "",
-   "considered": true,
    "placed": false,
-   "anunciada": true,
-   "score": "4-1",
    "result": true,
-   "close_p": null,
+   "score": "17-10",
+   "close_p": 0.7361,
    "logged": true
   },
   {
@@ -23606,26 +23592,52 @@
    "start": "2026-12-29T04:32:00+00:00",
    "league": "🎮⚽ FC 27 · LaLiga 2x6",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 120.914 partidos)",
-    "Goles esperados: URIST 5.21 · Stenido 4.79",
-    "Ganador: URIST 47% · empate 14% · Stenido 39%",
-    "Total: más de 10.5 goles 42% · menos 58%",
-    "Hándicap URIST: −1.5 36% · −2.5 25%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: URIST ✅❌❌✅✅ | Stenido ❌✅❌❌❌",
-    "• Partidos: URIST 287 | Stenido 381",
-    "• Liga: LaLiga 2x6",
-    "• Unibet: 1 2.60 · X 6.00 · 2 1.71 (sin margen 34%/15%/51%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.60 (+22%) · Paf España 2.60 (+22%)"
-   ],
    "context": "EA FC Esoccer Battle URIST vs Stenido (LaLiga 2x6): goles esperados 5.21-4.79, 1X2 47%/14%/39%. Sin cuotas de casa.",
    "captured": "2026-12-29T04:23",
    "version": "e19cf76",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "5-9",
+   "result": false,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "H",
+   "pick": "TikitakaMaster",
+   "odds": 1.88,
+   "book": "Unibet",
+   "implied": 0.467,
+   "edge": 0.106,
+   "sin_stake": true,
+   "p": 0.589,
+   "key": "fc|2456797",
+   "match": "TikitakaMaster vs flamez",
+   "start": "2026-12-29T05:00:00+00:00",
+   "league": "🎮⚽ FC 27 · Premier League",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 120.934 partidos)",
+    "Goles esperados: TikitakaMaster 4.28 · flamez 3.18",
+    "Ganador: TikitakaMaster 59% · empate 15% · flamez 26%",
+    "Total: más de 7.5 goles 47% · menos 53%",
+    "Hándicap TikitakaMaster: −1.5 44% · −2.5 30%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: TikitakaMaster ✅❌❌✅✅ | flamez ✅❌❌✅✅",
+    "• Partidos: TikitakaMaster 1278 | flamez 1355",
+    "• Liga: Premier League",
+    "• Unibet: 1 1.88 · X 5.10 · 2 2.43 (sin margen 47%/17%/36%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 1.88 (+11%) · Paf España 1.88 (+11%)"
+   ],
+   "context": "EA FC Esoccer Battle TikitakaMaster vs flamez (Premier League): goles esperados 4.28-3.18, 1X2 59%/15%/26%. Sin cuotas de casa.",
+   "captured": "2026-12-29T04:53",
+   "version": "a8b512d",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "anunciada": true
   }
  ],
  "bank": {
@@ -24088,45 +24100,8 @@
  },
  "scoreboard_id": 156,
  "scoreboard_text": "📊 <b>MARCADOR DEL BOT</b>\n━━━━━━━━━━━━━━━\n🟩 Ganadas: <b>11</b> (37 %)\n🟥 Perdidas: <b>19</b> (63 %)\n⏳ En juego: 0\n\nÚltimas 30:\n🟥🟥🟥🟩🟥🟩🟥🟥🟥🟥🟥🟥🟥🟥🟩🟥🟥🟩🟩🟩🟩🟩🟥🟥🟥🟥🟩🟩🟥🟩\n━━━━━━━━━━━━━━━\n💵 Beneficio -17.17 $ · ROI -30.9 %\n📐 CLV medio +2.5 % (cuota cogida vs cierre)\n💰 Banca: <b>82.83 €</b> (-17.17 € desde 100 €) · libre 82.83 €{\"inline_keyboard\": [[{\"text\": \"\\ud83d\\udcc8 Ver historial completo y fallos\", \"url\": \"https://github.com/STAMFORD313/analista313/blob/main/ESTADISTICAS.md\"}], [{\"text\": \"\\u26bd F\\u00fatbol\", \"callback_data\": \"dep:futbol\"}, {\"text\": \"\\ud83c\\udfc0 NBA\\u00b7NCAA\", \"callback_data\": \"dep:nba\"}, {\"text\": \"\\ud83c\\udfc8 NFL\\u00b7NCAA\", \"callback_data\": \"dep:nfl\"}], [{\"text\": \"\\ud83c\\udfc6 Champions\\u00b7Europa\", \"callback_data\": \"dep:europa\"}, {\"text\": \"\\ud83c\\udfd2 NHL\", \"callback_data\": \"dep:nhl\"}, {\"text\": \"\\u26be MLB\", \"callback_data\": \"dep:mlb\"}], [{\"text\": \"\\ud83e\\udd4a UFC\", \"callback_data\": \"dep:ufc\"}, {\"text\": \"\\ud83c\\udfbe Tenis\", \"callback_data\": \"dep:tenis\"}, {\"text\": \"\\ud83c\\udfae CS2\", \"callback_data\": \"dep:cs2\"}], [{\"text\": \"\\ud83d\\udc09 Dota 2\", \"callback_data\": \"dep:dota2\"}, {\"text\": \"\\ud83e\\uddd9 LoL\", \"callback_data\": \"dep:lol\"}, {\"text\": \"\\ud83d\\udd2b R6 Siege\", \"callback_data\": \"dep:r6\"}], [{\"text\": \"\\ud83d\\udcf1 MLBB\", \"callback_data\": \"dep:mlbb\"}, {\"text\": \"\\ud83c\\udfae\\u26bd FC 27\", \"callback_data\": \"dep:fc\"}]]}",
- "fc_sent": "2026-12-29T00:50:59.694357+00:00",
- "sgp": {
-  "nfl|2026-12-29|Detroit Lions|New York Giants": {
-   "match": "Detroit Lions vs New York Giants",
-   "start": "2026-12-29T01:15Z",
-   "combos": [
-    {
-     "kind": "nfl",
-     "p": 0.1556,
-     "odds": 6.05,
-     "edge": -0.058,
-     "legs": [
-      {
-       "var": "win_away",
-       "sign": 1,
-       "line": 0.0,
-       "p": 0.296,
-       "odds": 3.25,
-       "text": "Gana New York Giants"
-      },
-      {
-       "var": "total_t",
-       "sign": -1,
-       "line": 50.5,
-       "p": 0.513,
-       "odds": 1.862,
-       "text": "Menos de 50.5 puntos"
-      }
-     ],
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "lines": [
-    "🧩 Combinada: Gana New York Giants + Menos de 50.5 puntos → prob. 16%, cuota justa 6.43",
-    "🎯 No simulada (NFL): cuota DraftKings aprox. 6.05 (producto de piernas) · prob. 16% · ventaja -6%"
-   ]
-  }
- },
+ "fc_sent": "2026-12-29T04:53:01.385585+00:00",
+ "sgp": {},
  "combo_sent": "2026-12-25T01:36:40.254642+00:00",
  "fc_sim_sent": "2026-12-28T23:13:42.747337+00:00",
  "fc_sim_n": 8197,

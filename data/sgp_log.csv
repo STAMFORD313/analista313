@@ -2758,8 +2758,8 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-26,QPR vs Bristol City,larga,4,0.2451,0,2,0.6842,,,0,,Menos de 2.5 tarjetas de QPR + Menos de 22.5 faltas + Menos de 4.5 córners de Bristol City + Más de 4.5 tiros a puerta de QPR,1100
 2026-12-26,Wolves vs Swansea,corta,3,0.3387,0,1,0.6887,,,0,,Menos de 2.5 tarjetas de Wolves + Menos de 11.5 faltas de Swansea + Más de 5.5 córners de Wolves,100
 2026-12-26,Wolves vs Swansea,larga,4,0.2557,0,1,0.6857,,,0,,Menos de 2.5 tarjetas de Wolves + Menos de 11.5 faltas de Swansea + Más de 5.5 córners de Wolves + Más de 4.5 tiros a puerta de Wolves,1000
-2026-12-26,Wolves vs Swansea,valor,2,0.4935,0,0,0.677,2.14,0.058,1,-1.0,Más de 5.5 córners de Wolves + Más de 4.5 tiros a puerta de Wolves,00
-2026-12-26,Oud-Heverlee Leuven vs Westerlo,larga,3,0.2278,0,2,0.6287,,,0,,Menos de 2.5 tarjetas de Oud-Heverlee Leuven + Menos de 5.5 tiros a puerta de Oud-Heverlee Leuven + Más de 22.5 faltas,011
+2026-12-26,Wolves vs Swansea,valor,2,0.4935,0,0,0.677,2.14,0.058,1,-1.0,Más de 5.5 córners de Wolves + Más de 4.5 tiros a puerta de Wolves,0
+2026-12-26,Oud-Heverlee Leuven vs Westerlo,larga,3,0.2278,0,2,0.6287,,,0,,Menos de 2.5 tarjetas de Oud-Heverlee Leuven + Menos de 5.5 tiros a puerta de Oud-Heverlee Leuven + Más de 22.5 faltas,11
 2026-12-26,Standard vs St. Gilloise,corta,3,0.4265,1,3,0.7535,,,0,,Menos de 5.5 tiros a puerta de Standard + Menos de 5.5 córners de Standard + Menos de 2.5 tarjetas de Standard,111
 2026-12-26,Standard vs St. Gilloise,larga,5,0.1808,0,4,0.7014,,,0,,Menos de 5.5 tiros a puerta de Standard + Menos de 5.5 córners de Standard + Menos de 2.5 tarjetas de Standard + Menos de 2.5 goles + Menos de 11.5 faltas de Standard,11101
 2026-12-26,Newcastle vs Man City,corta,3,0.4107,0,2,0.7248,,,0,,Menos de 5.5 tiros a puerta de Newcastle + Más de 11.5 faltas de Newcastle + Menos de 5.5 córners de Newcastle,110
@@ -2771,7 +2771,8 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-27,Man United vs Nott'm Forest,larga,5,0.1058,0,4,0.6411,,,0,,Menos de 2.5 tarjetas de Man United + Menos de 4.5 tiros a puerta de Nott'm Forest + Menos de 4.5 córners de Nott'm Forest + Más de 2.5 goles + Más de 11.5 faltas de Nott'm Forest,11101
 2026-12-28,Maritimo vs Sp Braga,corta,3,0.3968,0,2,0.7142,,,0,,Menos de 5.5 córners de Maritimo + Menos de 4.5 tiros a puerta de Maritimo + Más de 26.5 faltas,110
 2026-12-28,Maritimo vs Sp Braga,larga,4,0.1936,0,3,0.6751,,,0,,Menos de 5.5 córners de Maritimo + Menos de 4.5 tiros a puerta de Maritimo + Más de 26.5 faltas + Menos de 5.5 tarjetas,1101
-2026-12-28,Gil Vicente vs Arouca,corta,3,0.3693,0,2,0.7115,,,0,,Menos de 4.5 tiros a puerta de Arouca + Menos de 4.5 córners de Arouca + Menos de 13.5 faltas de Gil Vicente,011
-2026-12-28,Gil Vicente vs Arouca,larga,4,0.2619,0,3,0.7006,,,0,,Menos de 4.5 tiros a puerta de Arouca + Menos de 4.5 córners de Arouca + Menos de 13.5 faltas de Gil Vicente + Menos de 5.5 tarjetas,0111
+2026-12-28,Gil Vicente vs Arouca,corta,3,0.3693,0,2,0.7115,,,0,,Menos de 4.5 tiros a puerta de Arouca + Menos de 4.5 córners de Arouca + Menos de 13.5 faltas de Gil Vicente,11
+2026-12-28,Gil Vicente vs Arouca,larga,4,0.2619,0,3,0.7006,,,0,,Menos de 4.5 tiros a puerta de Arouca + Menos de 4.5 córners de Arouca + Menos de 13.5 faltas de Gil Vicente + Menos de 5.5 tarjetas,111
 2026-12-28,Porto vs Nacional,corta,3,0.5306,1,3,0.807,,,0,,Menos de 4.5 tiros a puerta de Nacional + Menos de 4.5 córners de Nacional + Menos de 2.5 tarjetas de Porto,111
 2026-12-28,Porto vs Nacional,larga,4,0.3461,1,4,0.7665,,,0,,Menos de 4.5 tiros a puerta de Nacional + Menos de 4.5 córners de Nacional + Menos de 2.5 tarjetas de Porto + Menos de 13.5 faltas de Nacional,1111
+2026-12-29,Detroit Lions vs New York Giants,nfl,2,0.1556,0,1,0.4045,6.05,-0.058,0,,Gana New York Giants + Menos de 50.5 puntos,01
