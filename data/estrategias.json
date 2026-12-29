@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-29 21:07",
- "n": 14754,
+ "fecha": "2026-12-29 21:35",
+ "n": 14757,
  "rentables": [
   {
    "segmento": "mercado=total · ventaja=0-5%",
@@ -233,11 +233,11 @@
   },
   {
    "segmento": "cuota=>2.5",
-   "n": 3909,
-   "roi": -0.0956,
+   "n": 3910,
+   "roi": -0.0958,
    "se": 0.0277,
    "roi_antigua": -0.1011,
-   "roi_nueva": -0.0894,
+   "roi_nueva": -0.0899,
    "clv": 0.0254,
    "clv_se": 0.0064,
    "clv_n": 429
@@ -353,60 +353,60 @@
   },
   {
    "segmento": "ventaja=5-15%",
-   "n": 3682,
-   "roi": -0.0758,
+   "n": 3684,
+   "roi": -0.0756,
    "se": 0.0231,
-   "roi_antigua": -0.0939,
-   "roi_nueva": -0.0584,
+   "roi_antigua": -0.0944,
+   "roi_nueva": -0.0576,
    "clv": -0.0164,
    "clv_se": 0.0085,
    "clv_n": 104
   },
   {
    "segmento": "mercado=1X2 · cuota=>2.5",
-   "n": 3388,
-   "roi": -0.0903,
+   "n": 3389,
+   "roi": -0.0905,
    "se": 0.0306,
    "roi_antigua": -0.091,
-   "roi_nueva": -0.0894,
+   "roi_nueva": -0.09,
    "clv": 0.0458,
    "clv_se": 0.006,
    "clv_n": 283
   },
   {
    "segmento": "mercado=1X2 · ventaja=5-15%",
-   "n": 3500,
-   "roi": -0.0762,
+   "n": 3502,
+   "roi": -0.076,
    "se": 0.0239,
-   "roi_antigua": -0.0888,
-   "roi_nueva": -0.0646,
+   "roi_antigua": -0.0893,
+   "roi_nueva": -0.0638,
    "clv": -0.0169,
    "clv_se": 0.0072,
    "clv_n": 73
   },
   {
    "segmento": "deporte=🎮⚽ · mercado=1X2 · ventaja=5-15%",
-   "n": 3427,
-   "roi": -0.0749,
+   "n": 3429,
+   "roi": -0.0747,
    "se": 0.0242,
-   "roi_antigua": -0.0857,
-   "roi_nueva": -0.0652
+   "roi_antigua": -0.0862,
+   "roi_nueva": -0.0643
   },
   {
    "segmento": "deporte=🎮⚽ · ventaja=5-15%",
-   "n": 3427,
-   "roi": -0.0749,
+   "n": 3429,
+   "roi": -0.0747,
    "se": 0.0242,
-   "roi_antigua": -0.0857,
-   "roi_nueva": -0.0652
+   "roi_antigua": -0.0862,
+   "roi_nueva": -0.0643
   },
   {
    "segmento": "mercado=1X2",
-   "n": 6817,
-   "roi": -0.0579,
+   "n": 6820,
+   "roi": -0.058,
    "se": 0.0174,
-   "roi_antigua": -0.0577,
-   "roi_nueva": -0.0581,
+   "roi_antigua": -0.058,
+   "roi_nueva": -0.0579,
    "clv": 0.0197,
    "clv_se": 0.0027,
    "clv_n": 921
@@ -448,19 +448,19 @@
   },
   {
    "segmento": "deporte=🎮⚽ · cuota=>2.5",
-   "n": 3105,
-   "roi": -0.0823,
+   "n": 3106,
+   "roi": -0.0826,
    "se": 0.0325,
    "roi_antigua": -0.0765,
-   "roi_nueva": -0.0885
+   "roi_nueva": -0.0891
   },
   {
    "segmento": "deporte=🎮⚽ · mercado=1X2 · cuota=>2.5",
-   "n": 3105,
-   "roi": -0.0823,
+   "n": 3106,
+   "roi": -0.0826,
    "se": 0.0325,
    "roi_antigua": -0.0765,
-   "roi_nueva": -0.0885
+   "roi_nueva": -0.0891
   },
   {
    "segmento": "deporte=⚽ · mercado=corners · cuota=1.5-2",
@@ -502,19 +502,19 @@
   },
   {
    "segmento": "deporte=🎮⚽",
-   "n": 5896,
+   "n": 5899,
    "roi": -0.0541,
    "se": 0.0194,
-   "roi_antigua": -0.0529,
-   "roi_nueva": -0.0552
+   "roi_antigua": -0.0532,
+   "roi_nueva": -0.055
   },
   {
    "segmento": "deporte=🎮⚽ · mercado=1X2",
-   "n": 5896,
+   "n": 5899,
    "roi": -0.0541,
    "se": 0.0194,
-   "roi_antigua": -0.0529,
-   "roi_nueva": -0.0552
+   "roi_antigua": -0.0532,
+   "roi_nueva": -0.055
   },
   {
    "segmento": "cuota=1.5-2 · ventaja=<0",
@@ -565,8 +565,8 @@
    "n": 4447,
    "roi": -0.0367,
    "se": 0.0134,
-   "roi_antigua": -0.0406,
-   "roi_nueva": -0.0324,
+   "roi_antigua": -0.041,
+   "roi_nueva": -0.0319,
    "clv": -0.0194,
    "clv_se": 0.0027,
    "clv_n": 712
@@ -661,22 +661,22 @@
   },
   {
    "segmento": "mercado=1X2 · cuota=2-2.5 · ventaja=5-15%",
-   "n": 1005,
-   "roi": -0.0738,
+   "n": 1007,
+   "roi": -0.0732,
    "se": 0.0349,
    "roi_antigua": -0.0835,
-   "roi_nueva": -0.0659,
+   "roi_nueva": -0.0649,
    "clv": -0.014,
    "clv_se": 0.0075,
    "clv_n": 45
   },
   {
    "segmento": "deporte=🎮⚽ · cuota=2-2.5 · ventaja=5-15%",
-   "n": 960,
-   "roi": -0.0753,
+   "n": 962,
+   "roi": -0.0747,
    "se": 0.0357,
    "roi_antigua": -0.0853,
-   "roi_nueva": -0.0675
+   "roi_nueva": -0.0665
   },
   {
    "segmento": "deporte=🏆 · cuota=≤1.5",
