@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/12/2026 23:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/12/2026 00:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Coventry vs Brentford — 30/12 · 20:30
 

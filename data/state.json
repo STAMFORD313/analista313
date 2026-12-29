@@ -627,9 +627,6 @@
   "E0|2026-12-30|Aston Villa|Liverpool",
   "E0|2026-12-30|Ipswich|Chelsea",
   "P1|2026-12-30|Estoril|Alverca",
-  "fc|2445922",
-  "fc|2445492",
-  "fc|2445414",
   "fc|2445925",
   "fc|2446102",
   "fc|2445930",
@@ -1629,7 +1626,10 @@
   "fc|2456071",
   "fc|2456072",
   "fc|2456713",
-  "fc|2456712"
+  "fc|2456712",
+  "fc|2456715",
+  "fc|2456094",
+  "fc|2456714"
  ],
  "signals": [
   {
@@ -2631,7 +2631,11 @@
    "version": "2ace771",
    "bajas": "South Carolina Gamecocks: sin bajas; East Carolina Pirates: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "35-27",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -2652,7 +2656,11 @@
    "version": "2ace771",
    "bajas": "South Carolina Gamecocks: sin bajas; East Carolina Pirates: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "35-27",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -2672,7 +2680,11 @@
    "version": "2ace771",
    "bajas": "South Carolina Gamecocks: sin bajas; East Carolina Pirates: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "35-27",
+   "close_p": 0.8371,
+   "logged": true
   },
   {
    "market": "over",
@@ -3822,56 +3834,6 @@
    "result": false,
    "score": "10-17",
    "close_p": 0.7425,
-   "logged": true
-  },
-  {
-   "market": "over",
-   "line": 5.5,
-   "odds": 1.8,
-   "book": "DraftKings",
-   "p": 0.532,
-   "implied": 0.532,
-   "edge": -0.042,
-   "expected": 6.4,
-   "key": "nhl|2026-12-26|Florida Panthers|Tampa Bay Lightning",
-   "match": "Florida Panthers vs Tampa Bay Lightning",
-   "start": "2026-12-26T23:00Z",
-   "pick": "Más de 5.5 goles",
-   "league": "🏒 NHL",
-   "sport": "🏒",
-   "context": "Florida Panthers vs Tampa Bay Lightning (🏒 NHL). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 6.4 frente a línea 5.5. Forma Florida Panthers ✅❌❌✅❌, Tampa Bay Lightning ❌✅✅❌❌. H2H 88 desde 2016: 40-48. Bajas: Florida Panthers: 1 fuera, 0 duda (Jonah Gadjovich); Tampa Bay Lightning: 5 fuera, 0 duda (Brandon Hagel, Yanni Gourde, Emil Lilleberg).",
-   "captured": "2026-12-24T00:22",
-   "version": "7ff2ad2",
-   "bajas": "Florida Panthers: 1 fuera, 0 duda (Jonah Gadjovich); Tampa Bay Lightning: 5 fuera, 0 duda (Brandon Hagel, Yanni Gourde, Emil Lilleberg)",
-   "considered": true,
-   "placed": false,
-   "result": false,
-   "score": "4-1",
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "home",
-   "odds": 1.8,
-   "book": "DraftKings",
-   "p": 0.532,
-   "implied": 0.532,
-   "edge": -0.042,
-   "key": "nhl|2026-12-26|Florida Panthers|Tampa Bay Lightning",
-   "match": "Florida Panthers vs Tampa Bay Lightning",
-   "pick": "Florida Panthers",
-   "start": "2026-12-26T23:00Z",
-   "league": "🏒 NHL",
-   "sport": "🏒",
-   "context": "Florida Panthers vs Tampa Bay Lightning (🏒 NHL, hockey hielo). Modelo Elo con 10 años de historial ajustado por bajas: Florida Panthers 57%, Tampa Bay Lightning 43%. Cuotas DraftKings 1.8/2.05, hándicap FLA -125, total 5.5. Forma Florida Panthers ✅❌❌✅❌, Tampa Bay Lightning ❌✅✅❌❌. H2H 88 desde 2016: 40-48. Bajas Florida Panthers: Jonah Gadjovich lesionado. Bajas Tampa Bay Lightning: Brandon Hagel lesionado; Yanni Gourde lesionado; Emil Lilleberg lesionado; Pontus Holmberg lesionado; Conor Geekie lesionado.",
-   "captured": "2026-12-24T00:22",
-   "version": "7ff2ad2",
-   "bajas": "Florida Panthers: 1 fuera, 0 duda (Jonah Gadjovich); Tampa Bay Lightning: 5 fuera, 0 duda (Brandon Hagel, Yanni Gourde, Emil Lilleberg)",
-   "considered": true,
-   "placed": false,
-   "result": true,
-   "score": "4-1",
-   "close_p": 0.476,
    "logged": true
   },
   {
@@ -8337,31 +8299,6 @@
    "placed": false
   },
   {
-   "market": "A",
-   "pick": "kirman",
-   "odds": 2.95,
-   "book": "Unibet",
-   "implied": 0.298,
-   "edge": 0.245,
-   "sin_stake": true,
-   "p": 0.422,
-   "key": "fc|2450695",
-   "match": "hrk vs kirman",
-   "start": "2026-12-26T22:58:00+00:00",
-   "league": "🎮⚽ FC 27 · Portugal Primera",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle hrk vs kirman (Portugal Primera): goles esperados 2.67-3.10, 1X2 39%/19%/42%. Sin cuotas de casa.",
-   "captured": "2026-12-26T22:27",
-   "version": "fa194e8",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "5-4",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
    "market": "H",
    "pick": "k0mych",
    "odds": 2.04,
@@ -8552,15 +8489,6 @@
    "pick": "Más de 160.5 puntos",
    "league": "🏀 NCAA Basketball",
    "sport": "🏀",
-   "info": [
-    "📊 <b>Escenarios</b>: total esperado <b>153.8</b> puntos · línea 160.5",
-    "Más 49% · Menos 51%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Florida State Seminoles ✅❌✅❌✅ | Syracuse Orange ✅✅✅✅✅",
-    "• H2H: 12 desde 2017: 6-6",
-    "• Bajas: Florida State Seminoles: sin bajas; Syracuse Orange: sin bajas"
-   ],
    "context": "Florida State Seminoles vs Syracuse Orange (🏀 NCAA Basketball). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 153.8 frente a línea 160.5. Forma Florida State Seminoles ✅❌✅❌✅, Syracuse Orange ✅✅✅✅✅. H2H 12 desde 2017: 6-6. Bajas: Florida State Seminoles: sin bajas; Syracuse Orange: sin bajas.",
    "captured": "2026-12-27T00:29",
    "version": "1745972",
@@ -8582,14 +8510,6 @@
    "pick": "Florida State Seminoles +1.5",
    "league": "🏀 NCAA Basketball",
    "sport": "🏀",
-   "info": [
-    "📊 <b>Escenarios</b>: Florida State Seminoles cubre +1.5 con prob. 52% (casas 52%)",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Florida State Seminoles ✅❌✅❌✅ | Syracuse Orange ✅✅✅✅✅",
-    "• H2H: 12 desde 2017: 6-6",
-    "• Bajas: Florida State Seminoles: sin bajas; Syracuse Orange: sin bajas"
-   ],
    "context": "Florida State Seminoles vs Syracuse Orange (🏀 NCAA Basketball). Hándicap Florida State Seminoles +1.5: margen esperado desde el Elo (gana Florida State Seminoles 62%). Forma Florida State Seminoles ✅❌✅❌✅, Syracuse Orange ✅✅✅✅✅. H2H 12 desde 2017: 6-6. Bajas: Florida State Seminoles: sin bajas; Syracuse Orange: sin bajas.",
    "captured": "2026-12-27T00:29",
    "version": "1745972",
@@ -8610,18 +8530,6 @@
    "start": "2026-12-29T23:00Z",
    "league": "🏀 NCAA Basketball",
    "sport": "🏀",
-   "info": [
-    "📊 <b>Escenarios</b> (Elo con 63.604 partidos y bajas)",
-    "Gana Florida State Seminoles 62% · Gana Syracuse Orange 38%",
-    "Casas: Florida State Seminoles 49% · Syracuse Orange 51%",
-    "Hándicap SYR -1.5 · Total puntos 160.5",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Florida State Seminoles ✅❌✅❌✅ | Syracuse Orange ✅✅✅✅✅",
-    "• H2H: 12 desde 2017: 6-6",
-    "• Bajas: Florida State Seminoles: sin bajas; Syracuse Orange: sin bajas",
-    "• Favorito de las casas: Syracuse Orange @ 1.87"
-   ],
    "context": "Florida State Seminoles vs Syracuse Orange (🏀 NCAA Basketball, baloncesto). Modelo Elo con 10 años de historial ajustado por bajas: Florida State Seminoles 62%, Syracuse Orange 38%. Cuotas DraftKings 1.952/1.87, hándicap SYR -1.5, total 160.5. Forma Florida State Seminoles ✅❌✅❌✅, Syracuse Orange ✅✅✅✅✅. H2H 12 desde 2017: 6-6. Bajas Florida State Seminoles: ninguna. Bajas Syracuse Orange: ninguna.",
    "captured": "2026-12-27T00:29",
    "version": "1745972",
@@ -24259,23 +24167,44 @@
    "start": "2026-12-29T22:58:00+00:00",
    "league": "🎮⚽ FC 27 · Portugal Primera",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 121.881 partidos)",
-    "Goles esperados: hotShot 2.96 · OG 2.55",
-    "Ganador: hotShot 51% · empate 19% · OG 30%",
-    "Total: más de 5.5 goles 47% · menos 53%",
-    "Hándicap hotShot: −1.5 31% · −2.5 18%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: hotShot ➖❌❌❌✅ | OG ➖❌✅❌❌",
-    "• Partidos: hotShot 1107 | OG 1101",
-    "• Liga: Portugal Primera",
-    "• Unibet: 1 1.75 · X 3.40 · 2 3.60 (sin margen 50%/26%/24%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 3.60 (+9%) · Paf España 3.60 (+9%)"
-   ],
    "context": "EA FC Esoccer Battle hotShot vs OG (Portugal Primera): goles esperados 2.96-2.55, 1X2 51%/19%/30%. Sin cuotas de casa.",
    "captured": "2026-12-29T22:46",
    "version": "51c4c5c",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "borees",
+   "odds": 2.9,
+   "book": "Unibet",
+   "implied": 0.302,
+   "edge": 0.058,
+   "sin_stake": true,
+   "p": 0.365,
+   "key": "fc|2456715",
+   "match": "Totti vs borees",
+   "start": "2026-12-29T23:14:00+00:00",
+   "league": "🎮⚽ FC 27 · Premier League",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 121.890 partidos)",
+    "Goles esperados: Totti 3.14 · borees 2.95",
+    "Ganador: Totti 45% · empate 19% · borees 36%",
+    "Total: más de 6.5 goles 41% · menos 59%",
+    "Hándicap Totti: −1.5 29% · −2.5 17%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Totti ❌❌✅✅❌ | borees ❌❌❌➖➖",
+    "• Partidos: Totti 1816 | borees 1642",
+    "• Liga: Premier League",
+    "• Unibet: 1 1.73 · X 4.60 · 2 2.90 (sin margen 51%/19%/30%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.90 (+6%) · Paf España 2.90 (+6%)"
+   ],
+   "context": "EA FC Esoccer Battle Totti vs borees (Premier League): goles esperados 3.14-2.95, 1X2 45%/19%/36%. Sin cuotas de casa.",
+   "captured": "2026-12-29T23:02",
+   "version": "50731b4",
    "bajas": "",
    "considered": true,
    "placed": false
@@ -29017,7 +28946,8 @@
      "line": 2.5,
      "text": "Más de 2.5 goles"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "P1|2026-12-30|Estoril|Alverca": {
    "match": "Estoril vs Alverca",
@@ -29083,7 +29013,7 @@
    ]
   }
  },
- "combo_sent": "2026-12-29T20:01:54.393082+00:00",
+ "combo_sent": "2026-12-29T23:02:57.858164+00:00",
  "fc_sim_sent": "2026-12-29T17:31:02.708091+00:00",
  "fc_sim_n": 8315,
  "kambi_ok": [

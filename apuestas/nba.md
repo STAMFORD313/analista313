@@ -1,50 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 29/12/2026 23:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Florida State Seminoles vs Syracuse Orange — 30/12 · 00:00
-
-👀 candidata · 🏀 NCAA Basketball · **Más de 160.5 puntos** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏀 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **153.8** puntos · línea 160.5  
-Más 49% · Menos 51%  
-🔎 **Claves**  
-• Forma: Florida State Seminoles ✅❌✅❌✅ | Syracuse Orange ✅✅✅✅✅  
-• H2H: 12 desde 2017: 6-6  
-• Bajas: Florida State Seminoles: sin bajas; Syracuse Orange: sin bajas  
-
-## Florida State Seminoles vs Syracuse Orange — 30/12 · 00:00
-
-👀 candidata · 🏀 NCAA Basketball · **Florida State Seminoles +1.5** @ **1.85** (DraftKings) · prob 52% vs casas 52% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏀 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Florida State Seminoles cubre +1.5 con prob. 52% (casas 52%)  
-🔎 **Claves**  
-• Forma: Florida State Seminoles ✅❌✅❌✅ | Syracuse Orange ✅✅✅✅✅  
-• H2H: 12 desde 2017: 6-6  
-• Bajas: Florida State Seminoles: sin bajas; Syracuse Orange: sin bajas  
-
-## Florida State Seminoles vs Syracuse Orange — 30/12 · 00:00
-
-👀 candidata · 🏀 NCAA Basketball · **Gana Florida State Seminoles** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏀 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 63.604 partidos y bajas)  
-Gana Florida State Seminoles 62% · Gana Syracuse Orange 38%  
-Casas: Florida State Seminoles 49% · Syracuse Orange 51%  
-Hándicap SYR -1.5 · Total puntos 160.5  
-🔎 **Claves**  
-• Forma: Florida State Seminoles ✅❌✅❌✅ | Syracuse Orange ✅✅✅✅✅  
-• H2H: 12 desde 2017: 6-6  
-• Bajas: Florida State Seminoles: sin bajas; Syracuse Orange: sin bajas  
-• Favorito de las casas: Syracuse Orange @ 1.87  
+Actualizado 30/12/2026 00:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Miami Hurricanes vs NC State Wolfpack — 30/12 · 02:00
 
