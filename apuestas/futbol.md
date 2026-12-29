@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/12/2026 13:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/12/2026 13:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Wrexham vs Blackburn — 29/12 · 19:00
 
