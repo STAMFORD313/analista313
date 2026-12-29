@@ -1,25 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/12/2026 15:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/12/2026 15:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## CIDCUDI vs Shinobu — 29/12 · 15:52
+## Firminho vs Linox — 29/12 · 16:01
 
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana Shinobu** @ **1.84** (Unibet) · prob 60% vs casas 48% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Linox** @ **2.80** (Unibet) · prob 38% vs casas 31% · ventaja +6%
 
-- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 121.441 partidos)  
-Goles esperados: CIDCUDI 2.28 · Shinobu 3.22  
-Ganador: CIDCUDI 22% · empate 18% · Shinobu 60%  
-Total: más de 5.5 goles 47% · menos 53%  
-Hándicap Shinobu: −1.5 40% · −2.5 24%  
+📊 **Escenarios** (Poisson por jugador, 121.469 partidos)  
+Goles esperados: Firminho 2.93 · Linox 2.85  
+Ganador: Firminho 43% · empate 19% · Linox 38%  
+Total: más de 5.5 goles 52% · menos 48%  
+Hándicap Firminho: −1.5 27% · −2.5 15%  
 🔎 **Claves**  
-• Forma: CIDCUDI ❌➖❌❌❌ | Shinobu ❌❌✅✅❌  
-• Partidos: CIDCUDI 813 | Shinobu 2594  
-• Liga: Eredivisie  
-• Unibet: 1 2.45 · X 5.25 · 2 1.84 (sin margen 36%/17%/48%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.84 (+11%) · Paf España 1.84 (+11%)  
+• Forma: Firminho ❌✅❌❌❌ | Linox ❌❌➖✅➖  
+• Partidos: Firminho 1592 | Linox 1437  
+• Liga: Europa League  
+• Unibet: 1 1.84 · X 4.00 · 2 2.80 (sin margen 47%/22%/31%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.80 (+6%) · Paf España 2.80 (+6%)  
 
 ## kanufriev vs ramzes — 29/12 · 16:04
 
@@ -58,4 +58,23 @@ Hándicap Animal: −1.5 27% · −2.5 15%
 • Liga: Champions League B  
 • Unibet: 1 2.85 · X 3.00 · 2 2.14 (sin margen 30%/29%/41%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.85 (+17%) · Paf España 2.85 (+17%)  
+
+## Maki vs Animal — 29/12 · 16:16
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Animal** @ **2.06** (Unibet) · prob 51% vs casas 42% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 121.469 partidos)  
+Goles esperados: Maki 3.89 · Animal 4.39  
+Ganador: Maki 33% · empate 15% · Animal 51%  
+Total: más de 8.5 goles 45% · menos 55%  
+Hándicap Animal: −1.5 36% · −2.5 24%  
+🔎 **Claves**  
+• Forma: Maki ✅❌✅✅➖ | Animal ➖✅✅❌➖  
+• Partidos: Maki 1390 | Animal 1365  
+• Liga: Champions League B  
+• Unibet: 1 2.32 · X 4.30 · 2 2.06 (sin margen 38%/20%/42%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.06 (+6%) · Paf España 2.06 (+6%)  
 
