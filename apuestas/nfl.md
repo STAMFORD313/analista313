@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 29/12/2026 21:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/12/2026 21:31 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Clemson Tigers vs Oklahoma State Cowboys — 29/12 · 23:30
 

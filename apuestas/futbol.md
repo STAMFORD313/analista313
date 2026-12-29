@@ -1,213 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 29/12/2026 21:01 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Everton vs Man City — 29/12 · 21:15
-
-👀 candidata · 🏴 Premier League · **Gana Man City** @ **1.62** (Betfred) · prob 60% vs casas 60% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 0.94 - 1.68)  
-1 17% · X 25% · 2 58%  
-1X 42% · X2 83% · 12 75%  
-+1.5 74% · +2.5 49% · +3.5 27% · Ambos marcan 50%  
-Marcadores: 1-1 12% · 0-1 12% · 0-2 10% · 1-2 10%  
-🔎 **Claves**  
-• Forma: Everton ❌➖❌❌❌ | Man City ✅➖➖✅✅  
-• H2H: 42 desde 2005: 11V-9E-22D · 2.5 goles/partido · +2.5 en 40%  
-• Bajas: Everton: 1 fuera, 0 duda (Christian Noergaard); Man City: 2 fuera, 1 duda (Mateo Kovacic, Mateo Kovacic)  
-• Favorito de las casas: Man City @ 1.62  
-📐 **Estadísticas esperadas**  
-Córners 4.4 - 6.2: total +10.5 48% · Everton +5.5 29% · Man City +4.5 68%  
-Tarjetas 2.0 - 1.9: total +4.5 35% · Everton +2.5 33% · Man City +2.5 29%  
-Faltas 11.4 - 10.5: total +23.5 36% · Everton +11.5 47% · Man City +12.5 26%  
-Tiros a puerta 3.6 - 5.7: total +9.5 44% · Everton +5.5 17% · Man City +4.5 64%  
-🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Everton + Menos de 12.5 faltas de Man City + Menos de 2.5 tarjetas de Man City → prob. 47%, cuota justa 2.12 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 5.5 tiros a puerta de Everton + Menos de 12.5 faltas de Man City + Menos de 2.5 tarjetas de Man City + Menos de 5.5 córners de Everton → prob. 35%, cuota justa 2.85  
-
-## Southampton vs West Ham — 29/12 · 21:15
-
-👀 candidata · 🏴 Championship · **Southampton +0 (hándicap asiático)** @ **1.93** (mejor del mercado) · prob 51% vs casas 50% · ventaja -2%
-
-- ❌ Valor: ventaja -2% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.77 - 1.29)  
-1 31% · X 29% · 2 40%  
-1X 60% · X2 69% · 12 71%  
-+1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 61%  
-Marcadores: 1-1 11% · 2-1 9% · 1-0 8% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Southampton ❌➖❌✅❌ | West Ham ➖❌✅✅➖  
-• H2H: 27 desde 2011: 7V-8E-12D · 2.5 goles/partido · +2.5 en 52%  
-• Bajas: Southampton: 2 fuera, 1 duda (Flynn Downes, Welington); West Ham: 0 fuera, 4 duda  
-• Favorito de las casas: Southampton @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 6.0 - 5.2: total +10.5 55% · Southampton +6.5 39% · West Ham +4.5 55%  
-Tarjetas 1.6 - 2.5: total +4.5 38% · Southampton +2.5 22% · West Ham +2.5 44%  
-Faltas 9.1 - 12.4: total +22.5 41% · Southampton +11.5 22% · West Ham +11.5 58%  
-Tiros a puerta 4.7 - 4.6: total +8.5 56% · Southampton +4.5 49% · West Ham +3.5 65%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Southampton + Menos de 11.5 faltas de Southampton + Más de 3.5 tiros a puerta de West Ham → prob. 41%, cuota justa 2.42 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Southampton + Menos de 11.5 faltas de Southampton + Más de 3.5 tiros a puerta de West Ham + Menos de 6.5 córners de Southampton + Más de 2.5 goles → prob. 17%, cuota justa 5.89  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Southampton + Más de 2.5 goles): cuota Unibet aprox. 2.37 (producto de piernas) · prob. 46% · ventaja +9% → 1 u en la banca de simulación  
-
-## Southampton vs West Ham — 29/12 · 21:15
-
-👀 candidata · 🏴 Championship · **Más de 4.5 córners de West Ham** @ **1.54** (Unibet) · prob 57% vs casas 59% · ventaja -12%
-
-- ❌ Valor: ventaja -12% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.77 - 1.29)  
-1 31% · X 29% · 2 40%  
-1X 60% · X2 69% · 12 71%  
-+1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 61%  
-Marcadores: 1-1 11% · 2-1 9% · 1-0 8% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Southampton ❌➖❌✅❌ | West Ham ➖❌✅✅➖  
-• H2H: 27 desde 2011: 7V-8E-12D · 2.5 goles/partido · +2.5 en 52%  
-• Bajas: Southampton: 2 fuera, 1 duda (Flynn Downes, Welington); West Ham: 0 fuera, 4 duda  
-• Favorito de las casas: Southampton @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 6.0 - 5.2: total +10.5 55% · Southampton +6.5 39% · West Ham +4.5 55%  
-Tarjetas 1.6 - 2.5: total +4.5 38% · Southampton +2.5 22% · West Ham +2.5 44%  
-Faltas 9.1 - 12.4: total +22.5 41% · Southampton +11.5 22% · West Ham +11.5 58%  
-Tiros a puerta 4.7 - 4.6: total +8.5 56% · Southampton +4.5 49% · West Ham +3.5 65%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Southampton + Menos de 11.5 faltas de Southampton + Más de 3.5 tiros a puerta de West Ham → prob. 41%, cuota justa 2.42 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Southampton + Menos de 11.5 faltas de Southampton + Más de 3.5 tiros a puerta de West Ham + Menos de 6.5 córners de Southampton + Más de 2.5 goles → prob. 17%, cuota justa 5.89  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Southampton + Más de 2.5 goles): cuota Unibet aprox. 2.37 (producto de piernas) · prob. 46% · ventaja +9% → 1 u en la banca de simulación  
-
-## Southampton vs West Ham — 29/12 · 21:15
-
-👀 candidata · 🏴 Championship · **Menos de 5.5 córners de West Ham** @ **1.73** (Unibet) · prob 56% vs casas 53% · ventaja -3%
-
-- ❌ Valor: ventaja -3% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.77 - 1.29)  
-1 31% · X 29% · 2 40%  
-1X 60% · X2 69% · 12 71%  
-+1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 61%  
-Marcadores: 1-1 11% · 2-1 9% · 1-0 8% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Southampton ❌➖❌✅❌ | West Ham ➖❌✅✅➖  
-• H2H: 27 desde 2011: 7V-8E-12D · 2.5 goles/partido · +2.5 en 52%  
-• Bajas: Southampton: 2 fuera, 1 duda (Flynn Downes, Welington); West Ham: 0 fuera, 4 duda  
-• Favorito de las casas: Southampton @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 6.0 - 5.2: total +10.5 55% · Southampton +6.5 39% · West Ham +4.5 55%  
-Tarjetas 1.6 - 2.5: total +4.5 38% · Southampton +2.5 22% · West Ham +2.5 44%  
-Faltas 9.1 - 12.4: total +22.5 41% · Southampton +11.5 22% · West Ham +11.5 58%  
-Tiros a puerta 4.7 - 4.6: total +8.5 56% · Southampton +4.5 49% · West Ham +3.5 65%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Southampton + Menos de 11.5 faltas de Southampton + Más de 3.5 tiros a puerta de West Ham → prob. 41%, cuota justa 2.42 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Southampton + Menos de 11.5 faltas de Southampton + Más de 3.5 tiros a puerta de West Ham + Menos de 6.5 córners de Southampton + Más de 2.5 goles → prob. 17%, cuota justa 5.89  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Southampton + Más de 2.5 goles): cuota Unibet aprox. 2.37 (producto de piernas) · prob. 46% · ventaja +9% → 1 u en la banca de simulación  
-
-## Southampton vs West Ham — 29/12 · 21:15
-
-👀 candidata · 🏴 Championship · **Más de 8.5 córners** @ **1.28** (Unibet) · prob 74% vs casas 72% · ventaja -5%
-
-- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.77 - 1.29)  
-1 31% · X 29% · 2 40%  
-1X 60% · X2 69% · 12 71%  
-+1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 61%  
-Marcadores: 1-1 11% · 2-1 9% · 1-0 8% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Southampton ❌➖❌✅❌ | West Ham ➖❌✅✅➖  
-• H2H: 27 desde 2011: 7V-8E-12D · 2.5 goles/partido · +2.5 en 52%  
-• Bajas: Southampton: 2 fuera, 1 duda (Flynn Downes, Welington); West Ham: 0 fuera, 4 duda  
-• Favorito de las casas: Southampton @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 6.0 - 5.2: total +10.5 55% · Southampton +6.5 39% · West Ham +4.5 55%  
-Tarjetas 1.6 - 2.5: total +4.5 38% · Southampton +2.5 22% · West Ham +2.5 44%  
-Faltas 9.1 - 12.4: total +22.5 41% · Southampton +11.5 22% · West Ham +11.5 58%  
-Tiros a puerta 4.7 - 4.6: total +8.5 56% · Southampton +4.5 49% · West Ham +3.5 65%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Southampton + Menos de 11.5 faltas de Southampton + Más de 3.5 tiros a puerta de West Ham → prob. 41%, cuota justa 2.42 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Southampton + Menos de 11.5 faltas de Southampton + Más de 3.5 tiros a puerta de West Ham + Menos de 6.5 córners de Southampton + Más de 2.5 goles → prob. 17%, cuota justa 5.89  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Southampton + Más de 2.5 goles): cuota Unibet aprox. 2.37 (producto de piernas) · prob. 46% · ventaja +9% → 1 u en la banca de simulación  
-
-## Southampton vs West Ham — 29/12 · 21:15
-
-👀 candidata · 🏴 Championship · **Menos de 13.5 córners** @ **1.24** (Unibet) · prob 74% vs casas 74% · ventaja -8%
-
-- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.77 - 1.29)  
-1 31% · X 29% · 2 40%  
-1X 60% · X2 69% · 12 71%  
-+1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 61%  
-Marcadores: 1-1 11% · 2-1 9% · 1-0 8% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Southampton ❌➖❌✅❌ | West Ham ➖❌✅✅➖  
-• H2H: 27 desde 2011: 7V-8E-12D · 2.5 goles/partido · +2.5 en 52%  
-• Bajas: Southampton: 2 fuera, 1 duda (Flynn Downes, Welington); West Ham: 0 fuera, 4 duda  
-• Favorito de las casas: Southampton @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 6.0 - 5.2: total +10.5 55% · Southampton +6.5 39% · West Ham +4.5 55%  
-Tarjetas 1.6 - 2.5: total +4.5 38% · Southampton +2.5 22% · West Ham +2.5 44%  
-Faltas 9.1 - 12.4: total +22.5 41% · Southampton +11.5 22% · West Ham +11.5 58%  
-Tiros a puerta 4.7 - 4.6: total +8.5 56% · Southampton +4.5 49% · West Ham +3.5 65%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Southampton + Menos de 11.5 faltas de Southampton + Más de 3.5 tiros a puerta de West Ham → prob. 41%, cuota justa 2.42 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Southampton + Menos de 11.5 faltas de Southampton + Más de 3.5 tiros a puerta de West Ham + Menos de 6.5 córners de Southampton + Más de 2.5 goles → prob. 17%, cuota justa 5.89  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Southampton + Más de 2.5 goles): cuota Unibet aprox. 2.37 (producto de piernas) · prob. 46% · ventaja +9% → 1 u en la banca de simulación  
-
-## Southampton vs West Ham — 29/12 · 21:15
-
-👀 candidata · 🏴 Championship · **Más de 6.5 córners de Southampton** @ **2.80** (Unibet) · prob 36% vs casas 33% · ventaja +1%
-
-- ❌ Valor: ventaja +1% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.77 - 1.29)  
-1 31% · X 29% · 2 40%  
-1X 60% · X2 69% · 12 71%  
-+1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 61%  
-Marcadores: 1-1 11% · 2-1 9% · 1-0 8% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Southampton ❌➖❌✅❌ | West Ham ➖❌✅✅➖  
-• H2H: 27 desde 2011: 7V-8E-12D · 2.5 goles/partido · +2.5 en 52%  
-• Bajas: Southampton: 2 fuera, 1 duda (Flynn Downes, Welington); West Ham: 0 fuera, 4 duda  
-• Favorito de las casas: Southampton @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 6.0 - 5.2: total +10.5 55% · Southampton +6.5 39% · West Ham +4.5 55%  
-Tarjetas 1.6 - 2.5: total +4.5 38% · Southampton +2.5 22% · West Ham +2.5 44%  
-Faltas 9.1 - 12.4: total +22.5 41% · Southampton +11.5 22% · West Ham +11.5 58%  
-Tiros a puerta 4.7 - 4.6: total +8.5 56% · Southampton +4.5 49% · West Ham +3.5 65%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Southampton + Menos de 11.5 faltas de Southampton + Más de 3.5 tiros a puerta de West Ham → prob. 41%, cuota justa 2.42 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Southampton + Menos de 11.5 faltas de Southampton + Más de 3.5 tiros a puerta de West Ham + Menos de 6.5 córners de Southampton + Más de 2.5 goles → prob. 17%, cuota justa 5.89  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Southampton + Más de 2.5 goles): cuota Unibet aprox. 2.37 (producto de piernas) · prob. 46% · ventaja +9% → 1 u en la banca de simulación  
-
-## Southampton vs West Ham — 29/12 · 21:15
-
-👀 candidata · 🏴 Championship · **Menos de 6.5 córners de Southampton** @ **1.36** (Unibet) · prob 64% vs casas 67% · ventaja -13%
-
-- ❌ Valor: ventaja -13% (mín. 6% con la incertidumbre, máx. 30%)
-- ✅ Segmento «⚽ corners» sin pérdidas demostradas
-
-📊 **Escenarios** (goles esperados 1.77 - 1.29)  
-1 31% · X 29% · 2 40%  
-1X 60% · X2 69% · 12 71%  
-+1.5 82% · +2.5 59% · +3.5 37% · Ambos marcan 61%  
-Marcadores: 1-1 11% · 2-1 9% · 1-0 8% · 2-0 7%  
-🔎 **Claves**  
-• Forma: Southampton ❌➖❌✅❌ | West Ham ➖❌✅✅➖  
-• H2H: 27 desde 2011: 7V-8E-12D · 2.5 goles/partido · +2.5 en 52%  
-• Bajas: Southampton: 2 fuera, 1 duda (Flynn Downes, Welington); West Ham: 0 fuera, 4 duda  
-• Favorito de las casas: Southampton @ 2.55  
-📐 **Estadísticas esperadas**  
-Córners 6.0 - 5.2: total +10.5 55% · Southampton +6.5 39% · West Ham +4.5 55%  
-Tarjetas 1.6 - 2.5: total +4.5 38% · Southampton +2.5 22% · West Ham +2.5 44%  
-Faltas 9.1 - 12.4: total +22.5 41% · Southampton +11.5 22% · West Ham +11.5 58%  
-Tiros a puerta 4.7 - 4.6: total +8.5 56% · Southampton +4.5 49% · West Ham +3.5 65%  
-🧩 Crear apuesta: Menos de 2.5 tarjetas de Southampton + Menos de 11.5 faltas de Southampton + Más de 3.5 tiros a puerta de West Ham → prob. 41%, cuota justa 2.42 (solo vale si la casa paga más)  
-🚀 Combinada larga: Menos de 2.5 tarjetas de Southampton + Menos de 11.5 faltas de Southampton + Más de 3.5 tiros a puerta de West Ham + Menos de 6.5 córners de Southampton + Más de 2.5 goles → prob. 17%, cuota justa 5.89  
-🎯 Simulada (con cuota: Menos de 2.5 tarjetas de Southampton + Más de 2.5 goles): cuota Unibet aprox. 2.37 (producto de piernas) · prob. 46% · ventaja +9% → 1 u en la banca de simulación  
+Actualizado 29/12/2026 21:31 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Benfica vs Sp Lisbon — 29/12 · 21:45
 
@@ -2253,6 +2046,7 @@ Faltas 10.3 - 12.9: total +23.5 46% · Aston Villa +11.5 34% · Liverpool +12.5 
 Tiros a puerta 5.0 - 4.9: total +9.5 52% · Aston Villa +5.5 39% · Liverpool +4.5 52%  
 🧩 Crear apuesta: Menos de 11.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Aston Villa + Menos de 5.5 tiros a puerta de Aston Villa → prob. 27%, cuota justa 3.64 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 11.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Aston Villa + Menos de 5.5 tiros a puerta de Aston Villa + Más de 2.5 goles + Menos de 5.5 córners de Aston Villa → prob. 9%, cuota justa 10.55  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Aston Villa + Menos de 5.5 córners de Aston Villa): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 41% · ventaja +1%  
 
 ## Ipswich vs Chelsea — 30/12 · 21:15
 
@@ -2278,6 +2072,8 @@ Faltas 11.5 - 11.5: total +23.5 44% · Ipswich +11.5 47% · Chelsea +12.5 37%
 Tiros a puerta 3.5 - 5.4: total +9.5 40% · Ipswich +5.5 15% · Chelsea +4.5 60%  
 🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Ipswich + Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 5.5 tiros a puerta de Ipswich + Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich + Menos de 12.5 faltas de Chelsea + Más de 2.5 goles → prob. 16%, cuota justa 6.21  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 44% · ventaja +11% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich): cuota Unibet aprox. 2.19 (producto de piernas) · prob. 51% · ventaja +13% → 1 u en la banca de simulación  
 
 ## Estoril vs Alverca — 30/12 · 21:15
 
@@ -2285,6 +2081,468 @@ Tiros a puerta 3.5 - 5.4: total +9.5 40% · Ipswich +5.5 15% · Chelsea +4.5 60%
 
 - ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.40 - 1.30)  
+1 36% · X 29% · 2 35%  
+1X 65% · X2 64% · 12 71%  
++1.5 76% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Estoril ❌❌➖✅❌ | Alverca ➖✅✅❌❌  
+• H2H: 2 desde 2025: 1V-1E-0D · 3.5 goles/partido · +2.5 en 50%  
+• Bajas: Estoril: 5 fuera, 1 duda (Pedro Carvalho, Ferro, Antef Tsoungui); Alverca: 2 fuera, 2 duda (Davy Gui, Sabit Abdulai)  
+• Favorito de las casas: Estoril @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.5: total +9.5 54% · Estoril +5.5 45% · Alverca +4.5 45%  
+Tarjetas 2.3 - 2.3: total +5.5 31% · Estoril +2.5 40% · Alverca +2.5 40%  
+Faltas 12.1 - 14.4: total +26.5 48% · Estoril +13.5 33% · Alverca +13.5 57%  
+Tiros a puerta 4.6 - 4.2: total +8.5 50% · Estoril +4.5 47% · Alverca +4.5 40%  
+🧩 Crear apuesta: Menos de 5.5 tarjetas + Menos de 13.5 faltas de Estoril + Menos de 4.5 tiros a puerta de Alverca → prob. 29%, cuota justa 3.48 (solo vale si la casa paga más)  
+
+## Aston Villa vs Liverpool — 30/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Más de 7.5 córners** @ **1.16** (Unibet) · prob 80% vs casas 79% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.53 - 1.61)  
+1 39% · X 28% · 2 33%  
+1X 67% · X2 61% · 12 72%  
++1.5 83% · +2.5 61% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Aston Villa ✅➖✅✅✅ | Liverpool ✅❌➖✅➖  
+• H2H: 36 desde 2005: 6V-8E-22D · 3.1 goles/partido · +2.5 en 58%  
+• Bajas: Aston Villa: 4 fuera, 1 duda (V. Nilsson Lindeloef, Joao Gomes, Leon Goretzka); Liverpool: 5 fuera, 4 duda (Milos Kerkez, Conor Bradley, Hugo Ekitike)  
+• Favorito de las casas: Liverpool @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 5.3: total +10.5 47% · Aston Villa +5.5 40% · Liverpool +4.5 57%  
+Tarjetas 2.1 - 2.5: total +4.5 48% · Aston Villa +2.5 34% · Liverpool +2.5 46%  
+Faltas 10.3 - 12.9: total +23.5 46% · Aston Villa +11.5 34% · Liverpool +12.5 52%  
+Tiros a puerta 5.0 - 4.9: total +9.5 52% · Aston Villa +5.5 39% · Liverpool +4.5 52%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Aston Villa + Menos de 5.5 tiros a puerta de Aston Villa → prob. 27%, cuota justa 3.64 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Aston Villa + Menos de 5.5 tiros a puerta de Aston Villa + Más de 2.5 goles + Menos de 5.5 córners de Aston Villa → prob. 9%, cuota justa 10.55  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Aston Villa + Menos de 5.5 córners de Aston Villa): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 41% · ventaja +1%  
+
+## Aston Villa vs Liverpool — 30/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Menos de 11.5 córners** @ **1.54** (Unibet) · prob 62% vs casas 60% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.53 - 1.61)  
+1 39% · X 28% · 2 33%  
+1X 67% · X2 61% · 12 72%  
++1.5 83% · +2.5 61% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Aston Villa ✅➖✅✅✅ | Liverpool ✅❌➖✅➖  
+• H2H: 36 desde 2005: 6V-8E-22D · 3.1 goles/partido · +2.5 en 58%  
+• Bajas: Aston Villa: 4 fuera, 1 duda (V. Nilsson Lindeloef, Joao Gomes, Leon Goretzka); Liverpool: 5 fuera, 4 duda (Milos Kerkez, Conor Bradley, Hugo Ekitike)  
+• Favorito de las casas: Liverpool @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 5.3: total +10.5 47% · Aston Villa +5.5 40% · Liverpool +4.5 57%  
+Tarjetas 2.1 - 2.5: total +4.5 48% · Aston Villa +2.5 34% · Liverpool +2.5 46%  
+Faltas 10.3 - 12.9: total +23.5 46% · Aston Villa +11.5 34% · Liverpool +12.5 52%  
+Tiros a puerta 5.0 - 4.9: total +9.5 52% · Aston Villa +5.5 39% · Liverpool +4.5 52%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Aston Villa + Menos de 5.5 tiros a puerta de Aston Villa → prob. 27%, cuota justa 3.64 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Aston Villa + Menos de 5.5 tiros a puerta de Aston Villa + Más de 2.5 goles + Menos de 5.5 córners de Aston Villa → prob. 9%, cuota justa 10.55  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Aston Villa + Menos de 5.5 córners de Aston Villa): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 41% · ventaja +1%  
+
+## Aston Villa vs Liverpool — 30/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Más de 2.5 córners de Liverpool** @ **1.10** (Unibet) · prob 84% vs casas 83% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.53 - 1.61)  
+1 39% · X 28% · 2 33%  
+1X 67% · X2 61% · 12 72%  
++1.5 83% · +2.5 61% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Aston Villa ✅➖✅✅✅ | Liverpool ✅❌➖✅➖  
+• H2H: 36 desde 2005: 6V-8E-22D · 3.1 goles/partido · +2.5 en 58%  
+• Bajas: Aston Villa: 4 fuera, 1 duda (V. Nilsson Lindeloef, Joao Gomes, Leon Goretzka); Liverpool: 5 fuera, 4 duda (Milos Kerkez, Conor Bradley, Hugo Ekitike)  
+• Favorito de las casas: Liverpool @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 5.3: total +10.5 47% · Aston Villa +5.5 40% · Liverpool +4.5 57%  
+Tarjetas 2.1 - 2.5: total +4.5 48% · Aston Villa +2.5 34% · Liverpool +2.5 46%  
+Faltas 10.3 - 12.9: total +23.5 46% · Aston Villa +11.5 34% · Liverpool +12.5 52%  
+Tiros a puerta 5.0 - 4.9: total +9.5 52% · Aston Villa +5.5 39% · Liverpool +4.5 52%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Aston Villa + Menos de 5.5 tiros a puerta de Aston Villa → prob. 27%, cuota justa 3.64 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Aston Villa + Menos de 5.5 tiros a puerta de Aston Villa + Más de 2.5 goles + Menos de 5.5 córners de Aston Villa → prob. 9%, cuota justa 10.55  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Aston Villa + Menos de 5.5 córners de Aston Villa): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 41% · ventaja +1%  
+
+## Aston Villa vs Liverpool — 30/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Menos de 6.5 córners de Liverpool** @ **1.40** (Unibet) · prob 68% vs casas 66% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.53 - 1.61)  
+1 39% · X 28% · 2 33%  
+1X 67% · X2 61% · 12 72%  
++1.5 83% · +2.5 61% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Aston Villa ✅➖✅✅✅ | Liverpool ✅❌➖✅➖  
+• H2H: 36 desde 2005: 6V-8E-22D · 3.1 goles/partido · +2.5 en 58%  
+• Bajas: Aston Villa: 4 fuera, 1 duda (V. Nilsson Lindeloef, Joao Gomes, Leon Goretzka); Liverpool: 5 fuera, 4 duda (Milos Kerkez, Conor Bradley, Hugo Ekitike)  
+• Favorito de las casas: Liverpool @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 5.3: total +10.5 47% · Aston Villa +5.5 40% · Liverpool +4.5 57%  
+Tarjetas 2.1 - 2.5: total +4.5 48% · Aston Villa +2.5 34% · Liverpool +2.5 46%  
+Faltas 10.3 - 12.9: total +23.5 46% · Aston Villa +11.5 34% · Liverpool +12.5 52%  
+Tiros a puerta 5.0 - 4.9: total +9.5 52% · Aston Villa +5.5 39% · Liverpool +4.5 52%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Aston Villa + Menos de 5.5 tiros a puerta de Aston Villa → prob. 27%, cuota justa 3.64 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Aston Villa + Menos de 5.5 tiros a puerta de Aston Villa + Más de 2.5 goles + Menos de 5.5 córners de Aston Villa → prob. 9%, cuota justa 10.55  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Aston Villa + Menos de 5.5 córners de Aston Villa): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 41% · ventaja +1%  
+
+## Aston Villa vs Liverpool — 30/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Más de 2.5 córners de Aston Villa** @ **1.13** (Unibet) · prob 82% vs casas 81% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.53 - 1.61)  
+1 39% · X 28% · 2 33%  
+1X 67% · X2 61% · 12 72%  
++1.5 83% · +2.5 61% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Aston Villa ✅➖✅✅✅ | Liverpool ✅❌➖✅➖  
+• H2H: 36 desde 2005: 6V-8E-22D · 3.1 goles/partido · +2.5 en 58%  
+• Bajas: Aston Villa: 4 fuera, 1 duda (V. Nilsson Lindeloef, Joao Gomes, Leon Goretzka); Liverpool: 5 fuera, 4 duda (Milos Kerkez, Conor Bradley, Hugo Ekitike)  
+• Favorito de las casas: Liverpool @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 5.3: total +10.5 47% · Aston Villa +5.5 40% · Liverpool +4.5 57%  
+Tarjetas 2.1 - 2.5: total +4.5 48% · Aston Villa +2.5 34% · Liverpool +2.5 46%  
+Faltas 10.3 - 12.9: total +23.5 46% · Aston Villa +11.5 34% · Liverpool +12.5 52%  
+Tiros a puerta 5.0 - 4.9: total +9.5 52% · Aston Villa +5.5 39% · Liverpool +4.5 52%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Aston Villa + Menos de 5.5 tiros a puerta de Aston Villa → prob. 27%, cuota justa 3.64 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Aston Villa + Menos de 5.5 tiros a puerta de Aston Villa + Más de 2.5 goles + Menos de 5.5 córners de Aston Villa → prob. 9%, cuota justa 10.55  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Aston Villa + Menos de 5.5 córners de Aston Villa): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 41% · ventaja +1%  
+
+## Aston Villa vs Liverpool — 30/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Menos de 7.5 córners de Aston Villa** @ **1.19** (Unibet) · prob 80% vs casas 78% · ventaja -5%
+
+- ❌ Valor: ventaja -5% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.53 - 1.61)  
+1 39% · X 28% · 2 33%  
+1X 67% · X2 61% · 12 72%  
++1.5 83% · +2.5 61% · +3.5 38% · Ambos marcan 63%  
+Marcadores: 1-1 11% · 1-2 9% · 2-1 8% · 2-2 7%  
+🔎 **Claves**  
+• Forma: Aston Villa ✅➖✅✅✅ | Liverpool ✅❌➖✅➖  
+• H2H: 36 desde 2005: 6V-8E-22D · 3.1 goles/partido · +2.5 en 58%  
+• Bajas: Aston Villa: 4 fuera, 1 duda (V. Nilsson Lindeloef, Joao Gomes, Leon Goretzka); Liverpool: 5 fuera, 4 duda (Milos Kerkez, Conor Bradley, Hugo Ekitike)  
+• Favorito de las casas: Liverpool @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 5.3: total +10.5 47% · Aston Villa +5.5 40% · Liverpool +4.5 57%  
+Tarjetas 2.1 - 2.5: total +4.5 48% · Aston Villa +2.5 34% · Liverpool +2.5 46%  
+Faltas 10.3 - 12.9: total +23.5 46% · Aston Villa +11.5 34% · Liverpool +12.5 52%  
+Tiros a puerta 5.0 - 4.9: total +9.5 52% · Aston Villa +5.5 39% · Liverpool +4.5 52%  
+🧩 Crear apuesta: Menos de 11.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Aston Villa + Menos de 5.5 tiros a puerta de Aston Villa → prob. 27%, cuota justa 3.64 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 11.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Aston Villa + Menos de 5.5 tiros a puerta de Aston Villa + Más de 2.5 goles + Menos de 5.5 córners de Aston Villa → prob. 9%, cuota justa 10.55  
+🎯 No simulada (con cuota: Menos de 5.5 tiros a puerta de Aston Villa + Menos de 5.5 córners de Aston Villa): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 41% · ventaja +1%  
+
+## Ipswich vs Chelsea — 30/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Más de 6.5 córners** @ **1.14** (Unibet) · prob 81% vs casas 80% · ventaja -8%
+
+- ❌ Valor: ventaja -8% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 2.04)  
+1 18% · X 23% · 2 59%  
+1X 41% · X2 82% · 12 77%  
++1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 56%  
+Marcadores: 1-1 10% · 1-2 10% · 0-2 10% · 0-1 9%  
+🔎 **Claves**  
+• Forma: Ipswich ❌❌❌❌➖ | Chelsea ✅✅➖❌✅  
+• H2H: 2 desde 2024: 1V-1E-0D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Ipswich: 1 fuera, 2 duda (Exequiel Palacios); Chelsea: 6 fuera, 3 duda (Levi Colwill, Jorrel Hato, Emanuel Emegha)  
+• Favorito de las casas: Chelsea @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 3.9 - 5.6: total +10.5 36% · Ipswich +5.5 22% · Chelsea +4.5 61%  
+Tarjetas 2.1 - 2.4: total +4.5 45% · Ipswich +2.5 34% · Chelsea +2.5 43%  
+Faltas 11.5 - 11.5: total +23.5 44% · Ipswich +11.5 47% · Chelsea +12.5 37%  
+Tiros a puerta 3.5 - 5.4: total +9.5 40% · Ipswich +5.5 15% · Chelsea +4.5 60%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Ipswich + Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Ipswich + Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich + Menos de 12.5 faltas de Chelsea + Más de 2.5 goles → prob. 16%, cuota justa 6.21  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 44% · ventaja +11% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich): cuota Unibet aprox. 2.19 (producto de piernas) · prob. 51% · ventaja +13% → 1 u en la banca de simulación  
+
+## Ipswich vs Chelsea — 30/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Menos de 10.5 córners** @ **1.54** (Unibet) · prob 62% vs casas 60% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 2.04)  
+1 18% · X 23% · 2 59%  
+1X 41% · X2 82% · 12 77%  
++1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 56%  
+Marcadores: 1-1 10% · 1-2 10% · 0-2 10% · 0-1 9%  
+🔎 **Claves**  
+• Forma: Ipswich ❌❌❌❌➖ | Chelsea ✅✅➖❌✅  
+• H2H: 2 desde 2024: 1V-1E-0D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Ipswich: 1 fuera, 2 duda (Exequiel Palacios); Chelsea: 6 fuera, 3 duda (Levi Colwill, Jorrel Hato, Emanuel Emegha)  
+• Favorito de las casas: Chelsea @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 3.9 - 5.6: total +10.5 36% · Ipswich +5.5 22% · Chelsea +4.5 61%  
+Tarjetas 2.1 - 2.4: total +4.5 45% · Ipswich +2.5 34% · Chelsea +2.5 43%  
+Faltas 11.5 - 11.5: total +23.5 44% · Ipswich +11.5 47% · Chelsea +12.5 37%  
+Tiros a puerta 3.5 - 5.4: total +9.5 40% · Ipswich +5.5 15% · Chelsea +4.5 60%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Ipswich + Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Ipswich + Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich + Menos de 12.5 faltas de Chelsea + Más de 2.5 goles → prob. 16%, cuota justa 6.21  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 44% · ventaja +11% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich): cuota Unibet aprox. 2.19 (producto de piernas) · prob. 51% · ventaja +13% → 1 u en la banca de simulación  
+
+## Ipswich vs Chelsea — 30/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Más de 2.5 córners de Chelsea** @ **1.09** (Unibet) · prob 86% vs casas 85% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 2.04)  
+1 18% · X 23% · 2 59%  
+1X 41% · X2 82% · 12 77%  
++1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 56%  
+Marcadores: 1-1 10% · 1-2 10% · 0-2 10% · 0-1 9%  
+🔎 **Claves**  
+• Forma: Ipswich ❌❌❌❌➖ | Chelsea ✅✅➖❌✅  
+• H2H: 2 desde 2024: 1V-1E-0D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Ipswich: 1 fuera, 2 duda (Exequiel Palacios); Chelsea: 6 fuera, 3 duda (Levi Colwill, Jorrel Hato, Emanuel Emegha)  
+• Favorito de las casas: Chelsea @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 3.9 - 5.6: total +10.5 36% · Ipswich +5.5 22% · Chelsea +4.5 61%  
+Tarjetas 2.1 - 2.4: total +4.5 45% · Ipswich +2.5 34% · Chelsea +2.5 43%  
+Faltas 11.5 - 11.5: total +23.5 44% · Ipswich +11.5 47% · Chelsea +12.5 37%  
+Tiros a puerta 3.5 - 5.4: total +9.5 40% · Ipswich +5.5 15% · Chelsea +4.5 60%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Ipswich + Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Ipswich + Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich + Menos de 12.5 faltas de Chelsea + Más de 2.5 goles → prob. 16%, cuota justa 6.21  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 44% · ventaja +11% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich): cuota Unibet aprox. 2.19 (producto de piernas) · prob. 51% · ventaja +13% → 1 u en la banca de simulación  
+
+## Ipswich vs Chelsea — 30/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Menos de 6.5 córners de Chelsea** @ **1.47** (Unibet) · prob 64% vs casas 63% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 2.04)  
+1 18% · X 23% · 2 59%  
+1X 41% · X2 82% · 12 77%  
++1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 56%  
+Marcadores: 1-1 10% · 1-2 10% · 0-2 10% · 0-1 9%  
+🔎 **Claves**  
+• Forma: Ipswich ❌❌❌❌➖ | Chelsea ✅✅➖❌✅  
+• H2H: 2 desde 2024: 1V-1E-0D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Ipswich: 1 fuera, 2 duda (Exequiel Palacios); Chelsea: 6 fuera, 3 duda (Levi Colwill, Jorrel Hato, Emanuel Emegha)  
+• Favorito de las casas: Chelsea @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 3.9 - 5.6: total +10.5 36% · Ipswich +5.5 22% · Chelsea +4.5 61%  
+Tarjetas 2.1 - 2.4: total +4.5 45% · Ipswich +2.5 34% · Chelsea +2.5 43%  
+Faltas 11.5 - 11.5: total +23.5 44% · Ipswich +11.5 47% · Chelsea +12.5 37%  
+Tiros a puerta 3.5 - 5.4: total +9.5 40% · Ipswich +5.5 15% · Chelsea +4.5 60%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Ipswich + Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Ipswich + Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich + Menos de 12.5 faltas de Chelsea + Más de 2.5 goles → prob. 16%, cuota justa 6.21  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 44% · ventaja +11% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich): cuota Unibet aprox. 2.19 (producto de piernas) · prob. 51% · ventaja +13% → 1 u en la banca de simulación  
+
+## Ipswich vs Chelsea — 30/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Más de 1.5 córners de Ipswich** @ **1.10** (Unibet) · prob 84% vs casas 83% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 2.04)  
+1 18% · X 23% · 2 59%  
+1X 41% · X2 82% · 12 77%  
++1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 56%  
+Marcadores: 1-1 10% · 1-2 10% · 0-2 10% · 0-1 9%  
+🔎 **Claves**  
+• Forma: Ipswich ❌❌❌❌➖ | Chelsea ✅✅➖❌✅  
+• H2H: 2 desde 2024: 1V-1E-0D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Ipswich: 1 fuera, 2 duda (Exequiel Palacios); Chelsea: 6 fuera, 3 duda (Levi Colwill, Jorrel Hato, Emanuel Emegha)  
+• Favorito de las casas: Chelsea @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 3.9 - 5.6: total +10.5 36% · Ipswich +5.5 22% · Chelsea +4.5 61%  
+Tarjetas 2.1 - 2.4: total +4.5 45% · Ipswich +2.5 34% · Chelsea +2.5 43%  
+Faltas 11.5 - 11.5: total +23.5 44% · Ipswich +11.5 47% · Chelsea +12.5 37%  
+Tiros a puerta 3.5 - 5.4: total +9.5 40% · Ipswich +5.5 15% · Chelsea +4.5 60%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Ipswich + Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Ipswich + Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich + Menos de 12.5 faltas de Chelsea + Más de 2.5 goles → prob. 16%, cuota justa 6.21  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 44% · ventaja +11% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich): cuota Unibet aprox. 2.19 (producto de piernas) · prob. 51% · ventaja +13% → 1 u en la banca de simulación  
+
+## Ipswich vs Chelsea — 30/12 · 21:15
+
+👀 candidata · 🏴 Premier League · **Menos de 4.5 córners de Ipswich** @ **1.48** (Unibet) · prob 64% vs casas 62% · ventaja -6%
+
+- ❌ Valor: ventaja -6% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.01 - 2.04)  
+1 18% · X 23% · 2 59%  
+1X 41% · X2 82% · 12 77%  
++1.5 81% · +2.5 59% · +3.5 36% · Ambos marcan 56%  
+Marcadores: 1-1 10% · 1-2 10% · 0-2 10% · 0-1 9%  
+🔎 **Claves**  
+• Forma: Ipswich ❌❌❌❌➖ | Chelsea ✅✅➖❌✅  
+• H2H: 2 desde 2024: 1V-1E-0D · 3.0 goles/partido · +2.5 en 50%  
+• Bajas: Ipswich: 1 fuera, 2 duda (Exequiel Palacios); Chelsea: 6 fuera, 3 duda (Levi Colwill, Jorrel Hato, Emanuel Emegha)  
+• Favorito de las casas: Chelsea @ 1.67  
+📐 **Estadísticas esperadas**  
+Córners 3.9 - 5.6: total +10.5 36% · Ipswich +5.5 22% · Chelsea +4.5 61%  
+Tarjetas 2.1 - 2.4: total +4.5 45% · Ipswich +2.5 34% · Chelsea +2.5 43%  
+Faltas 11.5 - 11.5: total +23.5 44% · Ipswich +11.5 47% · Chelsea +12.5 37%  
+Tiros a puerta 3.5 - 5.4: total +9.5 40% · Ipswich +5.5 15% · Chelsea +4.5 60%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Ipswich + Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich → prob. 44%, cuota justa 2.26 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Ipswich + Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich + Menos de 12.5 faltas de Chelsea + Más de 2.5 goles → prob. 16%, cuota justa 6.21  
+🎯 Simulada (crear apuesta): cuota Unibet aprox. 2.50 (producto de piernas) · prob. 44% · ventaja +11% → 1 u en la banca de simulación  
+🎯 Simulada (con cuota: Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich): cuota Unibet aprox. 2.19 (producto de piernas) · prob. 51% · ventaja +13% → 1 u en la banca de simulación  
+
+## Estoril vs Alverca — 30/12 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 3.5 córners de Estoril** @ **1.37** (Unibet) · prob 70% vs casas 67% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.40 - 1.30)  
+1 36% · X 29% · 2 35%  
+1X 65% · X2 64% · 12 71%  
++1.5 76% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Estoril ❌❌➖✅❌ | Alverca ➖✅✅❌❌  
+• H2H: 2 desde 2025: 1V-1E-0D · 3.5 goles/partido · +2.5 en 50%  
+• Bajas: Estoril: 5 fuera, 1 duda (Pedro Carvalho, Ferro, Antef Tsoungui); Alverca: 2 fuera, 2 duda (Davy Gui, Sabit Abdulai)  
+• Favorito de las casas: Estoril @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.5: total +9.5 54% · Estoril +5.5 45% · Alverca +4.5 45%  
+Tarjetas 2.3 - 2.3: total +5.5 31% · Estoril +2.5 40% · Alverca +2.5 40%  
+Faltas 12.1 - 14.4: total +26.5 48% · Estoril +13.5 33% · Alverca +13.5 57%  
+Tiros a puerta 4.6 - 4.2: total +8.5 50% · Estoril +4.5 47% · Alverca +4.5 40%  
+🧩 Crear apuesta: Menos de 5.5 tarjetas + Menos de 13.5 faltas de Estoril + Menos de 4.5 tiros a puerta de Alverca → prob. 29%, cuota justa 3.48 (solo vale si la casa paga más)  
+
+## Estoril vs Alverca — 30/12 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 6.5 córners de Estoril** @ **1.30** (Unibet) · prob 69% vs casas 70% · ventaja -11%
+
+- ❌ Valor: ventaja -11% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.40 - 1.30)  
+1 36% · X 29% · 2 35%  
+1X 65% · X2 64% · 12 71%  
++1.5 76% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Estoril ❌❌➖✅❌ | Alverca ➖✅✅❌❌  
+• H2H: 2 desde 2025: 1V-1E-0D · 3.5 goles/partido · +2.5 en 50%  
+• Bajas: Estoril: 5 fuera, 1 duda (Pedro Carvalho, Ferro, Antef Tsoungui); Alverca: 2 fuera, 2 duda (Davy Gui, Sabit Abdulai)  
+• Favorito de las casas: Estoril @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.5: total +9.5 54% · Estoril +5.5 45% · Alverca +4.5 45%  
+Tarjetas 2.3 - 2.3: total +5.5 31% · Estoril +2.5 40% · Alverca +2.5 40%  
+Faltas 12.1 - 14.4: total +26.5 48% · Estoril +13.5 33% · Alverca +13.5 57%  
+Tiros a puerta 4.6 - 4.2: total +8.5 50% · Estoril +4.5 47% · Alverca +4.5 40%  
+🧩 Crear apuesta: Menos de 5.5 tarjetas + Menos de 13.5 faltas de Estoril + Menos de 4.5 tiros a puerta de Alverca → prob. 29%, cuota justa 3.48 (solo vale si la casa paga más)  
+
+## Estoril vs Alverca — 30/12 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 7.5 córners** @ **1.25** (Unibet) · prob 74% vs casas 73% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.40 - 1.30)  
+1 36% · X 29% · 2 35%  
+1X 65% · X2 64% · 12 71%  
++1.5 76% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Estoril ❌❌➖✅❌ | Alverca ➖✅✅❌❌  
+• H2H: 2 desde 2025: 1V-1E-0D · 3.5 goles/partido · +2.5 en 50%  
+• Bajas: Estoril: 5 fuera, 1 duda (Pedro Carvalho, Ferro, Antef Tsoungui); Alverca: 2 fuera, 2 duda (Davy Gui, Sabit Abdulai)  
+• Favorito de las casas: Estoril @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.5: total +9.5 54% · Estoril +5.5 45% · Alverca +4.5 45%  
+Tarjetas 2.3 - 2.3: total +5.5 31% · Estoril +2.5 40% · Alverca +2.5 40%  
+Faltas 12.1 - 14.4: total +26.5 48% · Estoril +13.5 33% · Alverca +13.5 57%  
+Tiros a puerta 4.6 - 4.2: total +8.5 50% · Estoril +4.5 47% · Alverca +4.5 40%  
+🧩 Crear apuesta: Menos de 5.5 tarjetas + Menos de 13.5 faltas de Estoril + Menos de 4.5 tiros a puerta de Alverca → prob. 29%, cuota justa 3.48 (solo vale si la casa paga más)  
+
+## Estoril vs Alverca — 30/12 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 12.5 córners** @ **1.22** (Unibet) · prob 76% vs casas 75% · ventaja -7%
+
+- ❌ Valor: ventaja -7% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.40 - 1.30)  
+1 36% · X 29% · 2 35%  
+1X 65% · X2 64% · 12 71%  
++1.5 76% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Estoril ❌❌➖✅❌ | Alverca ➖✅✅❌❌  
+• H2H: 2 desde 2025: 1V-1E-0D · 3.5 goles/partido · +2.5 en 50%  
+• Bajas: Estoril: 5 fuera, 1 duda (Pedro Carvalho, Ferro, Antef Tsoungui); Alverca: 2 fuera, 2 duda (Davy Gui, Sabit Abdulai)  
+• Favorito de las casas: Estoril @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.5: total +9.5 54% · Estoril +5.5 45% · Alverca +4.5 45%  
+Tarjetas 2.3 - 2.3: total +5.5 31% · Estoril +2.5 40% · Alverca +2.5 40%  
+Faltas 12.1 - 14.4: total +26.5 48% · Estoril +13.5 33% · Alverca +13.5 57%  
+Tiros a puerta 4.6 - 4.2: total +8.5 50% · Estoril +4.5 47% · Alverca +4.5 40%  
+🧩 Crear apuesta: Menos de 5.5 tarjetas + Menos de 13.5 faltas de Estoril + Menos de 4.5 tiros a puerta de Alverca → prob. 29%, cuota justa 3.48 (solo vale si la casa paga más)  
+
+## Estoril vs Alverca — 30/12 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Más de 3.5 córners de Alverca** @ **1.44** (Unibet) · prob 63% vs casas 64% · ventaja -10%
+
+- ❌ Valor: ventaja -10% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.40 - 1.30)  
+1 36% · X 29% · 2 35%  
+1X 65% · X2 64% · 12 71%  
++1.5 76% · +2.5 50% · +3.5 28% · Ambos marcan 55%  
+Marcadores: 1-1 13% · 1-0 9% · 2-1 9% · 0-1 8%  
+🔎 **Claves**  
+• Forma: Estoril ❌❌➖✅❌ | Alverca ➖✅✅❌❌  
+• H2H: 2 desde 2025: 1V-1E-0D · 3.5 goles/partido · +2.5 en 50%  
+• Bajas: Estoril: 5 fuera, 1 duda (Pedro Carvalho, Ferro, Antef Tsoungui); Alverca: 2 fuera, 2 duda (Davy Gui, Sabit Abdulai)  
+• Favorito de las casas: Estoril @ 2.50  
+📐 **Estadísticas esperadas**  
+Córners 5.5 - 4.5: total +9.5 54% · Estoril +5.5 45% · Alverca +4.5 45%  
+Tarjetas 2.3 - 2.3: total +5.5 31% · Estoril +2.5 40% · Alverca +2.5 40%  
+Faltas 12.1 - 14.4: total +26.5 48% · Estoril +13.5 33% · Alverca +13.5 57%  
+Tiros a puerta 4.6 - 4.2: total +8.5 50% · Estoril +4.5 47% · Alverca +4.5 40%  
+🧩 Crear apuesta: Menos de 5.5 tarjetas + Menos de 13.5 faltas de Estoril + Menos de 4.5 tiros a puerta de Alverca → prob. 29%, cuota justa 3.48 (solo vale si la casa paga más)  
+
+## Estoril vs Alverca — 30/12 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Menos de 5.5 córners de Alverca** @ **1.45** (Unibet) · prob 66% vs casas 63% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 6% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ corners» sin pérdidas demostradas
 
 📊 **Escenarios** (goles esperados 1.40 - 1.30)  
 1 36% · X 29% · 2 35%  
