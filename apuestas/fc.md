@@ -1,44 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/12/2026 16:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/12/2026 16:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## ramzes vs Shinobu — 29/12 · 16:50
+## Linox vs Firminho — 29/12 · 17:01
 
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana ramzes** @ **3.00** (Unibet) · prob 50% vs casas 29% · ventaja +49%
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Linox** @ **2.85** (Unibet) · prob 37% vs casas 31% · ventaja +6%
 
-- ❌ Valor: ventaja +49% (mín. 20% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 121.499 partidos)  
-Goles esperados: ramzes 3.01 · Shinobu 2.46  
-Ganador: ramzes 50% · empate 19% · Shinobu 31%  
-Total: más de 5.5 goles 47% · menos 53%  
-Hándicap ramzes: −1.5 34% · −2.5 20%  
+📊 **Escenarios** (Poisson por jugador, 121.525 partidos)  
+Goles esperados: Linox 2.80 · Firminho 2.93  
+Ganador: Linox 37% · empate 19% · Firminho 43%  
+Total: más de 5.5 goles 51% · menos 49%  
+Hándicap Firminho: −1.5 28% · −2.5 15%  
 🔎 **Claves**  
-• Forma: ramzes ❌✅❌❌❌ | Shinobu ❌❌✅❌❌  
-• Partidos: ramzes 1735 | Shinobu 2598  
-• Liga: Eredivisie  
-• Unibet: 1 3.00 · X 4.60 · 2 1.68 (sin margen 29%/19%/52%) · ventaja +49%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.00 (+49%) · Paf España 3.00 (+49%)  
-
-## llulle vs hit — 29/12 · 16:52
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana hit** @ **2.16** (Unibet) · prob 49% vs casas 40% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 121.499 partidos)  
-Goles esperados: llulle 1.90 · hit 2.40  
-Ganador: llulle 29% · empate 22% · hit 49%  
-Total: más de 4.5 goles 43% · menos 57%  
-Hándicap hit: −1.5 30% · −2.5 16%  
-🔎 **Claves**  
-• Forma: llulle ➖❌➖❌➖ | hit ➖➖✅✅❌  
-• Partidos: llulle 1466 | hit 1199  
-• Liga: Champions League B  
-• Unibet: 1 2.35 · X 3.85 · 2 2.16 (sin margen 37%/23%/40%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.16 (+7%) · Paf España 2.16 (+7%)  
+• Forma: Linox ➖✅✅❌❌ | Firminho ❌✅❌✅❌  
+• Partidos: Linox 1441 | Firminho 1596  
+• Liga: Europa League  
+• Unibet: 1 2.85 · X 4.10 · 2 1.82 (sin margen 31%/21%/48%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.85 (+6%) · Paf España 2.85 (+6%)  
 
 ## Shinobu vs CIDCUDI — 29/12 · 17:02
 
@@ -58,4 +39,23 @@ Hándicap Shinobu: −1.5 38% · −2.5 23%
 • Liga: Eredivisie  
 • Unibet: 1 1.87 · X 5.00 · 2 2.45 (sin margen 47%/17%/36%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 1.87 (+10%) · Paf España 1.87 (+10%)  
+
+## ramzes vs kanufriev — 29/12 · 17:14
+
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana ramzes** @ **3.45** (Unibet) · prob 41% vs casas 25% · ventaja +40%
+
+- ❌ Valor: ventaja +40% (mín. 18% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 121.525 partidos)  
+Goles esperados: ramzes 3.06 · kanufriev 3.01  
+Ganador: ramzes 41% · empate 19% · kanufriev 41%  
+Total: más de 6.5 goles 41% · menos 59%  
+Hándicap ramzes: −1.5 27% · −2.5 16%  
+🔎 **Claves**  
+• Forma: ramzes ✅❌❌❌✅ | kanufriev ✅❌✅❌✅  
+• Partidos: ramzes 1736 | kanufriev 959  
+• Liga: Eredivisie  
+• Unibet: 1 3.45 · X 4.60 · 2 1.58 (sin margen 25%/19%/56%) · ventaja +40%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.45 (+40%) · Paf España 3.45 (+40%)  
 
