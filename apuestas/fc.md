@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/12/2026 17:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/12/2026 17:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Shinobu vs kanufriev — 29/12 · 17:38
+## hit vs llulle — 29/12 · 18:02
 
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **6.50** (Unibet) · prob 19% vs casas 13% · ventaja +25%
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana hit** @ **2.35** (Unibet) · prob 49% vs casas 37% · ventaja +15%
 
-- ✅ Valor: ventaja +25% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 121.555 partidos)  
-Goles esperados: Shinobu 2.37 · kanufriev 2.94  
-Ganador: Shinobu 28% · empate 19% · kanufriev 52%  
-Total: más de 5.5 goles 44% · menos 56%  
-Hándicap kanufriev: −1.5 34% · −2.5 19%  
-🔎 **Claves**  
-• Forma: Shinobu ❌❌❌❌➖ | kanufriev ✅❌✅✅✅  
-• Partidos: Shinobu 2601 | kanufriev 961  
-• Liga: Eredivisie  
-• Unibet: 1 3.30 · X 6.50 · 2 1.43 (sin margen 26%/13%/60%) · ventaja +25%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.50 (+25%) · Paf España 6.50 (+25%)  
-
-## Bjela vs vivienne — 29/12 · 17:44
-
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana vivienne** @ **2.75** (Unibet) · prob 39% vs casas 32% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 121.555 partidos)  
-Goles esperados: Bjela 2.50 · vivienne 2.53  
-Ganador: Bjela 40% · empate 21% · vivienne 39%  
-Total: más de 5.5 goles 39% · menos 61%  
-Hándicap vivienne: −1.5 25% · −2.5 13%  
+📊 **Escenarios** (Poisson por jugador, 121.573 partidos)  
+Goles esperados: hit 2.47 · llulle 2.01  
+Ganador: hit 49% · empate 21% · llulle 30%  
+Total: más de 4.5 goles 46% · menos 54%  
+Hándicap hit: −1.5 30% · −2.5 16%  
 🔎 **Claves**  
-• Forma: Bjela ❌❌✅❌➖ | vivienne ✅❌✅✅➖  
-• Partidos: Bjela 1420 | vivienne 1410  
-• Liga: World Cup B  
-• Unibet: 1 1.81 · X 4.35 · 2 2.75 (sin margen 48%/20%/32%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.75 (+7%) · Paf España 2.75 (+7%)  
+• Forma: hit ❌➖✅❌✅ | llulle ❌✅❌✅❌  
+• Partidos: hit 1203 | llulle 1471  
+• Liga: Super Lig  
+• Unibet: 1 2.35 · X 3.85 · 2 2.16 (sin margen 37%/23%/40%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.35 (+15%) · Paf España 2.35 (+15%)  
+
+## Firminho vs Linox — 29/12 · 18:11
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana Linox** @ **2.88** (Unibet) · prob 38% vs casas 30% · ventaja +8%
+
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 121.573 partidos)  
+Goles esperados: Firminho 2.88 · Linox 2.78  
+Ganador: Firminho 43% · empate 19% · Linox 38%  
+Total: más de 5.5 goles 50% · menos 50%  
+Hándicap Firminho: −1.5 27% · −2.5 15%  
+🔎 **Claves**  
+• Forma: Firminho ❌❌✅✅❌ | Linox ❌❌❌❌✅  
+• Partidos: Firminho 1600 | Linox 1444  
+• Liga: Champions League A  
+• Unibet: 1 1.81 · X 4.10 · 2 2.88 (sin margen 48%/21%/30%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.88 (+8%) · Paf España 2.88 (+8%)  
+
+## Animal vs hit — 29/12 · 18:14
+
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Animal** @ **2.75** (Unibet) · prob 41% vs casas 32% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 121.573 partidos)  
+Goles esperados: Animal 2.99 · hit 2.94  
+Ganador: Animal 41% · empate 19% · hit 40%  
+Total: más de 5.5 goles 54% · menos 46%  
+Hándicap Animal: −1.5 27% · −2.5 15%  
+🔎 **Claves**  
+• Forma: Animal ✅❌✅✅✅ | hit ❌➖✅❌✅  
+• Partidos: Animal 1373 | hit 1203  
+• Liga: Super Lig  
+• Unibet: 1 2.75 · X 2.90 · 2 2.25 (sin margen 32%/30%/39%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.75 (+12%) · Paf España 2.75 (+12%)  
 
