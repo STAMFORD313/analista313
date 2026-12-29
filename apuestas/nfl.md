@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 29/12/2026 23:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Clemson Tigers vs Oklahoma State Cowboys — 29/12 · 23:30
-
-👀 candidata · 🏈 NCAA Football · **Más de 51.5 puntos** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **54.5** puntos · línea 51.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Clemson Tigers ✅❌✅❌✅ | Oklahoma State Cowboys ✅✅❌✅❌  
-• H2H: sin precedentes  
-• Bajas: Clemson Tigers: sin bajas; Oklahoma State Cowboys: sin bajas  
-
-## Clemson Tigers vs Oklahoma State Cowboys — 29/12 · 23:30
-
-👀 candidata · 🏈 NCAA Football · **Clemson Tigers -2.5** @ **1.93** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Clemson Tigers cubre -2.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Clemson Tigers ✅❌✅❌✅ | Oklahoma State Cowboys ✅✅❌✅❌  
-• H2H: sin precedentes  
-• Bajas: Clemson Tigers: sin bajas; Oklahoma State Cowboys: sin bajas  
-
-## Clemson Tigers vs Oklahoma State Cowboys — 29/12 · 23:30
-
-👀 candidata · 🏈 NCAA Football · **Gana Clemson Tigers** @ **1.77** (DraftKings) · prob 54% vs casas 54% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Clemson Tigers 81% · Gana Oklahoma State Cowboys 19%  
-Casas: Clemson Tigers 54% · Oklahoma State Cowboys 46%  
-Hándicap CLEM -2.5 · Total puntos 51.5  
-🔎 **Claves**  
-• Forma: Clemson Tigers ✅❌✅❌✅ | Oklahoma State Cowboys ✅✅❌✅❌  
-• H2H: sin precedentes  
-• Bajas: Clemson Tigers: sin bajas; Oklahoma State Cowboys: sin bajas  
-• Favorito de las casas: Clemson Tigers @ 1.77  
+Actualizado 29/12/2026 23:32 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Oregon Ducks vs Houston Cougars — 30/12 · 03:00
 
