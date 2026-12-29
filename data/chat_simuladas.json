@@ -6930,5 +6930,38 @@
   "estado": "perdida",
   "avisada": true,
   "rev": 2
+ },
+ {
+  "id": "20261229070327417336",
+  "creada": "2026-12-29 07:03:27.417377+00:00",
+  "titulo": "Barrido · Combinada cuota 6.0",
+  "legs": [
+   {
+    "code": null,
+    "start": "2026-12-29 08:45:00+00:00",
+    "home": "Melbourne Victory",
+    "away": "Wellington Phoenix",
+    "txt": "Gana Melbourne Victory",
+    "odds": 2.55,
+    "p": 0.4042
+   },
+   {
+    "src": "espn:nhl",
+    "side": "A",
+    "code": null,
+    "start": "2026-12-30 00:00:00+00:00",
+    "home": "Tampa Bay Lightning",
+    "away": "Nashville Predators",
+    "txt": "Gana Nashville Predators",
+    "odds": 2.36,
+    "p": 0.4488
+   }
+  ],
+  "odds": 6.02,
+  "p": 0.18140496,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
