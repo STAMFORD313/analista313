@@ -627,9 +627,6 @@
   "E0|2026-12-30|Aston Villa|Liverpool",
   "E0|2026-12-30|Ipswich|Chelsea",
   "P1|2026-12-30|Estoril|Alverca",
-  "fc|2443911",
-  "fc|2443932",
-  "fc|2443927",
   "fc|2443850",
   "fc|2445054",
   "fc|2444852",
@@ -1629,7 +1626,10 @@
   "fc|2455990",
   "fc|2456253",
   "fc|2456254",
-  "fc|2456257"
+  "fc|2456257",
+  "fc|2455579",
+  "fc|2455998",
+  "fc|2455577"
  ],
  "signals": [
   {
@@ -28129,7 +28129,11 @@
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "2-4",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "key": "vp|2026-12-29|Al Wehdat|Al-Jazeera Amman",
@@ -28170,23 +28174,114 @@
    "start": "2026-12-29T14:28:00+00:00",
    "league": "🎮⚽ FC 27 · LaLiga",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 121.409 partidos)",
-    "Goles esperados: DaVa 3.22 · Jekunam 2.14",
-    "Ganador: DaVa 62% · empate 17% · Jekunam 20%",
-    "Total: más de 5.5 goles 45% · menos 55%",
-    "Hándicap DaVa: −1.5 42% · −2.5 26%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: DaVa ✅✅✅➖✅ | Jekunam ❌❌✅✅➖",
-    "• Partidos: DaVa 2082 | Jekunam 1941",
-    "• Liga: LaLiga",
-    "• Unibet: 1 1.74 · X 3.20 · 2 3.85 (sin margen 50%/27%/23%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.74 (+8%) · Paf España 1.74 (+8%)"
-   ],
    "context": "EA FC Esoccer Battle DaVa vs Jekunam (LaLiga): goles esperados 3.22-2.14, 1X2 62%/17%/20%. Sin cuotas de casa.",
    "captured": "2026-12-29T13:57",
    "version": "c95b5eb",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "ramzes",
+   "odds": 3.2,
+   "book": "Unibet",
+   "implied": 0.274,
+   "edge": 0.418,
+   "sin_stake": true,
+   "p": 0.443,
+   "key": "fc|2455579",
+   "match": "kanufriev vs ramzes",
+   "start": "2026-12-29T15:04:00+00:00",
+   "league": "🎮⚽ FC 27 · Eredivisie",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 121.441 partidos)",
+    "Goles esperados: kanufriev 2.91 · ramzes 3.17",
+    "Ganador: kanufriev 37% · empate 19% · ramzes 44%",
+    "Total: más de 6.5 goles 41% · menos 59%",
+    "Hándicap ramzes: −1.5 30% · −2.5 18%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: kanufriev ❌✅❌✅✅ | ramzes ✅➖❌❌❌",
+    "• Partidos: kanufriev 954 | ramzes 1731",
+    "• Liga: Eredivisie",
+    "• Unibet: 1 1.62 · X 4.70 · 2 3.20 (sin margen 54%/19%/27%) · ventaja +42%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 3.20 (+42%) · Paf España 3.20 (+42%)"
+   ],
+   "context": "EA FC Esoccer Battle kanufriev vs ramzes (Eredivisie): goles esperados 2.91-3.17, 1X2 37%/19%/44%. Sin cuotas de casa.",
+   "captured": "2026-12-29T14:29",
+   "version": "d7f2288",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "Animal",
+   "odds": 2.85,
+   "book": "Unibet",
+   "implied": 0.305,
+   "edge": 0.175,
+   "sin_stake": true,
+   "p": 0.412,
+   "key": "fc|2455998",
+   "match": "Animal vs hit",
+   "start": "2026-12-29T15:04:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 121.441 partidos)",
+    "Goles esperados: Animal 2.85 · hit 2.78",
+    "Ganador: Animal 41% · empate 19% · hit 39%",
+    "Total: más de 5.5 goles 49% · menos 51%",
+    "Hándicap Animal: −1.5 27% · −2.5 15%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Animal ➖✅✅❌➖ | hit ❌➖✅➖➖",
+    "• Partidos: Animal 1365 | hit 1195",
+    "• Liga: Champions League B",
+    "• Unibet: 1 2.85 · X 3.00 · 2 2.14 (sin margen 30%/29%/41%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.85 (+17%) · Paf España 2.85 (+17%)"
+   ],
+   "context": "EA FC Esoccer Battle Animal vs hit (Champions League B): goles esperados 2.85-2.78, 1X2 41%/19%/39%. Sin cuotas de casa.",
+   "captured": "2026-12-29T14:29",
+   "version": "d7f2288",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Shinobu",
+   "odds": 1.84,
+   "book": "Unibet",
+   "implied": 0.476,
+   "edge": 0.106,
+   "sin_stake": true,
+   "p": 0.601,
+   "key": "fc|2455577",
+   "match": "CIDCUDI vs Shinobu",
+   "start": "2026-12-29T14:52:00+00:00",
+   "league": "🎮⚽ FC 27 · Eredivisie",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 121.441 partidos)",
+    "Goles esperados: CIDCUDI 2.28 · Shinobu 3.22",
+    "Ganador: CIDCUDI 22% · empate 18% · Shinobu 60%",
+    "Total: más de 5.5 goles 47% · menos 53%",
+    "Hándicap Shinobu: −1.5 40% · −2.5 24%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: CIDCUDI ❌➖❌❌❌ | Shinobu ❌❌✅✅❌",
+    "• Partidos: CIDCUDI 813 | Shinobu 2594",
+    "• Liga: Eredivisie",
+    "• Unibet: 1 2.45 · X 5.25 · 2 1.84 (sin margen 36%/17%/48%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 1.84 (+11%) · Paf España 1.84 (+11%)"
+   ],
+   "context": "EA FC Esoccer Battle CIDCUDI vs Shinobu (Eredivisie): goles esperados 2.28-3.22, 1X2 22%/18%/60%. Sin cuotas de casa.",
+   "captured": "2026-12-29T14:29",
+   "version": "d7f2288",
    "bajas": "",
    "considered": true,
    "placed": false
@@ -30695,7 +30790,8 @@
      "line": 4.5,
      "text": "Menos de 4.5 córners de Cardiff"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "E0|2026-12-29|Everton|Man City": {
    "match": "Everton vs Man City",
@@ -30956,7 +31052,8 @@
      "line": 2.5,
      "text": "Más de 2.5 goles"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "P1|2026-12-29|Benfica|Sp Lisbon": {
    "match": "Benfica vs Sp Lisbon",
@@ -31108,7 +31205,8 @@
      "line": 2.5,
      "text": "Más de 2.5 goles"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "E0|2026-12-30|Coventry|Brentford": {
    "match": "Coventry vs Brentford",
@@ -32719,7 +32817,7 @@
    ]
   }
  },
- "combo_sent": "2026-12-29T11:27:26.382838+00:00",
+ "combo_sent": "2026-12-29T14:29:07.611115+00:00",
  "fc_sim_sent": "2026-12-29T11:27:25.511314+00:00",
  "fc_sim_n": 8272,
  "kambi_ok": [
