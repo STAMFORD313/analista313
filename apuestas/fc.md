@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/12/2026 22:33 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Tesla vs w1nkos — 29/12 · 22:52
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Tesla** @ **1.93** (Unibet) · prob 61% vs casas 45% · ventaja +17%
-
-- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 121.826 partidos)  
-Goles esperados: Tesla 4.30 · w1nkos 3.21  
-Ganador: Tesla 61% · empate 15% · w1nkos 24%  
-Total: más de 7.5 goles 48% · menos 52%  
-Hándicap Tesla: −1.5 44% · −2.5 30%  
-🔎 **Claves**  
-• Forma: Tesla ❌✅✅➖➖ | w1nkos ❌❌✅❌❌  
-• Partidos: Tesla 1868 | w1nkos 2010  
-• Liga: LaLiga  
-• Unibet: 1 1.93 · X 4.10 · 2 2.60 (sin margen 45%/21%/34%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.93 (+17%) · Paf España 1.93 (+17%)  
+Actualizado 29/12/2026 23:02 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## borees vs Totti — 29/12 · 23:04
 
