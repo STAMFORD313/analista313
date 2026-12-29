@@ -1,62 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/12/2026 03:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/12/2026 03:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Taz vs borees — 29/12 · 03:24
+## nicky vs Stenido — 29/12 · 04:02
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana borees** @ **3.05** (Unibet) · prob 37% vs casas 29% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 120.808 partidos)  
-Goles esperados: Taz 3.56 · borees 3.23  
-Ganador: Taz 46% · empate 17% · borees 37%  
-Total: más de 6.5 goles 52% · menos 48%  
-Hándicap Taz: −1.5 32% · −2.5 20%  
-🔎 **Claves**  
-• Forma: Taz ✅➖✅❌➖ | borees ❌➖❌❌✅  
-• Partidos: Taz 1797 | borees 1620  
-• Liga: World Cup B  
-• Unibet: 1 1.67 · X 4.70 · 2 3.05 (sin margen 53%/19%/29%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.05 (+12%) · Paf España 3.05 (+12%)  
-
-## Simaponika vs goldfer — 29/12 · 03:27
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana goldfer** @ **1.48** (Unibet) · prob 72% vs casas 60% · ventaja +7%
+👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana nicky** @ **1.91** (Unibet) · prob 56% vs casas 46% · ventaja +7%
 
 - ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 120.808 partidos)  
-Goles esperados: Simaponika 1.62 · goldfer 3.18  
-Ganador: Simaponika 12% · empate 15% · goldfer 73%  
-Total: más de 4.5 goles 52% · menos 48%  
-Hándicap goldfer: −1.5 50% · −2.5 32%  
+📊 **Escenarios** (Poisson por jugador, 120.855 partidos)  
+Goles esperados: nicky 5.52 · Stenido 4.73  
+Ganador: nicky 56% · empate 13% · Stenido 31%  
+Total: más de 10.5 goles 45% · menos 55%  
+Hándicap nicky: −1.5 41% · −2.5 29%  
 🔎 **Claves**  
-• Forma: Simaponika ❌❌✅✅❌ | goldfer ✅✅✅✅✅  
-• Partidos: Simaponika 2094 | goldfer 1021  
-• Liga: Champions League B  
-• Unibet: 1 4.00 · X 4.80 · 2 1.48 (sin margen 22%/18%/60%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.48 (+7%) · Paf España 1.48 (+7%)  
-
-## Sheva vs Yerema — 29/12 · 03:34
-
-👀 candidata · 🎮⚽ FC 27 · Volta International A · **Gana Sheva** @ **1.18** (cuota justa (sin casa)) · prob 84% vs casas 84% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 120.797 partidos)  
-Goles esperados: Sheva 4.89 · Yerema 2.26  
-Ganador: Sheva 84% · empate 9% · Yerema 7%  
-Total: más de 7.5 goles 42% · menos 58%  
-Hándicap Sheva: −1.5 66% · −2.5 51%  
-🔎 **Claves**  
-• Forma: Sheva ✅✅✅✅❌ | Yerema ➖❌❌❌✅  
-• Partidos: Sheva 2933 | Yerema 1120  
-• Liga: Volta International A  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+• Forma: nicky ✅✅❌✅✅ | Stenido ❌❌❌❌❌  
+• Partidos: nicky 662 | Stenido 377  
+• Liga: LaLiga 2x6  
+• Unibet: 1 1.91 · X 6.00 · 2 2.23 (sin margen 46%/15%/39%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.91 (+7%) · Paf España 1.91 (+7%)  
 
 ## Yerema vs Sheva — 29/12 · 04:29
 
@@ -73,6 +36,24 @@ Hándicap Sheva: −1.5 67% · −2.5 52%
 🔎 **Claves**  
 • Forma: Yerema ➖❌❌❌✅ | Sheva ✅✅✅✅❌  
 • Partidos: Yerema 1120 | Sheva 2933  
+• Liga: Volta BundesLiga  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Sheva vs Yerema — 29/12 · 05:14
+
+👀 candidata · 🎮⚽ FC 27 · Volta BundesLiga · **Gana Sheva** @ **1.17** (cuota justa (sin casa)) · prob 85% vs casas 85% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 120.855 partidos)  
+Goles esperados: Sheva 5.09 · Yerema 2.32  
+Ganador: Sheva 85% · empate 8% · Yerema 6%  
+Total: más de 7.5 goles 46% · menos 54%  
+Hándicap Sheva: −1.5 68% · −2.5 53%  
+🔎 **Claves**  
+• Forma: Sheva ➖✅✅➖✅ | Yerema ❌❌❌❌➖  
+• Partidos: Sheva 2939 | Yerema 1126  
 • Liga: Volta BundesLiga  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 

@@ -120826,3 +120826,31 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2454104,2026-12-29T02:04:00Z,266578,Champions League A,Kray,Inquisitor,2.0,2.0
 2454105,2026-12-29T02:04:00Z,266578,Champions League A,R0ge,hotShot,1.0,2.0
 2454332,2026-12-29T01:50:00Z,266582,LaLiga 2x6,Stenido,URIST,4.0,6.0
+2455483,2026-12-29T02:12:00Z,266612,World Cup B,borees,Tesla,2.0,4.0
+2455075,2026-12-29T02:12:00Z,266612,World Cup B,Pavlinho19,Ganger_29,2.0,0.0
+2455076,2026-12-29T02:24:00Z,266612,World Cup B,Tesla,Pavlinho19,0.0,0.0
+2455484,2026-12-29T02:24:00Z,266612,World Cup B,Taz,borees,4.0,4.0
+2455078,2026-12-29T02:36:00Z,266612,World Cup B,Pavlinho19,Taz,3.0,1.0
+2455079,2026-12-29T02:36:00Z,266612,World Cup B,Ganger_29,Tesla,4.0,6.0
+2456989,2026-12-29T02:15:00Z,266568,Champions League B,kkikus,goldfer,2.0,6.0
+2454693,2026-12-29T02:15:00Z,266568,Champions League B,Simaponika,v1zzy,5.0,2.0
+2456994,2026-12-29T02:27:00Z,266568,Champions League B,v1zzy,kkikus,1.0,3.0
+2456997,2026-12-29T02:27:00Z,266568,Champions League B,Simaponika,goldfer,3.0,2.0
+2456998,2026-12-29T02:39:00Z,266568,Champions League B,goldfer,v1zzy,4.0,0.0
+2457000,2026-12-29T02:39:00Z,266568,Champions League B,kkikus,Simaponika,6.0,3.0
+2454288,2026-12-29T02:16:00Z,266557,Volta International A,Yerema,Senya,3.0,4.0
+2454289,2026-12-29T02:16:00Z,266557,Volta International A,Sheva,Uruchi,3.0,0.0
+2454290,2026-12-29T02:25:00Z,266557,Volta International A,Yerema,Uruchi,0.0,4.0
+2454291,2026-12-29T02:25:00Z,266557,Volta International A,Koss,Senya,4.0,0.0
+2454292,2026-12-29T02:34:00Z,266557,Volta International A,Uruchi,Koss,3.0,4.0
+2454293,2026-12-29T02:34:00Z,266557,Volta International A,Sheva,Yerema,7.0,7.0
+2454294,2026-12-29T02:43:00Z,266557,Volta International A,Koss,Sheva,2.0,4.0
+2454295,2026-12-29T02:43:00Z,266557,Volta International A,Senya,Uruchi,2.0,1.0
+2454106,2026-12-29T02:16:00Z,266578,Champions League A,hotShot,Kray,3.0,3.0
+2454107,2026-12-29T02:16:00Z,266578,Champions League A,Inquisitor,OG,4.0,3.0
+2454108,2026-12-29T02:28:00Z,266578,Champions League A,OG,hotShot,0.0,4.0
+2454109,2026-12-29T02:28:00Z,266578,Champions League A,Kray,R0ge,1.0,3.0
+2454110,2026-12-29T02:40:00Z,266578,Champions League A,OG,R0ge,5.0,1.0
+2454111,2026-12-29T02:40:00Z,266578,Champions League A,Inquisitor,hotShot,2.0,3.0
+2454333,2026-12-29T02:08:00Z,266582,LaLiga 2x6,Stenido,nicky,3.0,7.0
+2454334,2026-12-29T02:26:00Z,266582,LaLiga 2x6,URIST,nicky,6.0,7.0
