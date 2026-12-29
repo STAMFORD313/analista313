@@ -1,43 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/12/2026 02:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Tesla vs Taz — 29/12 · 03:00
-
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Taz** @ **3.55** (Unibet) · prob 32% vs casas 25% · ventaja +14%
-
-- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 120.808 partidos)  
-Goles esperados: Tesla 3.96 · Taz 3.51  
-Ganador: Tesla 52% · empate 16% · Taz 32%  
-Total: más de 7.5 goles 47% · menos 53%  
-Hándicap Tesla: −1.5 35% · −2.5 22%  
-🔎 **Claves**  
-• Forma: Tesla ✅❌✅❌✅ | Taz ✅➖✅❌➖  
-• Partidos: Tesla 1853 | Taz 1797  
-• Liga: World Cup B  
-• Unibet: 1 1.53 · X 5.00 · 2 3.55 (sin margen 58%/18%/25%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.55 (+14%) · Paf España 3.55 (+14%)  
-
-## Senya vs Sheva — 29/12 · 03:07
-
-👀 candidata · 🎮⚽ FC 27 · Volta International A · **Gana Sheva** @ **1.22** (cuota justa (sin casa)) · prob 82% vs casas 82% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 120.743 partidos)  
-Goles esperados: Senya 1.84 · Sheva 4.14  
-Ganador: Senya 8% · empate 10% · Sheva 82%  
-Total: más de 5.5 goles 55% · menos 45%  
-Hándicap Sheva: −1.5 62% · −2.5 45%  
-🔎 **Claves**  
-• Forma: Senya ✅✅❌❌❌ | Sheva ❌✅✅✅✅  
-• Partidos: Senya 2830 | Sheva 2926  
-• Liga: Volta International A  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+Actualizado 29/12/2026 03:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Taz vs borees — 29/12 · 03:24
 
