@@ -1,42 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/12/2026 06:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/12/2026 06:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Paka vs Dov1n — 29/12 · 06:42
+## Loka vs crinner — 29/12 · 07:26
 
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Dov1n** @ **2.38** (Unibet) · prob 49% vs casas 37% · ventaja +17%
+👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **6.75** (Unibet) · prob 19% vs casas 13% · ventaja +25%
 
-- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +25% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 120.976 partidos)  
+Goles esperados: Loka 3.14 · crinner 2.72  
+Ganador: Loka 49% · empate 19% · crinner 33%  
+Total: más de 5.5 goles 53% · menos 47%  
+Hándicap Loka: −1.5 32% · −2.5 19%  
+🔎 **Claves**  
+• Forma: Loka ❌✅✅✅❌ | crinner ✅✅➖✅❌  
+• Partidos: Loka 2304 | crinner 1753  
+• Liga: MLS  
+• Unibet: 1 1.62 · X 6.75 · 2 2.63 (sin margen 54%/13%/33%) · ventaja +25%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.75 (+25%) · Paf España 6.75 (+25%)  
+
+## Lx7ss vs Duka — 29/12 · 07:30
+
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Duka** @ **2.18** (Unibet) · prob 50% vs casas 40% · ventaja +9%
+
+- ❌ Valor: ventaja +9% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 120.954 partidos)  
-Goles esperados: Paka 2.89 · Dov1n 3.37  
-Ganador: Paka 33% · empate 18% · Dov1n 49%  
-Total: más de 6.5 goles 44% · menos 56%  
-Hándicap Dov1n: −1.5 34% · −2.5 20%  
+📊 **Escenarios** (Poisson por jugador, 120.976 partidos)  
+Goles esperados: Lx7ss 2.42 · Duka 2.99  
+Ganador: Lx7ss 31% · empate 19% · Duka 50%  
+Total: más de 5.5 goles 46% · menos 54%  
+Hándicap Duka: −1.5 34% · −2.5 20%  
 🔎 **Claves**  
-• Forma: Paka ➖❌❌❌❌ | Dov1n ❌➖✅✅✅  
-• Partidos: Paka 1653 | Dov1n 1694  
+• Forma: Lx7ss ❌✅✅✅❌ | Duka ✅✅❌➖❌  
+• Partidos: Lx7ss 1847 | Duka 1681  
 • Liga: Bundesliga  
-• Unibet: 1 1.94 · X 4.80 · 2 2.38 (sin margen 45%/18%/37%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.38 (+17%) · Paf España 2.38 (+17%)  
-
-## Lx7ss vs Rodja — 29/12 · 06:42
-
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Rodja** @ **2.02** (Unibet) · prob 53% vs casas 43% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 120.954 partidos)  
-Goles esperados: Lx7ss 2.79 · Rodja 3.51  
-Ganador: Lx7ss 30% · empate 17% · Rodja 53%  
-Total: más de 6.5 goles 44% · menos 56%  
-Hándicap Rodja: −1.5 37% · −2.5 23%  
-🔎 **Claves**  
-• Forma: Lx7ss ✅✅❌✅✅ | Rodja ✅➖✅❌❌  
-• Partidos: Lx7ss 1845 | Rodja 1516  
-• Liga: Bundesliga  
-• Unibet: 1 2.16 · X 5.40 · 2 2.02 (sin margen 40%/16%/43%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.02 (+6%) · Paf España 2.02 (+6%)  
+• Unibet: 1 2.15 · X 4.50 · 2 2.18 (sin margen 41%/19%/40%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.18 (+9%) · Paf España 2.18 (+9%)  
 
