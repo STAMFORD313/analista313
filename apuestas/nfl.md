@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 29/12/2026 00:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/12/2026 01:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Detroit Lions vs New York Giants — 29/12 · 02:15
 
@@ -477,6 +477,50 @@ Hándicap MIZ -3 · Total puntos 41.5
 • H2H: sin precedentes  
 • Bajas: Missouri Tigers: sin bajas; Baylor Bears: sin bajas  
 • Favorito de las casas: Missouri Tigers @ 1.65  
+
+## Cincinnati Bengals vs Baltimore Ravens — 01/01 · 02:15
+
+👀 candidata · 🏈 NFL · **Más de 51.5 puntos** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **50.2** puntos · línea 51.5  
+Más 51% · Menos 49%  
+🔎 **Claves**  
+• Forma: Cincinnati Bengals ✅❌✅❌✅ | Baltimore Ravens ❌❌❌➖✅  
+• H2H: 22 desde 2016: 9-13  
+• Bajas: Cincinnati Bengals: 6 fuera, 19 duda (Colbie Young, Swayze Bozeman, Cedric Johnson); Baltimore Ravens: 6 fuera, 19 duda (Lamar Jackson, John Jenkins, Nate Wiggins)  
+
+## Cincinnati Bengals vs Baltimore Ravens — 01/01 · 02:15
+
+👀 candidata · 🏈 NFL · **Cincinnati Bengals -7.5** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Cincinnati Bengals cubre -7.5 con prob. 51% (casas 51%)  
+🔎 **Claves**  
+• Forma: Cincinnati Bengals ✅❌✅❌✅ | Baltimore Ravens ❌❌❌➖✅  
+• H2H: 22 desde 2016: 9-13  
+• Bajas: Cincinnati Bengals: 6 fuera, 19 duda (Colbie Young, Swayze Bozeman, Cedric Johnson); Baltimore Ravens: 6 fuera, 19 duda (Lamar Jackson, John Jenkins, Nate Wiggins)  
+
+## Cincinnati Bengals vs Baltimore Ravens — 01/01 · 02:15
+
+👀 candidata · 🏈 NFL · **Gana Cincinnati Bengals** @ **1.24** (DraftKings) · prob 77% vs casas 77% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 3.377 partidos y bajas)  
+Gana Cincinnati Bengals 69% · Gana Baltimore Ravens 31%  
+Casas: Cincinnati Bengals 77% · Baltimore Ravens 23%  
+Hándicap CIN -7.5 · Total puntos 51.5  
+🔎 **Claves**  
+• Forma: Cincinnati Bengals ✅❌✅❌✅ | Baltimore Ravens ❌❌❌➖✅  
+• H2H: 22 desde 2016: 9-13  
+• Bajas: Cincinnati Bengals: 6 fuera, 19 duda (Colbie Young, Swayze Bozeman, Cedric Johnson); Baltimore Ravens: 6 fuera, 19 duda (Lamar Jackson, John Jenkins, Nate Wiggins)  
+• Favorito de las casas: Cincinnati Bengals @ 1.24  
 
 ## Wisconsin Badgers vs Oklahoma Sooners — 02/01 · 18:00
 

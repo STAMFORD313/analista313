@@ -1,23 +1,58 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/12/2026 00:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/12/2026 01:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Stenido vs URIST — 29/12 · 00:48
+## kkikus vs goldfer — 29/12 · 02:27
 
-👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Gana URIST** @ **2.85** (Unibet) · prob 45% vs casas 31% · ventaja +29%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana goldfer** @ **1.20** (cuota justa (sin casa)) · prob 83% vs casas 83% · ventaja +0%
 
-- ✅ Valor: ventaja +29% (mín. 15% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 120.704 partidos)  
-Goles esperados: Stenido 4.90 · URIST 5.26  
-Ganador: Stenido 41% · empate 14% · URIST 45%  
-Total: más de 10.5 goles 44% · menos 56%  
-Hándicap URIST: −1.5 36% · −2.5 25%  
+📊 **Escenarios** (Poisson por jugador, 120.743 partidos)  
+Goles esperados: kkikus 1.65 · goldfer 3.91  
+Ganador: kkikus 7% · empate 10% · goldfer 83%  
+Total: más de 5.5 goles 48% · menos 52%  
+Hándicap goldfer: −1.5 62% · −2.5 45%  
 🔎 **Claves**  
-• Forma: Stenido ❌❌❌❌✅ | URIST ❌❌✅✅❌  
-• Partidos: Stenido 370 | URIST 277  
-• Liga: Argentina Super League 2x6  
-• Unibet: 1 1.61 · X 6.10 · 2 2.85 (sin margen 55%/14%/31%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.85 (+29%) · Paf España 2.85 (+29%)  
+• Forma: kkikus ✅❌❌✅✅ | goldfer ❌✅✅✅✅  
+• Partidos: kkikus 1906 | goldfer 1013  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Yerema vs Sheva — 29/12 · 02:49
+
+👀 candidata · 🎮⚽ FC 27 · Volta International A · **Gana Sheva** @ **1.18** (cuota justa (sin casa)) · prob 84% vs casas 84% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 120.743 partidos)  
+Goles esperados: Yerema 2.23 · Sheva 4.84  
+Ganador: Yerema 7% · empate 9% · Sheva 84%  
+Total: más de 7.5 goles 41% · menos 59%  
+Hándicap Sheva: −1.5 66% · −2.5 51%  
+🔎 **Claves**  
+• Forma: Yerema ✅❌✅✅❌ | Sheva ❌✅✅✅✅  
+• Partidos: Yerema 1114 | Sheva 2926  
+• Liga: Volta International A  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Senya vs Sheva — 29/12 · 03:07
+
+👀 candidata · 🎮⚽ FC 27 · Volta International A · **Gana Sheva** @ **1.22** (cuota justa (sin casa)) · prob 82% vs casas 82% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 120.743 partidos)  
+Goles esperados: Senya 1.84 · Sheva 4.14  
+Ganador: Senya 8% · empate 10% · Sheva 82%  
+Total: más de 5.5 goles 55% · menos 45%  
+Hándicap Sheva: −1.5 62% · −2.5 45%  
+🔎 **Claves**  
+• Forma: Senya ✅✅❌❌❌ | Sheva ❌✅✅✅✅  
+• Partidos: Senya 2830 | Sheva 2926  
+• Liga: Volta International A  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
