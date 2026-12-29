@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 29/12/2026 19:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## South Carolina Gamecocks vs East Carolina Pirates — 29/12 · 20:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 45.5 puntos** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **54.6** puntos · línea 45.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: South Carolina Gamecocks ❌❌✅✅✅ | East Carolina Pirates ✅✅❌❌✅  
-• H2H: 1 desde 2021: 1-0  
-• Bajas: South Carolina Gamecocks: sin bajas; East Carolina Pirates: sin bajas  
-
-## South Carolina Gamecocks vs East Carolina Pirates — 29/12 · 20:00
-
-👀 candidata · 🏈 NCAA Football · **South Carolina Gamecocks -12.5** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: South Carolina Gamecocks cubre -12.5 con prob. 49% (casas 49%)  
-🔎 **Claves**  
-• Forma: South Carolina Gamecocks ❌❌✅✅✅ | East Carolina Pirates ✅✅❌❌✅  
-• H2H: 1 desde 2021: 1-0  
-• Bajas: South Carolina Gamecocks: sin bajas; East Carolina Pirates: sin bajas  
-
-## South Carolina Gamecocks vs East Carolina Pirates — 29/12 · 20:00
-
-👀 candidata · 🏈 NCAA Football · **Gana South Carolina Gamecocks** @ **1.21** (DraftKings) · prob 80% vs casas 80% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana South Carolina Gamecocks 85% · Gana East Carolina Pirates 15%  
-Casas: South Carolina Gamecocks 80% · East Carolina Pirates 20%  
-Hándicap SC -12.5 · Total puntos 45.5  
-🔎 **Claves**  
-• Forma: South Carolina Gamecocks ❌❌✅✅✅ | East Carolina Pirates ✅✅❌❌✅  
-• H2H: 1 desde 2021: 1-0  
-• Bajas: South Carolina Gamecocks: sin bajas; East Carolina Pirates: sin bajas  
-• Favorito de las casas: South Carolina Gamecocks @ 1.21  
+Actualizado 29/12/2026 20:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Clemson Tigers vs Oklahoma State Cowboys — 29/12 · 23:30
 
