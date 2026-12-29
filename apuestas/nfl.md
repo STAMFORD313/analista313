@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 29/12/2026 07:24 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/12/2026 07:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## South Carolina Gamecocks vs East Carolina Pirates — 29/12 · 20:00
 
