@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 29/12/2026 02:32 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 29/12/2026 02:37 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Yerema vs Sheva — 29/12 · 02:49
 
@@ -19,6 +19,25 @@ Hándicap Sheva: −1.5 66% · −2.5 51%
 • Partidos: Yerema 1114 | Sheva 2926  
 • Liga: Volta International A  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Stenido vs URIST — 29/12 · 02:50
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana URIST** @ **2.85** (Unibet) · prob 44% vs casas 30% · ventaja +27%
+
+- ✅ Valor: ventaja +27% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 120.800 partidos)  
+Goles esperados: Stenido 5.05 · URIST 5.33  
+Ganador: Stenido 42% · empate 14% · URIST 44%  
+Total: más de 10.5 goles 46% · menos 54%  
+Hándicap URIST: −1.5 35% · −2.5 24%  
+🔎 **Claves**  
+• Forma: Stenido ❌✅❌❌❌ | URIST ❌❌❌✅✅  
+• Partidos: Stenido 375 | URIST 282  
+• Liga: LaLiga 2x6  
+• Unibet: 1 1.56 · X 6.25 · 2 2.85 (sin margen 56%/14%/30%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.85 (+27%) · Paf España 2.85 (+27%)  
 
 ## Senya vs Sheva — 29/12 · 03:07
 

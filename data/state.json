@@ -595,9 +595,6 @@
   "cbb|2027-01-01|Southern Indiana Screaming Eagles|Tennessee State Tigers",
   "cbb|2027-01-01|California Baptist Lancers|UC Santa Barbara Gauchos",
   "cbb|2027-01-01|Idaho Vandals|Utah Tech Trailblazers",
-  "fc|2442337",
-  "fc|2443070",
-  "fc|2442579",
   "fc|2442341",
   "fc|2442353",
   "fc|2442588",
@@ -1597,7 +1594,10 @@
   "fc|2456972",
   "fc|2455068",
   "fc|2454303",
-  "fc|2454293"
+  "fc|2454293",
+  "fc|2454332",
+  "fc|2454100",
+  "fc|2456980"
  ],
  "signals": [
   {
@@ -23585,7 +23585,11 @@
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "6-2",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -23648,6 +23652,41 @@
    ],
    "context": "EA FC Esoccer Battle Sheva vs Yerema (Volta International A): goles esperados 4.89-2.26, 1X2 84%/9%/7%. Sin cuotas de casa.",
    "captured": "2026-12-29T01:32",
+   "version": "66bda8d",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "URIST",
+   "odds": 2.85,
+   "book": "Unibet",
+   "implied": 0.305,
+   "edge": 0.268,
+   "sin_stake": true,
+   "p": 0.445,
+   "key": "fc|2454332",
+   "match": "Stenido vs URIST",
+   "start": "2026-12-29T01:50:00+00:00",
+   "league": "🎮⚽ FC 27 · LaLiga 2x6",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 120.800 partidos)",
+    "Goles esperados: Stenido 5.05 · URIST 5.33",
+    "Ganador: Stenido 42% · empate 14% · URIST 44%",
+    "Total: más de 10.5 goles 46% · menos 54%",
+    "Hándicap URIST: −1.5 35% · −2.5 24%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Stenido ❌✅❌❌❌ | URIST ❌❌❌✅✅",
+    "• Partidos: Stenido 375 | URIST 282",
+    "• Liga: LaLiga 2x6",
+    "• Unibet: 1 1.56 · X 6.25 · 2 2.85 (sin margen 56%/14%/30%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.85 (+27%) · Paf España 2.85 (+27%)"
+   ],
+   "context": "EA FC Esoccer Battle Stenido vs URIST (LaLiga 2x6): goles esperados 5.05-5.33, 1X2 42%/14%/44%. Sin cuotas de casa.",
+   "captured": "2026-12-29T01:37",
    "version": "66bda8d",
    "bajas": "",
    "considered": true,
