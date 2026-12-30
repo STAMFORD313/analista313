@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 30/12/2026 17:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Auburn Tigers vs Louisville Cardinals — 30/12 · 17:30
-
-👀 candidata · 🏈 NCAA Football · **Más de 49.5 puntos** @ **1.93** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **52.9** puntos · línea 49.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Auburn Tigers ✅❌✅❌❌ | Louisville Cardinals ❌❌✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Auburn Tigers: sin bajas; Louisville Cardinals: sin bajas  
-
-## Auburn Tigers vs Louisville Cardinals — 30/12 · 17:30
-
-👀 candidata · 🏈 NCAA Football · **Auburn Tigers -7.5** @ **1.98** (DraftKings) · prob 48% vs casas 48% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Auburn Tigers cubre -7.5 con prob. 48% (casas 48%)  
-🔎 **Claves**  
-• Forma: Auburn Tigers ✅❌✅❌❌ | Louisville Cardinals ❌❌✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Auburn Tigers: sin bajas; Louisville Cardinals: sin bajas  
-
-## Auburn Tigers vs Louisville Cardinals — 30/12 · 17:30
-
-👀 candidata · 🏈 NCAA Football · **Gana Auburn Tigers** @ **1.37** (DraftKings) · prob 70% vs casas 70% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Auburn Tigers 35% · Gana Louisville Cardinals 65%  
-Casas: Auburn Tigers 70% · Louisville Cardinals 30%  
-Hándicap AUB -7.5 · Total puntos 49.5  
-🔎 **Claves**  
-• Forma: Auburn Tigers ✅❌✅❌❌ | Louisville Cardinals ❌❌✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Auburn Tigers: sin bajas; Louisville Cardinals: sin bajas  
-• Favorito de las casas: Auburn Tigers @ 1.37  
+Actualizado 30/12/2026 17:43 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kentucky Wildcats vs Penn State Nittany Lions — 30/12 · 21:00
 
