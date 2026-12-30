@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 30/12/2026 21:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/12/2026 21:45 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## pikalicaaa vs Cofi111 — 30/12 · 21:19
+## ramzes vs kanufriev — 30/12 · 21:56
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Cofi111** @ **2.02** (Unibet) · prob 58% vs casas 43% · ventaja +17%
+👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana kanufriev** @ **2.65** (Unibet) · prob 41% vs casas 33% · ventaja +8%
 
-- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 122.934 partidos)  
-Goles esperados: pikalicaaa 2.86 · Cofi111 3.83  
-Ganador: pikalicaaa 26% · empate 16% · Cofi111 58%  
-Total: más de 6.5 goles 50% · menos 50%  
-Hándicap Cofi111: −1.5 41% · −2.5 27%  
+📊 **Escenarios** (Poisson por jugador, 122.962 partidos)  
+Goles esperados: ramzes 3.29 · kanufriev 3.25  
+Ganador: ramzes 41% · empate 18% · kanufriev 41%  
+Total: más de 6.5 goles 48% · menos 52%  
+Hándicap ramzes: −1.5 28% · −2.5 16%  
 🔎 **Claves**  
-• Forma: pikalicaaa ❌❌❌❌✅ | Cofi111 ➖➖✅✅❌  
-• Partidos: pikalicaaa 1282 | Cofi111 212  
-• Liga: Serie A  
-• Unibet: 1 2.08 · X 6.10 · 2 2.02 (sin margen 42%/14%/43%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.02 (+17%) · Paf España 2.02 (+17%)  
-
-## Shinobu vs kanufriev — 30/12 · 21:32
-
-👀 candidata · 🎮⚽ FC 27 · Copa America · **Empate** @ **6.50** (Unibet) · prob 18% vs casas 14% · ventaja +18%
-
-- ✅ Valor: ventaja +18% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 122.934 partidos)  
-Goles esperados: Shinobu 2.61 · kanufriev 3.29  
-Ganador: Shinobu 27% · empate 18% · kanufriev 55%  
-Total: más de 5.5 goles 54% · menos 46%  
-Hándicap kanufriev: −1.5 36% · −2.5 22%  
-🔎 **Claves**  
-• Forma: Shinobu ❌✅❌✅✅ | kanufriev ➖✅❌❌❌  
-• Partidos: Shinobu 2642 | kanufriev 1003  
+• Forma: ramzes ❌✅✅➖✅ | kanufriev ❌❌❌❌❌  
+• Partidos: ramzes 1782 | kanufriev 1005  
 • Liga: Copa America  
-• Unibet: 1 2.80 · X 6.50 · 2 1.60 (sin margen 31%/14%/55%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.50 (+18%) · Paf España 6.50 (+18%)  
+• Unibet: 1 1.73 · X 5.50 · 2 2.65 (sin margen 51%/16%/33%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.65 (+8%) · Paf España 2.65 (+8%)  
 
-## Maki vs chevare — 30/12 · 21:34
+## Maxa vs Ganger_29 — 30/12 · 22:16
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Maki** @ **2.25** (Unibet) · prob 51% vs casas 39% · ventaja +14%
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Maxa** @ **2.04** (Unibet) · prob 53% vs casas 43% · ventaja +8%
 
-- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 122.934 partidos)  
-Goles esperados: Maki 3.98 · chevare 3.39  
-Ganador: Maki 51% · empate 17% · chevare 33%  
-Total: más de 7.5 goles 46% · menos 54%  
-Hándicap Maki: −1.5 36% · −2.5 24%  
+📊 **Escenarios** (Poisson por jugador, 122.962 partidos)  
+Goles esperados: Maxa 3.12 · Ganger_29 2.45  
+Ganador: Maxa 53% · empate 19% · Ganger_29 28%  
+Total: más de 5.5 goles 48% · menos 52%  
+Hándicap Maxa: −1.5 35% · −2.5 21%  
 🔎 **Claves**  
-• Forma: Maki ❌✅✅✅❌ | chevare ❌➖❌➖✅  
-• Partidos: Maki 1433 | chevare 1289  
-• Liga: Premier League  
-• Unibet: 1 2.25 · X 4.90 · 2 2.00 (sin margen 39%/18%/44%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.25 (+14%) · Paf España 2.25 (+14%)  
+• Forma: Maxa ✅➖❌❌✅ | Ganger_29 ❌❌➖❌❌  
+• Partidos: Maxa 1782 | Ganger_29 1748  
+• Liga: LaLiga  
+• Unibet: 1 2.04 · X 4.10 · 2 2.43 (sin margen 43%/21%/36%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.04 (+8%) · Paf España 2.04 (+8%)  
+
+## Taz vs Hyper — 30/12 · 22:16
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Taz** @ **2.23** (Unibet) · prob 48% vs casas 39% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 122.962 partidos)  
+Goles esperados: Taz 4.06 · Hyper 3.92  
+Ganador: Taz 48% · empate 16% · Hyper 36%  
+Total: más de 7.5 goles 54% · menos 46%  
+Hándicap Taz: −1.5 31% · −2.5 20%  
+🔎 **Claves**  
+• Forma: Taz ✅❌➖✅✅ | Hyper ❌❌✅❌❌  
+• Partidos: Taz 1810 | Hyper 1223  
+• Liga: LaLiga  
+• Unibet: 1 2.23 · X 4.30 · 2 2.14 (sin margen 39%/20%/41%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.23 (+7%) · Paf España 2.23 (+7%)  
 
