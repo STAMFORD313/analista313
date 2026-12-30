@@ -553,9 +553,6 @@
   "cbb|2027-01-01|Longwood Lancers|Charleston Southern Buccaneers",
   "cbb|2027-01-01|Belmont Bruins|UIC Flames",
   "cbb|2027-01-02|Rider Broncs|Fairfield Stags",
-  "fc|2445959",
-  "fc|2445710",
-  "fc|2446009",
   "fc|2445962",
   "fc|2446015",
   "fc|2445714",
@@ -1555,7 +1552,10 @@
   "fc|2456507",
   "fc|2456151",
   "fc|2456152",
-  "fc|2456153"
+  "fc|2456153",
+  "fc|2456779",
+  "fc|2456776",
+  "fc|2456150"
  ],
  "signals": [
   {
