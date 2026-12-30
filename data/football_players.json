@@ -5,19 +5,19 @@
  "n_test": 182807,
  "stats": {
   "goles": {
-   "ll": 0.2718,
-   "ll_media": 0.3112,
+   "ll": 0.2719,
+   "ll_media": 0.3113,
    "ll_propia": 0.2846,
    "se_propia": 0.0004
   },
   "tiros_puerta": {
    "ll": 0.4733,
-   "ll_media": 0.5624,
-   "ll_propia": 0.5176,
+   "ll_media": 0.5625,
+   "ll_propia": 0.5177,
    "se_propia": 0.0007
   },
   "cards": {
-   "ll": 0.4139,
+   "ll": 0.414,
    "ll_media": 0.4247,
    "ll_propia": 0.4361,
    "se_propia": 0.0005
