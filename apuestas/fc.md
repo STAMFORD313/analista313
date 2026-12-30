@@ -1,99 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 30/12/2026 20:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/12/2026 20:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Noltzer vs Han — 30/12 · 20:16
+## Maki vs hit — 30/12 · 20:46
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Noltzer** @ **1.87** (Unibet) · prob 57% vs casas 46% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Maki** @ **2.55** (Unibet) · prob 41% vs casas 34% · ventaja +5%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 122.852 partidos)  
-Goles esperados: Noltzer 3.48 · Han 2.65  
-Ganador: Noltzer 57% · empate 17% · Han 26%  
+📊 **Escenarios** (Poisson por jugador, 122.906 partidos)  
+Goles esperados: Maki 3.11 · hit 3.01  
+Ganador: Maki 41% · empate 19% · hit 40%  
 Total: más de 6.5 goles 41% · menos 59%  
-Hándicap Noltzer: −1.5 39% · −2.5 24%  
+Hándicap Maki: −1.5 28% · −2.5 16%  
 🔎 **Claves**  
-• Forma: Noltzer ➖❌✅❌✅ | Han ✅❌➖❌➖  
-• Partidos: Noltzer 602 | Han 586  
-• Liga: Europa League  
-• Unibet: 1 1.87 · X 4.10 · 2 2.70 (sin margen 47%/21%/32%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.87 (+6%) · Paf España 1.87 (+6%)  
-
-## Cofi111 vs pikalicaaa — 30/12 · 20:19
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Cofi111** @ **2.00** (Unibet) · prob 56% vs casas 44% · ventaja +11%
-
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 122.852 partidos)  
-Goles esperados: Cofi111 3.74 · pikalicaaa 2.90  
-Ganador: Cofi111 55% · empate 17% · pikalicaaa 28%  
-Total: más de 6.5 goles 50% · menos 50%  
-Hándicap Cofi111: −1.5 39% · −2.5 25%  
-🔎 **Claves**  
-• Forma: Cofi111 ✅✅✅➖➖ | pikalicaaa ❌❌✅❌➖  
-• Partidos: Cofi111 208 | pikalicaaa 1277  
-• Liga: Serie A  
-• Unibet: 1 2.00 · X 6.10 · 2 2.12 (sin margen 44%/14%/42%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.00 (+11%) · Paf España 2.00 (+11%)  
-
-## hit vs chevare — 30/12 · 20:22
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana chevare** @ **2.85** (Unibet) · prob 37% vs casas 30% · ventaja +5%
-
-- ❌ Valor: ventaja +5% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 122.874 partidos)  
-Goles esperados: hit 2.79 · chevare 2.51  
-Ganador: hit 43% · empate 20% · chevare 37%  
-Total: más de 5.5 goles 44% · menos 56%  
-Hándicap hit: −1.5 29% · −2.5 16%  
-🔎 **Claves**  
-• Forma: hit ➖➖➖✅❌ | chevare ❌➖❌➖❌  
-• Partidos: hit 1235 | chevare 1285  
+• Forma: Maki ✅✅❌✅✅ | hit ➖✅❌✅➖  
+• Partidos: Maki 1431 | hit 1237  
 • Liga: Premier League  
-• Unibet: 1 2.12 · X 3.00 · 2 2.85 (sin margen 41%/29%/30%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.85 (+5%) · Paf España 2.85 (+5%)  
+• Unibet: 1 2.55 · X 4.00 · 2 1.98 (sin margen 34%/22%/44%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.55 (+5%) · Paf España 2.55 (+5%)  
 
-## Dicca vs llulle — 30/12 · 20:34
+## kanufriev vs ramzes — 30/12 · 20:56
 
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Dicca** @ **2.30** (Unibet) · prob 48% vs casas 38% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana kanufriev** @ **2.50** (Unibet) · prob 44% vs casas 35% · ventaja +11%
+
+- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 122.906 partidos)  
+Goles esperados: kanufriev 3.31 · ramzes 3.17  
+Ganador: kanufriev 44% · empate 18% · ramzes 38%  
+Total: más de 6.5 goles 47% · menos 53%  
+Hándicap kanufriev: −1.5 29% · −2.5 17%  
+🔎 **Claves**  
+• Forma: kanufriev ✅✅➖✅❌ | ramzes ❌➖✅✅❌  
+• Partidos: kanufriev 1001 | ramzes 1778  
+• Liga: Copa America  
+• Unibet: 1 2.50 · X 5.60 · 2 1.78 (sin margen 35%/16%/49%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.50 (+11%) · Paf España 2.50 (+11%)  
+
+## chevare vs Dicca — 30/12 · 20:58
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Dicca** @ **2.48** (Unibet) · prob 44% vs casas 35% · ventaja +10%
 
 - ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 122.874 partidos)  
-Goles esperados: Dicca 2.71 · llulle 2.36  
-Ganador: Dicca 48% · empate 20% · llulle 32%  
-Total: más de 5.5 goles 39% · menos 61%  
-Hándicap Dicca: −1.5 30% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 122.906 partidos)  
+Goles esperados: chevare 2.93 · Dicca 3.16  
+Ganador: chevare 37% · empate 19% · Dicca 44%  
+Total: más de 6.5 goles 41% · menos 59%  
+Hándicap Dicca: −1.5 30% · −2.5 17%  
 🔎 **Claves**  
-• Forma: Dicca ✅➖❌✅✅ | llulle ➖❌❌➖✅  
-• Partidos: Dicca 1608 | llulle 1503  
+• Forma: chevare ➖❌➖❌➖ | Dicca ❌✅✅❌❌  
+• Partidos: chevare 1286 | Dicca 1610  
 • Liga: Premier League  
-• Unibet: 1 2.30 · X 4.25 · 2 2.10 (sin margen 38%/21%/42%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.30 (+10%) · Paf España 2.30 (+10%)  
-
-## Shinobu vs CIDCUDI — 30/12 · 20:44
-
-👀 candidata · 🎮⚽ FC 27 · Copa America · **Empate** @ **6.10** (Unibet) · prob 18% vs casas 14% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 122.874 partidos)  
-Goles esperados: Shinobu 3.31 · CIDCUDI 2.54  
-Ganador: Shinobu 52% · empate 18% · CIDCUDI 29%  
-Total: más de 5.5 goles 53% · menos 47%  
-Hándicap Shinobu: −1.5 37% · −2.5 23%  
-🔎 **Claves**  
-• Forma: Shinobu ✅❌❌❌✅ | CIDCUDI ❌❌✅➖❌  
-• Partidos: Shinobu 2639 | CIDCUDI 858  
-• Liga: Copa America  
-• Unibet: 1 1.49 · X 6.10 · 2 3.15 (sin margen 58%/14%/28%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.10 (+12%) · Paf España 6.10 (+12%)  
+• Unibet: 1 1.91 · X 4.50 · 2 2.48 (sin margen 46%/19%/35%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.48 (+10%) · Paf España 2.48 (+10%)  
 
