@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 30/12/2026 01:04 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/12/2026 01:34 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Oregon Ducks vs Houston Cougars — 30/12 · 03:00
 
