@@ -553,9 +553,6 @@
   "cbb|2027-01-01|Longwood Lancers|Charleston Southern Buccaneers",
   "cbb|2027-01-01|Belmont Bruins|UIC Flames",
   "cbb|2027-01-02|Rider Broncs|Fairfield Stags",
-  "fc|2446253",
-  "fc|2446257",
-  "fc|2448470",
   "fc|2448468",
   "fc|2445877",
   "fc|2446263",
@@ -1555,7 +1552,10 @@
   "fc|2458156",
   "fc|2458477",
   "fc|2458356",
-  "fc|2458621"
+  "fc|2458621",
+  "fc|2458627",
+  "fc|2458171",
+  "fc|2458629"
  ],
  "signals": [
   {
@@ -6050,31 +6050,6 @@
    "placed": false
   },
   {
-   "market": "H",
-   "pick": "Wboy",
-   "odds": 1.64,
-   "book": "Unibet",
-   "implied": 0.533,
-   "edge": 0.052,
-   "sin_stake": true,
-   "p": 0.641,
-   "key": "fc|2452309",
-   "match": "Wboy vs mko1919",
-   "start": "2026-12-27T14:13:00+00:00",
-   "league": "🎮⚽ FC 27 · Champions League B",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Wboy vs mko1919 (Champions League B): goles esperados 3.92-2.65, 1X2 64%/15%/21%. Sin cuotas de casa.",
-   "captured": "2026-12-27T14:07",
-   "version": "c0820ff",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "7-0",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
    "market": "A",
    "pick": "Linox",
    "odds": 2.25,
@@ -6096,31 +6071,6 @@
    "placed": false,
    "score": "5-1",
    "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "Krkula",
-   "odds": 2.08,
-   "book": "Unibet",
-   "implied": 0.42,
-   "edge": 0.066,
-   "sin_stake": true,
-   "p": 0.513,
-   "key": "fc|2453520",
-   "match": "Maki vs Krkula",
-   "start": "2026-12-27T14:40:00+00:00",
-   "league": "🎮⚽ FC 27 · Champions League B",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Maki vs Krkula (Champions League B): goles esperados 3.99-4.58, 1X2 34%/15%/51%. Sin cuotas de casa.",
-   "captured": "2026-12-27T14:37",
-   "version": "14db182",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "1-4",
-   "result": true,
    "close_p": null,
    "logged": true
   },
@@ -21855,7 +21805,11 @@
    "version": "6b1a7c5",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-3",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -21943,7 +21897,11 @@
    "bajas": "",
    "considered": true,
    "placed": false,
-   "anunciada": true
+   "anunciada": true,
+   "score": "7-5",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -22011,26 +21969,16 @@
    "start": "2026-12-30T14:16:00+00:00",
    "league": "🎮⚽ FC 27 · Eredivisie",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 122.606 partidos)",
-    "Goles esperados: kanufriev 3.10 · ramzes 3.05",
-    "Ganador: kanufriev 43% · empate 19% · ramzes 39%",
-    "Total: más de 6.5 goles 42% · menos 58%",
-    "Hándicap kanufriev: −1.5 27% · −2.5 16%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: kanufriev ❌➖➖✅✅ | ramzes ❌✅✅✅✅",
-    "• Partidos: kanufriev 981 | ramzes 1758",
-    "• Liga: Eredivisie",
-    "• Unibet: 1 1.58 · X 5.60 · 2 3.10 (sin margen 56%/16%/28%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 3.10 (+21%) · Paf España 3.10 (+21%)"
-   ],
    "context": "EA FC Esoccer Battle kanufriev vs ramzes (Eredivisie): goles esperados 3.10-3.05, 1X2 43%/19%/39%. Sin cuotas de casa.",
    "captured": "2026-12-30T14:12",
    "version": "7445c9c",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-5",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -22046,26 +21994,16 @@
    "start": "2026-12-30T14:24:00+00:00",
    "league": "🎮⚽ FC 27 · International A 2x6",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 122.606 partidos)",
-    "Goles esperados: Lufy 4.40 · steeffant 4.98",
-    "Ganador: Lufy 31% · empate 14% · steeffant 54%",
-    "Total: más de 9.5 goles 46% · menos 54%",
-    "Hándicap steeffant: −1.5 38% · −2.5 26%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Lufy ✅❌✅❌❌ | steeffant ❌➖❌✅✅",
-    "• Partidos: Lufy 1458 | steeffant 1465",
-    "• Liga: International A 2x6",
-    "• Unibet: 1 3.80 · X 7.00 · 2 1.33 (sin margen 23%/12%/65%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 3.80 (+19%) · Paf España 3.80 (+19%)"
-   ],
    "context": "EA FC Esoccer Battle Lufy vs steeffant (International A 2x6): goles esperados 4.40-4.98, 1X2 31%/14%/54%. Sin cuotas de casa.",
    "captured": "2026-12-30T14:12",
    "version": "7445c9c",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "6-9",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -22081,26 +22019,16 @@
    "start": "2026-12-30T14:28:00+00:00",
    "league": "🎮⚽ FC 27 · LaLiga",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 122.606 partidos)",
-    "Goles esperados: DaVa 3.15 · Jekunam 2.09",
-    "Ganador: DaVa 62% · empate 18% · Jekunam 20%",
-    "Total: más de 5.5 goles 43% · menos 57%",
-    "Hándicap DaVa: −1.5 42% · −2.5 26%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: DaVa ➖✅✅❌❌ | Jekunam ➖➖❌❌✅",
-    "• Partidos: DaVa 2114 | Jekunam 1971",
-    "• Liga: LaLiga",
-    "• Unibet: 1 1.77 · X 3.10 · 2 3.90 (sin margen 49%/28%/22%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.77 (+10%) · Paf España 1.77 (+10%)"
-   ],
    "context": "EA FC Esoccer Battle DaVa vs Jekunam (LaLiga): goles esperados 3.15-2.09, 1X2 62%/18%/20%. Sin cuotas de casa.",
    "captured": "2026-12-30T14:12",
    "version": "7445c9c",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-1",
+   "result": true,
+   "close_p": null,
+   "logged": true
   }
  ],
  "bank": {
