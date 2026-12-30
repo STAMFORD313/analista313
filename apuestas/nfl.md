@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 30/12/2026 02:35 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Oregon Ducks vs Houston Cougars — 30/12 · 03:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 55.5 puntos** @ **1.93** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **53.7** puntos · línea 55.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Oregon Ducks ✅❌✅❌✅ | Houston Cougars ✅✅✅✅❌  
-• H2H: sin precedentes  
-• Bajas: Oregon Ducks: sin bajas; Houston Cougars: sin bajas  
-
-## Oregon Ducks vs Houston Cougars — 30/12 · 03:00
-
-👀 candidata · 🏈 NCAA Football · **Oregon Ducks -4** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Oregon Ducks cubre -4 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: Oregon Ducks ✅❌✅❌✅ | Houston Cougars ✅✅✅✅❌  
-• H2H: sin precedentes  
-• Bajas: Oregon Ducks: sin bajas; Houston Cougars: sin bajas  
-
-## Oregon Ducks vs Houston Cougars — 30/12 · 03:00
-
-👀 candidata · 🏈 NCAA Football · **Gana Oregon Ducks** @ **1.54** (DraftKings) · prob 62% vs casas 62% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Oregon Ducks 76% · Gana Houston Cougars 24%  
-Casas: Oregon Ducks 62% · Houston Cougars 38%  
-Hándicap ORE -4 · Total puntos 55.5  
-🔎 **Claves**  
-• Forma: Oregon Ducks ✅❌✅❌✅ | Houston Cougars ✅✅✅✅❌  
-• H2H: sin precedentes  
-• Bajas: Oregon Ducks: sin bajas; Houston Cougars: sin bajas  
-• Favorito de las casas: Oregon Ducks @ 1.54  
+Actualizado 30/12/2026 03:05 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Auburn Tigers vs Louisville Cardinals — 30/12 · 17:30
 
