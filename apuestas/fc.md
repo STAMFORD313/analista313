@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 30/12/2026 12:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/12/2026 12:40 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Paka vs Rodja — 30/12 · 12:12
+## Jekunam vs BlackStar98 — 30/12 · 12:42
 
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Rodja** @ **2.32** (Unibet) · prob 47% vs casas 37% · ventaja +8%
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana BlackStar98** @ **2.08** (Unibet) · prob 55% vs casas 42% · ventaja +15%
 
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 122.442 partidos)  
-Goles esperados: Paka 2.87 · Rodja 3.17  
-Ganador: Paka 35% · empate 19% · Rodja 47%  
-Total: más de 6.5 goles 40% · menos 60%  
-Hándicap Rodja: −1.5 31% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 122.470 partidos)  
+Goles esperados: Jekunam 1.94 · BlackStar98 2.62  
+Ganador: Jekunam 24% · empate 20% · BlackStar98 55%  
+Total: más de 4.5 goles 48% · menos 52%  
+Hándicap BlackStar98: −1.5 34% · −2.5 19%  
 🔎 **Claves**  
-• Forma: Paka ✅❌❌❌❌ | Rodja ✅✅✅❌➖  
-• Partidos: Paka 1705 | Rodja 1569  
-• Liga: World Cup A  
-• Unibet: 1 2.12 · X 4.00 · 2 2.32 (sin margen 41%/22%/37%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.32 (+8%) · Paf España 2.32 (+8%)  
+• Forma: Jekunam ➖❌❌✅❌ | BlackStar98 ➖➖✅✅✅  
+• Partidos: Jekunam 1962 | BlackStar98 451  
+• Liga: Bundesliga  
+• Unibet: 1 3.20 · X 2.75 · 2 2.08 (sin margen 27%/31%/42%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.08 (+15%) · Paf España 2.08 (+15%)  
 
-## v1nn vs cl1vlind — 30/12 · 12:15
+## DaVa vs MeLToSik — 30/12 · 12:42
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana v1nn** @ **1.91** (Unibet) · prob 58% vs casas 45% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 122.442 partidos)  
-Goles esperados: v1nn 4.14 · cl1vlind 3.13  
-Ganador: v1nn 58% · empate 16% · cl1vlind 26%  
-Total: más de 7.5 goles 44% · menos 56%  
-Hándicap v1nn: −1.5 42% · −2.5 28%  
-🔎 **Claves**  
-• Forma: v1nn ✅❌➖➖✅ | cl1vlind ❌❌➖✅➖  
-• Partidos: v1nn 1614 | cl1vlind 1651  
-• Liga: World Cup B  
-• Unibet: 1 1.91 · X 4.10 · 2 2.60 (sin margen 45%/21%/33%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.91 (+12%) · Paf España 1.91 (+12%)  
-
-## Jekunam vs DaVa — 30/12 · 12:18
-
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana DaVa** @ **1.73** (Unibet) · prob 63% vs casas 50% · ventaja +9%
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana DaVa** @ **1.61** (Unibet) · prob 68% vs casas 55% · ventaja +9%
 
 - ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 122.442 partidos)  
-Goles esperados: Jekunam 1.97 · DaVa 3.07  
-Ganador: Jekunam 19% · empate 18% · DaVa 63%  
-Total: más de 5.5 goles 39% · menos 61%  
-Hándicap DaVa: −1.5 42% · −2.5 26%  
+📊 **Escenarios** (Poisson por jugador, 122.470 partidos)  
+Goles esperados: DaVa 2.74 · MeLToSik 1.48  
+Ganador: DaVa 68% · empate 18% · MeLToSik 14%  
+Total: más de 4.5 goles 41% · menos 59%  
+Hándicap DaVa: −1.5 44% · −2.5 26%  
 🔎 **Claves**  
-• Forma: Jekunam ❌✅➖❌❌ | DaVa ❌➖➖✅✅  
-• Partidos: Jekunam 1960 | DaVa 2103  
+• Forma: DaVa ➖➖✅✅✅ | MeLToSik ❌❌✅❌❌  
+• Partidos: DaVa 2104 | MeLToSik 2042  
 • Liga: Bundesliga  
-• Unibet: 1 3.70 · X 3.35 · 2 1.73 (sin margen 24%/26%/50%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.73 (+9%) · Paf España 1.73 (+9%)  
+• Unibet: 1 1.61 · X 3.35 · 2 4.60 (sin margen 55%/26%/19%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.61 (+9%) · Paf España 1.61 (+9%)  
+
+## Frantsuz vs flamez — 30/12 · 12:50
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana flamez** @ **2.35** (Unibet) · prob 50% vs casas 37% · ventaja +17%
+
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 122.470 partidos)  
+Goles esperados: Frantsuz 3.94 · flamez 4.41  
+Ganador: Frantsuz 35% · empate 15% · flamez 50%  
+Total: más de 8.5 goles 46% · menos 54%  
+Hándicap flamez: −1.5 36% · −2.5 24%  
+🔎 **Claves**  
+• Forma: Frantsuz ❌✅❌❌✅ | flamez ✅➖✅❌✅  
+• Partidos: Frantsuz 1301 | flamez 1391  
+• Liga: Champions League A 2x6  
+• Unibet: 1 1.98 · X 4.60 · 2 2.35 (sin margen 44%/19%/37%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.35 (+17%) · Paf España 2.35 (+17%)  
 
