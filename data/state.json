@@ -553,9 +553,6 @@
   "cbb|2027-01-01|Longwood Lancers|Charleston Southern Buccaneers",
   "cbb|2027-01-01|Belmont Bruins|UIC Flames",
   "cbb|2027-01-02|Rider Broncs|Fairfield Stags",
-  "fc|2445523",
-  "fc|2445950",
-  "fc|2445949",
   "fc|2445692",
   "fc|2445999",
   "fc|2445700",
@@ -1555,7 +1552,10 @@
   "fc|2455878",
   "fc|2456749",
   "fc|2456751",
-  "fc|2456750"
+  "fc|2456750",
+  "fc|2456755",
+  "fc|2456137",
+  "fc|2456135"
  ],
  "signals": [
   {
@@ -7795,7 +7795,11 @@
    "version": "1745972",
    "bajas": "Florida State Seminoles: sin bajas; Syracuse Orange: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "score": "67-53",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "sph",
@@ -7816,7 +7820,11 @@
    "version": "1745972",
    "bajas": "Florida State Seminoles: sin bajas; Syracuse Orange: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "67-53",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "home",
@@ -7836,7 +7844,11 @@
    "version": "1745972",
    "bajas": "Florida State Seminoles: sin bajas; Syracuse Orange: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "score": "67-53",
+   "close_p": 0.463,
+   "logged": true
   },
   {
    "market": "over",
@@ -7961,30 +7973,6 @@
    "considered": true,
    "placed": false,
    "score": "0-7",
-   "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "goldfer",
-   "odds": 1.13,
-   "book": "cuota justa (sin casa)",
-   "implied": 0.885,
-   "edge": 0.0,
-   "p": 0.885,
-   "key": "fc|2451076",
-   "match": "goldfer vs reddevil",
-   "start": "2026-12-27T01:15:00+00:00",
-   "league": "🎮⚽ FC 27 · Champions League B",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle goldfer vs reddevil (Champions League B): goles esperados 4.48-1.61, 1X2 88%/7%/4%. Sin cuotas de casa.",
-   "captured": "2026-12-27T00:29",
-   "version": "1745972",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "5-2",
    "result": true,
    "close_p": null,
    "logged": true
@@ -24197,19 +24185,6 @@
    "start": "2026-12-30T01:27:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 121.932 partidos)",
-    "Goles esperados: reddevil 1.55 · Kavviro 5.49",
-    "Ganador: reddevil 2% · empate 4% · Kavviro 93%",
-    "Total: más de 7.5 goles 41% · menos 59%",
-    "Hándicap Kavviro: −1.5 82% · −2.5 70%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: reddevil ❌❌❌❌❌ | Kavviro ✅✅➖✅✅",
-    "• Partidos: reddevil 594 | Kavviro 1672",
-    "• Liga: Champions League B",
-    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
-   ],
    "context": "EA FC Esoccer Battle reddevil vs Kavviro (Champions League B): goles esperados 1.55-5.49, 1X2 2%/4%/93%. Sin cuotas de casa.",
    "captured": "2026-12-30T00:04",
    "version": "b902cee",
@@ -24263,25 +24238,16 @@
    "start": "2026-12-30T01:15:00+00:00",
    "league": "🎮⚽ FC 27 · Champions League B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 121.932 partidos)",
-    "Goles esperados: Nightxx 5.51 · reddevil 2.62",
-    "Ganador: Nightxx 84% · empate 8% · reddevil 8%",
-    "Total: más de 8.5 goles 42% · menos 58%",
-    "Hándicap Nightxx: −1.5 68% · −2.5 55%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Nightxx ➖❌✅❌❌ | reddevil ❌❌❌❌❌",
-    "• Partidos: Nightxx 1655 | reddevil 594",
-    "• Liga: Champions League B",
-    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
-   ],
    "context": "EA FC Esoccer Battle Nightxx vs reddevil (Champions League B): goles esperados 5.51-2.62, 1X2 84%/8%/8%. Sin cuotas de casa.",
    "captured": "2026-12-30T00:04",
    "version": "b902cee",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -24381,6 +24347,42 @@
    "bajas": "",
    "considered": true,
    "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Totti",
+   "odds": 3.65,
+   "book": "Unibet",
+   "implied": 0.239,
+   "edge": 0.225,
+   "sin_stake": true,
+   "p": 0.336,
+   "key": "fc|2456755",
+   "match": "Tesla vs Totti",
+   "start": "2026-12-30T01:48:00+00:00",
+   "league": "🎮⚽ FC 27 · World Cup B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 121.997 partidos)",
+    "Goles esperados: Tesla 3.34 · Totti 3.08",
+    "Ganador: Tesla 48% · empate 18% · Totti 34%",
+    "Total: más de 6.5 goles 46% · menos 54%",
+    "Hándicap Tesla: −1.5 31% · −2.5 18%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Tesla ❌✅❌❌❌ | Totti ✅✅✅➖✅",
+    "• Partidos: Tesla 1883 | Totti 1826",
+    "• Liga: World Cup B",
+    "• Unibet: 1 1.65 · X 3.75 · 2 3.65 (sin margen 53%/23%/24%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 3.65 (+23%) · Paf España 3.65 (+23%)"
+   ],
+   "context": "EA FC Esoccer Battle Tesla vs Totti (World Cup B): goles esperados 3.34-3.08, 1X2 48%/18%/34%. Sin cuotas de casa.",
+   "captured": "2026-12-30T01:35",
+   "version": "db755e2",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "anunciada": true
   }
  ],
  "bank": {
@@ -24843,7 +24845,7 @@
  },
  "scoreboard_id": 156,
  "scoreboard_text": "📊 <b>MARCADOR DEL BOT</b>\n━━━━━━━━━━━━━━━\n🟩 Ganadas: <b>11</b> (37 %)\n🟥 Perdidas: <b>19</b> (63 %)\n⏳ En juego: 0\n\nÚltimas 30:\n🟥🟥🟥🟩🟥🟩🟥🟥🟥🟥🟥🟥🟥🟥🟩🟥🟥🟩🟩🟩🟩🟩🟥🟥🟥🟥🟩🟩🟥🟩\n━━━━━━━━━━━━━━━\n💵 Beneficio -17.17 $ · ROI -30.9 %\n📐 CLV medio +2.5 % (cuota cogida vs cierre)\n💰 Banca: <b>82.83 €</b> (-17.17 € desde 100 €) · libre 82.83 €{\"inline_keyboard\": [[{\"text\": \"\\ud83d\\udcc8 Ver historial completo y fallos\", \"url\": \"https://github.com/STAMFORD313/analista313/blob/main/ESTADISTICAS.md\"}], [{\"text\": \"\\u26bd F\\u00fatbol\", \"callback_data\": \"dep:futbol\"}, {\"text\": \"\\ud83c\\udfc0 NBA\\u00b7NCAA\", \"callback_data\": \"dep:nba\"}, {\"text\": \"\\ud83c\\udfc8 NFL\\u00b7NCAA\", \"callback_data\": \"dep:nfl\"}], [{\"text\": \"\\ud83c\\udfc6 Champions\\u00b7Europa\", \"callback_data\": \"dep:europa\"}, {\"text\": \"\\ud83c\\udfd2 NHL\", \"callback_data\": \"dep:nhl\"}, {\"text\": \"\\u26be MLB\", \"callback_data\": \"dep:mlb\"}], [{\"text\": \"\\ud83e\\udd4a UFC\", \"callback_data\": \"dep:ufc\"}, {\"text\": \"\\ud83c\\udfbe Tenis\", \"callback_data\": \"dep:tenis\"}, {\"text\": \"\\ud83c\\udfae CS2\", \"callback_data\": \"dep:cs2\"}], [{\"text\": \"\\ud83d\\udc09 Dota 2\", \"callback_data\": \"dep:dota2\"}, {\"text\": \"\\ud83e\\uddd9 LoL\", \"callback_data\": \"dep:lol\"}, {\"text\": \"\\ud83d\\udd2b R6 Siege\", \"callback_data\": \"dep:r6\"}], [{\"text\": \"\\ud83d\\udcf1 MLBB\", \"callback_data\": \"dep:mlbb\"}, {\"text\": \"\\ud83c\\udfae\\u26bd FC 27\", \"callback_data\": \"dep:fc\"}]]}",
- "fc_sent": "2026-12-29T21:33:04.479474+00:00",
+ "fc_sent": "2026-12-30T01:35:55.128510+00:00",
  "sgp": {
   "E1|2026-12-29|Swansea|QPR": {
    "match": "Swansea vs QPR",

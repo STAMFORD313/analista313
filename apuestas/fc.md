@@ -1,42 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 30/12/2026 02:04 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/12/2026 02:35 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Nightxx vs reddevil — 30/12 · 02:15
+## Tesla vs Totti — 30/12 · 02:48
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Nightxx** @ **1.19** (cuota justa (sin casa)) · prob 84% vs casas 84% · ventaja +0%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Totti** @ **3.65** (Unibet) · prob 34% vs casas 24% · ventaja +22%
 
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 121.932 partidos)  
-Goles esperados: Nightxx 5.51 · reddevil 2.62  
-Ganador: Nightxx 84% · empate 8% · reddevil 8%  
-Total: más de 8.5 goles 42% · menos 58%  
-Hándicap Nightxx: −1.5 68% · −2.5 55%  
+📊 **Escenarios** (Poisson por jugador, 121.997 partidos)  
+Goles esperados: Tesla 3.34 · Totti 3.08  
+Ganador: Tesla 48% · empate 18% · Totti 34%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap Tesla: −1.5 31% · −2.5 18%  
 🔎 **Claves**  
-• Forma: Nightxx ➖❌✅❌❌ | reddevil ❌❌❌❌❌  
-• Partidos: Nightxx 1655 | reddevil 594  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
-
-## reddevil vs Kavviro — 30/12 · 02:27
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Kavviro** @ **1.07** (cuota justa (sin casa)) · prob 93% vs casas 93% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 121.932 partidos)  
-Goles esperados: reddevil 1.55 · Kavviro 5.49  
-Ganador: reddevil 2% · empate 4% · Kavviro 93%  
-Total: más de 7.5 goles 41% · menos 59%  
-Hándicap Kavviro: −1.5 82% · −2.5 70%  
-🔎 **Claves**  
-• Forma: reddevil ❌❌❌❌❌ | Kavviro ✅✅➖✅✅  
-• Partidos: reddevil 594 | Kavviro 1672  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+• Forma: Tesla ❌✅❌❌❌ | Totti ✅✅✅➖✅  
+• Partidos: Tesla 1883 | Totti 1826  
+• Liga: World Cup B  
+• Unibet: 1 1.65 · X 3.75 · 2 3.65 (sin margen 53%/23%/24%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.65 (+23%) · Paf España 3.65 (+23%)  
 
 ## Sheva vs Kostolom89 — 30/12 · 02:58
 
