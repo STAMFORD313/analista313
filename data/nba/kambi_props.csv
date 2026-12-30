@@ -12277,3 +12277,7 @@ Point Spread - Including Overtime,Sacramento Kings,OT_ONE,8.5,1.9,2026-12-29T05:
 Point Spread - Including Overtime,Philadelphia 76ers,OT_TWO,-8.5,1.9,2026-12-29T05:51:41.189935+00:00,2026-12-30T03:00Z,Sacramento Kings,Philadelphia 76ers
 Moneyline - Including Overtime,Sacramento Kings,OT_ONE,,3.45,2026-12-29T05:51:41.189935+00:00,2026-12-30T03:00Z,Sacramento Kings,Philadelphia 76ers
 Moneyline - Including Overtime,Philadelphia 76ers,OT_TWO,,1.3,2026-12-29T05:51:41.189935+00:00,2026-12-30T03:00Z,Sacramento Kings,Philadelphia 76ers
+Moneyline - Including Overtime,Detroit Pistons,OT_ONE,,1.25,2026-12-30T00:02:18.041064+00:00,2026-12-31T00:00Z,Detroit Pistons,New Orleans Pelicans
+Moneyline - Including Overtime,New Orleans Pelicans,OT_TWO,,3.95,2026-12-30T00:02:18.041064+00:00,2026-12-31T00:00Z,Detroit Pistons,New Orleans Pelicans
+Point Spread - Including Overtime,Detroit Pistons,OT_ONE,-9.5,1.93,2026-12-30T00:02:18.041064+00:00,2026-12-31T00:00Z,Detroit Pistons,New Orleans Pelicans
+Point Spread - Including Overtime,New Orleans Pelicans,OT_TWO,9.5,1.88,2026-12-30T00:02:18.041064+00:00,2026-12-31T00:00Z,Detroit Pistons,New Orleans Pelicans

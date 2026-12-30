@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 30/12/2026 00:33 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/12/2026 01:04 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Oregon Ducks vs Houston Cougars — 30/12 · 03:00
 
@@ -383,6 +383,138 @@ Hándicap CIN -7.5 · Total puntos 51.5
 • H2H: 22 desde 2016: 9-13  
 • Bajas: Cincinnati Bengals: 6 fuera, 19 duda (Colbie Young, Swayze Bozeman, Cedric Johnson); Baltimore Ravens: 6 fuera, 19 duda (Lamar Jackson, John Jenkins, Nate Wiggins)  
 • Favorito de las casas: Cincinnati Bengals @ 1.24  
+
+## Notre Dame Fighting Irish vs Iowa Hawkeyes — 01/01 · 18:00
+
+👀 candidata · 🏈 NCAA Football · **Más de 43.5 puntos** @ **1.85** (DraftKings) · prob 57% vs casas 52% · ventaja +5%
+
+- ❌ Valor: ventaja +5% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **48.6** puntos · línea 43.5  
+Más 57% · Menos 43%  
+🔎 **Claves**  
+• Forma: Notre Dame Fighting Irish ✅✅✅❌✅ | Iowa Hawkeyes ❌✅❌✅✅  
+• H2H: sin precedentes  
+• Bajas: Notre Dame Fighting Irish: sin bajas; Iowa Hawkeyes: sin bajas  
+
+## Notre Dame Fighting Irish vs Iowa Hawkeyes — 01/01 · 18:00
+
+👀 candidata · 🏈 NCAA Football · **Notre Dame Fighting Irish -10** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Notre Dame Fighting Irish cubre -10 con prob. 51% (casas 51%)  
+🔎 **Claves**  
+• Forma: Notre Dame Fighting Irish ✅✅✅❌✅ | Iowa Hawkeyes ❌✅❌✅✅  
+• H2H: sin precedentes  
+• Bajas: Notre Dame Fighting Irish: sin bajas; Iowa Hawkeyes: sin bajas  
+
+## Notre Dame Fighting Irish vs Iowa Hawkeyes — 01/01 · 18:00
+
+👀 candidata · 🏈 NCAA Football · **Gana Notre Dame Fighting Irish** @ **1.25** (DraftKings) · prob 77% vs casas 77% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 9.483 partidos y bajas)  
+Gana Notre Dame Fighting Irish 74% · Gana Iowa Hawkeyes 26%  
+Casas: Notre Dame Fighting Irish 77% · Iowa Hawkeyes 23%  
+Hándicap ND -10 · Total puntos 43.5  
+🔎 **Claves**  
+• Forma: Notre Dame Fighting Irish ✅✅✅❌✅ | Iowa Hawkeyes ❌✅❌✅✅  
+• H2H: sin precedentes  
+• Bajas: Notre Dame Fighting Irish: sin bajas; Iowa Hawkeyes: sin bajas  
+• Favorito de las casas: Notre Dame Fighting Irish @ 1.25  
+
+## Georgia Bulldogs vs BYU Cougars — 01/01 · 22:00
+
+👀 candidata · 🏈 NCAA Football · **Más de 49.5 puntos** @ **1.91** (DraftKings) · prob 54% vs casas 50% · ventaja +3%
+
+- ❌ Valor: ventaja +3% (mín. 7% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **52.9** puntos · línea 49.5  
+Más 54% · Menos 46%  
+🔎 **Claves**  
+• Forma: Georgia Bulldogs ✅✅✅❌✅ | BYU Cougars ✅✅❌✅✅  
+• H2H: sin precedentes  
+• Bajas: Georgia Bulldogs: sin bajas; BYU Cougars: sin bajas  
+
+## Georgia Bulldogs vs BYU Cougars — 01/01 · 22:00
+
+👀 candidata · 🏈 NCAA Football · **Georgia Bulldogs -17.5** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Georgia Bulldogs cubre -17.5 con prob. 49% (casas 49%)  
+🔎 **Claves**  
+• Forma: Georgia Bulldogs ✅✅✅❌✅ | BYU Cougars ✅✅❌✅✅  
+• H2H: sin precedentes  
+• Bajas: Georgia Bulldogs: sin bajas; BYU Cougars: sin bajas  
+
+## Georgia Bulldogs vs BYU Cougars — 01/01 · 22:00
+
+👀 candidata · 🏈 NCAA Football · **Gana Georgia Bulldogs** @ **1.11** (DraftKings) · prob 86% vs casas 86% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 9.483 partidos y bajas)  
+Gana Georgia Bulldogs 77% · Gana BYU Cougars 23%  
+Casas: Georgia Bulldogs 86% · BYU Cougars 14%  
+Hándicap UGA -17.5 · Total puntos 49.5  
+🔎 **Claves**  
+• Forma: Georgia Bulldogs ✅✅✅❌✅ | BYU Cougars ✅✅❌✅✅  
+• H2H: sin precedentes  
+• Bajas: Georgia Bulldogs: sin bajas; BYU Cougars: sin bajas  
+• Favorito de las casas: Georgia Bulldogs @ 1.11  
+
+## Wake Forest Demon Deacons vs Texas Longhorns — 02/01 · 02:00
+
+👀 candidata · 🏈 NCAA Football · **Más de 43.5 puntos** @ **1.87** (DraftKings) · prob 59% vs casas 51% · ventaja +11%
+
+- ✅ Valor: ventaja +11% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **51.0** puntos · línea 43.5  
+Más 59% · Menos 41%  
+🔎 **Claves**  
+• Forma: Wake Forest Demon Deacons ✅✅✅✅✅ | Texas Longhorns ❌❌✅✅✅  
+• H2H: sin precedentes  
+• Bajas: Wake Forest Demon Deacons: sin bajas; Texas Longhorns: sin bajas  
+
+## Wake Forest Demon Deacons vs Texas Longhorns — 02/01 · 02:00
+
+👀 candidata · 🏈 NCAA Football · **Wake Forest Demon Deacons +3.5** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Wake Forest Demon Deacons cubre +3.5 con prob. 51% (casas 51%)  
+🔎 **Claves**  
+• Forma: Wake Forest Demon Deacons ✅✅✅✅✅ | Texas Longhorns ❌❌✅✅✅  
+• H2H: sin precedentes  
+• Bajas: Wake Forest Demon Deacons: sin bajas; Texas Longhorns: sin bajas  
+
+## Wake Forest Demon Deacons vs Texas Longhorns — 02/01 · 02:00
+
+👀 candidata · 🏈 NCAA Football · **Gana Wake Forest Demon Deacons** @ **2.45** (DraftKings) · prob 39% vs casas 39% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 9.483 partidos y bajas)  
+Gana Wake Forest Demon Deacons 25% · Gana Texas Longhorns 75%  
+Casas: Wake Forest Demon Deacons 39% · Texas Longhorns 61%  
+Hándicap TEX -3.5 · Total puntos 43.5  
+🔎 **Claves**  
+• Forma: Wake Forest Demon Deacons ✅✅✅✅✅ | Texas Longhorns ❌❌✅✅✅  
+• H2H: sin precedentes  
+• Bajas: Wake Forest Demon Deacons: sin bajas; Texas Longhorns: sin bajas  
+• Favorito de las casas: Texas Longhorns @ 1.57  
 
 ## Wisconsin Badgers vs Oklahoma Sooners — 02/01 · 18:00
 
