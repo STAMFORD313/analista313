@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 30/12/2026 18:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/12/2026 18:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kentucky Wildcats vs Penn State Nittany Lions — 30/12 · 21:00
 
