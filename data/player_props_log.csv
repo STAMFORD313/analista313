@@ -65855,3 +65855,978 @@ fecha,partido,jugador,mercado,linea,cuota,p_casa,p_modelo,titular,valor,acierto
 2026-12-29,Benfica vs Sp Lisbon,Gianluca Prestianni,Player's shots on target,0.5,1.44,0.6944,0.5579,1,3.0,1
 2026-12-29,Benfica vs Sp Lisbon,Jakub Kamiński,Player's shots on target,0.5,1.62,0.6173,0.1193,0,0.0,0
 2026-12-29,Benfica vs Sp Lisbon,Andreas Schjelderup,Player's shots on target,0.5,1.73,0.578,0.4015,1,1.0,1
+2026-12-30,Coventry vs Brentford,Victor Torp,To score at least 2 goals,1.5,31.0,0.0323,0.001,0,0.0,0
+2026-12-30,Coventry vs Brentford,Yann Gboho,Player's shots on target,0.5,1.89,0.5291,0.4318,1,2.0,1
+2026-12-30,Coventry vs Brentford,Vitaly Janelt,To Get a Card,0.5,2.9,0.3448,0.223,1,0.0,0
+2026-12-30,Coventry vs Brentford,Gustavo Hamer,To Get a Card,0.5,3.4,0.2941,0.0738,0,0.0,0
+2026-12-30,Coventry vs Brentford,Jack Rudoni,To give an assist,0.5,5.5,0.1818,0.1813,1,0.0,0
+2026-12-30,Coventry vs Brentford,Dango Ouattara,To Score,0.5,3.6,0.2778,0.0534,0,0.0,0
+2026-12-30,Coventry vs Brentford,Dango Ouattara,Player's shots on target,0.5,1.78,0.5618,0.1299,0,0.0,0
+2026-12-30,Coventry vs Brentford,Victor Torp,To Get a Card,0.5,3.3,0.303,0.028,0,0.0,0
+2026-12-30,Coventry vs Brentford,Bobby Thomas,To Score,0.5,7.0,0.1429,0.0601,1,0.0,0
+2026-12-30,Coventry vs Brentford,Brandon Thomas-Asante,To Score,0.5,3.8,0.2632,0.2483,1,0.0,0
+2026-12-30,Coventry vs Brentford,Igor Thiago,Player's shots on target,2.5,3.7,0.2703,0.0302,1,2.0,0
+2026-12-30,Coventry vs Brentford,Gustavo Hamer,Player's shots on target,0.5,2.25,0.4444,0.1228,0,0.0,0
+2026-12-30,Coventry vs Brentford,Aurèle Amenda,To Score,0.5,11.5,0.087,0.0113,0,0.0,0
+2026-12-30,Coventry vs Brentford,Victor Torp,To give an assist,0.5,6.0,0.1667,0.0373,0,0.0,0
+2026-12-30,Coventry vs Brentford,Sepp van den Berg,To Score,0.5,8.5,0.1176,0.0173,1,0.0,0
+2026-12-30,Coventry vs Brentford,Ethan Pinnock,Player's shots on target,0.5,4.8,0.2083,0.1273,1,0.0,0
+2026-12-30,Coventry vs Brentford,Yann Gboho,To Get a Card,0.5,4.7,0.2128,0.0755,1,0.0,0
+2026-12-30,Coventry vs Brentford,Kristoffer Ajer,To score at least 2 goals,1.5,111.0,0.009,0.0014,1,0.0,0
+2026-12-30,Coventry vs Brentford,Mikkel Damsgaard,To Score,0.5,3.8,0.2632,0.0808,1,0.0,0
+2026-12-30,Coventry vs Brentford,Ethan Pinnock,To Score,0.5,12.0,0.0833,0.0255,1,0.0,0
+2026-12-30,Coventry vs Brentford,Jack Rudoni,To Get a Card,0.5,3.7,0.2703,0.0746,1,0.0,0
+2026-12-30,Coventry vs Brentford,Keane Lewis-Potter,Player's shots on target,0.5,2.25,0.4444,0.3072,1,1.0,1
+2026-12-30,Coventry vs Brentford,Stephen Mfuni,Player's shots on target,0.5,4.0,0.25,0.1851,1,0.0,0
+2026-12-30,Coventry vs Brentford,Michael Kayode,To Get a Card,0.5,4.3,0.2326,0.1589,1,1.0,1
+2026-12-30,Coventry vs Brentford,Jack Rudoni,To score at least 2 goals,1.5,23.0,0.0435,0.0222,1,1.0,0
+2026-12-30,Coventry vs Brentford,Michael Kayode,To Score,0.5,9.5,0.1053,0.0365,1,0.0,0
+2026-12-30,Coventry vs Brentford,Mamadou Sangaré,To give an assist,0.5,5.75,0.1739,0.0226,0,0.0,0
+2026-12-30,Coventry vs Brentford,Keane Lewis-Potter,To give an assist,0.5,4.8,0.2083,0.0703,1,0.0,0
+2026-12-30,Coventry vs Brentford,Mamadou Sangaré,To Get a Card,0.5,3.4,0.2941,0.0399,0,0.0,0
+2026-12-30,Coventry vs Brentford,Matt Grimes,To Score,0.5,12.5,0.08,0.0602,1,0.0,0
+2026-12-30,Coventry vs Brentford,Jaidon Anthony,To Get a Card,0.5,5.3,0.1887,0.0905,1,0.0,0
+2026-12-30,Coventry vs Brentford,Brandon Thomas-Asante,Player's shots on target,0.5,1.65,0.6061,0.5581,1,1.0,1
+2026-12-30,Coventry vs Brentford,Stephen Mfuni,To Get a Card,0.5,3.8,0.2632,0.113,1,1.0,1
+2026-12-30,Coventry vs Brentford,Kevin Schade,Player's shots on target,2.5,7.0,0.1429,0.0325,1,1.0,0
+2026-12-30,Coventry vs Brentford,Keane Lewis-Potter,Player's shots on target,1.5,7.0,0.1429,0.0529,1,1.0,0
+2026-12-30,Coventry vs Brentford,Kevin Schade,To score at least 3 goals,2.5,46.0,0.0217,0.0021,1,0.0,0
+2026-12-30,Coventry vs Brentford,Kevin Schade,To Score,0.5,2.75,0.3636,0.2205,1,0.0,0
+2026-12-30,Coventry vs Brentford,Kevin Schade,To score at least 2 goals,1.5,10.5,0.0952,0.0263,1,0.0,0
+2026-12-30,Coventry vs Brentford,Jaidon Anthony,Player's shots on target,1.5,4.4,0.2273,0.1369,1,2.0,1
+2026-12-30,Coventry vs Brentford,Tatsuhiro Sakamoto,Player's shots on target,1.5,10.0,0.1,0.0757,1,0.0,0
+2026-12-30,Coventry vs Brentford,Aurèle Amenda,To give an assist,0.5,14.0,0.0714,0.005,0,0.0,0
+2026-12-30,Coventry vs Brentford,Kevin Schade,To give an assist,0.5,3.9,0.2564,0.0653,1,0.0,0
+2026-12-30,Coventry vs Brentford,Michael Kayode,To give an assist,0.5,8.0,0.125,0.0467,1,0.0,0
+2026-12-30,Coventry vs Brentford,Dango Ouattara,Player's shots on target,1.5,4.7,0.2128,0.0088,0,0.0,0
+2026-12-30,Coventry vs Brentford,Aurèle Amenda,To score at least 2 goals,1.5,131.0,0.0076,0.0001,0,0.0,0
+2026-12-30,Coventry vs Brentford,Kevin Schade,Player's shots on target,0.5,1.4,0.7143,0.4967,1,1.0,1
+2026-12-30,Coventry vs Brentford,Igor Thiago,To Score,0.5,1.93,0.5181,0.2681,1,1.0,1
+2026-12-30,Coventry vs Brentford,Matt Grimes,Player's shots on target,0.5,5.3,0.1887,0.1534,1,0.0,0
+2026-12-30,Coventry vs Brentford,Jack Rudoni,Player's shots on target,1.5,4.5,0.2222,0.1165,1,2.0,1
+2026-12-30,Coventry vs Brentford,Victor Torp,Player's shots on target,1.5,6.25,0.16,0.0078,0,0.0,0
+2026-12-30,Coventry vs Brentford,Bobby Thomas,To give an assist,0.5,11.5,0.087,0.0432,1,0.0,0
+2026-12-30,Coventry vs Brentford,Aurèle Amenda,Player's shots on target,0.5,4.8,0.2083,0.0484,0,0.0,0
+2026-12-30,Coventry vs Brentford,Mamadou Sangaré,Player's shots on target,1.5,8.0,0.125,0.0032,0,0.0,0
+2026-12-30,Coventry vs Brentford,Gustavo Hamer,Player's shots on target,1.5,7.0,0.1429,0.0079,0,0.0,0
+2026-12-30,Coventry vs Brentford,Stephen Mfuni,To give an assist,0.5,15.0,0.0667,0.0163,1,0.0,0
+2026-12-30,Coventry vs Brentford,Kevin Schade,To Get a Card,0.5,4.3,0.2326,0.1665,1,0.0,0
+2026-12-30,Coventry vs Brentford,Ethan Pinnock,To give an assist,0.5,16.0,0.0625,0.0118,1,0.0,0
+2026-12-30,Coventry vs Brentford,Matt Grimes,To give an assist,0.5,13.0,0.0769,0.0421,1,0.0,0
+2026-12-30,Coventry vs Brentford,Mikkel Damsgaard,Player's shots on target,1.5,5.8,0.1724,0.0387,1,0.0,0
+2026-12-30,Coventry vs Brentford,Sepp van den Berg,To give an assist,0.5,11.5,0.087,0.0348,1,0.0,0
+2026-12-30,Coventry vs Brentford,Kevin Schade,Player's shots on target,1.5,3.0,0.3333,0.1512,1,1.0,0
+2026-12-30,Coventry vs Brentford,Jack Rudoni,To score at least 3 goals,2.5,141.0,0.0071,0.0016,1,1.0,0
+2026-12-30,Coventry vs Brentford,Milan Van Ewijk,To give an assist,0.5,10.0,0.1,0.0851,1,1.0,1
+2026-12-30,Coventry vs Brentford,Yann Gboho,Player's shots on target,1.5,5.1,0.1961,0.1106,1,2.0,1
+2026-12-30,Coventry vs Brentford,Igor Thiago,Player's shots on target,3.5,8.0,0.125,0.0049,1,2.0,0
+2026-12-30,Coventry vs Brentford,Kristoffer Ajer,To give an assist,0.5,8.5,0.1176,0.0182,1,0.0,0
+2026-12-30,Coventry vs Brentford,Stephen Mfuni,To Score,0.5,10.0,0.1,0.042,1,0.0,0
+2026-12-30,Coventry vs Brentford,Dango Ouattara,To Get a Card,0.5,4.0,0.25,0.0281,0,0.0,0
+2026-12-30,Coventry vs Brentford,Milan Van Ewijk,To Score,0.5,13.0,0.0769,0.0141,1,0.0,0
+2026-12-30,Coventry vs Brentford,Victor Torp,To Score,0.5,4.7,0.2128,0.0438,0,0.0,0
+2026-12-30,Coventry vs Brentford,Jack Rudoni,To Score,0.5,4.0,0.25,0.203,1,1.0,1
+2026-12-30,Coventry vs Brentford,Ethan Pinnock,To Get a Card,0.5,4.7,0.2128,0.1119,1,0.0,0
+2026-12-30,Coventry vs Brentford,Igor Thiago,To score at least 3 goals,2.5,19.0,0.0526,0.004,1,1.0,0
+2026-12-30,Coventry vs Brentford,Kristoffer Ajer,To Get a Card,0.5,3.8,0.2632,0.173,1,0.0,0
+2026-12-30,Coventry vs Brentford,Keane Lewis-Potter,To Get a Card,0.5,4.3,0.2326,0.0795,1,0.0,0
+2026-12-30,Coventry vs Brentford,Yann Gboho,To score at least 2 goals,1.5,26.0,0.0385,0.0136,1,0.0,0
+2026-12-30,Coventry vs Brentford,Mamadou Sangaré,To score at least 2 goals,1.5,30.0,0.0333,0.0002,0,0.0,0
+2026-12-30,Coventry vs Brentford,Brandon Thomas-Asante,To score at least 3 goals,2.5,111.0,0.009,0.0031,1,0.0,0
+2026-12-30,Coventry vs Brentford,Jaidon Anthony,To give an assist,0.5,3.8,0.2632,0.1318,1,0.0,0
+2026-12-30,Coventry vs Brentford,Gustavo Hamer,To give an assist,0.5,4.8,0.2083,0.0571,0,0.0,0
+2026-12-30,Coventry vs Brentford,Brandon Thomas-Asante,To give an assist,0.5,6.0,0.1667,0.1366,1,0.0,0
+2026-12-30,Coventry vs Brentford,Vitaly Janelt,To score at least 2 goals,1.5,81.0,0.0123,0.0043,1,0.0,0
+2026-12-30,Coventry vs Brentford,Bobby Thomas,Player's shots on target,0.5,3.0,0.3333,0.1829,1,0.0,0
+2026-12-30,Coventry vs Brentford,Yann Gboho,To Score,0.5,4.1,0.2439,0.1605,1,0.0,0
+2026-12-30,Coventry vs Brentford,Mamadou Sangaré,To Score,0.5,4.7,0.2128,0.0188,0,0.0,0
+2026-12-30,Coventry vs Brentford,Victor Torp,Player's shots on target,0.5,2.12,0.4717,0.1221,0,0.0,0
+2026-12-30,Coventry vs Brentford,Vitaly Janelt,To Score,0.5,8.0,0.125,0.091,1,0.0,0
+2026-12-30,Coventry vs Brentford,Tatsuhiro Sakamoto,To score at least 2 goals,1.5,56.0,0.0179,0.0162,1,0.0,0
+2026-12-30,Coventry vs Brentford,Milan Van Ewijk,Player's shots on target,0.5,5.2,0.1923,0.0611,1,0.0,0
+2026-12-30,Coventry vs Brentford,Tatsuhiro Sakamoto,To give an assist,0.5,7.0,0.1429,0.0796,1,0.0,0
+2026-12-30,Coventry vs Brentford,Igor Thiago,To score at least 2 goals,1.5,5.5,0.1818,0.0397,1,1.0,0
+2026-12-30,Coventry vs Brentford,Bobby Thomas,To score at least 2 goals,1.5,61.0,0.0164,0.0018,1,0.0,0
+2026-12-30,Coventry vs Brentford,Mikkel Damsgaard,To score at least 2 goals,1.5,21.0,0.0476,0.0034,1,0.0,0
+2026-12-30,Coventry vs Brentford,Matt Grimes,To Get a Card,0.5,3.8,0.2632,0.1191,1,0.0,0
+2026-12-30,Coventry vs Brentford,Igor Thiago,Player's shots on target,1.5,1.96,0.5102,0.1442,1,2.0,1
+2026-12-30,Coventry vs Brentford,Brandon Thomas-Asante,To score at least 2 goals,1.5,21.0,0.0476,0.0337,1,0.0,0
+2026-12-30,Coventry vs Brentford,Mamadou Sangaré,Player's shots on target,0.5,2.45,0.4082,0.0786,0,0.0,0
+2026-12-30,Coventry vs Brentford,Vitaly Janelt,Player's shots on target,0.5,3.9,0.2564,0.1856,1,1.0,1
+2026-12-30,Coventry vs Brentford,Jaidon Anthony,Player's shots on target,0.5,1.74,0.5747,0.4754,1,2.0,1
+2026-12-30,Coventry vs Brentford,Yann Gboho,To give an assist,0.5,5.3,0.1887,0.1007,1,0.0,0
+2026-12-30,Coventry vs Brentford,Gustavo Hamer,To Score,0.5,5.0,0.2,0.0384,0,0.0,0
+2026-12-30,Coventry vs Brentford,Bobby Thomas,To Get a Card,0.5,3.4,0.2941,0.1485,1,0.0,0
+2026-12-30,Coventry vs Brentford,Vitaly Janelt,To give an assist,0.5,5.0,0.2,0.087,1,0.0,0
+2026-12-30,Coventry vs Brentford,Mikkel Damsgaard,Player's shots on target,0.5,1.98,0.5051,0.2649,1,0.0,0
+2026-12-30,Coventry vs Brentford,Jaidon Anthony,To score at least 2 goals,1.5,20.0,0.05,0.0133,1,1.0,0
+2026-12-30,Coventry vs Brentford,Keane Lewis-Potter,To Score,0.5,4.7,0.2128,0.1251,1,0.0,0
+2026-12-30,Coventry vs Brentford,Igor Thiago,Player's shots on target,0.5,1.13,0.885,0.4864,1,2.0,1
+2026-12-30,Coventry vs Brentford,Sepp van den Berg,Player's shots on target,0.5,4.0,0.25,0.1821,1,0.0,0
+2026-12-30,Coventry vs Brentford,Mikkel Damsgaard,To Get a Card,0.5,5.5,0.1818,0.0549,1,0.0,0
+2026-12-30,Coventry vs Brentford,Stephen Mfuni,To score at least 2 goals,1.5,101.0,0.0099,0.0009,1,0.0,0
+2026-12-30,Coventry vs Brentford,Tatsuhiro Sakamoto,To Get a Card,0.5,4.0,0.25,0.1077,1,0.0,0
+2026-12-30,Coventry vs Brentford,Michael Kayode,Player's shots on target,0.5,4.5,0.2222,0.0795,1,0.0,0
+2026-12-30,Coventry vs Brentford,Keane Lewis-Potter,To score at least 2 goals,1.5,31.0,0.0323,0.0082,1,0.0,0
+2026-12-30,Coventry vs Brentford,Tatsuhiro Sakamoto,To Score,0.5,6.5,0.1538,0.1747,1,0.0,0
+2026-12-30,Coventry vs Brentford,Mikkel Damsgaard,To give an assist,0.5,3.8,0.2632,0.1146,1,0.0,0
+2026-12-30,Coventry vs Brentford,Sepp van den Berg,To Get a Card,0.5,3.9,0.2564,0.0987,1,0.0,0
+2026-12-30,Coventry vs Brentford,Dango Ouattara,To give an assist,0.5,3.8,0.2632,0.0342,0,0.0,0
+2026-12-30,Coventry vs Brentford,Michael Kayode,To score at least 2 goals,1.5,101.0,0.0099,0.0007,1,0.0,0
+2026-12-30,Coventry vs Brentford,Igor Thiago,To Get a Card,0.5,3.2,0.3125,0.1713,1,0.0,0
+2026-12-30,Coventry vs Brentford,Brandon Thomas-Asante,Player's shots on target,1.5,4.0,0.25,0.1972,1,1.0,0
+2026-12-30,Coventry vs Brentford,Jack Rudoni,Player's shots on target,0.5,1.75,0.5714,0.442,1,2.0,1
+2026-12-30,Coventry vs Brentford,Kristoffer Ajer,To Score,0.5,9.0,0.1111,0.0532,1,0.0,0
+2026-12-30,Coventry vs Brentford,Kristoffer Ajer,Player's shots on target,0.5,4.5,0.2222,0.1354,1,0.0,0
+2026-12-30,Coventry vs Brentford,Igor Thiago,To give an assist,0.5,4.3,0.2326,0.0779,1,1.0,1
+2026-12-30,Coventry vs Brentford,Jaidon Anthony,To Score,0.5,3.8,0.2632,0.1585,1,1.0,1
+2026-12-30,Coventry vs Brentford,Brandon Thomas-Asante,To Get a Card,0.5,3.9,0.2564,0.0616,1,0.0,0
+2026-12-30,Coventry vs Brentford,Milan Van Ewijk,To Get a Card,0.5,4.3,0.2326,0.1416,1,0.0,0
+2026-12-30,Coventry vs Brentford,Sepp van den Berg,To score at least 2 goals,1.5,91.0,0.011,0.0001,1,0.0,0
+2026-12-30,Coventry vs Brentford,Tatsuhiro Sakamoto,Player's shots on target,0.5,2.7,0.3704,0.3629,1,0.0,0
+2026-12-30,Coventry vs Brentford,Gustavo Hamer,To score at least 2 goals,1.5,35.0,0.0286,0.0007,0,0.0,0
+2026-12-30,Coventry vs Brentford,Aurèle Amenda,To Get a Card,0.5,3.7,0.2703,0.04,0,0.0,0
+2026-12-30,Coventry vs Brentford,Dango Ouattara,To score at least 2 goals,1.5,18.0,0.0556,0.0015,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Dwight McNeil,To give an assist,0.5,6.1,0.1639,0.1088,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Marcus Tavernier,To Get a Card,0.5,4.2,0.2381,0.0453,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Marcus Tavernier,Player's shots on target,0.5,1.4,0.7143,0.1729,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Yeremy Pino,To give an assist,0.5,5.2,0.1923,0.1275,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Ryan Christie,Player's shots on target,1.5,5.8,0.1724,0.0539,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Adam Smith,To score at least 2 goals,1.5,91.0,0.011,0.0,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Tyler Adams,To give an assist,0.5,7.5,0.1333,0.0623,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Jefferson Lerma,Player's shots on target,0.5,4.5,0.2222,0.0886,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Jørgen Strand Larsen,Player's shots on target,1.5,3.4,0.2941,0.1562,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,António Silva,Player's shots on target,0.5,4.2,0.2381,0.1794,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Jørgen Strand Larsen,To score at least 3 goals,2.5,81.0,0.0123,0.0027,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Ryan Christie,To score at least 2 goals,1.5,29.0,0.0345,0.0021,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Julio Soler,To score at least 2 goals,1.5,81.0,0.0123,0.0001,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Jaydee Canvot,To Score,0.5,13.0,0.0769,0.0106,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Oscar Mingueza,To Score,0.5,13.0,0.0769,0.0169,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Tyler Adams,To Score,0.5,9.5,0.1053,0.0633,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Alex Scott,To Score,0.5,5.6,0.1786,0.023,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Dwight McNeil,To score at least 2 goals,1.5,41.0,0.0244,0.0037,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,James Hill,Player's shots on target,0.5,4.2,0.2381,0.1412,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Yeremy Pino,To Get a Card,0.5,3.6,0.2778,0.2627,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Jørgen Strand Larsen,To Get a Card,0.5,3.6,0.2778,0.1176,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Adam Smith,To Get a Card,0.5,3.1,0.3226,0.0445,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Adam Smith,Player's shots on target,0.5,4.2,0.2381,0.0331,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Oscar Mingueza,To give an assist,0.5,7.5,0.1333,0.0213,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Marcus Tavernier,To Score,0.5,3.2,0.3125,0.0546,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Ryan Christie,Player's shots on target,0.5,2.04,0.4902,0.3097,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Axel Disasi,Player's shots on target,0.5,5.5,0.1818,0.1106,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Jaydee Canvot,To give an assist,0.5,12.0,0.0833,0.0116,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,James Hill,To give an assist,0.5,9.5,0.1053,0.0874,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Jørgen Strand Larsen,Player's shots on target,2.5,8.5,0.1176,0.0343,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Eddie Nketiah,To score at least 3 goals,2.5,91.0,0.011,0.0,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Yeremy Pino,Player's shots on target,1.5,5.1,0.1961,0.0924,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Alex Scott,Player's shots on target,1.5,9.5,0.1053,0.004,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Daichi Kamada,Player's shots on target,1.5,9.5,0.1053,0.0377,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Marcus Tavernier,Player's shots on target,1.5,3.0,0.3333,0.0159,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Bafodé Diakité,To give an assist,0.5,12.0,0.0833,0.0073,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Adam Smith,To give an assist,0.5,11.0,0.0909,0.0149,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Jefferson Lerma,To give an assist,0.5,9.5,0.1053,0.0194,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Justin Kluivert,To Score,0.5,3.2,0.3125,0.2165,1,1.0,1
+2026-12-30,Crystal Palace vs Bournemouth,Tyrick Mitchell,To give an assist,0.5,9.5,0.1053,0.0148,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Tyrick Mitchell,Player's shots on target,0.5,4.9,0.2041,0.0534,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Tyrick Mitchell,To Score,0.5,12.0,0.0833,0.0172,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Darío Osorio,Player's shots on target,1.5,6.5,0.1538,0.1572,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Jaydee Canvot,Player's shots on target,0.5,5.5,0.1818,0.0575,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Chris Richards,To give an assist,0.5,18.0,0.0556,0.0119,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Oscar Mingueza,Player's shots on target,0.5,5.1,0.1961,0.0531,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Bafodé Diakité,Player's shots on target,0.5,3.9,0.2564,0.0509,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Eddie Nketiah,Player's shots on target,1.5,4.0,0.25,0.0131,0,1.0,0
+2026-12-30,Crystal Palace vs Bournemouth,António Silva,To score at least 2 goals,1.5,111.0,0.009,0.0008,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Anan Khalaili,Player's shots on target,1.5,9.0,0.1111,0.0346,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Adam Wharton,Player's shots on target,0.5,4.7,0.2128,0.2128,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,António Silva,To give an assist,0.5,11.0,0.0909,0.0279,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Axel Disasi,To give an assist,0.5,16.0,0.0625,0.0302,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Julio Soler,To give an assist,0.5,10.5,0.0952,0.0167,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Tyrick Mitchell,To Get a Card,0.5,3.9,0.2564,0.0227,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,James Hill,To score at least 2 goals,1.5,101.0,0.0099,0.0005,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Tyler Adams,To score at least 2 goals,1.5,101.0,0.0099,0.002,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Dwight McNeil,Player's shots on target,1.5,8.5,0.1176,0.0372,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Julio Soler,Player's shots on target,0.5,3.7,0.2703,0.0654,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Chris Richards,Player's shots on target,0.5,5.1,0.1961,0.1302,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Justin Kluivert,Player's shots on target,1.5,3.5,0.2857,0.1527,1,2.0,1
+2026-12-30,Crystal Palace vs Bournemouth,Ryan Christie,To score at least 3 goals,2.5,161.0,0.0062,0.0,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Jørgen Strand Larsen,To score at least 2 goals,1.5,15.0,0.0667,0.0309,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Bafodé Diakité,To Get a Card,0.5,3.5,0.2857,0.0452,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Alex Scott,To Get a Card,0.5,3.1,0.3226,0.047,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,James Hill,To Get a Card,0.5,3.0,0.3333,0.1192,1,1.0,1
+2026-12-30,Crystal Palace vs Bournemouth,Darío Osorio,To Score,0.5,4.8,0.2083,0.1696,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Yeremy Pino,To Score,0.5,4.4,0.2273,0.1626,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Chris Richards,To Get a Card,0.5,3.5,0.2857,0.1538,1,1.0,1
+2026-12-30,Crystal Palace vs Bournemouth,Daichi Kamada,To Get a Card,0.5,3.8,0.2632,0.1603,1,1.0,1
+2026-12-30,Crystal Palace vs Bournemouth,Axel Disasi,To Score,0.5,13.0,0.0769,0.0432,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Justin Kluivert,To Get a Card,0.5,3.6,0.2778,0.1987,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Darío Osorio,To give an assist,0.5,6.75,0.1481,0.1725,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Daichi Kamada,To Score,0.5,5.5,0.1818,0.0731,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Yeremy Pino,Player's shots on target,0.5,1.88,0.5319,0.3979,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Bafodé Diakité,To Score,0.5,8.5,0.1176,0.0196,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Marcus Tavernier,To score at least 2 goals,1.5,13.0,0.0769,0.0015,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Daichi Kamada,To give an assist,0.5,6.0,0.1667,0.0846,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Jørgen Strand Larsen,Player's shots on target,0.5,1.49,0.6711,0.5039,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Eddie Nketiah,To score at least 2 goals,1.5,20.0,0.05,0.0016,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Dwight McNeil,To Score,0.5,5.5,0.1818,0.0851,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Dwight McNeil,To Get a Card,0.5,4.3,0.2326,0.0699,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Eddie Nketiah,To give an assist,0.5,5.75,0.1739,0.0178,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Anan Khalaili,Player's shots on target,0.5,2.6,0.3846,0.2514,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Justin Kluivert,To score at least 2 goals,1.5,16.0,0.0625,0.0253,1,1.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Daichi Kamada,Player's shots on target,0.5,2.6,0.3846,0.2618,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Yeremy Pino,To score at least 2 goals,1.5,26.0,0.0385,0.014,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Ryan Christie,To give an assist,0.5,5.2,0.1923,0.0802,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Alex Scott,To give an assist,0.5,5.0,0.2,0.017,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Alex Scott,To score at least 2 goals,1.5,46.0,0.0217,0.0003,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Dwight McNeil,Player's shots on target,0.5,2.45,0.4082,0.26,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Justin Kluivert,Player's shots on target,0.5,1.5,0.6667,0.499,1,2.0,1
+2026-12-30,Crystal Palace vs Bournemouth,Ryan Christie,To Score,0.5,4.3,0.2326,0.0647,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Darío Osorio,Player's shots on target,0.5,2.14,0.4673,0.5054,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Alex Scott,Player's shots on target,0.5,2.6,0.3846,0.0879,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Anan Khalaili,To give an assist,0.5,7.0,0.1429,0.0933,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Adam Wharton,To give an assist,0.5,6.5,0.1538,0.1285,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Eddie Nketiah,To Get a Card,0.5,4.0,0.25,0.0479,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Adam Smith,To Score,0.5,9.5,0.1053,0.0099,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Julio Soler,To Get a Card,0.5,4.3,0.2326,0.1337,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Chris Richards,To Score,0.5,12.0,0.0833,0.0373,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Marcus Tavernier,To give an assist,0.5,3.8,0.2632,0.0284,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Eddie Nketiah,Player's shots on target,0.5,1.64,0.6098,0.1574,0,1.0,1
+2026-12-30,Crystal Palace vs Bournemouth,Daichi Kamada,To score at least 2 goals,1.5,46.0,0.0217,0.0027,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Anan Khalaili,To score at least 2 goals,1.5,46.0,0.0217,0.0034,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,António Silva,To Score,0.5,10.0,0.1,0.0407,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Adam Wharton,To Score,0.5,12.5,0.08,0.0564,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Axel Disasi,To Get a Card,0.5,4.0,0.25,0.1327,1,1.0,1
+2026-12-30,Crystal Palace vs Bournemouth,Tyler Adams,Player's shots on target,0.5,4.2,0.2381,0.1938,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Jørgen Strand Larsen,To Score,0.5,3.2,0.3125,0.2379,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Adam Wharton,To Get a Card,0.5,3.7,0.2703,0.1549,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Darío Osorio,To score at least 2 goals,1.5,35.0,0.0286,0.0153,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Darío Osorio,To Get a Card,0.5,3.8,0.2632,0.2182,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Eddie Nketiah,To Score,0.5,3.6,0.2778,0.0564,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,James Hill,To Score,0.5,9.0,0.1111,0.032,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Jefferson Lerma,To Score,0.5,10.5,0.0952,0.0167,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Oscar Mingueza,To Get a Card,0.5,3.7,0.2703,0.0373,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Anan Khalaili,To Score,0.5,5.8,0.1724,0.0809,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Julio Soler,To Score,0.5,8.0,0.125,0.0153,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Ryan Christie,To Get a Card,0.5,3.5,0.2857,0.2398,1,1.0,1
+2026-12-30,Crystal Palace vs Bournemouth,Tyler Adams,To Get a Card,0.5,2.8,0.3571,0.2248,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Jaydee Canvot,To Get a Card,0.5,3.7,0.2703,0.1613,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Jefferson Lerma,To Get a Card,0.5,3.5,0.2857,0.0657,0,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,António Silva,To Get a Card,0.5,4.0,0.25,0.1675,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Justin Kluivert,To give an assist,0.5,3.8,0.2632,0.117,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Anan Khalaili,To Get a Card,0.5,3.7,0.2703,0.1723,1,0.0,0
+2026-12-30,Crystal Palace vs Bournemouth,Jørgen Strand Larsen,To give an assist,0.5,6.5,0.1538,0.0911,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Ben White,Player's shots on target,0.5,4.1,0.2439,0.049,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Riccardo Calafiori,To give an assist,0.5,8.0,0.125,0.023,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Kenny Tete,Player's shots on target,0.5,6.0,0.1667,0.1276,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Joachim Andersen,To Get a Card,0.5,3.6,0.2778,0.0532,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Jurriën Timber,To score at least 2 goals,1.5,71.0,0.0141,0.0039,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Antonee Robinson,Player's shots on target,0.5,5.8,0.1724,0.1084,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Eberechi Eze,To Get a Card,0.5,5.0,0.2,0.0133,0,0.0,0
+2026-12-30,Fulham vs Arsenal,César Palacios,Player's shots on target,1.5,8.0,0.125,0.0043,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Gonzalo García,To give an assist,0.5,8.5,0.1176,0.0153,0,0.0,0
+2026-12-30,Fulham vs Arsenal,David Affengruber,To give an assist,0.5,18.0,0.0556,0.0303,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Timothy Castagne,Player's shots on target,0.5,6.0,0.1667,0.2127,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Alex Iwobi,Player's shots on target,1.5,9.5,0.1053,0.0866,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Timothy Castagne,To give an assist,0.5,15.0,0.0667,0.0541,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Gabriel Magalhães,To give an assist,0.5,9.5,0.1053,0.0591,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Sander Berge,To give an assist,0.5,11.5,0.087,0.0473,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Hugo Larsson,Player's shots on target,0.5,4.0,0.25,0.084,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Piero Hincapié,Player's shots on target,0.5,4.3,0.2326,0.1891,1,1.0,1
+2026-12-30,Fulham vs Arsenal,Christos Tzolis,To score at least 3 goals,2.5,61.0,0.0164,0.0023,1,1.0,0
+2026-12-30,Fulham vs Arsenal,Noni Madueke,To Get a Card,0.5,5.8,0.1724,0.1096,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Ezri Konsa,To Get a Card,0.5,4.7,0.2128,0.0237,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Noni Madueke,To score at least 2 goals,1.5,20.0,0.05,0.0134,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Viktor Gyökeres,To Score,0.5,2.2,0.4545,0.1137,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Viktor Gyökeres,To score at least 2 goals,1.5,7.0,0.1429,0.0067,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Christos Tzolis,To score at least 2 goals,1.5,15.0,0.0667,0.0276,1,1.0,0
+2026-12-30,Fulham vs Arsenal,David Affengruber,To Score,0.5,17.0,0.0588,0.0188,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Rodrigo Muniz,Player's shots on target,1.5,3.9,0.2564,0.1661,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Rodrigo Muniz,To Get a Card,0.5,3.8,0.2632,0.1436,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Kai Havertz,To Get a Card,0.5,4.3,0.2326,0.162,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Rodrigo Muniz,To Score,0.5,3.7,0.2703,0.2542,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Declan Rice,Player's shots on target,0.5,2.9,0.3448,0.2726,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Alex Iwobi,To score at least 2 goals,1.5,71.0,0.0141,0.0081,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Ezri Konsa,To Score,0.5,9.5,0.1053,0.0197,0,0.0,0
+2026-12-30,Fulham vs Arsenal,William Saliba,To Score,0.5,9.0,0.1111,0.0295,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Bruno Guimarães,To Score,0.5,5.0,0.2,0.1705,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Sander Berge,To Get a Card,0.5,3.6,0.2778,0.1354,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Calvin Bassey,To Get a Card,0.5,3.05,0.3279,0.2024,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Gonzalo García,To score at least 2 goals,1.5,25.0,0.04,0.0009,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Rodrigo Muniz,To score at least 3 goals,2.5,91.0,0.011,0.0034,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Eberechi Eze,To give an assist,0.5,3.8,0.2632,0.0197,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Bruno Guimarães,Player's shots on target,1.5,8.5,0.1176,0.095,1,1.0,0
+2026-12-30,Fulham vs Arsenal,Sander Berge,Player's shots on target,0.5,5.5,0.1818,0.1624,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Kai Havertz,Player's shots on target,2.5,5.75,0.1739,0.0372,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Ezri Konsa,To give an assist,0.5,12.0,0.0833,0.0038,0,0.0,0
+2026-12-30,Fulham vs Arsenal,William Saliba,To give an assist,0.5,11.0,0.0909,0.0088,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Piero Hincapié,To give an assist,0.5,10.0,0.1,0.0463,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Jurriën Timber,To give an assist,0.5,9.0,0.1111,0.0905,1,0.0,0
+2026-12-30,Fulham vs Arsenal,César Palacios,To give an assist,0.5,10.0,0.1,0.01,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Piero Hincapié,To score at least 2 goals,1.5,101.0,0.0099,0.0016,1,1.0,0
+2026-12-30,Fulham vs Arsenal,Gonzalo García,To Get a Card,0.5,4.5,0.2222,0.027,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Gonzalo García,To Score,0.5,4.0,0.25,0.0424,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Joachim Andersen,Player's shots on target,0.5,5.5,0.1818,0.053,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Gonzalo García,Player's shots on target,0.5,1.65,0.6061,0.1136,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Eberechi Eze,To score at least 3 goals,2.5,76.0,0.0132,0.0,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Calvin Bassey,Player's shots on target,0.5,5.5,0.1818,0.1105,1,1.0,1
+2026-12-30,Fulham vs Arsenal,Gonzalo García,Player's shots on target,1.5,4.0,0.25,0.0067,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Gonzalo García,To score at least 3 goals,2.5,121.0,0.0083,0.0,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Hugo Larsson,To score at least 2 goals,1.5,151.0,0.0066,0.0005,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Eberechi Eze,Player's shots on target,1.5,4.2,0.2381,0.0124,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Eberechi Eze,To score at least 2 goals,1.5,17.0,0.0588,0.0018,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Eberechi Eze,To Score,0.5,3.4,0.2941,0.0593,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Eberechi Eze,Player's shots on target,0.5,1.67,0.5988,0.1533,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Noni Madueke,To score at least 3 goals,2.5,91.0,0.011,0.0008,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Ezri Konsa,To score at least 2 goals,1.5,81.0,0.0123,0.0002,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Viktor Gyökeres,Player's shots on target,2.5,4.5,0.2222,0.0021,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Joachim Andersen,To Score,0.5,15.0,0.0667,0.0096,0,0.0,0
+2026-12-30,Fulham vs Arsenal,William Saliba,Player's shots on target,0.5,4.1,0.2439,0.0521,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Hugo Larsson,To give an assist,0.5,8.0,0.125,0.0117,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Ezri Konsa,Player's shots on target,0.5,4.4,0.2273,0.0453,0,0.0,0
+2026-12-30,Fulham vs Arsenal,David Affengruber,Player's shots on target,0.5,5.8,0.1724,0.1174,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Kenny Tete,To give an assist,0.5,14.0,0.0714,0.0273,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Shea Charles,To give an assist,0.5,10.5,0.0952,0.0823,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Antonee Robinson,To give an assist,0.5,10.5,0.0952,0.0958,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Ben White,To give an assist,0.5,7.5,0.1333,0.0391,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Jurriën Timber,Player's shots on target,0.5,3.7,0.2703,0.189,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Shea Charles,To Get a Card,0.5,3.0,0.3333,0.2161,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Hugo Larsson,To Get a Card,0.5,3.3,0.303,0.0128,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Noni Madueke,Player's shots on target,0.5,1.67,0.5988,0.4602,1,1.0,1
+2026-12-30,Fulham vs Arsenal,Jurriën Timber,To Score,0.5,8.0,0.125,0.0866,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Viktor Gyökeres,To score at least 3 goals,2.5,29.0,0.0345,0.0003,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Ben White,To Get a Card,0.5,4.5,0.2222,0.0254,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Christos Tzolis,Player's shots on target,1.5,3.8,0.2632,0.2227,1,1.0,0
+2026-12-30,Fulham vs Arsenal,Martin Ødegaard,Player's shots on target,0.5,1.7,0.5882,0.3938,1,2.0,1
+2026-12-30,Fulham vs Arsenal,Alex Iwobi,Player's shots on target,0.5,2.6,0.3846,0.3862,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Martin Ødegaard,Player's shots on target,1.5,4.2,0.2381,0.0904,1,2.0,1
+2026-12-30,Fulham vs Arsenal,Kai Havertz,To give an assist,0.5,4.9,0.2041,0.1389,1,1.0,1
+2026-12-30,Fulham vs Arsenal,Viktor Gyökeres,To Get a Card,0.5,5.0,0.2,0.0331,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Martin Ødegaard,To give an assist,0.5,3.9,0.2564,0.178,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Piero Hincapié,To Get a Card,0.5,4.5,0.2222,0.1099,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Christos Tzolis,To give an assist,0.5,3.5,0.2857,0.281,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Declan Rice,To give an assist,0.5,4.2,0.2381,0.1771,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Martin Ødegaard,To Get a Card,0.5,5.0,0.2,0.0944,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Rodrigo Muniz,Player's shots on target,0.5,1.62,0.6173,0.5178,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Riccardo Calafiori,To Get a Card,0.5,4.3,0.2326,0.0398,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Riccardo Calafiori,Player's shots on target,0.5,3.3,0.303,0.0717,0,0.0,0
+2026-12-30,Fulham vs Arsenal,David Affengruber,To Get a Card,0.5,3.0,0.3333,0.1409,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Antonee Robinson,To Score,0.5,16.0,0.0625,0.0226,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Viktor Gyökeres,To give an assist,0.5,5.0,0.2,0.0348,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Noni Madueke,To give an assist,0.5,4.0,0.25,0.083,1,1.0,1
+2026-12-30,Fulham vs Arsenal,Jurriën Timber,To Get a Card,0.5,4.4,0.2273,0.158,1,1.0,1
+2026-12-30,Fulham vs Arsenal,Ben White,To Score,0.5,9.0,0.1111,0.0131,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Viktor Gyökeres,Player's shots on target,0.5,1.21,0.8264,0.2194,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Kai Havertz,Player's shots on target,1.5,2.65,0.3774,0.1643,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Bruno Guimarães,To score at least 2 goals,1.5,35.0,0.0286,0.0154,1,0.0,0
+2026-12-30,Fulham vs Arsenal,César Palacios,Player's shots on target,0.5,2.43,0.4115,0.0908,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Piero Hincapié,To Score,0.5,9.0,0.1111,0.0562,1,1.0,1
+2026-12-30,Fulham vs Arsenal,Martin Ødegaard,To score at least 2 goals,1.5,18.0,0.0556,0.0145,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Bruno Guimarães,To Get a Card,0.5,3.9,0.2564,0.1766,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Gabriel Magalhães,Player's shots on target,0.5,3.7,0.2703,0.1817,1,2.0,1
+2026-12-30,Fulham vs Arsenal,Riccardo Calafiori,To Score,0.5,7.5,0.1333,0.021,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Viktor Gyökeres,Player's shots on target,1.5,2.28,0.4386,0.026,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Gabriel Magalhães,To Get a Card,0.5,4.6,0.2174,0.1242,1,0.0,0
+2026-12-30,Fulham vs Arsenal,César Palacios,To Score,0.5,6.5,0.1538,0.0314,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Gabriel Magalhães,To score at least 2 goals,1.5,76.0,0.0132,0.0028,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Martin Ødegaard,To score at least 3 goals,2.5,81.0,0.0123,0.0009,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Rodrigo Muniz,To give an assist,0.5,7.5,0.1333,0.0718,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Timothy Castagne,To Score,0.5,16.0,0.0625,0.0305,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Timothy Castagne,To Get a Card,0.5,3.4,0.2941,0.1264,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Martin Ødegaard,To Score,0.5,3.5,0.2857,0.1654,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Shea Charles,Player's shots on target,0.5,3.4,0.2941,0.3085,1,0.0,0
+2026-12-30,Fulham vs Arsenal,William Saliba,To Get a Card,0.5,4.7,0.2128,0.1018,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Bruno Guimarães,To give an assist,0.5,4.7,0.2128,0.1035,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Gabriel Magalhães,To Score,0.5,7.5,0.1333,0.0738,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Sander Berge,To Score,0.5,16.0,0.0625,0.0248,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Alex Iwobi,To Score,0.5,7.5,0.1333,0.1243,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Declan Rice,To Score,0.5,6.0,0.1667,0.0866,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Shea Charles,To score at least 2 goals,1.5,111.0,0.009,0.0029,1,0.0,0
+2026-12-30,Fulham vs Arsenal,César Palacios,To score at least 2 goals,1.5,51.0,0.0196,0.0005,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Kai Havertz,To Score,0.5,2.45,0.4082,0.3098,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Christos Tzolis,To Score,0.5,3.3,0.303,0.2255,1,1.0,1
+2026-12-30,Fulham vs Arsenal,César Palacios,To Get a Card,0.5,3.3,0.303,0.0344,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Declan Rice,To score at least 2 goals,1.5,46.0,0.0217,0.0039,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Alex Iwobi,To Get a Card,0.5,3.8,0.2632,0.0824,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Rodrigo Muniz,To score at least 2 goals,1.5,20.0,0.05,0.0355,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Antonee Robinson,To Get a Card,0.5,3.4,0.2941,0.1869,1,1.0,1
+2026-12-30,Fulham vs Arsenal,Christos Tzolis,Player's shots on target,0.5,1.6,0.625,0.588,1,1.0,1
+2026-12-30,Fulham vs Arsenal,Alex Iwobi,To give an assist,0.5,6.25,0.16,0.0794,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Calvin Bassey,To Score,0.5,16.0,0.0625,0.0254,1,1.0,1
+2026-12-30,Fulham vs Arsenal,Declan Rice,To Get a Card,0.5,4.7,0.2128,0.1457,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Kenny Tete,To Score,0.5,16.0,0.0625,0.0482,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Bruno Guimarães,Player's shots on target,0.5,2.45,0.4082,0.4029,1,1.0,1
+2026-12-30,Fulham vs Arsenal,Noni Madueke,To Score,0.5,3.7,0.2703,0.1594,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Christos Tzolis,To Get a Card,0.5,4.7,0.2128,0.1508,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Kai Havertz,Player's shots on target,0.5,1.29,0.7752,0.5153,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Kai Havertz,To score at least 2 goals,1.5,8.5,0.1176,0.0539,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Hugo Larsson,To Score,0.5,12.0,0.0833,0.0309,0,0.0,0
+2026-12-30,Fulham vs Arsenal,Shea Charles,To Score,0.5,10.0,0.1,0.0753,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Kenny Tete,To Get a Card,0.5,3.1,0.3226,0.1454,1,0.0,0
+2026-12-30,Fulham vs Arsenal,Noni Madueke,Player's shots on target,1.5,4.1,0.2439,0.1274,1,1.0,0
+2026-12-30,Fulham vs Arsenal,Kai Havertz,To score at least 3 goals,2.5,36.0,0.0278,0.0064,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Joe Willock,To Score,0.5,5.2,0.1923,0.0747,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Neco Williams,Player's shots on target,0.5,3.6,0.2778,0.2947,1,1.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Harvey Barnes,Player's shots on target,1.5,3.1,0.3226,0.2319,1,2.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Murillo,To give an assist,0.5,16.0,0.0625,0.0266,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Morgan Gibbs-White,Player's shots on target,1.5,3.0,0.3333,0.1747,1,2.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Liam Delap,To Get a Card,0.5,3.2,0.3125,0.2489,1,1.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Lewis Hall,Player's shots on target,0.5,4.1,0.2439,0.1908,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,William Osula,To score at least 3 goals,2.5,67.0,0.0149,0.0,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Lewis Miley,To score at least 2 goals,1.5,111.0,0.009,0.0011,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Neco Williams,To Score,0.5,10.0,0.1,0.0567,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Anthony Elanga,Player's shots on target,0.5,1.85,0.5405,0.1172,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Malick Thiaw,To Get a Card,0.5,3.8,0.2632,0.1225,1,1.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Malick Thiaw,To score at least 2 goals,1.5,91.0,0.011,0.0024,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Dan Burn,To score at least 2 goals,1.5,111.0,0.009,0.0008,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Lewis Hall,To score at least 2 goals,1.5,111.0,0.009,0.0007,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Joelinton,To Get a Card,0.5,2.6,0.3846,0.0802,0,1.0,1
+2026-12-30,Newcastle vs Nott'm Forest,William Osula,Player's shots on target,1.5,3.1,0.3226,0.0067,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,William Osula,Player's shots on target,0.5,1.41,0.7092,0.1136,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Igor Jesus,To score at least 2 goals,1.5,20.0,0.05,0.0021,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Morgan Gibbs-White,To score at least 3 goals,2.5,67.0,0.0149,0.0031,1,1.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Dan Burn,To Get a Card,0.5,2.9,0.3448,0.2451,1,1.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Joe Willock,To score at least 2 goals,1.5,36.0,0.0278,0.0029,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Joelinton,To Score,0.5,4.7,0.2128,0.0347,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Ryan Yates,Player's shots on target,0.5,3.2,0.3125,0.0969,0,1.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Matias Fernandez-Pardo,To give an assist,0.5,5.1,0.1961,0.0956,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Jacob Ramsey,To Score,0.5,5.2,0.1923,0.0861,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Igor Jesus,To Get a Card,0.5,3.3,0.303,0.0357,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Lewis Hall,To Score,0.5,10.0,0.1,0.0372,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Igor Jesus,Player's shots on target,0.5,1.57,0.6369,0.1926,0,2.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Murillo,To Score,0.5,12.5,0.08,0.034,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Ryan Yates,To Score,0.5,8.0,0.125,0.0306,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Dan Ndoye,To Get a Card,0.5,3.1,0.3226,0.1081,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Matias Fernandez-Pardo,To score at least 2 goals,1.5,10.5,0.0952,0.0242,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Murillo,Player's shots on target,0.5,4.8,0.2083,0.1754,1,1.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Fabian Schär,To give an assist,0.5,14.0,0.0714,0.0061,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Luca Netz,Player's shots on target,0.5,4.9,0.2041,0.1593,1,1.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Fabian Schär,Player's shots on target,0.5,3.5,0.2857,0.0751,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,James McAtee,To give an assist,0.5,5.6,0.1786,0.0692,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Neco Williams,To score at least 2 goals,1.5,121.0,0.0083,0.0016,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Nikola Milenkovic,Player's shots on target,0.5,5.3,0.1887,0.0823,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Matias Fernandez-Pardo,Player's shots on target,2.5,5.5,0.1818,0.0417,1,1.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Anthony Elanga,Player's shots on target,1.5,4.8,0.2083,0.0071,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,William Osula,Player's shots on target,2.5,7.5,0.1333,0.0003,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,James McAtee,To Score,0.5,6.0,0.1667,0.0709,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Harvey Barnes,Player's shots on target,2.5,7.5,0.1333,0.0648,1,2.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Dan Burn,To give an assist,0.5,13.0,0.0769,0.0464,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Jair Cunha,To give an assist,0.5,17.0,0.0588,0.0223,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Ryan Yates,To give an assist,0.5,8.5,0.1176,0.0192,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Nico Gonzalez,To give an assist,0.5,8.0,0.125,0.0631,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Fabian Schär,To Score,0.5,8.0,0.125,0.0235,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,James McAtee,To Get a Card,0.5,3.3,0.303,0.1543,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Matias Fernandez-Pardo,To Score,0.5,2.8,0.3571,0.2116,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Igor Jesus,Player's shots on target,1.5,3.6,0.2778,0.0199,0,2.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Joelinton,To give an assist,0.5,7.5,0.1333,0.0173,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Jacob Ramsey,Player's shots on target,1.5,7.0,0.1429,0.0261,1,1.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Morgan Gibbs-White,Player's shots on target,2.5,7.0,0.1429,0.041,1,2.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Nikola Milenkovic,To give an assist,0.5,17.0,0.0588,0.045,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Luca Netz,To give an assist,0.5,8.0,0.125,0.0883,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Lewis Miley,To give an assist,0.5,8.0,0.125,0.0807,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Malick Thiaw,To give an assist,0.5,13.0,0.0769,0.0316,1,1.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Nico Gonzalez,To score at least 2 goals,1.5,111.0,0.009,0.0031,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,James McAtee,Player's shots on target,0.5,2.5,0.4,0.333,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Joelinton,Player's shots on target,1.5,6.25,0.16,0.0054,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,James McAtee,Player's shots on target,1.5,8.5,0.1176,0.0629,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Fabian Schär,To Get a Card,0.5,3.6,0.2778,0.0514,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Liam Delap,To score at least 3 goals,2.5,76.0,0.0132,0.002,1,1.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Jacob Murphy,Player's shots on target,1.5,5.3,0.1887,0.0732,1,1.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Liam Delap,Player's shots on target,2.5,8.0,0.125,0.0314,1,2.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Dan Ndoye,Player's shots on target,1.5,4.2,0.2381,0.1003,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Jair Cunha,Player's shots on target,0.5,5.2,0.1923,0.139,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,James McAtee,To score at least 2 goals,1.5,51.0,0.0196,0.0026,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Jacob Murphy,To score at least 2 goals,1.5,29.0,0.0345,0.0113,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Harvey Barnes,To score at least 3 goals,2.5,67.0,0.0149,0.0054,1,2.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Lewis Miley,Player's shots on target,0.5,4.0,0.25,0.1622,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Jacob Ramsey,To give an assist,0.5,6.25,0.16,0.1255,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,William Osula,To Get a Card,0.5,3.7,0.2703,0.0254,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Jacob Murphy,To Get a Card,0.5,4.1,0.2439,0.1332,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Morgan Gibbs-White,To Score,0.5,3.1,0.3226,0.2464,1,1.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Liam Delap,To Score,0.5,3.2,0.3125,0.2152,1,1.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Morgan Gibbs-White,To score at least 2 goals,1.5,13.0,0.0769,0.0332,1,1.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Malick Thiaw,To Score,0.5,9.0,0.1111,0.0691,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Anthony Elanga,To Score,0.5,4.1,0.2439,0.0383,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Xaver Schlager,To Score,0.5,9.5,0.1053,0.0191,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Dan Burn,Player's shots on target,0.5,4.5,0.2222,0.1724,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Nico Gonzalez,To Get a Card,0.5,3.0,0.3333,0.2329,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Luca Netz,To Score,0.5,12.0,0.0833,0.0352,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Morgan Gibbs-White,To give an assist,0.5,4.5,0.2222,0.1614,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Matias Fernandez-Pardo,Player's shots on target,0.5,1.29,0.7752,0.5318,1,1.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Anthony Elanga,To give an assist,0.5,4.3,0.2326,0.0334,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Jacob Murphy,To give an assist,0.5,4.0,0.25,0.2079,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Xaver Schlager,To Get a Card,0.5,2.9,0.3448,0.044,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Lewis Miley,To Score,0.5,10.0,0.1,0.0464,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Jacob Ramsey,Player's shots on target,0.5,2.28,0.4386,0.2196,1,1.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Ryan Yates,To Get a Card,0.5,2.75,0.3636,0.0456,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Jacob Murphy,To Score,0.5,4.3,0.2326,0.1468,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Harvey Barnes,To Get a Card,0.5,4.3,0.2326,0.069,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Harvey Barnes,To Score,0.5,3.0,0.3333,0.2929,1,2.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Liam Delap,Player's shots on target,1.5,3.3,0.303,0.1479,1,2.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Harvey Barnes,To score at least 2 goals,1.5,12.5,0.08,0.0478,1,2.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Xaver Schlager,Player's shots on target,0.5,3.7,0.2703,0.0562,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Joelinton,To score at least 2 goals,1.5,34.0,0.0294,0.0006,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Jair Cunha,To Get a Card,0.5,3.6,0.2778,0.1044,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Anthony Elanga,To Get a Card,0.5,3.7,0.2703,0.0206,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Dan Ndoye,To Score,0.5,4.1,0.2439,0.1597,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Neco Williams,To give an assist,0.5,7.5,0.1333,0.0698,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Jacob Ramsey,To score at least 2 goals,1.5,36.0,0.0278,0.0038,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Igor Jesus,To give an assist,0.5,5.1,0.1961,0.0254,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Anthony Elanga,To score at least 2 goals,1.5,23.0,0.0435,0.0007,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Joelinton,Player's shots on target,0.5,2.12,0.4717,0.1023,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Neco Williams,To Get a Card,0.5,3.0,0.3333,0.1294,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Liam Delap,Player's shots on target,0.5,1.45,0.6897,0.4919,1,2.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Nikola Milenkovic,To Get a Card,0.5,2.95,0.339,0.1283,1,1.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Liam Delap,To score at least 2 goals,1.5,15.0,0.0667,0.025,1,1.0,0
+2026-12-30,Newcastle vs Nott'm Forest,William Osula,To give an assist,0.5,4.5,0.2222,0.0215,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Dan Burn,To Score,0.5,10.5,0.0952,0.0397,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Jair Cunha,To Score,0.5,13.0,0.0769,0.033,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Lewis Miley,To Get a Card,0.5,3.8,0.2632,0.1109,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Joe Willock,To give an assist,0.5,5.2,0.1923,0.0942,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Xaver Schlager,To give an assist,0.5,7.0,0.1429,0.0259,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Murillo,To Get a Card,0.5,3.3,0.303,0.1932,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Morgan Gibbs-White,Player's shots on target,0.5,1.38,0.7246,0.5294,1,2.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Igor Jesus,To Score,0.5,3.7,0.2703,0.0644,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Joe Willock,To Get a Card,0.5,3.0,0.3333,0.1448,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Jacob Ramsey,To Get a Card,0.5,3.4,0.2941,0.2146,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Harvey Barnes,To give an assist,0.5,4.6,0.2174,0.1457,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Harvey Barnes,Player's shots on target,0.5,1.42,0.7042,0.5982,1,2.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Xaver Schlager,To score at least 2 goals,1.5,111.0,0.009,0.0002,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,William Osula,To score at least 2 goals,1.5,13.0,0.0769,0.0015,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Nikola Milenkovic,To Score,0.5,12.5,0.08,0.0337,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Dan Ndoye,Player's shots on target,0.5,1.68,0.5952,0.413,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Matias Fernandez-Pardo,To Get a Card,0.5,3.8,0.2632,0.1212,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,William Osula,To Score,0.5,3.05,0.3279,0.055,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Jacob Murphy,Player's shots on target,0.5,1.92,0.5208,0.3574,1,1.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Morgan Gibbs-White,To Get a Card,0.5,3.7,0.2703,0.0897,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Luca Netz,To Get a Card,0.5,3.6,0.2778,0.1116,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Matias Fernandez-Pardo,To score at least 3 goals,2.5,46.0,0.0217,0.0019,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Nico Gonzalez,To Score,0.5,10.5,0.0952,0.0779,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Dan Ndoye,To score at least 2 goals,1.5,25.0,0.04,0.0135,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Matias Fernandez-Pardo,Player's shots on target,1.5,2.6,0.3846,0.1765,1,1.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Nico Gonzalez,Player's shots on target,0.5,4.5,0.2222,0.184,1,1.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Malick Thiaw,Player's shots on target,0.5,3.8,0.2632,0.208,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Lewis Hall,To give an assist,0.5,7.0,0.1429,0.0792,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Dan Ndoye,To give an assist,0.5,7.0,0.1429,0.0649,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Joe Willock,Player's shots on target,0.5,2.23,0.4484,0.3309,1,1.0,1
+2026-12-30,Newcastle vs Nott'm Forest,Ryan Yates,To score at least 2 goals,1.5,81.0,0.0123,0.0005,0,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Liam Delap,To give an assist,0.5,6.5,0.1538,0.0319,1,0.0,0
+2026-12-30,Newcastle vs Nott'm Forest,Lewis Hall,To Get a Card,0.5,3.6,0.2778,0.1288,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Callum Hendry,To score at least 2 goals,1.5,11.0,0.0909,0.0004,0,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Lukas Fadinger,To score at least 2 goals,1.5,35.0,0.0286,0.0068,1,1.0,0
+2026-12-30,Aberdeen vs Motherwell,Tawanda Maswanhise,Player's shots on target,0.5,1.28,0.7812,0.5723,1,1.0,1
+2026-12-30,Aberdeen vs Motherwell,Regan Charles-Cook,To give an assist,0.5,4.6,0.2174,0.0673,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Tawanda Maswanhise,To Get a Card,0.5,4.1,0.2439,0.0729,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Emmanuel Longelo,To give an assist,0.5,6.75,0.1481,0.0808,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Nicky Devlin,To Score,0.5,7.5,0.1333,0.0437,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Tom Sparrow,To Score,0.5,7.5,0.1333,0.0462,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Kevin Nisbet,To score at least 3 goals,2.5,21.0,0.0476,0.0044,1,1.0,0
+2026-12-30,Aberdeen vs Motherwell,Gavin Molloy,To Get a Card,0.5,3.4,0.2941,0.1127,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Tawanda Maswanhise,To give an assist,0.5,5.8,0.1724,0.0769,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Tawanda Maswanhise,To Score,0.5,2.55,0.3922,0.2285,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Callum Hendry,To give an assist,0.5,5.3,0.1887,0.0086,0,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Callum Hendry,To Score,0.5,2.7,0.3704,0.0288,0,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Oscar Priestman,To Get a Card,0.5,3.7,0.2703,0.1006,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Kevin Nisbet,To score at least 2 goals,1.5,6.0,0.1667,0.0423,1,1.0,0
+2026-12-30,Aberdeen vs Motherwell,Lukas Fadinger,To Score,0.5,5.0,0.2,0.1143,1,1.0,1
+2026-12-30,Aberdeen vs Motherwell,Callum Hendry,Player's shots on target,0.5,1.35,0.7407,0.1288,0,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Callum Hendry,To Get a Card,0.5,3.2,0.3125,0.0794,0,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Lukas Fadinger,To Get a Card,0.5,3.8,0.2632,0.1043,1,1.0,1
+2026-12-30,Aberdeen vs Motherwell,Oscar Priestman,To give an assist,0.5,5.5,0.1818,0.0352,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Gavin Molloy,To Score,0.5,7.0,0.1429,0.029,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Ante Palaversa,Player's shots on target,1.5,5.5,0.1818,0.0025,0,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Kevin Nisbet,To Score,0.5,2.05,0.4878,0.2764,1,1.0,1
+2026-12-30,Aberdeen vs Motherwell,Jack Milne,Player's shots on target,0.5,2.6,0.3846,0.1059,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Ante Palaversa,To Score,0.5,4.1,0.2439,0.0245,0,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Tom Sparrow,To Get a Card,0.5,3.3,0.303,0.1616,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Lukas Fadinger,To give an assist,0.5,7.5,0.1333,0.0761,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Regan Charles-Cook,To Get a Card,0.5,3.6,0.2778,0.134,1,1.0,1
+2026-12-30,Aberdeen vs Motherwell,Emmanuel Longelo,To Score,0.5,7.0,0.1429,0.1065,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Tawanda Maswanhise,Player's shots on target,1.5,2.4,0.4167,0.2091,1,1.0,0
+2026-12-30,Aberdeen vs Motherwell,Jake Girdwood-Reich,To Score,0.5,6.75,0.1481,0.0405,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Paul McGinn,Player's shots on target,0.5,4.0,0.25,0.1023,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Kevin Nisbet,Player's shots on target,1.5,1.9,0.5263,0.193,1,1.0,0
+2026-12-30,Aberdeen vs Motherwell,Kevin Nisbet,Player's shots on target,0.5,1.13,0.885,0.5529,1,1.0,1
+2026-12-30,Aberdeen vs Motherwell,Tawanda Maswanhise,To score at least 2 goals,1.5,9.5,0.1053,0.0283,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Callum Hendry,Player's shots on target,1.5,2.7,0.3704,0.0087,0,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Regan Charles-Cook,Player's shots on target,0.5,1.85,0.5405,0.2189,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Nicky Devlin,To give an assist,0.5,7.0,0.1429,0.0315,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Paul McGinn,To Score,0.5,9.0,0.1111,0.0187,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Kevin Nisbet,To give an assist,0.5,4.2,0.2381,0.0914,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Jordan McGhee,To Score,0.5,7.5,0.1333,0.0282,0,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Tom Sparrow,To give an assist,0.5,5.6,0.1786,0.1269,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Oscar Priestman,To Score,0.5,7.0,0.1429,0.0677,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Emmanuel Longelo,Player's shots on target,0.5,3.1,0.3226,0.2826,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Nicky Devlin,To Get a Card,0.5,3.6,0.2778,0.1573,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Jake Girdwood-Reich,To Get a Card,0.5,3.6,0.2778,0.0628,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Emmanuel Longelo,To Get a Card,0.5,3.0,0.3333,0.1719,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Nicky Devlin,Player's shots on target,0.5,3.4,0.2941,0.1547,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Ante Palaversa,To Get a Card,0.5,3.7,0.2703,0.0523,0,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Kevin Nisbet,To Get a Card,0.5,3.4,0.2941,0.1028,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Regan Charles-Cook,To Score,0.5,3.9,0.2564,0.0568,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Jordan McGhee,To Get a Card,0.5,3.9,0.2564,0.0249,0,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Ante Palaversa,To give an assist,0.5,3.7,0.2703,0.0142,0,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Gavin Molloy,Player's shots on target,0.5,3.3,0.303,0.0558,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Tawanda Maswanhise,Player's shots on target,2.5,5.0,0.2,0.0548,1,1.0,0
+2026-12-30,Aberdeen vs Motherwell,Jack Milne,To Score,0.5,5.75,0.1739,0.0105,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Paul McGinn,To Get a Card,0.5,3.4,0.2941,0.1334,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Kevin Nisbet,Player's shots on target,2.5,3.4,0.2941,0.0481,1,1.0,0
+2026-12-30,Aberdeen vs Motherwell,Jack Milne,To Get a Card,0.5,3.5,0.2857,0.1321,1,1.0,1
+2026-12-30,Aberdeen vs Motherwell,Oscar Priestman,Player's shots on target,0.5,3.1,0.3226,0.1724,1,0.0,0
+2026-12-30,Aberdeen vs Motherwell,Lukas Fadinger,Player's shots on target,0.5,2.35,0.4255,0.3162,1,1.0,1
+2026-12-30,Aberdeen vs Motherwell,Ante Palaversa,Player's shots on target,0.5,2.0,0.5,0.07,0,0.0,0
+2026-12-30,Dundee United vs Celtic,Dane Murray,Player's shots on target,0.5,3.2,0.3125,0.0524,0,0.0,0
+2026-12-30,Dundee United vs Celtic,Kieran Tierney,To give an assist,0.5,4.1,0.2439,0.1777,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Dane Murray,To Score,0.5,7.0,0.1429,0.0161,0,0.0,0
+2026-12-30,Dundee United vs Celtic,Alex Oxlade-Chamberlain,To Score,0.5,3.5,0.2857,0.094,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Zachary Sapsford,Player's shots on target,0.5,1.56,0.641,0.533,1,1.0,1
+2026-12-30,Dundee United vs Celtic,Benjamin Nygren,To Get a Card,0.5,5.0,0.2,0.0892,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Kieran Tierney,To Score,0.5,6.5,0.1538,0.0782,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Luke McCowan,Player's shots on target,0.5,1.6,0.625,0.1238,0,1.0,1
+2026-12-30,Dundee United vs Celtic,Jesse Randall,To Get a Card,0.5,4.7,0.2128,0.1017,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Liam Scales,Player's shots on target,0.5,3.3,0.303,0.193,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Liam Scales,To Get a Card,0.5,4.6,0.2174,0.2062,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Jesse Randall,To score at least 2 goals,1.5,20.0,0.05,0.0131,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Joshua Rawlins,To Get a Card,0.5,3.6,0.2778,0.1367,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Anthony Ralston,To give an assist,0.5,6.5,0.1538,0.0283,1,1.0,1
+2026-12-30,Dundee United vs Celtic,Jesse Randall,To Score,0.5,3.8,0.2632,0.1575,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Camilo Durán,Player's shots on target,2.5,3.0,0.3333,0.122,1,4.0,1
+2026-12-30,Dundee United vs Celtic,Camilo Durán,To give an assist,0.5,3.3,0.303,0.1488,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Cameron Carter-Vickers,Player's shots on target,0.5,3.3,0.303,0.0832,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Bert Esselink,To Get a Card,0.5,3.4,0.2941,0.114,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Anthony Ralston,To Get a Card,0.5,4.5,0.2222,0.1382,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Joshua Rawlins,To Score,0.5,7.5,0.1333,0.0476,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Alex Oxlade-Chamberlain,Player's shots on target,0.5,1.8,0.5556,0.2373,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Liam Scales,To Score,0.5,7.0,0.1429,0.0779,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Mehdi Merghem,To Get a Card,0.5,4.0,0.25,0.0265,0,0.0,0
+2026-12-30,Dundee United vs Celtic,Anthony Ralston,Player's shots on target,0.5,2.5,0.4,0.1302,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Mehdi Merghem,To score at least 2 goals,1.5,26.0,0.0385,0.0001,0,0.0,0
+2026-12-30,Dundee United vs Celtic,Zachary Sapsford,To give an assist,0.5,6.25,0.16,0.0417,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Camilo Durán,To Get a Card,0.5,4.5,0.2222,0.1265,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Jesse Randall,Player's shots on target,1.5,4.4,0.2273,0.1708,1,1.0,0
+2026-12-30,Dundee United vs Celtic,Luke McCowan,To Score,0.5,3.1,0.3226,0.0429,0,0.0,0
+2026-12-30,Dundee United vs Celtic,Cameron Carter-Vickers,To score at least 2 goals,1.5,67.0,0.0149,0.0002,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Michael Forbes,To Get a Card,0.5,3.3,0.303,0.2083,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Dylan Tait,To Get a Card,0.5,3.4,0.2941,0.2431,1,1.0,1
+2026-12-30,Dundee United vs Celtic,Michael Forbes,To Score,0.5,7.5,0.1333,0.0421,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Alex Oxlade-Chamberlain,To give an assist,0.5,4.3,0.2326,0.0566,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Zachary Sapsford,To Get a Card,0.5,3.5,0.2857,0.1247,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Kieran Tierney,Player's shots on target,0.5,3.05,0.3279,0.2018,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Mehdi Merghem,Player's shots on target,0.5,1.9,0.5263,0.0751,0,0.0,0
+2026-12-30,Dundee United vs Celtic,Benjamin Nygren,Player's shots on target,0.5,1.23,0.813,0.6279,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Alex Oxlade-Chamberlain,To Get a Card,0.5,4.1,0.2439,0.0756,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Benjamin Nygren,To give an assist,0.5,3.3,0.303,0.1507,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Benjamin Nygren,To Score,0.5,2.25,0.4444,0.2938,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Kevin Ciubotaru,To Get a Card,0.5,4.1,0.2439,0.1469,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Mehdi Merghem,To Score,0.5,4.1,0.2439,0.0122,0,0.0,0
+2026-12-30,Dundee United vs Celtic,Cameron Carter-Vickers,To Score,0.5,7.0,0.1429,0.0193,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Camilo Durán,To score at least 3 goals,2.5,16.0,0.0625,0.019,1,2.0,0
+2026-12-30,Dundee United vs Celtic,Bert Esselink,To Score,0.5,7.0,0.1429,0.0467,1,1.0,1
+2026-12-30,Dundee United vs Celtic,Camilo Durán,Player's shots on target,0.5,1.08,0.9259,0.7008,1,4.0,1
+2026-12-30,Dundee United vs Celtic,Alex Oxlade-Chamberlain,To score at least 2 goals,1.5,19.0,0.0526,0.0046,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Zachary Sapsford,To score at least 2 goals,1.5,15.0,0.0667,0.0328,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Dylan Tait,To give an assist,0.5,7.0,0.1429,0.0953,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Mehdi Merghem,To give an assist,0.5,5.3,0.1887,0.0163,0,0.0,0
+2026-12-30,Dundee United vs Celtic,Liam Scales,To score at least 2 goals,1.5,67.0,0.0149,0.0031,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Luke McCowan,To score at least 2 goals,1.5,14.0,0.0714,0.0009,0,0.0,0
+2026-12-30,Dundee United vs Celtic,Dane Murray,To Get a Card,0.5,4.7,0.2128,0.0133,0,0.0,0
+2026-12-30,Dundee United vs Celtic,Luke McCowan,To Get a Card,0.5,4.5,0.2222,0.024,0,1.0,1
+2026-12-30,Dundee United vs Celtic,Benjamin Nygren,Player's shots on target,1.5,2.25,0.4444,0.26,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Dane Murray,To give an assist,0.5,6.0,0.1667,0.0138,0,0.0,0
+2026-12-30,Dundee United vs Celtic,Cameron Carter-Vickers,To Get a Card,0.5,4.7,0.2128,0.0909,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Dane Murray,To score at least 2 goals,1.5,67.0,0.0149,0.0001,0,0.0,0
+2026-12-30,Dundee United vs Celtic,Zachary Sapsford,Player's shots on target,1.5,3.5,0.2857,0.1774,1,1.0,0
+2026-12-30,Dundee United vs Celtic,Benjamin Nygren,To score at least 2 goals,1.5,7.5,0.1333,0.0482,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Kieran Tierney,To Get a Card,0.5,6.0,0.1667,0.0887,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Luke McCowan,To give an assist,0.5,3.2,0.3125,0.0152,0,0.0,0
+2026-12-30,Dundee United vs Celtic,Jesse Randall,Player's shots on target,0.5,1.8,0.5556,0.5242,1,1.0,1
+2026-12-30,Dundee United vs Celtic,Kevin Ciubotaru,To Score,0.5,7.0,0.1429,0.0477,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Camilo Durán,Player's shots on target,1.5,1.74,0.5747,0.3398,1,4.0,1
+2026-12-30,Dundee United vs Celtic,Dylan Tait,To Score,0.5,7.5,0.1333,0.0801,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Zachary Sapsford,To Score,0.5,3.2,0.3125,0.2448,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Camilo Durán,To Score,0.5,1.88,0.5319,0.4267,1,2.0,1
+2026-12-30,Dundee United vs Celtic,Anthony Ralston,To score at least 2 goals,1.5,41.0,0.0244,0.0004,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Anthony Ralston,To Score,0.5,5.3,0.1887,0.0267,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Jesse Randall,To give an assist,0.5,4.8,0.2083,0.1209,1,1.0,1
+2026-12-30,Dundee United vs Celtic,Kieran Tierney,To score at least 2 goals,1.5,61.0,0.0164,0.0031,1,0.0,0
+2026-12-30,Dundee United vs Celtic,Camilo Durán,To score at least 2 goals,1.5,5.0,0.2,0.1077,1,2.0,1
+2026-12-30,Hibernian vs St Mirren,Owen Elding,To Get a Card,0.5,4.3,0.2326,0.0984,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Jason Kerr,To Score,0.5,5.8,0.1724,0.017,0,0.0,0
+2026-12-30,Hibernian vs St Mirren,Jordan Obita,To Get a Card,0.5,3.5,0.2857,0.1576,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Joe Newell,To Score,0.5,3.5,0.2857,0.0713,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Callum Wright,Player's shots on target,0.5,1.85,0.5405,0.4069,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Jake Young,To Get a Card,0.5,4.3,0.2326,0.0473,0,0.0,0
+2026-12-30,Hibernian vs St Mirren,Marcus Fraser,To Get a Card,0.5,3.1,0.3226,0.1779,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Declan John,To Get a Card,0.5,5.2,0.1923,0.0702,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Marcus Fraser,To score at least 2 goals,1.5,81.0,0.0123,0.0002,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Jake Young,To score at least 2 goals,1.5,15.0,0.0667,0.0013,0,0.0,0
+2026-12-30,Hibernian vs St Mirren,Richard King,Player's shots on target,0.5,3.8,0.2632,0.1408,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Owen Elding,To give an assist,0.5,4.7,0.2128,0.0592,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Joe Newell,To score at least 2 goals,1.5,19.0,0.0526,0.0026,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Declan John,Player's shots on target,0.5,3.7,0.2703,0.1457,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Nicky Cadden,Player's shots on target,0.5,2.25,0.4444,0.0919,0,0.0,0
+2026-12-30,Hibernian vs St Mirren,Miguel Chaiwa,To Get a Card,0.5,3.4,0.2941,0.2068,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Owen Elding,To score at least 2 goals,1.5,7.0,0.1429,0.0304,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Callum Wright,To give an assist,0.5,4.2,0.2381,0.0898,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Henry Fieldson,Player's shots on target,0.5,5.0,0.2,0.18,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Owen Elding,Player's shots on target,2.5,4.8,0.2083,0.0119,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Marko Ivezic,Player's shots on target,0.5,3.2,0.3125,0.0643,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Miguel Chaiwa,Player's shots on target,0.5,2.25,0.4444,0.1627,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Joe Newell,Player's shots on target,0.5,1.85,0.5405,0.1827,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Henry Fieldson,To Score,0.5,12.0,0.0833,0.0888,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Jordan Obita,To give an assist,0.5,7.5,0.1333,0.1421,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Marcus Fraser,Player's shots on target,0.5,3.5,0.2857,0.0577,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Declan John,To Score,0.5,8.5,0.1176,0.0635,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Richard King,To Score,0.5,8.5,0.1176,0.0513,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Miguel Chaiwa,To give an assist,0.5,5.3,0.1887,0.0637,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Jason Kerr,To score at least 2 goals,1.5,41.0,0.0244,0.0001,0,0.0,0
+2026-12-30,Hibernian vs St Mirren,Marko Ivezic,To Get a Card,0.5,4.5,0.2222,0.1988,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Richard King,To Get a Card,0.5,2.7,0.3704,0.2074,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Jake Young,To Score,0.5,3.3,0.303,0.0515,0,0.0,0
+2026-12-30,Hibernian vs St Mirren,Declan John,To give an assist,0.5,5.5,0.1818,0.0583,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Calvin Ramsay,To Get a Card,0.5,2.85,0.3509,0.1803,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Jake Young,Player's shots on target,1.5,3.5,0.2857,0.0128,0,0.0,0
+2026-12-30,Hibernian vs St Mirren,Callum Wright,To Score,0.5,3.6,0.2778,0.1182,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Joe Newell,To give an assist,0.5,5.1,0.1961,0.0766,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Martin Boyle,To Get a Card,0.5,4.2,0.2381,0.1578,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Miguel Chaiwa,To Score,0.5,4.4,0.2273,0.0394,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Owen Elding,Player's shots on target,0.5,1.25,0.8,0.3718,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Josh Mulligan,To give an assist,0.5,3.1,0.3226,0.1048,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Josh Mulligan,Player's shots on target,0.5,2.15,0.4651,0.2053,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Callum Wright,To Get a Card,0.5,3.6,0.2778,0.0966,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Jordan Obita,Player's shots on target,0.5,2.55,0.3922,0.0797,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Josh Mulligan,To Score,0.5,4.1,0.2439,0.0192,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Jake Young,Player's shots on target,0.5,1.56,0.641,0.1554,0,0.0,0
+2026-12-30,Hibernian vs St Mirren,Jason Kerr,To Get a Card,0.5,3.8,0.2632,0.0139,0,0.0,0
+2026-12-30,Hibernian vs St Mirren,Marcus Fraser,To Score,0.5,8.5,0.1176,0.0181,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Calvin Ramsay,Player's shots on target,0.5,3.9,0.2564,0.1838,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Owen Elding,Player's shots on target,1.5,2.35,0.4255,0.0798,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Calvin Ramsay,To Score,0.5,9.0,0.1111,0.0381,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Marko Ivezic,To give an assist,0.5,6.25,0.16,0.0226,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Joe Newell,To Get a Card,0.5,4.3,0.2326,0.1837,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Henry Fieldson,To Get a Card,0.5,3.3,0.303,0.1022,1,1.0,1
+2026-12-30,Hibernian vs St Mirren,Jordan Obita,To Score,0.5,5.0,0.2,0.0275,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Owen Elding,To Score,0.5,2.25,0.4444,0.2364,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Nicky Cadden,To give an assist,0.5,4.4,0.2273,0.0351,0,0.0,0
+2026-12-30,Hibernian vs St Mirren,Jason Kerr,Player's shots on target,0.5,2.8,0.3571,0.0755,0,0.0,0
+2026-12-30,Hibernian vs St Mirren,Jordan Obita,To score at least 2 goals,1.5,35.0,0.0286,0.0004,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Martin Boyle,Player's shots on target,1.5,2.55,0.3922,0.1036,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Josh Mulligan,To Get a Card,0.5,3.7,0.2703,0.2085,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Callum Wright,To score at least 2 goals,1.5,19.0,0.0526,0.0073,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Martin Boyle,Player's shots on target,0.5,1.32,0.7576,0.4192,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Josh Mulligan,To score at least 2 goals,1.5,25.0,0.04,0.0002,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Martin Boyle,To give an assist,0.5,4.6,0.2174,0.0856,1,1.0,1
+2026-12-30,Hibernian vs St Mirren,Marko Ivezic,To Score,0.5,6.5,0.1538,0.029,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Jake Young,To give an assist,0.5,5.8,0.1724,0.0088,0,0.0,0
+2026-12-30,Hibernian vs St Mirren,Miguel Chaiwa,To score at least 2 goals,1.5,29.0,0.0345,0.0008,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Martin Boyle,To Score,0.5,2.45,0.4082,0.2143,1,0.0,0
+2026-12-30,Hibernian vs St Mirren,Nicky Cadden,To Get a Card,0.5,4.3,0.2326,0.0231,0,0.0,0
+2026-12-30,Hibernian vs St Mirren,Nicky Cadden,To Score,0.5,4.3,0.2326,0.0333,0,0.0,0
+2026-12-30,Hibernian vs St Mirren,Martin Boyle,To score at least 2 goals,1.5,8.5,0.1176,0.0248,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Ethan Ross,To give an assist,0.5,6.0,0.1667,0.0921,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Jack McMillan,To Get a Card,0.5,3.6,0.2778,0.1622,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Jamie Brandon,Player's shots on target,0.5,4.2,0.2381,0.1398,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Owen Eames,To Score,0.5,4.5,0.2222,0.0936,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Lewis Neilson,Player's shots on target,0.5,2.9,0.3448,0.0956,1,1.0,1
+2026-12-30,Kilmarnock vs Falkirk,Aaron Tshibola,Player's shots on target,0.5,2.25,0.4444,0.0886,0,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Jamie Brandon,To Get a Card,0.5,4.0,0.25,0.1911,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Owen Eames,To give an assist,0.5,5.1,0.1961,0.1167,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Craig Sibbald,Player's shots on target,0.5,2.2,0.4545,0.062,0,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Ross MacIver,Player's shots on target,0.5,1.64,0.6098,0.4042,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Tom Lowery,Player's shots on target,0.5,2.6,0.3846,0.2065,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Ross MacIver,To Get a Card,0.5,3.8,0.2632,0.0746,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Jacob Murrell,To score at least 2 goals,1.5,12.5,0.08,0.0393,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Tom Lowery,To Score,0.5,5.8,0.1724,0.0481,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Leon McCann,To Get a Card,0.5,3.3,0.303,0.191,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Lewis Neilson,To score at least 2 goals,1.5,56.0,0.0179,0.0001,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Deniss Meļņiks,To Score,0.5,9.5,0.1053,0.0482,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Robbie Deas,To Get a Card,0.5,3.8,0.2632,0.2366,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Deniss Meļņiks,To Get a Card,0.5,3.5,0.2857,0.1351,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Greg Kiltie,To Get a Card,0.5,4.0,0.25,0.1256,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Greg Kiltie,Player's shots on target,1.5,5.0,0.2,0.1294,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Owen Eames,Player's shots on target,0.5,2.15,0.4651,0.3497,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Owen Eames,To Get a Card,0.5,2.7,0.3704,0.1895,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Joe Hugill,To Get a Card,0.5,4.0,0.25,0.2108,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Greg Kiltie,To score at least 2 goals,1.5,20.0,0.05,0.0197,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Greg Kiltie,To Score,0.5,3.7,0.2703,0.1918,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Jamie Brandon,To Score,0.5,9.5,0.1053,0.0353,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Jacob Murrell,To give an assist,0.5,6.5,0.1538,0.0896,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Jacob Murrell,To Score,0.5,2.9,0.3448,0.2669,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Ben Parkinson,Player's shots on target,0.5,1.85,0.5405,0.0737,0,1.0,1
+2026-12-30,Kilmarnock vs Falkirk,Finn Yeats,Player's shots on target,0.5,2.45,0.4082,0.0955,0,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Aaron Tshibola,To give an assist,0.5,6.25,0.16,0.0167,0,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Erik Ring,To Score,0.5,4.5,0.2222,0.017,0,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Ross MacIver,To give an assist,0.5,6.0,0.1667,0.0682,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Tom Lowery,To give an assist,0.5,5.1,0.1961,0.0783,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Jamie Brandon,To give an assist,0.5,7.5,0.1333,0.076,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Leon McCann,To give an assist,0.5,7.0,0.1429,0.0593,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Erik Ring,To give an assist,0.5,4.4,0.2273,0.0076,0,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Craig Sibbald,To Score,0.5,4.6,0.2174,0.0294,0,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Finn Yeats,To Score,0.5,5.4,0.1852,0.0239,0,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Ben Parkinson,To Get a Card,0.5,4.0,0.25,0.0341,0,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Ethan Ross,To Get a Card,0.5,4.0,0.25,0.1304,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Craig Sibbald,To Get a Card,0.5,3.3,0.303,0.0236,0,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Joe Hugill,Player's shots on target,0.5,1.25,0.8,0.5649,1,4.0,1
+2026-12-30,Kilmarnock vs Falkirk,Jacob Murrell,Player's shots on target,0.5,1.45,0.6897,0.5783,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Ben Parkinson,To Score,0.5,3.8,0.2632,0.0204,0,1.0,1
+2026-12-30,Kilmarnock vs Falkirk,Robbie Deas,Player's shots on target,0.5,3.4,0.2941,0.1183,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Ross MacIver,To Score,0.5,3.3,0.303,0.1515,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Lewis Neilson,To Score,0.5,6.75,0.1481,0.0101,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Erik Ring,To Get a Card,0.5,4.0,0.25,0.0225,0,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Deniss Meļņiks,Player's shots on target,0.5,3.3,0.303,0.2107,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Ethan Ross,To Score,0.5,3.8,0.2632,0.089,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Jack McMillan,To Score,0.5,11.0,0.0909,0.0193,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Leon McCann,Player's shots on target,0.5,4.0,0.25,0.0407,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Greg Kiltie,To give an assist,0.5,4.3,0.2326,0.1112,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Jacob Murrell,To Get a Card,0.5,4.3,0.2326,0.155,1,1.0,1
+2026-12-30,Kilmarnock vs Falkirk,Finn Yeats,To give an assist,0.5,6.75,0.1481,0.0065,0,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Joe Hugill,To Score,0.5,2.45,0.4082,0.23,1,2.0,1
+2026-12-30,Kilmarnock vs Falkirk,Joe Hugill,To score at least 2 goals,1.5,8.5,0.1176,0.0288,1,2.0,1
+2026-12-30,Kilmarnock vs Falkirk,Joe Hugill,To give an assist,0.5,3.8,0.2632,0.0958,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Ethan Ross,Player's shots on target,0.5,1.85,0.5405,0.3448,1,2.0,1
+2026-12-30,Kilmarnock vs Falkirk,Aaron Tshibola,To Score,0.5,4.7,0.2128,0.0141,0,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Finn Yeats,To Get a Card,0.5,3.4,0.2941,0.0235,0,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Robbie Deas,To Score,0.5,7.5,0.1333,0.0314,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Tom Lowery,To Get a Card,0.5,3.6,0.2778,0.1462,1,1.0,1
+2026-12-30,Kilmarnock vs Falkirk,Joe Hugill,Player's shots on target,1.5,2.35,0.4255,0.2028,1,4.0,1
+2026-12-30,Kilmarnock vs Falkirk,Jack McMillan,Player's shots on target,0.5,4.0,0.25,0.1078,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Ethan Ross,To score at least 2 goals,1.5,21.0,0.0476,0.0041,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Greg Kiltie,Player's shots on target,0.5,1.87,0.5348,0.4635,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Ben Parkinson,To give an assist,0.5,6.75,0.1481,0.0091,0,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Tom Lowery,To score at least 2 goals,1.5,46.0,0.0217,0.0012,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Lewis Neilson,To Get a Card,0.5,3.5,0.2857,0.0832,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Deniss Meļņiks,To give an assist,0.5,7.0,0.1429,0.0759,1,1.0,1
+2026-12-30,Kilmarnock vs Falkirk,Erik Ring,Player's shots on target,0.5,1.9,0.5263,0.0566,0,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Leon McCann,To Score,0.5,9.5,0.1053,0.0114,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Ross MacIver,To score at least 2 goals,1.5,17.0,0.0588,0.0121,1,0.0,0
+2026-12-30,Kilmarnock vs Falkirk,Aaron Tshibola,To Get a Card,0.5,4.0,0.25,0.0332,0,0.0,0
+2026-12-30,Rangers vs Dundee,Ethan Hamilton,To Score,0.5,11.5,0.087,0.0598,1,0.0,0
+2026-12-30,Rangers vs Dundee,Badredine Bouanani,To score at least 2 goals,1.5,11.0,0.0909,0.0089,1,0.0,0
+2026-12-30,Rangers vs Dundee,James Penrice,To Score,0.5,5.5,0.1818,0.0411,1,1.0,1
+2026-12-30,Rangers vs Dundee,Imari Samuels,To Get a Card,0.5,3.7,0.2703,0.0897,1,0.0,0
+2026-12-30,Rangers vs Dundee,Bradley Fink,To Get a Card,0.5,4.3,0.2326,0.0846,1,0.0,0
+2026-12-30,Rangers vs Dundee,Emmanuel Fernandez,To Score,0.5,3.0,0.3333,0.1007,1,0.0,0
+2026-12-30,Rangers vs Dundee,Djeidi Gassama,To score at least 2 goals,1.5,8.0,0.125,0.0067,1,0.0,0
+2026-12-30,Rangers vs Dundee,Badredine Bouanani,Player's shots on target,1.5,2.6,0.3846,0.1261,1,0.0,0
+2026-12-30,Rangers vs Dundee,Nicolas Raskin,To give an assist,0.5,3.7,0.2703,0.127,1,0.0,0
+2026-12-30,Rangers vs Dundee,Bradley Fink,Player's shots on target,0.5,1.85,0.5405,0.33,1,0.0,0
+2026-12-30,Rangers vs Dundee,Tuur Rommens,Player's shots on target,0.5,2.25,0.4444,0.1752,1,0.0,0
+2026-12-30,Rangers vs Dundee,Joe Wright,To Get a Card,0.5,3.9,0.2564,0.1822,1,1.0,1
+2026-12-30,Rangers vs Dundee,Joe Wright,To Score,0.5,10.0,0.1,0.0697,1,0.0,0
+2026-12-30,Rangers vs Dundee,Djeidi Gassama,Player's shots on target,0.5,1.3,0.7692,0.4581,1,0.0,0
+2026-12-30,Rangers vs Dundee,Ashley Hay,Player's shots on target,0.5,1.9,0.5263,0.4671,1,0.0,0
+2026-12-30,Rangers vs Dundee,Badredine Bouanani,To Score,0.5,2.8,0.3571,0.1304,1,0.0,0
+2026-12-30,Rangers vs Dundee,Nicolas Raskin,To score at least 2 goals,1.5,15.0,0.0667,0.0117,1,0.0,0
+2026-12-30,Rangers vs Dundee,Ryan Finnigan,To Score,0.5,8.0,0.125,0.0483,1,0.0,0
+2026-12-30,Rangers vs Dundee,Tuur Rommens,To Get a Card,0.5,4.3,0.2326,0.1355,1,0.0,0
+2026-12-30,Rangers vs Dundee,Olwethu Makhanya,To Get a Card,0.5,3.5,0.2857,0.2102,1,0.0,0
+2026-12-30,Rangers vs Dundee,Idris Odutayo,To Get a Card,0.5,4.0,0.25,0.1281,1,0.0,0
+2026-12-30,Rangers vs Dundee,Ryan Naderi,Player's shots on target,2.5,2.45,0.4082,0.1043,1,1.0,0
+2026-12-30,Rangers vs Dundee,Ryan Naderi,Player's shots on target,3.5,4.4,0.2273,0.0275,1,1.0,0
+2026-12-30,Rangers vs Dundee,Djeidi Gassama,To score at least 3 goals,2.5,34.0,0.0294,0.0003,1,0.0,0
+2026-12-30,Rangers vs Dundee,Djeidi Gassama,To Score,0.5,2.4,0.4167,0.1133,1,0.0,0
+2026-12-30,Rangers vs Dundee,Ryan Naderi,To score at least 2 goals,1.5,3.5,0.2857,0.0821,1,0.0,0
+2026-12-30,Rangers vs Dundee,Ryan Astley,To Score,0.5,13.0,0.0769,0.0355,1,0.0,0
+2026-12-30,Rangers vs Dundee,James Penrice,To give an assist,0.5,5.75,0.1739,0.0705,1,0.0,0
+2026-12-30,Rangers vs Dundee,Djeidi Gassama,To Get a Card,0.5,5.8,0.1724,0.0966,1,0.0,0
+2026-12-30,Rangers vs Dundee,Ryan Astley,To Get a Card,0.5,3.5,0.2857,0.0754,1,0.0,0
+2026-12-30,Rangers vs Dundee,Drey Wright,To Get a Card,0.5,3.9,0.2564,0.0953,1,1.0,1
+2026-12-30,Rangers vs Dundee,Djeidi Gassama,To give an assist,0.5,2.5,0.4,0.1515,1,1.0,1
+2026-12-30,Rangers vs Dundee,Emmanuel Fernandez,Player's shots on target,0.5,1.61,0.6211,0.2106,1,0.0,0
+2026-12-30,Rangers vs Dundee,Ashley Hay,To Get a Card,0.5,5.6,0.1786,0.0916,1,0.0,0
+2026-12-30,Rangers vs Dundee,Nicolas Raskin,Player's shots on target,0.5,1.8,0.5556,0.3645,1,1.0,1
+2026-12-30,Rangers vs Dundee,Emmanuel Fernandez,To score at least 2 goals,1.5,13.0,0.0769,0.0052,1,0.0,0
+2026-12-30,Rangers vs Dundee,Ryan Finnigan,Player's shots on target,0.5,2.7,0.3704,0.1565,1,0.0,0
+2026-12-30,Rangers vs Dundee,Ryan Naderi,To score at least 3 goals,2.5,9.0,0.1111,0.0124,1,0.0,0
+2026-12-30,Rangers vs Dundee,Alan Forrest,To Get a Card,0.5,4.3,0.2326,0.0166,0,0.0,0
+2026-12-30,Rangers vs Dundee,Olwethu Makhanya,Player's shots on target,0.5,2.7,0.3704,0.1134,1,0.0,0
+2026-12-30,Rangers vs Dundee,Nicolas Raskin,To Score,0.5,3.4,0.2941,0.1491,1,0.0,0
+2026-12-30,Rangers vs Dundee,Ryan Naderi,To give an assist,0.5,2.6,0.3846,0.151,1,0.0,0
+2026-12-30,Rangers vs Dundee,Tuur Rommens,To give an assist,0.5,4.5,0.2222,0.0792,1,0.0,0
+2026-12-30,Rangers vs Dundee,Djeidi Gassama,Player's shots on target,1.5,2.55,0.3922,0.1261,1,0.0,0
+2026-12-30,Rangers vs Dundee,Badredine Bouanani,Player's shots on target,0.5,1.34,0.7463,0.4581,1,0.0,0
+2026-12-30,Rangers vs Dundee,Ryan Naderi,To Get a Card,0.5,6.0,0.1667,0.0784,1,0.0,0
+2026-12-30,Rangers vs Dundee,Nicolas Raskin,To Get a Card,0.5,3.8,0.2632,0.1705,1,0.0,0
+2026-12-30,Rangers vs Dundee,Badredine Bouanani,To Get a Card,0.5,5.2,0.1923,0.1394,1,0.0,0
+2026-12-30,Rangers vs Dundee,James Penrice,To Get a Card,0.5,4.5,0.2222,0.1632,1,1.0,1
+2026-12-30,Rangers vs Dundee,Bradley Fink,To Score,0.5,4.3,0.2326,0.1546,1,0.0,0
+2026-12-30,Rangers vs Dundee,Emmanuel Fernandez,To Get a Card,0.5,5.5,0.1818,0.1339,1,1.0,1
+2026-12-30,Rangers vs Dundee,James Penrice,Player's shots on target,0.5,2.75,0.3636,0.2032,1,1.0,1
+2026-12-30,Rangers vs Dundee,Badredine Bouanani,To give an assist,0.5,2.6,0.3846,0.1457,1,0.0,0
+2026-12-30,Rangers vs Dundee,Ashley Hay,To Score,0.5,4.5,0.2222,0.2151,1,0.0,0
+2026-12-30,Rangers vs Dundee,Ryan Naderi,To Score,0.5,1.6,0.625,0.3769,1,0.0,0
+2026-12-30,Rangers vs Dundee,Ryan Finnigan,To Get a Card,0.5,2.9,0.3448,0.1585,1,0.0,0
+2026-12-30,Rangers vs Dundee,Ryan Naderi,Player's shots on target,0.5,1.02,0.9804,0.6748,1,1.0,1
+2026-12-30,Rangers vs Dundee,Ethan Hamilton,To Get a Card,0.5,3.1,0.3226,0.1889,1,0.0,0
+2026-12-30,Rangers vs Dundee,Ryan Astley,Player's shots on target,0.5,5.0,0.2,0.1335,1,0.0,0
+2026-12-30,Rangers vs Dundee,Olwethu Makhanya,To Score,0.5,5.5,0.1818,0.0352,1,0.0,0
+2026-12-30,Rangers vs Dundee,Alan Forrest,To Score,0.5,7.5,0.1333,0.0152,0,0.0,0
+2026-12-30,Rangers vs Dundee,Idris Odutayo,To Score,0.5,12.0,0.0833,0.0197,1,0.0,0
+2026-12-30,Rangers vs Dundee,Ryan Naderi,Player's shots on target,1.5,1.5,0.6667,0.3094,1,1.0,0
+2026-12-30,Rangers vs Dundee,Imari Samuels,To Score,0.5,11.0,0.0909,0.011,1,0.0,0
+2026-12-30,Rangers vs Dundee,Drey Wright,To Score,0.5,10.0,0.1,0.046,1,0.0,0
+2026-12-30,Rangers vs Dundee,Tuur Rommens,To Score,0.5,4.4,0.2273,0.0232,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Jordi Altena,To Score,0.5,5.0,0.2,0.0418,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Jordi Altena,To Get a Card,0.5,4.2,0.2381,0.1454,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Jamie McCart,To Get a Card,0.5,4.2,0.2381,0.1307,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Sabah Kerjota,Player's shots on target,0.5,1.38,0.7246,0.4074,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Logan Chalmers,Player's shots on target,0.5,1.85,0.5405,0.0861,0,0.0,0
+2026-12-30,St Johnstone vs Hearts,Jamie McCart,Player's shots on target,0.5,4.0,0.25,0.1131,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Josh Campbell,Player's shots on target,0.5,2.0,0.5,0.3875,1,2.0,1
+2026-12-30,St Johnstone vs Hearts,Liam Smith,Player's shots on target,0.5,4.8,0.2083,0.0512,0,0.0,0
+2026-12-30,St Johnstone vs Hearts,Josh Campbell,To Get a Card,0.5,3.5,0.2857,0.1788,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Jordi Altena,Player's shots on target,0.5,2.45,0.4082,0.2377,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Sabah Kerjota,To Get a Card,0.5,4.8,0.2083,0.1449,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Cláudio Braga,Player's shots on target,1.5,2.6,0.3846,0.2855,1,1.0,0
+2026-12-30,St Johnstone vs Hearts,Kai Fotheringham,To give an assist,0.5,5.3,0.1887,0.0238,0,0.0,0
+2026-12-30,St Johnstone vs Hearts,Kai Fotheringham,To Get a Card,0.5,4.0,0.25,0.0213,0,0.0,0
+2026-12-30,St Johnstone vs Hearts,Pierre Landry Kabore,To score at least 3 goals,2.5,71.0,0.0141,0.0033,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Josh Campbell,To give an assist,0.5,6.25,0.16,0.0776,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Logan Chalmers,To score at least 2 goals,1.5,21.0,0.0476,0.0004,0,0.0,0
+2026-12-30,St Johnstone vs Hearts,Reece McAlear,To score at least 2 goals,1.5,67.0,0.0149,0.0013,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Jason Holt,To Get a Card,0.5,3.0,0.3333,0.0562,0,0.0,0
+2026-12-30,St Johnstone vs Hearts,Laurent Mendy,To give an assist,0.5,5.0,0.2,0.0397,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Jason Holt,To Score,0.5,5.5,0.1818,0.0107,0,0.0,0
+2026-12-30,St Johnstone vs Hearts,Sabah Kerjota,To Score,0.5,2.7,0.3704,0.1883,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Cheick Diabate,To Score,0.5,8.5,0.1176,0.0657,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Jordi Altena,To score at least 2 goals,1.5,36.0,0.0278,0.0009,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Laurent Mendy,To Get a Card,0.5,4.1,0.2439,0.1296,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Josh Campbell,To score at least 2 goals,1.5,21.0,0.0476,0.0369,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Kai Fotheringham,Player's shots on target,0.5,1.82,0.5495,0.1079,0,0.0,0
+2026-12-30,St Johnstone vs Hearts,Pierre Landry Kabore,To score at least 2 goals,1.5,14.0,0.0714,0.035,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Jason Holt,Player's shots on target,0.5,2.45,0.4082,0.0415,0,0.0,0
+2026-12-30,St Johnstone vs Hearts,Jason Holt,To give an assist,0.5,7.0,0.1429,0.0048,0,0.0,0
+2026-12-30,St Johnstone vs Hearts,Jamie McCart,To Score,0.5,8.5,0.1176,0.0199,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Stuart Findlay,To Score,0.5,6.0,0.1667,0.0716,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Cheick Diabate,To Get a Card,0.5,3.3,0.303,0.1644,1,1.0,1
+2026-12-30,St Johnstone vs Hearts,Kai Fotheringham,To Score,0.5,3.8,0.2632,0.0469,0,0.0,0
+2026-12-30,St Johnstone vs Hearts,Cláudio Braga,To Get a Card,0.5,4.1,0.2439,0.0655,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Pierre Landry Kabore,To Get a Card,0.5,4.8,0.2083,0.1129,1,1.0,1
+2026-12-30,St Johnstone vs Hearts,Stuart Findlay,To Get a Card,0.5,4.0,0.25,0.1385,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Liam Smith,To Get a Card,0.5,2.95,0.339,0.031,0,0.0,0
+2026-12-30,St Johnstone vs Hearts,Logan Chalmers,To Score,0.5,3.8,0.2632,0.0272,0,0.0,0
+2026-12-30,St Johnstone vs Hearts,Kai Fotheringham,To score at least 2 goals,1.5,20.0,0.05,0.0011,0,0.0,0
+2026-12-30,St Johnstone vs Hearts,Cláudio Braga,To give an assist,0.5,4.3,0.2326,0.1327,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Sabah Kerjota,To give an assist,0.5,3.5,0.2857,0.1813,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Reece McAlear,To Get a Card,0.5,2.85,0.3509,0.1672,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Pierre Landry Kabore,Player's shots on target,0.5,1.64,0.6098,0.5118,1,1.0,1
+2026-12-30,St Johnstone vs Hearts,Laurent Mendy,To score at least 2 goals,1.5,21.0,0.0476,0.0082,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Sabah Kerjota,To score at least 2 goals,1.5,10.5,0.0952,0.019,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Cláudio Braga,To score at least 2 goals,1.5,9.0,0.1111,0.0596,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Logan Chalmers,To Get a Card,0.5,4.0,0.25,0.0224,0,0.0,0
+2026-12-30,St Johnstone vs Hearts,Laurent Mendy,Player's shots on target,0.5,1.9,0.5263,0.3302,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Reece McAlear,To Score,0.5,6.75,0.1481,0.0502,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Stuart Findlay,Player's shots on target,0.5,2.9,0.3448,0.148,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Reece McAlear,Player's shots on target,0.5,3.1,0.3226,0.188,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Sabah Kerjota,Player's shots on target,1.5,2.8,0.3571,0.0973,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Josh Campbell,To Score,0.5,3.9,0.2564,0.259,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Pierre Landry Kabore,To give an assist,0.5,4.2,0.2381,0.0878,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Laurent Mendy,To Score,0.5,3.7,0.2703,0.125,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Cláudio Braga,To Score,0.5,2.5,0.4,0.3248,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Cláudio Braga,Player's shots on target,0.5,1.32,0.7576,0.6528,1,1.0,1
+2026-12-30,St Johnstone vs Hearts,Jason Holt,To score at least 2 goals,1.5,41.0,0.0244,0.0001,0,0.0,0
+2026-12-30,St Johnstone vs Hearts,Cheick Diabate,Player's shots on target,0.5,3.8,0.2632,0.1055,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Pierre Landry Kabore,To Score,0.5,3.1,0.3226,0.2526,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Sabah Kerjota,To score at least 3 goals,2.5,46.0,0.0217,0.0013,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Liam Smith,To Score,0.5,11.0,0.0909,0.0182,0,0.0,0
+2026-12-30,St Johnstone vs Hearts,Jordi Altena,To give an assist,0.5,6.75,0.1481,0.0789,1,0.0,0
+2026-12-30,St Johnstone vs Hearts,Logan Chalmers,To give an assist,0.5,5.8,0.1724,0.0509,0,0.0,0
+2026-12-30,St Johnstone vs Hearts,Pierre Landry Kabore,Player's shots on target,1.5,3.9,0.2564,0.1617,1,1.0,0
