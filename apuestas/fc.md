@@ -1,81 +1,63 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 30/12/2026 14:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/12/2026 15:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Paka vs Maslja — 30/12 · 14:46
+## kanufriev vs ramzes — 30/12 · 15:16
 
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Maslja** @ **2.60** (Unibet) · prob 45% vs casas 34% · ventaja +16%
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana ramzes** @ **3.10** (Unibet) · prob 39% vs casas 28% · ventaja +21%
 
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +21% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 122.576 partidos)  
-Goles esperados: Paka 2.93 · Maslja 3.18  
-Ganador: Paka 37% · empate 19% · Maslja 45%  
-Total: más de 6.5 goles 41% · menos 59%  
-Hándicap Maslja: −1.5 30% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 122.606 partidos)  
+Goles esperados: kanufriev 3.10 · ramzes 3.05  
+Ganador: kanufriev 43% · empate 19% · ramzes 39%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap kanufriev: −1.5 27% · −2.5 16%  
 🔎 **Claves**  
-• Forma: Paka ✅✅❌✅➖ | Maslja ✅✅✅✅✅  
-• Partidos: Paka 1714 | Maslja 1623  
-• Liga: FA Cup  
-• Unibet: 1 1.98 · X 3.85 · 2 2.60 (sin margen 44%/23%/33%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.60 (+16%) · Paf España 2.60 (+16%)  
-
-## Jekunam vs BlackStar98 — 30/12 · 14:52
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana BlackStar98** @ **2.12** (Unibet) · prob 56% vs casas 41% · ventaja +18%
-
-- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 122.576 partidos)  
-Goles esperados: Jekunam 1.97 · BlackStar98 2.68  
-Ganador: Jekunam 24% · empate 20% · BlackStar98 56%  
-Total: más de 4.5 goles 50% · menos 50%  
-Hándicap BlackStar98: −1.5 35% · −2.5 19%  
-🔎 **Claves**  
-• Forma: Jekunam ✅➖➖❌❌ | BlackStar98 ✅➖➖➖➖  
-• Partidos: Jekunam 1970 | BlackStar98 459  
-• Liga: LaLiga  
-• Unibet: 1 3.30 · X 2.63 · 2 2.12 (sin margen 26%/33%/41%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.12 (+18%) · Paf España 2.12 (+18%)  
-
-## kobak.jk vs kanufriev — 30/12 · 15:04
-
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana kanufriev** @ **1.28** (cuota justa (sin casa)) · prob 78% vs casas 78% · ventaja +0%
-
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 122.548 partidos)  
-Goles esperados: kobak.jk 2.19 · kanufriev 4.30  
-Ganador: kobak.jk 11% · empate 12% · kanufriev 78%  
-Total: más de 6.5 goles 47% · menos 53%  
-Hándicap kanufriev: −1.5 59% · −2.5 43%  
-🔎 **Claves**  
-• Forma: kobak.jk ❌✅❌❌❌ | kanufriev ✅❌❌➖➖  
-• Partidos: kobak.jk 559 | kanufriev 979  
+• Forma: kanufriev ❌➖➖✅✅ | ramzes ❌✅✅✅✅  
+• Partidos: kanufriev 981 | ramzes 1758  
 • Liga: Eredivisie  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+• Unibet: 1 1.58 · X 5.60 · 2 3.10 (sin margen 56%/16%/28%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.10 (+21%) · Paf España 3.10 (+21%)  
 
-## ivke vs Lufy — 30/12 · 15:06
+## Lufy vs steeffant — 30/12 · 15:24
 
-👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Lufy** @ **3.55** (Unibet) · prob 33% vs casas 24% · ventaja +19%
+👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Lufy** @ **3.80** (Unibet) · prob 31% vs casas 23% · ventaja +19%
 
 - ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 122.576 partidos)  
-Goles esperados: ivke 4.17 · Lufy 3.82  
-Ganador: ivke 51% · empate 16% · Lufy 33%  
-Total: más de 7.5 goles 55% · menos 45%  
-Hándicap ivke: −1.5 34% · −2.5 22%  
+📊 **Escenarios** (Poisson por jugador, 122.606 partidos)  
+Goles esperados: Lufy 4.40 · steeffant 4.98  
+Ganador: Lufy 31% · empate 14% · steeffant 54%  
+Total: más de 9.5 goles 46% · menos 54%  
+Hándicap steeffant: −1.5 38% · −2.5 26%  
 🔎 **Claves**  
-• Forma: ivke ➖✅➖✅❌ | Lufy ✅✅❌✅❌  
-• Partidos: ivke 340 | Lufy 1457  
+• Forma: Lufy ✅❌✅❌❌ | steeffant ❌➖❌✅✅  
+• Partidos: Lufy 1458 | steeffant 1465  
 • Liga: International A 2x6  
-• Unibet: 1 1.37 · X 7.00 · 2 3.55 (sin margen 63%/12%/24%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.55 (+19%) · Paf España 3.55 (+19%)  
+• Unibet: 1 3.80 · X 7.00 · 2 1.33 (sin margen 23%/12%/65%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.80 (+19%) · Paf España 3.80 (+19%)  
+
+## DaVa vs Jekunam — 30/12 · 15:28
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana DaVa** @ **1.77** (Unibet) · prob 62% vs casas 49% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 122.606 partidos)  
+Goles esperados: DaVa 3.15 · Jekunam 2.09  
+Ganador: DaVa 62% · empate 18% · Jekunam 20%  
+Total: más de 5.5 goles 43% · menos 57%  
+Hándicap DaVa: −1.5 42% · −2.5 26%  
+🔎 **Claves**  
+• Forma: DaVa ➖✅✅❌❌ | Jekunam ➖➖❌❌✅  
+• Partidos: DaVa 2114 | Jekunam 1971  
+• Liga: LaLiga  
+• Unibet: 1 1.77 · X 3.10 · 2 3.90 (sin margen 49%/28%/22%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.77 (+10%) · Paf España 1.77 (+10%)  
 
 ## kobak.jk vs ramzes — 30/12 · 15:52
 
