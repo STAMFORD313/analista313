@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 30/12/2026 19:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Shinobu vs kobak.jk — 30/12 · 19:58
-
-👀 candidata · 🎮⚽ FC 27 · A-League · **Empate** @ **6.50** (Unibet) · prob 16% vs casas 13% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 122.852 partidos)  
-Goles esperados: Shinobu 3.38 · kobak.jk 2.11  
-Ganador: Shinobu 66% · empate 16% · kobak.jk 18%  
-Total: más de 5.5 goles 47% · menos 53%  
-Hándicap Shinobu: −1.5 45% · −2.5 29%  
-🔎 **Claves**  
-• Forma: Shinobu ✅✅✅❌❌ | kobak.jk ❌❌❌❌✅  
-• Partidos: Shinobu 2637 | kobak.jk 576  
-• Liga: A-League  
-• Unibet: 1 1.27 · X 6.50 · 2 4.80 (sin margen 68%/13%/18%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.50 (+6%) · Paf España 6.50 (+6%)  
-
-## pikalicaaa vs Sena — 30/12 · 20:07
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **5.50** (Unibet) · prob 19% vs casas 16% · ventaja +5%
-
-- ❌ Valor: ventaja +5% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 122.830 partidos)  
-Goles esperados: pikalicaaa 2.58 · Sena 3.05  
-Ganador: pikalicaaa 32% · empate 19% · Sena 49%  
-Total: más de 5.5 goles 49% · menos 51%  
-Hándicap Sena: −1.5 33% · −2.5 19%  
-🔎 **Claves**  
-• Forma: pikalicaaa ❌❌❌✅❌ | Sena ➖❌✅❌✅  
-• Partidos: pikalicaaa 1276 | Sena 1430  
-• Liga: Serie A  
-• Unibet: 1 2.20 · X 5.50 · 2 1.98 (sin margen 40%/16%/44%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.50 (+5%) · Paf España 5.50 (+5%)  
+Actualizado 30/12/2026 20:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Noltzer vs Han — 30/12 · 20:16
 
@@ -77,4 +39,61 @@ Hándicap Cofi111: −1.5 39% · −2.5 25%
 • Liga: Serie A  
 • Unibet: 1 2.00 · X 6.10 · 2 2.12 (sin margen 44%/14%/42%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.00 (+11%) · Paf España 2.00 (+11%)  
+
+## hit vs chevare — 30/12 · 20:22
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana chevare** @ **2.85** (Unibet) · prob 37% vs casas 30% · ventaja +5%
+
+- ❌ Valor: ventaja +5% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 122.874 partidos)  
+Goles esperados: hit 2.79 · chevare 2.51  
+Ganador: hit 43% · empate 20% · chevare 37%  
+Total: más de 5.5 goles 44% · menos 56%  
+Hándicap hit: −1.5 29% · −2.5 16%  
+🔎 **Claves**  
+• Forma: hit ➖➖➖✅❌ | chevare ❌➖❌➖❌  
+• Partidos: hit 1235 | chevare 1285  
+• Liga: Premier League  
+• Unibet: 1 2.12 · X 3.00 · 2 2.85 (sin margen 41%/29%/30%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.85 (+5%) · Paf España 2.85 (+5%)  
+
+## Dicca vs llulle — 30/12 · 20:34
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Dicca** @ **2.30** (Unibet) · prob 48% vs casas 38% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 122.874 partidos)  
+Goles esperados: Dicca 2.71 · llulle 2.36  
+Ganador: Dicca 48% · empate 20% · llulle 32%  
+Total: más de 5.5 goles 39% · menos 61%  
+Hándicap Dicca: −1.5 30% · −2.5 16%  
+🔎 **Claves**  
+• Forma: Dicca ✅➖❌✅✅ | llulle ➖❌❌➖✅  
+• Partidos: Dicca 1608 | llulle 1503  
+• Liga: Premier League  
+• Unibet: 1 2.30 · X 4.25 · 2 2.10 (sin margen 38%/21%/42%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.30 (+10%) · Paf España 2.30 (+10%)  
+
+## Shinobu vs CIDCUDI — 30/12 · 20:44
+
+👀 candidata · 🎮⚽ FC 27 · Copa America · **Empate** @ **6.10** (Unibet) · prob 18% vs casas 14% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 122.874 partidos)  
+Goles esperados: Shinobu 3.31 · CIDCUDI 2.54  
+Ganador: Shinobu 52% · empate 18% · CIDCUDI 29%  
+Total: más de 5.5 goles 53% · menos 47%  
+Hándicap Shinobu: −1.5 37% · −2.5 23%  
+🔎 **Claves**  
+• Forma: Shinobu ✅❌❌❌✅ | CIDCUDI ❌❌✅➖❌  
+• Partidos: Shinobu 2639 | CIDCUDI 858  
+• Liga: Copa America  
+• Unibet: 1 1.49 · X 6.10 · 2 3.15 (sin margen 58%/14%/28%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.10 (+12%) · Paf España 6.10 (+12%)  
 
