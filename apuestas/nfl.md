@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 30/12/2026 20:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Kentucky Wildcats vs Penn State Nittany Lions — 30/12 · 21:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 46.5 puntos** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **51.7** puntos · línea 46.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Kentucky Wildcats ✅✅✅✅✅ | Penn State Nittany Lions ❌❌❌❌✅  
-• H2H: 1 desde 2019: 1-0  
-• Bajas: Kentucky Wildcats: sin bajas; Penn State Nittany Lions: sin bajas  
-
-## Kentucky Wildcats vs Penn State Nittany Lions — 30/12 · 21:00
-
-👀 candidata · 🏈 NCAA Football · **Kentucky Wildcats -3** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Kentucky Wildcats cubre -3 con prob. 49% (casas 49%)  
-🔎 **Claves**  
-• Forma: Kentucky Wildcats ✅✅✅✅✅ | Penn State Nittany Lions ❌❌❌❌✅  
-• H2H: 1 desde 2019: 1-0  
-• Bajas: Kentucky Wildcats: sin bajas; Penn State Nittany Lions: sin bajas  
-
-## Kentucky Wildcats vs Penn State Nittany Lions — 30/12 · 21:00
-
-👀 candidata · 🏈 NCAA Football · **Gana Kentucky Wildcats** @ **1.68** (DraftKings) · prob 57% vs casas 57% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Kentucky Wildcats 63% · Gana Penn State Nittany Lions 37%  
-Casas: Kentucky Wildcats 57% · Penn State Nittany Lions 43%  
-Hándicap UK -3 · Total puntos 46.5  
-🔎 **Claves**  
-• Forma: Kentucky Wildcats ✅✅✅✅✅ | Penn State Nittany Lions ❌❌❌❌✅  
-• H2H: 1 desde 2019: 1-0  
-• Bajas: Kentucky Wildcats: sin bajas; Penn State Nittany Lions: sin bajas  
-• Favorito de las casas: Kentucky Wildcats @ 1.68  
+Actualizado 30/12/2026 21:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Utah Utes vs Miami Hurricanes — 31/12 · 01:30
 
