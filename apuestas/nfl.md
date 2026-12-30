@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 30/12/2026 23:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 31/12/2026 00:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Utah Utes vs Miami Hurricanes — 31/12 · 01:30
 
