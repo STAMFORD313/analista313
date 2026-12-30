@@ -1,6 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 30/12/2026 03:05 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/12/2026 03:36 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## UCLA Bruins vs San Diego State Aztecs — 30/12 · 04:00
 
