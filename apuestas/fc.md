@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 30/12/2026 11:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## MeLToSik vs DaVa — 30/12 · 11:42
-
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana DaVa** @ **1.61** (Unibet) · prob 67% vs casas 54% · ventaja +8%
-
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 122.412 partidos)  
-Goles esperados: MeLToSik 1.49 · DaVa 2.70  
-Ganador: MeLToSik 15% · empate 18% · DaVa 67%  
-Total: más de 4.5 goles 41% · menos 59%  
-Hándicap DaVa: −1.5 43% · −2.5 25%  
-🔎 **Claves**  
-• Forma: MeLToSik ❌➖➖✅❌ | DaVa ✅➖➖❌➖  
-• Partidos: MeLToSik 2037 | DaVa 2100  
-• Liga: Bundesliga  
-• Unibet: 1 4.50 · X 3.35 · 2 1.61 (sin margen 19%/26%/54%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.61 (+8%) · Paf España 1.61 (+8%)  
+Actualizado 30/12/2026 11:45 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## A1ose vs RuBIX — 30/12 · 11:51
 
