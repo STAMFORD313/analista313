@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 30/12/2026 19:07 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/12/2026 19:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Shinobu vs kanufriev — 30/12 · 19:22
 
@@ -20,6 +20,44 @@ Hándicap kanufriev: −1.5 33% · −2.5 19%
 • Liga: A-League  
 • Unibet: 1 3.55 · X 5.50 · 2 1.45 (sin margen 24%/16%/60%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 5.50 (+8%) · Paf España 5.50 (+8%)  
+
+## kobak.jk vs ramzes — 30/12 · 19:22
+
+👀 candidata · 🎮⚽ FC 27 · A-League · **Gana ramzes** @ **1.37** (Unibet) · prob 78% vs casas 63% · ventaja +8%
+
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 122.830 partidos)  
+Goles esperados: kobak.jk 2.07 · ramzes 4.30  
+Ganador: kobak.jk 10% · empate 11% · ramzes 79%  
+Total: más de 6.5 goles 45% · menos 55%  
+Hándicap ramzes: −1.5 61% · −2.5 45%  
+🔎 **Claves**  
+• Forma: kobak.jk ❌❌❌❌❌ | ramzes ✅✅✅➖✅  
+• Partidos: kobak.jk 575 | ramzes 1772  
+• Liga: A-League  
+• Unibet: 1 4.20 · X 5.40 · 2 1.37 (sin margen 21%/16%/63%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.37 (+8%) · Paf España 1.37 (+8%)  
+
+## hit vs Maki — 30/12 · 19:26
+
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Maki** @ **2.70** (Unibet) · prob 39% vs casas 32% · ventaja +6%
+
+- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 122.830 partidos)  
+Goles esperados: hit 3.03 · Maki 3.03  
+Ganador: hit 42% · empate 19% · Maki 39%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap hit: −1.5 27% · −2.5 15%  
+🔎 **Claves**  
+• Forma: hit ✅❌➖➖➖ | Maki ✅❌✅✅✅  
+• Partidos: hit 1233 | Maki 1427  
+• Liga: Super Lig  
+• Unibet: 1 1.92 · X 3.85 · 2 2.70 (sin margen 45%/23%/32%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.70 (+6%) · Paf España 2.70 (+6%)  
 
 ## aguuero vs ivke — 30/12 · 19:30
 
@@ -58,4 +96,23 @@ Hándicap Dicca: −1.5 30% · −2.5 18%
 • Liga: Super Lig  
 • Unibet: 1 2.38 · X 4.50 · 2 2.00 (sin margen 37%/19%/44%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.38 (+7%) · Paf España 2.38 (+7%)  
+
+## pikalicaaa vs Sena — 30/12 · 20:07
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **5.50** (Unibet) · prob 19% vs casas 16% · ventaja +5%
+
+- ❌ Valor: ventaja +5% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 122.830 partidos)  
+Goles esperados: pikalicaaa 2.58 · Sena 3.05  
+Ganador: pikalicaaa 32% · empate 19% · Sena 49%  
+Total: más de 5.5 goles 49% · menos 51%  
+Hándicap Sena: −1.5 33% · −2.5 19%  
+🔎 **Claves**  
+• Forma: pikalicaaa ❌❌❌✅❌ | Sena ➖❌✅❌✅  
+• Partidos: pikalicaaa 1276 | Sena 1430  
+• Liga: Serie A  
+• Unibet: 1 2.20 · X 5.50 · 2 1.98 (sin margen 40%/16%/44%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.50 (+5%) · Paf España 5.50 (+5%)  
 
