@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 30/12/2026 04:36 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/12/2026 05:06 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Auburn Tigers vs Louisville Cardinals — 30/12 · 17:30
 
