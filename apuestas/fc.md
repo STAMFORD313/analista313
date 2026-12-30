@@ -1,44 +1,25 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 30/12/2026 22:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/12/2026 22:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## RossFCDK vs Kray — 30/12 · 22:22
+## Ganger_29 vs Hyper — 30/12 · 22:52
 
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana RossFCDK** @ **3.60** (Unibet) · prob 31% vs casas 24% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Hyper** @ **2.45** (Unibet) · prob 50% vs casas 36% · ventaja +22%
 
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 122.990 partidos)  
-Goles esperados: RossFCDK 2.66 · Kray 3.10  
-Ganador: RossFCDK 31% · empate 19% · Kray 51%  
-Total: más de 5.5 goles 52% · menos 48%  
-Hándicap Kray: −1.5 32% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 123.018 partidos)  
+Goles esperados: Ganger_29 3.09 · Hyper 3.79  
+Ganador: Ganger_29 33% · empate 17% · Hyper 50%  
+Total: más de 6.5 goles 53% · menos 47%  
+Hándicap Hyper: −1.5 37% · −2.5 24%  
 🔎 **Claves**  
-• Forma: RossFCDK ➖✅❌✅❌ | Kray ✅✅❌✅❌  
-• Partidos: RossFCDK 1029 | Kray 1192  
-• Liga: Portugal Primera  
-• Unibet: 1 3.60 · X 4.10 · 2 1.61 (sin margen 24%/21%/54%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.60 (+10%) · Paf España 3.60 (+10%)  
-
-## goldfer vs Nightxx — 30/12 · 22:43
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Empate** @ **6.10** (Unibet) · prob 18% vs casas 14% · ventaja +11%
-
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 122.990 partidos)  
-Goles esperados: goldfer 2.95 · Nightxx 1.90  
-Ganador: goldfer 63% · empate 18% · Nightxx 19%  
-Total: más de 4.5 goles 53% · menos 47%  
-Hándicap goldfer: −1.5 41% · −2.5 25%  
-🔎 **Claves**  
-• Forma: goldfer ✅✅➖✅✅ | Nightxx ✅❌✅✅➖  
-• Partidos: goldfer 1036 | Nightxx 1677  
-• Liga: World Cup A  
-• Unibet: 1 1.54 · X 6.10 · 2 3.10 (sin margen 57%/14%/28%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.10 (+11%) · Paf España 6.10 (+11%)  
+• Forma: Ganger_29 ❌❌❌❌❌ | Hyper ❌✅✅❌➖  
+• Partidos: Ganger_29 1752 | Hyper 1227  
+• Liga: LaLiga  
+• Unibet: 1 2.04 · X 4.00 · 2 2.45 (sin margen 43%/22%/36%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.45 (+22%) · Paf España 2.45 (+22%)  
 
 ## RossFCDK vs hotShot — 30/12 · 22:58
 
@@ -58,4 +39,23 @@ Hándicap hotShot: −1.5 28% · −2.5 15%
 • Liga: Portugal Primera  
 • Unibet: 1 2.80 · X 2.75 · 2 2.32 (sin margen 31%/32%/37%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.32 (+10%) · Paf España 2.32 (+10%)  
+
+## Ganger_29 vs Maxa — 30/12 · 23:16
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Maxa** @ **2.02** (Unibet) · prob 55% vs casas 43% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 123.018 partidos)  
+Goles esperados: Ganger_29 2.42 · Maxa 3.25  
+Ganador: Ganger_29 27% · empate 18% · Maxa 54%  
+Total: más de 5.5 goles 50% · menos 50%  
+Hándicap Maxa: −1.5 38% · −2.5 23%  
+🔎 **Claves**  
+• Forma: Ganger_29 ❌❌❌❌❌ | Maxa ✅❌✅✅➖  
+• Partidos: Ganger_29 1752 | Maxa 1786  
+• Liga: LaLiga  
+• Unibet: 1 2.45 · X 4.10 · 2 2.02 (sin margen 36%/21%/43%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.02 (+10%) · Paf España 2.02 (+10%)  
 
