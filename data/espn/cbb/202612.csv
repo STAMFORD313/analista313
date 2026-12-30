@@ -1153,8 +1153,6 @@ id,date,event,home,away,hs,as,res
 401911530,2026-12-29T02:00Z,Pacific Union Pioneers at UC Davis Aggies,UC Davis Aggies,Pacific Union Pioneers,103,49,1.0
 401924726,2026-12-29T03:00Z,Cornell Big Red at Washington Huskies,Washington Huskies,Cornell Big Red,85,64,1.0
 401922289,2026-12-28T19:00Z,Virginia Lynchburg Dragons at South Carolina Upstate Spartans,South Carolina Upstate Spartans,Virginia Lynchburg Dragons,0,0,0.5
-401921070,2026-12-30T03:00Z,Yale Bulldogs at San Francisco Dons,San Francisco Dons,Yale Bulldogs,77,61,1.0
-401911464,2026-12-30T03:00Z,South Dakota State Jackrabbits at Nevada Wolf Pack,Nevada Wolf Pack,South Dakota State Jackrabbits,86,64,1.0
 401913534,2026-12-30T00:00Z,Seattle U Redhawks at Illinois Fighting Illini,Illinois Fighting Illini,Seattle U Redhawks,99,76,1.0
 401906875,2026-12-30T01:00Z,East Texas A&M Lions at Texas Longhorns,Texas Longhorns,East Texas A&M Lions,97,66,1.0
 401925102,2026-12-29T19:00Z,Texas A&M-Corpus Christi Islanders at Houston Cougars,Houston Cougars,Texas A&M-Corpus Christi Islanders,95,58,1.0
@@ -1225,5 +1223,8 @@ id,date,event,home,away,hs,as,res
 401925019,2026-12-30T02:00Z,Lamar Cardinals at Boise State Broncos,Boise State Broncos,Lamar Cardinals,118,106,1.0
 401922525,2026-12-30T02:00Z,Valparaiso Beacons at Bradley Braves,Bradley Braves,Valparaiso Beacons,82,78,1.0
 401920958,2026-12-30T02:00Z,Southern Illinois Salukis at Arizona State Sun Devils,Arizona State Sun Devils,Southern Illinois Salukis,92,71,1.0
+401921070,2026-12-30T03:00Z,Yale Bulldogs at San Francisco Dons,San Francisco Dons,Yale Bulldogs,77,61,1.0
+401917594,2026-12-30T03:00Z,Pepperdine Waves at Loyola Marymount Lions,Loyola Marymount Lions,Pepperdine Waves,80,77,1.0
 401917591,2026-12-30T03:00Z,Princeton Tigers at Saint Mary's Gaels,Saint Mary's Gaels,Princeton Tigers,97,87,1.0
+401911464,2026-12-30T03:00Z,South Dakota State Jackrabbits at Nevada Wolf Pack,Nevada Wolf Pack,South Dakota State Jackrabbits,86,64,1.0
 401906768,2026-12-30T03:00Z,Samford Bulldogs at Alabama Crimson Tide,Alabama Crimson Tide,Samford Bulldogs,82,64,1.0
