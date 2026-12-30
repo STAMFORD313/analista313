@@ -743,6 +743,9 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1642528386,2026-12-30 02:05:00+00:00,Mexican Pacific League,Tomateros de Culiacan,Mayos de Navojoa,moneyline,,1.5128,2.42,,,,2026-12-30 02:04:00.311144+00:00
 1642528386,2026-12-30 02:05:00+00:00,Mexican Pacific League,Tomateros de Culiacan,Mayos de Navojoa,spread,-1.5,1.9901,1.7634,,,,2026-12-30 02:04:00.311144+00:00
 1642528386,2026-12-30 02:05:00+00:00,Mexican Pacific League,Tomateros de Culiacan,Mayos de Navojoa,total,10.0,,,,1.9346,1.813,2026-12-30 02:04:00.311144+00:00
-1642560701,2026-12-31 01:30:00+00:00,Mexican Pacific League,Charros de Jalisco,Aguilas de Mexicali,moneyline,,1.8403,1.9009,,,,2026-12-30 20:44:34.978113+00:00
-1642560701,2026-12-31 01:30:00+00:00,Mexican Pacific League,Charros de Jalisco,Aguilas de Mexicali,spread,-1.5,2.51,1.4762,,,,2026-12-30 20:44:34.978113+00:00
-1642560701,2026-12-31 01:30:00+00:00,Mexican Pacific League,Charros de Jalisco,Aguilas de Mexicali,total,11.5,,,,1.8547,1.885,2026-12-30 20:44:34.978113+00:00
+1642561467,2026-12-31 02:05:00+00:00,Mexican Pacific League,Tomateros de Culiacan,Mayos de Navojoa,moneyline,,1.3861,2.79,,,,2026-12-30 21:15:07.962624+00:00
+1642561467,2026-12-31 02:05:00+00:00,Mexican Pacific League,Tomateros de Culiacan,Mayos de Navojoa,spread,-1.5,1.7407,2.01,,,,2026-12-30 21:15:07.962624+00:00
+1642561467,2026-12-31 02:05:00+00:00,Mexican Pacific League,Tomateros de Culiacan,Mayos de Navojoa,total,10.5,,,,1.8696,1.8696,2026-12-30 21:15:07.962624+00:00
+1642560701,2026-12-31 01:30:00+00:00,Mexican Pacific League,Charros de Jalisco,Aguilas de Mexicali,moneyline,,1.8696,1.8696,,,,2026-12-30 21:15:07.962624+00:00
+1642560701,2026-12-31 01:30:00+00:00,Mexican Pacific League,Charros de Jalisco,Aguilas de Mexicali,spread,-1.5,2.54,1.4651,,,,2026-12-30 21:15:07.962624+00:00
+1642560701,2026-12-31 01:30:00+00:00,Mexican Pacific League,Charros de Jalisco,Aguilas de Mexicali,total,11.5,,,,1.8547,1.885,2026-12-30 21:15:07.962624+00:00
