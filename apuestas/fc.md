@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 31/12/2026 00:41 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 31/12/2026 00:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Taz vs Maxa — 31/12 · 00:50
 

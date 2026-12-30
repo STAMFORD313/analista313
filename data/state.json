@@ -553,9 +553,6 @@
   "cbb|2027-01-01|Longwood Lancers|Charleston Southern Buccaneers",
   "cbb|2027-01-01|Belmont Bruins|UIC Flames",
   "cbb|2027-01-02|Rider Broncs|Fairfield Stags",
-  "fc|2447097",
-  "fc|2447101",
-  "fc|2447103",
   "fc|2448124",
   "fc|2448126",
   "fc|2447930",
@@ -1555,7 +1552,10 @@
   "fc|2458702",
   "fc|2458253",
   "fc|2458251",
-  "fc|2458710"
+  "fc|2458710",
+  "fc|2458250",
+  "fc|2457769",
+  "fc|2458252"
  ],
  "signals": [
   {
@@ -21052,8 +21052,8 @@
   }
  },
  "combo_sent": "2026-12-29T23:02:57.858164+00:00",
- "fc_sim_sent": "2026-12-30T17:44:41.551872+00:00",
- "fc_sim_n": 8468,
+ "fc_sim_sent": "2026-12-30T23:46:41.409379+00:00",
+ "fc_sim_n": 8509,
  "kambi_ok": [
   "I2|2026-12-27|Modena|Palermo",
   "SC0|2026-12-27|Hearts|Hibernian",

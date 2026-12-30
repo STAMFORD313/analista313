@@ -123100,3 +123100,6 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2457765,2026-12-30T23:29:00Z,266789,Serie A,Nightxx,reddevil,5.0,0.0
 2458702,2026-12-30T23:20:00Z,266777,World Cup A,R0ge,RossFCDK,1.0,1.0
 2458703,2026-12-30T23:20:00Z,266777,World Cup A,hotShot,Inquisitor,4.0,1.0
+2458545,2026-12-30T23:30:00Z,266831,Argentina Super League 2x6,zaha,Solya,4.0,5.0
+2458704,2026-12-30T23:32:00Z,266777,World Cup A,Inquisitor,R0ge,0.0,2.0
+2458705,2026-12-30T23:32:00Z,266777,World Cup A,RossFCDK,Kray,2.0,2.0
