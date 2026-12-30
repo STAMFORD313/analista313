@@ -1,42 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 30/12/2026 11:45 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 30/12/2026 12:11 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## A1ose vs RuBIX — 30/12 · 11:51
+## Paka vs Rodja — 30/12 · 12:12
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana RuBIX** @ **2.15** (Unibet) · prob 50% vs casas 40% · ventaja +8%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Rodja** @ **2.32** (Unibet) · prob 47% vs casas 37% · ventaja +8%
 
 - ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 122.412 partidos)  
-Goles esperados: A1ose 2.99 · RuBIX 3.62  
-Ganador: A1ose 32% · empate 17% · RuBIX 50%  
-Total: más de 6.5 goles 49% · menos 51%  
-Hándicap RuBIX: −1.5 36% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 122.442 partidos)  
+Goles esperados: Paka 2.87 · Rodja 3.17  
+Ganador: Paka 35% · empate 19% · Rodja 47%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap Rodja: −1.5 31% · −2.5 18%  
 🔎 **Claves**  
-• Forma: A1ose ❌✅✅✅✅ | RuBIX ➖✅❌✅➖  
-• Partidos: A1ose 1990 | RuBIX 1169  
+• Forma: Paka ✅❌❌❌❌ | Rodja ✅✅✅❌➖  
+• Partidos: Paka 1705 | Rodja 1569  
+• Liga: World Cup A  
+• Unibet: 1 2.12 · X 4.00 · 2 2.32 (sin margen 41%/22%/37%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.32 (+8%) · Paf España 2.32 (+8%)  
+
+## v1nn vs cl1vlind — 30/12 · 12:15
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana v1nn** @ **1.91** (Unibet) · prob 58% vs casas 45% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 122.442 partidos)  
+Goles esperados: v1nn 4.14 · cl1vlind 3.13  
+Ganador: v1nn 58% · empate 16% · cl1vlind 26%  
+Total: más de 7.5 goles 44% · menos 56%  
+Hándicap v1nn: −1.5 42% · −2.5 28%  
+🔎 **Claves**  
+• Forma: v1nn ✅❌➖➖✅ | cl1vlind ❌❌➖✅➖  
+• Partidos: v1nn 1614 | cl1vlind 1651  
 • Liga: World Cup B  
-• Unibet: 1 2.33 · X 3.90 · 2 2.15 (sin margen 37%/22%/40%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.15 (+8%) · Paf España 2.15 (+8%)  
+• Unibet: 1 1.91 · X 4.10 · 2 2.60 (sin margen 45%/21%/33%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.91 (+12%) · Paf España 1.91 (+12%)  
 
-## Frantsuz vs flamez — 30/12 · 11:54
+## Jekunam vs DaVa — 30/12 · 12:18
 
-👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana flamez** @ **2.23** (Unibet) · prob 51% vs casas 39% · ventaja +13%
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana DaVa** @ **1.73** (Unibet) · prob 63% vs casas 50% · ventaja +9%
 
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 122.412 partidos)  
-Goles esperados: Frantsuz 3.95 · flamez 4.47  
-Ganador: Frantsuz 34% · empate 15% · flamez 51%  
-Total: más de 8.5 goles 47% · menos 53%  
-Hándicap flamez: −1.5 36% · −2.5 24%  
+📊 **Escenarios** (Poisson por jugador, 122.442 partidos)  
+Goles esperados: Jekunam 1.97 · DaVa 3.07  
+Ganador: Jekunam 19% · empate 18% · DaVa 63%  
+Total: más de 5.5 goles 39% · menos 61%  
+Hándicap DaVa: −1.5 42% · −2.5 26%  
 🔎 **Claves**  
-• Forma: Frantsuz ✅✅❌❌✅ | flamez ✅✅✅➖✅  
-• Partidos: Frantsuz 1298 | flamez 1389  
-• Liga: Champions League A 2x6  
-• Unibet: 1 2.08 · X 4.60 · 2 2.23 (sin margen 42%/19%/39%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.23 (+13%) · Paf España 2.23 (+13%)  
+• Forma: Jekunam ❌✅➖❌❌ | DaVa ❌➖➖✅✅  
+• Partidos: Jekunam 1960 | DaVa 2103  
+• Liga: Bundesliga  
+• Unibet: 1 3.70 · X 3.35 · 2 1.73 (sin margen 24%/26%/50%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.73 (+9%) · Paf España 1.73 (+9%)  
 
