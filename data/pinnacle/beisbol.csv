@@ -731,15 +731,15 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1642531946,2026-12-30 01:30:00+00:00,Mexican Pacific League,Charros de Jalisco,Aguilas de Mexicali,moneyline,,1.8929,1.8475,,,,2026-12-30 01:03:36.343299+00:00
 1642531946,2026-12-30 01:30:00+00:00,Mexican Pacific League,Charros de Jalisco,Aguilas de Mexicali,spread,1.5,1.6289,2.19,,,,2026-12-30 01:03:36.343299+00:00
 1642531946,2026-12-30 01:30:00+00:00,Mexican Pacific League,Charros de Jalisco,Aguilas de Mexicali,total,12.0,,,,1.9346,1.8065,2026-12-30 01:03:36.343299+00:00
-1642531950,2026-12-30 02:30:00+00:00,Mexican Pacific League,Algodonerose Guasave,Caneros De Los Mochis,moneyline,,1.8333,1.9091,,,,2026-12-30 01:33:52.538439+00:00
-1642531950,2026-12-30 02:30:00+00:00,Mexican Pacific League,Algodonerose Guasave,Caneros De Los Mochis,spread,-1.5,2.7,1.4115,,,,2026-12-30 01:33:52.538439+00:00
-1642531950,2026-12-30 02:30:00+00:00,Mexican Pacific League,Algodonerose Guasave,Caneros De Los Mochis,total,10.0,,,,1.8929,1.8475,2026-12-30 01:33:52.538439+00:00
-1642694236,2026-12-30 02:10:00+00:00,Mexican Pacific League,G2 Yaquis de Obregon (7 Innings),G2 Venados de Mazatlan (7 innings),moneyline,,1.4854,2.48,,,,2026-12-30 01:33:52.538439+00:00
-1642694236,2026-12-30 02:10:00+00:00,Mexican Pacific League,G2 Yaquis de Obregon (7 Innings),G2 Venados de Mazatlan (7 innings),spread,-1.5,2.07,1.7042,,,,2026-12-30 01:33:52.538439+00:00
-1642694236,2026-12-30 02:10:00+00:00,Mexican Pacific League,G2 Yaquis de Obregon (7 Innings),G2 Venados de Mazatlan (7 innings),total,7.5,,,,1.8696,1.8696,2026-12-30 01:33:52.538439+00:00
-1642528386,2026-12-30 02:05:00+00:00,Mexican Pacific League,Tomateros de Culiacan,Mayos de Navojoa,moneyline,,1.5128,2.42,,,,2026-12-30 01:33:52.538439+00:00
-1642528386,2026-12-30 02:05:00+00:00,Mexican Pacific League,Tomateros de Culiacan,Mayos de Navojoa,spread,-1.5,1.9901,1.7634,,,,2026-12-30 01:33:52.538439+00:00
-1642528386,2026-12-30 02:05:00+00:00,Mexican Pacific League,Tomateros de Culiacan,Mayos de Navojoa,total,10.0,,,,1.9346,1.813,2026-12-30 01:33:52.538439+00:00
-1642677648,2026-12-30 02:30:00+00:00,Mexican Pacific League,G2 Naranjeros de Hermosillo (7 Innings),G2 Jaguares de Nayarit (7 Innings),moneyline,,1.4237,2.66,,,,2026-12-30 01:33:52.538439+00:00
-1642677648,2026-12-30 02:30:00+00:00,Mexican Pacific League,G2 Naranjeros de Hermosillo (7 Innings),G2 Jaguares de Nayarit (7 Innings),spread,-1.5,1.885,1.8547,,,,2026-12-30 01:33:52.538439+00:00
-1642677648,2026-12-30 02:30:00+00:00,Mexican Pacific League,G2 Naranjeros de Hermosillo (7 Innings),G2 Jaguares de Nayarit (7 Innings),total,8.5,,,,1.8929,1.8475,2026-12-30 01:33:52.538439+00:00
+1642677648,2026-12-30 02:30:00+00:00,Mexican Pacific League,G2 Naranjeros de Hermosillo (7 Innings),G2 Jaguares de Nayarit (7 Innings),moneyline,,1.4292,2.65,,,,2026-12-30 02:04:00.311144+00:00
+1642677648,2026-12-30 02:30:00+00:00,Mexican Pacific League,G2 Naranjeros de Hermosillo (7 Innings),G2 Jaguares de Nayarit (7 Innings),spread,-1.5,1.9259,1.813,,,,2026-12-30 02:04:00.311144+00:00
+1642677648,2026-12-30 02:30:00+00:00,Mexican Pacific League,G2 Naranjeros de Hermosillo (7 Innings),G2 Jaguares de Nayarit (7 Innings),total,7.5,,,,1.8621,1.8772,2026-12-30 02:04:00.311144+00:00
+1642531950,2026-12-30 02:30:00+00:00,Mexican Pacific League,Algodonerose Guasave,Caneros De Los Mochis,moneyline,,1.8333,1.9091,,,,2026-12-30 02:04:00.311144+00:00
+1642531950,2026-12-30 02:30:00+00:00,Mexican Pacific League,Algodonerose Guasave,Caneros De Los Mochis,spread,-1.5,2.7,1.4115,,,,2026-12-30 02:04:00.311144+00:00
+1642531950,2026-12-30 02:30:00+00:00,Mexican Pacific League,Algodonerose Guasave,Caneros De Los Mochis,total,10.0,,,,1.8929,1.8475,2026-12-30 02:04:00.311144+00:00
+1642694236,2026-12-30 02:10:00+00:00,Mexican Pacific League,G2 Yaquis de Obregon (7 Innings),G2 Venados de Mazatlan (7 innings),moneyline,,1.4878,2.48,,,,2026-12-30 02:04:00.311144+00:00
+1642694236,2026-12-30 02:10:00+00:00,Mexican Pacific League,G2 Yaquis de Obregon (7 Innings),G2 Venados de Mazatlan (7 innings),spread,-1.5,2.08,1.6944,,,,2026-12-30 02:04:00.311144+00:00
+1642694236,2026-12-30 02:10:00+00:00,Mexican Pacific League,G2 Yaquis de Obregon (7 Innings),G2 Venados de Mazatlan (7 innings),total,7.0,,,,1.7692,1.9804,2026-12-30 02:04:00.311144+00:00
+1642528386,2026-12-30 02:05:00+00:00,Mexican Pacific League,Tomateros de Culiacan,Mayos de Navojoa,moneyline,,1.5128,2.42,,,,2026-12-30 02:04:00.311144+00:00
+1642528386,2026-12-30 02:05:00+00:00,Mexican Pacific League,Tomateros de Culiacan,Mayos de Navojoa,spread,-1.5,1.9901,1.7634,,,,2026-12-30 02:04:00.311144+00:00
+1642528386,2026-12-30 02:05:00+00:00,Mexican Pacific League,Tomateros de Culiacan,Mayos de Navojoa,total,10.0,,,,1.9346,1.813,2026-12-30 02:04:00.311144+00:00
