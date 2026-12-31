@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 31/12/2026 08:22 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## MeLToSik vs DaVa — 31/12 · 08:24
-
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana DaVa** @ **1.60** (Unibet) · prob 67% vs casas 55% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 123.412 partidos)  
-Goles esperados: MeLToSik 1.66 · DaVa 2.92  
-Ganador: MeLToSik 15% · empate 17% · DaVa 67%  
-Total: más de 4.5 goles 48% · menos 52%  
-Hándicap DaVa: −1.5 44% · −2.5 27%  
-🔎 **Claves**  
-• Forma: MeLToSik ➖❌✅❌✅ | DaVa ✅✅❌✅✅  
-• Partidos: MeLToSik 2056 | DaVa 2119  
-• Liga: Europa League  
-• Unibet: 1 4.70 · X 3.35 · 2 1.60 (sin margen 19%/26%/55%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.60 (+7%) · Paf España 1.60 (+7%)  
-
-## Bomb1to vs mko1919 — 31/12 · 08:33
-
-👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Bomb1to** @ **1.63** (Unibet) · prob 67% vs casas 54% · ventaja +9%
-
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 123.442 partidos)  
-Goles esperados: Bomb1to 3.99 · mko1919 2.60  
-Ganador: Bomb1to 67% · empate 15% · mko1919 18%  
-Total: más de 6.5 goles 49% · menos 51%  
-Hándicap Bomb1to: −1.5 48% · −2.5 32%  
-🔎 **Claves**  
-• Forma: Bomb1to ➖➖✅➖✅ | mko1919 ➖❌➖❌➖  
-• Partidos: Bomb1to 2157 | mko1919 1958  
-• Liga: World Cup A  
-• Unibet: 1 1.63 · X 3.55 · 2 4.10 (sin margen 54%/25%/21%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.63 (+9%) · Paf España 1.63 (+9%)  
+Actualizado 31/12/2026 08:52 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Uncle vs Bomb1to — 31/12 · 09:07
 
