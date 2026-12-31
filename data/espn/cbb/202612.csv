@@ -1230,7 +1230,6 @@ id,date,event,home,away,hs,as,res
 401911464,2026-12-30T03:00Z,South Dakota State Jackrabbits at Nevada Wolf Pack,Nevada Wolf Pack,South Dakota State Jackrabbits,86,64,1.0
 401911344,2026-12-30T03:00Z,Air Force Falcons at Utah Utes,Utah Utes,Air Force Falcons,95,98,0.0
 401906768,2026-12-30T03:00Z,Samford Bulldogs at Alabama Crimson Tide,Alabama Crimson Tide,Samford Bulldogs,82,64,1.0
-401929195,2026-12-31T03:00Z,Western Oregon Wolves at Oregon State Beavers,Oregon State Beavers,Western Oregon Wolves,109,50,1.0
 401918098,2026-12-31T00:30Z,Duke Blue Devils at Georgia Tech Yellow Jackets,Georgia Tech Yellow Jackets,Duke Blue Devils,60,80,0.0
 401920581,2026-12-30T23:00Z,St. John's Red Storm at Providence Friars,Providence Friars,St. John's Red Storm,79,58,1.0
 401921892,2026-12-30T23:00Z,USC Trojans at Purdue Boilermakers,Purdue Boilermakers,USC Trojans,81,76,1.0
@@ -1281,3 +1280,4 @@ id,date,event,home,away,hs,as,res
 401911577,2026-12-31T02:00Z,Morehead State Eagles at UT Martin Skyhawks,UT Martin Skyhawks,Morehead State Eagles,84,67,1.0
 401911563,2026-12-31T02:00Z,Lindenwood Lions at SIU Edwardsville Cougars,SIU Edwardsville Cougars,Lindenwood Lions,74,62,1.0
 401927749,2026-12-31T02:30Z,East Carolina Pirates at Memphis Tigers,Memphis Tigers,East Carolina Pirates,89,73,1.0
+401929195,2026-12-31T03:00Z,Western Oregon Wolves at Oregon State Beavers,Oregon State Beavers,Western Oregon Wolves,109,50,1.0
