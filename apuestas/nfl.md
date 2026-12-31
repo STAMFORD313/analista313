@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 31/12/2026 00:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 31/12/2026 01:17 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Utah Utes vs Miami Hurricanes — 31/12 · 01:30
 
@@ -516,6 +516,56 @@ Hándicap NDSU -10 · Total puntos 44.5
 • Bajas: North Dakota State Bison: sin bajas; Ohio Bobcats: sin bajas  
 • Favorito de las casas: North Dakota State Bison @ 1.25  
 
+## Jacksonville Jaguars vs Washington Commanders — 02/01 · 22:30
+
+👀 candidata · 🏈 NFL · **Más de 43.5 puntos** @ **1.90** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **45.3** puntos · línea 43.5  
+Más 50% · Menos 50%  
+🔎 **Claves**  
+• Forma: Jacksonville Jaguars ✅❌✅✅✅ | Washington Commanders ✅❌✅❌✅  
+• H2H: 1 desde 2022: 0-1  
+• Bajas: Jacksonville Jaguars: 2 fuera, 23 duda (Dennis Gardeck, Zach Durfee); Washington Commanders: 1 fuera, 24 duda (Deatrich Wise Jr.)  
+🧩 Combinada: Gana Washington Commanders + Menos de 43.5 puntos → prob. 14%, cuota justa 7.30  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.78 (producto de piernas) · prob. 14% · ventaja -7%  
+
+## Jacksonville Jaguars vs Washington Commanders — 02/01 · 22:30
+
+👀 candidata · 🏈 NFL · **Jacksonville Jaguars -6.5** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Jacksonville Jaguars cubre -6.5 con prob. 50% (casas 50%)  
+🔎 **Claves**  
+• Forma: Jacksonville Jaguars ✅❌✅✅✅ | Washington Commanders ✅❌✅❌✅  
+• H2H: 1 desde 2022: 0-1  
+• Bajas: Jacksonville Jaguars: 2 fuera, 23 duda (Dennis Gardeck, Zach Durfee); Washington Commanders: 1 fuera, 24 duda (Deatrich Wise Jr.)  
+🧩 Combinada: Gana Washington Commanders + Menos de 43.5 puntos → prob. 14%, cuota justa 7.30  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.78 (producto de piernas) · prob. 14% · ventaja -7%  
+
+## Jacksonville Jaguars vs Washington Commanders — 02/01 · 22:30
+
+👀 candidata · 🏈 NFL · **Gana Jacksonville Jaguars** @ **1.32** (DraftKings) · prob 73% vs casas 73% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 3.378 partidos y bajas)  
+Gana Jacksonville Jaguars 75% · Gana Washington Commanders 25%  
+Casas: Jacksonville Jaguars 73% · Washington Commanders 27%  
+Hándicap JAX -6.5 · Total puntos 43.5  
+🔎 **Claves**  
+• Forma: Jacksonville Jaguars ✅❌✅✅✅ | Washington Commanders ✅❌✅❌✅  
+• H2H: 1 desde 2022: 0-1  
+• Bajas: Jacksonville Jaguars: 2 fuera, 23 duda (Dennis Gardeck, Zach Durfee); Washington Commanders: 1 fuera, 24 duda (Deatrich Wise Jr.)  
+• Favorito de las casas: Jacksonville Jaguars @ 1.32  
+🧩 Combinada: Gana Washington Commanders + Menos de 43.5 puntos → prob. 14%, cuota justa 7.30  
+🎯 No simulada (NFL): cuota DraftKings aprox. 6.78 (producto de piernas) · prob. 14% · ventaja -7%  
+
 ## LSU Tigers vs Iowa State Cyclones — 03/01 · 01:30
 
 👀 candidata · 🏈 NCAA Football · **Más de 51.5 puntos** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
@@ -559,4 +609,48 @@ Hándicap LSU -6.5 · Total puntos 51.5
 • H2H: sin precedentes  
 • Bajas: LSU Tigers: sin bajas; Iowa State Cyclones: sin bajas  
 • Favorito de las casas: LSU Tigers @ 1.39  
+
+## Los Angeles Chargers vs Kansas City Chiefs — 03/01 · 02:00
+
+👀 candidata · 🏈 NFL · **Más de 43.5 puntos** @ **1.94** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **43.0** puntos · línea 43.5  
+Más 49% · Menos 51%  
+🔎 **Claves**  
+• Forma: Los Angeles Chargers ❌❌✅❌✅ | Kansas City Chiefs ❌✅❌❌✅  
+• H2H: 19 desde 2017: 5-14  
+• Bajas: Los Angeles Chargers: 6 fuera, 19 duda (Alec Ingold, Brenen Thompson, Trey Lance); Kansas City Chiefs: 1 fuera, 24 duda (Tyquan Thornton)  
+
+## Los Angeles Chargers vs Kansas City Chiefs — 03/01 · 02:00
+
+👀 candidata · 🏈 NFL · **Los Angeles Chargers +7.5** @ **1.89** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Los Angeles Chargers cubre +7.5 con prob. 51% (casas 51%)  
+🔎 **Claves**  
+• Forma: Los Angeles Chargers ❌❌✅❌✅ | Kansas City Chiefs ❌✅❌❌✅  
+• H2H: 19 desde 2017: 5-14  
+• Bajas: Los Angeles Chargers: 6 fuera, 19 duda (Alec Ingold, Brenen Thompson, Trey Lance); Kansas City Chiefs: 1 fuera, 24 duda (Tyquan Thornton)  
+
+## Los Angeles Chargers vs Kansas City Chiefs — 03/01 · 02:00
+
+👀 candidata · 🏈 NFL · **Gana Kansas City Chiefs** @ **1.25** (DraftKings) · prob 77% vs casas 77% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 3.378 partidos y bajas)  
+Gana Los Angeles Chargers 25% · Gana Kansas City Chiefs 75%  
+Casas: Los Angeles Chargers 23% · Kansas City Chiefs 77%  
+Hándicap KC -7.5 · Total puntos 43.5  
+🔎 **Claves**  
+• Forma: Los Angeles Chargers ❌❌✅❌✅ | Kansas City Chiefs ❌✅❌❌✅  
+• H2H: 19 desde 2017: 5-14  
+• Bajas: Los Angeles Chargers: 6 fuera, 19 duda (Alec Ingold, Brenen Thompson, Trey Lance); Kansas City Chiefs: 1 fuera, 24 duda (Tyquan Thornton)  
+• Favorito de las casas: Kansas City Chiefs @ 1.25  
 
