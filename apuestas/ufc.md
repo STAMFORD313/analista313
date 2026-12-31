@@ -1,5 +1,5 @@
 # 🥊 UFC · apuestas de valor
 
-Actualizado 31/12/2026 10:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 31/12/2026 10:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 _No hay apuestas de valor próximas en este deporte ahora mismo._

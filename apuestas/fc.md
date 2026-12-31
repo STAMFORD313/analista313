@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 31/12/2026 10:23 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Bomb1to vs mko1919 — 31/12 · 10:43
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Bomb1to** @ **1.77** (Unibet) · prob 65% vs casas 49% · ventaja +16%
-
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 123.547 partidos)  
-Goles esperados: Bomb1to 3.99 · mko1919 2.71  
-Ganador: Bomb1to 65% · empate 15% · mko1919 20%  
-Total: más de 6.5 goles 50% · menos 50%  
-Hándicap Bomb1to: −1.5 46% · −2.5 31%  
-🔎 **Claves**  
-• Forma: Bomb1to ➖❌➖✅❌ | mko1919 ❌➖➖➖➖  
-• Partidos: Bomb1to 2164 | mko1919 1965  
-• Liga: Serie A  
-• Unibet: 1 1.77 · X 3.05 · 2 3.95 (sin margen 49%/29%/22%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.77 (+16%) · Paf España 1.77 (+16%)  
+Actualizado 31/12/2026 10:53 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## why vs flamez — 31/12 · 11:00
 
@@ -39,4 +20,61 @@ Hándicap flamez: −1.5 44% · −2.5 31%
 • Liga: Champions League A 2x6  
 • Unibet: 1 2.88 · X 5.00 · 2 1.70 (sin margen 31%/18%/52%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 1.70 (+5%) · Paf España 1.70 (+5%)  
+
+## believer vs why — 31/12 · 11:18
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana why** @ **1.75** (Unibet) · prob 69% vs casas 50% · ventaja +21%
+
+- ✅ Valor: ventaja +21% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 123.575 partidos)  
+Goles esperados: believer 3.93 · why 5.49  
+Ganador: believer 19% · empate 12% · why 69%  
+Total: más de 9.5 goles 47% · menos 53%  
+Hándicap why: −1.5 50% · −2.5 37%  
+🔎 **Claves**  
+• Forma: believer ❌✅❌➖✅ | why ➖✅❌➖➖  
+• Partidos: believer 1743 | why 1164  
+• Liga: Champions League A 2x6  
+• Unibet: 1 2.80 · X 4.75 · 2 1.75 (sin margen 31%/18%/50%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.75 (+21%) · Paf España 1.75 (+21%)  
+
+## Uncle vs Bomb1to — 31/12 · 11:27
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Uncle** @ **3.20** (Unibet) · prob 38% vs casas 27% · ventaja +21%
+
+- ✅ Valor: ventaja +21% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 123.575 partidos)  
+Goles esperados: Uncle 2.92 · Bomb1to 3.00  
+Ganador: Uncle 38% · empate 19% · Bomb1to 43%  
+Total: más de 5.5 goles 54% · menos 46%  
+Hándicap Bomb1to: −1.5 27% · −2.5 15%  
+🔎 **Claves**  
+• Forma: Uncle ✅❌✅✅✅ | Bomb1to ❌➖✅❌❌  
+• Partidos: Uncle 1297 | Bomb1to 2165  
+• Liga: World Cup B  
+• Unibet: 1 3.20 · X 2.45 · 2 2.32 (sin margen 27%/35%/37%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.20 (+21%) · Paf España 3.20 (+21%)  
+
+## MeLToSik vs Edwardson — 31/12 · 11:30
+
+👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Edwardson** @ **2.45** (Unibet) · prob 45% vs casas 35% · ventaja +11%
+
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 123.575 partidos)  
+Goles esperados: MeLToSik 1.72 · Edwardson 2.07  
+Ganador: MeLToSik 31% · empate 24% · Edwardson 45%  
+Total: más de 3.5 goles 52% · menos 48%  
+Hándicap Edwardson: −1.5 27% · −2.5 13%  
+🔎 **Claves**  
+• Forma: MeLToSik ✅✅❌➖❌ | Edwardson ❌➖➖✅✅  
+• Partidos: MeLToSik 2067 | Edwardson 2099  
+• Liga: Bundesliga  
+• Unibet: 1 2.65 · X 2.70 · 2 2.45 (sin margen 33%/32%/35%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.45 (+11%) · Paf España 2.45 (+11%)  
 
