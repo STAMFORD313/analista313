@@ -731,9 +731,6 @@
   "SP1|2027-01-02|Espanol|Barcelona",
   "SP2|2027-01-02|Granada|Almeria",
   "P1|2027-01-02|Sp Lisbon|Santa Clara",
-  "fc|2449821",
-  "fc|2448825",
-  "fc|2448826",
   "fc|2448824",
   "fc|2449830",
   "fc|2448829",
@@ -1733,7 +1730,10 @@
   "fc|2460040",
   "fc|2460406",
   "fc|2460025",
-  "fc|2459804"
+  "fc|2459804",
+  "fc|2460408",
+  "fc|2460253",
+  "fc|2460254"
  ],
  "signals": [
   {
@@ -3887,55 +3887,6 @@
    "placed": false,
    "result": true,
    "score": "35-18",
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "URIST",
-   "odds": 2.85,
-   "book": "Unibet",
-   "implied": 0.309,
-   "edge": 0.294,
-   "sin_stake": true,
-   "p": 0.454,
-   "key": "fc|2454326",
-   "match": "Stenido vs URIST",
-   "start": "2026-12-28T23:48:00+00:00",
-   "league": "🎮⚽ FC 27 · Argentina Super League 2x6",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Stenido vs URIST (Argentina Super League 2x6): goles esperados 4.90-5.26, 1X2 41%/14%/45%. Sin cuotas de casa.",
-   "captured": "2026-12-28T23:13",
-   "version": "a6129a2",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "8-4",
-   "result": false,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "A",
-   "pick": "Inquisitor",
-   "odds": 2.65,
-   "book": "Unibet",
-   "implied": 0.329,
-   "edge": 0.052,
-   "sin_stake": true,
-   "p": 0.397,
-   "key": "fc|2454084",
-   "match": "Kray vs Inquisitor",
-   "start": "2026-12-28T23:44:00+00:00",
-   "league": "🎮⚽ FC 27 · World Cup A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Kray vs Inquisitor (World Cup A): goles esperados 2.74-2.61, 1X2 40%/20%/40%. Sin cuotas de casa.",
-   "captured": "2026-12-28T23:44",
-   "version": "86f74a7",
-   "bajas": "",
-   "considered": true,
-   "score": "2-2",
-   "result": false,
    "close_p": null,
    "logged": true
   },
@@ -32408,23 +32359,83 @@
    "start": "2026-12-31T23:30:00+00:00",
    "league": "🎮⚽ FC 27 · Argentina Super League 2x6",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 124.288 partidos)",
-    "Goles esperados: k0mych 3.81 · nicky 4.76",
-    "Ganador: k0mych 29% · empate 15% · nicky 57%",
-    "Total: más de 8.5 goles 49% · menos 51%",
-    "Hándicap nicky: −1.5 42% · −2.5 29%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: k0mych ❌❌✅❌❌ | nicky ✅✅✅✅❌",
-    "• Partidos: k0mych 654 | nicky 669",
-    "• Liga: Argentina Super League 2x6",
-    "• Unibet: 1 2.43 · X 7.50 · 2 1.67 (sin margen 36%/12%/52%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 7.50 (+9%) · Paf España 7.50 (+9%)"
-   ],
    "context": "EA FC Esoccer Battle k0mych vs nicky (Argentina Super League 2x6): goles esperados 3.81-4.76, 1X2 29%/15%/57%. Sin cuotas de casa.",
    "captured": "2026-12-31T23:29",
    "version": "d6d3f86",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "score": "1-6",
+   "result": false,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "D",
+   "pick": "Empate",
+   "odds": 9.5,
+   "book": "Unibet",
+   "implied": 0.092,
+   "edge": 0.15,
+   "sin_stake": true,
+   "p": 0.121,
+   "key": "fc|2460408",
+   "match": "rostyk vs k0mych",
+   "start": "2027-01-01T00:06:00+00:00",
+   "league": "🎮⚽ FC 27 · Argentina Super League 2x6",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 124.311 partidos)",
+    "Goles esperados: rostyk 5.47 · k0mych 3.88",
+    "Ganador: rostyk 69% · empate 12% · k0mych 19%",
+    "Total: más de 9.5 goles 46% · menos 54%",
+    "Hándicap rostyk: −1.5 51% · −2.5 38%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: rostyk ✅❌❌✅✅ | k0mych ❌✅❌❌❌",
+    "• Partidos: rostyk 614 | k0mych 655",
+    "• Liga: Argentina Super League 2x6",
+    "• Unibet: 1 1.46 · X 9.50 · 2 2.80 (sin margen 60%/9%/31%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 9.50 (+15%) · Paf España 9.50 (+15%)"
+   ],
+   "context": "EA FC Esoccer Battle rostyk vs k0mych (Argentina Super League 2x6): goles esperados 5.47-3.88, 1X2 69%/12%/19%. Sin cuotas de casa.",
+   "captured": "2026-12-31T23:59",
+   "version": "83351f7",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Totti",
+   "odds": 3.05,
+   "book": "Unibet",
+   "implied": 0.287,
+   "edge": 0.115,
+   "sin_stake": true,
+   "p": 0.366,
+   "key": "fc|2460253",
+   "match": "Taz vs Totti",
+   "start": "2027-01-01T00:02:00+00:00",
+   "league": "🎮⚽ FC 27 · Premier League",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 124.311 partidos)",
+    "Goles esperados: Taz 3.42 · Totti 3.27",
+    "Ganador: Taz 46% · empate 18% · Totti 37%",
+    "Total: más de 6.5 goles 50% · menos 50%",
+    "Hándicap Taz: −1.5 30% · −2.5 18%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Taz ❌✅❌➖❌ | Totti ❌❌✅✅➖",
+    "• Partidos: Taz 1854 | Totti 1851",
+    "• Liga: Premier League",
+    "• Unibet: 1 1.65 · X 4.80 · 2 3.05 (sin margen 53%/18%/29%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 3.05 (+12%) · Paf España 3.05 (+12%)"
+   ],
+   "context": "EA FC Esoccer Battle Taz vs Totti (Premier League): goles esperados 3.42-3.27, 1X2 46%/18%/37%. Sin cuotas de casa.",
+   "captured": "2026-12-31T23:59",
+   "version": "83351f7",
    "bajas": "",
    "considered": true,
    "placed": false
@@ -34833,7 +34844,8 @@
      "line": 2.5,
      "text": "Menos de 2.5 goles"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "I1|2027-01-02|Cagliari|Genoa": {
    "match": "Cagliari vs Genoa",
@@ -35398,7 +35410,8 @@
      "line": 2.5,
      "text": "Menos de 2.5 goles"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "SP2|2027-01-02|Eibar|Sociedad B": {
    "match": "Eibar vs Sociedad B",
@@ -35804,7 +35817,8 @@
      "line": 2.5,
      "text": "Menos de 2.5 goles"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "E0|2027-01-02|Arsenal|Ipswich": {
    "match": "Arsenal vs Ipswich",
@@ -36408,7 +36422,8 @@
      "line": 10.5,
      "text": "Menos de 10.5 córners"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "E0|2027-01-02|Sunderland|Hull": {
    "match": "Sunderland vs Hull",
@@ -36572,7 +36587,8 @@
      "line": 11.5,
      "text": "Menos de 11.5 faltas de Sunderland"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "SC0|2027-01-02|Falkirk|Hibernian": {
    "match": "Falkirk vs Hibernian",
@@ -36969,7 +36985,8 @@
      "line": 12.5,
      "text": "Menos de 12.5 faltas de St Johnstone"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "SP1|2027-01-02|Levante|Valencia": {
    "match": "Levante vs Valencia",
@@ -39850,9 +39867,9 @@
    ]
   }
  },
- "combo_sent": "2026-12-31T20:58:44.857362+00:00",
- "fc_sim_sent": "2026-12-31T17:56:58.689123+00:00",
- "fc_sim_n": 8623,
+ "combo_sent": "2026-12-31T23:59:56.331332+00:00",
+ "fc_sim_sent": "2026-12-31T23:59:55.245703+00:00",
+ "fc_sim_n": 8664,
  "kambi_ok": [
   "P1|2026-12-28|Maritimo|Sp Braga",
   "P1|2026-12-28|Gil Vicente|Arouca",

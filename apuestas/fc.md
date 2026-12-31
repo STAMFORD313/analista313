@@ -1,25 +1,44 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 01/01/2027 00:29 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/01/2027 00:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## k0mych vs nicky — 01/01 · 00:30
+## Taz vs Totti — 01/01 · 01:02
 
-👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Empate** @ **7.50** (Unibet) · prob 14% vs casas 12% · ventaja +9%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Totti** @ **3.05** (Unibet) · prob 37% vs casas 29% · ventaja +12%
 
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 124.311 partidos)  
+Goles esperados: Taz 3.42 · Totti 3.27  
+Ganador: Taz 46% · empate 18% · Totti 37%  
+Total: más de 6.5 goles 50% · menos 50%  
+Hándicap Taz: −1.5 30% · −2.5 18%  
+🔎 **Claves**  
+• Forma: Taz ❌✅❌➖❌ | Totti ❌❌✅✅➖  
+• Partidos: Taz 1854 | Totti 1851  
+• Liga: Premier League  
+• Unibet: 1 1.65 · X 4.80 · 2 3.05 (sin margen 53%/18%/29%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.05 (+12%) · Paf España 3.05 (+12%)  
+
+## rostyk vs k0mych — 01/01 · 01:06
+
+👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Empate** @ **9.50** (Unibet) · prob 12% vs casas 9% · ventaja +15%
+
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 124.288 partidos)  
-Goles esperados: k0mych 3.81 · nicky 4.76  
-Ganador: k0mych 29% · empate 15% · nicky 57%  
-Total: más de 8.5 goles 49% · menos 51%  
-Hándicap nicky: −1.5 42% · −2.5 29%  
+📊 **Escenarios** (Poisson por jugador, 124.311 partidos)  
+Goles esperados: rostyk 5.47 · k0mych 3.88  
+Ganador: rostyk 69% · empate 12% · k0mych 19%  
+Total: más de 9.5 goles 46% · menos 54%  
+Hándicap rostyk: −1.5 51% · −2.5 38%  
 🔎 **Claves**  
-• Forma: k0mych ❌❌✅❌❌ | nicky ✅✅✅✅❌  
-• Partidos: k0mych 654 | nicky 669  
+• Forma: rostyk ✅❌❌✅✅ | k0mych ❌✅❌❌❌  
+• Partidos: rostyk 614 | k0mych 655  
 • Liga: Argentina Super League 2x6  
-• Unibet: 1 2.43 · X 7.50 · 2 1.67 (sin margen 36%/12%/52%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.50 (+9%) · Paf España 7.50 (+9%)  
+• Unibet: 1 1.46 · X 9.50 · 2 2.80 (sin margen 60%/9%/31%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 9.50 (+15%) · Paf España 9.50 (+15%)  
 
 ## ssstasonn vs goldfer — 01/01 · 01:53
 
