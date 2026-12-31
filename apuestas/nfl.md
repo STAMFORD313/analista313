@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 31/12/2026 19:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 31/12/2026 19:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## UCLA Bruins vs SMU Mustangs — 31/12 · 20:00
 

@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 31/12/2026 19:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 31/12/2026 19:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Krkula vs Animal — 31/12 · 19:38
+## lzrn vs Animal — 31/12 · 20:10
 
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Krkula** @ **2.28** (Unibet) · prob 48% vs casas 38% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Animal** @ **1.93** (Unibet) · prob 59% vs casas 45% · ventaja +14%
 
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 124.061 partidos)  
+Goles esperados: lzrn 3.42 · Animal 4.46  
+Ganador: lzrn 26% · empate 15% · Animal 59%  
+Total: más de 7.5 goles 53% · menos 47%  
+Hándicap Animal: −1.5 43% · −2.5 30%  
+🔎 **Claves**  
+• Forma: lzrn ✅❌❌❌❌ | Animal ➖✅❌➖❌  
+• Partidos: lzrn 1357 | Animal 1405  
+• Liga: Premier League  
+• Unibet: 1 2.65 · X 3.95 · 2 1.93 (sin margen 33%/22%/45%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.93 (+14%) · Paf España 1.93 (+14%)  
+
+## Shinobu vs SDI — 31/12 · 20:20
+
+👀 candidata · 🎮⚽ FC 27 · Copa America · **Empate** @ **6.50** (Unibet) · prob 18% vs casas 14% · ventaja +15%
+
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 124.061 partidos)  
+Goles esperados: Shinobu 3.36 · SDI 3.33  
+Ganador: Shinobu 44% · empate 18% · SDI 38%  
+Total: más de 6.5 goles 50% · menos 50%  
+Hándicap Shinobu: −1.5 28% · −2.5 16%  
+🔎 **Claves**  
+• Forma: Shinobu ✅❌➖❌❌ | SDI ✅➖❌❌❌  
+• Partidos: Shinobu 2666 | SDI 1307  
+• Liga: Copa America  
+• Unibet: 1 2.02 · X 6.50 · 2 2.06 (sin margen 44%/14%/43%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.50 (+15%) · Paf España 6.50 (+15%)  
+
+## Maki vs lzrn — 31/12 · 20:22
+
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Maki** @ **2.08** (Unibet) · prob 61% vs casas 42% · ventaja +26%
+
+- ✅ Valor: ventaja +26% (mín. 15% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 124.041 partidos)  
-Goles esperados: Krkula 4.49 · Animal 4.08  
-Ganador: Krkula 48% · empate 15% · Animal 37%  
-Total: más de 8.5 goles 49% · menos 51%  
-Hándicap Krkula: −1.5 35% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 124.061 partidos)  
+Goles esperados: Maki 4.66 · lzrn 3.39  
+Ganador: Maki 61% · empate 14% · lzrn 25%  
+Total: más de 8.5 goles 41% · menos 59%  
+Hándicap Maki: −1.5 46% · −2.5 33%  
 🔎 **Claves**  
-• Forma: Krkula ✅❌➖✅✅ | Animal ✅❌➖✅❌  
-• Partidos: Krkula 1353 | Animal 1403  
-• Liga: Super Lig  
-• Unibet: 1 2.28 · X 4.35 · 2 2.08 (sin margen 38%/20%/42%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.28 (+10%) · Paf España 2.28 (+10%)  
-
-## CIDCUDI vs SDI — 31/12 · 19:46
-
-👀 candidata · 🎮⚽ FC 27 · A-League · **Empate** @ **7.00** (Unibet) · prob 16% vs casas 12% · ventaja +11%
-
-- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 124.041 partidos)  
-Goles esperados: CIDCUDI 2.78 · SDI 3.86  
-Ganador: CIDCUDI 23% · empate 16% · SDI 61%  
-Total: más de 6.5 goles 50% · menos 50%  
-Hándicap SDI: −1.5 43% · −2.5 28%  
-🔎 **Claves**  
-• Forma: CIDCUDI ✅➖❌✅❌ | SDI ❌✅❌✅➖  
-• Partidos: CIDCUDI 883 | SDI 1304  
-• Liga: A-League  
-• Unibet: 1 4.20 · X 7.00 · 2 1.30 (sin margen 21%/12%/67%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.00 (+11%) · Paf España 7.00 (+11%)  
-
-## DEKSON vs pikalicaaa — 31/12 · 19:55
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **5.40** (Unibet) · prob 20% vs casas 16% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 124.041 partidos)  
-Goles esperados: DEKSON 2.68 · pikalicaaa 2.41  
-Ganador: DEKSON 47% · empate 20% · pikalicaaa 33%  
-Total: más de 5.5 goles 40% · menos 60%  
-Hándicap DEKSON: −1.5 29% · −2.5 16%  
-🔎 **Claves**  
-• Forma: DEKSON ❌➖✅❌❌ | pikalicaaa ✅❌✅❌✅  
-• Partidos: DEKSON 1120 | pikalicaaa 1301  
-• Liga: Serie A  
-• Unibet: 1 1.93 · X 5.40 · 2 2.28 (sin margen 45%/16%/38%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.40 (+10%) · Paf España 5.40 (+10%)  
+• Forma: Maki ✅❌✅✅➖ | lzrn ✅❌❌❌❌  
+• Partidos: Maki 1453 | lzrn 1357  
+• Liga: Premier League  
+• Unibet: 1 2.08 · X 4.20 · 2 2.32 (sin margen 42%/21%/37%) · ventaja +26%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.08 (+26%) · Paf España 2.08 (+26%)  
 
