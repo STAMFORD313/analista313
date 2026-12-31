@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 31/12/2026 05:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 31/12/2026 06:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Kray vs RossFCDK — 31/12 · 06:02
+## RossFCDK vs Inquisitor — 31/12 · 06:26
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana RossFCDK** @ **3.30** (Unibet) · prob 34% vs casas 27% · ventaja +13%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana RossFCDK** @ **3.90** (Unibet) · prob 29% vs casas 22% · ventaja +13%
 
 - ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 123.317 partidos)  
-Goles esperados: Kray 2.76 · RossFCDK 2.57  
-Ganador: Kray 46% · empate 20% · RossFCDK 34%  
-Total: más de 5.5 goles 44% · menos 56%  
-Hándicap Kray: −1.5 28% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 123.337 partidos)  
+Goles esperados: RossFCDK 2.14 · Inquisitor 2.51  
+Ganador: RossFCDK 29% · empate 21% · Inquisitor 50%  
+Total: más de 4.5 goles 50% · menos 50%  
+Hándicap Inquisitor: −1.5 29% · −2.5 16%  
 🔎 **Claves**  
-• Forma: Kray ✅✅❌➖❌ | RossFCDK ❌✅❌➖✅  
-• Partidos: Kray 1220 | RossFCDK 1057  
+• Forma: RossFCDK ❌➖✅❌❌ | Inquisitor ✅✅➖❌✅  
+• Partidos: RossFCDK 1059 | Inquisitor 1220  
 • Liga: Serie A  
-• Unibet: 1 1.65 · X 4.35 · 2 3.30 (sin margen 53%/20%/27%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.30 (+13%) · Paf España 3.30 (+13%)  
+• Unibet: 1 3.90 · X 4.30 · 2 1.54 (sin margen 23%/20%/57%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.90 (+13%) · Paf España 3.90 (+13%)  
 
-## Inquisitor vs Kray — 31/12 · 06:14
+## Uncle vs Bomb1to — 31/12 · 06:57
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Inquisitor** @ **2.48** (Unibet) · prob 44% vs casas 35% · ventaja +9%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Uncle** @ **3.75** (Unibet) · prob 39% vs casas 23% · ventaja +45%
 
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +45% (mín. 20% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 123.317 partidos)  
-Goles esperados: Inquisitor 2.67 · Kray 2.51  
-Ganador: Inquisitor 44% · empate 20% · Kray 36%  
-Total: más de 5.5 goles 42% · menos 58%  
-Hándicap Inquisitor: −1.5 27% · −2.5 15%  
+📊 **Escenarios** (Poisson por jugador, 123.337 partidos)  
+Goles esperados: Uncle 3.00 · Bomb1to 3.04  
+Ganador: Uncle 39% · empate 19% · Bomb1to 43%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap Bomb1to: −1.5 27% · −2.5 15%  
 🔎 **Claves**  
-• Forma: Inquisitor ❌➖✅✅➖ | Kray ✅✅❌➖❌  
-• Partidos: Inquisitor 1218 | Kray 1220  
-• Liga: Serie A  
-• Unibet: 1 2.48 · X 4.50 · 2 1.93 (sin margen 35%/19%/45%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.48 (+9%) · Paf España 2.48 (+9%)  
+• Forma: Uncle ✅✅❌➖✅ | Bomb1to ➖➖❌✅✅  
+• Partidos: Uncle 1281 | Bomb1to 2150  
+• Liga: World Cup A  
+• Unibet: 1 3.75 · X 2.40 · 2 2.12 (sin margen 23%/36%/41%) · ventaja +45%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.75 (+45%) · Paf España 3.75 (+45%)  
 
-## why vs believer — 31/12 · 06:18
+## mko1919 vs Uncle — 31/12 · 07:09
 
-👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana why** @ **1.75** (Unibet) · prob 67% vs casas 50% · ventaja +18%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana mko1919** @ **5.75** (Unibet) · prob 20% vs casas 15% · ventaja +18%
 
 - ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 123.317 partidos)  
-Goles esperados: why 5.33 · believer 3.90  
-Ganador: why 67% · empate 12% · believer 20%  
-Total: más de 9.5 goles 44% · menos 56%  
-Hándicap why: −1.5 49% · −2.5 36%  
+📊 **Escenarios** (Poisson por jugador, 123.337 partidos)  
+Goles esperados: mko1919 2.14 · Uncle 3.12  
+Ganador: mko1919 21% · empate 18% · Uncle 62%  
+Total: más de 5.5 goles 43% · menos 57%  
+Hándicap Uncle: −1.5 40% · −2.5 25%  
 🔎 **Claves**  
-• Forma: why ✅✅➖❌➖ | believer ❌❌✅❌❌  
-• Partidos: why 1152 | believer 1731  
-• Liga: Premier League 2x6  
-• Unibet: 1 1.75 · X 5.10 · 2 2.70 (sin margen 50%/17%/33%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.75 (+18%) · Paf España 1.75 (+18%)  
+• Forma: mko1919 ➖❌❌➖❌ | Uncle ✅✅❌➖✅  
+• Partidos: mko1919 1952 | Uncle 1281  
+• Liga: World Cup A  
+• Unibet: 1 5.75 · X 3.75 · 2 1.40 (sin margen 15%/23%/62%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.75 (+18%) · Paf España 5.75 (+18%)  
 
