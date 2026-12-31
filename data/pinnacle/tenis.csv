@@ -12241,75 +12241,79 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1642707034,2027-01-02 11:00:00+00:00,United Cup Men Singles - Round Robin,Ben Shelton,Alexander Shevchenko,moneyline,,1.1348,6.84,,,,2026-12-30 23:55:59.319149+00:00
 1642707034,2027-01-02 11:00:00+00:00,United Cup Men Singles - Round Robin,Ben Shelton,Alexander Shevchenko,spread,-1.5,1.5291,2.67,,,,2026-12-30 23:55:59.319149+00:00
 1642707034,2027-01-02 11:00:00+00:00,United Cup Men Singles - Round Robin,Ben Shelton,Alexander Shevchenko,total,2.5,,,,3.16,1.4016,2026-12-30 23:55:59.319149+00:00
-1642625077,2027-01-01 09:00:00+00:00,United Cup - Tie Winner,Poland,Switzerland,moneyline,,1.4902,2.62,,,,2026-12-31 00:17:03.795909+00:00
-1642623958,2027-01-01 02:00:00+00:00,United Cup - Tie Winner,Croatia,Kazakhstan,moneyline,,1.5181,2.54,,,,2026-12-31 00:17:03.795909+00:00
-1642727000,2026-12-31 08:30:00+00:00,ITF Men Monastir 2 - R16,Sydney Zick,Timofei Derepasko,moneyline,,2.14,1.6757,,,,2026-12-31 00:17:03.795909+00:00
-1642727000,2026-12-31 08:30:00+00:00,ITF Men Monastir 2 - R16,Sydney Zick,Timofei Derepasko,spread,1.5,1.495,2.52,,,,2026-12-31 00:17:03.795909+00:00
-1642727000,2026-12-31 08:30:00+00:00,ITF Men Monastir 2 - R16,Sydney Zick,Timofei Derepasko,total,2.5,,,,2.53,1.4902,2026-12-31 00:17:03.795909+00:00
-1642707091,2026-12-31 03:00:00+00:00,ITF Men Bali - R16,Robert Strombachs,Calvin Mueller,moneyline,,1.1185,6.63,,,,2026-12-31 00:17:03.795909+00:00
-1642707091,2026-12-31 03:00:00+00:00,ITF Men Bali - R16,Robert Strombachs,Calvin Mueller,spread,-1.5,1.4167,2.92,,,,2026-12-31 00:17:03.795909+00:00
-1642707091,2026-12-31 03:00:00+00:00,ITF Men Bali - R16,Robert Strombachs,Calvin Mueller,total,2.5,,,,3.63,1.2941,2026-12-31 00:17:03.795909+00:00
-1642663371,2027-01-02 23:30:00+00:00,United Cup - Tie Winner,Belgium,Argentina,moneyline,,1.2004,4.39,,,,2026-12-31 00:17:03.795909+00:00
-1642663370,2027-01-02 23:30:00+00:00,United Cup Men Singles - Round Robin,Alexander Blockx,Tomas Martin Etcheverry,moneyline,,1.6173,2.46,,,,2026-12-31 00:17:03.795909+00:00
-1642663370,2027-01-02 23:30:00+00:00,United Cup Men Singles - Round Robin,Alexander Blockx,Tomas Martin Etcheverry,spread,-1.5,2.7,1.5208,,,,2026-12-31 00:17:03.795909+00:00
-1642663370,2027-01-02 23:30:00+00:00,United Cup Men Singles - Round Robin,Alexander Blockx,Tomas Martin Etcheverry,total,2.5,,,,2.23,1.7246,2026-12-31 00:17:03.795909+00:00
-1642623963,2027-01-02 06:30:00+00:00,United Cup - Tie Winner,Czech Republic,Greece,moneyline,,1.4132,2.83,,,,2026-12-31 00:17:03.795909+00:00
-1642727006,2026-12-31 10:00:00+00:00,ITF Men Marrakech - R16,Jay Clarke,Branko Djuric,moneyline,,1.6944,2.11,,,,2026-12-31 00:17:03.795909+00:00
-1642727006,2026-12-31 10:00:00+00:00,ITF Men Marrakech - R16,Jay Clarke,Branko Djuric,spread,-1.5,2.5,1.5025,,,,2026-12-31 00:17:03.795909+00:00
-1642727006,2026-12-31 10:00:00+00:00,ITF Men Marrakech - R16,Jay Clarke,Branko Djuric,total,2.5,,,,2.6,1.4673,2026-12-31 00:17:03.795909+00:00
-1642623972,2027-01-02 03:30:00+00:00,United Cup Men Singles - Round Robin,Flavio Cobolli,Holger Rune,moneyline,,2.24,1.7299,,,,2026-12-31 00:17:03.795909+00:00
-1642623972,2027-01-02 03:30:00+00:00,United Cup Men Singles - Round Robin,Flavio Cobolli,Holger Rune,spread,1.5,1.4717,2.86,,,,2026-12-31 00:17:03.795909+00:00
-1642623972,2027-01-02 03:30:00+00:00,United Cup Men Singles - Round Robin,Flavio Cobolli,Holger Rune,total,2.5,,,,2.27,1.7042,2026-12-31 00:17:03.795909+00:00
-1642741645,2026-12-31 12:00:00+00:00,ITF Men Marrakech - R16,Yassine Dlimi,Tiago Pereira,moneyline,,2.43,1.5291,,,,2026-12-31 00:17:03.795909+00:00
-1642741645,2026-12-31 12:00:00+00:00,ITF Men Marrakech - R16,Yassine Dlimi,Tiago Pereira,spread,1.5,1.6135,2.24,,,,2026-12-31 00:17:03.795909+00:00
-1642741645,2026-12-31 12:00:00+00:00,ITF Men Marrakech - R16,Yassine Dlimi,Tiago Pereira,total,2.5,,,,2.52,1.4975,2026-12-31 00:17:03.795909+00:00
-1642741599,2026-12-31 09:30:00+00:00,ITF Men Monastir 2 - R16,Omar Knani,Toufik Sahtali,moneyline,,17.95,1.017,,,,2026-12-31 00:17:03.795909+00:00
-1642663369,2027-01-02 08:00:00+00:00,United Cup Men Singles - Round Robin,Jiri Lehecka,Stefanos Tsitsipas,moneyline,,1.5814,2.55,,,,2026-12-31 00:17:03.795909+00:00
-1642663369,2027-01-02 08:00:00+00:00,United Cup Men Singles - Round Robin,Jiri Lehecka,Stefanos Tsitsipas,spread,-1.5,2.56,1.565,,,,2026-12-31 00:17:03.795909+00:00
-1642663369,2027-01-02 08:00:00+00:00,United Cup Men Singles - Round Robin,Jiri Lehecka,Stefanos Tsitsipas,total,2.5,,,,2.3,1.6803,2026-12-31 00:17:03.795909+00:00
-1642677588,2026-12-31 03:00:00+00:00,ITF Men Bali - R16,Pawit Sornlaksup,Sam Ryan Ziegann,moneyline,,1.3077,3.53,,,,2026-12-31 00:17:03.795909+00:00
-1642677588,2026-12-31 03:00:00+00:00,ITF Men Bali - R16,Pawit Sornlaksup,Sam Ryan Ziegann,spread,-1.5,1.8696,1.9524,,,,2026-12-31 00:17:03.795909+00:00
-1642677588,2026-12-31 03:00:00+00:00,ITF Men Bali - R16,Pawit Sornlaksup,Sam Ryan Ziegann,total,2.5,,,,2.78,1.4525,2026-12-31 00:17:03.795909+00:00
-1642623971,2027-01-02 01:00:00+00:00,United Cup Men Singles - Round Robin,Arthur Fils,Arthur Fery,moneyline,,1.2273,4.77,,,,2026-12-31 00:17:03.795909+00:00
-1642623971,2027-01-02 01:00:00+00:00,United Cup Men Singles - Round Robin,Arthur Fils,Arthur Fery,spread,-1.5,1.7092,2.25,,,,2026-12-31 00:17:03.795909+00:00
-1642623971,2027-01-02 01:00:00+00:00,United Cup Men Singles - Round Robin,Arthur Fils,Arthur Fery,total,2.5,,,,2.93,1.4545,2026-12-31 00:17:03.795909+00:00
-1642712529,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Ryuki Matsuda,Gunawan Trismuwantara,moneyline,,1.1585,5.45,,,,2026-12-31 00:17:03.795909+00:00
-1642712529,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Ryuki Matsuda,Gunawan Trismuwantara,spread,-1.5,1.5,2.62,,,,2026-12-31 00:17:03.795909+00:00
-1642712529,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Ryuki Matsuda,Gunawan Trismuwantara,total,2.5,,,,3.42,1.3226,2026-12-31 00:17:03.795909+00:00
-1642741646,2026-12-31 11:00:00+00:00,ITF Men Marrakech - R16,Karim Bennani,Alex Marti Pujolras,moneyline,,1.8772,1.8772,,,,2026-12-31 00:17:03.795909+00:00
-1642741646,2026-12-31 11:00:00+00:00,ITF Men Marrakech - R16,Karim Bennani,Alex Marti Pujolras,spread,1.5,1.3922,2.88,,,,2026-12-31 00:17:03.795909+00:00
-1642741646,2026-12-31 11:00:00+00:00,ITF Men Marrakech - R16,Karim Bennani,Alex Marti Pujolras,total,2.5,,,,2.42,1.5319,2026-12-31 00:17:03.795909+00:00
-1642575513,2027-01-01 02:00:00+00:00,United Cup Men Singles - Round Robin,Dino Prizmic,Alexander Shevchenko,moneyline,,1.578,2.56,,,,2026-12-31 00:17:03.795909+00:00
-1642575513,2027-01-01 02:00:00+00:00,United Cup Men Singles - Round Robin,Dino Prizmic,Alexander Shevchenko,spread,-1.5,2.47,1.6024,,,,2026-12-31 00:17:03.795909+00:00
-1642575513,2027-01-01 02:00:00+00:00,United Cup Men Singles - Round Robin,Dino Prizmic,Alexander Shevchenko,total,2.5,,,,2.4,1.6369,2026-12-31 00:17:03.795909+00:00
-1642707082,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Muhamad Rifqi Fitriadi,Riku Takahata,moneyline,,1.1206,6.55,,,,2026-12-31 00:17:03.795909+00:00
-1642707082,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Muhamad Rifqi Fitriadi,Riku Takahata,spread,-1.5,1.4219,2.9,,,,2026-12-31 00:17:03.795909+00:00
-1642707082,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Muhamad Rifqi Fitriadi,Riku Takahata,total,2.5,,,,3.67,1.2899,2026-12-31 00:17:03.795909+00:00
 1642712520,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Mukund Sasikumar,Arthur Weber,moneyline,,2.82,1.4444,,,,2026-12-31 00:17:03.795909+00:00
 1642712520,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Mukund Sasikumar,Arthur Weber,spread,1.5,1.7937,2.04,,,,2026-12-31 00:17:03.795909+00:00
 1642712520,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Mukund Sasikumar,Arthur Weber,total,2.5,,,,2.84,1.4367,2026-12-31 00:17:03.795909+00:00
-1642727007,2026-12-31 10:00:00+00:00,ITF Men Marrakech - R16,Ryan Nijboer,Alexandre Aubriot,moneyline,,1.1927,4.4,,,,2026-12-31 00:17:03.795909+00:00
-1642727007,2026-12-31 10:00:00+00:00,ITF Men Marrakech - R16,Ryan Nijboer,Alexandre Aubriot,spread,-1.5,1.5952,2.28,,,,2026-12-31 00:17:03.795909+00:00
-1642727007,2026-12-31 10:00:00+00:00,ITF Men Marrakech - R16,Ryan Nijboer,Alexandre Aubriot,total,2.5,,,,3.0,1.365,2026-12-31 00:17:03.795909+00:00
-1642739167,2026-12-31 12:00:00+00:00,ITF Men Marrakech - R16,Kirill Kivattsev,Sean Cuenin,moneyline,,4.97,1.1575,,,,2026-12-31 00:17:03.795909+00:00
-1642739167,2026-12-31 12:00:00+00:00,ITF Men Marrakech - R16,Kirill Kivattsev,Sean Cuenin,spread,1.5,2.58,1.4762,,,,2026-12-31 00:17:03.795909+00:00
-1642739167,2026-12-31 12:00:00+00:00,ITF Men Marrakech - R16,Kirill Kivattsev,Sean Cuenin,total,2.5,,,,3.38,1.2976,2026-12-31 00:17:03.795909+00:00
-1642628598,2027-01-01 10:30:00+00:00,United Cup Men Singles - Round Robin,Hubert Hurkacz,Jerome Kym,moneyline,,1.4167,3.14,,,,2026-12-31 00:17:03.795909+00:00
-1642628598,2027-01-01 10:30:00+00:00,United Cup Men Singles - Round Robin,Hubert Hurkacz,Jerome Kym,spread,-1.5,2.23,1.7246,,,,2026-12-31 00:17:03.795909+00:00
-1642628598,2027-01-01 10:30:00+00:00,United Cup Men Singles - Round Robin,Hubert Hurkacz,Jerome Kym,total,2.5,,,,2.37,1.6452,2026-12-31 00:17:03.795909+00:00
-1642741598,2026-12-31 08:30:00+00:00,ITF Men Monastir 2 - R16,Hazem Naw,Facundo Grasso,moneyline,,1.0916,6.92,,,,2026-12-31 00:17:03.795909+00:00
-1642741598,2026-12-31 08:30:00+00:00,ITF Men Monastir 2 - R16,Hazem Naw,Facundo Grasso,spread,-1.5,1.3378,3.14,,,,2026-12-31 00:17:03.795909+00:00
-1642741598,2026-12-31 08:30:00+00:00,ITF Men Monastir 2 - R16,Hazem Naw,Facundo Grasso,total,2.5,,,,3.89,1.2358,2026-12-31 00:17:03.795909+00:00
-1642623962,2027-01-02 02:00:00+00:00,United Cup - Tie Winner,Italy,Denmark,moneyline,,2.21,1.6452,,,,2026-12-31 00:17:03.795909+00:00
 1642707081,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Alexander Chang,Aziz Dougaz,moneyline,,3.69,1.2865,,,,2026-12-31 00:17:03.795909+00:00
 1642707081,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Alexander Chang,Aziz Dougaz,spread,1.5,2.06,1.7812,,,,2026-12-31 00:17:03.795909+00:00
 1642707081,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Alexander Chang,Aziz Dougaz,total,2.5,,,,2.85,1.4348,2026-12-31 00:17:03.795909+00:00
-1642741597,2026-12-31 09:30:00+00:00,ITF Men Monastir 2 - R16,Ruslan Serazhetdinov,Kris Van Wyk,moneyline,,15.86,1.0215,,,,2026-12-31 00:17:03.795909+00:00
-1642628594,2027-01-01 23:30:00+00:00,United Cup - Tie Winner,France,Great Britain,moneyline,,2.06,1.7634,,,,2026-12-31 00:17:03.795909+00:00
-1642712528,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Ryotaro Taguchi,Manas Dhamne,moneyline,,2.55,1.5263,,,,2026-12-31 00:17:03.795909+00:00
-1642712528,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Ryotaro Taguchi,Manas Dhamne,spread,1.5,1.7194,2.14,,,,2026-12-31 00:17:03.795909+00:00
-1642712528,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Ryotaro Taguchi,Manas Dhamne,total,2.5,,,,2.7,1.4762,2026-12-31 00:17:03.795909+00:00
-1642741600,2026-12-31 08:30:00+00:00,ITF Men Monastir 2 - R16,Amir Omarkhanov,Ivan Dorokhov,moneyline,,1.0128,20.84,,,,2026-12-31 00:17:03.795909+00:00
-1642707083,2026-12-31 03:00:00+00:00,ITF Men Bali - R16,Azuma Visaya,Moez Echargui,moneyline,,7.19,1.105,,,,2026-12-31 00:17:03.795909+00:00
-1642707083,2026-12-31 03:00:00+00:00,ITF Men Bali - R16,Azuma Visaya,Moez Echargui,spread,1.5,3.39,1.3279,,,,2026-12-31 00:17:03.795909+00:00
-1642707083,2026-12-31 03:00:00+00:00,ITF Men Bali - R16,Azuma Visaya,Moez Echargui,total,2.5,,,,4.3,1.2262,2026-12-31 00:17:03.795909+00:00
+1642741645,2026-12-31 12:00:00+00:00,ITF Men Marrakech - R16,Yassine Dlimi,Tiago Pereira,moneyline,,2.43,1.5291,,,,2026-12-31 00:47:09.913715+00:00
+1642741645,2026-12-31 12:00:00+00:00,ITF Men Marrakech - R16,Yassine Dlimi,Tiago Pereira,spread,1.5,1.6135,2.24,,,,2026-12-31 00:47:09.913715+00:00
+1642741645,2026-12-31 12:00:00+00:00,ITF Men Marrakech - R16,Yassine Dlimi,Tiago Pereira,total,2.5,,,,2.52,1.4975,2026-12-31 00:47:09.913715+00:00
+1642623971,2027-01-02 01:00:00+00:00,United Cup Men Singles - Round Robin,Arthur Fils,Arthur Fery,moneyline,,1.2273,4.77,,,,2026-12-31 00:47:09.913715+00:00
+1642623971,2027-01-02 01:00:00+00:00,United Cup Men Singles - Round Robin,Arthur Fils,Arthur Fery,spread,-1.5,1.7092,2.25,,,,2026-12-31 00:47:09.913715+00:00
+1642623971,2027-01-02 01:00:00+00:00,United Cup Men Singles - Round Robin,Arthur Fils,Arthur Fery,total,2.5,,,,2.93,1.4545,2026-12-31 00:47:09.913715+00:00
+1642707083,2026-12-31 03:00:00+00:00,ITF Men Bali - R16,Azuma Visaya,Moez Echargui,moneyline,,7.19,1.105,,,,2026-12-31 00:47:09.913715+00:00
+1642707083,2026-12-31 03:00:00+00:00,ITF Men Bali - R16,Azuma Visaya,Moez Echargui,spread,1.5,3.39,1.3279,,,,2026-12-31 00:47:09.913715+00:00
+1642707083,2026-12-31 03:00:00+00:00,ITF Men Bali - R16,Azuma Visaya,Moez Echargui,total,2.5,,,,4.3,1.2262,2026-12-31 00:47:09.913715+00:00
+1642739125,2026-12-31 09:30:00+00:00,ITF Men Monastir 2 - R16,Sam Olszakowski,Giovanni Ciocca,moneyline,,1.9259,1.8333,,,,2026-12-31 00:47:09.913715+00:00
+1642739125,2026-12-31 09:30:00+00:00,ITF Men Monastir 2 - R16,Sam Olszakowski,Giovanni Ciocca,spread,1.5,1.4425,2.68,,,,2026-12-31 00:47:09.913715+00:00
+1642739125,2026-12-31 09:30:00+00:00,ITF Men Monastir 2 - R16,Sam Olszakowski,Giovanni Ciocca,total,2.5,,,,2.56,1.4831,2026-12-31 00:47:09.913715+00:00
+1642623972,2027-01-02 03:30:00+00:00,United Cup Men Singles - Round Robin,Flavio Cobolli,Holger Rune,moneyline,,2.24,1.7299,,,,2026-12-31 00:47:09.913715+00:00
+1642623972,2027-01-02 03:30:00+00:00,United Cup Men Singles - Round Robin,Flavio Cobolli,Holger Rune,spread,1.5,1.4717,2.86,,,,2026-12-31 00:47:09.913715+00:00
+1642623972,2027-01-02 03:30:00+00:00,United Cup Men Singles - Round Robin,Flavio Cobolli,Holger Rune,total,2.5,,,,2.27,1.7042,2026-12-31 00:47:09.913715+00:00
+1642663371,2027-01-02 23:30:00+00:00,United Cup - Tie Winner,Belgium,Argentina,moneyline,,1.2004,4.39,,,,2026-12-31 00:47:09.913715+00:00
+1642628598,2027-01-01 10:30:00+00:00,United Cup Men Singles - Round Robin,Hubert Hurkacz,Jerome Kym,moneyline,,1.4167,3.14,,,,2026-12-31 00:47:09.913715+00:00
+1642628598,2027-01-01 10:30:00+00:00,United Cup Men Singles - Round Robin,Hubert Hurkacz,Jerome Kym,spread,-1.5,2.23,1.7246,,,,2026-12-31 00:47:09.913715+00:00
+1642628598,2027-01-01 10:30:00+00:00,United Cup Men Singles - Round Robin,Hubert Hurkacz,Jerome Kym,total,2.5,,,,2.37,1.6452,2026-12-31 00:47:09.913715+00:00
+1642712529,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Ryuki Matsuda,Gunawan Trismuwantara,moneyline,,1.1585,5.45,,,,2026-12-31 00:47:09.913715+00:00
+1642712529,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Ryuki Matsuda,Gunawan Trismuwantara,spread,-1.5,1.5,2.62,,,,2026-12-31 00:47:09.913715+00:00
+1642712529,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Ryuki Matsuda,Gunawan Trismuwantara,total,2.5,,,,3.42,1.3226,2026-12-31 00:47:09.913715+00:00
+1642739167,2026-12-31 12:00:00+00:00,ITF Men Marrakech - R16,Kirill Kivattsev,Sean Cuenin,moneyline,,4.97,1.1575,,,,2026-12-31 00:47:09.913715+00:00
+1642739167,2026-12-31 12:00:00+00:00,ITF Men Marrakech - R16,Kirill Kivattsev,Sean Cuenin,spread,1.5,2.58,1.4762,,,,2026-12-31 00:47:09.913715+00:00
+1642739167,2026-12-31 12:00:00+00:00,ITF Men Marrakech - R16,Kirill Kivattsev,Sean Cuenin,total,2.5,,,,3.38,1.2976,2026-12-31 00:47:09.913715+00:00
+1642741598,2026-12-31 08:30:00+00:00,ITF Men Monastir 2 - R16,Hazem Naw,Facundo Grasso,moneyline,,1.0912,6.93,,,,2026-12-31 00:47:09.913715+00:00
+1642741598,2026-12-31 08:30:00+00:00,ITF Men Monastir 2 - R16,Hazem Naw,Facundo Grasso,spread,-1.5,1.3367,3.14,,,,2026-12-31 00:47:09.913715+00:00
+1642741598,2026-12-31 08:30:00+00:00,ITF Men Monastir 2 - R16,Hazem Naw,Facundo Grasso,total,2.5,,,,3.9,1.2353,2026-12-31 00:47:09.913715+00:00
+1642663370,2027-01-02 23:30:00+00:00,United Cup Men Singles - Round Robin,Alexander Blockx,Tomas Martin Etcheverry,moneyline,,1.6173,2.46,,,,2026-12-31 00:47:09.913715+00:00
+1642663370,2027-01-02 23:30:00+00:00,United Cup Men Singles - Round Robin,Alexander Blockx,Tomas Martin Etcheverry,spread,-1.5,2.7,1.5208,,,,2026-12-31 00:47:09.913715+00:00
+1642663370,2027-01-02 23:30:00+00:00,United Cup Men Singles - Round Robin,Alexander Blockx,Tomas Martin Etcheverry,total,2.5,,,,2.23,1.7246,2026-12-31 00:47:09.913715+00:00
+1642727007,2026-12-31 10:00:00+00:00,ITF Men Marrakech - R16,Ryan Nijboer,Alexandre Aubriot,moneyline,,1.1934,4.39,,,,2026-12-31 00:47:09.913715+00:00
+1642727007,2026-12-31 10:00:00+00:00,ITF Men Marrakech - R16,Ryan Nijboer,Alexandre Aubriot,spread,-1.5,1.5988,2.28,,,,2026-12-31 00:47:09.913715+00:00
+1642727007,2026-12-31 10:00:00+00:00,ITF Men Marrakech - R16,Ryan Nijboer,Alexandre Aubriot,total,2.5,,,,3.0,1.365,2026-12-31 00:47:09.913715+00:00
+1642575513,2027-01-01 02:00:00+00:00,United Cup Men Singles - Round Robin,Dino Prizmic,Alexander Shevchenko,moneyline,,1.578,2.56,,,,2026-12-31 00:47:09.913715+00:00
+1642575513,2027-01-01 02:00:00+00:00,United Cup Men Singles - Round Robin,Dino Prizmic,Alexander Shevchenko,spread,-1.5,2.47,1.6024,,,,2026-12-31 00:47:09.913715+00:00
+1642575513,2027-01-01 02:00:00+00:00,United Cup Men Singles - Round Robin,Dino Prizmic,Alexander Shevchenko,total,2.5,,,,2.4,1.6369,2026-12-31 00:47:09.913715+00:00
+1642741597,2026-12-31 09:30:00+00:00,ITF Men Monastir 2 - R16,Ruslan Serazhetdinov,Kris Van Wyk,moneyline,,15.86,1.0215,,,,2026-12-31 00:47:09.913715+00:00
+1642741599,2026-12-31 09:30:00+00:00,ITF Men Monastir 2 - R16,Omar Knani,Toufik Sahtali,moneyline,,17.94,1.0171,,,,2026-12-31 00:47:09.913715+00:00
+1642623963,2027-01-02 06:30:00+00:00,United Cup - Tie Winner,Czech Republic,Greece,moneyline,,1.4132,2.83,,,,2026-12-31 00:47:09.913715+00:00
+1642628594,2027-01-01 23:30:00+00:00,United Cup - Tie Winner,France,Great Britain,moneyline,,2.06,1.7634,,,,2026-12-31 00:47:09.913715+00:00
+1642741600,2026-12-31 08:30:00+00:00,ITF Men Monastir 2 - R16,Amir Omarkhanov,Ivan Dorokhov,moneyline,,1.0128,20.84,,,,2026-12-31 00:47:09.913715+00:00
+1642663369,2027-01-02 08:00:00+00:00,United Cup Men Singles - Round Robin,Jiri Lehecka,Stefanos Tsitsipas,moneyline,,1.5814,2.55,,,,2026-12-31 00:47:09.913715+00:00
+1642663369,2027-01-02 08:00:00+00:00,United Cup Men Singles - Round Robin,Jiri Lehecka,Stefanos Tsitsipas,spread,-1.5,2.56,1.565,,,,2026-12-31 00:47:09.913715+00:00
+1642663369,2027-01-02 08:00:00+00:00,United Cup Men Singles - Round Robin,Jiri Lehecka,Stefanos Tsitsipas,total,2.5,,,,2.3,1.6803,2026-12-31 00:47:09.913715+00:00
+1642677588,2026-12-31 03:00:00+00:00,ITF Men Bali - R16,Pawit Sornlaksup,Sam Ryan Ziegann,moneyline,,1.3077,3.53,,,,2026-12-31 00:47:09.913715+00:00
+1642677588,2026-12-31 03:00:00+00:00,ITF Men Bali - R16,Pawit Sornlaksup,Sam Ryan Ziegann,spread,-1.5,1.8696,1.9524,,,,2026-12-31 00:47:09.913715+00:00
+1642677588,2026-12-31 03:00:00+00:00,ITF Men Bali - R16,Pawit Sornlaksup,Sam Ryan Ziegann,total,2.5,,,,2.78,1.4525,2026-12-31 00:47:09.913715+00:00
+1642623962,2027-01-02 02:00:00+00:00,United Cup - Tie Winner,Italy,Denmark,moneyline,,2.21,1.6452,,,,2026-12-31 00:47:09.913715+00:00
+1642625077,2027-01-01 09:00:00+00:00,United Cup - Tie Winner,Poland,Switzerland,moneyline,,1.4902,2.62,,,,2026-12-31 00:47:09.913715+00:00
+1642712528,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Ryotaro Taguchi,Manas Dhamne,moneyline,,2.42,1.578,,,,2026-12-31 00:47:09.913715+00:00
+1642712528,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Ryotaro Taguchi,Manas Dhamne,spread,1.5,1.6803,2.21,,,,2026-12-31 00:47:09.913715+00:00
+1642712528,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Ryotaro Taguchi,Manas Dhamne,total,2.5,,,,2.68,1.4831,2026-12-31 00:47:09.913715+00:00
+1642623958,2027-01-01 02:00:00+00:00,United Cup - Tie Winner,Croatia,Kazakhstan,moneyline,,1.5181,2.54,,,,2026-12-31 00:47:09.913715+00:00
+1642727006,2026-12-31 10:00:00+00:00,ITF Men Marrakech - R16,Jay Clarke,Branko Djuric,moneyline,,1.7353,2.05,,,,2026-12-31 00:47:09.913715+00:00
+1642727006,2026-12-31 10:00:00+00:00,ITF Men Marrakech - R16,Jay Clarke,Branko Djuric,spread,-1.5,2.56,1.4808,,,,2026-12-31 00:47:09.913715+00:00
+1642727006,2026-12-31 10:00:00+00:00,ITF Men Marrakech - R16,Jay Clarke,Branko Djuric,total,2.5,,,,2.6,1.4673,2026-12-31 00:47:09.913715+00:00
+1642707082,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Muhamad Rifqi Fitriadi,Riku Takahata,moneyline,,1.1206,6.55,,,,2026-12-31 00:47:09.913715+00:00
+1642707082,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Muhamad Rifqi Fitriadi,Riku Takahata,spread,-1.5,1.4219,2.9,,,,2026-12-31 00:47:09.913715+00:00
+1642707082,2026-12-31 01:30:00+00:00,ITF Men Bali - R16,Muhamad Rifqi Fitriadi,Riku Takahata,total,2.5,,,,3.67,1.2899,2026-12-31 00:47:09.913715+00:00
+1642727000,2026-12-31 08:30:00+00:00,ITF Men Monastir 2 - R16,Sydney Zick,Timofei Derepasko,moneyline,,2.14,1.6757,,,,2026-12-31 00:47:09.913715+00:00
+1642727000,2026-12-31 08:30:00+00:00,ITF Men Monastir 2 - R16,Sydney Zick,Timofei Derepasko,spread,1.5,1.495,2.52,,,,2026-12-31 00:47:09.913715+00:00
+1642727000,2026-12-31 08:30:00+00:00,ITF Men Monastir 2 - R16,Sydney Zick,Timofei Derepasko,total,2.5,,,,2.53,1.4902,2026-12-31 00:47:09.913715+00:00
+1642707091,2026-12-31 03:00:00+00:00,ITF Men Bali - R16,Robert Strombachs,Calvin Mueller,moneyline,,1.1185,6.63,,,,2026-12-31 00:47:09.913715+00:00
+1642707091,2026-12-31 03:00:00+00:00,ITF Men Bali - R16,Robert Strombachs,Calvin Mueller,spread,-1.5,1.4167,2.92,,,,2026-12-31 00:47:09.913715+00:00
+1642707091,2026-12-31 03:00:00+00:00,ITF Men Bali - R16,Robert Strombachs,Calvin Mueller,total,2.5,,,,3.63,1.2941,2026-12-31 00:47:09.913715+00:00
+1642726991,2026-12-31 09:30:00+00:00,ITF Men Monastir 2 - R16,Kasra Rahmani,Essa Qabazard,moneyline,,1.008,26.16,,,,2026-12-31 00:47:09.913715+00:00
+1642741646,2026-12-31 11:00:00+00:00,ITF Men Marrakech - R16,Karim Bennani,Alex Marti Pujolras,moneyline,,1.8772,1.8772,,,,2026-12-31 00:47:09.913715+00:00
+1642741646,2026-12-31 11:00:00+00:00,ITF Men Marrakech - R16,Karim Bennani,Alex Marti Pujolras,spread,1.5,1.3922,2.88,,,,2026-12-31 00:47:09.913715+00:00
+1642741646,2026-12-31 11:00:00+00:00,ITF Men Marrakech - R16,Karim Bennani,Alex Marti Pujolras,total,2.5,,,,2.42,1.5319,2026-12-31 00:47:09.913715+00:00
