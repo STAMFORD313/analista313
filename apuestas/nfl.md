@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 31/12/2026 21:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Ole Miss Rebels vs USC Trojans — 31/12 · 21:45
-
-👀 candidata · 🏈 NCAA Football · **Más de 60.5 puntos** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **55.6** puntos · línea 60.5  
-Más 50% · Menos 50%  
-🔎 **Claves**  
-• Forma: Ole Miss Rebels ❌✅✅❌✅ | USC Trojans ❌✅✅❌✅  
-• H2H: sin precedentes  
-• Bajas: Ole Miss Rebels: sin bajas; USC Trojans: sin bajas  
-
-## Ole Miss Rebels vs USC Trojans — 31/12 · 21:45
-
-👀 candidata · 🏈 NCAA Football · **Ole Miss Rebels +1.5** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Ole Miss Rebels cubre +1.5 con prob. 51% (casas 51%)  
-🔎 **Claves**  
-• Forma: Ole Miss Rebels ❌✅✅❌✅ | USC Trojans ❌✅✅❌✅  
-• H2H: sin precedentes  
-• Bajas: Ole Miss Rebels: sin bajas; USC Trojans: sin bajas  
-
-## Ole Miss Rebels vs USC Trojans — 31/12 · 21:45
-
-👀 candidata · 🏈 NCAA Football · **Gana Ole Miss Rebels** @ **1.98** (DraftKings) · prob 48% vs casas 48% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Ole Miss Rebels 72% · Gana USC Trojans 28%  
-Casas: Ole Miss Rebels 48% · USC Trojans 52%  
-Hándicap USC -1.5 · Total puntos 60.5  
-🔎 **Claves**  
-• Forma: Ole Miss Rebels ❌✅✅❌✅ | USC Trojans ❌✅✅❌✅  
-• H2H: sin precedentes  
-• Bajas: Ole Miss Rebels: sin bajas; USC Trojans: sin bajas  
-• Favorito de las casas: USC Trojans @ 1.85  
+Actualizado 31/12/2026 21:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Missouri Tigers vs Baylor Bears — 01/01 · 01:30
 
