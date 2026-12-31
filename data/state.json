@@ -658,9 +658,6 @@
   "cbb|2027-01-03|Seattle U Redhawks|Loyola Marymount Lions",
   "cbb|2027-01-03|Saint Mary's Gaels|San Diego Toreros",
   "cbb|2027-01-03|Sacramento State Hornets|Cal State Bakersfield Roadrunners",
-  "fc|2448356",
-  "fc|2448363",
-  "fc|2447375",
   "fc|2447379",
   "fc|2448366",
   "fc|2448369",
@@ -1660,7 +1657,10 @@
   "fc|2458283",
   "fc|2458749",
   "fc|2458745",
-  "fc|2458291"
+  "fc|2458291",
+  "fc|2458750",
+  "fc|2458748",
+  "fc|2458746"
  ],
  "signals": [
   {
@@ -18652,7 +18652,11 @@
    "version": "3a935fb",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-5",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",

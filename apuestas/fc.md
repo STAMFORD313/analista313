@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 31/12/2026 04:50 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 31/12/2026 04:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## RossFCDK vs Kray — 31/12 · 05:02
 
