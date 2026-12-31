@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 31/12/2026 03:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Taz vs Ganger_29 — 31/12 · 03:24
-
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Taz** @ **2.23** (Unibet) · prob 51% vs casas 39% · ventaja +14%
-
-- ✅ Valor: ventaja +14% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 123.208 partidos)  
-Goles esperados: Taz 3.65 · Ganger_29 2.96  
-Ganador: Taz 51% · empate 17% · Ganger_29 32%  
-Total: más de 6.5 goles 49% · menos 51%  
-Hándicap Taz: −1.5 37% · −2.5 23%  
-🔎 **Claves**  
-• Forma: Taz ✅✅❌✅✅ | Ganger_29 ➖❌✅❌✅  
-• Partidos: Taz 1831 | Ganger_29 1768  
-• Liga: World Cup B  
-• Unibet: 1 2.23 · X 4.70 · 2 2.08 (sin margen 39%/19%/42%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.23 (+14%) · Paf España 2.23 (+14%)  
-
-## Solya vs zaha — 31/12 · 03:26
-
-👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana zaha** @ **1.92** (Unibet) · prob 55% vs casas 46% · ventaja +5%
-
-- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 123.184 partidos)  
-Goles esperados: Solya 4.49 · zaha 5.30  
-Ganador: Solya 31% · empate 14% · zaha 55%  
-Total: más de 9.5 goles 52% · menos 48%  
-Hándicap zaha: −1.5 41% · −2.5 29%  
-🔎 **Claves**  
-• Forma: Solya ✅✅✅✅✅ | zaha ❌✅❌✅❌  
-• Partidos: Solya 669 | zaha 714  
-• Liga: LaLiga 2x6  
-• Unibet: 1 2.15 · X 6.75 · 2 1.92 (sin margen 41%/13%/46%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.92 (+5%) · Paf España 1.92 (+5%)  
+Actualizado 31/12/2026 03:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Kray vs RossFCDK — 31/12 · 03:52
 
@@ -77,4 +39,42 @@ Hándicap goldfer: −1.5 43% · −2.5 26%
 • Liga: Champions League B  
 • Unibet: 1 4.30 · X 6.25 · 2 1.32 (sin margen 20%/14%/66%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 6.25 (+12%) · Paf España 6.25 (+12%)  
+
+## Kray vs hotShot — 31/12 · 04:16
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana hotShot** @ **2.50** (Unibet) · prob 43% vs casas 35% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 123.231 partidos)  
+Goles esperados: Kray 2.56 · hotShot 2.67  
+Ganador: Kray 37% · empate 20% · hotShot 43%  
+Total: más de 5.5 goles 42% · menos 58%  
+Hándicap hotShot: −1.5 27% · −2.5 14%  
+🔎 **Claves**  
+• Forma: Kray ❌❌❌➖❌ | hotShot ✅✅❌➖➖  
+• Partidos: Kray 1212 | hotShot 1153  
+• Liga: Champions League A  
+• Unibet: 1 2.12 · X 3.50 · 2 2.50 (sin margen 41%/25%/35%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.50 (+7%) · Paf España 2.50 (+7%)  
+
+## Ganger_29 vs Taz — 31/12 · 04:44
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Taz** @ **2.25** (Unibet) · prob 49% vs casas 39% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 123.231 partidos)  
+Goles esperados: Ganger_29 2.94 · Taz 3.51  
+Ganador: Ganger_29 33% · empate 18% · Taz 49%  
+Total: más de 6.5 goles 47% · menos 53%  
+Hándicap Taz: −1.5 35% · −2.5 22%  
+🔎 **Claves**  
+• Forma: Ganger_29 ❌✅❌✅✅ | Taz ✅✅❌❌✅  
+• Partidos: Ganger_29 1771 | Taz 1834  
+• Liga: Champions League B  
+• Unibet: 1 2.00 · X 5.00 · 2 2.25 (sin margen 44%/17%/39%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.25 (+10%) · Paf España 2.25 (+10%)  
 
