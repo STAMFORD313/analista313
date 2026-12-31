@@ -1,80 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 31/12/2026 18:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 31/12/2026 19:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## pikalicaaa vs Cofi111 — 31/12 · 18:59
+## Krkula vs Animal — 31/12 · 19:38
 
-👀 candidata · 🎮⚽ FC 27 · Champions League A · **Gana Cofi111** @ **1.84** (Unibet) · prob 59% vs casas 48% · ventaja +9%
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Krkula** @ **2.28** (Unibet) · prob 48% vs casas 38% · ventaja +10%
 
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 124.011 partidos)  
-Goles esperados: pikalicaaa 2.79 · Cofi111 3.77  
-Ganador: pikalicaaa 24% · empate 16% · Cofi111 59%  
-Total: más de 6.5 goles 48% · menos 52%  
-Hándicap Cofi111: −1.5 41% · −2.5 27%  
-🔎 **Claves**  
-• Forma: pikalicaaa ✅❌❌✅❌ | Cofi111 ➖✅✅✅✅  
-• Partidos: pikalicaaa 1298 | Cofi111 228  
-• Liga: Champions League A  
-• Unibet: 1 2.28 · X 6.50 · 2 1.84 (sin margen 39%/14%/48%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.84 (+9%) · Paf España 1.84 (+9%)  
-
-## lzrn vs Maki — 31/12 · 19:02
-
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Maki** @ **1.82** (Unibet) · prob 60% vs casas 48% · ventaja +9%
-
-- ❌ Valor: ventaja +9% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 123.981 partidos)  
-Goles esperados: lzrn 3.43 · Maki 4.59  
-Ganador: lzrn 25% · empate 15% · Maki 60%  
-Total: más de 8.5 goles 41% · menos 59%  
-Hándicap Maki: −1.5 45% · −2.5 31%  
-🔎 **Claves**  
-• Forma: lzrn ✅❌❌✅❌ | Maki ✅✅❌❌✅  
-• Partidos: lzrn 1352 | Maki 1448  
-• Liga: Super Lig  
-• Unibet: 1 2.80 · X 4.10 · 2 1.82 (sin margen 31%/21%/48%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.82 (+9%) · Paf España 1.82 (+9%)  
-
-## SDI vs Shinobu — 31/12 · 19:10
-
-👀 candidata · 🎮⚽ FC 27 · A-League · **Empate** @ **7.50** (Unibet) · prob 19% vs casas 12% · ventaja +42%
-
-- ❌ Valor: ventaja +42% (mín. 19% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 124.011 partidos)  
-Goles esperados: SDI 3.00 · Shinobu 2.93  
-Ganador: SDI 41% · empate 19% · Shinobu 40%  
-Total: más de 5.5 goles 54% · menos 46%  
-Hándicap SDI: −1.5 27% · −2.5 15%  
-🔎 **Claves**  
-• Forma: SDI ✅❌✅❌✅ | Shinobu ❌✅✅❌✅  
-• Partidos: SDI 1303 | Shinobu 2662  
-• Liga: A-League  
-• Unibet: 1 2.17 · X 7.50 · 2 1.83 (sin margen 40%/12%/48%) · ventaja +42%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.50 (+42%) · Paf España 7.50 (+42%)  
-
-## chevare vs Krkula — 31/12 · 19:26
-
-👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Krkula** @ **2.20** (Unibet) · prob 50% vs casas 40% · ventaja +9%
-
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 124.011 partidos)  
-Goles esperados: chevare 3.65 · Krkula 4.17  
-Ganador: chevare 34% · empate 16% · Krkula 50%  
-Total: más de 7.5 goles 52% · menos 48%  
-Hándicap Krkula: −1.5 36% · −2.5 23%  
+📊 **Escenarios** (Poisson por jugador, 124.041 partidos)  
+Goles esperados: Krkula 4.49 · Animal 4.08  
+Ganador: Krkula 48% · empate 15% · Animal 37%  
+Total: más de 8.5 goles 49% · menos 51%  
+Hándicap Krkula: −1.5 35% · −2.5 23%  
 🔎 **Claves**  
-• Forma: chevare ✅❌❌✅❌ | Krkula ✅✅✅❌➖  
-• Partidos: chevare 1305 | Krkula 1351  
+• Forma: Krkula ✅❌➖✅✅ | Animal ✅❌➖✅❌  
+• Partidos: Krkula 1353 | Animal 1403  
 • Liga: Super Lig  
-• Unibet: 1 2.08 · X 4.80 · 2 2.20 (sin margen 42%/18%/40%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.20 (+9%) · Paf España 2.20 (+9%)  
+• Unibet: 1 2.28 · X 4.35 · 2 2.08 (sin margen 38%/20%/42%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.28 (+10%) · Paf España 2.28 (+10%)  
+
+## CIDCUDI vs SDI — 31/12 · 19:46
+
+👀 candidata · 🎮⚽ FC 27 · A-League · **Empate** @ **7.00** (Unibet) · prob 16% vs casas 12% · ventaja +11%
+
+- ✅ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 124.041 partidos)  
+Goles esperados: CIDCUDI 2.78 · SDI 3.86  
+Ganador: CIDCUDI 23% · empate 16% · SDI 61%  
+Total: más de 6.5 goles 50% · menos 50%  
+Hándicap SDI: −1.5 43% · −2.5 28%  
+🔎 **Claves**  
+• Forma: CIDCUDI ✅➖❌✅❌ | SDI ❌✅❌✅➖  
+• Partidos: CIDCUDI 883 | SDI 1304  
+• Liga: A-League  
+• Unibet: 1 4.20 · X 7.00 · 2 1.30 (sin margen 21%/12%/67%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.00 (+11%) · Paf España 7.00 (+11%)  
+
+## DEKSON vs pikalicaaa — 31/12 · 19:55
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **5.40** (Unibet) · prob 20% vs casas 16% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 124.041 partidos)  
+Goles esperados: DEKSON 2.68 · pikalicaaa 2.41  
+Ganador: DEKSON 47% · empate 20% · pikalicaaa 33%  
+Total: más de 5.5 goles 40% · menos 60%  
+Hándicap DEKSON: −1.5 29% · −2.5 16%  
+🔎 **Claves**  
+• Forma: DEKSON ❌➖✅❌❌ | pikalicaaa ✅❌✅❌✅  
+• Partidos: DEKSON 1120 | pikalicaaa 1301  
+• Liga: Serie A  
+• Unibet: 1 1.93 · X 5.40 · 2 2.28 (sin margen 45%/16%/38%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 5.40 (+10%) · Paf España 5.40 (+10%)  
 
