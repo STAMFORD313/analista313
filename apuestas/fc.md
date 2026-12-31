@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 31/12/2026 15:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Maki vs lzrn — 31/12 · 15:52
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Maki** @ **2.00** (Unibet) · prob 58% vs casas 44% · ventaja +15%
-
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 123.819 partidos)  
-Goles esperados: Maki 4.17 · lzrn 3.20  
-Ganador: Maki 58% · empate 16% · lzrn 27%  
-Total: más de 7.5 goles 46% · menos 54%  
-Hándicap Maki: −1.5 42% · −2.5 28%  
-🔎 **Claves**  
-• Forma: Maki ❌❌✅❌✅ | lzrn ❌✅✅➖❌  
-• Partidos: Maki 1437 | lzrn 1341  
-• Liga: Champions League B  
-• Unibet: 1 2.00 · X 4.75 · 2 2.30 (sin margen 44%/18%/38%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.00 (+15%) · Paf España 2.00 (+15%)  
-
-## Passion vs CIDCUDI — 31/12 · 15:52
-
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana Passion** @ **1.61** (Unibet) · prob 70% vs casas 55% · ventaja +13%
-
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 123.819 partidos)  
-Goles esperados: Passion 4.69 · CIDCUDI 2.85  
-Ganador: Passion 70% · empate 13% · CIDCUDI 17%  
-Total: más de 7.5 goles 48% · menos 52%  
-Hándicap Passion: −1.5 54% · −2.5 40%  
-🔎 **Claves**  
-• Forma: Passion ✅❌✅❌➖ | CIDCUDI ❌➖❌❌✅  
-• Partidos: Passion 389 | CIDCUDI 868  
-• Liga: Eredivisie  
-• Unibet: 1 1.61 · X 7.00 · 2 2.70 (sin margen 55%/13%/33%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.61 (+13%) · Paf España 1.61 (+13%)  
+Actualizado 31/12/2026 15:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## steeffant vs Bosko — 31/12 · 16:00
 
@@ -58,4 +20,61 @@ Hándicap steeffant: −1.5 39% · −2.5 26%
 • Liga: International A 2x6  
 • Unibet: 1 1.43 · X 7.50 · 2 3.20 (sin margen 61%/12%/27%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 7.50 (+15%) · Paf España 7.50 (+15%)  
+
+## CIDCUDI vs SDI — 31/12 · 16:16
+
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **7.50** (Unibet) · prob 15% vs casas 12% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 123.847 partidos)  
+Goles esperados: CIDCUDI 3.04 · SDI 4.24  
+Ganador: CIDCUDI 22% · empate 15% · SDI 63%  
+Total: más de 7.5 goles 44% · menos 56%  
+Hándicap SDI: −1.5 45% · −2.5 31%  
+🔎 **Claves**  
+• Forma: CIDCUDI ❌✅➖➖❌ | SDI ➖❌➖➖❌  
+• Partidos: CIDCUDI 871 | SDI 1292  
+• Liga: Eredivisie  
+• Unibet: 1 3.85 · X 7.50 · 2 1.32 (sin margen 23%/12%/66%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.50 (+12%) · Paf España 7.50 (+12%)  
+
+## steeffant vs Lufy — 31/12 · 16:36
+
+👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Lufy** @ **3.95** (Unibet) · prob 33% vs casas 22% · ventaja +29%
+
+- ✅ Valor: ventaja +29% (mín. 16% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 123.847 partidos)  
+Goles esperados: steeffant 5.07 · Lufy 4.55  
+Ganador: steeffant 53% · empate 14% · Lufy 33%  
+Total: más de 9.5 goles 49% · menos 51%  
+Hándicap steeffant: −1.5 37% · −2.5 26%  
+🔎 **Claves**  
+• Forma: steeffant ✅✅❌❌❌ | Lufy ❌✅❌✅✅  
+• Partidos: steeffant 1488 | Lufy 1480  
+• Liga: International A 2x6  
+• Unibet: 1 1.37 · X 5.80 · 2 3.95 (sin margen 63%/15%/22%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.95 (+29%) · Paf España 3.95 (+29%)  
+
+## Piljar vs steeffant — 31/12 · 16:54
+
+👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Empate** @ **8.50** (Unibet) · prob 15% vs casas 10% · ventaja +27%
+
+- ✅ Valor: ventaja +27% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 123.847 partidos)  
+Goles esperados: Piljar 4.73 · steeffant 4.31  
+Ganador: Piljar 48% · empate 15% · steeffant 37%  
+Total: más de 9.5 goles 42% · menos 58%  
+Hándicap Piljar: −1.5 36% · −2.5 24%  
+🔎 **Claves**  
+• Forma: Piljar ✅✅✅✅✅ | steeffant ✅✅❌❌❌  
+• Partidos: Piljar 1099 | steeffant 1488  
+• Liga: International A 2x6  
+• Unibet: 1 1.73 · X 8.50 · 2 2.28 (sin margen 51%/10%/39%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 8.50 (+27%) · Paf España 8.50 (+27%)  
 
