@@ -12329,3 +12329,7 @@ Point Spread - Including Overtime,Oklahoma City Thunder,OT_ONE,-1.5,1.83,2026-12
 Point Spread - Including Overtime,Miami Heat,OT_TWO,1.5,1.98,2026-12-31T01:16:40.284107+00:00,2027-01-01T01:00Z,Oklahoma City Thunder,Miami Heat
 Moneyline - Including Overtime,Oklahoma City Thunder,OT_ONE,,1.73,2026-12-31T01:16:40.284107+00:00,2027-01-01T01:00Z,Oklahoma City Thunder,Miami Heat
 Moneyline - Including Overtime,Miami Heat,OT_TWO,,2.1,2026-12-31T01:16:40.284107+00:00,2027-01-01T01:00Z,Oklahoma City Thunder,Miami Heat
+Moneyline - Including Overtime,Sacramento Kings,OT_ONE,,2.45,2026-12-31T04:18:18.124480+00:00,2026-12-31T23:00Z,Sacramento Kings,Brooklyn Nets
+Moneyline - Including Overtime,Brooklyn Nets,OT_TWO,,1.55,2026-12-31T04:18:18.124480+00:00,2026-12-31T23:00Z,Sacramento Kings,Brooklyn Nets
+Point Spread - Including Overtime,Sacramento Kings,OT_ONE,4.5,1.87,2026-12-31T04:18:18.124480+00:00,2026-12-31T23:00Z,Sacramento Kings,Brooklyn Nets
+Point Spread - Including Overtime,Brooklyn Nets,OT_TWO,-4.5,1.94,2026-12-31T04:18:18.124480+00:00,2026-12-31T23:00Z,Sacramento Kings,Brooklyn Nets
