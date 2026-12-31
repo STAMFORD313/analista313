@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 31/12/2026 17:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Nebraska Cornhuskers vs Florida Gators — 31/12 · 18:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 47.5 puntos** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **51.7** puntos · línea 47.5  
-Más 49% · Menos 51%  
-🔎 **Claves**  
-• Forma: Nebraska Cornhuskers ✅✅❌❌❌ | Florida Gators ✅❌❌✅❌  
-• H2H: sin precedentes  
-• Bajas: Nebraska Cornhuskers: sin bajas; Florida Gators: 1 fuera, 0 duda (Kahleil Jackson)  
-
-## Nebraska Cornhuskers vs Florida Gators — 31/12 · 18:00
-
-👀 candidata · 🏈 NCAA Football · **Nebraska Cornhuskers +3** @ **1.85** (DraftKings) · prob 52% vs casas 52% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Nebraska Cornhuskers cubre +3 con prob. 52% (casas 52%)  
-🔎 **Claves**  
-• Forma: Nebraska Cornhuskers ✅✅❌❌❌ | Florida Gators ✅❌❌✅❌  
-• H2H: sin precedentes  
-• Bajas: Nebraska Cornhuskers: sin bajas; Florida Gators: 1 fuera, 0 duda (Kahleil Jackson)  
-
-## Nebraska Cornhuskers vs Florida Gators — 31/12 · 18:00
-
-👀 candidata · 🏈 NCAA Football · **Gana Nebraska Cornhuskers** @ **2.24** (DraftKings) · prob 43% vs casas 43% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana Nebraska Cornhuskers 54% · Gana Florida Gators 46%  
-Casas: Nebraska Cornhuskers 43% · Florida Gators 57%  
-Hándicap FLA -3 · Total puntos 47.5  
-🔎 **Claves**  
-• Forma: Nebraska Cornhuskers ✅✅❌❌❌ | Florida Gators ✅❌❌✅❌  
-• H2H: sin precedentes  
-• Bajas: Nebraska Cornhuskers: sin bajas; Florida Gators: 1 fuera, 0 duda (Kahleil Jackson)  
-• Favorito de las casas: Florida Gators @ 1.68  
+Actualizado 31/12/2026 18:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## UCLA Bruins vs SMU Mustangs — 31/12 · 20:00
 
