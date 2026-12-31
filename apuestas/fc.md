@@ -1,44 +1,44 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 31/12/2026 15:56 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 31/12/2026 16:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## steeffant vs Bosko — 31/12 · 16:00
+## chevare vs lzrn — 31/12 · 16:28
 
-👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Empate** @ **7.50** (Unibet) · prob 15% vs casas 12% · ventaja +15%
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana chevare** @ **2.17** (Unibet) · prob 51% vs casas 40% · ventaja +10%
 
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 123.819 partidos)  
-Goles esperados: steeffant 4.34 · Bosko 3.58  
-Ganador: steeffant 56% · empate 15% · Bosko 29%  
-Total: más de 7.5 goles 54% · menos 46%  
-Hándicap steeffant: −1.5 39% · −2.5 26%  
+📊 **Escenarios** (Poisson por jugador, 123.875 partidos)  
+Goles esperados: chevare 3.53 · lzrn 3.03  
+Ganador: chevare 51% · empate 17% · lzrn 32%  
+Total: más de 6.5 goles 48% · menos 52%  
+Hándicap chevare: −1.5 34% · −2.5 21%  
 🔎 **Claves**  
-• Forma: steeffant ✅✅✅❌❌ | Bosko ✅❌❌❌❌  
-• Partidos: steeffant 1487 | Bosko 1148  
-• Liga: International A 2x6  
-• Unibet: 1 1.43 · X 7.50 · 2 3.20 (sin margen 61%/12%/27%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.50 (+15%) · Paf España 7.50 (+15%)  
+• Forma: chevare ✅✅➖✅✅ | lzrn ➖❌❌✅❌  
+• Partidos: chevare 1295 | lzrn 1344  
+• Liga: Champions League B  
+• Unibet: 1 2.17 · X 4.00 · 2 2.28 (sin margen 40%/22%/38%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.17 (+10%) · Paf España 2.17 (+10%)  
 
-## CIDCUDI vs SDI — 31/12 · 16:16
+## Shinobu vs CIDCUDI — 31/12 · 16:28
 
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **7.50** (Unibet) · prob 15% vs casas 12% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana Shinobu** @ **1.91** (Unibet) · prob 57% vs casas 46% · ventaja +9%
 
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 123.847 partidos)  
-Goles esperados: CIDCUDI 3.04 · SDI 4.24  
-Ganador: CIDCUDI 22% · empate 15% · SDI 63%  
-Total: más de 7.5 goles 44% · menos 56%  
-Hándicap SDI: −1.5 45% · −2.5 31%  
+📊 **Escenarios** (Poisson por jugador, 123.875 partidos)  
+Goles esperados: Shinobu 3.37 · CIDCUDI 2.51  
+Ganador: Shinobu 57% · empate 18% · CIDCUDI 25%  
+Total: más de 5.5 goles 54% · menos 46%  
+Hándicap Shinobu: −1.5 39% · −2.5 24%  
 🔎 **Claves**  
-• Forma: CIDCUDI ❌✅➖➖❌ | SDI ➖❌➖➖❌  
-• Partidos: CIDCUDI 871 | SDI 1292  
+• Forma: Shinobu ❌❌➖✅❌ | CIDCUDI ✅➖➖❌❌  
+• Partidos: Shinobu 2653 | CIDCUDI 872  
 • Liga: Eredivisie  
-• Unibet: 1 3.85 · X 7.50 · 2 1.32 (sin margen 23%/12%/66%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.50 (+12%) · Paf España 7.50 (+12%)  
+• Unibet: 1 1.91 · X 6.00 · 2 2.23 (sin margen 46%/15%/39%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.91 (+9%) · Paf España 1.91 (+9%)  
 
 ## steeffant vs Lufy — 31/12 · 16:36
 
@@ -58,6 +58,25 @@ Hándicap steeffant: −1.5 37% · −2.5 26%
 • Liga: International A 2x6  
 • Unibet: 1 1.37 · X 5.80 · 2 3.95 (sin margen 63%/15%/22%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 3.95 (+29%) · Paf España 3.95 (+29%)  
+
+## Animal vs lzrn — 31/12 · 16:40
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Animal** @ **1.90** (Unibet) · prob 57% vs casas 46% · ventaja +9%
+
+- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 123.875 partidos)  
+Goles esperados: Animal 4.13 · lzrn 3.22  
+Ganador: Animal 57% · empate 16% · lzrn 27%  
+Total: más de 7.5 goles 45% · menos 55%  
+Hándicap Animal: −1.5 41% · −2.5 27%  
+🔎 **Claves**  
+• Forma: Animal ❌➖✅✅❌ | lzrn ➖❌❌✅❌  
+• Partidos: Animal 1391 | lzrn 1344  
+• Liga: Champions League B  
+• Unibet: 1 1.90 · X 4.20 · 2 2.60 (sin margen 46%/21%/33%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.90 (+9%) · Paf España 1.90 (+9%)  
 
 ## Piljar vs steeffant — 31/12 · 16:54
 
