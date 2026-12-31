@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 31/12/2026 07:21 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 31/12/2026 07:51 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## DaVa vs MeLToSik — 31/12 · 07:24
+## Bomb1to vs Uncle — 31/12 · 07:57
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana MeLToSik** @ **7.00** (Unibet) · prob 16% vs casas 12% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Uncle** @ **3.75** (Unibet) · prob 38% vs casas 23% · ventaja +41%
 
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +41% (mín. 19% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 123.382 partidos)  
-Goles esperados: DaVa 2.92 · MeLToSik 1.68  
-Ganador: DaVa 67% · empate 18% · MeLToSik 16%  
-Total: más de 4.5 goles 49% · menos 51%  
-Hándicap DaVa: −1.5 44% · −2.5 27%  
+📊 **Escenarios** (Poisson por jugador, 123.412 partidos)  
+Goles esperados: Bomb1to 3.07 · Uncle 2.98  
+Ganador: Bomb1to 44% · empate 19% · Uncle 38%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap Bomb1to: −1.5 28% · −2.5 16%  
 🔎 **Claves**  
-• Forma: DaVa ❌❌✅✅❌ | MeLToSik ✅✅➖❌✅  
-• Partidos: DaVa 2117 | MeLToSik 2054  
-• Liga: Europa League  
-• Unibet: 1 1.34 · X 3.75 · 2 7.00 (sin margen 65%/23%/12%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.00 (+10%) · Paf España 7.00 (+10%)  
+• Forma: Bomb1to ✅✅✅➖➖ | Uncle ✅✅❌➖❌  
+• Partidos: Bomb1to 2154 | Uncle 1285  
+• Liga: World Cup A  
+• Unibet: 1 2.30 · X 2.23 · 2 3.75 (sin margen 38%/39%/23%) · ventaja +41%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.75 (+41%) · Paf España 3.75 (+41%)  
 
-## Jokadinho vs malverz — 31/12 · 07:30
+## Wboy vs Uncle — 31/12 · 08:21
 
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana malverz** @ **2.55** (Unibet) · prob 45% vs casas 34% · ventaja +15%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Wboy** @ **3.25** (Unibet) · prob 35% vs casas 27% · ventaja +14%
 
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 123.382 partidos)  
-Goles esperados: Jokadinho 3.15 · malverz 3.42  
-Ganador: Jokadinho 37% · empate 18% · malverz 45%  
-Total: más de 6.5 goles 48% · menos 52%  
-Hándicap malverz: −1.5 31% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 123.412 partidos)  
+Goles esperados: Wboy 3.05 · Uncle 3.22  
+Ganador: Wboy 35% · empate 18% · Uncle 47%  
+Total: más de 6.5 goles 44% · menos 56%  
+Hándicap Uncle: −1.5 29% · −2.5 17%  
 🔎 **Claves**  
-• Forma: Jokadinho ✅➖❌✅✅ | malverz ✅❌➖✅✅  
-• Partidos: Jokadinho 1707 | malverz 634  
-• Liga: Bundesliga  
-• Unibet: 1 1.79 · X 5.25 · 2 2.55 (sin margen 49%/17%/34%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+15%) · Paf España 2.55 (+15%)  
+• Forma: Wboy ✅❌✅✅❌ | Uncle ✅✅❌➖❌  
+• Partidos: Wboy 1835 | Uncle 1285  
+• Liga: World Cup A  
+• Unibet: 1 3.25 · X 4.00 · 2 1.70 (sin margen 27%/22%/51%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.25 (+14%) · Paf España 3.25 (+14%)  
 
-## believer vs why — 31/12 · 07:48
+## MeLToSik vs DaVa — 31/12 · 08:24
 
-👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana why** @ **1.74** (Unibet) · prob 71% vs casas 50% · ventaja +23%
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana DaVa** @ **1.60** (Unibet) · prob 67% vs casas 55% · ventaja +7%
 
-- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 123.382 partidos)  
-Goles esperados: believer 3.89 · why 5.46  
-Ganador: believer 17% · empate 12% · why 71%  
-Total: más de 9.5 goles 46% · menos 54%  
-Hándicap why: −1.5 50% · −2.5 37%  
+📊 **Escenarios** (Poisson por jugador, 123.412 partidos)  
+Goles esperados: MeLToSik 1.66 · DaVa 2.92  
+Ganador: MeLToSik 15% · empate 17% · DaVa 67%  
+Total: más de 4.5 goles 48% · menos 52%  
+Hándicap DaVa: −1.5 44% · −2.5 27%  
 🔎 **Claves**  
-• Forma: believer ❌❌❌➖❌ | why ❌➖➖✅✅  
-• Partidos: believer 1734 | why 1155  
-• Liga: Premier League 2x6  
-• Unibet: 1 2.70 · X 5.10 · 2 1.74 (sin margen 32%/17%/50%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.74 (+23%) · Paf España 1.74 (+23%)  
+• Forma: MeLToSik ➖❌✅❌✅ | DaVa ✅✅❌✅✅  
+• Partidos: MeLToSik 2056 | DaVa 2119  
+• Liga: Europa League  
+• Unibet: 1 4.70 · X 3.35 · 2 1.60 (sin margen 19%/26%/55%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.60 (+7%) · Paf España 1.60 (+7%)  
 
