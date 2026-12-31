@@ -1,99 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 31/12/2026 16:26 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 31/12/2026 16:55 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## chevare vs lzrn — 31/12 · 16:28
+## Gaga vs Noltzer — 31/12 · 16:58
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana chevare** @ **2.17** (Unibet) · prob 51% vs casas 40% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Noltzer** @ **3.05** (Unibet) · prob 42% vs casas 29% · ventaja +28%
 
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +28% (mín. 15% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 123.875 partidos)  
-Goles esperados: chevare 3.53 · lzrn 3.03  
-Ganador: chevare 51% · empate 17% · lzrn 32%  
-Total: más de 6.5 goles 48% · menos 52%  
-Hándicap chevare: −1.5 34% · −2.5 21%  
+📊 **Escenarios** (Poisson por jugador, 123.905 partidos)  
+Goles esperados: Gaga 2.31 · Noltzer 2.62  
+Ganador: Gaga 37% · empate 21% · Noltzer 42%  
+Total: más de 4.5 goles 55% · menos 45%  
+Hándicap Noltzer: −1.5 29% · −2.5 16%  
 🔎 **Claves**  
-• Forma: chevare ✅✅➖✅✅ | lzrn ➖❌❌✅❌  
-• Partidos: chevare 1295 | lzrn 1344  
-• Liga: Champions League B  
-• Unibet: 1 2.17 · X 4.00 · 2 2.28 (sin margen 40%/22%/38%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.17 (+10%) · Paf España 2.17 (+10%)  
+• Forma: Gaga ➖✅➖❌➖ | Noltzer ❌✅❌➖❌  
+• Partidos: Gaga 1762 | Noltzer 616  
+• Liga: Serie A  
+• Unibet: 1 1.67 · X 4.70 · 2 3.05 (sin margen 53%/19%/29%) · ventaja +28%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.05 (+28%) · Paf España 3.05 (+28%)  
 
-## Shinobu vs CIDCUDI — 31/12 · 16:28
+## DEKSON vs Lukapaja — 31/12 · 17:13
 
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana Shinobu** @ **1.91** (Unibet) · prob 57% vs casas 46% · ventaja +9%
+👀 candidata · 🎮⚽ FC 27 · Europa League · **Empate** @ **6.00** (Unibet) · prob 20% vs casas 15% · ventaja +19%
 
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 123.875 partidos)  
-Goles esperados: Shinobu 3.37 · CIDCUDI 2.51  
-Ganador: Shinobu 57% · empate 18% · CIDCUDI 25%  
-Total: más de 5.5 goles 54% · menos 46%  
-Hándicap Shinobu: −1.5 39% · −2.5 24%  
-🔎 **Claves**  
-• Forma: Shinobu ❌❌➖✅❌ | CIDCUDI ✅➖➖❌❌  
-• Partidos: Shinobu 2653 | CIDCUDI 872  
-• Liga: Eredivisie  
-• Unibet: 1 1.91 · X 6.00 · 2 2.23 (sin margen 46%/15%/39%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.91 (+9%) · Paf España 1.91 (+9%)  
-
-## steeffant vs Lufy — 31/12 · 16:36
-
-👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Lufy** @ **3.95** (Unibet) · prob 33% vs casas 22% · ventaja +29%
-
-- ✅ Valor: ventaja +29% (mín. 16% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 123.847 partidos)  
-Goles esperados: steeffant 5.07 · Lufy 4.55  
-Ganador: steeffant 53% · empate 14% · Lufy 33%  
-Total: más de 9.5 goles 49% · menos 51%  
-Hándicap steeffant: −1.5 37% · −2.5 26%  
-🔎 **Claves**  
-• Forma: steeffant ✅✅❌❌❌ | Lufy ❌✅❌✅✅  
-• Partidos: steeffant 1488 | Lufy 1480  
-• Liga: International A 2x6  
-• Unibet: 1 1.37 · X 5.80 · 2 3.95 (sin margen 63%/15%/22%) · ventaja +29%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.95 (+29%) · Paf España 3.95 (+29%)  
-
-## Animal vs lzrn — 31/12 · 16:40
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Animal** @ **1.90** (Unibet) · prob 57% vs casas 46% · ventaja +9%
-
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 123.875 partidos)  
-Goles esperados: Animal 4.13 · lzrn 3.22  
-Ganador: Animal 57% · empate 16% · lzrn 27%  
-Total: más de 7.5 goles 45% · menos 55%  
-Hándicap Animal: −1.5 41% · −2.5 27%  
-🔎 **Claves**  
-• Forma: Animal ❌➖✅✅❌ | lzrn ➖❌❌✅❌  
-• Partidos: Animal 1391 | lzrn 1344  
-• Liga: Champions League B  
-• Unibet: 1 1.90 · X 4.20 · 2 2.60 (sin margen 46%/21%/33%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.90 (+9%) · Paf España 1.90 (+9%)  
-
-## Piljar vs steeffant — 31/12 · 16:54
-
-👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Empate** @ **8.50** (Unibet) · prob 15% vs casas 10% · ventaja +27%
-
-- ✅ Valor: ventaja +27% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 123.847 partidos)  
-Goles esperados: Piljar 4.73 · steeffant 4.31  
-Ganador: Piljar 48% · empate 15% · steeffant 37%  
-Total: más de 9.5 goles 42% · menos 58%  
-Hándicap Piljar: −1.5 36% · −2.5 24%  
+📊 **Escenarios** (Poisson por jugador, 123.905 partidos)  
+Goles esperados: DEKSON 2.75 · Lukapaja 2.68  
+Ganador: DEKSON 41% · empate 20% · Lukapaja 39%  
+Total: más de 5.5 goles 46% · menos 54%  
+Hándicap DEKSON: −1.5 26% · −2.5 14%  
 🔎 **Claves**  
-• Forma: Piljar ✅✅✅✅✅ | steeffant ✅✅❌❌❌  
-• Partidos: Piljar 1099 | steeffant 1488  
-• Liga: International A 2x6  
-• Unibet: 1 1.73 · X 8.50 · 2 2.28 (sin margen 51%/10%/39%) · ventaja +27%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 8.50 (+27%) · Paf España 8.50 (+27%)  
+• Forma: DEKSON ✅❌✅✅✅ | Lukapaja ❌✅❌➖❌  
+• Partidos: DEKSON 1110 | Lukapaja 652  
+• Liga: Europa League  
+• Unibet: 1 2.40 · X 6.00 · 2 1.80 (sin margen 37%/15%/49%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.00 (+19%) · Paf España 6.00 (+19%)  
+
+## CIDCUDI vs Shinobu — 31/12 · 17:38
+
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **6.75** (Unibet) · prob 17% vs casas 13% · ventaja +15%
+
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 123.905 partidos)  
+Goles esperados: CIDCUDI 2.58 · Shinobu 3.48  
+Ganador: CIDCUDI 24% · empate 17% · Shinobu 59%  
+Total: más de 6.5 goles 40% · menos 60%  
+Hándicap Shinobu: −1.5 40% · −2.5 25%  
+🔎 **Claves**  
+• Forma: CIDCUDI ➖❌❌➖❌ | Shinobu ➖✅❌❌✅  
+• Partidos: CIDCUDI 874 | Shinobu 2655  
+• Liga: Eredivisie  
+• Unibet: 1 2.70 · X 6.75 · 2 1.60 (sin margen 32%/13%/55%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.75 (+15%) · Paf España 6.75 (+15%)  
 
