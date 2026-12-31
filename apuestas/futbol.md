@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 31/12/2026 21:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 31/12/2026 22:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Millwall vs Wolves — 01/01 · 13:30
 
