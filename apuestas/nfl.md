@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 31/12/2026 03:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 31/12/2026 04:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Nebraska Cornhuskers vs Florida Gators — 31/12 · 18:00
 
