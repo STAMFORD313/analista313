@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 31/12/2026 22:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Inquisitor vs RossFCDK — 31/12 · 22:46
-
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana RossFCDK** @ **3.70** (Unibet) · prob 29% vs casas 24% · ventaja +9%
-
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 124.201 partidos)  
-Goles esperados: Inquisitor 2.48 · RossFCDK 2.13  
-Ganador: Inquisitor 49% · empate 21% · RossFCDK 29%  
-Total: más de 4.5 goles 49% · menos 51%  
-Hándicap Inquisitor: −1.5 29% · −2.5 15%  
-🔎 **Claves**  
-• Forma: Inquisitor ❌✅➖✅➖ | RossFCDK ✅❌❌❌✅  
-• Partidos: Inquisitor 1223 | RossFCDK 1061  
-• Liga: Portugal Primera  
-• Unibet: 1 1.58 · X 4.25 · 2 3.70 (sin margen 56%/21%/24%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.70 (+9%) · Paf España 3.70 (+9%)  
+Actualizado 31/12/2026 22:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## rostyk vs nicky — 31/12 · 23:00
 
@@ -39,4 +20,42 @@ Hándicap rostyk: −1.5 44% · −2.5 31%
 • Liga: Argentina Super League 2x6  
 • Unibet: 1 1.34 · X 9.00 · 2 3.45 (sin margen 65%/10%/25%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 9.00 (+20%) · Paf España 9.00 (+20%)  
+
+## rostyk vs k0mych — 31/12 · 23:18
+
+👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Gana rostyk** @ **1.54** (Unibet) · prob 72% vs casas 57% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 124.227 partidos)  
+Goles esperados: rostyk 5.63 · k0mych 3.78  
+Ganador: rostyk 72% · empate 11% · k0mych 17%  
+Total: más de 9.5 goles 47% · menos 53%  
+Hándicap rostyk: −1.5 54% · −2.5 41%  
+🔎 **Claves**  
+• Forma: rostyk ✅✅❌❌✅ | k0mych ❌✅❌❌❌  
+• Partidos: rostyk 610 | k0mych 651  
+• Liga: Argentina Super League 2x6  
+• Unibet: 1 1.54 · X 7.50 · 2 2.75 (sin margen 57%/12%/32%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.54 (+10%) · Paf España 1.54 (+10%)  
+
+## Hyper vs Tesla — 31/12 · 23:28
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana Hyper** @ **3.35** (Unibet) · prob 34% vs casas 26% · ventaja +13%
+
+- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 124.227 partidos)  
+Goles esperados: Hyper 3.62 · Tesla 3.94  
+Ganador: Hyper 34% · empate 16% · Tesla 50%  
+Total: más de 7.5 goles 48% · menos 52%  
+Hándicap Tesla: −1.5 33% · −2.5 21%  
+🔎 **Claves**  
+• Forma: Hyper ✅✅❌➖➖ | Tesla ❌❌✅➖✅  
+• Partidos: Hyper 1260 | Tesla 1902  
+• Liga: LaLiga  
+• Unibet: 1 3.35 · X 4.70 · 2 1.60 (sin margen 26%/19%/55%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.35 (+13%) · Paf España 3.35 (+13%)  
 

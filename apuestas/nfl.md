@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 31/12/2026 22:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 31/12/2026 22:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Missouri Tigers vs Baylor Bears — 01/01 · 01:30
 
