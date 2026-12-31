@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 31/12/2026 20:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 31/12/2026 21:03 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Ole Miss Rebels vs USC Trojans — 31/12 · 21:45
 
