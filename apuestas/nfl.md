@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 31/12/2026 19:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## UCLA Bruins vs SMU Mustangs — 31/12 · 20:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 48.5 puntos** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **51.1** puntos · línea 48.5  
-Más 51% · Menos 49%  
-🔎 **Claves**  
-• Forma: UCLA Bruins ✅✅✅✅✅ | SMU Mustangs ✅✅✅✅❌  
-• H2H: sin precedentes  
-• Bajas: UCLA Bruins: sin bajas; SMU Mustangs: sin bajas  
-
-## UCLA Bruins vs SMU Mustangs — 31/12 · 20:00
-
-👀 candidata · 🏈 NCAA Football · **UCLA Bruins -4.5** @ **1.91** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: UCLA Bruins cubre -4.5 con prob. 50% (casas 50%)  
-🔎 **Claves**  
-• Forma: UCLA Bruins ✅✅✅✅✅ | SMU Mustangs ✅✅✅✅❌  
-• H2H: sin precedentes  
-• Bajas: UCLA Bruins: sin bajas; SMU Mustangs: sin bajas  
-
-## UCLA Bruins vs SMU Mustangs — 31/12 · 20:00
-
-👀 candidata · 🏈 NCAA Football · **Gana UCLA Bruins** @ **1.49** (DraftKings) · prob 64% vs casas 64% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.455 partidos y bajas)  
-Gana UCLA Bruins 48% · Gana SMU Mustangs 52%  
-Casas: UCLA Bruins 64% · SMU Mustangs 36%  
-Hándicap UCLA -4.5 · Total puntos 48.5  
-🔎 **Claves**  
-• Forma: UCLA Bruins ✅✅✅✅✅ | SMU Mustangs ✅✅✅✅❌  
-• H2H: sin precedentes  
-• Bajas: UCLA Bruins: sin bajas; SMU Mustangs: sin bajas  
-• Favorito de las casas: UCLA Bruins @ 1.49  
+Actualizado 31/12/2026 20:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Ole Miss Rebels vs USC Trojans — 31/12 · 21:45
 
