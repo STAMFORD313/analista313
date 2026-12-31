@@ -1,61 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 31/12/2026 20:27 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 31/12/2026 20:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Noltzer vs Gaga — 31/12 · 20:28
+## Animal vs lzrn — 31/12 · 21:10
 
-👀 candidata · 🎮⚽ FC 27 · Europa League · **Gana Noltzer** @ **2.55** (Unibet) · prob 44% vs casas 34% · ventaja +12%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Animal** @ **2.00** (Unibet) · prob 60% vs casas 44% · ventaja +21%
 
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +21% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 124.087 partidos)  
-Goles esperados: Noltzer 2.72 · Gaga 2.37  
-Ganador: Noltzer 44% · empate 20% · Gaga 36%  
-Total: más de 5.5 goles 40% · menos 60%  
-Hándicap Noltzer: −1.5 30% · −2.5 16%  
+📊 **Escenarios** (Poisson por jugador, 124.117 partidos)  
+Goles esperados: Animal 4.56 · lzrn 3.42  
+Ganador: Animal 60% · empate 15% · lzrn 25%  
+Total: más de 7.5 goles 54% · menos 46%  
+Hándicap Animal: −1.5 44% · −2.5 31%  
 🔎 **Claves**  
-• Forma: Noltzer ✅✅✅✅❌ | Gaga ✅❌✅❌➖  
-• Partidos: Noltzer 629 | Gaga 1774  
-• Liga: Europa League  
-• Unibet: 1 2.55 · X 4.70 · 2 1.86 (sin margen 34%/19%/47%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+12%) · Paf España 2.55 (+12%)  
+• Forma: Animal ➖❌✅✅❌ | lzrn ❌❌❌❌❌  
+• Partidos: Animal 1408 | lzrn 1360  
+• Liga: Premier League  
+• Unibet: 1 2.00 · X 4.10 · 2 2.48 (sin margen 44%/21%/35%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.00 (+21%) · Paf España 2.00 (+21%)  
 
-## CIDCUDI vs Passion — 31/12 · 20:32
+## Maki vs Krkula — 31/12 · 21:10
 
-👀 candidata · 🎮⚽ FC 27 · Copa America · **Gana Passion** @ **1.44** (Unibet) · prob 73% vs casas 60% · ventaja +5%
+👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Krkula** @ **2.45** (Unibet) · prob 47% vs casas 36% · ventaja +16%
 
-- ❌ Valor: ventaja +5% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 124.087 partidos)  
-Goles esperados: CIDCUDI 2.85 · Passion 4.82  
-Ganador: CIDCUDI 15% · empate 12% · Passion 73%  
-Total: más de 7.5 goles 50% · menos 50%  
-Hándicap Passion: −1.5 56% · −2.5 42%  
+📊 **Escenarios** (Poisson por jugador, 124.117 partidos)  
+Goles esperados: Maki 4.31 · Krkula 4.65  
+Ganador: Maki 38% · empate 15% · Krkula 47%  
+Total: más de 8.5 goles 54% · menos 46%  
+Hándicap Krkula: −1.5 35% · −2.5 23%  
 🔎 **Claves**  
-• Forma: CIDCUDI ✅❌❌✅✅ | Passion ❌✅✅✅➖  
-• Partidos: CIDCUDI 886 | Passion 407  
-• Liga: Copa America  
-• Unibet: 1 3.30 · X 6.50 · 2 1.44 (sin margen 26%/13%/60%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.44 (+5%) · Paf España 1.44 (+5%)  
-
-## Lukapaja vs DEKSON — 31/12 · 20:43
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Empate** @ **5.30** (Unibet) · prob 20% vs casas 16% · ventaja +8%
-
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 124.087 partidos)  
-Goles esperados: Lukapaja 2.60 · DEKSON 2.65  
-Ganador: Lukapaja 39% · empate 20% · DEKSON 41%  
-Total: más de 5.5 goles 43% · menos 57%  
-Hándicap DEKSON: −1.5 26% · −2.5 14%  
-🔎 **Claves**  
-• Forma: Lukapaja ✅❌❌➖❌ | DEKSON ✅❌❌✅❌  
-• Partidos: Lukapaja 664 | DEKSON 1122  
-• Liga: Serie A  
-• Unibet: 1 1.96 · X 5.30 · 2 2.25 (sin margen 45%/17%/39%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 5.30 (+7%) · Paf España 5.30 (+7%)  
+• Forma: Maki ➖❌✅✅✅ | Krkula ✅✅✅✅❌  
+• Partidos: Maki 1457 | Krkula 1358  
+• Liga: Premier League  
+• Unibet: 1 1.81 · X 5.60 · 2 2.45 (sin margen 48%/16%/36%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.45 (+16%) · Paf España 2.45 (+16%)  
 
