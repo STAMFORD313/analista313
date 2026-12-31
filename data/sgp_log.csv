@@ -2820,13 +2820,13 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-30,Coventry vs Brentford,valor,2,0.4602,1,2,0.681,2.17,-0.003,0,,Menos de 2.5 tarjetas de Coventry + Más de 2.5 goles,11
 2026-12-30,Crystal Palace vs Bournemouth,corta,3,0.3771,0,2,0.7131,2.09,-0.212,0,,Menos de 5.5 tiros a puerta de Crystal Palace + Menos de 2.5 tarjetas de Crystal Palace + Menos de 5.5 córners de Crystal Palace,101
 2026-12-30,Crystal Palace vs Bournemouth,larga,5,0.1307,0,2,0.669,,,0,,Menos de 5.5 tiros a puerta de Crystal Palace + Menos de 2.5 tarjetas de Crystal Palace + Menos de 5.5 córners de Crystal Palace + Más de 2.5 goles + Menos de 11.5 faltas de Crystal Palace,10100
-2026-12-30,Crystal Palace vs Bournemouth,valor,2,0.4324,0,0,0.6609,2.3,-0.006,0,,Menos de 2.5 tarjetas de Crystal Palace + Más de 2.5 goles,00
+2026-12-30,Crystal Palace vs Bournemouth,valor,2,0.4324,0,0,0.6609,2.3,-0.006,0,,Menos de 2.5 tarjetas de Crystal Palace + Más de 2.5 goles,0
 2026-12-30,Fulham vs Arsenal,corta,3,0.5404,1,3,0.8117,,,0,,Menos de 5.5 tiros a puerta de Fulham + Menos de 12.5 faltas de Arsenal + Menos de 5.5 córners de Fulham,111
 2026-12-30,Fulham vs Arsenal,larga,4,0.3948,1,4,0.7761,,,0,,Menos de 5.5 tiros a puerta de Fulham + Menos de 12.5 faltas de Arsenal + Menos de 5.5 córners de Fulham + Menos de 2.5 tarjetas de Arsenal,1111
 2026-12-30,Fulham vs Arsenal,valor,2,0.5183,1,2,0.7163,1.48,-0.235,0,,Menos de 5.5 córners de Fulham + Menos de 2.5 tarjetas de Arsenal,11
-2026-12-30,Newcastle vs Nott'm Forest,corta,3,0.2561,0,0,0.6478,,,0,,Más de 23.5 faltas + Menos de 4.5 córners de Nott'm Forest + Menos de 2.5 tarjetas de Newcastle,000
-2026-12-30,Newcastle vs Nott'm Forest,larga,5,0.096,0,1,0.635,,,0,,Más de 23.5 faltas + Menos de 4.5 córners de Nott'm Forest + Menos de 2.5 tarjetas de Newcastle + Menos de 4.5 tiros a puerta de Nott'm Forest + Más de 2.5 goles,00001
-2026-12-30,Newcastle vs Nott'm Forest,valor,3,0.2573,0,1,0.6337,4.36,0.121,1,-1.0,Menos de 4.5 córners de Nott'm Forest + Menos de 2.5 tarjetas de Newcastle + Más de 2.5 goles,001
+2026-12-30,Newcastle vs Nott'm Forest,corta,3,0.2561,0,0,0.6478,,,0,,Más de 23.5 faltas + Menos de 4.5 córners de Nott'm Forest + Menos de 2.5 tarjetas de Newcastle,0
+2026-12-30,Newcastle vs Nott'm Forest,larga,5,0.096,0,1,0.635,,,0,,Más de 23.5 faltas + Menos de 4.5 córners de Nott'm Forest + Menos de 2.5 tarjetas de Newcastle + Menos de 4.5 tiros a puerta de Nott'm Forest + Más de 2.5 goles,1
+2026-12-30,Newcastle vs Nott'm Forest,valor,3,0.2573,0,1,0.6337,4.36,0.121,1,-1.0,Menos de 4.5 córners de Nott'm Forest + Menos de 2.5 tarjetas de Newcastle + Más de 2.5 goles,1
 2026-12-30,Aberdeen vs Motherwell,corta,3,0.3079,1,3,0.6542,4.03,0.241,1,3.0300000000000002,Menos de 2.5 tarjetas de Aberdeen + Menos de 4.5 tiros a puerta de Motherwell + Menos de 5.5 córners de Motherwell,111
 2026-12-30,Aberdeen vs Motherwell,larga,5,0.111,0,4,0.6196,,,0,,Menos de 2.5 tarjetas de Aberdeen + Menos de 4.5 tiros a puerta de Motherwell + Menos de 5.5 córners de Motherwell + Más de 23.5 faltas + Menos de 2.5 goles,11101
 2026-12-30,Aberdeen vs Motherwell,valor,3,0.2588,1,3,0.5947,5.78,0.496,1,4.78,Menos de 4.5 tiros a puerta de Motherwell + Menos de 5.5 córners de Motherwell + Menos de 2.5 goles,111
@@ -2834,16 +2834,29 @@ fecha,partido,tipo,piernas,p,acierto,piernas_acertadas,p_piernas,cuota,ventaja,s
 2026-12-30,Dundee United vs Celtic,larga,5,0.2491,1,5,0.7439,,,0,,Menos de 12.5 faltas de Dundee United + Menos de 6.5 córners de Dundee United + Más de 4.5 tiros a puerta de Celtic + Menos de 2.5 tarjetas de Celtic + Más de 2.5 goles,11111
 2026-12-30,Hibernian vs St Mirren,corta,3,0.4284,0,1,0.7386,,,0,,Menos de 2.5 tarjetas de Hibernian + Menos de 4.5 tiros a puerta de St Mirren + Menos de 5.5 córners de St Mirren,100
 2026-12-30,Hibernian vs St Mirren,larga,4,0.2788,0,2,0.7149,,,0,,Menos de 2.5 tarjetas de Hibernian + Menos de 4.5 tiros a puerta de St Mirren + Menos de 5.5 córners de St Mirren + Más de 12.5 faltas de St Mirren,1001
-2026-12-30,Hibernian vs St Mirren,valor,2,0.5349,0,0,0.7112,1.72,-0.082,0,,Menos de 4.5 tiros a puerta de St Mirren + Menos de 5.5 córners de St Mirren,00
-2026-12-30,Kilmarnock vs Falkirk,corta,3,0.3589,0,2,0.6943,,,0,,Menos de 2.5 tarjetas de Kilmarnock + Menos de 5.5 córners de Falkirk + Menos de 4.5 tiros a puerta de Falkirk,011
-2026-12-30,Kilmarnock vs Falkirk,larga,4,0.2094,0,2,0.6697,,,0,,Menos de 2.5 tarjetas de Kilmarnock + Menos de 5.5 córners de Falkirk + Menos de 4.5 tiros a puerta de Falkirk + Más de 23.5 faltas,0110
+2026-12-30,Hibernian vs St Mirren,valor,2,0.5349,0,0,0.7112,1.72,-0.082,0,,Menos de 4.5 tiros a puerta de St Mirren + Menos de 5.5 córners de St Mirren,0
+2026-12-30,Kilmarnock vs Falkirk,corta,3,0.3589,0,2,0.6943,,,0,,Menos de 2.5 tarjetas de Kilmarnock + Menos de 5.5 córners de Falkirk + Menos de 4.5 tiros a puerta de Falkirk,11
+2026-12-30,Kilmarnock vs Falkirk,larga,4,0.2094,0,2,0.6697,,,0,,Menos de 2.5 tarjetas de Kilmarnock + Menos de 5.5 córners de Falkirk + Menos de 4.5 tiros a puerta de Falkirk + Más de 23.5 faltas,110
 2026-12-30,Kilmarnock vs Falkirk,valor,2,0.4722,1,2,0.6663,2.15,0.013,0,,Menos de 5.5 córners de Falkirk + Menos de 4.5 tiros a puerta de Falkirk,11
 2026-12-30,Rangers vs Dundee,corta,3,0.6678,1,3,0.8706,,,0,,Menos de 4.5 tiros a puerta de Dundee + Menos de 5.5 córners de Dundee + Menos de 2.5 tarjetas de Rangers,111
 2026-12-30,Rangers vs Dundee,larga,5,0.2938,1,5,0.7896,,,0,,Menos de 4.5 tiros a puerta de Dundee + Menos de 5.5 córners de Dundee + Menos de 2.5 tarjetas de Rangers + Menos de 12.5 faltas de Dundee + Más de 2.5 goles,11111
 2026-12-30,Aston Villa vs Liverpool,corta,3,0.2747,0,1,0.6437,,,0,,Menos de 11.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Aston Villa + Menos de 5.5 tiros a puerta de Aston Villa,100
 2026-12-30,Aston Villa vs Liverpool,larga,5,0.0948,0,2,0.6272,,,0,,Menos de 11.5 faltas de Aston Villa + Menos de 2.5 tarjetas de Aston Villa + Menos de 5.5 tiros a puerta de Aston Villa + Más de 2.5 goles + Menos de 5.5 córners de Aston Villa,10010
-2026-12-30,Aston Villa vs Liverpool,valor,2,0.4064,0,0,0.6051,2.5,0.014,0,,Menos de 5.5 tiros a puerta de Aston Villa + Menos de 5.5 córners de Aston Villa,00
+2026-12-30,Aston Villa vs Liverpool,valor,2,0.4064,0,0,0.6051,2.5,0.014,0,,Menos de 5.5 tiros a puerta de Aston Villa + Menos de 5.5 córners de Aston Villa,0
 2026-12-30,Ipswich vs Chelsea,corta,3,0.443,1,3,0.7629,2.5,0.107,1,1.5,Menos de 5.5 tiros a puerta de Ipswich + Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich,111
 2026-12-30,Ipswich vs Chelsea,larga,5,0.1611,1,5,0.7018,,,0,,Menos de 5.5 tiros a puerta de Ipswich + Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich + Menos de 12.5 faltas de Chelsea + Más de 2.5 goles,11111
 2026-12-30,Ipswich vs Chelsea,valor,2,0.5143,1,2,0.7213,2.19,0.126,1,1.19,Menos de 5.5 córners de Ipswich + Menos de 2.5 tarjetas de Ipswich,11
 2026-12-30,Estoril vs Alverca,corta,3,0.2871,1,3,0.6522,,,0,,Menos de 5.5 tarjetas + Menos de 13.5 faltas de Estoril + Menos de 4.5 tiros a puerta de Alverca,111
+2026-12-29,Swansea vs QPR,corta,3,0.3548,0,1,0.706,,,0,,Menos de 2.5 tarjetas de Swansea + Menos de 11.5 faltas de Swansea + Menos de 8.5 tiros a puerta,100
+2026-12-29,Swansea vs QPR,larga,5,0.1481,0,1,0.6605,,,0,,Menos de 2.5 tarjetas de Swansea + Menos de 11.5 faltas de Swansea + Menos de 8.5 tiros a puerta + Menos de 2.5 goles + Menos de 6.5 córners de Swansea,10000
+2026-12-29,Watford vs Wolves,corta,3,0.4063,0,1,0.7325,,,0,,Menos de 6.5 córners de Watford + Más de 3.5 tiros a puerta de Wolves + Menos de 2.5 tarjetas de Wolves,100
+2026-12-29,Watford vs Wolves,larga,5,0.1433,0,3,0.6812,,,0,,Menos de 6.5 córners de Watford + Más de 3.5 tiros a puerta de Wolves + Menos de 2.5 tarjetas de Wolves + Menos de 11.5 faltas de Wolves + Menos de 2.5 goles,10011
+2026-12-29,Everton vs Man City,corta,3,0.4712,1,3,0.7616,,,0,,Menos de 5.5 tiros a puerta de Everton + Menos de 12.5 faltas de Man City + Menos de 2.5 tarjetas de Man City,111
+2026-12-29,Everton vs Man City,larga,4,0.3511,1,4,0.7489,,,0,,Menos de 5.5 tiros a puerta de Everton + Menos de 12.5 faltas de Man City + Menos de 2.5 tarjetas de Man City + Menos de 5.5 córners de Everton,1111
+2026-12-29,Benfica vs Sp Lisbon,corta,3,0.3526,0,1,0.6916,,,0,,Menos de 13.5 faltas de Benfica + Menos de 4.5 córners de Sp Lisbon + Menos de 2.5 tarjetas de Benfica,010
+2026-12-29,Benfica vs Sp Lisbon,larga,5,0.1239,0,3,0.6579,,,0,,Menos de 13.5 faltas de Benfica + Menos de 4.5 córners de Sp Lisbon + Menos de 2.5 tarjetas de Benfica + Menos de 4.5 tiros a puerta de Sp Lisbon + Más de 2.5 goles,01011
+2026-12-29,Benfica vs Sp Lisbon,valor,2,0.4616,0,1,0.6769,3.36,0.55,1,-1.0,Menos de 4.5 córners de Sp Lisbon + Menos de 2.5 tarjetas de Benfica,10
+2026-12-30,Man United vs Sunderland,corta,3,0.4431,0,1,0.7497,,,0,,Menos de 4.5 tiros a puerta de Sunderland + Menos de 4.5 córners de Sunderland + Menos de 2.5 tarjetas de Man United,100
+2026-12-30,Man United vs Sunderland,larga,4,0.2638,0,1,0.7112,,,0,,Menos de 4.5 tiros a puerta de Sunderland + Menos de 4.5 córners de Sunderland + Menos de 2.5 tarjetas de Man United + Menos de 12.5 faltas de Sunderland,1000
+2026-12-30,St Johnstone vs Hearts,corta,3,0.5216,1,3,0.7969,,,0,,Menos de 5.5 tiros a puerta de St Johnstone + Menos de 6.5 córners de St Johnstone + Menos de 2.5 tarjetas de Hearts,111
+2026-12-30,St Johnstone vs Hearts,larga,4,0.3015,1,4,0.7422,,,0,,Menos de 5.5 tiros a puerta de St Johnstone + Menos de 6.5 córners de St Johnstone + Menos de 2.5 tarjetas de Hearts + Menos de 12.5 faltas de St Johnstone,1111
