@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 31/12/2026 02:19 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Ganger_29 vs Taz — 31/12 · 02:24
-
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Taz** @ **2.17** (Unibet) · prob 49% vs casas 40% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 123.149 partidos)  
-Goles esperados: Ganger_29 3.07 · Taz 3.63  
-Ganador: Ganger_29 34% · empate 17% · Taz 49%  
-Total: más de 6.5 goles 51% · menos 49%  
-Hándicap Taz: −1.5 35% · −2.5 22%  
-🔎 **Claves**  
-• Forma: Ganger_29 ✅✅❌✅➖ | Taz ❌❌➖❌➖  
-• Partidos: Ganger_29 1763 | Taz 1826  
-• Liga: World Cup B  
-• Unibet: 1 2.12 · X 4.70 · 2 2.17 (sin margen 41%/19%/40%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.17 (+6%) · Paf España 2.17 (+6%)  
+Actualizado 31/12/2026 02:49 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## RossFCDK vs Kray — 31/12 · 02:52
 
@@ -95,4 +76,42 @@ Hándicap zaha: −1.5 80% · −2.5 71%
 • Partidos: Kosta 592 | zaha 710  
 • Liga: LaLiga 2x6  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Ganger_29 vs Hyper — 31/12 · 03:12
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Hyper** @ **2.20** (Unibet) · prob 51% vs casas 40% · ventaja +13%
+
+- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 123.184 partidos)  
+Goles esperados: Ganger_29 3.00 · Hyper 3.76  
+Ganador: Ganger_29 32% · empate 17% · Hyper 51%  
+Total: más de 6.5 goles 52% · menos 48%  
+Hándicap Hyper: −1.5 38% · −2.5 25%  
+🔎 **Claves**  
+• Forma: Ganger_29 ➖➖❌✅❌ | Hyper ➖❌✅✅❌  
+• Partidos: Ganger_29 1767 | Hyper 1242  
+• Liga: World Cup B  
+• Unibet: 1 2.02 · X 5.00 · 2 2.20 (sin margen 43%/17%/40%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.20 (+13%) · Paf España 2.20 (+13%)  
+
+## Solya vs zaha — 31/12 · 03:26
+
+👀 candidata · 🎮⚽ FC 27 · LaLiga 2x6 · **Gana zaha** @ **1.92** (Unibet) · prob 55% vs casas 46% · ventaja +5%
+
+- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 123.184 partidos)  
+Goles esperados: Solya 4.49 · zaha 5.30  
+Ganador: Solya 31% · empate 14% · zaha 55%  
+Total: más de 9.5 goles 52% · menos 48%  
+Hándicap zaha: −1.5 41% · −2.5 29%  
+🔎 **Claves**  
+• Forma: Solya ✅✅✅✅✅ | zaha ❌✅❌✅❌  
+• Partidos: Solya 669 | zaha 714  
+• Liga: LaLiga 2x6  
+• Unibet: 1 2.15 · X 6.75 · 2 1.92 (sin margen 41%/13%/46%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.92 (+5%) · Paf España 1.92 (+5%)  
 
