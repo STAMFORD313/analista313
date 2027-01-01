@@ -920,9 +920,6 @@
   "wta|2027-01-02|Sho Shimabukuro|Nishesh Basavareddy",
   "wta|2027-01-02|Ethan Quinn|Casey Hoole",
   "wta|2027-01-02|Titouan Droguet|Philip Sekulic",
-  "fc|2450552",
-  "fc|2451664",
-  "fc|2451669",
   "fc|2450639",
   "fc|2450562",
   "fc|2451153",
@@ -1922,7 +1919,10 @@
   "fc|2462129",
   "fc|2462132",
   "fc|2461574",
-  "fc|2461576"
+  "fc|2461576",
+  "fc|2461580",
+  "fc|2461581",
+  "fc|2462137"
  ],
  "signals": [
   {
@@ -35933,7 +35933,11 @@
    "version": "51a19bf",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "4-3",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -35954,7 +35958,11 @@
    "version": "51a19bf",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -35970,23 +35978,48 @@
    "start": "2027-01-01T21:10:00+00:00",
    "league": "🎮⚽ FC 27 · Portugal Primera",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 125.385 partidos)",
-    "Goles esperados: Skif 2.89 · curuza 3.43",
-    "Ganador: Skif 30% · empate 18% · curuza 52%",
-    "Total: más de 6.5 goles 45% · menos 55%",
-    "Hándicap curuza: −1.5 34% · −2.5 21%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Skif ❌❌➖❌❌ | curuza ❌➖➖➖➖",
-    "• Partidos: Skif 1179 | curuza 1406",
-    "• Liga: Portugal Primera",
-    "• Unibet: 1 3.50 · X 4.90 · 2 1.55 (sin margen 25%/18%/57%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 3.50 (+6%) · Paf España 3.50 (+6%)"
-   ],
    "context": "EA FC Esoccer Battle Skif vs curuza (Portugal Primera): goles esperados 2.89-3.43, 1X2 30%/18%/52%. Sin cuotas de casa.",
    "captured": "2027-01-01T21:08",
    "version": "62d2911",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "score": "3-4",
+   "result": false,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "A",
+   "pick": "Rodja",
+   "odds": 2.2,
+   "book": "Unibet",
+   "implied": 0.394,
+   "edge": 0.06,
+   "sin_stake": true,
+   "p": 0.482,
+   "key": "fc|2461580",
+   "match": "Lx7ss vs Rodja",
+   "start": "2027-01-01T21:52:00+00:00",
+   "league": "🎮⚽ FC 27 · LaLiga",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 125.411 partidos)",
+    "Goles esperados: Lx7ss 2.91 · Rodja 3.38",
+    "Ganador: Lx7ss 34% · empate 18% · Rodja 48%",
+    "Total: más de 6.5 goles 44% · menos 56%",
+    "Hándicap Rodja: −1.5 33% · −2.5 20%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Lx7ss ❌❌➖❌❌ | Rodja ❌✅❌➖➖",
+    "• Partidos: Lx7ss 1880 | Rodja 1583",
+    "• Liga: LaLiga",
+    "• Unibet: 1 2.20 · X 4.10 · 2 2.20 (sin margen 39%/21%/39%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.20 (+6%) · Paf España 2.20 (+6%)"
+   ],
+   "context": "EA FC Esoccer Battle Lx7ss vs Rodja (LaLiga): goles esperados 2.91-3.38, 1X2 34%/18%/48%. Sin cuotas de casa.",
+   "captured": "2027-01-01T21:38",
+   "version": "ab742f0",
    "bajas": "",
    "considered": true,
    "placed": false
