@@ -12348,9 +12348,6 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1642749276,2027-01-01 11:00:00+00:00,ITF Men Monastir 2 - QF,Kasra Rahmani,Kris Van Wyk,moneyline,,1.2611,3.92,,,,2027-01-01 10:02:59.920815+00:00
 1642749276,2027-01-01 11:00:00+00:00,ITF Men Monastir 2 - QF,Kasra Rahmani,Kris Van Wyk,spread,-1.5,1.7299,2.13,,,,2027-01-01 10:02:59.920815+00:00
 1642749276,2027-01-01 11:00:00+00:00,ITF Men Monastir 2 - QF,Kasra Rahmani,Kris Van Wyk,total,2.5,,,,2.96,1.4082,2027-01-01 10:02:59.920815+00:00
-1642628598,2027-01-01 10:30:00+00:00,United Cup Men Singles - Round Robin,Hubert Hurkacz,Jerome Kym,moneyline,,1.3717,3.38,,,,2027-01-01 10:02:59.920815+00:00
-1642628598,2027-01-01 10:30:00+00:00,United Cup Men Singles - Round Robin,Hubert Hurkacz,Jerome Kym,spread,-1.5,2.14,1.7812,,,,2027-01-01 10:02:59.920815+00:00
-1642628598,2027-01-01 10:30:00+00:00,United Cup Men Singles - Round Robin,Hubert Hurkacz,Jerome Kym,total,2.5,,,,2.41,1.6289,2027-01-01 10:02:59.920815+00:00
 1642749277,2027-01-01 11:00:00+00:00,ITF Men Monastir 2 - QF,Gabriele Bosio,Giovanni Ciocca,moneyline,,1.1427,5.85,,,,2027-01-01 10:02:59.920815+00:00
 1642749277,2027-01-01 11:00:00+00:00,ITF Men Monastir 2 - QF,Gabriele Bosio,Giovanni Ciocca,spread,-1.5,1.4065,2.97,,,,2027-01-01 10:02:59.920815+00:00
 1642749277,2027-01-01 11:00:00+00:00,ITF Men Monastir 2 - QF,Gabriele Bosio,Giovanni Ciocca,total,2.5,,,,4.0,1.2532,2027-01-01 10:02:59.920815+00:00
@@ -12366,47 +12363,86 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1642758320,2027-01-01 11:00:00+00:00,ITF Men Marrakech - QF,Branko Djuric,Kirill Kivattsev,moneyline,,1.2392,4.15,,,,2027-01-01 10:32:36.272333+00:00
 1642758320,2027-01-01 11:00:00+00:00,ITF Men Marrakech - QF,Branko Djuric,Kirill Kivattsev,spread,-1.5,1.6757,2.22,,,,2027-01-01 10:32:36.272333+00:00
 1642758320,2027-01-01 11:00:00+00:00,ITF Men Marrakech - QF,Branko Djuric,Kirill Kivattsev,total,2.5,,,,3.05,1.3891,2027-01-01 10:32:36.272333+00:00
-1642623962,2027-01-02 02:00:00+00:00,United Cup - Tie Winner,Italy,Denmark,moneyline,,2.23,1.6579,,,,2027-01-01 11:03:35.243327+00:00
-1642663370,2027-01-02 23:30:00+00:00,United Cup Men Singles - Round Robin,Alexander Blockx,Tomas Martin Etcheverry,moneyline,,1.6173,2.47,,,,2027-01-01 11:03:35.243327+00:00
-1642663370,2027-01-02 23:30:00+00:00,United Cup Men Singles - Round Robin,Alexander Blockx,Tomas Martin Etcheverry,spread,-1.5,2.67,1.5263,,,,2027-01-01 11:03:35.243327+00:00
-1642663370,2027-01-02 23:30:00+00:00,United Cup Men Singles - Round Robin,Alexander Blockx,Tomas Martin Etcheverry,total,2.5,,,,2.25,1.7092,2027-01-01 11:03:35.243327+00:00
-1642758292,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Olivia Gadecki,Noma Noha Akugue,moneyline,,1.578,2.44,,,,2027-01-01 11:03:35.243327+00:00
-1642758292,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Olivia Gadecki,Noma Noha Akugue,spread,-1.5,2.28,1.641,,,,2027-01-01 11:03:35.243327+00:00
-1642758292,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Olivia Gadecki,Noma Noha Akugue,total,2.5,,,,2.62,1.5025,2027-01-01 11:03:35.243327+00:00
-1642628594,2027-01-01 23:30:00+00:00,United Cup - Tie Winner,France,Great Britain,moneyline,,1.9259,1.8772,,,,2027-01-01 11:03:35.243327+00:00
 1642749297,2027-01-01 12:00:00+00:00,ITF Men Marrakech - QF,Calvin Hemery,Alex Marti Pujolras,moneyline,,1.8197,2.01,,,,2027-01-01 11:03:35.243327+00:00
-1642761821,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Aliaksandra Sasnovich,Lizette Cabrera,moneyline,,1.0752,8.36,,,,2027-01-01 11:03:35.243327+00:00
-1642761821,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Aliaksandra Sasnovich,Lizette Cabrera,spread,-1.5,1.3205,3.44,,,,2027-01-01 11:03:35.243327+00:00
-1642761821,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Aliaksandra Sasnovich,Lizette Cabrera,total,2.5,,,,4.08,1.2457,2027-01-01 11:03:35.243327+00:00
 1642758237,2027-01-01 12:00:00+00:00,ITF Men Marrakech - QF,Ryan Nijboer,Tiago Pereira,moneyline,,1.9804,1.8475,,,,2027-01-01 11:03:35.243327+00:00
 1642758237,2027-01-01 12:00:00+00:00,ITF Men Marrakech - QF,Ryan Nijboer,Tiago Pereira,spread,1.5,1.4184,2.92,,,,2027-01-01 11:03:35.243327+00:00
 1642758237,2027-01-01 12:00:00+00:00,ITF Men Marrakech - QF,Ryan Nijboer,Tiago Pereira,total,2.5,,,,2.37,1.5988,2027-01-01 11:03:35.243327+00:00
-1642758308,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Maria Timofeeva,Jil Teichmann,moneyline,,1.565,2.48,,,,2027-01-01 11:03:35.243327+00:00
-1642758308,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Maria Timofeeva,Jil Teichmann,spread,-1.5,2.2,1.6849,,,,2027-01-01 11:03:35.243327+00:00
-1642758308,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Maria Timofeeva,Jil Teichmann,total,2.5,,,,2.79,1.4505,2027-01-01 11:03:35.243327+00:00
-1642623972,2027-01-02 03:30:00+00:00,United Cup Men Singles - Round Robin,Flavio Cobolli,Holger Rune,moneyline,,2.26,1.7194,,,,2027-01-01 11:03:35.243327+00:00
-1642623972,2027-01-02 03:30:00+00:00,United Cup Men Singles - Round Robin,Flavio Cobolli,Holger Rune,spread,1.5,1.4762,2.84,,,,2027-01-01 11:03:35.243327+00:00
-1642623972,2027-01-02 03:30:00+00:00,United Cup Men Singles - Round Robin,Flavio Cobolli,Holger Rune,total,2.5,,,,2.27,1.6993,2027-01-01 11:03:35.243327+00:00
-1642663369,2027-01-02 08:00:00+00:00,United Cup Men Singles - Round Robin,Jiri Lehecka,Stefanos Tsitsipas,moneyline,,1.5814,2.55,,,,2027-01-01 11:03:35.243327+00:00
-1642663369,2027-01-02 08:00:00+00:00,United Cup Men Singles - Round Robin,Jiri Lehecka,Stefanos Tsitsipas,spread,-1.5,2.56,1.565,,,,2027-01-01 11:03:35.243327+00:00
-1642663369,2027-01-02 08:00:00+00:00,United Cup Men Singles - Round Robin,Jiri Lehecka,Stefanos Tsitsipas,total,2.5,,,,2.3,1.6803,2027-01-01 11:03:35.243327+00:00
-1642761838,2027-01-02 03:00:00+00:00,ITF Men Bali - SF,Manas Dhamne,Robert Strombachs,moneyline,,2.2,1.641,,,,2027-01-01 11:03:35.243327+00:00
-1642761838,2027-01-02 03:00:00+00:00,ITF Men Bali - SF,Manas Dhamne,Robert Strombachs,spread,1.5,1.5495,2.39,,,,2027-01-01 11:03:35.243327+00:00
-1642761838,2027-01-02 03:00:00+00:00,ITF Men Bali - SF,Manas Dhamne,Robert Strombachs,total,2.5,,,,2.63,1.4608,2027-01-01 11:03:35.243327+00:00
-1642761831,2027-01-02 01:30:00+00:00,WTA Brisbane - Qualifiers,Rebecca Sramkova,Lucia Bronzetti,moneyline,,1.565,2.48,,,,2027-01-01 11:03:35.243327+00:00
-1642761831,2027-01-02 01:30:00+00:00,WTA Brisbane - Qualifiers,Rebecca Sramkova,Lucia Bronzetti,spread,-1.5,2.32,1.6211,,,,2027-01-01 11:03:35.243327+00:00
-1642761831,2027-01-02 01:30:00+00:00,WTA Brisbane - Qualifiers,Rebecca Sramkova,Lucia Bronzetti,total,2.5,,,,2.51,1.5405,2027-01-01 11:03:35.243327+00:00
-1642758374,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Irina-Camelia Begu,Kayla Day,moneyline,,2.35,1.6173,,,,2027-01-01 11:03:35.243327+00:00
-1642758374,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Irina-Camelia Begu,Kayla Day,spread,1.5,1.6061,2.36,,,,2027-01-01 11:03:35.243327+00:00
-1642758374,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Irina-Camelia Begu,Kayla Day,total,2.5,,,,2.68,1.4808,2027-01-01 11:03:35.243327+00:00
-1642623971,2027-01-02 01:00:00+00:00,United Cup Men Singles - Round Robin,Arthur Fils,Arthur Fery,moneyline,,1.2273,4.77,,,,2027-01-01 11:03:35.243327+00:00
-1642623971,2027-01-02 01:00:00+00:00,United Cup Men Singles - Round Robin,Arthur Fils,Arthur Fery,spread,-1.5,1.7092,2.25,,,,2027-01-01 11:03:35.243327+00:00
-1642623971,2027-01-02 01:00:00+00:00,United Cup Men Singles - Round Robin,Arthur Fils,Arthur Fery,total,2.5,,,,2.93,1.4545,2027-01-01 11:03:35.243327+00:00
-1642761833,2027-01-02 01:00:00+00:00,ITF Men Bali - SF,Aziz Dougaz,Moez Echargui,moneyline,,1.7353,2.05,,,,2027-01-01 11:03:35.243327+00:00
-1642761833,2027-01-02 01:00:00+00:00,ITF Men Bali - SF,Aziz Dougaz,Moez Echargui,spread,-1.5,2.89,1.3891,,,,2027-01-01 11:03:35.243327+00:00
-1642761833,2027-01-02 01:00:00+00:00,ITF Men Bali - SF,Aziz Dougaz,Moez Echargui,total,2.5,,,,2.16,1.6579,2027-01-01 11:03:35.243327+00:00
-1642663371,2027-01-02 23:30:00+00:00,United Cup - Tie Winner,Belgium,Argentina,moneyline,,1.2105,4.42,,,,2027-01-01 11:03:35.243327+00:00
-1642761836,2027-01-02 03:00:00+00:00,WTA Brisbane - Qualifiers,Shuai Zhang,Elizara Yaneva,moneyline,,1.5076,2.63,,,,2027-01-01 11:03:35.243327+00:00
-1642761836,2027-01-02 03:00:00+00:00,WTA Brisbane - Qualifiers,Shuai Zhang,Elizara Yaneva,spread,-1.5,2.1,1.7519,,,,2027-01-01 11:03:35.243327+00:00
-1642761836,2027-01-02 03:00:00+00:00,WTA Brisbane - Qualifiers,Shuai Zhang,Elizara Yaneva,total,2.5,,,,2.91,1.4202,2027-01-01 11:03:35.243327+00:00
-1642623963,2027-01-02 06:30:00+00:00,United Cup - Tie Winner,Czech Republic,Greece,moneyline,,1.5208,2.53,,,,2027-01-01 11:03:35.243327+00:00
+1642758282,2027-01-01 22:00:00+00:00,WTA Auckland - Qualifiers,Mary Stoiana,Ekaterine Gorgodze,moneyline,,1.2088,4.63,,,,2027-01-01 11:33:15.234634+00:00
+1642758282,2027-01-01 22:00:00+00:00,WTA Auckland - Qualifiers,Mary Stoiana,Ekaterine Gorgodze,spread,-1.5,1.6944,2.19,,,,2027-01-01 11:33:15.234634+00:00
+1642758282,2027-01-01 22:00:00+00:00,WTA Auckland - Qualifiers,Mary Stoiana,Ekaterine Gorgodze,total,2.5,,,,2.79,1.4505,2027-01-01 11:33:15.234634+00:00
+1642663370,2027-01-02 23:30:00+00:00,United Cup Men Singles - Round Robin,Alexander Blockx,Tomas Martin Etcheverry,moneyline,,1.6173,2.47,,,,2027-01-01 11:33:15.234634+00:00
+1642663370,2027-01-02 23:30:00+00:00,United Cup Men Singles - Round Robin,Alexander Blockx,Tomas Martin Etcheverry,spread,-1.5,2.67,1.5263,,,,2027-01-01 11:33:15.234634+00:00
+1642663370,2027-01-02 23:30:00+00:00,United Cup Men Singles - Round Robin,Alexander Blockx,Tomas Martin Etcheverry,total,2.5,,,,2.25,1.7092,2027-01-01 11:33:15.234634+00:00
+1642761825,2027-01-01 23:30:00+00:00,WTA Auckland - Qualifiers,Elizabeth Mandlik,Veronika Erjavec,moneyline,,1.7143,2.18,,,,2027-01-01 11:33:15.234634+00:00
+1642761825,2027-01-01 23:30:00+00:00,WTA Auckland - Qualifiers,Elizabeth Mandlik,Veronika Erjavec,spread,-1.5,2.53,1.5348,,,,2027-01-01 11:33:15.234634+00:00
+1642761825,2027-01-01 23:30:00+00:00,WTA Auckland - Qualifiers,Elizabeth Mandlik,Veronika Erjavec,total,2.5,,,,2.59,1.5102,2027-01-01 11:33:15.234634+00:00
+1642761831,2027-01-02 01:30:00+00:00,WTA Brisbane - Qualifiers,Rebecca Sramkova,Lucia Bronzetti,moneyline,,1.565,2.48,,,,2027-01-01 11:33:15.234634+00:00
+1642761831,2027-01-02 01:30:00+00:00,WTA Brisbane - Qualifiers,Rebecca Sramkova,Lucia Bronzetti,spread,-1.5,2.32,1.6211,,,,2027-01-01 11:33:15.234634+00:00
+1642761831,2027-01-02 01:30:00+00:00,WTA Brisbane - Qualifiers,Rebecca Sramkova,Lucia Bronzetti,total,2.5,,,,2.51,1.5405,2027-01-01 11:33:15.234634+00:00
+1642663369,2027-01-02 08:00:00+00:00,United Cup Men Singles - Round Robin,Jiri Lehecka,Stefanos Tsitsipas,moneyline,,1.5814,2.55,,,,2027-01-01 11:33:15.234634+00:00
+1642663369,2027-01-02 08:00:00+00:00,United Cup Men Singles - Round Robin,Jiri Lehecka,Stefanos Tsitsipas,spread,-1.5,2.56,1.565,,,,2027-01-01 11:33:15.234634+00:00
+1642663369,2027-01-02 08:00:00+00:00,United Cup Men Singles - Round Robin,Jiri Lehecka,Stefanos Tsitsipas,total,2.5,,,,2.3,1.6803,2027-01-01 11:33:15.234634+00:00
+1642761838,2027-01-02 03:00:00+00:00,ITF Men Bali - SF,Manas Dhamne,Robert Strombachs,moneyline,,2.2,1.641,,,,2027-01-01 11:33:15.234634+00:00
+1642761838,2027-01-02 03:00:00+00:00,ITF Men Bali - SF,Manas Dhamne,Robert Strombachs,spread,1.5,1.5495,2.39,,,,2027-01-01 11:33:15.234634+00:00
+1642761838,2027-01-02 03:00:00+00:00,ITF Men Bali - SF,Manas Dhamne,Robert Strombachs,total,2.5,,,,2.63,1.4608,2027-01-01 11:33:15.234634+00:00
+1642761833,2027-01-02 01:00:00+00:00,ITF Men Bali - SF,Aziz Dougaz,Moez Echargui,moneyline,,1.7353,2.05,,,,2027-01-01 11:33:15.234634+00:00
+1642761833,2027-01-02 01:00:00+00:00,ITF Men Bali - SF,Aziz Dougaz,Moez Echargui,spread,-1.5,2.89,1.3891,,,,2027-01-01 11:33:15.234634+00:00
+1642761833,2027-01-02 01:00:00+00:00,ITF Men Bali - SF,Aziz Dougaz,Moez Echargui,total,2.5,,,,2.16,1.6579,2027-01-01 11:33:15.234634+00:00
+1642758292,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Olivia Gadecki,Noma Noha Akugue,moneyline,,1.578,2.44,,,,2027-01-01 11:33:15.234634+00:00
+1642758292,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Olivia Gadecki,Noma Noha Akugue,spread,-1.5,2.28,1.641,,,,2027-01-01 11:33:15.234634+00:00
+1642758292,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Olivia Gadecki,Noma Noha Akugue,total,2.5,,,,2.62,1.5025,2027-01-01 11:33:15.234634+00:00
+1642758283,2027-01-02 01:00:00+00:00,WTA Auckland - Qualifiers,Robin Montgomery,Nadia Podoroska,moneyline,,1.4717,2.75,,,,2027-01-01 11:33:15.234634+00:00
+1642758283,2027-01-02 01:00:00+00:00,WTA Auckland - Qualifiers,Robin Montgomery,Nadia Podoroska,spread,-1.5,2.12,1.7353,,,,2027-01-01 11:33:15.234634+00:00
+1642758283,2027-01-02 01:00:00+00:00,WTA Auckland - Qualifiers,Robin Montgomery,Nadia Podoroska,total,2.5,,,,2.71,1.4739,2027-01-01 11:33:15.234634+00:00
+1642758382,2027-01-01 23:30:00+00:00,WTA Auckland - Qualifiers,Irene Burillo Escorihuela,Mai Hontama,moneyline,,3.21,1.3663,,,,2027-01-01 11:33:15.234634+00:00
+1642758382,2027-01-01 23:30:00+00:00,WTA Auckland - Qualifiers,Irene Burillo Escorihuela,Mai Hontama,spread,1.5,1.9346,1.885,,,,2027-01-01 11:33:15.234634+00:00
+1642758382,2027-01-01 23:30:00+00:00,WTA Auckland - Qualifiers,Irene Burillo Escorihuela,Mai Hontama,total,2.5,,,,2.91,1.4202,2027-01-01 11:33:15.234634+00:00
+1642761821,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Aliaksandra Sasnovich,Lizette Cabrera,moneyline,,1.0752,8.36,,,,2027-01-01 11:33:15.234634+00:00
+1642761821,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Aliaksandra Sasnovich,Lizette Cabrera,spread,-1.5,1.3205,3.44,,,,2027-01-01 11:33:15.234634+00:00
+1642761821,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Aliaksandra Sasnovich,Lizette Cabrera,total,2.5,,,,4.08,1.2457,2027-01-01 11:33:15.234634+00:00
+1642628594,2027-01-01 23:30:00+00:00,United Cup - Tie Winner,France,Great Britain,moneyline,,1.9259,1.8772,,,,2027-01-01 11:33:15.234634+00:00
+1642623972,2027-01-02 03:30:00+00:00,United Cup Men Singles - Round Robin,Flavio Cobolli,Holger Rune,moneyline,,2.26,1.7194,,,,2027-01-01 11:33:15.234634+00:00
+1642623972,2027-01-02 03:30:00+00:00,United Cup Men Singles - Round Robin,Flavio Cobolli,Holger Rune,spread,1.5,1.4762,2.84,,,,2027-01-01 11:33:15.234634+00:00
+1642623972,2027-01-02 03:30:00+00:00,United Cup Men Singles - Round Robin,Flavio Cobolli,Holger Rune,total,2.5,,,,2.27,1.6993,2027-01-01 11:33:15.234634+00:00
+1642628598,2027-01-01 12:30:00+00:00,United Cup Men Singles - Round Robin,Hubert Hurkacz,Jerome Kym,moneyline,,1.3311,3.66,,,,2027-01-01 11:33:15.234634+00:00
+1642628598,2027-01-01 12:30:00+00:00,United Cup Men Singles - Round Robin,Hubert Hurkacz,Jerome Kym,spread,-1.5,2.05,1.8475,,,,2027-01-01 11:33:15.234634+00:00
+1642628598,2027-01-01 12:30:00+00:00,United Cup Men Singles - Round Robin,Hubert Hurkacz,Jerome Kym,total,2.5,,,,2.46,1.6061,2027-01-01 11:33:15.234634+00:00
+1642758378,2027-01-02 02:30:00+00:00,WTA Auckland - Qualifiers,Aishi Das,Gabriela Knutson,moneyline,,6.13,1.133,,,,2027-01-01 11:33:15.234634+00:00
+1642758378,2027-01-02 02:30:00+00:00,WTA Auckland - Qualifiers,Aishi Das,Gabriela Knutson,spread,1.5,2.83,1.4405,,,,2027-01-01 11:33:15.234634+00:00
+1642758378,2027-01-02 02:30:00+00:00,WTA Auckland - Qualifiers,Aishi Das,Gabriela Knutson,total,2.5,,,,3.65,1.2915,2027-01-01 11:33:15.234634+00:00
+1642623963,2027-01-02 06:30:00+00:00,United Cup - Tie Winner,Czech Republic,Greece,moneyline,,1.5155,2.55,,,,2027-01-01 11:33:15.234634+00:00
+1642758379,2027-01-02 01:00:00+00:00,WTA Auckland - Qualifiers,Caroline Dolehide,Ayla Aksu,moneyline,,1.3322,3.42,,,,2027-01-01 11:33:15.234634+00:00
+1642758379,2027-01-02 01:00:00+00:00,WTA Auckland - Qualifiers,Caroline Dolehide,Ayla Aksu,spread,-1.5,1.9174,1.9009,,,,2027-01-01 11:33:15.234634+00:00
+1642758379,2027-01-02 01:00:00+00:00,WTA Auckland - Qualifiers,Caroline Dolehide,Ayla Aksu,total,2.5,,,,2.59,1.5102,2027-01-01 11:33:15.234634+00:00
+1642758308,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Maria Timofeeva,Jil Teichmann,moneyline,,1.565,2.48,,,,2027-01-01 11:33:15.234634+00:00
+1642758308,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Maria Timofeeva,Jil Teichmann,spread,-1.5,2.2,1.6849,,,,2027-01-01 11:33:15.234634+00:00
+1642758308,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Maria Timofeeva,Jil Teichmann,total,2.5,,,,2.79,1.4505,2027-01-01 11:33:15.234634+00:00
+1642758381,2027-01-01 22:00:00+00:00,WTA Auckland - Qualifiers,Anna-Lena Friedsam,Anna Siskova,moneyline,,2.13,1.7407,,,,2027-01-01 11:33:15.234634+00:00
+1642758381,2027-01-01 22:00:00+00:00,WTA Auckland - Qualifiers,Anna-Lena Friedsam,Anna Siskova,spread,1.5,1.4831,2.68,,,,2027-01-01 11:33:15.234634+00:00
+1642758381,2027-01-01 22:00:00+00:00,WTA Auckland - Qualifiers,Anna-Lena Friedsam,Anna Siskova,total,2.5,,,,2.46,1.5618,2027-01-01 11:33:15.234634+00:00
+1642761836,2027-01-02 03:00:00+00:00,WTA Brisbane - Qualifiers,Shuai Zhang,Elizara Yaneva,moneyline,,1.5076,2.63,,,,2027-01-01 11:33:15.234634+00:00
+1642761836,2027-01-02 03:00:00+00:00,WTA Brisbane - Qualifiers,Shuai Zhang,Elizara Yaneva,spread,-1.5,2.1,1.7519,,,,2027-01-01 11:33:15.234634+00:00
+1642761836,2027-01-02 03:00:00+00:00,WTA Brisbane - Qualifiers,Shuai Zhang,Elizara Yaneva,total,2.5,,,,2.91,1.4202,2027-01-01 11:33:15.234634+00:00
+1642623962,2027-01-02 02:00:00+00:00,United Cup - Tie Winner,Italy,Denmark,moneyline,,2.23,1.6579,,,,2027-01-01 11:33:15.234634+00:00
+1642663371,2027-01-02 23:30:00+00:00,United Cup - Tie Winner,Belgium,Argentina,moneyline,,1.2105,4.42,,,,2027-01-01 11:33:15.234634+00:00
+1642623971,2027-01-02 01:00:00+00:00,United Cup Men Singles - Round Robin,Arthur Fils,Arthur Fery,moneyline,,1.2273,4.77,,,,2027-01-01 11:33:15.234634+00:00
+1642623971,2027-01-02 01:00:00+00:00,United Cup Men Singles - Round Robin,Arthur Fils,Arthur Fery,spread,-1.5,1.7092,2.25,,,,2027-01-01 11:33:15.234634+00:00
+1642623971,2027-01-02 01:00:00+00:00,United Cup Men Singles - Round Robin,Arthur Fils,Arthur Fery,total,2.5,,,,2.93,1.4545,2027-01-01 11:33:15.234634+00:00
+1642758377,2027-01-02 02:30:00+00:00,WTA Auckland - Qualifiers,Justina Mikulskyte,Emiliana Arango,moneyline,,4.06,1.2545,,,,2027-01-01 11:33:15.234634+00:00
+1642758377,2027-01-02 02:30:00+00:00,WTA Auckland - Qualifiers,Justina Mikulskyte,Emiliana Arango,spread,1.5,2.26,1.6536,,,,2027-01-01 11:33:15.234634+00:00
+1642758377,2027-01-02 02:30:00+00:00,WTA Auckland - Qualifiers,Justina Mikulskyte,Emiliana Arango,total,2.5,,,,3.2,1.3597,2027-01-01 11:33:15.234634+00:00
+1642758285,2027-01-02 01:00:00+00:00,WTA Auckland - Qualifiers,Oksana Selekhmeteva,Monique Barry,moneyline,,1.0277,15.43,,,,2027-01-01 11:33:15.234634+00:00
+1642758285,2027-01-02 01:00:00+00:00,WTA Auckland - Qualifiers,Oksana Selekhmeteva,Monique Barry,spread,-1.5,1.1727,5.15,,,,2027-01-01 11:33:15.234634+00:00
+1642758285,2027-01-02 01:00:00+00:00,WTA Auckland - Qualifiers,Oksana Selekhmeteva,Monique Barry,total,2.5,,,,5.84,1.1431,2027-01-01 11:33:15.234634+00:00
+1642761824,2027-01-01 22:00:00+00:00,WTA Auckland - Qualifiers,Guiomar Maristany Zuleta De Reales,Elyse Tse,moneyline,,1.0445,11.59,,,,2027-01-01 11:33:15.234634+00:00
+1642761824,2027-01-01 22:00:00+00:00,WTA Auckland - Qualifiers,Guiomar Maristany Zuleta De Reales,Elyse Tse,spread,-1.5,1.2066,4.57,,,,2027-01-01 11:33:15.234634+00:00
+1642761824,2027-01-01 22:00:00+00:00,WTA Auckland - Qualifiers,Guiomar Maristany Zuleta De Reales,Elyse Tse,total,2.5,,,,5.42,1.16,2027-01-01 11:33:15.234634+00:00
+1642758374,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Irina-Camelia Begu,Kayla Day,moneyline,,2.35,1.6173,,,,2027-01-01 11:33:15.234634+00:00
+1642758374,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Irina-Camelia Begu,Kayla Day,spread,1.5,1.6061,2.36,,,,2027-01-01 11:33:15.234634+00:00
+1642758374,2027-01-02 00:00:00+00:00,WTA Brisbane - Qualifiers,Irina-Camelia Begu,Kayla Day,total,2.5,,,,2.68,1.4808,2027-01-01 11:33:15.234634+00:00
+1642758284,2027-01-01 23:30:00+00:00,WTA Auckland - Qualifiers,Julia Grabher,Yeonwoo Ku,moneyline,,2.47,1.5682,,,,2027-01-01 11:33:15.234634+00:00
+1642758284,2027-01-01 23:30:00+00:00,WTA Auckland - Qualifiers,Julia Grabher,Yeonwoo Ku,spread,1.5,1.6098,2.35,,,,2027-01-01 11:33:15.234634+00:00
+1642758284,2027-01-01 23:30:00+00:00,WTA Auckland - Qualifiers,Julia Grabher,Yeonwoo Ku,total,2.5,,,,2.49,1.5495,2027-01-01 11:33:15.234634+00:00
+1642758380,2027-01-02 02:30:00+00:00,WTA Auckland - Qualifiers,Lisa Pigato,Sara Sorribes Tormo,moneyline,,2.12,1.7519,,,,2027-01-01 11:33:15.234634+00:00
+1642758380,2027-01-02 02:30:00+00:00,WTA Auckland - Qualifiers,Lisa Pigato,Sara Sorribes Tormo,spread,1.5,1.4673,2.73,,,,2027-01-01 11:33:15.234634+00:00
+1642758380,2027-01-02 02:30:00+00:00,WTA Auckland - Qualifiers,Lisa Pigato,Sara Sorribes Tormo,total,2.5,,,,2.4,1.5848,2027-01-01 11:33:15.234634+00:00
