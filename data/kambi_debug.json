@@ -2,11 +2,11 @@
  "nba": {
   "kambi": 6,
   "ejemplo_kambi": [
-   "Washington Wizards vs San Antonio Spurs 2027-01-01 22:12:00+00:00",
+   "Washington Wizards vs San Antonio Spurs 2027-01-01 22:10:00+00:00",
    "Detroit Pistons vs Orlando Magic 2027-01-02 00:30:00+00:00",
    "Toronto Raptors vs LA Clippers 2027-01-02 00:30:00+00:00"
   ],
   "buscado": "Portland Trail Blazers vs Boston Celtics 2027-01-03T03:00Z",
-  "hora": "2027-01-01 22:07"
+  "hora": "2027-01-01 22:38"
  }
 }
