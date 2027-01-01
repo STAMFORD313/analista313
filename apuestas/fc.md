@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 01/01/2027 12:03 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/01/2027 12:34 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## ramzes vs Loka — 01/01 · 12:08
+## Gaga vs Bjela — 01/01 · 12:36
 
-👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Gana Loka** @ **1.25** (Unibet) · prob 86% vs casas 69% · ventaja +8%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana Bjela** @ **2.35** (Unibet) · prob 50% vs casas 37% · ventaja +17%
 
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 124.833 partidos)  
-Goles esperados: ramzes 2.16 · Loka 5.39  
-Ganador: ramzes 6% · empate 8% · Loka 86%  
-Total: más de 7.5 goles 48% · menos 52%  
-Hándicap Loka: −1.5 73% · −2.5 60%  
-🔎 **Claves**  
-• Forma: ramzes ➖❌❌❌❌ | Loka ✅❌✅✅❌  
-• Partidos: ramzes 1803 | Loka 2378  
-• Liga: EFL Championship  
-• Unibet: 1 5.00 · X 6.50 · 2 1.25 (sin margen 17%/13%/69%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.25 (+8%) · Paf España 1.25 (+8%)  
-
-## imagin vs zoyir — 01/01 · 12:12
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana imagin** @ **3.50** (Unibet) · prob 30% vs casas 25% · ventaja +7%
-
-- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +17% (mín. 13% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 124.833 partidos)  
-Goles esperados: imagin 4.08 · zoyir 4.77  
-Ganador: imagin 30% · empate 15% · zoyir 55%  
-Total: más de 8.5 goles 52% · menos 48%  
-Hándicap zoyir: −1.5 39% · −2.5 27%  
+📊 **Escenarios** (Poisson por jugador, 124.863 partidos)  
+Goles esperados: Gaga 2.03 · Bjela 2.53  
+Ganador: Gaga 29% · empate 21% · Bjela 50%  
+Total: más de 4.5 goles 48% · menos 52%  
+Hándicap Bjela: −1.5 31% · −2.5 17%  
 🔎 **Claves**  
-• Forma: imagin ✅➖❌❌➖ | zoyir ✅✅✅✅✅  
-• Partidos: imagin 893 | zoyir 1134  
-• Liga: Champions League A 2x6  
-• Unibet: 1 3.50 · X 6.10 · 2 1.42 (sin margen 25%/14%/61%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.50 (+7%) · Paf España 3.50 (+7%)  
+• Forma: Gaga ✅❌❌❌✅ | Bjela ➖❌✅➖✅  
+• Partidos: Gaga 1800 | Bjela 1481  
+• Liga: World Cup A  
+• Unibet: 1 2.25 · X 3.50 · 2 2.35 (sin margen 38%/25%/37%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.35 (+17%) · Paf España 2.35 (+17%)  
 
-## why vs believer — 01/01 · 12:12
+## SpeciAL vs Gaga — 01/01 · 12:48
 
-👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana why** @ **1.76** (Unibet) · prob 60% vs casas 50% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana SpeciAL** @ **2.35** (Unibet) · prob 46% vs casas 37% · ventaja +8%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 124.833 partidos)  
-Goles esperados: why 5.14 · believer 3.94  
-Ganador: why 60% · empate 14% · believer 26%  
-Total: más de 9.5 goles 42% · menos 58%  
-Hándicap why: −1.5 46% · −2.5 33%  
+📊 **Escenarios** (Poisson por jugador, 124.863 partidos)  
+Goles esperados: SpeciAL 2.76 · Gaga 2.36  
+Ganador: SpeciAL 46% · empate 20% · Gaga 34%  
+Total: más de 5.5 goles 41% · menos 59%  
+Hándicap SpeciAL: −1.5 30% · −2.5 17%  
 🔎 **Claves**  
-• Forma: why ❌❌❌❌➖ | believer ❌➖✅❌✅  
-• Partidos: why 1187 | believer 1765  
+• Forma: SpeciAL ✅✅✅✅❌ | Gaga ✅❌❌❌✅  
+• Partidos: SpeciAL 1577 | Gaga 1800  
+• Liga: World Cup A  
+• Unibet: 1 2.35 · X 4.10 · 2 2.08 (sin margen 37%/21%/42%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.35 (+8%) · Paf España 2.35 (+8%)  
+
+## imagin vs flamez — 01/01 · 12:50
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana imagin** @ **3.25** (Unibet) · prob 47% vs casas 27% · ventaja +54%
+
+- ❌ Valor: ventaja +54% (mín. 22% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 124.863 partidos)  
+Goles esperados: imagin 5.07 · flamez 4.44  
+Ganador: imagin 47% · empate 15% · flamez 38%  
+Total: más de 9.5 goles 48% · menos 52%  
+Hándicap imagin: −1.5 39% · −2.5 27%  
+🔎 **Claves**  
+• Forma: imagin ❌❌➖✅✅ | flamez ❌✅✅❌✅  
+• Partidos: imagin 895 | flamez 1432  
 • Liga: Champions League A 2x6  
-• Unibet: 1 1.76 · X 5.00 · 2 2.65 (sin margen 50%/17%/33%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.76 (+6%) · Paf España 1.76 (+6%)  
+• Unibet: 1 3.25 · X 7.50 · 2 1.41 (sin margen 27%/12%/62%) · ventaja +54%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.25 (+54%) · Paf España 3.25 (+54%)  
 
