@@ -7057,5 +7057,51 @@
   "estado": "perdida",
   "avisada": true,
   "rev": 2
+ },
+ {
+  "id": "20270101194548523147",
+  "creada": "2027-01-01 19:45:48.523189+00:00",
+  "titulo": "Barrido · Combinada cuota 8.3",
+  "legs": [
+   {
+    "src": "espn:nhl",
+    "side": "H",
+    "code": null,
+    "start": "2027-01-03 00:00:00+00:00",
+    "home": "San Jose Sharks",
+    "away": "Toronto Maple Leafs",
+    "txt": "Gana San Jose Sharks",
+    "odds": 2.1,
+    "p": 0.4914003174603174
+   },
+   {
+    "src": "espn:nfl",
+    "side": "A",
+    "code": null,
+    "start": "2027-01-03 18:00:00+00:00",
+    "home": "Dallas Cowboys",
+    "away": "New York Giants",
+    "txt": "Gana New York Giants",
+    "odds": 2.33,
+    "p": 0.46151
+   },
+   {
+    "src": "espn:nfl",
+    "side": "A",
+    "code": null,
+    "start": "2027-01-03 18:00:00+00:00",
+    "home": "Tennessee Titans",
+    "away": "Pittsburgh Steelers",
+    "txt": "Gana Pittsburgh Steelers",
+    "odds": 1.69,
+    "p": 0.60928
+   }
+  ],
+  "odds": 8.27,
+  "p": 0.13817627187620976,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
