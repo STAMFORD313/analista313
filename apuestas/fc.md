@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 01/01/2027 14:05 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/01/2027 14:36 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Loka vs kanufriev — 01/01 · 14:06
+## Gaga vs Bjela — 01/01 · 14:46
 
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana Loka** @ **1.30** (Unibet) · prob 81% vs casas 66% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Bjela** @ **2.38** (Unibet) · prob 50% vs casas 36% · ventaja +18%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 124.945 partidos)  
-Goles esperados: Loka 4.87 · kanufriev 2.43  
-Ganador: Loka 81% · empate 10% · kanufriev 9%  
-Total: más de 7.5 goles 45% · menos 55%  
-Hándicap Loka: −1.5 63% · −2.5 48%  
+📊 **Escenarios** (Poisson por jugador, 124.973 partidos)  
+Goles esperados: Gaga 1.95 · Bjela 2.50  
+Ganador: Gaga 29% · empate 22% · Bjela 50%  
+Total: más de 4.5 goles 46% · menos 54%  
+Hándicap Bjela: −1.5 32% · −2.5 17%  
 🔎 **Claves**  
-• Forma: Loka ✅❌✅✅✅ | kanufriev ❌✅❌✅✅  
-• Partidos: Loka 2385 | kanufriev 1060  
-• Liga: Portugal Primera  
-• Unibet: 1 1.30 · X 6.50 · 2 4.25 (sin margen 66%/13%/20%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.30 (+6%) · Paf España 1.30 (+6%)  
+• Forma: Gaga ✅✅❌✅❌ | Bjela ❌✅✅✅➖  
+• Partidos: Gaga 1808 | Bjela 1489  
+• Liga: FA Cup  
+• Unibet: 1 2.25 · X 3.45 · 2 2.38 (sin margen 38%/25%/36%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.38 (+18%) · Paf España 2.38 (+18%)  
 
-## ramzes vs Loka — 01/01 · 14:18
+## Lufy vs steeffant — 01/01 · 14:48
 
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana Loka** @ **1.25** (Unibet) · prob 88% vs casas 69% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Lufy** @ **3.70** (Unibet) · prob 32% vs casas 23% · ventaja +18%
 
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 124.945 partidos)  
-Goles esperados: ramzes 2.17 · Loka 5.42  
-Ganador: ramzes 5% · empate 7% · Loka 88%  
-Total: más de 7.5 goles 49% · menos 51%  
-Hándicap Loka: −1.5 74% · −2.5 60%  
+📊 **Escenarios** (Poisson por jugador, 124.973 partidos)  
+Goles esperados: Lufy 4.58 · steeffant 5.18  
+Ganador: Lufy 32% · empate 14% · steeffant 54%  
+Total: más de 9.5 goles 51% · menos 49%  
+Hándicap steeffant: −1.5 38% · −2.5 27%  
 🔎 **Claves**  
-• Forma: ramzes ❌❌❌➖➖ | Loka ✅❌✅✅✅  
-• Partidos: ramzes 1810 | Loka 2385  
-• Liga: Portugal Primera  
-• Unibet: 1 4.70 · X 7.00 · 2 1.25 (sin margen 18%/12%/69%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.25 (+9%) · Paf España 1.25 (+9%)  
+• Forma: Lufy ❌✅❌✅✅ | steeffant ✅❌❌✅✅  
+• Partidos: Lufy 1497 | steeffant 1504  
+• Liga: International A 2x6  
+• Unibet: 1 3.70 · X 7.00 · 2 1.35 (sin margen 23%/12%/64%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.70 (+18%) · Paf España 3.70 (+18%)  
 
-## RuBIX vs cl1vlind — 01/01 · 14:28
+## Shinobu vs Passion — 01/01 · 14:52
 
-👀 candidata · 🎮⚽ FC 27 · LaLiga · **Gana RuBIX** @ **1.95** (Unibet) · prob 56% vs casas 45% · ventaja +10%
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **7.00** (Unibet) · prob 16% vs casas 12% · ventaja +15%
 
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 124.945 partidos)  
-Goles esperados: RuBIX 3.61 · cl1vlind 2.81  
-Ganador: RuBIX 56% · empate 17% · cl1vlind 27%  
-Total: más de 6.5 goles 46% · menos 54%  
-Hándicap RuBIX: −1.5 39% · −2.5 24%  
+📊 **Escenarios** (Poisson por jugador, 124.973 partidos)  
+Goles esperados: Shinobu 2.75 · Passion 3.79  
+Ganador: Shinobu 24% · empate 16% · Passion 59%  
+Total: más de 6.5 goles 48% · menos 52%  
+Hándicap Passion: −1.5 42% · −2.5 28%  
 🔎 **Claves**  
-• Forma: RuBIX ✅✅✅✅❌ | cl1vlind ✅✅❌❌✅  
-• Partidos: RuBIX 1209 | cl1vlind 1690  
-• Liga: LaLiga  
-• Unibet: 1 1.95 · X 4.30 · 2 2.50 (sin margen 45%/20%/35%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.95 (+9%) · Paf España 1.95 (+9%)  
+• Forma: Shinobu ❌❌❌❌✅ | Passion ❌✅✅✅❌  
+• Partidos: Shinobu 2675 | Passion 415  
+• Liga: Eredivisie  
+• Unibet: 1 2.60 · X 7.00 · 2 1.62 (sin margen 34%/12%/54%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 7.00 (+15%) · Paf España 7.00 (+15%)  
 
