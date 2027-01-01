@@ -6966,5 +6966,45 @@
   "estado": "perdida",
   "avisada": true,
   "rev": 2
+ },
+ {
+  "id": "20270101000738791287",
+  "creada": "2027-01-01 00:07:38.791328+00:00",
+  "titulo": "Barrido · Combinada cuota 9.9",
+  "legs": [
+   {
+    "code": "E1",
+    "start": "2027-01-01 15:00:00+00:00",
+    "home": "Swansea City",
+    "away": "Charlton Athletic",
+    "txt": "Más de 3.5 tarjetas",
+    "odds": 2.15,
+    "p": 0.4748679841290694
+   },
+   {
+    "code": "I1",
+    "start": "2027-01-02 19:45:00+00:00",
+    "home": "Monza",
+    "away": "AC Milan",
+    "txt": "Menos de 7.5 córners",
+    "odds": 2.55,
+    "p": 0.40356440481012934
+   },
+   {
+    "code": "F1",
+    "start": "2027-01-02 20:00:00+00:00",
+    "home": "AS Monaco",
+    "away": "Nice",
+    "txt": "Menos de 4.5 tarjetas",
+    "odds": 1.8,
+    "p": 0.5705886580593733
+   }
+  ],
+  "odds": 9.87,
+  "p": 0.10934750508752661,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
