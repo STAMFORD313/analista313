@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 01/01/2027 10:34 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/01/2027 11:03 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Notre Dame Fighting Irish vs Iowa Hawkeyes — 01/01 · 18:00
 
