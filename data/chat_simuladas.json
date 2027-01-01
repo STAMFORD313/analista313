@@ -7033,7 +7033,10 @@
     "away": "Doncaster Rovers",
     "txt": "Gana Doncaster Rovers",
     "odds": 2.32,
-    "p": 0.4527
+    "p": 0.4527,
+    "ok": false,
+    "por": "empate, acabó 2-2",
+    "clv": -0.066
    },
    {
     "code": null,
@@ -7042,14 +7045,17 @@
     "away": "Chesterfield",
     "txt": "Gana Chesterfield",
     "odds": 1.75,
-    "p": 0.5854
+    "p": 0.5854,
+    "ok": true,
+    "por": "ganó Chesterfield, acabó 0-2",
+    "clv": 0.024
    }
   ],
   "odds": 9.66,
   "p": 0.11819471868,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  }
 ]
