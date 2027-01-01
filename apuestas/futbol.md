@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 01/01/2027 13:35 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/01/2027 14:05 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Birmingham vs Portsmouth — 01/01 · 16:00
 
