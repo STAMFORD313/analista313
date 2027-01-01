@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 01/01/2027 18:06 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/01/2027 18:25 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Georgia Bulldogs vs BYU Cougars — 01/01 · 22:00
 
