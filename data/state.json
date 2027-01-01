@@ -812,9 +812,20 @@
   "wta|2027-01-04|Taylor Fritz|Alexei Popyrin",
   "wta|2027-01-04|Ugo Humbert|Ignacio Buse",
   "wta|2027-01-04|Diego Dedura|Jaime Faria",
-  "fc|2450012",
-  "fc|2449053",
-  "fc|2449925",
+  "atp|2027-01-04|Nuno Borges|Sebastian Baez",
+  "atp|2027-01-04|Denis Shapovalov|Daniil Medvedev",
+  "atp|2027-01-04|Quentin Halys|Arthur Rinderknech",
+  "atp|2027-01-04|Tomas Machac|Learner Tien",
+  "atp|2027-01-04|Facundo Diaz Acosta|Adrian Mannarino",
+  "atp|2027-01-04|Brandon Nakashima|James Duckworth",
+  "atp|2027-01-04|Thiago Agustin Tirante|Alex de Minaur",
+  "wta|2027-01-04|Nuno Borges|Sebastian Baez",
+  "wta|2027-01-04|Denis Shapovalov|Daniil Medvedev",
+  "wta|2027-01-04|Quentin Halys|Arthur Rinderknech",
+  "wta|2027-01-04|Tomas Machac|Learner Tien",
+  "wta|2027-01-04|Facundo Diaz Acosta|Adrian Mannarino",
+  "wta|2027-01-04|Brandon Nakashima|James Duckworth",
+  "wta|2027-01-04|Thiago Agustin Tirante|Alex de Minaur",
   "fc|2450017",
   "fc|2449294",
   "fc|2449063",
@@ -1812,23 +1823,12 @@
   "fc|2460414",
   "fc|2459825",
   "fc|2460274",
-  "atp|2027-01-04|Nuno Borges|Sebastian Baez",
-  "atp|2027-01-04|Denis Shapovalov|Daniil Medvedev",
-  "atp|2027-01-04|Quentin Halys|Arthur Rinderknech",
-  "atp|2027-01-04|Tomas Machac|Learner Tien",
-  "atp|2027-01-04|Facundo Diaz Acosta|Adrian Mannarino",
-  "atp|2027-01-04|Brandon Nakashima|James Duckworth",
-  "atp|2027-01-04|Thiago Agustin Tirante|Alex de Minaur",
-  "wta|2027-01-04|Nuno Borges|Sebastian Baez",
-  "wta|2027-01-04|Denis Shapovalov|Daniil Medvedev",
-  "wta|2027-01-04|Quentin Halys|Arthur Rinderknech",
-  "wta|2027-01-04|Tomas Machac|Learner Tien",
-  "wta|2027-01-04|Facundo Diaz Acosta|Adrian Mannarino",
-  "wta|2027-01-04|Brandon Nakashima|James Duckworth",
-  "wta|2027-01-04|Thiago Agustin Tirante|Alex de Minaur",
   "fc|2460279",
   "fc|2460277",
-  "fc|2460416"
+  "fc|2460416",
+  "fc|2460281",
+  "fc|2460417",
+  "fc|2460418"
  ],
  "signals": [
   {
@@ -3977,30 +3977,6 @@
    "placed": false,
    "score": "3-5",
    "result": true,
-   "close_p": null,
-   "logged": true
-  },
-  {
-   "market": "H",
-   "pick": "Sheva",
-   "odds": 1.18,
-   "book": "cuota justa (sin casa)",
-   "implied": 0.845,
-   "edge": 0.0,
-   "p": 0.845,
-   "key": "fc|2454293",
-   "match": "Sheva vs Yerema",
-   "start": "2026-12-29T02:34:00+00:00",
-   "league": "🎮⚽ FC 27 · Volta International A",
-   "sport": "🎮⚽",
-   "context": "EA FC Esoccer Battle Sheva vs Yerema (Volta International A): goles esperados 4.89-2.26, 1X2 84%/9%/7%. Sin cuotas de casa.",
-   "captured": "2026-12-29T01:32",
-   "version": "66bda8d",
-   "bajas": "",
-   "considered": true,
-   "placed": false,
-   "score": "7-7",
-   "result": false,
    "close_p": null,
    "logged": true
   },
@@ -40336,26 +40312,16 @@
    "start": "2027-01-01T02:48:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 124.417 partidos)",
-    "Goles esperados: Hyper 3.91 · Tesla 3.70",
-    "Ganador: Hyper 41% · empate 16% · Tesla 43%",
-    "Total: más de 7.5 goles 49% · menos 51%",
-    "Hándicap Hyper: −1.5 32% · −2.5 20%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Hyper ❌✅✅✅✅ | Tesla ✅❌❌❌❌",
-    "• Partidos: Hyper 1276 | Tesla 1919",
-    "• Liga: World Cup B",
-    "• Unibet: 1 3.00 · X 5.40 · 2 1.62 (sin margen 29%/16%/54%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 3.00 (+23%) · Paf España 3.00 (+23%)"
-   ],
    "context": "EA FC Esoccer Battle Hyper vs Tesla (World Cup B): goles esperados 3.91-3.70, 1X2 41%/16%/43%. Sin cuotas de casa.",
    "captured": "2027-01-01T02:32",
    "version": "a5a90c9",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "1-3",
+   "result": false,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -40371,26 +40337,16 @@
    "start": "2027-01-01T02:36:00+00:00",
    "league": "🎮⚽ FC 27 · World Cup B",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 124.417 partidos)",
-    "Goles esperados: Pavlinho19 3.18 · Hyper 3.14",
-    "Ganador: Pavlinho19 45% · empate 18% · Hyper 37%",
-    "Total: más de 6.5 goles 44% · menos 56%",
-    "Hándicap Pavlinho19: −1.5 28% · −2.5 16%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Pavlinho19 ❌✅❌✅✅ | Hyper ❌✅✅✅✅",
-    "• Partidos: Pavlinho19 1722 | Hyper 1276",
-    "• Liga: World Cup B",
-    "• Unibet: 1 1.65 · X 4.40 · 2 3.20 (sin margen 53%/20%/27%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 3.20 (+19%) · Paf España 3.20 (+19%)"
-   ],
    "context": "EA FC Esoccer Battle Pavlinho19 vs Hyper (World Cup B): goles esperados 3.18-3.14, 1X2 45%/18%/37%. Sin cuotas de casa.",
    "captured": "2027-01-01T02:32",
    "version": "a5a90c9",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "2-3",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -40406,23 +40362,118 @@
    "start": "2027-01-01T02:44:00+00:00",
    "league": "🎮⚽ FC 27 · LaLiga 2x6",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 124.417 partidos)",
-    "Goles esperados: nicky 4.61 · rostyk 4.68",
-    "Ganador: nicky 37% · empate 15% · rostyk 49%",
-    "Total: más de 9.5 goles 45% · menos 55%",
-    "Hándicap rostyk: −1.5 32% · −2.5 21%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: nicky ✅➖✅❌✅ | rostyk ❌❌❌❌❌",
-    "• Partidos: nicky 675 | rostyk 620",
-    "• Liga: LaLiga 2x6",
-    "• Unibet: 1 1.78 · X 7.00 · 2 2.30 (sin margen 49%/13%/38%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 2.30 (+12%) · Paf España 2.30 (+12%)"
-   ],
    "context": "EA FC Esoccer Battle nicky vs rostyk (LaLiga 2x6): goles esperados 4.61-4.68, 1X2 37%/15%/49%. Sin cuotas de casa.",
    "captured": "2027-01-01T02:32",
    "version": "a5a90c9",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "score": "3-7",
+   "result": true,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "H",
+   "pick": "Taz",
+   "odds": 3.65,
+   "book": "Unibet",
+   "implied": 0.241,
+   "edge": 0.312,
+   "sin_stake": true,
+   "p": 0.359,
+   "key": "fc|2460281",
+   "match": "Taz vs Tesla",
+   "start": "2027-01-01T03:20:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 124.440 partidos)",
+    "Goles esperados: Taz 3.60 · Tesla 3.76",
+    "Ganador: Taz 36% · empate 17% · Tesla 47%",
+    "Total: más de 7.5 goles 46% · menos 54%",
+    "Hándicap Tesla: −1.5 31% · −2.5 19%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Taz ❌✅✅✅❌ | Tesla ❌❌❌➖✅",
+    "• Partidos: Taz 1866 | Tesla 1921",
+    "• Liga: Champions League B",
+    "• Unibet: 1 3.65 · X 4.10 · 2 1.61 (sin margen 24%/21%/55%) · ventaja +31%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 3.65 (+31%) · Paf España 3.65 (+31%)"
+   ],
+   "context": "EA FC Esoccer Battle Taz vs Tesla (Champions League B): goles esperados 3.60-3.76, 1X2 36%/17%/47%. Sin cuotas de casa.",
+   "captured": "2027-01-01T03:01",
+   "version": "ca29e99",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "rostyk",
+   "odds": 2.0,
+   "book": "Unibet",
+   "implied": 0.439,
+   "edge": 0.188,
+   "sin_stake": true,
+   "p": 0.594,
+   "key": "fc|2460417",
+   "match": "k0mych vs rostyk",
+   "start": "2027-01-01T03:02:00+00:00",
+   "league": "🎮⚽ FC 27 · LaLiga 2x6",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 124.440 partidos)",
+    "Goles esperados: k0mych 4.26 · rostyk 5.15",
+    "Ganador: k0mych 27% · empate 14% · rostyk 59%",
+    "Total: más de 9.5 goles 47% · menos 53%",
+    "Hándicap rostyk: −1.5 42% · −2.5 30%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: k0mych ➖✅✅✅✅ | rostyk ❌❌❌❌✅",
+    "• Partidos: k0mych 661 | rostyk 621",
+    "• Liga: LaLiga 2x6",
+    "• Unibet: 1 1.92 · X 8.50 · 2 2.00 (sin margen 46%/10%/44%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 2.00 (+19%) · Paf España 2.00 (+19%)"
+   ],
+   "context": "EA FC Esoccer Battle k0mych vs rostyk (LaLiga 2x6): goles esperados 4.26-5.15, 1X2 27%/14%/59%. Sin cuotas de casa.",
+   "captured": "2027-01-01T03:01",
+   "version": "ca29e99",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "D",
+   "pick": "Empate",
+   "odds": 7.5,
+   "book": "Unibet",
+   "implied": 0.117,
+   "edge": 0.119,
+   "sin_stake": true,
+   "p": 0.149,
+   "key": "fc|2460418",
+   "match": "k0mych vs nicky",
+   "start": "2027-01-01T03:20:00+00:00",
+   "league": "🎮⚽ FC 27 · LaLiga 2x6",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 124.440 partidos)",
+    "Goles esperados: k0mych 4.06 · nicky 4.68",
+    "Ganador: k0mych 33% · empate 15% · nicky 52%",
+    "Total: más de 8.5 goles 51% · menos 49%",
+    "Hándicap nicky: −1.5 38% · −2.5 26%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: k0mych ➖✅✅✅✅ | nicky ✅❌✅❌❌",
+    "• Partidos: k0mych 661 | nicky 677",
+    "• Liga: LaLiga 2x6",
+    "• Unibet: 1 2.23 · X 7.50 · 2 1.80 (sin margen 39%/12%/49%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 7.50 (+12%) · Paf España 7.50 (+12%)"
+   ],
+   "context": "EA FC Esoccer Battle k0mych vs nicky (LaLiga 2x6): goles esperados 4.06-4.68, 1X2 33%/15%/52%. Sin cuotas de casa.",
+   "captured": "2027-01-01T03:01",
+   "version": "ca29e99",
    "bajas": "",
    "considered": true,
    "placed": false
@@ -45125,7 +45176,8 @@
      "line": 2.5,
      "text": "Más de 2.5 goles"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "SP2|2027-01-02|Girona|Sabadell": {
    "match": "Girona vs Sabadell",
@@ -45724,7 +45776,8 @@
      "line": 2.5,
      "text": "Menos de 2.5 goles"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "SP1|2027-01-02|Sociedad|Osasuna": {
    "match": "Sociedad vs Osasuna",
@@ -45860,7 +45913,8 @@
      "line": 12.5,
      "text": "Menos de 12.5 faltas de Sociedad"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "SP2|2027-01-02|Valladolid|Burgos": {
    "match": "Valladolid vs Burgos",
@@ -46012,7 +46066,8 @@
      "line": 14.5,
      "text": "Menos de 14.5 faltas de Valladolid"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "F2|2027-01-02|Clermont|Pau FC": {
    "match": "Clermont vs Pau FC",
@@ -46382,7 +46437,8 @@
      "line": 29.5,
      "text": "Más de 29.5 faltas"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "F2|2027-01-02|Grenoble|Sochaux": {
    "match": "Grenoble vs Sochaux",
@@ -47013,7 +47069,8 @@
      "line": 2.5,
      "text": "Más de 2.5 goles"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "F1|2027-01-02|Monaco|Nice": {
    "match": "Monaco vs Nice",
@@ -51736,7 +51793,7 @@
    ]
   }
  },
- "combo_sent": "2026-12-31T23:59:56.331332+00:00",
+ "combo_sent": "2027-01-01T03:01:23.426587+00:00",
  "fc_sim_sent": "2026-12-31T23:59:55.245703+00:00",
  "fc_sim_n": 8664,
  "kambi_ok": [
@@ -51838,7 +51895,7 @@
   "SP1|2027-01-03|Celta|La Coruna",
   "P1|2027-01-03|Guimaraes|Rio Ave"
  ],
- "paper_sent": "2026-12-31T02:49:40.187706+00:00",
+ "paper_sent": "2027-01-01T03:01:23.302566+00:00",
  "sgp_res_n": 2861,
  "nba_props_ok": [
   "nba|2026-11-18|LA Clippers|Utah Jazz",
