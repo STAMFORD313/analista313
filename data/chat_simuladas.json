@@ -6979,7 +6979,9 @@
     "away": "Charlton Athletic",
     "txt": "Más de 3.5 tarjetas",
     "odds": 2.15,
-    "p": 0.4748679841290694
+    "p": 0.4748679841290694,
+    "ok": false,
+    "por": "hubo 1 tarjetas"
    },
    {
     "code": "I1",
@@ -7003,9 +7005,9 @@
   "odds": 9.87,
   "p": 0.10934750508752661,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  },
  {
   "id": "20270101104053194438",
