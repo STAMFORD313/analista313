@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 01/01/2027 09:58 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/01/2027 10:05 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Bomb1to vs Wboy — 01/01 · 10:07
 
@@ -39,6 +39,25 @@ Hándicap zoyir: −1.5 42% · −2.5 29%
 • Liga: Champions League A 2x6  
 • Unibet: 1 2.28 · X 4.75 · 2 2.02 (sin margen 38%/18%/43%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.02 (+16%) · Paf España 2.02 (+16%)  
+
+## imagin vs believer — 01/01 · 10:14
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana imagin** @ **1.35** (Unibet) · prob 81% vs casas 64% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 124.733 partidos)  
+Goles esperados: imagin 7.11 · believer 3.94  
+Ganador: imagin 81% · empate 8% · believer 11%  
+Total: más de 11.5 goles 42% · menos 58%  
+Hándicap imagin: −1.5 68% · −2.5 57%  
+🔎 **Claves**  
+• Forma: imagin ✅✅✅✅❌ | believer ❌❌❌✅❌  
+• Partidos: imagin 888 | believer 1760  
+• Liga: Champions League A 2x6  
+• Unibet: 1 1.35 · X 6.75 · 2 3.80 (sin margen 64%/13%/23%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.35 (+9%) · Paf España 1.35 (+9%)  
 
 ## Gaga vs Bjela — 01/01 · 10:16
 

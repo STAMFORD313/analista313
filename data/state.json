@@ -896,9 +896,30 @@
   "wta|2027-01-03|Marco Trungelliti|Max Purcell",
   "wta|2027-01-03|SoonWoo Kwon|Henrique Rocha",
   "wta|2027-01-03|Aidan Mayo|Benjamin Bonzi",
-  "fc|2449277",
-  "fc|2449975",
-  "fc|2448926",
+  "atp|2027-01-02|Toby Samuel|Stefano Travaglia",
+  "atp|2027-01-02|Marco Trungelliti|Max Purcell",
+  "atp|2027-01-02|SoonWoo Kwon|Henrique Rocha",
+  "atp|2027-01-02|Jacob Fearnley|Alexandre Muller",
+  "atp|2027-01-02|Zachary Svajda|Grigor Dimitrov",
+  "atp|2027-01-02|Cruz Hewitt|Bu Yunchaokete",
+  "atp|2027-01-02|Dane Sweeny|Lloyd Harris",
+  "atp|2027-01-02|Aidan Mayo|Benjamin Bonzi",
+  "atp|2027-01-02|Borna Gojo|Otto Virtanen",
+  "atp|2027-01-02|Sho Shimabukuro|Nishesh Basavareddy",
+  "atp|2027-01-02|Ethan Quinn|Casey Hoole",
+  "atp|2027-01-02|Titouan Droguet|Philip Sekulic",
+  "wta|2027-01-02|Toby Samuel|Stefano Travaglia",
+  "wta|2027-01-02|Marco Trungelliti|Max Purcell",
+  "wta|2027-01-02|SoonWoo Kwon|Henrique Rocha",
+  "wta|2027-01-02|Jacob Fearnley|Alexandre Muller",
+  "wta|2027-01-02|Zachary Svajda|Grigor Dimitrov",
+  "wta|2027-01-02|Cruz Hewitt|Bu Yunchaokete",
+  "wta|2027-01-02|Dane Sweeny|Lloyd Harris",
+  "wta|2027-01-02|Aidan Mayo|Benjamin Bonzi",
+  "wta|2027-01-02|Borna Gojo|Otto Virtanen",
+  "wta|2027-01-02|Sho Shimabukuro|Nishesh Basavareddy",
+  "wta|2027-01-02|Ethan Quinn|Casey Hoole",
+  "wta|2027-01-02|Titouan Droguet|Philip Sekulic",
   "fc|2450073",
   "fc|2449113",
   "fc|2448930",
@@ -1896,33 +1917,12 @@
   "fc|2461669",
   "fc|2461776",
   "fc|2461672",
-  "atp|2027-01-02|Toby Samuel|Stefano Travaglia",
-  "atp|2027-01-02|Marco Trungelliti|Max Purcell",
-  "atp|2027-01-02|SoonWoo Kwon|Henrique Rocha",
-  "atp|2027-01-02|Jacob Fearnley|Alexandre Muller",
-  "atp|2027-01-02|Zachary Svajda|Grigor Dimitrov",
-  "atp|2027-01-02|Cruz Hewitt|Bu Yunchaokete",
-  "atp|2027-01-02|Dane Sweeny|Lloyd Harris",
-  "atp|2027-01-02|Aidan Mayo|Benjamin Bonzi",
-  "atp|2027-01-02|Borna Gojo|Otto Virtanen",
-  "atp|2027-01-02|Sho Shimabukuro|Nishesh Basavareddy",
-  "atp|2027-01-02|Ethan Quinn|Casey Hoole",
-  "atp|2027-01-02|Titouan Droguet|Philip Sekulic",
-  "wta|2027-01-02|Toby Samuel|Stefano Travaglia",
-  "wta|2027-01-02|Marco Trungelliti|Max Purcell",
-  "wta|2027-01-02|SoonWoo Kwon|Henrique Rocha",
-  "wta|2027-01-02|Jacob Fearnley|Alexandre Muller",
-  "wta|2027-01-02|Zachary Svajda|Grigor Dimitrov",
-  "wta|2027-01-02|Cruz Hewitt|Bu Yunchaokete",
-  "wta|2027-01-02|Dane Sweeny|Lloyd Harris",
-  "wta|2027-01-02|Aidan Mayo|Benjamin Bonzi",
-  "wta|2027-01-02|Borna Gojo|Otto Virtanen",
-  "wta|2027-01-02|Sho Shimabukuro|Nishesh Basavareddy",
-  "wta|2027-01-02|Ethan Quinn|Casey Hoole",
-  "wta|2027-01-02|Titouan Droguet|Philip Sekulic",
   "fc|2461779",
   "fc|2461674",
-  "fc|2461463"
+  "fc|2461463",
+  "fc|2461673",
+  "fc|2461997",
+  "fc|2461999"
  ],
  "signals": [
   {
@@ -40617,6 +40617,41 @@
    "bajas": "",
    "considered": true,
    "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "imagin",
+   "odds": 1.35,
+   "book": "Unibet",
+   "implied": 0.643,
+   "edge": 0.095,
+   "sin_stake": true,
+   "p": 0.811,
+   "key": "fc|2461673",
+   "match": "imagin vs believer",
+   "start": "2027-01-01T09:14:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League A 2x6",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 124.733 partidos)",
+    "Goles esperados: imagin 7.11 · believer 3.94",
+    "Ganador: imagin 81% · empate 8% · believer 11%",
+    "Total: más de 11.5 goles 42% · menos 58%",
+    "Hándicap imagin: −1.5 68% · −2.5 57%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: imagin ✅✅✅✅❌ | believer ❌❌❌✅❌",
+    "• Partidos: imagin 888 | believer 1760",
+    "• Liga: Champions League A 2x6",
+    "• Unibet: 1 1.35 · X 6.75 · 2 3.80 (sin margen 64%/13%/23%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.",
+    "• En España: LeoVegas España 1.35 (+9%) · Paf España 1.35 (+9%)"
+   ],
+   "context": "EA FC Esoccer Battle imagin vs believer (Champions League A 2x6): goles esperados 7.11-3.94, 1X2 81%/8%/11%. Sin cuotas de casa.",
+   "captured": "2027-01-01T09:05",
+   "version": "fae8591",
+   "bajas": "",
+   "considered": true,
+   "placed": false
   }
  ],
  "bank": {
@@ -50364,7 +50399,8 @@
      "line": 2.5,
      "text": "Menos de 2.5 goles"
     }
-   ]
+   ],
+   "anunciada": true
   },
   "SP1|2027-01-03|Malaga|Elche": {
    "match": "Malaga vs Elche",
@@ -51939,7 +51975,7 @@
    ]
   }
  },
- "combo_sent": "2027-01-01T06:02:40.901875+00:00",
+ "combo_sent": "2027-01-01T09:05:20.090081+00:00",
  "fc_sim_sent": "2027-01-01T06:02:40.010722+00:00",
  "fc_sim_n": 8700,
  "kambi_ok": [
@@ -52345,6 +52381,6 @@
   "nba|2027-01-01|Washington Wizards|San Antonio Spurs",
   "nba|2027-01-02|Toronto Raptors|LA Clippers"
  ],
- "radar_date": "2026-12-31",
+ "radar_date": "2027-01-01",
  "sgp_res_sent": "2026-12-31T11:25:20.088276+00:00"
 }
