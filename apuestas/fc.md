@@ -1,24 +1,44 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 01/01/2027 02:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/01/2027 02:28 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## v1zzy vs goldfer — 01/01 · 02:27
+## Hyper vs Pavlinho19 — 01/01 · 02:36
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana goldfer** @ **1.23** (cuota justa (sin casa)) · prob 81% vs casas 81% · ventaja +0%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Hyper** @ **3.30** (Unibet) · prob 37% vs casas 27% · ventaja +21%
 
-- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+- ✅ Valor: ventaja +21% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 124.335 partidos)  
-Goles esperados: v1zzy 1.40 · goldfer 3.32  
-Ganador: v1zzy 7% · empate 12% · goldfer 81%  
-Total: más de 4.5 goles 51% · menos 49%  
-Hándicap goldfer: −1.5 57% · −2.5 38%  
+📊 **Escenarios** (Poisson por jugador, 124.376 partidos)  
+Goles esperados: Hyper 3.14 · Pavlinho19 3.21  
+Ganador: Hyper 37% · empate 18% · Pavlinho19 45%  
+Total: más de 6.5 goles 45% · menos 55%  
+Hándicap Pavlinho19: −1.5 28% · −2.5 16%  
 🔎 **Claves**  
-• Forma: v1zzy ❌✅➖❌❌ | goldfer ✅✅✅✅✅  
-• Partidos: v1zzy 470 | goldfer 1081  
-• Liga: Champions League B  
-• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+• Forma: Hyper ✅➖✅✅❌ | Pavlinho19 ❌✅❌✅❌  
+• Partidos: Hyper 1272 | Pavlinho19 1718  
+• Liga: World Cup B  
+• Unibet: 1 3.30 · X 4.70 · 2 1.61 (sin margen 27%/19%/55%) · ventaja +21%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.30 (+21%) · Paf España 3.30 (+21%)  
+
+## Tesla vs Hyper — 01/01 · 02:48
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Hyper** @ **3.25** (Unibet) · prob 38% vs casas 27% · ventaja +23%
+
+- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 124.376 partidos)  
+Goles esperados: Tesla 3.85 · Hyper 3.85  
+Ganador: Tesla 46% · empate 16% · Hyper 38%  
+Total: más de 7.5 goles 50% · menos 50%  
+Hándicap Hyper: −1.5 29% · −2.5 18%  
+🔎 **Claves**  
+• Forma: Tesla ✅❌❌✅✅ | Hyper ✅➖✅✅❌  
+• Partidos: Tesla 1915 | Hyper 1272  
+• Liga: World Cup B  
+• Unibet: 1 1.47 · X 6.00 · 2 3.25 (sin margen 59%/14%/27%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.25 (+23%) · Paf España 3.25 (+23%)  
 
 ## kkikus vs goldfer — 01/01 · 02:51
 
