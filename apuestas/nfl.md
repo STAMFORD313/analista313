@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 01/01/2027 21:38 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Georgia Bulldogs vs BYU Cougars — 01/01 · 22:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 49.5 puntos** @ **1.91** (DraftKings) · prob 54% vs casas 50% · ventaja +3%
-
-- ❌ Valor: ventaja +3% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **52.9** puntos · línea 49.5  
-Más 54% · Menos 46%  
-🔎 **Claves**  
-• Forma: Georgia Bulldogs ✅✅✅❌✅ | BYU Cougars ✅✅❌✅✅  
-• H2H: sin precedentes  
-• Bajas: Georgia Bulldogs: sin bajas; BYU Cougars: sin bajas  
-
-## Georgia Bulldogs vs BYU Cougars — 01/01 · 22:00
-
-👀 candidata · 🏈 NCAA Football · **Georgia Bulldogs -17.5** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Georgia Bulldogs cubre -17.5 con prob. 49% (casas 49%)  
-🔎 **Claves**  
-• Forma: Georgia Bulldogs ✅✅✅❌✅ | BYU Cougars ✅✅❌✅✅  
-• H2H: sin precedentes  
-• Bajas: Georgia Bulldogs: sin bajas; BYU Cougars: sin bajas  
-
-## Georgia Bulldogs vs BYU Cougars — 01/01 · 22:00
-
-👀 candidata · 🏈 NCAA Football · **Gana Georgia Bulldogs** @ **1.11** (DraftKings) · prob 86% vs casas 86% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.483 partidos y bajas)  
-Gana Georgia Bulldogs 77% · Gana BYU Cougars 23%  
-Casas: Georgia Bulldogs 86% · BYU Cougars 14%  
-Hándicap UGA -17.5 · Total puntos 49.5  
-🔎 **Claves**  
-• Forma: Georgia Bulldogs ✅✅✅❌✅ | BYU Cougars ✅✅❌✅✅  
-• H2H: sin precedentes  
-• Bajas: Georgia Bulldogs: sin bajas; BYU Cougars: sin bajas  
-• Favorito de las casas: Georgia Bulldogs @ 1.11  
+Actualizado 01/01/2027 22:08 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Wake Forest Demon Deacons vs Texas Longhorns — 02/01 · 02:00
 
