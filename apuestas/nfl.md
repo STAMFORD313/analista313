@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 01/01/2027 01:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/01/2027 02:00 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Cincinnati Bengals vs Baltimore Ravens — 01/01 · 02:15
 
