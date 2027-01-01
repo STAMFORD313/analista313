@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 01/01/2027 14:36 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/01/2027 15:06 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Gaga vs Bjela — 01/01 · 14:46
+## SPACE vs v1nn — 01/01 · 15:16
 
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana Bjela** @ **2.38** (Unibet) · prob 50% vs casas 36% · ventaja +18%
+👀 candidata · 🎮⚽ FC 27 · LaLiga · **Empate** @ **6.75** (Unibet) · prob 16% vs casas 13% · ventaja +12%
 
-- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 124.973 partidos)  
-Goles esperados: Gaga 1.95 · Bjela 2.50  
-Ganador: Gaga 29% · empate 22% · Bjela 50%  
-Total: más de 4.5 goles 46% · menos 54%  
-Hándicap Bjela: −1.5 32% · −2.5 17%  
-🔎 **Claves**  
-• Forma: Gaga ✅✅❌✅❌ | Bjela ❌✅✅✅➖  
-• Partidos: Gaga 1808 | Bjela 1489  
-• Liga: FA Cup  
-• Unibet: 1 2.25 · X 3.45 · 2 2.38 (sin margen 38%/25%/36%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.38 (+18%) · Paf España 2.38 (+18%)  
-
-## Lufy vs steeffant — 01/01 · 14:48
-
-👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana Lufy** @ **3.70** (Unibet) · prob 32% vs casas 23% · ventaja +18%
-
-- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 124.973 partidos)  
-Goles esperados: Lufy 4.58 · steeffant 5.18  
-Ganador: Lufy 32% · empate 14% · steeffant 54%  
-Total: más de 9.5 goles 51% · menos 49%  
-Hándicap steeffant: −1.5 38% · −2.5 27%  
-🔎 **Claves**  
-• Forma: Lufy ❌✅❌✅✅ | steeffant ✅❌❌✅✅  
-• Partidos: Lufy 1497 | steeffant 1504  
-• Liga: International A 2x6  
-• Unibet: 1 3.70 · X 7.00 · 2 1.35 (sin margen 23%/12%/64%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.70 (+18%) · Paf España 3.70 (+18%)  
-
-## Shinobu vs Passion — 01/01 · 14:52
-
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Empate** @ **7.00** (Unibet) · prob 16% vs casas 12% · ventaja +15%
-
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 124.973 partidos)  
-Goles esperados: Shinobu 2.75 · Passion 3.79  
-Ganador: Shinobu 24% · empate 16% · Passion 59%  
-Total: más de 6.5 goles 48% · menos 52%  
-Hándicap Passion: −1.5 42% · −2.5 28%  
+📊 **Escenarios** (Poisson por jugador, 125.001 partidos)  
+Goles esperados: SPACE 2.71 · v1nn 3.72  
+Ganador: SPACE 24% · empate 17% · v1nn 60%  
+Total: más de 6.5 goles 46% · menos 54%  
+Hándicap v1nn: −1.5 42% · −2.5 27%  
 🔎 **Claves**  
-• Forma: Shinobu ❌❌❌❌✅ | Passion ❌✅✅✅❌  
-• Partidos: Shinobu 2675 | Passion 415  
-• Liga: Eredivisie  
-• Unibet: 1 2.60 · X 7.00 · 2 1.62 (sin margen 34%/12%/54%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.00 (+15%) · Paf España 7.00 (+15%)  
+• Forma: SPACE ✅✅✅✅❌ | v1nn ❌❌❌✅❌  
+• Partidos: SPACE 894 | v1nn 1657  
+• Liga: LaLiga  
+• Unibet: 1 3.20 · X 6.75 · 2 1.45 (sin margen 27%/13%/60%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.75 (+11%) · Paf España 6.75 (+11%)  
+
+## Lufy vs trisedmice — 01/01 · 15:24
+
+👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Empate** @ **8.50** (Unibet) · prob 15% vs casas 10% · ventaja +25%
+
+- ✅ Valor: ventaja +25% (mín. 15% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 125.001 partidos)  
+Goles esperados: Lufy 3.36 · trisedmice 4.49  
+Ganador: Lufy 24% · empate 15% · trisedmice 62%  
+Total: más de 7.5 goles 53% · menos 47%  
+Hándicap trisedmice: −1.5 44% · −2.5 31%  
+🔎 **Claves**  
+• Forma: Lufy ❌✅✅✅✅ | trisedmice ✅➖❌❌❌  
+• Partidos: Lufy 1499 | trisedmice 613  
+• Liga: International A 2x6  
+• Unibet: 1 4.10 · X 8.50 · 2 1.27 (sin margen 21%/10%/69%) · ventaja +25%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 8.50 (+25%) · Paf España 8.50 (+25%)  
+
+## Lumix vs Tesla — 01/01 · 15:34
+
+👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana Lumix** @ **2.75** (Unibet) · prob 41% vs casas 32% · ventaja +12%
+
+- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 125.001 partidos)  
+Goles esperados: Lumix 3.10 · Tesla 3.03  
+Ganador: Lumix 41% · empate 19% · Tesla 41%  
+Total: más de 6.5 goles 42% · menos 58%  
+Hándicap Lumix: −1.5 28% · −2.5 16%  
+🔎 **Claves**  
+• Forma: Lumix ✅✅❌➖➖ | Tesla ✅❌✅➖❌  
+• Partidos: Lumix 1806 | Tesla 1929  
+• Liga: Serie A  
+• Unibet: 1 2.75 · X 3.70 · 2 1.94 (sin margen 32%/24%/45%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.75 (+12%) · Paf España 2.75 (+12%)  
 
