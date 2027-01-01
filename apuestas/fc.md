@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 01/01/2027 00:59 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Taz vs Totti — 01/01 · 01:02
-
-👀 candidata · 🎮⚽ FC 27 · Premier League · **Gana Totti** @ **3.05** (Unibet) · prob 37% vs casas 29% · ventaja +12%
-
-- ✅ Valor: ventaja +12% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 124.311 partidos)  
-Goles esperados: Taz 3.42 · Totti 3.27  
-Ganador: Taz 46% · empate 18% · Totti 37%  
-Total: más de 6.5 goles 50% · menos 50%  
-Hándicap Taz: −1.5 30% · −2.5 18%  
-🔎 **Claves**  
-• Forma: Taz ❌✅❌➖❌ | Totti ❌❌✅✅➖  
-• Partidos: Taz 1854 | Totti 1851  
-• Liga: Premier League  
-• Unibet: 1 1.65 · X 4.80 · 2 3.05 (sin margen 53%/18%/29%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.05 (+12%) · Paf España 3.05 (+12%)  
-
-## rostyk vs k0mych — 01/01 · 01:06
-
-👀 candidata · 🎮⚽ FC 27 · Argentina Super League 2x6 · **Empate** @ **9.50** (Unibet) · prob 12% vs casas 9% · ventaja +15%
-
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 124.311 partidos)  
-Goles esperados: rostyk 5.47 · k0mych 3.88  
-Ganador: rostyk 69% · empate 12% · k0mych 19%  
-Total: más de 9.5 goles 46% · menos 54%  
-Hándicap rostyk: −1.5 51% · −2.5 38%  
-🔎 **Claves**  
-• Forma: rostyk ✅❌❌✅✅ | k0mych ❌✅❌❌❌  
-• Partidos: rostyk 614 | k0mych 655  
-• Liga: Argentina Super League 2x6  
-• Unibet: 1 1.46 · X 9.50 · 2 2.80 (sin margen 60%/9%/31%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 9.50 (+15%) · Paf España 9.50 (+15%)  
+Actualizado 01/01/2027 01:30 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## ssstasonn vs goldfer — 01/01 · 01:53
 
@@ -56,5 +18,59 @@ Hándicap goldfer: −1.5 69% · −2.5 52%
 • Forma: ssstasonn ❌❌➖❌❌ | goldfer ✅✅➖➖✅  
 • Partidos: ssstasonn 1724 | goldfer 1076  
 • Liga: Serie A  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## v1zzy vs goldfer — 01/01 · 02:27
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana goldfer** @ **1.23** (cuota justa (sin casa)) · prob 81% vs casas 81% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 124.335 partidos)  
+Goles esperados: v1zzy 1.40 · goldfer 3.32  
+Ganador: v1zzy 7% · empate 12% · goldfer 81%  
+Total: más de 4.5 goles 51% · menos 49%  
+Hándicap goldfer: −1.5 57% · −2.5 38%  
+🔎 **Claves**  
+• Forma: v1zzy ❌✅➖❌❌ | goldfer ✅✅✅✅✅  
+• Partidos: v1zzy 470 | goldfer 1081  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## kkikus vs goldfer — 01/01 · 02:51
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana goldfer** @ **1.18** (cuota justa (sin casa)) · prob 85% vs casas 85% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 124.335 partidos)  
+Goles esperados: kkikus 1.63 · goldfer 4.04  
+Ganador: kkikus 6% · empate 10% · goldfer 85%  
+Total: más de 5.5 goles 50% · menos 50%  
+Hándicap goldfer: −1.5 64% · −2.5 47%  
+🔎 **Claves**  
+• Forma: kkikus ❌❌❌➖✅ | goldfer ✅✅✅✅✅  
+• Partidos: kkikus 2006 | goldfer 1081  
+• Liga: Champions League B  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## goldfer vs ssstasonn — 01/01 · 03:03
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana goldfer** @ **1.14** (cuota justa (sin casa)) · prob 87% vs casas 87% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 124.335 partidos)  
+Goles esperados: goldfer 4.06 · ssstasonn 1.40  
+Ganador: goldfer 87% · empate 8% · ssstasonn 4%  
+Total: más de 5.5 goles 46% · menos 54%  
+Hándicap goldfer: −1.5 68% · −2.5 51%  
+🔎 **Claves**  
+• Forma: goldfer ✅✅✅✅✅ | ssstasonn ✅✅❌✅➖  
+• Partidos: goldfer 1081 | ssstasonn 1730  
+• Liga: Champions League B  
 • Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
