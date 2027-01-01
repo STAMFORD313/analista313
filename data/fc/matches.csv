@@ -124392,3 +124392,27 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2459576,2027-01-01T01:49:00Z,266880,Volta International A,Kostolom89,Senya,5.0,3.0
 2459821,2027-01-01T01:40:00Z,266894,Champions League A,R0ge,RossFCDK,5.0,1.0
 2459822,2027-01-01T01:40:00Z,266894,Champions League A,JKey,Inquisitor,1.0,4.0
+2460271,2027-01-01T02:00:00Z,266915,World Cup B,Tesla,Taz,3.0,5.0
+2460272,2027-01-01T02:00:00Z,266915,World Cup B,Totti,Hyper,0.0,2.0
+2460273,2027-01-01T02:12:00Z,266915,World Cup B,Taz,Totti,4.0,2.0
+2460274,2027-01-01T02:12:00Z,266915,World Cup B,Pavlinho19,Tesla,4.0,1.0
+2460047,2027-01-01T01:51:00Z,266906,Champions League B,kkikus,goldfer,2.0,3.0
+2460048,2027-01-01T01:51:00Z,266906,Champions League B,Simaponika,v1zzy,3.0,1.0
+2460049,2027-01-01T02:03:00Z,266906,Champions League B,v1zzy,kkikus,2.0,1.0
+2460050,2027-01-01T02:03:00Z,266906,Champions League B,goldfer,ssstasonn,3.0,1.0
+2460051,2027-01-01T02:15:00Z,266906,Champions League B,v1zzy,ssstasonn,4.0,0.0
+2460052,2027-01-01T02:15:00Z,266906,Champions League B,Simaponika,kkikus,1.0,2.0
+2459577,2027-01-01T01:58:00Z,266880,Volta International A,Senya,Andrew,3.0,1.0
+2459578,2027-01-01T01:58:00Z,266880,Volta International A,Sheva,Stasyan,6.0,5.0
+2459579,2027-01-01T02:07:00Z,266880,Volta International A,Stasyan,Senya,1.0,3.0
+2459580,2027-01-01T02:07:00Z,266880,Volta International A,Andrew,Kostolom89,1.0,3.0
+2459581,2027-01-01T02:16:00Z,266880,Volta International A,Kostolom89,Stasyan,6.0,3.0
+2459582,2027-01-01T02:16:00Z,266880,Volta International A,Senya,Sheva,4.0,3.0
+2459823,2027-01-01T01:52:00Z,266894,Champions League A,Inquisitor,R0ge,3.0,2.0
+2459824,2027-01-01T01:52:00Z,266894,Champions League A,RossFCDK,Kray,2.0,4.0
+2459825,2027-01-01T02:04:00Z,266894,Champions League A,Kray,Inquisitor,3.0,1.0
+2459826,2027-01-01T02:04:00Z,266894,Champions League A,R0ge,JKey,0.0,2.0
+2459827,2027-01-01T02:16:00Z,266894,Champions League A,JKey,Kray,4.0,7.0
+2459828,2027-01-01T02:16:00Z,266894,Champions League A,Inquisitor,RossFCDK,5.0,3.0
+2460413,2027-01-01T01:50:00Z,266926,LaLiga 2x6,rostyk,nicky,1.0,4.0
+2460414,2027-01-01T02:08:00Z,266926,LaLiga 2x6,rostyk,k0mych,3.0,6.0
