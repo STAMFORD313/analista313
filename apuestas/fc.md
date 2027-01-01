@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 01/01/2027 18:38 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/01/2027 19:08 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Tesla vs Lumix — 01/01 · 18:44
+## hit vs lzrn — 01/01 · 19:14
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Lumix** @ **2.55** (Unibet) · prob 43% vs casas 34% · ventaja +9%
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana hit** @ **2.30** (Unibet) · prob 56% vs casas 38% · ventaja +30%
 
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Valor: ventaja +30% (mín. 16% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 125.183 partidos)  
-Goles esperados: Tesla 2.84 · Lumix 3.04  
-Ganador: Tesla 38% · empate 19% · Lumix 43%  
-Total: más de 5.5 goles 54% · menos 46%  
-Hándicap Lumix: −1.5 29% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 125.223 partidos)  
+Goles esperados: hit 3.34 · lzrn 2.48  
+Ganador: hit 56% · empate 18% · lzrn 26%  
+Total: más de 5.5 goles 53% · menos 47%  
+Hándicap hit: −1.5 39% · −2.5 24%  
 🔎 **Claves**  
-• Forma: Tesla ❌✅✅➖✅ | Lumix ✅✅➖❌✅  
-• Partidos: Tesla 1941 | Lumix 1818  
-• Liga: World Cup B  
-• Unibet: 1 2.00 · X 3.90 · 2 2.55 (sin margen 44%/22%/34%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+9%) · Paf España 2.55 (+9%)  
+• Forma: hit ❌❌✅➖✅ | lzrn ➖❌❌❌✅  
+• Partidos: hit 1256 | lzrn 1377  
+• Liga: Super Lig  
+• Unibet: 1 2.30 · X 3.30 · 2 2.40 (sin margen 38%/26%/36%) · ventaja +30%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.30 (+30%) · Paf España 2.30 (+30%)  
 
-## trisedmice vs Bosko — 01/01 · 19:02
+## lzrn vs Dicca — 01/01 · 19:26
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Empate** @ **7.50** (Unibet) · prob 15% vs casas 12% · ventaja +14%
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Dicca** @ **2.07** (Unibet) · prob 56% vs casas 42% · ventaja +17%
 
-- ✅ Valor: ventaja +14% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+- ✅ Valor: ventaja +17% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 125.143 partidos)  
-Goles esperados: trisedmice 3.92 · Bosko 2.52  
-Ganador: trisedmice 66% · empate 15% · Bosko 19%  
-Total: más de 6.5 goles 46% · menos 54%  
-Hándicap trisedmice: −1.5 48% · −2.5 32%  
+📊 **Escenarios** (Poisson por jugador, 125.223 partidos)  
+Goles esperados: lzrn 2.82 · Dicca 3.76  
+Ganador: lzrn 27% · empate 17% · Dicca 56%  
+Total: más de 6.5 goles 49% · menos 51%  
+Hándicap Dicca: −1.5 41% · −2.5 26%  
 🔎 **Claves**  
-• Forma: trisedmice ✅❌✅✅✅ | Bosko ❌❌❌➖❌  
-• Partidos: trisedmice 619 | Bosko 1174  
+• Forma: lzrn ➖❌❌❌✅ | Dicca ✅❌✅➖❌  
+• Partidos: lzrn 1377 | Dicca 1629  
+• Liga: Super Lig  
+• Unibet: 1 2.35 · X 4.20 · 2 2.07 (sin margen 37%/21%/42%) · ventaja +17%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.07 (+17%) · Paf España 2.07 (+17%)  
+
+## steeffant vs Lufy — 01/01 · 19:48
+
+👀 candidata · 🎮⚽ FC 27 · Champions League B 2x6 · **Gana Lufy** @ **3.75** (Unibet) · prob 31% vs casas 23% · ventaja +18%
+
+- ✅ Valor: ventaja +18% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 125.223 partidos)  
+Goles esperados: steeffant 5.23 · Lufy 4.60  
+Ganador: steeffant 55% · empate 14% · Lufy 31%  
+Total: más de 9.5 goles 52% · menos 48%  
+Hándicap steeffant: −1.5 39% · −2.5 27%  
+🔎 **Claves**  
+• Forma: steeffant ✅✅❌❌➖ | Lufy ❌➖✅❌✅  
+• Partidos: steeffant 1515 | Lufy 1509  
 • Liga: Champions League B 2x6  
-• Unibet: 1 1.25 · X 7.50 · 2 4.60 (sin margen 70%/12%/19%) · ventaja +14%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.50 (+14%) · Paf España 7.50 (+14%)  
-
-## Tesla vs w1nkos — 01/01 · 19:08
-
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Tesla** @ **2.00** (Unibet) · prob 55% vs casas 43% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 125.194 partidos)  
-Goles esperados: Tesla 4.00 · w1nkos 3.22  
-Ganador: Tesla 55% · empate 16% · w1nkos 29%  
-Total: más de 7.5 goles 43% · menos 57%  
-Hándicap Tesla: −1.5 39% · −2.5 26%  
-🔎 **Claves**  
-• Forma: Tesla ✅✅➖✅❌ | w1nkos ❌❌✅❌✅  
-• Partidos: Tesla 1942 | w1nkos 2052  
-• Liga: World Cup B  
-• Unibet: 1 2.00 · X 3.20 · 2 2.95 (sin margen 43%/27%/29%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.00 (+10%) · Paf España 2.00 (+10%)  
+• Unibet: 1 1.43 · X 5.30 · 2 3.75 (sin margen 61%/16%/23%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.75 (+18%) · Paf España 3.75 (+18%)  
 

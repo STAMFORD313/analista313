@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 01/01/2027 18:38 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/01/2027 19:08 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Leeds vs Everton — 01/01 · 21:00
 
