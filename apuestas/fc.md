@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 01/01/2027 17:36 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## kobak.jk vs astroboy — 01/01 · 17:38
-
-👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana astroboy** @ **1.26** (Unibet) · prob 87% vs casas 69% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 125.143 partidos)  
-Goles esperados: kobak.jk 1.73 · astroboy 4.85  
-Ganador: kobak.jk 5% · empate 8% · astroboy 87%  
-Total: más de 6.5 goles 49% · menos 51%  
-Hándicap astroboy: −1.5 73% · −2.5 58%  
-🔎 **Claves**  
-• Forma: kobak.jk ❌❌❌❌➖ | astroboy ✅✅✅✅✅  
-• Partidos: kobak.jk 597 | astroboy 457  
-• Liga: Eredivisie  
-• Unibet: 1 4.80 · X 6.75 · 2 1.26 (sin margen 18%/13%/69%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.26 (+10%) · Paf España 1.26 (+10%)  
+Actualizado 01/01/2027 18:06 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## lzrn vs hit — 01/01 · 18:14
 
@@ -39,6 +20,63 @@ Hándicap hit: −1.5 39% · −2.5 24%
 • Liga: Super Lig  
 • Unibet: 1 2.85 · X 3.05 · 2 2.10 (sin margen 30%/28%/41%) · ventaja +18%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.10 (+18%) · Paf España 2.10 (+18%)  
+
+## w1nkos vs Lumix — 01/01 · 18:20
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana Lumix** @ **2.08** (Unibet) · prob 55% vs casas 42% · ventaja +15%
+
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 125.165 partidos)  
+Goles esperados: w1nkos 2.53 · Lumix 3.40  
+Ganador: w1nkos 27% · empate 18% · Lumix 55%  
+Total: más de 5.5 goles 54% · menos 46%  
+Hándicap Lumix: −1.5 39% · −2.5 24%  
+🔎 **Claves**  
+• Forma: w1nkos ❌✅❌❌❌ | Lumix ✅✅✅➖❌  
+• Partidos: w1nkos 2049 | Lumix 1817  
+• Liga: World Cup B  
+• Unibet: 1 2.38 · X 4.00 · 2 2.08 (sin margen 37%/22%/42%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.08 (+15%) · Paf España 2.08 (+15%)  
+
+## Dicca vs lzrn — 01/01 · 18:26
+
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana Dicca** @ **2.16** (Unibet) · prob 56% vs casas 40% · ventaja +22%
+
+- ✅ Valor: ventaja +22% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 125.165 partidos)  
+Goles esperados: Dicca 3.85 · lzrn 2.90  
+Ganador: Dicca 56% · empate 17% · lzrn 27%  
+Total: más de 6.5 goles 51% · menos 49%  
+Hándicap Dicca: −1.5 41% · −2.5 27%  
+🔎 **Claves**  
+• Forma: Dicca ➖❌✅✅✅ | lzrn ➖✅❌❌➖  
+• Partidos: Dicca 1625 | lzrn 1373  
+• Liga: Super Lig  
+• Unibet: 1 2.16 · X 4.10 · 2 2.25 (sin margen 40%/21%/39%) · ventaja +22%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.16 (+21%) · Paf España 2.16 (+21%)  
+
+## hit vs chevare — 01/01 · 18:26
+
+👀 candidata · 🎮⚽ FC 27 · Super Lig · **Gana chevare** @ **2.88** (Unibet) · prob 38% vs casas 30% · ventaja +11%
+
+- ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 125.165 partidos)  
+Goles esperados: hit 2.89 · chevare 2.83  
+Ganador: hit 42% · empate 19% · chevare 38%  
+Total: más de 5.5 goles 51% · menos 49%  
+Hándicap hit: −1.5 27% · −2.5 15%  
+🔎 **Claves**  
+• Forma: hit ➖➖✅❌❌ | chevare ✅❌✅❌➖  
+• Partidos: hit 1252 | chevare 1326  
+• Liga: Super Lig  
+• Unibet: 1 2.04 · X 3.20 · 2 2.88 (sin margen 43%/27%/30%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.88 (+11%) · Paf España 2.88 (+11%)  
 
 ## trisedmice vs Bosko — 01/01 · 19:02
 

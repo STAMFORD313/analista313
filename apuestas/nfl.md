@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 01/01/2027 17:36 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Notre Dame Fighting Irish vs Iowa Hawkeyes — 01/01 · 18:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 43.5 puntos** @ **1.85** (DraftKings) · prob 57% vs casas 52% · ventaja +5%
-
-- ❌ Valor: ventaja +5% (mín. 7% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **48.6** puntos · línea 43.5  
-Más 57% · Menos 43%  
-🔎 **Claves**  
-• Forma: Notre Dame Fighting Irish ✅✅✅❌✅ | Iowa Hawkeyes ❌✅❌✅✅  
-• H2H: sin precedentes  
-• Bajas: Notre Dame Fighting Irish: sin bajas; Iowa Hawkeyes: sin bajas  
-
-## Notre Dame Fighting Irish vs Iowa Hawkeyes — 01/01 · 18:00
-
-👀 candidata · 🏈 NCAA Football · **Notre Dame Fighting Irish -10** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Notre Dame Fighting Irish cubre -10 con prob. 51% (casas 51%)  
-🔎 **Claves**  
-• Forma: Notre Dame Fighting Irish ✅✅✅❌✅ | Iowa Hawkeyes ❌✅❌✅✅  
-• H2H: sin precedentes  
-• Bajas: Notre Dame Fighting Irish: sin bajas; Iowa Hawkeyes: sin bajas  
-
-## Notre Dame Fighting Irish vs Iowa Hawkeyes — 01/01 · 18:00
-
-👀 candidata · 🏈 NCAA Football · **Gana Notre Dame Fighting Irish** @ **1.25** (DraftKings) · prob 77% vs casas 77% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.483 partidos y bajas)  
-Gana Notre Dame Fighting Irish 74% · Gana Iowa Hawkeyes 26%  
-Casas: Notre Dame Fighting Irish 77% · Iowa Hawkeyes 23%  
-Hándicap ND -10 · Total puntos 43.5  
-🔎 **Claves**  
-• Forma: Notre Dame Fighting Irish ✅✅✅❌✅ | Iowa Hawkeyes ❌✅❌✅✅  
-• H2H: sin precedentes  
-• Bajas: Notre Dame Fighting Irish: sin bajas; Iowa Hawkeyes: sin bajas  
-• Favorito de las casas: Notre Dame Fighting Irish @ 1.25  
+Actualizado 01/01/2027 18:06 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Georgia Bulldogs vs BYU Cougars — 01/01 · 22:00
 

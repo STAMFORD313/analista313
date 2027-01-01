@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 01/01/2027 17:36 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 01/01/2027 18:06 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Burnley vs Sheffield United — 01/01 · 18:30
 
