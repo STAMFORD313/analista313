@@ -1,63 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 01/01/2027 06:03 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Hyper vs Tesla — 01/01 · 06:08
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Hyper** @ **3.45** (Unibet) · prob 38% vs casas 25% · ventaja +33%
-
-- ❌ Valor: ventaja +33% (mín. 16% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 124.501 partidos)  
-Goles esperados: Hyper 3.80 · Tesla 3.82  
-Ganador: Hyper 39% · empate 16% · Tesla 45%  
-Total: más de 7.5 goles 49% · menos 51%  
-Hándicap Tesla: −1.5 29% · −2.5 18%  
-🔎 **Claves**  
-• Forma: Hyper ❌➖❌➖❌ | Tesla ✅❌➖✅❌  
-• Partidos: Hyper 1283 | Tesla 1926  
-• Liga: Champions League B  
-• Unibet: 1 3.45 · X 5.80 · 2 1.45 (sin margen 25%/15%/60%) · ventaja +33%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.45 (+33%) · Paf España 3.45 (+33%)  
-
-## v1zzy vs Simaponika — 01/01 · 06:11
-
-👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Empate** @ **6.10** (Unibet) · prob 19% vs casas 14% · ventaja +16%
-
-- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 124.521 partidos)  
-Goles esperados: v1zzy 2.54 · Simaponika 2.97  
-Ganador: v1zzy 30% · empate 19% · Simaponika 51%  
-Total: más de 5.5 goles 47% · menos 53%  
-Hándicap Simaponika: −1.5 32% · −2.5 18%  
-🔎 **Claves**  
-• Forma: v1zzy ✅❌❌➖❌ | Simaponika ✅✅❌✅➖  
-• Partidos: v1zzy 485 | Simaponika 2170  
-• Liga: Club World Cup  
-• Unibet: 1 2.65 · X 6.10 · 2 1.67 (sin margen 33%/14%/53%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 6.10 (+17%) · Paf España 6.10 (+17%)  
-
-## SpeciAL vs Han — 01/01 · 06:30
-
-👀 candidata · 🎮⚽ FC 27 · Bundesliga · **Gana Han** @ **3.65** (Unibet) · prob 29% vs casas 24% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 124.521 partidos)  
-Goles esperados: SpeciAL 3.35 · Han 2.79  
-Ganador: SpeciAL 53% · empate 18% · Han 29%  
-Total: más de 6.5 goles 41% · menos 59%  
-Hándicap SpeciAL: −1.5 35% · −2.5 21%  
-🔎 **Claves**  
-• Forma: SpeciAL ❌➖❌❌❌ | Han ➖❌✅✅➖  
-• Partidos: SpeciAL 1555 | Han 618  
-• Liga: Bundesliga  
-• Unibet: 1 1.44 · X 5.40 · 2 3.65 (sin margen 60%/16%/24%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.65 (+6%) · Paf España 3.65 (+6%)  
+Actualizado 01/01/2027 06:32 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## ramzes vs crinner — 01/01 · 06:50
 
@@ -77,4 +20,61 @@ Hándicap crinner: −1.5 51% · −2.5 35%
 • Liga: MLS  
 • Unibet: 1 3.25 · X 7.50 · 2 1.41 (sin margen 27%/12%/62%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 7.50 (+10%) · Paf España 7.50 (+10%)  
+
+## flamez vs zoyir — 01/01 · 06:54
+
+👀 candidata · 🎮⚽ FC 27 · Premier League 2x6 · **Gana zoyir** @ **2.02** (Unibet) · prob 57% vs casas 43% · ventaja +15%
+
+- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 124.541 partidos)  
+Goles esperados: flamez 3.26 · zoyir 4.22  
+Ganador: flamez 28% · empate 16% · zoyir 57%  
+Total: más de 7.5 goles 47% · menos 53%  
+Hándicap zoyir: −1.5 42% · −2.5 28%  
+🔎 **Claves**  
+• Forma: flamez ❌➖✅✅❌ | zoyir ❌➖✅✅❌  
+• Partidos: flamez 1417 | zoyir 1121  
+• Liga: Premier League 2x6  
+• Unibet: 1 2.23 · X 5.00 · 2 2.02 (sin margen 39%/17%/43%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.02 (+15%) · Paf España 2.02 (+15%)  
+
+## mko1919 vs Wboy — 01/01 · 07:09
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana mko1919** @ **4.75** (Unibet) · prob 28% vs casas 18% · ventaja +33%
+
+- ❌ Valor: ventaja +33% (mín. 17% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 124.541 partidos)  
+Goles esperados: mko1919 2.92 · Wboy 3.59  
+Ganador: mko1919 28% · empate 17% · Wboy 55%  
+Total: más de 6.5 goles 48% · menos 52%  
+Hándicap Wboy: −1.5 37% · −2.5 23%  
+🔎 **Claves**  
+• Forma: mko1919 ✅❌✅➖➖ | Wboy ❌❌✅❌➖  
+• Partidos: mko1919 1984 | Wboy 1863  
+• Liga: World Cup A  
+• Unibet: 1 4.75 · X 4.80 · 2 1.36 (sin margen 18%/18%/64%) · ventaja +33%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.75 (+33%) · Paf España 4.75 (+33%)  
+
+## ramzes vs kanufriev — 01/01 · 07:14
+
+👀 candidata · 🎮⚽ FC 27 · MLS · **Empate** @ **6.10** (Unibet) · prob 19% vs casas 14% · ventaja +19%
+
+- ✅ Valor: ventaja +19% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 124.541 partidos)  
+Goles esperados: ramzes 2.92 · kanufriev 2.71  
+Ganador: ramzes 43% · empate 19% · kanufriev 37%  
+Total: más de 5.5 goles 49% · menos 51%  
+Hándicap ramzes: −1.5 29% · −2.5 16%  
+🔎 **Claves**  
+• Forma: ramzes ✅➖✅✅✅ | kanufriev ➖❌❌❌❌  
+• Partidos: ramzes 1784 | kanufriev 1035  
+• Liga: MLS  
+• Unibet: 1 2.40 · X 6.10 · 2 1.79 (sin margen 37%/14%/49%) · ventaja +19%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 6.10 (+19%) · Paf España 6.10 (+19%)  
 

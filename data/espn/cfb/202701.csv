@@ -1,8 +1,4 @@
 id,date,event,home,away,hs,as,res
-401874430,2026-12-31T20:45Z,USC Trojans at Ole Miss Rebels,Ole Miss Rebels,USC Trojans,35,24,1.0
-401874396,2026-12-31T19:00Z,SMU Mustangs at UCLA Bruins,UCLA Bruins,SMU Mustangs,30,0,1.0
-401874429,2026-12-31T17:00Z,Florida Gators at Nebraska Cornhuskers,Nebraska Cornhuskers,Florida Gators,22,18,1.0
-401874431,2027-01-01T00:30Z,Baylor Bears at Missouri Tigers,Missouri Tigers,Baylor Bears,31,28,1.0
 401874403,2026-12-15T22:30Z,Kennesaw State Owls at Tulsa Golden Hurricane,Tulsa Golden Hurricane,Kennesaw State Owls,29,23,1.0
 401874404,2026-12-16T02:00Z,Buffalo Bulls at North Texas Mean Green,North Texas Mean Green,Buffalo Bulls,44,35,1.0
 401932016,2026-12-17T00:30Z,South Alabama Jaguars at Fresno State Bulldogs,Fresno State Bulldogs,South Alabama Jaguars,38,7,1.0
@@ -36,3 +32,7 @@ id,date,event,home,away,hs,as,res
 401874299,2026-12-31T00:30Z,Miami Hurricanes at Utah Utes,Utah Utes,Miami Hurricanes,35,18,1.0
 401874427,2026-12-30T16:30Z,Louisville Cardinals at Auburn Tigers,Auburn Tigers,Louisville Cardinals,61,17,1.0
 401874428,2026-12-30T20:00Z,Penn State Nittany Lions at Kentucky Wildcats,Kentucky Wildcats,Penn State Nittany Lions,20,27,0.0
+401874430,2026-12-31T20:45Z,USC Trojans at Ole Miss Rebels,Ole Miss Rebels,USC Trojans,35,24,1.0
+401874396,2026-12-31T19:00Z,SMU Mustangs at UCLA Bruins,UCLA Bruins,SMU Mustangs,30,0,1.0
+401874429,2026-12-31T17:00Z,Florida Gators at Nebraska Cornhuskers,Nebraska Cornhuskers,Florida Gators,22,18,1.0
+401874431,2027-01-01T00:30Z,Baylor Bears at Missouri Tigers,Missouri Tigers,Baylor Bears,31,28,1.0
