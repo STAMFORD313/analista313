@@ -1,6 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 01/01/2027 23:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/01/2027 00:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## goldfer vs ssstasonn — 02/01 · 00:41
 

@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 01/01/2027 23:57 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/01/2027 00:09 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Wake Forest Demon Deacons vs Texas Longhorns — 02/01 · 02:00
 
