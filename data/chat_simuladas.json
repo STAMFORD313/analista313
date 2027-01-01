@@ -7019,7 +7019,10 @@
     "away": "Al-Fateh",
     "txt": "Gana Abha Club",
     "odds": 2.38,
-    "p": 0.446
+    "p": 0.446,
+    "ok": true,
+    "por": "ganó Abha Club, acabó 2-0",
+    "clv": 0.167
    },
    {
     "code": null,
