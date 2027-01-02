@@ -1,6 +1,4 @@
 id,date,event,home,away,hs,as,res
-401874342,2027-01-01T21:00Z,BYU Cougars at Georgia Bulldogs,Georgia Bulldogs,BYU Cougars,31,15,1.0
-401874320,2027-01-01T17:00Z,Iowa Hawkeyes at Notre Dame Fighting Irish,Notre Dame Fighting Irish,Iowa Hawkeyes,34,21,1.0
 401874403,2026-12-15T22:30Z,Kennesaw State Owls at Tulsa Golden Hurricane,Tulsa Golden Hurricane,Kennesaw State Owls,29,23,1.0
 401874404,2026-12-16T02:00Z,Buffalo Bulls at North Texas Mean Green,North Texas Mean Green,Buffalo Bulls,44,35,1.0
 401932016,2026-12-17T00:30Z,South Alabama Jaguars at Fresno State Bulldogs,Fresno State Bulldogs,South Alabama Jaguars,38,7,1.0
@@ -38,3 +36,5 @@ id,date,event,home,away,hs,as,res
 401874396,2026-12-31T19:00Z,SMU Mustangs at UCLA Bruins,UCLA Bruins,SMU Mustangs,30,0,1.0
 401874429,2026-12-31T17:00Z,Florida Gators at Nebraska Cornhuskers,Nebraska Cornhuskers,Florida Gators,22,18,1.0
 401874431,2027-01-01T00:30Z,Baylor Bears at Missouri Tigers,Missouri Tigers,Baylor Bears,31,28,1.0
+401874342,2027-01-01T21:00Z,BYU Cougars at Georgia Bulldogs,Georgia Bulldogs,BYU Cougars,31,15,1.0
+401874320,2027-01-01T17:00Z,Iowa Hawkeyes at Notre Dame Fighting Irish,Notre Dame Fighting Irish,Iowa Hawkeyes,34,21,1.0
