@@ -125601,3 +125601,29 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2462173,2027-01-02T01:52:00Z,267041,Champions League A,curuza,kirman,4.0,3.0
 2462174,2027-01-02T01:52:00Z,267041,Champions League A,KravaRK,Kholys,4.0,4.0
 2460989,2027-01-02T01:50:00Z,266980,LaLiga 2x6,Solya,zaha,4.0,3.0
+2461617,2027-01-02T02:00:00Z,267011,World Cup B,Rodja,Dov1n,6.0,1.0
+2461618,2027-01-02T02:00:00Z,267011,World Cup B,Maslja,Int1liGenT,2.0,1.0
+2461619,2027-01-02T02:12:00Z,267011,World Cup B,Dov1n,Maslja,5.0,4.0
+2461620,2027-01-02T02:12:00Z,267011,World Cup B,Lx7ss,Rodja,1.0,2.0
+2461621,2027-01-02T02:24:00Z,267011,World Cup B,Maslja,Lx7ss,6.0,4.0
+2461622,2027-01-02T02:24:00Z,267011,World Cup B,Int1liGenT,Dov1n,4.0,2.0
+2461935,2027-01-02T02:03:00Z,267030,Champions League B,v1zzy,goldfer,0.0,2.0
+2461936,2027-01-02T02:03:00Z,267030,Champions League B,ssstasonn,Kavviro,2.0,4.0
+2461937,2027-01-02T02:15:00Z,267030,Champions League B,v1zzy,Kavviro,0.0,2.0
+2461938,2027-01-02T02:15:00Z,267030,Champions League B,Simaponika,goldfer,2.0,1.0
+2461939,2027-01-02T02:27:00Z,267030,Champions League B,Kavviro,Simaponika,5.0,3.0
+2461940,2027-01-02T02:27:00Z,267030,Champions League B,ssstasonn,v1zzy,2.0,4.0
+2461245,2027-01-02T02:07:00Z,266993,Volta International A,Uruchi,bucho55,2.0,1.0
+2461246,2027-01-02T02:07:00Z,266993,Volta International A,Koss,Yerema,1.0,4.0
+2461247,2027-01-02T02:16:00Z,266993,Volta International A,Yerema,Uruchi,0.0,3.0
+2461248,2027-01-02T02:16:00Z,266993,Volta International A,bucho55,fantazer,1.0,2.0
+2461249,2027-01-02T02:25:00Z,266993,Volta International A,Yerema,fantazer,3.0,7.0
+2461250,2027-01-02T02:25:00Z,266993,Volta International A,Koss,Uruchi,4.0,1.0
+2462175,2027-01-02T02:04:00Z,267041,Champions League A,Kholys,curuza,6.0,3.0
+2462176,2027-01-02T02:04:00Z,267041,Champions League A,kirman,Skif,5.0,3.0
+2462177,2027-01-02T02:16:00Z,267041,Champions League A,Skif,Kholys,2.0,5.0
+2462178,2027-01-02T02:16:00Z,267041,Champions League A,curuza,KravaRK,5.0,2.0
+2462179,2027-01-02T02:28:00Z,267041,Champions League A,KravaRK,Skif,5.0,3.0
+2462180,2027-01-02T02:28:00Z,267041,Champions League A,Kholys,kirman,0.0,3.0
+2460990,2027-01-02T02:08:00Z,266980,LaLiga 2x6,Solya,URIST,4.0,4.0
+2460991,2027-01-02T02:26:00Z,266980,LaLiga 2x6,zaha,URIST,3.0,3.0
