@@ -125627,3 +125627,24 @@ id,date,tournament_id,league,p1,p2,s1,s2
 2462180,2027-01-02T02:28:00Z,267041,Champions League A,Kholys,kirman,0.0,3.0
 2460990,2027-01-02T02:08:00Z,266980,LaLiga 2x6,Solya,URIST,4.0,4.0
 2460991,2027-01-02T02:26:00Z,266980,LaLiga 2x6,zaha,URIST,3.0,3.0
+2461623,2027-01-02T02:36:00Z,267011,World Cup B,Lx7ss,Int1liGenT,6.0,4.0
+2461624,2027-01-02T02:36:00Z,267011,World Cup B,Rodja,Maslja,4.0,4.0
+2461625,2027-01-02T02:48:00Z,267011,World Cup B,Int1liGenT,Rodja,4.0,2.0
+2461626,2027-01-02T02:48:00Z,267011,World Cup B,Dov1n,Lx7ss,7.0,0.0
+2461941,2027-01-02T02:39:00Z,267030,Champions League B,Simaponika,ssstasonn,4.0,2.0
+2461942,2027-01-02T02:39:00Z,267030,Champions League B,goldfer,Kavviro,2.0,2.0
+2461943,2027-01-02T02:51:00Z,267030,Champions League B,ssstasonn,goldfer,1.0,5.0
+2461944,2027-01-02T02:51:00Z,267030,Champions League B,v1zzy,Simaponika,3.0,3.0
+2461251,2027-01-02T02:34:00Z,266993,Volta International A,fantazer,Koss,2.0,1.0
+2461252,2027-01-02T02:34:00Z,266993,Volta International A,bucho55,Yerema,5.0,1.0
+2461253,2027-01-02T02:43:00Z,266993,Volta International A,Koss,bucho55,3.0,2.0
+2461254,2027-01-02T02:43:00Z,266993,Volta International A,Uruchi,fantazer,1.0,2.0
+2461255,2027-01-02T02:52:00Z,266993,Volta International A,bucho55,Uruchi,3.0,1.0
+2461256,2027-01-02T02:52:00Z,266993,Volta International A,Yerema,Koss,0.0,2.0
+2461257,2027-01-02T03:01:00Z,266993,Volta International A,Uruchi,Yerema,1.0,2.0
+2461258,2027-01-02T03:01:00Z,266993,Volta International A,fantazer,bucho55,3.0,5.0
+2462181,2027-01-02T02:40:00Z,267041,Champions League A,KravaRK,kirman,4.0,3.0
+2462182,2027-01-02T02:40:00Z,267041,Champions League A,curuza,Skif,5.0,6.0
+2462183,2027-01-02T02:52:00Z,267041,Champions League A,kirman,curuza,2.0,4.0
+2462184,2027-01-02T02:52:00Z,267041,Champions League A,Kholys,KravaRK,4.0,3.0
+2460992,2027-01-02T02:44:00Z,266980,LaLiga 2x6,zaha,Solya,4.0,4.0
