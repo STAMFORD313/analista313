@@ -1,5 +1,5 @@
 # 🐉 Dota 2 · apuestas de valor
 
-Actualizado 02/01/2027 06:43 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/01/2027 07:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 _No hay apuestas de valor próximas en este deporte ahora mismo._
