@@ -12478,61 +12478,91 @@ matchup,start,league,home,away,market,line,o_home,o_away,o_draw,o_over,o_under,s
 1642663369,2027-01-02 09:00:00+00:00,United Cup Men Singles - Round Robin,Jiri Lehecka,Stefanos Tsitsipas,moneyline,,1.5587,2.61,,,,2027-01-02 08:12:27.851315+00:00
 1642663369,2027-01-02 09:00:00+00:00,United Cup Men Singles - Round Robin,Jiri Lehecka,Stefanos Tsitsipas,spread,-1.5,2.53,1.578,,,,2027-01-02 08:12:27.851315+00:00
 1642663369,2027-01-02 09:00:00+00:00,United Cup Men Singles - Round Robin,Jiri Lehecka,Stefanos Tsitsipas,total,2.5,,,,2.3,1.6803,2027-01-02 08:12:27.851315+00:00
-1642798804,2027-01-03 00:00:00+00:00,ATP Brisbane - Qualifiers,Stefano Travaglia,Yunchaokete Bu,moneyline,,2.62,1.5128,,,,2027-01-02 09:12:36.425087+00:00
-1642798804,2027-01-03 00:00:00+00:00,ATP Brisbane - Qualifiers,Stefano Travaglia,Yunchaokete Bu,spread,1.5,1.6452,2.27,,,,2027-01-02 09:12:36.425087+00:00
-1642798804,2027-01-03 00:00:00+00:00,ATP Brisbane - Qualifiers,Stefano Travaglia,Yunchaokete Bu,total,2.5,,,,2.46,1.5618,2027-01-02 09:12:36.425087+00:00
-1642789204,2027-01-02 11:00:00+00:00,ITF Men Marrakech - SF,Tiago Pereira,Kirill Kivattsev,moneyline,,1.3413,3.3,,,,2027-01-02 09:12:36.425087+00:00
-1642789204,2027-01-02 11:00:00+00:00,ITF Men Marrakech - SF,Tiago Pereira,Kirill Kivattsev,spread,-1.5,1.9709,1.8475,,,,2027-01-02 09:12:36.425087+00:00
-1642789204,2027-01-02 11:00:00+00:00,ITF Men Marrakech - SF,Tiago Pereira,Kirill Kivattsev,total,2.5,,,,2.58,1.5155,2027-01-02 09:12:36.425087+00:00
-1642777886,2027-01-03 00:00:00+00:00,ATP Brisbane - Doubles,Sebastian Baez / Adolfo Daniel Vallejo,Max Purcell / Jordan Thompson,moneyline,,7.31,1.0925,,,,2027-01-02 09:12:36.425087+00:00
-1642810825,2027-01-02 12:00:00+00:00,United Cup - Doubles,Coco Gauff / Christian Harrison,Zhibek Kulambayeva / Dmitry Popko,moneyline,,1.0925,7.31,,,,2027-01-02 09:12:36.425087+00:00
 1642777231,2027-01-02 11:00:00+00:00,ITF Men Monastir 2 - SF,Hazem Naw,Toufik Sahtali,moneyline,,1.4405,2.83,,,,2027-01-02 09:12:36.425087+00:00
 1642777231,2027-01-02 11:00:00+00:00,ITF Men Monastir 2 - SF,Hazem Naw,Toufik Sahtali,spread,-1.5,2.04,1.7937,,,,2027-01-02 09:12:36.425087+00:00
 1642777231,2027-01-02 11:00:00+00:00,ITF Men Monastir 2 - SF,Hazem Naw,Toufik Sahtali,total,2.5,,,,2.75,1.4608,2027-01-02 09:12:36.425087+00:00
-1642777994,2027-01-03 05:30:00+00:00,ATP Brisbane - Doubles,Nuno Borges / Arthur Rinderknech,Cruz Hewitt / Alex De Minaur,moneyline,,1.2933,3.47,,,,2027-01-02 09:12:36.425087+00:00
-1642778027,2027-01-03 00:00:00+00:00,ITF Men Marrakech - SF,Calvin Hemery,Ivan Gakhov,moneyline,,1.8772,1.8772,,,,2027-01-02 09:12:36.425087+00:00
-1642778027,2027-01-03 00:00:00+00:00,ITF Men Marrakech - SF,Calvin Hemery,Ivan Gakhov,spread,-1.5,2.94,1.3774,,,,2027-01-02 09:12:36.425087+00:00
-1642778027,2027-01-03 00:00:00+00:00,ITF Men Marrakech - SF,Calvin Hemery,Ivan Gakhov,total,2.5,,,,2.35,1.565,2027-01-02 09:12:36.425087+00:00
-1642663370,2027-01-02 23:30:00+00:00,United Cup Men Singles - Round Robin,Alexander Blockx,Tomas Martin Etcheverry,moneyline,,1.6135,2.47,,,,2027-01-02 09:12:36.425087+00:00
-1642663370,2027-01-02 23:30:00+00:00,United Cup Men Singles - Round Robin,Alexander Blockx,Tomas Martin Etcheverry,spread,-1.5,2.67,1.5291,,,,2027-01-02 09:12:36.425087+00:00
-1642663370,2027-01-02 23:30:00+00:00,United Cup Men Singles - Round Robin,Alexander Blockx,Tomas Martin Etcheverry,total,2.5,,,,2.25,1.7092,2027-01-02 09:12:36.425087+00:00
 1642777935,2027-01-02 11:00:00+00:00,ITF Men Monastir 2 - SF,Kasra Rahmani,Gabriele Bosio,moneyline,,1.2053,4.59,,,,2027-01-02 09:12:36.425087+00:00
 1642777935,2027-01-02 11:00:00+00:00,ITF Men Monastir 2 - SF,Kasra Rahmani,Gabriele Bosio,spread,-1.5,1.5988,2.37,,,,2027-01-02 09:12:36.425087+00:00
 1642777935,2027-01-02 11:00:00+00:00,ITF Men Monastir 2 - SF,Kasra Rahmani,Gabriele Bosio,total,2.5,,,,3.21,1.3571,2027-01-02 09:12:36.425087+00:00
-1642798801,2027-01-03 00:00:00+00:00,ATP Brisbane - Qualifiers,Max Purcell,Henrique Rocha,moneyline,,1.8772,1.9615,,,,2027-01-02 09:12:36.425087+00:00
-1642798801,2027-01-03 00:00:00+00:00,ATP Brisbane - Qualifiers,Max Purcell,Henrique Rocha,spread,-1.5,2.96,1.4082,,,,2027-01-02 09:12:36.425087+00:00
-1642798801,2027-01-03 00:00:00+00:00,ATP Brisbane - Qualifiers,Max Purcell,Henrique Rocha,total,2.5,,,,2.38,1.5952,2027-01-02 09:12:36.425087+00:00
-1642702061,2027-01-03 02:00:00+00:00,United Cup Men Singles - Round Robin,Yannick Hanfmann,Jerome Kym,moneyline,,2.21,1.7463,,,,2027-01-02 09:12:36.425087+00:00
-1642702061,2027-01-03 02:00:00+00:00,United Cup Men Singles - Round Robin,Yannick Hanfmann,Jerome Kym,spread,1.5,1.4902,2.79,,,,2027-01-02 09:12:36.425087+00:00
-1642702061,2027-01-03 02:00:00+00:00,United Cup Men Singles - Round Robin,Yannick Hanfmann,Jerome Kym,total,2.5,,,,2.41,1.6289,2027-01-02 09:12:36.425087+00:00
-1642707034,2027-01-02 11:00:00+00:00,United Cup Men Singles - Round Robin,Ben Shelton,Alexander Shevchenko,moneyline,,1.1316,6.96,,,,2027-01-02 09:12:36.425087+00:00
-1642707034,2027-01-02 11:00:00+00:00,United Cup Men Singles - Round Robin,Ben Shelton,Alexander Shevchenko,spread,-1.5,1.5076,2.73,,,,2027-01-02 09:12:36.425087+00:00
-1642707034,2027-01-02 11:00:00+00:00,United Cup Men Singles - Round Robin,Ben Shelton,Alexander Shevchenko,total,2.5,,,,3.25,1.3861,2027-01-02 09:12:36.425087+00:00
-1642777913,2027-01-03 00:00:00+00:00,ATP Brisbane - R1,Alexander Zverev,Adolfo Daniel Vallejo,moneyline,,1.0699,9.46,,,,2027-01-02 09:12:36.425087+00:00
-1642777913,2027-01-03 00:00:00+00:00,ATP Brisbane - R1,Alexander Zverev,Adolfo Daniel Vallejo,spread,-1.5,1.3344,3.45,,,,2027-01-02 09:12:36.425087+00:00
-1642777913,2027-01-03 00:00:00+00:00,ATP Brisbane - R1,Alexander Zverev,Adolfo Daniel Vallejo,total,2.5,,,,4.02,1.266,2027-01-02 09:12:36.425087+00:00
-1642777185,2027-01-03 00:00:00+00:00,ATP Brisbane - Doubles,Tomas Machac / Matej Vocel,Ethan Quinn / Learner Tien,moneyline,,1.3333,3.22,,,,2027-01-02 09:12:36.425087+00:00
-1642810795,2027-01-02 23:30:00+00:00,WTA Auckland - Qualifiers,Lisa Pigato,Aishi Das,moneyline,,1.1046,6.98,,,,2027-01-02 09:12:36.425087+00:00
-1642810795,2027-01-02 23:30:00+00:00,WTA Auckland - Qualifiers,Lisa Pigato,Aishi Das,spread,-1.5,1.3546,3.23,,,,2027-01-02 09:12:36.425087+00:00
-1642810795,2027-01-02 23:30:00+00:00,WTA Auckland - Qualifiers,Lisa Pigato,Aishi Das,total,2.5,,,,4.08,1.2451,2027-01-02 09:12:36.425087+00:00
-1642663371,2027-01-02 23:30:00+00:00,United Cup - Tie Winner,Belgium,Argentina,moneyline,,1.2105,4.42,,,,2027-01-02 09:12:36.425087+00:00
-1642777993,2027-01-03 00:00:00+00:00,ATP Brisbane - Doubles,Alexander Erler / Michael Venus,Ray Ho / Niki Kaliyanda Poonacha,moneyline,,1.7634,2.06,,,,2027-01-02 09:12:36.425087+00:00
-1642789277,2027-01-02 22:00:00+00:00,WTA Auckland - Qualifiers,Mary Stoiana,Anna Siskova,moneyline,,1.4587,2.8,,,,2027-01-02 09:12:36.425087+00:00
-1642789277,2027-01-02 22:00:00+00:00,WTA Auckland - Qualifiers,Mary Stoiana,Anna Siskova,spread,-1.5,2.2,1.6897,,,,2027-01-02 09:12:36.425087+00:00
-1642789277,2027-01-02 22:00:00+00:00,WTA Auckland - Qualifiers,Mary Stoiana,Anna Siskova,total,2.5,,,,2.47,1.5556,2027-01-02 09:12:36.425087+00:00
-1642789278,2027-01-02 22:00:00+00:00,WTA Auckland - Qualifiers,Guiomar Maristany Zuleta De Reales,Mai Hontama,moneyline,,1.9174,1.9174,,,,2027-01-02 09:12:36.425087+00:00
-1642789278,2027-01-02 22:00:00+00:00,WTA Auckland - Qualifiers,Guiomar Maristany Zuleta De Reales,Mai Hontama,spread,-1.5,2.92,1.4184,,,,2027-01-02 09:12:36.425087+00:00
-1642789278,2027-01-02 22:00:00+00:00,WTA Auckland - Qualifiers,Guiomar Maristany Zuleta De Reales,Mai Hontama,total,2.5,,,,2.52,1.5376,2027-01-02 09:12:36.425087+00:00
-1642777184,2027-01-03 00:00:00+00:00,ATP Brisbane - Doubles,Finn Reynolds / James Watt,Matteo Arnaldi / Brandon Nakashima,moneyline,,1.3425,3.26,,,,2027-01-02 09:12:36.425087+00:00
-1642778076,2027-01-03 07:00:00+00:00,WTA Brisbane - Doubles,Mirra Andreeva / Diana Shnaider,Sara Errani / Jasmine Paolini,moneyline,,1.8333,1.9709,,,,2027-01-02 09:12:36.425087+00:00
-1642777995,2027-01-03 00:00:00+00:00,ATP Brisbane - Doubles,Romain Arneodo / Hendrik Jebens,Ariel Behar / Thiago Agustin Tirante,moneyline,,1.4926,2.61,,,,2027-01-02 09:12:36.425087+00:00
-1642663373,2027-01-03 02:00:00+00:00,United Cup - Tie Winner,Germany,Switzerland,moneyline,,2.99,1.3937,,,,2027-01-02 09:12:36.425087+00:00
 1642789216,2027-01-02 09:30:00+00:00,United Cup - Doubles,Jesika Maleckova / Petr Nouza,Maria Sakkari / Stefanos Tsitsipas,moneyline,,2.21,1.6803,,,,2027-01-02 09:12:36.425087+00:00
-1642798798,2027-01-02 22:00:00+00:00,WTA Auckland - Qualifiers,Yeonwoo Ku,Elizabeth Mandlik,moneyline,,1.7634,2.1,,,,2027-01-02 09:12:36.425087+00:00
-1642798798,2027-01-02 22:00:00+00:00,WTA Auckland - Qualifiers,Yeonwoo Ku,Elizabeth Mandlik,spread,-1.5,2.77,1.4566,,,,2027-01-02 09:12:36.425087+00:00
-1642798798,2027-01-02 22:00:00+00:00,WTA Auckland - Qualifiers,Yeonwoo Ku,Elizabeth Mandlik,total,2.5,,,,2.36,1.6061,2027-01-02 09:12:36.425087+00:00
-1642777996,2027-01-03 00:00:00+00:00,ATP Brisbane - Doubles,N.Sriram Balaji / Marcelo Melo,Ignacio Buse / Marco Trungelliti,moneyline,,1.2381,3.95,,,,2027-01-02 09:12:36.425087+00:00
-1642777885,2027-01-03 00:00:00+00:00,ATP Brisbane - Doubles,Raphael Collignon / Jaime Faria,Facundo Diaz Acosta / Jason Kubler,moneyline,,1.6711,2.2,,,,2027-01-02 09:12:36.425087+00:00
-1642789290,2027-01-02 23:30:00+00:00,WTA Auckland - Qualifiers,Oksana Selekhmeteva,Caroline Dolehide,moneyline,,2.49,1.5618,,,,2027-01-02 09:12:36.425087+00:00
-1642789290,2027-01-02 23:30:00+00:00,WTA Auckland - Qualifiers,Oksana Selekhmeteva,Caroline Dolehide,spread,1.5,1.578,2.42,,,,2027-01-02 09:12:36.425087+00:00
-1642789290,2027-01-02 23:30:00+00:00,WTA Auckland - Qualifiers,Oksana Selekhmeteva,Caroline Dolehide,total,2.5,,,,2.31,1.625,2027-01-02 09:12:36.425087+00:00
+1642789204,2027-01-02 11:00:00+00:00,ITF Men Marrakech - SF,Tiago Pereira,Kirill Kivattsev,moneyline,,1.3413,3.3,,,,2027-01-02 09:42:51.903914+00:00
+1642789204,2027-01-02 11:00:00+00:00,ITF Men Marrakech - SF,Tiago Pereira,Kirill Kivattsev,spread,-1.5,1.9709,1.8475,,,,2027-01-02 09:42:51.903914+00:00
+1642789204,2027-01-02 11:00:00+00:00,ITF Men Marrakech - SF,Tiago Pereira,Kirill Kivattsev,total,2.5,,,,2.58,1.5155,2027-01-02 09:42:51.903914+00:00
+1642663370,2027-01-02 23:30:00+00:00,United Cup Men Singles - Round Robin,Alexander Blockx,Tomas Martin Etcheverry,moneyline,,1.6135,2.47,,,,2027-01-02 09:42:51.903914+00:00
+1642663370,2027-01-02 23:30:00+00:00,United Cup Men Singles - Round Robin,Alexander Blockx,Tomas Martin Etcheverry,spread,-1.5,2.67,1.5291,,,,2027-01-02 09:42:51.903914+00:00
+1642663370,2027-01-02 23:30:00+00:00,United Cup Men Singles - Round Robin,Alexander Blockx,Tomas Martin Etcheverry,total,2.5,,,,2.25,1.7092,2027-01-02 09:42:51.903914+00:00
+1642777995,2027-01-03 00:00:00+00:00,ATP Brisbane - Doubles,Romain Arneodo / Hendrik Jebens,Ariel Behar / Thiago Agustin Tirante,moneyline,,1.4926,2.61,,,,2027-01-02 09:42:51.903914+00:00
+1642758304,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Tomas Machac,Learner Tien,moneyline,,2.38,1.6289,,,,2027-01-02 09:42:51.903914+00:00
+1642758304,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Tomas Machac,Learner Tien,spread,1.5,1.5618,2.52,,,,2027-01-02 09:42:51.903914+00:00
+1642758304,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Tomas Machac,Learner Tien,total,2.5,,,,2.47,1.578,2027-01-02 09:42:51.903914+00:00
+1642758303,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Thiago Agustin Tirante,Alex De Minaur,moneyline,,4.12,1.2639,,,,2027-01-02 09:42:51.903914+00:00
+1642758303,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Thiago Agustin Tirante,Alex De Minaur,spread,1.5,2.06,1.813,,,,2027-01-02 09:42:51.903914+00:00
+1642758303,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Thiago Agustin Tirante,Alex De Minaur,total,2.5,,,,2.69,1.5,2027-01-02 09:42:51.903914+00:00
+1642663371,2027-01-02 23:30:00+00:00,United Cup - Tie Winner,Belgium,Argentina,moneyline,,1.2105,4.42,,,,2027-01-02 09:42:51.903914+00:00
+1642758307,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Denis Shapovalov,Daniil Medvedev,moneyline,,3.62,1.3195,,,,2027-01-02 09:42:51.903914+00:00
+1642758307,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Denis Shapovalov,Daniil Medvedev,spread,1.5,1.885,1.9709,,,,2027-01-02 09:42:51.903914+00:00
+1642758307,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Denis Shapovalov,Daniil Medvedev,total,2.5,,,,2.54,1.5495,2027-01-02 09:42:51.903914+00:00
+1642702061,2027-01-03 02:00:00+00:00,United Cup Men Singles - Round Robin,Yannick Hanfmann,Jerome Kym,moneyline,,2.21,1.7463,,,,2027-01-02 09:42:51.903914+00:00
+1642702061,2027-01-03 02:00:00+00:00,United Cup Men Singles - Round Robin,Yannick Hanfmann,Jerome Kym,spread,1.5,1.4902,2.79,,,,2027-01-02 09:42:51.903914+00:00
+1642702061,2027-01-03 02:00:00+00:00,United Cup Men Singles - Round Robin,Yannick Hanfmann,Jerome Kym,total,2.5,,,,2.41,1.6289,2027-01-02 09:42:51.903914+00:00
+1642707034,2027-01-02 11:00:00+00:00,United Cup Men Singles - Round Robin,Ben Shelton,Alexander Shevchenko,moneyline,,1.1316,6.96,,,,2027-01-02 09:42:51.903914+00:00
+1642707034,2027-01-02 11:00:00+00:00,United Cup Men Singles - Round Robin,Ben Shelton,Alexander Shevchenko,spread,-1.5,1.5076,2.73,,,,2027-01-02 09:42:51.903914+00:00
+1642707034,2027-01-02 11:00:00+00:00,United Cup Men Singles - Round Robin,Ben Shelton,Alexander Shevchenko,total,2.5,,,,3.25,1.3861,2027-01-02 09:42:51.903914+00:00
+1642758301,2027-01-03 04:00:00+00:00,ATP Brisbane - R1,Diego Dedura,Jaime Faria,moneyline,,3.32,1.365,,,,2027-01-02 09:42:51.903914+00:00
+1642758301,2027-01-03 04:00:00+00:00,ATP Brisbane - R1,Diego Dedura,Jaime Faria,spread,1.5,1.9091,1.9434,,,,2027-01-02 09:42:51.903914+00:00
+1642758301,2027-01-03 04:00:00+00:00,ATP Brisbane - R1,Diego Dedura,Jaime Faria,total,2.5,,,,2.76,1.4785,2027-01-02 09:42:51.903914+00:00
+1642758306,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Facundo Diaz Acosta,Adrian Mannarino,moneyline,,2.26,1.6897,,,,2027-01-02 09:42:51.903914+00:00
+1642758306,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Facundo Diaz Acosta,Adrian Mannarino,spread,1.5,1.5208,2.63,,,,2027-01-02 09:42:51.903914+00:00
+1642758306,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Facundo Diaz Acosta,Adrian Mannarino,total,2.5,,,,2.51,1.565,2027-01-02 09:42:51.903914+00:00
+1642777184,2027-01-03 00:00:00+00:00,ATP Brisbane - Doubles,Finn Reynolds / James Watt,Matteo Arnaldi / Brandon Nakashima,moneyline,,1.3425,3.26,,,,2027-01-02 09:42:51.903914+00:00
+1642777885,2027-01-03 00:00:00+00:00,ATP Brisbane - Doubles,Raphael Collignon / Jaime Faria,Facundo Diaz Acosta / Jason Kubler,moneyline,,1.6711,2.2,,,,2027-01-02 09:42:51.903914+00:00
+1642777217,2027-01-03 00:00:00+00:00,ATP Brisbane - R1,Taylor Fritz,Alexei Popyrin,moneyline,,1.173,5.54,,,,2027-01-02 09:42:51.903914+00:00
+1642777217,2027-01-03 00:00:00+00:00,ATP Brisbane - R1,Taylor Fritz,Alexei Popyrin,spread,-1.5,1.5405,2.57,,,,2027-01-02 09:42:51.903914+00:00
+1642777217,2027-01-03 00:00:00+00:00,ATP Brisbane - R1,Taylor Fritz,Alexei Popyrin,total,2.5,,,,3.21,1.3759,2027-01-02 09:42:51.903914+00:00
+1642778027,2027-01-03 00:00:00+00:00,ITF Men Marrakech - SF,Calvin Hemery,Ivan Gakhov,moneyline,,1.8772,1.8772,,,,2027-01-02 09:42:51.903914+00:00
+1642778027,2027-01-03 00:00:00+00:00,ITF Men Marrakech - SF,Calvin Hemery,Ivan Gakhov,spread,-1.5,2.94,1.3774,,,,2027-01-02 09:42:51.903914+00:00
+1642778027,2027-01-03 00:00:00+00:00,ITF Men Marrakech - SF,Calvin Hemery,Ivan Gakhov,total,2.5,,,,2.35,1.565,2027-01-02 09:42:51.903914+00:00
+1642663373,2027-01-03 02:00:00+00:00,United Cup - Tie Winner,Germany,Switzerland,moneyline,,2.99,1.3937,,,,2027-01-02 09:42:51.903914+00:00
+1642758302,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Quentin Halys,Arthur Rinderknech,moneyline,,1.885,1.9901,,,,2027-01-02 09:42:51.903914+00:00
+1642758302,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Quentin Halys,Arthur Rinderknech,spread,-1.5,3.09,1.3984,,,,2027-01-02 09:42:51.903914+00:00
+1642758302,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Quentin Halys,Arthur Rinderknech,total,2.5,,,,2.31,1.6494,2027-01-02 09:42:51.903914+00:00
+1642810825,2027-01-02 12:00:00+00:00,United Cup - Doubles,Coco Gauff / Christian Harrison,Zhibek Kulambayeva / Dmitry Popko,moneyline,,1.0925,7.31,,,,2027-01-02 09:42:51.903914+00:00
+1642789290,2027-01-02 23:30:00+00:00,WTA Auckland - Qualifiers,Oksana Selekhmeteva,Caroline Dolehide,moneyline,,2.5,1.5556,,,,2027-01-02 09:42:51.903914+00:00
+1642789290,2027-01-02 23:30:00+00:00,WTA Auckland - Qualifiers,Oksana Selekhmeteva,Caroline Dolehide,spread,1.5,1.5814,2.41,,,,2027-01-02 09:42:51.903914+00:00
+1642789290,2027-01-02 23:30:00+00:00,WTA Auckland - Qualifiers,Oksana Selekhmeteva,Caroline Dolehide,total,2.5,,,,2.31,1.625,2027-01-02 09:42:51.903914+00:00
+1642789278,2027-01-02 22:00:00+00:00,WTA Auckland - Qualifiers,Guiomar Maristany Zuleta De Reales,Mai Hontama,moneyline,,1.9174,1.9174,,,,2027-01-02 09:42:51.903914+00:00
+1642789278,2027-01-02 22:00:00+00:00,WTA Auckland - Qualifiers,Guiomar Maristany Zuleta De Reales,Mai Hontama,spread,-1.5,2.92,1.4184,,,,2027-01-02 09:42:51.903914+00:00
+1642789278,2027-01-02 22:00:00+00:00,WTA Auckland - Qualifiers,Guiomar Maristany Zuleta De Reales,Mai Hontama,total,2.5,,,,2.52,1.5376,2027-01-02 09:42:51.903914+00:00
+1642758402,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Ugo Humbert,Ignacio Buse,moneyline,,1.4878,2.77,,,,2027-01-02 09:42:51.903914+00:00
+1642758402,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Ugo Humbert,Ignacio Buse,spread,-1.5,2.17,1.7353,,,,2027-01-02 09:42:51.903914+00:00
+1642758402,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Ugo Humbert,Ignacio Buse,total,2.5,,,,2.64,1.5155,2027-01-02 09:42:51.903914+00:00
+1642798798,2027-01-02 22:00:00+00:00,WTA Auckland - Qualifiers,Yeonwoo Ku,Elizabeth Mandlik,moneyline,,1.7634,2.1,,,,2027-01-02 09:42:51.903914+00:00
+1642798798,2027-01-02 22:00:00+00:00,WTA Auckland - Qualifiers,Yeonwoo Ku,Elizabeth Mandlik,spread,-1.5,2.77,1.4566,,,,2027-01-02 09:42:51.903914+00:00
+1642798798,2027-01-02 22:00:00+00:00,WTA Auckland - Qualifiers,Yeonwoo Ku,Elizabeth Mandlik,total,2.5,,,,2.36,1.6061,2027-01-02 09:42:51.903914+00:00
+1642777993,2027-01-03 00:00:00+00:00,ATP Brisbane - Doubles,Alexander Erler / Michael Venus,Ray Ho / Niki Kaliyanda Poonacha,moneyline,,1.7634,2.06,,,,2027-01-02 09:42:51.903914+00:00
+1642810795,2027-01-02 23:30:00+00:00,WTA Auckland - Qualifiers,Lisa Pigato,Aishi Das,moneyline,,1.1046,6.98,,,,2027-01-02 09:42:51.903914+00:00
+1642810795,2027-01-02 23:30:00+00:00,WTA Auckland - Qualifiers,Lisa Pigato,Aishi Das,spread,-1.5,1.3546,3.23,,,,2027-01-02 09:42:51.903914+00:00
+1642810795,2027-01-02 23:30:00+00:00,WTA Auckland - Qualifiers,Lisa Pigato,Aishi Das,total,2.5,,,,4.08,1.2451,2027-01-02 09:42:51.903914+00:00
+1642777990,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Brandon Nakashima,James Duckworth,moneyline,,1.2433,4.36,,,,2027-01-02 09:42:51.903914+00:00
+1642777990,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Brandon Nakashima,James Duckworth,spread,-1.5,1.7353,2.17,,,,2027-01-02 09:42:51.903914+00:00
+1642777990,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Brandon Nakashima,James Duckworth,total,2.5,,,,2.85,1.4545,2027-01-02 09:42:51.903914+00:00
+1642758305,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Nuno Borges,Sebastian Baez,moneyline,,1.3472,3.43,,,,2027-01-02 09:42:51.903914+00:00
+1642758305,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Nuno Borges,Sebastian Baez,spread,-1.5,1.9524,1.9009,,,,2027-01-02 09:42:51.903914+00:00
+1642758305,2027-01-03 01:00:00+00:00,ATP Brisbane - R1,Nuno Borges,Sebastian Baez,total,2.5,,,,2.69,1.5,2027-01-02 09:42:51.903914+00:00
+1642777994,2027-01-03 05:30:00+00:00,ATP Brisbane - Doubles,Nuno Borges / Arthur Rinderknech,Cruz Hewitt / Alex De Minaur,moneyline,,1.3115,3.45,,,,2027-01-02 09:42:51.903914+00:00
+1642778076,2027-01-03 07:00:00+00:00,WTA Brisbane - Doubles,Mirra Andreeva / Diana Shnaider,Sara Errani / Jasmine Paolini,moneyline,,1.8333,1.9709,,,,2027-01-02 09:42:51.903914+00:00
+1642789277,2027-01-02 22:00:00+00:00,WTA Auckland - Qualifiers,Mary Stoiana,Anna Siskova,moneyline,,1.4587,2.8,,,,2027-01-02 09:42:51.903914+00:00
+1642789277,2027-01-02 22:00:00+00:00,WTA Auckland - Qualifiers,Mary Stoiana,Anna Siskova,spread,-1.5,2.2,1.6897,,,,2027-01-02 09:42:51.903914+00:00
+1642789277,2027-01-02 22:00:00+00:00,WTA Auckland - Qualifiers,Mary Stoiana,Anna Siskova,total,2.5,,,,2.47,1.5556,2027-01-02 09:42:51.903914+00:00
+1642777996,2027-01-03 00:00:00+00:00,ATP Brisbane - Doubles,N.Sriram Balaji / Marcelo Melo,Ignacio Buse / Marco Trungelliti,moneyline,,1.2488,3.98,,,,2027-01-02 09:42:51.903914+00:00
+1642798801,2027-01-03 00:00:00+00:00,ATP Brisbane - Qualifiers,Max Purcell,Henrique Rocha,moneyline,,1.9174,1.9174,,,,2027-01-02 09:42:51.903914+00:00
+1642798801,2027-01-03 00:00:00+00:00,ATP Brisbane - Qualifiers,Max Purcell,Henrique Rocha,spread,-1.5,3.03,1.3922,,,,2027-01-02 09:42:51.903914+00:00
+1642798801,2027-01-03 00:00:00+00:00,ATP Brisbane - Qualifiers,Max Purcell,Henrique Rocha,total,2.5,,,,2.38,1.5952,2027-01-02 09:42:51.903914+00:00
+1642777886,2027-01-03 00:00:00+00:00,ATP Brisbane - Doubles,Sebastian Baez / Adolfo Daniel Vallejo,Max Purcell / Jordan Thompson,moneyline,,7.31,1.0925,,,,2027-01-02 09:42:51.903914+00:00
+1642777913,2027-01-03 00:00:00+00:00,ATP Brisbane - R1,Alexander Zverev,Adolfo Daniel Vallejo,moneyline,,1.0699,9.46,,,,2027-01-02 09:42:51.903914+00:00
+1642777913,2027-01-03 00:00:00+00:00,ATP Brisbane - R1,Alexander Zverev,Adolfo Daniel Vallejo,spread,-1.5,1.3344,3.45,,,,2027-01-02 09:42:51.903914+00:00
+1642777913,2027-01-03 00:00:00+00:00,ATP Brisbane - R1,Alexander Zverev,Adolfo Daniel Vallejo,total,2.5,,,,4.02,1.266,2027-01-02 09:42:51.903914+00:00
+1642777185,2027-01-03 00:00:00+00:00,ATP Brisbane - Doubles,Tomas Machac / Matej Vocel,Ethan Quinn / Learner Tien,moneyline,,1.3448,3.24,,,,2027-01-02 09:42:51.903914+00:00
+1642798804,2027-01-03 00:00:00+00:00,ATP Brisbane - Qualifiers,Stefano Travaglia,Yunchaokete Bu,moneyline,,2.62,1.5128,,,,2027-01-02 09:42:51.903914+00:00
+1642798804,2027-01-03 00:00:00+00:00,ATP Brisbane - Qualifiers,Stefano Travaglia,Yunchaokete Bu,spread,1.5,1.6452,2.27,,,,2027-01-02 09:42:51.903914+00:00
+1642798804,2027-01-03 00:00:00+00:00,ATP Brisbane - Qualifiers,Stefano Travaglia,Yunchaokete Bu,total,2.5,,,,2.46,1.5618,2027-01-02 09:42:51.903914+00:00
