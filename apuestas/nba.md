@@ -1,6 +1,6 @@
 # 🏀 NBA·NCAA · apuestas de valor
 
-Actualizado 02/01/2027 11:45 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/01/2027 11:54 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Wake Forest Demon Deacons vs Virginia Tech Hokies — 03/01 · 02:30
 
