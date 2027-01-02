@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 02/01/2027 00:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/01/2027 01:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Cagliari vs Genoa — 02/01 · 12:30
 
@@ -10426,4 +10426,179 @@ Faltas 14.7 - 12.4: total +26.5 53% · Guimaraes +13.5 59% · Rio Ave +13.5 37%
 Tiros a puerta 5.6 - 3.1: total +8.5 50% · Guimaraes +4.5 64% · Rio Ave +4.5 20%  
 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Rio Ave + Menos de 4.5 córners de Rio Ave + Menos de 13.5 faltas de Rio Ave → prob. 39%, cuota justa 2.59 (solo vale si la casa paga más)  
 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Rio Ave + Menos de 4.5 córners de Rio Ave + Menos de 13.5 faltas de Rio Ave + Menos de 2.5 tarjetas de Guimaraes → prob. 24%, cuota justa 4.16  
+
+## Leganes vs Celta B — 04/01 · 19:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Celta B +0.75 (hándicap asiático)** @ **1.83** (mejor del mercado) · prob 52% vs casas 52% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.49 - 1.03)  
+1 42% · X 30% · 2 28%  
+1X 72% · X2 58% · 12 70%  
++1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 50%  
+Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%  
+🔎 **Claves**  
+• Forma: Leganes ✅➖❌➖❌ | Celta B ➖➖❌➖❌  
+• H2H: sin precedentes  
+• Bajas: Leganes: sin bajas; Celta B: sin bajas  
+• Favorito de las casas: Leganes @ 1.73  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 4.0: total +10.5 43% · Leganes +5.5 54% · Celta B +4.5 37%  
+Tarjetas 2.9 - 3.1: total +6.5 38% · Leganes +2.5 55% · Celta B +3.5 37%  
+Faltas 14.7 - 13.5: total +27.5 53% · Leganes +14.5 50% · Celta B +14.5 38%  
+Tiros a puerta 5.5 - 3.6: total +8.5 55% · Leganes +5.5 46% · Celta B +4.5 30%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Celta B + Menos de 3.5 tarjetas de Celta B + Menos de 4.5 córners de Celta B → prob. 29%, cuota justa 3.43 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Celta B + Menos de 3.5 tarjetas de Celta B + Menos de 4.5 córners de Celta B + Menos de 14.5 faltas de Celta B → prob. 20%, cuota justa 5.02  
+
+## Annecy vs St Etienne — 04/01 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 2 · **Annecy +0.75 (hándicap asiático)** @ **1.93** (mejor del mercado) · prob 50% vs casas 50% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.33 - 1.38)  
+1 29% · X 29% · 2 42%  
+1X 58% · X2 71% · 12 71%  
++1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 56%  
+Marcadores: 1-1 13% · 0-1 9% · 1-2 8% · 1-0 8%  
+🔎 **Claves**  
+• Forma: Annecy ❌❌✅➖➖ | St Etienne ❌✅✅➖➖  
+• H2H: 6 desde 2022: 2V-1E-3D · 3.5 goles/partido · +2.5 en 83%  
+• Bajas: Annecy: sin bajas; St Etienne: sin bajas  
+• Favorito de las casas: St Etienne @ 1.68  
+📐 **Estadísticas esperadas**  
+Córners 4.4 - 5.1: total +9.5 47% · Annecy +5.5 29% · St Etienne +4.5 54%  
+Tarjetas 2.2 - 1.9: total +4.5 40% · Annecy +2.5 38% · St Etienne +2.5 30%  
+Faltas 14.4 - 12.9: total +29.5 33% · Annecy +14.5 47% · St Etienne +15.5 24%  
+Tiros a puerta 3.8 - 4.6: total +9.5 33% · Annecy +5.5 19% · St Etienne +4.5 47%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Annecy + Menos de 15.5 faltas de St Etienne + Menos de 5.5 córners de Annecy → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Annecy + Menos de 15.5 faltas de St Etienne + Menos de 5.5 córners de Annecy + Menos de 2.5 tarjetas de St Etienne → prob. 35%, cuota justa 2.87  
+
+## Metz vs Nancy — 04/01 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 2 · **Más de 2.5 goles** @ **1.95** (Bet365) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ goles» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.70 - 1.24)  
+1 44% · X 28% · 2 28%  
+1X 72% · X2 56% · 12 72%  
++1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 59%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Metz ❌✅✅✅❌ | Nancy ✅✅✅➖➖  
+• H2H: 12 desde 2005: 4V-5E-3D · 2.0 goles/partido · +2.5 en 50%  
+• Bajas: Metz: sin bajas; Nancy: sin bajas  
+• Favorito de las casas: Nancy @ 2.25  
+📐 **Estadísticas esperadas**  
+Córners 5.1 - 4.3: total +9.5 47% · Metz +5.5 40% · Nancy +4.5 42%  
+Tarjetas 2.0 - 2.1: total +4.5 39% · Metz +2.5 34% · Nancy +2.5 35%  
+Faltas 13.7 - 14.5: total +29.5 40% · Metz +14.5 40% · Nancy +15.5 38%  
+Tiros a puerta 4.3 - 4.0: total +9.5 33% · Metz +5.5 27% · Nancy +4.5 37%  
+🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Metz + Menos de 2.5 tarjetas de Metz + Menos de 15.5 faltas de Nancy → prob. 29%, cuota justa 3.41 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 5.5 tiros a puerta de Metz + Menos de 2.5 tarjetas de Metz + Menos de 15.5 faltas de Nancy + Menos de 5.5 córners de Metz + Más de 2.5 goles → prob. 10%, cuota justa 10.09  
+
+## Reims vs Laval — 04/01 · 20:45
+
+👀 candidata · 🇫🇷 Ligue 2 · **Gana Reims** @ **1.77** (Bwin) · prob 54% vs casas 54% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.86 - 0.99)  
+1 65% · X 22% · 2 13%  
+1X 87% · X2 35% · 12 78%  
++1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 53%  
+Marcadores: 1-1 11% · 1-0 10% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Reims ✅❌❌✅✅ | Laval ✅❌✅➖❌  
+• H2H: 10 desde 2005: 3V-4E-3D · 3.7 goles/partido · +2.5 en 70%  
+• Bajas: Reims: sin bajas; Laval: sin bajas  
+• Favorito de las casas: Reims @ 1.77  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 3.6: total +9.5 41% · Reims +5.5 44% · Laval +4.5 30%  
+Tarjetas 1.9 - 2.3: total +4.5 41% · Reims +2.5 29% · Laval +2.5 42%  
+Faltas 13.4 - 14.3: total +29.5 37% · Reims +14.5 37% · Laval +15.5 37%  
+Tiros a puerta 5.6 - 3.2: total +9.5 39% · Reims +5.5 48% · Laval +4.5 23%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Laval + Menos de 2.5 tarjetas de Reims + Menos de 4.5 córners de Laval → prob. 41%, cuota justa 2.46 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Laval + Menos de 2.5 tarjetas de Reims + Menos de 4.5 córners de Laval + Menos de 15.5 faltas de Laval → prob. 26%, cuota justa 3.88  
+
+## Betis vs Alaves — 04/01 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga · **Gana Betis** @ **1.70** (Bet365) · prob 57% vs casas 57% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.75 - 0.93)  
+1 55% · X 26% · 2 19%  
+1X 81% · X2 45% · 12 74%  
++1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 51%  
+Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%  
+🔎 **Claves**  
+• Forma: Betis ➖❌✅➖❌ | Alaves ✅✅➖➖✅  
+• H2H: 22 desde 2005: 9V-6E-7D · 2.3 goles/partido · +2.5 en 45%  
+• Bajas: Betis: 3 fuera, 3 duda (Antony, Dani Ceballos, Valentin Gomez); Alaves: 5 fuera, 1 duda (Abderrahman Rebbach, Antonio Sivera, Hugo Novoa)  
+• Favorito de las casas: Betis @ 1.70  
+📐 **Estadísticas esperadas**  
+Córners 6.2 - 3.6: total +10.5 39% · Betis +5.5 55% · Alaves +4.5 30%  
+Tarjetas 2.1 - 2.7: total +5.5 35% · Betis +2.5 36% · Alaves +2.5 50%  
+Faltas 11.1 - 14.6: total +25.5 50% · Betis +12.5 33% · Alaves +12.5 68%  
+Tiros a puerta 5.6 - 3.6: total +9.5 44% · Betis +5.5 48% · Alaves +4.5 30%  
+🧩 Crear apuesta: Menos de 4.5 córners de Alaves + Menos de 4.5 tiros a puerta de Alaves + Más de 12.5 faltas de Alaves → prob. 37%, cuota justa 2.71 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 córners de Alaves + Menos de 4.5 tiros a puerta de Alaves + Más de 12.5 faltas de Alaves + Menos de 5.5 tarjetas → prob. 22%, cuota justa 4.58  
+
+## Eldense vs Ceuta — 04/01 · 21:00
+
+👀 candidata · 🇪🇸 LaLiga 2 · **Ceuta +0.75 (hándicap asiático)** @ **1.95** (mejor del mercado) · prob 50% vs casas 50% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 2.00 - 1.27)  
+1 60% · X 23% · 2 16%  
+1X 84% · X2 40% · 12 77%  
++1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 63%  
+Marcadores: 1-1 10% · 2-1 10% · 2-0 8% · 1-0 7%  
+🔎 **Claves**  
+• Forma: Eldense ❌✅➖❌✅ | Ceuta ❌❌➖➖❌  
+• H2H: sin precedentes  
+• Bajas: Eldense: 0 fuera, 1 duda; Ceuta: sin bajas  
+• Favorito de las casas: Eldense @ 1.68  
+📐 **Estadísticas esperadas**  
+Córners 6.0 - 3.8: total +10.5 39% · Eldense +5.5 52% · Ceuta +4.5 33%  
+Tarjetas 2.5 - 3.0: total +6.5 32% · Eldense +2.5 46% · Ceuta +3.5 34%  
+Faltas 15.4 - 12.9: total +27.5 54% · Eldense +14.5 56% · Ceuta +14.5 32%  
+Tiros a puerta 6.2 - 3.0: total +8.5 56% · Eldense +5.5 57% · Ceuta +4.5 19%  
+🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Ceuta + Menos de 6.5 tarjetas + Menos de 14.5 faltas de Ceuta → prob. 40%, cuota justa 2.51 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 4.5 tiros a puerta de Ceuta + Menos de 6.5 tarjetas + Menos de 14.5 faltas de Ceuta + Menos de 4.5 córners de Ceuta + Más de 2.5 goles → prob. 17%, cuota justa 5.93  
+
+## Estoril vs Maritimo — 04/01 · 21:15
+
+👀 candidata · 🇵🇹 Primeira Liga · **Maritimo +0.25 (hándicap asiático)** @ **2.00** (mejor del mercado) · prob 48% vs casas 48% · ventaja -3%
+
+- ❌ Valor: ventaja -3% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «⚽ hándicap» sin pérdidas demostradas
+
+📊 **Escenarios** (goles esperados 1.62 - 1.17)  
+1 51% · X 27% · 2 23%  
+1X 77% · X2 49% · 12 73%  
++1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 56%  
+Marcadores: 1-1 12% · 2-1 9% · 1-0 9% · 2-0 8%  
+🔎 **Claves**  
+• Forma: Estoril ❌➖✅❌➖ | Maritimo ❌❌❌➖❌  
+• H2H: 16 desde 2012: 6V-7E-3D · 2.0 goles/partido · +2.5 en 38%  
+• Bajas: Estoril: 6 fuera, 0 duda (Antef Tsoungui, Pedro Carvalho, Ferro); Maritimo: 1 fuera, 0 duda (Ibrahim Alani)  
+• Favorito de las casas: Estoril @ 2.10  
+📐 **Estadísticas esperadas**  
+Córners 5.4 - 4.3: total +9.5 50% · Estoril +5.5 44% · Maritimo +4.5 42%  
+Tarjetas 2.2 - 2.3: total +5.5 30% · Estoril +2.5 37% · Maritimo +2.5 41%  
+Faltas 11.5 - 13.4: total +26.5 37% · Estoril +13.5 27% · Maritimo +13.5 46%  
+Tiros a puerta 4.9 - 3.6: total +8.5 47% · Estoril +4.5 53% · Maritimo +4.5 30%  
+🧩 Crear apuesta: Menos de 13.5 faltas de Estoril + Menos de 4.5 tiros a puerta de Maritimo + Menos de 5.5 tarjetas → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)  
+🚀 Combinada larga: Menos de 13.5 faltas de Estoril + Menos de 4.5 tiros a puerta de Maritimo + Menos de 5.5 tarjetas + Menos de 4.5 córners de Maritimo → prob. 23%, cuota justa 4.34  
 

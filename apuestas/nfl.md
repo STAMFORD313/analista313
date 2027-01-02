@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 02/01/2027 00:39 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/01/2027 01:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Wake Forest Demon Deacons vs Texas Longhorns — 02/01 · 02:00
 
@@ -903,4 +903,54 @@ Hándicap DEN -2.5 · Total puntos 38.5
 • Favorito de las casas: Denver Broncos @ 1.70  
 🧩 Combinada: Gana New England Patriots + Más de 38.5 puntos → prob. 23%, cuota justa 4.38  
 🎯 No simulada (NFL): cuota DraftKings aprox. 4.05 (producto de piernas) · prob. 23% · ventaja -8%  
+
+## Green Bay Packers vs Houston Texans — 05/01 · 02:15
+
+👀 candidata · 🏈 NFL · **Más de 41.5 puntos** @ **1.95** (DraftKings) · prob 49% vs casas 49% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 totales» sin pérdidas demostradas
+
+📊 **Escenarios**: total esperado **40.6** puntos · línea 41.5  
+Más 49% · Menos 51%  
+🔎 **Claves**  
+• Forma: Green Bay Packers ❌✅❌✅❌ | Houston Texans ✅❌❌❌✅  
+• H2H: 5 desde 2016: 4-1  
+• Bajas: Green Bay Packers: 1 fuera, 24 duda (Aaron Banks); Houston Texans: 3 fuera, 22 duda (Tommy Togiai, Nikko Remigio, Dylan Horton)  
+🧩 Combinada: Gana Houston Texans + Más de 41.5 puntos → prob. 19%, cuota justa 5.21  
+🎯 No simulada (NFL): cuota DraftKings aprox. 4.82 (producto de piernas) · prob. 19% · ventaja -7%  
+
+## Green Bay Packers vs Houston Texans — 05/01 · 02:15
+
+👀 candidata · 🏈 NFL · **Green Bay Packers -3.5** @ **1.94** (DraftKings) · prob 50% vs casas 50% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
+
+📊 **Escenarios**: Green Bay Packers cubre -3.5 con prob. 50% (casas 50%)  
+🔎 **Claves**  
+• Forma: Green Bay Packers ❌✅❌✅❌ | Houston Texans ✅❌❌❌✅  
+• H2H: 5 desde 2016: 4-1  
+• Bajas: Green Bay Packers: 1 fuera, 24 duda (Aaron Banks); Houston Texans: 3 fuera, 22 duda (Tommy Togiai, Nikko Remigio, Dylan Horton)  
+🧩 Combinada: Gana Houston Texans + Más de 41.5 puntos → prob. 19%, cuota justa 5.21  
+🎯 No simulada (NFL): cuota DraftKings aprox. 4.82 (producto de piernas) · prob. 19% · ventaja -7%  
+
+## Green Bay Packers vs Houston Texans — 05/01 · 02:15
+
+👀 candidata · 🏈 NFL · **Gana Green Bay Packers** @ **1.57** (DraftKings) · prob 61% vs casas 61% · ventaja -4%
+
+- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🏈 favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Elo con 3.379 partidos y bajas)  
+Gana Green Bay Packers 62% · Gana Houston Texans 38%  
+Casas: Green Bay Packers 61% · Houston Texans 39%  
+Hándicap GB -3.5 · Total puntos 41.5  
+🔎 **Claves**  
+• Forma: Green Bay Packers ❌✅❌✅❌ | Houston Texans ✅❌❌❌✅  
+• H2H: 5 desde 2016: 4-1  
+• Bajas: Green Bay Packers: 1 fuera, 24 duda (Aaron Banks); Houston Texans: 3 fuera, 22 duda (Tommy Togiai, Nikko Remigio, Dylan Horton)  
+• Favorito de las casas: Green Bay Packers @ 1.57  
+🧩 Combinada: Gana Houston Texans + Más de 41.5 puntos → prob. 19%, cuota justa 5.21  
+🎯 No simulada (NFL): cuota DraftKings aprox. 4.82 (producto de piernas) · prob. 19% · ventaja -7%  
 

@@ -1,6 +1,5 @@
 {
  "analyzed": [
-  "cfb|2026-12-25|UNLV Rebels|San Diego State Aztecs",
   "cfb|2026-12-26|Northwestern Wildcats|Virginia Cavaliers",
   "cfb|2026-12-26|Pittsburgh Panthers|James Madison Dukes",
   "cfb|2026-12-26|North Carolina Tar Heels|Illinois Fighting Illini",
@@ -21,14 +20,8 @@
   "cfb|2027-01-02|Louisiana Tech Bulldogs|Memphis Tigers",
   "cfb|2027-01-02|North Dakota State Bison|Ohio Bobcats",
   "cfb|2027-01-03|LSU Tigers|Iowa State Cyclones",
-  "nfl|2026-12-25|Philadelphia Eagles|Houston Texans",
-  "nba|2026-12-25|New York Knicks|San Antonio Spurs",
-  "nba|2026-12-25|Boston Celtics|Miami Heat",
-  "nba|2026-12-25|Los Angeles Lakers|Philadelphia 76ers",
   "nba|2026-12-26|Minnesota Timberwolves|Oklahoma City Thunder",
   "nba|2026-12-26|Golden State Warriors|Denver Nuggets",
-  "nfl|2026-12-25|Chicago Bears|Green Bay Packers",
-  "nfl|2026-12-25|Denver Broncos|Buffalo Bills",
   "nfl|2026-12-26|Seattle Seahawks|Los Angeles Rams",
   "nba|2026-12-26|Washington Wizards|Portland Trail Blazers",
   "nba|2026-12-26|Atlanta Hawks|Charlotte Hornets",
@@ -920,9 +913,6 @@
   "wta|2027-01-02|Sho Shimabukuro|Nishesh Basavareddy",
   "wta|2027-01-02|Ethan Quinn|Casey Hoole",
   "wta|2027-01-02|Titouan Droguet|Philip Sekulic",
-  "fc|2451691",
-  "fc|2450826",
-  "fc|2450662",
   "fc|2451171",
   "fc|2450588",
   "fc|2450669",
@@ -1922,7 +1912,49 @@
   "fc|2461594",
   "fc|2461918",
   "fc|2461914",
-  "fc|2462156"
+  "fc|2462156",
+  "SP2|2027-01-04|Leganes|Celta B",
+  "F2|2027-01-04|Annecy|St Etienne",
+  "F2|2027-01-04|Metz|Nancy",
+  "F2|2027-01-04|Reims|Laval",
+  "SP1|2027-01-04|Betis|Alaves",
+  "SP2|2027-01-04|Eldense|Ceuta",
+  "P1|2027-01-04|Estoril|Maritimo",
+  "nba|2027-01-05|Indiana Pacers|Chicago Bulls",
+  "nba|2027-01-05|Philadelphia 76ers|Atlanta Hawks",
+  "nba|2027-01-05|New Orleans Pelicans|Dallas Mavericks",
+  "nba|2027-01-05|Phoenix Suns|Boston Celtics",
+  "nba|2027-01-05|Utah Jazz|Brooklyn Nets",
+  "nba|2027-01-05|Portland Trail Blazers|New York Knicks",
+  "nfl|2027-01-05|Green Bay Packers|Houston Texans",
+  "nhl|2027-01-05|Buffalo Sabres|Winnipeg Jets",
+  "nhl|2027-01-05|Montreal Canadiens|Chicago Blackhawks",
+  "nhl|2027-01-05|Washington Capitals|Toronto Maple Leafs",
+  "nhl|2027-01-05|Dallas Stars|Detroit Red Wings",
+  "nhl|2027-01-05|Colorado Avalanche|Vegas Golden Knights",
+  "nhl|2027-01-05|Los Angeles Kings|Philadelphia Flyers",
+  "nhl|2027-01-05|San Jose Sharks|New Jersey Devils",
+  "cbb|2027-01-04|Princeton Tigers|Pennsylvania Quakers",
+  "cbb|2027-01-04|Dartmouth Big Green|Harvard Crimson",
+  "cbb|2027-01-05|Alabama State Hornets|Arkansas-Pine Bluff Golden Lions",
+  "cbb|2027-01-05|Incarnate Word Cardinals|UT Rio Grande Valley Vaqueros",
+  "cbb|2027-01-05|Lamar Cardinals|SE Louisiana Lions",
+  "cbb|2027-01-05|New Haven Chargers|Long Island University Sharks",
+  "cbb|2027-01-05|Le Moyne Dolphins|Mercyhurst Lakers",
+  "cbb|2027-01-05|Stonehill Skyhawks|Fairleigh Dickinson Knights",
+  "cbb|2027-01-05|Central Connecticut Blue Devils|Wagner Seahawks",
+  "cbb|2027-01-05|Yale Bulldogs|Brown Bears",
+  "cbb|2027-01-05|Nicholls Colonels|Northwestern State Demons",
+  "cbb|2027-01-05|Bradley Braves|Murray State Racers",
+  "cbb|2027-01-05|East Texas A&M Lions|LSU New Orleans Privateers",
+  "cbb|2027-01-05|Prairie View A&M Panthers|Southern Jaguars",
+  "cbb|2027-01-05|Texas A&M-Corpus Christi Islanders|Houston Christian Huskies",
+  "cbb|2027-01-05|Texas Southern Tigers|Grambling Tigers",
+  "cbb|2027-01-05|Alabama A&M Bulldogs|Mississippi Valley State Delta Devils",
+  "cbb|2027-01-05|McNeese Cowboys|Stephen F. Austin Lumberjacks",
+  "fc|2461933",
+  "fc|2461936",
+  "fc|2461935"
  ],
  "signals": [
   {
@@ -12380,7 +12412,12 @@
    "version": "ede3dc8",
    "bajas": "Birmingham: sin bajas; Portsmouth: 1 fuera, 2 duda (Mark Kosznovszky)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -12401,7 +12438,12 @@
    "version": "ede3dc8",
    "bajas": "Birmingham: sin bajas; Portsmouth: 1 fuera, 2 duda (Mark Kosznovszky)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -12422,7 +12464,12 @@
    "version": "ede3dc8",
    "bajas": "Birmingham: sin bajas; Portsmouth: 1 fuera, 2 duda (Mark Kosznovszky)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -12443,7 +12490,12 @@
    "version": "ede3dc8",
    "bajas": "Birmingham: sin bajas; Portsmouth: 1 fuera, 2 duda (Mark Kosznovszky)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -12464,7 +12516,12 @@
    "version": "ede3dc8",
    "bajas": "Birmingham: sin bajas; Portsmouth: 1 fuera, 2 duda (Mark Kosznovszky)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -12485,7 +12542,12 @@
    "version": "ede3dc8",
    "bajas": "Birmingham: sin bajas; Portsmouth: 1 fuera, 2 duda (Mark Kosznovszky)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -12527,7 +12589,12 @@
    "version": "ede3dc8",
    "bajas": "Bristol City: 0 fuera, 1 duda; West Ham: 0 fuera, 4 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -12548,7 +12615,12 @@
    "version": "ede3dc8",
    "bajas": "Bristol City: 0 fuera, 1 duda; West Ham: 0 fuera, 4 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -12569,7 +12641,12 @@
    "version": "ede3dc8",
    "bajas": "Bristol City: 0 fuera, 1 duda; West Ham: 0 fuera, 4 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -12590,7 +12667,12 @@
    "version": "ede3dc8",
    "bajas": "Bristol City: 0 fuera, 1 duda; West Ham: 0 fuera, 4 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -12611,7 +12693,12 @@
    "version": "ede3dc8",
    "bajas": "Bristol City: 0 fuera, 1 duda; West Ham: 0 fuera, 4 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -12632,7 +12719,12 @@
    "version": "ede3dc8",
    "bajas": "Bristol City: 0 fuera, 1 duda; West Ham: 0 fuera, 4 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -12674,7 +12766,12 @@
    "version": "ede3dc8",
    "bajas": "Derby: 0 fuera, 4 duda; Blackburn: 2 fuera, 5 duda (Gady Beyuku, Balazs Toth)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -12695,7 +12792,12 @@
    "version": "ede3dc8",
    "bajas": "Derby: 0 fuera, 4 duda; Blackburn: 2 fuera, 5 duda (Gady Beyuku, Balazs Toth)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -12716,7 +12818,12 @@
    "version": "ede3dc8",
    "bajas": "Derby: 0 fuera, 4 duda; Blackburn: 2 fuera, 5 duda (Gady Beyuku, Balazs Toth)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -12737,7 +12844,12 @@
    "version": "ede3dc8",
    "bajas": "Derby: 0 fuera, 4 duda; Blackburn: 2 fuera, 5 duda (Gady Beyuku, Balazs Toth)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -12758,7 +12870,12 @@
    "version": "ede3dc8",
    "bajas": "Derby: 0 fuera, 4 duda; Blackburn: 2 fuera, 5 duda (Gady Beyuku, Balazs Toth)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -12779,7 +12896,12 @@
    "version": "ede3dc8",
    "bajas": "Derby: 0 fuera, 4 duda; Blackburn: 2 fuera, 5 duda (Gady Beyuku, Balazs Toth)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHA",
@@ -12821,7 +12943,12 @@
    "version": "ede3dc8",
    "bajas": "Middlesbrough: 0 fuera, 2 duda; Preston: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "7-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -12842,7 +12969,12 @@
    "version": "ede3dc8",
    "bajas": "Middlesbrough: 0 fuera, 2 duda; Preston: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "7-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -12863,7 +12995,12 @@
    "version": "ede3dc8",
    "bajas": "Middlesbrough: 0 fuera, 2 duda; Preston: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "7-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -12884,7 +13021,12 @@
    "version": "ede3dc8",
    "bajas": "Middlesbrough: 0 fuera, 2 duda; Preston: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "7-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -12905,7 +13047,12 @@
    "version": "ede3dc8",
    "bajas": "Middlesbrough: 0 fuera, 2 duda; Preston: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "7-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -12926,7 +13073,12 @@
    "version": "ede3dc8",
    "bajas": "Middlesbrough: 0 fuera, 2 duda; Preston: 0 fuera, 1 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "7-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -12967,7 +13119,12 @@
    "version": "ede3dc8",
    "bajas": "Norwich: 1 fuera, 4 duda (Gabriel Forsyth); Lincoln: 1 fuera, 1 duda (Tendayi Darikwa)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "3-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -12988,7 +13145,12 @@
    "version": "ede3dc8",
    "bajas": "Norwich: 1 fuera, 4 duda (Gabriel Forsyth); Lincoln: 1 fuera, 1 duda (Tendayi Darikwa)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "3-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -13009,7 +13171,12 @@
    "version": "ede3dc8",
    "bajas": "Norwich: 1 fuera, 4 duda (Gabriel Forsyth); Lincoln: 1 fuera, 1 duda (Tendayi Darikwa)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "3-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -13030,7 +13197,12 @@
    "version": "ede3dc8",
    "bajas": "Norwich: 1 fuera, 4 duda (Gabriel Forsyth); Lincoln: 1 fuera, 1 duda (Tendayi Darikwa)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "3-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -13051,7 +13223,12 @@
    "version": "ede3dc8",
    "bajas": "Norwich: 1 fuera, 4 duda (Gabriel Forsyth); Lincoln: 1 fuera, 1 duda (Tendayi Darikwa)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "3-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -13072,7 +13249,12 @@
    "version": "ede3dc8",
    "bajas": "Norwich: 1 fuera, 4 duda (Gabriel Forsyth); Lincoln: 1 fuera, 1 duda (Tendayi Darikwa)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "3-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -13114,7 +13296,12 @@
    "version": "ede3dc8",
    "bajas": "Southampton: 1 fuera, 3 duda (Flynn Downes); Cardiff: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -13135,7 +13322,12 @@
    "version": "ede3dc8",
    "bajas": "Southampton: 1 fuera, 3 duda (Flynn Downes); Cardiff: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -13156,7 +13348,12 @@
    "version": "ede3dc8",
    "bajas": "Southampton: 1 fuera, 3 duda (Flynn Downes); Cardiff: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -13177,7 +13374,12 @@
    "version": "ede3dc8",
    "bajas": "Southampton: 1 fuera, 3 duda (Flynn Downes); Cardiff: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -13198,7 +13400,12 @@
    "version": "ede3dc8",
    "bajas": "Southampton: 1 fuera, 3 duda (Flynn Downes); Cardiff: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -13219,7 +13426,12 @@
    "version": "ede3dc8",
    "bajas": "Southampton: 1 fuera, 3 duda (Flynn Downes); Cardiff: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "2-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHA",
@@ -13261,7 +13473,12 @@
    "version": "ede3dc8",
    "bajas": "Swansea: 1 fuera, 4 duda (Adam Idah); Charlton: 1 fuera, 3 duda (Zach Mitchell)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "3-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -13282,7 +13499,12 @@
    "version": "ede3dc8",
    "bajas": "Swansea: 1 fuera, 4 duda (Adam Idah); Charlton: 1 fuera, 3 duda (Zach Mitchell)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "3-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -13303,7 +13525,12 @@
    "version": "ede3dc8",
    "bajas": "Swansea: 1 fuera, 4 duda (Adam Idah); Charlton: 1 fuera, 3 duda (Zach Mitchell)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "3-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -13324,7 +13551,12 @@
    "version": "ede3dc8",
    "bajas": "Swansea: 1 fuera, 4 duda (Adam Idah); Charlton: 1 fuera, 3 duda (Zach Mitchell)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "3-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -13345,7 +13577,12 @@
    "version": "ede3dc8",
    "bajas": "Swansea: 1 fuera, 4 duda (Adam Idah); Charlton: 1 fuera, 3 duda (Zach Mitchell)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "3-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -13366,7 +13603,12 @@
    "version": "ede3dc8",
    "bajas": "Swansea: 1 fuera, 4 duda (Adam Idah); Charlton: 1 fuera, 3 duda (Zach Mitchell)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "3-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "AHH",
@@ -13428,7 +13670,12 @@
    "version": "ede3dc8",
    "bajas": "West Brom: 0 fuera, 4 duda; Stoke: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -13449,7 +13696,12 @@
    "version": "ede3dc8",
    "bajas": "West Brom: 0 fuera, 4 duda; Stoke: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -13470,7 +13722,12 @@
    "version": "ede3dc8",
    "bajas": "West Brom: 0 fuera, 4 duda; Stoke: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -13491,7 +13748,12 @@
    "version": "ede3dc8",
    "bajas": "West Brom: 0 fuera, 4 duda; Stoke: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -13512,7 +13774,12 @@
    "version": "ede3dc8",
    "bajas": "West Brom: 0 fuera, 4 duda; Stoke: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -13533,7 +13800,12 @@
    "version": "ede3dc8",
    "bajas": "West Brom: 0 fuera, 4 duda; Stoke: 0 fuera, 2 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-0",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -13574,7 +13846,12 @@
    "version": "ede3dc8",
    "bajas": "Wrexham: 1 fuera, 3 duda (Callum O'Hare); Bolton: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -13595,7 +13872,12 @@
    "version": "ede3dc8",
    "bajas": "Wrexham: 1 fuera, 3 duda (Callum O'Hare); Bolton: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -13616,7 +13898,12 @@
    "version": "ede3dc8",
    "bajas": "Wrexham: 1 fuera, 3 duda (Callum O'Hare); Bolton: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -13637,7 +13924,12 @@
    "version": "ede3dc8",
    "bajas": "Wrexham: 1 fuera, 3 duda (Callum O'Hare); Bolton: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -13658,7 +13950,12 @@
    "version": "ede3dc8",
    "bajas": "Wrexham: 1 fuera, 3 duda (Callum O'Hare); Bolton: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -13679,7 +13976,12 @@
    "version": "ede3dc8",
    "bajas": "Wrexham: 1 fuera, 3 duda (Callum O'Hare); Bolton: sin bajas",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "1-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "O25",
@@ -13720,7 +14022,12 @@
    "version": "ede3dc8",
    "bajas": "Burnley: 0 fuera, 7 duda; Sheffield United: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "4-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -13741,7 +14048,12 @@
    "version": "ede3dc8",
    "bajas": "Burnley: 0 fuera, 7 duda; Sheffield United: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "4-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_o",
@@ -13762,7 +14074,12 @@
    "version": "ede3dc8",
    "bajas": "Burnley: 0 fuera, 7 duda; Sheffield United: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "4-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -13783,7 +14100,12 @@
    "version": "ede3dc8",
    "bajas": "Burnley: 0 fuera, 7 duda; Sheffield United: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "4-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -13804,7 +14126,12 @@
    "version": "ede3dc8",
    "bajas": "Burnley: 0 fuera, 7 duda; Sheffield United: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "4-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -13825,7 +14152,12 @@
    "version": "ede3dc8",
    "bajas": "Burnley: 0 fuera, 7 duda; Sheffield United: 0 fuera, 3 duda",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "4-2",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -13866,7 +14198,12 @@
    "version": "ede3dc8",
    "bajas": "Leeds: 2 fuera, 0 duda (Brenden Aaronson, Mateo Joseph); Everton: 1 fuera, 0 duda (Christian Noergaard)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "3-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_t_u",
@@ -13887,7 +14224,12 @@
    "version": "ede3dc8",
    "bajas": "Leeds: 2 fuera, 0 duda (Brenden Aaronson, Mateo Joseph); Everton: 1 fuera, 0 duda (Christian Noergaard)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "3-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_o",
@@ -13908,7 +14250,12 @@
    "version": "ede3dc8",
    "bajas": "Leeds: 2 fuera, 0 duda (Brenden Aaronson, Mateo Joseph); Everton: 1 fuera, 0 duda (Christian Noergaard)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "3-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_h_u",
@@ -13929,7 +14276,12 @@
    "version": "ede3dc8",
    "bajas": "Leeds: 2 fuera, 0 duda (Brenden Aaronson, Mateo Joseph); Everton: 1 fuera, 0 duda (Christian Noergaard)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "3-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_o",
@@ -13950,7 +14302,12 @@
    "version": "ede3dc8",
    "bajas": "Leeds: 2 fuera, 0 duda (Brenden Aaronson, Mateo Joseph); Everton: 1 fuera, 0 duda (Christian Noergaard)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": false,
+   "fuente": "ESPN",
+   "score": "3-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "corners_a_u",
@@ -13971,7 +14328,12 @@
    "version": "ede3dc8",
    "bajas": "Leeds: 2 fuera, 0 duda (Brenden Aaronson, Mateo Joseph); Everton: 1 fuera, 0 duda (Christian Noergaard)",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "result": true,
+   "fuente": "ESPN",
+   "score": "3-1",
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "H",
@@ -35809,25 +36171,16 @@
    "start": "2027-01-01T23:41:00+00:00",
    "league": "🎮⚽ FC 27 · Serie A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 125.472 partidos)",
-    "Goles esperados: goldfer 4.15 · ssstasonn 1.35",
-    "Ganador: goldfer 87% · empate 8% · ssstasonn 5%",
-    "Total: más de 5.5 goles 47% · menos 53%",
-    "Hándicap goldfer: −1.5 70% · −2.5 54%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: goldfer ✅✅❌✅✅ | ssstasonn ❌❌➖❌❌",
-    "• Partidos: goldfer 1108 | ssstasonn 1756",
-    "• Liga: Serie A",
-    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
-   ],
    "context": "EA FC Esoccer Battle goldfer vs ssstasonn (Serie A): goles esperados 4.15-1.35, 1X2 87%/8%/5%. Sin cuotas de casa.",
    "captured": "2027-01-01T22:57",
    "version": "2638d3f",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "5-0",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -35842,25 +36195,16 @@
    "start": "2027-01-01T23:53:00+00:00",
    "league": "🎮⚽ FC 27 · Serie A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 125.472 partidos)",
-    "Goles esperados: ssstasonn 1.49 · Kavviro 4.28",
-    "Ganador: ssstasonn 5% · empate 8% · Kavviro 87%",
-    "Total: más de 5.5 goles 52% · menos 48%",
-    "Hándicap Kavviro: −1.5 70% · −2.5 53%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: ssstasonn ❌❌➖❌❌ | Kavviro ✅❌✅✅✅",
-    "• Partidos: ssstasonn 1756 | Kavviro 1733",
-    "• Liga: Serie A",
-    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
-   ],
    "context": "EA FC Esoccer Battle ssstasonn vs Kavviro (Serie A): goles esperados 1.49-4.28, 1X2 5%/8%/87%. Sin cuotas de casa.",
    "captured": "2027-01-01T22:57",
    "version": "2638d3f",
    "bajas": "",
    "considered": true,
-   "placed": false
+   "placed": false,
+   "score": "3-4",
+   "result": true,
+   "close_p": null,
+   "logged": true
   },
   {
    "market": "A",
@@ -35876,20 +36220,6 @@
    "start": "2027-01-02T00:05:00+00:00",
    "league": "🎮⚽ FC 27 · Serie A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 125.501 partidos)",
-    "Goles esperados: Simaponika 1.46 · goldfer 3.12",
-    "Ganador: Simaponika 12% · empate 16% · goldfer 72%",
-    "Total: más de 4.5 goles 48% · menos 52%",
-    "Hándicap goldfer: −1.5 52% · −2.5 33%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Simaponika ❌➖❌❌❌ | goldfer ❌✅✅✅➖",
-    "• Partidos: Simaponika 2183 | goldfer 1110",
-    "• Liga: Serie A",
-    "• Unibet: 1 3.75 · X 5.00 · 2 1.50 (sin margen 24%/18%/59%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 1.50 (+8%) · Paf España 1.50 (+8%)"
-   ],
    "context": "EA FC Esoccer Battle Simaponika vs goldfer (Serie A): goles esperados 1.46-3.12, 1X2 12%/16%/72%. Sin cuotas de casa.",
    "captured": "2027-01-01T23:39",
    "version": "16051ab",
@@ -35911,23 +36241,504 @@
    "start": "2027-01-01T23:41:00+00:00",
    "league": "🎮⚽ FC 27 · Serie A",
    "sport": "🎮⚽",
-   "info": [
-    "📊 <b>Escenarios</b> (Poisson por jugador, 125.501 partidos)",
-    "Goles esperados: Simaponika 2.77 · v1zzy 2.60",
-    "Ganador: Simaponika 44% · empate 20% · v1zzy 36%",
-    "Total: más de 5.5 goles 45% · menos 55%",
-    "Hándicap Simaponika: −1.5 28% · −2.5 15%",
-    "",
-    "🔎 <b>Claves</b>",
-    "• Forma: Simaponika ❌➖❌❌❌ | v1zzy ✅✅❌❌❌",
-    "• Partidos: Simaponika 2183 | v1zzy 498",
-    "• Liga: Serie A",
-    "• Unibet: 1 1.92 · X 5.40 · 2 2.30 (sin margen 46%/16%/38%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.",
-    "• En España: LeoVegas España 5.40 (+8%) · Paf España 5.40 (+8%)"
-   ],
    "context": "EA FC Esoccer Battle Simaponika vs v1zzy (Serie A): goles esperados 2.77-2.60, 1X2 44%/20%/36%. Sin cuotas de casa.",
    "captured": "2027-01-01T23:39",
    "version": "16051ab",
+   "bajas": "",
+   "considered": true,
+   "placed": false,
+   "score": "1-2",
+   "result": false,
+   "close_p": null,
+   "logged": true
+  },
+  {
+   "market": "AHA",
+   "line": 0.75,
+   "odds": 1.83,
+   "book": "mejor del mercado",
+   "p": 0.522,
+   "implied": 0.519,
+   "edge": -0.044,
+   "key": "SP2|2027-01-04|Leganes|Celta B",
+   "match": "Leganes vs Celta B",
+   "pick": "Celta B +0.75 (hándicap asiático)",
+   "start": "2027-01-04T18:00:00+00:00",
+   "league": "🇪🇸 LaLiga 2",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 1.49 - 1.03)",
+    "1 42% · X 30% · 2 28%",
+    "1X 72% · X2 58% · 12 70%",
+    "+1.5 72% · +2.5 46% · +3.5 24% · Ambos marcan 50%",
+    "Marcadores: 1-1 13% · 1-0 11% · 2-1 9% · 2-0 9%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Leganes ✅➖❌➖❌ | Celta B ➖➖❌➖❌",
+    "• H2H: sin precedentes",
+    "• Bajas: Leganes: sin bajas; Celta B: sin bajas",
+    "• Favorito de las casas: Leganes @ 1.73",
+    "",
+    "📐 <b>Estadísticas esperadas</b>",
+    "Córners 6.2 - 4.0: total +10.5 43% · Leganes +5.5 54% · Celta B +4.5 37%",
+    "Tarjetas 2.9 - 3.1: total +6.5 38% · Leganes +2.5 55% · Celta B +3.5 37%",
+    "Faltas 14.7 - 13.5: total +27.5 53% · Leganes +14.5 50% · Celta B +14.5 38%",
+    "Tiros a puerta 5.5 - 3.6: total +8.5 55% · Leganes +5.5 46% · Celta B +4.5 30%",
+    "🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Celta B + Menos de 3.5 tarjetas de Celta B + Menos de 4.5 córners de Celta B → prob. 29%, cuota justa 3.43 (solo vale si la casa paga más)",
+    "🚀 Combinada larga: Menos de 4.5 tiros a puerta de Celta B + Menos de 3.5 tarjetas de Celta B + Menos de 4.5 córners de Celta B + Menos de 14.5 faltas de Celta B → prob. 20%, cuota justa 5.02"
+   ],
+   "context": "Leganes vs Celta B (🇪🇸 LaLiga 2). Modelo Poisson con historial desde 2005 y bajas: 1 42% X 30% 2 28%, +2.5 46%, ambos marcan 50%. Forma Leganes ✅➖❌➖❌, Celta B ➖➖❌➖❌ (✅ victoria ➖ empate ❌ derrota). H2H sin precedentes. Bajas Leganes: ninguna. Bajas Celta B: ninguna. Estadísticas del modelo: Córners 6.2 - 4.0: total +10.5 43% · Leganes +5.5 54% · Celta B +4.5 37% | Tarjetas 2.9 - 3.1: total +6.5 38% · Leganes +2.5 55% · Celta B +3.5 37% | Faltas 14.7 - 13.5: total +27.5 53% · Leganes +14.5 50% · Celta B +14.5 38% | Tiros a puerta 5.5 - 3.6: total +8.5 55% · Leganes +5.5 46% · Celta B +4.5 30% | 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Celta B + Menos de 3.5 tarjetas de Celta B + Menos de 4.5 córners de Celta B → prob. 29%, cuota justa 3.43 (solo vale si la casa paga más) | 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Celta B + Menos de 3.5 tarjetas de Celta B + Menos de 4.5 córners de Celta B + Menos de 14.5 faltas de Celta B → prob. 20%, cuota justa 5.02.",
+   "captured": "2027-01-02T00:10",
+   "version": "ec45956",
+   "bajas": "Leganes: sin bajas; Celta B: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "AHH",
+   "line": 0.75,
+   "odds": 1.93,
+   "book": "mejor del mercado",
+   "p": 0.504,
+   "implied": 0.495,
+   "edge": -0.028,
+   "key": "F2|2027-01-04|Annecy|St Etienne",
+   "match": "Annecy vs St Etienne",
+   "pick": "Annecy +0.75 (hándicap asiático)",
+   "start": "2027-01-04T19:45:00+00:00",
+   "league": "🇫🇷 Ligue 2",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 1.33 - 1.38)",
+    "1 29% · X 29% · 2 42%",
+    "1X 58% · X2 71% · 12 71%",
+    "+1.5 76% · +2.5 51% · +3.5 29% · Ambos marcan 56%",
+    "Marcadores: 1-1 13% · 0-1 9% · 1-2 8% · 1-0 8%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Annecy ❌❌✅➖➖ | St Etienne ❌✅✅➖➖",
+    "• H2H: 6 desde 2022: 2V-1E-3D · 3.5 goles/partido · +2.5 en 83%",
+    "• Bajas: Annecy: sin bajas; St Etienne: sin bajas",
+    "• Favorito de las casas: St Etienne @ 1.68",
+    "",
+    "📐 <b>Estadísticas esperadas</b>",
+    "Córners 4.4 - 5.1: total +9.5 47% · Annecy +5.5 29% · St Etienne +4.5 54%",
+    "Tarjetas 2.2 - 1.9: total +4.5 40% · Annecy +2.5 38% · St Etienne +2.5 30%",
+    "Faltas 14.4 - 12.9: total +29.5 33% · Annecy +14.5 47% · St Etienne +15.5 24%",
+    "Tiros a puerta 3.8 - 4.6: total +9.5 33% · Annecy +5.5 19% · St Etienne +4.5 47%",
+    "🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Annecy + Menos de 15.5 faltas de St Etienne + Menos de 5.5 córners de Annecy → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más)",
+    "🚀 Combinada larga: Menos de 5.5 tiros a puerta de Annecy + Menos de 15.5 faltas de St Etienne + Menos de 5.5 córners de Annecy + Menos de 2.5 tarjetas de St Etienne → prob. 35%, cuota justa 2.87"
+   ],
+   "context": "Annecy vs St Etienne (🇫🇷 Ligue 2). Modelo Poisson con historial desde 2005 y bajas: 1 29% X 29% 2 42%, +2.5 51%, ambos marcan 56%. Forma Annecy ❌❌✅➖➖, St Etienne ❌✅✅➖➖ (✅ victoria ➖ empate ❌ derrota). H2H 6 desde 2022: 2V-1E-3D · 3.5 goles/partido · +2.5 en 83%. Bajas Annecy: ninguna. Bajas St Etienne: ninguna. Estadísticas del modelo: Córners 4.4 - 5.1: total +9.5 47% · Annecy +5.5 29% · St Etienne +4.5 54% | Tarjetas 2.2 - 1.9: total +4.5 40% · Annecy +2.5 38% · St Etienne +2.5 30% | Faltas 14.4 - 12.9: total +29.5 33% · Annecy +14.5 47% · St Etienne +15.5 24% | Tiros a puerta 3.8 - 4.6: total +9.5 33% · Annecy +5.5 19% · St Etienne +4.5 47% | 🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Annecy + Menos de 15.5 faltas de St Etienne + Menos de 5.5 córners de Annecy → prob. 45%, cuota justa 2.21 (solo vale si la casa paga más) | 🚀 Combinada larga: Menos de 5.5 tiros a puerta de Annecy + Menos de 15.5 faltas de St Etienne + Menos de 5.5 córners de Annecy + Menos de 2.5 tarjetas de St Etienne → prob. 35%, cuota justa 2.87.",
+   "captured": "2027-01-02T00:10",
+   "version": "ec45956",
+   "bajas": "Annecy: sin bajas; St Etienne: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "O25",
+   "odds": 1.95,
+   "book": "Bet365",
+   "p": 0.495,
+   "implied": 0.495,
+   "edge": -0.036,
+   "key": "F2|2027-01-04|Metz|Nancy",
+   "match": "Metz vs Nancy",
+   "pick": "Más de 2.5 goles",
+   "start": "2027-01-04T19:45:00+00:00",
+   "league": "🇫🇷 Ligue 2",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 1.70 - 1.24)",
+    "1 44% · X 28% · 2 28%",
+    "1X 72% · X2 56% · 12 72%",
+    "+1.5 80% · +2.5 56% · +3.5 34% · Ambos marcan 59%",
+    "Marcadores: 1-1 12% · 2-1 9% · 1-0 8% · 2-0 8%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Metz ❌✅✅✅❌ | Nancy ✅✅✅➖➖",
+    "• H2H: 12 desde 2005: 4V-5E-3D · 2.0 goles/partido · +2.5 en 50%",
+    "• Bajas: Metz: sin bajas; Nancy: sin bajas",
+    "• Favorito de las casas: Nancy @ 2.25",
+    "",
+    "📐 <b>Estadísticas esperadas</b>",
+    "Córners 5.1 - 4.3: total +9.5 47% · Metz +5.5 40% · Nancy +4.5 42%",
+    "Tarjetas 2.0 - 2.1: total +4.5 39% · Metz +2.5 34% · Nancy +2.5 35%",
+    "Faltas 13.7 - 14.5: total +29.5 40% · Metz +14.5 40% · Nancy +15.5 38%",
+    "Tiros a puerta 4.3 - 4.0: total +9.5 33% · Metz +5.5 27% · Nancy +4.5 37%",
+    "🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Metz + Menos de 2.5 tarjetas de Metz + Menos de 15.5 faltas de Nancy → prob. 29%, cuota justa 3.41 (solo vale si la casa paga más)",
+    "🚀 Combinada larga: Menos de 5.5 tiros a puerta de Metz + Menos de 2.5 tarjetas de Metz + Menos de 15.5 faltas de Nancy + Menos de 5.5 córners de Metz + Más de 2.5 goles → prob. 10%, cuota justa 10.09"
+   ],
+   "context": "Metz vs Nancy (🇫🇷 Ligue 2). Modelo Poisson con historial desde 2005 y bajas: 1 44% X 28% 2 28%, +2.5 56%, ambos marcan 59%. Forma Metz ❌✅✅✅❌, Nancy ✅✅✅➖➖ (✅ victoria ➖ empate ❌ derrota). H2H 12 desde 2005: 4V-5E-3D · 2.0 goles/partido · +2.5 en 50%. Bajas Metz: ninguna. Bajas Nancy: ninguna. Estadísticas del modelo: Córners 5.1 - 4.3: total +9.5 47% · Metz +5.5 40% · Nancy +4.5 42% | Tarjetas 2.0 - 2.1: total +4.5 39% · Metz +2.5 34% · Nancy +2.5 35% | Faltas 13.7 - 14.5: total +29.5 40% · Metz +14.5 40% · Nancy +15.5 38% | Tiros a puerta 4.3 - 4.0: total +9.5 33% · Metz +5.5 27% · Nancy +4.5 37% | 🧩 Crear apuesta: Menos de 5.5 tiros a puerta de Metz + Menos de 2.5 tarjetas de Metz + Menos de 15.5 faltas de Nancy → prob. 29%, cuota justa 3.41 (solo vale si la casa paga más) | 🚀 Combinada larga: Menos de 5.5 tiros a puerta de Metz + Menos de 2.5 tarjetas de Metz + Menos de 15.5 faltas de Nancy + Menos de 5.5 córners de Metz + Más de 2.5 goles → prob. 10%, cuota justa 10.09.",
+   "captured": "2027-01-02T00:10",
+   "version": "ec45956",
+   "bajas": "Metz: sin bajas; Nancy: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "odds": 1.77,
+   "book": "Bwin",
+   "p": 0.544,
+   "implied": 0.544,
+   "edge": -0.038,
+   "key": "F2|2027-01-04|Reims|Laval",
+   "match": "Reims vs Laval",
+   "pick": "Reims",
+   "start": "2027-01-04T19:45:00+00:00",
+   "league": "🇫🇷 Ligue 2",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 1.86 - 0.99)",
+    "1 65% · X 22% · 2 13%",
+    "1X 87% · X2 35% · 12 78%",
+    "+1.5 78% · +2.5 54% · +3.5 32% · Ambos marcan 53%",
+    "Marcadores: 1-1 11% · 1-0 10% · 2-0 10% · 2-1 10%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Reims ✅❌❌✅✅ | Laval ✅❌✅➖❌",
+    "• H2H: 10 desde 2005: 3V-4E-3D · 3.7 goles/partido · +2.5 en 70%",
+    "• Bajas: Reims: sin bajas; Laval: sin bajas",
+    "• Favorito de las casas: Reims @ 1.77",
+    "",
+    "📐 <b>Estadísticas esperadas</b>",
+    "Córners 5.4 - 3.6: total +9.5 41% · Reims +5.5 44% · Laval +4.5 30%",
+    "Tarjetas 1.9 - 2.3: total +4.5 41% · Reims +2.5 29% · Laval +2.5 42%",
+    "Faltas 13.4 - 14.3: total +29.5 37% · Reims +14.5 37% · Laval +15.5 37%",
+    "Tiros a puerta 5.6 - 3.2: total +9.5 39% · Reims +5.5 48% · Laval +4.5 23%",
+    "🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Laval + Menos de 2.5 tarjetas de Reims + Menos de 4.5 córners de Laval → prob. 41%, cuota justa 2.46 (solo vale si la casa paga más)",
+    "🚀 Combinada larga: Menos de 4.5 tiros a puerta de Laval + Menos de 2.5 tarjetas de Reims + Menos de 4.5 córners de Laval + Menos de 15.5 faltas de Laval → prob. 26%, cuota justa 3.88"
+   ],
+   "context": "Reims vs Laval (🇫🇷 Ligue 2). Modelo Poisson con historial desde 2005 y bajas: 1 65% X 22% 2 13%, +2.5 54%, ambos marcan 53%. Forma Reims ✅❌❌✅✅, Laval ✅❌✅➖❌ (✅ victoria ➖ empate ❌ derrota). H2H 10 desde 2005: 3V-4E-3D · 3.7 goles/partido · +2.5 en 70%. Bajas Reims: ninguna. Bajas Laval: ninguna. Estadísticas del modelo: Córners 5.4 - 3.6: total +9.5 41% · Reims +5.5 44% · Laval +4.5 30% | Tarjetas 1.9 - 2.3: total +4.5 41% · Reims +2.5 29% · Laval +2.5 42% | Faltas 13.4 - 14.3: total +29.5 37% · Reims +14.5 37% · Laval +15.5 37% | Tiros a puerta 5.6 - 3.2: total +9.5 39% · Reims +5.5 48% · Laval +4.5 23% | 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Laval + Menos de 2.5 tarjetas de Reims + Menos de 4.5 córners de Laval → prob. 41%, cuota justa 2.46 (solo vale si la casa paga más) | 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Laval + Menos de 2.5 tarjetas de Reims + Menos de 4.5 córners de Laval + Menos de 15.5 faltas de Laval → prob. 26%, cuota justa 3.88.",
+   "captured": "2027-01-02T00:10",
+   "version": "ec45956",
+   "bajas": "Reims: sin bajas; Laval: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "odds": 1.7,
+   "book": "Bet365",
+   "p": 0.573,
+   "implied": 0.573,
+   "edge": -0.026,
+   "key": "SP1|2027-01-04|Betis|Alaves",
+   "match": "Betis vs Alaves",
+   "pick": "Betis",
+   "start": "2027-01-04T20:00:00+00:00",
+   "league": "🇪🇸 LaLiga",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 1.75 - 0.93)",
+    "1 55% · X 26% · 2 19%",
+    "1X 81% · X2 45% · 12 74%",
+    "+1.5 75% · +2.5 50% · +3.5 28% · Ambos marcan 51%",
+    "Marcadores: 1-1 12% · 1-0 11% · 2-0 10% · 2-1 10%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Betis ➖❌✅➖❌ | Alaves ✅✅➖➖✅",
+    "• H2H: 22 desde 2005: 9V-6E-7D · 2.3 goles/partido · +2.5 en 45%",
+    "• Bajas: Betis: 3 fuera, 3 duda (Antony, Dani Ceballos, Valentin Gomez); Alaves: 5 fuera, 1 duda (Abderrahman Rebbach, Antonio Sivera, Hugo Novoa)",
+    "• Favorito de las casas: Betis @ 1.70",
+    "",
+    "📐 <b>Estadísticas esperadas</b>",
+    "Córners 6.2 - 3.6: total +10.5 39% · Betis +5.5 55% · Alaves +4.5 30%",
+    "Tarjetas 2.1 - 2.7: total +5.5 35% · Betis +2.5 36% · Alaves +2.5 50%",
+    "Faltas 11.1 - 14.6: total +25.5 50% · Betis +12.5 33% · Alaves +12.5 68%",
+    "Tiros a puerta 5.6 - 3.6: total +9.5 44% · Betis +5.5 48% · Alaves +4.5 30%",
+    "🧩 Crear apuesta: Menos de 4.5 córners de Alaves + Menos de 4.5 tiros a puerta de Alaves + Más de 12.5 faltas de Alaves → prob. 37%, cuota justa 2.71 (solo vale si la casa paga más)",
+    "🚀 Combinada larga: Menos de 4.5 córners de Alaves + Menos de 4.5 tiros a puerta de Alaves + Más de 12.5 faltas de Alaves + Menos de 5.5 tarjetas → prob. 22%, cuota justa 4.58"
+   ],
+   "context": "Betis vs Alaves (🇪🇸 LaLiga). Modelo Poisson con historial desde 2005 y bajas: 1 55% X 26% 2 19%, +2.5 50%, ambos marcan 51%. Forma Betis ➖❌✅➖❌, Alaves ✅✅➖➖✅ (✅ victoria ➖ empate ❌ derrota). H2H 22 desde 2005: 9V-6E-7D · 2.3 goles/partido · +2.5 en 45%. Bajas Betis: Pablo Fornals M duda 14 PJ; Hector Bellerin D duda 16 PJ; Giovani Lo Celso M duda 3 PJ; Dani Ceballos M lesionado 9 PJ; Valentin Gomez D lesionado 5 PJ; Antony F lesionado 14 PJ. Bajas Alaves: Abderrahman Rebbach F sancionado 17 PJ; Antonio Sivera G sancionado 16 PJ; Mikel Rodriguez M lesionado 3 PJ; Facundo Garces D lesionado 0 PJ; Hugo Novoa D lesionado 4 PJ; Ander Guevara M duda 11 PJ. Estadísticas del modelo: Córners 6.2 - 3.6: total +10.5 39% · Betis +5.5 55% · Alaves +4.5 30% | Tarjetas 2.1 - 2.7: total +5.5 35% · Betis +2.5 36% · Alaves +2.5 50% | Faltas 11.1 - 14.6: total +25.5 50% · Betis +12.5 33% · Alaves +12.5 68% | Tiros a puerta 5.6 - 3.6: total +9.5 44% · Betis +5.5 48% · Alaves +4.5 30% | 🧩 Crear apuesta: Menos de 4.5 córners de Alaves + Menos de 4.5 tiros a puerta de Alaves + Más de 12.5 faltas de Alaves → prob. 37%, cuota justa 2.71 (solo vale si la casa paga más) | 🚀 Combinada larga: Menos de 4.5 córners de Alaves + Menos de 4.5 tiros a puerta de Alaves + Más de 12.5 faltas de Alaves + Menos de 5.5 tarjetas → prob. 22%, cuota justa 4.58.",
+   "captured": "2027-01-02T00:10",
+   "version": "ec45956",
+   "bajas": "Betis: 3 fuera, 3 duda (Antony, Dani Ceballos, Valentin Gomez); Alaves: 5 fuera, 1 duda (Abderrahman Rebbach, Antonio Sivera, Hugo Novoa)",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "AHA",
+   "line": 0.75,
+   "odds": 1.95,
+   "book": "mejor del mercado",
+   "p": 0.497,
+   "implied": 0.496,
+   "edge": -0.031,
+   "key": "SP2|2027-01-04|Eldense|Ceuta",
+   "match": "Eldense vs Ceuta",
+   "pick": "Ceuta +0.75 (hándicap asiático)",
+   "start": "2027-01-04T20:00:00+00:00",
+   "league": "🇪🇸 LaLiga 2",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 2.00 - 1.27)",
+    "1 60% · X 23% · 2 16%",
+    "1X 84% · X2 40% · 12 77%",
+    "+1.5 84% · +2.5 63% · +3.5 41% · Ambos marcan 63%",
+    "Marcadores: 1-1 10% · 2-1 10% · 2-0 8% · 1-0 7%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Eldense ❌✅➖❌✅ | Ceuta ❌❌➖➖❌",
+    "• H2H: sin precedentes",
+    "• Bajas: Eldense: 0 fuera, 1 duda; Ceuta: sin bajas",
+    "• Favorito de las casas: Eldense @ 1.68",
+    "",
+    "📐 <b>Estadísticas esperadas</b>",
+    "Córners 6.0 - 3.8: total +10.5 39% · Eldense +5.5 52% · Ceuta +4.5 33%",
+    "Tarjetas 2.5 - 3.0: total +6.5 32% · Eldense +2.5 46% · Ceuta +3.5 34%",
+    "Faltas 15.4 - 12.9: total +27.5 54% · Eldense +14.5 56% · Ceuta +14.5 32%",
+    "Tiros a puerta 6.2 - 3.0: total +8.5 56% · Eldense +5.5 57% · Ceuta +4.5 19%",
+    "🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Ceuta + Menos de 6.5 tarjetas + Menos de 14.5 faltas de Ceuta → prob. 40%, cuota justa 2.51 (solo vale si la casa paga más)",
+    "🚀 Combinada larga: Menos de 4.5 tiros a puerta de Ceuta + Menos de 6.5 tarjetas + Menos de 14.5 faltas de Ceuta + Menos de 4.5 córners de Ceuta + Más de 2.5 goles → prob. 17%, cuota justa 5.93"
+   ],
+   "context": "Eldense vs Ceuta (🇪🇸 LaLiga 2). Modelo Poisson con historial desde 2005 y bajas: 1 60% X 23% 2 16%, +2.5 63%, ambos marcan 63%. Forma Eldense ❌✅➖❌✅, Ceuta ❌❌➖➖❌ (✅ victoria ➖ empate ❌ derrota). H2H sin precedentes. Bajas Eldense: Pau Cabanes F duda 8 PJ. Bajas Ceuta: ninguna. Estadísticas del modelo: Córners 6.0 - 3.8: total +10.5 39% · Eldense +5.5 52% · Ceuta +4.5 33% | Tarjetas 2.5 - 3.0: total +6.5 32% · Eldense +2.5 46% · Ceuta +3.5 34% | Faltas 15.4 - 12.9: total +27.5 54% · Eldense +14.5 56% · Ceuta +14.5 32% | Tiros a puerta 6.2 - 3.0: total +8.5 56% · Eldense +5.5 57% · Ceuta +4.5 19% | 🧩 Crear apuesta: Menos de 4.5 tiros a puerta de Ceuta + Menos de 6.5 tarjetas + Menos de 14.5 faltas de Ceuta → prob. 40%, cuota justa 2.51 (solo vale si la casa paga más) | 🚀 Combinada larga: Menos de 4.5 tiros a puerta de Ceuta + Menos de 6.5 tarjetas + Menos de 14.5 faltas de Ceuta + Menos de 4.5 córners de Ceuta + Más de 2.5 goles → prob. 17%, cuota justa 5.93.",
+   "captured": "2027-01-02T00:10",
+   "version": "ec45956",
+   "bajas": "Eldense: 0 fuera, 1 duda; Ceuta: sin bajas",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "AHA",
+   "line": 0.25,
+   "odds": 2.0,
+   "book": "mejor del mercado",
+   "p": 0.484,
+   "implied": 0.485,
+   "edge": -0.032,
+   "key": "P1|2027-01-04|Estoril|Maritimo",
+   "match": "Estoril vs Maritimo",
+   "pick": "Maritimo +0.25 (hándicap asiático)",
+   "start": "2027-01-04T20:15:00+00:00",
+   "league": "🇵🇹 Primeira Liga",
+   "sport": "⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (goles esperados 1.62 - 1.17)",
+    "1 51% · X 27% · 2 23%",
+    "1X 77% · X2 49% · 12 73%",
+    "+1.5 77% · +2.5 53% · +3.5 31% · Ambos marcan 56%",
+    "Marcadores: 1-1 12% · 2-1 9% · 1-0 9% · 2-0 8%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Estoril ❌➖✅❌➖ | Maritimo ❌❌❌➖❌",
+    "• H2H: 16 desde 2012: 6V-7E-3D · 2.0 goles/partido · +2.5 en 38%",
+    "• Bajas: Estoril: 6 fuera, 0 duda (Antef Tsoungui, Pedro Carvalho, Ferro); Maritimo: 1 fuera, 0 duda (Ibrahim Alani)",
+    "• Favorito de las casas: Estoril @ 2.10",
+    "",
+    "📐 <b>Estadísticas esperadas</b>",
+    "Córners 5.4 - 4.3: total +9.5 50% · Estoril +5.5 44% · Maritimo +4.5 42%",
+    "Tarjetas 2.2 - 2.3: total +5.5 30% · Estoril +2.5 37% · Maritimo +2.5 41%",
+    "Faltas 11.5 - 13.4: total +26.5 37% · Estoril +13.5 27% · Maritimo +13.5 46%",
+    "Tiros a puerta 4.9 - 3.6: total +8.5 47% · Estoril +4.5 53% · Maritimo +4.5 30%",
+    "🧩 Crear apuesta: Menos de 13.5 faltas de Estoril + Menos de 4.5 tiros a puerta de Maritimo + Menos de 5.5 tarjetas → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más)",
+    "🚀 Combinada larga: Menos de 13.5 faltas de Estoril + Menos de 4.5 tiros a puerta de Maritimo + Menos de 5.5 tarjetas + Menos de 4.5 córners de Maritimo → prob. 23%, cuota justa 4.34"
+   ],
+   "context": "Estoril vs Maritimo (🇵🇹 Primeira Liga). Modelo Poisson con historial desde 2005 y bajas: 1 51% X 27% 2 23%, +2.5 53%, ambos marcan 56%. Forma Estoril ❌➖✅❌➖, Maritimo ❌❌❌➖❌ (✅ victoria ➖ empate ❌ derrota). H2H 16 desde 2012: 6V-7E-3D · 2.0 goles/partido · +2.5 en 38%. Bajas Estoril: Ferro D sancionado 12 PJ; Antef Tsoungui D sancionado 13 PJ; Pedro Carvalho M sancionado 13 PJ; Xeka M lesionado 5 PJ; Israel Salazar F lesionado 0 PJ; Fabricio Garcia F lesionado 6 PJ. Bajas Maritimo: Ibrahim Alani M lesionado 4 PJ. Estadísticas del modelo: Córners 5.4 - 4.3: total +9.5 50% · Estoril +5.5 44% · Maritimo +4.5 42% | Tarjetas 2.2 - 2.3: total +5.5 30% · Estoril +2.5 37% · Maritimo +2.5 41% | Faltas 11.5 - 13.4: total +26.5 37% · Estoril +13.5 27% · Maritimo +13.5 46% | Tiros a puerta 4.9 - 3.6: total +8.5 47% · Estoril +4.5 53% · Maritimo +4.5 30% | 🧩 Crear apuesta: Menos de 13.5 faltas de Estoril + Menos de 4.5 tiros a puerta de Maritimo + Menos de 5.5 tarjetas → prob. 37%, cuota justa 2.69 (solo vale si la casa paga más) | 🚀 Combinada larga: Menos de 13.5 faltas de Estoril + Menos de 4.5 tiros a puerta de Maritimo + Menos de 5.5 tarjetas + Menos de 4.5 córners de Maritimo → prob. 23%, cuota justa 4.34.",
+   "captured": "2027-01-02T00:10",
+   "version": "ec45956",
+   "bajas": "Estoril: 6 fuera, 0 duda (Antef Tsoungui, Pedro Carvalho, Ferro); Maritimo: 1 fuera, 0 duda (Ibrahim Alani)",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "over",
+   "line": 41.5,
+   "odds": 1.952,
+   "book": "DraftKings",
+   "p": 0.489,
+   "implied": 0.489,
+   "edge": -0.045,
+   "expected": 40.6,
+   "key": "nfl|2027-01-05|Green Bay Packers|Houston Texans",
+   "match": "Green Bay Packers vs Houston Texans",
+   "start": "2027-01-05T01:15Z",
+   "pick": "Más de 41.5 puntos",
+   "league": "🏈 NFL",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b>: total esperado <b>40.6</b> puntos · línea 41.5",
+    "Más 49% · Menos 51%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Green Bay Packers ❌✅❌✅❌ | Houston Texans ✅❌❌❌✅",
+    "• H2H: 5 desde 2016: 4-1",
+    "• Bajas: Green Bay Packers: 1 fuera, 24 duda (Aaron Banks); Houston Texans: 3 fuera, 22 duda (Tommy Togiai, Nikko Remigio, Dylan Horton)",
+    "",
+    "🧩 Combinada: Gana Houston Texans + Más de 41.5 puntos → prob. 19%, cuota justa 5.21",
+    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.82 (producto de piernas) · prob. 19% · ventaja -7%"
+   ],
+   "context": "Green Bay Packers vs Houston Texans (🏈 NFL). Modelo de puntos (ataque/defensa con 10 años, decaimiento 1 año): total esperado 40.6 frente a línea 41.5. Forma Green Bay Packers ❌✅❌✅❌, Houston Texans ✅❌❌❌✅. H2H 5 desde 2016: 4-1. Bajas: Green Bay Packers: 1 fuera, 24 duda (Aaron Banks); Houston Texans: 3 fuera, 22 duda (Tommy Togiai, Nikko Remigio, Dylan Horton).",
+   "captured": "2027-01-02T00:10",
+   "version": "ec45956",
+   "bajas": "Green Bay Packers: 1 fuera, 24 duda (Aaron Banks); Houston Texans: 3 fuera, 22 duda (Tommy Togiai, Nikko Remigio, Dylan Horton)",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "sph",
+   "odds": 1.935,
+   "book": "DraftKings",
+   "p": 0.495,
+   "implied": 0.495,
+   "edge": -0.043,
+   "line": -3.5,
+   "key": "nfl|2027-01-05|Green Bay Packers|Houston Texans",
+   "match": "Green Bay Packers vs Houston Texans",
+   "start": "2027-01-05T01:15Z",
+   "pick": "Green Bay Packers -3.5",
+   "league": "🏈 NFL",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b>: Green Bay Packers cubre -3.5 con prob. 50% (casas 50%)",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Green Bay Packers ❌✅❌✅❌ | Houston Texans ✅❌❌❌✅",
+    "• H2H: 5 desde 2016: 4-1",
+    "• Bajas: Green Bay Packers: 1 fuera, 24 duda (Aaron Banks); Houston Texans: 3 fuera, 22 duda (Tommy Togiai, Nikko Remigio, Dylan Horton)",
+    "",
+    "🧩 Combinada: Gana Houston Texans + Más de 41.5 puntos → prob. 19%, cuota justa 5.21",
+    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.82 (producto de piernas) · prob. 19% · ventaja -7%"
+   ],
+   "context": "Green Bay Packers vs Houston Texans (🏈 NFL). Hándicap Green Bay Packers -3.5: margen esperado desde el Elo (gana Green Bay Packers 62%). Forma Green Bay Packers ❌✅❌✅❌, Houston Texans ✅❌❌❌✅. H2H 5 desde 2016: 4-1. Bajas: Green Bay Packers: 1 fuera, 24 duda (Aaron Banks); Houston Texans: 3 fuera, 22 duda (Tommy Togiai, Nikko Remigio, Dylan Horton).",
+   "captured": "2027-01-02T00:10",
+   "version": "ec45956",
+   "bajas": "Green Bay Packers: 1 fuera, 24 duda (Aaron Banks); Houston Texans: 3 fuera, 22 duda (Tommy Togiai, Nikko Remigio, Dylan Horton)",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "home",
+   "odds": 1.571,
+   "book": "DraftKings",
+   "p": 0.611,
+   "implied": 0.611,
+   "edge": -0.04,
+   "key": "nfl|2027-01-05|Green Bay Packers|Houston Texans",
+   "match": "Green Bay Packers vs Houston Texans",
+   "pick": "Green Bay Packers",
+   "start": "2027-01-05T01:15Z",
+   "league": "🏈 NFL",
+   "sport": "🏈",
+   "info": [
+    "📊 <b>Escenarios</b> (Elo con 3.379 partidos y bajas)",
+    "Gana Green Bay Packers 62% · Gana Houston Texans 38%",
+    "Casas: Green Bay Packers 61% · Houston Texans 39%",
+    "Hándicap GB -3.5 · Total puntos 41.5",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: Green Bay Packers ❌✅❌✅❌ | Houston Texans ✅❌❌❌✅",
+    "• H2H: 5 desde 2016: 4-1",
+    "• Bajas: Green Bay Packers: 1 fuera, 24 duda (Aaron Banks); Houston Texans: 3 fuera, 22 duda (Tommy Togiai, Nikko Remigio, Dylan Horton)",
+    "• Favorito de las casas: Green Bay Packers @ 1.57",
+    "",
+    "🧩 Combinada: Gana Houston Texans + Más de 41.5 puntos → prob. 19%, cuota justa 5.21",
+    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.82 (producto de piernas) · prob. 19% · ventaja -7%"
+   ],
+   "context": "Green Bay Packers vs Houston Texans (🏈 NFL, fútbol americano). Modelo Elo con 10 años de historial ajustado por bajas: Green Bay Packers 62%, Houston Texans 38%. Cuotas DraftKings 1.571/2.47, hándicap GB -3.5, total 41.5. Forma Green Bay Packers ❌✅❌✅❌, Houston Texans ✅❌❌❌✅. H2H 5 desde 2016: 4-1. Bajas Green Bay Packers: Sean Rhyan duda; Josh Jacobs duda; Aaron Banks lesionado; Micah Parsons duda; Evan Williams duda; Collin Oliver duda; Kamal Hadden duda; Brandon Cisse duda; Skyy Moore duda; Zaire Franklin duda; Kaleb Johnson duda; Jager Burton duda; Travis Glover duda; Donovan Jennings duda; Trey Smack duda; MarShawn Lloyd duda; Chris Brooks duda; Jonnu Smith duda; Savion Williams duda; Jordan Love duda; Matthew Golden duda; Christian Watson duda; Kevin Zeitler duda; Warren Brinson duda; Lukas Van Ness duda. Bajas Houston Texans: Tommy Togiai lesionado; Tank Dell duda; Woody Marks duda; Marlin Klein duda; Nikko Remigio lesionado; Logan Hall duda; Christian Barmore duda; Henry To'oTo'o duda; Ed Ingram duda; Wyatt Teller duda; Jaden Crumedy duda; Reed Blankenship duda; Will Anderson Jr. duda; Jake Hansen duda; Ka'imi Fairbairn duda; Kayshon Boutte duda; Dalton Schultz duda; Xavier Hutchinson duda; Emari Demercado duda; Marvin Harrison Jr. duda; C.J. Stroud duda; Nico Collins duda; Derek Stingley Jr. duda; Jadeveon Clowney duda; Dylan Horton lesionado.",
+   "captured": "2027-01-02T00:10",
+   "version": "ec45956",
+   "bajas": "Green Bay Packers: 1 fuera, 24 duda (Aaron Banks); Houston Texans: 3 fuera, 22 duda (Tommy Togiai, Nikko Remigio, Dylan Horton)",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "H",
+   "pick": "goldfer",
+   "odds": 1.14,
+   "book": "cuota justa (sin casa)",
+   "implied": 0.876,
+   "edge": 0.0,
+   "p": 0.876,
+   "key": "fc|2461933",
+   "match": "goldfer vs ssstasonn",
+   "start": "2027-01-02T01:51:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 125.522 partidos)",
+    "Goles esperados: goldfer 4.26 · ssstasonn 1.37",
+    "Ganador: goldfer 88% · empate 8% · ssstasonn 4%",
+    "Total: más de 5.5 goles 49% · menos 51%",
+    "Hándicap goldfer: −1.5 72% · −2.5 55%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: goldfer ✅✅➖✅✅ | ssstasonn ❌✅❌❌❌",
+    "• Partidos: goldfer 1112 | ssstasonn 1760",
+    "• Liga: Champions League B",
+    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
+   ],
+   "context": "EA FC Esoccer Battle goldfer vs ssstasonn (Champions League B): goles esperados 4.26-1.37, 1X2 88%/8%/4%. Sin cuotas de casa.",
+   "captured": "2027-01-02T00:10",
+   "version": "ec45956",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "Kavviro",
+   "odds": 1.15,
+   "book": "cuota justa (sin casa)",
+   "implied": 0.871,
+   "edge": 0.0,
+   "p": 0.871,
+   "key": "fc|2461936",
+   "match": "ssstasonn vs Kavviro",
+   "start": "2027-01-02T02:03:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 125.522 partidos)",
+    "Goles esperados: ssstasonn 1.51 · Kavviro 4.37",
+    "Ganador: ssstasonn 5% · empate 8% · Kavviro 87%",
+    "Total: más de 5.5 goles 54% · menos 46%",
+    "Hándicap Kavviro: −1.5 71% · −2.5 55%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: ssstasonn ❌✅❌❌❌ | Kavviro ✅✅✅➖✅",
+    "• Partidos: ssstasonn 1760 | Kavviro 1737",
+    "• Liga: Champions League B",
+    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
+   ],
+   "context": "EA FC Esoccer Battle ssstasonn vs Kavviro (Champions League B): goles esperados 1.51-4.37, 1X2 5%/8%/87%. Sin cuotas de casa.",
+   "captured": "2027-01-02T00:10",
+   "version": "ec45956",
+   "bajas": "",
+   "considered": true,
+   "placed": false
+  },
+  {
+   "market": "A",
+   "pick": "goldfer",
+   "odds": 1.3,
+   "book": "cuota justa (sin casa)",
+   "implied": 0.768,
+   "edge": 0.0,
+   "p": 0.768,
+   "key": "fc|2461935",
+   "match": "v1zzy vs goldfer",
+   "start": "2027-01-02T02:03:00+00:00",
+   "league": "🎮⚽ FC 27 · Champions League B",
+   "sport": "🎮⚽",
+   "info": [
+    "📊 <b>Escenarios</b> (Poisson por jugador, 125.522 partidos)",
+    "Goles esperados: v1zzy 1.40 · goldfer 3.22",
+    "Ganador: v1zzy 9% · empate 14% · goldfer 77%",
+    "Total: más de 4.5 goles 49% · menos 51%",
+    "Hándicap goldfer: −1.5 55% · −2.5 36%",
+    "",
+    "🔎 <b>Claves</b>",
+    "• Forma: v1zzy ❌❌❌✅❌ | goldfer ✅✅➖✅✅",
+    "• Partidos: v1zzy 500 | goldfer 1112",
+    "• Liga: Champions League B",
+    "• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta)."
+   ],
+   "context": "EA FC Esoccer Battle v1zzy vs goldfer (Champions League B): goles esperados 1.40-3.22, 1X2 9%/14%/77%. Sin cuotas de casa.",
+   "captured": "2027-01-02T00:10",
+   "version": "ec45956",
    "bajas": "",
    "considered": true,
    "placed": false
@@ -36584,1032 +37395,6 @@
    ],
    "anunciada": true
   },
-  "E1|2027-01-01|Birmingham|Portsmouth": {
-   "match": "Birmingham vs Portsmouth",
-   "start": "2027-01-01T15:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4338,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.8548,
-       "text": "Menos de 4.5 tiros a puerta de Portsmouth",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7364,
-       "text": "Menos de 2.5 tarjetas de Birmingham",
-       "odds": 1.44
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6557,
-       "text": "Menos de 4.5 córners de Portsmouth",
-       "odds": 1.62
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1378,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.8548,
-       "text": "Menos de 4.5 tiros a puerta de Portsmouth",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7364,
-       "text": "Menos de 2.5 tarjetas de Birmingham",
-       "odds": 1.44
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6557,
-       "text": "Menos de 4.5 córners de Portsmouth",
-       "odds": 1.62
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.578,
-       "text": "Menos de 11.5 faltas de Portsmouth",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.5595,
-       "text": "Más de 2.5 goles",
-       "odds": 1.96
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.2736,
-     "legs": [
-      {
-       "stat": "cards",
-       "var": "cards_h",
-       "sign": -1,
-       "p": 0.7364278204365302,
-       "line": 2.5,
-       "text": "Menos de 2.5 tarjetas de Birmingham",
-       "odds": 1.44
-      },
-      {
-       "stat": "corners",
-       "var": "corners_a",
-       "sign": -1,
-       "p": 0.6556518751374112,
-       "line": 4.5,
-       "text": "Menos de 4.5 córners de Portsmouth",
-       "odds": 1.62
-      },
-      {
-       "stat": "goals",
-       "var": "goals_t",
-       "sign": 1,
-       "p": 0.5595221563392101,
-       "line": 2.5,
-       "text": "Más de 2.5 goles",
-       "odds": 1.96
-      }
-     ],
-     "odds": 4.57,
-     "edge": 0.251,
-     "sim": true
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.8548001722605338,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Portsmouth"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7364278204365302,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Birmingham"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.6556518751374112,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Portsmouth"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_a",
-     "sign": -1,
-     "p": 0.5779890907866746,
-     "line": 11.5,
-     "text": "Menos de 11.5 faltas de Portsmouth"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": 1,
-     "p": 0.5595221563392101,
-     "line": 2.5,
-     "text": "Más de 2.5 goles"
-    }
-   ],
-   "anunciada": true
-  },
-  "E1|2027-01-01|Bristol City|West Ham": {
-   "match": "Bristol City vs West Ham",
-   "start": "2027-01-01T15:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4477,
-     "legs": [
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.7769,
-       "text": "Menos de 11.5 faltas de Bristol City",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7608,
-       "text": "Menos de 4.5 tiros a puerta de Bristol City",
-       "odds": 1.25
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7408,
-       "text": "Menos de 2.5 tarjetas de Bristol City",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1696,
-     "legs": [
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.7769,
-       "text": "Menos de 11.5 faltas de Bristol City",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7608,
-       "text": "Menos de 4.5 tiros a puerta de Bristol City",
-       "odds": 1.25
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7408,
-       "text": "Menos de 2.5 tarjetas de Bristol City",
-       "odds": null
-      },
-      {
-       "var": "corners_h",
-       "sign": -1,
-       "line": 5.5,
-       "p": 0.6805,
-       "text": "Menos de 5.5 córners de Bristol City",
-       "odds": 1.3
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.5778,
-       "text": "Más de 2.5 goles",
-       "odds": 1.77
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.3968,
-     "legs": [
-      {
-       "stat": "corners",
-       "var": "corners_h",
-       "sign": -1,
-       "p": 0.680492260307238,
-       "line": 5.5,
-       "text": "Menos de 5.5 córners de Bristol City",
-       "odds": 1.3
-      },
-      {
-       "stat": "goals",
-       "var": "goals_t",
-       "sign": 1,
-       "p": 0.5778285648675435,
-       "line": 2.5,
-       "text": "Más de 2.5 goles",
-       "odds": 1.77
-      }
-     ],
-     "odds": 2.3,
-     "edge": -0.087,
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.7769225174300494,
-     "line": 11.5,
-     "text": "Menos de 11.5 faltas de Bristol City"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": -1,
-     "p": 0.7608183643963451,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Bristol City"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7407724028142373,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Bristol City"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_h",
-     "sign": -1,
-     "p": 0.680492260307238,
-     "line": 5.5,
-     "text": "Menos de 5.5 córners de Bristol City"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": 1,
-     "p": 0.5778285648675435,
-     "line": 2.5,
-     "text": "Más de 2.5 goles"
-    }
-   ]
-  },
-  "E1|2027-01-01|Derby|Blackburn": {
-   "match": "Derby vs Blackburn",
-   "start": "2027-01-01T15:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.3662,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7386,
-       "text": "Menos de 2.5 tarjetas de Derby",
-       "odds": null
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7233,
-       "text": "Menos de 4.5 tiros a puerta de Blackburn",
-       "odds": 1.38
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.6762,
-       "text": "Menos de 11.5 faltas de Blackburn",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.13,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7386,
-       "text": "Menos de 2.5 tarjetas de Derby",
-       "odds": null
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7233,
-       "text": "Menos de 4.5 tiros a puerta de Blackburn",
-       "odds": 1.38
-      },
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.6762,
-       "text": "Menos de 11.5 faltas de Blackburn",
-       "odds": null
-      },
-      {
-       "var": "corners_t",
-       "sign": -1,
-       "line": 10.5,
-       "p": 0.5824,
-       "text": "Menos de 10.5 córners",
-       "odds": 1.81
-      },
-      {
-       "var": "goals_t",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.5753,
-       "text": "Menos de 2.5 goles",
-       "odds": 1.88
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.2704,
-     "legs": [
-      {
-       "stat": "sot",
-       "var": "sot_a",
-       "sign": -1,
-       "p": 0.7233098461280569,
-       "line": 4.5,
-       "text": "Menos de 4.5 tiros a puerta de Blackburn",
-       "odds": 1.38
-      },
-      {
-       "stat": "corners",
-       "var": "corners_t",
-       "sign": -1,
-       "p": 0.5823608085406526,
-       "line": 10.5,
-       "text": "Menos de 10.5 córners",
-       "odds": 1.81
-      },
-      {
-       "stat": "goals",
-       "var": "goals_t",
-       "sign": -1,
-       "p": 0.5752772303060072,
-       "line": 2.5,
-       "text": "Menos de 2.5 goles",
-       "odds": 1.88
-      }
-     ],
-     "odds": 4.7,
-     "edge": 0.27,
-     "sim": true
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7385856830261558,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Derby"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.7233098461280569,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Blackburn"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_a",
-     "sign": -1,
-     "p": 0.6762173356209691,
-     "line": 11.5,
-     "text": "Menos de 11.5 faltas de Blackburn"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_t",
-     "sign": -1,
-     "p": 0.5823608085406526,
-     "line": 10.5,
-     "text": "Menos de 10.5 córners"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": -1,
-     "p": 0.5752772303060072,
-     "line": 2.5,
-     "text": "Menos de 2.5 goles"
-    }
-   ],
-   "anunciada": true
-  },
-  "E1|2027-01-01|Middlesbrough|Preston": {
-   "match": "Middlesbrough vs Preston",
-   "start": "2027-01-01T15:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.5902,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.8641,
-       "text": "Menos de 2.5 tarjetas de Middlesbrough",
-       "odds": null
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.852,
-       "text": "Menos de 4.5 tiros a puerta de Preston",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.7831,
-       "text": "Menos de 11.5 faltas de Middlesbrough",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.4453,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.8641,
-       "text": "Menos de 2.5 tarjetas de Middlesbrough",
-       "odds": null
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.852,
-       "text": "Menos de 4.5 tiros a puerta de Preston",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.7831,
-       "text": "Menos de 11.5 faltas de Middlesbrough",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7321,
-       "text": "Menos de 4.5 córners de Preston",
-       "odds": 1.27
-      }
-     ]
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.8640863601111405,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Middlesbrough"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.8519600164503787,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Preston"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.7831059601482071,
-     "line": 11.5,
-     "text": "Menos de 11.5 faltas de Middlesbrough"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.7320538033333965,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Preston"
-    }
-   ]
-  },
-  "E1|2027-01-01|Norwich|Lincoln": {
-   "match": "Norwich vs Lincoln",
-   "start": "2027-01-01T15:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.3438,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.8112,
-       "text": "Menos de 4.5 tiros a puerta de Lincoln",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6705,
-       "text": "Menos de 4.5 córners de Lincoln",
-       "odds": 1.38
-      },
-      {
-       "var": "cards_a",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6178,
-       "text": "Menos de 2.5 tarjetas de Lincoln",
-       "odds": 1.7
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.189,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.8112,
-       "text": "Menos de 4.5 tiros a puerta de Lincoln",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6705,
-       "text": "Menos de 4.5 córners de Lincoln",
-       "odds": 1.38
-      },
-      {
-       "var": "cards_a",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6178,
-       "text": "Menos de 2.5 tarjetas de Lincoln",
-       "odds": 1.7
-      },
-      {
-       "var": "fouls_t",
-       "sign": 1,
-       "line": 21.5,
-       "p": 0.5979,
-       "text": "Más de 21.5 faltas",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.4071,
-     "legs": [
-      {
-       "stat": "corners",
-       "var": "corners_a",
-       "sign": -1,
-       "p": 0.6705050415319223,
-       "line": 4.5,
-       "text": "Menos de 4.5 córners de Lincoln",
-       "odds": 1.38
-      },
-      {
-       "stat": "cards",
-       "var": "cards_a",
-       "sign": -1,
-       "p": 0.6178135016371109,
-       "line": 2.5,
-       "text": "Menos de 2.5 tarjetas de Lincoln",
-       "odds": 1.7
-      }
-     ],
-     "odds": 2.35,
-     "edge": -0.045,
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.8111951814333291,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Lincoln"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.6705050415319223,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Lincoln"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_a",
-     "sign": -1,
-     "p": 0.6178135016371109,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Lincoln"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_t",
-     "sign": 1,
-     "p": 0.5978869879943338,
-     "line": 21.5,
-     "text": "Más de 21.5 faltas"
-    }
-   ]
-  },
-  "E1|2027-01-01|Southampton|Cardiff": {
-   "match": "Southampton vs Cardiff",
-   "start": "2027-01-01T15:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4004,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7715,
-       "text": "Menos de 2.5 tarjetas de Southampton",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.7139,
-       "text": "Menos de 11.5 faltas de Southampton",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": 1,
-       "line": 4.5,
-       "p": 0.6716,
-       "text": "Más de 4.5 tiros a puerta de Southampton",
-       "odds": 1.3
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1927,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7715,
-       "text": "Menos de 2.5 tarjetas de Southampton",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.7139,
-       "text": "Menos de 11.5 faltas de Southampton",
-       "odds": null
-      },
-      {
-       "var": "sot_h",
-       "sign": 1,
-       "line": 4.5,
-       "p": 0.6716,
-       "text": "Más de 4.5 tiros a puerta de Southampton",
-       "odds": 1.3
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.6411,
-       "text": "Más de 2.5 goles",
-       "odds": 1.3
-      },
-      {
-       "var": "corners_h",
-       "sign": 1,
-       "line": 5.5,
-       "p": 0.614,
-       "text": "Más de 5.5 córners de Southampton",
-       "odds": 1.76
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.4498,
-     "legs": [
-      {
-       "stat": "sot",
-       "var": "sot_h",
-       "sign": 1,
-       "p": 0.6716152418463496,
-       "line": 4.5,
-       "text": "Más de 4.5 tiros a puerta de Southampton",
-       "odds": 1.3
-      },
-      {
-       "stat": "corners",
-       "var": "corners_h",
-       "sign": 1,
-       "p": 0.6139852395131846,
-       "line": 5.5,
-       "text": "Más de 5.5 córners de Southampton",
-       "odds": 1.76
-      }
-     ],
-     "odds": 2.29,
-     "edge": 0.029,
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7714549222348588,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Southampton"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.7139366758151894,
-     "line": 11.5,
-     "text": "Menos de 11.5 faltas de Southampton"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_h",
-     "sign": 1,
-     "p": 0.6716152418463496,
-     "line": 4.5,
-     "text": "Más de 4.5 tiros a puerta de Southampton"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": 1,
-     "p": 0.6411183337825198,
-     "line": 2.5,
-     "text": "Más de 2.5 goles"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_h",
-     "sign": 1,
-     "p": 0.6139852395131846,
-     "line": 5.5,
-     "text": "Más de 5.5 córners de Southampton"
-    }
-   ]
-  },
-  "E1|2027-01-01|Swansea|Charlton": {
-   "match": "Swansea vs Charlton",
-   "start": "2027-01-01T15:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.5232,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7987,
-       "text": "Menos de 4.5 tiros a puerta de Charlton",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.7961,
-       "text": "Menos de 11.5 faltas de Swansea",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.796,
-       "text": "Menos de 2.5 tarjetas de Swansea",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.2359,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7987,
-       "text": "Menos de 4.5 tiros a puerta de Charlton",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.7961,
-       "text": "Menos de 11.5 faltas de Swansea",
-       "odds": null
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.796,
-       "text": "Menos de 2.5 tarjetas de Swansea",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.685,
-       "text": "Menos de 4.5 córners de Charlton",
-       "odds": 1.37
-      },
-      {
-       "var": "goals_t",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.5934,
-       "text": "Menos de 2.5 goles",
-       "odds": 2.18
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.4041,
-     "legs": [
-      {
-       "stat": "corners",
-       "var": "corners_a",
-       "sign": -1,
-       "p": 0.6849658193240556,
-       "line": 4.5,
-       "text": "Menos de 4.5 córners de Charlton",
-       "odds": 1.37
-      },
-      {
-       "stat": "goals",
-       "var": "goals_t",
-       "sign": -1,
-       "p": 0.5934360394774312,
-       "line": 2.5,
-       "text": "Menos de 2.5 goles",
-       "odds": 2.18
-      }
-     ],
-     "odds": 2.99,
-     "edge": 0.207,
-     "sim": true
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.7987394339361402,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Charlton"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.7960616968107203,
-     "line": 11.5,
-     "text": "Menos de 11.5 faltas de Swansea"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7960036281903564,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Swansea"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.6849658193240556,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Charlton"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": -1,
-     "p": 0.5934360394774312,
-     "line": 2.5,
-     "text": "Menos de 2.5 goles"
-    }
-   ],
-   "anunciada": true
-  },
   "E1|2027-01-01|Watford|QPR": {
    "match": "Watford vs QPR",
    "start": "2027-01-01T15:00:00+00:00",
@@ -37718,626 +37503,6 @@
      "text": "Menos de 2.5 goles"
     }
    ]
-  },
-  "E1|2027-01-01|West Brom|Stoke": {
-   "match": "West Brom vs Stoke",
-   "start": "2027-01-01T15:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4458,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7948,
-       "text": "Menos de 2.5 tarjetas de West Brom",
-       "odds": null
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7737,
-       "text": "Menos de 4.5 tiros a puerta de Stoke",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.6952,
-       "text": "Menos de 11.5 faltas de West Brom",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1911,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7948,
-       "text": "Menos de 2.5 tarjetas de West Brom",
-       "odds": null
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7737,
-       "text": "Menos de 4.5 tiros a puerta de Stoke",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.6952,
-       "text": "Menos de 11.5 faltas de West Brom",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6325,
-       "text": "Menos de 4.5 córners de Stoke",
-       "odds": 1.56
-      },
-      {
-       "var": "goals_t",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6045,
-       "text": "Menos de 2.5 goles",
-       "odds": 1.72
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.3799,
-     "legs": [
-      {
-       "stat": "corners",
-       "var": "corners_a",
-       "sign": -1,
-       "p": 0.632493767605398,
-       "line": 4.5,
-       "text": "Menos de 4.5 córners de Stoke",
-       "odds": 1.56
-      },
-      {
-       "stat": "goals",
-       "var": "goals_t",
-       "sign": -1,
-       "p": 0.6045285833613312,
-       "line": 2.5,
-       "text": "Menos de 2.5 goles",
-       "odds": 1.72
-      }
-     ],
-     "odds": 2.68,
-     "edge": 0.019,
-     "sim": false
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7948093181242202,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de West Brom"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.7737179353443414,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Stoke"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.6951967026270721,
-     "line": 11.5,
-     "text": "Menos de 11.5 faltas de West Brom"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.632493767605398,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Stoke"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": -1,
-     "p": 0.6045285833613312,
-     "line": 2.5,
-     "text": "Menos de 2.5 goles"
-    }
-   ]
-  },
-  "E1|2027-01-01|Wrexham|Bolton": {
-   "match": "Wrexham vs Bolton",
-   "start": "2027-01-01T15:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.4352,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.8089,
-       "text": "Menos de 2.5 tarjetas de Wrexham",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.7383,
-       "text": "Menos de 11.5 faltas de Wrexham",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.697,
-       "text": "Más de 2.5 goles",
-       "odds": 1.94
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1638,
-     "legs": [
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.8089,
-       "text": "Menos de 2.5 tarjetas de Wrexham",
-       "odds": null
-      },
-      {
-       "var": "fouls_h",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.7383,
-       "text": "Menos de 11.5 faltas de Wrexham",
-       "odds": null
-      },
-      {
-       "var": "goals_t",
-       "sign": 1,
-       "line": 2.5,
-       "p": 0.697,
-       "text": "Más de 2.5 goles",
-       "odds": 1.94
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6338,
-       "text": "Menos de 4.5 tiros a puerta de Bolton",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.5921,
-       "text": "Menos de 4.5 córners de Bolton",
-       "odds": 1.62
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.415,
-     "legs": [
-      {
-       "stat": "goals",
-       "var": "goals_t",
-       "sign": 1,
-       "p": 0.6969554918806288,
-       "line": 2.5,
-       "text": "Más de 2.5 goles",
-       "odds": 1.94
-      },
-      {
-       "stat": "corners",
-       "var": "corners_a",
-       "sign": -1,
-       "p": 0.5920598070074625,
-       "line": 4.5,
-       "text": "Menos de 4.5 córners de Bolton",
-       "odds": 1.62
-      }
-     ],
-     "odds": 3.14,
-     "edge": 0.304,
-     "sim": true
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.8089146553135151,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Wrexham"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_h",
-     "sign": -1,
-     "p": 0.7382586507470821,
-     "line": 11.5,
-     "text": "Menos de 11.5 faltas de Wrexham"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": 1,
-     "p": 0.6969554918806288,
-     "line": 2.5,
-     "text": "Más de 2.5 goles"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.63379652551584,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Bolton"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.5920598070074625,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Bolton"
-    }
-   ],
-   "anunciada": true
-  },
-  "E1|2027-01-01|Burnley|Sheffield United": {
-   "match": "Burnley vs Sheffield United",
-   "start": "2027-01-01T17:30:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.2746,
-     "legs": [
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.6365,
-       "text": "Menos de 11.5 faltas de Sheffield United",
-       "odds": null
-      },
-      {
-       "var": "cards_a",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6315,
-       "text": "Menos de 2.5 tarjetas de Sheffield United",
-       "odds": null
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6288,
-       "text": "Menos de 4.5 tiros a puerta de Sheffield United",
-       "odds": 1.68
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.1005,
-     "legs": [
-      {
-       "var": "fouls_a",
-       "sign": -1,
-       "line": 11.5,
-       "p": 0.6365,
-       "text": "Menos de 11.5 faltas de Sheffield United",
-       "odds": null
-      },
-      {
-       "var": "cards_a",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6315,
-       "text": "Menos de 2.5 tarjetas de Sheffield United",
-       "odds": null
-      },
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6288,
-       "text": "Menos de 4.5 tiros a puerta de Sheffield United",
-       "odds": 1.68
-      },
-      {
-       "var": "goals_t",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.5799,
-       "text": "Menos de 2.5 goles",
-       "odds": 1.91
-      },
-      {
-       "var": "corners_t",
-       "sign": -1,
-       "line": 10.5,
-       "p": 0.5656,
-       "text": "Menos de 10.5 córners",
-       "odds": 1.6
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.4157,
-     "legs": [
-      {
-       "stat": "sot",
-       "var": "sot_a",
-       "sign": -1,
-       "p": 0.6288043581606293,
-       "line": 4.5,
-       "text": "Menos de 4.5 tiros a puerta de Sheffield United",
-       "odds": 1.68
-      },
-      {
-       "stat": "goals",
-       "var": "goals_t",
-       "sign": -1,
-       "p": 0.5799111911964296,
-       "line": 2.5,
-       "text": "Menos de 2.5 goles",
-       "odds": 1.91
-      }
-     ],
-     "odds": 3.21,
-     "edge": 0.334,
-     "sim": true
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "fouls",
-     "var": "fouls_a",
-     "sign": -1,
-     "p": 0.6364671894190417,
-     "line": 11.5,
-     "text": "Menos de 11.5 faltas de Sheffield United"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_a",
-     "sign": -1,
-     "p": 0.6314877500837257,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Sheffield United"
-    },
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.6288043581606293,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Sheffield United"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": -1,
-     "p": 0.5799111911964296,
-     "line": 2.5,
-     "text": "Menos de 2.5 goles"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_t",
-     "sign": -1,
-     "p": 0.5655557349552549,
-     "line": 10.5,
-     "text": "Menos de 10.5 córners"
-    }
-   ],
-   "anunciada": true
-  },
-  "E0|2027-01-01|Leeds|Everton": {
-   "match": "Leeds vs Everton",
-   "start": "2027-01-01T20:00:00+00:00",
-   "combos": [
-    {
-     "kind": "corta",
-     "p": 0.401,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7673,
-       "text": "Menos de 4.5 tiros a puerta de Everton",
-       "odds": 1.19
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7657,
-       "text": "Menos de 2.5 tarjetas de Leeds",
-       "odds": 1.26
-      },
-      {
-       "var": "fouls_t",
-       "sign": -1,
-       "line": 23.5,
-       "p": 0.6475,
-       "text": "Menos de 23.5 faltas",
-       "odds": null
-      }
-     ]
-    },
-    {
-     "kind": "larga",
-     "p": 0.173,
-     "legs": [
-      {
-       "var": "sot_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.7673,
-       "text": "Menos de 4.5 tiros a puerta de Everton",
-       "odds": 1.19
-      },
-      {
-       "var": "cards_h",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.7657,
-       "text": "Menos de 2.5 tarjetas de Leeds",
-       "odds": 1.26
-      },
-      {
-       "var": "fouls_t",
-       "sign": -1,
-       "line": 23.5,
-       "p": 0.6475,
-       "text": "Menos de 23.5 faltas",
-       "odds": null
-      },
-      {
-       "var": "corners_a",
-       "sign": -1,
-       "line": 4.5,
-       "p": 0.6438,
-       "text": "Menos de 4.5 córners de Everton",
-       "odds": 1.52
-      },
-      {
-       "var": "goals_t",
-       "sign": -1,
-       "line": 2.5,
-       "p": 0.6038,
-       "text": "Menos de 2.5 goles",
-       "odds": 1.75
-      }
-     ]
-    },
-    {
-     "kind": "valor",
-     "p": 0.3379,
-     "legs": [
-      {
-       "stat": "sot",
-       "var": "sot_a",
-       "sign": -1,
-       "p": 0.7673055851728332,
-       "line": 4.5,
-       "text": "Menos de 4.5 tiros a puerta de Everton",
-       "odds": 1.19
-      },
-      {
-       "stat": "corners",
-       "var": "corners_a",
-       "sign": -1,
-       "p": 0.6438050124301601,
-       "line": 4.5,
-       "text": "Menos de 4.5 córners de Everton",
-       "odds": 1.52
-      },
-      {
-       "stat": "goals",
-       "var": "goals_t",
-       "sign": -1,
-       "p": 0.6038285125905705,
-       "line": 2.5,
-       "text": "Menos de 2.5 goles",
-       "odds": 1.75
-      }
-     ],
-     "odds": 3.17,
-     "edge": 0.07,
-     "sim": true
-    }
-   ],
-   "priced": true,
-   "pool": [
-    {
-     "stat": "sot",
-     "var": "sot_a",
-     "sign": -1,
-     "p": 0.7673055851728332,
-     "line": 4.5,
-     "text": "Menos de 4.5 tiros a puerta de Everton"
-    },
-    {
-     "stat": "cards",
-     "var": "cards_h",
-     "sign": -1,
-     "p": 0.7657055577404834,
-     "line": 2.5,
-     "text": "Menos de 2.5 tarjetas de Leeds"
-    },
-    {
-     "stat": "fouls",
-     "var": "fouls_t",
-     "sign": -1,
-     "p": 0.6475079154852539,
-     "line": 23.5,
-     "text": "Menos de 23.5 faltas"
-    },
-    {
-     "stat": "corners",
-     "var": "corners_a",
-     "sign": -1,
-     "p": 0.6438050124301601,
-     "line": 4.5,
-     "text": "Menos de 4.5 córners de Everton"
-    },
-    {
-     "stat": "goals",
-     "var": "goals_t",
-     "sign": -1,
-     "p": 0.6038285125905705,
-     "line": 2.5,
-     "text": "Menos de 2.5 goles"
-    }
-   ],
-   "anunciada": true
   },
   "I1|2027-01-02|Cagliari|Genoa": {
    "match": "Cagliari vs Genoa",
@@ -47252,27 +46417,843 @@
     "🧩 Combinada: Gana New England Patriots + Más de 38.5 puntos → prob. 23%, cuota justa 4.38",
     "🎯 No simulada (NFL): cuota DraftKings aprox. 4.05 (producto de piernas) · prob. 23% · ventaja -8%"
    ]
+  },
+  "SP2|2027-01-04|Leganes|Celta B": {
+   "match": "Leganes vs Celta B",
+   "start": "2027-01-04T18:00:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.2918,
+     "legs": [
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.6973,
+       "text": "Menos de 4.5 tiros a puerta de Celta B",
+       "odds": null
+      },
+      {
+       "var": "cards_a",
+       "sign": -1,
+       "line": 3.5,
+       "p": 0.6331,
+       "text": "Menos de 3.5 tarjetas de Celta B",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.6306,
+       "text": "Menos de 4.5 córners de Celta B",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.199,
+     "legs": [
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.6973,
+       "text": "Menos de 4.5 tiros a puerta de Celta B",
+       "odds": null
+      },
+      {
+       "var": "cards_a",
+       "sign": -1,
+       "line": 3.5,
+       "p": 0.6331,
+       "text": "Menos de 3.5 tarjetas de Celta B",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.6306,
+       "text": "Menos de 4.5 córners de Celta B",
+       "odds": null
+      },
+      {
+       "var": "fouls_a",
+       "sign": -1,
+       "line": 14.5,
+       "p": 0.6218,
+       "text": "Menos de 14.5 faltas de Celta B",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false,
+   "pool": [
+    {
+     "stat": "sot",
+     "var": "sot_a",
+     "sign": -1,
+     "p": 0.6973406871870846,
+     "line": 4.5,
+     "text": "Menos de 4.5 tiros a puerta de Celta B"
+    },
+    {
+     "stat": "cards",
+     "var": "cards_a",
+     "sign": -1,
+     "p": 0.6330871167131158,
+     "line": 3.5,
+     "text": "Menos de 3.5 tarjetas de Celta B"
+    },
+    {
+     "stat": "corners",
+     "var": "corners_a",
+     "sign": -1,
+     "p": 0.6305891459663668,
+     "line": 4.5,
+     "text": "Menos de 4.5 córners de Celta B"
+    },
+    {
+     "stat": "fouls",
+     "var": "fouls_a",
+     "sign": -1,
+     "p": 0.6218129966737986,
+     "line": 14.5,
+     "text": "Menos de 14.5 faltas de Celta B"
+    }
+   ]
+  },
+  "F2|2027-01-04|Annecy|St Etienne": {
+   "match": "Annecy vs St Etienne",
+   "start": "2027-01-04T19:45:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.453,
+     "legs": [
+      {
+       "var": "sot_h",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.8084,
+       "text": "Menos de 5.5 tiros a puerta de Annecy",
+       "odds": null
+      },
+      {
+       "var": "fouls_a",
+       "sign": -1,
+       "line": 15.5,
+       "p": 0.7643,
+       "text": "Menos de 15.5 faltas de St Etienne",
+       "odds": null
+      },
+      {
+       "var": "corners_h",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.7101,
+       "text": "Menos de 5.5 córners de Annecy",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.3485,
+     "legs": [
+      {
+       "var": "sot_h",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.8084,
+       "text": "Menos de 5.5 tiros a puerta de Annecy",
+       "odds": null
+      },
+      {
+       "var": "fouls_a",
+       "sign": -1,
+       "line": 15.5,
+       "p": 0.7643,
+       "text": "Menos de 15.5 faltas de St Etienne",
+       "odds": null
+      },
+      {
+       "var": "corners_h",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.7101,
+       "text": "Menos de 5.5 córners de Annecy",
+       "odds": null
+      },
+      {
+       "var": "cards_a",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.7027,
+       "text": "Menos de 2.5 tarjetas de St Etienne",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false,
+   "pool": [
+    {
+     "stat": "sot",
+     "var": "sot_h",
+     "sign": -1,
+     "p": 0.8084407504082021,
+     "line": 5.5,
+     "text": "Menos de 5.5 tiros a puerta de Annecy"
+    },
+    {
+     "stat": "fouls",
+     "var": "fouls_a",
+     "sign": -1,
+     "p": 0.76432213446675,
+     "line": 15.5,
+     "text": "Menos de 15.5 faltas de St Etienne"
+    },
+    {
+     "stat": "corners",
+     "var": "corners_h",
+     "sign": -1,
+     "p": 0.7101338475371972,
+     "line": 5.5,
+     "text": "Menos de 5.5 córners de Annecy"
+    },
+    {
+     "stat": "cards",
+     "var": "cards_a",
+     "sign": -1,
+     "p": 0.7026960407241709,
+     "line": 2.5,
+     "text": "Menos de 2.5 tarjetas de St Etienne"
+    }
+   ]
+  },
+  "F2|2027-01-04|Metz|Nancy": {
+   "match": "Metz vs Nancy",
+   "start": "2027-01-04T19:45:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.2935,
+     "legs": [
+      {
+       "var": "sot_h",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.7274,
+       "text": "Menos de 5.5 tiros a puerta de Metz",
+       "odds": null
+      },
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.664,
+       "text": "Menos de 2.5 tarjetas de Metz",
+       "odds": null
+      },
+      {
+       "var": "fouls_a",
+       "sign": -1,
+       "line": 15.5,
+       "p": 0.6162,
+       "text": "Menos de 15.5 faltas de Nancy",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.0991,
+     "legs": [
+      {
+       "var": "sot_h",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.7274,
+       "text": "Menos de 5.5 tiros a puerta de Metz",
+       "odds": null
+      },
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.664,
+       "text": "Menos de 2.5 tarjetas de Metz",
+       "odds": null
+      },
+      {
+       "var": "fouls_a",
+       "sign": -1,
+       "line": 15.5,
+       "p": 0.6162,
+       "text": "Menos de 15.5 faltas de Nancy",
+       "odds": null
+      },
+      {
+       "var": "corners_h",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.6045,
+       "text": "Menos de 5.5 córners de Metz",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.5618,
+       "text": "Más de 2.5 goles",
+       "odds": 1.87
+      }
+     ]
+    }
+   ],
+   "priced": false,
+   "pool": [
+    {
+     "stat": "sot",
+     "var": "sot_h",
+     "sign": -1,
+     "p": 0.7273739529517973,
+     "line": 5.5,
+     "text": "Menos de 5.5 tiros a puerta de Metz"
+    },
+    {
+     "stat": "cards",
+     "var": "cards_h",
+     "sign": -1,
+     "p": 0.664035278876929,
+     "line": 2.5,
+     "text": "Menos de 2.5 tarjetas de Metz"
+    },
+    {
+     "stat": "fouls",
+     "var": "fouls_a",
+     "sign": -1,
+     "p": 0.6161506238060896,
+     "line": 15.5,
+     "text": "Menos de 15.5 faltas de Nancy"
+    },
+    {
+     "stat": "corners",
+     "var": "corners_h",
+     "sign": -1,
+     "p": 0.6044923090250467,
+     "line": 5.5,
+     "text": "Menos de 5.5 córners de Metz"
+    },
+    {
+     "stat": "goals",
+     "var": "goals_t",
+     "sign": 1,
+     "p": 0.5618301920821465,
+     "line": 2.5,
+     "text": "Más de 2.5 goles"
+    }
+   ]
+  },
+  "F2|2027-01-04|Reims|Laval": {
+   "match": "Reims vs Laval",
+   "start": "2027-01-04T19:45:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.4073,
+     "legs": [
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7712,
+       "text": "Menos de 4.5 tiros a puerta de Laval",
+       "odds": null
+      },
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.7124,
+       "text": "Menos de 2.5 tarjetas de Reims",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.6953,
+       "text": "Menos de 4.5 córners de Laval",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.2576,
+     "legs": [
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7712,
+       "text": "Menos de 4.5 tiros a puerta de Laval",
+       "odds": null
+      },
+      {
+       "var": "cards_h",
+       "sign": -1,
+       "line": 2.5,
+       "p": 0.7124,
+       "text": "Menos de 2.5 tarjetas de Reims",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.6953,
+       "text": "Menos de 4.5 córners de Laval",
+       "odds": null
+      },
+      {
+       "var": "fouls_a",
+       "sign": -1,
+       "line": 15.5,
+       "p": 0.6334,
+       "text": "Menos de 15.5 faltas de Laval",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false,
+   "pool": [
+    {
+     "stat": "sot",
+     "var": "sot_a",
+     "sign": -1,
+     "p": 0.7711724246264063,
+     "line": 4.5,
+     "text": "Menos de 4.5 tiros a puerta de Laval"
+    },
+    {
+     "stat": "cards",
+     "var": "cards_h",
+     "sign": -1,
+     "p": 0.7124136858755359,
+     "line": 2.5,
+     "text": "Menos de 2.5 tarjetas de Reims"
+    },
+    {
+     "stat": "corners",
+     "var": "corners_a",
+     "sign": -1,
+     "p": 0.6952878035093557,
+     "line": 4.5,
+     "text": "Menos de 4.5 córners de Laval"
+    },
+    {
+     "stat": "fouls",
+     "var": "fouls_a",
+     "sign": -1,
+     "p": 0.6333849902515555,
+     "line": 15.5,
+     "text": "Menos de 15.5 faltas de Laval"
+    }
+   ]
+  },
+  "SP1|2027-01-04|Betis|Alaves": {
+   "match": "Betis vs Alaves",
+   "start": "2027-01-04T20:00:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.3685,
+     "legs": [
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7044,
+       "text": "Menos de 4.5 córners de Alaves",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7007,
+       "text": "Menos de 4.5 tiros a puerta de Alaves",
+       "odds": null
+      },
+      {
+       "var": "fouls_a",
+       "sign": 1,
+       "line": 12.5,
+       "p": 0.6845,
+       "text": "Más de 12.5 faltas de Alaves",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.2186,
+     "legs": [
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7044,
+       "text": "Menos de 4.5 córners de Alaves",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7007,
+       "text": "Menos de 4.5 tiros a puerta de Alaves",
+       "odds": null
+      },
+      {
+       "var": "fouls_a",
+       "sign": 1,
+       "line": 12.5,
+       "p": 0.6845,
+       "text": "Más de 12.5 faltas de Alaves",
+       "odds": null
+      },
+      {
+       "var": "cards_t",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.6455,
+       "text": "Menos de 5.5 tarjetas",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false,
+   "pool": [
+    {
+     "stat": "corners",
+     "var": "corners_a",
+     "sign": -1,
+     "p": 0.7044039172285272,
+     "line": 4.5,
+     "text": "Menos de 4.5 córners de Alaves"
+    },
+    {
+     "stat": "sot",
+     "var": "sot_a",
+     "sign": -1,
+     "p": 0.700658432986967,
+     "line": 4.5,
+     "text": "Menos de 4.5 tiros a puerta de Alaves"
+    },
+    {
+     "stat": "fouls",
+     "var": "fouls_a",
+     "sign": 1,
+     "p": 0.6844748717396711,
+     "line": 12.5,
+     "text": "Más de 12.5 faltas de Alaves"
+    },
+    {
+     "stat": "cards",
+     "var": "cards_t",
+     "sign": -1,
+     "p": 0.6454685162885474,
+     "line": 5.5,
+     "text": "Menos de 5.5 tarjetas"
+    }
+   ]
+  },
+  "SP2|2027-01-04|Eldense|Ceuta": {
+   "match": "Eldense vs Ceuta",
+   "start": "2027-01-04T20:00:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.3987,
+     "legs": [
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.8077,
+       "text": "Menos de 4.5 tiros a puerta de Ceuta",
+       "odds": null
+      },
+      {
+       "var": "cards_t",
+       "sign": -1,
+       "line": 6.5,
+       "p": 0.6846,
+       "text": "Menos de 6.5 tarjetas",
+       "odds": null
+      },
+      {
+       "var": "fouls_a",
+       "sign": -1,
+       "line": 14.5,
+       "p": 0.6776,
+       "text": "Menos de 14.5 faltas de Ceuta",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.1686,
+     "legs": [
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.8077,
+       "text": "Menos de 4.5 tiros a puerta de Ceuta",
+       "odds": null
+      },
+      {
+       "var": "cards_t",
+       "sign": -1,
+       "line": 6.5,
+       "p": 0.6846,
+       "text": "Menos de 6.5 tarjetas",
+       "odds": null
+      },
+      {
+       "var": "fouls_a",
+       "sign": -1,
+       "line": 14.5,
+       "p": 0.6776,
+       "text": "Menos de 14.5 faltas de Ceuta",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.6681,
+       "text": "Menos de 4.5 córners de Ceuta",
+       "odds": null
+      },
+      {
+       "var": "goals_t",
+       "sign": 1,
+       "line": 2.5,
+       "p": 0.6337,
+       "text": "Más de 2.5 goles",
+       "odds": 1.82
+      }
+     ]
+    }
+   ],
+   "priced": false,
+   "pool": [
+    {
+     "stat": "sot",
+     "var": "sot_a",
+     "sign": -1,
+     "p": 0.8076585700214012,
+     "line": 4.5,
+     "text": "Menos de 4.5 tiros a puerta de Ceuta"
+    },
+    {
+     "stat": "cards",
+     "var": "cards_t",
+     "sign": -1,
+     "p": 0.6846247164723935,
+     "line": 6.5,
+     "text": "Menos de 6.5 tarjetas"
+    },
+    {
+     "stat": "fouls",
+     "var": "fouls_a",
+     "sign": -1,
+     "p": 0.6775570542339022,
+     "line": 14.5,
+     "text": "Menos de 14.5 faltas de Ceuta"
+    },
+    {
+     "stat": "corners",
+     "var": "corners_a",
+     "sign": -1,
+     "p": 0.668133666483861,
+     "line": 4.5,
+     "text": "Menos de 4.5 córners de Ceuta"
+    },
+    {
+     "stat": "goals",
+     "var": "goals_t",
+     "sign": 1,
+     "p": 0.6336782099221576,
+     "line": 2.5,
+     "text": "Más de 2.5 goles"
+    }
+   ]
+  },
+  "P1|2027-01-04|Estoril|Maritimo": {
+   "match": "Estoril vs Maritimo",
+   "start": "2027-01-04T20:15:00+00:00",
+   "combos": [
+    {
+     "kind": "corta",
+     "p": 0.3712,
+     "legs": [
+      {
+       "var": "fouls_h",
+       "sign": -1,
+       "line": 13.5,
+       "p": 0.7268,
+       "text": "Menos de 13.5 faltas de Estoril",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7045,
+       "text": "Menos de 4.5 tiros a puerta de Maritimo",
+       "odds": null
+      },
+      {
+       "var": "cards_t",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.6994,
+       "text": "Menos de 5.5 tarjetas",
+       "odds": null
+      }
+     ]
+    },
+    {
+     "kind": "larga",
+     "p": 0.2304,
+     "legs": [
+      {
+       "var": "fouls_h",
+       "sign": -1,
+       "line": 13.5,
+       "p": 0.7268,
+       "text": "Menos de 13.5 faltas de Estoril",
+       "odds": null
+      },
+      {
+       "var": "sot_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.7045,
+       "text": "Menos de 4.5 tiros a puerta de Maritimo",
+       "odds": null
+      },
+      {
+       "var": "cards_t",
+       "sign": -1,
+       "line": 5.5,
+       "p": 0.6994,
+       "text": "Menos de 5.5 tarjetas",
+       "odds": null
+      },
+      {
+       "var": "corners_a",
+       "sign": -1,
+       "line": 4.5,
+       "p": 0.5788,
+       "text": "Menos de 4.5 córners de Maritimo",
+       "odds": null
+      }
+     ]
+    }
+   ],
+   "priced": false,
+   "pool": [
+    {
+     "stat": "fouls",
+     "var": "fouls_h",
+     "sign": -1,
+     "p": 0.72677055170336,
+     "line": 13.5,
+     "text": "Menos de 13.5 faltas de Estoril"
+    },
+    {
+     "stat": "sot",
+     "var": "sot_a",
+     "sign": -1,
+     "p": 0.7045139969173098,
+     "line": 4.5,
+     "text": "Menos de 4.5 tiros a puerta de Maritimo"
+    },
+    {
+     "stat": "cards",
+     "var": "cards_t",
+     "sign": -1,
+     "p": 0.6994192352763644,
+     "line": 5.5,
+     "text": "Menos de 5.5 tarjetas"
+    },
+    {
+     "stat": "corners",
+     "var": "corners_a",
+     "sign": -1,
+     "p": 0.5787694107177895,
+     "line": 4.5,
+     "text": "Menos de 4.5 córners de Maritimo"
+    }
+   ]
+  },
+  "nfl|2027-01-05|Green Bay Packers|Houston Texans": {
+   "match": "Green Bay Packers vs Houston Texans",
+   "start": "2027-01-05T01:15Z",
+   "combos": [
+    {
+     "kind": "nfl",
+     "p": 0.1921,
+     "odds": 4.82,
+     "edge": -0.074,
+     "legs": [
+      {
+       "var": "win_away",
+       "sign": 1,
+       "line": 0.0,
+       "p": 0.389,
+       "odds": 2.47,
+       "text": "Gana Houston Texans"
+      },
+      {
+       "var": "total_t",
+       "sign": 1,
+       "line": 41.5,
+       "p": 0.489,
+       "odds": 1.952,
+       "text": "Más de 41.5 puntos"
+      }
+     ],
+     "sim": false
+    }
+   ],
+   "priced": true,
+   "lines": [
+    "🧩 Combinada: Gana Houston Texans + Más de 41.5 puntos → prob. 19%, cuota justa 5.21",
+    "🎯 No simulada (NFL): cuota DraftKings aprox. 4.82 (producto de piernas) · prob. 19% · ventaja -7%"
+   ]
   }
  },
  "combo_sent": "2027-01-01T09:05:20.090081+00:00",
- "fc_sim_sent": "2027-01-01T18:08:02.352329+00:00",
- "fc_sim_n": 8779,
+ "fc_sim_sent": "2027-01-02T00:10:18.368670+00:00",
+ "fc_sim_n": 8818,
  "kambi_ok": [
-  "E1|2026-12-29|Wrexham|Blackburn",
-  "P1|2026-12-29|Casa Pia|Famalicao",
-  "E0|2026-12-29|Hull|Leeds",
-  "E0|2026-12-29|Tottenham|Brighton",
-  "E1|2026-12-29|Bristol City|Stoke",
-  "E1|2026-12-29|Burnley|Lincoln",
-  "E1|2026-12-29|Derby|Sheffield United",
-  "E1|2026-12-29|Middlesbrough|Bolton",
-  "E1|2026-12-29|Millwall|Portsmouth",
-  "E1|2026-12-29|Norwich|Charlton",
-  "E1|2026-12-29|Watford|Wolves",
-  "E1|2026-12-29|West Brom|Preston",
-  "E1|2026-12-29|Birmingham|Cardiff",
-  "E1|2026-12-29|Southampton|West Ham",
-  "P1|2026-12-29|Benfica|Sp Lisbon",
   "E0|2026-12-30|Coventry|Brentford",
   "E0|2026-12-30|Crystal Palace|Bournemouth",
   "E0|2026-12-30|Fulham|Arsenal",
@@ -47357,12 +47338,8 @@
   "P1|2027-01-03|Guimaraes|Rio Ave"
  ],
  "paper_sent": "2027-01-01T03:01:23.302566+00:00",
- "sgp_res_n": 2861,
+ "sgp_res_n": 2893,
  "nba_props_ok": [
-  "nba|2026-11-19|Brooklyn Nets|Chicago Bulls",
-  "nba|2026-11-19|Denver Nuggets|Boston Celtics",
-  "nba|2026-11-19|Cleveland Cavaliers|Memphis Grizzlies",
-  "nba|2026-11-19|Oklahoma City Thunder|Atlanta Hawks",
   "nba|2026-11-19|Indiana Pacers|Houston Rockets",
   "nba|2026-11-19|Dallas Mavericks|Golden State Warriors",
   "nba|2026-11-19|Sacramento Kings|Phoenix Suns",
@@ -47658,8 +47635,12 @@
   "nba|2027-01-02|Detroit Pistons|Orlando Magic",
   "nba|2027-01-02|Milwaukee Bucks|Philadelphia 76ers",
   "nba|2027-01-01|Washington Wizards|San Antonio Spurs",
-  "nba|2027-01-02|Toronto Raptors|LA Clippers"
+  "nba|2027-01-02|Toronto Raptors|LA Clippers",
+  "nba|2027-01-02|Denver Nuggets|New York Knicks",
+  "nba|2027-01-03|Indiana Pacers|Minnesota Timberwolves",
+  "nba|2027-01-03|New Orleans Pelicans|Miami Heat",
+  "nba|2027-01-03|Chicago Bulls|Los Angeles Lakers"
  ],
  "radar_date": "2027-01-01",
- "sgp_res_sent": "2026-12-31T11:25:20.088276+00:00"
+ "sgp_res_sent": "2027-01-02T00:10:19.092355+00:00"
 }
