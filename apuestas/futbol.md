@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 02/01/2027 12:45 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/01/2027 13:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Brighton vs Man United — 02/01 · 13:30
 
