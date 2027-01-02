@@ -1,42 +1,42 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 02/01/2027 12:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/01/2027 12:45 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## v1nn vs RuBIX — 02/01 · 12:39
+## flamez vs believer — 02/01 · 12:50
 
-👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana RuBIX** @ **2.55** (Unibet) · prob 43% vs casas 34% · ventaja +9%
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana believer** @ **4.75** (Unibet) · prob 22% vs casas 18% · ventaja +7%
 
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 126.045 partidos)  
-Goles esperados: v1nn 3.50 · RuBIX 3.67  
-Ganador: v1nn 40% · empate 17% · RuBIX 43%  
-Total: más de 7.5 goles 43% · menos 57%  
-Hándicap RuBIX: −1.5 30% · −2.5 19%  
+📊 **Escenarios** (Poisson por jugador, 126.072 partidos)  
+Goles esperados: flamez 4.97 · believer 3.71  
+Ganador: flamez 64% · empate 14% · believer 22%  
+Total: más de 8.5 goles 50% · menos 50%  
+Hándicap flamez: −1.5 46% · −2.5 33%  
 🔎 **Claves**  
-• Forma: v1nn ✅✅❌❌❌ | RuBIX ✅✅✅✅❌  
-• Partidos: v1nn 1679 | RuBIX 1236  
-• Liga: World Cup B  
-• Unibet: 1 1.83 · X 4.80 · 2 2.55 (sin margen 48%/18%/34%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.55 (+9%) · Paf España 2.55 (+9%)  
+• Forma: flamez ✅➖❌❌❌ | believer ❌❌✅➖➖  
+• Partidos: flamez 1452 | believer 1786  
+• Liga: Champions League A 2x6  
+• Unibet: 1 1.29 · X 6.00 · 2 4.75 (sin margen 67%/14%/18%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 4.75 (+7%) · Paf España 4.75 (+7%)  
 
-## dirowe vs kanufriev — 02/01 · 12:42
+## flamez vs why — 02/01 · 13:08
 
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana kanufriev** @ **2.85** (Unibet) · prob 37% vs casas 31% · ventaja +5%
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana why** @ **3.10** (Unibet) · prob 35% vs casas 28% · ventaja +7%
 
-- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 126.045 partidos)  
-Goles esperados: dirowe 3.38 · kanufriev 3.24  
-Ganador: dirowe 45% · empate 18% · kanufriev 37%  
-Total: más de 6.5 goles 49% · menos 51%  
-Hándicap dirowe: −1.5 29% · −2.5 17%  
+📊 **Escenarios** (Poisson por jugador, 126.072 partidos)  
+Goles esperados: flamez 4.26 · why 3.89  
+Ganador: flamez 50% · empate 16% · why 35%  
+Total: más de 8.5 goles 43% · menos 57%  
+Hándicap flamez: −1.5 34% · −2.5 22%  
 🔎 **Claves**  
-• Forma: dirowe ✅❌✅❌➖ | kanufriev ❌❌✅❌✅  
-• Partidos: dirowe 1827 | kanufriev 1083  
-• Liga: Portugal Primera  
-• Unibet: 1 1.64 · X 5.80 · 2 2.85 (sin margen 54%/15%/31%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.85 (+5%) · Paf España 2.85 (+5%)  
+• Forma: flamez ✅➖❌❌❌ | why ❌❌❌✅✅  
+• Partidos: flamez 1452 | why 1208  
+• Liga: Champions League A 2x6  
+• Unibet: 1 1.58 · X 5.60 · 2 3.10 (sin margen 56%/16%/28%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.10 (+7%) · Paf España 3.10 (+7%)  
 
