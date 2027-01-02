@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 02/01/2027 14:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/01/2027 14:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Fiorentina vs Lazio — 02/01 · 15:00
 

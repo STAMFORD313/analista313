@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 02/01/2027 14:16 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## berg vs dirowe — 02/01 · 14:18
-
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana berg** @ **2.60** (Unibet) · prob 44% vs casas 34% · ventaja +15%
-
-- ✅ Valor: ventaja +15% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 126.154 partidos)  
-Goles esperados: berg 3.90 · dirowe 3.69  
-Ganador: berg 44% · empate 17% · dirowe 39%  
-Total: más de 7.5 goles 49% · menos 51%  
-Hándicap berg: −1.5 32% · −2.5 20%  
-🔎 **Claves**  
-• Forma: berg ✅❌➖✅✅ | dirowe ❌❌➖✅❌  
-• Partidos: berg 1930 | dirowe 1834  
-• Liga: Portugal Primera  
-• Unibet: 1 2.60 · X 6.10 · 2 1.70 (sin margen 34%/14%/52%) · ventaja +15%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.60 (+15%) · Paf España 2.60 (+15%)  
-
-## Smetana vs kanufriev — 02/01 · 14:18
-
-👀 candidata · 🎮⚽ FC 27 · Portugal Primera · **Gana kanufriev** @ **4.90** (Unibet) · prob 23% vs casas 18% · ventaja +13%
-
-- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 126.154 partidos)  
-Goles esperados: Smetana 3.87 · kanufriev 2.82  
-Ganador: Smetana 61% · empate 16% · kanufriev 23%  
-Total: más de 6.5 goles 50% · menos 50%  
-Hándicap Smetana: −1.5 42% · −2.5 28%  
-🔎 **Claves**  
-• Forma: Smetana ❌➖❌❌❌ | kanufriev ✅✅➖✅✅  
-• Partidos: Smetana 2334 | kanufriev 1090  
-• Liga: Portugal Primera  
-• Unibet: 1 1.24 · X 7.00 · 2 4.90 (sin margen 70%/12%/18%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 4.90 (+13%) · Paf España 4.90 (+13%)  
+Actualizado 02/01/2027 14:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## v1nn vs RuBIX — 02/01 · 14:49
 
@@ -58,4 +20,61 @@ Hándicap v1nn: −1.5 29% · −2.5 18%
 • Liga: Champions League B  
 • Unibet: 1 1.74 · X 4.75 · 2 2.80 (sin margen 50%/18%/31%) · ventaja +12%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.80 (+12%) · Paf España 2.80 (+12%)  
+
+## astroboy vs ramzes — 02/01 · 14:52
+
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana astroboy** @ **1.75** (Unibet) · prob 69% vs casas 50% · ventaja +20%
+
+- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 126.180 partidos)  
+Goles esperados: astroboy 3.90 · ramzes 2.19  
+Ganador: astroboy 69% · empate 15% · ramzes 16%  
+Total: más de 6.5 goles 41% · menos 59%  
+Hándicap astroboy: −1.5 53% · −2.5 36%  
+🔎 **Claves**  
+• Forma: astroboy ✅✅✅✅✅ | ramzes ❌➖➖❌❌  
+• Partidos: astroboy 475 | ramzes 1812  
+• Liga: Eredivisie  
+• Unibet: 1 1.75 · X 6.00 · 2 2.50 (sin margen 50%/15%/35%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.75 (+20%) · Paf España 1.75 (+20%)  
+
+## ramzes vs Shinobu — 02/01 · 15:04
+
+👀 candidata · 🎮⚽ FC 27 · Eredivisie · **Gana ramzes** @ **2.40** (Unibet) · prob 48% vs casas 36% · ventaja +16%
+
+- ✅ Valor: ventaja +16% (mín. 12% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 126.180 partidos)  
+Goles esperados: ramzes 3.10 · Shinobu 2.64  
+Ganador: ramzes 48% · empate 19% · Shinobu 32%  
+Total: más de 5.5 goles 51% · menos 49%  
+Hándicap ramzes: −1.5 32% · −2.5 19%  
+🔎 **Claves**  
+• Forma: ramzes ❌➖➖❌❌ | Shinobu ➖❌✅❌✅  
+• Partidos: ramzes 1812 | Shinobu 2703  
+• Liga: Eredivisie  
+• Unibet: 1 2.40 · X 5.50 · 2 1.84 (sin margen 36%/16%/48%) · ventaja +16%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.40 (+16%) · Paf España 2.40 (+16%)  
+
+## steeffant vs ivke — 02/01 · 15:06
+
+👀 candidata · 🎮⚽ FC 27 · International A 2x6 · **Gana steeffant** @ **2.33** (Unibet) · prob 47% vs casas 37% · ventaja +10%
+
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 126.180 partidos)  
+Goles esperados: steeffant 4.24 · ivke 3.90  
+Ganador: steeffant 47% · empate 16% · ivke 37%  
+Total: más de 8.5 goles 43% · menos 57%  
+Hándicap steeffant: −1.5 34% · −2.5 22%  
+🔎 **Claves**  
+• Forma: steeffant ✅✅✅✅❌ | ivke ❌❌✅❌❌  
+• Partidos: steeffant 1525 | ivke 361  
+• Liga: International A 2x6  
+• Unibet: 1 2.33 · X 5.00 · 2 1.93 (sin margen 37%/17%/45%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.33 (+10%) · Paf España 2.33 (+10%)  
 
