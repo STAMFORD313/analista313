@@ -12383,3 +12383,7 @@ Point Spread - Including Overtime,Phoenix Suns,OT_ONE,-12.5,1.85,2027-01-02T01:0
 Point Spread - Including Overtime,Sacramento Kings,OT_TWO,12.5,1.96,2027-01-02T01:09:05.686235+00:00,2027-01-03T02:00Z,Phoenix Suns,Sacramento Kings
 Moneyline - Including Overtime,Phoenix Suns,OT_ONE,,1.13,2027-01-02T01:09:05.686235+00:00,2027-01-03T02:00Z,Phoenix Suns,Sacramento Kings
 Moneyline - Including Overtime,Sacramento Kings,OT_TWO,,6.0,2027-01-02T01:09:05.686235+00:00,2027-01-03T02:00Z,Phoenix Suns,Sacramento Kings
+Point Spread - Including Overtime,Golden State Warriors,OT_ONE,-9.5,1.86,2027-01-02T01:39:05.528674+00:00,2027-01-03T01:30Z,Golden State Warriors,Brooklyn Nets
+Point Spread - Including Overtime,Brooklyn Nets,OT_TWO,9.5,1.95,2027-01-02T01:39:05.528674+00:00,2027-01-03T01:30Z,Golden State Warriors,Brooklyn Nets
+Moneyline - Including Overtime,Golden State Warriors,OT_ONE,,1.25,2027-01-02T01:39:05.528674+00:00,2027-01-03T01:30Z,Golden State Warriors,Brooklyn Nets
+Moneyline - Including Overtime,Brooklyn Nets,OT_TWO,,3.95,2027-01-02T01:39:05.528674+00:00,2027-01-03T01:30Z,Golden State Warriors,Brooklyn Nets
