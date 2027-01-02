@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 02/01/2027 10:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## sane4ek8 vs Artrom — 02/01 · 10:46
-
-👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana sane4ek8** @ **1.88** (Unibet) · prob 58% vs casas 46% · ventaja +10%
-
-- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 125.971 partidos)  
-Goles esperados: sane4ek8 2.68 · Artrom 1.78  
-Ganador: sane4ek8 58% · empate 20% · Artrom 22%  
-Total: más de 4.5 goles 46% · menos 54%  
-Hándicap sane4ek8: −1.5 38% · −2.5 21%  
-🔎 **Claves**  
-• Forma: sane4ek8 ➖✅➖➖❌ | Artrom ✅✅❌❌❌  
-• Partidos: sane4ek8 46 | Artrom 1174  
-• Liga: Champions League AFC  
-• Unibet: 1 1.88 · X 3.80 · 2 2.85 (sin margen 46%/23%/31%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.88 (+10%) · Paf España 1.88 (+10%)  
-
-## zoyir vs imagin — 02/01 · 11:00
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana imagin** @ **3.85** (Unibet) · prob 29% vs casas 22% · ventaja +13%
-
-- ✅ Valor: ventaja +13% (mín. 12% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 125.971 partidos)  
-Goles esperados: zoyir 4.60 · imagin 4.13  
-Ganador: zoyir 56% · empate 15% · imagin 29%  
-Total: más de 8.5 goles 51% · menos 49%  
-Hándicap zoyir: −1.5 36% · −2.5 24%  
-🔎 **Claves**  
-• Forma: zoyir ✅➖❌✅✅ | imagin ✅➖➖❌✅  
-• Partidos: zoyir 1152 | imagin 910  
-• Liga: Champions League A 2x6  
-• Unibet: 1 1.41 · X 5.40 · 2 3.85 (sin margen 61%/16%/23%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.85 (+13%) · Paf España 3.85 (+13%)  
+Actualizado 02/01/2027 11:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## v1nn vs cl1vlind — 02/01 · 11:27
 
@@ -58,4 +20,61 @@ Hándicap v1nn: −1.5 41% · −2.5 27%
 • Liga: World Cup B  
 • Unibet: 1 1.97 · X 4.10 · 2 2.50 (sin margen 44%/21%/35%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 1.97 (+11%) · Paf España 1.97 (+11%)  
+
+## Gaga vs maggett0 — 02/01 · 11:36
+
+👀 candidata · 🎮⚽ FC 27 · World Cup A · **Gana maggett0** @ **2.75** (Unibet) · prob 45% vs casas 32% · ventaja +23%
+
+- ✅ Valor: ventaja +23% (mín. 14% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 125.991 partidos)  
+Goles esperados: Gaga 2.20 · maggett0 2.50  
+Ganador: Gaga 34% · empate 21% · maggett0 45%  
+Total: más de 4.5 goles 51% · menos 49%  
+Hándicap maggett0: −1.5 28% · −2.5 15%  
+🔎 **Claves**  
+• Forma: Gaga ❌➖❌❌➖ | maggett0 ✅➖✅✅➖  
+• Partidos: Gaga 1828 | maggett0 1659  
+• Liga: World Cup A  
+• Unibet: 1 1.77 · X 4.70 · 2 2.75 (sin margen 49%/19%/32%) · ventaja +23%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.75 (+23%) · Paf España 2.75 (+23%)  
+
+## RuBIX vs v1nn — 02/01 · 11:39
+
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana RuBIX** @ **2.65** (Unibet) · prob 40% vs casas 33% · ventaja +7%
+
+- ❌ Valor: ventaja +7% (mín. 10% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 125.991 partidos)  
+Goles esperados: RuBIX 3.66 · v1nn 3.65  
+Ganador: RuBIX 40% · empate 17% · v1nn 43%  
+Total: más de 7.5 goles 45% · menos 55%  
+Hándicap RuBIX: −1.5 29% · −2.5 17%  
+🔎 **Claves**  
+• Forma: RuBIX ❌✅❌➖✅ | v1nn ✅❌➖✅✅  
+• Partidos: RuBIX 1232 | v1nn 1675  
+• Liga: World Cup B  
+• Unibet: 1 2.65 · X 5.30 · 2 1.73 (sin margen 33%/16%/51%) · ventaja +7%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 2.65 (+7%) · Paf España 2.65 (+7%)  
+
+## flamez vs imagin — 02/01 · 11:54
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana imagin** @ **3.15** (Unibet) · prob 48% vs casas 28% · ventaja +50%
+
+- ❌ Valor: ventaja +50% (mín. 21% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 125.991 partidos)  
+Goles esperados: flamez 4.33 · imagin 4.90  
+Ganador: flamez 37% · empate 15% · imagin 48%  
+Total: más de 9.5 goles 44% · menos 56%  
+Hándicap imagin: −1.5 38% · −2.5 26%  
+🔎 **Claves**  
+• Forma: flamez ✅✅❌❌✅ | imagin ➖➖❌✅✅  
+• Partidos: flamez 1448 | imagin 911  
+• Liga: Champions League A 2x6  
+• Unibet: 1 1.46 · X 6.50 · 2 3.15 (sin margen 59%/13%/27%) · ventaja +50%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.15 (+50%) · Paf España 3.15 (+50%)  
 
