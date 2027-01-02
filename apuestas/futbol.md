@@ -1,6 +1,6 @@
 # ⚽ Fútbol · apuestas de valor
 
-Actualizado 02/01/2027 07:43 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/01/2027 08:13 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Cagliari vs Genoa — 02/01 · 12:30
 

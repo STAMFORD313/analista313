@@ -22,6 +22,8 @@ id,date,event,home,away,hs,as,res
 189002,2027-01-02T01:30Z,Brisbane International presented by ANZ,Jacob Fearnley,Alexandre Muller,,,1.0
 189004,2027-01-02T01:30Z,Brisbane International presented by ANZ,Zachary Svajda,Grigor Dimitrov,,,0.0
 189007,2027-01-02T01:30Z,Brisbane International presented by ANZ,Cruz Hewitt,Bu Yunchaokete,,,0.0
+189005,2027-01-02T03:00Z,Brisbane International presented by ANZ,Dane Sweeny,Lloyd Harris,,,0.0
+189011,2027-01-02T03:00Z,Brisbane International presented by ANZ,Aidan Mayo,Benjamin Bonzi,,,0.0
 188989,2027-01-01T22:05Z,ASB Classic,Mary Stoiana,Ekaterine Gorgodze,,,1.0
 188990,2027-01-01T22:05Z,ASB Classic,Anna-Lena Friedsam,Anna Siskova,,,0.0
 188993,2027-01-01T22:05Z,ASB Classic,Guiomar Maristany Zuleta De Reales,Elyse Tse,,,1.0
@@ -33,6 +35,7 @@ id,date,event,home,away,hs,as,res
 188988,2027-01-02T01:35Z,ASB Classic,Robin Montgomery,Nadia Podoroska,,,0.0
 188984,2027-01-02T02:25Z,ASB Classic,Aishi Das,Dalila Jakupovic,,,1.0
 188982,2027-01-02T02:55Z,ASB Classic,Lisa Pigato,Sara Sorribes Tormo,,,1.0
+188987,2027-01-02T04:15Z,ASB Classic,Justina Mikulskyte,Emiliana Arango,,,0.5
 187838,2027-01-08T05:00Z,Bank of China Hong Kong Tennis Open,TBD,TBD,,,0.5
 187840,2027-01-08T05:00Z,Bank of China Hong Kong Tennis Open,TBD,TBD,,,0.5
 187834,2027-01-08T05:00Z,Bank of China Hong Kong Tennis Open,TBD,TBD,,,0.5
