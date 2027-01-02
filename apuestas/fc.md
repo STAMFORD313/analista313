@@ -1,42 +1,40 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 02/01/2027 05:12 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/01/2027 05:42 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## Rodja vs Dov1n — 02/01 · 05:20
+## ssstasonn vs goldfer — 02/01 · 06:11
 
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Rodja** @ **2.40** (Unibet) · prob 44% vs casas 36% · ventaja +6%
+👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Gana goldfer** @ **1.14** (cuota justa (sin casa)) · prob 88% vs casas 88% · ventaja +0%
 
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 125.687 partidos)  
-Goles esperados: Rodja 3.26 · Dov1n 2.97  
-Ganador: Rodja 44% · empate 18% · Dov1n 37%  
-Total: más de 6.5 goles 43% · menos 57%  
-Hándicap Rodja: −1.5 31% · −2.5 18%  
-🔎 **Claves**  
-• Forma: Rodja ➖❌✅✅❌ | Dov1n ❌✅❌✅❌  
-• Partidos: Rodja 1607 | Dov1n 1785  
-• Liga: Champions League B  
-• Unibet: 1 2.40 · X 4.40 · 2 1.98 (sin margen 36%/20%/44%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.40 (+6%) · Paf España 2.40 (+6%)  
-
-## Lx7ss vs Rodja — 02/01 · 05:32
-
-👀 candidata · 🎮⚽ FC 27 · Champions League B · **Gana Rodja** @ **1.92** (Unibet) · prob 55% vs casas 46% · ventaja +5%
-
-- ❌ Valor: ventaja +5% (mín. 9% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 125.687 partidos)  
-Goles esperados: Lx7ss 3.00 · Rodja 3.86  
-Ganador: Lx7ss 29% · empate 17% · Rodja 55%  
-Total: más de 6.5 goles 53% · menos 47%  
-Hándicap Rodja: −1.5 40% · −2.5 26%  
+📊 **Escenarios** (Poisson por jugador, 125.709 partidos)  
+Goles esperados: ssstasonn 1.37 · goldfer 4.26  
+Ganador: ssstasonn 4% · empate 8% · goldfer 88%  
+Total: más de 5.5 goles 49% · menos 51%  
+Hándicap goldfer: −1.5 72% · −2.5 55%  
 🔎 **Claves**  
-• Forma: Lx7ss ✅❌❌❌✅ | Rodja ➖❌✅✅❌  
-• Partidos: Lx7ss 1904 | Rodja 1607  
-• Liga: Champions League B  
-• Unibet: 1 2.23 · X 6.00 · 2 1.92 (sin margen 39%/15%/46%) · ventaja +5%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.92 (+5%) · Paf España 1.92 (+5%)  
+• Forma: ssstasonn ❌❌✅❌❌ | goldfer ➖✅✅✅✅  
+• Partidos: ssstasonn 1776 | goldfer 1128  
+• Liga: Club World Cup  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
+
+## Kavviro vs ssstasonn — 02/01 · 06:23
+
+👀 candidata · 🎮⚽ FC 27 · Club World Cup · **Gana Kavviro** @ **1.13** (cuota justa (sin casa)) · prob 88% vs casas 88% · ventaja +0%
+
+- ❌ Valor: ventaja +0% (mín. 5% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 125.709 partidos)  
+Goles esperados: Kavviro 4.57 · ssstasonn 1.53  
+Ganador: Kavviro 88% · empate 7% · ssstasonn 4%  
+Total: más de 6.5 goles 41% · menos 59%  
+Hándicap Kavviro: −1.5 73% · −2.5 57%  
+🔎 **Claves**  
+• Forma: Kavviro ✅✅✅❌✅ | ssstasonn ❌❌✅❌❌  
+• Partidos: Kavviro 1753 | ssstasonn 1776  
+• Liga: Club World Cup  
+• Sin cuota de Unibet para este partido: cuota justa del modelo, solo candidata (no se apuesta).  
 
