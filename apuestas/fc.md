@@ -1,61 +1,61 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 02/01/2027 10:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/01/2027 10:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
-## v1nn vs RuBIX — 02/01 · 10:19
+## sane4ek8 vs Artrom — 02/01 · 10:46
 
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana RuBIX** @ **2.63** (Unibet) · prob 41% vs casas 33% · ventaja +8%
+👀 candidata · 🎮⚽ FC 27 · Champions League AFC · **Gana sane4ek8** @ **1.88** (Unibet) · prob 58% vs casas 46% · ventaja +10%
 
-- ❌ Valor: ventaja +8% (mín. 10% con la incertidumbre, máx. 30%)
+- ❌ Valor: ventaja +10% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 125.971 partidos)  
+Goles esperados: sane4ek8 2.68 · Artrom 1.78  
+Ganador: sane4ek8 58% · empate 20% · Artrom 22%  
+Total: más de 4.5 goles 46% · menos 54%  
+Hándicap sane4ek8: −1.5 38% · −2.5 21%  
+🔎 **Claves**  
+• Forma: sane4ek8 ➖✅➖➖❌ | Artrom ✅✅❌❌❌  
+• Partidos: sane4ek8 46 | Artrom 1174  
+• Liga: Champions League AFC  
+• Unibet: 1 1.88 · X 3.80 · 2 2.85 (sin margen 46%/23%/31%) · ventaja +10%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.88 (+10%) · Paf España 1.88 (+10%)  
+
+## zoyir vs imagin — 02/01 · 11:00
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana imagin** @ **3.85** (Unibet) · prob 29% vs casas 22% · ventaja +13%
+
+- ✅ Valor: ventaja +13% (mín. 12% con la incertidumbre, máx. 30%)
 - ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 125.941 partidos)  
-Goles esperados: v1nn 3.59 · RuBIX 3.64  
-Ganador: v1nn 42% · empate 17% · RuBIX 41%  
-Total: más de 7.5 goles 43% · menos 57%  
-Hándicap RuBIX: −1.5 29% · −2.5 18%  
+📊 **Escenarios** (Poisson por jugador, 125.971 partidos)  
+Goles esperados: zoyir 4.60 · imagin 4.13  
+Ganador: zoyir 56% · empate 15% · imagin 29%  
+Total: más de 8.5 goles 51% · menos 49%  
+Hándicap zoyir: −1.5 36% · −2.5 24%  
 🔎 **Claves**  
-• Forma: v1nn ✅✅✅✅❌ | RuBIX ✅✅❌✅❌  
-• Partidos: v1nn 1672 | RuBIX 1228  
-• Liga: Serie A  
-• Unibet: 1 1.88 · X 4.25 · 2 2.63 (sin margen 46%/21%/33%) · ventaja +8%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.63 (+8%) · Paf España 2.63 (+8%)  
+• Forma: zoyir ✅➖❌✅✅ | imagin ✅➖➖❌✅  
+• Partidos: zoyir 1152 | imagin 910  
+• Liga: Champions League A 2x6  
+• Unibet: 1 1.41 · X 5.40 · 2 3.85 (sin margen 61%/16%/23%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.85 (+13%) · Paf España 3.85 (+13%)  
 
-## Smetana vs dirowe — 02/01 · 10:20
+## v1nn vs cl1vlind — 02/01 · 11:27
 
-👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Empate** @ **7.50** (Unibet) · prob 15% vs casas 12% · ventaja +11%
+👀 candidata · 🎮⚽ FC 27 · World Cup B · **Gana v1nn** @ **1.97** (Unibet) · prob 56% vs casas 44% · ventaja +11%
 
 - ❌ Valor: ventaja +11% (mín. 11% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ empate» sin pérdidas demostradas
+- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
 
-📊 **Escenarios** (Poisson por jugador, 125.941 partidos)  
-Goles esperados: Smetana 4.34 · dirowe 3.03  
-Ganador: Smetana 63% · empate 15% · dirowe 22%  
-Total: más de 7.5 goles 46% · menos 54%  
-Hándicap Smetana: −1.5 47% · −2.5 32%  
+📊 **Escenarios** (Poisson por jugador, 125.971 partidos)  
+Goles esperados: v1nn 3.83 · cl1vlind 2.91  
+Ganador: v1nn 56% · empate 17% · cl1vlind 27%  
+Total: más de 6.5 goles 51% · menos 49%  
+Hándicap v1nn: −1.5 41% · −2.5 27%  
 🔎 **Claves**  
-• Forma: Smetana ❌✅✅✅❌ | dirowe ✅❌❌❌❌  
-• Partidos: Smetana 2319 | dirowe 1820  
-• Liga: EFL Championship  
-• Unibet: 1 1.52 · X 7.50 · 2 2.80 (sin margen 57%/12%/31%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 7.50 (+11%) · Paf España 7.50 (+11%)  
-
-## dirowe vs kanufriev — 02/01 · 10:32
-
-👀 candidata · 🎮⚽ FC 27 · EFL Championship · **Gana kanufriev** @ **3.05** (Unibet) · prob 36% vs casas 29% · ventaja +9%
-
-- ❌ Valor: ventaja +9% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 125.941 partidos)  
-Goles esperados: dirowe 3.32 · kanufriev 3.12  
-Ganador: dirowe 46% · empate 18% · kanufriev 36%  
-Total: más de 6.5 goles 46% · menos 54%  
-Hándicap dirowe: −1.5 30% · −2.5 18%  
-🔎 **Claves**  
-• Forma: dirowe ✅❌❌❌❌ | kanufriev ❌✅❌❌✅  
-• Partidos: dirowe 1820 | kanufriev 1076  
-• Liga: EFL Championship  
-• Unibet: 1 1.60 · X 5.40 · 2 3.05 (sin margen 55%/16%/29%) · ventaja +9%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.05 (+9%) · Paf España 3.05 (+9%)  
+• Forma: v1nn ✅❌➖✅✅ | cl1vlind ✅✅✅➖✅  
+• Partidos: v1nn 1675 | cl1vlind 1711  
+• Liga: World Cup B  
+• Unibet: 1 1.97 · X 4.10 · 2 2.50 (sin margen 44%/21%/35%) · ventaja +11%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 1.97 (+11%) · Paf España 1.97 (+11%)  
 

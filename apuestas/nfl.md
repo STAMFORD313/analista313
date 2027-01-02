@@ -1,6 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 02/01/2027 10:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
+Actualizado 02/01/2027 10:44 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Wisconsin Badgers vs Oklahoma Sooners — 02/01 · 18:00
 
