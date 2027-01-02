@@ -7204,5 +7204,45 @@
   "estado": "pendiente",
   "avisada": false,
   "rev": 1
+ },
+ {
+  "id": "20270102115256920015",
+  "creada": "2027-01-02 11:52:56.920055+00:00",
+  "titulo": "Barrido · Combinada cuota 11.5",
+  "legs": [
+   {
+    "code": "SC0",
+    "start": "2027-01-02 12:30:00+00:00",
+    "home": "Dundee",
+    "away": "Dundee United",
+    "txt": "Menos de 4.5 tarjetas",
+    "odds": 2.0,
+    "p": 0.5215813052351886
+   },
+   {
+    "code": null,
+    "start": "2027-01-02 15:00:00+00:00",
+    "home": "Moneyfields",
+    "away": "Bognor Regis Town",
+    "txt": "Gana Moneyfields",
+    "odds": 2.25,
+    "p": 0.454
+   },
+   {
+    "code": "I1",
+    "start": "2027-01-02 19:45:00+00:00",
+    "home": "Monza",
+    "away": "AC Milan",
+    "txt": "Menos de 7.5 córners",
+    "odds": 2.55,
+    "p": 0.40458974081105936
+   }
+  ],
+  "odds": 11.47,
+  "p": 0.09580600607403755,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
