@@ -1,50 +1,6 @@
 # 🏈 NFL·NCAA · apuestas de valor
 
-Actualizado 02/01/2027 01:40 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## Wake Forest Demon Deacons vs Texas Longhorns — 02/01 · 02:00
-
-👀 candidata · 🏈 NCAA Football · **Más de 43.5 puntos** @ **1.87** (DraftKings) · prob 59% vs casas 51% · ventaja +11%
-
-- ✅ Valor: ventaja +11% (mín. 9% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 totales» sin pérdidas demostradas
-
-📊 **Escenarios**: total esperado **51.0** puntos · línea 43.5  
-Más 59% · Menos 41%  
-🔎 **Claves**  
-• Forma: Wake Forest Demon Deacons ✅✅✅✅✅ | Texas Longhorns ❌❌✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Wake Forest Demon Deacons: sin bajas; Texas Longhorns: sin bajas  
-
-## Wake Forest Demon Deacons vs Texas Longhorns — 02/01 · 02:00
-
-👀 candidata · 🏈 NCAA Football · **Wake Forest Demon Deacons +3.5** @ **1.87** (DraftKings) · prob 51% vs casas 51% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 hándicap» sin pérdidas demostradas
-
-📊 **Escenarios**: Wake Forest Demon Deacons cubre +3.5 con prob. 51% (casas 51%)  
-🔎 **Claves**  
-• Forma: Wake Forest Demon Deacons ✅✅✅✅✅ | Texas Longhorns ❌❌✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Wake Forest Demon Deacons: sin bajas; Texas Longhorns: sin bajas  
-
-## Wake Forest Demon Deacons vs Texas Longhorns — 02/01 · 02:00
-
-👀 candidata · 🏈 NCAA Football · **Gana Wake Forest Demon Deacons** @ **2.45** (DraftKings) · prob 39% vs casas 39% · ventaja -4%
-
-- ❌ Valor: ventaja -4% (mín. 5% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🏈 no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Elo con 9.483 partidos y bajas)  
-Gana Wake Forest Demon Deacons 25% · Gana Texas Longhorns 75%  
-Casas: Wake Forest Demon Deacons 39% · Texas Longhorns 61%  
-Hándicap TEX -3.5 · Total puntos 43.5  
-🔎 **Claves**  
-• Forma: Wake Forest Demon Deacons ✅✅✅✅✅ | Texas Longhorns ❌❌✅✅✅  
-• H2H: sin precedentes  
-• Bajas: Wake Forest Demon Deacons: sin bajas; Texas Longhorns: sin bajas  
-• Favorito de las casas: Texas Longhorns @ 1.57  
+Actualizado 02/01/2027 02:10 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Wisconsin Badgers vs Oklahoma Sooners — 02/01 · 18:00
 

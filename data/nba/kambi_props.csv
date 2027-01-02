@@ -12379,3 +12379,7 @@ Point Spread - Including Overtime,Chicago Bulls,OT_ONE,7.5,1.95,2027-01-02T00:08
 Point Spread - Including Overtime,Los Angeles Lakers,OT_TWO,-7.5,1.86,2027-01-02T00:08:44.856474+00:00,2027-01-03T01:00Z,Chicago Bulls,Los Angeles Lakers
 Moneyline - Including Overtime,Charlotte Hornets,OT_ONE,,2.18,2027-01-02T00:38:23.158687+00:00,2027-01-02T18:00Z,Charlotte Hornets,Cleveland Cavaliers
 Moneyline - Including Overtime,Cleveland Cavaliers,OT_TWO,,1.68,2027-01-02T00:38:23.158687+00:00,2027-01-02T18:00Z,Charlotte Hornets,Cleveland Cavaliers
+Point Spread - Including Overtime,Phoenix Suns,OT_ONE,-12.5,1.85,2027-01-02T01:09:05.686235+00:00,2027-01-03T02:00Z,Phoenix Suns,Sacramento Kings
+Point Spread - Including Overtime,Sacramento Kings,OT_TWO,12.5,1.96,2027-01-02T01:09:05.686235+00:00,2027-01-03T02:00Z,Phoenix Suns,Sacramento Kings
+Moneyline - Including Overtime,Phoenix Suns,OT_ONE,,1.13,2027-01-02T01:09:05.686235+00:00,2027-01-03T02:00Z,Phoenix Suns,Sacramento Kings
+Moneyline - Including Overtime,Sacramento Kings,OT_TWO,,6.0,2027-01-02T01:09:05.686235+00:00,2027-01-03T02:00Z,Phoenix Suns,Sacramento Kings
