@@ -7155,5 +7155,54 @@
   "estado": "perdida",
   "avisada": true,
   "rev": 2
+ },
+ {
+  "id": "20270102085952387991",
+  "creada": "2027-01-02 08:59:52.388026+00:00",
+  "titulo": "Barrido · Combinada cuota 23.8",
+  "legs": [
+   {
+    "code": null,
+    "start": "2027-01-02 12:55:00+00:00",
+    "home": "Al Dhafra",
+    "away": "Ajman",
+    "txt": "Gana Ajman",
+    "odds": 1.79,
+    "p": 0.5959
+   },
+   {
+    "code": null,
+    "start": "2027-01-02 14:30:00+00:00",
+    "home": "Stade Marocain",
+    "away": "Yacoub El Mansour",
+    "txt": "Gana Yacoub El Mansour",
+    "odds": 2.7,
+    "p": 0.4042
+   },
+   {
+    "code": null,
+    "start": "2027-01-02 15:00:00+00:00",
+    "home": "Ashton United",
+    "away": "Curzon Ashton",
+    "txt": "Gana Curzon Ashton",
+    "odds": 1.93,
+    "p": 0.5545
+   },
+   {
+    "code": "F1",
+    "start": "2027-01-02 20:00:00+00:00",
+    "home": "AS Monaco",
+    "away": "Nice",
+    "txt": "Menos de 3.5 tarjetas",
+    "odds": 2.55,
+    "p": 0.4109714149359417
+   }
+  ],
+  "odds": 23.79,
+  "p": 0.054888689354861464,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "avisada": false,
+  "rev": 1
  }
 ]
