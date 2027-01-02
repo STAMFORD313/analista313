@@ -7116,7 +7116,10 @@
     "away": "Newcastle Jets",
     "txt": "Gana Wellington Phoenix",
     "odds": 1.95,
-    "p": 0.5362
+    "p": 0.5362,
+    "ok": false,
+    "por": "ganó Newcastle Jets, acabó 2-3",
+    "clv": 0.042
    },
    {
     "code": null,
@@ -7149,8 +7152,8 @@
   "odds": 21.22,
   "p": 0.05451313481849688,
   "stake": 1.0,
-  "estado": "pendiente",
-  "avisada": false,
-  "rev": 1
+  "estado": "perdida",
+  "avisada": true,
+  "rev": 2
  }
 ]
