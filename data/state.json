@@ -984,9 +984,9 @@
   "wta|2027-01-03|Diego Dedura|Jaime Faria",
   "atp|2027-01-03|Oksana Selekhmeteva|Caroline Dolehide",
   "wta|2027-01-03|Oksana Selekhmeteva|Caroline Dolehide",
-  "fc|2451234",
-  "fc|2451725",
-  "fc|2450999",
+  "atp|2027-01-03|Max Purcell|Henrique Rocha",
+  "wta|2027-01-03|Max Purcell|Henrique Rocha",
+  "cbb|2027-01-03|Wake Forest Demon Deacons|Virginia Tech Hokies",
   "fc|2450859",
   "fc|2451002",
   "fc|2451240",
@@ -1984,12 +1984,12 @@
   "fc|2461631",
   "fc|2462194",
   "fc|2462188",
-  "atp|2027-01-03|Max Purcell|Henrique Rocha",
-  "wta|2027-01-03|Max Purcell|Henrique Rocha",
-  "cbb|2027-01-03|Wake Forest Demon Deacons|Virginia Tech Hokies",
   "fc|2461630",
   "fc|2460995",
-  "fc|2462193"
+  "fc|2462193",
+  "fc|2460996",
+  "fc|2462192",
+  "fc|2461634"
  ],
  "signals": [
   {
