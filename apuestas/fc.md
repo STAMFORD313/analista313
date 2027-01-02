@@ -1,44 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 02/01/2027 13:15 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## imagin vs flamez — 02/01 · 13:26
-
-👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana imagin** @ **3.05** (Unibet) · prob 50% vs casas 28% · ventaja +52%
-
-- ❌ Valor: ventaja +52% (mín. 21% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 126.096 partidos)  
-Goles esperados: imagin 5.00 · flamez 4.28  
-Ganador: imagin 50% · empate 15% · flamez 35%  
-Total: más de 9.5 goles 45% · menos 55%  
-Hándicap imagin: −1.5 39% · −2.5 27%  
-🔎 **Claves**  
-• Forma: imagin ❌❌✅➖✅ | flamez ➖❌❌❌✅  
-• Partidos: imagin 916 | flamez 1453  
-• Liga: Champions League A 2x6  
-• Unibet: 1 3.05 · X 7.00 · 2 1.47 (sin margen 28%/12%/59%) · ventaja +52%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 3.05 (+52%) · Paf España 3.05 (+52%)  
-
-## Gaga vs maggett0 — 02/01 · 13:46
-
-👀 candidata · 🎮⚽ FC 27 · FA Cup · **Gana maggett0** @ **2.70** (Unibet) · prob 44% vs casas 32% · ventaja +20%
-
-- ✅ Valor: ventaja +20% (mín. 13% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 126.096 partidos)  
-Goles esperados: Gaga 2.13 · maggett0 2.43  
-Ganador: Gaga 34% · empate 22% · maggett0 45%  
-Total: más de 4.5 goles 48% · menos 52%  
-Hándicap maggett0: −1.5 28% · −2.5 15%  
-🔎 **Claves**  
-• Forma: Gaga ✅➖✅✅❌ | maggett0 ✅❌✅✅✅  
-• Partidos: Gaga 1835 | maggett0 1666  
-• Liga: FA Cup  
-• Unibet: 1 1.77 · X 4.75 · 2 2.70 (sin margen 49%/18%/32%) · ventaja +20%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 2.70 (+20%) · Paf España 2.70 (+20%)  
+Actualizado 02/01/2027 13:46 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## RuBIX vs v1nn — 02/01 · 13:49
 
@@ -58,4 +20,23 @@ Hándicap RuBIX: −1.5 30% · −2.5 18%
 • Liga: Champions League B  
 • Unibet: 1 2.55 · X 4.80 · 2 1.84 (sin margen 34%/18%/48%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
 • En España: LeoVegas España 2.55 (+6%) · Paf España 2.55 (+6%)  
+
+## flamez vs why — 02/01 · 14:02
+
+👀 candidata · 🎮⚽ FC 27 · Champions League A 2x6 · **Gana why** @ **3.45** (Unibet) · prob 33% vs casas 26% · ventaja +13%
+
+- ✅ Valor: ventaja +13% (mín. 11% con la incertidumbre, máx. 30%)
+- ✅ Segmento «🎮⚽ no favorito» sin pérdidas demostradas
+
+📊 **Escenarios** (Poisson por jugador, 126.126 partidos)  
+Goles esperados: flamez 4.33 · why 3.83  
+Ganador: flamez 52% · empate 16% · why 33%  
+Total: más de 8.5 goles 43% · menos 57%  
+Hándicap flamez: −1.5 36% · −2.5 24%  
+🔎 **Claves**  
+• Forma: flamez ❌❌✅✅❌ | why ✅✅❌❌❌  
+• Partidos: flamez 1455 | why 1211  
+• Liga: Champions League A 2x6  
+• Unibet: 1 1.54 · X 5.10 · 2 3.45 (sin margen 57%/17%/26%) · ventaja +13%. Sin stake hasta demostrar ROI con estas cuotas.  
+• En España: LeoVegas España 3.45 (+13%) · Paf España 3.45 (+13%)  
 
