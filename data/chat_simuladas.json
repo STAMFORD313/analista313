@@ -7217,7 +7217,9 @@
     "away": "Dundee United",
     "txt": "Menos de 4.5 tarjetas",
     "odds": 2.0,
-    "p": 0.5215813052351886
+    "p": 0.5215813052351886,
+    "ok": true,
+    "por": "hubo 3 tarjetas"
    },
    {
     "code": null,
