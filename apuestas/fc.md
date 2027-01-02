@@ -1,25 +1,6 @@
 # 🎮⚽ FC 27 · apuestas de valor
 
-Actualizado 02/01/2027 08:43 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
-
-## SPACE vs RuBIX — 02/01 · 09:07
-
-👀 candidata · 🎮⚽ FC 27 · Serie A · **Gana RuBIX** @ **1.79** (Unibet) · prob 60% vs casas 49% · ventaja +6%
-
-- ❌ Valor: ventaja +6% (mín. 10% con la incertidumbre, máx. 30%)
-- ✅ Segmento «🎮⚽ favorito» sin pérdidas demostradas
-
-📊 **Escenarios** (Poisson por jugador, 125.865 partidos)  
-Goles esperados: SPACE 2.65 · RuBIX 3.68  
-Ganador: SPACE 24% · empate 17% · RuBIX 59%  
-Total: más de 6.5 goles 45% · menos 55%  
-Hándicap RuBIX: −1.5 42% · −2.5 27%  
-🔎 **Claves**  
-• Forma: SPACE ❌❌✅✅❌ | RuBIX ❌✅❌✅✅  
-• Partidos: SPACE 903 | RuBIX 1223  
-• Liga: Serie A  
-• Unibet: 1 2.75 · X 4.50 · 2 1.79 (sin margen 32%/19%/49%) · ventaja +6%. Sin stake hasta demostrar ROI con estas cuotas.  
-• En España: LeoVegas España 1.79 (+6%) · Paf España 1.79 (+6%)  
+Actualizado 02/01/2027 09:14 (hora España). ✅ = el bot apuesta · ❌ = condición que falla.
 
 ## Gaga vs maggett0 — 02/01 · 09:16
 
